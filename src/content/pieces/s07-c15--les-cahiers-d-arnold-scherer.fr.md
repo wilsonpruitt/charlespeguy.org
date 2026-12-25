@@ -433,7 +433,7 @@ M. Bersot. En rentrant, je l'ai rencontré qui s'en allait
 
 heures — (Les communications sont coupées entre
 
-la préfecture de Versailles la sous-préfecture de "4
+[p. 19] la préfecture de Versailles la sous-préfecture de "4
 
 Samedi 17 sept. Levé à 8 1/4. un article Bis
 de Xavier Raymond la Revue des 2. Mondes sur SA
@@ -466,7 +466,7 @@ lOfficiel, qui fixe les élections municipales au 25 au à
 la Constituante au 2 octobre — On va donc voter sous ï à
 
 4 les cahiers d'Arnold Scherer
-À le canon Prussien — Ce sera très beau très digne de
+[p. 20] À le canon Prussien — Ce sera très beau très digne de
 : répondre ainsi aux insolences du Roi Guillaume, qui À
 ; refuse de reconnaître la République commeun gouverne
 ment établi.
@@ -496,7 +496,7 @@ chez lui, je vois M.M. Deroisin Lebourdais. Je vais
 sans doute être attaché, à partir de demain, à la rédaction de l'Union libérale démocratique de Seine À
 Oise. Je vais à la Préfecture avec M. Bersot à 3 belle à
 
-circulaire de Favre à l'Officiel. A 4 h. le commissaire
+[p. 21] circulaire de Favre à l'Officiel. A 4 h. le commissaire
 central de police vient annoncer l'arrivée de 3 cavaliers.
 (hussards de la mort.) Je sors avec M. Saglio. Foule
 immense devant la Mairie: concursatio trepidatio: RU:
@@ -531,7 +531,7 @@ que les choses se sont mieux passées qu'on ne l'avait
 dit. Douze d'entre eux sont restés à la grille: mais on a ne
 
 les cahiers d'Arnold Scherer "4
-eu tort de laisser entrer même trois d'entre eux, surtout le pistolet au poing. La foule attend toujours de-
+[p. 22] eu tort de laisser entrer même trois d'entre eux, surtout le pistolet au poing. La foule attend toujours de-
 : vant la mairie. M. Charton a quitté la préfecture de
 bonne heure se promène devant la mairie; mais sa
 : tâche n'est pas encore finie, quoiqu'il ne corresponde
@@ -560,7 +560,7 @@ de la garde nationale armée, sans cartouches. — Occupation par les Prussiens 
 prussienne à Versailles pour les blessés de la bataille.:
 Je vois arriver encore un officier Prussien un soldat. À
 
-On parlemente — M. Delaroche, (Horace) est envoyé au A
+[p. 23] On parlemente — M. Delaroche, (Horace) est envoyé au A
 général: il revient. Les Prussiens se retirent. Je rentre
 déjeûner — Après déjeûner, je sors avec mon père: nous
 voyons des cavaliers Prussiens à la grille de Satory. Je
@@ -592,7 +592,7 @@ réquisitions continuent, Environ 2000 h. bivouaquent
 23 1,724
 
 les cahiers d'Arnold Scherer
-ici: Pas de désordre: mais les subsistances vont bientôt
+[p. 24] ici: Pas de désordre: mais les subsistances vont bientôt
 1 devenir pénibles — Nous allons à la mairie, puis chez
 M. Charton, qui reste encore en fonctions — Je rentre
 à 10 h. j'écris ces quelques lignes à la hâte avant
@@ -620,7 +620,7 @@ mon père: nous allons à la Mairie: les Prussiens sont
 partout. Nous entrons avec M. Délerot à la Préfecture.
 La capitulation d'hier n'a pas été ratifiée par le Prince
 
-Royal, qui a déclaré ne pas pouvoirtraiter avec une
+[p. 25] Royal, qui a déclaré ne pas pouvoirtraiter avec une
 ville ouverte. La garde nationale sera désarmée, no. À
 nous serons à la discrétion du vainqueur — À
 Un capitaine de gendarmerie entre, le cigare à la 4 A
@@ -653,7 +653,7 @@ race! Oh! que les Français leur sont supérieurs, malgré LAN
 leur civilisation tant vantée!; à
 
 les cahiers Arnold Scherer
-Les rapports continuent à être vagues sur le combat
+[p. 26] Les rapports continuent à être vagues sur le combat
 d'hier — Mais le fort de Châtillon a été pris par les
 Prussiens; les mobiles se sont sauvés, en déroute, laissant leurs armes
 
@@ -687,7 +687,7 @@ de nos offres de service, pour écrire à leurs familles —
 Puis nous avons été à l'Internationale, rue des Réservoirs — Après diner, je suis allé chez Albert Joly, pour
 parler avec lui des élections municipales.
 
-Les Prussiens ont posé un télégraphe le long de la
+[p. 27] Les Prussiens ont posé un télégraphe le long de la
 Rue des Réservoirs, de la Place d'armes, etc — Ils ont Ds:
 
 établi un bureau de poste, avenue de Paris, 26. Ils
@@ -718,7 +718,7 @@ de recueillir de l'argent pour l'Internationale. Je l'ai
 chargé d'une carte pour ma famille. De.
 
 à les cahiers d'Arnold Scherer
-Pas de départ d'ambulance: pas de nouvelles de
+[p. 28] Pas de départ d'ambulance: pas de nouvelles de
 
 Paris ni des environs: sauf quelques cancans absurdes.
 
@@ -759,7 +759,7 @@ intrigues cléricales ignobles pour les élections municipales de demain.!
 
 Dimanche 25. Élections municipales: on vote beaucoup, plus qu'on n'avait osé l'espérer. C'est bien
 
-M. Rameau me donne des nouvelles de Paris — On résiste A A
+M. [p. 29] Rameau me donne des nouvelles de Paris — On résiste A A
 
 bien, paraît-il: nous apprenons qu'un engagement a eu a
 
@@ -804,7 +804,7 @@ Dîner chez M. Bersot avec M. Délerot. Après dîner, en À
 allant chez M. Charton, nous rencontrons Albert Joly,
 
 les cahiers d'Arnold Scherer
-qui nous annonce de graves nouvelles. Les négociations
+[p. 30] qui nous annonce de graves nouvelles. Les négociations
 pour la paix sont rompues — La Prusse demande l'Alsace
 ! et la Lorraine avec Metz, Toul, Strasbourg: en outre
 Le l'occupation du Mont-Valérien; mais non pas comme
@@ -835,7 +835,7 @@ victorieusement un assaut formidable — Paris tient
 
 à HAN
 
-bien: mais le siège en règle ne paraît. pas encore commencé jusqu'ici — On prête de divers côtés aux Prussiens le plan de prendre Paris par la faim
+[p. 31] bien: mais le siège en règle ne paraît. pas encore commencé jusqu'ici — On prête de divers côtés aux Prussiens le plan de prendre Paris par la faim
 Mais il faut se défier de tout ce qui se dit: Les Prussiens font circuler de leur côté les canards les plus absurdes, et les Français imaginent ce qui leur plaît —
 On a entendu distinctement le canon ce matin —
 On a enterré ce matin M. Génie, ancien secrétaire de
@@ -861,7 +861,7 @@ Hier a eu lieu une revue, une distribution de croix,
 la cour du Château.
 
 les cahiers d'Arnold Scherer
-Mon père a fait aujourd'hui la connaissance du
+[p. 32] Mon père a fait aujourd'hui la connaissance du
 Sheridan, qui est avec l'armée Prussienne — 11 demeure
 aux Réservoirs. Hier, il a vu Gustave d'Alaux, correspondant militaire des Débats, qui revient de Sedan.
 On dit le prince de Würtemberg blessé.
@@ -886,7 +886,7 @@ L'armée Prussienne est démoralisée; la nouvelle de la
 prise de Strasbourg, n'est peut-être qu'un faux bruit
 destiné à la remonter. Versailles va peut-être devenir le
 
-théâtre d'un combat entre l'armée de la Loire les
+[p. 33] théâtre d'un combat entre l'armée de la Loire les
 
 Prussiens, pris à revers par une sortie de Paris.
 Le soir, après dîner, nous avons été chez M. Charton
@@ -927,7 +927,7 @@ Ils ont été fortement battus le 23 septembre, à Mon- À
 tretout, je crois. il
 
 les cahiers d'Arnold Scherer
-4 5 Deux ballons ont encore passé aujourd'hui;
+4 5 [p. 34] Deux ballons ont encore passé aujourd'hui;
 M. Jeandel, directeur rédacteur unique du Journal.
 de Versailles a été arrêté, comme il entrait au conseil
 pi:; municipal, par un officier Prussien. Ses articles avaient:
@@ -959,7 +959,7 @@ Après diner, nous avons été chez M"° de Charnacé, À
 le rapport de Jules Favre à ses collègues, un mani-.
 feste à l'Allemagne, tombé du ballon de ce matin.
 
-Le gouvernement Prussien a manifesté aujourd'hui
+[p. 35] Le gouvernement Prussien a manifesté aujourd'hui
 l'intention de nommer un préfet Prussien; la question
 est maintenant de savoir si notre municipalité républi- EXT
 caine, consentira à devenir municipalité Prussienne, ou: 1108
@@ -986,7 +986,7 @@ aurait eu son pont de bateaux détruit, une chaloupe
 : Sèvres. Voyant cela, les Français auraient donné la
 
 À les cahiers d'Arnold Scherer
-4 main à ceux de Bicêtre, auraient enlevé tous les
+4 [p. 36] main à ceux de Bicêtre, auraient enlevé tous les
 1 avant-postes Prussiens placés au sud de la ligne des;
 forts. De l'Hay Chevilly, les avant postes Prussiens
 É ont reculé jusqu'à la Croix de Berny à la Belle-Épine,
@@ -1015,7 +1015,7 @@ heure
 Mercredi 5 octobre. Nouvelle conférence à l'Union.
 M. de Brauchitsch désire entamer des négociations. Il
 
-est blessé de la réponse qu'on lui a faite, vexé de la
+[p. 37] est blessé de la réponse qu'on lui a faite, vexé de la
 suppression volontaire du Journal. Mon père M. Bersot a
 sont délégués auprès de lui pour causer négocier — Le
 Il finit par céder. Le Journal paraîtra donc, et sans
@@ -1044,7 +1044,7 @@ Samedi 8 octobre. Rien encore de bien saillant, La
 ville de Versailles est exemptée de 400 000 fr. par le roi
 
 310 les cahiers d'Arnold Scherer
-de Prusse — Je recois, au Journal, un Prussien, très
+[p. 38] de Prusse — Je recois, au Journal, un Prussien, très
 
 poli, secrétaire du Préfet, qui demande l'insertion de la
 A réponse de Bismarck à la circulaire Jules Favre — Je
@@ -1087,7 +1087,7 @@ Mercredi 12. On se bat entre le Mont-Valérien et
 Saint Cloud. M. Tavernier est arrivé de Marly, nous
 l'annonçant.
 
-4 à Une ambulance Anglo-Américaine, est arrivée à Ver-
+4 [p. 39] à Une ambulance Anglo-Américaine, est arrivée à Ver-
 - sailles, avec 2 nègres un singe. Us:
 Le major l'adjudant ne dineront plus avec nous —
 ils diîneront au petit Vatel ou aux Réservoirs, avec le à
@@ -1114,7 +1114,7 @@ nous.
 Samedi 15. Rien de nouveau. On continue à commenter l'arrivée du g‘! français. C'est, dit-on, le général A Le
 Boyer, venant de la part de Bazaine — Il demeure dans En
 la maison d'Agnan, rue Satory. Il est gardé étroiteles cahiers Arnold Scherer à
-au Dimanche. 16. Rien de nouveau — Mac-Lean dîne
+au [p. 40] Dimanche. 16. Rien de nouveau — Mac-Lean dîne
 avec nous. —
 la Centralisation. Déjeûné à h. Été voir Mac-Lean: il
 m'a annoncé la prise de Soissons.
@@ -1143,7 +1143,7 @@ est complet autour de Paris.
 Ce soir, les troupes, sont, paraît-il, consignées. On
 craint quelque chose. Déjà, depuis plusieurs jours, les
 
-Prussiens paraissent inquiets. Ils se lèvent de bon
+[p. 41] Prussiens paraissent inquiets. Ils se lèvent de bon
 matin: les officiers bouclent leurs valises; on est
 même venu les réveiller la nuit, dans plusieurs maisons.
 M. Lesourd est parti pour Mayence, où il sera prisonnier sur parole.
@@ -1171,7 +1171,7 @@ en uniforme de chevalier de Saint-Jean. Lettre de ma
 mère. )
 
 les cahiers d'Arnold Scherer
-A je vais chez le Père Gagarin, où je reste jusqu'à
+[p. 42] A je vais chez le Père Gagarin, où je reste jusqu'à
 2 h. passées. En sortant de chez lui, j'entends une
 ï canonnade diabolique, toujours de ce côté. On m'apEu prend qu'elle a repris depuis une heure environ. Je cours
 à la mairie. Partout dans les rues, les Prussiens sont
@@ -1202,7 +1202,7 @@ bataille est à deux lieues de Versailles à peine; c'est
 une sortie considérable, appuyée par les canons du
 Valérien. Audessus du bois, on voit paraître à chaque
 
-instant les obus qui éclatent en fumée blanche. Ce
+[p. 43] instant les obus qui éclatent en fumée blanche. Ce
 ; matin, nous dit-on, la fumée blanche paraissait à NE
 l'extrême droite du spectateur; maintenant elle est en:1510
 
@@ -1250,7 +1250,7 @@ J'ai arriver les prisonniers français; il yen avait
 de mobiles, deux francs tireurs, un ou deux soldats de
 
 les cahiers d'Arnold Scherer
-mobile, une demi-douzaine de zouaves, le reste,
+[p. 44] mobile, une demi-douzaine de zouaves, le reste,
 troupes de ligne. Coups de plat de sabre aux spectateurs. On nous a aussi pris deux canons —
 Les Prussiens avouent 500 blessés tués de part
 d'autre. Ils diminuent donc évidemment leur chiffre;
@@ -1275,7 +1275,7 @@ Lundi 24 oct. Départ du major Prussien, de la
 plus grande partie de nos garnisaires. Il reste l'adjudant
 - 2 hommes: l'adjudant est souffrant d'une fluxion.
 J'ai travaillé assez longtemps aujourd'hui.
-Sorti à 4 h. Assisté à un immense enterrement militaire Prussien; au cimetière N. Dame: 3 colonels, des
+Sorti à 4 h. Assisté à un immense enterrement [p. 45] militaire Prussien; au cimetière N. Dame: 3 colonels, des
 officiers bavarois; en tout onze cercueils: musique mili-: à
 taire splendide: un premier cortège de trois cercueils,
 col. Prussien 2 off. Bavarois) escorté de dragons
@@ -1302,7 +1302,7 @@ L'un des pasteurs a fini son discours par cette belle
 prière: « que le Seigneur vous maintienne en paix
 
 les cahiers d'Arnold Scherer
-en prospérité; » le dernier mot de sa prière se trouvait être Frieden, à ce moment la musique a joué une À
+[p. 46] en prospérité; » le dernier mot de sa prière se trouvait être Frieden, à ce moment la musique a joué une À
 mélodie si douce si voilée, que tout le monde était
 ému.
 res Retour de notre ambulance de Dreux —
@@ -1328,7 +1328,7 @@ soir après diner.
 Jeudi 27. Nouvelle de la prise de Metz — Sérénade
 Réquisition de 6 000 couvertures pour les soldats; les
 
-conseillers municipaux vont en quêter chez les habi-
+[p. 47] conseillers municipaux vont en quêter chez les habi-
 
 Vendredi 28. Rien de nouveau. MM. Bersot
 Délerot à diner — Un ballon —
@@ -1371,7 +1371,7 @@ beau — Le canon a tonné toute la matinée. Été chez %.
 Frédéric Charles Fritz Wilhelm sont nommés maré- «
 
 les cahiers Arnold Scherer
-chaux par un décret du 28; je crois. Thiers est toujours
+[p. 48] chaux par un décret du 28; je crois. Thiers est toujours
 ici
 Mon père a vu M. Thiers Paul de Rémusat
 Cochery.
@@ -1399,7 +1399,7 @@ Le Préfet a défendu à la magistrature de rendre la
 justice autrement qu'au nom de Napoléon III
 Dimanche 6. Sortis après déjeûner, après une visite
 
-— Travaillé — G. d'Alaux à diner. Après dîner, mon
+[p. 49] — Travaillé — G. d'Alaux à diner. Après dîner, mon
 père chez Thiers, revient à 11 h. avec de mauvaises nouvelles. Les négociations sont à peu près rom- NE:
 Lundi 7. Les négociations sont rompues. Thiers;
 est parti. On a refusé à Cochery un sauf-conduit pour
@@ -1425,7 +1425,7 @@ Mecklembourg, arrivent un à un, on parle d'une
 séance solennelle du Reichstag, qui se tiendrait au
 
 les cahiers d'Arnold Scherer
-château de Versailles, qui proclameraït Guillaume de
+[p. 50] château de Versailles, qui proclameraït Guillaume de
 Prusse, empereur d'Allemagne. Mais c'est loin d'être "7
 On sait que la ville de Versailles a été requise de
 payer 2000 fr. d'indemnité au soldat blessé l'autre nuit,
@@ -1454,7 +1454,7 @@ des postes, alors qu'il était révoqué. M. Thiroux a
 répondu qu'il avait adressé la circulaire avant. Le préfet a alors répondu: Monsieur, vs. savez bien que les À
 employés Français sont révoqués par le seul fait de
 
-occupation allemande. Thiroux a allégué comme preuve
+[p. 51] occupation allemande. Thiroux a allégué comme preuve
 
 . du contraire: 1° La demande de concours à lui adressée. et
 2° La révocation en forme dont il avait été l'objet. Le #4
@@ -1488,7 +1488,7 @@ accès de désespoir, s'empoisonna. Le mercredi, il A
 prenait le ‘thé chez nous, empruntait même un livre à
 
 les cahiers d'Arnold Scherer
-à mon père — Le Jeudi à 4 il faisait demander une;
+[p. 52] à mon père — Le Jeudi à 4 il faisait demander une;
 voiture, qu'on n'a pas pu lui trouver; il parut ne pas
 5 s'en inquiéter, à 5 h. 1/2 il rentra chez lui. A
 7 heures, un de ses amis venait le chercher, on frappait à
@@ -1517,7 +1517,7 @@ Gustave d'Alaux à diner. Été chez de Charn'acé
 Lundi 14 nov 70. Il y a une quinzaine de jours, À
 les Prussiens ont renoncé, (ec à d. le Royal) à
 
-650 000 fr. qu'ils réclamaient pour réquisitions non
+650 000 [p. 53] fr. qu'ils réclamaient pour réquisitions non
 fournies, pour le corps d'armée du prince héréditaire. te
 
 Les Prussiens qui sont la maison Deffaudis ont
@@ -1555,7 +1555,7 @@ de fournir des denrées nécessaires. — ces marchandises qu'il dit être néce
 celles on a réellement besoin) il faudra les acheter à
 
 les cahiers d'Arnold Scherer
-au prix indiqué par lui — En outre, il ne pourra pas les
+[p. 54] au prix indiqué par lui — En outre, il ne pourra pas les
 livrer à Versailles — Elles seront remises à Nogent
 J'Artaud, près de Château-Thierry, d'où la ville devra
 JATUES les faire venir ses risques périls) D'après l'état
@@ -1587,7 +1587,7 @@ Mainguet Barbu; D'alaux le soir — À
 set)
 
 MoN tu SEA de MAS y".
-(eme cahier)
+[p. 55] (eme cahier)
 
 Journal de l'invasion à Versailles — (1870-1871)
 Jour du départ des troupes Prussiennes.:
@@ -1607,7 +1607,7 @@ d'adultes, à l'école de la rue Saint Simon — Discours
 : de M.M. Rameau Bersot.
 
 les cahiers d'Arnold Scherer
-La Russie a dénoncé, il y a déjà qques jours, le
+[p. 56] La Russie a dénoncé, il y a déjà qques jours, le
 traité de Paris de 1856.
 Mardi 22 nov. Rien de bien nouveau. Je vais voir
 le P. Gagarin, qui me dit qu'Odo Russell a été ici. IL
@@ -1635,7 +1635,7 @@ paraît que les journaux anglais ont embrassé chaudement la cause de la France 
 à Chatou — On dit aussi que Vernon, (Eure) aurait
 résisté aux Prussiens: on aurait massacré pris beaucoup d'hommes 3 canons — (les francs-tireurs.)
 
-Après dîner, j'ai été à l'école S'-Simon, où Anquetil a à
+[p. 57] Après dîner, j'ai été à l'école S'-Simon, où Anquetil a à
 lu des lettres Persanes, où Colomb a fait une bonne
 leçon sur les Gaulois: (c'est le commencement de son Ni
 cours d'histoire de france) — d'Alaux le soir —
@@ -1679,7 +1679,7 @@ est Sèvres, Meudon, Bellevue —
 
 4 les cahiers d'Arnold Scherer POMEN TES
 
-LE Je devais aller à Sèvres, avec Délerot Albert Joly,
+LE [p. 58] Je devais aller à Sèvres, avec Délerot Albert Joly,
 
 ; pour y faire une leçon sur la liberté, à l'école de
 
@@ -1737,7 +1737,7 @@ Charles, ce qui prouve qu'il n'est pas pris, comme on
 
 y dons 5 ou 6 coups de canons espacés
 
-Mercredi 30. Le canon a tonné violemment toute la
+[p. 59] Mercredi 30. Le canon a tonné violemment toute la
 nuit. Ce matin, j'ai été, après déjeûner, à la grille de 1118
 l'avenue de Paris; j'ai entendu le roulement inces- \NÈNSE
 sant des mitrailleuses, entremêlé de canon
@@ -1765,7 +1765,7 @@ On parle d'une victoire des Français près de Longjumeau, d'une autre à Méré
 M.M. Délerot Bersot dinent chez nous.
 
 À les cahiers Arnold Scherer:
-Le canon a un peu tonné aujourd'hui beaucoup
+[p. 60] Le canon a un peu tonné aujourd'hui beaucoup
 daps la nuit (du 2 au
 . Samedi 3 décembre. Ce matin à 11 h. nous nous
 moi pour Sèvres, où Délerot nous a rejoints. Nous
@@ -1794,7 +1794,7 @@ Lu l'indépendance belge du 30. La situation paraît
 bonne — (Lettre de ma mère par poste prussienne
 J'ai vu aujourd'hui une douzaine de personnes attroupées devant une affiche en langue allemande, annonçant
 
-l'établissement d'un magasin d'objets militaires — Les
+[p. 61] l'établissement d'un magasin d'objets militaires — Les
 bons Versaillais étaient occupés à compter les lettres
 d'un mot qui en avait bien 20 ou 30 — C'était le mot: 7310
 M.M. Délerot d'Alaux sont venus le soir.
@@ -1822,7 +1822,7 @@ celle du Nord — Comment tout cela finira-t-il? Il y a
 des moments où l'on devient fou. «
 On a envoyé un parlementaire à Trochu, pour lui
 
-annoncer la bataille d'Orléans, pour l'inviter à ne
+[p. 62] annoncer la bataille d'Orléans, pour l'inviter à ne
 Dee envoyer un commissaire sur les lieux pour se convaincre
 
 a de la situation, pour conférer avec le gouvt. de Tours.
@@ -1869,7 +1869,7 @@ ff. br: Nord. — Sauf cela pas de nouvelles — M.M. Bersot
 
 Délerot dinent chez nous — Leçon de Colomb, le soir,
 
-Samedi 10 déc. Albert Joly est père d'une SET
+[p. 63] Samedi 10 déc. Albert Joly est père d'une SET
 petite fille — Pas de nouvelles — Je lis l'Indépendance
 5 du 7 déc. Leçon de M. Girardin sur La fontaine.
 Dimanche 11 déc. On dit que la situation de l'ar- sal
@@ -1896,7 +1896,7 @@ Harel, il y a déjà 8 ou 15 jours — Thiroux était souffrant — LA
 Ils étaient, non pas internés à Minden, mais en prison. a
 Depuis, on a obtenu des améliorations, par l'aide de a
 camp du duc de Saxe Weimar, (M. de Beust.) bisles cahiers d'Arnold Scherer
-1 billes entre Bismarck de Moltke — Hier 4 lettres de
+1 [p. 64] billes entre Bismarck de Moltke — Hier 4 lettres de
 ma mère — :
 Vendredi 16. Brouille entre Deroisin le conseil —
 de à — Hier, mort du — Brecoster, d'une apoplexie fouk droyante
@@ -1951,7 +1951,7 @@ Il est bon de noter, en passant, que la Préfecture de rar
 
 les cahiers d'Arnold Scherer
 
-Versailles est divisée en 4 bureaux. Bureau des contri1h 5 butions — id. de la voirie — de la police — du MoniCR teur officiel.
+[p. 66] Versailles est divisée en 4 bureaux. Bureau des contri1h 5 butions — id. de la voirie — de la police — du MoniCR teur officiel.
 
 Avant-hier, réquisition de la part du quartier général
 se: du prince Royal, de douze grands arbres de Noël —
@@ -1981,7 +1981,7 @@ Mardi 20. Rien de nouveau. Duff Lean —
 Bruits vagues — Arrivée de 150 marins Prussiens — Assez
 1 forte canonnade la journée surtout le matin —
 
-30) Mercredi 27. On a vu, lundi soir, une vive lumière, Hal
+30) [p. 67] Mercredi 27. On a vu, lundi soir, une vive lumière, Hal
 “SO tantôt blanche, tantôt rouge, audessus de la Préfecture
 — Les uns ont cru que c'était une lumière électrique, les 14 à
 autres un feu. Ceux-ci avaient raison — Il paraîtqueles
@@ -2015,7 +2015,7 @@ nier en Allemagne, des épées, qu'ils ont emportées;
 Cela a motivé l'arrestation du beau père du propriétaire,
 
 un monsieur assez âgé — Le quartier Louis était bloles cahiers Arnold Scherer
-qué par toutes les issues — Il fallait, pour passer, une
+[p. 68] qué par toutes les issues — Il fallait, pour passer, une
 permission des officiers qui dirigeaient les perquisitions—
 de De gros groupes de soldats en petite tenue, mais armés
 ; de leurs fusils se tenaient de loin en loin, détachaïent
@@ -2044,7 +2044,7 @@ beaucoup d'armes pouvaient être cachées en dehors des
 maisons; beaucoup de francs tireurs, si francs tireurs
 ; il y pouvaient être à se promener dans la ville —
 
-Chez nous, un des soldats a oublié la baguette de son +51
+[p. 69] Chez nous, un des soldats a oublié la baguette de son +51
 fusil.
 Pas de nouvelles — M.M. Bersot Délerot le soir.
 Delaroche, Lean, &. à de
@@ -2074,7 +2074,7 @@ siennes. Si, au 5 Janvier, le magasin n'est pas fourni, la #2
 
 les cahiers d'Arnold Scherer
 
-Czerniski est venu aujourd'hui voir Delaroche à l'Internationale lui a annoncé que dans 3 jours, la
+[p. 70] Czerniski est venu aujourd'hui voir Delaroche à l'Internationale lui a annoncé que dans 3 jours, la
 
 Société devait être dissoute, par ordre supérieur: le
 prétexte est, que l'Znternationale ne rend plus de services — C'est le comble! Il ne reste plus qu'à fusiller le
@@ -2108,7 +2108,7 @@ supérieures l'ordre de dissolution à M. Delaroche, qui
 a immédiatement cessé ses fonctions, tout en allant
 protester auprès du Putbus — Celui-ci a paru très
 désolé, a dit à Delaroche qu'il devait y avoir un
-malentendu — Il l'a prié de venir causer avec lui le lendemain matin — Ce matin Putbus a tenu le même langage, a dit qu'il conférerait avec les autorités supérieures, a remis la réponse à l'après midi — Il est en
+malentendu — Il l'a prié de venir causer avec lui le lendemain matin — Ce matin Putbus a tenu le même langage, a dit qu'il conférerait avec les autorités [p. 71] supérieures, a remis la réponse à l'après midi — Il est en
 effet venu à 6 h. Delaroche venait de quitter: VAR
 l'hôtel des Réservoirs — On a dû aller le chercher —Je ne À
 sais pas la suite — toujours est-il que ce matin, TA
@@ -2140,7 +2140,7 @@ soir — On annonce une conférence à Londres pour le à Le
 a ais
 
 les cahiers d'Arnold Scherer
-Janvier — Pas d'autres nouvelles — Rien d'impor-
+[p. 72] Janvier — Pas d'autres nouvelles — Rien d'impor-
 Samedi 24 déc. Nouvelles d'une sortie au nord de
 è Paris — Canon assez fort la nuit dernière aujourd'hui
 — De quel côté?
@@ -2165,7 +2165,7 @@ devient grave — On s'attend pour demain à une démis:
 sion collective, le préfet exigeant l'amende de 50 000 fr.
 5 jours, celle de 75 000, si les marchandises
 
-du magesin n'arrivent pas; Peut être après demain, les ne:
+[p. 73] du magesin n'arrivent pas; Peut être après demain, les ne:
 conseillers seront-ils en route pour l'Allemagne..... “ie
 — Interrompu par l'arrestation de d'Alaux — Mardi
 
@@ -2188,7 +2188,7 @@ D'Alaux a été jugé comme prévenu d'espionnage {1
 d'excitation à la guerre de broussailles. Il a été défendu
 
 4 les cahiers d'Arnold Scherer Mans
-par mon père acquitté — Maintenant tout danger
+[p. 74] par mon père acquitté — Maintenant tout danger
 étant passé, je reprends ce journal.
 Que de choses se sont passées depuis le 4 Janvier! Le
 bombardement de Paris, la capitulation, l'armistice,
@@ -2218,7 +2218,7 @@ faite par le général Voigts-Rhetz, le 1% Janvier, au.
 maire prisonnier.
 Depuis, les marchandises sont arrivées
 
-Jeudi 16 février. Je continue mon résumé très rapide À "5
+[p. 75] Jeudi 16 février. Je continue mon résumé très rapide À "5
 des principaux événements depuis le 1° Janvier — Et
 A Versailles, il n'y a rien eu d'important, sauf les
 élections la campagne électorale, menée rondement
@@ -2246,7 +2246,7 @@ voyageurs à pied, hommes femmes, (qquefois une
 ou deux voitures dans le cortège, le sac sur le dos, pal.
 
 È les cahiers d''Arnold Scherer
-des bottes aux pieds, le bâton à la main, qui traversent la ville, escortés de soldats Prussiens, pour
+[p. 76] des bottes aux pieds, le bâton à la main, qui traversent la ville, escortés de soldats Prussiens, pour
 4 s'assurer qu'ils ne séjournent pas dans la ville —
 Il faut que je note ici un fait caractéristique qui s'est
 passé ici vers le commencement de janvier — un vol avait
@@ -2275,7 +2275,7 @@ M. de Hatzfeld partagèrent les bijoux — [du premier
 texte:] Enfin le soldat fut relâché les objets volés
 ne furent jamais rendus.
 
-Demain, je vais à Paris. Je continuerai régulièrt. mon
+[p. 77] Demain, je vais à Paris. Je continuerai régulièrt. mon
 journal à partir de ce moment à
 Vendredi 17 février. Samedi 18 février. 2 jour- À
 nées passées à Paris, surtout avec Henri; rien de bien
@@ -2303,7 +2303,7 @@ ville de Versailles fut requise par le commissaire civil
 de payer les contributions indirectes, soit 150 000 fr. par LA
 mois. — (Elle paie déjà 150 000 environ de contributions De
 directes.) On est allé réclamer; mais il a répondu que
-les journaux le gouvernement de la défense natioles cahiers. d'Arnold Scherer À
+les journaux le gouvernement de la défense natioles cahiers. d'Arnold Scherer [p. 78] À
 nale ayant maintes fois répété que les richesses de la Don
 France étaient inépuisables, on n'avait qu'à s'exécuter.
 à Les nouvelles de Bordeaux nous font voir la paix
@@ -2370,7 +2370,7 @@ On aurait dit que ce repaire d'une famille maudite, ce
 lupanar, cette tanière d'où le bandit son fils sont partis; je
 
 les cahiers d'Arnold Scherer
-pour la guerre, ce palais où a été commis le 18 maire, devait être détruit par l'étranger. Maintenant le
+[p. 80] pour la guerre, ce palais où a été commis le 18 maire, devait être détruit par l'étranger. Maintenant le
 charme est rompu, le feu a tout purifié!
 Du château j'ai été à la Lanterne de Diogène, qui
 n'est plus qu'un tas de pierres. Elle était exposée, d'une
@@ -2398,7 +2398,7 @@ décombres, bordées de grands pans de murs qui
 menacent ruine. Déja qques habitants sont revenus
 : travaillent à déblayer — On entend partout des cris
 
-d'imprécation contre les Prussiens, qui ont brûlé Saint
+[p. 81] d'imprécation contre les Prussiens, qui ont brûlé Saint
 Cloud le lendemain de la convention de Versailles — Dre
 Je suis revenu à Versailles par la route de Ville
 d''Avray
@@ -2423,7 +2423,7 @@ Mardi 14. Arrivée de M. Thiers, à pied, de la « gare des Chantiers à la Pré
 la Préfecture. te
 
 les cahiers d'Arnold Scherer
-Mardi 2 mai. Été à Montretout avec M. Crawford.
+[p. 82] Mardi 2 mai. Été à Montretout avec M. Crawford.
 Vu le duel d'artillerie entre Issy, le point-du-jour, À
 Vanves, d'une part, Bellevue, Breteuil, les
 Moulineaux, Châtillon, d'autre part. Vue admirable.
@@ -2453,7 +2453,7 @@ hi, certaine élégance soigneuse. Sa figure est insignifiante,
 son nez long pointu, ses lèvres un peu pincées. IL à
 ; porte de gros favoris roux entremélés de quelques fils » Ai
 
-blancs: son œil est froid terne. C'est un banquierin but
+[p. 83] blancs: son œil est froid terne. C'est un banquierin but
 telligent, ou peut être un avocat de 3° ordre, en tout
 cas un mari ennuyeux ennuyé. (Hs
 mar s'étend mollement, s'enfonce dans un coin, en je
@@ -2482,7 +2482,7 @@ révolution, ennemi du progrès, ennemi du juste, du
 beau, du vraï, ennemi de la nature, ennemi du corps
 
 les cahiers d''Arnold Scherer
-humain et de la pensée humaine: O prêtre, c'est toi qui
+[p. 84] humain et de la pensée humaine: O prêtre, c'est toi qui
 as fait de nous ce que nous sommes! C'est toi qui as
 distillé dans nos veines ce poison du fanatisme dogmatique. qui a rendu possible un Robespierre! C'est toi
 qui as excité dans le peuple la soif du sang, la faim de
@@ -2502,7 +2502,7 @@ Il faut reconnaître que la guerre a servi à quelque
 chose, puisqu'elle a réveillé chez un homme comme
 Taine la fibre patriotique française, jusqu'alors profondément endormie.
 
-Dimanche 17 décembre 1871 — J'ai vu aujourd'hui 4%
+[p. 85] Dimanche 17 décembre 1871 — J'ai vu aujourd'hui 4%
 Albert Joly, j'ai causé avec lui de Rossel. Tout ce qui
 
 concerne cet homme extraordinaire a trop d'intérêt De
@@ -2535,7 +2535,7 @@ faire fusiller, ainsi que M. Barthélemy Hilaire,
 qu'il voyait souvent, à qui il a dû livrer ces papiers. Je.
 
 les cahiers d'Arnold Scherer pipe
-Joly, après avoir exprimé son étonnement d'une
+[p. 86] Joly, après avoir exprimé son étonnement d'une
 pareille scène, qu'elle attribuait, dit-elle, à la douleur
 1 extrême de cette famille, expliqua comme quoi son mari à
 n'avait entre les mains que des notes de plaidoirie, des;
@@ -2570,7 +2570,7 @@ grissant, lui inoculant sa propre ambition
 mois que je suis en dissentiment avec elle: tandis que
 je n'efforçais de tout assoupir, de tout atténuer. Elle, au
 
-contraire, allait partout, disant les grandes choses que
+[p. 87] contraire, allait partout, disant les grandes choses que
 
 ! son fils ferait quand il serait gracié, comment il réorga- Me
 niserait l'armée, C'est ainsi qu'elle parla à M. Thiers,!VÈQESS
@@ -2613,7 +2613,7 @@ de sa mémoire! — APT
 pas la publier. Il y a là des choses fâcheuses pour lui,
 
 les cahiers d'Arnold Scherer
-que ceux-là seuls qui ont causé avec lui, qui connaissaient l'État de son esprit, peuvent comprendre À
+[p. 88] que ceux-là seuls qui ont causé avec lui, qui connaissaient l'État de son esprit, peuvent comprendre À
 dans leur vrai sens. Quinze jours avant sa mort, sa À
 famille me demanda ce manuscrit, pour le lire. Je le;
 prêtai, il ne m'a point été rendu, il a été, à ce que
@@ -2640,7 +2640,7 @@ ses derniers moments. C'était un homme qui venait de
 communier, de se préparer à la mort, qui voulait être:
 évangélique. Ce n'est pas Rossel.,
 
-Je le questionnai ensuite sur la sincérité du patrio
+[p. 89] Je le questionnai ensuite sur la sincérité du patrio
 
 tisme de Rossel. Il dit qu'il y croyait, sans nier ce qu'il ne.
 y avait en lui de personnel d'ambitieux: « peut être,
@@ -2675,7 +2675,7 @@ avec moi dans des relations amicales, je lui ai toujours
 trouvé une certaine dureté. Ce n'est que le matin de sa
 
 les cahiers d'Arnold Scherer
-4 mort que je l'ai trouvé réellement expansif affectueux À
+4 [p. 90] mort que je l'ai trouvé réellement expansif affectueux À
 [Jamais je ne l'ai vu emporté: froid même quand ses à
 4 paroles étaient empreintes de violence II était entier
 absolu; de plus d'une ambition froide. Ainsi, après sa À
@@ -2706,7 +2706,7 @@ A Rossel. En particulier, je voulus savoir si, selon lui,
 Rossel était républicain avant le dix-huit mars, ou du
 a moins, s'il avait conscience de son républicanisme, si ce
 
-républicanisme, au lieu d'être une cause,n'avait pas été à
+[p. 91] républicanisme, au lieu d'être une cause,n'avait pas été à
 chez lui un résultat. Joly confirma pleinement mes sup- "St à
 À positions. Je lui citai cette phrase tirée des Derniers
 Jours, publiés par Amigues, où Rossel prédit aux républicains qu'ils se repentiront un jour de ne pas avoir
@@ -2736,7 +2736,7 @@ mourir. »
 
 les cahiers d'Arnold Scherer
 
-Académie Française. Élection du décembre
+[p. 92] Académie Française. Élection du décembre
 : 1871. Dans la séance où les titres de M. Littré ont
 ï été discutés, M. Guizot, qui l'avait combattu jadis vivement, l'a défendu, avec assez d'ardeur contre Mgr. Dupanloup. M. Mignet s'est échauffé, a malmené M. de
 à Falloux. Enfin M. Thiers raconte à mon père que l'évêque!
@@ -2766,7 +2766,7 @@ antipathique par nature. Il cite un mot que Victor Hugo
 lui adressa, vers 1850, dans une réunion de la gauche de
 l'assemblée; quelques membres s'étant retirés pour
 
-rédiger un procès-verbal de la réunion, plusieurs projets
+[p. 93] rédiger un procès-verbal de la réunion, plusieurs projets
 de compte-rendu furent examinés. L'un que M. Grévy
 proposait d'adopter, lui paraissait donner assez bien
 l'idée de la séance. « Jeune homme! lui dit Victor Hugo; de
@@ -2797,7 +2797,7 @@ Lundi 4 février 1872. Passé la soirée d'hier, dimanche,
 chez la famille Charton.
 
 PAÉAUEEN les cahiers d'Arnold Scherer
-TE Février 1872. Course à Auteuil à Cloud avec
+TE [p. 94] Février 1872. Course à Auteuil à Cloud avec
 ‘As Mars. 1872. Jeudi 14 mars. Vu la 31° représenta
 SAR froide mais belle intéressante. Geffroy (Salluste) «
 à Sarah-Bernhardt, (la Reine) très-bons — Mélingue,
@@ -2819,7 +2819,7 @@ pendant la guerre — Entendu Rouher, (2 fois) le duc
 : d'Audiffret-Pasquier, Gambetta, le duc de Broglie
 2 mai 72. Gambetta Challemel chez Ordi
 
-Trouville. Sept. 1872. M'y voici encore, toujours
+[p. 95] Trouville. Sept. 1872. M'y voici encore, toujours
 
 pourmasanté. J'ai passé le mois de Juillet à me soigner
 d'une irritation d'entrailles qui m'a considérablement:104
@@ -2910,7 +2910,7 @@ mon enfant! Le matin done, cette canonade, qui a duré
 
 À environ trois heures, et au bruit de laquelle les ambusg
 
-lances ont couru vers le champ de bataille pour ramasser
+[p. 101] lances ont couru vers le champ de bataille pour ramasser
 les blessés. Bersot s'y est joint. On s'est battu depuis
 Vélizy jusque vers Meudon et Clamart. Ça n'a pas été
 une bataille proprement dite, une suite d'engage- RES
@@ -2944,7 +2944,7 @@ là . naturellement pour regarder, et naturellement aussi bien
 des légèretés, des rires, un ignoble empressement: cependant
 _en général une certaine dignité, et et des cœurs gros
 
-AS comme le mien. Il semblait que cela ne finirait jamais; À
+AS [p. 102] comme le mien. Il semblait que cela ne finirait jamais; À
 
 pisse il a bien passé mille hommes; on sentait que c'était …
 tout un peuple qui s'était déversé sur ns, — non pas une
@@ -2980,7 +2980,7 @@ me prévenait de ton départ pour Genève; alors le 7, j'écri
 :4 comprendre que je savais ce départ. Ne comprenant que
 ete À
 
-NE trop bien que la poste prussienne était une sorte de souri- A
+NE [p. 103] trop bien que la poste prussienne était une sorte de souri- A
 cière, je m'en tins là jusqu'au jour où ils annoncèrent que STE
 . Je service était réorganisé, et qu'on pouvait même recevoir des réponses. Je t'écrivis alors le 14 du courant, le
 1 et enfin hier, le 21. Voilà le compte exact; tu verras parlà
@@ -3051,7 +3051,7 @@ Les avait des difficultés, des dangers, on n'est pas libre de refu-
 Le Tu ne peux te faire une idée de la Mairie, envahie
 toute la journée par des militaires qui viennent demander me
 des logements, des vivres, toute espèce de choses. Un jour, De
-er, c'est 180 mille chemises de flanelle, un autre jour 150 tonpeaux de vin, un 3 une contribution de guerre de a
+er, c'est 180 mille chemises de flanelle, un autre jour 150 [p. 105] tonpeaux de vin, un 3 une contribution de guerre de a
 4 400.000 fr. Le conseil a été très digne et ferme, au total, Et
 faisant le nécessaire pour empêcher qu'on ne pillàt les ma-
 b. gasins ou les habitants, refusant net les demandes
@@ -3090,7 +3090,7 @@ correspondant des Débats, et que je connaissais par des
 articles dans la Revue des deux Mondes; très bon enfant,
 pas poseur; il a déjeuné et dîné avec nous. Le 2 Oct.
 
-Charton et Saglio sont partis, ce qui a réduit notre cercle;
+[p. 106] Charton et Saglio sont partis, ce qui a réduit notre cercle;
 Délerot voulait s'en aller aussi, lui avons fait com
 HA: prendre facilement que son devoir était de rester au poste.
 Le pauvre garçon est sans nouvelles des siens, qui sonten
@@ -3128,7 +3128,7 @@ leave! je me hâte de finir. Hier matin grand étonne
 Jean, une belle barbe blanche; il veut m'embrasser, je
 RES l'arrête, je parle de méprise, enfin il est obligé de décliner #4
 
-4 son nom! Il arrive de devant Metz (comme hospitalier), et il
+4 [p. 107] son nom! Il arrive de devant Metz (comme hospitalier), et il
 yretourne demain. C'est lui qui se charge de cette lettre. Il a
 m'indique la voie suivante pour ta réponse: envoie-la à sa À
 femme, Hottinguer, à Belair, en y joignant un motpar
@@ -3162,7 +3162,7 @@ monde à Presinge. Your own he: Y
 Ma chère femme, je veux te donner une idée de nos jour- “AN
 nées; c'est la meilleure manière de te mettre au fait au as
 
-courant de notre genre de vie. J'ai insisté pour qu'A* se
+[p. 108] courant de notre genre de vie. J'ai insisté pour qu'A* se
 He, levàät un peu de bonne heure; il se lève donc vers 7 h. et
 1 commence tantôt par sa toilette, tantôt par ses lectures.
 Moi, qui veille assez souvent et assez longtemps pour fiter de la chaleur du feu et de la clarté de la lampe, je ne
@@ -3200,7 +3200,7 @@ travail; A‘, sur mon conseil, s'occupe avec beaucoup de
 suite et de zèle d'un travail sur la décentralisation: il a
 déjà fait beaucoup de lectures, et il va se mettre un de ces
 
-jours à la rédaction. Il prendra ensuite un autre sujet. Er.
+[p. 109] jours à la rédaction. Il prendra ensuite un autre sujet. Er.
 Je suis très content de lui, après avoir eu un moment à
 de grande sollicitude: je craignais qu'il ne perdit tout à
 fait le goût et l'habitude du travail, qu'il ne sût plus rien
@@ -3239,7 +3239,7 @@ pauvre D'Alaux, qui est ici sans ressources, dans une misé- À
 rable chambre d'auberge, ne pouvant rentrer à Paris, et à
 qui un bon dîner et un bon feu font grand plaisir. Le lundi,
 
-dînons de fondation chez Bersot avec Délerot, et le vendredi -
+[p. 110] dînons de fondation chez Bersot avec Délerot, et le vendredi -
 De ces deux diînent chez nous. Puis il y a des extras; ainsi
 3 mercredi dernier Bersot, Délerot et d'Alaux se rencontrèrent
 ici je leur donnai une tasse de thé. Il s'y trouva aussi un
@@ -3274,7 +3274,7 @@ Arnold en lui disant que je compte devenir un Cinceinnatus, que la blouse et les
 me taquine souvent, ce garçon; je lui dis alors que je
 técrirai tout. Je lui ai trouvé un nom: je l'appelle mon
 
-Ê Jeudi, 17. — Je continue, quoique je ne doive pas avoir
+Ê [p. 111] Jeudi, 17. — Je continue, quoique je ne doive pas avoir
 d'occasion de quelque temps. Mac Lean qui me les fournit
 ou me les indique, est parti pour Orléans où il veut voir
 5 de près les événements militaires. On n'a pas idée de ces à.
@@ -3312,7 +3312,7 @@ viande commence à manquer, les munitions même, s'il faut
 en croire un avis d'après lequel on recueille le salpêtre sur:
 les murs des caves. J'ai été appelé l'autre jour chez le commissaire de police prussien par suite d'une plainte de à
 
-À Georges qui, furieux d'avoir été mis à la porte, avait voulu -
+[p. 112] À Georges qui, furieux d'avoir été mis à la porte, avait voulu -
 se venger, prétendant que je l'avais appelé chien de Prussien,
 cb) et réclamant huit jours de gages, sous prétexte que je l'avais Br.
 renvoyé sans délai. J'ai expliqué quel était ledit Georges, et

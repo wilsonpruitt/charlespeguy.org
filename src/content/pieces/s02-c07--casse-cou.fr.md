@@ -248,7 +248,7 @@ ceux qui sont employeurs de salariés; c'est aux budgets
 actuels de l'assistance de fournir les fonds nécessaires, et
 l'État de compléter annuellement tout ce qui peut manquer
 septième cahier de la deuxième série
-pour le fonctionnement de l'assurance et son développement.
+[p. 8] pour le fonctionnement de l'assurance et son développement.
 « Dans l'égalité de fait de la société socialiste, l'assurance disparaîtra à son tour dans les formes plus hautes
 des institutions de solidarité, comme aujourd'hui elle doit,
 absorber et transformer les institutions vieillies de l'assistance et les essais partiels et incomplets d'assurance. La
@@ -280,7 +280,7 @@ question de la propriété individuelle ou agricole comme
 dans la question de l'assistance et de l'assurance, les étapes
 que le prolétariat devra franchir. Ce sera l'objet du programme d'action que tracera le Parti unifié.
 
-Enfin, il faut qu'à cette action évolutive et de transition, il faut qu'à cette société de transition corresponde un
+[p. 9] Enfin, il faut qu'à cette action évolutive et de transition, il faut qu'à cette société de transition corresponde un
 organe législatif et gouvernemental approprié. Évidemment,
 
 puisque le citoyen Vaillant nous propose cette marche par
@@ -318,7 +318,7 @@ militaires qui haïssent le général André, et aussi les affa-
 
 à més de servitude cosaque. Il a tout cela contre lui, et il
 dure. C'est le signe qu'avec un nouvel effort de la démoseptième cahier de la deuxième série
-‘cratie et avec une organisation plus puissante du prolétariat, des gouvernements de gauche, mais plus hardis et plus
+[p. 10] ‘cratie et avec une organisation plus puissante du prolétariat, des gouvernements de gauche, mais plus hardis et plus
 agissants, seront possibles. Je m'étonne qu'après le règne
 presque continu des Périer, des Ribot, des Dupuy, des
 Méline et des Cavaignac on paraisse faire de ce symptôme
@@ -351,7 +351,7 @@ aînés nous accusent formellement d'intrigue ambitieuse, et
 nos cadets nous accusent presque de « crétinisme avec
 définition doctrinaire, je le veux bien, et atténuante. Nous
 
-sommes dans une ruelle étroite, et des deux toits opposés,
+[p. 11] sommes dans une ruelle étroite, et des deux toits opposés,
 il pleut également sur nous. Vienne enfin le beau soleil de
 Vunité socialiste pour nous sécher un peu!
 
@@ -393,7 +393,7 @@ dans l'article que je vous ai reproduit où commence et
 où finit ce qui est mis pour faire plaisir à Vaillant et
 
 septième cahier de la deuxième série
-ce qui est mis parce que c'est la vérité, ou du moins
+[p. 12] ce qui est mis parce que c'est la vérité, ou du moins
 parce que vous croyez que c'est la vérité.
 
 Vous avez tort de vouloir plaire ainsi au citoyen Vaillant. On ne doit jamais vouloir plaire par des compliments mondains. Cette complaisance n'est pas seulement insincère et injuste. Elle est vaine. Elle ne sert
@@ -423,7 +423,7 @@ mentez, pour l'unité socialiste. Vous savez bien que le
 vieux conspirateur blanquiste romantique jouit dans
 les dissentiments, les querelles et les combinaisons.
 
-Vous savez quel jeu inquiétant il joue, allant de la
+[p. 13] Vous savez quel jeu inquiétant il joue, allant de la
 brutalité guesdiste sectaire à la fausse universalité du
 Comité général, demeurant au Congrès pour y faire le
 jeu de ceux qui avaient quitté le Congrès. Vous savez
@@ -448,7 +448,7 @@ continu de révolution. Mais vous, citoyen Jaurès, en
 parlant ainsi, par quoi donc animez-vous la classe
 ouvrière? et comment traitez-vous le peuple?
 Vous traitez le peuple en enfant qu'il faut encouseptième cahier de la deuxième série
-rager, par le mensonge au besoin et par l'illusion.
+[p. 14] rager, par le mensonge au besoin et par l'illusion.
 Nous demandons pour nous peuple un enseignement
 sérieux. Pas un professeur de philosophie, respectant
 ses élèves, n'oserait leur tenir le langage que vous tenez
@@ -472,7 +472,7 @@ quand il dit: Je suis athée, cela veut dire en gros qu'il
 a envie d'embêter les curés. Je ne vois pas quel avantage nous aurions, ni quel intérêt, à imiter les vieuxbourgeois dans ce qu'ils ont de grossier et d'inculte, à
 imiter les vieux-radicaux dans leurs infirmités mentales, ou morales.
 
-On n'a d'ailleurs assuré que le citoyen Vaillant n'entendait pas son matérialisme et son athéisme au sens
+[p. 15] On n'a d'ailleurs assuré que le citoyen Vaillant n'entendait pas son matérialisme et son athéisme au sens
 grossièrement vieux-bourgeois, mais en un sens philosophique. Ou plutôt en un sens pseudo-philosophique.
 C'est-à-dire non pas au sens où les entendrait un véritable philosophe, mais au sens où les retiendrait un bon
 ï cuistre de philosophie dont la mémoire inévitable serait
@@ -500,7 +500,7 @@ toute seule. Nous avons de la matière une idée plus,
 confuse encore et moins utilisable que celle que nous
 
 septième cahier de la deuxième série
-avons de l'esprit. Placé devant cette idée assez inutile,
+[p. 16] avons de l'esprit. Placé devant cette idée assez inutile,
 ou bien le matérialiste y réduira brutalement Funivers
 des idées: ce sera pour ainsi dire un coup d'État métaphysique, puisque le matérialiste ne pourra effectuer
 la réduction demandée qu'en niant arbitrairement les
@@ -527,7 +527,7 @@ traduction la plus populaire, et dans la langue de la
 philosophie française la plus exacte, vous sautez rapidement du matérialisme, qui est un monisme, au monisme
 en général. Cet empiétement n'est pas plus justifié que
 
-celui qui consisterait à sauter du monisme spiritualiste
+[p. 17] celui qui consisterait à sauter du monisme spiritualiste
 au monisme en général.
 Pareillement l'athéisme est une métaphysique et
 une théologie. autant nous entendons ce que nous
@@ -553,7 +553,7 @@ jusqu'où leur philosophie a-t-elle été allemande, ou hui maine, ou scolaire, 
 pourquoi voulez-vous attribuer Spinosa, juif portugais d'Amsterdam, à la famille allemande? Est-ce de
 
 septième cahier de la deuxième série
-la politesse internationale? Ne soyons pas Allemands:
+[p. 18] la politesse internationale? Ne soyons pas Allemands:
 Ne soyons pas nationalistes allemands. Ne soyons pas
 non plus nationalistes français. Soyons exactement internationalistes, c'est-à-dire français devenus internationalistes.
 Après Spinosa, Fichte, Hegel et Feuerbach, et en leur
@@ -580,7 +580,7 @@ ne sais quelle prolongation pratique, elle devient singulièrement dangereuse.
 
 De ce que les bourgeois de Calais et leurs ouvriers
 
-appartiennent au même système matériel, et, en un
+[p. 19] appartiennent au même système matériel, et, en un
 sens, au même système mental, et, quelque peu, au
 même système moral si vous concluez, comme il semble, à je ne sais quelle résignation métaphysique; de ce
 que l'injuste et le juste, le faux et le vrai appartiennent,
@@ -603,7 +603,7 @@ chrétien, tout puissant, créateur du ciel et de la terre et
 souverain seigneur de toutes choses. Inversement un
 certain monisme laïque emporte une institution de Providence laïque. Or ne croyez pas que nous ayons reS noncé à l'hypothèse de la Providence religieuse pour
 substituer l'hypothèse de la Providence laïque, du moseptième cahier de la deuxième série
-nisme optimiste, ou de l'optimisme moniste. Vous savez
+[p. 20] nisme optimiste, ou de l'optimisme moniste. Vous savez
 pour quelles raisons. Permettez-moi de vous les rappeler à mesure que je relis le texte que vous nous avez
 proposé.
 
@@ -639,7 +639,7 @@ que la dualité ou la pluralité compête nécessairement
 la tyrannie de l'un des deux ou de l'un des plusieurs?
 Cela est vrai si l'un des deux est tyrannique et le
 
-deuxième servile, mais cela n'est pas vrai si le premier
+[p. 21] deuxième servile, mais cela n'est pas vrai si le premier
 a la modestie et le deuxième la fierté de l'homme libre.
 Je me permets de faire intervenir l'homme libre dans
 ces discussions métaphysiques parce qu'il devient évident ici que vos préoccupations métaphysiques sont
@@ -668,7 +668,7 @@ oublié. Demain Jaurès n'y pensera plus, et ses lecteurs
 encore moins. — Je crois au contraire, je vous fais
 
 septième cahier de la deuxième série
-l'honneur de croire que cet article travaillé vous exprime profondément, exprime, sincèrement en ces passages, les arrière-pensées, les arrière-idées qui depuis
+[p. 22] l'honneur de croire que cet article travaillé vous exprime profondément, exprime, sincèrement en ces passages, les arrière-pensées, les arrière-idées qui depuis
 longtemps commandent votre politique et toute votre
 action. Je crois que vous êtes profondément moniste en
 métaphysique et profondément unitaire en politique.
@@ -698,7 +698,7 @@ et le spiritualisme ont soumis le monde à la tyrannie de
 . Dieu. Le dualisme engendre donc oppression et terreur.
 quence. Il paraît plutôt que c'est encore un besoin
 
-mystique de monisme religieux qui a poussé les chrétiens à ramasser en l'unité d'un Dieu créateur l'indéfinie
+[p. 23] mystique de monisme religieux qui a poussé les chrétiens à ramasser en l'unité d'un Dieu créateur l'indéfinie
 variété des créatures. Il n'y aurait donc pas à dire que
 le dualisme livre le monde à la tyrannie de Dieu, le
 corps à la tyrannie de l'âme; il n'y aurait pas à dire
@@ -732,7 +732,7 @@ de votre unité métaphysique. Par une remarquable
 analogie, en vous la franchise, la droiture philosophique
 
 septième cahier de la deuxième série
-chancelle devant le monisme ainsi que la droiture politique a chancelé devant l'unité. Sitous les phénomènes et
+[p. 24] chancelle devant le monisme ainsi que la droiture politique a chancelé devant l'unité. Sitous les phénomènes et
 tous les êtres sont les manifestations infiniment variées
 d'une méme force ou d'une méme idée, aucun ne peut
 prétendre à opprimer les autres. On serait aussi fondé
@@ -762,7 +762,7 @@ mouvante unité. Si vous laissez à la multiplicité des
 surérogatoire et encombrante. Une libre et croissante
 harmonie peut se passer, doit se passer d'une supérieure unité, si mouvante et immense que l'on distende -
 cette unité. Si vous laissez vraiment à la multiplicité
-toute sa variété libre, il n'y a aucun avantage à garder
+[p. 25] toute sa variété libre, il n'y a aucun avantage à garder
 quelque part, sous le nom d'unité, je ne sais quelle
 survivance d'un Dieu que nous avons renoncé. Quelle
 est la nature de cette force une qui enveloppe à la
@@ -792,7 +792,7 @@ dire en honnête homme, parmi la variété des phénomènes, parmi la variété 
 variété des hommes. Je connais Pierre et je connais
 
 septième cahier de la deuxième série
-Paul, et je n'éprouve aucunement le besoin que Pierre
+[p. 26] Paul, et je n'éprouve aucunement le besoin que Pierre
 soit Paul ou que Paul soit Pierre ou que Pierre et Paul
 soientun Tiers supérieur. Pierre est Pierre. Paul est
 Paul. Jaurès est Jaurès. Vaillant est Vaillant. Je sais ce
@@ -821,7 +821,7 @@ variées que les santés. Quand les hommes se libèrent,
 quand les esclaves serévoltent, quand les malades guérissent, bien loin qu'ils avancent dans je ne sais quelle
 unité, ils avancent en variations croissantes. Les élèves
 
-l'école ou au catéchisme sont beaucoup plus près de
+[p. 27] l'école ou au catéchisme sont beaucoup plus près de
 
 l'unité. L'adolescence n'est pas seulement de la crois418 sance en âge et en grandeur et en sagesse: elle est
 avant tout la croissance en variété. Les ouvriers écrasés
@@ -854,7 +854,7 @@ demeuré le même aussi aux mêmes égards, l'autorité
 Nous touchons au point où le danger de votre invenee:
 
 septième cahier de la deuxième série
-tion prend définitivement corps. À vos yeux l'heure
+[p. 28] tion prend définitivement corps. À vos yeux l'heure
 approche où le prolétariat socialiste et révolutionnaire
 devra s'approprier une doctrine organisée de l'univers
 et de la vie. Non, citoyen. L'heure approche où le prolétariat socialiste et révolutionnaire devra s'approprier
@@ -883,7 +883,7 @@ révolutionnaires, mais surtout avait commencé après
 une insuflisante ou mauvaise préparation révolutionnaire. Cela me diminue considérablement la valeur de
 la grande Encyclopédie. Non pas que je ne reconnaisse
 
-et n'admire la grandeur de cet effort. Plus que personne
+[p. 29] et n'admire la grandeur de cet effort. Plus que personne
 je respecte les précurseurs. Mais, justement parce
 qu'ils furent nos précurseurs, il est probable que nous
 les avons dépassés. Les mépriser serait d'une imbécile
@@ -914,7 +914,7 @@ sur laquelle je reviendrai.
 Je me permets d'arrêter sur ces lignes l'attention des
 
 septième cahier de la deuxième série
-censeurs. Pourquoi vous arrêter, m'a-t-on dit, à ces
+[p. 30] censeurs. Pourquoi vous arrêter, m'a-t-on dit, à ces
 projets en l'air. Je réponds qu'ils sont sérieux, qu'ils
 vous tiennent à cœur, qu'ils sont dans le sens de toute
 une école en formation, qu'ils ont déjà reçu un commencement d'exécution. Quand on se permit d'intituler histoire socialiste une histoire contemporaine où devaient
@@ -940,7 +940,7 @@ grands philosophes aimaïient leur liberté. C'est même
 un peu pour cela qu'ils furent de grands philosophes.
 Soyez assuré que s'ils vivaient parmi nous les cinq ou
 
-six que vous avez nommés ne tiendraient nullement des
+[p. 31] six que vous avez nommés ne tiendraient nullement des
 congrès pour instituer le grand parti de l'unité philoso_, phique. Mais ils vivraient librement, — et sans doute
 ‘FA séparément, — leur vie. Librement, — et sans doute
 séparément, — ils feraient leur métaphysique ou leur
@@ -967,7 +967,7 @@ soit un mouvement linéaire pour qu'il soit un mou-
 à vement unitaire, la ligne étant une. Il vous plaît de
 situer les grands philosophes et les grands savants à la
 queue leu leu comme les petits enfants des écoles.
-vous plaît de vous représenter et de nous représenter
+[p. 32] vous plaît de vous représenter et de nous représenter
 les grands cœurs et les grands esprits comme attachés
 à réaliser un progrès continu de la pensée humaine où
 chacun serait le continuateur du précédent et le prédécesseur exact d'un nouveau continuateur. Cette imagi-!
@@ -991,7 +991,7 @@ grands philosophes n'ont pas pensé à continuer et
 compléter leurs prédécesseurs, mais bien plutôt à les
 rafraîchir et à les renouveler. Ils n'ont pas pensé à se
 faire continuer et compléter par leurs successeurs, mais
-ou bien ils croyaient sincèrement tenir la vérité définitive, au moins essentielle, ou bien ils pensaient, ils
+ou bien ils croyaient sincèrement tenir la vérité [p. 33] définitive, au moins essentielle, ou bien ils pensaient, ils
 comptaient que les successeurs les traiteraient comme
 ils avaient traité eux-mêmes les prédécesseurs, ils
 comptaient qu'on les renouvellerait et qu'on les rafraichirait. Vous eussiez sans doute surpris un homme
@@ -1019,7 +1019,7 @@ attentive analyse laisse voir que l'interprétation et la
 pénétration font partie des faits mêmes, qu'en un
 
 septième cahier de la deuxième série
-tain sens nous faisons les faits. A plus forte raison la
+[p. 34] tain sens nous faisons les faits. A plus forte raison la
 philosophie avance-t-elle souvent par sursauts. Le véritable philosophe remet à chaque instant tout en question, ou du moins, si une entière instabilité est intenable,
 au seuil de sa méthode, au seuil de son enquête, au seuil
 de son œuvre, au seuil de sa vie enfin, au seuil d'un tra:
@@ -1043,7 +1043,7 @@ ou pour une amitié, pour une charité, pour une solidarité, remis tout en caus
 Malheureux et peu révolutionnaire.
 Car c'est ici que vous jouez de male chance: les formes de la pensée, les formes de l'action que vous éliminez en accordant je ne sais quel monopole à quelle unité
 
-de la pensée humaine sont justement celles qui sont
+[p. 35] de la pensée humaine sont justement celles qui sont
 
 exactement révolutionnaires. La science n'est pas révolutionnaire. Quand Zola répète que la science est révolutionnaire, il entend par là qu'elle fournit aux
 révolutionnaires les moyens les plus puissants de la
@@ -1073,7 +1073,7 @@ de voir comme le véritable savant est baigné d'art,
 comme les mathématiques sont harmonieuses, plastiques, intuitives, comme l'histoire naturelle suppose de
 
 septième cahier de la deuxième série
-la souplesse et de la mobilité, comme en toute science
+[p. 36] la souplesse et de la mobilité, comme en toute science
 les découvertes, les inventions et le jeu des hypothèses
 demande la fraîcheur, la nouveauté, le renouvellement,
 le rafraîchissement, — et ce fécond irrespect de la continuité, de l'unité de la pensée humaine que nous nommerons proprement le sentiment révolutionnaire.
@@ -1101,7 +1101,7 @@ soit un véritable savant. On est tout surpris qu'il ait
 cette souplesse et cette mobilité. Ces hommes sont toujours prêts à douter de tout ce qu'ils ont fait, pourvu
 qu'on leur démontre que cela est douteux. Ils accueiïlleront toujours l'hypothèse nouvelle, pourvu qu'elle soit
 plus probable, eux-mêmes ils propageront l'idée nouvelle, pourvu qu'elle soit ou leur semble juste, quand
-même leurs trente ans de laboratoire en seraient inutilisés, quand même l'unité de leur vie en serait rompue.
+même leurs trente ans de laboratoire en seraient [p. 37] inutilisés, quand même l'unité de leur vie en serait rompue.
 C'est en cela qu'ils sont profondément révolutionnaires.
 C'est pour cela que dans la vie publique ils donnent
 quand ils s'y mettent l'action profondément révolutionnaire que vous connaissez. Ils préfèrent la vérité
@@ -1128,7 +1128,7 @@ plutôt une machine de guerre, lourde et redoutable? Je
 n'ai jamais lu l'Encyclopédie. Mais j'ai entendu attentivement sur l'Encyclopédie les leçons soignées d'un
 
 septième cahier de la deuxième série
-maître consciencieux. L'impression qui en ressortait
+[p. 38] maître consciencieux. L'impression qui en ressortait
 n'était pas que ce dictionnaire d'articles fût un monument universel du savoir humain, de la pensée ou de la
 
 philosophie. J'ai lu le discours préliminaire: c'est la
@@ -1155,7 +1155,7 @@ l'abbé Denis. — Notre tactique envers les cléricaux
 C'est encore la question de la liberté de l'enseignement
 que M. Deherme et son nouveau collaborateur, l'abbé
 
-Denis, viennent de poser à la Coopération des idées. Nos
+[p. 39] Denis, viennent de poser à la Coopération des idées. Nos
 camarades du faubourg Antoine se sont chargés de la
 résoudre avec autant de simplicité que de promptitude:ils
 ont mis le « curé » à la porte.
@@ -1192,7 +1192,7 @@ Il ne faut pas, en effet, que sous couleur de libéralisme,
 les cléricaux se paient notre tête, — füt-ce au prix de quelques actions d'un futur palais du peuple. Le prêtre qui nous
 
 septième cahier de la deuxième série
-fait des avances nous invite à méditer la déclaration cynique de Veuillot: « Nous leur demandons la liberté parce
+[p. 40] fait des avances nous invite à méditer la déclaration cynique de Veuillot: « Nous leur demandons la liberté parce
 qu'elle est dans leurs principes; nous la leur refusons, parce
 qu'elle n'est pas dans les nôtres. » Puisque nous sommes
 prévenus, tàächons de ne pas être dupes. Si cette phrase
@@ -1228,7 +1228,7 @@ Mais nous autres, nous sommes d'esprit plus large et plus
 généreux: nous consentons à vous écouter. Reconnaissez
 de bonne grâce que c'est nous qui mettons en pratique le
 
-précepte de votre Christ: C'est nous qui rendons le bien
+[p. 41] précepte de votre Christ: C'est nous qui rendons le bien
 pour le mal ».
 
 N'est-ce pas là ce qu'a voulu Deherme? Je suppose que
@@ -1264,7 +1264,7 @@ UNIVERSITAIRE
 Je ne veux pas traiter incidemment l'incident Deherme. Je crois que cette affaire, oubliée aujourd'hui,
 
 septième cahier de la deuxième série
-mais qui reviendra sous quelque forme, reste moralement la plus grave et la principale de toute cette
+[p. 42] mais qui reviendra sous quelque forme, reste moralement la plus grave et la principale de toute cette
 année. Je ne connais pas Deherme. Je ne connais pas
 bien son affaire. Je me renseignerai là-dessus. Mais j'attire l'attention des honnêtes gens, de vous, de lUniversitaire, qui est un honnète homme, sur le ton de
 cet article. Écrit par un polémiste, il serait inquiétant,
@@ -1291,7 +1291,7 @@ du 120 court, fut-il plus coupable en vérité que ce maître de
 conférences à l'École normale et au Vatican, qui prétend
 livrer à l'Eglise l'âme de la jeunesse française?
 
-Je vous le demande Jaurès, vous qui avez des premiers mesuré pour nous le crime d'Esterhazy, admettezvous que la trahison de M. Ferdinand Brunetière soit
+[p. 43] Je vous le demande Jaurès, vous qui avez des premiers mesuré pour nous le crime d'Esterhazy, admettezvous que la trahison de M. Ferdinand Brunetière soit
 identique à la trahison du commandant comte? Si,
 comme je le crois, l'universitaire est sérieux, si vraiment
 le crime de M. Brunetière est comme le crime de
@@ -1326,7 +1326,7 @@ trouvent, comme par hasard, affublés d'une soutane. Que
 Vapparition d'une soutane excite dans le village, comme
 
 septième cahier de la deuxième série
-par enchantement, les hurlements des chiens et les huées
+[p. 44] par enchantement, les hurlements des chiens et les huées
 des galopins.
 
 Les juristes les plus exigeants seront satisfaits, et le maire
@@ -1358,7 +1358,7 @@ le ministre aux juges d'Esterhazy, n'aura pas fait la preuve
 et recevra peut-être bien un an de prison. Puisque nous
 nous défions, par expérience, du jury possible à Paris
 
-même, nous devons tenir pour possible une année de prison
+[p. 45] même, nous devons tenir pour possible une année de prison
 à Joseph Reinach. Avons-nous le droit, non de laisser accomplir, mais de faire accomplir le sacrifice qu'offrent ces
 
 hommes à notre cause?
@@ -1394,7 +1394,7 @@ une peine plus redoutable qu'aucun code ne pourrait lui en
 infliger? Avez-vous déjà rencontré cet homme, dans une
 
 septième cahier de la deuxième série
-rue, l'œil fuyant et malgré tout inquiet, le dandinement de
+[p. 46] rue, l'œil fuyant et malgré tout inquiet, le dandinement de
 la démarche trop « crâne » pour n'être pas affecté?
 Cet homme, je vous le dis, a peur de se sentir reconnu, reconnu de ces passants, de ces enfants qu'il ne connaît nine
 ù reconnaît, lui, — et qui ont la conscience tranquille. Nous,
@@ -1423,7 +1423,7 @@ Je ne m'attarde pas à vous commenter cette note.
 Vous savez encore lire. Je vous l'ai reproduite parce
 qu'elle représente exactement la mentalité de vos prochains encyclopédistes. L'auteur est un homme imporL
 
-tant, le plus important de vos jeunes encyclopédiques.
+[p. 47] tant, le plus important de vos jeunes encyclopédiques.
 Il est agrégé de philosophie. Reçu premier, je crois.
 Il est l'un des quatre auteurs de l'histoire des variations
 de l'État-Major. y aurait à écrire une lamentable
@@ -1454,7 +1454,7 @@ les députés représentent assez exactement le simplisme des
 
 septième cahier de la deuxième série
 
-Que nous en ayons regret ou non, il ne dépend pas de
+[p. 48] Que nous en ayons regret ou non, il ne dépend pas de
 M. Waldeck-Rousseau que la volonté démocratique, dont,
 en cette affaire, il tire sa force et son élan, soit soucieuse
 et ravie de fonder une belle construction juridique. Là n'est

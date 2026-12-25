@@ -47,7 +47,7 @@ Voici d’abord les faits réels, tels qu’ils ont été établis et que je dé
 
 Un ou plusieurs subordonnés s’avisèrent de perfectionner cette méthode. Ils la systématisèrent. Voyant assez naïvement dans la franc-maçonnerie une puissance républicaine de premier ordre, ils s’adressèrent à ses chefs en les priant de faire dans les loges une enquête sur le républicanisme des officiers de la République.
 
-A tort ou à raison les grands chefs crurent devoir se livrer à cette enquête. En posant des questions aux maçons leurs correspondants, ils ne leur dirent pas — et ils ne pouvaient pas leur dire, puisqu’il n’en était rien — qu’il s’agissait de dresser un état, une fiche officielle de laquelle et de laquelle seule dépendît l’avancement de l’officier. C’était un document privé, destiné à renseigner des particuliers, probablement sur l’aptitude de postulants éventuels à la maçonnerie.
+A tort ou à raison les grands chefs crurent devoir se livrer à cette enquête. En posant des questions aux maçons leurs correspondants, ils ne leur dirent pas — et ils ne pouvaient pas leur dire, puisqu’il n’en était rien — qu’il s’agissait de dresser un état, une fiche officielle de laquelle et de laquelle seule dépendît l’avancement de l’officier. C’était un document privé, destiné à renseigner des particuliers, [p. 8] probablement sur l’aptitude de postulants éventuels à la maçonnerie.
 
 Donc, du côté du ministre, nulle idée soit de dresser un questionnaire officiel à la maçonnerie, soit de l’interroger seule, soit, et surtout, de s’en tenir à ses renseignements sans enquête ultérieure. Et du côté des correspondants, nulle idée de dresser un état officiel, des avancements des officiers, mais libre communication d’un ami politique à un ami politique sur les sentiments et la conduite des dépositaires de la force publique. Et la preuve qu’il en est tenu par le ministre comme je viens de le dire, c’est l’établissement par lui — en dehors des notes hiérarchiques justement suspectes — en dehors de l’extrait des notes maçonniques, de fiches spéciales représentant le résultat de l’enquête et constituant, dans plus de neuf cas sur dix à la promotion d’officiers précisément visés par les communications malveillantes ainsi reçues.
 
@@ -55,7 +55,7 @@ Tout le mal est venu de l’excès d’esprit administratif d’un fonctionnaire
 
 Les nationalistes ont acquis ces pièces. Ils ont feint de croire qu’il y avait là le dossier monstrueux d’une inquisition maçonnique. Ils l’ont fait croire à quelques esprits droits. D’autres l’ont accepté d’autant plus facilement qu’ayant eu un mot ni un geste pour protester contre les pires scélératesses de l’affaire, ils avaient économisé un fond de vertu pour s’en servir, à l’occasion, contre la République.
 
-Le parti républicain lui-même — je ne parle pas de la petite troupe de ceux qui lui ont faussé compagnie il y a déjà quelque temps — s’est ému. Et j’ose dire que cette émotion sincère fait son sens critique. Il pense — et il a raison de penser — qu’un gouvernement républicain ne doit pas être soupçonné de procédés que ne sauraient répudier les régimes de compression. Il a tort toutefois d’oublier que l’ennemi connaît cette disposition, qu’il connaît aussi une certaine tendance à la panique qu’il a vu fonctionner — et il y a un siècle sous la grande Révolution et depuis lors au temps de Panama — cette effroyable machine de suspicion, cette guillotine sèche — et qu’il sait tout le parti qu’il en peut tirer pour déshonorer, pour affaiblir, pour décapiter le parti républicain ou la démocratie.
+Le parti républicain lui-même — je ne parle pas de la [p. 9] petite troupe de ceux qui lui ont faussé compagnie il y a déjà quelque temps — s’est ému. Et j’ose dire que cette émotion sincère fait son sens critique. Il pense — et il a raison de penser — qu’un gouvernement républicain ne doit pas être soupçonné de procédés que ne sauraient répudier les régimes de compression. Il a tort toutefois d’oublier que l’ennemi connaît cette disposition, qu’il connaît aussi une certaine tendance à la panique qu’il a vu fonctionner — et il y a un siècle sous la grande Révolution et depuis lors au temps de Panama — cette effroyable machine de suspicion, cette guillotine sèche — et qu’il sait tout le parti qu’il en peut tirer pour déshonorer, pour affaiblir, pour décapiter le parti républicain ou la démocratie.
 
 Et c’est bien ce qui est advenu. Sous prétexte de demeurer fidèle aux purs ou parmi les purs — consciemment ou non — le jeu des prétoriens. Sous couleur d’amputer du Gouvernement un membre mortifié, on a commis l’injustice de prendre un bouc émissaire, on a nommé un nouveau ministre dans des conditions qui pourraient faire de lui, s’il ne réagit pas énergiquement, l’esclave — malgré lui — des nationalistes, et l’otage de la petite vertu.
 
@@ -63,7 +63,7 @@ Sous prétexte de purifier l’armée d’une délation qui n’a jamais cessé 
 
 Ce n’est pas seulement dans l’armée que se produit le funeste contre-coup de cet accès de vertu à faux. L’Université a dû elle aussi en pâtir. Sous l’interpellation outrageante d’un député nationaliste, M. Chaumié, après une enquête de la légalité ont été violées, vient de frapper un professeur, coupable d’avoir fait son devoir de maître, d’une peine arbitraire pour des motifs dérisoires.
 
-Des crises de conscience nationale ne portent pas de ces fruits pourris. Tels n’ont pas été ceux de notre campagne pour le Droit et la Vérité : on y a souffert, il y a eu des victimes, des héros, des martyrs même; ce n’est pas la République, ce n’est pas la justice, ce n’est pas la liberté sacrée de l’esprit qui en a souffert.
+[p. 10] Des crises de conscience nationale ne portent pas de ces fruits pourris. Tels n’ont pas été ceux de notre campagne pour le Droit et la Vérité : on y a souffert, il y a eu des victimes, des héros, des martyrs même; ce n’est pas la République, ce n’est pas la justice, ce n’est pas la liberté sacrée de l’esprit qui en a souffert.
 
 Aussi suis-je convaincu, mon cher collègue, que tous ceux qui, comme vous, sont fidèles à l’inspiration généreuse de nos débuts, tous ceux qui ont gardé au cœur la flamme vivante de l’idéal, tous ceux qui ont vu dans l’Affaire comme le point de départ d’une vie nouvelle, de plus viriles résolutions, d’un concept plus large des devoirs civiques pour eux et pour la France, se féliciteront avec nous de ce que la Ligue ne se soit pas laissé entraîner par un premier mouvement à prêter les mains au trop habile complot du grand parti des faussaires, des délateurs et des acheteurs de papiers volés et de ce qu’elle se réserve de choisir son heure, ses raisons et ses alliés pour défendre la cause à laquelle elle tient plus que jamais de la suppression des notes secrètes.
 
@@ -81,7 +81,7 @@ Montpellier, 7 novembre, 1904.
 
 Monsieur le Président,
 
-Une grave question de moralité politique, une de celles pour la discussion desquelles la Ligue des Droits de l’Homme a été en grande partie fondée, vient d’être posée devant le pays. Il me paraît impossible que la Ligue s’en désintéresse, impossible qu’elle ne dise pas nettement si oui ou non l’organisation de la délation dans l’armée par une association quelconque dans un but politique, et l’utilisation par le gouvernement des renseignements ainsi obtenus, sont conformes à la tradition et au programme du parti républicain.
+Une grave question de moralité politique, une de celles pour la discussion desquelles la Ligue des Droits de l’Homme a été en grande partie fondée, vient d’être posée devant le pays. Il me paraît impossible que la Ligue s’en désintéresse, impossible qu’elle ne dise pas nettement si oui ou [p. 11] non l’organisation de la délation dans l’armée par une association quelconque dans un but politique, et l’utilisation par le gouvernement des renseignements ainsi obtenus, sont conformes à la tradition et au programme du parti républicain.
 
 Je ne suis pas de ceux, qui pensent, pour employer le charmant euphémisme de M. Ribot, que si des « flottements » se sont, il y a quelques années, produits dans l’armée, ces « flottements » ont depuis longtemps disparu. Il faudrait être aveugle pour refuser de voir autour de nous les preuves de leur persistance. Le devoir impérieux du gouvernement est donc de se renseigner sur la fidélité politique des hommes auxquels il confie la force armée. La vigueur avec laquelle jusqu’ici, le général André s’est consacré à cette tâche, mérite qu’on l’approuve et qu’on le remercie. Ni sa politique générale ni celle du ministère, dont il fait partie ne sont donc en cause ici.
 
@@ -89,7 +89,7 @@ Mais est-il admissible que l’on confie aux camarades, c’est-à-dire aux conc
 
 Ce que valent de pareils indicateurs, nous le voyons par l’exemple de M. Bidegain lui-même, qui, habitué à encourager la délation, a fini par trahir à son tour.
 
-Encore une fois, Monsieur le Président, il me paraît impossible que la Ligue des Droits de l’Homme n’émette pas son avis sur cette question. Il est impossible que son Comité central, qui compte parmi ses membres un des membres influents du Conseil de l’Ordre du Grand-Orient, dise s’il accepte les principes proclamés solennellement par ce Conseil. Il est impossible que le Comité central ne dise pas s’il approuve ou non, des procédés que nous qualifiions autrefois de jésuitiques, non pas seulement, je pense, parce que nos adversaires en faisaient l’usage contre nous, mais parce qu’ils sont contraires à la dignité même de la personne humaine, et par suite aux principes républicains.
+Encore une fois, Monsieur le Président, il me paraît impossible que la Ligue des Droits de l’Homme n’émette pas son avis sur cette question. Il est impossible que son Comité central, qui compte parmi ses membres un des [p. 12] membres influents du Conseil de l’Ordre du Grand-Orient, dise s’il accepte les principes proclamés solennellement par ce Conseil. Il est impossible que le Comité central ne dise pas s’il approuve ou non, des procédés que nous qualifiions autrefois de jésuitiques, non pas seulement, je pense, parce que nos adversaires en faisaient l’usage contre nous, mais parce qu’ils sont contraires à la dignité même de la personne humaine, et par suite aux principes républicains.
 
 Si le Comité central d’une Ligue, qui, à plus d’une reprise a protesté contre les notes secrètes données aux fonctionnaires même par leurs supérieurs hiérarchiques, ne pensait pas pouvoir émettre un avis sur cette question; s’il croyait devoir se renfermer dans un silence qui, aux yeux de l’opinion publique le solidariserait avec ces procédés, (puisque le général André a parlé des associations républicaines auprès desquelles il me renseignait) il ne me paraîtrait pas possible pour ma part d’y rester un instant de plus.
 
@@ -109,7 +109,7 @@ Cher Monsieur,
 
 Réorganiser la section de la Ligue à Saint-Étienne dans ce moment-ci serait un vrai défi à l’opinion publique.
 
-La Ligue ne fait pas son devoir. Elle n’a pas protesté comme elle l’aurait dû, contre la façon d’agir assez étrange du général André, contre le commandant Cuignet et elle devrait protester contre le système de mouchardage et de fiches secrètes en honneur au ministère de la Guerre.
+La Ligue ne fait pas son devoir. Elle n’a pas protesté [p. 13] comme elle l’aurait dû, contre la façon d’agir assez étrange du général André, contre le commandant Cuignet et elle devrait protester contre le système de mouchardage et de fiches secrètes en honneur au ministère de la Guerre.
 
 Que voulez-vous, mon cher monsieur et ami? Nous ne pouvons pas admettre, nous autres, qu’on approuve et qu’on glorifie des méthodes jésuitiques, quand elles sont employées par les nôtres et qu’on les condamne quand ce sont nos adversaires qui les emploient.
 
@@ -131,13 +131,13 @@ J’ai été bien heureux d’apprendre que la Ligue allait enfin dire son mot. 
 
 Au point de vue des principes que la Ligue se flattait de rappeler en toutes circonstances, envers et contre tous, le devoir est clair : il faut, il fallait un blâme et des plus énergiques.
 
-Mais s’il devait « sortir » énergique et net, ne serait-il pas sorti déjà? Puisqu’on lambine, c’est donc qu’il y a discussion, hésitation, tendance à ménager la chèvre et le chou? Je me rappelle alors, non sans crainte, que le Comité central est parisien, c’est-à-dire penché sur l’action du moment : qu’il reçoit directement tous les contre coups des émotions parlementaires ; que les alarmes de la franc-maçonnerie, que même les ennuis de famille peuvent avoir devant lui leur répercussion directe... C’est pourquoi, je crains que ce ne soit pas... ce que je voudrais que ce fût... Et j’attends dans l’inquiétude et le navrement.
+[p. 14] Mais s’il devait « sortir » énergique et net, ne serait-il pas sorti déjà? Puisqu’on lambine, c’est donc qu’il y a discussion, hésitation, tendance à ménager la chèvre et le chou? Je me rappelle alors, non sans crainte, que le Comité central est parisien, c’est-à-dire penché sur l’action du moment : qu’il reçoit directement tous les contre coups des émotions parlementaires ; que les alarmes de la franc-maçonnerie, que même les ennuis de famille peuvent avoir devant lui leur répercussion directe... C’est pourquoi, je crains que ce ne soit pas... ce que je voudrais que ce fût... Et j’attends dans l’inquiétude et le navrement.
 
 Excusez, cher ami, cette franchise brutale. Cela tombe peut-être très mal ; et peut-être le Comité va-t-il nous soulager tous par des déclarations hautes et claires qui rappelleront l’ancien temps. Mais que mon anxiété soit la preuve de mon affection pour la Ligue. Je sens que c’est pour elle la question de vie ou de mort. Ne sera-t-elle plus — comme beaucoup veulent le faire croire en province — qu’une annexe de la franc-maçonnerie, ne continuera-t-elle pas d’être, au-dessus des partis, une Ligue pour le relèvement de la moralité politique?
 
 Nous avons tenu à donner d’après le *Bulletin* le compte rendu officiel de cet incident initial; nous avons suivi exactement le texte du *Bulletin;* nous avons corrigé seulement les fautes typographiques évidentes, qui sont toujours assez nombreuses dans le *Bulletin;* nous n’avons corrigé ni les fautes de français, ni les fautes de style, ni les fautes de sens, ni les fautes de goût, toujours si nombreuses dans les innombrables œuvres de M. Francis de Pressensé; nous ne pouvions le faire dans cette partie strictement documentaire du cahier.
 
-Nos abonnés rétabliront d’eux-mêmes, dans ce qui précède, l’ordre historique et l’ordre simplement chronologique, si habilement interverti, rompu par ce compte rendu officiel; en effet le *Bulletin,* comme on l’a pu voir, publiait la réponse avant les demandes, la réponse gouvernementale de M. de Pressensé avant les demandes populaires et circonférentielles de MM. Bouglé, Comte, Rist; — toujours la décentralisation; — et peut-être fallait-il obtenir avant tout que l’innocent lecteur du *Bulletin* ne reçût pas, au commencement du numéro, du premier abord, l’attaque, l’impression, le tout premier contact de ces lettres saines.
+Nos abonnés rétabliront d’eux-mêmes, dans ce qui précède, l’ordre historique et l’ordre simplement chronologique, si habilement interverti, rompu par ce [p. 15] compte rendu officiel; en effet le *Bulletin,* comme on l’a pu voir, publiait la réponse avant les demandes, la réponse gouvernementale de M. de Pressensé avant les demandes populaires et circonférentielles de MM. Bouglé, Comte, Rist; — toujours la décentralisation; — et peut-être fallait-il obtenir avant tout que l’innocent lecteur du *Bulletin* ne reçût pas, au commencement du numéro, du premier abord, l’attaque, l’impression, le tout premier contact de ces lettres saines.
 
 Entre temps, le 3 décembre, M. Rist, et d’autres parmi les Montpéliérains avaient écrit au Président du Comité central; nous reproduisons cette lettre sur le manuscrit.
 
@@ -149,7 +149,7 @@ J’ai eu l’honneur de vous adresser le 6 novembre dernier une lettre, où je 
 
 Depuis lors, aucune communication ne m’ayant été faite, je suppose que le Comité central ne s’est pas encore réuni pour délibérer sur cette grave question.
 
-Je crois donc une fois de plus avec plusieurs de nos collègues de la section montpéliéraine, membres de notre comité local et fondateurs de la section, vous dire quelle importance nous attachons à ce que la Ligue prenne sur cette question une attitude absolument nette et précise. Il s’agit d’une question de moralité politique, au sujet de laquelle aucune tergiversation ne nous paraît admissible. Si la Ligue laissait croire par son silence à tout le pays républicain que des procédés comme ceux mis en œuvre au ministère de la guerre ne sont pas contraires à l’esprit de la déclaration des droits de l’Homme — si elle n’avertissait pas le parti républicain du danger qu’il court à employer les procédés mêmes contre lesquels nous avons si souvent protesté — elle faillirait à sa mission. Elle faillirait tout au moins à la mission qu’elle s’était donnée lors de sa fondation. Ce ne serait plus la même association que celle où nous étions entrés, pleins d’espérances. Vous pouvez aisément vous rendre compte, par la répétition même des démarches que nous faisons auprès de vous, combien il nous en coûterait de nous séparer d’une association à laquelle nous étions attachés profondément. Mais cette séparation serait inévitable, si nous pouvions supposer que les principes proclamés par le Grand-Orient de France, n’ont pas trouvé à la Ligue des Droits de l’Homme une désapprobation catégorique et retentissante.
+Je crois donc une fois de plus avec plusieurs de nos collègues de la section montpéliéraine, membres de notre comité local et fondateurs de la section, vous dire quelle importance nous attachons à ce que la Ligue prenne sur cette question une attitude absolument nette et précise. Il s’agit d’une question de moralité politique, au sujet de laquelle aucune tergiversation ne nous paraît admissible. Si la Ligue laissait croire par son silence à tout le pays républicain que des procédés comme ceux mis en œuvre au ministère de la guerre ne sont pas contraires à l’esprit [p. 16] de la déclaration des droits de l’Homme — si elle n’avertissait pas le parti républicain du danger qu’il court à employer les procédés mêmes contre lesquels nous avons si souvent protesté — elle faillirait à sa mission. Elle faillirait tout au moins à la mission qu’elle s’était donnée lors de sa fondation. Ce ne serait plus la même association que celle où nous étions entrés, pleins d’espérances. Vous pouvez aisément vous rendre compte, par la répétition même des démarches que nous faisons auprès de vous, combien il nous en coûterait de nous séparer d’une association à laquelle nous étions attachés profondément. Mais cette séparation serait inévitable, si nous pouvions supposer que les principes proclamés par le Grand-Orient de France, n’ont pas trouvé à la Ligue des Droits de l’Homme une désapprobation catégorique et retentissante.
 
 Veuillez agréer, M. le président, l’expression de nos sentiments de respectueux dévouements.
 
@@ -167,7 +167,7 @@ Oserai-je ajouter que quand je relis vos arguments la plupart me paraissent port
 
 L’affaire Thalamas? Pas de rapport. Et puis si je blâme un ministre d’avoir cédé à une « dénonciation » publique, *a fortiori...*
 
-— Les autres en ont fait, en font autant à l’heure actuelle? Pour pouvoir les blâmer, il ne faut pas commencer par les imiter. On ne soigne pas l’injustice par l’injustice.
+[p. 17] — Les autres en ont fait, en font autant à l’heure actuelle? Pour pouvoir les blâmer, il ne faut pas commencer par les imiter. On ne soigne pas l’injustice par l’injustice.
 
 — Les « sous-ordres » ont été maladroits? Je le regrette. Mais pourquoi y avait-il tant de choses à cacher ? Et puis je ne demande pas spécialement à blâmer le ministère. Je demande qu’on répudie à jamais, le procédé.
 
@@ -177,7 +177,7 @@ L’affaire Thalamas? Pas de rapport. Et puis si je blâme un ministre d’avoir
 
 Vous me dites que neuf fois sur dix les décisions du ministre ont été contraires aux informations de la franc-maçonnerie. Cela ne prouverait pas en faveur de la franc-maçonnerie, mais cela prouverait en faveur du ministre. Voilà ce qu’il eût été bon d’établir publiquement, chiffres en main. Voilà pourquoi il eût été urgent que la *Ligue,* au lieu de garder un silence inexplicable, fît un examen critique de l’affaire Mollin. Je demande qu’on en publie le dossier *in-extenso* avec pièces et études à l’appui, en même temps que le dossier de l’affaire Dautriche.
 
-Indépendamment de ces questions de faits, si importantes à préciser, est-ce que l’occasion n’était pas bonne pour la *Ligue* de préciser les idées aussi, à propos de la « républicanisation » des fonctionnaires? Est-ce qu’il n’était pas important de rappeler qu’avec des « procès de tendances » comme on paraît disposé à en faire aujourd’hui, on n’obtiendra vraisemblablement d’autres résultats que de donner une prime à l’hypocrisie et de hâter, comme disait Jaurès naguère, l’avènement de la « domestication universelle » ? Est-ce qu’il ne fallait pas avertir l’opinion républicaine qu’il aurait été nécessaire d’épurer les moyens du gouvernement aussi bien que les fonctionnaires, et qu’aucun de ceux-ci ne doit être condamné, discrédité d’une manière ou d’une autre que sur des actes, et à propos desquels il aura pu fournir des explications? Sans cela elle n’est pas loin, votre « guillotine sèche ».
+Indépendamment de ces questions de faits, si importantes à préciser, est-ce que l’occasion n’était pas bonne pour la *Ligue* de préciser les idées aussi, à propos de la « républicanisation » des fonctionnaires? Est-ce qu’il n’était pas important de rappeler qu’avec des « procès de tendances » comme on paraît disposé à en faire aujourd’hui, on n’obtiendra vraisemblablement d’autres résultats que de donner une prime à l’hypocrisie et de hâter, comme disait Jaurès naguère, l’avènement de la « domestication universelle » ? Est-ce qu’il ne fallait pas avertir l’opinion républicaine qu’il aurait été nécessaire d’épurer les moyens du gouvernement aussi bien que les fonctionnaires, et qu’aucun de ceux-ci ne doit être condamné, discrédité d’une manière ou d’une autre que sur des actes, et à propos desquels il aura pu [p. 18] fournir des explications? Sans cela elle n’est pas loin, votre « guillotine sèche ».
 
 Pour rappeler tous ces principes, la *Ligue* choisira son heure, dites-vous.
 
@@ -191,7 +191,7 @@ C’est pourquoi je vous prie d’agréer, avec mes sentiments de reconnaissance
 
 Bouglé
 
-*L’Humanité* du samedi 10 décembre 1904 publiait l’article suivant ; on doit admettre que cet article ne se rapporte pas seulement à la délation en général, — auquel cas nous l’eussions réservé pour constituer quelque jour un dossier de la délation en général, — mais qu’il se rapporte particulièrement à la relation de la délation aux Droits de l’Homme; on sait en effet quelle situation M. de Pressensé occupe dans *l’Humanité;* on sait aussi qu’il emmêle volontiers ses nombreuses fonctions, ses nombreux métiers, ses situations nombreuses ; et qu’il répond volontiers, comme journaliste, dans son journal, ou comme homme politique, à la Chambre, aux requêtes qui pourtant lui ont été adressées comme au Président du Comité central de la Ligue française pour la défense des Droits de l’Homme et du Citoyen.
+*L’Humanité* du samedi 10 décembre 1904 publiait l’article suivant ; on doit admettre que cet article ne se rapporte pas seulement à la délation en général, — auquel cas nous l’eussions réservé pour constituer quelque jour un dossier de la délation en général, — mais qu’il se rapporte particulièrement à la relation de la délation aux Droits de l’Homme; on sait en effet quelle situation M. de Pressensé occupe dans *l’Humanité;* on sait aussi qu’il emmêle volontiers ses nombreuses fonctions, ses nombreux métiers, ses situations [p. 19] nombreuses ; et qu’il répond volontiers, comme journaliste, dans son journal, ou comme homme politique, à la Chambre, aux requêtes qui pourtant lui ont été adressées comme au Président du Comité central de la Ligue française pour la défense des Droits de l’Homme et du Citoyen.
 
 ### Impudence
 
@@ -201,7 +201,7 @@ C’est au Sénat, à propos de l’interpellation de M. Lavertujon sur les fich
 
 *Séance du 2 juillet 1901*
 
-« J’ai également interrogé M. Monteil sur ce point. Sa réponse est très précise. La voici : « J’ai pris des renseignements sur des fonctionnaires; je les ai pris notamment quand ils m’ont été demandés par un ministre, et je me suis adressé pour savoir quelle était la tenue, la correction de ces fonctionnaires, à ceux qui me paraissaient être le plus en mesure de m’informer, aux maires républicains des communes, et lorsque le maire n’était pas républicain, au conseiller général, qui me donnait toutes les garanties politiques. »
+« J’ai également interrogé M. Monteil sur ce point. Sa réponse est très précise. La voici : « J’ai pris des renseignements sur des fonctionnaires; je les ai pris notamment quand ils m’ont été demandés par un ministre, et je me suis adressé pour savoir quelle était la tenue, la correction de ces fonctionnaires, à ceux qui me paraissaient être le plus en mesure de m’informer, aux maires républicains des [p. 20] communes, et lorsque le maire n’était pas républicain, au conseiller général, qui me donnait toutes les garanties politiques. »
 
 « Il est bien évident qu’en cela, M. Monteil n’a pas excédé son droit.
 
@@ -235,7 +235,7 @@ C’est au Sénat, à propos de l’interpellation de M. Lavertujon sur les fich
 
 « Mais demander des renseignements sur la femme du candidat! s’enquérir de son honorabilité, de sa manière d’être, de ses opinions, quel intolérable abus!
 
-« Je ne partage pas le moins du monde l’indignation de notre collègue. Je considère, en effet, que la femme, et en particulier la Française, exerce une très grande influence sur son mari.
+« Je ne partage pas le moins du monde l’indignation de [p. 22] notre collègue. Je considère, en effet, que la femme, et en particulier la Française, exerce une très grande influence sur son mari.
 
 « Cette influence est souvent excellente; elle peut au contraire n’être pas toujours heureuse. Un fonctionnaire a-t-il le bonheur d’avoir une femme républicaine? me voici rassuré et je n’ai pas besoin d’aller au delà. *(Très bien! très bien! à gauche)*
 
@@ -249,7 +249,7 @@ C’est au Sénat, à propos de l’interpellation de M. Lavertujon sur les fich
 
 *L’Humanité* ne brillant point par sa bonne foi complète, surtout dans le jeu des citations, il nous a semblé indispensable de ne point nous contenter de ces textes tronqués; nous nous sommes reportés au *Journal officiel,* numéro du vendredi 8 novembre 1903; nous reproduisons ci-après, d’après ce numéro du *Journal officiel,* tout le compte rendu de la question qui fut discutée au Sénat dans la séance du jeudi 7 novembre 1903.
 
-## SÉNAT
+## [p. 23] SÉNAT
 
 Session extraordinaire de 1903
 
@@ -269,7 +269,7 @@ QUESTION
 
 Aujourd’hui, messieurs, je me borne à apporter ici un simple corollaire de mon interpellation du 2 juillet dernier.
 
-A cette date, j’avais l’honneur de lire au Sénat un passage d’un livre de M. Edgar Monteil intitulé l’*Administration de la République.* Ce livre ne remonte pas à quinze ou vingt ans, comme a semblé le croire M. le président du conseil : il a été édité en 1893 par la librairie de la *Nouvelle revue.* Permettez-moi, messieurs, de vous en rappeler un passage que vous avez peut-être oublié et qui mérite toute votre attention.
+[p. 24] A cette date, j’avais l’honneur de lire au Sénat un passage d’un livre de M. Edgar Monteil intitulé l’*Administration de la République.* Ce livre ne remonte pas à quinze ou vingt ans, comme a semblé le croire M. le président du conseil : il a été édité en 1893 par la librairie de la *Nouvelle revue.* Permettez-moi, messieurs, de vous en rappeler un passage que vous avez peut-être oublié et qui mérite toute votre attention.
 
 Lorsque le livre dont je parle a été écrit, M. Edgar Monteil, je vous prie de le remarquer, avait été déjà préfet de la Creuse et, par conséquent, il pouvait indiquer en toute connaissance de cause les améliorations, les perfectionnements qu’il croyait nécessaire d’apporter à l’organisation des préfectures.
 
@@ -287,7 +287,7 @@ Remarquez, messieurs, qu’il ne s’agit pas seulement là de fonctionnaires, d
 
 **M. Victor Leydet.** — Nous en avons trouvé bien d’autres au 16 Mai.
 
-**M. Lavertujon.** — « ... renseignements électoraux, action politique, fonctions occupées, renseignements particuliers et observations des préfets; au coin de chaque fiche serait un numéro qui correspondrait à un dossier contenant les développements nécessités par la fiche et les pièces à l’appui : publications, professions de foi, renseignements électoraux ou autres. »
+**M. [p. 25] Lavertujon.** — « ... renseignements électoraux, action politique, fonctions occupées, renseignements particuliers et observations des préfets; au coin de chaque fiche serait un numéro qui correspondrait à un dossier contenant les développements nécessités par la fiche et les pièces à l’appui : publications, professions de foi, renseignements électoraux ou autres. »
 
 **M. Gotteron.** — C’est le « Manuel du parfait mouchard. »
 
@@ -305,7 +305,7 @@ Remarquez, messieurs, qu’il ne s’agit pas seulement là de fonctionnaires, d
 
 « Et, messieurs, ce n’est pas sans une certaine irritation que les braves gens de Limoges se savent ainsi catalogués, mensurés par ce Bertillon politique *(Rires à gauche),* et qu’ils savent qu’ils ont à la préfecture des dossiers les concernant, dossiers fabriqués avec les éléments que je viens de vous indiquer et qui peuvent contenir ou bien les plus énormes sottises, ou bien les pires infamies.
 
-« Je serais reconnaissant à M. le président du conseil, ministre de l’intérieur, de nous dire tout à l’heure s’il approuve cette manière d’administrer de son préfet, et s’il a à se louer de son zèle. »
+[p. 26] « Je serais reconnaissant à M. le président du conseil, ministre de l’intérieur, de nous dire tout à l’heure s’il approuve cette manière d’administrer de son préfet, et s’il a à se louer de son zèle. »
 
 *Un sénateur à droite.* — Certainement !
 
@@ -323,7 +323,7 @@ L’interrupteur aurait dû dire : « Après qu’il fut préfet de la Creuse. �
 
 « J’ai également interrogé M. Monteil sur ce point. Sa réponse est très précise. La voici : « J’ai pris des renseignements sur des fonctionnaires; je les ai pris notamment quand ils m’ont été demandés par un ministre, et je me suis adressé pour savoir quelle était la tenue, la correction de ces fonctionnaires, à ceux qui me paraissaient être le plus en mesure de m’informer, aux maires républicains des communes, et, lorsque le maire n’était pas républicain, au conseiller général, qui me donnait toutes les garanties politiques. » Il est bien évident qu’en cela M. Edgar Monteil n’a pas excédé son droit. »
 
-Je suis de l’avis de M. le président du conseil. Si, en effet, M. Edgar Monteil s’était borné à adresser aux conseils généraux et aux maires des fiches de renseignements sur les fonctionnaires, sur ceux qui sont candidats à des fonctions publiques ou à des distinctions honorifiques, je trouverais cela tout naturel. Il est très naturel, en effet, que le Gouvernement s’enquière des opinions politiques de ceux qui demandent à le servir.
+[p. 27] Je suis de l’avis de M. le président du conseil. Si, en effet, M. Edgar Monteil s’était borné à adresser aux conseils généraux et aux maires des fiches de renseignements sur les fonctionnaires, sur ceux qui sont candidats à des fonctions publiques ou à des distinctions honorifiques, je trouverais cela tout naturel. Il est très naturel, en effet, que le Gouvernement s’enquière des opinions politiques de ceux qui demandent à le servir.
 
 Mais, messieurs, il n’en est pas ainsi. M. Edgar Monteil ne s’est pas borné simplement à s’adresser à des maires et à des conseillers généraux : il s’est adressé à de simples policiers, et les fiches qui, d’après lui, concernaient simplement des fonctionnaires, concernent, d’après son livre lui-même « tous les hommes connus ou ayant, à un titre quelconque, autorité dans le département ».
 
@@ -339,7 +339,7 @@ Voici la formule qu’employaient les prédécesseurs de M. Monteil pour demande
 
 Cette formule était, en effet, employée par tous les prédécesseurs de M. Edgar Monteil; ils se bornaient, je l’affirme, à s’adresser aux députés, aux sénateurs, aux conseillers généraux et aux maires, pour avoir les renseignements qui leur étaient nécessaires concernant les candidats à des fonctions publiques.
 
-Vous pouvez, monsieur le président du conseil, demander aux honorables prédécesseurs de M. Monteil quel était leur avis sur cette question, dans quel esprit ils appliquaient cette circulaire; je suis convaincu que leur réponse sera conforme à mes affirmations.
+Vous pouvez, monsieur le président du conseil, demander aux honorables prédécesseurs de M. Monteil quel était leur avis sur cette question, dans quel esprit ils appliquaient [p. 28] cette circulaire; je suis convaincu que leur réponse sera conforme à mes affirmations.
 
 Arrive M. Monteil; immédiatement, la fiche de renseignements se modifie, elle prend une allure indiscrète très significative. Je l’ai là; j’ai la feuille de renseignements dont M. Edgar Monteil se servait dans la Creuse, et qu’il a apportée dans la Haute-Vienne dès qu’il a été nommé préfet de ce département.
 
@@ -363,7 +363,7 @@ M. Gotteron. — C’est honteux !
 
 M. Lavertujon. — « A-t-il des enfants ? — Combien ? — Leur âge ? — Où ces enfants ont-ils été élevés ? — A-t-il occupé d’autres fonctions ? — Quelle est sa conduite privée ? — Quelle est son attitude politique ? — Exerce-t-il une influence dans son milieu, sur ses subordonnés ou sur la population ? — Dans quelles occasions a-t-il manifesté nettement ses sentiments républicains ? »
 
-Telle est, messieurs, la formule qui a servi pendant un an à M. Edgar Monteil. Il a trouvé qu’elle était insuffisante *(Exclamations à droite)* et il en a fait rédiger une autre, également imprimée à un grand nombre d’exemplaires, qui comporte, outre les questions que je viens d’indiquer, celles-ci :
+Telle est, messieurs, la formule qui a servi pendant un [p. 29] an à M. Edgar Monteil. Il a trouvé qu’elle était insuffisante *(Exclamations à droite)* et il en a fait rédiger une autre, également imprimée à un grand nombre d’exemplaires, qui comporte, outre les questions que je viens d’indiquer, celles-ci :
 
 « Quels parents ou alliés a-t-il dans le département ? — Quelle est sa situation de fortune ? — Est-il propriétaire foncier ? — Dans quels départements et communes sont situées ses propriétés et quelle est leur valeur ? »
 
@@ -375,7 +375,7 @@ Ce procédé, M. le président du conseil le connaissait-il quand il m’a fait 
 
 M. Lavertujon. — Il les aurait vues, lui, et cela aurait suffi.
 
-Ainsi, la différence qui existe entre M. Edgar Monteil et ses prédécesseurs, c’est que ceux-ci ne s’adressaient pour leurs renseignements qu’aux députés, aux sénateurs, aux maires et aux conseillers généraux. M. Edgar Monteil consulte également ces personnes, mais il s’adresse en outre, aux instituteurs et même à de simples policiers, de telle sorte, messieurs, que l’on a vu à Limoges des agents de police munis de fiches à remplir, et assez maladroits dans le nouveau métier qu’on leur imposait, aller naïvement sonner aux portes et demander aux concierges, aux domestiques, à l’ordonnance, à la cuisinière les renseignements qu’on leur réclamait *(Exclamations et rires au centre et à droite)* sur la fortune et la vie privée de leurs maîtres et de leurs maîtresses.
+Ainsi, la différence qui existe entre M. Edgar Monteil et ses prédécesseurs, c’est que ceux-ci ne s’adressaient pour leurs renseignements qu’aux députés, aux sénateurs, aux maires et aux conseillers généraux. M. Edgar Monteil consulte également ces personnes, mais il s’adresse en outre, aux instituteurs et même à de simples policiers, de telle sorte, messieurs, que l’on a vu à Limoges des agents de police munis de fiches à remplir, et assez maladroits dans le nouveau métier qu’on leur imposait, aller naïvement sonner aux portes et demander aux concierges, aux domestiques, à l’ordonnance, à la cuisinière les [p. 30] renseignements qu’on leur réclamait *(Exclamations et rires au centre et à droite)* sur la fortune et la vie privée de leurs maîtres et de leurs maîtresses.
 
 M. Charles Riou. — C’est monstrueux !
 
@@ -391,13 +391,13 @@ M. Halgan. — Lui donner de l’avancement.
 
 M. Lavertujon. — Ce n’est d’ailleurs pas sur ce point seulement que M. Monteil a inexactement renseigné M. le président du conseil. J’avais reproché à M. Edgar Monteil d’être entré dans une église, le képi sur la tête. A cela, M. le président du conseil avait répondu :
 
-« Il y a un autre fait sur lequel j’ai pu interroger l’honorable M. Monteil. Il s’agissait de son attitude dans les églises. On représente M. Monteil, comme allant dans les églises et se faisant un plaisir d’enfoncer son képi sur sa tête et, par conséquent, de prendre une attitude absolument inconvenante. M. Lavertujon a paru désireux de savoir quelle serait mon opinion dans le cas où un préfet, entrant dans un édifice consacré au culte, s’y conduirait d’une façon inconvenante. Mon opinion n’est pas douteuse : il aurait le plus grand tort.
+« Il y a un autre fait sur lequel j’ai pu interroger [p. 31] l’honorable M. Monteil. Il s’agissait de son attitude dans les églises. On représente M. Monteil, comme allant dans les églises et se faisant un plaisir d’enfoncer son képi sur sa tête et, par conséquent, de prendre une attitude absolument inconvenante. M. Lavertujon a paru désireux de savoir quelle serait mon opinion dans le cas où un préfet, entrant dans un édifice consacré au culte, s’y conduirait d’une façon inconvenante. Mon opinion n’est pas douteuse : il aurait le plus grand tort.
 
 « Mais, avant de conclure de ce qu’un pareil acte est évidemment blâmable à la culpabilité de M. Monteil, il faudrait apporter des précisions et des preuves. Or, l’honorable M. Monteil — et, en vérité, je suis un peu gêné d’entrer dans ces détails — M. Monteil interrogé sur ce point, et recueillant ses souvenirs, se rappelle parfaitement être entré le képi sur la tête dans une église, mais avant qu’elle ne fût consacrée au culte et avant même qu’elle ne fût terminée, et il est résulté de ses déclarations que M. Monteil professe sur les questions de convenance la même opinion que M. Lavertujon et que moi-même, et qu’il considérerait comme un acte blâmable le fait de manquer de respect à un culte reconnu par l’État. »
 
 Or, messieurs, les souvenirs recueillis par M. Monteil l’ont mal servi : l’église dans laquelle il est entré le képi sur la tête est une église dont la construction est terminée depuis quelque temps déjà; elle date, pour le clocher, la nef et le transept, du onzième siècle, et pour le chœur, le sanctuaire et les chapelles latérales, du quatorzième siècle. *(Rires)*
 
-Il s’agit, en effet, de l’église de Moutiers, qui n’a jamais cessé d’être consacrée au culte, église remarquable d’ailleurs par les vitraux de toute beauté qu’elle contient et qui sont attribués à des artistes limousins. Il n’est pas étonnant que M. Edgar Monteil, en sa qualité de lettré et d’artiste, ait tenu à voir ces merveilles. Il a eu seulement le tort d’entrer dans cette église le képi sur la tête; il y avait là des conseillers de préfecture qui le suivaient, un groupe d’officiers qui regardaient les mêmes vitraux; il aurait donc été facile à M. le président du conseil de faire une enquête et de constater, je le répète, que M. Edgar Monteil, son préfet, l’avait absolument induit en erreur. Voilà ce que je voulais dire sur ces deux points.
+Il s’agit, en effet, de l’église de Moutiers, qui n’a jamais cessé d’être consacrée au culte, église remarquable d’ailleurs par les vitraux de toute beauté qu’elle contient et qui sont attribués à des artistes limousins. Il n’est pas étonnant que M. Edgar Monteil, en sa qualité de lettré et d’artiste, ait tenu à voir ces merveilles. Il a eu seulement le tort d’entrer dans cette église le képi sur la tête; il y avait là des conseillers de préfecture qui le suivaient, un groupe d’officiers qui regardaient les mêmes vitraux; il aurait donc [p. 32] été facile à M. le président du conseil de faire une enquête et de constater, je le répète, que M. Edgar Monteil, son préfet, l’avait absolument induit en erreur. Voilà ce que je voulais dire sur ces deux points.
 
 Mais, puisque j’occupe la tribune, M. le président du conseil me permettra de lui rappeler un point de ma discussion du 2 juillet dernier auquel il a négligé de répondre. Il s’agit de la présence de M. Edgar Monteil à la Bourse du travail, où il écoute l’*Internationale* avec la même recueillement qu’il apporterait à une audition de la *Marseillaise.* *(Exclamations sur quelques bancs)*
 
@@ -407,7 +407,7 @@ Tel est, messieurs, le préfet que M. Waldeck-Rousseau nous a envoyé il y a un 
 
 Or, qu’il vienne à se produire un mouvement populaire, M. Waldeck-Rousseau a-t-il la conviction qu’il serait représenté, dans cette ville importante de Limoges, par le préfet pondéré, avisé, prudent, insoucieux de sa popularité, par l’homme enfin que les circonstances, peut-être périlleuses, rendraient nécessaire ?
 
-Tel est le point sur lequel je voulais interroger M. le président du conseil; il ne m’appartient pas de résoudre la question, mais je crois que mon devoir était de la poser. *(Très bien! et applaudissements sur un certain nombre de bancs au centre et à droite)*
+[p. 33] Tel est le point sur lequel je voulais interroger M. le président du conseil; il ne m’appartient pas de résoudre la question, mais je crois que mon devoir était de la poser. *(Très bien! et applaudissements sur un certain nombre de bancs au centre et à droite)*
 
 M. le président. — La parole est à M. le président du conseil.
 
@@ -422,7 +422,7 @@ L’honorable M. Lavertujon s’exprimait en ces termes :
 « L’armoire aux fiches existe à la préfecture de Limoges. Dès son arrivée dans le département, M. Edgar Monteil a réclamé le concours de policiers officiels ou volontaires qui ne le lui ont pas marchandé. On est allé partout, on a interrogé les voisins, les domestiques, les ordonnances des officiers; on a suivi les enfants se rendant à l’école. » C’est l’espionnage véritable que M. Monteil est accusé. Avec tous ces potins, avec tous ces cancans, M. Edgar Monteil a constitué ses dossiers. Il parait — mais je n’en sais rien — qu’il y en aurait déjà une dizaine de mille; mais ce n’est pas sans une certaine irritation que les braves gens de Limoges
 
 renseignements ou délation ?
-se savent ainsi catalogués, mensurés par ce Bertillon politique et qu’ils savent qu’ils ont à la préfecture des dossiers les concernant, fabriqués avec les éléments que je viens de vous indiquer et qui peuvent contenir ou bien d’énormes sottises ou bien les pires infamies. »
+[p. 34] se savent ainsi catalogués, mensurés par ce Bertillon politique et qu’ils savent qu’ils ont à la préfecture des dossiers les concernant, fabriqués avec les éléments que je viens de vous indiquer et qui peuvent contenir ou bien d’énormes sottises ou bien les pires infamies. »
 
 J’ai répondu à l’honorable M. Lavertujon en ces termes non moins clairs :
 
@@ -432,7 +432,7 @@ Voilà donc la thèse… et l’antithèse. M. Lavertujon accuse le préfet de s
 
 Je réponds à l’honorable M. Lavertujon que M. Monteil nie de la façon la plus catégorique avoir rien fait de semblable, mais qu’il reconnaît — et je l’en approuve — que, chaque fois qu’il a été saisi d’une demande, qu’il s’est agi de former un dossier, de savoir ce que valait, ou un fonctionnaire, ou un aspirant fonctionnaire, il a pris, auprès des personnes qui paraissaient le mieux en mesure de le renseigner, tous les renseignements les plus propres à le fixer sur la moralité et sur la capacité, ou des solliciteurs ou de ceux qui occupaient une fonction.
 
-Je n’ai pas changé d’opinion depuis le 2 juillet; je considère, en effet, qu’il y a deux catégories de très bons citoyens; il en est qui ne comptent que sur eux-mêmes, sur leur travail, sur leur activité, sur leur intelligence; ceux-ci retournent la terre, d’autres font le commerce : aucun d’eux ne demande rien à l’État; celui-ci n’a donc pas à s’immiscer dans leur vie privée et la moindre inquisition dirigée contre leur foyer ou leur famille, constituerait certainement un abus. *(Très bien! et applaudissements à gauche)*
+Je n’ai pas changé d’opinion depuis le 2 juillet; je considère, en effet, qu’il y a deux catégories de très bons citoyens; il en est qui ne comptent que sur eux-mêmes, sur leur travail, sur leur activité, sur leur intelligence; ceux-ci retournent la terre, d’autres font le commerce : aucun d’eux ne demande rien à l’État; celui-ci n’a donc pas à s’immiscer [p. 35] dans leur vie privée et la moindre inquisition dirigée contre leur foyer ou leur famille, constituerait certainement un abus. *(Très bien! et applaudissements à gauche)*
 
 M. Franck-Chauveau. — C’est votre doctrine, mais est-ce celle du préfet?
 
@@ -456,7 +456,7 @@ A côté de ceux qui ne demandent rien à l’État, il y en a d’autres qui so
 
 M. Gotteron. — Personne ne le conteste !
 
-M. le président du conseil. — « … Je veux savoir quelles sont vos doctrines, quelles sont vos opinions. » *(Interruptions au centre)*
+M. [p. 36] le président du conseil. — « … Je veux savoir quelles sont vos doctrines, quelles sont vos opinions. » *(Interruptions au centre)*
 
 Si cette inquisition vous semble excessive, mais le remède est tout près, et en vérité bien des gens devraient y recourir : il consiste à rester fidèles à leur hostilité à la République sans solliciter d’elle des faveurs. *(Vifs applaudissements à gauche)*
 
@@ -474,7 +474,7 @@ A la date du 27 octobre, deux journaux de Limoges, *le Petit Centre* et *la Croi
 
 *Un sénateur au centre.* — C’est la vérité.
 
-M. le président du conseil. — Il est vrai qu’un peu plus loin, le rédacteur anonyme — auquel l’honorable M. Lavertujon voudra bien transmettre mes remerciements — daigne reconnaître que, personnellement, je suis « un très galant homme ».
+M. [p. 37] le président du conseil. — Il est vrai qu’un peu plus loin, le rédacteur anonyme — auquel l’honorable M. Lavertujon voudra bien transmettre mes remerciements — daigne reconnaître que, personnellement, je suis « un très galant homme ».
 
 Je suis un galant homme, qui plonge son pays dans une bourbe infecte ! Il y a dans les polémiques de ces contradictions. *(Nouveaux rires à gauche)*
 
@@ -490,7 +490,7 @@ Et puis, comme formule de salutation : « Veuillez agréer, monsieur, l’expres
 
 M. Hervé de Saisy. — Ah ! qu’en termes galants ces choses-là sont mises !
 
-M. le président du conseil. — A vrai dire, si cette notice a été faite pour être remise entre les mains de bas policiers, il faut reconnaître que M. Monteil leur prodigue les marques de politesse à laquelle ils ne sont certainement pas habitués ! *(Nouveaux rires)*
+M. [p. 38] le président du conseil. — A vrai dire, si cette notice a été faite pour être remise entre les mains de bas policiers, il faut reconnaître que M. Monteil leur prodigue les marques de politesse à laquelle ils ne sont certainement pas habitués ! *(Nouveaux rires)*
 
 Mais quelque chose m’a surpris bien davantage. Comment ! on est allé à la préfecture, on écrit textuellement qu’on a vu les fiches, qu’on les a touchées, qu’on en a photographié une; mais avec quel misérable appareil a-t-on donc opéré ? Elles sont là les fiches établissant, par le nom même des personnes qu’elles concernent, que M. Monteil est sorti du cercle dont je parlais tout à l’heure et où il doit s’enfermer, et voici que le cliché trop peu impressionnable ne rend que la partie imprimée, la formule en blanc, et qu’à cette pièce il manque le nom de la personne enquêtée et les renseignements fournis sur son compte ! *(Très bien ! très bien ! à gauche)*
 
@@ -502,7 +502,7 @@ M. le président du conseil. — … sous une forme ou sous une autre, exactemen
 
 M. Gotteron. — Des notes sur les femmes ?
 
-M. le président du conseil. — Vous allez le voir, monsieur Gotteron. Et pour prendre comme exemple, non pas ce ministère de l’intérieur qui est un ministère de policiers, chacun le sait, mais un ministère qui est une très grande administration, la moins politique peut-être, mais une administration qui sait que l’on n’a point des renseignements complets sur un homme si l’on ne connaît un peu ses alentours…
+M. le président du conseil. — Vous allez le voir, monsieur Gotteron. Et pour prendre comme exemple, non pas ce ministère de l’intérieur qui est un ministère de policiers, chacun le sait, mais un ministère qui est une très grande [p. 39] administration, la moins politique peut-être, mais une administration qui sait que l’on n’a point des renseignements complets sur un homme si l’on ne connaît un peu ses alentours…
 
 *Un membre à droite.* — La Guerre, peut-être ?
 
@@ -520,7 +520,7 @@ C’est qu’en effet, et sans qu’il y ait rien là, messieurs, qui puisse por
 
 M. Halgan. — Ce sont des procédés que vous reprochiez à l’empire.
 
-M. le président du conseil. — Nous allons voir ce qui se faisait, je ne dirai pas sous l’empire, mais antérieurement à la gestion de M. Monteil dans la Haute-Vienne. J’aurais pu, messieurs, me borner à dire : vous affirmez qu’on n’enquête pas seulement sur le compte des fonctionnaires, mais aussi sur le compte des particuliers ; mais alors, au lieu de photographier une fiche vide, au lieu de braquer votre objectif sur une fiche que l’on n’est pas allé chercher une formule imprimée, sans mention manuscrite et ne contenant aucun nom, et par conséquent n’étant pas applicable à une personne déterminée…
+M. [p. 40] le président du conseil. — Nous allons voir ce qui se faisait, je ne dirai pas sous l’empire, mais antérieurement à la gestion de M. Monteil dans la Haute-Vienne. J’aurais pu, messieurs, me borner à dire : vous affirmez qu’on n’enquête pas seulement sur le compte des fonctionnaires, mais aussi sur le compte des particuliers ; mais alors, au lieu de photographier une fiche vide, au lieu de braquer votre objectif sur une fiche que l’on n’est pas allé chercher une formule imprimée, sans mention manuscrite et ne contenant aucun nom, et par conséquent n’étant pas applicable à une personne déterminée…
 
 M. Lavertujon. — Elles sont sous clef, celles-là ! *(Exclamations ironiques à gauche)*
 
@@ -536,7 +536,7 @@ M. le président du conseil. — Nous sommes dans la Creuse maintenant !
 
 Vous m’avez appelé à m’expliquer sur ce qu’a fait M. Monteil dans la Haute-Vienne. Je réponds aux questions que vous m’avez posées et je n’en sortirai pas.
 
-Je disais qu’autrefois dans la Haute-Vienne on avait eu des procédés qui, ceux-là, pourraient être considérés comme plus indiscrets, car je parle d’une formule qui pourrait ne pas s’appliquer exclusivement à une instruction de demandes, qui est très élastique. On vous a lu tout à l’heure cette formule :
+[p. 41] Je disais qu’autrefois dans la Haute-Vienne on avait eu des procédés qui, ceux-là, pourraient être considérés comme plus indiscrets, car je parle d’une formule qui pourrait ne pas s’appliquer exclusivement à une instruction de demandes, qui est très élastique. On vous a lu tout à l’heure cette formule :
 
 *« M. le préfet de la Haute-Vienne à M…*
 
@@ -548,7 +548,7 @@ M. Hervé de Saisy. — Ceux qui en ont fait usage en 1879 ont eu le plus grand 
 
 M. le président du conseil. — Mais, dit-on, M. Monteil entre en scène et tout change; M. Monteil va envoyer à ses policiers cette fameuse formule qu’on a montrée tout à l’heure, dans laquelle il est question de la religion, de la famille, de la femme elle-même, des établissements dans lesquels les enfants sont élevés, des gages donnés au parti républicain par la personne sur laquelle on demande des renseignements, et ce qu’il y a d’odieux, c’est le texte même de cette circulaire; de cette notice individuelle dans laquelle on est allé jusqu’à parler de la fortune mobilière et immobilière du fonctionnaire ou du candidat fonctionnaire !
 
-Je disais tout à l’heure qu’on n’avait rien photographié; cette pièce est venue à la connaissance des deux journaux par une voie plus simple. Les deux journaux ont publié cette circulaire à la date du 27 octobre ; or, elle avait été commandée sans le moindre mystère à un imprimeur de Limoges, M. Lavauzelle, dans la première quinzaine d’octobre. A la date du 27 octobre, il n’en était pas parvenu un seul exemplaire à la préfecture de la Haute-Vienne, et les deux journaux en question ont été servis avant le préfet. *(Rires à gauche)*
+Je disais tout à l’heure qu’on n’avait rien photographié; cette pièce est venue à la connaissance des deux journaux par une voie plus simple. Les deux journaux ont publié cette circulaire à la date du 27 octobre ; or, elle avait été commandée sans le moindre mystère à un imprimeur de Limoges, M. Lavauzelle, dans la première quinzaine [p. 42] d’octobre. A la date du 27 octobre, il n’en était pas parvenu un seul exemplaire à la préfecture de la Haute-Vienne, et les deux journaux en question ont été servis avant le préfet. *(Rires à gauche)*
 
 M. Gotteron. — C’est une seconde édition, voilà tout!
 
@@ -562,7 +562,7 @@ M. Monteil dit : Je ne me suis servi de ces feuilles que pour avoir des renseign
 
 Lorsqu’on a recommencé contre M. Monteil, le 27 octobre, une campagne passionnée, — ce qu’on a bien voulu dire du ministère dans les journaux que j’ai cités n’est rien auprès de ce qu’on a dit du modeste préfet de la Haute-Vienne, — la commission départementale s’est réunie et voici l’adresse qu’elle a remise au préfet :
 
-« Les membres de la Commission départementale, réunis le 31 octobre 1901, protestent contre l’abominable campagne de presse déchaînée encore une fois contre M. le préfet républicain Edgar Monteil, lui adressent l’expression de toute leur confiance et l’engagent à continuer à s’entourer des renseignements les plus précis *(Interruptions à droite et au centre)* sur la solidité des sentiments républicains dont sont animés les postulants aux faveurs du Gouvernement et les candidats aux emplois publics. » *(Très bien ! très bien ! à gauche)*
+« Les membres de la Commission départementale, réunis le 31 octobre 1901, protestent contre l’abominable campagne de presse déchaînée encore une fois contre M. le préfet républicain Edgar Monteil, lui adressent l’expression de [p. 43] toute leur confiance et l’engagent à continuer à s’entourer des renseignements les plus précis *(Interruptions à droite et au centre)* sur la solidité des sentiments républicains dont sont animés les postulants aux faveurs du Gouvernement et les candidats aux emplois publics. » *(Très bien ! très bien ! à gauche)*
 
 Comme si ce n’était pas un témoignage suffisant, peu de jours après, M. le préfet recevait du président du conseil général de la Haute-Vienne la lettre suivante :
 
@@ -601,7 +601,7 @@ Quant à demander où les fonctionnaires font instruire leurs enfants, le Sénat
 
 On m’a violemment reproché d’avoir dit alors que le devoir du Gouvernement était de demander à ses fonctionnaires s’ils ont pour l’enseignement de l’État du respect ou du dédain. *(Très bien ! très bien ! à gauche)*
 
-C’est du devoir de l’État — et M. le ministre de l’Instruction publique a rappelé aux préfets que c’est leur devoir aussi — de savoir quelle est au point de vue de l’instruction de leurs enfants l’attitude des fonctionnaires de la République.
+C’est du devoir de l’État — et M. le ministre de l’Instruction publique a rappelé aux préfets que c’est leur devoir aussi — de savoir quelle est au point de vue de [p. 45] l’instruction de leurs enfants l’attitude des fonctionnaires de la République.
 
 Voilà les explications que je devais au Sénat.
 
@@ -621,7 +621,7 @@ M. Lavertujon a exprimé le désir d’être promptement débarrassé de l’hon
 
 M. le président. — La parole est à M. Lavertujon.
 
-M. Lavertujon. — La question est précisément de savoir, messieurs, si les attaques sont imméritées. Sur ce point là, nous différons d’avis, les sénateurs de la Haute-Vienne et M. le président du conseil.
+M. [p. 46] Lavertujon. — La question est précisément de savoir, messieurs, si les attaques sont imméritées. Sur ce point là, nous différons d’avis, les sénateurs de la Haute-Vienne et M. le président du conseil.
 
 Les sénateurs de la Haute-Vienne, les collègues de M. le président du conseil au Sénat, apportent à cette tribune, par ma voix, les affirmations très catégoriques ; M. Edgar Monteil nie ; M. le président du conseil, sans tenir aucun compte des affirmations des sénateurs, croit très fermement les déclarations que lui apporte son préfet.
 
@@ -643,7 +643,7 @@ M. le président du conseil. — Ces questions ne sont pas confidentielles et ne
 
 M. Lavertujon. — Il y a des moyens qu’on ne peut pas indiquer à la tribune, vous le savez bien !
 
-Je répète que si vous voulez faire une enquête sur les lieux, elle vous est facile, à vous, ministre de l’intérieur ; mais vous ne voulez pas la faire et cela pour que votre préfet ne soit pas pris en flagrant délit d’inexactitude.
+Je répète que si vous voulez faire une enquête sur les [p. 47] lieux, elle vous est facile, à vous, ministre de l’intérieur ; mais vous ne voulez pas la faire et cela pour que votre préfet ne soit pas pris en flagrant délit d’inexactitude.
 
 Vous parliez du conseil général et de la commission départementale. Tous ces conseillers sont des adversaires politiques et même des adversaires personnels.
 
@@ -659,7 +659,7 @@ J’en ai une de ces fiches dans ma poche — je m’empresse de dire qu’elle 
 
 Et vous croyez, monsieur le président du conseil, que M. le préfet de la Haute-Vienne, prenant toutes les mesures de prudence, ne sait pas ce qu’il fait ? Il a nié d’abord la rédaction de ces fiches ; tous les journaux, même les journaux radicaux et socialistes, ont considéré cela comme de la basse police ; puis maintenant, comme il lui est plus possible de nier, il a dit : Oui, j’ai fait cela ; et M. le président du conseil le couvre ! J’en suis étonné, je l’avoue, et j’en suis attristé encore davantage. *(Très bien ! très bien ! au centre et à droite)*
 
-*Un sénateur à droite.* — Il ne l’aurait pas fait il y a deux ans !
+[p. 48] *Un sénateur à droite.* — Il ne l’aurait pas fait il y a deux ans !
 
 M. Lavertujon. — Monsieur le président du conseil, vous nous dites que nous conserverons notre préfet ; je le veux bien.
 
@@ -683,13 +683,13 @@ M. Gotteron. — Mais nous la reprendrons prochainement, soyez tranquilles !
 
 M. le président. — L’incident est clos.
 
-Le *Journal officiel* du mercredi 3 juillet 1901 est aujourd’hui épuisé aux bureaux du journal ; j’ai en mains l’exemplaire que j’ai emprunté à une bibliothèque ; — *Sénat*, — session ordinaire de 1901, — compte rendu *in extenso*, — soixante-et-unième séance, — séance du mardi 2 juillet, — *discussion de l’interpellation de M. Lavertujon sur les actes de M. le préfet de la Haute-Vienne : MM. Lavertujon, Leygues, ministre de l’instruction publique et des beaux-arts ; Waldeck-Rousseau, président du conseil, ministre de l’intérieur et des cultes ; — retrait, par M. Lavertujon, de l’ordre du jour sur son interpellation.*
+Le *Journal officiel* du mercredi 3 juillet 1901 est aujourd’hui épuisé aux bureaux du journal ; j’ai en mains l’exemplaire que j’ai emprunté à une bibliothèque ; — [p. 49] *Sénat*, — session ordinaire de 1901, — compte rendu *in extenso*, — soixante-et-unième séance, — séance du mardi 2 juillet, — *discussion de l’interpellation de M. Lavertujon sur les actes de M. le préfet de la Haute-Vienne : MM. Lavertujon, Leygues, ministre de l’instruction publique et des beaux-arts ; Waldeck-Rousseau, président du conseil, ministre de l’intérieur et des cultes ; — retrait, par M. Lavertujon, de l’ordre du jour sur son interpellation.*
 
 Nous ne publierons pas aujourd’hui le compte rendu officiel de cette première interpellation Lavertujon ; nos anciens abonnés savent que depuis le commencement de la première série et, avant, nous avons publié un très grand nombre de mémoires et de dossiers, de textes et renseignements, de documents sur et pour les libertés des fonctionnaires, en particulier pour les libertés du personnel enseignant en France ; particulièrement je retiens ce *quinzième cahier de la deuxième série,* bon à tirer du mardi 23 juillet 1901, *mémoires et dossiers pour les libertés du personnel enseignant en France,* où par la constitution de quatre dossiers nous avons défendu successivement quatre personnes ou quatre groupes de personnes contre quatre tentatives de tyrannie gouvernementale ou démagogique.
 
 Le deuxième de ces quatre dossiers, *« Vérité »,* était constitué pour la défense de M. Jaurès, — on était alors au temps du *cas Jaurès,* — contre les injures odieuses de la démagogie radicale anticléricale ; ce deuxième dossier était annoncé ainsi :
 
-*M. Jean Jaurès, professeur agrégé de philosophie, en congé, mis en cause par ses ennemis, qui sont nombreux, parce qu’il a permis que sa fille fît sa première communion, a répondu très fortement dans la Petite République du jeudi 11 courant. Nous publions cette réponse. Elle est très loin de satisfaire celui qui examinerait ce conflit au nom de la conscience privée — et au regard de cette conscience. Mais elle est bonne au sens — et dans la mesure — où elle défend contre les autorités sociales et politiques les libertés de la vie privée. Nous souhaitons que les nombreux collaborateurs de Jaurès à la Petite République lisent la défense de Jaurès et constants avec lui-même cessent de dénoncer les petits fonctionnaires, les petites gens qui se sont mis dans la même situation que lui.*
+*M. Jean Jaurès, professeur agrégé de philosophie, en congé, mis en cause par ses ennemis, qui sont nombreux, [p. 50] parce qu’il a permis que sa fille fît sa première communion, a répondu très fortement dans la Petite République du jeudi 11 courant. Nous publions cette réponse. Elle est très loin de satisfaire celui qui examinerait ce conflit au nom de la conscience privée — et au regard de cette conscience. Mais elle est bonne au sens — et dans la mesure — où elle défend contre les autorités sociales et politiques les libertés de la vie privée. Nous souhaitons que les nombreux collaborateurs de Jaurès à la Petite République lisent la défense de Jaurès et constants avec lui-même cessent de dénoncer les petits fonctionnaires, les petites gens qui se sont mis dans la même situation que lui.*
 
 Le troisième de ces quatre dossiers, Daniel Delafarge, *M. Brunetière historien,* était constitué pour la défense de M. Brunetière contre certaines accusations démagogiques, et certains appels à l’autorité gouvernementale ; ce troisième dossier était annoncé ainsi :
 
@@ -697,7 +697,7 @@ Le troisième de ces quatre dossiers, Daniel Delafarge, *M. Brunetière historie
 
 *J’avais demandé à notre ami Daniel Delafarge de vouloir bien nous éclairer sur ce débat. Nous publions aujourd’hui sa contribution :*
 
-Le quatrième dossier, *attentats dans l’Yonne,* était le commencement du gros dossier que nous avons constitué pour la défense de Hervé; ce quatrième dossier était annoncé ainsi :
+Le quatrième dossier, *attentats dans l’Yonne,* était [p. 51] le commencement du gros dossier que nous avons constitué pour la défense de Hervé; ce quatrième dossier était annoncé ainsi :
 
 > *Sur les attentats commis à Sens et à Auxerre par l’autorité gouvernementale contre les libertés privées et civiques du personnel enseignant, nous avons demandé nos renseignements à quelqu’un de singulièrement bien informé. On verra au ton du mémoire que l’auteur éprouvait une joie saine à le rédiger. Mieux vaut, quand on peut, l’action joyeuse que l’action maussade.*
 
@@ -709,7 +709,7 @@ Suivait le libellé du sommaire. Puis :
 
 > *Conformément à la méthode historique nous publions les accusations de l’interpellateur et les défenses du ministre. La réponse de M. Leygues intéressera ceux qui savent ce que veut dire parler ministériel et ce que vaut une enquête officielle.*
 
-Suivait dans le cahier, en dossier, une assez longue citation du *Journal officiel;* mais je m’étais limité, pour cette citation, à un certain débat particulier entre l’interpellateur et le ministre. Le cahier lui-même était annoncé ainsi :
+[p. 52] Suivait dans le cahier, en dossier, une assez longue citation du *Journal officiel;* mais je m’étais limité, pour cette citation, à un certain débat particulier entre l’interpellateur et le ministre. Le cahier lui-même était annoncé ainsi :
 
 > *Des atteintes plus graves de jour en jour et plus générales sont portées aux libertés privées, — publiques, — civiques, — politiques, — du personnel enseignant en France.*
 >
@@ -717,11 +717,11 @@ Suivait dans le cahier, en dossier, une assez longue citation du *Journal offici
 >
 > *Les exemples abondaient. Nous en avons choisi quelques-uns, ceux que nous connaissions le mieux ou qui nous paraissaient les plus caractéristiques.*
 
-Je n’ai point rappelé ces anciens cahiers, retenu particulièrement ce *quinzième cahier de la deuxième série* pour montrer que nous n’avons point varié dans notre attitude et que nous avons toujours, dès l’origine, dès le principe, défendu les libertés menacées; dans ce cas particulier j’ai voulu seulement montrer que si nous voulions constituer un dossier de la délation en général, ou un dossier général pour les libertés des fonctionnaires, nous n’aurions qu’à nous ressouder à ce *quinzième cahier de la deuxième série;* dans un tel dossier, il faudrait évidemment citer tout le compte rendu officiel de cette première interpellation Lavertujon; il faudrait en particulier citer, après la réponse de M. Leygues, la réponse de M. Waldeck-Rousseau.
+Je n’ai point rappelé ces anciens cahiers, retenu particulièrement ce *quinzième cahier de la deuxième série* pour montrer que nous n’avons point varié dans notre attitude et que nous avons toujours, dès l’origine, dès le principe, défendu les libertés menacées; dans ce cas particulier j’ai voulu seulement montrer que si nous voulions constituer un dossier de la délation en général, ou un dossier général pour les libertés des fonctionnaires, nous n’aurions qu’à nous ressouder à ce *quinzième cahier de la deuxième série;* dans un tel dossier, il faudrait évidemment citer tout le compte rendu officiel de cette première interpellation Lavertujon; [p. 53] il faudrait en particulier citer, après la réponse de M. Leygues, la réponse de M. Waldeck-Rousseau.
 
 D’un tel dossier, d’un tel compte rendu résulterait peut-être qu’en effet les toutes premières origines du combisme seraient dans le waldeckisme et que M. Waldeck-Rousseau est responsable du combisme exactement au sens et dans la mesure où nous sommes responsables des caricatures, des contrefaçons que l’on fait de nous, au sens et dans la mesure où les bons maîtres sont responsables de leurs mauvais élèves; c’est ce qui résulterait d’ailleurs peut-être non seulement de ces dossiers particuliers et généraux, mais je crois de toute étude un peu générale sur le combisme et sur le waldeckisme, de toute étude un peu générale portant sur l’histoire de ces quatre dernières années.
 
-Mais cet ancien débat tient plus de trente grandes colonnes de l’*Officiel;* et ce présent cahier ne fait point un dossier du combisme et du waldeckisme; il ne fait point un dossier de la délation en général, ni un *mémoires et dossiers* général pour les libertés des fonctionnaires et du personnel enseignant; en outre il y avait dans le compte rendu que nous avons publié aujourd’hui de cette deuxième question Lavertujon une référence perpétuelle, et de l’interpellateur, — on peut le nommer ainsi, — et du président du conseil, à cette première interpellation Lavertujon, des citations nombreuses, et qui provisoirement représenteront tout ce premier ancien débat dans nos dossiers; il ne fallait pas écraser un dossier nouveau sous une majeure partie de textes anciens; nous en avons assez publié aujourd’hui pour éclairer la récente introduction dans le débat présent du compte rendu de cette ancienne interpellation et de cette ancienne question ayant amené, en deux fois, cette ancienne réponse de M. Waldeck-Rousseau; nous nous en tiendrons strictement désormais au dossier particulier que nous voulons constituer de la *délation aux Droits de l’Homme.*
+Mais cet ancien débat tient plus de trente grandes colonnes de l’*Officiel;* et ce présent cahier ne fait point un dossier du combisme et du waldeckisme; il ne fait point un dossier de la délation en général, ni un *mémoires et dossiers* général pour les libertés des fonctionnaires et du personnel enseignant; en outre il y avait dans le compte rendu que nous avons publié aujourd’hui de cette deuxième question Lavertujon une référence perpétuelle, et de l’interpellateur, — on peut le nommer ainsi, — et du président du conseil, à cette première interpellation Lavertujon, des citations nombreuses, et qui provisoirement représenteront tout ce premier ancien débat dans nos dossiers; il ne fallait pas écraser un dossier nouveau sous une majeure partie de textes anciens; nous en avons assez publié aujourd’hui pour éclairer la récente introduction dans le débat présent du compte rendu de cette ancienne [p. 54] interpellation et de cette ancienne question ayant amené, en deux fois, cette ancienne réponse de M. Waldeck-Rousseau; nous nous en tiendrons strictement désormais au dossier particulier que nous voulons constituer de la *délation aux Droits de l’Homme.*
 
 *Le Temps* du mardi 20 décembre 1904 publiait la lettre suivante :
 
@@ -741,7 +741,7 @@ M. Rist vous écrivait : « Une grave question de moralité politique, une de ce
 
 M. Bouglé : « Si la Ligue ne dit rien, autant dire qu’elle abdique sa fonction moralisatrice. »
 
-M. Bouglé est l’auteur des admirables conférences : *Pour la démocratie,* dont M. Séailles a écrit la préface. Je lis dans cette préface : « Au dessus de nos intérêts, de nos préjugés, de nos passions, de nos haines, de tout ce qui menace de nous mettre aux prises, élevons les principes que tous nous reconnaissons, *puisque tous nous les invoquons dès que nous craignons de n’être point les plus forts* ».
+M. Bouglé est l’auteur des admirables conférences : *Pour la démocratie,* dont M. Séailles a écrit la préface. Je lis dans cette préface : « Au dessus de nos intérêts, de nos préjugés, de nos passions, de nos haines, de tout ce qui menace de nous mettre aux prises, élevons les principes que tous nous [p. 55] reconnaissons, *puisque tous nous les invoquons dès que nous craignons de n’être point les plus forts* ».
 
 Il m’est impossible d’approuver la réponse que vous faites à ces pressantes interrogations, notamment les phrases suivantes : « Le parti républicain lui-même (je ne parle pas de la petite troupe de ceux qui lui ont faussé compagnie il y a déjà quelque temps) s’est ému. Et j’ose dire que cette émotion sincère fait autant d’honneur à sa probité qu’elle en a fait peu à son sens critique... Sous prétexte de demeurer purs parmi les purs, on a vu des républicains faire — consciemment ou non — le jeu des prétoriens... Sous prétexte de purifier l’armée d’une délation qui n’a jamais cessé d’y fonctionner au profit de la contre-Révolution... »
 
@@ -753,7 +753,7 @@ Il y a déjà quelque temps que le Comité central me paraît se tromper graveme
 
 Mon absence, depuis plusieurs mois, à vos séances, n’a pas eu seulement pour cause un accident qui m’empêchait d’y assister, mais le sentiment que j’étais en désaccord avec la majorité du Comité central sur des questions essentielles; j’étais décidé, en conséquence, à vous faire savoir que je ne solliciterais pas, lors du prochain renouvellement, un troisième mandat.
 
-Après votre lettre sur la délation dans l’armée, je ne saurais, sans hypocrisie, attendre cette échéance; j’ai l’honneur de vous adresser ma démission de membre du Comité central.
+[p. 56] Après votre lettre sur la délation dans l’armée, je ne saurais, sans hypocrisie, attendre cette échéance; j’ai l’honneur de vous adresser ma démission de membre du Comité central.
 
 Je ne me sépare pas sans un profond regret de collègues avec qui j’ai livré, il y a quelques années, un combat dont les leçons n’ont pas apparemment été assez profondes, puisqu’elles sont méconnues si tôt, dans l’ardeur de nouvelles luttes, dès qu’on ne craint plus de ne pas être les plus forts.
 
@@ -773,11 +773,11 @@ Paris, le 20 décembre 1904
 
 Mon cher collègue,
 
-Je trouve dans le *Temps* de ce soir, sous un titre inexact et injurieux, la lettre par laquelle vous me donnez votre démission de membre du Comité central de la « Ligue des Droits de l’Homme » et que je n’avais pas encore reçue, pas plus que nous n’avions reçu votre protestation relative à l’expulsion de l’abbé Delsor, à la séance où nous l’avons discutée. Vous alléguez deux raisons pour justifier la détermination que vous nous communiquez; en premier lieu, votre dissentiment avec nous au sujet de la réponse que j’ai faite au nom et avec l’approbation du comité à MM. Rist, Comte et Bouglé; en second lieu, votre conscience de plus en plus nette d’un désaccord profond avec la ligne de conduite suivie depuis quelque temps par votre association. Vous me permettrez de penser qu’au fond et en réalité ces deux motifs n’en font qu’un, et que vous n’auriez sans doute pas apprécié avec la sévérité que vous y mettez ma lettre du 5 décembre, si vous n’aviez cessé d’être en communion d’idées avec la « Ligue ». Sur le premier point, j’ai dit dans ma réponse à MM. Rist, Comte et Bouglé ce que j’avais à dire et je ne puis que me répéter. J’estime que la campagne dite de la « délation » a été délibérément instituée par le grand parti nationaliste afin de porter le trouble et de jeter le désarroi dans les rangs, hélas! trop clairsemés des officiers républicains. J’estime qu’en présence de documents, fruits du vol, passés des mains d’un homme capable de les dérober aux mains d’un homme appelé à les acheter, j’ai vu apparaître de conserver notre sang-froid, d’examiner de près les faits et de ne pas nous laisser prendre aux grands airs de vertu d’une faction qui n’a pas cessé de pratiquer la délation, l’espionnage, le boycottage et la persécution dans l’armée, que nous ne nous sommes laissés piper jadis par aucun des grands mots de patriotisme, de syndicat de trahison et d’argent de l’étranger dans la crise de l’Affaire. J’estime, après les explications fournies, en présence des présomptions graves de tripatouillages du dossier Bidegain, devant l’hypocrisie d’adversaires qui condamnent bruyamment chez autrui la prétendue pratique de moyens qu’ils n’ont jamais renoncé à mettre en œuvre, que le parti républicain faisait assez en condamnant, comme il l’a fait, la méthode de renseignements maçonniques, mais en se refusant à frapper ou à laisser frapper soit des hommes qui avaient pu se tromper, même gravement, dans le feu d’une bataille acharnée, soit surtout les officiers républicains, livrés aux représailles de la réaction, de plus en plus maîtresse de l’armée.
+Je trouve dans le *Temps* de ce soir, sous un titre inexact et injurieux, la lettre par laquelle vous me donnez votre démission de membre du Comité central de la « Ligue des Droits de l’Homme » et que je n’avais pas encore reçue, pas plus que nous n’avions reçu votre protestation relative à l’expulsion de l’abbé Delsor, à la séance où nous l’avons [p. 57] discutée. Vous alléguez deux raisons pour justifier la détermination que vous nous communiquez; en premier lieu, votre dissentiment avec nous au sujet de la réponse que j’ai faite au nom et avec l’approbation du comité à MM. Rist, Comte et Bouglé; en second lieu, votre conscience de plus en plus nette d’un désaccord profond avec la ligne de conduite suivie depuis quelque temps par votre association. Vous me permettrez de penser qu’au fond et en réalité ces deux motifs n’en font qu’un, et que vous n’auriez sans doute pas apprécié avec la sévérité que vous y mettez ma lettre du 5 décembre, si vous n’aviez cessé d’être en communion d’idées avec la « Ligue ». Sur le premier point, j’ai dit dans ma réponse à MM. Rist, Comte et Bouglé ce que j’avais à dire et je ne puis que me répéter. J’estime que la campagne dite de la « délation » a été délibérément instituée par le grand parti nationaliste afin de porter le trouble et de jeter le désarroi dans les rangs, hélas! trop clairsemés des officiers républicains. J’estime qu’en présence de documents, fruits du vol, passés des mains d’un homme capable de les dérober aux mains d’un homme appelé à les acheter, j’ai vu apparaître de conserver notre sang-froid, d’examiner de près les faits et de ne pas nous laisser prendre aux grands airs de vertu d’une faction qui n’a pas cessé de pratiquer la délation, l’espionnage, le boycottage et la persécution dans l’armée, que nous ne nous sommes laissés piper jadis par aucun des grands mots de patriotisme, de syndicat de trahison et d’argent de l’étranger dans la crise de l’Affaire. J’estime, après les explications fournies, en présence des présomptions graves de tripatouillages du dossier Bidegain, devant l’hypocrisie d’adversaires qui condamnent bruyamment chez autrui la prétendue pratique de moyens qu’ils n’ont jamais renoncé à mettre en œuvre, que le parti républicain faisait assez en condamnant, comme il l’a fait, la méthode de renseignements maçonniques, mais en se refusant à frapper ou à laisser frapper soit des hommes qui avaient pu se tromper, même gravement, dans le feu d’une bataille acharnée, soit surtout les officiers républicains, livrés aux représailles de la réaction, de plus en plus maîtresse de l’armée.
 
-J’ose croire que, comme nous et plus peut-être que nous, vous auriez pu tenir compte, soit dans votre jugement, soit dans son expression, de cet état de choses éminemment pénible et délicat, qui a été dénoncé à la tribune par la lecture des rapports officiels sur le traitement infligé à des officiers, dont le seul tort était d’être républicains ou d’être nés israélites. Sans contester qu’une faute et une faute déplorable ait été commise, je crois que la situation qui nous est faite par trente ans d’infiltration cléricale et contre-révolutionnaire dans l’état-major nous commandait une certaine réserve dans les termes d’une appréciation qui eût pu avoir, après tant d’autres incidents, un contre-coup sur la position des officiers loyalistes et de la République elle-même. Et il me suffit de prêter l’oreille à tous les bruits qui nous parviennent des mess et des casernes, pour me convaincre que je n’avais que trop raison et que la perfidie avec laquelle les nationalistes ont transformé et exploité ces incidents n’a que trop servi déjà à la revanche de la réaction et qu’il ne reste plus à la République beaucoup de défaillances à commettre pour achever de décourager et même de désespérer ses trop rares amis, pour ceux auxquels elle a confié le dépôt redoutable de la force armée.
+[p. 58] J’ose croire que, comme nous et plus peut-être que nous, vous auriez pu tenir compte, soit dans votre jugement, soit dans son expression, de cet état de choses éminemment pénible et délicat, qui a été dénoncé à la tribune par la lecture des rapports officiels sur le traitement infligé à des officiers, dont le seul tort était d’être républicains ou d’être nés israélites. Sans contester qu’une faute et une faute déplorable ait été commise, je crois que la situation qui nous est faite par trente ans d’infiltration cléricale et contre-révolutionnaire dans l’état-major nous commandait une certaine réserve dans les termes d’une appréciation qui eût pu avoir, après tant d’autres incidents, un contre-coup sur la position des officiers loyalistes et de la République elle-même. Et il me suffit de prêter l’oreille à tous les bruits qui nous parviennent des mess et des casernes, pour me convaincre que je n’avais que trop raison et que la perfidie avec laquelle les nationalistes ont transformé et exploité ces incidents n’a que trop servi déjà à la revanche de la réaction et qu’il ne reste plus à la République beaucoup de défaillances à commettre pour achever de décourager et même de désespérer ses trop rares amis, pour ceux auxquels elle a confié le dépôt redoutable de la force armée.
 
-Ceci dit sur le sujet spécial qui vous a mis la plume à la main, permettez-moi de répondre à l’acte d’accusation que vous dressez contre la ligne de conduite suivie depuis quelque temps par la « Ligue » et son comité. Où et quand a commencé cette décadence ? Nous reprochez-vous notre fidélité à l’attitude prise par notre regretté président, Trarieux, dans la grande question de la séparation des Églises et de l’État, c’est-à-dire à l’égard de l’un des problèmes que résoud le plus nettement la Déclaration des Droits, charte de notre existence ? Serait-ce l’inlassable zèle avec lequel nous remplissons le plus sacré de nos devoirs en réclamant et en obtenant justice pour les milliers de citoyens lésés qui s’adressent à nous avec une confiance jamais trompée ? Nous feriez-vous un crime de l’unanimité avec laquelle nous nous sommes portés à la défense des malheureux ouvriers de Neuvilly opprimés par un patronat qui était la honte de sa classe, accusés de crimes dont ils étaient manifestement innocents, dont la justice de leur pays vient de les acquitter, en partie grâce à nous, soumis à une instruction viciée dès le début par des illégalités patentes ? Nous en voudriez-vous de la fermeté courageuse avec laquelle nous nous sommes attachés à poursuivre l’œuvre que nous avions entreprise en 1898, et à lutter au nom de la Déclaration et de ses principes, pour toutes les libertés, contre toutes les réactions ? A la vérité, je crois que sans vous en rendre compte, c’est vous qui avez changé, depuis ces temps déjà lointains. A l’heure périlleuse où nous nous jetâmes dans la lutte, nul ne songea à nous interdire de tendre la main à tous les amis du droit, d’accepter, voire de solliciter la coopération de tous les éléments même les plus avancés, républicains de toutes nuances, venus de tous les points de l’horizon, modérés et socialistes, nous fîmes campagne avec les anarchistes; et vous n’eûtes pas de scrupule — et je vous en félicite — à vous joindre à nous pour demander la réparation des iniquités commises en vertu des lois scélérates contre les libertaires : vous revendiquâtes même — si j’ai bonne mémoire — l’honneur d’être rapporteur de la commission formée pour cet objet. Ni vous ni personne alors ne se formalisait de nous voir faire de la politique, la politique nécessaire d’une grande bataille, soutenir le ministère Waldeck-Rousseau dont les membres n’avaient pas encore renié leur passé, approuver la loi des associations, multiplier les réunions publiques anticléricales. Ni vous ni personne ne nous a demandé de protester quand M. Waldeck-Rousseau, à la tribune du Sénat, a fait la théorie et défendu la pratique de la surveillance politique en des termes dangereusement élastiques et dont semble s’être inspiré — sous lui — le ministère de la guerre. Que s’est-il passé depuis lors ? Nous avons continué dans la même route. Quelques-uns — très peu — de plus mauvais jour nous ont quittés. La lutte a-t-elle changé de caractère? S’agit-il moins qu’alors d’arracher la France à la contre-révolution, de donner à la République une armée loyale, d’achever l’œuvre d’émancipation en accomplissant la grande réforme libérale de la Séparation, de travailler à faire en face de l’ennemi patient, puissant, sans scrupules, une démocratie de justice, de liberté et de laïcité? Non. Je ne cherche pas à sonder les consciences; je me contente de revendiquer hautement pour la mienne et pour celles de mes collègues du comité une parfaite fidélité aux principes qui nous avaient jetés dans la mêlée. Vous ne pensez plus, vous le reconnaissez de même. Je le regrette, parce que je suis trop fier de ce glorieux passé pour ne pas déplorer tout ce qui pourrait en altérer l’image, mais j’avoue que je ne m’en étonne pas trop. Une grande crise morale a le noble privilège d’élever les hommes au-dessus d’eux-mêmes, de faire tomber bien des préjugés, de rapprocher bien des bonnes volontés, de dissiper bien des malentendus... Elle ne peut refaire les esprits. Quand elle semble cesser ou se relâcher — à des yeux, il est vrai, bien peu clairvoyants — il est naturel que tous ceux qui combattaient du bon combat qui n’ont pas subi une transformation profonde, qui ont cru en peu superficiellement peut-être prenaient leur place, accorder leurs idées ou leurs illusions d’autrefois avec les devoirs d’une situation nouvelle, reprennent bien vite conscience de leur désaccord avec leurs frères d’armes de la veille, à mesure que s’obscurcit le sentiment d’une harmonie limitée... La « Ligue » est demeurée et demeure fidèle à l’esprit de sa fondation. Elle défend avec énergie les principes de la Déclaration des Droits. Elle se refuse à se faire la dupe des accès de vertu nationaliste. Elle a fait son devoir en prenant sans attendre les sommations nationalistes l’initiative de la suppression promise des notes secrètes, comme en se gardant de participer à la campagne de dénonciation des acquéreurs du dossier Bidegain. Elle aurait le droit de s’étonner que le zèle qui se déploient avec vous un petit nombre de ses membres à propos des officiers ne les ait pas amenés à s’occuper avec plus de souci, de tout instant et illégal, fait sur la délation de M. Georges Berry au professeur Thalamas. Elle aurait également le droit d’être un peu surprise de recevoir des leçons de moralité politique de la part des partisans de l’amnistie scélérate de 1901. Résolue d’éviter toute polémique irritante sans esquiver une seule obligation, elle se contente de vous exprimer ses regrets d’une démission qu’elle ne peut s’empêcher de trouver comme vous inévitable.
+Ceci dit sur le sujet spécial qui vous a mis la plume à la main, permettez-moi de répondre à l’acte d’accusation que vous dressez contre la ligne de conduite suivie depuis quelque temps par la « Ligue » et son comité. Où et quand a commencé cette décadence ? Nous reprochez-vous notre fidélité à l’attitude prise par notre regretté président, Trarieux, dans la grande question de la séparation des Églises et de l’État, c’est-à-dire à l’égard de l’un des problèmes que résoud le plus nettement la Déclaration des Droits, charte de notre existence ? Serait-ce l’inlassable zèle avec lequel nous remplissons le plus sacré de nos devoirs en réclamant et en obtenant justice pour les milliers de citoyens lésés qui s’adressent à nous avec une confiance jamais trompée ? Nous feriez-vous un crime de l’unanimité avec laquelle nous nous sommes portés à la défense des malheureux ouvriers de Neuvilly opprimés par un patronat qui était la honte de sa classe, accusés de crimes dont ils étaient manifestement [p. 59] innocents, dont la justice de leur pays vient de les acquitter, en partie grâce à nous, soumis à une instruction viciée dès le début par des illégalités patentes ? Nous en voudriez-vous de la fermeté courageuse avec laquelle nous nous sommes attachés à poursuivre l’œuvre que nous avions entreprise en 1898, et à lutter au nom de la Déclaration et de ses principes, pour toutes les libertés, contre toutes les réactions ? A la vérité, je crois que sans vous en rendre compte, c’est vous qui avez changé, depuis ces temps déjà lointains. A l’heure périlleuse où nous nous jetâmes dans la lutte, nul ne songea à nous interdire de tendre la main à tous les amis du droit, d’accepter, voire de solliciter la coopération de tous les éléments même les plus avancés, républicains de toutes nuances, venus de tous les points de l’horizon, modérés et socialistes, nous fîmes campagne avec les anarchistes; et vous n’eûtes pas de scrupule — et je vous en félicite — à vous joindre à nous pour demander la réparation des iniquités commises en vertu des lois scélérates contre les libertaires : vous revendiquâtes même — si j’ai bonne mémoire — l’honneur d’être rapporteur de la commission formée pour cet objet. Ni vous ni personne alors ne se formalisait de nous voir faire de la politique, la politique nécessaire d’une grande bataille, soutenir le ministère Waldeck-Rousseau dont les membres n’avaient pas encore renié leur passé, approuver la loi des associations, multiplier les réunions publiques anticléricales. Ni vous ni personne ne nous a demandé de protester quand M. Waldeck-Rousseau, à la tribune du Sénat, a fait la théorie et défendu la pratique de la surveillance politique en des termes dangereusement élastiques et dont semble s’être inspiré — sous lui — le ministère de la guerre. Que s’est-il passé depuis lors ? Nous avons continué dans la même route. Quelques-uns — très peu — de plus mauvais jour nous ont quittés. La lutte a-t-elle changé de caractère? S’agit-il moins qu’alors d’arracher la France à la contre-révolution, de donner à la République une armée loyale, d’achever l’œuvre d’émancipation en accomplissant la grande réforme libérale de la Séparation, de travailler [p. 60] à faire en face de l’ennemi patient, puissant, sans scrupules, une démocratie de justice, de liberté et de laïcité? Non. Je ne cherche pas à sonder les consciences; je me contente de revendiquer hautement pour la mienne et pour celles de mes collègues du comité une parfaite fidélité aux principes qui nous avaient jetés dans la mêlée. Vous ne pensez plus, vous le reconnaissez de même. Je le regrette, parce que je suis trop fier de ce glorieux passé pour ne pas déplorer tout ce qui pourrait en altérer l’image, mais j’avoue que je ne m’en étonne pas trop. Une grande crise morale a le noble privilège d’élever les hommes au-dessus d’eux-mêmes, de faire tomber bien des préjugés, de rapprocher bien des bonnes volontés, de dissiper bien des malentendus... Elle ne peut refaire les esprits. Quand elle semble cesser ou se relâcher — à des yeux, il est vrai, bien peu clairvoyants — il est naturel que tous ceux qui combattaient du bon combat qui n’ont pas subi une transformation profonde, qui ont cru en peu superficiellement peut-être prenaient leur place, accorder leurs idées ou leurs illusions d’autrefois avec les devoirs d’une situation nouvelle, reprennent bien vite conscience de leur désaccord avec leurs frères d’armes de la veille, à mesure que s’obscurcit le sentiment d’une harmonie limitée... La « Ligue » est demeurée et demeure fidèle à l’esprit de sa fondation. Elle défend avec énergie les principes de la Déclaration des Droits. Elle se refuse à se faire la dupe des accès de vertu nationaliste. Elle a fait son devoir en prenant sans attendre les sommations nationalistes l’initiative de la suppression promise des notes secrètes, comme en se gardant de participer à la campagne de dénonciation des acquéreurs du dossier Bidegain. Elle aurait le droit de s’étonner que le zèle qui se déploient avec vous un petit nombre de ses membres à propos des officiers ne les ait pas amenés à s’occuper avec plus de souci, de tout instant et illégal, fait sur la délation de M. Georges Berry au professeur Thalamas. Elle aurait également le droit d’être un peu surprise de recevoir des leçons de moralité politique de la part des partisans de l’amnistie scélérate de 1901. Résolue d’éviter toute polémique irritante sans esquiver une seule obligation, elle se contente de vous exprimer ses regrets d’une [p. 61] démission qu’elle ne peut s’empêcher de trouver comme vous inévitable.
 
 Agréez, mon cher collègue, l’assurance de mes meilleurs sentiments.
 
@@ -804,7 +804,7 @@ Monsieur le directeur,
 
 J’ai la ferme conviction que le *Temps,* après avoir publié hier la lettre que M. Joseph Reinach m’a adressée, ne me refusera pas le droit de réponse.
 
-Je n’ai pas la prétention de vous demander l’insertion intégrale de la lettre que le comité central de la Ligue des Droits de l’Homme m’a autorisé, à l’unanimité, à écrire à notre ancien collègue. Il me suffira, dans ce journal qui a inséré ce réquisitoire, de résumer ma réplique. J’ai rappelé à M. Reinach que la Ligue avait été la première à demander la suppression des notes secrètes, et que, si elle avait refusé, sur la sommation des nationalistes, de se joindre aux exagérations systématiques fondées sur la production de pièces suspectes par leur origine, elle avait condamné — avec tous les républicains — des procédés inadmissibles. Elle n’a pas voulu, en présence de la délation qui n’a cessé de sévir dans l’armée contre le trop petit nombre d’officiers républicains, faire le jeu de l’ennemi. J’ai ajouté qu’elle avait le droit de s’étonner, soit de recevoir des leçons de moralité politique de la part d’un partisan de l’amnistie de 1901, soit de se voir sommer de flétrir les prétendues fiches par des hommes qui avaient gardé le silence le jour où M. Waldeck-Rousseau avait porté à la tribune du Sénat en termes dangereusement élastiques la théorie et la défense de la pratique d’une surveillance politique portant sur les relations domestiques elles-mêmes. Enfin j’ai montré à M. Reinach, en retraçant l’activité de la Ligue depuis sa fondation, que si quelqu’un avait changé, c’était lui, et que si nous pouvions regretter sa démission, nous ne pouvions nous défendre de la trouver inévitable.
+Je n’ai pas la prétention de vous demander l’insertion intégrale de la lettre que le comité central de la Ligue des Droits de l’Homme m’a autorisé, à l’unanimité, à écrire à notre ancien collègue. Il me suffira, dans ce journal qui a inséré ce réquisitoire, de résumer ma réplique. J’ai rappelé à M. Reinach que la Ligue avait été la première à demander la suppression des notes secrètes, et que, si elle avait refusé, sur la sommation des nationalistes, de se [p. 62] joindre aux exagérations systématiques fondées sur la production de pièces suspectes par leur origine, elle avait condamné — avec tous les républicains — des procédés inadmissibles. Elle n’a pas voulu, en présence de la délation qui n’a cessé de sévir dans l’armée contre le trop petit nombre d’officiers républicains, faire le jeu de l’ennemi. J’ai ajouté qu’elle avait le droit de s’étonner, soit de recevoir des leçons de moralité politique de la part d’un partisan de l’amnistie de 1901, soit de se voir sommer de flétrir les prétendues fiches par des hommes qui avaient gardé le silence le jour où M. Waldeck-Rousseau avait porté à la tribune du Sénat en termes dangereusement élastiques la théorie et la défense de la pratique d’une surveillance politique portant sur les relations domestiques elles-mêmes. Enfin j’ai montré à M. Reinach, en retraçant l’activité de la Ligue depuis sa fondation, que si quelqu’un avait changé, c’était lui, et que si nous pouvions regretter sa démission, nous ne pouvions nous défendre de la trouver inévitable.
 
 FRANCIS DE PRESSENSÉ,
 Député du Rhône,
@@ -820,7 +820,7 @@ M. de Pressensé, qui me reproche d’avoir été le partisan de la loi d’amni
 
 Nos collègues de province lui demandaient de condamner cette lamentable série de *fiches* où les officiers sont dénoncés comme allant à la messe, ou comme y laissant aller leurs femmes et leurs filles. M. de Pressensé répondait :
 
-« C’était un document privé, destiné à renseigner des particuliers, probablement sur l’aptitude des postulants éventuels à la maçonnerie. »
+[p. 63] « C’était un document privé, destiné à renseigner des particuliers, probablement sur l’aptitude des postulants éventuels à la maçonnerie. »
 
 C’étaient si bien des dénonciations, que M. Vadécard se plaignait que le ministre de la guerre n’en fît pas un cas suffisant, et qu’il recevait en réponse (à l’insu, je veux le croire, du général André) l’invraisemblable liste des officiers qui avaient été ajournés, retardés, bien que ce fût leur tour, parce qu’ils avaient été signalés comme suspects.
 
@@ -836,7 +836,7 @@ Je sais qu’il est dangereux de refuser d’incliner sa conscience devant les s
 
 JOSEPH REINACH
 
-*Le Temps* du jeudi 22 décembre publiait la lettre suivante :
+[p. 64] *Le Temps* du jeudi 22 décembre publiait la lettre suivante :
 
 M. Émile Bourgeois, maître de conférences à l’École normale supérieure, membre du comité central de la Ligue des Droits de l’Homme, vient d’adresser la lettre suivante à M. de Pressensé :
 
@@ -858,7 +858,7 @@ Veuillez agréer, je vous prie, etc.
 
 ÉMILE BOURGEOIS
 
-*L’Humanité* du dimanche 25 décembre publiait l’article suivant :
+[p. 65] *L’Humanité* du dimanche 25 décembre publiait l’article suivant :
 
 ## L’Obstruction et la Révolution
 
@@ -870,13 +870,13 @@ Admirable chose que le patriotisme professionnel! Il se sert du drapeau, qu’il
 
 D’avance, il sait qu’il peut compter sur la naïveté, sur la crédulité de la foule. Celle-ci accepta d’emblée comme paroles d’Évangile les papiers les plus suspects. Elle a beau avoir à faire à un parti déshonoré de longue date par l’usage et la fabrication des faux. Elle a beau avoir des raisons toutes spéciales et très fortes de reconnaître des faux dans un grand nombre des pièces qu’un traître a, par un cambriolage, mis à la disposition d’un receleur. Elle n’en avale pas moins la bouche ouverte et les yeux fermés, toute l’indigeste série des petits papiers de M. Guyot (de Villeneuve).
 
-Et il se rencontre même des hommes qui ont naguère lutté contre la bande des faussaires pour reprocher aigrement à leurs frères d’armes de ce grand combat la sage réserve avec laquelle ils se sont refusés, soit à tenir de prime abord pour bonnes les pièces du dossier Bidegain, soit à voter, sur la sommation des nationalistes, ces bons apôtres, l’excommunication majeure contre les prétendus auteurs d’une délation dont la réalité ni l’efficacité ne sont établies, alors que nul ne demande une condamnation analogue contre la délation authentique, à jet continu, dont les trop rares officiers républicains n’ont cessé de souffrir !
+Et il se rencontre même des hommes qui ont naguère lutté contre la bande des faussaires pour reprocher aigrement à leurs frères d’armes de ce grand combat la sage [p. 66] réserve avec laquelle ils se sont refusés, soit à tenir de prime abord pour bonnes les pièces du dossier Bidegain, soit à voter, sur la sommation des nationalistes, ces bons apôtres, l’excommunication majeure contre les prétendus auteurs d’une délation dont la réalité ni l’efficacité ne sont établies, alors que nul ne demande une condamnation analogue contre la délation authentique, à jet continu, dont les trop rares officiers républicains n’ont cessé de souffrir !
 
 C’était mal connaître la grande association dont j’ai l’honneur d’être le président que de croire que, pour éviter d’injustes reproches ou pour prévenir telle ou telle démission, elle se prêterait à ce pharisaïsme dangereux. Ses 56.000 membres n’en sont pas à quêter des compliments ou des brevets de vertu de leurs ennemis. Ils ne tremblent pas devant je ne sais quels fantômes. Forts de leur conscience, sûrs de haïr et de combattre la délation et la calomnie partout où elles sévissent, confiants dans les preuves qu’ils n’ont cessé de donner en des temps plus périlleux de leur mépris pour la basse politique, ils ont le droit d’oser se refuser aux accès de vertu des nationalistes et de ne pas joindre leur voix au chœur des tartuffes réactionnaires.
 
 Si l’on a cru porter un coup à la Ligue des Droits de l’Homme en foulant aux pieds des souvenirs qui auraient dû être sacrés, en fournissant sous des titres injurieux et inexacts, des armes contre elle à une presse hypocritement réactionnaire et qui n’a même pas la pudeur d’assurer aux victimes de ses procédés le droit élémentaire de réponse, on s’est trompé. Cette grande association se console sans trop de peine de certaines désertions en songeant aux recrues qu’elles lui ont permis de faire, aux grands noms dont il leur a été donné de se parer et de se fortifier.
 
-Et ce n’est pas parmi les héros obscurs de la grande bataille du droit qu’elle trouve des juges pour la condamner, parmi ces milliers de bons citoyens qui n’ont aspiré à aucune autre récompense qu’à celle du devoir accompli et qui n’auront même pas la juste renommée de leurs actes, *carent quia vate sacro,* parce qu’ils n’ont pas d’historien à leur dévotion et surtout parce qu’ils n’écrivent pas eux-mêmes leur apologie sous la forme d’une prétendue histoire. Ceux-là, les humbles, les dévoués, nous encouragent et nous remercient : j’avoue que ce verdict me suffit — avec le témoignage de ma conscience.
+Et ce n’est pas parmi les héros obscurs de la grande bataille du droit qu’elle trouve des juges pour la condamner, parmi ces milliers de bons citoyens qui n’ont aspiré à aucune autre récompense qu’à celle du devoir accompli et qui n’auront même pas la juste renommée de leurs actes, *carent quia vate sacro,* parce qu’ils n’ont pas d’historien à leur dévotion et surtout parce qu’ils n’écrivent pas eux-mêmes leur apologie sous la forme d’une prétendue [p. 67] histoire. Ceux-là, les humbles, les dévoués, nous encouragent et nous remercient : j’avoue que ce verdict me suffit — avec le témoignage de ma conscience.
 
 Par malheur, tout le monde, surtout dans les régions parlementaires, n’a pas l’âme trempée comme ces modestes champions du droit. Les défenseurs de la vertu qui ont eu nom Syveton, Guyot (de Villeneuve), Jacquey, etc., ont trouvé des complices — ou des dupes — dans les rangs du parti républicain.
 
@@ -886,7 +886,7 @@ A vrai dire il était temps qu’elle y pénétrât. Tous les pays de régime re
 
 Il n’y avait point de raison pour que la France indéfiniment demeurât indemne. C’est le grand parti nationaliste, avec la complicité du centre progressiste et des dissidents, qui a inauguré la nouvelle méthode. Depuis le commencement de la session d’automne, la multiplication des interpellations, leur réitération, le ressassement sans terme des mêmes déclarations ont interdit à la Chambre de s’occuper utilement de son ordre du jour.
 
-L’opposition a compris que l’heure décisive approchait. Du moment que le gouvernement et la majorité auraient abordé enfin les réformes, que l’on commencerait à acquitter les lettres de change souscrites à la démocratie, il deviendrait impossible de spéculer sur les déceptions populaires. C’en serait fini de la méthode commode et cynique qui consiste à feindre un zèle démesuré pour les réformes que l’on hait et à faire un crime à leurs partisans d’une impuissance qu’on leur impose.
+L’opposition a compris que l’heure décisive approchait. Du moment que le gouvernement et la majorité auraient [p. 68] abordé enfin les réformes, que l’on commencerait à acquitter les lettres de change souscrites à la démocratie, il deviendrait impossible de spéculer sur les déceptions populaires. C’en serait fini de la méthode commode et cynique qui consiste à feindre un zèle démesuré pour les réformes que l’on hait et à faire un crime à leurs partisans d’une impuissance qu’on leur impose.
 
 Le plan a été habilement formé, brillamment exécuté. Il est trop évident que si la Chambre se présente devant ses électeurs sans avoir réalisé une seule des quatre grandes mesures qui leur ont été promises, la loi de deux ans, l’impôt sur le revenu, la caisse des retraites ouvrières, la séparation des Églises et de l’État, un mécontentement dangereux sévira. Déjà l’obstruction, servie par le malheureux hasard d’une maladie du ministre des finances, a pu prévenir l’adoption d’un impôt sur les revenus.
 
@@ -896,7 +896,7 @@ On calcule que les semaines en deux mois de l’année prochaine seront mangés 
 
 Un président sincèrement dévoué à la démocratie, dont la haute impartialité ne double du zèle de toute une vie pour la cause du progrès républicain, comme M. Brisson, pourrait malgré tout faciliter à la Chambre l’exécution de ses promesses. Sa seule présence au fauteuil n’est-elle pas à la fois le symbole et la garantie de la suprématie du *Bloc?* C’est contre lui que se dressent les machines de guerre. Une intrigue savamment ourdie, où l’est dupe qui croit être bénéficiaire, prépare le triomphe de M. Doumer, à l’aide de ces voix de droite auxquelles il inspire une confiance si méritée.
 
-Il appartient à la majorité républicaine de se prémunir contre ce péril... Il lui appartient également de chercher et de trouver les moyens de dompter l’obstruction... C’est le problème qui se pose devant tous les pays libres à l’heure où la démocratie s’empare des ressorts du régime parlementaire et où la contre-révolution s’efforce de les fausser et de les paralyser.
+[p. 69] Il appartient à la majorité républicaine de se prémunir contre ce péril... Il lui appartient également de chercher et de trouver les moyens de dompter l’obstruction... C’est le problème qui se pose devant tous les pays libres à l’heure où la démocratie s’empare des ressorts du régime parlementaire et où la contre-révolution s’efforce de les fausser et de les paralyser.
 
 Tolérer indéfiniment, par je ne sais quel respect superstitieux que l’Angleterre conservatrice n’a pas connu, l’exploitation sans scrupules des formes de la liberté dans l’intérêt de la réaction, ce serait l’abdication et la banqueroute de la Révolution. Celle-ci doit des réalités à la démocratie, des réformes au prolétariat : elle ne nourrira et ne satisfera ni l’un ni l’autre avec les viandes creuses de l’obstruction, de l’inertie et des parades nationalistes.
 
@@ -914,7 +914,7 @@ Monsieur le président,
 
 Je n’ai connu que par le Bulletin du 15 décembre votre réponse à MM. Bouglé, Rist et Louis Comte, et ne pouvant en approuver les termes, j’ai été sur le point de donner ma démission de membre du comité central. Je n’ai été retenu de le faire que sur les instances d’un de nos meilleurs collègues, à la suite d’un appel que j’aurais eu mauvaise grâce à ne pas écouter.
 
-Je lui avais exprimé mon ennui de voir le comité central engagé par vous dans des considérations politiques étrangères à l’esprit de la Ligue.
+[p. 70] Je lui avais exprimé mon ennui de voir le comité central engagé par vous dans des considérations politiques étrangères à l’esprit de la Ligue.
 
 Aujourd’hui, par votre article de l’*Humanité,* vous accentuez encore cette tendance; vous vous exprimez en tant que président de la Ligue, et, « fort de votre conscience », vous considérez des *complices* ou *dupes* des nationalistes les républicains qui ont voté selon leur conscience, sans se préoccuper de la raison d’État, en horreur jadis à la Ligue des Droits de l’Homme.
 
@@ -928,7 +928,7 @@ PAUL GUIEYSSE
 
 > A la date déjà lointaine où ma conception socialiste, progressivement élaborée, n’avait pas encore, de par une expérience irrésistible, entraîné pour corollaire dans mon esprit l’idée d’une méthode nettement révolutionnaire, le ministère des Affaires étrangères avait cru devoir rougir ma boutonnière. Ce fut mon front qui se mit à rougir quand, à peine lancé dans la bataille pour le droit, je vis à quels contacts, à quelles complicités, à quels silences semblait devoir me condamner le port de cet insigne.
 
-Ci après l’article que M. Gabriel Trarieux voulut faire passer dans *l’Aurore* et que M. Clemenceau ne put insérer; nous avons composé sur le manuscrit de M. Trarieux, et il a relu ses épreuves :
+Ci après l’article que M. Gabriel Trarieux voulut faire passer dans *l’Aurore* et que M. Clemenceau ne [p. 71] put insérer; nous avons composé sur le manuscrit de M. Trarieux, et il a relu ses épreuves :
 
 ## Pour la Ligue
 
@@ -936,13 +936,13 @@ Puisqu’il y a, au sein du comité central de la Ligue des Droits de l’Homme,
 
 \* \* \*
 
-Car cette histoire, comme toutes les autres, est tout de même un peu moins simple que les mécontents ne l’ont faite et qu’elle ne semble au public. Et d’abord, il ne s’est élevé aucun débat sur la question de principe. Sur le principe, chose admirable, tout le monde ou presque tout le monde fut toujours d’accord. Il était bien clair que la Ligue, après avoir avec énergie, en mainte occasion antérieure, comme l’a rappelé Pressensé, réclamé la destruction des dossiers secrets, ne pouvait varier sur ce point et tout à coup se démentir. Où il y a discussion s’est ouverte, c’est sur l’opportunité plus ou moins grande d’une manifestation nouvelle de ce sentiment bien connu. Deux opinions se sont ici fait jour : l’une, par souci de loyalisme, par excès de loyalisme à mon sens, mais peu importe, craignait par là de faire le jeu d’une opposition trop habile et d’une écœurante mauvaise foi, craignait de voir exploiter un blâme par des commentaires perfides et de susciter à la légère de dangereux malentendus. L’autre, soucieuse avant tout de garder à la Ligue sa force, son intégrité historique, sa verdeur, sa saveur des contingences parlementaires, et, même alors ou alors surtout qu’il s’agissait d’amis en faute, marquer nettement cette faute pour en limiter les effets. Ces deux opinions, honorables et défendables l’une et l’autre, ont été défendues tour à tour. J’ai fait, pour ma part, ce que j’ai pu pour faire prévaloir la seconde. Mon lucide collègue Painlevé a déposé, dans le même sens, un ordre du jour catégorique. Nous avons été battus, voilà tout. Il est fâcheux que MM. Reinach, Guieysse et Bourgeois n’aient pas assisté au combat. Il est possible que leur éloquence en eût modifié l’issue. Ils ont préféré, le lendemain, s’en aller, non sans quelque pompe. Nous autres nous sommes restés, et n’avons pas le sentiment d’avoir renié quelque chose de nos intimes convictions.
+Car cette histoire, comme toutes les autres, est tout de même un peu moins simple que les mécontents ne l’ont faite et qu’elle ne semble au public. Et d’abord, il ne s’est élevé aucun débat sur la question de principe. Sur le principe, chose admirable, tout le monde ou presque tout le monde fut toujours d’accord. Il était bien clair que la Ligue, après avoir avec énergie, en mainte occasion antérieure, comme l’a rappelé Pressensé, réclamé la destruction des dossiers secrets, ne pouvait varier sur ce point et tout à coup se démentir. Où il y a discussion s’est ouverte, c’est sur l’opportunité plus ou moins grande d’une manifestation nouvelle de ce sentiment bien connu. Deux opinions se sont ici fait jour : l’une, par souci de loyalisme, par excès de loyalisme à mon sens, mais peu importe, craignait par là de faire le jeu d’une opposition trop habile et d’une [p. 72] écœurante mauvaise foi, craignait de voir exploiter un blâme par des commentaires perfides et de susciter à la légère de dangereux malentendus. L’autre, soucieuse avant tout de garder à la Ligue sa force, son intégrité historique, sa verdeur, sa saveur des contingences parlementaires, et, même alors ou alors surtout qu’il s’agissait d’amis en faute, marquer nettement cette faute pour en limiter les effets. Ces deux opinions, honorables et défendables l’une et l’autre, ont été défendues tour à tour. J’ai fait, pour ma part, ce que j’ai pu pour faire prévaloir la seconde. Mon lucide collègue Painlevé a déposé, dans le même sens, un ordre du jour catégorique. Nous avons été battus, voilà tout. Il est fâcheux que MM. Reinach, Guieysse et Bourgeois n’aient pas assisté au combat. Il est possible que leur éloquence en eût modifié l’issue. Ils ont préféré, le lendemain, s’en aller, non sans quelque pompe. Nous autres nous sommes restés, et n’avons pas le sentiment d’avoir renié quelque chose de nos intimes convictions.
 
 \* \* \*
 
 Je ne veux faire injure à personne. Mais enfin, puisque nos anciens collègues nous font la leçon d’assez haut — suivis en cela ou précédés par divers professeurs de Toulouse, de Montpellier et d’autres lieux — j’ai bien le droit de me défendre, ou plutôt de défendre la Ligue, dont les adversaires, bien vite, se hâtent d’annoncer la débâcle, j’ai le droit et le devoir de réduire à leurs proportions véritables ces départs un peu solennels.
 
-Ce n’est pas calomnier Émile Bourgeois, dont j’estime autant que personne la droiture et l’esprit de finesse, de dire que de tous nos collègues il était le plus invisible. Lui-même d’ailleurs, dans sa lettre, s’en accuse de bonne grâce. Automatiquement, en vertu du règlement qui nous régit, il allait cesser avant peu de faire partie du Comité. Il a voulu devancer cette date. Cela est fâcheux, sans nul doute. Mais on s’ôte quelque autorité, il voudra bien en convenir, pour censurer les actes publics d’une Association comme la Ligue — où les fonctions sont agissantes et nullement honorifiques — quand, de soi-même et dès longtemps, on cessa d’y collaborer.
+Ce n’est pas calomnier Émile Bourgeois, dont j’estime autant que personne la droiture et l’esprit de finesse, de dire que de tous nos collègues il était le plus invisible. Lui-même d’ailleurs, dans sa lettre, s’en accuse de bonne grâce. Automatiquement, en vertu du règlement qui nous régit, il allait cesser avant peu de faire partie du Comité. Il a voulu devancer cette date. Cela est fâcheux, sans nul doute. Mais on s’ôte quelque autorité, il voudra bien en convenir, [p. 73] pour censurer les actes publics d’une Association comme la Ligue — où les fonctions sont agissantes et nullement honorifiques — quand, de soi-même et dès longtemps, on cessa d’y collaborer.
 
 Ce n’est pas le cas de M. Paul Guieysse, de qui le bon sens énergique, la haute raison, aux heures difficiles, nous furent souvent précieux. Et j’avoue que je comprends mal de quel scrupule il se troubla. Parlementaire, il avait marqué, avec éclat, son attitude dans cette crise douloureuse. Il ne pouvait donc avoir la crainte qu’on le soupçonnât de partager l’avis dominant à la Ligue. Et je crois savoir, en effet, que cette divergence de vues n’entre pour rien dans sa décision. Non, M. Guieysse s’en va pour un article de *l’Humanité* signé par Francis de Pressensé sous sa responsabilité propre et qui engage que lui seul. C’est le départ bien facile... surtout lorsqu’en d’autres circonstances, qu’il ne peut avoir oubliées, M. Guieysse, attaqué à tort, vit se serrer autour de lui ce même Comité dont, aujourd’hui, il se sépare brusquement.
 
@@ -950,7 +950,7 @@ La Ligue peut regretter ces adieux. Mais il est permis de noter qu’ayant fonct
 
 \* \* \*
 
-Et il y a enfin *Pages Libres.* Cette jeune Revue intrépide qui aime çà et là, distribuer les vérités rudes et toniques, se demande, accablant son silence en maintes occasions clairsemées, se demande, avec une verte ironie, ce qui peut bien intéresser le Comité central de la Ligue. Je vais le lui dire. Ce qui l’intéresse, c’est ce qui fait sa besogne propre, à savoir la réparation quotidienne, incessante, des injustices subies. Cette tâche, qui n’a rien à voir avec les débats politiques, qui est rebutante et obscure, ne prête guère à beaux effets. Mais ceux qui en sont les victimes, de ces dénis de justice sans nombre, la trouvent prodigieusement utile. *Pages Libres* n’a qu’à demander à Mᵉ Mesmin, le défenseur des ouvriers de Neuvilly, le rôle joué par la Ligue dans la préparation de la défense, dans la contre-enquête ordonnée, et elle sera renseignée. Je sais bien que nul n’est impeccable! Il est évident, il est déplorable, mais il est fatal, il est humain, que dans un Comité de trente-six membres, surtout composé d’hommes libres, il se produise des divisions sur les questions les plus vitales, celles mêmes qui sans cesse surgissent dans le parti républicain.
+Et il y a enfin *Pages Libres.* Cette jeune Revue intrépide qui aime çà et là, distribuer les vérités rudes et toniques, se demande, accablant son silence en maintes occasions clairsemées, se demande, avec une verte ironie, ce qui peut bien intéresser le Comité central de la Ligue. Je vais le lui dire. Ce qui l’intéresse, c’est ce qui fait sa besogne propre, à savoir la réparation quotidienne, incessante, des [p. 74] injustices subies. Cette tâche, qui n’a rien à voir avec les débats politiques, qui est rebutante et obscure, ne prête guère à beaux effets. Mais ceux qui en sont les victimes, de ces dénis de justice sans nombre, la trouvent prodigieusement utile. *Pages Libres* n’a qu’à demander à Mᵉ Mesmin, le défenseur des ouvriers de Neuvilly, le rôle joué par la Ligue dans la préparation de la défense, dans la contre-enquête ordonnée, et elle sera renseignée. Je sais bien que nul n’est impeccable! Il est évident, il est déplorable, mais il est fatal, il est humain, que dans un Comité de trente-six membres, surtout composé d’hommes libres, il se produise des divisions sur les questions les plus vitales, celles mêmes qui sans cesse surgissent dans le parti républicain.
 
 Oui, sur l’Amnistie, sur les fiches, sur le renvoi ou le non-renvoi devant un conseil de guerre, ces divisions se sont produites. Et précisément, sur ces questions, je me suis trouvé, chaque fois, de l’avis de la minorité. Ce n’est pas une raison, à mon sens, pour abandonner la partie, ce n’est pas une raison pour déprécier un instrument tel que la Ligue, né de circonstances extraordinaires qui ne se renouvelleront pas, un instrument qui, chaque jour, rend les plus signalés services et peut en rendre de plus grands encore, ce n’est pas une raison pour le rejeter, en un jour de méchante humeur, par une intransigeance facile et facilement glorieuse, qui, à s’y méprendre, ressemble à de l’amour-propre déçu.
 
@@ -962,7 +962,7 @@ Toulouse, 26 décembre
 
 Mon cher ami,
 
-Je ne pense pas que M. de Pressensé ait spécialement visé, dans son article du 25 décembre sur la Délation, les modestes militants de province dont les lettres au *Comité central des Droits de l’Homme* ont amené, indirectement, les démissions que l’on sait. Toutefois, au milieu de tant d’épithètes que M. de Pressensé prodigue à ceux qui ne pensent pas comme lui, chacun de nous peut se sentir atteint, chacun se demande avec inquiétude s’il est lui aussi « complice » ou « dupe », crédule ou hypocrite, béotien ou pharisien.
+Je ne pense pas que M. de Pressensé ait spécialement visé, dans son article du 25 décembre sur la Délation, les modestes militants de province dont les lettres au *Comité central des Droits de l’Homme* ont amené, indirectement, les démissions que l’on sait. Toutefois, au milieu de tant [p. 75] d’épithètes que M. de Pressensé prodigue à ceux qui ne pensent pas comme lui, chacun de nous peut se sentir atteint, chacun se demande avec inquiétude s’il est lui aussi « complice » ou « dupe », crédule ou hypocrite, béotien ou pharisien.
 
 J’espère donc que vous voudrez bien m’accorder l’hospitalité que M. de Pressensé se plaint de ne pas trouver ailleurs, et me permettre d’expliquer ce que je demandais à notre *Ligue* — ce que demandaient avec moi, je le sais, un bon nombre des premiers « dreyfusards ».
 
@@ -972,13 +972,13 @@ Ce que la *Ligue des Droits de l’Homme* aurait sûrement fait il y a six ou se
 
 On nous répond qu’elle aime mieux « choisir son heure ».
 
-— Mais quelle heure mieux choisie que celle où les fonctionnaires dont les droits sont en cause ne sont pas, pour la plupart, au nombre de ses amis politiques? Quelle meilleure occasion de réfuter par un acte éclatant, une calomnie trop répandue, et de prouver une fois de plus que la *Ligue* ne demande pas aux gens, avant de s’affilier leur droit, la couleur de leur opinion?
+[p. 76] — Mais quelle heure mieux choisie que celle où les fonctionnaires dont les droits sont en cause ne sont pas, pour la plupart, au nombre de ses amis politiques? Quelle meilleure occasion de réfuter par un acte éclatant, une calomnie trop répandue, et de prouver une fois de plus que la *Ligue* ne demande pas aux gens, avant de s’affilier leur droit, la couleur de leur opinion?
 
 On nous laisse entendre que la *Ligue* aurait paru, de la sorte, « faire le jeu » des partis d’opposition. — Nous répondons que la *Ligue* en tant que *Ligue* n’a pas à entrer dans les voies de l’opportunisme parlementaire. Libre à ceux de ses membres qui sont à la Chambre, d’y manœuvrer, suivant leur conscience éclairée par les incidents de séance, et au mieux des intérêts qui leur sont légitimement chers. Mais la *Ligue* s’était constituée pour combattre les partis en s’en distinguant, pour rappeler en toute occasion les principes de justice qu’ils ont laissés les uns et les autres entraînés à oublier. Quand on lui demande de rappeler ces principes, et de dire les quelques paroles nettes que sa conscience publique attend d’elle, se laissera-t-elle juguler — elle qui s’est si vaillamment dégagée naguère de la « raison d’État » par la « raison de parti »?
 
 Est-ce à dire que nous acceptions pour autant, « la bouche ouverte et les yeux fermés » les vertueux commentaires du nationalisme? — Nous savons pertinemment au contraire, que sur toute cette affaire les faits allégués aussi bien que les principes engagés,— les nationalistes ont entassé, comme il était naturel, accumulé les équivoques à plaisir — par exemple ils ont systématiquement travesti les intentions des « délateurs » comme exagéré la portée des « délations » — que d’autre part ils laissent méthodiquement dans l’ombre les devoirs de loyauté élémentaire qui s’imposent à tout représentant des pouvoirs publics... Mais nous maintenons qu’il appartenait précisément à la *Ligue* de dissiper ces équivoques; c’était sa mission propre, de mettre un terme au trouble des consciences en expliquant clairement ce qui était explicable, en blâmant énergiquement ce qui était blâmable. L’affaire en valait la peine. Et il n’y suffisait pas d’un silence prudent.
 
-Il nous semble que pendant cette fâcheuse période notre *Comité central*, pour des raisons incompréhensibles à la province, a été comme en sommeil. Puisse la « naïveté » provinciale achever de le réveiller!
+[p. 77] Il nous semble que pendant cette fâcheuse période notre *Comité central*, pour des raisons incompréhensibles à la province, a été comme en sommeil. Puisse la « naïveté » provinciale achever de le réveiller!
 
 C. BOUGLÉ
 
@@ -994,7 +994,7 @@ A Caen, l’association républicaine, à la fin de sa réunion générale annue
 
 Je me suis cru obligé de donner ma démission, non de l’Association républicaine, mais du comité de cette association, en disant que « comme président d’une section de la Ligue des Droits de l’Homme, je ne puis laisser passer sans protestation une doctrine qui est l’équivalent de celle du *faux patriotique*. C’était le faux justifié par la raison d’État, c’est la diffamation justifiée par l’intérêt de parti. Je ne sais lequel est le pire. »
 
-Par ménagement pour nos amis politiques, et pour mon collègue et ami [Liguier], qui a été, en cette affaire, absolument candide, je n’ai pas publié ma lettre, mais j’ai tenu à me dégager personnellement en écrivant dans un journal local un article contre les notes secrètes et à dégager ma section en lui faisant approuver à l’unanimité un vœu tendant à ajouter au texte législatif de Marcel Sembat, l’indication d’une sanction pénale. Nous demandons que l’introduction dans le dossier d’un fonctionnaire d’une pièce dépourvue de numéro d’ordre soit assimilée à un faux en écriture publique. A mon avis, c’est l’attitude qu’il aurait fallu prendre dès le début. Mais je ne comprends pas Pressensé qui parle de « choisir son heure, ses raisons et ses alliés » pour défendre la cause de la suppression des notes secrètes. On ne retrouvera jamais pareille occasion. Et si nous attendons, on nous répondra : Vous vous en êtes trop servis pour avoir le droit de les condamner.
+Par ménagement pour nos amis politiques, et pour mon collègue et ami [Liguier], qui a été, en cette affaire, absolument candide, je n’ai pas publié ma lettre, mais j’ai tenu à me dégager personnellement en écrivant dans un journal [p. 78] local un article contre les notes secrètes et à dégager ma section en lui faisant approuver à l’unanimité un vœu tendant à ajouter au texte législatif de Marcel Sembat, l’indication d’une sanction pénale. Nous demandons que l’introduction dans le dossier d’un fonctionnaire d’une pièce dépourvue de numéro d’ordre soit assimilée à un faux en écriture publique. A mon avis, c’est l’attitude qu’il aurait fallu prendre dès le début. Mais je ne comprends pas Pressensé qui parle de « choisir son heure, ses raisons et ses alliés » pour défendre la cause de la suppression des notes secrètes. On ne retrouvera jamais pareille occasion. Et si nous attendons, on nous répondra : Vous vous en êtes trop servis pour avoir le droit de les condamner.
 
 Il y avait autre chose à faire. Il y avait à dire : Vous nous offrez l’occasion de rompre avec une vieille tradition créée par vous, un héritage des régimes monarchiques, incompatible avec les principes démocratiques, à savoir les notes secrètes. Nous protestons contre la délation officielle aussi bien que contre la délation officieuse.
 
@@ -1014,7 +1014,7 @@ Je ne me sens convaincu ni par les arguments politiques de M. de Pressensé ni p
 
 Il me semble que notre devoir à tous est de rester dans la Ligue, pour y défendre son esprit originel, pour y protester contre les déviations qu’on lui fait subir. Tel est aussi le sentiment de M. Comte, à qui j’en parlais ici hier.
 
-Seulement il faudrait nous grouper, nous voir, former un *bloc* en vue du prochain congrès.
+[p. 79] Seulement il faudrait nous grouper, nous voir, former un *bloc* en vue du prochain congrès.
 
 A la suite d’une discussion sur la séparation (question des fédérations interdépartementales) j’ai cru devoir donner ma démission de vice-président, mais je ne songe pas à quitter la Ligue.
 
@@ -1042,7 +1042,7 @@ Brest, 19 décembre 1904
 
 Monsieur,
 
-Je viens de lire, dans le *Bulletin officiel* de la Ligue, la lettre que vous avez adressée au Comité central à propos des affaires de délation, ainsi que la réponse de M. de Pressensé.
+Je viens de lire, dans le *Bulletin officiel* de la Ligue, la lettre que vous avez adressée au Comité central à propos [p. 80] des affaires de délation, ainsi que la réponse de M. de Pressensé.
 
 Je n’ai pas besoin de vous dire que cette réponse, bien qu’ayant été approuvée à l’unanimité par le Comité central, est très loin de me convaincre, et surtout de me satisfaire. Si elle traduisait les sentiments véritables de la Ligue, il vaudrait autant dire que la Ligue, abdiquant toute fonction moralisatrice, se résigne à n’être plus qu’un club, un groupement de politiciens n’ayant d’autre idéal que la réussite par tous les moyens.
 
@@ -1057,7 +1057,7 @@ Professeur à l’École navale,
 6, rue Amiral-Linois, Brest,
 Secrétaire de la Section.
 
-un projet de protestation qui émanait je crois des Montpéliérains :
+[p. 81] un projet de protestation qui émanait je crois des Montpéliérains :
 
 Les soussignés,
 
@@ -1077,7 +1077,7 @@ Que du moment où, par l’affaire dite des fiches secrètes, la conscience publ
 
 Que s’il est vrai que, dans le cas présent, les personnes lésées ne comptent pas, en majorité, parmi les amis de la Ligue, elle doit saisir avec d’autant plus d’empressement cette occasion de montrer une fois de plus qu’elle n’attend pas, pour aider ceux qui sont victimes de quelque pratique condamnable, d’avoir apprécié la nuance de leurs opinions;
 
-Qu’enfin, s’il est vrai que sur cette affaire — et sur les faits allégués aussi bien que sur les principes engagés — les partis d’opposition ont entassé les équivoques à plaisir, c’est pour la Ligue une raison de plus d’intervenir, de dissiper ces équivoques par un examen direct et approfondi, de mettre un terme au trouble des consciences en expliquant clairement ce qui est explicable et en blâmant énergiquement ce qui est blâmable,
+[p. 82] Qu’enfin, s’il est vrai que sur cette affaire — et sur les faits allégués aussi bien que sur les principes engagés — les partis d’opposition ont entassé les équivoques à plaisir, c’est pour la Ligue une raison de plus d’intervenir, de dissiper ces équivoques par un examen direct et approfondi, de mettre un terme au trouble des consciences en expliquant clairement ce qui est explicable et en blâmant énergiquement ce qui est blâmable,
 
 Souhaitent que, à propos de l’affaire dite des fiches, la question des droits et des devoirs des différents fonctionnaires soit évoquée à nouveau par le Comité central.
 
@@ -1095,7 +1095,7 @@ La question est complexe, mais il faudrait se demander :
 
 2° Si c’est oui, alors il faut faire quelque crédit aux hommes politiques sur les moyens qu’ils ont de se renseigner;
 
-3° Dans quels cas ce *quelque crédit* dépasse-t-il les limites permises ?
+3° [p. 83] Dans quels cas ce *quelque crédit* dépasse-t-il les limites permises ?
 
 Voilà où nous pourrions nous entendre, et je ne défendrai ni les officiers qui rapportent des propos entendus au mess, ni l’organisation officielle des fiches du Grand Orient, ni non plus la lâcheté du ministère qui désavoue et frappe ses propres correspondants... Mais les pauvres diables dont le nom est publié qui ont sollicité de gens, auxquels ils ont promis le secret, des renseignements sur des *faits publics et notoires*, et qui les ont transmis sans y voir de malice, et contre qui tout le monde crie, et ceux qui faisaient la même chose sous le régime antérieur, et *ceux pour lesquels ils l’ont fait*, ceux-là aussi ne sont pas sans intérêt; car ils sont les victimes de plusieurs trahisons accumulées. Nous ne devons pas leur faire porter le poids de cinq années de rancunes accumulées contre nous, quelle qu’ait été leur imprudence et parfois (mais parfois seulement) pis.
 
@@ -1113,7 +1113,7 @@ Mon cher collègue,
 
 J’avais également songé à provoquer une nouvelle assemblée générale extraordinaire.
 
-Nous ne serions pas suivis par tous si nous voulions trop demander. Je crois qu’on pourrait trouver une manière convenable de présenter les choses.
+Nous ne serions pas suivis par tous si nous voulions trop [p. 84] demander. Je crois qu’on pourrait trouver une manière convenable de présenter les choses.
 
 Pressensé est exactement dans l’état d’esprit où se trouvaient beaucoup d’officiers au commencement de l’affaire Dreyfus. Ils disaient comme nous : « C’est une sale affaire! Il ne faut pas nous laisser entraîner; il faut sauver l’honneur de l’armée. » Et ils essayaient des diversions, accusaient leurs adversaires, atténuaient ce qui ne pouvait plus être caché, etc. Comparez la lettre de Pressensé, et certains de ses articles de *l’Humanité* avec les discours de Méline et des cinq ministres de la guerre, vous verrez que c’est la même chose. C’est ainsi que des officiers très honnêtes gens, faisant un pas après un autre, en sont arrivés à la doctrine du faux patriotique. Pressensé est parti sur une voie toute semblable.
 
@@ -1133,7 +1133,7 @@ Deux lignes au galop.
 
 Je vous envoie les documents que vous demandez à Meslier.
 
-Je crois qu’il serait *important* que les notes ne fussent pas publiées avant que les listes aient été remises au Comité central.
+Je crois qu’il serait *important* que les notes ne fussent [p. 85] pas publiées avant que les listes aient été remises au Comité central.
 
 Une lettre d’Émile Bourgeois reçue récemment et que je vous transmettrai me confirme dans cette idée.
 
@@ -1157,7 +1157,7 @@ C’est seulement la première année que le trésorier m’a réclamé ma cotis
 
 Il est fâcheux que la Ligue n’ait pas un annuaire. Il est probable qu’elle compte bien des personnes, des sentiments desquelles je pourrais répondre; mais comment les connaître?
 
-De cette façon, le Comité central est tout puissant et les membres de province n’ont aucun moyen de tenter une opposition quelconque. — Cette opposition ne pourrait d’ailleurs être bien sérieuse, car je crois que maintenant ceux qui veulent la liberté pour les autres comme pour eux-mêmes ne sont plus qu’une bien petite minorité dans la Ligue.
+[p. 86] De cette façon, le Comité central est tout puissant et les membres de province n’ont aucun moyen de tenter une opposition quelconque. — Cette opposition ne pourrait d’ailleurs être bien sérieuse, car je crois que maintenant ceux qui veulent la liberté pour les autres comme pour eux-mêmes ne sont plus qu’une bien petite minorité dans la Ligue.
 
 Veuillez, cher monsieur, agréer l’expression de mes sentiments dévoués.
 
@@ -1183,7 +1183,7 @@ Paris, 10, rue Fromentin, 30 décembre 1904
 
 Monsieur et cher collègue,
 
-Je vous prie de joindre ma signature à celles que vous recueillez en manière de protestation contre l’attitude du Comité central en face des pratiques de délation. Il est regrettable que la grande leçon qu’aurait dû être l’Affaire Dreyfus soit déjà oubliée et que trop de nos collègues ne comprennent pas que l’un des droits les plus naturels de l’Homme soit de connaître l’accusation portée contre lui. Il faut — hélas! — que l’éducation jésuitique ait bien atrophié les cerveaux, par atavisme, pour que ceux-là même qui font métier de combattre le jésuitisme ne voient pas l’immoralité qu’il y a à emprunter aux Jésuites leurs procédés.
+Je vous prie de joindre ma signature à celles que vous recueillez en manière de protestation contre l’attitude du [p. 87] Comité central en face des pratiques de délation. Il est regrettable que la grande leçon qu’aurait dû être l’Affaire Dreyfus soit déjà oubliée et que trop de nos collègues ne comprennent pas que l’un des droits les plus naturels de l’Homme soit de connaître l’accusation portée contre lui. Il faut — hélas! — que l’éducation jésuitique ait bien atrophié les cerveaux, par atavisme, pour que ceux-là même qui font métier de combattre le jésuitisme ne voient pas l’immoralité qu’il y a à emprunter aux Jésuites leurs procédés.
 
 Veuillez agréer, monsieur et cher collègue, l’assurance de ma profonde sympathie.
 
@@ -1208,7 +1208,7 @@ A. DESPOIS
 
 Monsieur,
 
-Membre de la Ligue des Droits de l’Homme, je vous envoie mon adhésion à la déclaration que vous proposez. Je comptais quitter la Ligue au 1ᵉʳ janvier, mais votre intervention me fait changer d’avis, en montrant qu’il y a possibilité d’y introduire des pratiques meilleures.
+Membre de la Ligue des Droits de l’Homme, je vous envoie mon adhésion à la déclaration que vous proposez. Je comptais quitter la Ligue au 1ᵉʳ janvier, mais votre [p. 88] intervention me fait changer d’avis, en montrant qu’il y a possibilité d’y introduire des pratiques meilleures.
 
 Votre tout dévoué.
 
@@ -1235,7 +1235,7 @@ Depuis plusieurs jours, je m’emploie moi-même ici à recueillir des signature
 
 Il est inexplicable que la passion politique aveugle les partis dans notre pays au point de faire perdre à nos collègues du Comité Central de la Ligue des Droits de l’Homme le souvenir du véritable objet pour lequel cette ligue a été fondée.
 
-Il y a cinq années, nous avons protesté contre un gouvernement qui, pour des raisons politiques, s’obstinait à couvrir et à nier certaines fautes. Aujourd’hui, nous voyons, par un retour de choses analogue, nos alliés d’alors arrivés au pouvoir s’obstiner de même à couvrir et à nier des fautes non moins graves. Il n’est pas possible que de pareils faits ne soulèvent pas l’indignation des républicains lorsque nous aurons su les avertir; nous ne voulons pas laisser cette tache sur l’honneur de notre parti. C’est le moment ou jamais de montrer qu’il y a cinq ans, nous avons été de bonne foi et que, à l’opposition ou au pouvoir, nous voulons pratiquer la *même* justice.
+Il y a cinq années, nous avons protesté contre un gouvernement qui, pour des raisons politiques, s’obstinait à couvrir et à nier certaines fautes. Aujourd’hui, nous voyons, [p. 89] par un retour de choses analogue, nos alliés d’alors arrivés au pouvoir s’obstiner de même à couvrir et à nier des fautes non moins graves. Il n’est pas possible que de pareils faits ne soulèvent pas l’indignation des républicains lorsque nous aurons su les avertir; nous ne voulons pas laisser cette tache sur l’honneur de notre parti. C’est le moment ou jamais de montrer qu’il y a cinq ans, nous avons été de bonne foi et que, à l’opposition ou au pouvoir, nous voulons pratiquer la *même* justice.
 
 Votre bien dévoué,
 
@@ -1259,7 +1259,7 @@ J. CHARMONT
 VIGIÉ, doyen de la Faculté de droit, Montpellier.
 DE ROUVILLE, doyen honoraire de la Faculté des sciences, Montpellier.
 ÉTIENNE DE ROUVILLE, docteur ès-sciences.
-G. DE ROUVILLE, professeur à la Faculté de médecine, Montpellier.
+G. [p. 90] DE ROUVILLE, professeur à la Faculté de médecine, Montpellier.
 Dʳ LENHARDT, médecin à Montpellier.
 J. PRUDHOMMEAUX, secrétaire de la Paix par le Droit, Nîmes.
 JEAN APPLETON, président de la section de Lyon.
@@ -1297,7 +1297,7 @@ Et maintenant, c’est fait!
 
 27 décembre 1904.
 
-Daniel Brun, membre de la Ligue des Droits de l’homme, applaudit de toutes ses forces à la protestation dont a pris l’initiative M. Bouglé avec quelques collègues, protestation sans laquelle il allait envoyer sa démission de membre de la Ligue.
+[p. 91] Daniel Brun, membre de la Ligue des Droits de l’homme, applaudit de toutes ses forces à la protestation dont a pris l’initiative M. Bouglé avec quelques collègues, protestation sans laquelle il allait envoyer sa démission de membre de la Ligue.
 
 31 décembre 1904.
 18, rue d’Orléans, Neuilly-sur-Seine.
@@ -1311,7 +1311,7 @@ Mon cher ami,
 
 Je suis absolument d’accord avec vous dans le jugement à porter sur la réponse de Pressensé. Il a eu très grand tort au lieu de s’associer purement et simplement au blâme que Rist, Comte et vous aviez formulé contre la délation systématique organisée par la Franc-Maçonnerie au ministère de la guerre, d’entrer dans une série de distinguo qui sont peut-être à leur place dans la presse ou à la tribune du Parlement mais qui ne conviennent pas à une Ligue chargée de défendre des principes ou des individus lésés dans leurs droits.
 
-Mais je ne suis pas d’avis, après vos protestations et celles de Reinach, Bourgeois et Guieysse, de faire la démarche nouvelle à laquelle vous me demandez de m’associer. Elle pourrait amener beaucoup de ligueurs à quitter la Ligue et j’estime que, malgré les erreurs commises par beaucoup de sections et par le Comité central, elle rend encore et peut rendre beaucoup de services. J’ai dû déjà retenir plus d’un membre prêt à donner leur démission, croyant que Reinach et Guieysse avaient quitté la Ligue avec le Comité central : Et je suis si dégoûté en voyant les modérés, les Picot, P. Leroy-Beaulieu et *tutti quanti*, se mettre à la remorque des nationalistes pour protester au nom de la Légion d’Honneur après avoir pris le rôle de chiens muets quand la Légion d’Honneur protégeait Esterhazy et chassait Zola et Pressensé, que je n’ai aucune envie de hurler avec eux. Nous ne pouvons pas empêcher la politique de jouer le premier rôle dans tout cela. Et c’est pour cela que le Comité aurait dû d’un seul mot se dégager de la question politique et dire simplement qu’il condamnait avec tout le monde des pratiques blâmables et était prêt à travailler à la réparation des injustices que ces pratiques auraient pu provoquer.
+Mais je ne suis pas d’avis, après vos protestations et celles de Reinach, Bourgeois et Guieysse, de faire la démarche nouvelle à laquelle vous me demandez de m’associer. Elle pourrait amener beaucoup de ligueurs à quitter la Ligue et j’estime que, malgré les erreurs commises par beaucoup de sections et par le Comité central, elle rend encore et peut rendre beaucoup de services. J’ai dû déjà retenir plus d’un membre prêt à donner leur démission, croyant que Reinach et Guieysse avaient quitté la Ligue avec le Comité central : Et je suis si dégoûté en voyant les modérés, les Picot, P. Leroy-Beaulieu et *tutti quanti*, se mettre à la remorque des nationalistes pour protester au nom de la Légion d’Honneur après avoir pris le rôle de chiens muets quand la Légion d’Honneur protégeait Esterhazy et chassait Zola et Pressensé, que je n’ai aucune envie de hurler avec eux. Nous ne pouvons pas [p. 92] empêcher la politique de jouer le premier rôle dans tout cela. Et c’est pour cela que le Comité aurait dû d’un seul mot se dégager de la question politique et dire simplement qu’il condamnait avec tout le monde des pratiques blâmables et était prêt à travailler à la réparation des injustices que ces pratiques auraient pu provoquer.
 
 Recevez mes vœux bien affectueux pour vous et les vôtres et croyez à mes sentiments tout dévoués.
 
@@ -1335,7 +1335,7 @@ le 23 décembre 1904
 
 (envoyé par le président : Hollard).
 
-Les membres de la section de Clairac, après avoir pris connaissance de la protestation de MM. Bouglé, Comte et Rist contre l’usage des « renseignements secrets », — et de la lettre de M. de Pressensé répondant à cette protestation, — lettre approuvée par le Comité central —
+Les membres de la section de Clairac, après avoir pris connaissance de la protestation de MM. Bouglé, Comte et [p. 93] Rist contre l’usage des « renseignements secrets », — et de la lettre de M. de Pressensé répondant à cette protestation, — lettre approuvée par le Comité central —
 
 N’admettant pas qu’en aucun cas la fin justifie les moyens, expriment leur regret qu’un gouvernement républicain ait été entraîné par les circonstances à user, pour accomplir son œuvre nécessaire et difficile de laïcisation, de procédés qu’ont toujours employés les partis de réaction (dont les scrupules actuels sont d’ailleurs singulièrement suspects), mais qui devraient leur être laissés pour compte;
 
@@ -1359,7 +1359,7 @@ Adde, directeur de l’école primaire supérieure, Lorient ;
 Th. Guillard, négociant, Auray ;
 Desné, professeur au lycée, Pontivy ;
 Simon, propriétaire à Kermaria, canton d’Allaire ;
-A. Henry, directeur de l’école normale; vice-président, de la section de Vannes, (dont Simon, fort éloigné, est président).
+A. Henry, directeur de l’école normale; vice-président, de [p. 94] la section de Vannes, (dont Simon, fort éloigné, est président).
 
 J’espère que mes amis y feront bon accueil.
 
@@ -1392,7 +1392,7 @@ Nous vous prions également de transmettre ce texte aux membres des autres secti
 
 BOUGLÉ, professeur à l’Université de Toulouse; BONNET, CHARMONT, MESLIN, MILHAUD, professeurs à l’Université de Montpellier.
 
-Les membres soussignés de la Ligue des Droits de l’Homme regrettent que le Comité central n’ait pas cru devoir désavouer par une délibération formelle les pratiques de délation incontestablement introduites dans l’armée et qu’il ait paru ainsi préférer des intérêts politiques momentanés à l’intérêt permanent de la République et à la défense des Droits de l’Homme.
+[p. 95] Les membres soussignés de la Ligue des Droits de l’Homme regrettent que le Comité central n’ait pas cru devoir désavouer par une délibération formelle les pratiques de délation incontestablement introduites dans l’armée et qu’il ait paru ainsi préférer des intérêts politiques momentanés à l’intérêt permanent de la République et à la défense des Droits de l’Homme.
 
 Adhésions parisiennes :
 
@@ -1418,7 +1418,7 @@ M., madame et mademoiselle MARCOU, boulevard de Port-Royal, Paris;
 F. ROBILLARD, Toulon;
 GOBLOT (pour la section de Caen).
 
-Le Havre, le 2 janvier 1905
+[p. 96] Le Havre, le 2 janvier 1905
 
 Monsieur,
 
@@ -1438,7 +1438,7 @@ Voici une déclaration que je soumets à votre critique :
 
 « La section...
 
-Après avoir pris connaissance de (lettre du Comité central — lettres de divers membres — votre déclaration, etc.) tout en reconnaissant que le gouvernement a le droit et le devoir de se renseigner sur les citoyens qui détiennent, de par leurs fonctions, une partie de l’autorité de l’État,
+Après avoir pris connaissance de (lettre du Comité central — lettres de divers membres — votre déclaration, etc.) tout [p. 97] en reconnaissant que le gouvernement a le droit et le devoir de se renseigner sur les citoyens qui détiennent, de par leurs fonctions, une partie de l’autorité de l’État,
 
 estime,
 
@@ -1458,7 +1458,7 @@ le prie de mettre cette question de la délation à l’ordre du jour du prochai
 
 De cette manière, le droit du gouvernement de se renseigner sur ceux à qui l’État confie une part de son autorité, est nettement reconnu, et ce droit me paraît conforme aux principes de la Ligue. — Il est limité au rôle spécial que peuvent jouer ces citoyens, en raison de leurs fonctions, en laissant strictement de côté leurs droits de citoyens et d’hommes. — Le caractère secret de l’enquête est supprimé quant à ces résultats; les intéressés peuvent donc se défendre, ou être avertis et au besoin mis dans l’impossibilité de détourner de son véritable but l’autorité que l’État leur a conférée.
 
-Peut-être avez-vous sur cette question d’autres idées que les miennes. Je vous serai, soyez-en persuadé, très reconnaissant de bien vouloir me les indiquer.
+Peut-être avez-vous sur cette question d’autres idées que [p. 98] les miennes. Je vous serai, soyez-en persuadé, très reconnaissant de bien vouloir me les indiquer.
 
 Cet échange de vues me rappellera le bon temps de l’affaire Dreyfus, celui où nous ne faisions pas de politique électorale ou parlementaire!
 
@@ -1480,7 +1480,7 @@ J’ai reçu, peu après votre lettre, le texte de la déclaration relative aux 
 
 Quelques-uns de mes amis m’ont fait remarquer qu’une certaine confusion d’idées pouvait être créée par l’emploi de la formule « les pratiques de délation incontestablement *introduites* dans l’armée ». Cela semble impliquer que ce système de renseignements n’avait pas été usité jusque-là. Ils sont tout prêts à signer une déclaration dans laquelle ce texte serait légèrement modifié et davantage précisé, à cet endroit-là. La section se réunit le 22. Je vous enverrai à ce moment-là le texte de la résolution que nous aurons adoptée.
 
-Je comptais faire signer la déclaration à M. le pasteur [Rambaud] (un des fondateurs de la section). J’apprends à l’instant qu’il vient d’envoyer sa démission, à la suite de l’attitude de la Ligue dans l affaire de la délation. Les tendances trop exclusivement politiques de la Ligue ont causé ici plusieurs démissions depuis assez peu de temps (M. Bellin, professeur de philosophie, un de nos bons conférenciers, MM. Ballue, Grall, ses collègues au lycée, et plusieurs autres parmi les membres les plus sérieux et les plus assidus). Plusieurs de mes amis m’écrivent qu’il en est de même dans leurs sections. Ces démissions sont tout à fait regrettables et il est triste de voir ainsi la Ligue se décapiter. Il faut agir sans retard, énergiquement, afin que la Ligue ne soit pas détournée plus longtemps de son dessein primitif.
+Je comptais faire signer la déclaration à M. le pasteur [Rambaud] (un des fondateurs de la section). J’apprends à l’instant qu’il vient d’envoyer sa démission, à la suite de l’attitude de la Ligue dans l affaire de la délation. Les tendances trop exclusivement politiques de la Ligue ont causé ici plusieurs démissions depuis assez peu de temps (M. Bellin, professeur de philosophie, un de nos bons [p. 99] conférenciers, MM. Ballue, Grall, ses collègues au lycée, et plusieurs autres parmi les membres les plus sérieux et les plus assidus). Plusieurs de mes amis m’écrivent qu’il en est de même dans leurs sections. Ces démissions sont tout à fait regrettables et il est triste de voir ainsi la Ligue se décapiter. Il faut agir sans retard, énergiquement, afin que la Ligue ne soit pas détournée plus longtemps de son dessein primitif.
 
 Je viens d’écrire à M. de Pressensé pour lui signaler ces différents faits, et lui demander quelles mesures il compte prendre.
 
@@ -1498,7 +1498,7 @@ Je crois que les Sections devraient s’entendre pour demander au Comité centra
 
 6° D’y publier une déclaration précise de la Ligue condamnant le système des renseignements occultes, et déterminant les limites dans lesquelles elle reconnaît au gouvernement le droit de s’informer des opinions de ses agents, et aussi de quelle façon ces renseignements peuvent et doivent être obtenus, contrôlés, communiqués aux intéressés.
 
-Une enquête précise, une déclaration loyale rallieraient à la Ligue des Droits de l’Homme bien des bonnes volontés, et feraient cesser le malaise dont nous souffrons un peu partout. Comme vous avez pris l’initiative de la protestation, une telle enquête demandée par vous aurait, je crois, bien des chances d’être adoptée par le Comité central.
+Une enquête précise, une déclaration loyale rallieraient à la Ligue des Droits de l’Homme bien des bonnes volontés, et feraient cesser le malaise dont nous souffrons un peu [p. 100] partout. Comme vous avez pris l’initiative de la protestation, une telle enquête demandée par vous aurait, je crois, bien des chances d’être adoptée par le Comité central.
 
 Merci pour ce que vous avez déjà fait et pour ce que vous ferez encore. Ne désespérons de rien et rappelons-nous les temps héroïques de la Ligue.
 
@@ -1529,7 +1529,7 @@ ALFRED-B. HENRY
 
 H. HAUSER, professeur à l’Université de Dijon, Faculté des lettres.
 L. DORISON, professeur à l’Université de Dijon, Faculté des lettres.
-E. BATAILLON, professeur à l’Université de Dijon, Faculté des lettres.
+E. [p. 101] BATAILLON, professeur à l’Université de Dijon, Faculté des lettres.
 L. GÉRARD VARET, professeur à l’Université de Dijon, Faculté des lettres.
 GERMAIN MARTIN, professeur agrégé à la Faculté de droit.
 J. FÈVRE, professeur à l’École normale de Dijon.
@@ -1550,7 +1550,7 @@ Cher Monsieur,
 
 Je m’empresse de vous communiquer l’ordre du jour que j’ai fini par faire adopter hier à l’unanimité de 40 votants. Il n’est pas aussi catégorique que je l’aurais désiré, mais nous n’avons cédé en somme que sur la forme aux francs-maçons, nombreux dans notre section.
 
-Si je vous envoie cet ordre du jour, c’est pour vous donner un argument (un si léger suffit parfois) de plus qui détermine votre décision en faveur de votre maintien dans la Ligue. Vous avez bravement et franchement lancé votre protestation. Merci ! Mais comme je souhaite que vous nous restiez pour nous faire du bien.
+Si je vous envoie cet ordre du jour, c’est pour vous donner un argument (un si léger suffit parfois) de plus qui détermine votre décision en faveur de votre maintien dans [p. 102] la Ligue. Vous avez bravement et franchement lancé votre protestation. Merci ! Mais comme je souhaite que vous nous restiez pour nous faire du bien.
 
 Pourriez-vous venir nous voir ici en janvier ? Nous serions si heureux de vous recevoir. Et vous pourriez nous donner une conférence sur un sujet de votre choix et à propos duquel le vrai et pur libéralisme qui vous caractérise serait manifesté.
 
@@ -1574,7 +1574,7 @@ Estiment que la République est obligée par ses principes mêmes de ne s’enqu
 Et appuient les démarches que fera sans tarder le Comité Central pour l’abolition absolue des notes secrètes.
 
 
-une lettre de M. Victor Charbonnel :
+[p. 103] une lettre de M. Victor Charbonnel :
 
 Paris, le 31 décembre 1904
 Cher Monsieur,
@@ -1608,7 +1608,7 @@ Bouglé ne voulait pas que l’on publiât cette lettre ; mais tout le monde sai
 Montpellier, samedi 5 heures
 Mon cher ami,
 
-C’est moi qui vous ai envoyé le jeudi soir un premier pli recommandé contenant quelques signatures et qui vous en ai adressé un second (vendredi matin) pour vous faire parvenir ce que Charmont avait en main.
+C’est moi qui vous ai envoyé le jeudi soir un premier pli recommandé contenant quelques signatures et qui vous en ai [p. 104] adressé un second (vendredi matin) pour vous faire parvenir ce que Charmont avait en main.
 
 Vous devez l’avoir reçu aujourd’hui samedi. C’est tout ce que nous avons.
 
@@ -1643,7 +1643,7 @@ Croyez, monsieur Bouglé, à nos sentiments les plus dévoués.
 J. DEJEAN, professeur de mathématiques, 16, rue d’Amiens, Beauvais.
 
 
-de Paris :
+[p. 105] de Paris :
 
 7 janvier 1905
 
@@ -1676,7 +1676,7 @@ Monsieur et cher collègue,
 
 J’ai sous les yeux le texte de la déclaration relative à l’affaire des fiches que vous avez signée avec messieurs Bonnet, Charmont, Meslin, Michaud et je viens vous donner mon adhésion.
 
-Permettez-moi en même temps de vous féliciter d’avoir pris l’initiative de cette démonstration nécessaire. Étant un des premiers adhérents de notre Ligue et l’un des fondateurs de la section lyonnaise je n’oublie pas dans quel esprit nous nous sommes organisés. Si Trarieux vivait encore il rappellerait, sans doute, que notre but était de doter notre pays d’un instrument de relèvement de la moralité politique.
+Permettez-moi en même temps de vous féliciter d’avoir pris l’initiative de cette démonstration nécessaire. Étant un des premiers adhérents de notre Ligue et l’un des fondateurs de la section lyonnaise je n’oublie pas dans quel esprit [p. 106] nous nous sommes organisés. Si Trarieux vivait encore il rappellerait, sans doute, que notre but était de doter notre pays d’un instrument de relèvement de la moralité politique.
 
 Je vous félicite aussi en me plaçant à un point de vue plus terre à terre. Nous avons vu, il y a six ans, ce qu’il en coûte à un parti politique d’abandonner ses principes : le parti progressiste en est mort. Il faut avoir bien peu médité cette leçon récente et terrible de l’histoire pour ne pas comprendre aujourd’hui que si nous laissons à nos adversaires le soin de défendre un principe contenu dans la déclaration des droits de l’homme, ce seront ces éternels ennemis de la République qui en profiteront.
 
@@ -1700,7 +1700,7 @@ E. FABRE, conservateur des Eaux et Forêts, Nîmes ;
 REBOUL, chirurgien de l’Hôtel-Dieu, rue d’Uzès.
 
 
-par dépêche :
+[p. 107] par dépêche :
 
 Ajoutez sur protestation ligue Milhaud et Montel de Nice. — MILHAUD.
 
@@ -1735,7 +1735,7 @@ de Toulouse.
 
 MM. RABAUD, Président du Consistoire;
 HENRI BOIS, Professeur à la Faculté de théologie;
-L. MAURY, Professeur à la Faculté de théologie;
+L. [p. 108] MAURY, Professeur à la Faculté de théologie;
 HUQUES, pharmacien;
 GUILLAU, imprimeur;
 JULES BERT, publiciste;
@@ -1761,7 +1761,7 @@ L’Université Populaire qui fut fondée avec enthousiasme il y a trois ans et 
 Douady
 
 
-une lettre extrêmement violente reçue par Bouglé ; nous la donnons comme indiquant la limite *maxima* de son courrier :
+[p. 109] une lettre extrêmement violente reçue par Bouglé ; nous la donnons comme indiquant la limite *maxima* de son courrier :
 
 22 décembre 1904
 Mon cher Monsieur,
@@ -1781,7 +1781,7 @@ Hommages.
 
 On me confirme que la lettre de Bouglé à Jaurès que nous avons reproduite plus haut, page 74, était bien une réponse à l’article de Pressensé publié dans *l’Humanité* du 25 décembre ; on me confirme que cette réponse a bien été envoyée à Jaurès et qu’elle n’a pas été insérée.
 
-Le texte que nous avons publié page 81 était un projet de protestation proposé à l’Enclos Laffoux, Montpellier, à la suite de l’espèce de Congrès amical qui y fut tenu après la réponse de Pressensé à Rist et à Bouglé, dans le Bulletin. Finalement on fut d’avis qu’une formule plus brève et plus frappante — celle qui a été depuis rendue publique — circulerait plus aisément et atteindrait mieux l’objet visé. Celle-ci, restée à l’état de projet, a cet intérêt qu’elle est plus « nuancée » et qu’elle donne une idée, par ses nuances mêmes, des divers sentiments qui animaient les interlocuteurs dans la discussion qui la précéda.
+Le texte que nous avons publié page 81 était un projet de protestation proposé à l’Enclos Laffoux, Montpellier, à la suite de l’espèce de Congrès amical qui y fut tenu [p. 110] après la réponse de Pressensé à Rist et à Bouglé, dans le Bulletin. Finalement on fut d’avis qu’une formule plus brève et plus frappante — celle qui a été depuis rendue publique — circulerait plus aisément et atteindrait mieux l’objet visé. Celle-ci, restée à l’état de projet, a cet intérêt qu’elle est plus « nuancée » et qu’elle donne une idée, par ses nuances mêmes, des divers sentiments qui animaient les interlocuteurs dans la discussion qui la précéda.
 
 
 Dernières nouvelles. *Le Temps* du mercredi 18 janvier publiait la lettre suivante :
@@ -1804,7 +1804,7 @@ A. ALCAIS
 Le président de la section de Nevers est M. Guéneou, auteur de fiches récemment publiées.
 
 
-Cette lettre était suivie de la note suivante :
+[p. 111] Cette lettre était suivie de la note suivante :
 
 Dans sa réunion d’hier, le Comité central de la Ligue des Droits de l’Homme a désigné MM. Armand Dayot, vice-président des « Bleus de Bretagne », et Jules Renard, homme de lettres, pour remplacer MM. Paul Guieysse et Émile Bourgeois, démissionnaires, en raison du refus du Comité central de réprouver l’œuvre de délation.
 
@@ -1827,7 +1827,7 @@ Félicite la Chambre d’avoir, conformément à ce vœu, manifesté la volonté
 
 Se refuse d’ailleurs à toute manifestation qui paraîtrait s’associer au chantage monstrueux organisé, à l’occasion de l’affaire dite des « délations », contre les officiers républicains, qui ont souffert tant d’années et souffrent encore de la délation ;
 
-Et affirme énergiquement la nécessité, pour le gouvernement, de prendre la défense de ces officiers.
+[p. 112] Et affirme énergiquement la nécessité, pour le gouvernement, de prendre la défense de ces officiers.
 
 Sur la proposition de M. Paul Painlevé, il a également voté l’adresse suivante à son président :
 

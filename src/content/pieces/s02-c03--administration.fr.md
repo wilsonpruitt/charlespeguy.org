@@ -29,7 +29,7 @@ mais, autant que possible, égales entre elles, en
 ce sens que les différences qu'elles auront encore.
 ne seront commandées que par les différents besoins
 de la cité et par les différentes aptitudes individuelles des citoyens comme travailleurs, et en ce
-sens que ces inévitables différences de qualité, d'intensité, de durée, seront, autant que possible, compensées par d'autres différences de qualité, d'intensité, de durée, de manière que les parts individuelles du travail social soient, autant que possible,
+sens que ces inévitables différences de qualité, [p. 11] d'intensité, de durée, seront, autant que possible, compensées par d'autres différences de qualité, d'intensité, de durée, de manière que les parts individuelles du travail social soient, autant que possible,
 égales en quantité.
 
 En échange cité assurera aux citoyens une
@@ -54,7 +54,7 @@ l'égard de la cité, ce régime épargnera letravail humain, dont le gaspillage
 épargne sera réalisée par plusieurs causes, dont les
 trois suivantes
 La concurrence sera supprimée. Or elle est mautroisième cahier de la deuxième série
-vaise. Il semble à première vue qu'elle a de bons
+[p. 12] vaise. Il semble à première vue qu'elle a de bons
 effets dans la société présente, maïs ces bons effets
 ne sont que des commencements de réparation aux
 maux qu'elle a commencé par causer elle-même.
@@ -79,7 +79,7 @@ ceux-ci travaillent plus mal, pour être sûr de les
 vaincre quand même, d'où les manœuvres frauduleuses. La concurrence est souvent faussée par la
 réclame, qui tend à donner l'avantage au travail
 
-plus connu sur le travail mieux fait, et par la falsification, qui tend à donner l'avantage au travail
+[p. 13] plus connu sur le travail mieux fait, et par la falsification, qui tend à donner l'avantage au travail
 mieux paraissant sur le travail mieux fait. Enfin la
 concurrence internationale est cause de la guerre,
 de la paix armée, des maux qui suivent, comme la
@@ -104,7 +104,7 @@ pour leur vie intérieure et pour le travail supérieur
 de l'humanité. La cité socialiste organisera la culture intensive, l'industrie intensive, centralisera le
 
 troisième cahier de la deuxième série
-commerce, de manière à tirer de la matière qui est
+[p. 14] commerce, de manière à tirer de la matière qui est
 proposée à l'activité humaine le plus des meilleurs
 moyens de consommation.
 l'égard des citoyens, le régime socialiste aura
@@ -125,7 +125,7 @@ un métier, les consommateurs, en général, entirentun
 certain bénéfice parce que les prix baissent, mais la
 moitié des producteurs sont mis à pied, et ces malheurs individuels ont le plus souvent de telles et si
 lointaines répercussions que l'ensemble du mal
-ainsi causé aux citoyens est pire que n'est avantageux le bénéfice donné aux consommateurs. Dans
+ainsi causé aux citoyens est pire que n'est [p. 15] avantageux le bénéfice donné aux consommateurs. Dans
 la cité socialiste, au contraire, il suffira, quand on
 fera pour un métier de telles inventions, de réduire
 sans à-coup le nombre des travailleurs intéressés,
@@ -151,7 +151,7 @@ les plus pénibles, ou les plus ennuyeux, en un mot
 des métiers sacrifiés?
 
 troisième cahier de la deuxième série
-Remarquons d'abord qu'à mesure que le machinisme ira croissant les métiers se ressembleront de
+[p. 16] Remarquons d'abord qu'à mesure que le machinisme ira croissant les métiers se ressembleront de
 plus en plus et qu'il y aura de moins en moins des
 métiers sacrifiés. Remarquons ensuite que dans la
 cité socialiste, on pourra toujours compenser par
@@ -175,7 +175,7 @@ bonheur. Et c'est sur cela que repose toute la société
 présente. Pour ne pas vouloir faire de certains métiers, de certaines fonctions sociales, de certains
 services des services commandés, on gaspille de la
 
-souffrance humaine: au lieu de faire descendre les
+[p. 17] souffrance humaine: au lieu de faire descendre les
 travailleurs, s'il y a lieu, des métiers moyens aux
 métiers sacrifiés, on les laisse tomber, sans vouloir
 avoir l'air de s'en apercevoir, beaucoup plus bas,
@@ -201,7 +201,7 @@ doute, mais que fait la société présente, sinon de les
 entretenir aussi, et très cher, dans ses asiles, ses
 
 troisième cahier de la deuxième série
-hôpitaux, ses prisons, ses colonies de relégation, ou
+[p. 18] hôpitaux, ses prisons, ses colonies de relégation, ou
 dans ses plus somptueux hôtels, parasites mendiants
 ou parasites luxueux, ou bien ouvriers des mauvais
 métiers.
@@ -227,7 +227,7 @@ l'humanité enfin sauvée du mal bourgeois, de tout
 le mal, et instituée en cité harmonieuse. Ainsi le veut
 arithmétique.
 
-Or il est simple de convertir les générations montantes. Il n'y a pour ainsi parler qu'à les divertir de la
+[p. 19] Or il est simple de convertir les générations montantes. Il n'y a pour ainsi parler qu'à les divertir de la
 contamination bourgeoise. L'excellence du socialisme
 est telle que le socialisme se fait valoir lui-même. Il a
 une évidence autonome, automatique et antérieure.
@@ -253,7 +253,7 @@ redoutable du mensonge universel. Nos maîtres nous donnaient donc une image heu
 bourgeois. En France les anciens partis socialistes, les
 anciennes écoles et les anciennes sectes s'éliminaient
 d'eux-mêmes selon les exigences naturelles de la vieiltroisième cahier: de la deuxième série
-lesse. Pas même il n'était besoin de se faire enseigner
+[p. 20] lesse. Pas même il n'était besoin de se faire enseigner
 leurs noms. Guesde et Vaillant disparaissaient déjà, et
 l'incompatible Allemane avec eux, dans l'avantageux
 éloignement de l'histoire. Les générations montantes
@@ -284,7 +284,7 @@ C'est pour cela que non seulement nous fimes, après
 tant de gens, le plan d'un journal socialiste, mais, si
 l'on veut bien y regarder, le plan d'un journal socialistement socialiste. Formé presque instantanément, tant il
 
-était indiqué, ce plan fut répété d'homme à homme jusqu'à ce que Pierre Deloire le rédigeât. Je ne le développerai pas. Tout le monde le connaît pour l'avoir plus
+[p. 21] était indiqué, ce plan fut répété d'homme à homme jusqu'à ce que Pierre Deloire le rédigeât. Je ne le développerai pas. Tout le monde le connaît pour l'avoir plus
 ou moins déjà fait. En France plus qu'ailleurs, c'est le
 plan qui manque le moins.
 
@@ -308,7 +308,7 @@ pourrait, que l'activité de la compagnie serait spontanée, qu'il n'y aurait pa
 seul.
 
 troisième cahier de la deuxième série
-Admettant que cinq cents personnes souscrivent dix
+[p. 22] Admettant que cinq cents personnes souscrivent dix
 francs chaque par mois en moyenne, on canalise un
 affluent mensuel de cinq mille francs. Soixante mille
 francs par an. Même en faisant part large au déchet
@@ -334,7 +334,7 @@ institution, car elle était née à peu près spontanément.
 La première croissance fut rapide. Mes amis d'Orléans,
 mes nouveaux amis de Lakanal et de Sainte Barbe
 
-accueillirent l'idée commune et souscrivirent. Ils n'ont
+[p. 23] accueillirent l'idée commune et souscrivirent. Ils n'ont
 pas cessé depuis de souscrire leur mensualité, sans?
 fatigue.
 
@@ -367,7 +367,7 @@ mutation de la confiance, la transmission de confiance
 indispensable. Ce comité aurait en moi cette confiance
 
 troisième cahier de la deuxième série
-entière qui se fonde sur la connaïssance et l'amitié
+[p. 24] entière qui se fonde sur la connaïssance et l'amitié
 personnelle. D'ailleurs ce comité aurait assez de largeur
 etdepoids pour me garantir auprès des personnes éloignées.
 
@@ -399,7 +399,7 @@ L'humilité n'est pas moins coupable et pas moins dangereuse que l'orgueil, et n
 de la quinzaine. Si j'avais aussitôt fondé ces cahiers
 même, avant derrière moi plus de quarante mille francs
 
-intacts, et si ces cahiers avaient publié pendant les
+[p. 25] intacts, et si ces cahiers avaient publié pendant les
 trente mois de l'affaire l'équivalent de ce qu'ils ont
 publié depuis, je suis assuré qu'ils auraient à présent
 un solide fonds de réserve et une solide clientèle
@@ -431,7 +431,7 @@ beaucoup. Je ferais plaisir à beaucoup de personnes si
 j'attribuais à ma témérité ou à ma stupidité, à mon
 
 troisième cahier de la deuxième série
-incurie, à mon ineptie un insuccès aussi notoire. Mais
+[p. 26] incurie, à mon ineptie un insuccès aussi notoire. Mais
 je distingue des causes. La principale est encore l'affaire
 Dreyfus.
 Elle passionnait le monde quand la librairie put commencer à fonctionner, à travailler. Elle fit au commerce
@@ -458,7 +458,7 @@ encourager la propagande, était scandaleusement
 abaissé. Même quand l'ouvrage était édité en partie
 par souscription, le calcul des frais n'impliquait pas les
 frais généraux de la maison. — Je mis toutes mes
-- dernières finances, tout mon dernier travail sur le livre
+[p. 27] - dernières finances, tout mon dernier travail sur le livre
 de Jaurès l'action socialiste. Je pensais que ce livre
 serait un merveilleux moyen de propagande moralement socialiste. Il y a là des pages vraiment impérissables et définitives. Le livre ne se vendit pas. Événement incroyable: on eut honte de lui. Au commencement
 des deux allées qui forment cette première série, au
@@ -483,7 +483,7 @@ lourde occupation que de trouver un local et d'essuyer
 les plâtres.
 Je distingue des causes qui à distance me font encore
 beaucoup de plaisir. J'accueillis comme éditeur le Moutroisième cahier de la deuxième série
-vement Socialiste à sa naissance et lui procurai le plus
+[p. 28] vement Socialiste à sa naissance et lui procurai le plus
 d'abonnés que je pus. J'accueillis l'initiateur des Journaux pour tous et lui procurai, autant que je le pus, les
 moyens de sa réussite.
 - La désagrégation de la communauté se produisit non
@@ -509,7 +509,7 @@ serais empêtré. Il me mit au courant de l'affaire Dreyfus, me donna les indica
 Cette fidélité dura jusqu'à la fin de l'affaire. Comme
 elle finissait il me sembla qu'elle avait malheureusement
 modifié la mentalité de plusieurs de nos camarades. Elle
-avait donné à plusieurs un certain goût de la puissance,
+[p. 29] avait donné à plusieurs un certain goût de la puissance,
 de l'autorité, du commandement. Tel est le danger de ces
 crises. Pendant plusieurs mois le plus petit professeur
 de collège ou le plus mal payé des répétiteurs, si faible
@@ -540,7 +540,7 @@ véritables métiers. Picquart est encore un oflicier qui
 demande à passer en conseil de guerre. Zola est encore
 
 troisième cahier de la deuxième série
-ce qu'il était, un romancier, et un citoyen libre. Mais la
+[p. 30] ce qu'il était, un romancier, et un citoyen libre. Mais la
 grande majorité ne pouvait renoncer à la tentation singulière d'exercer une influence énorme, intense, concentrée, condensée, un alcool d'influence, ayant un effet
 considérable sous un petit volume et pour un petit effort
 initial, l'ancienne action politique était justement un
@@ -565,7 +565,7 @@ Nous nous reposerons pendant les vacances du premier
 de l'an. Nous publierons huit cahiers de janvier
 Pâques.
 
-Nous avons supprimé nos services. Nous prions nos
+[p. 31] Nous avons supprimé nos services. Nous prions nos
 abonnés de vouloir bien accepter Les reçus que nous
 leur faisons présenter par la poste.
 
@@ -593,7 +593,7 @@ moins d'un sou par semaine.
 Nous nous réservons de supprimer nos envois à ceux
 de nos abonnés qui n'auraient pas accepté nos reçus.
 troisième cahier de la deuxième série
-Plusieurs de nos anciens abonnés nous ont demandé
+[p. 32] Plusieurs de nos anciens abonnés nous ont demandé
 pourquoi nous ne publions pas comme avant l'état numérique de nos abonnés et l'état de notre situation
 financière. Un tel recensement n'aurait aucun sens.
 Nous tirons à quatre mille environ depuis le douzième
@@ -614,7 +614,7 @@ tout le temps et toutes les forces de l'administration.
 Bourgeois a fourni douze heures par jour depuis trois
 mois, sans repos hebdomadaire. Nous sommes en contravention à la loi Millerand-Colliard.
 
-Charles Guieysse me dit dès longtemps que ses amis
+[p. 33] Charles Guieysse me dit dès longtemps que ses amis
 et lui avaient l'intention de fonder ce qui est devenu les
 prochaines Pages libres. —
 
@@ -643,7 +643,7 @@ existent entre les Pages libres et les publications similaires
 1° Nous n'avons pas de frais de personnel d'administration: la comptabilité et la tenue des registres sont assurées par des camarades de bonne volonté;
 
 troisième cahier de la deuxième série
-2° Nous n'avons pas de frais de rédaction: les articles de
+2° [p. 34] Nous n'avons pas de frais de rédaction: les articles de
 la revue sont écrits par des camarades de bonne volonté;
 3° Nous n'avons pas de frais de loyer; À
 4° Nous ne mettons pas la revue en vente chez les libraires
@@ -670,7 +670,7 @@ L'abonnement normal d'un an est de 8 francs, selon le
 tarif ou de 7 francs 80, selon le tarif B. Mais, ainsi?
 fixé, ilest un minimum. « à
 
-Ceux qui peuvent payer sans gêne l'abonnement annuel
+[p. 35] Ceux qui peuvent payer sans gêne l'abonnement annuel
 
 plus de 8 francs doivent nous envoyer
 
@@ -705,7 +705,7 @@ par qui penses-tu arriver à te faire lire? crois-tu que les
 ouvriers comme moi achèteront tes Pages libres?
 
 troisième cahier de la deuxième série
-— Pourquoi pas?
+[p. 36] — Pourquoi pas?
 — Écoute, Charles Gé, tu es un bon garçon, mais tu ne
 connais pas la classe ouvrière. Tu fais des conférences
 dans les Universités Populaires, tu causes ensuite avec tes
@@ -738,7 +738,7 @@ de numéros pour qu'ils nous connaissent, tous ceux qui
 peuvent dépenser quelques sous s'abonneront. Ce que je
 crains seulement, c'est que nous ne puissions pas nous
 
-faire connaître assez, parce que nous n'avons pas assez
+[p. 37] faire connaître assez, parce que nous n'avons pas assez
 d'argent. —
 
 Oui, toujours la même chose; les riches réussissent et
@@ -766,7 +766,7 @@ la copie de la pièce de Jean Hugues, la Grève, représentée pour la première
 
 RECTIFICATIONS
 
-J'ai reçu de Gérault-Richard la lettre suivante
+[p. 38] J'ai reçu de Gérault-Richard la lettre suivante
 
 Paris, le 6 décembre 1900
 Mon cher Péguy,
@@ -797,7 +797,7 @@ d'autrui pour être sùr d'en trouver.
 Vous seriez bien aimable de publier cette lettre et de
 croire à mon dévouement.
 
-J'ai chez moi pour faire ces cahiers plusieurs collections de journaux complètes, en particulier celle de la
+[p. 39] J'ai chez moi pour faire ces cahiers plusieurs collections de journaux complètes, en particulier celle de la
 Petite République. Je me reportai à la Petite République
 datée du lundi 11 juin
 En correctionnelle. — Condamnations des manifestants
@@ -830,7 +830,7 @@ est acquitté. Plusieurs des condamnés bénéficient de la loi
 Bérenger.
 
 troisième cahier de la deuxième série
-Je répondis à peu près à Gérault-Richard: >. je n'ai
+[p. 40] Je répondis à peu près à Gérault-Richard: >. je n'ai
 pas gardé copie de ma lettre
 Mon cher Gérault, —
 Je communiquerai à Louzon la rectification que vous
@@ -858,7 +858,7 @@ manifester beaucoup de bienveillance à peu près
 dépourvue de critique. Non pas que je souscrive entièrement aux accusations de ministérialisme intentées
 la Petite République. L'attitude politique de Jaurès, de
 
-Gérault-Richard, des indépendants, des journaux
+[p. 41] Gérault-Richard, des indépendants, des journaux
 demande une longue étude. J'en ai seulement aujourd'hui à l'attitude pour ainsi dire typographique du
 journal, et celle-ci n'est pas la moins intéressante.
 
@@ -895,7 +895,7 @@ l'encroûtement, la stérile contemplation de soi. Ma
 é méthode est restée la même. Je pense qu'à valeur personnelle égale et sauf exception les tout jeunes gens
 
 troisième cahier de la deuxième série
-voient juste parce qu'ils voient frais. J'excepte les
+[p. 42] voient juste parce qu'ils voient frais. J'excepte les
 jeunes gens qui répètent machinalement les enseignements des vieux. J'excepte les quelques citoyens, rares,
 
 à qui l'expérience fournit plus de renseignements que
@@ -926,7 +926,7 @@ fois, le plus souvent que je l'ai pu. Je le ferai le plus
 souvent que je le pourrai, sans abus et sans duperie.
 Je sais que rien n'est aussi sincère, aussi frais, aussi
 
-profond que certaines indications privées de jeunes
+[p. 43] profond que certaines indications privées de jeunes
 amis ou de jeunes camarades, que rien n'est aussi utile,
 et toutes les fois que je le puis, j'étends par la publication cette rare utilité Mon ami Jean Deck veut bien
 m'écrire d'ailleurs qu'il n'y a pas encore assez de communications dans les cahiers, que rien n'est aussi avantageux que de tâter ainsi le pouls au public sans passer
@@ -955,7 +955,7 @@ vérifier pendant une période s'il est vrai qu'un article
 n'a jamais passé. Enfin je me fiais au recensement total
 
 troisième cahier de la deuxième série
-que je ferai des journaux quand je ferai les cahiers du.
+[p. 44] que je ferai des journaux quand je ferai les cahiers du.
 premier congrès au deuxième.
 Comme simple lecteur j'ai beaucoup à dire pour ma
 défense. Intituler un crime militaire le crime de Chalon,
@@ -984,7 +984,7 @@ suivants: Le mouvement gréviste de Chalon-sur-Saône.
 le numéro du jeudi le titre couvre ces sous-titres:
 RECTIFICATIONS
 
-A Chalon-sur-Saône. — Nouveau mort. — Les obsèques
+[p. 45] A Chalon-sur-Saône. — Nouveau mort. — Les obsèques
 de Geoffray. Dans le numéro du vendredi 8 un très gros
 titre non dissimulé: Le Crime militaire de Chalonsur-Saône est supporté par un second titre: le récit
 de M. Simyan, député; le tout repose vraiment sur un
@@ -1018,7 +1018,7 @@ grévistes. Un lecteur pressé peut s'imaginer qu'il s'agit
 des quelques jours de prison et des quelques francs
 
 troisième cahier de la deuxième série
-d'amende habituellement distribués aux manifestants
+[p. 46] d'amende habituellement distribués aux manifestants
 arrêtés dans les bagarres. Le sous-titre ne fait pas prévoir un total de plus de vingt-sept mois de prison. Le
 ton de l'article n'annonce pas la gravité judiciaire et
 sociale des condamnations. Enfin ces condamnations
@@ -1048,7 +1048,7 @@ premières pages du journal. (1)
 conterai une admirable histoire sur la publicité de l'Équitable
 des États-Unis dans la Petite République aussitôt que j'aurai fait des
 recherches dans les numéros anciens du journal.
-Or je suis assuré que Jaurès et que Gérault-Richard
+[p. 47] Or je suis assuré que Jaurès et que Gérault-Richard
 sont privément et personnellement des bons socialistes.
 C'est même de là qu'est venu l'incident Louzon. Louzon, qui est tout jeune et qui ne connaît ni Jaurès ni
 Gérault, m'avait dit: Comment sont-ils honnêtes, puisqu'il y a ceci et ça dans leur journal. — Je lui avais
@@ -1078,7 +1078,7 @@ l''absinthe et des courses. Il faut donc agir sur l'opinion
 publique, sur l'esprit public.
 
 troisième cahier de la deuxième série
-Ces cahiers n'ont pas été institués pour le zèle ni pour
+[p. 48] Ces cahiers n'ont pas été institués pour le zèle ni pour
 le vain plaisir de dire leurs quatre vérités aux camarades.
 Nous ne sommes pas des cuistres. Nous ne sommes pas
 de vains polémistes. Nous ne sommes pas amateurs de
@@ -1107,7 +1107,7 @@ de quoi payer l'abonnement à la revue
 revue gratis ? —
 Vous devriez la vendre meilleur marché... Si tu crois
 que ce n'est pas horriblement cher que trente-neuf sous par
-trimestre. —
+trimestre. [p. 49] —
 C'est exactement ce que coûte la Revue. Et encore ne
 paierons-nous pas ceux qui nous feront les articles! Et encore toute l'administration est-elle assurée par des camarades qui viennent tenir les registres et écrire les adresses
 après avoir terminé leur journée.
@@ -1150,7 +1150,7 @@ ennemis, mais, ainsi que je l'écrivais à Gérault-Richard,
 au fond comme leurs meilleurs amis.
 
 troisième cahier de la deuxième série
-Il y a une autre lettre de Louzon publiée où d'autres
+[p. 50] Il y a une autre lettre de Louzon publiée où d'autres
 faits sont allégués. Je prie qu'on attende les cahiers du
 premier congrès au deuxième, où tous ces faits seront
 Au moment où nous mettons sous presse, il me vient
@@ -1178,7 +1178,7 @@ Au moment où nous mettons sous presse, on me Communique le dernier numéro de l
 où M. G. Deherme a bien voulu m'envoyer un article de
 deux colonnes et demie. Cet envoi m'accable, et m'inquiète. Mais je ne puis le laisser sans réponse.
 
-MATINÉE-CONFÉRENCE
+[p. 51] MATINÉE-CONFÉRENCE
 
 L'ancien Comité Général, n'ayant pas reçu des souscripteurs assez d'argent pour l'organisation du Congrès
 international, résolut un jour de donner une matinéeconférence.
@@ -1192,7 +1192,7 @@ programme, ainsi que nous l'avons eu dans la Petite
 République. Nos abonnés remarqueront combien ce
 programme est composite, mêlé. Il est difficile de composer un spectacle pour le peuple ou pour le peuple-etdemi qui peut à Paris se payer une après-midi de représentation.
 
-On voit que les deux gros morceaux de ce programme
+[p. 54] On voit que les deux gros morceaux de ce programme
 étaient la conférence de Jaurès et la représentation de
 Mais quelqu'un troubla la fête. La pièce de Louis Marsolleau a été publiée chez Stock, 27, rue de Richelieu,
 en une brochure mince de 36 pages pour un franc.

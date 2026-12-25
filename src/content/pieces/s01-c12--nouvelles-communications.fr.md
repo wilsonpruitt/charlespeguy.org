@@ -7,7 +7,7 @@ author: charles-peguy
 isAvertissement: false
 wordCount: 15094
 ---
-Nous publions ces communications comme elles nous
+[p. 17] Nous publions ces communications comme elles nous
 sont parvenues avant les vacances.
 
 Figurez-vous qu'après leur victoire de Paris les nationalistes veulent prêcher la croisade dans toute la province: deux d'entre eux, Gaston Méry et Barillier,
@@ -33,7 +33,7 @@ Lantier. Nous prions nos correspondants de vouloir bien avoir
 quelque patience. Nous aimons mieux leur envoyer des réponses
 délibérées que des bavardages hâtifs.
 
-douzième et dernier cahier de la première série à
+douzième et dernier cahier de la première série [p. 18] à
 Citoyen Péguy, puisque vos cahiers sont une institution, je me permettrai, comme socialiste, d'attirer a
 votre attention sur une campagne qui pourrait être
 menée dans vos cahiers et qui, ce me semble, serait
@@ -62,7 +62,7 @@ Chalon, bien que le total des peines distribuées ait dépassé vingt-sept mois 
 Pozicr. — À Chalon-sur-Saône, les gendarmes chargeant
 brutalement la foule, un d'eux reçut une pierre. Immédias
 
-tement ils sortirent leurs revolvers et tirèrent vingt-trois
+[p. 19] tement ils sortirent leurs revolvers et tirèrent vingt-trois
 UE:. balles (c'est le chiffre qu'ils donnent eux-mêmes) dans le tas
 SUR des fuyards: trois morts et de nombreux blessés.
 
@@ -99,7 +99,7 @@ abstenue de faire campagne en faveur de la grâce. es
 RES Note des Temps Nouveaux. ‘Re
 
 douzième et dernier cahier de la première série
-! Et combien de faits semblables trouverait-on. Ne
+! [p. 20] Et combien de faits semblables trouverait-on. Ne
 sont-ce pas là de véritables procédés nationalistes, avec
 cette circonstance aggravante que c'était au préjudice
 de leurs adversaires que l'Éclair et l'Écho de Paris Re.
@@ -121,7 +121,7 @@ Roman des temps néroniens, par HENRYK NEA
 (Un volume grand de 650 pages, à 3 francs 50) Pen
 Quo Vadis ((Où vas-tu? qui, sous une forme oma- IAA
 nesque, met en conflit le christianisme en Les période aus
-1, héroique et le paganisme à son apogée, apparaît comme le
+1, [p. 21] héroique et le paganisme à son apogée, apparaît comme le
 chef-d'œuvre de Sienkiewicz et de la littérature polonaise
 et comme une des œuvres capitales de la littérature universelle. Le voilà enfin, dans les Éditions de la Revue Blanche,
 présenté au public français; mais, depuis 1895, date de son
@@ -155,7 +155,7 @@ Au courant de la plume j'ai corrigé une faute d'ortho- #4
 - graphe et plusieurs fautes de typographie. Je n'ai pas
 corrigé les fautes de français, parce que dans les classes Que
 douzième et dernier cahier de la première série De
-de lettres je n'enseigne rien que les mathématiques. Je
+[p. 22] de lettres je n'enseigne rien que les mathématiques. Je
 me suis demandé longtemps ce qui avait pu se passer 4]
 dans l'esprit du pauvre prolétaire intellectuel chargé
 de rédiger cette affiche. Ou bien il ne sait pas le français, car j'ai reçu au lycée une solide instruction litté- à
@@ -188,7 +188,7 @@ le livre.
 
 Latour À
 
-Mon cher Péguy je continue et je continuerai aussi
+[p. 23] Mon cher Péguy je continue et je continuerai aussi
 longtemps que je le pourrai.
 Je lis dans Petite République du samedi 2 juin
 De l'Atlantique à la mer Rouge
@@ -219,7 +219,7 @@ Tunisie que les sous-officiers rengagés ou commissionnés
 Paris pour visiter l'Exposition.
 
 douzième et dernier cahier de la première série
-Ces sous-officiers voyageront à leurs frais, mais recevront
+[p. 24] Ces sous-officiers voyageront à leurs frais, mais recevront
 une feuille de route qui leur permettra d'être placés en
 subsistance dans un corps de la garnison de Paris, la durée
 de leur séjour sera de six jours pleins; ils auront droit
@@ -249,7 +249,7 @@ caractère artistique que celui du Panorama Marchand, où
 le peintre Castellani a représenté de si saisissante façon les
 principaux épisodes de la mission Congo-Nil. LAS
 
-Je lis dans la Petite République du lundi 18 juin
+[p. 25] Je lis dans la Petite République du lundi 18 juin
 C'est un spectacle vraiment impressionnant et d'un réel
 caractère que celui du « Panorama Marchand où le peintre Castellani a représenté de si saisissante façon les principaux épisodes de la mission Congo-Nil. Chaque jour,
 une foule admiratrice défile au Trocadéro devant ces curieuses toiles, consacrant de plus en plus le succès du panorama.
@@ -280,7 +280,7 @@ Je lis dans la Petite République du lundi 25 juin
 sen sensation d'art fort agréable? Visitez le Panorama de Ma-
 
 douzième ‘et dernier cahier de la première série
-dagascar, place du Trocadéro, où sont reproduites avee une
+[p. 26] dagascar, place du Trocadéro, où sont reproduites avee une
 
 vérité frappante des scènes de vie africaine réellement sa
 
@@ -313,7 +313,7 @@ diorama de la mission Marchand, qui se trouve tout à côté, A.
 au numéro 16 de l'avenue de Suffren.: ont
 a C'est un spectacle fort instructif que tous les amate de A
 
-Je lis dans la Petite République du lendemain vende dredi
+[p. 27] Je lis dans la Petite République du lendemain vende dredi
 Comme il fallait s'y attendre, le très retentissant et très
 à légitime succès du Panorama Marchand a amené des imitations du captivant spectacle de la mission Congo-Nil. Mais
 le public ne s'y peut tromper, car le Panorama Marchand —
@@ -342,7 +342,7 @@ trouve pas dans l'intérieur de l'Exposition, mais au 16 de
 l'avenue de Suffren, tout à côté de la gare du Champ de.
 Mars.
 Res Ce qui explique l'immense succès qu'il remporte, c'est l'exacdouzième et dernier cahier de la première série
-titude absolue avec laquelle sont reproduites les scènes
+[p. 28] titude absolue avec laquelle sont reproduites les scènes
 sauvages et les paysages des rives de l'Oubanghi et du
 ‘Je lis dans la Petite République du lendemain mardi - “4
 
@@ -369,7 +369,7 @@ de grandeur, dans les milieux les plus divers de la société
 Celle-ci est un peu violente, comme on dit familière
 ment. Je sais bien, ou je pense que cette note est payée
 
-Se 7 qu'elle est rédigée par un commis de l'éditeur, et que ce pauvre Scaramouche en est tout à faitin-
+[p. 29] Se 7 qu'elle est rédigée par un commis de l'éditeur, et que ce pauvre Scaramouche en est tout à faitin-
 SPOR nocent. Mais enfin cette note apposée en première page
 FHTATR l'Aurore est un peu violente. Quand on a fait un
 livre de cochonneries, on a au moins le courage de dire
@@ -394,7 +394,7 @@ me causent plus la même satisfaction, mais parfois me es
 font mal au cœur. As-tu encore présent à l'esprit son
 plaidoyer en faveur de la loi d'amnistie, au temps même
 douzième et dernier cahier de la première série ÉRIANES
-de la discussion au Sénat? plaidoyer indigne d'un ferme: RPM
+[p. 30] de la discussion au Sénat? plaidoyer indigne d'un ferme: RPM
 républicain, palinodie étrange de l'auteur des Preuves.
 L'amitié de Jaurès pour Millerand le rend trop minis »
 tériel, trop optimiste. As-tu remarqué qu'il évite à pré
@@ -425,7 +425,7 @@ lutionnaire.
 Mais nous causerons de tout cela jeudi prochain, rue 7 Cyt
 des Fossés-Saint-Jacques. VER me
 
-Un républicain bourgeois d'Orléans, intelligent et
+[p. 31] Un républicain bourgeois d'Orléans, intelligent et
 à très conscient, ancien notaire, M. André Thouvet, nous
 écrit une longue lettre. Nous la reproduisons parce que
 sans doute elle nous servira de base quand nous répondrons aux principaux arguments bourgeois
@@ -455,7 +455,7 @@ _. s'épuisant sans cesse au profit des satisfaits, dont il
 augmente sans relâche le nombre et la force.
 
 dousième et dernier cahier de la première série
-Réfléchissez sur les faits et vous le reconnaîtrez.
+[p. 32] Réfléchissez sur les faits et vous le reconnaîtrez.
 Le succès individuel, l'épargne personnelle fortifient
 tous les jours le capitalisme, aux dépens du prolétariat,
 écrasé par le machinisme.
@@ -495,7 +495,7 @@ et morales, ne permettront jamais à l'humanité d'entre
 
 dans un cadre parfait que la logique peut tracer, déter- 3 #4
 
-— et préciser rigoureusement, mais que les faits
+[p. 33] — et préciser rigoureusement, mais que les faits
 feront éclater du premier coup.
 etla liberté — et je maintiens que la liberté est néces- are
 saire à l'humanité.
@@ -524,7 +524,7 @@ seul qui reste, mais il ne s'acquiert que par de lentes
 Par leur organisation en sociétés de production,
 
 douzième et dernier cahier de la première série
-de consommation, de secours et de retraites, les
+[p. 34] de consommation, de secours et de retraites, les
 prolétaires accompliront le progrès en montant lentement mais sûrement à la possession du capital réel, #2
 le seul qui compte, et en se formant à leur nouveau
 rôle.
@@ -558,7 +558,7 @@ Si l'argent mal dépensé était consacré à des conquêtes »
 solides et durables, nous serions déjà loin depuis trente À
 Et qu'avons-nous fait? moins que rien. Nous nous Fc:
 
-somme affaiblis et divisés, nous avons groupé nos
+[p. 35] somme affaiblis et divisés, nous avons groupé nos
 adversaires.
 Le socialisme est un grand mal présent.
 souhaite, mais un parti socialiste, non.
@@ -585,7 +585,7 @@ peut-être mieux que nous.
 “4 'intérèt même de vos idées et pour votre satisfaction,
 
 dousième et dernier cahier de la première série
-vous voir entrer dans une voie plus pratique et plus
+[p. 36] vous voir entrer dans une voie plus pratique et plus
 fructueuse, plus sûre et plus féconde.
 
 Je vois en vos jeunes amis des hommes droits, épris
@@ -619,7 +619,7 @@ tés libre-penseur qui a mangé la grenouille — et qu'on a.
 envoyé dans un autre département pour y renouveler Mur
 ses exploits. Et j'en conclus que l'idée a fait peu de
 
-chemin, car elle s'est heurtée dès ses premiers pas à un
+[p. 37] chemin, car elle s'est heurtée dès ses premiers pas à un
 terrible obstacle: c'est l'horrible amoncellement de ran-
 ‘cunes, de haines, d'amours-propres, d'intérêts person_ nels, de petitesses et de bêtises qu'on nomme la politi-
 si Mon cher ami,
@@ -653,7 +653,7 @@ fab ation des journaux: faussetés, faussetés, et à 12 À
 AAA AMOR RCE de:
 
 dousième et dernier cahier de la première série
-‘Paris le public avale les dépêches anglaises — toutes à
+[p. 38] ‘Paris le public avale les dépêches anglaises — toutes à
 la gloire de l'Angleterre; naturellement on supprime les
 autres. Si tu vivais un peu comme j'ai fait en Allemagne
 et surtout en Angleterre, je crois que tu finirais par
@@ -682,7 +682,7 @@ immonde. Jamais tu ne me feras croire que c'est parce 'ÉURR
 que tu n'as pas eu le temps. Seulement tu fais comme
 tout le monde. Les bons camarades avant tout. Tu tes
 
-aittardé à Lafargue. C'était moins comprometitant.
+[p. 39] aittardé à Lafargue. C'était moins comprometitant.
 Lafargue n'a pourtant pas eu tort de s'élever violemk ment contre les intellectuels qui se font des rentes en
 vendant des cochonneries aux bourgeois. Si j'avais été
 là, aux Sociétés savantes, j'aurais vivement applaudi
@@ -709,7 +709,7 @@ tous les hommes; — études sociales prodigieuses, inscri-
 individu qui vous disait couramment: ein! est-ce
 eh cochon? commençait le soir dans son journal: C'est un
 spectacle merveilleux que celui d'un talent qui se renoudouzième et dernier cahier de la première série
-velle aussi remarquablement que celui de M. Octave Mirbeau. C'est à lever le cœur. Comme Octave Mirbeau doit?
+[p. 40] velle aussi remarquablement que celui de M. Octave Mirbeau. C'est à lever le cœur. Comme Octave Mirbeau doit?
 mépriser tous ces journaleux qui ont réussi à être encore
 un peu plus dégoûtants que lui, par camaraderie et
 platitude professionnelle. On ne sait pas si vous êtes
@@ -735,7 +735,7 @@ semaines ce sera chose faite. J'ai vu une centaine de.
 bourgeois pour obtenir leur appui et leur argent. Par-. »
 tout on n'a fait bon accueil. — Nous cherchons en ce à
 moment un local. Nos statuts sont ceux de la circulaire
-générale des U. P., que tu connais sans aucun doute.
+[p. 41] générale des U. P., que tu connais sans aucun doute.
 Quant aux travailleurs nous les aurons en masse.
 L'idée socialiste gagne ici tous les jours. Avant-hier
 une conférence organisée par les cléricaux — et où
@@ -761,7 +761,7 @@ ovale: Cercle Edgar Quinet. — Université populaire de Bourgues.
 Secrétariat. —
 
 douzième et dernier cahier de la première série
-mun. J'ai même appris à lire tout haut pour un public.
+[p. 42] mun. J'ai même appris à lire tout haut pour un public.
 C'est un art très difficile, comme le dit le vieux Legouvé.
 Je n'y entendais rien. J'ai aussi appris à faire des con- K;:
 férences. Nous faisons des conférences intéressantes.
@@ -791,7 +791,7 @@ de La revue blanche.
 Il faut te dire que depuis trois mois que la revue
 blanche publie les saletés de Mirbeau, je suis de quinzaine en quinzaine envahi d'une rage intérieure qui AS )
 
-» croissait et me mangeait. Je suis né rageur. Je suis
+» [p. 43] croissait et me mangeait. Je suis né rageur. Je suis
 devenu rageur. Je suis rageur. Si j'avais un mètre
 sta et les muscles que j'ai toujours!
 vainement souhaïtés, je ragerais moins. Mais je n'ai,
@@ -834,7 +834,7 @@ Ne bien. Mon collèguc d'anglais et M. Thomas vinrent,
 à RES
 
 douzième et dernier cahier de la première série
-s'approchèrent. M. Thomas voulut d'abord sauver la
+[p. 44] s'approchèrent. M. Thomas voulut d'abord sauver la
 situation. — Mes amis, dit-il aux ouvriers, ‘nous ferions
 bien d'aller déjeuner tout de suite. Nous partirons plus
 tôt. Nous ferons une excursion plus longue. J'ai fabriqué
@@ -863,7 +863,7 @@ collègue d'anglais qui cherchait le rapprochement. Bien
 sûr: si ces gamins-là nous avaient apporté une bouteille
 d'absinthe qu'ils auraient bue en lisant, vous-même, me
 monsieur Boisdenier, qui êtes un homme patient, vousmême vous auriez foutu la bouteille dans la cheminée.
-M. Boisdenier ne répondait pas. — Tout de même,
+M. [p. 45] Boisdenier ne répondait pas. — Tout de même,
 continua M. Thomas, vous n'allez pas vous faire malheureux pour toutes ces saletés. Allez déjeuner et venez
 tous les deux avec nous. Vous traiterez la question en
 marchant.
@@ -892,7 +892,7 @@ ne È sur les passages interdits une épaisse et noire tar-
 "4. tine. Avons-nous assez raillé Monsieur le Censeur exav} minant les livres de messieurs les potaches. Et voilà
 
 douzième et dernier cahier de la première série
-qu'à la première occasion sérieuse mon premier
+[p. 46] qu'à la première occasion sérieuse mon premier
 mouvement, un mouvement profond, irrésistible, est.
 d'envoyer barboter le livre au fond de là cheminée
 accompagné de mes invectives. Comment sommes-nous
@@ -923,7 +923,7 @@ sur toi.
 L'abondance de ces communications nous force à en pres et.
 remettre la suite à un prochain cahier, Lau 4: (1
 
-ù Nous publions cette réponse comme elle était préte
+ù [p. 47] Nous publions cette réponse comme elle était préte
 partir au commencement des vacances.
 Mon cher Lantier,
 
@@ -949,7 +949,7 @@ amis et connaissances, on à renoncé, on renonce, on
 
 va renoncer. Notre camarade François Daveillans, —
 douzième et dernier cahier de la première série
-un collègue et même un successeur à moi, puisqu'il
+[p. 48] un collègue et même un successeur à moi, puisqu'il
 est devenu quinzenier à la revue blanche, — qui avaït
 si fortement contribué à établir l'Histoire des variæ
 tions de l'État-Major, a fort bien expliqué pourquoi,
@@ -978,7 +978,7 @@ plusieurs. Je ne te dirai pas son nom, car il seraït perdu
 d'honneur socialiste si l'on savait qu'il a des communications avec ces cahiers. Il voulut bien présenter au
 Comité vénérable, dont il fait partie, cette requête:
 
-Que devons-nous faire des Juifs quand les antisémites
+[p. 49] Que devons-nous faire des Juifs quand les antisémites
 
 feront la deuxième Saint-Barthélemy? A cette requête »_. il demandait une réponse formelle. -
 
@@ -1027,7 +1027,7 @@ aucune arrière-pensée. Le seul Jaurès pensait ardem-
 qu'il s'agit ici de l'ancien Comité général,
 
 douzième et dernier cahier de la première série
-ment aux moyens de consolider encore cette unité socialiste qui lui apparaissait fortement instituée.
+[p. 50] ment aux moyens de consolider encore cette unité socialiste qui lui apparaissait fortement instituée.
 La prudence la plus élémentairé m'interdisait de laisser voir dans les parages de l'auguste Assemblée les
 traits importuns d'un visage défavorable et défavorisé.
 Je ne puis donc te donner du siège et du voisinage la
@@ -1057,7 +1057,7 @@ pétée ailleurs dans le même cahier. Je prie le lecteur de vouloir
 bien s'habituer tout de suite à ce que nous disions souvent
 même chose, parce qué c'est toujours la même chose, (Re
 
-On me dit que depuis ces commencements ceux des
+[p. 51] On me dit que depuis ces commencements ceux des
 souverains qui étaient de bonne foi sont devenus
 Pour, cause de difficultés le Comité général a été
 transféré en face, au 18, une boutique sur la rue. La
@@ -1088,7 +1088,7 @@ H'Le tiers des indépendants, radicaux assez peu socialis DRE
 tes, avant tout ne voulaient pas déplaire aux guesdistes,
 
 douzième et dernier cahier de la première série
-puisqu'ils étaient leurs ennemis. Les indépendants révolutionnaires sympathisaient aux allemanistes. Sur tout
+[p. 52] puisqu'ils étaient leurs ennemis. Les indépendants révolutionnaires sympathisaient aux allemanistes. Sur tout
 on avait un commun désir d'en venir aux mains une
 bonne fois.
 Jaurès parla longtemps. Jamais il ne fut plus beau.
@@ -1118,7 +1118,7 @@ Ebers. Nivet souriait de ce sourire doux que nous lui
 Le citoyen Jaurès était déjà moins malheureux de
 penser que le citoyen Ebers avait rendu heureux plu-; à
 
-4 - sieurs citoyens. D'une voix plus grave encore, et, en un
+4 [p. 53] - sieurs citoyens. D'une voix plus grave encore, et, en un
 
 se sens, plus redoutable, il recommença la parole et la respiration: Comment, citoyens, disait-il, comment, au
 
@@ -1174,7 +1174,7 @@ peut bafouiller. Car jamais un antiguesdiste n'aurait Me
 KES l'audace de lui dire ce qu'il en pense.
 
 douzième et dernier cahier de la première série De.
-Le citoyen François Desmarais demanda la parole
+[p. 54] Le citoyen François Desmarais demanda la parole
 après le citoyen Jaurès. Pendant trois bons quarts
 d'heure il prononça sur la lutte de classe un discours
 qu'il ne savait pas mal, non pas que ce discours touchât
@@ -1205,7 +1205,7 @@ Après le citoyen François Desmarais, plusieurs délés 4: si
 gués parlèrent sur lutte de classe. Minuit était passé,
 la fatigue allait commencer quand le citoyer Édouard si 5"
 
-Mes Vaillant demanda la parole. On se tut, car il était, lui,
+Mes [p. 55] Vaillant demanda la parole. On se tut, car il était, lui,
 le maître d'école, et tout le monderespectait sa sérieuse a
 austérité d'instituteur patient impatienté. IL commença
 “64 en plein, traita presque le sujet, et pendant plus d'une Atye
@@ -1236,7 +1236,7 @@ Considérant que déjà dans la barbarie bourgeoise le
 socialisme a charge de l'humanité; UNS:
 AVE au PUR UNE PAT
 douzième et dernier cahier de la première série
-Considérant que tous les Juifs sont des hommes en
+[p. 56] Considérant que tous les Juifs sont des hommes en
 attendant que tous les Juifs soient des citoyens
 le Comité général décide que nous devons nous opposer de toutes nos forces à la barbarie antisémitique et
 en tout cas sauver autant que nous les pourrons sauver
@@ -1271,7 +1271,7 @@ de jour en jour parce qu'il était successivement mis en
 minorité sur toutes les questions. Et il éprouvait le
 besoin de rester moins diminué, pensant qu'il y aurait
 
-encore des jours où la Révolution Sociale aurait encore
+[p. 57] encore des jours où la Révolution Sociale aurait encore
 paie besoin de lui. La deuxième raison principale pour
 laquelle décidément il ne présenterait pas sa motion
 était que si l'on allait aux voix sur cette motion, le
@@ -1299,7 +1299,7 @@ Or il faut que je te dise qu'il y a deux Juifs qui font
 partie du Comité général et que tous les deux assisfe. taient à la séance. L'un est un brave garçon, nullement
 
 douzième et dernier cahier de la première série
-antisémite, qui ne veut rien savoir. Il se nomme Jacob “4
+[p. 58] antisémite, qui ne veut rien savoir. Il se nomme Jacob “4
 
 Isaac. Il a un certain talent littéraire. Un peu avant le 1420
 
@@ -1342,7 +1342,7 @@ Roger Dumanoir. Il vaut toujours mieux avoir un nom
 - bien français. Et même il est toujours bon d'avoirum
 ms. nom qui commence par un ou par un des. Sachons Fan
 
-prévoir les malheurs de si loin. Par le malheur des
+[p. 59] prévoir les malheurs de si loin. Par le malheur des
 temps il peut toujours advenir que l'on soit forcé
 de couper sa signature en deux et de s'intituler Roger
 du Manoir. Le citoyen Dumanoir avait fini par oublier
@@ -1368,7 +1368,7 @@ bougonnait et ronchonnait dans son coin, le vieux
 à Longuet demanda la parole. Heureux les citoyens que
 4 leurs concitoyens nomment amicalement le vieux
 
-douzième et dernier cahier de la première série —
+douzième et dernier cahier de la première série [p. 60] —
 Longuet, le vieux Fabérot (1). Heureux les vieux queles
 jeunes appellent familièrement le père Fabérot et le
 père Longuet. On avait commencé à dire aussi le père: LE
@@ -1405,7 +1405,7 @@ au commencement des vacances. Nous aurons l'occasion de dire
 combien la concurrence électorale d'Allemane et de Fabérot nous pee
 semble révéler une inquiétante mentalité. MLD SA
 
-Ce fut une stupeur. Cette motion n'était pas de celles
+[p. 61] Ce fut une stupeur. Cette motion n'était pas de celles
 qui sont prévues et faites exprès pour les scrutins.
 Comment pourrait-on voter là-dessus? Cette motion
 innocente avait des substructions redoutables. On ne
@@ -1436,7 +1436,7 @@ D. … s'agit au fond d'un contrôle à exercer sur les antisémites, — ou à 
 , …. nous est permis de présumer que nous pouvons consi74 dérer la motion de l'honorable citoyen Longuet comme
 se étant moins distinctive, moins éloignée du texte qui
 
-douzième et dernier cahier de la première série -
+douzième et dernier cahier de la première série [p. 62] -
 nous serait apporté par la commission, si elle était con- AS
 
 sultée, que telle motion qui nous serait présentée.
@@ -1484,7 +1484,7 @@ Constatant que les devoirs modestes et nécessaires
 doivent passer avant les devoirs de luxe, — et d'orgueil; ".
 - Ce dernier mot fut placé avec un art scénique irréprochable. Pots
 
-‘TE Fri Considérant enfin que le Comité g'énéral est institué
+‘TE Fri [p. 63] Considérant enfin que le Comité g'énéral est institué
 non pour séduire le Prolétariat mais pour l'éclairer sur
 pat ses véritables intérêts
 ris Le Comité général
@@ -1509,7 +1509,7 @@ A. Mais que le Parti sera forcé de négliger les Juifs qui
 Tee Une seconde rumeur favorable courut. La phrase fut
 votée. On se hâtait.
 douzième et dernier cahier de la première série
-— N'oublions pas, dit le citoyen Desmarais, que nous
+[p. 64] — N'oublions pas, dit le citoyen Desmarais, que nous
 devons bien expliquer qui est du Parti, pour qu'il n'y
 en ait pas qui s'y glissent.
 — Nous n'avons, répondit le citoyen Dumanoir, qu'à
@@ -1533,7 +1533,7 @@ même où ils seront en danger.
 — semble que cette observation est fort judicieuse, dit le citoyen Dumanoir.
 — Adopté. —
 
-Mais comment saurons-nous, dit le citoyen IsamEn … bert, comment saurons-nous que tel ou tel Juif aura
+[p. 65] Mais comment saurons-nous, dit le citoyen IsamEn … bert, comment saurons-nous que tel ou tel Juif aura
 fait ou n'aura pas fait l'adhésion explicite? Et comput. ment distinguerons-nous l'explicite et l'implicite?
 —Ilme paraît indispensable que chaque Juif signe
 une attestation ainsi conçue
@@ -1557,7 +1557,7 @@ après que le bénéficiaire les aura signées. Il y aurait
 trop d'attestations soudaines.
 
 dousième et dernier cahier. de la première série
-— Parfaitement, répondit le citoyen Dumanoir. Fait
+[p. 66] — Parfaitement, répondit le citoyen Dumanoir. Fait
 à Paris, le 35 juillet 1900, valable à partir du 35 janvier 1901. C'est facile et nous éviterons les surprises.
 La délibération commune était devenue un dialogue
 accommodant de plusieurs citoyens.
@@ -1584,7 +1584,7 @@ Congrès, avec pouvoir d'appel au prochain Congrès
 tous les ans pendant plusieurs jours.
 — me semble, dit Desmarais, que nous pouvons
 supprimer cet appel. Jamais les congrès nationaux n'au- é Ne
-LACS A. o;, « vont le temps d'examiner les cas individuels. C'est
+[p. 67] LACS A. o;, « vont le temps d'examiner les cas individuels. C'est
 a peine s'ils peuvent effleurer les questions générales.
 . —Nous sommes l''émanation du Congrès. Nousn'avons
 pas à diminuer son autorité souveraine. S'il n'a pas le
@@ -1610,7 +1610,7 @@ d'un sceau officiel.
 net une peur épouvantable des faux depuis qu'il avait
 éprouvé que tous les faux de l'État Major n'avait servi
 qu'à étayer les Preuves de Jaurès.
-- — Un des meilleurs moyens d'éviter les faux, dit Du-
+- — Un des meilleurs moyens d'éviter les faux, dit [p. 68] Du-
 
 manoir, est encore d'imaginer un sceau d'une imita- APE
 tion difficile, un cachet d'une empreinte compliquée,
@@ -1640,7 +1640,7 @@ Pol — Les citoyens parrains, bien. Le citoyen membre du
 te — Quand il y aura une citoyenne, recommençafroi- 4 FAX
 dement le citoyen Jacob Isaac, nous aurons le citoyen
 
-à — La citoyenne marraine. Entendu. Le citoyen membre du Comité général...
+[p. 69] à — La citoyenne marraine. Entendu. Le citoyen membre du Comité général...
 — Il vaut mieux que ce soit toujours le même membre
 du Comité général qui soit préposé à la signature des,
 attestations. —
@@ -1663,7 +1663,7 @@ Nous nommons l'acte un billet de confession.
 « 1 Dumanoir soudain pâlit de colère. Il venait de s'aperA cevoir que tous les mots adoptés à l'instigation de
 Jacob Isaac, bénéficiaires, témoins, parrain, marraine,
 Ne g'arde des sceaux étaient des mots éminement bourdouzième et dernier cahier de la première série
-geois et cléricaux. Profondément humilié d'avoir marché, il dit vivement, balbutiant un peu:
+[p. 70] geois et cléricaux. Profondément humilié d'avoir marché, il dit vivement, balbutiant un peu:
 — Nous renvoyons à une séance ultérieure le choix +05
 définitif de tous ces vocables.
 On partait. Le citoyen Grados, qui ne suivait plus la

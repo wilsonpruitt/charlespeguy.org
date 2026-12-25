@@ -175,7 +175,7 @@ pour me guérir, elle va consulter la Cuisinière bourgeoise, la Clef des Songes
 qui, avec un paroissien graisseux et fatigué, composent sa bibliothèque.
 Les Suréda m'ont fait une visite. Madame Suréda,
 jaunie, momifiée dans sa gaine noire, m'a dit: Ce
-jeune homme avait d'heureuses dispositions, mais
+[p. 12] jeune homme avait d'heureuses dispositions, mais
 il voyageait beaucoup trop dans les pays calvinistes
 et luthériens. Il en a rapporté des sentiments peu
 orthodoxes et peu patriotiques. La tête anguleuse
@@ -199,7 +199,7 @@ les êtres et les choses. Mes anciens désirs se perdent dans la torpeur génér
 Les deuils anciens ne m'avaient pas ainsi desséchée: la présence des disparus s'était seulement
 faite plus capricieuse. Mais Maurice a bien sombré
 
-dans le néant. Je ne réussis plus même à me le
+[p. 13] dans le néant. Je ne réussis plus même à me le
 figurer: la vision du fou a emporté l'image de mon
 ami, l'horreur a emporté l'image du fou.
 
@@ -228,7 +228,7 @@ plus: je me les récite plutôt que je ne les vois.
 
 Extrait du journal
 
-Hier,comme j'étaisassise au jardin, versdix heures
+[p. 14] Hier,comme j'étaisassise au jardin, versdix heures
 du soir et que la lumière dela lune tombait d'aplomb
 autour de moi, je vis que les toits et les branches se
 découpaient durement. Ni demi-teintes, ni ombres
@@ -250,7 +250,7 @@ d'agir, de créer selon ma propre loi.
 
 Point de défaillance, maintenant. Il ne faut point
 se dire, séduite par le regret qui pointe au hasard
-d'un reflet tendre ou d'un écho mourant: J'aurais
+[p. 15] d'un reflet tendre ou d'un écho mourant: J'aurais
 aimé pourtant vivre, réveuse et sensible, attentive
 aux douces réprimandes, quémandeuse de consolations, l'éternelle enfant qu'on soigne comme une
 fleur des Iles. — Il ne faut pas non plus prononcer
@@ -276,7 +276,7 @@ acquises, des bonheurs entrevus. À la manière d'un
 chien qui veut qu'on s'occupe de lui, le passé me
 surprend sans cesse par une obséquieuse intervention,
 
-Extrait du journal
+[p. 16] Extrait du journal
 
 Me voici désormais toute seule, et je reporte, pour
 la dernière fois, mais pour longtemps, ces vêtements
@@ -302,7 +302,7 @@ figure tordue.
 Je n'ai pas pleuré: j'ai machinalement enseveli la
 morte. Le docteur Michelot m'a épargné les démarches au prix desquelles on peut offrir aux morts le
 
-seul bien qui leur aille, l'obscur silence. Je n'ai pas
+[p. 17] seul bien qui leur aille, l'obscur silence. Je n'ai pas
 même songé à critiquer les exigences de la loi, les
 tracasseries banales de la coutume, ainsi qu'il m'était
 arrivé déjà en pareille conjoncture. Car jesens grandir en moi le raisonnable mépris des contraintes
@@ -325,7 +325,7 @@ plus alerte et plus gaie que sa fille, ma mère.
 Après des heures tragiques, quelle nonchalance
 lucide et presque délicieuse.
 
-Extrait du journal
+[p. 18] Extrait du journal
 Nicole Suréda est venue s'asseoir au coin de mon
 feu, sa mère l'ayant chargée de m'inviter à dîner
 pour demain. Une jolie tête brune, frisée, des yeux
@@ -344,7 +344,7 @@ Et le feu de bois vert posait des fleurs dansantes
 sur sa figure enfantine. Sa robe, taillée par madame
 Suréda mère, avait une coupe archaïque et des façons
 vénérables. Mais, point trop empesée dans ce sac
-incommode, elle me parlait sans embarras, d'une
+[p. 19] incommode, elle me parlait sans embarras, d'une
 voix ferme, elle qui devant les siens n'ose que marmotter.
 
 — Aurélia, grande sœur, j'ai mes idées sur la vie.
@@ -372,7 +372,7 @@ agissant sur la sienne. Je me sentais soudain vouée
 suis: voilà l'essentiel. — Et puis je crois qu'une
 fois émancipée, je ne déplairai pas aux autres. Se
 
-plaire et plaire: au moins ma morale n'est-elle pas
+[p. 20] plaire et plaire: au moins ma morale n'est-elle pas
 exclusivement égoïste.
 
 Sur quoi, sans me permettre de répondre, elle se
@@ -384,7 +384,7 @@ de deux œuvres charitables et l'abbé Frutaine,
 depuis longtemps retiré du sacerdoce, vieillard
 aveugle et quasi sourd qui vit avec sa sœur, personne aphone.
 
-Extrait du journal
+[p. 21] Extrait du journal
 
 De la gelée blanche au gazon, telle une couche
 mince de sel pulvérisé, et aussi sur les tuiles et les
@@ -406,7 +406,7 @@ d'une trouvaille lui donnait à contempler, c'est
 d'une souffance éteinte comme le lustre originel de
 ses estampes.
 
-J'ai envie de répondre, mais je me sens lasse. Ces
+[p. 22] J'ai envie de répondre, mais je me sens lasse. Ces
 jours-ci, je n'ai cessé de jouer du Beethoven: jeme
 suis imbue d'héroïsme, d'énergie triomphante et de
 joie superbe. J'ai veillé pour écrire des lettres, pour
@@ -425,7 +425,7 @@ soirs, quand, la pensée lourde et confuse, j'errais
 sur le mail à la fraîche avec mon gros chien; et je
 sens encore trop de brume en moi, autour de moi.
 
-Extrait du journal
+[p. 23] Extrait du journal
 
 Dans la campagne, au bord du canal gelé, sur le
 chemin de halage que, du côté des prairies, borde
@@ -449,7 +449,7 @@ sans queue ni tête.
 Et nous.avons cheminé jusqu'à l'endroit où le
 canal tourne vers les ruines du château, non loin
 
-pierre, vestige de l'ancien pare ducal. Comme malgré moi ce vieux banc attirait mes regards, parce
+[p. 24] pierre, vestige de l'ancien pare ducal. Comme malgré moi ce vieux banc attirait mes regards, parce
 que l'année dernière, en été, j'étais venue m'y asseoir avec Lui, et que, malgré tout ce qu'on a pu
 décider ensuite, ces souvenirs là sont vivaces,
 Nicole remarqua mon trouble et se tut.
@@ -477,7 +477,7 @@ humanité miséreuse et flétrie? Non: j'attends de
 
 lui —
 
-Franchement, interrompit Nicole avec un éclat
+[p. 25] Franchement, interrompit Nicole avec un éclat
 de rire, vous délirez, Aurélia. Êtes-vous sa mère ou
 sa tante, à ce garcon? — Et puis d'où vient ce beau
 zèle pour la classe laborieuse? Quand j'entends papa
@@ -524,7 +524,7 @@ monde s'est accusée plus tranchante, comme pour
 vous isoler. Ce ne fut là qu'un incident: y suspendrez-vous toute voire existence?
 Ne vous imposez point de discipline qui endurcisse et stérilise. Craignez pour vous-même et pour
 autrui le fanatisme de la raison. Ne vous passionnez
-point pour des doctrines qui tueraient en vous le
+[p. 27] point pour des doctrines qui tueraient en vous le
 sentiment de la réalité vivante. Ne iyrannisez pas
 les naïfs, ne troublez pas les convaincus.
 
@@ -546,7 +546,7 @@ en travaux héroïques. Soyez
 sincère envers vous-même.
 
 Extrait du journal
-Lières, nuit du 31 décembre 1883
+[p. 28] Lières, nuit du 31 décembre 1883
 
 Minuit sonner, et ce sera la première fois que
 je n'aurai ici personne à embrasser en murmurant
@@ -570,7 +570,7 @@ docteur Michelot cloué au lit par un lumbago: pas
 un ami, pas même de ceux qu'on a faute de mieux,
 par instinct de sociabilité.
 
-Ah! les coins d'existence resserrée, tiède et sûre,
+[p. 29] Ah! les coins d'existence resserrée, tiède et sûre,
 dans les demi-teintes des lampes familiales! En ma
 tristesse, j'aperçois des intérieurs hollandais, lorsque la nuit tombée a ramené l'homme à sa bière,
 la femme à ses dentelles, le chien et les enfants
@@ -607,7 +607,7 @@ mains toutes petites qu'on mène sur l'ardoise. —
 La fièvre me mine et mon délire est niais comme
 une prière de fillette.
 
-Je me rappelle: avant-hier, chez les Suréda,
+[p. 31] Je me rappelle: avant-hier, chez les Suréda,
 outre M. de Chapemont, marguillier, il y avait
 M. Valentin Latour. Ce personnage me frappa
 étrangement — sa longue redingote pincée à la
@@ -633,7 +633,7 @@ grossir et se compliquer chaque jour, puisque la
 classe éclairée, dont vous êtes, jette à La foule les
 idées les plus pernicieuses.
 
-— Eh oui, ajouta madame Suréda, qui servait
+[p. 32] — Eh oui, ajouta madame Suréda, qui servait
 le thé; mais toutes ces horreurs-là, vois-tu,
 monsieur Suréda, viennent bien sûr de ce qu'on
 n'a plus de religion.
@@ -662,7 +662,7 @@ bonnes choses; mais elle n'emploie pas du tout les
 
 termes de l'Église; et je suis sûre qu'elle n'aurait
 
-pas l'approbation de M. l'abbé Frutaine, C'est
+[p. 33] pas l'approbation de M. l'abbé Frutaine, C'est
 une savante, monsieur Latour, et elle nous a toujours bien inquiétés, M. Suréda et moi. Heureusement qu'elle est d'une famille bien honorable,
 monsieur Latour: ah, si vous aviez connu ses parents! Il y a tout de même sur la terre des gens
 comme on n'en voit pas (sic).
@@ -673,7 +673,7 @@ comme une digne femme, et comme une bonne chrétienne.
 
 Nicole, penchée sur sa broderie, somnolait,.
 
-Extrait du journal
+[p. 34] Extrait du journal
 M. Valentin Latour nous a fait visiter, à Nicole
 et à moi, l'usine paternelle. M. et madame Suréda
 étaient restés avec M. Latour père qui leur disait
@@ -691,7 +691,7 @@ parlait: Nous avons un asile de bambins, une école,
 un hospice pour les vieillards qui ont travaillé au
 moins trente ans dans l'usine et pour les infirmes
 qui s'y sont estropiés. Ces fondations ont valu la
-croix à mon père. Tenez, la jeune fille maigre qui
+[p. 35] croix à mon père. Tenez, la jeune fille maigre qui
 sort du bureau, c'est elle qui tient l'asile: quoiqu'elle ait son brevet supérieur, elle mourait de
 faim quand on nous l'a recommandée. L'instruction
 
@@ -707,7 +707,7 @@ d'une haute capote projette une ombre de chauve
 souris. Nicole juge que M. Latour père est très
 humain et son fils très spirituel.
 
-Extrait du journal
+[p. 36] Extrait du journal
 : L'occasion d'agir est donc venue. Tantôt, chez les
 Suréda, M. Valentin Latour, avec des phrases entortillées, a loué mon corps et mon âme. Sous les
 phrases, d'ailleurs, aucune émotion. Ses yeux luisent davantage quand il parle à Nicole.
@@ -727,7 +727,7 @@ leur ai persuadé. J'ai dû être bien éloquente.
 
 Je le serais peut-être encore, car mon enthousiasme n'est pas tombé. Dans ma pensée, Nicole et
 
-l'autre, unis par moi, se laissent guider vers des
+[p. 37] l'autre, unis par moi, se laissent guider vers des
 actes doux et fraternels, et là-bas, à Givreux, ils
 cessent peu à peu d'être les dominateurs solitaires
 et méfiants, pour devenir des égaux vénérés.
@@ -736,7 +736,7 @@ pler les jeux de lumière sur les murs. Un blanc
 soleil de gelée crible les tentures, baigne la cheminée, les meubles lourds, la tristesse des vieux portraits et des eaux-fortes. Rien qui ne soit bien sage
 et bien à sa place. Je me sens encline à tout diseipliner.
 
-Extrait du journal
+[p. 38] Extrait du journal
 
 Je me rappelle une promenade avec Lui, dans les
 bois de la Chevrée, il n'y a pas deux ans. Alors des
@@ -761,7 +761,7 @@ dorée, entre deux chandeliers de même style, le
 
 tout sous verre, pour que les mouches n'en piquent
 
-point les splendeurs. Madame Suréda, infiniment
+[p. 39] point les splendeurs. Madame Suréda, infiniment
 arrondie, ses mains roses croisées sur les cuisses,
 est assise à gauche de la cheminée. M. Valentin
 Latour occupe un petit pouf au coin d'une étagère,
@@ -791,7 +791,7 @@ le pouce et l'index.
 
 Béatement, madame Suréda
 
-Extrait du journal
+[p. 40] Extrait du journal
 
 Aux lueurs malades du jour finissant, je jouais
 une fugue de Bach. J'en aimais le calme et la bonté.
@@ -821,7 +821,7 @@ Treilhard-Latouche (Velours et Rubans).
 ! Et moi, telle un mioche confronté avec sa bévue,
 je demeure stupéfiée devant ma conscience.
 
-Extrait du journal
+[p. 42] Extrait du journal
 Retrouvé une lettre que je croyais perdue. Elle
 date de deux ans. Pourquoi tant d'émoi?
 Nous transcrivons ci-dessous la lettre dont parle
@@ -837,7 +837,7 @@ vous avez reçus de Paris? Cette musique de folie
 gracieuse, de rêves mi-souriants, de nuances fugaces, quand elle vivra dans votre effort, me charmera
 tout l'être, — et ce ne sera pas vous qui me devrez
 des remerciements. Elle a de subits et délicats abandons, comme vous-même, Aurélia, m'en avez révélé,
-lorsque vous avez laissé, Le long des allées de mystère, tomber votre front sur mon épaule.
+[p. 43] lorsque vous avez laissé, Le long des allées de mystère, tomber votre front sur mon épaule.
 
 C'est alors qu'un écho de Peer Gynt m'a frôlé la
 pensée; et j'ai désiré qu'émue aux sursauts tour
@@ -850,7 +850,7 @@ Car vous avez trouvé là une minute d'inquiétude
 de soi me semblait ignorer les implorations délicates. Et vous qui motivez tout, ne sauriez me dire
 pourquoi cet acte d'oubli. Je vous aime.
 
-Extrait du journal
+[p. 44] Extrait du journal
 
 Nicole ébat ses doigts agiles parmi des envolements d'étoffes. Une lumière lavée de pluie poudroie
 sur les soies et les gazes. M. Valentin Latour, hiératique, traite avec sérénité une question de métallurgie. Moi, je suis comme cet Anglais de l'Éve future, quand il converse avec une femme artificielle
@@ -867,7 +867,7 @@ de ces mannequins, où l'on peut supposer à la ri-
 
 ®. gueur toute conscience abolie!
 
-Je lisais ce matin dans Marc-Aurèle: Considérer
+[p. 45] Je lisais ce matin dans Marc-Aurèle: Considérer
 chacun de ses actes comme le dernier de sa vie.
 Donc, hors de la vie bourgeoise, l'automatisme se
 retrouve dans l'héroïsme vertueux: l'attitude une
@@ -891,7 +891,7 @@ bague qui m'exaspère. Les va-et-vient de madame
 Suréda remuent les alentours. Qu'espérer de l'en-
 
 ._. nuiqu'il fait?
-Lettre de M. Amédée Violet
+[p. 46] Lettre de M. Amédée Violet
 vos dernières lettres, si émues, si pleines de
 choses senties et pensées, je n'ai pu répondre
 comme il fallait. Pendant deux mois, j'ai vécu en
@@ -909,7 +909,7 @@ ce Numa métallurgiste — Qu'est devenue l'Aurélia
 perspicace et judicieuse d'autrefois?
 Votre Nicole m'a l'air d'une jeune dinde. Quant
 à M. Valentin Latour, un de ses anciens camarades
-m'a parlé de lui. M. Valentin Latour se recommandait, il y a trois ou quatre ans, par des névroses
+m'a parlé de lui. M. Valentin Latour se [p. 47] recommandait, il y a trois ou quatre ans, par des névroses
 assez bien simulées: quelques naïfs virent là une
 preuve de délicatesse; les autres haussèrent les
 épaules. Parfois, on l'entendait fredonner des couplets idiots; il récitait aussi des monologues et
@@ -934,7 +934,7 @@ Redevenez, de grâce, plus réaliste.
 
 8.— Quand venez-vous me demander l'hospitalité ?
 
-Extrait du journal
+[p. 48] Extrait du journal
 Celui-là connut mon père, que si peu connurent.
 Nous parlerons tous deux de mon père, si vraiment
 il est possible de parler des morts que l'on continue
@@ -954,7 +954,7 @@ propres consciences.
 Je fus au cimetière, voulant me rapprocher encore
 de lui. J'avais un gros bouquet de violettes pour
 mettre sur la tombe. Le long du chemin qui borde
-l'Yselle, j'ai cheminé sous les tilleuls. Au loin, les
+[p. 49] l'Yselle, j'ai cheminé sous les tilleuls. Au loin, les
 pousses chétives duvetaient les bois d'un duvet
 roux, et la nature semblait un rêve naïf de petit
 pâtre. Mauvais décor pour les drames intenses que
@@ -966,7 +966,7 @@ cimetière, parmi des tombeaux plus récents, je
 défaillis de tristesse dans l'air un peu tiède qui fleurait les herbes mouillées.
 
 Extrait du journal
-Lières, fin mars?
+[p. 50] Lières, fin mars?
 Le mariage de Nicole aura lieu vers le 20 avril.
 J'accompagne souvent les Suréda à Givreux. Les
 grandes iniquités règnent toujours là, avec une
@@ -989,7 +989,7 @@ imperceptibles, par des développements d'un carac
 tère général sur la forme des intelligences, quelques
 vagues regrets à l'endroit de la philologie. Il
 
-quand il effleure ce sujet, de brusques réticences, des
+[p. 51] quand il effleure ce sujet, de brusques réticences, des
 hochements de tête, des regards coulés en dessous,
 toute une collection de grimaces énigmatiques.
 
@@ -1017,7 +1017,7 @@ voilà une fillette qui a de l'œil; avec ça étourdie,
 bavarde, émoustillée. Elle s'ébroue comme une pouliche et jappe comme un cabot. Très drôle, cette
 
 “petite. Mais des lutins comme ça, j'en ai connu
-revendre: c'est vivant parce que c'est une bestiole
+[p. 52] revendre: c'est vivant parce que c'est une bestiole
 bien confectionnée. Par malheur, ça se momifie dans
 le mariage, devient en peu de mois un mannequin bourré de manies ineptes et de préjugés écœurants. La vie animale les a fait mousser: elles ont
 eu du montant, du piquant, de la saveur, malgré
@@ -1041,7 +1041,7 @@ de se lamenter sur la bêtise des gens, on devrait
 tout au rebours s'en réjouir, puisque elle est notre
 attribut le plus essentiel. C'est pourquoi, finalement,
 j'excuserai toujours la petite Nicole d'être bête, lors
-même que sa bêtise, comme celle de la maman Su-
+même que sa bêtise, comme celle de la maman [p. 53] Su-
 
 réda, me ferait monter des sueurs et courir des frissons.
 Je l'avoue à ma honte: je songeai moins à défendre ma petite amie qu'à critiquer pour la centième fois le matérialisme rural du vieux docteur.
@@ -1067,7 +1067,7 @@ une femme agonisait dans une ferme, à trois lieues
 du bourg. Alors, ses gros yeux de bœuf tout larmoyant, il fit craquer ma main dans sa main. Puis
 il s'en fut dans la nuit.
 
-Extrait du journal
+[p. 54] Extrait du journal
 Retour de la Frette où j'ai voulu revoir, avant de
 partir pour Versailles, des parents que je n'ai pas
 vus depuis bien longtemps — un troupeau de
@@ -1088,7 +1088,7 @@ N'ayant jamais conçu ce bonheur, je m'y plaisais
 quand même. Je m'y plaisais pour le glissement
 des pensées qui ne s'achèvent pas, pour l'intimité
 
-un peu molle où l'âme perd tout besoin d'expression
+[p. 55] un peu molle où l'âme perd tout besoin d'expression
 nette et de réflexion suivie. J'étais là loin des
 choses qui peuvent susciter à la raison des contradictions vertigineuses, aux sens des inquiétudes
 fringantes. Et c'est encore Lui, l'Absent, qui se
@@ -1108,7 +1108,7 @@ chez les jeunes, d'un siècle pour le moins: tous les
 actes sont d'ailleurs et d'autrefois; et la trame en
 est si serrée que je ne vois guère par où se faufilerait l'inattendu.
 
-Extrait du journal
+[p. 56] Extrait du journal
 
 mon deuil, je n'ai assisté qu'à la cérémonie
 religieuse. Pendant la messe, j'ai surtout pensé
@@ -1130,7 +1130,7 @@ Ces deux silhouettes viennent encore m'efileurer.
 Le reste est confus en ma mémoire. Tout de suite je
 me suis senti emporter loin de Lières; j'ai imaginé
 
-le glissement des paysages le long de ma route. Des
+[p. 57] le glissement des paysages le long de ma route. Des
 sensations de voyage se sont représentées: villes
 d'Allemagne et de Hollande, architectures flottantes
 aux cieux, masures encapuchonnées, rues dormantes au bord des canaux plats; puis des forêts
@@ -1158,13 +1158,13 @@ gens me bousculèrent et m'écrasèrent les pieds. A la
 sacristie, Nicole m'embrassa, ce qui me fut pénible.
 Elle me promit une lettre à brève échéance. Le
 
-courant humain me saisitet je me retrouvai devant sa
+[p. 58] courant humain me saisitet je me retrouvai devant sa
 le porche. L'air d'opale émoussait les arêtes des
 maisons: l'innocence du monde riait à la lumière
 des cieux, tandis que je laissais derrière moi dans
 la nef aux teintes de boue, aux ornements de musée 1710
 forain, l'effroi des dominations haineuses.
-Lettre de madame Valentin Latour
+[p. 59] Lettre de madame Valentin Latour
 
 Je n'oublie pas vos conseils, ma chère Aurélia
 croyez qu'ils seront suivis. Nous ferons de bonne
@@ -1185,7 +1185,7 @@ et à raccommoder. Il y a également les conserves,
 
 les confitures et les liqueurs de ménage. Tant de
 
-soucis me rendent grave, et insensiblement je deviens digne du rôle que vous m'avez destiné.
+[p. 60] soucis me rendent grave, et insensiblement je deviens digne du rôle que vous m'avez destiné.
 
 Pas drôle, ou plutôt bien lugubre, le bourg, avec
 ses habitants misérables, malgré toutes les œuvres
@@ -1197,7 +1197,7 @@ embrasse.
 
 NICOLE
 
-Extrait du journal
+[p. 61] Extrait du journal
 
 Elle vérifie les comptes de sa cuisinière et passe
 en revue des gilets de flanelle. Un tel présent, c'est
@@ -1220,7 +1220,7 @@ petite vanité des commentaires. -
 
 Vous étiez une jolie et bonne fille. Vos manières
 restaient gracieuses, bien que vous fussiez atrocement fagotée. Un soir, je vous vis descendre un chemin, entre des haies d'aubépine: or vous alliez si
-simple dans la lumière infiniment reposée que je
+[p. 62] simple dans la lumière infiniment reposée que je
 crus voir marcher une figurine de Tanagra —
 M. Matou, dans le jardin, se roule au soleil de la
 pelouse. Il n'aime plus la maison dormante depuis
@@ -1235,7 +1235,7 @@ remuées. Ce jeu est tout le bénéfice qu'on tire, en
 somme, des rapports sociaux. (1)
 (1) Ici, je lis en marge du manuscrit le mot: boutade! — Note
 de l'Editeur.
-Manuscrit de M. Amédée Violet
+[p. 63] Manuscrit de M. Amédée Violet
 
 Aurélia fut à Versailles le 10 mai. Je l'admirai
 beaucoup ne l'ayant pas vue depuis cinq ans. Car
@@ -1254,7 +1254,7 @@ elle souriait, la pauvre Laurence, elle souriait du
 sourire d'un enfant qu'égaye un rayon de lumière.
 
 Si elle avait pu voir les pensées d'Aurélia, elle
-n'aurait point souri. Ce n'était plus la fillette convaincue, obstinément aflirmative et joyeusement paisible que j'avais connue jadis; c'était une Aurélia
+n'aurait point souri. Ce n'était plus la fillette convaincue, obstinément aflirmative et joyeusement [p. 64] paisible que j'avais connue jadis; c'était une Aurélia
 souvent fébrile et peu sûre de soi, l'esprit stérilisé
 par les contradictions, ayant des heures de désolation logique et sentimentale.
 
@@ -1276,7 +1276,7 @@ d'images, dispose l'idée à la vie concrète. Elle donnait ces explications ave
 Être raisonnable, pour elle, cela consistait encore
 à sentir, agir et penser flegmatiquement. Aïnsi
 l'aspect ou l'idée d'une misère ne semblait lui causer ni révolte, ni répulsion, ni dégoût. Elle voulait
-n'en souffrir que comme d'un syllogisme mal conclu, — d'une souffrance intellectuelle. Elle nommait
+n'en souffrir que comme d'un syllogisme mal [p. 65] conclu, — d'une souffrance intellectuelle. Elle nommait
 ses nombreuses libéralités non point des aumônes,
 mais des restitutions
 — Je donne par esprit d'équité sociale, disait-elle
@@ -1309,7 +1309,7 @@ pour les raffinés qui la critiquent.
 Mais il ne déplaisait pas à Aurélia que la raison
 se fit intolérante, même persécutrice: Le bonheur
 
-humain veut qu'on lui sacrifie quelques centaines
+[p. 66] humain veut qu'on lui sacrifie quelques centaines
 d'individus. Il faut les sacrifier sans haine, avec
 discernement, avec: méthode. La foule en délire
 brûle n'importe quoi et massacre n'importe qui. Un
@@ -1340,7 +1340,7 @@ Ses discours étaient trop ingénieux, sa mimique
 trop savante, elle peinait pour s'y mettre tout
 entière; elle se cramponnait à une sagesse forcenée.
 Mais venaient les heures de détente nerveuse: alors
-elle gisait pesamment sur un fauteuil; elle se
+[p. 67] elle gisait pesamment sur un fauteuil; elle se
 taisait; ses yeux alanguis ne fixaient plus rien. Elle
 paraissait‘ hypnotisée, et cela finissait par un
 hochement de tête, un frémissement du buste, un
@@ -1366,7 +1366,7 @@ les doctrines subversives des larrons collectivistes.
 Qui donc, nous sommes-nous demandé, madame
 Suréda et moi, qui donc a corrompu cette innocente enfant, élevée dans la foi de ses ancêtres et
 dans le respect des lois de son pays? — Nous nous
-sommes livrés à une minutieuse enquête, et maintenant, nous ne pouvons plus douter de votre culpabilité. Vous avez abusé de notre confiance; telle un
+sommes livrés à une minutieuse enquête, et maintenant, nous ne pouvons plus douter de votre [p. 68] culpabilité. Vous avez abusé de notre confiance; telle un
 serpent, vous avez empoisonné notre fille de votre
 venin. Puisse la tristesse de deux vieillards en cheveux blancs ne pas vous porter bonheur.
 CHRISTOPHE SURÉDA,
@@ -1397,7 +1397,7 @@ sourire: Je ne pensais à rien, fit-elle. Lasse de
 regrets et de velléités, je laissais agir sur moi
 Fobsession des choses. J'ai la tête vide, l'énergie
 
-brisée. Vous ne pouvez concevoir, mes amis, combien je me croyais forte pour avoir uni ces deux
+[p. 69] brisée. Vous ne pouvez concevoir, mes amis, combien je me croyais forte pour avoir uni ces deux
 êtres. J'imposais à ce mariage des conséquences
 proches ou lointaines: un coin de bonheur pas trop
 mufle, un peu d'idéal réalisé, une équité gentille
@@ -1426,7 +1426,7 @@ semble que vous existez ailleurs que dans ces rêves.
 Il y a dans vos sens plus de tristesse égoïste que
 vous ne pensez. J'ai deviné cela dès votre arrivée,
 
-à vos distractions étranges, à vos regards souvent
+[p. 70] à vos distractions étranges, à vos regards souvent
 égarés; et puis votre émotion parlait au bout de
 vos doigts, en sonorités révélatrices — Ne dites
 pas non, Aurélia. Recluse et malade, j'ai les yeux
@@ -1455,7 +1455,7 @@ tint près de ma sœur. Elle lui traduisit le Old
 Mariner de Coleridge et les Zdyls de Tennyson.
 
 Le dimanche matin, Delbove vint me surprendre.
-Il n'avait point son air brutal. Il était humble,
+[p. 71] Il n'avait point son air brutal. Il était humble,
 hésitant, mystérieux. Finalement, il s'expliqua
 — C'est de mademoiselle Aurélia qu'il s'agit. J'ai
 commencé par la haïr; car elle a des heures pédantesques; elle n'a point l'air d'écouter quand on lui
@@ -1487,7 +1487,7 @@ Aurélia et Delbove cheminer vers la Laiterie.
 travers les buissons bien alignés, des fuseaux de
 lumière passaient et clairsemaient de taches vertes
 
-le deuil élégant d'Aurélia. Après avoir lu quelques
+[p. 72] le deuil élégant d'Aurélia. Après avoir lu quelques
 mots, je relevai la tête et vis que Delbove gesticulait violemment, les muscles raidis, les poings sans
 cesse projetés en avant, comme pour écarter d'invisibles agresseurs. Aurélia, tête basse, devait
 écouter sans dire mot: sa démarche s'était alentie,
@@ -1512,7 +1512,7 @@ nature aussi joliment attifée. Leur art d'aimer consistait, chez elle à cultiv
 chez lui à suivre des impulsions brutales. L'ingénuité réfléchie des canaux, des petites prairies, des
 chaumières bien coiffées encadrait mal ce drame
 
-Delbove ne resta pas à dîner, alléguant un travail
+[p. 73] Delbove ne resta pas à dîner, alléguant un travail
 pressé. Ce garçon n'a. point la souffrance délicate
 le sang à la peau, les yeux gonflés, le souffle rauque,
 il tanguait, titubait, s'accrochait aux meubles.
@@ -1539,7 +1539,7 @@ mes meubles.
 Plus de langueur ni de repos. Et plus un geste,
 plus un mot qui ne supposât un effort. Son énergie,
 
-tendue à l'excès, lui valait des nuits blanches. Elle
+[p. 74] tendue à l'excès, lui valait des nuits blanches. Elle
 maigrit et toussa plus cruellement. Et elle ne daigna
 pas se soigner.
 Elle passa le mois d'août en Angleterre, puis
@@ -1562,7 +1562,7 @@ Jacques, le montant des sommes par lui affectées
 l'éducation première du petit bonhomme, et d'autres
 particularités relatives au même sujet. Or, pour les
 héritiers de Maurice, Jacques était nul et non
-avenu; ils ne voulaient même pas qu'on leur parlät
+[p. 75] avenu; ils ne voulaient même pas qu'on leur parlät
 de ce bâtard. Philanthrope avant tout et naturellement porté à secourir l'enfance malheureuse, maître
 Napoléon Houlet, notaire, signalait l'existence du
 petit Jacques à mademoiselle Aurélia Collins, dans
@@ -1589,7 +1589,7 @@ des commérages: elle n'écouta rien.
 Elle loua une maison à Marly-le-Roy pour ne pas
 
 s'éloigner de nous ni de Paris. Puis elle s'en fut
-Lières chercher ses meubles, son chat et sa vieille
+[p. 76] Lières chercher ses meubles, son chat et sa vieille
 bonne. Voici la lettre qu'elle m'écrivit de là:.
 Aurélia Collins à monsieur Amédée Violet
 Ah, mon vieil ami, modeler cette âme que je sens
@@ -1612,7 +1612,7 @@ en termes extrêmement familiers, des vérités ex-…
 banales.
 Après-demain, départ pour Marly. Nous avons
 
-enfoncé les derniers clous dans les caisses. Annette,
+[p. 77] enfoncé les derniers clous dans les caisses. Annette,
 en gémissant de quitter le pays et la maison, m'a
 prêté le secours de sa poigne rustique. Pour moi, je
 ne partage pas ses regrets: le passé ne me retient
@@ -1625,7 +1625,7 @@ ce minimum de matière. Mais chaque coup de
 crayon accuse un geste violent, un soubresaut de
 fureur.
 
-Extrait du journal d''Aurélia
+[p. 78] Extrait du journal d''Aurélia
 J'ai attendu près des acacias, qu'un vent mouillé
 berçait et faisait bruire. Sylvie m'a amené Jacques
 et Jacques m'a souri. Le pauvre enfant n'avait guère
@@ -1643,7 +1643,7 @@ peu hébété en face de la nuit tombante, doucement
 j'ai passé mon bras gauche autour de son cou. Il a
 levé la tête pour croiser ses regards avec les miens,
 et tous deux nous avons été satisfaits l'un de l'autre.
-— Fermons la fenêtre, Jacques, sinon tu t'enrhumerais. Demain nous nous promènerons. — Jacques
+[p. 79] — Fermons la fenêtre, Jacques, sinon tu t'enrhumerais. Demain nous nous promènerons. — Jacques
 me dit: Je commençais à avoir peur, parce que c'est
 tout noir. Toutes les choses ont des bras et des jambes, et puis toutes les choses ont l'air méchantes.
 — Mon petit homme, il faut être plus brave que ça.
@@ -1671,7 +1671,7 @@ la fin, il se tut, et soutint une courte lutte contre
 l'impérieuse nécessité de dormir. Moi, assise à côté
 de lui, je lutinais des doigts ses cheveux de fille et
 
-lui montrais des images, les Illustrations de l'Arioste
+[p. 80] lui montrais des images, les Illustrations de l'Arioste
 par Doré: tout un moyen-âge eflilé, aérien, baigné
 d'argent lunaire, avec, et là, des ventripotences
 drôlatiques. Mais bientôt sa jolie tête vint choir sur
@@ -1696,7 +1696,7 @@ avec une figure de fatigue et d'effarement. J'ai eu
 un sourire de reconnaissance pour la glace, et suis
 montée chez Jacques.
 La veilleuse, avec des lueurs exsangues, épongeait sa peau mince; les longues boucles de soie
-noire creusaient des chemins d'ombre sur la blancheur de la toile: un des bras, gracieux comme un
+[p. 81] noire creusaient des chemins d'ombre sur la blancheur de la toile: un des bras, gracieux comme un
 cou de cygne, se relevait pour encadrer sa tête sur
 l'oreiller; l'autre, nonchalamment, pendaiït hors du
 lit. Je pris avec lenteur ce bras égaré et sur la main
@@ -1721,13 +1721,13 @@ tout à coup, plus rapides que la réflexion, des larmes gonflèrent mes yeux, r
 lèvres. Les douces larmes! Je n'avais pas pleuré
 depuis bien longtemps.
 
-Extrait du journal
+[p. 82] Extrait du journal
 — Et ton père, Jacques, tu t'en souviens, dis?
 Tu devais le voir souvent. — Oh! papa, il y en
 avait beaucoup. C'étaient des messieurs très gentils.
 Ils m'ont tous embrassé. M. Isidore me donnait des
 
-Extrait du journal
+[p. 83] Extrait du journal
 Trop fait marcher cet enfant hier dans la forêt;
 abusé de sa petite attention têtue pour lui surcharger la mémoire d'explications sur les arbres, les
 saisons, la bise, les fleuves, et la chaleur. Je parcourais l'espace comme les notions, à grandes enjambées, ivre d'un zèle naïf, au risque de paralyser ces
@@ -1746,7 +1746,7 @@ d'herbes coupées, de feuilles jaunies. Je relis des
 garder entre ses mains: Grande sœur, tu ne me
 quitteras plus, dis? — Pauvre petit, sa voix filtre
 
-timidement; ses yeux noirs ont des phosphorescences troubles; sa peau sèche me brûle: Grande
+[p. 84] timidement; ses yeux noirs ont des phosphorescences troubles; sa peau sèche me brûle: Grande
 sœur, pourquoi que les feuilles sont vertes; et puis
 jaunes avec des taches d'encre? — Jacques, il faudrait se taire et tâcher de dormir. — Mais tu disais
 toujours qu'il faut toujours apprendre et faire des
@@ -1772,7 +1772,7 @@ pédagogique avec une sorte de voracité. Ne sais-je
 pas qu'un principe doit demander aux faits son
 passeport, son outillage et sa feuille de route?
 
-Quelle humiliation pour moi de me retrouver
+[p. 85] Quelle humiliation pour moi de me retrouver
 aveugle et téméraire, après d'aussi dures leçons!
 
 Je ne pouvais pas l'étudier en un jour, ce petit
@@ -1811,7 +1811,7 @@ Le malheur me tient à présent. L'homme que je
 devrais aimer, chaque jour je le déteste un peu
 plus que la veille. Il a fallu auprès de moi tant
 toyable, pour me rendre, moi, la toquée d'hier,
-curieuse des choses morales: observer et réfléchir,
+[p. 87] curieuse des choses morales: observer et réfléchir,
 voilà où mon âme asservie trouve un peu d'indépendance.
 
 J'ai rompu tout commerce avec mes parents, dont
@@ -1839,7 +1839,7 @@ morte. Je crains bien que nos dissentiments conjugaux n'aient hâté sa déchéa
 
 Il ne s'occupe plus de rien. Mon mari mène tout
 
-avec un ingénieur. Nos dépenses m'autorisent
+[p. 88] avec un ingénieur. Nos dépenses m'autorisent
 croire que les affaires vont bon train. Mais il y a des
 bruits de grève qui circulent. On parle de salaires
 rognés, d'heures supplémentaires, de renvois inhumains.
@@ -1858,7 +1858,7 @@ ivresses, où je me retrouve désireuse de vivre. Ma
 pensée s'envole et il me passe des besoins violents
 de m'envoler comme elle. Je ne réponds pas de ce
 que je ferai demain.
-Extrait du journal
+[p. 89] Extrait du journal
 
 Des rideaux de ouate tombent et sur les arbres
 déteints, tachés de rouille et d'ocre, qui s'éplorent
@@ -1881,7 +1881,7 @@ tu n'as rien dans le cerveau, tu es une pauvre
 créature sensible et flottante. Il te faudra des bras
 robustes, un coffre solide, un esprit avisé, une
 
-volonté ferme. Et c'est moi qui prétends te donner
+[p. 90] volonté ferme. Et c'est moi qui prétends te donner
 tout cela, moi dont toutes les tentatives pour bien
 faire ont avorté, moi dont l'initiative fut désastreuse pour ceux que voulais élever au bonheur.
 
@@ -1897,7 +1897,7 @@ contenance garder et ses yeux s'humectent de
 larmes, son nez se pince, ses lèvres fines se resserrent. Doucement, l'ayant attiré à moi, je l'embrasse au front. Il me chuchote, tout de suite
 consolé: Tu sens bien bon.
 Extrait du journal
-Ces jours-ci, je ne l'ai guère quitté; et nous
+[p. 91] Ces jours-ci, je ne l'ai guère quitté; et nous
 sommes de grands amis. Nous nous promenions au
 bois sur les feuilles jaunes et rouges, dans un demijour de rouille. Il bavardaït et j'étais d'une gaîté
 folle, Je me faisais extrêmement naïve pour parler
@@ -1918,7 +1918,7 @@ quand il mange bien et pas drôle quand il mange
 pas. Et puis encore, si tu permets, il est drôle surtout
 aux femmes. Moi je crois quelque chose: les femmes,
 
-elles sont contentes avec les hommes qui mangent
+[p. 92] elles sont contentes avec les hommes qui mangent
 
 bien, parce qu'ils sont plus forts: et alors, ils tuent
 
@@ -1947,7 +1947,7 @@ car dans la chair la plus tendre sommeille l'activité
 des générations mortes. Et je conçois avec terreur
 un réveil possible de perversité.
 
-Oserais-je; le cas échéant, lui imposer une discipline? Hélas! laquelle et comment? mon intelligence est brouillée, j'ai perdu tout courage, je n'ai
+Oserais-je; le cas échéant, lui imposer une discipline? Hélas! laquelle et comment? mon [p. 93] intelligence est brouillée, j'ai perdu tout courage, je n'ai
 plus confiance en moi, et tout autant que cet enfant,
 j'aurais besoin d'un guide.
 
@@ -1960,7 +1960,7 @@ draps blancs. Poor little thing! Mon cœur est enclin
 à la tendresse, mais c'est une tendresse passive, que
 je ne me connais pas.
 
-Extrait du journal
+[p. 94] Extrait du journal
 
 Le docteur Michelot, qui passe trois jours à Paris,
 est venu à Marly déjeuner avec nous.
@@ -1985,7 +1985,7 @@ me liait déjà, d'un devoir mal défini qui me commandait de rester libre. Sans
 d'ajourner la réponse, je refusai net, alléguant mon
 humeur indépendante.
 
-Vous en aimez un autre, gronda Delbove. Cet
+[p. 95] Vous en aimez un autre, gronda Delbove. Cet
 autre ne vous sera pour sûr jamais rien. Malgré tout,
 et à votre insu, vous lui restez fidèle. Votre énergie
 dévoyée tend au même bonheur par des chémins
@@ -2012,7 +2012,7 @@ pour lui de pitié ni d'admiration. Je cherchais
 réagir contre la défiance de moi-même qu'il venait
 de m'inspirer.
 
-Aujourd'hui, dans la lumière basse d'automne, il
+[p. 96] Aujourd'hui, dans la lumière basse d'automne, il
 m'a tout d'abord paru, lui jadis si abrupt et âpre,
 singulièrement affiné et adouci. Mais l'impression
 ne persista pas. Comme le docteur Michelot, d'un
@@ -2043,7 +2043,7 @@ sur Jacques, bougonna-t-il. Le p'tiot marque mal.
 
 Le sang est faible et les nerfs inquiets. Je crains
 qu'il ne pense: à son âge, on ne doit pas penser.
-Sinon, gare aux méninges! Ah, l'hérédité, l'hérédité ! — Sale invention.
+[p. 97] Sinon, gare aux méninges! Ah, l'hérédité, l'hérédité ! — Sale invention.
 
 Devant mon saisissement, il se fit violence pour
 me rassurer, car il n'est point maître de sa brutale
@@ -2073,7 +2073,7 @@ J'eus la force de lui sourire et d'appuyer mes
 doigts sur sa paume. Je le priai de me laisser seule
 il s'en alla d'un pas lourd, en zigzaguant un peu.
 
-Extrait du journal
+[p. 98] Extrait du journal
 
 Les jours passent, gris ou clairs, taciturnes ou
 
@@ -2098,7 +2098,7 @@ ou bien si j'ai de la peine. J'écarte ces deux hypothèses. Alors il ne sait qu
 dans une rêverie maussade. Il faut bien pour l'en
 Mais le fin velours de sa peau, l'allégresse allumée
 
-dans ses yeux, les mouvements simples et vifs qui
+[p. 99] dans ses yeux, les mouvements simples et vifs qui
 trahissent sa joie, autant de sensations voluptueuses où d'abord je me complais, dont ensuite je
 m'effare. Si bien que nos épanchements finissent
 mal; car je me dérobe soudain à sa gratitude ingénue, et lui, pour s'expliquer ce bizarre phénomène,
@@ -2120,7 +2120,7 @@ dans les mains. Une idée effroyable fulgura; tremblante j'allai vers lui. — Q
 nous sortions bras dessus bras dessous, lui content
 de ma familiarité reconquise, moi encore émue de
 cette alerte.
-Sous un suaire gris, les arbres se tordaient douloureusement. Nous écrasions des feuilles mortes et
+[p. 100] Sous un suaire gris, les arbres se tordaient douloureusement. Nous écrasions des feuilles mortes et
 des brindilles noirâtres. Le long d'un vaste pare,
 contigu à la forêt, court un fossé au delà duquel on
 voit des sapins sur de larges pelouses et des massifs
@@ -2144,7 +2144,7 @@ Sans rien dire, Jacques s'accrochait à moi, retenant son souffle, ému d'une te
 moins que lui j'étais émue: car le mystère des bois
 flottait dans l'atmosphère et dans mes histoires.
 
-Extrait du journal
+[p. 101] Extrait du journal
 Veillée d'hiver, courte pour Jacques, longue pour
 moi. D'abord, le coin du feu après diner, moi assise
 devant la cheminée qui flambe, lui à mes pieds sur
@@ -2164,7 +2164,7 @@ avec la malsaine volupté d'entrevoir des formes
 imprécises, un monde crépusculaire: c'est là ce qui
 nous use et ce qui nous engourdit, dans ce siècle
 fier de sa mélancolie rêveuse, comme d'une intelliIOI
-gence plus fine et plus complète des choses, alors
+[p. 102] gence plus fine et plus complète des choses, alors
 que pour bien vivre, heureux et fraternel, il faudrait voir clair dans le présent, juger ferme et décider vite —
 
 Jacques s'est endormi la tête sur mes genoux et
@@ -2186,7 +2186,7 @@ lisait près d'une lampe en vieux cloisonné, et les
 gravures anglaises, d'après Lawrence ou Gaïnsborough, sur lesquelles le hasard d'une lueur faisait
 et frémir les robes en mousseline et les grands
 
-fichus de soie. Cependant, assourdies et mutilées,
+[p. 103] fichus de soie. Cependant, assourdies et mutilées,
 des modulations, des accords, des phrases mélodiques venaient de la pièce où mon père travaillait,
 et c'était là comme un mystérieux enchantement.
 
@@ -2215,7 +2215,7 @@ honnêtes.
 Décidément, j'étais dans l'erreur et j'en dois
 sortir, quand bien même je croirais déchoir pour
 
-circonscrire mon activité à de menues occupations.
+[p. 104] circonscrire mon activité à de menues occupations.
 Pour cet enfant, je rêvais une raison infrangible,
 une équité souveraine, une absolue maîtrise de soi.
 Mais quelle cruauté! imposer des contraintes,
@@ -2229,7 +2229,7 @@ Minuit tinte à mon horloge flamande et dehors
 pèse plus. Et je sens tomber sur moi un sommeil
 de Sybarite.
 
-Extrait du journal
+[p. 105] Extrait du journal
 
 C'est tout au plus si on sarcle le passé, on ne le
 déracine pas, et toujours il repousse: il grimpe
@@ -2251,7 +2251,7 @@ commençait à s'exprimer avec une drôlerie gracieuse. Il disait à Annette: To
 déesse des maisons; ma grande sœur est Minerve,
 qui aime les fables et le calcul. Et Annette, qui ne
 
-connaît point ces gens là, levait au ciel des bras
+[p. 106] connaît point ces gens là, levait au ciel des bras
 
 À Christmas, vinrent chez moi des cousins d'Angleterre, le respectable M. Kimble, industriel du
 comté de Glamorgan, et ses filles, deux petites -
@@ -2281,7 +2281,7 @@ M. Violet et Delbove sortirent avec nous. Je trouvai pour la première fois dép
 rectitude et de symétrie dans la pierre et dans la
 verdure. M. Violet m'expliqua mon impression.
 
-— C'est un symbole de volonté rigide, de raison
+[p. 107] — C'est un symbole de volonté rigide, de raison
 claire, que vous aïmiez ici. En somme vous n'y
 cherchiez et n'y trouviez que vous-même. A présent
 ces bâtisses vous ennuient, ces jardins vous exaspèrent, non parce qu'ils sont devenus ennuyeux et
@@ -2307,7 +2307,7 @@ une ronde anglaise, appuyant son filet de voix sur
 les sons furtifs que je tirais du piano, Annette effarée
 surgit, pareille, bien que naturellement peu sculpturale, à une statue de la Fatalité.
 
-— Mademoiselle, articula-t-elle entre deux souffles
+[p. 108] — Mademoiselle, articula-t-elle entre deux souffles
 rauques, c'est la petite Suréda: vous savez?
 madame Latour. Elle est plâtrée comme un sous-sol
 et quasiment attifée en diablesse. Ah, si on aurait
@@ -2334,7 +2334,7 @@ une famille américaine rencontrée chez mes cousins.
 
 Ils logent à côté de chez moi et l'on ne se quitte pas.
 
-— Et avec une aisance parfaite: Qu'on me traite
+[p. 109] — Et avec une aisance parfaite: Qu'on me traite
 de déclassée, d'aventurière, qu'importe? Maintenant, je me connais: je ne suis pas une créature
 domestique: je suis faite pour la vie libre, pour
 les surprises du hasard. Que puis-je contre ma

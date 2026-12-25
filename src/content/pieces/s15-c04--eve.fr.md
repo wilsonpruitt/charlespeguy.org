@@ -104,7 +104,7 @@ Vous n’avez plus connu vers le même printemps
 Le long balancement des saisons prosternées.  
 
   
-Vous n’avez plus connu les fleurs nouvelles-nées  
+[p. 17] Vous n’avez plus connu les fleurs nouvelles-nées  
 Jaillissant des sommets en énormes cascades ;  
 Vous n’avez plus connu les profondes arcades,  
 Et du haut des cyprès les ombres décernées.  
@@ -130,7 +130,7 @@ Et le désistement et le retrait d’épaule
 D’une saison périe encor que jouvencelle.  
 
   
-Vous n’avez plus connu de l’un à l’autre pôle  
+[p. 18] Vous n’avez plus connu de l’un à l’autre pôle  
 La terre balancée ainsi qu’un beau trois-mâts ;  
 Et le renoncement, l’effacement d’épaule  
 De la saison qui meurt au retour des frimas.  
@@ -156,7 +156,7 @@ Le soleil qui montait faisait un ostensoir
 Et se répercutait dans un ciel éclatant.  
 
   
-Les vapeurs qui montaient faisaient un encensoir.  
+[p. 19] Les vapeurs qui montaient faisaient un encensoir.  
 Et les cèdres faisaient de hautes barricades.  
 Et les jours de bonheur étaient des colonnades.  
 Et tout se reposait dans le calme du soir.  
@@ -182,7 +182,7 @@ Et l’amour filial et l’amour paternel
 Se nourrissaient d’hommage et de libation.  
 
   
-Et Dieu lui-même juste ensemble qu’éternel  
+[p. 20] Et Dieu lui-même juste ensemble qu’éternel  
 Avait pesé le monde au gré de sa balance.  
 Et il considérait d’un regard paternel  
 L’homme de son image et de sa ressemblance.  
@@ -208,7 +208,7 @@ Et père il contemplait d’un regard paternel
 Le monde rassemblé comme un énorme bourg.  
 
   
-Et Dieu lui-même jeune ensemble qu’éternel  
+[p. 21] Et Dieu lui-même jeune ensemble qu’éternel  
 Regardait ce que c’est que le temps de l’année.  
 Immuable il voyait d’un regard paternel  
 Passer parmi ses sœurs la saison couronnée.  
@@ -234,7 +234,7 @@ Fleuriste il regardait d’un regard paternel
 L’épanouissement d’un monde épanoui.  
 
   
-Et Dieu lui-même jeune ensemble qu’éternel  
+[p. 22] Et Dieu lui-même jeune ensemble qu’éternel  
 Regardait ce que c’est qu’un espace étendu.  
 Fixe il considérait d’un regard paternel  
 L’évanouissement d’un monde détendu.  
@@ -260,7 +260,7 @@ Père il considérait d’un regard paternel
 La plus jeune gamine et les derniers bessons.  
 
   
-Et Dieu lui-même jeune ensemble qu’éternel  
+[p. 23] Et Dieu lui-même jeune ensemble qu’éternel  
 Regardait ce que c’est que jeunes jouvenceaux.  
 Père il considérait d’un regard paternel  
 Une mère penchée au bord de deux berceaux.  
@@ -286,7 +286,7 @@ Intègre il regardait d’un regard paternel
 Le monde se grouper comme un beau voisinage.  
 
   
-Et Dieu lui-même jeune ensemble qu’éternel  
+[p. 24] Et Dieu lui-même jeune ensemble qu’éternel  
 Regardait ce que c’est que les pleurs du jeune âge.  
 Intègre il regardait d’un regard paternel  
 Le monde commencer son long pèlerinage.  
@@ -312,7 +312,7 @@ D’un regard toujours jeune et toujours paternel
 Il regardait vieillir un monde jeune et sage.  
 
   
-Et Dieu lui-même sage ensemble qu’éternel  
+[p. 25] Et Dieu lui-même sage ensemble qu’éternel  
 Considérait son œuvre et trouvait qu’il est bon.  
 Du premier diamant jusqu’au dernier charbon,  
 Il enveloppait tout d’un regard paternel.  
@@ -338,7 +338,7 @@ De la fleur de pommier jusqu’au dernier chardon,
 Il enveloppait tout d’un regard paternel.  
 
   
-Un Dieu lui-même auguste ensemble qu’éternel  
+[p. 26] Un Dieu lui-même auguste ensemble qu’éternel  
 Ne voyait que décence et qu’amour filial.  
 Et le monde d’esprit et le monde charnel  
 N’étaient devant ses yeux qu’un temple lilial.  
@@ -364,7 +364,7 @@ Un Dieu cultivateur, économe et réel
 Voyait jaunir le seigle et trouvait qu’il est mûr.  
 
   
-Un beau Dieu statuaire ensemble qu’éternel  
+[p. 27] Un beau Dieu statuaire ensemble qu’éternel  
 Considérait son œuvre et trouvait qu’il est beau.  
 Et le premier bercail et le dernier tombeau  
 N’étaient qu’un même asile égal et fraternel.  
@@ -390,7 +390,7 @@ Tout un monde gonflé de la même tendresse
 Depuis le ras du sol jusqu’au dernier gradin.  
 
   
-Vous n’avez plus connu cet auguste festin,  
+[p. 28] Vous n’avez plus connu cet auguste festin,  
 Et la sève et le sang plus purs qu’une rosée.  
 La jeune âme avait mis sa robe d’épousée,  
 Et la terre fleurait la lavande et le thym.  
@@ -416,7 +416,7 @@ Vous n’avez plus connu les vignes inlassables
 Et les grappes montant à l’assaut des paniers.  
 
   
-Vous n’avez plus connu les pas ineffaçables,  
+[p. 29] Vous n’avez plus connu les pas ineffaçables,  
 Et les moissons montant sous le vol des abeilles.  
 Les vendanges montant à l’assaut des corbeilles.  
 Les pas des vendangeurs dans les chemins de sables.  
@@ -442,7 +442,7 @@ Et du haut du coteau des pins découronnés.
 Et le commencement des jours inexpiables.  
 
   
-Vous n’avez plus connu que des puits tarissables,  
+[p. 30] Vous n’avez plus connu que des puits tarissables,  
 Et sur de maigres champs de plus maigres labours.  
 Et sur de maigres ans de plus maigres amours.  
 Et du haut du plateau des cèdres pourrissables.  
@@ -468,7 +468,7 @@ Et cette paix du cœur plus lourde et plus profonde
 Que l’énorme Océan sous le regard de Dieu,  
 
   
-Vous n’avez plus connu que des biens périssables,  
+[p. 31] Vous n’avez plus connu que des biens périssables,  
 Et la succession et le vieillissement.  
 Et la procession des maux ineffaçables.  
 Et le regard voilé d’un appauvrissement.  
@@ -494,7 +494,7 @@ Et qui reçoit son maître et possède son bien
 Dans une solennelle et tremblante unité.  
 
   
-Et je vous aime tant, mère de notre mère,  
+[p. 32] Et je vous aime tant, mère de notre mère,  
 Vous avez tant pleuré les larmes de vos yeux.  
 Vous avez tant levé vers de plus pauvres cieux  
 Un regard inventé pour une autre lumière.  
@@ -520,7 +520,7 @@ Vous avez tant levé vers le haut de la tour
 Vos esprits épuisés d’une éternelle quête.  
 
   
-Et moi je vous salue ô la première femme  
+[p. 33] Et moi je vous salue ô la première femme  
 Et la plus malheureuse et la plus décevante  
 Et la plus immobile et la plus émouvante,  
 Aïeule aux longs cheveux, mère de Notre Dame.  
@@ -546,7 +546,7 @@ Et moi je vous salue ô la plus anxieuse
 Et la plus écrasée aux rêves de torpeur.  
 
   
-Et la plus immuable aux robes de stupeur  
+[p. 34] Et la plus immuable aux robes de stupeur  
 Et la plus enfoncée en des chemins vaseux  
 Et la plus embourbée en des sentiers glaiseux  
 Et la plus capturée en un cercle trompeur.  
@@ -572,7 +572,7 @@ Et vous êtes la seule et vous êtes première
 Qui n’ayez plus connu ces blés tumultueux.  
 
   
-Vous n’avez plus connu les flots impétueux  
+[p. 35] Vous n’avez plus connu les flots impétueux  
 Jaillis de la fontaine à nulle autre seconde.  
 Vous n’avez plus connu dans la clarté d’un monde  
 L’image et le reflet d’un soleil fastueux.  
@@ -598,7 +598,7 @@ Et l’homme sur son sol, et la senne, et la drague,
 Et le dénombrement des blés affectueux.  
 
   
-Vous n’avez plus connu les blés tumultueux  
+[p. 36] Vous n’avez plus connu les blés tumultueux  
 Se bousculant pour naître et monter jusqu’à vous.  
 Sur la face de l’être et devant vos genoux  
 Vous n’avez plus connu que des blés vertueux.  
@@ -624,7 +624,7 @@ Vous n’avez plus connu cette impudente usure
 D’un monde ivre de sève et de vitalité.  
 
   
-Vous n’avez plus connu que de l’eau d’un canal.  
+[p. 37] Vous n’avez plus connu que de l’eau d’un canal.  
 Et le ménagement, et l’écluse, et le bief.  
 Et le gouvernement sous un si pauvre chef.  
 Et le lanternement sous un maigre fanal.  
@@ -650,7 +650,7 @@ Et le faisceau lié dans la main des licteurs.
 Et toute mauvaise herbe et toute zizanie.  
 
   
-Et moi je vous salue, ô bonne ménagère.  
+[p. 38] Et moi je vous salue, ô bonne ménagère.  
 Mais quand on avait tout on ne ménageait pas.  
 Et je vous vois marcher, vigilante bergère.  
 Mais quand on avait tout nul ne comptait ses pas.  
@@ -676,7 +676,7 @@ Et le bonheur, promis aux plus graves tourments.
 Ne baissait pas les yeux devant le spectateur.  
 
   
-Une foi sans symbole et sans inscription  
+[p. 39] Une foi sans symbole et sans inscription  
 Remontait toute seule aux pieds du créateur,  
 Comme une loi sans table et sans description  
 Se courbait sous les pieds de son législateur.  
@@ -702,7 +702,7 @@ Et tout foisonnement portait sa récompense.
 Et quand on avait tout rien ne s’écartelait.  
 
   
-Vous n’avez plus connu que cette vilenie,  
+[p. 40] Vous n’avez plus connu que cette vilenie,  
 Ô pâle aïeule assise entre de pâles fleurs.  
 Vous n’avez plus connu que la longue avanie,  
 Aïeule déplorable aux yeux pâlis de pleurs.  
@@ -728,7 +728,7 @@ Et la plus inconnue et la plus glorieuse
 Et la plus accouflée aux portes du bercail.  
 
   
-Et la plus accotée aux montants du portail,  
+[p. 41] Et la plus accotée aux montants du portail,  
 Aïeule aux maigres doigts, seule laborieuse,  
 Et seule obéissante et seule impérieuse,  
 Et la plus accointée au coin du soupirail.  
@@ -754,7 +754,7 @@ Et des bourgs de Judée au bourg de Maintenon
 Vous n’avez plus perçu qu’une voix négative.  
 
   
-Vous n’avez plus connu la race positive.  
+[p. 42] Vous n’avez plus connu la race positive.  
 Vous n’avez plus connu qu’un peuple qui dit non.  
 Des châteaux de Judée au château de Chinon  
 Vous n’avez plus perçu qu’une voix négative.  
@@ -780,7 +780,7 @@ Toute disconvenance et toute improbité.
 Maîtresse des labeurs, des veilles et des soins,  
 
   
-Vous qui prenez ce bois pour allumer la lampe  
+[p. 43] Vous qui prenez ce bois pour allumer la lampe  
 Et la mettre au milieu de la table servie,  
 Et qui prenez ce lin pour essuyer la rampe,  
 Et qui rangez les fleurs et qui rangez la vie,  
@@ -806,7 +806,7 @@ Vous rangeriez l’offense, et le pouvoir suprême,
 S’il venait à passer devant votre raison.  
 
   
-Que n’avez-vous rangé la colère divine.  
+[p. 44] Que n’avez-vous rangé la colère divine.  
 Que n’avez-vous lavé la grande iniquité.  
 Il était temps alors. Que n’avez-vous quitté,  
 Quand il en était temps le creux de la ravine.  
@@ -832,7 +832,7 @@ Que n’avez-vous rangé jusque dans sa racine,
 (Il était temps alors), l’arbre intellectuel.  
 
   
-Que n’avez-vous rangé l’arbre perpétuel  
+[p. 45] Que n’avez-vous rangé l’arbre perpétuel  
 Cette fois qu’il jaillit au creux de la ravine.  
 Que n’avez-vous rangé l’arbre contractuel  
 Cette fois qu’il jaillit au flanc de la colline.  
@@ -858,7 +858,7 @@ L’arbre au double destin, l’arbitre au double sceau,
 L’arbre de la science et l’arbre de la croix.  
 
   
-Que n’avez-vous rangé dans un âge absolu  
+[p. 46] Que n’avez-vous rangé dans un âge absolu  
 Quand il était encore un arbre jouvenceau,  
 L’arbre au double destin, l’arbitre au double sceau,  
 L’arbre de la potence et l’arbre du salut.  
@@ -884,7 +884,7 @@ Que n’avez-vous alors, aïeule au chef tremblant,
 Essuyé cette ordure et cette ignominie.  
 
   
-Que n’avez-vous alors, ô femme de journée,  
+[p. 47] Que n’avez-vous alors, ô femme de journée,  
 Préparé la maison pour la dernière fête.  
 Que n’avez-vous alors, ô laveuse acharnée,  
 Lavé mes cheveux roux et ma barbe défaite.  
@@ -910,7 +910,7 @@ Que n’avez-vous alors, ô cent fois centenaire,
 Recueilli le seul cri poussé vers d’autres cieux.  
 
   
-Vous savez aujourd’hui gouverner votre race,  
+[p. 48] Vous savez aujourd’hui gouverner votre race,  
 Vous savez distinguer et le tien et le mien.  
 Vous savez décompter le geste et la menace.  
 Mais quand on avait tout, on ne décomptait rien.  
@@ -936,7 +936,7 @@ Et ce que chacun coûte, et comment, et combien.
 Mais quand on avait tout on ne retranchait rien.  
 
   
-Vous savez aujourd’hui ce que chacun rapporte,  
+[p. 49] Vous savez aujourd’hui ce que chacun rapporte,  
 Et le meuble et l’immeuble et la chèvre et le chien.  
 Ô vainement assise au seuil de l’autre porte :  
 Mais quand on avait tout, on ne rapportait rien.  
@@ -962,7 +962,7 @@ Et par là vous savez ce que tout homme ajourne :
 Car c’est sa pénitence et c’est son lendemain.  
 
   
-Vous savez aujourd’hui dans quel temple on enfourne  
+[p. 50] Vous savez aujourd’hui dans quel temple on enfourne  
 Et l’oubli pour hier, et l’oubli pour demain.  
 Et par là vous savez ce que tout homme ajourne :  
 Et c’est sa pénitence et c’est son examen.  
@@ -988,7 +988,7 @@ Et c’est aux vieux tréteaux de fausse certitude.
 Et c’est au pli grossier des lèvres du vainqueur.  
 
   
-Et c’est aux liaisons d’antique servitude.  
+[p. 51] Et c’est aux liaisons d’antique servitude.  
 Et c’est aux vieux falots de ses casernements.  
 Et c’est aux vieux cachots de ses internements.  
 Et c’est aux courbements de sa décrépitude.  
@@ -1014,7 +1014,7 @@ Et par là vous savez comment tout homme tourne :
 Mais quand on avait tout, on ne détournait rien.  
 
   
-Vous savez aujourd’hui ce que tout homme plaide.  
+[p. 52] Vous savez aujourd’hui ce que tout homme plaide.  
 Car c’est son indigence et son infirmité.  
 Mais par là vous savez à quoi tout homme cède :  
 C’est à sa complaisance et sa difformité.  
@@ -1040,7 +1040,7 @@ Mais par là vous savez ce que tout homme raye
 De la liste des biens qu’il demande au bonheur.  
 
   
-Vous savez aujourd’hui ce que tout homme pèse.  
+[p. 53] Vous savez aujourd’hui ce que tout homme pèse.  
 Et c’est un peu de cendre au creux de votre main.  
 Mais par là vous savez ce que c’est que demain.  
 Et c’est la même argile et c’est la même glaise.  
@@ -1066,7 +1066,7 @@ Mais par là vous savez ce que l’homme regarde.
 C’est la plus décevante et vacillante flamme.  
 
   
-Le peu qu’il fait de bon, ce n’est que par mégarde.  
+[p. 54] Le peu qu’il fait de bon, ce n’est que par mégarde.  
 Mais ce qu’il fait de faux et de délictueux,  
 Et ce qu’il fait de trouble et de défectueux,  
 C’est par sa vigilance et par sa prude garde.  
@@ -1092,7 +1092,7 @@ Mais par là vous savez ce que chacun diffère :
 Et c’est de se tourner vers le jour de sa mort.  
 
   
-Vous savez aujourd’hui ce que chacun préfère.  
+[p. 55] Vous savez aujourd’hui ce que chacun préfère.  
 Et c’est de se ranger sous un illustre sort.  
 Mais par là vous savez ce que chacun diffère :  
 Et c’est de se pencher sur le jour de sa mort.  
@@ -1118,7 +1118,7 @@ Et par là vous savez en quoi tout homme nuit.
 Et par là vous savez où tout homme séjourne :  
 
   
-Et c’est dans un séjour d’antique pestilence.  
+[p. 56] Et c’est dans un séjour d’antique pestilence.  
 Dans la décrépitude et le délabrement.  
 Dans la désuétude et le désœuvrement.  
 Dans le mépris du chaste et solennel silence.  
@@ -1144,7 +1144,7 @@ Et par là vous savez où tout homme conduit
 Ce regret qu’il oppose au remords qu’il retourne.  
 
   
-Vous savez aujourd’hui ce que chacun détourne,  
+[p. 57] Vous savez aujourd’hui ce que chacun détourne,  
 Et par là vous savez ce que tout homme fuit.  
 Et par là vous savez que tout homme retourne  
 Dans le désolement d’une éternelle nuit.  
@@ -1170,7 +1170,7 @@ Et vous savez ainsi par quelle affreuse route
 Un condamné monta jusqu’au dernier haut lieu.  
 
   
-Vous savez aujourd’hui ce que chacun rapporte.  
+[p. 58] Vous savez aujourd’hui ce que chacun rapporte.  
 Vous avez établi ce compte redouté.  
 Ô vainement assise au seuil de l’autre porte :  
 L’homme rapporte peu pour ce qu’il a coûté.  
@@ -1196,7 +1196,7 @@ Vous qui savez ranger, aïeule viagère,
 Et compter le bois d’orme et le bois de bouleau ;  
 
   
-Vous qui savez ranger, vigilante bergère,  
+[p. 59] Vous qui savez ranger, vigilante bergère,  
 Et compter les brebis et les jeunes agneaux ;  
 Vous qui savez ranger, savante boulangère,  
 Le pain de chaque jour et les jeunes gâteaux ;  
@@ -1222,7 +1222,7 @@ Vous qui savez plier sous le pli d’un décret
 Une haine immortelle encor que passagère.  
 
   
-Vous qui savez plier un auguste remords  
+[p. 60] Vous qui savez plier un auguste remords  
 Comme on plie un linceul aux rayons de l’armoire.  
 Vous qui savez compter les vivants et les morts  
 Et ranger tout un peuple aux rayons de mémoire.  
@@ -1248,7 +1248,7 @@ Vous qui savez compter dans le nombre des pleurs
 Une enfant suspendue en un berceau d’osier.  
 
   
-Vous qui méconnaissez les vaisseaux sur la plage,  
+[p. 61] Vous qui méconnaissez les vaisseaux sur la plage,  
 Mais classez et comptez les sacs jusqu’au dernier.  
 Vous qui méconnaissez les arceaux et l’ombrage  
 Et ne voyez plus rien qu’un malheureux panier.  
@@ -1274,7 +1274,7 @@ Et si j’ai pu tisser pour une nouvelle ère
 Le chanvre et l’écheveau de mon ignominie.  
 
   
-Vous avez pu laver, inlassable lingère,  
+[p. 62] Vous avez pu laver, inlassable lingère,  
 Le linge ensanglanté du plus pur de mon sang.  
 Mais pourra-t-on blanchir pour un autre mystère  
 Ce lambeau qui pendait de mon auguste flanc.  
@@ -1300,7 +1300,7 @@ Vous avez pu noter, aïeule précédente,
 Si je me suis assis sur un infâme banc.  
 
   
-Vous avez pu compter, aïeule confidente,  
+[p. 63] Vous avez pu compter, aïeule confidente,  
 À quel taux j’ai placé la couronne d’épines.  
 Vous avez pu noter, aïeule très prudente,  
 Ce que m’ont rapporté mes strictes disciplines.  
@@ -1326,7 +1326,7 @@ Et classer la victoire et classer le vainqueur,
 Et classer une foi désormais mensongère.  
 
   
-Et classer une paix comme on classe une guerre,  
+[p. 64] Et classer une paix comme on classe une guerre,  
 Et classer une amour désormais périssable.  
 Et tirer la même eau du puits intarissable.  
 Et tirer l’Homme enfin d’une race vulgaire.  
@@ -1352,7 +1352,7 @@ Vous avez pu ranger l’infâme tombereau
 Et la barque échappée aux gueules des tempêtes.  
 
   
-Vous rangez la victoire autant que la défaite,  
+[p. 65] Vous rangez la victoire autant que la défaite,  
 Et tout vous est égal dans un même labeur.  
 Vous rangez l’énergie autant que la stupeur,  
 Et tout vous est égal dans une paix mal faite.  
@@ -1378,7 +1378,7 @@ Vous ne connaissez rien dans l’immense univers
 Qui ne soit l’instrument d’une infélicité.  
 
   
-Tout vous demeure égal sous une égale peur.  
+[p. 66] Tout vous demeure égal sous une égale peur.  
 Vous n’attendez jamais de vos secrets effrois,  
 Vous n’attendez jamais des peuples et des rois  
 Que le déroulement d’une immense torpeur.  
@@ -1404,7 +1404,7 @@ Vous avez pu ranger la stricte discipline,
 La honte et la fureur : après qu’elle eut sévi.  
 
   
-Vous avez pu ranger et la sainte colline,  
+[p. 67] Vous avez pu ranger et la sainte colline,  
 Autrement dit Sion, après qu’elle eut péri.  
 Vous avez pu ranger et la creuse ravine  
 Où coulait le Cédron, après qu’il fut tari.  
@@ -1430,7 +1430,7 @@ Vous allumez la lampe et regardez le feu.
 Vous rangez l’ostensoir et le dernier calice.  
 
   
-Éternelle économe, éternelle ouvrière,  
+[p. 68] Éternelle économe, éternelle ouvrière,  
 Vous rangez le salut, quand il est écoulé.  
 Ô femme médicale et femme infirmière,  
 Vous épongez le sang, après qu’il a coulé.  
@@ -1456,7 +1456,7 @@ Et toute forfaiture et toute ignominie.
 Vous rangez le cilice et le jour de la mort.  
 
   
-Vous avez pu ranger le meurtre expiatoire, —  
+[p. 69] Vous avez pu ranger le meurtre expiatoire, —  
 Ô femmes qui pleuriez, — mais quand il fut fini.  
 Vous avez pu ranger et l’interrogatoire  
 Et l’homme interrogé, mais quand on l’eut honni.  
@@ -1482,7 +1482,7 @@ Vous regardez monter cette vague profonde,
 Vous regardez grandir le grand péché mortel.  
 
   
-Vous regardez monter la vague de luxure,  
+[p. 70] Vous regardez monter la vague de luxure,  
 Ô vainement assise au seuil de pureté.  
 Vous regardez monter ce flot de dureté  
 Du cœur et tant de honte et tant de flétrissure.  
@@ -1508,7 +1508,7 @@ Et le débordement du plus hideux caprice.
 Et l’astuce et la ruse et l’immonde entregent.  
 
   
-Vous regardez monter la lourde ingratitude.  
+[p. 71] Vous regardez monter la lourde ingratitude.  
 Et ce dévêtement de la vénalité.  
 Vous voyez s’étaler l’immense platitude.  
 Et cet écrasement sous la banalité.  
@@ -1534,7 +1534,7 @@ Vous regardez monter la double forfaiture
 Comme une double lance à mon malheureux flanc.  
 
   
-Vous regardez monter cette lourde mainmorte,  
+[p. 72] Vous regardez monter cette lourde mainmorte,  
 L’avarice du cœur sous l’ancienne avarice,  
 Ô vainement assise à votre pauvre porte  
 Vous regardez saigner la double cicatrice.  
@@ -1560,7 +1560,7 @@ Tout se montre et se dit et se place et rapporte :
 Est-ce là le salut que nous avons cherché.  
 
   
-Tout se vante et s’exhibe et se porte à la halle.  
+[p. 73] Tout se vante et s’exhibe et se porte à la halle.  
 Vous pensez à vos fils nés d’un autre destin.  
 Vous regardez monter vers un dernier matin  
 Le long déroulement du plus grossier scandale.  
@@ -1586,7 +1586,7 @@ Vous avez pu ranger les monuments de pierre.
 Mais pourrez-vous ranger le nouveau monument.  
 
   
-Vous avez pu ranger le sépulcre de pierre.  
+[p. 74] Vous avez pu ranger le sépulcre de pierre.  
 Mais pourrez-vous ranger d’un égal rangement,  
 Et par le seul effet d’un long ménagement,  
 Le deuil enseveli sous la lourde paupière.  
@@ -1612,7 +1612,7 @@ Vous regardez monter cette double licence,
 La licence d’aimer et celle de trahir.  
 
   
-Vous voyez s’en aller cette double puissance,  
+[p. 75] Vous voyez s’en aller cette double puissance,  
 La puissance d’aimer et celle d’obéir.  
 Vous voyez succomber cette double décence,  
 La décence d’aimer et celle de faillir.  
@@ -1638,7 +1638,7 @@ Des injures du jour vous faites le déblai.
 Vous ramassez l’avoine après qu’elle est vannée.  
 
   
-Après le dernier pas de la procession,  
+[p. 76] Après le dernier pas de la procession,  
 Quand l’évêque est passé vous ramassez la rose  
 Et le lis et l’œillet et la robe déclose  
 Après le dernier pas de l’intercession.  
@@ -1664,7 +1664,7 @@ Vous ramassez l’horreur et l’effroi de partir :
 Quand ils sont descendus sous l’arceau des paupières.  
 
   
-Vous avez pu ranger le mont nommé Calvaire  
+[p. 77] Vous avez pu ranger le mont nommé Calvaire  
 Et recueilli mon corps : quand on l’eut descendu.  
 Vous rangez le remords, le regret plus sévère.  
 Vous recueillez mon corps : quand on l’a dépendu.  
@@ -1690,7 +1690,7 @@ De tout le temporel hors de son apanage.
 Et cette énormité de l’emménagement  
 
   
-De tout le temporel dans son nouveau partage.  
+[p. 78] De tout le temporel dans son nouveau partage.  
 Rangerez-vous alors le découragement  
 Du vieux cœur temporel hors de son vieux courage.  
 Rangerez-vous alors tout le dérangement  
@@ -1716,7 +1716,7 @@ Après tant de bataille et parmi tant d’angoisses,
 Le peu qui restera de leurs malheureux corps ;  
 
   
-Et quand se lèveront dans les champs de carnage  
+[p. 79] Et quand se lèveront dans les champs de carnage  
 Tant de soldats péris pour des cités mortelles,  
 Et quand s’éveilleront du haut des citadelles  
 Tant de veilleurs sortis d’un terrible hivernage ;  
@@ -1742,7 +1742,7 @@ Et la jeune promesse et le grave serment,
 Et l’automne fleuri de grave chrysanthème ;  
 
   
-Quand ne sonneront plus les temporelles vêpres  
+[p. 80] Quand ne sonneront plus les temporelles vêpres  
 Et l’entrée à la messe et l’auguste salut,  
 Et quand apparaîtra dans un âge absolu  
 L’éternelle hideur des temporelles lèpres ;  
@@ -1768,7 +1768,7 @@ Quand on ne verra plus saint Joseph et la Vierge
 Veiller sur un poupon qui joue avec sa croix ;  
 
   
-Quand on ne verra plus dans une pauvre crèche  
+[p. 81] Quand on ne verra plus dans une pauvre crèche  
 Sommeiller un bambin devant l’âne et le bœuf,  
 Et trois pauvres bergers lui mettre un manteau neuf  
 Pour le sauver du vent qui souffle par la brèche ;  
@@ -1794,7 +1794,7 @@ Et qu’il fut salué de façon solennelle
 Par les rois d’Orient doublés de leur chameau ;  
 
   
-Et moi je vous le dis : quand cette antique cloche  
+[p. 82] Et moi je vous le dis : quand cette antique cloche  
 Ne fera plus monter les grands alleluias,  
 Quand la meute et le vol des chastes hosannas  
 Ne s’élancera plus gagnant de proche en proche ;  
@@ -1820,7 +1820,7 @@ Quand l’antique Satan, ses larves et ses guivres
 Reculeront glacés devant le saint des saints ;  
 
   
-Quand on n’entendra plus que le sourd craquement  
+[p. 83] Quand on n’entendra plus que le sourd craquement  
 D’un monde qui s’abat comme un échafaudage,  
 Quand le globe sera comme un baraquement  
 Plein de désuétude et de dévergondage ;  
@@ -1846,7 +1846,7 @@ Dans Paris et dans Reims et dans les métropoles
 Transporteront l’horreur des chambres sépulcrales ;  
 
   
-Quand ils s’assembleront sur les places publiques,  
+[p. 84] Quand ils s’assembleront sur les places publiques,  
 Quand ils s’entasseront sous un dernier portail,  
 Quand ils repasseront par les ormes du mail,  
 Quand ils resalueront les grandes républiques ;  
@@ -1872,7 +1872,7 @@ Dans ce modeste enclos où nous accompagnons
 Les morts de la paroisse et ceux du voisinage ;  
 
   
-Quand il reconnaîtra ceux de son parentage  
+[p. 85] Quand il reconnaîtra ceux de son parentage  
 Modestement couchés à l’ombre de l’église,  
 Quand il retrouvera sous le jaune cytise  
 Les dix-huit pieds carrés qui faisaient son partage ;  
@@ -1898,7 +1898,7 @@ Quand tout reconnaîtra la raison et la grâce,
 Au moment de la perdre, ou de la retrouver ;  
 
   
-Quand tout s’éclairera des flammes de mémoire,  
+[p. 86] Quand tout s’éclairera des flammes de mémoire,  
 Quand tout homme sera comme un grand spectateur,  
 Quand la création devant le créateur  
 Sera comme un linceul aux rayons de l’armoire ;  
@@ -1924,7 +1924,7 @@ Et la rose et l’œillet et tant de fleurs charnelles,
 Avant que de monter jusqu’aux fleurs de hautesse ;  
 
   
-Quand ils avanceront dans la nuit éternelle,  
+[p. 87] Quand ils avanceront dans la nuit éternelle,  
 Tâtant des mains les murs et cherchant leur chemin,  
 Quand ils se lèveront pour le seul examen  
 Qui vienne après la mort et se repose en elle ;  
@@ -1950,7 +1950,7 @@ Tout déshabitués de l’antique cité
 Qui posait sur les fronts un masque statutaire ;  
 
   
-Quand ils s’avanceront dans cette solitude,  
+[p. 88] Quand ils s’avanceront dans cette solitude,  
 Mal réaccoutumés à marcher pas à pas,  
 Quand ils s’avanceront vers un dernier trépas,  
 Ou vers le premier jour d’une béatitude  
@@ -1976,7 +1976,7 @@ Tout déshabitués de l’antique cité
 Qui posait sur les fronts un ordre salutaire ;  
 
   
-Quand on n’entendra plus que le démembrement  
+[p. 89] Quand on n’entendra plus que le démembrement  
 D’un monde qui s’en va comme un écartelé,  
 Quand on ne verra plus que le délabrement  
 D’un monde qui s’abat comme un mur craquelé ;  
@@ -2002,7 +2002,7 @@ Ni son grand majordome et demande le plan
 De sa propre demeure et cherche des valets  
 
   
-Qui pourraient ranimer tout ce grand appareil,  
+[p. 90] Qui pourraient ranimer tout ce grand appareil,  
 Et la salle du trône et la salle du sacre,  
 Et son glaive d’or pur et son sceptre de nacre,  
 Et pourraient balayer la chambre du conseil ;  
@@ -2028,7 +2028,7 @@ Et d’être réinscrit et réincarcéré,
 Encor tout assourdi dans ce fracas d’un monde ;  
 
   
-Quand vos enfants perdus, aïeule utilitaire,  
+[p. 91] Quand vos enfants perdus, aïeule utilitaire,  
 Chemineront le long de leurs anciens amours,  
 Et le long des soucis qui ramenaient toujours  
 En un centre de peine en un point de la terre  
@@ -2054,7 +2054,7 @@ Quand ils verront le seuil et les marbres sacrés,
 Et la brique romaine et la voûte et les arches  
 
   
-Du vieux pont qui menait leur caduque allégresse,  
+[p. 92] Du vieux pont qui menait leur caduque allégresse,  
 Quand ils chemineront tout le long du fossé,  
 Quand ils retrouveront dans les jours du passé  
 Les jours de leur candeur et de leur maladresse,  
@@ -2080,7 +2080,7 @@ Quand ils s’enfonceront pour la dernière fois
 Dans la route commune et pourtant solitaire ;  
 
   
-Quand ils s’avanceront le long des anciens prés,  
+[p. 93] Quand ils s’avanceront le long des anciens prés,  
 Dans la mansuétude et le recueillement,  
 Quand ils s’enfonceront tout le long des regrets  
 Dans la désuétude et le défeuillement ;  
@@ -2106,7 +2106,7 @@ Vainement accablés, vainement triomphants,
 Le dernier drap du lit pour la dernière race  
 
   
-Et le dernier passage et la dernière trace,  
+[p. 94] Et le dernier passage et la dernière trace,  
 Et les pas sur les fleurs et les pas sur le sable,  
 Quand vos enfants perdus, aïeule périssable,  
 S’avanceront ainsi sur la basse terrasse,  
@@ -2132,7 +2132,7 @@ Quand ils se heurteront au coin d’un espalier,
 Encor tout endormis et reconnaissant mal  
 
   
-Ces sentiers qui menaient leur naïve rudesse,  
+[p. 95] Ces sentiers qui menaient leur naïve rudesse,  
 Et quand ils trembleront dans ce dernier trépas,  
 Pourrez-vous allumer pour éclairer leurs pas,  
 Dans cette incertitude et dans cette faiblesse,  
@@ -2158,7 +2158,7 @@ Nous nous sommes rangés sous une foi si pure,
 Aïeule du despote et du conspirateur.  
 
   
-Vous avez pu ranger la brebis et l’agneau  
+[p. 96] Vous avez pu ranger la brebis et l’agneau  
 Et le berger lui-même : après qu’il eut péri.  
 Vous rangez le bercail, vous rangez le chevreau.  
 Et vous rangez le loup : quand il est assouvi.  
@@ -2184,7 +2184,7 @@ Et les regards profonds des yeux les plus aimés,
 Le reconnaissement des yeux accoutumés.  
 
   
-Ô femme qui fermez les regards des mourants  
+[p. 97] Ô femme qui fermez les regards des mourants  
 Sur le dernier aspect qu’ils auront eu du monde,  
 Et qui les refermez sur cette nuit profonde,  
 Ô femme qui cueillez des souffles expirants,  
@@ -2210,7 +2210,7 @@ Vous avez pu ranger le glaive et le fourreau
 Et le soldat lui-même : après qu’il eut servi.  
 
   
-Vous rangez la tenaille et rangez le barreau.  
+[p. 98] Vous rangez la tenaille et rangez le barreau.  
 Vous rangez le Calvaire : après qu’il est gravi.  
 Vous rangez le carcan, vous rangez le bourreau.  
 Vous rangez la victime : après qu’elle a servi.  
@@ -2236,7 +2236,7 @@ Vous avez pu compter, implacable suivante,
 Combien j’en ai sauvé de ceux que j’ai voulu.  
 
   
-Vous avez pu compter, inlassable gérante,  
+[p. 99] Vous avez pu compter, inlassable gérante,  
 Si du pain de mon corps tout homme s’est repu.  
 Vous avez pu compter, implacable régente,  
 Ce que j’avais tenté d’avec ce que j’ai pu.  
@@ -2262,7 +2262,7 @@ Vous qui savez par cœur vos règles d’intérêts.
 Et les frais généraux et le compte commun.  
 
   
-Vous le savez assez, ô mon âme, ô ma mère,  
+[p. 100] Vous le savez assez, ô mon âme, ô ma mère,  
 Maîtresse de mesure et d’un sort opportun,  
 Maîtresse du décompte et du large sommaire :  
 Que nous n’avons que Dieu qui rende cent pour un.  
@@ -2288,7 +2288,7 @@ Et qu’il n’est point de lieu sur la terre étrangère
 Ni pour un grand amour ni pour un grand blasphème.  
 
   
-Et par là vous savez combien l’homme exagère  
+[p. 101] Et par là vous savez combien l’homme exagère  
 Quand il dit qu’il atteste et quand il dit qu’il ment ;  
 Et qu’il n’est point de place en sa tête légère  
 Ni pour un grand respect ni pour un grand serment.  
@@ -2314,7 +2314,7 @@ Et qu’il n’est point de seuil sous sa porte étrangère
 Ni pour un grand bonheur ni pour un grand tourment.  
 
   
-Et par là vous savez combien l’homme se flatte  
+[p. 102] Et par là vous savez combien l’homme se flatte  
 Quand il dit qu’il descend et quand il dit qu’il monte.  
 Il a mal mesuré combien sa vie est plate  
 Entre le point d’honneur et le niveau de honte.  
@@ -2340,7 +2340,7 @@ Et c’est de s’évader des jours de son honneur.
 Et de le mettre en gage et de le mettre en vente.  
 
   
-Et vous savez aussi ce que tout homme tente :  
+[p. 103] Et vous savez aussi ce que tout homme tente :  
 C’est de se réchapper des chemins du salut.  
 Et c’est de s’évader d’un bonheur absolu.  
 Et de se consumer dans une vaine attente.  
@@ -2366,7 +2366,7 @@ C’est de garer son or et le mettre en un lieu
 Qu’il n’ait plus qu’à dormir pour en toucher la rente.  
 
   
-Et par là vous savez ce que tout homme tente :  
+[p. 104] Et par là vous savez ce que tout homme tente :  
 C’est de garer son cœur des reprises de Dieu.  
 C’est de garer son âme et la mettre en un lieu  
 Qu’il n’ait plus qu’à dormir pour en toucher la rente.  
@@ -2392,7 +2392,7 @@ Et qu’il fait de lui-même et son accroissement
 Et sa force éternelle et sa mansuétude.  
 
   
-Et que l’être de Dieu repuise incessamment  
+[p. 105] Et que l’être de Dieu repuise incessamment  
 Dans sa source éternelle et dans sa nuit profonde,  
 Et qu’il fait de lui-même et son accroissement  
 Et le salut de l’homme et la force du monde.  
@@ -2418,7 +2418,7 @@ Quand il exposerait quelques arpents de terre :
 Il remet sa créance aux mains du Tout-Puissant.  
 
   
-C’est un spéculateur, un maître en fait d’emprunt,  
+[p. 106] C’est un spéculateur, un maître en fait d’emprunt,  
 Et de prêt et d’usure et de bon placement,  
 Car c’est le seul banquier qui prête à cent pour un  
 Et qui soit toujours sûr de son gouvernement.  
@@ -2444,7 +2444,7 @@ Un seul mot remonté de mon enseignement,
 Voilà son équilibre et son exactitude.  
 
   
-C’est là sa latitude avec sa longitude.  
+[p. 107] C’est là sa latitude avec sa longitude.  
 C’est là son parallèle et son méridien.  
 C’est son cadran solaire et c’est son amplitude.  
 Et c’est le seul recours d’un cœur patricien.  
@@ -2470,7 +2470,7 @@ Et seule vous traînez parmi tant de souplesses
 Le long ressouvenir du temps qu’on n’avait rien.  
 
   
-Les autres sont perdus parmi tant de bassesses  
+[p. 108] Les autres sont perdus parmi tant de bassesses  
 Qu’ils ont le cœur plus las qu’un cœur quotidien.  
 Et seule vous traînez parmi ces gentillesses  
 Le noble souvenir du temps qu’on avait rien.  
@@ -2496,7 +2496,7 @@ Et seule vous traînez parmi ces forteresses
 Le morne souvenir du temps qu’on n’avait rien.  
 
   
-Celui-là seul qui met son front sur mes genoux  
+[p. 109] Celui-là seul qui met son front sur mes genoux  
 Est seul maître du temps et seul maître du lieu.  
 Et seul il sait garder ses misérables sous,  
 Celui qui donne au pauvre et redemande à Dieu.  
@@ -2522,7 +2522,7 @@ Vous voici désormais dans le faux et le fourbe.
 Vous voici désormais dans la bourse et le change.  
 
   
-Ils se querelleront pour des mines de houilles.  
+[p. 110] Ils se querelleront pour des mines de houilles.  
 Ils se querelleront les quatre fers d’un chien.  
 Ils se querelleront de caves et des fouilles.  
 Mais quand on avait tout, nul ne querellait rien.  
@@ -2548,7 +2548,7 @@ Quatre pieds de terreau dans le creux du chemin.
 Et le retournement dans la première glaise.  
 
   
-Mais vous savez aussi de quoi l’homme déroge.  
+[p. 111] Mais vous savez aussi de quoi l’homme déroge.  
 C’est de son origine et c’est de sa noblesse.  
 Et de sa hauteur d’homme et c’est de sa hautesse.  
 Et par là vous savez ce que l’homme s’arroge :  
@@ -2574,7 +2574,7 @@ Il a mal mesuré combien sa vie est laide
 Et qu’il faut qu’elle plie et qu’il faut qu’elle rompe.  
 
   
-Et par là vous savez à quoi l’homme se prend.  
+[p. 112] Et par là vous savez à quoi l’homme se prend.  
 C’est à quelque fantôme issu de sa cervelle.  
 À quelque pas dansé sur une herbe nouvelle.  
 Et par là vous savez le peu que l’homme rend.  
@@ -2600,7 +2600,7 @@ Et bloqué dans sa geôle et dans sa forteresse.
 Et dans son innocence et dans sa gravité.  
 
   
-Par ainsi vous savez à quoi tout homme pense.  
+[p. 113] Par ainsi vous savez à quoi tout homme pense.  
 Et cet arrière-goût pour le péché mortel.  
 Et ce prosternement aux marches de l’autel.  
 Et cet arrière-goût pour une récompense  
@@ -2626,7 +2626,7 @@ Et la dérision du soufflet sur ma joue,
 Il veut la retourner vers un jeu temporel.  
 
   
-Il veut gagner deux fois en ne misant qu’un jeu.  
+[p. 114] Il veut gagner deux fois en ne misant qu’un jeu.  
 Il veut gagner son âme avec son corporel.  
 Et gagner le miracle avec son naturel.  
 Et gagner ces deux fois ne mettant qu’un enjeu.  
@@ -2652,7 +2652,7 @@ Et qu’il est saugrenu de vouloir tout ensemble
 Mener la même vie en de nouveaux climats.  
 
   
-Mais vous savez aussi qu’il n’exagère pas  
+[p. 115] Mais vous savez aussi qu’il n’exagère pas  
 Quand il dit qu’il est double et quand il dit qu’il tremble,  
 Et qu’il cherche sa voie et qu’il veut tout ensemble  
 Avancer sans à-coups et faire des faux pas.  
@@ -2678,7 +2678,7 @@ Et par là vous savez ce que chacun rapporte.
 C’est l’ombre du butin que le maître a ravi.  
 
   
-Vous savez aujourd’hui ce que tout homme escompte.  
+[p. 116] Vous savez aujourd’hui ce que tout homme escompte.  
 C’est une grosse gloire à la hâte entassée.  
 Mais vous savez aussi ce que tout homme compte.  
 C’est une chère peine à la longue amassée.  
@@ -2704,7 +2704,7 @@ On ne ménageait pas les sources et les grâces.
 Toutes coulaient toujours et demeuraient intègres.  
 
   
-On ne nourrissait pas pour les sept vertus maigres  
+[p. 117] On ne nourrissait pas pour les sept vertus maigres  
 Le beau bétail produit dans les plaines d’Égypte.  
 On ne bâtissait pas pour les sept vaches maigres  
 L’ombre du baptistère et l’ombre de la crypte.  
@@ -2730,7 +2730,7 @@ Et l’Égypte et le Nil et les sept vaches grasses
 Comme un engraissement pour les sept vertus maigres.  
 
   
-On ne nourrissait pas pour les sept fièvres aigres  
+[p. 118] On ne nourrissait pas pour les sept fièvres aigres  
 La santé, la jeunesse et le consentement.  
 On ne nourrissait pas tout un enfantement,  
 Le long du père Nil pour les sept vaches maigres.  
@@ -2756,7 +2756,7 @@ Et des présentations plus vides que l’absence.
 Et des attentions plus mornes que l’ordure.  
 
   
-Et des retournements qui reviennent au même.  
+[p. 119] Et des retournements qui reviennent au même.  
 Et des effacements qui n’effacent que l’homme.  
 Et des empressements sous un faux majordome.  
 Et des solutions pires que le problème.  
@@ -2782,7 +2782,7 @@ Vous avez tant versé sur votre auguste race
 Le long désarmement de vos paisibles vœux.  
 
   
-Et moi je vous salue ô temple de disgrâce.  
+[p. 120] Et moi je vous salue ô temple de disgrâce.  
 Vous avez tant lavé vos périssables yeux.  
 Vous avez tant versé sur votre noble race  
 Le long démembrement de vos fragiles vœux.  
@@ -2808,7 +2808,7 @@ Et la lèvre et la barbe et les dents et les yeux
 De vos fils descendus dans cette citadelle.  
 
   
-Vous en avez tant mis dans le chêne et l’érable,  
+[p. 121] Vous en avez tant mis dans le chêne et l’érable,  
 Et la pierre et la terre et les marbres plus beaux.  
 Vous en avez tant mis sur le seuil des tombeaux.  
 Vous voici la dernière et la plus misérable.  
@@ -2834,7 +2834,7 @@ De ce jeune troupeau qui s’avançait pareil
 À des agneaux chargés d’un courage absolu.  
 
   
-Vous en avez tant mis dans le secret des tombes,  
+[p. 122] Vous en avez tant mis dans le secret des tombes,  
 Le seul qui jamais plus ne sera dévoilé,  
 Le seul qui de jamais ne sera révélé,  
 De ces enfants tombés comme des hécatombes,  
@@ -2860,7 +2860,7 @@ De ces fils qui venaient le long des métropoles,
 Et marchaient et tombaient et qui mouraient pour vous.  
 
   
-Et moi je vous salue ô première fermière.  
+[p. 123] Et moi je vous salue ô première fermière.  
 Vous avez tant compté les poules et les œufs.  
 Vous avez tant versé sur la race première  
 Le vain débordement de vos futiles vœux.  
@@ -2886,7 +2886,7 @@ Qui parmi tant d’offense et tant d’inquiétude,
 Demeurez la dernière et la plus misérable.  
 
   
-Et moi je vous salue ô première fermière.  
+[p. 124] Et moi je vous salue ô première fermière.  
 Vous avez tant veillé devant de maigres feux.  
 Vous avez tant versé sur la race première  
 L’ardent débordement de vos fébriles vœux.  
@@ -2912,7 +2912,7 @@ Les autres n’ont connu que leur nouveau partage.
 Mais vous avez connu d’être départagée.  
 
   
-Les autres n’ont connu que cette plaine rase.  
+[p. 125] Les autres n’ont connu que cette plaine rase.  
 Mais vous avez connu cette pente déclive.  
 Les autres ont connu le marais et la vase.  
 Mais vous avez connu la fontaine et l’eau vive.  
@@ -2938,7 +2938,7 @@ Les autres n’ont connu que la basse raison.
 Mais vous avez connu la première palombe  
 
   
-Volant à tire d’aile au-dessus d’un jardin  
+[p. 126] Volant à tire d’aile au-dessus d’un jardin  
 Plus jeune qu’un jeune homme et plus sage qu’un soir.  
 Seule vous avez vu le premier reposoir,  
 Et le premier soleil sur le premier matin.  
@@ -2964,7 +2964,7 @@ Et les brutalités de notre énorme ennui
 Ne valent pas le quart de l’antique tendresse.  
 
   
-Seule vous le savez nos raideurs d’aujourd’hui  
+[p. 127] Seule vous le savez nos raideurs d’aujourd’hui  
 Ne valent pas le quart de l’antique rudesse.  
 Et les sévérités de notre dur ennui  
 Ne valent pas le quart de l’antique mollesse.  
@@ -2990,7 +2990,7 @@ Et les redressements du cadavre d’ennui
 Ne valent pas le quart de l’antique bassesse.  
 
   
-Seule vous le savez nos éclats d’aujourd’hui  
+[p. 128] Seule vous le savez nos éclats d’aujourd’hui  
 Ne valent pas le quart de l’antique silence.  
 Et les ravivements de notre pâle ennui  
 Ne sont que les témoins d’une morne indolence.  
@@ -3016,7 +3016,7 @@ Les décantations de notre trouble ennui
 Ne valent pas le quart du vieil épanchement.  
 
   
-Seule vous le savez nos périssables vœux  
+[p. 129] Seule vous le savez nos périssables vœux  
 Et nos activités des travaux d’aujourd’hui  
 Et nos fragilités ne valent pas les jeux  
 Qui descendaient d’un monde et remontaient en lui.  
@@ -3042,7 +3042,7 @@ Et nos soucis armés d’une griffe rapace
 Ne valent pas ces jeux qui bondissaient toujours.  
 
   
-Vous pouvez vous montrer, vertus d’appartements.  
+[p. 130] Vous pouvez vous montrer, vertus d’appartements.  
 Carafes d’eau filtrée à travers des faïences.  
 Nous nous avons connu les arches d’alliances  
 Naviguant aux deux bords des premiers Océans.  
@@ -3068,7 +3068,7 @@ Et l’absoute et la messe et l’homme enseveli
 Ne valent pas le quart de vos ovations.  
 
   
-Seule vous le savez nos réparations  
+[p. 131] Seule vous le savez nos réparations  
 Ne valent pas le quart de votre ancienne offense.  
 Seule vous le savez, notre maigre défense  
 Ne ferait pas le quart de vos donations.  
@@ -3094,7 +3094,7 @@ Et nous ne valons pas dans nos plus beaux tourments
 Et nous ne valons pas dans notre pauvre amour,  
 
   
-Et nous ne valons pas dans nos embrassements  
+[p. 132] Et nous ne valons pas dans nos embrassements  
 Ce que l’homme valait dans la simple lumière.  
 Et nous ne valons pas dans nos transvasements  
 Ce que l’homme valait dans une urne première.  
@@ -3120,7 +3120,7 @@ Et dans nos reposoirs et nos accessions
 Ce que l’homme valait dans un effeuillement.  
 
   
-Et nous en faisons moins dans nos œuvres de jour  
+[p. 133] Et nous en faisons moins dans nos œuvres de jour  
 Que l’homme n’en faisait rien dans son reposement.  
 Et nous sommes perdus tout en haut de la tour  
 Et ne voyons venir qu’un vaste épuisement.  
@@ -3146,7 +3146,7 @@ Il fallut demander à la jeune espérance
 Ce qui jusqu’à ce jour était donné d’abord.  
 
   
-Les autres n’ont connu que d’être malheureux.  
+[p. 134] Les autres n’ont connu que d’être malheureux.  
 Vous avez innové d’entrer dans le malheur.  
 Les autres n’ont connu que d’être douloureux.  
 Vous avez inventé d’entrer dans la douleur.  
@@ -3172,7 +3172,7 @@ Les autres n’ont connu que la commune fange.
 Vous avez inventé d’entrer dans cette boue.  
 
   
-Les autres n’ont connu qu’une plane misère.  
+[p. 135] Les autres n’ont connu qu’une plane misère.  
 Mais vous avez connu cette descension.  
 Et vous avez connu cette dissension.  
 Vous avez vu semer les roses du rosaire.  
@@ -3198,7 +3198,7 @@ Les autres n’ont connu que cette petitesse.
 Mais vous avez connu le rapetissement.  
 
   
-Les autres n’ont connu que le manteau de peine.  
+[p. 136] Les autres n’ont connu que le manteau de peine.  
 Mais vous avez appris d’en être revêtue.  
 Les autres n’ont connu que cette immense plaine.  
 Mais vous avez appris d’y être descendue.  
@@ -3224,7 +3224,7 @@ Vous seule vous savez, ô temple de mémoire,
 Comment on inventa d’entrer dans cette honte.  
 
   
-Et moi je vous salue ô la première née.  
+[p. 137] Et moi je vous salue ô la première née.  
 Les autres ont connu de manquer de naissance.  
 Les autres ont connu de manquer de puissance.  
 Mais vous avez connu d’être déracinée.  
@@ -3250,7 +3250,7 @@ Première vous avez mis le pied sur la route
 Et cheminé le long des bouleaux et du saule.  
 
   
-Première vous avez passé sous cette porte.  
+[p. 138] Première vous avez passé sous cette porte.  
 Première vous avez d’un pas abandonné  
 Foulé d’un pas caduc et tout échelonné  
 Le sentier de l’exil semé de feuille morte.  
@@ -3276,7 +3276,7 @@ Mais vous avez connu la suspense et l’attente,
 Et le déversement tout le long du coteau.  
 
   
-Les autres n’ont connu que de planter leur tente  
+[p. 139] Les autres n’ont connu que de planter leur tente  
 Au milieu du désert d’un immense plateau.  
 Mais vous avez connu cette brusque détente,  
 Et le renversement tout le long du coteau.  
@@ -3302,7 +3302,7 @@ Mais vous avez connu cette auguste présence
 Qui seule emplissait tout ainsi qu’un beau coteau  
 
   
-Emplit tout l’horizon de l’un à l’autre bord,  
+[p. 140] Emplit tout l’horizon de l’un à l’autre bord,  
 Et se prolonge et règne et va de part en part,  
 Ainsi qu’un beau sourire et qu’un pauvre regard  
 Emplit tout un destin de l’une à l’autre mort.  
@@ -3328,7 +3328,7 @@ Et nous sommes rentrés dans les premiers limons,
 Dans les algues de mer et dans la loi commune.  
 
   
-Et nous sommes montés sur la plus haute dune.  
+[p. 141] Et nous sommes montés sur la plus haute dune.  
 Et nous n’avons rien vu que le travers du sort.  
 Et vous avez conduit, première inopportune,  
 Votre barque debout par le travers du port.  
@@ -3354,7 +3354,7 @@ Vous êtes abordée aux batailles serviles
 Entre nos plats commis et leurs plats commettants.  
 
   
-Comme des naufragés qui demandaient asile,  
+[p. 142] Comme des naufragés qui demandaient asile,  
 Vous avez abordé dans cet âge nouveau.  
 Vous avez abordé sur un ponton fragile  
 Noué de quelque corde à quelque soliveau.  
@@ -3380,7 +3380,7 @@ C’est un vieil étang tout plein de scabieuses,
 Un manteau tout drapé des fleurs du premier âge.  
 
   
-Et les ondes coulaient dessus le déversoir  
+[p. 143] Et les ondes coulaient dessus le déversoir  
 Et par dessus l’écluse et par dessus la bonde.  
 Et l’océan sans terme et l’océan du monde  
 Passait dessus la darse et dessus le musoir.  
@@ -3406,7 +3406,7 @@ Et c’est depuis ce jour que vous avez chanté
 Une chanson plus dure au pied d’un autre jour.  
 
   
-Et c’est depuis ce jour que vous avez monté  
+[p. 144] Et c’est depuis ce jour que vous avez monté  
 Des degrés plus ardu que des degrés de marbre.  
 Et c’est depuis ce jour que vous avez compté  
 Vos comptes éternels à l’ombre d’un autre arbre.  
@@ -3432,7 +3432,7 @@ Et vous avez connu de ceindre et de porter
 Des regrets plus amers que des possessions.  
 
   
-Et c’est depuis ce jour que vous avez traîné  
+[p. 145] Et c’est depuis ce jour que vous avez traîné  
 Des secrets plus fermés que des fleuronnements.  
 Et c’est depuis ce jour que vous avez mené  
 Des regrets plus profonds que des couronnements.  
@@ -3458,7 +3458,7 @@ Des avenirs pliés au fond des catacombes.
 Et des regrets plus beaux que la robe d’exil.  
 
   
-Et c’est depuis ce jour que vous avez monté  
+[p. 146] Et c’est depuis ce jour que vous avez monté  
 Des degrés plus usés que des marches de pierre.  
 Et c’est depuis ce jour que vous avez passé  
 Sous le cintre de plâtre et les arches de lierre.  
@@ -3484,7 +3484,7 @@ Et que nous n’apportons sur les derniers hauts lieux
 Que des genoux raidis parmi les nations.  
 
   
-Et que vous le savez, nos adorations  
+[p. 147] Et que vous le savez, nos adorations  
 Ne se courbent jamais que devant le veau d’or.  
 C’est là notre appareil et là notre trésor,  
 Et le dernier objet de nos libations.  
@@ -3510,7 +3510,7 @@ Et sa bave d’argent sur le péché mortel.
 Et son verbe d’argent installé dans le prône.  
 
   
-Les autres n’ont connu que d’être dégradés.  
+[p. 148] Les autres n’ont connu que d’être dégradés.  
 Mais vous avez connu la dégradation.  
 Les autres n’ont connu que la prostration.  
 Mais vous avez connu d’être contremandés.  
@@ -3536,7 +3536,7 @@ Et nos retournements et nos conversions
 Ne valent pas le quart de l’antique impudence.  
 
   
-Ainsi vous le savez, nos expiations  
+[p. 149] Ainsi vous le savez, nos expiations  
 Ne lavent pas le pus jusqu’au fond de l’abcès.  
 Et nos tours de fortune et nos heureux succès  
 Ne lavent pas le quart de nos extorsions.  
@@ -3562,7 +3562,7 @@ Quand le meurtre est passé tout le long du rempart,
 Alors nous soulevons nos exécrations.  
 
   
-Aussi vous le savez, nos expiations  
+[p. 150] Aussi vous le savez, nos expiations  
 Ne lavent pas l’ordure aux portes de la mort.  
 Et nos tours de finesse et le plus heureux sort  
 Ne lavent pas le quart de nos exactions.  
@@ -3588,7 +3588,7 @@ Quand le char est passé qui voiturait César,
 Alors nous soulevons nos conspirations.  
 
   
-Seule vous le savez, nos résignations  
+[p. 151] Seule vous le savez, nos résignations  
 Ne se couchent jamais qu’aux autels des faux dieux.  
 Nous n’apportons jamais sur les derniers hauts lieux  
 Que des cœurs délavés de consolations.  
@@ -3614,7 +3614,7 @@ Nous n’apportons jamais sur un autel d’érable
 Que des vœux pleins de doute et d’hésitations.  
 
   
-Seule vous le savez, nos consolations  
+[p. 152] Seule vous le savez, nos consolations  
 Laissent un goût de pleur au fond de la mémoire.  
 Nous n’apportons jamais aux rayons de l’armoire  
 Que des vœux tout moisis de végétations.  
@@ -3640,7 +3640,7 @@ Nous n’apportons jamais aux rayons de l’armoire
 Que des cœurs pleins de trouble et de dérisions.  
 
   
-Seule vous le savez, nos désolations,  
+[p. 153] Seule vous le savez, nos désolations,  
 Assises parmi nous ne sont pas même grandes.  
 Nous n’apportons jamais sur la table d’offrandes  
 Que des cœurs pleins de boue et de corruptions.  
@@ -3666,7 +3666,7 @@ Nous ne mettons jamais dans nos conservatoires
 Que des cœurs pleins de vide et de précisions.  
 
   
-Seule vous le savez, nos adulations  
+[p. 154] Seule vous le savez, nos adulations  
 Ne se courbent jamais que sur des pieds d’argile.  
 Nous n’apportons jamais sur un autel fragile  
 Que des cœurs dévorés de malversations.  
@@ -3692,7 +3692,7 @@ Nous n’apportons jamais dans un temple éphémère
 Que des cœurs et des vœux et des dévotions.  
 
   
-Seule vous le savez, nos contemplations  
+[p. 155] Seule vous le savez, nos contemplations  
 Ne contemplent jamais qu’un ciel dépossédé.  
 Nous n’apportons jamais dans nos libations  
 Qu’une lèvre contrainte et un cœur obsédé.  
@@ -3718,7 +3718,7 @@ Nous n’apportons jamais aux temples éternels
 Notre cœur et nos vœux et nos vocations.  
 
   
-Seule vous le savez, nos déclamations  
+[p. 156] Seule vous le savez, nos déclamations  
 Et nos tours de rhéteur sont la honte du verbe.  
 Et la haute éloquence et toute sa superbe  
 Ne sont pleins que de creux et de vibrations.  
@@ -3744,7 +3744,7 @@ Nous n’apportons jamais dans des temples de sables
 Que des cœurs et de vœux pleins de déceptions.  
 
   
-Seule vous le savez, nos proclamations  
+[p. 157] Seule vous le savez, nos proclamations  
 Ne proclament élus que les rois de la chair.  
 Nous ne portons que là notre bien le plus cher,  
 Nos cœurs pourris d’orgueil et de prétentions.  
@@ -3770,7 +3770,7 @@ Nous n’apportons jamais au roi des nations
 Que les retournements d’une âme renégate.  
 
   
-Seule vous le savez, nos acclamations  
+[p. 158] Seule vous le savez, nos acclamations  
 Ne déferlent jamais aux pieds du roi des rois.  
 Nous n’apportons jamais au roi des nations  
 Que des cœurs de faïence et des sabres de bois.  
@@ -3796,7 +3796,7 @@ Et la bonté de l’âme était alors si sourde
 Que tous les animaux partaient en ambassades  
 
   
-Vers l’homme prêtre et roi par les mains du seul roi.  
+[p. 159] Vers l’homme prêtre et roi par les mains du seul roi.  
 Et les blés déroulés faisaient des écheveaux.  
 Et les ânes parmi les superbes chevaux  
 Menaient le même train parmi le même arroi.  
@@ -3822,7 +3822,7 @@ Nous n’apportons jamais aux terrestres combats
 Que des carrés crevés de fluctuations.  
 
   
-Seule vous le savez, nos déformations  
+[p. 160] Seule vous le savez, nos déformations  
 Ne déforment jamais que vers les formes laides.  
 Nous n’apportons jamais que de grossiers remèdes  
 Aux manques de décence et de prescriptions.  
@@ -3848,7 +3848,7 @@ Nous n’apportons jamais dans nos créations
 Que des cœurs détendus et que des âmes lasses.  
 
   
-Car tout ce qui s’acquiert peut toujours se reperdre.  
+[p. 161] Car tout ce qui s’acquiert peut toujours se reperdre.  
 Mais tout ce qui se perd est à jamais perdu.  
 Et tout ce qui se gagne on peut toujours le perdre.  
 Mais tout ce qui se perd est vraiment dépendu.  
@@ -3874,7 +3874,7 @@ Ne mettrons-nous jamais sur la table de guerre
 Que des cœurs pleins de morgue et de rébellions.  
 
   
-― Heureux ceux qui sont morts pour la terre charnelle,  
+― [p. 162] Heureux ceux qui sont morts pour la terre charnelle,  
 Mais pourvu que ce fût dans une juste guerre.  
 Heureux ceux qui sont morts pour quatre coins de terre.  
 Heureux ceux qui sont morts d’une mort solennelle.  
@@ -3900,7 +3900,7 @@ Heureux ceux qui sont morts dans cet écrasement,
 Dans l’accomplissement de ce terrestre vœu.  
 
   
-Car ce vœu de la terre est le commencement  
+[p. 163] Car ce vœu de la terre est le commencement  
 Et le premier essai d’une fidélité.  
 Heureux ceux qui sont morts dans ce couronnement  
 Et cette obéissance et cette humilité.  
@@ -3926,7 +3926,7 @@ Ils sont redevenus ces objets de nature
 Que le pouce d’un Dieu lui-même a façonnés.  
 
   
-Heureux ceux qui sont morts, car ils sont retournés  
+[p. 164] Heureux ceux qui sont morts, car ils sont retournés  
 Dans la première terre et la première argile.  
 Ils se sont remoulés dans le moule fragile  
 D’où le pouce d’un Dieu les avait démoulés.  
@@ -3952,7 +3952,7 @@ Et dans ce réservoir d’où Dieu les appela.
 Heureux les grands vaincus, les rois découronnés.  
 
   
-Heureux ceux qui sont morts, car ils sont retournés  
+[p. 165] Heureux ceux qui sont morts, car ils sont retournés  
 Dans ce premier terroir d’où Dieu les révoqua,  
 Et dans ce reposoir d’où Dieu les convoqua.  
 Heureux les grands vaincus, les rois dépossédés.  
@@ -3978,7 +3978,7 @@ Un peu de cette vigne, un peu de ce coteau,
 Un peu de ce ravin sauvage et solitaire.  
 
   
-Mère voici vos fils qui se sont tant battus.  
+[p. 166] Mère voici vos fils qui se sont tant battus.  
 Vous les voyez couchés parmi les nations.  
 Que Dieu ménage un peu ces êtres débattus,  
 Ces cœurs pleins de tristesse et d’hésitations.  
@@ -4004,7 +4004,7 @@ Que Dieu mette avec eux un peu de ce limon
 Qu’ils étaient en principe et sont redevenus.  
 
   
-Mère voici vos fils qui se sont tant battus.  
+[p. 167] Mère voici vos fils qui se sont tant battus.  
 Qu’ils ne soient pas pesés comme on pèse un esprit.  
 Qu’ils soient plutôt jugés comme on juge un proscrit  
 Qui rentre en se cachant par des chemins perdus.  
@@ -4030,7 +4030,7 @@ Et dans les champs de blés et les champs de maïs.
 Et qu’ils soient replacés dans la droite raison.  
 
   
-Et qu’ils soient reposés dans leur jeune saison.  
+[p. 168] Et qu’ils soient reposés dans leur jeune saison.  
 Et qu’ils soient rétablis dans leur jeune printemps.  
 Et que sur leur épaule une blanche toison  
 Les refasse pasteurs de troupeaux importants.  
@@ -4056,7 +4056,7 @@ Car ce qui se commet n’est jamais bien commis.
 Mais ce qui se trahit est toujours bien livré.  
 
   
-Car ce qui se soumet n’est jamais bien soumis.  
+[p. 169] Car ce qui se soumet n’est jamais bien soumis.  
 Mais ce qui se révolte est vraiment révolté.  
 Car ce que l’on admet n’est jamais bien admis.  
 Mais ce que l’on rejette est vraiment rejeté.  
@@ -4082,7 +4082,7 @@ Qu’ils soient comme la treille et comme les blés murs
 Qui ne sont pas pesés sur le flanc du coteau.  
 
   
-Qu’il ne soient pas jugés comme des esprits purs.  
+[p. 170] Qu’il ne soient pas jugés comme des esprits purs.  
 Qu’ils soient ensevelis dans l’ombre et le silence.  
 Qu’ils ne soient pas jetés misérables et durs  
 Dans le creux du plateau d’une juste balance.  
@@ -4108,7 +4108,7 @@ Qu’ils soient réentourés comme l’enfant prodigue
 Reconnaît la pelouse et le perron ami.  
 
   
-Que Dieu leur soit clément et que Dieu leur pardonne  
+[p. 171] Que Dieu leur soit clément et que Dieu leur pardonne  
 Pour avoir tant aimé la terre périssable.  
 C’est qu’ils en étaient faits. Cette boue et ce sable,  
 C’est là leur origine et leur pauvre couronne.  
@@ -4134,7 +4134,7 @@ C’est le sang de l’amour et le sang de la haine
 Et le sang du vaincu sur les mains du vainqueur.  
 
   
-C’est le sang de l’orgueil et le sang de la peine  
+[p. 172] C’est le sang de l’orgueil et le sang de la peine  
 Et de la veine porte et c’est le sang du cœur  
 Et de la veine cave et du sang de la haine  
 Et les taches de sang sur les bras du vainqueur.  
@@ -4160,7 +4160,7 @@ Et la race jouée aux jeux de forfaiture.
 Et le bonheur joué dans ce morne alcazar.  
 
   
-Et c’est le forcement de cet homme hagard.  
+[p. 173] Et c’est le forcement de cet homme hagard.  
 Et les bourreaux lâchés dans la plaine et les bois.  
 Et le dérèglement de cette pauvre voix.  
 Et le désœuvrement de ce pauvre regard.  
@@ -4186,7 +4186,7 @@ Et quand je suis tombé sur ma faiblesse humaine
 Sur les paumes des mains et sur les deux genoux ;  
 
   
-Le sang que j’ai versé sous la lance de Rome,  
+[p. 174] Le sang que j’ai versé sous la lance de Rome,  
 Le sang que j’ai versé sous l’ortie et le houx ;  
 Et quand je suis tombé par ma faiblesse d’homme  
 Sur mes mains, sur ma face et sur mes deux genoux ;  
@@ -4212,7 +4212,7 @@ Les pleurs que j’ai versés dans la creuse ravine,
 Le sang que j’ai perdu dans mon éternité ;  
 
   
-Les pleurs que j’ai perdus dans ma miséricorde,  
+[p. 175] Les pleurs que j’ai perdus dans ma miséricorde,  
 Les coups que j’ai reçus dans mon humanité ;  
 L’avanie et l’outrage aux mains de cette horde,  
 Les coups que j’ai reçus dans mon éternité ;  
@@ -4238,7 +4238,7 @@ Et ce sang d’un égal et d’un nouvel amour
 Que je verse et refais aux mains d’un nouveau prêtre ;  
 
   
-Et le pain de mon corps et le vin de mon sang,  
+[p. 176] Et le pain de mon corps et le vin de mon sang,  
 Et le verbe jailli de mes divines lèvres ;  
 Et le salut gagné par mes divines fièvres,  
 Et l’éponge et le fiel et cette plaie au flanc ;  
@@ -4264,7 +4264,7 @@ Mon regard et mon verbe aux mains de cette tourbe,
 Et ce qu’ils avaient fait de votre Fils unique,  
 
   
-Mon nez qui s’écrasait dans l’ordure et la boue,  
+[p. 177] Mon nez qui s’écrasait dans l’ordure et la boue,  
 Mes disciples en proie à la terreur panique,  
 Le bourreau qui clouait d’un geste mécanique  
 Et qui plantait la croix dedans cette gadoue  
@@ -4290,7 +4290,7 @@ Le seul qui soit gravé dans le mouvant système
 Du présent, du futur, et du tendre passé ;  
 
   
-Ce masque mon seul masque et ce moule plastique,  
+[p. 178] Ce masque mon seul masque et ce moule plastique,  
 Cette empreinte laissée à cette pauvre femme,  
 Cette unique mémoire et cette forme unique,  
 La même qui parut aux yeux de Notre Dame ;  
@@ -4316,7 +4316,7 @@ Et l’accusé debout le long d’un pauvre banc,
 Et le déversement de cette ingratitude ;  
 
   
-Et cette foule ardente et qui voulait mon sang,  
+[p. 179] Et cette foule ardente et qui voulait mon sang,  
 Et qui criait de joie aux mots malencontreux,  
 Et votre fils réduit en cet infime rang,  
 C’était la même terre et les mêmes Hébreux.  
@@ -4342,7 +4342,7 @@ C’était le même feu jailli des mêmes forges,
 C’était la même foule et le même néant.  
 
   
-C’était le même sang, le premier héritage  
+[p. 180] C’était le même sang, le premier héritage  
 Que tout homme ait reçu de son père charnel,  
 Comme le don de grâce est le premier partage  
 Que tout homme ait reçu de son père éternel.  
@@ -4368,7 +4368,7 @@ Vous les avez rivés sous la lourde galère.
 Ne vous étonnez pas qu’ils soient galériens.  
 
   
-Seigneur qui les avez nourris de cette terre,  
+[p. 181] Seigneur qui les avez nourris de cette terre,  
 Ne vous étonnez pas que cette nourriture  
 Les ait faits cette race ingrate et solitaire,  
 De petite noblesse et de pauvre nature.  
@@ -4394,7 +4394,7 @@ En ait fait cette race agreste et solitaire,
 De petite noblesse et de grande roture.  
 
   
-Seigneur qui les avez pétris de cette terre,  
+[p. 182] Seigneur qui les avez pétris de cette terre,  
 Ne vous étonnez pas qu’ils soient trouvés terreux.  
 Vous les avez pétris de vase et de poussière,  
 Ne vous étonnez pas qu’ils marchent poussiéreux.  
@@ -4420,7 +4420,7 @@ Et plonge dans le sol et cherche jusqu’au fond
 Et l’arbre de la race est lui-même éternel.  
 
   
-Et l’éternité même est dans le temporel  
+[p. 183] Et l’éternité même est dans le temporel  
 Et l’arbre de la grâce est raciné profond  
 Et plonge dans le sol et touche jusqu’au fond  
 Et le temps est lui-même un temps intemporel.  
@@ -4446,7 +4446,7 @@ Toute âme qui se pose au long des derniers bords
 Est comme un reposoir dans un dernier hameau.  
 
   
-Toute âme qui se sauve ainsi sauve son corps.  
+[p. 184] Toute âme qui se sauve ainsi sauve son corps.  
 Toute âme qui se perd entraîne son besson.  
 Toute âme qui se pose au fond des derniers ports  
 Est comme un double oiseau sur un dernier buisson.  
@@ -4472,7 +4472,7 @@ Et tous les deux armés de la même armature,
 Et tous les deux berceaux sur le même néant.  
 
   
-Et tous les deux leçons de la même lecture,  
+[p. 185] Et tous les deux leçons de la même lecture,  
 Et comme deux tuteurs dans un double arbrisseau,  
 Et tous deux cavaliers et tous les deux monture,  
 Et comme un double enfant dans un double berceau.  
@@ -4498,7 +4498,7 @@ S’endormit dans la paille et la balle et le son,
 Ses deux genoux pliés sous son ventre charnel.  
 
   
-Et ses beaux yeux fermés sous l’arceau des paupières  
+[p. 186] Et ses beaux yeux fermés sous l’arceau des paupières  
 Ne considéraient plus son immense royaume.  
 Et les bergers venus par des chemins de pierres  
 Le regardaient dormir dans la paille et le chaume.  
@@ -4524,7 +4524,7 @@ Il n’était pas froncé comme un enfant qui boude.
 Il était détendu comme un jeune roseau.  
 
   
-Et sa tempe battait d’un sang si généreux  
+[p. 187] Et sa tempe battait d’un sang si généreux  
 Que sa tête sonnait comme un jeune tambour.  
 Et son cœur se gonflait d’un sang si chaleureux  
 Que tout son corps tremblait de ce nouvel amour.  
@@ -4550,7 +4550,7 @@ Et le sang nouveau-né sur ses lèvres de rose
 Courait dans le réseau des veines ajourées.  
 
   
-Tout en lui reposait. Sur ses lèvres lactées  
+[p. 188] Tout en lui reposait. Sur ses lèvres lactées  
 Quelques gouttes tremblaient vaguement négligentes.  
 Quelques gouttes perlaient vainement engageantes,  
 Comme la sève perle au bord des fleurs coupées.  
@@ -4576,7 +4576,7 @@ La vie intérieure et la sacramentelle
 N’est point une entreprise à bloc et contractée.  
 
   
-Le réseau qui jouait sous la lèvre lactée  
+[p. 189] Le réseau qui jouait sous la lèvre lactée  
 Faisait tout le travail d’une souple dentelle.  
 Car la vie éternelle et la sacramentelle  
 N’est point une entreprise énorme et contractée.  
@@ -4602,7 +4602,7 @@ Tout était juste alors et le maître du monde
 Était un jeune enfant sous un maigre cerceau.  
 
   
-Et ce sang qui devait un jour sur le Calvaire  
+[p. 190] Et ce sang qui devait un jour sur le Calvaire  
 Tomber comme une ardente et tragique rosée  
 N’était dans cette heureuse et paisible misère  
 Qu’un filet transparent sous la lèvre rosée.  
@@ -4628,7 +4628,7 @@ N’était sous le regard d’une prudente mère
 Qu’un souple gonflement sous la peau reposée.  
 
   
-Et le jour qui passait par une énorme brèche,  
+[p. 191] Et le jour qui passait par une énorme brèche,  
 Le soleil descendu dans la pauvre maison,  
 N’éclairait dans l’étable et dans cette humble crèche  
 Qu’un jeune enfant gonflé de sa jeune saison.  
@@ -4654,7 +4654,7 @@ N’était dans ces deux bras et dans la tête ronde
 Que le beau tremblement d’un timide vainqueur.  
 
   
-Et ce sang qui devait sur le dernier Calvaire  
+[p. 192] Et ce sang qui devait sur le dernier Calvaire  
 Couler tout plein d’écume et comme une rosée,  
 Le sang de l’amertume et du dernier mystère  
 N’était qu’un beau réseau sous la lèvre amusée.  
@@ -4680,7 +4680,7 @@ C’était un tremblement comme un filet amer
 Que l’on a mis sécher sur la barque latine.  
 
   
-C’était un battement comme un réseau de mer  
+[p. 193] C’était un battement comme un réseau de mer  
 Qui se roule et déroule au creux des vagues rondes.  
 C’était un flottement comme un filet amer  
 Que l’on a recoulé dans les vagues profondes.  
@@ -4706,7 +4706,7 @@ Et ce cœur qui devint l’inépuisable cœur
 Ne poursuivait qu’un jeune et délectable rêve.  
 
   
-Ces veines qui devaient hors des poignets liés  
+[p. 194] Ces veines qui devaient hors des poignets liés  
 Jaillir et se gonfler comme des nœuds de cordes,  
 Ces veines de clémence et de miséricordes  
 N’étaient dans l’appareil des membres déliés  
@@ -4732,7 +4732,7 @@ N’était dans cette auberge et dans ce jeune rêve
 Que l’irrigation d’une rose paupière.  
 
   
-L’impérial débat du jour et de la nuit  
+[p. 195] L’impérial débat du jour et de la nuit  
 Marquait dans ce silence une invisible trêve.  
 Et le temps suspendu, dans cet humble réduit  
 Découpait les contours d’une heure chaste et brève.  
@@ -4758,7 +4758,7 @@ Le déharnachement d’allégresse et d’amour
 Sur le double parvis posait une heure brève.  
 
   
-Le démantèlement de la nuit et du jour  
+[p. 196] Le démantèlement de la nuit et du jour  
 Sur le double fossé jetait comme une trêve.  
 Et le désarmement de jeunesse et d’amour  
 Sur l’éternel débat jetait une heure brève.  
@@ -4784,7 +4784,7 @@ Et cette peau tannée autant qu’un parchemin
 Reviennent se poser sur le pampre romain.  
 
   
-Ainsi l’homme n’était qu’un petit Benjamin,  
+[p. 197] Ainsi l’homme n’était qu’un petit Benjamin,  
 Un nouveau Benjamin sous un nouveau Joseph.  
 Et tout l’honneur de l’homme et tout l’espoir humain  
 Tenaient dans le vaisseau de cette unique nef.  
@@ -4810,7 +4810,7 @@ Et ce fut là vraiment dans un double partage
 Un fils deux fois aimé deux fois impérissable.  
 
   
-Et tout ce sang n’était encor qu’un sang de lait  
+[p. 198] Et tout ce sang n’était encor qu’un sang de lait  
 Fleuri de jeune grâce et riant de bonheur.  
 Et tous ces jours n’étaient encor qu’un chapelet  
 De bonheurs enfilés sur le fil de l’honneur.  
@@ -4836,7 +4836,7 @@ Quand la mer est bonace et quand les doux zéphires
 S’amusent à jouer dans les porte-manteaux.  
 
   
-L’enfant levait les yeux vers les énormes yeux  
+[p. 199] L’enfant levait les yeux vers les énormes yeux  
 Plus profonds et plus doux que l’énorme Océan.  
 Novice il contemplait dans ce miroir géant  
 La profondeur des mers et le reflet des cieux.  
@@ -4862,7 +4862,7 @@ Et ces gardes du corps et ces deux gros témoins
 Pour le garer du froid n’eussent soufflé dessus.  
 
   
-Sous le regard du bœuf et le regard de l’âne  
+[p. 200] Sous le regard du bœuf et le regard de l’âne  
 Cet enfant respirait dans son premier sommeil.  
 Les bêtes calculant dedans leur double crâne  
 Attendaient le signal de son premier réveil.  
@@ -4888,7 +4888,7 @@ Et ces deux gros joufflus et ces protonotaires
 Regardaient sommeiller le plus beau roi du monde.  
 
   
-Et ces pattes pelus et ces ambassadeurs  
+[p. 201] Et ces pattes pelus et ces ambassadeurs  
 Considéraient la bouche ouverte et toute ronde.  
 Et ces deux gros zébus et ces deux commandeurs  
 Considéraient cet être où tout être se fonde.  
@@ -4914,7 +4914,7 @@ Et ces deux yeux ouverts comme deux grands sabords
 Considéraient de haut cet enfant pauvre et nu.  
 
   
-Et ces deux gros mafflus et ces croquemitaines  
+[p. 202] Et ces deux gros mafflus et ces croquemitaines  
 Regardaient cet enfant comme un superbe fils.  
 Et ces deux gros pansus et ces plein de maïs  
 Regardaient le vainqueur des plus gros capitaines.  
@@ -4940,7 +4940,7 @@ Et ces deux rebondis et ces consommateurs
 Mesuraient cet enfant qui poursuivait son somme.  
 
   
-Ainsi ces beaux tendrons, ainsi ces fins diseurs  
+[p. 203] Ainsi ces beaux tendrons, ainsi ces fins diseurs  
 D’un mufle précieux jaugeaient le fils unique.  
 Par-devant ces messieurs commissaires-priseurs  
 L’enfant comparaissait dans sa pauvre tunique.  
@@ -4966,7 +4966,7 @@ Et ces hommes de tête et ces deux compétents
 Du haut de leur grosseur narguaient ce petit père.  
 
   
-Et ces deux prévoyants et ces deux économes  
+[p. 204] Et ces deux prévoyants et ces deux économes  
 Veillaient de tout leur poids sur le roi notre sire.  
 Et ces deux surveillants et ces deux gros bonhommes  
 Pensaient de tout leur poids et cherchaient à s’instruire.  
@@ -4992,7 +4992,7 @@ Et ces deux langoureux et ces rudes ascètes
 S’adoucissaient un peu pour ce jeune laïc.  
 
   
-Et ces hommes de poids, ces administrateurs  
+[p. 205] Et ces hommes de poids, ces administrateurs  
 Dans leur double cerveau calculaient la dépense.  
 Et ces législateurs et ces conservateurs  
 Balançaient leurs beaux flancs parmi leur double panse.  
@@ -5018,7 +5018,7 @@ Et ces préfets de Rome et ces procurateurs
 Gardaient ce fils de Dieu que nous n’avons pas pu.  
 
   
-Et ces deux gros bedons, ces hommes d’importance  
+[p. 206] Et ces deux gros bedons, ces hommes d’importance  
 Laissaient leur bel esprit courir la pretentaine.  
 Et à notre défaut et par notre inconstance  
 Ils veillaient cet enfant dans sa maigre futaine.  
@@ -5044,7 +5044,7 @@ Or cet enfant venu pour notre sauvegarde,
 Où l’avons-nous laissé dans le fracas des armes.  
 
   
-Et les pauvres moutons eussent donné leur laine  
+[p. 207] Et les pauvres moutons eussent donné leur laine  
 Avant que nous n’eussions donné notre tunique.  
 Et ces deux gros pandours donnaient vraiment leur peine.  
 Et nous qu’avons-nous mis aux pieds du fils unique.  
@@ -5070,7 +5070,7 @@ Avons-nous déroulé l’écheveau de nos jours
 Entre le premier terme et la dernière borne.  
 
   
-Avons-nous déroulé tout le long des sentiers  
+[p. 208] Avons-nous déroulé tout le long des sentiers  
 Le long défilement des soins de chaque jour.  
 Avons-nous apporté vers un unique amour  
 Des cœurs incirconcis et des êtres entiers.  
@@ -5096,7 +5096,7 @@ Pourrons-nous remonter par un dernier retour
 Jusqu’au recouvrement de nos jeunes journées.  
 
   
-Avons-nous apporté vers un dernier séjour  
+[p. 209] Avons-nous apporté vers un dernier séjour  
 Le long recolement de nos jours de jeunesse.  
 Avons-nous fait monter sur la plus haute tour  
 Le vaste isolement de nos jours de détresse.  
@@ -5122,7 +5122,7 @@ Avons-nous déroulé le manteau de nos jours
 Entre le roi des Juifs et le préfet de Rome.  
 
   
-Avons-nous déroulé le manteau de nos peines,  
+[p. 210] Avons-nous déroulé le manteau de nos peines,  
 Plus profond, plus épais qu’un écheveau d’amour.  
 Avons-nous délivré du réseau de nos haines  
 Les pieds immaculés du roi du dernier jour.  
@@ -5148,7 +5148,7 @@ Avons-nous déroulé le manteau de nos fêtes
 Pour en vêtir le pauvre en plein cœur des hivers.  
 
   
-Avons-nous déposé l’escabeau de nos fronts  
+[p. 211] Avons-nous déposé l’escabeau de nos fronts  
 Sous les pieds les plus chers et les plus malheureux.  
 Avons-nous essuyé des larmes de nos yeux  
 La poussière et la boue et les derniers affronts.  
@@ -5174,7 +5174,7 @@ Avons-nous essuyé des linges les plus blancs
 Les pieds les plus souillés et les pieds les plus beaux.  
 
   
-Avons-nous étendu le manteau de tendresse  
+[p. 212] Avons-nous étendu le manteau de tendresse  
 Sous les pieds les plus purs et sous les plus meurtris.  
 Avons-nous replié le tissu de paresse  
 Pour en désentraver les pieds de ces proscrits.  
@@ -5200,7 +5200,7 @@ Avons-nous exposé nos reins, nos dos, nos flancs
 Entre le fils de l’homme et ses quatre gendarmes.  
 
   
-Avons-nous essuyé de nos mouchoirs de poche  
+[p. 213] Avons-nous essuyé de nos mouchoirs de poche  
 Ces yeux perdus de larme et ce front ruisselant.  
 Avons-nous essuyé du linge le plus blanc  
 Notre plus proche frère et notre ami plus proche.  
@@ -5226,7 +5226,7 @@ Valons-nous ces valets, ces varlets gros et gras
 Qui gardaient leur seigneur au fond d’une baraque.  
 
   
-Ces deux beaux animaux retenaient leur haleine,  
+[p. 214] Ces deux beaux animaux retenaient leur haleine,  
 Tremblant de réveiller l’enfant expiatoire.  
 Et les touffes de buis semé de marjolaine  
 Achevaient d’embaumer ce premier oratoire.  
@@ -5252,7 +5252,7 @@ Dans la foule à genoux et dans des matins calmes
 L’enfant alors éclos aux murs de Bethléem.  
 
   
-Ainsi l’enfant dormait dans son premier matin.  
+[p. 215] Ainsi l’enfant dormait dans son premier matin.  
 Il allait commencer quelle immense journée.  
 La robe du soleil, un instant détournée,  
 Lui versait le reflet d’un manteau de satin.  
@@ -5278,7 +5278,7 @@ Ainsi l’enfant dormait et reposait encore
 Avant de commencer quelle immense maison.  
 
   
-Ainsi l’enfant dormait dans son jour et son aube.  
+[p. 216] Ainsi l’enfant dormait dans son jour et son aube.  
 Il allait commencer le cercle de quel temps.  
 Il allait commencer quel immense printemps.  
 Comme un torrent gonflé qui pèse sur une aube,  
@@ -5304,7 +5304,7 @@ Ainsi l’enfant dormait dans la faune et la flore
 Et la belle et la bête autour de lui priaient.  
 
   
-Ainsi l’enfant dormait au royaume herbivore  
+[p. 217] Ainsi l’enfant dormait au royaume herbivore  
 Avant de commencer quelle immense pâture.  
 Ainsi l’enfant dormait dans la faune et la flore.  
 Avant de commencer quelle immense nature.  
@@ -5330,7 +5330,7 @@ Il allait nous ravoir notre énorme héritage.
 Et nous faire lever l’éternelle suspense.
 
   
-Il allait nous sauver dans ce commun péril.  
+[p. 218] Il allait nous sauver dans ce commun péril.  
 Il allait commencer quel immense partage.  
 Il allait nous gagner quel immense avantage.  
 Il allait commencer quel éternel avril.  
@@ -5356,7 +5356,7 @@ Ainsi l’enfant dormait dans sa jeune indolence.
 Il allait commencer quelle éternelle école.  
 
   
-Ainsi l’enfant dormait dans son premier berceau.  
+[p. 219] Ainsi l’enfant dormait dans son premier berceau.  
 Il allait commencer quelle vicissitude.  
 Ainsi l’enfant dormait dans cette solitude  
 Avant de gouverner quel immense troupeau.  
@@ -5382,7 +5382,7 @@ Il allait devenir l’impérissable chef.
 Il allait apposer l’impérissable sceau.  
 
   
-Ainsi l’enfant dormait dans son premier repos.  
+[p. 220] Ainsi l’enfant dormait dans son premier repos.  
 Il allait commencer quel immense travail.  
 Ainsi l’enfant dormait dans son premier bercail.  
 Il allait commencer quel immense propos.  
@@ -5408,7 +5408,7 @@ Créer le nouveau Dieu dans ce redoublement,
 Créer le Fils de l’Homme au cœur du nouvel homme.  
 
   
-Il allait commencer quelle innovation :  
+[p. 221] Il allait commencer quelle innovation :  
 Créer le nouveau siècle et la nouvelle règle.  
 Il allait commencer quelle importation :  
 Dans les anciens labours créer le nouveau seigle.  
@@ -5434,7 +5434,7 @@ Mais la fille du roi, dans ce commun péril,
 N’était point accourue en jouant au cerceau.  
 
   
-Comme dormait Moïse au long du fleuve Nil,  
+[p. 222] Comme dormait Moïse au long du fleuve Nil,  
 Ainsi l’enfant perdu dormait dans son berceau.  
 Mais la fille du roi, qui jouait au cerceau,  
 N’était point accourue en ce commun péril.  
@@ -5460,7 +5460,7 @@ Mais la fille du roi, qui chantait aux oiseaux,
 N’était point accourue au bord de ce péril.  
 
   
-Comme dormait Moïse aux bercements du Nil,  
+[p. 223] Comme dormait Moïse aux bercements du Nil,  
 Ainsi l’enfant dormait dans son lit de roseaux.  
 Mais la fille du roi, qui jouait aux fuseaux,  
 N’était point accourue en ce matin d’avril.  
@@ -5486,7 +5486,7 @@ Leurs têtes balançaient ainsi que panonceaux.
 Leurs beaux yeux poursuivaient quelque rêve subtil.  
 
   
-Comme l’enfant Moïse aux sables de l’Égypte,  
+[p. 224] Comme l’enfant Moïse aux sables de l’Égypte,  
 Comme l’enfant Moïse au milieu des roseaux.  
 Ainsi l’enfant dormait dans cette basse crypte,  
 Sous ces pauvres festons et ces pauvres rinceaux.  
@@ -5512,7 +5512,7 @@ Ainsi le pauvre enfant, ainsi le divin fils
 Dormait dans son berceau pour son premier Noël.  
 
   
-Comme dormait Moïse aux confins de Memphis,  
+[p. 225] Comme dormait Moïse aux confins de Memphis,  
 Ainsi l’enfant dormait aux confins d’Israël.  
 Et du même sommeil dormait un nouveau fils  
 Dans un même berceau pour un nouveau Noël.  
@@ -5538,7 +5538,7 @@ Il allait commencer quel immense regret.
 Il allait commencer le regret d’Israël.  
 
   
-Ainsi l’enfant dormait dans sa première paix.  
+[p. 226] Ainsi l’enfant dormait dans sa première paix.  
 Il allait commencer quelle immense bataille.  
 Ainsi l’enfant dormait sous cette valetaille.  
 Il allait commencer quel immense procès.  
@@ -5564,7 +5564,7 @@ Il allait essuyer les mauvais boniments
 Et les effets de bras de l’homme qui conjure.  
 
   
-Il allait essuyer l’immense reniement  
+[p. 227] Il allait essuyer l’immense reniement  
 De l’homme qui blasphème et de l’homme qui jure.  
 Il allait écouter le sot balbutiement  
 Et le sot bégaiement par qui tout homme abjure.  
@@ -5590,7 +5590,7 @@ Il allait opérer quelle rédemption.
 Il allait affronter quel innombrable sort.  
 
   
-Il allait défier l’impérissable mort.  
+[p. 228] Il allait défier l’impérissable mort.  
 Il allait exiger quelle soumission.  
 Il allait demander quelle contrition.  
 Il allait embrasser l’insaisissable sort.  
@@ -5616,7 +5616,7 @@ Il allait décréter quelle démission,
 Et quel désistement dans le cœur de tout homme.  
 
   
-Il allait hériter des provinces de Rome.  
+[p. 229] Il allait hériter des provinces de Rome.  
 Il allait affirmer sa domination.  
 Il allait confirmer quelle démission,  
 Et quel retranchement dans le cœur de tout homme.  
@@ -5642,7 +5642,7 @@ Et du Tibre latin et du pouvoir suprême.
 Et des peuples couchés sous la nécessité.  
 
   
-Il allait hériter de Rome capitale  
+[p. 230] Il allait hériter de Rome capitale  
 Et de la mer latine et des longues erreurs.  
 Il allait hériter des antiques terreurs  
 Et des retournements dans la terre natale.  
@@ -5668,7 +5668,7 @@ Il allait annuler par cet autre néant
 L’anéantissement du monde oriental.  
 
   
-Il allait hériter du monde occidental,  
+[p. 231] Il allait hériter du monde occidental,  
 D’une vague plus lourde et d’une mer verdâtre.  
 Il allait consigner dans ses temples d’albâtre,  
 L’évanouissement du monde oriental.  
@@ -5694,7 +5694,7 @@ Et des bateaux poussés par d’autres aquilons
 Hors du gouvernement du monde oriental.  
 
   
-Il allait hériter du monde occidental,  
+[p. 232] Il allait hériter du monde occidental,  
 Et des plis de la vague et des plis du destin.  
 Et des peuples jaillis pour un nouveau festin  
 Loin des prostrations du monde oriental.  
@@ -5720,7 +5720,7 @@ Il allait engloutir sous une mer plus large
 Les circonspections du monde oriental.  
 
   
-Il allait hériter d’un royaume tendu  
+[p. 233] Il allait hériter d’un royaume tendu  
 Comme un ballon gonflé de l’un à l’autre pôles.  
 Il allait hériter du palais et des geôles  
 Et d’un gouvernement actif et détendu.  
@@ -5746,7 +5746,7 @@ Il allait hériter de ce couple géant,
 La domination du barbare et de Rome.  
 
   
-Il allait hériter du monde temporel,  
+[p. 234] Il allait hériter du monde temporel,  
 D’une création épaisse et gouvernée.  
 Il allait hériter du monde corporel,  
 D’une création pauvresse et prosternée.  
@@ -5772,7 +5772,7 @@ Il allait ériger les hautes cathédrales
 Sur le mouvant débris de nos arrachements.  
 
   
-Il allait hériter des chambres sépulcrales.  
+[p. 235] Il allait hériter des chambres sépulcrales.  
 Il allait hériter de la herse et des tours.  
 Il allait ériger les hautes cathédrales  
 Sur le mouvant débris des plus fermes amours.  
@@ -5798,7 +5798,7 @@ Des lots que nous marquons et que nous démarquons
 Jusque sur le parvis des saintes cathédrales.  
 
   
-Il allait hériter des listes cadastrales,  
+Il [p. 236] allait hériter des listes cadastrales,  
 Des murs que nous dressons et que nous abattons,  
 Des parts que nous taillons et que nous retaillons  
 Jusque sur le parvis des saintes cathédrales.  
@@ -5824,7 +5824,7 @@ Il allait devenir le plus grand capitaine.
 Et le plus besogneux des barons d’alentour.  
 
   
-Il allait hériter des listes cadastrales,  
+[p. 237] Il allait hériter des listes cadastrales,  
 Des rois que nous posons et que nous déposons,  
 Des légitimités que nous acheminons  
 Jusque sur le parvis des saintes cathédrales.  
@@ -5850,7 +5850,7 @@ Et des moralités qu’à force nous poussons
 Jusque sur le parvis des saintes cathédrales.  
 
   
-Il allait hériter des listes cadastrales,  
+[p. 238] Il allait hériter des listes cadastrales,  
 Des cœurs les plus aimés que nous avons perdus,  
 Des êtres les plus chers, que nous avons rendus  
 Au maître incontesté des hautes cathédrales.  
@@ -5876,7 +5876,7 @@ Et des recensements de nos pauvres amours
 Jusque sous le parvis des saintes cathédrales.  
 
   
-Il allait hériter des listes cadastrales,  
+[p. 239] Il allait hériter des listes cadastrales,  
 Et du délabrement de nos pauvres dieux termes.  
 Il allait hériter des amours les plus fermes  
 Et les plus prosternés au seuil des cathédrales.  
@@ -5902,7 +5902,7 @@ Et qui flânent le long des roseaux des rivières
 Avant de retourner au seuil des cathédrales.  
 
   
-Il allait hériter des listes cadastrales,  
+Il [p. 240] allait hériter des listes cadastrales,  
 Des sentiers de Saint-Marc et de Saint-Jean-de-Braye,  
 Qui s’en vont dans la ronce et parmi l’oseraie  
 Avant de retomber au pied des cathédrales.  
@@ -5928,7 +5928,7 @@ Et maîtres de marcher dans un sentier de pierre,
 Et maîtres de dormir aux pieds des cathédrales.  
 
   
-Il allait hériter des listes cadastrales,  
+[p. 241] Il allait hériter des listes cadastrales,  
 Des enregistrements de nos quartiers de terre,  
 Des délinéaments de nos sentiers de pierre,  
 De nos prosternements au pied des cathédrales.  
@@ -5954,7 +5954,7 @@ Des consécrations de nos humilités,
 De nos retournements au pied des cathédrales.  
 
   
-Il allait hériter des listes cadastrales  
+[p. 242] Il allait hériter des listes cadastrales  
 Qui nous font rois d’un jour dans un pauvre canton  
 Et maîtres d’avancer un double phaéton  
 Et maîtres d’une tombe au pied des cathédrales.  
@@ -5980,7 +5980,7 @@ Et qui flânent perdus dans les osiers des fleuves
 Avant de remonter au pied des cathédrales.  
 
   
-Il allait hériter des listes cadastrales,  
+Il [p. 243] allait hériter des listes cadastrales,  
 De nos chemins perdus qui vont le long des treilles  
 Dans le bourdonnement des mouvantes abeilles  
 Avant de retourner au pied des cathédrales.  
@@ -6006,7 +6006,7 @@ Et des biens de la terre et de nous autres hommes,
 Et du vieux baptistère et des ondes lustrales.  
 
   
-Il allait hériter des listes cadastrales  
+[p. 244] Il allait hériter des listes cadastrales  
 Qui nous font les premiers dans un pauvre village  
 Et qui nous font seigneurs sur tout le voisinage  
 Et même sur les bancs des chœurs des cathédrales.  
@@ -6032,7 +6032,7 @@ Nos titres de noblesse et de fatalité,
 Le droit que nous avons aux chambres sépulcrales.  
 
   
-Les pas des légions avaient marché pour lui.  
+[p. 245] Les pas des légions avaient marché pour lui.  
 Les voiles des bateaux pour lui s’étaient gonflées.  
 Pour lui les grands soleils d’automnes avaient lui.  
 Les voiles des bateaux pour lui s’étaient pliées.  
@@ -6058,7 +6058,7 @@ Et pour lui les soleils d’Israël avaient lui,
 Du haut du Sinaï jusqu’au fin fond de l’homme.
 
   
-Il allait hériter des naufrages de Rome,  
+[p. 246] Il allait hériter des naufrages de Rome,  
 Du monde divisé dans des morcellements.  
 Il allait hériter des naufrages de l’homme,  
 Du cœur subdivisé par amoncellements.  
@@ -6084,7 +6084,7 @@ Il allait hériter des maigres mercenaires,
 Tout en paquets de nerfs comme des carnassiers.  
 
   
-Il allait hériter des lourds légionnaires  
+[p. 247] Il allait hériter des lourds légionnaires  
 Gainés dans des étuis comme des scarabées.  
 Il allait hériter des martyrs Macchabées.  
 Il allait hériter des maigres mercenaires.  
@@ -6110,7 +6110,7 @@ Il allait hériter des peuples démocrates.
 Et des prosternements d’un peuple donateur.  
 
   
-Il allait hériter des forêts séculaires  
+[p. 248] Il allait hériter des forêts séculaires  
 Et des déboisements laissés sur le chemin.  
 Il allait hériter des chênes centenaires  
 Et des abattements et du peuple romain.  
@@ -6136,7 +6136,7 @@ Il allait hériter des maigres mercenaires
 Tout tendus de tendons comme des carnassiers.  
 
   
-Il allait hériter des lourds légionnaires  
+[p. 249] Il allait hériter des lourds légionnaires  
 Sanglés dans la rudesse et la force romaine.  
 Il allait hériter des maigres mercenaires  
 Noueux et ravinés comme une écorce humaine.  
@@ -6162,7 +6162,7 @@ Mais les peuples civils et les hommes de Rome
 Se payaient d’avoir fait un monde centenaire.  
 
   
-Et ces peuples payés, ces maigres mercenaires  
+[p. 250] Et ces peuples payés, ces maigres mercenaires  
 Se payaient d’or, d’argent, de sang et de luxure.  
 Mais ces peuples profonds, les lourds légionnaires  
 Se payaient d’avoir fait une immense nature.  
@@ -6188,7 +6188,7 @@ Et l’univers était une immense rotonde
 Sous le gouvernement de deux mille cohortes.  
 
   
-Et les peuples payés en outre se frayaient  
+[p. 251] Et les peuples payés en outre se frayaient  
 Une route de sang effroyable et profonde.  
 Mais les soldats romains en outre se payaient  
 Par le gouvernement de l’empire du monde.  
@@ -6214,7 +6214,7 @@ Il allait hériter des héritiers barbares.
 Il allait hériter de l’héritier latin.  
 
   
-Il allait hériter des cavaliers numides  
+[p. 252] Il allait hériter des cavaliers numides  
 Et d’Assourbanipal et de Masinissa.  
 Il allait hériter du rude Micipsa.  
 Il allait hériter des hautes Pyramides.  
@@ -6240,7 +6240,7 @@ C’est lui qu’on attendait dans l’immense univers.
 Il était le seigneur d’hier et d’aujourd’hui.  
 
   
-Les pas de Darius avaient marché pour lui.  
+[p. 253] Les pas de Darius avaient marché pour lui.  
 C’est lui qu’on attendait au fin fond de la Perse.  
 C’est lui qu’on attendait dans une âme disperse.  
 Il était le seigneur d’hier et d’aujourd’hui.  
@@ -6266,7 +6266,7 @@ Et le dernier soleil pour lui seul avait lui
 Sur la mort d’Aristote et la mort de Socrate.  
 
   
-Et les voleurs de jour et les voleurs de nuit  
+[p. 254] Et les voleurs de jour et les voleurs de nuit  
 Ensemble aboutissaient à ce pauvre berceau.  
 Et les gloires d’hier et celles d’aujourd’hui  
 Ensemble aboutissaient à ce frêle vaisseau.  
@@ -6292,7 +6292,7 @@ Et pour lui les soleils de la Grèce avaient lui
 Des sources d’Aréthuse aux détours du Méandre.  
 
   
-Et l’antique Hellade avait marché pour lui  
+[p. 255] Et l’antique Hellade avait marché pour lui  
 Des quais de Syracuse aux bords du Simoïs.  
 Et les derniers soleils pour lui seul avaient lui  
 Du haut de Taygète aux détroits de Chalcis.  
@@ -6318,7 +6318,7 @@ Et pour lui Pythagore et la règle avaient lui
 Des règles de calcul jusqu’aux règles mystiques.  
 
   
-Il allait hériter de l’école stoïque.  
+[p. 256] Il allait hériter de l’école stoïque.  
 Il allait hériter de l’héritier romain.  
 Il allait hériter du laurier héroïque.  
 Il allait hériter de tout l’effort humain.  
@@ -6344,7 +6344,7 @@ Il allait procéder de la cause à l’effet
 Comme le Fils procède en descendant du Père.  
 
   
-Il allait hériter d’un monde circonscrit  
+[p. 257] Il allait hériter d’un monde circonscrit  
 Et pourtant il allait du dedans le refaire.  
 Comme un négociant gouverne son affaire,  
 Il allait gouverner les œuvres de l’esprit.  
@@ -6370,7 +6370,7 @@ Il allait hériter de Socrate et Platon
 Par l’affaiblissement des plus fermes principes.  
 
   
-Il allait hériter dans son pauvre canton  
+[p. 258] Il allait hériter dans son pauvre canton  
 De la sénilité des plus grands municipes.  
 Il allait hériter d’Aristote et Platon  
 Par la prostration des plus fermes principes.  
@@ -6396,7 +6396,7 @@ Seigneur qui rangerez dans ce commun désastre
 Nos titres de rancune et de précarité ;  
 
   
-Veuillez nous rechercher pour ce dernier cadastre  
+[p. 259] Veuillez nous rechercher pour ce dernier cadastre  
 Des biens moins temporels, des titres moins vulgaires.  
 Veuillez nous rechercher dans ce commun désastre  
 Dans le surnaturel des titres moins précaires.  
@@ -6422,7 +6422,7 @@ Veuillez nous ménager des rades opportunes.
 Veuillez nous préparer de grands débarquements.  
 
   
-Veuillez nous recherchez des biens intemporels  
+[p. 260] Veuillez nous recherchez des biens intemporels  
 Qui nous soient gracieux et ne soient pas de nous.  
 Seigneur nous n’avons rien que nos biens naturels  
 Et le fléchissement de nos raides genoux.  
@@ -6448,7 +6448,7 @@ Veuillez nous dévoiler après le dernier pas
 Le long bouillonnement des eaux intarissables.  
 
   
-Veuillez nous procurer des biens moins temporels.  
+[p. 261] Veuillez nous procurer des biens moins temporels.  
 Nous n’avons que le peu qui procède de nous.  
 Et parmi tant d’outrage et de biens corporels  
 Le sillon du collier dans la peau de nos cous.  
@@ -6474,7 +6474,7 @@ Dieu qui classerez tout sur un nouveau cadastre.
 Veuillez nous reclasser dans de nouveaux chapitres.  
 
   
-Veuillez nous dépouiller de nos raides fortunes,  
+[p. 262] Veuillez nous dépouiller de nos raides fortunes,  
 Veuillez nous revêtir de vos contentements.  
 Veuillez nous éviter des morts inopportunes.  
 Veuillez vous contentez de nos déportements.  
@@ -6500,7 +6500,7 @@ Et de l’écroulement du plus ancien village.
 Et de l’écroulement des murs de Jéricho.  
 
   
-Il allait hériter des suppliants antiques,  
+[p. 263] Il allait hériter des suppliants antiques,  
 De Priam et d’Homère et des chœurs de Sophocle.  
 Il allait hériter du fronton et du socle  
 Et du vieillard aveugle et des dèmes attiques.  
@@ -6526,7 +6526,7 @@ Il allait hériter de la vague profonde
 Et de l’écrasement d’un temple en Palestine.  
 
   
-Il allait hériter de la courbe nautique  
+[p. 264] Il allait hériter de la courbe nautique  
 Et du navire autant que de la cargaison.  
 Il allait hériter de la sagesse antique  
 Et du délire autant que de droite raison.  
@@ -6552,7 +6552,7 @@ Et des processions ferait tout son cortège
 Et sa marche présente et sa marche éternelle.  
 
   
-Il allait hériter de la courbe nautique  
+[p. 265] Il allait hériter de la courbe nautique  
 Et du volume autant que de la pauvreté.  
 Il allait hériter de la sagesse antique  
 Et de l’écume autant que de la pureté.  
@@ -6578,7 +6578,7 @@ Il allait hériter de la rouge églantine.
 Il en ferait la rose et l’oratorien.  
 
   
-Il allait hériter de ce qui manque à l’homme.  
+[p. 266] Il allait hériter de ce qui manque à l’homme.  
 Et celui qui n’a rien est qui donne le plus.  
 Il allait hériter de ce qui manque à Rome.  
 Et celui qui n’a rien fait des dons absolus.  
@@ -6604,7 +6604,7 @@ Il allait hériter des manquements de Rome.
 Et celui qui n’a rien fait des legs absolus.  
 
   
-Il allait hériter des métriques latines.  
+[p. 267] Il allait hériter des métriques latines.  
 Il en ferait son nombre et son rythme et ses vêpres.  
 Il allait hériter des apparentes lèpres.  
 Il en ferait l’horreur des lèpres intestines.  
@@ -6630,7 +6630,7 @@ Il allait hériter de Rome byzantine.
 Il en ferait son cadre et sa théologie.  
 
   
-Il allait hériter de nos lèpres charnelles.  
+[p. 268] Il allait hériter de nos lèpres charnelles.  
 Il en ferait l’outrage et la corruption.  
 Il allait hériter du temple de Sion.  
 Il y ferait sonner des vêpres éternelles.  
@@ -6656,7 +6656,7 @@ Il allait hériter de l’antique maison.
 Il en ferait sa grise et sa mouvante tente.  
 
   
-Et des vieux tympanons il en ferait des cloches.  
+[p. 269] Et des vieux tympanons il en ferait des cloches.  
 Et des vieux cabanons il en ferait des temples.  
 Des antiques pennons il ferait des exemples.  
 Et des vieux gonfanons il ferait des fantoches.  
@@ -6682,7 +6682,7 @@ Il allait hériter de ce carré de toile
 Et du mât qui travaille et craque un craquement.  
 
   
-Il allait hériter des manquements latins.  
+[p. 270] Il allait hériter des manquements latins.  
 Et celui qui n’a pas, c’est lui seul qui pardonne.  
 Il allait hériter des antiques destins.  
 Et celui qui n’a pas, c’est lui qui s’abandonne.  
@@ -6708,7 +6708,7 @@ Il allait hériter des pauvretés de l’âme.
 Et celui qui n’a rien, c’est lui qui meurt debout.  
 
   
-Il allait hériter de l’antique bordage  
+Il [p. 271] allait hériter de l’antique bordage  
 Et du port militaire et des réarmements.  
 Il allait hériter du dernier abordage  
 Et de la mise à terre et des effondrements.  
@@ -6734,7 +6734,7 @@ Seigneur nous n’avons rien que ces portiques vils
 Et le roidissement de nos roides genoux.  
 
   
-Il allait hériter des titres cadastraux,  
+[p. 272] Il allait hériter des titres cadastraux,  
 De ceux qui nous font maître et seigneur de la terre  
 Et qui nous font régner dans des cantons ruraux  
 Au nom du droit civil par les mains du notaire.  
@@ -6760,7 +6760,7 @@ Seigneur nous n’avons rien que nos roides genoux
 Et le gouvernement de ces cantons ruraux.  
 
   
-Ce n’est pas de mémoire et de certificat  
+[p. 273] Ce n’est pas de mémoire et de certificat  
 Que nous aurons besoin dans ce commun désastre.  
 Et ce n’est pas d’histoire et de raison d’État  
 Que nous aurons besoin sur cet autre cadastre.  
@@ -6786,7 +6786,7 @@ Ce n’est pas par des notes de philologies
 Que nous justifierons notre vieille carcasse.  
 
   
-Ce n’est pas des cadrans et de mauvais compas  
+[p. 274] Ce n’est pas des cadrans et de mauvais compas  
 Que nous emporterons le jour de cette chasse.  
 Ce n’est pas de conserve et d’un mauvais repas  
 Que nous aurons empli notre maigre besace.  
@@ -6812,7 +6812,7 @@ Et ce n’est pas des mots et des archéologues
 Qui penseront pour nous dans ces derniers frimas.  
 
   
-Et ce n’est pas des planches de bibliothèques  
+[p. 275] Et ce n’est pas des planches de bibliothèques  
 Qui trembleront pour nous le jour de la colère.  
 Et des recolements et des pinacothèques  
 Le jour du règlement et le jour du salaire.  
@@ -6838,7 +6838,7 @@ Et ce n’est pas des vœux des professeurs d’histoires
 Que nous nous munirons le jour du règlement.  
 
   
-Et ce n’est pas de plume et de boîtes de fiches  
+[p. 276] Et ce n’est pas de plume et de boîtes de fiches  
 Que nous nous armerons le jour de la colère.  
 Ce n’est pas de placards et ce n’est pas d’affiches,  
 Le jour du règlement et du dernier salaire.  
@@ -6864,7 +6864,7 @@ Et ce n’est point aussi leurs tables d’aléas
 Que nous alléguerons le jour de l’armistice.  
 
   
-Et ce n’est point leur lettre avec leurs monogrammes  
+[p. 277] Et ce n’est point leur lettre avec leurs monogrammes  
 Qui nous introduiront dans un siècle nouveau.  
 Et ce n’est point leur sceptre avec leurs diagrammes  
 Que nous consulterons pour sortir du tombeau.  
@@ -6890,7 +6890,7 @@ Ce n’est point les dossiers de ces protonotaires
 Que nous alléguerons aux bords intemporels.  
 
   
-Nous les aurons laissés parmi leurs glyptothèques,  
+[p. 278] Nous les aurons laissés parmi leurs glyptothèques,  
 Parmi leurs cendriers cherchant des poudriers.  
 Un autre lèvera nos lourdes hypothèques.  
 Un autre affranchira nos absurdes terriers.  
@@ -6916,7 +6916,7 @@ Un autre effacera de la peau de nos reins
 La poussière et le sang descendus de nos cous.  
 
   
-Un autre arrachera ces absurdes licous.  
+[p. 279] Un autre arrachera ces absurdes licous.  
 Un autre, un triple Dieu rompra les doubles portes.  
 Un autre arrachera de la peau de nos cous  
 La strangulation de ces lanières mortes.  
@@ -6942,7 +6942,7 @@ Un autre effacera de nos tables caduques
 La creuse inscription du prénom le plus doux.  
 
   
-Un autre effacera de la peau de nos reins  
+[p. 280] Un autre effacera de la peau de nos reins  
 Le bleuâtre sillon des vieilles disciplines.  
 Un autre effacera du sommet des collines  
 Les noms jadis creusés au fil de nos burins.  
@@ -6968,7 +6968,7 @@ Un autre effacera de l’écorce du chêne
 La trace du seul nom que nous ayons aimé.  
 
   
-Un autre effacera de nos livres de haine  
+[p. 281] Un autre effacera de nos livres de haine  
 La trace du chiendent, le grain de sénevé.  
 Un autre effacera de l’écorce du frêne  
 La trace du seul nom que nous ayons gravé.  
@@ -6994,7 +6994,7 @@ Un autre effacera de l’écorce de l’aune
 La creuse inscription du nom le plus perdu.  
 
   
-Un autre alignera ces deux qui vont ensemble.  
+[p. 282] Un autre alignera ces deux qui vont ensemble.  
 Et c’est l’homme et la femme et l’amour et la peine.  
 Un autre effacera de l’écorce du tremble  
 Ces chiffres que liait une éternelle chaîne.  
@@ -7020,7 +7020,7 @@ Et ce n’est pas leurs lois et leurs doubles balances
 Qui fixeront le sort quand nous serons dosés.  
 
   
-Et ce n’est pas leurs poids et leurs contre-balances  
+[p. 283] Et ce n’est pas leurs poids et leurs contre-balances  
 Qui pèseront alors l’ombre que nous serons.  
 Et ce n’est pas leurs lois et leurs prix d’excellences  
 Qui classeront alors le peu que nous ferons.  
@@ -7046,7 +7046,7 @@ Ce n’est point vers leur face et leurs augustes panses
 Que nous apporterons notre pauvre mépris.  
 
   
-Et ce n’est pas non plus à monsieur le préfet  
+[p. 284] Et ce n’est pas non plus à monsieur le préfet  
 Que nous apporterons le peu que nous ferons.  
 C’est vers une autre cause et vers un autre effet  
 Que nous apporterons le rien que nous serons.  
@@ -7072,7 +7072,7 @@ Ce ne sont pas ces bleus et ces porte-badauds
 Qui nous rattraperont des mains garnisaires.  
 
   
-Ce ne sont pas des bras tout chargés de lexiques  
+[p. 285] Ce ne sont pas des bras tout chargés de lexiques  
 Qui rameront pour nous sur une frêle barque.  
 Ce n’est pas leurs discours, fussent-ils syntaxiques,  
 Qui plaideront pour nous près du plus grand monarque.  
@@ -7098,7 +7098,7 @@ Et ce n’est pas leurs lois dans les conservatoires
 Qui fermeront la lutte et la contrition.  
 
   
-Et ce n’est pas leurs poids dans leurs laboratoires  
+[p. 286] Et ce n’est pas leurs poids dans leurs laboratoires  
 Qui pèseront l’orgueil et la contention.  
 Et ce n’est pas leurs lois dans leurs conservatoires  
 Qui fermeront le seuil sur la prescription.  
@@ -7124,7 +7124,7 @@ Ce n’est point des calculs que nous invoquerons
 Le jour que nous serons offerts et adjugés.  
 
   
-Ce n’est pas les articles du Code civil  
+[p. 287] Ce n’est pas les articles du Code civil  
 Que nous invoquerons dedans cette détresse.  
 Nos regards connaîtront un bien autre péril.  
 Nos regards chercheront une autre forteresse.  
@@ -7150,7 +7150,7 @@ Et nos yeux chercheront pour ce recouvrement
 Le maternel manteau d’une illustre Avocate.  
 
   
-Et nos yeux chercheront pour l’âme candidate  
+[p. 288] Et nos yeux chercheront pour l’âme candidate  
 Une autre couverture, un autre couvrement.  
 Et nos yeux chercheront pour ce recouvrement  
 L’éblouissant manteau d’une jeune Avocate.  
@@ -7176,7 +7176,7 @@ Ce n’est pas dans leur poudre et leur pulvérulence
 Que nous retournerons dans notre inanité.  
 
   
-Ce n’est pas leurs délais et leurs atermoiements  
+[p. 289] Ce n’est pas leurs délais et leurs atermoiements  
 Qui nous ajourneront le jour du dernier jour.  
 Ce n’est pas les relais de leurs apitoiements  
 Le jour du dernier terme et du dernier amour.  
@@ -7202,7 +7202,7 @@ Ce n’est point par leur drogue et dans leur somnolence
 Que nous achèverons nos rêves de blessés.  
 
   
-Ce n’est pas des degrés de leur amphithéâtre  
+[p. 290] Ce n’est pas des degrés de leur amphithéâtre  
 Que descendra le verbe et la péroraison.  
 La pièce se jouera pour un autre théâtre.  
 Le rideau tombera pour une autre saison.  
@@ -7228,7 +7228,7 @@ Ce n’est pas leurs brosseurs et leurs porte-épaulettes
 Qui seront ce jour-là notre unique refuge.  
 
   
-Ce n’est point leurs caissiers et leurs porte-cassettes  
+[p. 291] Ce n’est point leurs caissiers et leurs porte-cassettes  
 Qui passeront pour nous devant le divin juge.  
 Ce n’est point leurs lanciers et leurs porte-musettes  
 Qui seront notre garde et notre beau refuge.  
@@ -7254,7 +7254,7 @@ Ce n’est pas leurs aciers, fussent-ils de soudure,
 Qui nous gouverneront de l’un à l’autre pôles.  
 
   
-Ce n’est pas leurs dossiers, fût-ce de procédure,  
+[p. 292] Ce n’est pas leurs dossiers, fût-ce de procédure,  
 Que nous emporterons sur notre maigre dos.  
 Ce n’est pas leurs aciers, fussent-ils de soudure,  
 Qui nous gouverneront sur nos derniers radeaux.  
@@ -7280,7 +7280,7 @@ Ce n’est pas leurs aciers, fussent-ils de soudure,
 Qui nous cuirasseront nos barques solennelles.  
 
   
-Ce n’est pas leurs dossiers, fussent de procédure,  
+[p. 293] Ce n’est pas leurs dossiers, fussent de procédure,  
 Que nous emporterons aux rives éternelles.  
 Ce n’est pas leurs aciers, fussent-ils de soudure,  
 Qui nous cuirasseront nos épaves charnelles.  
@@ -7306,7 +7306,7 @@ Ce n’est pas leurs paniers et leurs maîtres de danse
 Qui nous feront danser dans nos derniers moments.  
 
   
-Ce n’est pas leurs archets et leurs maigres cadences  
+[p. 294] Ce n’est pas leurs archets et leurs maigres cadences  
 Qui nous emporteront, au pied du dernier fort.  
 Ce n’est pas les déchets de leurs maîtres de danses  
 Qui nous enlèveront, au seuil du dernier port.  
@@ -7332,7 +7332,7 @@ Ce n’est pas leurs genoux et leurs coudes d’albâtre
 Qui nous feront ramer au seuil du dernier port.  
 
   
-Ce n’est pas leur gondole et leurs joueurs de flûtes  
+[p. 295] Ce n’est pas leur gondole et leurs joueurs de flûtes  
 Qui sauront nous poser sur un fragile bord.  
 Ce n’est pas leur boussole et leurs porte-volutes  
 Qui sauront nous trouver le lieu du dernier Nord.  
@@ -7358,7 +7358,7 @@ Et nous ne fierons rien qu’aux voiles de misère
 Parce que c’est Jésus qui les a détendues.  
 
   
-Et nous ne fierons rien qu’aux voiles de prière  
+[p. 296] Et nous ne fierons rien qu’aux voiles de prière  
 Parce que Jésus-Christ nous les avait prêtées.  
 Et nous ne fierons rien qu’aux voiles de misère  
 Par ce que Jésus-Christ les avait arrêtées.  
@@ -7384,7 +7384,7 @@ Et nous ne fierons rien qu’aux cordes de misère
 Parce que c’est Jésus qui nous les a raguées.  
 
   
-Et nous ne fierons rien qu’aux voiles de prières  
+[p. 297] Et nous ne fierons rien qu’aux voiles de prières  
 Parce que c’est Jésus qui nous les a léguées.  
 Et nous n’enfilerons que de basses rivières  
 Parce que c’est Jésus qui nous les a draguées.  
@@ -7410,7 +7410,7 @@ Et nous ne nous fierons qu’aux grâces de misère
 Parce qu’elle est du Père et du Fils absolus.  
 
   
-Et ce n’est pas les voix des professeurs d’histoires,  
+[p. 298] Et ce n’est pas les voix des professeurs d’histoires,  
 (Il ne s’agira plus de voter, mes enfants),  
 Et ce n’est pas les voix des professeurs de gloires  
 Que nous alléguerons dans nos accablements.  
@@ -7436,7 +7436,7 @@ Et nous ne fierons rien aux manœuvres charnelles
 Parce que Jésus-Christ nous les a dépendues.  
 
   
-Et nous sommes tombés dans le filet de Pierre  
+[p. 299] Et nous sommes tombés dans le filet de Pierre  
 Parce que c’est Jésus qui nous l’avait tendu.  
 Et nous avons gardé d’avoir un cœur de pierre  
 Parce que c’est Jésus qui nous l’a défendu.  
@@ -7462,7 +7462,7 @@ Et ce ne sera pas leurs pauvres balluchons
 Qui nous transporteront notre humble chargement.  
 
   
-Et ce ne sera pas ces frêles greluchons  
+[p. 300] Et ce ne sera pas ces frêles greluchons  
 Qui nous adorneront le jour du jugement.  
 Et ce ne sera pas leurs pauvres balluchons  
 Qui nous transporteront notre emménagement.  
@@ -7488,7 +7488,7 @@ Et ce ne sera pas leur double clavicule
 Qui mettra notre épaule au genou du vainqueur.  
 
   
-Et ce ne sera pas leurs doubles oreillettes  
+[p. 301] Et ce ne sera pas leurs doubles oreillettes  
 Qui nous feront bondir le sang de notre cœur.  
 Et ce ne sera pas leurs savantes layettes  
 Qui mettront un enfant dans les stalles du chœur.  
@@ -7514,7 +7514,7 @@ Ce n’est pas ces placiers et ces vendeurs de lard
 Qui prendront notre graisse au sortir du tombeau.  
 
   
-Ce n’est pas ces merciers et ces vendeurs de nard  
+[p. 302] Ce n’est pas ces merciers et ces vendeurs de nard  
 Qui nous embaumeront notre vieille carcasse.  
 Ce n’est pas ces taupiers et ces vendeurs de fard  
 Qui nous ravaleront la peau de notre face.  
@@ -7540,7 +7540,7 @@ Ce n’est pas ces caissiers et ces parfaits comptables
 Qui payeront pour nous le jour de cette paye.  
 
   
-Et nous sommes tombés dans le filet de Pierre  
+[p. 303] Et nous sommes tombés dans le filet de Pierre  
 Parce que c’est Jésus qui nous l’avait lancé.  
 Et nous n’avons pas pu garder ce cœur de pierre  
 Parce que Jésus-Christ nous l’avait dépensé.  
@@ -7566,7 +7566,7 @@ Ce n’est pas les reliefs de leur maigre festin
 Qui nous ranimeront nos corps désanimés.  
 
   
-Ce n’est pas leurs moiteurs qui chercheront nos fièvres  
+[p. 304] Ce n’est pas leurs moiteurs qui chercheront nos fièvres  
 Parmi les orangers et les myrtes épais.  
 Ce n’est pas leurs museaux qui chercheront nos lèvres  
 Pour venir y poser notre baiser de paix.  
@@ -7592,7 +7592,7 @@ Ce n’est pas ces chalands et ces beaux muscadins
 Qui viendront nous chercher dans la boue et l’ordure.  
 
   
-Ce n’est pas ces flamants et ces manche à balais  
+[p. 305] Ce n’est pas ces flamants et ces manche à balais  
 Qui nous balayeront notre vieille demeure.  
 Et ce ne sera pas ces grotesques valets,  
 Le jour du dernier terme et de la dernière heure.  
@@ -7618,7 +7618,7 @@ Ce n’est pas ces grimauds et ces parfaits valets
 Qui nous repouilleront notre dépouille morte.  
 
   
-Ce n’est pas ces marmots et ces manche à balais  
+[p. 306] Ce n’est pas ces marmots et ces manche à balais  
 Qui nous balayeront le devant de notre âme.  
 Et ces diseurs de mots et ces parfaits valets  
 Qui nous inclineront aux pieds de Notre Dame.  
@@ -7644,7 +7644,7 @@ Et ce ne sera pas ces nobles poudriers,
 Quand nous ne serons plus que de la poudre d’hommes.  
 
   
-Et ce ne sera pas ces maîtres des requêtes  
+[p. 307] Et ce ne sera pas ces maîtres des requêtes  
 Qui nous requêteront combien nous sommes vils.  
 Et ce ne sera pas ces maîtres des enquêtes  
 Qui nous enquêteront dans nos états-civils.  
@@ -7670,7 +7670,7 @@ Et ce ne sera pas ces valets de bourreau
 Qui viendront nous crever notre dernier abcès.  
 
   
-Ce n’est pas leurs courants et leur haute fréquence  
+[p. 308] Ce n’est pas leurs courants et leur haute fréquence  
 Qui nous fera jaillir le sang de nos artères.  
 Ce n’est pas leur bavette et leur grandiloquence  
 Qui viendra nous chercher dans nos tacites terres.  
@@ -7696,7 +7696,7 @@ Et ce ne sera pas ces maîtres des enquêtes,
 Sous nos derniers drapeaux et sous un divin signe.  
 
   
-Ce n’est pas ces portiers et ces grands-chambellans  
+[p. 309] Ce n’est pas ces portiers et ces grands-chambellans  
 Qui nous feront passer dans la dernière chambre.  
 Ce n’est pas ces courtiers avec leur bras ballants,  
 Par la porte de corne et par la porte d’ambre.  
@@ -7722,7 +7722,7 @@ Un autre gardien-chef sous le dernier vousseau
 Regarde, et pense encore au lac de la Mer Morte.  
 
   
-Une autre, une autre clef, faite d’une autre sorte,  
+[p. 310] Une autre, une autre clef, faite d’une autre sorte,  
 Nous réintégrera dans le premier berceau.  
 Un vieux avec sa barbe, assis sous un arceau,  
 Regarde, et pense encore aux bords de la Mer Morte.  
@@ -7748,7 +7748,7 @@ Ce n’est pas ces pompiers et ces porte-tuyaux
 Qui viendront nous chercher parmi nos funérailles.  
 
   
-Ce n’est pas ces tripiers et ces porte-boyaux  
+[p. 311] Ce n’est pas ces tripiers et ces porte-boyaux  
 Qui viendront dévider le fil de nos entrailles.  
 Ce n’est pas ces taupiers et ces porte-hoyaux  
 Qui viendront nous chercher parmi nos funérailles.  
@@ -7774,7 +7774,7 @@ Des saintes bien en cour et non pas moins patronnes
 Viendront nous relever dans notre bâtiment.  
 
   
-Ce n’est pas ces drapiers et ces porte-rideaux  
+[p. 312] Ce n’est pas ces drapiers et ces porte-rideaux  
 Qui viendront nous fermer notre dernière alcôve.  
 Mais la foi qui nous garde et la foi qui nous sauve  
 Saura nous ramasser sur nos derniers radeaux.  
@@ -7800,7 +7800,7 @@ Et ce ne sera pas ces portiers de taverne
 Qui nous installeront dans nos gouvernements.  
 
   
-Et ce ne sera pas ces buveurs de falernes  
+[p. 313] Et ce ne sera pas ces buveurs de falernes  
 Qui nous remplaceront le vin du dernier jour.  
 Et ce ne sera pas ces buveurs de sauternes,  
 Le vin du dernier sang et du dernier amour.  
@@ -7826,7 +7826,7 @@ Et ce ne sera pas ces fils d’une illustre famille
 Qui descendront pour nous la pente du guévoir.  
 
   
-Et ce ne sera pas ces maîtres de dortoir  
+[p. 314] Et ce ne sera pas ces maîtres de dortoir  
 Qui viendront nous border dans des lits de prison.  
 Et ce n’est pas ces fils d’une illustre maison  
 Qui viendront nous chercher dans notre dépotoir.  
@@ -7852,7 +7852,7 @@ Mais la foi qui nous sauve et seule nous discerne
 Saura nous retrouver dans la poudre et l’ordure.  
 
   
-Et ce ne sera pas par leur usage externe  
+[p. 315] Et ce ne sera pas par leur usage externe  
 Que nous nous lèverons de notre pourriture.  
 Mais la foi qui nous sauve et seule nous discerne  
 Saura nous retrouver dans la fange et l’ordure.  
@@ -7878,7 +7878,7 @@ Ce n’est pas leur chandelle et leurs lanternes sourdes
 Qui nous remplaceront le soleil de demain.  
 
   
-Et ce n’est pas leur bore et leurs vapeurs de soufre  
+[p. 316] Et ce n’est pas leur bore et leurs vapeurs de soufre  
 Qui viendront nous blanchir de nos abjections.  
 Et ce n’est pas leur chlore et leurs objections  
 Qui viendront nous tirer du fond du dernier gouffre.  
@@ -7904,7 +7904,7 @@ Et ce ne sera pas ces professeurs d’étreintes,
 Le jour de la quittance et de l’apostasie.  
 
   
-Et ce ne sera pas parmi leurs labyrinthes  
+[p. 317] Et ce ne sera pas parmi leurs labyrinthes  
 Que nous égarerons les pas que nous ferons.  
 Et ce ne sera pas en suivant leurs empreintes  
 Que nous disperserons le peu que nous serons.  
@@ -7930,7 +7930,7 @@ Et ce ne sera pas leurs plates frénésies
 Qui viendront nous chercher dans un dernier caveau.  
 
   
-Et ce ne sera pas parmi leurs aphasies  
+[p. 318] Et ce ne sera pas parmi leurs aphasies  
 Que nous rechercherons le Verbe nouveau-né.  
 Et ce ne sera pas leurs paronomasies  
 Qui nous baptiseront notre Verbe incarné.  
@@ -7956,7 +7956,7 @@ Et ce ne sera pas à leurs anesthésies,
 L’oubli de la souffrance et l’oubli du malheur.  
 
   
-Et ce ne sera pas leurs palingénésies  
+[p. 319] Et ce ne sera pas leurs palingénésies  
 Qui nous réveilleront d’entre les pâles morts.  
 Et ce ne sera pas leurs hyperesthésies  
 Qui nous feront sentir le plus horrible mors.  
@@ -7982,7 +7982,7 @@ Et ce ne sera pas dans leurs hypocrisies
 Que nous retrouverons notre axe et notre centre.  
 
   
-Et ce ne sera pas dans leurs paralysies  
+[p. 320] Et ce ne sera pas dans leurs paralysies  
 Que nous rechercherons le jeu de nos genoux.  
 Et nous ne mettrons pas dans leurs apostasies  
 L’appareil de ce cœur qui ne bat que pour vous.  
@@ -8008,7 +8008,7 @@ Et ce ne sera pas parmi leur Silésie
 Que nous irons placer la flèche unique au monde.  
 
   
-Mais c’est beaucoup plus près, dans notre plate Beauce,  
+[p. 321] Mais c’est beaucoup plus près, dans notre plate Beauce,  
 Que nous avons dressé la flèche inimitable.  
 Et c’est ici tout près, dans une étroite fosse,  
 Que viendra nous chercher notre grand connétable.  
@@ -8034,7 +8034,7 @@ Et ce ne sera pas leurs antiques lanternes
 Qui nous remplaceront le soleil éternel.  
 
   
-Et ce ne sera pas leurs lampadaires ternes  
+[p. 322] Et ce ne sera pas leurs lampadaires ternes  
 Qui nous remplaceront un soleil solennel.  
 Et ce ne sera pas leurs grimaces paternes  
 Qui nous remplaceront notre père éternel.  
@@ -8060,7 +8060,7 @@ Et ce ne seront pas ces simili grandeurs
 Qui nous introduiront aux grandeurs absolues.  
 
   
-Et ce ne sera pas leurs simili tendresses  
+[p. 323] Et ce ne sera pas leurs simili tendresses  
 Qui nous remplaceront un mot de notre mère.  
 Et ce ne sera pas leurs simili détresses  
 Qui nous remplaceront une auguste misère.  
@@ -8086,7 +8086,7 @@ Et notre plus beau soir et le plus embaumé
 N’est qu’un pâle reflet de vos mornes novembres.  
 
   
-Et ce ne sera pas ces suprêmes gandins  
+[p. 324] Et ce ne sera pas ces suprêmes gandins  
 Qui viendront nous chercher sous nos couches d’humus.  
 Et ce ne sera pas ces genets et ces daims  
 Qui viendront nous chanter un dernier orémus.  
@@ -8112,7 +8112,7 @@ Et ce ne sera pas ces pâles embaumeurs
 Qui nous restitueront notre premier berceau.  
 
   
-Et ce ne sera pas leurs pâles réverbères  
+[p. 325] Et ce ne sera pas leurs pâles réverbères  
 Qui nous jalonneront notre dernier chemin.  
 Et ce ne sera pas leurs vertus exemplaires  
 Qui nous embaumeront notre dernier demain.  
@@ -8138,7 +8138,7 @@ Et ce ne sera pas ces lourds ordonnateurs
 Qui nous encadreront dans leurs pompes funèbres.  
 
   
-Et ce ne sera pas ces beaux archéologues  
+[p. 326] Et ce ne sera pas ces beaux archéologues  
 Qui viendront nous chercher dans nos pâles décombres.  
 Et ce ne sera pas ces savants mystagogues  
 Qui viendront nous tirer du royaume des ombres.  
@@ -8164,7 +8164,7 @@ Et ce ne sera pas ces hardis potentats
 Qui nous mettront jamais au chemin de plaisance.  
 
   
-Et ce ne sera pas ces courtauds de boutiques  
+[p. 327] Et ce ne sera pas ces courtauds de boutiques  
 Qui viendront nous chercher dans notre négligence.  
 Et ce ne sera pas ces marquis authentiques  
 Qui nous mettront jamais au chemin d’allégeance.  
@@ -8190,7 +8190,7 @@ Et ce ne sera pas ces maîtres d’éloquence
 Qui viendront nous chercher aux pieds de Notre Dame.  
 
   
-Et ce ne sera pas ces gens d’extrêmes goûts  
+[p. 328] Et ce ne sera pas ces gens d’extrêmes goûts  
 Qui viendront nous chercher dans notre inconsistance.  
 Ce n’est pas leur jactance et leur belle prestance  
 Qui viendra nous chercher dans le fond des égouts.  
@@ -8216,7 +8216,7 @@ Seule, nous le savons, une rude lessive
 Lavera les effets de ce double commerce.  
 
   
-Seule, nous le savons, une dure offensive  
+[p. 329] Seule, nous le savons, une dure offensive  
 Nous livrera la porte et le pont du fossé.  
 Seule, nous le savons, une rude lessive  
 Lavera le restant de ce double passé.  
@@ -8242,7 +8242,7 @@ Et ce ne sera pas ces chasseurs de conquêtes
 Qui pèseront sur nous le gramme et le scrupule.  
 
   
-Et ce ne sera pas ces courtiers de basoches  
+[p. 330] Et ce ne sera pas ces courtiers de basoches  
 Qui régleront pour nous l’ordre de la procédure.  
 Et ce ne sera pas ces chercheurs d’anicroches  
 Qui viendront nous chercher dans le trouble et l’ordure.  
@@ -8268,7 +8268,7 @@ Et ce ne sera pas ces essayeurs de croches
 Qui nous réveilleront dans notre cimetière.  
 
   
-Et ce ne sera pas tous ces vide-goussets  
+[p. 331] Et ce ne sera pas tous ces vide-goussets  
 Qui payeront pour nous de l’argent de nos poches.  
 Et ce ne sera pas tous ces tourneurs de broches  
 Qui nous enseigneront un ordre que je sais.  
@@ -8294,7 +8294,7 @@ Et ce n’est pas leur botte et leur entassement
 Qui nous enseigneront le seul pas que je sais.  
 
   
-Et ce ne sera pas tous ces petits poucets  
+[p. 332] Et ce ne sera pas tous ces petits poucets  
 Qui nous apporteront des bottes de sept lieues  
 Et ce ne sera pas ces nouveaux Barbe-Bleues  
 Qui nous enseigneront un meurtre que je sais.  
@@ -8320,7 +8320,7 @@ Ce n’est pas leur lumière et leur main sur les yeux
 Qui nous enseigneront notre dernier palais.  
 
   
-Et ce ne sera pas ces portiers d’anicroches  
+[p. 333] Et ce ne sera pas ces portiers d’anicroches  
 Qui nous transporteront dans un unique lieu.  
 Et ce ne sera pas tous ces courtiers bancroches  
 Qui nous enseigneront à marcher devant Dieu.  
@@ -8346,7 +8346,7 @@ Et ce ne sera pas ces fraudeurs de péchés
 Qui nous décaisseront l’argent de notre dette.  
 
   
-Et ce ne sera pas dans leurs étuis-musettes  
+[p. 334] Et ce ne sera pas dans leurs étuis-musettes  
 Qu’ils nous transporteront le pain de chaque jour.  
 Et ce ne sera pas dans leurs sacs d’amusettes  
 Que nous transposerons notre dernier amour.  
@@ -8372,7 +8372,7 @@ Et ce ne sera pas ces marchands de pastilles
 Qui nous ferons passer dans un dernier décembre.  
 
   
-Ce n’est pas ces cutters et ces chasse-marées  
+[p. 335] Ce n’est pas ces cutters et ces chasse-marées  
 Qui viendront nous chercher dans un sauvage port.  
 Et ce ne sera pas leurs troupes chamarrées  
 Qui viendront nous lever d’une sordide mort.  
@@ -8398,7 +8398,7 @@ Et ce ne sera pas dans leurs maisons d’école
 Que nous apporterons l’oubli de tous les maux.  
 
   
-Et ce ne sera pas ces faiseurs de bons mots  
+[p. 336] Et ce ne sera pas ces faiseurs de bons mots  
 Qui nous remplaceront une antique parole.  
 Et ce ne sera pas ces beaux maîtres d’école  
 Qui viendront nous chercher au fin fond des hameaux.  
@@ -8424,7 +8424,7 @@ Et ce ne sera pas tous ces supplémentaires
 Qui viendront nous chercher nos lamentables restes.  
 
   
-Et ce ne sera pas ces professeurs de gestes  
+[p. 337] Et ce ne sera pas ces professeurs de gestes  
 Qui nous ramasseront nos corps sans commentaires.  
 Et ce ne sera pas tous ces parlementaires  
 Qui nous recueilleront nos misérables restes.  
@@ -8450,7 +8450,7 @@ Et ce ne sera pas ces fameux intendants
 Qui boiront la lumière et le vin du calice.  
 
   
-Et ce ne sera pas ces fâcheux prétendants  
+[p. 338] Et ce ne sera pas ces fâcheux prétendants  
 Qui banderont un arc dans le palais d’Ulysse.  
 Et ce ne sera pas ces fameux intendants  
 Qui boiront l’amertume et le sang du calice.  
@@ -8476,7 +8476,7 @@ Et ce ne sera pas ces frêles aspirants
 Qui seront revêtus de la tunique neuve.  
 
   
-Et ce ne sera pas ces grêles soupirants  
+[p. 339] Et ce ne sera pas ces grêles soupirants  
 Qui feront le pourchas d’une prudente veuve.  
 Et ce ne sera pas ces frêles aspirants  
 Qui seront revêtus d’une naissance neuve.  
@@ -8502,7 +8502,7 @@ Et ce ne sera pas ces fameux intendants
 Qui sauront se sortir de l’antre du Cyclope.  
 
   
-Ce n’est pas ces préteurs et ces inaccessibles  
+[p. 340] Ce n’est pas ces préteurs et ces inaccessibles  
 Qui nous introduiront dans un dernier État.  
 Ce n’est pas ces questeurs et ces inamovibles  
 Qui nous feront entrer dans le dernier sénat.  
@@ -8528,7 +8528,7 @@ Et ce ne sera pas leur éternel débat
 Qui viendra nous lever notre mélancolie.  
 
   
-Ce n’est pas ces nerveux et ces beaux soupirants  
+[p. 341] Ce n’est pas ces nerveux et ces beaux soupirants  
 Qui viendront nous chercher dans nos dépositoires.  
 Et ce ne sera pas nos professeurs d’histoires  
 Qui feront le cortège et déferont les rangs.  
@@ -8554,7 +8554,7 @@ Et ce ne sera pas leur éternelle étude
 Qui les empêchera d’être des orateurs.  
 
   
-Ce n’est pas ces crémeux et ces grands géographes  
+[p. 342] Ce n’est pas ces crémeux et ces grands géographes  
 Qui viendront nous chercher dans des pays perdus.  
 Ce n’est pas ces spumeux et ces beaux cartographes  
 Qui pourront soulever nos membres détendus.  
@@ -8580,7 +8580,7 @@ Et ce ne sera pas ces auteurs d’autographes
 Qui viendront soulever nos membres corrompus.  
 
   
-Et ce ne sera pas ces maîtres d’orthographes  
+[p. 343] Et ce ne sera pas ces maîtres d’orthographes  
 Qui nous feront passer par les ponts suspendus.  
 Et ce ne sera pas ces auteurs de paraphes  
 Qui pourront soulever nos membres détendus.  
@@ -8606,7 +8606,7 @@ Et ce ne sera pas leur vigueur départie
 Qui pourra soulever nos membres corrompus.  
 
   
-Et ce ne sera pas leurs savants pronostic  
+[p. 344] Et ce ne sera pas leurs savants pronostic  
 Qui nous révéleront notre dernier demain.  
 Et ce ne sera pas leurs gestes et leurs tics  
 Qui nous relèveront de la main à la main.  
@@ -8632,7 +8632,7 @@ Et ce ne sera pas leurs creuses balistiques
 Qui nous feront gagner dans un dernier combat.  
 
   
-Et ce ne sera pas leurs basses politiques  
+[p. 345] Et ce ne sera pas leurs basses politiques  
 Qui nous emporteront dans un dernier fossé.  
 Et ce ne sera pas leurs simili mystiques  
 Qui nous emporteront dans un dernier passé.  
@@ -8658,7 +8658,7 @@ Et ce ne sera pas leurs tons énigmatiques
 Qui nous distingueront l’honnête homme et le sot.  
 
   
-Et ce ne sera pas ces portants de théâtre  
+[p. 346] Et ce ne sera pas ces portants de théâtre  
 Qui nous transporteront dans le dernier décor.  
 Et ce n’est pas leurs trucs et leurs gestes d’albâtre  
 Qui nous remplaceront notre dernier trésor.  
@@ -8684,7 +8684,7 @@ Ce n’est pas leur détresse et leur effondrement
 Qui nous assembleront en furtives cohortes  
 
   
-Et ce ne sera pas ces distingués cloportes  
+[p. 347] Et ce ne sera pas ces distingués cloportes  
 Qui viendront nous chercher dans notre enterrement.  
 Ce n’est pas leur détresse et leur désœuvrement  
 Qui se promènera sur nos dépouilles mortes.  
@@ -8710,7 +8710,7 @@ Et ce ne sera pas leurs lèvres écrasées
 Qui viendront nous donner notre baiser de paix.  
 
   
-Ce n’est pas ces peau moite et ces lèvres brasées  
+[p. 348] Ce n’est pas ces peau moite et ces lèvres brasées  
 Qui viendront nous chercher sous les lauriers épais.  
 Et ce ne sera pas leurs faces abrasées  
 Qui viendront nous donner notre baiser de paix.  
@@ -8736,7 +8736,7 @@ Et ce ne sera pas ces pauvres boulangers
 Qui nous cuiront le pain des terrestres amours.  
 
   
-Et ce ne sera pas ces nobles étrangers  
+[p. 349] Et ce ne sera pas ces nobles étrangers  
 Qui nous boulangeront le pain de chaques jours.  
 Et ce ne sera pas ces pauvres boulangers  
 Qui nous cuiront le pain des charnelles amours.  
@@ -8762,7 +8762,7 @@ Et ce ne sera pas ces pauvres boulangers
 Qui nous cuiront le pain d’une amour éternelle.  
 
   
-Et ce ne sera pas ces pauvres solennels  
+[p. 350] Et ce ne sera pas ces pauvres solennels  
 Qui viendront nous chercher sous les beaux orangers.  
 Et ce ne sera pas ces pauvres horlogers  
 Qui feront tourner l’heure aux cadrans éternels.  
@@ -8788,7 +8788,7 @@ Et ce ne sera pas ces faussement charnels
 Qui sauront recevoir une fausse couronne.  
 
   
-Et ce ne sera pas ces faux confraternels  
+[p. 351] Et ce ne sera pas ces faux confraternels  
 Qui reviendront jamais dans la maison du père.  
 Et ce ne sera pas un illustre confrère  
 Qui fera tourner l’heure aux cadrans éternels.  
@@ -8814,7 +8814,7 @@ Et ce ne sera pas leurs gilets de flanelles
 Qui sauront les sauver du baiser de la mort.  
 
   
-Et ce ne sera pas ces pâles sentinelles  
+[p. 352] Et ce ne sera pas ces pâles sentinelles  
 Qui garderont Ninive et la plus haute porte.  
 Et ce ne sera pas leurs gilets de flanelles  
 Qui sauront les sauver de cette étreinte morte.  
@@ -8840,7 +8840,7 @@ Et ce ne sera pas ces faussement folâtres
 Qui viendront déranger la ronde coccinelle.  
 
   
-Et ce ne sera pas ces hommes de morale  
+[p. 353] Et ce ne sera pas ces hommes de morale  
 Qui viendront nous chercher sous les vertes tonnelles.  
 Et ce ne sera pas ces âmes en spirale  
 Qui sauront s’égarer dans les vieilles venelles.  
@@ -8866,7 +8866,7 @@ Ce n’est pas ces graisseurs et ces électriciens
 Qui nous assoupliront nos raides rhumatismes.  
 
   
-Et ce ne sera pas ces pâles faces rases  
+[p. 354] Et ce ne sera pas ces pâles faces rases  
 Qui viendront nous chercher sous les charmes épais.  
 Et ce ne sera pas ces constructeurs de phrases  
 Qui viendront nous donner notre baiser de paix.  
@@ -8892,7 +8892,7 @@ Et ce ne sera pas leur enchevêtrement
 Qui viendra nous chercher dans nos dernières terres.  
 
   
-Et ce ne sera pas ces apprentis notaires  
+[p. 355] Et ce ne sera pas ces apprentis notaires  
 Qui viendront nous chercher dans notre enterrement.  
 Et ce ne sera pas tout l’enregistrement  
 Qui viendra nous chercher dans nos plus basses terres.  
@@ -8918,7 +8918,7 @@ Et ce ne sera pas leurs lèvres amusées
 Qui viendront nous donner notre baiser de paix.  
 
   
-Et ce ne sera pas leurs faces polissonnes  
+[p. 356] Et ce ne sera pas leurs faces polissonnes  
 Qui viendront nous chercher sous les chastes cyprès.  
 Et ce ne sera pas leur lèvres mollassonnes  
 Qui viendront nous donner notre baiser de paix.  
@@ -8944,7 +8944,7 @@ Et ce ne sera pas de leur dernier bateau
 Que Pierre jettera les mailles de la senne.  
 
   
-Et ce ne sera pas à ces faces glacées  
+[p. 357] Et ce ne sera pas à ces faces glacées  
 Que nos yeux s’ouvriront sous les myrtes épais.  
 Et ce ne sera pas leurs lèvres délacées  
 Que viendront nous donner notre baiser de paix.  
@@ -8970,7 +8970,7 @@ Et ce n’est pas leurs dents et leurs lèvres mollasses
 Qui viendront nous donner notre baiser de paix.  
 
   
-Et ce ne sera pas devant leurs pâles faces  
+[p. 358] Et ce ne sera pas devant leurs pâles faces  
 Que nos yeux s’ouvriront sous les hêtres épais.  
 Et ce n’est pas leurs dents et leurs lèvres cocasses  
 Qui viendront nous donner notre baiser de paix.  
@@ -8996,7 +8996,7 @@ Et ce ne sera pas leurs lèvres déclassées
 Qui viendront nous donner notre baiser de paix.  
 
   
-Ce n’est pas ces geôliers et ces pisciculteurs  
+[p. 359] Ce n’est pas ces geôliers et ces pisciculteurs  
 Qui viendront nous chercher dans nos tombes encloses.  
 Ce n’est pas ces tôliers et ces aviculteurs  
 Qui viendront nous chercher dans nos fosses reposes.  
@@ -9022,7 +9022,7 @@ Et ce ne sera pas ces mornes conducteurs
 Qui nous feront passer par un dernier village.  
 
   
-Et ce ne sera pas ces mornes traducteurs  
+[p. 360] Et ce ne sera pas ces mornes traducteurs  
 Qui nous feront passer par un dernier langage.  
 Et ce ne sera pas ces pauvres séducteurs  
 Qui nous disloqueront notre pauvre ménage.  
@@ -9048,7 +9048,7 @@ Et ce ne sera pas ces gantés de mitaines
 Qui viendront essuyer la peau bleuâtre et morte.  
 
   
-Et ce ne sera pas ces grêles capitaines  
+[p. 361] Et ce ne sera pas ces grêles capitaines  
 Qui nous emporteront la place grave et forte.  
 Et ce ne sera pas ces gantés de mitaines  
 Qui nous défonceront une dernière porte.  
@@ -9074,7 +9074,7 @@ Et ce ne sera pas ces gantés de mitaines
 Qui nous arracheront d’une juste détresse.  
 
   
-Et ce ne sera pas ces hardis capitaines  
+[p. 362] Et ce ne sera pas ces hardis capitaines  
 Qui nous emporteront la haute forteresse.  
 Et ce ne sera pas ces gantés de mitaines  
 Qui nous arracheront d’une basse détresse.  
@@ -9100,7 +9100,7 @@ Et ce ne sera pas ces gantés de mitaines
 Qui viendront nous chercher dans la vase profonde.  
 
   
-Et ce ne sera pas ces hardis capitaines  
+[p. 363] Et ce ne sera pas ces hardis capitaines  
 Qui nous emporteront la place unique au monde.  
 Et ce ne sera pas ces plongeurs en mitaines  
 Qui viendront nous chercher sous la vague profonde.  
@@ -9126,7 +9126,7 @@ Une main moins aveugle et plus apostolique
 Saura nous retrouver sous les hêtres épais.  
 
   
-Et ce n’est pas ces dents et ces lèvres flétries  
+[p. 364] Et ce n’est pas ces dents et ces lèvres flétries  
 Qui viendront nous donner notre baiser de paix.  
 Et ce ne sera pas ces enquêteurs épais  
 Qui viendront nous chercher jusque dans nos patries.  
@@ -9152,7 +9152,7 @@ Une main moins aveugle un peu plus consacrée
 Saura nous retrouver sous les chastes cyprès.  
 
   
-Une mains diligente ensemble que sacrée  
+[p. 365] Une mains diligente ensemble que sacrée  
 Saura nous retrouver dans la forêt épaisse.  
 Une peine indulgente et pourtant consacrée  
 Saura se retrouver dans le genre et l’espèce.  
@@ -9178,7 +9178,7 @@ Et ce ne sera pas ces aimables pantins
 Qui nous ramasseront notre décrépitude.  
 
   
-Et ce ne sera pas ces gardiens de prison  
+[p. 366] Et ce ne sera pas ces gardiens de prison  
 Qui viendront nous lever les portes de nos geôles.  
 Et ce ne sera pas par dessus leurs épaules  
 Que nous contemplerons un immense horizon.  
@@ -9204,7 +9204,7 @@ Et qui feront peser sur la peau de nos cous
 L’immense écrasement de ce morne horizon.  
 
   
-Et ce ne sera pas ces gardiens de prison  
+[p. 367] Et ce ne sera pas ces gardiens de prison  
 Qui viendront nous lever de nos pâles écrous.  
 Et qui feront peser sur la peau de nos cous  
 Le plat écrasement d’un immense horizon.  
@@ -9230,7 +9230,7 @@ Du nom de votre grâce et du premier auteur.
 Du nom de notre peine et notre morne angoisse.  
 
   
-Ils n’iront pas chercher dans la dernière alcôve  
+[p. 368] Ils n’iront pas chercher dans la dernière alcôve  
 Le nom qui nous distingue et le nom qui nous perd.  
 Le nom qui nous assemble et le nom qui nous sert.  
 Le nom qui nous contente et le nom qui nous sauve.  
@@ -9256,7 +9256,7 @@ Ce n’est pas ces frileux et ces antipathiques
 Qui nous feront sauter par un dernier sabord.  
 
   
-Ce n’est point leurs tableaux, fussent-ils synoptiques,  
+[p. 369] Ce n’est point leurs tableaux, fussent-ils synoptiques,  
 Qui nous assembleront comme un pauvre troupeau.  
 Ce n’est point leurs terreurs, fussent-elles optiques,  
 Qui nous feront trembler la laine sur la peau.  
@@ -9282,7 +9282,7 @@ Et le plus coquebin fera le bon apôtre.
 Et les soleils d’hiver seront sur leurs déclins.  
 
   
-Et nous autres Français nous en suivrons la nôtre.  
+[p. 370] Et nous autres Français nous en suivrons la nôtre.  
 Et nous filerons doux nous autres les malins.  
 Et le plus assuré fera le bon apôtre.  
 Et nos derniers soleils seront sur leurs déclins.  
@@ -9308,7 +9308,7 @@ Et nous serons menés par des mains plus légères.
 Et nous écarterons nos pâles bandelettes.  
 
   
-L’une est morte au milieu des pâles citoyens,  
+[p. 371] L’une est morte au milieu des pâles citoyens,  
 Pieusement couchée en un lit de parade.  
 Soigneusement dressée en une haute estrade  
 L’autre est morte au milieu des pâles citoyens.  
@@ -9334,7 +9334,7 @@ Les yeux sur une croix sans honte et sans faiblesse
 L’autre est morte au milieu d’un immense appareil.  
 
   
-Sous un dais garanti des rayons du soleil,  
+[p. 372] Sous un dais garanti des rayons du soleil,  
 L’une est morte au milieu d’une simple noblesse.  
 À la face de Dieu liée en plein soleil  
 L’autre est morte au milieu d’une simple noblesse.  
@@ -9360,7 +9360,7 @@ Ses deux poignets liés aux nœuds d’une âpre corde,
 L’autre est morte au milieu d’un peuple interloqué.  
 
   
-Ses beaux cheveux noués le long de son sarrau,  
+[p. 373] Ses beaux cheveux noués le long de son sarrau,  
 L’une est morte au milieu d’un peuple de fidèles.  
 Ses beaux cheveux noués par la main du bourreau,  
 L’autre est morte au milieu d’un peuple de fidèles.  
@@ -9386,7 +9386,7 @@ D’un cœur sans défaillance et d’un cœur indompté,
 L’autre est morte au milieu de la race chrétienne.  
 
   
-Et nous autres Français nous en suivrons la nôtre,  
+[p. 374] Et nous autres Français nous en suivrons la nôtre,  
 La plus appareillée aux dons du Saint-Esprit,  
 La plus appareillée au livre de l’apôtre,  
 La plus appareillée au cœur de Jésus-Christ.  
@@ -9412,7 +9412,7 @@ Au milieu des soldats, des bourreaux et des prêtres,
 L’autre est morte au milieu d’un peuple abandonné.  
 
   
-Dans le propre pays de ses simples ancêtres  
+[p. 375] Dans le propre pays de ses simples ancêtres  
 L’une est morte au milieu d’un peuple couronné.  
 Au milieu des docteurs, des savants et des traîtres  
 L’autre est morte au milieu d’un peuple rançonné.  
@@ -9438,7 +9438,7 @@ Et le péché d’orgueil et le péché d’envie
 Se sont longtemps ligués contre son noble vœu.  
 
   
-Et l’une dans le ciel a l’âge que Dieu veut.  
+[p. 376] Et l’une dans le ciel a l’âge que Dieu veut.  
 Car elle a parcouru les relais de la vie.  
 Et le péché d’orgueil et le péché d’envie  
 Se sont longtemps joués aux règles de ce jeu.  
@@ -9464,7 +9464,7 @@ Diligente, attentive et jeune citoyenne,
 L’autre est morte au milieu d’un grand assemblement.  
 
   
-Et l’une était ridée et c’était une ancienne.  
+[p. 377] Et l’une était ridée et c’était une ancienne.  
 Et tous la regardaient comme une auguste aïeule.  
 Et l’autre, obéissante et pauvre paroissienne,  
 Parmi ce grand concours demeurait pauvre et seule.  
@@ -9490,7 +9490,7 @@ Et de faire une laide et de faire une belle.
 Et de faire un automne et de faire un printemps.  
 
   
-Et de marquer les bords d’un âge de merveille  
+[p. 378] Et de marquer les bords d’un âge de merveille  
 Ou d’un âge vieillot frileusement couvert.  
 Et de faire une jeune et de faire une vieille.  
 Et de faire un avril et de faire un hiver.  
@@ -9516,7 +9516,7 @@ Nul ne peut altérer, nul ne peut redéfaire
 Le tracé qu’elle inscrit jusqu’au dernier Noël.  
 
   
-C’est la terre qui gagne et la terre qui plaide  
+[p. 379] C’est la terre qui gagne et la terre qui plaide  
 Et qui fait le procès de nos vieillissements  
 Et qui fait une belle et qui fait une laide  
 Et qui fait le tracé de nos bannissements.  
@@ -9542,7 +9542,7 @@ Et qui nous introduit près du plus grand monarque
 Et qui fait le tracé de nos nivellements.  
 
   
-C’est la terre qui gagne, et qui mord, et accroît  
+[p. 380] C’est la terre qui gagne, et qui mord, et accroît  
 Et qui fait le procès de nos accroissements  
 Et qui nous introduit auprès du plus grand roi  
 Et qui fait le tracé de nos dépassements.  
@@ -9568,7 +9568,7 @@ Et qui fait une ligne et qui fait une race
 Et qui fait un royaume et un démembrement.  
 
   
-C’est la terre qui gagne et c’est elle qui fait  
+[p. 381] C’est la terre qui gagne et c’est elle qui fait  
 Un établissement et qui fait un débris  
 Et c’est elle en principe et c’est elle en effet  
 Qui fait les cheveux blonds et fait les cheveux gris.  
@@ -9594,7 +9594,7 @@ C’est elle qui recule aux horizons de l’âme
 Les immenses destins du temporel Paris.  
 
   
-Rien ne peut suppléer cet enregistrement  
+[p. 382] Rien ne peut suppléer cet enregistrement  
 Et cette inscription et cette expérience.  
 Rien ne peut remplacer le jour de l’échéance  
 Et la procession et le dénombrement.  
@@ -9620,7 +9620,7 @@ Comme un roi qui choisit des gerbes moissonnées
 Et ne sait pas laquelle est la plus près de Dieu.  
 
   
-Et l’une en paradis a l’âge que Dieu veut.  
+[p. 383] Et l’une en paradis a l’âge que Dieu veut.  
 Il n’a plus qu’à choisir entre de si beaux gages  
 Comme un roi qui hésite entre de beaux parages  
 Et ne sait pas lequel pourrait fixer son vœu.  
@@ -9646,7 +9646,7 @@ Ou si c’est une glèbe en son oût moissonnée,
 Et comme on ne sait pas entre tant de beaux temps,  
 
   
-Et comme on ne sait pas quand une année est bonne  
+[p. 384] Et comme on ne sait pas quand une année est bonne  
 Ce qu’on aime le mieux, si c’est le dur été  
 Ou le mélancolique et jaunissant automne,  
 Et comme on ne sait pas quand le sort est jeté,  
@@ -9672,7 +9672,7 @@ Ou du printemps volage ou de l’été fidèle,
 Ou des graves hivers ou des graves étés,  
 
   
-Et comme on ne sait pas dans l’immense univers  
+[p. 385] Et comme on ne sait pas dans l’immense univers  
 Ce qu’on aime le mieux, si c’est le dur été,  
 Ou le sévère automne ou les graves hivers,  
 Et comme on ne sait pas dans cette éternité,  
@@ -9698,7 +9698,7 @@ Ou la feuille d’automne et le rêve d’exil,
 Ou le mélancolique et volage printemps.  
 
   
-Ainsi Dieu ne sait pas entre tant de beaux jours  
+[p. 386] Ainsi Dieu ne sait pas entre tant de beaux jours  
 Ce qu’il aime le mieux, si c’est la douce enfance  
 Et si c’est la modeste et simple obéissance  
 Ou la gratuité des parfaites amours.  
@@ -9724,7 +9724,7 @@ Dieu la déroule toute et regarde longtemps
 Quel amour est plus cher entre tous ces amours.  
 
   
-Ainsi Dieu ne sait pas, ainsi le divin maître  
+[p. 387] Ainsi Dieu ne sait pas, ainsi le divin maître  
 Ne sait quel retenir et placer hors du lieu,  
 Et pour lequel tenir et s’il faut vraiment mettre  
 L’amour de la patrie après l’amour de Dieu.  
@@ -9750,7 +9750,7 @@ Du premier pas de porte au ras du dernier seuil.
 Et des beaux cheveux blonds aux plus beaux cheveux blancs.  
 
   
-Et l’une dans le ciel a l’âge que Dieu veut.  
+[p. 388] Et l’une dans le ciel a l’âge que Dieu veut.  
 Il n’a plus qu’à choisir dans ces belles années.  
 Comme un roi qui choisit des gerbes moissonnées  
 Jaunes comme un trésor, blondes comme un cheveu.  
@@ -9776,7 +9776,7 @@ Comme une fille aimée aux pieds du divin maître
 Et qui formuleront un périssable vœu.  
 
   
-Et l’une dans le ciel a l’âge que Dieu veut,  
+[p. 389] Et l’une dans le ciel a l’âge que Dieu veut,  
 Fillette ou jeune femme ou diligente aïeule.  
 Comme un roi qui choisit dans une immense meule  
 Une gerbe de blé fine comme un cheveu.  
@@ -9802,7 +9802,7 @@ Mais non moins éclairée aux dons du Saint-Esprit
 Que tant d’autres qui font un long appareillage.  
 
   
-Elle est montée au ciel après un pauvre stage  
+[p. 390] Elle est montée au ciel après un pauvre stage  
 Plus court que les trois ans publics de Jésus-Christ,  
 Mais non moins enfondue aux dons du Saint-Esprit  
 Que tant d’autres qui jouent un plus long personnage.  
@@ -9828,7 +9828,7 @@ Car cette enfant candide et ce chef triomphant
 Est morte au premier bord de son premier partage.  
 
   
-Et l’autre en paradis n’est qu’une jeune enfant.  
+[p. 391] Et l’autre en paradis n’est qu’une jeune enfant.  
 Dieu n’a pas à choisir l’un ou l’autre apanage.  
 Car cette enfant fidèle et ce chef triomphant  
 Est morte au premier saint de son pèlerinage.  
@@ -9854,7 +9854,7 @@ Ainsi ce grand vainqueur et ce grand combattant
 Balayait en passant les graves renommées  
 
   
-Comme elle eût balayé le devant de sa porte.  
+[p. 392] Comme elle eût balayé le devant de sa porte.  
 Et nous ses serviteurs, nous autres les puissants,  
 Nous l’avons fait périr, nous l’avons faite morte  
 Comme Hérode fit morts trois cent mille Innocents.  
@@ -9880,7 +9880,7 @@ N’était qu’une humble enfant perdue en deux amours,
 L’amour de son pays parmi l’amour de Dieu.  
 
   
-Et ce grand général qui ramassait des villes  
+[p. 393] Et ce grand général qui ramassait des villes  
 Comme on gaule des noix avec un grand épieu  
 N’était dans la rumeur et des guerres civiles  
 Qu’une humble enfant perdue en son amour de Dieu.  
@@ -9906,7 +9906,7 @@ Quand ce grand général et ce chef triomphant
 Ressemblera sa troupe aux pieds de notre maître.  
 
   
-Et l’une est morte un soir, et le trois de janvier.  
+[p. 394] Et l’une est morte un soir, et le trois de janvier.  
 Tout un peuple assemblé la regardait mourir.  
 Le bourgeois, le manant, le pâtre et le bouvier  
 Pleuraient et se taisaient et la voyaient partir.  

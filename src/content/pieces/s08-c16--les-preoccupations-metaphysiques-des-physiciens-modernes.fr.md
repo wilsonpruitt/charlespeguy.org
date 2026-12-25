@@ -128,7 +128,7 @@ l'ensemble des nombres qui mesurent les temps — tels
 4 que à chaque nombre de l'un de ces ensembles correspond un nombre de l'autre.
 ne [Il est clair que les espaces pourraient être considérés
 
-::1 indépendamment des temps employés à les parcourir. A
+::1 [p. 8] indépendamment des temps employés à les parcourir. A
 
 CNE C'est ce qui se fait, par exemple, dans la science dite
 
@@ -161,7 +161,7 @@ Tes Deux tels ensembles de nombres constituent ce que
 nous appellerons une correspondance.
 Remarquons que la notion de correspondance implique: à
 
-À seulement que, un nombre étant donné dans l'un
+[p. 9] À seulement que, un nombre étant donné dans l'un
 des deux ensembles considérés, il existe dans l'autre
 ensemble un nombre qui lui correspond; elle n'implique
 nullement que ce second nombre est connu. S'il
@@ -190,7 +190,7 @@ deux termes du dernier couple connu. [Cette relation
 chaque couple est le tiers de son correspondant; ou
 1 encore, qu'il est la racine carrée de son correspondant;
 
-ou encore, qu'il est égal à son correspondant aug-
+[p. 10] ou encore, qu'il est égal à son correspondant aug-
 ï menté d'une certaine quantité invariable, ete. Cette
 relation pourra encore être une combinaison détermi-
 5 née de relations plus simples.]
@@ -219,7 +219,7 @@ si (autre exemple) entre la température d'une barre
 4 4 cette relation, à savoir que la longueur est égale à la
 2 température multipliée par un nombre invariable Qui
 
-Re. est le « coefficient de dilatation » du métal considéré,
+Re. [p. 11] est le « coefficient de dilatation » du métal considéré,
 ; soit et augmentée d'un autre nombre invariable!
 (qui est la longueur de la barre à o°, soit 1 mètre), si À
 cette relation persiste, il ne sera plus nécessaire, pour
@@ -247,7 +247,7 @@ que, justement dans les cas où on s'abstient de le véri- NE
 fier, les espaces cessent d'être proportionnels aux
 carrés des temps, c'est une chose qu'on ne prouvera ni
 
-4 jamais, pas plus qu'on ne réfutera Berkeley déclarant
+4 [p. 12] jamais, pas plus qu'on ne réfutera Berkeley déclarant
 5 que les choses cessent d'exister quand nous cessons de
 les percevoir; bannir ce doute et avoir foi, c'est préci-
 À sément faire acte de science, la foi étant proprement
@@ -280,7 +280,7 @@ vérité: « entre la masse d'un corps quelconque et son poidsilya
 proportionnalité » est d'un tout autre ordre que celle-ci: « entre
 Nr: a perpendicularité. » — Pourtant la différence est peu subtile. —
 
-We. 2° Supposons maintenant que la relation n'existe pas
+We. 2° [p. 13] Supposons maintenant que la relation n'existe pas
 1 entre et b,. (Ou bien que, existant entre et elle;
 à cesse d'exister pour un couple très proche (a,, b,) par Ne
 exemple, qui remplacerait alors (a,, b,) dans le discours
@@ -322,7 +322,7 @@ nous lenregistrions sans un sentiment de surprise et d'admiration.
 
 DE Julien Benda UNS »
 
-posant au premier.) On cherchera alors et on trouvera (nous avons dit que la mathématique enseigne
+[p. 14] posant au premier.) On cherchera alors et on trouvera (nous avons dit que la mathématique enseigne
 À le faire) une nouvelle relation telle qu'elle existe à la
 fois entre et b,, et b,, etc, et entre les deux
 termes du couple réfractaire, disons entre et b,. On
@@ -352,7 +352,7 @@ d'eux (entre le temps d'aujourd'hui, par exemple, et l'espace d'au-
 1 jourd'hui); ce qui a lieu entre les deux phénomènes, c'est la
 constance de la relation.
 
-M. Poincaré, importe: peu importe l'idée qu'on se fait, #5
+M. [p. 15] Poincaré, importe: peu importe l'idée qu'on se fait, #5
 suivant les époques, des choses entre lesquelles elles
 ont lieu. (1) Ré.
 
@@ -378,7 +378,7 @@ rapports nous sont connus, qu'importe si nous jugeons commode
 de remplacer une image par une autre. » (Science et Hypothèse,
 page
 
-logiques. [On prétendit même ensuite ramener ces correspondances logiques à un type unique, dit « équations
+[p. 16] logiques. [On prétendit même ensuite ramener ces correspondances logiques à un type unique, dit « équations
 de Lagrange ». Représenter tout phénomène naturel par
 un système d'équations de Lagrange concentra tous les
 efforts de la physique, parmi lesquels un des plus!
@@ -408,7 +408,7 @@ dances présentées par ces phénomènes, c'est que leur écart d'avec
 une certaine correspondance logique (dite « loi d'entropie a toujours lieu dans le même sens. Cest la célèbre « inégalité de
 Clausius ». ne
 
-même de ces phénomènes. (1) C'est dire, avec Fresnel,
+[p. 17] même de ces phénomènes. (1) C'est dire, avec Fresnel,
 que la nature ne se soucie pas de nos difficultés analy-:
 tiques, ou, avec Épicure, que les dieux ne se soucient:Af
 pas de la commodité des hommes. — On voit ici que,
@@ -500,7 +500,7 @@ catalogué.
 54 — delÉglise et de l'État, — fragments samedi
 
 111106
-Il s'est produit, au cours du dix-neuvième siècle, deux 4 à
+[p. 23] Il s'est produit, au cours du dix-neuvième siècle, deux 4 à
 faits dont on ne saurait s'exagérer la portée, au point
 de vue de l'histoire de la pensée humaine: d'une part,
 la science a prétendu rompre, d'une manière définitive,
@@ -517,7 +517,7 @@ cussion spéciale pour chacune des branches, eticijene
 veux m'occuper que de la physique, c'est-à-dire de la ne
 possibilité d'appliquer la mathématique à la connais- A
 
-Les conclusions sur lesquelles sont d'accord les
+[p. 24] Les conclusions sur lesquelles sont d'accord les
 ù savants contemporains ressemblent fort à la conclusion
 de Kant; mais il n'est pas douteux qu'elles ne viennent 1}
 pas de la lecture de la Critique. Ils ont trouvé qu'il est À
@@ -546,7 +546,7 @@ te (2) Cela n'est souvent vrai que théoriquement, parce que, la solue tion du p
 ne ce qui avait lieu, par exemple, dans les anciennes méthodes de la
 mécanique céleste. (Henri Poincaré, les méthodes nouvelles de la
 
-On ne devrait même pas dire que la science a pour,
+[p. 25] On ne devrait même pas dire que la science a pour,
 objet la connaissance des phénomènes, puisqu'elle porte
 seulement sur quelque chose placé entre les phéno- À
 mènes; mais voici en quel sens on peut cependant
@@ -593,7 +593,7 @@ Grecs appelaient du terme Te de phénomènes ». (Paul Tan- à
 nery, Recherches sur l'histoire de l'astronomie ancienne, page 10) Ni
 à PNEU
 
-elle n'avait cherché que la construction des tables nautiques. « Le but de la mécanique céleste, dit M. Poin-
+[p. 26] elle n'avait cherché que la construction des tables nautiques. « Le but de la mécanique céleste, dit M. Poin-
 
 à caré, (1) n'est pas atteint quand on a calculé des éphémérides plus ou moins approchées sans pouvoir se
 rendre compte du degré d'approximation obtenu. Si
@@ -641,7 +641,7 @@ primitives; Poisson a seulement prouvé qu'elles repassent indéfiniment très p
 
 que les corps ne sauraient se choquer (pages 140-141).
 
-grands efforts pour établir l'existence de la stabilité. On *. à à
+[p. 27] grands efforts pour établir l'existence de la stabilité. On *. à à
 cherche ainsi à découvrir sur l'ensemble de toutes les pet
 trajectoires compatibles avec la loi newtonienne, une
 propriété générale qui aurait une certaine analogie
@@ -666,7 +666,7 @@ pour les besoins de la pratique. Aïnsi la science, bien
 loin de connaître les lois générales du monde, se borne- La
 rait à de bonnes recettes un peu plus perfectionnées
 seulement que celles de l'ancien empirisme. Il nous faut a
-examiner de près comment ce scepticisme s'est pro-
+examiner de près comment ce scepticisme s'est [p. 28] pro-
 
 La science avait reçu de la philosophie de la nature
 À un grand nombre d'hypothèses sur la constitution des À
@@ -692,7 +692,7 @@ que rencontre la théorie de la science moderne. Il y a résuméet FN:
 ù concentré les idées qu'il avait exposées dans plusieurs préfaces à
 ses cours de physique mathématique.
 
-les savants qui sont venus après Helmholtz sont arrivés
+[p. 29] les savants qui sont venus après Helmholtz sont arrivés
 
 aux mêmes équations, en partant de points de départ:
 
@@ -739,7 +739,7 @@ mathématiques ne sauraient se développer si elles n'avaient pour 1110
 soutiens des systèmes d'images qui opèrent, d'une manière inconm
 . sciente, chez le géomètre et qui en font un artiste. 2 (rie
 
-hypothèses; maintenant on n'en attache aucune. Lord
+[p. 30] hypothèses; maintenant on n'en attache aucune. Lord
 Kelvin (qui cependant croit à la possibilité de connaître
 la matière) a imaginé, pour rendre compte de l'élasticité
 de l'éther, des combinaisons mécaniques extraordinaires, comprenant des gyroscopes. (1) Maxwell suppose
@@ -765,7 +765,7 @@ bonnes, c'est l'essentiel, puisque c'est au moyen de ces
 È (2) Poincaré, Optique et électricité, tome page 61 et page
 (3) Poincaré, la Science et l'hypothèse, page
 
-à entre les objets réels, [c'est-à-dire] la seule réalité que
+[p. 31] à entre les objets réels, [c'est-à-dire] la seule réalité que
 nous puissions atteindre ». (1)
 Les images au moyen desquelles nous nous représen-
 ; tons la réalité, sont choisies en raison de leur simplicité::
@@ -789,7 +789,7 @@ D'après lui c'est nous qui avons conféré aux lois fondamentales leur certitud
 conventions; mais ces conventions ne sont pas arbitraires; « elles le seraient si on perdait de vue les
 
 il: Georges Sorel
-expériences qui ont conduit les fondateurs de la science …
+[p. 32] expériences qui ont conduit les fondateurs de la science …
 à les adopter et qui, si imparfaites qu'elles soient, suf-
 ; fisent pour les justifier ». (1) On ne peut pas dire que:
 ; l'expérience ait jamais prouvé la parfaite exactitude des
@@ -816,7 +816,7 @@ a passé la science; on n'a cessé de les remanier, en vue
 de leur donner des énoncés en rapport avec les besoins a
 : nouveaux. La thèse de M. Poincaré revient à dire que
 
-4 la science est parvenue à s'ajuster convenablement à
+4 [p. 33] la science est parvenue à s'ajuster convenablement à
 l'expérience de manière à éviter les erreurs persistantes.
 
 ; L'expérience ne prouve pas que les principes de la mécanique sont vrais, mais elle ne prouve pas non plus \?4
@@ -852,7 +852,7 @@ que les sphères de verre de Ptolémée et on irait
 , ainsi accumulant les complications jusqu'à ce que le à
 Copernic attendu les balaye toutes d'un seul coup en
 
-disant: Il est bien plus simple d'admettre que la terre
+[p. 34] disant: Il est bien plus simple d'admettre que la terre
 tourne. » ;
 Grâce à M. Poincaré, il ne sera plus permis de dire
 que la chose la plus admirable que présente la science, À
@@ -863,7 +863,7 @@ que la chose la plus admirable que présente la science, À
 ï fragile et il ne me paraît pas inutile de revenir une fois
 de plus sur les questions qu'il a traitées.
 
-Je crois que pour résoudre les difficultés que présente
+[p. 35] Je crois que pour résoudre les difficultés que présente
 
 la philosophie des sciences, il ne faut pas examiner les Ni
 
@@ -895,7 +895,7 @@ seraient ces images dont parle M. Poincaré et qui
 À servent à aider les mathématiciens; avant de tomber
 au rang de fossiles ou de figures du langage, elles ont été à
 
-la chair de la science. Auguste Comte avait jadis décrété
+[p. 36] la chair de la science. Auguste Comte avait jadis décrété
 qu'il fallait se garder des hypothèses et prétendu que À
 4 leur emploi appartenait aux âges théologique et métaPi physique; tout progrès eût été arrêté si ses contemporains l'avaient pris au sérieux, (1) car jamais on ne vit
 homme fermant les yeux avec plus d'entêtement sur les
@@ -932,7 +932,7 @@ maintenant que par M. Brunetière (Reoue des Deux Mondes, premier
 décembre 1896 : Souvenirs, académiques).
 (2) Auguste Comte, Cours de philosophie positive (édition Littré),
 
-du fluide calorique, dont la réalité paraissait évidente
+[p. 37] du fluide calorique, dont la réalité paraissait évidente
 on pensait qu'une science plus avancée expliquerait les
 exceptions apparentes. C'est en 1842 et 1843 que Mayer Ne
 
@@ -975,7 +975,7 @@ sur les parois une pression par leur percussion. (2
 À Conférez un article de lui dans la Revue générale des Sciences du a
 à 30 juillet 1894 sur les difficultés que présente le postulat de Maxwell.
 
-rien dans l'enseigmement, occupe une place considérable
+[p. 38] rien dans l'enseigmement, occupe une place considérable
 dans l'histoire; il paraît certain qu'elle détermina la!
 vocation de Clausius et cela seul suffirait pour la sauver
 
@@ -1028,7 +1028,7 @@ avec celui de Mayer; mais personne prit garde, parce qu'il
 
 n'avait pas pour appui une représentation mécanique. 1°"
 
-encore faire dériver des représentations mécaniques.
+[p. 39] encore faire dériver des représentations mécaniques.
 
 Le principe de Carnot lui semblait boiteux et il fit de
 grands efforts pour lui trouver une explication; en
@@ -1064,7 +1064,7 @@ la réalité devient obscur.
 namique, chapitre XVII) de:
 6) Poincaré, la Science et l'hypothèse, page 155. R!:
 
-La mécanique rationnelle conserve encore beaucoup
+[p. 40] La mécanique rationnelle conserve encore beaucoup
 
 É des traces de ses origines, c'est-à-dire des hypothèses
 qui ont servi à la construire au dix-septième siècle. Il y
@@ -1102,7 +1102,7 @@ que renferme le corps (Exposition du système du monde, page 198)..
 Les points matériels ne sont pas autre chose que les centres de
 gravité des atomes.
 
-mouvements et raisonner sur des forces analogues à la
+[p. 41] mouvements et raisonner sur des forces analogues à la
 pesanteur. Les corps électrisés s'attirent ou se repoussent; il faut donc qu'il y ait des masses électriques: à
 attractives ou des masses répulsives; les fluides fictifs
 
@@ -1141,7 +1141,7 @@ forces centrales pouvaient être remplacées par des systèmes articulés. (1) N
 
 voir les hypothèses d'une manière nouvelle et bien plus à
 
-4 déterminée qu''autrefois: elles auraient pour but de
+4 [p. 42] déterminée qu''autrefois: elles auraient pour but de
 remplacer la nature par des combinaisons analogues à
 |. celles que nous employons dans nos appareils. C'est
 cette idée qu'il faudrait approfondir, pour comprendre
@@ -1150,7 +1150,7 @@ science; mais avant de faire cette recherche, nous
 devons encore signaler un service éminent qu'elles
 1 rendent à la science, d'où les géomètres actuels vouLe: draient les exclure.
 
-À Les hypothèses présentent quelque chose de paradoxal: il est, de plus en plus, évident qu'elles sont tout A
+[p. 43] À Les hypothèses présentent quelque chose de paradoxal: il est, de plus en plus, évident qu'elles sont tout A
 à fait artificielles et que les atomes n'expliquent un:°08
 phénomène qu'à la condition qu'on leur aït tout d'abord
 attribué des propriétés propres à donner cette explication; (1) — et cependant l'histoire de la science nous
@@ -1173,7 +1173,7 @@ que l'on ne tarderait pas à découvrir le mécanisme qui est caché Den.
 sous la loi d'attraction newtonienne. (Annuaire du Bureau des “#41
 longitudes pour l'an 1896, 35}
 
-Il est douteux qu'avant le dix-sepiième siècle on eût
+[p. 44] Il est douteux qu'avant le dix-sepiième siècle on eût
 ï l'idée parfaitement claire de lois Ciernelles et immuables;
 les philosophes avaient toujours eu quelques hésitations
 et ils s'arrangeaient pour pouvoir introduire un peu
@@ -1202,7 +1202,7 @@ distance, aurait suivi une évolution opposée et serait
 à maintenant le seul à considérer. Ainsi la- formule de “10
 É (1) Faye, Sur l'origine du monde, page 202. Hat!
 
-Newton ne serait que l'aboutissant d'une longue série
+[p. 45] Newton ne serait que l'aboutissant d'une longue série
 
 de transformations; l'auteur ne nous dit pas ce qui se
 passera dans un avenir lointain.
@@ -1235,7 +1235,7 @@ d'une manière bien satisfaisante.
 
 Nous sommes habitués à regarder les lois des petits
 
-mouvements comme étant particulièrement exactes,
+[p. 46] mouvements comme étant particulièrement exactes,
 parce qu'elles expliquent fort bien les phénomènes
 acoustiques; chaque fois que l'on fonde une théorie
 physique sur la considération de tels mouvements,
@@ -1267,7 +1267,7 @@ appliquer ici les théorèmes généraux de la mécanique
 rationnelle: « On allègue le principe des forces vives,
 1 1 dit J. Bertrand, (2) et l'on passe outre la conviction À
 
-est devenue tellement forte que certaines personnes
+[p. 47] est devenue tellement forte que certaines personnes
 « traitent volontiers d'ignorants ceux que de sérieuses
 études conduisent à faire des réserves ». ven
 À Les hypothèses modernes présentent, en définitive,
@@ -1280,7 +1280,7 @@ pose toujours que l'on peut appliquer les formules
 4 et on transporte à la physique l'idée d'absolu qui appar-
 f. tient aux mouvements de la mécanique rationnelle. 1 1708
 
-L'examen des hypothèses nous amène toujours à
+[p. 48] L'examen des hypothèses nous amène toujours à
 à considérer, à la place de la réalité, des appareils
 A construits par l'homme et fonctionnant comme ceux que
 nous employons journellement; pour aller jusqu'au bout
@@ -1300,7 +1300,7 @@ Eh: à Paie:
 
 fait secondaire, en sorte qu'on ait cru qu'il n'y avait
 
-aucune différence essentielle entre l'expérimentation et
+[p. 49] aucune différence essentielle entre l'expérimentation et
 l'observation.
 Cest Claude Bernard qui a été, de notre temps, (2)
 le grand théoricien de la méthode expérimentale; voici PES
@@ -1331,7 +1331,7 @@ sont les plus propres à mettre en évidence la marche des phénomènes observé
 À page 44. Conférez page 37 et pages 57-62 sur l'idée expérimentale.
 RENNES «
 
-L'expérience n'est au fond qu'une observation provoquée dans un but quelconque. On sera seulement forcé “4
+[p. 50] L'expérience n'est au fond qu'une observation provoquée dans un but quelconque. On sera seulement forcé “4
 3 de recourir à l'expérimentation quand lobservation que
 Pon doit provoquer n'existe pas toute préparée dans la
 nature. »
@@ -1364,7 +1364,7 @@ d'une certaine façon, l'emploi d'un réactif au lieu d'un autre, +10
 É qui sont si souvent ignorés et méprisés par les faux savants qui
 s'intitulent généralisateurs. » (Claude Bernard, Loc. cit., pages 27-28) il
 
-Dans les deux cas, nous voyons triompher l'art du; ne
+[p. 51] Dans les deux cas, nous voyons triompher l'art du; ne
 constructeur qui sait établir des outils fonctionnant
 avec la perfection des figures que considère la cinématique. L'habileté de l'opérateur ne joue plus un rôle
 prépondérant, comme cela avait lieu au temps où il fallait expérimenter avec des instruments rudimen- \9
@@ -1391,7 +1391,7 @@ quand on sut tailler des appareils suivant des principes
 1 (1) Le très ancien laboratoire a été souvent caractérisé par ce
 riences.
 
-géométriques. Lorsque nous voyons aujourd'hui un
+[p. 52] géométriques. Lorsque nous voyons aujourd'hui un
 homme travailler avec un outillage primitif, nous com- A
 prenons que son corps, la pièce qu'il tient à la main et
 son instrument forment une machine. (1)
@@ -1419,7 +1419,7 @@ hasards et dans lesquels une certaine partie de la
 4 nature est englobée. » La machine, elle aussi, comprend
 (1) Reuleaux prend comme exemple un rémouleur qui fait tourner! À
 È sa meule avec son pied; il montre comment on peut analyser ce
-mécanisme et le noter dans sa nomenclature. (Cinématique, traun corps englobé dans sa combinaison de mouvements; A
+mécanisme et le noter dans sa nomenclature. (Cinématique, [p. 53] traun corps englobé dans sa combinaison de mouvements; A
 c'est ce corps que Reuleaux appelle la pièce d'œuvre; (1)
 quelquefois l'outil façonne cette pièce et la force à
 prendre avec lui une relation géométrique (exemple:
@@ -1443,7 +1443,7 @@ par suite de l'admiration qu'il éprouvait pour l'astronomie.
 instruments astronomiques avec les machines; nous ne
 associons, en effet, l'idée de machine avec celle de
 grosses forces et de changements de forme qui ne
-s'opèrent qu'en triomphant des résistances; mais Reuleaux fait observer (1) que c'est là une mauvaise appréciation des choses et que le théodolithe employé pour "1
+s'opèrent qu'en triomphant des résistances; mais Reuleaux [p. 54] fait observer (1) que c'est là une mauvaise appréciation des choses et que le théodolithe employé pour "1
 
 lever des plans est une machine. Dans l'appareil astronomique la main intervient pour forcer la lunette à se
 
@@ -1494,7 +1494,7 @@ forces naturelles. » (Loc. cit., pages 934-236, page 256) Cette On
 
 4 remarque a une grande importance pour Fhistoire. à
 
-1 destinés à l'observation du ciel et les artisans ont a.
+1 [p. 55] destinés à l'observation du ciel et les artisans ont a.
 longtemps construit, avec beaucoup de luxe, ces appa- ne
 4 reils. Les artistes grecs étaient persuadés que la perfec
 4 tion la plus minutieuse des détails étaient un élément "YU
@@ -1507,7 +1507,7 @@ assez adroïits pour résoudre le problème pratique qui
 leur était proposé. C'est donc sur l'industrie d'art que se “ii
 fonda tout d'abord la science. 4040
 
-Le constructeur moderne s'efforce de disposer les
+[p. 56] Le constructeur moderne s'efforce de disposer les
 appareils de telle sorte qu'il puisse raisonner sur eux
 comme fait le théoricien; les dispositifs qu'étudie la mécanique rationnelle ne ressemblent guère à ce que nous
 voyons dans la nature (solides invariables glissant les ‘#4
@@ -1525,7 +1525,7 @@ mécanique rationnelle, dans lesquels se trouve introduite la pièce d'œuvre; l
 4 analogue à celles qui régissent les mouvements d'un
 ; mécanisme théorique. S'ils réussissent à trouver une
 
-telle loi, ce n'est jamais que par approximation, et sal
+[p. 57] telle loi, ce n'est jamais que par approximation, et sal
 
 Ï parce qu'ils ont substitué un corps fictif au corps réel;
 — et ce corps fictif est choisi de manière à ce que ses
@@ -1571,7 +1571,7 @@ et une loi approchée et toujours revisable (Loc. cit., page 166). #02
 
 Il serait plus exact de dire que tous les termes réels ont été remplacés par des termes fictifs.
 
-expérimentaux; mais il me semble que les anciens
+[p. 58] expérimentaux; mais il me semble que les anciens
 avaient déjà eu le sentiment de cette homogénéité, car
 ils combinèrent leurs hypothèses astronomiques de
 manière à les rendre semblables à leur outillage expérimental. (1) La théorie cinétique des gazblessenoshabitudes actuelles d'esprit parce qu'elle n'offre aucune
@@ -1604,7 +1604,7 @@ mique du point; cette réforme a été proposée (Picard, Quelques:
 réflexions sur la mécanique, page 14); mais elle paraît présenter de À #8
 CAN bien grandes difficultés pédagogiques. +240
 
-(4 construire une nature artificielle (si on peut employer
+(4 [p. 59] construire une nature artificielle (si on peut employer
 ce terme) à la place de la nature naturelle, en imitant
 les combinaisons qui entrent dans les mécanismes
 expérimentaux. L'histoire nous apprend que l'on peut …
@@ -1632,7 +1632,7 @@ chaque question à des procédés particuliers qui,le plus
 longtemps les efforts faits en vue de la création de la machine à
 coudre sont restés infructueux, parce qu'on s'obstinait à reproM, duire la couture à la main; mais à partir du jour où l'on se fut
 
-De. L'expérimentation étant une application des meil154
+De. [p. 60] L'expérimentation étant une application des meil154
 14 leures méthodes de la mécanique et les hypothèses étant
 14 construites en vue de remplacer les corps naturels par
 En des mécanismes, il faut considérer qu'une hypothèse
@@ -1666,7 +1666,7 @@ pas à passer dans le domaine de la pratique. Le laminoir, dontle
 moulins dans lesquels on avait cherché à imiter les fonctions des
 dents de l'homme ont eu un insuccès complet. » ‘un
 
-, était en état de former toutes ces définitions. Dans la
+, [p. 61] était en état de former toutes ces définitions. Dans la
 réalité il fallait se contenter d'approximations, bien que ni.
 ; certaines parties de la science fussent parvenues à un
 état à peu près définitif, cet état définitif était regardé ‘hs
@@ -1699,7 +1699,7 @@ rature. La science du dix-septième siècle supposait le monde infini
 et éternel; les évolutionnistes modernes ne se sont pas encore;7
 Ait bien rendu compte de Pétat de la question.,
 
-nique misérable du dix-septième siècle, plus aussi nous
+[p. 62] nique misérable du dix-septième siècle, plus aussi nous
 avons acquis le sentiment de notre ignorance; nos pères
 avaient, au contraire, un sentiment singulier de leur
 savoir et il leur semblait que le domaine de l'inconnu
@@ -1738,7 +1738,7 @@ dépendraient de l'outillage expérimental employé, alors
 qu'on admet toujours le contraire. Maïs sur quoi se
 ê chez Condorcet.
 
-4.. fonde-t-on pour admettre l'indépendance qui existerait
+4.. [p. 63] fonde-t-on pour admettre l'indépendance qui existerait
 entre les lois et le mécanisme expérimental? Sur le
 postulat parfaitement faux de l'identité de la science et
 de la nature.
@@ -1771,7 +1771,7 @@ Te à des types généraux qu'on n'aurait jamais soupçonné leur être
 apparentés. On en trouve un exemple des plus singuliers dans
 4 une machine à vapeur rotative de Galloway (Loc. cit., pages 443-444).
 
-. qu'elle ne soit pas atteinte par de grands progrès À
+. [p. 64] qu'elle ne soit pas atteinte par de grands progrès À
 apportés dans la construction. Le plus souvent la loi
 : ancienne devient, une simplification d'une formule plus
 compliquée, comme l'ancien mécanisme est une simpli- À
@@ -1795,7 +1795,7 @@ science et ne pas être des lois de la nature.
 pet A.
 à. L'LONS
 
-La mécanique rationnelle sait fort bien qu'elle ne
+[p. 65] La mécanique rationnelle sait fort bien qu'elle ne
 saurait identifier ses résultats avec les faits; depuis 01008
 longtemps on a pris l'habitude de distinguer entre
 
@@ -1821,7 +1821,7 @@ Mur 11e
 ‘ii manient d'une manière plus ou moins adroite. Il RAA à
 semble, au premier abord, qu'une manière de procéder
 
-si barbare ne devrait pas conduire à des résultats bien
+[p. 66] si barbare ne devrait pas conduire à des résultats bien
 satisfaisants, et cependant la mécanique appliquée parvient à résoudre des questions qui provoquent l'admira- …
 tion universelle; comment y parvient-elle? ne
 Les problèmes que se pose le constructeur ne res- à
@@ -1849,7 +1849,7 @@ Ainsi il est possible de construire des machines excel-
 paquebot réalise un progrès aux essais sur le programme donné
 4 au constructeur. Les vitesses vont ainsi toujours en Me
 
-lentes sans posséder des données physiques exactes et ne
+[p. 67] lentes sans posséder des données physiques exactes et ne
 à. sans avoir à résoudre des équations analogues à celles
 À de la mécanique céleste. Lorsque l'on dit qu'une telle
 science sert à prévoir, il faut entendre le terme prévoir
@@ -1888,7 +1888,7 @@ me semblent pouvoir se traduire dans cette formule:
 À plus fôrte, les inégalités que présente celui-ci par rapport à sa
 valeur moyenne et de le rapprocher ainsi d'une vraie force. de
 
-passives. » La nature ne saurait donc se ramener à la
+[p. 68] passives. » La nature ne saurait donc se ramener à la
 science.
 La mécanique céleste a pu se constituer jusqu'ici sans
 tenir compte des résistances que le milieu interplanétaire peut opposer aux astres; on à cependant cru
@@ -1917,7 +1917,7 @@ qui se présentent en complet accord avec la mécanique
 rationnelle. La résistance diminue l'amplitude des oscillations et le son s'atténue peu à peu; mais l'amplitude
 (x) Annuaire du Bureau des longitudes pour l'année 1898,
 
-à ne joue aucun rôle dans l'acoustique qui s'occupe seule «
+[p. 69] à ne joue aucun rôle dans l'acoustique qui s'occupe seule «
 ment de la hauteur du son et celle-ci dépend seulement ( À
 de la durée des oscillations. En étudiant le mouvement
 des pendules dans l'air, on a trouvé que la durée des
@@ -1953,7 +1953,7 @@ portée de cette conclusion: elle doit être entendue dans
 
 à ce sens que les phénomènes irréversibles (dont le frot-
 
-2 tement est le type) ne comportent pas de lois, mais seu
+2 [p. 70] tement est le type) ne comportent pas de lois, mais seu
 : lement des limites, comme la pratique des constructeurs
 nous avait déjà conduits à le supposer: cette coïncidence
 des conclusions tirées de l'industrie et de la plus grande
@@ -1981,7 +1981,7 @@ Fe, ainsi des contacts plus ou moins parfaits entre la science,
 celles que donnent les corps naturels.; 2100
 
 14008
-E. L'embarras des physiciens modernes provient de ce Au
+E. [p. 71] L'embarras des physiciens modernes provient de ce Au
 ï. qu'ils n'osent pas généralement s'avouer à eux-mêmes,
 Lil d'une manière bien explicite, que la science et'la nature ne
 forment deux mondes séparés par les phénomènes irré-
@@ -2009,7 +2009,7 @@ possible: s'il en était autrement la nature ressemblerait à un être
 sur une partie détruisit l'harmonie de l'ensemble et aboutit à une se
 15 connaissance de l'être malade.; 4 »
 
-construction artificielle c'est créer le repos absolu et
+[p. 72] construction artificielle c'est créer le repos absolu et
 à mouvement absolu.
 ki: Ce sont les principes du déterminisme qui se trouvent,
 : surtout éclaircis par cette doctrine de la science; je”
@@ -2038,7 +2038,7 @@ Jusqu'à ces derniers temps les savants ne se sont pas
 113 cependant évident que cela n'est vrai que d'une manière
 ‘#4; très grossière pour les êtres vivants, et que la durée
 
-est pour eux organisée tout autrement que dans les
+[p. 73] est pour eux organisée tout autrement que dans les
 phénomènes astronomiques. Mais on doit aller plus loin
 encore et se demander si, déjà, en chimie la durée est
 du type astronomique. (1)
@@ -2064,7 +2064,7 @@ savants à mieux mettre en lumière les principes de la
 science.
 (1) Revue de Métaphysique et de Morale, novembre 1903, page
 
-L'article que l'on vient de lire avait été publié pour
+[p. 75] L'article que l'on vient de lire avait été publié pour
 la première fois dans la Revue de Métaphysique et de
 Morale. M. Sorel a relu les épreuves de ce cahier. Les
 À autres articles de M. Sorel publiés dans la méme Revue
@@ -2107,7 +2107,7 @@ nouvelle philosophie. Il me semble qu'il n'y parvientqu'en
 prêtant parfois à son adversaire des exagérations qui ne
 
 Georges Sorel de
-Ke: mais que l'on peut seulement inférer d'une terminologie
+Ke: [p. 78] mais que l'on peut seulement inférer d'une terminologie
 défectueuse employée par ce philosophe.
 Les deux premières parties du livre sont traitées dans
 l'esprit de M. Le Roy, puisqu'elles tendent à démontrer
@@ -2143,7 +2143,7 @@ que Rowland a montré qu'une charge électrique en mouve-
 Pie ment équivaut à un courant; (page 185) il semblait que …
 “0 l'égalité d'action et de réaction fût presque une nécessité de À
 
-bon sens; mais elle ne semble plus compatible avec les SA
+[p. 79] bon sens; mais elle ne semble plus compatible avec les SA
 nouvelles théories électriques; (pages 190-194) enfin il n'y a
 11 pas jusqu'à la permanence de la matière qui ne soit devenue ‘LS
 10 douteuse; les masses seraient influencées par le fait d'une
@@ -2183,7 +2183,7 @@ tant de contradictions. Je suis persuadé que la science doit
 pur moins une fois sur trois quand ils abordent des terres nouvelles; quand ils ne se trompent pas complètement, ils LA
 voient les choses sous un aspect qui ne sera pas celui qu'on. 60)
 
-1 leur reconnaîtra plus tard; toute exploration a débuté par
+1 [p. 80] leur reconnaîtra plus tard; toute exploration a débuté par
 une description de monstres que n'ont pas retrouvés les. \"4
 voyageurs ultérieurs. Je crois donc qu'il serait bon de faire
 M. porter le scepticisme un peu plus sur les découvertes des
@@ -2218,7 +2218,7 @@ ni quelque chose qui n'est ni la nature, ni le discours parfait,
 de la recherche scientifique? Ce quelque chose est le méca- a ét:
 2 (1) Dans un article intitulé: Ancienne et Nouvelle Métaphysique.
 
-nisme qui revêt trois formes: dans les arts usuels, dans
+[p. 81] nisme qui revêt trois formes: dans les arts usuels, dans
 ; l'expérience de laboratoire, dans les hypothèses modernes.
 Il me semble qu'il y aurait moyen de résoudre bien des
 difficultés en entrant dans cette voie.
@@ -2235,7 +2235,7 @@ science et le monde.
 Approximation qui est d'autant plus grande qu'il entre moins
 de la nature dans nos appareils; les sciences ne s'appliquant rigoureusement qu'aux mécanismes entièrement créés par nous.
 
-Le compte rendu que l'on vient de lire est emprunté
+[p. 83] Le compte rendu que l'on vient de lire est emprunté
 ; à la Revue générale de Bibliographie française, numéro
 . du 25 octobre 1905, devenue la Revue générale de
 Critique et de Bibliographie; paraissant tous les mois;
@@ -2254,7 +2254,7 @@ pages. (Épuisé)
 1901 Essai sur l'Église et l'État. 63 pages, 2 francs
 
 seizième cahier de la huitième série
-1906 Le système historique de Renan.
+1906 [p. 84] Le système historique de Renan.
 1903 Saggi critica del marxismo (traduction et pré- Mer.
 1906 Insegnamenti sociali della economia contemporanea (traduction et préface de M. V. Racca).
 

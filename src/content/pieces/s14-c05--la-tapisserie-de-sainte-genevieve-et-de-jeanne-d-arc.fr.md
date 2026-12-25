@@ -86,7 +86,7 @@ TROISIÈME JOUR POUR LE DIMANCHE 5 JANVIER 1913
 
 ‌
 
-Elle avait jusqu’au fond du plus secret hameau  
+[p. 35] Elle avait jusqu’au fond du plus secret hameau  
 La réputation dans toute Seine et Oise  
 Que jamais ni le loup ni le chercheur de noise  
 N’avaient pu lui ravir le plus chétif agneau.  
@@ -97,7 +97,7 @@ Qu’assise au pied du saule et du même bouleau
 Nul n’avait pu jouer cette humble villageoise.
 
   
-Sainte qui rameniez tous les soirs au bercail  
+[p. 36] Sainte qui rameniez tous les soirs au bercail  
 Le troupeau tout entier, diligente bergère,  
 Quand le monde et Paris viendront à fin de bail  
   
@@ -109,11 +109,11 @@ Le troupeau tout entier à la droite du père.
 
 ‌
 
-QUATRIÈME JOUR POUR LE LUNDI 6 JANVIER 1913 JOUR DES ROIS CINQ CENT UNIÈME ANNIVERSAIRE DE LA NAISSANCE DE JEANNE D’ARC
+QUATRIÈME JOUR POUR LE LUNDI 6 JANVIER 1913 [p. 39] JOUR DES ROIS CINQ CENT UNIÈME ANNIVERSAIRE DE LA NAISSANCE DE JEANNE D’ARC
 
 ‌
 
-Comme la vieille aïeule au plus fort de son âge  
+[p. 41] Comme la vieille aïeule au plus fort de son âge  
 Se réjouit de voir le tendre nourrisson,  
 L’enfant à la mamelle et le dernier besson  
 Recommencer la vie ainsi qu’un héritage ;  
@@ -124,7 +124,7 @@ Le plus hardi chanteur au temps de la chanson
 Qu’on aura jamais vu dans cet humble village :
 
   
-Telle la vieille sainte éternellement sage  
+[p. 42] Telle la vieille sainte éternellement sage  
 Connut ce qui serait l’honneur de sa maison  
 Quand elle vit venir, habillée en garçon,  
   
@@ -142,7 +142,7 @@ CINQUIÈME JOUR POUR LE MARDI 7 JANVIER 1913
 
 a pis ; : FRERES ‌
 
-Comme la vieille aïeule au fin fond de son âge  
+[p. 47] Comme la vieille aïeule au fin fond de son âge  
 Se plaît à regarder sa plus arrière fille,  
 Naissante à l’autre bout de la longue famille,  
 Recommencer la vie ainsi qu’un héritage ;  
@@ -153,7 +153,7 @@ Le plus preste fuseau, la plus savante aiguille
 Qu’on aura jamais vu dans ce simple village :
 
   
-Telle la vieille sainte éternellement sage,  
+[p. 48] Telle la vieille sainte éternellement sage,  
 Du bord de la montagne et de la double berge  
 Regardait s’avancer dans tout son équipage,  
   
@@ -163,11 +163,11 @@ La fille la plus sainte après la sainte Vierge.
 
 ‌
 
-SIXIÈME JOUR POUR LE MERCREDI 8 JANVIER 1913
+[p. 51] SIXIÈME JOUR POUR LE MERCREDI 8 JANVIER 1913
 
 ‌
 
-Comme Dieu ne fait rien que par miséricordes,  
+[p. 53] Comme Dieu ne fait rien que par miséricordes,  
 Il fallut qu’elle vît le royaume en lambeaux,  
 Et sa filleule ville embrasée aux flambeaux,  
 Et ravagée aux mains des plus sinistres hordes ;  
@@ -178,7 +178,7 @@ Et cent mille Innocents exposés aux corbeaux,
 Et les pendus tirant la langue au bout des cordes :
 
   
-Pour qu’elle vît fleurir la plus grande merveille  
+[p. 54] Pour qu’elle vît fleurir la plus grande merveille  
 Que jamais Dieu le père en sa simplicité  
 Aux jardins de sa grâce et de sa volonté  
 Ait fait jaillir par force et par nécessité ;  
@@ -196,11 +196,11 @@ La fille de Lorraine à nulle autre pareille.
 
 ‌
 
-SEPTIÈME JOUR POUR LE JEUDI 9 JANVIER 1913
+[p. 57] SEPTIÈME JOUR POUR LE JEUDI 9 JANVIER 1913
 
 ‌
 
-Comme Dieu ne fait rien que par simple bergère,  
+[p. 59] Comme Dieu ne fait rien que par simple bergère,  
 Il fallut qu’elle vît la discorde civile  
 Secouer son flambeau sur les toits de la ville  
 Et joindre sa fureur à la guerre étrangère ;  
@@ -211,7 +211,7 @@ Et de la halle au blé jusqu’à l’hôtel de ville
 Refluer le hoquet de l’odieuse mégère :
 
   
-Pour qu’elle vît venir merveilleuse et légère,  
+[p. 60] Pour qu’elle vît venir merveilleuse et légère,  
 Par les chemins de ronce et de frêle fougère,  
 Pliant ses beaux drapeaux comme une humble lingère ;  
   
@@ -221,11 +221,11 @@ Vers l’antique vaisseau la jeune passagère.
 
 ‌
 
-HUITIÈME JOUR POUR LE VENDREDI 10 JANVIER 1913
+[p. 63] HUITIÈME JOUR POUR LE VENDREDI 10 JANVIER 1913
 
 ‌
 
-Comme Dieu ne fait rien que par pauvre misère,  
+[p. 65] Comme Dieu ne fait rien que par pauvre misère,  
 Il fallut qu’elle vît sa ville endolorie,  
 Et les peuples foulés et sa race flétrie,  
 L’émeute suppurant comme un secret ulcère ;  
@@ -236,7 +236,7 @@ Et la source de grâce apparemment tarie,
 Et l’enfant et la femme aux mains du garnisaire :
 
   
-Pour qu’elle vît venir sur un cheval de guerre,  
+[p. 66] Pour qu’elle vît venir sur un cheval de guerre,  
 Conduisant tout un peuple au nom du Notre Père,  
 Seule devant sa garde et sa gendarmerie ;  
   
@@ -265,7 +265,7 @@ Et les pleurs et le sang dans sa barbe meurtrie,
 Et l’injure et l’outrage en sa propre patrie ;
 
   
-Ravaudant ses drapeaux comme une roturière,  
+[p. 67] Ravaudant ses drapeaux comme une roturière,  
 Les mettant à sécher sur le front de bandière,  
 Les donnant à garder à quelque vivandière ;  
   
@@ -294,7 +294,7 @@ C’est d’être un vagabond couchant sans feu ni lieu,
 Et les trois croix debout et la sienne au milieu ;
 
   
-Les armes de Jésus c’est cette pillerie  
+[p. 68] Les armes de Jésus c’est cette pillerie  
 De son pauvre troupeau, c’est cette loterie  
 De son pauvre trousseau qu’un soldat s’approprie ;  
   
@@ -323,7 +323,7 @@ Pierre et le chant du coq voilà sa seigneurie,
 Voilà sa lieutenance et capitainerie ;
 
   
-Le lavement de mains et la forfanterie  
+[p. 69] Le lavement de mains et la forfanterie  
 De ce garde des sceaux et la plaisanterie  
 De ces beaux damoiseaux et la galanterie  
   
@@ -352,7 +352,7 @@ Et par atermoiement et par grivèlerie
 S’est juré d’absorber et la Beauce et la Brie ;
 
   
-Les saints ont sur la tête un très léger cerceau  
+[p. 70] Les saints ont sur la tête un très léger cerceau  
 Pour bien voir que c’est eux, une sorte d’arceau  
 Ouvre le paradis, Jésus dans son berceau  
   
@@ -381,7 +381,7 @@ C’est la fleur de son sang sur la blanche aubépine,
 Et les fleurs de ses pleurs sur la rouge églantine ;
 
   
-La perle qui descend sur sa joue attendrie,  
+[p. 71] La perle qui descend sur sa joue attendrie,  
 Et la perle qu’il boit sur sa lèvre appauvrie,  
 Voilà ses beaux cristaux et sa joaillerie ;  
   
@@ -410,7 +410,7 @@ Et c’est le moraliste et son infirmerie,
 Et la haute éloquence et sa pâtisserie ;
 
   
-Les armes de Jésus c’est la peine de l’homme,  
+[p. 72] Les armes de Jésus c’est la peine de l’homme,  
 C’est le chemin qui mène et qui ramène à Rome,  
 C’est la main qui le frappe et le poing qui l’assomme ;  
   
@@ -439,7 +439,7 @@ Un document secret dans quelque hôtellerie,
 Les armes de Satan c’est toute diablerie ;
 
   
-Les armes de Jésus c’est la croix de Lorraine,  
+[p. 73] Les armes de Jésus c’est la croix de Lorraine,  
 Et le sang dans l’artère et le sang dans la veine,  
 Et la source de grâce et la claire fontaine ;  
   
@@ -468,7 +468,7 @@ C’est le glaive de Dieu qui hésite et dévie,
 C’est la fidèle route obscurément suivie ;
 
   
-Les armes de Satan c’est la vie et la mort,  
+[p. 74] Les armes de Satan c’est la vie et la mort,  
 C’est l’écueil immobile en plein milieu du port,  
 C’est la peine immuable en plein milieu du sort ;  
   
@@ -497,7 +497,7 @@ Et l’épine et la rose et les clous et les pointes,
 Et sur le lit de mort les pauvres âmes ointes ;
 
   
-C’est le chœur alterné des martyrs et des saintes,  
+[p. 75] C’est le chœur alterné des martyrs et des saintes,  
 C’est le chœur conjugué des sanglots et des plaintes,  
 Le temple, les degrés, les pilastres, les plinthes ;  
   
@@ -526,7 +526,7 @@ Au nom de quelque règle et toute foi restreinte
 Au nom de quelque maître et toute ville ceinte
 
   
-D’un rempart frauduleux et toute fleur déteinte  
+[p. 76] D’un rempart frauduleux et toute fleur déteinte  
 À force de pleuvoir et toute flamme éteinte  
 À force de brûler, toute infortune atteinte  
   
@@ -555,7 +555,7 @@ Les armes de Satan c’est une horlogerie,
 Un chef-d’œuvre d’adresse et de serrurerie ;
 
   
-Mais la clef c’est Jésus et Jésus est la porte,  
+[p. 77] Mais la clef c’est Jésus et Jésus est la porte,  
 Et la porte du ciel ne se prend qu’à main forte,  
 Et tous les serruriers resteront à la porte ;  
   
@@ -584,7 +584,7 @@ Par son silence même et qu’il frappe à la porte
 Et que l’homme est au vent comme la feuille morte ;
 
   
-Les armes de Satan c’est la même mainmorte,  
+[p. 78] Les armes de Satan c’est la même mainmorte,  
 Le même désarroi, c’est qu’il nous déconforte  
 En notre réconfort et c’est qu’il nous reporte  
   
@@ -613,7 +613,7 @@ C’est le bon voisinage en plein milieu du port
 Et le pèlerinage en plein milieu du sort ;
 
   
-Les armes de Jésus c’est la vie et la mort,  
+[p. 79] Les armes de Jésus c’est la vie et la mort,  
 C’est le compagnonnage en plein milieu du port,  
 Et c’est l’appareillage en plein milieu du sort ;  
   
@@ -642,7 +642,7 @@ Qui toujours fluctuante et toujours batelière,
 Racle de ses filets le fond de la rivière ;
 
   
-Les armes de Jésus c’est la barque de Pierre,  
+[p. 80] Les armes de Jésus c’est la barque de Pierre,  
 C’est le vieux pêcheur d’homme assis sur son derrière,  
 Dépeuplant l’Océan, le lac et la rivière ;  
   
@@ -671,7 +671,7 @@ Qui part du lundi saint, c’est la grande neuvaine
 Qui part du trois janvier et c’est la barque pleine
 
   
-Les armes de Jésus c’est cette unique nef,  
+[p. 81] Les armes de Jésus c’est cette unique nef,  
 Le bateau vers l’écluse amarré dans le bief,  
 Le bateau charpenté par le vieux saint Joseph ;  
   
@@ -700,7 +700,7 @@ L’immuable regret dans un cœur taciturne,
 Et la mort de l’amour et la cendre dans l’urne ;
 
   
-Les armes de Jésus c’est l’angélus du soir  
+[p. 82] Les armes de Jésus c’est l’angélus du soir  
 Et celui du matin, le calme reposoir  
 Dans la procession, l’éclatant ostensoir  
   
@@ -729,7 +729,7 @@ C’est l’étang répandu dessus le déversoir,
 C’est l’encens balancé dans le lourd encensoir ;
 
   
-Les armes de Satan c’est l’écu trébuchant,  
+[p. 83] Les armes de Satan c’est l’écu trébuchant,  
 Le propos alléchant, le souffle desséchant,  
 La plaine sans église et l’ortie et le champ ;  
   
@@ -758,7 +758,7 @@ Son coude, son genou, son épaule écorchée,
 Son estomac, ses reins, sa hanche démanchée ;
 
   
-Sa barbe, ses cheveux, ses habits arrachés,  
+[p. 84] Sa barbe, ses cheveux, ses habits arrachés,  
 Sa poitrine, ses bras, ses poignets attachés,  
 Les plus savants ressorts à l’instant décrochés ;  
   
@@ -787,7 +787,7 @@ C’est le fleuve fécond, c’est l’éternel apport
 De vase et de limon en plein milieu du port ;
 
   
-Les armes de Jésus c’est ce gamin qui dort,  
+[p. 85] Les armes de Jésus c’est ce gamin qui dort,  
 C’est la honte et la peine et son frère le sort,  
 Et l’amour est aux mains des suppôts de la mort ;  
   
@@ -816,7 +816,7 @@ C’est le corps en lambeaux, c’est le cœur combattu,
 Le bourreau mal payé, le procès débattu ;
 
   
-Les armes de Jésus c’est le cœur combattu,  
+[p. 86] Les armes de Jésus c’est le cœur combattu,  
 C’est le corps tout entier et la même vertu  
 Et la grappe écrasée et le froment battu ;  
   
@@ -845,7 +845,7 @@ Et c’est le théorème et c’est la certitude,
 Le pouvoir, le savoir et la décrépitude ;
 
   
-Les armes de Jésus c’est le tranchant du sort,  
+[p. 87] Les armes de Jésus c’est le tranchant du sort,  
 C’est ce point sur le glaive où la vie et la mort  
 Déjouent le corps et l’âme en plein milieu du port ;  
   
@@ -874,7 +874,7 @@ C’est le meurtre d’Abel, c’est le sang répandu,
 C’est Judas dépendu, c’est Judas rependu ;
 
   
-Les armes de Satan c’est le filet tendu,  
+[p. 88] Les armes de Satan c’est le filet tendu,  
 C’est le propos douteux et le sous-entendu,  
 Et toute controverse et tout malentendu ;  
   
@@ -903,7 +903,7 @@ Par le frère à son frère et la brebis perdue
 Et toute âme assaillie et toute âme mordue ;
 
   
-Les armes de Jésus c’est la nuit répandue  
+[p. 89] Les armes de Jésus c’est la nuit répandue  
 Pour le repos de l’homme et la ferme vendue  
 Pour payer les impôts et la brebis tondue ;  
   
@@ -932,7 +932,7 @@ Cette sauce tournée et c’est l’hôtellerie
 Pour les mauvais passants et c’est l’ivrognerie
 
   
-Les coudes sur la table et la clabauderie  
+[p. 90] Les coudes sur la table et la clabauderie  
 Et la ribauderie et la maussaderie  
 Et la badauderie et la nigauderie ;  
   
@@ -961,7 +961,7 @@ La très simple existence et c’est quand il implique
 L’innocent dans le crime et dans le diabolique ;
 
   
-Les armes de Jésus c’est le cèdre biblique,  
+[p. 91] Les armes de Jésus c’est le cèdre biblique,  
 La salutation, la ferveur angélique,  
 L’annonciation de l’ère évangélique ;  
   
@@ -990,7 +990,7 @@ Souple vaisseau de charge et c’est l’art chaldaïque
 Et la vertu du riche et du pharisaïque ;
 
   
-Et c’est l’aigre réplique et le somnambulique,  
+[p. 92] Et c’est l’aigre réplique et le somnambulique,  
 Et le cyrénaïque et l’arislotélique,  
 Et le pire de tout c’est bien quand il explique ;  
   
@@ -1020,7 +1020,7 @@ Le blessé recueilli, le pauvre franciscain,
 Les armes de Jésus c’est le républicain ;
 
   
-Les armes de Satan c’est le faux symbolique,  
+[p. 93] Les armes de Satan c’est le faux symbolique,  
 La pierre en comprimé, le marbre en majolique,  
 (La pierre de Jésus, c’est le pur pentélique) ;  
   
@@ -1050,7 +1050,7 @@ Et les phylloxéras et les vignes flétries,
 Et les puits desséchés et les races taries ;
 
   
-Les armes de Jésus c’est la pauvre monture,  
+[p. 94] Les armes de Jésus c’est la pauvre monture,  
 L’ânon de cette ânesse et c’est la courbature  
 De ses reins bâtonnés et c’est la sépulture  
   
@@ -1079,7 +1079,7 @@ Tenant son homme ferme et toute architecture
 Tenant la maison pleine et basse de stature ;
 
   
-Les armes de Satan c’est le mauvais docteur,  
+[p. 95] Les armes de Satan c’est le mauvais docteur,  
 (Mais en est-il de bons ?), c’est le mauvais acteur  
 Qui joue à contre sens et le mauvais lecteur  
   
@@ -1108,7 +1108,7 @@ Dans son mauvais journal, et traître traducteur
 Dans son mauvais patois, et fourbe producteur
 
   
-De produits frelatés, brillant introducteur  
+[p. 96] De produits frelatés, brillant introducteur  
 Au royaume d’enfer, décevant instructeur  
 De mauvaise recrue et sinistre amateur  
   
@@ -1138,7 +1138,7 @@ Devant le tabernacle et la rouge teinture
 De la robe du prêtre et des croix de torture ;
 
   
-Les armes de Satan c’est toute conjecture  
+[p. 97] Les armes de Satan c’est toute conjecture  
 Maraudant sur le texte et c’est toute imposture,  
 Toute note au crayon, toute maculature ;  
   
@@ -1167,7 +1167,7 @@ Au milieu de la page et toute ligature
 Qui n’est pas pour la greffe et toute horticulture
 
   
-Qui n’est pas pour la fleur, toute arboriculture  
+[p. 98] Qui n’est pas pour la fleur, toute arboriculture  
 Qui n’est pas pour le fruit, toute viticulture  
 Qui n’est pas pour le vin, c’est toute agriculture  
   
@@ -1196,7 +1196,7 @@ Qui ne se réduit pas, c’est toute contracture
 Qui ne se résoud pas et c’est toute structure
 
   
-Qui n’est pas organique et c’est toute questure  
+[p. 99] Qui n’est pas organique et c’est toute questure  
 Où l’on est candidat et c’est toute texture  
 Qui n’est pas de bon fil et c’est toute mixture  
   
@@ -1225,7 +1225,7 @@ Qui vêt l’âme et le corps et c’est toute tonture
 Qui n’écorchera pas la faible créature ;
 
   
-Les armes de Jésus c’est la belle paroisse  
+[p. 100] Les armes de Jésus c’est la belle paroisse  
 Assise au cœur de France et c’est la noble angoisse  
 Du curé soucieux que son troupeau recroisse ;  
   
@@ -1254,7 +1254,7 @@ Les frères et la sœur, les garçons et la fille,
 Le fuseau lourd de laine et la savante aiguille ;
 
   
-Les armes de Jésus c’est tous les cœurs païens :  
+[p. 101] Les armes de Jésus c’est tous les cœurs païens :  
 Pourvu qu’on les baptise et les rende chrétiens,  
 Il en fait les plus purs de tous ses paroissiens ;  
   
@@ -1283,7 +1283,7 @@ Du travail et du pain et c’est dans la cité
 Tout un fleuve de grâce et de félicité ;
 
   
-Les armes de Jésus c’est la sagacité,  
+[p. 102] Les armes de Jésus c’est la sagacité,  
 Le pardon de l’offense et c’est dans la cité  
 Tout un fleuve de grâce et de vivacité ;  
   
@@ -1312,7 +1312,7 @@ Le chanvre du gibet et l’homme qui progresse,
 Les armes de Satan c’est l’homme qui s’engraisse
 
   
-Du sang du malheureux, le serpent qui redresse  
+[p. 103] Du sang du malheureux, le serpent qui redresse  
 La tête et c’est aussi le vigneron qui presse  
 La grappe et fait jaillir le vin doux et l’ivresse ;  
   
@@ -1341,7 +1341,7 @@ Sur la cuisante plaie et l’homme qui s’engraisse
 De sanglots et de pleurs, de peine et de détresse,
 
   
-Et d’un regret plus beau que la même tendresse,  
+[p. 104] Et d’un regret plus beau que la même tendresse,  
 Et l’arme aux mains de l’ange ardente et vengeresse  
 Au seuil du paradis afin que comparaisse  
   
@@ -1370,7 +1370,7 @@ L’homme vers un seul point et la lettre qui suit
 Vers la lampe de l’ogre et c’est l’esprit qui cuit
 
   
-Le pain quand il est chaud, c’est l’esprit qui déduit  
+[p. 105] Le pain quand il est chaud, c’est l’esprit qui déduit  
 Jésus du vieil Adam et derechef induit  
 Israël en Jésus que la lettre réduit ;  
   
@@ -1399,7 +1399,7 @@ Qui sera fomenté, c’est le billet souscrit
 Qui sera présenté, c’est le bonheur décrit
 
   
-Un jour sur la montagne et l’honnête rescrit  
+[p. 106] Un jour sur la montagne et l’honnête rescrit  
 De par le roi du ciel et le pardon prescrit  
 Par la nouvelle loi, c’est Dieu même transcrit  
   
@@ -1428,7 +1428,7 @@ La lance entre les doigts comme on tient une gaule,
 Un jour en plein hiver sous la neige du pôle,
 
   
-Le long des blancs bouleaux, le long du même saule,  
+[p. 107] Le long des blancs bouleaux, le long du même saule,  
 Voyant un vagabond, quelque échappé de geôle,  
 Un autre centurion, de ceux que Rome enrôle,  
   
@@ -1457,7 +1457,7 @@ Mais plus que le printemps incessamment fleuri,
 Et plus que le printemps insolemment fleuri,
 
   
-Et plus que le printemps impudemment fleuri,  
+[p. 108] Et plus que le printemps impudemment fleuri,  
 Et plus que le printemps effrontément fleuri,  
 C’est le pudique automne à jamais défleuri ;  
   
@@ -1486,7 +1486,7 @@ De la vieille blessure et c’est le cœur tari
 À force de saigner et le cœur mal nourri
 
   
-À force de jeûner, c’est tout ce qui tarit,  
+[p. 109] À force de jeûner, c’est tout ce qui tarit,  
 C’est tout ce qui périt, tout ce qui dépérit,  
 Et tout ce qui surit et tout ce qui pourrit ;  
   
@@ -1515,7 +1515,7 @@ Les peuples respectés et les derniers harnais
 De guerre suspendus aux frontons des palais ;
 
   
-Les armes de Satan c’est l’horreur de la guerre,  
+[p. 110] Les armes de Satan c’est l’horreur de la guerre,  
 Les peuples affolés, Jésus sur le Calvaire,  
 Le sang, le cri de mort, le meurtre volontaire ;  
   
@@ -1544,7 +1544,7 @@ Masquant ses bombardiers et sa bombarderie,
 Traînant comme un réseau sa lourde infanterie ;
 
   
-Ameutant ses tambours qui battaient pour la messe,  
+[p. 111] Ameutant ses tambours qui battaient pour la messe,  
 Gourmandant ces brigands qui couraient à confesse,  
 Déférente aux trois voix qui scellaient leur promesse ;  
   
@@ -1572,7 +1572,7 @@ NEUVIÈME JOUR POUR LE SAMEDI 11 JANVIER 1913
 
 ‌
 
-Comme Dieu ne fait rien que par compagnonnage,  
+[p. 117] Comme Dieu ne fait rien que par compagnonnage,  
 Il fallut qu’elle vît ces mauvais compagnons,  
 Les Anglais, (les Français), les traîtres Bourguignons  
 Dépecer le royaume ainsi qu’un apanage ;  
@@ -1583,7 +1583,7 @@ Et le mur et le toit et l’angle des pignons
 Tout dégouttants du meurtre et du sang du carnage ;
 
   
-Il fallut qu’elle vît tout ce maquignonnage,  
+[p. 118] Il fallut qu’elle vît tout ce maquignonnage,  
 Les cadavres tout nus serrés en rangs d’oignons,  
 Les blessés mutilés traînés sur leurs moignons,  
 Les morts et les mourants dérivant à la nage ;  
@@ -1609,7 +1609,7 @@ Il fallut qu’elle vît les maux que nous soignons
 Monter le long de nous comme un échafaudage ;
 
   
-Il fallut qu’elle vît par le faux témoignage  
+[p. 119] Il fallut qu’elle vît par le faux témoignage  
 Démentir le propos pour qui nous témoignons,  
 Il fallut qu’elle vît l’urne où nous nous baignons  
 S’effondrer par souillure et par dévergondage ;  
@@ -1635,7 +1635,7 @@ Et les écus sonnants et que nous alignons
 Fondre au creuset d’orgueil et de faux monnayage ;
 
   
-Il fallut qu’elle vît par tout ce forlignage  
+[p. 120] Il fallut qu’elle vît par tout ce forlignage  
 Dégénérer la race où nous nous alignons,  
 Et les mots éternels et que nous soulignons  
 Tomber dans le silence et dans le persiflage ;  
@@ -1661,7 +1661,7 @@ Et qu’elle vît le coin où nous nous rencoignons
 Nous refuser le gîte et le pain du voyage ;
 
   
-Il fallut qu’elle vît dans ce commun naufrage  
+[p. 121] Il fallut qu’elle vît dans ce commun naufrage  
 Sombrer l’arche rompue et que nous empoignons,  
 Et qu’elle vît la grande armée où nous grognons,  
 (Mais nous marchons toujours), subir cet hivernage ;  
@@ -1687,7 +1687,7 @@ Et qu’elle vît la nef lourde où nous nous plaignons
 Gémir dans ses haubans et ses bois d’assemblage ;
 
   
-Il fallut qu’elle vît par un commun partage  
+[p. 122] Il fallut qu’elle vît par un commun partage  
 Arriver justement le sort que nous craignons,  
 Et la loi qui nous sauve et que nous enfreignons  
 Exposée à périr dans ce même naufrage ;  

@@ -51,7 +51,7 @@ Dans toutes mes créatures.
 Dans les astres du firmament et dans les poissons  
 de la mer.  
 Dans l’univers de mes créatures.  
-Sur la face de la mer et sur la face des eaux.
+[p. 20] Sur la face de la mer et sur la face des eaux.
 
 Dans le mouvement des astres qui sont dans le ciel.  
 Dans le vent qui souffle sur la mer et dans le vent qui  
@@ -83,7 +83,7 @@ Et le regard des enfants est plus pur que le bleu du ciel, que le laiteux du cie
 Or j’éclate tellement dans ma création.  
 Sur la face des montagnes et sur la face de la plaine.  
 
-Dans le pain et dans le vin et dans l’homme qui laboure et dans l’homme qui sème et dans la moisson et dans la vendange.
+Dans le pain et dans le vin et dans l’homme qui laboure [p. 21] et dans l’homme qui sème et dans la moisson et dans la vendange.
 
 Dans la lumière et dans les ténèbres.  
 Et dans le cœur de l’homme, qui est ce qu’il y a de  
@@ -114,7 +114,7 @@ Dans la fourmi ma servante, mon infime servante, qui
 amasse péniblement, la parcimonieuse.  
 Qui travaille comme une malheureuse et qui n’a point  
 de cesse et n’a point de repos.  
-Que la mort et que le long sommeil d’hiver
+[p. 22] Que la mort et que le long sommeil d’hiver
 
 haussant les épaules de tant d’évidence.  
 devant tant d’évidence.
@@ -147,7 +147,7 @@ D’être mes serviteurs.
 Dans tout ce que l’homme fait et défait de mal et  
 de bien.  
 
-(Et moi je passe par dessus, parce que je suis le maître et je fais ce qu’il a défait et je défais ce qu’il a fait.)  
+(Et moi je passe par dessus, parce que je suis le [p. 23] maître et je fais ce qu’il a défait et je défais ce qu’il a fait.)  
 
 Et jusque dans la tentation du péché.  
 Même.  
@@ -180,7 +180,7 @@ Que pour ne pas me voir vraiment il faudrait que ces pauvres gens fussent aveugl
 La charité, dit Dieu, ça ne m’étonne pas.  
 Ça n’est pas étonnant.  
 
-Ces pauvres créatures sont si malheureuses qu’à moins d’avoir un cœur de pierre, comment n’auraient-elles point charité les unes des autres.  
+Ces pauvres créatures sont si malheureuses qu’à moins [p. 24] d’avoir un cœur de pierre, comment n’auraient-elles point charité les unes des autres.  
 
 Comment n’auraient-ils point charité de leur frères.  
 
@@ -212,7 +212,7 @@ Et qu’elle coule d’une source et comme un fleuve
 inépuisable.  
 Depuis la première fois qu’elle coula et depuis  
 toujours qu’elle coule.  
-Dans ma création naturelle et surnaturelle.  
+[p. 25] Dans ma création naturelle et surnaturelle.  
 Dans ma création spirituelle et charnelle et encore  
 spirituelle.  
 Dans ma création éternelle et temporelle et encore  
@@ -241,7 +241,7 @@ au souffle de la mort.
 
   
 
-Ce qui m’étonne, dit Dieu, c’est l’espérance.  
+[p. 26] Ce qui m’étonne, dit Dieu, c’est l’espérance.  
 Et je n’en reviens pas.  
 Cette petite espérance qui n’a l’air de rien du tout.  
 Cette petite fille espérance.  
@@ -270,7 +270,7 @@ mangent pas.
 Puisqu’elles sont en bois.  
 C’est cette petite fille pourtant qui traversera les  
 mondes.  
-Cette petite fille de rien du tout.  
+[p. 27] Cette petite fille de rien du tout.  
 Elle seule, portant les autres, qui traversera les  
 mondes révolus.  
 
@@ -303,7 +303,7 @@ L’enfant répond :
 
   
 
-— *La Foi, l’Espérance et la Charité sont appelées vertus théologales parce qu’elles se rapportent immédiatement à Dieu.*  
+— [p. 28] *La Foi, l’Espérance et la Charité sont appelées vertus théologales parce qu’elles se rapportent immédiatement à Dieu.*  
 
   
   
@@ -321,11 +321,11 @@ L’enfant répond :
 — *Faites un acte d’Espérance.*  
   
 
-— *Mon Dieu, j’espère, avec une ferme confiance, que vous me donnerez, par les mérites de Jésus-Christ, votre grâce en ce monde, et, si j’observe vos commandements, votre gloire dans l’autre, parce que vous me l’avez promis, et que vous êtes souverainement fidèle dans vos promesses.* On oublie trop, mon enfant, que l’espérance est une vertu, qu’elle est une vertu théologale, et que de toutes les vertus, et des trois vertus théologales, elle est peut-être la plus agréable à Dieu. Qu’elle est assurément la plus difficile, qu’elle est peut-être la seule difficile, et que sans doute elle est la plus agréable à Dieu. La foi va de soi. La foi marche toute seule. Pour croire il n’y a qu’à se laisser aller, il n’y a qu’à regarder. Pour ne pas croire il faudrait se violenter, se torturer, se tourmenter, se contrarier. Se raidir. Se prendre à l’envers, se mettre à l’envers, se remonter. La foi est toute naturelle, toute allante, toute simple, toute venante. Toute bonne venante. Toute belle allante. C’est une bonne femme que l’on connaît, une vieille bonne femme, une bonne vieille paroissienne, une bonne femme de la paroisse, une vieille grand-mère, une bonne paroissienne. Elle nous raconte les histoires de l’ancien temps, qui sont arrivées dans l’ancien temps. Pour ne pas croire, mon enfant, il faudrait se boucher les yeux et les oreilles. Pour ne pas voir, pour ne pas croire. La charité va malheureusement de soi. La charité marche toute seule. Pour aimer son prochain il n’y a qu’à se laisser aller, il n’y a qu’à regarder tant de détresse. Pour ne pas aimer son prochain il faudrait se violenter, se torturer, se tourmenter, se contrarier. Sa raidir. Se faire mal. Se dénaturer, se prendre à l’envers, se mettre à l’envers. Se remonter. La charité est toute naturelle, toute jaillissante, toute simple, toute bonne venante. C’est le premier mouvement du cœur. C’est le premier mouvement qui est le bon. La charité est une mère et une sœur. Pour ne pas aimer son prochain, mon enfant, il faudrait se boucher les yeux et les oreilles.  
+— *Mon Dieu, j’espère, avec une ferme confiance, que vous me donnerez, par les mérites de Jésus-Christ, votre grâce en ce monde, et, si j’observe vos commandements, votre gloire dans l’autre, parce que vous me l’avez promis, et que vous êtes souverainement fidèle dans vos promesses.* On oublie trop, mon enfant, que l’espérance est une [p. 29] vertu, qu’elle est une vertu théologale, et que de toutes les vertus, et des trois vertus théologales, elle est peut-être la plus agréable à Dieu. Qu’elle est assurément la plus difficile, qu’elle est peut-être la seule difficile, et que sans doute elle est la plus agréable à Dieu. La foi va de soi. La foi marche toute seule. Pour croire il n’y a qu’à se laisser aller, il n’y a qu’à regarder. Pour ne pas croire il faudrait se violenter, se torturer, se tourmenter, se contrarier. Se raidir. Se prendre à l’envers, se mettre à l’envers, se remonter. La foi est toute naturelle, toute allante, toute simple, toute venante. Toute bonne venante. Toute belle allante. C’est une bonne femme que l’on connaît, une vieille bonne femme, une bonne vieille paroissienne, une bonne femme de la paroisse, une vieille grand-mère, une bonne paroissienne. Elle nous raconte les histoires de l’ancien temps, qui sont arrivées dans l’ancien temps. Pour ne pas croire, mon enfant, il faudrait se boucher les yeux et les oreilles. Pour ne pas voir, pour ne pas croire. La charité va malheureusement de soi. La charité marche toute seule. Pour aimer son prochain il [p. 30] n’y a qu’à se laisser aller, il n’y a qu’à regarder tant de détresse. Pour ne pas aimer son prochain il faudrait se violenter, se torturer, se tourmenter, se contrarier. Sa raidir. Se faire mal. Se dénaturer, se prendre à l’envers, se mettre à l’envers. Se remonter. La charité est toute naturelle, toute jaillissante, toute simple, toute bonne venante. C’est le premier mouvement du cœur. C’est le premier mouvement qui est le bon. La charité est une mère et une sœur. Pour ne pas aimer son prochain, mon enfant, il faudrait se boucher les yeux et les oreilles.  
 
 À tant de cris de détresse.
 
-Mais l’espérance ne va pas de soi. L’espérance ne va pas toute seule. Pour espérer, mon enfant, il faut être bien heureux, il faut avoir obtenu, reçu une grande grâce. C’est la foi qui est facile et de ne pas croire qui serait impossible. C’est la charité qui est facile et de ne pas aimer qui serait impossible. Mais c’est d’espérer qui est difficile. à voix basse et honteusement. Et le facile et la pente est de désespérer et c’est la grande tentation. La petite espérance s’avance entre ses deux grandes sœurs et on ne prend pas seulement garde à elle.  
+Mais l’espérance ne va pas de soi. L’espérance ne va pas toute seule. Pour espérer, mon enfant, il faut être bien heureux, il faut avoir obtenu, reçu une grande grâce. C’est la foi qui est facile et de ne pas croire qui serait impossible. C’est la charité qui est facile et de ne pas aimer qui serait impossible. Mais c’est d’espérer qui est difficile. à voix basse et honteusement. Et le facile et la pente est de désespérer et c’est la grande tentation. [p. 31] La petite espérance s’avance entre ses deux grandes sœurs et on ne prend pas seulement garde à elle.  
 Sur le chemin du salut, sur le chemin charnel, sur le chemin raboteux du salut, sur la route interminable, sur la route entre ses deux sœurs la petite espérance  
 
 S’avance.  
@@ -353,7 +353,7 @@ Et il croit volontiers que ce sont les deux grandes qui traînent la petite par 
 Au milieu.  
 Entre les deux.  
 Pour lui faire faire ce chemin raboteux du salut.  
-Les aveugles qui ne voient pas au contraire.  
+[p. 32] Les aveugles qui ne voient pas au contraire.  
 Que c’est elle au milieu qui entraîne ses grandes sœurs.  
 Et que sans elle elles ne seraient rien.  
 Que deux femmes déjà âgées.  
@@ -385,7 +385,7 @@ Dieu et le prochain.
 Comme la Foi voit.  
 Dieu et la création.  
 Mais l’Espérance aime ce qui sera.  
-Dans le temps et dans l’éternité.  
+[p. 33] Dans le temps et dans l’éternité.  
   
 Pour ainsi dire dans le futur de l’éternité.  
   
@@ -417,7 +417,7 @@ Et qui fait marcher tout le monde.
 Et qui le traîne.  
 Car on ne travaille jamais que pour les enfants.  
   
-Et les deux grandes ne marchent que pour la petite.  
+[p. 34] Et les deux grandes ne marchent que pour la petite.  
   
   
   
@@ -448,7 +448,7 @@ Et quand il souffle une bise aigre.
 Qui lui transperce les os.  
 Qui lui passe au travers de tous les membres.  
 Et il est tout transi et il claquerait des dents.  
-Et le givre lui fait des glaçons dans la barbe.  
+[p. 35] Et le givre lui fait des glaçons dans la barbe.  
 Tout d’un coup il pense à sa femme qui est restée à la maison.  
 À sa femme qui est si bonne ménagère.  
 Dont il est l’homme devant Dieu.  
@@ -477,7 +477,7 @@ Un avant et l’autre après.
 Ses trois enfants qui lui succéderont et qui lui survivront.  
 Sur terre.  
 Qui auront sa maison et ses terres.  
-Et s’il n’a point de maison et de terres qui auront du moins ses outils.  
+[p. 36] Et s’il n’a point de maison et de terres qui auront du moins ses outils.  
 (S’il n’a point de maison et de terres il n’en auront point non plus.  
 Voilà tout.)  
 (Il s’en est bien passé pour vivre.  
@@ -506,7 +506,7 @@ Mais aussi leur habileté, leur grande habileté.
 Car il est un bon laboureur et un bon bûcheron.  
 Et un bon vigneron.  
 Et avec ses outils ses fils hériteront, ses enfants hériteront.  
-Ce qu’il leur a donné, ce que nul ne pourrait leur ôter.  
+[p. 37] Ce qu’il leur a donné, ce que nul ne pourrait leur ôter.  
 (Presque pas même Dieu).  
 (Tant Dieu a donné à l’homme).  
 La force de sa race, la force de son sang.  
@@ -536,7 +536,7 @@ Même.
 Car la race même et le sang sont périssables et périront.  
 Excepté le sang de Jésus.  
 Qui sera versé dans les siècles des siècles.  
-Et la race même et le sang sont exposés au vent de l’hiver.  
+[p. 38] Et la race même et le sang sont exposés au vent de l’hiver.  
 Et il peut y avoir un hiver des races.  
 Avec sa maison peut-être s’il en a une et sa terre.  
 Avec ses outils sûrement et sa race et son sang ses enfants  
@@ -568,7 +568,7 @@ Sa place dans le bourg et sa place dans la vigne.
 Et sur la plaine et sur le coteau et dans la vallée.  
 Sa place dans la chrétienté. Enfin. Quoi.  
 Sa place d’homme et de chrétien.  
-Sa place de paroissien, sa place de laboureur.  
+[p. 39] Sa place de paroissien, sa place de laboureur.  
 Sa place de paysan.  
 Sa place de père.  
 Sa place de Lorrain et de Français.  
@@ -598,7 +598,7 @@ Sur terre.
 Devant Dieu.  
 À ce temps où il ne sera plus et où ses enfants seront.  
 
-Et quand on dira son nom dans le bourg, quand on parlera de lui, quand son nom sortira, au hasard des propos, ce ne sera plus de lui que l’on parlera mais de ses fils.  
+Et quand on dira son nom dans le bourg, quand on parlera de lui, quand son nom sortira, au hasard des [p. 40] propos, ce ne sera plus de lui que l’on parlera mais de ses fils.  
 Ensemble ce sera de lui et ce ne sera pas de lui, puisque ce sera de ses fils.  
 Ce sera son nom et ce ne sera plus et ce ne sera pas son nom, puisque ce sera (devenu) le nom de ses fils.  
 
@@ -625,7 +625,7 @@ Tous les anciens hommes et toutes les anciennes femmes.
 Ses ancêtres et ses aïeux.  
 Et ses aïeules.  
 Tant qu’il y en a eu depuis que la paroisse a été fondée.  
-Par quelque saint fondateur.  
+[p. 41] Par quelque saint fondateur.  
 Venu de Jésus.  
 Son corps, car pour son âme il y a longtemps.  
 Qu’il l’a recommandée à Dieu.  
@@ -655,7 +655,7 @@ Parce que ses enfants seront là, pour un coup.
   
 Ses enfants feront mieux que lui, bien sûr.  
 Et le monde marchera mieux.  
-Plus tard.  
+[p. 42] Plus tard.  
 Il n’en est pas jaloux.  
 Au contraire.  
 Ni d’être venu au monde, lui, dans un temps ingrat.  
@@ -679,7 +679,7 @@ Peut-être quelque temps encore un vieux qui se rappellera.
 Dira.  
 *Les deux gars Sévin c’est des braves gars.*  
 *Ça n’est pas étonnant.*  
-Ils ont de qui tenir.  
+[p. 43] Ils ont de qui tenir.  
 *Le père était un si brave homme.*  
 Et quelque temps les jeunes rediront de confiance.  
 *Le vieux était un si brave homme.*  
@@ -710,7 +710,7 @@ Sans plus, sans explication.
   
 Ses enfants porteront ce nom des Sévin.  
 
-(Ou ce nom des Chénin, ou ce nom des Jouffin, ou Damrémont ou tout autre nom de Lorraine)  
+[p. 44] (Ou ce nom des Chénin, ou ce nom des Jouffin, ou Damrémont ou tout autre nom de Lorraine)  
 
 Tout autre nom chrétien, français, lorrain.  
   
@@ -738,7 +738,7 @@ Quand il pense à la tête qu’ils feront quand ils auront de la barbe.
 Et il pense avec tendresse à sa fille qui sera une si bonne ménagère.  
 Parce que sûrement elle sera comme sa mère.
 
-Il ne sera plus, lui c’est entendu il ne sera plus.  
+[p. 45] Il ne sera plus, lui c’est entendu il ne sera plus.  
 Il aura perdu le goût du pain.  
 Mais il y en aura d’autres, Dieu juste il y en aura d’autres,  
 Il faut l’espérer,  
@@ -766,7 +766,7 @@ au cœur.
 Et le réchauffe tellement.  
 Et lui reflue dans tous les membres jusqu’au bout des doigts.
 
-Tellement que s’il avait bu un bon verre de vin de Meuse.  
+[p. 46] Tellement que s’il avait bu un bon verre de vin de Meuse.  
 Des coteaux au-dessus de Cepoy.  
 
 Et cette onglée qu’il avait aux doigts, (et il avait beau souffler dans ses doigts).  
@@ -797,7 +797,7 @@ Il regarde autour de lui sans avoir l’air de regarder si on ne le regarde pas.
 
 Si on ne l’a pas vu.  
 Des fois.  
-Riant en lui-même et dans sa barbe à la dérobée.
+[p. 47] Riant en lui-même et dans sa barbe à la dérobée.
 
 Il se dépêche d’essuyer ces deux larmes sur sa joue.  
 Et de les effacer.  
@@ -832,7 +832,7 @@ Ainsi, non autrement tout le monde travaille pour la petite espérance.
   
   
   
-Tout ce que l’on fait on le fait pour les enfants.  
+[p. 48] Tout ce que l’on fait on le fait pour les enfants.  
 Et ce sont les enfants qui font tout faire.
 
 Tout ce que l’on fait.  
@@ -865,7 +865,7 @@ Et le baptême est tout ce qu’il y a de beau et de grand.
 S’il n’y avait pas le sacrifice.  
 Et la consommation du corps de Notre-Seigneur.
 
-Il y a dans ce qui commence une source, une race qui ne revient pas.  
+[p. 49] Il y a dans ce qui commence une source, une race qui ne revient pas.  
 
 Un départ, une enfance que l’on ne retrouve, qui ne se retrouve jamais plus.  
 
@@ -895,7 +895,7 @@ Une race qui s’éteint.
   
   
 
-Mais par elle au contraire elles savent bien qu’elles sont deux femmes généreuses.
+[p. 50] Mais par elle au contraire elles savent bien qu’elles sont deux femmes généreuses.
 
 Deux femmes d’avenir.  
 Deux femmes qui ont quelque chose à faire dans l’existence.  
@@ -926,7 +926,7 @@ Et que rien ne se fait que pour eux.
   
   
 Et que tout ce qui se fait dans le monde ne se fait que pour eux.  
-De là leur vient cet air assuré qu’ils ont.  
+[p. 51] De là leur vient cet air assuré qu’ils ont.  
 Si agréable à voir.
 
 Ce regard franc, ce regard insoutenable à voir et qui soutient tous les regards.  
@@ -956,7 +956,7 @@ Si douce à entendre, si jeune.
 Cette voix de paradis.  
 Car elle a une promesse, une secrète assurance intérieure.  
 
-Comme leur jeune regard a une promesse, une secrète assurance intérieure, et leur front, et toute leur personne.
+[p. 52] Comme leur jeune regard a une promesse, une secrète assurance intérieure, et leur front, et toute leur personne.
 
 Leur petite, leur auguste, leur si révérente et révérende personne.
 - rende personne.
@@ -987,7 +987,7 @@ Enfants près de qui les plus grands saints ne sont que vieillesse et décrépit
   
   
 
-Enfants c’est pour cela que vous êtes les maîtres et que vous commandez dans les maisons.
+[p. 53] Enfants c’est pour cela que vous êtes les maîtres et que vous commandez dans les maisons.
 
 Nous savons bien pourquoi.  
 Un regard, un mot de vous fait plier les plus dures têtes.  
@@ -1015,7 +1015,7 @@ Et quand vous demandez quelque chose, vous le demandez comme un qui rit parce qu
 Vous savez bien que vous l’aurez.
 
 le porche
-*De l’imitation de Jésus*. Vous enfants vous imitez Jésus.  
+[p. 54] *De l’imitation de Jésus*. Vous enfants vous imitez Jésus.  
 Vous ne l’imitez pas. Vous *êtes* des enfants Jésus.  
 Sans vous en apercevoir, sans le savoir, sans le voir.  
 Et vous le savez bien.
@@ -1047,7 +1047,7 @@ Réellement vous êtes des enfants Jésus.
   
   
 
-C’est pour cela, enfants, que nous sommes si heureux que vous êtes les maîtres et que vous commandez dans les maisons.  
+C’est pour cela, enfants, que nous sommes si heureux [p. 55] que vous êtes les maîtres et que vous commandez dans les maisons.  
 
 C’est le commandement même de l’espérance.  
 Votre règne est le règne propre de l’espérance.
@@ -1073,7 +1073,7 @@ Beaux enfants, votre regard est le regard même de Jésus.
 Votre regard bleu.  
 De Jésus enfant.  
 Votre beau regard.  
-Votre front est le front même de Jésus.  
+[p. 56] Votre front est le front même de Jésus.  
 Votre voix est la voix même de Jésus.  
   
 Et nous qu’est-ce que nous sommes.  
@@ -1106,7 +1106,7 @@ Et autant le fruit mûr, juste mûr, pris à l’arbre, l’emporte sur le fruit
 Frais vaut mieux que le fruit conservé.  
 
 Autant l’innocence de l’enfant l’emporte sur l’innocence de l’homme.  
-Vaut mieux que ce que l’homme n’ose plus même nommer son innocence.  
+[p. 57] Vaut mieux que ce que l’homme n’ose plus même nommer son innocence.  
 
   
   
@@ -1142,7 +1142,7 @@ L’espérance aussi est celle qui s’amuse tout le temps.
 Il pense à ses trois enfants qui jouent à c’t’heure au coin du feu.  
 
 Pourvu seulement qu’ils soient heureux.  
-N’est-ce pas tout ce qu’un père demande.  
+[p. 58] N’est-ce pas tout ce qu’un père demande.  
 
 On vit pour eux, on demande seulement que ses enfants soient heureux.  
 
@@ -1176,7 +1176,7 @@ Le cœur dans un étau.
 La gorge dans des doigts ; dans les mâchoires d’un étau.  
 Sa femme qui serrait les dents, qui serrait les lèvres.  
 Et qui parlait rarement et d’une autre voix.  
-D’une voix qui n’était pas la sienne.  
+[p. 59] D’une voix qui n’était pas la sienne.  
 Tant elle avait affreusement peur.  
 Et ne voulait pas le dire.  
 
@@ -1207,7 +1207,7 @@ Lui, hardi comme un homme.
 Il avait pris, par la prière il avait pris.  
 (Il faut que France, il faut que chrétienté continue.)  
 Ses trois enfants dans la maladie, dans la misère où ils gisaient.  
-Et tranquillement il vous les avait mis.  
+[p. 60] Et tranquillement il vous les avait mis.  
 Par la prière il vous les avait mis.  
 
 Tout tranquillement dans les bras de celle qui est chargée de toutes les douleurs du monde.  
@@ -1235,7 +1235,7 @@ Il avait dit, par la prière il avait dit : *Je n’en peux plus.*
 *Qu’est-ce que ça vous fait, un de plus un de moins.*  
 *Vous avez eu le petit Jésus. Vous en avez eu tant d’autres.*  
 
-(Il voulait dire dans les siècles des siècles, tous les enfants des hommes, tous les frères de Jésus, les petits frères, et elle en aura tellement dans les siècles des siècles).  
+(Il voulait dire dans les siècles des siècles, tous les enfants des hommes, tous les frères de Jésus, les [p. 61] petits frères, et elle en aura tellement dans les siècles des siècles).  
 
 Il faut que les hommes en aient un aplomb, de parler ainsi.  
 À la Sainte Vierge.  
@@ -1261,7 +1261,7 @@ Il vaut mieux ne pas se faire d’affaires dans son ménage.
 Et avoir la paix.  
 Il avait arrangé ça tout seul.  
 C’est plus sûr. Et on est plus tranquille.)  
-Depuis ce temps-là tout marchait bien.  
+[p. 62] Depuis ce temps-là tout marchait bien.  
 Naturellement.  
 Comment voulez-vous que ça marche autrement-  
 Que bien.  
@@ -1292,7 +1292,7 @@ Et Elle, qui les avait pris, pourtant elle n’en manquait pas.
 Elle en avait avant ces trois-là, elle en aurait, elle en avait après.
 
 À me LEA
-Elle en avait eu, elle en aurait dans les siècles des siècles.  
+[p. 63] Elle en avait eu, elle en aurait dans les siècles des siècles.  
   
   
   
@@ -1320,7 +1320,7 @@ Quand ils baissent innocemment la tête comme un poulain qui baisse la tête.
 
 Aussi souples comme un poulain, se jouant comme un poulain.  
 Aussi souples du cou et de la nuque. Et de tout le corps et du dos.  
-Comme une tige bien souple et bien montante d’une plante vigoureuse.  
+[p. 64] Comme une tige bien souple et bien montante d’une plante vigoureuse.  
 D’une jeune plante.  
 Comme la tige même de la montante espérance.  
 
@@ -1346,7 +1346,7 @@ Une naïveté.
 Autant dire.  
 C’est tellement l’habitude.  
 Ça leur est tellement dû.  
-Ils ont le cœur pur.  
+[p. 65] Ils ont le cœur pur.  
 Ils reçoivent ça comme un morceau de pain.  
 Ils jouent, ils s’amusent de ça comme d’un morceau de pain.  
 
@@ -1377,7 +1377,7 @@ Du bon tour qu’il a joué.
 Je veux dire de la grande invention qu’il a eue. Qu’il a faite.  
 (C’est qu’aussi il ne pouvait plus durer).  
 Il a remis ses enfants, reposé entre les bras de la sainte Vierge.  
-Et il s’en est allé les bras ballants.  
+[p. 66] Et il s’en est allé les bras ballants.  
   
   
   
@@ -1404,7 +1404,7 @@ Mais c’est un bon propriétaire que le bon Dieu.
   
 Admire comme cet homme est sage.  
 Cet homme qui ne veut plus être que le fermier de ses enfants.  
-Cet homme qui s’en va, qui s’en retourne les mains vides.  
+[p. 67] Cet homme qui s’en va, qui s’en retourne les mains vides.  
 Car Dieu n’est point jaloux, ni la sainte Vierge.  
 Ils lui laisseront tranquillement toute la jouissance de ses enfants.  
 C’est agréable d’avoir Dieu comme propriétaire.  
@@ -1435,7 +1435,7 @@ Temporelle.
   
   
   
-Et elle, qui les avait pris, elle était  
+[p. 68] Et elle, qui les avait pris, elle était  
 
 Si touchante et si belle. (Pendant que lui il s’en allait d’un cœur léger).  
 
@@ -1468,7 +1468,7 @@ Si chargée de famille).
 On sent que les saints patrons ne suffisent plus.  
 (Soit dit sans les offenser).  
 Il y a un grand danger et il faut monter plus haut.  
-*Il vaut mieux avoir affaire au bon Dieu qu’à ses saints.*  
+[p. 69] *Il vaut mieux avoir affaire au bon Dieu qu’à ses saints.*  
 (Et elle, qui les avait pris, elle était  
 Si touchante et si pure.  
 *Mater Dei*, mère de Dieu,  
@@ -1497,7 +1497,7 @@ Et elle, qui les avait pris, elle était
 Si chargée de douleurs.  
 Et elle en avait tant vu depuis ce petit bonhomme.  
 Qui riait en tétant.  
-Car il y a longtemps qu’elle n’est plus la mère des Sept Douleurs.  
+[p. 70] Car il y a longtemps qu’elle n’est plus la mère des Sept Douleurs.  
 Les sept douleurs c’était pour commencer.  
 Et il y a longtemps qu’elle est et que nous l’avons faite  
 La mère des septante et des septante fois septante douleurs.  
@@ -1524,7 +1524,7 @@ Et ainsi elle qui n’est point seulement
 Toute foi et toute charité.  
 Mais aussi qui est toute espérance.  
 Et cela est sept fois plus difficile.  
-Comme c’est aussi sept fois plus gracieux.  
+[p. 71] Comme c’est aussi sept fois plus gracieux.  
 Ainsi elle elle a pris en charge et en tutelle.  
 Et en commende pour l’éternité.  
 La jeune vertu Espérance.  
@@ -1554,7 +1554,7 @@ Et une bien grande patronne. Et qui doit être bien puissante.
 C’est déjà tout.  
 Être seulement une sainte, c’est déjà tout.  
 
-Et il y a son compère saint Germain, qui peut servir, né à Auxerre, évêque d’Auxerre, qui aura cette gloire éternelle  
+Et il y a son compère saint Germain, qui peut servir, [p. 72] né à Auxerre, évêque d’Auxerre, qui aura cette gloire éternelle  
 D’avoir consacré à Dieu notre grande sainte et notre grande patronne *et notre grande amie*.  
 
 *Sainte Geneviève*  
@@ -1582,7 +1582,7 @@ Il y a des jours où les patrons et les saints ne suffisent pas.
 Les plus grands patrons et les plus grands saints.  
 Les patrons ordinaires, les saints ordinaires.  
 
-Et où il faut monter, monter encore, monter toujours ; toujours plus haut, aller encore.  
+[p. 73] Et où il faut monter, monter encore, monter toujours ; toujours plus haut, aller encore.  
 
   
 
@@ -1611,7 +1611,7 @@ Car il est le gardien de l’éternelle Liberté.
 
 Et dans une prison, d’une prison les prisonniers voudraient bien se sauver. Mais au paradis au contraire ceux qui sont dans le paradis ne sont pas près de s’en aller.  
 
-Il n’y a pas de danger qu’ils demandent à s’en aller.  
+[p. 74] Il n’y a pas de danger qu’ils demandent à s’en aller.  
 Il faudrait les payer cher pour qu’ils s’en aillent.  
 Ils ne voudraient pas donner leur place à d’autres.  
   
@@ -1645,7 +1645,7 @@ S’adresser hardiment à celle qui est infiniment pure.
 Parce qu’aussi elle est infiniment douce.
 
   
-À celle qui est infiniment noble.  
+[p. 75] À celle qui est infiniment noble.  
 Parce qu’aussi elle est infiniment courtoise.  
 Infiniment accueillante.  
 
@@ -1675,7 +1675,7 @@ Parce qu’aussi elle est infiniment penchée.
 Parce qu’aussi elle est infiniment douloureuse.  
   
 Septante et sept fois septante fois douloureuse.  
-À celle qui est infiniment touchante.  
+[p. 76] À celle qui est infiniment touchante.  
 Parce qu’aussi elle est infiniment touchée.
 
   
@@ -1706,7 +1706,7 @@ Autant l’enfant l’emporte sur l’homme en jeunesse.
 Autant et septante fois autant elle l’emporte sur les saints, (sur les plus grands saints même), en jeunesse et en enfance.  
 
   
-Autant l’enfant l’emporte sur l’homme en espérance.  
+[p. 77] Autant l’enfant l’emporte sur l’homme en espérance.  
 
 Autant et septante fois autant elle l’emporte sur les saints, (sur les plus grands saints mêmes), en foi, en charité, en **espérance**.
 
@@ -1737,7 +1737,7 @@ Mais quel berger mon enfant.
 Berger de quel troupeau. Pasteur de quelles brebis.  
 En quel pays du monde.  
 
-Pasteur des cent brebis qui sont demeurées dans le bercail, pasteur de la brebis égarée, pasteur de la brebis qui revient,  
+Pasteur des cent brebis qui sont demeurées dans le [p. 78] bercail, pasteur de la brebis égarée, pasteur de la brebis qui revient,  
 Et qui pour l’aider à revenir, car ses jambes ne peuvent plus la porter,  
 
 Ses jambes fourbues,
@@ -1765,7 +1765,7 @@ Les deux pieds de derrière bien et dûment tenus dans la main gauche,
 
 Doucement mais ferme,  
 Comme on tient un enfant quand on joue à le porter à califourchon  
-Sur les deux épaules,  
+[p. 79] Sur les deux épaules,  
 
 La jambe droite dans la main droite, la jambe gauche dans la main gauche.  
 
@@ -1799,7 +1799,7 @@ Et ce que la divine espérance met de tremblement dans la charité même.
   
   
   
-Et Dieu a eu peur d’avoir à la condamner.  
+[p. 80] Et Dieu a eu peur d’avoir à la condamner.  
   
   
 
@@ -1826,7 +1826,7 @@ Elle est la mère du berger éternel.
   
   
   
-Adonc il faut quelque jour une fois remonter  
+[p. 81] Adonc il faut quelque jour une fois remonter  
 À celle qui intercède.  
 Après Marcel et Germaine et Germain,  
 Geneviève et saint Pierre.  
@@ -1859,7 +1859,7 @@ Parce qu’aussi elle est infiniment temporelle.
 À celle qui est infiniment au-dessus de nous.  
 Parce qu’aussi elle est infiniment parmi nous.  
   
-À celle qui est la mère et la reine des anges.  
+[p. 82] À celle qui est la mère et la reine des anges.  
 Parce qu’aussi elle est la mère et la reine des hommes.  
 *Reine des deux, régente terrienne.*  
   
@@ -1891,7 +1891,7 @@ Parce qu’elle est pleine de grâce.
   
   
 Celle qui est infiniment reine  
-Parce qu’elle est la plus humble des créatures.  
+[p. 83] Parce qu’elle est la plus humble des créatures.  
 
 Parce qu’elle était une pauvre femme, une misérable femme, une pauvre juive de Judée.  
 
@@ -1925,7 +1925,7 @@ Et parce qu’elle est pleine de grâce et pleine d’efficace
 D’avoir conçu et d’avoir enfanté,  
 D’avoir nourri et d’avoir porté  
 L’Homme qui a craint,  
-L’Homme qui a espéré.  
+[p. 84] L’Homme qui a espéré.  
   
 
 (Et il avait bien raison d’espérer, puisqu’il a réussi à sauver tant de saintes et tant de saints. Au moins pour commencer. En somme enfin il a réussi tout de même).
@@ -1954,7 +1954,7 @@ je vais t’expliquer pourquoi,
 comment, en quoi  
 la sainte Vierge est une créature unique, rare,  
 D’une rareté infinie,  
-Entre toutes précellente,  
+[p. 85] Entre toutes précellente,  
 Unique entre toutes les créatures.  
 Suis-moi bien. Je ne sais si tu me comprendras bien.  
 Toute la création était pure. Suis-moi bien.  
@@ -1986,7 +1986,7 @@ Dans toute la création,
 
 le porche.
 
-De la pureté native, de la jeune pureté, de la pureté première, de la pureté créée, de la pureté enfant, de la pureté de la création même.  
+[p. 86] De la pureté native, de la jeune pureté, de la pureté première, de la pureté créée, de la pureté enfant, de la pureté de la création même.  
 
   
   
@@ -2015,7 +2015,7 @@ Pour être femme et pourtant pour être pure.
 En quoi elle est à ce point une créature unique. Mais suis-moi bien.  
 
 À toutes les créatures il manque quelque chose.  
-Non seulement qu’elles ne sont point le Créateur,  
+[p. 87] Non seulement qu’elles ne sont point le Créateur,  
 Dieu leur créateur.  
 (Ceci c’est dans l’ordre.  
 C’est l’ordre même).  
@@ -2050,7 +2050,7 @@ Mais qu’elle est une créature unique entre toutes les créatures.
   
   
   
-Littéralement la première après Dieu. Après le Créateur.  
+[p. 88] Littéralement la première après Dieu. Après le Créateur.  
 Aussitôt après.  
 Celle que l’on trouve en descendant, aussitôt que l’on descend de Dieu  
 Dans la céleste hiérarchie.  
@@ -2079,7 +2079,7 @@ Aussi pure que Ève avant le premier péché.
   
   
 
-*Voyez à ne pas mépriser un de ces petits : en effet je vous le dis, que leurs anges dans les deux voient toujours la face de mon Père, qui est aux cieux.*  
+[p. 89] *Voyez à ne pas mépriser un de ces petits : en effet je vous le dis, que leurs anges dans les deux voient toujours la face de mon Père, qui est aux cieux.*  
 
   
 *En effet le Fils de l’homme est venu sauver ce qui avait péri.*  
@@ -2107,7 +2107,7 @@ Aussi pure que Ève avant le premier péché.
   
 Le Bon Pasteur c’est-à-dire le bon berger.  
 Par elle il a connu l’inquiétude.  
-Par celle-ci qui n’est point restée avec les quatre-vingt-dix-neuf autres.  
+[p. 90] Par celle-ci qui n’est point restée avec les quatre-vingt-dix-neuf autres.  
 La mortelle inquiétude.  
 (La dévorante inquiétude au cœur de Jésus).  
 L’inquiétude de ne pas la retrouver. De ne pas savoir.  
@@ -2137,7 +2137,7 @@ Mais par cette sotte de petite brebis d’âme (qui lui a fait une si grande peu
   
   
 
-Par cette petite brebis de rien du tout qui s’était égarée, par cette créature brebis  
+[p. 91] Par cette petite brebis de rien du tout qui s’était égarée, par cette créature brebis  
 
 Homme, fait homme, il a connu la bourgeonnante espérance,  
 
@@ -2165,7 +2165,7 @@ Elle n’est pas seulement la première entre toutes les femmes,
 *Bénie entre toutes les femmes,*  
   
 Elle n’est pas seulement la première entre toutes les créatures,  
-Elle est une créature unique, infiniment unique, infiniment rare.  
+[p. 92] Elle est une créature unique, infiniment unique, infiniment rare.  
   
   
   
@@ -2193,7 +2193,7 @@ Et l’âme est liée à la boue et à la cendre.
 À la boue quand il pleut et à la cendre quand il fait sec.  
 Et pourtant liée ainsi il faut que l’âme fasse son salut.  
 
-Comme un bon cheval de labour, comme une bête loyale et vigoureuse, comme une grosse bête lorraine qui tire la charrue.  
+[p. 93] Comme un bon cheval de labour, comme une bête loyale et vigoureuse, comme une grosse bête lorraine qui tire la charrue.  
 De sa vigueur et de sa force il ne faut pas seulement qu’elle se meuve elle-même, qu’elle se tire, qu’elle se traîne elle-même.  
 
 Qu’elle se porte sur ses quatre pieds.  
@@ -2225,7 +2225,7 @@ Encore il faut qu’elle tire et qu’elle traîne
 
 Ce corps enfoncé dans la terre qui laboure derrière elle la glèbe de la terre.  
 
-Ce corps inerte, sans elle inanimé.  
+[p. 94] Ce corps inerte, sans elle inanimé.  
 Inerte sans elle, laborieux par elle,  
 Qui animé par elle travailleur peut labourer cette terre,  
 Réussit à la labourer.  
@@ -2254,7 +2254,7 @@ Pour une captivité éternelle.
   
   
   
-Comme un bon laboureur pour labourer cette lourde terre,  
+[p. 95] Comme un bon laboureur pour labourer cette lourde terre,  
 Qui poisse au soc de la charrue,  
 Attelle au cheval vigoureux la charrue (elle-même vigoureuse,  
 Mais en elle-même inerte),  
@@ -2280,7 +2280,7 @@ Car nul des deux, ni l’un ni l’autre ne sera sauvé sans l’autre.
 
 Nous n’avons pas le choix. Il faut être deux mains jointes ou deux poignets liés.  
 
-Deux mains jointes qui montent jointes pour la félicité.  
+[p. 96] Deux mains jointes qui montent jointes pour la félicité.  
 Deux poignets liés qui retombent liés pour la captivité.  
 Ni les mains ne seront disjointes ni les poignets ne seront déliés.  
 Car Dieu a lui-même attaché l’immortel au mortel.  
@@ -2306,7 +2306,7 @@ Comme un homme riche qui vient à vouloir passer sur un pont.
 Il paye au péager qui a une petite guérite à l’entrée du pont.  
 
 Il paye un sou pour lui et ensemble un sou aussi pour son serviteur qui le suit.  
-Ainsi il faut que l’âme paye pour l’âme et le corps, il faut que l’âme fasse pour l’âme et le corps.  
+[p. 97] Ainsi il faut que l’âme paye pour l’âme et le corps, il faut que l’âme fasse pour l’âme et le corps.  
 
 Car c’est toujours elle, l’âme, qui est un homme riche,  
 
@@ -2338,7 +2338,7 @@ Les péchés de la chair et de la terrestre terre que les anges ne connaissent q
 Comme une histoire d’un autre monde.  
 Et presque pour ainsi dire d’une autre création.  
   
-Les péchés charnels que les anges ne connaissent point.  
+[p. 98] Les péchés charnels que les anges ne connaissent point.  
 Je veux dire qu’ils n’ont point éprouvés.  
   
 Les péchés du corps et du cœur terrestre.  
@@ -2371,7 +2371,7 @@ Quand le sang s’affaisse dans le cœur, le péché de désespoir.
 Et sur le chemin du désespoir, mon enfant, la plus grande tentation qui ait jamais passé dans le monde.  
 
 Quand le sang tremble et s’affole dans le cœur.  
-La plus grande tentation charnelle.  
+[p. 99] La plus grande tentation charnelle.  
 Mais est-ce bien une tentation.  
 La tentation de la mortelle inquiétude.  
 Quand le Pasteur même eut peur et trembla dans son cœur  
@@ -2400,7 +2400,7 @@ Fut racheté par la mise en croix d’un corps d’homme.
 
 Quand les épines de la couronne d’épines firent dégoutter du front sur la face des gouttes d’un sang d’homme.  
 Quand les quatre clous des membres firent dégoutter *par* **terre** et sur le bois de la croix un sang d’homme.  
-Quand la lance romaine, perçant un flanc d’homme, fit couler sur le flanc un sang d’homme.  
+[p. 100] Quand la lance romaine, perçant un flanc d’homme, fit couler sur le flanc un sang d’homme.  
 
   
   
@@ -2432,7 +2432,7 @@ Un seul :
 *voient toujours la face de mon Père, qui est aux cieux.*  
   
   
-Comme on voit, comme on sent la sève au mois de mai  
+[p. 101] Comme on voit, comme on sent la sève au mois de mai  
 Poindre sous la dure écorce,  
 Ainsi on sent, ainsi on voit au mois de Pâques  
 Un sang nouveau monter et poindre  
@@ -2459,7 +2459,7 @@ Qui gonfle et qui bourdonne dans tout le corps comme une tempête de bourdonneme
 Et qui bat aux tempes comme un roulement de tambour.  
 L’antique orgueil, vieux comme la race, vieux comme la chair,  
 et comme la sève du bouleau.  
-Comme la sève et le sang de l’orgueil, comme la sève et le sang du chêne  
+[p. 102] Comme la sève et le sang de l’orgueil, comme la sève et le sang du chêne  
 L’orgueil charnel voilà ce qu’ils ne connaissent pas,  
 Ce qu’ils n’ont aucunement éprouvé.  
 Ils ont bien eu leur orgueil aussi, j’entends ceux qui se sont perdus  
@@ -2484,7 +2484,7 @@ Et qui aussi n’a pu être racheté que par la chair et le sang.
 Un orgueil tout bouffi de sang  
 Qui bourdonne dans les oreilles  
 Par le bourdonnement du sang,  
-Un orgueil qui injecte les yeux de sang,  
+[p. 103] Un orgueil qui injecte les yeux de sang,  
 Et qui bat le tambour dans les tempes,  
 Voilà ce qu’ils ne connaissent point.  
   
@@ -2515,7 +2515,7 @@ Qui n’a pu être compensée
 
 Que par l’effrayante, que par l’affreuse maigreur,  
 Que par le décharnement  
-De Jésus sur sa croix.  
+[p. 104] De Jésus sur sa croix.  
   
   
 
@@ -2544,7 +2544,7 @@ Quel écrasement, quel commandement d’espérance.
 Jésus-Christ, mon enfant, n’est pas venu pour nous dire des fariboles.  
 Tu comprends, il n’a pas fait le voyage de venir sur la terre,
 
-Un grand voyage, entre nous,  
+[p. 105] Un grand voyage, entre nous,  
 (Et il était si bien où il était).  
 (Avant de venir.  
 Il n’avait pas tous nos soucis).  
@@ -2575,7 +2575,7 @@ Sa vie d’homme et sa vie d’ouvrier et sa vie de prêtre et sa vie de saint e
 Sa vie de fidèle,  
 Sa vie de Jésus,  
 Pour venir ensuite (en même temps) nous débiter des sornettes.  
-Il n’a pas mis, il n’a pas employé, il n’a pas dépensé tout ça,
+Il [p. 106] n’a pas mis, il n’a pas employé, il n’a pas dépensé tout ça,
 
 Il n’a pas fait toute cette dépense  
 Considérable  
@@ -2608,7 +2608,7 @@ Nourries, portées, chauffées, chaudes dans un cœur vivant.
 Nullement conservées moisies dans des petites boîtes en bois ou en carton.  
 
 Comme Jésus a pris, a été forcé de prendre corps, de revêtir la chair  
-Pour prononcer ces paroles (charnelles) et pour les faire entendre,  
+[p. 107] Pour prononcer ces paroles (charnelles) et pour les faire entendre,  
 Pour pouvoir les prononcer,
 
 Ainsi nous, pareillement nous, *à l’imitation de Jésus*,  
@@ -2635,7 +2635,7 @@ Parce qu’il a prononcé temporellement et charnellement les paroles éternelle
 C’est à nous, infirmes, qu’il a été donné,  
 C’est de nous qu’il dépend, infirmes et charnels,  
 De faire vivre et de nourrir et de garder vivantes dans le temps  
-Ces paroles prononcées vivantes dans le temps.  
+[p. 108] Ces paroles prononcées vivantes dans le temps.  
 Mystère des mystères, ce privilège nous a été donné,  
 Ce privilège incroyable, exorbitant,  
 De conserver vivantes les paroles de vie,
@@ -2670,7 +2670,7 @@ Ainsi nous toutes enfants de toutes les paroisses
 Nous sommes appelées à nourrir la parole du fils de Dieu.  
   
   
-Ô misère, ô malheur, c’est à nous qu’il revient,  
+[p. 109] Ô misère, ô malheur, c’est à nous qu’il revient,  
 C’est à nous qu’il appartient, c’est de nous qu’il dépend  
 De la faire entendre dans les siècles des siècles,
 
@@ -2702,7 +2702,7 @@ D’assurer aux Paroles une deuxième éternité
 Éternelle.  
 Une perpétuité singulière.  
 
-C’est à nous qu’il appartient, c’est de nous qu’il dépend d’assurer aux paroles  
+[p. 110] C’est à nous qu’il appartient, c’est de nous qu’il dépend d’assurer aux paroles  
 
 Une perpétuité éternelle, une perpétuité charnelle,  
 Une perpétuité nourrie de viande, de graisse et de sang.  
@@ -2731,7 +2731,7 @@ qui s’embauchent pour une paye pour quinze jours trois semaines seulement,
 et qui aussitôt après repartent par la route,  
 sur le chemin,  
 tournent au coin des peupliers,  
-nous simples voyageurs, pauvres voyageurs, fragiles voyageurs,  
+[p. 111] nous simples voyageurs, pauvres voyageurs, fragiles voyageurs,  
 voyageurs précaires,  
 chemineaux éternels,  
 qui entrons dans la vie et aussitôt qui sortons,  
@@ -2762,7 +2762,7 @@ Qui ne se brisera éternellement pas,
 Dans des cœurs fragiles une parole qui se retrouvera toujours.  
   
   
-C’est pour cela, mon enfant, pour cela même,  
+[p. 112] C’est pour cela, mon enfant, pour cela même,  
 (Tu t’y reconnais, tu t’y retrouves),  
 C’est pour cela qu’il faut que France, que chrétienté continue ;  
 Pour que la parole éternelle ne retombe pas morte dans un silence,  
@@ -2789,7 +2789,7 @@ Et la vie à la vie et l’éternité même au temps.
   
   
 Par celle qui garantit, par celle qui promet au matin la journée  
-Tout entière,  
+[p. 113] Tout entière,  
 Au printemps l’année  
 Tout entière,  
 À l’enfance la vie  
@@ -2821,7 +2821,7 @@ Ces hommes et ces femmes,
 (Qui deviendront des pécheurs et des saints),  
 L’une après l’autre les paroisses et dans les paroisses  
 
-(Miracle des miracles l’impérissable n’est sauvé de périr que par le périssable)  
+[p. 114] (Miracle des miracles l’impérissable n’est sauvé de périr que par le périssable)  
 
 (Et l’éternel n’est maintenu, n’est nourri éternel que par le temporel)  
 Et dans les paroisses une fois fondées, une fois créées,  
@@ -2852,7 +2852,7 @@ Depuis qu’elle fut dite.
 Jusqu’au seuil du Jugement.  
   
   
-*In saecula saeculorum.*  
+[p. 115] *In saecula saeculorum.*  
 Dans les siècles des siècles.  
 De génération en génération.  
 Depuis le commencement des siècles.  
@@ -2879,7 +2879,7 @@ Ainsi de mains en mains, de doigts en doigts,
 Du bout du doigt au bout du doigt les générations éternelles,  
 Qui éternellement vont à la messe,  
 
-Dans les mêmes poitrines, dans les mêmes cœurs jusqu’à l’enterrement du monde,  
+[p. 116] Dans les mêmes poitrines, dans les mêmes cœurs jusqu’à l’enterrement du monde,  
 
 Se relayant,  
 Dans la même espérance se passent la parole de Dieu.  
@@ -2911,7 +2911,7 @@ Une vie.
 Renversement c’est comme si  
 elle promettait  
 à la vie l’enfance,  
-à l’année le printemps,  
+[p. 117] à l’année le printemps,  
 à la journée le matin.  
   
   
@@ -2941,7 +2941,7 @@ De son Église.
 Il faut aller jusqu’au bout : Que Dieu ne manque point de sa création.  
   
   
-C’est-à-dire il dépend de nous  
+[p. 118] C’est-à-dire il dépend de nous  
 Que l’espérance ne mente pas dans le monde.  
   
   
@@ -2974,7 +2974,7 @@ Ne manque pas de sa créature.
 
 Et comme le dernier jour il y aura un grand signe de croix sur le cercueil du monde.  
 
-Parce que ce sera le dernier enterrement.  
+[p. 119] Parce que ce sera le dernier enterrement.  
 Ainsi le dernier jour il y aura un grand signe de croix de bénédiction.  
 Parce que ce sera l’accomplissement,  
 Le couronnement de l’espérance.  
@@ -3003,7 +3003,7 @@ Qui est le couronnement des rameaux d’un arbre sans épines.
 
 Jésus-Christ, mon enfant, n’est pas venu pour nous conter des fariboles,  
 
-Pendant le peu de temps qu’il avait.  
+[p. 120] Pendant le peu de temps qu’il avait.  
 Qu’est-ce que trois ans dans la vie d’un monde.  
 Dans l’éternité de ce monde.  
 
@@ -3036,7 +3036,7 @@ Comme le malin du bourg, comme le gars le plus malin au cabaret.
   
   
 
-Mais quand le Fils de Dieu, mon enfant, s’est dérangé du Ciel et de la droite de son Père.  
+[p. 121] Mais quand le Fils de Dieu, mon enfant, s’est dérangé du Ciel et de la droite de son Père.  
 
 Quand il s’est dérangé d’être assis à la droite.  
 Il n’a point fait, il n’a point fourni cette grande dépense.  
@@ -3067,7 +3067,7 @@ Et qui cherchent toujours midi à quatorze heures.
 Toi quand ta mère t’envoie faire une commission chez le boulanger,  
 Quand tu vas chez le boulanger,  
 
-Tu ne te mets pas tout d’un coup à raconter des choses extraordinaires au boulanger.  
+[p. 122] Tu ne te mets pas tout d’un coup à raconter des choses extraordinaires au boulanger.  
 
 Tu fais ta commission et puis tu t’en reviens.  
 Tu prends ton pain, tu payes, et tu t’en vas.  
@@ -3097,7 +3097,7 @@ Pour causer.
 Aussi, soit qu’il nous parlât et qu’il nous ait parlé directement,  
 Soit qu’il nous ait parlé par paraboles,  
 Que nous nommons en latin des similitudes,  
-Puisqu’il n’était point venu pour nous dire des fariboles,  
+[p. 123] Puisqu’il n’était point venu pour nous dire des fariboles,  
 Puisque toujours il nous a parlé directement et pleinement  
 Au pied de la lettre,  
 Au ras du mur,  
@@ -3125,7 +3125,7 @@ Que de le recevoir autrement, contrairement qu’il ne s’est donné.
 
 C’est la plus grave injure, peut-être la seule injure que nous puissions lui faire.  
 
-Une couronne a été faite une fois : c’était une couronne d’épines.  
+[p. 124] Une couronne a été faite une fois : c’était une couronne d’épines.  
 Et le front et la tête ont saigné sous cette couronne de dérision.  
 Et le sang perlait par gouttes et le sang s’est collé dans les cheveux.  
   
@@ -3151,7 +3151,7 @@ Toute embaumée, toute fraîche aux tempes, toute tendre et embaumante.
 Toute faite pour aujourd’hui, pour en avant, pour demain.  
 Pour éternellement, pour après-demain.  
 
-Toute faite de pointes menues, de pointes tendres, de commencements de pointes.  
+[p. 125] Toute faite de pointes menues, de pointes tendres, de commencements de pointes.  
 
 Feuillues, fleuries d’avance,  
 Qui sont les pointes des bourgeons, tendres, fraîches,  
@@ -3178,7 +3178,7 @@ Et c’est la couronne, le couronnement de l’espérance.
 
 Comme une mère fait un diadème de ses doigts allongés, des doigts conjoints et affrontés de ses deux mains fraîches  
 
-Autour du front brûlant de son enfant  
+[p. 126] Autour du front brûlant de son enfant  
 Pour apaiser ce front brûlant, cette fièvre,  
 
 Ainsi une couronne éternelle a été tressée pour apaiser le front brûlant.  
@@ -3212,7 +3212,7 @@ Il faut avoir cette foi en Dieu que d’espérer en lui.
 Il faut croire en lui, qui est d’espérer.  
   
   
-Il faut avoir confiance en Dieu, il a bien eu confiance en nous.  
+[p. 127] Il faut avoir confiance en Dieu, il a bien eu confiance en nous.  
 Il faut faire confiance à Dieu, il nous a bien l’ait confiance à nous.  
 Il faut faire espérance à Dieu, il nous a bien fait espérance à nous.  
 Il faut faire crédit à Dieu, il nous a bien fait crédit à nous.  
@@ -3230,7 +3230,7 @@ C’est un miracle. Un miracle perpétuel, un miracle d’avance, Dieu a pris le
 Tous les sentiments, tous les mouvements que nous devons avoir pour Dieu,  
 
 Dieu les a eus pour nous, il a commencé de les avoir pour nous.  
-Singulier retournement qui court au long de tous les mystères,  
+[p. 128] Singulier retournement qui court au long de tous les mystères,  
 Et les redouble, et les agrandit à l’infini,  
 
 Il faut avoir confiance en Dieu, mon enfant, il a bien eu confiance en nous.  
@@ -3259,7 +3259,7 @@ Dieu a placé son espérance, sa pauvre espérance en chacun de nous, dans le pl
   
   
 
-Dieu nous a confié son fils, hélas hélas, Dieu nous a confié notre salut, le soin de notre salut. Il a fait dépendre de nous et son Fils et notre salut et ainsi son espérance même ; et nous ne mettrions pas notre espérance en lui.  
+[p. 129] Dieu nous a confié son fils, hélas hélas, Dieu nous a confié notre salut, le soin de notre salut. Il a fait dépendre de nous et son Fils et notre salut et ainsi son espérance même ; et nous ne mettrions pas notre espérance en lui.  
 
   
   
@@ -3286,7 +3286,7 @@ Comme il nous a parlé tout ainsi nous devons l’entendre.
 Or, mon enfant, s’il en est ainsi, si c’est ainsi que nous devons entendre Jésus.  
 
 Que nous devons entendre Dieu.  
-Littéralement.  
+[p. 130] Littéralement.  
 Au pied de la lettre.  
 Rigoureusement, simplement, pleinement, exactement, sainement.  
 Au ras du mur.  
@@ -3315,7 +3315,7 @@ Espoir incroyable, espoir inespéré *Ainsi n’est pas*
   
   
   
-*Et il leur fit cette parabole, disant :*  
+[p. 131] *Et il leur fit cette parabole, disant :*  
 *Quel homme de vous, qui a cent brebis ;*  
 (Ceci est selon saint Luc) ;  
 *Et s’il en perd une,*  
@@ -3352,7 +3352,7 @@ C’était fait.
 
   
 
-Or qu’est-ce que la pénitence, mon enfant, qu’est-ce qu’il y a donc dans la pénitence. Quelle est donc cette vertu secrète de la pénitence.  
+[p. 132] Or qu’est-ce que la pénitence, mon enfant, qu’est-ce qu’il y a donc dans la pénitence. Quelle est donc cette vertu secrète de la pénitence.  
 
 Mon enfant c’est singulier, c’est étrange, c’est inquiétant.  
 Qu’est-ce qu’il y a donc d’extraordinaire dans cette pénitence.  
@@ -3378,7 +3378,7 @@ En quoi un peut-il valoir quatre-vingt-dix-neuf.
 
 Ne sommes-nous pas tous enfants de Dieu. Également sur le même pied.  
 En quoi, comment, pourquoi une brebis vaut-elle quatre-vingt-dix-neuf brebis.  
-Et surtout pourquoi c’est justement celle qui s’est égarée, *qui avait péri,* qui vaut justement les quatre-vingt-dix-neuf autres, les quatre-vingt-dix-neuf qui ne s’étaient pas égarées.  
+[p. 133] Et surtout pourquoi c’est justement celle qui s’est égarée, *qui avait péri,* qui vaut justement les quatre-vingt-dix-neuf autres, les quatre-vingt-dix-neuf qui ne s’étaient pas égarées.  
 Pourquoi, quel est ce mystère, quel est ce secret, c’est suspect, comment, pourquoi, en quoi une âme vaudrait-elle quatre-vingt-dix-neuf âmes, c’est un peu fort.  
 
 C’est tout de même un peu fort, quand on y pense.  
@@ -3397,7 +3397,7 @@ C’est injuste. Quelle est cette invention, cette nouvelle invention.
 C’est injuste. Voilà une âme, (et c’est justement celle qui s’était perdue), qui vaut autant, qui compte autant, qui réjouit autant que ces quatre-vingt-dix-neuf malheureuses qui étaient demeurées constantes.  
 Pourquoi ; en quoi ; comment. Voilà un qui pèse autant dans la balance de Dieu que quatre-vingt-dix neuf. Qui pèse autant ? Peut-être qui pèse plus. En secret. On ne sait jamais. J’ai bien peur. Secrètement on a l’impression qu’il pèse plus, quand on lit cette parabole.  
 Donc voilà un pécheur, disons-le, qui pèse au moins autant que quatre-vingt-dix-neuf justes.  
-Qui pèse même peut-être plus. On ne sait jamais. Quand une fois on est entré dans l’injustice.  
+[p. 134] Qui pèse même peut-être plus. On ne sait jamais. Quand une fois on est entré dans l’injustice.  
 
 On ne sait plus où l’on va.  
 
@@ -3427,7 +3427,7 @@ Et pourtant c’est celui-là, nul autre, c’est cette brebis, c’est ce péch
 
 Que Dieu, que Jésus rapporte sur ses épaules, abandonnant les autres.  
 
-Enfin je veux dire (seulement) les laissant pendant ce temps à elles-mêmes.  
+[p. 135] Enfin je veux dire (seulement) les laissant pendant ce temps à elles-mêmes.  
 
 La pénitence, nous le savons, ça n’est déjà pas si brillant que ça.  
 Ça n’est pas si reluisant.  
@@ -3454,7 +3454,7 @@ C’est qu’elle était morte et qu’elle est ressuscitée.
   
 
 Puisqu’il faut tout prendre au pied de la lettre, mon enfant,  
-Littéralement comme Jésus était mort et est ressuscité d’entre les morts,  
+[p. 136] Littéralement comme Jésus était mort et est ressuscité d’entre les morts,  
 
 Ainsi cette brebis était perdue, ainsi cette brebis était morte,  
 
@@ -3483,7 +3483,7 @@ Espérance.
   
 Voilà, mon enfant, quel secret. Voilà quel mystère.  
 
-Voilà quelle grandeur, (cachée), quelle source incroyable de grandeur il y a dans cette pénitence. Dans cette honteuse pénitence. Secrètement, publiquement honteuse et réellement  
+Voilà quelle grandeur, (cachée), quelle source incroyable de grandeur il y a dans cette pénitence. [p. 137] Dans cette honteuse pénitence. Secrètement, publiquement honteuse et réellement  
 
 Peut-être la plus glorieuse de toutes. C’est qu’une pénitence de l’homme  
 Est un couronnement d’une espérance de Dieu.  
@@ -3513,7 +3513,7 @@ A été pour lui, en lui, le couronnement d’une espérance
 
   
   
-Car tous les autres Dieu les aime en amour.  
+[p. 138] Car tous les autres Dieu les aime en amour.  
 Mais cette brebis Jésus l’a aimée aussi en espoir.  
 Et tous les autres, tout le monde Dieu nous aime en charité.  
 Mais le pécheur il y a eu un jour où Dieu l’a aimé en espérance.  
@@ -3538,7 +3538,7 @@ Telle la force unique de sève au cœur d’un chêne.
   
 
 Nous sommes tous enfants de Dieu, mon enfant, également ; sur le même pied.  
-Il faut tout entendre au pied de la lettre, mon enfant, littéralement cette âme qui a fait jouer l’espérance de Dieu, qui a couronné l’espérance de Dieu  
+Il faut tout entendre au pied de la lettre, mon enfant, [p. 139] littéralement cette âme qui a fait jouer l’espérance de Dieu, qui a couronné l’espérance de Dieu  
 Comme Jésus morte (plus morte que Jésus) de sa propre mort est ressuscitée d’entre les mortes.  
 (Plus morte que Jésus, infiniment plus morte, éternellement plus morte, car elle était morte de la mort éternelle).  
 
@@ -3566,7 +3566,7 @@ C’est lui qui s’est mis à ce point, sur ce pied, qui y a été mis, qui a s
 Singulière vertu de l’espérance, singulier mystère, elle n’est pas une vertu comme les autres, elle est une vertu contre les autres.  
 Elle prend le contre-pied de toutes les autres. Elle s’adosse pour ainsi dire aux autres, à toutes les autres.
 
-Et elle leur tient tête. À toutes les vertus. À tous les mystères.  
+[p. 140] Et elle leur tient tête. À toutes les vertus. À tous les mystères.  
 Elle les remonte pour ainsi dire, elle va à contre courant.  
 Elle remonte le courant des autres.  
 Elle n’est point une esclave, cette enfant est une forte tête.  
@@ -3596,7 +3596,7 @@ C’est Dieu qui commence par l’avoir pour nous.
   
   
 Celui qui aime se met, par cela même,  
-Par cela seulement, dès par cela dans la dépendance,
+[p. 141] Par cela seulement, dès par cela dans la dépendance,
 
 Celui qui aime tombe dans la servitude de celui qui est aimé.  
 C’est l’habitude, c’est la loi commune.  
@@ -3627,7 +3627,7 @@ Où nous devons être, c’est lui qui s’est mis.
 Qu’il a à craindre, à espérer, enfin à attendre du dernier des hommes.  
 Qu’il est aux mains du dernier des pécheurs.  
 
-(Mais le corps de Jésus, dans toute église, n’est-il pas aux mains du dernier des pécheurs.
+[p. 142] (Mais le corps de Jésus, dans toute église, n’est-il pas aux mains du dernier des pécheurs.
 
 À la merci du dernier des soldats)  
 Qu’il a à redouter, tout, de nous.  
@@ -3658,7 +3658,7 @@ Il faut qu’il attende que monsieur le pécheur veuille bien un peu penser à s
 
   
   
-Voilà la situation que Dieu s’est faite.
+[p. 143] Voilà la situation que Dieu s’est faite.
 
 Celui qui aime tombe sous la servitude de celui qui est aimé.  
 Par là même.  
@@ -3684,7 +3684,7 @@ On lui a tout permis.
 En toute confiance.  
 
 On lui a remis, on lui a permis son propre salut, le corps de Jésus, l’espérance de Dieu.  
-Dieu s’est mis sur ce pied. Comme la plus misérable créature a pu librement  
+[p. 144] Dieu s’est mis sur ce pied. Comme la plus misérable créature a pu librement  
 
 Souffleter librement la face de Jésus,
 
@@ -3714,7 +3714,7 @@ couronner
 Une espérance de Dieu.  
   
   
-Et c’est de nous que Dieu attend  
+[p. 145] Et c’est de nous que Dieu attend  
 Le couronnement ou le découronnement d’une  
 espérance de lui.
 
@@ -3742,7 +3742,7 @@ Comme elle redresse toutes les vertus.
   
   
 Nous pouvons lui manquer.  
-Ne pas répondre à son appel.  
+[p. 146] Ne pas répondre à son appel.  
 Ne pas répondre à son espérance. Faire défaut. Manquer. Ne pas être là.  
 Effrayant pouvoir.  
 Les calculs de Dieu par nous peuvent ne pas tomber juste.
@@ -3771,7 +3771,7 @@ En nous.
 Quel dépouillement, de soi, de son pouvoir.  
 Quelle imprudence.  
 Quelle imprévision, quelle imprévoyance,  
-Quelle improvidence  
+[p. 147] Quelle improvidence  
 de Dieu.  
 Nous pouvons faire défaut.  
 Nous pouvons faire faute.  
@@ -3802,7 +3802,7 @@ Tellement la fête est grande.
 (C’est la fête de saint Loup).  
 Mais Dieu a aussi ses dimanches dans le ciel.  
 Son dimanche de Pâques.  
-Et il a aussi des cloches, quand il veut.  
+[p. 148] Et il a aussi des cloches, quand il veut.  
   
   
   
@@ -3828,7 +3828,7 @@ Et ils font tout de même une seule armée.
 Et ils sont tous les soldats (de l’armée) du roi, et les capitaines.  
 Mais enfin ils proviennent d’une province ou d’une autre.  
 Ou d’une marche. Les uns de l’une, les autres de l’autre.  
-Ou d’outre Loire ou de par ici de la Loire.  
+[p. 149] Ou d’outre Loire ou de par ici de la Loire.  
 
 Ainsi, (et autrement), il faut le dire il y a, il faut dire le mot il y a deux races de saints dans le ciel.  
 
@@ -3857,7 +3857,7 @@ Et ceux qui ont inspiré une inquiétude
 Mortelle.  
 
 Ceux qui n’ont pas fait jouer l’espérance et ceux qui ont fait jouer l’espérance.  
-Ceux dont on n’a jamais rien craint, rien redouté de sérieux, et ceux dont on a failli désespérer, Dieu nous en garde.  
+Ceux dont on n’a jamais rien craint, rien redouté de [p. 150] sérieux, et ceux dont on a failli désespérer, Dieu nous en garde.  
 
 Quel grand combat.  
   
@@ -3889,7 +3889,7 @@ Heureusement qu’il n’y a aucune jalousie dans le ciel.
 Au contraire.  
 Puisqu’il y a la communion des saints.  
 
-Heureusement qu’ils ne sont point jaloux les uns des autres. Mais tous ensemble au contraire ils sont liés comme les doigts de la main.  
+Heureusement qu’ils ne sont point jaloux les uns des [p. 151] autres. Mais tous ensemble au contraire ils sont liés comme les doigts de la main.  
 Car tous ensemble ils passent tout leur temps toute leur sainte journée ensemble à comploter contre Dieu.  
 
 Devant Dieu.  
@@ -3918,7 +3918,7 @@ Ont eux-mêmes un patron et une patronne.
 Un saint et une sainte.  
 Qui est autant  
 (Et septante fois autant) au-dessus d’eux qu’ils sont au-dessus de nous  
-Eux-mêmes.  
+[p. 152] Eux-mêmes.  
 
 Qui est pour eux ce qu’ils sont pour nous, et septante fois ce qu’ils sont pour nous.  
 
@@ -3948,7 +3948,7 @@ Mais comme dans une église de campagne il y a plusieurs voix
 Qui louent Dieu.  
 Par exemple les hommes et les femmes.  
 Ou encore les hommes et les enfants.  
-Ainsi dans le ciel il a plu, il a été agréable à sa sagesse.  
+[p. 153] Ainsi dans le ciel il a plu, il a été agréable à sa sagesse.  
 Et à son contentement.  
 D’être loué, d’être chanté, d’être combattu par deux voix.  
 Par deux langages, par deux chœurs.  
@@ -3985,7 +3985,7 @@ Si elle en perd une,
 *Réjouissez-vous avec moi,*  
 *Parce que j’ai trouvé la drachme que j’avais perdue.*  
   
-*Ainsi je vous le dis,*  
+[p. 154] *Ainsi je vous le dis,*  
 *Il y aura de la joie devant les anges de Dieu,*  
 *Sur un pécheur faisant pénitence.*  
   
@@ -4019,7 +4019,7 @@ Et que la parabole de la drachme égarée.
   
   
 
-Toutes les paraboles sont belles, mon enfant, toutes les paraboles sont grandes, toutes les paraboles sont chères.  
+[p. 155] Toutes les paraboles sont belles, mon enfant, toutes les paraboles sont grandes, toutes les paraboles sont chères.  
 
 Toutes les paraboles sont la parole et le Verbe,  
 La parole de Dieu, la parole de Jésus.  
@@ -4045,7 +4045,7 @@ C’est peut-être qu’elles ont en elles comme une jeunesse, comme une enfance
 
 Insoupçonnée ailleurs.  
 
-Entre toutes elles sont jeunes, entre toutes elles sont fraîches, entre toutes elles sont enfants, entre toutes elles sont inusées.  
+[p. 156] Entre toutes elles sont jeunes, entre toutes elles sont fraîches, entre toutes elles sont enfants, entre toutes elles sont inusées.  
 
 Invieillies.  
 Non usées, non vieillies.  
@@ -4072,7 +4072,7 @@ Entre elles.
 Sœurs entre elles comme trois enfants toutes jeunes.  
 Également chères, également secrètes.  
 Secrètement aimées. Également aimées.  
-Et comme plus intérieures que toutes les autres.  
+[p. 157] Et comme plus intérieures que toutes les autres.  
 Répondant comme à une voix intérieure plus profonde.  
 
 Mais entre toutes ; entre toutes les trois voici la troisième parabole qui s’avance.  
@@ -4104,7 +4104,7 @@ On ne sait quel point comme plus intérieur et plus profond.
 Des hommes innombrables, depuis qu’elle sert, des chrétiens innombrables ont pleuré sur elle.  
 
 (À moins d’avoir un cœur de pierre).  
-Ont pleuré par elle.  
+[p. 158] Ont pleuré par elle.  
 Dans les siècles des hommes pleureront.  
 Rien que d’y penser, rien que de la voir qui pourrait.  
 Qui saurait retenir ses larmes.  
@@ -4133,7 +4133,7 @@ Qu’il l’entendrait.
 *Un homme avait deux fils.* Elle est belle dans Luc. Elle est belle partout.  
 Elle n’est que dans Luc, elle est partout.  
 Elle est belle sur la terre et dans le ciel. Elle est belle partout.  
-Rien que d’y penser, un sanglot vous en monte à la gorge.  
+[p. 159] Rien que d’y penser, un sanglot vous en monte à la gorge.  
 C’est la parole de Jésus qui a eu le plus grand retentissement  
 Dans le monde.  
 Qui a trouvé la résonance la plus profonde  
@@ -4165,7 +4165,7 @@ Point unique, fortune unique, force unique d’attache.
 Attachement unique, liaison du cœur fidèle.  
 Et du cœur infidèle.  
 
-Toutes les paraboles sont belles, mon enfant, toutes les paraboles sont grandes.  
+[p. 160] Toutes les paraboles sont belles, mon enfant, toutes les paraboles sont grandes.  
 
 Et notamment les trois paraboles de l’espérance.  
 
@@ -4195,7 +4195,7 @@ Fidèle, infidèle.
 Connu, inconnu.  
 Un point d’écho unique.  
 C’est la seule que le pécheur n’a jamais fait taire dans son cœur.  
-Quand une fois cette parole a mordu au cœur  
+[p. 161] Quand une fois cette parole a mordu au cœur  
 Le cœur infidèle et le cœur fidèle,  
 Nulle volupté n’effacera plus  
 La trace de ses dents.  
@@ -4226,7 +4226,7 @@ Il jette au bord du chemin, dans la ronce et dans les pierres
 Comme inutiles et embarrassants et qui l’embêtent les biens les plus précieux. Les biens les plus sacrés.  
 
 La parole de Dieu, les plus purs trésors.  
-Mais il y a une parole de Dieu qu’il ne rejettera point.  
+[p. 162] Mais il y a une parole de Dieu qu’il ne rejettera point.  
 Sur laquelle tout homme a pleuré tant de fois.  
 Sur laquelle, par la vertu de laquelle. Par laquelle  
 Et il est comme les autres, il a pleuré aussi.  
@@ -4256,7 +4256,7 @@ Et si loin qu’aille l’homme, cet homme qui se perd,
 En quelque pays,  
 En quelque obscurité,  
 Loin du foyer, loin du cœur,  
-Et quelles que soient les ténèbres où il s’enfonce,  
+[p. 163] Et quelles que soient les ténèbres où il s’enfonce,  
 Les ténèbres qui voilent ses yeux,  
 
 Toujours une lueur veille, toujours une flamme veille, un point de flamme.  
@@ -4285,7 +4285,7 @@ Car tout à fait au fond, au fond de sa honte et de son péché il aime (mieux) 
 
   
 
-Un point douloureux demeure, un point de pensée, un point d’inquiétude. Un bourgeon d’espérance.  
+[p. 164] Un point douloureux demeure, un point de pensée, un point d’inquiétude. Un bourgeon d’espérance.  
 
 Une lueur ne s’éteindra point et c’est  
 la Parabole troisième,  
@@ -4311,7 +4311,7 @@ En zig-zag.
 Et dans le fracas du tonnerre qui est un déchirement du ciel.  
 Et dans le roulement d’un tonnerre lointain.  
 Dans le roulement et le déroulement d’un tonnerre  
-Et dans les jours si beaux quand il ne fait pas un souffle de vent  
+[p. 165] Et dans les jours si beaux quand il ne fait pas un souffle de vent  
 En mai.  
   
   
@@ -4337,7 +4337,7 @@ Que tous les matins en se levant ils croient que la journée sera bonne.
 Cette journée.  
 Et que tous les soirs en se couchant ils croient que le lendemain.  
 Que justement le lendemain, que le jour du lendemain  
-Sera, fera une bonne journée.  
+[p. 166] Sera, fera une bonne journée.  
 Depuis tant de temps qu’il y a des jours.  
 Et que ça recommence.  
 
@@ -4365,7 +4365,7 @@ Que ça va aller.
 Qu’ils croient quand même, que ce matin ça va bien.  
 Ça ça me confond.  
 Ça ça me passe.  
-Et je n’en reviens pas moi-même.  
+[p. 167] Et je n’en reviens pas moi-même.  
 Et il faut que ma grâce soit tellement grande.  
   
   
@@ -4395,7 +4395,7 @@ Comme une oblique pluie infatigable.
 Qu’ils absorbent tout ce qui tombe comme une bonne terre de Lorraine,  
 Comme une terre généreuse et saine,  
 Bien juste, bien à point, bien meuble,  
-boit tout ce qui tombe et ne se laisse pas envahir en  
+[p. 168] boit tout ce qui tombe et ne se laisse pas envahir en  
 marais et en marécages.  
 Et en mares et en bas fonds et en marécages pleins de  
 boue et de vase,  
@@ -4425,7 +4425,7 @@ Et le repos du Sept.
 Voilà ce qui m’étonne. Et pourtant je ne suis pas facile à étonner.  
 Je suis si vieux. J’en ai tant vu. J’en ai tant fait.  
 Voilà ce qui me passe et je n’en reviens pas moi-même.  
-Et il faut que ma grâce soit tellement grande.  
+[p. 169] Et il faut que ma grâce soit tellement grande.  
   
   
   
@@ -4454,7 +4454,7 @@ Car merveille c’est de cette eau même qu’ils font jaillir la source.
   
   
   
-C’est cette eau, c’est la même eau qui court au ras des prés.  
+[p. 170] C’est cette eau, c’est la même eau qui court au ras des prés.  
 C’est la même eau saine qui monte aux tiges du blé pour le Pain.  
 C’est la même eau saine qui monte aux sarments pour le Vin.  
 
@@ -4481,7 +4481,7 @@ Et des moissonneurs et des vignerons. Des fins vignerons.
 Ces jours mauvais qui pleuvent et qui pleuvent et qui partout ailleurs empoisonneraient des pays entiers.  
 
 Des nations, des peuples entiers, des créations entières.  
-Ces pluies et ces pluies qui partout ailleurs envahiraient,  
+[p. 171] Ces pluies et ces pluies qui partout ailleurs envahiraient,  
 Envaseraient d’un limon crasseux la terre végétale,  
 Noieraient toute pousse et bourgeonnement  
 Sous les varechs et les vers de vase.  
@@ -4507,7 +4507,7 @@ Ma colère même, tu la détournes ; pour tes mystérieux, pour tes merveilleux
 
 Pour tes mystérieux, pour tes merveilleux jardins.  
 Ô peuple tu as bien appris les leçons de mon Fils.  
-Qui était un grand Jardinier.  
+[p. 172] Qui était un grand Jardinier.  
 Peuple secrètement aimé c’est toi qui as le mieux réussi.  
 Peuple jardinier toujours une eau saine arrosera tes terres.  
 Peuples ; peuple qui ne recules devant aucunes pestilences.  
@@ -4535,7 +4535,7 @@ Qui jaillit partout dans cette terre.
 
 Et dans les mystérieux.  
 Dans les merveilleux, dans les très douloureux jardins des âmes  
-Peuple jardinier qui as fait pousser les plus belles fleurs  
+[p. 173] Peuple jardinier qui as fait pousser les plus belles fleurs  
 De sainteté  
 Par la grâce de cette petite Espérance.  
   
@@ -4567,7 +4567,7 @@ Toutes les sauvageries du monde ne valent pas un beau jardin français.
 
 Honnête, modeste, ordonné.  
 C’est là que j’ai cueilli mes plus belles âmes.  
-Toutes les sauvageries du monde ne valent pas une belle ordonnance.  
+[p. 174] Toutes les sauvageries du monde ne valent pas une belle ordonnance.  
 
 Peuple honnête, peuple de jardiniers c’est lui qui fait pousser les plus belles âmes  
 
@@ -4598,7 +4598,7 @@ Mais moi je sais, (dit Dieu), que rien n’est grand comme l’ordre et que rien
 Français.
 
 Peuple honnête, plein de jeunesse,  
-Plein de ma jeunesse et de ma grâce.  
+[p. 175] Plein de ma jeunesse et de ma grâce.  
 Les eaux du ciel, tu n’en es point intimidé.  
 Tu n’en es point embarrassé, les eaux du ciel tu les détournes.  
 Les jours mauvais pleuvent et pleuvent, ils ne te corrompent point.  
@@ -4625,7 +4625,7 @@ Quels sacrifices ils m’apportent, (en secret), nul sacrifice n’est si profon
 
 Qu’un labour français.
 
-Une eau pure, une eau saine, une eau courante monte  
+[p. 176] Une eau pure, une eau saine, une eau courante monte  
 Dans les tiges de la loi du Pain.  
 Une eau saine, une eau courante monte, une eau rare  
 Dans les sarments de la loi du Vin.  
@@ -4658,7 +4658,7 @@ Ils y réussissent si merveilleusement.
   
 
   
-Peuple laborieux, peuple du plus profond labeur.  
+[p. 177] Peuple laborieux, peuple du plus profond labeur.  
 
 Ce n’est pas lui qui stagne et croupit dans les marais de la paresse.  
 Dans les mares stagnantes, dans les fosses, dans les mares croupissantes.  
@@ -4683,7 +4683,7 @@ Quelque accointement.
 Qu’il se soit fait quelque accointance entre ce peuple et cette petite Espérance.  
 
 Ils y réussissent trop bien.  
-Et il n’y a qu’eux qui y réussissent.  
+[p. 178] Et il n’y a qu’eux qui y réussissent.  
 Il faut qu’ils aient fait entre eux une espèce d’adoption.  
 Ils ont adopté l’espérance et l’espérance les a adoptés.
 
@@ -4713,7 +4713,7 @@ Et les enfants le sentent bien.
 
 L’oncle a une liberté, (et l’âge en même temps, et l’expérience), il fait tout ce qu’il veut, il est pour les enfants  
 
-Tout l’amusement de la vie.  
+[p. 179] Tout l’amusement de la vie.  
 
 Les enfants le savent. Avec lui seul avec lui de lui les propos sont amusants, de lui avec lui seul avec lui les jeux sont amusants.
 
@@ -4740,7 +4740,7 @@ Par cette accointance qu’ils ont avec cette petite Espérance.
   
   
   
-On se demande, on dit : Mais comment que ça se fait  
+[p. 180] On se demande, on dit : Mais comment que ça se fait  
 Que cette fontaine Espérance éternellement coule  
 Qu’elle jaillit éternellement, qu’elle source éternellement,  
 Qu’elle coule éternellement,
@@ -4771,7 +4771,7 @@ Et son secret n’est pas difficile.
 Si c’était avec de l’eau pure qu’elle voulût faire des sources pures,  
 
 Des sources d’eau pure,  
-Jamais elle n’en trouverait assez, dans (toute) ma création.  
+[p. 181] Jamais elle n’en trouverait assez, dans (toute) ma création.  
 Car il n’y en a pas beaucoup.  
 
 Mais c’est justement avec les eaux mauvaises qu’elle fait ses sources d’eau pure.  
@@ -4805,7 +4805,7 @@ Des âmes claires avec des âmes troubles.
 De l’eau claire avec de l’eau trouble.  
 De l’eau, des âmes enfants avec des âmes usées.  
   
-Des âmes levantes avec des âmes couchantes.  
+[p. 182] Des âmes levantes avec des âmes couchantes.  
 Des âmes courantes avec des âmes stagnantes.  
   
 Comment elle y réussit, comment elle s’y prend,  
@@ -4839,7 +4839,7 @@ Mais c’est d’une âme impure qu’elle fait une âme pure et c’est le plus
   
   
 
-Si c’était avec de l’eau pure qu’elle fît de l’eau pure, elle sait bien ce qu’elle fait, elle est maline.  
+[p. 183] Si c’était avec de l’eau pure qu’elle fît de l’eau pure, elle sait bien ce qu’elle fait, elle est maline.  
 Si c’était avec de l’eau pure, si c’était de l’eau pure qu’elle fît jaillir en source d’eau pure,  
 
 Elle en manquerait tout de suite.
@@ -4865,7 +4865,7 @@ Elle n’en manquera jamais.
 
 Il y avait une grande procession. C’était la procession de la Fête-Dieu. On portait le Saint-Sacrement. Aussi en tête les trois Théologales  
 
-Marchaient. Voyez, dit Dieu, cette petite, comme elle marche.  
+[p. 184] Marchaient. Voyez, dit Dieu, cette petite, comme elle marche.  
 Regardez-moi voir un peu.  
 
 Les autres, les deux autres marchent comme des grandes personnes, ses deux grandes sœurs. Elles savent où elles sont. Elles sont décentes. Elles savent qu’elles sont dans une procession.  
@@ -4895,7 +4895,7 @@ Sauter. Danser. Elle est si heureuse.
 (Ô peuple, peuple jardinier, qui pour les processions  
 Fais pousser les roses de France.  
 Jardinier du roi, jardinier de fleurs et de fruits, jardinier d’âmes  
-Peuple tu es mon jardinier.  
+[p. 185] Peuple tu es mon jardinier.  
 
 Jardinier dans le verger, jardinier dans le potager, jardinier dans le jardin.  
 
@@ -4924,7 +4924,7 @@ Mais la charrue et la herse et le rouleau et la pelle et la pioche et la bêche 
 Tu en fais des bonnes honnêtes ouvrières, des outils d’honnête homme.  
 Tu n’as pas peur de les approcher.  
 
-La paume de ta main polit le manche de l’outil, lui donne un beau luisant de bois.  
+[p. 186] La paume de ta main polit le manche de l’outil, lui donne un beau luisant de bois.  
 Le manche de l’outil polit la paume de ta main, lui donne un beau luisant de cuir.  
 
 Jaune.  
@@ -4955,7 +4955,7 @@ Les plus frais au pied.
 Si frais que la fraîcheur vous en remonte au cœur et jusqu’aux lèvres  
 
 Sèches. Feuillages frais  
-Et qui sont comme un baume au cœur endolori.  
+[p. 187] Et qui sont comme un baume au cœur endolori.  
 Car ils sont comme un baume au pied endolori  
 
 Au pied saignant, au pied ensanglanté. Aux pieds de Cendrillon de cette enfant ma petite Espérance  
@@ -4985,7 +4985,7 @@ Sachant qu’il en poussera toujours.
 Que tu en feras toujours pousser.  
 Peuple, peuple, le seul qui ne comptes jamais avec moi.  
 Peuple du roi, peuple roi, je te le dis, je te prendrai au roi.  
-Moi aussi je suis roi je te prendrai au roi pour mon royaume.  
+[p. 188] Moi aussi je suis roi je te prendrai au roi pour mon royaume.  
 Jardinier du roi je te prendrai au roi  
 Le jour du Couronnement  
 Pour dessiner mes jardins  
@@ -5012,7 +5012,7 @@ Peuple qui suffis plus à arracher la mauvaise herbe que la mauvaise nature à l
 
 (Et ce n’est pas peu dire. Si quelqu’un le sait, c’est moi).  
 
-Peuple plus opiniâtre, plus patient, plus recommençant que la mauvaise nature même.  
+[p. 189] Peuple plus opiniâtre, plus patient, plus recommençant que la mauvaise nature même.  
 Quand je regarde tes champs j’ai beau regarder je n’y vois pas une mauvaise herbe.  
 Ni un chardon pour les ânes. Ni cette ivraie que mon Fils nommait la zizanie  
 Et qui lui servit beaucoup pour ses similitudes. *Un homme avait deux fils.*  
@@ -5044,7 +5044,7 @@ Aux pieds de la Très Sainte et de l’Immaculée.
   
   
   
-Voyez cette petite, dit Dieu, comme elle marche.  
+[p. 190] Voyez cette petite, dit Dieu, comme elle marche.  
 Elle sauterait à la corde dans une procession.  
 
 Elle marcherait, elle avancerait en sautant à la corde, par quelque gageure.  
@@ -5071,7 +5071,7 @@ Ou quand vous allez à la messe ou aux vêpres avec vos enfants
 Ou au salut  
 
 Ou entre messe et vêpres quand vous allez vous promener avec vos enfants  
-Ils trottent devant vous comme des petits chiens. Ils avancent, ils reculent. Ils vont, ils viennent. Ils s’amusent. Ils sautent.  
+[p. 191] Ils trottent devant vous comme des petits chiens. Ils avancent, ils reculent. Ils vont, ils viennent. Ils s’amusent. Ils sautent.  
 
 Ils font vingt fois le trajet.  
 C’est qu’en effet ils ne vont pas quelque part.  
@@ -5097,7 +5097,7 @@ Ils sont plus forts que le chemin. Ils sont plus forts que la fatigue.
 Ils n’en ont jamais assez (Ainsi est l’espérance) Ils courent plus vite que le chemin.  
 Ils ne vont pas, ils ne courent pas pour arriver. Ils arrivent pour courir. Ils arrivent pour aller. Ainsi est l’espérance. Ils ne ménagent pas leurs pas. L’idée ne leur viendrait même pas  
 
-De ménager quoi que ce fût.  
+[p. 192] De ménager quoi que ce fût.  
 Ce sont les grandes personnes qui ménagent.  
 Hélas elles sont bien forcées. Mais l’enfant Espérance  
 Ne ménage jamais rien.  
@@ -5129,7 +5129,7 @@ De tous les jours
 Elle ne ménage pas ses pas, et comme elle nous traite comme elle  
 Elle ne ménage pas non plus les nôtres.  
 
-Elle ne se ménage pas ; et pareillement, ensemble elle ne ménage pas non plus les autres.  
+[p. 193] Elle ne se ménage pas ; et pareillement, ensemble elle ne ménage pas non plus les autres.  
 
 Elle nous fait recommencer vingt fois la même chose.  
 Elle nous fait aller vingt fois au même endroit.  
@@ -5159,7 +5159,7 @@ Sinon plus. Car pour l’enfant au berceau la Vie éternelle,
 La seule qui compte est masquée par cette misérable vie  
 
 Qu’il a devant lui. D’abord. Qui est devant. Par cette misérable vie terrestre.  
-Il faudra qu’il traverse. Il faudra qu’il passe par toute cette misérable vie terrestre  
+[p. 194] Il faudra qu’il traverse. Il faudra qu’il passe par toute cette misérable vie terrestre  
 
 Avant d’arriver, avant d’atteindre, pour atteindre à la Vie  
 À la seule vie qui compte. Mais le vieillard il a de la chance.  
@@ -5187,7 +5187,7 @@ D’arriver quelque part
 Terrestre. C’est d’aller, d’aller toujours, et (au contraire) de ne pas arriver.  
 C’est d’aller petitement dans la petite procession des jours ordinaires,  
 
-Grande pour le salut. Les jours vont en procession  
+[p. 195] Grande pour le salut. Les jours vont en procession  
 Et nous nous allons en procession dans les jours. Ce qui importe  
 C’est d’aller. D’aller toujours. Ce qui compte. Et comme on va.  
 
@@ -5215,7 +5215,7 @@ Que ce point où vous alliez serait un point de déception
 Terrestre. Qu’il en était un d’avance. Alors pourquoi y êtes-vous allé.  
 
 Parce que vous comprenez très bien le manège de cette petite  
-Espérance.  
+[p. 196] Espérance.  
 Pourquoi suivez-vous toujours cette enfant de déception.  
 Pourquoi donnez-vous les mains au manège de cette petite.  
 Toujours, et la vingtième fois plus premièrement que la première.  
@@ -5244,7 +5244,7 @@ Rien n’est jamais rien. Tout est nouveau. Tout est autre.
 Tout est différent.  
 Au regard de Dieu rien ne se recommence.  
 
-Ces vingt fois qu’elle nous a fait faire le même chemin pour arriver au même point  
+[p. 197] Ces vingt fois qu’elle nous a fait faire le même chemin pour arriver au même point  
 
 De vanité.  
 
@@ -5273,7 +5273,7 @@ Au regard de Dieu et celui qui l’a fait trois fois
 Trois fois plus saint et celui qui l’a fait  
 Vingt fois vingt fois plus saint. C’est comme ça que Dieu compte.  
 C’est comme ça que Dieu voit.  
-Le même chemin, deuxième n’est plus le même.  
+[p. 198] Le même chemin, deuxième n’est plus le même.  
 Tous les jours, dites-vous, tous vos jours sont les mêmes  
 Sur terre, sont le même.  
 Partant des mêmes matins vous acheminent aux mêmes soirs.  
@@ -5300,7 +5300,7 @@ Sur terre tout se recommence. Dans la même matière.
 Mais au ciel tout compte  
 Et tout s’additionne. La grâce de chaque jour  
 (Quand même elle recommencerait la grâce de la veille)  
-Au trésor éternel des grâces. Et c’est pour cela que la jeune Espérance  
+[p. 199] Au trésor éternel des grâces. Et c’est pour cela que la jeune Espérance  
 Seule ne ménage rien. Quand Jésus travaillait chez son père  
 Tous les jours il faisait la même journée.  
 Il n’avait pas une seule histoire  
@@ -5329,7 +5329,7 @@ Mais les chemins du ciel gardent éternellement toutes couches de traces
 
 Toutes traces de pas.  
 
-Sur nos chemins de la terre il n’y a qu’une seule matière, la terre,  
+[p. 200] Sur nos chemins de la terre il n’y a qu’une seule matière, la terre,  
 
 Nos chemins de la terre ne sont jamais faits que de la même terre,  
 
@@ -5360,7 +5360,7 @@ Intactes les empreintes de tous ceux
 
 Qui sont passés avant lui. Qui sont passés depuis la première heure.  
 
-Et même et pareillement  
+[p. 201] Et même et pareillement  
 Intactes ses propres empreintes à lui  
 Qui est passé avant lui.  
 
@@ -5393,7 +5393,7 @@ Toute la vie.
 Et même à ceux qui ont reçu des vocations propres  
 Extraordinaires  
 Publiques  
-Pendant toute leur vie privée, et même ailleurs, et même après  
+[p. 202] Pendant toute leur vie privée, et même ailleurs, et même après  
 Pendant les trente ans de leur vie privée, et même en autre temps  
 Car dans la vie publique même les jours ressemblent aux jours.  
 Parlant des mêmes matins vers les acheminements des mêmes soirs.  
@@ -5421,7 +5421,7 @@ Un seul était trop court. Un seul chemin. Mais vingt bout à bout
 
 (Bien que chacun des vingt soit le même que l’autre)  
 
-Sont assez longs. Ainsi quand nous disons que l’espérance nous trompe.  
+[p. 203] Sont assez longs. Ainsi quand nous disons que l’espérance nous trompe.  
 Et quand en même temps secrètement dans notre cœur nous nous faisons ses complices  
 
 Pour qu’elle nous trompe,  
@@ -5451,7 +5451,7 @@ Infatigable comme les enfants.
 Infatigable comme l’enfant Espérance.
 
 le porche.
-Et de recommencer toujours le lendemain.  
+[p. 204] Et de recommencer toujours le lendemain.  
 
 Les enfants ne peuvent pas marcher, mais ils savent très bien courir.  
 
@@ -5481,7 +5481,7 @@ Qui leur maintient, qui leur fait tous les jours ces jarrets nouveaux,
 Ces jarrets neufs.
 
 Et ce qu’il y a dans des jarrets neufs : ces âmes neuves.  
-Ces âmes nouvelles, ces âmes fraîches.  
+[p. 205] Ces âmes nouvelles, ces âmes fraîches.  
 Fraîches le matin, fraîches à midi, fraîches le soir.  
 Fraîches comme les roses de France.  
 Ces âmes au col non ployé. Voilà le secret d’être infatigables.  
@@ -5509,7 +5509,7 @@ Le sommeil est l’ami de l’homme.
 Le sommeil est l’ami de Dieu.
 
 Le sommeil est peut-être ma plus belle création.  
-Et moi-même je me suis reposé le septième jour.  
+[p. 206] Et moi-même je me suis reposé le septième jour.  
 Celui qui a le cœur pur, dort. Et celui qui dort a le cœur pur.  
 C’est le grand secret d’être infatigable comme un enfant.  
 D’avoir comme un enfant cette force dans les jarrets.  
@@ -5535,7 +5535,7 @@ Je parle de ceux qui travaillent et qui ne dorment pas.
 Je les plains. Je parle de ceux qui travaillent, et qui ainsi  
 En ceci suivent mon commandement, les pauvres enfants.  
 
-Et qui d’autre part n’ont pas le courage, n’ont pas la confiance, ne dorment pas. Je les plains. Je leur en veux. Un peu. Ils ne me font pas confiance.  
+Et qui d’autre part n’ont pas le courage, n’ont pas la confiance, ne dorment pas. [p. 207] Je les plains. Je leur en veux. Un peu. Ils ne me font pas confiance.  
 Comme l’enfant se couche innocent dans les bras de sa mère ainsi ils ne se couchent point  
 
 Innocents dans les bras de ma Providence.  
@@ -5566,7 +5566,7 @@ Comme si je n’étais pas capable, peut-être, de m’en occuper un peu.
 D’y veiller.  
 De gouverner et d’administrer et tout le tremblement.  
 
-J’en administre bien d’autres, pauvres gens, je gouverne la création, c’est peut-être plus difficile. Vous pourriez peut-être sans grand(s) dommage(s) me laisser vos affaires en mains, hommes sages.  
+[p. 208] J’en administre bien d’autres, pauvres gens, je gouverne la création, c’est peut-être plus difficile. Vous pourriez peut-être sans grand(s) dommage(s) me laisser vos affaires en mains, hommes sages.  
 
 Je suis peut-être aussi sage que vous.  
 Vous pourriez peut-être me les remettre l’espace d’une nuit.  
@@ -5593,7 +5593,7 @@ Et moi je vous dis Celui qui sait remettre au lendemain
 Est celui qui est le plus agréable à Dieu.  
 Celui qui dort comme un enfant  
 Est aussi celui qui dort comme ma chère Espérance.  
-Et moi je vous dis Remettez à demain  
+[p. 209] Et moi je vous dis Remettez à demain  
 Ces soucis et ces peines qui aujourd’hui vous rongent
 
 Et aujourd’hui pourraient vous dévorer.  
@@ -5618,7 +5618,7 @@ Mes créatures, ma création.
 Les lents ressouvenirs des soucis quotidiens.  
 Les cuissons, les morsures.  
 Les traces sales des soucis, des amertumes et des inquiétudes.  
-Des peines.  
+[p. 210] Des peines.  
 Les traces de limaces. Sur les fleurs de ma nuit.  
 En vérité je vous le dis celui-là fait offense
 
@@ -5647,7 +5647,7 @@ Elles sont son être même. La nuit est l’endroit, la nuit est l’être où i
 Où il fait son être.  
 Où il se refait.  
 
-La nuit est l’endroit, la nuit est l’être où il se repose, où il se retire, où il se recueille.  
+[p. 211] La nuit est l’endroit, la nuit est l’être où il se repose, où il se retire, où il se recueille.  
 
 Où il rentre. Et il en sort frais. La nuit est ma plus belle création.
 
@@ -5676,7 +5676,7 @@ Se rejoignent, se joignent comme une belle ronde, comme une belle danse
 
 De nuits qui se tiennent par la main et les maigres jours  
 Ne font qu’une procession qui ne se tient pas par la main.  
-Les enfants ont raison, ma petite Espérance a raison.  
+[p. 212] Les enfants ont raison, ma petite Espérance a raison.  
 Les nuits toutes ensemble  
 
 Se rejoignent, se joignent par dessus les bords des jours, se tendent la main  
@@ -5706,7 +5706,7 @@ Qui ne se donnent pas la main. Or de même que la vie
 Terrestre  
 En grand (si je puis dire) n’est qu’un passage entre deux bords  
 Une ouverture entre la nuit d’avant et la nuit d’après  
-Un jour  
+[p. 213] Un jour  
 Entre la nuit de ténèbres et la nuit de lumière  
 Ainsi en petit chaque jour n’est qu’une ouverture.  
 Un jour.  
@@ -5736,7 +5736,7 @@ Car il ne faut point dire que la chaîne des temps
 Serait une chaîne sans fin  
 Où la maille suit la maille, où le chaînon suit le chaînon,  
 
-Où les jours et les nuits se suivraient égaux dans une même chaîne.  
+[p. 214] Où les jours et les nuits se suivraient égaux dans une même chaîne.  
 Un chaînon blanc, un chaînon noir, la nuit accrochant le jour, le jour accrochant la nuit.  
 Mais ils ne sont point égaux, ils n’ont point la même dignité dans cette chaîne.  
 
@@ -5766,7 +5766,7 @@ Comme en pleine mer, en plein dans la nuit ils baignent en pleine nuit.
 Ce sont eux qui sont dispersés, ce sont eux qui sont brisés.  
 Les jours sont des Sporades et la nuit est la pleine mer  
 Où naviguait saint Paul  
-Et le bord qui descend de la nuit vers le jour  
+[p. 215] Et le bord qui descend de la nuit vers le jour  
 Est toujours un bord qui monte  
 Un bord abrupt et le bord qui remonte du jour vers la nuit  
 Est toujours un bord qui descend. Dans la pleine nuit.  
@@ -5799,7 +5799,7 @@ C’est toi, nuit, qui couches et fais coucher toute la Création
 Dans un lit de quelques heures.  
 (En attendant). Dans un lit de quelques heures  
 
-Image, faible image, et promesse et avant réalisation du lit de toutes les heures.  
+[p. 216] Image, faible image, et promesse et avant réalisation du lit de toutes les heures.  
 
 Réalisation anticipée. Promesse tenue d’avance  
 En attendant le lit de toutes les heures.  
@@ -5828,7 +5828,7 @@ Tout démanchés du travail du jour.
 C’est toi qui calmes, c’est toi qui apaises, c’est toi qui fais reposer  
 Les cœurs endoloris  
 
-Les corps meurtris, les membres meurtris du labeur, les cœurs meurtris du labeur  
+[p. 217] Les corps meurtris, les membres meurtris du labeur, les cœurs meurtris du labeur  
 
 Et de la peine et du souci quotidien.  
 Nuit, ô ma fille la Nuit, la plus religieuse de mes filles  
@@ -5857,7 +5857,7 @@ Les cœurs endoloris. Tout démanchés. Tout démembrés.
 Qui sois complice avec moi, car toi et moi, moi par toi  
 Ensemble nous faisons tomber l’homme dans le piège de mes bras  
 Et nous le prenons un peu par une surprise.  
-Mais on le prend comme on peut. Si quelqu’un le sait, c’est moi.  
+[p. 218] Mais on le prend comme on peut. Si quelqu’un le sait, c’est moi.  
 Nuit tu es une belle invention  
 De ma sagesse.  
 Nuit ô ma fille la Nuit ô ma fille silencieuse  
@@ -5885,7 +5885,7 @@ Les plus inquiètes, le cheval fougueux, la fourmi laborieuse,
 Et l’homme ce monstre d’inquiétude.  
 Nuit qui réussis à endormir l’homme  
 Ce puits d’inquiétude.  
-À lui seul plus inquiet que toute la création ensemble.  
+[p. 219] À lui seul plus inquiet que toute la création ensemble.  
 L’homme, ce puits d’inquiétude.  
 Comme tu endors l’eau du puits.  
 Ô ma nuit à la grande robe  
@@ -5916,7 +5916,7 @@ Des peines,
 Toi qui verses le baume aux gorges déchirées d’amertume  
 Si frais  
 Ô ma fille au grand cœur je t’ai créée la première  
-Presque avant la première, ma fille au sein immense  
+[p. 220] Presque avant la première, ma fille au sein immense  
 Et je savais bien ce que je faisais.  
 Je savais peut-être ce que je faisais.  
 Toi qui couches l’enfant au bras de sa mère  
@@ -5947,7 +5947,7 @@ Quand ils auront tiré toute l’eau du puits.
 
 Après la consommation, après l’épuisement de toute cette inquiétude  
 
-D’homme.  
+[p. 221] D’homme.  
 Ainsi ma fille tu es ancienne et tu es en retard  
 
 Car dans ce règne d’inquiétude tu rappelles, tu commémores, tu rétablis presque,  
@@ -5980,7 +5980,7 @@ Quand je les aurai fermées.
 Tu me rappelles ce grand silence qu’il y avait dans le monde  
 Avant le commencement du règne de l’homme.  
 Tu m’annonces ce grand silence qu’il y aura  
-Après la fin du règne de l’homme, quand j’aurai repris mon sceptre.  
+[p. 222] Après la fin du règne de l’homme, quand j’aurai repris mon sceptre.  
 
 Et j’y pense quelquefois d’avance, car cet homme fait vraiment beaucoup de bruit.  
 
@@ -6010,7 +6010,7 @@ Tout était consommé, cette incroyable aventure
 Par laquelle, moi, Dieu, j’ai les bras liés pour mon éternité.  
 Cette aventure par laquelle mon Fils m’a lié les bras.  
 
-Pour éternellement liant les bras de ma justice, pour éternellement déliant les bras de ma miséricorde.  
+[p. 223] Pour éternellement liant les bras de ma justice, pour éternellement déliant les bras de ma miséricorde.  
 
 Et contre ma justice inventant une justice même.  
 Une justice d’amour. Une justice d’Espérance. Tout était consommé.  

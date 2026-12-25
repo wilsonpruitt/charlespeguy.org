@@ -5,7 +5,7 @@ lang: fr
 title: La tragédie de Tristan et Iseut
 author: eddy-marix
 isAvertissement: false
-wordCount: 20973
+wordCount: 21331
 ---
 Ballade de Guthe et Quéique de Schubert
 Gexte allemand et traduction nouvelle
@@ -498,7 +498,7 @@ son corps.
 Mais le voici... Voyez cette pâleur mortelle!
 Hélas! Hélas! Enfant chéri de ma tutelle!
 
-ACTE PREMIER
+[p. 17] ACTE PREMIER
 
 Point de larmes, vieillard! Quittez la vaine peur!
 Aux Irlandais.
@@ -525,7 +525,7 @@ Il vit!
 
 la tragédie de Tristan et Iseut
 
-Pour le baume qui rompt
+[p. 18] Pour le baume qui rompt
 Ce marbre, sur vos pieds ma bouche s'ira mettre;
 Mais que votre bonté si grande pour mon maître
 Ne le regarde pas s'éveiller, car souvent
@@ -547,7 +547,7 @@ Et le fer au dragon projette son éclair!
 Mais la lance se brise aux écailles et seule
 L'épée enfin se fraye un chemin dans la gueule!
 
-ACTE PREMIER
+[p. 19] ACTE PREMIER
 
 Sauvé! Sauvé! Cher fils! Aux vergers lumineux
 Où coule, fleuve clair, la vie, en mille nœuds,
@@ -574,7 +574,7 @@ Où s'inclinant jadis, très douce au mal rebelle,
 
 la tragédie de Tristan et Iseut
 
-Elle versa le baume et guérit promptement
+[p. 20] Elle versa le baume et guérit promptement
 Le harpeur apporté par le souple élément!
 Voici le vieux décor, les grimaces des pierres,
 De mes fièvres d'antan compagnes familières,
@@ -599,7 +599,7 @@ Seigneur, on m'a conté le retour merveilleux.
 
 ACTE PREMIER
 
-Coulent vos jours ainsi qu'un ruisseau de prairie!
+[p. 21] Coulent vos jours ainsi qu'un ruisseau de prairie!
 N'êtes-vous pas de ceux dont la lèvre est fleurie
 De chants harmonieux et de mots exaltés?
 La vie est précieuse où l'art met ses beautés!
@@ -624,7 +624,7 @@ Vainqueur, blessé pourtant! J'avais sur les flots
 Me hasarder en un esquif sans matelots,
 
 la tragédie de Tristan et Iseut
-Sans rames et sans voile en sa courte carène;
+[p. 22] Sans rames et sans voile en sa courte carène;
 Car telle de mon corps était l'âpre gangrène
 Que tous, en approchant de moi dans le manoir,
 Pour leur chair saine encor risquaient le poison noir,
@@ -647,7 +647,7 @@ Et qu'il reçut de vous de pudiques bienfaits,
 J'entendais pour Tristan vos terribles souhaits!
 Quoi! vous en plaignez-vous?
 
-ACTE PREMIER
+[p. 23] ACTE PREMIER
 
 Oui! Peut-être devrais-je
 Encore prolonger le secret que j'abrège;
@@ -672,7 +672,7 @@ GORVENAL
 Point l'offense aux devoirs des hospitalités,
 Princesse !
 
-la tragédie de Tristan et Iseut
+la tragédie de [p. 24] Tristan et Iseut
 Gorvenal, tais-toi! Qu'Iseut décide
 , De ma mort, s'il lui plaît, par sa bouche candide,
 Car tout à l'heure encor je vous l'ai bien prouvé
@@ -698,7 +698,7 @@ De tes succès sur nous serve et pâle témoin!
 
 De paix et d'amitié messagère fidèle,
 
-Dans la haute demeure, au bourg de Tintagel,
+[p. 25] Dans la haute demeure, au bourg de Tintagel,
 A porté dans son bec, lors du dernier dégel,
 Un cheveu tout pareil à ceux de votre tresse;;
 J'ai cru qu'elle annonçait un espoir de tendresse,
@@ -723,7 +723,7 @@ Glisser en ondulant aux dalles de granit
 Le cheveu que chacun disputait pour son nid.
 
 la tragédie de Tristan et Iseut
-Alors, pour m'éprouver, d'une mine hautaine,
+[p. 26] Alors, pour m'éprouver, d'une mine hautaine,
 Marc parut désirer une vierge lointaine
 Telle que les efforts des rames et des pas
 Dans le pauvre univers ne la trouveraient pas.
@@ -747,7 +747,7 @@ Vont à tous nos sujets annoncer votre exploit.
 Dans la salle où le trône ouvre son blane calice
 Le haillon miséreux se mêle à la pelisse,
 
-Et le maitre, siégeant sur l'hermine du lit,
+[p. 27] Et le maitre, siégeant sur l'hermine du lit,
 Pour que tous soient témoins du serment accompli,
 Exige que sa fille au milieu d'eux paraisse
 Et mette ses deux mains dans la main vengeresse.
@@ -770,7 +770,7 @@ Tristan de Loonois! Lui! Lui! Le sanguinaire!
 L'ennemi! Parmi nous! Le rouge partenaire,
 
 la tragédie de Tristan et Iseut
-Dans un jeu mortel, de notre meilleur baron;
+[p. 28] Dans un jeu mortel, de notre meilleur baron;
 Tranquille: publiant son nom! Ils le tueront!
 Justice sera faite. Écarte la tenture.
 Écoute: le gong sonne. Il est l'heure. Pâture
@@ -799,7 +799,7 @@ Que le roi juge donc! Et que de son tombeau
 Morholt fasse savoir quel acte juste et beau,
 Le meurtre ou le pardon!
 
-ACTE PREMIER ;
+[p. 29] ACTE PREMIER ;
 
 Reine, voici la grâce:
 Le roi, s'étant levé de son trône, l'embrasse!
@@ -825,7 +825,7 @@ Iseut va me quitter! Mais toi, fidèle serve,
 Des soucis maternels rends moins lourdes mes parts;
 Qu'ils s'aiment: Iseut et Marc! Prends ce philtre et pars!
 
-Une tente sur le pont d'un navire.
+[p. 33] Une tente sur le pont d'un navire.
 SCÈNE
 Danses et chants
 Bien, jeunes gens! Fêtez, par vos ébats en chaines,
@@ -834,7 +834,7 @@ BRANGIEN
 Prochaines !
 
 la tragédie de Tristan et Iseut
-Oui; car si les astres m'ont dit vrai,
+[p. 34] Oui; car si les astres m'ont dit vrai,
 Et les zéphirs des mers dont j'ai scruté l'arrêt
 Qui semble bon, selon la science navale,
 Vous tous n'attendrez plus longtemps que l'on signale
@@ -851,7 +851,7 @@ Tandis que tout s'élance en un bond cadencé,
 Brangien? De quel soupir frissonne ta narine?
 Est-ce la haine encor qui pèse à ta poitrine?
 
-ACTE DEUXIÈME
+[p. 35] ACTE DEUXIÈME
 Hélas !
 LE SEIGNEUR
 
@@ -875,7 +875,7 @@ BRANGIEN
 35,
 
 la tragédie de Tristan et Iseut
-Une fois que j'étais ici sans compagnon
+[p. 36] Une fois que j'étais ici sans compagnon
 J'en ai pu longuement soulever le couvercle:
 Le cristal d'un flacon dans l'or d'un double cercle
 Et lui-même plein d'or, oui, d'or, par mon linceul!
@@ -898,7 +898,7 @@ Celle dont le soupir à la harpe répond;
 Et suivez-nous, ô vous dont les claires étoffes
 Répandent la gaîté, mère des belles strophes!
 
-ACTE DEUXIÈME
+[p. 37] ACTE DEUXIÈME
 
 Dansez, raillez mes pleurs, à stupides vassaux!
 Ce navire est maudit entre tous les vaisseaux.
@@ -926,7 +926,7 @@ Le soleil rougissait la nef comme une forge
 Et de chaque marin il desséchait la gorge.
 
 la tragédie de Tristan et Iseut
-Les danses cependant m'entraînaient, et les chants,
+[p. 38] Les danses cependant m'entraînaient, et les chants,
 Mais vous, abandonnés à des hasards méchants,
 Iseut, Tristan! Tristan, Iseut! là, sous la tente,
 Vous causiez dans la paix auguste et la détente
@@ -952,7 +952,7 @@ Enveloppez Iseut de vos brises mystiques
 Et caressez, à vents frais de l'immensité,
 De vos souflles calmants son front perséeuté!
 
-ACTE DEUXIÈME
+[p. 39] ACTE DEUXIÈME
 L'indestructible mal!
 
 Pâle verdeur des mousses,
@@ -979,7 +979,7 @@ Eh bien soit! Fais-moi belle et que ta prompte adresse
 Sur ma tige royale et fière me redresse!
 
 la tragédie de Tristan et Iseut
-Viens! ne néglige pas d'épingler sur mon front
+[p. 40] Viens! ne néglige pas d'épingler sur mon front
 Un long voile flottant au contour souple et rond!
 Je veux paraître à tous indifférente et froide,
 Inscrire mon orgueil sur une face roide,
@@ -1007,7 +1007,7 @@ Détourne de mes yeux ton regard qui les creuse!
 
 TRES
 
-Va-t-en! Va-t-en! Va-t-en! Souviens-toi désormais,
+[p. 41] Va-t-en! Va-t-en! Va-t-en! Souviens-toi désormais,
 Si d'un appel pressant je ne te le permets,
 De ne plus revenir! Laisse-moi pleurer seule
 Dans ma faiblesse indigne et mon désespoir veule!
@@ -1032,7 +1032,7 @@ De ma solitude et de mon indignité.
 ! traitant son dédain comme il l'a mérité,
 
 la tragédie de Tristan et Iseut
-Le haïr serait doux. La souffrance est atroce
+[p. 42] Le haïr serait doux. La souffrance est atroce
 Gent fois plus de l'amour que la haine féroce.
 Lorsqu'il fut recueilli dans l'esquif sans agrès,
 Celui dont le poison décomposait les traits,
@@ -1059,7 +1059,7 @@ Que des pins recourbés entourent de frissons.
 
 ACTE DEUXIÈME À
 
-Des géants ont construit, pendant les âges rudes,
+[p. 43] Des géants ont construit, pendant les âges rudes,
 De ses maîtresses tours l'ouvrage essentiel
 Et taillé, sur l'azur des hautes solitudes,
 L'échiquier des créneaux fait de pierre et de ciel.
@@ -1081,7 +1081,7 @@ Ha! Lui! Seigneur, seigneur! Vous m'avez arrachée
 A mon pays d'Irlande! Et vous l'avez tranchée,
 
 la tragédie de Tristan et Iseut
-Comme une offrande au roi Marc, la sérénité
+[p. 44] Comme une offrande au roi Marc, la sérénité
 De mon tendre printemps et de ma liberté!
 Ne me bravez donc point. Que votre prisonnière
 De pleurer loin de vous ait la douceur dernière:
@@ -1108,7 +1108,7 @@ Quelquefois, de leurs mains, vengent la raillerie!
 Elle descend dans le vaisseau.
 ,128
 
-Princesse! Qu'avez-vous compris? Malheur! Malheur!
+[p. 45] Princesse! Qu'avez-vous compris? Malheur! Malheur!
 Dans le silence, un chant d'alouette monte sur la mer.
 SCENE VIII
 Rejoins tes compagnons car le plaisir est leur,
@@ -1126,7 +1126,7 @@ Voix pure et pure joie! Ah! sûrement celui
 Dont l'air suit le chemin où la foudre reluit
 
 la tragédie de Tristan et Iseut
-Et monte au ciel tout droit, dont la note enfantine
+[p. 46] Et monte au ciel tout droit, dont la note enfantine
 Reste, d'un bout du chant jusqu'à l'autre, argentine,
 Celui-là n'a jamais vers un corps désiré
 Poussé d'un pâle amant l'appel désespéré!
@@ -1150,7 +1150,7 @@ Tel que la mer qui ronge et qui conquiert les côtes,
 
 Le mal dévastateur est entré dans mes côtes,
 
-Pendant ma solitude auprès d'elle, pendant:
+[p. 47] Pendant ma solitude auprès d'elle, pendant:
 Nos entretiens sur l'onde au soleil descendant,
 Et lorsque j'ai connu sa victoire si prompte,
 Maître, parler était impossible à ma honte!
@@ -1181,7 +1181,7 @@ Comme le toit béni d'un familier accès,
 Le sein viril et sùr où je me reposais.
 
 la tragédie de Tristan et Iseut
-Pauvre, j'ai retrouvé le bien le plus auguste
+[p. 48] Pauvre, j'ai retrouvé le bien le plus auguste
 Grâce à vous: des parents la tendresse robuste;
 Mais mon cœur oublieux peut battre et contenir
 Mon amour criminel avec ce souvenir!
@@ -1211,7 +1211,7 @@ Le butin chatoyant, souple et vif à flotter!
 
 ACTE DEUXIÈME
 
-Mais l'œuvre dont la tour va paraître éclaircie,
+[p. 49] Mais l'œuvre dont la tour va paraître éclaircie,
 Que me sert à présent de l'avoir réussie
 Puisque au but des travaux lourds que je m'imposais
 Je pleure du bonheur que feront mes succès?
@@ -1240,7 +1240,7 @@ On dirait que ses yeux roulent l'éternité
 Lorsque la passion triomphante y cireule!
 Tais-toi done, vicillard sans pouvoir et ridicule!
 
-la tragédie de Tristan et Iseut
+[p. 50] la tragédie de Tristan et Iseut
 
 Oui, c'est l'éternité que je porte! là Soit!
 
@@ -1275,7 +1275,7 @@ Avoir la solitude à jamais pour hôtesse!
 
 Que je ne fus aux jours de gloire et de revers
 
-Où, mon esquif petit roulant au gré des lames,
+[p. 51] Où, mon esquif petit roulant au gré des lames,
 Une harpe m'était des voiles et des rames,
 Tandis qu'abandonné dans l'étroite paroi
 Je flottais entouré de déserts et de froid!
@@ -1298,7 +1298,7 @@ Et que le preux cachait, ne pouvant le guérir,
 Quelque secret plaintif tout prêt à s'attendrir?
 
 la tragédie de Tristan et Iseut
-Je vous croyais malin, railleur et fier. Pardonne,
+[p. 52] Je vous croyais malin, railleur et fier. Pardonne,
 Toi dont l'âme sincère aux larmes s'abandonne!
 Quel regret te contraint ? Quel désir non permis
 Ou mécontent?.. Tu mords tes lèvres et frémis?
@@ -1328,7 +1328,7 @@ Que d''admiration pour son bel assassin!
 
 ACTE DEUXIÈME
 
-Je t'entends t'applaudir de m'avoir apaisée
+[p. 53] Je t'entends t'applaudir de m'avoir apaisée
 
 A l'heure où je voulais ta fuite malaisée
 En faisant mieux encor par ton discours adroit
@@ -1358,7 +1358,7 @@ S'il en est temps encor, malheureux, éloignez
 L'un de l'autre vos corps plaintifs et résignés!
 
 la tragédie de Tristan et Iseut
-Mais non! d'un sage effort pour vous il n'est plus l'heure!
+[p. 54] Mais non! d'un sage effort pour vous il n'est plus l'heure!
 L'amour. Que dis-je? c'est un philtre qui vous leurre,
 Un grand philtre, Iseut, par votre mère brassé
 Pour vous et pour un autre à bon droit empressé!
@@ -1382,7 +1382,7 @@ Un besoin de bonheur plus fort que le danger!
 Mais celui-ci se lient autour de tous les couples,
 Prêt à roidir les corps voluptueux et souples,
 
-En eux-mêmes, hors d'eux, partout, partout, partout !
+[p. 55] En eux-mêmes, hors d'eux, partout, partout, partout !
 
 Et pour ceux-là, qui la vidèrent jusqu'au bout,
 Dans la coupe d'amour la mort est endormie,
@@ -1395,7 +1395,7 @@ Que vienne done la mort,
 , Pourvu que nous ayons, d'une bouche ravie,
 Dans un large baiser eueilli toute la vie!
 
-La nuit, devant le château de Tintagel.
+[p. 59] La nuit, devant le château de Tintagel.
 SCENE
 O belle aux cheveux d'or! Je n'imaginais point
 Quand je la demandai ce charme qui me poind.
@@ -1413,7 +1413,7 @@ Déjà je sens trop bien que son front soucieux
 
 la tragédie de Tristan et Iseut
 
-N'a pas d'amour pour moi sous ses cheveux soyeux
+[p. 60] N'a pas d'amour pour moi sous ses cheveux soyeux
 Et qu'à des volontés paternelles soumise,
 Dans sa vertu plus sombre encor que la Tamise,
 Du trône où je m'efforce à cacher mes dépits
@@ -1444,7 +1444,7 @@ Du reptile, cueilli la gloire sur un faîte
 Inaccessible et, plein d'un rouge camboui,
 Gagné son cher amour dans son cœur ébloui!
 
-ACTE TROISIÈME
+[p. 61] ACTE TROISIÈME
 
 MARC, FROCIN surgissant d'un groupe d'arbres
 FROCIN, à lui-même
@@ -1467,7 +1467,7 @@ Foi, Frocin? Tu ne peux ce soir, bon astrologue,
 En honneur, rien du lout pour moi.
 
 la tragédie de Tristan et Iseut
-Vous êtes rogue!
+[p. 62] Vous êtes rogue!
 
 Gageons qu'en tous les cas ce qui vous fait songer
 Je le devinerai. Ça, voulez-vous gager?
@@ -1498,7 +1498,7 @@ L'herbe cache un poison souvent à l'animal,
 Le beau miel des ferments aigres, l'eau de la boue;
 Dans la corolle la pourriture se joue
 
-À Sous les gouttes d'argent dont la nuit la lavait
+[p. 63] À Sous les gouttes d'argent dont la nuit la lavait
 Et pique de gros points jaunes sur son duvet.
 Se nomment en amour, roi Marc: la jalousie.
 Or, vous êtes jaloux et vous n'aimez point tant
@@ -1525,7 +1525,7 @@ Vous êtes furieux. Et pourquoi? L'insolence
 Est forte (n'est-ce pas?) d'étaler sa vaillance
 
 la tragédie de Tristan et Iseut
-Trop ostensiblement et tapageusement
+[p. 64] Trop ostensiblement et tapageusement
 Devant l'objet promis au royal sacrement.
 Eh, sans doute, à travers plus d'une rude phase
 Tristan conquit Iseut! Mais, Ô ciel, quelle emphase!
@@ -1555,7 +1555,7 @@ Et pouvant par instants se croire seuls en vie!
 Bien des jours sont nés pour eux seuls à l'horizon,
 Pour eux seuls bien des soirs de la blonde saison;
 
-Et, sans être moins purs, l'un vers l'autre ils pouvaient
+[p. 65] Et, sans être moins purs, l'un vers l'autre ils pouvaient
 
 Incliner longuement leurs âmes qui rèvaient!
 Mais non! Cela n'est point! Aucun n'a murmuré
@@ -1598,7 +1598,7 @@ Le secret abimant des divines planètes
 Courbait mon front au sol, vil d'humaines sornettes,
 
 la tragédie de Tristan et Iseut
-Mais je lai relevé vers l'azur parsemé,
+[p. 66] Mais je lai relevé vers l'azur parsemé,
 J'ai su, voulant savoir, et je m'en suis calmé.
 MARC
 Vers quelle fin, méchant, ta phrase est-elle en marche?
@@ -1621,7 +1621,7 @@ Quoi! disparu déjà sans que pour son sermon
 Accusateur, ma main le châtie et l'abatte!
 Car il accusait ! Et si ma crédule hâte
 
-L'écoutait, je devrais, caché sur ces gradins,
+[p. 67] L'écoutait, je devrais, caché sur ces gradins,
 De mon noble manoir surveiller les jardins;
 Épier, qui? Le plus proche d'entre mes proches:
 Tristan mon fils, et mon épouse sans reproches;
@@ -1651,7 +1651,7 @@ De Marc et de Tristan l'exemplaire amitié!
 
 la tragédie de Tristan et Iseut
 
-FROCIN, seul, paraissant sur la tour
+[p. 68] FROCIN, seul, paraissant sur la tour
 Tu viendras cependant les troubler dans leur fête,
 Cette nuit, et feras (j'en puis être prophète)
 S'étouffer leurs deux voix d'amour dans le tombeau,
@@ -1673,7 +1673,7 @@ Brangien!
 BRANGIEN
 Gorvenal!
 
-ACTE TROISIÈME
+[p. 69] ACTE TROISIÈME
 
 Oui! Qu'Iseut vienne! La cage
 
@@ -1705,7 +1705,7 @@ GORVENAL
 
 Tous les soirs mêmes mots!
 
-la tragédie de Tristan et Iseut
+[p. 70] la tragédie de Tristan et Iseut
 Le terme que j'ignore et sùr de la bonace.
 Et grandit mon remords ainsi que la menace.
 Tous les soirs mêmes mots; mais, dans ces mots, toujours
@@ -1735,7 +1735,7 @@ Le philtre souverain fait jaillir ses dictames
 
 à ACTE TROISIÈME
 
-Et suscite, du sein des objets enchantés,:
+[p. 71] Et suscite, du sein des objets enchantés,:
 Des amis bienveillants par leur souci hantés!
 GORVENAL
 Si l'ombre les cacha de la forte muraille
@@ -1764,7 +1764,7 @@ Qui prévient son amie et que l'amour aggrave;
 
 la tragédie de Tristan et Iseut
 
-Écoute-le rouler si plein et si pressant
+[p. 72] Écoute-le rouler si plein et si pressant
 Qu'il fait passer dans l'air un soufle alanguissant.
 Va-t-en quérir Iseut. Et, selon l'habitude,
 
@@ -1785,7 +1785,7 @@ Pour devancer, parmi les ronces du sentier,
 
 . Les pas du bien-aimé contournant le moutier.
 
-ACTE TROISIÈME
+[p. 73] ACTE TROISIÈME
 
 Éclosent sous nos pas qui courent se rejoindre
 Les mystères d'amour que les ombres font poindre:
@@ -1804,7 +1804,7 @@ Ma robe et mon manteau sont à peine palpables;
 La boucle retenant leurs flots dans le zéphyr,
 Facile à dégrafer, ne compte qu'un saphir.
 
-la tragédie de Tristan et Iseut
+la tragédie de [p. 74] Tristan et Iseut
 La vague de ton corps, harmonieuse et lente,
 Ondule brusquement plus vive et plus troublante,
 Et je sens, sous l'ouvrage éthéré des fuseaux,
@@ -1822,7 +1822,7 @@ Elle est un encensoir taillé dans une opale
 Où, du fond de nos cœurs troublés de mille sens,
 Tourbillonne et s'élève un immortel encens.
 
-ACTE TROISIÈME
+[p. 75] ACTE TROISIÈME
 
 La force du vieux monde au philtre condensée,
 L'universelle sève, errante et pourchassée,
@@ -1841,7 +1841,7 @@ En la coupe où l'or fin tordait une guirlande,
 L'un et l'autre, ignorant ses pouvoirs concentrés,
 Nous l'avons tremblants et déjà pénétrés!
 
-la tragédie de Tristan et Iseut
+la tragédie de [p. 76] Tristan et Iseut
 Mais déjà Dieu lui-même, en forgeant nos deux formes,
 Dans notre sang jumeau mit ses gouttes énormes à
 Et plaça notre chaïne au fond de ce creuset
@@ -1859,7 +1859,7 @@ Bercera mille nids dormeurs dans son mouillage
 Et que le ciel désert s'étendra longuement
 Comme un chaos rempli par notre embrassement.
 
-ACTE TROISIÈME
+[p. 77] ACTE TROISIÈME
 
 Arrêtons-nous ici: la mousse est tendre et molle;
 Les branchages lui font une basse coupole.
@@ -1875,7 +1875,7 @@ Notre couple avec lui porte en chaque refuge
 La jeunesse sacrée au Dieu mème qui juge.
 
 la tragédie de Tristan et Iseut
-Il vient. Dans le château
+[p. 78] Il vient. Dans le château
 Il erra sans sommeil quelques instants. Bientôt,
 De votre chambre, Iseut, il a suivi l'allée;
 Puis, ayant trouvé la porte sourde et scellée,
@@ -1892,7 +1892,7 @@ Tu te tais? Voici ton pas, Tristan!
 Marc.
 
 ACTE TROISIÈME
-Ha! toi!
+[p. 79] Ha! toi!
 
 C'est Tristan qui se tait quand j'appelle? Pourquoi
 Es-tu sorti si tard? Est-ce quelque prouesse
@@ -1915,7 +1915,7 @@ Quand Morholt descendit sur le sol du royaume
 Où mon pouvoir s'étend d'Ely jusqu'à Dureaume,
 
 la tragédie de Tristan et Iseut
-Avant de prélever le vieux tribut annal,
+[p. 80] Avant de prélever le vieux tribut annal,
 Il nous offrit combat par un triple signal.
 Aucun de mes soldats n'osait cette bataille;
 Seul, bravant le défi monstrueux de sa taille,
@@ -1944,7 +1944,7 @@ Dites-moi quels soupçons affreux vous nourrissez?
 
 ACTE TROISIÈME
 
-Vous m'avez trop longtemps accusé sans défense.
+[p. 81] Vous m'avez trop longtemps accusé sans défense.
 Que me reprochez-vous? Quelle fut mon offense?
 Seigneur, je veux savoir, vous ne pouvez tarder.
 MARC
@@ -1974,7 +1974,7 @@ Mais qu'au fond de ce cœur vous chérissant encor,
 Cependant qu'entre nous se lève un désaccord,
 
 la tragédie de Tristan et Iseut
-Le moindre des soucis de mon âme inquiète
+[p. 82] Le moindre des soucis de mon âme inquiète
 N'est pas notre amitié qui déjà s'émiette.
 MARC
 Me Hélas! l'inévitable événement se rit
@@ -1999,7 +1999,7 @@ Aïmait à se poser, à qui je m'élais fié;
 Château qui vis longtemps, sans qu'un chagrin me naisse,
 Dans sa gloire et sa paix s'écouler ma jeunesse,
 
-Est-il vrai que, banni de vos sites chéris,.
+[p. 83] Est-il vrai que, banni de vos sites chéris,.
 Je doive. Ah! pas encore! Et vous, à vieux troncs gris,
 Pins nobles, arbres lourds de fruits, jeunes arbustes,
 Vous qui me connaissez et n'êtes point injustes,
@@ -2027,7 +2027,7 @@ Infidèle vassal, et toi, reine parjure.…
 Seigneur, que dites-vous?
 
 la tragédie de Tristan et Iseut
-Ciel! Ciel! Je te l''apprend
+[p. 84] Ciel! Ciel! Je te l''apprend
 Moi-même, malgré moi! Mais puisque le torrent
 De mes angoisses rompt mes lèvres au sceau frêle,
 Tant mieux! Tu comprendras quel tourbillon de grêle
@@ -2050,7 +2050,7 @@ STE
 17 je te mène pas moi-même jusqu'à l'huis!
 devant moi!
 
-Une grotte dans la forêt.
+[p. 89] Une grotte dans la forêt.
 SCÈNE
 Voici le premier jour de l'été: la ramure
 Roule de l'argent clair dans sa majesté müre
@@ -2062,7 +2062,7 @@ Fête en ce même jour le plein des renouveaux;
 Mais nous, si seuls et loin de tous par monts et vaux
 
 la tragédie de Tristan et Iseut
-; Nous célébrons tout bas les choses maternelles
+; [p. 90] Nous célébrons tout bas les choses maternelles
 De resplendir ainsi que nous pour nos prunelles.
 
 Les cloches des cités, en des coups redoublés,:
@@ -2089,7 +2089,7 @@ Tristan n'apercevrait qu'Iseut dans tout le monde;;
 Et du même bonheur l'esprit plein et content,
 Iseut ne verrait dans les mondes que Tristan.
 
-ACTE QUATRIÈME
+[p. 91] ACTE QUATRIÈME
 Grotte silencieuse, à sauvage fossure,
 
 Toi dont le séjour calme et la demeure sûre
@@ -2112,7 +2112,7 @@ Le premier des retours après loute une année
 Du jour, où négligeant son renom et sa paix,
 Iseut s'en vint me suivre au fond des bois épais!
 
-la tragédie de Tristan et Iseut
+la tragédie de Tristan et [p. 92] Iseut
 La paix d'Iseut était où serait ta retraite,:
 Et son renom dans sa tendresse toujours prête
 Pour ta tendresse. Et quand un sentiment plus pur
@@ -2132,7 +2132,7 @@ L'ouragan n'en a point chiffonné le satin
 Et sa verdure est fraiche, ainsi qu'à son matin,
 D'où s'élance, élargie en corolle, une antenne.
 
-ACTE QUATRIÈME
+[p. 93] ACTE QUATRIÈME
 
 Là-bas, sur l'herbe grasse, autour de la fontaine,
 Les tilleuls parfumés vont bientôt s'effleurir:
@@ -2163,7 +2163,7 @@ Contente de les voir dans l'enceinte jalouse
 D'une pelouse en fleurs pareille à la pelouse
 
 la tragédie de Tristan et Iseut
-Où, rougissant jadis sur le seuil de l'hymen,
+[p. 94] Où, rougissant jadis sur le seuil de l'hymen,
 Son aveu devança l'aveu de Rivalen.
 - BRANGIEN -
 Allez, brins gracieux et que chacun voltige;
@@ -2181,7 +2181,7 @@ GORVENAL
 Un cerf rare, et serré
 Par ton limier Husdent: muette est la poursuite,
 
-le chasse vers nous en lui coupant fuite;
+[p. 95] le chasse vers nous en lui coupant fuite;
 Fils, tu l'as bien dressé: l'éclat de ses abois
 
 : Ne nous attirera personne dans ces bois
@@ -2201,7 +2201,7 @@ Dis comment sur le sol que le bois mort endeuille
 Au coudrier rompu s'enlace un chèvreféuille,
 
 la tragédie de Tristan et Iseut
-Module: « Iseut amie, ainsi s'en va de nous:
+[p. 96] Module: « Iseut amie, ainsi s'en va de nous:
 « Voyez: ni vous sans moi non plus que moi sans vous. »
 Viens donc et que la brise errant au ras de l'herbe
 De la chanson dans l'air éparpille la gerbe!
@@ -2219,7 +2219,7 @@ L'approche d'un fatal et sanglant dénoùment.
 
 ACTE QUATRIÈME
 
-O cruelle beauté des choses! O nature
+O [p. 97] cruelle beauté des choses! O nature
 Sans justice où le mal hideux et la droiture
 Vivent également l'un et l'autre, voisins,
 Mèlant les actes bons au crime et ses desseins,
@@ -2246,7 +2246,7 @@ Vous me demanderez dans quel but, à présent,
 Sans réclamer de vous ni bienfait ni présent,
 
 la tragédie de Tristan et Iseut
-Vers leur pur nid d'amour qu'enelôt la forêt vierge,
+[p. 98] Vers leur pur nid d'amour qu'enelôt la forêt vierge,
 De mon œil conducteur je vous prête le cierge?
 Regardez cette grotte: elle est, loin des cités,
 Un lieu de sortilège et des mieux abrités:
@@ -2275,7 +2275,7 @@ Sur moi, nous allons nous quitter et tout est bien.
 
 ACTE QUATRIÈME !
 
-Vous ne me serez plus utile: votre trône
+[p. 99] Vous ne me serez plus utile: votre trône
 Vous rappelle là-bas: Frocin, après ce prône,
 D'un ermitage vrai goûtera les saveurs,
 Les amants morts ou bien partis vers vos faveurs!
@@ -2303,7 +2303,7 @@ Comment, dans l'espoir vain d'une telle entreprise,
 Ai-je pu vivre un an sans que mon cœur se brise?
 
 la tragédie de Tristan et Iseut
-Que sans vengeance un jour lentement envolé!
+[p. 100] Que sans vengeance un jour lentement envolé!
 Et qu'un an peu de chose une fois écoulé!
 Mais le temps peut s'enfuir: la douleur éternelle
 Me retrouve toujours semblable et tout plein d'elle.
@@ -2332,7 +2332,7 @@ FROCIN
 
 Seigneur, les voici!
 
-ACTE QUATRIÈME
+[p. 101] ACTE QUATRIÈME
 
 Je ne suis pas trop exigeant. Ainsi
 Chassez-les: c'est vraiment tout ce que je demande.
@@ -2348,7 +2348,7 @@ Ah! je ne croyais pas que je les reverrais!
 SCENE
 Perdus, Tristan!
 
-la tragédie de Tristan et Iseut
+la tragédie de [p. 102] Tristan et Iseut
 Hélas! Que ne nous fait-il prendre
 Par ses soldats: bien mieux je te pourrais défendre!
 Mais il a craint, n'étant point seul, de s'avilir!
@@ -2376,7 +2376,7 @@ De m'avoir accordé ce que j'ai désiré!
 
 ACTE QUATRIÈME
 
-D'épargner l'un de vous si j'avais la folie
+[p. 103] D'épargner l'un de vous si j'avais la folie
 Ce n'est pas celui-là pour qui ta voix supplie
 Et pour lequel enfin de ton infäme ardeur
 Tu me montres ici toute la profondeur!
@@ -2399,7 +2399,7 @@ Et le ciel qui s'indigne aux actes offensants,
 Les éléments enfin, les savaient innocents!
 
 la tragédie de Tristan et Iseut
-Que me dit celle-ci?
+[p. 104] Que me dit celle-ci?
 BRANGIEN
 Roi Marc, cette parole
 Est grave: l'écouter très calme est votre rôle,
@@ -2417,7 +2417,7 @@ Ne lui révèle pas le charme de ce lien
 Fluide !
 Que nous seuls sachions nos destinées!
 
-ACTE QUATRIÈME
+[p. 105] ACTE QUATRIÈME
 Leurs beautés au savoir d'autres seraient fanées !
 O ma sœur, va!
 SCENE VIII
@@ -2438,7 +2438,7 @@ Je dirai franchement que de notre destin
 Nous avons accepté tout le fatal certain
 
 la tragédie de Tristan et Iseut:
-Et goûté fièrement par notre amour qui l'orne
+[p. 106] Et goûté fièrement par notre amour qui l'orne
 Une félicité sans mélange et sans borne.
 Rameaux qu'un soufle mâle arrache palpitants,
 Nos âmes ont passé dans un vent de printemps,
@@ -2463,7 +2463,7 @@ Leurs cœurs s'ouvrent au bien comme le ciel des fables!
 Le magicien puissant qui fit pour nous si beaux
 L'humble lit forestier sur la mousse en lambeaux,
 
-A travers l'inconnu la fuite périlleuse,
+[p. 107] A travers l'inconnu la fuite périlleuse,
 La halte peu certaine au creux de quelque yeuse,
 Un long hiver chargé de glace et de frimas,
 De l'âtre de gros bois le maladroit amas,
@@ -2491,7 +2491,7 @@ Ai-je permis qu'ils me parlent abondamment?
 
 la tragédie de Tristan et Iseut
 
-Cette grotte est vraiment riche en sorcellerie!
+[p. 108] Cette grotte est vraiment riche en sorcellerie!
 Une splendeur jaillit autour d'eux, intarie
 Et réelle et mon bras loin d'eux est enchaîné!
 Pourtant non! Seules leurs âmes ont rayonné!
@@ -2523,7 +2523,7 @@ SCENE
 Iseut! Iseut! Ne crains rien! Il ne frappera
 Pas! Il n'osera plus!
 
-Il nous séparera! -
+[p. 109] Il nous séparera! -
 Il le peut trop.
 Nous pourrons choisir entre
 L'obéissance et la.
@@ -2539,7 +2539,7 @@ Re: S'entrecoupa du cri dont l'homme la défie; à
 Mais, certe, c'est moi seul que ce cri sacrifie,
 
 la tragédie de Tristan et Iseut
-Et je demeure prêt à la laisser férir
+[p. 110] Et je demeure prêt à la laisser férir
 Sur moi tout seul mais non à te laisser périr!
 Quitte-moi s'il le veut! Quitte-moi. Je fus lâche
 Trop déjà de permettre, Iseut, que sans relâche,
@@ -2565,7 +2565,7 @@ Aux glaçons hérissés sur la verdure morte;
 Puis lorsque le temps clair fit pousser les bourgeons,
 Sous des branches en hutte ou sur un lit de jones,
 
-D'écouter près de toi, qui si bien les imites,
+[p. 111] D'écouter près de toi, qui si bien les imites,
 Tous les petits oiseaux, advolés des limites
 De notre vert royaume à notre vert palais,
 S'ébattre à la lumière et gazouiller leurs lais!
@@ -2587,7 +2587,7 @@ Mais je veux pour moi seul, loujours sombre et blessé,
 Le chagrin qui s'éveille en songeant au passé,
 
 la tragédie de Tristan et Iseut
-Je veux pleurer moi seul sur la douceur ravie,
+[p. 112] Je veux pleurer moi seul sur la douceur ravie,
 Trop heureux de pouvoir t''emporter par la vie,
 Où toute chose, hélas! se disperse et se fond,
 Image impérissable en mon être profond!
@@ -2609,7 +2609,7 @@ J'irai toujours, encor! Partout où tu fuiras!
 Le collier de tes bras sur mon cou qu'il se ferme!
 Ha! Marc revient! Hélas! Hélas! voici le terme!
 
-ACTE QUATRIÈME
+[p. 113] ACTE QUATRIÈME
 
 Iseut, suis-moi.
 Seigneur, où vous suivre, seigneur?
@@ -2621,7 +2621,7 @@ Qui conduit à la mort?
 MARC
 Pas qui me connaît bien.
 
-la tragédie de Tristan et Iseut
+la tragédie de [p. 114] Tristan et Iseut
 Suis-moi,
 Mon séigneur Marc, si vous avez ma foi,
 Cette forêt retiént mon cœur dans sa lisière.
@@ -2639,7 +2639,7 @@ Terre où les laboureurs n'ont pas poussé leurs socs!
 O silence sacré !
 
 ACTE QUATRIÈME
-Viens !
+[p. 115] Viens !
 
 Brangien! je t'emmène!
 Brangien paraît à l'entrée de la grotte.
@@ -2655,7 +2655,7 @@ De son époux, elle est partie, obéissante!
 
 4 la tragédie de Tristan et Iseut
 
-Je les ai vus. Partons aussi!
+[p. 116] Je les ai vus. Partons aussi!
 Dieu! de ce coin
 Retiré, la sentir et si près et si loin!
 
@@ -2678,7 +2678,7 @@ GORVENAL
 Fils, pour elle,. À
 Étouffe dans ton cœur ta douleur personnelle!
 
-ACTE QUATRIÈME
+[p. 117] ACTE QUATRIÈME
 
 Que deviendrai-je, hélas! sans Iseut, maintenant?
 Où done aller? Partout où j'irai, me trainant, à
@@ -2697,7 +2697,7 @@ Dieu! l'éternelle absence! Iseut! Iseut! Iseut!
 
 RSS ete que L'HUUS
 
-Une Salle du Château de Tintagel.
+[p. 121] Une Salle du Château de Tintagel.
 
 SCÈNE
 
@@ -2708,7 +2708,7 @@ Pour chasser les pensers chers, à son corps malsains!
 Trop tard! Glissant en elle ainsi qu'une couleuvre,
 Le philtre a révolu lentement sa male œuvre.
 
-la tragédie de Tristan et Iseut
+[p. 122] la tragédie de Tristan et Iseut
 Assez de lais! Reprends la harpe aux bras perclus;
 Ma voix est lasse aussi, je ne chanterai plus.
 Chanson des amoureux languissants dans l'attente,
@@ -2726,7 +2726,7 @@ Hélas! j'ai trop lutté,
 Je Lai trop obéi: deux ans j'ai résisté!
 Deux ans! Tristan! Tristan! Où, dans cette minute,
 
-Où donc es-tu? Dans quel palais, dans quelle hutte?
+[p. 123] Où donc es-tu? Dans quel palais, dans quelle hutte?
 Ou bien à quels genoux traînes-tu mon oubli?
 BRANGIEN
 Blasphème !
@@ -2753,7 +2753,7 @@ Le désespoir lui tisse un éternel manteau.
 Oubliée! oubliée! Ah! mourrai-je bientôt?
 
 la tragédie de Tristan et Iseut
-Ciel! une rougeur monte, Iseut, à votre tempe,
+[p. 124] Ciel! une rougeur monte, Iseut, à votre tempe,
 Une sueur glacée et funeste vous trempe,
 Vous iremblez et je sens, le long de vos habits,
 Battre tout votre sang dans vos membres maigris!
@@ -2778,7 +2778,7 @@ De son séjour lointain. Et seule l'adorée
 La trouvera! J'irai moi-même, sans surseoir,
 Je ne me connais plus de seigneur au manoir,
 
-Le nuage est mon maître et le vent qu'il recèle;
+[p. 125] Le nuage est mon maître et le vent qu'il recèle;
 Que m'emporte vers lui leur course universelle! à
 ! Tu me l'avais dit, sombre prédiction!
 Et comme un chant lointain de désolation,
@@ -2812,7 +2812,7 @@ GORVENAL
 Puissiez-vous le revoir!
 Il meurt!
 
-ACTE CINQUIÈME
+[p. 127] ACTE CINQUIÈME
 
 Vous êtes prompte, Ô reine, à tout savoir!
 Brangien, il m'appelait…
@@ -2832,7 +2832,7 @@ Et passé dans les rangs où tout guerrier s'abat;
 L'ennui, le désespoir, l'amour et la langueur
 Ont fatigué sa force et brisé sa vigueur!
 
-la tragédie de Tristan et Iseut
+la tragédie de Tristan et [p. 128] Iseut
 Qu'ai-je entendu? Tristan se meurt! Chère figure
 Si douce, que le froid rendre blème et dure!
 Chère voix qui vibrait d'amour! Ô noble bras,
@@ -2857,7 +2857,7 @@ Allez-vous affronter ce courroux redoutable?
 
 ACTE CINQUIÈME
 
-Et même s'il cédait et vous laissait partir.
+[p. 129] Et même s'il cédait et vous laissait partir.
 O Gorvenal, crois-tu qu''Iseut puisse sortir
 je Du moutier pour tenter les remous du tangage?
 Ab! regarde-la mieux!
@@ -2887,7 +2887,7 @@ La mer me portera comme un enfant qu'on berce!
 Et Marc ordonnera qu'on abaisse la herse
 
 la tragédie de Tristan et Iseut
-Devant celle qui meurt et qui, sans repentir,
+[p. 130] Devant celle qui meurt et qui, sans repentir,
 Le front haut, sortira de chez lui sans mentir!
 Brangien, appelle Marc! La reine tel'ordonne!
 SCÈNE
@@ -2899,7 +2899,7 @@ Qu''entr'ouvrant une fois son cœur toujours secret, À À
 Après tant de silence et de froide réserve,
 Iseut ait souhaité que mon amour la serve?;
 
-ACTE CINQUIÈME
+[p. 131] ACTE CINQUIÈME
 
 Regardez-moi, seigneur: et dites-moi sans fard
 Si ce corps amaigri, ce visage blafard,
@@ -2926,7 +2926,7 @@ Le droit inespéré de me revoir encore!:
 (HART
 
 la tragédie de Tristan et
-Quoi !
+[p. 132] Quoi !
 Iseut
 Daignez me permettre un langage écouté!
 Depuis que le pardon fut par nous accepté,
@@ -2955,7 +2955,7 @@ Mon douloureux amour a pu la mesurer!
 
 ACTE CINQUIÈME
 
-É Ah! tu m'as enseigné, durant ces deux années,
+É [p. 133] Ah! tu m'as enseigné, durant ces deux années,
 Des heures de douleur sans cesse ramenées;
 ; Et plus âpres encor qu'aux temps où la forêt
 Vous faisait à tous deux un asile discret.
@@ -2984,7 +2984,7 @@ Déjà vous l'eussiez su de Brangien la sincère,
 
 la tragédie de Tristan et Iseut
 
-Mais seule Iseut, seigneur, Iseut ne le permit,
+[p. 134] Mais seule Iseut, seigneur, Iseut ne le permit,
 Car ce fut à Brangien que ma mère remit
 
 : Et pour vous et pour moi la boisson nuptiale
@@ -3011,7 +3011,7 @@ Eh bien! qu'Iseut du moins me bénisse et respecte
 Elle ait du moins regret de ne pouvoir m'aimer! À
 Tu peux partir, Iseut, ton époux l'autorise!
 
-Entrez, mes preux!
+[p. 135] Entrez, mes preux!
 Vous tous connaissez-la: Rejoignant mon neveu,
 La reine va partir et c'est moi qui le veu!
 Heureux le cœur rempli d'un amour admirable
@@ -3028,7 +3028,7 @@ Gorvenal, hâte-toi!
 NOR NET, Pat à.
 as LAS CES
 
-Une tempête sur la grève de Penmarch.
+[p. 137] Une tempête sur la grève de Penmarch.
 TRISTAN, KAHERDIN, PEUPLE BRETON
 Toujours son appel inlassable!
 Hélas! je voudrais, d'un regard intarissable,
@@ -3037,7 +3037,7 @@ Mais je suis faible, trop!
 
 la tragédie de Tristan et Iseut
 
-L'ouragan est affreux
+[p. 138] L'ouragan est affreux
 Et tu ne verrais rien, non plus que nous. Demeure
 Couché sur l'herbe, ami.
 
@@ -3061,7 +3061,7 @@ Et tes bontés m'ont fait ces attentes meilleures. à
 J'aime en toi ton amour que tu m'as tant confié;
 Pour moi je ne connais encor que l'amitié,
 
-Et de ton amitié je veux goûter les charmes;
+[p. 139] Et de ton amitié je veux goûter les charmes;
 Écoute: nous serons ensemble frères d'armes,
 É Nous tiendrons pour mon père, ainsi que deux bons fils,
 Le fer dont le sommet, élargi comme un lys,
@@ -3087,7 +3087,7 @@ L'enfant,
 Qui ne la connaît pas, près de moi la défend?
 
 ; la tragédie de Tristan et Iseut
-Elle viendra !
+[p. 140] Elle viendra !
 Plût à Dieu! Mais Gorvenal tarde,
 Tu vois, à la convaincre et, seul, il ne hasarde
 Point de retour!
@@ -3099,7 +3099,7 @@ Ne plus espérer des surprises de l'espace)
 Qu'un vaisseau par ce temps entre dans le chenal,
 Regardez bien la voile, amis, que Gorvenal
 
-Hissera comme un signe au-dessus de la hune
+[p. 141] Hissera comme un signe au-dessus de la hune
 Et de qui la blancheur dira bonne fortune!
 KAHERDIN
 ‘Ils savent.
@@ -3120,7 +3120,7 @@ Viennent-ils?
 KAHERDIN
 Pas encor.
 
-la tragédie de Tristan et Iseut
+la tragédie de [p. 142] Tristan et Iseut
 Assez être crédule !
 Mon cœur bat à se rompre au plus léger espoir,
 Puis bat plus fort, ayant espéré sans rien voir.
@@ -3153,7 +3153,7 @@ Au temps de votre quête et lorsque je doutais
 : D'être jamais aimé! Chère, l'amour se prouve
 Par l'impossible et certe! un homme se retrouve,
 
-Surtout quand il a nom Tristan. Or il fallait
+[p. 143] Surtout quand il a nom Tristan. Or il fallait
 
 Me chercher en tous lieux! Partout où l'on allait
 
@@ -3197,7 +3197,7 @@ Par lui tout corps détruit, toute face ternie,
 
 Maudit! Maudit! Maudit ! ,
 
-la tragédie de Tristan et Iseut
+la tragédie de [p. 144] Tristan et Iseut
 Non! Maudis les enfants
 Qui lèvent, les yeux secs, des regards triomphants;
 Et l'étroite maison dont la tranquille enceinte
@@ -3218,7 +3218,7 @@ Les désirs inquiets, les espoirs surhumains,:
 Lui versèrent à flots, de leurs urnes fécondes,
 L'éternel infini dans de brèves secondes!
 
-ACTE CINQUIÈME
+[p. 145] ACTE CINQUIÈME
 
 Il est peut-être vrai.
 
@@ -3243,7 +3243,7 @@ KAHERDIN
 
 Pour la quérir!
 
-la tragédie de Tristan et Iseut
+la tragédie de [p. 146] Tristan et Iseut
 ; N'importe! Elle te peut guérir;
 il faut qu'elle vienne!;
 Elle vient!
@@ -3259,14 +3259,14 @@ Comme il est rudoyé!
 KAHERDIN
 La voile? Regardez!
 
-EN RARE LE PEUPLE
+EN RARE [p. 147] LE PEUPLE
 
 La voile est blanche! de LATE
 
 À A les secourir, vous!
 
 la tragédie de Tristan et Iseut
-Il s'est brisé!.…
+[p. 148] Il s'est brisé!.…
 Je ne la verrais pas!
 KAHERDIN
 Reste !
@@ -3282,7 +3282,7 @@ Coulent vos jours ainsi qu'un ruisseau de prairie!
 ; N'êtes-vous pas de ceux dont la lèvre est fleurie
 De chants harmonieux et de mots exaltés?
 
-ACTE CINQUIÈME
+[p. 149] ACTE CINQUIÈME
 
 Redis les mots d'amour pour les postérités!
 
@@ -3308,7 +3308,7 @@ L'un et l'autre ignorant ses pouvoirs concentrés,
 Nous l'avons tremblants et déjà pénétrés!
 
 la tragédie de Tristan et Iseut
-Encor !
+[p. 150] Encor !
 Le premier jour de l'été; la ramure
 Roule de l'argent clair dans sa majesté mûre!.…
 ; Des sages de tout temps la juste austérité
@@ -3335,7 +3335,7 @@ KAHERDIN, au corps de Tristan
 ‘Réponds des cieux!
 
 la tragédie de Tristan et Iseut
-Et moi non plus n'aurai revu tes yeux.
+[p. 152] Et moi non plus n'aurai revu tes yeux.
 
 En moi qui vais mourir la douleur fait silence.
 L'âme, pour qui ceci fut trop, déjà s'élance;
@@ -3370,7 +3370,7 @@ Enfin, la forêt vierge, où l'étroite fossure
 
 S'enchantait des chansons que l'été plein susurre;
 
-Et toujours nous sentions des choses approuvé
+[p. 153] Et toujours nous sentions des choses approuvé
 Le principe jadis en elles conservé
 Et dont le sort, meilleur que les hommes ne croient,
 A fait passer en nous les forces qui nous broient.
@@ -3422,4 +3422,12 @@ le dimanche excepté, — de huit heures à onze heures et de une
 heure à sept heures.
 
 M. Charles Péguy, gérant des cahiers, reçoit pour la
-rédaction le premier mercredi du mois de trois heures à quatre
+rédaction le premier mercredi du mois de trois heures à quatre [p. 161] Je tiens à dire que jamais poète, dont Vimpatience ne se fat pliée aux minutieuses recherches, aux lentes lectures romanes et gothiques, n'eût pu entreprendre une tragédie souvent traditionnelle de Tristan et Iseut s'il n'eût revécu le déroulement de l'histoire celtique dans la restitution de M. Bédier. Relier entre eux dans un même récit les proses et les vers innombrables et disparates ; rapprocher les concordances lointaines; choisir entre les discordances, nécessitait une science si éloignée de ma compétence que je ne puis même essayer de la louer convenablement chez un autre. Je me borne ici a dire simplement sans analyse la bonne et harmonieuse conduite que M. Bédier m'a faite à travers les récits dont les versions originales m'étaient souvent d'un difficile accès; le patrimoine de mots oubliés mais toujours vivaces qu'il a rappelés pour les poètes dont l'art reprendrait l'œuvre des trouvères et des minnesànger ; à côté enfin des charmants développements des vieux textes, ces concisions si justes et si poignantes qu'il me fut souvent impossible dans une tragédie de ne pas les préférer à ces développements jusqu'à en conserver la forme.
+
+Mais aussi je tiens à dire que tout ce qui dans ma tragédie n'a pas été inspiré par la restitution de M. Bédier n'est cependant pas toujours de mon invention. Dès le douzième siècle un grand [p. 163] LE POEME DE M. BEDIER
+
+poète dont l'œuvre fut interrompue par la mort avait entrepris une épopée de la légende complète, faite des imaginations précédentes et de sa violente passion personnelle. La prétérition, à mon sens un peu sévère, dans l'œuvre de M. Bédier, de nombreuses beautés de maître Gottfried de Strasbourg me paraissait regrettable. Je ne pouvais me proposer de les réintroduire toutes dans une œuvre qui n'a rien d'une reconstitution scientifique. Au lecteur soucieux de tout ce que Tristan et Iseut ont inspiré, je devais seulement de les signaler ici, puisque en affirmant ma reconnaissance respectueuse et particulière pour M. Bédier, il me fallait dire aussi combien le poète rhénan fut exactement pour moi un bon maître, selon son nom.
+
+Eddy Marix Mardi i8 avril igoS
+
+Du même auteur, en préparation, la résurrection d'Adonis, tragédie.

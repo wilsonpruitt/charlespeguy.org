@@ -57,7 +57,7 @@ ils sont des rendez-vous de bafouillage, d'envie et
 d'autorité, autant ils sont précieux quand ils sont des
 {oyers de travail, de lecture, de liberté.
 
-Nous avons pu reconstituer avec nos retours quelques
+[p. 3] Nous avons pu reconstituer avec nos retours quelques
 premières séries complètes. Nous les vendons au prix
 d'un abonnement ordinaire. Nous ne les vendons qu'à
 nos abonnés.
@@ -81,7 +81,7 @@ M. Émile Vandervelde à l'Hôtel des Sociétés Savantes
 le mardi 6 mars 1900, compte rendu sténographique
 
 treizième cahier de la deuxième série
-Les cahiers épuisés de la première série ne sont plus
+[p. 4] Les cahiers épuisés de la première série ne sont plus
 vendus que dans les quelques collections complètes que
 nous avons pu reconstituer.
 Nos collections de la deuxième série sont presque
@@ -135,7 +135,7 @@ quelques éléments d'un dossier du récent mouvement
 pour la liberté en Russie franc
 
 treizième cahier de la deuxième série
-le programme du collège libre des sciences sociales
+[p. 6] le programme du collège libre des sciences sociales
 pour l'année scolaire 1900-1901 franc
 Dans la même série les Cahiers publieront
 un dossier complet du mouvement russe depuis
@@ -164,7 +164,7 @@ La sténographie établie par les soins des cahiersaété
 relue par celui des socialistes français qui connaît le
 mieux le mouvement socialiste international.
 
-Nous la publierons à la fin de cette série en un fort
+[p. 7] Nous la publierons à la fin de cette série en un fort
 Mais on peut recevoir toutes les publications de
 la deuxième série en s'abonnant simplement à la a
 deuxième série des cahiers.
@@ -191,7 +191,7 @@ supérieure à huit francs pour leur abonnement à la
 les abonnés qui paient régulièrement leur abonnement par mensualités ou fractions.
 treizième cahier de la deuxième série
 
-Nous tenons gratuitement à la disposition de nos
+[p. 8] Nous tenons gratuitement à la disposition de nos
 abonnés
 Marcel et Pierre Baudouin: Jeanne d'Arc, drame en
 trois actes;
@@ -226,7 +226,7 @@ Cahiers se suffiront financièrement à eux-mêmes. Ils
 vivront par les moyens du bord. J'entends par là que le
 produit des souscriptions extraordinaires et des souscriptions mensuelles régulières, des abonnements de
 souscription, des abonnements ordinaires et des abonESS LIBRAIRIE DES CAHIERS
-- nements de propagande, renforcé des bénéfices que
+[p. 9] - nements de propagande, renforcé des bénéfices que
 nous réalisons dans le commerce de la librairie, couvrira les dépenses. Le progrès de l'abonnement a été
 merveilleux. Nous avions 263 abonnés fermes à la fin de
 la première série. Nous en avons aujourd'hui environ
@@ -262,7 +262,7 @@ Russie depuis l'excommunication de Tolstoi.
 Mais surtout nous sommes heureux d'annoncer à nos
 
 treizième cahier de la deuxième série
-véritables amis que la librairie des cahiers sauverasans doute les cahiers, fournira l'appoint indispensable.
+[p. 10] véritables amis que la librairie des cahiers sauverasans doute les cahiers, fournira l'appoint indispensable.
 André Bourgeois me communique les premiers résultats de la librairie. Ces résultats passent mon espérance. Et pourtant on m'accuse d'avoir l'espérance
 La première opération date du 15 février 1907.
 En 3 mois et demi.. 464 volumes 1.334 francs
@@ -279,7 +279,7 @@ janvier, nous ferons beaucoup d'affaires.
 On sait que les bénéfices de la librairie sont versés
 intégralement au budget des cahiers. Nous répétons
 que la librairie des cahiers ne coûte rien aux cahiers
-que du travail. Dans ces conditions nous pouvons éva-
+[p. 11] que du travail. Dans ces conditions nous pouvons éva-
 
 - Juer à ‘un cinquième environ du prix de vente le bénéfice
 introduit. C'est dire que depuis sa fondation la librairie des cahiers a rapporté aux cahiers, qui en avaient
@@ -310,7 +310,7 @@ l'étranger aux prix marqués pour toute commande
 inférieure à onze francs.
 Nous envoyons franco à domicile en province avec
 treizième cahier de la deuxième série
-les plus fortes réductions usuelles, c'est-à-dire exac- ES
+[p. 12] les plus fortes réductions usuelles, c'est-à-dire exac- ES
 tement aux prix de l''Odéon, pour toute commande
 égale ou supérieure à onze francs.
 Notre service de librairie est rigoureusement réservé
@@ -341,7 +341,7 @@ annonçons ces honnêtes livres, non pas en les jugeant
 et en les absolvant, mais en disant en bref, du mieux
 que nous pouvons, toutes les fois que nous le pouvons,
 
-ce qu'il y a dedans. C'est dire que nous procédons le
+[p. 13] ce qu'il y a dedans. C'est dire que nous procédons le
 plus souvent par voie de citations, tables et résumés.
 Nous attirons l'attention de nos abonnés sur ce qu'il
 y aurait de parasitaire à commander ailleurs que chez
@@ -369,7 +369,7 @@ sans formalités des bibliothèques. Autant les groupes
 parloirs parlementaires sont vains, autant les sociétés
 de lecture sont eflicaces, pourvu qu'on y lise.
 Nous fournissons toutes espèces de livres, non seuletreizième cahier de la deuxième série
-ment de littérature, mais de sciences, droit, médecine,
+[p. 14] ment de littérature, mais de sciences, droit, médecine,
 et ainsi de suite.
 
 Nous avons fourni ou nous fournirons à plusieurs
@@ -396,7 +396,7 @@ bien ne nous demander aucun changement d'adresse.
 Nous les prions qu'ils donnent chez eux les instructions
 pour que les cahiers suivent.
 
-Vient de paraître chez Fasquelle, éditeur, en un
+[p. 15] Vient de paraître chez Fasquelle, éditeur, en un
 volume de la Bibliothèque Charpentier.
 ALFRED DREYFUS
 Pris dans nos bureaux ou franco
@@ -413,7 +413,7 @@ de 1894 et dans les années suivantes, en France, me
 sont restés inconnus jusqu'au procès de Rennes.
 
 treizième cahier 5 de la deuxième
-Pour ces raisons nous pouvons croire que nos cahiers
+[p. 16] Pour ces raisons nous pouvons croire que nos cahiers
 vivront dès la troisième série et que l'amortissement
 de la dette initiale pourra commencer peu après. Il
 n'en reste pas moins cette dette. J'en donnerai une
@@ -440,7 +440,7 @@ qu'on m'en laisse porter toute la responsabilité jusqu'à
 l'amortissement. Tel est le sens exact de l'appel que
 j'adresse pour la dernière fois aux amis de ces cahiers.
 Je ne veux apitoyer personne. Je n'ai à demander.
-aucune charité. Je ne dirai pas qu'il s'agit de la vie de
+[p. 17] aucune charité. Je ne dirai pas qu'il s'agit de la vie de
 nos cahiers. Le moment est passé où l'on avait à se
 demander si les cahiers vivraient ou si l'on réussirait
 à les tuer. Il ne s'agit plus que de me laisser ou de ne
@@ -467,7 +467,7 @@ vulgaires.
 Des amis nous demandent parfois pourquoi nous
 composons les cahiers de telle ou telle manière. Ils
 treizième cahier de la deuxième série
-pensent bien que nous avons nos raisons. Ils nous les
+[p. 18] pensent bien que nous avons nos raisons. Ils nous les
 demandent. Nous ne pouvons les donner dans les
 cahiers mêmes. Les cahiers doivent démontrer leur vie
 en vivant et non par une encombrante énumération des
@@ -496,7 +496,7 @@ Nous publions aujourd'hui un dossier du boycottage
 exercé contre les Temps nouveaux et un dossier de la
 Coopération des idées.
 
-Nous lisons dans le Socialiste, organe central du
+[p. 19] Nous lisons dans le Socialiste, organe central du
 Parti ouvrier français, numéro du 9-16 juin: Le
 Orléans. — Le citoyen Lucien Roland, membre du
 Conseil national, a fait, au groupe d'études sociales, une

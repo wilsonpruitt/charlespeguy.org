@@ -33,7 +33,7 @@ Il eut la passion des sciences mathématiques, physiques,
 des arts et métiers. Connaître pour aimer fut l'effort de
 sa vie entière. Il aimait les hommes et les œuvres pacifiques des hommes. Il forma le grand dessein de mettre
 septième cahier de la deuxième série
-en honneur les métiers manuels abaïissés par les aristocraties militaires, civiles et religieuses. L'Encyclopédie, dont il conçu le plan avec génie et dont il poursuivit l'exécution si courageusement, l'Encyclopédie est
+[p. 66] en honneur les métiers manuels abaïissés par les aristocraties militaires, civiles et religieuses. L'Encyclopédie, dont il conçu le plan avec génie et dont il poursuivit l'exécution si courageusement, l'Encyclopédie est
 le premier grand inventaire du travail fourni par le
 prolétariat à la société. Et cet inventaire, avec quel
 zèle, quelle ardeur, quelle conscience Diderot et ses
@@ -65,7 +65,7 @@ paix, de la liberté s'arment contre la République et
 menacent d'étouffer la démocratie sous le poids de tout
 ce qui ne pense pas ou ne pense que contre la pensée,
 
-è vous avez été bien inspirés en rappelant, pour l'honorer,
+è [p. 67] vous avez été bien inspirés en rappelant, pour l'honorer,
 
 la mémoire de ce philosophe qui enseigna aux hommes
 le bonheur par le travail, la science et l'amour et qui,
@@ -99,7 +99,7 @@ Est-ce trop de dire après cela que Diderot dont nous
 célébrons aujourd'hui la mémoire, Diderot mort depuis
 
 septième cahier de la deuxième série
-cent seize ans, nous touche de très près, qu'il est des
+[p. 68] cent seize ans, nous touche de très près, qu'il est des
 nôtres, un grand serviteur du peuple, un défenseur du
 prolétariat, j'oserai dire, en prenant le mot dans une
 large acception, un socialiste.
@@ -128,7 +128,7 @@ du prolétariat ».
 Nos anciens abonnés se rappellent que le Socialiste est l'organe
 officiel du Parti Ouvrier Français.
 
-Quand c'est précisément l'essor de l'industrie, à
+[p. 69] Quand c'est précisément l'essor de l'industrie, à
 prise de possession du pouvoir politique par le Tiers, qui
 a achevé de dégager du milieu économique le type de
 « l'ouvrier libre entièrement séparé des moyens de production et ne vivant exclusivement que du travail de ses
@@ -160,7 +160,7 @@ omis de ce qui pouvait les montrer distinctement aux
 yeux.
 
 septième cahier de la deuxième série
-Mais ce travail, — celui de d'Alembert lui-même
+[p. 70] Mais ce travail, — celui de d'Alembert lui-même
 tout considérable qu'il est, l'est beaucoup moins que
 celui de M. Diderot, mon collègue. Il est auteur de la
 partie de cette Encyclopédie la plus étendue, la plus
@@ -186,7 +186,7 @@ sciences d'excellents mémoires, a fourni des éclaircissements utiles et import
 M. Goussier, déjà nommé au sujet de la coupe des
 pierres, et qui joint la pratique du dessin à beaucoup
 de connaissances de la mécanique, a donné à M. Diderot la figure de plusieurs instruments et leur explication. Maïs il s'est particulièrement occupé des figures
-de l'Encyclopédie qu'il a toutes revues et presque
+[p. 71] de l'Encyclopédie qu'il a toutes revues et presque
 toutes dessinées; de la lutherie en général, et de la
 facture de l'orgue, machine immense qu'il a détaillée
 sur les mémoires de M. Thomas, son associé dans ce

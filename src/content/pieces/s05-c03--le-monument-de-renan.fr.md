@@ -5,7 +5,7 @@ lang: fr
 title: Le monument de Renan
 author: charles-peguy
 isAvertissement: false
-wordCount: 25116
+wordCount: 25332
 ---
 Le portrait d'Évariste Galois, avant la page....
 Pauz Dupuy. — La vie d'Évariste Galois.....
@@ -217,7 +217,7 @@ vint ici, parcourut tes parvis sans te comprendre, lut
 tes inscriptions tout de travers et crut trouver dans ton
 enceinte un autel dédié à un dieu qui serait le Dieu
 
-inconnu. Eh bien, ce petit Juif l'a emporté; pendant
+[p. 8] inconnu. Eh bien, ce petit Juif l'a emporté; pendant
 mille ans, on t'a traitée d'idole, ô Vérité; pendant mille
 ans, le monde a été un désert où ne germait aucune
 fleur. Durant ce temps, tu te taisais, Ô Salpinx, clairon
@@ -246,7 +246,7 @@ sa conscience; Énergie de Zeus, étincelle qui allumes
 
 Le Bas,
 
-et entretiens le feu chez les héros et les hommes de
+[p. 9] et entretiens le feu chez les héros et les hommes de
 génie, fais de nous des spiritualistes accomplis. Le jour
 où les Athéniens et les Rhodiens luttèrent pour le sacrifice, tu choisis d'habiter chez les Athéniens, comme plus
 sages. Ton père cependant fit descendre Plutus dans un
@@ -282,7 +282,7 @@ O Archégète, idéal que l'homme de génie incarne enses
 
 ; chefs-d'œuvre, j'aime mieux être le dernier dans ta
 
-maison que le premier ailleurs. Oui, je m'attacherai au
+[p. 10] maison que le premier ailleurs. Oui, je m'attacherai au
 stylobate de ton temple; j'oublierai toute discipline
 hormis la tienne, je me ferai stylite sur tes colonnes, ma
 cellule sera sur ton architrave. Chose plus difficile!
@@ -312,7 +312,7 @@ celles du cou de la colombe. Ne rien aimer, nerienhaïr
 absolument, devient alors une sagesse. Si une société,
 si une philosophie, si une religion eût possédé la vérité
 
-absolue, cette société, cette philosophie, cette religion
+[p. 11] absolue, cette société, cette philosophie, cette religion
 aurait vaincu les autres et vivrait seule à l'heure qu'il
 est. Tous ceux qui, jusqu'ici, ont cru avoir raison se
 sont trompés, nous le voyons clairement. Pouvons-nous
@@ -339,7 +339,7 @@ son plâtras. Il est l'image de la voûte du ciel. Il croulera; mais, si ta cell
 Un immense fleuve d'oubli nous entraine dans un
 gouffre sans nom. O abîme, tu es le Dieu unique. Les
 
-larmes de tous les peuples sont de vraies larmes; les
+[p. 12] larmes de tous les peuples sont de vraies larmes; les
 rêves de tous les sages renferment une part de vérité.
 Tout n'est ici-bas que symbole et que songe. Les dieux
 passent comme les hommes, et il ne serait pas bon
@@ -351,7 +351,7 @@ M. Paul Guieysse, député du Morbihan, président
 des Bleus de Bretagne, a fait en ces termes remise du
 monument au maire de Tréguier:
 
-Monsieur le président du conseil,
+[p. 13] Monsieur le président du conseil,
 Monsieur le ministre,
 
 Au nom des « Bleus de Bretagne je vous souhaite la
@@ -393,7 +393,7 @@ bretons, qui s'étend d'Abélard à Lamennais.
 
 inauguration du monument
 
-Pour mener notre œuvre à bonne fin, rien ne nous a
+[p. 14] Pour mener notre œuvre à bonne fin, rien ne nous a
 manqué, monsieur le maire, ni les encouragements venus
 de tous les points de la Bretagne même, ni aussi les
 ouirages que des fanatiques grossiers ont déversés sur le
@@ -434,7 +434,7 @@ citoyens.
 
 M. Guillerm, maire de Tréguier, a répondu ainsi:
 
-Monsieur le ministre,
+[p. 15] Monsieur le ministre,
 Mesdames, :
 
 Je veux d'abord remercier M. Paul Guieysse du grand
@@ -475,7 +475,7 @@ haut patronage à cette grande solennité, je vous demande
 
 inauguration du monument
 
-de vouloir bien recevoir, de la ville de Tréguier, le dépôt
+[p. 16] de vouloir bien recevoir, de la ville de Tréguier, le dépôt
 sacré de ce monument commémoratif, avec la partie de la
 place sur laquelle il se dresse et qui semble son cadre
 naturel.
@@ -500,7 +500,7 @@ pensée humaine!
 Puis M. Ghaumié, ministre de l'instruction publique,
 a pris la parole:
 
-C'est l'an dernier, au pied de la statue de Hoche, que celui
+[p. 17] C'est l'an dernier, au pied de la statue de Hoche, que celui
 qui parlait, à la fois, au nom de la Ligue des « Bleus de
 Bretagne dont il était le fondateur, et du ministre
 de l'instruction publique, dont il était le délégué, émit
@@ -533,7 +533,7 @@ venues en foule, fières, enthousiastes, émues. Pas un con-
 
 inauguration du monument SA
 
-Le gouvernement de la République a tenu, dès la première heure, à apporter le sien.
+[p. 18] Le gouvernement de la République a tenu, dès la première heure, à apporter le sien.
 
 L'hommage est grandiose, digne de la grande mémoire
 à laquelle il est rendu.
@@ -576,7 +576,7 @@ qui l'associe de façon plus intime à l'œuvre de justice
 accomplie aujourd'hui.
 
 D'autres diront, avec une autorité à laquelle je ne saurais
-prétendre, quel incomparable écrivain fut Renan, étudieront cette langue simple, sans apprêt comme sans <ffort,
+prétendre, quel incomparable écrivain fut Renan, [p. 19] étudieront cette langue simple, sans apprêt comme sans <ffort,
 tour à tour familière et élevée, aussi propre à traduire la
 poésie pénétrante des souvenirs émus qu'il évoque ou des
 paysages charmeurs qu'il décrit, qu'à envelopper d'une
@@ -622,7 +622,7 @@ de la vie qu'il allait aborder, malgré les déchirements et
 les tristesses, il a accompli sa libération, n'emportant de
 cette crise ni rancune, ni colère contre ceux qui lui reproinauguration du monument
 
-chaient ce qu'ils appelaient sa désertion ou même son
+[p. 20] chaient ce qu'ils appelaient sa désertion ou même son
 apostasie.
 
 Serviteur passionné de la vérité, au prix même des plus.:
@@ -662,7 +662,7 @@ ses longues charmilles, où il s'attardait lisant, assis sur un
 milieu de ses études acharnées, il sent naître, croître, se
 fortifier ses premiers doutes, s'accomplir le long travail de
 
-lumière que couronne la résolution définitive. Et toujours,
+[p. 21] lumière que couronne la résolution définitive. Et toujours,
 au passage, il rend impartialement, souvent même avec
 une affectueuse émotion, hommage et justice aux figures
 qui revivent devant lui.
@@ -706,7 +706,7 @@ superbe prière. Après cette revue de ses jours, il songe
 ; si l'on veut, que la vie est un fruit savoureux. Ceux qui la
 
 inauguration du monument et
-comparent, pense-t-il, à la rose de Jéricho qu'on trouve en
+[p. 22] comparent, pense-t-il, à la rose de Jéricho qu'on trouve en
 la froissant pleine de cendre mettent leur propre faute sur ‘#4
 le compte de la nature. Il ne fallait pas la froisser, une rose
 est faite pour être sentie, regardée, admirée, non pour être
@@ -720,7 +720,7 @@ d'Ys, avant de se remettre plus ardent au travail de l'avenir.
 : française, secrétaire perpétuel de l'Académie des
 sciences, a prononcé le discours que voici:
 
-La cérémonie qui nous réunit devant ce monument,
+[p. 23] La cérémonie qui nous réunit devant ce monument,
 consécration suprême d'un grand homme, au sein de la -
 ville de Tréguier, où Renan est né et dont il avait gardé
 un si tendre souvenir, a pour moi un caractère tout
@@ -742,7 +742,7 @@ J'ai Renan, pour la première fois, en 1845, dans
 une petite pension, dont les élèves suivaient les cours
 
 inauguration du monument
-du collège Henri IV. Un jour, au moment où je sortais
+[p. 24] du collège Henri IV. Un jour, au moment où je sortais
 de ma chambrette située sous les combles, j'aperçus sur
 le seuil voisin une nouvelle figure qui ne ressemblait à
 celle d'aucun de mes camarades; c'était un jeune homme
@@ -771,7 +771,7 @@ en partie double de nos lectures des philosophes grecs
 et des philosophes modernes, depuis Galilée et Descartes jusqu'à Condorcet et Hegel.
 Nous entrâämes d'abord avec le même enthousiasme
 
-dans les espérances illimitées qui suivirent la Révolution de 1848. Mais Renan ne tarda pas à être découragé
+[p. 25] dans les espérances illimitées qui suivirent la Révolution de 1848. Mais Renan ne tarda pas à être découragé
 par les fautes et les catastrophes qui amenèrent la
 ruine de la seconde République et il ne me suivit plus
 du même pas dans mes tendances démocratiques.
@@ -806,7 +806,7 @@ et sa pensée. Une forme littéraire plus délicate et plus
 riche caractérise les articles et les ouvrages de Renan,
 
 inauguration du monument
-tandis que son autorité scientifique est sanctionnée par
+[p. 26] tandis que son autorité scientifique est sanctionnée par
 sa nomination à l'Académie des inscriptions. à
 Cette nouvelle phase se manifesta à la suite de l'entrée de Renan dans le monde artistique dont s'entourait
 Ary Scheffer, et surtout de son mariage avec Cornélie
@@ -831,7 +831,7 @@ dix-neuvième siècle; c'est par là qu'il est devenu l'un
 des grands adversaires de l'oppression théocratique,;
 l'un des grands libérateurs de la pensée humaine!:
 
-Le problème des origines des religions est, en effet,
+[p. 27] Le problème des origines des religions est, en effet,
 capital dans l'histoire de l'humanité. Mais pour bien
 comprendre quelles relations il présente avec le développement de la science et de la moraleil faut remonter
 aux plus vieilles traditions de nos races; car les religions modernes sont des formations secondaires. Les
@@ -862,7 +862,7 @@ second ordre des formations religieuses proclamées
 
 inauguration du monument
 
-sous les noms de Bouddha et de Jésus. Heureux les
+[p. 28] sous les noms de Bouddha et de Jésus. Heureux les
 hommes si les religions avaient pu s'affranchir en même
 temps des superstitions antérieures: le culte des
 images et des reliques; l'adoration de l'aliment divinisé, la croyance aux prophètes et aux miracles, au
@@ -892,7 +892,7 @@ Christianisme. »
 Certes un prophète aurait fort surpris Platon et Aristote, il y a vingt siècles, s'il avait annoncé que c'était
 le rêve messianique d'une peuplade syrienne qui allait
 
-hériter de leur civilisation et saisir pendant de longues
+[p. 29] hériter de leur civilisation et saisir pendant de longues
 générations la direction religieuse et philosophique du
 monde. Je ne sais si, dans un avenir de durée égale,
 je veux dire après vingt ou trente siècles nouveaux
@@ -924,7 +924,7 @@ l'appel aux instincts esthétiques et moraux les plus
 cet égard, des privilèges auxquels le savant pur ne
 
 inauguration du. monument
-saurait prétendre, car leur œuvre conserve à jamais la
+[p. 30] saurait prétendre, car leur œuvre conserve à jamais la
 marque de leur individualité, tandis que l'œuvre du
 savant est d'autant plus grande et plus solide qu'elle
 est plus impersonnelle.
@@ -955,7 +955,7 @@ de ces affirmations.
 Renan avait prévu les sympathies et les haines qu'il;
 allait exciter, et il rappelait souvent à cette occasion
 
-une parole attribuée au Christ par l'évangéliste
+[p. 31] une parole attribuée au Christ par l'évangéliste
 Matthieu: « Ne pensez pas que je suis venu apporter
 la paix sur la terre; je suis venu apporter non la
 paix mais l'épée. » Ce fut en effet la lutte de toute
@@ -991,7 +991,7 @@ sa forme littéraire incomparable, en même temps que
 la profondeur de ses vues, ne cessaient de s'accroître.
 
 inauguration du monument
-Son âge mûr construisit ainsi jusqu'au bout le monument rêvé par sa jeunesse.
+[p. 32] Son âge mûr construisit ainsi jusqu'au bout le monument rêvé par sa jeunesse.
 
 Renan avait accompli son œuvre; il était parvenu à
 une réputation universelle et à une sympathie partagée
@@ -1022,7 +1022,7 @@ C'est sur ce-point que nous nous séparions parfois,
 parce que je croyais davantage au triomphe, ou plutôt
 à la prépondérance finale de la liberté, de la justice et
 
-de la raison: « Sans doute les flots de la démocratie,
+[p. 33] de la raison: « Sans doute les flots de la démocratie,
 lui disais-je, sont mobiles comme la mer; mais n'importe! ayons la foi. Ces flots nous porteront; ils porteront le vaisseau de la raison et de la démocratie,
 construit, avec tant de souffrances et souvent d'amertumes, par nous et par nos prédécesseurs, et dont la
 solidité a déjà été éprouvée par tant de tempêtes.
@@ -1038,7 +1038,7 @@ du peuple et de l'humanité!
 .
 M. Anatole France, membre de l'Académie française, a parlé ensuite:
 
-É Mesdames et messieurs,
+É [p. 35] Mesdames et messieurs,
 Je sens vivement l'honneur qui m'est échu de porter
 à la mémoire d'Ernest Renan l'hommage des « Bleus
 de Bretagne » et de parler dans ces fêtes de l'intelligence, après l'homme illustre que vous venez d'applaudir. Berthelot, Renan. J'unis vos deux noms pour les
@@ -1058,7 +1058,7 @@ Renan avait l'esprit fait pour sentir très vite la diffi-
 : culté de croire. Tout jeune, au séminaire, il esquissa
 
 inauguration du monument
-dans son esprit une philosophie des sciences. Il n'avait
+[p. 36] dans son esprit une philosophie des sciences. Il n'avait
 pas entendu parler de Lamarck, ni de Geoffroy SaintHilaire. Darwin n'avait pas encore publié son livre.
 sur l'Origine des espèces. Écartant, comme enfantine et
 fabuleuse, l'idée de la création telle qu'elle est exposée
@@ -1088,7 +1088,7 @@ critique furent un Essai sur l'origine du langage, une
 dont l'esquisse date de 1847. Messieurs, je n'étalerai
 pas devant vous les titres des nombreux ouvrages de
 
-Renan comme les enseignes et les tablettes d'un cortège triomphal. Si je rappelle ses œuvres de jeunesse,
+[p. 37] Renan comme les enseignes et les tablettes d'un cortège triomphal. Si je rappelle ses œuvres de jeunesse,
 c'est pour montrer qu'à vingt-cinq ans, il est en pleine
 possession de sa méthode et de sa philosophie. L'histoire est pour lui la science unique des choses mouvantes; et toutes les choses, à ses yeux, se meuvent et
 se transforment. « Les langues, dit-il, étant le produit
@@ -1115,7 +1115,7 @@ De plus, il avait gardé de sa première éducation
 une très haute idée de la valeur morale du christia-
 
 ; inauguration du monument
-nisme. La disposition favorable de son esprit paraît dès
+[p. 38] nisme. La disposition favorable de son esprit paraît dès
 l'examen des sources. Avec quelles précautions il manie
 ces documents fragiles et comme on voit qu'il veuten
 sauver pour l'histoire autant et plus même qu'iln'est
@@ -1148,7 +1148,7 @@ doute, la thaumaturgie, la glossolalie, tout le merveilleux de la primitive Égl
 arrête qu'autant que sa probité d'historien l'y obligeet
 n'en tient pas de compte dans ses jugements surles
 
-hommes, dans ses considérations générales sur les
+[p. 39] hommes, dans ses considérations générales sur les
 mœurs.
 
 Messieurs, il y a peu de temps, j'ai eu le rare plaisir
@@ -1181,7 +1181,7 @@ religions ne sont guère que des hérésies. Troisièins paix que dans guerr à
 ,
 
 inauguration du monument
-mement (et j'obtins cet aveu sans trop de difficultés),
+[p. 40] mement (et j'obtins cet aveu sans trop de difficultés),
 
 : il y faut un tour de main, il y faut cet art des prestiges
 qu'on appelle dans notre vieille Europe la physique
@@ -1212,7 +1212,7 @@ faiblesse que, connût-il le secret de l'univers, il n'en
 révélerait rien de peur d'inquiéter dans sa conscience
 un berger sur la montagne, un matelot sur la mer. Nous
 
-avons mieux encore, nous avons vu des hommes
+[p. 41] avons mieux encore, nous avons vu des hommes
 graves, affranchis de toutes croyances, des athées,
 professer un sombre catholicisme pour le salut de nos
 institutions.
@@ -1244,7 +1244,7 @@ sa puissance bienfaisante sur tout le monde connu.
 Plus grande dans la paix que dans la guerre, elle admi_ nistre les provinces avec une souveraine sagesse. Elle
 
 inauguration du monument:
-maintient la sûreté des mers et des routes, la tranquillité
+[p. 42] maintient la sûreté des mers et des routes, la tranquillité
 des campagnes, la police des villes. Elle élève partout
 des aqueducs, des thermes, des théâtres. Elle respecte,
 sur toute l'étendue de l'empire, les coutumes des.
@@ -1276,7 +1276,7 @@ leurs émeutes et leurs turbulences. Sa police apaise à
 coups de bâton leurs querelles au sujet d'un certain
 Christus, puis cette Rome, providence de l'univers, les
 
-laisse dédaigneusement croupir dans la misère et
+[p. 43] laisse dédaigneusement croupir dans la misère et
 l'infamie. Elle n'essaie pas d'adoucir leurs maux; elle
 ne fait rien pour les gagner à elle. Elle ne leur apprend
 rien de romain; elle n'apprend d'eux rien d'humain.
@@ -1310,7 +1310,7 @@ immédiate de l'univers, en enseignant le renoncement à
 la famille, à l'État, à la société, à la terre, qu'il fonda
 pour vingt siècles des dogmes, des mœurs, une société,
 plus contraires peut-être à son esprit ardent de visioninauguration du monument
-naire et de pauvre que les mystères et les cultes
+[p. 44] naire et de pauvre que les mystères et les cultes
 orientaux dont il détournait avec horreur sa petite
 troupe de saintes femmes et de Juifs ignorants.
 Mais je me garderai de développer devant cette
@@ -1341,7 +1341,7 @@ troupeaux. Il avait l'esprit pacifique. Plus tard, quand
 son peuple chercha une terre pour s'y établir, il
 changea de caractère. Le patriotisme le rendit sanguinaire et féroce. Il se prit de querelle avec les dieux des
 
-nations étrangères, Moloch, Khamos, qui lui ressemblaient à s'y méprendre et qui étaient aussi méchants
+[p. 45] nations étrangères, Moloch, Khamos, qui lui ressemblaient à s'y méprendre et qui étaient aussi méchants
 que lui. Il ne se plaisait que dans les massacres et les
 exterminations. Il avait à chaque instant des caprices
 odieux. Un jour, en voyage, son coffre de dieu nomade,
@@ -1372,7 +1372,7 @@ des termes que je veux rapporter parce qu'on y voit
 le principe et le fondement de sa vie.
 
 inauguration du monument
-« Si je venais à mourir demain, l'ouvrage, avec l'aide
+[p. 46] « Si je venais à mourir demain, l'ouvrage, avec l'aide
 d'un bon correcteur, pourrait paraître. L'arche dupont
 qui me restait à jeter entre le judaïsme et le christianisme est établie. Dans la Vie de Jésus, j'ai essayé de
 montrer la majestueuse croissance de l'arbre galiléen
@@ -1402,7 +1402,7 @@ assidûment les séances consacrées à ce grand recueil
 Armand Dayot rapporte que l'auteur des Origines du
 Christianisme et de tant de beaux livres, disait parfois:
 
-« De tout ce que j'ai fait, c'est le Corpus que j'aime le
+[p. 47] « De tout ce que j'ai fait, c'est le Corpus que j'aime le
 mieux. » «
 
 Je pourrais bien m'amuser un peu écrivait-il dans
@@ -1435,7 +1435,7 @@ Le gouvernement qui lui plaît le mieux n'est pas, à
 
 vrai dire, une démocratie. C'est un gouvernement aristocratique d'un caractère très particulier, puisque le
 
-inauguration du monument à
+inauguration du monument [p. 48] à
 prince y prend un savant pour premier ministre et qu'il
 est lui-même un savant. Ce prince se nomme Prospéro,
 et Renan après Shakespeare le tient pour habile et vertueux. Au contraire, Renan comme Shakespeare se défie
@@ -1461,7 +1461,7 @@ grâce, d'ironie et de finesse.
 On ne trouve jamais d'expressions assez simples
 pour louer l'art de Renan, qui est la simplicité parfaite.
 
-Il se défiait de l'éloquence et avait la rhétorique en
+[p. 49] Il se défiait de l'éloquence et avait la rhétorique en
 aversion. Son discours fluide est moins dans la manière
 des Latins que dans celle des Grecs, qui est inimitable.
 Comme les Grecs il évita toujours l'emphase et la
@@ -1495,7 +1495,7 @@ charme et pénètre de respect tous ceux qu'elle reçoit à
 : cette table de famille, couronnée d'enfants, où l'image
 
 inauguration du monument RTS
-de Renan flotte encore, comme celle du maître à la LA
+[p. 50] de Renan flotte encore, comme celle du maître à la LA
 table des pèlerins d'Emmaüs.
 
 J'appellerai les professeurs et les élèves de ce Collège
@@ -1530,7 +1530,7 @@ faire pardonner sa supériorité à force de simplicité, de
 déférence pour autrui, et, pour y mieux réussir, il pre-;
 nait volontiers les dehors d'un homme ordinaire. Dans
 
-des souffrances longues et parfois cruelles, il gardaïit sa
+[p. 51] des souffrances longues et parfois cruelles, il gardaïit sa
 douceur, et sa joie restait abondante: il la composait
 de la joie des autres. Il gardaït du bien qu'on lui voulait une mémoire toujours fraîche, et le mal qu'on lui
 faisait, il l'ignorait toujours. On pourrait lui appliquer
@@ -1562,7 +1562,7 @@ Il ne se trompait pas. Vous avez vu ce matin encore
 4 obstinés à le noircir. Ce serait trahir sa mémoire que
 d'opposer pour la défendre l'injure à l'injure. Nous
 1 n'attaquerons pas l'Église. Bien mieux; nous ne voulons pas la juger aussi sévèrement qu'elle se juge elleinauguration du monument
-même quand elle se proclame immuable. Nous voulons
+[p. 52] même quand elle se proclame immuable. Nous voulons
 croire qu'elle s'adoucit avec l'âge. Ne l'écoutons pas,
 elle est plus accommodante qu'elle ne dit, elle est plus
 humaine qu'elle ne voudrait le faire croire. De ses
@@ -1587,7 +1587,7 @@ Et le héros fit cette réponse, à laquelle nous trouvons plus de sens que le f
 Comme autrefois sur le rivage de la mer bleue qui
 vit naître la science et la beauté, maintenant au bord
 
-du sombre océan dont la voix berça les rêves d'une
+[p. 53] du sombre océan dont la voix berça les rêves d'une
 race patiente, Pallas Athènê converse avec un ami
 terrestre. Elle dit:
 
@@ -1623,7 +1623,7 @@ seraient offensées, si je n'avais pas su que parfois la
 folie est sagesse. Peu à peu, mes fidèles grandirent en
 
 force et en nombre. Les Français, les premiers, m'éleinauguration du monument
-vèrent des autels. Et tout un siècle de leur histoire
+[p. 54] vèrent des autels. Et tout un siècle de leur histoire
 m'est dédié.
 « Depuis lors, depuis que la pensée, dans ses hautes
 régions, est libre, je reçois sans cesse l'hommage des à
@@ -1657,7 +1657,7 @@ vie: je plains les dieux qui traînent dans les fades
 vapeurs d'un reste d'encens leur pâle et morne déclin.;
 54 -
 
-Tu n'as rendue plus belle que je n'étais et plus grande.
+[p. 55] Tu n'as rendue plus belle que je n'étais et plus grande.
 Tu m'as nourrie de ta force et de ta doctrine, et par toi,
 par ceux qui te ressemblent, mon esprit s'est élargi
 jusqu'à pouvoir contenir l'univers de Képler et de
@@ -1690,7 +1690,7 @@ ne peuvent la voir sans en être émus. O Renan, j'ai
 mérité‘les noms que tu m'as donnés de Salutaire, Pacifique, Protectrice du travail, Archégète, Démocratie et
 Victoire. Mais qu'est-ce que la cité antique auprès des
 grands peuples modernes? O sages, vous m'avez découinauguration du monument
-vert un horizon plus vaste que l'empire romain. Sur un
+[p. 56] vert un horizon plus vaste que l'empire romain. Sur un
 sol trépidant du souffle de la vapeur et des chocs de
 l'électricité, les nations immenses, naguère ennemies,
 rivales, encore prises toutes à la fois, irritées et en
@@ -1718,7 +1718,7 @@ prenait sa forme et naissait à la lumière. L'avenir ne
 s'y trompera pas: on reconnaîtra mes œuvres à leur
 stabilité. Les édifices de l'ignorance et de l'erreur
 
-s'écroulent misérablement. Tu l'as dit: Rien ne résiste,
+[p. 57] s'écroulent misérablement. Tu l'as dit: Rien ne résiste,
 rien ne dure, que ce qui a été mesuré et calculé par:
 moi, car je suis la prévoyance, l'ordre et la mesure, car
 je suis la pensée de tous les hommes qui pensent, la
@@ -1739,7 +1739,7 @@ Psichari, gendre d'Ernest Renan, a parlé au nom »
 
 ï de la famille:
 
-à : : MAT
+à : : [p. 59] MAT
 
 L'homme bon à la mémoire duquel vous rendez un hommage dont je viens vous remercier au nom de sa famille,
 aurait été ému dans les profondeurs de son cœur fidèle, de
@@ -1770,7 +1770,7 @@ connaissait les outrages à la liberté, il se serait réjoui de
 l'éclatante cérémonie trécorroise, Il y aurait salué, à cause
 
 inauguration du monument
-du caractère nouveau de ces fêtes, à cause de ce concours
+[p. 60] du caractère nouveau de ces fêtes, à cause de ce concours
 du peuple et des plus hautes autorités, c'est-à-dire de la
 République elle-même, un progrès immense accompli, —
 ; n'est-ce point au progrès qu'il voua sa science et sa con-;
@@ -1809,7 +1809,7 @@ n'en atteint le rêve que plus sûrement. Qui mieux que
 Renan nous l'a prouvé? La réalité, l''humaine et cosmique
 réalité donne à l'idéal son essor véritable. La poésie de
 
-Renan a dû ses caresses les plus douces à cette réalité
+[p. 61] Renan a dû ses caresses les plus douces à cette réalité
 divine par elle-même.:
 Messieurs, j''éprouve à vous remercier, à me trouver au;
 milieu de vous, une émotion particulière, après tant de
@@ -1824,7 +1824,7 @@ Réponse de la déesse, poésie de M. Anatole Le Braz.
 La musique des équipages de la flotte s'est fait
 entendre à la fin de la cérémonie.
 
-Ê Nous sommes heureux de joindre à ce cahier de
+Ê [p. 63] Nous sommes heureux de joindre à ce cahier de
 commémoration l'étude suivante, que nous avons reçue
 de M. René Litalien, professeur au lycée de Brest; nos
 anciens abonnés, qui ont lu le vingtième cahier de la se
@@ -1833,7 +1833,7 @@ partements, se rappellent que la notice afjérente à
 l'U. P. brestoise avait été rédigée par notre camarade,
 secrétaire de cette U. P.:
 
-De 1842 à 1845, toute la vie de Renan se décide.
+[p. 64] De 1842 à 1845, toute la vie de Renan se décide.
 Avant 1842, il est encore, chez les prêtres de SaintNicolas-du-Chardonnet, et même d'Issy, l'élève docile
 que les prêtres de Tréguier ont préparé à devenir
 prêtre. En 1845, il a cessé non seulement d'être clerc,
@@ -1852,7 +1852,7 @@ les raisons « d'ordre philologique et critique » qui l'ont
 guidé. Ni les dogmes, ni l'histoire de l'Église n'ont sufñli
 à le détacher du catholicisme; dans cette lutte, c'est
 
-l'hébraïsant, c'est le patient analyste des Écritures qui
+[p. 65] l'hébraïsant, c'est le patient analyste des Écritures qui
 . a vaincu le scolastique.
 Les Lettres publiées depuis, et surtout les Lettres
 intimes de Renan et de sa sœur Henriette, permettent,
@@ -1877,7 +1877,7 @@ affections étaient inséparables de rudes devoirs. Pour
 assurer à sa mère une vieillesse tranquille et respectée,
 à Ma sœur Henriette, page
 
-à son jeune frère la libre détermination de sa vie, elle
+[p. 66] à son jeune frère la libre détermination de sa vie, elle
 avait accepté à Tréguier, puis à Paris, la tâche quel
 quefois humiliante, toujours pénible, de l'institutrice.
 Mais, avant d'abandonner Tréguier, elle avait pris.
@@ -1905,7 +1905,7 @@ ment avec toi. » {Lettres intimes, pages 218-219)
 (2) Ma sœur Henriette, page 22. Cf. Lettres intimes, pages 179,.
 (4) Ma sœur Henriette, page
 
-son frère. (1) Elle connaissait mieux que personne son
+[p. 67] son frère. (1) Elle connaissait mieux que personne son
 esprit, son caractère, ses aptitudes; sans lui en parler,
 elle prévoyait, elle prédisait les incertitudes qui devaient
 l'assaillir; nul ne voulait le croire, et seule elie ne put
@@ -1934,7 +1934,7 @@ dont il po#sédait les solutions certaines, ni sur la possi1 (1) Lettres intimes
 
 ,
 
-bilité d'une vie différente de celle de ses maîtres. Et
+[p. 68] bilité d'une vie différente de celle de ses maîtres. Et
 Henriette le quitta, en 1841, pour aller vivre en Pologne,
 avant que l'irrésolution fût entrée en lui. Peut-être déjà
 entrevoyait-il, par moments, quelques difficultés: il:
@@ -1961,7 +1961,7 @@ nous voudrions connaître mieux, une révélation du lien;
 qui les unit aux réflexions que Renan poursuit alors.
 Cette influence d'Henriette, nous la retrouverons, tantôt
 
-discrète, tantôt plus claire, à tous les moments de
+[p. 69] discrète, tantôt plus claire, à tous les moments de
 
 la crise qui commence.
 
@@ -1992,7 +1992,7 @@ le retenaient; l'incertitude des systèmes tournait à la
 
 février 1842.
 
-glorification de la vérité révélée; (1) si ce qu'il saisissait de la philosophie allemande le « fascinait étrangement » (2) et risquait de l'éloigner de l'Eglise, il en
+[p. 70] glorification de la vérité révélée; (1) si ce qu'il saisissait de la philosophie allemande le « fascinait étrangement » (2) et risquait de l'éloigner de l'Eglise, il en
 saisissait encore peu de chose, et, suivant les conseils
 de M. Manier, il lisait surtout les travaux de l'école
 écossaise, qui « rassérène, et conduit au christianisme ». (3) Il n'entrevoyait la ruine des doctrines
@@ -2018,7 +2018,7 @@ un peu sceptiques et panthéistes. Si tu vas jamais à Koenigsbersg, je
 te charge d'un pèlerinage au tombeau de Kant. » Cf. Cognat, Cor-—
 juillet 1882.
 
-‘sacrés eux-mêmes, sa foi chrétienne ne fut pas sérieusement atteinte; ce ne fut pas le dogme qui l'effraya le
+[p. 71] ‘sacrés eux-mêmes, sa foi chrétienne ne fut pas sérieusement atteinte; ce ne fut pas le dogme qui l'effraya le
 premier, ce fut la discipline.
 Avec le sérieux et la bonne foi qu'il mettait en toute
 chose, c'est à lui-même qu'il appliqua d'abordles habitudes d'examen philosophique qu'on venait de lui
@@ -2038,7 +2038,7 @@ dénonce, sans doute sur la foi de Bossuet, qu'il lit beaucoup à cette époque,
 des salons (4) il ne saurait s'arrêter à une vie tout
 : (2) Cf. Théorie et pratique des sacrements, Paris, 1736, tome III,
 
-extérieure, où l'homme reste « étranger à soi
+[p. 72] extérieure, où l'homme reste « étranger à soi
 même
 Cet éloignement du monde a pour conséquence le
 : goût des choses spirituelles et divines, qui inspire
@@ -2066,7 +2066,7 @@ hommes auprès de Dieu, il est en même temps chargé
 mére] 12 mai 1843: « Ce sont les goûts paisibles et studieux que j'ai
 puisés à vos côtés qui m'ont conduit vers le sacerdoce. » à
 
-de répandre parmi les hommes les grâces de Dieu; il
+[p. 73] de répandre parmi les hommes les grâces de Dieu; il
 est le serviteur de Dieu, le serviteur du « prochain ».
 Renan sent déjà qu'il n'est pas fait pour l'action, mais ant
 pour pensée; il est tout entier au plaisir, à la « pasculation; il est déjà « le pur chercheur de vérité ». (2)
@@ -2087,7 +2087,7 @@ vont pas aux fonctions attachées à l'état ecclésiastique;
 À il admet une distinction entre ses goûts et cet état, et
 . Jun ne lui paraît qu'un moyen pour donner aux autres
 le plus de satisfaction possible. Encore, malgré le
-préjugé créé par toute son éducation, l'état ecclésiastique ne lui paraît-il pas seul à pouvoir satisfaire ses “#9
+préjugé créé par toute son éducation, l'état [p. 74] ecclésiastique ne lui paraît-il pas seul à pouvoir satisfaire ses “#9
 goûts « studieux et sédentaires »:il discute entre l'Église
 et l'enseignement. Un de ses professeurs, M. Manier,
 lui « fait souvent envisager » ce que cette dernière
@@ -2114,7 +2114,7 @@ lui aussi? NE
 . Cependant, déjà, il s'inquiète. L'Église reconnaît
 à comme une des marques de la vocation ecclésiastique
 
-4 la défiance de soi-même, la docilité d'esprit. Renan a
+4 [p. 75] la défiance de soi-même, la docilité d'esprit. Renan a
 au plus haut degré le sentiment des devoirs délicats
 qu'entraîne l'exercice de la raison, mais toute docilité
 lui répugne; pour l'Église, préoccupée de hiérarchie,:
@@ -2141,7 +2141,7 @@ sur la terre; sans doute il doit se remettre aveuglément entre leurs mains; mai
 « mené » par Dieu pense au moins qu'il est « bien
 mené le prêtre, dans son abdication de soi-même,
 
-aura la même conviction. Mais non. Le monde cclée
+[p. 76] aura la même conviction. Mais non. Le monde cclée
 siastique est à peu près le seul que connaisse alors à
 ARE Renan, et il lui paraît corrompu par « la malice des
 hommes ». (1) Il ne croit plus trouver dans l'autorité à
@@ -2166,7 +2166,7 @@ on le voit écrire à sa sœur: « Hélas! ma bonne Henriette, je ne me flatie p
 réponse à cette question désolée. 7404
 Il n'en a pas hâte cependant; toutes ces incertitudes
 
-Jui sont pénibles, mais plus pénible lui serait
+[p. 77] Jui sont pénibles, mais plus pénible lui serait
 encore une décision, qu'elle l'enchaïinât pour toujours
 la discipline, ou qu'elle lui fit rompre des liens qui si
 
@@ -2202,7 +2202,7 @@ souvent à vos parents, que vous leur écrivez si fréquemment, que vous avez ta
 . leurs prospérités et à leurs disgrâces? que vous pensez
 « si souvent à cette maison maternelle, au voyage que
 
-vous méditez d'y faire? enfin que vous aimez jusqu'au
+[p. 78] vous méditez d'y faire? enfin que vous aimez jusqu'au
 chemin qui y conduit? » (1) Ce mauvais clerc, cest
 1 bien Renan: lorsqu'approchent les vacances et qu'il [44
 doit les passer à Tréguier, la pensée qu'il bientôt
@@ -2227,7 +2227,7 @@ elle ne dit pas toute sa pensée; si elle ne prévoyait
 pas beaucoup d'objections, « son langage seraït probablement plus explicite encore ». (6) Elle excelle à
 (1) Retraite pour les ordinans, Paris, 1709, tome II, page
 
-‘entrer dans les idées de son frère pour les pousser où
+[p. 79] ‘entrer dans les idées de son frère pour les pousser où
 peut-être elles ne seraient pas allées toutes seules. Elle
 approuve absolument ce qu'il lui a écrit sur l'enseignement; puis elle continue: « Remarque cependant
 que si je parle de grandes difficultés... je suis loin de
@@ -2253,7 +2253,7 @@ entendre combien il est improbable que ce philosophe
 studieux devienne prêtre.
 Ces efforts ne sont pas vains. Après avoir les
 
-réflexions d'Henriette sur la discipline ecclésiastique, 2704
+[p. 80] réflexions d'Henriette sur la discipline ecclésiastique, 2704
 Renan est frappé d'y reconnaître si exactement les
 siennes. (1) Et elle de son côté ne feint pas d'ignorer son. Los
 influence; elle « accuse souvent de creuser de plus …
@@ -2285,7 +2285,7 @@ FRA (3) Lettres du séminaire, 28 avril 1843. L'NTENENER
 DUREE (4) Théorie et pratique des sacrements, tome III, pages 32-33.
 À 6) Lettres du séminaire, 28 avril 1843, o <çatr
 
-: même, à un certain moment, « positifs (1) mais les ten-
+: [p. 81] même, à un certain moment, « positifs (1) mais les ten-
 à _tations, les incertitudes de son élève redoublant, il
 dut consentir à un délai. C'est probablement à la suite
 de cette crise que M. Gosselin devina chez l'excellent
@@ -2313,7 +2313,7 @@ qu'une « chimère mais il y trouvera « le devoir, la
 (3) Lettres du séminaire, 6 juin 1843.
 Lettres intimes, page 138 et suivantes, 16 juin 1843.
 
-vertu, et les jouissances inséparables de l'exer cice ESA
+[p. 82] vertu, et les jouissances inséparables de l'exer cice ESA
 facultés nobles ». Et tout cela repose sur une démon-
 ; stration « rationnelle » du christianisme. Il a réponse
 tout. La perte de son indépendance, qui l'effrayaitna-;
@@ -2342,7 +2342,7 @@ sujet de sa vocation; ses « supérieurs » « l'assurent »
 A « avec plus de concert » que jamais, « que la volonté de
 Dieu est qu'il soit prêtre ». (2) Et ainsi cette première
 
-ictoite n'est pas son œuvre à lui seul; par suite, nous
+[p. 83] ictoite n'est pas son œuvre à lui seul; par suite, nous
 : 2 pouvons penser que la lutte n'est pas finie; mais,quoi
 qu'ilen soit, c'est l'âme momentanément pacifiée qu'il
 3 entre à Saint-Sulpice, et qu'il va aborder l'étude de
@@ -2367,7 +2367,7 @@ Comme pour donner raison aux craintes de sa sœur,
 le jour de Noël 1843, Renan reçut la tonsure, et, le jour
 de la Trinité 1844, les ordres mineurs. Malgré les y
 avertissements de ses maîtres d'Issy, on ne trouvait FAE
-en lui rien d'hérétique; il était l'un des cinq séminaristes chargés du catéchisme de persévérance à Saint-
+en lui rien d'hérétique; il était l'un des cinq séminaristes chargés du catéchisme de persévérance [p. 84] à Saint-
 
 Sulpice. Et cependant la première impression de ce ne
 : futur prêtre devant la théologie est étrange. « Cest
@@ -2400,7 +2400,7 @@ Et invité à faire ce premier pas. Ses doutes, un moment
 exorcisés, étaient revenus le tourmenter. Mais si la: #08
 4 (4) Lettres du séminaire, 6 novembre 1843.
 
-voie était douloureuse, on lui persuadait qu'elle le
+[p. 85] voie était douloureuse, on lui persuadait qu'elle le
 menait vers la croyance de ses maîtres; de ces « peines
 de quelques jours (1) qu'il voyait partagées par
 beaucoup de ses condisciples, sa foi devait sortir plus
@@ -2452,7 +2452,7 @@ Une seignement élémentaire et classique » pour lequel il n'a il
 mure que de la répugnance; il accepterait donc peut-être À
 cette offre, mais pour quelques années seulement et « à
 
-. la condition de n'être employé que dans les séminaires à
+. [p. 87] la condition de n'être employé que dans les séminaires à
 "4 du diocèse de Paris ». Quand il s'agit de ses intérêts
 4 essentiels, c'est-à-dire de ceux de son progrès intellec-
 
@@ -2495,7 +2495,7 @@ ne les prévenir? Renan ne repousse pas absolument l'idée
 
 ( bilité de vie ecclésiastique; et voilà qu'il hésite entre
 
-Saint-Nicolas, Saint-Sulpice, et la maison de l'archevêque. Il a déjà accepté, malgré elle, l'idée de la « discie
+Saint-Nicolas, Saint-Sulpice, et la maison de [p. 88] l'archevêque. Il a déjà accepté, malgré elle, l'idée de la « discie
 pline; mais n'est-ce pas accepter une servitude tou PARRE À
 
 spéciale que d'entrer dans un de ces « corps m'est 2480 À
@@ -2538,7 +2538,7 @@ offre lui paraîtra faite au futursulpicien, ils'endéfendra
 
 (1) Lettres intimes, page 176. eu de à
 
-De let exigera une réduction qui le laissera plus libre. (1)
+[p. 89] De let exigera une réduction qui le laissera plus libre. (1)
 Mais l'Église catholique ne tend-elle pas à devenir de
 1) plus en plus un « corps en même temps que la chré-;
 tienté se démembre? Maintenant que le catholicisme a
@@ -2569,7 +2569,7 @@ multiplient qui révèlent son détachement des doctrines
 : établies. Il va passer ses vacances de 1844 en Bretagne; à
 4 (2) Renan, Essais de morale et de critique: Lamennais.
 
-il y retrouve avec un charme toujours nou an le
+[p. 90] il y retrouve avec un charme toujours nou an le
 dresse de sa mère et les souvenirs de son afa
 . mais qu'il se sent loin déjà de ses vieux maîtres! Ces
 18 prêtres bretons, qui avaient incarné pour luila vraiefoi,
@@ -2597,7 +2597,7 @@ diaconat, le premier des ordres irrévocables. Déjà,
 a an auparavant, il y pensaitavec angoisse: « O mon Dieu!
 mon Dieu! s'écriait-il, éloignez de moi ce calice (6)
 
-3 til prévoyait déjà que, pour le sous-diaconat comme
+3 [p. 91] til prévoyait déjà que, pour le sous-diaconat comme
 
 pour la cérémonie de la tonsure, il demanderait
 
@@ -2633,7 +2633,7 @@ prudence lui défendrait de choquer, quand même la
 
 chez Henriette; à ce retour d'indécision, à cette hypo-:
 
-thèse d'un recul possible, elle comprend que son frère
+[p. 92] thèse d'un recul possible, elle comprend que son frère
 A se dégage enfin, elle va l'y aider de toute son autorité. He:
 : Sans retard, elle lui répond, et elle lie en un solide raisonnement, par lequel elles prennent une force toute
 tele: les idées un peu éparses de Renan. « Oui... il
@@ -2660,7 +2660,7 @@ la critique « psychologique et historique ». (5) Histori- » quement, l'Églis
 et (1) Lettres intimes, page 217. « «
 11: (5) Souvenirs, page 407, lettre à l'abbé Cognat, 11 septembre 1846.
 
-Ni … Pourelle, l'histoire deses dogmes, depuis le concile de
+[p. 93] Ni … Pourelle, l'histoire deses dogmes, depuis le concile de
 Jérusalem jusqu'à celui du Vatican, c'est celle « un
 - progrès dans la foi, et non d'un changement ». (x) Le
 savant cherche à pénétrer les secrets de la nature phy__ sique ou de la nature morale; les secrets du monde
@@ -2685,7 +2685,7 @@ renouvelé, vit sur les raisonnements naïfs des premiers
 (2) Vincent de Lérins, Commonitorium peregrini,
 (3) Jangey, Dictionnaire apologétique de la foi catholique, article
 Dogme catholique.
-(1 (4) R. P. de la Barre, S. J., La vie du dogme catholique (Étude relichrétiens ou des anciens juifs. Pour Renan ni
+(1 (4) R. P. de la Barre, S. J., La vie du dogme catholique (Étude [p. 94] relichrétiens ou des anciens juifs. Pour Renan ni
 traire, les mystères et les dogmes ne sont qu'une
 a « mythologie » (x) qui tombe devant la critique, une
 construction élevée par des âmes obscures ou mys- 4 ‘#4
@@ -2713,7 +2713,7 @@ PEN (3) Herder, Philosophie de l'histoire, XVII, 1. 2 AFAUESS
 yes (4) Lettres intimes, page 228. NE
 (7) Herder, Philosophie de l'histoire, livre XVII. À “FAR
 
-ruption de tous les enseignements du Christ, « impur
+[p. 95] ruption de tous les enseignements du Christ, « impur
 limon descendu d'une source limpide ». Pour Renan
 comme pour Herder, le « christianisme pur (1) c'est RAS
 la morale évangélique, c'est l'exemple vivant de celui
@@ -2739,7 +2739,7 @@ catholique sens cela. O mon Dieu, mon Dieu, que faut_ il être donc?.. » (10)
 1862, lecon d'ouverture au Collège de France.
 - (6) Souvenirs, page 309, lettre à Liart, du 22 mars 1845.
 
-A cette question, sa sœur répondre. Maintenant
+[p. 96] A cette question, sa sœur répondre. Maintenant
 que le problème et sa solution sont nettement posés, le
 dialogue devient pressant; Henriette, tantôt par ses
 encouragements, tantôt par ses prières, n'aura de
@@ -2766,7 +2766,7 @@ de renoncer à l'Église, il ne lui reste plus que l'enseignement laïque. Qu'il
 langues orientales, qu'il entre à l'École Normale, …
 : comme le lui conseille un de ses maîtres, (5) ou qu'il
 
-à enseigne au petit séminaire Saint-Nicolas, sa vie ne
+[p. 97] à enseigne au petit séminaire Saint-Nicolas, sa vie ne
 reprendra jamais le caractère ecclésiastique. Il a mis à
 confidentiellement au courant de son état d'esprit trois
 à directeurs de Saint-Sulpice; il leur a dit qu'il viendrait
@@ -2794,7 +2794,7 @@ Ne un cours au Collège de France; il l'avait rassurée en distinguant
 6 les leçons scientifiques de M. de Quatremère des calomnies et des
 À 7 pat de Quinet et de Michelet. {Lettres du séminaire, 2 mai
 
-seule pouvait satisfaire les goûts multiples Me
+[p. 98] seule pouvait satisfaire les goûts multiples Me
 À nature; en même temps ils lui faisaient regretter de
 n'avoir pas été élevé dans une de ces communions
 À protestantes dont le lien est assez souple pour laisserà
@@ -2824,7 +2824,7 @@ donner. » (4) Et presque au même moment Renan lui
 (1) Souvenirs, pages 318-319, lettre du 6 septembre 1845.
 (2) Ibid., pages 320-321, même lettre; cf. Lettres intimes, page
 
-LE peu qu'il lui avait laissé entrevoir; « Mon Dieu!
+[p. 99] LE peu qu'il lui avait laissé entrevoir; « Mon Dieu!
 dans quel filet tu m'as conduit! » s'écriait-il en se sou- A
 a venant du vieux Job; (1) « je n'y vois d'issue qu'en
 _perçant le cœur de ma mère ». (2) Henriette proteste sa
@@ -2850,7 +2850,7 @@ venir catholique. Il a accompli l'acte que lui commandait « l'honnêteté ila r
 Et de la terre d'Égypte, pour suivre vers le désert la,
 11 « haute raison » de sa sœur, « la colonne lumineuse qui
 
-marchait devant lui (1) et il connaît alors « le calm
+[p. 100] marchait devant lui (1) et il connaît alors « le calm
 supérieur qui suit l'accomplissement d'un a cri
 Ainsi se dénoua la crise religieuse de Renan, par um. FN:
 de ces actes de volonté comme cet irrésolu sut en
@@ -2876,4 +2876,12 @@ que sa personnalité se dégage de l'autorité de ses pre-
 4 miers maîtres. Mais la critique proprement philoso- ei:
 phique, qui s'éveilla la première, ne joua qu'un rôle ce
 Heu secondaire et passager dans cette lutte; l'opposition de se
-(2) Lettres intimes, page 317.: CES
+(2) Lettres intimes, page 317.: CES l'esprit libéral et de l'Église autoritaire n'a eu elle-même qu'un temps le premier rang ; la victoire finale est bien celle de la critique historique des livres sacrés, et non de la critique métaphysique des dogmes ; si, dans ses lettres à sa sœur, Renan n'a pu que l'indiquer, (i) il l'a indiqué nettement; il n'a pas considéré le christianisme comme un système de doctrines, mais comme a un point liistorique important » ; (2) et ce n'est pas quarante ans après qu'il l'a écrit, pour se composer une attitude devant la postérité; c'est au moment même où la crise venait de se dénouer. ('3) Son « éloignement de l'orthodoxie » (4) n'est pas le dernier acte de son éducation théologique, mais le premier, et le plus décisif, de sa carrière d'historien.
+
+René Litalien
+
+(1) Renan devait être beaucoup plus précis dans ses lettres à Liart, son ancien condisciple de Tréguier et de Saint-Nicolas, depuis élève du séminaire de Saint-Brieuc, qui prit les ordres, et mourut à Tréguier dans les derniers jours de mars 1845, Cf. Soudcnirs, page 3(K), note : « Sa famille me fit rendre, après sa mort, les lettres que je lui avais écrites; je les ai toutes. » Elles sont encore inédites.
+
+(2) Lettres intimes, page 350.
+
+(4) Lettres intimes, page 350,

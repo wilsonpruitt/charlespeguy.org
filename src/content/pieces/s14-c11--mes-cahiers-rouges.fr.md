@@ -18,7 +18,7 @@ Zürich. Hiver 71. Je suis allé passer quelques jours avec Benjamin Sachs, qui 
 
 *lettres et témoignages*
 
-tution Barbet de la rue des Feuillantines, Moutard (1) et Catalan. (2) Moutard, jeune ingénieur des Mines, démissionne au coup d'État. Catalan, toujours sanglé dans l'habit bleu barbeau à boutons d'or à la Robespierre, les cheveux longs bouclés, professe l'algèbre à Barbet. A l'institution Delacour, rue des Fossés-Saint-Victor, ancienne institution de Reuss, professent Rogeard, Despois, (3) Vacherot. (4) C'est chez Delacour que Rogeard eut comme élève Protot, qui devait être le ministre de la Justice de la Commune. Delacour, orléaniste et brave homme, recueillit Rogeard après la défaite, et le cacha dans son institution. Rogeard put gagner la frontière d'Alsace-Lorraine et atteindre Bâle.
+[p. 20] tution Barbet de la rue des Feuillantines, Moutard (1) et Catalan. (2) Moutard, jeune ingénieur des Mines, démissionne au coup d'État. Catalan, toujours sanglé dans l'habit bleu barbeau à boutons d'or à la Robespierre, les cheveux longs bouclés, professe l'algèbre à Barbet. A l'institution Delacour, rue des Fossés-Saint-Victor, ancienne institution de Reuss, professent Rogeard, Despois, (3) Vacherot. (4) C'est chez Delacour que Rogeard eut comme élève Protot, qui devait être le ministre de la Justice de la Commune. Delacour, orléaniste et brave homme, recueillit Rogeard après la défaite, et le cacha dans son institution. Rogeard put gagner la frontière d'Alsace-Lorraine et atteindre Bâle.
 
 Protot me contait récemment, à la Bibliothèque nationale, les tribulations de Rogeard sous l'Empire. Chaque fois qu'éclatait une manifestation au Quartier Latin, Rogeard était sûr de voir arriver chez lui la
 
@@ -28,7 +28,7 @@ Protot me contait récemment, à la Bibliothèque nationale, les tribulations de
 (3) Despois (Eugène), l'auteur du *Vandalisme révolutionnaire* (1868) et des *Lettres et la Liberté* (1865). Mort en 1876. Voir Cahier page 9, et Cahier IV, pages 76 et
 (4) Vacherot (Etienne), auteur de la *Démocratie* (1859). Maire du cinquième arrondissement après le 4 Septembre. Elu le 8 février 1871 à l'Assemblée nationale.
 
-police, qui bouleversait ses papiers, déjà dix fois explorés. Rogeard était conduit au Dépôt, où le bon Delacour allait le réclamer. Cela dura ainsi jusqu'à l'apparition des *Propos de Labienus,* en 65. Un coup de tonnerre. Rogeard était vengé.
+[p. 21] police, qui bouleversait ses papiers, déjà dix fois explorés. Rogeard était conduit au Dépôt, où le bon Delacour allait le réclamer. Cela dura ainsi jusqu'à l'apparition des *Propos de Labienus,* en 65. Un coup de tonnerre. Rogeard était vengé.
 
 Voici notre vieil ami. Rogeard a plus de cinquante ans. Il veut que nous, ses fils, le traitions comme un camarade, sans égards ni pour son âge, ni pour son passé. De Hausen, Rogeard s'en alla à Vienne, d'où un décret d'expulsion le chassa en 1873. Il se fixa à Pest. De ces trois résidences, il m'écrivait souvent. J'ai retrouvé quelques-unes de ces lettres d'exil.
 
@@ -41,7 +41,7 @@ Votre bonne lettre d'hier m'a procuré, comme notre entrevue de Zürich, plusieu
 
 *lettres et témoignages*
 
-tendre appeler, et de m'apercevoir que je suis encore en vie. Le recueillement au fond des bois a son charme, mais il ne faut pas aller jusqu'à l'assoupissement; j'aime les grands bruits de la montagne, mais j'aimerais aussi un écho du Quartier Latin; vous me l'apporterez. Remerciez bien pour moi Vermersch et Pilotell; j'ai été très sensible à leur bon souvenir; j'ai reçu aussi un souvenir amical de Bellenger; mais je suis forcé d'ajourner ma réponse, faute de timbres; excusez-moi auprès de lui, si vous lui écrivez. Que me dites-vous? Notre ami Félix Pyat serait resté caché 10 mois? C'est presque aussi fort que Sabinus; il n'y manque qu'Eponine; et je la lui souhaite de bon cœur; mais je désirerais aussi avoir son adresse, et plus de détails.
+[p. 22] tendre appeler, et de m'apercevoir que je suis encore en vie. Le recueillement au fond des bois a son charme, mais il ne faut pas aller jusqu'à l'assoupissement; j'aime les grands bruits de la montagne, mais j'aimerais aussi un écho du Quartier Latin; vous me l'apporterez. Remerciez bien pour moi Vermersch et Pilotell; j'ai été très sensible à leur bon souvenir; j'ai reçu aussi un souvenir amical de Bellenger; mais je suis forcé d'ajourner ma réponse, faute de timbres; excusez-moi auprès de lui, si vous lui écrivez. Que me dites-vous? Notre ami Félix Pyat serait resté caché 10 mois? C'est presque aussi fort que Sabinus; il n'y manque qu'Eponine; et je la lui souhaite de bon cœur; mais je désirerais aussi avoir son adresse, et plus de détails.
 
 Maintenant, un petit service: ne m'avez-vous pas dit qu'une publication récente mentionne mon affiche du Comité Central? (1) Si le fait est exact, je vous prie de m'envoyer demain le titre de cette publication; il m'importe de recueillir le plus d'indices possibles pour conjecturer le plus ou le moins de chances que je puis avoir d'être compris ou omis dans les procès de contumaces, qui viennent de commencer; je vous demande donc de m'envoyer demain ce petit renseignement.
 
@@ -53,24 +53,24 @@ Autre lettre de Hausen. Avec quelques amis de Genève, nous avions bâti un proj
 
 (1) Rogeard avait collaboré à la rédaction d'une ou de plusieurs des premières affiches du Comité Central, immédiatement après le 18 Mars.
 
-Hausen, dimanche 16 juin
+[p. 23] Hausen, dimanche 16 juin
 Je voulais répondre à vos deux dernières, et prévoyant longue la réponse, je l'ai ajournée à un moment de loisir, ainsi que l'assez longue correspondance que j'ai à mettre à jour. Je commence par votre projet de Revue dont je ne vous dirai que deux mots, espérant vous voir le mois prochain, soit ici, soit à Berne, où nous verrions Protot, soit à Genève, où je vous verrais tous. Je ne serai ni affirmatif, ni négatif, faute de compétence; je vous soumets seulement des doutes; il me rappelle que *L'Homme,* de Jersey, n'a pas réussi, que *La Libre Recherche,* de Bruxelles, n'a pas réussi, que le *Bulletin Français* n'a pas réussi; je ne parle pas de *La Rive Gauche.* (1) Je remarque en outre que vos colonnes ne sont pas solides, qu'il n'y a pas de quoi soutenir l'édifice; parmi vos collaborateurs, vous n'attendez de quelques-uns que le nom sans la collaboration suivie; et quant à moi que vous comptez pour *colonne,* je ne pourrais être qu'un humble moellon, tout au plus. Je suis une réputation surfaite, et je n'ai pas à en rougir, puisque ce n'est pas moi qui me suis surfait, mais bien la réclame, je veux dire la *persécution bonapartiste* qui était une réclame en 1865. Je ne dis pas que pour cela j'en veuille à ce monsieur; il ne pouvait guère faire autrement; mais il ne m'en a pas moins créé une situation difficile, celle d'un homme à qui l'opinion demande plus qu'il ne peut donner; vous y avez été pris vous-même, mon cher Vuillaume; en me demandant de la copie, vous fourrez le doigt jusqu'au coude dans ma plaie; écrire est ma passion, écrire passablement serait mon ambition; le temps m'a toujours manqué, le *gagne-pain* m'a pris tout entier; et je n'ai
 
 (1) Rogeard cite ici divers journaux publiés, après le 2 Décembre, par la proscription. *La Rive Gauche,* de Longuet, avait publié ses *Propos de Labienus* (1865). Quand elle fut supprimée, Longuet tenta, sans succès, de la faire reparaître à Bruxelles.
 
 *lettres et témoignages*
 
-pas osé demander mon pain à ma plume, et j'ai bien fait; je n'ai jamais écrit que *ab irato,* contre l'Empire ou contre Versailles; j'ai écrit comme on crie: au feu! je ne suis sorti de la vie privée que poussé à bout par l'indignation. Vous me direz que ce n'est pas l'indignation qui manque en ce moment, et que cette dixième muse est plus occupée que les neuf autres; d'accord; mais la nécessité du *gagne-pain* est toujours là; et puis il m'est arrivé si souvent de rêver et même de promettre plus de copie que je n'en pouvais fournir, que je me suis fait une sagesse qui consiste à n'en plus promettre du tout; et, de toutes les fonctions, je crois devoir accepter, rechercher, ambitionner la plus modeste, pour être plus sûr de la mieux remplir. Ainsi je suis à la veille de deux mois de vacances que je me propose de passer à Vienne, à courir le cachet 1 thaler); ce n'est pas brillant, si vous voulez, mais c'est plus sûr et moins trompeur que la littérature. Je ne vous promets donc rien que ce que je vous ai déjà promis (préface de votre volume); c'est assez pour mon impuissance; et ne me prenez pas pour une vieille coquette qui veut se faire prier; non, je suis aux prises avec les difficultés de la vie, et je n'ai pas trop de tout mon temps et de toutes mes forces pour les vaincre; rien de plus simple et de plus vulgaire, mais rien de plus décisif que mon motif; ne voyez rien de plus dans ma réponse; je vous enverrai peut-être un peu de copie, de loin en loin, *si j'ai le temps,* mais n'y comptez pas, et cherchez une autre colonne; mais c'est assez parler de moi.
+[p. 24] pas osé demander mon pain à ma plume, et j'ai bien fait; je n'ai jamais écrit que *ab irato,* contre l'Empire ou contre Versailles; j'ai écrit comme on crie: au feu! je ne suis sorti de la vie privée que poussé à bout par l'indignation. Vous me direz que ce n'est pas l'indignation qui manque en ce moment, et que cette dixième muse est plus occupée que les neuf autres; d'accord; mais la nécessité du *gagne-pain* est toujours là; et puis il m'est arrivé si souvent de rêver et même de promettre plus de copie que je n'en pouvais fournir, que je me suis fait une sagesse qui consiste à n'en plus promettre du tout; et, de toutes les fonctions, je crois devoir accepter, rechercher, ambitionner la plus modeste, pour être plus sûr de la mieux remplir. Ainsi je suis à la veille de deux mois de vacances que je me propose de passer à Vienne, à courir le cachet 1 thaler); ce n'est pas brillant, si vous voulez, mais c'est plus sûr et moins trompeur que la littérature. Je ne vous promets donc rien que ce que je vous ai déjà promis (préface de votre volume); c'est assez pour mon impuissance; et ne me prenez pas pour une vieille coquette qui veut se faire prier; non, je suis aux prises avec les difficultés de la vie, et je n'ai pas trop de tout mon temps et de toutes mes forces pour les vaincre; rien de plus simple et de plus vulgaire, mais rien de plus décisif que mon motif; ne voyez rien de plus dans ma réponse; je vous enverrai peut-être un peu de copie, de loin en loin, *si j'ai le temps,* mais n'y comptez pas, et cherchez une autre colonne; mais c'est assez parler de moi.
 
 Je songe encore à une contradiction de votre projet: nous sommes proscrits parce que nous sommes plus avancés que notre pays (de 5 siècles, ou de 5 ans, ou de 5 mois, peu importe); ce n'est donc pas notre voix qu'il écoute; et si nous nous déguisons, il n'est pas la peine de penser ce que nous pensons et d'être ce que nous sommes; et si nous disons tout ce que nous pensons, il ne faut pas songer à entrer en France. Je suis donc pour la propagande clandestine et révolutionnaire. Le grand dix-huitième siècle nous a donné cet exemple; il me semble que vous-même l'avez déjà suivi, et je ne sache pas que vos *Hommes et*
 
-*Choses* (1) se vendent ostensiblement à Paris. Vers 52, Hugo eut la même espérance que Longuet et moi, en 65, et que vous cette année; il dit à Ém. de Girardin: Faites le *Journal de l'Exil,* à quoi l'Émile interpellé répondit: Non. Girardin a le flair des bénéfices et n'en flairait point là. En un mot, une publication française du dehors se heurte à l'indifférence du dehors et à la police du dedans; encore une fois, je ne veux ici qu'agiter sans la résoudre une question que je me réserve de discuter de vive voix avec vous prochainement; je finis par votre première lettre à laquelle je dois aussi un mot de réponse. 1° Vous me remerciez de ma copie promise bien au delà de ce que cela mérite, il faudrait d'abord attendre cette copie et savoir ce qu'elle vaudra, et je n'en augure pas merveille, quand je songe à la difficulté du sujet; mais vous ne me demanderez pas plus qu'à la plus belle fille du monde; il ne faut pas non plus vous expliquer mon insistance au sujet de cette *mention d'affiche* dont je vous ai ennuyé. Non, mon cher Vuillaume, je ne songe pas à rentrer en France, et je ne tiens pas à être oublié par Versailles; je ne pousse pas l'humilité jusque là, je ne juge même pas impossible que mon nom ait figuré, comme on me l'a dit, sur la liste des 500 premiers à arrêter; mais je crois pouvoir être omis juridiquement par le conseil de guerre de Versailles, et j'ai à cœur de réunir tous les indices qui peuvent éclairer mes conjectures sur la situation qui me sera faite; l'affiche mentionnée avec mon nom était un de ces indices, je voulais l'ajouter aux autres, rien de plus. — Soyez assuré (je reviens) qu'il m'en coûte beaucoup de résister à la tentation d'écrire, du moins pour quelque temps encore, mais je crois être sage ainsi; songez donc que mon élève me laisse peu de loisirs; que mes livres sont à Paris et à Bruxelles, que mes notes sont en partie déposées à XXX, et en partie, peut-être, perdues à XXX, par XXX, qui ne me répond pas, que je suis dans un village sans bibliothèques, etc., et vous m'excuserez et me
+[p. 25] *Choses* (1) se vendent ostensiblement à Paris. Vers 52, Hugo eut la même espérance que Longuet et moi, en 65, et que vous cette année; il dit à Ém. de Girardin: Faites le *Journal de l'Exil,* à quoi l'Émile interpellé répondit: Non. Girardin a le flair des bénéfices et n'en flairait point là. En un mot, une publication française du dehors se heurte à l'indifférence du dehors et à la police du dedans; encore une fois, je ne veux ici qu'agiter sans la résoudre une question que je me réserve de discuter de vive voix avec vous prochainement; je finis par votre première lettre à laquelle je dois aussi un mot de réponse. 1° Vous me remerciez de ma copie promise bien au delà de ce que cela mérite, il faudrait d'abord attendre cette copie et savoir ce qu'elle vaudra, et je n'en augure pas merveille, quand je songe à la difficulté du sujet; mais vous ne me demanderez pas plus qu'à la plus belle fille du monde; il ne faut pas non plus vous expliquer mon insistance au sujet de cette *mention d'affiche* dont je vous ai ennuyé. Non, mon cher Vuillaume, je ne songe pas à rentrer en France, et je ne tiens pas à être oublié par Versailles; je ne pousse pas l'humilité jusque là, je ne juge même pas impossible que mon nom ait figuré, comme on me l'a dit, sur la liste des 500 premiers à arrêter; mais je crois pouvoir être omis juridiquement par le conseil de guerre de Versailles, et j'ai à cœur de réunir tous les indices qui peuvent éclairer mes conjectures sur la situation qui me sera faite; l'affiche mentionnée avec mon nom était un de ces indices, je voulais l'ajouter aux autres, rien de plus. — Soyez assuré (je reviens) qu'il m'en coûte beaucoup de résister à la tentation d'écrire, du moins pour quelque temps encore, mais je crois être sage ainsi; songez donc que mon élève me laisse peu de loisirs; que mes livres sont à Paris et à Bruxelles, que mes notes sont en partie déposées à XXX, et en partie, peut-être, perdues à XXX, par XXX, qui ne me répond pas, que je suis dans un village sans bibliothèques, etc., et vous m'excuserez et me
 
 (1) *Hommes et Choses du Temps de la Commune.* Un volume in-32. Genève, Imprimerie Blanchard, 1871. En collaboration avec L. Massenet de Marancour et Henri Bellenger.
 
 *lettres et témoignages*
 
-plaindrez. Présentez mes civilités à votre chère compagne et mes amitiés à nos amis communs, y compris ceux dont je puis ignorer la présence à Genève. Dites à Sachs que je le regrette à Zürich, que je le prie de m'annoncer, comme c'est convenu, toute publication nouvelle qui pourrait m'intéresser; et rappelez-vous que j'attends de vous: 1° une lettre, si c'est possible; 2° les bonnes feuilles de votre *Bataille de Mai;* 3° un exemplaire d'*Hommes et Choses,* si le volume a paru; 4° un numéro de votre journal illustré. (1)
+[p. 26] plaindrez. Présentez mes civilités à votre chère compagne et mes amitiés à nos amis communs, y compris ceux dont je puis ignorer la présence à Genève. Dites à Sachs que je le regrette à Zürich, que je le prie de m'annoncer, comme c'est convenu, toute publication nouvelle qui pourrait m'intéresser; et rappelez-vous que j'attends de vous: 1° une lettre, si c'est possible; 2° les bonnes feuilles de votre *Bataille de Mai;* 3° un exemplaire d'*Hommes et Choses,* si le volume a paru; 4° un numéro de votre journal illustré. (1)
 
 Mes vacances commencent le 10 juillet; j'irai alors à Bâle, puis à Berne, puis à Vienne, si mon projet peut tenir. Arrangez-vous pour que nous puissions nous voir.
 
@@ -83,7 +83,7 @@ Au mois d'octobre je serai à Lugano; je me réjouis de passer l'hiver dans une 
 A bientôt, cher ami, une lettre, puis, j'espère une entrevue à Berne, ou à Genève, ou à Lausanne; je vous quitte pour écrire à Bellenger.
 
 (1) Il s'agit ici d'une petite feuille littéraire illustrée, *le Caprice,* que je fis avec Edmond Bazire, alors à Genève avec Nina de Callias. Slom était chargé de la partie artistique. Il y fit le Salon de peinture genevois. Vermersch, à la veille de se marier, m'avait envoyé une pièce de vers dont je n'ai retenu que le titre, *Symphonie Pastorale. Le Caprice* n'eut que deux ou trois numéros, qui n'ont guère laissé de traces. J'en ai cherché en vain, pendant longtemps, un exemplaire.
-(2) Firmin Maillard: *Affiches, professions de foi, etc., pendant le Siège et la Commune.* Paris, Dentu, 1871.
+(2) Firmin Maillard: *Affiches, professions de foi, etc., pendant le Siège et la Commune.* Paris, [p. 27] Dentu, 1871.
 
 Rogeard quitte Hausen. Le voici à Vienne, d'où il m'envoie ce mot d'appel:
 
@@ -102,7 +102,7 @@ Merci de votre bonne lettre qui me rappelle celle que vous m'écrivîtes un jour
 
 *lettres et témoignages*
 
-qu'elle m'apporte dans la monotonie de ma vie professionnelle et professorante, et dans la torpeur de mon isolement; depuis tantôt deux ans, j'ai besoin d'être ressuscité de temps en temps, et vous êtes de ceux qui ont le secret d'opérer efficacement sur ce mort. Car ce n'est pas une vie qu'une existence qui n'est pas échauffée et éclairée par le feu sacré d'un art, d'une science, d'un parti, d'une famille, par un au moins de ces grands amours, qui, réunis, font la vie complète, et dont un seul la fait utile et heureuse. Je ne vis ni pour mon art — je n'écris pas ni pour une science — je n'étudie pas ni pour mon parti — je ne lutte pas ni pour une famille — je n'en ai pas alors, pourquoi? Je n'en sais rien, si ce n'est dans le vague espoir de revivre, un de ces jours. Je donne tout mon temps et tout mon travail à la conquête du nécessaire pour moi, et du superflu pour ma propriétaire; ce n'est pas vivre; une vie qui n'a d'autre but que sa conservation ne vaut pas d'être conservée; espérons mieux! par exemple, quelques économies produisant quelques loisirs qui produiraient quelques pages capables de produire quelques billets de mille. ne coûte rien de rêver cela, et console un veuf de tant d'espérances mortes aussitôt qu'épousées.
+[p. 28] qu'elle m'apporte dans la monotonie de ma vie professionnelle et professorante, et dans la torpeur de mon isolement; depuis tantôt deux ans, j'ai besoin d'être ressuscité de temps en temps, et vous êtes de ceux qui ont le secret d'opérer efficacement sur ce mort. Car ce n'est pas une vie qu'une existence qui n'est pas échauffée et éclairée par le feu sacré d'un art, d'une science, d'un parti, d'une famille, par un au moins de ces grands amours, qui, réunis, font la vie complète, et dont un seul la fait utile et heureuse. Je ne vis ni pour mon art — je n'écris pas ni pour une science — je n'étudie pas ni pour mon parti — je ne lutte pas ni pour une famille — je n'en ai pas alors, pourquoi? Je n'en sais rien, si ce n'est dans le vague espoir de revivre, un de ces jours. Je donne tout mon temps et tout mon travail à la conquête du nécessaire pour moi, et du superflu pour ma propriétaire; ce n'est pas vivre; une vie qui n'a d'autre but que sa conservation ne vaut pas d'être conservée; espérons mieux! par exemple, quelques économies produisant quelques loisirs qui produiraient quelques pages capables de produire quelques billets de mille. ne coûte rien de rêver cela, et console un veuf de tant d'espérances mortes aussitôt qu'épousées.
 
 Dites-moi ce que c'est que votre *Cour martiale;* (1) est-ce le même ouvrage que la *Bataille de Mai?* ou ce dernier est-il resté en projet, comme sa préface? Vous parlez de misère, j'en ai ma part cette année; c'est fini pour le moment, mais je n'ai pas de loisir, à peine celui de mettre à jour ma correspondance; et le premier loisir qui viendra, peut ramener la misère, s'il vient un peu trop tôt.
 
@@ -110,7 +110,7 @@ Je vois ici Barré, Huguenot, Chalain; j'attends Beslay, Reclus, Protot, Sachs; 
 
 (1) *Six heures à la Cour martiale du Luxembourg,* en feuilletons dans la *Liberté* hebdomadaire de Bruxelles (25 mai-29 juin 1873). Ce même récit, retouché, forme la matière du Cahier: *Une Journée à la Cour martiale du Luxembourg,* des *Cahiers rouges.* — Quant à la *Bataille de Mai,* j'ai déjà dit plus haut qu'il n'en avait paru que deux chapitres.
 
-d'un journaliste d'ici, ce n'est pas la mienne; mais il ne faut pas moins les avertir. Écrivez-leur, je vous prie.
+[p. 29] d'un journaliste d'ici, ce n'est pas la mienne; mais il ne faut pas moins les avertir. Écrivez-leur, je vous prie.
 
 J'ignore où se vendent maintenant mes pamphlets; tout ce que je puis vous dire, c'est qu'ils ont été imprimés par Malassis, *chez Briard, Bruxelles, r. des Minimes, 51,* et ont été vendus à Bruxelles par Rozez fils, à Paris par Lacroix, et que Malassis n'est plus éditeur et qu'il a quitté la rue Mazarine, pour demeurer à Alençon, où j'ignorais son adresse, et où il a cessé de m'écrire depuis plus d'un an; enfin que les dits pamphlets sont, je crois, à Paris, ou épuisés ou interdits, mais qu'il serait facile d'en avoir des nouvelles par quelque libraire.
 
@@ -126,7 +126,7 @@ La lettre qui suit n'est plus datée de Vienne. En août, le gouvernement autric
 
 *lettres et témoignages*
 
-faire sortir, il faudrait un nouvel arrêté d'expulsion. Il se fixer à Pest, d'où il m'écrit.
+[p. 30] faire sortir, il faudrait un nouvel arrêté d'expulsion. Il se fixer à Pest, d'où il m'écrit.
 
 Hongrie, Pest, II, Szechenyi promenade, 3, Ier St. Th.
 (bei Frau Kaufmann).
@@ -134,7 +134,7 @@ J'ai reçu à Vöslau votre lettre du 30 août, cette bonne lettre qui m'a fait 
 
 Pest est une très belle ville où je ne demanderais pas mieux que de rester, jusqu'à la *dissolution;* malheureusement je n'y connais personne; des lettres de recommandation promises à Vienne me font défaut, et par suite les annonces gratuites que j'ai trouvées ailleurs si facilement et que j'espérais ici; sans compter que mon expulsion de Vienne annoncée dans les journaux sera auprès de la police et du public d'ici une recommandation dont l'effet reste douteux et difficile à prévoir; aussi ne me suis-je donné qu'un mois pour mon expérience afin de ne pas épuiser mon pauvre viatique si cruellement entamé par mes annonces. Vous seriez bien aimable de m'écrire dans ce délai. Je n'ai jamais été si isolé et ma correspondance souffre naturellement du changement d'adresse et de l'incertitude où l'on était à l'égard de mon domicile depuis un
 
-mois; du moins c'est, en pareil cas, l'excuse des moins pressés. Je traverse donc une petite crise, que quelques-uns disent bénévole, mais qui ne l'est pas du tout, je vous prie de le croire; j'aurais bien voulu rester, mais je n'ai pas cru devoir me taire, et je persiste à croire que j'ai bien fait. Il n'est d'ailleurs pas certain qu'à me taire j'eusse rien gagné; serait venu un peu plus tard.
+[p. 31] mois; du moins c'est, en pareil cas, l'excuse des moins pressés. Je traverse donc une petite crise, que quelques-uns disent bénévole, mais qui ne l'est pas du tout, je vous prie de le croire; j'aurais bien voulu rester, mais je n'ai pas cru devoir me taire, et je persiste à croire que j'ai bien fait. Il n'est d'ailleurs pas certain qu'à me taire j'eusse rien gagné; serait venu un peu plus tard.
 
 Un mot, je vous prie. Je vous serre la main.
 
@@ -149,7 +149,7 @@ J'ai un petit service à vous demander; si vous avez ma photographie, ou si vous
 
 *lettres et témoignages*
 
-deux ans, parmi les meilleures consolations de mon second exil. Amitiés à nos amis communs.
+[p. 32] deux ans, parmi les meilleures consolations de mon second exil. Amitiés à nos amis communs.
 
 Je vous embrasse fraternellement.
 
@@ -160,7 +160,7 @@ Je commence à étouffer, faute d'air de France; envoyez-m'en un peu. Je manque 
 (1) Rogeard m'envoyait de Pest un journal illustré, donnant, en première page, son portrait, et, plus loin, dans le texte, une note sur ses conférences.
 (2) Rochefort venait de s'évader de Calédonie (19 mars 1874), avec Paschal Grousset, Jourde, Olivier Pain, Ballière et Granthille. Voir: Francis Jourde. *Souvenirs d'un Membre de la Commune.* Bruxelles, 1877, ou Jourde. Olivier Pain: *Henri Rochefort.* Paris, 1879. Particularité curieuse, Jourde, qui prépara l'évasion, dut à sa qualité de franc-maçon de s'assurer, dès la première rencontre, l'entier dévouement du capitaine du navire australien le *P. C. E.,* qui conduisait à Sydney les fugitifs. Voir page 49 des *Souvenirs* précitées.
 
-avec l'auditoire; il faut avoir plusieurs notes, et je ne sais même pas si j'en ai une.
+[p. 33] avec l'auditoire; il faut avoir plusieurs notes, et je ne sais même pas si j'en ai une.
 
 Je vous en prie, cher ami, envoyez-moi le Beslay (1) ou une nouveauté quelconque sur la Commune et donnez-moi de vos nouvelles bien détaillées.
 
@@ -181,7 +181,7 @@ Ici, une lacune de trois années. Non pas dans la correspondance échangée avec
 
 *lettres et témoignages*
 
-Palfalva, près Szathmar (Hongrie).
+[p. 34] Palfalva, près Szathmar (Hongrie).
 Hoszufalva, 28 mai 77, lundi.
 (pour 8 jours encore)
 Me voilà sur le pavé au moins pour 6 mois; dites-moi si vous pensez que je puisse trouver du travail en Suisse.
@@ -201,7 +201,7 @@ Depuis 3 ans 1/2 je suis conférencier l'hiver à Pest, et professeur de campagn
 Ouvrier, prends la machine!
 Prends la terre, paysan!
 
-tard la possibilité de me fixer dans vos environs, et d'y attendre la fin de l'exil. Je reviendrais, au besoin, à Pest, cet hiver encore et même le suivant pour y terminer mes six séries de conférences, embrassant toute l'histoire de la littérature française (rien que ça!) et dont la cinquième est annoncée; mais je pourrais aussi m'arracher définitivement d'ici, sans trop de douleur; car c'est bien loin de la frontière; et, à Pest, j'ai beaucoup souffert de l'isolement; j'ai grand besoin de quelques bouffées de l'air du pays, ne fût-ce qu'à *travers* la montagne. Je vous demande donc (vous savez mieux que moi à quoi on peut m'employer), votre avis, vos renseignements et votre influence pour arriver à mes fins. Je vous remercie de votre aimable invitation. Je ferai certainement *un crochet* pour en profiter, si je passe à quelques myriamètres. Rien encore de Keller, rien de Pyat, qui m'avait, il y a six semaines, annoncé son journal, et demandé un article, que je lui ai envoyé.
+[p. 35] tard la possibilité de me fixer dans vos environs, et d'y attendre la fin de l'exil. Je reviendrais, au besoin, à Pest, cet hiver encore et même le suivant pour y terminer mes six séries de conférences, embrassant toute l'histoire de la littérature française (rien que ça!) et dont la cinquième est annoncée; mais je pourrais aussi m'arracher définitivement d'ici, sans trop de douleur; car c'est bien loin de la frontière; et, à Pest, j'ai beaucoup souffert de l'isolement; j'ai grand besoin de quelques bouffées de l'air du pays, ne fût-ce qu'à *travers* la montagne. Je vous demande donc (vous savez mieux que moi à quoi on peut m'employer), votre avis, vos renseignements et votre influence pour arriver à mes fins. Je vous remercie de votre aimable invitation. Je ferai certainement *un crochet* pour en profiter, si je passe à quelques myriamètres. Rien encore de Keller, rien de Pyat, qui m'avait, il y a six semaines, annoncé son journal, et demandé un article, que je lui ai envoyé.
 
 Ci-joint le compte rendu de ma dernière conférence (avril 77). Veuillez le communiquer, au besoin; je désire que mes amis connaissent l'emploi de mon temps en Hongrie.
 
@@ -216,7 +216,7 @@ Je vous serre la main bien cordialement.
 
 *lettres et témoignages*
 
-Cette lettre est la dernière. Pas la dernière reçue. Mais la dernière de celles que j'ai retrouvées.
+[p. 36] Cette lettre est la dernière. Pas la dernière reçue. Mais la dernière de celles que j'ai retrouvées.
 
 En 1879, Rogeard est inscrit, à son insu, sur la liste des condamnés graciés. De Fiume, où il est de passage, venant de Pest, en route pour Genève, il adresse aux membres de la Commission des grâces une lettre de protestation. Il y dans cette lettre, de bien jolis passages:
 
@@ -235,7 +235,7 @@ Protot, qui fut son confident de toute la vie, après avoir été son élève, y
 
 (1) *La Fausse Amnistie,* par A. Rogeard, auteur des *Propos de Labienus,* 8 pages, Genève, 1879.
 
-Le 22 Janvier. (1) Gustave Chaudey. Qui donna l'ordre de « balayer la place
+[p. 39] Le 22 Janvier. (1) Gustave Chaudey. Qui donna l'ordre de « balayer la place
 
 Ce n'est certainement pas — d'après la déposition du commandant des mobiles bretons, le comte de Legge, — Chaudey.
 
@@ -247,7 +247,7 @@ Ce signe, il a été fait, sans ordre de quiconque, par
 
 *lettres et témoignages*
 
-le capitaine Gourlaouen. Lui-même le déclare, de la façon la plus nette, dans une lettre, jusqu'ici inédite, écrite par lui à Jules Ferry.
+[p. 40] le capitaine Gourlaouen. Lui-même le déclare, de la façon la plus nette, dans une lettre, jusqu'ici inédite, écrite par lui à Jules Ferry.
 
 Quelques jours après le 22 Janvier, le capitaine Gourlaouen est nommé chevalier de la Légion d'honneur. (1)
 
@@ -342,7 +342,7 @@ J'étais là, seul officier présent avec le jeune de Cathelineau, lieutenant de
 
 *lettres et témoignages*
 
-mais les appuis des fenêtres étaient à environ 1 m. 20 du parquet de la salle, et, pour tirer, il leur eût fallu se dresser au-dessus de l'appui et exposer le haut de leur corps aux balles venant du dehors. Ils se contentèrent donc de tirer, sans se pencher. Les balles allaient toutes frapper au loin, et généralement très haut, les édifices en face de l'Hôtel de Ville ou sur la rue de Rivoli.
+[p. 48] mais les appuis des fenêtres étaient à environ 1 m. 20 du parquet de la salle, et, pour tirer, il leur eût fallu se dresser au-dessus de l'appui et exposer le haut de leur corps aux balles venant du dehors. Ils se contentèrent donc de tirer, sans se pencher. Les balles allaient toutes frapper au loin, et généralement très haut, les édifices en face de l'Hôtel de Ville ou sur la rue de Rivoli.
 
 Pendant que la fusillade continuait, j'entrai dans les bureaux. Je traversai celui du chef de cabinet de M. Jules Ferry. Dans une pièce voisine, donnant sur la cour, je rencontrai Gustave Chaudey et Étienne Arago, en proie à une visible émotion, redoutant sans doute que l'émeute parvînt à se rendre maîtresse de l'Hôtel de Ville. Ni l'un ni l'autre ne prit, à aucun moment, une décision quelconque, ni ne donna aucun ordre...
 
@@ -352,7 +352,7 @@ Du récit de M. Daireaux, on doit conclure encore une fois qu'aucun de ceux qui,
 
 Comment fut préparé le 22 Janvier? J'interroge Édouard Vaillant. Pendant tout le Siège, Vaillant a été au premier rang du parti révolutionnaire.
 
-— Le 22 Janvier — me dit Vaillant — a été préparé à la Corderie, où se réunissait, comme vous le savez, le Comité des Vingt arrondissements. C'est à la Corderie que fut décidée la publication de l'Affiche Rouge du 6 janvier. L'affiche fut rédigée, dans une chambre de la rue Saint-Jacques, par Tridon, Leverdays, Vallès et moi. Ce fut Tridon qui trouva le « Place au Peuple! Place à la Commune! » qui termine la proclamation.
+[p. 49] — Le 22 Janvier — me dit Vaillant — a été préparé à la Corderie, où se réunissait, comme vous le savez, le Comité des Vingt arrondissements. C'est à la Corderie que fut décidée la publication de l'Affiche Rouge du 6 janvier. L'affiche fut rédigée, dans une chambre de la rue Saint-Jacques, par Tridon, Leverdays, Vallès et moi. Ce fut Tridon qui trouva le « Place au Peuple! Place à la Commune! » qui termine la proclamation.
 
 « Une commission de vingt-deux membres avait été, dans les premiers jours de janvier, formée à la Corderie, en vue d'un mouvement qui serait la revanche du 31 Octobre. Cette commission devait nommer une sous-commission secrète de cinq membres, chargée de préparer l'insurrection. Les cinq membres délégués furent: Ferré, Leverdays, Tridon, Sapia et moi.
 
@@ -364,7 +364,7 @@ Comment fut préparé le 22 Janvier? J'interroge Édouard Vaillant. Pendant tout
 
 *lettres et témoignages*
 
-engagé à la légère. Le 22 Janvier, les grilles du parc Notre-Dame restèrent closes.
+[p. 50] engagé à la légère. Le 22 Janvier, les grilles du parc Notre-Dame restèrent closes.
 
 « Blanqui fut averti, le matin du 22, par Flotte. Il blâma nettement le mouvement.
 
@@ -380,7 +380,7 @@ engagé à la légère. Le 22 Janvier, les grilles du parc Notre-Dame restèrent
 
 « De toutes parts, principalement par l'avenue Victoria,
 
-des groupes de gardes nationaux se hâtaient de nous rejoindre. Sapia, à l'entrée de l'avenue Victoria, appelait les combattants, dont il devait prendre le commandement. C'est à ce moment qu'il fut atteint mortellement d'un coup de feu, tiré de l'une des fenêtres de l'annexe de l'Hôtel de Ville, aujourd'hui le 9 de l'avenue Victoria... »
+[p. 51] des groupes de gardes nationaux se hâtaient de nous rejoindre. Sapia, à l'entrée de l'avenue Victoria, appelait les combattants, dont il devait prendre le commandement. C'est à ce moment qu'il fut atteint mortellement d'un coup de feu, tiré de l'une des fenêtres de l'annexe de l'Hôtel de Ville, aujourd'hui le 9 de l'avenue Victoria... »
 
 Et comme je demandais à Vaillant si quelque coup de feu n'avait été, avant la fusillade, tiré par les nôtres:
 
@@ -394,7 +394,7 @@ Nous parlons de Chaudey, des délégations qu'il reçut, avant la fusillade.
 
 — Ne me parlez pas de Chaudey — me répondit Tridon. — C'est lui qui a donné l'ordre de « balayer la place ».
 
-*lettres et témoignages*
+*lettres [p. 52] et témoignages*
 
 Albert Goullé, qui était, au moment de la fusillade, sur la place de l'Hôtel-de-Ville, m'a fait le récit suivant:
 
@@ -411,7 +411,7 @@ La foule était agitée. Un lieutenant, Dumont, (2) secrétaire
 (1) Ce lieutenant d'artillerie de la légion Schœlcher, que ne nomment, ni Vaillant, ni Goullé, était le lieutenant Camille Treillard, (voir Cahier IV, page 91), fils de Treillard, qui fut sous la Commune directeur de l'Assistance publique — fusillé à l'entrée des troupes.
 (2) Voir Cahier VIII, page
 
-et ami de Flourens, se hissa sur les épaules de ses voisins pour escalader la grille. Les mobiles bretons regardaient, ébahis.
+[p. 53] et ami de Flourens, se hissa sur les épaules de ses voisins pour escalader la grille. Les mobiles bretons regardaient, ébahis.
 
 A ce moment, un coup de feu retentit... Il m'est impossible de dire qui l'a tiré... Quatre ou cinq coups partirent de l'Hôtel de Ville, rapidement suivis de feux de peloton. La place se vida... Il ne restait que les blessés, et les morts.
 
@@ -433,7 +433,7 @@ Un grand nombre d'artilleurs étaient là.
 
 *lettres et témoignages*
 
-Nous fûmes bientôt cernés par deux bataillons d'infanterie.
+[p. 54] Nous fûmes bientôt cernés par deux bataillons d'infanterie.
 
 On braqua sur nous deux mitrailleuses, hissées sur les marches de la Morgue.
 
@@ -459,7 +459,7 @@ Nous avions couché, une cinquantaine, dans le parc.
 
 Ce fut Delescluze qui réclama, à la séance de la Commune du 3 (ou du 4) avril — comme me l'a signalé Ranc — l'arrestation de Chaudey. Ce fut Advenant, l'ami, l'exécuteur testamentaire de Delescluze, qui — l'arrestation déjà décidée — fut l'inspirateur de l'article du *Père Duchêne* du 13 avril. Quand il fut question, à la commission exécutive, d'examiner le cas de Chaudey, et d'accorder la mise en liberté provisoire, réclamée par Vermorel, du détenu, Delescluze, au témoignage
 
-d'Avrial, s'éleva énergiquement contre toute mesure qui tendrait à faire élargir Chaudey. (1)
+[p. 55] d'Avrial, s'éleva énergiquement contre toute mesure qui tendrait à faire élargir Chaudey. (1)
 
 Quelle profonde inimitié, quelle haine plutôt, séparait ces deux hommes — Delescluze et Chaudey — d'égale vertu républicaine, bien que combattant dans des camps différents, appelés l'un et l'autre à tomber pour la défense de leurs convictions, le premier — le jeudi 25 mai — sur la barricade du boulevard Voltaire, l'autre — la nuit du mardi — dans le chemin de ronde de Sainte-Pélagie?
 
@@ -475,7 +475,7 @@ Dans les derniers jours de décembre 1848, Delescluze envoie ses témoins — Am
 
 *lettres et témoignages*
 
-le filet publié, après ce refus de Proudhon, dans le journal de Delescluze:
+[p. 56] le filet publié, après ce refus de Proudhon, dans le journal de Delescluze:
 
 M. Proudhon est au-dessous de notre dédain. M. Proudhon est un *lâche.* Comme ces routiers du moyen âge, il s'embusque au besoin derrière un rocher pour tirer sur ses adversaires, et quand ceux-ci viennent, après cette attaque perfide, lui dire: voici notre poitrine! il se réfugie dans la prudence. M. Proudhon n'est qu'un insulteur; il fera du pugilat, mais jamais il n'acceptera un combat loyal, sérieux, avec une part égale de champ et de soleil. (1)
 
@@ -491,7 +491,7 @@ J'écarte les noms de Delécluze *(sic)* et de Jourdan, (3) tant à cause de leu
 (2) Cité dans *Mélanges* de Proudhon, page
 (3) Jourdan, rédacteur du *Siècle.*
 
-La lettre est datée du 9 mai 1863. Elle a été publiée, l'an dernier, par M. Édouard Droz, professeur à l'Université de Besançon, dans un recueil de vingt-sept lettres inédites de Proudhon à Chaudey. (1)
+[p. 57] La lettre est datée du 9 mai 1863. Elle a été publiée, l'an dernier, par M. Édouard Droz, professeur à l'Université de Besançon, dans un recueil de vingt-sept lettres inédites de Proudhon à Chaudey. (1)
 
 Delescluze eut-il connaissance des termes de cette lettre? Chaudey, quand il la reçut, la communiqua-t-il dans son entourage, et l'injure grave qu'elle renfermait fut-elle rapportée à celui qu'elle visait?
 
@@ -510,7 +510,7 @@ dans mon exil à Bruxelles, un vieux proscrit qui, dans son enfance, avait été
 
 *lettres et témoignages*
 
-Il était inutile de pousser Ranc plus loin. S'il eût voulu parler, il l'eût fait.
+[p. 58] Il était inutile de pousser Ranc plus loin. S'il eût voulu parler, il l'eût fait.
 
 Quelques mois après la mort de Ranc, en mars 1910, j'écrivis à ce sujet à M. Joseph Reinach, qui avait été l'un de ses plus proches amis. Ranc avait confié à M. Reinach ce qu'il m'avait confié à moi. Rien de plus.
 
@@ -525,7 +525,7 @@ Il faudrait regarder de près la polémique que P.-J. soutint contre Delescluze,
 
 Je ne saurais deviner le secret que Ranc a emporté. Mais peut-on croire que Chaudey, à même de se défendre contre un de ses juges, aurait gardé le silence? Tous ces malheureux républicains de 48 se sont mutuellement jeté à la face l'accusation de mouchardise, Louis Blanc à Proudhon, Proudhon à Louis Blanc, Barbès à Blanqui, et bien d'autres. Quand j'aurai du loisir, mais quand? je reverrai les textes de Proudhon relatifs à Delescluze; mais je suis persuadé
 
-que je ne trouverai rien. Il me paraît que Chaudey, ami de ce Proudhon suspect à Delescluze, devait être haï par Delescluze et lui être suspect, du chef même de son amitié. Ce n'est pas dans des temps comme celui où Delescluze devait se préparer à mourir vaincu par Versailles, qu'une conscience, même née juste, mais obscurcie par un ressentiment ancien, peut se ressaisir et juger selon la justice l'ami d'un ennemi abhorré, un représentant du parti sous les coups duquel on voir périr sa cause et sa personne.
+[p. 59] que je ne trouverai rien. Il me paraît que Chaudey, ami de ce Proudhon suspect à Delescluze, devait être haï par Delescluze et lui être suspect, du chef même de son amitié. Ce n'est pas dans des temps comme celui où Delescluze devait se préparer à mourir vaincu par Versailles, qu'une conscience, même née juste, mais obscurcie par un ressentiment ancien, peut se ressaisir et juger selon la justice l'ami d'un ennemi abhorré, un représentant du parti sous les coups duquel on voir périr sa cause et sa personne.
 
 D'une lettre que m'a adressée de Rome, où il réside, M. Georges Chaudey, ancien député, fils de Gustave Chaudey, j'extrais le passage suivant:
 
@@ -572,7 +572,7 @@ présence de Paul Cambon, j'ai vu, le 18 mars, à 5 heures après midi, entrer l
 
 *lettres et témoignages*
 
-*Les mobiles du Finistère*
+[p. 66] *Les mobiles du Finistère*
 
 Voici, tel qu'il existe dans les papiers du capitaine Gourlaouen, l'état nominatif des officiers du bataillon des mobiles du Finistère, de garde à l'Hôtel de Ville le 22 Janvier.
 
@@ -595,7 +595,7 @@ Compagnie. — Capitaine Le Feuvre, Noël; lieutenant Boutier, Jacques; sous-lie
 
 (1) On a imprimé partout, et nous aussi (Cahier VIII, *Deux Drames,* pages 88 et 90) que le capitaine Le Stimuf avait, en même temps que le capitaine Gourlaouen, commandé le feu. Le Stunf, et non Le Stimuf (ce nom, nous dit M. Chamaillard, n'est pas un nom breton) était, on le voit, officier-payeur. Cette remarque s'applique à l'extrait, publié plus loin, de la lettre de M. de Mauduit. Il n'y a pas, dans le bataillon des mobiles du Finistère, de capitaine du nom de Le Stimuf.
 
-Compagnie. — Capitaine de Mauduit, Henri; lieutenant Riou, Joseph; sous-lieutenant de Solminihac, Auguste.
+[p. 67] Compagnie. — Capitaine de Mauduit, Henri; lieutenant Riou, Joseph; sous-lieutenant de Solminihac, Auguste.
 
 Compagnie. — Capitaine Enoul de Livaudais, Ernest; lieutenant Franouez, Yves; sous-lieutenant de Kerret, Charles.
 
@@ -623,7 +623,7 @@ Dans sa lettre publiée dans l'ouvrage du général Ducrot, *La Défense de Pari
 
 *lettres et témoignages*
 
-service aux annexes, — Assistance et Octroi — de même que ceux de la compagnie de garde dans le jardin du côté du quai, « empêchèrent leurs hommes de tirer, parce qu'ils n'en avaient pas reçu l'ordre ».
+[p. 68] service aux annexes, — Assistance et Octroi — de même que ceux de la compagnie de garde dans le jardin du côté du quai, « empêchèrent leurs hommes de tirer, parce qu'ils n'en avaient pas reçu l'ordre ».
 
 M. de Mauduit écrit encore (page 469):
 
@@ -635,7 +635,7 @@ Aucun ordre n'a été donné, le 22 Janvier, ni par Gustave Chaudey, ni par quic
 
 Seul, le capitaine Gourlaouen a donné cet ordre à ses mobiles de la Salle du Trône, ordre dont il a revendiqué l'entière responsabilité.
 
-*Où Varlin a-t-il été fusillé?*
+[p. 71] *Où Varlin a-t-il été fusillé?*
 
 Le dimanche 28 mai, vers trois heures, Eugène Varlin (1) est arrêté, rue Lafayette, tout près de la place Cadet. Un passant, décoré, — un prêtre en civil, a-t-on dit — le désigne au lieutenant Sicre. « C'est Varlin, le membre de la Commune. » Varlin n'a pas pris — comme tant d'autres — la précaution de se rendre méconnaissable. Il a gardé son épaisse chevelure grisonnante, rejetée en arrière. Il n'a pas fait tomber sa barbe, qu'il porte entière. Le lieutenant Sicre s'empare de Varlin. Il lui lie les mains derrière le dos. Il appelle trois ou quatre soldats. Le cortège s'engage dans la rue Rochechouart, prend la chaussée Clignancourt, oblique sur la rue Ramey, oblique une seconde fois sur la rue de la Fontenelle, et, toujours montant, arrive à
 
@@ -643,7 +643,7 @@ Le dimanche 28 mai, vers trois heures, Eugène Varlin (1) est arrêté, rue Lafa
 
 *lettres et témoignages*
 
-la maison qui porte le numéro 6 de la rue des Rosiers. (1) C'est là, que, le 18 Mars, ont été fusillés les généraux Lecomte et Clément Thomas. Depuis la prise de Montmartre par l'armée de Versailles, le commandement militaire y a installé une cour martiale.
+[p. 72] la maison qui porte le numéro 6 de la rue des Rosiers. (1) C'est là, que, le 18 Mars, ont été fusillés les généraux Lecomte et Clément Thomas. Depuis la prise de Montmartre par l'armée de Versailles, le commandement militaire y a installé une cour martiale.
 
 Varlin comparaît devant le général Laveaucoupet, puis devant le prévôt, qui donne l'ordre de le fusiller.
 
@@ -662,7 +662,7 @@ Après avoir été présenté devant M. le général de division, interrogé et 
 (1) En 1871, la rue de la Fontenelle allait de la rue Ramey à la rue de la Bonne. La rue des Rosiers commençait à la rue de la Bonne pour finir rue Saint-Denis (aujourd'hui rue du Mont-Cenis). Le parcours des deux rues forme aujourd'hui, de la rue Ramey à la rue du Mont-Cenis, la rue du Chevalier de la Barre. Le numéro 6 de la rue des Rosiers en 1871, correspond au numéro 36 de la rue actuelle. Les constructions de ce numéro 36 n'existent plus. Il en est de même pour les numéros 32 à 38 accaparés en grande partie par le Sacré-Cœur, et qui ne sont plus représentés que par les terrains vagues de l'abri Saint-Joseph (mai 1913).
 (2) Voir le rapport du lieutenant Sicre, publié par le journal l'*Ariégeois* du 3 juin 1871, dans Lissagaray, *Histoire de la Commune de 1871.* Edition Dentu. Appendice XXXVI, page 537. — Voir aussi, procès Varlin, plaidoirie de Me Engelhard, dans la *Lanterne* du 30 janvier 1878.
 
-du jardin où furent assassinés, le 19 mars, nos braves généraux Lecomte et Clément Thomas, pour y être fusillé.
+[p. 73] du jardin où furent assassinés, le 19 mars, nos braves généraux Lecomte et Clément Thomas, pour y être fusillé.
 
 On peut regretter que le lieutenant Sicre ne donne pas de détails plus précis. L'expression « près du mur du jardin » prête à ambiguïté. Elle s'applique tout aussi bien au mur « intérieur » qu'au mur « extérieur et même à un endroit quelconque, voisin du mur du jardin.
 
@@ -681,7 +681,7 @@ Arrivé rue des Rosiers, l'état-major, ayant son quartier général dans cette 
 
 *lettres et témoignages*
 
-Le rédacteur du *Tricolore* commet, comme Maxime Du Camp, une erreur, quand il dit qu'au sortir de la maison de l'état-major, il fallut reprendre le chemin des Buttes. On est déjà au sommet des Buttes. En face de la maison, ce sont les terrains vagues, où s'assied aujourd'hui le Sacré-Cœur.
+[p. 74] Le rédacteur du *Tricolore* commet, comme Maxime Du Camp, une erreur, quand il dit qu'au sortir de la maison de l'état-major, il fallut reprendre le chemin des Buttes. On est déjà au sommet des Buttes. En face de la maison, ce sont les terrains vagues, où s'assied aujourd'hui le Sacré-Cœur.
 
 Mais, ici encore, se trouve l'affirmation que Varlin n'a pas été fusillé dans le jardin de la maison de la rue des Rosiers, mais qu'il a été conduit hors de cette maison, qu'il a été fusillé, adossé à un mur voisin.
 
@@ -695,7 +695,7 @@ Les récits — récit de Maxime Du Camp dans les *Convulsions,* récit du *Tric
 
 A diverses reprises, j'avais tenté d'élucider le mystère. Il n'y a pas longtemps, parcourant ces parages, pleins de souvenirs des jours d'autrefois, en compagnie d'un ami, — Montmartrois de Montmartre, et ayant passé son enfance dans le Montmartre du Siège et de la
 
-Commune, le docteur Paul Rabier, — je m'assurai que, dans la mémoire de certains survivants de l'époque, vivait la conviction que Varlin avait été fusillé, non pas dans le jardin, mais hors du jardin, à une courte distance de la maison de la rue des Rosiers.
+[p. 75] Commune, le docteur Paul Rabier, — je m'assurai que, dans la mémoire de certains survivants de l'époque, vivait la conviction que Varlin avait été fusillé, non pas dans le jardin, mais hors du jardin, à une courte distance de la maison de la rue des Rosiers.
 
 Le docteur Rabier avait amené avec lui un vieux combattant de la Commune, Montmartrois lui aussi. Nous fîmes ensemble le chemin parcouru par Varlin, depuis la rue Clignancourt jusqu'au pied des escaliers qui, partant de la rue Lamarck, aboutissent non loin de la rue de la Bonne. A mi-montée des escaliers, à droite, désignant les terrains boisés abrités derrière un mur de brique:
 
@@ -709,7 +709,7 @@ Ce témoin — témoin unique à ce jour, les récits des journaux de l'époque,
 
 *lettres et témoignages*
 
-Le général Percin, capitaine d'artillerie en 1871, entra dans Paris avec l'armée de Versailles. Le dimanche 28 mai, il était, avec sa batterie, aux Buttes Montmartre. C'est qu'il assista, bien fortuitement, à la mort de Varlin.
+[p. 76] Le général Percin, capitaine d'artillerie en 1871, entra dans Paris avec l'armée de Versailles. Le dimanche 28 mai, il était, avec sa batterie, aux Buttes Montmartre. C'est qu'il assista, bien fortuitement, à la mort de Varlin.
 
 — J'errais sur la Butte, —
 nous raconte le général, —
@@ -720,7 +720,7 @@ Le cortège longeait un mur, qui côtoyait un jardin. De l'autre côté, en face
 (1) Certains récits disent que Varlin était, depuis son arrestation, suivi d'une foule de plusieurs milliers de personnes. Il y a une exagération voulue, en vue de donner plus de relief encore aux manifestations de haine contre le membre de la Commune. Il n'est besoin que de monter l'étroite rue de la Fontenelle, à partir de la rue Ramey, pour se rendre compte qu'elle n'eût renfermer une foule de deux à trois mille personnes. Pas même deux à trois cents. L'autorité militaire n'aurait jamais laissé évoluer, en ces jours de terreur, pareille foule, si hostile qu'elle se montrât à ceux qui étaient conduits à la mort.
 (2) La maison du 6 de la rue des Rosiers était une maison à deux étages, avec mansardes. Voir A. Daudet, *Lettres à un absent,* page 128: « C'est une maison à deux étages, entre cour et jardin, etc. » Il existe, dans la série Appert, une photographie de cette maison, (les personnages sont truqués), reproduite dans *le Siège, l'Invasion, la Commune,* d'Armand Dayot, page 237. — La propriété qui, en 1871, faisait l'angle de la rue des Rosiers et de la rue de la Bonne, renfermait aussi une, et même deux maisons à deux étages. Voir aux Archives de la Seine, les rôles des contributions, et, pour la disposition des lieux, en 1871 et aujourd'hui, le plan cadastral de 1867 et celui de 1900.
 
-Le caporal et les deux hommes avaient fait halte. Le prisonnier s'était placé contre le mur. Je le vois encore, droit, le regard fixe, parlant à la foule qui l'injurie. D'un mouvement brusque de la tête, il rejette en arrière sa longue chevelure grisonnante.
+[p. 77] Le caporal et les deux hommes avaient fait halte. Le prisonnier s'était placé contre le mur. Je le vois encore, droit, le regard fixe, parlant à la foule qui l'injurie. D'un mouvement brusque de la tête, il rejette en arrière sa longue chevelure grisonnante.
 
 Les soldats ont armé leurs fusils.
 
@@ -756,7 +756,7 @@ Tel fut le récit du général Percin. Il confirmait pleinement ce dont je pouva
 
 *lettres et témoignages*
 
-pas été fusillé dans le jardin de la maison de la rue des Rosiers.
+[p. 78] pas été fusillé dans le jardin de la maison de la rue des Rosiers.
 
 Cependant, je renouvelai ma question:
 
@@ -772,7 +772,7 @@ Ce croquis, le général Percin le traça sous mes yeux d'un crayon rapide.
 
 Pour quiconque est familier de ces parages de la Butte Montmartre, il n'y a pas à hésiter. Le croquis se rapporte, sans doute possible, au mur longeant la rue des Rosiers, à l'angle que fait ce mur avec la rue de la Bonne, la seule rue descendante qui existât en 1871 et qui existe encore, donnant sur la rue des Rosiers. Le voisinage de la maison de deux étages, à gauche — avec une petite cour — à une cinquantaine de mètres, confirme encore notre opinion. La maison à deux
 
-étages, c'est la maison (disparue) où Varlin vient d'être jugé et condamné.
+[p. 79] étages, c'est la maison (disparue) où Varlin vient d'être jugé et condamné.
 
 La scène de la fusillade de Varlin, qui se déroula sous les yeux du général Percin, doit, d'après nous, être placée au coin de la rue des Rosiers et de la rue de la Bonne.
 
@@ -788,7 +788,7 @@ Le prisonnier, les mains liées derrière le dos, prend, avec le lieutenant Sicr
 
 *lettres et témoignages*
 
-qu'une bande de mégères hurlantes, sorties on ne sait d'où, commencèrent à suivre Varlin. Quand on se fut engagé dans l'étroite rue de la Fontenelle, les injures redoublèrent. Serrés de près, les soldats prirent le pas accéléré...
+[p. 80] qu'une bande de mégères hurlantes, sorties on ne sait d'où, commencèrent à suivre Varlin. Quand on se fut engagé dans l'étroite rue de la Fontenelle, les injures redoublèrent. Serrés de près, les soldats prirent le pas accéléré...
 
 La rue — le calvaire — que gravit Varlin n'a pas changé. Bordant la rue, des maisons basses, déjà à l'époque. Des jardinets. Des terrasses d'où l'on regardait passer le cortège. Quand on a suivi la côte rapide, on arrive à la rue Lamarck, alors tout en terrains vagues, un large sentier. A gauche, en face du 12 actuel, s'ouvrait, à flanc de butte, la porte du bal-guinguette de la Tour Solférino. Le sentier que l'on voit, couvert d'herbe, est celui qui montait à la Tour. La rue Lamarck franchie, la rue de la Fontenelle continue sa rude ascension, aujourd'hui par des escaliers de pierre. Ces escaliers n'existaient pas en 71, pas plus que les murs de briques qui les bordent des deux côtés. Dans le sol abrupt étaient taillées des marches grossières, consolidées par des planches. A gauche, une porte donnait entrée de plain-pied dans la salle de bal de la Tour Solférino.
 
@@ -796,7 +796,7 @@ C'est cette montée que gravit Varlin. Cent pas encore — à peine — après a
 
 Face à la maison des généraux, c'était la butte, les terrains vagues, où, dans l'ombre de la vieille église Saint-Pierre, étaient les canons du 18 Mars. Ces canons avaient été, pendant la Commune, enlevés pour être répartis aux divers postes de combat. L'espace qu'ils
 
-remplissaient était vide et nu. C'est certainement que se trouvait le général Percin, quand il vit devant lui la foule qui entourait Varlin.
+[p. 81] remplissaient était vide et nu. C'est certainement que se trouvait le général Percin, quand il vit devant lui la foule qui entourait Varlin.
 
 Le Sacré-Cœur a posé sa lourde masse à la place même où les canons ont été parqués. Son abside a envahi une part de la vieille rue des Rosiers. La palissade qui enclôt le terrain où s'élevait la maison des généraux ne suit pas l'alignement ancien. La maison, la cour qui la précédait, le portail d'entrée, le mur qui rejoignait la rue de la Bonne, tout a disparu. La cour de la maison tragique occupait à peu près le fond de l'abside de la basilique. Les pèlerins qui s'agenouillent ne se doutent guère qu'il y a quarante-deux ans, à cette même place, se déroulait le plus terrible des drames.
 
@@ -806,35 +806,35 @@ Tout ce coin de Montmartre — que la pioche du démolisseur bouleverse chaque j
 
 *lettres et témoignages*
 
-seul côté, la rue Saint-Vincent. (1) Installée pendant le Siège, les canons tournés vers le moulin d'Orgemont, où était une batterie prussienne, la batterie de Montmartre ne tira pas. Elle était desservie par des marins, qui logeaient dans la maison même de la rue des Rosiers, celle qui devait voir le drame du 18 Mars. Pour gagner leur logis, les marins n'avaient qu'à monter soit la rue Saint-Denis (aujourd'hui rue du Mont-Cenis), soit la rue de la Bonne. Les condamnés à la fusillade n'avaient, pour être conduits à la batterie, qu'à descendre cette rue de la Bonne, rue tragique, qui, pendant cette sanglante Semaine de Mai, vit passer tant d'infortunés.
+[p. 82] seul côté, la rue Saint-Vincent. (1) Installée pendant le Siège, les canons tournés vers le moulin d'Orgemont, où était une batterie prussienne, la batterie de Montmartre ne tira pas. Elle était desservie par des marins, qui logeaient dans la maison même de la rue des Rosiers, celle qui devait voir le drame du 18 Mars. Pour gagner leur logis, les marins n'avaient qu'à monter soit la rue Saint-Denis (aujourd'hui rue du Mont-Cenis), soit la rue de la Bonne. Les condamnés à la fusillade n'avaient, pour être conduits à la batterie, qu'à descendre cette rue de la Bonne, rue tragique, qui, pendant cette sanglante Semaine de Mai, vit passer tant d'infortunés.
 
 Quand Varlin se plaça, tout droit, la tête haute, au coin de la rue de la Bonne, pour y être fusillé, il avait commencé de parcourir le chemin des condamnés, le chemin de l'abattoir où, depuis la prise de Montmartre, tombaient les vaincus.
 
 (1) On ne fusillait pas seulement à la batterie. On fusillait aussi au bastion 43 (voir la *Semaine de Mai,* de Pelletan). Montmartre fut décimé dès le premier jour. « Il y avait des ruisseaux de sang dans la rue et de nombreux cadavres d'insurgés étendus sur le pavé. Le commandant Durieu, avec sa sauvage animation, se chargeait lui-même de l'exécution, et en tua ainsi une dizaine; les jeunes seuls étaient faits prisonniers... » (Albert Hans, *Souvenirs d'un Volontaire versaillais.* Paris. Dentu, 1871)
 
-*L'arrestation et la fusillade*
+[p. 83] *L'arrestation et la fusillade*
 
 Jacques Durand. Un des plus obscurs parmi les membres de la Commune. Élu le 16 avril, aux élections complémentaires, par le quartier de la Bourse, en même temps que Pottier, Serrailler et Johannard. Aux séances de l'Hôtel de Ville, Jacques Durand parle peu. On n'enregistre de lui aucune motion violente. Il vote pour le Comité de Salut Public. Il ne signe pas, bien que de l'Internationale, le manifeste des vingt-deux de la minorité. C'est pourtant un modéré. Il est très assidu à ses fonctions de membre de la municipalité du quartier. On le voit tous les jours à la mairie de la rue de la Banque. Quand les troupes de Versailles y arriveront, ce sera sans la moindre hésitation que les soldats chargés de l'arrêter s'en iront rue Thévenot, à son domicile, où ils le trouveront. Jacques Durand, la bataille des rues engagée, est rentré tranquillement chez lui. Il n'est pas allé rejoindre ses collègues à l'Hôtel de Ville. Son rôle est fini. Il ne songe plus qu'à reprendre le métier qu'il a abandonné un instant pour ceindre l'écharpe rouge. Il ne sait pas que de terribles représailles le guettent.
 
 *lettres et témoignages*
 
-Pourquoi serait-il frappé? Qu'a-t-il fait pour cela? Et, cependant, le jeudi, dès que la rue Thévenot est prise, il est arraché de son foyer, conduit au galop à la mairie de la rue de la Banque, fusillé... La fusillade de Jacques Durand n'avait pas, comme les horribles exécutions du faux Vallès et du faux Billioray, fourni à la presse de ces jours abominables des colonnes de copie. Jacques Durand? Qui le connaissait?... Qui se souvient aujourd'hui de lui? Protot, qui le vit à la Commission de Justice, dont Jacques Durand faisait partie, n'a conservé de son collègue qu'un souvenir confus. Jacques Durand siégeait. Il ne parlait jamais... Les circonstances de sa mort seraient restées inconnues, si l'un des lecteurs des *Cahiers rouges,* M. G. Quesnel, de Montpellier, ne nous avait retracé, dans la curieuse lettre qui suit, le drame auquel il a assisté.
+[p. 84] Pourquoi serait-il frappé? Qu'a-t-il fait pour cela? Et, cependant, le jeudi, dès que la rue Thévenot est prise, il est arraché de son foyer, conduit au galop à la mairie de la rue de la Banque, fusillé... La fusillade de Jacques Durand n'avait pas, comme les horribles exécutions du faux Vallès et du faux Billioray, fourni à la presse de ces jours abominables des colonnes de copie. Jacques Durand? Qui le connaissait?... Qui se souvient aujourd'hui de lui? Protot, qui le vit à la Commission de Justice, dont Jacques Durand faisait partie, n'a conservé de son collègue qu'un souvenir confus. Jacques Durand siégeait. Il ne parlait jamais... Les circonstances de sa mort seraient restées inconnues, si l'un des lecteurs des *Cahiers rouges,* M. G. Quesnel, de Montpellier, ne nous avait retracé, dans la curieuse lettre qui suit, le drame auquel il a assisté.
 
 ... Nous habitions à cette époque, —
 nous écrit M. Quesnel,
 — ma famille et moi, au numéro 8 de la rue Thévenot. Tout ce côté de la rue a été démoli depuis pour faire place à la rue Réaumur. L'immeuble se composait de trois grands corps de bâtiments entourant de trois côtés une cour étroite et profonde. Dans le bâtiment du fond habitait Jacques Durand, avec sa femme. Il était cordonnier. C'était un ménage de bonnes gens, sans enfants, des gens tranquilles. Mon père et lui se connaissaient de la garde nationale, puisqu'ils faisaient partie du même bataillon et sans doute de la même compagnie. Pour moi j'étais mobile à Saint-Denis. On fut un peu surpris chez moi et dans la maison, quand on apprit que Jacques Durand était nommé membre de la Commune. Rien dans son allure, dans ses propos, dans ses antécédents, ne semblait le désigner pour une situation si en vue et si lourde de responsabilités.
 
-Quant à lui, tout en restant bonhomme et simple, il exultait et ne cachait pas sa joie. Comme on l'avait délégué à la Justice, (1) il prétendait me prendre comme secrétaire, sous prétexte que j'étais alors étudiant en droit. D'ailleurs ce ne fut qu'un propos qui courut dans la maison, aucune proposition directe ne me fut faite. Et puis, brusquement, les événements se précipitèrent. Les Versaillais entrèrent le dimanche 21 mai. Nous ne l'apprîmes que le lundi 22. Ce jour-là, et le lendemain mardi, on put encore sortir. Mais le mercredi 24, nous fûmes bloqués toute la journée chez nous, à cause des barricades situées aux deux extrémités de la rue et qui se fusillaient sans répit, l'une du côté des Petits-Carreaux, occupée par les Versaillais, l'autre à la rue Saint-Denis, défendue par les fédérés. Ceux-ci se retirèrent pendant la nuit et, le jeudi matin, la troupe, traversant notre rue, s'avança dans la direction du boulevard Sébastopol. Est-ce ce même jour, ou plus tard, mais il me semble bien que c'est le jeudi 25 mai, pendant que nous dînions, les fenêtres ouvertes, nous entendons tout à coup un brouhaha dans la rue redevenue paisible depuis la matinée. Nous nous précipitons, mon père et moi, et nous apprenons que c'est Jacques Durand qu'on est venu arrêter chez lui. Il avait être l'objet d'une dénonciation pour qu'on fût venu le chercher si vite et si sûrement. Le malheureux était déjà entouré d'un peloton de soldats, qui l'emmenaient grand train à la mairie du deuxième arrondissement. Nous pûmes le rattraper et entrer en même temps que lui sous le porche de la mairie, rue de la Banque. Un commandant reçut le prisonnier qui lui fut livré avec la mention: « C'est Jacques Durand, un membre de la Commune. » Un court interrogatoire eut lieu sur place. Jacques Durand reconnut qui il était, essaya de fournir quelques explications qu'on ne voulut pas entendre. Le commandant fit un signe et Jacques Durand, sentant que tout était fini, fouilla dans sa
+[p. 85] Quant à lui, tout en restant bonhomme et simple, il exultait et ne cachait pas sa joie. Comme on l'avait délégué à la Justice, (1) il prétendait me prendre comme secrétaire, sous prétexte que j'étais alors étudiant en droit. D'ailleurs ce ne fut qu'un propos qui courut dans la maison, aucune proposition directe ne me fut faite. Et puis, brusquement, les événements se précipitèrent. Les Versaillais entrèrent le dimanche 21 mai. Nous ne l'apprîmes que le lundi 22. Ce jour-là, et le lendemain mardi, on put encore sortir. Mais le mercredi 24, nous fûmes bloqués toute la journée chez nous, à cause des barricades situées aux deux extrémités de la rue et qui se fusillaient sans répit, l'une du côté des Petits-Carreaux, occupée par les Versaillais, l'autre à la rue Saint-Denis, défendue par les fédérés. Ceux-ci se retirèrent pendant la nuit et, le jeudi matin, la troupe, traversant notre rue, s'avança dans la direction du boulevard Sébastopol. Est-ce ce même jour, ou plus tard, mais il me semble bien que c'est le jeudi 25 mai, pendant que nous dînions, les fenêtres ouvertes, nous entendons tout à coup un brouhaha dans la rue redevenue paisible depuis la matinée. Nous nous précipitons, mon père et moi, et nous apprenons que c'est Jacques Durand qu'on est venu arrêter chez lui. Il avait être l'objet d'une dénonciation pour qu'on fût venu le chercher si vite et si sûrement. Le malheureux était déjà entouré d'un peloton de soldats, qui l'emmenaient grand train à la mairie du deuxième arrondissement. Nous pûmes le rattraper et entrer en même temps que lui sous le porche de la mairie, rue de la Banque. Un commandant reçut le prisonnier qui lui fut livré avec la mention: « C'est Jacques Durand, un membre de la Commune. » Un court interrogatoire eut lieu sur place. Jacques Durand reconnut qui il était, essaya de fournir quelques explications qu'on ne voulut pas entendre. Le commandant fit un signe et Jacques Durand, sentant que tout était fini, fouilla dans sa
 
 (1) Le délégué à la Justice était Eugène Protot. Dans sa séance du 21 avril, la Commune avait désigné, comme membres de la Commission de Justice: Gambon, Dereure, Clemence, Langevin et Durand.
 
 *lettres et témoignages*
 
-poche, en retira un portefeuille et voulut le remettre à mon père en lui disant: « Tenez, monsieur Quesnel, vous remettrez cela à ma femme. » Le commandant repoussa brutalement mon père, se saisit du portefeuille, cependant que les soldats entraînaient la victime, qui fut fusillée séance tenante derrière l'église des Petits-Pères, le long d'un mur que l'on voit de la rue Notre-Dame des Victoires. Pendant de longues années, ce mur a porté les traces des balles du peloton d'exécution. Peut-être se voient-elles encore... Jacques Durand était un des plus inoffensifs de la Commune. Il siégeait d'ailleurs avec les modérés. S'il avait passé en jugement, il eût été acquitté, ou condamné à une peine légère. Je n'ai pas besoin de dire que, mon père et moi, quand nous avons qu'il n'y avait plus rien à faire, que toute tentative d'intervention et d'explication en faveur du condamné ne servirait qu'à nous rendre suspects nous-mêmes, nous nous sommes enfuis pour ne pas entendre le bruit de la fusillade, mais pas assez vite cependant pour que le crépitement des balles ne soit arrivé jusqu'à nous...
+[p. 86] poche, en retira un portefeuille et voulut le remettre à mon père en lui disant: « Tenez, monsieur Quesnel, vous remettrez cela à ma femme. » Le commandant repoussa brutalement mon père, se saisit du portefeuille, cependant que les soldats entraînaient la victime, qui fut fusillée séance tenante derrière l'église des Petits-Pères, le long d'un mur que l'on voit de la rue Notre-Dame des Victoires. Pendant de longues années, ce mur a porté les traces des balles du peloton d'exécution. Peut-être se voient-elles encore... Jacques Durand était un des plus inoffensifs de la Commune. Il siégeait d'ailleurs avec les modérés. S'il avait passé en jugement, il eût été acquitté, ou condamné à une peine légère. Je n'ai pas besoin de dire que, mon père et moi, quand nous avons qu'il n'y avait plus rien à faire, que toute tentative d'intervention et d'explication en faveur du condamné ne servirait qu'à nous rendre suspects nous-mêmes, nous nous sommes enfuis pour ne pas entendre le bruit de la fusillade, mais pas assez vite cependant pour que le crépitement des balles ne soit arrivé jusqu'à nous...
 
 Novembre 1912. Dans la cour de la mairie de la rue de la Banque. Au fond, une haute muraille noire. Le mur de l'église Notre-Dame des Victoires. C'est dans cette cour à demi obscure, où la pleine lumière n'arrive jamais, que Jacques Durand a été conduit. Si l'on tourne à gauche on arrive à l'abside, qu'un étroit couloir sépare du mur de la caserne voisine. C'est dans ce cul-de-sac, clos par une porte de fer, que Durand a été fusillé. Les traces des balles ont disparu, recouvertes par la rouille du temps. En maints endroits, tout le long du mur de l'église, on distingue cependant des taches plus claires, vestiges des fusillades de Mai.
 
-Mai 1912. Nous causons, Édouard Vaillant et moi, des derniers jours. De l'après-midi du jeudi 25 mai, où Vaillant accompagna Delescluze (1) à la porte de Vincennes.
+[p. 89] Mai 1912. Nous causons, Édouard Vaillant et moi, des derniers jours. De l'après-midi du jeudi 25 mai, où Vaillant accompagna Delescluze (1) à la porte de Vincennes.
 
 — Le jeudi — raconte Vaillant — nous étions une douzaine de membres de la Commune, en permanence dans une petite salle de la mairie du onzième. Delescluze, Vallès, Urbain, Gérème. D'autres, dont je ne me rappelle plus les noms... Ferré, dans une grande salle dont les fenêtres donnent sur la place Voltaire, est assis devant une table. On amène devant lui un individu, mis hors de Poissy — c'est lui-même qui le reconnaît — pour qu'il vienne se mêler aux combattants. L'homme est conduit dans un terrain voisin et fusillé, à la même place où, la veille, on a fusillé Beaufort.
 
@@ -844,7 +844,7 @@ Mai 1912. Nous causons, Édouard Vaillant et moi, des derniers jours. De l'aprè
 
 *lettres et témoignages*
 
-de l'ambassade des États-Unis, qui remplace l'ambassadeur absent. Ce fonctionnaire propose aux membres de la Commune d'envoyer des délégués qui se rencontreraient avec lui au fort de Vincennes, près des autorités militaires allemandes, en vue d'une intervention propre à éviter la continuation des répressions sanglantes.
+[p. 90] de l'ambassade des États-Unis, qui remplace l'ambassadeur absent. Ce fonctionnaire propose aux membres de la Commune d'envoyer des délégués qui se rencontreraient avec lui au fort de Vincennes, près des autorités militaires allemandes, en vue d'une intervention propre à éviter la continuation des répressions sanglantes.
 
 « Delescluze combat vivement la proposition. Je la combats aussi. Il nous semble impossible que la Commune participe à une démarche semblable.
 
@@ -862,7 +862,7 @@ de l'ambassade des États-Unis, qui remplace l'ambassadeur absent. Ce fonctionna
 
 (1) Vermorel ne faisait donc pas partie, comme nous l'avions écrit, sur le témoignage d'Arnold, de la délégation. Page 294 de *Mes Cahiers rouges,* édition Ollendorf, j'ai écrit: « On m'a assuré que Lonclas (membre de la Commune du douzième arrondissement) faisait également partie de cette délégation. » Lonclas m'a récemment écrit, à ce sujet: « J'ai la note de tes *Cahiers rouges.* Je n'ai pas pris part à cette démarche, dont j'ai entendu parler plus tard. Ce qui a me faire attribuer une participation à cet incident, c'est que la porte de Vincennes faisait partie de mon secteur (le premier) et du douzième arrondissement, dont j'étais le représentant à la Commune. »
 
-« La question ayant été posée avec vivacité, je ne donne pas mon nom.
+[p. 91] « La question ayant été posée avec vivacité, je ne donne pas mon nom.
 
 — Avez-vous — reprend le lieutenant — un ordre qui mentionne votre mission?... Rien ne me dit que vous n'ayez pas l'intention de filer... Il me faut, pour vous laisser passer, un ordre signé...
 
@@ -888,14 +888,14 @@ de l'ambassade des États-Unis, qui remplace l'ambassadeur absent. Ce fonctionna
 
 *lettres et témoignages*
 
-de Pindy, relative à l'incident de la porte de Vincennes? (1)
+[p. 92] de Pindy, relative à l'incident de la porte de Vincennes? (1)
 
 — Oui — me dit Vaillant — et je proteste énergiquement contre le récit de Pindy. Je n'ai pas quitté un seul instant Delescluze dans cette après-midi du jeudi, sauf pour aller chercher à la mairie le laissez-passer de Ferré. Je n'ai été témoin d'aucun des incidents racontés par mon ancien collègue. Jamais Delescluze, avant son départ pour Vincennes, n'a proposé à Pindy de le remplacer comme délégué à la Guerre. Ce fut Varlin qui succéda à Delescluze. Le samedi, quand toute direction générale effective avait cessé, Varlin, brisé par la fatigue, remit, rue Haxo, dans la petite maison qui était devenue le centre de la défense, ses pouvoirs au colonel Parent (2) qui fit face avec courage aux difficultés suprêmes. Je n'ai Pindy, ni le jeudi à la mairie du onzième, ni rue Haxo, ni ailleurs. Je le vis pour la dernière fois, le mercredi matin, à l'Hôtel de Ville. Vers dix heures, il entra dans la salle où nous étions réunis, quelques membres de la Commune et du Comité de Salut public, et nous annonça qu'il faisait mettre le feu à l'Hôtel de Ville. Comme nous lui reprochions vivement, Eudes et moi, d'avoir pris une résolution si grave, et si désastreuse pour la défense, sans avoir consulté personne, il nous répondit qu'il n'y avait plus à revenir sur ce qui était déjà fait. L'incendie était tout préparé. Nous n'avions plus qu'à quitter l'Hôtel de Ville.
 
 (1) Voir Cahier VIII, page
 (2) Parent (Hippolyte), lieutenant-colonel, chef d'état-major du gouverneur de l'Hôtel de Ville, colonel Pindy, membre de la Commune.
 
-Le mercredi 24 mai 1871, Mégy, qui avait commandé le fort d'Issy, se plaçait, en face du mur de ronde, au premier rang du peloton de vingt hommes qui tirèrent sur les otages de la Roquette. (1)
+[p. 95] Le mercredi 24 mai 1871, Mégy, qui avait commandé le fort d'Issy, se plaçait, en face du mur de ronde, au premier rang du peloton de vingt hommes qui tirèrent sur les otages de la Roquette. (1)
 
 Peu après son arrivée à New-York, où il s'était réfugié, et où il mourut, il adressait à Edmond Levraud, (2) alors à Londres, une note intitulée: *Exécution de l'archevêque Darboy, Bonjean et de leurs acolytes à la Roquette.*
 
@@ -906,7 +906,7 @@ Voici cette note, écrite vers la fin de 1871. Elle nous a été communiquée pa
 
 *lettres et témoignages*
 
-récit, nous ne nous sommes pas cru autorisé à rien changer à la note de Mégy.
+[p. 96] récit, nous ne nous sommes pas cru autorisé à rien changer à la note de Mégy.
 
 le quartier général de la défense était transféré par force majeure à la mairie du onzième arrondissement. C'est que j'arrivai vers cinq heures du soir venant du faubourg Saint-Denis, par le boulevard Magenta, qu'occupaient les Versaillais.
 
@@ -922,7 +922,7 @@ Ceux-ci protestèrent, donnant pour raison que, s'ils faisaient partie du peloto
 
 (1) Le bataillon, dont il a été déjà question à diverses reprises dans le Cahier (pages 140 et suivantes), avait pour premier commandant Avrial. Nous avons consulté, aux Archives de la Seine, le dossier du bataillon. Nous y avons retrouvé les noms de: Genton (Gustave), sculpteur sur bois, 27, rue Basfroi, porte-drapeau; Frankel (Léo), 37, rue Saint-Sébastien, caporal-secrétaire du commandant; Landrin (Léon), fondeur, 90, rue de la Roquette, adjudant. — Avrial et Frankel furent membres de la Commune. Genton, fusillé à Satory. Landrin, commandant d'artillerie. Sur les rôles du bataillon figurent Marguerite Lachaise, rue Sedaine, 65, cantinière de la compagnie de guerre, et son mari Auguste Lachaise, marchand de vins, à la même adresse. On sait le rôle que joua Marguerite Lachaise dans le meurtre de Beaufort. (Cahier II, pages 138 et suivantes).
 
-de toutes les guerres, et que, si les officiers n'étaient pas contents, tant pis pour eux.
+[p. 97] de toutes les guerres, et que, si les officiers n'étaient pas contents, tant pis pour eux.
 
 — Nous sommes arrivés à un point, dirent-ils, où ce ne sont plus les officiers qui commandent. C'est nous. Et ne criez pas trop fort, notre peau vaut la vôtre. Et si vous soutenez ces misérables, allez avec eux.
 
@@ -953,7 +953,7 @@ Mais, au commandement feu! les deux qui étaient aux extrémités restèrent deb
 
 *lettres et témoignages*
 
-Les fédérés des deux extrémités (du peloton) rechargèrent leurs fusils, et, au second coup, qui d'ailleurs, ne fut pas long, ils tombèrent tous deux. Darboy ne reçut qu'une balle au front, l'autre plusieurs.
+[p. 98] Les fédérés des deux extrémités (du peloton) rechargèrent leurs fusils, et, au second coup, qui d'ailleurs, ne fut pas long, ils tombèrent tous deux. Darboy ne reçut qu'une balle au front, l'autre plusieurs.
 
 Il était environ huit heures moins le quart. (1)
 
@@ -981,7 +981,7 @@ Le capitaine de cette compagnie de guerre est Charles de Beaufort, (2) passage S
 
 *lettres et témoignages*
 
-Ce même jour, Édouard Moreau assiste, comme membre du conseil de recensement, remplissant les fonctions de scrutateur, à l'élection des officiers du bataillon.
+[p. 102] Ce même jour, Édouard Moreau assiste, comme membre du conseil de recensement, remplissant les fonctions de scrutateur, à l'élection des officiers du bataillon.
 
 Le 29 janvier 1871, est dressé un état nominatif des officiers, sous-officiers et gardes du bataillon, qui se sont plus particulièrement distingués depuis le commencement du Siège et qui méritent une récompense.
 
@@ -997,7 +997,7 @@ Il s'agit du 19 janvier 1871, où le bataillon eut 8 tués et 30 blessés.
 
 (1) Cahier VIII, pages 139 et
 
-*Conversation avec Protot*
+[p. 105] *Conversation avec Protot*
 
 Voici un incident, absolument inédit, des derniers jours de l'Assemblée communale. Un projet d'arrestation des vingt-deux membres de la Commune, dits de la Minorité, au lendemain de la déclaration, datée du 15 mai, par laquelle ils avertissaient leurs collègues de la Majorité, qu'ils « ne se présenteraient plus à l'Assemblée » et qu'ils « se retireraient dans leurs arrondissements ». (1)
 
@@ -1010,7 +1010,7 @@ revinrent bientôt prendre place parmi nous. Ils étaient tous à leurs sièges 
 
 *lettres et témoignages*
 
-Notre stupéfaction fut profonde. Nous sortîmes, quelques-uns, pour nous entretenir, dans les couloirs, de l'incident. Quoi! Sous le coup d'une accusation de haute trahison, nos collègues de la Minorité voulaient-ils donc être leurs propres juges! Je rentrai dans la salle.
+[p. 106] Notre stupéfaction fut profonde. Nous sortîmes, quelques-uns, pour nous entretenir, dans les couloirs, de l'incident. Quoi! Sous le coup d'une accusation de haute trahison, nos collègues de la Minorité voulaient-ils donc être leurs propres juges! Je rentrai dans la salle.
 
 Rigault, qui arrivait, vint à moi, et, me tirant à part, tout en embrassant du regard les sièges où étaient assis les dissidents:
 
@@ -1034,17 +1034,17 @@ Il y en avait d'autres.
 
 Nous n'aurions peut-être pas trouvé, à cette date du 17 mai, dans les bataillons, l'appui nécessaire pour faire accepter par tous l'arrestation d'une partie des membres de l'Assemblée. La Commune ne jouissait plus que d'un semblant d'autorité militaire, depuis que ceux de ses membres qui exerçaient des commandements dans la garde nationale fédérée avaient dû, sur les instances des membres de la Minorité, s'en démettre. C'est ainsi que je dus donner ma démission de chef du un bataillon du onzième, qui nous avait aidés à nous rendre maîtres, le 24 mars, des mairies des premier et deuxième arrondissements et dont j'avais maintenir l'enthousiasme et le zèle. Mon successeur avait vite étouffé l'admirable esprit de sacrifice de ceux que j'avais commandés. Ainsi des nombreux bataillons qui, après avoir courageusement lutté, s'étaient laissés envahir par la fatigue et
 
-le doute, et qui ne demandaient qu'à rentrer dans leurs foyers, croyant qu'ils ne seraient pas, après la défaite, inquiétés par les vainqueurs. Peut-être même se fussent-ils tournés contre nous, si nous avions frappé ceux qui, en se séparant de la Commune, semblaient appeler, eux aussi, la fin de la guerre civile, et, avec cette fin, l'heure du repos.
+[p. 107] le doute, et qui ne demandaient qu'à rentrer dans leurs foyers, croyant qu'ils ne seraient pas, après la défaite, inquiétés par les vainqueurs. Peut-être même se fussent-ils tournés contre nous, si nous avions frappé ceux qui, en se séparant de la Commune, semblaient appeler, eux aussi, la fin de la guerre civile, et, avec cette fin, l'heure du repos.
 
 Le projet d'arrestation des Vingt-Deux ne fut pas ébruité. Delescluze et Rigault avaient trouvé la mort au cours de la Semaine de Mai. Pyat l'a peut-être consigné dans l'histoire de la Commune dont le manuscrit est, dit-on, entre les mains de ses héritiers. Protot n'avait, lui non plus, rien publié sur cet incident, qui est raconté ici pour la première fois.
 
-*Janvier 1911.* — Je n'ai pas Ernest Moullé (1) depuis la Commune. Moullé. Un ami de notre brasserie de la rue Saint-Séverin. Dès les premiers jours de la guerre, il s'engage dans les francs-tireurs d'Aronhson. Je le vois encore, dans la cour de la caserne Turgot, où nous sommes allés le voir, Vallès, Roullier et moi, mince, blond, les yeux bleus, sanglé dans son uniforme, le chassepot au port d'armes. Il partir... Moullé, la campagne finie, revient à Paris. Il est des nôtres après le 18 Mars. Avec Roullier et Teulière, il fait partie de la Commission du Travail et de l'Échange. Le 4 mai, Édouard Vaillant le nomme commissaire administratif au Muséum d'histoire naturelle. Les professeurs ont quitté leur poste. Seul, ou à peu près seul, le vieux Chevreul est resté... Nous causons des derniers jours. Du Panthéon, où je sais que Moullé était, pendant la bataille du mercredi.
+[p. 111] *Janvier 1911.* — Je n'ai pas Ernest Moullé (1) depuis la Commune. Moullé. Un ami de notre brasserie de la rue Saint-Séverin. Dès les premiers jours de la guerre, il s'engage dans les francs-tireurs d'Aronhson. Je le vois encore, dans la cour de la caserne Turgot, où nous sommes allés le voir, Vallès, Roullier et moi, mince, blond, les yeux bleus, sanglé dans son uniforme, le chassepot au port d'armes. Il partir... Moullé, la campagne finie, revient à Paris. Il est des nôtres après le 18 Mars. Avec Roullier et Teulière, il fait partie de la Commission du Travail et de l'Échange. Le 4 mai, Édouard Vaillant le nomme commissaire administratif au Muséum d'histoire naturelle. Les professeurs ont quitté leur poste. Seul, ou à peu près seul, le vieux Chevreul est resté... Nous causons des derniers jours. Du Panthéon, où je sais que Moullé était, pendant la bataille du mercredi.
 
 (1) Ernest Moullé. Membre de la Commission du Travail et de l'Échange (5 avril). Commissaire administratif près le Muséum d'histoire naturelle (4 mai). Réfugié après la Commune en Italie, à Florence. Aujourd'hui secrétaire-adjoint du *Bulletin Maçonnique.*
 
 *lettres et témoignages*
 
-— Nous ne nous sommes guère quittés, Vallès, Roullier (1) et moi —
+[p. 112] — Nous ne nous sommes guère quittés, Vallès, Roullier (1) et moi —
 me dit Moullé —
 depuis l'entrée des Versaillais.
 
@@ -1071,7 +1071,7 @@ Le soir, nous allons — avec Vallès — dans une brasserie de la rue des Grès
 (1) Édouard Roullier. Voir Cahier page
 (2) Voir Cahier III, pages 135 et suivantes, pour le *Bataillon des Enfants du Père Duchêne* et son commandant, Gustave Maître.
 
-des Petits-Ménages... Midi et demie. Une explosion formidable... La fenêtre est comme aspirée... Les vitres tombent en fracas... Nous sortons. Sur la place, Lisbonne, qui vient de la rue Vavin... Il nous dit qu'il a fait sauter, pour protéger sa retraite, la poudrière du Luxembourg.
+[p. 113] des Petits-Ménages... Midi et demie. Une explosion formidable... La fenêtre est comme aspirée... Les vitres tombent en fracas... Nous sortons. Sur la place, Lisbonne, qui vient de la rue Vavin... Il nous dit qu'il a fait sauter, pour protéger sa retraite, la poudrière du Luxembourg.
 
 Régère fils, à cheval, galonné... Il nous crie que son père est grièvement blessé... Nous saurons plus tard qu'il n'en est rien.
 
@@ -1101,7 +1101,7 @@ Au Père-Lachaise... A la batterie du haut... Cinq pièces de 7, dont une sans c
 
 *lettres et témoignages*
 
-— C'est fréquent, disent les artilleurs, en sacrant.
+[p. 114] — C'est fréquent, disent les artilleurs, en sacrant.
 
 Roullier retrouver à la Roquette, François, (1) pour dîner avec lui... Madame François est seule, avec son bébé...
 
@@ -1119,7 +1119,7 @@ C'est Roullier. Avec Theisz et un de ses frères, en uniforme de fédéré. Roul
 
 Le jour venu, Roullier, avec les Theisz, me quittèrent... Je ne revis Roullier que huit jours après la bataille, porte Saint-Denis, à la terrasse d'un café... Nous étions tous deux rasés... Au mois d'août, seulement, je pus gagner la frontière.
 
-(1) François, directeur de la Roquette. Voir Cahier II.
+(1) François, directeur de la Roquette. Voir Cahier [p. 115] II.
 
 *1911.* — Un lecteur des *Cahiers,* un enfant en 71 — quatorze ans — a passer, le mardi 23 mai, le cortège qui conduisait Dombrowski, (1) mort, à l'Hôtel de Ville. Il est venu me raconter ses prouesses de petit insurgé.
 
@@ -1136,7 +1136,7 @@ Une belle barricade... allant du *Bon Diable* au magasin qui fait le coin de la 
 
 *lettres et témoignages*
 
-d'Or... Deux embrasures pour les canons. Un fossé profond...
+[p. 116] d'Or... Deux embrasures pour les canons. Un fossé profond...
 
 Dans le square, sur les bancs qui avoisinent la Tour Saint-Jacques, des femmes cousent les sacs à terre. On leur a donné, à chacune, un dé. Près d'elles, une voiture à bras, pleine de gamelles de viande, de pains, de bidons de vin.
 
@@ -1162,7 +1162,7 @@ me disait mon visiteur.
 
 Le lendemain, on se battait... Ma mère m'enferma... Je
 
-crois bien que, tout petit que j'étais, j'aurais voulu, moi aussi, venger Dombrowski...
+[p. 117] crois bien que, tout petit que j'étais, j'aurais voulu, moi aussi, venger Dombrowski...
 
 Autre souvenir sur Dombrowski, qui m'était tout récemment conté par mon ami Lucien Barrois, alors lieutenant d'état-major du gouverneur des Tuileries.
 
@@ -1178,7 +1178,7 @@ Au Père-Lachaise, le corps fut déposé dans l'entrepôt des bières, une grand
 
 Le lendemain, je quittai la mairie du vingtième, où je m'étais rendu, et je descendis vers le Père-Lachaise, pour procéder à l'inhumation. Mais j'appris, dès mon arrivée, que Vermorel était venu et qu'il avait rendu au général les derniers honneurs.
 
-la barricade*
+[p. 119] la barricade*
 
 *Jeudi 25 mai 71.* — Cinq heures du matin. (1) Temps superbe. Par une fenêtre du premier étage, pour ne pas réveiller mes parents, j'atteins la palissade qui borde le jardin de la maison que nous habitons, à Belleville, villa des Rigoles. Je file jusqu'à la batterie de la rue de l'Ermitage, toute proche. Deux hommes en sentinelle. Huit ou dix artilleurs que commande un marin. Ils sont depuis lundi. Quelques-uns dorment à terre, roulés dans des couvertures. J'ai déjà vu, la veille, ce même marin — un canonnier sûrement — pointer ses pièces
 
@@ -1186,7 +1186,7 @@ la barricade*
 
 *lettres et témoignages*
 
-sur la rue de Rivoli, une estafette étant venue l'avertir que les Versaillais l'avaient occupée.
+[p. 120] sur la rue de Rivoli, une estafette étant venue l'avertir que les Versaillais l'avaient occupée.
 
 — Veux-tu aller nous chercher des vivres, me dit le marin. Personne ne s'occupe de nous...
 
@@ -1199,7 +1199,7 @@ Six heures. Tiens! le drapeau tricolore... là-bas... sur les Buttes Montmartre.
 Voltaire) presque désert, avec son immense barricade, ses maisons détruites, les chevaux morts qui jonchaient le sol, les cadavres d'hommes, de femmes et d'enfants, entassés sur les bancs, leur fit la plus profonde impression. » D'après un témoignage sûr, quand le colonel Boulanger (plus tard le général fameux) qui commandait, à l'entrée des troupes de Versailles, le régiment d'infanterie, arriva rue de Vaugirard, il trouva, aux Carmes, une Cour martiale, présidée par un lieutenant de gendarmerie, qui jugeait et faisait fusiller des enfants de quinze à seize ans. Boulanger reprocha avec violence au lieutenant de gendarmerie sa conduite. On ne fusilla plus d'enfants — aux Carmes. Le récit de l'abbé Courtade montre qu'on en fusilla boulevard Voltaire, et certainement autre part.
 (1) Montmartre était occupé depuis mardi. Les défenseurs de la barricade de la rue de l'Ermitage l'ignoraient donc.
 
-trois pièces en bronze de 24 ancien modèle, et une petite pièce de 7 se chargeant par la culasse — pointe et tire. La réponse ne se fait pas attendre. A 8 heures 1/2 précises, un obus tombe à quelques pas de nous... C'est le moment de partir aux vivres. Je file par la rue des Rigoles. Les obus pleuvent. Les cheminées dégringolent...
+[p. 121] trois pièces en bronze de 24 ancien modèle, et une petite pièce de 7 se chargeant par la culasse — pointe et tire. La réponse ne se fait pas attendre. A 8 heures 1/2 précises, un obus tombe à quelques pas de nous... C'est le moment de partir aux vivres. Je file par la rue des Rigoles. Les obus pleuvent. Les cheminées dégringolent...
 
 *Mairie de Belleville*
 
@@ -1209,7 +1209,7 @@ Pas bien loin de la mairie, j'entre chez le charcutier, qui prend le bon et me d
 
 *lettres et témoignages*
 
-guérite est défoncée. Le vétéran est, comme moi, sain et sauf.
+[p. 122] guérite est défoncée. Le vétéran est, comme moi, sain et sauf.
 
 Me voici de retour à la batterie de la rue de l'Ermitage, où les obus pleuvent, à droite et à gauche. Je suis acclamé par le marin et ses hommes, qui croyaient bien ne plus me revoir. On me donne une portion de pain et de charcuterie. Je ne puis pas boire le vin, un gros vin du Midi, chaud et pur.
 
@@ -1219,7 +1219,7 @@ Sur huit pavillons dont se compose la villa des Rigoles, bon nombre sont écorn�
 
 (1) Page 101 du Cahier VII, ligne 5, au lieu de *jusqu'à neuf heures du soir,* lire *jusqu'à neuf heures du matin.* Comme nous l'avons fait remarquer plus haut, le petit insurgé de ce récit et le correspondant qui nous écrivait en 1901, ne sont qu'une seule et même personne.
 
-de sortir de Paris, pour aller chez des amis, à Joinville-le-Pont. Tu prendras tes lignes, et tu iras à la pêche. »
+[p. 123] de sortir de Paris, pour aller chez des amis, à Joinville-le-Pont. Tu prendras tes lignes, et tu iras à la pêche. »
 
 Au mot de pêche, j'ai sauté de joie... Je raconte l'histoire du matin, le drapeau tricolore de la Butte, le coup de canon du marin, et la suite... « Imbécile, me dit mon père, en me montrant les maisons à moitié démolies, tout cela, c'est de ta faute! »... Mais j'ai déjà tout oublié... la poudrière, la batterie, le marin et la charcuterie... Je fais vite un paquet de mes lignes... Nous sommes prêts. Nous nous dirigeons tous vers la porte de Vincennes.
 
@@ -1231,13 +1231,13 @@ La porte de Vincennes est solidement fortifiée. D'énormes talus, avec des sacs
 
 *lettres et témoignages*
 
-A vingt mètres, elle prend sa course. Elle est déjà à la hauteur du restaurant de la Tourelle, quand le capitaine comprend qu'il a été joué. La forte femme est un homme. Il est trop tard pour courir après lui. « Personne ne passera plus dit le capitaine.
+[p. 124] A vingt mètres, elle prend sa course. Elle est déjà à la hauteur du restaurant de la Tourelle, quand le capitaine comprend qu'il a été joué. La forte femme est un homme. Il est trop tard pour courir après lui. « Personne ne passera plus dit le capitaine.
 
 Vers trois heures. Des gardes affairés viennent chercher le commandant du poste. Ce dernier fait observer qu'il ne peut abandonner la surveillance de la porte... Tout à coup, devant nous, un vieillard, tout blanc, vêtu de noir... Mon père me dit: « C'est Delescluze, le ministre de la Guerre. » Une discussion très vive s'engage entre le commandant du poste et Delescluze, qui demande le passage pour lui et ceux qui l'accompagnent... Ils veulent, disent ces derniers, se rendre au fort de Vincennes pour inspecter les munitions. Le capitaine n'ajoute pas foi à leurs dires. « Non, non, dit-il, vous voulez fuir... Vous voulez vous tirer des pieds *(sic)* après nous avoir mis dans le pétrin. Vous y resterez avec nous. Vous ne passerez pas. » Delescluze et les siens se retirent.
 
 Le capitaine était si satisfait de son attitude qu'il se relâcha un peu de son intransigeance. Il consentit à laisser passer une vingtaine de personnes, dont nous faisions partie. Nous voici donc enfin hors Paris... Au grand galop, par la route qui mène au fort, nous voyons arriver des cavaliers bavarois, habit bleu ciel et casque surmonté d'une boule de cuivre, au lieu de
 
-pointe. Les cavaliers mettent pied à terre. Ils entrent dans les maisons avoisinantes et en ressortent bientôt, avec des échelles et des charrettes qu'ils traînent à bras. En moins d'une demi-heure, l'avenue est barrée dans toute sa largeur. Des sentinelles gardent les côtés. Impossible de passer.
+[p. 125] pointe. Les cavaliers mettent pied à terre. Ils entrent dans les maisons avoisinantes et en ressortent bientôt, avec des échelles et des charrettes qu'ils traînent à bras. En moins d'une demi-heure, l'avenue est barrée dans toute sa largeur. Des sentinelles gardent les côtés. Impossible de passer.
 
 Il est environ cinq heures, quand un groupe de fédérés, drapeau blanc au bout du fusil, se présentent. Ils demandent à parlementer avec les chefs allemands. Deux officiers supérieurs arrivent, descendent de cheval, et saluent la délégation. Un des combattants, ceinture rouge autour de la taille, prend la parole. Il réclame le passage pour les troupes fédérées. « Impossible, répond l'officier prussien, nous avons des ordres formels. » « Alors, il falloir nous laisser égorger répond le délégué. L'officier prussien lève les bras, dans un geste qui semble dire qu'il n'y peut rien. La petite troupe de la Commune fait volte-face et se dirige vers Paris. Cette conversation entre les officiers prussiens et les combattants parisiens nous a très impressionnés. (1)
 
@@ -1247,11 +1247,11 @@ Nous ne pouvons tout de même pas rester entre Paris et la barricade prussienne.
 
 *lettres et témoignages*
 
-qu'ayant un malade avec nous, il nous faut arriver au plus vite. Ils donnent l'ordre de nous laisser passer. Nous arrivons à la mairie de Saint-Mandé, où nous attendons longtemps qu'on distribue les billets de logement annoncés. On n'ouvre même pas les portes. Une centaine de personnes sont sur la place. Tout à coup, une formidable explosion retentit. Quelqu'un dit: « C'est la poudrière de Bercy qui vient de sauter! » Nous prenons la route de Nogent, où nous croisons de l'infanterie prussienne. Seconde explosion. Curieuse manœuvre des soldats allemands, qui posent vivement leur fusil à terre, dans le sens de la longueur de la route, et se rapprochent des maisons. Bientôt, sur un ordre bref, chaque soldat reprendre son fusil, et tout le monde se remet en marche, le fusil sur l'épaule.
+[p. 126] qu'ayant un malade avec nous, il nous faut arriver au plus vite. Ils donnent l'ordre de nous laisser passer. Nous arrivons à la mairie de Saint-Mandé, où nous attendons longtemps qu'on distribue les billets de logement annoncés. On n'ouvre même pas les portes. Une centaine de personnes sont sur la place. Tout à coup, une formidable explosion retentit. Quelqu'un dit: « C'est la poudrière de Bercy qui vient de sauter! » Nous prenons la route de Nogent, où nous croisons de l'infanterie prussienne. Seconde explosion. Curieuse manœuvre des soldats allemands, qui posent vivement leur fusil à terre, dans le sens de la longueur de la route, et se rapprochent des maisons. Bientôt, sur un ordre bref, chaque soldat reprendre son fusil, et tout le monde se remet en marche, le fusil sur l'épaule.
 
 Six heures et demie ou sept heures. Nous sommes arrivés dans le bois de Vincennes. Nous sommes près de la pyramide. Un détachement de Prussiens nous fait faire demi-tour. Nous reculons de façon à entrer sous bois. Le temps est lourd. Mon père, en voyant tout à l'heure la fumée des incendies, avait dit: « La fumée est de plus en plus lourde, il faire de l'orage. » De grosses gouttes commencent à tomber. L'orage éclate. Il y a deux mois qu'il n'est pas tombé une goutte d'eau. Nous pressons le pas. Nous voyons des lumières. Ce sont les premières maisons de Nogent, où nous trouvons un abri pour la nuit. Nous passons tous la nuit sur des copeaux. Le lendemain, nous étions à Joinville, où ma passion de la pêche me fit vite oublier les tribulations de cette journée du 25 Mai 1871, qui compte malgré tout dans mon existence... Je m'en souviens comme d'hier. J'avais quinze ans...
 
-*Comment on formait un bataillon*
+[p. 129] *Comment on formait un bataillon*
 
 Au quatorzième arrondissement. Place de la Mairie. Deux jours après le 4 Septembre. Une douzaine d'ouvriers typographes, réunis en un groupe amical, protestent hautement contre la mauvaise volonté de l'administration municipale. Malgré leurs réclamations répétées, ils ne sont pas parvenus à se faire inscrire sur les rôles d'un des bataillons déjà formés du quartier. Se défie-t-on déjà de l'élément travailleur? On pourrait le croire.
 
@@ -1261,7 +1261,7 @@ On rentre à la mairie. On avise, dans un corridor, une caisse avec ses baguette
 
 *lettres et témoignages*
 
-battre le rappel. Le voilà qui passe la bretelle du tambour sur son épaule, et qui fait le tour de la place en battant furieusement. Des passants accourent. On s'explique.
+[p. 130] battre le rappel. Le voilà qui passe la bretelle du tambour sur son épaule, et qui fait le tour de la place en battant furieusement. Des passants accourent. On s'explique.
 
 — Nous formons un bataillon nouveau... La mairie ne veut pas de nous... Qui veut être de notre bataillon?
 
@@ -1275,7 +1275,7 @@ La réunion eut lieu le 9 septembre, dans la salle des mariages de la mairie, so
 
 (1) Greppo (Louis), représentant du peuple à la Constituante de 48. Ami de Proudhon. Député à l'Assemblée nationale de
 
-veille encore inconnus les uns aux autres, vont choisir des chefs, au hasard de la bonne mine ou des déclarations.
+[p. 131] veille encore inconnus les uns aux autres, vont choisir des chefs, au hasard de la bonne mine ou des déclarations.
 
 Le citoyen Brun fut élu commandant par acclamation. Le drapeau fut confié au citoyen Hollier, dont la brochette de médailles des dernières campagnes fit sensation. Le citoyen Hollier devait trouver la mort en combattant, pendant le bombardement de janvier 1871, un incendie allumé par un obus prussien. Le citoyen Delbos, comptable, fut désigné comme officier payeur.
 
@@ -1297,7 +1297,7 @@ Le 10 septembre, les contrôles étaient définitivement établis. En huit jours
 
 *lettres et témoignages*
 
-plis, ses officiers choisis, du commandant à l'officier payeur.
+[p. 132] plis, ses officiers choisis, du commandant à l'officier payeur.
 
 Le commandant Brun était typographe, comme le capitaine adjudant-major Ledrux, comme les deux capitaines Lespinasse et Martin, comme presque tous les sergents-majors, Grosguénain, Rigal, Thibault, Dupouthier, etc. Tous les plantons faisant le service de l'état-major étaient typographes.
 
@@ -1313,7 +1313,7 @@ Le bataillon avait été habillé à la mairie.
 
 Ce que fit le depuis sa formation en septembre 1870, jusqu'à la chute de la Commune, le 28 mai 1871, le citoyen Louis Ledrux — qui commanda, du 4 avril au 2 mai, le fort de Vanves — nous en a fait l'attachant récit.
 
-Quand parut, le 10 novembre, —
+[p. 133] Quand parut, le 10 novembre, —
 nous dit Ledrux, —
 le décret qui instituait les compagnies de marche, j'établis, en quarante-huit heures, les états des hommes appelés à en faire partie.
 
@@ -1331,7 +1331,7 @@ Le 17 mars au soir, Duval, qui commandait au treizième arrondissement — on l'
 
 *lettres et témoignages*
 
-demandé des renforts, le commandé dès lors par Ledrux, le rejoignit aux Gobelins. Le lendemain, c'était le 18 Mars. Le s'était nettement rangé du côté de la révolution. Il descendit avec Duval à la Préfecture de police, qui fut occupée. Quelques gardes du bataillon restèrent à la Préfecture: l'un des frères Costa, le père Lardeur, ancien député de 1852, son fils qui était sergent-major, Reille, ancien officier de mobiles, et quelques autres.
+[p. 134] demandé des renforts, le commandé dès lors par Ledrux, le rejoignit aux Gobelins. Le lendemain, c'était le 18 Mars. Le s'était nettement rangé du côté de la révolution. Il descendit avec Duval à la Préfecture de police, qui fut occupée. Quelques gardes du bataillon restèrent à la Préfecture: l'un des frères Costa, le père Lardeur, ancien député de 1852, son fils qui était sergent-major, Reille, ancien officier de mobiles, et quelques autres.
 
 Après l'occupation de la Préfecture de police, le regagna son quartier, où il se cantonna jusqu'au 2 avril.
 
@@ -1351,7 +1351,7 @@ A six heures du soir, l'aide-major Jules Ducrocq, (1) aidé
 
 (1) Le brave petit Ducrocq, que nous appelions tous « le Général ». Voir Cahier page 223, et Cahier VII, page
 
-du citoyen Béguin, (1) ramenaient le dernier blessé sur le plateau de Châtillon.
+[p. 135] du citoyen Béguin, (1) ramenaient le dernier blessé sur le plateau de Châtillon.
 
 Vers cinq heures, le était de retour sur le plateau. Il ne trouva plus de vivres. Tout avait été distribué aux compagnies sédentaires, arrivées pendant le combat. Duval autorisa le commandant Ledrux à faire rentrer son bataillon dans Paris, à la condition qu'il le ramènerait le lendemain.
 
@@ -1373,7 +1373,7 @@ Entre temps, le citoyen Ledrux avait quitté le commandement du fort de Vanves. 
 
 *lettres et témoignages*
 
-colonel du premier régiment en formation de la brigade du général Eudes. Le était ainsi replacé sous ses ordres. Il devait être enrégimenté dans la nouvelle brigade.
+[p. 136] colonel du premier régiment en formation de la brigade du général Eudes. Le était ainsi replacé sous ses ordres. Il devait être enrégimenté dans la nouvelle brigade.
 
 Le était encore à Montrouge quand, le lundi 21 mai, les troupes de Versailles franchirent le rempart.
 
@@ -1390,11 +1390,11 @@ Digard, vers la fin de l'Empire, était chanteur ambulant à la pointe Saint-Eus
 me dit en terminant le citoyen Ledrux —
 l'histoire du Je crois bien que sur les 205 bataillons qui se rallièrent, à la réunion du 11 mars du Tivoli-Vauxhall, au Comité Central, il n'en est pas qui firent preuve de plus de dévouement et d'une plus tenace bravoure.
 
-*Histoire à faire*
+[p. 137] *Histoire à faire*
 
 L'histoire des bataillons de garde nationale du Siège et de la Commune n'est pas faite. Elle tentera certainement, un jour ou l'autre, un historien. Les dossiers de tous les bataillons pour la période du Siège ont été versés aux Archives de la Seine. C'est en consultant les dossiers du que nous avons retrouver, comme on l'a plus haut, le rôle joué, pendant le Siège, dans la garde nationale, par Édouard Moreau et par son cousin Charles de Beaufort. Le dossier du qui eut pour commandant Avrial, nous a fait retrouver, entre autres, Genton, qui y avait le grade de porte-drapeau, et la cantinière Lachaise, qui réclama la première, place de la Roquette, la mort de Beaufort. Combien de documents intéressants sont enfouis dans ces dossiers de bataillons! Le commandé par Blanqui. Le par Razoua. Le par Ranvier. Le par Sapia. Le par Jaclard. Le par Edmond Levrault. Le par Longuet. Le par Serizier. Les bataillons des chefs blanquistes Eudes, Granger, Margueritaes. Tant d'autres, qu'on retrouve au 31 Octobre, au 22 Janvier. Leurs chefs à la Commune, en Calédonie, en exil, au poteau de Satory. Les dossiers sont, pour beaucoup, incomplets. La justice militaire en a extrait des pièces pour ses Conseils de guerre. Mais on y peut glaner encore de fort intéressantes choses, en attendant que le Ministère de la Guerre — où sont classées les nombreuses pièces prises, à l'entrée des troupes, partout où la Commune avait fait acte de Gouvernement — et aussi la justice militaire, se décident à verser leurs dossiers aux Archives. Mais quand?
 
-Le nom *souligné* est celui d'un membre
+[p. 145] Le nom *souligné* est celui d'un membre
 de la Commune.
 
 *index alphabétique général*
@@ -1403,7 +1403,7 @@ de la Commune.
 
 *index alphabétique général*
 
-NOTE *appelée à la page 74.* — (1) *Le Bien Public,* fondé le 5 mars 1871 par Henri Vrignault. Supprimé (19 avril) par la Commune. Reparaît à l'entrée des troupes de Versailles.
+[p. 155] NOTE *appelée à la page 74.* — (1) *Le Bien Public,* fondé le 5 mars 1871 par Henri Vrignault. Supprimé (19 avril) par la Commune. Reparaît à l'entrée des troupes de Versailles.
 
 DU MÊME AUTEUR en vente à la *librairie des cahiers*
 MAXIME VUILLAUME. — mes cahiers rouges...

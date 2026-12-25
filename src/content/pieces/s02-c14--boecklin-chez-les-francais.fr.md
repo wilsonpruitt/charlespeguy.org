@@ -7,7 +7,7 @@ author: leon-deshairs
 isAvertissement: false
 wordCount: 2108
 ---
-Pour justifier le reproche d'exclusivisme qu'il nous
+[p. 11] Pour justifier le reproche d'exclusivisme qu'il nous
 adresse, d'indifférence à l'égard des manifestations
 artistiques qui se produisent en dehors de nos frontières, Bjoernson cite l'exemple de Boecklin. L'exemple
 est, je crois, peu probant. L'observation sur laquelle se
@@ -40,7 +40,7 @@ wen sommes que plus reconnaissants à M. Sarrasin
 
 Thurneysen de l'exquise bonne grâce avec laquelle il a
 
-mis à notre disposition la photographie des trois
+[p. 12] mis à notre disposition la photographie des trois
 fresques dont Boecklin, en 1869, décora un pavillon de
 son hôtel et que les connaisseurs les plus délicats
 mettent au premier rang dans l'œuvre si complexe du
@@ -72,7 +72,7 @@ eût pu venir à eux. Il pouvait envoyer des toiles à nos
 salons annuels, largement ouverts aux étrangers. Il ne
 le fit pas. En 1897, M. André Michel terminait un article
 
-par ce vœu: « Nous supplions M. Boecklin d'envoyer au
+[p. 13] par ce vœu: « Nous supplions M. Boecklin d'envoyer au
 Champ-de-Mars, où je suis sûr qu'on serait heureux de
 lui offrir la plus large hospitalité, un choix de ses
 tableaux. Nous les étudierons alors avec tout le soin et
@@ -103,7 +103,7 @@ Arnold Boecklin à côté de Feuerbach, Lenbach, et du
 sculpteur Begas parmi les rénovateurs de l'art allemand
 et résumait son impression en ces termes: « Parfois
 
-bizarre, toujours intéressant, souvent grand et admirable. » Notons qu'à cette date, les Bâlois eux-mêmes
+[p. 14] bizarre, toujours intéressant, souvent grand et admirable. » Notons qu'à cette date, les Bâlois eux-mêmes
 étaient loin de rendre justice au génie de leur compatriote. En 1893 (avril et juillet) la Gazette des Beaux-
 Arts publie une étude assez étendue sur sa vie et son
 œuvre. Elle est signée Fr.-H. Meissner et accompagnée
@@ -134,7 +134,7 @@ Revue des pages aussi enthousiastes que prétentieuses
 de Robert de Montesquiou. Le marquis de la Maze-.
 lière, étudiant d'une façon rapide la Peinture allemande
 
-contemporaine (Revue de Paris — 15 mars 1900) consacre
+[p. 15] contemporaine (Revue de Paris — 15 mars 1900) consacre
 cinq pages sur vingt-sept à Boecklin. Enfin, depuis un
 peu plus de trois ans, l'œuvre de ce peintre, éditée par la
 Photographische Union de Munich et magnifiquement
@@ -167,7 +167,7 @@ pas Boecklin; je vais vous dire qui il est ». Mais il ne
 faut peut-être pas exagérer l'importance de cette déclaration d'auteur heureux d'apporter une révélation et -
 d'entrer en pays neuf. De plus, la remarque qu'elle
 
-accuse, loin de se fortifier par la répétition, perd une
+[p. 16] accuse, loin de se fortifier par la répétition, perd une
 chance de vérité à chaque fois nouvelle qu'on l'exprime.
 Je sais aussi que ces articles représentent quelques « gouttelettes dans les flots d'encre dépensés chaque
 jour; que les hommes qui les ontécrits, lus ou discutés,
@@ -193,7 +193,7 @@ aux peintres la faculté de penser. Mais les couleurs ne
 sont pas des mots; les figures ne sont pas des hiéroglyphes; et je tiens qu'il y a plus de pensée dans deux
 pages des manuels que nos petits grimauds portent dans
 
-leurs cartables en allant à l'école que dans tous les tableaux du plus grand peintre du monde. L'école allemande eût sans doute gagné à compter moins de penseurs et plus de peintres. Puis cette façon de décerner
+[p. 17] leurs cartables en allant à l'école que dans tous les tableaux du plus grand peintre du monde. L'école allemande eût sans doute gagné à compter moins de penseurs et plus de peintres. Puis cette façon de décerner
 le premier prix à Boecklin me paraît mal convenir
 l'appréciation des œuvres d'art. Boecklinest-il plus grand
 que Burne Jones, que Lenbach, que Segantini, que
@@ -218,7 +218,7 @@ et sa verve restent incontestées. Ce Germain charmé par
 FItalie a fait une alliance merveilleuse de la poésie allemande et du paganisme antique. Tantôt il s'abandonne
 à une robuste bouffonnerie: des satyres pêchent des
 
-sirènes dans leurs filets; un Centaure présente son sabot
+[p. 18] sirènes dans leurs filets; un Centaure présente son sabot
 à un maréchal ferrant de village ahuri. D'autres fois il
 retrouve si profondément le sens des mythes abolis,
 qu'il semble résumer leur exégèse en une puissante

@@ -7,7 +7,7 @@ author: andre-bourgeois
 isAvertissement: false
 wordCount: 8203
 ---
-Montceau-les-Mines, la ville du charbon, sous la
+[p. 44] Montceau-les-Mines, la ville du charbon, sous la
 neige, ses hautes cheminées sans fumées, ses ateliers
 sans bruits, apparaît, à l'étranger qui débarque à l'heure
 matinale du premier train, comme une ville morte.
@@ -31,7 +31,7 @@ patrouille. Montceau-les-Mines est occupé militairement. Depuis un mois les min
 Montceau-les-Mines, dans la vallée de la Bourbince,
 est à la limite du Charolais et de l'Autunois, au pied
 des collines de Combrailles. Ce n'est pas une ville
-proprement parler, mais bien plutôt un territoire d'environ cinq kilomètres carrés, sur lequel sont disséminées ou groupées les maisons des mineurs. Ce territoire, qui comprend les gros villages de Bois du Verne,
+proprement parler, mais bien plutôt un territoire [p. 45] d'environ cinq kilomètres carrés, sur lequel sont disséminées ou groupées les maisons des mineurs. Ce territoire, qui comprend les gros villages de Bois du Verne,
 de Rugny, des Alouettes, de Bois Roulot, de la Croix
 des Oiseaux, de Vernoy, de Lucy, de Bois du Leu, de
 Magny, forme une seule commune, dont la mairie
@@ -63,7 +63,7 @@ bateaux portant le nom Juces CHAGor, MonTcEAU-
 LES-MINEs, on peut voir, par-dessus son mur d'enceinte,
 la ville de travail, aujourd'hui morne en sa solitude.
 
-Pourtant une des cheminées commence à fumer, celle
+[p. 46] Pourtant une des cheminées commence à fumer, celle
 des compresseurs ventilateurs où la Compagnie a mis
 les quelques hommes qui lui sont restés. Il faut, en effet,
 maintenir dans les galeries l'air respirabie.
@@ -89,7 +89,7 @@ aux Frères. Sœurs et Frères soignèrent les malades, instruisirent les enfant
 et par conséquent dans sa dépendance, ils devinrent vite
 des agents de renseignement et de domination. Le manquement aux oflices, l'absence de pratiques religieuses
 furent de mauvaises nôtes. Les femmes et les hommes
-qui ont actuellement de vingt à trente ans, la génération élevée dans les écoles religieuses, déclarent avoir
+qui ont actuellement de vingt à trente ans, la [p. 47] génération élevée dans les écoles religieuses, déclarent avoir
 soupé — mais soupé jusque-là — des curés. Le désir d'affranchissement de la surveillance cléricale naquit ainsi
 “et s'accrut rapidement. D'où la première cause du conflit entre les ouvriers et l'autorité patronale. A celle-là,
 la venue des idées socialistes n'allait pas tarder à en
@@ -115,7 +115,7 @@ son temps, où plusieurs générations de ses ascendants
 avaient travaillé, sur laquelle il se trouvait avoir des
 droits de premier occupant, d'ancienneté de possession et d'exploitation. Comment pouvait-il se faire qu'un
 - monsieur quelconque, ayant acheté un morceau de
-papier à la Bourse ou en banque, pût venir non seulement prétendre partager le fruit de son travail, mais
+papier à la Bourse ou en banque, pût venir non [p. 48] seulement prétendre partager le fruit de son travail, mais
 encore lui enlever, sans fatigues, la plus grosse part.
 des bénéfices de l'entreprise, sous forme de dividendes.
 
@@ -148,7 +148,7 @@ municipales de mai 1900.
 Jusqu'alors la Compagnie avait été maîtresse de
 l'hôtel de ville; le maire et le conseil municipal lui
 
-étaient tout dévoués. Pour la première fois, après une
+[p. 49] étaient tout dévoués. Pour la première fois, après une
 lutte acharnée, malgré toutes les fraudes électorales
 que purent commettre les agents de la Compagnie
 (électeurs décédés ou absents que l'on fit voter, etc...),
@@ -175,7 +175,7 @@ ne pouvant laïciser elle-même l'hôpital, propriété de la
 Compagnie, fut d'en réclamer la laïcisation: elle obtint
 seulement la diminution du nombre des Sœurs infirmières et la réduction du traitement de celles qui restaiïent. Elle exigea aussi la vérification des comptes de la
 
-Caisse de secours et demanda des explications à la
+[p. 50] Caisse de secours et demanda des explications à la
 Compagnie au sujet d'un déficit de plusieurs centaines
 de mille francs qu'elle y aurait trouvé. Les explications
 demandées n'auraient pas encore été fournies à l'heure
@@ -206,7 +206,7 @@ Syndicat, à la Compagnie, et lui firent remarquer
 qu'ils étaient pour rien dans la qualité. du charbon
 extrait, et que, pour eux, leur travail avait, comme
 
-4? peine et comme temps, la même valeur que celui de
+4? [p. 51] peine et comme temps, la même valeur que celui de
 leurs camarades des autres puits; en conséquence, ils
 réclamèrent l'égalité de salaire pour le même travail.
 La Compagnie ne voulut rien changer à son système.
@@ -238,7 +238,7 @@ Mais les autres, qui, gagnant quelques fois à peine
 trois francs par jour, n'ont jamais pu faire la plus petite
 épargne, allaient se trouver, leur quinzaine épuisée,
 
-dans la misère la plus absolue. C'est alors que l'on
+[p. 52] dans la misère la plus absolue. C'est alors que l'on
 eut l'idée des soupes populaires.
 
 Elles commencèrent à fonctionner une dizaine de
@@ -270,7 +270,7 @@ fournisseurs.
 
 Le siège social du Syndicat est installé au-dessus
 d'un café, au premier étage de la maison qui fait le coin
-la salle Pézerat, salle de bal où se tiennent généralement les réunions publiques et où se font les conférences. Sur le mur de la maison, près de l'entrée de la
+la salle Pézerat, salle de bal où se tiennent généralement les réunions publiques et où se font les [p. 53] conférences. Sur le mur de la maison, près de l'entrée de la
 salle, sont collées des affiches dont celle-ci
 Camarades Libres-Penseurs !
 
@@ -302,7 +302,7 @@ citoyens... !
 Le groupe de la Jeunesse Socialiste
 de Montceau-les-Mines
 
-Derrière la maison occupée par le Syndicat est installée la cuisine de la première section dans la ‘cour
+[p. 54] Derrière la maison occupée par le Syndicat est installée la cuisine de la première section dans la ‘cour
 donnant sur la rue de la Cantine. A côté de la porte
 de planches vermoulues surmontée d'un grand drapeau
 rouge, une longue bande de toile rouge a été pendue
@@ -340,7 +340,7 @@ de reste.
 
 Le Bureau Syndical.
 
-En dessous, à droite, écrit à la main
+[p. 55] En dessous, à droite, écrit à la main
 Ce matin soupe maigre sans portion.
 
 Ce soir rata avec portion.
@@ -372,7 +372,7 @@ s'amassent à la porte de la rue. Un des cuisiniers va
 l'ouvrir et la tête de la colonne arrive au guichet. Ces
 femmes, toujours proprement vêtues, sont plutôt les
 
-mères de famille, les jeunes ne venant guère à la corvée;:
+[p. 56] mères de famille, les jeunes ne venant guère à la corvée;:
 sous le fichu blanc ou la fanchon dont elles se couvrent
 la tête, elles ont en général des airs fatigués et vieillis;
 abîimées par la maternité, l'insuffisance de nourriture
@@ -403,7 +403,7 @@ qui se contentèrent de regarder, ramenèrent au village
 les deux voitures pleines.
 Quand tout le monde est à peu près là, un des cuisiniers, un ancien zouave, prend un clairon garni des
 
-glands d'ordonnance à torsade tricolore, sort dans la
+[p. 57] glands d'ordonnance à torsade tricolore, sort dans la
 rue et s'arrête au milieu du carrefour, caresse un instant
 de ses lèvres l'embouchure de l'instrument, puis, le pavillon en l'air, sonne à coups de langue secs, le refrain
 connu: « Tonnerre de Dieu, vous n'êtes jamais contents
@@ -436,7 +436,7 @@ bien le diable si... Seulement dépèchez-vous. » Et les
 
 autres tendent le dos et filent vivement.
 
-La grande occupation du gréviste, c'est demanifester.
+[p. 58] La grande occupation du gréviste, c'est demanifester.
 La manifestation, c'est le défilé dans tout le pays; en
 colonne par quatre et par sections, avec fanfares de
 trompettes, musiques, tambours et clairons, drapeaux
@@ -464,7 +464,7 @@ avec en lettres d'or l'inscription: Syndicat des ouvriers
 mineurs et similaires de Montceau-les-Mines, et en
 dessous, en faisceau, métal jaune, le chapeau, la lampe,
 le pic du mineur et le marteau du similaire. Ces insignes
-ne sont délivrés par le Syndicat qu'à ses adhérents ou
+[p. 59] ne sont délivrés par le Syndicat qu'à ses adhérents ou
 à des militants connus. Aussi tout inconnu, qui n'a pas
 cette décoration' est-il dévisagé de la tête aux pieds.
 La Compagnie a toujours entretenu une très nom_ breuse police secrète; il est certain qu'à Montceau les
@@ -486,7 +486,7 @@ besognes, suflisant même à peine à conserver la mine
 - en état. On prétend d'ailleurs que la Compagnie les paie
 double; dans tous les cas, ils reçoivent de fortes allocations, et l'on cite tel et tel, employés aux écuries, qui
 sont payés sur le pied de cinq cents francs par mois.
-Si le matin viennent en ville quelques corvées militaires, dans le jour on n'y voit pas un troupier. Il n'y a
+Si le matin viennent en ville quelques corvées [p. 60] militaires, dans le jour on n'y voit pas un troupier. Il n'y a
 pas de postes dans la ville populaire: Seul, un escadron
 de dragons est cantonné, à l'autre bout du pays, à côté
 de l'hôpital, dans les écoles des Sœurs, maïs les bataillons des 13, 27°, 29°, 56° et 134° régiments d'infanterie,
@@ -515,7 +515,7 @@ parfaitement que leur vraie force est la seule passivité,
 sans troubles, sans émeutes, sans attentats, et alors
 sont tout de suite tentés de voir dans les exaltés, dans
 
-les anarchistes, de simples agents provocateurs soudoyés par la Compagnie ou même le gouvernement, et
+[p. 61] les anarchistes, de simples agents provocateurs soudoyés par la Compagnie ou même le gouvernement, et
 destinés à amener le « coup de chien » désiré.
 Il y en effet, des anarchistes à Montceau. Combien
 sont-ils? pas beaucoup. Une bande de jeunes gens de
@@ -540,7 +540,7 @@ sans avoir un respect religieux de la propriété d'autrui
 inutile, n'éprouvent en aucune façon le besoin de la violer pour le plaisir; quand c'est nécessaire, pourquoi ne
 prendrait-on pas ce qu'il y a sous le soleil, mais quand
 ça ne presse pas...”? Et, de fait, il n'y a pas eu une
-seule violation de domicile privé depuis le début de la
+[p. 62] seule violation de domicile privé depuis le début de la
 grève.
 
 Donc, tout s'étant passé jusque-là le plus paisiblement
@@ -572,7 +572,7 @@ des rangs pour qae l'on fit les sommations. Au premier
 roulement, un des grévistes bondit sur le tambour et
 d'un furieux coup de pied de bas en haut creva la caisse,
 
-mais le coup avait été si violent que le pied y resta et
+[p. 63] mais le coup avait été si violent que le pied y resta et
 l'infortuné, pris au piège, ne fut délivré que par les
 agents.
 Dès midi, les grévistes commencent à remplir la rue
@@ -602,7 +602,7 @@ la mairie sont ouvertes, le peuple occupe sa maison.
 À Alors les orateurs arrivent au balcon. Fort peu ont la
 parole facile, et leurs discours, d'ailleurs assez brefs, ne
 
-sont guère qu'une suite de mots à effets, sans liaison,
+[p. 64] sont guère qu'une suite de mots à effets, sans liaison,
 jetés à la foule qui applaudit indistinctement. L'un
 réclame la grève générale dans toute la France et termine en criant: Vive la Révolution. Un autre s'écrie
 « Camarades, au nom du Creusot, je vous apporte un
@@ -633,7 +633,7 @@ et Maxence Roldes; ils combattent la violence, font
 appel à l'union, défendent le drapeau rouge. Mais l'expression deuil et misère a frappé la foule; elle reste
 favorable au drapeau noir.
 
-_Bouveri arrive au balcon. De taille moyenne, à peine
+_Bouveri [p. 65] arrive au balcon. De taille moyenne, à peine
 voûté, la longue moustache blonde tombant de chaque
 côté de la bouche, l'œil gauche un peu voilé, donnant
 la figure une expression de tristesse, à la fois maire et
@@ -663,7 +663,7 @@ occuper du triomphe de nos légitimes revendications.
 Camarades, vous vous honorerez en accompagnant
 paisiblement nos morts à leur dernière demeure.
 
-Et comme il est quatre heures et qu'il y a plus de »
+[p. 66] Et comme il est quatre heures et qu'il y a plus de »
 
 trois heures que l'on piétine dans la neige, tout le 2"
 monde en a assez. On vote plus ou moins un vague
@@ -692,7 +692,7 @@ faire tomber les grévistes dans un piège.
 Le mardi, qui était le mardi gras, on annonça larrivée de Guesde et de Lafargue venant de Chalon.
 Beaucoup de monde s'en fut au devant d'eux à la gare.
 
-débarquèrent le soir par le train de 3 heures 47 et,
+[p. 67] débarquèrent le soir par le train de 3 heures 47 et,
 précédés d'un seul drapeau tricolore, escortés des
 grévistes, se rendirent à la mairie. La foule les attendait en bas sur la place. L'anarchiste Broutchoux
 déploya sur le perron un drapeau noir bordé de rouge.
@@ -722,7 +722,7 @@ sacristie, et trouva même le moyen, à ce propos, de
 
 à citer saint Paul; il plaignit ses auditrices et les flatta
 
-sous toutes les formes; il fut très applaudi. Guesde fit
+[p. 68] sous toutes les formes; il fut très applaudi. Guesde fit
 ensuite le tableau de la cité future, celle où l'on travaillera de trois à quatre heures, et même peut-être une
 heure à peine par jour, et où tout le reste du temps on
 pourra se livrer aux joies de la nature; « eh bien,
@@ -751,7 +751,7 @@ du haut du balcon de l'hôtel de ville que le mercredi il
 y aurait, à une-heure, manifestation pour entendre
 Guesde et Lafargue. A une heure, les cinq ou six
 
-cents grévistes qui ne manquent pas une réunion
+[p. 69] cents grévistes qui ne manquent pas une réunion
 étaient groupés aux abords de l'hôtel de ville sur la
 place et dans la rue Carnot. La neige tombait; il faisait
 très froid; une heure entière se passa à piétiner dans la
@@ -780,7 +780,7 @@ la circulation? Tenez, voilà une voiture qui est arrêtée.
 Allons, descendez. Eh quoi! vous les connaissez bien
 vous savez bien qu'ils ne valent pas la peine d'être (
 regardés.… » Et il gagne encore ainsi un peu de terrain.
-Enfin, le clairon sonne l'assemblée, et tout le monde
+[p. 70] Enfin, le clairon sonne l'assemblée, et tout le monde
 s'en va de l'autre côté de la mairie.
 Alors il fallut bien annoncer qu'il y avait eu erreur,
 et que ni Guesde ni Lafargue n'avaient l'intention de
@@ -809,7 +809,7 @@ pas en cassant des vitres, en brisant des grilles, en saccageant quelques atelie
 de nous-mêmes que nous arriverons à triompher, parce
 qu'alors nous sommes imprenables et que l'on ne peut
 
-rien nous faire. Voyez ce qui s'est passé à Chalon. Dès
+[p. 71] rien nous faire. Voyez ce qui s'est passé à Chalon. Dès
 le lendemain de la grève, on fit l''émeute. Cinquante de
 nos meilleurs camarades sont maintenant en prison.
 Dès le lendemain de l'émeute, on reprit le travail. Vous

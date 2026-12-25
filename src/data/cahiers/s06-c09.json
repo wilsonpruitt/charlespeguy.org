@@ -7,6 +7,12 @@
   "sourceUrl": "https://archive.org/stream/s6cahiersdelaquinz09pg#page/n4/mode/1up",
   "pieces": [
     {
+      "slug": "textes-formant-dossier",
+      "titleFr": "Textes formant dossier",
+      "author": "charles-peguy",
+      "isAvertissement": true
+    },
+    {
       "slug": "la-delation-aux-droits-de-l-homme",
       "titleFr": "La délation aux Droits de l'Homme",
       "author": "charles-peguy",

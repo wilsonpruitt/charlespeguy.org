@@ -1,11 +1,11 @@
-# Pieces audit — 266 (cahier, piece) entries
+# Pieces audit — 281 (cahier, piece) entries
 
 ## Flag counts
 
-- **COM_MISSING**: 266
+- **COM_MISSING**: 281
+- **NO_EN**: 24
 - **LOW_PROSE_EN**: 16
 - **EMPTY_EN**: 8
-- **NO_EN**: 8
 - **AUTHOR_MISMATCH**: 4
 - **LOW_PROSE_FR**: 1
 
@@ -69,7 +69,7 @@
 - s02-c13--librairie-des-cahiers: Librairie des cahiers  *charles-peguy*
 - s02-c13--quelques-mots-sur-proudhon: Quelques mots sur Proudhon  *georges-sorel*
 - s02-c14--expulsion-de-nicolas-paouli: Expulsion de Nicolas Paouli  *charles-peguy*
-- ... and 216 more
+- ... and 231 more
 
 ## EMPTY_EN
 
@@ -107,7 +107,23 @@
 
 ## NO_EN
 
+- s03-c16--lundi-26-mai-1902: Lundi 26 mai 1902  *charles-peguy*
+- s03-c20--rectification: Rectification  *louise-levi*
+- s04-c13--lettre-a-anatole-leroy-beaulieu: Lettre à Anatole Leroy-Beaulieu  *bernard-lazare*
 - s05-c19--les-hobereaux: Les hobereaux  *jerome-et-jean-tharaud*
+- s06-c08--librairie-des-cahiers: Librairie des cahiers  *charles-peguy*
+- s06-c09--textes-formant-dossier: Textes formant dossier  *charles-peguy*
+- s06-c12--reponse-a-yves-madec: Réponse de M. Chamain à Yves Madec  *anonymous*
+- s06-c14--la-delation-aux-droits-de-l-homme: La délation aux Droits de l'Homme  *charles-peguy*
+- s06-c16--libres-entretiens: Libres entretiens  *charles-peguy*
+- s06-c17--bibliotheques-publiques: Bibliothèques publiques  *charles-peguy*
+- s07-c04--cahiers-de-la-quinzaine: Cahiers de la Quinzaine  *charles-peguy*
+- s07-c05--cahiers-de-la-quinzaine: Cahiers de la Quinzaine  *charles-peguy*
+- s07-c08--cahiers-de-la-quinzaine: Cahiers de la Quinzaine  *charles-peguy*
+- s10-c09--la-voce: La Voce  *romain-rolland*
+- s10-c09--theatre-de-la-revolution: Théâtre de la Révolution  *romain-rolland*
+- s10-c11--mes-cahiers-rouges: Mes cahiers rouges  *maxime-vuillaume*
+- s12-c04--lettre-de-georges-guy-grand: Lettre de Georges Guy-Grand  *georges-guy-grand*
 - s12-c06--les-milliet-v-jours-heureux: Les Milliet. V. Jours heureux  *paul-milliet*
 - s12-c10--les-milliet: Les Milliet (VII — Adrien de Tucé, Cinq ans au Mexique)  *paul-milliet*
 - s12-c10--oeuvres-choisies-postface: Œuvres choisies (postface)  *charles-peguy*

@@ -11,6 +11,12 @@
       "titleFr": "La séparation au Sénat",
       "author": "raoul-allier",
       "isAvertissement": false
+    },
+    {
+      "slug": "cahiers-de-la-quinzaine",
+      "titleFr": "Cahiers de la Quinzaine",
+      "author": "charles-peguy",
+      "isAvertissement": false
     }
   ],
   "partOfWorks": [],

@@ -307,7 +307,7 @@ J'avais par hasard un peu de loisir, et nous convinmes
 J'appris que Zangwill est un des écrivains vivants les
 4 plus connus de l'Angleterre; qu'il est né à Londres, en
 
-1864, de pauvres parents juifs. Je lus ses livres. Je le vis
+1864, [p. 14] de pauvres parents juifs. Je lus ses livres. Je le vis
 lui-même. Je vis ses cheveux presque blancs: sa jeune
 face volontaire, immobile; ses fines mains inquiètes.
 
@@ -347,7 +347,7 @@ n'est-ce pas que j'expédie ça! — Faites entrer. ai
 — C'est bien difficile, lui dis-je, quand le gros député
 fut sorti, de causer ici un peu sérieusement avec toi.
 
-Donne-moi rendez-vous chez toi un soir, un après-midi.
+[p. 15] Donne-moi rendez-vous chez toi un soir, un après-midi.
 Que diable, tu as le droit de te reposer quelques
 nutes.
 
@@ -370,7 +370,7 @@ Et c'est moi qui suis obligé de lui écrire, pour lui
 rappeler cette heure de fièvre où il se souvint qu'il
 était Juif.
 
-Il y a toujours eu à Paris un certain nombre de Juifs
+[p. 16] Il y a toujours eu à Paris un certain nombre de Juifs
 pauvres, des ouvriers et des artisans juifs. Ils habitent
 de préférence le quatrième et le onzième arrondissements, mais ils sont noyés dans une importante population française. Depuis les pogromes, leur nombre
 
@@ -397,7 +397,7 @@ bien portants, les plus pauvres sont rembarqués. Ils
 reviennent, pénètrent par les ports où la police est le
 moins vigilante, et vont se perdre dans ces immenses
 
-fourmilières qui les attirent. À New-York, ils sont
+[p. 17] fourmilières qui les attirent. À New-York, ils sont
 750.000, dont 400.000 groupés sur un mille carré; à
 
 Londres, dans Whitechapel et les quartiers environnants, plus de 115.000. Ces ghettos modernes sont « de
@@ -434,7 +434,7 @@ yiddish se parle dans presque tout l'univers, partout où
 
 . des Juifs sont réunis. Les Juifs assimilés ont toujours
 
-fait la guerre au yiddish, depuis l'heure où Moïse Mendelsohn l'abandonnaït et recommandait aux Juifs d'Allemagne de se servir de l'allemand littéraire. Cependant
+fait la guerre au yiddish, depuis l'heure où Moïse [p. 18] Mendelsohn l'abandonnaït et recommandait aux Juifs d'Allemagne de se servir de l'allemand littéraire. Cependant
 comme il est la langue d'un prolétariat de huit ou dix
 millions d'hommes, le yiddish n'est pas en décadence.
 Il s'est au contraire développé depuis que les émeutes Re.
@@ -462,7 +462,7 @@ livre sur l'écrivain Alexandre Weill (1) explique pour.
 (1) Robert Dreyfus: Alexandre Weil, ou le prophète du faubourg
 ù Saint-Honoré. Cahiers de la Quinzaine, 8, rue de la Sorbonne. Es
 
-à quoi jusqu'à présent il n'y a pas eu de littérature judéofrançaise. « Les Juifs de France sont à présent trop
+[p. 19] à quoi jusqu'à présent il n'y a pas eu de littérature judéofrançaise. « Les Juifs de France sont à présent trop
 identifiés à la Société française, trop pareils aux autres
 
 Français de tous les groupes et de toutes les provenances pour être tentés ou capables d'exprimer une
@@ -513,7 +513,7 @@ tout ce qui lui parle de lui-même.
 
 Dans la littérature européenne le Juif est presque
 
-toujours un type conventionnel. Quand il n'est pas …
+[p. 20] toujours un type conventionnel. Quand il n'est pas …
 Shylock, le traître, ou le boursier, il est Nathan le à.
 Sage de Lessing. Lorsque Georges Elliot composa
 Daniel Deronda, elle avait cessé d'observer les hommes, )
@@ -547,7 +547,7 @@ squares où les bonnes femmes assises devant leurs;
 portes « bavardent et tricotent comme si la mer venait
 
 écumer à leurs pieds ». (2) Il faut avoir grimpé les
-escaliers gluants des maisons ouvrières, visité les backrooms (1) où des lingères travaillent quatorze heures
+escaliers gluants des maisons ouvrières, visité les [p. 21] backrooms (1) où des lingères travaillent quatorze heures
 par jour; les taudis où des familles de sept personnes
 vivent sur une surface de seize mètres carrés; les
 sweat shops où un brouillard de poils vole, se glisse
@@ -575,7 +575,7 @@ dans les tonneaux où des concombres confits nagent
 dans leur saumure, ou goûtent, à même les barils
 amoncelés, les olives grasses et juteuses,.… sans plus de
 
-fausse honte que les écolières... Car c'est la nuit des
+[p. 22] fausse honte que les écolières... Car c'est la nuit des
 nuits. Ce soir elles peuvent rire, jeter bas toutes
 les barrières sociales: et, malgré l'éclat de leur haute à
 position qui éblouit le ghetto, causer du temps des
@@ -589,7 +589,7 @@ don indestructible pour le pittoresque. » (2):
 (1) Cest-àa-dire: des temps où, quand on parlait d'un mort, on
 disait Olos Hasholom (paix soit sur lui); du bon vieux temps.
 
-Les Enfants du Ghetto
+[p. 23] Les Enfants du Ghetto
 
 LE Le pittoresque du ghetto, le mouvement, le grouillement de ces Orientaux, résistant d'abord, puis s'assimilant aux mœurs de l'Occident, voilà ce que s'amuse à
 
@@ -611,7 +611,7 @@ les langues, « s'imaginant qu'ils font partie du sol qu'ils
 Juifs immigrés comme des étrangers mais malgré
 leur diversité de types et de caractères, si semblables
 
-au fond, si éprouvés, si épurés et faits d'une matière
+[p. 24] au fond, si éprouvés, si épurés et faits d'une matière
 si durable que pareils au cèdre du Liban « ils conservent les autres matières et arrêtent la putréfaction ». (1)
 
 Mais le pittoresque ne conduit pas très loin. Dans les
@@ -643,7 +643,7 @@ politiciens, un peuple, non pas une plèbe, « soumis à
 régime alimentaire a été réglé par la religion Israël,
 ; produit « d'une expérience sociale réussie ». (2)
 
-Toute Juive a rêvé qu'elle mettrait au monde un
+[p. 25] Toute Juive a rêvé qu'elle mettrait au monde un
 
 docteur de la Loi. A six ans, tout enfant juif apprenait
 
@@ -699,7 +699,7 @@ pensée.
 Il raconte la vie de ces rêveurs du ghetto, fourreurs,
 fruitiers, employés, colporteurs, revendeurs, dans la
 
-: chambre desquels il y a toujours un livre; savetiers
+: [p. 26] chambre desquels il y a toujours un livre; savetiers
 qui, battant la semelle, lissant des coutures avec un fer
 chaud, discutent passionnément sur l'origine du monde
 ê et le miracle, opposent ou concilient l'Évolution et la
@@ -732,7 +732,7 @@ orientale, à une Réhecca en miniature allant au puits ».
 Elle rêve, comme tous les pauvres gens, du jour où le
 travail, la chance lui apporteront une vie moins hale-
 
-. tante, moins incertaine, Mais, le plus souvent, ses rêves:
+. [p. 27] tante, moins incertaine, Mais, le plus souvent, ses rêves:
 sont déçus: elle heurte la porte de son galetas et la
 _cruche pleine de bouillon tombe à terre, se casse. Le
 shilling qu'elle a économisé pour acheter le poisson:
@@ -762,7 +762,7 @@ plus de force, elle comprenait qu'elle était une Anglaise.
 - Elle était bien plus fière de Nelson et de Wellington que de
 .… Judas Macchabée. Elle se réjouissait de découvrir... qu'Al-°
 
-fred le Grand avait été le plus sage de tous les Rois, que les
+[p. 28] fred le Grand avait été le plus sage de tous les Rois, que les
 Anglais sont maîtres de toute la terre et ont planté des
 colonies dans les quatre coins du monde, que la langue
 anglaise est la plus noble des langues et que les hommes
@@ -794,7 +794,7 @@ absolument sans le sou ».
 Dans le salon des Goldsmith, Esther Ansell rencontre à
 Raphaël Léon. Les philanthropes sont obligés parfois
 
-d'aller dans de singuliers milieux. Raphaël Léon est un
+[p. 29] d'aller dans de singuliers milieux. Raphaël Léon est un
 de ces dreamers, un de ces rêveurs qu'Israël Zangwill
 aime et raille doucement, un de ces pauvres, braves,
 
@@ -828,7 +828,7 @@ une réalité joyeuse et sacrée, pleine de possibilités
 à plaisirs ». Raphaël presque aussitôt aime la brune jeune
 È fille; mais elle, qui sent croître le sentiment de sa
 
-dépendance envers un milieu qu'elle n'estime plus, veut de.
+[p. 30] dépendance envers un milieu qu'elle n'estime plus, veut de.
 reconquérir sa liberté en gagnant elle-même sa vie. Un
 NE matin, de bonne heure, quand tout le monde est encore
 endormi, elle quitte la somptueuse maison des Gold- Re)
@@ -864,7 +864,7 @@ TA enfoncés et en jupons crottés. Mais peu à peu, au fur et à
 : mesure qu'elle avançait elle comprenait que malgré les eee
 bâtisseurs de maisons modèles pour ouvriers, la szène, dans Ecus 30 FÉES
 
-se ses parties essentielles, n'avait pas changé. Aucune trace
+[p. 31] se ses parties essentielles, n'avait pas changé. Aucune trace
 à d'amélioration, à Wentworth Street, étroite et bruyante
 2 rue-marché, où des files de charrettes bordaïent la chaussée
 Le empestée, exactement comme autrefois et où Esther mars chaït sur de la boue, des épluchures et des enfants. Des
@@ -921,7 +921,7 @@ Le Emmanuel, et en avait bariolé les murs avec des affiches
 
 illustrées et morales. Là des cabines pour une personne
 
-ne coûtaient pas plus de quatre pence la nuit. A la vue des
+[p. 32] ne coûtaient pas plus de quatre pence la nuit. A la vue des
 journaux pendus à la fenêtre d'un bureau de tabac Esther
 comprit que le nombre des personnes sachant lire avait
 augmenté, car il y avait là des feuilles importées de New-
@@ -963,7 +963,7 @@ vapeurs qui formaient l'arrière-fond de son être, un écran
 toujours sombre derrière les couleurs irisées des émotions
 joyeuses. Qu'avait-elle de commun avee ce dénüment?
 
-Quoi? Tout. C'est avec cela que son âme avait d'imperceptibles affinités, non avec la gloire du soleil, de la mer et de
+[p. 33] Quoi? Tout. C'est avec cela que son âme avait d'imperceptibles affinités, non avec la gloire du soleil, de la mer et de
 la forêt, les palmes et les temples du Sud. (1)
 Trouvant une joie mélancolique et raffinée à se torturer elle-même, elle laisse échapper et repousse toutes
 les chances qui s'offrent de nouveau, car le bonheur,
@@ -980,7 +980,7 @@ Raphaël. Est-il sage d'épouser le sombre esprit du
 tenteront d'améliorer le sort de leurs misérables
 frères juifs.
 
-L'Humour Juif .
+[p. 34] L'Humour Juif .
 .
 
 Zangwill n'a pas regardé seulement la face grave du:
@@ -999,7 +999,7 @@ revient le soir, l'empêche d'en mourir. On peut s'ima- à
 giner l'Ecclésiaste comme une sorte de roi philanthrope
 pris d'une crise de désespoir, après une tournée dans
 
-les Slums de sa capitale. Mais il rentre dans son palais -
+[p. 35] les Slums de sa capitale. Mais il rentre dans son palais -
 oùil y a des femmes, des serviteurs et des parfums.
 "0 Le bourgeois philanthrope, lui, ne se résigne plus au
 ._ bonheur. Ayant bien diné il va les yeux baissés en
@@ -1028,7 +1028,7 @@ Erckmann-Chatrian.
 FANS Moïse Schuhl, Sentences du Talmud et du Midrasch, Paris,
 Imprimerie Nationale, 1858.
 
-des nations. Enseignant moins une religion qu'une
+[p. 36] des nations. Enseignant moins une religion qu'une
 sagesse ils ont habitué leur peuple à accepter « l'inévitable avec bonne humeur ». (1)
 
 Ainsi entraîné, le Juif ne répond pas aux « coups:
@@ -1062,7 +1062,7 @@ Et le docteur Ebenezer, disait-il, qu'en pensezvous? — C'est un très honnête
 
 Mais..., connaissez-vous l'histoire de ce Polak à qui
 
-l'on demandait des nouvelles de sa fille? Ma fille, dit-il,
+[p. 37] l'on demandait des nouvelles de sa fille? Ma fille, dit-il,
 a épousé un homme quine sait pas jouer aux cartes. —
 Quelle chance vous avez! — C'est ce qui vous trompe;
 car il ne peut s'empêcher d'y jouer.
@@ -1092,7 +1092,7 @@ mots, (2) répertoire énorme où puisent les rabbins,
 
 (1) Sentences et proverbes du Talmud et du Midrasch, op. cit.
 
-et les maîtres d'école, les Badchen dont c'est le métier de faire rire les convives aux repas de noces et
+[p. 38] et les maîtres d'école, les Badchen dont c'est le métier de faire rire les convives aux repas de noces et
 les Schnorrer dont les bouffonneries amusent l'hôte
 pieux qui, pour obéir à la Loi, a toujours un pauvre
 sa table la veille du Sabbat.
@@ -1123,7 +1123,7 @@ Sentences du Talmud, op. cit.
 
 ISRAËL
 
-C'est comme s'il disait à son corps: tu n'es pas très
+[p. 39] C'est comme s'il disait à son corps: tu n'es pas très
 joli, tu es grêle et gauche; à ses bras: vous êtes
 remuants; à ses mains: vous êtes des touche-à-tout; à
 son cœur même: tu n'es pas toujours chevaleresque; je
@@ -1148,7 +1148,7 @@ cheveux juifs, les manières juives. Ces Juifs-là ont dési-
 de s'efforcer de rester eux-mêmes et bien à part, ils
 ï s'adaptent, se fondent, se conforment, et diminuent en
 E. Votre antésémilisme m'était connu, votre antisémitisme m'est
-: tout neuf. S. Freud. Der Wilz und seine Beziehung zum Unbewussquelque sorte par leur fait cette diversité des êtres
+: tout neuf. S. Freud. Der Wilz und seine Beziehung zum [p. 40] Unbewussquelque sorte par leur fait cette diversité des êtres
 qui est une bénédiction de la nature. Cette espèce de
 Juifs ont peur sans cesse qu'un malotru ne leur reproche
 leur Judaïsme. Ils prennent les devants et se dépêchent
@@ -1177,7 +1177,7 @@ visage immobile et l'audace tranquille du philosophe. (1)
 Mais voici un conte d'Alsace. Un colporteur, qui n'a
 io) H. Heine, De l'Allemagne, pages 89-90, édition Renduel, Paris,
 
-pas gagné un sou dans sa semaine veut cependant être
+[p. 41] pas gagné un sou dans sa semaine veut cependant être
 rentré chez lui à Colmar pour le Sabbat. Il réussit à se
 glisser sur le quai et prend le train. En route le contrôleur lui demande son billet. — Je n'ai pas de billet, dit
 le Juif. — Alors, paye, dit le contrôleur. — Je n'ai pas
@@ -1207,7 +1207,7 @@ l'enfantement. Dans la rue, devant la porte du petit
 à hôtel, les deux amis se rencontrent. — Monte, dit le
 premier, moi je ne pourrais voir Ça; tu me raconteras
 
-comment s'est passé. Et il fait les cent pas sur le à
+[p. 42] comment s'est passé. Et il fait les cent pas sur le à
 trottoir. Enfin son ami redescend: Comment va l'en "8
 fant? — L'enfant, il n'y a pas un enfant, il y a deux
 enfants. — Deux enfants? Très bien, très bien; alors
@@ -1234,7 +1234,7 @@ stupide et méchante. —. Ce n'est pas la belle-mère, à
 c'est la fille que vous épousez. — Mais elle n'est plus
 Alexandre Weill, Sagesse et fleurs d'esprit des rabbins, page ne
 
-jeune, et pas beaucoup plus belle: — Qu'importe! Elle
+[p. 43] jeune, et pas beaucoup plus belle: — Qu'importe! Elle
 ne vous en sera que plus fidèle. — Elle n'a pas beau-
 é coup d'argent. — Qui vous a parlé d'argent? Est-ce de
 
@@ -1267,7 +1267,7 @@ l'esprit de repartie sur la place du marché. L'un d'eux,
 à marchand de chevaux, examinait un cheval de selle.
 IL est si rapide, lui dit le propriétaire de la bête, que si
 
-vous montez dessus à quatre heures du matin vous
+[p. 44] vous montez dessus à quatre heures du matin vous
 serez à six heures et demie à Strasbourg. — Qu'est-ce
 que vous voulez que je fasse à Strasbourg à six heures
 et demie ?
@@ -1305,7 +1305,7 @@ Freud, et en particulier une version allemande de l'histoire ci-dessus. à
 
 Henri Heine,
 
-quent de la blague juive. Zangwill a recueilli un grand
+[p. 45] quent de la blague juive. Zangwill a recueilli un grand
 nombre de contes, de sorte que certains morceaux de
 ses œuvres sont une sorte de folk-lore juif, et que
 certains de ses personnages font penser à ces « Minnesinger du Moyen âge payant l'hospitalité qu'ils reçoivent
@@ -1330,7 +1330,7 @@ On dit au talmudiste: Vous devez la dime dès que
 si la cour est ouverte, et que les voisins puissent vous
 et suiv.
 
-à voir les manger. — Et si la cour est ouverte dans une Eu.
+[p. 46] à voir les manger. — Et si la cour est ouverte dans une Eu.
 partie et couverte dans une autre? — La partie cou- +5:
 verte sera considérée comme la maison. — Mais si je
 mange mes figues sur le pas de la porte? (1)
@@ -1360,7 +1360,7 @@ Zangwill il est très difficile de donner des exemples
 . (1) Talmud de Jérusalem. Traduction Moïse Schwab, tome III,
 page 155. Maisonneuve, éditeur, Paris, 1879. SES
 
-purs; car, même dans ses Essais, /où il discute à la manière juive sur des sujets non juifs, tous les éléments
+[p. 47] purs; car, même dans ses Essais, /où il discute à la manière juive sur des sujets non juifs, tous les éléments
 sont mêlés entre eux et brassés avec un fond d'humour
 anglo-saxon et germanique. (1) Mais c'est de leur pâte
 que sont pétris les personnages des romans, des contes,
@@ -1387,7 +1387,7 @@ idées parce qu'elles étaient siennes et en lui-même à cause
 de ses idées. Il lui semblait parfois que sa taille grandissait,
 jusqu'à ce que sa tête touchàt le soleil, mais c'était surtout
 
-après boire, et son cerveau gardait de ce contact une per-;
+[p. 48] après boire, et son cerveau gardait de ce contact une per-;
 flamme.
 Pinchas envoie ses ouvrages aux Juifs riches qui,
 pour se débarrasser de lui, lui donnent, en retour, quelques shillings. Mais il accepte de toutes mains et porte
@@ -1419,7 +1419,7 @@ Pinchas, dit la Rabbine?:
 — Qui, qui, balbutia Melchitzedec? qui d'autre que moi?
 — Mais vous dites que vous êtes un pauvre diable.
 
-— Vrai comme la loi de Moïse! Mais j'ai écrit des articles
+[p. 49] — Vrai comme la loi de Moïse! Mais j'ai écrit des articles
 pour les journaux yiddish. Ils courent après moi. Il n'y a
 pas dans leur rédaction un seul homme qui sache trousser
 un article. Je n'en peux pas tirer d'argent, ma chère
@@ -1454,7 +1454,7 @@ réunions, dans les sociétés, dans les comités, où il
 sollicite avec une naïve et inlassable ambition un
 poste de président, de secrétaire, de trésorier, d'orateur.
 
-: On n'ose le mettre à la porte. On sait que seule la force
+: [p. 50] On n'ose le mettre à la porte. On sait que seule la force
 physique est capable de le faire sortir; et ce n'est pas “5
 toujours sans danger, comme l'éprouva le Directeur du À
 Théâtre Juif de New-York qui, s'étant permis de trans- À
@@ -1485,7 +1485,7 @@ rayer un.
 l'index sur l'aile de son nez.
 (2) Ch. the Gh., 179. Je n'essaye pas de traduire l'accent judéoanglais qui augmente encore le comique du personnage.
 
-— Il le faut bien!
+[p. 51] — Il le faut bien!
 
 — Vous déchirez mon cœur en deux. Je vous aime comme
 un frère ou presque comme une femme. Rien qu'un seul
@@ -1541,7 +1541,7 @@ Le poète s'élança et baisa l'ourlet du veston de Wolf.
 — Oh! vous êtes un grand homme, dit-il! puis il sortit
 3 fermant la porte doucement.
 
-L'impossibilité d'être satisfaits, voilà la caractéristique de la plupart des héros de Zangwill. Des natures
+[p. 52] L'impossibilité d'être satisfaits, voilà la caractéristique de la plupart des héros de Zangwill. Des natures
 si fines que le monde, dont la main est parfois un peu
 rude, les met sans cesse à vif; des rêveurs certes, mais
 si lucides qu'ils n'espèrent presque rien des hommes.
@@ -1559,7 +1559,7 @@ dilettantes, « les tisseurs de nuages, les jongleurs de
 mots et, misérable au milieu des jouissances, c'est
 lui qui va vers la mort. Quant à Dieu lui-même, le tout
 
-puissant Créateur, il ne peut rien pour le désespéré qui
+[p. 53] puissant Créateur, il ne peut rien pour le désespéré qui
 s'abandonne à lui. S'il agit, Dieu n'agit qu'au travers
 de l'homme. Le progrès est peut-être une illusion. Mais
 les races qui ont cessé de rêver cette illusion tombent
@@ -1583,7 +1583,7 @@ quelques jours de soleil, un peu de repos, une petite réussite, et il comprendr
 plaisir qui soit donnée à sa nature passionnée: dépenser son enthousiasme; que ce qui importe ce n'est pas
 les « résultats, mais l'action elle-même ». (3) Car il
 
-appartient à cette race incapable de désespoir, à cette FFE
+[p. 54] appartient à cette race incapable de désespoir, à cette FFE
 race si active, si vivante, qu'il lui est impossible d'imaginer que ses morts eux-mêmes cesseront d'agir un
 jour. « Il ne faut pas envisager le monde futur comme:
 un lieu de repos, a dit un de ses sages. Là même, l'acti-;
@@ -1613,7 +1613,7 @@ de la fraternité universelle. Les Russes commencèrent
 (1) Moëd Quaton, cité dans Des Ailes à la Terre, publication de
 l'Union libérale Israélite, Paris, rue Copernic,
 
-inventé pour eux une condition inférieure à celle de
+[p. 55] inventé pour eux une condition inférieure à celle de
 citoyen, celle de sujet tenu aux charges, ne jouissant
 .pas des droits. (1) Vienne élisait une municipalité
 antisémite. En France, paraissaient les pamphlets de
@@ -1644,7 +1644,7 @@ Et puis au fur et à mesure que les événements se déroulaient, que les expuls
 Tharaud, Bar-Cochebas. Cahiers de la Quinzaine, février 1902 et
 février 1907.
 
-pitaient, il essaya de remuer la conscience juive en lui:
+[p. 56] pitaient, il essaya de remuer la conscience juive en lui:
 parlant des pogromes. Aux Juifs lâches, il conta l'histoire des héros juifs,
 
 Il leur dit comment l'autorité russe, quand elle a
@@ -1670,7 +1670,7 @@ bouteille de sang par le vin aromatique de la Consécration, s'avance droit dans
 son châle bordé d'une bande d'argent. Un soldat doit
 savoir ce que c'est que du sang, dit-il avec tranquillité. — L'officier flaira le goulot débouché de la bouteille et sa face se détendit dans un faible sourire. Un
 
-soldat connaît l'odeur du vin aussi, dit-il; et, sautant
+[p. 57] soldat connaît l'odeur du vin aussi, dit-il; et, sautant
 en selle, il ordonna la retraite. (1)
 
 Samooborona (2) est l'histoire du pogrome lui-même.
@@ -1704,7 +1704,7 @@ d'un Vrai Russe. Bourgeois, tonna-t-il, je veux vous
 André Spire ne.
 ,
 
-sauver malgré vous-mêmes!... Au même instant la porte à
+[p. 58] sauver malgré vous-mêmes!... Au même instant la porte à
 s'entr'ouvre. Ils sont pris de panique; jettent David
 sur le lit, l'y maintiennent solidement. Mais ce n'est pas
 la police qui entre, c'est simplement Ezéchiel Leven, un
@@ -1741,7 +1741,7 @@ offrit à David de se cacher dans une cave. Mais il préféra monter sur un toit
 
 lunette, il pouvait surveiller les mouvements du cordon;
 
-d'investissement. Ses yeux ne quittaient pas une figure
+[p. 59] d'investissement. Ses yeux ne quittaient pas une figure
 qu'il avait découverte parmi les canons. « C'était
 Ezéchiel Leven, son ancien lieutenant, avec lequel il
 avait rêvé d'accomplir des actions dignes des Macchabées. Le nouveau conscrit, en uniforme d'artilleur,
@@ -1770,7 +1770,7 @@ et qui, au lieu d'ordonner à ses soldats d'arrêter les
 (1) Le Creuset, drame joué pour la première fois le 5 octobre 1908
 : sur la scène de Columbia Theatre à Washington.
 
-émeutiers, leur commandait de tirer sur les femmes,
+[p. 60] émeutiers, leur commandait de tirer sur les femmes,
 sur les enfants qui échappaient au massacre. Soudain,
 il reconnaît que le père de Vera est ce chef d'assassins
 qui a tué sa mère, sa sœur, tous les siens. Alors Vera
@@ -1802,7 +1802,7 @@ glisse entre nous.
 Sans se troubler attire la face de Dayid vers ses lèvres.
 Embrassez-moi, David.
 
-Je sentirais le sang sur vos lèvres.
+[p. 61] Je sentirais le sang sur vos lèvres.
 Mon amour l'effacera.
 Amour, amour chrétien. Pour cela, j'ai quitté les miens,
 assombri le foyer qui m'avait recueilli, Il y avait pourtant
@@ -1827,7 +1827,7 @@ qu'elle fasse pour venger son père tué par son amant.
 Crains-tu si peu le blâme et si peu les faux bruits?.…
 Il y va de ma gloire, il faut que je me venge.
 
-David et Vera ne s'occupent pas de ce que pensent FER à
+[p. 62] David et Vera ne s'occupent pas de ce que pensent FER à
 d'eux quelques gens bien élevés. Leurs sentiments SE
 sont de l'élite, mais eux sont peuple de préférence ou pes
 d'origine. D'âme noble, cultivés. Maïs spontanés, passionnés, intuitifs, détraqués si l'on veut, détraqués
@@ -1853,7 +1853,7 @@ plus loin (1) une de ces scènes trop longue pour être reproduite ici: David vi
 Vera Revendal l'aime. Mendel Quixano le blâme de
 vouloir épouser une chrétienne. David quittera donc
 
-à la maison. À ce moment Frau Quixano, qui célèbre
+[p. 63] à la maison. À ce moment Frau Quixano, qui célèbre
 Pourim, le carnaval juif, dans la cuisine, entre en riant
 avec Kathleen la servante irlandaise, se met un faux
 À nez, en pose un de force sur la face de Mendel, et oblige
@@ -1884,7 +1884,7 @@ ce qui n'est que retour vers la chiennerie. Mais l'œuvre:
 
 a n'a pas plus imité Ibsen qu'il n'a singé Shakespeare.
 
-Une œuvre d'art, des mots, des sons, enseigner les
+[p. 64] Une œuvre d'art, des mots, des sons, enseigner les
 hommes, émouvoir les hommes, chose vaine! Quelques
 êtres d'élite sont atteints dans la profondeur de leur
 sensibilité; mais ils n'avaient pas besoin de notre voix.
@@ -1901,7 +1901,7 @@ lettres ne suffit pas à l'écrivain juif. Cette action qui
 s'exerce sans danger dans le cabinet de travail donne
 une gloire impure. Comme ses héros, Zangwill a toujours eu la nostalgie de l'action vraie. Il ne se contente pas de pousser des troupes en avant, il veut
 
-marcher devant elles, pour les conduire vers ce but terrestre: une réalité idéalisée. Depuis cinq ans, Zangwill;
+[p. 65] marcher devant elles, pour les conduire vers ce but terrestre: une réalité idéalisée. Depuis cinq ans, Zangwill;
 est devenu une sorte de leader juif, le Juge moderne
 que désirait Israël.
 
@@ -1933,7 +1933,7 @@ choisir Jérusalem, « centre de pèlerinage des trois
 grandes religions, la cité la moins sainte sous le soleil,
 où des quantités effroyables de misérables agonisent
 
-dans des ruelles à pic, pleines de détritus (r) la Pa-
+[p. 66] dans des ruelles à pic, pleines de détritus (r) la Pa-
 lestine, ce pays dévasté, où les peuples n'ont laissé que
 des pierres brûlantes et de la poussière, sous un amas de
 ! tombeaux et d'excréments. Mais d'esprit aussi détaché
@@ -1961,7 +1961,7 @@ congrès déclara que le but du Sionisme ne pouvait
 être que la Palestine ou les pays limitrophes et refusa
 le territoire Est-Africain.
 
-De Russie des centaines de lettres arrivèrent pour
+[p. 67] De Russie des centaines de lettres arrivèrent pour
 supplier les chefs du mouvement d'accepter l'offre
 anglaise :
 Les rues de Kieff sont pleines de lamentations; les cosa-
@@ -1993,7 +1993,7 @@ demandez-lui l'Ouganda... Il n'y a qu'un mot à dire et toute
 Organisation » (I. T. O.), et, trois semaines après le
 refus du congrès sioniste, se déclara prêt à accepter le.
 territoire Est-Africain. Malheureusement, le GouverRe nement anglais en avait déjà disposé. Depuis lors
-Zangwil dirige l'Ito. Il négocie, voyage, fait des conférences, des discours, écrit des pamphlets, des manifestes, échange une énorme correspondance, intervient
+Zangwil dirige l'Ito. Il négocie, voyage, fait des [p. 68] conférences, des discours, écrit des pamphlets, des manifestes, échange une énorme correspondance, intervient
 devant la justice. Il a maintes fois développé le programme de lIto. Mais où nous trouvons ce programme
 exposé avec le plus de clarté et de grandeur c'est dans
 cinq discours prononcés, l'un devant la Court Chancery, le 9 avril 1908, à l'occasion d'un conflit entre sionistes et territorialistes, plaidoyer minutieux d'avocat
@@ -2017,7 +2017,7 @@ cinq millions par an: le budget d'un petit État.
 
 Dans la plupart des cas, cette émigration juive est
 une émigration d'expulsion. En route, les émigrants
-sont soumis à des vexations et à de mauvais traitements de la part d'employés inférieurs, d'agents d'émigration clandestine, des marins et des bas-officiers.
+sont soumis à des vexations et à de mauvais traitements de la part d'employés inférieurs, d'agents [p. 69] d'émigration clandestine, des marins et des bas-officiers.
 Les Compagnies de navigation ne veulent pas tenir
 compte de leurs habitudes religieuses qui leur commandent une nourriture spéciale. Au port d'arrivée, la
 
@@ -2051,7 +2051,7 @@ pas indispensable; elle n'est qu'un moyen pour une fin
 (1) Cette année même a été tenu à New-York un congrès où
 5.000 fermiers juifs étaient représentés.
 
-qui est l'autonomie. Cette autonomie est absolument
+[p. 70] qui est l'autonomie. Cette autonomie est absolument
 nécessaire. À quoi bon se donner le mal de peupler un
 pays neuf, si les colons n'ont pas le contrôle de leur
 administration? Quelle garantie ont-ils que demain des
@@ -2080,7 +2080,7 @@ quand ils pourraient émigrer en terre juive prouvera #2
 leur patriotisme. D'autre part leur situation mondaine
 est bien plus compromise par l'existence d'abattoirs et à
 
-de cloaques, comme le Territoire russe et la Mellah
+[p. 71] de cloaques, comme le Territoire russe et la Mellah
 marocaine, que par un État juif prospère. S'imaginent_ ils que leurs amis chrétiens reviennent avec beaucoup
 de respect pour les Juifs, du Maroc où le proverbe dit;
 que tout Arabe peut tuer sept Juifs, et où des créatures
@@ -2109,7 +2109,7 @@ commission géographique, (1) l'Ito en a retenu deux
 à (1) Composée entre autres membres de M. Oscar S. Strauss,
 ê ambassadeur des Etats-Unis en Turquie, et de lord Rothschild,
 
-assez rapprochés de la Palestine pour attirer les masses
+[p. 72] assez rapprochés de la Palestine pour attirer les masses
 juives toujours tendues vers Jérusalem. Le premier
 était la Cyrénaïque. Son climat, ses côtes, ses paysages,
 passaient pour si beaux dans l'antiquité que la légende
@@ -2140,7 +2140,7 @@ publics. Mais les capitaux et les hommes leur font
 défaut. L'occasion est propice pour les Juifs de passer
 avec la Turquie un contrat, et de lui fournir les capitaux,
 
-le travail et la population nécessaires. Ahmed Riza Bey,
+[p. 73] le travail et la population nécessaires. Ahmed Riza Bey,
 président de la Chambre des Députés Ottomane les:
 invités. (1) Il ne reste plus ‘qu'à déterminer à quelles
 conditions et sous quelles garanties les Juifs accepteront; quelle sera celle des trois grandes organisations
@@ -2172,7 +2172,7 @@ juifs, pouvant en cas de danger se grouper pour la
 Grand Rabbin de Turquie dans 1! Corriere Israelitico de Trieste,
 numéro du 30 avril 1909.
 
-Self defence, et disposant d'une certaine puissance électorale, auront une vie respectée. -
+[p. 74] Self defence, et disposant d'une certaine puissance électorale, auront une vie respectée. -
 
 Malgré toutes sortes de difficultés de la part du Gouvernement russe, et les railleries de la presse sioniste,
 l'Ito put faire partir un premier groupe d'émigrants le
@@ -2200,7 +2200,7 @@ aussi bien que des vertus. Nos vertus ne sont comptées
 qu'à chacun de nous. Nos vices sont imputés à toute
 notre race. On nous reprochaïit jadis la crasse de nos
 
-pauvres. Maintenant c'est le bien-être de nos riches.
+[p. 75] pauvres. Maintenant c'est le bien-être de nos riches.
 Leurs automobiles jettent sur les passants une boue
 plus gluante que les automobiles chrétiennes. Demain
 leurs dirigeables ou leurs aéroplanes jetteront sur les
@@ -2231,7 +2231,7 @@ l'Opéra, sont acceptables, en somme, dans les languissantes
 heures de la paix. Mais quand nous sommes sur le pied de
 (1) Discours du 7 décembre 1907.
 
-guerre, quand l'agonie de notre peuple crie à nos oreilles,
+[p. 76] guerre, quand l'agonie de notre peuple crie à nos oreilles,
 depuis les abattoirs russes jusqu'aux Mellahs du Maroe, et
 de la Hara de Tunis aux villages dévastés de Roumanie,
 alors je dis que si nos classes supérieures ne s'arrêtent pas
@@ -2271,7 +2271,7 @@ venue d'entendre la réponse, que le ciel, depuis des siècles,
 nous envoie au milieu du tonnerre et des éclairs: Pour
 combien de temps encore? Pour combien de temps??
 
-L'action n'a donc pas appauvri le talent de Zangwill.
+[p. 77] L'action n'a donc pas appauvri le talent de Zangwill.
 Le plein jour ne l'aveugle pas, comme certains hommes
 ; de lettres que les grands cris du peuple ont attirés un
 jour hors de leur bibliothèque, et qui, après avoir heurté
@@ -2297,7 +2297,7 @@ est comique, drôle, amusant, farceur, cocasse. Ce n'est
 pas un ironiste. L'ironiste Français semble lever ses
 à épaules lassées et dire: rien ne sert à rien, sourions.
 
-Le Juif dit aussi: rien ne sert à rien. Mais, au fond de
+[p. 78] Le Juif dit aussi: rien ne sert à rien. Mais, au fond de
 lui, il pense: Qui sait? tout est possible! essayons!
 Zangwill essaye de régénérer son peuple. Il ne veut
 plus d'un Israël qui se glisse dans les nations, s'y fait
@@ -2321,7 +2321,7 @@ si un ange s'était penché.
 (2) Selon l'habitude anglaise le texte original contient de nombreuses indications d'attitudes scéniques. Je n'ai traduit que les
 plus indispensables. — A.
 
-Est-ce bien vrai? Ce n'est pas quelque stupide farce de
+[p. 80] Est-ce bien vrai? Ce n'est pas quelque stupide farce de
 Vrai sacré comme le lever du soleil.
 Mais tu es Juif.
 Oui, et pensez un peu? Elle est née pour mépriser les
@@ -2341,7 +2341,7 @@ les rêves et les sacrifices, les traditions et les superstitions,
 les jeûnes et les fêtes, les choses nobles et les choses
 sordides, tout cela doit aller au Creuset.
 
-Le Juif a passé mille fois par l'épreuve du feu, il s'y est
+[p. 81] Le Juif a passé mille fois par l'épreuve du feu, il s'y est
 seulement trempé et recuit.
 Feux de haine, non feux d'amour. C'est cela qui fond tout.
 C'est ce que je vois.
@@ -2365,7 +2365,7 @@ lui. Vers cette face de boucher dirigeant le massacre; vers
 ces? -
 Chut! calme-toi.
 
-Oui, je veux me calmer; mais comment puis-je me
+[p. 82] Oui, je veux me calmer; mais comment puis-je me
 calmer, sinon en oubliant tout ce cauchemar des religions
 et des races, en élevant mes mains, mes prières et ma
 musique vers la République de l'homme et le Royaume de
@@ -2388,7 +2388,7 @@ Pars donc. Je lui cacherai la vérité. Il faut qu'elle ne
 soupçonne rien. Sans cela elle te pleurerait comme si tu
 étais mort. .
 
-FRAU QUIXANO, du dehors, dans la cuisine
+[p. 83] FRAU QUIXANO, du dehors, dans la cuisine
 Un joyeux Pourim! La porte de la cuisine s'ouvre, Frau Quixano se
 précipite en scène tenant le violon et l'archet de David. Kathleen regarde
 ébahie par la porte entrebüäillée.

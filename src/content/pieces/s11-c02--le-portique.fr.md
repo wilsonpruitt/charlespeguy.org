@@ -147,7 +147,7 @@ Où survit invaincu tout l'orgueil d'une race.
 Ce livre est le jardin à la blanche terrasse
 Où je devise avec les Vivants et les Morts.
 
-ILLAGE blanc, que baise l'aube printanière,
+[p. 19] ILLAGE blanc, que baise l'aube printanière,
 Sur qui les soirs pieux jettent un clair manteau
 D''étoiles, doux village assis sur le coteau
 Que parent la pivoine et la rose trémière;
@@ -163,7 +163,7 @@ C'étaient de simples hobereaux, sans renommée,
 Et plantèrent aussi l'arbre de Liberté.
 
 le portique
-A un Ancétre
+[p. 20] A un Ancétre
 Contre l'invasion, la rapine et le dol,
 Contre la race brune, étrangère et retorse,
 Refusant d'incliner et le cœur et le torse
@@ -179,7 +179,7 @@ Apprends-moi la fierté, dans un siècle d'affaires,
 De souffrir sans espoir et d'agir sans salaire
 Pour l'amour seul du Juste et la splendeur du Vrai!
 
-A mon Père
+[p. 21] A mon Père
 Nul cœur ne fut plus simple et plus pur que le tien.
 Tu marchais, ignorant du mal, vers la lumière,
 Et tu fis, quarante ans, ta tâche coutumière,
@@ -195,7 +195,7 @@ La Mort vint te surprendre au milieu de ta route,
 Sans te faire souffrir, sans L'aflliger d'un doute.
 Et ton front s'inclina lumineux, dans le soir.
 
-le portique
+[p. 22] le portique
 Logis de granit brut, et d'ardoise, et de lierre,
 Dont le seuil par le pas des aïeux fut creusé,
 Logis que le soleil et la pluie ont baisé,
@@ -211,7 +211,7 @@ Logis dont la charpente est de chêne noueux,
 Propice tour à tour à nos deuils, à nos fêtes,
 Humble comme un vieillard, sacré comme un prophète!
 
-PESTE ETRE
+[p. 23] PESTE ETRE
 
 Je n'ai pas négligé vos humbles dieux agrestes,
 Horizons nus, sol gris par le chaume attristé,
@@ -236,7 +236,7 @@ Où pend l'aile des moulins à vent vermoulus,
 Je te dois mes plus purs trésors: le goût du songe,
 Le silence, et l'amour de ceux qui nefsont plus.
 
-le portique;
+[p. 24] le portique;
 Avant Rome et la Gaule historique, des races
 Douteuses et sans nom, qui connaissaient le feu,
 Domptaient l'auroch, taillaient le silex, et, par jeu,
@@ -252,7 +252,7 @@ Là, dormit notre ancêtre obscur, le chasseur blond,
 Et son ombre, vers les forêts, par ce trou rond,
 Sans doute, s'évadait parfois, quand le soir tombe,
 
-Des bagues, des colliers d'étain, des poteries,
+[p. 25] Des bagues, des colliers d'étain, des poteries,
 Et la double framée, arme du chef Gaulois,
 Voilà ce que la bêche a heurté, près du bois
 De frênes dont l'ombrage atteint la métairie.
@@ -267,7 +267,7 @@ Pour nous, l'amour de l'homme est plus loin de sa bouche.
 Nul aujourd'hui ne pourrait plus, quand il se couche,
 Emporter avec lui ce qu'au monde il aima.
 
-le portique
+[p. 26] le portique
 Près de l'humble cité qu'entourent des jardins,
 Après des mois obscurs de fouilles souterraines,
 On a presque exhumé la gigantesque arène:
@@ -283,7 +283,7 @@ D'une amoureuse illustre ou d'un mime défunt;
 l'on pleura de voir disparaître Antigone
 Sur la pente où ces lys exhalent leur parfum.
 
-Le petit port de pêche abrite des colères
+[p. 27] Le petit port de pêche abrite des colères
 De la houle marine et du fleuve profond
 Les bateaux blancs et noirs des pilotes qui vont
 Guider les bricks parmi les récifs séculaires.
@@ -299,7 +299,7 @@ Des âmes, à travers les écueils du passé,
 Vers le plein ciel du large où souflle un vent glacé! y
 
 : le portique
-Les Grottes de Méchez
+[p. 28] Les Grottes de Méchez
 : Le fleuve jaune coule au ras des grottes blanches
 Où naguère, proscrits du Roi, les parpaillots
 Tinrent leur culte, paysans ou matelots
@@ -315,7 +315,7 @@ Prie en latin ou bien en français, à sa guise.
 L'ouvrier seul, dans notre monde finissant,
 Sait aujourd'hui, pour une idée, offrir son sang.
 
-L'Abbaye de Landévennec
+[p. 29] L'Abbaye de Landévennec
 L'abbaye est croulante au bord du golfe bleu.
 Mais une main pieuse, avec des feuilles vives,
 Simula les arceaux, les voûtes, les ogives;
@@ -331,7 +331,7 @@ Car le gai cimetière inclinant ses verdures,
 Ses emblèmes, ses buis, jusque dans la mer pure,
 
 : le portique
-ï J'ai sortir du cloître gris les Nonnes blanches
+ï [p. 30] J'ai sortir du cloître gris les Nonnes blanches
 Quatre par quatre; elles chantaieut; l'antique chant
 Montait suave dans la pourpre du couchant;
 Elles croisaient leurs mains légères sous leurs manches.
@@ -346,7 +346,7 @@ Puis, en procession pâle, les Bernardines
 S'en allèrent, psalmodiant leur chant divin...
 Le chant se tut. Les monts pâlirent. La nuit vint...
 
-La Grande Chartreuse
+[p. 31] La Grande Chartreuse
 
 Vers quoi vins-tu? Pourquoi délaissas-tu le monde”?
 Ces mots sont inscrits là, sur le couloir de ronde
@@ -362,7 +362,7 @@ La grandeur de ces mots, sur quoi l'Ordre se fonde.
 É Nous leur devons beaucoup: le fleuve aux eaux profondes
 Est loin du glacier vierge et morne: il en sortit!
 
-le portique
+[p. 32] le portique
 : Port-Royal, pur vallon, où l'enfant Jean Racine
 Et l'infirme Pascal rêvèrent tour à tour,
 Paysage suave et mystique séjour
@@ -378,7 +378,7 @@ Chacun de nous, Les fils, qu'enserrent mille entraves,
 Reprend force en ces lieux solitaires et graves
 Où des cœurs de sa race ont su vivre et mourir.
 
-La Cité des Ombres
+[p. 33] La Cité des Ombres
 O Versailles, cité des rois, cité des ombres,
 Le temps en deuil pleure sans bruit sur tes décombres,
 Ton parc désert, ton château vide et ta forêt,
@@ -395,7 +395,7 @@ en gestes lents leurs mains exquises,
 Ï Dansent en chœur quelque pavane de Lulli!
 
 le portique
-Au Luxembourg, qu'une princesse dessina,
+[p. 34] Au Luxembourg, qu'une princesse dessina,
 Passent des museaux clairs et des masques macabres:
 Mimi Pinson minaude à tel porteur de sabre,
 Et ce jurisconsulte rogue entre au Sénat.
@@ -410,7 +410,7 @@ Et nargue, fête heureuse ondulant sous les arbres,
 Le Passé, Faune triste en sa gaine de marbre,
 Des grelots de son rêve, où tinte l'infini!
 
-Le Régiment
+[p. 35] Le Régiment
 
 Le Régiment, avec ses clairons, ses fanfares,
 Ses appels brefs par trente bouches de métal,
@@ -427,7 +427,7 @@ Ce n'est pas sans remords que nos cœurs sont transis,
 è L'Astre de notre Forcé, éblouissant naguère,
 Décliner lentement, dans la brume obseurci!
 
-n'irons plus au Bois, les roses sont coupées
+[p. 39] n'irons plus au Bois, les roses sont coupées
 Sur la pelouse rase à l'ombre du couvent
 Dont naguère nous fleurissions dans les cepées
 Nos fronts suaves, où soufllait le léger vent!
@@ -442,7 +442,7 @@ Seuls, nos chers souvenirs vont, sous la lune blonde,
 Renouer, elfes blancs, nos frémissantes rondes...
 Nous n'irons plus au Bois! nous n''irons plus au Bois!
 
-le portique
+[p. 40] le portique
 Nous avons trop aimé les roses maladives,
 Les roses sans parfum qu'on achète en hiver;
 Nous avons trop aimé les Passantes lascives,
@@ -458,7 +458,7 @@ Le soir vient, le four meurt aux vitres taciturnes,
 Nous sommes sans couronne en la chambre nocturne...
 Dieu ait pitié de nous! Dieu ait pitié de nous!
 
-Jeunes Filles, à vous toutes les Marguerites,
+[p. 41] Jeunes Filles, à vous toutes les Marguerites,
 O vous les Cendrillons, à vous les Béatrix,
 Qui, dans vos frais réduits fleuris de clématites,
 Rêvez de beaux tournois dont vos cœurs sont le prix,
@@ -473,7 +473,7 @@ Lorsque, parmi les grelots d'or des soirs de fête,
 Ils vous prennent la taille et vous grisent la tête
 D'un geste un peu plus tendre ou d'un mot dil trop bas.
 
-Calmes, d'un peu d'orgueil à peine compassées,- ENT
+[p. 42] Calmes, d'un peu d'orgueil à peine compassées,- ENT
 Parmi la fête des regards, à pas très lents, RASE
 ES Sous le frisson de soie et d'or des voiles blancs,
 - S'en vont ces déités d'un jour, les Fiancées. SRI
@@ -488,7 +488,7 @@ Etces Enfants d'hier encor ne savent pas De À
 a Que ces débris de fleurs qui craquent sous leurs pas
 Sont leurs illusions à tout jamais fauchées!
 
-Dante, le noir troupeau des amantes illustres
+[p. 43] Dante, le noir troupeau des amantes illustres
 Qu'emporte l'éternel tourbillon des damnés,
 Sans descendre aux enfers, je l'ai vu promener
 Dans la salle aux relents fétides et lacustres;
@@ -505,7 +505,7 @@ La luxure les tient, mouches d'or, dans ses toiles...
 L'une d'elles soudain m''accosta. Je m'enfuis.
 Dehors, au ciel d'hiver, scintillaient les étoiles.
 
-le portique
+[p. 44] le portique
 J'avais quinze ans, elle, seize ans. Elle était grande,
 
 Svelte, et pareille au tronc argenté du bouleau.
@@ -534,7 +534,7 @@ L'ombre en robe fanée et la morne figure
 
 De mon Premier Amour, qui ne souriait plus...
 
-D'après la Vita Nuova
+[p. 45] D'après la Vita Nuova
 Lorsque j'ai rencontré pour la première fois
 La Dame dont les yeux sont toute ma lumière,
 Sa robe était couleur de lys dans l'aube fière.
@@ -551,7 +551,7 @@ O Florence, j'ai fui ton beau fleuve et tes portes,
 : Et mon corps est errant comme les ombres mortes.
 
 le portique
-Odyssée : ;
+[p. 46] Odyssée : ;
 Jadis, j'appareillai sur la mer en délire
 Vers l'île d'émeraude et l'azur argenté
 Où, triste, noble et nue en sa captivité,
@@ -567,7 +567,7 @@ La Princesse captive et son île, des fables!
 Mais ce resplendissant mensonge, auquel jai cru,
 Jette encore en mon cœur des lueurs ineffables.
 
-L'Amour et la Mort
+[p. 47] L'Amour et la Mort
 L'Amour est ceint de myrte, et la Mort de cyprès.
 L'Amour folâtre rit à l''Aurore indulgente,
 La Mort penche son front dans le soir qui l'argente.
@@ -584,7 +584,7 @@ C'est le secret des eaux, de la terre et du vent,
 ; Car la terrible Mort devant l'Amour est nue.
 
 le portique
-La Mort de l'Amour
+[p. 48] La Mort de l'Amour
 : Qui que tu sois, Passant, ou prospère ou puni
 Par le sort, vierge, éphèbe, ou femme libertine,
 Entre, jette une fleur sur la bière enfantine
@@ -600,7 +600,7 @@ Les dieux mêlent toujours la joie à l''épouvante.
 Qui j'aimais? Laisse-moi le taire. Elle est vivante,
 Passant, mais notre amour est mort... Pleure sur lui!
 
-Passant, je fus heureuse et n'aimai qu'un seul homme.
+[p. 49] Passant, je fus heureuse et n'aimai qu'un seul homme.
 Artiste, il était faible, il a trahi sa foi.
 Mais il me revenait plus frémissant; et comme
 J'adorais sa musique, il en a fait pour moi.
@@ -615,7 +615,7 @@ Devant mon lit de mort lui vint son plus beau chant. » Vers d'autres est allé 
 Va — lui dire, Passant, que je ne suis pas triste.
 
 le portique:
-Départ à
+[p. 50] Départ à
 Encore un jour, un pauvre jour, et c'est fini!
 Le temps, pour l'astre bref, de terminer sa course,
 Nos lèvres, qui buvaient à la divine source,
@@ -631,7 +631,7 @@ Ah! faut-il que l'instinct le plus puissant nous leurre,
 Et qu'on quitte en pleurant la Volupté qui pleure,
 Sans lui baiser la bouche et lui prendre la main?
 
-Je me rappellerai toujours, femme au cœur tendre,
+[p. 51] Je me rappellerai toujours, femme au cœur tendre,
 Ce banc dans le chemin solitaire, à Neuilly. (S'ÉSnSe TEE
 È Le bois désert était par l'automne endeuilli,
 On voyait par instant une feuille descendre RE.
@@ -645,7 +645,7 @@ Je ne sais plus les mots qu'alors vous entendites. NAT
 Je sais que, nous étant levés, vous vous perdites, A. je à
 Chère Épaye, en l'océan triste de Paris! DR:
 
-le portique
+[p. 52] le portique
 
 Chanteur sacré, resplendissant de ton délire,
 Qui descendis, par le funèbre corridor,
@@ -662,7 +662,7 @@ La mort n'est pas toujours la suprême détresse;
 J'adore une Vivante, et n'ai plus sa caresse...
 L'Erèbe n'est pas mieux défendu que son seuil!:
 
-La Chute
+[p. 53] La Chute
 
 Vous avez traversé le ciel clair de ma vie
 Comme une étoile d'or les soirs calmes d'été,
@@ -679,7 +679,7 @@ Vous tombâtes dans un lieu perdu, faible Archange...
 Là, depuis lors, s'élève un monolithe étrange,
 Un fragment d'astre mort, la carcasse d'un dieu!
 
-J'ai dit mon grand amour, comme on chante un cantique,
+[p. 54] J'ai dit mon grand amour, comme on chante un cantique,
 Sur le désert des eaux, sous le désert des cieux,
 Voyageur prisonnier d'un songe, insoucieux
 5: Du sourire éternel qui ridait l'Atlantique. Et
@@ -694,7 +694,7 @@ Mais ce soupir léger vers ton ombre de femme, RRULE
 ai O mon sublime Amour, demeurera vivant
 Tant que Dieu gardera le souci de deux âmes...
 
-Puisque tu m'as aimé, je suis sûr de la gloire.
+[p. 55] Puisque tu m'as aimé, je suis sûr de la gloire.
 Le monde est à celui qui s'empare d'un cœur.
 Parmi les malheureux c'est peu d'être un vainqueur;
 Avoir eu ton sourire est une autre victoire!
@@ -710,7 +710,7 @@ Puisque l'Amour fécond m'a béni sur le seuil...
 
 ; Et même dans la Mort je rirai d'allégresse!
 
-le portique
+[p. 56] le portique
 
 Tu es, à mon Amour, pareil aux dieux sauvages
 À qui plaisaient l'odeur du sang et du carnage,
@@ -727,7 +727,7 @@ Mais parfois, dans la Nuit expiatrice, en rêve,
 Je suis environné d'ombres qui se soulèvent...
 O mon Amour, tu as exigé bien des morts!
 
-Le Cheveu Blanc
+[p. 57] Le Cheveu Blanc
 
 Le léger cheveu blanc que sur ta chère tête
 Tu surpris ce matin, penchée à ton miroir,
@@ -744,7 +744,7 @@ Qui voit une âme vivre, il la trouve infinie.
 Je n'aurais pas goûté sans loi, ma sœur bénie,
 La douceur de vieillir sans crainte, au fil des jours.
 
-Les peintres primitifs encadraient les visages LAS
+[p. 58] Les peintres primitifs encadraient les visages LAS
 
 Des sites où s'était déroulé leur destin, Des SA
 
@@ -762,7 +762,7 @@ Elta vie est pareille aux purs sables dormants PARU:
 Oùse déplie, emblème exact des cœurs aimants FES
 Qui ne fleurissent qu'une fois, le lis des dunes, ne. LEE
 
-Tes aïeux ont quitté l'énergique Angleterre,
+[p. 59] Tes aïeux ont quitté l'énergique Angleterre,
 Puritains dédaigneux du siècle, pour fonder
 Sur un continent vierge et libre, un peuple austère;
 Ils sont partis, avec leur Dieu pour les guider.
@@ -777,7 +777,7 @@ Parfois pourtant, dans cette race, aux yeux des femmes,
 Quelque chose subsiste encore de leurs âmes.
 ; Je crois qu'en toi d'abord c'est elles que j'aimai.
 
-heureuse, soupir des artistes, Athènes,
+[p. 63] heureuse, soupir des artistes, Athènes,
 Où, sous un casque d'or, fulgurait la Raison,
 Où les dieux, qui protégeaient l'homme en sa maison,
 Chœur suave, peuplaient les montagnes lointaines,
@@ -792,7 +792,7 @@ Nous passons, l'œil baissé, sans avoir reconnu
 La déesse de gloire au front noble, au sein nu,
 Dans cette courtisane aux paupières rougies!
 
-le portique
+[p. 64] le portique
 ; Enfant qui veux servir l'Art sublime, sois chaste!
 Que ton lit soit de sangle, et ta porte d'airain,
 Garde sobre ta vie et ton rêve serein,
@@ -808,7 +808,7 @@ Qu'importe? Ris tout haut, si ta chair est blessée!
 Car la brève beauté des Vivantes, les dieux
 La rendront immortelle, Enfant, dans tes pensées.
 
-A Madame Segond-Weber. .
+[p. 65] A Madame Segond-Weber. .
 
 Nos drames sont pareils aux fantômes d''Homère
 A qui manquent la force et la chaleur du sang,:
@@ -826,7 +826,7 @@ Je vous offre, endormie en ces pages de livre,
 Madame, l'ombre en deuil qui sans vous ne peut vivre.
 
 le portique
-Ton âme est sans vigueur, terne, désabusée,
+[p. 66] Ton âme est sans vigueur, terne, désabusée,
 Dans la cité de pierre où manquent l'air et l'eau?
 Promène-la parmi le peuple des tableaux
 Dont le sourire luit aux vitres des musées.
@@ -841,7 +841,7 @@ Et quand tu rentreras, sous la pluie et le vent,
 Dans la ville de boue où rampent les vivants,
 Ton cœur sera tout parfumé de leur silence.
 
-Eau Forte
+[p. 67] Eau Forte
 
 L'Une est tombée au seuil de la route funèbre
 A genoux, mais le buste en révolte, et dressant
@@ -858,7 +858,7 @@ Et dans mon cœur aussi, plus d'un soir, je vous vois,
 Toi qui souris et Loi qui pleures et l'ignores,
 Faces de deuil et de clarté, Douleur et Foi!
 
-le portique
+[p. 68] le portique
 Jour après jour, pendant l'hiver, pendant l'été,
 Laissant fuir les saisons en ronde monotone,
 D'un geste d'amoureux qui délire et tâätonne
@@ -874,7 +874,7 @@ n'a plus qu'à graver un nom, mais, auprès d'elle,
 Lui, morne, et le cœur lourd d'un obstiné sanglot,
 Pleure sur l'œuvre faite et sur son rêve éclos..
 
-La Musique « La Musique et la Mer sont deux infinis tristes
+[p. 69] La Musique « La Musique et la Mer sont deux infinis tristes
 Où retentit l'obscure voix des éléments;
 Le sanglot minéral qui vibre aux instruments
 S'appareille au frisson des ondes d'améthyste;
@@ -888,7 +888,7 @@ Se pare des trésors que tes houles apportent,
 Coquilles d'or, lichens argentés, algues mortes,
 Arrachés par le rythme au cœur de l'Inconnu...
 
-le portique
+[p. 70] le portique
 Au fond mystérieux des espaces, à vois!
 Les plaintes des grands cors héroïques sont mortes.
 Les nuages s'en vont en sévères cohortes;
@@ -904,7 +904,7 @@ Regarde s'agrandir ton ombre, aux sables vagues,
 Et marche au bord des mers, en épiant aux vagues
 Les lumières des jours mouvants, — et prie, et pleure.
 
-L'heure des Lampes
+[p. 71] L'heure des Lampes
 C'est l'heure étrange et bleue où les lampes s'allument.
 Aux fenêtres, où agonise le jour gris,
 Une étincelle éclôt, puis une autre. et Paris,
@@ -920,7 +920,7 @@ Et les hommes, ainsi que des insectes noirs,
 Dans la sombre cité se bousculent et rampent.…:
 Et des fronts, et là, s'inclinent sous les lampes...
 
-le portique
+[p. 72] le portique
 
 L'azur tendre d'opale et de nacre s'irise;
 L'horizon dépouillé s'élargit; dans le soir
@@ -937,7 +937,7 @@ Je veux que votre ronde insolente flamboie,
 Et redise, à tous ceux dont le temps fait sa proie,
 La Vie, et son étrange et forte volupté!
 
-Le Chardon Bleu
+[p. 73] Le Chardon Bleu
 
 Ma vie est un désert étincelant et plat
 Que charme le sanglot de la houle marine
@@ -954,7 +954,7 @@ M'inspirait moins d'angoisse exquise, et plus d'effroi….
 — Mais j'ai cueilli pour vous, les Amants de la terre,
 Le Chardon bleu, la fleur suave et solitaire,
 
-le portique
+[p. 74] le portique
 
 Si parfois, au déclin des saisons monotones,
 
@@ -984,7 +984,7 @@ Alors, sans la baiser au front, car elle est morte,
 
 Rentre seul, à pas lents, et verrouille ta porte...
 
-'EMPEREUR est assis sous sa tente, et médite.
+'EMPEREUR [p. 79] est assis sous sa tente, et médite.
 La charge de l'empire est lourde, et dans sa main
 Vacille, chancelant fardeau, l'orbe romain
 Où plus d'un germe impur se décèle et s'agite.
@@ -999,7 +999,7 @@ Et, prenant dans le coin de sa tente un rouleau À
 Frustement relié d'écorce de bouleau,
 Marc Aurèle poursuit la page commencée.
 
-a Tolstoi
+[p. 80] a Tolstoi
 
 Tu fus chasseur, tu fis l'amour, tu fis la guerre. CAES
 Tu fus maître des champs, des villes et des bois;
@@ -1017,7 +1017,7 @@ NE « Ton soir, à grand Moujick, est splendide d'étoiles.
 Mais, détail suggestif, la comtesse par jeu,
 RES Mis des sachets d'iris dans tes blouses de toile...
 
-Tu vécus tes jours brefs en face des monts chastes
+[p. 81] Tu vécus tes jours brefs en face des monts chastes
 Que le soir violent vêt de pourpre et de faste,
 Et ta pensée immense et tragique, à Passant, à
 Imita leur contour, et leur ombre, et leur sang.
@@ -1034,7 +1034,7 @@ Tu es entré vivant dans l'horreur de la mort...
 
 le portique
 
-Avec sa redingote, avec son haut de forme,
+[p. 82] Avec sa redingote, avec son haut de forme,
 Ses pieds feutrés, par crainte d'être refroidi,
 — Il avait habité longtemps dans le Midi, —
 On l'aurait pris pour un pasteur de la Réforme.
@@ -1049,7 +1049,7 @@ Timide, il n'était pas de ceux-là qu'on accoste.
 Tous les ans, en Octobre, il mettait à la poste
 Un manuscrit volumineux. C'était Ibsen!
 
-Voici le manoir bas, aux fenêtres cintrées,
+[p. 83] Voici le manoir bas, aux fenêtres cintrées,
 Où, debout devant l'âtre, en l'arrière-saison,
 Le Comte de Vigny, pour finir la soirée,
 Lisait la Bible aux serviteurs de sa maison.
@@ -1063,7 +1063,7 @@ Mais la nuit, dans sa tour, les choses éternelles
 Absorbaient sa pensée, archange aux vastes ailes,
 — Quand il ne pleurait pas sur ton ombre, à Dorval!
 
-En fut l'ancêtre olympien, le père Hugo! ITS
+[p. 84] En fut l'ancêtre olympien, le père Hugo! ITS
 Dès l'aube, il se versait un broec froid sur la tête, LE;
 
 Et, dans sa chambre claire où soufllait la tempête,
@@ -1079,7 +1079,7 @@ Bel orgueil, qu'il justifiait par son repas.
 Ensuite, il menuisait, charpentait avec rage,
 LA Ou s'allait promener dans l'île, sous l'orage,
 
-Pauvre géant, frappé des dieux par félonie,
+[p. 85] Pauvre géant, frappé des dieux par félonie,
 Qui peinas enchaîné trente ans dans un caveau,
 Sans trêve l'un sur l'autre entassant tes travaux,
 Cyclope dont la lampe éclairait l'insomnie,
@@ -1094,7 +1094,7 @@ Et celle qui t'aima de loin, ton Étrangère,
 Hante seule à jamais, telle une ombre légère,
 La nuit enfin sans rêve où repose ton front.
 
-le portique
+[p. 86] le portique
 Ernest Renan, petit abbé du séminaire
 Que révéraient les jeunes filles de Tréguier,
 Lorsque, le soir, assis à l'ombre du figuier,
@@ -1110,7 +1110,7 @@ Sage ironique, orgueil du Collège de France,
 Tu conduisis ton siècle à la désespérance
 En souriant, au son voilé des cloches d'Ys...
 
-Près des mers où le pin, le troëne et l'érable
+[p. 87] Près des mers où le pin, le troëne et l'érable
 Jettent leur ombre, à Jeune Sage Occidental
 En qui, lente, rôdait la Mort inexorable,
 Et dont l'âme eut le son limpide du cristal,
@@ -1125,7 +1125,7 @@ Un jour, un beau matin de Pâques, où les cloches
 Tintaient, dans ton asile clair parmi les roches,
 Tu fermas tes yeux purs, sans plainte et sans effroi.
 
-le portique
+[p. 88] le portique
 ; Héros pensif, debout avec ta claire épée,
 Tes yeux fixes, ton menton net, ton front puissant,
 Solitaire dans la foule obscure, trempée
@@ -1140,7 +1140,7 @@ Hanté d'un songe intérieur: sauver la France.
 Mais les politiciens n'avaient plus d'espérance...
 t'ont fusillé, soit! Ils ne l'ont pas compris!
 
-Nous n'aimons pas ton œuvre, et nous l'avons porté
+[p. 89] Nous n'aimons pas ton œuvre, et nous l'avons porté
 Sur la haute colline et dans la basilique
 Où dorment, fondateurs de notre République,
 Les grands héros du Verbe et de la Volonté,
@@ -1155,7 +1155,7 @@ Lorsque, à demi vaincu par un gaz délétère,
 Moribond, tu tentas, au seuil du grand mystère,
 D'ébranler ta fenêtre et d'aspirer l'air pur...
 
-le portique
+[p. 90] le portique
 Toi qui fis émerger des ténèbres la Vie;
 Face pâle et fugace apparue à demi,
 Ouvrant sa bouche triste et ses yeux clairs parmi
@@ -1171,7 +1171,7 @@ Mais, ainsi que l'espoir antique le rêva,
 Inlassable, peut-être ébauches-tu, Carrière,
 Au fond de l'ombre encore un geste de lumière?
 
-Soir tombe sur ton jardin clair, à Jeunesse!
+[p. 95] Soir tombe sur ton jardin clair, à Jeunesse!
 J'embrasse d'un regard mon étroit Univers,
 Et l'Automne me tend sa robe de faunesse
 Où brillent des fruits d'or qui furent des fruits verts.
@@ -1186,7 +1186,7 @@ Ah! sous les fruits vermeils, j'ai vu poindre un fruit noir,
 La Mort!.. faudra-t-il mordre aussi ce fruit funeste?;
 Je ne peux pas croire à la mort, par ce beau soir...
 
-le portique
+[p. 96] le portique
 Je suis couché, les muscles las, maussade et frêle,
 Sous mes draps pâles, sans vigueur et sans désir.
 Ma tête est comme une nef d'ombre, où ce soupir
@@ -1202,7 +1202,7 @@ Dehors, c'est le printemps, sans doute, où chaque front
 Rayonne.. Ah! cueille vite, à peuple qui les cueilles,
 Toutes les roses de l'Éden: l'automne est prompt!
 
-Le Médecin
+[p. 97] Le Médecin
 
 Bon Médecin, qui vas palpant les chairs gâtées,
 Les cœurs usés, les fronts pâles, les corps aigris,
@@ -1221,7 +1221,7 @@ De ton flegme, à Savant, ou de mes pleurs d'artiste...
 
 RTE Are ou se ME SOIN TUE
 
-La Douleur, c'est comme une bête haletante
+[p. 98] La Douleur, c'est comme une bête haletante
 ; Dont un rude aïguillon pique les naseaux fous, De
 TRES Et qui trébuche et qui se blesse dans les trous
 Que l'eau creusa dans une terre dégoûtante.
@@ -1236,7 +1236,7 @@ Et la douleur, c'est un Prophète élu de Dieu,
 RACE Qui fut aimé par les deux Sœurs de Béthanie, cit
 Et dont un doute décolore l'agonie.
 
-Tristesses, sous l'azur, du marin solitaire, SES
+[p. 99] Tristesses, sous l'azur, du marin solitaire, SES
 Sourire de l'infirme au printemps clair et vain, (SES Per
 Chanson, dans les vieux cœurs, de leur passé divin, 5 ete
 Franches gaîtés, sur les gazons, du prolétaire, TES ne
@@ -1249,7 +1249,7 @@ DU: Du Destin, Janus au front double sous ses voiles, LE
 ! a Par qui la pàle Automne est du Printemps suivie, Lie.
 Par qui l'ombre des nuits fait l'éclat des étoiles, ET
 
-le portique
+[p. 100] le portique
 ; Deviendrai-je cette ombre horrible de moi-même
 Qu'est un vieillard? fantôme ankylosé, ventru,
 Dieu Terme emprisonné vivant au marbre brut,
@@ -1265,7 +1265,7 @@ Vienne la Mort me prendre en plein ciel, en plein vol,
 Comme l'aigle blessé dont se ferment les ailes
 Tombe, enivrant d'azur infini ses prunelles!
 
-Comme le Hollandais habite un sol dompté
+[p. 101] Comme le Hollandais habite un sol dompté
 Dont sur l'océan même il conquit la frontière,
 Pays triste, deux fois chéri d'une âme altière,
 Chef-d''œuvre de sa force et de sa volonté,
@@ -1282,7 +1282,7 @@ Et l'amour, dans ta chair, a fait céder la mort.
 
 le portique
 
-Lorsque le globe vierge encore était sans maître,
+[p. 102] Lorsque le globe vierge encore était sans maître,
 Dans l'Inde, au pied des monts Siwalick, par hasard,
 Naquit un singe étrange au front large, au regard
 Empli d'un songe triste: et ce fut notre Ancêtre.
@@ -1297,7 +1297,7 @@ Aveugle, il tätonnait, comme au sortir d'un somme;
 Ce n'était plus le singe, et ce n'était pas l'homme:
 Car la douleur avant la pensée apparut.
 
-La Greffe :
+[p. 103] La Greffe :
 
 On a greffé sur une guenon l'avarie,
 
@@ -1324,7 +1324,7 @@ Ta sœur, la libertine et blonde pécheresse,
 
 Épuise sans péril le trésor des caresses.
 
-Tous A
+[p. 104] Tous A
 
 Dans la Nature, où les vieux Poètes, naguère,
 LA Chantaient la Cérès blonde au lait rajeunissant,
@@ -1341,7 +1341,7 @@ Et vous dites à l'Homme: « Éduque ces cohortes!
 : « Si tu sais vaincre l'une, et fais l'autre assez forte,
 « Tu seras maître de la Vie et de la Mort, »
 
-Lorsque l'Homme aura fait, selon sa fantaisie,
+[p. 105] Lorsque l'Homme aura fait, selon sa fantaisie,
 De la vie une fête et du travail un jeu,
 Qu'il rira sur le globe antique tel qu'un dieu,
 Tu seras sa dernière idole, Euthanasie!
@@ -1356,7 +1356,7 @@ Corps infirmes, tordus par les ans et les maux;
 Vous ne rongerez plus nos frémissants squelettes,
 Douleurs, chiennes de l'ombre aux lèvres violettes!
 
-le portique
+[p. 106] le portique
 Si tu dois naître un jour, si tu n'es pas chimère, À
 Surhomme vers qui tend notre espèce, enfanté
 Par les pleurs et le sang de l'humble humanité
@@ -1372,7 +1372,7 @@ Mais si la pitié tendre habite encor ton âme,
 O Fils le plus divin de l'homme et de la femme,
 Tu ne seras jamais que l'ébauche d'un dieu...
 
-1% gravi l'âpre Olympe où le soleil flamboie
+1% [p. 111] gravi l'âpre Olympe où le soleil flamboie
 
 Pour connaître et ravir le secret de ses dieux:
 Je les ai vus sourire en groupes radieux,
@@ -1394,7 +1394,7 @@ Sans comprendre ce qu'on vécut, ce qu'on rêva...
 Sur les houles du soir qu'un sanglot souleva,
 Les Nymphes qui naguère ont bercé Prométhée.
 
-le portique:
+[p. 112] le portique:
 Le soir antique marche aux confins gris du monde,
 Et, nymphe à l'horizon que suit l'œil attristé,
 La lumière aux beaux yeux d'innocente a quitté
@@ -1410,7 +1410,7 @@ Voici qu'ayant vaineu l'univers frémissant
 La Nuit farouche prend son essor, et délie
 Sa chevelure sombre où reluit le croissant...
 
-Le Crucifix me à
+[p. 113] Le Crucifix me à
 
 Le Crucifix de bois érige son symbole jun
 À Sur la colline heureuse où le pampre fleurit;,
@@ -1428,7 +1428,7 @@ La Nature, qu'il veut opprimer, l'ensoleille; SA
 Voltige dans l'air tiède, en quête du miel roux... ne
 
 le portique
-La Mort du Paysan
+[p. 114] La Mort du Paysan
 : Le Paysan qui vient de mourir fut un sage.
 Dès longtemps, son vieux corps était bien décrépit;
 Quand il sentit la Mort l'inviter, sans dépit
@@ -1444,7 +1444,7 @@ L'épi jaillit du sol, il est mûr, le voilà.
 Le poing d'un Mort tendant du blé vers la lumière,
 Qui sait si le secret du Monde n'est point? là
 
-Ce soir naquit un dieu, parmi les fils de Sem.
+[p. 115] Ce soir naquit un dieu, parmi les fils de Sem.
 Et mon âme t'appelle, à toi qui l'eus guidée
 Vers l'étable où dormit l'enfant de Myriem..
 Mais la nuit est sans astre et de brume inondée!
@@ -1468,7 +1468,7 @@ Porter la lampe d'or des étoiles filantes,
 Tu gis peut-être, caillou noir, dans un désert...
 
 le portique
-: J'ai l'Aviateur sur les Champs-Elysées.
+: J'ai [p. 116] l'Aviateur sur les Champs-Elysées.
 Dans le ciel vif de Mars, où flambaient à l'ouest
 Sous l'Arc Impérial des lueurs embrasées,:
 Sur la ville surprise il naviguait sans lest.
@@ -1483,7 +1483,7 @@ Tous les fronts rayonnaient d'un insolite émoi.
 « L'homme a conquis le ciel, me disais-je à part moi,;
 « Quel gouffre encor lui reste à connaître? Son âme!
 
-Le Miroir »
+[p. 117] Le Miroir »
 
 Pensée, es-tu la loi du monde, qui balance
 Les pôlés sur leur axe, et, dans l'éther du ciel,
@@ -1501,7 +1501,7 @@ Je t'interroge et tu te tais, miroir factice!
 Et je pleure, comme autrefois l'enfant Narcisse,
 De voir couler ta splendeur vaine entre mes doigts...
 
-le portique
+[p. 118] le portique
 Es-tu l'hymne ou l'adieu d'une croyance, Espoir;
 Tenace des vieux jours naïfs qui veux renaître?
 Phalènes lumineux qui heurtent nos fenêtres,
@@ -1517,7 +1517,7 @@ Bien fou qui pense avoir scruté tous les arcanes!
 L'homme, à ce carrefour où l'Énigme ricane,
 Tend les mains, sans savoir au juste ce qu'il voit.
 
-SE Ai-je donc tant de fois vécu, Métempsychoses?
+[p. 119] SE Ai-je donc tant de fois vécu, Métempsychoses?
 ; Comme un gueux émigrant de taudis en taudis, 2 ESC Le
 Ai-je donc habité tant d'écorces, jadis? rai en
 :. 4 - Et mon cœur est-il presque aussi vieux que les choses? 1240
@@ -1533,7 +1533,7 @@ Mon œil d'enfant n'est pas le seul qui la peupla, te, se
 Je sens bien que la voûte étroite de la vie PER
 Offusque le splendide Archange qui dort là... LEUR
 
-le portique
+[p. 120] le portique
 J'ai naître et j'ai vu mourir: c'est aussi beau!
 C'est la même blessure affreuse et qui délivre.
 Le même chant sacré, la même terreur ivre
@@ -1549,7 +1549,7 @@ La Naissance et la Mort sont un masque identique.
 Nous sommes les héros obscurs d'un drame antique;
 Nos visages réels, nous ne les voyons pas...
 
-Il a été tiré de ce cahier douze exemplaires sur
+[p. 123] Il a été tiré de ce cahier douze exemplaires sur
 : whatman ainsi distribués:
 premier exemplaire de souche, exemplaire du gérant;
 deuxième exemplaire de souche, exemplaire de l'adtroisième exemplaire de souche, exemplaire de limprimeur;
@@ -1604,7 +1604,7 @@ mméro d'inscription qui devient automatiquement le
 numéro du tirage réservé à chacun des souscripteurs
 a l'édition sur whatman est strictement limitée au:
 
-; Pour tout changement d'adresse envoyer soixante
+; [p. 127] Pour tout changement d'adresse envoyer soixante
 centimes, six timbres de dix centimes. à
 Nous engageons nos abonnés de certains pays à nous
 À demander un abonnement recommandé; tous les cahiers

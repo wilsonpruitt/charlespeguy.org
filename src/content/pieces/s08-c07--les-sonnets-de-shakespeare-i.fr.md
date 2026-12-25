@@ -24,7 +24,7 @@ hi: Seul et brillant héraut du printemps qui se pare,
 Oh! prends pitié du monde ou sois-en le bourreau:
 Dévore son espoir, pourvoyeur du tombeau! #1
 
-Lis Lorsque quarante hivers, assiégeant ta jeunesse,
+Lis [p. 14] Lorsque quarante hivers, assiégeant ta jeunesse,
 De menaçants fossés auront creusé ton front,
 Ils feront un haillon sans fierté, sans noblesse ET
 Du fier et noble corps que tous croyaient fécond.
@@ -41,7 +41,7 @@ Dans le gel de ton cœur refluer un sang chaud!
 
 III ne
 
-Regarde en ton miroir; réponds à sa prière
+[p. 15] Regarde en ton miroir; réponds à sa prière
 Que le temps est venu de refondre tes traits
 Car tu frustres ton siècle et l'espoir d'une mère
 É 1 En ne restaurant pas la tour d'un tel palais.
@@ -59,7 +59,7 @@ Mais si tu vis et veux ne pas laisser de trace,; hi:
 Meurs et scelle au tombeau ton image et ta race! à
 
 1 les sonnets de Shakespea
-À Prodigue de ton charme, Ami, pourquoi répandre
+[p. 16] À Prodigue de ton charme, Ami, pourquoi répandre
 à ) Sur toi, toi seul, le legs divin de ta beauté?
 La Nature nous prête et c'est pour nous reprendre!
 à Généreuse, elle veut la générosité.
@@ -74,7 +74,7 @@ Comment solder ton compte, ou comment la tromper?
 Ta stérile beauté rentre avec toi sous terre,
 Elle qui, fécondée, eût fait ta légataire.
 
-À Les Heures qui, de suaves rayons tissèrent
+[p. 17] À Les Heures qui, de suaves rayons tissèrent
 À Ce regard plein d'amour qui rive tous les yeux,
 Deviendront les tyrans de leur œuvre si chère
 Et raviront sa grâce à ton front gracieux.
@@ -90,7 +90,7 @@ Elles bravent l'Hiver et le trépas commun HU:
 Les plantes dont l'Amour a sauvé le parfum.
 
 les sonnets de Shakespeare
-PEU Ne laisse pas l'Hiver, de son doigt décharné, REX
+PEU [p. 18] Ne laisse pas l'Hiver, de son doigt décharné, REX
 Dessécher ton Eté sans distiller ta sève; un
 Embaumes-en la vie avant qu'il soit fané;
 1114000 Crains le meurtre de soi pour la beauté trop brève: COURS
@@ -106,7 +106,7 @@ Ne fais pas l'obstiné: ne prends pas, toi si beau,
 Pour héritiers la Mort et les vers du tombeau!
 AVE Le. ._
 
-Vois! quand à l'Orient la lumière dorée es.
+[p. 19] Vois! quand à l'Orient la lumière dorée es.
 Lève son front brûlant, le regard des mortels 4 AN
 Monte pour saluer sa majesté sacrée
 Et rendre un humble hommage au jeune dieu du ciel. 17102
@@ -122,7 +122,7 @@ Il sonne, le midi de ta jeunesse altière!
 Sans un regard, ainsi tu meurs si tu n'es père.:'4
 
 {1 les sonnets de Shakespeare ‘.
-À HA) Pourquoi, vous, ma Musique, entendre avec douleur
+À HA) [p. 20] Pourquoi, vous, ma Musique, entendre avec douleur
 ne La musique? le doux au doux fait-il la guerre?
 Wen Pourquoi chérir l''émoi qui fait couler vos pleurs A
 À Ou goûter le nectar au fond de l'urne amère? au
@@ -137,7 +137,7 @@ De l'Enfant vient s'y fondre en un tout-puissant chœur!
 Et leurs voix sans parole en un seul cri résonnent:
 1 « Restant seul, tu n'existes plus, tu n'es personne! »
 
-Pourquoi te consumer en ton isolement? «
+[p. 21] Pourquoi te consumer en ton isolement? «
 À Craindrais-tu de mouiller l'œil profond d'une veuve?
 Si tu meurs sans un fils, ah! c'est le monde aimant
 Qui toujours pleurer sa peine toujours neuve.;;
@@ -152,7 +152,7 @@ Que son maître d'un jour dilapide et spolie.
 Aucun amour humain n'habite en ce cœur las
 Qui contre soi descend au meurtre le plus bas. “is
 
-NE Avoue, ingrat, que c'est avoir aucun amour
+NE [p. 22] Avoue, ingrat, que c'est avoir aucun amour
 
 1100 Que de montrer pour soi si mince prévoyance; a
 On t'adore à la ville, on t'adore à la cour,
@@ -168,7 +168,7 @@ Qu'elle t'émeuve au moins sur ton propre homicide!
 “1 Crée un autre toi-même, Ami cher, si tu m'aimes,
 Qui couronne ton front de renaissants diadèmes.
 
-Quand viendra ton déclin viendra d'un pas égal
+[p. 23] Quand viendra ton déclin viendra d'un pas égal
 Le soleil de ton fils qui dans le ciel se lève;
 La sève de printemps qui fut son sang natal
 Reste à jamais ton bien quand ton printemps s'achève.
@@ -189,7 +189,7 @@ Pour que vive à jamais cet unique modèle.
 
 SUR AMEN les sonnets de Shakesp Are ren
 
-pes Quand au cadran je suis l'àäpre marche du temps,
+pes [p. 24] Quand au cadran je suis l'àäpre marche du temps,
 Ou vois le jour périr sous la nuit angoissante; on:
 
 ne Quand, à pleurer les lilas défunts, je comprends
@@ -218,7 +218,7 @@ Seuls la bravent nos fils quand elle vient nous prendre.
 
 TIRER
 
-O cher! tu ne l''appartiens pas: tu n'es ton roi
+O [p. 25] cher! tu ne l''appartiens pas: tu n'es ton roi
 
 Qu'au long des chers sentiers du vallon de la vie; À
 
@@ -247,7 +247,7 @@ Ah! ce serait folie, et toi, Will, ma hantise, à
 Dis-toi: « J'avais un père. » — et que ton fils le dise!
 
 a PNR _les sonnets à Shakespeare.
-ut. Point ne sais les secrets de la nuit étoiïlée IL SPAS
+ut. [p. 26] Point ne sais les secrets de la nuit étoiïlée IL SPAS
 À Et pourtant je me sens astronome et devin,
 CEU Non pour prédire aux champs le sec ou la gelée,
 A À Peste noire au bétail ou disette au moulin,
@@ -261,7 +261,7 @@ Le ciel ne me révèle aucun de ces mystères.
 ; La Vie, et non la Mort, étant ton héritière.
 « Ta fin sera la fin du Beau comme du Vrai! »
 
-Chaque être sur la terre a sa fixe croissance
+[p. 27] Chaque être sur la terre a sa fixe croissance
 Et ne connaît qu'un temps l'ivresse de juillet;
 Le monde est une scène où de vains acteurs dansent Le
 Sous le feu de soleils à lascendant secret.
@@ -277,7 +277,7 @@ Quelle nuït éteindra le jour de ta splendeur. Her:
 Eït j'insère une greffe au creux de ton entaille!
 
 NAN les sonnets de Shakespeare HU:
-Il te faut cuirasser et ton cœur et ton bras
+[p. 28] Il te faut cuirasser et ton cœur et ton bras
 À Pour disputer au Temps tes dépouilles opimes.
 Arme-toi, contre la ruine et le trépas,
 De glaives mieux trempés que mes trop faibles rimes. A
@@ -293,7 +293,7 @@ Le fonds ni les dehors de ta splendeur entière. À
 Perds-toi pour te trouver, mon artiste indolent,.
 Tu vivras, buriné par ton propre talent!; À
 
-Dans les temps à venir, qui donc croira mes vers
+[p. 29] Dans les temps à venir, qui donc croira mes vers
 Même éclairés du haut fanal de ton mérite?
 É Eux qui, Dieu sait! ne sont que sépulcres déserts
 Vidés de cette vie où ta beauté palpite!
@@ -308,7 +308,7 @@ Serait d'un vieux conteur la trompeuse merveille.;
 Songe que si tes fils renforçaient mes concerts, LE
 Doublement tu vivrais en eux comme en mes vers!
 
-Po. Comment te comparer aux matins de l'Eté? Ar.
+[p. 30] Po. Comment te comparer aux matins de l'Eté? Ar.
 Ta grâce est plus aimable et ton humeur plus douce: NM:
 Son vent rude abolit le bourgeon velouté, -
 Me, Et de trop près l'Hiver le talonne et le pousse.
@@ -325,7 +325,7 @@ Tant que vivra le monde, et l'amour et l'envie, “EN
 
 Vivront ces vers, et ces vers-là donnent la vie!
 
-E. O Temps, ronge au lion ses ongles acérés,
+E. O [p. 31] Temps, ronge au lion ses ongles acérés,
 Pousse la Terre à dévorer sa propre race;
 Brise au tigre cruel ses crocs de sang lustrés;
 Sur l'orgueilleux phénix de cent ans, fais main basse.
@@ -342,7 +342,7 @@ Mon Amourpar mes vers sera toujours vainqueur!
 
 “CHAR : un: !
 
-La Nature t'a peint un visage mignard
+[p. 32] La Nature t'a peint un visage mignard
 : De femme, à toi, mon maître et ma maîtresse aimée;
 Un cœur de femme aussi, mais inapte au grand art
 Des mobiles humeurs de mensonge embrumées
@@ -357,7 +357,7 @@ or Et le trait, qui parfait son chef-d'œuvre, m'évince.
 ù Puisqu'elle t'a moulé pour le plaisir des femmes,
 Le De ton amour j'ai la lumière, elles les flammes.
 
-La Muse qui m'émeut n'a rien de cette Muse
+[p. 33] La Muse qui m'émeut n'a rien de cette Muse
 Qu'aiguillonnent aux vers d'illusoires attraits:
 Pour azurer ses dieux, il n'est ciel qu'elle n'use;
 De tous les héros morts le sien garde les traits.
@@ -372,7 +372,7 @@ Mais moins qu'un cierge d'or dans le ciel triomphant.
 je Qu'il chante, ce chanteur qui de ses vers s'enivre: de
 Il convient de flatter ce qu'on vend à la livre.
 
-En mon miroir comment lirai-je ma vieillesse il
+[p. 34] En mon miroir comment lirai-je ma vieillesse il
 VAN: Tant que Jeunesse et Toi vous serez frère et sœur? HE::
 (0 Mais, quand le Temps te creusera de sa tristesse,
 La beauté radieuse, Ami, qui illumine
@@ -386,7 +386,7 @@ Vois, je berce ton cœur sur mon souci qui aime,
 ! Mon cœur navré, le tien connaîtra l'agonie
 1 gai Tu me donnas un cœur qui point ne se renie.
 
-Comme un acteur novice, inhabile au succès,
+[p. 35] Comme un acteur novice, inhabile au succès,
 Perd le fil de son rôle en entrant sur la scène;
 Comme un fauve irrité dont la rage en excès
 : Affaiblit dans son cœur la force de sa haine;
@@ -404,7 +404,7 @@ C'est d'un amour subtil d'entendre avec les yeux.
 maîtresse.
 
 ONE les sonnets de Shakespeare
-IEP Mon œil, jouant au peintre, a fixé radieuse!
+IEP [p. 36] Mon œil, jouant au peintre, a fixé radieuse!
 Ta beauté sur la toile immense de mon cœur,
 Et mon corps est le cadre où l'âme ingénieuse
 ï none Traça la perspective en artiste vainqueur.:
@@ -422,7 +422,7 @@ Ah! si l'œil possédait ce pouvoir serutateur! —
 
 Rare"
 
-à. Laissons tous les heureux que leur étoile enchante FFÈR
+à. [p. 37] Laissons tous les heureux que leur étoile enchante FFÈR
 Se targuer de leur rang et d'honneurs peu discrets
 A Le Sort me refusant ces clameurs triomphantes,
 Ignoré, je jouis de mon heur en secret.
@@ -444,7 +444,7 @@ Et tous ses durs travaux, descendre dans l'oubli.
 De river l'immuable au cœur de limmuable.
 
 LAINE les sonnets de Shakespeare à
-Ni TU Seigneur de mon amour, ta royale accolade ne
+Ni TU [p. 38] Seigneur de mon amour, ta royale accolade ne
 ù Enchaîna mon devoir à ton droit suzerain: A
 En ces vers, ton vassal t'envoie une ambassade,
 que Humble hommage d'esprit à l'honneur souverain;
@@ -461,7 +461,7 @@ Ce soir, humble et sans voix, je m'assieds sous ta porte...
 
 ne anog du
 
-Accablé de fatigue, au lit je me retire,
+[p. 39] Accablé de fatigue, au lit je me retire,
 3% Asile reposant du vagabond lassé; A
 … Mais je reprends ma route en ma tête en délire a
 Et mon esprit s''épuise en mon corps harassé.
@@ -480,7 +480,7 @@ A -Le jour, sans nul repos mon corps pour moi se lasse,
 È Et, la nuït, c'est pour toi que mon cœur se harasse.
 
 les sonnets de Shakespeare
-NE Comment porter un front qu'aucune ombre n'assiège
+[p. 40] NE Comment porter un front qu'aucune ombre n'assiège
 uand on est si longtemps sevré de tout repos rate
 ï 0 Quand le lourd poids du jour jamais la nuit n'allège,
 [ONE Et qu'à ces jours les nuits ajoutent leurs fardeaux?
@@ -496,7 +496,7 @@ Ainsi, chaque journée allonge ma torture “4
 Et chaque nuit remet au vif l'âpre blessure.:
 Eu 4o Let
 
-En disgräce avec tous, les hommes et les dieux, LAON
+[p. 41] En disgräce avec tous, les hommes et les dieux, LAON
 +4 Tout seul parfois pleurant ma fortune proscrite,
 Et jetant mes vains cris à l'orbe sourd des cieux, FAR
 Je vois ce que je suis et ma tâche maudite.
@@ -514,7 +514,7 @@ Je me rirais d'être monarque au sceptre d'or.
 
 à a APR
 
-‘2/0 ‘Quand je fais comparoir les images passées À
+‘2/0 [p. 42] ‘Quand je fais comparoir les images passées À
 Au tribunal muet des songes recueillis,:: “4
 Je soupire au défaut des défuntes pensées,
 (18 ï Pleurant de nouveaux pleurs les jours trop tôt cueillis.
@@ -532,7 +532,7 @@ Tout mon or se retrouve et tout mon deuil s'achève.
 put a ;
 res
 
-1.3 Ton sein s'est enrichi des amours abolies +4
+1.3 [p. 43] Ton sein s'est enrichi des amours abolies +4
 Que l'absence ruine aussi bien que la mort: à
 Les amitiés, que je croyais ensevelies Rte,
 Y sont avec l'Amour et tout son cher trésor.
@@ -547,7 +547,7 @@ Et mon amour total esi acquis à toi seul. « 43 » Les traits que j'adorais se 
 Et toi qui les as tous possèdes tout mon être!
 DENTS
 
-VIT Si jamais, survivant au jour très satisfait, Mer:
+[p. 44] VIT Si jamais, survivant au jour très satisfait, Mer:
 à Tu viens à retrouver ces jaunissants feuillets,
 Ces pauvres méchants vers d'un amour éphémère, #11
 ù Compare-les aux vers mieux travaillés du jour: ‘#4
@@ -561,7 +561,7 @@ D. plus digne d'orner une illustre pléiade.
 en AU Comme l'art a grandi des poètes du jour,
 ‘ati Je lis eux pour leur style et lui pour son amour. »
 
-4 des matins j'ai la gloire de l'aurore “48
+4 [p. 45] des matins j'ai la gloire de l'aurore “48
 Caresser les sommets de ses regards royaux,
 Sa face d'or baiser le pré vert qui se dore,
 h. Et, céleste alchimiste, empourprer les ruisseaux;
@@ -577,7 +577,7 @@ Hélas, une heure après se mourait cette flamme
 J'aime et suis sans dédain: oui, mon soleil se cache,: LYS
 Mais le soleil du ciel n'est pas non plus sans tache.
 
-Ah! pourquoi me promettre une belle journée,
+[p. 46] Ah! pourquoi me promettre une belle journée,
 Et me laisser sortir sans l'abri d'un manteau, LA
 ‘HN Pour en chemin permettre aux brumes acharnées
 D'obscurcir ta clarté d'un ténébreux rideau? HAN
@@ -593,7 +593,7 @@ Dal TU Le remords du coupable est un faible secours.
 À ( Oui; mais tes pleurs d'amour sont perles précieuses, “1
 À Richissime rançon des heures douloureuses.
 
-Ne pleure plus, Ami, sur ta faute passée:
+[p. 47] Ne pleure plus, Ami, sur ta faute passée:
 ‘OR La fontaine a sa boue et la rose a son
 Comme le fier soleil, la lune est éclipsée A
 Et le chancre hideux mord le bourgeon mignard.
@@ -609,7 +609,7 @@ Qu'en ces discords civils, je suis pour le voleur, À (gi
 L'amer et doux bandit qui n'a pillé mon cœur.
 Le PAR
 
-AISSE-MOr confesser qu'il nous faut rester deux (54
+[p. 48] AISSE-MOr confesser qu'il nous faut rester deux (54
 Bien qu'unis en un seul d'une amour indivise:
 Ainsi je porterai mes stigmates hideux 3 (ét
 Seul, sans ton aide, afin que seul les coups me visent. NET
@@ -624,7 +624,7 @@ Cesse en public aussi d'honorer ton amour,
 Que cet honneur ne soit pour ta gloire un mécompte.
 Ne le fais plus: c'est mon désir expiatoire: mn,
 nn: Tout ton être étant mien, mienne est aussi ta gloire. Ki:
-ALORS
+[p. 49] ALORS
 
 4 3 Un père prend plaisir, anémié par l'âge,
 A voir son fils bondir sous le flux du sang fort; +102
@@ -641,7 +641,7 @@ Et faire sur ma nuit rayonner ta splendeur.
 : Pour toi, le don suprême est le don que je veux
 - Mais tu l'as! et je suis au faîte de mes vœux.
 
-De toute invention ma Muse est dispensée met.
+[p. 50] De toute invention ma Muse est dispensée met.
 ; Tant que vivra l''Ami qui verse à mon esprit
 
 Le suave argument de sa haute pensée, EN
@@ -657,7 +657,7 @@ te Et donne à ton poète aimé, pour le défendre
 1} Des embüches du Temps, les nombres éternels. Ni
 À Si mon humble vers plaît à ces jours curieux,
 mA) A moi la peine, à toi le laurier glorieux!
-MARNE
+[p. 51] MARNE
 
 Comment ai-je le front de chanter ta valeur
 Puisque tu es, Ami, le meilleur de moi-même?
@@ -673,7 +673,7 @@ ES Et pour le décevoir d'une vaine caresse; on.
 Et si tu n'enseignais à doubler l'être aimé,
 Qui, bien qu'absent, paraît, par nos chants exhumé.
 
-(NN RENDS toutes mes amours, cher Amour, prends-lestoutes: de
+[p. 52] (NN RENDS toutes mes amours, cher Amour, prends-lestoutes: de
 1 0 Qu'as-tu de plus alors que tu n'avais avant? LA
 Aucun sincère amour, cher Amour, ne s'ajoute pie
 A mon amour total, fleuve sans affluent. RAT
@@ -690,7 +690,7 @@ Par la grâce lascive, où l'horreur même est belle,
 Aura À
 a ENTRER
 
-Tous ces mignons péchés que commet le caprice:
+[p. 53] Tous ces mignons péchés que commet le caprice:
 Quand je me trouve absent de ton cœur oublieux
 Es. -Voni bien à ton printemps, à ta beauté complice,
 Car la tentation suit tes pas en tous lieux. à de
@@ -705,7 +705,7 @@ Dies; Où tu dois déchirer à la fois deux traités: He)
 FE: Le sien, car tes attraits à tes lèvres l'entrainent;
 de Le tien, car tes attraits à me tromper t'amènent.
 
-Qu'Elle soit à toi, Will, n'est pas tout mon chagrin,
+[p. 54] Qu'Elle soit à toi, Will, n'est pas tout mon chagrin,
 Et pourtant je l'aimais d'un cœur tendre et farouche; #10
 Mais qu''Elle te possède est le pire destin ANT
 Et la perte d'amour qui de plus près me touche. Net
@@ -720,7 +720,7 @@ Et tous deux par amour sur cette croix me clouent.
 Mais nous ne faisons qu'un, à flatterie extrême:
 a En aimant mon Ami c'est toujours moi qu''Elle aime. A
 
-due
+[p. 55] due
 
 y Ù ( EST quand mes yeux sont clos qu'ils regardentlemieux, +3
 Car ils ne voient au jour qu'objets dont ils n'ont cure;
@@ -742,7 +742,7 @@ Le fantôme imparfait d'une beauté fictive! 1084
 ni. Quand tu n'y parais pas, les jours me sont des nuits;
 .. Mais les nuits sont des jours quanA ton ombre m'y suit. tes
 
-Si ma pesante chair était toute Pensée? sue
+[p. 56] Si ma pesante chair était toute Pensée? sue
 L'espace injurieux ne saurait l'arrêter,
 Et, malgré la distance, elle serait lancée
 Par son propre désir où tu veux habiter.:
@@ -757,7 +757,7 @@ Qui doit subir le bon vouloir du Temps hautain,
 Sans jamais recevoir de ces deux éléments
 Que des pleurs, lourds témoins d'un double enchaînement.
 
-Les autres, l'air léger, le feu purifiant, 1128
+[p. 57] Les autres, l'air léger, le feu purifiant, 1128
 ( É Vers toi volent toujours, où que mon être vive;
 L'un est Penser subtil, l'autre Désir fuyant, Lee
 ; Quand ces vifs éléments partent dans les hauteurs, à Ne
@@ -770,7 +770,7 @@ Ils viennent d'arriver, me font le conte heureux UN
 ; De l'heureuse sdhté qui me comble de joie! Se
 Joyeux enchantement qui par trop peu subsiste, 6°
 ‘TS Car je te les renvoie et redeviens tout triste … ARE:
-De SEE
+[p. 58] De SEE
 
 Et mon œil et mon cœur sont en lutte mortelle Let
 
@@ -789,7 +789,7 @@ Et de l'œil lumineux et du cœur attendri. à
 Et mon œil eut pour part ta forme et ta couleur, An.
 Et mon cœur eut l'intime amitié de ton cœur. à
 
-Une ligue entre l'œil et le cœur est formée, 3 hi:
+[p. 59] Une ligue entre l'œil et le cœur est formée, 3 hi:
 . Pour échanger en paix des bienfaits mutuels: Ge: »
 La vue est-elle en pleurs, d'un regard affamée”?
 Le cœur étouffe-t-il de ses soupirs cruels?
@@ -804,7 +804,7 @@ Et, gardant ses gardiens, je garde mon amour.
 à S'ils tombent au sommeil, l'Astre peint de mes cieux At;
 - Réveïlle pour ma joie et mon cœur et mes yeux.
 
-J'ai pris le soin de mettre, en partant en voyage, MEUN
+[p. 60] J'ai pris le soin de mettre, en partant en voyage, MEUN
 Mes plus menus bijoux sous de très forts verroux; pi.
 En un repos tranquille ils sont, pour mon usage,
 \IERR Sauvés des ravisseurs par des gardiens jaloux.
@@ -819,7 +819,7 @@ CIRE D'où tu sors à ta guise, en tous lieux, en tous temps.
 J'ai peur qu'en cet écrin même lu ne sois pris: *.
 je.. L'Honneur fait le larron pour ravir un tel prix! à
 
-Contre le temps, s'il doit venir, où mes défauts
+[p. 61] Contre le temps, s'il doit venir, où mes défauts
 En toi ne trouveront qu'un sourcilleux comptable,
 Où, voulant arrêter la dépense et le taux, "2 +15 »
 Tu les contrôleras d'un œil impitoyable;
@@ -837,7 +837,7 @@ Pour t'aimer, je ne puis trouver de raison, moi!
 Ne Pre eu FRE CRU
 
 les isonnets de Shakespeare 0000
-Je traîne en route un cœur pesant comme un plomb vil
+[p. 62] Je traîne en route un cœur pesant comme un plomb vil
 DU Et quand mon lent effort à l'auberge m'amène, le
 ‘Aa Mon gémissant repos soupire à mon exil: A À
 en « Loin de l'Ami, chaque mille franchi Ceñtraine! »
@@ -852,7 +852,7 @@ Et le pauvre y répond de sourds gémissements FUI
 Plus déchirants pour moi que pour lui sa blessure;
 .Qu'en avant est ma peine et ma joie en arrière! Et
 
-Voici comment l'amour peut pardonner l'offense
+[p. 63] Voici comment l'amour peut pardonner l'offense
 De ce pas lent et languissant, quand je m'en vais
 Comment fuir au galop l'attrait de ta présence?
 Mais, au retour, comment t'absoudre, à pauvre bête,
@@ -866,7 +866,7 @@ Par amour excusant ma rosse et son méfait: HÉTE
 « Puisqu'en quittant l'Ami, tu marchas à ta guise, À
 L'ONR se Garde ton amble égal: moi, j'ai l'aile des brises!
 
-Je ressemble à ce riche, auquel sa clef bénie DAS;
+[p. 64] Je ressemble à ce riche, auquel sa clef bénie DAS;
 Verse la volupté d'un suave trésor, Es 2018
 Suprème bien qu'avec prudence il se dénie NAS
 Pour n'en pas émousser l'exquis aiguillon d'or.
@@ -883,7 +883,7 @@ En des jours éclatants pour en dorer l'éclat.
 de Béni sois-tu, joyau dont le haut prix embrase
 Qui te cherche d'espoir, qui trouvé d'extase! À "4
 
-3 quel limon subtil fûtes-vous donc pétri,
+3 [p. 65] quel limon subtil fûtes-vous donc pétri,
 A Vous qu'escortent partout des visions sans nombre;
 - Tout homme n'a qu'une ombre et vous, grand favori, FES À
 ne Qui n'êtes qu'un pourtant, prêtez à tout votre ombre.
@@ -898,7 +898,7 @@ Et chaque être béni nous reflète votre àme! Le
 Vous possédez de toute grâce une parcelle, 7,180
 Vous seui avez, sous le soleil, le cœur fidèle!
 
-Nr, Oh! combien la beauté nous apparaît plus belle
+Nr, [p. 66] Oh! combien la beauté nous apparaît plus belle
 Quand pour pur ornement elle a la vérité.
 Le pénétrant parfum que la rose recèle
 Embellit à nos yeux sa grâce et sa beauté. Foi
@@ -913,7 +913,7 @@ Font un exquis parfum de leurs exquises morts!
 Ainsi doit se faner la rose de ta vie;
 de Mais ton vrai cœur, je le distille en poésie! Re”
 
-À Ni le marbre au grain dur, ni l'or des mausolées
+[p. 67] À Ni le marbre au grain dur, ni l'or des mausolées
 Royaux ne survivront à mes sonnets puissants:
 A Les lettres de ton nom y brilleront coulées
 En un métal sauvé des souillures du temps. ".<
@@ -941,7 +941,7 @@ Plus béni sourira le moment du retour!
 Notre exil'est encor l'hiver sombre et morose
 Ds. Qui donne un triple charme à la saison des roses. NUS
 
-Qu''ai-je autre chose à faire, humble et soumis esclave, Le.
+[p. 69] Qu''ai-je autre chose à faire, humble et soumis esclave, Le.
 - Qu'à guetter le caprice ailé de vos désirs?
 Le vaisseau de mes jours sans vous n'est qu'une épave sf:
 Et mon service est vain s'il n'est votre plaisir. Dei
@@ -958,7 +958,7 @@ L'amour est fou: le mien à ce point vous révère
 Qu'en vos actes obscurs il ne voit que lumière. à a
 
 dat les sonnets de Shakespeare
-11 me défend, le dieu qui me fit votre lige, VI
+11 [p. 70] me défend, le dieu qui me fit votre lige, VI
 De peser en esprit le temps de vos loisirs,
 LIN De demander raison des heures qui m'affligent,
 a Moi, le vassal soumis à votre bon plaisir.
@@ -972,7 +972,7 @@ De tout ce qui vous plaît: assez il vous protège “5
 où Pour vous pardonner mème un crime contre vous.
 Je dois attendre, alors qu'attendre est un enfer,
 wi). Sans vous blâmer de ces plaisirs, bons ou pervers.
-à ET TAN
+[p. 71] à ET TAN
 
 n'est rien de nouveau, si tout est renaissance, À
 Nos cerveaux en travail, dupés et condamnés, “4
@@ -989,7 +989,7 @@ Ou si le temps en marche a laissé l'homme en place. #4
 Mais à des dieux moins beaux les harpes en allées:
 Égrenaient le tribut de leurs strophes aïlées!
 
-SE Les flots s'en vont mourir aux rives caillouteuses; ME
+SE [p. 72] Les flots s'en vont mourir aux rives caillouteuses; ME
 MMS: Nos minutes, comme eux, se hâtent vers leur fin:
 L'une glisse après l'autre sa course onduleuse —
 
@@ -1005,7 +1005,7 @@ Rien ne résiste au fer de sa faulx sans remords.
 Dre Au ciel de l'avenir, malgré sa main cruelle,
 Ta gloire avec mes vers s'envole à tire d'aile!
 
-Le 55 toi qui le veux, quand ton errant fantôme (3
+[p. 73] Le 55 toi qui le veux, quand ton errant fantôme (3
 Aux tourments de la nuit soulève mes cils lourds?
 Est-ce toi qui le veux, quand le sommeil qui chôme Rare
 Me laisse en proie aux masques faux de mon amour?
@@ -1021,7 +1021,7 @@ Veille au chevet du mort vaincu qu'est mon repos!
 . Loin, loin de ton ami, mais d'autres cœurs trop près!
 
 les sonnets de Shakespeare
-ï Due L'amour de ma personne envahit et possède
+ï Due [p. 74] L'amour de ma personne envahit et possède
 ee! Mes yeux, mon corps, mon âme: iltient tout en
 A Contre ce mal rongeur il n'est point de remède ton À
 Tant il pénètre avant dans le sol de mon cœur.
@@ -1036,7 +1036,7 @@ De cet indigne amour inique et rebutant.
 ! à En peignant mon soir gris de l'aube de vos traits, 2740)
 C'est un autre moi-même, Ami, que j'adorais!
 
-Sur mon amour comme sur moi la main perfide ne
+[p. 75] Sur mon amour comme sur moi la main perfide ne
 Du Temps va s'alourdir, l'écraser, le meurtrir, (
 L'Heure draïner son sang, herser son front de rides,
 Et son jeune matin, d'un souple élan, gravir
@@ -1054,7 +1054,7 @@ Et lui, de leurs sillons, sortira toujours vert! TE
 
 se les sonnets de Shakespeare.
 
-JAI Lorsque je vois le bras du Temps louche et cruel
+JAI [p. 76] Lorsque je vois le bras du Temps louche et cruel
 Violer le tombeau riche et fier de nos pères; PAS
 
 À Et la mort s'asservir jusqu'au bronze éternel,
@@ -1070,7 +1070,7 @@ Qui viendra m'arracher mon amour sans défense. À
 C'est un penser de mort qu'en pleurant de prévoir ME
 La mort de ce qu'on garde, ah! sans garder l'espoir. À
 
-Bronze et marbre, et la terre et la mer infinie
+[p. 77] Bronze et marbre, et la terre et la mer infinie
 Voient leur pouvoir soumis au sceptre de la mort: a
 Comment à sa fureur la Beauté, fleur bénie,
 Pourrait-elle opposer son délicat effort,
@@ -1085,7 +1085,7 @@ Et crie au ravisseur du Beau: « Je te défends! » je
 — Personne, à moins que par miracle une encre noire #4
 Ne rende à mon amour la vie avec la gloire!
 
-de tout j'aspire au repos de la mort;
+[p. 78] de tout j'aspire au repos de la mort;
 
 500, 15 Las de voir la vertu vivre déguenillée, (ES )
 La nullité drapée en ses oripeaux d'or, Ne
@@ -1100,7 +1100,7 @@ ANR Et les sots, en docteurs, régentant le génie,
 Lassé de tous ces deuils, je voudrais m'y soustraire;
 Mais mourir — c'est laisser mon amour solitaire! PRE.
 
-à 24 lui faut-il vivre en ces jours corrompus
+à 24 [p. 79] lui faut-il vivre en ces jours corrompus
 Le Et bénir de sa grâce un univers impie? +.
 Du suc de sa vertu voir le Péché repu, Res
 ï Voir la poudre et le fard copier son front pur, on
@@ -1114,7 +1114,7 @@ Et, fière d'autres gains, vit sur son aumoniére. LU
 Ne - L'opulente beauté des anciens jours heureux,
 DL. VPar lui seul se conserve en ces temps désastreux. sie
 
-Sa joue est le tableau des jours évanouis:
+[p. 80] Sa joue est le tableau des jours évanouis:
 "es Où naissait et mourait le beau, comme une plante, i\57eS
 1104 Où ces bourgeons bâtards, d'hier épanouis,
 N'osaient encor parer une beauté vivante; LA
@@ -1132,7 +1132,7 @@ Sans ravir aux vieillards un masque de jeunesse. à
 a Grâce à lui, la Nature en un tableau précis
 Révèle à l'art menteur sa beauté de jadis!
 
-Ce que les yeux du monde ont vu de ton image
+[p. 81] Ce que les yeux du monde ont vu de ton image
 Semble parfait aux plus chers vœux des cœurs amis: #7
 Toutes les voix de l'âme ont rendu cet hommage
 Au front nu qui courba tant de fronts ennemis. +0
@@ -1157,7 +1157,7 @@ Mais, comment ta beauté perd-elle son parfum?;
 — Aux sens vils du commun son effluve est commun. Es
 
 a les sonnets de Shakespeare NOR
-pause Mais le blâme jamais ne façonne le crime,
+pause [p. 82] Mais le blâme jamais ne façonne le crime,
 Car le scandale au front vise les héros purs,
 Rehausse de soupçon l'or des beautés sublimes,
 Noir corbeau qui du ciel pàlit le pâle azur.
@@ -1172,7 +1172,7 @@ Ou sans assaut, ou sans effroi, toujours vainqueur;
 AN Si nulle ombre de mal ne ternissait ta flamme,
 Tu serais le seul roi du royaume des âmes! NL.
 
-Esgez de me pleurer quand cessera le glas:
+[p. 83] Esgez de me pleurer quand cessera le glas:
 Lugubre et languissant qui donne avis au monde #4]
 Que je fuis cet univers immonde à grands pas Le
 Pour aller demeurer avec les vers immondes.
@@ -1187,7 +1187,7 @@ Laissez l'amour erouler avec le corps fragile.
 Vous! voir ce monde sage et scruter votre deuil,
 Et rire de nous deux quand l'un est au cercueil! à
 
-‘ti Oh! de peur que le monde, Ami, ne vous impose «
+[p. 84] ‘ti Oh! de peur que le monde, Ami, ne vous impose «
 De dire l'attrait fort qui vivait en mon sein +10
 Et me fait chérir mort, qu'en l'oubli je repose
 Un seul mérite en moi vous chercheriez en vain.:
@@ -1204,7 +1204,7 @@ Moi, je rougis de voir ce que je donne au monde;
 
 Et vous, vous rougiriez de mon âme inféconde. "4
 
-En moi tu vois l'automne où l'année agonise,
+[p. 85] En moi tu vois l'automne où l'année agonise,
 Où la feuille jaunit et meurt sur les rameaux,
 Pour tomber des arceaux qui tremblent sous la bise,
 Chœurs nus et délabrés où chantaient les oiseaux.
@@ -1222,7 +1222,7 @@ Pressé d'aimer ce qui demain devra s'éteindre.
 
 les sonnets de Shakespeare
 
-LA Mais sois content, Ami: quand la rude sentence
+[p. 86] LA Mais sois content, Ami: quand la rude sentence
 M'aura sans caution, frappé du coup fatal,
 Ces vers où survivra ma défunte existence
 Te resteront comme un vivant mémorial.

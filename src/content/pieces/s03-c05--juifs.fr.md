@@ -223,7 +223,7 @@ deux conseillers israélites sur quarante-cinq et de
 4 deux maîtres des requêtes sur trente-deux, — à la
 Cour de Cassation, d'un conseiller sur quaranteLe.
 
-4 cinq, — à la Cour d'Appel de Paris, de deux conseil-
+4 [p. 8] cinq, — à la Cour d'Appel de Paris, de deux conseil-
 , lers sur soixante-deux, — pour rendre la haute tice en France boiïteuse et vénale. — A la Cour des
 Comptes, pas un. — Aux Affaires Étrangères, par » principe, personne. — A l'Instruction Publique
 2 voyez les directeurs, les recteurs, même les doyens
@@ -247,7 +247,7 @@ camaraderies politiques ou par le fonctionnement
 paresseux des hiérarchies automatiques, et personne
 : encore dans ce pays ne reprocherait sérieusement à
 
-un Darmesteter son traitement de Professeur à la.
+[p. 9] un Darmesteter son traitement de Professeur à la.
 Faculté des Lettres, à M. Henri Weil ou à M. Salomon Reinach leurs jetons de présence à l'Académie
 des Inscriptions. — Et je n'oublie pas non plus les
 
@@ -277,7 +277,7 @@ poètes, d'artistes, d'humanistes, de philosophes. Or,
 
 cette invasion gigantesque se produit fatalement
 
-chaque fois que se présentent des circonstances
+[p. 10] chaque fois que se présentent des circonstances
 analogues à celles qui ont provoqué le mouvement
 de la Renaissance. Les Juifs de France avaient vécu,
 de longs siècles, esclaves et méprisés, séparés absolument des autres sujets du roi, sans aucun droit à
@@ -299,7 +299,7 @@ jeunes gens israélites vers les professions libérales
 s'est accentué, s'ils sont chaque jour plus nombreux
 ceux qui, fils de drapiefs, de banquiers et de colporsoit que cette autre vie leur apparaisse comme plus
 
-élevée intellectuellement que celle de leurs pères,
+[p. 11] élevée intellectuellement que celle de leurs pères,
 soit pour échapper par une « carrière sûre » aux ha-
 : sards et aux tracas des affaires, ce n'est pas à notre
 démocratie de leur en faire un reproche, ni surtout
@@ -325,7 +325,7 @@ leur application constante, de leur ténacité au
 travail.
 Reste le monde des affaires. Je ne voudrais pas
 
-rappeler l'argument trop banal: les Juifs, installés
+[p. 12] rappeler l'argument trop banal: les Juifs, installés
 partout d'une façon précaire, à la merci d'un caprice
 princier, écartés de la propriété territoriale, écartés
 des corporations, et obligés de recourir, pour
@@ -348,7 +348,7 @@ jeunesse encore hardie pour « chercher autre chose
 leur mandarinat, ces jeunes gens méprisaient ou
 blämaient autour d'eux, jusque chez ceux dont la.
 volonté de « gagner de l'argent » leur avait assuré
-44 les moyens d'être des mandarins. Ils ont s'apercevoir que l'argent est indispensable pour vivre,
+44 les moyens d'être des mandarins. Ils ont [p. 13] s'apercevoir que l'argent est indispensable pour vivre,
 qu'il faut en acquérir par sa propre activité sil'on
 veut un jour donner à ses enfants la même vie qu'on
 a vécue soi-même, qu'on est plus indépendant quand
@@ -371,7 +371,7 @@ tirer d'affaire » entretient merveilleusement le jeu
 de leurs organes, c'est par une loi toute naturelle.
 Leurs adversaires n'ont pas à s'étonner de leur
 souplesse, de leur énergie et de leur ténacité, et,
-partant, de leur richesse même: c'est eux qui les
+[p. 14] partant, de leur richesse même: c'est eux qui les
 condamnent à être riches.
 Douce condamnation sans doute, si elle avait
 À toujours son plein effet! Mais de ce que les Rothschild sont juifs, et les Cahen d'Anvers, et les Furtado, il serait d'un raisonnement trop simpliste ou
@@ -393,7 +393,7 @@ n'en est pas moins vrai que là comme partout les de
 5 très riches sont les moins nombreux, et ceux qui
 : (1) Revue socialiste, numéro 173, de mai 1899, DORE
 
-gagnent leur vie à la force du poignet, la majorité.
+[p. 15] gagnent leur vie à la force du poignet, la majorité.
 Les Juifs ne sont pas un bloc. Il a autant de
 différences de fortune, d'habitudes, d'âme entre
 les barons de l'avenue Marigny et la colporteuse à
@@ -418,7 +418,7 @@ places soient prises par des Savoyards? — J'ajoute
 enfin que, quand même tous les Juifs de France
 seraient rentiers dodus et puissants financiers,
 quand il n'y aurait parmi eux ni ces petits employés qui ont tout simplement besoin de gagner
-leur vie, ni « ces ofliciers de fortune » qui n'ont
+[p. 16] leur vie, ni « ces ofliciers de fortune » qui n'ont
 d'autre fortune que leur solde, ni ces tristes mé-
 
 ; nages qui croupissent dans les ruelles du Marais
@@ -441,7 +441,7 @@ d'argent, des hommes de Bourse. Quand, à la nouvelle du désastre de Waterloo, 
 é. n'y avait pas de Rothschild, petits ni grands, à la
 Bourse de Paris.
 
-A la foule de ceux qui, sans être antisémites en
+[p. 17] A la foule de ceux qui, sans être antisémites en
 principe, suspectent le Juif toujours, on peut citer les
 exemples les plus variés de la misère juive, depuis
 le marchand de poissons algérois jusqu'au savetier
@@ -464,7 +464,7 @@ Paris devait, par son seul exemple, attirer dans la
 même ville et le même métier un autre Juif de Bordeaux. Je ne crois pas que personne songe à s'étonner que les « Terre-Neuviens » se connaissent entre eux, ni que les « Barcelonnettes » constituent une à
 colonie française à Mexico.
 
-Mais croire qu'ils se prêtent un mutuel appui,
+[p. 18] Mais croire qu'ils se prêtent un mutuel appui,
 sacrifiant chacun ses petits intérêts pour le plus
 grand succès des ambitions communes d'un groupe,
 c'est mal connaître la nature humaine ou prêter aux
@@ -491,7 +491,7 @@ suspicion générale, de se détacher le plus nettement
 intimement possible au groupe où l'on était fier
 ; d'entrer, de rompre les ponts derrière soi; et les cas
 
-que je pourrais citer sont nombreux, où, au lieu
+[p. 19] que je pourrais citer sont nombreux, où, au lieu
 d'accueillir aimablement le jeune homme qui s'efforçait d'être jugé dignus intrare à son tour, on le
 recevait avec une froideur volontiers hostile: peutêtre mal dégrossi, encore imprégné sans doute des
 habitudes anciennes, il pouvait compromettre, en
@@ -516,7 +516,7 @@ que le roi.
 autre qui repose sur une connaissance trop superficielle des faits. On se représente la société juive
 comme formant un tout dont l'étroite cohésion
 
-serait due à une communauté absolue d'origine, de
+[p. 20] serait due à une communauté absolue d'origine, de
 goûts et d''habitudes. Rien'n'est moins exact.
 
 La société israélite de Paris, par exemple, se
@@ -542,7 +542,7 @@ France, d'y établir la « maison de commission
 Dreyfus.
 L'autre catégorie est beaucoup moins autochtone.
 É 4 Originaires d'au delà du Rhin et du Danube, nés
-de familles qui avaient pour la plupart acquis
+[p. 21] de familles qui avaient pour la plupart acquis
 déjà quelque fortune dans les Bourses de Francfort
 ou de Vienne, ils ne sont venus en France qu'assez
 tard: leur arrivée a dû coïncider avec la grande
@@ -567,7 +567,7 @@ volontiers: pas de doute attristé, plutôt des sourires à
 et des insinuations: « Ce n'est pas un des nôtres, à
 celui-là, un de ceux dont se défie toujours votre
 patriotisme étroit: pas de mélange chez ce Dreyfus,
-il est de chez vous tout à fait, c'est un vieux Français sans alliances et sans origines suspectes, un
+il est de chez vous tout à fait, c'est un vieux [p. 22] Français sans alliances et sans origines suspectes, un
 À bourgeois, un Mulhousien.. »
 Quatre ans plus tard, tout était changé. IL avait
 bien fallu, l'âme en détresse, constater que si, avec
@@ -593,7 +593,7 @@ et ceux du négoce, ceux de la rue Laflitte et ceux de
 la rue de la Lyre, ceux de Francfort et ceux de
 Strasbourg, ils étaient rejetés les uns vers les autres,
 
-par la faute de leurs ennemis, pêle-mêle, en foule
+[p. 23] par la faute de leurs ennemis, pêle-mêle, en foule
 misérable et désemparée, cohue de parias, comme
 au temps des exodes dont le souvenir, jusque-là
 pâle et froid, s'animait d'une étrange intensité de
@@ -616,7 +616,7 @@ campagne. La France aux Français! formule admirable parce qu'elle est sonore et
 signifier quelque chose... Et ce sont — suprême
 logique — les mêmes gens qui accusent les Juifs
 
-de « se faufiler » partout, d'occuper dans toutes les
+[p. 24] de « se faufiler » partout, d'occuper dans toutes les
 É branches de l'activité française des places émi-
 1 nentes, qui leur reprochent aussi de se tenir à
 « a l'écart du « milieu de se singulariser: autant dire
@@ -642,7 +642,7 @@ fit une moue glaciale, tout un jour, à quelqu'un
 À À. qui voulait lui présenter un polytechnicien du nom
 de Lévy... Lisez les avis mondains du Gaulois, du
 Figaro, de l'Écho de Paris: vous y trouverez les
-Litres les plus éclatants de la vieille noblesse française accolés aux blasons les plus hétéroclites de
+Litres les plus éclatants de la vieille noblesse [p. 25] française accolés aux blasons les plus hétéroclites de
 l'étranger. On parle très haut de sang français, de
 race pure, et, parmi les plus acharnés nationalistes,
 on échange son nom contre des millions américains
@@ -667,7 +667,7 @@ Mecklembourg, le prince de Galles, le duc de
 Chartres et le grand-duc Vladimir, qu'entre l'un
 quelconque de ces messieurs et leurs compatriotes
 
-Georges Delahache d'état populaire, le brasseur de Nuremberg, le batelier de la Tamise, le moujik et le camelot…
+Georges Delahache [p. 26] d'état populaire, le brasseur de Nuremberg, le batelier de la Tamise, le moujik et le camelot…
 
 Nous n'allons pas dire pourtant qu'ils ne sauraient
 
@@ -690,7 +690,7 @@ Français qu'eux. Remarquez même que les habi- tants des villes sont certaineme
 ; du moins les plus émus par ces querelles, qu'ils se
 
 montrent, dans l'ardeur de la dispute, les plus injustes et les plus acharnés, et que c'est eux préci- à sément que le doute rendrait plus circonspects s'ils
-songeaient un seul instant combien leur « nationalité » est précaire, étant le produit d'éléments
+songeaient un seul instant combien leur [p. 27] « nationalité » est précaire, étant le produit d'éléments
 hétérogènes que le hasard de la vie sociale a accouplés sans se demander d'où ils venaient...
 Sans doute, il y a centans, les Juifs ne comptaient
 pas dans la nation française, et les noms qu'ils
@@ -715,7 +715,7 @@ l'humanité: « des mots! des mots! » que tout cela,
 si la démocratie française, au milieu des parfums
 4 de gloriole dont on l'encense, vient faire comme un
 
-reproche de cette émancipation généreuse à ceux
+[p. 28] reproche de cette émancipation généreuse à ceux
 mêmes qu'elle a affranchis.
 semblerait, d'après les discours et les actes de
 ces gens, que nul ne saurait être patriote, hors eux
@@ -738,7 +738,7 @@ contre lui, celui-là a quelque chance d'être aussi
 ! Français qu'homme de France. J'imagine, après
 6 tout, que les royalistes, qui forment une moitié
 
-du nationalisme militant, ne vont pas jusqu'à
+[p. 29] du nationalisme militant, ne vont pas jusqu'à
 renier le cardinal Giulio Mazarini, et que les impérialistes qui en forment l'autre moitié ne refusent
 pas la qualité de Français au lieutenant d'artillerie
 Buonaparte…
@@ -764,7 +764,7 @@ nom du peuple français » et de l'armée française,
 
 Arthur Chuquet, Histoire de la Guerre de 1870-1871.
 
-Georges Delahache laisse dévier à l'audience l'affaire Esterhazy en
+Georges Delahache [p. 30] laisse dévier à l'audience l'affaire Esterhazy en
 affaire Picquart, ouvre toutes grandes les portes sur
 la foule tandis qu'on accuse et les ferme brusquement dès que l'accusé prend la parole pour
 se défendre. Cela n'est pas juste, et cela n'est
@@ -786,7 +786,7 @@ prisonnier lointain le contre-coup de tous les efforts
 faits ici pour le sauver, aggravant les doubles
 cloisons par les doubles boucles. Cela n'est pas humain, et cela n'est pas français.
 Laissons de côté les cas particuliers. Nous avons à 30 JUIFS
-un témoignage plus général de ce que peut l'éducation, de la force inéluctable avec laquelle le
+[p. 31] un témoignage plus général de ce que peut l'éducation, de la force inéluctable avec laquelle le
 contact de la société ambiante et l'habitude de vie
 première transforment les résidus de l'atavisme
 c'est précisément ce fait que tous les jeunes gens de
@@ -807,7 +807,7 @@ Juifs qu'on vilipende représentaient un peu parmi
 ; nous cet esprit anglo-saxon qu'on exalte. Et M. Jules
 Lemaître, qui a « lancé » le livre de Demolins et le
 Les Juifs de France, dont le sens naturel s'avivait
-; encore sous les piqûres d'épingle de l'injure quotidienne, devaient souffrir péniblement de tant
+; encore sous les piqûres d'épingle de l'injure [p. 32] quotidienne, devaient souffrir péniblement de tant
 d'inconséquences. Mais c'était pour eux autre
 chose qu'une souffrance intellectuelle et théorique
 en doutant de leur patriotisme, on touchait peutêtre à la corde la plus sensible de leur être intime.
@@ -829,7 +829,7 @@ d'âme de nos concitoyens perdus, à mettre en scène
 quatre personnages importants de petite ville (x), À
 (1) J.-J. Weiss, Au Pays du Rhin, Charpentier, 1886.
 
-qui, réunis au frais dans le jardin de la brasserie,
+[p. 33] qui, réunis au frais dans le jardin de la brasserie,
 bavardent en vidant des chopes. Le notaire, fils de
 l'ancien juge de paix, n'aime pas les Allemands,
 mais il trouve que « tout n'est pas si mauvais dans
@@ -857,7 +857,7 @@ baïssant la voix, il s'exprima de la sorte: « Et moi,
 « France! Vous m'amusez, monsieur Mathias, avec
 « la justice du juge de paix, C'est une politique
 
-« qu'ils ont pour nous amadouer.. J'ai trimé long-
+[p. 34] « qu'ils ont pour nous amadouer.. J'ai trimé long-
 « temps; j'ai maintenant du bien; je voudrais faire
 « quelque chose de mes fils... Comment? Si mon
 « fils cadet, qui est toujours dans les livres, travail-
@@ -884,7 +884,7 @@ baïssant la voix, il s'exprima de la sorte: « Et moi,
 Et en fait, je sais de ces Israélites d'Alsace des
 traits de délicatesse patriotique et de fidélité tenace
 
-qui mériteraient d'être contés. Et je sais quelle
+[p. 35] qui mériteraient d'être contés. Et je sais quelle
 amertume les vieux sentent remonter au cœur
 quand ils repassent aujourd'hui, aux vacances, la
 frontière nouvelle, quand ils revoient les villages
@@ -913,7 +913,7 @@ Français avant tout, nerveusement et bruyamment Français. Parcourez les listes
 constituées un peu partout après la guerre, et demandez à Déroulède s'ils ne s'étaient pas enrôlés en foule, lors de la fondation, dans
 sa Ligue des Patrioles.
 
-des raisons analogues et avec autant de sincérité.
+[p. 36] des raisons analogues et avec autant de sincérité.
 
 Poursuivis, suspects, haïs, traqués dans leurs pays, ils étaient venus vers la France parce que la France, disait-on, était accueillante et généreuse. Et en
 
@@ -940,7 +940,7 @@ ne loyaux, ils se donnèrent corps et âme à leur nou-
 À sorte d'amertume à l'égard des frères d'autrefois qui
 n'avaient plus voulu d'eux, et peut-être un âpre
 
-désir, très humain, de mettre en valeur avec plus
+[p. 37] désir, très humain, de mettre en valeur avec plus
 d'énergie chaque jour toutes leurs qualités
 d'hommes et de citoyens, pour provoquer chez leurs
 persécuteurs, en même temps que le remords d'un
@@ -965,7 +965,7 @@ que les massacreurs des tramways d'Alger...
 J'ai pu montrer que la « suprématie des Juifs »
 n'est qu'un mot, qu'on exagère en parlant de leur
 
-solidarité, qu'on calomnie en niant leur patriotisme, — et je n'ai peut-être convaincu personne,
+[p. 38] solidarité, qu'on calomnie en niant leur patriotisme, — et je n'ai peut-être convaincu personne,
 j'entends de ceux qui ont une opinion contraire.
 Même si leur conviction est ébranlée par ces raisonnements, nos adversaires n'acquiesceront que
 du bout des lèvres, comme ces timides auxquels,
@@ -989,7 +989,7 @@ une vieille discipline intellectuelle, morale et
 a sociale, contre celui qui, plus indépendant, plus
 É. ‘capable d'initiative et d'énergie, plus désireux
 
-d'arriver à quelque chose sur cette terre, cherche à
+[p. 39] d'arriver à quelque chose sur cette terre, cherche à
 « réussir » avec plus de persévérance et d'ingéniosité; la haine aussi de celui qui mène péniblement
 une vie médiocre contre un groupe d'hommes, dont
 beaucoup, pauvres aussi à l'origine, sont parvenus
@@ -1011,7 +1011,7 @@ Augustin Thierry, Taine, Michelet l'ont répété
 en ce pays plus peut-être qu'en tout autre subsiste
 l'antagonisme entre les conquérants et les conquis,
 
-entre les seigneurs qui pendant des siècles furent
+[p. 40] entre les seigneurs qui pendant des siècles furent
 1 les maîtres, et les humbles qui pendant des siècles
 ne vécurent que par et pour les seigneurs. Brisés,
 par 89, les premiers ne se sont jamais consolés de
@@ -1038,7 +1038,7 @@ rois l'éclat du titre ne leur assurent plus qu'une
 supériorité très vaine et très illusoire. Ils étaient les
 35 premiers jadis, même pauvres; aujourd'hui, même
 riches, ils ne sont plus les premiers de droit. Dans
-la vie ordinaire, les nécessités politiques et sociales,
+[p. 41] la vie ordinaire, les nécessités politiques et sociales,
 … les relations mondaines, la communauté des habi_ tudes et des opinions, ont pu, entre catholiques,
 atténuer certaines aversions — quoique le feu couve
 toujours et que les moindres flammèches d'une dis-
@@ -1061,7 +1061,7 @@ les « parvenus » de leur monde: le souvenir de la
 de cette soumission dont l'Église pendant des
 k. siècles inculqua la nécessité aux âmes des fidèles,
 traduisant ainsi dans le langage social l'idée sublime
-de résignation pour en faire un procédé très pratique de gouvernement. Enfin l'antisémitisme constituait pour eux un moyen facile de se refaire une
+de résignation pour en faire un procédé très pratique de gouvernement. Enfin l'antisémitisme [p. 42] constituait pour eux un moyen facile de se refaire une
 vertu en rejetant sur un bouc émissaire la responsabilité de tous les crimes et de toutes les hontes,
 de diminuer leur impopularité en spéculant sur celle
 des autres, et de montrer du doigt d'autres insolentes fortunes pour que les leurs échappassent
@@ -1084,7 +1084,7 @@ louis par mois. Et si l'on a été obligé, pour subsister quand même, de vendr
 k. mais qui n'était pour rien dans la débâcle, une
 À chasse, un domaine, des collections précieuses,
 
-avouez que l'injure est trop tentante, et qu'il faudrait, pour observer la dignité du silence, une trop
+[p. 43] avouez que l'injure est trop tentante, et qu'il faudrait, pour observer la dignité du silence, une trop
 belle âme.
 
 Voilà par quel processus psychologique et quelles
@@ -1110,7 +1110,7 @@ une séance d'inspection générale, ce n'était rien
 qu'une mauvaise petite querelle de bureaucrates
 jaloux, — ce n'était que les deux moitiés de la
 
-France qui se détachaient l'une de l'autre, le réveil
+[p. 44] France qui se détachaient l'une de l'autre, le réveil
 furieux, au grand jour, de deux intérêts et de deux
 esprits éternellement en lutte sourde, et le « beau
 tapage » rendu plus inévitable et peut-être avancé
@@ -1134,7 +1134,7 @@ tomber de sa voix pâle, avec la conscience d'une
 . sation, le 24 décembre 1898.
 ; (2) Lettre du capitaine Dreyfus à sa femme, décembre 1894.
 
-2 autorité tranquillement brutale, ces mots: « La quesF: tion ne sera pas posée lorsque M. Cavaignac,
+2 [p. 45] autorité tranquillement brutale, ces mots: « La quesF: tion ne sera pas posée lorsque M. Cavaignac,
 dans son cabinet ministériel, tenant devant lui le
 colonel Henry désemparé, eut la discrétion de ne
 ; pas pousser l'interrogatoire plus loin qu'il ne convenait aux désirs secrets d'un état-major embarrassé, — ou, au sortir de cet entretien, l'adresse de
@@ -1153,7 +1153,7 @@ Les Juifs sont et demeurent citoyens français.
 Si les Juifs de France savent comprendre qu'ils
 ont commis, par le seul fait d'avoir raison, une
 faute qu'on ne pardonne jamais; qu'ils ne peuvent
-pas plus compter qu'auparavant sur l'équité bienveillante de leurs concitoyens, qu'ils doivent être
+pas plus compter qu'auparavant sur l'équité [p. 46] bienveillante de leurs concitoyens, qu'ils doivent être
 plus rigoristes envers eux-mêmes que leurs plus
 âpres adversaires, et qu'enfin ils sont condamnés
 ù à la vertu, comme les protestants du dix-septième
@@ -1175,7 +1175,7 @@ tenu dans l'humanité? Les Juifs sont les Armé-
 Ils représentent, en face de la Force et du Nombre,
 l'inéluctable Droit.
 
-On peut à présent publier qu'il y a longtemps que
+[p. 47] On peut à présent publier qu'il y a longtemps que
 l'affaire Hervé est finie. Elle est finie du jour où
 M. Gustave Hervé, qui était professeur, mit les pieds
 dans les salles de rédaction de La Petite République.
@@ -1201,7 +1201,7 @@ nous dirons tout ce que nous savons de l'affaire Téry.
 Nous publions ci-après les articles de Hervé qui nous
 restaient sur le marbre.
 
-Une délégation d'ouvriers anglais, représentant
+[p. 48] Une délégation d'ouvriers anglais, représentant
 plusieurs centaines de syndicats et de coopératives,
 a été reçue à la Bourse du travail de Paris par plusieurs milliers de travailleurs français. Les ouvriers
 anglais venaient déclarer à leurs camarades français que
@@ -1240,7 +1240,7 @@ des nègres, sur leur route, à chaque station du chemin
 
 . à de fer, jusque sur le quai du port d'embarquement, les à travailleurs organisés et conscients leur crieront à la
 
-face: « A bas la guerre! Vivent les Chinois! Vivent les
+[p. 49] face: « A bas la guerre! Vivent les Chinois! Vivent les
 Boers ! »
 Un jour viendra où les travailleurs, au lieu de faire
 seulement la grève pour défendre leurs salaires, la proclameront pour entraver le départ de ces expéditions
@@ -1269,7 +1269,7 @@ ter leurs mines. Plus nous introduirons en Chine de à
 matériel de chemins de fer, plus nous importerons de
 . rails, de locomotives, de machines de toutes sortes,
 
-; plus tu auras de travail à l'usine, plus tes salaires s'élèveront.
+; [p. 50] plus tu auras de travail à l'usine, plus tes salaires s'élèveront.
 Et moi je te dis
 — Il y a là-bas, en Chine, 400 millions d'habitants
 habitués à se contenter pour toute nourriture d'une
@@ -1301,7 +1301,7 @@ trouves-tu pas déjà assez chargé? Paysan français,
 
 EMBARQUEMENT POUR LA CHINE
 
-En Ouvrier français, paysan français, les journaux et les
+En [p. 51] Ouvrier français, paysan français, les journaux et les
 gens bien pensants te diront
 — La France, seule des grandes nations, ne peut pas
 se désintéresser de la question de Chine; si les autres
@@ -1329,7 +1329,7 @@ volontaires dans les troupes de la marine pour imiter,
 que ce ne soient tout simplement de pauvres prolétaires, ignorants et inconscients, qui, crevant de faim
 chez eux, sontentrés à la caserne, qui leur procurait du
 moins une pitance régulière. A leur tête, quelques
-5 zaines d'officiers, tous plus décorés et plus empanachés:
+5 [p. 52] zaines d'officiers, tous plus décorés et plus empanachés:
 7 les uns que les autres, qui ont embrassé la noble profes-
 1 sion des armes, pour les mêmes motifs, ou plus souvent
 encore pour avoir un métier honoré, un uniforme brilà lant et bien vu des femmes.
@@ -1361,7 +1361,7 @@ Dur encore!
 
 à EMBARQUEMENT POUR LA CHINE
 
-Avec la candeur immense et la grosse naïveté que nos
+[p. 53] Avec la candeur immense et la grosse naïveté que nos
 lecteurs doivent commencer à me connaître, j'avais
 rêvé autre chose, j'avais rêvé, dans la bouche du premier magistrat de la République française, un langage
 autre que celui de l'empereur allemand. J'avais rêvé
@@ -1393,7 +1393,7 @@ devez respecter la vie des femmes et des enfants, souvenez-vous que vous luttez 
 qui nous avons de graves torts. »
 
 A défaut du chef attitré de la bourgeoisie, je rêvais
-que ce serait le maire de Marseille, l'élu du parti socialiste, qui donnerait à la France et au monde entier une
+que ce serait le maire de Marseille, l'élu du parti [p. 54] socialiste, qui donnerait à la France et au monde entier une
 grande leçon de morale internationale. Je rêévais qu'il
 s'abstiendrait de paraître dans le cortège officiel et
 qu'il expliquerait à ses électeurs son attitude dans une
@@ -1425,7 +1425,7 @@ pour obtenir surtout des officiers de Montélimar qu'ils
 3 ne recommencent pas à pisser en corps contre sa
 maison.
 
-Notre Conseil général est composé de radicaux pour
+[p. 55] Notre Conseil général est composé de radicaux pour
 qui toute la question sociale se confond avec la question cléricale. Un radical, par le temps qui court, c'est
 tout simplement un anticlérical, quelquefois même c'est
 tout au plus un mangeur de prêtres. Enlevez au clergé
@@ -1449,7 +1449,7 @@ très braves gens et des gens très braves que je respecte
 malgré leur crédulité, aillent dans les pays lointains à À
 leur corps défendant. Ils prétendent — et beaucoup
 
-disent vrai — qu'ils ne craignent pas le martyre: si
+[p. 56] disent vrai — qu'ils ne craignent pas le martyre: si
 dans leur apostolat ils le rencontrent, eh bien! qu'ils
 aillent au ciel tout droit, nous n'y voyons aucun inconko vénient, mais de grâce, qu'ils meurent en paix et ne
 à viennent pas nous demander ni notre argent ni nôtre
@@ -1484,7 +1484,7 @@ celui-là on en aurait trouvé dix autres. La vraie cause si de cet enthousiasme
 
 ‘LE duits manufacturés, créés à vil prix par le machinisme
 
-- moderne; il leur faut de la matière première à vil prix
+[p. 57] - moderne; il leur faut de la matière première à vil prix
 pour fabriquer à bon marché et soutenir la concurrence
 de leurs rivaux; alors, ces messieurs saisissent toutes
 les occasions — quand ils ne les font pas naître —
@@ -1514,7 +1514,7 @@ qu'il nous faut tenir notre rang dans le monde — sans
 doute notre rang parmi les peuples de proie. Il n'y a
 plus, après cette belle éducation, qu'à affubler nos glorieux soldats et leurs illustres chefs de culottes aux cou-
 
-: leurs criardes, de plumets tapageurs: après avo
+: [p. 58] leurs criardes, de plumets tapageurs: après avo
 grisé la vue par des exhibitions carnavalesques, il ne - mA, s'agit plus que de flatter l'oreille par des musiques, trompettes, cymbales et tambours; quand on a ainsi, inculqué, par tous les sens, par tous les pores, le
 
 3 respect et l'admiration de l'armée, les maîtres n'ont plus qu'à faire un signe, quand leur intérêt est en
@@ -1557,7 +1557,7 @@ te leur voler leur pays, quand ils ont besoin de se créer
 N. de nouveaux débouchés ou de nouveaux marchés pour
 TE leur commerce
 
-Nous connaïissions l'armée, école de discipline et
+[p. 59] Nous connaïissions l'armée, école de discipline et
 . d'abrutissement, étouffant l'esprit d'initiative, de libre
 examen et de révolte par une discipline de fer et des
 exercices machinaux complétant ou remplaçant avantageusement l'éducation de l'Église, faiseuse de résignés, d'esclaves ou de machines
@@ -1584,7 +1584,7 @@ travailleurs, soit pour les fusiller, soit pour les affamer?
 
 EN HOLLANDE
 
-Le journal anarchiste Les Temps Nouveaux conte
+[p. 60] Le journal anarchiste Les Temps Nouveaux conte
 à l'histoire de deux conscrits hollandais qui refusèrent
 d'entrer à la caserne et de servir la patrie.
 L'un d'eux, Wendt, est un chrétien qui a adopté les
@@ -1607,7 +1607,7 @@ et aussi logiquement, interpréter le commandement de
 Jésus condamnant la violence et le meurtre en ce sens
 qu'il ne faut jamais provoquer ni attaquer personne,
 Pos: mais qu'il n'est pas défendu d'user de la force pour re-
-60, pousser la violence; que le cas delégitime défense n'est
+60, [p. 61] pousser la violence; que le cas delégitime défense n'est
 peut-être pas inconciliable avec la parole divine; que,
 par conséquent, on peut, tout en étant chrétien, accepter d'être soldat, à condition de ne pas se laisser emF pioyer à une agression contre autrui.
 Wendt se laissa convaincre; il adressa alors à la reine
@@ -1635,7 +1635,7 @@ révoltés contre la sottise et l'iniquité de l'organisation
 actuelle, et qui croient, comme les socialistes, que le
 vrai remède à la douleur ou à la gène presque universelle, c'est une organisation nouvelle du travail qui
 
-mettrait le capital-terre, le capital-machines, et, en un
+[p. 62] mettrait le capital-terre, le capital-machines, et, en un
 mot, tous les instruments de travail aux mains des proË ducteurs associés; mais à la différence des socialistes
 è proprement dits, ils comptent pour opérer cette révolu-
 : tion sociale, fort peu sur l'embrigadement des masses
@@ -1662,7 +1662,7 @@ Ce qui est propre à l'anarchie, c'est la confiance
 passion à conformer leurs actes à leur idéal: « N'atten-
 , dez pas votre salut, disent les théoriciens de l'anarchie,
 
-ni d'un tribun éloquent, ni d'un politique habile, ni d'un
+[p. 63] ni d'un tribun éloquent, ni d'un politique habile, ni d'un
 Parlement; le salut est en vous. » Dans ce journal-ci,
 qui n'est pas anarchiste, je ne crains pas de dire que
 les plus belles intelligences, les plus hautes consciences,
@@ -1690,7 +1690,7 @@ antimilitaristes en vue d'un mouvement d'ensemble; À
 enfin, à donner de tels conseils, on risque le bagne,
 dans la République française, et je désire y aller le plus
 tard possible. C'est le souhait que je me suis présenté bn: has as "4
-15 à moi-même le premier janvier dernier, de bon matin,
+15 [p. 64] à moi-même le premier janvier dernier, de bon matin,
 
 2 avant d'aller présenter mes vœux aux amis.
 
@@ -1724,7 +1724,7 @@ M. Charles Guieysse au commencement de l'année
 scolaire et que lui-même a fort libéralement publiée
 
 dans Pages libres ”.
-Cahiers de la Quinzaine, 8, rue de la Sorbonne
+[p. 65] Cahiers de la Quinzaine, 8, rue de la Sorbonne
 : Nous avons des abonnés communs. L'un d'eux hésite
 à s'abonner à la troisième série des cahiers, qu'il aime;
 - beaucoup, parce que les cahiers, dit-il, ne lui profitent
@@ -1745,7 +1745,7 @@ trouve déjà considérable. Et s'il y avait beaucoup de
 villages où les cahiers profiteraient même à un seul
 - homme, un tel résultat passerait nos espérances
 4 d'aujourd'hui. Enfin si nos cahiers étaient brusque-
-- ment lus dans tous les villages de France, nous com_ mencerions à nous méfier, nous serions les premiers à
+- ment lus dans tous les villages de France, nous com_ mencerions à nous méfier, nous serions les premiers [p. 66] à
 nous méfier, parce que ce serait sans doute que nous
 aurions dit des bêtises. Et non seulement nous aurions
 de la méfiance, mais nous aurions peur, que cette
@@ -1778,7 +1778,7 @@ voulant pas refaire ici mon catalogue.
 sais qu'en effet la plupart de nos cahiers ne lui servent
 qu'à lui, en ce sens que seul dans son village il peut
 
-les lire. Et je maintiens que ces cahiers à extension
+[p. 67] les lire. Et je maintiens que ces cahiers à extension
 limitée ne sont pas moins indispensables.
 Quand un instituteur a mis son brevet supérieur par
 dessus son brevet simple, quand un professeur a mis
@@ -1810,7 +1810,7 @@ ne puisse pas échapper aux lois générales de l'esprit,
 c'est bien cet enseignement dont la matière est la
 variable humanité. Qu'un professeur de mathématiques
 
-Es se tienne assez mal au courant, c'est moins grave.
+Es [p. 68] se tienne assez mal au courant, c'est moins grave.
 
 Mais qu'un instituteur d'action ne se renouvelle pas
 2 régulièrement, cela est inadmissible.
@@ -1840,7 +1840,7 @@ briel Monod des croisades, ni M. Duclaux de la rage,
 dans n'importe quelle Université populaire, sans y avoir
 1 pensé. Nous savons tous comme est désagréable, dans
 
-une leçon qu'on écoute, la lecture de vieilles notes, et
+[p. 69] une leçon qu'on écoute, la lecture de vieilles notes, et
 comme elles y font l'effet d'un poids mort.
 La réparation organique, la reconstitution mentale
 est surtout nécessaire pour ceux de nous qui vivent
@@ -1871,7 +1871,7 @@ je vous le dirai en route. Ce qu'il y a d'urgent, c'est
 de prendre son temps, c'est de ne pas bafouiller, de
 réfléchir, de penser, de voir, de prévoir. Ce qu'ily a
 
-d'urgent, c'est de faire une heure de métaphysique et
+[p. 70] d'urgent, c'est de faire une heure de métaphysique et
 deux heures de morale par semaine. C'est de faire des
 retraites sur soi-même, avant et après de parler aux
 paysans. Savoir ce que l'on dit, savoir ce que l'on fait,
@@ -1904,7 +1904,7 @@ Monod avec lenteur et gravité, M. Duclaux, s'il parle
 
 -
 
-un peu vite, c'est son débit naturel, et non pour se
+[p. 71] un peu vite, c'est son débit naturel, et non pour se
 . dispenser de penser à ce qu'il dit.
 
 Surtout évitons de laisser croire que l'art, la philosophie et la science est faite pour les bourgeois, et que

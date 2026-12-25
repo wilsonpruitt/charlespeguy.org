@@ -105,7 +105,7 @@ Dans le calme bleuté de votre chambre close,
 LU TOITS
 NA ANR Etc.
 
-de 4 Et vous aussi ceux-là en robes neuves
+de 4 [p. 12] Et vous aussi ceux-là en robes neuves
 QU: Comme le rire en fleurs des jardins printaniers,
 : 18 Qui rêvent de vieillesse et de mains d'écoliers, (
 1140 Livres étincelants de l'empreinte des ors,
@@ -131,7 +131,7 @@ Parce que sur les plats rouges et effacés
 Parmi l'or blond du lierre et des roses en tresse,
 Sirise une couronne aux chiffres enlacés…; SA
 
-Vous aimez le passé dans votre âme d'artiste
+[p. 13] Vous aimez le passé dans votre âme d'artiste
 Len Comme ces paradis clairs des missels anciens, #4 né
 Le beau passé dont les livres sont les gardiens, ne):
 Le passé d'âge d'or, le seul qui soit réel...
@@ -140,7 +140,7 @@ Aujourd'hui n'est qu'un songe... à peine s'il existe.:
 
 12108
 
-4 sur une reliure en peau de truie estampée
+4 [p. 17] sur une reliure en peau de truie estampée
 le demi-jour pâle et bleu de la vitrine
 à Près d'une Bible grecque en veau fauve poli,
 : 0 Il est un irès vieux livre écaillé par loubli
@@ -150,7 +150,7 @@ Nulle couronne d'or de comte ou de marquis
 Ne greffe, en son blason d'azur enorgueilli,
 La devise d'émail où deux chiffres s'enlacent. de
 
-Ni feuillages de lierre enroulés en dentelle,
+[p. 18] Ni feuillages de lierre enroulés en dentelle,
 Ni filets d'arabesque aux ors-capricieux,
 Ni mosaïque à vif en dessins précieux,;
 : 10 Ne rehaussent l'éclat de ses paleurs mortelles.
@@ -207,7 +207,7 @@ Et maintenant, dans la vitrine sans écho,
 Engourdit de silence et crispe en sa jonchée
 Ce livre qui fut jeune et qui n'est plus qu'un mot.
 
-Reliure de Grolier
+[p. 21] Reliure de Grolier
 De maroquin strié de nervures brunies?
 Est d'un roux mordoré de feuillage d'automne
 Que le soleil dégrade en teintes infinies,
@@ -227,7 +227,7 @@ ASS Et seuls ouvrent encor de leurs doigts très pieux
 te Ces livres d'autrefois que le temps a blèmis,
 (ee Les amateurs fervents qui se souviennent d'eux.
 
-d'après une reliure en vélin
+[p. 23] d'après une reliure en vélin
 à la mémoire de José-Maris de Hérédia
 ( Le vélin blond greffé aux angles de lys d'or
 Recouvre pour la vie et drape pour la mort,
@@ -239,7 +239,7 @@ Semble l'äpre fil d'ombre aux quenouilles flottant
 Que sur l'estampe antique et le long de sa joue
 ‘fi Dévide à son fuseau l'inexorable Parque.
 
-: Mais l'or se défleurit et la blancheur s'efface;;
+: [p. 24] Mais l'or se défleurit et la blancheur s'efface;;
 à STE
 Et de fauves refleis nuancent le vélin
 41 ui, fané dans son rêve et pâle en son destin
@@ -271,7 +271,7 @@ Sous la ligne hésitante dont l'encre a blêmi,
 Et le sigle discret où chaque mot s'abrège,
 Quelque sens invisible et longtemps endormi. tu
 
-avant les Xylographes
+[p. 27] avant les Xylographes
 : Le plus beau livre ancien fut un livre de pierre À
 À Où toute la pensée humaine se résume,
 Comme le Moyen-Age extatique en prière À
@@ -279,7 +279,7 @@ Comme le Moyen-Age extatique en prière À
 Parmi l'envol fragile et léger jusqu'aux cieux
 Des cathédrales de granit et de lumière.
 
-sa C'est un livre vivant sculpté en toutes lettres 1]
+sa [p. 28] C'est un livre vivant sculpté en toutes lettres 1]
 
 EU, Où chacun dans sa douce ignorance peut lire,
 
@@ -326,14 +326,14 @@ Que la poussière efface et que blèmit le temps,
 
 Sur les riches vélins d'écriture amassée.
 
-Et le soir velouté de pourpre et bleu qui rampe,
+[p. 29] Et le soir velouté de pourpre et bleu qui rampe,
 ns. Découpant au profil rêveur de Notre-Dame,,
 « 3 Comme dans le mystère adouci d'une estampe,
 Des nimbes de lueur et des grappes de flamme,
 M'a fait songer à la Bible en couleurs d'antan
 Que m'expliquait ma mère, à mi-voix, sous la lampe.
 
-un livre de prix de l'an douze TANT
+[p. 30] un livre de prix de l'an douze TANT
 
 1 à mon cousin Marcel Bonnerot
 +114 fes comme un pastel et comme un vieux visage,
@@ -349,7 +349,7 @@ La tranche impérieuse et déjà effacée,
 Où se mêlent la pourpre et l'ombre nuancée,
 UN A les tons assoupis des étoffes anciennes.
 
-Sur le plat brun cerclé d'un double filet d'or, À
+[p. 31] Sur le plat brun cerclé d'un double filet d'or, À
 É. Nulle palme bombée et rigide ne tord
 Son orgueil périssable ou sa gloire incertaine. À
 Mais au feuillet de garde une simple étiquette,
@@ -365,7 +365,7 @@ Puisqu''il n'est demeuré de ce siècle pli
 Sous le trophée inverse et le laurier cueilli
 Que deux noms inconnus sur un livre de gloire. à
 
-en signet pour un livre de vers 2,270
+[p. 32] en signet pour un livre de vers 2,270
 
 un de ces longs soirs silencieux d'hiver,
 A Lorsque vous serez las de la vie et des choses,
@@ -383,7 +383,7 @@ Mettez, en souvenir des songes d'autrefois,
 14 1028
 Le signet odorant d'une fleur écrasée. À
 
-ù. en marge d'un Ronsard
+ù. [p. 33] en marge d'un Ronsard
 à Henri
 VRIL est descendu avec ses corbeïllées;
 È La chanson des oiseaux du ciel s'est éveillée;
@@ -394,7 +394,7 @@ Le. J'ai vu fuir devant moi, au détour d'une sente, “ai
 Sous le soleil qui les vêtait de rayons blonds,
 Un doux jeune homme aux bras de son adolescente.
 
-Ils se diront, tout bas de peut qu'on les entende,
+[p. 34] Ils se diront, tout bas de peut qu'on les entende,
 Les mêmes mots jolis de fièvre et de légende
 APE Que murmure l'amour de toute éternité;
 tu Leurs corps s'assoupliront aux frissons des caresses,
@@ -419,7 +419,7 @@ En fermant vos yeux clairs vous fit plus immortelles,
 Ronsard vous consacra pour présent d'amitié
 y La louange la plus vivante et la plus belle.
 
-; Et mieux que l'anneau d'or serti par un orfèvre,;
+; [p. 35] Et mieux que l'anneau d'or serti par un orfèvre,;
 Mieux que tous les serments et les caresses mièvres,
 Pour vous éterniser il a sufli d'un vers “EX
 NPANE Qui chante et s'éblouisse aux baisers de vos lèvres.
@@ -434,7 +434,7 @@ Le vertige attardé d'un de vos longs sourires, 1708
 1118 Pipe Es
 
 110 le Temple des Livres À
-: AISNE à la Mémoire de monsieur Jules de Chantepie du Dézert
+: AISNE [p. 36] à la Mémoire de monsieur Jules de Chantepie du Dézert
 ni. fit bibliothèque est le plus beau des temples
 ù Puisque sur ses rayons poussiéreux se résument
 Tous les peuples, tous les siècles, tous les exemples A
@@ -448,7 +448,7 @@ Selon toute harmonie et toute prescience,
 ANNE En conformant le heurt des jours quotidiens.
 au Au rythme d'un passé dont ils sont les gardiens.
 
-Dans la paix des rayons et l'oubli des travées,
+[p. 37] Dans la paix des rayons et l'oubli des travées,
 .Que la poussière lente et tenace macule,
 Innombrables ainsi que grains d'une cuvée,:
 Les livres côte à côte et toujours s'accumulent, Le
@@ -473,7 +473,7 @@ Je me sens accablé de lassitude amère
 - Et du dégoût d'écrire encore et de penser... "hi
 Ma petitesse avorte en face du passé!
 
-“ol Car au secret du temple où l'âge les agriffe,
+“ol [p. 38] Car au secret du temple où l'âge les agriffe,
 
 Sur les papyrus bruns d'écorce un peu ridée, RFA
 ni ME Nos phrases et nos mots et toutes nos idées de
@@ -486,7 +486,7 @@ Pour ces livres d'hier que le hasard entasse: HAVE
 A Et seul a survécu de toute éternité
 Le livre indestructible en sa fragilité.
 
-Joe Grammaire latine du prince de Condé
+Joe [p. 39] Grammaire latine du prince de Condé
 À maroquin rougi semé de fleurs de lys
 Ron Que l'automne dessèche et que le passé farde,
 Sur les plats encadrés de deux filets d'or, garde
@@ -513,7 +513,7 @@ Et dans ma serviette usée en molesquine, il
 J'ai trouvé mes cahiers de textes qu'enluminent
 Des dessins emmêlés d'expressions latines. (LUE
 
-: 19 Feuilletant au hasard ces pages écornées,
+: 19 [p. 41] Feuilletant au hasard ces pages écornées,
 J'ai revécu de loin mes meilleures années,
 Comme un beau songe enfui de candeur fortunée.
 Thèmes ou versions chantaient dans ma mémoire 1700
@@ -527,7 +527,7 @@ Je taime d'un amour enfantin qui m'enivre, Re.
 Car tu es le meilleur et le plus vrai des livres!:
 
 1 16700
-Almanach de demoiselle #0
+[p. 45] Almanach de demoiselle #0
 ; à ma tante Marie Beaujard à
 3 le premier tiroir du chiffonnier de rose,: +20
 Ouvragé d'ornements fleuris en cuivre blond, Fe.
@@ -542,7 +542,7 @@ Les vignettes sur zinc, que protège un papier, «
 Sont d'un vieux symbolisme exquis et minaudier
 Comme le titre ami: Le Messager des Grâces.
 
-‘he Les mois, en rangs de saints, parlent d'année ancienne,
+‘he [p. 46] Les mois, en rangs de saints, parlent d'année ancienne,
 Du Où de semblables jours glissaient d'un même pas,
 1,0 Selon le nombre d'or et l'épacte chrétienne.: Dès
 ._. Puis des vers, qu'autrefois chantaient les demoiselles,
@@ -566,7 +566,7 @@ MAD Votre visage étroit d'un blane pastellisé,
 ui: Auprès d'une.sanguine où l'oncle au teint bronzé à
 Vous brave d'un regard, se raidit et se cambre, se
 
-Vos cheveux blancs d'argent, frisés en papillotes,
+[p. 47] Vos cheveux blancs d'argent, frisés en papillotes,
 Ogivent votre tempe et nimbent votre front;
 Et votre coiffe blanche en malines se fond
 Avec votre päleur où deux yeux bleus tremblotent. #4
@@ -580,14 +580,14 @@ Mais j'ai peur qu'en un âge où je ne serai plus, Le +5
 On ne le jette au feu comme du superflu, Ne: ;
 Le petit almanach du chiffonnier de rose.
 
-“RUES fond d'un vieux pupitre en bois brun d'acajou
+[p. 48] “RUES fond d'un vieux pupitre en bois brun d'acajou
 Parmi d'anciens cahiers fleuris de Notre-Dame #4
 Et des lettres de fête à dentelle de flamme,; (ARRET
 J'ai découvert, dans un écrin, comme un bijou, Dee
 L'herbier, vêtu de cuir d'un rose de bruyère, 4 due a
 ; Que fit en pension mon arrière grand mère.:
 
-Son nom de jeune fille au plat, en lettres d'or; Pen.
+[p. 49] Son nom de jeune fille au plat, en lettres d'or; Pen.
 
 La tranche est rouge brique ainsi qu'aux vieux volumes;
 
@@ -622,14 +622,14 @@ O fleurs des champs où l'aube a posé son baiser,
 Trésor du pauvre, fleurs des yeux de mon aïeule, pe.
 Vous n'êtes qu'une tombe où mon cœur se recueille. ke:
 
-Votre vie amoureuse est dans ce vieil herbier
+[p. 50] Votre vie amoureuse est dans ce vieil herbier
 Avec toutes les fleurs que vous avez cueillies, SHARE
 — Roses de vos printemps que le siècle a vieillies — FETE
 Comme demeure et vit, immortel et entier FES nu
 Dans l'effacement gris d'un dessin à la plume, PAS
 Votre portrait d'aïeule en coiffe et vieux costume.
 
-; ma Bible
+; [p. 51] ma Bible
 É plus beau livre ancien dont mes yeux se souviennent
 Est une vieille Bible in-folio de cuir, |.
 Dont ma mère tout bas m'expliquait les gravures,
@@ -639,7 +639,7 @@ Mon âme soit très simple et très bonne et très pure,
 Comme un soir de Chaldée où l'on voit s'éblouir
 Le rosaire argenté des étoiles anciennes. ne «
 
-Que de fois dans le vide et l'ennui des journées,
+[p. 52] Que de fois dans le vide et l'ennui des journées,
 À plat ventre étendu, les coudes au parquet,
 Aou Devant la Bible immense appuyée à la table
 pics Comme une chàsse ouverte aux deux portes ornées,
@@ -661,7 +661,7 @@ MIN Puis c'étaient Abraham et Jacob et Moïse
 ! Tous les prophètes blancs aux longs gestes d'accueil, Tu
 Et le Messie enfant qu'adoraient les Rois Mages.;
 
-à Le livre le plus beau n'est que vaine poussière, 4400
+[p. 53] à Le livre le plus beau n'est que vaine poussière, 4400
 À Puisqu'un soir, au retour de classe, j'ai trouvé, ne
 : Dos disjoint, en lambeaux et gravures tordues,
 Ma vieille Bible morte et se trainant à terre, (ER
@@ -677,7 +677,7 @@ Je me demande aussi quelle Samaritaine,
 Par un soir embaumé de silence et d'émoi, dr.
 Mettra son baiser d'aube à mes lèvres d'aurore!
 
-MIE aux yeux de songe et que je veux aimer,
+[p. 55] MIE aux yeux de songe et que je veux aimer,
 F. CES que mon cœur blessé s'apaise et refleurisse "CNSIER
 Comme au printemps d'avril le taillis embaumé » LEE
 Se dore de la feuille et du bourgeon propice,
@@ -686,7 +686,7 @@ hr: Vêtu grossièrement de parchemin blondi, À
 VU: Que ferme sur la tranche en deux boueles pourprées 217400
 Ni Le ruban de satin où l'âge se raidit.: *ATeNe
 
-Vous ne trouverez plus à la première page
+[p. 56] Vous ne trouverez plus à la première page
 Ai La gravure du titre et le portrait sur bois, au
 ‘11488 Où, le front ébloui du glorieux feuillage, LA
 Ronsard, poète Vendômois.
@@ -711,7 +711,7 @@ Feuilletez au hasard des pages et des vers,;
 ; Et tandis que lirez au rythme des mots vagues,
 L'aveu s'envolera comme oiseau dans les airs.
 
-— Ma vie, hélas! ressemble à ce clair petit livre,
+[p. 57] — Ma vie, hélas! ressemble à ce clair petit livre,
 Mutilé dans son âme et tôt flétri du temps:
 Je voudrais que l'aimiez comme je vous le livre
 Sans que nos regards bleus ne s'aillent rebutants “ul
@@ -725,7 +725,7 @@ Lors serez à jamais dans tous mes jours en fête
 ? Pour le cœur de l'amant et l'âme du poète [0
 L'amie aux yeux de songe et que je veux aimer. 1600
 
-ous êtes tout pareil aux sages de la Grèce,
+[p. 59] ous êtes tout pareil aux sages de la Grèce,
 ; Qui près de la mer bleue et des grèves d'or fin, Fr,
 Laissaient fuir leur pensée et leur songe sans fin, #4
 Selon le rythme ami de la vague en caresse.
@@ -742,7 +742,7 @@ L'autre page se froisse et s'emplit d'inconnu,
 Et, toujours souriant de bonheur ingénu, À
 Vous demeurez, tandis qu'autour de vous tout passe.
 
-Hommage à mes Livres
+[p. 60] Hommage à mes Livres
 JE 111 O mes livres amis, mes seuls confidents
 ATTA Vous qui, vêtus de soie ou drapés de haïillons,:
 En chaos sur ma table ou droits sur mes rayons, mn.
@@ -757,7 +757,7 @@ Le secret où ma vie un matin s'est heurtée à
 
 J'ai besoin de causer pour me sentir vivant. “LA
 
-Et c'est vers vous encor que je viens pour aimer
+[p. 61] Et c'est vers vous encor que je viens pour aimer
 Et fuir selon l'envol des rêves infinis,
 Quand j'ai peur de la femme et de doigts désunis,
 Et que l'esprit troublé des choses de la rue,
@@ -782,7 +782,7 @@ Toute l'intimité de rêve et de douleur,
 È Cris d'amour, chants d'espoir et plaintes décevantes
 ; Dont, en des temps lointains, s''émurent d'autres cœurs.
 
-C'est à vos feuillets lents et froissés par la main
+[p. 62] C'est à vos feuillets lents et froissés par la main
 Qu'un poète en détresse a confié tout bas
 0) Le clair secret d'amour où son deuil succomba, mA:
 ‘ONE Et qu'un autre, inquiet de sa chair attristée,
@@ -804,7 +804,7 @@ Vous répondez à tout ce que je vous demande,
 Puisqu'à mon âme en feu monte de vos feuillets
 te; Le parfum du passé et des vieilles légendes. ne
 
-au gré de la
+[p. 63] au gré de la
 
 à Henri Focillon ce
 Per d'un long jour de soleil et d'ennui
@@ -820,7 +820,7 @@ il Que font les vers légers en prenant leur essor
 RL, Et les grands bœufs lointains comme des visions,, De.
 Le volume premier des Médilations. Der
 
-si Je lisais, et la strophe éperdue en son vol
+si [p. 64] Je lisais, et la strophe éperdue en son vol
 ET Imitait tour à tour une fuite d'abeilles +4
 Ou le murmure lent et chevrotant des vieilles,
 Raut Ou le chant des grillons cachés au ras du sol:
@@ -847,7 +847,7 @@ Jaillie en vers divins de son âme d'amant,
 ; Avec même enthousiasme et mêmes émois
 Que si je les lisais pour la première fois.:
 
-Lac! sentimentalisme exquis et suranné
+[p. 65] Lac! sentimentalisme exquis et suranné
 Comme tout ce qui garde un air de vieillerie, ‘.;
 Le Douce élégie apprise un soir de rêverie
 Avec l'œil en fièvre où des pleurs ont bruiné, a
@@ -866,7 +866,7 @@ Un dernier rai pourpré, glissant sous la feuillée,
 Jeunes filles mon cœur au vôtre était pareil,
 Et mon livre était clos d'un signet de soleil.
 
-ni; à pleines voiles
+ni; [p. 66] à pleines voiles
 à mon cousin André Beaujard Van
 sous la paix de mes sapins bleuis, HE.
 Comme un enfant qui rêve et dort,: LRU
@@ -876,7 +876,7 @@ nu À Il tombait par instants des pommes écailleuses
 Text En un bruit sec et court de gouttes d'eau frileuses
 ‘Ars Quand pleuvent au vent les charmilles.
 
-. Une odeur de résine emplissait mes poumons
+. [p. 67] Une odeur de résine emplissait mes poumons
 : Comme la brise immense au loin qui vient des monts
 Féconde et fait germer la fleur. Dr.
 Mes yeux ne lisaient plus que des lettres sans suite; à
@@ -900,7 +900,7 @@ Mâis bleus et voiles en guirlande 13 À
 Comme le vaisseau clair d'aube et d'apothéoses MS.
 Sur qui, du fond de la légende,
 
-Die S'en vient le Chevalier du cygne aux yeux d'amour
+Die [p. 68] S'en vient le Chevalier du cygne aux yeux d'amour
 uen Vers la Princesse aux yeux d'espoir;; FES
 
 Livre, fais fuir mon âme aux rivages du jour

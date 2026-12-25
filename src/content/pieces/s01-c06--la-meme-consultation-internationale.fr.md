@@ -8,7 +8,7 @@ isAvertissement: false
 wordCount: 9029
 ---
 
-La Petite République du dimanche 22 octobre publiait
+[p. 45] La Petite République du dimanche 22 octobre publiait
 ces deux réponses:
 Un des socialistes anglais les plus populaires dans les milieux
 signala par l'organisation de la grande grève des Docks en 1889,
@@ -36,7 +36,7 @@ dans les premiers temps de la propagande socialiste, il est
 absolument nécessaire, selon moi, de se tenir tout à fait
 l'écart de tout parti qui soutient le régime capitaliste et de
 
-se contenter lorsqu'il s'agit de questions d'humanité de
+[p. 46] se contenter lorsqu'il s'agit de questions d'humanité de
 donner nettement son opinion, en revanche je pense que
 lorsque le parti socialiste est devenu un facteur important
 de la vie politique (la grande majorité des socialistes étant
@@ -76,7 +76,7 @@ fondé, avec lui, en 1891. Il a depuis cette époque sans cesse été
 réélu par cette organisation socialiste anglaise à la présidence de
 son conseil central.
 
-Député de la circonscription de West-Ham à la Chambre des communes, Keir Hardie fut battu aux élections de 1895 par une coalition
+Député de la circonscription de West-Ham à la Chambre des [p. 47] communes, Keir Hardie fut battu aux élections de 1895 par une coalition
 scandaleuse des conservateurs et des radicaux.
 Keir Hardie, qui est comme Tom Mann un ancien ouvrier manuel,
 vit à Glasgow, en Écosse, où il dirige l'organe central de son parti,
@@ -107,7 +107,7 @@ Chez nous, en ce moment, nous sommes menacés de voir
 notre gouvernement déchaîner une guerre d'extermination si
 contre un pacifique petit peuple du Sud de l'Afrique. Là
 aussi nous sommes obligés de prendre parti et de protéster
-de toutes nos forces contre un crime tel qu'une guerre de
+[p. 48] de toutes nos forces contre un crime tel qu'une guerre de
 ce genre.
 Ces exemples nous indiquent les cas dans lesquels le Parti
 socialiste ne peut pas ne pas prendre parti dans une lutte
@@ -135,7 +135,7 @@ vue économique.
 Ici encore nous devons soigneusement distinguer suivant
 les cas. Là où le parti socialiste est faible et lutte diffcilement, son salut est dans une attitude de séparation absolue
 de tous les partis et ce serait de la part d'un socialiste un
-acte de trahison dans de telles circonstances que de devenir un instrument docile entre les mains des partis bourgeois, en acceptant le pouvoir dans un gouvernement dans
+acte de trahison dans de telles circonstances que de devenir un instrument docile entre les mains des partis [p. 49] bourgeois, en acceptant le pouvoir dans un gouvernement dans
 lequel l'élément bourgeois serait tout puissant.
 
 Occupant le poste de président de l'Independent Labour
@@ -174,7 +174,7 @@ ce qui, du reste, devient de plus en plus rare — nous laidons sans hésitation
 résolument pour le droit d'asile des persécutés pour cause
 politique, même quand il ne s'agit pas des socialistes, mais
 de nos adversaires.
-Dans l'affaire Dreyfus nous aurions agi exactement comme
+[p. 50] Dans l'affaire Dreyfus nous aurions agi exactement comme
 vous, et nous nous réjouissons de votre intervention. La
 classe ouvrière est intéressée à toutes les questions d'humanité, car c'est elle qui a le plus à souffrir, lorsque l''humanité est outragée.
 
@@ -222,7 +222,7 @@ gravement menacée un ministre; ils ne seront pas trompés,
 si le ministre a le courage de sauvegarder sa position au sein
 du ministère et de donner plutôt sa démission que de manquer aux principes de son parti. C'est ce qui reste à vérifier.
 
-Mais il faut qu'il y ait un parti fort et uni pour veiller et
+[p. 51] Mais il faut qu'il y ait un parti fort et uni pour veiller et
 demander des comptes. Nous, socialistes suisses, faisons
 des vœux ardents pour que nos frères français arrivent
 enfin à constituer un tel parti. Nous sommes d'avis que le
@@ -267,7 +267,7 @@ politiques en dehors de la sphère immédiate du socialisme?
 celui dont M. Galliffet est membre, dans des circonstances
 périlleuses et pour le bien général?
 
-Je vous dirai, mes chers amis, que selon moi, il me semble
+[p. 52] Je vous dirai, mes chers amis, que selon moi, il me semble
 que ces questions ainsi posées contiennent en elles-mêmes
 leur réponse.
 
@@ -311,7 +311,7 @@ tel est mon fervent espoir.
 
 Votre camarade de lutte,
 
-La Petite République du dimanche 29 octobre publiait
+[p. 53] La Petite République du dimanche 29 octobre publiait
 cette réponse:
 VOLLMAR
 Le chef le plus en vue du parti social-démocrate en Bavière. Dé-
@@ -340,7 +340,7 @@ l'esprit du socialisme. Mais, d'autre part, le nombre des socialistes qui croien
 est en train de diminuer rapidement, tandis que la transformation organique de l'état social et la conquête du pouvoir
 politique par étapes successives /die stueckweise Eroberung
 der politischen Macht) sont reconnues de plus en plus
-comme la règle imposée par la réalité /als das regelmaessig
+[p. 54] comme la règle imposée par la réalité /als das regelmaessig
 
 Il existe certainement des différences entre les mandataires qui sont élus directement par le peuple et ceux qui
 
@@ -377,7 +377,7 @@ le gouvernement est désirable ou non.
 Pour en décider dans le cas du citoyen Millerand, les
 socialistes français peuvent seuls porter à cet égard un jugement définitif, ayant une connaissance approfondie des
 
-choses et des personnes: et leur vif sens politique saura À
+[p. 55] choses et des personnes: et leur vif sens politique saura À
 assurément voir juste. Quant à moi, observateur du dehors,
 qu'il me soit seulement permis de dire que je considérerais
 déjà comme une justification suffisante de la tactique
@@ -411,7 +411,7 @@ Une seule occasion, où elle réussit de la sorte à montrer
 à tous d'une manière saisissante la portée et la force civilisatrice du socialisme, favorise plus efficacemènt la propagande des idées socialistes qu'une poignée.de théorèmes
 finement ciselés. Que si une partie des militants socialistes
 dans un pays ne comprend pas cette situation de prime
-abord et que des hommes perspicaces et courageux multiplient leurs efforts pour rattraper le temps perdu et
+abord et que des hommes perspicaces et courageux [p. 56] multiplient leurs efforts pour rattraper le temps perdu et
 mettre le socialisme à la place qui lui convient, ils méritent
 bien de la cause socialiste, de leur nation et de l'humanité et les socialistes de tous les pays ont toutes les raisons
 d'en être fiers.
@@ -447,7 +447,7 @@ résulte que le peuple ouvrier a pour devoir suprême de
 grouper tous les éléments prolétariens sans distinction de
 parti pour former un bloc de résistance contre le danger
 
-réactionnaire. La seule considération qu'il y va
+[p. 57] réactionnaire. La seule considération qu'il y va
 d'une question vitale pour le développement politique et social du
 
 pays suffit pour désapprouver toutes les tentatives de
@@ -487,7 +487,7 @@ comme un moyen de combat en concordance avec sa tactique.
 
 En ce qui concerne Millerand, je crois que ni la situation 16)
 
-politique en France, ni la façon dont il est entré dans le
+[p. 58] politique en France, ni la façon dont il est entré dans le
 gouvernement ne correspondent aux conditions spéciales
 qui viennent d'être exposées par moi.
 BRUNO SCHOENLANK
@@ -522,7 +522,7 @@ période socialiste.
 
 Il n'est pas nécessaire de démontrer qu'en vue de cette
 
-tâche grandiose, la liberté politique est pour le prolétariat
+[p. 59] tâche grandiose, la liberté politique est pour le prolétariat
 une des premières nécessités. Conséquemment, nous voyons
 partout la classe prolétarienne devenir l'héritière du tiersétat, qui, après avoir conquis le pouvoir pour lui-même, a
 cessé toute lutte pour les droits politiques de la masse ouvrière (comme cela s'est vu en Hollande) ou bien comme en
@@ -554,7 +554,7 @@ l'égard des différentes parties opposantes, le Kommunistische
 Manifest conclut qu'elles renforcent continuellement chaque
 mouvement révolutionnaire contre les institutions sociales se
 
-et politiques existantes, ne prévoyant pas que peut-être
+[p. 60] et politiques existantes, ne prévoyant pas que peut-être
 dans l'avenir les partis ci-devant révolutionnaires pourraient bien se voir incomber la tâche de se réunir avec la
 fraction révolutionnaire du prolétariat pour éteindre une
 contre-révolution instiguée par les éléments monarchistescléricaux et renforcée par les masses ignorantes du peuple.
@@ -592,7 +592,7 @@ l'influence du prolétariat devient assez grande pour faire
 pencher la balance en faveur de la justice, son refus de
 prendre part à une agitation en vue d'un but humanitaire
 
-ferait dénaturer sa lutte grandiose jusqu'à devenir un:
+[p. 61] ferait dénaturer sa lutte grandiose jusqu'à devenir un:
 simple acte d'égoiïsme de classe, pareil à l'égoïsme de classe
 de la bourgeoisie.
 Ce qui a fait jusqu'ici la gloire de la classe prolétaire,
@@ -626,7 +626,7 @@ entier ne peut pas laisser insensible un des partis politiques en France. Si les
 juif; si des prêtres bénissent le crime judiciaire; si des généraux aux éperons sonnants foulent aux pieds les droits
 de l'homme, l'humanité se réfugie sous l'égide des sentiments généreux du peuple. Si le parti prolétarien, quel que
 
-soit son motif, reste insensible à sa voix, tous ceux à qui
+[p. 62] soit son motif, reste insensible à sa voix, tous ceux à qui
 l'humanité est chère se détourneront de lui.
 
 Le but de la social-démocratie est la conquête du pouvoir
@@ -670,7 +670,7 @@ Il me semble que la réponse à cette question dépend en
 premier lieu de la manière dont on se représente l'évolution
 de la classe opprimée dans sa marche ascendante vers le
 
-pouvoir, Le prolétariat est-il appelé à triompher à un moment donné d'un seul coup, sans avoir participé jusque-là
+[p. 63] pouvoir, Le prolétariat est-il appelé à triompher à un moment donné d'un seul coup, sans avoir participé jusque-là
 en aucune manière à la direction des affaires d'État? Va-t-il
 prendre d'un jour à l'autre la place de la classe détrônée,
 ou bien peut-on s'attendre à ce qu'une lente organisation, QE:
@@ -704,7 +704,7 @@ trahison. D'ailleurs, je ne puis m'imaginer pour quelle raison les conséquences
 être enfermées dans de certaines limites. Il n'y a que ceux
 qui sont encore entichés des traditions soi-disant révolutionnaires du mouvement socialiste, dans un temps où il
 
-n'était encore qu'une secte agitatrice, qui peuvent raisonner de la sorte. Dans des périodes de troubles populaires,
+[p. 64] n'était encore qu'une secte agitatrice, qui peuvent raisonner de la sorte. Dans des périodes de troubles populaires,
 où on fait montre d'une force factice, au moyen de véhéments appels aux passions ou au mécontentement latent de
 la petite bourgeoisie et des ouvriers, on peut gagner
 quelques courtes victoires pour les perdre bientôt après par
@@ -739,7 +739,7 @@ Voilà, selon moi, l'aspect chronique de la révolution prolétaire, ce qui ne m
 qu'elle peut prendre de temps en temps un caractère neuf
 ceci dépend entièrement des circonstances, Mais plus notre
 
-influence s'accroît en temps ordinaire, plus il y a évidence
+[p. 65] influence s'accroît en temps ordinaire, plus il y a évidence
 que, dans des périodes extraordinaires, nous marcherons
 d'autant plus sûrement en avant.
 Je me déclare donc, en ce qui concerne le prolétariat socialiste — ce qui est encore autre chose qu'un ou plusieurs
@@ -769,7 +769,7 @@ lutte, plusieurs victoires partielles sont nécessaires en vue
 du triomphe définitif, il est évident que le parti socialiste,
 plus son autorité s'accroît, plus il se trouvera placé dans
 
-l'alternative: de laisser gouverner les partis bourgeois
+[p. 66] l'alternative: de laisser gouverner les partis bourgeois
 leur guise, ou bien de prendre la place qui, en raison de la,
 situation économique et politique, lui revient de droit.
 pr) L'occupation d'un siège ministériel par un socialiste
@@ -799,7 +799,7 @@ la chute du ministère Van den Peereboom, un gouvernement radical-socialiste-dé
 universel pur et simple, surtout après les troubles populaires, amenés par les socialistes: un tel ministère aurait
 été la conséquence naturelle des événements.
 
-Surtout qu'on n'oublie pas que dans quelques pays le
+[p. 67] Surtout qu'on n'oublie pas que dans quelques pays le
 mouvement socialiste a pris des proportions telles que le
 parti peut être appelé à gouverner longtemps avant qu'il
 lui soit possible, vu la situation dans quelques pays de
@@ -837,7 +837,7 @@ de la vérité et de la justice, attitude couronnée de succès.
 
 Je'crois que la classe ouvrière, organisée politiquement
 
-et économiquement, ayant pour but de détruire la société
+[p. 68] et économiquement, ayant pour but de détruire la société
 bourgeoise, doit intervenir dans tout mouvement qui tend
 à empêcher une oppression ou une injustice, et cela est en
 accord absolu avec le principe de la lutte de classes.
@@ -872,7 +872,7 @@ principe, il est évident que le ministre social-démocrate,
 condamné nécessairement à faire partie de la minorité du
 cabinet bourgeois paralyse, au sein même de ce cabinet, la
 
-force d'action de son propre parti quand il s'agit de réa- y
+[p. 69] force d'action de son propre parti quand il s'agit de réa- y
 liser ou même de favoriser dans une mesure plus ou moins
 notable ses idées en se déclarant solidaire avec ses collègues du ministère et étant obligé de couvrir de son nom
 leurs mesures de nature à favoriser les intérêts capitalistes

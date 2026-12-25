@@ -22,7 +22,7 @@ DELECTISSIMIS ININTIMOCORDE
 
 ‌
 
-*cahier pour le dimanche des Rameaux* *et pour le dimanche de Pâques de la treizième série ;* *cahier préparatoire* *pour le quatre cent quatre-vingt-troisième anniversaire* *de la délivrance d’Orléans,* *anniversaire qui tombera* *le mercredi 8 mai de l’an 1912.* Madame Gervaise
+*cahier pour le dimanche des Rameaux* *et pour le dimanche de Pâques de la treizième série ;* *cahier préparatoire* *pour le quatre cent quatre-vingt-troisième anniversaire* *de la délivrance d’Orléans,* *anniversaire qui tombera* *le mercredi 8 mai de l’an 1912.* [p. 17] Madame Gervaise
 
 Je suis, dit Dieu, Maître des Trois Vertus.  
   
@@ -38,7 +38,7 @@ Je suis, dit Dieu, le Maître des Vertus.
   
 La Foi est celle qui tient bon dans les siècles des siècles.
 
-La Charité est celle qui se donne dans les siècles des siècles.  
+[p. 18] La Charité est celle qui se donne dans les siècles des siècles.  
 Mais ma petite espérance est celle  
 qui se lève tous les matins.  
   
@@ -66,7 +66,7 @@ Aux marches de Gascogne, aux marches de Lorraine.
 La Charité est un médecin, c’est une petite sœur des pauvres,  
 Qui soigne les malades, qui soigne les blessés,
 
-Les pauvres du roi,  
+[p. 19] Les pauvres du roi,  
 Aux marches de Gascogne, aux marches de Lorraine.  
 Mais ma petite espérance est celle  
 qui dit bonjour au pauvre et à l’orphelin.  
@@ -99,7 +99,7 @@ et fait vraiment de très bonnes nuits.
   
 
   
-Je suis, dit Dieu, le Seigneur de cette vertu-là.  
+[p. 20] Je suis, dit Dieu, le Seigneur de cette vertu-là.  
   
   
   
@@ -130,7 +130,7 @@ Cette rude écorce du chêne treize et quatorze fois et dix-huit fois centenaire
 
 Et qui sera centenaire et séculaire dans les siècles des siècles,
 
-Cette dure écorce rugueuse et ces branches qui sont comme un fouillis de bras énormes,  
+[p. 21] Cette dure écorce rugueuse et ces branches qui sont comme un fouillis de bras énormes,  
 
 (Un fouillis qui est un ordre),  
 
@@ -145,7 +145,7 @@ Comme un gui, comme un champignon.
 
 C’est lui qui a l’air de se nourrir de l’arbre (et le paysan les appelle des gourmands), c’est lui qui a l’air de s’appuyer sur l’arbre, de sortir de l’arbre, de ne rien pouvoir être, de ne pas pouvoir exister sans l’arbre. Et en effet aujourd’hui il sort de l’arbre, à l’aisselle des branches, à l’aisselle des feuilles et il ne peut plus exister sans l’arbre. Il a l’air de venir de l’arbre, de dérober la nourriture de l’arbre.  
 Et pourtant c’est de lui que tout vient au contraire. Sans un bourgeon qui est une fois venu, l’arbre ne serait pas. Sans ces milliers de bourgeons, qui viennent une fois au fin commencement d’avril et peut-être dans les derniers jours de mars, rien ne durerait, l’arbre ne durerait pas, et ne tiendrait pas sa place d’arbre, (il faut que cette place soit tenue), sans cette sève qui monte et pleure au mois de mai, sans ces milliers de bourgeons qui pointent tendrement à l’aisselle des dures branches.  
-Il faut que toute place soit tenue. Toute vie vient de tendresse. Toute vie vient de ce tendre, de ce fin bourgeon d’avril, et de cette sève qui pleure en mai, et de la ouate et du coton de ce fin bourgeon blanc qui est vêtu, qui est chaudement, qui est tendrement protégé d’un flocon d’une toison d’une laine végétale, d’une laine d’arbre. En ce flocon cotonneux est le secret de toute vie. La rude écorce a l’air d’une cuirasse, en comparaison de ce tendre bourgeon. Mais la rude écorce n’est rien, que du bourgeon durci, que du bourgeon vieilli. Et c’est pour cela que le tendre bourgeon perce toujours, jaillit toujours dessous la dure écorce. L’homme de guerre le plus dur a été un tendre enfant nourri de lait ; et le plus rude martyr, le martyr le plus dur sur le chevalet, le martyr à la plus rude écorce, à la plus rugueuse peau, le martyr le plus dur à la serre et à l’onglet a été un tendre enfant laiteux.  
+Il faut que toute place soit tenue. Toute vie vient de tendresse. Toute vie vient de ce tendre, de ce fin [p. 22] bourgeon d’avril, et de cette sève qui pleure en mai, et de la ouate et du coton de ce fin bourgeon blanc qui est vêtu, qui est chaudement, qui est tendrement protégé d’un flocon d’une toison d’une laine végétale, d’une laine d’arbre. En ce flocon cotonneux est le secret de toute vie. La rude écorce a l’air d’une cuirasse, en comparaison de ce tendre bourgeon. Mais la rude écorce n’est rien, que du bourgeon durci, que du bourgeon vieilli. Et c’est pour cela que le tendre bourgeon perce toujours, jaillit toujours dessous la dure écorce. L’homme de guerre le plus dur a été un tendre enfant nourri de lait ; et le plus rude martyr, le martyr le plus dur sur le chevalet, le martyr à la plus rude écorce, à la plus rugueuse peau, le martyr le plus dur à la serre et à l’onglet a été un tendre enfant laiteux.  
 Sans ce bourgeon, qui n’a l’air de rien, qui ne semble rien, tout cela ne serait que du bois mort.  
 
 Et le bois mort sera jeté au feu.  
@@ -154,7 +154,7 @@ Et le bois mort sera jeté au feu.
   
 
 Ce qui vous trompe, c’est que cette rude écorce vous écorche les mains ; et ni de l’épaule vous ne faites bouger le tronc d’un millième de millimètre, ni du pied vous ne pouvez faire bouger une de ces grosses racines d’un millième de millimètre ; ni de la main une seule de ces grosses branches ; et c’est à peine si vous ébranleriez quelques-unes de ces petites branches ; et si vous les feriez balancer ;  
-au lieu que le bourgeon ne résiste point sous le doigt et d’un coup d’ongle le premier venu vous fait sauter un bourgeon ; qui développé vous ferait une branche plus grosse que la cuisse ;  
+au lieu que le bourgeon ne résiste point sous le doigt et [p. 23] d’un coup d’ongle le premier venu vous fait sauter un bourgeon ; qui développé vous ferait une branche plus grosse que la cuisse ;  
 
   
 Car il est plus facile, dit Dieu, de ruiner que de fonder ;  
@@ -177,7 +177,7 @@ Mais le tendre bourgeon n’est fait que pour la naissance et il n’est chargé
   
   
 
-Or je vous le dis, dit Dieu, sans ce bourgeonnement de fin avril, sans ces milliers, sans cet unique petit bourgeonnement de l’espérance, qu’évidemment tout le monde peut casser, sans ce tendre bourgeon cotonneux, que le premier venu peut faire sauter de l’ongle, toute ma création ne serait que du bois mort.
+Or je vous le dis, dit Dieu, sans ce bourgeonnement de fin avril, sans ces milliers, sans cet unique petit bourgeonnement de l’espérance, qu’évidemment tout [p. 24] le monde peut casser, sans ce tendre bourgeon cotonneux, que le premier venu peut faire sauter de l’ongle, toute ma création ne serait que du bois mort.
 
   
 Et le bois mort sera jeté au feu.  
@@ -218,7 +218,7 @@ une espérance de salut, une espérance de rédemption
   
   
   
-Ô jour, ô soir, ô nuit de l’ensevelissement.  
+[p. 25] Ô jour, ô soir, ô nuit de l’ensevelissement.  
 Tombée de cette nuit que je ne reverrai jamais.  
 Ô nuit si douce au cœur parce que tu accomplis.  
 Et tu calmes comme un baume.  
@@ -241,7 +241,7 @@ Cette barbe rousse à deux pointes.
 Et ces cheveux souillés, en quel désordre, que j’eusse tant baisés.  
 Ces beaux cheveux roux, encore tout ensanglantés de la couronne d’épines.
 
-Tout souillés, tout collés de caillots. Tout était accompli.  
+[p. 26] Tout souillés, tout collés de caillots. Tout était accompli.  
 Il en avait trop supporté.  
 Cette tête qui penchait, que j’eusse appuyée sur mon sein.  
 Cette épaule que j’eusse appuyée à mon épaule.  
@@ -264,7 +264,7 @@ Et sur cette mer d’ingratitude, la même tu vins sur mon deuil ;
 
 Et sur cette colline et sur cette vallée de ma désolation c’est alors, ô nuit, que tu vins.  
 
-Ô nuit faudra-t-il donc, faudra-t-il que mon paradis
+[p. 27] Ô nuit faudra-t-il donc, faudra-t-il que mon paradis
 
 Ne soit qu’une grande nuit de clarté qui tombera sur les péchés du monde.  
 
@@ -304,7 +304,7 @@ La longue retombée d’une nuit éternelle.
   
   
 
-Ô nuit tu n’avais pas eu besoin d’aller demander la permission à Pilate. C’est pourquoi je l’aime et je te salue.  
+[p. 28] Ô nuit tu n’avais pas eu besoin d’aller demander la permission à Pilate. C’est pourquoi je l’aime et je te salue.  
 
 Et entre toutes je te glorifie et entre toutes tu me glorifies.  
 Et tu me fais honneur et gloire  
@@ -327,7 +327,7 @@ Je sais le prendre. Si ma grâce est insidieuse, habile comme un voleur.
 Et comme un homme qui chasse le renard.
 
 Je sais le prendre. C’est mon métier. Et cette liberté même est ma création.  
-On peut lui demander beaucoup de cœur, beaucoup de charité, beaucoup de sacrifice,  
+[p. 29] On peut lui demander beaucoup de cœur, beaucoup de charité, beaucoup de sacrifice,  
 
 Il a beaucoup de foi et beaucoup de charité.  
 
@@ -356,7 +356,7 @@ Pauvre être. Je n’aime pas, dit Dieu, l’homme qui ne dort pas.
 
 Celui qui brûle, dans son lit, d’inquiétude et de fièvre.  
 
-Je suis partisan, dit Dieu, que tous les soirs on fasse son examen de conscience.  
+[p. 30] Je suis partisan, dit Dieu, que tous les soirs on fasse son examen de conscience.  
 
 C’est un bon exercice.  
 
@@ -386,7 +386,7 @@ Et qui ne s’occupe de rien,
 Et qui voit le monde dans les yeux de sa mère, et de sa nourrice,  
 Et qui ne le voit et ne le regarde que là,
 
-Celui-là m’est agréable, dit Dieu.  
+[p. 31] Celui-là m’est agréable, dit Dieu.  
 
 Mais celui qui fait des combinaisons, celui qui en lui-même pour demain dans sa tête  
 
@@ -414,7 +414,7 @@ Ce que tu as fait pour mon fils fait homme,
 Ô grande Charitable tu le fais pour tous les hommes ses frères  
 Tu les ensevelis dans le silence et l’ombre  
 Et dans le salutaire oubli  
-De la mortelle inquiétude
+[p. 32] De la mortelle inquiétude
 
 Du jour.  
 Ce que tu as fait une fois pour mon fils fait homme,  
@@ -443,7 +443,7 @@ C’est un excellent exercice. Il ne faut pas en abuser.
 C’est même recommandé. C’est très bien.  
 Tout ce qui est recommandé est très bien.
 
-Et même ce n’est pas seulement recommandé. C’est prescrit.  
+[p. 33] Et même ce n’est pas seulement recommandé. C’est prescrit.  
 Par conséquent c’est très bien.  
 
 Mais enfin vous êtes dans votre lit. Qu’est-ce que vous nommez votre examen de conscience, faire votre examen de conscience.  
@@ -468,7 +468,7 @@ Vous y gagnerez peut-être encore.
 Et si c’est que vous voulez compter, calculer, supputer comme un notaire et comme un usurier et comme un publicain,  
 
 C’est-à-dire comme un collecteur d’impôts,  
-C’est-à-dire comme celui qui ramasse les impôts,
+[p. 34] C’est-à-dire comme celui qui ramasse les impôts,
 
 Laissez-moi donc faire mon métier et ne faites pas  
 Des métiers qui n’ont pas à être faits.  
@@ -496,7 +496,7 @@ Vous feriez mieux d’y penser pour ne point les commettre.
 
 Pendant qu’il en est encore temps, mon garçon, pendant qu’ils ne sont point encore commis. Vous feriez mieux d’y penser un peu plus alors.  
 Mais le soir ne liez point ces gerbes vaines. Depuis quand le laboureur  
-Fait-il des gerbes d’ivraie et de chiendent. On fait des gerbes de blé, mon ami. Ne dressez point ces comptes et ces nomenclatures. C’est beaucoup d’orgueil.  
+[p. 35] Fait-il des gerbes d’ivraie et de chiendent. On fait des gerbes de blé, mon ami. Ne dressez point ces comptes et ces nomenclatures. C’est beaucoup d’orgueil.  
 C’est aussi beaucoup de traînasserie. Et de paperasserie. Quand le pèlerin, quand l’hôte, quand le voyageur  
 
 A longtemps traîné dans la boue des chemins,  
@@ -520,7 +520,7 @@ Il suffit qu’ils se soient bien essuyé les pieds une fois avant de passer le 
 Bien soigneusement, bien proprement et n’en parlons plus.  
 On ne parle pas toujours de la boue. Ce n’est pas propre.  
 
-Transporter dans le temple la mémoire même et le souci de la boue  
+[p. 36] Transporter dans le temple la mémoire même et le souci de la boue  
 
 Et la préoccupation et la pensée de la boue
 
@@ -547,7 +547,7 @@ Les traces, les marques des boues
 De vos sales chemins de la journée.  
 
 Débarbouillez-vous le soir. C’est ça, faire votre examen de conscience. On ne se débarbouille pas tout le temps.  
-Soyez comme ce pèlerin qui prend de l’eau bénite en entrant dans l’église  
+[p. 37] Soyez comme ce pèlerin qui prend de l’eau bénite en entrant dans l’église  
 
 Et qui fait le signe de la croix. Ensuite il entre dans l’église.
 
@@ -579,7 +579,7 @@ Et c’est aussi le plus juste.
 Ensuite que votre examen de conscience  
 Soit un débarbouillement une fois fait  
 
-Et non point au contraire un traînassement de marques et de souillures.  
+[p. 38] Et non point au contraire un traînassement de marques et de souillures.  
 
 La journée d’hier est faite, mon garçon, pense à celle de demain.  
 Et à ton salut qui est au bout de la journée de demain.
@@ -606,7 +606,7 @@ Quand vous avez passé par dessus vos péchés, vous les faites gros comme des m
 C’est au moment de les passer qu’il faut voir que ce sont en effet des montagnes et qu’elles sont affreuses.  
 
 Vous êtes vertueux après. Soyez donc vertueux avant  
-Et pendant.  
+[p. 39] Et pendant.  
 
 L’heure qui sonne est sonnée. Le jour qui passe est passé. Demain seul reste, et les après demains  
 
@@ -637,7 +637,7 @@ Et qui ne rame pas tout le temps
 Et qui quelquefois se laisse aller au fil de l’eau.  
   
 Ainsi vous et votre canot  
-Laissez-vous aller quelquefois au fil du temps  
+[p. 40] Laissez-vous aller quelquefois au fil du temps  
 Et laissez-vous entrer bravement  
 Sous l’arche du pont de la nuit.  
   
@@ -673,7 +673,7 @@ Mais quand je vous dis : Pensez plutôt à demain je ne vous dis pas : Calcule
 
 Pensez-y comme à un jour qui viendra ; et que c’est tout ce que vous en savez.  
 
-Ne soyez point ce malheureux qui se retourne et se consume dans son lit  
+[p. 41] Ne soyez point ce malheureux qui se retourne et se consume dans son lit  
 Pour saisir la journée de demain.  
 Ne portez point votre main  
 Sur le fruit qui n’est pas mûr.  
@@ -701,7 +701,7 @@ Penser au lendemain, quelle vanité. Gardez pour demain les larmes de demain.
 Il y en aura toujours assez.  
 Et ces sanglots qui vous remontent et qui vous étranglent.  
 
-Penser à demain, savez-vous seulement comment je ferai demain.  
+[p. 42] Penser à demain, savez-vous seulement comment je ferai demain.  
 
 Quel demain je vous ferai.  
 Savez-vous si moi-même je l’ai arrêté encore.  
@@ -727,7 +727,7 @@ Qui séduit le pécheur ; pour le sauver. Mais croyez-vous. Croyez-vous que moi
   
   
 
-Jeannette  
+[p. 43] Jeannette  
 
 Il viendra comme un larron et comme un voleur de nuit.  
   
@@ -763,7 +763,7 @@ Madame Gervaise
   
 
 *Mais comme dans les jours de Noé, ainsi sera aussi l’avènement du Fils de l’homme.*  
-*(Le ciel et la terre passeront ; mais mes paroles ne passeront pas).*  
+[p. 44] *(Le ciel et la terre passeront ; mais mes paroles ne passeront pas).*  
 
   
 
@@ -793,7 +793,7 @@ Ils sont les frères de mon fils ; ils sont mes enfants ; je suis leur père.
 *Notre Père qui êtes aux Cieux*, mon fils leur a enseigné cette prière. *Sic ergo vos orabitis. Vous prierez donc ainsi.*  
 *Notre Père qui êtes aux cieux*, il a bien su ce qu’il faisait ce jour-là, mon fils qui les aimait tant.  
 
-Qui a vécu parmi eux, qui était un comme eux.  
+[p. 45] Qui a vécu parmi eux, qui était un comme eux.  
 Qui allait comme eux, qui parlait comme eux, qui vivait comme eux.  
 Qui souffrait.  
 Qui souffrit comme eux, qui mourut comme eux.  
@@ -816,7 +816,7 @@ Ces trois ou quatre mots qui s’avancent comme un bel éperon devant un pauvre 
 
 Et qui fendent le flot de ma colère.  
 Et quand l’éperon est passé, le navire passe, et toute la flotte derrière.  
-Actuellement, dit Dieu, c’est ainsi que je les vois ;  
+[p. 46] Actuellement, dit Dieu, c’est ainsi que je les vois ;  
 Et pour mon éternité, éternellement, dit Dieu,  
 
 Par cette invention de mon Fils éternellement c’est ainsi qu’il faut que je les voie.  
@@ -844,7 +844,7 @@ Voici comme je suis forcé de les voir.
 
 De même que le sillage d’un beau vaisseau va en s’élargissant jusqu’à disparaître et se perdre,  
 
-Mais commence par une pointe, qui est la pointe même du vaisseau.  
+[p. 47] Mais commence par une pointe, qui est la pointe même du vaisseau.  
 
 Ainsi le sillage immense des pécheurs s’élargit jusqu’à disparaître et se perdre  
 Mais il commence par une pointe, et c’est cette pointe qui vient vers moi,  
@@ -869,7 +869,7 @@ Mais dans son invention même. Cette première fois que réellement dans le temp
 
 Cette première fois que mon fils la prononça.  
 
-Non plus seulement dans son texte comme elle est devenue un texte.  
+[p. 48] Non plus seulement dans son texte comme elle est devenue un texte.  
 Mais dans son invention même et dans son sourcement et dans son forcement.  
 Quand elle-même fut une naissance de prière, une incarnation et une naissance de prière. Une espérance.  
 
@@ -897,7 +897,7 @@ De ces lèvres de tendresse.
 Et il était debout sur cette montagne qui sera célèbre dans les siècles des siècles.  
 Sur cette montagne de la terre des hommes au-dessus de cette vallée qui allait en descendant.  
 
-*Notre Père qui êtes aux cieux*, il inventa cela.  
+[p. 49] *Notre Père qui êtes aux cieux*, il inventa cela.  
 Il était avec eux, il était comme eux, il était un d’eux.  
 
 *Notre Père*. Comme un homme qui jette un grand manteau sur ses épaules,  
@@ -922,7 +922,7 @@ Par les hommes innombrables,
 Prières du matin, prières du soir ;  
 (Prières prononcées toutes les autres fois) ;  
 Tant d’autres fois dans les innombrables jours ;  
-Prières du midi et de toute la journée ;  
+[p. 50] Prières du midi et de toute la journée ;  
 Prières des moines pour toutes les heures du jour,  
 Et pour les heures de la nuit ;  
 Prières des laïcs et prières des clercs  
@@ -950,7 +950,7 @@ Tourné vers moi, et qui s’avance derrière ce propre éperon.
 *Notre Père qui êtes aux cieux*, ce n’est pas malin. Évidemment quand un homme a dit ça, il peut se cacher derrière.  
 
 Quand il a prononcé ces trois ou quatre mots.  
-Et derrière ces beaux vaisseaux de haut bord les *Ave Maria*  
+[p. 51] Et derrière ces beaux vaisseaux de haut bord les *Ave Maria*  
 
 S’avancent comme des galères innocentes, comme de virginales birèmes.  
 Comme des vaisseaux plats, qui ne blessent point l’humilité de la mer.  
@@ -980,7 +980,7 @@ En tête marche la flotte innombrable des *Pater*
 Fendant et bravant le flot de ma colère.  
 Puissamment assis sur leurs trois rangs de rames.  
 
-(Voilà comme je suis attaqué. Je vous le demande. Est-ce juste ?)  
+[p. 52] (Voilà comme je suis attaqué. Je vous le demande. Est-ce juste ?)  
 (Non, ce n’est point juste, car tout ceci est du règne de ma Miséricorde)  
 Et tous ces pécheurs et tous ces saints ensemble marchent derrière mon fils  
 
@@ -998,7 +998,7 @@ C’est dans cette formation qu’ils m’attaquent. Je pense que vous m’avez 
 
   
 
-Comment voulez-vous que je me défende. Mon fils leur a tout dit. Et non seulement cela. Mais dans le temps il s’est mis à leur tête. Et ils sont comme une grande flotte antique, comme une flotte innombrable qui s’attaquerait au grand roi. Derrière le point, derrière l’extrême point de cette extrême pointe cette extrême pointe s’avance et derrière et se tenant serrée comme un faisceau que je ne puis rompre cette pointe elle-même et aussitôt derrière s’avancent effrontément ces lourdes trirèmes antiques et elles fendent, plus serrées que la phalange macédonienne, impudemment elles fendent le flot de ma colère, et de la colère de ma justice.  
+Comment voulez-vous que je me défende. Mon fils leur a tout dit. Et non seulement cela. Mais dans le temps il s’est mis à leur tête. Et ils sont comme une grande flotte antique, comme une flotte innombrable qui s’attaquerait au grand roi. Derrière le point, derrière l’extrême point de cette extrême pointe cette extrême pointe s’avance et derrière et se tenant serrée comme un faisceau que je ne puis rompre cette pointe elle-même et aussitôt derrière s’avancent effrontément ces lourdes trirèmes antiques et elles fendent, plus [p. 53] serrées que la phalange macédonienne, impudemment elles fendent le flot de ma colère, et de la colère de ma justice.  
 
 (Et de la justice de ma colère).  
 
@@ -1027,7 +1027,7 @@ Du promontoire de ma justice,
 Et du siège de ma colère.  
 Et de la chaire de ma jurisprudence,  
 *In cathedra jurisprudentiae*,  
-Du trône de mon éternelle grandeur  
+[p. 54] Du trône de mon éternelle grandeur  
 Je vois monter vers moi, du fond de l’horizon je vois venir  
 Cette flotte qui m’assaille,  
 La triangulaire flotte,  
@@ -1053,7 +1053,7 @@ Et ils fendent ainsi le vent de ma colère et ils refoulent la force même des t
 Et le souffle de ma colère n"a plus aucune prise sur cette masse angulaire,  
 Aux fuyantes ailes.  
 Car ils me présentent cet angle et je ne puis les prendre que sous cet angle.  
-Que sont ici les flottes grecques et les flottes persiques ;  
+[p. 55] Que sont ici les flottes grecques et les flottes persiques ;  
 Et les flottes puniques et les flottes romaines ;  
 Et les flottes anglaises et les flottes françaises  
 Qu’une lame de fond roule éternellement.  
@@ -1076,7 +1076,7 @@ Et le deuxième rang de rames est : Que votre règne arrive, Le vôtre ;
 
 Et le troisième rang de rames est la parole entre toutes
 
-insurmontable : Que votre volonté soit faite sur la terre comme au ciel, La vôtre.
+insurmontable : Que votre volonté soit faite sur la terre comme au ciel, [p. 56] La vôtre.
 
 Sanctificetur nonien Tuum.
 
@@ -1098,7 +1098,7 @@ Et le deuxième rang de rames est : Sancta Maria, mater Dei.
 
 Et tous ces Ave Maria, et toutes ces pi-ières de la Vierge et le noble Salve Regina sont de blanches caravelles, humblement couchées sous leurs voiles au ras de Teau ; comme de blanches colombes que Ton prendrait dans la main.
 
-Or ces douces colombes sous leurs ailes,
+[p. 57] Or ces douces colombes sous leurs ailes,
 
 Ces blanches colombes familières, ces colombes dans la main,
 
@@ -1124,7 +1124,7 @@ Or je vois la quatrième flotte. Je vois la flotte invisible. Et ce sont toutes 
 
 Mais moi je les entends. Ces obscurs mouvements du cœur, les obscurs bons mouvements, les secrets bons mouvements.
 
-Qui jaillissent inconsciemment et qui naissent et incon- sciemment montent vers moi.
+[p. 58] Qui jaillissent inconsciemment et qui naissent et incon- sciemment montent vers moi.
 
 Celui qui en est le sièg^e ne les aperçoit même pas. Il n’en sait rien, et il n’en est vraiment que le siège.
 
@@ -1154,7 +1154,7 @@ Et par cette tendresse qui est, que je mettrais au-dessus des Vertus même.
 
 Parce qu’avec sa S(ïur la Pureté elle procède directe- ment de la Vierjre.
 
-D’autres galères, dit Dieu, en d’autres temps D’autres galères ont vogué vers les sanctuaires des îles Et vers les temples qui étaient sur les promontoires. Mais cette fois-ci voici la flotte Qui assaille le saint des saints.
+[p. 59] D’autres galères, dit Dieu, en d’autres temps D’autres galères ont vogué vers les sanctuaires des îles Et vers les temples qui étaient sur les promontoires. Mais cette fois-ci voici la flotte Qui assaille le saint des saints.
 
 Le royaume des deux souffre la violence. El les violents le ravissent.
 
@@ -1174,7 +1174,7 @@ Et derrière seulement viennent les trois autres flottes. Et toutes ces quatre f
 
 brunes Pleines et rugueuses, au tissu serré. En toile bise, en toile écrue. Mais les Ave Maria Courent sous de souples et courbes voiles blanches. Et
 
-toutes ces quatre flottes S’avancent incurvées. Ainsi le coin fend le bois par la pointe. Ainsi quand des soldats veulent monter à Tassant, Quand ils vont monter au moment même ils font une
+toutes ces quatre flottes S’avancent incurvées. Ainsi le coin fend le bois par la pointe. Ainsi quand des soldats veulent monter à Tassant, [p. 60] Quand ils vont monter au moment même ils font une
 
 pointe, un avancement Un toit de leurs boucliers et quelquefois de leurs corps. Ainsi le front du bélier enfonce la plus lourde porte. Et ces caravelles de la deuxième flotte Sont comme des colombes blotties dans la main.
 
@@ -1198,7 +1198,7 @@ le Je vous salue Marie est la reine et tous les autres
 
 sont les fidèles valets.
 
-J’ai souvent joué avec l’homme, dit Dieu. Mais quel
+[p. 61] J’ai souvent joué avec l’homme, dit Dieu. Mais quel
 
 jeu, c’est un jeu dont je tremble encore. J’ai souvent joué avec l’homme, mais Dieu c’était pour
 
@@ -1218,7 +1218,7 @@ Et je réussis quelquefois
 
 A ce qu’il gagne.
 
-C’est le cas de le dire, nous jouons à qui perd gagne. Du moins lui, car moi si je perdais, je perds. Mais lui quand il perd, alors seulement il gagne. Singulier jeu, je suis son partenaire et son adversaire Et il veut gagner, contre moi, c’est-à-dire perdre. Et moi son adversaire je veux le faire gagner.
+C’est le cas de le dire, nous jouons à qui perd gagne. Du moins lui, car moi si je perdais, je perds. Mais lui quand il perd, alors seulement il gagne. [p. 62] Singulier jeu, je suis son partenaire et son adversaire Et il veut gagner, contre moi, c’est-à-dire perdre. Et moi son adversaire je veux le faire gagner.
 
 Et le royaume du Notre Père est le royaume mcme de l’espérance : Donnez-nous aujouriVhui notre pain de chaque jour.
 
@@ -1236,7 +1236,7 @@ on en fait à la guerre. Est-ce que je leur fais la guerre ? Oui je leur fais l
 
 leur sommeil Comme un homme de guerre qui pi’end son ennemi. Croyez-vous que j’aie quelque goût à les prendre en
 
-défaut. Et que ça m’amuse, de condamner. Pauvres gens. Je vous le demande. Suis-je donc un bourreau d’Orient ? Sans doute il est arrivé quelquefois, — Rarement, —
+défaut. Et que ça m’amuse, de condamner. Pauvres gens. Je vous le demande. Suis-je donc un bourreau d’Orient ? [p. 63] Sans doute il est arrivé quelquefois, — Rarement, —
 
 Que j’ai saisi un criminel tout endormi Dans la nuit qui précédait l’accomplissement, La perpétration de son crime, Et que je l’ai pris par la peau du cou. Et que je l’ai traîné tout pantelant devant mon Tribunal. Comme un chien crevé.
 
@@ -1256,7 +1256,7 @@ un malheureux verre de vin. El qui s’est couché dans son lit recru de fatigue
 
 les rois de Babylonie. Vous voudriez que je le fasse pour ce malheureux. Qui a femme et enfants.
 
-Croyez-vous que je vais le prendre en traître ? Et qui serais-je, moi leur père. Non, non, rassurez- vous. Suis-je donc un mercenaire qui ramasserait Et qui volerait du bois pour son feu. Quand un de ces malheureux meurt dans son sommeil, Ayant fait sa prière du soir, Son Noire Père et son Je vous salue Marie, C’est bon signe ; son affaire est bonne. C’est signe qu’il était mûr pour paraître devant mon
+[p. 64] Croyez-vous que je vais le prendre en traître ? Et qui serais-je, moi leur père. Non, non, rassurez- vous. Suis-je donc un mercenaire qui ramasserait Et qui volerait du bois pour son feu. Quand un de ces malheureux meurt dans son sommeil, Ayant fait sa prière du soir, Son Noire Père et son Je vous salue Marie, C’est bon signe ; son affaire est bonne. C’est signe qu’il était mûr pour paraître devant mon
 
 tribunal. Mûr dans le bon sens. Voilà les surprises que je fais. Je le jugerai comme un
 
@@ -1278,7 +1278,7 @@ Créature à la nuque raide. Créature aux tempes barrées. Je n’aime pas, dit
 
 Celui qui a la tête comme un morceau de bois. Les idoles aussi étaient en bois.
 
-Celui qui dans un perpétuel raidissement roule une perpétuelle migraine.
+[p. 65] Celui qui dans un perpétuel raidissement roule une perpétuelle migraine.
 
 Je n’aime pas, dit Dieu, celui qui pense
 
@@ -1324,7 +1324,7 @@ prennent plus des gardes contre moi. Qu’ils dorment comme des bêtes, comme un
 
 de labour sur de la bonne paille, sans penser, Sans prévoir, sans calculer.
 
-Voilà ce que je demande, ce n’est pourtant pas difficile. Voilà ce que je ne peux pas obtenir. Ils veulent toujours faire mon métier, qui est de peser
+[p. 66] Voilà ce que je demande, ce n’est pourtant pas difficile. Voilà ce que je ne peux pas obtenir. Ils veulent toujours faire mon métier, qui est de peser
 
 le lendemain. Ils ne veulent jamais faire le leur, qui est de le subir. Voilà ce que je ne peux jamais obtenir. Ils se tourmentent, ils se tendent, ils se travaillent. Et toi seule ô nuit quelquefois tu l’obtiens, Qu’ils tombent dans un lit perdus de lassitude. nuit sera-t-il dit que tout ce que je pourrai leur offrir
 
@@ -1338,7 +1338,7 @@ se relèveront jamais. Et des reins si rompus qu’ils ne se redresseront jamais
 
 Et des peaux si tannées que jamais elles ne redevien- dront neuves.
 
-Et des peaux si meurtries que jamais elles ne redevien- dront saines.
+[p. 67] Et des peaux si meurtries que jamais elles ne redevien- dront saines.
 
 Et des âmes si ilélries que jamais elles ne redeviendront pures.
 
@@ -1372,7 +1372,7 @@ Et que ces pauvres créatures auront passé par de telles détresses.
 
 62 DES SAINTS I N N G I^\] N T S Par de telles épreuves. Et qu’elles auront dans leurs mémoires des histoires
 
-telles. Qu’elles ne pourront les oublier jamais. Sera-t-il dit qu’il y a des plis qu’on ne pourra pas
+telles. Qu’elles ne pourront les oublier jamais. [p. 68] Sera-t-il dit qu’il y a des plis qu’on ne pourra pas
 
 défaire. Avec un fer à repasser. Des traces que l’on ne pourra pas effacer. Laver au battoir à la rivière. Laver au lavoir. Et que les épreuves uniques et que les uniques détresses
 
@@ -1390,7 +1390,7 @@ lieu,
 
 63 L E M Y S T È R E Qu’ils préparaient.
 
-Et que j’ai perdu patience. Et pourtant je suis patient. Farce que je suis éternel.
+Et que j’ai perdu patience. Et pourtant je suis patient. [p. 69] Farce que je suis éternel.
 
 I- ! t je les ai saisis dans la préparation de l’accomplisse- ment. Mais je nai pas pu me retenir. C’était plus fort que moi.
 
@@ -1410,7 +1410,7 @@ pose entre lui et moi Une barrière infranchissable à ma colère.
 
 Et peut s’abandonner au sommeil de la nuit.
 
-(O nuit, je t’ai créée la première). Que votre volonté soii faite.
+(O [p. 70] nuit, je t’ai créée la première). Que votre volonté soii faite.
 
 Or ce que je n"ai pas fait contre les races perdues.
 
@@ -1454,7 +1454,7 @@ Je sais, moi, combien c’est difficile.
 
 Et combien de fois quand ils peinent tant dans leurs épreuves
 
-65 innocents. — 5 L E M Y S T È U E J’ai envie, je suis tenté de leur metlre la main sous le
+65 innocents. — 5 L E M Y S T È U E [p. 71] J’ai envie, je suis tenté de leur metlre la main sous le
 
 ventre Poui- les soutenir dans ma larg^e main Comme un père qui apprend à nager à son fils Dans le courant de la rivière Et qui est partagé entre deux sentiments. Car d’une part s’il le soutient toujours et s’il le soutient
 
@@ -1468,7 +1468,7 @@ C’est la règle. Et elle est formelle. Autrement ce ne serait pas inté- ressa
 
 et qu’ils gagnent eux-mêmes Leurs éperons de chevaliers. D’autre part il ne faut pas qu’ils boivent un mauvais
 
-coup .Ayant fait un plongeon dans l’ingratitude du péché. Tel est le mystère de la liberté de l’homme, dit Dieu,
+coup .Ayant fait un plongeon dans l’ingratitude du péché. [p. 72] Tel est le mystère de la liberté de l’homme, dit Dieu,
 
 66 DES SAINTS INNOCENTS
 
@@ -1518,7 +1518,7 @@ Qu’est-ce que ça voudrait dire.
 
 Quel intérêt un tel salut présenterait-il.
 
-Une béatitude d’esclaves, un salut d’esclaves, une béatitude serve, en quoi voulez-vous que ça m’inté- resse. Aime-t-on à être aimé par des esclaves.
+Une béatitude d’esclaves, un salut d’esclaves, une [p. 73] béatitude serve, en quoi voulez-vous que ça m’inté- resse. Aime-t-on à être aimé par des esclaves.
 
 67
 
@@ -1552,7 +1552,7 @@ Tout de leur long à plat ventre par terre. Être aimé librement,
 
 Rien ne pèse ce poids, rien ne pèse ce prix.
 
-C’est certainement ma plus grande invention.
+[p. 74] C’est certainement ma plus grande invention.
 
 Quand on a une fois goûté
 
@@ -1580,7 +1580,7 @@ de ces hommes libres-là. Toutes les soumissions du
 
 monde Ne valent pas le point d’élancement Le bel élancement droit d’une seule invocation D’un libre amour. Quand saint Louis m’aime, dit Dieu,
 
-je suis sûr, Je sais de quoi on parle. C’est un homme libre, c’est un
+je suis sûr, [p. 75] Je sais de quoi on parle. C’est un homme libre, c’est un
 
 libre baron de l’Ile de France. Quand saint Louis
 
@@ -1610,7 +1610,7 @@ c’est vrai. Il ne dit pas ça pour que ça fasse bien. 11 ne dit pas ça parce
 
 parce qu’on lui a dit de le dire. Il dit ça parce que ça
 
-est. Il m’aime à ce point. Il m’aime ainsi. Librement. La
+est. [p. 76] Il m’aime à ce point. Il m’aime ainsi. Librement. La
 
 preuve que j’en ai dans la même race C’est que le sire de Joinville (que j’aime tant tout de
 
@@ -1634,7 +1634,7 @@ comme ils sont. Et qu’ils pensent ce qu’ils disent. Et qu’ils disent ce
 
 qu’ils pensent. C’est tout un. Que ne ferait-on pas pour être aimé par de tels hommes. La servitude est un air que l’on respire dans une
 
-prison Et dans une chambre de malade. Mais la liberté Est ce grand air que l’on respire dans une belle vallée Et encore plus à flanc de coteau et encore plus sur un
+prison [p. 77] Et dans une chambre de malade. Mais la liberté Est ce grand air que l’on respire dans une belle vallée Et encore plus à flanc de coteau et encore plus sur un
 
 large plateau bien aéré. Or il y a un certain goût de l’air pur et du grand air Qui fait les hommes forts, un certain goût de santé, D’une pleine santé, virile, qui fait paraître tout autre
 
@@ -1670,7 +1670,7 @@ Ils m’estiment mon prix. Ils se feraient tuer pour moi.
 
 J’en ai pour garant même leur âpre liberté.
 
-Leur liberté de parole, leur liberté d’acte. Ces hommes libres
+[p. 78] Leur liberté de parole, leur liberté d’acte. Ces hommes libres
 
 Savent donner à l’amour un certain goût âpre, un certain goût propre et cette liberté
 
@@ -1704,7 +1704,7 @@ donne son cœur Il me donne un cœur d’homme et un cœur de Français.
 
 Et quand il m’estime mon prix C’est-à-dire quand il m’estime Dieu, C’est une têle d’homme qui m’estime, une saine tête de
 
-Français. (Et Joinville même, Joinville qu’il ne faut point
+Français. [p. 79] (Et Joinville même, Joinville qu’il ne faut point
 
 oublier. Quand il m’aime (car il m’aime aussi). Quand il m’estime (car il m’estime aussi), Quand il se donne (car il se donne aussi) et quand il
 
@@ -1722,7 +1722,7 @@ sale tremblement Aux genoux et aux pieds de quelque potentat D’Orient. C’est
 
 Qui donne, qui apporte et qui fait tombera genoux Librement et pour ainsi dire et en un certain sens gra- tuitement Et un homme libre et un baron français, Joinville sire de Joinville de la comté de Champagne, Jean, sire de Joinville, sénéchal de Champagne.
 
-11 ne faut pas oublier non plus Joinville, dit Dieu. 11 osait reprendre même le roi. 11 me reprenait bien un peu moi-même Avec son histoire de la lèpre et des péchés mortels. Mais je leur en passe tant, je leur passe tout ce qu’ils veulent.
+11 ne faut pas oublier non plus Joinville, dit Dieu. 11 [p. 80] osait reprendre même le roi. 11 me reprenait bien un peu moi-même Avec son histoire de la lèpre et des péchés mortels. Mais je leur en passe tant, je leur passe tout ce qu’ils veulent.
 
 Il ne faut pas oublier Joinville, dit Dieu. C’étaient de nobles hommes. « 
 
@@ -1746,7 +1746,7 @@ Comme leur liberté a été créée à l’image et à la ressem- blance de ma l
 
 Comme leur liberté est le rellet de ma liberté.
 
-Ainsi j’aime à trouver en eux comme une certaine gra- tuité
+[p. 81] Ainsi j’aime à trouver en eux comme une certaine gra- tuité
 
 Qui soit comme un lellet de la gratuité de ma grâce,
 
@@ -1780,7 +1780,7 @@ Peuple libre, peuple gratuit, et non plus seulement peuple jai’dinier.
 
 Peuple gratuit, peuple gracieux.
 
-Peuple de barons français, peuple qui lève la tête, peuple qui sais parler aux grands
+[p. 82] Peuple de barons français, peuple qui lève la tête, peuple qui sais parler aux grands
 
 El par conséquent à moi le Très-Grand. Ceux qui baissent toujours la tête
 
@@ -1819,7 +1819,7 @@ Sa main gauche ne retient pas ce que donne sa main droite.
 
 Sa main gauche ne reprend pas ce que donne sa main droite.
 
-Sa main gauche ignore littéralement ce que fait sa main droite.
+[p. 83] Sa main gauche ignore littéralement ce que fait sa main droite.
 
 Et ainsi c’est le peuple qui se conforme le plus littéralement
 
@@ -1847,7 +1847,7 @@ donne pas pour demander, il ne donne pas pour rece- voir, lisait très bien Que 
 
 que je fais ce que je veux Et ils y répondent par une sorte de prière gratuite et
 
-même Par des sortes de vœux gratuits. Ils savent très bien Qu’ils ne m’apportent aucuns mérites et que ce que je
+même Par des sortes de vœux gratuits. Ils savent très bien [p. 84] Qu’ils ne m’apportent aucuns mérites et que ce que je
 
 fais, Je le fais pour les mérites et par les mérites de mon
 
@@ -1877,7 +1877,7 @@ Et que Joinville m’aime trente fois moins que la mesure.
 
 Je compte au contraire, dit Dieu. Voici comme je cal- cule. Voici ce que je retiens.
 
-J’en retiens au contraire que Joinville m’aime ordinai- rement
+[p. 85] J’en retiens au contraire que Joinville m’aime ordinai- rement
 
 Honnêtement, comme un pauvre homme peut m’aimer.
 
@@ -1911,7 +1911,7 @@ En France et en Terre-Sainte,
 
 Cette dégoûtante maladie farineuse, cette sale gale, cette mauvaise teigne,
 
-Cette répugnante maladie de croûtes qui fait d’un homme
+[p. 86] Cette répugnante maladie de croûtes qui fait d’un homme
 
 L’horreur et la honte de l’homme.
 
@@ -1943,7 +1943,7 @@ Et qui va jusqu’au bout,
 
 Et qui fait d’un homme un cadavre qui marche, C’est de cette lèpre-là qu’ils parlaient, de nulle autre. C’est de cette lèpre-là qu’ils pensaient, de nulle autre. D’une lèpre réelle, nullement d’une lèpre d’exercice, (j’est cette lèpre-là qu’il aimait mieux avoir, nulle autre. Eh bien moi je trouve que c’est trente fois saisissant Et que c’est m’aimer trente fois et que c’est trente fois de l’amour.
 
-Ah sans doute si Joinville avec les yeux de l’âme avait vu
+[p. 87] Ah sans doute si Joinville avec les yeux de l’âme avait vu
 
 Ce que c’est que cette lèpre de l’âme
 
@@ -1983,7 +1983,7 @@ la croisade. Ils se battent très bien et se font tuer très proprement
 
 et gagnent le royaume du ciel Tout comme un autre. (Je veux dire comme un autre gagnerait le royaume du
 
-ciel. Ou je veux dire comme eux-mêmes ils gagneraient un
+ciel. [p. 88] Ou je veux dire comme eux-mêmes ils gagneraient un
 
 autre royaume, Un royaume de la terre.) C’est ce qu’il y a de plus
 
@@ -2011,7 +2011,7 @@ Tâme Et s’ils voyaient la saleté ou la propreté de Tâme. Mais voilà, ils 
 
 ils oublient le principal, Ils oublient non pas seulement l’âme, mais le corps de
 
-leur éternité. Le corps de la résurrection des corps), Je n’ai qu’un corps, pensent-ils (ne pensant qu’à leur
+leur éternité. Le corps de la résurrection des corps), [p. 89] Je n’ai qu’un corps, pensent-ils (ne pensant qu’à leur
 
 corps terrestre) Si cette sale lèpre me prend, je suis perdu (Ils veulent dire que leur corps temporel est temporel-
 
@@ -2039,7 +2039,7 @@ qu’ils n’ont que ça. Ils savent pourtant bien qu’ils ont une âme. La vie
 
 l’union de l’âme et du corps, La mort est leur séparation. Mais leur corps leur paraîl Solide et bon vivant. Ils ont l’impression que la lèpre anéantira tout leur
 
-corps et qu’elle les tiendra jusqu’au bout (ils ne con- sidèrent point qu’au bout de ce bout Commence le véritable commencement) Et alors ils aimeraient mieux avoir autre chose que hi
+corps et qu’elle les tiendra jusqu’au bout (ils ne con- sidèrent point qu’au bout de ce bout [p. 90] Commence le véritable commencement) Et alors ils aimeraient mieux avoir autre chose que hi
 
 lèpre. Je pense qu’ils aimeraient mieux attraper Lue maladie qui leur plairait. C’est toujours le même
 
@@ -2059,7 +2059,7 @@ la lèpre.
 
 84 DES SAINTS ! N N O G E N T S Et je n’ai jamais dilque les épreuves et les exercices de
 
-leur vie, l’\]t les maladies et les misères de leur vie, l’^t les détresses de leur vie ce n’était rien. J’ai toujours dit au contraire et j’ai toujours pensé Et j’ai toujours pesé que ce n’était pas rien. Et il faut bien croire qu’en effet ce n’était pas rien Puisque mon fils a fait tant de miracles sur les malades Et puisque jai donné au roi de P’rance T)e toucher les écrouelles.
+leur vie, l’\]t les maladies et les misères de leur vie, l’^t les détresses de leur vie ce n’était rien. J’ai toujours dit au contraire et j’ai toujours pensé Et j’ai toujours pesé que ce n’était pas rien. Et il faut bien croire qu’en effet ce n’était pas rien [p. 91] Puisque mon fils a fait tant de miracles sur les malades Et puisque jai donné au roi de P’rance T)e toucher les écrouelles.
 
 Les Pharisiens poussent des cris sur celui qui ne veut
 
@@ -2073,7 +2073,7 @@ Je ne compte pas, je n’en retiens pas Que Joinville est trente fois lâche.
 
 85 L E M ^’ S T K W E Mais au contraire j’en retiens et je compte Que c’est ce saint Louis qui est trente fois brave, ’l'rente fois brave au dessus de Tordinaire et plus que la mesure.
 
-.le ne compte pas, je n"en retiens pas Que Joinville est trente fois plus bas. Mais au contraire j’en retiens et je compte Que c’est ce saint Louis qui est trente fois haut, Trente fois haut au dessus de l’ordinaire et plus que la mesure.
+.[p. 92] le ne compte pas, je n"en retiens pas Que Joinville est trente fois plus bas. Mais au contraire j’en retiens et je compte Que c’est ce saint Louis qui est trente fois haut, Trente fois haut au dessus de l’ordinaire et plus que la mesure.
 
 .le ne compte pas, je n’en retiens pas
 
@@ -2099,7 +2099,7 @@ Les Pharisiens crient le haro sur celui qui ne veut pas attraper la lèpre.
 
 l’homme et il est seulement profondément peiné.
 
-Les Pharisiens crient le haro sur cet homme qui ne
+[p. 93] Les Pharisiens crient le haro sur cet homme qui ne
 
 veut pas attraper la lèpre. Voyez au contraire comme le Saint lui parle doucement. Fermement mais doucement. Et cette fermeté est d’autant plus sûre et me donne
 
@@ -2123,7 +2123,7 @@ Et voyez comme il reprend doucement le pécheur.
 
 87 L E M ^’ S T 1- : R E
 
-Or moi, dit Dieu, je suis du côté des saints et aullemenl
+[p. 94] Or moi, dit Dieu, je suis du côté des saints et aullemenl
 
 du côté des Pharisiens. Aussi j’absorbe et je dévore ma peine et je la souffre
 
@@ -2155,7 +2155,7 @@ Est justement ce qui me couvre, ce qui me garantit,
 
 Ce qui pour ainsi dire me contrebalance
 
-La franchise de sainteté de saint Louis. Et ce qui me la vérifie.
+[p. 95] La franchise de sainteté de saint Louis. Et ce qui me la vérifie.
 
 Entendez-moi, dit Dieu, c’est la liberté de Joinville
 
@@ -2191,7 +2191,7 @@ Teri’euse, une sainteté de race et de belle race,
 
 Libre, gratuite. L E M Y S T K R E
 
-Et il me dit : « Vous dîtes comme vif étourdi ;
+[p. 96] Et il me dit : « Vous dîtes comme vif étourdi ;
 
 (Rien de plus, comme vif étourdi, comme vif élourneau) ;
 
@@ -2209,7 +2209,7 @@ L’une enfermée dans l’autre, l’autre enfermée dans l’une, comme un dou
 
 90 DES SAINTS I xN N G E N T S
 
-De fermeté.
+[p. 97] De fermeté.
 
 Une douceur d’autant mieux garantie par la fermeté, une fermeté d’autant mieux garantie par la douceur.
 
@@ -2247,7 +2247,7 @@ tort. Quel soin de ne pas commettre la moindre offense. Lui le roi, parlant pour
 
 salut.
 
-91 L E M Y S T È R i : Va il demande à Joinville, il sollicite que le fidèle « Toi
+91 L E M Y S T È R i : [p. 98] Va il demande à Joinville, il sollicite que le fidèle « Toi
 
 ville Fasse son salut. Veuille bien faire son salut. Quelle
 
@@ -2271,7 +2271,7 @@ musars ; car vous devez savoir que nulle si laide lèpre nt’st comme d’êtr
 
 au diable : par quoi nulle si laide lèpre ne peut être.
 
-92 Et les paroles qui suivent ne sont point indignes, mon
+92 [p. 99] Et les paroles qui suivent ne sont point indignes, mon
 
 enfant, des plus belles paroles des Évangiles, Des plus grandes paroles de Jésus dans les Évangiles.
 
@@ -2295,7 +2295,7 @@ repentance que Dieu lui ait pardonné :
 
 par quoi grand peur doit avoir que cette lèpre lui dure tant comme Dieu sera en paradis. Mais les paroles qui
 
-viennent, mon enfant. Ne sont pas indignes du cœur des Évangiles, Des trois paraboles de l’Espérance. Elles sont le reflet, elles sont le report, elles sont le rappel Dans la même résonance et dans la même ligne
+viennent, mon enfant. Ne sont pas indignes du cœur des Évangiles, Des trois paraboles de l’Espérance. Elles sont le reflet, elles sont le report, elles sont le rappel [p. 100] Dans la même résonance et dans la même ligne
 
 93 L E M Y S T 1&gt; R E Des trois paraboles de l’Espérance. Ihi homme avait
 
@@ -2325,7 +2325,7 @@ corps, de lèpre et de toute maladie, que ce que le péché mortel vint à lame 
 
 94 DES SAINTS INNOCENTS
 
-Quelle instance, quelle humble instance, quelle noble instance, quelle tendre instance.
+[p. 101] Quelle instance, quelle humble instance, quelle noble instance, quelle tendre instance.
 
 Voilà comme le saint parle au pécheur
 
@@ -2355,7 +2355,7 @@ lui je tremble Pour leur salut. Comme lui je sollicite, hélas. Pour leur salut.
 
 soient parfaits. Et ils exigent et ils réclament. Et ils ne parlent que de
 
-cela. Mais moi je ne suis pas si exigeant. Parce que je sais ce que c’est que la perfection, je ne
+cela. Mais moi je ne suis pas si exigeant. [p. 102] Parce que je sais ce que c’est que la perfection, je ne
 
 leur en demande pas tant. Parce que je suis parfait et il n’y a que moi qui est
 
@@ -2379,7 +2379,7 @@ bien, dit Dieu, Je suis moins difficile, je trouve Que ce Joinville est homme et
 
 a trente fois vaincu, Trente fois surmonté, trente fois remonté, trente fois
 
-surpassé la nature dé l’homme. Je trouve que ce Joinville est commun, que c’est un bon
+surpassé la nature dé l’homme. [p. 103] Je trouve que ce Joinville est commun, que c’est un bon
 
 chrétien, un bon pécheur de l’espèce commune, Et que c’est ce saint Louis au contraire qui est trente
 
@@ -2415,7 +2415,7 @@ tant de saintetés Sortent naturellement de la maladie les plus éclatantes,
 
 les plus tendres, les plus chères, les plus lleurissantes
 
-de toutes. Et qu’il y a manière de tourner la maladie et la mort
+de toutes. [p. 104] Et qu’il y a manière de tourner la maladie et la mort
 
 par la maladie en martyre même.
 
@@ -2453,7 +2453,7 @@ corps après tout (enfin ce corps sur terre et qui n’en aura jamais d’autre
 
 sur terre) (et quand il en est dépouillé, — de quel
 
-dépouillement, — c’est une fois pour toutes) Dise tranquillement qu’il aimerait mieux attraper la
+dépouillement, — c’est une fois pour toutes) [p. 105] Dise tranquillement qu’il aimerait mieux attraper la
 
 lèpre que de tomber en péché mortel. C’est-à-dire dise tranquillement qu’il aimerait mieux
 
@@ -2473,7 +2473,7 @@ de cette preuve d’amour. De tant de preuve d’amour et il n’y a que mon fil
 
 eux il a souffert Un martyre d’homme. Et il est mort pour eux comme ils sont morts pour lui.
 
-Et qu’il y ait un homme qui ait dit cela non point
+[p. 106] Et qu’il y ait un homme qui ait dit cela non point
 
 comme un propos. Non point comme une lèpre de propos, De discours,
 
@@ -2497,7 +2497,7 @@ Je salue ici ta liberté, ta grâce,
 
 Ta courtoisie.
 
-Ta gracieuseté. Ta gratitude. Ta gratuité.
+[p. 107] Ta gracieuseté. Ta gratitude. Ta gratuité.
 
 Demandez à ce père si le meilleur moment N’est pas quand ses fils commencent à l’aimer comme des hommes,
 
@@ -2525,7 +2525,7 @@ Demandez à ce père dont les enfants grandissent.
 
 Demandez à ce père s’il n’y a point une élection entre
 
-toutes Et si ce n’est pas Quand la soumission précisément cesse et quand ses
+toutes [p. 108] Et si ce n’est pas Quand la soumission précisément cesse et quand ses
 
 fils devenus hommes L’aiment, (le traitent), pour ainsi dire en connaisseurs, D’homme à homme. Librement,
 
@@ -2551,7 +2551,7 @@ pas un beau regard d’homme libre. Ou plutôt toutes les soumissions d’esclav
 
 me répugnent et je donnerais tout Pour un beau regard d’homme libre. Pour une belle obéissance et tendresse et dévotion
 
-d’homme libre, Pour un regard de saint Louis, Et même pour un regard de Joinville, Car Joinville est moins saint mais il n’est pas moins
+d’homme libre, Pour un regard de saint Louis, [p. 109] Et même pour un regard de Joinville, Car Joinville est moins saint mais il n’est pas moins
 
 libre,
 
@@ -2569,7 +2569,7 @@ Pour lui apprendre la liberté.
 
 Je n’ai pas trop de toute la Sagesse de ma Providence.
 
-Et de la duplicité même de ma Sagesse pour ce double enseignement.
+[p. 110] Et de la duplicité même de ma Sagesse pour ce double enseignement.
 
 Quelle mesureil faut quejegarde,etcomment la calculer.
 
@@ -2593,7 +2593,7 @@ plongent Et il ne faut pas qu’ils sombrent IJans cet océan de turpitudes.
 
 exactement la même, .le suis exactement comme ce roi, qui était je pense un
 
-roi d’Ang-leterre, Qui ne voulut point envoyer de secours, aucune aide A son fils engagé dans une mauvaise bataille, Parce qu’il voulait que l’enfant Gagnât lui-même ses éperons de chevalier. Il faut qu’ils gagnent le ciel eux-mêmes et qu’ils fassent
+roi d’Ang-leterre, Qui ne voulut point envoyer de secours, aucune aide A son fils engagé dans une mauvaise bataille, Parce qu’il voulait que l’enfant Gagnât lui-même ses éperons de chevalier. [p. 111] Il faut qu’ils gagnent le ciel eux-mêmes et qu’ils fassent
 
 eux-mêmes leur salut. Tel est l’ordre, tel est le secret, tel est le mystère. Or
 
@@ -2623,7 +2623,7 @@ Ils ne demandent pas toujours des ordres et ils ne demandent pas toujours des ex
 
 ils trouvent tout d’eux-mêmes, ils inventent tout d’eux- mêmes, à mesure qu’il faut.
 
-ils savent tout tout seuls. On n’a pas besoin de leur envoyer des ordres à chaque instant.
+[p. 112] ils savent tout tout seuls. On n’a pas besoin de leur envoyer des ordres à chaque instant.
 
 Ils se débrouillent tout seuls. Ils comprennent tout seuls. En pleine bataille. Ils suivent l’événement.
 
@@ -2657,7 +2657,7 @@ Tu es arrivé avant que les autres soient partis.
 
 Mais moi je t’ai pesé, dit Dieu, et je ne t’ai point trouvé
 
-léger. peuple inventeur de la cathédrale, je ne t’ai point
+léger. [p. 113] peuple inventeur de la cathédrale, je ne t’ai point
 
 trouvé léger en foi. peuple inventeur de la croisade je ne t’ai point trouvé
 
@@ -2699,7 +2699,7 @@ Eve jusqu’au péché.
 
 Marie éternellement.
 
-Nos Français sont comme tout le monde, dit Dieu. Peu
+[p. 114] Nos Français sont comme tout le monde, dit Dieu. Peu
 
 de saints, beaucoup de pécheurs. Un saint, trois pécheurs. Kt trente pécheurs. Et trois
 
@@ -2735,7 +2735,7 @@ Une part de mon invention.
 
 Il faut les prendre comme ils sont. Si quelqu’un le sait, c’est moi. Et aussi savez-vous
 
-Combien une seule goutte de sang de Jésus
+[p. 115] Combien une seule goutte de sang de Jésus
 
 Pèse dans mes balances éternelles.
 
@@ -2775,7 +2775,7 @@ El requiem aeternam. La paix et le repos éternel.
 
 Parce qu’ils auront connu certaines histoires de la terre.
 
-Et qu’ils ne voudront plus entendre de rien que d’un champ de repos.
+[p. 116] Et qu’ils ne voudront plus entendre de rien que d’un champ de repos.
 
 Et de se coucher pour dormir.
 
@@ -2819,7 +2819,7 @@ Dit Dieu. Sera-t-il dit que sur tant de fatigues.
 
 Et tant de navrements et de meurtres complices.
 
-Sur tant d’hébétements et de vicissitudes.
+[p. 117] Sur tant d’hébétements et de vicissitudes.
 
 Sur tant d’inquiétude et sur tant d’habitude.
 
@@ -3011,7 +3011,7 @@ Ses frères lui répondirent : Est-ce que vous serez notre Boi, et que nous ser
 
 // est encore un autre songe quil raconta à ses frères en leur disant : J’ai cru voir en songe que le soleil el la lune, et onze étoiles ni adoraient.
 
-Madame Gervaise
+[p. 124] Madame Gervaise
 
 Lorsqu’il eut rapporté ce songe à son père et à ses frères, son père lui en fit réprimande, et lui dit : Que voudrait dire ce songe que vous avez eu ? Est-ce que votre mère, vos frères et moi nous vous adorerons sur la terre ?
 
@@ -3037,7 +3037,7 @@ Jeannette
 
 et un homme l’ayant trouvé errant dans un champ, lui demanda ce qu’il cherchait.
 
-Mad.^
+[p. 125] Mad.^
 
 AME UERVAISE
 
@@ -3067,7 +3067,7 @@ Buben les ayant entendu parler ainsi, tâchait de le tirer d’entre leurs mains
 
 Madame Gervaise
 
-Ne le tuez point, et ne répandez point son sang, mais jettez-le dans cette citerne qui est dans le désert, et conservez vos mains pures.
+Ne le tuez point, et ne répandez point son sang, mais [p. 126] jettez-le dans cette citerne qui est dans le désert, et conservez vos mains pures.
 
 Jeannette
 
@@ -3099,7 +3099,7 @@ Madame Ger\aise
 
 …et s’en allaient en Égypte.
 
-Jeannette
+[p. 127] Jeannette
 
 Et ce fut la première fuite en Égypte.
 
@@ -3129,7 +3129,7 @@ Ils le vendirent vingt pièces d’argent. Un autre, Un autre fut vendu.
 
 Madame Geuvaisi :
 
-Un autre fut envoyé vers ses frères, pour savoir comment les brebis se portaient. Un autre fut dépouillé de sa robe et jeté dans cette vieille citerne qui était sans eau. Un autre fut vendu.
+Un autre fut envoyé vers ses frères, pour savoir comment les brebis se portaient. Un autre fut [p. 128] dépouillé de sa robe et jeté dans cette vieille citerne qui était sans eau. Un autre fut vendu.
 
 Jeannette
 
@@ -3157,7 +3157,7 @@ Un autre se manifesta dans sa gloire, et dans le minis- tère et dans le gouvern
 
 121 LE M V S T E R E
 
-Jeannette Dans le gouvernement d’une Égypte éternelle. Ruben étant retourné à la citerne, et n’y ayant point trouvé l’enfant.
+[p. 129] Jeannette Dans le gouvernement d’une Égypte éternelle. Ruben étant retourné à la citerne, et n’y ayant point trouvé l’enfant.
 
 Madame Gervaise
 
@@ -3185,7 +3185,7 @@ Après cela ils prirent la robe…
 
 Jeannette Une autre robe fut ravie. Après cela ils prirent la robe
 
-122 DES SAINTS INNOCENTS de Joseph, et Vayant trempée dans le sang d*un* chevreau qu’ils avaient tué,
+122 DES SAINTS INNOCENTS [p. 130] de Joseph, et Vayant trempée dans le sang d*un* chevreau qu’ils avaient tué,
 
 Madame Gervaise
 
@@ -3211,7 +3211,7 @@ Cependant les Madianiies vendirent Joseph en Égypte.
 
 Un homme avait douze fils. Or celui qu’il aimait plus que tous les autres \[Israël aimait Joseph plus que
 
-123 L K M \\ S 1’ È H K tous ses autres enfants, parce quil lavAiL eu étant déjà vieux, et il lui avait fait faire une robe de plu- sieurs couleurs) celui-là même était esclave en Kgypte et il croyait qu’il était mort.
+123 L K M \\ S 1’ È H K [p. 131] tous ses autres enfants, parce quil lavAiL eu étant déjà vieux, et il lui avait fait faire une robe de plu- sieurs couleurs) celui-là même était esclave en Kgypte et il croyait qu’il était mort.
 
 Or c’est pour cela même quil eut plus tard cette grande joie.
 
@@ -3235,7 +3235,7 @@ Madame Gervaise
 
 124 DES SAINTS INNOCENTS
 
-Jeannette
+[p. 132] Jeannette
 
 Le Roi dit encore à Joseph : Je suis Pharaon ; nul ne remuera ni le pied ni la main dans toute l’Égypte que par votre commandement.
 
@@ -3261,7 +3261,7 @@ On mit aussi en réserve dans toutes les villes cette grande abondance de grains
 
 125 L E M \\ S T E R E
 
-Jeannette
+[p. 133] Jeannette
 
 On mit aussi en réserve dans tout le ciel cette grande abondance de grâces.
 
@@ -3287,7 +3287,7 @@ Madame Gervaise Ces sept années. . .
 
 126 DES SAINTS INNOCENTS
 
-Jeannette
+[p. 134] Jeannette
 
 Dans les sept années grasses il avait lié les sacs de
 
@@ -3319,7 +3319,7 @@ Selon la prédiction de Jésus :
 
 Madame Gervaisb Une grande famine survint dans tout le monde ; 127 1. E M Y S T È R E
 
-Jeannette
+[p. 135] Jeannette
 
 Une grande famine survint dans tout le monde ;
 
@@ -3351,7 +3351,7 @@ Mais il nous dit : Allez trouver Jésu« Et faites tout ce qu’il vous dira.
 
 128 DES SAINTS INNOCENTS
 
-Madame Gervaise
+[p. 136] Madame Gervaise
 
 Cependant la famine croissait tous les jours dans toute la terre :
 
@@ -3375,7 +3375,7 @@ fai appris qu on vend du hlé en Égypte : allez-y acheter
 
 129 innocents. — 9 I. E M Y S T È R E
 
-ce qui nous est nécessaire, afin que nous puissions vivre et que nous ne mourions pas de faim.
+[p. 137] ce qui nous est nécessaire, afin que nous puissions vivre et que nous ne mourions pas de faim.
 
 Madame Gervaise
 
@@ -3399,7 +3399,7 @@ Madame Gervaise
 
 et le hlé ne se vendent aux peuples que par son ordre. Ses frères l’ayant donc adoré,
 
-130 DES SAINTS INNOCENTS il les reconnut : et leur parlant assez rudement, comme à des étrangers, il leur dit :
+130 DES SAINTS INNOCENTS [p. 138] il les reconnut : et leur parlant assez rudement, comme à des étrangers, il leur dit :
 
 Jeannette faisant un peu la grosse voix D’où venez-vous ?
 
@@ -3421,7 +3421,7 @@ Ils répondirent : Seigneur, cela n’est pas ainsi ’ mais vos serviteurs son
 
 131 L E MYSTÈRE
 
-Madamk Gervaise A^ou5 sommes tous enfants d’un seul homme,
+[p. 139] Madamk Gervaise A^ou5 sommes tous enfants d’un seul homme,
 
 Jeannette Nous sommes tous enfants d’un seul Dieu.
 
@@ -3441,7 +3441,7 @@ Jeannette
 
 Comme était Benjamin dans la maison de Jacob, le
 
-13-2 DES SAINTS INNOCENTS dernier est avec notre père, ainsi est l’espérance dans la maison des vertus.
+13-2 DES SAINTS INNOCENTS [p. 140] dernier est avec notre père, ainsi est l’espérance dans la maison des vertus.
 
 Madame Gervaise
 
@@ -3467,7 +3467,7 @@ Il les fit donc mettre en prison pour trois jours.
 
 Et le troisième jour il les fît sortir de prison, et leur
 
-133 L E M ^’ S T I&gt; R E dit. : Faites ce que je vous dis, et vous vivrez : car Je crains Dieu.
+133 L E M ^’ S T I&gt; R E [p. 141] dit. : Faites ce que je vous dis, et vous vivrez : car Je crains Dieu.
 
 Si vous venez ici dans un esprit de paix, que /’un de vos frères demeure lié dans la prison ; et allez-vous-en vous ; emportez en votre pays le blé que vous avez acheté,
 
@@ -3483,7 +3483,7 @@ Jeannette
 
 Ils ne savaient pas que Joseph les entendit, parce qu’il leur parlait par un truchement.
 
-134 DES SAINTS INNOCENTS Mais il se retira pour un peu de temps, et versa des larmes.
+134 DES SAINTS INNOCENTS [p. 142] Mais il se retira pour un peu de temps, et versa des larmes.
 
 Madame Gervaise
 
@@ -3501,7 +3501,7 @@ Lorsqu’ils furent arrivés chez Jacob leur père au pays de Chanaan, ils lui r
 
 Le Seigneur de ce pays-là nous a parlé rudement, et il nous a pris pour des espions qui venaient observer le royaume.
 
-135 LE MYSTÈRE Nous lui avons répondu : Nous sommes gens paisibles, et très éloignés d’avoir aucun niauvms dessein.
+135 LE MYSTÈRE [p. 143] Nous lui avons répondu : Nous sommes gens paisibles, et très éloignés d’avoir aucun niauvms dessein.
 
 Xous élions douze frères enfants d’un même père.
 
@@ -3521,7 +3521,7 @@ Jeannette
 
 Alors Jacob, leur père, leur dit :
 
-Vous m’avez réduit à être sans enfants. Joseph n’est 136 DES SAINTS INNOCENTS plus au monde, Siméon est en prison, et vous voulez ni enlever Benjamin. Tous ces maux sont retombés sur moi.
+Vous m’avez réduit à être sans enfants. Joseph n’est 136 DES SAINTS INNOCENTS [p. 144] plus au monde, Siméon est en prison, et vous voulez ni enlever Benjamin. Tous ces maux sont retombés sur moi.
 
 Madame Gervaise
 
@@ -3541,7 +3541,7 @@ et le blé que les enfants de Jacob avaient apporté d’Égypte étant consumé
 
 Retournez pour nous acheter un peu de blé.
 
-137 I. K M Y S T È R E Juda lui répondit : Celui qui commande en ce pays-là nous a déclaré sa volonté avec serment, en disant : Vous ne verrez point mon visage à moins que vous n’ameniez avec vous le plus jeune de vos frères.
+137 I. K M Y S T È R E [p. 145] Juda lui répondit : Celui qui commande en ce pays-là nous a déclaré sa volonté avec serment, en disant : Vous ne verrez point mon visage à moins que vous n’ameniez avec vous le plus jeune de vos frères.
 
 Si vous voulez donc l’envoyer avec nous, nous irons ensemble, et nous achèterons ce qui vous est néces- saire.
 
@@ -3551,7 +3551,7 @@ Israël leur dit : C’est pour mon malheur que vous lui avez appris que vous a
 
 Mais ils lui répondirent : Il nous demanda par ordre toute la suite de notre famille : Si notre père vivait ; si nous avions un frère : et nous lui répondîmes conformément à ce qu’il nous avait demandé. Pou- vions-nous deviner qu’il nous dirait : Amenez avec vous votre frère ?
 
-Juda dit encore à son père.Envoyez l’enfant avec moi, 138 DES SAINTS INNOCENTS afin que nous puissions partir et avoir de quoi vivre, et que nous ne mourions pas nous et nos petits enfants.
+Juda dit encore à son père.Envoyez l’enfant avec moi, 138 DES SAINTS INNOCENTS [p. 146] afin que nous puissions partir et avoir de quoi vivre, et que nous ne mourions pas nous et nos petits enfants.
 
 Je me charge de cet enfant, et c’est à moiàqui vous en demanderez compte. Si je ne le ramène, et si je ne vous le rends, je consens que vous ne me pardonniez jamais cette faute.
 
@@ -3569,7 +3569,7 @@ Enfin menez votre frère avec vous, et allez vers cet homme.
 
 139 LE M ^’ S T K R E
 
-Jeannette
+[p. 147] Jeannette
 
 Je prie mon Dieu le tout-puissant de 7)ous le rendre favorable, qu’il renvoyé avec vous votre frère qu’il tient prisonnier, et Benjamin : cependant Je demeu- rerai seul, comme si fêtais sans enfants.
 
@@ -3589,7 +3589,7 @@ Alors étant saisis de crainte, ils s’enlredisaient : C’est à cause de cet
 
 C’est pourquoi étant encore à la porte, ils s’appro- chèrent de l’Intendant de Joseph,
 
-140 DES SAINTS INNOCENTS et lui dirent : Seigneur, nous vous supplions de nous écouter. Nous sommes déjà venus une fois acheter du blé :
+140 DES SAINTS INNOCENTS [p. 148] et lui dirent : Seigneur, nous vous supplions de nous écouter. Nous sommes déjà venus une fois acheter du blé :
 
 et après l’avoir acheté, lorsque nous fûmes arrivés à rhôtellerie, en ouvrant nos sacs, nous y trouvâmes notre argent, que nous vous rapportons maintenant au même poids.
 
@@ -3609,7 +3609,7 @@ Cependant ils tinrent leurs présents tout prêts, atten- dant que Joseph entrâ
 
 141 I. i^ : M V s T i&gt; H 1^ :
 
-Madame Gervaise
+[p. 149] Madame Gervaise
 
 Joseph étant donc entré dans sa maison, ils lui offrirent leurs présents qu’ils tenaient en leurs mains, et ils V adorèrent en se baissant jusqu en terre.
 
@@ -3631,7 +3631,7 @@ Et il se hâta, parce que ses entrailles avaient été émues en voyant son frè
 
 142 DES SAINTS INNOCENTS
 
-Jeannette
+[p. 150] Jeannette
 
 El après s’être lavé le visage il revint^ se faisant violence, et il dit : Servez à manger.
 
@@ -3649,7 +3649,7 @@ en voyant les parts qu’il leur avait données, de ce que la part la plus grand
 
 Or Joseph donna cet ordre à i Intendant de sa maison, et lui dit : Mettez dans les sacs de ces personnes autant de blé quils en pourront tenir, et l’argent de chacun à l’entrée du sac ;
 
-143 L E M Y S T È R E et mettez ma coupe d’argent à l’entrée du sac du plus jeune, avec l’argent quil a donné pour le blé. Cet ordre fut donc exécuté.
+143 L E M Y S T È R E [p. 151] et mettez ma coupe d’argent à l’entrée du sac du plus jeune, avec l’argent quil a donné pour le blé. Cet ordre fut donc exécuté.
 
 Et dès le malin on les laissa aller avec leurs ânes.
 
@@ -3669,7 +3669,7 @@ Nous vous avons rapporté du pays de Chanaan l’argent que nous trouvâmes à l
 
 144 DES SAINTS INNOCENTS
 
-Jeannette
+[p. 152] Jeannette
 
 Que celui de vos serviteurs,. . .
 
@@ -3697,7 +3697,7 @@ Jeannette Juda se présenta le premier avec ses frères devant
 
 1-lD innocents. — 10 L E M Y S ï ÈRE
 
-Joseph, (fui n était pas encore sorti du lieu où il était : et ils se prosternèrent tous ensemble à terre devant lui.
+[p. 153] Joseph, (fui n était pas encore sorti du lieu où il était : et ils se prosternèrent tous ensemble à terre devant lui.
 
 Mj
 
@@ -3717,7 +3717,7 @@ Juda Rapprochant alors plus près de Joseph lui dit avec assurance : Mon Seigne
 
 146 DES SAINTS INNOCENTS
 
-MADAME IJERVAISE
+[p. 154] MADAME IJERVAISE
 
 mon Seigneur. Vous avez demandé d’ abord à vos servi- teurs : Avez-vous encore votre père ou quelque autre frère ?
 
@@ -3735,7 +3735,7 @@ Et notre père nous ayant dit : Retournez pour nous acheter un peu de blé :
 
 nous lui répondîmes : A’ous ne pouvons y aller. Si notre jeune frère y vient avec nous, nous irons
 
-147 1. E MYSTÈRE ensemble : mais àmoins qu’Une vienne^ nous n’osons nous présenter devant celui qui commande.
+147 1. E MYSTÈRE [p. 155] ensemble : mais àmoins qu’Une vienne^ nous n’osons nous présenter devant celui qui commande.
 
 Il nous répondit : Vous savez que j’ai eu deux fils de Rachel ma femme.
 
@@ -3751,7 +3751,7 @@ Que ce soit donc plutôt moi qui sois votre esclave, puisque je me suis rendu ca
 
 Ainsi je demeurerai votre esclave, et servirai mon Seigneur en la place de l’enfant, afin qu’il retourne avec ses frères.
 
-148 DES SAINTS INNOCENTS Ca.r je ne puis pas retourner vers mon père sans que l’enfant soit avec nous, de peur que je ne sois moi- même témoin de Vextrême affliction qui accablera notre père.
+148 [p. 156] DES SAINTS INNOCENTS Ca.r je ne puis pas retourner vers mon père sans que l’enfant soit avec nous, de peur que je ne sois moi- même témoin de Vextrême affliction qui accablera notre père.
 
 Jeannette
 
@@ -3775,7 +3775,7 @@ Joseph ne pouvait plus se retenir ; et parce quil était environné de plusieur
 
 Alors les larmes lui tombant des yeux, il éleva sa voix, qui fut entendue des Égyptiens, et de toute la maison de Pharaon.
 
-149 1, K M Y S T K R E Et il dit H ses frères : Je suis Joseph. Mon père vil-il encore ?
+149 1, K M Y S T K R E [p. 157] Et il dit H ses frères : Je suis Joseph. Mon père vil-il encore ?
 
 Je suis Joseph ; je suis Joseph ; je suis Jésus voire frère. Qu’attendez-vous ? Mon père vif-il encore ?
 
@@ -3793,7 +3793,7 @@ Il y a déjà deux ans que la famine a commencé sur la terre, et il en reste en
 
 Dieu nia fait venir ici avant vous, pour vous conserver la vie, et afin que vous puissiez avoir des vivres pour subsister.
 
-150 DES SAINTS INNOCENTS Ce n’est point par votre conseil que fai été envoyé ici, mais par la volonté de Dieu, qui m’a rendu comme le père de Pharaon, le maître de sa maison, et le prince de toute l’Égypte.
+150 DES SAINTS INNOCENTS [p. 158] Ce n’est point par votre conseil que fai été envoyé ici, mais par la volonté de Dieu, qui m’a rendu comme le père de Pharaon, le maître de sa maison, et le prince de toute l’Égypte.
 
 Hàtez-vous d’aller trouver mon père, et dites- lu i : Voici ce que vous mande votre fils Joseph : Dieu m’a rendu le maître de toute l Égypte. Venez me trouver, ne digérez point ;
 
@@ -3807,7 +3807,7 @@ Annoncez à mon père quelle est cette gloire, et tout ce que vous avez vu dans 
 
 Et s’ étant jeté au cou de Benjamin son frère pour l’embrasser, il pleura ; et Benjamin pleura aussi en le tenant embrassé.
 
-151 LE M Y S T È R I« : Joseph embrassa aussi tous ses frères, il pleura sur chacun d’eux ; et après cela ils se rassurèrent pour lui parler.
+151 LE M Y S T È R I« : [p. 159] Joseph embrassa aussi tous ses frères, il pleura sur chacun d’eux ; et après cela ils se rassurèrent pour lui parler.
 
 Aussitôt il se répandit un (/rand bruit dans toute la Cour du Roi, que les frères de Joseph étaient venus. Pharaon s’en réjouit avec toute sa maison.
 
@@ -3827,7 +3827,7 @@ Les enfants d’Israël firent ce qui leur avait été ordonné. Et Joseph leur 
 
 152 DES SAINTS INNOCENTS
 
-Jeannette
+[p. 160] Jeannette
 
 // commanda, aussi que ion donnai deux robes à chacun de ses frères ; mais il en donna cinq des plus belles à Benjamin, et trois cents pièces d’argent.
 
@@ -3847,7 +3847,7 @@ Ses enfants insistaient au contraire, en lui rapportant comment toute la chose s
 
 153 LE MYSTÈRE
 
-les chariots^ et tout ce que Joseph lui envoyait^ il reprit ses esprits ;
+[p. 161] les chariots^ et tout ce que Joseph lui envoyait^ il reprit ses esprits ;
 
 Jeannette
 
@@ -3869,7 +3869,7 @@ Jeannette Joseph aussi vous fermera les yeux de ses mains. Madame Gervaise
 
 Jacob étant donc parti du Puits du jurement, ses enfants l’amenèrent avec ses petits enfants et leurs femmes,
 
-154 DES SAINTS INNOCENTS dans les chariots que Pharaon avait envoyés pour faire venir ce vieillard,
+154 DES SAINTS INNOCENTS [p. 162] dans les chariots que Pharaon avait envoyés pour faire venir ce vieillard,
 
 avec tout ce qu’il possédait au pays de Chanaan ; et il arriva en Eqypte avec toute sa race ;
 
@@ -3885,7 +3885,7 @@ Or Jacob envoya Juda devant lui vers Joseph pour l’avertir de sa venue, afin q
 
 Quand Jacoh y fut arrivé, Joseph fit mettre les chevaux à son chariot, et vint au même lieu au-devant de son père : et le voyant il se jeta à son cou, et l’embrassa en pleurant.
 
-155 L E M Y S ï È R E Jacob dit à Joseph : Je mourrai maintenant avec Joie, puisque j’ai vu votre visage, et que Je vous laisse après moi.
+155 L E M Y S ï È R E [p. 163] Jacob dit à Joseph : Je mourrai maintenant avec Joie, puisque j’ai vu votre visage, et que Je vous laisse après moi.
 
 Madame Gervaise
 
@@ -3899,7 +3899,7 @@ vous lui répondrez : Vos serviteurs sont pasteurs depuis leur enfance Jusqu’
 
 Joseph étant donc allé trouver Pharaon, lui dit : Mon père et mes frères sont venus du pays de Chanaan,
 
-156 DES SAINTS INNOCENTS avec leurs brebis, leurs troupeaux, et tout ce qu’ils possèdent, et ils se sont arrêtés en la terre de Gessen.
+156 DES SAINTS INNOCENTS [p. 164] avec leurs brebis, leurs troupeaux, et tout ce qu’ils possèdent, et ils se sont arrêtés en la terre de Gessen.
 
 Il présenta aussi au Hoi cinq de ses frères ;
 
@@ -3917,7 +3917,7 @@ Vous pouvez choisir dans toute l’Égypte ; faites-les demeurer dans l’endro
 
 Joseph introduisit ensuite son père devant le Roi, et il le lui présenta. Jacob salua Pharaon, et luisouhaita toute sorte de prospérité.
 
-157 LE M ^’ S T K K L- : Le Roi lui ayant demandé quel âçfe il avait :
+157 [p. 165] LE M ^’ S T K K L- : Le Roi lui ayant demandé quel âçfe il avait :
 
 lEANNETTE
 
@@ -3935,7 +3935,7 @@ Et il les nourrissait avec toute la maison de son père, donnant à chacun ce qu
 
 Car le pain manquait dans tout le monde, et la famine affligeait toute la terre ; mais principalement l’Égypte et le pays de Chanaan.
 
-Israël demeura donc en Égypte, c est-à-dire, dans la 158 DES SAINTS INNOCENTS terre de Gessen, dont il jouit comme de son bien propre, et où sa famille s’accrut et se multiplia extraordinairement.
+Israël demeura donc en Égypte, c est-à-dire, dans la 158 DES SAINTS INNOCENTS [p. 166] terre de Gessen, dont il jouit comme de son bien propre, et où sa famille s’accrut et se multiplia extraordinairement.
 
 Il y vécut dix-sept ans ; et tout le temps de sa vie fut de cent quarante-sept ans.
 
@@ -3949,7 +3949,7 @@ Après cela on vint dire un jour à Joseph que son pè était malade : alors pr
 
 re voir.
 
-159 LE MYSTÈRE On dit donc à Jacoh : Voici votre fils Joseph qui vient vous rendre visite. Jacoh reprenant ses forces se mit sur son séant dans son lit.
+159 LE MYSTÈRE [p. 167] On dit donc à Jacoh : Voici votre fils Joseph qui vient vous rendre visite. Jacoh reprenant ses forces se mit sur son séant dans son lit.
 
 Et
 
@@ -3965,7 +3965,7 @@ In homme avait douze fils. Telle lut, mon entant, Ce fut la preniière fois qu�
 
 160 DES SAINTS INNOCENTS
 
-Ce fut la première fois qu’une brebis s’est perdue. Ce fut la première fois qu’une drachme s’est perdue.
+[p. 168] Ce fut la première fois qu’une brebis s’est perdue. Ce fut la première fois qu’une drachme s’est perdue.
 
 Mais cette drachme que l’on avait égarée.
 
@@ -3999,7 +3999,7 @@ Et dans le nouveau testament il est plus souvent ques- tion de garder les cochon
 
 (Et les autres animaux, qui ne sont pas moins nobles).
 
-161 innocents. LE MYSTÈRE Dans Tancien testament il y a toujours une vue, une
+161 innocents. LE MYSTÈRE [p. 169] Dans Tancien testament il y a toujours une vue, une
 
 pensée vers le commandement. Et dans le nouveau testament il y a loujourt^ une pensée, Une arrière-pensée vers le service au contraire Et vers la servitude.
 
@@ -4021,7 +4021,7 @@ Et dans le nouveau testament il n’y a de pensée que pour un royaume qui n’e
 
 162 DES SAINTS INNOCENTS
 
-Dans l’ancien testament il y a toujours une pensée vers les richesses, vers les trésors d’Égypte et de Baby- lonie,
+[p. 170] Dans l’ancien testament il y a toujours une pensée vers les richesses, vers les trésors d’Égypte et de Baby- lonie,
 
 Vers les talents d’or et d’argent.
 
@@ -4043,7 +4043,7 @@ C’est elle qui est la dame et la très chère et la très sainte pauvreté.
 
 Dans l’ancien testament on redoute toujours, il y a tou- jours une pensée De redoutement vers la famine de la faim. Dans le nouveau testament on redoute toujours Une autre faim inapaisée. Il y a toujours une pensée
 
-163 L E M Y S T K R E De redoutement vers une autre famine d’une autre
+163 L E M Y S T K R E [p. 171] De redoutement vers une autre famine d’une autre
 
 faim. Car c’est une spirituelle famine. D’une faim spirituelle.
 
@@ -4055,7 +4055,7 @@ Ainsi marche le commandement charnel Avant le commandement spirituel.
 
 Ainsi le royaume temporel
 
-164 DES SAINTS INNOCENTS
+164 [p. 172] DES SAINTS INNOCENTS
 
 Marche avant le royaume éternel.
 
@@ -4077,7 +4077,7 @@ misères. Et des sacs à mettre les vertus et les mérites et les
 
 grâces Que l’on a récoltées comme on a pu Pour les années de disette Et ce sont enfin Les greniers éternels
 
-165 L E M Y S T K R E Et dans rancieii testament c’est le père qui finit pai
+165 L E M Y S T K R E [p. 173] Et dans rancieii testament c’est le père qui finit pai
 
 venir trouver son fils Et qui le retrouve plein de gloire Tout vêtu.
 
@@ -4109,7 +4109,7 @@ testament spirituel. L’ancien testament temporel est une image du nouveau
 
 testament éternel.
 
-166 DES SAINTS INNOCENTS Et dans le nouveau testament s’il s’agit de gloire, Il s’agit d’une gloire qui ne se ramasse guère sur les
+166 DES SAINTS INNOCENTS [p. 174] Et dans le nouveau testament s’il s’agit de gloire, Il s’agit d’une gloire qui ne se ramasse guère sur les
 
 trônes, (Excepté saint Louis et le trône de F’rance).
 
@@ -4143,7 +4143,7 @@ Ce que l’on peut mettre, ce qui est en face de la création.
 
 J’ai découpé le temps dans l’éternité, dit Dieu. Le temps et le monde du temps.
 
-167 L E MYSTÈRE La création l’ut le commencement et le jugement sera
+167 L E MYSTÈRE [p. 175] La création l’ut le commencement et le jugement sera
 
 la fin. (Du temps) (Du monde du temps). C’est exactement une symétrie, un balancement. Ce que j’ai ouvert, je le fermerai. Le jour de la création (les six jours) jai ouvert un
 
@@ -4161,7 +4161,7 @@ céleste. Et tout l’ancien testament va vers Jean le Baptiste et
 
 vers Jésus. Mais tout le nouveau testament vient de Jésus. C’est comme une belle voûte qui monte des deux côtés
 
-vers la clef de voûte. Et Jésus est la clef de voûte. Ainsi est la voûte de cette
+vers la clef de voûte. [p. 176] Et Jésus est la clef de voûte. Ainsi est la voûte de cette
 
 nef.
 
@@ -4209,7 +4209,7 @@ Il y a les quatre angles et les quatre lignes du carré.
 
 Et l’on dit selon Matthieu, selon Marc, selon Luc, selon Jean,
 
-C’est-à-dire ensuivant la ligne de Matthieu, en suivant la ligne de Marc, en suivant la ligne de Luc,
+[p. 177] C’est-à-dire ensuivant la ligne de Matthieu, en suivant la ligne de Marc, en suivant la ligne de Luc,
 
 Et en suivant la ligne de Jean.
 
@@ -4239,7 +4239,7 @@ sur la plaine. Cette longue avenue, cette longue lignée lidèle (Sans largeur).
 
 prophètes y sont placés l’un après l’autre. Sur la rangée double. Venante, sortie, venue des profondeurs de l’horizon la
 
-noble allée, La fidèle, la directe allée droite linéaire Droite l’avenue s’avance sur la plaine droite. Car elle sait où elle va. Et elle ne va pas moins que. Directement elle va droit au seuil du château.
+noble allée, La fidèle, la directe allée droite linéaire Droite l’avenue s’avance sur la plaine droite. [p. 178] Car elle sait où elle va. Et elle ne va pas moins que. Directement elle va droit au seuil du château.
 
 170 DES SAINTS INNOCENTS El elle conduit, et elle amène, et elle introduit le reg^ard
 
@@ -4267,7 +4267,7 @@ Bien clos derrière ses quadrangulaires murailles.
 
 Et qui couvre toute la surface.
 
-Ou encore l’ancien testament est cette voûte qui monte en une seule arête,
+[p. 179] Ou encore l’ancien testament est cette voûte qui monte en une seule arête,
 
 171 LE MYSTÈRE
 
@@ -4303,7 +4303,7 @@ fermeture en quelque sorte de l’éternité. Or le jugement sera proprement la 
 
 172 DES SAINTS INNOCENTS
 
-Ou encore l’ancien testantient est le lac profond qui
+[p. 180] Ou encore l’ancien testantient est le lac profond qui
 
 reflète la haute forêt. Et la forêt est toute dans le lac mais elle n’y est pas. Et le lac sombre et le lac profond est enfoncé dans la
 
@@ -4325,7 +4325,7 @@ On croit que les enfants ne savent rien. Et que les parents et que les grandes p
 
 173 L E M \\ S r E H E
 
-Or je vous le dis, c’est le contraire.
+[p. 181] Or je vous le dis, c’est le contraire.
 
 (C’est toujours le contraire).
 
@@ -4361,7 +4361,7 @@ enfant. Mais proprement heureux celui qui est (un) enfant, qui
 
 reste un enfant. Proprement, précisément l’enfant même qu’il a été. Puis(iue justement il a été donné à tout homme
 
-174 DES SAINTS INNOCENTS D’être.
+174 DES SAINTS INNOCENTS [p. 182] D’être.
 
 Puisqu’il est donné à tout homme d’avoir été Un jeune enfant laiteux.
 
@@ -4389,7 +4389,7 @@ Et appelant Jésus unpetit enfant, le plaça au milieu d’eux,
 
 Et dit : En vérité je vous le dis, si vous ne vous conver- tissez point, et ne vous rendez point comme ces petits enfants, vous n’entrerez pas dans le royaume des cieux.
 
-175 LE MYSTERE Quiconque donc se sera humilié comme ce petit enfant, voilà celui qui est plus grand dans le royaume des deux.
+175 LE MYSTERE [p. 183] Quiconque donc se sera humilié comme ce petit enfant, voilà celui qui est plus grand dans le royaume des deux.
 
 Et celui qui reçoit un tel enfant en mon nom., me reçoit.
 
@@ -4415,7 +4415,7 @@ Et non point à la dernière communion.
 
 176 DES SAINTS INNOCENTS
 
-Sera-t-ildit que l’homme finit à sa première communion. Et non point au viatique, qui est sa dernière commu- nion.
+[p. 184] Sera-t-ildit que l’homme finit à sa première communion. Et non point au viatique, qui est sa dernière commu- nion.
 
 Ils s’emplissent d’expérience, disent-ils ; ils gagnent de l’expérience ; ils apprennent la vie ; de jour en jour ils amassent de l’expérience. Singulier trésor, dit Dieu
 
@@ -4447,7 +4447,7 @@ Ce que vous nommez l’expérience, votre expérience, moi je le nomme
 
 177 innocents. — 12 LE M Y S T È R E
 
-La déperdition, la diminution, le décroissement, la perte de l’espérance.
+[p. 185] La déperdition, la diminution, le décroissement, la perte de l’espérance.
 
 Car je le nomme la déperdition prétentieuse, Ladiminution, le décroissement, la perte de l’innocence.
 
@@ -4473,7 +4473,7 @@ sait pas.
 
 C’est l’enfant qui est plein et c’est l’homme qui est vide.
 
-178 DES SAINTS INNOCENTS Vide comme une courge vide et comme un tonneau vide :
+178 DES SAINTS INNOCENTS [p. 186] Vide comme une courge vide et comme un tonneau vide :
 
 Voilà, dit Dieu, ce que j’en fais, de votre expérience.
 
@@ -4497,7 +4497,7 @@ voire frère. Il fallait que cela fût joué, dit Dieu. Et deux fois plutôt
 
 qu’une.
 
-179 LE MYSTÈRE Car il y a dans l’enfant, car il y a dans l’enfance une
+179 LE MYSTÈRE [p. 187] Car il y a dans l’enfant, car il y a dans l’enfance une
 
 grâce unique. Une enlièreté, une premièreté Totale.
 
@@ -4519,7 +4519,7 @@ Dieu. Qu’un petit joufflu d’enfant, hardi comme un page, Timide comme un anc
 
 180 DES SAINTS INNOCENTS
 
-Qui dit vingt fois bonjour, vingt fois bonsoir en sautant.
+[p. 188] Qui dit vingt fois bonjour, vingt fois bonsoir en sautant.
 
 Et en riant et en (se) jouant.
 
@@ -4541,7 +4541,7 @@ sa prière, dit Dieu. Je vous le dis, rien n’est aussi beau dans le monde. Je 
 
 mes pieds comme les sables de la mer.
 
-181 I. E M V S T È H E J’ai vu des journées ardentes comme des flammes. Des jours d’été de juin, de juillet et d’août, .l’ai vu des soirs d’hiver posés comme un manteau. J’ai vu des soirs d’été calmes et doux comme une
+181 I. E M V S T È H E [p. 189] J’ai vu des journées ardentes comme des flammes. Des jours d’été de juin, de juillet et d’août, .l’ai vu des soirs d’hiver posés comme un manteau. J’ai vu des soirs d’été calmes et doux comme une
 
 tombée de paradis Tout constellés d’étoiles. J’ai vu ces coteaux de la Meuse et ces églises qui sont
 
@@ -4557,7 +4557,7 @@ profond de l’homme. J’ai vu des cœurs dévorés d’amour Pendant des vies 
 
 vie Par foi
 
-Pour son général (apparemment) absent). J’ai vu des martyrs flamber comme des torches Se préparant ainsi les palmes toujours vertes.
+Pour son général (apparemment) absent). J’ai vu des martyrs flamber comme des torches [p. 190] Se préparant ainsi les palmes toujours vertes.
 
 182
 
@@ -4594,7 +4594,7 @@ J’ai vu les plus grands saints, dit Dieu. Eh bien je vous le dis.
 Je n’ai jamais rien vu de si drôle et par conséquent je ne connais rien de si beau dans le monde  
 
 Que cet enfant qui s’endort en faisant sa prière  
-(Que ce petit être qui s’endort de confiance)  
+[p. 191] (Que ce petit être qui s’endort de confiance)  
 
 Et qui mélange son *Notre Père* avec son *Je vous salue Marie*. L K M V S T i’\] R E
 
@@ -4612,7 +4612,7 @@ Les petits enfants.
 
 Alors lui furent offerts des tout petits pour quil leur imposât les mains, et priât. Or les disciples les rabrouaient.
 
-Mais Jésus leur dit : Laissez les lout petits, et ne les empêchez point de venir à moi : talium est enim regnum cœlorum. De tels en effet est le royaume des deux. Aux tels, aux comme eux appartient le royaume des cieux.
+Mais Jésus leur dit : Laissez les lout petits, et ne les empêchez point de venir à moi : talium est enim regnum cœlorum. De tels en effet est le royaume des [p. 192] deux. Aux tels, aux comme eux appartient le royaume des cieux.
 
 184 DES SAINTS INNOCENTS
 
@@ -4630,7 +4630,7 @@ haut à table : Il est bon, celui-là, je le retiens. Et vous vous jurez D’en
 
 en veux pas, dit Dieu. C’est encore ce que vous avez de meilleur et c’est ce
 
-qui vous rachèterait). Vous croyez que vous allez facilement le rapporter. Mais quand vous allez tout flambants pour le rapporter,
+qui vous rachèterait). Vous croyez que vous allez facilement le rapporter. [p. 193] Mais quand vous allez tout flambants pour le rapporter,
 
 185 LE M ^ S T K R E Vous vous apercevez que vous ne le savez plus. Et non seulement cela, mais que vous ne pourrez plus
 
@@ -4654,7 +4654,7 @@ Et vous le sentez bien, que c’est ainsi, que c’est juste, et que rien n’y 
 
 186 DES SAINTS INNOCENTS
 
-Hommes malins alors vous ne faites plus le malin.
+[p. 194] Hommes malins alors vous ne faites plus le malin.
 
 Hommes savants alors vous ne faites plus le savant.
 
@@ -4688,7 +4688,7 @@ Quand un mot d’enfant tombe Comme une source, comme un rire, Comme une larme d
 
 187 LE M Y S T E R E
 
-hommes et femmes assis à cette table soudain cour- bant le front, l’œil fixe, et les doigts immobiles et arrêtés et légèrement tremblants sur le morceau de pain,
+[p. 195] hommes et femmes assis à cette table soudain cour- bant le front, l’œil fixe, et les doigts immobiles et arrêtés et légèrement tremblants sur le morceau de pain,
 
 Les doigts agités d’un léger tremblement, la respiration
 
@@ -4710,7 +4710,7 @@ C’est d’un monde où vous étiez.
 
 Une source a jailli,
 
-188 DES SAINTS INNOCENTS Hommes à table,
+188 DES SAINTS INNOCENTS [p. 196] Hommes à table,
 
 C’est la source de votre première âme. Vous aussi vous avez ainsi parlé.
 
@@ -4730,7 +4730,7 @@ Hastis musurs.
 
 Et frémissants vous avez senti passer
 
-Toute la jeunesse LE M Y S T i : R E Du vieux Dieu.
+Toute la jeunesse LE M Y S T i : R E [p. 197] Du vieux Dieu.
 
 Ils sont le lait et le miel, dit Dieu, une innocence dont on n’a pas idée. (Et les hommes sont le pain et le vin).
 
@@ -4752,7 +4752,7 @@ dures Nourritures d’homme. Et ce Vin venait de cette Grappe. Mais ce lait, et 
 
 miel venaient des ruisseaux mêmes. Et étant allés jusqu’au Torrenl-de-la-grappe de raisin,
 
-190 DES SAINTS INNOCENTS ils coupèrent une branche de vigne avec sa grappe, que deux hommes portèrent sur un levier. Ils prirent aussi des grenades et des figues de ce lieu-là,
+190 DES SAINTS INNOCENTS [p. 198] ils coupèrent une branche de vigne avec sa grappe, que deux hommes portèrent sur un levier. Ils prirent aussi des grenades et des figues de ce lieu-là,
 
 qui fut appelé depuis Nehel-escol, le Torrent-de-la- Grappe, parce que les enfants d’Israël emportèrent de là cette grappe de raisin.
 
@@ -4772,7 +4772,7 @@ reprendre
 
 191 I. E M V S T È R E
 
-Et me le fait dire (or je ne démentirai jamais une
+[p. 199] Et me le fait dire (or je ne démentirai jamais une
 
 liturgie. Une prière, une oraison de ma fille l’Église). Par l’Église, par le ministère du prêtre j’ai repris
 
@@ -4798,7 +4798,7 @@ comme un retour qui sont les saints.
 
 192 DES SAINTS INNOCENTS
 
-y a un reflet.
+[p. 200] y a un reflet.
 
 Il y a une lumière avant, une lumière pendant, une lumière, un reflet après.
 
@@ -4818,7 +4818,7 @@ Et le menu peuple de France et les autres barons fran- çais.
 
 19.’î innocents. — Ki L K i\I Y S T E 1^ 1 ::
 
-Singulière Égypte, dit Dieu, singulière destinée de cette
+[p. 201] Singulière Égypte, dit Dieu, singulière destinée de cette
 
 Égypte temporelle. Haute et triple destinée. On y fit trois voyages. Une fuite. Une fuite. Une croisade. Une entrée. Une retraite. Une croisade. Un enfant vendu. Un enfant en fuite. Un roi en croisade. Un ministre du roi. Un roi surson âne. Un roi en prison. théâtre d’Égypte, on y a joué trois fois.
 
@@ -4838,7 +4838,7 @@ Les pieds nouveaux sont retombés juste dans les pieds antiques.
 
 194 DES SAINTS I.\\ N G E X T S
 
-O terre antique, de loin en loin par le désert, par la mer le voyageur est venu.
+O [p. 202] terre antique, de loin en loin par le désert, par la mer le voyageur est venu.
 
 Des siècles passaient, o terre antique, des siècles d’in- tervalle, et tout paraissait oublié.
 
@@ -4870,7 +4870,7 @@ des siècles dintervalle, Et tout paraissait oublié.
 
 195 L E MYSTERE
 
-Mais toujours ton roi est revenu Au rendez- vous.
+[p. 203] Mais toujours ton roi est revenu Au rendez- vous.
 
 Terre antique, au cœur fertile, au front couronné de
 
@@ -4890,7 +4890,7 @@ Et une fois c’était un petit juif. Et une fois c’était un petit juif. Et u
 
 196 DES SAINTS INNOCENTS
 
-Et la première fois c’était le Prophète. Et la première fois c’était le Saint. Mais la deuxième fois qui était-ce, sinon à la fois le Prophète et le Saint.
+[p. 204] Et la première fois c’était le Prophète. Et la première fois c’était le Saint. Mais la deuxième fois qui était-ce, sinon à la fois le Prophète et le Saint.
 
 terre antique, terre d’Égypte tu parais dormir, mais tu as été honorée trois fois.
 
@@ -4908,7 +4908,7 @@ l’ancienne loi Que fut cette naissance et cette enfance et ce commen- cement d
 
 197 LE MYSTÈRE
 
-lerre antique, terre d’Éj^ypte tu parais dormir tu as été visitée trois fois.
+[p. 205] lerre antique, terre d’Éj^ypte tu parais dormir tu as été visitée trois fois.
 
 Et la première fois c’était le Juste. Et la troisième fois c’était le Saint.
 
@@ -4930,7 +4930,7 @@ ton sommeil a été troublé trois fois Par les pas qui venaient. •
 
 198 DES SAINTS INNOCENTS
 
-Terre tu as été bénie trois fois et toi désert stérile tu as
+[p. 206] Terre tu as été bénie trois fois et toi désert stérile tu as
 
 été arrosé trois fois. /iorate,cœli, desuper. Et nuhes pluant justum. Cieux^ faites votre rosée, d’en haut. Et que les nuages
 
@@ -4948,7 +4948,7 @@ Et moi je parle toujours.
 
 199 L E M ^- S T È R E
 
-Et c’est là que Ton voit que mon lils est le centre et le
+[p. 207] Et c’est là que Ton voit que mon lils est le centre et le
 
 cœur et la voûte et la clei" Et la nef et le croisement de l’axe, Et le point de l’articulation. Et le gond qui fait tourner la porte. Le prince des prophètes et le prince des saints.
 
@@ -4966,7 +4966,7 @@ Je m’engage autant dans les commandements de l’Église que dansmes propres
 
 (Commandements.
 
-200 DES SAINTS INNOCENTS Je m’engage autant dans les enseignements de l’Église
+200 DES SAINTS INNOCENTS [p. 208] Je m’engage autant dans les enseignements de l’Église
 
 que dans mes propres Enseignements. Je m’engage autant dans une liturgie que je me suis
 
@@ -4998,7 +4998,7 @@ Ainsi le jour de cet enterrement il va chercher l’enfant dans la paroisse jusq
 
 Jusqu’au seuil de la maison de son père.
 
-201 LE MYSTÈRE El la Croix même marche portée au-devant de cet
+201 [p. 209] LE MYSTÈRE El la Croix même marche portée au-devant de cet
 
 enfant qui est mort dans la paroisse. Et quand le cortège revient vers l’ég-lise La croix marche portée devant. La croix et le prêtre et le répondant et les enfants de
 
@@ -5016,7 +5016,7 @@ Les seuls qui seront réellement sans tache ce seront Ces malheureux enfants que
 
 •202 DES SAINTS INNOCENTS
 
-Saints Innocents serez-vous donc les blancs et les sans
+[p. 210] Saints Innocents serez-vous donc les blancs et les sans
 
 tache. Beati immacu la l i in v ia.
 
@@ -5032,7 +5032,7 @@ Un tel irrévocable vieillissement de l’âme et du corps. Une telle marque, de
 
 jamais ce pli. Et que les plus grandes saintetés du monde ne vaudront
 
-jamais Les lèvres sans pli, les âmes sans mémoire, les corps sans blessure De ces g-rands saints et de ces grands martyrs qui ne
+jamais Les lèvres sans pli, les âmes sans mémoire, les corps sans blessure [p. 211] De ces g-rands saints et de ces grands martyrs qui ne
 
 quittèrent le sein de leur mère 203 LE M Y S T f : R E
 
@@ -5056,13 +5056,13 @@ laiteux Qui n’ont jamais rien su de la vie et rien fait de l’exis- tence Que
 
 204 DES SAINTS INNOCENTS
 
-Ence temps-là, VAmje du Seigneur apparut en songe à Joseph, disant : Lève-toi, et prends ton enfant, etsa mère, et fuis en Égypte, et restes-y jusqu’à ce que je te le dise. Car il arrivera qu’ flérode cherchera l’enfant pour le perdre. Lequel se levant, prit l’enfant, et sa mère, de nuit, et se retira en Égypte : et il y resta jusqu’à la mortd’ Hérode : afin que fût accompli ce qui fut dit par le Seigneur parlant par son Prophète : D’Égypte j’ai appelé mon fils. Alors Hérode, voyant quil avait été trompé par les Mages entra dans une grande colère, et envoya tuer tous les enfants, qui étaient à Béthlehem, et dans toute sa contrée, depuis deux ans et au-dessous, selon le temps quil s’était informé des Mages. Alors fut accompli ce qui fut dit par le Prophète Jéréniie disant : Vox in Rama audita est, ploratus et ululafus multus : Rachel plorans filios suos, et noluit consolari, quia non sunt.
+[p. 212] Ence temps-là, VAmje du Seigneur apparut en songe à Joseph, disant : Lève-toi, et prends ton enfant, etsa mère, et fuis en Égypte, et restes-y jusqu’à ce que je te le dise. Car il arrivera qu’ flérode cherchera l’enfant pour le perdre. Lequel se levant, prit l’enfant, et sa mère, de nuit, et se retira en Égypte : et il y resta jusqu’à la mortd’ Hérode : afin que fût accompli ce qui fut dit par le Seigneur parlant par son Prophète : D’Égypte j’ai appelé mon fils. Alors Hérode, voyant quil avait été trompé par les Mages entra dans une grande colère, et envoya tuer tous les enfants, qui étaient à Béthlehem, et dans toute sa contrée, depuis deux ans et au-dessous, selon le temps quil s’était informé des Mages. Alors fut accompli ce qui fut dit par le Prophète Jéréniie disant : Vox in Rama audita est, ploratus et ululafus multus : Rachel plorans filios suos, et noluit consolari, quia non sunt.
 
 Une voix fut entendue dans Rama, un pleurement et un grand hululement : Raîchel pleurant ses fils, et elle ne voulut pas être consolée, — quia non sunl, — parce qu’ils ne sont pas.
 
 205 L E M Y S T I- : R E
 
-J’ai vu, dit Jean,
+[p. 213] J’ai vu, dit Jean,
 
 En ces jours-là : J’ai vu sur la montagne de Sien l’Agneau debout, et avec lui cent quarante-quatre mille qui avaient son nom, et le nom de son Père écrit sur le front. Et j’entendis une i^oix du ciel, comme une voix de beaucoup d’eaux, et comme la voix d’un grand tonnerre : et une voix, que j’entendis, comme de citharaèdes citharizant sur leurs cithares.
 
@@ -5078,7 +5078,7 @@ et nemo poterat dicere canticum,
 
 et personne ne pouvait dire ce cantique, •206 DES SAINTS INNOCENTS
 
-nisi illacenlum quadraginta quatuor millia,
+[p. 214] nisi illacenlum quadraginta quatuor millia,
 
 sinon ces cent quarante-quatre mille,
 
@@ -5100,7 +5100,7 @@ Quand la terre s’est collée à lui et quand elle a laissé sur lui
 
 207 LE M Y S T E K K
 
-Une ineffaçable marque.
+[p. 215] Une ineffaçable marque.
 
 Mais eux, eux seuls, empli sunl Je terra, littéralement
 
@@ -5122,7 +5122,7 @@ même. D’y être et éternellement d’y avoir été. Sera-t-il dit, dit Dieu,
 
 terre et le sang même des martyrs Ne vaudront pas de n’avoir pas été de la terre. De n’avoir pas ce goût terreux. D’avoir été enlevé au commencement, A l’origine, au point d’origine de cette vie terrestre. De n’avoir pas ce pli et ce g-oût d’une ingratitude. D’une amertume. Terreuse.
 
-208 DES SAINTS INiNOCENTS Beati ac sancli. Heureux et saints ces saints Innocents. Ceux-ci, dit Jean,
+208 DES SAINTS INiNOCENTS [p. 216] Beati ac sancli. Heureux et saints ces saints Innocents. Ceux-ci, dit Jean,
 
 Ceux-ci suivent l’Agneau partout où il ira.
 
@@ -5150,7 +5150,7 @@ sine macula enim sunt ante thronum Dei.
 
 sans tache ils sont en effet devant le trône de Dieu. 209 innocents — 14 L E M Y S T E R P :
 
-Tel est, dit Dieu, ce secret de tendresse et de grâce Qui est dans l’enfance même, au point d’origine de
+[p. 217] Tel est, dit Dieu, ce secret de tendresse et de grâce Qui est dans l’enfance même, au point d’origine de
 
 l’enfant. Telle est cette innocence, cette blancheur, cet incom-
 
@@ -5172,7 +5172,7 @@ le siège.
 
 210 DES SAINTS INNOCENTS
 
-Et devant les quatre animaux, et les vieillards :
+[p. 218] Et devant les quatre animaux, et les vieillards :
 
 C’est un cantique nouveau pour marquer
 
@@ -5210,7 +5210,7 @@ Et pas même ceux qui trouvèrent la mort combattant pour la délivrance du Sain
 
 211 LE M Y S T È R E
 
-Nemo poterat dicere canticum, personne ne pouvait dire
+[p. 219] Nemo poterat dicere canticum, personne ne pouvait dire
 
 ce cantique. (Tel est leur exorbitant privilège et la grande faveur
 
@@ -5240,7 +5240,7 @@ Voici que ces cent quarante-quatre mille innocents. Voici que ces cent quarante-
 
 mystères, tels sont les secrets.
 
-212 DES SAINTS INNOCENTS Tels sont les jeux, telles sont les inégalités de ma grâce. Et le secret apparentement, la secrète accointance De ma grâce avec la tendresse et le lait. Tant d’autres. Tant d’autres ont témoigné sous la serre et le bec p\]t sous l’onglet Sous la dent des lions et sous la lanière et sous la
+212 DES SAINTS INNOCENTS [p. 220] Tels sont les jeux, telles sont les inégalités de ma grâce. Et le secret apparentement, la secrète accointance De ma grâce avec la tendresse et le lait. Tant d’autres. Tant d’autres ont témoigné sous la serre et le bec p\]t sous l’onglet Sous la dent des lions et sous la lanière et sous la
 
 tenaille ardente (Car il y en a eu de toutes sortes) Et sous les huées des nations et sous la ruée du peuple
 
@@ -5262,7 +5262,7 @@ buvait, et qui se perdait dans le sable, Pour jusqu’à la résurrection des co
 
 213 J. E M V S T 1- : H ! • :
 
-Tant d’autres sont partis, tant d’autres sont morts. Crevés de bataille, crevés de misère, crevés de lèpre. l^t à tant d’autres.
+[p. 221] Tant d’autres sont partis, tant d’autres sont morts. Crevés de bataille, crevés de misère, crevés de lèpre. l^t à tant d’autres.
 
 (Et ils étaient partis pour la délivrance du Saint- Sépulcre. Et ils ne trouvèrent Que le royaume de Dieu et la vie éternelle).
 
@@ -5284,7 +5284,7 @@ dicere canlicum. Or ces cent quarante-quatre mille Qui seuls pouvaient chanter c
 
 214 DES SAINTS INNOCENTS
 
-Admirez ici Tordre de ma grâce. Ils avaient fait ceci Qu’ils étaient venus au monde. Un point, c’est tout. Ou
+[p. 222] Admirez ici Tordre de ma grâce. Ils avaient fait ceci Qu’ils étaient venus au monde. Un point, c’est tout. Ou
 
 si vous préférez, Ils avaient fait ceci qu’ils étaient des petits nouveau- nés, (^’étaient des espèces de petits nourrissons juifs. Des
 
@@ -5304,7 +5304,7 @@ nom de mon Fils&gt; Et seuls d’y chanter ce cantique nouveau.
 
 Qui empti sunt de terra. Tant d’autres sont morts au
 
-nom de mon Fils. In nomine Patris, et Filii, et Spiritus Sancti. Tant d’autres sont morts pour sauver l’honneur Du Nom de mon fils. Et eux. Qui seuls portent ce nom écrit sur le front LE M ^ S T i : R E Et seuls peuvent chanter ce cantique nouveau, Ils sont les seuls aussi assurément qui sur terre Aient jamais ignoré totalement le nom de mon fils. Tel
+nom de mon Fils. In nomine Patris, et Filii, et Spiritus Sancti. Tant d’autres sont morts pour sauver l’honneur Du Nom de mon fils. Et eux. Qui seuls portent ce nom écrit sur le front LE M ^ S T i : R E [p. 223] Et seuls peuvent chanter ce cantique nouveau, Ils sont les seuls aussi assurément qui sur terre Aient jamais ignoré totalement le nom de mon fils. Tel
 
 est mon décret. Ce nom pour lequel ils sont morts, ils ne le connaissaient
 
@@ -5324,7 +5324,7 @@ Or ces deux hommes, Jésus, Hérode, Hérode, Jésus,
 
 Antagonistes allaient tout simplement leur procurer La gloire de mon paradis. Le royaume des cieux et la gloire éternelle. Un jour
 
-vint Qu’une horde de brutes soldats, qui faisaient leur
+vint [p. 224] Qu’une horde de brutes soldats, qui faisaient leur
 
 métier, ^^^ DES SAINTS INNOCENTS (Mais qui le dépassaient peut-être un peu) Une ruée de brutes passa, des espèces de {gendarmes,
 
@@ -5346,7 +5346,7 @@ terrestre, (^es yeux qui s’étaient à peine ouverts à la lumière du
 
 soleil temporel Pour éternellement furent clos à la lumière du soleil
 
-temporel. Ges regards qui étaient à peine montés vers le jour et
+[p. 225] temporel. Ges regards qui étaient à peine montés vers le jour et
 
 vers le soleil du temps Pour éternellement furent clos à ces passagères,
 
@@ -5378,7 +5378,7 @@ bouchon. Comme un tampon. El le jeune sang jaillissant du cœur. Qu’importent 
 
 membres coupés. Les cuisses blanches comme de la viande de chevreau
 
-et comme des cuisses tendres de petits cochons de lait. Et leurs mères qui criaient comme des folles et qui
+et comme des cuisses tendres de petits cochons de lait. [p. 226] Et leurs mères qui criaient comme des folles et qui
 
 mordaient les soldats ; iu poignet. Comme dans une
 
@@ -5412,7 +5412,7 @@ nom de mon lils, Eux seuls aussi ne portent point aux commissures des
 
 lèvres l’ineffaçable pli, Ce pli de l’infortune et de l’ingratitude Et d’une amertume qui ne sera jamais rassasiée. Or si
 
-nous avons fait d’eux ce que vous voyez, dit Dieu, Il yen a sept raisons que je veux bien vous dire.
+nous avons fait d’eux ce que vous voyez, dit Dieu, [p. 227] Il yen a sept raisons que je veux bien vous dire.
 
 •219 I. E MYSTÈRE
 
@@ -5434,7 +5434,7 @@ des lèvres Ce pli d’ingratitude et d’amertume, cette blessure de
 
 vieillissement.
 
-220 DES SAINTS INNOCENTS Ce pli d’avertissement, ce pli de mémoire que nous voyons à toutes les lèvres.
+220 DES SAINTS INNOCENTS [p. 228] Ce pli d’avertissement, ce pli de mémoire que nous voyons à toutes les lèvres.
 
 La cinquième, dit Dieu, c’est que par une sorte d’équi- valence,
 
@@ -5470,7 +5470,7 @@ Exactement quand il ne s’agissait pas moins
 
 221
 
-Quand il n’y allait pas de moins que de le massacrer,
+[p. 229] Quand il n’y allait pas de moins que de le massacrer,
 
 ^Prématurément, avant qu’il fût mûr),
 
@@ -5496,7 +5496,7 @@ I^a sixième raison, dit Dieu, (je crois que c’est la sixième), (c’est une 
 
 222 DES SAINTS INNOCENTS
 
-la sixième raison, c’est qu’ils étaient contemporains de
+[p. 230] la sixième raison, c’est qu’ils étaient contemporains de
 
 mon fils. Du même âge et nés dans le même temps. Juste à ce point du temps.
 
@@ -5520,7 +5520,7 @@ le Créateur.
 
 A ce point, dit Dieu, que nous-mêmes nous ne sommes pas indifférents à la date ; au temps ;
 
-223 L E MYSTÈRE A la prise de date et que nous aimons secrètement ces
+223 L E MYSTÈRE [p. 231] A la prise de date et que nous aimons secrètement ces
 
 cent quarante-quatre mille parce qu’ils se sont trouvés là et nous les aimons d’un
 
@@ -5540,7 +5540,7 @@ qu’ils étaient semblables à mon fils. Et lui était semblable à eux. (Une g
 
 •224 DES SAINTS INNOCENTS
 
-et qui d’un seul coup sur un même front d’un bout à
+[p. 232] et qui d’un seul coup sur un même front d’un bout à
 
 l’autre toute ensemble déferle sur le rivaçe de la mer. ainsi une génération, une promotion est une vague
 
@@ -5564,7 +5564,7 @@ Il n’avait point encore aux commissures des lèvres le pli de l’amertume et 
 
 Il n’avait point encore aux commissures des paupières sa ride, le pli des larmes et d’en avoir trop vu.
 
-225 innocents — 15
+225 [p. 233] innocents — 15
 
 11 n’avait point encore aux commissures de le pli de ne pouvoir point oublier.
 
@@ -5586,7 +5586,7 @@ meurtrissure et de quelque blessure de l’âme de Jésus. C’est une ignorance
 
 226 DES SAINTS INNOCENTS
 
-Ils ne connaissent que le meurtre, et d’avoir été tués, ce qui ne serait rien.
+[p. 234] Ils ne connaissent que le meurtre, et d’avoir été tués, ce qui ne serait rien.
 
 Ils ne furent jamais tournés en dérision.
 
@@ -5614,7 +5614,7 @@ fds Qui vont à l’école avec lui.
 
 Mais eux ils n’ont point bougé depuis ce temps-là.
 
-Ils sont les imitations éternelles 227 LE MYSTÈRE De ce que Jésus fut pendant un temps très court Car il profitait, lui. Il croissait pour cette énorme aventure.
+Ils sont les imitations éternelles 227 LE MYSTÈRE [p. 235] De ce que Jésus fut pendant un temps très court Car il profitait, lui. Il croissait pour cette énorme aventure.
 
 Et la septuple raison, dit Dieu, c’est qu’ils sont ainsi
 
@@ -5636,7 +5636,7 @@ Immaculés dans la voie ainsi Jean les a vus
 
 Sur la montagne de Sion
 
-228 DES SAINTS INNOCENTS Autour de V Agneau debout. Il n’y en a que pour eux.
+228 DES SAINTS INNOCENTS [p. 236] Autour de V Agneau debout. Il n’y en a que pour eux.
 
 Ceux-ci suivent V Agneau partout oii il ira. (Les plus grands saints ne le suivent apparemment pas
 
@@ -5660,7 +5660,7 @@ Et suivant l’Apôtre l’Église répète : Innocentes pro
 
 Christo infantes occisi sunt,
 
-les Innocents pour le Christ 229 LE MYSTÈRE enfants furent massacrés,
+les Innocents pour le Christ 229 LE MYSTÈRE [p. 237] enfants furent massacrés,
 
 (infantes, tout jeunes enfants, tout petit enfant ne par- lant pas encore)
 
@@ -5688,7 +5688,7 @@ L’Église ne dit plus seulement qu’ils sont des prémices
 
 230
 
-*fleurs des Martyrs.  *
+[p. 238] *fleurs des Martyrs.  *
   
 Entendant littéralement par là que les autres martyrs sont les fruits mais que ceux-ci, parmi les martyrs,  
 sont les fleurs mêmes.  
@@ -5714,7 +5714,7 @@ Au plein mai ils sont la rouge fleur du pommier.
 
 LE MYSTÈRE
 
-Blanche et rouge. Ils sont la fleur même et le bouton de la fleur et le coton
+[p. 239] Blanche et rouge. Ils sont la fleur même et le bouton de la fleur et le coton
 
 du bouton. Ils sont le bourgeon du rameau et le bourgeon de la
 

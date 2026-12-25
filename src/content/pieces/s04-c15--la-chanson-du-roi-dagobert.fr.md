@@ -103,7 +103,7 @@ Les tiens sont bons, donne-les moi.
 
 PREMIÈRE CHANSONNÉE ARRETE SES
 
-‘RTS Le bon roi Dagobert
+‘RTS [p. 19] Le bon roi Dagobert
 NE Le grand saint Eloi -
 Lui dit mon roi,
 Est tout écourtée
@@ -122,7 +122,7 @@ be. Au coude est percé;
 
 la chanson du roi Dagobert
 
-Le bon roi Dagobert
+[p. 20] Le bon roi Dagobert
 Faisait peu sa barbe en hiver;
 Le grand saint Éloi
 Lui dit à mon roi,
@@ -139,7 +139,7 @@ Vous a mal coiffé;
 — C'est vrai, lui dit le roi,
 Je prends ta tignasse pour moi.
 
-É Le bon roi Dagobert,
+É [p. 21] Le bon roi Dagobert,
 Son chapeau le coiffait en cerf;
 Le Le grand saint Éloi
 ; Lui dit à mon roi, ete
@@ -157,7 +157,7 @@ Se fera noyer;
 
 la chanson du roi Dagobert
 a LATE
-Le bon roi Dagobert “PAS a
+[p. 22] Le bon roi Dagobert “PAS a
 are Chassait dans la plaine d'Anvers: Mer
 Le grand saint Éloi ce
 Ne Lui dit à mon roi,
@@ -171,7 +171,7 @@ Faire dés chansons!
 ne — C'est vrai, lui dit le roi, LATNISS
 C'est toi qui les feras pour moi.
 
-Le bon roi Dagobert
+[p. 23] Le bon roi Dagobert
 Allait à la chasse au pivert;
 Le grand saint Eloi sa
 “4 Lui dit Ô mon roi,;
@@ -190,7 +190,7 @@ ne” — C'est vrai, lui dit le roi,
 
 la chanson du roi Dagobert
 
-Le bon roi Dagobert
+[p. 24] Le bon roi Dagobert
 Se battait à tort à travers; ;
 Le grand saint Éloi
 Lui dit à mon roi,
@@ -206,7 +206,7 @@ Pourrait se blesser; —
 C'est vrai, lui dit le roi,
 Qu'on me donne un sabre de bois.
 
-Le roi faisait la guerre
+[p. 25] Le roi faisait la guerre
 Mais il la faisait en hiver;
 Le grand saint Éloi
 Lui dit Ô mon roi,;
@@ -225,7 +225,7 @@ Je ne le suis pas tant que toi.
 
 la chanson du roi Dagobert. “TON
 
-Le bon roi Dagobert
+[p. 26] Le bon roi Dagobert
 Avait un vieux fauteuil de fer;
 Le grand saint Éloi
 Lui dit à mon roi,
@@ -242,7 +242,7 @@ Lui dit Ô mon roi,
 — C'est vrai, lui dit le roi,
 Quand tes gris, marches-tu plus droit.
 
-74000 Quand Dagobert mourut,
+74000 [p. 27] Quand Dagobert mourut,
 Le diable aussitôt accourut;
 Le grand saint Éloi FES
 HAE Lui dit à mon roi,
@@ -261,7 +261,7 @@ Dre ne
 
 À la chanson du roi Dagobert
 
-Le bon roi Dagobert
+[p. 28] Le bon roi Dagobert
 Semblait un beau perroquet vert;
 Le grand saint Éloi
 Lui dit Ô mon roi,
@@ -279,7 +279,7 @@ Lui dit à mon roi,
 — Siégerons, dit le roi:
 Perchoir en cage au coin du quai.
 
-Le bon roi Dagobert
+[p. 29] Le bon roi Dagobert
 Le grand saint Éloi
 Lui dit Ô mon roi,
 — Parlerons, dit le roi:
@@ -294,7 +294,7 @@ Nommé par les quarante voix.
 
 la chanson du roi Dagobert
 
-Vêtit habit brodé de vert;
+[p. 30] Vêtit habit brodé de vert;
 Le grand saint Éloi
 Lui dit ô mon roi,
 — C'est vrai, lui dit le roi,
@@ -311,7 +311,7 @@ Ils sont trop verts, dit-il, et bons pour des goujats. (1).
 
 PREMIÈRE CHANSONNÉE
 
-Le bon roi Dagobert
+[p. 31] Le bon roi Dagobert
 Avait semé des blés d'hiver; à
 Le grand saint Eloi
 Lui dit Ô mon roi,
@@ -343,7 +343,7 @@ Main de velours et gant de fer.
 
 la chanson du roi Dagobert
 
-Ayons, dit Dagobert,
+[p. 32] Ayons, dit Dagobert,
 Main de velours et gant de fer;
 Le grand saint Éloi
 Lui dit à mon roi,
@@ -363,7 +363,7 @@ De jour et de nuit,
 — C'est vrai, lui dit le roi,
 Sauf le respect que tu me dois.
 
-Voire, dit Dagobert,
+[p. 33] Voire, dit Dagobert,
 Gants de velours coûteront cher;
 Le grand saint Éloi
 Lui dit à mon roi,
@@ -381,7 +381,7 @@ Ne tombent jamais;
 — Ne serons, dit le roi,
 Verts aussi longtemps que nos bois.
 
-la chanson du roi Dagobert À
+la chanson du roi Dagobert [p. 34] À
 Les voyages de Gulliver:;;
 Le grand saint Eloi
 Lui dit à mon roi,
@@ -400,7 +400,7 @@ Gouvernemental; —
 C'est vrai, lui dit le roi,
 Nous le ferons nommer grand croix.
 
-Le vieux roi Dagobert
+[p. 35] Le vieux roi Dagobert
 Avait taillis de chêne-vert;
 Le grand saint Éloi
 É. Lui dit Ô mon roi,
@@ -419,7 +419,7 @@ Soleil vous glacerait d'effroi.
 
 la chanson du roi Dagobert
 
-Le bon roi Dagobert
+[p. 36] Le bon roi Dagobert
 Fit battre monnaie: à l'avers
 Le grand saint Éloi
 Lui dit Ô mon roi,
@@ -434,7 +434,7 @@ Nous mettrons devise
 — Nous mettrons, dit le roi,
 Que ça vaut deux livres tournois.
 
-Le bon roi Dagobert
+[p. 37] Le bon roi Dagobert
 Le grand saint Éloi
 Lui dit Ô mon roi,
 Ce fut un féal
@@ -466,7 +466,7 @@ Lui dit ô mon roi,
 Vin — C'est vrai, lui dit le roi,
 4; 100 Ils nous ont robé nos grands bois.
 
-Le bon roi Dagobert
+[p. 39] Le bon roi Dagobert
 Demanda que c'est que liber
 me Le grand saint Éloi
 te Lui dit Ô mon roi, SA
@@ -486,7 +486,7 @@ Jouer au billard avec moi? à
 
 la chanson du roi Dagobert:
 
-La chanson du roi galant vert;
+[p. 40] La chanson du roi galant vert;
 Vive ce roi vaillant;
 A le triple talent
 Et d'être un vert galant:;
@@ -498,7 +498,7 @@ C'est vrai, lui dit le roi,
 Ce n'était pas même un Valois.;
 Moi, au moins, je suis un Mérovingien.
 
-Alla chez le roi Dagobert;
+[p. 41] Alla chez le roi Dagobert;
 Le grand saint Éloi
 Lui dit à mon roi,
 C'est un conquérant,
@@ -515,7 +515,7 @@ Feint par image;
 — Je l'ai vu, dit le roi,
 Barbe blanche et manteau de froid.
 
-L''apologue du pot de fer;
+L''apologue [p. 42] du pot de fer;
 Le grand saint Éloi
 Lui dit Ô mon roi, se
 Serons-nous toujours
@@ -539,7 +539,7 @@ Bâtir un monument bourgeois.;
 
 Mate :
 
-Le bon roi Dagobert DUR::
+[p. 43] Le bon roi Dagobert DUR::
 
 6240 Ne mit jamais sur tapis vert:
 ENT Le grand saint Eloi ne
@@ -558,7 +558,7 @@ C'est le plus grand désert
 Qu'ayons au royaume de France. à
 
 la chanson du roi Dagobert Bee
-Le bon roi Dagobert à
+[p. 44] Le bon roi Dagobert à
 Avait aux cahiers compte ouvert; ME
 Le sage Bourgeois a.
 Lui dit Ô mon roi,
@@ -574,7 +574,7 @@ Fut un général
 — Tout bien, dit le roi,
 C'est un maréchal qui signoit.
 
-Dit le roi Dagobert:
+[p. 45] Dit le roi Dagobert:
 Ne faut manger son bled en vert;
 Le grand saint Éloi
 Lui dit à mon roi,
@@ -594,7 +594,7 @@ Colbert ne tiendrait pas six mois.
 
 : la chanson du roi Dagobert
 
-Un surgeon de cognassier vert:
+[p. 46] Un surgeon de cognassier vert:
 Le grand saint Éloi de
 
 Lui dit 6 mon roi, TA
@@ -621,7 +621,7 @@ Qui vous y prendra;
 
 Qu'on ne me prend jamais sans bois.
 
-Dit le roi Dagobert:
+[p. 47] Dit le roi Dagobert:
 Qui sais-tu qui me prend sans vert?
 Le grand saint Éloi
 Lui dit à mon roi,
@@ -642,7 +642,7 @@ J'aflirme, dit le roi,
 Que nul ne me tiendra sans bois.
 
 la chanson du roi Dagobert ER.
-Dit le roi Dagobert
+[p. 48] Dit le roi Dagobert
 Tu sais qui me tiendra sans vert;
 Le grand saint Éloi
 Lui dit Ô mon roi,
@@ -665,7 +665,7 @@ Non pas mort totale
 arrachera ;
 Non pas mort mentale
 
-la chanson du roi Dagobert
+[p. 50] la chanson du roi Dagobert
 Quand l'horizontale Re:
 Transcontinentale ne.
 é Cette mort brutale:
@@ -677,7 +677,7 @@ Sans vert et sans bois; À
 
 ces.
 
-RUE Le bon roi Dagobert “LAN te
+RUE [p. 51] Le bon roi Dagobert “LAN te
 ES Aimait le bois sec en hiver; CUS
 Le grand saint Eloi Eee
 Lui dit ô mon roi,
@@ -690,7 +690,7 @@ ME Rien ne vaut feu de bois, Re.
 me. Pour chauffer mon vieux corps de roi.
 
 la chanson du roi Dagobert
-Le bon roi Dagobert
+[p. 52] Le bon roi Dagobert
 Aimait le vin sec en hiver;
 Le grand saint Éloi: À
 Lui dit Ô mon roi,
@@ -706,7 +706,7 @@ Vin de sable et de bois,
 Rien ne vaut le Blésois
 Pour chauffer mon vieux cœur de roi.
 
-Le bon roi Dagobert
+[p. 53] Le bon roi Dagobert
 Voulait aller courre le cerf;
 Le grand saint Eloi
 Lui dit à mon roi,
@@ -732,7 +732,7 @@ Seront mal notés; #4
 4 — Cest vrai, disait le roi;
 De Mais le lisait en tapinois.
 
-Vit un ballon monter dans l'air; Se
+[p. 55] Vit un ballon monter dans l'air; Se
 ne, Le grand saint Eloi DU.
 Lui dit mon roi, be.
 ‘je vis C'est quelque savant
@@ -746,7 +746,7 @@ Ne — Rien ne vaut, dit le roi,
 
 la chanson du'roi Dagobert De
 
-Le bon roi Dagobert
+[p. 56] Le bon roi Dagobert
 Eut à monter en chemin d'fer ;
 Le grand saint Eloi
 Lui dit Ô mon roi,:
@@ -760,7 +760,7 @@ Ont des pardessus
 — Quant les bourgeois sont rois,
 Tant vaut que les rois soient bourgeois.:
 
-Le bon roi Dagobert
+[p. 57] Le bon roi Dagobert
 Voulait monter dans le tender:
 Le grand saint Éloi
 Lui dit à mon roi,
@@ -779,7 +779,7 @@ N'a pas vu toutes fois
 Ses amis parjurer leur foi.
 
 RLn la chanson du roi Dagobert
-Le bon roi Dagobert CCS
+[p. 58] Le bon roi Dagobert CCS
 Rotr Votait pour monsieur Paul Doumer:; se
 Le grand saint Eloi
 À Lui dit Ô mon roi, DEAR -
@@ -798,7 +798,7 @@ Umberto, d'Italia: tu ne t'es donc jamais fait:
 o refuser une pièce de quarante sous aux guichets de
 mes fermiers généraux.
 
-: 11 Le bon roi Dagobert
+: 11 [p. 59] Le bon roi Dagobert
 Fut nommé préfet de Quimper; a
 le Le grand saint Eloi
 Lui dit à mon roi, +0

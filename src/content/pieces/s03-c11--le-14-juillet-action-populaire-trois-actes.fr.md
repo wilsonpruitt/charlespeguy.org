@@ -150,9 +150,9 @@ LAZARE HOCHE, 21 ans. — Grand (« cinq pieds, sept pouces », dit Rousselin), 
 
 PIERRE-AUGUSTIN HULIN, 31 ans. Suisse, de Genève. — Très grand, très large, blond, flegmatique, parlant peu, sans violence, riant silencieusement, indifférent aux raisons et aux railleries, tranquillement obstiné, avec de subits accès de fureur qui brisent tout. Un héros qui n’agirait pas, sans l’exemple de son ami Hoche, sans son instinct de brave homme, et sans le besoin de dépenser une force herculéenne. *(L’homme qui, sans initiative personnelle, ne recule devant rien, ose tout, et, sorti de rien, montera à tout, sans s’étonner, — plus tard comte de l’Empire, général de division, commandant de la Légion d’honneur, gouverneur de Milan, de Vienne, de Berlin conquis, commandant de Paris, président de la commission militaire qui fera fusiller le duc d’Enghien.)*
 
-JEAN-PAUL MARA[T], 46 ans. D’origine espagnole, né en Suisse. — Très petit (moins de cinq pieds). Robuste, non corpulent. — Fabre d’Églantine a tracé de lui un admirable portrait : « Le cou fort, le visage large et osseux, le nez aquilin, épaté et même écrasé, avec le dessous proéminent et avancé ; la bouche moyenne, souvent crispée dans l’un des coins par une contraction fréquente ; les lèvres minces ; le front grand, les yeux gris-jaune, vifs, perçants, naturellement doux, et d’un regard assuré ; le sourcil rare ; le teint plombé et flétri ; le poil noir, les cheveux bruns et négligés. — Il marchait la tête haute, droite et en arrière, avec une rapidité cadencée, qui s’ondulait en un balancement de hanches. Son maintien le plus ordinaire était de croiser fortement ses deux bras sur sa poitrine. Il s’agitait avec véhémence en parlant, et terminait presque toujours son expression par un mouvement de pied qu’il tournait en avant, et dont il frappait la terre, en se relevant subitement sur la pointe, comme pour élever sa petite taille à la hauteur de son opinion. Le son de sa voix était mâle, sonore, un peu gras, et d’un timbre éclatant ; un défaut de langage lui rendait difficile à prononcer nettement le *c* et l’*s*, dont il mêlait la prononciation à la consonnance du *g*, sans autre désagrément sensible que d’avoir le débit un peu lourd, une pesanteur maxillaire, qu’effaçait l’énergie de sa conviction. — Vêtu d’une façon négligée, complètement ignorante des convenances de la mode et du goût, et même avec l’air de la malpropreté ». — Au moral, sous l’exaltation d’une sensibilité frémissante et irritable, qui le jette parfois dans des accès convulsifs, un grand bon sens, une bonhomie qui ne veut pas s’avouer, et surtout un profond sens moral, un amour ardent de la vérité et de la pureté, — qui lui fait reconnaître avec candeur ses propres erreurs, quand la raison les lui a démontrées.
+[p. 12] JEAN-PAUL MARA[T], 46 ans. D’origine espagnole, né en Suisse. — Très petit (moins de cinq pieds). Robuste, non corpulent. — Fabre d’Églantine a tracé de lui un admirable portrait : « Le cou fort, le visage large et osseux, le nez aquilin, épaté et même écrasé, avec le dessous proéminent et avancé ; la bouche moyenne, souvent crispée dans l’un des coins par une contraction fréquente ; les lèvres minces ; le front grand, les yeux gris-jaune, vifs, perçants, naturellement doux, et d’un regard assuré ; le sourcil rare ; le teint plombé et flétri ; le poil noir, les cheveux bruns et négligés. — Il marchait la tête haute, droite et en arrière, avec une rapidité cadencée, qui s’ondulait en un balancement de hanches. Son maintien le plus ordinaire était de croiser fortement ses deux bras sur sa poitrine. Il s’agitait avec véhémence en parlant, et terminait presque toujours son expression par un mouvement de pied qu’il tournait en avant, et dont il frappait la terre, en se relevant subitement sur la pointe, comme pour élever sa petite taille à la hauteur de son opinion. Le son de sa voix était mâle, sonore, un peu gras, et d’un timbre éclatant ; un défaut de langage lui rendait difficile à prononcer nettement le *c* et l’*s*, dont il mêlait la prononciation à la consonnance du *g*, sans autre désagrément sensible que d’avoir le débit un peu lourd, une pesanteur maxillaire, qu’effaçait l’énergie de sa conviction. — Vêtu d’une façon négligée, complètement ignorante des convenances de la mode et du goût, et même avec l’air de la malpropreté ». — Au moral, sous l’exaltation d’une sensibilité frémissante et irritable, qui le jette parfois dans des accès convulsifs, un grand bon sens, une bonhomie qui ne veut pas s’avouer, et surtout un profond sens moral, un amour ardent de la vérité et de la pureté, — qui lui fait reconnaître avec candeur ses propres erreurs, quand la raison les lui a démontrées.
 
-CAMILLE DESMOULINS, 29 ans. Avocat au Parlement. — Voir son portrait dans *Danton*. — Bien que moins âgé que dans *Danton*, moins jeune en apparence : le bonheur n’a pas encore passé sur lui. — Un maigre levrier. Un gamin de Paris, audacieux et effronté ; la figure bilieuse, creusée, flétrie par la misère, les veilles, le travail ; riant malgré tout, mais la bouche un peu grimaçante, et les traits irréguliers.
+CAMILLE DESMOULINS, 29 ans. Avocat au Parlement. — Voir son portrait dans *Danton*. — Bien que moins âgé que dans *Danton*, moins jeune en apparence : le bonheur n’a pas encore passé sur lui. — Un maigre levrier. Un [p. 13] gamin de Paris, audacieux et effronté ; la figure bilieuse, creusée, flétrie par la misère, les veilles, le travail ; riant malgré tout, mais la bouche un peu grimaçante, et les traits irréguliers.
 
 MAXIMILIEN DE ROBESPIERRE, 31 ans. Député à la Constituante. — Voir son portrait dans *Danton*. — Mais sa figure est plus pleine, plus molle ; elle n’a pas encore été pétrie par une âpre pensée, — creusée par la fatigue et la responsabilité. — Une flamme blanche, qui s’allume en silence. — L’âme n’a pas pris pleinement conscience de sa force intérieure ; mais cette force est là, muette, immobile, se manifestant seulement par l’absolu renoncement qu’on sent qu’il a déjà fait de sa vie, sans croire au succès, par un stoïcisme hautain, pessimiste, et glacé.
 
@@ -160,7 +160,7 @@ JEAN-BAPTISTE DE CLOOTS, BARON DE GNADENTHAL, 34 ans. Allemand de Clèves, d’o
 
 CLAUDE FAUCHET, 45 ans. — « Grand, émacié, d’une pâleur maladive, l’air en dessous, — un drôle de corps, écoutant sans en avoir l’air, avec un vague sourire sur les lèvres, paraissant sommeiller, les bras croisés, la tête penchée sur la poitrine. » (Reichardt) — Un Nivernais mystique (un peu comme l’Adam Lux du *Triomphe de la Raison*) qui, après avoir été prédicateur du roi, et abbé d’une paroisse bretonne, deviendra membre de la Législative, et évêque constitutionnel du Calvados, prendra part aux plus énergiques mesures de salut public, puis subira une nouvelle crise, sera impliqué dans l’attentat de Charlotte Corday, et condamné. — Son portrait, au musée Carnavalet, montre une figure encore de l’ancien régime, fine, aristocratique, « le Fénelon de la Révolution ».
 
-GONCHON LE PATRIOTE, 40 ans. Teneur de tripots au Palais-Royal. — Petit, énorme de figure et de stature, boursouflé, marqué de la petite vérole. Cabotin vaniteux, matamore et menteur, qui veut être terrible, et joue les Mirabeau grotesques.
+[p. 14] GONCHON LE PATRIOTE, 40 ans. Teneur de tripots au Palais-Royal. — Petit, énorme de figure et de stature, boursouflé, marqué de la petite vérole. Cabotin vaniteux, matamore et menteur, qui veut être terrible, et joue les Mirabeau grotesques.
 
 FÉLIX-HUBERT DE VINTIMILLE, MARQUIS DE CASTELNAU, 60 ans.
 
@@ -180,13 +180,13 @@ LA PETITE JULIE, 9 à 10 ans. — Petite fille du peuple, grêle, menue, pâlott
 
 MARIE-LOUISE BOUJU, marchande de légumes. Passé la soixantaine.
 
-## ACTE PREMIER
+## [p. 15] ACTE PREMIER
 
 Dimanche 12 juillet 1789, vers dix heures du matin. — Le jardin du Palais-Royal, vu du café de Foy. — Au fond, le « Cirque ». (1) A droite, un bassin aux eaux jaillissantes. Entre le Cirque et les galeries du Palais, une allée d’arbres. — Les marchands sont embusqués à la porte de leurs boutiques, décorées d’enseignes patriotiques : *Au Grand Necker ; A l’Assemblée Nationale.* — Des filles, poitrine nue, épaules nues, et bras nus, empanachées d’énormes bouquets de fleurs, se promènent au milieu de la foule d’un air provocant. — Des colporteurs crient des journaux. — Des teneurs de tripots (parmi eux, *Gonchon*) circulent en robe de chambre, escortés d’hommes armés de gourdins. — Des « banquiers » en plein vent se glissent parmi les groupes, avec des tabourets-pliants sous le bras, s’installent un instant, déploient un jeu qui se plie comme une carte, sortent des sacs d’argent brusquement, et passent. — Foule remuante et inquiète, incertaine de ses mouvements, qui s’assied devant les cafés, se lève, court au moindre bruit, monte sur les chaises et sur les tables, va, revient sur ses pas, augmente peu à peu, jusqu’à la fin de l’acte, où les galeries et le jardin regorgent de telle sorte, que beaucoup montent aux arbres, se suspendent aux branches. Toutes les classes mêlées : — gueux faméliques et déguenillés, travailleurs, bourgeois, aristocrates, soldats, prêtres, femmes, enfants, dont quelques-uns continuent leurs jeux entre les jambes des promeneurs.
 
 (1) C’était une enceinte couronnée d’une terrasse, et revêtue de treillages, qui s’élevait alors comme un bosquet fleuri, au milieu du jardin.
 
-MARCHANDS DE JOURNAUX
+[p. 16] MARCHANDS DE JOURNAUX
 
 Grand complot découvert !… La famine ! V’là la famine ! L’arrivée des égorgeurs !
 
@@ -218,7 +218,7 @@ LE BOURGEOIS
 
 Le Roi, oui, La Reine, non. L’Autrichienne nous hait. Son maréchal des brigands, le vieux de Broglie, a juré d’écraser Paris. Entre les canons de la Bastille et les troupes du Champ de Mars, nous sommes pris dans un étau.
 
-UN ÉTUDIANT
+[p. 17] UN ÉTUDIANT
 
 Ils ne bougeront pas. Monsieur Necker est à Versailles, et il veille sur nous.
 
@@ -246,7 +246,7 @@ LES BANQUIERS, *faisant tinter mystérieusement leurs sacs d’argent sous le ne
 
 Creps, passe dix, trente et un, biribi. — La fortune, messieurs, caressons la fortune !
 
-LES MARCHANDS
+[p. 18] LES MARCHANDS
 
 Belle matinée de dimanche. Dix heures. Et le jardin est plein ! Que sera-ce tout à l’heure ?
 
@@ -274,7 +274,7 @@ GONCHON, *lui donnant une bourrade*
 
 Veux-tu te taire, imbécile !… Vive le duc d’Orléans ! — Après ça, tu peux crier les deux. L’une fera passer l’autre.
 
-CAMILLE DESMOULINS, *sortant d’un tripot, excité, riant et bredouillant*
+[p. 19] CAMILLE DESMOULINS, *sortant d’un tripot, excité, riant et bredouillant*
 
 Plumé ! ils m’ont tout pris ! — Je te l’avais bien dit, Camille, tu vas te faire voler. Te voilà content ! C’est fait. — Eh bien, ce n’est donc plus à faire. — Je prévois toujours les sottises que je vais faire. Mais, grâce à Dieu, je n’en manque pas une. — J’ai toujours tué deux heures. Le courrier de Versailles est-il enfin arrivé ? Ah ! le coquin ! Ils s’entendent tous comme larrons en foire. On meurt d’impatience à attendre sa venue. Les tripots vous font signe : on entre pour passer le temps. Il faut bien s’occuper les mains et le reste. Les cartes et les filles ont été faites pour cela. Elles savent vous soulager de l’argent inutile. Mes poches ne pèsent plus guère. Qui veut voir une bourse toute neuve ? Aga ! il n’y a pas une pièce !
 
@@ -292,7 +292,7 @@ UN VIEUX BOURGEOIS
 
 A bourse de joueur n’y a point de loquet.
 
-GONCHON
+[p. 20] GONCHON
 
 Jeune homme, je vois que vous êtes gêné. Pour vous obliger, je vous prêterai sur cette chaîne trois écus.
 
@@ -322,7 +322,7 @@ GONCHON
 
 DESMOULINS
 
-Des femmes de la nature.
+[p. 21] Des femmes de la nature.
 
 GONCHON
 
@@ -354,7 +354,7 @@ C’est le duc d’Orléans. Deux faces d’une même figure.
 
 DESMOULINS
 
-Le devant et le derrière ! — *Ceux qui écoutent, rient. Gonchon s’avance, menaçant, avec ses marchands.* C’est bon, c’est bon, ne me fais pas assommer par ta garde prétorienne. Tu veux un certificat de civisme ? O Janus Gonchon, je te l’accorde. Tu donnes du pain à tous les fripons de Paris, et tu prends celui des honnêtes gens, de sorte qu’ils n’ont plus qu’une envie : aller se battre. *Audax et edax.* Vive la Révolution !
+[p. 22] Le devant et le derrière ! — *Ceux qui écoutent, rient. Gonchon s’avance, menaçant, avec ses marchands.* C’est bon, c’est bon, ne me fais pas assommer par ta garde prétorienne. Tu veux un certificat de civisme ? O Janus Gonchon, je te l’accorde. Tu donnes du pain à tous les fripons de Paris, et tu prends celui des honnêtes gens, de sorte qu’ils n’ont plus qu’une envie : aller se battre. *Audax et edax.* Vive la Révolution !
 
 GONCHON
 
@@ -374,7 +374,7 @@ Miséricorde ! Qu’allons-nous devenir ?
 
 UN BOURGEOIS
 
-Les brigands ! Ils nous traitent comme si nous étions l’ennemi.
+[p. 23] Les brigands ! Ils nous traitent comme si nous étions l’ennemi.
 
 UN OUVRIER, *à Gonchon*
 
@@ -400,7 +400,7 @@ UN BOURGEOIS
 
 Qu’allons-nous faire, mon Dieu ?
 
-UN ÉTUDIANT
+[p. 24] UN ÉTUDIANT
 
 Aux portes ! Tous aux portes ! Empêchons-les d’entrer.
 
@@ -430,7 +430,7 @@ Rien, on ne pourra rien faire, tant qu’on aura ce mors dans les dents. Il faud
 
 UN BOURGEOIS
 
-Et le moyen ?
+[p. 25] Et le moyen ?
 
 UN OUVRIER
 
@@ -462,7 +462,7 @@ UN OUVRIER
 
 Ma foi, s’ils continuent, nous en prenons le chemin. On perd sa journée de travail à attendre le pain aux boulangeries.
 
-UNE FEMME
+[p. 26] UNE FEMME
 
 Les farines se font rares.
 
@@ -496,7 +496,7 @@ Bien mieux que cela. Ils empoisonnent le pain qu’ils nous donnent. Il brûle l
 
 DESMOULINS
 
-C’est fou. Aucun roi ne peut vouloir assassiner son peuple. Il faut être Néron. Nous n’en sommes pas encore là.
+[p. 27] C’est fou. Aucun roi ne peut vouloir assassiner son peuple. Il faut être Néron. Nous n’en sommes pas encore là.
 
 LE MANIAQUE, *mystérieusement*
 
@@ -522,7 +522,7 @@ LES AUTRES
 
 Il a raison. Hors de France, l’Autrichienne !
 
-LA CONTAT, *au milieu de la foule*
+[p. 28] LA CONTAT, *au milieu de la foule*
 
 Pourquoi donc ?
 
@@ -560,7 +560,7 @@ UN GUEUX
 
 Qu’est-ce que tu as dit, l’aristocrate ? Qu’est-ce que tu as dit ?
 
-LA CONTAT, *l’écartant*
+[p. 29] LA CONTAT, *l’écartant*
 
 Ne me souffle pas dans le nez. J’ai dit : Vive la Reine !
 
@@ -598,7 +598,7 @@ A l’eau !
 
 HULIN, *fendant la foule, qu’il domine de sa taille herculéenne*
 
-Holà ! — *Il se met devant la Contat.* Vous me connaissez bien, camarades. Je suis Hulin. Vous m’avez vu à l’œuvre, l’autre jour. J’ai enfoncé la porte de l’Abbaye, pour délivrer nos amis, les garde française emprisonnés. J’enfoncerai de même la tête du premier qui avance. Respect aux femmes, que diable ! Si vous voulez vous battre, l’ennemi ne manque pas. Allez le chercher !
+Holà ! — *Il se met devant la Contat.* Vous me connaissez bien, camarades. Je suis Hulin. Vous m’avez vu à l’œuvre, l’autre jour. J’ai enfoncé la porte de [p. 30] l’Abbaye, pour délivrer nos amis, les garde française emprisonnés. J’enfoncerai de même la tête du premier qui avance. Respect aux femmes, que diable ! Si vous voulez vous battre, l’ennemi ne manque pas. Allez le chercher !
 
 LA FOULE
 
@@ -614,7 +614,7 @@ Contat du Théâtre Français ! — du Théâtre français ! — Ah ! ah ! laiss
 
 LA CONTAT
 
-Vous n’aimez pas la reine ? vous lui donnez son congé ? Est-ce que vous allez chasser de France maintenant toutes les jolies femmes ? Vous n’avez qu’à le dire : nous ferons notre paquet. Nous verrons ce qui se passera sans nous. — Vous m’amusez en m’appelant aristocrate. Je suis fille d’une friturière de harengs, qui avait son échoppe sous le Châtelet. Je travaille comme vous. J’aime autant que vous Necker. Je suis pour l’Assemblée. Mais je ne puis souffrir qu’on me commande ; et je crois, têtebleu ! que si vous vous avisiez de vouloir me faire crier : Vive la Comédie ! je crierais : à bas Molière ! Pensez ce que vous voulez. Il n’y a pas de lois contre la sottise. Mais il n’y a pas de lois non plus pour y obliger ceux qui gardent leur bon sens. J’aime la reine, je le dis.
+Vous n’aimez pas la reine ? vous lui donnez son congé ? Est-ce que vous allez chasser de France [p. 31] maintenant toutes les jolies femmes ? Vous n’avez qu’à le dire : nous ferons notre paquet. Nous verrons ce qui se passera sans nous. — Vous m’amusez en m’appelant aristocrate. Je suis fille d’une friturière de harengs, qui avait son échoppe sous le Châtelet. Je travaille comme vous. J’aime autant que vous Necker. Je suis pour l’Assemblée. Mais je ne puis souffrir qu’on me commande ; et je crois, têtebleu ! que si vous vous avisiez de vouloir me faire crier : Vive la Comédie ! je crierais : à bas Molière ! Pensez ce que vous voulez. Il n’y a pas de lois contre la sottise. Mais il n’y a pas de lois non plus pour y obliger ceux qui gardent leur bon sens. J’aime la reine, je le dis.
 
 UN ÉTUDIANT
 
@@ -627,7 +627,7 @@ Quel fil ! ça parle tout seul !
 
 DESMOULINS
 
-Citoyens, on ne peut demander à une reine de parler contre la royauté. La vraie reine, la voici : Les autres sont reines de pacotille, monarques fainéants. Leur seule utilité est de pondre un dauphin. Une fois le petit éclos, il n’y a plus rien à en faire. Elles vivent à nos dépens, et nous coûtent fort cher. Le plus sage serait de renvoyer cette volaille autrichienne à son poulailler, d’où on la fit venir à grands frais, comme s’il manquait de filles en France pour faire des enfants. — Parlez-moi des reines de théâtre. Celles-là sont faites pour le bonheur du peuple. Pas une heure de leur vie qui ne soit à notre service. Pas un pouce de leur personne qui ne soit pour notre plaisir. C’est notre chose, notre bien, notre propriété nationale. Par Vénus aux belles joues, défendons-la, et crions tout d’une voix : Vive la reine, la vraie, celle-ci, vive la Contat !
+Citoyens, on ne peut demander à une reine de parler contre la royauté. La vraie reine, la voici : Les autres sont reines de pacotille, monarques fainéants. Leur seule utilité est de pondre un dauphin. Une fois le petit éclos, il n’y a plus rien à en [p. 32] faire. Elles vivent à nos dépens, et nous coûtent fort cher. Le plus sage serait de renvoyer cette volaille autrichienne à son poulailler, d’où on la fit venir à grands frais, comme s’il manquait de filles en France pour faire des enfants. — Parlez-moi des reines de théâtre. Celles-là sont faites pour le bonheur du peuple. Pas une heure de leur vie qui ne soit à notre service. Pas un pouce de leur personne qui ne soit pour notre plaisir. C’est notre chose, notre bien, notre propriété nationale. Par Vénus aux belles joues, défendons-la, et crions tout d’une voix : Vive la reine, la vraie, celle-ci, vive la Contat !
 
 *Applaudissements et rires.*
 
@@ -645,7 +645,7 @@ Camille Desmoulins. — Imprudente ! Je vous l’avais dit. N’avez-vous pas eu
 
 LA CONTAT
 
-Peur de quoi ?
+[p. 33] Peur de quoi ?
 
 DESMOULINS
 
@@ -682,7 +682,7 @@ Regardez-moi cette perruque.
 
 LA CONTAT
 
-Eh bien ?
+[p. 34] Eh bien ?
 
 LE MANIAQUE
 
@@ -704,7 +704,7 @@ UN ÉTUDIANT
 
 Mais vous ne savez donc rien ? Tenez, voici une nouvelle lettre de l’homme de l’Autrichienne, le maréchal des jésuites, le vieil assassin, l’âne chargé d’amulettes, de reliques, de médailles, le de Broglie ! Savez-vous ce qu’il écrit ?
 
-LA FOULE
+[p. 35] LA FOULE
 
 Lisez ! Lisez !
 
@@ -726,7 +726,7 @@ Aux armes ! Marchons sur eux !
 
 MARAT, *surgissant sur une chaise ; petit, nerveux, agité, se dressant sur la pointe de ses pieds, quand il enfle la voix.*
 
-Arrêtez ! — Malheureux, où courez-vous ? Ne voyez-vous pas que les égorgeurs n’attendent qu’un soulèvement de Paris, pour y déchaîner leur rage ? N’écoutez pas ces perfides conseils. Ce sont des ruses scélérates pour consommer votre perte. — Oui, toi, toi, qui excites ce peuple, qui te prétends un patriote, qui me dit que tu n’es pas un agent du despotisme, chargé de provoquer les bons citoyens, et de les livrer aux hordes de Versailles ? Qui es-tu ? D’où sors-tu ? Qui répond de toi ? Je ne te connais pas, moi.
+Arrêtez ! — Malheureux, où courez-vous ? Ne voyez-vous pas que les égorgeurs n’attendent qu’un [p. 36] soulèvement de Paris, pour y déchaîner leur rage ? N’écoutez pas ces perfides conseils. Ce sont des ruses scélérates pour consommer votre perte. — Oui, toi, toi, qui excites ce peuple, qui te prétends un patriote, qui me dit que tu n’es pas un agent du despotisme, chargé de provoquer les bons citoyens, et de les livrer aux hordes de Versailles ? Qui es-tu ? D’où sors-tu ? Qui répond de toi ? Je ne te connais pas, moi.
 
 GONCHON
 
@@ -742,7 +742,7 @@ Je ne te connais pas.
 
 MARAT
 
-Si tu ne me connais pas, tu me connaîtras bientôt, traître ! — O peuple crédule, peuple absurde, ouvre donc les yeux ! Sais-tu seulement où tu es ? Quoi ! C’est ici que tu te réunis pour rêver et accomplir ta liberté ? Mais regarde, regarde ! C’est ici le repaire de tous les exploiteurs, de tous les désœuvrés, des banquiers escrocs, des voleurs, des prostituées, des mouchards déguisés, des suppôts de l’aristocratie !
+Si tu ne me connais pas, tu me connaîtras bientôt, traître ! — O peuple crédule, peuple absurde, ouvre donc les yeux ! Sais-tu seulement où tu es ? Quoi ! C’est ici que tu te réunis pour rêver et accomplir ta liberté ? Mais regarde, regarde ! C’est ici le repaire de tous les exploiteurs, de tous les désœuvrés, des [p. 37] banquiers escrocs, des voleurs, des prostituées, des mouchards déguisés, des suppôts de l’aristocratie !
 
 *Protestations et hurlements d’une partie de la foule, qui crie : A bas ! en montrant le poing.*
 
@@ -764,7 +764,7 @@ Continuez ! *Elle applaudit.*
 
 MARAT
 
-Que m’importent les clameurs de ces traîtres, ces complices de la famine et de la servitude ? Ils vous volent ce qui vous reste d’argent avec le jeu, de vigueur avec les filles, de bon sens avec l’eau-de-vie. — Idiots ! et vous venez vous mettre dans leurs mains, leur apporter vos secrets, vous livrer tout entiers ! Mais derrière chaque pilier, à chaque coin de café, à vos côtés, à votre table, un espion vous écoute, vous observe, note ce que vous dites, prépare votre perte. Fuyez cette sentine, vous qui voulez être libres ! Avant d’engager le suprême combat, commencez par faire le compte de vos forces. Où sont vos armes ? Vous n’en avez pas. Forgez des piques, fabriquez des fusils. — Où sont vos amis ? Vous n’en avez pas. Votre voisin vous trompe. Celui qui vous donne la main, peut-être vous trahit. Vous-mêmes, êtes-vous sûrs de vous-mêmes ? Vous êtes en guerre avec la corruption, et vous êtes corrompus. — *Huées du peuple.* Vous protestez ? Si l’aristocratie vous offrait de l’or et de la ripaille, osez me jurer que vous ne deviendriez pas tous des aristocrates ! Vous ne m’imposerez pas silence. Vous entendrez la vérité. Vous êtes trop habitués aux flatteurs qui vous courtisent et vous trahissent. Vous êtes vains, vaniteux, frivoles ; vous n’avez ni force, ni caractère, ni vertu. Toute votre vigueur se dépense en discours. Vous êtes mous, incertains, sans volonté ; vous tremblez devant le bout d’un fusil…
+Que m’importent les clameurs de ces traîtres, ces complices de la famine et de la servitude ? Ils vous volent ce qui vous reste d’argent avec le jeu, de vigueur avec les filles, de bon sens avec l’eau-de-vie. — Idiots ! et vous venez vous mettre dans leurs mains, leur apporter vos secrets, vous livrer tout entiers ! Mais derrière chaque pilier, à chaque coin de café, à vos côtés, à votre table, un espion vous écoute, vous observe, note ce que vous dites, prépare votre perte. Fuyez cette sentine, vous qui voulez être libres ! Avant d’engager le suprême combat, commencez par faire le compte de vos forces. Où [p. 38] sont vos armes ? Vous n’en avez pas. Forgez des piques, fabriquez des fusils. — Où sont vos amis ? Vous n’en avez pas. Votre voisin vous trompe. Celui qui vous donne la main, peut-être vous trahit. Vous-mêmes, êtes-vous sûrs de vous-mêmes ? Vous êtes en guerre avec la corruption, et vous êtes corrompus. — *Huées du peuple.* Vous protestez ? Si l’aristocratie vous offrait de l’or et de la ripaille, osez me jurer que vous ne deviendriez pas tous des aristocrates ! Vous ne m’imposerez pas silence. Vous entendrez la vérité. Vous êtes trop habitués aux flatteurs qui vous courtisent et vous trahissent. Vous êtes vains, vaniteux, frivoles ; vous n’avez ni force, ni caractère, ni vertu. Toute votre vigueur se dépense en discours. Vous êtes mous, incertains, sans volonté ; vous tremblez devant le bout d’un fusil…
 
 LA FOULE
 
@@ -776,7 +776,7 @@ Vous criez : Assez ! Et je le crie avec vous, je le crie plus fort que vous. Ass
 
 LA CONTAT
 
-Regardez ! Il pleure maintenant.
+[p. 39] Regardez ! Il pleure maintenant.
 
 MARAT
 
@@ -800,7 +800,7 @@ Eh ! petite, qu’as-tu ? Tu pleures aussi ?
 
 *La petite s’écarte avec brusquerie, sans répondre, et ne détourne pas les yeux de Marat, que ses porteurs posent à terre. Elle court à lui.*
 
-LA PETITE JULIE, *à Marat, joignant les mains*
+[p. 40] LA PETITE JULIE, *à Marat, joignant les mains*
 
 Ne pleurez pas, ne pleurez pas !
 
@@ -830,7 +830,7 @@ JULIE
 
 Quand j’étais malade, vous m’avez soignée.
 
-MARAT, *l’attire doucement vers lui, la regarde dans les yeux, lui écarte les cheveux*
+[p. 41] MARAT, *l’attire doucement vers lui, la regarde dans les yeux, lui écarte les cheveux*
 
 Tu te nommes Julie. Ta mère est blanchisseuse. Tu as eu la rougeole, cet hiver. Tu avais peur. Tu criais dans ton lit que tu ne voulais pas mourir. *Elle détourne la tête, il la serre contre sa poitrine, en souriant.* N’aie pas honte. — Tu me comprends donc, toi ? Tu es avec moi ? Sais-tu seulement ce que je veux ?
 
@@ -868,7 +868,7 @@ MARAT
 
 Où donc ?
 
-JULIE
+[p. 42] JULIE
 
 Là-bas, dans la grande prison. Ceux qui sont seuls toute leur vie, qui ne voient plus personne, que tout le monde oublie.
 
@@ -906,7 +906,7 @@ Voilà ! Ce n’est pas plus difficile que cela !
 
 LA CONTAT
 
-Est-elle gentille !
+[p. 43] Est-elle gentille !
 
 MARAT, *la regarde*
 
@@ -944,7 +944,7 @@ Venez donc ! Venez donc !
 
 LA CONTAT
 
-On baigne une comtesse ?
+[p. 44] On baigne une comtesse ?
 
 LA FOULE
 
@@ -966,7 +966,7 @@ Insolent ! — Et la Comédie !
 
 MARAT, *montrant le poing à la foule*
 
-Histrions ! — Ce n’est pas la liberté qu’ils cherchent, c’est la comédie ! Dans un jour où leur vie à tous est en jeu, ils ne pensent qu’à se donner en spectacle les uns aux autres. J’ai assez de ce peuple. Ses soulèvements ne sont qu’un tissu de pantalonnades. Je ne veux plus les voir. Ah ! vivre enfermé dans une cave, muré aux bruits du dehors, afin que la bassesse du monde n’arrive plus jusqu’à moi !
+Histrions ! — Ce n’est pas la liberté qu’ils cherchent, c’est la comédie ! Dans un jour où leur vie à tous est en jeu, ils ne pensent qu’à se donner en spectacle les uns aux autres. J’ai assez de ce peuple. Ses soulèvements ne sont qu’un tissu de pantalonnades. Je ne veux plus les voir. Ah ! vivre enfermé [p. 45] dans une cave, muré aux bruits du dehors, afin que la bassesse du monde n’arrive plus jusqu’à moi !
 
 *Il s’assied, la tête dans ses mains.*
 
@@ -996,7 +996,7 @@ Que fais-tu ici ? Tu étais horloger à Genève.
 
 HULIN
 
-J’étais tranquille, là-bas. Mais je comptais sans mon frère, un drôle, qui s’est lancé dans des spéculations, de louches entreprises, où il a engagé sa signature. Naturellement, il s’est avisé de mourir ensuite, laissant sa femme et un enfant de trois ans sans ressources. J’ai vendu ma boutique pour les tirer d’affaire ; et je suis venu à Paris, où je suis entré au service du marquis de Vintimille.
+J’étais tranquille, là-bas. Mais je comptais sans mon frère, un drôle, qui s’est lancé dans des [p. 46] spéculations, de louches entreprises, où il a engagé sa signature. Naturellement, il s’est avisé de mourir ensuite, laissant sa femme et un enfant de trois ans sans ressources. J’ai vendu ma boutique pour les tirer d’affaire ; et je suis venu à Paris, où je suis entré au service du marquis de Vintimille.
 
 MARAT
 
@@ -1018,7 +1018,7 @@ MARAT
 
 Je ne sers point un maître, je sers l’humanité. Mais toi, tu t’es fait le valet d’un homme corrompu, un misérable aristocrate.
 
-HULIN
+[p. 47] HULIN
 
 Ce n’est pas parce qu’il est corrompu, qu’il n’a pas besoin de service. Vous ne demandez pas à ceux que vous soignez s’ils sont bons ou mauvais. Ce sont des hommes, c’est-à-dire de pauvres diables comme nous. Quand ils ont besoin d’un coup de main, il faut le leur donner sans marchander. Mon maître, comme tant d’autres, est atrophié par la richesse. Il ne peut se suffire à lui-même ; il lui faut cinquante bras pour le servir. Moi, j’ai trois fois plus de force qu’il ne m’en faut pour moi-même ; je ne sais à quoi l’employer. De temps en temps, j’ai envie de briser quelque chose pour me soulager. Puisque cet imbécile a besoin de ma force, je la lui vends. Nous sommes quittes. Je lui fais du bien, et à moi aussi.
 
@@ -1036,7 +1036,7 @@ Tu te soumets pourtant. Tu ne dis point ta pensée.
 
 HULIN
 
-Qu’ai-je besoin de la dire ? Je la connais. Bon pour ceux qui n’en sont point sûrs, de la crier aux vents. Ce n’est pas pour les autres que je pense, c’est pour moi.
+Qu’ai-je besoin de la dire ? Je la connais. Bon pour ceux qui n’en sont point sûrs, de la crier aux [p. 48] vents. Ce n’est pas pour les autres que je pense, c’est pour moi.
 
 MARAT
 
@@ -1054,7 +1054,7 @@ HULIN, *tranquillement*
 
 Vous me connaissez à merveille. C’est ainsi que je suis. — *Il rit dans sa barbe.*
 
-HOCHE, *arrivant. Il est en costume de caporal des garde française. Il porte des habits sur son bras. — A Marat*
+[p. 49] HOCHE, *arrivant. Il est en costume de caporal des garde française. Il porte des habits sur son bras. — A Marat*
 
 Ne le crois donc pas, citoyen. Il est calomnié. Il ne voit pas une infortune sans lui tendre la main. L’autre semaine, il s’est mis à notre tête, pour délivrer mes camarades, les garde française, emprisonnés à l’Abbaye par les aristocrates.
 
@@ -1070,7 +1070,7 @@ HOCHE
 
 Des gilets que j’ai brodés, et que je tâche de vendre.
 
-MARAT
+[p. 50] MARAT
 
 Belle tâche pour un soldat ! Tu couds des habits ?
 
@@ -1090,7 +1090,7 @@ MARAT
 
 Ton cœur est froid. Ton pouls bat lentement. Tu n’es pas un patriote. — *A Hulin.* Quant à toi, tu es plus coupable qu’un mauvais homme. Ta nature était saine, ton instinct te portait au bien, et c’est volontairement que tu les pervertis. — O Liberté ! voilà tes défenseurs. Indifférents à tes dangers, ils ne feront rien pour les combattre. — Eh bien, moi, moi, quand je resterais seul, je ne t’abandonnerai pas. Je veillerai sur ce peuple. Je le sauverai malgré lui. — *Il sort.*
 
-HULIN, *sans quitter sa place, ni sa pipe, le regarde partir, en riant sous cape*
+[p. 51] HULIN, *sans quitter sa place, ni sa pipe, le regarde partir, en riant sous cape*
 
 Un joyeux compère ! Il voit le monde en rose. — C’est un médecin de mon pays. On sent qu’il a l’habitude d’expédier les gens. Son métier ne lui suffisait plus. Afin d’aller plus vite en besogne, il s’est mis en tête de soigner l’humanité.
 
@@ -1120,7 +1120,7 @@ Montre un peu. Qu’as-tu là ? tu t’es encore battu ?
 
 HOCHE
 
-Ma foi, oui.
+[p. 52] Ma foi, oui.
 
 HULIN
 
@@ -1152,7 +1152,7 @@ Au Roi ? Tu écris au Roi, toi ?
 
 HOCHE
 
-Pourquoi n’écrirais-je pas au Roi ? Il a des yeux pour lire, j’imagine, et une raison pour comprendre. Il est fils d’Adam comme moi. Si je puis lui donner un bon conseil, pourquoi me serait-il défendu de le lui donner, et à lui de le suivre ?
+Pourquoi n’écrirais-je pas au Roi ? Il a des yeux pour lire, j’imagine, et une raison pour comprendre. [p. 53] Il est fils d’Adam comme moi. Si je puis lui donner un bon conseil, pourquoi me serait-il défendu de le lui donner, et à lui de le suivre ?
 
 HULIN, *gouailleur*
 
@@ -1190,7 +1190,7 @@ C’est bon, je t’arrangerai cela.
 
 HOCHE
 
-Ah ! Hulin, que tu es heureux d’avoir eu de l’instruction ! Moi, j’ai beau travailler maintenant, je ne regagnerai jamais les années perdues.
+[p. 54] Ah ! Hulin, que tu es heureux d’avoir eu de l’instruction ! Moi, j’ai beau travailler maintenant, je ne regagnerai jamais les années perdues.
 
 HULIN
 
@@ -1216,7 +1216,7 @@ HOCHE
 
 Tu verras.
 
-## HULIN
+## [p. 55] HULIN
 
 Que médites-tu encore ? Tiens toi tranquille un peu. Tu trouves qu’il n’y a pas assez de désordre déjà ?
 
@@ -1248,7 +1248,7 @@ Si tu aimes à te duper, je n’ai rien à dire, garde tes illusions.
 
 ## HOCHE
 
-Arrache-les sans crainte, ne cherche pas à me ménager. Je déteste le mensonge avec soi-même, l’idéalisme poltron, qui se met un bandeau sur les yeux pour ne pas voir le mal. Je le regarde, et il ne me trouble pas. Je connais aussi bien que toi cette pauvre foule si peu sûre, qui croit ce qu’on lui dit, qui est la proie de ses passions, qui s’épouvante d’une ombre, qui oublie sa propre cause, et trahit ses amis.
+[p. 56] Arrache-les sans crainte, ne cherche pas à me ménager. Je déteste le mensonge avec soi-même, l’idéalisme poltron, qui se met un bandeau sur les yeux pour ne pas voir le mal. Je le regarde, et il ne me trouble pas. Je connais aussi bien que toi cette pauvre foule si peu sûre, qui croit ce qu’on lui dit, qui est la proie de ses passions, qui s’épouvante d’une ombre, qui oublie sa propre cause, et trahit ses amis.
 
 ## HULIN
 
@@ -1264,7 +1264,7 @@ Comparaison n’est pas raison. Regarde-moi ce ramassis de désœuvrés, de bava
 
 ## HOCHE
 
-Tu es un solide compagnon ; mais il y a plus de force, plus de bon sens, plus même de sens moral dans cette masse obscure que dans un d’entre nous. Nous ne sommes rien sans le peuple. N’as-tu jamais senti son bouillonnement en toi ? D’où me vient ce besoin de justice, ces aspirations au bonheur du monde, cette émotion qui m’étreignait, enfant, et que je ne comprenais pas, quand nous arrivaient les nouvelles de l’Amérique soulevée contre la barbarie anglaise, l’ivresse qui me montait à la tête, il y a quinze jours, lorsque nos députés faisaient le serment héroïque de ne se séparer point, qu’ils n’eussent fait le monde libre ?
+[p. 57] Tu es un solide compagnon ; mais il y a plus de force, plus de bon sens, plus même de sens moral dans cette masse obscure que dans un d’entre nous. Nous ne sommes rien sans le peuple. N’as-tu jamais senti son bouillonnement en toi ? D’où me vient ce besoin de justice, ces aspirations au bonheur du monde, cette émotion qui m’étreignait, enfant, et que je ne comprenais pas, quand nous arrivaient les nouvelles de l’Amérique soulevée contre la barbarie anglaise, l’ivresse qui me montait à la tête, il y a quinze jours, lorsque nos députés faisaient le serment héroïque de ne se séparer point, qu’ils n’eussent fait le monde libre ?
 
 ## HULIN
 
@@ -1272,7 +1272,7 @@ De toi, parbleu.
 
 ## HOCHE
 
-Tu ne comprends pas. C’était une force qui dépassait mille fois la mienne, qui faisait éclater ma poitrine. Elle ne venait pas de moi. Elle soufflait en moi. Et je l’ai sentie aussi chez d’autres humbles gens, des ouvriers, des soldats comme moi. Tu n’es pas de ce peuple, tu ne sais pas lire en lui. Lui-même ne sait pas bien. La misère, l’ignorance, la faim, les soucis contre qui il se débat, ne lui laissent pas le temps ni la force de se connaître. Il voit ; mais il croit qu’il rêve, et ses yeux las ne peuvent fixer ce qu’il voit. Il sent gronder sa force ; mais il en doute, elle lui fait peur. Que ne pourrait-il, s’il savait ? Que ne fera-t-il, quand il saura ?
+Tu ne comprends pas. C’était une force qui dépassait mille fois la mienne, qui faisait éclater ma poitrine. Elle ne venait pas de moi. Elle soufflait en moi. Et je l’ai sentie aussi chez d’autres humbles gens, des ouvriers, des soldats comme moi. Tu n’es pas de ce peuple, tu ne sais pas lire en lui. Lui-même ne sait pas bien. La misère, l’ignorance, la faim, les soucis contre qui il se débat, ne lui laissent pas le temps ni la force de se connaître. [p. 58] Il voit ; mais il croit qu’il rêve, et ses yeux las ne peuvent fixer ce qu’il voit. Il sent gronder sa force ; mais il en doute, elle lui fait peur. Que ne pourrait-il, s’il savait ? Que ne fera-t-il, quand il saura ?
 
 ## HULIN
 
@@ -1300,7 +1300,7 @@ Il y a de la joie dans l’air.
 
 ## HULIN
 
-Tu n’es pas difficile. La famine. Le massacre imminent. Ton peuple sur le point d’être écrasé par la force brutale... Toi-même, que vas-tu faire ? Tu es l’esclave de tes chefs. Il te faudra marcher contre ce que tu aimes, ou te faire tuer avec lui.
+Tu n’es pas difficile. La famine. Le massacre imminent. Ton peuple sur le point d’être écrasé [p. 59] par la force brutale... Toi-même, que vas-tu faire ? Tu es l’esclave de tes chefs. Il te faudra marcher contre ce que tu aimes, ou te faire tuer avec lui.
 
 ## HOCHE, sourit
 
@@ -1324,9 +1324,9 @@ Mon étoile ? non, Hulin, je n’y crois pas. Les étoiles, cela est fait pour l
 
 (1) *Le récit qui suit est presque entièrement coupé pour la représentation.*
 
-les énergies d’acier, et les vertus silencieuses de ce peuple, que tu dédaignes de la table d’un café. — Brave vieille, écrasée de fatigue, et n’ayant pas, après toute une vie de travail, son pain assuré pour plus d’une demi-semaine, condamnée jusqu’au dernier jour à pousser sa petite voiture, par le vent ou la neige, avec ses doigts goutteux, et le sifflement de sa poitrine asthmatique, qui l’obligeait à s’arrêter constamment pour souffler, — et sa bonne figure rouge et riante, — car avec tout cela elle était gaie, Hulin. Tu penses si j’ai eu hâte de trouver un emploi qui la déchargeât de moi ! Je commençai ma carrière comme palefrenier. Je deviendrais général, que je n’aurais pas autant de joie que le jour où j’ai pu gagner mon pain pour la première fois. Bah ! Ce n’a pas été la plus mauvaise période de ma vie. Encore aujourd’hui, je ne pense pas à ma vieille écurie, sans reconnaissance. J’y ai vécu de fameuses heures. C’est là que j’ai lu Rousseau. J’avais ramassé dans le ruisseau un volume dépareillé, des feuilles arrachées d’un volume, sales et déchirées (je ne m’en séparerai jamais). — Un dimanche, — mes camarades étaient sortis, — seul, couché sur la paille, aux pieds des chevaux, je lus, — non, ce n’est pas lire, — j’entendis cette voix d’un demi-dieu. Tout disparut. Par dessus Versailles, le souffle de la Nature me frappa au visage. Par delà ces maîtres, l’homme m’apparut. Et au dedans de moi-même, dans ma misère et ma solitude, je vis ma conscience divine, ma grandeur éternelle. Je m’arrêtai, je ne pouvais plus lire ; j’entendais les coups de mon sang, accourant de tout mon être et assaillant mon cœur, à l’appel de cette musique héroïque. Un fleuve coulait à travers mon corps. Je me levai, riant et pleurant à la fois. Je criais, j’étreignais l’air avec mes bras, j’embrassai mes chevaux ; j’aurais embrassé le monde. — Quand je pense, Hulin, que cet homme qui nous apporta tant de joie, a vécu malheureux, pauvre, errant, persécuté, trahi par ses amis, bafoué par la sotte ironie, aigri par le chagrin, et se croyant haï et rejeté par tous les hommes... je me sens presque honteux, comme si j’étais responsable de cette honte... Ah ! que n’ai-je été là, pour le défendre contre cette canaille ! — Vois-tu, c’est en souvenir de lui, que j’ai de la sympathie pour ce pauvre Marat, malgré ses violences et ses égarements. Il souffre comme lui, comme tous ceux qui aiment trop l’ingrate espèce humaine. — Moi-même, je ne suis pas toujours aussi calme que j’en ai l’air ; et quand je ris, c’est parfois au moment où j’étrangle la colère et les doutes qui grognent en moi. Enfermé depuis cinq ans dans le triste métier, où m’a fait tomber l’infâme supercherie des sergents recruteurs, je le fais de mon mieux, parce que, où qu’on soit, il y a du bien à faire, et les moyens de se faire grand. Mais tu peux croire que ce n’est pas d’un cœur impassible que je subis les hontes de cette vie, et l’odieux arbitraire, auquel je suis livré. — Que veux-tu ? Après tout ce que j’ai vu, on finit par se cuirasser contre le mal. En ce moment, je sors à peine du cachot où m’a fait jeter la calomnie d’un dénonciateur. J’y suis resté trois mois, oublié dans la plus horrible misère, pourrissant sur l’ordure. J’y serais mort, si j’étais capable de mourir ; car la Nature prévoyante a cimenté mon corps, de façon à résister aux boulets de la Destinée. — Voici cinq ans que je peine ; je suis encore caporal, et je n’ai aucun espoir de sortir de cette impasse ; car on nous défend jusqu’à la pensée de nous élever un jour. — Voilà mon étoile, Hulin. Non, la vie m’est dure ; et elle me le sera toujours, je le sens bien. Je ne suis pas de ceux qui naissent avec la chance. N’importe. Je ne mets pas ma confiance dans les étoiles filantes. Tout mon recours est en moi. Cela suffit. Le mal peut se déchaîner sur moi et autour de moi ; les victoires de l’injustice, les crimes de la force et de la richesse, les folies dont la superstition abêtit l’esprit humain, ne me troubleront pas, car la lumière est là, — Il montre sa poitrine, et dans le cœur de mes frères, malheureux comme moi. Rien ne l’éteindra ; elle fermente à travers la matière informe, elle organise le chaos. Elle conquiert le monde, et ne se hâte point, ayant l’éternité. Je ne suis pas impatient. La victoire vient.
+[p. 60] les énergies d’acier, et les vertus silencieuses de ce peuple, que tu dédaignes de la table d’un café. — Brave vieille, écrasée de fatigue, et n’ayant pas, après toute une vie de travail, son pain assuré pour plus d’une demi-semaine, condamnée jusqu’au dernier jour à pousser sa petite voiture, par le vent ou la neige, avec ses doigts goutteux, et le sifflement de sa poitrine asthmatique, qui l’obligeait à s’arrêter constamment pour souffler, — et sa bonne figure rouge et riante, — car avec tout cela elle était gaie, Hulin. Tu penses si j’ai eu hâte de trouver un emploi qui la déchargeât de moi ! Je commençai ma carrière comme palefrenier. Je deviendrais général, que je n’aurais pas autant de joie que le jour où j’ai pu gagner mon pain pour la première fois. Bah ! Ce n’a pas été la plus mauvaise période de ma vie. Encore aujourd’hui, je ne pense pas à ma vieille écurie, sans reconnaissance. J’y ai vécu de fameuses heures. C’est là que j’ai lu Rousseau. J’avais ramassé dans le ruisseau un volume dépareillé, des feuilles arrachées d’un volume, sales et déchirées (je ne m’en séparerai jamais). — Un dimanche, — mes camarades étaient sortis, — seul, couché sur la paille, aux pieds des chevaux, je lus, — non, ce n’est pas lire, — j’entendis cette voix d’un demi-dieu. Tout disparut. Par dessus Versailles, le souffle de la Nature me frappa au visage. Par delà ces maîtres, l’homme m’apparut. Et au dedans de [p. 61] moi-même, dans ma misère et ma solitude, je vis ma conscience divine, ma grandeur éternelle. Je m’arrêtai, je ne pouvais plus lire ; j’entendais les coups de mon sang, accourant de tout mon être et assaillant mon cœur, à l’appel de cette musique héroïque. Un fleuve coulait à travers mon corps. Je me levai, riant et pleurant à la fois. Je criais, j’étreignais l’air avec mes bras, j’embrassai mes chevaux ; j’aurais embrassé le monde. — Quand je pense, Hulin, que cet homme qui nous apporta tant de joie, a vécu malheureux, pauvre, errant, persécuté, trahi par ses amis, bafoué par la sotte ironie, aigri par le chagrin, et se croyant haï et rejeté par tous les hommes... je me sens presque honteux, comme si j’étais responsable de cette honte... Ah ! que n’ai-je été là, pour le défendre contre cette canaille ! — Vois-tu, c’est en souvenir de lui, que j’ai de la sympathie pour ce pauvre Marat, malgré ses violences et ses égarements. Il souffre comme lui, comme tous ceux qui aiment trop l’ingrate espèce humaine. — Moi-même, je ne suis pas toujours aussi calme que j’en ai l’air ; et quand je ris, c’est parfois au moment où j’étrangle la colère et les doutes qui grognent en moi. Enfermé depuis cinq ans dans le triste métier, où m’a fait tomber l’infâme supercherie des sergents recruteurs, je le fais de mon mieux, parce que, où qu’on soit, il y a du bien à faire, et les moyens de se faire grand. Mais tu peux croire [p. 62] que ce n’est pas d’un cœur impassible que je subis les hontes de cette vie, et l’odieux arbitraire, auquel je suis livré. — Que veux-tu ? Après tout ce que j’ai vu, on finit par se cuirasser contre le mal. En ce moment, je sors à peine du cachot où m’a fait jeter la calomnie d’un dénonciateur. J’y suis resté trois mois, oublié dans la plus horrible misère, pourrissant sur l’ordure. J’y serais mort, si j’étais capable de mourir ; car la Nature prévoyante a cimenté mon corps, de façon à résister aux boulets de la Destinée. — Voici cinq ans que je peine ; je suis encore caporal, et je n’ai aucun espoir de sortir de cette impasse ; car on nous défend jusqu’à la pensée de nous élever un jour. — Voilà mon étoile, Hulin. Non, la vie m’est dure ; et elle me le sera toujours, je le sens bien. Je ne suis pas de ceux qui naissent avec la chance. N’importe. Je ne mets pas ma confiance dans les étoiles filantes. Tout mon recours est en moi. Cela suffit. Le mal peut se déchaîner sur moi et autour de moi ; les victoires de l’injustice, les crimes de la force et de la richesse, les folies dont la superstition abêtit l’esprit humain, ne me troubleront pas, car la lumière est là, — Il montre sa poitrine, et dans le cœur de mes frères, malheureux comme moi. Rien ne l’éteindra ; elle fermente à travers la matière informe, elle organise le chaos. Elle conquiert le monde, et ne se hâte point, ayant l’éternité. Je ne suis pas impatient. La victoire vient.
 
-PRE Le, - ; —
+PRE Le, - ; [p. 63] —
 Regarde les nuages. Tu as peur de l’orage ? C’est au milieu des tempêtes, qu’éclate le feu du ciel.
 à À PART
 Gronde donc, tonnerre ! Brûle la nuit, Vérité !
@@ -1349,7 +1349,7 @@ A bas les aristos, aristocrocs, aristocrânes, aristocruches, les aristocrossés
 
 A quoi jouent-ils maintenant ? — Ah ! c’est leur grand passe-temps. Ils jugent les aristocrates.
 
-## LE CROCHETEUR
+## [p. 64] LE CROCHETEUR
 
 Attention, la voix du Peuple ! A quoi condamnons-nous... Holà ! monsieur ! est-ce que tu ne m’entends pas, Léonidas ?... A quoi condamnons-nous d’Artois ?
 
@@ -1389,7 +1389,7 @@ Ah ! le mignon ! Il est à croquer !
 
 ## DESMOULINS
 
-Croquons le marmot ! Bravo, la terreur des aristos ! — Messieurs, le jeune Léonidas a oublié un de nos amis, M. de Vintimille, marquis de Castelnau.
+[p. 65] Croquons le marmot ! Bravo, la terreur des aristos ! — Messieurs, le jeune Léonidas a oublié un de nos amis, M. de Vintimille, marquis de Castelnau.
 
 ## HULIN, à Hoche
 
@@ -1421,7 +1421,7 @@ Qu’est-ce que tu as ?
 
 ## HULIN
 
-C’est lui.
+[p. 66] C’est lui.
 
 ## HOCHE
 
@@ -1447,7 +1447,7 @@ La parole au tapissier !
 
 ## VINTIMILLE
 
-Messieurs, vous avez bien raison de vouloir brûler ce méchant aristocrate, qui se rit de vous, qui méprise le peuple, et qui va répétant qu’il faut fouailler les chiens, quand ils montrent les dents. Brûlez, messieurs, brûlez, ne lui faites grâce de rien. Mais, s’il vous plaît, que les éclats d’une fureur si juste n’aillent point se retourner contre vous-mêmes, et prenez garde de confondre dans une même destruction votre bien et le sien. Et tout d’abord, messieurs, est-il juste de ruiner à la fois M. de Vintimille et ceux qui le ruinent, j’entends ses créanciers. Permettez que je demande grâce, au moins pour les meubles qui sont à moi, et dont ce fesse-mathieu ne m’a jamais rien payé.
+Messieurs, vous avez bien raison de vouloir brûler ce méchant aristocrate, qui se rit de vous, qui méprise le peuple, et qui va répétant qu’il faut fouailler les chiens, quand ils montrent les dents. Brûlez, messieurs, brûlez, ne lui faites grâce de rien. Mais, s’il vous plaît, que les éclats d’une fureur si juste n’aillent point se retourner contre vous-mêmes, et prenez garde de confondre dans une même destruction votre bien et le sien. Et tout d’abord, messieurs, est-il juste de ruiner à la fois M. de Vintimille et ceux qui le ruinent, j’entends [p. 67] ses créanciers. Permettez que je demande grâce, au moins pour les meubles qui sont à moi, et dont ce fesse-mathieu ne m’a jamais rien payé.
 
 ## LA FOULE
 
@@ -1467,7 +1467,7 @@ Quant à sa femme, messieurs, — pourquoi brûler ce qui vous appartient ? Sa f
 
 ## DESMOULINS
 
-Grâce pour Notre Dame !
+[p. 68] Grâce pour Notre Dame !
 
 ## LA FOULE, riant
 
@@ -1499,7 +1499,7 @@ Quant à lui, messieurs, pendez-le, taillez-le, brûlez-le ; — et je vous y en
 
 Partez vite ! Ils peuvent vous reconnaître.
 
-## VINTIMILLE
+## [p. 69] VINTIMILLE
 
 Tiens, Contat, vous étiez là ? Que faites-vous en si sale compagnie ?
 
@@ -1539,7 +1539,7 @@ La canaille ! quelle effronterie !
 
 ## HULIN
 
-Un mélange de courage et d’ignominie.
+[p. 70] Un mélange de courage et d’ignominie.
 
 ## HOCHE
 
@@ -1555,7 +1555,7 @@ Nous le retrouverons bientôt.
 
 ## UNE VIEILLE MARCHANDE
 
-Mes enfants, qu’est-ce que vous avez donc toujours à parler de brûler, et de pendre, et de tout saccager ? A quoi cela vous avancera-t-il ? Je sais bien que vous n’en ferez rien. Mais alors, pourquoi le dire ? Croyez-vous que cela rendra votre soupe meilleure, d’y faire cuire quelques aristocrates ? Ils s’en iront avec leur argent, et nous serons encore plus malheureux que devant. — Voyez-vous, il faut accepter les choses comme elles sont, et ne pas croire aux menteurs qui prétendent qu’on peut les changer avec des cris. Voulez-vous que je vous dise ? Nous perdons notre temps ici. Il ne se passera rien. Il ne peut rien se passer. On vous menace de la famine, de la guerre, de toute l’Apocalypse. Tout cela, ce sont des inventions de journaux qui n’ont rien à dire, d’agents provocateurs. Il y a un malentendu avec le roi. Mais cela s’arrangera, si nous allons chacun tranquillement à notre besogne. Nous avons un bon roi ; il nous a promis de nous garder notre bon monsieur Necker, qui nous donnera une bonne Constitution. Pourquoi ne pas y croire ? Est-ce que ce n’est pas le bon sens même ? Pourquoi voulez-vous que ce ne soit pas le bon sens qui ait raison ? Moi, j’y crois ; j’ai été aussi badaude que vous ; j’ai perdu quatre heures ici ; je m’en vas vendre mes navets.
+Mes enfants, qu’est-ce que vous avez donc toujours à parler de brûler, et de pendre, et de tout saccager ? A quoi cela vous avancera-t-il ? Je sais bien que vous n’en ferez rien. Mais alors, pourquoi le dire ? Croyez-vous que cela rendra votre soupe meilleure, d’y faire cuire quelques aristocrates ? Ils s’en iront avec leur argent, et nous serons encore plus malheureux que devant. — Voyez-vous, il faut accepter les choses comme elles sont, et ne pas croire aux menteurs qui prétendent qu’on peut les changer avec des cris. Voulez-vous que je vous dise ? Nous perdons notre temps ici. Il ne se passera rien. Il ne peut rien se passer. On vous [p. 71] menace de la famine, de la guerre, de toute l’Apocalypse. Tout cela, ce sont des inventions de journaux qui n’ont rien à dire, d’agents provocateurs. Il y a un malentendu avec le roi. Mais cela s’arrangera, si nous allons chacun tranquillement à notre besogne. Nous avons un bon roi ; il nous a promis de nous garder notre bon monsieur Necker, qui nous donnera une bonne Constitution. Pourquoi ne pas y croire ? Est-ce que ce n’est pas le bon sens même ? Pourquoi voulez-vous que ce ne soit pas le bon sens qui ait raison ? Moi, j’y crois ; j’ai été aussi badaude que vous ; j’ai perdu quatre heures ici ; je m’en vas vendre mes navets.
 
 ## LA FOULE, murmure approbatif
 
@@ -1575,7 +1575,7 @@ Ce qu’elle dit me semble fort raisonnable.
 
 ## HOCHE
 
-Je ne demanderais pas mieux que d’y croire ; je trouve si naturel que la raison l’emporte, que, si je m’écoutais, je m’en remettrais à mes ennemis mêmes de la faire triompher. Mais j’ai été trop de fois désabusé par l’expérience ; j’ouvre les yeux, et je vois Gonchon et ses commis, qui s’empressent à fermer leurs boutiques. Ils ne font rien sans motif. J’ai grand peur que ce brusque apaisement ne soit que l’accalmie qui précède les orages, et les crises des malades. Personne n’y croit au fond. Ils sont tous restés, même la vieille. Ils essaient de se faire illusion ; mais ils ne peuvent pas. Ils ont la fièvre. Écoute ce bruit de foule. Elle ne crie plus, elle chuchote... Un frémissement d’arbre... Le petit vent avant la pluie... — Il saisit la main de Hulin. Et tiens !... Attention ! Hulin... Voici ! Voici !...
+[p. 72] Je ne demanderais pas mieux que d’y croire ; je trouve si naturel que la raison l’emporte, que, si je m’écoutais, je m’en remettrais à mes ennemis mêmes de la faire triompher. Mais j’ai été trop de fois désabusé par l’expérience ; j’ouvre les yeux, et je vois Gonchon et ses commis, qui s’empressent à fermer leurs boutiques. Ils ne font rien sans motif. J’ai grand peur que ce brusque apaisement ne soit que l’accalmie qui précède les orages, et les crises des malades. Personne n’y croit au fond. Ils sont tous restés, même la vieille. Ils essaient de se faire illusion ; mais ils ne peuvent pas. Ils ont la fièvre. Écoute ce bruit de foule. Elle ne crie plus, elle chuchote... Un frémissement d’arbre... Le petit vent avant la pluie... — Il saisit la main de Hulin. Et tiens !... Attention ! Hulin... Voici ! Voici !...
 
 *Une grande clameur confuse monte du fond du jardin, et accourt avec une rapidité et un éclat de tonnerre. Tous se lèvent et regardent.*
 
@@ -1591,7 +1591,7 @@ Quoi ? quoi ?... Necker !... Ce n’est pas vrai !
 
 Necker est banni ! — Il est parti, parti !
 
-## LA FOULE, hurle
+## [p. 73] LA FOULE, hurle
 
 A mort ! — C’est un agent de Versailles ! A mort !
 
@@ -1631,7 +1631,7 @@ Crie, Hulin ! fais-les taire !
 
 ## HULIN
 
-Écoutez ! Écoutez le citoyen Robespierre !
+[p. 74] Écoutez ! Écoutez le citoyen Robespierre !
 
 *Robespierre tremble d’abord ; on ne l’entend pas au milieu du bruit ; on crie : plus haut !*
 
@@ -1661,7 +1661,7 @@ Citoyens, je suis député du Tiers. Je viens de Versailles. Cet homme dit vrai.
 
 Nous sommes perdus !
 
-## DESMOULINS
+## [p. 75] DESMOULINS
 
 Que faut-il faire ?
 
@@ -1697,7 +1697,7 @@ Que va-t-il lire ? — Laissez donc vos écritures ! — Comme si le moindre mot
 
 ## HOCHE
 
-Écoutez !
+[p. 76] Écoutez !
 
 ## ROBESPIERRE
 
@@ -1723,7 +1723,7 @@ La résistance à l’oppression !
 
 « Il y a oppression contre le corps social, lors« qu’un seul de ses membres est opprimé. — Il y a « oppression contre chaque membre, lorsque le « corps social est opprimé. »
 
-## GONCHON
+## [p. 77] GONCHON
 
 Est-ce qu’ils vont continuer longtemps ? — Il faut les éloigner d’ici. Si l’armée vient, qu’ils aillent se faire tuer ailleurs. — Il parle bas à ses gens.
 
@@ -1757,7 +1757,7 @@ Mille Dieux ! — Continuez !
 
 ## HOCHE
 
-« La nation est souveraine, le gouvernement est « son ouvrage...
+[p. 78] « La nation est souveraine, le gouvernement est « son ouvrage...
 
 « Quand le gouvernement viole les droits de la « nation, l’insurrection de la nation est le plus saint « des devoirs...
 
@@ -1767,7 +1767,7 @@ Mille Dieux ! — Continuez !
 
 ## DESMOULINS
 
-Liberté ! Liberté ! — Elle plane au-dessus de nos têtes. Elle m’emporte dans sa tempête sacrée. A la victoire ! Marchons dans le vent de ses ailes ! Le temps de la servitude passe, — il est passé. Debout ! Retournons la foudre contre les misérables qui l’ont armée ! — Au Roi ! La foule crie : Au Roi ! — Regardez-moi, espions, qui êtes ici cachés ! C’est moi, Camille Desmoulins, qui appelle Paris à la révolte ! Je ne crains rien : quoi qu’il arrive on ne me prendra pas vivant. Il montre un pistolet qu’il a sorti de sa poitrine. Le seul malheur serait de voir la France redevenir esclave. Nous ne le verrons point. Elle sera libre avec nous, ou mourra avec nous. Oui, comme Virginius, nous la poignarderons de nos mains, plutôt que de la laisser violer par les tyrans. — Frères, nous serons libres ! Nous sommes libres déjà ! Aux Bastilles de pierre opposons la muraille de nos poitrines, forteresse inexpugnable de la Liberté ! — Regardez ! Le ciel s’ouvre, les dieux sont pour nous. Le soleil déchire les nuées. Un frisson de joie remue les feuilles des marronniers. O feuilles, qui frémissez de la fièvre d’un peuple qui s’éveille à la vie, soyez nos couleurs, notre signe de ralliement, notre promesse de victoire, feuilles, couleur d’espérance, couleur de la mer, couleur de la Nature jeune et libre ! — Il arrache une petite branche. *In hoc signo vinces !* Liberté ! Liberté !
+Liberté ! Liberté ! — Elle plane au-dessus de nos têtes. Elle m’emporte dans sa tempête sacrée. A la victoire ! Marchons dans le vent de ses ailes ! Le temps de la servitude passe, — il est passé. Debout ! Retournons la foudre contre les misérables qui l’ont armée ! — Au Roi ! La foule crie : Au Roi ! — Regardez-moi, espions, qui êtes ici cachés ! C’est moi, Camille Desmoulins, qui appelle Paris à la révolte ! Je ne crains rien : quoi qu’il arrive on ne me prendra pas vivant. Il montre un pistolet qu’il a sorti de sa poitrine. Le seul malheur serait de voir la France redevenir esclave. Nous ne le verrons point. Elle sera libre avec nous, ou mourra avec nous. Oui, comme [p. 79] Virginius, nous la poignarderons de nos mains, plutôt que de la laisser violer par les tyrans. — Frères, nous serons libres ! Nous sommes libres déjà ! Aux Bastilles de pierre opposons la muraille de nos poitrines, forteresse inexpugnable de la Liberté ! — Regardez ! Le ciel s’ouvre, les dieux sont pour nous. Le soleil déchire les nuées. Un frisson de joie remue les feuilles des marronniers. O feuilles, qui frémissez de la fièvre d’un peuple qui s’éveille à la vie, soyez nos couleurs, notre signe de ralliement, notre promesse de victoire, feuilles, couleur d’espérance, couleur de la mer, couleur de la Nature jeune et libre ! — Il arrache une petite branche. *In hoc signo vinces !* Liberté ! Liberté !
 
 ## LE PEUPLE
 
@@ -1785,7 +1785,7 @@ O jeune Liberté ! verdoie dans mes cheveux et fleuris dans mon cœur ! — Elle
 
 Au roi ! il l’a bien dit ! Il faut aller au roi ! — A Versailles, mes enfants !
 
-## HULIN, montrant la vieille et la Contat
+## [p. 80] HULIN, montrant la vieille et la Contat
 
 Les voilà plus enragées que les autres !
 
@@ -1813,7 +1813,7 @@ Une procession en l’honneur de Necker ! — Son portrait est ici, chez Curtius
 
 Attention ! Profitons de l’occasion !
 
-UN DES GENS DE GONCHON
+[p. 81] UN DES GENS DE GONCHON
 
 Monsieur Gonchon! Ils dévalisent tout!
 
@@ -1848,7 +1848,7 @@ Chapeaux bas! Voici notre défenseur, notre père!
 
 HULIN
 
-Qu’est-ce que c’est que ça?
+[p. 82] Qu’est-ce que c’est que ça?
 
 HOCHE
 
@@ -1876,7 +1876,7 @@ Mais s’il veut escamoter la Liberté?
 
 HOCHE
 
-Cet avorton? Qu’il prenne garde seulement qu’elle ne lui escamote la tête!
+[p. 83] Cet avorton? Qu’il prenne garde seulement qu’elle ne lui escamote la tête!
 
 > Gonchon et ses gens couvrent d’un crêpe le buste de d’Orléans, à l’imitation des porteurs de Necker. Un cortège s’organise avec un ordre bizarre et solennel. Silence imposant. — Tout à coup, la vieille marchande arrive en battant du tambour. Une clameur formidable s’élève.
 
@@ -1900,7 +1900,7 @@ Où vas-tu?
 
 HULIN
 
-Avec eux, naturellement.
+[p. 84] Avec eux, naturellement.
 
 HOCHE
 
@@ -1922,7 +1922,7 @@ HOCHE
 
 L’Aveugle.
 
-## ACTE II
+## [p. 85] ACTE II
 
 > La nuit du lundi 13 au mardi 14 juillet. — Deux à trois heures du matin.
 >
@@ -1938,7 +1938,7 @@ Tiens, mets cela. C’est mon lit.
 
 > (1) Cette disposition est supprimée à la représentation, où la scène des députés et des bourgeois (Robespierre, Desmoulins, Cloots, Fauchet, Hulin) est remplacée par la scène de l’homme du peuple en faction. — *Voir les Variantes, à la fin de la pièce.*
 
-LE MAÇON
+[p. 86] LE MAÇON
 
 Tu vas dormir ici?
 
@@ -1978,7 +1978,7 @@ LE TYPOGRAPHE
 
 Écoute.
 
-L’AUTRE
+[p. 87] L’AUTRE
 
 Quoi?
 
@@ -2018,7 +2018,7 @@ LE MENUISIER, incrédule
 
 Allons donc!
 
-L’OUVRIER, couché
+[p. 88] L’OUVRIER, couché
 
 Ils ont caché là-dessous des milliers de tonneaux de poudre.
 
@@ -2052,7 +2052,7 @@ LE MENUISIER, riant
 
 Dans la cave? Ah! la, la! — Ils cherchent un prétexte pour s’huiler le gosier. Nous, finissons notre travail.
 
-LE MAÇON, jetant un regard derrière lui, en travaillant
+[p. 89] LE MAÇON, jetant un regard derrière lui, en travaillant
 
 Ah! bon Dieu!
 
@@ -2080,7 +2080,7 @@ LE MENUISIER
 
 Mais non, mais non.
 
-LE MAÇON, montrant le poing à la Bastille
+[p. 90] LE MAÇON, montrant le poing à la Bastille
 
 Coquine! — Ah! quand est-ce qu’on en sera débarrassé!
 
@@ -2118,7 +2118,7 @@ Viennent-ils bientôt?
 
 LE MENUISIER
 
-On dit que Grenelle est en sang. On entend tirer du côté de Vaugirard.
+[p. 91] On dit que Grenelle est en sang. On entend tirer du côté de Vaugirard.
 
 LE VIEUX BOURGEOIS
 
@@ -2154,7 +2154,7 @@ Je veux encore mettre celui-là.
 
 LE MENUISIER
 
-Allez plus posément. Qui ne peut galoper, qu’il trotte.
+[p. 92] Allez plus posément. Qui ne peut galoper, qu’il trotte.
 
 LA FEMME
 
@@ -2180,7 +2180,7 @@ UN GUEUX, avec un fusil, s’adressant à un bourgeois
 
 Donne-moi de l’argent.
 
-LE BOURGEOIS
+[p. 93] LE BOURGEOIS
 
 On ne mendie pas ici.
 
@@ -2218,7 +2218,7 @@ DEUXIÈME GUEUX
 
 Mais…
 
-PREMIER GUEUX, vidant lui-même les poches de l’autre
+[p. 94] PREMIER GUEUX, vidant lui-même les poches de l’autre
 
 Vide tes poches, voleur!
 
@@ -2248,7 +2248,7 @@ Allons, finissons-en.
 
 DESMOULINS, regardant la maison et les travailleurs
 
-Ma Lucile est ici. Je viens de chez elle. La maison était vide. On m’a dit que toute la famille était allée dîner chez des parents, au faubourg Saint-Antoine. Ils n’ont pas pu revenir, sans doute. Ils ont été bloqués. — Eh! parbleu! je crois bien! Quelle fortification! Escarpe et contrescarpe, lune et demi-lune, rien n’y manque. Ils font le siège de la maison. — Mais, mes enfants, il s’agit de démolir la Bastille ; il ne s’agit pas d’en construire une autre. — Je ne sais pas ce que vos ennemis en penseront. En tout cas, c’est excessivement dangereux pour vos amis. Je viens de me prendre les jambes dans vos ficelles ; un peu plus, j’y restais. — Ce tonneau ne tient pas. Il faut remettre des pavés.
+Ma Lucile est ici. Je viens de chez elle. La maison était vide. On m’a dit que toute la famille était [p. 95] allée dîner chez des parents, au faubourg Saint-Antoine. Ils n’ont pas pu revenir, sans doute. Ils ont été bloqués. — Eh! parbleu! je crois bien! Quelle fortification! Escarpe et contrescarpe, lune et demi-lune, rien n’y manque. Ils font le siège de la maison. — Mais, mes enfants, il s’agit de démolir la Bastille ; il ne s’agit pas d’en construire une autre. — Je ne sais pas ce que vos ennemis en penseront. En tout cas, c’est excessivement dangereux pour vos amis. Je viens de me prendre les jambes dans vos ficelles ; un peu plus, j’y restais. — Ce tonneau ne tient pas. Il faut remettre des pavés.
 
 LE MENUISIER
 
@@ -2268,7 +2268,7 @@ Le prévôt Flesselles trahit. Il feint d’être avec nous. Il est en correspon
 
 LE MAÇON
 
-C’est lui qui a inventé cette milice bourgeoise, qui, sous prétexte de nous défendre, ne cherche qu’à nous empêcher d’agir. Ce sont tous des Judas, là-dedans, vendus, et prêts à nous vendre.
+C’est lui qui a inventé cette milice bourgeoise, qui, sous prétexte de nous défendre, ne cherche [p. 96] qu’à nous empêcher d’agir. Ce sont tous des Judas, là-dedans, vendus, et prêts à nous vendre.
 
 LE MENUISIER
 
@@ -2296,7 +2296,7 @@ Que faites-vous là?
 
 DESMOULINS
 
-Un fort pour vous défendre.
+[p. 97] Un fort pour vous défendre.
 
 > Ils se regardent avec des yeux riants et amoureux, sans parler.
 
@@ -2332,7 +2332,7 @@ DESMOULINS
 
 Chacun son ouvrage, camarade. Après tout, si cette barricade est debout, c’est ma voix qui l’a fait lever.
 
-LE MAÇON
+[p. 98] LE MAÇON
 
 Que chantes-tu là?
 
@@ -2356,7 +2356,7 @@ LE PEUPLE
 
 C’est encore cette sacrée garde bourgeoise! Mousse pour le guet! Bran pour les sergents! — Troubler l’ordre? C’est trop fort! — Nous défendons Paris.
 
-GONCHON
+[p. 99] GONCHON
 
 Cela ne vous regarde pas.
 
@@ -2382,7 +2382,7 @@ Renverser notre barricade! Qu’ils s’en avisent!
 
 LE MENUISIER
 
-Écoute, capitaine, écoute bien, et pèse ce qu’on va dire. On consent à s’en aller, et à ne pas discuter les ordres du Comité, quoiqu’ils soient imbéciles. Il faut de la discipline, quand on est en guerre ; et on se soumet. Mais, si on touche une pierre à notre fortification, on te casse la figure, à toi, et à tes singes.
+Écoute, capitaine, écoute bien, et pèse ce qu’on va dire. On consent à s’en aller, et à ne pas discuter les ordres du Comité, quoiqu’ils soient imbéciles. Il faut de la discipline, quand on est en guerre ; et [p. 100] on se soumet. Mais, si on touche une pierre à notre fortification, on te casse la figure, à toi, et à tes singes.
 
 LE PEUPLE
 
@@ -2438,7 +2438,7 @@ D’ici, je verrai la fenêtre de Lucile.
 
 GONCHON, à ses gens
 
-Et nous, continuons notre ronde. — Ah! les gueux! On n’en viendra jamais à bout! On a beau avoir l’œil ouvert : les barricades sortent de terre, comme des champignons ; et toutes les rues sont pleines de ces fainéants, qui ne pensent qu’à se battre. Si on les laissait faire, morbleu, il n’y aurait plus de roi demain! — Allons! — A un des gardes bourgeois. Eh! sacredié! Prends garde, toi! Que fais-tu avec ce pistolet? Le règlement interdit les armes à feu. C’est excessivement dangereux. Rengaine cela, animal! Il sort avec ses hommes.
+Et nous, continuons notre ronde. — Ah! les gueux! On n’en viendra jamais à bout! On a beau avoir l’œil ouvert : les barricades sortent de terre, comme des champignons ; et toutes les rues sont pleines de ces fainéants, qui ne pensent qu’à se battre. Si on les laissait faire, morbleu, il n’y aurait plus de roi demain! — Allons! — A un des gardes [p. 102] bourgeois. Eh! sacredié! Prends garde, toi! Que fais-tu avec ce pistolet? Le règlement interdit les armes à feu. C’est excessivement dangereux. Rengaine cela, animal! Il sort avec ses hommes.
 
 > (1) Voir, à la fin de la pièce, la variante pour la représentation.
 
@@ -2482,7 +2482,7 @@ Allons, passez aussi, citoyen Robert Pierre.
 
 DESMOULINS, fat
 
-Admire, mon ami, le pouvoir de l’éloquence.
+[p. 103] Admire, mon ami, le pouvoir de l’éloquence.
 
 > Robespierre le regarde, sourit amèrement, soupire, et le suit sans parler.
 >
@@ -2510,7 +2510,7 @@ Non, j’aimerais mieux tout, même le pire, que cette incertitude!
 
 > (1) Par un système de décoration, utilisé au Théâtre du Peuple de Bussang, l’intérieur de la maison ne doit être visible que pendant la scène qui suit, jusqu’à l’arrivée de Hoche. Le reste du temps, il est caché, soit par un décor mobile, représentant la façade de la maison sur la rue, soit par un rideau métallique, qui s’éclaire pour laisser voir l’intérieur du café.
 
-HULIN, regardant à la fenêtre
+[p. 104] HULIN, regardant à la fenêtre
 
 Quel mal on se donne! Et pourquoi? Quelques coups de canon auront vite fait de déblayer tout cela.
 
@@ -2540,7 +2540,7 @@ FAUCHET
 
 Non, non, Dieu ne peut permettre cela!
 
-CLOOTS, physionomie joyeuse, ouverte, voix claire, manières un peu excentriques
+[p. 105] CLOOTS, physionomie joyeuse, ouverte, voix claire, manières un peu excentriques
 
 Ah! parlons-en de votre Dieu! C’est un joli garçon. Je me demande comment on peut avoir la naïveté d’attendre quelque chose d’un individu qui a plus de crimes sur la conscience que Cartouche, ou le roi de Prusse, puisqu’il est leur père à tous.
 
@@ -2558,7 +2558,7 @@ C’est vous, monsieur de Cloots! Depuis quand êtes-vous revenu?
 
 CLOOTS
 
-Je voyageais en Espagne, errant de ville en ville, suivant mon habitude, pourchassé par toutes les polices, ennemi de tous les États. La nouvelle des événements de France m’est arrivée à Madrid. J’ai prévu ce qui allait suivre, et je suis venu à toutes brides, prendre part au combat pour notre cher Paris.
+Je voyageais en Espagne, errant de ville en ville, suivant mon habitude, pourchassé par toutes les polices, ennemi de tous les États. La nouvelle des événements de France m’est arrivée à Madrid. J’ai [p. 106] prévu ce qui allait suivre, et je suis venu à toutes brides, prendre part au combat pour notre cher Paris.
 
 DESMOULINS
 
@@ -2576,7 +2576,7 @@ CLOOTS
 
 Excusez-moi, je ne puis souffrir ce coquin-là ; et c’est ce que je disais, un peu vivement peut-être, à l’abbé, qui est un honnête homme, et que j’estime. Je m’indigne qu’il y ait encore des gens, — et il y en a dans votre Assemblée, — qui pensent faire précéder le préambule de votre Constitution de cette niaiserie gothique : « En présence de l’Être Suprême », ou : « Après avoir invoqué l’assistance du Suprême Législateur de l’Univers. » Bel exorde
 
-à l’émancipation de l’homme ! Alors, appelez tout de suite votre déclaration de liberté, une déclaration d’esclavage !
+[p. 107] à l’émancipation de l’homme ! Alors, appelez tout de suite votre déclaration de liberté, une déclaration d’esclavage !
 
 DESMOULINS, *sournoisement, montrant Robespierre à Cloots*
 
@@ -2610,7 +2610,7 @@ Les mots sont plus meurtriers que les hommes. C’est sur celui-là, depuis des 
 
 DESMOULINS
 
-Raison de plus pour mettre Dieu dans notre Constitution. Nous le débauchons en secret ; nous le faisons passer dans le camp de la Liberté. Chut ! il ne faut pas le dire ! N’est-ce pas, monsieur l’abbé ?
+[p. 108] Raison de plus pour mettre Dieu dans notre Constitution. Nous le débauchons en secret ; nous le faisons passer dans le camp de la Liberté. Chut ! il ne faut pas le dire ! N’est-ce pas, monsieur l’abbé ?
 
 FAUCHET
 
@@ -2630,7 +2630,7 @@ Ah ! pour cela, que faire ? On a commencé la révolution trop tôt. Pourquoi a-
 
 DESMOULINS, *piqué*
 
-Ce n’est pas nous qui avons commencé. La déclaration de guerre est venue de Versailles. Et puis, l’eût-on voulu, on ne pouvait attendre. Il fallait parler, il fallait agir.
+[p. 109] Ce n’est pas nous qui avons commencé. La déclaration de guerre est venue de Versailles. Et puis, l’eût-on voulu, on ne pouvait attendre. Il fallait parler, il fallait agir.
 
 LES BOURGEOIS
 
@@ -2660,7 +2660,7 @@ FAUCHET
 
 S’il suffisait que quelques hommes se livrassent pour racheter la liberté des autres !
 
-CLOOTS
+[p. 110] CLOOTS
 
 Voilà bien mon curé, avec ses vieilles idées de sacrifice !
 
@@ -2690,7 +2690,7 @@ Robespierre, tu te tais. Doutes-tu de notre cause ?
 
 ROBESPIERRE
 
-Je ne doute point de la justice : elle est avec nous. Mais je sais que la justice d’une cause est, dans le monde, une raison pour qu’elle soit écrasée. N’importe. C’est notre devoir inflexible de la défendre jusqu’au bout. Malheur à qui chicane son devoir, et tâche à l’esquiver. Notre but n’est pas la victoire, mais la vertu.
+[p. 111] Je ne doute point de la justice : elle est avec nous. Mais je sais que la justice d’une cause est, dans le monde, une raison pour qu’elle soit écrasée. N’importe. C’est notre devoir inflexible de la défendre jusqu’au bout. Malheur à qui chicane son devoir, et tâche à l’esquiver. Notre but n’est pas la victoire, mais la vertu.
 
 DESMOULINS
 
@@ -2702,7 +2702,7 @@ Allons, je vois bien qu’en fait de conseil, vous n’en avez pas d’autre que
 
 ROBESPIERRE
 
-Si Paris ne peut être défendu, que Paris soit brûlé, que Paris soit effacé de la terre plutôt que d’être rendu à l’esclavage. Un jour, la Liberté renaîtra de nos cendres.
+[p. 112] Si Paris ne peut être défendu, que Paris soit brûlé, que Paris soit effacé de la terre plutôt que d’être rendu à l’esclavage. Un jour, la Liberté renaîtra de nos cendres.
 
 DESMOULINS, *regardant à la fenêtre*
 
@@ -2716,7 +2716,7 @@ C’est le fou Marat.
 
 MARAT, *dans la rue*
 
-O nuit ! De quelle masse écrasante tu pèses sur cette ville ! — Néant inerte et vide, la mort est en toi. La mort de ce peuple, la mort de mes pensées, la mort de ma Liberté !... O Dieu ! et ils dorment ! Sont-ils morts déjà ? Ils l’ont toujours été. — J’erre à travers les rues, comme un chien qui aboie à la mort, dans cette veillée funèbre, sous ces lumières qui éclairent les funérailles de la Liberté. — Être Suprême, n’étions-nous pas dignes de ce Bien, dont tu avais mis le pressentiment dans le cœur de quelques élus ? — Alors, brûle ces hommes, flagelle-les, — que, de l’excès des souffrances, leur âme s’élève plus vite à la vérité ! Frappe ! hâte par tes coups l’avènement de la justice ! — O Dieu ! être vaincu, encore vaincu, toute sa vie vaincu ! Sentir en soi cette force, ces tempêtes, toutes les puissances de la Révolution, prêtes à renverser les idoles du passé, — et être vaincu ! Liberté ! Liberté ! ne t’arracherai-je pas de la prison de cette poitrine, de ce ciel, de ce monde, où tu te caches, comme l’étincelle dans la pierre ! — Sors de terre ! Sors de cette ville ! Je te veux ! Je te veux, Liberté !
+O nuit ! De quelle masse écrasante tu pèses sur cette ville ! — Néant inerte et vide, la mort est en toi. La mort de ce peuple, la mort de mes pensées, la mort de ma Liberté !... O Dieu ! et ils dorment ! Sont-ils morts déjà ? Ils l’ont toujours été. — J’erre à travers les rues, comme un chien qui aboie à la mort, dans cette veillée funèbre, sous ces lumières qui éclairent les funérailles de la Liberté. — Être Suprême, n’étions-nous pas dignes de ce Bien, dont tu avais mis le pressentiment dans le cœur de [p. 113] quelques élus ? — Alors, brûle ces hommes, flagelle-les, — que, de l’excès des souffrances, leur âme s’élève plus vite à la vérité ! Frappe ! hâte par tes coups l’avènement de la justice ! — O Dieu ! être vaincu, encore vaincu, toute sa vie vaincu ! Sentir en soi cette force, ces tempêtes, toutes les puissances de la Révolution, prêtes à renverser les idoles du passé, — et être vaincu ! Liberté ! Liberté ! ne t’arracherai-je pas de la prison de cette poitrine, de ce ciel, de ce monde, où tu te caches, comme l’étincelle dans la pierre ! — Sors de terre ! Sors de cette ville ! Je te veux ! Je te veux, Liberté !
 
 *Il s’ensanglante les poings, à frapper contre les murs.*
 
@@ -2726,7 +2726,7 @@ O Liberté ! tant de siècles, tu as lutté contre l’univers ennemi ! Après t
 
 *On entend, au dehors, la voix joyeuse et claire de Hoche, au milieu des acclamations et des rires de la foule. Les fenêtres des maisons s’ouvrent. Les gens paraissent, et se penchent pour voir.*
 
-HULIN, *à la fenêtre*
+[p. 114] HULIN, *à la fenêtre*
 
 C’est Hoche ! J’entends son rire ! — Ah ! cela fait du bien !
 
@@ -2758,7 +2758,7 @@ Il y a longtemps que c’est fait.
 
 MARAT
 
-Rends ton sabre ! Rendez vos armes, tous !
+[p. 115] Rends ton sabre ! Rendez vos armes, tous !
 
 DESMOULINS
 
@@ -2794,7 +2794,7 @@ Tu soupçonnes ceux qui viennent donner leur sang au peuple ?
 
 MARAT
 
-Qui me prouve ta loyauté ? Pourquoi aurais-je confiance en des soldats inconnus ?
+[p. 116] Qui me prouve ta loyauté ? Pourquoi aurais-je confiance en des soldats inconnus ?
 
 LES GARDE FRANÇAISE
 
@@ -2814,7 +2814,7 @@ Sapristi ! C’est un peu fort de se laisser accuser, quand on risque la mort po
 
 HOCHE
 
-Bah ! il ne nous connaît pas, cela ne fait rien. *Avec bonté.* Tu te trompes, Marat ; mais tu fais bien de veiller sur le peuple. *Au peuple.* Nous nous comprenons à demi-mot, camarades ; il ne nous a fallu qu’un instant pour sentir que nous étions de braves gens, et pour avoir foi les uns dans les autres. Pourtant il n’a pas tort de vous donner une leçon de prudence, nous sommes en temps de guerre ; vous avez le droit de demander des comptes à tous, personne ne peut s’y soustraire.
+Bah ! il ne nous connaît pas, cela ne fait rien. *Avec bonté.* Tu te trompes, Marat ; mais tu fais bien de veiller sur le peuple. *Au peuple.* Nous nous comprenons à demi-mot, camarades ; il ne nous a fallu qu’un instant pour sentir que nous étions de braves gens, et pour avoir foi les uns dans les autres. Pourtant il n’a pas tort de vous donner une leçon de prudence, nous sommes en temps de guerre ; [p. 117] vous avez le droit de demander des comptes à tous, personne ne peut s’y soustraire.
 
 LE PEUPLE
 
@@ -2830,7 +2830,7 @@ Il est bon avec ses conseils. Il veut qu’on soit prudent, et il ne se défie d
 
 HOCHE, *riant*
 
-Oh ! moi, quand deux yeux me plaisent, je m’y laisse toujours prendre. Mais si je suis un sot, cela ne regarde que moi. Vous, vous avez le monde à sauver. Ne m’imitez pas. Nous sommes quelques centaines de garde française. Nos officiers, qui savaient nos sympathies pour le peuple, ont voulu nous envoyer à Saint-Denis pour nous éloigner de vous. Nous avons quitté la caserne, et nous vous offrons nos sabres. Pour rassurer Marat, divisez-nous en groupes de dix ou de vingt, et que chacun de ces groupes soit encadré dans un bataillon populaire. Ainsi, vous serez maîtres de nous, et nous pourrons vous diriger et faire votre apprentissage. Quant à moi, Marat, veux-tu m’accompagner ? Il y aura profit pour tous deux. Tu verras qu’il y a de braves gens encore, et peut-être m’apprendras-tu à me défier des traîtres, bien que je craigne que tu ne perdes ta peine.
+Oh ! moi, quand deux yeux me plaisent, je m’y laisse toujours prendre. Mais si je suis un sot, cela ne regarde que moi. Vous, vous avez le monde à sauver. Ne m’imitez pas. Nous sommes quelques centaines de garde française. Nos officiers, qui savaient nos sympathies pour le peuple, ont voulu nous envoyer à Saint-Denis pour nous éloigner de vous. Nous avons quitté la caserne, et nous vous offrons nos sabres. Pour rassurer Marat, divisez-nous en groupes de dix ou de vingt, et que chacun [p. 118] de ces groupes soit encadré dans un bataillon populaire. Ainsi, vous serez maîtres de nous, et nous pourrons vous diriger et faire votre apprentissage. Quant à moi, Marat, veux-tu m’accompagner ? Il y aura profit pour tous deux. Tu verras qu’il y a de braves gens encore, et peut-être m’apprendras-tu à me défier des traîtres, bien que je craigne que tu ne perdes ta peine.
 
 *Marat, qui n’a cessé de dévorer des yeux Hoche, et de suivre ses paroles, avec une attention violente, s’avance vers lui.*
 
@@ -2852,7 +2852,7 @@ Continue donc d’être l’œil vigilant du peuple. Mais je ne t’envie pas, m
 
 MARAT, *regardant Hoche*
 
-O Nature, si les yeux et la voix de cet homme sont menteurs, il n’y a plus d’honnêteté. Soldat, je t’ai offensé devant tous. Devant tous, je te demande pardon.
+O Nature, si les yeux et la voix de cet homme sont menteurs, il n’y a plus d’honnêteté. Soldat, je [p. 119] t’ai offensé devant tous. Devant tous, je te demande pardon.
 
 HOCHE
 
@@ -2860,7 +2860,7 @@ Tu ne m’as pas offensé. Personne ne sait mieux que moi ce qu’est un chef mi
 
 LE PEUPLE ET LES SOLDATS, *en proie à une ivresse d’amour et d’enthousiasme fraternel, pleure, s’embrasse, et rit, en criant*
 
-Oui ! pour vous ! pour vous ! pour nos frères du peuple ! pour nos frères soldats ! pour tous ceux qui souffrent ! pour tous les opprimés ! pour tous les hommes !
+Oui ! pour vous ! pour vous ! pour nos frères du peuple ! pour nos frères soldats ! pour tous ceux qui [p. 120] souffrent ! pour tous les opprimés ! pour tous les hommes !
 
 *Ces exclamations se croisent en désordre, de tous les côtés à la fois, du peuple, des soldats, de la rue, des fenêtres, des balcons, chargés de femmes et d’enfants, de la maison de gauche, à la fenêtre de laquelle se pressent Desmoulins, Hulin, Fauchet, Cloots, Robespierre.*
 
@@ -2878,7 +2878,7 @@ Ah ! le beau garçon ! il répand la joie autour de lui. — *Elle va vers Hoche
 
 HOCHE
 
-Vous voilà, bouquetière de la Liberté, madame la royaliste, qui saccagiez à belles mains les arbres du Palais-Royal, pour jeter au peuple les cocardes d’affranchissement ! Je savais bien que vous y viendriez aussi. Vous avez donc fini par croire à notre cause ?
+[p. 121] Vous voilà, bouquetière de la Liberté, madame la royaliste, qui saccagiez à belles mains les arbres du Palais-Royal, pour jeter au peuple les cocardes d’affranchissement ! Je savais bien que vous y viendriez aussi. Vous avez donc fini par croire à notre cause ?
 
 LA CONTAT
 
@@ -2894,7 +2894,7 @@ Tout beau ! ne m’enrôle pas si vite ! Je regarde, j’applaudis, je trouve le
 
 HOCHE
 
-Vous trouvez cela plaisant ? vous trouvez cela un jeu ? — Regardez ce pauvre diable, dont les os font saillie sous la blouse, cette femme qui tend à ce petit aux yeux vitreux sa mamelle sans lait, — cela vous amuse, ces êtres mourant de faim ? et vous jugez cela une bonne comédie, ce peuple qui, n’ayant ni le pain, ni la vie assurée pour demain, ne pense qu’à la Constitution qu’élabore l’Assemblée, aux droits de l’humanité, à la justice éternelle ? — Ne voyez-vous pas que c’est quelque chose d’aussi sérieux qu’une tragédie de Corneille ?
+Vous trouvez cela plaisant ? vous trouvez cela un jeu ? — Regardez ce pauvre diable, dont les os font saillie sous la blouse, cette femme qui tend à ce petit aux yeux vitreux sa mamelle sans lait, — cela [p. 122] vous amuse, ces êtres mourant de faim ? et vous jugez cela une bonne comédie, ce peuple qui, n’ayant ni le pain, ni la vie assurée pour demain, ne pense qu’à la Constitution qu’élabore l’Assemblée, aux droits de l’humanité, à la justice éternelle ? — Ne voyez-vous pas que c’est quelque chose d’aussi sérieux qu’une tragédie de Corneille ?
 
 LA CONTAT
 
@@ -2922,7 +2922,7 @@ Je vous ai entendue au théâtre ; j’ai vu votre passion dans vos rôles.
 
 LA CONTAT
 
-Si tu crois que je les sens !
+[p. 123] Si tu crois que je les sens !
 
 HOCHE
 
@@ -2950,7 +2950,7 @@ Avec toi, volontiers.
 
 HOCHE
 
-Décidément, vous ne l’envoyez pas dire ! — Eh bien ! nous verrons cela plus tard, si nous avons le temps d’y penser.
+[p. 124] Décidément, vous ne l’envoyez pas dire ! — Eh bien ! nous verrons cela plus tard, si nous avons le temps d’y penser.
 
 LA CONTAT
 
@@ -2970,7 +2970,7 @@ Par la Liberté.
 
 LA CONTAT
 
-Je voudrais bien savoir comment cette fille est faite.
+[p. 125] Je voudrais bien savoir comment cette fille est faite.
 
 HOCHE
 
@@ -2999,7 +2999,7 @@ Va marcher sur leurs pas où l’honneur te convie !
 
 HOCHE
 
-A la bonne heure ! Que Corneille nous guide ! Secoue devant nos pas la torche de l’héroïsme !
+[p. 126] A la bonne heure ! Que Corneille nous guide ! Secoue devant nos pas la torche de l’héroïsme !
 
 HULIN, *à la fenêtre*
 
@@ -3023,7 +3023,7 @@ A la Bastille !
 
 LE PEUPLE, *en proie à une exaltation folle*
 
-La Bastille ! la Bastille ! — Enfin ! — Briser ce joug ! — Arracher ce collier ! — Renverser cette masse écrasante et stupide ! — Ce monument éternel de notre défaite et de notre avilissement ! — Le tombeau de ceux qui osèrent dire la vérité ! — Ces malheureux, murés vivants par l’exécrable despotisme ! — Le cachot de Voltaire ! — Le cachot de Mirabeau ! — Le cachot de la Liberté ! — Respirer ! respirer ! — Nous voulons la Bastille ! — Monstre, tu tomberas ! — Nous te raserons de la cime à la base, engloutisseur d’hommes, assassin, lâche, lâche, bandit !
+La Bastille ! la Bastille ! — Enfin ! — Briser ce joug ! — Arracher ce collier ! — Renverser cette masse écrasante et stupide ! — Ce monument [p. 127] éternel de notre défaite et de notre avilissement ! — Le tombeau de ceux qui osèrent dire la vérité ! — Ces malheureux, murés vivants par l’exécrable despotisme ! — Le cachot de Voltaire ! — Le cachot de Mirabeau ! — Le cachot de la Liberté ! — Respirer ! respirer ! — Nous voulons la Bastille ! — Monstre, tu tomberas ! — Nous te raserons de la cime à la base, engloutisseur d’hommes, assassin, lâche, lâche, bandit !
 
 *Ils lui montrent le poing, s’excitent mutuellement, la face congestionnée, rauques à force de crier. Desmoulins et Cloots se sont laissé gagner par la contagion. Cloots est sorti de la maison par la porte, Desmoulins a sauté par la fenêtre. Hulin, Robespierre, Marat, agitent les bras, tâchent de se faire entendre ; on comprend qu’ils désapprouvent le peuple, mais leur voix se perd dans le tumulte.*
 
@@ -3037,7 +3037,7 @@ Je vous admire de vous donner tant de mal pour délivrer quelques aristocrates. 
 
 HOCHE
 
-Toute injustice nous regarde. Notre Révolution n’est pas une affaire de famille. Si nous ne sommes pas assez riches pour avoir des parents à la Bastille, nous le sommes assez pour adopter les riches, malheureux comme nous. Tout homme qui souffre injustement est notre frère.
+Toute injustice nous regarde. Notre Révolution n’est pas une affaire de famille. Si nous ne sommes [p. 128] pas assez riches pour avoir des parents à la Bastille, nous le sommes assez pour adopter les riches, malheureux comme nous. Tout homme qui souffre injustement est notre frère.
 
 MARAT
 
@@ -3069,7 +3069,7 @@ La paroisse de la Bastille ! De celle-là, j’en suis ! L’abbé, pour une foi
 
 *Une rumeur s’élève dans le fond.*
 
-UN OUVRIER, *accourant*
+[p. 129] UN OUVRIER, *accourant*
 
 Je viens de la rive gauche. Ils sont tous debout : la place Maubert, la Basoche, la Montagne Sainte-Geneviève ; ils marchent sur les Invalides, pour y prendre les armes en dépôt, des milliers de fusils. Ils sont des garde française, des moines, des femmes, des étudiants, toute une armée. Le procureur du roi et le curé de Saint-Étienne-du-Mont marchent à leur tête.
 
@@ -3093,7 +3093,7 @@ HOCHE
 
 Il faut que la Bastille tombe. Elle tombera. Les dieux sont avec nous.
 
-HULIN, *haussant les épaules*
+[p. 130] HULIN, *haussant les épaules*
 
 Quels dieux ?
 
@@ -3117,7 +3117,7 @@ Parbleu ! Tu feras tout, en répétant toujours qu’il est impossible de rien f
 
 GONCHON
 
-Les voilà revenus ! — Sacrebleu ! — Ah ! la vermine ! On la chasse d’un côté, elle ressort de l’autre. — Est-ce ainsi qu’on m’obéit ? Ne vous ai-je pas ordonné de rentrer dans vos maisons ? — *Prenant un homme au collet.* Tu m’as entendu, toi, je te reconnais, tu étais là tout à l’heure. Foutre ! j’en ai assez ! Je m’en vais te faire arrêter. Je m’en vais tous vous faire arrêter. Nous sommes chargés de l’ordre. Tout citoyen qui circule la nuit dans les rues sans un laissez-passer, est suspect.
+Les voilà revenus ! — Sacrebleu ! — Ah ! la vermine ! On la chasse d’un côté, elle ressort de l’autre. — Est-ce ainsi qu’on m’obéit ? Ne vous ai-je pas ordonné de rentrer dans vos maisons ? — *Prenant un homme au collet.* Tu m’as entendu, toi, je te reconnais, tu étais là tout à l’heure. Foutre ! j’en ai assez ! Je m’en vais te faire arrêter. Je m’en vais [p. 131] tous vous faire arrêter. Nous sommes chargés de l’ordre. Tout citoyen qui circule la nuit dans les rues sans un laissez-passer, est suspect.
 
 HOCHE, *riant*
 
@@ -3137,7 +3137,7 @@ Le pouvoir, c’est nous ! — Le Comité central est notre élu. Tu n’as qu�
 
 MARAT, *d’un air farouche qui n’est au fond qu’une bouffonnerie sinistre pour s’amuser des terreurs de Gonchon*
 
-Il faut se défier de ces traîtres qui se rallient au peuple pour le perdre. Hoche l’a bien dit : Si nous n’y prenons garde, nous serons bientôt envahis. Je suis d’avis que, pour distinguer tous ceux qui se sont faits les valets des aristocrates, on leur coupe les oreilles, ou plutôt les pouces des mains : c’est une mesure indispensable de prudence. — *Le peuple rit.*
+Il faut se défier de ces traîtres qui se rallient au peuple pour le perdre. Hoche l’a bien dit : Si nous [p. 132] n’y prenons garde, nous serons bientôt envahis. Je suis d’avis que, pour distinguer tous ceux qui se sont faits les valets des aristocrates, on leur coupe les oreilles, ou plutôt les pouces des mains : c’est une mesure indispensable de prudence. — *Le peuple rit.*
 
 GONCHON, *épeuré, à Hoche*
 
@@ -3161,7 +3161,7 @@ Quoi ?
 
 HOCHE
 
-Sans doute. Prendre la Bastille. — Vous défendez le peuple, messieurs de la milice bourgeoise ? Le premier rang vous appartient donc. Passez devant, et point de façons. — Tu n’as pas l’air réjoui ? — *Se penchant à l’oreille de Gonchon.* Je connais tes ruses, mon bonhomme, tu es en correspondance avec le duc d’Orléans... Allons, paix, et file droit : j’ai l’œil sur toi, et je n’ai qu’un mot à dire à Marat. Il ne fait pas encore jour ; tu pourrais nous éclairer, accroché à l’une de ces lanternes.
+Sans doute. Prendre la Bastille. — Vous défendez le peuple, messieurs de la milice bourgeoise ? Le premier rang vous appartient donc. Passez devant, et point de façons. — Tu n’as pas l’air réjoui ? — *Se penchant à l’oreille de Gonchon.* Je connais tes ruses, mon bonhomme, tu es en correspondance avec le duc d’Orléans... Allons, paix, et file droit : j’ai l’œil sur toi, et je n’ai qu’un mot à dire à Marat. Il ne [p. 133] fait pas encore jour ; tu pourrais nous éclairer, accroché à l’une de ces lanternes.
 
 ___
 
@@ -3189,7 +3189,7 @@ Tu es un brave ! — Et nous, gens du faubourg, ne nous laissons pas damer le pi
 
 *La petite Julie est descendue avec sa mère, sur le pas de sa porte ; elle est grimpée sur une borne pour mieux voir, et regarde Hoche avec une insistance muette et passionnée. Hoche la regarde, et sourit.*
 
-Eh ! petite ! tu veux venir aussi ? tu en grilles d’envie ? — *Elle lui tend ses mains frémissantes, en faisant signe que oui, sans parler.* Eh bien viens ! — *Il l’enlève et la met sur son épaule.*
+Eh ! petite ! tu veux venir aussi ? tu en grilles [p. 134] d’envie ? — *Elle lui tend ses mains frémissantes, en faisant signe que oui, sans parler.* Eh bien viens ! — *Il l’enlève et la met sur son épaule.*
 
 LA MÈRE
 
@@ -3219,7 +3219,7 @@ Mourir ? Allons donc ! On ne meurt que quand on veut mourir.
 
 Hourrah ! Voyez le jour, le jour nouveau, l’aurore de la Liberté !
 
-JULIE, *qui s’est tenue jusque-là sur l’épaule de Hoche, toute riante, excitée, et muette, un doigt dans sa bouche, se met à chanter d’une voix fluette une ronde nationale du temps.*
+[p. 135] JULIE, *qui s’est tenue jusque-là sur l’épaule de Hoche, toute riante, excitée, et muette, un doigt dans sa bouche, se met à chanter d’une voix fluette une ronde nationale du temps.*
 
 > Liberté, dans ce beau jour
 > Viens remplir notre âme...
@@ -3250,7 +3250,7 @@ Camille...
 
 CAMILLE
 
-Tu étais là ?
+[p. 136] Tu étais là ?
 
 LUCILE
 
@@ -3282,7 +3282,7 @@ Devine, si tu m’aimes. Si tu n’as rien senti, c’est que tu ne m’aimes pa
 
 CAMILLE
 
-Des baisers.
+[p. 137] Des baisers.
 
 LUCILE
 
@@ -3308,7 +3308,7 @@ Et tout cela avec un discours ! Comment as-tu fait ? On m’a dit que tout le mo
 
 CAMILLE
 
-Je ne sais pas ce que j’ai dit. Je me sentais soulevé de terre. J’entendais ma voix et je voyais mes gestes, comme si c’était un autre qui parlait. Tout le monde pleurait, et je pleurais comme les autres. A la fin, ils m’ont porté sur leurs épaules. On n’a jamais rien vu de pareil.
+Je ne sais pas ce que j’ai dit. Je me sentais soulevé de terre. J’entendais ma voix et je voyais mes [p. 138] gestes, comme si c’était un autre qui parlait. Tout le monde pleurait, et je pleurais comme les autres. A la fin, ils m’ont porté sur leurs épaules. On n’a jamais rien vu de pareil.
 
 LUCILE
 
@@ -3334,7 +3334,7 @@ Mais non, je te dis, je t’aime ; je t’aime comme tu es. Je te cherche des d�
 
 CAMILLE
 
-Écoute ce qu’un jour a fait de ce peuple. Que ne verrons-nous pas ! — O Lucile, que de belles choses nous allons faire ensemble ! Voilà la foudre lancée. Quels superbes coups de tonnerre ! Quelle joie de frapper de tous côtés, dans le tas, de détruire ces tyrans, ces injustices, ces préjugés, ces lois ! Enfin ! — On va donc casser le nez à ces magots ridicules et odieux, dont le sourire grotesque s’opposait à tout, défendait tout, empêchait de penser, de respirer, de vivre ! On va faire maison nette, brûler les vieilles nippes ! Plus de maîtres. Plus d’entraves. Que cela est amusant !
+[p. 139] Écoute ce qu’un jour a fait de ce peuple. Que ne verrons-nous pas ! — O Lucile, que de belles choses nous allons faire ensemble ! Voilà la foudre lancée. Quels superbes coups de tonnerre ! Quelle joie de frapper de tous côtés, dans le tas, de détruire ces tyrans, ces injustices, ces préjugés, ces lois ! Enfin ! — On va donc casser le nez à ces magots ridicules et odieux, dont le sourire grotesque s’opposait à tout, défendait tout, empêchait de penser, de respirer, de vivre ! On va faire maison nette, brûler les vieilles nippes ! Plus de maîtres. Plus d’entraves. Que cela est amusant !
 
 LUCILE
 
@@ -3358,7 +3358,7 @@ Tu crois qu’ils t’écouteront toujours ?
 
 CAMILLE
 
-Ils m’ont écouté quand j’étais inconnu. Que ne pourrai-je, maintenant qu’ils m’adorent ! — Bonnes gens ! quand ils seront délivrés des misères qui les accablent, tout va devenir facile, aimable, riant. — Ah ! Lucile, c’est trop de bonheur, à la fois, tout d’un coup ! — Non. Pas trop ! Jamais trop ! — Mais cela me grise un peu, après tant de misère !
+[p. 140] Ils m’ont écouté quand j’étais inconnu. Que ne pourrai-je, maintenant qu’ils m’adorent ! — Bonnes gens ! quand ils seront délivrés des misères qui les accablent, tout va devenir facile, aimable, riant. — Ah ! Lucile, c’est trop de bonheur, à la fois, tout d’un coup ! — Non. Pas trop ! Jamais trop ! — Mais cela me grise un peu, après tant de misère !
 
 LUCILE
 
@@ -3374,7 +3374,7 @@ Est-ce possible ? oh ! mon Dieu ! pourquoi ne venais-tu pas ?...
 
 CAMILLE
 
-Tu aurais partagé avec moi ton petit pain ?... Ce n’était pas encore le plus dur, Lucile. On se passe de souper. Mais douter de soi, voir l’avenir fermé devant soi ; — et puis, cette petite fille, cette chère petite fille, dont les boucles blondes et les yeux bruns souriaient à la fenêtre en face de ma fenêtre, — dont je suivais les pas, de loin, dans les allées du Luxembourg, savourant la grâce ingénue de ses gestes, et la fine maigreur de son corps enfantin... Ah ! petite Lucile, si tu m’as fait oublier quelquefois ma misère, combien tu me l’as rendue plus lourde aussi, souvent ! Tu étais si loin de moi ! Comment aurais-je pu croire qu’un jour... ! Et ce jour, je le tiens, oh ! je le tiens bien ! il ne m’échappera plus. Je t’ai ! Je baise tes mains aux petites fossettes. Tout le bonheur du monde, elles me l’ont apporté. Le monde libre par moi ! Ah ! que je suis heureux !
+Tu aurais partagé avec moi ton petit pain ?... Ce n’était pas encore le plus dur, Lucile. On se passe [p. 141] de souper. Mais douter de soi, voir l’avenir fermé devant soi ; — et puis, cette petite fille, cette chère petite fille, dont les boucles blondes et les yeux bruns souriaient à la fenêtre en face de ma fenêtre, — dont je suivais les pas, de loin, dans les allées du Luxembourg, savourant la grâce ingénue de ses gestes, et la fine maigreur de son corps enfantin... Ah ! petite Lucile, si tu m’as fait oublier quelquefois ma misère, combien tu me l’as rendue plus lourde aussi, souvent ! Tu étais si loin de moi ! Comment aurais-je pu croire qu’un jour... ! Et ce jour, je le tiens, oh ! je le tiens bien ! il ne m’échappera plus. Je t’ai ! Je baise tes mains aux petites fossettes. Tout le bonheur du monde, elles me l’ont apporté. Le monde libre par moi ! Ah ! que je suis heureux !
 
 *Ils s’embrassent, et restent un instant sans parler.*
 
@@ -3394,7 +3394,7 @@ Les lumières s’éteignent. L’aube vient.
 
 *Bruit de la foule au dehors.*
 
-CAMILLE, *après un moment*
+[p. 142] CAMILLE, *après un moment*
 
 Te souviens-tu de cette vieille histoire anglaise que nous lûmes ensemble : ces deux enfants de Vérone qui s’aimaient au milieu d’une ville soulevée ?
 
@@ -3426,7 +3426,7 @@ LUCILE, *souriant*
 
 Tu es plus faible que moi, mon héros.
 
-CAMILLE, *souriant*
+[p. 143] CAMILLE, *souriant*
 
 Peut-être. J’ai besoin que l’on m’aime. Je ne sais pas être seul.
 
@@ -3466,7 +3466,7 @@ Que veux-tu dire ?
 
 CAMILLE
 
-Nous le créons en ce moment. Demain, si j’en crois ce cœur, demain, il y aura un Dieu : L’Homme.
+[p. 144] Nous le créons en ce moment. Demain, si j’en crois ce cœur, demain, il y aura un Dieu : L’Homme.
 
 *Lucile ferme les yeux et s’endort.*
 
@@ -3506,7 +3506,7 @@ ROBESPIERRE, *la salue en souriant*
 
 Vous ne me reconnaissez pas ?
 
-LUCILE, *encore tremblante*
+[p. 145] LUCILE, *encore tremblante*
 
 Ah ! vous m’avez fait peur !
 
@@ -3534,7 +3534,7 @@ Allons ! Il ne s’agit plus d’amour aujourd’hui.
 
 CAMILLE *descend de la barricade*
 
-Il ne s’agit plus d’amour ? Et de quoi s’agit-il ? N’est-ce pas l’amour qui fermente dans cette ville, qui gonfle ces poitrines, qui offre au sacrifice ces larges moissons humaines ?... O mon amour, tu n’es pas égoïste et étroit, tu m’attaches à ces hommes par des liens plus forts ; tu vois tout, tu peux tout, tu es tout. Tu embrasses le monde. Ce n’est pas seulement ma Lucile que j’aime. C’est l’univers. A travers ses chers yeux, j’aime tous ceux qui aiment, qui souffrent, qui sont heureux, tout ce qui vit et meurt. J’aime. Je sens que la flamme qui est en moi fait bouillonner ce peuple, rougit ce ciel d’orient derrière cette Bastille. Toutes les ombres s’effacent. Celle-ci tombera aussi, cette ombre de cauchemar !...
+Il ne s’agit plus d’amour ? Et de quoi s’agit-il ? N’est-ce pas l’amour qui fermente dans cette ville, qui gonfle ces poitrines, qui offre au sacrifice ces larges moissons humaines ?... O mon amour, tu n’es pas égoïste et étroit, tu m’attaches à ces [p. 146] hommes par des liens plus forts ; tu vois tout, tu peux tout, tu es tout. Tu embrasses le monde. Ce n’est pas seulement ma Lucile que j’aime. C’est l’univers. A travers ses chers yeux, j’aime tous ceux qui aiment, qui souffrent, qui sont heureux, tout ce qui vit et meurt. J’aime. Je sens que la flamme qui est en moi fait bouillonner ce peuple, rougit ce ciel d’orient derrière cette Bastille. Toutes les ombres s’effacent. Celle-ci tombera aussi, cette ombre de cauchemar !...
 
 *La Bastille, monstrueuse et noire, s’élève au fond sur le ciel rouge-clair. La voix du canon éclate soudain, parmi la fusillade, les cris, les cloches et les tambours.*
 
@@ -3542,7 +3542,7 @@ CAMILLE *rit, et fait un pied-de-nez à la Bastille*
 
 Le loup hurle. Grogne, montre les dents ! La meute t’a cerné ! Puisque le Roi aime la chasse, nous allons faire la chasse au Roi !
 
-## ACTE III
+## [p. 147] ACTE III
 
 *Mardi 14 juillet, l’après-midi.*
 
@@ -3556,7 +3556,7 @@ Eh bien, monsieur de Vintimille, vous le voyez, ils attaquent, ils attaquent !
 
 (1) La Bastille avait deux cours principales : la cour du Gouvernement, en dehors du grand fossé, séparée de la ville par un pont-levis et deux corps de garde ; — et la cour intérieure, au pied des murailles, entre les tours ; un fossé, un second pont-levis, et un troisième corps de garde la séparaient de la cour du Gouvernement.
 
-DE VINTIMILLE, *assis, d’un ton las et un peu ironique*
+[p. 148] DE VINTIMILLE, *assis, d’un ton las et un peu ironique*
 
 Eh bien, monsieur de Launey, laissez-les attaquer. Que nous importe ? A moins qu’ils n’aient des ailes, comme messieurs Montgolfier, je les défie bien d’entrer.
 
@@ -3582,7 +3582,7 @@ Dame, c’est l’ordre. Tant pire. Fallait pas qu’ils y aillent.
 
 BÉQUART
 
-Évidemment. — Et puis ça fait tout de même plaisir d’entendre cette musique. Je ne croyais pas que je verrais encore une bataille.
+[p. 149] Évidemment. — Et puis ça fait tout de même plaisir d’entendre cette musique. Je ne croyais pas que je verrais encore une bataille.
 
 DE FLUE, *commandant des Suisses, arrivant de l’autre cour*
 
@@ -3602,7 +3602,7 @@ Quel est votre avis, monsieur de Vintimille ?
 
 VINTIMILLE, *haussant les épaules*
 
-Oh ! cela est indifférent. Faites comme vous voudrez. Nulle crainte qu’ils entrent. Mais si vous avez envie de profiter de l’occasion, pour déblayer le quartier qui enserre la Bastille, et pour balayer les braillards qui se sont donné rendez-vous autour, ne vous gênez pas. De cette espèce, la graine n’est pas rare. Agissez à votre gré : cela n’a aucune importance.
+Oh ! cela est indifférent. Faites comme vous voudrez. Nulle crainte qu’ils entrent. Mais si vous avez envie de profiter de l’occasion, pour déblayer le quartier qui enserre la Bastille, et pour balayer [p. 150] les braillards qui se sont donné rendez-vous autour, ne vous gênez pas. De cette espèce, la graine n’est pas rare. Agissez à votre gré : cela n’a aucune importance.
 
 DE LAUNEY
 
@@ -3614,7 +3614,7 @@ Nous tiendrions là jusqu’au jugement dernier, monsieur le Gouverneur. J’ai 
 
 DE FLUE
 
-Aussitôt qu’on se tient coi, ces grenouilles de Parisiens vous sautent sur les genoux. Jetez-leur seulement quelques pierres, vous les verrez faire le plongeon dans leur marais.
+Aussitôt qu’on se tient coi, ces grenouilles de Parisiens vous sautent sur les genoux. Jetez-leur [p. 151] seulement quelques pierres, vous les verrez faire le plongeon dans leur marais.
 
 DE LAUNEY
 
@@ -3640,7 +3640,7 @@ DE FLUE
 
 Comment ! Vous ne savez pas où sont les ennemis du Roi ? Si nous sommes ici, n’est-ce pas par l’ordre de Sa Majesté, et si l’on nous attaque, n’est-ce pas Elle qu’on attaque ?
 
-DE LAUNEY
+[p. 152] DE LAUNEY
 
 Personne n’est jamais sûr, avec l’indécision de Sa Majesté. Ses ennemis de la veille sont ses amis du lendemain. Je n’ai pas d’ordres, ou ils se contredisent. Les uns commandent : « Résistez jusqu’au bout ». Les autres : « Ne tirez pas ». Le prévôt Flesselles me fait dire en secret qu’il est avec moi, et qu’il amuse le peuple. Au peuple, il dit qu’il m’amuse, et qu’il est avec eux. Qui trahit-il ? Comment être certain qu’on ne mécontente pas la Cour, en croyant la servir, et qu’elle ne vous désavouera point ? Si elle voulait agir, n’en a-t-elle pas mille moyens ? Pourquoi M. de Breteuil, avec les troupes du Champ de Mars, ne vient-il pas prendre ces révoltés à dos ?
 
@@ -3660,7 +3660,7 @@ Monseigneur, vous n’avez pas votre entrain habituel des jours de bataille.
 
 VINTIMILLE
 
-Ils m’ennuient avec leurs discussions. — *Montrant de Launey.* Il ne sait jamais ce qu’il veut, il faut qu’il consulte tout le monde ; il fait des embarras de tout. Que viens-je faire entre cet indécis et cet entripaillé ? Sotte tâche qu’on m’a donnée là. Il n’y a ni plaisir ni honneur à retirer de pareils combats. Morigéner le peuple ! c’est une affaire de police.
+[p. 153] Ils m’ennuient avec leurs discussions. — *Montrant de Launey.* Il ne sait jamais ce qu’il veut, il faut qu’il consulte tout le monde ; il fait des embarras de tout. Que viens-je faire entre cet indécis et cet entripaillé ? Sotte tâche qu’on m’a donnée là. Il n’y a ni plaisir ni honneur à retirer de pareils combats. Morigéner le peuple ! c’est une affaire de police.
 
 BÉQUART
 
@@ -3680,7 +3680,7 @@ S’imaginent-ils que la Bastille est une boulangerie ? — Encore ! — Quelle 
 
 BÉQUART
 
-Vous savez, monseigneur, si peu que ce soit, on tient toujours à ce qu’on a.
+[p. 154] Vous savez, monseigneur, si peu que ce soit, on tient toujours à ce qu’on a.
 
 VINTIMILLE
 
@@ -3712,7 +3712,7 @@ Eh bien, abattez-les ! Ce n’est qu’un jeu pour des tireurs comme vous.
 
 *Au dehors, la voix de Hoche chante le refrain de la ronde du deuxième acte : « Liberté dans ce beau jour ».*
 
-SUISSES, *au dehors*
+[p. 155] SUISSES, *au dehors*
 
 Allons, avance ! devant le gouverneur !
 
@@ -3748,7 +3748,7 @@ DE LAUNEY
 
 Étranges parlementaires !
 
-HOCHE
+[p. 156] HOCHE
 
 Nous n’avons pas le choix. On vous fait des signaux ; vous ne voulez pas les voir. Nous avons sauté le mur, puisque c’était le seul moyen d’arriver à vous.
 
@@ -3782,7 +3782,7 @@ Notre bon génie. Elle m’a supplié de venir avec moi. Je l’ai prise sur mon
 
 VINTIMILLE
 
-As-tu perdu le sens, que tu exposes cette enfant à la mort ?
+[p. 157] As-tu perdu le sens, que tu exposes cette enfant à la mort ?
 
 HOCHE
 
@@ -3810,7 +3810,7 @@ Voyons toujours, cela ne coûte rien.
 
 VINTIMILLE
 
-C’est indécent ; en tolérant une discussion avec ces rebelles, nous semblons les traiter sur un pied d’égalité.
+[p. 158] C’est indécent ; en tolérant une discussion avec ces rebelles, nous semblons les traiter sur un pied d’égalité.
 
 DE LAUNEY
 
@@ -3834,7 +3834,7 @@ Imbécile !
 
 HOCHE
 
-Je vous demande pardon. Je ne voulais pas vous insulter. Je venais en ami au contraire. On m’a dit que je serais fusillé. C’est possible. A vrai dire, cela m’étonnerait ; je viens tâcher de vous aider et d’arranger les choses. Mais si je devais l’être, eh bien, vous connaissez le proverbe : Un beau mourir toute la vie embellit.
+Je vous demande pardon. Je ne voulais pas vous insulter. Je venais en ami au contraire. On m’a dit que je serais fusillé. C’est possible. A vrai dire, cela m’étonnerait ; je viens tâcher de vous aider et d’arranger les choses. Mais si je devais l’être, eh [p. 159] bien, vous connaissez le proverbe : Un beau mourir toute la vie embellit.
 
 DE LAUNEY
 
@@ -3876,7 +3876,7 @@ Comment se nomment-ils ?
 
 JULIE
 
-Je ne sais pas.
+[p. 160] Je ne sais pas.
 
 BÉQUART
 
@@ -3908,7 +3908,7 @@ Qu’est-ce que cela peut avoir de curieux pour toi ?
 
 JULIE
 
-C’est qu’ils ont de la peine.
+[p. 161] C’est qu’ils ont de la peine.
 
 BÉQUART
 
@@ -3940,7 +3940,7 @@ BÉQUART, *l’embrassant*
 
 Bon petit torchon, va !
 
-DE LAUNEY, *qui a lu la lettre remise par Hoche, hausse les épaules*
+[p. 162] DE LAUNEY, *qui a lu la lettre remise par Hoche, hausse les épaules*
 
 Ceci passe tout ! — Messieurs, l’étrange message qui m’est remis de la part de je ne sais quels bourgeois, qui s’intitulent Comité permanent, nous fait la demande saugrenue de partager la garde de la Bastille entre nos troupes et les bandes populaires.
 
@@ -3956,7 +3956,7 @@ HOCHE, *à de Launey*
 
 VINTIMILLE
 
-La raison, la conscience, il en a plein la bouche. — Ces singes de Rousseau ! — *à de Flue.* Mes compliments, vous nous avez fait un joli cadeau.
+La raison, la conscience, il en a plein la bouche. [p. 163] — Ces singes de Rousseau ! — *à de Flue.* Mes compliments, vous nous avez fait un joli cadeau.
 
 DE FLUE
 
@@ -3990,9 +3990,9 @@ DE LAUNEY
 
 Nous serons secourus.
 
-HOCHE
+[p. 164] HOCHE
 
-Vous ne serez pas secourus. — Vous pouviez l’être. Vous ne l’avez pas été. Un roi ne fait pas égorger son peuple. Ce ne serait pas seulement un assassinat, mais un suicide. Vous serez vaincus, je vous assure. Vous faites étalage de votre artillerie. Vous êtes habitués aux vieilles guerres, vous ne comprenez pas celle-ci. Vous ne savez pas ce que c’est qu’un peuple délivré. La guerre est un jeu pour vous, vous n’y croyez pas. Depuis Malplaquet, personne ne s’intéresse plus à la patrie. Vous étiez les amis des ennemis que vous combattiez. Vous vous réjouissiez des succès du roi de Prusse. La victoire n’est pas une nécessité pour vous. Nous, nous n’avons pas le choix. Il faut que nous vainquions. — *Aux Invalides.* Mes camarades, je vous connais bien, je vous respecte ; vous êtes de fiers vieux gas. Mais quand vous vous battiez, c’était pour obéir à des ordres ; vous ne savez pas ce que c’est que de se battre pour soi. — *A Béquart.* Vous-même, père Béquart, — nous vous aimons tous, nous honorons votre vaillance ; — mais quand vous étiez à Prague, enfermés par l’ennemi, vous ne défendiez que votre peau. Nous, c’est notre âme, l’âme de nos fils, de tous ceux qui sortiront de nous. — Vous entendez ce peuple au pied de ces murs. Ce n’est là qu’une partie de nos forces. Des millions d’êtres, tous les peuples à venir combattent dans nos rangs, tout ce formidable invisible, qui gagne les batailles.
+Vous ne serez pas secourus. — Vous pouviez l’être. Vous ne l’avez pas été. Un roi ne fait pas égorger son peuple. Ce ne serait pas seulement un assassinat, mais un suicide. Vous serez vaincus, je vous assure. Vous faites étalage de votre artillerie. Vous êtes habitués aux vieilles guerres, vous ne comprenez pas celle-ci. Vous ne savez pas ce que c’est qu’un peuple délivré. La guerre est un jeu pour vous, vous n’y croyez pas. Depuis Malplaquet, personne ne s’intéresse plus à la patrie. Vous étiez les amis des ennemis que vous combattiez. Vous vous réjouissiez des succès du roi de Prusse. La victoire n’est pas une nécessité pour vous. Nous, nous n’avons pas le choix. Il faut que nous vainquions. — *Aux Invalides.* Mes camarades, je vous connais bien, je vous respecte ; vous êtes de fiers vieux gas. Mais quand vous vous battiez, c’était pour obéir à des ordres ; vous ne savez pas ce que c’est que de se battre pour soi. — *A Béquart.* Vous-même, père Béquart, — nous vous aimons tous, nous honorons votre vaillance ; — mais quand vous étiez à Prague, enfermés par l’ennemi, vous ne défendiez que votre peau. Nous, c’est notre âme, l’âme de nos fils, de tous ceux qui sortiront de nous. — Vous entendez ce peuple au pied de ces murs. Ce n’est là qu’une partie de nos forces. Des [p. 165] millions d’êtres, tous les peuples à venir combattent dans nos rangs, tout ce formidable invisible, qui gagne les batailles.
 
 DE FLUE
 
@@ -4014,7 +4014,7 @@ DE FLUE
 
 Retourne tes conseils à tes amis.
 
-HOCHE, *haussant les épaules. — A Julie*
+[p. 166] HOCHE, *haussant les épaules. — A Julie*
 
 Viens-t’en, pigeon de l’arche, on refuse ton rameau d’olivier. — *Il remet Julie sur son épaule.*
 
@@ -4052,7 +4052,7 @@ DE LAUNEY
 
 Courez après lui, rattrapez-le.
 
-BÉQUART
+[p. 167] BÉQUART
 
 Monseigneur, c’est impossible.
 
@@ -4088,7 +4088,7 @@ VINTIMILLE, *les observant, à part*
 
 Ah ! ah ! — *Haut.* C’est bon. — *à de Launey.* N’insistons pas.
 
-UN SUISSE, *venant de la cour extérieure, à de Launey*
+[p. 168] UN SUISSE, *venant de la cour extérieure, à de Launey*
 
 Monseigneur, il arrive une foule immense par la rue Saint-Antoine. Ils ont pris les Invalides. Ils traînent une vingtaine de canons.
 
@@ -4122,7 +4122,7 @@ DE FLUE
 
 Que voulez-vous attendre encore ?
 
-DE LAUNEY, *interrogeant Vintimille du regard*
+[p. 169] DE LAUNEY, *interrogeant Vintimille du regard*
 
 Monsieur de Vintimille ?
 
@@ -4138,7 +4138,7 @@ Faites donc à votre gré, monsieur de Flue, et chargez-les.
 
 VINTIMILLE, *méditant ironiquement. — A quelques pas de lui, les Invalides gardent les canons*
 
-La mauvaise conscience... Ce caporal qui se permet d’avoir une conscience... Il est plus riche que moi. Il y a longtemps que je ne sais plus ce que c’est que la conscience. Elle n’est ni bonne ni mauvaise. Elle n’est pas. — L’honneur, soit. — L’honneur ? Il consistait sous l’ancien Roi, quand on avait une femme ou une sœur présentable, à intriguer pour qu’elle couchât avec lui, ou à épouser la courtisane en titre, afin que cette basse denrée, sortie de la crasse des tripots, fût relevée par la saveur d’un nom aristocratique. — Laissons l’honneur tranquille. Je ne sais vraiment pas pourquoi je me bats ici. — Loyalisme ? Fidélité au Roi ? Nous sommes trop habitués à voir clair dans nos pensées, pour rester dupes des mots. Il y a longtemps que nous ne croyons plus au Roi. — Alors ? — *Haussant les épaules.* L’habitude, la convenance, le savoir-vivre ? — Oui, savoir qu’on est dans l’erreur, ne pas croire à ce qu’on fait, mais y apporter, jusqu’au bout, une correction et une élégance dont la précision méticuleuse sert à nous cacher l’absolue inutilité de tous nos actes. (1)
+La mauvaise conscience... Ce caporal qui se permet d’avoir une conscience... Il est plus riche que moi. Il y a longtemps que je ne sais plus ce que c’est que la conscience. Elle n’est ni bonne ni mauvaise. Elle n’est pas. — L’honneur, soit. — L’honneur ? Il consistait sous l’ancien Roi, quand on avait une femme ou une sœur présentable, à intriguer pour qu’elle couchât avec lui, ou à épouser la courtisane en titre, afin que cette basse denrée, sortie de la crasse des tripots, fût relevée par la saveur d’un nom aristocratique. — Laissons l’honneur tranquille. Je ne sais vraiment pas pourquoi je me bats ici. — Loyalisme ? Fidélité au Roi ? Nous sommes trop habitués à voir clair [p. 170] dans nos pensées, pour rester dupes des mots. Il y a longtemps que nous ne croyons plus au Roi. — Alors ? — *Haussant les épaules.* L’habitude, la convenance, le savoir-vivre ? — Oui, savoir qu’on est dans l’erreur, ne pas croire à ce qu’on fait, mais y apporter, jusqu’au bout, une correction et une élégance dont la précision méticuleuse sert à nous cacher l’absolue inutilité de tous nos actes. (1)
 
 *Grand brouhaha. Les Suisses se replient précipitamment de la cour extérieure, avec de Flue et de Launey.*
 
@@ -4166,7 +4166,7 @@ Ils sont entrés ! Ils sont entrés vraiment ?
 
 (1) Ce monologue est supprimé à la représentation.
 
-DE FLUE, *soufflant*
+[p. 171] DE FLUE, *soufflant*
 
 Ouf ! — Il était temps ! — Gredins ! — *A Vintimille.* Croiriez-vous qu’ils ont réussi à faire tomber le premier pont-levis ! — Vous savez la maison du parfumeur qui est à côté de l’entrée ? — Ah ! sacrebleu ! Je l’avais bien dit qu’il fallait brûler toutes ces tanières ! — Ils étaient trois ou quatre sur le toit, des maçons, des couvreurs, ils se sont laissé glisser comme des singes sur le mur qui touche au corps de garde. On n’y faisait pas attention. Ils sont arrivés à la porte ; ils ont brisé les chaînes du pont ; le pont est tombé tout d’une masse, au milieu de cette foule, en écrasant une dizaine. Ça a été un torrent. Ils se sont tous rués dessus. Écoutez-les hurler ! — Ah ! les canailles !
 
@@ -4178,7 +4178,7 @@ Nous avons toujours fait une belle prise.
 
 VINTIMILLE, *saluant*
 
-Eh ! mais, c’est vous, Contat ? — Fidèle au rendez-vous. — Un casque d’argent sur vos cheveux blonds, un fusil à la main, vous semblez la déesse Liberté elle-même ! — Vous êtes donc venue voir, curieuse ? Vous serez mieux ici pour tout regarder sans risques. — *Il lui tend la main ; elle hésite à la prendre.* Vous ne me donnez pas la main ? Nous étions bons amis, il n’y a pas si longtemps. Ne le sommes-nous pas encore ? — *Elle se décide à lui donner la main.* Eh bien, qu’avez-vous donc ? Vous me fixez avec vos grands yeux, vous avez l’air interdite, vous ne dites mot. Vous avez eu peur ?
+Eh ! mais, c’est vous, Contat ? — Fidèle au rendez-vous. — Un casque d’argent sur vos cheveux blonds, un fusil à la main, vous semblez la déesse Liberté elle-même ! — Vous êtes donc venue voir, curieuse ? Vous serez mieux ici pour tout regarder sans risques. — *Il lui tend la main ; elle hésite à la prendre.* [p. 172] Vous ne me donnez pas la main ? Nous étions bons amis, il n’y a pas si longtemps. Ne le sommes-nous pas encore ? — *Elle se décide à lui donner la main.* Eh bien, qu’avez-vous donc ? Vous me fixez avec vos grands yeux, vous avez l’air interdite, vous ne dites mot. Vous avez eu peur ?
 
 LA CONTAT
 
@@ -4204,7 +4204,7 @@ Je risquais davantage.
 
 VINTIMILLE
 
-Voyons, ce n’est pas sérieux, Contat ? Vous, avec ces hurleurs ? — *Il l’examine de la tête aux pieds.* Pas de rouge, pas de mouches. Les mains noires. La figure luisante de sueur. Les cheveux mouillés, collés aux joues. Les seins haletants. Crottée jusqu’aux genoux. Noire de boue et de poudre. — Fi ! — Qu’est-ce qui vous a pris ? Je vous connais bien pourtant. Vous n’aimiez pas plus que moi cette racaille.
+[p. 173] Voyons, ce n’est pas sérieux, Contat ? Vous, avec ces hurleurs ? — *Il l’examine de la tête aux pieds.* Pas de rouge, pas de mouches. Les mains noires. La figure luisante de sueur. Les cheveux mouillés, collés aux joues. Les seins haletants. Crottée jusqu’aux genoux. Noire de boue et de poudre. — Fi ! — Qu’est-ce qui vous a pris ? Je vous connais bien pourtant. Vous n’aimiez pas plus que moi cette racaille.
 
 LA CONTAT
 
@@ -4230,7 +4230,7 @@ VINTIMILLE, *rit*
 
 Vous exagérez toujours.
 
-LA CONTAT
+[p. 174] LA CONTAT
 
 Je ne ris pas, je vous assure.
 
@@ -4260,7 +4260,7 @@ Ce n’est pas pour rien.
 
 VINTIMILLE
 
-Oh ! je le pense bien ! c’est pour les écus de M. d’Orléans.
+[p. 175] Oh ! je le pense bien ! c’est pour les écus de M. d’Orléans.
 
 LA CONTAT
 
@@ -4286,7 +4286,7 @@ LE PEUPLE, *au dehors*
 
 Nous voulons la Bastille !
 
-VINTIMILLE, *froidement*
+[p. 176] VINTIMILLE, *froidement*
 
 Oui, c’est curieux, c’est curieux.
 
@@ -4314,7 +4314,7 @@ Déblayez la cour ! Écrasez-les !
 
 BÉQUART ET LES INVALIDES, *murmurant*
 
-Cela va être une boucherie. Ils sont à peine armés. Et ces enfants !...
+[p. 177] Cela va être une boucherie. Ils sont à peine armés. Et ces enfants !...
 
 LE PEUPLE
 
@@ -4350,7 +4350,7 @@ Voyons ce qu’ils veulent.
 
 VINTIMILLE
 
-Cessez le feu !
+[p. 178] Cessez le feu !
 
 *Les Invalides renversent leurs fusils. On entend le tambour se rapprocher du fossé. Vintimille et quelques Invalides montent à droite de la porte, vers une échancrure de la muraille, d’où ils dominent les assaillants.*
 
@@ -4378,7 +4378,7 @@ Trop tard ! — Ah ! ils ont fait de bel ouvrage ! Entendez ces cris ! — Ils n
 
 VINTIMILLE, *saisi*
 
-Qu’avez-vous, Contat ?
+[p. 179] Qu’avez-vous, Contat ?
 
 *La Contat ne répond pas, mais se jette tout à coup sur l’épée de Vintimille, l’arrache du fourreau, et veut l’en frapper. Les Invalides lui prennent les mains, la maintiennent malgré ses violents efforts.*
 
@@ -4400,7 +4400,7 @@ C’est une bête... On ne la reconnaît plus.
 
 VINTIMILLE
 
-Ce n’est pas elle. C’est quelque chose d’étranger qui s’est glissé en elle, une âme ennemie, le poison de cette foule, cette folie inconnue ! — Pouah ! tout cela me dégoûte, ces fureurs que je ne comprends pas, ce vent de bestialité qui semble sortir des sauvages lointains de l’humanité ! — *Les Suisses redescendent des tours avec de Flue.*
+Ce n’est pas elle. C’est quelque chose d’étranger qui s’est glissé en elle, une âme ennemie, le poison [p. 180] de cette foule, cette folie inconnue ! — Pouah ! tout cela me dégoûte, ces fureurs que je ne comprends pas, ce vent de bestialité qui semble sortir des sauvages lointains de l’humanité ! — *Les Suisses redescendent des tours avec de Flue.*
 
 DE LAUNEY, *éperdu, va au devant de de Flue*
 
@@ -4430,7 +4430,7 @@ En trois volées de canon, la cour sera vidée.
 
 BÉQUART ET LES INVALIDES
 
-Vous n’allez pas tirer ?
+[p. 181] Vous n’allez pas tirer ?
 
 LES SUISSES
 
@@ -4462,7 +4462,7 @@ LES SUISSES
 
 Jette-le par terre ! — Ces moitiés d’hommes, ces vieux restes ! — Cela croit nous faire peur !
 
-BÉQUART
+[p. 182] BÉQUART
 
 Si tu avances, je tire.
 
@@ -4500,7 +4500,7 @@ DE LAUNEY
 
 Dans les caves... La poudrière... Des milliers de tonnes de poudre... Je vais y mettre le feu !...
 
-LES INVALIDES, *protestant*
+[p. 183] LES INVALIDES, *protestant*
 
 Vous ne ferez pas cela !
 
@@ -4534,7 +4534,7 @@ VINTIMILLE, *froidement*
 
 M. le Gouverneur est malade. Conduisez-le dans ses appartements, et prenez soin de lui.
 
-DE LAUNEY, *se débattant*
+[p. 184] DE LAUNEY, *se débattant*
 
 Traîtres ! Lâches !
 
@@ -4568,7 +4568,7 @@ Peut-être bien.
 
 *Il s’assied sur un tambour et allume sa pipe.*
 
-Damnée chaleur ! Est-ce qu’on ne pourrait pas boire ?
+[p. 185] Damnée chaleur ! Est-ce qu’on ne pourrait pas boire ?
 
 > Un Suisse va chercher à la cantine une cruche qu’ils se passent. — Les Suisses sont groupés à gauche, près de leur officier, indifférents, ennuyés. — Les Invalides à droite, autour du canon où s’appuie Vintimille, suivant des yeux avec respect tous ses mouvements. Béquart tient l’encrier. Vintimille lui lit à voix basse ce qu’il vient d’écrire. Béquart approuve de la tête. Ses camarades, à côté de lui, se redisent les mots, et hochent aussi de la tête.
 
@@ -4600,7 +4600,7 @@ Le difficile n’est pas d’écrire, c’est de se faire lire par eux.
 
 LES INVALIDES
 
-Ils sont enragés ; ils ne laissent approcher personne.
+[p. 186] Ils sont enragés ; ils ne laissent approcher personne.
 
 BÉQUART
 
@@ -4636,7 +4636,7 @@ VINTIMILLE, se retournant vers les tours
 
 Hissez le drapeau blanc !
 
-INVALIDES, criant
+[p. 187] INVALIDES, criant
 
 Eh ! là haut ! le drapeau !
 
@@ -4668,7 +4668,7 @@ LES INVALIDES, regardant
 
 Hulin apporte une planche. Il la jette sur le fossé. — En voici un qui passe. Il trébuche. Il tombe… Non. Il s’est rattrapé.
 
-BÉQUART, haletant
+[p. 188] BÉQUART, haletant
 
 Allons donc ! allons donc !
 
@@ -4706,7 +4706,7 @@ Prévenez M. le Gouverneur.
 
 INVALIDES
 
-Monseigneur, il a perdu la tête, il brise tout dans sa chambre, il crie et pleure comme un enfant.
+[p. 189] Monseigneur, il a perdu la tête, il brise tout dans sa chambre, il crie et pleure comme un enfant.
 
 VINTIMILLE, haussant les épaules
 
@@ -4716,7 +4716,7 @@ Allons. Je prendrai donc sa place jusqu’au bout. — A lui-même, ironique, un
 
 La crosse en l’air ! — Messieurs, je dois vous avertir que, malgré mes précautions, il y aura peut-être des surprises, quand l’ennemi sera entré. Vous savez que ce n’est pas une armée disciplinée. Mais s’ils manquent aux convenances, ce n’est qu’une raison de plus pour que nous y restions fidèles. — Messieurs les Suisses, au nom du Roi, je vous remercie de votre obéissance. Vous y avez plus de va
 
-mérite que les autres. Tournant la tête vers les Invalides, souriant légèrement. Quant à vous, nous nous comprenons.
+[p. 190] mérite que les autres. Tournant la tête vers les Invalides, souriant légèrement. Quant à vous, nous nous comprenons.
 
 > Murmure approbatif des Invalides.
 
@@ -4750,7 +4750,7 @@ Tu vas dire que c’est nous qui avons pris la Bastille ?
 
 L’INVALIDE
 
-Il y a du vrai là-dedans.
+[p. 191] Il y a du vrai là-dedans.
 
 VINTIMILLE
 
@@ -4780,7 +4780,7 @@ LES INVALIDES, plus fort, avec un enthousiasme débordant
 
 Vive la Liberté ! — Ils se débarrassent de leurs fusils, et se jettent dans les bras du peuple.
 
-VINTIMILLE, ironique et dédaigneux, haussant les épaules
+[p. 192] VINTIMILLE, ironique et dédaigneux, haussant les épaules
 
 Eh ! pauvre raison humaine, comme tu es peu solide ! — Adieu, monsieur de Vintimille. — Il brise son épée.
 
@@ -4815,7 +4815,7 @@ Tu es blessé ?
 ------------------------------------------------------------
 (1) La scène de massacre qui suit est supprimée à la représentation, jusqu’à l’arrivée de Julie.
 
-HULIN, avec un rire
+[p. 193] HULIN, avec un rire
 
 Sais-tu par qui ? Par Gonchon !
 
@@ -4851,7 +4851,7 @@ HULIN
 
 Ne savais-tu pas cela ? — Bah ! Ce n’est pas nous qui avons fait les hommes.
 
-LA FOULE
+[p. 194] LA FOULE
 
 L’Invalide qui se sauve ! Tape dessus !
 
@@ -4895,7 +4895,7 @@ MARAT
 
 Eh ! mes enfants, que faites-vous donc ?
 
-LES FEMMES
+[p. 195] LES FEMMES
 
 Tuez ! Tuez !...
 
@@ -4935,7 +4935,7 @@ HULIN
 
 Il n’y a plus d’ennemis.
 
-JULIE, paraissant, debout sur la grande porte de la Bastille, que tiennent sur leurs épaules quelques hommes du peuple, — tend les bras, un rameau vert à la main, et crie
+[p. 196] JULIE, paraissant, debout sur la grande porte de la Bastille, que tiennent sur leurs épaules quelques hommes du peuple, — tend les bras, un rameau vert à la main, et crie
 
 Grâce pour nos amis, nos amis les ennemis !
 
@@ -4971,7 +4971,7 @@ LES INVALIDES, à Julie
 
 Petite, tu nous sauves !
 
-LE PEUPLE
+[p. 197] LE PEUPLE
 
 Mais c’est elle aussi qui vous a vaincus, camarades. C’est ce petit atome qui a pris la Bastille !
 
@@ -4995,7 +4995,7 @@ Oui… quoique…
 
 > Les rires de Hoche et du peuple coupent sa phrase. Il s’interrompt et rit plus fort que les autres. Il regarde autour de lui, voit dans une niche, à l’entrée de la cour, dans le mur de la Bastille, la statue du Roi. Il va brusquement à elle et la saisit.
 
-Nom de Dieu ! — A bas, toi ! Fais place à la Liberté ! — Il la jette à terre, enlève dans ses bras la petite Julie, et la pose dans la niche, à la place de la statue. Ma force se réveille et prend conscience d’elle-même. La Bastille terrassée !… J’ai fait cela, moi ! Nous avons fait cela ! — Nous en ferons bien d’autres ! Nous allons nettoyer les écuries d’Augias, purger la terre des monstres, étouffer dans nos bras le lion de la royauté. Notre poing va battre le despotisme, comme le marteau l’enclume. Hardi, compagnons, forgeons la République ! — Force trop longtemps comprimée, qui fais craquer ma poitrine, éclate, déborde ! Roule, torrent de la Révolution !
+Nom de Dieu ! — A bas, toi ! Fais place à la Liberté ! — Il la jette à terre, enlève dans ses bras la petite Julie, et la pose dans la niche, à la place de la statue. Ma force se réveille et prend conscience d’elle-même. La Bastille terrassée !… J’ai fait cela, moi ! Nous avons fait cela ! — Nous en ferons bien d’autres ! Nous [p. 198] allons nettoyer les écuries d’Augias, purger la terre des monstres, étouffer dans nos bras le lion de la royauté. Notre poing va battre le despotisme, comme le marteau l’enclume. Hardi, compagnons, forgeons la République ! — Force trop longtemps comprimée, qui fais craquer ma poitrine, éclate, déborde ! Roule, torrent de la Révolution !
 
 LA VIEILLE FRUITIÈRE, à cheval sur un canon, un fichu rouge autour de la tête
 
@@ -5007,7 +5007,7 @@ LE PEUPLE
 
 A la Cour ! A Versailles ! — Oui, nous avons trop souffert ! Nous voulons le bonheur ! Nous prendrons le bonheur !
 
-DESMOULINS, une branche verte à la main
+[p. 199] DESMOULINS, une branche verte à la main
 
 La forêt de la Liberté a surgi des pavés. Les rameaux verts ondoient au vent. Le vieux cœur de Paris refleurit. Voici le printemps !
 
@@ -5033,7 +5033,7 @@ MARAT
 
 Comme Celui qui entra, il y a dix-sept cents ans, au milieu des rameaux, cette petite fille n’est pas venue parmi nous pour apporter la paix.
 
-DESMOULINS
+[p. 200] DESMOULINS
 
 Il y a du sang sur nous.
 
@@ -5067,7 +5067,7 @@ LA CONTAT, au public
 
 Rire, rire, amour ! La Joie est avec nous. Joie d’être un avec tous, joie d’aimer avec tous, joie de souffrir avec tous ! Donnons-nous la main ! Formons des danses fraternelles ! Chante ! car c’est ta fête, ô peuple de Paris !
 
-MARAT
+[p. 201] MARAT
 
 Cher peuple, il y a si longtemps que tu peines, que tu luttes en silence ! Tant de siècles de souffrances pour arriver enfin à cette heure d’allégresse ! La Liberté t’appartient. Garde bien ta conquête !
 
@@ -5085,15 +5085,15 @@ Sois tranquille, Liberté, à l’abri de nos bras ! Nous te tenons. Malheur à 
 
 > Les femmes jettent des fleurs à la Liberté. Les hommes inclinent devant elle leurs piques, leurs bannières, leurs rameaux verts, les trophées de la Bastille.
 
-Mais ce n’est pas assez : nous te ferons un immortel triomphe. Fille du peuple de Paris, tes yeux clairs rayonneront pour les peuples asservis. Nous allons promener à travers l’univers le niveau redoutable de l’Égalité. Nous conduirons ton char, au milieu des batailles, par le sabre, par le canon, vers l’Amour, vers la Fraternité du genre humain. — Frères ! tous frères ! tous libres ! — Allons délivrer le monde !
+Mais ce n’est pas assez : nous te ferons un immortel [p. 202] triomphe. Fille du peuple de Paris, tes yeux clairs rayonneront pour les peuples asservis. Nous allons promener à travers l’univers le niveau redoutable de l’Égalité. Nous conduirons ton char, au milieu des batailles, par le sabre, par le canon, vers l’Amour, vers la Fraternité du genre humain. — Frères ! tous frères ! tous libres ! — Allons délivrer le monde !
 
 > Les épées, les lances, les branches d’arbres, les mouchoirs, les chapeaux et les bras s’agitent, au milieu d’acclamations et de sonneries de trompettes. Le peuple forme des rondes autour de la Liberté.
 
-## VARIANTES
+## [p. 203] VARIANTES
 
 ### POUR LA REPRÉSENTATION AU THÉATRE GÉMIER
 
-## ACTE PREMIER
+## [p. 205] ACTE PREMIER
 
 *Voir page 83*
 
@@ -5123,7 +5123,7 @@ En avant !
 
 > Une clameur formidable s’élève.
 
-UN GUEUX
+[p. 206] UN GUEUX
 
 Du recueillement, camarades ! point de désordre !
 
@@ -5143,7 +5143,7 @@ En avant.
 
 > Roulement lugubre de tambour. Le peuple se met en marche. — Silence.
 
-## ACTE II
+## [p. 207] ACTE II
 
 *Voir page 101*
 
@@ -5175,7 +5175,7 @@ L’HOMME EN FACTION
 
 Qui êtes-vous ?
 
-ROBESPIERRE
+[p. 208] ROBESPIERRE
 
 Robespierre.
 
@@ -5225,7 +5225,7 @@ GONCHON
 
 Comment, coquin ? Que fais-tu là ?
 
-L’HOMME, emphatique
+[p. 209] L’HOMME, emphatique
 
 Je veille sur la nation, sur la pensée de la nation.
 
@@ -5255,7 +5255,7 @@ C’est bon. Pas de querelles. — Je ne perdrai pas mon temps à me colleter av
 
 L’HOMME EN FACTION
 
-Regardez-moi ces empotés, ces crapauds bleus, ces Jocrisses qui mènent les poules pisser ! Parce que ça s’est donné des titres, ça prétend faire la loi à un homme libre ! Bourgeois ! Dès qu’ils sont quatre ensemble, ils forment des comités, ils noircissent du papier, ils veulent tout réglementer. — Montre tes papiers, qu’il dit ! — Comme si on avait besoin de leur permission, de leurs signatures, et autres simagrées, pour se défendre, quand on vous attaque ! Que chacun se garde soi-même. Est-ce pas honteux, quand on est un homme, de s’en remettre à d’autres du soin de vous défendre ! Au fond, ils voudraient bien nous faire rendre nos fusils, nous remettre sous le licou. — C’est le ventre de ma mère ! j’en retourne plus. — Et ces autres naïfs, qui crient qu’on les trahit, et qui, à la première injonction, plantent là leur barricade, par respect pour les autorités constituées, et pour ceux qui ont des quibus ! L’habitude du collier : ça ne se perd pas en un jour. C’est heureux qu’il y ait comme moi des chiens errants qui n’ont pas de gîte, et qui ne respectent rien. C’est bon : on reste là, en veille à leur place. Tonnerre ! On ne laissera pas prendre notre Paris. On a beau n’avoir rien : c’est à moi, comme à eux ; on y tient maintenant. Hier, je ne m’en souciais guère. Que me faisait cette ville, où je ne retourne pas même une niche pour m’abriter quand il pleut, et trouver ma pâtée quand j’ai faim ? Que me faisait leur bonheur ou leur malheur à tous ? — Tout est changé maintenant. J’ai ma part dans tout ce qui se fait ici ; tout est un peu à moi : leurs maisons, leur argent, leur cerveau. Il faut que je veille dessus. Ils travaillent pour moi. On est égaux, qu’ils disent, égaux et libres. Bon Dieu ! je sentais ça, mais je ne pouvais pas le dire. — Libre ! — On est gueux, on a faim, on a le ventre vide, ça ne fait rien ; on est libre. Libre ! Ça dilate la poitrine. On respire. On est un roi. On marcherait sur le monde. — Il s’exalte en parlant, et marche à grands pas. Hé là ! Je suis comme ivre, la tête me tourne ; je n’ai pourtant pas bu. Qu’est-ce donc ? — C’est la gloire !
+Regardez-moi ces empotés, ces crapauds bleus, ces Jocrisses qui mènent les poules pisser ! Parce que ça s’est donné des titres, ça prétend faire la loi à un homme libre ! Bourgeois ! Dès qu’ils sont quatre [p. 210] ensemble, ils forment des comités, ils noircissent du papier, ils veulent tout réglementer. — Montre tes papiers, qu’il dit ! — Comme si on avait besoin de leur permission, de leurs signatures, et autres simagrées, pour se défendre, quand on vous attaque ! Que chacun se garde soi-même. Est-ce pas honteux, quand on est un homme, de s’en remettre à d’autres du soin de vous défendre ! Au fond, ils voudraient bien nous faire rendre nos fusils, nous remettre sous le licou. — C’est le ventre de ma mère ! j’en retourne plus. — Et ces autres naïfs, qui crient qu’on les trahit, et qui, à la première injonction, plantent là leur barricade, par respect pour les autorités constituées, et pour ceux qui ont des quibus ! L’habitude du collier : ça ne se perd pas en un jour. C’est heureux qu’il y ait comme moi des chiens errants qui n’ont pas de gîte, et qui ne respectent rien. C’est bon : on reste là, en veille à leur place. Tonnerre ! On ne laissera pas prendre notre Paris. On a beau n’avoir rien : c’est à moi, comme à eux ; on y tient maintenant. Hier, je ne m’en souciais guère. Que me faisait cette ville, où je ne retourne pas même une niche pour m’abriter quand il pleut, et trouver ma pâtée quand j’ai faim ? Que me faisait leur bonheur ou leur malheur à tous ? — Tout est changé maintenant. J’ai ma part dans tout ce qui se fait ici ; tout est un peu à moi : leurs maisons, leur argent, leur cerveau. Il faut que je veille dessus. Ils travaillent pour moi. On est égaux, qu’ils disent, égaux et libres. Bon Dieu ! je sentais ça, mais je ne pouvais pas le dire. — Libre ! — On est gueux, on a faim, on a le ventre vide, ça ne fait rien ; on est libre. Libre ! Ça dilate la poitrine. On respire. On est un roi. On marcherait sur le monde. — Il s’exalte en parlant, et marche à grands pas. Hé là ! Je suis comme [p. 211] ivre, la tête me tourne ; je n’ai pourtant pas bu. Qu’est-ce donc ? — C’est la gloire !
 
 HULIN, *sortant de la maison*
 
@@ -5281,7 +5281,7 @@ Et que diable veux-tu faire ? Regarde.
 
 L’HOMME
 
-Des lumières se promènent sur la tour de gauche. Ils ne dorment pas plus que nous, là-haut. Ils font la toilette de leurs canons.
+[p. 212] Des lumières se promènent sur la tour de gauche. Ils ne dorment pas plus que nous, là-haut. Ils font la toilette de leurs canons.
 
 HULIN
 
@@ -5313,7 +5313,7 @@ HULIN
 
 L’HOMME, *de bonne humeur*
 
-C’est ma foi vrai. La chance et moi, nous ne sommes pas cousins. Depuis que je me connais, je ne me rappelle pas avoir souhaité une seule chose qui soit jamais arrivée. — *Riant.* Bon sang ! J’en ai-t-i eu du guignon dans ma vie ! Ah ! on n’a pas toujours du plaisir en ce monde ; la vie est mélangée ; toutes heures ne sont pas bonnes. — Ça ne fait rien. J’espère toujours. On se trompe quelquefois. Mais cette fois-ci, Hulin, je sens que c’est la bonne. Le vent tourne. La fortune est avec nous.
+C’est ma foi vrai. La chance et moi, nous ne sommes pas cousins. Depuis que je me connais, je ne me rappelle pas avoir souhaité une seule chose qui soit jamais arrivée. — *Riant.* Bon sang ! J’en ai-t-i eu du guignon dans ma vie ! Ah ! on n’a pas toujours du plaisir en ce monde ; la vie est mélangée ; toutes heures ne sont pas bonnes. — Ça ne fait rien. J’espère toujours. On se [p. 213] trompe quelquefois. Mais cette fois-ci, Hulin, je sens que c’est la bonne. Le vent tourne. La fortune est avec nous.
 
 HULIN, *goguenard*
 
@@ -5333,7 +5333,7 @@ Cela ne durera pas toujours. Quand nous en aurons fini, quand on aura fait la to
 
 HULIN
 
-Est-ce que tu es malade ?
+[p. 214] Est-ce que tu es malade ?
 
 L’HOMME
 
@@ -5369,7 +5369,7 @@ En attendant, je voudrais bien savoir ce qui arrivera tout à l’heure.
 
 L’HOMME
 
-Ça, c’est le difficile. Comment est-ce qu’on fera ? — Bah ! nous verrons bien. A chaque heure suffit sa tâche.
+[p. 215] Ça, c’est le difficile. Comment est-ce qu’on fera ? — Bah ! nous verrons bien. A chaque heure suffit sa tâche.
 
 HULIN
 
@@ -5403,7 +5403,7 @@ C’est une belle chose, bien sûr. — Le malheur est qu’on n’en jouit que 
 
 VINTIMILLE
 
-Les rues vides. Deux gueux qui parlent de gloire, en s’épuçant. Un monceau de meubles brisés par une population d’épileptiques. Voilà cette grande révolte ! Une patrouille suffirait à mettre Paris à la raison. Qu’attendent-ils à Versailles ?
+Les rues vides. Deux gueux qui parlent de gloire, en s’épuçant. Un monceau de meubles brisés par une [p. 216] population d’épileptiques. Voilà cette grande révolte ! Une patrouille suffirait à mettre Paris à la raison. Qu’attendent-ils à Versailles ?
 
 L’HOMME, *se levant brusquement, et allant à Vintimille*
 
@@ -5443,7 +5443,7 @@ VINTIMILLE
 
 Bonsoir.
 
-L’HOMME, *sursautant*
+[p. 217] L’HOMME, *sursautant*
 
 Quoi ? Qu’est-ce que c’est que cela ?
 
@@ -5489,7 +5489,7 @@ Ta conscience ? Que veux-tu que j’en fasse ? Voilà une belle denrée ! Je pay
 
 L’HOMME
 
-Je ne rends pas de services. Je fais mon devoir.
+[p. 218] Je ne rends pas de services. Je fais mon devoir.
 
 VINTIMILLE
 
@@ -5521,7 +5521,7 @@ Qu’a-t-il ?
 
 L’HOMME, *maintenu par Hulin, — à Vintimille*
 
-Allez-vous en ! — Pourquoi êtes-vous venu ? J’étais heureux, je ne sentais pas ma misère, j’étais libre, j’étais maître de tout. Vous me rappelez que j’ai faim, que je n’ai rien, que je ne m’appartiens pas, qu’un gredin peut être maître de moi, avec un peu de sale argent, qui avilit, et dont on a besoin. Vous m’avez gâté toute ma joie. Allez-vous-en !
+Allez-vous en ! — Pourquoi êtes-vous venu ? J’étais heureux, je ne sentais pas ma misère, j’étais libre, j’étais [p. 219] maître de tout. Vous me rappelez que j’ai faim, que je n’ai rien, que je ne m’appartiens pas, qu’un gredin peut être maître de moi, avec un peu de sale argent, qui avilit, et dont on a besoin. Vous m’avez gâté toute ma joie. Allez-vous-en !
 
 VINTIMILLE
 
@@ -5557,7 +5557,7 @@ Faiseur d’embarras ! — Il n’y a rien de si sot qu’un gueux, qui se perme
 
 HULIN
 
-Gardez vos remerciements. Je n’ai pas voulu vous nommer ; car vous ne seriez pas sorti vivant d’ici. C’eût été une trahison de ma part, et je suis un honnête homme. D’ailleurs, je n’aime pas toutes ces violences, et je ne crois guère à leurs révolutions. Mais je ne suis pas des vôtres, et je ne veux pas non plus que vous puissiez nuire à mes camarades. Qu’êtes-vous venu faire ici ?
+[p. 220] Gardez vos remerciements. Je n’ai pas voulu vous nommer ; car vous ne seriez pas sorti vivant d’ici. C’eût été une trahison de ma part, et je suis un honnête homme. D’ailleurs, je n’aime pas toutes ces violences, et je ne crois guère à leurs révolutions. Mais je ne suis pas des vôtres, et je ne veux pas non plus que vous puissiez nuire à mes camarades. Qu’êtes-vous venu faire ici ?
 
 VINTIMILLE
 
@@ -5585,7 +5585,7 @@ Pour qui ?
 
 VINTIMILLE
 
-Pour nous. Notre temps est infecté par la sensiblerie. On n’ose pas agir. On craint de donner un ordre pour réprimer l’infâme licence de la populace, de peur de faire couler quelques gouttes de sang. Cette faiblesse est la cause des désordres qui ruinent le royaume. Nous ne serons sauvés du mal que par l’excès du mal. Une bonne émeute : voilà ce qu’il nous faut. Un prétexte à la répression. Nous sommes prêts. Ce sera l’affaire d’un jour ; et l’on en aura fini pour cinquante ans avec les malfaisantes et stupides rêveries des philosophes et des avocats.
+Pour nous. Notre temps est infecté par la sensiblerie. On n’ose pas agir. On craint de donner un [p. 221] ordre pour réprimer l’infâme licence de la populace, de peur de faire couler quelques gouttes de sang. Cette faiblesse est la cause des désordres qui ruinent le royaume. Nous ne serons sauvés du mal que par l’excès du mal. Une bonne émeute : voilà ce qu’il nous faut. Un prétexte à la répression. Nous sommes prêts. Ce sera l’affaire d’un jour ; et l’on en aura fini pour cinquante ans avec les malfaisantes et stupides rêveries des philosophes et des avocats.
 
 HULIN
 
@@ -5615,7 +5615,7 @@ HULIN
 
 Ne me mettez pas au défi !
 
-VINTIMILLE
+[p. 222] VINTIMILLE
 
 Eh non ! tu ne le feras pas, mon bon. Tu es honnête.
 
@@ -5639,7 +5639,7 @@ Assurément. Il faut bien payer son honnêteté par quelques sacrifices. — Que
 
 HULIN
 
-Il se moque de moi. Il me connaît. — C’est vrai. Les canailles auront toujours l’avantage sur les honnêtes gens, puisque ceux-ci s’imposent des règles, et les autres non. On se demande pourquoi on reste honnête, puisque c’est une duperie. — Parce qu’on ne peut pas faire autrement, sans doute. Bah ! cela vaut mieux ainsi. Je ne pourrais pas respirer, si j’étais aussi mal bâti moralement, aussi malpropre d’âme. — Il n’est que trop sûr qu’ils auront raison de nous... Le jour vient... C’eût été bon pourtant de vaincre. — Les pauvres bougres ! ils vont nous écraser ! — *Il hausse les épaules.* Et puis après !
+Il se moque de moi. Il me connaît. — C’est vrai. Les canailles auront toujours l’avantage sur les honnêtes gens, puisque ceux-ci s’imposent des règles, et les autres non. On se demande pourquoi on reste honnête, puisque c’est une duperie. — Parce qu’on ne peut pas faire autrement, sans doute. Bah ! cela vaut mieux ainsi. Je ne pourrais pas respirer, si j’étais aussi mal bâti [p. 223] moralement, aussi malpropre d’âme. — Il n’est que trop sûr qu’ils auront raison de nous... Le jour vient... C’eût été bon pourtant de vaincre. — Les pauvres bougres ! ils vont nous écraser ! — *Il hausse les épaules.* Et puis après !
 
 *On entend au dehors la voix joyeuse de Hoche, au milieu des acclamations et des rires de la foule. — Les fenêtres des maisons s’ouvrent. Les gens paraissent, et se penchent pour voir.*
 
@@ -5653,7 +5653,7 @@ C’est Hoche ! J’entends son rire ! cela fait du bien !
 
 ## FÊTE POPULAIRE
 
-## ACTE III
+## [p. 227] ACTE III
 
 *Variante pour une représentation de fête populaire avec musique et chœurs*
 
@@ -5685,7 +5685,7 @@ Vive la Liberté ! morbleu ! — *Se reprenant.* Mais qu’est-ce que je fais do
 
 *Il brise son épée.*
 
-## SCÈNE FINALE
+## [p. 228] SCÈNE FINALE
 
 *Fête du Peuple (1) — Triomphe de la Liberté*
 
@@ -5713,7 +5713,7 @@ Libres ! Le ciel est libre !
 
 (2) A défaut de musique originale, l’*Hymne du 14 juillet*, de Gossec, orchestre et chœurs.
 
-— Sous notre talon, la bête !
+[p. 229] — Sous notre talon, la bête !
 — Elle est prise ! Elle est prise !
 
 *Tout d’une voix*
@@ -5737,7 +5737,7 @@ Au Roi ! Au Roi ! — Voilà mon cheval ! Je l’ai pris. Je vas atteler l’ani
 
 LE PEUPLE
 
-A la Cour ! A Versailles ! Au Roi ! — Oui, nous avons trop souffert ! Nous voulons le bonheur ! Nous avons droit au bonheur ! Nous prendrons le bonheur !
+[p. 230] A la Cour ! A Versailles ! Au Roi ! — Oui, nous avons trop souffert ! Nous voulons le bonheur ! Nous avons droit au bonheur ! Nous prendrons le bonheur !
 
 LA CONTAT, *ses cheveux blonds défaits, les bras nus, la tunique ouverte, la gorge et les seins nus, tenant une branche d’arbre, et enguirlandée de feuillage, entourée de femmes, de jeunes gens, et d’enfants, portant comme elle de longs rameaux, — ivre de joie et de victoire*
 
@@ -5751,7 +5751,7 @@ Bacchante de la Révolution, que grise la Liberté, est-ce l’amour ou la haine
 
 CLOOTS
 
-O Paris, ville sainte ! Rome des âmes libres ! Jérusalem nouvelle ! berceau de l’avenir ! tu viens de sonner l’heure de la majorité du monde ! Le monde t’appartient. Mais rien ne t’appartient davantage que mon cœur, chère ville, mon cœur qui t’adore, et se donne tout à toi !
+O Paris, ville sainte ! Rome des âmes libres ! Jérusalem nouvelle ! berceau de l’avenir ! tu viens de sonner [p. 231] l’heure de la majorité du monde ! Le monde t’appartient. Mais rien ne t’appartient davantage que mon cœur, chère ville, mon cœur qui t’adore, et se donne tout à toi !
 
 LE PEUPLE
 
@@ -5781,7 +5781,7 @@ CLOOTS
 
 Mordieu ! vive le citoyen Dieu ! Une fois n’est pas coutume.
 
-ÉTUDIANTS, *bras dessus bras dessous avec des filles, chantant une chanson de Vadé*
+[p. 232] ÉTUDIANTS, *bras dessus bras dessous avec des filles, chantant une chanson de Vadé*
 
 Le bonheur suprême,
 Le bien que j’aime,
@@ -5824,7 +5824,7 @@ LE PEUPLE
 
 Gonchon, l’ennemi des rois ! La terreur des aristos !
 
-LES ÉTUDIANTS
+[p. 233] LES ÉTUDIANTS
 
 Il avait si grand peur, qu’il est entré le premier. Il a fui à travers l’ennemi, les mettant tous en fuite, terrible par sa terreur.
 
@@ -5852,7 +5852,7 @@ Laisse-les rire. On ne hait pas, quand on est vainqueur. Le spectacle du vice n�
 
 *Derrière Gonchon et le groupe des Étudiants, viennent des hommes du peuple et des soldats, des fusils, des faucilles, des bannières vertes, des bannières rouge et bleu. Les combattants de la Bastille, couverts de poussière et de sang, portent des blessés. — Puis, précédée et enveloppée d’une immense acclamation, la petite Julie, debout, droite et immobile, un rameau à la main, sur la grande porte de la Bastille, que tiennent sur leurs épaules une douzaine de défenseurs de la Bastille : Suisses et Invalides. Des chaînes de fer sont à ses pieds. Devant elle marchent Hulin et Hoche, — Hulin, tête nue, cou nu, en bras de chemise, une hache sur l’épaule, — Hoche, portant à la pointe de son sabre l’acte de capitulation de la Bastille.*
 
-DESMOULINS, *au milieu des acclamations du peuple*
+[p. 234] DESMOULINS, *au milieu des acclamations du peuple*
 
 Les Dioscures ! Hoche et Hulin ! — Et la petite pucelle, qui foule de ses pieds nus le despotisme vaincu, la porte de la Bastille !
 
@@ -5892,7 +5892,7 @@ HOCHE
 
 Il n’y a plus d’ennemis.
 
-LA PETITE JULIE, *criant*
+[p. 235] LA PETITE JULIE, *criant*
 
 Grâce pour nos amis, nos amis les ennemis !
 
@@ -5938,7 +5938,7 @@ Tu es notre petite Liberté.
 
 LE PEUPLE
 
-Petite fleur, prunelle de nos yeux, notre chère petite âme, notre frêle, notre pure, notre amie Liberté !
+[p. 236] Petite fleur, prunelle de nos yeux, notre chère petite âme, notre frêle, notre pure, notre amie Liberté !
 
 *Ils tendent les bras vers elle ; ils se pressent autour d’elle. Les femmes lui envoient des baisers. Elle a les yeux fermés, mais sourit, et tend aussi les bras, et tremble.*
 
@@ -5960,7 +5960,7 @@ Ma force se réveille et prend conscience d’elle-même. La Bastille terrassée
 
 *Musique. Orchestre seul. — Le soleil couchant baigne de sa pourpre la place, la foule, les rameaux verts, et la petite Liberté.*
 
-#### HOCHE
+#### [p. 237] HOCHE
 
 Soleil, tu peux dormir, nous n’avons point perdu notre journée.
 
@@ -6000,7 +6000,7 @@ Les grands bonheurs s’achètent.
 
 Nous sommes prêts à payer.
 
-#### ROBESPIERRE, *de même*
+#### [p. 238] ROBESPIERRE, *de même*
 
 Nous paierons.
 
@@ -6018,7 +6018,7 @@ La fleur de liberté est éclose dans la prison du monde. Ton rameau vert, ô pe
 
 #### LA CONTAT, *au public*
 
-Frères, chantez avec nous ! Notre fête est votre fête. Ce n’est pas le souvenir d’une heure fugitive, ce n’est pas l’image vaine d’une action passée : c’est notre commune victoire, c’est votre délivrance ! Nous avons brisé les murailles des êtres. Les âmes ne sont plus qu’une âme. Les siècles ne sont qu’un siècle, la vaste plaine du Temps, où s’épand largement le flot libre et joyeux de l’Ame universelle. Rire, rire, amour ! Amis, aimons-nous et rions ! La Joie est avec nous. Joie d’être un avec tous, joie d’aimer avec tous, joie de souffrir avec tous ! Donnons-nous la main ! Formons des danses fraternelles ! Chante, car c’est ta fête, ô peuple de Paris !
+Frères, chantez avec nous ! Notre fête est votre fête. Ce n’est pas le souvenir d’une heure fugitive, ce n’est pas l’image vaine d’une action passée : c’est notre commune victoire, c’est votre délivrance ! Nous avons brisé [p. 239] les murailles des êtres. Les âmes ne sont plus qu’une âme. Les siècles ne sont qu’un siècle, la vaste plaine du Temps, où s’épand largement le flot libre et joyeux de l’Ame universelle. Rire, rire, amour ! Amis, aimons-nous et rions ! La Joie est avec nous. Joie d’être un avec tous, joie d’aimer avec tous, joie de souffrir avec tous ! Donnons-nous la main ! Formons des danses fraternelles ! Chante, car c’est ta fête, ô peuple de Paris !
 
 > *Air chanté dans la salle.*
 

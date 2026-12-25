@@ -72,7 +72,7 @@ chrétien véritable, et nous saurions que c'est beaucoup
 “plus fort que monseigneur l'archevêque de Paris, et
 nous saurions que ça ne se mange pas aussi facilement
 
-dans les banquets gras des vendredis redevenus saints,
+[p. 3] dans les banquets gras des vendredis redevenus saints,
 mais n'aurait pas d'ennemis plus ennemis que ceux
 de nos Français qui se réclament le plus de lui, pour
 ‘œù la critique sociale et pour la décomposition.
@@ -103,7 +103,7 @@ A part cela, ses arguments sont fort bons, et je m'en
 sers.
 Mais on ne peut pas ainsi décortiquer un homme. On
 
-n'a pas le droit de le désosser. Toute la morale et tout
+[p. 4] n'a pas le droit de le désosser. Toute la morale et tout
 le progrès des sciences naturelles va contre un tel jeu
 d'hypothèse. Le christianisme est au fond de Tolstoi.
 C'en est la charpente et la moelle. Écarteler cet homme,
@@ -128,7 +128,7 @@ le melleur, de la charité chrétienne où de la solidarité -
 À moderne, celle donc qui vaudra le mieux, sera celle
 « aussi qui vaudra le plus.
 
-. La lettre que nous publions ici pour la première fois
+. [p. 7] La lettre que nous publions ici pour la première fois
 : date d'un temps déjà ancien, où Tolstoy n'avait encore
 4 écrit aucun de ses grands ouvrages sur l'art, ou
 plutôt contre l'art, qu'il considère dans son ensemble
@@ -152,7 +152,7 @@ l'enfance, je me nourrissais d'art, surtout de musique;
 je n'aurais pu m'en passer; je puis dire que la musique
 . me semblait un aliment aussi indispensable à ma vie.
 
-que le pain. — Aussi, combien fus-je troublé, en lisant
+[p. 8] que le pain. — Aussi, combien fus-je troublé, en lisant
 chez celui que j'étais habitué à respecter et à croire,
 
 ces violentes invectives contre l'immoralité de l'art! Je.
@@ -186,7 +186,7 @@ d'hui, — bien plus encore qu'au moment où je reçus je
 cetie lettre, — pleinement d'accord avec sa pensée. Si je
 regrette que Tolstoy se soit trompé souvent dans l'appréciation de tel ou tel grand homme, comme Beethoven
 
-Es ou Wagner, qu'il a eu le tort de juger sans les connaitre, ou du moins sans les connaître suffisamment, — si
+Es [p. 9] ou Wagner, qu'il a eu le tort de juger sans les connaitre, ou du moins sans les connaître suffisamment, — si
 
 3 je regrette aussi qu'il ait jugé de l'art français d'après a une poignée de décadents ridicules de très rares
 exceptions près), — ce qui s'explique d'ailleurs par
@@ -226,7 +226,7 @@ clientèle corrompue qui paye ses pourvoyeurs de
 débauches intellectuelles, En supprimant les privilèges
 de l'art, en augmentant les difficultés de son accès, il
 
-n'est donc pas à craindre qu'on fasse souffrir davantage les vrais artistes; on n'écartera que la multitude
+[p. 10] n'est donc pas à craindre qu'on fasse souffrir davantage les vrais artistes; on n'écartera que la multitude
 des fainéants qui se font intellectuels pour s'éloigner
 du peuple, et pour éviter des travaux plus pénibles.
 Le monde n'a pas besoin, bon an mal an, des dix
@@ -257,7 +257,7 @@ vie de la terre; il n'est plus l'œuvre d'hommes vivants,
 mais de fantômes d'hommes, d'ombres d'êtres, de
 larves, nourries de mots, de couleurs de tableaux, de
 
-sons d'instruments de musique, d'extraits de sensations.— Combien de vrais artistes ont dû déjà, doivent
+[p. 11] sons d'instruments de musique, d'extraits de sensations.— Combien de vrais artistes ont dû déjà, doivent
 encore, pour ne pas vendre leur art, vivre d'un autre
 à métier intellectuel à côté de leur art! Et combien ce
 métier intellectuel est plus gênant pour l'imagination
@@ -286,7 +286,7 @@ moins de journalistes, — ce ne serait pas un grand mal,
 mais un très grand bonheur. Et même quand l'art y
 perdrait en correction, en style, en perfection technique, je ne m'en soucierais guère s'il gagnait en énergie
 
-morale et en santé. — Il y a des jours où je songe sans
+[p. 12] morale et en santé. — Il y a des jours où je songe sans
 aucune indignation à l'incendie de la bibliothèque
 d'Alexandrie. Que nous fait ce passé mort qui nous
 é écrase, et cet échafaudage de sciences, d'arts, de
@@ -296,7 +296,7 @@ vivre de manière à faire le moins de mal possible et Le
 plus de bien possible. Le premier art du monde est l'art
 de savoir éviter le mal et de produire le bien avec le
 
-Nous avons conservé scrupuleusement l'orthographe
+[p. 14] Nous avons conservé scrupuleusement l'orthographe
 de la lettre, écrite en français par Tolstoy. J'espère
 qu'on ne songera pas à sourire de quelques fautes de
 style, mais qu'on trouvera dans ces gaucheries mêmes
@@ -306,7 +306,7 @@ répondre, dans une langue étrangère, à un petit Français dans la détresse.
 que j'ai reçu cette lettre; mais j'en garde à celui qui
 l'écrivit, aussi vive qu'au premier jour, ma reconnaissance de tout cœur pour sa bonté paternelle.
 
-A monsieur Romain Rolland
+[p. 17] A monsieur Romain Rolland
 Cher frère!
 J'ai reçu votre première lettre. Elle m'a touchée
 le cœur. Je l'ai lue les larmes aux yeux. J'avais
@@ -323,7 +323,7 @@ sciences et des arts qui vous paraissent incompatibles avec le travail manuel?
 
 A ces questions j'ai répondu comme je l'ai pu
 
-dans le livre intitulé Que faire? qui, à ce qu'on
+[p. 18] dans le livre intitulé Que faire? qui, à ce qu'on
 m'a dit, a été traduit en français. Je n'ai jamais
 envisagé le travail manuel comme un principe,!
 mais comme l'application la plus simple et naturelle
@@ -353,7 +353,7 @@ servante.
 
 La formule morale la plus simple et courte, c'est
 de se faire servir par les autres aussi peu que pos
-sible, et de servir les autres autant que possible.
+[p. 19] sible, et de servir les autres autant que possible.
 D''exiger des autres le moins possible et de leur
 donner le plus possible.
 Cette formule qui donne à notre existence un sens
@@ -377,7 +377,7 @@ travail de ceux qui fontles instruments de nos labo-
 Raturé: « Et voilà l'avantage qu'a sûrement un homme
 moral... »
 
-ratoires:; le tableau que je peins, pour lequel j'ai
+[p. 20] ratoires:; le tableau que je peins, pour lequel j'ai
 besoin de ceux qui font les couleurs et la toile: —
 tous ces travaux peuvent être des choses utiles aux
 hommes, mais peuvent être aussi — comme elles le
@@ -403,7 +403,7 @@ noble de l'homme. À
 La vocation d'un prophète est une vocation haute
 et noble. Mais nous savons ce que sont les prêtres
 
-qui se croient prophètes, uniquement parce que
+[p. 21] qui se croient prophètes, uniquement parce que
 c'est leur avantage, et qu'ils ont la possibilité de se
 faire passer pour tels.
 Un prophète n'est pas celui qui reçoit l'éducation
@@ -427,7 +427,7 @@ homme qui continue à remplir son devoir: celui
 de soutenir sa vie par le travail de ses mains,
 et, malgré cela, prends sur les heures de son
 
-repos et de son sommeil pour penser et produire …
+[p. 22] repos et de son sommeil pour penser et produire …
 dans la sphère intellectuelle, fait preuve de sa vocation. Celui qui se libère du devoir moral de chaque
 homme, et, sous le prétexte de son goût pour les
 sciences et les arts, s'arrange (1) une vie de parasite,
@@ -452,7 +452,7 @@ de contester leur utilité, — et jamais ouvrier ne se
 
 (2) Raturé: « Et des gens encore plus drôles, qui croient de leur
 devoir de les défendre. »
-UNE LETTRE à mettra en tête de prouver l'utilité de son travail. Il
+UNE LETTRE [p. 23] à mettra en tête de prouver l'utilité de son travail. Il
 produit; son produit est nécessaire, et un bien pour
 les autres. On en profite et personne ne doute de
 son utilité. Et encore moins, personne ne la prouve:
@@ -481,7 +481,7 @@ Le faux rôle que jouent dans notre société les
 sciences et les arts provient de ce que les gens soi-
 (1) Raturé: « Et ils se donnent toutes les peines du monde. »
 
-disant civilisés, ayant à leur tête les savants etles
+[p. 24] disant civilisés, ayant à leur tête les savants etles
 artistes, sont une caste privilégiée comme les
 prêtres. Et cette caste a tous les défauts de toutes
 les castes. Elle a le défaut de dégrader et de
@@ -507,7 +507,7 @@ bien et du beau est impossible. (4) « Le bien en
 grand bien ».
 {#4 Raturé: « anti-scientifique et anti-artistique ».
 
-défini. » Mais ils mentent. De tout temps, l'humanité n'a pas fait autre chose dans son progrès que
+[p. 25] défini. » Mais ils mentent. De tout temps, l'humanité n'a pas fait autre chose dans son progrès que
 de définir le bien et le beau. Mais cette définition
 ne leur convient pas; elle démasque la futilité, si ce
 n'est les effets nuisibles, contraires au bien et au
@@ -534,7 +534,7 @@ certaines nations au détrimentdes autres. Si le bien
 avait été en effet le critérium de la science et des
 arts, jamais les recherches des sciences positives,
 
-complètement futiles par rapport au véritable bien
+[p. 26] complètement futiles par rapport au véritable bien
 de l'humanité, n'auraient acquis l'importance
 qu'elles ont; (1) ni surtout les produits de nos arts,
 bons pour tout au plus désennuyer les oïisifs. (2)
@@ -561,7 +561,7 @@ et les arts ne sont qu'un immense humbug, une
 (2) Raturé: « bons pour émoustiller les vieux dépravés, et.
 pour, etc. ».
 
-grande superstition dans laquelle nous tombons
+[p. 27] grande superstition dans laquelle nous tombons
 ordinairement dès que nous nous affranchissons de
 la vieille superstition de l'Église. Pour voir clair la
 route que nous devons suivre, il faut commencer
@@ -585,7 +585,7 @@ seul point.
 Si le champ du raisonnement n'est pas complètement libre, il aura beau discuter, il aura beau
 raisonner, il n'approchera pas d'un pas de la vérité.
 
-Son point fixe arrêtera tous les raisonnements et
+[p. 28] Son point fixe arrêtera tous les raisonnements et
 les faussera tous. Il y a la foi religieuse, il y a la foi
 de notre civilisation. Elles sont tout à fait analogues. Un catholique se dit: « Je puis raisonner,
 : mais pas au delà de ce que m'enseigne notre Écri- à
@@ -609,7 +609,7 @@ raisonnement. De même pour nous, les croyants de
 : la civilisation: nous sommes pleinement convain-
 Raturé: « qu'une seule vérité ».
 
-cus qu'il n'existe qu'une seule vraie civilisation, —
+[p. 29] cus qu'il n'existe qu'une seule vraie civilisation, —
 la nôtre (1); et il nous est presque impossible de
 
 voir le manque de logique de tous nos raisonnements, qui ne tendent qu'à prouver que de tous les

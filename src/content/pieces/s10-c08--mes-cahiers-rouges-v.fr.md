@@ -48,7 +48,7 @@ s'abonnait rétrospectivement à la sixième série le recevait, par le fait mê
 série; nous l'envoyons contre un mandat de cinq francs
 a toute personne qui nous en fait la demande.
 
-DU MÊME AUTEUR
+[p. 149] DU MÊME AUTEUR
 
 À aux Cahiers de la Quinzaine
 ï Le présent petit index donne automatiquement pour tout volume et pour tout
@@ -78,7 +78,7 @@ sur la mort des otages, — 24 et 26 mai 1891 (IX-11, mardi
 le « Père Duchèêne — mars-avril-mai 1871 (IX-12, mardi
 — — mes cahiers rouges, — IV. — quelques-uns de la
 
-V. — par la ville révoltée
+V. [p. 157] — par la ville révoltée
 
 Boulevard Saint-Michel. Après minuit. Le tocsin
 sonne à Saint-Séverin. Des groupes défilent silencieux,
@@ -103,7 +103,7 @@ Des gardes se sont abrités, pour dormir, dans les
 casemates. L'interrogation est partout la même. A
 
 par la ville révoltée
-quelle heure vont-ils entrer? Et nous écoutons. Nous
+[p. 158] quelle heure vont-ils entrer? Et nous écoutons. Nous
 tendons nos oreilles.
 Sonnerie lointaine de clairon…. Serait-ce déjà le
 signal? Autre sonnerie plus rapprochée. Plus de doute.
@@ -133,7 +133,7 @@ fait planter un drapeau noir. Il nous dit que partout,
 dans les rues qu'il vient de traverser, les boutiques
 sont fermées. Partout le signe du deuil de la ville profanée. Pas de journaux.
 
-Je sors avec un ami du Vengeur de Pyat, Henri Bel-
+[p. 159] Je sors avec un ami du Vengeur de Pyat, Henri Bel-
 
 , lenger. Machinalement, nous longeons les quais. Nous;
 
@@ -180,7 +180,7 @@ d'uniforme.
 — Il faut ôter ça!
 
 par la ville révoltée
-J'ai gardé, par habitude, mon ceinturon, un bean -
+[p. 160] J'ai gardé, par habitude, mon ceinturon, un bean -
 ceinturon d'officier, dont la plaque au coq gaulois brille
 au bas de mon gilet.
 J'enlève le ceinturon que je jette sur les pavés. (ARE
@@ -211,7 +211,7 @@ qui traînent en ferraille sur le pavé. Voici un groupe
 d'une cinquantaine d'hommes marchant au pas,
 commandés par un officier. Leurs coiffures sont couronnées de feuiliages arrachés aux arbres des quinconces des Champs-Élysées. Nous les suivons des
 yeux. La grille du jardin s'ouvre. Ils vont visiter, nous
-le sûmes plus tard, les galeries du Louvre, les Tuileries, qui ne garderont pas longtemps — châtiment;
+le sûmes plus tard, les galeries du Louvre, les [p. 161] Tuileries, qui ne garderont pas longtemps — châtiment;
 mérité — les traces des pas des vainqueurs.
 
 Près de la fontaine, un officier à casquette plate cara-
@@ -243,7 +243,7 @@ ont vaincus. La légende court, depuis les premières
 batailles, que, tandis que nos artilleurs faisaient rage,
 
 par la ville révoltée HAE
-les soldats prussiens mangeaient tranquillement la:
+[p. 162] les soldats prussiens mangeaient tranquillement la:
 soupe derrière leurs batteries. Nos projectiles ne les;
 atteignaient pas. Aussi, ce qu'on les regarde, ces
 canons! Les chevaux sont liés aux arbres. Souvenir des
@@ -272,7 +272,7 @@ surmonté de l'aigle orgueilleuse, se recourbe en arrière,
 cachant la nuque du cavalier. La face moustachue est
 comme sculptée dans le marbre. On dirait quelque
 
-vision des temps antiques, une spirale détachée de la
+[p. 163] vision des temps antiques, une spirale détachée de la
 colonne
 
 Les cuirassiers blancs passent silencieux, impassibles, avec un bruissement de fer. Au milieu d'eux
@@ -329,7 +329,7 @@ venons de l'armée du Nord. La nuit de mercredi à jeudi,
 dans la boue, déjà harassés de fatigue et de faim. Hier,
 seulement, on nous a donné de la paille.
 
-Mais l'officier s'est approché.
+[p. 165] Mais l'officier s'est approché.
 ; Le soldat se tait et continue sa promenade solitaire.
 
 Il repasse bientôt devant nous. Et, entre ses dents,
@@ -376,7 +376,7 @@ qui sont attaquées?
 Mais, avant que j'aie eu le temps de faire la moindre
 
 par la ville révoltée NUR
-réflexion, voilà que le rappel bat. Et aussi la générale.
+[p. 166] réflexion, voilà que le rappel bat. Et aussi la générale.
 Les rues désertes s'emplissent d'une foule agitée, à
 peine sortie du sommeil. Ici un garde enfile rapidement
 sa capote. Là un officier boucle son ceinturon.
@@ -416,7 +416,7 @@ Duclhiéne! Nous allons reparaître ce soir. (1) Cette
 temps que le Cri du Peuple (Vallès), le Vengeur (Félix Pyat), la
 Bouche de Fer (Paschal Grousset), et la Caricature (Pilotell).
 
-fois, mon vieux, ça y est! Boucle ton ceinturon et courons à la victoire!
+[p. 167] fois, mon vieux, ça y est! Boucle ton ceinturon et courons à la victoire!
 En un clin d'œil, l'ami a enfilé son pantalon, boutonné
 ) sa vareuse, coiffé son képi. Nous sommes dans la rue,
 si affairés tous deux, que j'oublie totalement de lui
@@ -445,7 +445,7 @@ torrent.
 
 par la ville révoltée
 
-— Les gendarmes! Les gendarmes! A bas les
+[p. 168] — Les gendarmes! Les gendarmes! A bas les
 
 Derrière ce troupeau fuyant, nous voyons surgir les
 képis bleus à bande blanche des gendarmes et étin- Pris
@@ -486,7 +486,7 @@ Et les canons — nos canons — passent et disparaissent. Ce sont des pièces d
 celles que nous avons payées de nos deniers pendant
 le siège. Tout le monde a payé des canons en ces
 
-jours d'ardent patriotisme. Les notaires ont donné
+[p. 169] jours d'ardent patriotisme. Les notaires ont donné
 leur canon à la patrie, et, je crois bien, les huissiers
 eux-mêmes ont souscrit. Les voilà aujourd'hui, ces glorieuses pièces, qui s'en vont tristement, chacune sous
 la conduite d'un piquet de gendarmes, à la fourrière
@@ -521,7 +521,7 @@ quand nous arrivons rue Duperré. Par-dessus les têtes,
 nous voyons se détacher, sur toute la largeur de la
 
 par la ville révoltée LCR
-place, les uniformes bleus des chasseurs. Mais n'allonsnous pas trouver un poste d'observation?
+[p. 170] place, les uniformes bleus des chasseurs. Mais n'allonsnous pas trouver un poste d'observation?
 
 — Eh! parbleu! dit Gill, un ami a son atelier au
 quatrième. Nous allons être là aux premières loges.
@@ -580,7 +580,7 @@ vidaient leurs verres, l'œil vainqueur, le front haut et,
 voisin, la face illuminée, les yeux pleins de larmes, ah!
 mon vieux, vois-tu. C'est aujourd'hui le plus beau jour « de ma vie!
 
-Survivants d'Austerlitz
+[p. 172] Survivants d'Austerlitz
 
 Mardi 16 mai 1871. Nous avons déjeuné, Vermersch
 et moi, à côté du journal, chez un petit marchand de
@@ -607,7 +607,7 @@ Courbet nous accoste.
 
 — Tu viens place Vendôme, lui dit Vermersch?
 
-Courbet ne répond pas. Il nous semble qu'une certaine
+[p. 173] Courbet ne répond pas. Il nous semble qu'une certaine
 inquiétude assombrit son visage. Brusquement, il sort
 de sa poche une liasse de papiers de tous formats et
 de toutes couleurs. Il nous entraîne vers un coin isolé
@@ -648,7 +648,7 @@ des « survivants de Sainte-Hélène qui jurent de
 
 7 par la ville révoltée HAN
 
-venger le vainqueur d'Austerlitz sur la peau du pauvre
+[p. 174] venger le vainqueur d'Austerlitz sur la peau du pauvre
 grand artiste.
 
 Nous rassurons de notre mieux Courbet.!
@@ -689,7 +689,7 @@ l'autre.
 De la colonne elle-même, de Napoléon, de la Grande
 Armée, d'Austerlitz, rien.
 
-Les boutiques sont fermées. Collées sur les carreaux, A
+[p. 175] Les boutiques sont fermées. Collées sur les carreaux, A
 de longues bandes de papier en croix, pour amortir les
 vibrations.
 Enfin, nous arrivons à la barricade qui ferme la
@@ -720,7 +720,7 @@ Invasion et Commune, d'Armand Dayot, page
 Louvre, où il a été transporté en 1907.
 
 pañ\la' ville répoltée "0471
-sarcle une belle fille, avec un ciel très bas et un bouquet ne à
+[p. 176] sarcle une belle fille, avec un ciel très bas et un bouquet ne à
 A d'arbres.
 
 porterai, disais-je en riant Protot, qui présidait la
@@ -759,7 +759,7 @@ nuage blanc s'échappe.
 
 Ça va — bien. On peut tirer.
 
-Il est trois heures et demie.
+[p. 177] Il est trois heures et demie.
 
 On tire.
 
@@ -806,7 +806,7 @@ les spectacles du ciel. La lunette était restée là pendant le siège
 et pendant la Comraune,
 
 par la ville répoltée AVIS
-Devant mes yeux passe subitement comme le batte-
+[p. 178] Devant mes yeux passe subitement comme le batte-
 . ment d'âile d'un oiseau gigantesque. Un zigzag
 monstrueux... Ah! je ne l'oublierai jamais, cette ombre
 colossale qui traversa ma prunelle!.…
@@ -876,7 +876,7 @@ recherches, qui se changeait rapidement en peloton
 d'exécution, mît la main sur pareil document! Le propriétaire du bronze dénonciateur eût payé cher son
 amour des souvenirs.
 
-Le musée Carnavalet possède dans ses vitrines un tu
+[p. 180] Le musée Carnavalet possède dans ses vitrines un tu
 tout petit morceau du monument brisé le 16 mai. Je
 connais deux autres échantillons, dont l'un est une
 tête de soldat arrachée aux frises. L'aut:e, plus considérable, est l'un des quatre énormes boulons qui vis
@@ -902,7 +902,7 @@ morceaux me sert de presse-papier.
 Châtillon (4 avril). Condamné à la déportation. Commué en bannissement. Né en 1830. Mort en 1905. — Son frère Reclus (Elie), auteur
 des Primitifs, nommé par la Commune directeur de la Bibliothèque nationale (30 avril). Né en 1827. Mort en 1904.
 
-grand artiste, que poursuivent à Paris des haines
+[p. 181] grand artiste, que poursuivent à Paris des haines
 féroces. —
 Ohé! déboulonneur! lui crie Slom dès que nous
 eûmes passé la porte du jardin de la petite maison de
@@ -929,7 +929,7 @@ de bronze? On nous avait tant vanté les douze cents
 1.1
 
 par la ville révoltée SE
-canons d'Austerlitz! Ah bien oui! tout en bronze! Vous …
+[p. 182] canons d'Austerlitz! Ah bien oui! tout en bronze! Vous …
 l'avez bien vue, quand elle a été par terre. Il n'y en
 avait pas l'épaisseur d'un ongle. A tel point que les nez
 des grenadiers laissaient percer la pierre. Douze cents
@@ -958,7 +958,7 @@ les seuls échafaudages, mon chiffre était déjà dépassé.
 Je les quittai, et je retournai raconter cela au ministre.
 Aujourd'hui c'est fini.
 
-la nuit du 3 avril
+[p. 185] la nuit du 3 avril
 
 Paris ne reverra jamais l'extraordinaire spectacle de
 première bataille. Ceux qui n'avaient point alors l'âge
@@ -983,7 +983,7 @@ rangs s'agiter.
 — En avant! En avant! :
 
 par la pille répoltée FAN
-Depuis la fin de la guerre étrangère, la grande place
+[p. 186] Depuis la fin de la guerre étrangère, la grande place
 n'avait point changé d'aspect. Les statues des villes
 françaises avaient gardé leurs longs voiles de deuil.
 Strasbourg avait été fleurie de drapeaux rouges et
@@ -1010,7 +1010,7 @@ notre marche ne fut qu'une longue ovation.
 Les tonnantes acclamations, les éclatants cris de
 triomphe!
 
-Ils sonnent encore à mes oreilles.
+[p. 187] Ils sonnent encore à mes oreilles.
 
 Quand nous arrivämes à la Madeleine, la nuit tombait, vaguement éclairée et par les pâles clartés
 des réverbères, à peine alimentés par un gaz parcimonieusement distribué.
@@ -1050,7 +1050,7 @@ grimpent, avec des senteurs embaumées, le chèvrefeuille et la pervenche...
 Et s'interrompant brusquement pour interpeller, avec
 
 par la ville révoltée Dal
-un joyeux éclat de rire, les fédérés qui passent,:
+[p. 188] un joyeux éclat de rire, les fédérés qui passent,:
 drapeau déployé : —
 Eh! bonne chance, camarades! Vous trouverez la
 place chaude.
@@ -1085,7 +1085,7 @@ des compas.
 À côté d'eux, de tout jeunes gens, presque des
 gamins. Souvent leurs fils. Tout le monde en est, de la
 
-Commune! Si l'on pouvait, aujourd'hui que le sang
+[p. 189] Commune! Si l'on pouvait, aujourd'hui que le sang
 : s'est envolé à travers le gazon, découvrir les squares,
 À les jardins, creuser les coins isolés où se multiplièrent
 les exécutions, c'est par milliers et par milliers quelon
@@ -1114,7 +1114,7 @@ barricade, l''envoya avec un juron aux Versaillais.
 — Vous êtes donc si voisins que cela”?
 
 par la ville répoltée
-— Si voisins. Mais à une cinquantaine de pas. Avec
+[p. 190] — Si voisins. Mais à une cinquantaine de pas. Avec
 de la bonne volonté, nous pourrions, dans les moments
 de tranquillité, tailler ensemble quelques bavettes…
 — Tu es resté longtemps rue Perronet?
@@ -1136,7 +1136,7 @@ la tête au-dessus des créneaux. Sitôt vu, sitôt tué. Je
 n'avais pas eu le temps de lui crier gare, qu'il tombait,
 le front percé...
 
-l'Hercule
+[p. 191] l'Hercule
 
 Avril. Nous avons, à l'Imprimerie Vallée de la rue du
 Croissant (aujourd'hui l'Imprimerie de la Presse), pour
@@ -1162,7 +1162,7 @@ Drapeau déployé, un petit tour d'abord à l'Hôtel de
 
 par la ville révoltée
 
-Ville, histoire de saluer la Commune, avant d'aller se
+[p. 192] Ville, histoire de saluer la Commune, avant d'aller se
 battre.
 
 Puis, leste aux avant-postes.
@@ -1206,7 +1206,7 @@ en démolir.
 
 Un soir, nous ne voyons pas l'Hercule devant sa
 
-casse. C'est son tour. Il est parti le matin avec son
+[p. 193] casse. C'est son tour. Il est parti le matin avec son
 bataillon pour la barricade de la rue Perronet, à
 Neuilly.
 Huit ou dix jours se passent. Ceux qui sont partis
@@ -1245,7 +1245,7 @@ Il prend la parole, pendant qu'assis à ma table, je
 parcours les feuilles du matin que vient de m'apporter
 mon planton.
 
-pen la ble roles
+[p. 194] pen la ble roles
 Au rez-de-chaussée de ma maison est install dans per
 se une boutique — je la regarde et la salue comme une Et
 vieille amie d'autrefois, cette boutique, quand je passe
@@ -1275,7 +1275,7 @@ apportons…
 Celui qui porte le paquet l'a déposé devant moi. Il à
 dénoue lentement les cornes du foulard, qui s'étale, et
 
-va laisse voir, à mes yeux étonnés, deux gentils bronzes,
+va [p. 195] laisse voir, à mes yeux étonnés, deux gentils bronzes,
 montés sur colonnettes de porphyre ‘rouge et noir.
 Voltaire et Jean-Jacques. Deux petites merveilies bien;
 connues du dix-huitième siècle.
@@ -1302,7 +1302,7 @@ Ab! ils s'en foutaient, du bien d'autrui... Ils en revenaient toujours là:
 — Est-ce que nous ne risquons pas tous les jours
 notre peau?
 Je n'avais pas, moi-même, le courage d'insister….
-Entre ceux qui nous tiraient dessus, ceux qui applaupar la ville révoltée -
+Entre ceux qui nous tiraient dessus, ceux qui applaupar la ville révoltée [p. 196] -
 dissaient, à Versailles, aux infamies des belles dames
 à ombrelles, et les braves lascars dont j'avais deux
 échantillons devant moi, — mon choix était fait.
@@ -1366,7 +1366,7 @@ aussi, à Issy. Nous y sommes restés presque tous.
 sous la Commune. Frère du député de Paris, Léonce Levraud.
 
 à par la ville révoltée
-Lorsque je suis arrivé, après maints dangers, de l'autre
+[p. 198] Lorsque je suis arrivé, après maints dangers, de l'autre
 côté du mur qui clôt le parc, j'entendais encore les cris
 de ceux qu'on fusillait... Mais il n'y avait plus moyen
 de retourner en arrière. Les Versaillais nous canardaïent
@@ -1403,7 +1403,7 @@ soir par sa garnison. Le délégué à la guerre: Rossel. »
 Le même jour, Rossel, démissionnaire, était remplacé par
 Delescluze.
 
-4 des feuillages et des fleurs. Une vraie chasse, sans un
+4 [p. 199] des feuillages et des fleurs. Une vraie chasse, sans un
 cri, sans une parole, Un temps de silence, puis une détonation partant d'un buisson, d'un rayon de soleil qui
 coupait la muraille, d'une lucarne dont on avait oublié:
 de repérer la position. Un homme tombait. Une guerre
@@ -1431,7 +1431,7 @@ croyions invincibles…
 
 par la ville révoltée
 
-— Oui, mais les bombes! qu'est-ce que vous vouliez
+[p. 200] — Oui, mais les bombes! qu'est-ce que vous vouliez
 que nous foutions contre la dynamite! crie notre
 fédéré. —
 
@@ -1463,7 +1463,7 @@ la nuit était venue — on les fusilla…
 
 Nous restions immobiles, terrifiés.
 
-Cette chasse à l'homme au couvent d'Issy, de corridor en corridor, de salle en salle, de chambre en
+Cette chasse à l'homme au couvent d'Issy, de [p. 201] corridor en corridor, de salle en salle, de chambre en
 chambre, cette tuerie à coups de fusil, de crosse ou de
 baïonnette, fut certainement l'une des plus effroyables
 scènes de cette guerre de deux mois.
@@ -1473,7 +1473,7 @@ Un autre témoin, un Versaillais, celui-là, me racontait plus tard, qu'en moins
 Longtemps après, une odeur infecte sortait des caves,
 où les morts étaient restés étendus.;
 
-Quand l'épouvantable nouvelle du massacre d'Issy
+[p. 202] Quand l'épouvantable nouvelle du massacre d'Issy
 arriva à Paris, apportée par les survivants, les plus
 vaillants commencèrent à désespérer. Depuis quatre
 jours déjà, l'inquiétude envahissait les cœurs les mieux
@@ -1498,7 +1498,7 @@ ressource restait, les catacombes. C'est par les catacombes que l'on décida d'o
 — Oui, par la poterne d'une des courtines, nous
 descendimes dans une galerie souterraine communiquant avec les carrières, dont l'entrée se trouvait sur
 
-; la route de Paris à Châtillon. Mais nous n'arrivâmes
+; [p. 203] la route de Paris à Châtillon. Mais nous n'arrivâmes
 pas tous jusque-là. Je fus de ceux qui s'égarèrent dans:
 le dédale des galeries.
 
@@ -1539,7 +1539,7 @@ lon se distribua... Nous emportions quelques vivres.
 À peine au fond du puits, nous entendimes des cris.
 
 par la ville répoltée
-C'étaient les Versaillais qui envahissaient le fort... Nous
+[p. 204] C'étaient les Versaillais qui envahissaient le fort... Nous
 étions bien deux cents dans le groupe dont je faisais
 partie. Par où nous diriger? Un de nous, qui avait
 travaillé dans les carrières, nous dit qu'il y avait au
@@ -1568,7 +1568,7 @@ toujours les visages qu'elle éclairait, sinistres, abattus.
 Nous nous trouvions dans un carrefour auquel aboutissaient une dizaine de galeries. Autant de portes noires.
 Laquelle prendre? Nous restions là, adossés aux parois
 
-silencieux. Peu à peu une invincible fatigue nous
+[p. 205] silencieux. Peu à peu une invincible fatigue nous
 saisit, et nous nous laissâmes l'un après l'autre glisser
 sur le sol...
 
@@ -1593,7 +1593,7 @@ la revue de la 14° légion. Et, ce qu'on nous fêtait,
 quand nous racontions aux camarades comment nous
 avions échappé à la plus affreuse des morts!
 
-a. deux témoignages
+a. [p. 206] deux témoignages
 
 Quelqu'un causait à Versailles avec des soldats.
 1” — D'où venez-vous? EN Se
@@ -1614,7 +1614,7 @@ LE (1) Indépendance Belge. Correspondance de Versailles du a
 Ta (2) Indépendance Belge. Correspondance du 31 mai 1871. Le mot
 a été attribué au général Le alors ministre de la Guerres A
 
-les beaux brigands!
+[p. 207] les beaux brigands!
 C'était en chantant qu'ils partaient au combat. Ils en
 revenaient également joyeux, prêts à retourner à la
 - mort, l'âme pleine d'allégresse et de foi.
@@ -1643,7 +1643,7 @@ Et ils s'en vont joyeux, allumés au cœur de cette
 flamme qui fait les héros.
 
 par la ville révoltée:
-enfants de la Commune
+[p. 208] enfants de la Commune
 
 Je ne sais plus quelle visite m'a conduit à l'Hôtel de
 Ville dans les dernières heures de l'après-midi.
@@ -1674,7 +1674,7 @@ Dans la matinée du jeudi 25 mai, dans cette salle
 basse du Luxembourg où je passai devant le dur regard de l'officier de gendarmerie qui présidait la cour
 martiale, je vis, accroupis dans des coins, les joues
 
-creusées de larmes, trois enfants que pérsonne n'accompagnait. Des orphelins? Les mêmes, peut-être, que
+[p. 209] creusées de larmes, trois enfants que pérsonne n'accompagnait. Des orphelins? Les mêmes, peut-être, que
 
 j'avais vus, les bras pleins de fleurs et la bouche pleine
 
@@ -1686,7 +1686,7 @@ porte de la présidence du Sénat, les fenêtres aux barreaux rouillés de la sa
 
 ce que sont devenus ces trois pauvres petits prisonniers.…
 
-de la Monnaie au Onzième
+[p. 213] de la Monnaie au Onzième
 
 Mai. — Je ne sais ce qui n'a conduit sur le quai.
 
@@ -1718,7 +1718,7 @@ lendemain, les Versaillais étaient dans Paris.
 par la Commune directeur de la Monnaie. Plus lard, député de
 
 par la ville révoltée
-Le mercredi matin, en pleine bataille, quand les
+[p. 214] Le mercredi matin, en pleine bataille, quand les
 coups de feu éclataient déjà dans le voisinage, par la
 porte de la rue Guénégaud, deux fourgons sortaient,
 : chargés de pièces, exactement pour 153.000 francs.
@@ -1752,7 +1752,7 @@ Simplement parce que, par ordre supérieur, elles ont
 (1) Ce modèle de la pièce de cinq francs frappée par la Commune
 a été reproduit dans lalbum Guerre, l'Invasion, La Commune,
 
-qui étaient restées en stock à la Monnaie ont été rejetées au creuset. Les grosses maisons de banque ont
+[p. 215] qui étaient restées en stock à la Monnaie ont été rejetées au creuset. Les grosses maisons de banque ont
 soigneusement écarté celles qu'elles recevaient. La;
 direction des finances les a échangées contre des pièces mise
 moins subversives. Ce n'est que par le plus grandetle
@@ -1779,7 +1779,7 @@ changer au type de 1848. C'est ainsi que Dieu continua
 La Monnaie était devenue, en peu de jours, le réceptacle de tout ce que les ministères, administrations,
 
 par la ville révoltée me
-monuments, possédaient de métaux précieux, sous
+[p. 216] monuments, possédaient de métaux précieux, sous
 forme d'ustensiles ou d'œuvres d'art de valeur douteuse.
 
 Certains ministères (1) envoyèrent de la vaisselle aux
@@ -1813,7 +1813,7 @@ apostrophe joyeuse.
 déjeuner avec Protot, il m'est arrivé, à maintes reprises, de me
 servir de couverts d'argent aux armes fleurdelysées.
 
-— À toi, ma vieille Brigitte!
+[p. 217] — À toi, ma vieille Brigitte!
 
 — Mon vieux Nis (saint Denis), tu vas passer un fichu
 quart d'heure.
@@ -1840,7 +1840,7 @@ Qu'est-il advenu du morceau du tibia de saint Joseph”?
 
 Camélinat, qui m'a conté l'histoire, n'a pu me le dire.
 
-Fin avril. — Les journaux sont pleins de récits extra- À
+[p. 218] Fin avril. — Les journaux sont pleins de récits extra- À
 ordinaires. On a fait d'horribles découvertes dans
 l'église Saint-Laurent. En fouillant la crypte, on a mis À
 au jour des squelettes. D'abord un. Puis, tout un tas.;
@@ -1863,7 +1863,7 @@ du Croissant, en 1891.
 En tête, un dessin sur bois, signé des initiales A. L.,
 Auguste Lançon, le peintre connu, mort il y a une vingtaine d'années. Les amateurs se sont disputé ses eauxfortes. Lançon faisait partie du comité de la Fédération
 
-des Artistes, dont était aussi le sculpteur Dalou, l'auteur du Triomphe de la République de la place du
+[p. 219] des Artistes, dont était aussi le sculpteur Dalou, l'auteur du Triomphe de la République de la place du
 Trône.
 Ah! ce placard! Faut-il en donner un tout petit Me
 extrait ?
@@ -1895,7 +1895,7 @@ souterrains de l'église.
 Entrons.
 
 DU 0 par Woile ro,
-Pas de squelettes au dehors, ni dans les nefs. Il faut
+[p. 220] Pas de squelettes au dehors, ni dans les nefs. Il faut
 descendre dans la crypte.
 Sur la terre fraichement remuée, rougeâtre, des sque
 |. lettes en morceaux. Un ou deux complets. Les autres
@@ -1926,7 +1926,7 @@ disait dans le quartier que les curés y cachaïent des a
 armes. Le capitaine ne trouva rien.
 Huit jours après, nouvelle perquisition. Cette fois plus à
 
-à sérieuse. L'église est cernée. Deux commissaires de po-
+[p. 221] à sérieuse. L'église est cernée. Deux commissaires de po-
 Se lice. Celui du quartier du Temple, nommé Blond. Celui
 du quartier de Saint-Laurent, Vinchon. Le juge d'in-
 
@@ -1979,7 +1979,7 @@ examiner les ossements. Le rapporteur de commission,
 Tardieu, déclara, en son nom.et au nom de ses collègues, qu'ils
 remontaient au moins à cent cinquante ans.
 
-par la ville révoltée A
+par la ville révoltée [p. 222] A
 À son entrée dans l'église, il vit différents souterrains Se:
 ouverts, et grand fut son étonnement quand il aperçut un
 espace de plus de vingt mètres cubes remplis d'ossements
@@ -2010,7 +2010,7 @@ Versailles, commandé par le capitaine Séran, fit irruption, les défenseurs s'
 dans le faubourg Saint-Martin. Mais, là, ils se trouvèrent
 encore en face des soldats. Ils avaient à peine fait quelques pas, qu'ils tombaïent fusillés à bout portant.
 
-AU CLUB SÉVERIN
+[p. 223] AU CLUB SÉVERIN
 
 Mai. — Un soir. Dix heures. J'erre dans le Quartier,
 à la recherche de quelqu'un ou de quelque chose qui
@@ -2034,7 +2034,7 @@ la nation tout entière, je ne rentrerai dans Paris que mort ou
 victorieux. »
 
 Le par la ville révoltée TENTE
-fois un peu éméchés, ce géant et ce pygmée font la joie
+[p. 224] fois un peu éméchés, ce géant et ce pygmée font la joie
 du boulevard Michel. AN
 
 Très brave du reste, le Général. Bon camarade.
@@ -2079,7 +2079,7 @@ qui va nous arriver? La déportation? L'exil, tout au
 moins 2... Ah! c'est gai! Sale Commune, va... Quelqu'un
 qui revient de Versailles est venu me voir tout à l'heure,:
 
-chez Laveur. Il m'a dit que, dans huit jours — tu entends,
+[p. 225] chez Laveur. Il m'a dit que, dans huit jours — tu entends,
 huit jours — l'armée sera entrée. Ah! oui, c'est du
 propre... —
 
@@ -2120,7 +2120,7 @@ L'église est noire, Au milieu de la nef centrale, une
 tache de lumière. La chaire et le banc d'œuvre. Des
 
 : par la ville révoltée RAS
-lampés à pétrole accrochées aux piliers. Les bas-côtés,
+[p. 226] lampés à pétrole accrochées aux piliers. Les bas-côtés,
 le chœur, l'abside, tout cela dans l'obscurité. Enfonçonsnous dans le noir. Comme cela, nous verrons plus à. à
 l'aise. Et personne ne nous verra. Nous ne courrons
 pas le risque d'être abordés, d'être — qui sait? —
@@ -2148,7 +2148,7 @@ Dans la nef, une centaine d'auditeurs. Pas plus. Une
 douzaine de femmes. Les hommes en fédérés. Quelquesuns fument. Les femmes en caracos. Adossés à un pilier,
 deux gardes assis devant une chaise vide, sur laquelle
 
-à ils viennent de poser un litre, un verre et une miche de
+[p. 227] à ils viennent de poser un litre, un verre et une miche de
 
 ù pain. Ils mangent et, à tour de rôle, boivent. En silence.
 
@@ -2197,7 +2197,7 @@ Et les cent bouches s'ouvrent: Sous les voûtes de la
 vieille église, le chant gronde...
 
 par la ville répoltée
-— Eh bien! dis-je à Gill, nous n'avons pas perdu
+[p. 228] — Eh bien! dis-je à Gill, nous n'avons pas perdu
 notre soirée.
 La Marseillaise s'éteint. Les assistants s'en vont.
 Il ne reste bientôt plus, dans la nef, que deux ou trois
@@ -2213,7 +2213,7 @@ Quand le jour aura paru, le sacristain balayera la nef,
 poussera au tas les croûtes de pain, les peaux de saucisson et les culots de pipe. Et le prêtre dira, comme
 en des temps moins sombres, sa messe coutumière..
 
-Mai. — Nous avons bouquiné tout le matin sur les
+[p. 229] Mai. — Nous avons bouquiné tout le matin sur les
 quais, Vermersch et moi.
 
 Nous entrons au café d'Orsay pour y déjeuner.
@@ -2243,7 +2243,7 @@ impérieuse, au garçon qui est à l'autre bout de la salle:
 Régère tend l'épée, puis, le képi galonné.
 
 par la ville révoltée see
-Vermersch me pousse du coude. Et, entre ses
+[p. 230] Vermersch me pousse du coude. Et, entre ses
 — est magnifique.
 Vermersch, retenu aux avant-postes pendant les mois;
 du siège — il était aide-chirurgien aux ambulances de
@@ -2273,7 +2273,7 @@ Le tambour, c'était Régère.
 l'oreille. Je veux voir de quelle façon guerrière il
 recevoir son épée » des mains de l'officieux.
 
-Ils ont fini. Le garçon distribue les képis et les
+[p. 231] Ils ont fini. Le garçon distribue les képis et les
 sabres.
 
 Régère, sanglé, attend.
@@ -2285,7 +2285,7 @@ raccrocha son sabre au crochet de son ceinturon de:
 la façon la plus martiale, tout comme s'il n'avait jamais
 fait autre chose de sa vie.
 
-CONCERT AUX TUILERIES
+[p. 232] CONCERT AUX TUILERIES
 
 à Mai. — Dix heures du soir. Jardin réservé des Tu ES
 _léries, qu'on appelait toujours le Jardin du Petit Prme à
@@ -2309,7 +2309,7 @@ longue. Des verres à la centaine, des bouteilles, des …
 canettes pleines de bière blonde, des montagnes de
 Ê brioches, des biscuits en paquets. Personne n'a, pour
 
-le moment, le droit de s'approcher de la table. :
+[p. 233] le moment, le droit de s'approcher de la table. :
 
 buffet pour l'entr'acte. ES
 Un escalier au fond. Au bas, deux lions de marbre,:
@@ -2338,7 +2338,7 @@ le képi à la main, avec une grosse dame d'allure bourgeoïse, qui s'évente av
 Bourdonnement d'impatience. Là-haut, dans la galerie
 qui court autour de la coupole, un homme, l'écharpe
 
-rouge en sautoir, se penche vers l'assistance. Il remue
+[p. 234] rouge en sautoir, se penche vers l'assistance. Il remue
 les bras. Il parle. On n'entend rien
 Le rideau se lève. Silence.
 Sur la scène est apparue une forte femme. Peplum
@@ -2368,7 +2368,7 @@ se vont vers la Bordas. Tous les cœurs battent, sûrement,
 déclaration de guerre, elle chanta avec grand succès La Marseillaise.
 “4 à la Scala. Née en 1841 à Monteux (Vaucluse). Morte vers 1896.:
 
-Je n'oublierai jamais cette apparition. Sur le blanc
+[p. 235] Je n'oublierai jamais cette apparition. Sur le blanc
 4 peplum, comme une large tache de sang, le rouge du
 drapeau frangé d'or. La chevelure étalée sur les épaules
 nues, la poitrine large, le bras solide et musclé, la
@@ -2401,7 +2401,7 @@ s'effondrer dans le plus effroyable des incendies!
 
 MER NE par la pierre EN
 
-bars Tiens, c'est vous? DAT Aou DE
+bars [p. 236] Tiens, c'est vous? DAT Aou DE
 Si nous allions respirer, tout de même... VERTE
 Se Une petite porte. Un escalier étroit qui grimpe dans
 le noir. Lissagaray me conduit. L'escalier mène, paraït:il, PRE
@@ -2431,7 +2431,7 @@ Le Quelqu'un m'a raconté que, dans cette nuit sinistre
 Rigault sortait de Sainte-Pélagie, où il avait fait
 fusiller Gustave Chaudey.
 
-L'appartement, un cinquième, avait un balcon. Rigault
+[p. 237] L'appartement, un cinquième, avait un balcon. Rigault
 se mit au balcon. Appuyé sur la balustrade, il contemplait le terrifiant spectacle, les gigantesques panaches
 de flammes, les tourbillons de fumée, semés de trous
 
@@ -2444,7 +2444,7 @@ flammes.
 
 Il était exactement une heure un quart après minuit.
 
-sous l'Odéon
+[p. 241] sous l'Odéon
 
 Mercredi 24 mai. — Dix heures. On se bat à la Croix- -
 Rouge et rue Vavin. Le Luxembourg va être pris. Je
@@ -2469,7 +2469,7 @@ qu'ils vont déposer, sans mot dire, avant d'abandonner
 
 par la ville révoltée:
 
-la galerie, sur la table de la marchande, la femme du
+[p. 242] la galerie, sur la table de la marchande, la femme du
 libraire.
 
 Je jette un regard rapide sur la ligne des chaises.
@@ -2509,7 +2509,7 @@ un pavé, citoyen
 Onze heures. Je suis allé voir mon vieil ami PagetLupicin à l'Hôtel-Dieu. Me voici, au retour, place
 Michel.
 
-Allons, citoyen, votre pavé... à
+[p. 243] Allons, citoyen, votre pavé... à
 C'est une belle fille brune, en caraco noir et jupe rose AXES
 d'indienne, qui n''interpelle. Se
 En grande hâte, on achève la barricade qui défend
@@ -2548,7 +2548,7 @@ _qui leur donnait asile: l'Académie de la rue Saint-
 
 Jacques, à quelques pas de la rue Soufllot. Adossés aux
 
-tonneaux de décoctions alcooliques qui garpissaient le
+[p. 244] tonneaux de décoctions alcooliques qui garpissaient le
 pourtour de la salle, nous écoutions les discussions
 étranges et animées des pauvres bougres. Politique, RS.
 art, littérature! Parmi eux, un petit homme à l'œil fou,
@@ -2577,7 +2577,7 @@ près, là sur le quai, au coin de la rue de Savoiïe, chez À
 Lapeyrouse, c'est le restaurant où il m'arrive de
 temps à autre de déjeuner. Rigault y vient, avec des
 
-2 amis de la préfecture. Levraud, Sornet, Giffault,
+2 [p. 245] amis de la préfecture. Levraud, Sornet, Giffault,
 Costa, d'autres.
 J'entre. Cinq ou six tables sont occupées. ne
 A l'une d'elles, Cavalier — que nous appelons familièrement Pipe-en-Bois. Cavalier occupe le poste de di-
@@ -2608,7 +2608,7 @@ par Ferré, et fusillé sur le Pont-Neuf, au pied de la statue de
 
 par la ville révoltée A.
 
-Un garçon se précipite. —
+[p. 246] Un garçon se précipite. —
 
 Les Versaillais sont tout près... On les voit arriver
 par l'autre quai... La barricade du pont va être prise à
@@ -2647,7 +2647,7 @@ maisons grandes ouvertes. Dans les corridors, des
 femmes, pressées les unes contre les autres, aux
 aguets. Ici, contre la grille du Luxembourg, un peu
 
-- avant l'École des Mines, une tente blanche, lambulance. Les aïdes-majors sont assis à l'entrée. A leurs
+[p. 247] - avant l'École des Mines, une tente blanche, lambulance. Les aïdes-majors sont assis à l'entrée. A leurs
 pieds, les trousses de chirurgie, les paquets de charpie. Etui
 - Je reconnais mon ami A... Nous nous serrons les mains
 5 sans mot dire. Rue Gay-Lussac, sur le seuil de la porte
@@ -2677,7 +2677,7 @@ tutoie familièrement comme il le fait avec ses élèves de
 à prédilection, devenus ses amis. Je l'ai rencontré bien
 
 2..- par la ville répoltée l'E
-souvent pendant le siège, et aussi pendant ces deux
+[p. 248] souvent pendant le siège, et aussi pendant ces deux
 mois de tourmente... —
 Petit, vois-tu, finira mal... C'est moi quite le dis...
 Ça finit mal, en eftet.. très mal... Et je songe, avec
@@ -2706,7 +2706,7 @@ le Panthéon va sauter!
 Midi et demi. — Allons à la Mairie. Je redescends
 du côté de la fontaine de Médicis. Dans la vasque, mise
 
-; à sec, deux combattants se sont installés, Les paquets
+; [p. 249] à sec, deux combattants se sont installés, Les paquets
 de cartouches rangés au milieu. Je leur fais observer; a
 qu'ils sont à découvert de tous les côtés. Sox
 — Qu'ést-ce que ça nous fout? Nous tirerons couchés.
@@ -2738,7 +2738,7 @@ vingt-huit minutes. (Témoignage d'un ami, habitant rue d'Assas,
 . qui nota l'heure.)
 
 ; par la ville révoltée
-des enfants. D'autres avec des paquets. L'une a sous
+[p. 250] des enfants. D'autres avec des paquets. L'une a sous
 Y le bras sa pendule... Et toujours ce cri:
 — Le Panthéon va sauter !
 A la Mairie, en bas, à la porte, je croise le chef du
@@ -2760,7 +2760,7 @@ fusillés à la place même où ils furent faits prisonniers.
 Longtemps, derrière cette colonnade, on put voir, n'a
 assuré un témoin sûr, de larges flaques de sang.
 
-A, Aie
+A, [p. 253] Aie
 
 Jeudi 25 mai. — Lelendemain de la prise du Panthéon.:
 Au bas de la rue Soufflot. Premières heures du matin.
@@ -2785,7 +2785,7 @@ n'ose pas.
 La vasque de la fontaine Médicis est pleine de cadavres. Pêle-mêle, vainqueurs et vaincus. Fusilleurs et
 
 par la ville révoltée PRE
-fusillés. Combattants cernés, tués contre les pavés.
+[p. 254] fusillés. Combattants cernés, tués contre les pavés.
 Petits chasseurs, à la tunique ardoise, que j'ai vus, la
 veille, du haut des marches du Panthéon, traverser au
 pas de course la place. La mitraille de la barricade
@@ -2817,7 +2817,7 @@ Non. N'allons pas par là.
 (1) Voir le premier cahier rouge, — une journée à La Cour martiale
 du Luxembourg, page
 
-J'ai comme un pressentiment que l'on conduit les!
+[p. 255] J'ai comme un pressentiment que l'on conduit les!
 deux hommes quelque part où ils vont être interrogés,
 gardés, tués peut-être.
 
@@ -2867,7 +2867,7 @@ en Février, en Juin.
 
 par la ville répoltée A ne
 
-Comment il était là, comment il avait échappé encore
+[p. 256] Comment il était là, comment il avait échappé encore
 une fois à la fusillade, je n'avais pas le temps de le lui
 demander. Il ne tenait guère à la vie, pourtant. Il
 m'avait dit vingt fois: « J'y resterai. C'est ma dernière
@@ -2903,7 +2903,7 @@ pierres énormes accumulées pour la construction de la
 nouvelle Sorbonne. Derrière chacune de ces pierres,
 formidables moellons, dressés comme des dolmens, un
 ou deux combattants. Plus tard, quand on relèvera ces
-pierres, quelques-unes jetées bas par les obus, on trouvera sous l'une d'elles, écrasé, le cadavre — le squelette
+pierres, quelques-unes jetées bas par les obus, on [p. 257] trouvera sous l'une d'elles, écrasé, le cadavre — le squelette
 encore vêtu, d'un fédéré.
 Tout près, la boutique à Roullier. ce
 Cette boutique, qui existe encore maintenant, dépendance du Collège de France, (1) est un morceau, un LE
@@ -2932,7 +2932,7 @@ les Droits du Travailleur, par le citoyen Paget-Lupicin. — Passedouet, condamn
 Sornet fut le gérant de notre Père Duchéne.
 
 par la ville révoltée
-ù Roullier m'envoya, je ne me souviens plus à propos
+ù [p. 258] Roullier m'envoya, je ne me souviens plus à propos
 de quoi, un article à insérer. Je crus de mon devoir
 de rectifier les fautes de français. Ah! ce qu'il m'en
 coûta ! —
@@ -2971,7 +2971,7 @@ en flagrant délit, resta muet.
 
 Roullier' n'est pas que proudhonien. Il teinte son
 
-admiration pour Proudhon d'une violente couleur d'a-
+[p. 259] admiration pour Proudhon d'une violente couleur d'a-
 4 narchie. (1) Avec quelques amis de la Montagne Saïnte-
 à Geneviève, il a fondé la Ligue des Antiproprios. Tout
 membre de la Ligue s'engage à ne jamais payer
@@ -3002,7 +3002,7 @@ Quand vint le Quatre-Septembre, il se rappela qu'il
 (1) On ne disait pas encore, de ce temps-là, à la vérité, anarchiste. On se contentait d'être révolutionnaire.
 
 par la ville révoltée Du
-chausser ses concitoyens. Il se rendit adjudicataire de
+[p. 260] chausser ses concitoyens. Il se rendit adjudicataire de
 la fourniture des chaussures pour plusieurs bataillons
 
 de la Garde nationale du quartier.
@@ -3047,7 +3047,7 @@ pour les souliers. À
 Je ne devais revoir Roullier que longtemps, longtemps
 après la chute de la Commune.
 
-La barbe blonde à fils d'argent du vieil insurgé était
+[p. 261] La barbe blonde à fils d'argent du vieil insurgé était
 devenue toute blanche. Il avait plus de soixante-dix ans.
 Pauvre comme il l'avait toujours été, il rapetassait les
 brodequins des petites bonnes, dans une étroite échoppe
@@ -3088,7 +3088,7 @@ la rue du Sommerard, y venait tailler de longues bavettes avec le
 citoyen savetier.
 
 à par la ville répoltée
-Quelques jours après, on m'apprenait la fin de
+[p. 262] Quelques jours après, on m'apprenait la fin de
 Roullier.
 Le vieil insurgé avait été, un matin, trouvé mort dans
 son étroite chambrette de la rue Beaubourg, où Papoplexie, clémente, l'avait terrassé. DE
@@ -3115,7 +3115,7 @@ après avoir risqué tant de fois sa peau, connu tous les
 enthousiasmes et vu s'effondrer tous ses rêves...
 Où vais-je?
 
-à Je songe à Flotte, qui demeure rue de la Huchette.
+[p. 263] à Je songe à Flotte, qui demeure rue de la Huchette.
 Flotte est en sécurité. Il a servi d'intermédiaire pour
 le projet d'échange des otages. On sait à Versailles — DU
 où il a vu Thiers — qu'il n'a accepté aucune fonction de
@@ -3142,7 +3142,7 @@ janvier 1909.
 Le gérant : CHARLES PÉGUY
 Ce cahier a été composé et tiré par des ouvriers syndiqués
 
-On nous demande souvent de quoi se compose
+[p. 265] On nous demande souvent de quoi se compose
 officiellement une collection complète des
 
 A la date du premier janvier 1909, une
@@ -3179,7 +3179,7 @@ D. — les conditions de l'inscription pour un
 exemplaire du Polyeucte ont été énoncées en
 tête du premier cahier de la présente série.
 
-Il a été tiré de ce cahier et du cahier précédent
+[p. 267] Il a été tiré de ce cahier et du cahier précédent
 
 vingt exemplaires sur whatman ainsi distribués:
 
@@ -3208,7 +3208,7 @@ Les Cahiers de la Quinzaine sont composés à la main,
 en caractères fin dix-huitième siècle (Didot) de la fonderie Mayeur (Allainguillaume, J. Saling et compagnie
 successeurs), 21,rue du Montparnasse, à Paris, sixième
 
-Pour savoir ce que sont les Cahiers de la Quinzaine,
+[p. 269] Pour savoir ce que sont les Cahiers de la Quinzaine,
 il suffit d'envoyer un mandat de trois francs'cinquante
 à M. André Bourgeois, administrateur des cahiers,
 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième

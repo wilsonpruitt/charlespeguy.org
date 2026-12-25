@@ -5,7 +5,7 @@ lang: fr
 title: La peine des hommes. I. Marée fraîche
 author: pierre-hamp
 isAvertissement: false
-wordCount: 16827
+wordCount: 17072
 ---
 paraissant seize fois par an
 È 8, rue de la Sorbonne, au rez-de-chaussée
@@ -75,7 +75,7 @@ Sous la dureté du labeur, la révolte devient le réve
 des hommes, et l'oisiveté, leur recherche.
 mer travail où l'on ne chante plus, se fait un grand
 - œuvre d'abétissement humain. L'ouvrier n'aime plus son
-métier, et cela ébranle le monde.
+[p. 17] métier, et cela ébranle le monde.
 
 à la mémoire de petit Jean François Desjardins "SAN
 
@@ -100,7 +100,7 @@ route invisible, roulaient à petite allure. Sur le quai
 É anzy, le sifflet des locomotives en manœuvre, étoufté a
 l'épaisseur de l'atmosphère, s'entendait en mineur.
 
-la peine des hommes.;
+[p. 18] la peine des hommes.;
 
 La marée basse donnaït au port d'échouage une profondeur d'abîime. Contre la paroi gluante, ornée de
 grappes de moules, les nombreuses barques de la flotte Ce
@@ -135,7 +135,7 @@ Veau, s'écarte; l'avant, amarré, ne peut, Il faudrait déplacer l'amarre vers 
 manœuvre arrête le déchargement en obligeant l'équipe
 de quai à suivre avec son attirail vers nouvel accostage.
 
-La « Notre-Dame » de Boulogne, encore à trois mètres
+[p. 19] La « Notre-Dame » de Boulogne, encore à trois mètres
 du bord, se coinça entre les barques voisines, têtues
 - sur leurs câbles raides. Une planche craqua. À ce moF Li: À.,. 2.. »
 ment critique, survint M. Létoile, officier de port, mé-
@@ -169,7 +169,7 @@ NE un bois dur. Enfin, du tranchant de sa proue, elle toucha À
 - le quaï; elle avait son dû.
 
 la peine des hommes
-Le panneau ouvert creusait, au milieu du pont noir,
+[p. 20] Le panneau ouvert creusait, au milieu du pont noir,
 un puits de lumière. Au fond, deux hommes, les bottes
 dans la glace pilée, triaient le poisson de la cale.
 Gelés sous leur falot rond comme la lune, ils se ré-.
@@ -200,7 +200,7 @@ Comment se mouvoir, lui petit, encogné par cette cohue De
 de grosses barques.
 Derrière la broussaille des mâtures nues, avançait
 
-lentement, au milieu du port, la « Marie-Rose chalu- He:
+[p. 21] lentement, au milieu du port, la « Marie-Rose chalu- He:
 tier à pétrole de M. Rouvart, armateur, conseiller
 géné al. Il ne faisait pas bon gêner ses bateaux.
 M. Létoile courait et revenait, inquiet comme un
@@ -232,7 +232,7 @@ ile paie les siens quatre-vingt-dix francs, plus la gai- à
 … née: un du mille; le patron de barque de deux à trois
 
 la peine des hommes SCENE
-cents francs et cinq du mille. Nourris: bière, pain, biscuit, poisson; du lard quelquefois, et de la viande quand
+[p. 22] cents francs et cinq du mille. Nourris: bière, pain, biscuit, poisson; du lard quelquefois, et de la viande quand
 on touche terre.
 
 Le fin poisson n'est pas pour leurs dents; ils mangent
@@ -263,7 +263,7 @@ D'un bout à l'autre du quai assiégé de bateaux, la
 marée touchait terre. Au bord, les hommes halaïent à
 la corde, comme du fond d'un puits, les paniers pleins.
 
-Sur les planchers gluants, les matelots marchaient à
+[p. 23] Sur les planchers gluants, les matelots marchaient à
 ; pleines bottes parmi le poisson mêlé de glace souillée.
 Les mousses abrités par un tablier de toile raidi en
 rbotant dans la marchandise.
@@ -293,7 +293,7 @@ halait la charge ruisselante qui laissait de bas en haut
 
 la peine des hommes
 
-Les cabrouets s'alignaient, aussi serrés sur la chaus- “2
+[p. 24] Les cabrouets s'alignaient, aussi serrés sur la chaus- “2
 sée que les barques sur l'eau.
 
 Mareyeurs et matelots, vêtus des mêmes étoffes, se di:
@@ -331,7 +331,7 @@ elles marchaïent, la tête vers le sol, pour combattre la
 
 rer
 
-barge qui les tirait en arrière, on voyait mal leur
+[p. 25] barge qui les tirait en arrière, on voyait mal leur
 figure, sous la coiffe en capote, soigneusement abritée PAS
 d'an mouchoir à carreaux. Leur cri triste sortait de là- SA
 leurs socques de bois accompagnait sec et vite la
@@ -362,7 +362,7 @@ cele, et le coup de botte adroit des mousses dirige un
 peu plus que le rebut vers la convoitise des misérables.;
 
 la peine des hommes Si
-Des pêcheuses de crevettes, chassées par la marée
+[p. 26] Des pêcheuses de crevettes, chassées par la marée
 montante, leurs jambes nues comme des épées, revenaient de la plage, mouillées jusqu'aux seins.
 Depuis cinq heures du matin, elles marchaïent dans
 la vague pour gagner trente sous.
@@ -392,7 +392,7 @@ Un grand registre et un encrier posaient sur la
 rampe. Occupant toute la profondeur de la scène,
 l'homme surgissait à mi-corps. Dans sa figure soufilée;
 
-de saut-du-lit, sa moustache, jaunie par le tabac, pleuvait sur sa bouche.
+[p. 27] de saut-du-lit, sa moustache, jaunie par le tabac, pleuvait sur sa bouche.
 - Ses vêtements sans prestance sanglaient en saucisse à
 Le buste rembourré de gilets. Leurs boutonnières, écarje ées, se cramponnaient, de toutes leurs forces, aux de
 boutons décousus par ce surmenage.
@@ -423,7 +423,7 @@ L'une d'elles, sans perdre une maille, marquait
 Elle débitait passionnément une histoire qu'on entenait, par toute la salle, siffler entre ses dents.
 
 la peine des hommes TÉTÉFANEES
-Sa voisine tira de sa jupe une fiole, coiffée d'un godet,
+[p. 28] Sa voisine tira de sa jupe une fiole, coiffée d'un godet,
 
 où elle but la goutte; elle disait: « une prise et prati- ES:
 
@@ -470,7 +470,7 @@ habitude de courir toujours. LES
 
 D'un seul coup, il tomba le nez sur son registre, et
 
-pointant son porte-plume mâché, commença d'écrire en
+[p. 29] pointant son porte-plume mâché, commença d'écrire en
 à finissant de crier; puis annonça, après de grands coups
 de son petit marteau: Là «
 L'Espoir en Dieu. Numéro 2.927.
@@ -501,7 +501,7 @@ galait la srosse tête rouge. à
 La casquette armoriée du cygne surmontait ce tas
 
 la peine des hommes
-à d'où sortaient de grands cris. Pour prendre souflle, AEUnE
+[p. 30] à d'où sortaient de grands cris. Pour prendre souflle, AEUnE
 enflait son torse en poche de biniou, écrasant ses trois
 mentons entre sa mâchoire baissée et son thorax
 soulevé.
@@ -532,7 +532,7 @@ Le panier au dos des mateloies tenait trop de place
 parmi les gens appuyés aux barres d'enceinte pour
 suivre l'enchère.
 Les petits télégraphistes cherchaient, comme des
-rats, un trou pour livrer leurs télégrammes aux mare) eur. s. Les siens lus, Marie Legagneux monta le prix GC.
+rats, un trou pour livrer leurs télégrammes aux mare) [p. 31] eur. s. Les siens lus, Marie Legagneux monta le prix GC.
 du lot de dix francs en dix francs et enleva à six cents,
 sur un magnifique coup de gosier du crieur qui ferma
 un œil pour mieux ouvrir la bouche: « Six cents
@@ -565,7 +565,7 @@ Engros, le chien de mer vaut de cinq à huit sous le:
 pièces atteignit vingt-et-un francs.;
 
 la peine des hommes “SRE
-a Deux femmes, bien vêtues, grandes comme des mâts, Lies
+[p. 32] a Deux femmes, bien vêtues, grandes comme des mâts, Lies
 enchérissaient, par clins d'œil au crieur, un lot de
 . trente-six paniers de rougeots. Elles affectaient de ne
 ; point se regarder, mais chacune ne songeait qu'à l'autre
@@ -596,7 +596,7 @@ cheveux pâles ordonnés derrière la tête par la résille
 
 st Den -
 
-Sous ses vêtements taillés en sac, vivait la grâce de
+[p. 33] Sous ses vêtements taillés en sac, vivait la grâce de
 son corps jeune, assoupli par les jeux où l'on cout
 beaucoup. te.
 À Le Derrière elle, son ombre projetée trente ans plus tard::
@@ -629,7 +629,7 @@ derrière la fumée de la pipe paternelle, ouvrant la
 En les étals des marchandes inclinés vers le publie, Aus
 
 la peine des hommes: me.
-passaient des flâneurs, des matelots coupant au plus
+[p. 34] passaient des flâneurs, des matelots coupant au plus
 court, du port aux estaminets de la rue de Amiral
 
 Proche la sortie, une étalière criait, à voix très jeune
@@ -671,7 +671,7 @@ même allure, sans hâte, réglée à leur habitude d'avancer par rangs, au bras
 
 d'oiseaux. …
 
-L'humidité de leur métier marquait les mareyeuses.
+[p. 35] L'humidité de leur métier marquait les mareyeuses.
 aux mains gercées. « 3 La fumée qui dore les harengs teignait en roux les
 cheveux des saurières, bises de peau et sèches d'habit.
 Peu de beaux visages: des profils vigoureux aux
@@ -704,7 +704,7 @@ Leur balancement dans l'eau inquiète révélait le gros
 
 la peine des hommes He:
 
-soulever en mer les grandes lames venues, depuis au
+[p. 36] soulever en mer les grandes lames venues, depuis au
 
 delà l'horizon, mourir en clapotis de baignoire contre:
 
@@ -762,7 +762,7 @@ femme et ses revendications personnelles d'ouvrier
 
 assoiffé par la main-d'œuvre féminine. À
 
-L'être borgne, louchant au ciel, lui laissa tomber sa
+[p. 37] L'être borgne, louchant au ciel, lui laissa tomber sa
 
 arge sur les orteils, en ayant l'air de prier pour lui. Se à
 
@@ -809,7 +809,7 @@ Sainte Rose 2.908, onze hommes et deux mousses. -
 Ass sur le bordage, les bottes pendant vers l'eau,
 
 la peine des hommes ‘PCIe
-un maielot de dix-neuf ans tambourinaït du talon en
+[p. 38] un maielot de dix-neuf ans tambourinaït du talon en
 courtisant Marie Tivuinne, une mareyeuse de chez
 fraîche et salaisons, où elle encaissait des harengs à
 deux sous par colis.
@@ -852,7 +852,7 @@ en mer : «
 Je suis ben vieux pour savoir, à ct'heure. Il court
 trop vite pour moi. Prends garde où tu mets tes pieds,
 
-La matelote guettait, entre les mâtures des bateaux;
+[p. 39] La matelote guettait, entre les mâtures des bateaux;
 accostés, les gestes de son ami sur le pont de sa barque
 —…. qui filait dans l'avant-port. La fille légère allait, adossée
 au vent, une main aux cheveux, aidée à courir derrière à
@@ -884,7 +884,7 @@ _de la pleine mer, le patron de la « Sainte Rose » cria, PARCS
 - selon la coutume: « la Prière ». a
 
 : la peine des hommes
-Tout l'équipage se découvrit. De chaque côté du
+[p. 40] Tout l'équipage se découvrit. De chaque côté du
 teau, les jetées disparurent. Le vent bourra la grande
 voile brune et, tous ses hommes faisant le signe de la
 croix, la rude barque, mettant le cap à l'ouest, prit le
@@ -915,7 +915,7 @@ mer ennemie.
 Devant les musoirs, les barques, voiles ballonnées,
 quadrillaient vives sous l'air bourru, et semblaient jouer
 
-chaque fois que, manquant l'entrée du port, elles viraient, RAA
+[p. 41] chaque fois que, manquant l'entrée du port, elles viraient, RAA
 obliques dans un champ d'écume, et regagnaient du large AS
 pour un nouvel essai. ET
 
@@ -940,7 +940,7 @@ passé l'abri des jetées, elle les dressait cap au ciel. On LES
 voir, à la descente de la lame, que la carène levée sur
 Veau mouvante et le chapeau de pluie de l'homme de
 
-71 rare Tivuinne, éblouie de fixer la voile amie s'ensevelir dans la distance, retourna au travail. Elle La
+71 [p. 43] rare Tivuinne, éblouie de fixer la voile amie s'ensevelir dans la distance, retourna au travail. Elle La
 rejoignit ses compagnes dans les rues de Capécure, à
 “parcourues par l'odeur des saurets. Les milliers de ES
 harengs qui dorent, pendus sous l'ouie dans la fumée ST.
@@ -963,7 +963,7 @@ engourdis par la glace pilée. Mais elles flânaient peu,;
 harengs et vingt centimes par caisse glacée; il faut:
 ranger le poisson.
 
-la peine des hommes Ma
+[p. 44] la peine des hommes Ma
 La mise en paniers remplis pêle-mêle vaut cinq cen- RL.
 times le cent.
 « MARÉE FRAICHE. HARENGS. ENGRAIS DE MER »
@@ -1002,7 +1002,7 @@ contre le Monopole et hurla ses injures habituelles: À
 : « Sale compagnie |... On va perdre une heure ici!
 Faut nous la payer! » FEAR
 
-- courait, remuant en nageoires ses oreilles minces. te
+[p. 45] - courait, remuant en nageoires ses oreilles minces. te
 Son souflle court donnait à ses prunelles des ahurisse_ ments d'asphyxié.
 Il arrivait les bras flottants, le nez haut, comme tiré
 ‘un hameçon, puis frétillait, à bout d'haleine. On eût
@@ -1033,7 +1033,7 @@ _cules, désignés à la colère de la foule par l'inscription
 _en laine rouge de leur casquette.
 
 la peine des hommes
-à Sans wagons pour y vider les chariots, ils les ali
+[p. 46] à Sans wagons pour y vider les chariots, ils les ali
 gnaient face à la deuxième voie qui filait nue jusqu'au
 buttoir rouge, montrant sa vieille ossature de traverses
 pourries par l'égouttement du jus de poisson. Les gens
@@ -1058,7 +1058,7 @@ agitaient leurs feuilles d'expédition devant les guichets
 où, sous une ampoule électrique, un employé en sueur
 reluisait, fou d'agacement.
 
-Le vieil aiguilleur du poste Saxby, rabougri par l'apn. proche de la retraite, vit venir le chef et se tassa contre
+[p. 47] Le vieil aiguilleur du poste Saxby, rabougri par l'apn. proche de la retraite, vit venir le chef et se tassa contre
 ses leviers, pour moins gêner, dans létroite loge de
 verre, les gestes qu'il prévoyait furieux de cet homme
 à l'autorité redoutable.:
@@ -1100,7 +1100,7 @@ Le vieil aiguilleur à tête cuite prévenait son collègue:
 point content, sais !
 
 Se la peine des hommes de
-— T'as ben raison, Georges, ils nous feront point à
+[p. 48] — T'as ben raison, Georges, ils nous feront point à
 
 cracher dans bistouille! RÉSESRS
 
@@ -1144,7 +1144,7 @@ L'habitude de ne voir des réalités que leur figuration,
 
 : leur statistique, ôtait à celui-ci la notion de l'indocilité
 
-dela matière. Il exigeait les choses faites à mesure que Gus
+[p. 49] dela matière. Il exigeait les choses faites à mesure que Gus
 . pensées, ses ordres aussi vite exécutés que donnés,
 Sans apprécier la différence entre remuer la langue pour
 dire: « Trente wagons et remuer ces trente wagons,
@@ -1178,7 +1178,7 @@ mm. « À l'eau! J'en demande depuis une heure. Mes tubes à
 brülent! »
 
 la peine des hommes
-Pour preuve, il ouvrit grand son injecteur qui râla,
+[p. 50] Pour preuve, il ouvrit grand son injecteur qui râla,
 aspirant les dernières gouttes des poches
 « Plus rien! Rien! Je jette mon feu!
 - L'alcool consumait cet homme embrasé, ancien mé-.
@@ -1218,7 +1218,7 @@ En effet, la lumière blanche des lampes à arc montrait les voies pleines.
 
 Le chef lui parlant au téléphone, M. Ramblenne
 
-ôta sa casquette, comme s'il percevait la présence
+[p. 51] ôta sa casquette, comme s'il percevait la présence
 —. « Encore du matériel? Ma machine n'est pas revenue.:
 — Servez-vous de celle qui vous reste.
 - — Elle n'a plus d'eau.:
@@ -1249,7 +1249,7 @@ Eh bien, ces wagons? »
 Se hâtant trop de libérer les tricycles pour ne plus à
 
 la peine des hommes EN Den
-entendre les injures du public, ils lançaïent les paniers
+[p. 52] entendre les injures du public, ils lançaïent les paniers
 sans lire les étiquettes. Des « Paris » tombaient dans
 les Est via Hirson ».
 M. Lengagne cherchait un dirigeant.
@@ -1280,7 +1280,7 @@ L'encombrement des bascules ne permettant pas la
 vérification des poids, M. Lengagne déclarait cent kilos
 en moins. Cette journée de débâcle permettait le transport gratuit d'au moins vingt tonnes de marée. )
 
-M. Barbès montra un instant sa casquette blanche,
+M. [p. 53] Barbès montra un instant sa casquette blanche,
 
 - trouva que ça allait mal et dit que ça allait bien, de
 . mani à s'en retourner vers les quais à voyageurs,
@@ -1317,7 +1317,7 @@ Le gentleman blanc dit:
 « Its full up! » et remonta maussade dans son wagon.
 .… Le restaurant, en effet, était plein comme un Temple
 au époques de foi miraculeuse. La lenteur du démarla peine des hommes
-3 rage laissa le loisir de contempler les petites tables
+3 [p. 54] rage laissa le loisir de contempler les petites tables
 fleuries et claires sous les abat-jour de soie.
 . Des têtes graves et bien peignées, penchées sur ces?
 mangeoires, mastiquaient religieusement. ï « Le pilote du train dit:
@@ -1349,7 +1349,7 @@ former partait à neuf heures vingt devant le train
 convoi poste pour Paris, qu'il ne fallait pas gêner.
 Les aiguilles de l'horloge tournaient trop vite. La
 
-! manœuvre activait, rassemblant les wagons sur les:
+! [p. 55] manœuvre activait, rassemblant les wagons sur les:
 indications du sous-chef. Il courait en comptant la
 Une paix immense habitait l'espace où se répandait
 “la musique de la bouée chantante, à l'entrée du port.
@@ -1378,7 +1378,7 @@ le café qu'ils aimaient tous deux bien sucré.
 — Pour débattre l'heure du départ, le conducteur tira sa
 montre qui avançait, le sous-chef la sienne qui retarla peine des hommes
 
-dait. L''horloge de la gare les aurait mis d'accord, mais.
+[p. 56] dait. L''horloge de la gare les aurait mis d'accord, mais.
 
 on ne pouvait la voir de leur place.
 
@@ -1415,7 +1415,7 @@ Folliette précipitait des volées de charbon dans À
 À l'abîime de flamme du foyer ronflant.
 Repartis, il prit dans un coffre du tender un flacon où:
 
-noussait de la bière agitée par la marche et but,
+[p. 57] noussait de la bière agitée par la marche et but,
 apr Taillandier, dans un quart militaire désaffecté, » ASP.. ES
 À que la trépidation lui envoyait dans
 Une grande fatigue venait du tremblement delamahine et du vacarme sans fin de la chaudière bouillante.
@@ -1444,7 +1444,7 @@ du coffre, une musique en « furioso ».
 
 la peine des hommes
 
-Les yeux dardés du mécanicien cherchaient, au plus
+[p. 58] Les yeux dardés du mécanicien cherchaient, au plus
 
 loin, le feu blanc des sémaphores, et le chasse-marée A
 
@@ -1495,7 +1495,7 @@ de Survilliers, la 2.638, ralentie et sifflant aux signaux,
 
 martelait les joints des plaques tournantes de la gare
 
-7 camions des Halles attendaient le poisson frais.
+7 [p. 59] camions des Halles attendaient le poisson frais.
 ES Mais la livraison se faisait mal. On ressentait le:
 mauvais chargement causé par l'encombrement de 4....
 ogne. Des colis manquaient. Les destinataires inscri-.
@@ -1518,7 +1518,7 @@ sa jaquette, marchait si rapetissé que ses genoux cares-.
 _saient son menton. Il changea son étui de bras afnde
 
 la peine des hommes
-secourir un bout de cigare poursuivi par les grands
+[p. 60] secourir un bout de cigare poursuivi par les grands
 balais. US.
 Dans la distance, les sergents de ville passaient à
 : encapuchonnés comme des moines qui renoncent au
@@ -1551,7 +1551,7 @@ feuilles.
 
 ALES MARÉE FRAICHE Lee LEE ;
 
-Les ivrognes, que la maison publique avait expulsés se
+[p. 61] Les ivrognes, que la maison publique avait expulsés se
 pour sauvegarder sa réputation, arrivaient par la rue pes
 « Meunier! Meunier! Tu es...! » …
 La renifleuse les suivait. Ils faisaient d'elle tout ce
@@ -1575,7 +1575,7 @@ la chaussée, par tas, en hottes et en sacs fichés de pla-
 La verdure entourait le pavillon de marée qui n'utilise pas ses trottoirs pour exposer sa marchandise. Des
 
 - la peine des hommes es es.
-femmes, en sabots et le nez rouge, criaient leur
+[p. 62] femmes, en sabots et le nez rouge, criaient leur
 « Voilà des choux-fleurs. Par ici les choux-fleurs! »
 Une voisine ripostait avec l'accent de Seine-et-Marne: #4
 « Des nèvets! Des nèvets! Des nèvets! me
@@ -1607,7 +1607,7 @@ perdit rien et, sitôt éveillée, elle le couvrit d'ignominies:
 Content du chemin libre, il passa, indifférent, On
 rest pas poli aux Halles. À
 
-Les porteurs du pavillon de marée patientaient et
+[p. 63] Les porteurs du pavillon de marée patientaient et
 buvaient chaud.
 La peau rouge de vivre à l'air de grand matin et
 2 moins nerveux que Vatel qui se tua, parce que le
@@ -1640,7 +1640,7 @@ M. Du beau merlan! Du beau merlan?
 — Par ici, les raies.
 
 la peine des hommes THEN
-— Des fins turbots. Des blancs turbots! »
+[p. 64] — Des fins turbots. Des blancs turbots! »
 
 ; M. Morel, chef des cuisines d'une grande ambassade,
 examinait le lot de M. Turine, son fournisseur habituel:
@@ -1680,7 +1680,7 @@ de poil, et regarda sans estime M. Morel déjà loin. ee.
 
 Le chef, ancien client de sa boutique, l'avait quitté,
 
-ndigné que le fruitier lui majorât les fournitures dans
+[p. 65] ndigné que le fruitier lui majorât les fournitures dans
 1 es mêr nes proportions que lui les majorait à son maître.
 a Depuis, il se levait plus tôt pour « faire les Halles ».
 Aussi M. Rousseau lui marquait un mépris formidable:
@@ -1711,7 +1711,7 @@ Mademoiselle Rousseau, se couchant de bonne heure en
 et se levant tôt, comme toute la race des femmes de
 
 la peine des hommes Te
-marché, attirait par fraîcheur de son teint et l'éciat
+[p. 66] marché, attirait par fraîcheur de son teint et l'éciat
 de ses yeux. Les hommes, retournés vers elle, regardaient longtemps un grain de beauté sur sa nuque
 blanche. Mais il ne passait dans sa tête que des calculs?
 sur le prix des choses qui se mangent:
@@ -1738,7 +1738,7 @@ des pâtisseries voisines excitait les apprentis à se battre. À
 des turbans de filets de soles avec des escalopes de
 — Ferme! » dit Je petit Truquelin qui leur tourna le
 
-dos et s'assit sur le bord de sa manne déjà pleine de -
+[p. 67] dos et s'assit sur le bord de sa manne déjà pleine de -
 
 légumes et de viande. L'arrivée du patron lui fit ôter
 ; ses fesses de sur la marchandise. Cet homme affairé
@@ -1770,7 +1770,7 @@ Penchant son front plissé de soucis, il médita devant
 &. tirent et il dit combien il lui fallait de paires de soles.
 
 la peine des hommes
-: On lui gardait les plus fines pièces pêchées par la
+: [p. 68] On lui gardait les plus fines pièces pêchées par la
 « Marie-Rose ».
 Les gens de province venaient à Paris pour mange
 son plat célèbre: le filet de sole Ouvrard et, au retour, …
@@ -1800,7 +1800,7 @@ gosier, de toute leur marchandise.
 : « Voilà, Monsieur! J'ai ce que vous cherchez. Des
 ; écrevisses. De l'anguille!
 
-êtez-vous, Monsieur! C'est pour moi, aujourhuit » TEA DE
+[p. 69] êtez-vous, Monsieur! C'est pour moi, aujourhuit » TEA DE
 Et allez donc! 3 A
 De longs brins d'herbe, agrémentant le poisson d'eau
 “don le distinguaient de la marée. Cet émail vert
@@ -1828,7 +1828,7 @@ parait et reçoit le pourboire. ITA
 L'homme graisseux de faire à manger et l'homme
 bien lavé pour servir à table ne pourront jamais SE
 
-[NN parvenait aux cuisines du restaurant Ouvrard
+[[p. 71] NN parvenait aux cuisines du restaurant Ouvrard
 16 19 par un couloir contigu à un théâtre: « Entrée des À
 Artistes » au fond; celle des cuisiniers à droite.
 …. L'après-midi, les ouvriers en veste blanche occupaient
@@ -1852,7 +1852,7 @@ La monotonie de l'œuvre attristait leur vie, A l'âge
 des hautes ambitions, ils songeaient à devenir rap
 
 ; la peine des hommes Te en.
-dement des ouvriers célèbres. Plus heureux, les commis
+[p. 72] dement des ouvriers célèbres. Plus heureux, les commis
 sauciers, au courant des grandes recettes de la maison,
 LA se grillaient la figure pour la gloire de la cuisine fran- #5
 çaise et cinquante francs par mois.
@@ -1883,7 +1883,7 @@ il en ressortait la bouche pleine de cris, impatient de “4
 eu montrer, pour le salut de son autorité, que sa déchéance
 ne le rendait pas moins redoutable. Il manifestait alors
 
-… sa toute puissance par des exclamations immenses et
+… [p. 73] sa toute puissance par des exclamations immenses et
 vagues : « Allons là !.. Voyons !...
 n'a vance pas! » — d'autant plus salutaires que personne
 n'éta soulagé par l'assurance qu'elles concernaient le RAT
@@ -1914,7 +1914,7 @@ gros saucier à voix de fifre recommençait son appel: à
 culac es et les apostrophes. Ce métier a la violence d'une? À
 
 : la peine des hommes ÉSR
-Par dessus le pupitre passe-plats, limitant le chantier de.
+[p. 74] Par dessus le pupitre passe-plats, limitant le chantier de.
 de cuisine, les maîtres d'hôtel annonçaient les cartes
 « deux filets de soles, ne
 « deux tournedos jardinière… »
@@ -1942,7 +1942,7 @@ car il pressentait l'apostrophe. Elle fut impétueuse: À
 « Saligaud! Tâtez! C'est froid! »
 M. Ouvrard employait, envers ses propres ouvriers,
 
-genre oraloire différent de celui sur lequel il célébrait les ouvriers en général, dans les solennités dont
+[p. 75] genre oraloire différent de celui sur lequel il célébrait les ouvriers en général, dans les solennités dont
 il é président:
 CE les nourrissait comme il leur parlait, tels des chiens,:
 “avec du rebut de bœuf bouilli.
@@ -1973,7 +1973,7 @@ les porcelaines sonores.
 
 la peine des hommes
 
-: Au fond, à gauche, un monsieur déclarait, dans un
+: [p. 76] Au fond, à gauche, un monsieur déclarait, dans un
 grand soupir :- TRES «
 
 Excellent diner! » ce
@@ -2012,7 +2012,7 @@ M. Hardet fils servit le poisson, pendant qu'elle raillait M. Ouvrard qui traina
 
 et suivait d'un œil sévère le personnel du service. Mais
 
-il rép andait, avec des paroles affables, un large sourire
+[p. 77] il rép andait, avec des paroles affables, un large sourire
 
 sur les petites tables où les gens mangeaient bien et
 
@@ -2074,7 +2074,7 @@ dras me gratter après, toi, hein?.. 3 Vera)
 
 la peine des hommes
 
-« Réponds donc, malhonnête. SE
+[p. 78] « Réponds donc, malhonnête. SE
 
 Le jeune M. Hardet prenait le parti de chercher, Et
 dans une nourriture abondante, la force de subir
@@ -2117,7 +2117,31 @@ sauté chasseur. »
 
 Il plaça, dans un coin particulier de l'oflice, l'assiettée
 
-la peine des hommes à
+la peine des hommes [p. 79] intacte de mademoiselle de Chamoin, entre une demie Sainl-Émilion et plusieurs autres culots de crus célèbres.
+
+Ce fut la dernière étape d'une des plus belles soles prises par la « Marie-Rose ». Joseph la mastiqua en surveillant la salle par mie fissure.
+
+On desservait partout. Des clients à face rouge craquaient d'aise, pour mettre le pardessus, tendu sur leur dos large par les garçons agiles. Les glaces tremblaient au roulement des onuxibus « Madeleine-Bastille ».
+
+On voyait, au travers, l'animation du boulevard et, dans la lumière abondante, approcher l'aventure des filles en grande toilette.
+
+Le théâtre proche s'entourait de fiacres et de cris :
+
+« Le seul programme officiel ! Voilà le programme ! »
+
+— « Oranges! Croquets. Sucres d'orge. Pastilles de menthe. La Valence! »
+
+— «... Avec la photographie des artistes et le résumé de la pièce : vingt centimes ! »
+
+Sous les clartés électriques, les verres de liqueur prenaient une limpidité de pierres précieuses.
+
+— « Monsieur?... Cognac. Madame?... Chartreuse. » Un coude sur la nappe, les femmes i-èvaient. Les
+
+épaules des hommes tenaient tout le dossier des chaises.
+
+Ce moment leur était doux. La suave quiétude qui suit les bons repas reposait les esprits. Une forteresse de bien-être isolait ces gens, car celui qui digère est redoutable à qui le trouble. Dans aucune tête n'habitait l'idée de la souffrance du monde.
+
+Les jeunes éprouvaient le désir de faire de grandes choses et de poursuivre des femmes, ne sachant pas à
 encore qu'il faut choisir entre la douceur d'aimer ou la
 gloire d'être fort.
 A dix pas des tables, de l'autre côté de la cloison

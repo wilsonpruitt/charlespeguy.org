@@ -39,7 +39,7 @@ Et des villages et des villes.
 Le Peuple vient, le peuple va.
 Achète, vend, et puis s’en va.
 
-Le peuple grouille dans les rues
+[p. 8] Le peuple grouille dans les rues
 Le soir, son travail fini.
 
 Les garçons agacent les filles,
@@ -67,7 +67,7 @@ Avec leurs petits et leurs dames.
 Les beaux messieurs s’en vont au bois
 Pour respirer, le soir venu.
 
-Les beaux messieurs haut-cravatés
+[p. 9] Les beaux messieurs haut-cravatés
 Vous dévisagent et vous toisent.
 
 Ouvriers, qui les nourrissez,
@@ -83,11 +83,11 @@ Les garçons agacent les filles,
 Les phonographes nasillent,
 Et vous riez !… et vous riez !…
 
-> De mes grands chagrins je fais de petites chansons.
+> [p. 11] De mes grands chagrins je fais de petites chansons.
 >
 > *Henri Heine*
 
-## EN MISSION
+## [p. 13] EN MISSION
 
 Mes amis m’ont dit :
 Nous avons trop vécu dans nos bibliothèques.
@@ -109,7 +109,7 @@ Mes chers amis, si raisonnables ?
 J’ai besoin de vous, accourez ;
 J’ai besoin de votre sagesse. »
 
-Dans des appartements paisibles
+[p. 14] Dans des appartements paisibles
 Mes amis écrivaient des livres.
 
 Ils eurent peur de mon dos accablé.
@@ -133,7 +133,7 @@ Se tendirent vers moi.
 Et leurs voix mourantes, gémirent :
 Tu nous as trahis, tu nous as trahis.
 
-## LA GIROUETTE
+## [p. 15] LA GIROUETTE
 
 Tais-toi.
 Ce soir, je ne veux pas entendre
@@ -155,7 +155,7 @@ D’autres sont secoués de caprices en caprices,
 D’attentes sans repos sautent à des tourmentes,
 Et tournent dans le vide d’un labeur sans espoir.
 
-## LA POUSSIÈRE
+## [p. 16] LA POUSSIÈRE
 
 *chanson de servante*
 
@@ -180,7 +180,7 @@ Qui m’apportez toute la rue.
 Linge prudent, va, mon ami,
 Tu n’en auras jamais fini.
 
-Adoucis mes mains rouges rêches,
+[p. 17] Adoucis mes mains rouges rêches,
 Fais briller mes cheveux poudreux.
 
 Tire-la de ma bouche sèche,
@@ -212,7 +212,7 @@ Des grand routes et du cimetière…
 Va, mon torchon, mon pauvre ami,
 Nous n’en aurons jamais fini.
 
-## LE FLEUVE
+## [p. 18] LE FLEUVE
 
 Je coulais lentement au milieu des forêts.
 Les arbres se penchaient sur mon courant tranquille.
@@ -234,7 +234,7 @@ Me soulèvent et me brisent aux portes des barrages ;
 Et chassent des profondeurs dévastées de mes eaux,
 L’image cheminante et grave des nuages.
 
-UNE VAGUE
+[p. 19] UNE VAGUE
 
 Je clapote, je clapote.
 Je suis née d’un coup d’hélice bouillonnant ;
@@ -265,7 +265,7 @@ Venaient jadis danser au fond de mon miroir,
 Comme des billes d’or qu’une bande joueuse
 D’enfants, ferait sauter dans un tablier noir.
 
-LES LUMIÈRES
+[p. 20] LES LUMIÈRES
 
 Fleuve las, tu aimais les lumières mourantes.
 Mais puisque le travail des hommes t’a donné
@@ -294,7 +294,7 @@ Et ce soir,
 Pour la première fois je regarde.
 Pour qui, a-t-on créé la splendeur de ces nuits ?
 
-UN CERCLE SUR L’EAU
+[p. 21] UN CERCLE SUR L’EAU
 
 Oh ! la douce caresse, des désespérés tièdes.
 
@@ -307,7 +307,7 @@ LE FLEUVE
 Je coulais lentement au milieu des forêts,
 Et je baisais le corps saisi des jeunes filles.
 
-## UN MILITANT
+## [p. 22] UN MILITANT
 
 « Pourquoi, dans cette église,
 Êtes-vous entrée ?
@@ -327,7 +327,7 @@ Il n’y a plus que vous, bruissante et glissante,
 Et si peu recueillie.
 Il n’y a plus que vous, qui ne regardez pas ;
 Vous qui n’avez les yeux ouverts que sur vous-même.
-Il n’y a plus que vous, et vos étoffes souples,
+[p. 23] Il n’y a plus que vous, et vos étoffes souples,
 Et le silence qui s’entr’ouvre sur vous.
 Il n’y a plus que vous dans cette cathédrale,
 Jeune fille agenouillée ;
@@ -353,7 +353,7 @@ Venez : Il y a des statues et des livres,
 Et de longues heures pour se recueillir
 Chez les miens.
 Venez. Chez nous les fronts peuvent s’élargir ;
-Chez nous, les dos inclinés se redressent ;
+[p. 24] Chez nous, les dos inclinés se redressent ;
 Les yeux se désirritent sur des fleurs ;
 Les mains deviennent blanches,
 Et les âmes aimantes.
@@ -380,7 +380,7 @@ Gueulons dans les préaux ;
 Dans les halls déplâtrés faisons des gestes ;
 Monte-moi, monte-moi !
 
-Et si mon oreille, trop sensible,
+[p. 25] Et si mon oreille, trop sensible,
 Entend encore la voix,
 Chante-moi, hurle-moi les hymnes fanatiques
 Des plèbes sans espoir !
@@ -398,7 +398,7 @@ Ces immenses troupeaux d’innocents qui périssent,
 Fais de moi, malgré moi,
 Une bouche qui crie et des bras qui se tendent. »
 
-## LE MUSÉE
+## [p. 26] LE MUSÉE
 
 > Quel spectacle ! Mais aussi rien qu’un spectacle.
 >
@@ -422,7 +422,7 @@ Et j’abordai dans cet asile,
 Refuge de beauté, battu de toutes parts
 Par un océan de bassesse.
 
-Et j’ai crié :
+[p. 27] Et j’ai crié :
 « O portes d’or,
 Et vous galeries de lumière,
 Toiles, joyaux, bois rares, colonnes, pierres,
@@ -445,7 +445,7 @@ J’ai vu des conquérants, des nains et des joueurs,
 Des avares, des fous, des pauvres, des esclaves…
 Et j’ai pleuré.….
 
-## BATAILLES
+## [p. 28] BATAILLES
 
 Le fleuve descend, le poète passe :
 « O fleuve, dit-il, ô rivière grouillante,
@@ -467,7 +467,7 @@ Le front bas et les yeux exorbités par leur effort.
 « O fleuve, vouloir immense, enseigne-moi
 Ce qui fait la splendeur de cette grappe d’hommes. »
 
-Le rail tombe dans le sable,
+[p. 29] Le rail tombe dans le sable,
 Et les géants, dans tous les sens se dispersent.
 Les uns courent chez le marchand de vin ;
 D’autres vont retrouver leurs femmes,
@@ -494,7 +494,7 @@ Que, quand ils se séparent, ils partent sans plaisir,
 Et tombent dans leur vie exilés et blessés,
 Ainsi qu’un grain battu sevré de son épi. »
 
-— Allons ! venez vous autres ! Debout, éveillez-vous.
+[p. 30] — Allons ! venez vous autres ! Debout, éveillez-vous.
 On vous brise, on vous broie,
 Votre corps est captif,
 Vos volontés,
@@ -517,7 +517,7 @@ Luttent, fiévreusement, les hélices et les vagues,
 Les villes tourmentées bouillonneront toujours
 Des éternels combats de vos deux vérités.
 
-## AU PEUPLE
+## [p. 31] AU PEUPLE
 
 > Aucun souffrant au monde
 > Par nous ne fut consolé.
@@ -542,7 +542,7 @@ Chante ce peuple bon, chante ce peuple juste,
 Rends ce peuple plus fort en lui chantant sa force,
 Et forge-lui des cris pour ses colères.
 
-Peuple, j’ai rencontré les meilleurs de tes fils,
+[p. 32] Peuple, j’ai rencontré les meilleurs de tes fils,
 Ceux qui malgré tes rires,
 Pendant que tu jouais, pendant que tu dormais,
 Entre leurs mains rugueuses ont pris leurs fronts ardents :
@@ -568,7 +568,7 @@ Il a gémi :
 Mes yeux regarderont toujours mes pieds trop lourds.
 J’ai cru longtemps, j’ai cru me posséder un jour.
 Mais, chaque fois, qu’un peu de sève m’est donnée,
-L’un de vous me la prend, pour s’en faire homme,
+[p. 33] L’un de vous me la prend, pour s’en faire homme,
 Et me rejette, masse inerte et vidée,
 Qu’un ciel trop haut essaye d’attirer,
 Et laisse retomber sur des rives trop rudes. »
@@ -583,11 +583,11 @@ Nous irons nous grouper parfois sur ton passage,
 Et, tristement pleurer sur ton destin tragique,
 O fleuve infortuné de germes avortés.
 
-> Croirais-tu, par hasard, que je dusse haïr la vie et fuir au désert parce que toutes les fleurs de mes rêves n’ont pas donné.
+> [p. 35] Croirais-tu, par hasard, que je dusse haïr la vie et fuir au désert parce que toutes les fleurs de mes rêves n’ont pas donné.
 >
 > *Gœthe*
 
-## QUE DES MAINS, QUE DES MAINS LÉGÈRES…
+## [p. 37] QUE DES MAINS, QUE DES MAINS LÉGÈRES…
 
 Oh ! n’inventons plus de systèmes !
 Repose-toi, tête blessée.
@@ -604,7 +604,7 @@ Tournoient, descendent et s’abîment.
 
 Cherche, cherche le refuge
 Du giron qui te bercera,
-Tandis que de longues paroles,
+[p. 38] Tandis que de longues paroles,
 Des mots câlinants et fluides,
 Des mots qui ne veulent rien dire,
 Empêcheront que tu ne meures
@@ -614,7 +614,7 @@ Oh ! n’inventons plus de systèmes !
 Repose-toi, tête blessée,
 Sur les genoux de ton amie.
 
-Ce n’est pas toi que j’attendais
+[p. 39] Ce n’est pas toi que j’attendais
 Depuis toujours.
 Ce n’est pas toi que je voyais,
 « Dans mes rêves d’adolescent
@@ -630,7 +630,7 @@ Et nos mains se sont étendues ;
 Les jours ont fui,
 Ma bien-aimée.
 
-J’ai cueilli cette branche de saule fleurie,
+[p. 40] J’ai cueilli cette branche de saule fleurie,
 Près du fleuve ivre encore des orages de mars.
 Longtemps je l’ai portée à travers la campagne ;
 Et ses chatons de soie me chatouillaient les tempes,
@@ -639,7 +639,7 @@ Et ses chatons poudrés, me caressant la bouche,
 Remplissaient l’air sucré d’un parfum chaud, pareil
 A l’odeur de ton corps lorsque tu sors du bain.
 
-Petit crayon de cèdre,
+[p. 41] Petit crayon de cèdre,
 Tu te casses,
 Je te taille,
 Et tu jettes sur ma page
@@ -652,7 +652,7 @@ Je te taille,
 Et tu jettes sur ma page
 L’odeur fauve de son corps.
 
-## JALOUSIE
+## [p. 42] JALOUSIE
 
 — O mon amie,
 Pourquoi ces pleurs,
@@ -673,7 +673,7 @@ De la musique.
 Des larmes douces
 Qui coulent pour vous réjouir.
 
-Ce sont des larmes vraies,
+[p. 43] Ce sont des larmes vraies,
 Des larmes tristes,
 Mon ami,
 Des larmes rudes qui déchirent,
@@ -700,7 +700,7 @@ De ce tapis oriental,
 Où des figures indécises
 Passent, dans un ciel incertain.
 
-## TU SERAS UNE RIDE
+## [p. 44] TU SERAS UNE RIDE
 
 Fossette, coin charmant sur la joue transparente,
 Creux d’ombre, port secret où les baisers s’arrêtent,
@@ -719,7 +719,7 @@ Et ma jeunesse, et sa jeunesse,
 Quand tu seras, fossette, ô fossette passée,
 Une ride adorée…
 
-## CHANT FUNÉRAIRE
+## [p. 45] CHANT FUNÉRAIRE
 
 Ils sont venus, ils t’ont prise,
 Ils t’ont mise dans un cercueil.
@@ -740,7 +740,7 @@ Ton corps, que mes bras ont serré,
 Ton corps, que mon corps a touché
 Il n’en va rien demeurer.
 
-Mais tes stupides ossements,
+[p. 46] Mais tes stupides ossements,
 Eux, eux, ils vont durer mille ans.
 
 Ils t’ont prise, ils t’ont mise
@@ -748,11 +748,11 @@ Et tu n’es plus dans ton cercueil.
 
 Je ne peux pas pleurer sur ta tombe.
 
-> Et voici ce que je me suis souvent dit pour me consoler : « Eh bien ! Allons ! vieux cœur ! Un malheur ne t’a pas réussi : jouis-en comme d’un bonheur ! »
+> [p. 49] Et voici ce que je me suis souvent dit pour me consoler : « Eh bien ! Allons ! vieux cœur ! Un malheur ne t’a pas réussi : jouis-en comme d’un bonheur ! »
 >
 > *Nietzsche*
 
-## L’OISEAU
+## [p. 51] L’OISEAU
 
 — Chanteur, que me veux-tu dans la nuit ?
 — Chante.
@@ -771,14 +771,14 @@ Choisissait pour ses amours prochaines
 Un autre mâle :
 — Je chanterais.
 — Des yeux ronds et luisants, des ailes de silence,
-Passent dans la forêt et massacrent tes frères.
+[p. 52] Passent dans la forêt et massacrent tes frères.
 — Je m’enfuis et je chante.
 — L’orage s’est levé, le nuage a crevé,
 Le tonnerre est tombé, le bois est dévasté,
 Ton arbre, ton abri, ton monde est écroulé.
 — Je m’envole et je chante.
 
-## AUX LIVRES
+## [p. 53] AUX LIVRES
 
 Vous m’avez donné mes plus nobles joies.
 Combien de fois mes lèvres vous baisèrent
@@ -798,7 +798,7 @@ Sensible seulement aux actions des hommes.
 Sans vous, j’aurais été un pauvre être barbare,
 Aveugle, comme un petit enfant.
 
-Vous avez dilaté ma puissance d’aimer,
+[p. 54] Vous avez dilaté ma puissance d’aimer,
 Aiguisé ma tristesse, et cultivé mon doute.
 Par vous, je ne suis pas un être d’un instant.
 
@@ -826,7 +826,7 @@ Je pars, sans un regret et sans un pleur ;
 Je m’en vais rajeuni par mon ingratitude,
 Vibrant, comme une Vierge, et joyeux comme un Dieu.
 
-## SUR LES QUAIS
+## [p. 55] SUR LES QUAIS
 
 « Vous, qui retournez la boîte à dix sous,
 Ne me prenez pas, laissez-moi dormir.
@@ -846,7 +846,7 @@ Résonnateurs puissants qui voudriez vibrer,
 Allez, allez plus loin chercher la jeune corde
 Qui vous fera chanter votre jeune chanson.
 
-Moi, je ne suis plus qu’une chose chevrotante,
+[p. 56] Moi, je ne suis plus qu’une chose chevrotante,
 Tôt vieille d’être née de trop rudes baisers,
 Dans des nuits de combats, de fiévreuses trouvailles.
 D’élans désespérés, de patience, de joie.
@@ -867,7 +867,7 @@ Mon corps flétri, pétri, meurtri par tant de mains,
 Cadavre dont la foule avide de reliques
 Vient fouiller sans merci le tombeau profané. »
 
-## LES CLOCHES BRISÉES
+## [p. 57] LES CLOCHES BRISÉES
 
 Cloches, vous ne voulez pas que vos dieux meurent ;
 Vous nous tirez par notre cœur dans vos églises.
@@ -886,7 +886,7 @@ Qui jettera la joie aux oreilles humaines,
 Si vous n’êtes plus là, cloches pleines de lumière,
 O cloches pleines de ciel ?
 
-Fuyez, voix militantes, les griffes positives.
+[p. 58] Fuyez, voix militantes, les griffes positives.
 Comme aux vieux jeudis saints désertez vos clochers.
 Mais n’allez pas trop vite, et regardez sur terre.
 Vous verrez tant de mains qui se tendent vers vous
@@ -895,7 +895,7 @@ Carillonner la gloire de nos jeunes croyances.
 
 *Lenoncourt, septembre 1905*
 
-## BALLADE
+## [p. 59] BALLADE
 
 *à Émile Gallé, maître verrier*
 
@@ -920,7 +920,7 @@ Pour les graver aux flancs de leurs vases de verre,
 Les fleurs transparentes, qui s’ouvrent le soir
 Et que l’aube hésitante et blême voit mourir.
 
-*au docteur Ph. Chaslin*
+[p. 60] *au docteur Ph. Chaslin*
 
 Ah ! j’aimerais aimer
 Une femme de sport.
@@ -945,7 +945,7 @@ Nos amours seraient rugissants et sauvages,
 Et les petits humains rabougris de nos villes,
 Fuiraient, effarouchés, dans leurs trous sans soleil.
 
-Un à un, se cachant derrière chaque motte,
+[p. 61] Un à un, se cachant derrière chaque motte,
 Tenant, dans leurs mains minces, des ébauchoirs de buis,
 Apparaîtraient de petits hommes, jolis et frêles,
 Parés d’un ruban rouge à leur veston.
@@ -965,7 +965,7 @@ Dans des marbres géants, nos muscles monstrueux.
 
 *Saint-Moritz, janvier 1904*
 
-## LES FANATIQUES
+## [p. 62] LES FANATIQUES
 
 > Je connais tes œuvres, c’est que tu n’es ni froid ni bouillant : oh si tu étais ou froid, ou bouillant ! Parce donc que tu es tiède, et que tu n’es ni froid, ni bouillant, je te vomirai de ma bouche.
 >
@@ -983,7 +983,7 @@ Et vous, petits harmoniums essoufflés,
 Qui, dans la brume illuminée des carrefours,
 Tremblotez des hymnes et des psaumes ;
 Et vous, fanfares bleues et rouges,
-Dont les tambours et les cymbales
+[p. 63] Dont les tambours et les cymbales
 Emplissent de prières les parcs et les squares,
 Je vous aime, je vous bénis.
 
@@ -1010,7 +1010,7 @@ Un frisson à travers les villes somnolentes,
 Et roulez, violents, stupides et sublimes
 Comme les incendies, les torrents et la mer.
 
-> Pars courageusement, laisse toutes les villes ;
+> [p. 65] Pars courageusement, laisse toutes les villes ;
 > Ne ternis plus tes pieds aux poudres du chemin,
 > Du haut de nos pensers vois les cités serviles
 > Comme les rocs fatals de l’esclavage humain.
@@ -1020,7 +1020,7 @@ Comme les incendies, les torrents et la mer.
 >
 > *Alfred de Vigny*
 
-## ARRIVÉE A LA CAMPAGNE
+## [p. 67] ARRIVÉE A LA CAMPAGNE
 
 O musique, musique des arbres,
 Bercez, bercez-moi.
@@ -1037,7 +1037,7 @@ Mentez, ô mentez-moi.
 Et chassez de mes yeux les misères des villes,
 Arbres, vent chaud, soleil…
 
-## PASTOURELLE
+## [p. 68] PASTOURELLE
 
 — Que faites-vous, paysanne, qui marchez au soleil ?
 — Je berce, beau Monsieur, je berce mon enfant.
@@ -1050,7 +1050,7 @@ Qu’à votre enfant joli ?
 — Je sais que je suis belle, mon homme me le dit,
 Je sais que je suis belle, et mon petit aussi.
 
-## LES PLATANES
+## [p. 69] LES PLATANES
 
 Je vous ai vu pencher sur les routes ardentes
 Vos mille petites mains remuantes et fraîches,
@@ -1069,7 +1069,7 @@ Vos mille petites mains altérées de noblesse,
 Et lasses d’embellir le chemin monotone
 Où rampe la misère de ces âmes sans grâce.
 
-Arbre aimant,
+[p. 70] Arbre aimant,
 Qui, pour dépenser ta sève exubérante,
 Voulus te partager,
 Tu te lasses parfois
@@ -1095,7 +1095,7 @@ En sentant se glisser le long de votre tige
 Et s’élever plus haut que vos cimes sereines
 La montée de leurs doutes et de leurs certitudes.
 
-## LE MÉLÈZE
+## [p. 72] LE MÉLÈZE
 
 L’arbre pleure, et dit :
 O mont nourricier,
@@ -1117,7 +1117,7 @@ L’ardeur de monter,
 S’il me faut toujours,
 Vivre dans ton ombre.
 
-J’aperçois partout,
+[p. 73] J’aperçois partout,
 Sur les pentes tièdes,
 Mes frères heureux
 Baignés de rayons.
@@ -1143,7 +1143,7 @@ O montagne froide,
 Les Vierges dociles
 Se fatiguent, un jour,
 Des baisers sur le front
-Qu’autorisent les mères.
+[p. 74] Qu’autorisent les mères.
 Et leurs cœurs gonflés
 Appellent dans les soirs,
 Des poitrines brûlantes,
@@ -1153,7 +1153,7 @@ De fillettes gardées.
 
 *Saint-Moritz, février 1904*
 
-Dans vos longues robes flottantes,
+[p. 75] Dans vos longues robes flottantes,
 Dans vos vêtements précieux,
 O mes amis, ô mes amies,
 Vous glissez, lassés, lents et pâles.
@@ -1173,7 +1173,7 @@ Regardez les champs, et les arbres ;
 Et puis regardez, regardez,
 Vos mains, vos vases et vos robes !
 
-## LE PÊCHEUR
+## [p. 76] LE PÊCHEUR
 
 Riez, joyeux rameurs, et vous barreuses blanches,
 Qui glissez au soleil sur vos barques ailées,
@@ -1193,7 +1193,7 @@ Les roseaux qui se froissent, les saules qui saluent,
 Et qui seul, toujours seul, sur le fleuve chantant,
 Attend, serré d’espoir, la minute qui vient.
 
-Tenez-vous par la main, fillettes, et marchez.
+[p. 77] Tenez-vous par la main, fillettes, et marchez.
 Dans l’ombre du mur gris qui s’éboule, passez,
 Arquez vos ventres fiers dans vos tabliers roses.
 Laissez dire à vos yeux si profondément clairs
@@ -1215,7 +1215,7 @@ Traînez vos corps inquiets le long des berges lentes ;
 Le fleuve est plein de soir, et vos âmes sont lourdes.
 Amants silencieux tenez-vous par la main.
 
-## SOUVENIR
+## [p. 78] SOUVENIR
 
 O paysage caressant,
 Tu me tiens, tu me domines,
@@ -1234,7 +1234,7 @@ Tu es mort, tu es mort…
 Et tu vis… Tu devins éternel, ô lumière,
 En passant par mes prunelles éblouies.
 Ils peuvent te détruire à grands coups de cognée
-Les bûcherons ingrats et les faiseurs de ponts ;
+[p. 79] Les bûcherons ingrats et les faiseurs de ponts ;
 Tu es en moi…
 Et moi-même, aurais beau me dissoudre,
 Tant que l’haleine errante de la terre
@@ -1244,7 +1244,7 @@ Spectacle qui fus doux à mes tristes journées,
 Tu vivras, tu vivras,
 Fatalement inclus dans ma substance même.
 
-— Nuages, nuages, nuages,
+[p. 80] — Nuages, nuages, nuages,
 Errants éternels,
 Luttez un peu, révoltez-vous !
 Défendez-vous, contre les vents qui vous entraînent.
@@ -1267,7 +1267,7 @@ Ils nous ont emportés dans leurs souffles.
 Et nous errons, altérés de musique,
 Cherchant un coin du ciel qui ne soit pas muet.
 
-## RÉVEIL
+## [p. 81] RÉVEIL
 
 Je vous ai trop aimés, paresseuses prairies,
 Saules qui m’endormez dans vos grises berceuses,
@@ -1288,7 +1288,7 @@ Qui passent, vivifiés par tes bruits magnifiques.
 
 *Bellegarde, août 1905*
 
-## LA MORT DES ARBRES
+## [p. 82] LA MORT DES ARBRES
 
 J’ai vu des yeux fermés sur des narines froides,
 J’ai vu des lèvres bleues et des fronts immobiles,
@@ -1305,7 +1305,7 @@ Je les vois suinter et se dissoudre,
 Et je vous vois tourner sur vos places publiques
 Des danses cliquetantes et puantes de morts.
 
-Arbres, recueillez-moi, je veux vous voir mourir.
+[p. 83] Arbres, recueillez-moi, je veux vous voir mourir.
 Oh ! laissez devant moi vos feuilles et vos graines
 Demander à la terre une mort parfumée ;
 Aux chants étincelants des cognées et des scies
@@ -1313,11 +1313,11 @@ Laissez vos troncs d’argent écraser les clairières,
 Et vos branches, monter au ciel, en flammes claires.
 Arbres, recueillez-moi ! je peux vous voir mourir.
 
-> Ne me laisse jamais seul avec la nature.
+> [p. 85] Ne me laisse jamais seul avec la nature.
 >
 > *Alfred de Vigny*
 
-— Ce doigt posé entre mes deux épaules ?
+[p. 87] — Ce doigt posé entre mes deux épaules ?
 — Va, travaille, travaille !
 Ta lampe fait sur la table un cercle clair,
 Serres-y ta pensée.
@@ -1334,7 +1334,7 @@ Ah ! derrière mon dos quelqu’un est là qui guette !
 Non, non ! tu ne peux pas ! je travaille ce soir ;
 Un essaim enchanté d’images me protège !…
 
-Ma barque, lentement descend le fil de l’eau.
+[p. 88] Ma barque, lentement descend le fil de l’eau.
 Les arbres sont penchés sur la rivière calme ;
 Un poisson saute en l’air en faisant un bruit plat ;
 A coups secs, un pêcheur fiche un pieu dans la rive.
@@ -1354,7 +1354,7 @@ Moi, je voudrais te prendre toute, par mes yeux,
 Je voudrais t’emporter toute, dans mon âme.
 AN à. SCOR)
 
-Ah ! ta sérénité, que peut-elle sur moi ?
+[p. 89] Ah ! ta sérénité, que peut-elle sur moi ?
 Quand tu veux te créer l’ombre d’une forêt,
 L’encens et la musique d’une cathédrale,
 Le mouvement et la lumière d’une cité,

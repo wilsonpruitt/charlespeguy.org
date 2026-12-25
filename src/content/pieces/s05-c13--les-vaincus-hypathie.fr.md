@@ -10,17 +10,17 @@ ocrSource: "Archive.org s4cahiersdelaquinz11pg text layer, 2026-12-24"
 ---
 AVERTISSEMENT
 
-Nous avons publié, formant le seizième cahier, cahier de Pâques, de la quatrième série, de M. Gabriel Ti-arieux, les Vaincus, — Joseph d'Arimathée, — trois actes ; les Vaincus forment une tiùlogie ; nous publions aujourd'hui, formant le treizième cahier, cahier de Pâques, de la cinquième série, la seconde pièce de cette trilogie, — Hypatie, — quatre actes.
+[p. 6] Nous avons publié, formant le seizième cahier, cahier de Pâques, de la quatrième série, de M. Gabriel Ti-arieux, les Vaincus, — Joseph d'Arimathée, — trois actes ; les Vaincus forment une tiùlogie ; nous publions aujourd'hui, formant le treizième cahier, cahier de Pâques, de la cinquième série, la seconde pièce de cette trilogie, — Hypatie, — quatre actes.
 
 Nos cahiers et nos séries mêmes sont préparées longtemps à l'avance et la plupart de nos cahiers sont indéplaçables dans nos séries ; ce cahier en particulier était tout prêt quand nous est parvenue la nouvelle de la mort de M. Ludovic Trarieux, décédé le dimanche i3 mars, dans la matinée.
 
 Retenu par son deuil, M. Gabriel Trarieux, lils du sénateur, n'a pu relire en seconde ses épreuves, qu'il avait corrigées en première ; nous les avons relues pour lui; pareillement nous avons lu et corrigé les épreuves de M. Clemenceau.
 
-M. Gabriel Trarieux nous avait proposé dès le principe, et avant la publication du. Joseph d'Arim,athée,de publier en forme d' avant-propos trois articles que M. Clemenceau avait jadis écrits sur les Vaincus dans la Dépêche de Toulouse et que lui, Trarieux, aimait particulièrement; comme gérant je ne pouvais qu'accueillir cette proposition, puisque tout auteur est libre dans son cahier; mais personnellement j'étais très heureux de l'accueillir, parce que, ainsi que je le disais dans le dernier cahier, les articles non politiques de M. Clemenceau me paraissent présenter beaucoup d'intérêt.
+M. Gabriel Trarieux nous avait proposé dès le principe, et avant la publication du. Joseph d'Arim,athée,de publier en forme d' avant-propos trois articles que M. Clemenceau avait jadis écrits sur les Vaincus dans [p. 7] la Dépêche de Toulouse et que lui, Trarieux, aimait particulièrement; comme gérant je ne pouvais qu'accueillir cette proposition, puisque tout auteur est libre dans son cahier; mais personnellement j'étais très heureux de l'accueillir, parce que, ainsi que je le disais dans le dernier cahier, les articles non politiques de M. Clemenceau me paraissent présenter beaucoup d'intérêt.
 
 Nous publions les trois articles de M. Clemenceau exactement tels qu'ils parurent dans la Dépêche ; nous n'avons fait dans ces trois articles que quelques corrections pour ainsi dire tj'pographiques, les textes d'un journal étant rarement conformes à la copie, au texte original ; nous nous sommes interdit toute correction de sens ou de texte proprement dite; l'intérêt de telles reproductions diminuerait considérablement si les textes étaient, si peu que ce fût, modifiés ; les textes que l'on va lire, fidèlement reproduits, remontent aux mois de juillet et d'août 1900 ; nos abonnés, qui savent lire, et qui sont des gens avertis, qui d'ailleurs n'ont point oublié par l'amnistie les événements de l'année 1900 et des années immédiatement précédentes, replaceront ces articles à leur date, feront d'eux-mêmes la mise au point, le peu de rajeunissement nécessaire, les quelques transpositions indispensables.
 
-Nous publions aujourd'hui et dès aujourd'hui ces trois articles formant avant-propos pour une raison tj'pographique et pour une raison toute organique ; pour une raison administrative et pour une raison littéraire; tj-pographiquement Savonarole forme un cahier beaucotip plus considérable qvC Hypatie ; organiquement Hypatie, étant la deuxième pièce, est au cœur de la treizième cahier de la cinquième série trilogie ; et c'est ici que devait venir un avant-propos général ; mis en tête, avant Joseph d' Arimaihée , il eût été trop loin de Savonarole, dont il parle également. • Voici donc des articles de journal reproduits, exactement, près de quatre ans après leur première publication ; c'est le plus grand éloge que l'on puisse faire d'un article de journal, que de le reproduire, quatre ans après sa première publication, et dans un périodique broché ; combien peu d'articles supporteraient cette épreuve.
+Nous publions aujourd'hui et dès aujourd'hui ces trois articles formant avant-propos pour une raison tj'pographique et pour une raison toute organique ; pour une raison administrative et pour une raison littéraire; tj-pographiquement Savonarole forme un cahier beaucotip plus considérable qvC Hypatie ; organiquement Hypatie, étant la deuxième pièce, est au cœur de la treizième cahier de la cinquième série [p. 8] trilogie ; et c'est ici que devait venir un avant-propos général ; mis en tête, avant Joseph d' Arimaihée , il eût été trop loin de Savonarole, dont il parle également. • Voici donc des articles de journal reproduits, exactement, près de quatre ans après leur première publication ; c'est le plus grand éloge que l'on puisse faire d'un article de journal, que de le reproduire, quatre ans après sa première publication, et dans un périodique broché ; combien peu d'articles supporteraient cette épreuve.
 
 Je me garderai de faire aucun commentaire dans un cahier d'œuvre, qui appartient tout entier à son auteur; et en outre il ne faut pas commenter des commentaires ; mais je ne puis m'empêcher de noter, dans les trois articles de M. Clemenceau, des jugements sur la politique, en général, qui me paraissent particulièrement précieux.
 
@@ -32,55 +32,55 @@ AVANT-PROPOS
 
 Georges Clemenceau
 
-LES VAINCUS
+[p. 11] LES VAINCUS
 
 Joseph d'Arimathée
 
 En dépit de notre Deschanel en zinc d'art, il y a encore une jeunesse française. Tandis que nos petits hommes d'Etat s'engraissent à crever en d'assez pauvres plaisirs, une autre génération se présente, haute, désintéressée, qui veut toute la vie, et ne conçoit l'action que comme un aboutissant de pensée. M. Gabriel Trarieux, fils du distingué sénateur de la Gironde, est de ces jeunes qui tâchent à retrouver la tradition française d'idéal dans les conflits humains où notre basse jeunesse politicienne n'a cherché, n'a voulu, que des satisfactions d'intérêts. Et comme il croit que le patriotisme ne consiste pas à s'habiller plus ou moins ridiculement, à rouler des yeux de fou et à agiter les bras en ailes de moulin à vent pour crier vive la France, comme il voit que l'esprit français plonge ses plus fortes racines dans les plus belles traditions d'antique humanité, l'idée lui est venue d'offrir à nos méditations quelques-uns de ces drames vivants où les grands ancêtres de l'homme par la pensée et par l'acte s'affirmèrent. Si ce jeune patriote, — plus véritablement français que tous les derviches de Déroulède, — nous convie à remonter avec lui aux grandes sources de
 
-II l'histoire, c'est dans l'espérance qu'il nous restera quelque chose de l'enseignement sublime, et que nous voudrons, au contact du plus haut idéal, nous refaire ce que furent nos anciens, à des heures: les fils de toute noblesse et de toute beauté.
+II [p. 12] l'histoire, c'est dans l'espérance qu'il nous restera quelque chose de l'enseignement sublime, et que nous voudrons, au contact du plus haut idéal, nous refaire ce que furent nos anciens, à des heures: les fils de toute noblesse et de toute beauté.
 
 Ainsi je comprends la puissante trilogie des Vaincus où M. Trarieux fait passer devant nous, dans la tragédie de la vie et de la mort, Jésus, Hypatie, Savonarole. Le divin Juif, la vierge Alexandrine exhalant l'âme grecque sous le poignard du crucifié, le dominicain de Saint-Marc fomentant la révolte de l'esprit de Jésus contre les actes nés du triomphe de Jésus, quelle leçon dans ce seul rapprochement ! On ne peut attendra de moi que j'enferme un tel sujet dans les étroites limites d'un article. J'ai seulement pour dessein de dire un mot aujourd'hui du premier de ces trois drames : Joseph d'Arimathée. Il ne s'agit point ici de refaire pour le lecteur, qui en est saturé, le drame dont nous ne connaissons d'ailleurs que la légende. M. Gabriel Trarieux en a tiré le légitime parti d'interprétation qui est dans le droit du poète et du penseur. Respectueux de la tradition sacrée qui fait la trame des chants doux et tragiques de l'Evangile, il y cherche moias la divinité humanisée que l'homme qui s'y magnifie jusqu'aux suprêmes beautés de l'idéal. Loin d'en être diminué, le drame puise ainsi aux sources de l'humanité, en action vers l'espérance, une incomparable grandeur.
 
-On a depuis dix-neuf cents ans épuisé tous les commentaires sur l'événement, tous les jugements sur les personnages. Le fanatisme religieux et la politique firent cette œuvre de mort. Depuis les premiers temps de l'humanité jusqu'à nos jours c'est en de telles besognes que nous dépensons la vie. Hanan, Caïphe, Judas, Pilate, Pierre, Jésus même sont des personnages éternels de l'éternel conflit d'humanité. Les noms changent, et les formes, et les cadres. Le fonds demeure. Toujours le fanatisme refuse de se rendre, la violence de s'apaiser. Toujours le dogmatique, enragé d'impuissance, veut la mort du rêveur dont l'esprit chargé de vie s'envole au delà de la lettre rigide qui tue. Toujours le politique, lâche, contresigne, avec la conscience plus ou moins nette de son crime, le meurtre qui lui est demandé. Toujours une trahison surgit du fond de la bassesse humaine. Toujours le penseur expie plus ou moins cruellement le crime d'avoir pensé. Toujours de l'injuste supplice naît l'espérance d'une justicefuture. Toujours le parti de la justice, triomphant après de longs efforts, devient, — parce qu'il est d'hommes, — injuste à son tour. Toujours la lutte recommence : l'appel au droit dans la bouche du vaincu, la haine de l'idéal au cœur farouche du maître dans sa victoire.
+On a depuis dix-neuf cents ans épuisé tous les commentaires sur l'événement, tous les jugements sur les personnages. Le fanatisme religieux et la politique firent cette œuvre de mort. Depuis les premiers temps de l'humanité jusqu'à nos jours c'est en de telles [p. 13] besognes que nous dépensons la vie. Hanan, Caïphe, Judas, Pilate, Pierre, Jésus même sont des personnages éternels de l'éternel conflit d'humanité. Les noms changent, et les formes, et les cadres. Le fonds demeure. Toujours le fanatisme refuse de se rendre, la violence de s'apaiser. Toujours le dogmatique, enragé d'impuissance, veut la mort du rêveur dont l'esprit chargé de vie s'envole au delà de la lettre rigide qui tue. Toujours le politique, lâche, contresigne, avec la conscience plus ou moins nette de son crime, le meurtre qui lui est demandé. Toujours une trahison surgit du fond de la bassesse humaine. Toujours le penseur expie plus ou moins cruellement le crime d'avoir pensé. Toujours de l'injuste supplice naît l'espérance d'une justicefuture. Toujours le parti de la justice, triomphant après de longs efforts, devient, — parce qu'il est d'hommes, — injuste à son tour. Toujours la lutte recommence : l'appel au droit dans la bouche du vaincu, la haine de l'idéal au cœur farouche du maître dans sa victoire.
 
-Rien, mieux que l'histoire du Christ après sa mort, ne fait apparaître cette trame étrange du bien et du mal, tour à tour issus l'un de l'autre, où l'homme brode sur la sombre chaîne des jours les caprices de son « progrès ». Voici un réformateur, — je crois que ce n'est pas manquer de respect à Jésus de le désigner sous ce nom, — un réformateur, qui, comme beaucoup d'autres, paye de sa vie son triomphe. Il a dit aux hommes : « Aimez-vous ! » et pour cette parole impie il faut qu'on le fasse mourir. Le mauvais disciple le trahit, le meilleur le renie, les autres terrifiés se sauvent. L'Eglise et le pouvoir laïque le condamnent, l'armée le cloue au poteau d'infamie, et il vient à peine de rendre le dernier soupir que déjà il entre dans la victoire. Mis au tombeau, il ressuscite, apparaît à ceux qui l'ont aimé. II ressuscite en corps, dit le matérialisme grossier des chrétiens. Il ressuscite en esprit, proclame le philosophe, sachant que le penseur survit en l'âme de ceux que ses paroles éveillèrent à l'idée. Les grands morts de l'histoire ne sont-ils pas plus vivants, n'ont-ils pas plus de part à la détermination de nos actes que toutes les impuissances sonores dont notre démocratie tumultueuse emplit chaque matin les cuivres de sa Renommée?
+Rien, mieux que l'histoire du Christ après sa mort, ne fait apparaître cette trame étrange du bien et du mal, tour à tour issus l'un de l'autre, où l'homme brode sur la sombre chaîne des jours les caprices de son « progrès ». Voici un réformateur, — je crois que ce n'est pas manquer de respect à Jésus de le désigner sous ce nom, — un réformateur, qui, comme beaucoup d'autres, paye de sa vie son triomphe. Il a dit aux hommes : « Aimez-vous ! » et pour cette parole impie il faut qu'on le fasse mourir. Le mauvais disciple le trahit, le meilleur le renie, les autres terrifiés se sauvent. L'Eglise et le pouvoir laïque le condamnent, l'armée le cloue au poteau d'infamie, et il vient à peine de rendre le [p. 14] dernier soupir que déjà il entre dans la victoire. Mis au tombeau, il ressuscite, apparaît à ceux qui l'ont aimé. II ressuscite en corps, dit le matérialisme grossier des chrétiens. Il ressuscite en esprit, proclame le philosophe, sachant que le penseur survit en l'âme de ceux que ses paroles éveillèrent à l'idée. Les grands morts de l'histoire ne sont-ils pas plus vivants, n'ont-ils pas plus de part à la détermination de nos actes que toutes les impuissances sonores dont notre démocratie tumultueuse emplit chaque matin les cuivres de sa Renommée?
 
-Donc Jésus, dès sa mort, se retrouva vivant parmi les hommes qui, l'ayant fait mourir, croyaient stupidement, comme on fait encore aujourd'hui, que tuer l'homme c'est se débarrasser de l'idée. Jésus mort était plus vivant que jamais, et loin que ce fût un miracle, au sens vulgaire du mot, il faut voir là l'acte fondamental de toute évolution humaine. Inspiré peut-être par une phrase de Renan, M. Gabriel Trarieux a voulu montrer le processus physiologique de ce prodige de tous les jours. Joseph d'Arimathée ensevelit le corps du supplicié, raconte la légende. Pourquoi le même sentiment de charité suprême n'aurait-il pas poussé quelques heures plus tard le même Rahhi à transporter secrètement le cadavre en quelque cachette mystérieuse pour éviter une profanation trop probable de la part des sectaires en fureur ? Pourquoi, trouvant le tombeau vide, les saintes femmes affolées et plus tard les disciples pleurant leur lâcheté n'auraient-ils pas vu se dresser devant eux l'image du Maître ? Pourquoi n'auraient-ils pas entendu sa voix ? Pourquoi ne leur aurait-il pas commandé de prolonger son enseignement au delà de sa courte vie ? Pourquoi la parole sacrée ne se seraitelle pas ainsi propagée jusqu'à Paul qui allait la semer à pleines mains dans l'âpre sillon des Gentils ?
+Donc Jésus, dès sa mort, se retrouva vivant parmi les hommes qui, l'ayant fait mourir, croyaient stupidement, comme on fait encore aujourd'hui, que tuer l'homme c'est se débarrasser de l'idée. Jésus mort était plus vivant que jamais, et loin que ce fût un miracle, au sens vulgaire du mot, il faut voir là l'acte fondamental de toute évolution humaine. Inspiré peut-être par une phrase de Renan, M. Gabriel Trarieux a voulu montrer le processus physiologique de ce prodige de tous les jours. Joseph d'Arimathée ensevelit le corps du supplicié, raconte la légende. Pourquoi le même sentiment de charité suprême n'aurait-il pas poussé quelques heures plus tard le même Rahhi à transporter secrètement le cadavre en quelque cachette mystérieuse pour éviter une profanation trop probable de la part des sectaires en fureur ? Pourquoi, trouvant le tombeau vide, les saintes femmes affolées et plus tard les disciples pleurant leur lâcheté n'auraient-ils pas vu se dresser devant eux l'image du Maître ? Pourquoi n'auraient-ils pas entendu sa voix ? Pourquoi ne leur aurait-il pas commandé de prolonger son enseignement au delà de [p. 15] sa courte vie ? Pourquoi la parole sacrée ne se seraitelle pas ainsi propagée jusqu'à Paul qui allait la semer à pleines mains dans l'âpre sillon des Gentils ?
 
 C'est de cette hypothèse que M. Gabriel Trarieux a fait le pivot de son drame. Dans une suite de scènes, très simples mais très habilement développées, il nous fait voir la résurrection en esprit autrement belle, autrement tragique que l'autre. Je ne veux point faire l'éloge de son art. Il n'est point de ces jeunes qui ont besoin de la bienveillance des vieux. Il a révélé dans sa trilogie les plus remarquables qualités d'écrivain, de poète, de penseur. Il saura s'imposer, dans la suite des temps, par son œuvre.
 
 Mais je n'en ai point fini avec son Joseph d'Arimathée. Si, comme je le crois, l'idée première de son drame est venue à M. Trarieux de Renan, ce qui appartient en toute propriété à M. Trarieux lui-même c'est la création d'un personnage d'apparence énigmatique, Céphas, que Jésus tente de son idéalisme et qui ne se rend au Maître qu'après le supplice et la résurrection. Céphas, bon riche, aime Jésus. Mais quand le prophète lui propose d'abandonner tous ses biens pour le suivre, il recule effaré et remet l'événement à plus tard. Cependant Jésus meurt et ressuscite. Marie de Magdala l'a vu, il lui a parlé. A Emmaus, il a rompu le pain avec les pèlerins. En Galilée ! En Galilée ! tous les disciples en Galilée, pour prêcher la parole sainte ! Céphas, d'un œil troublé, les regarde partir. En lui le miracle s'accomplit comme en Marie Madeleine. Il n'a pas vu Jésus, mais il le sent passer dans l'air. Il comprend désormais les divines paroles : « Abandonne tes biens, et suis-moi ! »
 
-Il va suivre les apôtres en Galilée. D'un geste Joseph d'Ariniathée l'arrête : « Veux-tu voir Jésus? » Et ouvrant le caveau où le corps est caché, il le lui montre. Joseph d'Arimathée, qui sait que le miracle de Marie Madeleine est une hallucination de l'amour, ayant le fait brutal en son pouvoir, n'en veut pas garder pour lui seul le secret. Géphas regarde, et recule effrayé, maudissant la vérité dure qui casse les ailes du beau rêve. Mais son hésitation n'est que d'un moment. Il se redresse en rébellion contre une vérité qui n'est qu'incomplètement vraie. « Que Jésus soit mort ou qu'il vive, il a vécu, il vit en moi ! » Le mystère de l'esprit immortel se révèle à l'àme faible soudainement raffermie. L'idée survit aux créateurs. L'idéal de Jésus mort reste vivant parmi les hommes vivants. C'est Marie Madeleine qui a raison. « Il suffit d'aimer », crie Céphas qui, sans se laisser arrêter par la vue du cadavre, va suivre les disciples à la recherche de l'esprit en Galilée. Qui refusera d'admirer cette haute conception du mouvement chrétien où M. Gabriel Trarieux a mis une fleur d'idéalisme trop délicatement belle pour un siècle de religion sans foi ?
+[p. 16] Il va suivre les apôtres en Galilée. D'un geste Joseph d'Ariniathée l'arrête : « Veux-tu voir Jésus? » Et ouvrant le caveau où le corps est caché, il le lui montre. Joseph d'Arimathée, qui sait que le miracle de Marie Madeleine est une hallucination de l'amour, ayant le fait brutal en son pouvoir, n'en veut pas garder pour lui seul le secret. Géphas regarde, et recule effrayé, maudissant la vérité dure qui casse les ailes du beau rêve. Mais son hésitation n'est que d'un moment. Il se redresse en rébellion contre une vérité qui n'est qu'incomplètement vraie. « Que Jésus soit mort ou qu'il vive, il a vécu, il vit en moi ! » Le mystère de l'esprit immortel se révèle à l'àme faible soudainement raffermie. L'idée survit aux créateurs. L'idéal de Jésus mort reste vivant parmi les hommes vivants. C'est Marie Madeleine qui a raison. « Il suffit d'aimer », crie Céphas qui, sans se laisser arrêter par la vue du cadavre, va suivre les disciples à la recherche de l'esprit en Galilée. Qui refusera d'admirer cette haute conception du mouvement chrétien où M. Gabriel Trarieux a mis une fleur d'idéalisme trop délicatement belle pour un siècle de religion sans foi ?
 
 Hélas ! que n'est-il possible d'arrêter là l'histoire du Christ ressuscité ? Il faut poursuivre. Il faut savoir ce que les apôtres du Galiléen et les apôtres des apôtres ont fait de cet esprit d'amour qui fit la vraie résurrection de leur Dieu. Il faut connaître comment, au nom de Jésus, prêchant la vie de l'amour, fut réinstitué le régime de haine et de mort ; comment, par l'autorité du Christ martyr, sous le voile des préceptes de bonté, se perpétra le régime de violence auquel Jésus, dans sa candeur, adjurait les hommes de mettre fin. Qui ne sait
 
-JOSEPH D ARlMAïHEE pas cela, qui ne le comprend pas, n'aura pas le secret de l'homme, mieux gardé que celui de Joseph d'Arimathée. Allez au saint sépulcre voir une foule idolâtre, sous le bâton des Turcs, user ses lèvres à la pierre du tombeau. Ces chrétiens croient que c'est adorer Jésus, et l'idée ne leur vient pas que l'acte de la plus vulgaire bonté les mettrait plus près de leur Dieu que ce fétichisme de cadavre. C'est qu'il y a en nous deux évolutions qui ne sont ni synchrones, ni parallèles : l'évolution des pensées, l'évolution des actes. L'erreur capitale est de croire que la pensée détermine l'acte immédiatement d'une façon nécessaire. L'atavisme inconscient qui nous tient sous sa loi de fer ne permet pas qu'il en soit ainsi. Notre vie est de réflexes plus que de volitions. Les idées de Jésus étaient déjà bien vieilles quand Jésus naquit. Six cents ans auparavant la parole de Çakya-Mouni avait enflammé l'Inde. Je ne dis rien des précurseurs. Depuis des siècles et des siècles les plus belles paroles sont dites. Il n'y a plus que les actes à venir. Dans la trilogie de M. Trarieux, Hypatie et Savonarole nous en offrent une triste histoire.
+JOSEPH D ARlMAïHEE [p. 17] pas cela, qui ne le comprend pas, n'aura pas le secret de l'homme, mieux gardé que celui de Joseph d'Arimathée. Allez au saint sépulcre voir une foule idolâtre, sous le bâton des Turcs, user ses lèvres à la pierre du tombeau. Ces chrétiens croient que c'est adorer Jésus, et l'idée ne leur vient pas que l'acte de la plus vulgaire bonté les mettrait plus près de leur Dieu que ce fétichisme de cadavre. C'est qu'il y a en nous deux évolutions qui ne sont ni synchrones, ni parallèles : l'évolution des pensées, l'évolution des actes. L'erreur capitale est de croire que la pensée détermine l'acte immédiatement d'une façon nécessaire. L'atavisme inconscient qui nous tient sous sa loi de fer ne permet pas qu'il en soit ainsi. Notre vie est de réflexes plus que de volitions. Les idées de Jésus étaient déjà bien vieilles quand Jésus naquit. Six cents ans auparavant la parole de Çakya-Mouni avait enflammé l'Inde. Je ne dis rien des précurseurs. Depuis des siècles et des siècles les plus belles paroles sont dites. Il n'y a plus que les actes à venir. Dans la trilogie de M. Trarieux, Hypatie et Savonarole nous en offrent une triste histoire.
 
 La Dépêche, de Toulouse, dans son numéro daté du vendredi 3 août igoo, publiait l'article suivant :
 
-Hypatie
+[p. 19] Hypatie
 
 Le Galiléen a vaincu : Jxilien mourant l'avait dit. Depuis quatre cents ans le crucifié a trouvé dans la mort la royauté que proclamait linscription dérisoire de la croix. Il a la royauté de ce misérable Israël que le Père choisit pour son peuple et que le Fils laisse aux malédictions du temps et de l'espace. La royauté de l'Occident que Paul apporta dans Athènes et dans Rome du môle de Séleucie. Car le monde romain traverse la grande crise qui voit naître et mourir les dieux de l'homme épouvanté. L'Olympe a tremblé sur sa base. Ce n'est plus le grand Zeus qui fronce le sourcil, c'est le Christ lamentable qui se lève du tombeau. L'Olympe a tremblé et tout le chœur des Immortels est précipité dans l'abîme où l'attendaient les Titans, où le Dieu nouveau quelque jour ira les rejoindre. Car l'homme est ainsi qu'il se veut des maîtres souverains dans le ciel et sur la terre, pour les entre-choquer, pour les détruire et se faire d'un changement de servitude ce qu'il appelle sa liberté.
 
-Les anciens Dieux sont morts. Julien César-Auguste, Hypatie, reine par la science et par la beauté, ont entrepris contre le destin même de prolonger la vie divine achevée. Ils n'ont pu qu'éterniser les douloureuses funérailles. Les Dieux ne vivent plus désormais que dans les fugitives mémoires qui ont reçu d'eux l'empreinte suprême de beauté. Ils sont de l'histoire humaine et ne finiront vraiment qu'avec l'Humanité. En attendant, il faut à l'homme d'autres Puissances suprêmes en qui il puisse achever son propre mystère, Zeus est mort. Isis, Mithra, Jésus se présentent. Renan constate que Mithra faillit l'emporter sur Jésus. Au temps d'Hypatie Jésus était définitivement vainqueur, et M. Gabriel Trarieux n'a eu à représenter que les dernières convulsions de l'Hellénisme sous la Croix triomphante.
+Les anciens Dieux sont morts. Julien César-Auguste, Hypatie, reine par la science et par la beauté, ont entrepris contre le destin même de prolonger la vie divine achevée. Ils n'ont pu qu'éterniser les [p. 20] douloureuses funérailles. Les Dieux ne vivent plus désormais que dans les fugitives mémoires qui ont reçu d'eux l'empreinte suprême de beauté. Ils sont de l'histoire humaine et ne finiront vraiment qu'avec l'Humanité. En attendant, il faut à l'homme d'autres Puissances suprêmes en qui il puisse achever son propre mystère, Zeus est mort. Isis, Mithra, Jésus se présentent. Renan constate que Mithra faillit l'emporter sur Jésus. Au temps d'Hypatie Jésus était définitivement vainqueur, et M. Gabriel Trarieux n'a eu à représenter que les dernières convulsions de l'Hellénisme sous la Croix triomphante.
 
 Le sujet devait tenter par sa grandeur le jeune idéaliste qui constate que nos révolutions ont changé les paroles plutôt que les actes, et que, pour sauver l'homme des déceptions qu'il se cause à lui-même, rien n'est plus fort que l'éternelle leçon de l'idée. Sans doute, comme j'ai déjà dit, l'action ne suit que de très loin l'idée, mais mal ou bien, tôt ou tard, une loi fatale veut qu'elle la suive, et tout ce qui aftermit l'idée, tout ce qui la répand, tout ce qui la fait plus juste et plus belle, tout ce qui la rend plus digne d'être aimée, tout ce qui suscite au cœur l'envie de la servir, prépare et crée, pour une part, les actes bons qui en devront sortir. Voilà ce qu'il ne faut pas se lasser de dire, de suggérer, de répéter, dans l'invincible espérance du triomphe de la pensée.
 
 La leçon de l'idée dans la bataille de Jésus contre Hypatie, comme dans la bataille de Savonarole contre l'Église, c'est que le changement théâtral des cultes et des Dieux n'est qu'une transformation de* décors, un tumultueux conflit d'apparences, ime substitution
 
-HYPATIE dramatique de mots et de gestes nouveaux à des mots, à des gestes usés, dans le cadre d'une action continue d'égoïsme mobile diversement paré. Une ornementation de la vie se change : l'éternel fonds humain demeure. Dès que l'homme est sorti de la sauvagerie, la morale de tous ses Dieux s'équivaut. Nul ne prêche le mal, tous le font par la prétention de détenir une indémontrable vérité que l'absence de preuves conduit à imposer, en quelque forme, par la violence. Socrate, Jésus, Jean Huss disent la même histoire. La faillite de tous les dogmes est la même. C'est bien pour cela que l'Église met tant d'acharnement à faire proclamer par tous ses prophètes de bonne ou de mauvaise foi la banqueroute de la connaissance. Il s'agit, parce que nous ne savons pas tout, de nous persuader que nous ne savons rien. Je consens que nous ne savons pas grand chose. Mais dites ce que nous ont donné ces messagers du ciel, porteurs d'affirmations sans preuves qui remplacent les contrôles de l'expérience par la trop commode formule : « Il faut croire parce que j'ai dit. » Je sais que Jésus ne prétendait pas connaître. Il n'apportait pas, comme Socrate, des explications des choses. Il disait simplement : « Ne vous tuez pas, ne vous jugez pas, aimezvous. » Sa défaite n'en est que plus notable. Çakya- Mouni qui, six cents ans plus tôt, prêcha la bonté comme lui, appuyait sa prédication d'une doctrine du monde. Jésus n'eut qu'un mot: « Soyez bons. » Sa faillite n'en est que plus éclatante. Car, sans parler des massacres séculaires venus du triomphe de la Croix, l'histoire même d'Hypatie montre que dès les premiers âges, la prédication de bonté aboutit aux actes de mort. Jésus contre Hypatie : l'un des plus beaux duels de l'histoire ! La lutte épique de Julien contre le crucifié tient à la politique par trop de côtés, le philosophe hellène se trouvant empereur. Autour d'Hypatie, sans doute, M. Trarieux l'a très habilement montré, la politique noue ses intrigues ; mais la noble femme qui fut la dernière incarnation de l'Hellénisme plane très haut au-dessus de ces misères. Sans doute elle ne pourra se défendre d'un moment d'espoir à la nouvelle de la révolte d'un Héraclien, tant la défaite de l'idée paraît amère aux plus grands cœurs. Mais ces coups de partie même ne sont que les convulsions dernières de l'organisme épuisé qui ne veut pas mourir. Ce ne sont là que des secousses d'agonie. La mort vient, la mort est venue. Hypatie elle-même comprend qu'elle est vaincue. Elle est vaincue, mais elle n'en jette pas moins dans le monde son appel confiant à l'avenir. Elle est vaincue, et parce qu'elle est vaincue, elle s'attache plus obstinément à l'idée que purifient les défaites et que les victoires souillent d'une gangue d'humanité. Pour mourir, — pour dormir, faudrait-il dire, — l'idée se fait plus belle et plus pure en vue du réveil prochain des renaissances. L'idée d'Hypatie, l'idée de l'Hellénisme victorieux ou défaillant, c'est la beauté, l'idéal de beauté avec tout ce qui se peut vouloir et faire de ses réalisations concevables. Et c'est là justement ce qui ne touche point Jésus semant sa divine bonté à tous les carrefours. Hypatie contre Jésus. La Grèce toujours contre sa mère l'Asie, la beauté contre la bonté, fût-il jamais plus passionnante tragédie ?
+HYPATIE [p. 21] dramatique de mots et de gestes nouveaux à des mots, à des gestes usés, dans le cadre d'une action continue d'égoïsme mobile diversement paré. Une ornementation de la vie se change : l'éternel fonds humain demeure. Dès que l'homme est sorti de la sauvagerie, la morale de tous ses Dieux s'équivaut. Nul ne prêche le mal, tous le font par la prétention de détenir une indémontrable vérité que l'absence de preuves conduit à imposer, en quelque forme, par la violence. Socrate, Jésus, Jean Huss disent la même histoire. La faillite de tous les dogmes est la même. C'est bien pour cela que l'Église met tant d'acharnement à faire proclamer par tous ses prophètes de bonne ou de mauvaise foi la banqueroute de la connaissance. Il s'agit, parce que nous ne savons pas tout, de nous persuader que nous ne savons rien. Je consens que nous ne savons pas grand chose. Mais dites ce que nous ont donné ces messagers du ciel, porteurs d'affirmations sans preuves qui remplacent les contrôles de l'expérience par la trop commode formule : « Il faut croire parce que j'ai dit. » Je sais que Jésus ne prétendait pas connaître. Il n'apportait pas, comme Socrate, des explications des choses. Il disait simplement : « Ne vous tuez pas, ne vous jugez pas, aimezvous. » Sa défaite n'en est que plus notable. Çakya- Mouni qui, six cents ans plus tôt, prêcha la bonté comme lui, appuyait sa prédication d'une doctrine du monde. Jésus n'eut qu'un mot: « Soyez bons. » Sa faillite n'en est que plus éclatante. Car, sans parler des massacres séculaires venus du triomphe de la Croix, l'histoire même d'Hypatie montre que dès les premiers âges, la prédication de bonté aboutit aux actes de mort. Jésus contre Hypatie : l'un des plus beaux duels de [p. 22] l'histoire ! La lutte épique de Julien contre le crucifié tient à la politique par trop de côtés, le philosophe hellène se trouvant empereur. Autour d'Hypatie, sans doute, M. Trarieux l'a très habilement montré, la politique noue ses intrigues ; mais la noble femme qui fut la dernière incarnation de l'Hellénisme plane très haut au-dessus de ces misères. Sans doute elle ne pourra se défendre d'un moment d'espoir à la nouvelle de la révolte d'un Héraclien, tant la défaite de l'idée paraît amère aux plus grands cœurs. Mais ces coups de partie même ne sont que les convulsions dernières de l'organisme épuisé qui ne veut pas mourir. Ce ne sont là que des secousses d'agonie. La mort vient, la mort est venue. Hypatie elle-même comprend qu'elle est vaincue. Elle est vaincue, mais elle n'en jette pas moins dans le monde son appel confiant à l'avenir. Elle est vaincue, et parce qu'elle est vaincue, elle s'attache plus obstinément à l'idée que purifient les défaites et que les victoires souillent d'une gangue d'humanité. Pour mourir, — pour dormir, faudrait-il dire, — l'idée se fait plus belle et plus pure en vue du réveil prochain des renaissances. L'idée d'Hypatie, l'idée de l'Hellénisme victorieux ou défaillant, c'est la beauté, l'idéal de beauté avec tout ce qui se peut vouloir et faire de ses réalisations concevables. Et c'est là justement ce qui ne touche point Jésus semant sa divine bonté à tous les carrefours. Hypatie contre Jésus. La Grèce toujours contre sa mère l'Asie, la beauté contre la bonté, fût-il jamais plus passionnante tragédie ?
 
 Après d'autres, M. Gabriel Trarieux s'est essayé à nous rendre cette Alexandrie de philosophes, de moines et de courtisanes, où se trouvent rassemblés, comme au
 
-HYPATIE dernier creuset d'une alchimie sociale séculaire, tous les éléments représentatifs de l'ancien monde et du nouveau pour l'amalgame neuf d'humanité qui se prépare. La fantaisie peut ici se donner une assez belle carrière. Mais l'œuvre ne prêtant point aux développements exquis où s'est complu Anatole France dans sa Thaïs, M. Trarieux s'est sagement contenté des indications nécessaires au cadre de sa tragédie. Je ne dirai point la pièce pour laisser le plaisir des heureuses découvertes au lecteur. Je présente seulement quatre personnages, Hypatie, Cyrille évêque, Oreste préfet, Krysès. Cyrille est un de ces évoques des chrétientés primitives qui si souvent prêchèrent l'Évangile en donnant de la pioche dans les temples et du bâton et de l'épée sur les fidèles des Dieux païens. Quand Hypatie se voit par anticipation victorieuse, dans l'attente du succès d'Héraclien, elle repousse avec horreur l'offre sanglante d'Oreste qui lui propose de jeter Cyrille et les siens aux lions de Numidie. CjTille, au contraire, n'a d'autres propos que de faire venir ses moines assassins du désert pour les lancer en horde meurtrière sur Théon, sur Hypatie, sur ceux qui osent les suivre au temple d'Apollon. Et quand le sang a coulé, quand le crime est accompli, écoutez ses paroles :
+HYPATIE [p. 23] dernier creuset d'une alchimie sociale séculaire, tous les éléments représentatifs de l'ancien monde et du nouveau pour l'amalgame neuf d'humanité qui se prépare. La fantaisie peut ici se donner une assez belle carrière. Mais l'œuvre ne prêtant point aux développements exquis où s'est complu Anatole France dans sa Thaïs, M. Trarieux s'est sagement contenté des indications nécessaires au cadre de sa tragédie. Je ne dirai point la pièce pour laisser le plaisir des heureuses découvertes au lecteur. Je présente seulement quatre personnages, Hypatie, Cyrille évêque, Oreste préfet, Krysès. Cyrille est un de ces évoques des chrétientés primitives qui si souvent prêchèrent l'Évangile en donnant de la pioche dans les temples et du bâton et de l'épée sur les fidèles des Dieux païens. Quand Hypatie se voit par anticipation victorieuse, dans l'attente du succès d'Héraclien, elle repousse avec horreur l'offre sanglante d'Oreste qui lui propose de jeter Cyrille et les siens aux lions de Numidie. CjTille, au contraire, n'a d'autres propos que de faire venir ses moines assassins du désert pour les lancer en horde meurtrière sur Théon, sur Hypatie, sur ceux qui osent les suivre au temple d'Apollon. Et quand le sang a coulé, quand le crime est accompli, écoutez ses paroles :
 
 Ainsi Dieu s'est réservé la vengeance ! Hier ils formaient des desseins superbes... les voici fauchés comme l'ivraie et l'Eglise triomphe en tous lieux... Rendons à César le glaive de César. Pour ceux dont les mains furent souillées (c'est lui qui les a conduits à VassassinatJ, — bien que le sang répandu soit impie, — nous ferons des pénitences publiques, et ils jeûneront le temps prescrit. Or, nous tous, rendons gloire à celui de qui procède toute victoire, à Dieu, Père, Fils et Esprit. Ainsi soit-il !
 
-Cherchez maintenant comment le mot qui fut jeté de la montagne : « Tu ne tueras pas », peut officiellement se traduire en ces meurtres pieux. Socrate buvant la ciguë, Anaxagore fuyant pour sauver sa tête, Aspasie poursuivie pour avoir discouru des phénomènes célestes et arrachée seulement à ses juges par les larmes de Périclès, sont des traits d'intolérance hellénique que je n'essaie point d'atténuer. Mais combien rares ! Et même si l'on y joint Ésope précipité, — peut-être, — du haut de la roche Hyampée pour on ne sait quelle querelle avec les prêtres de la rocailleuse Pytho, quelle comparaison possible avec les massacres chrétiens, les supplices, les bûchers institués au nom de la parole de douceur et de bonté ! Ouvrez l'Évangile : le progrès dans les mots est immense, bien que les préceptes soient séculairement antérieurs à Jésus. Regardez les actes : ils sont pires. Je sais qu'il y a le cirque. Mais, en aucune façon n'est-il imputable à l'Hellénisme. Si l'arène sanglante où le Romain mettait sa joie devint le théâtre abominable des vengeances religieuses, ce crime est de la barbarie romaine, non de tradition hellénique. Et en regard d'un chrétien massacré dans le cirque, combien de milliers de supplices et de meurtres a-t-il fallu pour satisfaire l'esprit chrétien de représailles. N'oublions pas que ce siècle même a vu des « infidèles » monter sur les bûchers de l'Église en Espagne.
+[p. 24] Cherchez maintenant comment le mot qui fut jeté de la montagne : « Tu ne tueras pas », peut officiellement se traduire en ces meurtres pieux. Socrate buvant la ciguë, Anaxagore fuyant pour sauver sa tête, Aspasie poursuivie pour avoir discouru des phénomènes célestes et arrachée seulement à ses juges par les larmes de Périclès, sont des traits d'intolérance hellénique que je n'essaie point d'atténuer. Mais combien rares ! Et même si l'on y joint Ésope précipité, — peut-être, — du haut de la roche Hyampée pour on ne sait quelle querelle avec les prêtres de la rocailleuse Pytho, quelle comparaison possible avec les massacres chrétiens, les supplices, les bûchers institués au nom de la parole de douceur et de bonté ! Ouvrez l'Évangile : le progrès dans les mots est immense, bien que les préceptes soient séculairement antérieurs à Jésus. Regardez les actes : ils sont pires. Je sais qu'il y a le cirque. Mais, en aucune façon n'est-il imputable à l'Hellénisme. Si l'arène sanglante où le Romain mettait sa joie devint le théâtre abominable des vengeances religieuses, ce crime est de la barbarie romaine, non de tradition hellénique. Et en regard d'un chrétien massacré dans le cirque, combien de milliers de supplices et de meurtres a-t-il fallu pour satisfaire l'esprit chrétien de représailles. N'oublions pas que ce siècle même a vu des « infidèles » monter sur les bûchers de l'Église en Espagne.
 
-Faut-il parler d'Oreste, préfet d'Alexandrie? C'est le type du politique de tous les temps, ayant pour principal souci de se ranger du côté des plus forts. Il se rapproche d'Hypatie quand il croit la victoire d'Héraclien possible, et cherche à la tenter de la possession du pouvoir. Si l'on ne peut dire exactement qu'il l'aime, du moins la convoite-t-il avec ardeur, ébloui de sa beauté. Mais tous ses pièges sont trop bas pour une âme si haute.
+Faut-il parler d'Oreste, préfet d'Alexandrie? C'est le type du politique de tous les temps, ayant pour principal souci de se ranger du côté des plus forts. Il se rapproche d'Hypatie quand il croit la victoire d'Héraclien possible, et cherche à la tenter de la possession du pouvoir. Si l'on ne peut dire exactement qu'il l'aime, [p. 25] du moins la convoite-t-il avec ardeur, ébloui de sa beauté. Mais tous ses pièges sont trop bas pour une âme si haute.
 
 Le danger prend une autre forme aux yeux de la vierge païenne. Krysès, un Grec converti au Christ, est venu de la Thébaïde pour achever la victoire de Jésus dans Alexandrie. Aux excitations furieuses de Cyrille il oppose la parole de paix tombée de la bouche du Maître. Il est honni, hué, chassé. Cyrille le maudit. Et le voilà, désespéré, cherchant le Christ hors de sa propre Église. Il rencontre Hypatie. Il l'aime. Il lui chante l'amour.
 
@@ -92,7 +92,7 @@ Krysès. — Oui. Oui. Nous adorons le même Dieu... le même... Peu m'importent
 
 Et maintenant que faire ? Fuir devant les moines hurlants, fuir pour s'aimer humainement comme le voudrait Krysès, ou rester pour mourir dans le rêve d'universelle beauté ? Beauté ! Beauté ! multiple face du même idéal où se réconcilient tous les Dieux, au nom de qui les hommes, abusés par des mots, se font la guerre.
 
-Hypatie et Krysès l'ont compris, mais les hommes de leur temps ne peuvent pas le comprendre, et quinze siècles passeront encore sans que la foule ait- reçu la compréhension du mystère. Ils ont aimé trop haut. Il ne leur reste plus qu'à mourir. Déjà Théon est égorgé au seuil du temple. Hypatie marche aux assassins.
+[p. 26] Hypatie et Krysès l'ont compris, mais les hommes de leur temps ne peuvent pas le comprendre, et quinze siècles passeront encore sans que la foule ait- reçu la compréhension du mystère. Ils ont aimé trop haut. Il ne leur reste plus qu'à mourir. Déjà Théon est égorgé au seuil du temple. Hypatie marche aux assassins.
 
 Je te reconnais, Galiléen... Je savais bien que tu viendrais... Cette nuit je t'ai vu en rêve... Tu étais cloué sur ta croix... Tous les dieux passaient en silence... passaient un à un sous tes pieds... Phoibos... Dionysos... Héraclès... Ils s'enfonçaient dans les ténèbres... Kypris est venue la dernière... et ses lèvres ont baisé ta croix.
 
@@ -102,25 +102,25 @@ C'est mon chagrin de n'avoir pu rendre en cette sèche analyse philosophique la 
 
 La Dépêche, de Toulouse, dans son numéro daté du mardi y août igoo, publiait V article suivant :
 
-Savonarole
+[p. 27] Savonarole
 
-Dix siècles ont passé depuis la mort d'Hypatie. Sur les peuples et les rois, le Galiléen victorieux règne. Il est souverain maître. Des temples, des chants d'adoration, des offrandes. Nul obstacle à la parole divine. Celui qui a dit « Aimez- vous » peut librement faire qu'on s'aime. Rien n'empêche le Christ de se réaliser humainement. Si. Quelque chose, faut-il croire. Car, depuis que l'amour se prêche à tous les carrefours, jamais il n'y eut tant de haine, tant de violence, tant de sang répandu pour des paroles vaines. Qu'as-tu fait, divin rêveur de Galilée ? Si tu étais demeuré dans la défaite et dans la honte sous la couronne d'épines, sous les lanières, sous les soufflets, sous les crachats, nous pourrions croire en ta mission heureuse, nous pourrions attendre dans l'espérance ton jour. Mais voilà que tu triomphes, infortuné ! et qu'il faut te juger non plus sur les paroles, mais sur les œuvres. Où es-tu? Que fais-tu? Je n'entends que ton nom, je ne vois que ta gloire. Et en ton nom la violence et la haine continuent leurs ravages. Dans le rayonnement de ta gloire tout le mal du passé revit, plus cruel que jamais. O prodige de l'âme humaine ! Quel poison des ancêtres barbares continue de couler dans nos veines? Les paroles ont changé. Les actes, non. Partout ce n'est qu'un cri : « Soyez bons », et tout aussitôt les prédicateurs de bonté se ruent furieusement les uns contre les autres. Si au moins ces énergumènes t'avaient fait l'honneur de défigurer tes paroles, de fausser tes discours! Mais non, ils lisent tous les jours en chaire ton évangile sans trahison. La foule écoute, recueillie, et confondant les simagrées du rite avec l'acte sauveur, elle croit se mettre en règle avec toi par des eaux lustrales, par des coups sur la poitrine, par des communions grossières, préface du désaveu qu'elle t'inflige en déchaînant sa rage, à quelques pas de l'autel, contre tout ce qui cherche ta voie en dehors des gestes prescrits. Est-ce ta faute? Tu as parlé. Tu as agi, donnant ta vie. Seulement, les hommes sont lents à suivre. Les grandes paroles les enflamment d'un beau zèle, mais l'enthousiasme fatigué s'arrête au bord de l'action et, dans l'action même, la seule énergie plus ou moins consciente qui demeure ramène ataviquement la violence coutumière des aïeux. Aie patience sur ta croix, frère. Mille ans ce n'est rien qu'un jour. Il faut sans doute une autre reculée.
+Dix siècles ont passé depuis la mort d'Hypatie. Sur les peuples et les rois, le Galiléen victorieux règne. Il est souverain maître. Des temples, des chants d'adoration, des offrandes. Nul obstacle à la parole divine. Celui qui a dit « Aimez- vous » peut librement faire qu'on s'aime. Rien n'empêche le Christ de se réaliser humainement. Si. Quelque chose, faut-il croire. Car, depuis que l'amour se prêche à tous les carrefours, jamais il n'y eut tant de haine, tant de violence, tant de sang répandu pour des paroles vaines. Qu'as-tu fait, divin rêveur de Galilée ? Si tu étais demeuré dans la défaite et dans la honte sous la couronne d'épines, sous les lanières, sous les soufflets, sous les crachats, nous pourrions croire en ta mission heureuse, nous pourrions attendre dans l'espérance ton jour. Mais voilà que tu triomphes, infortuné ! et qu'il faut te juger non plus sur les paroles, mais sur les œuvres. Où es-tu? Que fais-tu? Je n'entends que ton nom, je ne vois que ta gloire. Et en ton nom la violence et la haine continuent leurs ravages. Dans le rayonnement de ta gloire tout le mal [p. 28] du passé revit, plus cruel que jamais. O prodige de l'âme humaine ! Quel poison des ancêtres barbares continue de couler dans nos veines? Les paroles ont changé. Les actes, non. Partout ce n'est qu'un cri : « Soyez bons », et tout aussitôt les prédicateurs de bonté se ruent furieusement les uns contre les autres. Si au moins ces énergumènes t'avaient fait l'honneur de défigurer tes paroles, de fausser tes discours! Mais non, ils lisent tous les jours en chaire ton évangile sans trahison. La foule écoute, recueillie, et confondant les simagrées du rite avec l'acte sauveur, elle croit se mettre en règle avec toi par des eaux lustrales, par des coups sur la poitrine, par des communions grossières, préface du désaveu qu'elle t'inflige en déchaînant sa rage, à quelques pas de l'autel, contre tout ce qui cherche ta voie en dehors des gestes prescrits. Est-ce ta faute? Tu as parlé. Tu as agi, donnant ta vie. Seulement, les hommes sont lents à suivre. Les grandes paroles les enflamment d'un beau zèle, mais l'enthousiasme fatigué s'arrête au bord de l'action et, dans l'action même, la seule énergie plus ou moins consciente qui demeure ramène ataviquement la violence coutumière des aïeux. Aie patience sur ta croix, frère. Mille ans ce n'est rien qu'un jour. Il faut sans doute une autre reculée.
 
-Notons toujours l'évolution du christianisme, mille ans après le massacre d'Hypatie par Cyrille, évêque de Jésus. Deux hommes sont là, aff'rontés par l'histoire : Borgia, pape ; Savonarole, moine. Tous deux se réclament du Christ, tous deux de mêmes gestes chrétiens, tous deux du même Évangile. En fait, fils du Christ ni l'un ni l'autre. Quand on a dit de Borgia que c'est une pourriture, tout développement serait superflu. Comment quatorze siècles de christianisme peuvent-ils avoir pour aboutissant ce monstre hissé à la chaire suprême du Galiléen? Qu'on nous dise quelle folie du paganisme nous montra rien de comparable. Quoi de gagné parce qu'Athêné a cédé l'Acropole à Jésus? Comment l'Église du Christ en est-elle venue à se donner un tel homme pour chef, à l'encenser, à le tolérer? Est-ce là la réforme du Christ? Est-ce pour de tels résultats qu'on a bouleversé le monde ? Quel tableau si l'on étalait les plaies affreuses de la chrétienté ! Redoutables effets de la victoire. Malédiction de l'homme qui devient le plus fort.
+Notons toujours l'évolution du christianisme, mille ans après le massacre d'Hypatie par Cyrille, évêque de Jésus. Deux hommes sont là, aff'rontés par l'histoire : Borgia, pape ; Savonarole, moine. Tous deux se réclament du Christ, tous deux de mêmes gestes chrétiens, tous deux du même Évangile. En fait, fils du Christ ni l'un ni l'autre. Quand on a dit de Borgia que c'est une [p. 29] pourriture, tout développement serait superflu. Comment quatorze siècles de christianisme peuvent-ils avoir pour aboutissant ce monstre hissé à la chaire suprême du Galiléen? Qu'on nous dise quelle folie du paganisme nous montra rien de comparable. Quoi de gagné parce qu'Athêné a cédé l'Acropole à Jésus? Comment l'Église du Christ en est-elle venue à se donner un tel homme pour chef, à l'encenser, à le tolérer? Est-ce là la réforme du Christ? Est-ce pour de tels résultats qu'on a bouleversé le monde ? Quel tableau si l'on étalait les plaies affreuses de la chrétienté ! Redoutables effets de la victoire. Malédiction de l'homme qui devient le plus fort.
 
 L'autre est un moine ingénu, plein d'ardeur et de foi, qui sent et développe le plein de sa puissance parce qu'il donne de sa seule faiblesse, comme Jésus lui-même, contre toute la force sociale agglomérée. Il cherche le Christ en toute sincérité, et ne le trouve pas. Gloire à lui tout de même ! Le disciple verse trop aisément dans les faiblesses du Maître. Savonarole hait la beauté, la vie même, que Jésus simplement ignora. Il tonne, il déchaîne l'orage des malédictions. Ce n'est pas lui qui eût prononcé la fameuse parole de la païenne Théano : « Je suis au service des Dieux pour prier, pour bénir, non pour vouer à l'exécration et maudire. » Il veut instituer l'amour, il sème la colère et recueille une ample moisson de haines. Faute plus grave encore, il prophétise à courte échéance et donne innocemment aux foules le temps des vérifications. Enfin, il cède aux tentations de la politique de son temps, croyant, dans son innocence, qti'une intrigue, un coup de force, peuvent restaurer Jésus. Contre Machiavel et les Médicis, il n'est
 
 29 II.
 
-pas et ne peut pas être de taille à ce jeu-là. D'une seule parole, Jean Huss criant : « Il ne faut point punir de mort les hérétiques », était monté plus haut que lui. C'est pourquoi le bûcher de Constance, sans parler du manquement à la foi jurée, parut plus infâme et eut un retentissement plus douloureux que celui de Florence. Savonarole, qui perçait la langue des « blasphémateurs », Savonarole, politique subtil, Savonarole, conducteur des foules, Savonarole, homme d'action, ne se fût point lié sans doute à la parole impériale. Pour quel avantage? La même fin l'attendait que le prédicateur de Bohême, et l'enseignement de celui-ci, en raison même de ce que l'habileté en était absente, devait porter plus haut et plus loin.
+[p. 30] pas et ne peut pas être de taille à ce jeu-là. D'une seule parole, Jean Huss criant : « Il ne faut point punir de mort les hérétiques », était monté plus haut que lui. C'est pourquoi le bûcher de Constance, sans parler du manquement à la foi jurée, parut plus infâme et eut un retentissement plus douloureux que celui de Florence. Savonarole, qui perçait la langue des « blasphémateurs », Savonarole, politique subtil, Savonarole, conducteur des foules, Savonarole, homme d'action, ne se fût point lié sans doute à la parole impériale. Pour quel avantage? La même fin l'attendait que le prédicateur de Bohême, et l'enseignement de celui-ci, en raison même de ce que l'habileté en était absente, devait porter plus haut et plus loin.
 
 Cela dit, j'ai hâte de reconnaître que l'activité de Savonarole, par ses faiblessesmêmes, par tous les traits caractéristiques de son temps sur la trame des fortes pensées et des passions violentes qui les mettent en œuvre, fournit des éléments d'émotion dramatique dont l'art de M. Trarieux a su tirer le plus beau parti.
 
-Quand la scène s'ouvre, le prieur de Saint-Marc a déjà reçu la première blessure. Il est excommunié. lien appelle, bie^ entendu. Mais depuis trois mois il garde le silence, lui dont la force est d'action oratoire. Singulier péril au moment décisif de la grande révolte de l'ascète contre cette Église officielle de Jésus que Dante a déjà marquée de son fer rouge : « La grande débauchée ». Quand vous visiterez à Florence le couvent tragique de San Marco, où Fra Angelico a laissé aux fresques des cellules tant de douceur humaine, — perdue pour le terrible prieur, — arrêtez-vous à l'étrange profil du dominicain révolté. Grand nez bossue aux narines mobiles, hystériquement impressionnables, menton fuyant, bouche mollement lippue sans désirs et sans ténacité, le crâne réduit à l'invraisemblance, l'œil hag-ard, violent, dur, où l'on sent qu'une flamme de folie consume toutes les puissances de l'être. Tel le vit Fra Bartolomeo, telle il nous a rendu cette nature tragiquement déséquilibrée. En cet homme mettez la plénitude de l'action oratoire, l'ampleur du geste, la beauté de l'accent, l'énergie vibrante des suggestions passionnées, et comprenez comment les foules lui furent livrées. Lui, le rêveur jeté sur la place publique, il acceptait provisoirement la violence pour le profit de l'idée. Les foules de tout temps acceptèrent provisoirement l'idée pour le plaisir de la violence. D'où le divorce inévitable tôt ou tard.
+Quand la scène s'ouvre, le prieur de Saint-Marc a déjà reçu la première blessure. Il est excommunié. lien appelle, bie^ entendu. Mais depuis trois mois il garde le silence, lui dont la force est d'action oratoire. Singulier péril au moment décisif de la grande révolte de l'ascète contre cette Église officielle de Jésus que Dante a déjà marquée de son fer rouge : « La grande débauchée ». Quand vous visiterez à Florence le couvent tragique de San Marco, où Fra Angelico a laissé aux fresques des cellules tant de douceur humaine, — perdue pour le terrible prieur, — arrêtez-vous à l'étrange profil du dominicain révolté. Grand nez bossue aux [p. 31] narines mobiles, hystériquement impressionnables, menton fuyant, bouche mollement lippue sans désirs et sans ténacité, le crâne réduit à l'invraisemblance, l'œil hag-ard, violent, dur, où l'on sent qu'une flamme de folie consume toutes les puissances de l'être. Tel le vit Fra Bartolomeo, telle il nous a rendu cette nature tragiquement déséquilibrée. En cet homme mettez la plénitude de l'action oratoire, l'ampleur du geste, la beauté de l'accent, l'énergie vibrante des suggestions passionnées, et comprenez comment les foules lui furent livrées. Lui, le rêveur jeté sur la place publique, il acceptait provisoirement la violence pour le profit de l'idée. Les foules de tout temps acceptèrent provisoirement l'idée pour le plaisir de la violence. D'où le divorce inévitable tôt ou tard.
 
 C'est un bûcher que nous montre d'abord M. Trarieux. Un bûcher d'enfants, au carnaval, un bûcher pour rire où, à l'instigation des moines dominicains, les gamins de Florence jettent, en glorification de l'austérité monacale, tous les colifichets de parure, tous les ornements d'art, — dérobés ou donnés de bonne grâce, — qui disent la beauté. Sandro Botticelli lui-même se voit ainsi menacé dans sa peinture par les apprentis vandales en l'honneur de qui Savonarole en personne ne dédaigne pas de prêcher.
 
-... Me voici banni, banni, au seuil de l'Eglise obscure et vide, comme le dernier des mendiants. Pourquoi? Pour avoir travaillé, moi aussi, à la liberté florentine, et pour avoir dit que les prêtres feraient mieux d'avoir de bonnes mœurs qu'une chape d'or sur les épaules. Eh bien ! vous m'êtes témoins tous, j'ai obéi, je me suis tu, attendant qu'une lumière luise à Rome. Avec mes poings, j'ai clos mes lèvres. J'ai fait beau jeu à mes ennemis. Mais quoi? si les vipères l'emportent? si mon silence enhardit leur bouche? si le Pape souffre qu'on l'égaré? Souffrirai-je qu'on m'enterre vivant ? Non. Ils ne riront pas si vite. Je clamerai contre eux encore. Je clamerai jusqu'à la fin. Il n'est pas du pouvoir du Pape de faire juste une sentence injuste. Si elle est injuste, il n'est plus le Pape, il n'est plus qu'un homme abusé. Si Dieu même, par impossible, venait à donner un ordre inique, ses archanges n'obéiraient point.
+... Me voici banni, banni, au seuil de l'Eglise obscure et vide, comme le dernier des mendiants. Pourquoi? Pour avoir travaillé, moi aussi, à la liberté florentine, et pour avoir dit que les prêtres feraient mieux d'avoir de bonnes mœurs qu'une chape d'or sur les épaules. Eh bien ! vous m'êtes témoins tous, j'ai obéi, je me suis tu, attendant qu'une lumière luise à Rome. Avec mes poings, j'ai clos mes lèvres. J'ai fait beau jeu à mes ennemis. Mais quoi? si [p. 32] les vipères l'emportent? si mon silence enhardit leur bouche? si le Pape souffre qu'on l'égaré? Souffrirai-je qu'on m'enterre vivant ? Non. Ils ne riront pas si vite. Je clamerai contre eux encore. Je clamerai jusqu'à la fin. Il n'est pas du pouvoir du Pape de faire juste une sentence injuste. Si elle est injuste, il n'est plus le Pape, il n'est plus qu'un homme abusé. Si Dieu même, par impossible, venait à donner un ordre inique, ses archanges n'obéiraient point.
 
 Voilà bien le rebelle, avec sa justification. II va prophétisant, annonçant la foudre divine, stigmatisant sa ville aimée.
 
@@ -128,7 +128,7 @@ Tu te crois libre, ô Florence, parce que tu as chassé ton Duc. Tu n'as frappé
 
 Le peuple éclate en sanglots. Et quand Savonarole réclame pour le bûcher son aliment de « luxure », livres, toiles, statues, parures s'entassent sur la paille flambante. « Allons piller le palais Strozzi », propose un logicien simpliste dont la logique est ajournée, tandis qu'un Florentin remarque sagement : « Quand on allume un feu de paille, un feu de sapins peut s'ensuivre... On ne sait jamais qui sera brûlé ». Nous savons, nous, que ce sera Savonarole tout à l'heure.
 
-C'est que la politique le tient et ne le lâchera pas. C'est que, conducteur du peuple, il est voué d'avance aux reniements populaires. C'est que tout homme qui se met en révolte contre la vie, voit tôt ou tard la vie prendre sa revanche. Je laisse l'intrigue de la Seigneurie conduite par Machiavel contre le révolté pour ne m'attacher qu'à la psychologie du dominicain. Epuisé de l'effort toujours à répandre, il est au bord de la désespérance.
+[p. 33] C'est que la politique le tient et ne le lâchera pas. C'est que, conducteur du peuple, il est voué d'avance aux reniements populaires. C'est que tout homme qui se met en révolte contre la vie, voit tôt ou tard la vie prendre sa revanche. Je laisse l'intrigue de la Seigneurie conduite par Machiavel contre le révolté pour ne m'attacher qu'à la psychologie du dominicain. Epuisé de l'effort toujours à répandre, il est au bord de la désespérance.
 
 ... O si mon cœur débordait d'amour comme une coupe ruisselante, pour Florence, pour ton Eglise, cela aussi tu le sais, mon Dieu. Eh bien! j'ai manié la verge, j'ai châtié les vendeurs profanes, j'ai frappé longtemps, j'ai brisé toutes les idoles mortelles. Hélas ! pour une tâche aussi terrible, mon âme n'est pas assez dure. Elle est usée comme l'enclume où l'on a forgé trop de glaives. Laissez-moi éteindre la flamme et jeter enfin le marteau. Encore, si le rude labeur avait fait fleurir ta parole. Mais partout où je porte les yeux, qu'ai-je donc semé que la haine? Les pierres de cette ville me haïssent. L'Église me hait. Ton Eglise, elle a soif de mon sang fidèle. Ah! les premiers de tes apôtres n'avaient en face d'eux que des barbares. Maintenant, les chrétiens eux-mêmes sont pour les apôtres des loups...
 
@@ -146,13 +146,13 @@ Restons-en là. Sur cette parole d'espérance, je veux fermer le beau livre de M
 GEORGES CLEMENCEAU
 épigraphe ;
 
-Je suis née, non pour une haine mutuelle, mais pour un mutuel amour.
+[p. 37] Je suis née, non pour une haine mutuelle, mais pour un mutuel amour.
 
 Sophocle. — Antigone
 
 Hypatie
 
-DEDICACE
+[p. 39] DEDICACE
 
 A MADAME SEGOND-WEBER
 
@@ -166,9 +166,9 @@ L'animant, pour un soir, du geste et de la voix?.,. Je vous offre, endormie en c
 
 Gabriel Trarieux
 
-Cette pièce a été reçue et répétée au Théâtre- Antoine. Elle n'a pas été jouée par suite de l'entrée de madame Segond-Weber à la Comédie-Française.
+[p. 40] Cette pièce a été reçue et répétée au Théâtre- Antoine. Elle n'a pas été jouée par suite de l'entrée de madame Segond-Weber à la Comédie-Française.
 
-PERSONNAGES
+[p. 41] PERSONNAGES
 
 HYPATIE, fille de Théon, âgée de vingt-cinq ans.
 
@@ -200,7 +200,7 @@ EUDORE Les Moi?fES de Nitria. Esclaves et suivantes. Hommes du peuple. Un messag
 
 Le drame se passe à Alexandrie, en 4^5 de Vère chrétienne.
 
-ACTE PREMIER
+[p. 43] ACTE PREMIER
 
 PREMIER TABLEAU
 
@@ -220,7 +220,7 @@ HYPATIE
 
 Personne, mon père.
 
-THEON, s'asseyant
+[p. 44] THEON, s'asseyant
 
 Le soir vient-il?... Je sens sur ma face la divine clarté...
 
@@ -248,7 +248,7 @@ TIIÉON
 
 Ta voix tremble, enfant. . .
 
-O mon père, ma peine est grande de voir l'Empire et les dieux tombés, — tristement tombés.
+O [p. 45] mon père, ma peine est grande de voir l'Empire et les dieux tombés, — tristement tombés.
 
 THÉON
 
@@ -274,7 +274,7 @@ Certes, nous endurons les derniers maux !
 
 HYPATIE
 
-Oui, tous les maux en un seul: l'exil!... Cette Egypte ardente, où jadis ont vécu tant de dieux et de peuples, ne parle que de mort et de ruines... elle a plus de tombeaux que de vivants... Nous habitons déjà parmi les mânes ! . . . Un silence. Elle s'agenouille devant
+[p. 46] Oui, tous les maux en un seul: l'exil!... Cette Egypte ardente, où jadis ont vécu tant de dieux et de peuples, ne parle que de mort et de ruines... elle a plus de tombeaux que de vivants... Nous habitons déjà parmi les mânes ! . . . Un silence. Elle s'agenouille devant
 
 Théon. Père, dis-moi toute ta pensée !... Ce rêve qui est le mien, le nôtre... de voir le beau passé renaître... les temples de nouveau fleuris... les dieux relevés dans leur gloire... du fond de ton âme, y crois-tu?
 
@@ -296,7 +296,7 @@ Qui la bâtira ?...
 
 THÉON
 
-Je ne sais... C'est une vision lointaine... trop lointaine pour moi... mais qu'importe?... Et parfois elle tremble, et s'efTace...
+Je ne sais... C'est une vision lointaine... trop [p. 47] lointaine pour moi... mais qu'importe?... Et parfois elle tremble, et s'efTace...
 
 HYPATIE
 
@@ -322,7 +322,7 @@ THÉON
 
 Ne vivons-nous pas pour combattre ?
 
-Sans doute... Mais de quelles faibles armes !
+[p. 48] Sans doute... Mais de quelles faibles armes !
 
 THÉON
 
@@ -344,7 +344,7 @@ THÉON
 
 Femme et vierge, au cœur de lion ! un silence. J'entends... N'est-ce pas eux qui approchent?
 
-C'est eux... Ammonius,Tiinée, Eurybatès. Eudore n'est pas avec eux.
+[p. 49] C'est eux... Ammonius,Tiinée, Eurybatès. Eudore n'est pas avec eux.
 
 Trois hommes d'âge mûr entrent dans la salle. Deux d'entre eux sont richement vêtus. Le troisième a la mise d'un philosophe cynique.
 
@@ -370,7 +370,7 @@ J'ai vu les cavaliers blancs, les Barbares, et Alaric, dans la nuit funèbre, de
 
 ÏIMEE
 
-Espérer quoi ? Théodose mort, le zélé serviteur des évêques, nous pensions tous reprendre haleine. . . Deux enfants se partagent l'Empire, à l'Orient et à l'Occident... les moines et les nonnes les gouvernent... C'est le règne des chrétiens établi... Ici même, dans Alexandrie, nos temples sont rasés, nos autels déserts... plus d'aruspices, plus d'encens, plus de libations aux génies !... plus de feu, même en nos demeures!... Ils nous ont traqués jusque-là !...
+[p. 50] Espérer quoi ? Théodose mort, le zélé serviteur des évêques, nous pensions tous reprendre haleine. . . Deux enfants se partagent l'Empire, à l'Orient et à l'Occident... les moines et les nonnes les gouvernent... C'est le règne des chrétiens établi... Ici même, dans Alexandrie, nos temples sont rasés, nos autels déserts... plus d'aruspices, plus d'encens, plus de libations aux génies !... plus de feu, même en nos demeures!... Ils nous ont traqués jusque-là !...
 
 HYPATIE, à mi-voix
 
@@ -394,7 +394,7 @@ Nous sommes servis selon nos mérites !
 
 TIMEE
 
-Le Cynique en parle à son aise !
+[p. 51] Le Cynique en parle à son aise !
 
 EURYBATÈS
 
@@ -422,7 +422,7 @@ Vivre dans le tonneau de Diogène ! . . .
 
 EURYBATÈS
 
-Ce serait le début de la sagesse... Mais vous n'en êtes plus capables... Je ne sais pas de remède, Hypatie... Et je ne parlais pas pour toi...
+Ce serait le début de la sagesse... Mais vous n'en [p. 52] êtes plus capables... Je ne sais pas de remède, Hypatie... Et je ne parlais pas pour toi...
 
 HYPATIE
 
@@ -446,7 +446,7 @@ Nous n'avons qu'une chose à craindre : c'est de mourir avec déshonneur.
 
 Un silence.
 
-EURYBATES
+[p. 53] EURYBATES
 
 Voici Eudore!... Il arrive en hâte, et agite ses bras en courant...
 
@@ -484,7 +484,7 @@ AMMONIUS
 
 Impossible !...
 
-EUDORE
+[p. 54] EUDORE
 
 Certain ! . . . Des transfuges l'annoncent par toute la ville...
 
@@ -524,7 +524,7 @@ TIMÉE
 
 Voir Oreste !
 
-EUDORE, à Eurybatès
+[p. 55] EUDORE, à Eurybatès
 
 Grois-tu que Cyrille attendra ?
 
@@ -560,7 +560,7 @@ THÉON, se levant avec effort
 
 Amis, par-dessus toutes choses, souhaitez-vous le salut des dieux ?
 
-LES MÊMES
+[p. 56] LES MÊMES
 
 Oui !... oui !...
 
@@ -600,7 +600,7 @@ THÉON C'est le moment d'oser î Un silence. Tous se regardent.
 
 Nul ne parle ?. . Ammonius, ton avis ?
 
-AMMONIUS
+[p. 57] AMMONIUS
 
 C'est folie !...
 
@@ -638,7 +638,7 @@ EURYBATÈS, s'arrêtant sur le seuil
 
 Qui est-ce, digne oracle ?
 
-THEON
+[p. 58] THEON
 
 C'est VOUS !
 
@@ -682,7 +682,7 @@ THÉON
 
 C'est la mort, tu viens de l'entendre !
 
-Peut-être... A nous de le savoir !
+[p. 59] Peut-être... A nous de le savoir !
 
 Un silence. THÉON
 
@@ -706,7 +706,7 @@ Antigone, vraiment !... Antigone d'un Œdipe misérable ! . . . Viens ! . . .
 
 ^ Ils descendent les marches du seuil et sortent.
 
-DEUXIEME TABLEAU
+[p. 60] DEUXIEME TABLEAU
 
 LA MONTEE AU TEMPLE
 
@@ -730,7 +730,7 @@ Il attend la somme demain...
 
 MOHAMMED
 
-Demain, dès le lever du jour, c'est compris... J'ai le mot de passe. . . Ah ! ce ne sera pas sans peine ! ... Je n'ai pas un denier vaillant, il le sait... 11 va falloir courir à la ronde, et rançonner toute la tribu... AfTaire ingrate, après le pillage que ces scélérats de chrétiens ont fait de toutes nos demeures ! Représente-lui bien mon zèle...
+[p. 61] Demain, dès le lever du jour, c'est compris... J'ai le mot de passe. . . Ah ! ce ne sera pas sans peine ! ... Je n'ai pas un denier vaillant, il le sait... 11 va falloir courir à la ronde, et rançonner toute la tribu... AfTaire ingrate, après le pillage que ces scélérats de chrétiens ont fait de toutes nos demeures ! Représente-lui bien mon zèle...
 
 LE MESSAGER
 
@@ -752,7 +752,7 @@ Le messager sort par le fond à gauche. Mohammed s'assied devant sa porte et par
 
 PREMIER JEUNE HOMME
 
-Donc, un nouvel empereur se lève !...
+[p. 62] Donc, un nouvel empereur se lève !...
 
 DEUXIÈME JEUNE HOMME
 
@@ -778,7 +778,7 @@ DEUXIÈME JEUNE HOMME
 
 Sa victoire est probable... Honorius n'a plus Stilicon... — Tiens! Mohammed, le vieil augure !... Son avis !... Qu'en dis-tu, Mohammed?
 
-MOHAMMED, relevant la tète
+[p. 63] MOHAMMED, relevant la tète
 
 Seigneur ?... Je dis que le temps est beau, et que la saison sera sèche.
 
@@ -816,7 +816,7 @@ Les maudits, c'est vous!... la vengeance vous guette !
 
 DEUXIEME JEUNE HOMME
 
-La vengeance !... elle vous serre la gorge !...
+[p. 64] La vengeance !... elle vous serre la gorge !...
 
 LE MOINE
 
@@ -852,7 +852,7 @@ DEUXIÈME JEUNE HOMME
 
 Chiens !...
 
-LES MOINES
+[p. 65] LES MOINES
 
 Damnés !...
 
@@ -888,7 +888,7 @@ Juif ou non, du moins tu m'écoutes... Toi seul ici, tu parais calme... Les autr
 
 MOHAMMED
 
-Soit... Aussi bien tu es au but. Voici la demeure que tu cherches.
+[p. 66] Soit... Aussi bien tu es au but. Voici la demeure que tu cherches.
 
 KRYSÈS
 
@@ -918,7 +918,7 @@ MOHAMMED
 
 Ah ! Ah !... Au sortir du désert, tous ces blocs de pierre t'étonnent?... On s'y fait!... On s'y fait!... Quelque jour, tu trouveras le désert plus beau...
 
-Il se penche vers Ki-ysès. Regarde... ces arbrcs, là-bas, ce sont les jardins du Musée... tes pareils ne les aiment point... Devant nous, la mer et le port, avec ses ballots de marchandises, le plus doux des spectacles, à mes yeux... Ces colonnes, sur le coteau, c'était le temple de Neptune... et, tout au bout du promontoire, ce palais blanc, c'est le Timonium... Là, Antoine et la reine Gléopâtre oublièrent, dit-on, la défaite... Une leçon d'histoire, tu vois !
+[p. 67] Il se penche vers Ki-ysès. Regarde... ces arbrcs, là-bas, ce sont les jardins du Musée... tes pareils ne les aiment point... Devant nous, la mer et le port, avec ses ballots de marchandises, le plus doux des spectacles, à mes yeux... Ces colonnes, sur le coteau, c'était le temple de Neptune... et, tout au bout du promontoire, ce palais blanc, c'est le Timonium... Là, Antoine et la reine Gléopâtre oublièrent, dit-on, la défaite... Une leçon d'histoire, tu vois !
 
 KRYSÈS, indiquant le temple de gauche
 
@@ -934,7 +934,7 @@ De le démolir ? A Dieu ne plaise ! Mohammed hausse les épaules. Silence. Pourq
 
 MOHAMMED
 
-Il ne sait même pas la nouvelle ! . . . il se lève. Ecoutemoi... Le préfet de Carthage s'est révolté contre l'Empereur... Alexandrie vient de l'apprendre... Ce soir, on se bat en Italie, et, d'ici trois jours, nous saurons si les moines gardent l'Empire, ou si d'autres vont parler haut... Comprends-tu maintenant quelle fièvre fait courir toutes ces fourmis brunes?... Oreste et Cyrille... Cyrille et Oreste... c'est entre eux deux qu'est la bataille... et chacun de se démener!,.. Seulement, l'un travaille portes closes, sans bruit, crainte de se compromettre... l'autre sonne le buccin d'alarme... chacun selon sa politique... Situ restais ici peu d'heures, tu saurais la fm de l'aventure sans avoir fait un pas de plus... oui, de cette place, en vérité!... Tu verrais le préfet de la ville venir frapper, la tête basse, à cette porte marquée d'une croix, ou bien le vertueux évoque sortir de chez lui sans arrogance... Tableaux instructifs pour le sage... eh ! eh !... qu'en dis-tu ?... C'est ainsi... Mais, si tu cherches de la besogne, tu arrives au bon moment !...
+Il ne sait même pas la nouvelle ! . . . il se lève. Ecoutemoi... Le préfet de Carthage s'est révolté contre l'Empereur... Alexandrie vient de l'apprendre... Ce soir, on se bat en Italie, et, d'ici trois jours, nous [p. 68] saurons si les moines gardent l'Empire, ou si d'autres vont parler haut... Comprends-tu maintenant quelle fièvre fait courir toutes ces fourmis brunes?... Oreste et Cyrille... Cyrille et Oreste... c'est entre eux deux qu'est la bataille... et chacun de se démener!,.. Seulement, l'un travaille portes closes, sans bruit, crainte de se compromettre... l'autre sonne le buccin d'alarme... chacun selon sa politique... Situ restais ici peu d'heures, tu saurais la fm de l'aventure sans avoir fait un pas de plus... oui, de cette place, en vérité!... Tu verrais le préfet de la ville venir frapper, la tête basse, à cette porte marquée d'une croix, ou bien le vertueux évoque sortir de chez lui sans arrogance... Tableaux instructifs pour le sage... eh ! eh !... qu'en dis-tu ?... C'est ainsi... Mais, si tu cherches de la besogne, tu arrives au bon moment !...
 
 KRYSES, se levant à son tour
 
@@ -948,7 +948,7 @@ KRYSÈS
 
 Quoi !... n'as-tu ni amour, ni haine?
 
-NICIAS, couronné de roses, entrant par la droite
+[p. 69] NICIAS, couronné de roses, entrant par la droite
 
 Place, jeune rustre, pour Héléna !... ii frappe sur l'épaule Krysès, qui se retourne brusquement. Un moinc!...
 
@@ -984,7 +984,7 @@ Héléna?... une courtisane... rivale de la noble Hypatie... C'est-à-dire... se
 
 KRYSES
 
-« Un démon habite la femme... » Le solitaire avait-il raison?...
+[p. 70] « Un démon habite la femme... » Le solitaire avait-il raison?...
 
 MOHAMMED
 
@@ -1012,7 +1012,7 @@ Tu sais mon nom ?
 
 MOHAMMED
 
-Eh oui ! C'est toi !... je te reconnais, à présent... Mon vieux sang est lonc bien engourdi, qu'il n'a point sauté de te voir !... J'étais l'affranchi de ton père... C'est moi qui ai fermé ses yeux... moi, Mohammed !. . . C'était un homme, quoiqu'il fût un Gentil... un cœur d'homme!... le seul que j'aie connu, dans mes jours...
+Eh oui ! C'est toi !... je te reconnais, à présent... Mon vieux sang est lonc bien engourdi, qu'il [p. 71] n'a point sauté de te voir !... J'étais l'affranchi de ton père... C'est moi qui ai fermé ses yeux... moi, Mohammed !. . . C'était un homme, quoiqu'il fût un Gentil... un cœur d'homme!... le seul que j'aie connu, dans mes jours...
 
 KRYSÈS
 
@@ -1032,7 +1032,7 @@ C'est cela... j'entends bien... j'entends!... Tu as bonne envie de te battre... 
 
 KRYSES
 
-Que veux-tu dire?... Je suis chrétien !
+[p. 72] Que veux-tu dire?... Je suis chrétien !
 
 MOHAMMED
 
@@ -1058,7 +1058,7 @@ CYRILLE
 
 Frères, que Dieu vous garde ! Qui portez-vous ?
 
-UN MOINE
+[p. 73] UN MOINE
 
 Hierax, martyr !
 
@@ -1076,7 +1076,7 @@ Justice ! Justice !
 
 CYRILLE
 
-Patience ! La justice viendra ! — Dieu tient dans sa main formidable les meurtriers de ses martyrs ! — Portez Hierax au Caesareura. Nous lui ferons de belles funérailles. Béni soit-il ! Ua silence. Pour vous, frères, imitez cet homme en courage, en force, en espoir ! Vous savez qu'un orage s'apprête ; des signes menacent la cité. La nuit n'est pas lointaine peut-être où l'Archange porteur du glaive s'appesantira sur Sodome, et la frappera dans sa couche ! . . . Préparez-vous, nettoyez vos cœurs, afin qu'il reconnaisse les Justes! — Cependant demeurez sans crainte. N'écoutez pas le bruit des hommes. Pour agir, attendez mes ordres. Souvenez-vous que les Empereurs passent, mais que Dieu demeure à jamais, et qu'il a promis la victoire à ceux qui garderont la foi. L'Église n'est pas dans l'Empire, c'est l'Empire qui est dans l'Eglise!... Voyez! Partout, sur ces collines, les temples des faux dieux sont à bas... Pour celui-ci, qui seul demeure, il est vide, sans fidèles, sans prêtre... Ainsi Dieu châtie l'insensé ! Un silence. J'ai dit. Portez Hierax au Gaesareum. Nous l'y retrouverons demain soir. Que le Père et le Fils vous gardent ! Allez !
+Patience ! La justice viendra ! — Dieu tient dans sa main formidable les meurtriers de ses martyrs ! — Portez Hierax au Caesareura. Nous lui ferons de belles funérailles. Béni soit-il ! Ua silence. Pour vous, frères, imitez cet homme en courage, en force, en espoir ! Vous savez qu'un orage s'apprête ; des signes menacent la cité. La nuit n'est pas lointaine peut-être où l'Archange porteur du glaive s'appesantira sur Sodome, et la frappera dans sa couche ! . . . Préparez-vous, nettoyez vos cœurs, afin qu'il reconnaisse les Justes! — Cependant demeurez sans crainte. N'écoutez pas le bruit des hommes. Pour agir, attendez mes ordres. Souvenez-vous que les Empereurs passent, mais que Dieu demeure [p. 74] à jamais, et qu'il a promis la victoire à ceux qui garderont la foi. L'Église n'est pas dans l'Empire, c'est l'Empire qui est dans l'Eglise!... Voyez! Partout, sur ces collines, les temples des faux dieux sont à bas... Pour celui-ci, qui seul demeure, il est vide, sans fidèles, sans prêtre... Ainsi Dieu châtie l'insensé ! Un silence. J'ai dit. Portez Hierax au Gaesareum. Nous l'y retrouverons demain soir. Que le Père et le Fils vous gardent ! Allez !
 
 Les moines soulèvent la bière et commencent à sortir par la droite. Krysès, pendant toute cette scène, est resté tourné vers Cyrille, comme soulevé par l'émoi. — A ce moment une foule animée, avec des gestes et des cris, fait irruption sur la gauche. Elle s'arrête devant les moines, qui se groupent autour de Cyrille. Hypatie et Théon paraissent au fond sur la colline, descendant à pas lents le chemin. — Sur le devant de la scène, à gauche, entrent Héléna et sa suite, qui s'arrêtent à ce spectacle.
 
@@ -1098,7 +1098,7 @@ Hypatie et Théon... les derniers fils des dieux!...
 
 KRYSES
 
-Oh ! ils viennent d'un autre monde ! . . .
+[p. 75] Oh ! ils viennent d'un autre monde ! . . .
 
 Un silence. Hj'patie et Théon arrivent sur la place. Ils passent entre les deux groupes, lui marchant avec effort et courbé, elle la tête haute et comme illuminée. Le soleil baisse derrière J^ colline et n'éclaire plus que la mer. L'ombre claire envahit la ville. Hjpatie et Théon se dirigent vers le temple et gravissent lentement les degrés.
 
@@ -1122,7 +1122,7 @@ KRYSES, à mi-voix, immobile
 
 Hypatie !... Hypatie!... Beauté !...
 
-ACTE II
+[p. 77] ACTE II
 
 TROISIEME TABLEAU ATHÊNÉ POLIAS
 
@@ -1130,7 +1130,7 @@ Décor La demeure de Tliéon. Matinée sereine
 
 OBESTE, seul, debout
 
-II faut m'assurer l'alliance de cette vestale fanatique... Elle peut m'amener plus d'un cœur... Les dieux... le cirque... mes deux seules chances de rallier le gros de la plèbe contre le Cyrille et sa meute... Voudra-t-elle m'entendre?... Elle est fière... mais on la dit ambitieuse... Elle cédera, si je sais m'y prendre... Oui, par l'ambition, c'est le plus sûr... Souriant. Il s'agit de me transformer pour une heure en patriote austère... en Stilicon !... rôle antique, mais honorable... Nous l'ajusterons par la suite aux besoins de la cause, selon les nouvelles de Rome... — La voici. Par Hercule, elle est belle, et vaut qu'on se donne quelque peine, ne serait-ce que pour ce corps orgueilleux... Entre Hypatie. Il s'incline devant elle. Salut à la noble Hypatie !
+II faut m'assurer l'alliance de cette vestale fanatique... Elle peut m'amener plus d'un cœur... Les dieux... le cirque... mes deux seules chances de rallier le gros de la plèbe contre le Cyrille et sa meute... Voudra-t-elle m'entendre?... Elle est fière... mais on la dit ambitieuse... Elle cédera, si je sais m'y prendre... Oui, par l'ambition, c'est le plus sûr... Souriant. Il s'agit de me transformer pour une heure en patriote austère... en Stilicon !... rôle antique, mais honorable... Nous l'ajusterons par la suite aux besoins de la cause, selon les nouvelles [p. 78] de Rome... — La voici. Par Hercule, elle est belle, et vaut qu'on se donne quelque peine, ne serait-ce que pour ce corps orgueilleux... Entre Hypatie. Il s'incline devant elle. Salut à la noble Hypatie !
 
 HYPATIE, elle parle debout et sans le regarder
 
@@ -1164,7 +1164,7 @@ ORESTE
 
 Tu railles cruellement qui t'honore...
 
-Je n'ai obéi qu'à l'amour des dieux.
+[p. 79] Je n'ai obéi qu'à l'amour des dieux.
 
 G RESTE
 
@@ -1190,7 +1190,7 @@ HYPATIE
 
 Quel est le but de ton discours ?
 
-ORESTE, faisant un pas vers elle et baissant la voix
+[p. 80] ORESTE, faisant un pas vers elle et baissant la voix
 
 Nous ne sommes pas des enfants, et tu refuses de me comprendre... Cette révolte d'Héraclien vient de changer le tableau de l'Empire... — J'ai reçu de lui deux messagers : le premier me demandait d'arrêter le convoi des vivres destinés à Rome... Je l'ai fait... Mouvement d'Hypatie. Le sccoud me promettait l'Afrique... l'Afrique, entends-tu? pour ma part du monde, si j'appuyais le mouvement...
 
@@ -1214,7 +1214,7 @@ HYPATIE
 
 Moi!... Moi !... être... cela !... Ah ! dieux !...
 
-ORESTE
+[p. 81] ORESTE
 
 Vraiment?...
 
@@ -1242,7 +1242,7 @@ Je comprends, enfin... Je comprends...
 
 ORESTE
 
-Eh quoi ! ta colère est si prompte ? Songes-tu bien à ce que je t'offre, à ce que moi seul je peux t'offrir?... Que de choses nous aurions à tenter ensemble!... rebâtir les temples détruits... rendre au culte antique ses fêtes, la longue acclamation des foules... refaire, du Serapaeum aux quatre cents colonnes brisées, un Panthéon pour l'Olympe entier, et mettre au sommet de l'édifice la statue d'Athêné Polias encore une fois victorieuse !... — Ah! tes yeux viennent de sourire!... J'ai le cœur d'un Hellène, après tout...
+Eh quoi ! ta colère est si prompte ? Songes-tu bien à ce que je t'offre, à ce que moi seul je peux t'offrir?... Que de choses nous aurions à tenter ensemble!... rebâtir les temples détruits... rendre au culte antique ses fêtes, la longue acclamation des foules... refaire, du Serapaeum aux quatre cents colonnes brisées, un Panthéon pour l'Olympe [p. 82] entier, et mettre au sommet de l'édifice la statue d'Athêné Polias encore une fois victorieuse !... — Ah! tes yeux viennent de sourire!... J'ai le cœur d'un Hellène, après tout...
 
 HYPATIE, à mi-voix, immobile
 
@@ -1268,7 +1268,7 @@ ORESTE
 
 Pourquoi non ?... T'en offenseras-tu ?
 
-J'ai honte pour nous du sang des hommes tant de fois répandu dans le cirque !... Serons-nous toujours des barbares?
+[p. 83] J'ai honte pour nous du sang des hommes tant de fois répandu dans le cirque !... Serons-nous toujours des barbares?
 
 ORESTE
 
@@ -1292,13 +1292,13 @@ Après un instant d'incertitude elle reprend possession d'ellemême, et, allant 
 
 TOUS
 
-Gloire à Théon et Hypatie ! . . .
+[p. 84] Gloire à Théon et Hypatie ! . . .
 
 Un silence. Hypatie, debout à côté de Théon, se recueille avant de parler.
 
 HYPATIE
 
-Amis, nous ne ferons pas aujourd'hui nos lectures accoutumées. Vous le savez, nous avons d'autres tâches que de tremper désormais nos lèvres au miel de Platon ou des Aèdes, — une tâche plus belle que de lire des livres ! Aujourd'hui, nous avons à combattre, comme ont combattu les héros ! un silence. Elle baisse la tête et la relève lentement. O meS amis, je ne Suis qu'une femme ! De telles paroles conviendraient mieux à une bouche virile qu'à la mienne... Pour faire vos âmes exaltées je voudrais être la Pythonisse, sentir haleter ma poitrine du soizfïle terrible d'un dieu, — ce souffle qu'entendaient les peuples, et ils saluaient le grand Phoibos ! . . Rappelez-vous ces jours antiques... la jeunesse du monde et des hommes, beaux d'une grâce fraternelle, quand l'Olympe, couronné d'Immortels, resplendissait sur la Hellade, et la terre résonnait avec joie sous le talon des demi-dieux !... Rappelez-vous nos gloires éteintes, Athènes, Eleusis, Lemnos, Delphes, sanctuaires où les foules sacrées venaient célébrer sous le ciel libre, au bord de la mer bienveillante, le triomphe de la beauté!... Pourquoi ces jours ne sont-ils qu'un songe?... Les Immortels ont-ils disparu?... Ont-ils vécu, Zeus, la lumière, le regard de l'azur éternel, Phoibos, le vainqueur des ténèbres, Dionysos, la splendeur des vignes, Aphrodite, le rire des mers, Artémis, le frisson des forêts?... En ces dieux, adorés de nos pères, la Nature, l'immuable et l'unique, ne fait-elle pas éclater sans cesse l'ouragan des puissances d'un Dieu?... Mais voyez!... Ouvrez vos prunelles!... la terre, la mer et le ciel sont là, où alternent selon l'ordre antique la ronde des jours et des nuits... Immortels ! légions sereines des demeures de l'éther vaste, non, par les aubes et les étoiles, par les printemps et les automnes, par toute l'allégresse des choses, je l'atteste, vous n'êtes pas morts!... Le monde est demeuré fidèle... Ah! nous seuls, séparés du monde, sans force, sans beauté, sans joie, nous traînons une vie stérile que la mort achèvera tout entière !... Nous seuls avons trahi les dieux!...
+Amis, nous ne ferons pas aujourd'hui nos lectures accoutumées. Vous le savez, nous avons d'autres tâches que de tremper désormais nos lèvres au miel de Platon ou des Aèdes, — une tâche plus belle que de lire des livres ! Aujourd'hui, nous avons à combattre, comme ont combattu les héros ! un silence. Elle baisse la tête et la relève lentement. O meS amis, je ne Suis qu'une femme ! De telles paroles conviendraient mieux à une bouche virile qu'à la mienne... Pour faire vos âmes exaltées je voudrais être la Pythonisse, sentir haleter ma poitrine du soizfïle terrible d'un dieu, — ce souffle qu'entendaient les peuples, et ils saluaient le grand Phoibos ! . . Rappelez-vous ces jours antiques... la jeunesse du monde et des hommes, beaux d'une grâce fraternelle, quand l'Olympe, couronné d'Immortels, resplendissait sur la Hellade, et la terre résonnait avec joie sous le talon des demi-dieux !... Rappelez-vous nos gloires éteintes, Athènes, Eleusis, Lemnos, Delphes, sanctuaires où les foules sacrées venaient célébrer sous le ciel libre, au bord de la mer bienveillante, le triomphe de la beauté!... Pourquoi ces jours ne [p. 85] sont-ils qu'un songe?... Les Immortels ont-ils disparu?... Ont-ils vécu, Zeus, la lumière, le regard de l'azur éternel, Phoibos, le vainqueur des ténèbres, Dionysos, la splendeur des vignes, Aphrodite, le rire des mers, Artémis, le frisson des forêts?... En ces dieux, adorés de nos pères, la Nature, l'immuable et l'unique, ne fait-elle pas éclater sans cesse l'ouragan des puissances d'un Dieu?... Mais voyez!... Ouvrez vos prunelles!... la terre, la mer et le ciel sont là, où alternent selon l'ordre antique la ronde des jours et des nuits... Immortels ! légions sereines des demeures de l'éther vaste, non, par les aubes et les étoiles, par les printemps et les automnes, par toute l'allégresse des choses, je l'atteste, vous n'êtes pas morts!... Le monde est demeuré fidèle... Ah! nous seuls, séparés du monde, sans force, sans beauté, sans joie, nous traînons une vie stérile que la mort achèvera tout entière !... Nous seuls avons trahi les dieux!...
 
 PLUSIEURS VOIX
 
@@ -1310,7 +1310,7 @@ Dis-nous ce qu'il faut faire, Hypatie !...
 
 HYPATIE
 
-Vous le savez ! . . , honorer les dieux, si vous frémissez à leurs noms !...Un grand espoir est au fond de vos cœurs, que je ne veux pas dire encore... Honorez-les pour qu'ils vous entendent, pour que l'autel de la Victoire soit relevé dans le sénat de Rome, pour qu'en toute ville de l'Empire renaisse le culte des aïeux !... Voyez ce qu'un faible effort peut faire... Vous êtes venus ce matin en foule, et hier soir vous étiez absents... S'il suffit de deux cœurs sincères pour toucher tant de prosélytes, songez à l'immense théorie qui se lèverait sur nos traces, si nous montions au temple ainsi !...
+Vous le savez ! . . , honorer les dieux, si vous frémissez à leurs noms !...Un grand espoir est au fond [p. 86] de vos cœurs, que je ne veux pas dire encore... Honorez-les pour qu'ils vous entendent, pour que l'autel de la Victoire soit relevé dans le sénat de Rome, pour qu'en toute ville de l'Empire renaisse le culte des aïeux !... Voyez ce qu'un faible effort peut faire... Vous êtes venus ce matin en foule, et hier soir vous étiez absents... S'il suffit de deux cœurs sincères pour toucher tant de prosélytes, songez à l'immense théorie qui se lèverait sur nos traces, si nous montions au temple ainsi !...
 
 EUDORE, PLUSIEURS VOIX
 
@@ -1328,9 +1328,9 @@ EUDORE
 
 Et toute la ville !
 
-HYPATIE, étendant la main vers la statue d'Athêné Polias
+[p. 87] HYPATIE, étendant la main vers la statue d'Athêné Polias
 
-Déesse entends-les !... Conduis-nous !... — Toi qui t'élances des nuées avec un long cri de victoire, fille de Zeus, Sagesse et Génie, Force et Religion d'Athènes, toi qui fis l'eurythmie de ses temples, l'éloquence de ses poèmes et le courage de ses héros, consolatrice de Socrate et sœur aînée de Marc Aurèle, pénètre nos cœurs d'un éclair !... Enseigne-nous tes secrets augustes par qui toute vie se conforme à l'ordre, et retourne à la terre maternelle comme l'olive mûre qui la baise, détachée par le souffle du vent !... Fais que, descendant en nos âmes, nous choisissions ici la mort plutôt que de trahir ta pensée ! De ce jour nous serons invincibles comme l'étaient ceux de Marathon!... De ce jour régnera de nouveau ta libre beauté disparue!... O Promachos, redoutée des cohortes, toi que les marins de l'Hellénie saluaient de loin à l'aurore, debout sur le cap deSunium, fais que cette Alexandrie, jetée jadis comme une cuirasse macédonienne par le dernier des demi-dieux, redevienne la citadelle d'où, sous le casque et sous l'égide, tu rayonnes vers l'Orient!... Par ta lance mieux que par mille glaives nous vaincrons la folie des chrétiens et leur grossier fanatisme... Nous sauverons l'Empire et la paix de la seconde barbarie... Clarté ! délivre-nous du songe qui menace ta splendeur vivante, de ces moines, ennemis du jour, qui adorent une croix d'esclave, de ces fantômes indignes d'être hommes qui haïssent leur propre vie, qui brisent les statues et cloîtrent les femmes, et qui feraient un jour du monde un désert avec des tombeaux !...
+Déesse entends-les !... Conduis-nous !... — Toi qui t'élances des nuées avec un long cri de victoire, fille de Zeus, Sagesse et Génie, Force et Religion d'Athènes, toi qui fis l'eurythmie de ses temples, l'éloquence de ses poèmes et le courage de ses héros, consolatrice de Socrate et sœur aînée de Marc Aurèle, pénètre nos cœurs d'un éclair !... Enseigne-nous tes secrets augustes par qui toute vie se conforme à l'ordre, et retourne à la terre maternelle comme l'olive mûre qui la baise, détachée par le souffle du vent !... Fais que, descendant en nos âmes, nous choisissions ici la mort plutôt que de trahir ta pensée ! De ce jour nous serons invincibles comme l'étaient ceux de Marathon!... De ce jour régnera de nouveau ta libre beauté disparue!... O Promachos, redoutée des cohortes, toi que les marins de l'Hellénie saluaient de loin à l'aurore, debout sur le cap deSunium, fais que cette Alexandrie, jetée jadis comme une cuirasse macédonienne par le dernier des demi-dieux, redevienne la citadelle d'où, sous le casque et sous l'égide, tu rayonnes vers l'Orient!... Par ta lance mieux que par mille glaives nous vaincrons la folie des chrétiens et leur grossier fanatisme... Nous sauverons l'Empire et la paix de la seconde barbarie... Clarté ! délivre-nous du songe qui menace ta splendeur [p. 88] vivante, de ces moines, ennemis du jour, qui adorent une croix d'esclave, de ces fantômes indignes d'être hommes qui haïssent leur propre vie, qui brisent les statues et cloîtrent les femmes, et qui feraient un jour du monde un désert avec des tombeaux !...
 
 TOUS
 
@@ -1362,7 +1362,7 @@ A mort !... A mort !...
 
 Ils entourent et saisissent Krysès. Des poignards sont levés sur lui.
 
-HYPATIE, les arrêtant du geste
+[p. 89] HYPATIE, les arrêtant du geste
 
 Silence ! ... Ne donnons pas l'exemple de la haine, mais du pardon... Vous ne m'avez pas entendue... Laissez ce jeune homme, et qu'il sorte, ou qu'il soit le bienvenu parmi nous... un silence. On lâche Krysès. qui reste immobile, interdit. Que venais-tu faire ici, chrétien?
 
@@ -1380,7 +1380,7 @@ TOUS
 
 Gloire aux dieux !
 
-QUATRIÈME TABLEAU
+[p. 90] QUATRIÈME TABLEAU
 
 LE CAESAREUM
 
@@ -1404,7 +1404,7 @@ PIERRE
 
 Environ une heure...
 
-CYRILLE
+[p. 91] CYRILLE
 
 Bien... Après?
 
@@ -1432,7 +1432,7 @@ CYRILLE, à part
 
 Nous n'avons ici que des chiens timides... Il nous faut des bergers... et des loups ! a Pierre demeuré immobile. Qu'y a-t-il ?
 
-PIERRE
+[p. 92] PIERRE
 
 J'ai ouï dire qu'Oreste a reçu de Mohammed mille deniers...
 
@@ -1454,7 +1454,7 @@ CYRILLE
 
 Frères, nous sommes ici de nuit, comme des voleurs qui se dérobent, ou comme autrefois, dans les catacombes, nos frères en Christ, les martyrs !
 
-Avons-nous commis quelque crime?... Avons-nous offensé la loi ?... Non, ce sont les puissants qui la bravent... et voici ce qu'ils font de nous! il relève brusquement le drap de la bière et découvre Hierax. Mouvement.
+[p. 93] Avons-nous commis quelque crime?... Avons-nous offensé la loi ?... Non, ce sont les puissants qui la bravent... et voici ce qu'ils font de nous! il relève brusquement le drap de la bière et découvre Hierax. Mouvement.
 
 Regardez-le... c'est lui, Hierax... Rassasiez vos yeux de sa vue !... Il a sué les sueurs funèbres... sa face redit l'agonie... son corps n'est qu'un lambeau marqué de sang... Oh! qu'ils l'ont frappé avec joie I... Toutes les bouches de ces plaies ne vous crient-elles pas : Debout!... Debout !...
 
@@ -1472,7 +1472,7 @@ Moi!... Moi !... Nous tous!... Amen !... Amen !...
 
 CYRILLE
 
-Bienheureux donc ceux qui l'envient ! . . . Peut-être ils le suivront bientôt... Vous avez vu ce vieillard aveugle et cette Hypatie, cette vierge, — digne d'enfanter l'Antéchrist ! — bravant la défense de César, monter au temple de leur Phoibos ?... Là ne s'arrêtent point leurs menées... Oreste, préfet de la ville, leur rend en secret des visites, lui qui devrait les charger de fers ! . . . Comprenez-vous la trame funèbre qu'ils s'efforcent d'ourdir ensemble?... et comprenez- vous contre qui ?... Ils n'attendent entre eux qu'un signal pour entraîner toute la ville et vous jeter à l'amphithéâtre !... C'est à nous qu'en veut la prêtresse maudite, et elle souffle sa furie à l'homme hésitant qui recule!... Vous verrez qu'elle ira dans son lit pour le décider, s'il a peur!... Salomé demande toujours la tête de Jean le Baptiste... et, parce qu'elle danse, on la lui donnera !... Il lui faut bien ce temple encore, pour le consacrer à Phoibos !...
+Bienheureux donc ceux qui l'envient ! . . . Peut-être ils le suivront bientôt... Vous avez vu ce vieillard [p. 94] aveugle et cette Hypatie, cette vierge, — digne d'enfanter l'Antéchrist ! — bravant la défense de César, monter au temple de leur Phoibos ?... Là ne s'arrêtent point leurs menées... Oreste, préfet de la ville, leur rend en secret des visites, lui qui devrait les charger de fers ! . . . Comprenez-vous la trame funèbre qu'ils s'efforcent d'ourdir ensemble?... et comprenez- vous contre qui ?... Ils n'attendent entre eux qu'un signal pour entraîner toute la ville et vous jeter à l'amphithéâtre !... C'est à nous qu'en veut la prêtresse maudite, et elle souffle sa furie à l'homme hésitant qui recule!... Vous verrez qu'elle ira dans son lit pour le décider, s'il a peur!... Salomé demande toujours la tête de Jean le Baptiste... et, parce qu'elle danse, on la lui donnera !... Il lui faut bien ce temple encore, pour le consacrer à Phoibos !...
 
 LA FOULE
 
@@ -1480,7 +1480,7 @@ A mort Hypatie ! Oreste à mort!... A mort! A mort !
 
 CYRILLE
 
-Oui, puisque les rebelles se conjurent, à nous de défendre l'Église ! A nous d'obéir à César ! N'avonsnous pas pour nous et le droit, et le nombre?... Je sais bien... on parle en ces jours d'un factieux impie qui veut être Empereur par la force, et pense être fort sans la croix !... Si son jour passager doit venir, n'attendons pas qu'il nous persécute... Aux armes pour la cause du Christ !... Et, s'il marche vers sa défaite, nous serons donc vainqueurs deux fois !... — D'ailleurs les ennemis nous provoquent... Ils veulent dans deux jours monter au temple et sacrifier à leurs idoles... Vous serez là, rempart solide !... Vous ne souffrirez pas le scandale !... Ils passeront sur mon corps s'il le faut ! . . .
+Oui, puisque les rebelles se conjurent, à nous de défendre l'Église ! A nous d'obéir à César ! N'avonsnous pas pour nous et le droit, et le nombre?... Je sais bien... on parle en ces jours d'un factieux impie qui veut être Empereur par la force, et pense être fort sans la croix !... Si son jour passager doit venir, [p. 95] n'attendons pas qu'il nous persécute... Aux armes pour la cause du Christ !... Et, s'il marche vers sa défaite, nous serons donc vainqueurs deux fois !... — D'ailleurs les ennemis nous provoquent... Ils veulent dans deux jours monter au temple et sacrifier à leurs idoles... Vous serez là, rempart solide !... Vous ne souffrirez pas le scandale !... Ils passeront sur mon corps s'il le faut ! . . .
 
 LA FOULE
 
@@ -1508,7 +1508,7 @@ Tu arrives de la Thébaïde?... Je te reconnais... Parle donc...
 
 KRYSES
 
-Evêque... frères... pardonnez mon audace... Il faut que je parle... et comment vous dire? Oh! si mon cœur avait une voix ! . . .
+[p. 96] Evêque... frères... pardonnez mon audace... Il faut que je parle... et comment vous dire? Oh! si mon cœur avait une voix ! . . .
 
 CYRILLE ET QUELQUES VOIX
 
@@ -1526,7 +1526,7 @@ KRYSÈS
 
 Quoi donc, si les temps recommencent?... si l'on ouvre l'amphithéâtre et si tous les supplices s'apprêtent?... Ne soufFrirons-nous pas mille morts pour gagner la robe sans tache?... Ne serons-nous pas aussi des martyrs?... Ah! qu'ils viennent!... voici mon corps, voici mon sang et toute ma vie!...
 
-Qu'ils me prennent, qu'ils me déchirent!... Je veux mourir avec Jésus... Je ne veux pas tuer... tuer!...
+[p. 97] Qu'ils me prennent, qu'ils me déchirent!... Je veux mourir avec Jésus... Je ne veux pas tuer... tuer!...
 
 VOIX DIVERSES
 
@@ -1544,7 +1544,7 @@ KRYSÈS
 
 N'est-il pas dit : « Offre ta joue à celui qui t'aura frappé? »... Jésus n'est-il pas mort sans défense?...
 
-CYRILLE
+[p. 98] CYRILLE
 
 Il est dit aussi : « J'apporte l'épée!... » Le Christ, retourné près du Père, attend le jour où tous les hommes seront prosternés sous sa loi... Alors, il viendra dans la gloire ! . . . A nous de hâter sa venue!... son jour a tardé trop longtemps!
 
@@ -1570,7 +1570,7 @@ Qu'il se taise !
 
 KRYSES
 
-Jésus me soit témoin qu'Hypatie est juste!...
+[p. 99] Jésus me soit témoin qu'Hypatie est juste!...
 
 VOIX DIVERSES
 
@@ -1594,7 +1594,7 @@ Jésus!... Jésus!...
 
 CYRILLE
 
-Implore-le!... Tu as blasphémé sans mesure, et la vile magie de la femme idolâtre t'a pris au piège... C'est le voile de la chair qui t'égare, quand tu parles au nom de l'esprit!... Krysès se relève. Je devrais te retrancher de l'Eglise comme on coupe du figuier le sarment... Mais j'ai pitié de ta jeunesse... Tu seras quarante jours anathème... Puisses-tu t'arracher au malin!... Que nul parmi vous, pendant ces jours, ne lui donne le pain, le feu, ni l'eau... Va, expie et remâche ta faute... Tu reviendras dans le repentir!
+Implore-le!... Tu as blasphémé sans mesure, et la vile magie de la femme idolâtre t'a pris au piège... C'est le voile de la chair qui t'égare, quand tu parles au nom de l'esprit!... Krysès se relève. Je devrais te retrancher de l'Eglise comme on coupe du figuier le [p. 100] sarment... Mais j'ai pitié de ta jeunesse... Tu seras quarante jours anathème... Puisses-tu t'arracher au malin!... Que nul parmi vous, pendant ces jours, ne lui donne le pain, le feu, ni l'eau... Va, expie et remâche ta faute... Tu reviendras dans le repentir!
 
 KRYSÈS
 
@@ -1610,7 +1610,7 @@ LA FOULE
 
 Anathème!... Anathème!...
 
-ACTE III
+[p. 101] ACTE III
 
 CINQUIÈME TABLEAU
 
@@ -1626,7 +1626,7 @@ HYPATIE, lisant
 
 ICI VI.
 
-gagnerait le cœur, Socrate nous quitterait. Lui alors se découvrant, car il était couvert : « Griton, dit-il, et ce furent ses dernières paroles, nous devons un coq à Esculape; n'oublie pas d'acquitter cette tiette. » — « Cela sera fait, répondit Griton ; mais vois si tu as encore quelque chose à nous dire. » Il ne répondit rien, et, un peu de temps après, il fit un mouvement convulsif; alors l'homme le découvrit tout à fait; ses regards étaient fixes. Griton, s'en étant aperçu, lui ferma la bouche et les yeux. »
+[p. 102] gagnerait le cœur, Socrate nous quitterait. Lui alors se découvrant, car il était couvert : « Griton, dit-il, et ce furent ses dernières paroles, nous devons un coq à Esculape; n'oublie pas d'acquitter cette tiette. » — « Cela sera fait, répondit Griton ; mais vois si tu as encore quelque chose à nous dire. » Il ne répondit rien, et, un peu de temps après, il fit un mouvement convulsif; alors l'homme le découvrit tout à fait; ses regards étaient fixes. Griton, s'en étant aperçu, lui ferma la bouche et les yeux. »
 
 Un silence.
 
@@ -1650,7 +1650,7 @@ THÉON
 
 Ges paroles... et le son de ta voix!... Quelle pensée t'inquiète?
 
-HYPATIE, se levant
+[p. 103] HYPATIE, se levant
 
 Pardonne-moi. C'est un mauvais songe... Je n'aurais pas dû, aujourd'hui, te lire cette mort de Socrate... plutôt la fin de l'Odyssée, quand Ulysse frappe à sa porte et reconnaît les champs d'Ithaque. .. Je vois notre demeure d'Athènes et tout le passé, dans ces vers...
 
@@ -1678,7 +1678,7 @@ io3
 
 HYPATIE
 
-Je ne sais que dire... Je vois trop clairement que tous les autres ne brûlent que de convoitises, et reculeraient au premier coup... la fièvre du pouvoir les enflamme, et non l'amour de la beauté... Mieux vaut la franchise du Cynique!... Nous servons une petite lumière qui n'a plus de place dans le monde, entre les pauvres qui l'ignorent et les riches qui la délaissent... Dans les yeux d'un seul je l'ai vue... ou j'ai cru la voir... et c'était... cet apôtre d'hier... ce chrétien!... un silence. Peut-être suis-je impropre à la guerre?... l'âpreté des désirs me fait honte... Je n'étais pas née pour la haine, mais pour un mutuel amour...
+[p. 104] Je ne sais que dire... Je vois trop clairement que tous les autres ne brûlent que de convoitises, et reculeraient au premier coup... la fièvre du pouvoir les enflamme, et non l'amour de la beauté... Mieux vaut la franchise du Cynique!... Nous servons une petite lumière qui n'a plus de place dans le monde, entre les pauvres qui l'ignorent et les riches qui la délaissent... Dans les yeux d'un seul je l'ai vue... ou j'ai cru la voir... et c'était... cet apôtre d'hier... ce chrétien!... un silence. Peut-être suis-je impropre à la guerre?... l'âpreté des désirs me fait honte... Je n'étais pas née pour la haine, mais pour un mutuel amour...
 
 THÉON
 
@@ -1696,7 +1696,7 @@ Mohammed!... Quelle affaire t'amène? io4
 
 MOHAMMED
 
-Tu te rappelles mon nom, je le vois... Eh bien je me rappelle aussi qu'à mon arrivée dans cette ville, quand j'étais un gueux sans ressources, — je ne vaux guère mieux aujourd'hui, — cette demeure fut la seule qui m'a secouru... J'en avais grand besoin... eh! eh!... Mohammed a la mémoire longue, pour le bien comme pour le mal...
+[p. 105] Tu te rappelles mon nom, je le vois... Eh bien je me rappelle aussi qu'à mon arrivée dans cette ville, quand j'étais un gueux sans ressources, — je ne vaux guère mieux aujourd'hui, — cette demeure fut la seule qui m'a secouru... J'en avais grand besoin... eh! eh!... Mohammed a la mémoire longue, pour le bien comme pour le mal...
 
 HYPATIE
 
@@ -1720,7 +1720,7 @@ Je n'entends pas tes paraboles... Est-ce de CyrUle que tu nous parles?... Nous a
 
 MOHAMMED
 
-Je dis : Veille sur la route où tu marches!... Elle mène à des gouffres profonds...
+[p. 106] Je dis : Veille sur la route où tu marches!... Elle mène à des gouffres profonds...
 
 HYPATIE
 
@@ -1756,7 +1756,7 @@ Va, parle !
 
 io6
 
-MOHAMMED, baissant la voix
+[p. 107] MOHAMMED, baissant la voix
 
 Eh bien donc, sachez-le... Héraclien est mort!...
 
@@ -1788,7 +1788,7 @@ Dans deux jours... Peut-être demain... Maintenant, vous savez la chose... Consu
 
 Il sort. Un silence.
 
-La partie est perdue...
+[p. 108] La partie est perdue...
 
 THÉON
 
@@ -1818,7 +1818,7 @@ THÉON
 
 Suis ton cœur!... Il te guidera mieux que moi... io8
 
-UN ESCLAVE, entrant
+[p. 109] UN ESCLAVE, entrant
 
 Oreste demande Hypatie...
 
@@ -1848,7 +1848,7 @@ Je ne te comprends pas...
 
 ORESTE, se penchant vers elle
 
-Je t'aime et je veux t'a voir, tu m'entends?... Aucun jeune homme n'a donc su te dire que tu es belle et désirable?... Ne nous perdons pas en vaines paroles ! ... Si je suis venu hier matin avec des feintes superflues, je te connais mieux aujourd'hui... Croismoi, j'ai senti le pouvoir de toute ta divine image... La victoire n'a de prix que par toi... Et je veux que tu me répondes ! . . .
+Je t'aime et je veux t'a voir, tu m'entends?... Aucun jeune homme n'a donc su te dire que tu es belle et désirable?... Ne nous perdons pas en vaines [p. 110] paroles ! ... Si je suis venu hier matin avec des feintes superflues, je te connais mieux aujourd'hui... Croismoi, j'ai senti le pouvoir de toute ta divine image... La victoire n'a de prix que par toi... Et je veux que tu me répondes ! . . .
 
 HYPATIE, qui l'a écouté les yeux mi-clos et sans un geste
 
@@ -1880,7 +1880,7 @@ Et... si Héraclien succombe?...
 
 ORESTE
 
-Nous aurons le temps d'aviser...
+[p. 111] Nous aurons le temps d'aviser...
 
 HYPATIB
 
@@ -1910,7 +1910,7 @@ HYPATIE
 
 Pourquoi ne pas tenter la bataille, ne pas te soulever, toi seul ?... sans attendre... demain... ce soir même?... Si les chrétiens doivent nous perdre, nous laisserons-nous égorger?... Si l'Italie nous abandonne, pourquoi ne pas rallier l'Afrique?...
 
-III ne pas sauver au moins cette Egypte, terre sainte de tous les dieux?... Ah! celui qui oserait cette œuvre serait digne d'amour, vainqueur, et plus grand peut-être, vaincu !...
+III [p. 112] ne pas sauver au moins cette Egypte, terre sainte de tous les dieux?... Ah! celui qui oserait cette œuvre serait digne d'amour, vainqueur, et plus grand peut-être, vaincu !...
 
 ORESÏE
 
@@ -1948,7 +1948,7 @@ lia
 
 ORESTE
 
-Même si Héraclien?...
+[p. 113] Même si Héraclien?...
 
 HYPATIE
 
@@ -1984,7 +1984,7 @@ ORESTE
 
 Il3
 
-HYPATIE, seule
+[p. 114] HYPATIE, seule
 
 Vierge... ainsi du moins je vivrai... et je mourrai, s'il faut mourir!... Oui... plutôt la mort que de survivre au désastre du dernier songe ! . . . le Hadès n'a rien qui m'épouvante... On y goûte le sommeil ou la paix... — Père, tu n'as pas lu ma pensée. . . Hélas ! je tremble pour toi seul ! . . . Un silence.
 
@@ -1998,7 +1998,7 @@ NICIAS
 
 Vois nos thyrses verts, Hypatie ! Couronnés de feuilles nouvelles, nous chantons Adonis qui renaît... Le souffle de la Bonne Déesse passe dans l'air du printemps... Artémis va venir sous les arbres brillants de secrètes rosées... Les feuilles, les vents, les eaux sont ivres, et tremblent d'amour infini... Et nous, par nos yeux, par nos lèvres, par nos danses et par nos caresses nous fêtons le Prin-
 
-1x4 temps immortel!... Entends-tu nos flûtes?... Suisnous...
+1x4 [p. 115] temps immortel!... Entends-tu nos flûtes?... Suisnous...
 
 HYPATIE
 
@@ -2012,7 +2012,7 @@ Son de flûtes. La ronde recommence. Ils disparaissent dans la nuit.
 
 HYPATIE, seule
 
-Les dieux!... Savent-ils qui vous êtes, fantômes ondoyants qui changez avec tous les cœurs qui vous nomment?... Ah! le sais-je moi-même?... les dieux!... ils riaient, aux jours d'allégresse, parmi les clairières sacrées... Voici la nuit et la souffrance. Je cherche, et ne les trouve plus !... Les sages ont dit : Dieu est l'Abîme... il n'entend, ne voit, ni ne souffre... Pourquoi voudrais-je être entendue?... Parler, ah! parler à ce marbre!... Elle s'approche d' Athêné Poiias. Je ne pcux pas ! . . . l'extase toute pure se refuse à mon cœur de femme... Je comprends, en ii5 ce jour, tous ceux qu'enivrent les magies secrètes, si elles peuvent ouvrir ces lèvres, et faire s'animer ces yeux!... — Maîtres que j'ai voulu servir, Plotin, Porphyre, et toi, divin Platon, pardonnez!... Hypatie n'est pas digne de vous ! J'ai besoin d'aimer, et ne puis !... — Les dieux sont loin !... ils ne viennent plus, comme des Etrangers sublimes, habiter, même un soir, nos demeures!,.. Quoi donc, si nous invoquons des songes?... Un signe... Ah! je voudrais... un signe!... voir, entendre, toucher un dieu!... — Un dieu?... ce serait alors... un homme!... Un Dieu-Homme!... Qui donc l'avait dit?... Un silence. Suis-je moi-mêmc?... ma tête s'égare... Est-ce Héraclien... ou cette Héléna?... Je n'ose poursuivre ma pensée. . . J'ai besoin d'aimer, et ne puis !... Quelle voix m'appelle... hors de moi ?...
+Les dieux!... Savent-ils qui vous êtes, fantômes ondoyants qui changez avec tous les cœurs qui vous nomment?... Ah! le sais-je moi-même?... les dieux!... ils riaient, aux jours d'allégresse, parmi les clairières sacrées... Voici la nuit et la souffrance. Je cherche, et ne les trouve plus !... Les sages ont dit : Dieu est l'Abîme... il n'entend, ne voit, ni ne souffre... Pourquoi voudrais-je être entendue?... Parler, ah! parler à ce marbre!... Elle s'approche d' Athêné Poiias. Je ne pcux pas ! . . . l'extase toute pure se refuse à mon cœur de femme... Je comprends, en ii5 [p. 116] ce jour, tous ceux qu'enivrent les magies secrètes, si elles peuvent ouvrir ces lèvres, et faire s'animer ces yeux!... — Maîtres que j'ai voulu servir, Plotin, Porphyre, et toi, divin Platon, pardonnez!... Hypatie n'est pas digne de vous ! J'ai besoin d'aimer, et ne puis !... — Les dieux sont loin !... ils ne viennent plus, comme des Etrangers sublimes, habiter, même un soir, nos demeures!,.. Quoi donc, si nous invoquons des songes?... Un signe... Ah! je voudrais... un signe!... voir, entendre, toucher un dieu!... — Un dieu?... ce serait alors... un homme!... Un Dieu-Homme!... Qui donc l'avait dit?... Un silence. Suis-je moi-mêmc?... ma tête s'égare... Est-ce Héraclien... ou cette Héléna?... Je n'ose poursuivre ma pensée. . . J'ai besoin d'aimer, et ne puis !... Quelle voix m'appelle... hors de moi ?...
 
 Krysès apparaît sur le seuil. Elle recule avec teireur. Ah ! . . . Qui entre ici ?.. . Le chrétien ! . . .
 
@@ -2026,7 +2026,7 @@ Que veux-tu me dire ?...
 
 KRYSÈS
 
-Prends garde à toi!... Cyrille veut te perdre... Hier, au Caesareum, ils l'ont tous juré.... Hs m'ont ii6 chassé pour t'avoir vue... Leur haine est terrible... Oh ! prends garde ! . ..
+Prends garde à toi!... Cyrille veut te perdre... Hier, au Caesareum, ils l'ont tous juré.... Hs m'ont ii6 [p. 117] chassé pour t'avoir vue... Leur haine est terrible... Oh ! prends garde ! . ..
 
 HYPATIE
 
@@ -2054,7 +2054,7 @@ Non! ce n'est pas le même dieu !... Je ne sais pas les paroles subtiles, et je 
 
 117 VII.
 
-magnifique... il n'est grand que de sa misère. .. Il est pauvre, comme un autre homme... mais ses paroles sont si belles qu'elles font pleurer sur ses pas... il aime tellement le monde qu'il est venu mourir pour nous... Il se charge de toutes nos souffrances... Il porte l'éternel fardeau!... Il saigne devant nous sur la route !... Il saignera jusqu'au jour suprême... où nous serons tous pareils à Lui !...
+[p. 118] magnifique... il n'est grand que de sa misère. .. Il est pauvre, comme un autre homme... mais ses paroles sont si belles qu'elles font pleurer sur ses pas... il aime tellement le monde qu'il est venu mourir pour nous... Il se charge de toutes nos souffrances... Il porte l'éternel fardeau!... Il saigne devant nous sur la route !... Il saignera jusqu'au jour suprême... où nous serons tous pareils à Lui !...
 
 HYPATIE
 
@@ -2086,7 +2086,7 @@ Le fils de Sélénus d'Athènes ?... Proscrit ?.. . ii8
 
 KRYSES
 
-Oui, mon père fut un jour des vôtres...
+[p. 119] Oui, mon père fut un jour des vôtres...
 
 HYPATIE
 
@@ -2110,7 +2110,7 @@ La ville est blanche sur des collines, entre des bouquets d'oliviers... une bour
 
 KRYSÈS
 
-La mer... oui, je l'ai reconnue... Oh ! parle!... un voile se déchire !... Tu m'évoques un ciel disparu... le ciel de mon enfance lointaine... un heureux ciel ! . . .
+La mer... oui, je l'ai reconnue... Oh ! parle!... un [p. 120] voile se déchire !... Tu m'évoques un ciel disparu... le ciel de mon enfance lointaine... un heureux ciel ! . . .
 
 HYPATIE
 
@@ -2122,7 +2122,7 @@ J'ai vécu là-bas, au désert, où le soleil rougit les sables, parmi les sphin
 
 HYPAÏIE
 
-Tu étais là aussi?... Je ne t'avais pas vu...
+[p. 121] Tu étais là aussi?... Je ne t'avais pas vu...
 
 KRYSÈS
 
@@ -2134,7 +2134,7 @@ J'ai senti cela tout à l'heure... quand tu me parlais de Jésus...
 
 KRYSES
 
-Oui! Oui! nous adorons le même Dieu!... le même!... Quand ils m'ont lâché hier matin... quand tu m'as délivré du geste... je l'ai su en te regardant... tu étais au seuil du ciel vaste... des anges t' éclairaient de leurs ailes !... — J'ai fui, ah! plein de quelle ivresse ! J'ai couru au Caesareum, proclamant ton nom devant tous... Ils m'ont chassé avec des menaces, chassé, sans même vouloir m'entendre!... Eh bien! ils m'auront rendu libre!... et maintenant je comprends, je vois!... Peu m'importent les clameurs des hommes qui se déchirent et qui passent !... Ils sont loin et tu restes seule... plus rayonnante dans la Nuit... Tu n'es pas l'ennemie antique dont ils parlaient... tu es la Vie!... tu es le palmier du désert... l'étoile du soir sur ma route... l'image dont tressaille le monde... Je t'aime!... ii tombe à deux genoux. Je t'aime... Laisse-moi te le dire... Je ne l'avais dit qu'à Jésus... ii tend les bras vers Hypatie qui recule lentement vers le seuil et s'appuie pour ne pas chanceler. Oh ! ne recule pas dans l'ombre !... la terre est trop vide sans toi !.. .
+[p. 122] Oui! Oui! nous adorons le même Dieu!... le même!... Quand ils m'ont lâché hier matin... quand tu m'as délivré du geste... je l'ai su en te regardant... tu étais au seuil du ciel vaste... des anges t' éclairaient de leurs ailes !... — J'ai fui, ah! plein de quelle ivresse ! J'ai couru au Caesareum, proclamant ton nom devant tous... Ils m'ont chassé avec des menaces, chassé, sans même vouloir m'entendre!... Eh bien! ils m'auront rendu libre!... et maintenant je comprends, je vois!... Peu m'importent les clameurs des hommes qui se déchirent et qui passent !... Ils sont loin et tu restes seule... plus rayonnante dans la Nuit... Tu n'es pas l'ennemie antique dont ils parlaient... tu es la Vie!... tu es le palmier du désert... l'étoile du soir sur ma route... l'image dont tressaille le monde... Je t'aime!... ii tombe à deux genoux. Je t'aime... Laisse-moi te le dire... Je ne l'avais dit qu'à Jésus... ii tend les bras vers Hypatie qui recule lentement vers le seuil et s'appuie pour ne pas chanceler. Oh ! ne recule pas dans l'ombre !... la terre est trop vide sans toi !.. .
 
 HYPATIE
 
@@ -2144,7 +2144,7 @@ KRYSÈS
 
 Je t'aime...
 
-Je t'aime..
+[p. 123] Je t'aime..
 
 KRYSES, debout
 
@@ -2168,7 +2168,7 @@ Oui, la Joie!... la Joie infinie !.. . un silence. Elle se dégage et le regarde
 
 KRYSÈS
 
-Demain ne peut pas nous atteindre ! Ne venonsnous pas des deux bouts du monde pour nous rencontrer?... Qui nous abattra?... Nous sommes plus grands que le monde, puisqu'il souffre encore et se cherche, partagé entre deux amours... Nous avons la source d'eau pure et nous en abreuverons toutes les lèvres... Ecoute !... à travers les orages, toute la haine et les angoisses, je vois surgir un autre monde... un monde plus beau et plus jeune... Je comprends l'antique parole... Le jour de la grâce viendra. . .
+Demain ne peut pas nous atteindre ! Ne venonsnous pas des deux bouts du monde pour nous rencontrer?... Qui nous abattra?... Nous sommes plus [p. 124] grands que le monde, puisqu'il souffre encore et se cherche, partagé entre deux amours... Nous avons la source d'eau pure et nous en abreuverons toutes les lèvres... Ecoute !... à travers les orages, toute la haine et les angoisses, je vois surgir un autre monde... un monde plus beau et plus jeune... Je comprends l'antique parole... Le jour de la grâce viendra. . .
 
 HYPATIE
 
@@ -2196,7 +2196,7 @@ KRYSÈS
 
 Adieu... Mais à demain?...
 
-A demain... oui... peut-être...
+[p. 125] A demain... oui... peut-être...
 
 KRYSÈS
 
@@ -2216,7 +2216,7 @@ HYPATIE, après un silence
 
 Toi que les Sages appellent Abîme et que nous nommons malgré nous Lumière, Bonheur, Amour, Toi qui respires dans cette nuit d'étoiles et qui soulèves ma poitrine d'un flot de ta joie plus qu'humaine, — Toi qui associes dans ta gloire leur Jésus et notre Hélios, — Dieu ! Dieu ! qui que tu sois, ô Dieu ! — fais lever enfin sur les hommes l'aube sans déclin de la Grâce, l'aube qui doit embaumer la terre d'innocence, de beauté, d'amour!... un silence. Elle murmure encore comme en songe : damOUP. .. d'amour...
 
-ACTE lY
+[p. 127] ACTE lY
 
 SIXIEME TABLEAU
 
@@ -2244,7 +2244,7 @@ Elles attendent tes ordres... Elles sont toutes rassemblées ici...
 
 Un silence.
 
-Reste avec moi... Je suis lasse d'attendre...
+[p. 128] Reste avec moi... Je suis lasse d'attendre...
 
 SYMÉTHA
 
@@ -2268,7 +2268,7 @@ Des tablettes... Un passant est venu, sans mot dire, et, les ayant jetées, il s
 
 HYPATIE
 
-Donne... donne-les... je le veux!... Elle prend les tablettes. Lisant. «Prends garde... Ne quitte pas ta demeure...» Toujours !... Amis zélés, merci !...
+Donne... donne-les... je le veux!... Elle prend les tablettes. Lisant. «Prends garde... Ne quitte pas ta [p. 129] demeure...» Toujours !... Amis zélés, merci !...
 
 Elle jette sur le sol les tablettes qui se brisent. Ils SOnt riclies de prudents conseils... autant que pauvres de hardiesse !
 
@@ -2302,7 +2302,7 @@ Salut à la noble Hypatie ! Mon maître t'envoie ce message.
 
 Il tend à Hypatie un manuscrit roulé.
 
-HYPATIE, lisant
+[p. 130] HYPATIE, lisant
 
 « Héraclien est mort, et Cyrille le sait... Mon palais est le seul abri sûr... Qu'Hypatie daigne y venir fugitive ; elle y sera reçue en souveraine par son très humble esclave : Oreste... » Que veut dire?... Craint-il quelque émeute?...
 
@@ -2312,7 +2312,7 @@ Sans doute... les gardes sont en armes, et l'ordre est donné de fermer les port
 
 hVpatie
 
-Réponds-lui... Il connaît ma réponse!... Qu'il vienne me chercher au temple... où il devrait être! je n'irai pas à lui, s'il ne vient à moi !... Va!... sort le Messager. Laisse-moi, Symétha... Je t'appellerai... Laisse... Sonsymétha. Cyrille le sait... Est-ce vrai?... Oui, sans doute, puisqu'il le sait, lui... lâche qui s'enferme en ses murs! Ainsi... maintenant tout est possible... les dieux sont contre nous... Que faire?... Sortir, aller à eux?... S'il était trop tard?... Si, peut-être... je trouvais le temple fermé ?... qui sait?... assiégé par les moines?... Je n'ose pas sortir seule. . . Ah ! mon cœur est lâche, depuis qu'il a rêvé d'amour !... je ne voudrais pas mourir encore... mourir ce soir... sans avoir vécu ! — Et lui... pourquoi ne vient-il pas?... Il me dirait ce qu'il faut i3o dire... lui, mon seul espoir... lui, ma force !...
+Réponds-lui... Il connaît ma réponse!... Qu'il vienne me chercher au temple... où il devrait être! je n'irai pas à lui, s'il ne vient à moi !... Va!... sort le Messager. Laisse-moi, Symétha... Je t'appellerai... Laisse... Sonsymétha. Cyrille le sait... Est-ce vrai?... Oui, sans doute, puisqu'il le sait, lui... lâche qui s'enferme en ses murs! Ainsi... maintenant tout est possible... les dieux sont contre nous... Que faire?... Sortir, aller à eux?... S'il était trop tard?... Si, peut-être... je trouvais le temple fermé ?... qui sait?... assiégé par les moines?... Je n'ose pas sortir seule. . . Ah ! mon cœur est lâche, depuis qu'il a rêvé d'amour !... je ne voudrais pas mourir encore... mourir ce soir... sans avoir vécu ! — Et lui... pourquoi ne vient-il pas?... Il me dirait ce qu'il faut i3o [p. 131] dire... lui, mon seul espoir... lui, ma force !...
 
 Entre Krysès. Ah !... Krysès!... Enfin toi!... Elle se jette aux bras de Krysès qui l'étreint, puis elle se dégage. Qu'y a-t-il?
 
@@ -2342,7 +2342,7 @@ Partir... je ne peux pas partir!... i3i
 
 KRYSES
 
-Veux-tu mourir aux mains des moines?... Sais-tu qui sont ces solitaires brûlés par le rêve et la faim? Ces spectres d'hommes... sans faiblesse comme sans pitié... sans désir?... Ta grâce, qui a dompté le peuple, ils ne la verront même pas... Ils ne savent pas ce que c'est qu'une femme... Ils te briseront comme une statue de marbre!... Viens!... Oh! viens ! . . .
+[p. 132] Veux-tu mourir aux mains des moines?... Sais-tu qui sont ces solitaires brûlés par le rêve et la faim? Ces spectres d'hommes... sans faiblesse comme sans pitié... sans désir?... Ta grâce, qui a dompté le peuple, ils ne la verront même pas... Ils ne savent pas ce que c'est qu'une femme... Ils te briseront comme une statue de marbre!... Viens!... Oh! viens ! . . .
 
 HYPATIE
 
@@ -2368,7 +2368,7 @@ l32
 
 KRYSES
 
-C'est un insensé sacrifice ! . . . les hommes ne valent pas cette mort ! . . .
+[p. 133] C'est un insensé sacrifice ! . . . les hommes ne valent pas cette mort ! . . .
 
 HYPATIE
 
@@ -2396,7 +2396,7 @@ Hélas !... tu ne sais pas aimer!... i33
 
 HYPATIE
 
-Tu ne crois pas ce que tu viens de dire...
+[p. 134] Tu ne crois pas ce que tu viens de dire...
 
 KRYSÈS
 
@@ -2418,7 +2418,7 @@ Elle veut sortir. Krysès la retient. i34
 
 KRYSES
 
-J'irai!... je sauverai ton père, s'il en est temps... mais pas toi ! . . . pas toi !.. .
+[p. 135] J'irai!... je sauverai ton père, s'il en est temps... mais pas toi ! . . . pas toi !.. .
 
 Une immense clameur s'élève au loin. Hypatie tend le bras vers la ville. Ils se regardent en silence.
 
@@ -2446,7 +2446,7 @@ i35
 
 KRYSES
 
-O Christ! est-ce pour eux que tu es mort?... Un silence. Hypatie... Hypatie...tu viens de l'entendre... Maintenant, il n'y a plus qu'à partir...
+O [p. 136] Christ! est-ce pour eux que tu es mort?... Un silence. Hypatie... Hypatie...tu viens de l'entendre... Maintenant, il n'y a plus qu'à partir...
 
 HYPATIE, qui est restée immobile, les yeux agrandis, à demi-voix
 
@@ -2468,7 +2468,7 @@ HYPATIE
 
 Et maintenant à moi !.. . Hélios m'appelle... et je vais mourir. . . c'est mon tour ! . . . Gassandre ! . . . Gassandre ! il m'a choisie pour chanter les malheurs de i36
 
-Troie!... Hélios!... je vie^s!... je viens!... je viens ! . . .
+[p. 137] Troie!... Hélios!... je vie^s!... je viens!... je viens ! . . .
 
 KRYSÈS, à genoux devant elle
 
@@ -2490,7 +2490,7 @@ Tues venu trop tard... trop tard!... Maintenant, ils sont morts... tous morts...
 
 ^^7 VIII.
 
-CHŒUR DES MOINES, lointain
+[p. 138] CHŒUR DES MOINES, lointain
 
 « Gloire au Seigneur Christ ! Il est mort, « Mort pour nos péchés sur la croix ! « Alléluia!... »
 
@@ -2522,7 +2522,7 @@ i38
 
 KRYSES
 
-Par OÙ?...
+[p. 139] Par OÙ?...
 
 MOHAMMED
 
@@ -2560,7 +2560,7 @@ i39
 
 KRYSES
 
-Allons!...
+[p. 140] Allons!...
 
 Il veut saisir Hypatie.
 
@@ -2572,7 +2572,7 @@ c'est Hélios qui s'en va... il s'en va sous les eaux!... il m'appelle... Voyez,
 
 Elle chancelle et tombe dans la foule qui se referme en une clameur vaste. Krysès, qui a voulu la suivre, est retenu par Mohammed, et se débat avec désespoir. On ne voit plus qu'une cui"ée confuse, d'où s'élève un cri déchirant. /
 
-SEPTIEME TABLEAU
+[p. 141] SEPTIEME TABLEAU
 
 LA MORT D'HYPATIE
 
@@ -2586,7 +2586,7 @@ CYRILLE
 
 i4i
 
-LA FOULE
+[p. 142] LA FOULE
 
 Ainsi soit-il ! . . .
 
@@ -2610,7 +2610,7 @@ MOHAMMED, lui donnant une torche
 
 Voici ... Où vas-tu ? . . . Krysès monte les marches du temple et se penche longuement sur les corps entassés, dont parfois il soulève la tête. Il s'arrête enfin devant l'un d'entre eux, s'agenouille et le contemple immobile, à la lumière de la torche. Une prière muette remue ses lèvres. — Il se redresse tout à coup, éteint la torche et la jette au loin. Il soulève alors un corps de femme, avec une tendresse infinie, et descend les marches. Prends garde !
 
-il n'y a point de sépulcre à la ronde... le désert est loin... Va, fuis plutôt cette Sodome, sans te retourner!... laisse les morts!... je reste ici... Kry ses. sans l'écouter, a traversé la place et monte lentement la colline, tenant dans ses bras le corps d'Hypatie. Krysès!... OÙ donc l'emportes-tu?...
+il n'y a point de sépulcre à la ronde... le désert est [p. 143] loin... Va, fuis plutôt cette Sodome, sans te retourner!... laisse les morts!... je reste ici... Kry ses. sans l'écouter, a traversé la place et monte lentement la colline, tenant dans ses bras le corps d'Hypatie. Krysès!... OÙ donc l'emportes-tu?...
 
 KRYSÈS, se retournant vers lui
 
@@ -2618,7 +2618,7 @@ Dans la mer... dans la mer... où naquit Aphrodite!
 
 Mohamufied fait un geste d'adieu. Krysès s'éloigne et disparaît.
 
-TABLE
+[p. 145] TABLE
 
 Pages
 

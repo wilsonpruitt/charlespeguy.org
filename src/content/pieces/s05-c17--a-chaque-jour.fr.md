@@ -55,7 +55,7 @@ Ami, nos grands parents vécurent là très vieux.:
 : Cœurs simples, ils gardaient dans leur sagesse affable
 Un doux air suranné de proverbe et de fable,
 
-Et, volontiers parlant de leurs jeunes saisons,
+[p. 12] Et, volontiers parlant de leurs jeunes saisons,
 Ils bénissaient le soir évanoui d'automne
 Où, le seigneur du lieu mettant son vin en tonne,
 ni Tous deux, loin des vivats, des flambeaux, des chansons,
@@ -79,7 +79,7 @@ O charme du passé qui s'évade le soir,
 Et rôde, et fait craquer les feuilles des allées!
 Un caillou sous des pas a roulé; l'arrosoir
 
-Le jet d'eau se réveille; une voix, qu'on dirait
+[p. 13] Le jet d'eau se réveille; une voix, qu'on dirait
 Du fond des temps venue, entonne une ariette,
 . Et dans le vieux bassin tout frissonnant s'émiette
 . L'image pâle de l'Amour qui s'y mirait.
@@ -104,7 +104,7 @@ Sourire, par dessus l'épaule, vers la vie
 Comme Paris, le soir, vu des tristes banlieues,
 Qu'un peu d'or qui palpite au fond des cendres bleues.
 
-Quand la ville, à Noël, agenouillée autour
+[p. 17] Quand la ville, à Noël, agenouillée autour
 Des églises carrant debout leur haute tour,
 Attend qu'au ciel feutré de brumes minuit sonne,
 . Quand la neige en essaim de mouches tourbillonne
@@ -118,7 +118,7 @@ Dans mon âme, des cierges brillent, un à un,
 … Mère, j'entends ta voix qui chante, et ce m'est doux,
 Blotti contre ta jupe, et sage, les genoux
 
-Engourdis, d'écouter ce murmure d'eau fraîche.
+[p. 18] Engourdis, d'écouter ce murmure d'eau fraîche.
 Je voudrais t'embrasser, mais n'ose pas, la crèche
 Est là, tout près, qui me fascine avec ses ors,
 Ses bergers et le bœuf et l'âne, et je m'endors,
@@ -137,7 +137,7 @@ Ma main tremble, et derrière nous, sur le chemin,
 Les traces de nos pas dans la neige vont l'une
 Après l'autre rejoindre, au bord du ciel, la lune.
 
-- O ces rêves dans mes cigarettes, souvent!
+- O [p. 21] ces rêves dans mes cigarettes, souvent!
 . Images, au plafond, de peupliers, de vignes
 ; Et de prés par Avril inondés, jusqu'aux lignes
 Des coteaux, où toujours un vieux moulin à vent,:
@@ -152,7 +152,7 @@ Et d'être seul, ce soir, dans ma chambre? ou, là-bas,
 Dans l'insomnie, un cœur prudent n'aurait-il pas
 ‘Tremblé pour moi? Sait-on, parfois, pourquoi l'on pleure?
 
-Province, soleil d'août, maisons blanches et mortes,
+[p. 25] Province, soleil d'août, maisons blanches et mortes,
 Pots de fleurs sur les fenêtres, chats somnolents,
 Vieillards rasant les murs l'un vers l'autre, très lents,
 Ou ruminant sans fin leur vie au seuil des portes.
@@ -166,7 +166,7 @@ Derrière les rideaux d'une croisée, on voit
 Des jeunes filles souriant, le buste droit
 Sur leur chaise. O récréations monacales!
 
-Ainsi vous souriiez, en nos après-midis,
+[p. 26] Ainsi vous souriiez, en nos après-midis,
 Lorsque j'avais douze ans, ma cousine, et vous seize,!
 Et que, la joue en feu, plein d'étrange malaise,:
 Je respirais vos doigts entre les miens tiédis..
@@ -187,7 +187,7 @@ Le merveilleux trésor de belle imagerie,
 Et la Province aux vitres pleure, endolorie…
 Puissent ces vers aller jusqu'à son cœur brisé.
 
-L'Autre avait des cheveux d'or farouche, un brasier, En
+[p. 29] L'Autre avait des cheveux d'or farouche, un brasier, En
 Du bien, éparse au vent, la flamme d'une torche!
 Et des bras souples et cruels, comme un rosier
 Qui, par amour d'un chêne, et l'enlace et l'écorche,
@@ -198,7 +198,7 @@ que les fonds ont des lueurs d'écaille blonde. DE
 dans ces yeux, d'eau pure alors, que n'ai-je pas,
 squ'à douter si leur traîtrise était un songe, “sé
 
-Entrevu d'innocence enfantine, là-bas, NOUS
+[p. 30] Entrevu d'innocence enfantine, là-bas, NOUS
 Dans cette profondeur marine où l'âme plonge!
 Mais non. L'orage couve, accroupi sur les flots, Hi:
 Et se gonfle, chargé du poids mort de l'automne, LA
@@ -211,7 +211,7 @@ Yeux de l'Autre, souffrance, azur, tantôt, si clair,
 Douce lumière entre ses cils baignant sa joue,,
 nu: Puis tempête, remous d'eau lépreuse et de boue!
 
-Mes dix-huit ans, ah! folle année! amour tremblant,
+[p. 31] Mes dix-huit ans, ah! folle année! amour tremblant,
 Avril dans le verger trempé de pluie et blanc
 . De cette neige des pommiers, amour timide
 Comme la brume du matin dans l'herbe humide, ke:
@@ -222,7 +222,7 @@ Vheure du crépuscule frissonne encore... en
 rainte-d'oser, rougeurs et grelottante voix,
 Cher prélude! et sentir pour la première fois,
 
-Sentir là, sous sa main, l'orgueil viril dans l'âme,
+[p. 32] Sentir là, sous sa main, l'orgueil viril dans l'âme,
 Respirer cette grasse fleur, un sein de femme!
 Et si vierge et si jeune est la chair, si profond
 Le choc de volupté soudaine qui la broie,
@@ -237,7 +237,7 @@ Les yeux comme un filet sur la maîtresse nue!
 Les yeux changés, déjà plus graves, de l'amant
 Qui maintenant est tien, 6 douleur tôt venue!
 
-: Pourtant quelle câlinerie à nos réveils,;
+: [p. 33] Pourtant quelle câlinerie à nos réveils,;
 … Une lenteur de plante à vivre, et combien vagues
 « Nos corps dans ces lagunes des demi-sommeils,
 Et si légers, comme les barques sur les vagues.
@@ -250,7 +250,7 @@ Son âme était la grive folle qui, le soir,
 À a plume ébouriffée et de lie encor rouge,
 -Ivre morte. O les doux matins gorgés d'amour,
 
-Et seul bon souvenir peut-être, quand, sa tête
+[p. 34] Et seul bon souvenir peut-être, quand, sa tête
 Roulant comme une épave en mer à l'abandon,
 Ses bras fauchés semblaient des lis sous la tempête.;
 O fatigue, opium plus sûr que le pardon!
@@ -265,7 +265,7 @@ Rien qu'à la retrouver femme par ses façons
 D'aiguiser longuement ses ongles, et sa grâce
 A piquer vite son chapeau devant la glace...
 
-La maison pleure dans sa gouttière, à
+[p. 37] La maison pleure dans sa gouttière, à
 Dans l'âtre brüle un feu de charbon,
 Le thé, par le bec de la théière, Me
 Fume et sent bon,.
@@ -278,7 +278,7 @@ File un chant aigu, flûté, plaintif... jIER
 È Dans le silence de l'heure indue De
 Je tremble comme un enfant craintif.
 
-12: AIS Quelqu'un est là, derrière la porte.
+12: AIS [p. 38] Quelqu'un est là, derrière la porte.
 Ne lentends-je pas gratter le bois?
 2 ui. Quelqu'un est là. C'est elle, la More: AN
 La maîtresse chérie autrefois.
@@ -288,7 +288,7 @@ Quel désir d'amour, autre et farouche,
 Peut tourmenter un corps qui n'est plus? ENS
 Le 4 je Va-t-en, retourne au pays des âmes,: PAU
 
-a chambre de malade est comme un temple où règne
+[p. 41] a chambre de malade est comme un temple où règne
 me compassion qui chuchote tout bas.
 l'air appesanti d'odeurs fades s'imprègne, BUS
 les bruits de la rue on ne les entend pas.
@@ -304,7 +304,7 @@ Mais l'aiguille a tremblé sur la fleur dessinée
 20088 Pourquoi vouloir aussi tromper la destinée?
 Endormons-nous tous deux dans l'oubli de demain
 
-Pose ta chère tête sur ma poitrine où
+Pose ta chère tête [p. 45] sur ma poitrine où
 Mon cœur s'entend qui bat la berloque, le fou!
 Ne rêve pas trop haut, si tu t'endors, de l'Autre.
 Pense en fermant les yeux à ce présent bien nôtre.
@@ -314,7 +314,7 @@ ne main pour ton front qui soit un baume frais. 35408
 la, rien ne vaut ce geste simple et ce sourire à
 De deux amants qui se dévêtent sans rien dire. CE
 
-Si douce l'impatience qui les pâlit;
+[p. 46] Si douce l'impatience qui les pâlit;
 Quand se glisse leur chair de poule dans le lit
 Si douce la tristesse ardente des fatigues
 Où le flot contenu des larmes rompt ses digues.
@@ -325,7 +325,7 @@ Pour la messe de l'aube, en quelque nonnerie,
 Et toujours, ponctuels, durs réveille-matin,
 Ges marteaux forgeant des chaînes à nos destins.
 
-Rayon du petit jour, mince, pareil au fil
+[p. 49] Rayon du petit jour, mince, pareil au fil
 D'un couteau de justice au-dessus de leurs têtes,
 Et, faiblesse ou remords, leurs nuques déjà prêtes
 Aux coups du ciel, en châtiment de cet exil.:
@@ -344,7 +344,7 @@ Où ces rages de sacrifice et de défi
 
 Dont l'âme dans l'ardeur des nuits blanches s'exalte?
 
-Pauvre orgueil que l'air froid du matin a suffi
+[p. 50] Pauvre orgueil que l'air froid du matin a suffi
 A rabattre et jeter morfondu sur l'asphalte
 
 De ces trottoirs luisants d'averses. Cœurs aigris
@@ -358,7 +358,7 @@ Des cornes rauques de tramways perçant la brume,
 Emportés dans la foule, et rien de plus qu'un pleur
 Anonyme perdu dans le flot de douleur.
 
-Quand tu partis, à la pointe du jour, gris perle
+[p. 53] Quand tu partis, à la pointe du jour, gris perle
 
 Était la mer, avec le rire qui déferle
 
@@ -380,7 +380,7 @@ Tirant à hue, à dia, de cahot en cahot,
 
 Tantôt dressant son coffre et ses rosses en haut;
 
-D'un mamelon, tantôt dans un repli cachée, )
+[p. 54] D'un mamelon, tantôt dans un repli cachée, )
 Ici presque tombant à droite et penchée
 A gauche, titubant et criant de l'essieu
 Sous le bagage de douleur d'un tel adieu,
@@ -405,7 +405,7 @@ Pardonne, ou mieux encor, fais ce miracle, oublie!
 Et que des vieux griefs rien ne reste entre nous,
 Que du silence avec mon front sur tes genoux!
 
-Reviens dans ma maison dont ta robe de femme
+[p. 55] Reviens dans ma maison dont ta robe de femme
 Et tes yeux qui rêvaient aux vitres étaient l'âme!
 Rentre par le jardin d'automne, viens t'asseoir 2%
 Dans la lueur des grands feux clairs, chère frileuse! À
@@ -437,7 +437,7 @@ Sa paire de chevaux efllanqués dont les côtes
 
 Saillaient sous le poil jaune et qui bronchaïient aux côtes,:
 
-Loin, si loin, dans les flaques de boue et les rais RAS
+[p. 56] Loin, si loin, dans les flaques de boue et les rais RAS
 Des taillis ruisselants, la patache fantôme PARUS
 Où, pâle et le mouchoir aux lèvres, tu pleurais, Re.
 Cahin-caha, là-bas, butaïit le long des routes. à
@@ -449,9 +449,9 @@ Mon âme dans le vent qui souflle est aux écoutes.
 
 LOIRE PROMENADES
 
-“HÉRUE à madame Simone Le Bargy
+“HÉRUE [p. 57] à madame Simone Le Bargy
 
-C'était je ne sais quel matin, frais et nacré
+[p. 59] C'était je ne sais quel matin, frais et nacré
 Comme le poisson vif aux gluantes écailles
 
 Dans le filet tiré dont s'égouttent les mailles, +44
@@ -466,7 +466,7 @@ Grattant la vase se terraient à mon approche, PL:
 Ou, plus souvent, surpris dans l'amour, de travers non.
 S'esquivaient, emportant dans des fentes de roches À
 
-ï Leur femelle pendue à leur ventre. Soudain,
+ï [p. 60] Leur femelle pendue à leur ventre. Soudain,
 Mon pied glissant, j'avais de l'eau jusqu'aux chevilles,
 De cette eau rude qui pince la chair des filles,
 Et les fait rire, les mains sur la gorge, au bain.
@@ -487,7 +487,7 @@ Content de tout, de rien, du seul bruit de mes pas,
 M'écoutant respirer et ne comprenant pas,
 Et des lèvres cherchant ta bouche, à Destinée!
 
-Après ces plages de sable, où le mica
+[p. 61] Après ces plages de sable, où le mica
 - Étincelle comme le silex qu'on frotte,
 
 Et ce soleil grêlant sur la mer, la grotte
@@ -501,7 +501,7 @@ Dans les bruissements du crabe et du cloporte,
 : Ce n'est qu'un rêve... non, car n'entends-je pas
 Crépiter les coquillages sous mes pas?
 
-Le Et l'eau froide où ma main trempe est aussi raie
+Le [p. 62] Et l'eau froide où ma main trempe est aussi raie
 ESS Qu'il est vrai le rocher que mon ongle raie, CEE
 Dont les échos sourds, quand le vent du large entre,
 730 ù Roulent en coups de tonnerre au fond de l'antre, PURE
@@ -518,7 +518,7 @@ nes. Quelque steamer, peut-être, d'un coup d'hélice…
 
 Tee À
 
-Ah! l'automne et ses fins de jour, au vieux village,:
+[p. 63] Ah! l'automne et ses fins de jour, au vieux village,:
 Et ses squelettes noirs, sur le ciel encor clair,
 D'arbres brûlés qui frissonnent au vent de mer,
 Et l'éboulement sourd des flots gris sur la plage.
@@ -531,7 +531,7 @@ Où, strident, suraigu, vibre le cri d'adieu
 Des dernières hirondelles dans le soir bleu,
 Tandis qu'un peu de jour persiste au front des vierges.
 
-Ensuite, c'est la nuit, les vieilles au fagot,
+[p. 64] Ensuite, c'est la nuit, les vieilles au fagot,
 C'est la male aventure assise à la fontaine,
 Le choc, au puits, d'un seau qu'on accroche à la chaine,
 C'est le pas, sur la route, au loin, d'un lourd sabot...
@@ -551,7 +551,7 @@ Comme un vieux père ouvre ses bras au fils prodigue.
 Il est là. Chaque soir, des bouches invisibles
 Ont pareillement soufflé ses lampes paisibles.
 
-Une voix, un soir d'été, venue
+[p. 65] Une voix, un soir d'été, venue
 Du fond d'un jardin noir de villa.
 Ton âge? trente ans, dis, Inconnue?
 Et moi, par quelle fortune là?
@@ -564,7 +564,7 @@ La mer, basse alors, les pins, la dune,
 Reconnaïs-toi, mon cœur d'hier, vois
 Comme à jamais luit ce soir de lune.
 
-ou La voix montait grave, jaillissant UN Nine
+ou [p. 66] La voix montait grave, jaillissant UN Nine
 A flots de cette poitrine aux astres, A Rest
 Clamant, pleur éternel, tes désastres, FEAR
 Amour, ta triste furie, Ô sang! PRES
@@ -573,7 +573,7 @@ D'un long été d'ennui, du dégoût he,
 +8 Qui suit les siestes impures d'août, es a
 Et toujours ce cri déchirant: vivre! ENS
 
-Tout le jour, à travers plaines, moissons, prés verts,
+[p. 69] Tout le jour, à travers plaines, moissons, prés verts,
 Rouges labours, damier qui tournoie, à travers
 La panique des peupliers, et des passages
 Brusques d'un paysage à d'autres paysages —
@@ -586,7 +586,7 @@ Affolement des trains surpris par la male heure,
 Et toi, dodelinant tes rêves, dans ton coin,
 Le front cherchant le frais sur la vitre qui pleure,
 
-D'où cette fièvre qui t'agite? est-ce de voir,;
+[p. 70] D'où cette fièvre qui t'agite? est-ce de voir,;
 
 A son poste, là-bas, exacte et quotidienne,
 
@@ -632,7 +632,7 @@ Et que le battement berceur et monotone
 
 Du train oppressé par l'ombre, qui s'époumonne.…
 
-Compagnons de hasard, dormeurs mystérieux,
+[p. 71] Compagnons de hasard, dormeurs mystérieux,
 Vers quel songe angoissant sont-ils tournés, vos yeux?
 Têtes qui vous penchez si lourdes sous les lampes,
 Quelle poursuite a mis ces sueurs sur vos tempes?
@@ -657,7 +657,7 @@ Dans des jets de vapeur, crisse contre la roue,
 - Noms des gares criés d'une voix qui s'enroue,:
 . Dans le ruissellement, sur des tôles, d'un grain. Le
 
-Bruits retrouvés toujours pareils, et vous, de même,
+[p. 72] Bruits retrouvés toujours pareils, et vous, de même,
 Images des modernes voyages qu'on aime, À
 Odeur de houille, odeur de poussière et de cuir,
 Âcre parfum de notre rêve, à nous, de fuir,
@@ -668,7 +668,7 @@ S'en aller, planter là son âme sédentaire,;
 Avec son pauvre fond de phrases et d'ennui,
 Et, dieu sait où, vagabonder... Grande est la terre!
 
-L'hiver, dans les soirs gris de quatre heures, j'écoute, RES
+[p. 75] L'hiver, dans les soirs gris de quatre heures, j'écoute, RES
 
 ; Je sens en moi répercutée, immense et toute, à
 Cette crise des fins de jour en la cité. Ne
@@ -682,7 +682,7 @@ La hâte des départs pressés par l'heure vers Te:
 Des halls bleus de clarté, des ciels de plaine ouverts, mnt:
 . Des respirations de chaudières dans l'ombre.. DURS
 
-LEE O soirs, sourdes rumeurs des rêves en prison,
+LEE O [p. 76] soirs, sourdes rumeurs des rêves en prison,
 Chant du gaz, grincement des plumes, et les portes
 NES Bien closes, et l'odeur des paperasses mortes, ‘#1
 Quand c'est, là-bas, ce cri d'ivresse à l'horizon,
@@ -701,7 +701,7 @@ Peut-être, illuminant la rade et le flot d'encre,
 À Au passage, des rouges feux de leurs sabords,
 Des navires à sa poursuite ont levé l'ancre.
 
-Le soir, de cinq à sept, dans les mille lueurs ACTE
+[p. 77] Le soir, de cinq à sept, dans les mille lueurs ACTE
 Des boulevards où l'air qu'on respire crépite, A
 
 C'est, vers le ciel, une âme en fureur qui palpite 7 JireS
@@ -713,7 +713,7 @@ Des cours, dans les bureaux où pèse le plafond “Lee
 
 l'AUEs
 
-Sur les têtes, et sous le toit vibrant de vitres
+[p. 78] Sur les têtes, et sous le toit vibrant de vitres
 7008 Des fabriques, parmi ce bruissement d'élytres:;
 Que font en s'allumant les lampes.
 O doux son;
@@ -733,7 +733,7 @@ Fourmillant de lumières derrière sa grille,
 Qui donc n'a pas rêvé que c'est, là-bas, l'espoir, à
 Je ne sais quel, l'espoir innombrable qui brille?
 
-Le jour baisse. La pluie, à la clarté des lampes,
+[p. 79] Le jour baisse. La pluie, à la clarté des lampes,
 Scintille en longues larmes vertes aux carreaux. ne:
 Songe aux milliers de fronts penchés dans les bureaux,
 A toute l'encre de villes, le soir, aux crampes,
@@ -744,7 +744,7 @@ Elle s'exténue à vivre, la vieille Europe.
 C'est l'heure où les chiffres fourmillent, noirs, petits, +4
 Innombrables, crispés de hâte et d'appétits, dé:
 
-Où la foule, aux guichets, s'écrase, hagarde, ivre,
+[p. 80] Où la foule, aux guichets, s'écrase, hagarde, ivre,
 A croire que c'est du bonheur qui s'y délivre, À
 Où, dans les parlements, l'air s'épaissit, les voix à
 Tonnent.. Et, dans ce feu des disputes nocturnes,
@@ -762,7 +762,7 @@ Dans la cohue, et triste et si las pourtant n'ose:
 Rentrer chez soi, n'étant de personne attendu,
 Sans amour, sans un sein où sa tête se pose...
 
-Bataille des journaux du soir! entends leurs cris
+[p. 81] Bataille des journaux du soir! entends leurs cris
 Qui se chamaillent aux quatre coins du ciel gris,
 Et s'éraillent et se pourchassent, puis jacassent
 Encore, et fous, étranglés d'alcool, se cassent.
@@ -778,7 +778,7 @@ Qui planaït sur la ville ce jour d'avril, crève,
 
 … Où courent-ils, le long des trottoirs, au devant
 
-De quel bonheur, vers quelle éclaircie apparue, “4
+[p. 82] De quel bonheur, vers quelle éclaircie apparue, “4
 D'azur pâle, en la perspective de la rue?
 L'Espoir !
 Si c'était vrai, pourtant, qu'elle colporte,
@@ -802,7 +802,7 @@ On veut croire, malgré qu'ils nous mentent, hélas!
 Oh! que de fois, au coin d'un carrefour qui gronde,!
 Les démons, ils m'ont pris, bousculé dans leur ronde!
 
-Dites, quels souvenirs de doux compagnonnage
+[p. 85] Dites, quels souvenirs de doux compagnonnage
 Nos promenades par la ville, aux jours brülants,
 Silencieux tous deux, mais sans gêne, et tout blancs
 De poussière, des pieds traînants au front en nage!
@@ -815,7 +815,7 @@ De barricade y monte des pavés encore!
 Et quelle Liberté jeune, dans sa splendeur
 De vierge forte, y tint le drapeau tricolore!
 
-Ou bien, un grand besoin de calme nous portait
+[p. 86] Ou bien, un grand besoin de calme nous portait
 A rechercher ces salles claires de musée
 Où, doré, dans l'oblique jour d'une croisée,
 Un torse de Vénus grecque nous enchantait!
@@ -837,7 +837,7 @@ Son âme sur les bouches vole, et sa couronne
 Est ailleurs. Mais, des mains d'une enfant simple et bonne
 Ces roses de faubourg, il dut aimer cela. il
 
-on uni nu es
+[p. 87] on uni nu es
 
 Notre amitié, quand j'y pense, je nous revois,
 
@@ -849,7 +849,7 @@ A vous, et je remets entre vos mains viriles ten)
 Mon cœur et la souffrance des heures stériles,
 Et je cache parfois mes yeux de larmes pleins. HITS
 
-À Les six étages dorment dans l'ombre. Personne
+[p. 88] À Les six étages dorment dans l'ombre. Personne
 Ne veille plus, que nous et, peut-être, ceux-là, Ù à
 Invisibles, dont le nom seul nous consola À
 Si souvent! Puis je pars et notre pas résonne.
@@ -862,7 +862,7 @@ Il gèle, la lune éclaire le sol durci.
 Mais redouble l'hiver, souffle le vent, merci
 Pour ce cœur réchauffé par vous que je remporte!
 
-Vous quitté, je reviens à pas lents. C'est la nuit,
+[p. 89] Vous quitté, je reviens à pas lents. C'est la nuit,
 ._ Enété. Devant moi, la rue obscure fuit,:
 Sous le silence des étoiles tout étroite,
 Et pourtant, d'être vide, élargie et plus droite.
@@ -877,7 +877,7 @@ Aux carrefours, des jupes rôdent. O douleur
 Hécate, ton vieux maléfice encore dure!
 … Face blanche de rage! il te faut la pâleur
 
-Du vice et de la chair gâtée, et qui sourie
+[p. 90] Du vice et de la chair gâtée, et qui sourie
 Au passant, une peau maquillée et flétrie,
 Des couteaux dans les encoignures, et le coup
 Par derrière, et la fuite, ensuite, à pas de loup...
@@ -900,7 +900,7 @@ Qu'en paroles, et qu'on rêve bonne, en dormant...
 
 “4 à Jérôme et Jean Tharaud “te
 
-; Au-dessus des toits, une lueur lactée
+; [p. 93] Au-dessus des toits, une lueur lactée
 Point et, dans la vasque en bronze réfractée,
 Glace d'azur les nympbhes, glisse un éclair
 Le long d'un filet d'eau qui bruit. Rien dans l'air,
@@ -913,7 +913,7 @@ Un dôme luit, fourbi de lumière neuve.
 Dans les squares c'est, comme aux champs, un réveil;
 D'oiseaux, une attente, aux cimes, du soleil.
 
-Des vapeurs veloutent les gazons, l'écorce,
+[p. 94] Des vapeurs veloutent les gazons, l'écorce,
 Brune et mouillée, a comme un vernis de force,
 Et gai, sur une outre, danse un faune noir!
 Matin! rosée et brise, frissons d'espoir!
@@ -947,7 +947,7 @@ Et plus encor j'ai peur de ces temps de silence
 . Où bourdonne à mes oreilles mon sang qui sourd,
 Où la ville, au loin, gronde et pousse un ahan sourd, 3 » Où, toujours, comme un cœur affligé qui s'élance, #8
 
-À travers le brouillard et la houille du soir, à
+[p. 98] À travers le brouillard et la houille du soir, à
 
 Un sifllet monte et va mourir dans le ciel noir... À
 
@@ -993,7 +993,7 @@ La trame irréelle du givre... Il leur faudrait
 
 Ce qui tremble d'azur, d'odeurs, d'hymen secret
 
-. as un jardin d'avril scintillant de rosée,
+. [p. 99] as un jardin d'avril scintillant de rosée,
 Les pâmoisons des étamines, les douleurs à
 Des roses et La joie humide déposée
 Par le baiser du clair de lune dans les fleurs...
@@ -1006,7 +1006,7 @@ Si tu n'étais que moi dédoublé dans la glace,!
 Si tu n'étais... si tu n'étais qu'un lieu commun Es
 De poète, une métaphore sans parfum. À
 
-Pitié pour les pauvres désirs traînant la jambe
+[p. 103] Pitié pour les pauvres désirs traînant la jambe
 - De rue en rue, en ce long soir de juin qui flambe,
 Pitié pour ces honteux, ces solitaires, pour
 Tous les rôdeurs qui vont frôlant, flairant l'amour.
@@ -1021,7 +1021,7 @@ Retrouvaient d'anciennes douleurs et, dans la glace,
 Toute leur vie avec ses rides, face à face.:
 A tâtons, par l'escalier sombre, ils ont fui loin
 
-D''eux-mêmes. Dans la rue on marche, on a la foule,
+D''eux-mêmes. [p. 104] Dans la rue on marche, on a la foule,
 Les lumières, les coups d'épaules où l'on roule
 Inconnu, les cafés, l'odeur, sur les trottoirs,
 Des alcools, les bruits, les vrilles, les boutoirs,
@@ -1032,7 +1032,7 @@ Raccrocher l'espérance à force d'aller droit
 Devant soi, loin. La rue est bourrue et rudoie…
 Tout de même, l'amour y passe, on le coudoie.
 
-. Le fiacre roule. En quelle rue, on ne sait trop.
+. [p. 107] Le fiacre roule. En quelle rue, on ne sait trop.
 On sent battre en dedans, sous son crâne, le trot
 . Du cheval. On se penche endormi vers la glace
 Des becs de gaz éteints, des arbres, une place,
@@ -1052,7 +1052,7 @@ Qu'on entend finement trembler les moindres bruits.: "#0
 
 TENTE
 
-Que pesait dans ce grand équilibre qui plane
+[p. 108] Que pesait dans ce grand équilibre qui plane
 
 Le dernier soubresaut d'un homme? Ni son cri,
 
@@ -1085,7 +1085,7 @@ L'éclat cruel. La rue est nette, unie, exacte
 
 NUITS -
 
-Couple silencieux, ils vont, l'été, s'asseoir
+[p. 109] Couple silencieux, ils vont, l'été, s'asseoir
 
 Dans les coins d'ombre des jardins et, tout un soir,
 - Sentent, de l'un à l'autre, à travers leurs mains nues,
@@ -1114,7 +1114,7 @@ La ville et les soucis d'y vivre qui les lient.
 Que savent-ils? Longtemps ils ont dans la tristesse,
 : Côte à côte, longtemps cheminé.. Quand était-ce?
 
-De hautes maisons neuves, de vagues espaces,:
+[p. 113] De hautes maisons neuves, de vagues espaces,:
 Des masures, plus loin, en embuscade, basses.
 Là . des réseaux de rails luisent. Combien de fils;
 Emmêlent sur le ciel leurs lignes! Où vont-ils?
@@ -1127,7 +1127,7 @@ De l'école. Si tu savais, pauvre petite!
 
 BANLIEUE
 
-Un jour de bise au ciel hérissé de souffrance
+[p. 114] Un jour de bise au ciel hérissé de souffrance
 Hargneuse et sèche, un jour grisâtre en apparence
 Quelconque, nous suivions cette route qui longe
 Les espaces d'un champ de course au bord du boïs. À
@@ -1142,7 +1142,7 @@ De tendresse, une ardeur de sang dolente et sourde,
 Un fond mystérieux de crainte, des pâleurs;
 Subites, et sa joie excessive était lourde.
 
-Tu marchais à mon bras, réfugiée et lasse,, En
+[p. 115] Tu marchais à mon bras, réfugiée et lasse,, En
 Puis nous entrâmes dans un bouge nous asseoir. (4
 Des hommes, dans un coin de la salle, à voix basse
 
@@ -1156,7 +1156,7 @@ Notre amour, comme l'arbre, aux douleurs de la terre
 Se mêlait, cramponnait sa tige solitaire. CAS
 Nous restions sans parler, mes mains cherchaient tes mains. À
 
-Un dimanche de feuilles claires, de fleurs blanches,
+[p. 116] Un dimanche de feuilles claires, de fleurs blanches,
 
 Dans la foule d'un parc de barrière, éventré
 
@@ -1176,7 +1176,7 @@ Nu-tête, le corps souple en ses grises guenilles,
 
 Dans l'allée, au bord de l'étang, où les familles
 
-Meuvent leurs groupes bariolés, il s'ébat,
+[p. 117] Meuvent leurs groupes bariolés, il s'ébat,
 Jette, sur l'eau, du pain, et lorsqu'il voit sa proie,
 
 Le cygne, bellement s'approcher, son cœur bat
@@ -1193,7 +1193,7 @@ Cela chante dans la poussière irrésistible,
 
 Et c'est comme un autre printemps bien plus terrible.
 
-La cour n'a pas changé depuis toi. La marmaille:
+[p. 121] La cour n'a pas changé depuis toi. La marmaille:
 Dans le ruisseau d'eau sale y joue et se chamaille.
 É Des fûts vides, en tas, des charrettes à bras
 L'encombrent, et les trains font la manœuvre au ras
@@ -1204,7 +1204,7 @@ Reviendrait, oublié de tous, et ton bagage,
 L. Mince paquet qu'on jette, était lourd de remord
 Et de génie et de promesses d'être sage.
 
-O vagabond qu'on loge à la nuit, l'œil de l'hôte
+O [p. 122] vagabond qu'on loge à la nuit, l'œil de l'hôte
 
 Te suit! Quel criminel es-tu? de quelle faute
 
@@ -1221,7 +1221,7 @@ Du désir d'aller vers le fou rire des filles!
 Et quels sanglots, alors, dans le silence, à fendre À
 L'âme, que le voisin écoute sans comprendre.
 
-Passant du soir, viens avec moi, fendons le flot “4
+[p. 123] Passant du soir, viens avec moi, fendons le flot “4
 À Des voitures, suis-moi, prends garde à cette roue,
 Arrête, demeurons sur ce refuge, îlot
 Perdu dans le torrent de lumière et de boue.
@@ -1234,7 +1234,7 @@ De brouillard et de pluie aux devantures pâles.….
 à Quel besoin de souffrir encore pousse hors
 … De leur repos et mêle à nos fièvres les morts? ré,
 
-Qui sait? dans quelque vague enclos de banlieue
+[p. 124] Qui sait? dans quelque vague enclos de banlieue
 Ils dormaient. Chaque soir, au dessus des talus,
 La ville déployait sa folle lueur bleue.
 Quoi! dormir là, près d'elle, aux portes, jamais plus
@@ -1251,7 +1251,7 @@ O disparue! Et vous, cette ombre qui me touche
 Comme une main l'épaule, et douce me conduit,
 O maître, n'est-ce pas votre âme dans la nuit?
 
-C'est un soir, aux heures de fièvre, quand les rues
+[p. 125] C'est un soir, aux heures de fièvre, quand les rues
 
 Sont des enfers de cris et d'épaules bourrues
 
@@ -1272,7 +1272,7 @@ Je vois double. Des escaliers, au ras du sol,
 
 Les carrefours, j'y plonge et nage, en la bagarre
 
-Des fiacres. Les trottoirs, j'y rêve, en les halos sgh
+[p. 126] Des fiacres. Les trottoirs, j'y rêve, en les halos sgh
 Des boutiques, les yeux éblouis et mi-clos.
 Un omnibus ébranle un pont. Le reflet rouge
 D'un bec de gaz dans l'eau grise s'allonge et bouge.;:

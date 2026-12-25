@@ -189,7 +189,7 @@ que le Ministère des affaires étrangères y voyait les
 ce plus graves inconvénients, — ce qui était d'ailleurs
 . implicitement reconnaître que la publication de cette
 
-pièce prouverait la violation, par la France, des
+[p. 12] pièce prouverait la violation, par la France, des
 dispositions de l'acte de Berlin. — Le Ministre allé- a
 guait en second lieu que certaines sociétés conces- tu
 sionnaires poursuivraient le gouvernement pour diffamation.
@@ -218,7 +218,7 @@ de squelette, aurait mieux fait; et enfin, pour les circulaires et les arrêtés
 point n'était-il pas couvert par ses instructions, ou trou- A
 blé par des suggestions venues de Paris? M. Étienne a
 
-rendu de grands services, jadis, à la cause coloniale.;;
+[p. 13] rendu de grands services, jadis, à la cause coloniale.;;
 Mais n'a-t-il rendu que des services à celle du Congo? à
 
 ; Il y j'en suis convaincu, pour acquitter M. Gentil,
@@ -250,7 +250,7 @@ entendu par la Commission des affaires extérieures,
 “le Congo continue à manquer d'un grand chef responsable: cette situation ne saurait durer sans inconvénients. …
 Enfin, le projet de M. Clémentel ne touchait pas aux
 
-droits exclusifs des sociétés concessionnaires. Mais il
+[p. 14] droits exclusifs des sociétés concessionnaires. Mais il
 n'a pas repoussé formellement la solution proposée par
 M. Caïllaux, celle du cantonnement. M. Challaye expliquera dans le détail en quoi elle consiste. On peut dire
 en un mot qu'il s'agit d'abandonner en toute propriété
@@ -280,7 +280,7 @@ paraît que c'est par patriotisme. On prend une mine
 discrète et l'on vous dit à voix basse: « Pour l'amour
 de la France, ne parlez pas du Congo Léopoldien, et ne
 
-We. comparez pas le Congo Français au Congo Léopoldien:.
+We. [p. 15] comparez pas le Congo Français au Congo Léopoldien:.
 Fe: les méthodes administratives, les procédés d'exploitaDe" tion commerciale, n'ont rien de commun! »
 Et voilà, d'une façon évidente, bien qu'implicite, qui
 condamne le régime du Congo Léopoldien! Mais c'est
@@ -309,7 +309,7 @@ Dans le territoire de la Haute-N'Gounié, la société
 concessionnaire entretenait des miliciens, — prêtés par
 la colonie, dit-elle. — En tous cas, il n'y avait sur
 
-place aucun agent de l'État pour donner des ordres
+[p. 16] place aucun agent de l'État pour donner des ordres
 
 à ces miliciens. Ils ne relevaient que de la société.:
 
@@ -352,7 +352,7 @@ par décider qu'il serait perçu en nature, c'est-à-dire en à
 
 caoutchouc. Est-ce, oui ou non, la même chose qu'au
 
-Je sais très bien ce que je risque en prenant cette
+[p. 17] Je sais très bien ce que je risque en prenant cette
 attitude, et j'entends déjà ce que diront ceux qui se
 12 croient, dans cette affaire, les politiques: « C'est très;
 ‘#4. vrai, mais pourquoi le dites-vous? Voilà des aveux
@@ -386,7 +386,7 @@ suffisantes. Et on ne lui demandera pas trop, pour beauk coup de raisons, dont q
 À de la politique extérieure générale. Telle est l'exacte
 vérité, et il ne faut aller ni au delà, ni en deçà.
 
-mentel avait envoyé au Congo M. de Brazza: je compte
+[p. 18] mentel avait envoyé au Congo M. de Brazza: je compte
 bien qu'on ne fera pas faillite au testament de ce grand
 homme. Et c'est pourquoi il ne saurait être question
 de demander purement et simplement soixante-quinze
@@ -412,7 +412,7 @@ Maurel, de Bordeaux, et M. Bohn, administrateur-directeur de la Compagnie franç
 modèle de sens pratique et de clairvoyance, en même
 (1) Notre Colonie du Dahomey, par G. François. Larose, éditeur.
 
-144 temps que d'humanité. Nous autres, qui parlons ou
+144 [p. 19] temps que d'humanité. Nous autres, qui parlons ou
 
 écrivons en ce moment, si nous manquons peut-être à
 
@@ -453,7 +453,7 @@ des hommes qui ont un intérêt direct, un intérêt
 
 d'argent à ce que subsistent les monstrueux abus des
 
-deux Congos. Le premier de ces hommes est le roi
+[p. 20] deux Congos. Le premier de ces hommes est le roi
 Léopold, auquel, en quelques années, le seul domaine
 de la couronne a rapporté 80 millions. Les autres, ceux
 qui sont en France, assiègent à toute heure les bureaux
@@ -466,7 +466,7 @@ taine. Encore quelques mois, et toute la France intelligente saura, non seulemen
 mais ce qu'il y faut faire. Et comme nos exigences
 sont sages, politiques, modérées, nos adversaires n'auront qu'à céder de peur de tout perdre.
 
-Des mêmes auteurs, et dans le même sens, en vente
+[p. 22] Des mêmes auteurs, et dans le même sens, en vente
 
 à la librairie des cahiers:
 
@@ -484,7 +484,7 @@ Français, quelques remarques psychologiques et sociologiques; le commerce et l'
 des indigènes; tableau des Compagnies concessionnaires
 accordées en 1899-1900; l'administration et la politique indigène au Congo Français.
 
-Dans le Douzième cahier de la septième série, j'ai
+[p. 23] Dans le Douzième cahier de la septième série, j'ai
 cherché à décrire la situation actuelle du Congo Fran-:
 çais et à établir le programme des réformes indispensables. Depuis que ce Cahier a été écrit, le Ministre des
 Colonies, M. Clémentel, a fait paraître des décrets?
@@ -501,7 +501,7 @@ régime économique de la colonie?
 M. Clémentel ne s'est décidé à faire publier, avant la
 séance de la Chambre, ni les rapports de la Mission de
 
-Brazza, ni le rapport d'ensemble de la Commission
+[p. 24] Brazza, ni le rapport d'ensemble de la Commission
 instituée sous la présidence de M. de Lanessan. Rouanet #4)
 a protesté contre ce parti pris de mystère et de silence:
 , Ce débat s'engage dans des conditions de contrôle, d'examen et d'information qui sont la négation même du régime
@@ -529,7 +529,7 @@ les constatations faites par M. de Brazza et la Commission
 demande, messieurs, si maintenant une Chambre française
 (à) Journal oficiel du 20 février 1906, page
 
-… ne peut plus avoir, sous formede documents parlementaires,
+… [p. 25] ne peut plus avoir, sous formede documents parlementaires,
 de documents officiels, les constatations faites par une Commission, sous prétexte que des Compagnies concessionnaires
 trouvent que les conclusions auxquelles sont arrivés les (LR
 fonctionnaires et la grande Commission sont de nature à
@@ -559,7 +559,7 @@ aucune réserve. M. de Lanessan déclara. qu'il n'y a
 … aucune bonne raison pour cacher au public le rapport
 (1) Journal ofiiciel du 20 février 1906, pages 862-863. #3
 
-de la Commission présidée par lui. Alors M. Clémentel
+[p. 26] de la Commission présidée par lui. Alors M. Clémentel
 se résigna à accepter la publication à l'Oficiel du
 
 rapport de la Commission de Lanessan. Il faut espéree
@@ -591,7 +591,7 @@ Millerand, etc.)
 
 De): à RAA
 
-subordonnant tout au prélèvement de l'impôt, sacrifiant
+[p. 27] subordonnant tout au prélèvement de l'impôt, sacrifiant
 1:. toute préoccupation de justice et d'humanité à l'égard
 — des indigènes. Il reste responsable d'avoir projeté
 . l'établissement d'une forme d'impôt qui aurait soumis
@@ -626,7 +626,7 @@ d'autre but, en le faisant, que de se forger des arguments à Le
 “ment la main à leur exécution ». (Félicien Cattier. Etude sur la
 situation de l'Etat Indépendant du Congo, Bruxelles, Larcier, 1906,
 
-Cependant il se pourrait que M. Gentil, s'il retourne 75%
+[p. 28] Cependant il se pourrait que M. Gentil, s'il retourne 75%
 au Congo (ce quisatisferait son amour-propre), n'y reste ES:
 (comme l'ont dit certains journaux) que quelques
 mois. Puis le danger résultant de son maintien à la tête
@@ -652,7 +652,7 @@ sous l'autorité d'un lieutenant-gouverneur. Dans chaque
 me colonie, un Conseil d'administration assistera le gou- …
 verneur. (1) Quant au commissaire-général du gouvernement, dégagé de l'administration directe du PUR
 
-Moyen-Congo, il sera désormais « investi de fonctions ni
+[p. 29] Moyen-Congo, il sera désormais « investi de fonctions ni
 
 de gouvernement plutôt que d'administration » et aura A
 pour rôle « de donner une commune impulsion aux
@@ -682,7 +682,7 @@ régionaux.
 LA Instructions Ministérielles du 11 février 1906. è a
 a PAIE 29 les deux Congo.
 
-Le Ministre laisse au gouvernement local le soin de; à
+[p. 30] Le Ministre laisse au gouvernement local le soin de; à
 déterminer l'ordre des travaux à accomplir.
 
 Il est à craindre que le gouvernement local, soumis à
@@ -715,7 +715,7 @@ encore peut-être que dans nos autres grandes colonies, doit:
 
 colonie. (Douzième cahier de la septième série, page 89);
 
-Sat être de protéger l'indigène dans la vitalité même de sa race. 14 à
+Sat [p. 31] être de protéger l'indigène dans la vitalité même de sa race. 14 à
 Des conditions d'existence déplorables, l'ignorance, la bar- ‘ht
 … barie font que la mortalité atteint parfois des proportions #4
 . effrayantes; on peut même craindre un dépeuplement 21500
@@ -744,7 +744,7 @@ gènes, sous prétexte d'instruction professionnelle, à
 …._ (1) Anstructions Ministérielles du 11 février 1906. A
 (2) Instructions Ministérielles du 11 février 1906. A
 
-faire gratuitement les outils, les machines, les bâtiments
+[p. 32] faire gratuitement les outils, les machines, les bâtiments
 dont la Compagnie a besoin; sous prétexte d'enseigneMi ment agricole, à créer gratuitement des plantations …
 pour la Compagnie. Qu'on n'augmente, sous aucun pré
 texte, même pédagogique, les droits et les pouvoirs des
@@ -778,7 +778,7 @@ tions de leur territoire, et qu'on leur ait fait sentir que plus ils
 pourraient faire rentrer d'impôt, plus leur avancement serait DRUGeS
 rapide. » (Journal officiel du 22 février 1906, page 914) en
 
-d'inquiétude dans la région). Il souhaite que l'impôt soit
+[p. 33] d'inquiétude dans la région). Il souhaite que l'impôt soit
 … perçu de préférence en numéraire, et demande que ‘ah
 …. l'administration, pour répandre l'argent dans le pays,
 paye en argent les salaires de ses employés noirs. Par Ni
@@ -810,7 +810,7 @@ approuvé cette réforme de l'impôt. Interrompant M. Clémentel, il a
 dit: « Cest le désaveu de la politique de M. Gentil. Je vous en
 félicite. » (Journal ofjiciel du 22 février 1906, page 993):
 
-quels elle devra payer « un salaire rémunérateur ».
+[p. 34] quels elle devra payer « un salaire rémunérateur ».
 Enfin plus tard on établira un chemin de fer Decauville
 entre Fort-de-Possel et Fort-Crampel. (1):
 Telles sont les réformes décidées par M. Clémentel,
@@ -839,7 +839,7 @@ netteté, a fait une forte et décisive critique de ce régime.
 
 A CERN eRE -
 
-Que ce discours ait gêné et inquiété les Compagnies
+[p. 35] Que ce discours ait gêné et inquiété les Compagnies
 concessionnaires, c'est ce qu'un petit fait révèle::
 . l'organe de ces Sociétés, la Dépêche coloniale, dans le
 …. compte rendu analytique très complet qu'elle a donné
@@ -873,7 +873,7 @@ colonies, M. Jaurès prend la parole. ».… Ce
 94 millions soit restée en France et notamment à Paris. » (Journal
 officiel du 22 février, page 920)
 
-voyance inouïes… Elles ont presque rasé ces forêts. »(1)
+[p. 36] voyance inouïes… Elles ont presque rasé ces forêts. »(1)
 M. Caïillaux a clairement exposé à la Chambre comment
 « les produits récoltés par les Compagnies concessionnaires proviennent non de la mise en valeur du sol,
 mais de l'évulsion, de l'arrachage cominentles précautions prises par l'État « ne sont pas observées comxt ment il en résulte « que la colonie est dévastée ». (2)
@@ -904,7 +904,7 @@ administrateurs ne sont pas là pour faire les affaires des Compagnies concessio
 défendre d'abord les intérêts de l'Etat. » (/d. page 914) VHS
 (5) Journal officiel du 22 février 1906, page
 
-de la Lobaye provoquée par les agissements de la
+[p. 37] de la Lobaye provoquée par les agissements de la
 à - Compagnie, il a lu une lettre, adressée au Ministère des
 de colonies par M. Gentil, dans laquelle celui-ci constate
 que « les centres hostiles encore existants se trouvent!
@@ -932,7 +932,7 @@ l'impôt. L'État ne perçoit que ce qui doit lui revenir; la
 
 nue Félicien Challaye
 
-société concessionnaire retient le surplus. Elle encaisse
+[p. 38] société concessionnaire retient le surplus. Elle encaisse
 les quatre cinquièmes, les cinq sixièmes, quelquefois CAT
 10 les neuf dixièmes de l'impôt total réellement exigé. ». de.
 É Enfin M. Caïllaux, après Rouanet, a fait une brève
@@ -960,7 +960,7 @@ Sangha, résultant de la fusion de deux sociétés voi
 4, (3) Journal ofiiciel du 22 février 1906, page 925. DRE
 4 (4) Journal officiel du 22 février 1906, page 923. ET À
 
-4 sines, (1) reçoit, à la suite d'une entente avec la Société
+4 [p. 39] sines, (1) reçoit, à la suite d'une entente avec la Société
 À d'exploration coloniale, une vaste concession, que cette!
 Société avait auparavant demandée au Ministère. (2) à
 M. Clémentel déclare qu'il veut « développer le ser-:
@@ -998,7 +998,7 @@ Le (4) Journal oficiel du 21 février 1906, page
 
 ne AAA
 
-quand il demande au-Ministre de choisir les contrôleurs
+[p. 40] quand il demande au-Ministre de choisir les contrôleurs
 des Compagnies parmi les administrateurs « les plus 4 À
 honnêtes et les plus droits il ajoute:
 ï Ils auront une mission très difficile à remplir; ils ont
@@ -1030,7 +1030,7 @@ fonctions au Ministère). C'est, dit-on, l'influence de quelques LA
 concessionnaires connus, qui lui a fait obtenir tout récemment la
 croix de la Légion d'honneur (promotion des explorateurs).
 
-10 pourraient commettre dans l'avenir. Il n'a promis de
+10 [p. 41] pourraient commettre dans l'avenir. Il n'a promis de
 faire prononcer la déchéance pour leurs fautes passées,
 ni des Compagnies qui n'ont pas « augmenté progressi4 vement la mise en exploitation des terres ni de celles
 … qui ont recouru « à la violence ou à des actes ayant
@@ -1064,7 +1064,7 @@ Ne que le décret réglant les conditions du travail soit modifié: « Les
 [ve garanties données aux colons furent singulièrement exagérées. »
 (4) Cf. Félicien Caitier. Etude sur la situation de l''Étut Indépen-. dant du Congo, pages 96-97.
 
-d'établir des factoreries sur les terrains concédés et
+[p. 42] d'établir des factoreries sur les terrains concédés et
 même sur les terrains réservés aux indigènes. A
 C'est en vain que M. Le Hérissé, reprenant les termes
 de la Commission d'enquête, a demandé au Ministre “4
@@ -1096,7 +1096,7 @@ pour eux, aux frais de la Société, des réserves dont la superficie et;
 les limites seront fixées par l'Administration. (Félicien Cattier.
 Etude sur la situation de l'Etat Indépendant du Congo, page 41)
 
-2 tique de progrès méthodique et de sagesse patiente;
+2 [p. 43] tique de progrès méthodique et de sagesse patiente;
 il a demandé à M. Clémentel « évoluer nette-!
 : ment, fermement.…., vers la politique de liberté commerciale ».
 De … M. Clémentel s'est borné à répondre que la solution
@@ -1126,7 +1126,7 @@ argent; alors il lui demanda de faire comprendre aux
 chefs de villages que les indigènes gardaient le droit de
 La (x) Journal officiel du 22 février 1906, page
 
-s'acquitter de leurs contributions comme ils l'entendaient, en numéraire ou en nature.
+[p. 44] s'acquitter de leurs contributions comme ils l'entendaient, en numéraire ou en nature.
 Or, ajoute Jaurès, à «
 il a suffi qu'à Paris le même M. Guynet, concession
 paire des usines, (1) fit une démarche au ministère des
@@ -1160,7 +1160,7 @@ tion du caoutchouc, propriétaire de lPusine de Brazzaville, qui n'est
 pas une Société concessionnaire.
 4,
 
-È è péril. Eh bien! vous n'avez pas attendu le rapport de de à
+È è [p. 45] péril. Eh bien! vous n'avez pas attendu le rapport de de à
 Brazza; vous n'avez pas attendu une demande de M. Gentil.
 
 Il a suffi qu'un établissement concessionnaire, dont le chef
@@ -1227,7 +1227,7 @@ qui alimentait son usine, affirmant (ce qui est une erreur) que les
 intérêts généraux de ma colonie et du bien public ».
 a 45 les deux Congo.
 
-L'incident révèle, en tout cas, la subordination du
+[p. 46] L'incident révèle, en tout cas, la subordination du
 ministre servilement soumis au plus influent des concessionnaires: la lâcheté ministérielle était toute prête à
 sacrifier l'avenir de la colonie, le progrès et la vie même Re.
 des indigènes, à de misérables intérêts d'argent.
@@ -1250,7 +1250,7 @@ résolu, — même d'une solution provisoire et partielle,
 
 NE EURE Rene
 
-en vente à la librairie des cahiers Ni:
+[p. 48] en vente à la librairie des cahiers Ni:
 Autour du monde, par les Boursiers de voyage de
 l'Université de Paris (Fondation Albert Kahn). —
 Pages 109-145: L'Indo-Chine Française, par FÉLICIEN
@@ -1265,7 +1265,7 @@ n'est plus mis en vente que dans les collections complètes de la troisième sé
 — — impressions sur Java, — fragments de:
 — la France vue de Layal..... deux francs
 
-en vente à la librairie des cahiers;
+[p. 50] en vente à la librairie des cahiers;
 PIERRE Mirce. — De Thessalie en Crète, — impressions de campagne avril-mai 1897, — avec 16 gravures
 hors texte, Berger-Levrault, 1898......................
 Prerre Miice. — Au Congo belge, — avec des notes
@@ -1291,7 +1291,7 @@ Pour la majorité des Belges, les accusateurs du roi
 … porté un premier coup à cette opinion ingénue. Il mençait et finissait par un éloge adroit et courtois de
 . l'œuvre accomplie au Congo, et les réformes qu'il pro-
 … posait n'étaient peut-être pas suffisantes. Mais le corps
-même de ce rapport constitue un formidable réquisitoire; ni M. Morel en Angleterre, ni en Belgique les
+même de ce rapport constitue un formidable [p. 52] réquisitoire; ni M. Morel en Angleterre, ni en Belgique les
 socialistes, ni en France nous-mêmes, n'avions dénoncé
 si cruellement les vices du système. Et après cette
 publication, comme il fallait s'y attendre, les événements se sont précipités. Me
@@ -1318,7 +1318,7 @@ un traitement de faveur, des concessions privilégiées,
 échange de leur alliance, ou de leur silence. Mais les:
 ù missions catholiques ont été déçues. Les lecteurs de ces
 
-Cahiers sont, je suppose, trop indépendants pour ne pas
+[p. 53] Cahiers sont, je suppose, trop indépendants pour ne pas
 … reconnaître qu'il y a dans le christianisme, quelle que
 a soit sa forme, un principe supérieur à la triste férocité
 Ê des égoïsmes humains. Il y aurait des chances pour
@@ -1349,7 +1349,7 @@ Le de la terre sur laquelle ils sont nés. Elles ont donc
 découvert à leur tour l'acte de Berlin et protesté dans
 4 les termes les plus vifs.
 
-Voici un extrait du numéro du 25 décembre dernier du Mouvement des Missions catholiques du
+[p. 54] Voici un extrait du numéro du 25 décembre dernier du Mouvement des Missions catholiques du
 La Conférence de Berlin, dans la charte constitutionnelle #4
 de l'État Indépendant, avait prévu que les indigènes conserveraient la propriété de leurs terres. Les délégués des
 puissances avaient surtout en vue le développement écono-,
@@ -1380,7 +1380,7 @@ progrès économique (page 152), à instaurer les plus criants
 Cette situation, la Commission ne s'en cache pas, n'a que
 trop duré, elle ne peut se continuer davantage.
 
-Aïnsi les missions catholiques, qui jusqu'ici l'avaient
+[p. 55] Aïnsi les missions catholiques, qui jusqu'ici l'avaient
 È nié, le reconnaissent: le rapport de la Commission
 d'enquête constate que le régime actuel du Congo
 Léopoldien supprime toute liberté individuelle, étouffe
@@ -1408,7 +1408,7 @@ Il est parfaitement vrai qu'il ne le paye point avec
 Et il est excessif de le louer méme de cela: car l'acte
 “de Berlin a interdit formellement l'importation de l'alcoo] dans le bassin du Congo! Mais sans doute les rapporteurs, voyant qu'il avait violé toutes les autres
 
-clauses de cet acte, se sont émerveillés qu'il eût res-
+[p. 56] clauses de cet acte, se sont émerveillés qu'il eût res-
 
 celle-ci.
 
@@ -1462,7 +1462,7 @@ office ; ?
 
 M. Fivé, ancien inspecteur d'État, explorateur de salon,
 
-qui avait mission de signaler les abus de l'administration
+[p. 57] qui avait mission de signaler les abus de l'administration
 Congolaise et n'a jamais rien vu, rien entendu
 Ajoutez à ce salmigondis, quelques coloniaux obscurs et \v'
 sans expérience, MM. Chenot et Tombeur. Ajoutez M. Gohr,;
@@ -1494,7 +1494,7 @@ exige des membres de la commission créée par lui,
 pas confiance dans ses plus anciens et distingués;
 ['i serviteurs. Tous ceux qui, par la dignité de leur attitude
 
-ou par leurs tendances humanitaires, ont encouru le
+[p. 58] ou par leurs tendances humanitaires, ont encouru le
 -déplaisir du roi-souverain: le commandant Dhanis,
 MM. Roget et Lemaire, coupables d'avoir refusé de se …
 souiller les mains et les poches de l'argent des primes
@@ -1526,7 +1526,7 @@ pourrait renoncer sans encourir une grave déchéance
 L'annexion immédiate m'est bientôt apparue comme la
 seule issue honorable à la situation actuelle. Elle s'imposera
 
-demain, dans des conditions difliciles pour la dynastie,
+[p. 59] demain, dans des conditions difliciles pour la dynastie,
 É lorsque s'ouvriront les successions aux trônes de Belgique
 du Congo. Elle peut être réalisée aujourd'hui sans
 danger.
@@ -1554,7 +1554,7 @@ mortalité dans ces conditions est considérable;
 2° Les indigènes pendant la récolte du caoutchouc,
 Rapport de la Commission d'enquête, page
 
-sont obligés de vivre dans la forêt par trop petits
+[p. 60] sont obligés de vivre dans la forêt par trop petits
 
 groupes ou isolément: ils deviennent la proie des
 
@@ -1594,7 +1594,7 @@ d'accusation, et fait comparaître devant la commission
 
 Rapport, passim.
 
-une multitude de témoins noirs, qui sont venus dire que
+[p. 61] une multitude de témoins noirs, qui sont venus dire que
 ces agents de l'État ou des Sociétés réclament des à
 femmes et des vivres, non seulement pour eux, mais
 a pour leurs parasites, et tuent sans pitié ceux qui font
@@ -1621,7 +1621,7 @@ cette commission n'a signalé « que des défaillances
 individuelles » :
 61 les deux Congo. — 4 MEN
 
-Mais M. Cattier a dénoncé un fait plus grave: c'est
+[p. 62] Mais M. Cattier a dénoncé un fait plus grave: c'est
 la décision, prise par le roi Léopold, souverain absolu
 du Congo, sans,;parlement ni contrôle d'aucune sorte,
 de se créer un « Domaine de la Couronne » qui consti- “00
@@ -1679,7 +1679,7 @@ Chambre des députés de Belgique, demanda à interpeller le gouvernement: « 1�
 Ê l'Acte de Berlin de 1885: 2° des inconvénients qui
 résultent, pour la Belgique, du régime de l'union personnelle avec l'État Indépendant du Congo; de la
 
-mise à la disposition de cet État d'officiers et de fonctionnaires salariés par la Belgique. » au:
+[p. 64] mise à la disposition de cet État d'officiers et de fonctionnaires salariés par la Belgique. » au:
 La discussion de cette interpellation a rempli les trois
 
 séances des 20, 27 et 28 février ainsi que celle du +14
@@ -1712,7 +1712,7 @@ moins le cas. ht:
 l'on sache exactement notre pensée. Il y a au Congo beaucoup de terrains que l'on peut appeler sans maîtres. L'Etat
 s'en empare et fait bien. Ce n'est pas tout. Il y a beaucoup
 
-d'autres terrains sur lesquels les noirs, formant des collec-
+[p. 65] d'autres terrains sur lesquels les noirs, formant des collec-
 ! tivités, peu nombreuses du reste, revendiquent des droits
 
 ) exclusifs. Est-il juste, est-il sage de s'en emparer gratui4 tement? »
@@ -1769,7 +1769,7 @@ Vient ensuite la corvée des vivres, qui consiste notam-
 
 65 les deux Congo.
 
-2 ment dans la plantation du manioc, sa récolte et sa cuisson:
+2 [p. 66] ment dans la plantation du manioc, sa récolte et sa cuisson:
 ce sont là travaux ménagers qui ne présentent pas d'inconvénients. Cependant, cette corvée est très pénible dans
 d'autres régions, à Léopoldville notamment, où des indigènes doivent, aller et retour, faire tous les douze jours
 ‘jusqu'à 160 kilomètres pour alimenter les camps militaires
@@ -1802,7 +1802,7 @@ vouloir. On dit, pour réfuter ces critiques, que les nègres
 sont payés de leur travail. Voyons comment on les paye!
 C'est en nature, — car le truck-système règne au Congo. Et
 
-quand les indigènes regimbent, on leur applique la chicote,
+[p. 67] quand les indigènes regimbent, on leur applique la chicote,
 ce fouet terrible en nerf d'hippopotame qui leur déchire les
 chaïirs jusqu'au sang! On leur prend des otages, système
 inauguré par le général baron Wahis, actuellement encore
@@ -1850,7 +1850,7 @@ pour le Congo
 d'engagement fixée comme suit:
 « 90 francs par homme sain et vigoureux et jugé immé-
 
-4 diatement apte au service militaire, la taille dépassant
+4 [p. 68] diatement apte au service militaire, la taille dépassant
 « 65 francs par jeune homme ayant au moins 1"35;
 15 francs par enfant mâle. Ces enfants, qui devront
 avoir une taille minimum de 1"20, devront être suffisamment
@@ -1925,7 +1925,7 @@ vos paroles une équivoque perpétuelle. /Nouvelles protesta-
 « tions sur les bancs socialistes) Si vous accusez quelqu'un,
 dites-le catégoriquement!
 
-M. VANDERVELDE. — Quelle que soit l'importance épisodique de ce débat sur l'existence d'un Bureau de la Presse,
+M. [p. 70] VANDERVELDE. — Quelle que soit l'importance épisodique de ce débat sur l'existence d'un Bureau de la Presse,
 ce qui domine tout, c'est l'institution de ce fameux Domaine
 de la Couronne...
 M. VAN DEN Heuver, ministre de la justice. — Vous vous
@@ -1960,7 +1960,7 @@ tion financière du Congo; mais, en 1900, malgré l'opposition
 de MM. Beernaert et De Lantsheere, ce contrôle fut supprimé par le parlement à la demande du gouvernement. À
 La dette congolaise s'élevait, en 1898, à 2.283.000 francs;
 
-… 1905, 80.631.000 francs! /ÆExclamalions sur les bancs socialistes) Et à ce chiffre, il faut ajouter les 32 millions prêtés
+… 1905, 80.631.000 [p. 71] francs! /ÆExclamalions sur les bancs socialistes) Et à ce chiffre, il faut ajouter les 32 millions prêtés
 par la Belgique et 50 millions, produit net de l'emprunt à
 lots de 150 millions. Au total donc, c'est à 130 millions que
 se chiffre la dette actuelle du Congo et cette dette, le cas
@@ -1996,7 +1996,7 @@ M. Rolin m'a pris à partie et m'a traité de radical. Si c'est
 être radical que de trouver le servage intolérable, la corvée
 criminelle et les expéditions punitives atroces, je me félicite
 
-de l'être et M. Lorand sera certes de mon avis. {Nouvelle
+[p. 72] de l'être et M. Lorand sera certes de mon avis. {Nouvelle
 approbation) …
 Enfin M. Vandervelde conclut ainsi: En
 On a iancé ces jours-ci l'idée d'une conférence internationale
@@ -2031,7 +2031,7 @@ et on n'en a plus jamais entendu parler. Il est allé rejoindre.
 le projet tendant à employer les millions de la Caisse
 d'épargne à des entreprises exotiques. Nous ne savons pas
 
-encore si, en cas de reprise, on maintiendra l'absolutisme
+[p. 73] encore si, en cas de reprise, on maintiendra l'absolutisme
 royal, ou le droit de contrôle!
 
 La reprise a aussi sa gravité, quant à nos finances. J'estime qu'une enquête parlementaire s'impose pour examiner
@@ -2074,7 +2074,7 @@ du Congo ont trop souvent dénaturé les faits, et parfois n'ont pas reculé dev
 
 DE les deux Congo.
 
-en dehors des citations qu'il fit du livre de M. Cattie,
+[p. 74] en dehors des citations qu'il fit du livre de M. Cattie,
 lequel tire à peu près tout ce qu'il a dit du rapportde
 la commission d'enquête, M. Vandervelde n'a guère
 
@@ -2106,7 +2106,7 @@ prodigalité, depuis 1901. Au cours de la période de tutelle,
 lEtat Indépendant viola de façon flagrante la convention
 passée avec la Belgique et en vertu de laquelle il ne pouvait
 
-contracter aucun emprunt sans l'autorisation des Chambres
+[p. 75] contracter aucun emprunt sans l'autorisation des Chambres
 
 belges. En effet, il emprunta clandestinement environ
 ; 6.500.000 franes à M. de Browne de Tiège et eet emprunt fut
@@ -2165,7 +2165,7 @@ dit-il, :
 est parfois nécessaire chez des peuples
 comme ceux du Congo. »
 
-Il dit que les abus ont été exagérés et qu'ils sont iné- "7°
+[p. 76] Il dit que les abus ont été exagérés et qu'ils sont iné- "7°
 vitables dans un pays aussi vaste que le Congo.
 « J'ajoute qu'au début le personnel n'était pas toujours De:
 de choix: beaucoup n'avaient pas confiance et il a bien fallu
@@ -2198,7 +2198,7 @@ mixte, qui, en pratique, serait un véritable chaos et ne produirait, tant au po
 extérieur, qu'ébranlements, inconvénients et mécomptes.
 Peut-on concevoir qu'on veuille annexer un État eten même
 
-; temps le charger de continuer pendant plusieurs années sa
+; [p. 77] temps le charger de continuer pendant plusieurs années sa
 Le tâche interim? Car, on le reconnaît, la Belgique n'est;
 pas prête et n'est pas en mesure de remplacer actuellement
 l'administration existante. »
@@ -2231,7 +2231,7 @@ démenti catégorique; puis, devant la flagrance des faits on
 déclara que ce n'étaient que des abus individuels et qui
 
 Pierre Mille ne
-étaient réprimés avec la plus grande rigueur. Or, mainteæ
+[p. 78] étaient réprimés avec la plus grande rigueur. Or, mainteæ
 nant, il est avéré que ces abus étaient dus non pas à des
 défaillances individuelles, mais avaient pour cause le système d'exploitation intensive appliqué au Congo.
 En vain avons-nous demandé à maintes reprises la communication des jugements du tribunal de Boma; nous
@@ -2307,7 +2307,7 @@ A 142 BeERNAERT. — C'est abominable!
 3 honte pour ceux qui l'exigent! #0
 A JANSON. — Oui! nous devons nous en dégager : la
 
-Belgique ne peut partager la honte des crimes que l'enquête
+[p. 80] Belgique ne peut partager la honte des crimes que l'enquête
 a constatés. /Très bien! à l'extrême gauche)
 M. Loranp. — Les agents touchaient des primes d'après
 le rendement des impôts. L'État Indépendant d'abord a nié;
@@ -2343,7 +2343,7 @@ tuaires en Belgique, des palais somptueux et parfaitement
 inutiles.
 Quant à l''abominable campagne de calomnies à laquelle
 
-4 nous nous associerions, elle n'existe que dans l'imagination
+4 [p. 81] nous nous associerions, elle n'existe que dans l'imagination
 des ministres. Les abus, sont patents, ils crèvent les yeux;
 et on ne voit pas d'autre part ce que l'État a fait pour amé- A
 : liorer le sort des nègres; au contraire, on dépeuple le
@@ -2380,7 +2380,7 @@ toujours le but et confondent dans une même répression
 Ces militaires, dit-elle, se sont crus à la guerre; ils ont
 en 81 les deux Congo.
 
-pris du butin et des femmes. « Si l'on peut plaider enleue
+[p. 82] pris du butin et des femmes. « Si l'on peut plaider enleue
 faveur les circonstances atténuantes, il faut admettre la res
 ponsabilité pleine et entière des chefs. »
 M. Lorand cite la lettre suivante, écrite par un fonc
@@ -2415,7 +2415,7 @@ abus... Il n'y a que M. Woeste qui n'ait pas fait entendre
 sa voix pour les flétrir, mais on se passera cette fois encore.
 de M. Woeste. /Rires à l'extrême gauche)
 
-Mais, dit-on, le Congo est un État Indépendant et le
+[p. 83] Mais, dit-on, le Congo est un État Indépendant et le
 ALP gouvernement n'y peut rien! Or, il nous est si peu étranger ENT
 que le gouvernement prend constamment la défense de son
 ‘administration et que les discours dont l'État Indépendant
@@ -2450,7 +2450,7 @@ Commission d'enquête avait proclamé hautement:
 les forêts et les terres de ses domaines
 NA, pu: À Rue,
 
-3° La légitimité et la nécessité d'établir l'impôt en travail;
+3° [p. 84] La légitimité et la nécessité d'établir l'impôt en travail;
 La légitimité et la nécessité d'appliquer la contrainte.
 Il ajouta que la Commission fondait toutes ses appréciations sur cette constatation initiale: « Toute produc- à
 tion, tout commerce, toute vie au Congo n'est actuellement possible et ne le sera pendant longtemps encore
@@ -2475,7 +2475,7 @@ donc deux mois pour travailler vos populations. Employez
 d'abord la douceur et, s'ils persistent à ne pas accepter les
 impositions de l'Etat, employez la force des armes. » /Excla-
 Et ce ne sont pas là des faits isolés! J'ai déjà cité naguère
-la circulaire offrant des primes pour le racolement des soldats de la force publique. M. Woeste estime que c'est exactement ce qui se passe en Belgique pour les volontaires.
+la circulaire offrant des primes pour le racolement des soldats de la force publique. M. Woeste estime que c'est [p. 85] exactement ce qui se passe en Belgique pour les volontaires.
 Voici une lettre du commandant Sarrazin qui va répondre à
 A l'honorable membre:
 « Le chef Ngulu de Wangata est envoyé dans la Maringa
@@ -2505,7 +2505,7 @@ appuyé par MM. Vandervelde, Janson, Neujean et
 « La Chambre, prenant acte de la constitution d'une Com-
 ; mission de réformes à la suite des constatations faites par
 
-la Commission d'enquête instituée par l'État Indépendant:
+[p. 86] la Commission d'enquête instituée par l'État Indépendant:
 du Congo et attendant les effets de cette mesure;
 « Estimant qu'avant toute discussion sur la reprise évens … À
 tuelle du Congo, la Belgique doit être mise à même d'appré- 8)
@@ -2538,7 +2538,7 @@ sur les méthodes administratives et commerciales de
 l'Etat Indépendant du Congo. La veille, M. Masson
 avait décidé, d'accord avec son parti, de remplacer le Fa.
 
-mot: « réclamer » une enquête par « demander » une
+[p. 87] mot: « réclamer » une enquête par « demander » une
 04 enquête. Ainsi la sommation au gouvernement de l'État )
 1 - disparaissait, il ne restait qu'une invitation, et il est (
 presque certain que la Chambre, émue par tant de révé-!
@@ -2568,7 +2568,7 @@ ne sommes pas le gouvernement du Congo. Tous les A
 4 liens entre la Belgique et le Congo ont été coupés je.
 depuis 1901. Qu'est-ce donc alors que vous venez nous
 
-demander? Nous n'avons rier à dire, nous ne sommes
+[p. 88] demander? Nous n'avons rier à dire, nous ne sommes
 pas responsables, nous ne devons pas vous écouter. »
 Et cela est bien vrai. La Belgique est toujours là pour
 fournir au roi Léopold des officiers, des magistrats, des

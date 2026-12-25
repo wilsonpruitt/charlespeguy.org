@@ -202,7 +202,7 @@ des coiffures de fête.
 
 On était tout à la satisfaction du devoir accompli,
 quand on s'aperçut qu'un tas de fumier restait à l'enle livre de la misère
-trée d'une cour, juste à l'endroit où la rue tournait
+[p. 16] trée d'une cour, juste à l'endroit où la rue tournait
 pour déboucher dans la prairie, où devait avoir lieu le
 concours d'animaux gras et l'exposition d'instruments
 agricoles.
@@ -239,7 +239,7 @@ préparatifs le dernier coup d'œil, l'œil du maître que
 rien ne remplace. C'était un ancien huissier de la ville,
 retiré aux champs après fortune faite, et, comme il avait
 
-beaucoup d'argent, cela lui valait chez ces paysans
+[p. 17] beaucoup d'argent, cela lui valait chez ces paysans
 pauvres une immense considération.
 
 Dès qu'il vit le tas de fumier, il le parcourut d'un
@@ -275,7 +275,7 @@ sans pareil, et comme il se soûlait avec ses domestiques, quand il avait bu il 
 rang, si bien que ses gens le relevaient des fumiers où
 
 le livre de la misère
-mettaient au lit, tout en lui administrant des horions
+[p. 18] mettaient au lit, tout en lui administrant des horions
 et des bourrades familières.
 
 Le maire l'entreprit doucement, cherchant à l'amadouer, à le rendre docile et complaisant.
@@ -313,7 +313,7 @@ perdu!
 On voyait qu'il était buté, qu'il se cramponnaïit à son
 idée avec cette lenteur têtue et désespérante des paysans, comparable seulement à l'obstination muette des
 
-4 animaux, à la patience des choses inorganiques, insensibles au vent, au soleil, à la pluie. Une lueur de malice
+4 [p. 19] animaux, à la patience des choses inorganiques, insensibles au vent, au soleil, à la pluie. Une lueur de malice
 s'alluma dans ses yeux jaunes.
 
 Le maire, faisant appel à d'autres sentiments, lui
@@ -352,7 +352,7 @@ commune.
 
 le livre de la hore
 
-— C'est dit, Coliche, et que ça ne traîne pas. Je vais
+[p. 20] — C'est dit, Coliche, et que ça ne traîne pas. Je vais
 faire enlever votre fumier d'office.
 
 — Moi, gémit-il, j'suis point rédhibitoire. Mais si
@@ -388,7 +388,7 @@ voir les derniers préparatifs.
 Un arc de triomphe était dressé devant la première
 maison du village, juste à l'endroit où les ceps de vigne
 
-commençaient à incliner au-dessus des petits murs
+[p. 21] commençaient à incliner au-dessus des petits murs
 croulants leurs sarments flexibles garnis de vrilles.
 
 Un large portique fait de planches découpées et
@@ -419,7 +419,7 @@ distance, ou formant des entrelacements disposés à
 
 le livre de la misère
 
-souhait pour le plaisir des yeux. Sous les souffles
+[p. 22] souhait pour le plaisir des yeux. Sous les souffles
 légers qui se levaient dans le soir, la chose s'animait
 par instants d'un étrange frisson de vie, faite de
 claquements d''étoffes et de froissements de papier,
@@ -448,7 +448,7 @@ pénétrante.
 
 Maintenant sur la route poudreuse où traînait encore
 
-un reste de jour pâle, deux hommes s'avançaient: un
+[p. 23] un reste de jour pâle, deux hommes s'avançaient: un
 vieux aux yeux rouges et saignants, aux prunelles usées
 et vitreuses, dont les cheveux blancs étaient ébouriffés
 sous une casquette de loutre ayant perdu tous ses poils.
@@ -487,7 +487,7 @@ terre. Ce qui chez le père était souffrance, sénilité et
 décrépitude, devenait chez le fils tournure grotesque
 et déformation comique. Bossu comme on ne l'est pas,
 
-toute son encolure puissante rentrait dans ses larges
+[p. 24] toute son encolure puissante rentrait dans ses larges
 épaules, pendant qu'une gibbosité s'élevant sur son
 épine dorsale, remontant derrière sa tête, le faisait
 ressembler à un Polichinelle lamentable, fripé par des
@@ -520,7 +520,7 @@ détrempés, on n'avait pu désormais se le figurer dans
 une autre condition, et le nom lui était resté, un de
 ces sobriquets comme on en donne si facilement aux
 
-misérables à la campagne, et qui sont un peu infamanis.
+[p. 25] misérables à la campagne, et qui sont un peu infamanis.
 
 De fait, il pratiquait toutes sortes de métiers, n'ayant
 pas le droit d'être diflicile. C'est lui qui gardait les chevaux des riches fermiers, à la porte des cafés, pendant
@@ -553,7 +553,7 @@ concevait quelque fierté.
 11 était donc un personnage à sa façon, et comme il
 
 le livre de la misère
-traînait à ses trousses un bon nombre de truands et de
+[p. 26] traînait à ses trousses un bon nombre de truands et de
 galapiats, qui bâillaient au soleil des faubourgs populeux, on disait partout qu'il valait mieux avoir Jean des
 Brebis pour soi que contre soi.
 
@@ -586,7 +586,7 @@ tournait devant la flamme, avec un grand bruit de ferraille, supportant un chape
 rissolée et craquelée se dorait peu à peu à la chaleur
 du foyer: la graisse blonde coulait dans une lèchefrite
 
-de fer blanc, aussi large qu'une bassine. — Et des
+[p. 27] de fer blanc, aussi large qu'une bassine. — Et des
 odeurs de chairs cuites à point, bardées de lard, montaient, appétissantes, délicieuses, qui vous mettaient
 au ventre une sensation de faim âpre et cuisante et
 vous faisaient venir l'eau à la bouche.
@@ -624,7 +624,7 @@ morceau de pain et de fromage.
 
 Puis le vieux Matouillot prit sa chaise et alla s'asle livre de la misère
 
-seoir devant l'âtre en feu, présentant à la flamme ses
+[p. 28] seoir devant l'âtre en feu, présentant à la flamme ses
 mains gercées, qu'il agitait d'un mouvement monotone,
 pareil à un tremblement. Ses prunelles usées et vitreuses regardaient fixement le chapelet de volailles
 rissolantes, les bonnes choses qui cuisent pour les
@@ -661,7 +661,7 @@ Si je viens, c'est pas pour voler le pauvre monde.
 L'autre riait, clignait des yeux d'un air malin, à
 demi tourné vers l'assistance attablée dans l'autre
 
-pièce, tandis que d'un va-et-vient machinal de sa
+[p. 29] pièce, tandis que d'un va-et-vient machinal de sa
 main, il palpait les épaules de Jean des Brebis.
 
 — Vlàty que tu te fâches? Là mon vieux, comme
@@ -700,7 +700,7 @@ Dans l'étendue de la voûte nocturne, seule vivait
 et la Meuse, — qui n'était plus qu'une grande chose
 
 le livre de la misère
-mouvante dans les ténèbres, — les reflétait une à une,
+[p. 30] mouvante dans les ténèbres, — les reflétait une à une,
 comme jalouse de les emporter dans son eau, traînant
 à sa surface enténébrée, parmi les roseaux vibrants et
 les saules mystérieux, leur reflet d'argent qui se déformait, s'allongeait, se tordait comme un frisson de
@@ -725,7 +725,7 @@ grande fleur mouillée de rosée. Des oisillons se mirent
 se chuchotaïent dans le vent des choses mystérieuses
 et fraternelles.
 
-Dans la prairie, des cordes tendues indiquaient les
+[p. 31] Dans la prairie, des cordes tendues indiquaient les
 emplacements marqués pour chaque exposition. Ici les
 produits alimentaires, là les instruments aratoires, un
 peu plus loin le bétail. Des écriteaux étaient fixés au
@@ -756,7 +756,7 @@ courtes se ramasseraient au pied des grands arbres.
 Dans le village tout dormait encore, car on profitait
 d'un jour de fête et de repos pour rester dans les draps
 un peu plus tard que de coutume. Seuls les coqs, chanle livre de la misère
-tant d'une voix claire, se répondaient d'une maison à
+[p. 32] tant d'une voix claire, se répondaient d'une maison à
 l'autre, dans le silence des rues emplies des lueurs
 pales de l'aube. Parfois, on voyait une fille ébouriffée,
 et les yeux lourds de sommeil, soulever un peu les
@@ -789,7 +789,7 @@ tout un luxe de carrosserie neuve, étincelante au soleil;
 — et aussi le lourd tombereau où l'on rentre les
 pommes de terre, pareil avec ses lourdes chaînes et
 
-l'attirail de ses ferrures monstrueuses à une voiture de
+[p. 33] l'attirail de ses ferrures monstrueuses à une voiture de
 barbare.
 
 Et de temps à autre arrivaient aussi des chariots
@@ -824,7 +824,7 @@ sortait pas pour les héler au passage, apportant une
 peau de lapin saignante bourrée de paille fraîche. C'é-
 taient des marchandages à n'en plus finir, des dole livre de la misère
 
-léances geignardes et de longs pleurnichements que le
+[p. 34] léances geignardes et de longs pleurnichements que le
 vieux savait pousser avec une habileté consommée,
 des récriminations sur le prix des peaux qui avaient
 baissé, et qu'on ne vendait plus pour faire les chapeaux
@@ -858,7 +858,7 @@ travail qui n'était pas payé encore. L'homme se dandinait gauchement, et porta
 
 — Tout de même, dit Jean des Brebis.
 
-Et il ajouta poliment:
+[p. 35] Et il ajouta poliment:
 
 Ça — ne presse pas.
 
@@ -901,7 +901,7 @@ répondit le vieillard.
 
 le livre de la misère
 
-Ils avisèrent une longue table de bois, dressée sous
+[p. 36] Ils avisèrent une longue table de bois, dressée sous
 les saules qui bordaïient la mare. Un garçon en tablier
 blanc, envoyé par Rosalie Mâchefer, attendait la venue
 des clients.
@@ -939,7 +939,7 @@ vieux Matouillot conclut :
 
 Ça — vaut mieux qu'un coup d'pied dans le derrière.
 
-) Ils demandèrent au garçon un morceau de pain et
+) [p. 37] Ils demandèrent au garçon un morceau de pain et
 quand Jean l'eut rompu en deux parts égales, ils le
 mangèrent silencieusement, à petites bouchées, ramassant du bout de leur doigt mouillé les miettes de pain
 qui traînaient sur la table.
@@ -975,7 +975,7 @@ que j'en sais plus le compte et je pourrais trop dire.
 
 le livre de la misère
 
-Suffit. Maintenant que j'suis assez vieux pour faire un
+[p. 38] Suffit. Maintenant que j'suis assez vieux pour faire un
 
 mort, demande qu'une chose au bon Dieu, c'est de
 m'en aller comme j'ai venu et sans rien devoir à personne. Et pour ce que vaut l'existence, j'recommencerais pas pour une pipe de tabac.
@@ -1014,7 +1014,7 @@ des marmots qui soufllaient à tue-tête dans des trompettes.
 
 Le vieux Matouillot grattait le sol du bout de son|},
 
-bâton, et la tête penchée, le regard perdu dans le vide,
+[p. 39] bâton, et la tête penchée, le regard perdu dans le vide,
 il semblait chercher des choses lointaines parmi les:
 brins d'herbe qu'il arrachaiït.
 
@@ -1051,7 +1051,7 @@ Des gens applaudirent, d'autres protestèrent: à quoi
 bon insulter une personne qui ne vous demandait rien!
 
 le livre de la misère
-D'autres reconnaissant Jean des Brebis, lui détachaient
+[p. 40] D'autres reconnaissant Jean des Brebis, lui détachaient
 dans le ventre une bourrade affectueuse:
 
 — Ce sacré Jean, il n'avait pas son pareil au monde
@@ -1090,7 +1090,7 @@ Comme il n'avait pas plu depuis plusieurs semaines,
 le sol était très dur. Les garçons de labour pressaient
 de toutes leurs forces sur le manche de la charrue,
 
-tandis que les attelages de chevaux, superbes de vie et
+[p. 41] tandis que les attelages de chevaux, superbes de vie et
 de mouvement, l'œil plein de lueurs et les naseaux
 pleins de feu, jetaient au vent le carillon des sonnailles
 attachées à leurs colliers. La terre se fendait, s'entr'ouvrait, coulait doucement de chaque côté du soc,
@@ -1124,7 +1124,7 @@ avantages aux curieux. Il y avait de petits râteliers
 garnis de foin et de carottes hachées, comme dans une
 
 le livre de la misère
-étable véritable pour le gros bétail. De l'eau claire
+[p. 42] étable véritable pour le gros bétail. De l'eau claire
 luisait dans des auges minuscules, et l'éleveur expliquait
 que la croissance des lapins était bien plus rapide
 quand on prenait le soin de leur donner à boire.
@@ -1163,7 +1163,7 @@ somptueux comme des monceaux d'argent, et cherchant
 vainement à en deviner l'usage, concluaient qu'on
 devait manger des denrées diantrement bonnes, dans
 des plats aussi précieux. Des farceurs humaïient l'air
-au passage des mannes d'osier renfermant les victuailles et se passaient la main sur le ventre d'un air
+au passage des mannes d'osier renfermant les [p. 43] victuailles et se passaient la main sur le ventre d'un air
 goguenard.
 
 Cela surtout intriguait le père Matrouillot, ce festin
@@ -1202,7 +1202,7 @@ caisse faisait trembler les vieux murs; des enfants se
 montraient avec admiration l'ophicléide énorme qui
 
 le livre de la misère
-accablait un petit homme de sa masse puissante,
+[p. 44] accablait un petit homme de sa masse puissante,
 bizarrement enroulée et continuellement mugissante,
 
 Derrière s'avançaient en bon ordre les autorités. Le
@@ -1233,7 +1233,7 @@ plus que lui.
 
 Longtemps vétérinaire dans l'arrondissement, il avait
 une façon de soigner le bétail malade qui plaisait à tous
-les paysans. Familier et jovial, il entrait dans les étables en racontant des gaudrioles, en rassurant les paysans affolés à l'idée de catastrophes possibles, et
+les paysans. Familier et jovial, il entrait dans les étables en racontant des gaudrioles, en rassurant les [p. 45] paysans affolés à l'idée de catastrophes possibles, et
 comme il était habile, et qu'il se tirait à son honneur des
 cas graves, il leur donnait à tous l'impression d'un
 sauveur miraculeux. Quand il avait affaire à un pauvre
@@ -1269,7 +1269,7 @@ place du cœur. Dans ses discours toujours les mêmes,
 deux ou trois métaphores, des images d'une rhétorique
 
 le livre de la misère
-ampoulée, déclamatoire et vide, qui revenaient à tout
+[p. 46] ampoulée, déclamatoire et vide, qui revenaient à tout
 bout de champ, lui tenaient lieu de pensée, de raisonnement, de logique, lui tenaient lieu de tout. On était
 
 de son avis avant qu'il eût parlé, et la grosse bête populaire, vaincue et heureuse d'être domptée, se roulait à
@@ -1304,7 +1304,7 @@ A quelques pas se tenait une riche veuve de la ville,
 prochainement, madame Honorine Blanchon, une belle
 personne, dont la chevelure blonde enroulait ses lourdes
 
-iorsades sous un grand chapeau de paille, fleuri de
+[p. 47] iorsades sous un grand chapeau de paille, fleuri de
 coquelicots rouges, dont la poitrine sculpturale était
 moulée dans un corsage de satin noir, garni de jais
 bruissant, et brillant comme une armure.
@@ -1343,7 +1343,7 @@ Et toute l'assistance, tournée à la fois vers l'endroit
 d'où cela venait, aperçut Jean des Brebis juché à la
 
 le livre de la misère
-cime d'un saule, trépignant d'enthousiasme et gesticulant dans la lumière.
+[p. 48] cime d'un saule, trépignant d'enthousiasme et gesticulant dans la lumière.
 
 Quand les rires se furent calmés, le député parla. Il
 parla longtemps et fort, tendant sa main largement
@@ -1375,7 +1375,7 @@ calme.
 Et madame Honorine ferma les yeux, abîmée dans
 un spasme voluptueux et tendre, et quand elle les rouvrit, elle sourit doucement au grand homme qui galamment s'inclina.
 
-Ce furent des minutes heureuses.
+[p. 49] Ce furent des minutes heureuses.
 
 Tout à coup, un rire énorme secoua l'assistance. Des
 trépignements roulèrent, tandis que des coups de sifilets
@@ -1411,7 +1411,7 @@ Maintenant le soleil déclinant à l'horizon versait sur
 la prairie une coulée d'or transparente et chaude et les
 
 le livre de la misère
-silhouettes trapues des grands bœufs paraissaient
+[p. 50] silhouettes trapues des grands bœufs paraissaient
 démesurément agrandies.
 
 Jean des Brebis, assis dans le fossé parmi des papiers
@@ -1449,7 +1449,7 @@ qui vous secouait le bras jusqu'à l'épaule et vous
 apportait la sensation d'une étreinte loyale et franche.
 De temps à autre un paysan s'approchaïit de lui, et le
 
-tirant à l'écart, il lui murmurait doucement d'un ton
+[p. 51] tirant à l'écart, il lui murmurait doucement d'un ton
 de pauvre honteux quelque demande de protection,
 d'emploi, d'exemption de service militaire pour ses fils.
 Gravement le député s'arrêtait, tirait un carnet de sa
@@ -1480,7 +1480,7 @@ Parfois un promeneur s'arrêtait devant eux, et contemplant ces deux formes d'ê
 baïllons avec la couleur grisatre de la terre, il blaguait
 
 le livre de la misère
-Jean des Brebis, avec cette grosse ironie lourde des
+[p. 52] Jean des Brebis, avec cette grosse ironie lourde des
 simples, qui fait tant de mal:
 
 — Eh bien, Jean-Jean, t'as fait connaissance avec la
@@ -1506,7 +1506,7 @@ soulever un monde.
 
 Arsène Mitouret vient d'être battu au scrutin de
 
-La route montait presque à pic.
+[p. 57] La route montait presque à pic.
 
 C'était une brèche étroite ouverte au flanc des monts
 par la barre à mine et la pioche du carrieur. De grands
@@ -1529,7 +1529,7 @@ de misère et de poignante poésie.
 
 le livre de la misère
 
-Il avait plu tout le jour.
+[p. 58] Il avait plu tout le jour.
 
 Pourtant le ciel vers le couchant tendait à s'éclaircir.
 Entre les nuages épais et bas, s'ouvrait une nappe de
@@ -1568,7 +1568,7 @@ sol, comme un château de cartes, quand une ornière
 s'ouvrait, un peu profonde, quand un choc survenait, un
 peu violent.
 
-Vermoulue et tombant en ruines, on l'avait fabriquée
+[p. 59] Vermoulue et tombant en ruines, on l'avait fabriquée
 avec de vieilles planches volées sans doute dans des
 amas de démolitions, parmi les terrains vagues, aux
 abords des grandes villes. Certains morceaux de
@@ -1598,7 +1598,7 @@ couvert de larges plaques de boue qui s'écaillaient,
 elle avait l'air de chanceler dans les soufles âpres du
 vent, qui balayait l'étroit couloir de roches. Vrai chele livre de la misère
 
-val de l'Apocalypse, par quel effort de volonté obscure,,
+[p. 60] val de l'Apocalypse, par quel effort de volonté obscure,,
 par quel instinct de la vie enraciné dans sa carcasse
 lamentable trouvait-il la force de se raïdir, de tendre
 ses muscles décharnés, d'aller jusqu'au bout de la route
@@ -1632,7 +1632,7 @@ Ils avancèrent de quelques mètres.
 
 L'homme pouvait avoir une trentaine d'années.
 
-C'était une bonne face placide et moutonnière de
+[p. 61] C'était une bonne face placide et moutonnière de
 paysan vosgien, encadrée d'une barbe rousse et ses
 cheveux longs, retombant sur le col graisseux de sa
 houppelande, offraient cette couleur filasse presque
@@ -1666,7 +1666,7 @@ et effarés, considérant cette immense solitude, qu'agrandissait encore la tomb
 
 La mère le menaça du doigt; l'enfant disparut.
 
-le livre de la misère
+[p. 62] le livre de la misère
 
 Alors elle dit à son homme:
 
@@ -1703,7 +1703,7 @@ leurs récoltes, ils sentaient vaguement, à de certains
 jours, se resserrer autour d'eux, se faire plus défiantes,
 plus haineuses, plus hostiles, les institutions que les
 
-hommes ont établies et accumulées autour d'eux, comme
+[p. 63] hommes ont établies et accumulées autour d'eux, comme
 une sauvegarde de la propriété, et comme une muraille
 pour leur égoïsme.
 
@@ -1739,7 +1739,7 @@ garnissaient le fond du val, tandis que les seigles et
 
 le livre de la misère
 
-les champs de blés s'étalaient au flanc des coteaux, ils
+[p. 64] les champs de blés s'étalaient au flanc des coteaux, ils
 savaient vaguement que là coulait la Meuse. Plus loin
 s'étendaient les âpres régions du plateau lorrain, les
 bois sans nombre, les rivières fraîches coupées de
@@ -1770,7 +1770,7 @@ Vosges, toute bourdonnante, comme une ruche, de travail et d'activité, le long 
 d'une filature de coton. Les nuits claires et chaudes
 succédaient aux jours radieux; le soleil se levant à la
 
-même place incendiait le ciel: il faisait bon marcher
+[p. 65] même place incendiait le ciel: il faisait bon marcher
 pieds nus dans la poussière tiède des routes. Les soirs
 des souflles frais pénétraient dans la roulotte, apportant
 l'odeur confondue des myrtilles et des brins de bruyère
@@ -1802,7 +1802,7 @@ leur arracher un morceau de lard ou quelques pommes
 de terre en marmottant entre ses dents des paroles
 bizarres, dans un idiome inconnu, comme si elle eût
 
-voulu jeter un mauvais sort. L'effet était d'autant plus
+[p. 66] voulu jeter un mauvais sort. L'effet était d'autant plus
 foudroyant, qu'elle y apportait une conviction sérieuse
 et menaçante, car elle croyait la première à la vertu de
 ces pratiques mystérieuses, à l'efficacité de ces maléfices.
@@ -1831,7 +1831,7 @@ nuages glissaient vite, charriant des ondées qui rayaient
 l'horizon de fines hachures, où perçait de temps à autre
 un rayon de soleil pâle, qui, promené lentement sur la
 
-plaine, en faisait sortir la flèche d'un clocher, la façade
+[p. 67] plaine, en faisait sortir la flèche d'un clocher, la façade
 lointaine, d'une maison, tout au bout d'un hameau,
 perdu dans cette étendue.
 
@@ -1870,7 +1870,7 @@ masse des rocs qui surplombaient, l'équipage de
 misère, l'homme, la femme, le cheval avaient l'air
 
 ; le livre de la misère
-d'insectes qui peinent sur la terre, de fourmis s'acharnant à transporter un fardeau trop lourd le long d'une
+[p. 68] d'insectes qui peinent sur la terre, de fourmis s'acharnant à transporter un fardeau trop lourd le long d'une
 pente.
 
 Un dernier effort: ils arrivèrent en haut de la montéeet
@@ -1904,7 +1904,7 @@ en contre-bas.
 A droite et à gauche, c'étaient tout de suite les
 masses des grands bois violâtres qui, dans un élan
 
-indompté, reprenaient possession du sol, et, gravissant
+[p. 69] indompté, reprenaient possession du sol, et, gravissant
 les pentes, montaient jusqu'aux cimes endormies dans
 l'air froid.
 
@@ -1937,7 +1937,7 @@ plus à cette dure montée où ils avaient peiné pendant
 des heures. La route plus unie et plus facile, inclinée
 par une pente insensible, faisait que la carriole descendait d'une marche égale et sûre. Le vieux cheval, soulagé, avait une allure plus dégagée, un pas plus ferme:
 
-on entendait le clapotement régulier de ses fers tombant dans les flaques d'eau. Et ce qui leur paraissait
+[p. 70] on entendait le clapotement régulier de ses fers tombant dans les flaques d'eau. Et ce qui leur paraissait
 plus doux que tout le reste, ce qui les réconfortait
 vraiment, c'était la tranquillité de cette atmosphère où
 ne passaient plus les rafales de la bise glacée, qui se
@@ -1970,7 +1970,7 @@ dans la fosse.
 
 Une fois même ils se décidèrent, attirés par la paix
 
-des toits de tuile vaguement assoupis au fond des
+[p. 71] des toits de tuile vaguement assoupis au fond des
 ténèbres. Ils s'engageaient déjà dans le chemin, quand
 une grosse voix les fit sursauter:
 
@@ -2010,7 +2010,7 @@ des frôlements inquiets le long des vieux hêtres, et
 aussi des fuites rampantes et des glissements obliques
 
 le livre de la misère
-de bêtes épeurées, piétinant doucement les feuilles
+[p. 72] de bêtes épeurées, piétinant doucement les feuilles
 sèches au fond des fourrés inextricables. Toute une vie
 inquiète, bruyante et menue, palpitait vaguement au
 fond de l'ombre, mettant autour des errants une sorte
@@ -2046,7 +2046,7 @@ C'était l'heure du souper. Une odeur de soupe aux
 choux, exquise et chaude, flottait dans l'air.
 
 Alors ils jugèrent bon de s'arrèter là, espérant ils ne
-savaient trop quoi du voisinage des hommes qui d'habitude leur étaient hostiles: une vague protection, un
+savaient trop quoi du voisinage des hommes qui [p. 73] d'habitude leur étaient hostiles: une vague protection, un
 sentiment obscur de réconfort, contre les dangers sans
 nombre qui s'embusquent au fond de la nuit.
 
@@ -2081,7 +2081,7 @@ la peur des ténèbres formidables la ramenaient, elle
 aussi, dans le cercle paisible que faisait la lueur du
 
 le livre de la misère
-fourneau dansant sur le sol. Alors on voyait surgir de
+[p. 74] fourneau dansant sur le sol. Alors on voyait surgir de
 l'ombre sa tête décharnée, dont les yeux caves regardaient curieusement.
 
 Bientôt il y eut autour des bohémiens un cercle de
@@ -2115,7 +2115,7 @@ d'étoiles, que la blancheur grelottante de cette toile
 élimée, pauvre loque que le vent tourmentait, faisait
 frissonner dans de petits souffles amusés et câlins, et
 
-tentait d'arracher parfois, sous la violence de son haleine, devenue soudain rageuse et mauvaise.
+[p. 75] tentait d'arracher parfois, sous la violence de son haleine, devenue soudain rageuse et mauvaise.
 
 Vers le milieu de la nuit, ils furent éveillés par un
 bruit étrange.
@@ -2150,7 +2150,7 @@ aussi rapidement, en quelques heures. La mort s'élait
 abattue sur leur enfant, convulsant son visage, déformant sinistrement ses traits, mettant sur tout son Corps
 
 le livre de la misère.
-la marque hideuse de son étreinte. Le visage rouge et
+[p. 76] la marque hideuse de son étreinte. Le visage rouge et
 brûlant de fièvre, il haletait parfois faiblement, comme
 si la vie allait lui manquer soudainement, avec le
 souflle. On sentait très bien qu'elle ne tenait plus qu'à
@@ -2184,7 +2184,7 @@ dans la cour d'une ferme perdue au milieu des campagnes. Il hurlaïit à la mort
 
 C'était un aboiïement douloureux qui montait, s'élevait, se prolongeait en un son d'angoisse et de mystère
 
-jeté à La face de la nuit frissonnante, dans le vent,
+[p. 77] jeté à La face de la nuit frissonnante, dans le vent,
 dans l'espace, sous les étoiles impassibles. Oh! qui
 dira détresse de cette clameur désespérée, pareille
 au cri de la douleur universelle? Elle nous angoisse,
@@ -2214,7 +2214,7 @@ rire horrible avec sa bouche édentée.…..
 
 le livre de la misère
 
-Mais cela ne dura qu'un moment: ils finirent par se
+[p. 78] Mais cela ne dura qu'un moment: ils finirent par se
 rendre maîtres de cette terreur. La femme, alors, eut un
 mouvement instinctif de bête; se couchant tout de son
 long, elle prit son petit dans ses bras, et le serra
@@ -2251,7 +2251,7 @@ s'il avait voulu sauter par dessus et prendre sa course
 campa sur ses pieds et fit avec son gourdin un moulinet
 terrible.
 
-Le bohémien était près de lui: il murmura doucement
+[p. 79] Le bohémien était près de lui: il murmura doucement
 
 comme une prière:
 
@@ -2296,7 +2296,7 @@ Il partit à pas précipités, sans se retourner pour
 jeter les yeux derrière lui, ayant dans toute son allure
 
 le livre de la misère
-un frémissement de hâte, un désir d'être délivré de
+[p. 80] un frémissement de hâte, un désir d'être délivré de
 cette rencontre fâcheuse. Et sa silhouette trapue se
 confondit bientôt avec le vague des ténèbres.
 
@@ -2335,7 +2335,7 @@ de froid dans cette nuit.
 Alors on poussa des verrous, on tira des loquets, on
 fit tomber des traverses de bois qui barricadaient la
 
-porte, tout ce luxe de précautions habituelles aux
+[p. 81] porte, tout ce luxe de précautions habituelles aux
 vieilles gens, qui ne se sentent pas en sécurité dans
 leur logis; et quand l'huis eut tourné en grinçantsur ses
 gonds rouillés, un vieux paysan apparut, une tête
@@ -2368,7 +2368,7 @@ C'était l'affaire de quelques minutes et il n'y avait pas
 de temps à perdre. La maison du docteur était facile à
 
 le livre de la misère
-reconnaître, située juste à l'entrée du bourg: un chalet
+[p. 82] reconnaître, située juste à l'entrée du bourg: un chalet
 d'apparence cossue, avec des tourelles et un jardin sur
 le devant, entouré d'une grande grille.
 
@@ -2402,7 +2402,7 @@ le froid plaquait sur son corps, rigides comme des morceaux de carton, il se rel
 que les ténèbres en étaient toutes vibrantes et secouées.
 
 ,
-Enfin il arriva sur le plateau. La forêt était là, étendant ses masses sombres sur les ondulations de la terre.
+[p. 83] Enfin il arriva sur le plateau. La forêt était là, étendant ses masses sombres sur les ondulations de la terre.
 Il se rappela les indications du vieux: suivre la route
 et prendre à droite. Une faible clarté, en des
 étoiles, glissait à travers la profondeur des branches, et
@@ -2432,7 +2432,7 @@ droit devant elle à travers un fracas de jeunes pousses
 brisées et de branches cassées, le bruit lent, rythmique
 et doux que faisaient les bulles de gaz montant des
 
-fonds vaseux et venant doucement crever à la surface
+[p. 84] fonds vaseux et venant doucement crever à la surface
 des eaux stagnantes, avec un crépitement monotone.
 
 Enfin une route blanche s'allongea dans les profondeurs de la nuit. Il s'y engagea dans un galop vertigineux. Il allait arriver!
@@ -2467,7 +2467,7 @@ carapace glacée dont les choses étaient revêtues.
 Mais le soleil était chaud: toute cette gelée fondit
 rapidement sous la caresse ardente de l'astre clair.
 
-Près du mur blanc où l'aurore versait sa clarté
+[p. 85] Près du mur blanc où l'aurore versait sa clarté
 
 . éblouissante, il y avait deux êtres qui se tenaient
 
@@ -2504,7 +2504,7 @@ forces fécondantes déversées sur les eaux et sur la
 plaine, toute la profusion ruisselante des couleurs, des
 
 le livre de la misère
-sons, des parfums étalés dans la saison chaude, comme
+[p. 86] sons, des parfums étalés dans la saison chaude, comme
 une mer aux flots innombrables.
 
 L'astre éclatant triomphait dans le ciel bleu. Des
@@ -2541,7 +2541,7 @@ Puis le vent tomba.
 Rien ne bougeait: pas une herbe, pas un chaume
 desséché. On n'entendait plus ce bourdonnement confus, cette vibration insaisissable des bestioles nées de
 
-la terre qui, par les jours ardents de juillet, semble la
+[p. 87] la terre qui, par les jours ardents de juillet, semble la
 voix pâmée des campagnes assoupies sous le soleil.
 Dans l'espace immensément vide, sous le ciel bleu, profond, infiniment reculé, seule, la coulée éclatante et
 monotone de la lumière.
@@ -2582,7 +2582,7 @@ Puis elle repartit vers le bourg.
 
 le livre de la misère
 
-Alors toute une procession d'enfants arriva, sans
+[p. 88] Alors toute une procession d'enfants arriva, sans
 doute envoyés par la vieille, qui avait répandu la nouvelle: des petits garçons et des petites filles aux yeux (
 bleus, aux cheveux pâles et décolorés comme de la
 filasse de chanvre. Elles apportaient dans leur tablier
@@ -2614,7 +2614,7 @@ ornées de broderies extravagantes. Le garde-champèêtre
 le suivait docilement, reconnaissable au liséré rouge
 qui bordait le collet de sa blouse de toile grise.
 
-— Monsieur le maire, fit-il obséquieux, v'là les gens
+[p. 89] — Monsieur le maire, fit-il obséquieux, v'là les gens
 en question.
 
 Le maire haussa les épaules à l'aspect de cette
@@ -2658,7 +2658,7 @@ Le maire coupa court:
 — Allons, vous ferez le nécessaire pour qu'on enterre
 cet enfant. Vous passerez chez Victor le charron et vous
 lui direz de faire une boîte. coûtera encore de l'arle livre de la misère
-gent à la commune. C'est tout ce qu'on a à gagner avec
+[p. 90] gent à la commune. C'est tout ce qu'on a à gagner avec
 cette engeance.
 
 Puis ils s'en allèrent tous deux, importants et solennels.
@@ -2694,7 +2694,7 @@ d'eau bénite, marmottant des orémus d'une voix indiftérente et ennuyée. Il s
 versets et les répons à lui tout seul, ne donnait pas le
 temps de le rattraper au gamin dérouté, qui remplaçait
 
-le chantre. On n'entendait qu'un bourdonnement confus
+[p. 91] le chantre. On n'entendait qu'un bourdonnement confus
 de paroles pressées, d'où toute ferveur, toute sincérité
 était absente.
 
@@ -2736,7 +2736,7 @@ au fond de la forêt, sous la caresse de l'astre clair. De
 
 le livre de la misère
 
-grands souffles passèrent qui, agitant vaguement dans
+[p. 92] grands souffles passèrent qui, agitant vaguement dans
 les profondeurs des taillis des amoncellements de
 feuilles sèches, semblaient le soupir des grands arbres
 sortant de leur torpeur, la rumeur insaisissable de la
@@ -2765,7 +2765,7 @@ L'homme et la femme repartirent sur la grand route,
 suivant la haridelle somnolente. L'équipage s'en allait
 lentement, lourd de malheur et de misère.
 
-C'était un soir de fenaison, le soir d'une journée de
+[p. 97] C'était un soir de fenaison, le soir d'une journée de
 travail et de chaleur.
 
 Le soleil descendait lentement sur l'horizon, incendiant les prés, la rivière lente, le lointain vaporeux
@@ -2788,7 +2788,7 @@ endroits comme une pelouse, effleurée de rayons obliques et chauds, était tout
 faulx, du bruit aigre et lointain des faucheuses dévidant
 leurs engrenages. Les tas de foins amoncelés projele livre de la misère
 
-taient de grandes ombres, qui insensiblement s'allongeaient encore. À d'autres places, les foins prêts à être
+[p. 98] taient de grandes ombres, qui insensiblement s'allongeaient encore. À d'autres places, les foins prêts à être
 fauchés, remplis de fleurs, scabieuses de velours pâle
 et reines-marguerites blanches, s'étalaient sous une
 nappe de lumière chaude, pareille à une buée, où tourbillonnaient pêle-mêle des vols de moucherons, des
@@ -2824,7 +2824,7 @@ besogne.
 
 La vieille endossa la grande hotte d'osier où trimbalaient des bouteilles vides et les vases de fer-blanc
 
-4 qui avaient contenu le goûter. Puis traversant la
+4 [p. 99] qui avaient contenu le goûter. Puis traversant la
 
 prairie à pas lents, elle se dirigea vers le village.
 
@@ -2875,7 +2875,7 @@ de la terre. Elle avait un grand nez maigre, courbé
 comme un bec d'oiseau de proie, qui lui donnait un
 
 le livre de la misère
-air colère, et ses yeux vifs disparaissaient presque
+[p. 100] air colère, et ses yeux vifs disparaissaient presque
 dans les rides innombrables qui plissaient ses tempes,
 ses joues et son front.
 
@@ -2912,7 +2912,7 @@ danger. Tout en haut, des filles couchées sur le foin sec
 et craquant, montraient seulement leurs têtes rieuses
 coiffées d'un bonnet fin: elles riaient d'aise, doucement
 
-balancées par l'allure lente de la voiture et poussaient
+[p. 101] balancées par l'allure lente de la voiture et poussaient
 de petits cris d'effroi quand une secousse arrivait plus
 forte que les autres.
 
@@ -2954,7 +2954,7 @@ comme on dit au village.
 
 le livre de la misère
 
-Mais Manon en vint brusquement au sujet de sa
+[p. 102] Mais Manon en vint brusquement au sujet de sa
 visite. —
 
 Y a comme ça un homme chez nous, qui m'a
@@ -2990,7 +2990,7 @@ sa personne, que la Thibaude, un instant, en eutle cœur
 effleuré d'un rapide frisson de pitié. Elle pensa à la
 mère du pauvre bougre qui peut-être l'avait dans
 
-cet état. Mais elle était de la race forte des paysans
+[p. 103] cet état. Mais elle était de la race forte des paysans
 
 durs à eux-mêmes et au prochain, et qui n'ont pas le
 
@@ -3035,7 +3035,7 @@ un secret, restait debout devant la porte entrebâillée,
 
 le livre de la misère
 
-sans se décider à sortir. On entendait nettement le tic-tac
+[p. 104] sans se décider à sortir. On entendait nettement le tic-tac
 du balancier dans la boîte de noyer de la grande horloge de campagne. Et tandis que la lumière du couchant décroissait derrière les vitres troubles et que
 dans les coins de la chambre, les meubles rentraient
 dans l'ombre, on croyait entendre grandir le murmure
@@ -3070,7 +3070,7 @@ agrandis comme si une vision d'épouvante et d'horreur avait surgi brusquement d
 chambre où l'homme attendait, balbutiant des choses
 vagues, tordant gauchement entre ses doigts sa casquette qu'il avait enlevée de sa tête.
 
-Alors l'homme parla encore doucement, ayant jeté
+[p. 105] Alors l'homme parla encore doucement, ayant jeté
 autour de lui un regard soupçonneux, par crainte des
 gens qui écoutent aux portes:
 
@@ -3112,7 +3112,7 @@ et l'ouvrage ne m'fait pas peur.
 
 Il dit encore si bas, si bas que cela était comme un
 
-souffle entre ses lèvres, et que ses paroles étaient
+[p. 106] souffle entre ses lèvres, et que ses paroles étaient
 chuchotées comme une confidence
 
 — Et pis, j'vas vous dire, y m'faisait gré d'vous
@@ -3149,7 +3149,7 @@ avait fini par prendre son espérance pour une réalité.
 Elle avait oublié tout cela, par une sorte d'instinct
 sommeillant dans les profondeurs de son âme, comme
 
-on oublie le souvenir déshonorant, qui n'apporte dans
+[p. 107] on oublie le souvenir déshonorant, qui n'apporte dans
 notre être que confusion et douleur.
 Elle s'était refait une autre vie, courageusement.
 Alors elle se dit à part elle que l'homme peut-être
@@ -3179,7 +3179,7 @@ père, qui sortait peu à peu d'une brume estompée,
 qui s'avançait vers elle comme une apparition, comme
 
 le livre de la misère
-un spectre venu de l'au-delà, qui allait prendre une
+[p. 108] un spectre venu de l'au-delà, qui allait prendre une
 voix pour lui parler.
 
 Alors, jetant ses mains en avant pour écarter l'intrus, elle fit un geste si désespéré, elle eut une clameur,
@@ -3218,7 +3218,7 @@ sommeil. Elle compta soigneusement les volailles,
 pas une ne manquait. C'était une habitude qu'elle avait
 comme ça tous les soirs. Puis elle alla prendre un seau
 
-de bois blanc qui traînait dans un coin, elle l'emplit de
+[p. 109] de bois blanc qui traînait dans un coin, elle l'emplit de
 pommes de terre écrasées et se mit en devoir de préparer le repas du cochon.
 
 Le porc, flairant la pâtée, reniflait bruyamment
@@ -3253,7 +3253,7 @@ de terre glaise, sous les chevrons du vieux toit, gazouillaient faiblement avant
 La Thibaude restait là, la tête enfouie dans ses mains,
 
 le livre de la misère
-balançant lentement son corps dans une oscillation
+[p. 110] balançant lentement son corps dans une oscillation
 monotone, comme pour endormir sa douleur.
 
 Subitement tout le passé revint à sa mémoire,
@@ -3283,7 +3283,7 @@ avait fait ses couches à la ville, pour éviter un scandale;
 lorsque l'enfant était venu, elle n'avait même pas voulu
 le voir, chose informe, vagissante et crispée d'un frémissement de douleur, comme s'il avait pressenti sa
 
-destinée. Puis elle ne se rappelait plus rien, qu'une
+[p. 111] destinée. Puis elle ne se rappelait plus rien, qu'une
 sensation inexprimable de vide et de soulagement, à la
 pensée que ce cauchemar était fini. Elle baïssaït la tête
 parfois, quand elle sentait planer sur elle le regard ironique des gens, qui la dévisageaient, à son retour au
@@ -3319,7 +3319,7 @@ Dès lors, il lui était venu un peu de bonheur.
 avait marché tout seul, comme on dit. Les bonnes
 
 le livre de la misère
-récoltes aidant, on avait pu arrondir encore les belles
+[p. 112] récoltes aidant, on avait pu arrondir encore les belles
 pièces de terre, ajouter un autre bâtiment à la vieille
 maison. Tout leur réussissait, et voilà qu'une fille lui
 était venue, qu'elle s'était mise à aimer de tout son
@@ -3357,7 +3357,7 @@ demanda quel était le prix du foin, dans les pays d'où
 il venait, et il lui apprit qu'il était cher, là-bas sur la
 Meuse, dans les pays où il avait travaillé, car l'eau
 
-avait inondé la prairie et les deux tiers au moins de la
+[p. 113] avait inondé la prairie et les deux tiers au moins de la
 récolte étaient perdus.
 
 Ils étaient tous deux étrangement pareils d'âmes,
@@ -3401,7 +3401,7 @@ les gros ouvrages sont finis.
 
 le livre de la misère
 
-Allons à table. Toi, Mathilde, et elle s'adressa à sa
+[p. 114] Allons à table. Toi, Mathilde, et elle s'adressa à sa
 fille, quand tu auras soupé, tu iras trouver ta tante Victorine et tu lui diras de venir nous trouver. Tu resteras …
 pour coucher avec ta cousine, car on n'a pas besoin de …
 toi ici.
@@ -3436,7 +3436,7 @@ choses.
 
 Un vague bien-être l'envahissait, maintenant qu'il
 
-était repu. Étendant ses jambes sous la table, il se
+[p. 115] était repu. Étendant ses jambes sous la table, il se
 laissait aller à la sensation douce du chez soi, du logis
 
 . bien clos, au sortir des grandes routes poudreuses.
@@ -3480,7 +3480,7 @@ la galère dans des pays de chien...
 
 le livre de la misère
 
-Alors Thibaud se décida brusquement: il lui tendit
+[p. 116] Alors Thibaud se décida brusquement: il lui tendit
 la main:
 
 — C'est dit et dit: Topez-là: je vous prends.
@@ -3519,7 +3519,7 @@ méchante,
 
 Placide et doux, l'homme baiïssait la tête et tendait le
 
-dos sous l'averse des sots compliments. Toute la joie
+[p. 117] dos sous l'averse des sots compliments. Toute la joie
 qui avait illuminé un instant son maigre visage, s'était
 éteinte. Il acceptait tout cela, avec une stupeur infiniment triste et résignée, comme il y était habitué depuis
 - longtemps.
@@ -3560,7 +3560,7 @@ l'homme las, il entra dans la nuit noire.
 Une lueur, filtrant par les persiennes mal closes dela
 
 le livre de la misère
-maison voisine, éclaira une dernière fois le dos lamentable et résigné de l'homme, et le petit paquet blanc
+[p. 118] maison voisine, éclaira une dernière fois le dos lamentable et résigné de l'homme, et le petit paquet blanc
 qu'il portait sous son bras.
 
 Alors il sembla à la Thibaude que quelque chose
@@ -3578,7 +3578,7 @@ cent sous.
 L'homme repartit cette fois pour de bon. Son pas
 sonna sur la route...
 
-Son vrai nom était Jean Deloison, mais comme il
+[p. 123] Son vrai nom était Jean Deloison, mais comme il
 exerçait l'état de cordonnier, nous l'appelions tous Jean
 le Bouif.
 C'était un bon gros garçon, natif des Ardennes, une
@@ -3601,7 +3601,7 @@ irait joyeusement indiquer sa résidence! En attendant,
 quand un farceur lui décochait une bonne blague au
 
 le livre de la misère
-passage, il avait une façon à lui de s'arrêter, de toiser
+[p. 124] passage, il avait une façon à lui de s'arrêter, de toiser
 « le bonhomme » du haut en bas, avec un regard clair
 qui lui entrait dans le ventre. Et il reprenait sa promenade avec un calme si sûr de soi, une telle confiance
 dans la carrure de ses épaules et la solidité de ses
@@ -3632,7 +3632,7 @@ on l'entendait fourbir et frotter à tour de bras, dans un
 coin plein d'ombre, écrasant la cire sur la patelette
 vernie de son sac, et l'étendant à petits coups avec un
 
-bâton appuyé au creux de son épaule. Des dormeurs
+[p. 125] bâton appuyé au creux de son épaule. Des dormeurs
 réveillés par le tintamarre grognaient dans leur lit,
 pendant qu'il allait toujours son train, soufilant
 
@@ -3662,7 +3662,7 @@ et les rayures hélicoïdales, et le dégagement du talon
 du loquet « un tas de sacrés fourbis inventés bien
 sûr pour l'embêtement du pauvre monde ». Il l'apprele livre de la misère
 
-nait, cette théorie compliquée et décevante, avec tout
+[p. 126] nait, cette théorie compliquée et décevante, avec tout
 son Corps, avec tous ses membres, avec la même
 bonne volonté robuste qu'il apportait aux manœuvres
 de force, et il finissait toujours par se dépiter, par s'enrager, dans cette lutte émouvante où le terme insaisissable avait l'air de fuir, de se moquer de lui, de se
@@ -3695,7 +3695,7 @@ toute chose. Et quand le lieutenant se fut informé de
 sa profession, de ses préférences, une fois ses classes
 terminées, on l'envoya travailler de son état chez le
 
-maître bottier, qui justement réclamait de bons ouvriers, à cor et à cri.
+[p. 127] maître bottier, qui justement réclamait de bons ouvriers, à cor et à cri.
 
 Dès lors, marcha tout seul. Il devint un veinard,
 
@@ -3739,7 +3739,7 @@ lustrine verte, un cahier de chansons graisseux, un
 vieux cahier comme en ont les écoliers, et qui sentait
 
 le livre de la misère
-la poix et une odeur de vieux cuir. Il y avait recopié
+[p. 128] la poix et une odeur de vieux cuir. Il y avait recopié
 d'une grosse écriture maladroite et appliquée tous les
 refrains du corps de garde, toutes les romances sentimentales qui hantent l'âme du peuple, éternellement
 attendrie. Il les chantait et les braïllait à tue-tête, à
@@ -3762,7 +3762,7 @@ En ce temps-là, nous étions deux pièces habitant
 côte à côte, séparés seulement par la cloison du batflanc, logés sous les toits dans la caserne Masséna, une
 grande bâtisse triste, posée au bord des remparts,
 
-regardant la plaine de ses rangées de fenêtres symétriques, pareilles à des prunelles aveugles.
+[p. 129] regardant la plaine de ses rangées de fenêtres symétriques, pareilles à des prunelles aveugles.
 
 Des bleus! nous étions des bleus, rentrant au soir de
 la manœuvre à pied, harassés et fourbus, sentant peser
@@ -3798,7 +3798,7 @@ nous renvoyaient à la chambrée pour rajuster notre
 
 le livre de la misère
 
-tenue, sans nous dire ce qui n'était pas à l'ordonnance. Alors on rentrait, rouge de honte et balbutiant de colère; on s'inspectait scrupuleusement, vérifiant les plis de la capote, l'astiquage des boutons et
+[p. 130] tenue, sans nous dire ce qui n'était pas à l'ordonnance. Alors on rentrait, rouge de honte et balbutiant de colère; on s'inspectait scrupuleusement, vérifiant les plis de la capote, l'astiquage des boutons et
 le luisant de la chaussure. On repartait: un « demitour » brutal vous coupait net aux lèvres le sourire
 d'assurance à demi ébauché, vous fermait l'espoir d'une
 sortie et d'un moment d'oubli avec les camarades,
@@ -3828,7 +3828,7 @@ plus joyeuse que ces soirs-là.
 
 Il allait et venait doucement dans la chambrée
 
-obscure, promenant son grand corps dont la silhouette
+[p. 131] obscure, promenant son grand corps dont la silhouette
 emplissait toute l'ombre, masquant parfois la fenêtre,
 dont la vitre terne gardait un reflet vague; et de le
 sentir autour de moi, d'entendre le bruit de ses gros
@@ -3862,7 +3862,7 @@ bêtise si tranquille et si monumentale, qu'elle me
 déridait tout à fait, et mettait en moi je ne sais
 
 le livre de la misère
-quelle flamme de gaieté, pareille à un soleil intérieur.
+[p. 132] quelle flamme de gaieté, pareille à un soleil intérieur.
 Puis qu'aujourd'hui, ma mignonne,
 Dans les grands bois d'alentour,
 Tout s'anime et tout rayonne,
@@ -3890,7 +3890,7 @@ marches bordées de fer, il avait dû se reprendre à plusieurs fois et s'asseoi
 fumeuse, dans les courants d'air, au milieu du va-etvient des camarades qui allaient d'une chambre à
 l'autre, après la soupe du soir.
 
-Ça lui avait pris comme un coup de fusil, au milieu
+[p. 133] Ça lui avait pris comme un coup de fusil, au milieu
 des terres labourées où il pivotait depuis le matin,
 avec deux ou trois autres, pour faire de la télégraphie
 optique. Étant commandé de service, il n'avait pu aller
@@ -3926,7 +3926,7 @@ jouaient à la manille autour de la grosse table, sous la
 clarté vacillante de la lampe de cuivre, et des bleus,
 
 le livre de la misère
-dans un coin plein d'ombre « s'abrutissaient sur les
+[p. 134] dans un coin plein d'ombre « s'abrutissaient sur les
 pièces de leurs mousquetons démontés.
 
 On vit bien tout de suite qu'il avait quelque chose,
@@ -3966,7 +3966,7 @@ lui-même:
 
 Zidore tout décontenancé, comme il arrive quand on
 
-n'a pas trouvé le placement d'une bonne plaisanterie,
+[p. 135] n'a pas trouvé le placement d'une bonne plaisanterie,
 haussant les épaules et se ‘dandinant d'un air vexé,
 retourna s'asseoir auprès des camarades. Puis il se
 tourna un peu, et cria par dessus son épaule dans la
@@ -4012,7 +4012,7 @@ Femme de cœur.
 
 le livre de la misère
 
-— Trente-quatre, mon général de brigade!
+[p. 136] — Trente-quatre, mon général de brigade!
 
 Peu à peu tout le monde s'était couché; sous les
 couvertures brunes dont l'alignement allait se perdant
@@ -4050,7 +4050,7 @@ vague, qui se débattait dans la nuit.
 
 Alors un de nous, s'étant relevé, ralluma la lampe à
 
-Nous vimes Jean le Bouif qui, sorti de son lit, se démenait. Les pans de sa chemise envolés derrière lui,
+[p. 137] Nous vimes Jean le Bouif qui, sorti de son lit, se démenait. Les pans de sa chemise envolés derrière lui,
 comme une bannière, jambes nues et pieds nus sur le
 plancher froid et enduit de coaltar, il se débattait
 comme un possédé, hurlant et gesticulant, ayant
@@ -4088,7 +4088,7 @@ lui passait parfois à deux pouces du nez et des oreilles.
 
 le livre de la misère
 
-On accourut. Il fallut quatre hommes pour se rendre
+[p. 138] On accourut. Il fallut quatre hommes pour se rendre
 maître du Bouif. On le recoucha.
 
 Les yeux hagards, la moustache ébouriffée, toute sa
@@ -4126,7 +4126,7 @@ matin.
 L'autre ne bougeait pas; on eût dit qu'il était mort.
 Et tout à coup un soupçon rapide effleura la pensée de
 
-Zidore, à l'aspect de cette face hagarde et convulsée, de
+[p. 139] Zidore, à l'aspect de cette face hagarde et convulsée, de
 ces narines pincées, comme si la camarde les avait déjà
 serrées entre ses doigts osseux.
 
@@ -4166,7 +4166,7 @@ pour un sou par jour.
 
 le livre de la misère
 
-Il riait, le visage plissé de rides innombrables, subitement réconforté, avec cette versatilité d'impressions
+[p. 140] Il riait, le visage plissé de rides innombrables, subitement réconforté, avec cette versatilité d'impressions
 particulière aux simples.
 
 L'autre râlait toujours.
@@ -4199,7 +4199,7 @@ cathédrale, dans ces architectures de colonnades
 S'abattant soudain sur les toits de la caserne, dont il
 arrachait des ardoises, qui s'écrasaient dans la cour
 
-avec un bruit mat, il coulait autour des murs, comme
+[p. 141] avec un bruit mat, il coulait autour des murs, comme
 un fleuve aérien, les entourant de ses nappes frémissantes, donnant aussi l'idée d'une palpitation effrayante
 d'ailes gigantesques, qui auraient soudain frôlé les
 vitres. La clameur parfois s'apaisait, devenait un son
@@ -4232,7 +4232,7 @@ Dans la cour, où le ruissellement des gouttières ronflait
 sur les pavés, la fanfare du réveil se levait péniblement, mouillée et frissonnante, comme un chant
 
 le livre de la misère
-d'oiseau mélancolique, surpris par l'orage au creux d'un
+[p. 142] d'oiseau mélancolique, surpris par l'orage au creux d'un
 sillon, entre les mottes d'argile, et qui ne peut s'envoler
 avec ses ailes détrempées et alourdies.
 
@@ -4264,7 +4264,7 @@ comme par un fait exprès, jamais on n'en avait tant
 vu que cet hiver-là, où les nuits glacées suivaient les
 jours mous et tièdes, apportant des pleurésies et des
 
-mauvaises fièvres. Tous les matins, après la visite des
+[p. 143] mauvaises fièvres. Tous les matins, après la visite des
 malades, on ne pouvait pas faire un pas le long des
 remparts, autour des établissements militaires qui
 font une ceinture à la petite ville, sans croiser le défilé
@@ -4294,7 +4294,7 @@ l'heure grise, où rôdaient confusément dans nos cœurs
 
 le livre de la misère
 
-toutes sortes de désirs inquiets, vaguement apaisés
+[p. 144] toutes sortes de désirs inquiets, vaguement apaisés
 par l'apparence d'intimité qu'apportaient la porte close
 et le ronflement du poêle bourré de charbon: désir du
 foyer et regrets de la famille. L'homme de chambre,
@@ -4326,7 +4326,7 @@ airs, une plume habituellement fichée sur l'oreille, avec
 un aspect de nonchalance qui sentait son grand seigneur. Tous ces riens aperçus au passage nous inspiraient un immense sentiment de respect et d'admiration, à nous autres, petits bleus, qui passions dans les
 couloirs, vêtus de treillis rapiécés, crottés jusqu'à
 
-l'échine, sentant peser sur nous l'humiliation de notre
+[p. 145] l'échine, sentant peser sur nous l'humiliation de notre
 misère.
 
 Il s'approcha de la planche à pain, et toujours dédaigneux et sifflotant, ayant pris sa boule de son, il en
@@ -4367,7 +4367,7 @@ Dans l'air attiédi, où la fumée des pipes déroulait ses
 
 le livre de la misère
 
-volutes indécises, où la clarté de la lampe projetait des
+[p. 146] volutes indécises, où la clarté de la lampe projetait des
 lueurs vacillantes, étrangement noyées d'ombre, dans
 l'air hanté d'une invisible présence, passait et repassait la silhouette familière du mort que nous avions
 connu, que nous avions aimé pour sa bonne humeur,
@@ -4398,7 +4398,7 @@ ville.
 IL faisait un temps d'hiver maussade et gris. Il
 avait plu toute la nuit et des flaques d'eau boueuse
 
-restaient dans les chemins, se ridaient sous des souffles
+[p. 147] restaient dans les chemins, se ridaient sous des souffles
 froids. Derrière des nuées d'un blanc sale, se promenait
 vaguement un spectre de soleil, sans chaleur et sans
 clarté, et à chaque instant tombait du ciel une avalanche serrée de flocons blancs, qui tourbiilonnaient
@@ -4433,7 +4433,7 @@ mortuaire, galonné d'argent, s'étant relevé, on entrevoyait un peu la blanche
 misère et la nudité vous faisaient frissonner, quand on
 
 le livre de la misère
-pensait que le pauvre bougre devait avoir froid làdedans, dans ce suaire de toile mince que l'administration accorde parcimonieusement aux morts.
+[p. 148] pensait que le pauvre bougre devait avoir froid làdedans, dans ce suaire de toile mince que l'administration accorde parcimonieusement aux morts.
 
 Elle était aussi bien froide et toute nue, cette chapelle
 qui ressemblait plutôt à l'intérieur compassé d'un
@@ -4465,7 +4465,7 @@ pareils à des chandelles d'un sou: un maigre luminaire
 dont les flammes tremblantes jetaient un éclat faux et
 cru sous le grand jour.
 
-Mais l'aumônier était arrivé: un vieux tout blanc
+[p. 149] Mais l'aumônier était arrivé: un vieux tout blanc
 qui se mit à oflicier avec lenteur.
 
 Tout au fond de la chapelle, dans une tribune, audessus de nos têtes, un harmonium geignait: une
@@ -4501,7 +4501,7 @@ naufrage.
 Le vieux prêtre maintenant, avec des gestes cassés
 
 le livre de la misère
-et tremblants, balançait l'encensoir autour de la bière,
+[p. 150] et tremblants, balançait l'encensoir autour de la bière,
 l'enveloppait des vapeurs odorantes, qui purifient et qui
 pardonnent.
 
@@ -4537,7 +4537,7 @@ sentais le bois anguleux du brancard qui m''entrait
 dans l'épaule, la coupant et la meurtrissant. Mes
 genoux fléchissaient sous moi; j'étais baigné de sueur
 
-et par instants, me raidissant dans un effort suprême,
+[p. 151] et par instants, me raidissant dans un effort suprême,
 je tentais de soulever, d'une poussée vigoureuse, le
 fardeau qui m'accablait.
 
@@ -4575,7 +4575,7 @@ chantiers de démolition étalaient des poutres vermoulues, des piles de planche
 bord du chemin leurs constructions branlantes, leurs
 
 le livre de la misère
-toitures de fer-blanc, leurs fenêtres borgnes fermées
+[p. 152] toitures de fer-blanc, leurs fenêtres borgnes fermées
 avec des oripeaux, toute la misère des faubourgs où
 grouillent d'inquiétantes larves humaines.
 
@@ -4615,7 +4615,7 @@ plus de larmes.
 
 Nous l'avons laissé là, notre Bouif, au pied de ce
 
-petit mur envahi d'orties desséchées. Il dort le long
+[p. 153] petit mur envahi d'orties desséchées. Il dort le long
 sommeil dont on ne s'éveille pas, dans sa bière trop
 grande, enveloppé du suaire de toile mince, que marchande l'Administration.
 
@@ -4653,7 +4653,7 @@ de ce simple, ce souvenir?
 
 le livre de la misère
 
-Ce fut pour moi comme une hallucination.
+[p. 154] Ce fut pour moi comme une hallucination.
 
 Il avait à peu près la même voix.
 
@@ -4673,7 +4673,7 @@ Zidore hocha la tête et dit tout haut: « Pauv' zig ».
 Puis on n'en parla plus. Ce fut comme une seconde
 mort, après l'autre.
 
-Le Trompion fit quelques pas dans son jardin, interrogeant le ciel du regard.
+[p. 159] Le Trompion fit quelques pas dans son jardin, interrogeant le ciel du regard.
 
 On lui avait donné ce sobriquet, parce qu'il avait
 l'habitude de se promener le long du canal, par les soirs
@@ -4695,7 +4695,7 @@ Adossée au mur de l'Arsenal, dont la blancheur interminable allait se perdre da
 flanc du mont, craintivement blottie sous les canons
 
 le livre de la misère;
-qui tendaient le cou comme des bêtes aux aguets, sous”
+[p. 160] qui tendaient le cou comme des bêtes aux aguets, sous”
 les affûts qui profilaient dans le ciel vide leurs
 silhouettes menaçantes, la « cambuse » était une auberge. Une branche de genêt desséchée se balançant au-dessus de la porte basse, invitait le passant à
 entrer, lui offrant une hospitalité misérable.
@@ -4728,7 +4728,7 @@ manche de son tricot de laine d'un geste machinal.
 
 — Chouette, dit-il tout haut, va faire beau décidément. On pourra aller leur z'y dire deux mots.
 
-La petite pluie fine et pénétrante qui tombait depuis
+[p. 161] La petite pluie fine et pénétrante qui tombait depuis
 le matin, noyant les arbres etles bâtisses dans une
 buée d'eau, avait l'air de cesser. Déjà au sommet du
 mont un rideau de brumes blanchâtres roulait, se trainait lourdement, montait peu à peu comme soulevé par
@@ -4761,7 +4761,7 @@ chausses et se glissant dans ses jambes, entravaient sa
 marche et menaçaient de le faire tomber à chaque pas,
 
 le livre de la misère!
-il leur dit d'une grosse voix qui voulait être bourrue:
+[p. 162] il leur dit d'une grosse voix qui voulait être bourrue:
 — Allons, la marmaille, qu'on me foute la paix et allez
 voir vot mère, qu'elle vous mouche!
 Les petits n'obéissaient pas. Plus la grosse voix!
@@ -4790,7 +4790,7 @@ famille de bat-la-dèche! Était-ce leur faute, si leur père
 bateau de bois qu'il déchargeait. Alors lui, le Trompion, débardeur de son état, et habitué de la cambuse,
 s'était lassé d'entendre la veuve pousser des soupirs et
 
-se lamenter devant les tiroirs vides de son comptoir,
+[p. 163] se lamenter devant les tiroirs vides de son comptoir,
 
 et, gagné aussi par les caresses des miochons qui lui
 grimpaient dans les jambes et lui fourraient les doigts
@@ -4833,7 +4833,7 @@ Rentrant dans la cambuse, il décrocha d'un clou un
 épervier aux mailles de soie fine, qu'il enroula autour
 
 le livre de la misère
-de sa taille comme une ceinture. Il passa par dessus sa
+[p. 164] de sa taille comme une ceinture. Il passa par dessus sa
 blouse de toile grise. Bien malin aurait été le garde qui
 aurait flairé quelque chose de suspect dans son accoutrement.
 
@@ -4859,7 +4859,7 @@ rien à déclarer! »
 Poussant la porte à claire voie du jardinet, le Trompion fut tout de suite sur la grand route. Comme la
 bise était aigre et maligne, il abaissa soigneusement
 
-sa casquette de drap sur ses oreilles; puis il partit
+[p. 165] sa casquette de drap sur ses oreilles; puis il partit
 d'un petit trot allègre, qui sonnait sur la chaussée et
 lui secouait les épaules.
 
@@ -4892,7 +4892,7 @@ et des cerises qu'on mange à plein panier, comme des
 bêtes, heureux d'assouvir sa faim au moins une fois.
 
 le livre de la misère
-Et lui, le Trompion, pourrait se payer son plaisir,
+[p. 166] Et lui, le Trompion, pourrait se payer son plaisir,
 quitter les arpions munis de pioches qui lui pesaient si
 lourd au bout des jambes et marcher, pattes nues, dans
 la poussière des routes, sur les planches des bateaux,
@@ -4928,7 +4928,7 @@ C'était la baraque de Marquemal, un camarade du
 Trompion, un pauvre diable, qu'il emmenait parfois
 dans ses expéditions.
 
-Un mince filet de fumée, s'échappant d'un tuyau de
+[p. 167] Un mince filet de fumée, s'échappant d'un tuyau de
 tôle, montrait que le maître de la maison était chez lui.
 
 Ayant mis ses doigts dans sa bouche, le Trompion
@@ -4969,7 +4969,7 @@ Après un long détour pour dépister les curieux, ils
 traversèrent la prairie et s'approchèrent enfin de la
 rivière.
 
-le livre de la misère
+[p. 168] le livre de la misère
 
 Le temps s'était mis au beau.
 
@@ -5001,7 +5001,7 @@ parfois aussi leurs souliers ferrés, s'enfonçant dans l'argile grasse des labo
 sensation qu'ils allaient rester là, collés à cette terre
 molle, cloués sur place, et qu'ils s'y enlizeraient.
 
-Tout près d'eux la rivière glissait, avec son petit
+[p. 169] Tout près d'eux la rivière glissait, avec son petit
 bruissement de chose vivante, ayant l'air de les appeler, de les inviter, de leurraconter de vieilles histoires.
 Et sur toute l'étendue des berges sablonneuses, on ne
 voyait rien que, de temps à autre, un vieux chaland à
@@ -5033,7 +5033,7 @@ regard rasant la surface de l'eau, où traînait un reste
 de jour pâle, cherchant à voir clair dans ses profondeurs.
 
 Le Trompion, n'apercevant rien, se dépitait, et relele livre de la misère
-vant le nez, il se mit à contempler d'un air détaché la
+[p. 170] vant le nez, il se mit à contempler d'un air détaché la
 rive opposée, où des massifs de saules s'arrondissaient
 dans l'ombre envahissante. À
 
@@ -5067,7 +5067,7 @@ leurs ventres blancs, leurs nageoires avivées de rouge.
 Certaines, les plus vieilles, atteignaient la grosseur
 d'un enfant.
 
-Mais, cette fois encore, on ne pouvait songer à jeter
+[p. 171] Mais, cette fois encore, on ne pouvait songer à jeter
 l'épervier, car le fond de la rivière, depuis qu'on avait
 construit cet empierrement, était obstrué de rocs géants
 et les mailles du filet s'y accrochant, il y serait resté
@@ -5104,7 +5104,7 @@ Marquemal dit tout haut, se parlant à lui-même:
 — Y a que dans la Réserve qu'on prendra quelque
 chose.
 
-le livre de la misère
+[p. 172] le livre de la misère
 
 Le Trompion, moins audacieux, mais docile, acquiesça:
 
@@ -5141,7 +5141,7 @@ remous.
 
 Il fallait se garder du père Hantz, le barragiste, un
 
-vieil Alsacien ivrogne, qui n'était pas commode à l'occasion. Mais à cette heure-là, il devait être attablé à
+[p. 173] vieil Alsacien ivrogne, qui n'était pas commode à l'occasion. Mais à cette heure-là, il devait être attablé à
 
 l'auberge des mariniers, plus occupé à boire la goutte
 
@@ -5180,7 +5180,7 @@ Marquemal prit son élan: escaladant le talus de
 maçonnerie, il s'enfuit à toutes jambes. Son ombre se
 perdit parmi les troncs des vieux saules, dans les profondeurs de la prairie, vaporeuse de clair de lune.
 
-Le Trompion, abandonnant son filet, se jeta résolument à l'eau. Nageant sans bruit, il se laissa emporter
+Le Trompion, abandonnant son filet, se jeta [p. 174] résolument à l'eau. Nageant sans bruit, il se laissa emporter
 par le courant. L'eau était froide. Ses dents claquaient.
 Ayant trouvé un peu au-dessous une place commode
 pour aborder, il cherchait à se glisser dans les
@@ -5205,7 +5205,7 @@ affamés dans « la cambuse ouvrant la bouche comme
 des oisillons, dont on a pris la mère, et qui attendent
 en vain la becquée.
 
-La pluie tombait lente, fine, pénétrante: un vilain
+[p. 179] La pluie tombait lente, fine, pénétrante: un vilain
 temps de brouillasse comme on dit. Les becs de gaz,
 vacillant au vent froid, apparaissaient noyés dans une
 buée de vapeur rousse, et sous le rayonnement de leur
@@ -5231,7 +5231,7 @@ de sommeil, ayant pris à peine le temps de se vêtir, et
 certains même étant restés en bras de chemise, cela
 
 le livre de la misère
-faisait de vagues taches blanches qui flottaient dans la
+[p. 180] faisait de vagues taches blanches qui flottaient dans la
 nuit confuse. Parfois aussi les lourdes cruches de fer
 étamé, heurtées contre les murs dans la précipitation
 de leur course, faisaient entendre un long froissement
@@ -5267,7 +5267,7 @@ se mit en devoir de vérifier minutieusement l'ajustement
 de l'homme toujours immobile. Il examina l'astiquage
 du sac, suspendu dans le dos comme une armoire,
 
-s'assura si les cartouches d'ordonnance étaient bien
+[p. 181] s'assura si les cartouches d'ordonnance étaient bien
 dans la cartouchière, puis déboutonnant la veste du
 soldat, il lui fit montrer ses bretelles.
 
@@ -5299,7 +5299,7 @@ lépreuse; les baraquements où les régiments étaient
 cantonnés avaient l'air de villages suisses, blottis au
 
 le livre de la misère
-creux des pentes, avec leurs toits deplanches, leur grande
+[p. 182] creux des pentes, avec leurs toits deplanches, leur grande
 place vide, la tour centrale de l'horloge se dressant au
 milieu de leur entassement, comme un berger parmi
 son troupeau.
@@ -5336,7 +5336,7 @@ qu'il voyait coulant dans des rives terreuses, parmi des
 pierres moussues, avec de grands remous où frétillaient
 des truites.
 
-Mais il s'arracha à ces pensées.
+[p. 183] Mais il s'arracha à ces pensées.
 
 Il pénétra dans la guérite vitrée où somnolait le maréchal des logis de planton. Au bruit de la porte, le
 4 margis se leva, comme poussé par un ressort, laire au menton, la main rivée à la visière du képi.
@@ -5367,7 +5367,7 @@ couverture, il la tira à lui vigoureusement:
 
 le livre de la misère
 
-couverture et tout endormi, se débattait sous la voix
+[p. 184] couverture et tout endormi, se débattait sous la voix
 brutale en roulant des veux bouflis de sommeil. Il était
 grotesque sous son bonnet de coton dont la houppe
 voltigeait autour de ses joues, et se frottant les yeux à
@@ -5397,7 +5397,7 @@ familière: « Sont sales, ces gens-là, sont sales! » Il
 crachait ses mots avec mépris et dégoût, comme
 offusqué par le tournoiement des atomes lumineux,
 
-par la poussière lente qui se dépose sur les objets au
+[p. 185] par la poussière lente qui se dépose sur les objets au
 
 long des jours. On avait beau fourbir, polir et asti-
 
@@ -5441,7 +5441,7 @@ des grimaces.
 nom « je m'appelle Martin on répétait ces choses-là
 
 le livre de la misère
-dans son dos, quand il était parti, avec une sorte
+[p. 186] dans son dos, quand il était parti, avec une sorte
 d'ironie. Mais n'empêche qu'on riait jaune et certains,
 qui passaient leurs treillis pour descendre à l'ours au
 lieu d'aller en permission, avaient des larmes dans les
@@ -5478,7 +5478,7 @@ avoir un poil dans la main, tout de même!
 Il vivait ainsi, exécré de tout le monde, rôdant le
 long des murs, portant le poids de sa situation sociale
 
-mal définie, enveloppé d'une sorte de réprobation, ne
+[p. 187] mal définie, enveloppé d'une sorte de réprobation, ne
 
 pouvant fréquenter les sous-officiers qui le craignaient,
 
@@ -5523,7 +5523,7 @@ naturelle avait pris le dessus. Alors le bleu se mettait
 
 le livre de la misère
 
-à rire niaisement, d'un rire respectueux et approbateur.
+[p. 188] à rire niaisement, d'un rire respectueux et approbateur.
 
 Sacré Joachim, en voilà un que l'orgueil des galons
 n'avait pas gâté! Les Parisiens, qui d'habitude sont si
@@ -5560,7 +5560,7 @@ prisons leur allure rébarbative.
 
 Le Bagnard apparut.
 
-Comme il avait l'air misérable et malheureux, le
+[p. 189] Comme il avait l'air misérable et malheureux, le
 pauvre bougre! dans cet uniforme de prisonnier qui est
 déjà un vêtement de forçat. Une grande capote l'enve_ « loppait, usée et salie à force d'avoir traîné sur la planche
 du bat-flanc. C'était un haïllon, une loque innommable,
@@ -5595,7 +5595,7 @@ le ventre le maréchal des logis de planton qui lui faisait
 des reproches sur sa mauvaise tenue. Alors on l'avait
 
 le livre de la misère
-enfermé en cellule, en attendant qu'il passät devant
+[p. 190] enfermé en cellule, en attendant qu'il passät devant
 le conseil de guerre.
 
 D'habitude il était doux et serviable, mais très indiscipliné, savourant avec hauteur la légende de gloireque
@@ -5636,7 +5636,7 @@ casse.
 
 Alors l'homme de garde qui flänait dans le poste,
 
-occupé à déchiffrer les pancartes qui ornent les murs,
+[p. 191] occupé à déchiffrer les pancartes qui ornent les murs,
 aflirma :
 
 plus d'une demi-heure. Y s'tirait des flûtes, rapport à
@@ -5670,7 +5670,7 @@ amaigries, en pourchassait joyeusement autour de luiles
 atomes innombrables, semblait les caresser voluptueusement sur ses genoux, comme un animal câlin qui s'y
 serait installé sans façons pour ronronner et y dormir.
 
-Il faisait très bon dans cette étroite courette! Un chat
+[p. 192] Il faisait très bon dans cette étroite courette! Un chat
 maigre qui courait sur les murs, dressait sur le ciel
 
 pâle la ligne coupante de son échine anguleuse. Apercevant les hommes, il poussa un long miaulement
@@ -5702,7 +5702,7 @@ monta en lui de vague, de doux et de fort. Il se prit à
 répéter des paroles confuses, tandis qu'il jetait sur le
 Bagnard un regard attendri:
 
-— Pauvre zig: En v'là un qu'a pas de veine! Des
+[p. 193] — Pauvre zig: En v'là un qu'a pas de veine! Des
 hommes, c'est pourtant pas des chiens...
 
 C'était un accès de pitié, pitié cordiale et rude,
@@ -5744,7 +5744,7 @@ Eux autres, qui? On ne savait pas. L'adjudant, les
 maréchaux des logis, les officiers, l'institution formidable, qui usaient de leur pouvoir et de leur force, qu'il
 devinait confusément ligués contre lui, pour l'emprile livre de la misère
 
-sonner, le punir, briser à force de privations cette;
+[p. 194] sonner, le punir, briser à force de privations cette;
 volonté têtue qui ne voulait pas plier, se rendre maniable
 et docile.
 
@@ -5783,7 +5783,7 @@ T'as pas un peu de tabac?
 
 Joachim hésita un moment, puis tirant une grosse
 
-blague en vessie de porc, il la jeta au Bagnard
+[p. 195] blague en vessie de porc, il la jeta au Bagnard
 accroupi :
 
 Alors l'autre roula une cigarette, et il se mit à la
@@ -5823,7 +5823,7 @@ l'adjudant qui le couvrait d'un regard clair; puis
 s'étant ravisé, il éteignit soigneusement la cigarette à
 
 le livre de la misère
-demi fumée, la mit dans son calot de drap qu'il enfonça
+[p. 196] demi fumée, la mit dans son calot de drap qu'il enfonça
 sur ses oreilles d'un air de défi.
 
 Cela fait, il rentra dans sa cellule, dont il ferma la
@@ -5855,7 +5855,7 @@ cour; une fontaine qui coulait sans cesse, laissait
 tomber dans un bassin de ciment son filet d'eau que le
 vent crispait, tordait, égrenait sur le pavé en un ruissellement interminable de gouttelettes. Et ce bruit de
 
-pluie ininterrompu, ce chantonnement de source mélancolique était plus triste que tout le reste.
+[p. 197] pluie ininterrompu, ce chantonnement de source mélancolique était plus triste que tout le reste.
 
 Un vol de pigeons tourbillonnant vint s'abattre en
 face d'elle, sur le rebord du toit. Ayant animé joyeusement le vide de la palpitation de leurs ailes blanches,
@@ -5889,7 +5889,7 @@ blancheur sonore. Ils montaient, ils montaient, ivres
 de lumière, et quand leur vol planant se fut élevé très
 
 le livre de la misère
-haut, tous partirent d'un même mouvement vers la
+[p. 198] haut, tous partirent d'un même mouvement vers la
 campagne, vers la plaine sans fin où les rivières glissent mollement et brillent par endroits sous le pâle
 soleil de novembre.
 Et il parut à madame Léocadie Martin qu'ils avaient
@@ -5919,7 +5919,7 @@ plaisir à s'asseoir sur les ruines de son existence.
 Tout son passé lui revenait:
 .… Comme c'était loin tout cela! Elle croyait voir encore
 
-la grande place où s'ouvrait la boutique de son père,
+[p. 199] la grande place où s'ouvrait la boutique de son père,
 
 marchand de graines à Nancy. L'ombre tombant des
 tours de la cathédrale versait sur les pavés vieillis une
@@ -5959,7 +5959,7 @@ Puis elle retomba de nouveau dans le présent:
 Quelle précipitation irréfléchie l'avait poussée à
 
 le livre de la misère
-accepter en mariage ce sous-officier sans avenir qui se
+[p. 200] accepter en mariage ce sous-officier sans avenir qui se
 présentait. La solitude qui l'attendait dans cette bourgade perdue des Vosges l'effraya. Elle se mit à haïr ce
 mari, à l'exécrer de toute la profondeur des désillusions qu'il avait apportées avec lui.
 
@@ -5991,7 +5991,7 @@ petits coups des verres d'un excellent kirsch, limpide
 comme de l'eau de roche, pendant que sa femme à côté
 de lui travaillerait à son éternel ouvrage de tapisserie.
 
-Quelle bonne surprise pour Léocadie, qui, depuis
+[p. 201] Quelle bonne surprise pour Léocadie, qui, depuis
 
 quelque temps, se plaignait de sa solitude.
 Il pénétra dans le corridor obscur, étouffant le bruit
@@ -6035,7 +6035,7 @@ d'un supérieur.
 
 le livre de la misère
 
-Puis, la main portée à la visière du képi, esquissant
+[p. 202] Puis, la main portée à la visière du képi, esquissant
 un vague salut, il bredouilla une excuse, et sortit:
 
 Alors le sentiment du ridicule lui vint, très net:
@@ -6069,7 +6069,7 @@ Il marchait dans le labyrinthe des petites rues, sentant
 les pavés pointus pénétrer dans la semelle de ses chaussures. Un chien qui passa lui parut un animal extraordinaire, venu d'un continent mystérieux. Il suivit d'un
 regard curieux sa flânerie nonchalante, le long des
 
-murs. Et trois maraîchers qui revenaient de leurs
+[p. 203] murs. Et trois maraîchers qui revenaient de leurs
 jardins lui causèrent une sorte de stupeur, comme s'ils
 avaient marché sur la tête.
 
@@ -6109,7 +6109,7 @@ tournoiement du bouchon emporté dans les remous!
 
 le livre de la misère
 
-Ilirait là-bas, mais seul, car il n'emmènerait pas cette
+[p. 204] Ilirait là-bas, mais seul, car il n'emmènerait pas cette
 gueuse! Il n'aurait personne pour le soigner ni s'occuper de lui. Il serait un vieux garçon, comme les autres,
 maniaque, malade, indifférent à tous. Et on le laisserait crever dans son coin.
 
@@ -6142,7 +6142,7 @@ de colère s'abattre et tomber devant la situation sociale
 du malfaiteur, comme un oiseau qui, d'un vol étourdi,
 aurait donné de la tête contre un mur.
 
-Il marchaït toujours.
+[p. 205] Il marchaït toujours.
 
 Une sorte d'instinct surnageant en lui, le ramena à
 la caserne. Son corps le conduisait, avec l'allure mécanique d'un somnambule, retrouvant le chemin parcouru
@@ -6180,7 +6180,7 @@ d'un regard plus aigu et plus clairvoyant. Il éprouvait
 
 le livre de la misère
 
-la sensation d'étonnement particulière à un imbécile
+[p. 206] la sensation d'étonnement particulière à un imbécile
 qui se réveillerait intelligent, et se sentirait double. Un
 autre jugeait, pensait, tranchait à sa place. Et cet
 autre faisait ce que lui n'avait jamais fait: il se promenait derrière les choses, il en apercevait l'envers, et
@@ -6217,7 +6217,7 @@ les avait fait sortir deleurs cellules... Ah!les gaiïllards,
 ils s'en payaient du bon temps! Ils abattaient les cartes
 graisseuses avec de grands éclats de voix et le brigadier avait l'air de s'intéresser au jeu; un banc du
 
-poste posé en travers leur servait de table et Cri-Cri y
+[p. 207] poste posé en travers leur servait de table et Cri-Cri y
 
 voyait arrangés dans un pêle-mêle réjouissant à l'œil,
 un morceau de papier où s'étalait de la charcuterie, un,

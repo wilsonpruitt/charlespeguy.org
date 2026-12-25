@@ -60,6 +60,21 @@ No translation has run since v2. `translate-batch.ts` is not built.
    **Re-run on the restored French (`pilot2`), same day:** 12 of 12 passed, $0.93, illegible marks 160 → 47. Full run
    at that rate: about $95. Awaiting Wilson's reading. British and American spelling are mixed: settle before the run.
 
+9. **Missing French restored + page numbers added, 2026-12-25** (local, free, not pushed or deployed).
+   Archive.org's page text for 70 volumes was matched against all French pieces. About 248,000 words were put back from it:
+   Péguy's s06-c01 *Catalogue analytique* had lost pp. 134-389; whole openings or endings were gone from s09-c02, s08-c13,
+   s09-c16, s08-c12, s09-c07, s09-c10, s09-c11, s05-c04 and others. 15 short texts the site never had were added as new pieces.
+   s10-c11 held the second half of s10-c13; that half was moved home and s10-c11 now has its own text (its old English was a second
+   translation of the s10-c13 text, so it was removed; in git at 3d4b6c1). The restored text is archive.org's raw reading: NOT proofread.
+   - **Page marks:** 24,661 `[p. N]` marks in 264 French pieces, shown in the margin, each linked to its scan. Uncertain pages have none.
+     Order to re-run after any French edit: `page_map.py`, then `page_marks.py --apply`. `translate-batch.ts` now fails a section that loses a mark.
+   - **What is still not on the site:** `PAGES-NOT-ON-SITE.tsv` (`pages_ledger.py`), nearly all indexes, contents, adverts, notices.
+     "to decide" = 79 pages, incl. about a dozen real scraps the scan reads too badly to paste (s02-c08 pp., s10-c04 dedication, s14-c08, s01-c07).
+   - s01-c04, c09, c10, c11 and s09-c14 are Gallica-only: untested, unmarked.
+   - **English now behind its French** (was roughly complete before): s09-c06, s09-c07, s09-c10, s08-c02, s08-c04, s09-c13, s02-c16; new pieces have none.
+   - The ~$95 estimate for the full run predates these words: re-run `plan` before asking.
+   - **Proposed, not approved:** replace our noisy old-scan French with archive.org's cleaner page text, keeping Wikisource and hand-corrected pieces.
+
 **Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → ~~re-run pilot~~ (done) → Wilson reads → Péguy slice →
 other authors → verse → back-matter headnotes → EN checks → filter-blocked pieces → deploy.
 

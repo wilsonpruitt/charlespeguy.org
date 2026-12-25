@@ -143,7 +143,7 @@ votre amitié; mais si pour l'obtenir il s'agit de laisser
 sur notre gorge, et de leur abandonner pour jamais À
 (2) Datée du 15 novembre 1840.
 
-à. dans Landau, dans Luxembourg, dans Mayence les
+à. [p. 8] dans Landau, dans Luxembourg, dans Mayence les
 nee à clefs de Paris, je suis d'avis, d'une part, que ce n'est
 pas l'intérêt de votre peuple; de l'autre, que notre
 devoir est de nous y opposer jusqu'au dernier
@@ -174,7 +174,7 @@ Edgar Quinet. — Œuvres, tome XIV, page
 Russie de l'aider à rentrer en possession des provinces rhénanes.
 juillet 1840.
 
-faut, défendra seule l'indépendance de l'Europe; pour
+[p. 9] faut, défendra seule l'indépendance de l'Europe; pour
 cette cause qui est celle de la civilisation contre la barbarie, de la liberté contre le despotisme, nous épuiserons
 jusqu'à la dernière goutte de notre sang. » (1) Le mouvement de relèvement français était à la fois nationaliste?
 et internationaliste, nationaliste et révolutionnaire.
@@ -203,7 +203,7 @@ Jugeant la guerre inévitable il prépara des plans de
 juillet 1840.
 Debidour. — Histoire diplomatique de l'Europe, tome page
 
-a campagne. On le trouvait couché à plat ventre sur des
+[p. 10] a campagne. On le trouvait couché à plat ventre sur des
 ES cartes, où, à l'aide d'épingles à têtes vertes et rouges,
 il pointait la marche des armées françaises. Il fit des
 4 armements. Le 29 juillet des ordonnances rappellent à
@@ -227,7 +227,7 @@ a mille ouvriers sans travailn'attendaient qu'une occasion
 5 dese divertir. Celle-ci leur parut bonne. Ilsentonnèrent
 ta la Marseillaise, ignorée et proscrite depuis des années.
 Le 28 juillet 1840 fut inaugurée sur la place de la
-on Bastille la colonne de juillet. On porta solennellement les restes de ceux qui étaient morts pour la à
+on Bastille la colonne de juillet. On porta [p. 11] solennellement les restes de ceux qui étaient morts pour la à
 Révolution. Le roi, les princes, les ministres s'étaient!
 abstenus de paraître par crainte d'une manifestation dangereuse. Mais 80.000 gardes nationaux se
 dirigèrent vers les Tuileries, chantant la Marseillaise;
@@ -254,7 +254,7 @@ Henri Heine. — Lutèce, page 127. LA
 
 me: Gaston Raphaël
 
-indirectement intéressé au conflit oriental. Ils ignoraient les négociations de Londres. Ils n'avaient pas
+[p. 12] indirectement intéressé au conflit oriental. Ils ignoraient les négociations de Londres. Ils n'avaient pas
 0 l'intention d'humilier la France. Et voici que la France
 prétendait venger sur eux un affront fait par l'Angleterre? Et l'on venait leur enlever le Rhin parce que le
 pacha d'Égypte s'était révolté contre son suzerain?
@@ -282,7 +282,7 @@ l'immoralité. Il faut qu'elle soit anéantie; sans cela il n'y
 4 aurait plus de Dieu au ciel. » (1) On demanda de nou-
 (1) Cité par E. Denis dans: l'Allemagne de 1810 à 1852, page
 
-veau l'annexion de l'Alsace et de la Lorraine à l'Allemagne. En 1815 les gouvernants avaient laissé échapper
+[p. 13] veau l'annexion de l'Alsace et de la Lorraine à l'Allemagne. En 1815 les gouvernants avaient laissé échapper
 le renard, disait-on. Il s'agissait de ne plus le lâcher à
 si bon compte. Le major Helmuth von Moltke publia
 une brochure sur la frontière occidentale allemande.
@@ -311,7 +311,7 @@ beaucoup moins efficace que ne l'imaginaient les révoon alla dans certaines vil
 Cité par Treitschke dans: Geschichte Deutschlands XIX.
 2) Protocole secret du 14 août 1840. Treitschke, tome page
 
-de. rube, Mannheim, Heidelberg jusqu'à ouvrir des souscriptions en faveur des victimes des inondations du
+[p. 14] de. rube, Mannheim, Heidelberg jusqu'à ouvrir des souscriptions en faveur des victimes des inondations du
 Rhône à Lyon.
 AR:: Mais les concessions s'arrêtaient là. Les Allemands
 4 désiraient la paix sans doute. Mais malheur à la
@@ -340,7 +340,7 @@ La question s'élevait pour eux. Il y allait plus que de
 1. la possession d'une province enviée. Il y allait de
 4 l'unité future de l'Allemagne. Les menaces françaises
 
-unirent presque tous les Allemands dans un enthousiasme national.
+[p. 15] unirent presque tous les Allemands dans un enthousiasme national.
 
 En ce sens l'émotion allemande était générale et sin-!!
 cère. Aussi fut-il donné à un Allemand inconnu de
@@ -367,7 +367,7 @@ inoffensif, modeste, que tous ceux qui le connaissaient
 de près estimaient et aimaient. » à
 « Vers la fin du mois d'août 1840 Becker se rendit À
 
-selon sa coutume de Hünshoven à Geilenkirchen, pour
+[p. 16] selon sa coutume de Hünshoven à Geilenkirchen, pour
 boire un verre de bière à l'auberge de Conrad Hinz en
 compagnie d'amis. Il y trouva les journaux dernièrement arrivés, qui fournirent à la réunion l'occasion de
 discuter les événements politiques. Le thème universel
@@ -406,7 +406,7 @@ Texte du recueil des poésies de Becker. — Gedichte von
 Nicolaus Becker. Kôln, 1841. Ce texte ne diffère guère du texte primitif. Cependant strophe 2, vers 4: seine Woge (dans ses flots)
 au lieu de an seine Woge (le long de ses flots). Strophe 4, vers
 
-On peut le traduire ainsi:
+[p. 18] On peut le traduire ainsi:
 
 Ils ne l'auront pas, —
 mo: Le libre Rhin allemand, —
@@ -449,7 +449,7 @@ de die Flosse (la nageoïire).
 françaises.
 RON Te
 
-Ils ne l'auront pas,
+[p. 19] Ils ne l'auront pas,
 Le libre Rhin allemand,
 Jusqu'à ce que ses flots aient enseveli
 Les ossements du dernier homme.
@@ -483,7 +483,7 @@ tout cœur: Et si finalement il pouvait me procurer une place, ce;
 serait la meilleure chose; car nous en avons vraiment besoin... »
 19,
 
-terminât ses études de droit. Le roi lui promettait une
+[p. 20] terminât ses études de droit. Le roi lui promettait une
 belle carrière dans la magistrature. Becker préféra le
 présent et pria Sa Majesté de lui accorder une simple
 ï place de greffier. Le premier janvier 1841 il est nommé
@@ -515,7 +515,7 @@ Pour le moins et pour le mieux on l'oublia. À sa mort la
 ï M. Jules Janin, feuilletoniste des Débats, qui voyageait
 ï (1) Se trouve maintenant au musée de Bonn (Louis Waeles).
 
-alors en Allemagne. (1) Le 25 août 1845 ce journal À
+[p. 21] alors en Allemagne. (1) Le 25 août 1845 ce journal À
 publiait: « Naturellement l'heureux poète aura pensé?
 que cette coupe était faite pour être remplie, remplie il
 s'est fait un devoir de la vider, et ainsi à force de remplir cette coupe vide et de vider sa coupe pleine
@@ -546,7 +546,7 @@ directeur de l'Opéra de Cologne. Sa composition fut l'une des premières et des
 
 Dee : Gaston Raphaël LME
 
-"0 bornées considèrent comme une simple poésie, mais
+"0 [p. 22] bornées considèrent comme une simple poésie, mais
 42 que les gens raisonnables tiennent pour une manifestaEn:. tion patriotique, est déjà devenu véritablement chant
 national. Les soldats le chantent comme chanson de
 marche. » (1) « Même à Berlin le Rheinlied fut accueilli
@@ -564,7 +564,7 @@ de ces compositions ne réussit à effacer les autres.
 Engels (Hubert).
 Res Klein (Joseph). Rain.
 
-Chaque ville chantaït le Rheinlied sur un air différent.
+[p. 23] Chaque ville chantaït le Rheinlied sur un air différent.
 Un inconnu se plaignait dans un distique: « A peine le:
 poète a-t-il vaincu l'avidité française par l'union, que
 lessaim des musiciens nous met de nouveau
@@ -598,7 +598,7 @@ A nos filles riches d'appas,
 Adresseront leur noble hommage; an
 ,
 
-START Tant que l'on verra le poisson. AGE
+START [p. 24] Tant que l'on verra le poisson. AGE
 ÉTAPE LITE re] Jouer dans ses eaux fugitives,
 HRNENNNESS Tant qu'on entendra la chanson Der;
 Réveiller l'écho de nos rives. a
@@ -663,7 +663,7 @@ Que ce soit entre nous un combat à mort. —
 DE ps: Toute l'Allemagne en France!... —
 (1) Cité par Louis Waeles, page
 
-Sur la table du prince de Prusse, le futur empereur A.
+[p. 27] Sur la table du prince de Prusse, le futur empereur A.
 Guillaume premier, on trouva une poésie manuscrite.
 Elle lui fut attribuée. semble que ce ne soit pas avec SE
 fondement. Le prince s'est sans doute contenté de copier
@@ -695,7 +695,7 @@ Dans tes devoirs d'enfant; —
 
 RSS AS "Gaston Raphaël
 
-LLC À qu'un jour tes enfants, — tes
+[p. 28] LLC À qu'un jour tes enfants, — tes
 {53 Et fêter les vainqueurs
 De leurs pères! —
 Ainsi nous voulons l'avoir —
@@ -728,7 +728,7 @@ Où un tel vin jette encore des flammes, —
 Jamais de toute éternité,
 Jamais nous ne nous laisserons chasser. —
 
-Trinquons! Trinquons! Le Rhin, —. LA
+[p. 29] Trinquons! Trinquons! Le Rhin, —. LA
 Quand ce ne serait que pour son vin, —
 Le Rhin doit rester allemand... — à
 Il n'est pas digne du sang de ses grappes, —
@@ -800,7 +800,7 @@ Que l'Allemagne n'est riche en sang héroïque! »
 Chère patrie, tu peux être tranquille: — de
 Ferme et fidèle veille la garde au Rhin. —
 
-nan._ « Aussi longtemps qu'une gouttelette de sang coulera encore
+nan._ [p. 32] « Aussi longtemps qu'une gouttelette de sang coulera encore
 
 MA Qu'un poing brandira l'épée, — [ardente, —
 
@@ -854,7 +854,7 @@ No) Il fait dire au Dieu du Rhin:
 
 “it rence. Par un habile aménagement du fleuve ce dernier semblait
 
-Mais plus lourdement sur l'estomac me pèsent
+[p. 33] Mais plus lourdement sur l'estomac me pèsent
 Les vers de Nicolas Becker.
 Il m'a chanté comme si j'étais encore
 La vierge très chaste,
@@ -889,7 +889,7 @@ immergèrent toutes les pierres dans le Rhin. L'entrée du port de
 Biberich fut obstruée. Telles étaient l'anarchie et la jalousie dans
 les affaires intérieures de l'Allemagne même en 1841.
 
-de parler aujourd'hui du libre Rhin allemand. (1)
+[p. 34] de parler aujourd'hui du libre Rhin allemand. (1)
 « Soyez d'abord vous-mêmes libres et allemands. »
 
 Re. Accordez, dit-il aux princes, la liberté de La presse. Le
@@ -921,7 +921,7 @@ Qu'ils ne le croient, les mangeurs de Français. —
 « Ne me nommez ni « allemand » ni « libre »
 (2) Souligné dans le texte,
 
-Sont-ils donc faits d'une toute autre matière — À ‘al
+[p. 35] Sont-ils donc faits d'une toute autre matière — À ‘al
 Les gens là-bas, sur la gauche de notre Rhin, — À
 Pour les regarder en badauds d'un œil étonné —
 Et crier un Halloh menaçant contre eux, — te
@@ -952,7 +952,7 @@ aux prises avec les difficultés. » Il disait confidentiellement à M. de Saint
 Lieder der Gegenwart (chansons actuelles). Elle fut sans doute
 inspirée par la réponse de Lamartine. *.
 
-: « Pour votre gouverne particulière il faut que vous
+: [p. 36] « Pour votre gouverne particulière il faut que vous
 
 no. sachiez que je ne me laisserai pas emporter trop loin
 
@@ -1005,7 +1005,7 @@ de Guizot, tome page
 
 36400
 
-cause les équipées révolutionnaires ou les désastres de
+[p. 37] cause les équipées révolutionnaires ou les désastres de
 Bourgeois et royalistes se souciaient surtout fort peu
 de réveiller l'esprit révolutionräire. Il apparaissait de
 plus en plus que la guerre projetée devait être révolutionnaire. Elle menaçait sérieusement d'emporter la
@@ -1033,7 +1033,7 @@ dès le mois d'octobre 1840 la crise était virtuellement
 résolue.
 Lettre de M. de Rémusat à un ami, 17 octobre 1840.
 
-Aussi les polémiques prirent-elles un caractère nouveau. À la Chambre, on parlait encore de l'honneur
+[p. 38] Aussi les polémiques prirent-elles un caractère nouveau. À la Chambre, on parlait encore de l'honneur
 national, de la sécurité nationale. Mais le débat rele-
 Ù vait, dans le fond, de la politique intérieure. On était
 « partisan de la guerre à tout prix » ou Gpartisan de la
@@ -1062,7 +1062,7 @@ prêta à ces terrassiers un chant des braves où ils chantaient: « Non, ils ne
 destinait à devenir la Marseillaise de la monarchie de Juillet.
 (2 Chronique de la Revue des Deux Mondes du 15 juin 1841.
 
-vin! vin! vin! Les fortifications nous appellent, ma
+[p. 39] vin! vin! vin! Les fortifications nous appellent, ma
 truelle frémit d'impatience; en route et répétons toujours: Heug! Heug! Heug! le cri des braves! » (x) Il
 semblait bien que tout se terminerait par des « chan- “4
 
@@ -1093,7 +1093,7 @@ Lamartine, tome page 534. » (3) Discours sur La question d'Orient du 11 janvier
 
 La France parlementaire (discours et écrits politiques de Lamar- PRET.
 
-toute l'Europe. (1) IL vote contre le projet de fortifica-
+[p. 40] toute l'Europe. (1) IL vote contre le projet de fortifica-
 à tions pour Paris. Il prévoit le danger de l'apothéose de
 : Napoléon. « Je ne suis pas de cette religion napoléonienne, de ce culte de la force que l'on veut depuis
 quelque temps substituer dans l'esprit de la nation à la
@@ -1118,7 +1118,7 @@ exprimé son horreur de la guerre. Il dit dans,la Lettre-Préface: « IL
 s'agit de savoir... si on effacera peu à peu du code des nations ce
 meurtre en masse qu'on appelle la guerre; si les hommes se gouverneront enfin comme des familles, au lieu de se parquer comme
 des troupeaux. » (Premier décembre 1838). Cf. certaines poésies
-Utopie (août 1837) et surtout une poésie qui fut une déclaration politique: Toast porté dans un banquet national des Gallois et des Brenationalisme et l'immense intérêt du genre humain,
+Utopie (août 1837) et surtout une poésie qui fut une déclaration politique: Toast porté dans un banquet national des Gallois et des [p. 41] Brenationalisme et l'immense intérêt du genre humain,
 je dirais, comme Barnave: « Périsse ma nation pourvu
 que l'humanité triomphe! » (1) Au-dessus des intérêts
 matériels, en effet, il importe de considérer les idées et
@@ -1148,7 +1148,7 @@ Journal de Saône-et-Loire, 29 août 1840. Ulbach, II,
 Société française d''émancipation de l'esclavage aux délégués des va
 sociétés anglaise et américaine. Ulbach, II, 312-313.
 
-était peut-être le seul à connaître la Turquie et l'Orient.
+[p. 42] était peut-être le seul à connaître la Turquie et l'Orient.
 je En 1832 et 1833 il avait parcouru ces contrées. A
 
 ES son retour il publia en deux volumes le récit de son
@@ -1197,7 +1197,7 @@ ministère, dans le Journal de Saône-et-Loire (28 août 1840 et jours
 suivants) qui parurent en brochure avec une préface datée du 24septembre 1840.: À
 (2) Discours du 8 janvier 1844. Ulbach,
 
-chise la répartition des domaines turcs. « Vous partagerez en enfants prédestinés de la Providence le vaste
+[p. 43] chise la répartition des domaines turcs. « Vous partagerez en enfants prédestinés de la Providence le vaste
 et magnifique héritage que la mort naturelle de l'empire d'Orient ouvre pour les nations européennes; vous
 asseoirez les nations rivales de l'Occident sur des
 bases plus larges, plus naturelles et par là même plus
@@ -1223,7 +1223,7 @@ par lui-même. À. Lemerre, Paris, 1892, pages 340-341.
 avait dédié à Lamartine.
 
 La Marseillaise de la Paix
-Le poète allemand Becker vient de publier et de dédier
+[p. 44] Le poète allemand Becker vient de publier et de dédier
 (ne national qui a eu cet hiver un si grand retentissement sur
 les bords du Rhin, et qu'on a appelé la Marseillaise de
 (EL l'Allemagne. « Non! les Français ne l'auront pas le libre
@@ -1265,7 +1265,7 @@ argent qu'il eût jamais touché d'un journal ou d'une revue ». Lettre
 
 à madame de Girardin du 5 juin 1841. Correspondance, tome à
 
-« ne l'auront pas, le libre Rhin allemand, quoiqu'ilsle
+[p. 45] « ne l'auront pas, le libre Rhin allemand, quoiqu'ilsle
 demandent dans leurs cris comme des corbeaux avides! »
 « Aussi longtemps qu'il roulera paisible, portant sa robe
 verte, aussi longtemps qu'une rame frappera ses flots. » ete
@@ -1283,7 +1283,7 @@ ses vagues. »
 
 la Marseillaise de la Paix
 
-Roule, libre et superbe entre tes larges rives,
+[p. 49] Roule, libre et superbe entre tes larges rives,
 Rhin! Nil de l'Occident! coupe des nations!
 Et des peuples assis qui boivent tes eaux vives;
 Emporte les défis et les ambitions! à
@@ -1302,7 +1302,7 @@ Qui froncent tes rochers, comme un dernier nuage A.
 Fronce encor les sourcils sur un visage en paix.
 
 : Alphonse de Lamartine
-Ces navires vivans dont la vapeur est l'âme
+[p. 50] Ces navires vivans dont la vapeur est l'âme
 Déploîront sur ton cours la crinière du feu;
 L'écume à coups pressés jaillira sous la rame,
 La fumée en courant lèchera ton ciel bleu.
@@ -1329,7 +1329,7 @@ Fleuve d'Arminius, du Gaulois, du Germain!
 Charlemagne et César, campés sur tes collines,
 T'ont sans t'épuiser dans le creux de leur main!
 
-Et pourquoi nous haïr et mettre entre les races
+[p. 51] Et pourquoi nous haïr et mettre entre les races
 Ces bornes ou ces eaux qu'abhorre l'œil de Dieu?
 De frontières au ciel voyons-nous quelques traces?
 Sa voûte a-t-elle un mur, une borne, un milieu?
@@ -1357,7 +1357,7 @@ Et que leur vieux courroux, dans le lit que tu traces,
 Fonde au soleil du siècle, avec l'eau du glacier!
 
 Alphonse de Lamartine
-Vivent les nobles fils de la grave Allemagne!
+[p. 52] Vivent les nobles fils de la grave Allemagne!
 é. Le sang-froid de leurs fronts couvre un foyer ardent;
 : Chevaliers tombés rois des mains de Charlemagne,
 Leurs chefs sont les Nestors des conseils d'Occident!
@@ -1441,7 +1441,7 @@ de disparaît dans la profondeur ».;
 Dans les éditions de Lamartine, la Marseillaise de la
 Paix figure parmi les Épiîtres et Poésies diverses.
 
-Cette Marseillaise de la Paix fut mal reçue. Assurément il se trouva des esprits assez ouverts ou assez à
+[p. 56] Cette Marseillaise de la Paix fut mal reçue. Assurément il se trouva des esprits assez ouverts ou assez à
 simples pour l'admirer. Des ouvriers la publièrent dans
 à une brochure distribuée gratuitement. (1) En Alle- à
 ê magne elle fut traduite par Gubitz, par Spieker, et fort
@@ -1468,7 +1468,7 @@ autre âge, la Marseillaise avec son refrain d'anathème contre le
 (2) Gazette de Cologne, du 22 juin 1841. Se trouve dans Ferdinand À
 (3) Septembre 1841. Edgar Quinet, Lettres à sa mère, tome II,
 
-Gazette de Cologne en disait: « A côté de la petite:
+[p. 57] Gazette de Cologne en disait: « A côté de la petite:
 poésie de Becker, elle a l'apparence d'une dame de la )
 côté d'une petite paysanne simple et saine. » (1) En
 France on fut plus violent. Le comte Le Noble Aubert;
@@ -1500,7 +1500,7 @@ Pendant plusieurs jours le Charivari s'acharna sur A
 Noble Aubert du Bayet, chez Delaunay, Paris. En vers, 0 france 30. De,
 Juin 1841. Préface. Nous donnons cette pièce, page 67. “1
 
-Lamartine, qu'il surnommait M. de Latartine. Il impri
+[p. 58] Lamartine, qu'il surnommait M. de Latartine. Il impri
 mait le 4 juin: « Il y a par l'Allemagne un certain
 à M. Becker qui a éprouvé le besoin de déclarer que
 : 1 nous n'aurions pas le Rhin tant que les rocs, etc. Ce
@@ -1532,7 +1532,7 @@ philosophique. » ;
 Le 5 juin Le Charivari publiait une parodie de la
 Marseillaise de la Paix.
 
-Le sieur Becker, poète et sujet allemand, ne
+[p. 59] Le sieur Becker, poète et sujet allemand, ne
 Ayant eu la bonté de m'envoyer un livre
 Où la France est traitée assez peu décemment;
 (Becker a du talent mais on dit qu'il s'enivre)
@@ -1573,7 +1573,7 @@ Les Allemands font remarquer avec stupéfaction que le Rhin
 ne se jette pas dans la mer Baltique et que les Hollandais ne s'engraissent pas exclusivement de harengs.:
 
 ne Gaston Raphaël ON
-Soit vers les bords français, ou le sol helvétique
+[p. 60] Soit vers les bords français, ou le sol helvétique
 Que ton flot s'émerveille au murmure exotique
 CARO De mille jargons différents!:
 “4 Roule, sans te gêner, à travers les décombres,
@@ -1609,7 +1609,7 @@ Laisses-y boire aussi le Germain et le Franc.
 La place, par hasard, au soleil manque-t-elle?:
 Je ne crois pas. Amis, là-bas est l'Orient,
 
-Ce vieux géant tenu par des nains en tutelle,
+[p. 61] Ce vieux géant tenu par des nains en tutelle,
 Ce jardin de la terre, à l'aspect si friand.
 L'Orient est pour moi le rêve de Tantale; LES
 Je veux au coq gaulois en donner une part,
@@ -1640,7 +1640,7 @@ Gardant pour ta couvée à peine un grain de mil,
 Des roseaux paternels tu cèdes l'héritage; à
 à Et sur l'aile de l'hymne agrandi dans l'orage,
 
-1 8 Ah! qu'ils vont triompher de ta blanche élégie!
+1 8 [p. 62] Ah! qu'ils vont triompher de ta blanche élégie!
 Que l'écho de Leipsig rira de notre peur!
 748 1 Déjà l'or de ton chant transformé par l'orgie,
 Dans l'air m'est renvoyé comme une balle au cœur.
@@ -1676,7 +1676,7 @@ Quand vit-on reculer le sanglant Sagittaire,
 Ou fuir les deux Gémeaux, s'inclinant jusqu'à terre, En
 Dans la cité du Scorpion?
 
-L'humanité n'est pas la feuille vagabonde, Ne:
+[p. 63] L'humanité n'est pas la feuille vagabonde, Ne:
 Sans pays, sans racine, enfant de l'aquilon.
 C'est le fleuve enfermé dans le lit qu'il féconde,
 Parent, époux des cieux mélés à son limon. 5210
@@ -1715,7 +1715,7 @@ Orphée a-t-il enfin marié sur la grève
 L'aigle blanc et le léopard? +4
 
 Gaston Raphaël ( ne
-Le Rhin sous ta nacelle endort-il son murmure?
+[p. 64] Le Rhin sous ta nacelle endort-il son murmure?
 Que le Franc puisse y boire en face du Germain.
 L'haleine du glacier rouillant leur double armure,
 Deux races aussitôt se donneront la main.
@@ -1751,7 +1751,7 @@ Fais-nous rentrer, joyeux, dans l'ancien héritage;
 à Et le glaive épousant les lyres au rivage, #4
 Allons revoir notre Jourdain. A
 
-On ne se contenta point de répondre à Lamartine.
+[p. 65] On ne se contenta point de répondre à Lamartine.
 On fit de vives ripostes au Rheinlied. On atteignait
 d'un coup Becker et Lamartine.
 Le Charivari publia la sienne le 11 juin: SE
@@ -1782,7 +1782,7 @@ valu une pièce de vers de Lamartine, la Marseillaise de
 l''Ennui, parce que de tous côtés les poètes taillent leur RE.
 plume, parce que nous allons avoir une foule de Marseillaises en réponse à ta ballade de professeur. à De
 
-Car tu dois être professeur dans quelque gymnase,
+[p. 66] Car tu dois être professeur dans quelque gymnase,
 À Becker, ou docteur en théologie. Pour récompenser ton
 MUR patriotisme de rhétorique, le roi de Bavière te nommera
 ;. À assesseur de police ou censeur, et franchement tu ne Vauras,
@@ -1815,7 +1815,7 @@ Le jour où nous l'entonnerons, ce jour-là nous aurons,
 votre Rhin, votre Rhin allemand!
 : Le comte Le Noble Aubert du Bayet, capitaine de Es
 
-l'Empire, fit paraître en une plaquette sa réponse à
+[p. 67] l'Empire, fit paraître en une plaquette sa réponse à
 Becker.
 
 Le Rhin français LU
@@ -1851,7 +1851,7 @@ Que n'ai-je, hélas! le talent merveilleux du poëte dont je déplore
 la désertion au drapeau, ou que ne puis-je l'animer de cet amour Le
 de la patrie qui fait ma force et soutient mon courage! »
 
-A votre vin de feu demandez le courage; À
+[p. 68] A votre vin de feu demandez le courage; À
 The Mais qu'un cri de combat vole de rang en rang, “te
 NE Et nous abreuverons des flots de votre sang
 
@@ -1897,7 +1897,7 @@ blique. Ce fut un hasard, semble-t-il, qui provoqua sa
 réponse. Elle s'adressait elle aussi à Lamartine et à
 Becker. Dans la chronique parisienne de la Presse du
 
-juin, le vicomte de Launay (1) raconte ainsi l'origine ni
+[p. 69] juin, le vicomte de Launay (1) raconte ainsi l'origine ni
 de la poésie de Musset: « L'autre soir nous étions plusieurs ouvriers en poésie réunis chez madame de G.[irardin] et nous nous disputions ces vers [Marseillaise:
 de la paix] comme des confrères avides, soit, mais “st
 non pas comme des corbeaux. Et chacun vantait la Font +43
@@ -1997,7 +1997,7 @@ Où tomba-t-il alors ce dernier ossement?
 Nous l'avons eu, votre Rhin allemand. HAS
 Si vous oubliez votre histoire, 1108
 
-MEN L'RNAES Vos jeunes filles sûrement,
+MEN L'RNAES [p. 72] Vos jeunes filles sûrement,
 “HOUITEEE Ont mieux gardé notre mémoire: Le
 FAP Elles nous ont versé votre petit vin blanc. Re:
 S'il est à vous, votre Rhin allemand, ne:
@@ -2035,7 +2035,7 @@ k. durant deux cigares, ou ailleurs? Il semble au moins acquis qu'elle
 fut composée très peu après la lecture de la Marseillaise de la Paiæ
 1 et pour ainsi dire en opposition avec celle-ci.
 
-Dans son numéro du 15 juin 1841, la Revue de Paris
+[p. 73] Dans son numéro du 15 juin 1841, la Revue de Paris
 reproduisit la poésie de Musset. (1) Elle lui donna un
 titre: le Rhin allemand. Elle la fit précéder de ces SE
 lignes: « On sait avec quel enthousiasme a été accueilli ne

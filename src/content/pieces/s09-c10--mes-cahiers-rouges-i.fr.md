@@ -5,7 +5,7 @@ lang: fr
 title: Mes cahiers rouges. I
 author: maxime-vuillaume
 isAvertissement: false
-wordCount: 10777
+wordCount: 18427
 ---
 4 3106
 
@@ -228,7 +228,7 @@ L'expression: descendre au peuple, m'agace. Elle
 chaussant de grandes bottes, pour pénétrer dans les
 égouts. J'aime mieux Blanqui ganté de noir, Flourens
 
-bien mis, et le père Delescluze prenant un bain avant.
+[p. 14] bien mis, et le père Delescluze prenant un bain avant.
 d'aller mourir, en redingote, chapeau de soie et bottines;
 vernies, ;
 Son verbe encanaillé prête aux vitupères du soi-;
@@ -258,7 +258,7 @@ ce parler de la Râpée, une tactique habile, un adroïit
 alléchement pour le populaire, une mise à sa portée des
 thèses gouvernementales et des propositions abstraites
 
-de la politique. Vous trouverez par delà un idiome
+[p. 15] de la politique. Vous trouverez par delà un idiome
 ! poussé de ton, nourri, vigoureux, rabelaisien, aidé à
 tous moments de termes comiques ou grossiers venant
 à bien, un timbre juste, un esprit de saillies remar- À
@@ -286,7 +286,7 @@ Je souscris, cela va de soi, au jugement des Goncourt, mais ne vous hâtez pas d
 contradiction avec moi-même,
 L'apologiste des Hébertistes, Gustave Tridon, de
 
-son côté, fort bien répondu aux détracteurs de son
+[p. 16] son côté, fort bien répondu aux détracteurs de son
 héros : «
 
 Que voulez-vous? Il avait vendu des contremarques
@@ -320,7 +320,7 @@ lamnistie, alla, peu de temps après, en Russie, explorer
 
 (1) Liberté (de Bruxelles), 25 mai au 29 juin 1875.
 
-le bassin houiller du Donetz, pour une Société de dynamite, et, rentré définitivement à Paris, en 1887, devint
+[p. 17] le bassin houiller du Donetz, pour une Société de dynamite, et, rentré définitivement à Paris, en 1887, devint
 le secrétaire de rédaction de Clemenceau, à La
 Justice.
 
@@ -353,7 +353,7 @@ celles d'un jeune fils de famille, frais émoulu, comme
 De Maxime Vuillaume, en outre, une brochure L'horloge et
 les cloches de la Bastille, Tours, 1896.
 
-vous l'étiez alors, de VÉcole des Mines et des revendications mâchées à la brasserie et dans les âcres salles
+[p. 18] vous l'étiez alors, de VÉcole des Mines et des revendications mâchées à la brasserie et dans les âcres salles
 VIRE de rédaction. »
 Je ne le persuadais pas. Il m'objectait: « Croyez-vous,
 en vérité, que ce Mémorial intéresserait beaucoup la
@@ -380,7 +380,7 @@ mettre sous la dent. »
 J'ai triomphé heureusement de cette résistance. On
 trouvera encore, sans doute, en quelques endroits des
 
-récits de Vuillaume, la fâcheuse initiale suivie de points,
+[p. 19] récits de Vuillaume, la fâcheuse initiale suivie de points,
 désignant un personnage auquel l'auteur croit devoir
 faire la charité de l'anonymat, mais ce scrupule est
 insuffisant pour imprimer un caractère provisoire à des
@@ -408,7 +408,7 @@ de l'ordre, meute excitée, chasse aux alentours.
 La pêche à la ligne semble être, de toutes les oceupations, celle qui permet le mieux à l'amateur de
 s'isoler.
 
-Dans les papiers d'elle que je possède, une femme de
+[p. 20] Dans les papiers d'elle que je possède, une femme de
 lettres et d'action que Vuillaume a bien connue et qui
 partagea volontairement le sort des proscrits, André
 raconte ceci :
@@ -444,7 +444,7 @@ bien des-choses. Mais que l'on ne s'y fie pas... L'ironie
 est encore un déguisement du Père Duchêne assagi, et
 j'aime mieux ce masque-là que l'autre. A chaque ligne
 
-de ces Cahiers de la Commune perce non pas le regret,
+[p. 21] de ces Cahiers de la Commune perce non pas le regret,
 mais la fierté d'en avoir été. Ce n'est point, évidemment,
 pour exhorter ceux qui le liront à ne pas faire comme
 lui, que Vuillaume écrit. Il ne dit pas qu'il fut héroïque,
@@ -482,7 +482,7 @@ Et, montrant sa vareuse trouée et souillée:
 — C'est pourtant pas que j'aie peur, allez... Mais.
 
 une journée
-nous sommes foutus. Plus de chefs. La mère et les
+[p. 32] nous sommes foutus. Plus de chefs. La mère et les
 petits pleurent à la maison. J'en ai assez, je vous
 dis.
 
@@ -519,7 +519,7 @@ Faneau, qui, avec son confrère L. de Franco, était à la tête de
 VPambulance établie au séminaire de Saint-Sulpice, avait été passé
 par les armes, avec quatre-vingts fédérés blessés.
 
-reliure d'un livre de la bibliothèque. IL m'a semblé que
+[p. 33] reliure d'un livre de la bibliothèque. IL m'a semblé que
 cela venait du clocher de léglise Saint-Jacques.
 Méfiez-vous, en ces jours de lutte, des clochers.
 
@@ -555,7 +555,7 @@ ornée d'un brassard tricolore, brandit un fusil dont il
 écrase la crosse sur le tas.
 
 une journée
-— Encore un! clame-t-il d'une voix furieuse, qui arrive jusqu'à nous.
+[p. 34] — Encore un! clame-t-il d'une voix furieuse, qui arrive jusqu'à nous.
 Tout autour, des uniformes, des képis, des ceinturons, jetés au hasard sur la chaussée.
 Adossés à la grille, deux officiers de gardes nationaux
 de l'ordre. Képi bleu à large bande blanche, revolver
@@ -580,7 +580,7 @@ la Commune, sorte de coupe-file que l'on ne donnait
 major de la place Vendôme, page 284 de l'album l'/noasion, le Siège,
 la Commune, par Armand Dayot.
 
-qu'à bon escient. Elle indique mes nom et prénoms,
+[p. 35] qu'à bon escient. Elle indique mes nom et prénoms,
 ma profession, hélas! Cela suflit largement pour me
 faire coller au mur sans examen. Elle m'a été donnée
 par l'ami Tridon, (r) qui l'a signée.
@@ -607,7 +607,7 @@ insurgé.…
 Tridon A à membre de la Commune (5° arrondissement). Auteur des Hébertistes. Né à Dijon en 1841, député (démissionnaire) à l'Assemblée de Bordeaux. Mort à Bruxelles (1891).
 
 1 une journee
-pavés maudits —
+[p. 36] pavés maudits —
 Nous remontons au quartier, hein? dis-je à l'ami
 qui m'accompagne.
 Au tournant de la rue Lacépède, nous jetons un regard à l'intérieur de la Pitié dont le portail est grand
@@ -639,7 +639,7 @@ Il faut prendre son pavé, le jeter dans le fossé plein
 d'armes et d'uniformes.
 — Faut-il aussi que je prenne le mien! dit subitement
 
-près de moi, avec un gros rire, un homme en bourgeois,
+[p. 37] près de moi, avec un gros rire, un homme en bourgeois,
 brassardé, lui aussi, aux trois couleurs.
 Avant de continuer sa route, le policier — car.je le
 saurai bientôt, ces hommes à redingote noire et à brassard tricolore sont les pourvoyeurs des cours martiales
@@ -668,7 +668,7 @@ Delescluze (Charles). Membre de la Commune (19° arrondissement). Délégué à 
 à l'Assemblée de Bordeaux.
 
 ù une journée
-couvre devant moi, une demi-douzaine de cadavres,
+[p. 38] couvre devant moi, une demi-douzaine de cadavres,
 dont l'un, replié sur lui-même, montre sa tête affreusement ouverte, sanglante et vidée.
 Horrible et inoubliable vision!
 
@@ -707,7 +707,7 @@ Au coin de la rue Racine et de la rue de l'École-de- à
 Médecine, les deux barricades qui défendaient l'entrée
 du boulevard Saint-Michel, sont éventrées. Au fond du
 
-fossé une mitrailleuse a roulé, écrasant un cheval blanc
+[p. 39] fossé une mitrailleuse a roulé, écrasant un cheval blanc
 blessé, dont on voit l'échine sanglante. Sous cette ruine,
 le cadavre d'un fédéré de taille géante, la face aplatie
 sous la roue de laffüt.
@@ -739,7 +739,7 @@ Je me sens saisir le bras. C'est un ami, Henri Bellenger, rédacteur au Cri du P
 (1) Vallés (Jules). Membre de la Commune (5° arrondissement),
 
 . une Journée
-Je lui conte rapidement ce que j'ai fait depuis notre
+[p. 40] Je lui conte rapidement ce que j'ai fait depuis notre
 dernière rencontre, la veille, à la mairie du Panthéon:
 la nuit passée rue Cuvier, le terrible réveil, la fuite à
 travers les cadavres et les barricades.
@@ -778,7 +778,7 @@ la prise de la rue Saint-Séverin, les fédérés, réfugiés dans l'église, on
 au carrefour. En passant rue Saint-Jacques j'ai vu
 dans un angle deux femmes fusillées, dont l'une avait
 
-encore, fichée dans sa chevelure brune, une cocarde
+[p. 41] encore, fichée dans sa chevelure brune, une cocarde
 rouge.
 
 Et, baïssant la voix:
@@ -819,7 +819,7 @@ démissionnaire après son élection). Auteur des Propos de Labiénus
 (1865). Né à Chartres (1820). Mort à Paris (1896).
 
 une journée
-A peine avons-nous dépassé la porte du Petit Luxembourg, aujourd'hui l'hôtel de la présidence du Sénat,
+[p. 42] A peine avons-nous dépassé la porte du Petit Luxembourg, aujourd'hui l'hôtel de la présidence du Sénat,
 que nous entendons sonner sur le trottoir un double
 pas. En même temps, une main s'abattait sur chacun
 de nous:
@@ -831,7 +831,7 @@ Et deux hommes de police, porteurs du brassard tricolore, nous poussaient dans l
 de prisonniers.
 Nous étions à la Cour martiale.
 
-Citoyen !
+[p. 43] Citoyen !
 
 La cour du Sénat — la petite cour qui s'ouvre sur la
 rue de Vaugirard, et non la grande cour d'honneur qui
@@ -854,7 +854,7 @@ ma prunelle. Je me retourne. Mais, brusquement, je me
 sens pousser par l'épaule, d'une main solide et pesante,
 
 une journée
-certainement cette même main qui m'a empoigné ilya
+[p. 44] certainement cette même main qui m'a empoigné ilya
 deux minutes. —
 Allons, allons! Qu'on ne traîne pas...
 Nous sommes tous deux dans une petite salle obscure,
@@ -880,7 +880,7 @@ noirs de caniche. L'autre, blond, est plus dur de visage,
 avec une moustache en croc, qui le fait ressembler à un
 gendarme déguisé.
 
-Ce gendarme, je ne lui parlerai jamais. Mais l'autre?
+[p. 45] Ce gendarme, je ne lui parlerai jamais. Mais l'autre?
 Si j'essayais? Précisément, il s'approche. C'est lui qui
 prend la parole
 — Qu'est-ce que vous avez là, au bras?
@@ -913,7 +913,7 @@ Mais, citoyen, dis-je doucement, l'Intern…
 — Citoyen! citoyen! Ah! nom de Dieu! ça, c'est Luxembourg.
 
 une journée
-core plus fort. Ne m'appelle pas citoyen... ou je te fous
+[p. 46] core plus fort. Ne m'appelle pas citoyen... ou je te fous
 ma botte dans le cul.
 Et d'une formidable poussée de sa large patte, le bon
 caniche de tout à l'heure, subitement enragé, m'assied
@@ -943,7 +943,7 @@ simples syllabes.
 Comment sortir de 2...
 Il est à peu près dix heures. Je n'ai rien pris depuis
 
-la veille. Voici quatre grandes heures que je cours les:
+[p. 47] la veille. Voici quatre grandes heures que je cours les:
 rues. Et avec quelles émotions! Je revois un instant
 : devant moi le cadavre du fédéré de la barricade de la
 rue Racine, et, alignés, les cadavres insultés de la place
@@ -986,7 +986,7 @@ la queue
 A la cour martiale du Luxembourg, c'était la mort,
 
 une journée on
-ma montre
+[p. 48] ma montre
 Je ne puis encore prévoir la sentence. Tout ce que je
 puis faire, c'est de bâtir dans ma cervelle un plan de
 sauvetage. Ai-je sur moi quelque chose qui puisse me
@@ -1014,7 +1014,7 @@ Mais, je suis pris entre mes deux gendarmes, prison-
 ; nier, réduit à limmobilité. Allez donc mettre la main à
 la poche, tirer cette montre? Et où la jeter? On la ramasserait. On lirait l'inscription dénonciairice.
 
-Et cependant, j'étire lentement mon bras, je le glisse
+[p. 49] Et cependant, j'étire lentement mon bras, je le glisse
 jusqu'à ma poche, je saisis la montre, que je serre
 dans ma main, je passe le bras derrière le dos, je
 lallonge jusqu'à la banquette, et, avec un battement
@@ -1048,7 +1048,7 @@ par l'entrée d'un groupe, soldats, policiers, prisonniers,
 qui fit bruyamment irruption dans la salle.
 
 une journée
-Je comptai une demi-douzaine d'infortunés que l'on
+[p. 50] Je comptai une demi-douzaine d'infortunés que l'on
 venait très probablement de rafler dans une perquisition. Je les vois encore devant moi. l'un, un grand
 diable, avait un pantalon de garde national. Il était en
 
@@ -1083,7 +1083,7 @@ au mince profil, au nez busqué, à la chevelure longue
 
 Le titre exact du livre est: Le Socialisme d'hier et celui d'aujourd'hui, par Th. N. Besnard. Paris, Guillaumin. 1870.
 
-et bouclée, grisonnante. Ses yeux brillaient, enfoncés
+[p. 51] et bouclée, grisonnante. Ses yeux brillaient, enfoncés
 sous larcade saillante. Une large croix de la Légion
 d'honneur épinglée à la soutane.
 
@@ -1119,7 +1119,7 @@ La petite salle retomba dans le silence, coupé et
 par les éclats de rires et les jurons des hommes de
 police. De temps à autre, un prisonnier arrivait, et
 s'asseyait, à la file, sur une des banqueïtes. Des détonations éclataient. Une porte à deux battants s'entr'ouune journée
-vrit. Je prêtai l'oreille. Des appels, des protestations,
+[p. 52] vrit. Je prêtai l'oreille. Des appels, des protestations,
 des sanglots... La porte se referma.
 
 Une des deux femmes qui, depuis une heure, étaient
@@ -1154,7 +1154,7 @@ cheveux gris en brosse, il sangle son ceinturon, et, se
 2° corps de l'armée de Versailles. Ministre de la guerre. Né à Paris
 en 1810. Mort en 1882.
 
-retournant, fait un signe de la main à un groupe qui
+[p. 53] retournant, fait un signe de la main à un groupe qui
 franchit le seuil.
 
 En tête de ce groupe; un officier, qui me semble être
@@ -1194,7 +1194,7 @@ Je vis se diriger, vers la haïe des soldats, deux ou
 trois de mes compagnons. Je les suivis. J'étais à la
 
 une journée
-deuxième étape de cette journée maudite. J'allais être
+[p. 54] deuxième étape de cette journée maudite. J'allais être
 -fixé sur mon sort. Libre ou prisonnier. Je ne songeais
 pas encore, je l'avoue, à la fusillade.
 Le bras appuyé sur leur arme, indifférents, les soldats
@@ -1216,7 +1216,7 @@ Quelques pas encore, et j'allais être en face du tribunal.
 
 III
 
-devant le tribunal,
+[p. 55] devant le tribunal,
 
 — Capitaine, c'est ce que nous avons arrêté ce matin.
 
@@ -1239,7 +1239,7 @@ allongeant sur l'estrade qui supportait la table devant
 laquelle il était assis une paire de bottes à l'écuyère
 
 une journée
-Pendant cinq minutes, le prévôt continua à fouiller
+[p. 56] Pendant cinq minutes, le prévôt continua à fouiller
 dans les paperasses que l'homme aux manchettes de
 lustrine noire mettait sous ses yeux, lui glissant de
 temps à autre, à voix basse, quelques mots à
@@ -1270,7 +1270,7 @@ sorte de brouillard, qui ne me laissait qu'une perception
 confuse des choses. Par-dessus les épaules des soldats,
 je vis dans les coins, contre les murs, d'autres prisonniers qui attendaient, assis à terre. Des femmes, des
 
-enfants. Un de ces enfants, coiffé d'un képi de fédéré.
+[p. 57] enfants. Un de ces enfants, coiffé d'un képi de fédéré.
 Partout, des armes en tas, jetées sur le sol ou appuyées
 dans les encoignures des meubles.
 
@@ -1303,7 +1303,7 @@ voudrais nvassurer que c'est le sabre d'un autre,
 bataillon des Enfants du Père Duchéne. Ce bataillon était caserné à
 la Cité, aujourd'hui la préfecture de police.
 
-un sabre de gendarme ou de cavalier tué pendant la
+[p. 58] un sabre de gendarme ou de cavalier tué pendant la
 bataille. -
 Mais non, c'est bien le sabre du chef de notre bataillon des Enfants du Père Duchéne. C'est bien sa
 coquille dorée, sur laquelle se détache une large et
@@ -1332,7 +1332,7 @@ que je vois encore, dans la cour de la caserne, étalant
 (1) Vermersch (Eugène), l'un des trois rédacteurs du Père Duchéne
 (Vermersch-Humbert-Vuillaume). Auteur des /ncendiaires. à
 
-sur sa poitrine la rangée de médailles attestant ses glorieux services. Samson avait été pris à la Croix-Rouge
+[p. 59] sur sa poitrine la rangée de médailles attestant ses glorieux services. Samson avait été pris à la Croix-Rouge
 et fusillé.
 
 Un soldat du peloton avait dû s'emparer du sabre,
@@ -1369,7 +1369,7 @@ enfants seuls. Je voudrais savoir ce que j'ai fait.
 aux manches de lustrine qui tenait le rôle d'assesseur.
 
 une journée
-Et, feuilletant quelques papiers
+[p. 60] Et, feuilletant quelques papiers
 — Vous vous appelez bien X..… (le nom n'est point
 resté dans ma mémoire) et vous demeurez rue Malebranche!
 — Oui, répondit la femme.
@@ -1397,7 +1397,7 @@ avaient au bras. Ça m'a paru suspect. Et puis, ils m'ont
 semblé tout effrayés quand je les ai abordés.
 — Où les avez-vous pris? demanda le prévôt.
 
-— Là, rue de Vaugirard, en face la grand porte.
+[p. 61] — Là, rue de Vaugirard, en face la grand porte.
 
 — Qu'avez-vous à répondre? continua le prévôt.
 Pourquoi avez-vous ce brassard? à
@@ -1439,7 +1439,7 @@ ceux qui attendent
 Je me retrouvai dans la petite cour du Sénat. Il était!
 environ une heure. Le désordre y était encore plus
 bruyant que lorsque je l'avais traversée pour la preune journée
-mière fois, après notre arrestation. Des soldats débraillés, des officiers en tenue de campagne, des agents à
+[p. 62] mière fois, après notre arrestation. Des soldats débraillés, des officiers en tenue de campagne, des agents à
 brassard, des groupes d'inconnus lamentables, parqués
 ça et là, et dont on entrevoyait les faces hâves derrière
 les faisceaux des fusils.
@@ -1477,3 +1477,535 @@ moi... Serais-je reconnu. Mais non...
 Au même moment, je voyais arriver mon ami A... qui
 avait été jugé après moi. Le groupe s'ouvrit. A. entra
 et vint se mettre à mes côtés.
+
+[p. 63] — Allons ! Allons ! cria im agent. Faites un peu de place. Faut bien que tout le monde se case !
+
+Et il éclata d'un gigantesque rii"e.
+
+pensées
+
+L'idée de sortir de cet enfer me hanta. On n'avait pas songé à me fouiller. J'avais sur moi deux ou trois cents francs, que j'avais mis dans une poche secrète, pour parer à tout événement.
+
+— Si j'offrais cet argent? A qui? A un homme à brassard ?
+
+Je reconnus bientôt l'impossibilité de mettre mon projet à exécution.
+
+Je poussai A... du coude. Je lui dis quelques mots. Lesquels? Je ne m'en souviens plus. Quelques dernières confidences. Nous allions certainement moiu-ir tous les deux. Peut-être côte à côte, fusillés par le même peloton. Quelle bête de mort! En tas, pêle-mêle, sans que l'on sache mon rifem ! Ah ! mille fois mieux la mort derrière la barricade... Mais ici, au Luxembourg...!
+
+Et je songeais à ce jardin où j'avais flâné si souvent, à la musique où nous allions le soir, à lui vieux gardien dont j'avais cru voir tout à l'heure la figure, et que je connaissais depuis des années.
+
+Les agents hurlaient toujours... Je remarquai que des soupiraux qui s'ouvraient au bas du mur, s'échappaient des cris, des gémissements... Ces caves étaient, je le sus plus tard, pleines de prisonniers.
+
+Les détonations se faisaient entendre, de plus en plus pressées, tout autour de nous...
+
+— Tiens ! Un pompier ! cria subitement im agent. Ah !
+
+[p. 64] ça va pas être long de lui faire son affaire à celuilà. (I)
+
+Et, après un moment de silence :
+
+— Les crapules ! Ils auraient foutu le feu à tout Paris, si on les avait laissés faire, avec leurs pompes à pétrole...
+
+Il ne me restait plus qu'à me boucher de mon mieux les oreilles, à laisser venu* tranquillement la mort qui se rapprochait à chaque nouvelle décharge du peloton d'exécution...
+
+(i) Dès l'entrée des troupes versaillaises, les pompiers qui étaient restés au service de la Commune furent en butte aux plus lâches et aux plus cruelles représailles. On accusait ces infortunés d'activer les incendies en emplissant leurs pompes de pétrole!
+
+[p. 65] lueur d'espoir
+
+J'attendais que mon tour fût venu, quand je vis s'approclier un sergent à la fine moustache.
+
+— Que faites-vous ici, me dit-il brusquement? Vous êtes étudiant. Je m'en doute à votre brassard...
+
+Je n'avais point remarqué jusque-là le jemie sousofficier qui m'adressait la parole. Si j'avais pu songer un moment à m'échapper de cet enfer, ce n'était point vers les soldats que mes pensées s'étaient dirigées. Encore moins vers les officiers et sous-officiers, que je voyais, depuis des heures et des heures de poignante faction, le veston déboutoruié, causant et blaguant, sans un regard de pitié pour cette foule misérable dont on venait, toutes les dix minutes, détacher im paquet pour la mort.
+
+Le sergent continuait :
+
+— Mais pourquoi êtesvous ici? Dites?...
+
+Cette insistance me frappa. Je me dis que, malgré tout, il y avait peut-être là une corde de salut que je pouvais bien saisir, dût-elle me glisser dans les mains.
+
+65 Luxembourg. — 4-
+
+[p. 66] — Mais, ce que je fais ici, répondis-je, ma foi, je n'en sais rien...
+
+— Gomment? Vous n'en savez rien... Mais, mais... Vous ne voyez donc pas ce qui se passe. Vous n'entendez donc rien...
+
+J'entendais parfaitement. Depuis ma sortie de la salle du jugement, je savais que j'allais à la mort, et que de tous ceux qui m'entouraient, pas un peut-être ne sortirait vivant de ce jardin du Luxembourg.
+
+— Mais, reprit le sergent, vous ne voyez donc pas que vous allez être fusillé ?
+
+Plus bas, presque sur mon visage, avec un geste qui embrassa toute cette effroyable «queue» de condamnés :
+
+— Tous ceux qui sont là...
+
+Et, désignant du regard les bosquets :
+
+— Là, dei'rière...
+
+Puis, m'empoignant par l'épaule :
+
+— AUons, allons, reculez...
+
+J'avais saisi le bras de mon ami A... Tous deux conduits, traîjiés plutôt par le sergent, nous traversâmes toute la longueur de la « queue ».
+
+Nous ne nous arrêtâmes qu'au dernier rang.
+
+Nous avions fait ainsi une vingtaine de mètres. Je calculai que nous étions bien là deux à trois cents misérables.
+
+Lorsque je me trouvai immobile de nouveau, une pensée rapide traversa mon cerveau. J'étais à l'abri pour quelques heures encore. Les deux ou trois cents seraient pris avant moi, s'en iraient avant moi se placer devant les fusils. Et je songeais à la place que j'avais volée, à celle que je laissais au malheureux dont j'avais ainsi avancé l'heure dernière... * [p. 67] — Comme cela, nous dit le sous-offîcier, vous êtes en sûreté jusqu'à ce soir... Maintenant, vous ne m'avez pas encore dit pourquoi vous étiez arrêté ?
+
+pourparlers
+
+— Je n'en sais rien, répondis-je. Nous passions ce matin devant la porte de cette cour, rue de Vaugirard, quand, à la hautem* de la chapelle, deux hommes nous ont conduits ici. Nous avons été interrogés par un capitaine. Depuis deux heures nous attendons.
+
+Et, m'enhardissant, risquant ma dernière carte :
+
+— Voyons, sergent, si nous devons, comme vous le dites, être fusUlés... est-ce cpi'il n'y a pas moyen de sortir d'ici?
+
+Le sous-officier avait relevé la tête. Nous causions tous trois assez librement, après nous être éloignés de quelques pas de la « queue » fatale.
+
+— Sortir d'ici?... Si vous êtes étudiants, je ne vois qu'un moyen. Je veux bien essayer... De quelle année de médecine êtesvous ?
+
+Ce fut à mon ami A... de répondre... Lui était véritablement étudiant en médecine — j'ai déjà dit qu'il est médecin près de Paris — il nomma ses professeurs, les nôtres donc...
+
+— Moi aussi, je suis étudiant en médecine, interrompit le sous-officier. Je me suis engagé à la déclaration de la guerre et j'ai continué mon service à Versailles... Eh bien ! je vais aller voir le médecin-major. Je lui raconterai l'affaire. Et, ma foi, si je puis vous th'er de là, ce sera vraiment une veine... Et, surtout, si je tarde [p. 68] à revenii', ne vous laissez pas pousser en avant... Toujours à la queue... ça gagne du temps.
+
+Le sergent nous quitta. Nous le suivîmes des yeux jusqu'à ce qu'il disparût par ime porte basse qui semblait conduire à la salle d'attente du matixi.
+
+angoisse
+
+Une heure après nous le vîmes ressortir. Il vint tout de suite vers nous.
+
+— Très embêtant. Pas trouvé le médecin major. Je ne sais plus comment faire.
+
+— Ne pourriez-vous pas voir quelque autre personne ? dis-je à tout hasard.
+
+— Oui, reprit le sous-officier... Le général. Il n'y a que lui qui pourrait voir cela?
+
+Je songeai que ce général, c'était Cissey. Ah ! sûr, qu'il ne ferait rien, celui-là. C'était bien inutile d'aller lui raconter nos peines. Qu'est-ce que cela pouvait lui faire, à Cissey, que deux pauvres étudiants eussent été pinces par deux mouchards, conduits au Luxembourg et condamnés? Et puis, où était-il, Cissey? Du reste, en ce qui me regardait personnellement, il n'y avait pas d'espoir. Un interrogatoire complet, c'était au contraire la reconnaissance de ma véritable identité.
+
+— Mais, au fait, reprit le sous-officier, il y a une chose bien plus simple. Redites-moi qui vous a arrêté, à quelle heure?
+
+— Ce sont, expliquai-je, deux « messieurs » en redingote noire, avec un brassard tricolore. Un gros, grand, noir, frisé; un autre blond, avec des moustaches...
+
+[p. 69] — Mais, ils sont encore ici ! Je viens de les rencontrer à la prévôté... Vous êtes bien sûr que ce sont ces deux-là ?
+
+Et comme je faisais un geste d'acquiescement :
+
+— Eh bien ! j'y vais. Si je vous fais signe de là-bas — et il me montra l'angle du mur, en tête de la « queue » — si je vous appelle, venez...
+
+Et, avant de nous quitter, tout bas :
+
+— Et, devant les agents, tutoyez-moi. Je suis un cousin. On vous a pris par hasard. Je vous ai reconnus... Oui, tutoyez-moi. Vous savez, je ne les connais pas, ces deux hommes au brassard...
+
+Nous attendîmes encore une grande heure, dans d'inexprimables angoisses. Allait-il réussir dans sa mission? Déjà, le médecin-major avait raté. Si les deux mouchards allaient l'envoyer promener... Et je me rappelais que le matin, l'un des agents m'avait signalé « comme un bon ». Il allait, le gros frisé, se souvenir aussi que je l'avais appelé citoyen... Il se rappellerait cette insulte... Car, pour lui, c'était une insulte, et une grave... Ne m'avait-il pas menacé de sa botte?
+
+Nous attendions toujours. Je finissais par ne plus entendre les feux de peloton. Ils se succédaient pourtant terriblement près de nous... Je me haussai sur la pointe des pieds pour voir par-dessus la tête de mes compagnons. Oh ! les tristes faces, déjà marquées par la mort. Les têtes pendantes, les yeux qui ne regardaient plus... Je vis la cour toujours rouge de soldats, et, au beau milieu, le soleil argentant sa longue chevelure, tête nue, le prêtre dont je n'oublierai jamais le dur sourire... Un court sentiment de révolte me monta au cœur...
+
+[p. 70] loin de l'Enfer
+
+Je fixais imperturbablement cet angle de muraille, derrière lequel peut-être, à ce moment, marchait le sergent, expliquant aux agents notre arrestation, cherchant à ravir nos existences à la fusillade toute proche... Et, d'un coup, je vis apparaître notre sous-officier. Ses yeux s'étaient fixés sur nous. Il avança de quelques pas. Derrière lui, je vis nos deux hommes à brassard, les mêmes.
+
+— Vous deux, là-bas, cria à haute voix le sous-officier, avec mi geste d'appel autoritaire, venez ici...
+
+Ce « venez ici » me perça comme une baUe... Ici ! Au lieu de m' annoncer la délivrance, ce venez ici, crié d'un ton dur, était-il pour moi l'avant-com'eur de l'exécution? Car, j'avais trompé le sergent. Je ne lui avais pas raconté complètement mon arrestation, ma réception, mon signalement par l'agent. Je n'avais rien dit de l'épisode du « citoyen »... S'il avait changé d'avis! S'il s'était douté, grâce aux renseignements complémentaires qu'il avait recueillis, que j'étais un vrai coupable... Miséricorde! S'il avait appris, s'il savait qui je suis en réalité... que la veille encore, j'avais passé la moitié de l'aprèsmidi avec Rigault... (i)
+
+— Allons! allons! Et vite..., ajouta-t-il.
+
+Nous nous détachâmes du groupe pour nous joindre au trio que formaient, en tête de la file des condamnés, le sergent et les deux hommes de police. Tous les regards
+
+(i) Rigault (Raoul), membre de la Commune (8» arrondissement). Procureur général de la Commune (a;; avril). Né à Paris (1846). Tué rue Gaj'-Lussac (24 mai).
+
+[p. 71] se tournèreut vers nous, regards de commisération et d'envie. Pour certains, c'était la liberté qui nous attendait. Pour d'autres, le peloton.
+
+Sans mot dire, les trois hommes traversèrent rapidement la cour, se dirigeant vers la porte de la rue de Vaugirard. Nous les suivîmes. Pas im officier, pas un des civils qui faisaient en ces jours odieux le hideux et gratuit métier de pourvoyeur des cours martiales, ne se détourna pour savoir où nous allions.
+
+Deux minutes après avoir quitté la « queue » des condamnés, nous étions stu* le trottou' de la rue, à ce même endroit où nous avaient arrêtés le matin les deux hommes qui nous accompagnaient.
+
+attendrissement
+
+— Eh bien ! me dit brusquement le sergent, maintenant que « te » voilà dehors , j'espère bien que tu ne foutras plus les pieds dans la rue pour te faire mettre encore la main sur l'épaule. Ah ! tu l'as échappé belle, et ton ami aussi. Et si je n'avais pas été là, vous passiez tous les deux un fichu quart d'heure.
+
+Je me souvins que je devais, aux yeux des agents, jouer le rôle de cousin. Ce ne fut i>as, toutefois, sans quelque effort, que je répondis avec im rire qui devait sonner un peu faux :
+
+— Mais oui, mon vieux. Ahl sapristi! je t'en dois une beUe...
+
+— Foutre oui I exclama le gros agent à la perruque de caniche noir. Ah ! nom de Dieu ! mes pauvres enfants, dire que vous y étiez, sans le cousin... Dame ! que [p. 72] voulez-vous? dans ces jours-là, on ne connaît personne!... Ah ! ce que nous en avons pincé cette nuit, et aujourd'hui... Tout de même, qu'est-ce qu'auraient dit vos parents, quand ils auraient appris ça?...
+
+Et l'agent s'attendrissait. Inexplicables replis du cœur humain !
+
+Cet homme, qui, sûrement, avait conduit à la cour martiale, à l'abattoir, des centaines d'inconnus, sans un remords, sans une mterrogation à sa conscience, s'apitoyait, pleurait presque sur le sort de deux jeunes gens qu'il ne connaissait ni d'Eve ni d'Adam, parents, il le croyait du moins, d'un sergent dont il ne savait même pas le nom.
+
+On entendit une décharge derrière les grilles.
+
+— Vous voyez, reprit l'homme... Ah! mes enfants ! ce que je suis heureux tout de même de vous avoir fait sortir.
+
+Il m'aurait embrassé de joie, l'homme au brassard.
+
+— Oui, reprit-il, oui ! il nous faut aller prendre un verre.
+
+— J'allais l'offrir, repris-je entre mes dents.
+
+— Non, non. C'est moi qui veux le payer... Ce que j'ai soif... On n'a pas seulement le temps d'aller boire un coup...
+
+Nous entrâmes tous cinq, les deux agents, le sergent, A... et moi, dans la boutique du marchand de vins qui existe toujours, à l'enseigne de la Comète, au coin de la rue de Vaugirard et de la rue Servandoni. Oh ! comme je le fouille du regard, quand je passe à cet endroit, ce cabaret, qui me rappelle de si effroyables souvenirs ! Je cherche des yeux la petite table ronde devant laquelle nous nous assîmes. Je revois la grande porte du Sénat, les soldats qui entrent, les prisonniers qu'on pousse [p. 73] en hui'lant. Et j'entends toujours à mes oreilles le rire sonore de l'agent, joyeux et sinistre à la fois :
+
+— Alil mes enfants! Ce que je suis tout de même content de vous avoir sortis de là... Mais il nous faut retourner... Allons, j'ai pas le temps...
+
+Et il se précipita, affairé, tout en essuyant ses moustaches, vers la prévôté...
+
+Il me tendit la main... Cette poignée de main, j'en frémis encore.
+
+Comme il nous faisait un dernier signe, je vis un groupe qui s'avançait sur le trottoir. Trois hommes qui m'étaient inconnus, et une dame sévèrement voilée. Les trois hommes ne tournèrent pas la tête, mais la dame voilée eut comme un mouvement de stupeur qui attira mon attention. Je vis en même temps deiix yeux briller à travers le voile. La dame voilée — oh ! je le crois encore — me sembla être madame Sapia, veuve du commandant Sapia, (i) tué le 22 janvier sur la place de l'Hôtel-de-Ville. Quelques jours auparavant, le dimanche, jour de l'entrée des Versaillais, invité à déjeuner à la délégation de l'instruction publique par Vaillant, (2) j'avais été son voisin de table.
+
+Me retrouver là, entre deux agents de cour martiale et im sergent versaillais, tout ce monde-là se serrant la main !
+
+(i) Sapia (Théodore), chef du 146» bataillon de la Garde Nationale sous le Siège. Traduit en conseil de guerre (9 octobre) pour excitation à l'insurrection, défendu par maître Lachaud, acquitté. Frappé de deux balles le 22 janvier, place de THôtel de Ville, et transporté à l'Hôtel-Dieu, il expira pendant le trajet.
+
+(2) Vaillant (Edouard), membre de la Commune (huitième arrondissement). Né à Vierzon (Cher) eu 1840. Délégué à l'enseignement (21 avril). Aujourd'hui député de Paris.
+
+[p. 74] refuge
+
+Nous restâmes seuls, A... et moi, avec notre sergent. Qu'allions -nous faire ? Ou, plutôt, qu'allais-je faire, moi, le plus compromis ?
+
+A... qui par la suite ne fut pas poursuivi, pouvait, avec quelque chance, trouver un asile, attendi-e quelques jours et filer sm* sa province. Mais moi ? Ce sergent, il allait me laisser là dans la rue.
+
+Si je lui avouais tout, que je l'ai trompé, que je suis xm véritable insurgé ? Si je lui demandais de me conduire dans un lieu sûr?...
+
+Ma foi, commençons par faire plus ample connaissance. Et je me risque :
+
+— Dites, sergent, nous n'allons pas rester sur cette grenadine — je me rappelle que chez le marchand de vins, nous avions avalé des grenadines à l'eau de seltz, — vous allez bien accepter à dîner avec nous? Car, ajoutai-je avec un rire forcé, depuis ce matin neuf heures, nous ne nous sommes rien mis sous la dent.
+
+Nous nous dirigeâmes vers l'Odéon.
+
+Le Sénat et les rues avoisinantes ressemblaient à un vaste champ de bataille, après la victoire. Les morts s'étalaient en plein soleil. Le sang tachait les murs. Il n'y avait guère de coin qui n'eût ses deux ou trois cadavres. J'en comptai cinq, autant que je pus le faire d'un coup d'œil rapide, le long du mur qui fait face au restaurant Foyot. A toutes les fenêtres, des officiers, des soldats.
+
+Nous entrâmes au restaurant Martin, qui faisait alors le coin de la rue Molière et de la place de l'Odéon.
+
+[p. 75] Quand nous fûmes à table, dans un cabinet isolé, je racontai au sergent stupéfait notre véritable histoire. Je lui dis comment j'étais tout aussi peu en sûreté, au moment où je lui parlais, que le matin ou la veille.
+
+— Vous m'avez sauvé la peau, lui disais-je. Vous ne voudrez pas me la reprendre !
+
+— Non, me répondit-il, un peu hésitant tout d'abord, non... Mais où voulez-vous aller ? Vous pouvez être repris la nuit, dans une perquisition... Ne quittez pas le quartier... Si vous étiez arrêté, on vous amènerait de nouveau au Luxembourg. Vous me demanderiez.
+
+Et le sergent me dit son nom.
+
+Nous ne quittâmes le restaurant qu'à la tombée de la nuit. A... s'en alla de son côté. Le sergent me conduisit jusqu'à la porte de la maison où j'avais résolu de m' abriter.
+
+— Vous ! vous ! me dit en tremblant l'amie qui me donnait asile. Ah ! je ne croyaiy plus vous revoir...
+
+Et, soulevant un coin du rideau de sa fenêtre, elle me montra le Collège de France, où les juges militaires avaient siégé toute la nuit.
+
+— Ah ! si vous pouviez les voir d'ici !... Ce matin quand je suis sortie, mes genoux pliaient d'épouvante... Là-bas, là-bas, au coin de la rue Montagne-Sainte- Geneviève. C'est là qu'ils les mènent fusiller... Il y en a plus de cinquante... Ah ! l'épouvantable nuit...
+
+[p. 77] l'ahattoir du Luxemboui'g
+
+Trois jours après cette terrible journée du jeudi 25 mai, le sergent venait prendre mes nouvelles. Il entra la main tendue, le sourire épanoui.
+
+— Eh bien! vous n'avez pas eu de perquisition?... Ma foi, je m'attendais d'un moment à l'autre à vous voir ramener au Luxembourg... Ah ! je vous jm'e qu'on ne chôme pas à la prévôté.
+
+Et il me dit les nuits entières qu'il avait passées, de garde à la salle d'attente qui ne désemplissait pas, et où venaient échouer, à toute heure, les prisonniers faits dans les rafles.
+
+— On perquisitionne partout, reprit-il. Tout le quartier y passera. Gela se fait par îlot. On entoure un paquet de maisons. Une fois cerné, on fouille. Et gare, si vous avez chez vous quelque chose de suspect. Un vieux pantalon de garde, un képi, un ceinturon, un bidon. Le moindre doute vous fait descendre dans la rue. Et puis, c'est selon l'hiuneur de l'officier qui commande, ou tout bonnement des soldats... Pan ! pan ! Au mur !... Si l'officier est bon garçon, ou s'il peut tenir ses hommes, on vous amène à la prévôté...
+
+— Et alors ?
+
+— Alors ? Eh bien, ma foi, c'est encore selon. On
+
+[p. 78] commence par vous fourrer dans les caves, où vous attendez jusqu'à ce que le prévôt soit arrivé. Quelcp^iefois, s'il y en a trop, on vide les caves pour faire de la place...
+
+— Ce sont ceux que l'on mène à Versailles?
+
+— Oui et non. Gela tient encore aux hommes qui sont là. Des fois on les mène à l'École militaire. Je crois que de là ils sont dirigés siu* Versailles, (i) D'autres fois... d'autres fois...
+
+— Eh bien?
+
+— Eh bien...
+
+Et le sergent hésitait...
+
+— Eh bien. On les mène dans le jardin, à côté du grand bassin, et dame...
+
+Et le sergent me raconta dans tous ses détails l'effroyable boucherie de la cour martiale. Depuis l'entrée des troupes, on fusillait sans relâche.
+
+(i) Le sergent se trompait. Ceux qui étaient conduits à l'Ecole Militaire étaient fusillés dans la cour même de l'Ecole, ou dans la cour de l'ancienne Ecole d'Etat-Major de la rue de GreneUe. Voici, entre tous, un épisode de ces jours sinistres. Il m'a été récemment conté par un ami, le propre fils de l'officier supérieur qui commandait à l'Ecole Militaire. Le narrateur avait, à l'époque de la Commune, quinze ans.
+
+« La femme d'un commerçant du voisinage était venue, éplorée, réclamer sou mari, arrêté quelques heures auparavant. — Il vient de sortir à l'instant, répondit-on à la femme quand elle se présenta au poste installé dans l'ancienne Ecole qui servait de quartier-général. C'était vrai. Le malheureux venait de sortir, mais étendu dans une voiture à bras de boulanger, ses deux pieds dépassant sous le couvercle abaissé. Le sang coulait à travers les planches du fond. L'homme avait été fusillé dans le jardin de l'Ecole, contre un vieux mur tapissé de lierre. »
+
+Autre épisode, de la même source, et toujours à l'ancienne Ecole d'Etat-Major de la rue de Grenelle :
+
+« Un des jours de la semaine de Mai, un matin, une femme, portant un nourrisson dans les bras, reconnaît, parmi les fédérés qui s'en allaient mourir dans la cour où l'on fusillait, son mari. Elle se précipite, veut lui parler. Mais, un coup de crosse la jette sur la bordure du trottoir, tandis que l'enfant va rouler dans le ruisseau. »
+
+[p. 79] On fusillait derrière ces bosquets, dout le vert feuillage m'était apparu et que je revoyais criblé de gouttes de sang. Là, c'était le simple peloton. Quatre par quatre contre un miu*, contre un banc, et les soldats s'en allaient, rechargeant tranquillement leur fusil, passant la paume de la main sur le canon poussiérexix, laissant là les morts.
+
+On fusillait aussi autour du grand bassin, près du lion de pierre qui surmonte les escaliers menant à la grande allée de l'Observatoire,, le long de la balustrade de gauche. Regardez attentivement. Vous verrez sur les balustres des places plus fraîches. Ce sont les endroits écornés, hachés par les balles, que l'on a dû réparer ensuite, (i)
+
+— Et tous ces morts, qu'en fait-on?
+
+— Tous ceux qu'on a fusillés jeudi, le jour où vous y étiez, me répondit le soldat, on les a enlevés la nuit suivante. De grandes tapissières ont été amenées. Je crois qu'on a tout emporté à Montparnasse.
+
+Je me représentai l'horrible scène. La montagne de morts, ceux qui avaient été fusillés les premiers, écrasés sous le poids de ceux qui étaient venus s'abattre sur leurs cadavres, toute cette chair trouée et sanglante sur la pelouse barbouillée de sang.
+
+Le sergent avait repris son récit. Il détaillait l'abattoir, place par place, peloton par peloton.
+
+— Et, lui demandai-je, on fusille toujours?
+
+(i) C'est à cette place, adossé au piédestal de l'un des lions de pierre (celui de gauche) qui ornent l'entrée de l'aveoue de l'Observatoire, que fut fusillé, le matin du 28 mai, le docteur Tony- Moilin. Son seul crime avait été de faire partie, dans les premiers jours qui suivirent le 18 mars, de la municipalité du 6" arrondissement (Saint-Sulpice).
+
+[p. 80] Le sergent fixa sur moi ses yeux étonnés. Nous étions, autant qu'il m'en souvienne, à la matinée de dimanche, à la dernière agonie de la bataille.
+
+— Certainement, me répondit-il. On n'a pas cessé depuis que nous sommes entrés à Paris. Ah ! vous n'avez rien vu. Moi, j'ai commencé à voir cela à la Croix- Rouge, où nous avons tourné les barricades par le bas de la rue de Remies. On en a fusillé là un paquet, surtout des officiers.
+
+Brusquement des cris éclatèrent en bas, au-dessous de nous. Le sergent se mit à la fenêtre :
+
+— Voilà une bande de prisonniers, dit-il sans se retourner. On les conduit certainement au Luxembourg.
+
+Les prisonniers, qui venaient du Collège de France, étaient bien ime cinquantaine. Ils avançaient entre deux rangées de soldats. Tout ce monde marchait à une allure accélérée. J'eus le temps de voir des têtes nues, des bras collés au corps, des visages pâles et abattus. Trois femmes se domiaient le bras. Une foule hurlante suivait. Et j'entendis distinctement le criféroce :
+
+— A mort! à mort! Au Luxembourg!
+
+— On en amène comme ça tous les quarts d'heure, dit le sergent.
+
+— Mais alors, repris-je, ce n'est pas par centaines, mais par milliers que, dans tout Paris, on arrête et on fusille...
+
+Le soldat ne répondit pas.
+
+errant
+
+Quelques jours après, je revis encore le sergent. Il m'aborda d'un air embarrassé, presque défiant :
+
+— Je crois que vous feriez bien de partir d'ici, me
+
+[p. 81] dit-il en me prenant à l'écart. J'ai comme un pressentiment que vous n'y êtes plus en sûreté. Au Luxembourg, on me regarde d'un drôle d'œil, comme si j'étais devenu suspect. J'ai quelquefois mi doute sur mes deux agents au brassard... Vous n'avez raconté l'histoire à personne ?
+
+Je répondis que j'avais le premier tout intérêt à garder le secret.
+
+— Ça ne fait rien, continua le soldat, je vous conseille vivement de chercher un autre abri. Et puis, voyez-vous, on va bientôt perquisitionner par ici... Si on vous reprend dans le coup de filet, cette fois, je ne réponds plus de rien...
+
+Je vis que mon sergent n'était pas rassuré. Et ma foi, pourquoi le compromettre, si peu que ce fût, ce brave garçon qui m'avait arraché à la fusillade ! Allons, il faut filer.
+
+— Eh bien, dis-je, c'est entendu, je suis de votre avis.
+
+Nous nous quittâmes. Une heure après, j'étais sur le pavé. Je m'étais dit que j'irais jusqu'à la rue du Val-de- Grâce, où j'avais un ami. Il habitait dans une maison, au fond d'un grand jardin. Certainement je serais là tranquille.
+
+Je me dirigeai donc vers la place de la Sorbonne, remontant la rue Saint-Jacques. Au carrefour qui croise la rue Gay-Lussac, je crus que le cœur allait me manquer. La place était grise de soldats d'un bataillon de chasseurs, l'ai^me au pied. Des groupes s'étaient formés et regardaient. A un étage supérieur, je vis les fenêtres s'ouvrir, des têtes, des képis apparaître et, brusquement, des paquets tomber.
+
+[p. 82] Un soldat jeta un fusil qui résonna sur le pavé. On perquisitionnait dans la maison voisine d'un chantier de démolition. Bientôt la porte s'ouvrit et j'en vis sortir une demi-douzaine d'hommes entourés de chasseurs. Du gibier pour la cour martiale ou pour Versailles.
+
+Le carrefour se vida. Je pus continuer la rue et atteindre mon refuge. Nous passâmes, un ami, que je rencontrai là, et moi, la journée dans le jardin, prêts à nous esquiver par une porte entr'ouverte si les perquisitionneurs arrivaient.
+
+Ces perquisitions ! Qui pourra jamais raconter ce qu'elles accumulèrent de terreurs !
+
+Où aller? Si proche parenté que vous puissiez invoquer, chacun redoutait pour soi-même la conduite à Versailles. Les prétextes pour vous laisser à la rue étaient nombreux. Je me suis laissé raconter par un de mes amis, très compromis, qu'arrivé un jour dans une familj?e fidèle, il y rencontra un auti*e camarade, déjà accepté. Ce ne fut pomt la famille qui renvoya ce second arrivant, mais bien le premier caché, qui s'écria :
+
+— Non, non, pas toi ici ! Tu vas nous faire fusiller tous !
+
+Le sou-, je quittai le jai'din, qui ne m'offrait qu'un incertain asile. Le boulevard Saint-Michel est désert. Aux coins des rues, des sentinelles. Qui vive! Au large!... Je suis enfin au terme de ma course périlleuse. Là haut, sous les toits, brille une lumière. Je frappe. La porte s'ouvre. Je grimpe au sixième. Effusion.
+
+— Tu tombes à merveille, me dit l'ami. Je suis ici très tranquille. La maison a été perquisitiomiée. On n'y reviendra plus...
+
+[p. 83] dénonciations
+
+Les quatre murs de la chambrette où j'avais enfin trouvé le repos — jusqu'à la fuite hors Paris — n'offraient au fond qu'une sécurité relative.
+
+La maison avait été perquisitionnée, il est vrai, et il n'y avait plus à craindre le coup de filet de la cour martiale.
+
+J'avais encore à redouter — et tous ceux qui se trouvaient dans ma situation le redoutaient également — les dénonciations du premier venu, du voisin, du concierge, du marchand de journaux, de quiconque pouvait se douter qu'un insurgé se cachait là.
+
+La lâcheté était universelle. Elle fut si honteuse, cette lâcheté, si colossale, si hideuse, que l'autorité militaire elle-même, qui n'était pas douce au plus petit des vaincus, se révolta contre cette incroyable bassesse. Des chefs de corps firent brûler en masse les milUers de lettres qu'ils recevaient chaque jour. Quelques dénonciateurs, plus remarqués que d'autres, furent appelés à la cour prévôtale pour s'expliquer. Ils virent l'appareil des massacres, et s'enfuirent, épouvantés, craignant d'être collés à ce mur où ils avaient rêvé d'envoyer le voisin dénoncé par eux, parfois leur débiteur, leur rival en affaires ou en amour...
+
+On me racontait récemment, à propos de ces dénonciations, une histoire qui ne manque pas d'im certain comique.
+
+Un coiffeur, qui avait fait au Quatre-Septembre étalage de zèle républicain, au point de demander l'arrestation du commissairede police de son quartier, éprouva, après la chute de la Commune, le besoin de faire du zèle.
+
+[p. 84] Il dénonçait, dénonçait, dénonçait. On le voyait partout sur le passage des convois de prisonniers, gesticulant, criant à mort.
+
+Un jour, il avise un passant dont l'allure lui semble suspecte.
+
+— Ai'rêtez-le, crie-t-il à un sergent de ville — un des aimables gardiens de la paix à chassepot et revolver des journées de mai — arrêtez cet individu. Il a été de la Commune !
+
+Le gardien de la paix regarde notre homme, le dénonciateur. Soudain il lui flanque la main au collet :
+
+— Mais vous, n'avez-vous pas fait arrêter jadis mon commissaire ? Je vous reconnais.
+
+Et l'individu est poussé dans un groupe de prisonniers qui passaient. Il fut conduit à Versailles, passa en conseil de guerre, et fut condamné à la déportation. Il en revint.
+
+Le mouadre indice suflisait à rendre suspect. Dans cette effroyable terreur du sabre, les yeux s'ouvraient tout grands :
+
+— Tiens! mais voilà monsieur B. qui rentre depuis hier avec des provisions !
+
+Ou encore :
+
+— Mais monsieur B. achète bien des journaux ! Il en apporte deux ou trois fois par jour.
+
+Conclusion :
+
+— Il doit avoir quelqu'un d'étranger chez lui... quelqu'un de caché... quelqu'un de la Commune peut-être... Si on voyait ?
+
+Et le concierge, ou le voisin, monte, s'arrête à la porte de la chambrette, écoute... Il entend causer... Mais on cause tout bas... Le soir, on interroge [p. 85] discrètement le locataire. On va écouter de nouveau... Sûrement, il y a quelqu'un... Et en voilà assez pour être dénoncé, empoigné, et en route pour la prévôté.
+
+Un de mes amis fut ainsi dénoncé parce qu'il envoyait acheter une demi-douzaine de journaux chaque matin. Cela parut suspect. Il fut pris et fil huit ans de bagne.
+
+Un autre, enfermé chez un ami que ses occupations appelaient toute la journée au dehors, eut le tort de fumer exagérément. L'odeur du tabac qui passait sous la porte le dénonça. Il fut pris, lui aussi. Plus heureux que le précédent, son amour de la cigarette ne lui coûta que la déportation.
+
+Mes craintes n'étaient donc pas absolument vaines, au milieu de cette orgie dénonciatrice.
+
+Je n'eus toutefois pas à me plaindre de mon séjour dans la chambrette. Le seul supplice que j'aie endm'é, pendant ces huit à dix jours de captivité forcée, fut celui que m'infligea un voisia qui, du matin au soir, jouait avec une féroce insistance de la flûte. Cette flûte inexorable fut pour moi un cauchemar, et un cauchemar d'autant plus sérieux que l'animal en voulait à cette infortunée Marseillaise, qu'il écorchait du reste avec un rare bonheur. La Marseillaise, c'était presque un chant séditieux, en ces heures de réaction furieuse.
+
+La Marseillaise ! Si un soldat allait monter, faire taire l'enragé Auteur, l'arrêter peut-être, fouiller de nouveau ce sixième étage mal pensant ! Vraiment, j'en tremblais et j'enrageais chaque jour jusqu'à ce que le flûtiste eût remisé son instrument de torture. Je n'entendais plus alors, dans le silence de l'état de siège, que l'appel lugubre de la sentinelle, debout sous mes fenêtres, derrière les grilles de l'église voisine. Qui vive! Au large !
+
+[p. 87] Petites cours martiales
+
+On ne fusillait pas qu'au Luxembourg et dans les grandes cours martiales. On fusillait partout, au coin des rues, dans les allées des maisons, dans les chantiers de démolitions, partout où l'on trouvait un mur pour y pousser les victimes.
+
+Les bas quais de la Seine furent témoins de féroces massacres. Au bas du Pont-Neuf, on fusilla pendant plus de huit jours. L'après-midi, les gens respectables allaient voir tuer les prisomiiers, comme ils étaient allés attendre leur arrivée à Versailles. Des couples élégants se rendaient à cette boucherie comme à un spectacle. On y vit des jeunes filles en toilettes d'une irréprochable fraîcheiu", qui riaient à gorge déployée, en faisant tourner leurs ombrelles. Pouah !
+
+Dans ce coin de la rive gauche qui entoure le Panthéon, — le Quartier — une demi-douzaine de ces petites cours martiales fonctionnaient. La grande tuerie était au Luxembourg. Mais on tuait aussi à la Monnaie, à l'Observatoire, à l'École de Droit, à l'École [p. 88] polytechnique, où mourut Treilhaid (i) — sa femme vint le lendemain rapportei* les 40000 francs restés en caisse à l'Assistance publique — au Panthéon, où l'on conduisit Millière (2) pour l'assassiner « à genoux ». On fusillait au Collège de France, sur les condamnations prononcées par un prévôt installé dans la salle à gauche de l'entrée principale. On fusillait dans le marché Maubert.
+
+Six cours martiales pour ce seul quartier. Pour chacune d'elles, des morts et des morts. Le Luxembourg à lui seul surpassa le millier. A mesure qu'ils avançaient, les Versaillais installaient, de place en place, ces sinistres prévôtés militaires, dont toute la besogne était de tuer — le jugement ne comptait pas.
+
+Autour des grands abattoirs — le Luxembourg, l'École militaire, la caserne Lobau, Mazas, le parc Monceau, la Roquette, le Père-Lachaise, les Buttes- Chaumont — d'autres encore — « travaillaient » sourdement, avec moins d'étalage et de gloire, d'imiombrables boucheries de minime importance.
+
+Groira-t-on maintenant comme le dit Maxime du Camp (3) — que l'on n'en tua que six mille? Qu'auraient donc fait alors toutes ces cours martiales qui, pendant huit jours, ruisselèrent de sang !
+
+(i) Treilhard, directeui* de l'Assistance publique (i3 avril). Arrêté à son domicile après l'occupation du 5" arrondissement (Panthéon) ; conduit à l'Ecole polytechnique, il y fut passé par les armes.
+
+(a) Millière (J.-B.), élu à T'Assemblée nationale (1871). Fusillé sur les marches du Panthéon, le a6 mai. Le capitaine Garcin, qui dirigeait l'exécution, fit mettre de force Millière à genoux. Né à Lamarche (Côte-d'Or) en 1817.
+
+(3) Maxime du Camp, auteur des Convulsions de Paris. Membre de l'Académie française. Né à Paris (1822), mort à Bade (1894). Décoré pendant les journées de juin 1848.
+
+r [p. 89] Opéra
+
+L'Opéra fut transformé, lui aussi, en abattoir.
+
+M. Charles Nuitter, (i) alors archiviste de l'Académie nationale de musique, avait conservé, comme irrécusable témoignage des fusillades de l'Opéra, une photographie du mur, déchiré par les balles, contre lequel étaient adossés les infortunés envoyés à la mort.
+
+M. Charles Nuitter a, en quelques lignes poignantes, fait à M. Louis Gallet, (2) un tableau fidèle de ces horreurs.
+
+L'Opéra était occupé — dit M. Charles Nuitter — par deux compagnies ayant chacune un capitaine et occupant, l'une le côté de l'administration, c'est-à-dire les bâtiments à droite en entrant dans la cour, l'autre le bâtiment de l'entrée du personnel à gauche.
+
+Il y avait, dans la cour, une foule de gens arrêtés, et, à tout instant, on en amenait d'autres.
+
+Le capitaine, du côté de l'administration, faisait enfermer dans les caves ceux qui lui étaient présentés. Le capitaine, du côté du théâtre, les faisait fusiller.
+
+Parmi ces gens, certains avaient été pris les armes à la main. D'autres ne se révélaient combattants pai* aucun signe immédiatement apparent. Mais on examinait leurs chaussures. S'ils avaient aux pieds des godillots, leiir affaire était jugée. On les retenait.
+
+Et selon que la chance les envoyait devant le capitaine
+
+(i) Nuitter (Charles), auteur d'un grand nombre de livrets d'opéras et ballets, la Source, Coppélia, etc. Né et mort à Paris (1828-1899).
+
+(a) Gallet (Louis), auteur dramatique et librettiste. Auteur du Roi de Lahore, Thaïs, etc. Né à Valence (Drômc) en i833, mort à Paris (1898). Il publia chez Calmann Lévy, sous le titre Guerre et Commune, d'intéressants souvenirs, dont nous extrayons (page 3i5) le récit poignant de Charles Nuitter.
+
+[p. 90] de gauche ou le capitaine de droite, ils étaieul encavcs ou fusillés.
+
+Pourquoi? On n'en a jamais rien su.
+
+Les i»risonniers de la cave devaient être convoyés sur Versailles ou sur quelque autre dépôt dans Paris. Ceux que l'on exécutait étaient fusillés dans la cour même, au fond, contre le mur, maintenant tout percé de balles. J'ai la photographie de ce mur, appelé à disparaître un jour. C'est un document pour mes archives. Malgré les petites dimensions de l'épreuve, on y distingue très bien la trace des coups de feu.
+
+Pendant ces tristes scènes, auxquelles il nous fallait assister, quelques jeunes soldats demeuraient au repos, assis ou couchés sur l'escalier du perron de gauche. Quelques-uns, trouvant dans les foyers le matériel et les accessoires ayant servi pour la représentation de Freischûtz et de Coppélia, le dernier spectacle de l'Opéra, avaient pris les crânes, les masques et les draperies des fantômes qui apparaissaient dans l'opéra de "Weber, à la scène de la fonte des balles. De sorte que l'on voyait là, veiller sur l'escalier, le fusil entre les jambes, des soldats drapés de suaires avec des tètes de mort branlantes et grimaçantes.
+
+Et le plein soleil éclairant ces crânes blancs aux orbites sombres, sur ces uniformes de troupier, tandis qu'éclatait de temps en temps une fusillade au fond de la cour, et que des groupes mornes attendaient le jugement sommaire, cela faisait un tableau d'une saisissante horreur.
+
+N'ajoutons pas un seul mol à ce témoignage.
+
+Au mur les godillots
+
+Cette haine des godillots, M. Charles Nuitter n'a pas été le seul à la constater. Les godillots, c'était la garde nationale. La garde nationale s'était héroïquement comportée [p. 91] dans les combats livrés sous Paris. Gustave Lambert, (i) Henri Regnault (2) avaient trouvé, à Buzenval, une mort glorieuse. Tous deux étaient de la garde nationale. L'armée — une partie de l'armée — n'en avait pas moins voué à la garde nationale le plus injurieux et le plus injustifié des mépris.
+
+Un ami, Emile Gitîault. (3) qui fut fait prisonnier après la bataille des rues et conduit à Versailles, me racontait que la plus grande joie du colonel qui l'interrogea pendant plus d'une semaine avant de l'envoyer devant le conseil de guerre, était de l'interpeller à tout propos sur son passage dans la garde nationale.
+
+— Allons, voyons, soldat de Buzenval î lui disait goguenard le colonel.
+
+Le prisonnier devait se contenir. Le colonel, lui, triomphait.
+
+— Ah! c'est lini pour les soldats de Buzenval 1 Vous n'êtes plus à la noce, hein !
+
+Dès qu'elle entra dans Paris , l'armée versaillaise songea à satisfaire ses rancunes contre cette garde nationale abhorrée.
+
+Comment reconnaître le garde national? Bien naïfs ceux qui eussent gardé l'uniforme. Mais les pauvres, ceux qui avaient été vêtus, chaussés, qui conservaient
+
+(i) Lambert (Gastave), explorateur, auteur d'un projet de voyage au pôle Nord, tué à BuzenvaL
+
+(2) Regnaull (Henri), peiutre, auteur de la Saiomé, du Maréchal Prim, etc.. tué à Buzenval.
+
+(3) Giffault (Emile), commissaire à Tex-Préfecture de p\<jlice, condamné aux travaux forcés à perpétuité par les conseil» de guerre. Mort en 1906.
+
+[p. 92] encore les vestiges de leur passage dans ce corps maudit — se firent facilement prendre. S'ils n'avaient plus l'habit, au moins avaient-ils la chaussure — le godillot dénonciateur (ainsi nommé du nom du fabricant d'équipements militaires , Alexis Godillot).
+
+Tout porteur de godillots fut arrêté. Gardes nationaux de la Commune ou du siège, qu'importe !
+
+J'ai recueilli à ce sujet d'un de mes plus vieux amis, Francis Privé, (i) un récit effroyable.
+
+Le lundi 29 mai, dans la matinée — il y avait donc vingt-quatre heures que la lutte était finie — Francis Privé, errant, cherchant un refuge, longeait la rue de Charonne. Tout à coup, il se heurte à un rassemblement. Il s'arrête.
+
+Sur deux files, devant la boutique d'un charbomiier, une douzaine d'hommes, des prisonniers, attendaient. Aucun d'eux en uniforme. Tous en mauvais vestons, vareuses dont les passepoils avaient été arrachés, blouses. A quelques pas de la bouticpie, des soldats, le fusU en arrêt, et, devant les prisonniers, un jeune officier, tenant à la main une badine.
+
+Privé s'approche aussi près que possible. Cette badine est une baguette de fusil.
+
+— Allons ! crie le jeune officier. Tous ceux qui ont des godillots, en avant!
+
+En avant, c'était la devanture de la boutique du charbonnier.
+
+Personne ne bouge.
+
+(i) Privé (Francis), membre de la municipalité du G' arrondissement (Saiiit-Sulpice). Mort en 1902.
+
+[p. 93] L'oflicier renouvelle son commandement, et, comme personne ne quitte encore la 111e, il passe lui-même sur le front des prisonniers, frappant durement de sa baguette de fusil sur l'épaule des infortunés.
+
+— Allons, les godillots, au mur !
+
+Les malheureux, encadrés par les soldats, furent poussés contre la devanture du charbonnier et fusUlés à bout portant.
+
+Pas une plainte, pas un cri.
+
+le charnier de Charonne
+
+Vingt mille morts. C'est là le bilan des cours martiales et des exécutions de la lue. Nous ne sommes certainement pas au-dessus de la vérité. Chaque coup de pioche donné dans le sol des faubourgs parisiens met au jour des ossements aujourd'hui desséchés, quelquesmis encore revêtus d'uniformes en loques, auxquels adhèrent des boutons, des traces de galons. Ce sont les fusillés de la Semaine sanglante, enfouis dans les fosses creusées après le nettoyage des rues au lendemain de l'hécatombe.
+
+En janvier 1897, pour ne citer qu'un seul de ces exemples — ils abondent — au milieu de ce quartier de Charonne, qui vit les dernières convulsions de l'insurrection, des ouvriers terrassiers faisaient une lugubre trouvaille.
+
+Derrière le Père-Lachaise, non loin de la gare du chemin de fer de Ceinture, existe un vieux cimetière désaffecté, le cimetière de l'antique église Saint-Germain, qui [p. 94] date du quinzième siècle. On avait décidé de sacrifier mie partie de ce cimetière, afin d'y creuser un réservoir pour les eaux de la Marne.
+
+La pioche frappa sur tout un charnier, où les squelettes étaient accumulés par centaines.
+
+Ce n'étaient plus quelques morts isolés, ramassés après la lutte derrière une barricade, ensevelis hâtivement avant la décomposition. On avait versé là des tombereaux de cadavres. On en compta huit cents, que l'on aligna les uns à côté des avitres, drapés dans leurs uniformes déchirés et troués, la tête encore recouverte, poTU" quelques-uns du moins, du képi fédéré.
+
+On fit rapidement disparaître cette épouvantable exhibition. Une fosse nouvelle fut creusée, adossée au mur du presbytère. Quelques piquets indiquent seuls l'emplacement du dernier champ de repos de ces morts inconnus.
+
+le puits des Fédérés
+
+Ce quartier de Gharonne fut un des plus cruellement décimés dans l'épouvantable répression qui suivit la prise des faubourgs. Gharonne fut occupé le samedi de la Semaine de Mai. Des deux côtés, la rage de la lutte avait atteint son paroxysme. Les incendies flambaient encore. La veille, non lom de là, les otages de la rue Haxo avaient été fusillés. Tout ce qui était pris était passé par les armes. Longtemps, les habitants de ce quartier entendh'cnt, la nuit, craquer les mitrailleuses. On exécutait en masse et l'on enfouissait en masse aussi.
+
+[p. 95] Non loin de la place des Fêtes, existe un ancien puits, creusé jadis dans des terrains vagues, connu dans le quartier depuis 187 1, sous la dénomination de Puits des Fédérés.
+
+Après les grands massacres, on y jeta pêle-mêle, comme on l'avait fait au cimetière de Saint- Germain, communards et versaillais.
+
+M. Charles B\<ss, lorsqu'il était conseiller municipal du quartier, fit comlîler ce puits, dont on voyait encore en 1908 la margelle, mitoyenne à deux habitations, les numéros 17 et 19 de la villa Bocquet.
+
+D'énormes convois de fédérés furent fusillés à l'ancien marché aux fourrages de la Villette, rue de la Mouzaïa.
+
+Les prisonniers y étaient conduits par troupeaux, par la rue de Belleville ou par la rue de Meaux. Un simple hochement de tête, un geste, suffisaient à vous faire pousser dans ce tas. On en prit ainsi par paquets, « sur la figure ».
+
+Un de mes amis, qui fît huit ans de bagne, voyait de la fenêtre de la maison où il s'était réfugié, passer les lugubres cortèges. Des blessés, pris aux ambulances, étaient attachés sur des cacolets. On les descendait au marché, et la fusillade les achevait...
+
+Ces abattoirs sinistres couvraient Paris.
+
+Un témoin, qui parcourait le chamj) de massacre, les yeux troublés à ce hideux tableau, bute du pied.
+
+— Prenez garde, monsieur, dit un soldat, vous allez tomber.
+
+L'homme marchait sur une tranchée fraîchement recouverte. Émergeant du sol, un pied humain...
+
+[p. 96] le compte des morts
+
+Maxime du Camp, le comptable officiel de cet effroyable massacre, évaluant cette montagne de cadavres, fixe à six mille le chiffre des morts.
+
+Au cimetière de Charonne, il lit cent trente-quatre morts inscrits sur le registre d'entrée. Ce n'est pas cent trente-quatre, on vient de le voir, mais huit cents qu'il devait lire.
+
+Ce n'est pas six mille fusillés que compte la Semaine infâme. C'est, de l'aveu du général Appert, dix-sept mille, (i)
+
+Vingt mille. Plus encore peut-être 1
+
+Qui le saura jamais?
+
+(i) Voir Enquête parlementaire sur l'Insurrection du i8 mars, édition in-quarto. Déposition du maréchal de Alac-Mahon, page i83.

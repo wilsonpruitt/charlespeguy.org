@@ -50,7 +50,7 @@ De ministre. La réponse de M. Leygues intéressera ceux
 qui savent ce que veut dire parler ministériel et ce que
 vaut une enquête officielle.
 
-DOSSIER
+[p. 3] DOSSIER
 
 M. LAVERTUION. — J'en arrive, messieurs, à l'affaire dite
 du Cénacle, qui motive principalement cette interpéllation.
@@ -79,7 +79,7 @@ personne n'y avait pris garde; elle était restée entre l'in-
 É (1) La séance était présidée par M. Barbey, vice-président.
 
 quinzième cahier de la deuxième série
-specteur d'académie et le préfet, qui n'avait pas jugé utile
+[p. 4] specteur d'académie et le préfet, qui n'avait pas jugé utile
 de sévir trop sévèrement à ce sujet. Arrive M. Edgar Monteil. Comme, depuis son arrivée dans la Haute-Vienne, les
 femmes des fonctionnaires, terrorisées, n'osent plus aller
 la messe, il lui fallait faire revivre cette vieille affaire afin
@@ -118,7 +118,7 @@ C'est alors que j'ai annoncé mon intention d'interpeller.
 M. Monteil, un peu inquiet, sentit — car il n'est point sot,
 loin de là — que la punition qu'il avait infligée à ces institutrices était un peu disproportionnée avec la faute qu'elles
 
-avaient commise etqu'elles pouvaient si bien croire oubliée
+[p. 5] avaient commise etqu'elles pouvaient si bien croire oubliée
 depuis longtemps.
 
 Il chercha à corser son acte d'accusation, et c'est alors
@@ -165,7 +165,7 @@ d'elle. Mademoiselle Marsat dit qu'elle ignorait même les
 titres de ces ouvrages, qu'elle n'avait jamäis eus chez elle.
 
 quinsième cahier de la deuxième série
-« Je vous crois, mais je suis obligé de fouiller partout. »
+[p. 6] « Je vous crois, mais je suis obligé de fouiller partout. »
 M. Gourdon se livra, en effet, dans l'école, à une perqusition qui ne donna aucun résultat; c'est alors qu'il se
 déclara — toujours pour obéir aux ordres qu'il avait reçus —
 dans l'obligation de continuer ses recherches dans les
@@ -197,7 +197,7 @@ honorable inspecteur primaire à ce misérable rôle de policier, d'inquisiteur?
 M. Ministre. — Messieurs, je passe aux incidents qui
 ont été la cause véritable de l'interpellation que M. Lavertujon vient de développer devant vous.
 
-la date du 13 mars dernier, paraissait un mouvement
+[p. 7] la date du 13 mars dernier, paraissait un mouvement
 dans le personnel de l'enseignement primaire de la HauteVienne. Aussitôt des protestations s'élevaient dans certains
 milieux; une certaine émotion se produisait à Limoges, des
 polémiques très vives s'engageaient dans la presse locale et
@@ -237,7 +237,7 @@ inspecteurs généraux ne peuvent être soupçonnés de subir
 les influences des coteries ou des partis. C'est pour cela
 
 quinzième cahier de la deuxième série
-que leurs avis nous sont précieux. M. Coutant partit donc
+[p. 8] que leurs avis nous sont précieux. M. Coutant partit donc
 pour Limoges. Il interrogea, il observa et, Le 3 avril, il me
 remit un rapport qui établit clairement ce qui suit
 Vers 1894, les. pères jésuites de la Haute-Vienne fondèrent une congrégation qui s'établit dans un vaste
@@ -274,7 +274,7 @@ disait l'honorable M. Lavertujon, les autres par un autre
 sentiment, répondirent aux invitations qui leur étaient “4
 adressées: elles allèrent au Cénacle..
 
-Je le dis nettement, leur place n'était pas là. En assistant
+[p. 9] Je le dis nettement, leur place n'était pas là. En assistant
 ces réunions, ces maîtresses ont manqué gravement à leur
 devoir. /Très bien! très bien!) Si elles avaient à chercher
 des conseils ou à puiser des inspirations sur les hautes
@@ -324,7 +324,7 @@ des réunions dont le caractère clérical n'était pas douteux;
 c'était trop. Cela ne pouvait être toléré.
 
 quinzième cahier - de la deuxième série
-M. LAvVERTUION. — Elles avaient fréquenté le Cénacle ily
+M. [p. 10] LAvVERTUION. — Elles avaient fréquenté le Cénacle ily
 a longtemps, avant l'arrivée de M. Monteil, mais depuis
 un certain temps elles avaient cessé d'y aller.
 On aurait attendre une occasion nouvelle pour les
@@ -360,7 +360,7 @@ tion de voir sa bibliothèque personnelle. Mademoiselle
 Marsat affirma ne pas avoir les deux volumes désignés par
 le préfet et proposa à l'inspecteur de le conduire dans ses. À se
 
-appartements particuliers. /Rumeurs au centre) L'inspecteur
+[p. 11] appartements particuliers. /Rumeurs au centre) L'inspecteur
 
 procéda avec la plus grande réserve. « Tout ce qu'on a
 raconté, dit-il dans une lettre adressée à son chef hiérarchique, de meubles de famille, d'alcôves bouleversées, est
@@ -405,7 +405,7 @@ qui ne peut souffrir aucune exception.
 « Vous ne devez pas non plus tolérer que, dans les enquêtes
 
 quinzième cahier de la deuxième série
-administratives dont ils sont chargés par leurs chefs hiérarchiques, les inspecteurs de l'enseignement primaire empiètent sur les attributions de la police ordinaire. Ils ne doivent non plus tenir aucun compte ni de rapports secrets,
+[p. 12] administratives dont ils sont chargés par leurs chefs hiérarchiques, les inspecteurs de l'enseignement primaire empiètent sur les attributions de la police ordinaire. Ils ne doivent non plus tenir aucun compte ni de rapports secrets,
 ni d'indications dont ils ne pourraient contrôler personnellement l'exactitude. Leurs enquêtes doivent être conduites de,
 telle façon que les intéressés puissent toujours avoir connaissance des griefs ou accusations formulés contre eux et
 
@@ -428,7 +428,7 @@ privée. Nous souhaitons que les nombreux collaborateurs de Jaurès à la Petite
 à de Jaurès et constants avec lui-même cessent de dénoncer les petits fonctionnaires, les petites gens quise sont
 mis dans la même situation que lui.
 
-‘“VÉRITÉ”
+[p. 13] ‘“VÉRITÉ”
 
 Sous ce titre, j'ai dit, il y a trois ans, aux lecteurs de
 la Petite République, qui j'étais, ce qu'étaient les miens.
@@ -457,7 +457,7 @@ l'inévitable et douloureux conflit de devoirs que la dis-_
 cordance présente du monde moral introduit jusque
 dans la vie intime et familiale, je les plains plus encore
 
-que je ne les méprise. L'Église, et c'est son droit,
+[p. 14] que je ne les méprise. L'Église, et c'est son droit,
 triomphe de ces contradictions; mais peut-être commetelle en cela quelque imprudence, car elle souligne ellemême la gravité des conflits de conscience que suscite
 la persistance de la tradition religieuse. Et l'implacable
 calcul politique par lequel elle met en scène ces mystères
@@ -484,7 +484,7 @@ cet universitaire avait librement émis son opinion dans « - son Manuel de l'Hi
 . J'avais demandé à notre ami Daniel Delafarge de
 vouloir bien nous éclairer sur ce débat. Nous publions
 
-Mon cher Péguy, À ?
+[p. 15] Mon cher Péguy, À ?
 
 Je ne me trompais pas quand je te disais que l'Universitaire de la Petite République avait écrit sur
 M. Brunetière des articles inexacts. Je viens de relire
@@ -507,7 +507,7 @@ L''Universitaire étudie quelques jugements de M. Brunetière: mais il veut obte
 donc un vrai réquisitoire qu'il compose, et les procédés
 qu'il emploie ne sont pas sans ressemblance avec ceux
 
-que, chaque jour, emploient les procureurs de la République ou les Commissaires du Gouvernement.
+[p. 16] que, chaque jour, emploient les procureurs de la République ou les Commissaires du Gouvernement.
 
 Je lis, dans la première colonne
 M. Brunetière s'en prend à Rabelais dont la morale facile
@@ -531,7 +531,7 @@ de savoir s'il s'est toujours obscur, c'est peut-être une
 Res lunpnre question de savoir s'il s'est
 - toujourscompris lui-même.
 HISTORIEN
-Différence de sens: dans un cas, on critique certaines
+[p. 17] Différence de sens: dans un cas, on critique certaines
 pages de Rabelais; dans l'autre on critiquerait son
 œuvre entière.
 Ce qui suit est moins inexact: du moins le journaliste reproduit-il exactement les textes qu'il cite; mais
@@ -551,7 +551,7 @@ première et la plus imporLe tante a été le réveil de
 l'idée chrétienne sous la
 À Jorme de l'idée janséniste.
 
-Négligeons toutes les différences de texte: la disparition des derniers mots de la phrase est assez inquiétante. Comment l'expliquer? Serait-ce qu'il faut à tout
+[p. 18] Négligeons toutes les différences de texte: la disparition des derniers mots de la phrase est assez inquiétante. Comment l'expliquer? Serait-ce qu'il faut à tout
 prix que M. Brunetière passe pour un jésuite?
 
 Je m'en tiens là pour le premier article.
@@ -584,7 +584,7 @@ ou seulement de déraison-
 (1) Je les ai toutes retrouvées, sauf deux. Voici, par ordre, les
 pages d'où elles sont tirées, 225, 221, 229, 235, 255 (première “hong
 
-De ses attaques à la De là ses attaques contre
+[p. 19] De ses attaques à la De là ses attaques contre
 religion qu'il considère à la religion qu'il considère
 Jois comme inhumaine et à la fois comme inhumaine,
 De uhonnelle. irrationnelle et « bonne
@@ -609,7 +609,7 @@ aussi, quoique à un moindre degré, en faisant les deux
 suppressions que j'ai signalées. Au surplus, ce qui rend
 les phrases citées suggestives, c'est qu'on est toujours
 
-tenté de prêter à un homme que l'on n'aime pas des
+[p. 20] tenté de prêter à un homme que l'on n'aime pas des
 intentions sournoises. En elles-mêmes, elles n'ont rien
 
 de très frappant, et on ne les trouverait assurément
@@ -664,7 +664,7 @@ sources, en expulsant les protestants, mais c'est la moralité publique qui en e
 fondements.
 Il est difficile, j'imagine, d'être plus net dans le blâme,
 
-et pourtant, c'est bien M. Brunetière qui a écrit ces
+[p. 22] et pourtant, c'est bien M. Brunetière qui a écrit ces
 lignes sévères.
 Plaisanterie, sans doute, que cette méthode de citation: mais ne pourrait-on pas dire aussi que les articles de Universitaire sont une plaisanterie prolongée.
 Entre les deux sans doute se trouve la vérité, toute
@@ -692,7 +692,7 @@ informé. On verra au ton du mémoire que l'auteur
 éprouvait une joie saine à le rédiger. Mieux vaut, quand
 on peut, l'action joyeuse que l'action maussade. ce
 
-Qu'il ne faut jamais se brouiller avec son curé
+[p. 23] Qu'il ne faut jamais se brouiller avec son curé
 En avril 1900, la Fédération socialiste de l'Yonne fit
 paraître à Sens un organe hebdomadaire: le Travailleur
 Socialiste. Dès les premiers jours, on y remarqua,
@@ -716,7 +716,7 @@ classe de maigres, très nombreuse, qui vit dans la gêne
 ou la misère après avoir accompli toutes les besognes
 
 quinzième cahier de la deuxième série
-“ennuyeuses, répugnantes, pénibles ou dangereuses de
+[p. 24] “ennuyeuses, répugnantes, pénibles ou dangereuses de
 la société; que dans chaque patrie, à la suite de guerres
 anciennes faites pour les beaux yeux des anciens souverains au temps où ils étaient absolus, il s'est développé, à l'égard des voisins, un sentiment de jalousie
 - et de haïne qui s'appelle le patriotisme; que ce sentiment patriotique n'est nullement fait d'amour et de
@@ -743,7 +743,7 @@ maintenant au roi d'Angleterre ou à l'empereur
 d'Allemagne.
 Or, il y avait à Sens un professeur qui, en dehors de
 ses classes, tenait des propos non moins abomix
-mables; il se disait socialiste, internationaliste, révolu- -
+[p. 25] mables; il se disait socialiste, internationaliste, révolu- -
 tionnaire; il avait assez peu de respect humain et assez
 peu de respect de lui-même pour faire sa société habi_tuelle d'ouvriers manuels, dont plusieurs étaient mal
 vêtus. C'était précisément M. Hervé.
@@ -775,7 +775,7 @@ Dieu aveugle ceux qu'il veut perdre!
 En novembre 1900, au départ de la classe, M. l'abbé
 
 quinzième cahier de la deuxième série
-Olivier convoqua les conscrits sénonais à une messe
+[p. 26] Olivier convoqua les conscrits sénonais à une messe
 solennelle où il devait prononcer un sermon patriotique.
 ne la veille même de cette imposante manifestation,
 voici ce qu'écrivit le Sans-Patrie dans Le Travailleur
@@ -803,7 +803,7 @@ Mes très chers frères,
 Au moment où les autorités civiles vous appellent à la
 caserne, il est de mon devoir de prêtre chrétien de vous
 
-révéler quelle est la pure doctrine évangélique à l'égard de
+[p. 27] révéler quelle est la pure doctrine évangélique à l'égard de
 toutes les violences, et de cette violence qui est la pire de
 toutes: la guerre, qui est la fin et le but du service militaire.
 La doctrine de Jésus à cet égard est claire et ne souffre
@@ -838,7 +838,7 @@ fusil, mettre à la raison ces pauvres gens, vos frères; pour
 ane lubie d'un chef d'État, il faudra, sans répliquer, vous
 
 gainzième cahier de la deuxième série
-ruer sur de pauvres gens nés en Allemagne, en Italie ou
+[p. 28] ruer sur de pauvres gens nés en Allemagne, en Italie ou
 
 en Angleterre qui ne demandent qu'à vivre en paix avec
 
@@ -874,7 +874,7 @@ actuel; ce pauvre clergé catholique, si étroit et si jouisseur, se réveillera
 morale quand l'archiprêtre viendra pour la première
 fois faire vibrer à ses oreilles la parole subversive du
 révolutionnaire Jésus ?
-La polémique s'engagea sur cette présomption. Voici
+[p. 29] La polémique s'engagea sur cette présomption. Voici
 la série des articles publiés par le Travailleur
 l'archiprêtre Olivier a pris au sérieux la plaisante allocution que notre camarade Sans-Patrie lui
 prêtait gratuitement dans notre dernier numéro; aucun
@@ -904,7 +904,7 @@ Voici donc qu'à la veille de votre départ pour la caserne,
 elle vous convie avec tous ceux qui vous aiment, au pied
 
 quinzième cahier de la deuxième série
-des autels, en vous disant: c'est ici qu'il faut se faire des
+[p. 30] des autels, en vous disant: c'est ici qu'il faut se faire des
 adieux quand on veut se revoir; en nous disant: priez
 pour ceux qui vont partir, car les jours d'absence auront
 leurs fatigues, leurs tristesses, leurs périls peut-être. Deman54 dez au Dieu des armées que ces fils de France triomphent
@@ -933,7 +933,7 @@ patriotisme est une vertu, que le Dieu qui a pleuré sur sa Le
 cité, qui est mort pour le monde les bras en croix, le cœur
 ouvert, nous commande d'aimer comme lui notre patrie
 jusqu'au sang, que quiconque depuis, vit et combat au serre ATTENTATS DANS L'YONNE
-vice de son pays est un être sacré; il ne fait pas seulement métier de soldat, il fait métier de christ, de sauveur,
+[p. 31] vice de son pays est un être sacré; il ne fait pas seulement métier de soldat, il fait métier de christ, de sauveur,
 et s'il vient à mourir, ce n'est pas une victime simplement,
 cest un martyr, car il a combattu pour les foyers et les
 autels, pro aris et focis. Vous donc, chers jeunes gens, qui,
@@ -964,7 +964,7 @@ n'en déplaise à M. l'archiprètre; — si nous n'avons pas
 inséré extenso, c'est que l'exiguïté du format du
 
 quinzième cahier de la deuxième série
-Travailleur socialiste nous oblige à nous montrer parci- monieux de ses colonnes même pour les correspondants
+[p. 32] Travailleur socialiste nous oblige à nous montrer parci- monieux de ses colonnes même pour les correspondants
 qui, comme M. l'archiprêtre Olivier, veulent bien se
 mettre gratuitement à notre disposition. Cependant,
 comme nous tenons à être agréable jusqu'au bout
@@ -993,7 +993,7 @@ entre gens bien élevés qui connaissent et observent toujours les égards mutue
 sùrement raison; aussi veuillez agréer l'assurance que de
 mon côté, à moins d'y'être contraint, je ne me départirai
 
-pas de l'esprit de charité et de mansuétude évangélique qui
+[p. 33] pas de l'esprit de charité et de mansuétude évangélique qui
 exclut toute provocation, — et vous savez si elle est venue
 de moi — mais ne défend jamais d'y répondre: j'y suis
 prêt, résigné plutôt, jusqu'au bout.
@@ -1026,7 +1026,7 @@ dit, voici le texte exact, authentique, qu'il leur aurait transmis, que je vous 
 transmettre avec ces explications vertu et dans la
 
 quinzième cahier de la deuxième série
-mesure du droit de réponse, dont votre courtoisie n'aura
+[p. 34] mesure du droit de réponse, dont votre courtoisie n'aura
 pas de peine, j'en veux être sûr, à me reconnaître le bénéfice.
 D'ailleurs, les reporters que j'ai vus dans mon auditoire, -
 facilement reconnaissables à l'églantine qui fleurissait leur
@@ -1055,7 +1055,7 @@ Sans doute un salarié, salarié de l'État, d'une pagnie ou d'un particulier, �
 sous peine de mise à pied, d'écrire sous sa signature
 ce qu'il pense de l'état social actuel et des puissants du
 jour. Ah! si je voulais, moi aussi, prêcher aux pauvres
-la résignation et le respect de toutes les autorités et de
+[p. 35] la résignation et le respect de toutes les autorités et de
 toutes les puissances établies, si je voulais chanter les
 louanges du régime capitaliste et de ses suppôts,
 l'Église catholique et l'armée, alors j'aurais licence de
@@ -1084,7 +1084,7 @@ adversaire politique, ou mieux d'une dénonciation voilée, discrète, jésuitiq
 au sujet que je dois traiter aujourd'hui, je souhaite
 quinzième cahier de la deuxième série
 
-l'archiprêtre de montrer au service de ses idées, s'il
+[p. 36] l'archiprêtre de montrer au service de ses idées, s'il
 y a pour lui un jour quelque danger à le faire, le courage et l'audace que je mets dès aujourd'hui, malgré
 
 mon pseudonyme, au service des miennes.
@@ -1123,7 +1123,7 @@ vous haïssent et priez pour ceux qui vous frappent et
 Je pourrais ajouter que lors de l'arrestation de Jésus,
 
 l'un de ses disciples, portant la main sur son épée, en
-frappa un des policiers et lui emporta l'oreille, ce que
+[p. 37] frappa un des policiers et lui emporta l'oreille, ce que
 é voyant, Jésus lui dit, au témoignage de Mathieu: « Re-
 mets ton épée en son lieu, car tous ceux qui auront
 pris l'épée périront par l'épée. »
@@ -1150,7 +1150,7 @@ Olivier ne saurait récuser sans danger pour son salut
 dans l'autre monde. Au fait, M. l'abbé Olivier ne le
 “connait peut-être pas. Peut-être n'a-t-il jamais entendu
 parler d'un certain texte, communément appelé la Vulquinzième cahier de la deuxième série
-x. géte, qui est Le seul texte des livres saints que l'Église
+x. [p. 38] géte, qui est Le seul texte des livres saints que l'Église
 catholique reconnaisse comme authentique et garantisse
 tel; peut-être ignore-t-il qu'un certain concile de Trente,
 réuni au seizième siècle pour enrayer les progrès du
@@ -1212,7 +1212,7 @@ trésors de sa vaste et inépuisable érudition. Oh! je ne fais
 pas difficulté, — c'est justice, — d'admirer sans réserve ce
 vase de science, cette encyclopédie vivante et écrivante. Bien
 plus, je me demande, étonné, par quelles recherches pak
-quinzième cahier de la deuxième série
+[p. 40] quinzième cahier de la deuxième série
 
 se avait toujours ignoré avant lui, ce que j'ignorerais encore
 
@@ -1265,7 +1265,7 @@ clarté qui le distingue, un texte qu'iltrouvera apparemment
 
 dans le même volume, s'il est complet, en saint Mathieu,
 
-du quae sunt Caesaris, Caesari; et un autre, qu'il trouvera
+du [p. 41] quae sunt Caesaris, Caesari; et un autre, qu'il trouvera
 sets 2 et 4: qui resistit potestati, Dei ordinationi resistit…
 est, vindex iram qui malum agit. Priez-le de relire Se.
 en saint Mathieu, chapitre vi, l'histoire du centurion
@@ -1296,7 +1296,7 @@ veuille donc attendre la fin de la démonstration de notre
 camarade. .
 
 quinzième cahier de la deuxième série
-l'archiprêtre « qui est plus généreux » que notre
+[p. 42] l'archiprêtre « qui est plus généreux » que notre
 se ami, dit-il, et qui sans doute aussi est plus riche
 (M. l'abbé ne suit-il pas en toutes choses les préceptes
 de Jésus, ses préceptes sur la pauvreté comme ses préceptes sur la non résistance au mal par la violence
@@ -1320,7 +1320,7 @@ l'affirmais, exacte, fidèle et littérale. M. l'abbé n'en
 souffle plus mot. J'aurais voulu que franchement, carré
 ment, il avouât que sur le premier point c'est moi qui
 ai raison.
-Peu importe, d'ailleurs, puisque M. l'abbé Olivier bat
+[p. 43] Peu importe, d'ailleurs, puisque M. l'abbé Olivier bat
 en retraite. Il bat en retraite, maïs il revient à la charge
 avec de nouveaux textes dont je ne songe pas à nier
 l'existence. Il s'agit de savoir s'ils infirment véritable- -
@@ -1351,7 +1351,7 @@ les rudes et formelles paroles du sermon sur la montagne.
 à J'ai le regret de déclarer à M. l'abbé Olivier que ces
 
 quinzième cahier de la deuxième série
-quatre textes prouvent encore moins que les textes de
+[p. 44] quatre textes prouvent encore moins que les textes de
 Paul.
 Celui où il est question du centurion (Matthieu, vm) -
 ne prouve absolument rien; que nos lecteurs en jugent.
@@ -1377,7 +1377,7 @@ scène exactement résumée: Des dévots, juifs, ennemis;
 des doctrines nouvelles de Jésus, essayèrent dele perdre
 en_lui arrachant par surprise une parole imprudente,
 quelque propos subversif contre l'autorité. Ils vinrent
-« Maître, nous savons que tu es véritable, que tu enseignes la voie de Dieu en vérité et que tu ne te soucies
+« Maître, nous savons que tu es véritable, que tu [p. 45] enseignes la voie de Dieu en vérité et que tu ne te soucies
 de personne: car tu ne regardes point à l'apparence des
 hommes. «
 Dis-nous donc ce qu'il te semble de ceci: Est-ilpermis de payer le tribut à César ou non? Et Jésus, connaissant leur malice, leur répondit: Hypocrites, pourquoi me tentez-vous? Montrez-moi la monnaie du tribut;,
@@ -1406,7 +1406,7 @@ directement, franchement à la question qu'on lui pose,
 au sujet de l'impôt, il répond finement — par un propos
 
 quinzième cahier de la deuxième série
-très vague et fort peu compromettant: « Rendez à César
+[p. 46] très vague et fort peu compromettant: « Rendez à César
 ce qui est à César, et à Dieu ce qui est à Dieu ».
 Mais ce qui est à Dieu, Jésus a précisément pris le
 soin de nous le dire ailleurs: le sermon sur la montagne n'a pas d'autre but. C'est là que se trouvent, tout
@@ -1427,7 +1427,7 @@ aux yeux des athées épris d'idéal, est une des pages les
 marque une étape capitale dans son évolution vers la
 fraternité universelle, et dites-moi ce qui reste de
 grand dans le christianisme?
-(A suivre) :
+[p. 47] (A suivre) :
 
 La quatrième et dernière de M. l'Archiprètre
 Nous recevons de M. l'abbé Olivier la lettre suivante:
@@ -1459,7 +1459,7 @@ n'ont pas dépisté nos lecteurs, soyez-en sûr.
 J'ai voulu établir que d'autres textes évangéliques prescrivent l'obéissance aux pouvoirs établis, sauf en ce qui
 est contraire à la loi de Dieu, comme vous dites fort justement, qu'ils imposent la solde de tous les. tributs, qu'ils
 autorisent la puissance du glaive, qu'ils justifient le recruquinzième cahier de la' deuxième série
-tement des milices publiques. C'est fait, et vos subtilités
+[p. 48] tement des milices publiques. C'est fait, et vos subtilités
 chinoises et vos discussions byzantines ne donnent le
 change à personne, ayez-en l'assurance.
 En somme, provoqué, j'ai répondu. — C'était mon droit.
@@ -1494,7 +1494,7 @@ teront l'un et l'autre nos amis respectifs, assis sur des
 bancs divers, les miens à celui des calomniés, les vôtres à …
 celui des calomniateurs.:
 Archiprêtre de Sens
-Cette fois, ce n'est plus une retraite, c'est une
+[p. 49] Cette fois, ce n'est plus une retraite, c'est une
 déroute: M. l'Archiprêtre, qui déjà esquissait un prudent mouvement en arrière et ne soufllait plus un mot
 du texte évarigélique que Sans-Patrie lui mettait sous le
 nez, aujourd'hui se sauve à toutes jambes, en lançant
@@ -1524,7 +1524,7 @@ confondu avec un autre prêtre d'une autre ville du
 diocèse, actuellement curé de V... Nous rectifions notre
 
 quinzième cahier de la deuxième série
-erreur plus loin et nous exprimons à MM. les Vicaires
+[p. 50] erreur plus loin et nous exprimons à MM. les Vicaires
 de la cathédrale tous nos regrets de les avoir mêlés
 une histoire à laquelle ils sont restés étrangers.
 Mais nous espérons que, malgré notre rectification,
@@ -1553,7 +1553,7 @@ l'Archiprètre — envers qui nous voulons être juste
 — n'a pas craint de nous en faire un peu en écrivant.
 dans nos colonnes: sitôt que le public sénonais a
 appris qu'il pouvait lire dans notre journal un sermon
-authentique de M. l'Archiprètre, il s'est précipité sur ce
+[p. 51] authentique de M. l'Archiprètre, il s'est précipité sur ce
 morceau de haute éloquence et aussitôt notre tirage a
 augmenté dans des proportions inespérées. Aussi est-ce
 avec un véritable chagrin que nous nous voyons privé
@@ -1588,7 +1588,7 @@ que vous avez omise au bas de la vôtre et dont la cour-
 
 - quinzième cahier de la deuxième série
 
-- toisie la plus élémentaire fait un devoir à tous les gens
+[p. 52] - toisie la plus élémentaire fait un devoir à tous les gens
 bien élevés; permettez-moi, dis-je, de vous saluer avec tout
 
 le respect que je vous dois.
@@ -1616,7 +1616,7 @@ où M. l'abbé Olivier me déclare qu'il persiste à trouver
 de casuistique. En bon français, cette phrase alam-…
 biquée et entortillée signifie simplement que ma tra=
 
-duction est exacte, mais que mon commentaire, mon
+[p. 53] duction est exacte, mais que mon commentaire, mon
 interprétation du texte évangélique ne l'est pas. Autrement dit, l'Évangile dit bien: « Ne résiste point à la
 violence, mais si quelqu'un te frappe à la joue droite,
 présente-lui aussi l'autre l'Évangile dit bien encore
@@ -1644,7 +1644,7 @@ et plausible.
 Il y a d'abord l'interprétation étroite, littérale, rigoureuse: « Le Christ a formellement interdit derépondre
 
 quinzième cahier de la deuxième série
-à à la violence par la violence et a ordonné d'aimerses
+[p. 54] à à la violence par la violence et a ordonné d'aimerses
 me ennemis; donc un chrétien ne peut se prêter à aucun
 acte de violence à main armée: il ne peut tuer; ilne
 peut être soldat, car la fin du métier militaire c'estla
@@ -1675,7 +1675,7 @@ a”: sans violence, passivement, de contribuer à la défense
 armée du pays; au dix-septième siècle, les Quakers,
 : autre secte protestante encore nombreuse en Amérique,
 
-s'est obstinément refusée et se refuse encore au service
+[p. 55] s'est obstinément refusée et se refuse encore au service
 militaire; enfin, en notre siècle, en Russie, des villages
 entiers ont refusé au nom de l'Évangile de servir dans
 larmée du tsar. Ces doux réfractaires, les Doukhobors, ont répondu aux policiers et aux soldats du tsar:
@@ -1733,7 +1733,7 @@ de la parole du maitre galiléen? Son devoir est tout
 tracé. Il doit rappeler à ces jeunes hommes que l'idéal
 à atteindre c'est la fin de toute haine nationale, de toute »
 guerre, de toute violence; que la défense du territoire de
-peut seule justifier une violation des principes de.
+[p. 57] peut seule justifier une violation des principes de.
 l'Évangile; mais que toute guerre offensive, toute guerre
 qui tend à détruire par la violence les foyers et les
 autels d'un autre peuple est une abomination à laquelle
@@ -1765,7 +1765,7 @@ parole sublime de Jésus.
 - Pour M. l'abbé Olivier « quiconque, depuis (depuis
 
 é quinzième cahier. de la deuxième série
-Jésus), vit et combat au service de sa patrieestun être
+[p. 58] Jésus), vit et combat au service de sa patrieestun être
 sacré; il ne fait pas seulement métier de soldat, il fait
 métier de christ, de sauveur et s'il vient à mourir, ce.
 n'est pas une victime simplement, c'est un martyr,
@@ -1795,7 +1795,7 @@ n'a appris l'histoire que dans le manuel du P. Loriquet.
 Mon distingué contradicteur ne semble-til pas croire,
 en effet, que les héros qu'il propose à l'admiration des
 à conscrits n'ont jamais combattu que pour la défense de
-la patrie, des foyers et des autels? Ne croit-il pas bonnement que les armées n'ont servi et ne servent qu'à ce:
+la patrie, des foyers et des autels? Ne croit-il pas [p. 59] bonnement que les armées n'ont servi et ne servent qu'à ce:
 rôle défensif? Voyons? est-ce qu'ils défendaient leurs
 foyers et leurs autels les soudards napoléoniens qui
 ont envahi et saccagé la Prusse en 1806, qui ont voléet
@@ -1826,7 +1826,7 @@ des millions de catholiques contre les musulmans qui
 occupaient Jérusalem: ce furent les cmæisades. Lors de
 
 quinzième cahier de la deuxième série
-É “la première, il y eut un tel carnage d'infidèles que dans
+É [p. 60] “la première, il y eut un tel carnage d'infidèles que dans
 l'un de leurs temples, le sang s'élevait jusqu'à la bride
 des chevaux, à quelques pas de l'endroit où avait été
 “304 crucifié celui qui avait apporté au monde l'Évangile de

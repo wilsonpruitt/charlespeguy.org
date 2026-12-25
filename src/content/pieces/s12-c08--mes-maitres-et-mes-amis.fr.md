@@ -247,7 +247,7 @@ pour indiquer au lecteur français ce qu'étaient en Suisse les
 4 apprentissage de la vie publique.
 
 mes maîtres et mes amis LEE ‘#4
-rechanter avec eux le Gaudeamus, pour réciter avec eux
+[p. 18] rechanter avec eux le Gaudeamus, pour réciter avec eux
 Othello ou Britannicus, pour les aimer et en jouir dans le
 passé et laisser retentir à mon oreille ces vieux refrains
 d'un temps qui n'est plus. (1) 4 à
@@ -280,7 +280,7 @@ d'amitié subsiste toujours vivace.
 (2) On sait combien les habitants des régions montagneuses
 restent attachés à leur pays.
 
-pays, autrement j'aurais déjà fait venir par-ci par-là de
+[p. 19] pays, autrement j'aurais déjà fait venir par-ci par-là de
 belles et bonnes montagnes, un lac comme celui de Genève,
 un Rhône, etc, enfin tout ce qu'il faudrait pour égayer
 ici un quasi-genevois comme moi, car nous n'avons jusqu'à
@@ -323,7 +323,7 @@ cultivée dans de certaines limites, est un délassement nécessaire pour conser
 je perds tout ce que j'avais et je ne trouve pas ce que je
 
 ne mes maîtres et mes amis GITE
-cherche. (1) Il ne faut abuser ni de son corps, ni de son
+[p. 20] cherche. (1) Il ne faut abuser ni de son corps, ni de son
 esprit, ni de son cœur, sous peine de les étioler et de les du
 Tu vois que je prêche la distraction aujourd'hui, et c'est
 probablement parce que je n'en puis plus prendre. L'homme
@@ -357,7 +357,7 @@ avec moi sur tous ces tableaux et pour m'aider à les com-
 (1) On remarquera dans toutes ces lettres les effets du surme- à
 nage intellectuel rendu nécessaire par les examens.,
 
-À prendre en me disant: Voilà où est la difficulté surmontée;
+[p. 21] À prendre en me disant: Voilà où est la difficulté surmontée;
 ; là, ce n'est qu'un cliché, mais le trait de génie est ici.
 De loin on ne peut guère causer peinture, encore moins
 philosophie ou théologie. Tu me demandais cependant le
@@ -389,7 +389,7 @@ Robert, éditeur, 1908).
 
 mes maîtres et mes amis VOTE
 
-profond de la nature, qui me rappeile celui de saint
+[p. 22] profond de la nature, qui me rappeile celui de saint
 François d'Assise, et me séduit par ses affinités avec le
 panthéisme. ..
 
@@ -426,7 +426,7 @@ les pèlerins se rendant aux sanctuaires.
 
 C'est grand, c'est calme, c'est fort; on ne se lasse pas de
 
-regarder passer et d'écouter chanter. l'on fait toutes
+[p. 23] regarder passer et d'écouter chanter. l'on fait toutes
 - sortes deréflexions conscientes ou inconscientes, que domine
 à une impression particulière, celle de l'entrainement. — On
 lPéprouve en face des glaciers. Ces masses énormes qui
@@ -466,7 +466,7 @@ fait vivre.
 : Comprends-tu? Je te parle peut-être suisse allemand. Que
 
 mes maîtres et mes amis DEA
-veux-tu? Chacun parle son langage et les bons
+[p. 24] veux-tu? Chacun parle son langage et les bons
 n'en méprisent aucun, pas même celui des singes,
 existe.
 
@@ -501,7 +501,7 @@ j'espère que bientôt tu viendras grossir le nombre de ses
 (r) Ces pages étaient déjà chez l'imprimeur quand la mort m'a:
 enlevé ce cher ami.
 
-cieux, sévère dans sa critique et peu encourageant, mais
+[p. 25] cieux, sévère dans sa critique et peu encourageant, mais
 À c'est, je crois, une qualité pour un professeur et, sur ce
 4 point, tu penseras comme moi. Il est très artiste et son
 - enseignement n'a rien.de routinier. Quant à l'atelier, ce
@@ -536,7 +536,7 @@ Tu me fais plusieurs questions sur la vie d'un rapin à
 Paris, je vais Le répondre: En été il n'y a modèle à l'atelier
 
 mes maîtres et mes amis ARE
-que de 7 heures à midi. Le travail à l'École a lieu de
+[p. 26] que de 7 heures à midi. Le travail à l'École a lieu de
 4 heures à 6 heures. Vers 11 heures nous prenons une
 3 demi-heure pour déjeuner, les uns à l'atelier, les autres
 chez le marchand de vin du coin, où pour 13 sous nous
@@ -570,7 +570,7 @@ par la famille Darier. Je me sentais entouré d'une atmosphère de bienveillance
 et Charles m'ont mené aux bords du Rhône et nous nous
 sommes baignés dans une sorte de salle de bains naturelle,
 
-formée par le fleuve bleu, si pur, sous les ombrages d'arbres
+[p. 27] formée par le fleuve bleu, si pur, sous les ombrages d'arbres
 centenaires, dont les rameaux retombent dans ‘l'eau. Je ne
 connais rien de plus ravissant que ces campagnes verdoyantes, ces collines si pittoresquement accidentées et
 cette mystérieuse retraite, ce petit golfe si bien fermé, où
@@ -600,7 +600,7 @@ luttes morales dont le haut exemple mérite d'être
 signalé.
 
 mes maîtres et mes amis SAT
-.. Comme beaucoup de jeunes gens très travailleurs,
+.. [p. 28] Comme beaucoup de jeunes gens très travailleurs,
 mon ami éprouva, à la suite de ses examens, les déplo- À
 rables effets physiques du surmenage intellectuel. « )
 
@@ -637,7 +637,7 @@ les montagnesique je n'ai jamais quitiées… à
 Cher ami, j'ai trouvé, j'ai trouvé! Je pars à la fin de ce;
 mois pour l'Allemagne. Tout est au-delà de mes plus audacieuses espérances. Mon élève n'est pas un de ces bambins LA
 
-desept ans auxquels on me proposait de remémorer l'alphabet, c'est un jeune homme de quinze ans, un compagnon
+[p. 29] desept ans auxquels on me proposait de remémorer l'alphabet, c'est un jeune homme de quinze ans, un compagnon
 . d'études et d'idées. Je vais en Allemagne; c'est une bien
 grande bénédiction, car après avoir eu ce beau pays en
 perspective pendant toutes mes études, il m'était bien dur
@@ -674,7 +674,7 @@ courage et je répondis: « Monsieur, je ne suis pas obligé de
 partir, je puis attendre chez moi, et si Madame maintient
 
 mes maîtres et mes amis
-ses propositions, je répondrai d'emblée que je ne puis
+[p. 30] ses propositions, je répondrai d'emblée que je ne puis
 les accepter. » — Après cet excès de courage, désolé de
 refuser pour ce misérable argent une place qui me convenait
 si bien, je! laissai mon théologien et la dame délibérer
@@ -705,7 +705,7 @@ tu pourras le diriger à ton gré. Tu lui feras aimer l'étude,
 tu élèveras ses idées... Je vois déjà accompli tout le bien que!
 tu vas faire,
 
-- J'aime beaucoup ton étonnement républicain de trouver
+[p. 31] - J'aime beaucoup ton étonnement républicain de trouver
 des idées élevées chez de grands personnages. Il ne faut
 È pourtant pas juger d'avance la moralité des gens avec un
 parti pris exclusif, et de ce que les fortunes médiocres sont
@@ -757,7 +757,7 @@ En ce temps-là les bibliophiles trouvaient encore quelques
 occasions,
 
 mes maîtres et mes amis
-rougissante, réduite par la faim à ce triste métier, Hier, elle
+[p. 32] rougissante, réduite par la faim à ce triste métier, Hier, elle
 est revenue en grande toilette, riant d'un rire effronté,.4:18)
 sachant déjà répondre à tout. Quinze jours avaient suffi À
 pour amener en elle cette transformation.
@@ -792,7 +792,7 @@ vice. (2) Vois-tu, je le sens bien, j'ai laissé mon cœur à
 (1) Je croyais alors à un auteur unique des poèmes homériques.
 (2) Cette impression me semble aujourd'hui très exagérée.
 
-Genève. C'est que j'ai vécu ces douces années où j'étais
+[p. 33] Genève. C'est que j'ai vécu ces douces années où j'étais
 
 là heureux et où j'avais si bien conscience de mon bonheur;
 
@@ -839,7 +839,7 @@ pas la première place qui lui fut offerte. Les avantages:
 sens moins anthropomorphique, cette évolution constitua lévénement le plus grave de ma vie. (Voir mes Remarques sur la Monadologie)
 
 mes maîtres et mes anus
-pécuniaires comptaient peu dans sa décision. Il ne sera
+[p. 34] pécuniaires comptaient peu dans sa décision. Il ne sera
 pas inutile de montrer à quels sentiments délicats il Yi)
 ù obéissait, car ce sont là des exemples qu'on peut
 souhaiter de voir plus souvent suivis. FS.
@@ -880,7 +880,7 @@ pénétrer dans votre famille et votre vie. Les conditions #4
 pécuniaires sont très avantageuses, mais ce n'est pas pour
 moi la grande affaire. Mon élève a dix ans et demi, c'est bien ce
 
-À enfant, bien idiot. Il se peut que j'accepte et que j'essaie
+[p. 35] À enfant, bien idiot. Il se peut que j'accepte et que j'essaie
 É quelques mois (elle passe l'hiver en Suisse), au bout desf quels toute la principauté retournera en Russie et moi à
 À Genève, où je continuerai à chercher.
 Je suis à mon aise avec toi. Pour ces affreuses démarches,
@@ -912,7 +912,7 @@ même celle qui m'est le plus chère. Enfin c'est aujourd'hui
 (1) Étudiants de la Société de Zofingue.
 
 Ines: maires et Mmes \amus PEN ONE
-dimanche, jour de repos; j'ai promené mes élèves et je. du)
+[p. 36] dimanche, jour de repos; j'ai promené mes élèves et je. du)
 puis m'occuper un peu de moi, pendant qu'ils jouent à “Na
 cache-cache. (N. L'aîné a seize ans, le cadet quatorze)
 Me voici donc\ à trois cents lieues de mon beau pays, à
@@ -946,7 +946,7 @@ composions, où nous faisions des critiques littéraires et
 historiques, sur Louis XI « précurseur de la Révolution
 française où nous fabriquions des passages de vieux -
 chroniqueurs, en mettant de la naïveté dans notre orthographe? Et ces lectures d'Homère, à tout moment interrompues par un silence d'admiration, ou bien encore par
-des commentaires très éloignés du texte, et qui nous ramenaient à la Société de Belles-Lettres, aux intrigues électorales et à la chasse au candidat. Quelquefois ne comprenant
+des commentaires très éloignés du texte, et qui nous [p. 37] ramenaient à la Société de Belles-Lettres, aux intrigues électorales et à la chasse au candidat. Quelquefois ne comprenant
 pas bien le grec, nous imaginions un sens nous faisions
 :dire à Homère des choses magnifiques. Quel génie! disionsnous, et quels étaient nos rires, quand la traduction latine
 nous montrait notre erreur!
@@ -981,7 +981,7 @@ avec l'Enfant Jésus; elle montre au religieux le sein nu qui
 a nourri le Fils de Dieu.
 Quant à Vélasquez, le musée renferme une foule de ses
 
-mes maîtres et mes amis à
+mes maîtres et mes amis [p. 38] à
 portraits équestres de princes et de grands personnages -
 espagnols; Philippe IV et Charles enfant ont été peints!
 par lui plusieurs fois. Tu sais que ces rois étaient de pauvres
@@ -1019,7 +1019,7 @@ Société de Belles-Lettres) nous faisions passer et repasser
 sur les ponts, sur les quais, le fil d'une interminable et
 délicieuse conversation.
 
-Bien souvent, cher ami, j'envie ton sort. Quelle vocation
+[p. 39] Bien souvent, cher ami, j'envie ton sort. Quelle vocation
 
 - est la tienne! Tu vis constamment dans le beau, dans l'art,
 tu n'as pas besoin comme moi de sortir de toi-même et de
@@ -1062,7 +1062,7 @@ une série de galeries voûtées, et je me dirige vers l'église
 du monastère.
 
 mes maîtres et mes amis
-C'est alors que je revins peu à peu de mon désappointement. Ces grandes voûtes de granit massif, nues ougarnies
+[p. 40] C'est alors que je revins peu à peu de mon désappointement. Ces grandes voûtes de granit massif, nues ougarnies
 de sévères peintures4le batailles, préparent l'effet grandiose
 que le temple devait me produire pour toujours. Non, de ma A
 vie je n'oublierai cette magnificence. De massifs piliers
@@ -1097,7 +1097,7 @@ moins possible.
 Avant d'être mis dans le caveau, le cadavre d'un roi
 d'Espagne est déposé au pourrissoir. On appelle ainsi une
 
-: grille qu'un fort courant d'eau lave intarissablement et où
+: [p. 41] grille qu'un fort courant d'eau lave intarissablement et où
 le corps mort reste, jusqu'à ce que toutes les chairs aient
 été enlevées. Les blanchis sont alors portés au Panthéon.
 Nous avons passé devant une galerie d'où l'on peut entendre
@@ -1144,7 +1144,7 @@ L'invincible Armada est détruite. »
 Pardonne-moi, cher ami, cette longue histoire, Mais
 
 mes maîtres et mes amis
-quand je suis revenu de l'Escurial, l'imagination remplie de;
+[p. 42] quand je suis revenu de l'Escurial, l'imagination remplie de;
 tristesse et de grandeur, j'ai jeté pêle-mêle sur le papier ces.
 impressions que je t'envoie, car c'est là le seul moment de
 joie vraiment poétique, de grand bonheur que j'aie passé
@@ -1180,7 +1180,7 @@ supprima l'ordre des Jésuites, mais dut donner sa démission en
 (2) « Don Quichotte est autre chose que la poésie grecque,
 quelque chose qui n'est pas inférieur. » (Note de J. Nicole)
 
-entendu vaguement parler, — a été reçu à coups de fusil
+[p. 43] entendu vaguement parler, — a été reçu à coups de fusil
 par des gens de Saint-Gervais.
 Ces détails t''ennuient probablement, mais moi qui venais
 d'un pays où l'on se meurt d'ennui, toute cette politique
@@ -1219,7 +1219,7 @@ de licence à la Sorbonne. Ses professeurs le nommèrent aussitôt
 répétiteur à l'Ecole des Hautes Etudes.
 
 mes maîtres et mes amis CNP AN
-coteau de Prégny? Ce souvenir m'est revenu ces derniers il
+[p. 44] coteau de Prégny? Ce souvenir m'est revenu ces derniers il
 jours avec une force singulière. Nous repassions du Taeite
 pour nos examens. Je vois parfaitement les deux hauts!
 peupliers, tout près du lac; nous étions étendus sur l'herbe.
@@ -1258,7 +1258,7 @@ mariage et la famille, en perpétuant la vie, font oublier la fin de
 l'être individuel. Le célibat doit être compté au nombre des causes
 principales de l'hypocondrie.
 
-un nègre; je ne me sens pas digne d'eux. Oh! si je demeu-
+[p. 45] un nègre; je ne me sens pas digne d'eux. Oh! si je demeu-
 (9 rais à Paris, si nous pouvions reprendre le soir notre
 
 Homère, chant II de l'Odyssée, où nous en sommes restés
@@ -1296,7 +1296,7 @@ collection de vases grecs, les chefs-d'œuvre de la Pinacothèque et de la Glypt
 
 Jules Nicole passa six années en Russie.
 
-mes maîtres et mes amis PA)
+[p. 46] mes maîtres et mes amis PA)
 .… J'ai dans une jolie chambre ceux de mes Grecs,
 Romains et Espagnols dont je n'ai pu décidément pas me
 séparer; et pourtant il me semble, quand je les fais causer, À
@@ -1328,7 +1328,7 @@ Sérieusement, n'exagères-tu pas la part, que je crois très
 grande, du sujet? (Je te parle comme Balavoine, lors des
 fameuses discussions sur l'objectif). Ne crois-tu pas que
 
-; cette fièvre, cette exaspération que tu décris si bien, doivent
+; [p. 47] cette fièvre, cette exaspération que tu décris si bien, doivent
 fatiguer et à la longue tuer l'imagination? crois-tu enfin
 qu'il faille faire de tels efforts au devant des idées, et qu'il
 ne soit pas plus sage de ne pas tant s'agiter, ce qui les
@@ -1372,7 +1372,7 @@ par la seule largeur du lac. Il y a des moments où je me
 demande si c'est bien possible,
 
 .. mes maîtres et mes amis Pate
-Tiens, l'autre jour je feuilletais un vieux portefeuille que
+[p. 48] Tiens, l'autre jour je feuilletais un vieux portefeuille que
 je m'obstine à porter et à user malgré les rieurs; un vieux
 portefeuille où j'entasse depuis sept ans toutes sortes de
 choses, et que j'ai entamé de tous les côtés à la fois, sans
@@ -1407,7 +1407,7 @@ que si j'avais été avec toi le voir jouer au ThéâtreFrançais, (1) j'aurais 
 (1) Par Sarah-Bernhardt et Mounet-Sully, jeunes tous les deux
 alors.
 
-tout celle d'un grand poète, mais la lecture ne m'a pas
+[p. 49] tout celle d'un grand poète, mais la lecture ne m'a pas
 ému: la pièce me paraît froide et les personnages manquer
 tout à fait de personnalité. Ils déclament, ils disent de très
 beaux vers, mais je me les représente tous avec la même
@@ -1441,7 +1441,7 @@ PART EN DUMAS
 
 mes maîtres et mes amis A
 
-est une sorte de Trissotin doublé de Vadius, au débit
+[p. 50] est une sorte de Trissotin doublé de Vadius, au débit
 parole d'un sourire fin et d'un clignement d'yeux plein de
 sous-entendus. Je tâche de ne pas le regarder; il faudrait
 presque aussi ne pas l'entendre. Malgré cela, il a du savoir y
@@ -1481,7 +1481,7 @@ et l'architecture comme trois vieilles édentées, à la tête
 branlante, qui rabächent d'une voix éteinte les souvenirs
 de leur jeunesse. Accablées sous le poids de leur propre
 
-histoire, elles ont perdu toute liberté d'allure, et n'ont
+[p. 51] histoire, elles ont perdu toute liberté d'allure, et n'ont
 plus la force de digérer leur érudition. — Heureusement
 un rayon de soleil suffit pour dissiper ces vapeurs mélancoliques.
 
@@ -1502,7 +1502,7 @@ cela si fortement marqué à son empreinte personnelle!
 Quelle merveille! Il faudra qu'un jour ou lautre nous
 
 sa lerve l'Anti
-quité et
+[p. 55] quité et
 
 Comme mes amis Nicole, Doret, Balavoine et Rœhrich, Léonard Lugardon (1801-1884) était: un Genevois
 de la vieille roche. Ces nobles âmes ont la pureté des
@@ -1527,7 +1527,7 @@ posée aujourd'hui et la discussion ne porte pas seulement sur le
 dessin.
 
 mes maîtres et mes amis RATES
-à d'anciennes traditions, affirment l'hégémonie de la
+[p. 56] à d'anciennes traditions, affirment l'hégémonie de la
 raison; ils préconisent les mesures exactes, les contours
 précis, et demandent à une étude d'après nature d'être
 une copie scientifiquement fidèle.
@@ -1561,7 +1561,7 @@ A quoi bon étudier un œil ou une bouche, si l'on n'est
 
 pas encore certain de la place et des dimensions de la
 
-11 tête? Si les grandes lignes sont exactes, les détails
+11 [p. 57] tête? Si les grandes lignes sont exactes, les détails
 viendront d'eux-mêmes, ce sera un plaisir et presque
 
 un jeu de compléter une indication déjà excellente.
@@ -1597,7 +1597,7 @@ idéalistes sont à base de réalisme.
 
 mes maîtres et mes amis
 
-Afin de donner à ses élèves une certaine sûreté de
+[p. 58] Afin de donner à ses élèves une certaine sûreté de
 main, et pour les habituer à réfléchir avant de tracer
 une ligne, Lugardon nous faisait dessiner sur une
 feuille de papier collée sur une planche, à la façon des.
@@ -1631,7 +1631,7 @@ parade de sa virtuosité; il a un coup de pinceau magistral, « à la Vélasquez
 moins qu'il ne se perde dans les virgules ou dans un
 pointillé monotone et papillotant. Le public a raison de
 
-à ne pas apprécier beaucoup ces tours de force. Les procédés très simples qui furent employés par les primitifs
+[p. 59] à ne pas apprécier beaucoup ces tours de force. Les procédés très simples qui furent employés par les primitifs
 et aussi par Léonard, par Michel-Ange, Raphaël, Titien,.
 Corrège et bien d'autres, sont plus modestes et conservent peut-être quelque mérite, bien qu'aujourd'hui
 
@@ -1676,7 +1676,7 @@ ce problème nous mènerait trop loin.
 
 mes maîtres et mes amis “our
 
-Une bonne méthode devrait avoir assez de souplesse
+[p. 60] Une bonne méthode devrait avoir assez de souplesse
 pour varier selon les tempéraments individuels. On
 peut remarquer que chaque artiste commence par ce
 qui lui semble le plus important. L'ébauche d'un coloriste ne ressemble en rien à celle d'un dessinateur, ni à
@@ -1702,7 +1702,7 @@ traditions de science sérieuse et de gravité convaincue
 que David avait remises en honneur, il repoussait
 l''emphase théâtrale, la froideur figée du mauvais classicisme, ses formules servilement calquées sur les médiocres statues de la décadence romaine. Mais il ne se
 
-laissa pas non plus entraîner aux violences désordon-
+[p. 61] laissa pas non plus entraîner aux violences désordon-
 
 : nées, aux sentiments excessifs, ni à la recherche systématique des contrastes, dont les romantiques abusaient
 alors. Le retour à la nature, mais à une vérité choisie,
@@ -1735,7 +1735,7 @@ J'ajouterai encore quelques mots sur l'homme privé.
 Je voudrais dire la noblesse et l'élévation de son caractère, son inépuisable bonté, son enthousiasme pour les
 belles actions et les belles pensées. Quelle inaltérable
 bienveillance! quel dévouement à ses convictions artismes maîtres et mes amis PERS]
-tiques et religieuses, quelle abnégation! Près de Lugardon, à le voir, à l'entendre, on se sentait devenir meilleur.
+[p. 62] tiques et religieuses, quelle abnégation! Près de Lugardon, à le voir, à l'entendre, on se sentait devenir meilleur.
 De temps en temps, il invitait ses élèves à passer chez
 lui la soirée; il feuilletait avec nous quelque beau recueil À
 de gravures, celles de Marc-Antoine, par exemple; alors
@@ -1763,7 +1763,7 @@ Cher Monsieur Milliet,
 J'ai été touché de votre bien aimable lettre et de tous les
 sentiments affectueux que vous conservez pour moi.
 
-J'aurais voulu vous répondre plus tôt, mais voilà bientôt
+[p. 63] J'aurais voulu vous répondre plus tôt, mais voilà bientôt
 six semaines que je suis au lit, souffrant beaucoup. On me
 cautérise avec le fer rouge mon pauvre genou. C'est
 M. Binet qui me soigne. Qui sait combien de temps il me
@@ -1808,7 +1808,7 @@ que vous réussirez, si vous êtes vigilant et attentif dans
 une des chapelles de l'église Notre-Dame de Lorette.
 
 .. mes maîtres et mes amis
-le choix de vos études. Voyez quelquefois M. Perrin,
+[p. 64] le choix de vos études. Voyez quelquefois M. Perrin,
 vous conseillera.
 
 Adieu, mon cher élève, rappelez-vous quelquefois votre
@@ -1851,7 +1851,7 @@ ce qui est tout ce qu'il y a de plus triste.
 
 (1) Alf. Tonnellé. Fragments sur l'Art et la Philosophie.
 
-à Comparer les ouvrages des grands maîtres entre eux,
+[p. 65] à Comparer les ouvrages des grands maîtres entre eux,
 pour les analyser, apprendre à les connaître. Rechercher la
 
 bonne compagnie, pour un peintre qui aime son art, c'est
@@ -1905,7 +1905,7 @@ Lise furésimple et sors de science
 mmes et sur les
 
 mes maîtres et mes amis
-nature semble laide, parce qu'elle supprime tout ce qui
+[p. 66] nature semble laide, parce qu'elle supprime tout ce qui
 fait la véritable gloire de l'homme et son légitime orgueil. Avec une brutalité cynique, elle étale la verrue;
 sur le front de l'homme illustre: Vous savez bien, un
 tel, le grand peintre, le poète sublime? Eh bien, le
@@ -1936,7 +1936,7 @@ Aujourd'hui certains photographes sont devenus de véritables
 artistes, manifestant leur goût par le choix des motifs et des effets de
 lumière, Quant aux verrues ou aux rides, ils ne les effacent que trop,
 
-Je dois à l'obligeance de mademoiselle Danielle Plan la
+[p. 67] Je dois à l'obligeance de mademoiselle Danielle Plan la
 notice suivante, extraite d'un article qu'elle a publié dans
 le Schweizerisches Künstler-Lexikon (6° fascicule):
 
@@ -1963,7 +1963,7 @@ ral). — Arnold de Melchtal. 1841 (musée de Genève). — Le
 Christ expirant sur la croix. 1843 (église de Gex), — Ruth
 
 mes maîtres et mes amis RAT
-et Booz M. Dufour, banquier à Paris). — Calvin refuse
+[p. 68] et Booz M. Dufour, banquier à Paris). — Calvin refuse
 la Cène aux Libertins. — Portraits de madame Bernard,
 
 . de W. A. Tôpfer, de R. Tôpfer, de M. Schenker-Scheener,;
@@ -1978,7 +1978,7 @@ Genève possède Le Triomphe de la Vertu, d'après le pastel
 du Corrège au Louvre, et M. Étienne Duval une réduction
 de l'Antiope.
 
-Gleyre. — L'École des Beaux-Arts. — Taine. — M. Heuzey.—
+[p. 71] Gleyre. — L'École des Beaux-Arts. — Taine. — M. Heuzey.—
 M. de Nieuwerkerke.
 
 Avant la réorganisation de l'École des Beaux-Arts,
@@ -1999,7 +1999,7 @@ dédaigne l'étalage de la virtuosité. (1)
 France, était alors comme moi un simple étudiant.
 
 mes maîtres et mes amis RUE
-Dessinateur savant et poète plein de charme, Gleyre
+[p. 72] Dessinateur savant et poète plein de charme, Gleyre
 n'était ni un grand coloriste, ni un virtuose de la brosse;
 mais il le savait et, chose rare, il admiraït chez les
 autres les qualités qu'il ne possédait pas. Modeste à
@@ -2028,7 +2028,7 @@ unes des autres que par la couleur des cheveux; pas une n'a un
 nez long ou court, pas une n'est grande ou petite, pas une grasse
 . où maigre, et leurs mouvements sont un peu trop sagement
 
-É « Les idées des peintres, disait:il, ce sont des formes
+É [p. 73] « Les idées des peintres, disait:il, ce sont des formes
 À et des couleurs. » — Je me souvenais de cette formule
 \. profondément juste, lorsque, jouant un peu sur les mots,
 … j'ajoutais: « Pour un dessinateur, comme pour un
@@ -2060,7 +2060,7 @@ faire une leçon de théorie générale, et cette méthode,
 élèves.
 
 mes maîtres et mes amis. LE
-Gleyre fut longtemps membre du jury du Salon où
+[p. 74] Gleyre fut longtemps membre du jury du Salon où
 son opinion jouissait d'une grande autorité, parce que
 son impartialité n'était jamais faussée par la camara- à
 derie ni par les recommandations. Son compatriote le
@@ -2088,7 +2088,7 @@ semblait dater de l'époque quaternaire. Ces maîtres,
 respectables pour les œuvres qu'ils avaient produites
 dans leur bon temps, étaient peu respectés. Leurs
 
-ruques et leurs doctrines surannées excitaient la verve
+[p. 75] ruques et leurs doctrines surannées excitaient la verve
 moqueuse des jéunes rapins.
 
 Lorsque M. de Nieuwerkerke eut réorganisé l'École,
@@ -2135,7 +2135,7 @@ facile de deviner ce qu'ils ont voulu dire, et un peu de
 ; complaisance suflit, pour qu'on en vienne à confondre
 
 . mes maîtres et mes amis l'AS #0
-leurs copies émues avec la nature elle-même qu'elles
+[p. 76] leurs copies émues avec la nature elle-même qu'elles
 reproduisent si fidèlement. Le réalisme des grands
 artistes m'a toujours beaucoup frappé.;
 Plus tard, à Rome, je me plaisais souvent à observer
@@ -2161,7 +2161,7 @@ d'intérêt les leçons d'anatomie et de perspective. Nous
 recevions seulement des notions élémentaires de ces
 deux sciences indispensables pour un peintre, et sans
 
-en avoir Jamais bien long, j'obtins pourtant quelques
+[p. 77] en avoir Jamais bien long, j'obtins pourtant quelques
 médailles dans ce royaume des aveugles. J'ai toujours
 été étonné de voir que certains artistes de grand talent
 ne savent pas surmonter leur répugnance pour ces études
@@ -2197,7 +2197,7 @@ effet sa pudeur.
 
 é mes maîtres et mes amis
 
-M. Heuzey a contribué d'une manière bien plus effcace à la formation du goût public en France, en rectifiant les fausses conceptions qu'on se faisait avant lui
+M. [p. 78] Heuzey a contribué d'une manière bien plus effcace à la formation du goût public en France, en rectifiant les fausses conceptions qu'on se faisait avant lui
 de l'antiquité. pre
 
 Ayant terminé depuis peu son séjour à l'École à
@@ -2222,7 +2222,7 @@ nous prêchait par l'exemple la simplicité sobre et l'élégante pureté du sty
 
 Les nombreux élèves qui ont profité de l'enseigne-
 
-. ment de M. Heuzey lui gardent une vive reconnaissance.
+. [p. 79] ment de M. Heuzey lui gardent une vive reconnaissance.
 Chaque année c'est un vrai régal pour les artistes et
 ! pour les connaisseurs d'assister aux séances qu'il consacre à l'étude pratique des costumes anciens, assyriens,
 égyptiens, romains et surtout des costumes grecs, qu'il
@@ -2252,7 +2252,7 @@ A côté des savantes leçons d'archéologie, plus d'un
 611420
 
 mes maîtres et mes amis 15 VANAEROEES
-aurait besoin de demander aussi à M. Heuzey quelques … 3)
+[p. 80] aurait besoin de demander aussi à M. Heuzey quelques … 3)
 leçons de goût. Nos plus illustres acteurs braiïllent
 comme de vrais barbares; ils sont loin de la sobriété
 grecque, soit dans leurs gestes dégingandés, soit dans
@@ -2281,7 +2281,7 @@ Je suis personnellement très ‘reconnaissant à
 M. Heuzey de m'avoir fait connaître et admirer les peintures des vases grecs. À défaut des tableaux et des
 fresques aujourd'hui perdues, il y a là une mine inépuisable de renseignements sur les mœurs, les costumes,
 
-À les usages, la religion des Grecs. C'est là que les
+[p. 81] À les usages, la religion des Grecs. C'est là que les
 . artistes modernes peuvent puiser une connaissance
 vraie de la vie antique. J'ai passé de bien agréables
 heures au Musée du Louvre à copier ces croquis légers,
@@ -2311,7 +2311,7 @@ afin d'être vus, admirés, étudiés, copiés même. Je me tromk pais. Muni de 
 en toute simplicité d'âme devant un des plus beaux vases
 
 mes maîtres et mes amis FRS
-grecs de la collection, je travaillais avec ardeur, je puis
+[p. 82] grecs de la collection, je travaillais avec ardeur, je puis
 même dire avec enthousiasme, quand, par haïne sans doute À
 de la Poésie, la Prose m'apparut, sous la figure d'un gardien
 orné de son plumeau. Il fallut plier bagage et quitter la place.
@@ -2349,7 +2349,7 @@ Bachelier ès lettres,
 Elève de M. Gleyre et de l'Ecole Impériale
 et Spéciale des Beaux-Arts.
 
-Le lendemain une estafette, en brillante livrée et cara-
+[p. 83] Le lendemain une estafette, en brillante livrée et cara-
 _colant sur un superbe cheval, entraïit dans la cour de la
 maison que j'habite encore. Confiant sa monture au
 "1 concierge ébahi, le messager officiel m'apporta solennellement un grand pli cacheté aux armes de
@@ -2363,7 +2363,7 @@ lui qui me fit presque des excuses pour la maladresse
 1 du gardien, et il m'accorda aussitôt la permission tant
 souhaitée.
 Dans mes études d'archéologie, j'ai eu depuis l'heuLe reuse fortune de recevoir les leçons de MM. Homolle,
-Pottier et Collignon, maîtres éminents qui m'ont toujours témoigné beaucoup de bienveillance et auxquels
+Pottier et Collignon, maîtres éminents [p. 87] qui m'ont toujours témoigné beaucoup de bienveillance et auxquels
 je conserve une bien sincère gratitude.
 
 è Paradis, par Fra Angelico. — L'Annonciation, par Simone
@@ -2384,7 +2384,7 @@ J'avais pour compagnon de route un jeune abbé, précepteur des enfants de M. de
 J'étais étonné de voir combien, avec de l'instruction et de
 
 mes maîtres et mes amis MA
-l'intelligence, on peut conserver des idées étroites et fausses,
+[p. 88] l'intelligence, on peut conserver des idées étroites et fausses,
 quand on vit dans un certain milieu. Les événements poli- NE
 tiques n'arrivent qu'à travers la Gazette de France; les A À
 ouvrages nouveaux sont détournés de leur sens, interpré- 2 À
@@ -2421,7 +2421,7 @@ d'art.
 d''Omphale a rapporté quatre mille francs, somme énorme pour
 une ville alors petite.
 
-RES de Florence, 8 août 1866.
+RES de [p. 89] Florence, 8 août 1866.
 Le. Que vous dirai-je du Simplon? Rochers, cascades,
 24! fleurs qui s'épanouissent à côté de la neige, précipices,
 À torrents, tout cela est splendide, mais ces aspects des montagnes vous sont familiers. — Vient ensuite la délicieuse
@@ -2461,7 +2461,7 @@ et tu comprendras que cette place laisse une impression
 ; qu'on n'oublie pas.
 
 mes maîtres et mes amis ARE
-Madame Milliet son fils À
+[p. 90] Madame Milliet son fils À
 .… Tu ne t'es pas arrêté à Arona et au lac Majeur! Quand
 nous ferons ce voyage ensemble, nous y passerons quelques
 jours. Car, tu sais, je commence une tirelire, pour un voyage
@@ -2493,7 +2493,7 @@ vers le premier étage, le piano nobile: d'élégantes fenêtres
 cintrées sont séparées en deux baies par une mince colonnette. Les proportions sont sveltes et légères, les moulures
 nerveuses, les ornements fins, délicats et d'une exquise
 
-sobriété. — Au-dessus de la corniche, de larges toits débordants donnent au passant, en été, la fraîcheur de l'ombre,
+[p. 91] sobriété. — Au-dessus de la corniche, de larges toits débordants donnent au passant, en été, la fraîcheur de l'ombre,
 en hiver, un abri contre la pluie. Pourquoi, chez nous, des
 règlements trop sévères interdisent-ils à nos architectes
 À ces couronnements en saillie d'un effet si pittoresque?
@@ -2534,7 +2534,7 @@ d'or, dans une lettre chargée?
 Je me défie des critiques d'art et de leurs belles phrases.
 
 à mes maîtres et mes amis ETS
-Te souvient-il d'avoir lu dans la Revue des Deux Mondes, À 14]
+[p. 92] Te souvient-il d'avoir lu dans la Revue des Deux Mondes, À 14]
 le Voyage de Taine. Tu y trouveras une superbe tirade
 à propos d'un portrait qu'il intitule: La Religieuse de 4)
 Léonard de Vinci. J'ai admiré comme toi ce style étincelant, si finement ciselé, qui parvient presque à décrire
@@ -2574,7 +2574,7 @@ s'entendre.
 tion des Suisses quand il leur prédisait avec un grand sérieux
 que leur pays serait bientôt partagé entre la Prusse, la France et
 
-Les vieilles haïnes contre les Anglais, la rivalité militaire
+[p. 93] Les vieilles haïnes contre les Anglais, la rivalité militaire
 ! entre l'Allemagne et la France sont des sentiments d'un
 ; autre âge. J'aime autant Albert Dürer que Poussin, Gœthe
 et Schiller sont de mes amis, comme Mozart et Beethoven.
@@ -2606,7 +2606,7 @@ si rare de l'observation la plus sincère avec une vision
 idéale qui nous transporte hors du monde réel. Leurs
 5 tableaux sont des rèves vivants; leur inspiration est une
 véritable hallucination; ils nous racontent d'invraisemblames maîtres et mes amis Saut
-bles miracles, mais ils y croient, et ils ont raison d'y croire, Leo
+[p. 94] bles miracles, mais ils y croient, et ils ont raison d'y croire, Leo
 puisqu'ils les ont vus. Si les apôtres avaient été peintres, ils
 auraient peint ainsi. &4
 Le vocabulaire des épithètes admiratives est vite:
@@ -2642,7 +2642,7 @@ là chez lui, c'est un habitué de la maison.
 Souvent le charmant visionnaire nous montre de jeunes
 moines, doux comme lui et comme lui pleins de ferveur,
 
-qui se laissent guider par les anges vers le séjour des bienheureux. Là ils vont retrouver, épurées et ennoblies, toutes:
+[p. 95] qui se laissent guider par les anges vers le séjour des bienheureux. Là ils vont retrouver, épurées et ennoblies, toutes:
 
 les joies dont ils furent privés sur la terre. Déjà ils serrent
 
@@ -2690,7 +2690,7 @@ païen, d'un peu sensuel, bien qu'elle soit infiniment délicate
 dans sa naïve pureté?
 
 mes maîtres et mes amis ni on
-Paul M. à son père
+[p. 96] Paul M. à son père
 .… N'allez pas croire que j'admire également tous les primitifs. On l'a souvent remarqué, les plus belles périodes de si
 l'art, soit en Grèce, soit en Italie, ont été précédées d'une (
 période de maniérisme. De même en France, le roman de
@@ -2725,7 +2725,7 @@ son auréole la plus flamboyante, une auréole des dimanches,
 et par-dessus l'auréole, d'une seconde couronne à pointes
 d'or, insigne du haut grade qu'il occupe dans les bureaux
 
-è du Paradis. Naïvement les mots hébreux de la Salutation
+è [p. 97] du Paradis. Naïvement les mots hébreux de la Salutation
 
 Angélique sortent de sa bouche.
 
@@ -2767,7 +2767,7 @@ doute, elle qui s'est déjà lancée dans les sujets bibliques,
 elle va dédaigner ces scènes familières, mais quand vous
 
 mes maîtres et mes amis
-viendrez à Milan, je vous montrerai une fresque du plus
+[p. 98] viendrez à Milan, je vous montrerai une fresque du plus
 beau style, peinte par Luini, et représentant trois jeunes
 filles qui jouent à la main chaude. Les anciens ont peint
 et sculpté des joueuses d'osselets. Elle a donc de grands
@@ -2807,7 +2807,7 @@ me semblent maintenant au-dessous de la réalité. J'ai vu à
 
 Sociétaire de la Colonie et traducteur de Spinoza.
 
-Santa Annunziata les fresques d'Andrea del Sarto. Il avait
+[p. 99] Santa Annunziata les fresques d'Andrea del Sarto. Il avait
 bien raison de me les recommander; c'est beau et simple
 . au delà de toute expression. Qui n'a pas vu cela ne sait pas
 ce que c'est qu'Andrea del Sarto. Ses fresques sont supérieures à ses meilleurs tableaux.
@@ -2843,7 +2843,7 @@ de délicieux portraits A ait
 n'avait
 
 mes maîtres et mes amis, EN MONO
-suisse était là. J'étais invité et j'ai vu cueillir les dernières
+[p. 100] suisse était là. J'étais invité et j'ai vu cueillir les dernières
 grappes. Un grand chariot peint en rouge dans le goùt
 étrusque était traîné par des bœufs blancs, au poil ras,;
 qui semblaient être de marbre. Des hommes hälés, qui À
@@ -2873,7 +2873,7 @@ Quelques messieurs, vêtus d'élégants vestons de flanelle
 blanche, fument en savourant une tasse de café, et les vieux
 souvenirs se pressent en foule sur les lèvres de notre hôte.
 
-Tu le sais, il a toujours quelque intéressante histoire à
+[p. 101] Tu le sais, il a toujours quelque intéressante histoire à
 raconter, ou à conter. « Ces collines, aujourd'hui cultivées,
 nous dit M. Moro, étaient en friche, il y a trente ans.
 Je fis une affaire d'or lorsque j'achetai cette propriété
@@ -2913,7 +2913,7 @@ avis ?
 
 mes maîtres et mes amis à
 
-Paul M. à son père
+[p. 102] Paul M. à son père
 
 Je suis arrivé de nuit à Sienne et j'ai parcouru la ville au
 clair de lune; rien de plus fantastique: les rues montent,
@@ -2951,7 +2951,7 @@ du quinzième siècle, a été remplacée depuis par une froide et
 banale copie. Quelques débris des bas-reliefs originaux sont
 heureusement conservés au Musée.
 
-Le pavé est formé d'immenses gravures sur marbre du
+[p. 103] Le pavé est formé d'immenses gravures sur marbre du
 
 plus puissant caractère, ouvrage unique au monde, qu'on
 
@@ -2995,7 +2995,7 @@ génie naissant?
 
 mes maîtres et mes amis 1100
 
-La grand'mère est vieille, très vieille, brisée par l'âge et
+[p. 104] La grand'mère est vieille, très vieille, brisée par l'âge et
 par la douleur; cependant, avec une infinie tendresse, ses
 mains tremblantes serrent doucement contre sa poitrine le
 nouveau-né. Pauvre petit être rose, étonné, il n'a qu'un à
@@ -3037,7 +3037,7 @@ J'arrive à Turin passablement fatigué. Parti hier de Pise
 à 4 heures 1/2 du soir, je suis arrivé à Parme à une heure
 du matin. J'ai attendu le jour au café de la gare, étendu
 
-sur une table, à l'exemple de plusieurs garibaldiens. De
+[p. 105] sur une table, à l'exemple de plusieurs garibaldiens. De
 six heures du matin à neuf heures, grâce à de généreux
 pourboires, j'ai pu contempler tout à mon aise les Corrège
 du Musée. C'est en Italie seulement qu'un artiste studieux
@@ -3076,7 +3076,7 @@ Je tombe de sommeil... permettez-moi de vous dire adieu
 et à bientôt. )
 
 .
-Enfance. — Préludes. — Conseils sur la direction des
+[p. 109] Enfance. — Préludes. — Conseils sur la direction des
 Salles d'asile. — Pensées. — La Société de l'Aubépine.
 — Destitution.
 Dès leur arrivée à Paris, mes parents avaient été
@@ -3101,7 +3101,7 @@ les livres de deux fidèles amis, M. Loubens et M. Emile Gossot
 (Hachette 1890).
 
 mes maîtres et mes amis
-dévouement; encore une victime de la méchanceté et
+[p. 110] dévouement; encore une victime de la méchanceté et
 de la calomnie.
 
 Quatre mois avant la naissance de Marie, son père,
@@ -3141,7 +3141,7 @@ chaque fois que je l'entendais retentir? »
 M. Carpantier était porteur de dépêches importantes
 adressées au maréchal Moncey. Transporté dans une
 
-maison voisine et sentant qu'il allait mourir, il fit
+[p. 111] maison voisine et sentant qu'il allait mourir, il fit
 
 apporter une lampe, puis réunissant toutes ses forces
 
@@ -3181,7 +3181,7 @@ servis d'un tire-balle. Par une fatalité terrible, l'un des
 des tares les plus révoltantes de notre organisation sociale.
 
 À mes maîtres et mes amis LEE
-pistolets contenait deux charges superposées, et la.;
+[p. 112] pistolets contenait deux charges superposées, et la.;
 charge inférieure resta au fond du canon.
 
 Ce fut cette arme que la jeune bonne saisit en jouant;
@@ -3220,7 +3220,7 @@ Laisse enfin ton travail; laisse que je embrasse!
 Je ne sais quoi me pèse et m'attriste aujourd'hui,
 : Viens, j'ai peur de la vie! O mère quel ennui!
 
-Tantôt j'ai vu partir mes petites compagnes….
+[p. 113] Tantôt j'ai vu partir mes petites compagnes….
 1. Joyeuses en passant elles m'ont appelée:
 Accours, m'ont-elles dit...
 Et moi, les yeux en pleurs, le cœur tout gros d'envie,
@@ -3249,7 +3249,7 @@ Et malgré moi revient cette pensée affreuse:
 Elle invoque les amis qui ont protégé sa jeunesse,
 
 mes maîtres et mes amis
-elle rêve de s'en aller sur la colline s'enivrer de parfums,
+[p. 114] elle rêve de s'en aller sur la colline s'enivrer de parfums,
 s'enivrer de soleil.
 Là, vivrais, amis, car c'est la peur qui tue.
 Oh! la peur, de ma vie a fait un long trépas!
@@ -3289,7 +3289,7 @@ Protéger de mes mains une chère vieillesse,
 Et puis, dépôt sacré commis à ma tendresse,
 Un cœur souffrant à réjouir.
 
-Les plus illustres écrivains du temps, Lamartine et
+[p. 115] Les plus illustres écrivains du temps, Lamartine et
 bien d'autres, envoyèrent à mademoiselle Carpantier
 leurs félicitations. Ces lettres qui font toutes le même
 éloge, sont étonnamment variées. Nous choisirons seulement quelques passages qui nous semblent caractériser le tempérament de chaque auteur:
@@ -3326,7 +3326,7 @@ publier; (les Préludes ne parurent que deux ans plus
 tard) — c'est ce qu'on dit à toutes les débutantes. Mais
 
 mes maîtres et mes amis
-si vous me demandez conseil, je vous engagerai à
+[p. 116] si vous me demandez conseil, je vous engagerai à
 à attendre encore... Travaillez, et ne coupez pas votre blé
 en herbe, quand vous pouvez avoir une si belle moisson:
 Croyez toujours à mon tendre intérêt.
@@ -3355,7 +3355,7 @@ Carpantier fut appelée à les remplacer. (1)
 (1) C'est leur fils qu'elle épousa en 1849. M. Pape, officier de la
 Garde Républicaine, mourut en 1858. .
 
-En 1846, Marie Carpantier travaillait à un ouvrage
+[p. 117] En 1846, Marie Carpantier travaillait à un ouvrage
 intitulé: Conseils sur la direction des Salles d'asile, et
 madame Tastu, qui s'était elle-même occupée d'éduca-:
 tior, continuait à lui donner de judicieux avis:
@@ -3385,7 +3385,7 @@ répression plus assortie aux caractères qu'aux actes
 pour améliorer toujours au lieu de punir, voilà ce que le
 
 mes maîtres et mes amis
-dévouement au devoir et la sagacité du cœur découvrent
+[p. 118] dévouement au devoir et la sagacité du cœur découvrent
 et mettent en œuvre dans le cercle étroit d'un Asile.
 
 Cependant la plupart des académiciens considéraient
@@ -3421,7 +3421,7 @@ l'étouffer en vous.
 
 TRS a : :
 
-Madame Desbordes-Valmore, dont la vie fut traversée
+[p. 119] Madame Desbordes-Valmore, dont la vie fut traversée
 
 4 de si douloureuses épreuves, écrivait le 25 novembre « MEUXÉ
 
@@ -3466,7 +3466,7 @@ de Marceline Desbordes- Valmore, librairie Nilsson,
 
 mes maîtres mes amis es
 
-immense, voilà le but que vous vous êtes proposé, but
+[p. 120] immense, voilà le but que vous vous êtes proposé, but
 considérable, digne de votre noble intelligence et de
 votre cœur profond. Je vous renouvelle, madame, tous
 mes remerciements pour l'envoi de ce livre excellent.
@@ -3498,7 +3498,7 @@ De grands progrès commençaient à s'accomplir dans
 la science moderne à l'enseignement dogmatique et erroné de
 l'Eglise.
 
-l'enseignement, grâce à l'initiative généreuse et hardie
+[p. 121] l'enseignement, grâce à l'initiative généreuse et hardie
 d'un homme de cœur qui fut un célèbre historien et un
 1 grand ministre de l'Instruction publique (de 1863 à 1869),
 Victor Duruy. Le célèbre rapport dans lequel il demanEr daïit la gratuité et l'obligation de l'enseignement maire (1) fut l'origine d'une véritable révolution. On
@@ -3531,7 +3531,7 @@ Moniteur officiel, février 1865.
 (2) Publiés par Delagrave.
 
 mes maîtres et mes amis
-Ce n'est pas, il est vrai, à madame Pape que revient
+[p. 122] Ce n'est pas, il est vrai, à madame Pape que revient
 l'honneur d'avoir organisé la première Salle d'asile, (1)
 mais plus que personne en France, elle a contribué à
 faire passer dans la pratique des idées justes qui, avant
@@ -3564,7 +3564,7 @@ Louise Schæppler avait créé dans les Vosges une Salle d'asile, En
 ouvriers de sa manufacture, mais notre Comité de l'Œuvre Maternelle des Salles d'asile ne fut fondé qu'en 1855.
 (2) Le Progrès de l'enseignement, avril 1887.
 
-- initiative que la France doit l'adoption de ces méthodes
+[p. 123] - initiative que la France doit l'adoption de ces méthodes
 
 excellentes, aujourd'hui pratiquées chez toutes les
 
@@ -3618,7 +3618,7 @@ sifflet, le maître battant la mesure avec un livre en bois, les
 deux régiments de petites filles et de petits garçons se
 
 mes maîtres et mes amis AGE Aa.
-mettent à marcher en marquant le pas et en chantant Sur
+[p. 124] mettent à marcher en marquant le pas et en chantant Sur
 Nous nous mettons en marche, gra
 Mironton, ton, ton, mirontaine;
 Nous nous mettons en marche, ‘#;L0ESR
@@ -3651,7 +3651,7 @@ qu'un vain plaisir, une curiosité dispendieuse.
 
 — Il n'est pas un enfant qui ne se laisse prendre à
 
-… ‘l'affection qu'on lui témoigne. Aimez chacun de ceux
+… [p. 125] ‘l'affection qu'on lui témoigne. Aimez chacun de ceux
 1 qui sont confiés à vos soins.
 — Tâchez qu'on vous aime, et ce sera facile si vous
 1:50 aimez véritablement vous-mêmes; l'amour c'est la
@@ -3694,7 +3694,7 @@ ligne droite, c'est la rigueur. L'une représente le fours
 y struction et d'éducation.
 
 mes maîtres et mes amis MODE
-de la vie pratique, toute de nécessités, de rapports avec
+[p. 126] de la vie pratique, toute de nécessités, de rapports avec
 nos proches, nos semblables; vie pleine de ménagements;
 pour autrui, de concessions réciproques, de sacrifices
 mutuels. L'autre représente la vie théorique, l'idéal,
@@ -3732,7 +3732,7 @@ Fourier qui montre le rôle important de l'analogie dans les découvertes de la 
 (2) Cette ignorance, ni les métaphysiciens ni les dévots wont le
 courage de la confesser.
 
-(J'extrais d'une lettre le passage suivant:
+[p. 127] (J'extrais d'une lettre le passage suivant:
 Hier nous avons conduit marraine (mademoiselle
 Drulin) aux gorges d'Apremont. C'est un désordre
 grandiose et superbe. Mais la nécessité de regarder à
@@ -3761,7 +3761,7 @@ détruire les animaux nuisibles.
 
 mes maîtres et mes amis |.
 
-comme tous ceux qui la visitaient, émerveillé des
+[p. 128] comme tous ceux qui la visitaient, émerveillé des
 résultats obtenus.
 
 C'est que, à sa méthode excellente, elle ajoutait ce ui?
@@ -3798,7 +3798,7 @@ maître peintre dont j'étais l'élève.
 La physionomie de madame Pape exprimait l'intelli- À
 gence, la douceur et la bonté,. bien que la bouche
 
-ferme marquât l'énergie d'une volonté forte. C'était
+[p. 129] ferme marquât l'énergie d'une volonté forte. C'était
 en effet une nature passionnée pour le bien et qui
 1 1 savait rester maîtresse d'elle-même. Son visage tout
 5 entier était comme éclairé par des yeux bruns, au
@@ -3862,7 +3862,7 @@ les insinuations calomnieuses.:
 Mais les Jésuites ne lui pardonnaient pas ses opinions
 républicaines, ni cette religion très haute, qui refusait
 
-à de s'enfermer dans les formules figées d'une étroite
+[p. 131] à de s'enfermer dans les formules figées d'une étroite
 LHr orthodoxie. On lui pardonnaït encore moins sa respectueuse affection pour un grand poète, madame AckerFe mann, muse douloureuse du pessimisme, qui a chanté
 6: en vers admirables sa révolte contre le Dieu cruel des
 Catholiques.
@@ -3901,7 +3901,7 @@ et réactionnaires. Cependant, sur les représentations de maître
 (3) Madame Pape mourut le 31 juillet 1878.
 
 mes maîtres et mes anus ( en
-cette criante injustice, manifestèrent à la fois l'admiration, la reconnaissance des anciennes élèves et l'indi …
+[p. 132] cette criante injustice, manifestèrent à la fois l'admiration, la reconnaissance des anciennes élèves et l'indi …
 gnation des honnêtes gens. Les témoignages de sympa- #4
 thie arrivaient en foule à la victime du clergé. Les
 articles des journaux et les démarches personnelles des
@@ -3916,7 +3916,7 @@ chagrin profond. Elle disait à madame Milliet: « Ne le
 répétez pas à mes filles, mais ces misérables m'ont
 tuée! » .
 
-Madame la maréchale de Mac-Mahon à madame Pape
+[p. 133] Madame la maréchale de Mac-Mahon à madame Pape
 J'ai été si péniblement affectée de ce que vous m'avez dit,
 et si touchée de votre dignité dans cette disgräce que je me
 “4 suis employée auprès du Ministère. Je puis vous assurer
@@ -3940,7 +3940,7 @@ l'Académie des Sciences morales et politiques, sur un rap-
 Brigitte Gelle, qui a bien voulu me communiquer les lettres suili. vantes.
 
 mes maîtres et mes amis:
-port de M. Drouin de Lhuys, je restai à la direction du.
+[p. 134] port de M. Drouin de Lhuys, je restai à la direction du.
 Cours pratique des Salles d'asile organisé par moi en
 Pendant le cours de ces 27 années, mon traitement avait
 été progressivement élevé de 3.000 à 5.000 francs. Je jouissais en outre du logement, chauffage et éclairage.
@@ -3972,7 +3972,7 @@ aux motifs que j'avais en 1868.
 Et puis, madame la Maréchale, cette position d'une Inspectrice générale en inactivité venant remplir des missions
 à la suite des déléguées générales en activité lui enlèverait
 
-‘ia d'avance tout crédit, toute considération dans ses tournées.
+‘ia [p. 135] d'avance tout crédit, toute considération dans ses tournées.
 - serait pour moi une aggravation plutôt qu'une répaEU::
 ration. (
 Et pourtant, madame la Maréchale, une réparation au

@@ -117,7 +117,7 @@ Henri III 1588, la Ligue Paris 1593, Paris Louis XIII
 ) Louis XVI Versailles 5 mai 1789; on étudie sur pièces,
 : naturellement, et l'on s'aperçoit que tous ces États Généx raux avaient la même institution, les mêmes événements,
 
-les mêmes accidents, les mêmes caractères, les mêmes
+[p. 4] les mêmes accidents, les mêmes caractères, les mêmes
 résultats. Quand la leçon était mal faite, on apercevait
 clairement l'incontestable filiation de ces manifestations
 et de ces actions successives. Mais quand la leçon était
@@ -150,7 +150,7 @@ aussi peu le décennat qui vient que le décennat quis'en
 est allé, nous serons de grands insensés devant le
 ; pays et de grands coupables.
 
-Par l'effort des antiministériels, et surtout des nationalistes, la bataïlle à fini par se livrer à peu près partout entre les ministériels et les antiministériels. Ainsi
+[p. 5] Par l'effort des antiministériels, et surtout des nationalistes, la bataïlle à fini par se livrer à peu près partout entre les ministériels et les antiministériels. Ainsi
 engagée, elle s'est terminée par un certain agrandisse-
 ; ment des ministériels et un certain amoindrissement
 des antiministériels. Un classement ainsi obtenu a
@@ -175,7 +175,7 @@ pas des gens qui sont pour nous. Elles signifient que ce
 1 pays nous accôrde, accorde à la république, à la poli_ tique, à l'action républicaine un crédit beaucoup plus
 ; grand que celui que nous avons mérité. Elles signifient
 
-que ce pays a un fonds non encore épuisé de confiance
+[p. 6] que ce pays a un fonds non encore épuisé de confiance
 et de résignation, de calme et de sagesse, de patience,
 d'endurance, et qu'il accorde à nos promesses un crédit
 que nos actes n'ont pas réussi à beaucoup, décourager.
@@ -207,7 +207,7 @@ ces dernières années, ils auront lieu de redouter le
 réveil de ce peuple et son retournement.
 
 Les élections ont été particulièrement lâches à l'en- droit de ce qui les commandait profondément, l'affaire en LES ÉLECTIONS
-à Dreyfus. Les lächetés de 1898 ont recommencé, aggra-
+[p. 7] à Dreyfus. Les lächetés de 1898 ont recommencé, aggra-
 : vées par l'éloignement; la répétition, Fhabitude; la
 gratuité. Ainsi les élections de 1902 furent un nouveau
 pas dans la voie de l'amnistie et dans la décomposition
@@ -233,7 +233,7 @@ et sa conscience mentale en eussent été libérées, mais
 les dreyfusards eux-mêmes se fussent trouvés en meilleure situation. C'est ce que j'essaierai de montrer quand
 nous traiterons de l'amnistie. Je persiste à croire que
 si quatre cents candidats dreyfusards, honnêtement,
-avaient sans relâche continué la campagne de démonstration que nous avons commencée, mais qu'ils ont
+avaient sans relâche continué la campagne de [p. 8] démonstration que nous avons commencée, mais qu'ils ont
 abandonnée, sinon reniée, il y aurait quatre cénts
 dreyfusards élus. Et la République ne se porterait
 pas aussi mal. C'est un fait que les purs dreyfusards,
@@ -259,7 +259,7 @@ gendarmes et que les bandes réactionnaires ne sont
 plus les plus fortes, je vais commencer par vous expliquer ce que c'est que l'affaire Dreyfus. Vous verrez par ge.
 hautement glorifié auprès d'eux d'avoir été l'un des promoteurs dreyfusards. Il a littéralement traité son élection, conduit sa campagne sur le mode suivant: Gloire
 à moi. Gloire à moi parce que je fus et que je suis
-resté un dreyfusard. Ainsi le grand orateur pratiquait
+[p. 9] resté un dreyfusard. Ainsi le grand orateur pratiquait
 pour son compte et sous sa responsabilité la méthode
 qu'il n'avait pas voulu garder pour le pays tout entier.
 Jaurès homme politique avait plaidé pour l'amnistie.
@@ -287,7 +287,7 @@ les circonscriptions de France étaient aussi solides que
 la circonscription de Carmaux, j'ajouterai: si tous les
 candidats républicains avaient été aussi solides que
 lui. Mais comme il savait que beaucoup de circonscriptions étaient beaucoup plus faibles que la circonscription de Carmaux, il n'aura pas voulu faire affronter
-au pays un risque dont il n'a pas eu peur pour sa propre circonscription. Ainsi contrairement à la plupart des candidats, qui ont peur pour leur circonscription beaucoup plus que pour le pays, Jaurès aurait
+au pays un risque dont il n'a pas eu peur pour sa [p. 10] propre circonscription. Ainsi contrairement à la plupart des candidats, qui ont peur pour leur circonscription beaucoup plus que pour le pays, Jaurès aurait
 eu peur pour le pays et n'a pas eu peur pour sa circonscription.
 
 Ainsi interprétée la conduite et la pensée de Jaurès
@@ -311,7 +311,7 @@ prochaines. La bourgeoisie républicaine était là; les
 forces républicaines et populaires étaient neuves; sincères, franches, renaissantes et bientôt pleines.
 
 Le boulangisme au contraire fut le commencement
-des prochaines réactions; il inaugura des formes nouvelles; à bien compter, il fut la première et non pas la
+des prochaines réactions; il inaugura des formes [p. 11] nouvelles; à bien compter, il fut la première et non pas la
 deuxième crise réactionnaire de la troisième république.
 
 La comparaison étant ainsi limitée au boulangisme
@@ -344,7 +344,7 @@ nationaliste comme étant les forces réactionnaires
 
 . d'aujourd'hui. Ceux qui votaient pour les boulangistes
 
-pouvaient se tromper; ceux qui ont voté récemment pour les nationalistes savaient parfaitement ce qu'ils
+pouvaient se tromper; ceux qui ont voté récemment [p. 12] pour les nationalistes savaient parfaitement ce qu'ils
 faisaient.
 Aussi le nationalisme est-il beaucoup plus durable
 que ne le fut le boulangisme; commencé en 1886, le
@@ -370,7 +370,7 @@ M. Jules Lemaître aura par devant notaire acheté sa
 ferme en Beauce, M. Paul Doumer commencera de
 Le nationalisme est si vivant que la situation politique est sensiblement la même qu'elle était il y'a deux!
 
-ans. Les quantités ministérielles sont plus nombreuses;
+[p. 13] ans. Les quantités ministérielles sont plus nombreuses;
 
 mais les qualités ministérielles ne sont pas meilleures
 les disponibilités ne sont pas plus abondantes; on est
@@ -399,7 +399,7 @@ serait tout à fait amusant; les mélinistes ont tout fait
 pour chauffer la place aux nationalistes leurs complices
 et il est tout à fait amusant que leurs anciennes complaisances et que leurs anciennes lâchetés leur viennent Du
 
-sur le nez en échecs électoraux; ilest toujours amusant
+[p. 14] sur le nez en échecs électoraux; ilest toujours amusant
 que le complaisant saute justement par le bénéficiaire
 de la complaisance; il est toujours amusant que le
 Sganarelle soit battu par qui de droit. Mais nous
@@ -425,7 +425,7 @@ ne l'étaient les mélinistes; on s'en apercevrait à l'usage:
 comme on doit distinguer parmi nous, nous devons
 distinguer parmi nos adversaires et parmi nos ennemis
 
-de ce qu'ils sont eux-mêmes divisés, variés, comme la
+[p. 15] de ce qu'ils sont eux-mêmes divisés, variés, comme la
 plupart des réalités politiques, nous aurions tort de
 conclure qu'ils ne formeraient pas bloc en certaines circonstances; mais de ce qu'ils forment bloc en certaines circonstances nous aurions tort de conclure que toujours
 et partout ils reviennent identiquement au même; il
@@ -453,7 +453,7 @@ contraires acharnées.
 
 L'Unité Socialiste Révolutionnaire, Parti Socialiste
 
-de France, guesdo-blanquistes, avait résolu de présenter des candidats de classe dans toutes les circonscriptions; ou cette résolution n'avait aucun sens, ou elle
+de France, guesdo-blanquistes, avait résolu de présenter des candidats de classe dans toutes les [p. 16] circonscriptions; ou cette résolution n'avait aucun sens, ou elle
 signifiait que la coalition nouée parmi les antiministé- À
 riels, ou plutôt contre les ministériels, présenterait des
 candidats dans les circonscriptions mêmes, très nombreuses, où elle n'avait aucune force, réelle, aucun Le
@@ -478,7 +478,7 @@ républicaine ont dans la réalité des scrutins bénéficié
 de la défense républicaine. Ils ont cumulé seulement; et
 cela n'est pas une supériorité. Aux suffrages de défense
 
-républicaine ils ont ajouté sans doute, par une inconséquence, mais les inconséquences et les contrariétés
+[p. 17] républicaine ils ont ajouté sans doute, par une inconséquence, mais les inconséquences et les contrariétés
 sont usuelles aux scrutins, en particulier sous le régime
 électoral où nous vivons, et elles ne furent jamais aussi
 fréquentes, aussi graves qu'aux dernières élections, ils
@@ -501,7 +501,7 @@ même secours. Soyons justes. Ou bien approuvons
 également ces deux démarches. Ou bien blämons-les
 également.
 
-Il est singulier que des jeunes gens qui veulent intro- duire parmi nous l'hégémonie matérielle du matéria- lisme historique oublient aussi aisément le jeu des
+Il est singulier que des jeunes gens qui veulent intro- duire parmi nous l'hégémonie matérielle du matéria- [p. 18] lisme historique oublient aussi aisément le jeu des
 circonscriptions économiques. Si plusieurs élections
 socialistes révolutionnaires ont été plus hautes que
 plusieurs élections interfédérales, comme aussi on
@@ -527,7 +527,7 @@ scrutins depuis vingt ans pour suivre ce dégorgement
 de Paris. L'agent le plus considérable du changement
 électoral est constitué par les voies et moyens de communication. Une étude attentive des omnibus, des À
 tramways, des rues, des boulevards, des expropriations, des percées, des bâtisses, des loyers, du
-métropolitain, des chemins de fer, des bateaux fournirait sur le mouvement de la population électorale,
+métropolitain, des chemins de fer, des bateaux [p. 19] fournirait sur le mouvement de la population électorale,
 comme il fournirait sur le mouvement de la population
 générale, des renseignements tout à fait importants.
 Charles Guieysse et Moreau tâcheront de nous faire ce
@@ -553,7 +553,7 @@ Si la circonscription de M. Viviani était peuplée de purs
 socialistes révolutionnaires, M. Viviani, ayons-en l'assurance, M. Viviani candidat, M. Viviani député serait
 un pur socialiste révolutionnaire; il serait blanquiste
 autant que Vaillant et guesdiste un peu plus que
-Guesde. Ce n'est pas de sa faute à lui si sa circonscription s'en va, non pas dans un épouvantable accident cosmique, mais d'un évanouissement non moins cosmique, en un sens, d'une incessante, inévitable et finale dévolution, dans un de ces mouvements profonds et qui
+Guesde. Ce n'est pas de sa faute à lui si sa circonscription s'en va, non pas dans un épouvantable accident cosmique, mais d'un évanouissement non moins cosmique, en un sens, d'une incessante, inévitable et finale [p. 20] dévolution, dans un de ces mouvements profonds et qui
 ne pardonnent pas, dans un de ces mouvements matériels économiques si puissants que toute force humaine
 est faible conire eux, à moins de monter jusqu'aux
 forces idéales. Que M. Viviani soit ou ne soit pas à la
@@ -581,7 +581,7 @@ Il ne lui restait plus que des petits commerçants, dans
 sa circonscription. Il ne pouvait tout de même pas leur
 déclarer que les petits commerçants sont tous des
 canailles et que le socialisme supprime le petit
-merce. D'abord il n'est pas vrai que tous les petits
+[p. 21] merce. D'abord il n'est pas vrai que tous les petits
 commerçants soient malhonnêtes. IL ne faut pas que
 l'on soit féroce. IL ne faut pas faire de la peine au
 monde. Il a mieux aimé dire aux petits commerçants
@@ -610,7 +610,7 @@ vertu socialiste révolutionnaire même que par la force
 de la crânerie, par la vertu de la fermeté. Je veux dire
 que la fermeté socialiste révolutionnaire et la fermeté
 dreyfusiste par exemple furent deux cas particuliers de
-fermeté, comparables entre eux, du même ordre, et que la fermeté socialiste révolutionnaire ne fut pas une
+fermeté, comparables entre eux, du même ordre, et que [p. 22] la fermeté socialiste révolutionnaire ne fut pas une
 fermeté singulière, éminente, extraordinaire, incomparable, ayant des pouvoirs singuliers. La fermeté
 socialiste révolutionnaire fut une espèce d'un genre
 où je crois distinguer plusieurs autres espèces de
@@ -636,7 +636,7 @@ de les renseigner au second tour. Ils veulent bien
 demander quatre ans de mandat libre. Ils ne veulent
 pas demander huit jours de confiance, d'audience,
 
-d'entretien. IL ne faut pas se compromettre. Soyons
+[p. 23] d'entretien. IL ne faut pas se compromettre. Soyons
 sages. Rappelons-nous en temps opportun qu'après tout
 ces élections ne sont que des élections bourgeoises.
 Tous ces candidats nous sont indifférents.
@@ -670,7 +670,7 @@ liste des candidats.
 . Agréez l'expression de nos sentiments distingués,
 RENÉ VIvIANI.
 GUSTAVE ROUANET.
-Gravement contaminés de radicalisme, les interfédéraux ont gravement participé de la faiblesse et de la
+[p. 24] Gravement contaminés de radicalisme, les interfédéraux ont gravement participé de la faiblesse et de la
 lächeté radicale. J'admets que Rouanet et que Viviani
 ne voulussent pas endosser la responsabilité de l'article
 à publié par Albert Goullé dans l'Aurore contre les petits
@@ -697,7 +697,7 @@ ils en étaient la dégradation, la dilution. Les guesdoblanquistes étaient cor
 gauche et contrefaçon vers la droite; les interfédéraux
 étaient diminués par étendu d'eau, faiblesse, lâcheté,
 paresse, affadissement et limonade. Les mauvais éléà LES ÉLECTIONS
-ments guesdistes étaient l'outrance et la caricature des
+[p. 25] ments guesdistes étaient l'outrance et la caricature des
 bons éléments guesdistes; les mauvais éléments interfédéraux étaient la pâle image, la nulle imitation des
 bons éléments interfédéraux.
 
@@ -722,7 +722,7 @@ avoir Méline qu'un méliniste, Waldeck-Rousseau qu'un
 Waldeckiste, Clemenceau qu'un clemenciste, Guesde
 qu'un guesdiste, et Jaurès qu'un rédacteur à Petite
 
-Personnalité. On a voulu nous faire de lPélection
+[p. 26] Personnalité. On a voulu nous faire de lPélection
 Pressensé une élection éminente. C'est déjà beaucoup
 qu'elle fut une bonne élection. Je fus au courant de
 ; l'élection Pressensé peut-être avant le candidat luimême; je connais assez l'initiateur, l'inventeur de la
@@ -750,7 +750,7 @@ seul, de lire incessamment dans l'Aurore, depuis plusieurs semaines, un éloge p
 je pense qu'il est un honnête homme, etc'estbeaucoup,
 et c'est rare, au moins parmi les hommes politiques.
 
-Mais il est toujours désagréable que dans un journal
+[p. 27] Mais il est toujours désagréable que dans un journal
 des rédacteurs employés cassent un encensoir sur le
 nez du patron. Combien de fois la Petite République ne
 nous a-t-elle pas dégoûtés par la plate insolence avec
@@ -777,7 +777,7 @@ Si Pressensé enire au groupe socialiste parlementaire
 
 afin d'y travailler, ou au groupe socialiste révolutionnaïire, tant mieux, du moins au point de vue parlementaire. Mais s'il y entre avec l'arrière-pensée de devenir
 chef, lui aussi, de fonder un groupe, un groupement, au moins officieux, un groupement dont il serait le chef, dont
-Lagardelle et son entourage deviendraient le prophète et le contingent; si entre le groupe socialiste parlementaire et le groupe socialiste révolutionnaire, afin d'accélérer le mouvement vers l'unité, on commence par nous
+Lagardelle et son entourage deviendraient le prophète [p. 28] et le contingent; si entre le groupe socialiste parlementaire et le groupe socialiste révolutionnaire, afin d'accélérer le mouvement vers l'unité, on commence par nous
 préparer encore un petit groupe dans le coin, jene
 arche pas.
 Si Pressensé entre à la Chambre afin d'y faire
@@ -808,7 +808,7 @@ mais dans leurs démarches.
 Il serait injuste d'oublier que le comte Albert de Mun
 est jadis intervenu dans ces débats. à
 
-Pour la compétence, M. d'Estournelles de Constant
+[p. 29] Pour la compétence, M. d'Estournelles de Constant
 et M. Delcassé paraissent n'ignorer pas tout à fait la
 politique étrangère.
 
@@ -841,7 +841,7 @@ grande manifestation politique? une manifestation parlementaire? une manifestati
 que ces discours où il n'est question que d'honneur, de
 très grand honneur, de politique et de cérémonie. Ayant
 lutté pendant quatre ans contre un État-Major militaire
-et contre un faux honneur de l'armée, allons-nous instituer parmi nous un État-Major parlementaire et un honneur spécial dreyfuso-socialiste?
+et contre un faux honneur de l'armée, allons-nous [p. 30] instituer parmi nous un État-Major parlementaire et un honneur spécial dreyfuso-socialiste?
 Je lis dans le discours de Pierre Quillard ces paroles
 imprudentes :
 Dans un discours prononcé à Remiremont, je crois,
@@ -871,7 +871,7 @@ députés ils ne changent pas, sinon pour déployer encore
 plus d'énergie chaque jour. À
 M. Psichari n'en sait rien. C'est là une assurance que
 
-l'on ne peut avoir qu'après épreuve. Nous en reparlerons
+[p. 31] l'on ne peut avoir qu'après épreuve. Nous en reparlerons
 dans quatre ans.
 
 C'est en vain qu'Anatole France, avec son esprit, avec
@@ -906,7 +906,7 @@ Citoyens,
 Je suis sûr de traduire les sentiments intimes des jeunes
 ! socialistes qui sont ici ce soir, en disant quelle joie
 
-fonde ils éprouvent à rendre, comme vous, hommage à la
+[p. 32] fonde ils éprouvent à rendre, comme vous, hommage à la
 haute personnalité de Francis de Pressensé.
 
 Non, mon camarade, nous ne rendons pas des hommages. Et les plus hautes personnalités ne sont pour
@@ -937,7 +937,7 @@ politiques ne sont pas moins malheureuses pour
 Francis de Pressensé que pour Hubert Lagardelle. Je
 veux m'en tenir au sens même des paroles. Ou elles ne
 
-signifient rien, ou elles signifient que Pressensé est
+[p. 33] signifient rien, ou elles signifient que Pressensé est
 
 . devenu le maître de l'Aurore, que Vaughan, d'administrateur-directeur qu'il était, est devenu administrateur
 tout court, qu'iln'est plus le maître dans son journal,
@@ -970,7 +970,7 @@ dans la bataille même du Parlement, au Parlement. C'est
 pour moi une joie très grande, parce que je pense qu'à
 l'heure actuelle la situation n'est pas sans certaines diflicultés au point de vue spécialement socialiste.
 
-Nous qui beaucoup plus jeunes et depuis plus longtemps nous sommes donnés au socialisme sans retour,
+[p. 34] Nous qui beaucoup plus jeunes et depuis plus longtemps nous sommes donnés au socialisme sans retour,
 sans réserve, mais qui avons la joie de penser quenous
 continuerons toujours à le servir, sinon comme un
 simple soldat, du moins comme un simple citoyen, nous
@@ -998,7 +998,7 @@ dreyfusisme en France et que je demande à compléter.
 
 On veut limiter l'effet de ma recherche. On veut opposer la décomposition du dreyfusisme aux dreyfusards À
 qui sont devenus partisans de l'amnistie. J'ÿy consens.
-Mais d'abord il ne faut pas que ce soit à l'avantage
+[p. 35] Mais d'abord il ne faut pas que ce soit à l'avantage
 
 . des citoyens qui n'ont pas été dreyfusards du tout.
 Nous qui avons été dreyfusards dès la deuxième heure
@@ -1030,7 +1030,7 @@ ne pas être demeuré dreyfusard.
 C'est être devenu partisan de l'amnistie; non pas de
 cette amnistie parlementaire et législative qu'un ministre propose, que des orateurs soutiennent, que des orateurs combattent, qu'une Chambre vote, qu'un Sénat
 
-laisse passer, qu'un Président de République promulgue; mais de cette amnistie beaucoup plus dangereuse,
+[p. 36] laisse passer, qu'un Président de République promulgue; mais de cette amnistie beaucoup plus dangereuse,
 de cette amnistie morale que l'on s'accorde à soi-même
 au tribunal intérieur. ,
 
@@ -1062,7 +1062,7 @@ Il y a eu depuis l'affaire Dreyfus une affaire non moins
 passionnante, au moins moralement, car socialement,
 politiquement, économiquement, elle n'a pas reçu la
 
-même ampleur. C'est l'affaire Jaurès. Par une singulière
+[p. 37] même ampleur. C'est l'affaire Jaurès. Par une singulière
 coïncidence l'accusé ici était aussi accusé de trahison.
 Il n'était pas accusé d'avoir trahi son pays au profit de
 l'étranger; il était accusé d'avoir trahi la République,
@@ -1094,7 +1094,7 @@ brouillards de la Tamise ou de la Constitution anglaise,
 qu'il connaît à merveille. Dans ce journal où il était
 censé libre, nous n'avons jamais pu savoir ce qu'il
 
-seizième cahier, de la troisième série pensait, il n'éprouva jamais le besoin de nous dire ce qu'il savait, ce qu'il pensait du cas Jaurès. Quand il rompit le silence complice, quand il écrivit, ce fut
+seizième cahier, de la troisième série [p. 38] pensait, il n'éprouva jamais le besoin de nous dire ce qu'il savait, ce qu'il pensait du cas Jaurès. Quand il rompit le silence complice, quand il écrivit, ce fut
 pour exposer un antiministérialisme qui pouvait faire croire qu'il avait secrètement participé aux accusa- tions.
 
 Il avait le droit d'être antiministériel, ou antiministérialiste, ou antiwaldeckiste. Il est seulement regrettable qu'à peine élu député il soit devenu d'un ministérialisme et d'un waldeckisme auprès duquel Jaurès
@@ -1116,7 +1116,7 @@ donner à cet engagement une expression particulièrement accusée, il fut enten
 mandat politique. Jamais ils ne seraient candidats.
 Que cet engagement fût ou ne fût pas abusif, excessif,
 
-nous ne traiterons pas cette question aujourd'hui. Elle
+[p. 39] nous ne traiterons pas cette question aujourd'hui. Elle
 n'importe aucunement au débat. Il suffit que Vaughan
 ait fait cette condition, et que ses collaborateurs, sans
 aucune exception, l'aient acceptée. Vaughan était
@@ -1146,7 +1146,7 @@ par mettre dans l'action tout ce qu'ils avaient.
 Je n''admets donc pas que Pressensé fût dans l'Aurore moins engagé que les autres; je regrette qu'il
 ait rompu un engagement constitutionnel; je regrette
 
-que cette rupture ait été fomentée, vantée, féêtée,
+[p. 40] que cette rupture ait été fomentée, vantée, féêtée,
 
 Plus je vais, et l'expérience des cahiers ne fait que
 « me confirmer dans cette opinion, plus je crois profondément qu'il n'y a rien au monde qui pour laction
@@ -1177,7 +1177,7 @@ secret de sa persistance. Elle était pour nous le seul
 journal quine fût pas un journal de parti. Ce n'était pas
 seulement le souvenir de l'affaire qui attachaït à /'Aurore tant d'obscurs et de tenaces dévouements, c'était
 
-la continuation de l'affaire, non seulement dans l'espèce, mais de l'esprit de l'affaire, au sens profond,
+[p. 41] la continuation de l'affaire, non seulement dans l'espèce, mais de l'esprit de l'affaire, au sens profond,
 par la fidélité à la parole donnée.
 
 J'ai peur que Vaughan, voulant remonter l'Aurore,
@@ -1207,7 +1207,7 @@ font payer ce qu'ils donnent.
 
 J'avais dès le principe redouté la candidature Pressensé. J'en ai suivi le développement sans enthousiasme.
 
-En effet quelle devenait la politique de {Aurore au
+[p. 42] En effet quelle devenait la politique de {Aurore au
 moment où cette candidature futannoncée, etquelleétait
 la politique du Mouvement, politique récente, mais formellement recommandée? La politique de l'Aurore
 ‘était antiministérielle; Pressensé lui-même était antiministériel; Gohier demandait que dans toutes les
@@ -1237,7 +1237,7 @@ exception, c'est la leur.
 C'est toujours le manquement à la parole donnée, le
 manquement à l'institution librement consentie.
 
-(ie je crois que rien au monde, argent, talent,
+[p. 43] (ie je crois que rien au monde, argent, talent,
 théorie, dogme ou casuistique, ne vaut une institution.
 Rien ne les force à faire de la lutte de classe; mais,
 s'ils en font, qu'ils en fassent sérieusement.
@@ -1263,7 +1263,7 @@ Comme il est déjà gagné de politique et de cérémonie
 comme il supporte qu'on l'encense; comme ses préoccupations sont nouvelles; et comme il parle un langage
 nouveau.
 Lisons attentivement ses articles: déjà il tranche du
-parlementaire; il donne des consultations ministérielles, parlementaires, politiques; il est entré dans le jeu;
+parlementaire; il donne des consultations ministérielles, [p. 44] parlementaires, politiques; il est entré dans le jeu;
 il fait des pronostics; il forme des combinaisons; il
 conseille et déconseille; un tel ferait bien à la présidence de la Chambre; on pourrait mettre tel autre à la
 présidence du conseil; il connaît les disponibilités, les
@@ -1294,7 +1294,7 @@ l'homme dont les qualités mêmes ne seraient pas sans danger à la tête du gou
 défauts mêmes ne seraient pas sans leurs avantages à
 la présidence. Quelques-uns, malavisés, conjecturèrent
 
-: Brisson; la moitié conjectura Doumer, la moitié conjectura Bourgeois. Voilà comme on écrit quandona
+: [p. 45] Brisson; la moitié conjectura Doumer, la moitié conjectura Bourgeois. Voilà comme on écrit quandona
 commencé à faire de la politique.
 
 11 paraît qu'il fallait conjecturer Bourgeois. Jaurès
@@ -1322,7 +1322,7 @@ radicaux sont faibles, demande la continuation d'un
 ministère Waldeck. Mais Waldeck — serait-il jaurésiste? verrait-il comme Jaurès? — Waldeck s'en va.
 Que deviennent les combinaisons?
 
-Les deux attitudes étaient tenables. J'admets qu'au
+[p. 46] Les deux attitudes étaient tenables. J'admets qu'au
 point vue politique on fût ministériel ou antiministériel. Je suis très libéral. Mais ce qui m'inquiète, c'est
 ce brusque changement, et surtout cette sévérité pour
 des situations que soi-même on aura bientôt.
@@ -1353,7 +1353,7 @@ mieux que par le passé, maintienäront l'idéal socialiste.
 Ou les mots n'ont aucun sens, ou formations nouvelles
 signifient un tiers parti, un nouveau parti dans le parti.
 
-Le discours de Lagardelle au banquet Pressensé
+[p. 47] Le discours de Lagardelle au banquet Pressensé
 finissait ainsi
 Citoyens, c'est pour ce socialisme-là qu'à côté de Pressensé
 et de Vaughan et de nos autres camarades, nous continue- rons à lutter dans l'Aurore, en essayant de donner des
@@ -1387,7 +1387,7 @@ et peu de générations se le seront dit: Nous marchons avec
 
 ; l'histoire.
 
-Quel sera donc le sens, quelle sera la valeur, quelle
+[p. 48] Quel sera donc le sens, quelle sera la valeur, quelle
 sera l'utilité du nouveau tiers parti. Ce sera un parti
 de plus, dans une situation où il y a déjà trop de parüs; ce sera un parti socialiste de plus, dans une situathon où il y a déjà trop de partis socialistes; comme
 parti socialiste je ne vois ni sa place ni son utilité.
@@ -1416,7 +1416,7 @@ on est ofliciel ou on ne l'est pas. Si une qualité ne se
 6 partage pas, c'est l'officialité. Lagardelle nous parle
 toujours d'organisation; et pour commencer il s'établit
 
-dans le journal justement qui n'est d'aucune organisation, qui ne représente aucune organisation.
+[p. 49] dans le journal justement qui n'est d'aucune organisation, qui ne représente aucune organisation.
 
 Non seulement Pressensé à Lyon se présenta contre
 
@@ -1447,7 +1447,7 @@ deux hommes. Ils sont tombés dans la politique. C'est
 qu'ils devaient quelque jour y tomber. Ils ont descendu
 la pente que l'on ne remonte pas. Ils mentiront plus de
 
-. sept fois par jour. L'action commencée avec eux continuera sans eux. Il n'y a pas d'hommes nécessaires.
+. [p. 50] sept fois par jour. L'action commencée avec eux continuera sans eux. Il n'y a pas d'hommes nécessaires.
 Ainsi parlent des anarchistes moralistes. Ce détachement inhumain ne me satisfait pas. Nous ne sommes
 pas si nombreux que deux militants puissent disparaître sans dommage. Nous ne sommes pas si heureux
 que deux militants amis puissent nous quitter sans
@@ -1474,7 +1474,7 @@ d'exactitude, de loyauté.
 Si la Ligue veutrestituer l'ancienne action dreyfusiste,
 ce n'est point par des banquets et des congratulations
 
-je qu'elle y réussira. Laissons aux partis politiques les
+je [p. 51] qu'elle y réussira. Laissons aux partis politiques les
 à banquets, les discours, les programmes. Laissons aux
 [ES partis religieux les cérémonies, fêtes et consécration.
 Laissons aux partis vainqueurs les réjouissances et
@@ -1500,7 +1500,7 @@ Droits de l'Homme, l'État-Major dreyfusiste, font beau-
 - coup trop de cérémonies, de commémorations. De
 l'action vaudrait mieux.
 
-Ne pas être un homme de parti, ne pas être un journal
+[p. 52] Ne pas être un homme de parti, ne pas être un journal
 de parti, ce n'est pas seulement ne pas être l'homme, et
 ne pas être le journal des partis existants; c'est aussi
 : ne pas être l'homme ou le journal d'un parti nouveau,
@@ -1532,7 +1532,7 @@ opportuniste et à l'Aurore n'allait pas sans quelque
 difficulté. On répondait qu'il fallait bien, fournissant à
 l'Aurore du travail gratuit, qu'il continuât de gagner
 
-honnêtement sa vie de son métier. D'abord il faudrait
+[p. 53] honnêtement sa vie de son métier. D'abord il faudrait
 savoir si le métier de journaliste est un métier neutre
 que l'on puisse continuer en tout état de cause pour
 gagner honnêtement sa vie, quoi que l'on fasse, quoi
@@ -1563,7 +1563,7 @@ quelques jours avant les élections. Les accusations de
 Gohier contre Jaurès battaient dans l'Aurore côte à
 côte avec la place, avec l'emplacement où Pressensé
 
-pouvait faire imprimer ce qu'il voulait. Il n'a pas dit un
+[p. 54] pouvait faire imprimer ce qu'il voulait. Il n'a pas dit un
 mot. Entre ces deux hommes dont l'un était son ami et
 l'autre son collaborateur, il a passé inattaqué, inattaquable; comme les sages pendant la Terreur, il a vécu;
 j'aurais préféré qu'il prît au moins parti pour Gohier.
@@ -1586,7 +1586,7 @@ mière quand c'était la deuxième qui était posée, répondre sur la première
 ce que je nomme de la politique; et c'est en ce premier sens que je dis que Pressensé fait de la politique.
 Survinrent les élections. Brusquement on se débarrassa de Gohier. Nous publierons bientôt le dossier de
 
-cette affaire. Des pièces que nous publierons, des renseignements que j'ai, des renseignements qué nous aurons quelque jour, il semble malheureusement résulter que
+[p. 55] cette affaire. Des pièces que nous publierons, des renseignements que j'ai, des renseignements qué nous aurons quelque jour, il semble malheureusement résulter que
 l'expulsion de Gobhier fut un coup de politique. Entre
 qui fut-elle concertée? Vaughan adopta brusquement
 une attitude que rien ne faisait prévoir. Pressensé —
@@ -1618,7 +1618,7 @@ action dans les autres domaines. Elle en a fait juste
 assez peu pour ne pas enfoncer la Ligue de la Patrie
 Française.
 
-Certains dreyfusistes, oubliant trop ce qui reste à
+[p. 56] Certains dreyfusistes, oubliant trop ce qui reste à
 faire, n'ont pas oublié assez leurs mérites et leurs histoires. Nous connaissons ces événements, dont nous
 fûmes une petite part. Et on nous en a déjà parlé beaucoup. M. Trarieux prononce un dernier discours. C'est
 un toast au colonel Picquart:
@@ -1643,7 +1643,7 @@ Jaurès a bien raison de dire que pour la première
 fois depuis la fondation de la troisième république les
 élections indiquent formellement une majorité, un
 
-ministère. Cela prouverait en faveur du régime parlementaire. Malheureusement la majorité indiquée est
+[p. 57] ministère. Cela prouverait en faveur du régime parlementaire. Malheureusement la majorité indiquée est
 celle du seul parti en France qui n'ait aucune idée. Le
 ministère indiqué est celui du seul ministrable qui ne
 veuille plus avoir la présidence du conseil.
@@ -1666,7 +1666,7 @@ né du caprice d'un capitaliste véreux, l'organe officiel
 de l'Unité Socialiste Révolutionnaire, Parti Socialiste
 de France, est mort comme il était né.
 
-Vendredi 23 mai 1902. Pressensé ne parle plus que
+[p. 58] Vendredi 23 mai 1902. Pressensé ne parle plus que
 de politique, et de politique parlementaire. Après avoir
 parce que M. Waldeck-Rousseau ne quittait pas le
 pouvoir, il querelle aujourd'hui M. Waldeck-Rousseau
@@ -1695,7 +1695,7 @@ et l'efficacité des responsabilités politiques. Dans les con"
 jonctures actuelles, l'intérêt majeur de la cause républicaine demandait un grand débat dans lequel le passé eùt
 été mis en pleine lumière et l'avenir dégagé. à
 
-: La Chambre est novice. Elle vient à peine de naître.
+: [p. 59] La Chambre est novice. Elle vient à peine de naître.
 
 Toute assemblée a besoin, à ses premiers pas, d'une main
 
@@ -1727,7 +1727,7 @@ risqué la rupture même et l'inimitié pour l'empécher de
 tomber dans la politique et dans le journal, ou de ceux
 qui, parce qu'ils y avaient avantage, l'y ont encouragé.
 
-Nous pouvons évaluer à cinq mille francs le dommage que les élections nous auront causé, par abaissement de recettes; nos souscriptions ont baissé d'un
+[p. 61] Nous pouvons évaluer à cinq mille francs le dommage que les élections nous auront causé, par abaissement de recettes; nos souscriptions ont baissé d'un
 millier de francs presque; nos abonnements anciens
 nous ont rendu moins; nous n'avons pas reçu d'abonnements nouveaux; nous avons moins vendu de cahiers
 séparés; nous avons moins vendu de livres en librairie.
@@ -1752,7 +1752,7 @@ ni ne devais faire autrement. Ma témérité fut grande,
 mais ceux-là seuls qui pourraient me la reprocher, les
 miens, n'ont pas la pensée de me la reprocher.
 
-Pour assurer la marche des trois premières séries, je
+[p. 62] Pour assurer la marche des trois premières séries, je
 m'engageai personnellement; un abonné de la première
 heure eut le courage de m'avancer plusieurs milliers de
 francs. Je dus, sur ce premier établissement, asseoir
@@ -1782,7 +1782,7 @@ de Louis-Philippe, et sous le gars Napoléon: Un Rességuier pouvait alors édif
 toute opération financière exige une mise de fonds.
 Quand on veut faire des tramways, des savons ou des
 
-3 corbillards, on commence par constituer un capital.
+3 [p. 63] corbillards, on commence par constituer un capital.
 
 de Nous vivons dans une société où le jeu du crédit est il devenu si puissant que travailler longtemps comme s'il é n'y avait pas le crédit est fictif et deviendrait dangereux.
 
@@ -1816,7 +1816,7 @@ Je voulais constituer ce capital au commencement de
 la quatrième série; nous ne pouvons tenir jusque-là
 nous avons souffert des élections plus que je ne m'y
 
-attendais; l'accroissement de nos opérations exige un
+[p. 64] attendais; l'accroissement de nos opérations exige un
 fonds d'accroissement, un fonds de roulement plus
 considérabie que je ne n'y attendais.
 
@@ -1853,7 +1853,7 @@ marchandises.
 Pour spécifier que cette opération n'estpas un emprunt
 effectué en cours de route, mais l'emprunt initial des
 
-cahiers effectué avec trois ans de retard, nous le
+[p. 65] cahiers effectué avec trois ans de retard, nous le
 nommons emprunt de fondation.
 Pour la même raison, et pour que cette opération soit
 faite une fois pour toutes, il faut qu'elle soit complète;
@@ -1880,7 +1880,7 @@ abonnés pauvres, qui sont nombreux. A nos abonnés
 très pauvres, qui sont plus nombreux, je me permets de faire cette loyale déclaration: nous ne leur
 demandons rien cette fois-ci; nous savons qu'ils ne
 
-peuvent pas nous envoyer plus qu'ils ne nous envoient
+[p. 66] peuvent pas nous envoyer plus qu'ils ne nous envoient
 régulièrement; nous ne voulons pas que pour nous
 envoyer aujourd'hui une souscription extraordinaire ils
 manquent à leurs devoirs d'état ou à leurs devoirs de
@@ -1911,7 +1911,7 @@ vingt francs avant le 28 septembre;
 vingt francs avant le 28 octobre.
 Pour que nos cahiers gardent leur autonomie, nous
 
-exigeons que les titulaires des parts soient de nos abon-
+[p. 67] exigeons que les titulaires des parts soient de nos abon-
 
 Les parts ne porteront pas intérêt.
 
@@ -1950,7 +1950,7 @@ Beaucoup de nos abonnés veulent bien me reprocher
 d'avoir l'air malheureux et fatigué. Il est vrai que je ne
 suis pas heureux. Et il est vrai que je suis très fatigué.
 
-Les deux se tiennent. Je suis fatigué de travail, de souci
+[p. 68] Les deux se tiennent. Je suis fatigué de travail, de souci
 et de peine.
 Le travail est encore le moins fatigant. Ce n'est pas
 le travail qui tue, si lourd qu'il soit. Ce qui tue, c'est le

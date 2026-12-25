@@ -36,7 +36,7 @@ a pu pénétrer en Russie, et s'est rendu à Saint-Pétersbourg,
 où il a eu plusieurs entrevues, avec un Chef de la Police
 politique, par ordre duquel il est rentré à Paris en passant
 
-par Berlin et Zurich, dans cette dernière ville il y est resté
+[p. 3] par Berlin et Zurich, dans cette dernière ville il y est resté
 quelques jours avant de rentrer à Paris.
 
 Quelque temps avant son retour à Paris, nous étions
@@ -73,7 +73,7 @@ Certes, je cherche quelque profit, mais je pense que les
 avantages que je suis en mesure d'offrir en échange,
 
 quatorzième cahier de la deuxième série
-seront très considérables. C'est pourquoi j'espère que
+[p. 4] seront très considérables. C'est pourquoi j'espère que
 vous daignerez répondre à la présente lettre. Mon
 adresse: 15, rue Gassendi., Le
 Votre serviteur,
@@ -97,7 +97,7 @@ L'auteur de ce dossier publiait dans le Petit Sou du: -
 samedi 29 juin cette
 Très honoré citoyen Jaurès,
 Je m'adresse à vous par la voie de la presse parce qu'il
-faut que vous expliquiez publiquement devant les socialistes du monde entier, votre conduite et celle de votre
+faut que vous expliquiez publiquement devant les [p. 5] socialistes du monde entier, votre conduite et celle de votre
 Parti à l'égard du Parti socialiste russe.
 gouvernement dont fait partie M. Millerand, membre
 « en congé » de votre parti, vient de commettre une nouvelle infamie: sur l'instigation de la police russe, on vient
@@ -136,7 +136,7 @@ des sales mains policières puissent souiller ce qui nous est
 à cher.
 
 quatorzième cahier de la deuxième série
-Ce n'est pas la première infamie que M. Millerand commet à l'égard de notre parti. Lorsque le tsar est venu
+[p. 6] Ce n'est pas la première infamie que M. Millerand commet à l'égard de notre parti. Lorsque le tsar est venu
 Paris, Pierre Lavroff envoya un article à La Petite République, où il disait en termes modérés au prolétariat français
 si aveuglé par le chauvinisme, ce que sont les tsars pour
 le peuple russe. M. Millerand, alors rédacteur en chef de la
@@ -165,7 +165,7 @@ d'autant plus terrible que les journaux réactionnaires soulignaïent ce fait. A
 cetté lächeté de votre ami et camarade, membre de votre
 parti, non seulement à nous autres révolutionnaires, mais
 même à nos libéraux les plus timides!
-Mais jusqu'ici M. Millerand ne se solidarisait que moralement avec le tsarisme. Or, en arrétant Paouli, en lexpulsant, en saisissant ses papiers pour les livrer à la police
+Mais jusqu'ici M. Millerand ne se solidarisait que [p. 7] moralement avec le tsarisme. Or, en arrétant Paouli, en lexpulsant, en saisissant ses papiers pour les livrer à la police
 
 russe, le ministère dont il fait partie et dont il est solidaire
 donne au gouvernement russe des preuves matérielles de
@@ -212,7 +212,7 @@ Que devons-nous leur dire? Que les socialistes français,
 pour obtenir quelques réformes, oh! combien problématiques! doivent participer dans un gouvernement qui devient
 
 quatorzième cahier de la deuxième série
-un agent du tsarisme dans sa lutte contre notre parti? Que a
+[p. 8] un agent du tsarisme dans sa lutte contre notre parti? Que a
 l'internationalisme est un vain mot?
 Nous sommes donc obligés de repousser toute solidarité
 avec le ministre socialiste et, puisque son parti ne veut pas
@@ -250,7 +250,7 @@ Un membre du Parti Ouvrier Démocrate-Socialiste.
 
 de Russie
 
-Enfin les journaux du lundi premier juillet publiaient
+[p. 9] Enfin les journaux du lundi premier juillet publiaient
 cette
 Les réfugiés russes résidant à Paris, réunis hier, ont
 voté la protestation suivante
@@ -276,7 +276,7 @@ Pour la réunion, et par ordre
 Nous avons publié dans le dixième cahier de cette
 série les premiers éléments d'un dossier du récent mouvement pour la liberté en Russie.
 
-LIBRAIRIE DES CAHIERS
+[p. 10] LIBRAIRIE DES CAHIERS
 
 Nous renvoyons au treizième cahier de cette série
 pour tous renseignements sur la librairie des cahiers.

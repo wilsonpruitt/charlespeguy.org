@@ -11,6 +11,12 @@
       "titleFr": "Catholicisme et critique",
       "author": "paul-desjardins",
       "isAvertissement": false
+    },
+    {
+      "slug": "bibliotheques-publiques",
+      "titleFr": "Bibliothèques publiques",
+      "author": "charles-peguy",
+      "isAvertissement": false
     }
   ],
   "partOfWorks": [],

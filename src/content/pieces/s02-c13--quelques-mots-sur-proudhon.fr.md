@@ -5,9 +5,9 @@ lang: fr
 title: Quelques mots sur Proudhon
 author: georges-sorel
 isAvertissement: false
-wordCount: 11515
+wordCount: 13519
 ---
-Dans la Petite République du mardi 22 janvier Jaurès
+[p. 21] Dans la Petite République du mardi 22 janvier Jaurès
 nous a signalé « un très substantiel et très pénétrant résumé de toute l'œuvre du puissant penseur et écrivain »
 que fut Proudhon; il félicite l'auteur, M. Bourgin, de ne
 pas avoir imité les gens quise contentent de traiter Prou-
@@ -32,7 +32,7 @@ En jetant les yeux sur la bibliographie que Jaurès
 spécial pour le socialisme petit bourgeois; Pfoudhon serait tout
 fait bourgeois, d'après ce document. — Ces notes sont de M. Sorel.
 
-signale comme « très soignée j'ai remarqué deux
+[p. 22] signale comme « très soignée j'ai remarqué deux
 lacunes bizarres dans la liste des livres à consulter sur De
 Proudhon. M. Bourgin nous laisse ignorer que Marx a
 M. A. Desjardins, membre de lInstitutetavocat-général
@@ -61,7 +61,7 @@ n'a point exposé ce que Proudhon pensait du divorce.
 Pourquoi ne pas nous avoir fait connaître la conception
 de la vie que Proudhon a tant de fois développée? Le
 travail est une émission de l'esprit, le privilège et la
-Wgloire de l'homme; il ne sera jamais attrayant, mais il
+[p. 23] Wgloire de l'homme; il ne sera jamais attrayant, mais il
 peut être ennobli; il ira toujours en croissant etlhumanité ne dépassera jamais une honnête et décente pauvreté. Ces conceptions austères ne sont pas du goût de
 tout le monde aujourd'hui.
 
@@ -90,7 +90,7 @@ régulier. Contre Les déviations et les compromissions
 (comme on dirait aujourd'hui), Proudhon proclamait
 la nécessité d'une scission et disait: « Dans cette
 
-binaison étrange d'autorité monarchique et d'anarchie
+[p. 24] binaison étrange d'autorité monarchique et d'anarchie
 capitaliste et mercantile qui constitue l'ordre bourgeois,
 l'opposition au pouvoir apparaît comme partie intégrante du système, nullement comme protestation éventuelle ». (Capacité politique, page 189.) Ce n'était pas
 seulement pour combattre l'Empire, mais surtout pour
@@ -119,7 +119,7 @@ l'importance qu'il attachait aux formes légales etl'opposition qu'il fit à la 
 . L'influence de Proudhon n'a pas été très grande
 jusqu'ici sur le socialisme français: les idées fédéralistes
 
-qui se manifestèrent dans l'Internationale, auraient
+[p. 25] qui se manifestèrent dans l'Internationale, auraient
 se produire en dehors de lui, car elles avaient des origines historiques; — mais l'influence de Marx n'a pas
 été bien notable non plus.
 Je crois que le moment est venu où les idées proudhoniennes, après avoir exercé une grande action sur la
@@ -180,7 +180,7 @@ qu'il recevrait pour récc de son baptême... il
 stituer le parti de la on. — Œuvres complètes,
 parti du progrès est la morale, dans laquelle nous (LA
 sommes certains de suecr nous nous condamnons
-timent du droit et poursuivent l'émancipation de leur
+[p. 26] timent du droit et poursuivent l'émancipation de leur
 classe sur le terrain des organisations économiques.
 Dans ce cas, ils seront fidèles aux idées de Proudhon.
 Parmi tant de projets qui sont en l'air dans les
@@ -205,7 +205,7 @@ Proupnox. La Fédération et l'Unité en Italie. — Œuvres
 - Quelle que soit l'opinion d'un homme d'État en matière
 de foi, à moins qu'il ne serve un gouvernement de révo- »
 
-lution, armé pour la propagande révolutionnaire, il lui est
+[p. 27] lution, armé pour la propagande révolutionnaire, il lui est
 défendu d'agir sur la pensée et les institutions religieuses
 et nommément de trancher, au détriment du Saint-Siège,
 comme on ne cesse d'y exciter le gouvernement impérial,
@@ -235,7 +235,7 @@ qu'il recevrait pour récompense de son baptême...
 parti du progrès est la question morale, dans laquelle nous
 sommes certains de succomber et nous nous condamnons
 
-nous-mêmes en faisant à notre antagoniste une guerre
+[p. 28] nous-mêmes en faisant à notre antagoniste une guerre
 déloyale, et en joignant à la spoliation (1) l'hypocrisie. Ce
 qui soutient l'Église contre toutes les attaques et qui fait
 du parti catholique le plus puissant de tous, M. Fr. Morin
@@ -274,7 +274,7 @@ mœurs (2) et d'une coterie sans principes..
 . (1) Cet écrit est une polémique à propos de l'unité italienne et du
 pouvoir temporel du pape.
 
-Proupuox. De la justice dans la Révolution et dans l'Église,
+[p. 29] Proupuox. De la justice dans la Révolution et dans l'Église,
 Le premier sentiment que l'homme éprouve à la vue de ne
 la femme est tout d'amour; il ne s'y arrêtera pas longtemps.
 De l'ivresse des sens il passe rapidement à l'adoration de
@@ -309,7 +309,7 @@ assister dans nos transactions de quelque conseil: de tout
 temps elle a pris pour elle la portion la plus douce du
 travail... Quant à sa justice, il en est comme de sa philok 29 IL.
 
-sophie: elle n'en a pas d'autre que la religion. La femme?
+[p. 30] sophie: elle n'en a pas d'autre que la religion. La femme?
 qui prie est sublime (1): homme à genoux est presque « aussi ridicule que celui qui bat un entrechat.
 
 Rien de tout cela cependant ne constitue la mission de
@@ -346,7 +346,7 @@ même entre fiancés, même entre époux, est messéanie,
 de la pratique du devoir social.
 - (1) Madame Ackermann fut, un jour, scandalisée de voir un crucifix suspendu dans la chambre de madame Proudhon.
 
-DOSSIER
+[p. 31] DOSSIER
 
 Tu m'as demandé de mettre au point le différend
 qui s'est élevé entre Jean Grave et Urbaiïn Gohier? Je
@@ -373,7 +373,7 @@ souvent en désaccord avec lui sur des questions de
 principes et de tactique pour être en état de parler de
 lui sans partialité. J'aurai à citer de longs textes,
 
-tout en me bornant aux principaux. Je sais que c'est la
+[p. 32] tout en me bornant aux principaux. Je sais que c'est la
 méthode des Cahiers. À mon avis elle est bonne.
 La querelle commença à propos de réunions faites en
 é province par Gohier. Il y fut contredit par des anarchistes qu'il traita d'agents des cléricaux. Le reprocha pou-!
@@ -400,7 +400,7 @@ nous profiterons d'une occasion pour nous rendre mutuel-
 - lement justice. Envoyez-nous un article, nous l'insérerons;
 ça ne sera pas la première fois du reste.
 
-Il faut avouer que l'attitude de Vaughan paraît ici
+[p. 33] Il faut avouer que l'attitude de Vaughan paraît ici
 très louable. Grave eut sans doute tort de ne pas envoyer l'article promis; il expliqua qu'il ne trouva dans
 l'Aurore du lendemain aucune satisfaction de la part
 de Gohier. Il semble qu'il se montra pressé et j'imagine
@@ -442,7 +442,7 @@ louer largement les devanciers déjà célèbres. 11 en oublie.
 
 Il y a notamment le bâtard de journaliste arrivé et influent
 
-— la presse aussi a ses fils d'archevêques — qui, pistonné
+[p. 34] — la presse aussi a ses fils d'archevêques — qui, pistonné
 par papa, voit s'aplanir toutes les difficultés du début. Gé-
 néralement vaniteux et insolent, ne tolérant aucune contradiction, il n'a pour qui lui déplaît qu'injures et violences.
 y Dépourvu d'idées générales, c'est d'ailleurs à ces injures et
@@ -470,7 +470,7 @@ De Directeur à Directeur. —
 Qu'est-ce que j'entends par les industriels de l'Anarchie?
 ASE — Les mots l'indiquent. J'entends ceux qui font de l'anarchie une industrie, une lucrative industrie, et qui ont quitté
 dure ; :
-le petit métier dont ils vivaient très mal, pour vivre très
+[p. 35] le petit métier dont ils vivaient très mal, pour vivre très
 bien de la propagande anarchiste.
 
 — Et qui est-ce que je désigne?
@@ -510,7 +510,7 @@ Pendant deux années de bataille, depuis la première réunion dreyfusarde jusqu
 
 nous avons eu des compagnons anarchistes dans le camp
 
-de la vérité. C'est eux qui ont supporté le premier choc
+[p. 36] de la vérité. C'est eux qui ont supporté le premier choc
 des bandes nationalistes, quand les masses socialistes demeuraient encore incertaines. À Chalon, ces jours derniers,
 les compagnons anarchistes offraient, avec une sombre
 énergie, leurs poitrines aux baïonnettes de la Défense
@@ -553,7 +553,7 @@ il est directeur et rédacteur de journal, marchand de papier,
 publie celles des autres.
 Nous avons une collection de ses autographes: ils
 
-abondent en termes orduriers, mais sont dépourvus de
+[p. 37] abondent en termes orduriers, mais sont dépourvus de
 syntaxe et d'orthographe. Rien de plus naturel chez un
 ouvrier; rien de plus grotesque chez un auteur, un littérateur, un intellectuel! Or, celui-ci publie des volumes qu'il
 signe seul. Il est matériellement incapable de les écrire
@@ -590,7 +590,7 @@ dégoûtés pour toujours des individus qui se sacrifient,
 Protégeons-nous de ceux qui se sacrifient pour nous autant que de
 nos ennemis.
 
-Qu'il soit prince, balayeur, évêque, général ou tondeur
+[p. 38] Qu'il soit prince, balayeur, évêque, général ou tondeur
 
 de chiens, l'homme qui pense ainsi ne peut être qu'une
 ._ créature méchante et vile.
@@ -636,7 +636,7 @@ rentra dans Paris, pour savoir si les hommes qu'il vilipende
 - avaient sauvé sa liberté et son commerce.
 Voilà le Pape anarchiste, le Rochefort de la dynamite.
 C'est ça qui fait peur aux bourgeois!
-Drôle de temps tout de même, où l'on appelle socialistes
+[p. 39] Drôle de temps tout de même, où l'on appelle socialistes
 les gens qui fusillent les grévistes, qui envoient des armées
 à la croisade, qui vendent des Légions d'honneur, qui banquettent avec Schneider et s'agenouillent au saint sacrifice
 de la messe; où l'on appelle anarchistes les chambellans
@@ -666,7 +666,7 @@ de la propagande anarchiste: il gagnaït de meilleurs
 mois comme ouvrier mécanicien qu'il n'en a comme
 secrétaire des Temps Nouveaux.
 
-Je ne peux pas répondre à ceci: que les farceurs
+[p. 40] Je ne peux pas répondre à ceci: que les farceurs
 anarchistes ont tiré dans le dos des défenseurs de la
 vérité; ni à ceci: que Grave serait un client de la
 Société de Jésus et de la Patrie française. Je n'ai pas
@@ -701,7 +701,7 @@ sérieux. Ajalbert m'a devancé pour une réponse; car je
 
 - savais, et beaucoup de camarades savaient que Grave
 n'avait choisi de Saint-Auban comme avocat dans le!
-Procès des Trente que sur la recommandation d'Ajalbert, avocat ordinaire de la Révolte. Gohier a dû en
+Procès des Trente que sur la recommandation [p. 41] d'Ajalbert, avocat ordinaire de la Révolte. Gohier a dû en
 convenir dans l'Aurore du 4 mars. Je veux lui faire
 noter encore qu'Émile Henry fut défendu, très mal ilest
 vrai, par Hornbostel. Ce qui tend à démontrer que
@@ -731,7 +731,7 @@ ne regarde pas Gohier, cela ne regarde personne. L'hiver,
 ilest vrai que Grave se rend quelquefois à Nice, ou au
 moins dans les environs. Ce n'est pas un privilège à son
 
-seul usage; d'autres compagnons ont pu profiter de la
+[p. 42] seul usage; d'autres compagnons ont pu profiter de la
 même hospitalité, sans toutefois que la jouissance de
 la villa incriminée soit un commencement de communisme; la personne qui en est propriétaire la réserve
 ses seuls amis. Il est vrai encore que pour atteindre la
@@ -765,7 +765,7 @@ vent, malgré lui, parfois sans le savoir, incorporé dans
 
 une foule de comités, de ligues, de sociétés, d'associations, d'unions, de fédérations. Cela n'a pas toujours
 grande conséquence. Gohier est-il bien sûr même que
-ce pauvre gamin de roi se doute qu'il est l'associé de
+[p. 43] ce pauvre gamin de roi se doute qu'il est l'associé de
 Jean Grave? Et quand cela serait, qu'est-ce que cela
 prouverait? Gohier refuserait-il d'entrer dans une
 société faite pour combattre la peste ou la tuberculose
@@ -799,7 +799,7 @@ comme l'a fait Gohier dans l'Aurore du 8 mars, qu'il ne
 se trouverait pas là dans toute autre occasion où il faudrait payer de sa personne. Je soutiens d'abord qu'il
 n'y a pas un militant, dans un parti quelconque, qui ne
 
-se soit trompé, au moins une fois, sur l'importance probable d'une manifestation, qui n'ait cru pouvoir sacrifier
+[p. 44] se soit trompé, au moins une fois, sur l'importance probable d'une manifestation, qui n'ait cru pouvoir sacrifier
 la manifestation à une affaire personnelle. J'affirme
 ensuite que dans d'autres occasions Grave a fait toutson
 
@@ -823,7 +823,7 @@ pas voulu. Deux jours avant le grand article de Gohier,
 Charles Albert, dans les Temps Nouveaux, commençait
 un article de portée générale par une citation deM. Louis
 
-Havet à propos de l'affaire Vera Gelo: Il m'est égal
+[p. 45] Havet à propos de l'affaire Vera Gelo: Il m'est égal
 qu'il paraisse des calomnies dans l'Intransigeant ou
 dans la Libre Parole. Je ne me résigne pas à trouver
 autre chose que la vérité dans le journal où Zola a
@@ -854,7 +854,7 @@ Il a proposé sa collaboration, naguère, à l'Aurore, et
 l'Aurore n'en a pas voulu!
 ? Quand notre principal rédacteur nous a quittés, M. Jean
 Grave s'est offert. L'Aurore a répondu: « Zut! » On se
-De cette haine redoutable.
+[p. 46] De cette haine redoutable.
 
 - On pourra s'arranger. A la reprise des affaires, nous
 fonderons un Moniteur des Cuirs. Nous réservons à notre
@@ -894,7 +894,7 @@ le droit d'écrire serait un apanage? Ce qui me choque
 
 surtout c'est ce persiflage féroce et meurtrier. Gohier a
 
-dépassé les bornes, si large que l'on conçoive le
+[p. 47] dépassé les bornes, si large que l'on conçoive le
 champ de la polémique. Si Grave a eu les premiers
 torts, — et je n'ai pas hésité à le montrer, — ces torts
 furent légers en eux-mêmes, effacés presque par ceux
@@ -922,7 +922,7 @@ serviçe rendu par l'agitation des années dernières avait
 été de débarrasser le socialisme de tous les éléments
 démagogiques qui l'avaient encombré jusque-là. Ces
 
-éléments d'inconscience et de brutalité sont allés se
+[p. 48] éléments d'inconscience et de brutalité sont allés se
 jeter dans l'antisémitisme et le nationalisme: c'est
 normal, c'est un bien pour notre cause. Mais qu'on
 n'aille pas gâter la tenue morale de ceux qui ont..
@@ -946,7 +946,7 @@ Coopération des idées. Nous n'avons mis dans ce dossier
 que les documents qui marquent pour la Coopération
 des idées le commencement et la fin de cette année
 ouvrière.
-DOSSIER
+[p. 49] DOSSIER
 La Coopération des idées du samedi 7 juillet 1900
 publiait cet article de M. Gabriel Séailles
 Deherme poursuit son œuvre: les résistances et les
@@ -969,7 +969,7 @@ Elles ont rapproché les travailleurs intellectuels et les
 travailleurs manuels, elles leur ont montré qu'ils étaient
 faits pour s'entendre, qu'aucun intérêt ne les sépare,
 
-qu'un commun amour de la justice et de la vérité les
+[p. 50] qu'un commun amour de la justice et de la vérité les
 rapproche. Elles ont prouvé que l'élite ouvrière, dans ses
 revendications légitimes, poursuit autre chose que des
 appétits à satisfaire, qu'elle demande avant tout ce
@@ -997,7 +997,7 @@ qu'elle sera fondée par des travailleurs, qu'elle se reliera
 par les œuvres connexes qu'elle aura rendues possibles,
 qu'elle symbolisera ainsi l'accord fécond des esprits et
 
-des volontés. La coopération des idées n'a de sens que
+[p. 51] des volontés. La coopération des idées n'a de sens que
 par la convergence des efforts.
 Qu'on ne se trompe pas sur ma pensée; je ne veux
 pas dire que l'homme ne peut avoir d'autre mobile que
@@ -1029,7 +1029,7 @@ mesurer le chemin parcouru, nous nous demandons si
 nos agitations n'ont pas été vaines, si elles ne nous ont
 pas ramenés en arrière. Les vérités que nous croyions
 acquises sont' contestées; les vieilles superstitions
-renaissent, les haines nationales se réveillent, les passions religieuses s'exaspèrent, le fanatisme, combiné
+renaissent, les haines nationales se réveillent, les [p. 52] passions religieuses s'exaspèrent, le fanatisme, combiné
 avec l'incrédulité, avec ‘les soucis d'un égoïsme
 envieux, ajoute à sa laideur sans rien perdre de sa wiolence. Beaucoup, qui avaient compté sur le nouveau
 Dieu, comme les fétichistes, se retournent contre lui, le
@@ -1059,7 +1059,7 @@ haine, la justice de la violence: elle croit à la patience,
 ressemble aux hommes qui la composent, et elle le dit
 elle prêche la lutte qui ne finira pas, qu'il faudra
 
-jours reprendre, parce qu'elle est la vie elle-même, la
+[p. 53] jours reprendre, parce qu'elle est la vie elle-même, la
 lutte contre le mal sous toutes ses formes. Elle doit » donner au prolétariat la conscience qu'il peut quelque
 
 chose pour lui-même. Sans direction commune, ses
@@ -1093,7 +1093,7 @@ Le Palais du Peuple répond à cette volonté d'agir,
 populaires, il faut que tout à la fois il facilite l'unité
 Le.. d'action et que déjà il en soit comme la représentation
 
-symbolique. S'il s'élève uniquement par la générosité
+[p. 54] symbolique. S'il s'élève uniquement par la générosité
 
 de donateurs plus ou moins sceptiques, plus ou moins
 désintéressés, curieux de cette tentative nouvelle, s'y
@@ -1139,7 +1139,7 @@ pourront inspirer aux artistes des formes nouvelles
 
 de la beauté, s'ils sont autre chose que des magasins
 et des bazars, s'ils répondent à un idéal nouveau, et
-s'ils le manifestent: la volonté de réaliser la justice
+[p. 55] s'ils le manifestent: la volonté de réaliser la justice
 ici-bas.
 Mais n'allons pas imaginer que cela sera parce que
 à cela doit être en vertu des lois de la sacro-sainte évoluj tion. Ilest d'autres possibles. Des esclaves ne fonderont
@@ -1169,7 +1169,7 @@ dans nos mémoires, venue de l'histoire et de la légende, de l'idée
 d'une autorité monarchique et d'une résidence luxueuse. Maison
 du Peuple est si beau nom.
 
-Dans le même numéro du samedi 7 juillet Coopération des idées publiait cette déclaration
+[p. 60] Dans le même numéro du samedi 7 juillet Coopération des idées publiait cette déclaration
 
 Constituée légalement à Paris le 14 juin 1900
 
@@ -1205,7 +1205,7 @@ raison, l'humanité ne peuvent plus unir les hommes, iln'en
 est pas de même de l'envie et de la haine exacerbées. Les
 foules entrevoient alors la possibilité d'opposer leur masse
 
-indisciplinée à la force sociale organisée pour l'oppression.
+[p. 61] indisciplinée à la force sociale organisée pour l'oppression.
 tort, ou à raison, elles se sentent en dehors de la société,
 
 - et elles se préparent à lutter sans merci. L'alcoolisme, la
@@ -1252,7 +1252,7 @@ Au centre sera le théâtre contenant 1.500 spectateurs.
 Nous ferons le Théâtre populaire qu'on attend: il n'est réalisable que là. Un art puissant s'y enfantera.
 treizième cahier de la deuxième série
 
-Une galerie spacieuse séparera le théâtre du jardin: ce
+[p. 62] Une galerie spacieuse séparera le théâtre du jardin: ce
 sera plus particulièrement le musée.
 
 Dans le jardin on donnera, l'été, des concerts. Autour
@@ -1293,7 +1293,7 @@ tude, simplement, contraire à l'hygiène, — et bourgeoise puisqu'elle est de 
 on veut fumer on fume, et l'on ne dit pas que l'on travaille joyeu-
 ! sement au développement harmonique de son corps:
 
-Enfin, au troisième étage, nous aurons de petites chambres,
+[p. 63] Enfin, au troisième étage, nous aurons de petites chambres,
 chauffées, éclairées, meublées sommairement, mais d'une
 rigoureuse propreté. Elles seront louées pour un prix modique à de jeunes ouvriers célibataires auxquels la proximité des garnis louches est souvent funeste, Un escalier
 spécial desservira ces chambres.
@@ -1322,7 +1322,7 @@ qui travaillent, les hommes-décorations, les noms qui représentent. La même r
 - ; tué: ce
 
 treizième cahier de la deuxième série
-MM. Ferdinand Buissox, professeur à la Sorbonne.
+[p. 64] MM. Ferdinand Buissox, professeur à la Sorbonne.
 Eugène CARRIÈRE, artiste peintre.
 Victor CHARBONNEL, homme de lettres.
 Georges CLEMENCEAU, homme de lettres.
@@ -1349,4 +1349,144 @@ vice-président du Conseil supérieur du Travail.
 Ernest LavissE, membre de l'Académie française.
 Jules LERMNA, homme de lettres.
 Eugène MAxueLz, homme de lettres.
-Henry Micnæz, professeur à la Sorbonne.,
+Henry Micnæz, professeur à la Sorbonne., [p. 65] MM. Pierre Morel, conseiller municipal.
+
+Edouard Petit, inspecteur général de l'instruction publique.
+
+Georges Rexard, professeur.
+
+Charles Richet, professeur à la Faculté de Médecine, membre de l'Académie de Médecine.
+
+Gabriel Séailles, professeur à la Sorbonne.
+
+F. ScHRADER, géographe.
+
+A. ViLA. secrétaire de la Charnière consultative des Associations ou^Tières de production de France.
+
+Ch. Wagner, pasteur.
+
+CONSEIL D'ADMINISTRATION
+
+Président : Raphaël Barré.
+
+Directew^ : Georges Deherme.
+
+Maxime Adler, Achille Caron, Jules Dupasquier, Auguste Garnery, Léon Letellier, Henry Loyfert, Sylvain Pitt, Lucien Samson.
+
+Enfin la Coopération des idées publiait ces
+
+EXTRAITS DES STATUTS
+
+Article premier. — II est forme, entre les personnes qui adhéreront aux présents statuts par la souscription d'actions, une wSocicté anonyme à capital variable.
+
+Article 2. — La Société a pour objet la construction, la mise en œuvre du Palais du Peuple, à Paris, et la création d'établissements analogues en province.
+
+Article 3. — Le siège est établi à Paris, 107, faubourg Saint-Antoine. Il peut être changé par déciîsion du Conseil d'administration.
+
+Article 4- — La Société prend la dénomination de : LE PALAIS DU PEUPLE, Sociélé anonyme à capital variable.
+
+[p. 66] Article 6. — Le capital social est variable. Il est formé d'actions de cinquante francs.
+
+Article 8. — Les actions sont payables 5 francs en souscrivant et le solde suivant décision du Conseil d'administration. Les actions peuvent être libérées par anticipation. Article i5. — Tout actionnaire peut être exclu provisoirement par le Conseil d'administration pour fait portant atteinte à l'honneur ou à la délicatesse, ou pour acte de nature à pouvoir nuire à la Société. La radiation n'est définitive qu'après l'exclusion prononcée par rAssemblée générale. L'Actionnaire exclu n'a aucun recours contre la Société.
+
+Article i6. — L'administration de la Société est confiée à un Conseil composé de trois membres au moins et de quinze membres au plus. Les administrateurs doivent être propriétaires d'une action de la Société.
+
+Article 17, — Les administrateurs sont nommés pour trois années par l'Assemblée générale des Actionnaires. Le Conseil se renouvelle tous les trois ans. Les membres sortants sont toujours rééligibles. Le Conseil nomme chaque année son bureau.
+
+Article ^3. — L'Assemblée générale, régulièrement constituée, représente l'universalité des actionnaires. Ses décisions sont obligatoires pour tous, même pour les absents, dissidents ou incapables. Elle se compose de tous les Actionnaires. Article 24. — Les convocations des Assemblées ordinaires ou extraordinaires sont faites par un avis inséré, au moins vingt jours avant la réunion, dans un journal d'annonces légales.
+
+Ces délais seront réduits à trois jours pour l'Assemblée générale constitative.
+
+Article 26. — L'Assemblée générale se réunit au moins une fois par an dans le courant du premier semestre qui suit l'exercice, au lieu fixé par les lettres et avis de convocation.
+
+Le bureau du Conseil d'administration est le bureau de l'Assemblée générale.
+
+[p. 67] Le Conseil d'administration doit mettre à l'ordre du jour une proposition signée du dixième des Actionnaires, et présentée au moins dix jours à l'avance.
+
+Il ne peut être mis en délibération que les objets i)ortés à l'ordre du jour.
+
+Article 27. — Les déliliérations de l'Assemblée générale sont prises à la majorité des membres présents ou représentés.
+
+Nul ne peut être représenté que par un Actionnaire. Chaque Actionnaire n'a qu'une voix, quel que soit le nombre de ses actions.
+
+Article 33. — Sur les produits nets, défalcation faite de toutes les charges, amortissements mobiliers et frais généraux, il sera prélevé :
+
+1" 5 0/0 pour constituer la réserve légale ;
+
+2° Somme suffisante pour donner un intérêt au capital versé, sans que cet intérêt puisse dépasser 3 0/0.
+
+Après ces prélèvements, le restant est employé suivant décision de l'Assemblée générale.
+
+Article 34- — L'Assemblée générale extraordinaire peut apporter aux présents Statuts toutes les modifications utiles.
+
+Les résolutions doivent être votées à la majorité des voix.
+
+Article 35. — A l'expiration de la Société, ou en cas de dissolution anticipée, l'Assemblée générale désignera un ou plusieurs liquidateurs.
+
+Pendant toute la durée de la liquidation, les pouAoirs de l'Assemblée générale se continuent comme pendant l'existence de la Société.
+
+Elle a notamment le droit d'approuver les comptes des liquidateurs et d'en donner quittance.
+
+Après l'extinction du passif et des frais de liquidation, le surplus est distribué aux Actionnaires.
+
+Toutefois, lorsque, soit par amortissements antérieurs, soit par suite de cette répartition, les Actionnaires auront reçu 5o francs par action, le surplus sera afifecté à des œuvres sociales suivant détermination de l'Assemblée générale.
+
+[p. 68] La Coopération des idées du samedi 25 mai 1901 publiait le compte rendu de l'assemblée générale or.dinaire des actionnaires du Palais du Peuple, tenue le samedi 18 mai, à la Coopération des idées.
+
+Nous lisons dans le rapport du Conseil d' administra' tion :
+
+Une telle œu\Te, mesdames et messieurs, peut se réaliser de deux manières : facilement, par une fantaisie généreuse presque insultante de l'argent ; péniblement, par l'effort des masses travaillées d'aspirations émancipatrices. Nous sommes assurés maintenant que la voie de l'effort douloureux nous est seule ouverte. Mais nous savons bien aussi qu'elle ne nous égare pas, et qu'elle nous conduit sûrement où nous nous proposons d'aller.
+
+Le Palais du Peuple n'est pas l'œuvre d'un jour. Un miracle de fièvre et d'impatience n'en creuserait pas suffisamment les fondations. Quand nous serons prêts, il faut qu'une âme soit prête à l'habiter.
+
+Le iirolétariat s'organise, et pendant que nous préparons, le squelette du Palais du Peuple, il en crée la chair, le sang et la pensée. Ce sont les syndicats groupés dans leurs Bourses du Travail, et celles-ci dans leur Fédération des Bourses du Travail ; ce sont les sociétés de secours mutuels; ce sont les coopératives de consommation et leur Comité central de l'Union coopérative ; ce sont les associations ouvrières et leur Chambre consultative ; ce sont enfin les U. P. Nécessairement, par leur développement même et la complexité croissante de leurs mouvements, ces organisations vont, de plus en plus, se pénétrer les unes les autres. 11 faudra bien, un jour prochain, qu'elles songent à une organisation plus large, plus humaine. Nous voulons dire à une organisation au maximum de puissance de toutes les forces vives, sociales, du prolétariat, conscient et organisé. Ce jour-là, qui est prochain, nous le répétons, il faudra bien que, malgré nos divisions, nos découragements, nos égoïsmes, nos soucis maladivement exclusifs du moment présent, il faudra bien cpie s'édifie le Palais du Peuple. Par nous ou par d'autres, sans doute. Mais comme il ne pourra l'être par un parti ou une secte, nous persistons à croire qu'il ne le sera que par nous. En tout cas, mesdames et messieurs, nous veillerons à ce que l'esprit en soit gardé, et plus nous serons groupés et forts plus notre vigilance sera efficace.
+
+L'idée fait son chemin. Elle pénètre, elle se précise. En ce moment même, on parle de faire servir le Marché du Temple désaffecté au Palais du Peuple. Les travailleurs du Havre, chassés de leur Bourse du Travail, songent à se faire bâtir une maison, et ils nous demandent conseil.
+
+Nous pourrions multiplier ces témoignages. Nous nous bornons à constater que les artistes se tournent vers le Palais du Peuple. Ils y cherchent l'inspiration d'un art de pure et sereine beauté, qui exprimera simplement l'âme forte de la Cité juste de demain. C'est bien ce que nous voulons.
+
+Vous avez eu connaissance de ce concours de l'Ecole d'architectuie dont le sujet était notre projet même. Au Grand Palais, durant l'Exposition, vous avez pu voir les chapiteaux de Derié. En ce moment, au Salon, M. Derveaux expose une Maison du Peuple dans le faubourg, qui s'inspire manifestement de notre projet. Hier encore, Gustave Geffroy nous montrait un plan de Palais du Peuple, de l'architecte Binet.
+
+Nous avons beaucoup de raison d'espérer. L'idée précède l'argent. Tant mieux. C'est l'ordre juste. Si l'argent précédait l'idée, il y aurait à craindre qu'il ne l'asservît et la dénaturât.
+
+Le Palais du Peuple se fera. Il ne peut ne pas se faire. Les partis sont impuissants à créer, à organiser. Nous croyons que c'est notre association qui peut le mieux en exprimer l'idée,, et la réaliser.
+
+Mais, mesdames et messieurs, il nous faut aider le destin.
+
+propagande autour de nous. C'est la meilleure, la plus pénétrante.
+
+Aux riches, tâchons de donner une inquiétude de justice. Aux pauvres, essayons de faire sentir la beauté et aimer la recherche de la vérité.
+
+L'organe le plus puissant de notre action, c'est notre Coopération des Idées, notre journal et notre Université populaire, qui ont entraîné ce grand mouvement d'éducation sociale par les Universités populaires. Or, nous devons le dire, elle a actuellement de grosses difficultés, financières surtout, à surmonter. 11 faut l'aider. Il importe pour notre œuvre que la Coopération des Idées se maintienne et prospère. Elle est la première U. P., et l'exemple courageux, irréductible, qui empêche les scandaleuses déviations.
+
+Les partis ne l'aiment pas. Les sectaires la détestent sourdement. Quelles meilleures raisons pour les hommes conscients, d'esprit libre, de l'aimer, de la soutenir, de lui attirer des sympathies et des concours !
+
+Pour le Conseil d'administration : Le Directeur,
+
+Georges Deheume
+
+Enfin la Coopération des idées du samedi i5 juin dernier publiait la déclaration suivante :
+
+TRANSFORMATION DE LA « COOPÉRATION DES IDÉES »
+
+Il y a quinze mois , nous transformions notre petite revue mensuelle en ce journal. Elle paraissait régulièrement depuis des années, elle avait de franches sympathies. Ce n'était donc pas sans hésitation ni regret que nous avions pris celte résolution. Mais il fut bien évident, au lendemain même de la brillante inauguration de l'Université populaire du faubourg Saint- Antoine, que déjà l'égoïsme des uns, l'indifférence morale et intellectuelle des autres, l'esprit de parti de la plupart, allaient faire dé\der le mouvement que nous avions eu le bonheur de déterminer, et d'abord dénaturer notre Université populaire elle-même. Il nous parut alors que deux actions s'imposaient : Le Palais du Peuple ; le journal. Le but précis ; le moyen puissant.
+
+Le but précis reste. Le moyen doit s'adapter à de nouvelles conditions.
+
+Notre journal se proposait de rallier tous les hommes de volonté, non pour former un parti s'opposant aux autres, aussi détestable que les autres, mais une cmion sociale toujours ouverte et libre, aussi compréhensive que l'humanité même. C'était encore arrêter les découragements, les désertions, secouer les lâchetés. Nous voulions aussi décider les petites feuilles trop spéciales qui paraissent péniblement, ont peu de lecteurs, peu d'influence, à faire converger leurs efi'orts, fonder ainsi un journal quotidien d'action et d'éducation sociales, le vrai journal du peuple. C'était une conquête de plus, une libération nouvelle. Après le despotisme du politicien entamé dans les U. P., c'était la tyrannie du journaleux ébranlée, — c'était, il nous semblait, la démocratie prenant la pleine conscience de son destin : la liberté organisée.
+
+Nous nous sommes heurtés à des obstacles inattendus. Passons.
+
+Notre journal hebdomadaire d'action sociale se transforme en revue mensuelle d'éducation sociale.
+
+Il est inutile d'appeler à l'action des gens bien décidés à dormir, fût-ce dans la crasse. Attendons le réveil, ou la peste. La place est aux exploiteurs de la démocratie. L'action organique n'est pas un miracle qui surgit des mots. Il y faut la conscience et la volonté. Éclairons la conscience, formons la volonté. C'est la tâche qui s'impose, c'est celle cpi' entreprend notre revue.
+
+Voici les élections. Nous am'ons à nous fortifier contre les dégoûts en essayant d'avoir une espérance encore. Pour ceux quine se passionneront pas, sauront regarder, cela ne manquera pas d'intérêt. Nous allons voir à quels césarismes, à quels chaos ou à quelles colères nous mènent nos habiles politiciens. Pour douloureuses qu'elles soient, ces expériences furent toujours nécessaires. Notre erreur fut de croire qu'elles se pouvaient éviter. C'est dans les larmes et le sang que l'humanité enfante, c'est par la souffrance qu'elle s'instruit.
+
+Préparons-nous, dans la réflexion et la résignation calme, à rendre définitives les leçons que vont nous infliger les événements. Nous n'éviterons rien. Il est trop tard.
+
+Nous ne nous séparons donc pas de nos amis qui sont nos lecteurs.
+
+Notre publication mensuelle restera le lien de sympathie de ceux qui, malgré tout, rêvent à des temps de justice et de liberté.
+
+Georges Deherme

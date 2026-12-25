@@ -17,6 +17,12 @@
       "titleFr": "Le 22 janvier",
       "author": "etienne-avenard",
       "isAvertissement": false
+    },
+    {
+      "slug": "cahiers-de-la-quinzaine",
+      "titleFr": "Cahiers de la Quinzaine",
+      "author": "charles-peguy",
+      "isAvertissement": false
     }
   ],
   "partOfWorks": [],

@@ -11,6 +11,12 @@
       "titleFr": "Impressions sur Java",
       "author": "felicien-challaye",
       "isAvertissement": false
+    },
+    {
+      "slug": "lettre-a-anatole-leroy-beaulieu",
+      "titleFr": "Lettre à Anatole Leroy-Beaulieu",
+      "author": "bernard-lazare",
+      "isAvertissement": false
     }
   ],
   "partOfWorks": [],

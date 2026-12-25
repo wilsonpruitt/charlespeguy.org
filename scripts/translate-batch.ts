@@ -72,7 +72,8 @@ You receive one consecutive section of a piece at a time. Translate all of it, f
 
 The source was read by machine from printed pages, so it carries damage that is not Péguy's.
 - Line breaks are the printer's, and blank lines often fall in the middle of a sentence at a page turn. Rejoin these. Start a new paragraph only where the sense and the punctuation show that the author did.
-- Drop running heads, page numbers, signature marks and stray margin characters ("À +4", "RE:", "2%").
+- Marks of the form [p. 17] or [p. XVII] are ours, not the scan's: each stands before the first word of that printed page. Keep every one, unchanged and in order, before the English word that answers to the French word after it. Never put one inside a word, and never add one.
+- Drop running heads, bare page numbers, signature marks and stray margin characters ("À +4", "RE:", "2%").
 - Read through misread letters where the intended word is certain ("quise" is "qui se", "Eabour" is "Labour"). This is reading, not reconstruction.
 - Where words are missing or the reading is not certain, translate what is legible and put [illegible in source] at the gap. Do not guess at what stood there.
 - A printed footnote usually lands at the foot of its page, in the middle of the running text. Move it to its reference, in the form the conventions give.
@@ -207,13 +208,15 @@ function check(c: Chunk, r: Result | undefined): { hard: string[]; soft: string[
   if (ratio > 1.35) soft.push(`length ${ratio.toFixed(2)}`);
   const inFrench = r.text.split("\n").filter((l) => words(l) > 25 && (l.match(FRENCH)?.length ?? 0) / words(l) > 0.2);
   if (inFrench.length) hard.push(`${inFrench.length} paragraph(s) left in French`);
+  const marks = (s: string) => (s.match(/\[p\. (?:\d+|[IVXLC]+)\]/g) ?? []).join(" ");
+  if (marks(r.text) !== marks(c.fr)) hard.push("page marks lost, added or out of order");
   const years = new Set(c.fr.match(/\b1[5-9]\d\d\b/g) ?? []);
   const lost = [...years].filter((y) => !r.text.includes(y));
   if (lost.length) soft.push(`years not in English: ${lost.join(" ")}`);
   const ill = r.text.match(/\[illegible in source\]/g)?.length ?? 0;
   if (ill) soft.push(`${ill} illegible`);
   if (/[«»“”]/.test(r.text)) soft.push("non-straight quotes");
-  const odd = (r.text.match(/\[[^\]\n]{1,80}/g) ?? []).filter((b) => !/^\[(footnote:|illegible in source|image:)/.test(b));
+  const odd = (r.text.match(/\[[^\]\n]{1,80}/g) ?? []).filter((b) => !/^\[(footnote:|illegible in source|image:|p\. (?:\d+|[IVXLC]+)\])/.test(b));
   if (odd.length) soft.push(`other brackets: ${odd.slice(0, 3).join(" ")}`);
   const h2 = r.text.match(/^## /gm)?.length ?? 0;
   if (h2 !== (c.prompt.includes('Open with the English title') ? 1 : 0)) soft.push(`${h2} H2`);

@@ -17,10 +17,10 @@ LES PÈRES DU MONDE
 
 *La vision d’Élohim*
 
-ALORS la terre n’était pas.
+[p. 19] ALORS la terre n’était pas.
 Et les cieux n’étaient pas.
 Ni les cieux des cieux, ni les eaux d’en haut, ni les eaux d’en bas,
-Et le souffle d’Élohim
+[p. 20] Et le souffle d’Élohim
 N’avait pas soufflé sur la face de l’abîme,
 Et Dieu n’avait pas dit à la lumière : « Sois ! »
 
@@ -50,7 +50,7 @@ Allumaient leurs lumières.
 Et tout poisson nageait par les chemins des mers,
 Et tout ailé volait par les sentiers de l’air,
 Et tout rampant rampait par les voies de la terre,
-Et l’homme s’éveillait comme un autre univers,
+[p. 21] Et l’homme s’éveillait comme un autre univers,
 Avec la femme à son côté, chair de sa chair.
 
 Alors Dieu rêva
@@ -81,7 +81,7 @@ Sodome et Gomorrha,
 Il dit au Monde, au Trône, au Temple, à la Torah :
 « Je suis celui qui suis : rien de vous ne sera. »
 
-Mais voici qu’au fond de sa pensée,
+[p. 22] Mais voici qu’au fond de sa pensée,
 Élohim vit Abram, Itsrac et Iacob.
 Sans arme et sans armées,
 Des lieux de sa pensée,
@@ -92,7 +92,7 @@ Alors Dieu dit : « Que la lumière soit ! »
 
 *La vision d’Abram*
 
-AU pays d’Our Casdim, dans la plaine des fleuves,
+AU [p. 25] pays d’Our Casdim, dans la plaine des fleuves,
 Abram se coucha près de son troupeau.
 
 Or vint dans le ciel une étoile neuve.
@@ -101,7 +101,7 @@ Et le berger dit à l’étoile :
 De lumière,
 Istar, — pour qui mon père
 Et ma mère,
-En baisant la terre,
+[p. 26] En baisant la terre,
 Chantent des prières,
 Es-tu Dieu ? »
 Mais l’âme d’Istar
@@ -132,7 +132,7 @@ Shêmêsh tomba mort.
 
 Et le berger dit à l’espace :
 « Comment serait-il Dieu, celui qui passe ?
-Agneau, chevreau, taureau, — si vous venez
+[p. 27] Agneau, chevreau, taureau, — si vous venez
 Et revenez,
 C’est donc qu’un pâtre obscurément
 Vous mène paître au firmament
@@ -164,7 +164,7 @@ Et marcha dans la route où marchait l’Éternel.
 
 *La vision d’Itsrac*
 
-ITSRAC bénit Iacob, ses fils et leur semence,
+[p. 31] ITSRAC bénit Iacob, ses fils et leur semence,
 Puis se tourna vers le mur, en silence ;
 Et faible sur sa couche, aveugle et sourd,
 Ayant connu pour Dieu des maux très lourds,
@@ -172,7 +172,7 @@ Il attendit la mort, rassasié de jours.
 
 Or l’Ange d’Élohim vint à l’heure dernière
 Toucher sa tempe et sa paupière,
-Et rendue un instant à ses forces premières,
+[p. 32] Et rendue un instant à ses forces premières,
 Son âme retrouva les sons et la lumière.
 
 Et le mur s’entr’ouvrit,
@@ -204,7 +204,7 @@ A force d’user nos genoux.
 
 « Au long des chemins nous cherchons des frères ;
 Mais nos cœurs en lambeaux
-Dans la nuit sans fin n’ont d’autres lumières,
+[p. 33] Dans la nuit sans fin n’ont d’autres lumières,
 Que les bûchers en flamme et l’éclair des couteaux.
 
 « Et nous levons au ciel nos mains épouvantées,
@@ -235,7 +235,7 @@ Je puis, t’épargnant l’épreuve trop grande,
 Choisir une autre chair pour y marquer mon nom,
 Et tes enfants seront ce que les heureux sont.
 
-« Ils posséderont un coin de la terre,
+[p. 34] « Ils posséderont un coin de la terre,
 Et d’autres marcheront exilés du soleil ;
 Ils se rassasieront au froment salutaire,
 Et d’autres souffriront le jeûne sans sommeil.
@@ -263,14 +263,14 @@ Mais qu’ils te louent, Dieu juste, et qu’ils voient ton visage ! »
 Et Dieu ferma les yeux du Père des Souffrants,
 Et Iacob mit ses os dans la tombe, en pleurant.
 
-*La vision d’Iacob*
+[p. 35] *La vision d’Iacob*
 
-AVEC ses ânes, ses ânesses,
+[p. 37] AVEC ses ânes, ses ânesses,
 Ses brebis aux laines épaisses,
 Ses boucs, ses bœufs et ses chameaux
 Portant des outres sur leurs dos,
 Avec ses femmes, ses servantes,
-Ses serviteurs et ses enfants,
+[p. 38] Ses serviteurs et ses enfants,
 Ployant et déployant ses tentes,
 Iacob fuyait devant Laban.
 
@@ -300,7 +300,7 @@ Mais Iacob au sol avait pris racine
 Comme un chêne d’Assour.
 Et l’homme à son tour
 Étreignit l’ange, d’une étreinte divine,
-Épaule contre épaule, poitrine à poitrine, —
+[p. 39] Épaule contre épaule, poitrine à poitrine, —
 Mais l’ange — restait debout, comme une tour.
 
 Ainsi leurs corps muets luttèrent
@@ -330,7 +330,7 @@ De son poing les frappait.
 Et sous les degrés
 D’or et de clarté,
 Les anges casqués
-Tombaient par milliers.
+[p. 40] Tombaient par milliers.
 Et d’autres pareils
 Gravissaient l’échelle
 Qui touchait le sol et touchait le ciel.
@@ -361,7 +361,7 @@ Il ne déserte point ceux de son alliance :
 Abram eut la pensée, Itsrac eut la souffrance, —
 Sur ton front, Iacob, je mets la puissance.
 
-« De générations en générations,
+[p. 41] « De générations en générations,
 Tu nourriras les nations ;
 Et tes enfants, nombreux comme la poussière,
 Couvriront la terre ;
@@ -384,9 +384,9 @@ Où tous firent la chute, Israël monte encor.
 
 LA MAISON D’ESCLAVAGE
 
-*Le choix d’Amitsi*
+[p. 47] *Le choix d’Amitsi*
 
-J’AI des onguents, des aromates,
+[p. 49] J’AI des onguents, des aromates,
 J’ai du baume et du nard ;
 J’ai des émaux, j’ai des coraux, j’ai des agates,
 Des tissus d’hyacinthe et d’écarlate,
@@ -396,7 +396,7 @@ Et des manteaux de Sinéar.
 
 « Iosseph, ouvre les coffres ! — que la maîtresse
 Voie les perruques aux longues tresses,
-Les sandales de bronze à pointes recourbées
+[p. 50] Les sandales de bronze à pointes recourbées
 Et les voiles d’Assour où des fleurs sont brodées.
 
 « Ou bien lui plaira-t-il de goûter mes olives,
@@ -425,16 +425,16 @@ Repoussant les myrrhes suaves
 Et les perles d’Ophir que Zimrann lui propose,
 Elle dit au marchand : « Combien, ton esclave ? »
 
-*Le maître des songes*
+[p. 51] *Le maître des songes*
 
-PHARAON, l’autre nuit, a fait un mauvais songe.
+[p. 53] PHARAON, l’autre nuit, a fait un mauvais songe.
 Il revoit au réveil
 Les épis, les vaches — qui hantaient son sommeil ;
 Et sa terreur nocturne au jour se prolonge.
 
 Couverts de lin, les murmureurs de sortilèges
 Entourent le trône où sa Grandeur siège,
-Et leurs crânes rasés, d’où pend la mèche bleue,
+[p. 54] Et leurs crânes rasés, d’où pend la mèche bleue,
 S’inclinent sous son poing, qui tient le fouet à double queue.
 L’un a dit :
 « Le songe est tombé de Nouït l’Étoilée. »
@@ -455,15 +455,15 @@ Mais l’Hébreu Iosseph regarde le ciel
 Et dit :
 « Le songe est un présent de l’Éternel. »
 
-*La parole d’Élohim*
+[p. 55] *La parole d’Élohim*
 
-LA famine était lourde et pesait sur la terre,
+[p. 57] LA famine était lourde et pesait sur la terre,
 Et Iacob était seul et ses fils étaient loin.
 Descendus au pays de la Grande Rivière
 Pour implorer le pain de la race étrangère,
 Ils devaient revenir et ne revenaient point.
 
-La famine était lourde et pesait sur la terre,
+[p. 58] La famine était lourde et pesait sur la terre,
 Et Iacob était seul et Iacob avait faim.
 
 Il dit : « Roi du Monde, Élohim !
@@ -494,7 +494,7 @@ Soulevant la poussière.
 Et les chars s’approchèrent,
 Bleus, rouges et verts,
 Avec le tonnerre
-De leurs roues de bronze et d’argent clair,
+[p. 59] De leurs roues de bronze et d’argent clair,
 Et leurs chevaux coiffés de plumes droites,
 Tout vêtus d’or et d’écarlate.
 
@@ -524,7 +524,7 @@ Et de calcédoine.
 
 Et lui les regardait, mais il n’y touchait point.
 
-Et ses fils lui disaient : « C’est Pharaon
+[p. 60] Et ses fils lui disaient : « C’est Pharaon
 Qui t’envoie ces moissons
 De blés et d’orge,
 Ces dattes, ces figues, ces pains
@@ -554,14 +554,14 @@ Mes cheveux descendront dans la joie au Shéol ! »
 
 *La gloire d’Iacob*
 
-AU pays des sphinx et des obélisques,
+[p. 63] AU pays des sphinx et des obélisques,
 Côtoyant le Fleuve au rouge limon,
 Sous les mimosas et les tamarisques,
 Ils cheminaient, les Serviteurs du Pharaon.
 
 A la voix des Pleureuses
 Par les routes poudreuses,
-Pris dans le pagne ou dans la peau de léopard,
+[p. 64] Pris dans le pagne ou dans la peau de léopard,
 Casqués de plumes, jaunes de fard,
 Précédés de bergers en linceul,
 Ils suivaient douze Hébreux qui portaient un cercueil.
@@ -591,7 +591,7 @@ Et sans la barque d’Osiris ?
 Il n’aura point de guide aux ténèbres profondes,
 Il n’aura point de pain à manger dans la tombe ! »
 
-Mais les Pleureuses criaient, les paumes au ciel :
+[p. 65] Mais les Pleureuses criaient, les paumes au ciel :
 « Louez, louez Iacob : il a vu l’Éternel ! »
 
 Les douze Fils, portant le Père,
@@ -623,7 +623,7 @@ De Kénaann à Mitsraïm, —
 Plus doux que la brebis de ses troupeaux,
 Plus fort que l’Ange d’Élohim.
 
-« Et ses enfants seront plus nombreux que le sable
+[p. 66] « Et ses enfants seront plus nombreux que le sable
 Et plus impérissables,
 Car tout ce qu’il obtint lui vint de l’Éternel,
 Et tout ce qu’il voulut fut voulu par le Ciel ! »
@@ -651,7 +651,7 @@ Vous êtes bien ses fils, trafiquants de vos frères,
 Louez-le, pleurez-le, Iacob le Bien Aimé !
 Mais ne foulez pas l’antre funéraire :
 Abram, Itsrac, Sarah, Lia, Ribca
-Dorment déjà dans le caveau de Macphéla, —
+Dorment déjà dans le caveau de Macphéla, [p. 67] —
 Seule une fosse est vide au flanc droit de mon père,
 Remportez votre mort : cette fosse est à moi ! »
 
@@ -682,15 +682,15 @@ Et sa face — eut un sourire dans la tombe.
 Et les Pleureuses criaient, les paumes au ciel :
 « Louez, louez Iacob ; il a vu l’Éternel ! »
 
-*La colère de Mitsraïm*
+[p. 69] *La colère de Mitsraïm*
 
-QUAND les paumes d’Iacob dormirent dans Hébron,
+[p. 71] QUAND les paumes d’Iacob dormirent dans Hébron,
 Quand les cheveux d’Iosseph ami du Pharaon
 Flottèrent dans le fleuve au fécondant limon,
 Quand les bénédictions
 D’Abraham et d’Élohim
 Eurent béni les champs de Mitsraïm,
-Au Trône du Soleil s’assit un nouveau chef
+[p. 72] Au Trône du Soleil s’assit un nouveau chef
 Qui n’avait connu ni Iacob, ni Iosseph.
 
 Et les Pauvres disaient au Pharaon nouveau :
@@ -721,7 +721,7 @@ Pourriront de leurs os la blancheur du désert ! »
 Et les Prêtres disaient à l’Homme sans Pareil :
 « Seigneur de l’Épervier et du Vautour vermeil,
 Dieu grand, dont l’âme coule aux veines du soleil,
-Nous t’adorons, fardés de vert comme Amennti,
+[p. 73] Nous t’adorons, fardés de vert comme Amennti,
 Nous t’adorons, fardés de bleu comme Anhouri,
 Nous t’adorons, fardés de roux comme Onnoufrî, —
 Mais ces Hébreux blasphèment tes Ancêtres ;
@@ -731,13 +731,13 @@ Et disent en priant : « Pharaon n’est pas Dieu ! »
 
 Et Pharaon songeait : « Que faire des Hébreux ? »
 
-*Le fleuve des sanglots*
+[p. 75] *Le fleuve des sanglots*
 
-AU lit du Fleuve sous la lune, entre les berges plates,
+[p. 77] AU lit du Fleuve sous la lune, entre les berges plates,
 Le Serpent Apôpi rampe, taché d’îlots.
 Les femmes de Goshèn, au long des berges plates,
 Se prosternent sur l’eau
-Et poussent des sanglots.
+[p. 78] Et poussent des sanglots.
 
 « Nos fils ! Nos petits ! Nos petits, Élohim !
 Qu’avaient-ils fait ? Qu’avaient-ils fait à ceux de Mitsraïm ?
@@ -755,13 +755,13 @@ LA TERRE DE PROMESSE
 
 *Le Pshennt*
 
-PHARAON, Souverain de la Glèbe des Dieux,
+[p. 85] PHARAON, Souverain de la Glèbe des Dieux,
 Avait juré par la momie de ses aïeux :
 
 « Quiconque enchaînera la Lèpre au teint de chaux
 Qui possède ma fille et dévore sa peau,
 Mon âme lui donne
-Ma Terre très bonne
+[p. 86] Ma Terre très bonne
 De Nékhâbit jusqu’à Boutô,
 Et le sceptre de jade et la double couronne
 Du Pshennt, où le Lotus s’entrelace au Roseau ! »
@@ -792,7 +792,7 @@ Or la princesse, un jour, dans le Fleuve, en nageant,
 Voulut fuir la Lèpre au teint d’argent ;
 Mais lorsqu’au bord de l’eau
 Elle fut revenue,
-La Lèpre au teint de chaux
+[p. 87] La Lèpre au teint de chaux
 N’était point disparue.
 Et Bithia s’en retournait avec ses deux suivantes,
 Au long des rives lentes,
@@ -823,7 +823,7 @@ Ses bras s’allongèrent.
 
 Et du Fleuve bleu, qu’elle vit rougir,
 Des millions de mains enfantines sortirent ;
-Et des enfants, par millions, des eaux rouges surgirent,
+[p. 88] Et des enfants, par millions, des eaux rouges surgirent,
 Puis sur la rive, grandirent,
 Puis sur la rive, s’enfuirent.
 
@@ -853,7 +853,7 @@ Déposaient le meilleur de leurs terres,
 En flairant la poussière.
 Et tout autour de lui, vêtus de léopards,
 Les princes du Mur Blanc et de la Vache Noire
-Et les sorciers des villes neuf fois saintes
+[p. 89] Et les sorciers des villes neuf fois saintes
 Du Laurier-Rose et du Térébinthe,
 Adoraient, sur le front du Maître aux yeux d’oiseau,
 Le Pshennt, où le Lotus s’entrelace au Roseau.
@@ -885,7 +885,7 @@ Ta fille Bithia, sous mon voile ingénu.
 Moi-même je m’étonne, Roi des Embaumés,
 Et mon âme se cherche en mon corps transformé.
 
-Maintenant, fils d’Ammon, rappelle ta promesse :
+[p. 90] Maintenant, fils d’Ammon, rappelle ta promesse :
 Voici trouvé, flottant sur l’eau
 Dans un berceau,
 Celui qui finit ma détresse.
@@ -917,13 +917,13 @@ Dont la main douce
 Repousse
 Le Pshennt, où le Lotus s’entrelace au Roseau ? »
 
-*Moïse et Bithia*
+[p. 91] *Moïse et Bithia*
 
-LA barque Mâzit, au fleuve du ciel,
+[p. 93] LA barque Mâzit, au fleuve du ciel,
 Mène vers le couchant l’Œil rouge du soleil.
 La reine Bithia, de la haute terrasse,
 Regarde les rayons qui rament dans l’espace,
-Et Moïse, autrefois sauvé des eaux par elle,
+[p. 94] Et Moïse, autrefois sauvé des eaux par elle,
 Rêve à son côté, sans regard pour le ciel.
 
 Elle dit : « Comme il brille, le soleil Horou
@@ -954,7 +954,7 @@ S’éclairent une à une.
 Bithia dit : « Écoute,
 C’est la nuit des dieux.
 Fécondant l’eau sainte au limon joyeux,
-La divine Goutte
+[p. 95] La divine Goutte
 Va tomber des cieux.
 
 « Déjà la vierge à l’œil de bistre,
@@ -986,7 +986,7 @@ Ou rouler le cerceau ?
 Ou menant tes chiens aux rudes mâchoires,
 Chasser le lionceau ?
 
-« Veux-tu mettre à ton front la couronne aux vipères ?
+[p. 96] « Veux-tu mettre à ton front la couronne aux vipères ?
 Veux-tu juger le peuple à la Porte Solaire
 Ou te faire adorer comme un dieu funéraire ? »
 
@@ -994,12 +994,12 @@ Ou te faire adorer comme un dieu funéraire ? »
 
 *Le buisson douloureux*
 
-AYANT fui Mitsraïm, Moïse, à Midiann,
+[p. 99] AYANT fui Mitsraïm, Moïse, à Midiann,
 Menait paître au désert les brebis d’Iéthrô.
 Or un agneau
 S’échappa du troupeau.
 Moïse le suivit à travers la montagne
-Et le trouva, penché sur le ruisseau.
+[p. 100] Et le trouva, penché sur le ruisseau.
 « Je n’ai point su, dit-il, que la soif te pressait. »
 Et de ses bras portant l’agneau,
 Il revint vers la plaine où les brebis paissaient.
@@ -1030,7 +1030,7 @@ Je n’ai que ma houlette et mes agneaux peureux.
 
 « Comment conduire un peuple à la Terre Promise ?
 Quelles routes passer ! Quels déserts traverser !
-Ferai-je sourdre l’eau des sables entassés ?
+[p. 101] Ferai-je sourdre l’eau des sables entassés ?
 Cueillerai-je le pain où le froment n’a point poussé ?
 Je ne suis que Moïse !
 
@@ -1058,7 +1058,7 @@ Et me lapideront, si je veux les sauver ! »
 
 Alors, dans leur fureur divine,
 Les millions de langues de feu du buisson d’épines
-Crièrent :
+[p. 102] Crièrent :
 
 « Qu’es-tu, fils de poussière,
 Qui fermes les yeux devant ma lumière
@@ -1089,7 +1089,7 @@ Et ce que j’ai conçu, ton front l’accomplira.
 
 « Mais puisque ta chair impure
 A douté de ma force et de ma créature,
-Voici : je mettrai dans ta main la baguette aux miracles,
+[p. 103] Voici : je mettrai dans ta main la baguette aux miracles,
 Pour tailler les chemins et trancher les obstacles ;
 Et tirant mes Hébreux du pays de détresse,
 Tu chercheras pour eux la Terre de Promesse.
@@ -1103,16 +1103,16 @@ Je serai ta victime,
 Et sans chercher pour moi la terre aux justes cimes,
 Je conduirai tes fils vers toi, de Mitsraïm. »
 
-*La dixième plaie*
+[p. 105] *La dixième plaie*
 
-SUR les yeux des étoiles nombreuses,
+[p. 107] SUR les yeux des étoiles nombreuses,
 Élohim allongeait une main ténébreuse ;
 Et tordus par ses doigts irrités,
 La lune et le soleil n’avaient plus de clarté.
 
 Et ceux de Mitsraïm se taisaient d’épouvante,
 Et leurs corps étendus ne pouvaient se dresser,
-Car l’ombre était si lourde et la nuit si pesante,
+[p. 108] Car l’ombre était si lourde et la nuit si pesante,
 Que du ciel sur le Fleuve et la Terre mourante,
 Un noir bloc de granit semblait s’être abaissé.
 
@@ -1143,7 +1143,7 @@ Trempées dans des vases de sang.
 
 Et ses pieds la menèrent
 Vers des lieux de prières
-Où des hommes debout, prêts pour de longs chemins,
+[p. 109] Où des hommes debout, prêts pour de longs chemins,
 Avec leurs sandales nouées,
 Leurs robes, de cuir ceinturées,
 Leurs bâtons dans la main,
@@ -1175,7 +1175,7 @@ Où tu plonges mes fils.
 
 « Ma main a-t-elle
 Pris ta nacelle
-Dans les roseaux ;
+[p. 110] Dans les roseaux ;
 Mon cœur vint-il,
 Noyé fragile,
 Sur ton berceau ;
@@ -1207,7 +1207,7 @@ Des colosses de bois,
 De métal et de pierre,
 Assez puissants pour ta prière ?
 
-« Qui donc est-il, ce Dieu qu’on adore au désert ?
+[p. 111] « Qui donc est-il, ce Dieu qu’on adore au désert ?
 
 « N’écoute plus sa voix ! Ne fais plus de victimes !
 Souviens-toi que je fus ta mère virginale !
@@ -1239,7 +1239,7 @@ Le roi fiévreux
 Semblait comme eux
 Sculpté par l’ombre.
 
-Elle dit : « O mon fils, crains l’Hébreu, crains Moïse,
+[p. 112] Elle dit : « O mon fils, crains l’Hébreu, crains Moïse,
 Car ses yeux sont des yeux qui détruisent.
 Donne à ceux qu’aveuglé tu méprises,
 De partir pour leur Terre Promise,
@@ -1269,7 +1269,7 @@ Suivait au long des eaux les pas de la lumière.
 
 Et dans la cour de granit
 Où Pharaon pleurait aussi,
-Les embaumeurs à face jaune,
+[p. 113] Les embaumeurs à face jaune,
 Le front couvert du sombre cône,
 Portaient, parmi les joncs tremblants
 Et les rameaux de lotus blanc,
@@ -1298,9 +1298,9 @@ Sur la mort des enfants et sur la mort des Dieux.
 Et Pharaon cria : « Je vois leur Élohim !
 Qu’il reprenne son peuple, et qu’il me rende Mitsraïm ! »
 
-*La souffrance d’Iiob*
+[p. 115] *La souffrance d’Iiob*
 
-LORSQUE Dieu voulut tirer les Hébreux de Mitsraïm,
+[p. 117] LORSQUE Dieu voulut tirer les Hébreux de Mitsraïm,
 Samaël parla devant Élohim,
 Disant : « Ces pécheurs m’appartiennent. »
 
@@ -1310,7 +1310,7 @@ Tu recevras ma part, je recevrai la tienne.
 
 « Connais-tu mon serviteur Iiob ?
 Ses chemins sont plus blancs que sa robe.
-Issu d’Abraham, il est le premier de ceux de Kédèm,
+[p. 118] Issu d’Abraham, il est le premier de ceux de Kédèm,
 Et le pauvre l’aime,
 Devinant aux mains de sa charité,
 Qu’un peu du cœur d’Itsrac en son cœur est resté.
@@ -1342,7 +1342,7 @@ Iiob murmura :
 Élohim les reprend :
 Son Nom est grand. »
 
-Alors le Ténébreux,
+[p. 119] Alors le Ténébreux,
 Pour éprouver Iiob, mit la main sur sa chair ;
 Et son corps tout entier fut mangé par l’ulcère,
 De la plante des pieds à l’ombre des cheveux.
@@ -1373,7 +1373,7 @@ Pris en gage à la veuve ses bœufs ?
 Ou refusé la laine au frileux,
 Ou la glane au glaneur ayant faim ?
 
-« Ai-je ouvert ma bouche pour l’imposture ?
+[p. 120] « Ai-je ouvert ma bouche pour l’imposture ?
 Le sang sur ma paume a-t-il mis sa souillure ?
 
 « Non ; je ne me suis pas de ta route écarté :
@@ -1403,7 +1403,7 @@ Et les fantassins
 Cuirassés de lin,
 Portant le casse tête ou la hache de pierre,
 Et les cavaliers
-Avec les archers
+[p. 121] Avec les archers
 Vêtus de crocodile ou de peau de panthère,
 Et les chariots
 Aux roues de métaux
@@ -1433,7 +1433,7 @@ Ni Abram, au jour de mon alliance ;
 Ce qu’Itsrac n’a point fait, par ma main délié,
 Ni Iacob, à la main de la mort arraché,
 Tout un peuple l’a fait : Israël a chanté
-Ma louange ;
+[p. 122] Ma louange ;
 Et la mer et le ciel ont ensemble écouté
 Le cantique de l’ange
 Par l’homme retrouvé.
@@ -1455,11 +1455,11 @@ Et sa mort fut paisible et rassasiée d’âge.
 
 *Les tables de saphir*
 
-ALORS tous les vents de tous les déserts
+[p. 125] ALORS tous les vents de tous les déserts
 Se turent.
 Et toutes les eaux de toutes les mers
 Se turent.
-Et tous les vivants de toutes les terres
+[p. 126] Et tous les vivants de toutes les terres
 Et tous les morts de tous les temps,
 De tous les lieux ressuscitant,
 Se turent.
@@ -1490,7 +1490,7 @@ Et la voix d’Élohim n’était plus qu’un silence.
 
 Alors les Ophanim, les Arélim
 Et les Kéroubim et les Séraphim
-Gémirent : « Adonaï, Adonaï, Roi du Monde !
+[p. 127] Gémirent : « Adonaï, Adonaï, Roi du Monde !
 Que vient chercher, sur tes chemins retentissants,
 Ce néant
 Fait de chair et de sang ?
@@ -1521,7 +1521,7 @@ Laissez-la, se souillant de plaisir et de peine,
 Éclairer nos amours et nos haines :
 Dieu la fit pour la nuit des faiblesses humaines. »
 
-Et quand il eut parlé, tous les anges le virent
+[p. 128] Et quand il eut parlé, tous les anges le virent
 Jusqu’au trône de Dieu — grandir ;
 Et dans les cieux des cieux, les deux mains de Dieu mirent,
 Aux deux mains du Voyant, les Tables de Saphir.
@@ -1535,9 +1535,9 @@ Et tous les morts de tous les lieux,
 De tous les temps tournés vers Dieu,
 Prièrent.
 
-*Les tables de granit*
+[p. 129] *Les tables de granit*
 
-QUAND Moïse eut reçu la Loi de Vérité,
+[p. 131] QUAND Moïse eut reçu la Loi de Vérité,
 Des cimes de l’Horeb par le feu visité
 Il descendit, géant,
 Vers la plaine, — portant
@@ -1546,7 +1546,7 @@ Et sur sa face une clarté.
 
 Mais comme il croyait, parmi les rafales,
 Ouïr encor la voix de la divinité,
-Une clameur de sang, de stupre et de cymbales
+[p. 132] Une clameur de sang, de stupre et de cymbales
 Monta vers lui du gouffre et de l’humanité.
 
 Et tout à coup, voici les Hébreux :
@@ -1576,7 +1576,7 @@ Mordant
 La Pomme défendue,
 Ils brisent ma Torah sans l’avoir attendue !
 
-« Frappe-les ! Étends sur eux la baguette aux fléaux !
+[p. 133] « Frappe-les ! Étends sur eux la baguette aux fléaux !
 Que leur joie soit leur tombeau !
 De ma faveur, ton peuple s’est déshérité
 Et j’efface son nom de mon éternité ! »
@@ -1608,7 +1608,7 @@ De générations en générations ?
 
 « Non. Mais les aimant
 D’un amour plus grand
-Que l’amour des femmes,
+[p. 134] Que l’amour des femmes,
 Je fus pour tes Hébreux,
 Comme Iacob, errant,
 Comme Itsrac, douloureux,
@@ -1639,7 +1639,7 @@ Comme des oiseaux captifs de la pierre
 Qu’une main viendrait secourir,
 Tout à coup libres, vers les espaces s’envolèrent.
 
-Et ce fut en tout lieu
+[p. 135] Et ce fut en tout lieu
 Le silence de Dieu.
 
 Et quarante jours, et quarante nuits,
@@ -1665,12 +1665,12 @@ J’appelle ma Torah : *la Torah de Moïse.* »
 
 *Le cantique de la grappe*
 
-DE la vigne au loin plantée,
+[p. 139] DE la vigne au loin plantée,
 Caleb et sa caravane
 Au désert l’ont apportée,
 La grappe de Kénaann ;
 Les vierges l’ont exaltée
-Sur la flûte diaphane,
+[p. 140] Sur la flûte diaphane,
 Et Miriam l’a chantée
 Devant l’Arche et le Mishcann.
 
@@ -1701,7 +1701,7 @@ Ceux qui l’ont cherché !
 
 « Grappe, grappe, tu poussas
 Où le Messie viendra !
-Grappe, grappe, tu poussas
+[p. 141] Grappe, grappe, tu poussas
 Où la Mort ne vient pas ! »
 
 Ainsi chante Miriam
@@ -1715,7 +1715,7 @@ Aux pressoirs de Kénaann !
 
 *Moïse*
 
-ÉLOHIM dit à son prophète :
+[p. 145] ÉLOHIM dit à son prophète :
 « Monte sur la montagne, il est temps de mourir. »
 Mais quand l’homme de Dieu eut monté jusqu’au faîte,
 Il ne vit dans la mort que l’horreur de finir.
@@ -1723,7 +1723,7 @@ Il ne vit dans la mort que l’horreur de finir.
 Car aux pieds de Moïse
 Dormait la ligne grise
 De la Terre Promise ;
-Et dans le clair du soir,
+[p. 146] Et dans le clair du soir,
 Il connut la misère
 De ne pouvoir fouler cette sainte poussière,
 Et pourtant de la voir.
@@ -1755,7 +1755,7 @@ Et l’Éternel dit à Moïse :
 
 « Faut-il à chaque fois qu’un miracle t’instruise ?
 Je t’ai fait vieux, je t’ai fait grand,
-Je t’ai fait voyant :
+[p. 147] Je t’ai fait voyant :
 Où se cache ton âme, en cette heure craintive ?
 Comme aux jours du buisson, comme aux jours de l’eau vive,
 L’espoir est paresseux, la croyance tardive,
@@ -1786,7 +1786,7 @@ Alors Dieu dit à Micaël :
 « Cueille son âme. » Et l’ange dit à l’Éternel :
 « Il a touché le cœur de ton peuple farouche,
 Ton miracle en son poing, ta parole en sa bouche ;
-Son œil a foudroyé le taureau d’or ;
+[p. 148] Son œil a foudroyé le taureau d’or ;
 Il a séché les mers d’un pied robuste
 Et contemplé ta Face au son du cor :
 Je ne verrai pas la fin de ce Juste ! »

@@ -91,7 +91,7 @@ philosophie de la mobilité, Mercure de France, 4 édit.,
 grand public la relativité de la science, qu'on songe encore
 à sa stupeur quand parut la Science et l'Hypothèse (1902).
 
-pensée vraiment, —je veux dire être inhérente
+[p. 16] pensée vraiment, —je veux dire être inhérente
 : à l'esprit qui la pense, — que chez ceux qui
 ont en quelque mesure manipulé la science,
 qui l'ont touchée du doigt en cette pure
@@ -116,7 +116,7 @@ d'une telle idée, — qu'en particulier le senti-
 (2) Et encore: à condition qu'ils aient la faculté de réflé-
 ? chir sur leurs actes.
 
-ment de l'élégance qu'il y a pour l'esprit à
+[p. 17] ment de l'élégance qu'il y a pour l'esprit à
 connaître sa propre nature et à poser lui-même
 sa limite, (3) — soit un sentiment à attendre
 d'un grand public? La vérité c'est que l'idée
@@ -145,7 +145,7 @@ le développement de plusieurs siècles, voir les admirables
 pages de F.-A. Lange (Histoire du matérialisme, traduction
 française, tome
 
-science, la véritable haine qui s'y montre pour
+[p. 18] science, la véritable haine qui s'y montre pour
 la science, — plus généralement, pour l'Intelligence qu'elle signifie, — le désir profond
 d'humilier ces fonctions, de les ravaler aux
 plus bas degrés de l'échelle des valeurs: c'est,
@@ -168,7 +168,7 @@ joie la très romantique religion du désordre, celle qui fait
 dire que les Pensées de Pascal « eussent été moins belles
 s'il les eût achevées ». (Voir les manuels)
 
-rait aussi bien s'en attrister, n'est-ce pas
+[p. 19] rait aussi bien s'en attrister, n'est-ce pas
 là, on exulte d'entendre que l''Intelligence n'est:
 liée qu'à nos besoins « pratiques « utilitaires au « corporel à « inférieur »...;
 qu'elle est adaptée, que dis-je? qu'elle est
@@ -194,7 +194,7 @@ l'esprit, prépondérance qui d'ailleurs veut
 autrefois elles cherchaient à valoir par des qualités d'homme.
 : « Pourquoi veut-on nous défendre l'usage de raisonner
 
-Nécessité de Pour ce qui est particulièrement de la haine
+[p. 20] Nécessité de Pour ce qui est particulièrement de la haine
 la haine de la moderne de la science, il nous semble qu'elle
 Science.
 encore était facile à prévoir, et que cest une
@@ -220,7 +220,7 @@ note très finement les causes extra-intellectuelles: « Il était
 alors très périlleux de dire un mot contre les lois fondaregardant avec dédain tout ce qu'on avait considéré
 jusqu'alors comme les lois fondamentales de la nature. »
 
-amoureuse y déclarait: Ah, mon Dieu! que
+[p. 21] amoureuse y déclarait: Ah, mon Dieu! que
 
 l'esprit s'amoindrit en aimant » (8). Mais d'un
 
@@ -260,7 +260,7 @@ Jusqu'à quel point n'est-elle pas faite exclusivement de
 religion des grands mots ou de soif du bien-être-ou de goût
 du merveilleux? Cest une autre question.
 
-et d'entonner (notamment certaines gens
+[p. 22] et d'entonner (notamment certaines gens
 d'Église) toutes les antiennes bergsoniennes
 contre l'Intelligence, encore que la plupart
 et d'entre eux ne soient tout de même point
@@ -289,7 +289,7 @@ ont créée, soit de bonne foi quand il enseigne que lIn-
 
 telligence n'a que des mobiles utilitaires.
 
-en offrant l'absolu, un contact « direct » avec
+[p. 23] en offrant l'absolu, un contact « direct » avec
 les choses, une donnée « immédiate en faisant tomber enfin le « voile interposé entre le:
 réel et nous »!... (11) Le philosophe, dit un
 contemporain d'Okkam, exprimant évidemment l'idée que la foule en ce temps-là se faisait
@@ -308,7 +308,7 @@ elle s'occupe à spéculer sur ses principes, tandis
 que la science s'occupe à faire des constructions à partir de principes qu'en tant que
 Hegel.
 
-science elle ne discute point. Ils ne vous
+[p. 24] science elle ne discute point. Ils ne vous
 
 écoutent même pas: Qu'est-ce que c'est que
 
@@ -358,7 +358,7 @@ cause, d'un Poincaré sur l'entropie, voire d'un
 Willard Gibbs sur les équilibres chimiques ou
 d'un Arrhénius sur la constitution des solu25 Benda.
 
-A tions salines, pour n'avoir rien de commun
+[p. 26] A tions salines, pour n'avoir rien de commun
 avec une préhension des choses n'en sont
 pas moins éminemment « métaphysiques
 Qu'en un mot métaphysique n'est pas du tout
@@ -387,7 +387,7 @@ du cahier.
 LPATER un effort de sympathie révélatrice qui est la véritable intelligence. » (Ed. Le Roy, op. cit., p. 124; cité avec enthousiasme
 Le par Agathon, les Jeunes gens d'aujourd'hui, p. 82)
 
-de l'intérêt et des passions qui, chez les
+[p. 27] de l'intérêt et des passions qui, chez les
 gens de cœur, fondent les moindres actes de
 l'esprit. IL est évident que si les hommes
 appelaient, par exemple, la tendresse tendresse » et le désir sexuel « désir sexuel
@@ -415,7 +415,7 @@ point vacant). D'autre part, les mots sont d'autant moins
 définis qu'ils sont plus puissants, puisqu'ils sont puissants
 par le grand nombre des sentiments qui s'y peuvent projeter.
 
-raison, de l'Incompréhensible, du « mystérieux ». En ce sens F. Brunetière semble
+[p. 28] raison, de l'Incompréhensible, du « mystérieux ». En ce sens F. Brunetière semble
 
 avoir été le parfait interprète de ce temps
 
@@ -449,7 +449,7 @@ pour s'y absorber en tant qu'inconnaissable,
 
 ï (8) Voir notamment sa préface aux Bases de la croyance
 
-précisément, qu'une activité mentale n'est
+[p. 29] précisément, qu'une activité mentale n'est
 élevée que dans la mesure où elle se tourne
 vers l'inconnaissable; 2 que la spéculation
 sur le connaissable est par essence incapablé d'élévation (on sait le souci constant
@@ -468,7 +468,7 @@ moins honteux de son nom. #3
 Toutefois ils entendent bien trouver dans la philosophie
 philosophie un mystère qui diffère de celui de?romet un mystère moins « grosEE sier ».
 (19) En cette croyance que la spéculation au connaissable est incapable d'élévation entre aussi cette croyance,
-très sincère, que « connaissable » signifie « facile à conla religion, nous voulons dire croyable à des
+très sincère, que « connaissable » signifie « facile [p. 30] à conla religion, nous voulons dire croyable à des
 gens cultivés, exempt de ces « grossièretés »
 qu'en son plus large modernisme » leur
 religion ne saurait abolir. Que d'âmes recueille
@@ -491,7 +491,7 @@ ancien chrélien. que prennent aujourd'hui tant de chrétiens à
 voir leurs dogmes soutenus par des philosoLS phies. Gitons en regard cette belle fierté d'un
 croyant d'autrefois: « L'éloignement où Régis
 
-tient la raison et la foi ne leur permet pas de
+[p. 31] tient la raison et la foi ne leur permet pas de
 se réunir dans des systèmes qui accommodent
 les idées de quelques philosophies dominantes
 à la révélation, ou quelquefois même de la
@@ -519,7 +519,7 @@ choses, c'est de penser qu'elle n'a pas à être ‘qi
 un discours cohérent, à poser des définitions
 précises, à lier correctement des pensées. Et,;
 
-de fait, un auteur a pu déclarer, aux transports
+[p. 32] de fait, un auteur a pu déclarer, aux transports
 de personnes dites cultivées, que la philosophie
 trouve sa loi en se libérant de la sotte manie
 . de la raison claire des déductions corRue rectes, des généralisations prudentes, en se
@@ -552,7 +552,7 @@ cause de cela, se dispensant de fournir des preuves, etc... »
 Il semble bien que les fous qui ont du génie ne s'appli-
 ï quent pas à être fous.
 
-qu'à voir avec quel naturel les admirateurs
+[p. 33] qu'à voir avec quel naturel les admirateurs
 de ce système en posaient l'incohésion comme
 une chose entendue il est évident que ce critique était le seul qui avait pris ce système au
 sérieux.
@@ -585,7 +585,7 @@ philosophie cest exclusivement la recherche — pratique
 nous semble en effet hors de propos: nous examinerons
 plus loin cette singulière conception de la philosophie.
 
-a rempli tout son office quand elle a suscité
+[p. 34] a rempli tout son office quand elle a suscité
 des émotions, des sensations, et que l'imprécision des idées, loin d'y être une imperfection,
 y constitue au contraire, par l'espèce de roulis
 - qu'elle procure à l'esprit, une perfection de
@@ -606,7 +606,7 @@ mieux qu'aucun autre de nos contemporains le vieux fatras
 philosophique — « Je crois bien que tout l'éyolution-
 ; nisme de Spencer doit s'expliquer d'ailleurs par une émigration de la psychologie la plus vulgaire dans la physiqué. » (G. Sorel, passim)
 
-lyriques, où tout ce qui est dogmatique déconcerte, mais dont un critique semble avoir
+[p. 35] lyriques, où tout ce qui est dogmatique déconcerte, mais dont un critique semble avoir
 indiqué comment il faut les lire quand il
 nomme ces auteurs chez qui « conséquemment dit-il, ne signifie point du tout une
 conséquence réelle ou même intentionnelle
@@ -630,7 +630,7 @@ ce qu'elle énonce objectivement n'a aucune
 espèce d'importance. — Toutefois cette aflir-
 (23) Lange (op. cit., t. II, p. 87), à propos de Feuerbach.
 
-mation que la philosophie doit être un art
+[p. 36] mation que la philosophie doit être un art
 enveloppe encore une autre idée, également
 très moderne, et qui vaut qu'on s'y arrête:
 c'est cette idée que l'art contient en soi une »
@@ -658,7 +658,7 @@ beauté. » [Lachelier; attribué faussement par Tolstoi à
 Renouvier dans Qu'est-ce que l'art? (voir F. Pillon, l'Année
 philosophique, 1898,
 
-Enfin pourquoi ne pas se contenter que la
+[p. 37] Enfin pourquoi ne pas se contenter que la
 beauté soit la beauté? Comme si cela ne suflisait pas? On entrevoit le jour où le savant sera
 le seul à apprécier le beau pour lui-même;
 pour les artistes, il faut toujours que le beau
@@ -678,7 +678,7 @@ de réflexions qu'on nous permettra de citer
 (25) On la rapporte généralement à Hegel. Voir la note
 à la fin du cahier.
 
-comme nous paraissant la réponse topique à
+[p. 38] comme nous paraissant la réponse topique à
 une doctrine qui a pris la force d'un axiome:
 
 me « Cest manifestement, dit-il, (26) se servir de
@@ -716,7 +716,7 @@ de la raison pratique ».
 
 philosophiques, tome IL,
 
-Voici encore quelques formes intéressantes La philosophie
+[p. 39] Voici encore quelques formes intéressantes La philosophie
 de cette extraordinaire volonté que la philo- 7° faut jamais
 par ce qu'elle
 sophie ne vaille jamais par ce qu'elle énonce: snonce.
@@ -739,7 +739,7 @@ Grecs;
 Faut-il dire 1° que la contradiction entre
 les systèmes n'existe nécessairement qu'entre
 
-leurs points de départ (lesquels sont des
+[p. 40] leurs points de départ (lesquels sont des
 ; postulats, comme c'est inévitable pour toute
 idée sur la réalité) (27); qu'elle est par conséquent sans valeur contre la possibilité pour
 tout système de se tenir avec lui-même, ce
@@ -761,7 +761,7 @@ sait qu'ils ne peuvent pas prendre leur parti du postulatum d'Euclide).
 (V. Brochard) allait même jusqu'à dire que de vouloir y
 retrouver la philosophie moderne, c'était un moyen infaillible de ne rien comprendre ni à l'une ni à l'autre.
 
-spéculation (par exemple celle de Kant sur
+[p. 41] spéculation (par exemple celle de Kant sur
 l'invalidité des principes de l'esprit en matière
 d'infini), et même des systèmes entiers (spinozisme, criticisme) qui continuent de satisfaire
 des hommes fort avertis: qu'en un mot il y
@@ -794,7 +794,7 @@ doutait.
 
 Pour une suite à ce sujet, voir la note à la fin du:
 
-à tions la pénétration au plus profond de
+[p. 42] à tions la pénétration au plus profond de
 l'objet, la « sympathisation » à sa « palpitation intérieure » la plus riche, la plus essentielle, ete., etc. Ici le Bergsonisme provoque
 chez ses contemporains un véritable délire:
 "4 è (voir, par exemple, Ed. Le Roy, op. cit., p.33):
@@ -816,7 +816,7 @@ histoire de l'âme moderne: « Si je pouvais
 : savoir ce que contient le monde en ses
 4 entrailles, assister au spectacle de toute (30) Voir la note à la fin du cahier.
 
-vité, de la fécondation, et ne plus faire un
+[p. 43] vité, de la fécondation, et ne plus faire un
 trafic de paroles creuses » (31). Bien que cette?
 volonté d'une communion pâmée avec l'essence
 des choses ait existé de tout temps chez les
@@ -850,7 +850,7 @@ même celui à qui elle montre son écorce extérieure! »
 (Albert de Haller)
 (32) Voir la note à la fin du cahier.
 
-théologique ou réflexion sur sa nature (popularité — toute moderne — de Pascal); dans
+[p. 44] théologique ou réflexion sur sa nature (popularité — toute moderne — de Pascal); dans
 l'ordre littéraire, où l'auteur doit {se mêler »
 
 à l'âme qu'il décrit comme Achille se mêlait
@@ -879,7 +879,7 @@ moderne contre la philosophie elle ne satisfait pas les besoins de l'âme « ell
 
 : dabsolu, voir la note à la fin du cahier.
 
-tente des apparences « elle ne donne pas la
+[p. 45] tente des apparences « elle ne donne pas la
 vie pleine et entière etc….., — le procès n'a
 pas varié depuis celui de Gœæthe contre
 d'Holbach), tout ce mouvement revient à
@@ -905,7 +905,7 @@ poésie. » (Vérilé et Poésie, XI: livre) L'action et la poésie!
 voilà pourtant ce qu'il ne pardonnait pas à la philosophie
 de ne lui point donner.
 
-DER sous ce nom révéré ce soit notre activité qu'on
+DER [p. 46] sous ce nom révéré ce soit notre activité qu'on
 révère ». — Aussi bien cette volonté des Le
 en. poètes qu'on les confonde aux philosophes
 ‘ESS date-t-elle, — comme celle des mystiques, —
@@ -935,7 +935,7 @@ Mie quoi il diffère du mode ordinaire, que de le comparer à
 Let l'assimilation fonctionnelle par opposition à la préhension
 ÉRSREES de laliment: tandis que la préhension, dirait-on, ne conue ne naît que le contour des choses, l'assimilation brise ce
 
-invariablement calquée, dès qu'on la pense, à
+[p. 47] invariablement calquée, dès qu'on la pense, à
 (nous le verrons encore tout à l'heure à propos
 de la « durée sur le sentiment que nous
 avons, nous, de notre propre existence; en
@@ -964,7 +964,7 @@ seconde crée, invente le principe nutritif; d'autres peuvent:
 prendre les aliments pour vous, vous seul pouvez les assimiler, etc. Mais ce n'est peut-être pas à nous de pro- 4]
 poser au Bergsonisme des modes d'exposition.
 
-de suite qu'il en est de même de tous les articles
+[p. 48] de suite qu'il en est de même de tous les articles
 ù de cette philosophie goûtés de cette société,
 c'est-à-dire de tous ses articles. Notons
 6 ce caractère très particulier du succès du
@@ -989,7 +989,7 @@ ce caractère très particulier de spontanéité,
 d'immédiateté dans l'adhésion du grand public
 : 14 à cette philosophie; rien ici de ces hésitations,
 
-de ces résistances qui d'ordinaire précèdent
+[p. 49] de ces résistances qui d'ordinaire précèdent
 ces sortes de mouvements; c'est les solitaires qui ont de ces résistances; les gens du
 monde achèvent vos phrases quand vous leur
 expliquez le Bergsonisme; — de là encore,
@@ -1024,7 +1024,7 @@ choses (voir la note F); et on sait combien Gœæthe et ses
 amis « spinozistes » prenaient du système quelques appa-,
 rences qui leur en convenaient.
 
-on est frappé, quand on lit les comptes que
+[p. 50] on est frappé, quand on lit les comptes que
 rendent de ce système de purs littérateurs ou
 de pures gens du monde, de voir combien ces
 personnes dites frivoles ont saisi ce système
@@ -1046,7 +1046,7 @@ encore il vient justifier une de leurs passions: depuis longtemps ils adorent l'
 (38) Sur cette correspondance entre le Bergsonisme et son
 public, voir la note à la fin du cahier.
 
-qui donne des sensations méprisent le “2
+[p. 51] qui donne des sensations méprisent le “2
 genre — qui oblige à penser (voir, en littérature, la religion de la monographie, le mépris:
 des sujets généraux). Au reste, c'est là un
 trait des âmes naturelles: les enfants aiment:
@@ -1068,7 +1068,7 @@ la courbe par une relation entre des nombres,
 qu'un Rankine se réjouit qu'à la sensation
 de chaud on substitue la lecture d'un degré,
 
-le Bergsonisme entend revenir à la chaleur
+[p. 52] le Bergsonisme entend revenir à la chaleur
 
 elle-même, à la courbe elle-même, au son luimême, à la pure perception, à la pure sensation. Le lecteur voudra bien décider auquel
 de ces deux mouvements inverses convient le
@@ -1091,7 +1091,7 @@ la différence profonde, — d'essence, non de
 (39) Cf., par exemple, Hermite, Cours d'analyse, rédigé
 par M. Andoyer, 3° leçon.
 
-degré, — que l'analyse y a vue. Ainsi passent
+[p. 53] degré, — que l'analyse y a vue. Ainsi passent
 nos mystiques à côté du bonheur! Mais
 revenons au « principe interne
 Religion métaphysique du mouvement; — de la vie.
@@ -1114,7 +1114,7 @@ cherche labsolu en cette philosophie sont des choses en
 mouvement (la « flèche » joue un grand rôle). — Sur le caractère non métaphorique des mots « mouvement « vie »
 dans l'œuvre bergsonienne, voir la note à la fin du
 
-qui n'est point « métaphysique en ce que la
+[p. 54] qui n'est point « métaphysique en ce que la
 connaissance vulgaire — l'Intelligence — suffit
 à l'atteindre, lui est même « homogène c'est
 la « mouvance »et c'est elle seule dont l'essence
@@ -1147,7 +1147,7 @@ guitare de Chardin? » Je crois que leur réponse, si elle
 était sincère, serait: « L'immobile ne vaut pas qu'on le
 peigne. »
 
-parce qu'elle est « mouvement » (42), etc...,on
+[p. 55] parce qu'elle est « mouvement » (42), etc...,on
 
 pense sa joie quand un philosophe vient lui
 dire que le mouvement est la seule chose réelle.
@@ -1183,7 +1183,7 @@ reproduire sur la toile ne sera plus un instant fixé du,
 dynamisme universel; ce sera simplement la sensation
 dynamique elle-même. »
 
-En même temps que « pur devenir ce
+[p. 56] En même temps que « pur devenir ce
 principe interne est une « poussée une
 Ce « principe tension un « ressort un « élan un
 4 est Gcte et non pas une chose, bref un principe
@@ -1209,7 +1209,7 @@ de force ou de tension que nous avons, au contraire et
 précisément, quand notre ascenseur passe par un frottement, par une résistance. (Pour une continuation de cette
 illustration, voir la note à la fin du cahier)
 
-Observons en tout cela combien l'absolu a
+[p. 57] Observons en tout cela combien l'absolu a
 changé: statique depuis des siècles, le voilà
 aujourd'hui dynamique, au moins cinématique: De la mobilisaalors que, sous les noms de « substrat de de l'absolu,
 « substance « hypostase c'était une
@@ -1235,7 +1235,7 @@ ce noyau « dur » qui est au centre de certaines cellules
 colloïdales; tandis que l'absolu d'aujourd'hui, c'est cette
 partie « fluide » qui est au centre d'un bâton de phosphore.
 
-tion des chemins de fer et autres engins de
+[p. 58] tion des chemins de fer et autres engins de
 mouvement et plus généralement avec la vie
 humaine devenue à tous points de vue si
 furieusement mobile, du moins dans les hautes
@@ -1257,7 +1257,7 @@ vivantes: (chez M. Wabhl, un « personnage de roman
 Reoçue du Mois, août 1912, p. 174; chez M. Le Roy, un auteur
 littéraire, op. cit., p. 33; chez William James, un crabe,
 
-science) suflit à les atteindre... Tout le monde
+[p. 59] science) suflit à les atteindre... Tout le monde
 reconnaît la thèse même de l'Évolution créatrice. Ces extraordinaires assertions, elles
 encore, font fortune; c'est qu'elles viennent,
 elles encore, satisfaire de violentes volontés à
@@ -1281,7 +1281,7 @@ vivant l'esprit doit ajouter de nouvelles méthodes à celles
 qui lui ont servi pour le monde matériel (par exemple, la
 méthode de comparaison; Cours de philosophie positive,
 
-qu'une forme générale de l'esprit(par exemple,
+[p. 60] qu'une forme générale de l'esprit(par exemple,
 l'idée de raison suflisante) prétend s'appliquer
 à la vie. Au surplus, le sentiment de la dignité
 du vivant suflit à expliquer ces volontés.
@@ -1305,7 +1305,7 @@ doit l'absolu.; DRE
 l'absolu, mais laquelle prend une particulière
 vivacité quand il s'agit de la science de la pie.
 
-Observons à ce propos combien de personnes,
+[p. 61] Observons à ce propos combien de personnes,
 totalement revenues de demander à la science
 l'essence intime des choses, reprennent cette
 volonté dès qu'il s'agit de la vie: « Depuis
@@ -1331,7 +1331,7 @@ la vie en cette philosophie est cette seule FeRCetR
 
 vant la connaischose dont la science n'atteint pas l'absolu ne,
 
-(comme si, encore une fois, elle atteignait
+[p. 62] (comme si, encore une fois, elle atteignait
 celui de la chaleur ou de l'électricité) (48); —
 Ne puis elle est cette seule chose qui, dans son
 développement réel, dans son « pur devenir
@@ -1366,7 +1366,7 @@ voir la note à la fin du cahier.
 
 ENTER 4e
 
-(comme s'ils en avaient une dans le monde
+[p. 63] (comme s'ils en avaient une dans le monde
 de la matière, comme si le processus d'une
 - transformation chimique en sa réalité n'était
 pas, lui aussi, indivisible): — elle est encore (51)
@@ -1389,7 +1389,7 @@ Bergsonisme, revue du Mercure de France, deuxième article, 16 juillet 1913.
 (54) Voir notamment J. Wahl, loc. cit., L. Dauriac, Revue
 philosophique, avril 1913.
 
-sujet, — sont, elles aussi, vivement embrassées; pas plus toutefois que celles qui confèrent à la vie des particularités qu'elle n'a
+[p. 64] sujet, — sont, elles aussi, vivement embrassées; pas plus toutefois que celles qui confèrent à la vie des particularités qu'elle n'a
 point.
 Enfin remarquons ce dédain pour les choses
 non vivantes, lesquelles n'ont besoin, elles,
@@ -1408,7 +1408,7 @@ se détourner singulièrement du monde total
 et se donner étroitement à la vie. Nous venons …
 de voir la religiosité populaire localiser au
 monde vivant son désir d'un terrain sacré. La
-religion constituée suit le mouvement: intraitable jusqu'en ces derniers temps sur l'interprétation des choses physiques (origine du
+religion constituée suit le mouvement: intraitable jusqu'en ces derniers temps sur [p. 65] l'interprétation des choses physiques (origine du
 cosmos, formation des mondes, évolution de
 la terre, etc...), l'Eglise y semble aujourd'hui
 assez indifférente et paraît rassembler tout
@@ -1439,7 +1439,7 @@ partage des esprits. » (Gillouin, op. cit., p. 116) Sur lhérésie
 catholique inhérente à ces déclarations, voir la note à
 la fin du cahier,
 
-Ai en basse posture, le poussent à la mépriser:
+Ai [p. 66] en basse posture, le poussent à la mépriser:
 il est vrai qu'à ce compte les animaux aussi
 devraient être méprisés, alors qu'ils sont loin
 de l'être (56); c'est qu'ils bénéficient de la
@@ -1464,7 +1464,7 @@ toute scorie conceptuelle: au reste souvent dans le Berg-
 À sonisme (voir, par exemple, Æssai sur les données immédiates, p. 104) la conscience de l'animal est proposée
 comme celle qu'il faut réaliser. Pour M. G. Sorel l'instinct de lPanimal est divin » (l'Indépendance, 1° mai 1911).
 
-n'en fussent point pour des philosophes et
+[p. 67] n'en fussent point pour des philosophes et
 qu'elles ne suflissent point pour leur faire:
 oublier que la philosophie est le problème de
 l'Être avant que le problème de la Vie.
@@ -1484,7 +1484,7 @@ du système et de sa fortune, et marquons les
 nombreux plaisirs qu'en effet elle apporte.
 Cest d'abord le plaisir qu'ont la plupart
 
-plaisir de croire des hommes à penser que leur conscience,
+[p. 68] plaisir de croire des hommes à penser que leur conscience,
 qu'on est la seule — ]eur moi, — est la réalité, la seule réalité.
 Shreente; Descartes aussi avait cette idée, mais il ne
 semble pas qu'il en tirât plaisir; c'était pour
@@ -1508,7 +1508,7 @@ est bergsonien (entendez: perçoit selon la
 théorie bergsonienne de la perception): « Je
 lettre XXII (édit. Garnier). «
 
-suis toujours au milieu de tout, et les hom-
+[p. 69] suis toujours au milieu de tout, et les hom-
 « mes, les animaux et les choses sont rangés,
 « hostiles ou favorables, autour de moi. »
 N'avions-nous pas raison de dire que les animaux sont en bonne posture devant la philosophie moderne?
@@ -1536,7 +1536,7 @@ existe, n'ont pas d'autre argument, d'Aristote jusqu'à
 Toutefois Renouvier convient que c'est là un pur postulat,
 un pur désir.
 
-forme le « concept » d'attraction universelle,
+[p. 70] forme le « concept » d'attraction universelle,
 celui-là est fort bien analysable, les plus
 Pre vulgaires méthodes sont bonnes pour le comprendre... Que voilà encore des doctrines
 LE succulentes aux gens de cœur, dont on aime à
@@ -1558,7 +1558,7 @@ assigner des conditions matérielles à nos
 de la légitime impatience que provoque en
 nous la disproportion quelque peu ridicule:
 entre le programme de ces auteurs (Spinoza
-et Taine) et leur exécution. De telles comparaisons le vice et la vertu sont des produits
+et Taine) et leur exécution. De telles [p. 71] comparaisons le vice et la vertu sont des produits
 comme le vitriol et le sucre froidement
 instituécs, sont à nos yeux des menaces pour
 ce que notre âme a de plus précieux. Il semble
@@ -1587,7 +1587,7 @@ moderne: chez les Grecs, l'âme des déesses
 Faut-il rappeler que l'insurrection contre la être hors du
 nombre.
 
-connaissance des choses par le moyen du
+[p. 72] connaissance des choses par le moyen du
 nombre (voir supra, p. 51) a lieu surtout à
 l'occasion des faits de conscience. Qu'on veuille
 : bien nous entendre: il ne s'agit point ici de
@@ -1615,7 +1615,7 @@ l'esprit en une étroite spéculation sur l'homme
 toute vive de cet homme du peuple qui, il y a
 deux mille ans, ivre d'orgueil humain comme
 
-tous ceux de sa classe, plein de mépris comme
+[p. 73] tous ceux de sa classe, plein de mépris comme
 eux pour tout ce qu'il ignorait (60), arrêta
 l''admirable essor des penseurs de son temps
 vers une compréhension du monde, pour
@@ -1650,7 +1650,7 @@ en tant qu'elle veut être une conception du monde et non
 pas de l'Homme, plus exactement qui va du monde à
 l'Homme et non pas de l'Homme au monde, voir le célèbre
 passage de François Bacon (des Principes et des Origines) et
-surtout les belles pages de F.-A. Lange (Histoire du matépouvons saisir par le dedans! On voudrait
+surtout les belles pages de F.-A. Lange (Histoire du [p. 74] matépouvons saisir par le dedans! On voudrait
 3 pas d'autre. Il est assez plaisant de voir les -
 à bergsoniens donner cet exemple d'une conne naissance par le dedans comme un entre
 Ne de mille qu'ils pourraient prendre. Voulez-vous
@@ -1673,7 +1673,7 @@ ne soit point la conscience « profonde mais
 : bien toute la conscience qui soit le premier
 a principe), — le désir de cette croyance semble
 
-avoir, lui aussi, atteint chez les mondains
+[p. 75] avoir, lui aussi, atteint chez les mondains
 modernes un point d'aflirmation qu'on ne lui
 avait encore pas vu: c'est lui qui, notamment,?
 inspire tout leur lyrisme, qu'on a pour cette
@@ -1704,7 +1704,7 @@ que jembrasserai l'univers et que j'en prendrai conscience.
 Alors j'aurai atteint à ce moi complet qui est mon principe
 et ma fin, le but et impulsion de ma culture, je serai labsolu conscient, je serai Dieu. » (Le jardin de Bérénice)
 
-de Fnoire que La théorie de la durée, par cette idée d'une
+[p. 76] de Fnoire que La théorie de la durée, par cette idée d'une
 se conscience toute sentante qui devient le pringenre passion. Cipe du monde, fait encore se dilater d'aise un
 nel. autre et profond désir de l'âme populaire: le
 désir que le principe du monde soit du genre
@@ -1729,7 +1729,7 @@ pensée; (67) — par contre, à partir du dix-
 (67) On sait, par exemple, l'application d'un Gœæthe à
 faire de la substance spinoziste une volonté humaine: « Je
 
-neuvième siècle, ce désir reçoit des philosophes
+[p. 77] neuvième siècle, ce désir reçoit des philosophes
 un contentement total: c'est cette philosophie (68) qui crée le monde par une volonté,
 expressément exempte d'Intelligence (ce qui
 était loin d'être le cas de l'attrait alexandrin
@@ -1759,7 +1759,7 @@ le Bergsonisme: « La passion pure est loin d'avoir obtenu
 dans les systèmes une place comparable à celle de lentendement pur. » (Renouvier, Æssais de critique générale,
 essai, p. 160. Voir tout le développement)
 
-Mais la plus vive popularité ici du Bergsonisme, c'est la description même de cette
+[p. 78] Mais la plus vive popularité ici du Bergsonisme, c'est la description même de cette
 « durée c'est le dévoilement de cet état où
 Plaisir de s'a- tout ce qui, dans le sentiment que nous prebimer au « pur nons de nous-même, est netteté et distinction
 — c'est-à-dire manières d'Intelligence et par
@@ -1780,7 +1780,7 @@ lèvres jusqu'à mes flancs, jusqu'à mes genoux, voici que
 renaît et se propage, etc... Zd., ibid. Une joie irres-
 ; ponsable et paresseuse, etc... etc., etc.
 
-régions de crépuscule et de rêve où s'élabore:
+[p. 79] régions de crépuscule et de rêve où s'élabore:
 notre mot, où jaillit le flot qui est nous, dans
 . la secrète et tiède intimité des ténèbres -
 fécondes où tressaille notre vie naissante. Les
@@ -1807,7 +1807,7 @@ chiens est délicieuse! » (73)
 (33) Pour un équivalent de la « durée » et de son succès
 au dix-septième siècle, voir la note à la fin du cahier.
 
-Et cet état de « pur sentir le Bergsonisme
+[p. 80] Et cet état de « pur sentir le Bergsonisme
 ne se contente pas de le décrire: il le respecte,
 Plaisir qu'on l'exalte, il en fait une valeur (combien auexalle celle ré- Gossus du moi pensant!), la plus haute des
 gion de l'âme;!
@@ -1833,7 +1833,7 @@ tant qu'absence de séparation dans la pensée)
 (74) Sauf Schopenhauer, dont aussi bien la popularité
 est grande.
 
-d'être un état de conscience mobile. Est-il en tant qu'inbesoin de dire si ce caractère est populaire? stable;
+[p. 81] d'être un état de conscience mobile. Est-il en tant qu'inbesoin de dire si ce caractère est populaire? stable;
 Si elle exulte cette société qui, — toujours
 toute femelle, — ne sait que le changement de
 direction du sentir, repousse toute organisation de l'âme et se salue en Mélisande, si
@@ -1855,7 +1855,7 @@ de « durée » consiste à s'affranchir étant ce
 qui dans le moi n'est pas proprement moi, ce en tant qu'inqui est commun à plusieurs consciences, ce €ommunicable.
 qui est social, on voit que ce que le Bergsonisme exalte sous le nom de durée, c'est le moi
 
-dans ce qu'il a de plus étroitement personnel,
+[p. 82] dans ce qu'il a de plus étroitement personnel,
 
 de plus secret, de plus incarcéré en lui-même
 
@@ -1894,7 +1894,7 @@ me exalte le pense pas. un état de pur vouloir, de pur agir.
 RAMuEir ». Nous ne dirons pas quel est ici le transport
 d'un monde fanatique des êtres « tout instinctifs dont il s'abreuve en son théâtre ou aux
 
-grands jours des cours d'assises. (56) Marquons plutôt la nouvelle religion morale que
+[p. 83] grands jours des cours d'assises. (56) Marquons plutôt la nouvelle religion morale que
 le Bergsonisme contente ici et que le lecteur
 a déjà nommée: la religion de l'action, de
 l'énergie, de la volonté humaine... On sait;
@@ -1944,7 +1944,7 @@ défendons mal d'attribuer ces derniers mobiles
 parmi eux nous voyons tant de gens de lettres
 (77) Sur une forme moderne des religions morales (pragmatisme), voir la note O à la fin du cahier.
 
-qui, fournisseurs de pathétique, ne peuvent
+[p. 85] qui, fournisseurs de pathétique, ne peuvent
 pas ne point happer des doctrines « énergie
 et qui d'une autre part, paisiblement assis
 devant leur table depuis près de quarante ans
@@ -1973,7 +1973,7 @@ penseur, fervent d'ailleurs de cette croyance,
 a été jusqu'à dire en termes magnifiques que
 ce besoin moral est au fond la seule force de
 
-eur l'idée de liberté) (98); mais tantôt aussi e'est
+eur [p. 86] l'idée de liberté) (98); mais tantôt aussi e'est
 ce désir qu'ont certaines âmes de se croire
 
 franches de tout lien et de tout rapport, c'est
@@ -2021,7 +2021,7 @@ Y de lambiguiïté des futurs contingents que leur théorie
 
 (Renouvier, Æsquisse d'une classification, tome
 
-indocile, qui les porte à vivre à leur fantaisie,
+[p. 87] indocile, qui les porte à vivre à leur fantaisie,
 sans crainte, sans retenue et sans discipline. » (79) Disons toutefois, pour être juste,
 qu'il y a une vingtaine d'années l'idée de
 détermination, devenue sous des doigts poétiques une pieuse abnégation du moi devant
@@ -2044,7 +2044,7 @@ mieux, faire consister en lui toute la philoso- 1° chez les
 phie. C'est de cette identification, — qu'ils gens du monde;
 (79) Bossuet, Sermon sur la Providence.
 
-négligent d'annoncer, — que vient tout notre
+[p. 88] négligent d'annoncer, — que vient tout notre
 désaccord avec eux sur la « nature » et par
 suite sur la méthode » de cette activité:
 quand ces hommes déclarent que la philosophie n'a rien à faire des lois de l'esprit, de la
@@ -2064,7 +2064,7 @@ accordant d'appeler « morale » un corps de
 recettes tout empiriques)? Et pourquoi n'appellent-ils pas simplement la morale la
 morale au lieu de l'appeler philosophie et
 
-de tâcher que l'on confonde leurs efforts tout
+[p. 89] de tâcher que l'on confonde leurs efforts tout
 pratiques avec les plus hautes fonctions de )
 l'esprit?.. Au reste, en cette recherche des
 « valeurs le même départ s'impose que nous
@@ -2089,7 +2089,7 @@ formant qu'une partie. Il n'est pourtant que
 trop évident que, depuis une centaine d'années,
 la philosophie en la plupart de ses grands noms
 
-Es (Fichte, Schopenhauer, Comte, Renouvier,
+Es [p. 90] (Fichte, Schopenhauer, Comte, Renouvier,
 
 Boutroux) délaisse de plus en plus les grandes
 de spéculations et s'abime au problème de Fâme
@@ -2121,7 +2121,7 @@ moraliste: « L'intérêt purement intellectuel ne conduira
 valeur. » (Sur cet effort pour confondre la morale avec la
 NE philosophie intellectuelle, voir la note à la fin du
 
-donne toute son attention aux volontés
+[p. 91] donne toute son attention aux volontés
 “humaines, sans compter que selon ce principe
 la volonté des animaux aurait droit à une
 attention du même rang, sinon au même degré. à
@@ -2147,7 +2147,7 @@ Que l'on compare à ce point de vue la culture d'un
 Fichte, d'un Schelling, même d'un Kant à celle d'un à
 Descartes: la Bible a remplacé le Conciones.
 
-protestant, si étrangement furieux de morale
+[p. 92] protestant, si étrangement furieux de morale
 
 — ajoutez qu'aujourd'hui la plupart des philosophes sont mariés, ont des enfants; — ajoutez
 
@@ -2185,7 +2185,7 @@ de la « durée c'est celui qu'elle — tou-
 Le Bergsonis- jours en tant « état profond — d'échapme exalle le con- à la définition, d'être indéterminable, et
 ce donc d'être dans le même temps des choses
 
-fort différentes: on sait que la durée « ne
+[p. 93] fort différentes: on sait que la durée « ne
 saurait entrer dans les catégories de l'entendement » (83), qu'elle défie tous les essais de
 définition (du moins de ses adversaires), et
 
@@ -2221,7 +2221,7 @@ pensée jamais « ne se tige en idée nette qu'elle esquisse
 les éléments « de toutes les affirmations ».… (Voir, Mercure
 de France, 1* août 1911, un article intitulé: André Gide,
 
-. tige vient apporter à l'âme l'évocation d'une
+. [p. 94] tige vient apporter à l'âme l'évocation d'une
 chose qui est à la fois elle-même et autre chose
 FETE qu'elle-même (86).;
 à C'est ici le lieu d'observer quel extraordisa naire attrait la métaphysique alexandrine
@@ -2251,7 +2251,7 @@ d'un défini, laquelle est effort de tenue, austérité.
 Bourget: le philosophe, si original, des « choses parti-
 È culières » (res singulares) leur a totalement échappé.
 
-non-être (88) On dirait qu'enfermée par ses Frs
+[p. 95] non-être (88) On dirait qu'enfermée par ses Frs
 maîtres au dur régime du Nombre et du Fini, Le
 l'âme occidentale le supporte plus qu'elle ne
 l'aime et que ce qu'elle veut, elle aussi, c'est des
@@ -2275,7 +2275,7 @@ révélations. Voici deux titres d'ouvrages sur le Bergso- à
 nisme Une philosophie nouvelle; Une révolution dans la
 (89) Voir un exemple note à la fin du cahier.
 
-lui? La métaphysique du Contradictoire est
+[p. 96] lui? La métaphysique du Contradictoire est
 beaucoup moins le propre d'une race qu'elle
 ne l'est de cette plèbe (elle est de toutes les
 races) qui demande aux idées qu'elles lui
@@ -2297,7 +2297,7 @@ chacune d'elles comme distincte. On sait que
 dans la « durée » s'opère la fusion de toutes
 les consciences en une seule, chacune d'elles
 
-déposant avec sa « croûte superficielle » le
+[p. 97] déposant avec sa « croûte superficielle » le
 fardeau de sa distinction. Thème profondément cher à l'âme mondaine, si l'on en juge
 par l'accueil qu'en tous temps elle fit à ces
 doctrines où les âmes particulières viennent
@@ -2321,7 +2321,7 @@ philosophes entre eux Ev. créat., p. 259).
 Cela aussi est un thème agréable au monde,
 comme vient de le prouver encore la fortune
 
-d'un récent roman (91) où visiblement l'on
+[p. 98] d'un récent roman (91) où visiblement l'on
 préfère aux religions formulées et diverses le
 sentiment religieux où elles viennent toutes se
 fondre. Outre le doux mélange de croît et de
@@ -2345,7 +2345,7 @@ les adhérents d'un dieu-esprit, résolus à
 
 La Colline inspirée.
 
-garder leurs amis idolâtres, qu'ils voyaient au
+[p. 99] garder leurs amis idolâtres, qu'ils voyaient au
 théâtre, aux eaux et à la chasse, durent se;
 réjouir quand un Jamblique vint leur faire un
 système où tout se conciliait.
@@ -2368,7 +2368,7 @@ Notons d'ailleurs (Le Roy, p. 74; Agathon, p. 81) le soin:
 des bergsoniens, après un hymne au pur sentir, de tout
 de suite se défendre d'être de purs sentimentaux... Barbari
 
-volonté que le sentiment, par sa seule force de
+[p. 100] volonté que le sentiment, par sa seule force de
 
 sentiment, porte les mêmes fruits que la longue
 
@@ -2406,7 +2406,7 @@ recherche des influences de Tolède sur le
 
 Le Greco ou le secret de Tolède,
 
-porte exactement les mêmes fruits que l'austère
+[p. 101] porte exactement les mêmes fruits que l'austère
 effort de chercher? (04)
 
 Au fond de tels mouvements gît une grande
@@ -2443,7 +2443,7 @@ moderne: 1° le mépris pour la science; 2° le désir d'en avoir l'apparence. R
 
 Benda.
 
-paraît aujourd'hui de toutes parts et l'on
+[p. 102] paraît aujourd'hui de toutes parts et l'on
 cherche en vain l'homme de cœur qui consente
 d'honorer son émoi en tant que tel: l'un, qui
 brûle pour son roi, veut donner à son feu un
@@ -2467,7 +2467,7 @@ l'objet, mépriser le nombre, jouir de la « qualité — croire au seul mouveme
 
 me on UOTE «
 
-pur devenir ne savoir que le « vivant —
+[p. 103] pur devenir ne savoir que le « vivant —
 se croire la seule chose existante, la seule
 digne d'intérêt, toute d'exception devant le
 connaître, essence profonde du monde; — se
@@ -2489,7 +2489,7 @@ parmi les états de l'âme, on peut dire que, de
 même que le Cartésianisme aura été la philosophie d'une aristocratie, le Bergsonisme est
 rigoureusement la philosophie d'une démocraie.
 
-… l'élégance qu'il y a pour l'esprit à connaître
+… [p. 107] l'élégance qu'il y a pour l'esprit à connaître
 sa propre nature et à poser lui-même sa limite.
 Limite dans la qualité des choses de son domaine, non dans leur quantité. C'est là une des
 plus grossières manœuvres des irrationalistes de
@@ -2505,7 +2505,7 @@ on en énonce une mesure en disant qu'il est
 incommensurable. Faut-il rappeler les déclarations de Hamilton et de son école: « l'Inconnaïissable est un nom indiquant, non pas un objet de
 
 une philosophie pathétique LA
-pensée ou de conscience, mais purement et simplement l'absence des conditions sous lesquelles
+[p. 108] pensée ou de conscience, mais purement et simplement l'absence des conditions sous lesquelles
 la conscience est possible (1)
 … Peut-être serait-il commode pour distinguer
 ; de l'autre cette métaphysique qui consiste en une
@@ -2532,7 +2532,7 @@ On voit que la philosophie n'a pas attendu M. Bergson
 pour reconnaître une « conscience indéfinie ais elle
 attendu pour la chanter.
 
-curieuse. L'idéalisme néo-criticiste, tel que nous
+[p. 109] curieuse. L'idéalisme néo-criticiste, tel que nous
 l'entendons, aboutit comme le Bergsonisme à
 l'opposition de la science proprement dite et de la
 métaphysique. Mais la métaphysique que nous
@@ -2563,7 +2563,7 @@ image. Là, comme partout, Hegel trouve un rythme
 se trouve encore rebelle, ne se laisse qu'imparfaitement pénétrer par l'idée, par la forme; — au
 
 ma une philosophie pathétique
-dessus l'art subjectif, (la musique), tout spirituaRe lisé, reproduisant ce qu'il y a de plus intime dans
+[p. 110] dessus l'art subjectif, (la musique), tout spirituaRe lisé, reproduisant ce qu'il y a de plus intime dans
 5 l'âme, le sentiment; — au dessus enfin lart
 A. absolu, (la poésie), synthèse ou conciliation des
 A arts matériel et spirituel, où la forme et l'idée
@@ -2590,7 +2590,7 @@ Au dessus de l'Art et de la Religion, tous :
 deux purs symboles issus de l'imagination et du
 sentiment, l'esprit s'élève enfin à la pleine réalisation et possession de lui-même par la Science
 
-et son degré suprême, la Philosophie. C'est
+[p. 111] et son degré suprême, la Philosophie. C'est
 ._ qu'il atteint la conscience de l'absolu, qu'il recon-,
 naît que l'absolu n'est pas extérieur à lui, mais
 que c'est lui-même qui est l'essence des choses.
@@ -2623,7 +2623,7 @@ Là-dessus, le peuple d'applaudir et la grosse soldatesque de pousser de longs �
 III
 
 une philosophie pathétique
-Écoutons, plus près de nous, un modèle « homme du monde » au grand siècle, éducateur de
+[p. 112] Écoutons, plus près de nous, un modèle « homme du monde » au grand siècle, éducateur de
 prince :
 Venons done maintenant à son principal talent
 à (d'âne), je veux dire aux biens de l'esprit, partie
@@ -2653,7 +2653,7 @@ doucement (Renan et ses disciples) (2); les autres
 
 (2) On sait combien Renan, si respectueux du caractère
 des philosophes, est disposé à sourire de leurs travaux.
-Au reste, son impuissance, ou plutôt sa paresse, à comse fâchent (Brunetière, Sainte-Beuve). Voici de ce
+Au reste, son impuissance, ou plutôt sa paresse, [p. 113] à comse fâchent (Brunetière, Sainte-Beuve). Voici de ce
 dernier une page où mainte personne, croyonsnous, aura le plaisir de reconnaître ses propres:
 sentiments :
 
@@ -2691,7 +2691,7 @@ que redire « ce que tous les esprits scientifiques, depuis
 deux cents ans, ont vu aussi clairement que lui ». (Souvenirs d'enfance et de jeunesse, p. 250)
 
 Kerr une philosophie pathétique
-style abstrait pour des idées qu'ils n'ont pas. On
+[p. 114] style abstrait pour des idées qu'ils n'ont pas. On
 Ne va voir qu'il n'en veut pas moins à ceux qui;
 5 l'emploient pour des idées qu'ils ont:
 : (Huet) pensait encore que Descartes, ce soi-disant
@@ -2718,7 +2718,7 @@ la philosophie à prétention rationnelle que par
 , les déclarations d'un homme qui en est l'un des
 ; (1) Anatole France, le jardin d'Epicure,
 
-ù représentanis les plus éclatants et comme tel des
+ù [p. 115] représentanis les plus éclatants et comme tel des
 plus attaqués:
 Une autre manière (que la mienne) consisterait à se
 départir de la rigueur dans les propositions, à éviter
@@ -2753,7 +2753,7 @@ qui se fonde. A-t-on donc tant d'estime pour les livres
 de philosophie qui se lisent tout couramment? Alors
 
 . une philosophie pathétique
-qu'on ne se plaigne plus de ce que la philosophie,
+[p. 116] qu'on ne se plaigne plus de ce que la philosophie,
 après deux mille ans d'efforts, n'est pas même parvenue à se donner l'existence!
 Je veux être étudié! Sans doute la prétention est
 grande, et peut-être l'impertinence, aujourd'hui que
@@ -2787,7 +2787,7 @@ qui est douteux effectivement.
 
 L'obscurité tant reprochée aux philosophes allemands est en partie d'une autre nature que celle
 dont je me justifie. Elle tient souvent au défaut de
-méthode et de classification des matières ou à l'élaboration imparfaite de l'idée, ou à cette intempérance à
+méthode et de classification des matières ou [p. 117] à l'élaboration imparfaite de l'idée, ou à cette intempérance à
 d'imagination qui, dans la poursuite des ombres
 d'une poésie nébuleuse qu'elle prend pour des réalités
 profondes de la science, n'est pas arrêtée par l'impossibilité même dans le paradoxe. Au contraire, il
@@ -2821,7 +2821,7 @@ déployait contre ceux qui avaient cette grâce et ce charme
 qui lui manquaient. » (J. Florence, La Phalange, août 1913)
 
 Le une philosophie pathétique
-; Il est une autre espèce de clarté, dont la France
+; [p. 118] Il est une autre espèce de clarté, dont la France
 autrefois se vantait. C'est la clarté des auteurs qui
 à se comprennent toujours eux-mêmes, ne conviant le
 public à partager que des pensées suffisamment
@@ -2855,7 +2855,7 @@ au désir de savoir.
 te Nous avons rappelé ailleurs (op. cit. p. 63-64;
 :. et reoue du Mercure de France, 16 juillet 1913) la
 
-différence radicale qu'il y a entre cette jouissance
+[p. 119] différence radicale qu'il y a entre cette jouissance
 des choses, état purement affectif, qui, de son
 propre aveu, s'applique à ignorer tout état intellectuel, et la jouissance de l'esprit ou état par
 lequel l'esprit, délaissant ses procédés de raisonnement et d'analyse, s'installe directement dans
@@ -2880,7 +2880,7 @@ Sur la volonté de certains mondains au dixseptième siècle, sinon précisémen
 
 une philosophie pathétique
 
-d'extase avec l'essence des choses (1), du moïns
+[p. 120] d'extase avec l'essence des choses (1), du moïns
 de toucher les choses en elles-mêmes, rappelons
 cette célèbre lettre d'un maître « honnête homme
 vers 1660; on y verra de reste, et déjà, l'éternelle volonté des mondains d'exalter l'observation
@@ -2922,7 +2922,7 @@ mauvais raisonnement.
 
 LU Pur LES à.
 
-preuves que pour lui. Vous croyez d'ailleurs que
+[p. 121] preuves que pour lui. Vous croyez d'ailleurs que
 pour avoir l'esprit juste et ne pas faire un faux
 raisonnement, il vous suflit de suivre vos figures
 sans vous en éloigner, art de raisonner par les règles,;
@@ -2954,7 +2954,7 @@ discours de rien qui s'en font fêle, et même je vois
 quelquefois des vers trop beaux pour être employés
 à de si fausses pensées. (Leibniz, cité par M. L. Brunschvicg, les Etapes de la philosophie mathématique,
 
-une philosophie pathétique ETS
+[p. 122] une philosophie pathétique ETS
 à Sur une autre cause de réussite du moderne
 d'absolu.
 
@@ -2991,7 +2991,7 @@ critique de Bajazet est assez bien aussi d'un
 esprit qui sait se défendre. Voici encore un mot
 d'une personne à qui l'on n'en conte pas: « Nous
 
-achevons le Tasse avec plaisir, nous y trouvons;
+[p. 123] achevons le Tasse avec plaisir, nous y trouvons;
 des beautés qu'on n'a point quand on n'a qu'une;
 demi-science. » Ailleurs (4 août 1680) elle bafoue SA
 le P. Malebranche « pour ses contradictions ».
@@ -3029,7 +3029,7 @@ matière philosophique, voir M. G. Lanson, reoue des cours à
 4 et conférences, 1907-1908. Et aussi, en tenant compte de son à
 3 esprit de parti, F. Perrens, les libertins en France au dixune philosophie pathétique
 
-Est-il besoin de dire que tout cela ne conteste
+[p. 124] Est-il besoin de dire que tout cela ne conteste
 en rien qu'un mondain moderne sache beaucoup
 plus de choses que son homologue d'il y a trois
 siècles ?
@@ -3056,7 +3056,7 @@ chaque fois qu'on voit un auteur donner exactement à la foule les bas produits 
 
 Écrit vers 1805.
 
-v'est-il pas plus simple, et donc plus scientifique,
+[p. 125] v'est-il pas plus simple, et donc plus scientifique,
 de penser que certaines gens n'ont qu'à ouvrir
 leur âme pour donner ces bassesses/?
 
@@ -3083,7 +3083,7 @@ aspect métaphorique, la prétention à leur sens
 propre.-C'est là un de ces nombreux cas où
 
 une philosophie pathétique Le
-M. Bergson se tient en équilibre sur deux versants distincts, prêt à descendre en l'un ou l'autre
+M. [p. 126] Bergson se tient en équilibre sur deux versants distincts, prêt à descendre en l'un ou l'autre
 selon le besoin. Nous ne savons pas si M. Bergson
 est un grand écrivain, mais nous savons bien qu'il
 
@@ -3115,7 +3115,7 @@ que les théologiens se plaisent à oublier — que
 l'idée de création est inséparable de celle de
 discontinuité.
 
-Sur un prétendu monopole des faits vitaux.
+[p. 127] Sur un prétendu monopole des faits vitaux.
 Pour cette distinction qu'on accorde aux faits
 vitaux de ne jamais passer par deux états semblables, alors que la répétition des états sem-;
 blables serait au contraire l'essence même des

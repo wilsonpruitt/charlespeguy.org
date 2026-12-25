@@ -94,7 +94,7 @@ Cette phrase véritablement prophétique domine
 débat, le double débat de la démagogie anticatholiq
 Bernard-Lazare, qui était la nôtre, qui était celle de
 
-les anciens et des véritables dreyfusistes,
+[p. 3] les anciens et des véritables dreyfusistes,
 urvu qu'ils ne fussent d'aucun État-Major, — dès
 était celle que nous avons exactement conservée.
 lors Bernard-Lazare pensait, nous pensions que es à
@@ -122,7 +122,7 @@ dans la salle du Théâtre municipal, à je ne sais
 
 : vingtième cahier de la quatrième série
 
-plus combien de milliers de Montluçonnais, de Vierzon-
+[p. 4] plus combien de milliers de Montluçonnais, de Vierzon-
 
 4 nais ou d'habitants de Commentry ou d'ailleurs. Gé-
 
@@ -171,7 +171,7 @@ Je me permets de rappeler, pour commencer, que
 
 nous avons été des dreyfusistes de la toute première
 
-heure. Si l'on veut bien se reporter aux premières de
+[p. 5] heure. Si l'on veut bien se reporter aux premières de
 ces fameuses listes, — pétitions, souscriptions, et endossements de démarches, — aux toutes premières
 listes, à celles qui étaient dangereuses, on y trouvera
 non seulement mon nom, mais ceux de presque tous ny:
@@ -200,7 +200,7 @@ nous et sur nous.
 
 vingtième cahier de la quatrième série
 
-; Il est notoire que dans presque toutes les campagnes
+; Il [p. 6] est notoire que dans presque toutes les campagnes
 24 et dans presque tous les débats, dans presque tous les
 : travaux, les combattants ou les ouvriers de la dernière
 heure, les retardataires, qui généralement sont les mauFe vais combattants et les mauvais ouvriers, réclament
@@ -245,7 +245,7 @@ Tharaud. Vivant dans une école fermée où l'on avait
 
 installé pour Jaurès un véritable culte, on ne peut
 
-s'imaginer aujourd'hui de quelle innocente, affectueuse
+[p. 7] s'imaginer aujourd'hui de quelle innocente, affectueuse
 et respectueuse vénération nous l'entourions. Nous Ni
 allämes le voir dans son étroit appartement de la rue
 Madame, je crois au 15, tout au commencement l'affaire. Il nous fit entrer dans son étroit éabinet de travail. avait sur son bureau, il nous montra un ou des Le
@@ -277,7 +277,7 @@ gens. nous conta ses peines. Je ne commets aucune NS.
 indiscrétion de rapporter aujourd'hui ces propos lointains. Tout le monde les a connus ou devinés depuis. Ki: à
 
 PRE vingtième cahier de quatrième série
-Tout le monde sait quelle était alors la situation. Il y
+[p. 8] Tout le monde sait quelle était alors la situation. Il y
 avait un groupe socialiste. L'ambition, la méthode, l'es-
 (al poir de Jaurès était d'entraîner tout le groupe offciellement et comme groupe dans l'action dreyfusiste nou-
 È vellement commencée. Nous lui disions, dès lors anarchiste, en un sens, qui n'est nullement celui de M. Sébastien Faure: Qu'importent ces hommes, qu'importent ces
@@ -304,7 +304,7 @@ mes habits pour m'empêcher de monter à la tribune.
 Quand je monte à la tribune, je suis déjà vidé, je suis
 creusé, je suis épuisé par ces dévoràtions intérieures, je
 
-suis exténué d'avance. L'autre jour, pendant que je parlais, contre cette Chambre lâche et hostile, c'était ke:
+[p. 9] suis exténué d'avance. L'autre jour, pendant que je parlais, contre cette Chambre lâche et hostile, c'était ke:
 comme si j'avais eu mille aiguilles qui me traversaient ni
 le cerveau. Je crois que je vais tomber malade. Je ne AU
 sais pas si j'aurai la force de tenir jusqu'à la fin de la
@@ -340,7 +340,7 @@ cahiers; on y entre, on en sort; et dans nos relations
 _n'interviennent jamais les sanctions économiques de
 
 ; vingiième cahier de la quatrième série
-talions qui seraient injustes. Nous n'en voulons pas
+[p. 10] talions qui seraient injustes. Nous n'en voulons pas
 plus à ceux de nos anciens collaborateurs qui sont
 devenus nos adversaires que nous n'en voulons à ceux
 de nos adversaires qui n'ont jamais été nos collaborateurs. Ou, pour parler exactement, nos collaborateurs
@@ -373,7 +373,7 @@ recommencement de l'affaire la méthode, l'action de
 Jaurès et de plusieurs s'est constituée, confirmée puis
 outrée dans le sens d'une autorité de commandement.
 
-C'est une pente habituelle à presque tous lés hoñimes,
+[p. 11] C'est une pente habituelle à presque tous lés hoñimes,
 que de glisser à exercer une autorité de commañdement.
 C'est une pente habituelle à beaucoup de Méridionaux, à
 aux pays de chaleur et d'enthousiasme, — et nos 53)
@@ -405,7 +405,7 @@ oratoire, comme une autorité religieuse, comme une ta
 
 vingtième cahier de la quatrième série
 
-autorité d'Église, comme la nouvelle autorité que lon
+[p. 12] autorité d'Église, comme la nouvelle autorité que lon
 
 ; veut nous faire d'un État seul enseignant, seul philo-
 
@@ -456,7 +456,7 @@ mal conscient, des tumultueuses passions de la foule.
 
 C'est le gouvernement dont on ne se méfie pas, le gouvernement à qui les simples et tant d'innocents se donnent.
 
-Un grand philosophe ne règne pas. Un grand savant ne «
+[p. 13] Un grand philosophe ne règne pas. Un grand savant ne «
 règne pas. Un grand artiste ne règne pas. Les grands À
 comédiens seuls règnent, et les grands orateurs. Je ne
 dis pas cela pour les diminuer; une race qui à donné le
@@ -487,7 +487,7 @@ gouvernemental, dans le sens autoritaire, dans le sens
 d'une autorité de commandement. Ce glissement, cet
 
 vinglième cahier de la quatrième série
-3 infléchissement s'est fait sentir peu à peu dans toute sa
+3 [p. 14] infléchissement s'est fait sentir peu à peu dans toute sa
 ï méthode et dans toute son action. Il a peu à peu traité
 De tous les sujets comme des sujets oratoïres, comme
 1 des matières à gouvernement oratoire, et à tout gou-
@@ -518,7 +518,7 @@ politiques parlementaires. Une assemblée parlementaire
 recevant de plus en plus tous les jours au moins les
 vices des réunions publiques, et des réunions publiques
 
-électorales, en particulier les grandes séances de la “4
+[p. 15] électorales, en particulier les grandes séances de la “4
 Chambre devenant de plus en plus tous les jours des
 meetings, il était inévitable que l'autorité de comman- FES
 dement exercée invinciblement par le grand orateur
@@ -546,7 +546,7 @@ règnent pas, mais ils ne sont pas populaires; et plus a
 ils sont grands, plus ils ne sont pas populaires; ils ne si
 
 vingtième cahier de la quatrième série
-à sont pas envers le peuple du même ordre que sont
+[p. 16] à sont pas envers le peuple du même ordre que sont
 avec lui les populaires, l'orateur, le comédien, le parlementaire, le chanteur, le chef d'orchestre; le grand
 philosophe, le grand artiste, le grand savant ne règne
 ; pas, quand un orateur petit règne. Il y a dans leur
@@ -600,7 +600,7 @@ qu'est la force ou la faiblesse de combinaison, d'inven-
 a tion, l'invention étant en ce sens une découverte intérieure; inventer, c'est découvrir en soi dans une plus
 grande richesse native de combinaisons, dans plus de
 
-souplesse, dans plus de variété le joint que les autres
+[p. 17] souplesse, dans plus de variété le joint que les autres
 chercheurs n'avaient pas déeouvert encore en eux. Mais
 surtout ce que le populaire aime dans quelques sciences: 3)
 et dans quelques savants, c'est l'utilité, surtout miraculeuse, dans sa pensée, qu'il en tire, c'est ce qu'il
@@ -631,7 +631,7 @@ beaucoup plus du prédicateur dans les. autres espèces de
 
 à vingtième cahier de la quatrième série
 
-à d'orateurs qu'on ne le croït généralement; on pourrait
+[p. 18] à d'orateurs qu'on ne le croït généralement; on pourrait
 
 eu” aller jusqu'à dire que le prédicateur est l'espèce la plus
 
@@ -667,7 +667,7 @@ par la tête, ce qui est la forme et la manifestation moderne de l'intolérance 
 
 ) la tribune est devenue chaire. Inversement quand
 l'Église introduit l'avocat du diable pour faire la contradiction, quelle que soit l'antiquité de cette habitude, si
-traditionnelle qu'elle soit et quand même elle se rattacherait au drame et à la comédie religieuse du Moyens Age, et quand même elle rejoindrait une antiquité chrétienne encore plus éloignée, au sens où l'Église pratique
+traditionnelle qu'elle soit et quand même elle se rattacherait au drame et à la comédie religieuse du Moyens Age, et quand même elle rejoindrait une antiquité [p. 19] chrétienne encore plus éloignée, au sens où l'Église pratique
 aujourd'hui cette coutume, afin de rajeunir et de populariser l'éloquence de la chaire, pour stimuler lattention, pour corser les offices, pour exciter les fidèles,
 pour transformer, pour déformer une assistance en
 auditoire et en spectateurs, pour faire, elle aussi, de la #1
@@ -697,7 +697,7 @@ l'étouffement et lécrasement, létouffement du silence “0
 concerté, l'écrasement de l''anathème. L'orateur sacré “4
 
 vingtième cahier de la quatrième série
-du haut de la chaire exerce l'autorité de commande-;
+[p. 20] du haut de la chaire exerce l'autorité de commande-;
 ment la plus grande, car il parle au nom d'un Dieu toutpuissant, et sa propre autorité de commandement n'est
 pas tant limitée par la présence universelle de l'autorité
 de son Dieu qu'elle n'est renforcée, authentiquée de cette
@@ -722,7 +722,7 @@ bien elles ne fournissent que des controverses de conférenciers:
 or le talent du conférencier est tout à fait
 distinct du génie oratoire; ou bien chacun des deux È )
 
-teurs gouverne une partie, moralement cloisonnée, de ‘#2
+[p. 21] teurs gouverne une partie, moralement cloisonnée, de ‘#2
 Vassistance; ou bien les assistants ne sont venus que
 pour la représentation; dans ces conférences-controverses on peut dire que, sauf de rares et d'honorables
 exceptions, l'assistance, quand elle échappe au gouvernement oratoire unique, y échappe tantôt par un par- “3
@@ -751,7 +751,7 @@ comme l'honorable M. Briand ou son collègue l'honorable M. Ribot. Sentant natur
 
 me vingtième cahier de la quatrième série
 
-Jaurès est conduit à insister sur les qualités qu'il est à
+[p. 22] Jaurès est conduit à insister sur les qualités qu'il est à
 
 parfaitement assuré de posséder. Nous avons dit, et
 
@@ -809,7 +809,7 @@ où il n'excelle pas, menacé par les négociations politi-
 
 parlementaires, il fait comme tout homme menacé, il
 
-insiste dans le sens de sa force et dans le redoublement À
+[p. 23] insiste dans le sens de sa force et dans le redoublement À
 de sa propre originalité. Il s'efforce, à la tribune parle
 mentaire, ainsi qu'il y réussissait à la tribune des
 meetings, d'exercer une autorité de commandement. 5 set
@@ -837,7 +837,7 @@ une société restreinte. Toutes choses égales d'ailleurs,
 dans une société nombreuse la hauteur et l'éloignement
 du maître, la communauté, la dilution de la servitude
 en diminue l'intensité. Mais toutes choses égales d'ailvingtième cahier de la quatrième série
-leurs, dans une société peu nombreuse la proximité du:
+[p. 24] leurs, dans une société peu nombreuse la proximité du:
 maître, la restriction du champ de la servitude en:
 à accroît considérablement l'intensité. Ainsi les groupes
 parlementaires constitués officiellement et les sousgroupes parlementaires fonctionnant officieusement ont
@@ -864,7 +864,7 @@ véritables amis quand ces véritables amis sont de
 véritables amis politiques.
 C'est une raison pour quoi le gouvernement parlementaire a si rapidement dégénéré en. gouvernement:
 des partis parlementaires et pourquoi le gouvernement
-des partis parlementaires s'est aussi rapidement cristallisé, aggloméré, en gouvernement des groupes et
+des partis parlementaires s'est aussi rapidement [p. 25] cristallisé, aggloméré, en gouvernement des groupes et
 des sous-groupes. Assez fortement installé pendant
 les anciennes législatures, le gouvernement des groupes; Si
 s'était détendu pendant quelques années. Il est aujour-
@@ -898,7 +898,7 @@ ment, concentré dans l'objet, culminant devant l'unité
 du maître, en reçoit toutes les sales satisfactions
 
 vingtième cahier de la quatrième série
-, qu'il demande. Les groupes et les sous-groupes parlementaires ne sont pas tant des coalitions d'intérêts,
+, [p. 26] qu'il demande. Les groupes et les sous-groupes parlementaires ne sont pas tant des coalitions d'intérêts,
 2: des syndicats d'arrivisme et d'ambition que des coalive; tions de servitude, commandement et obéissance, des
 a syndicats d'arrogance et de platitude mutuelles. Ce
 4 n'est pas tant pour que les groupés arrivent qu'il y a
@@ -928,7 +928,7 @@ députés, non contents de la formation générale en
 Chambre, à effectif de bataillon sur le pied de paix, se
 sont formés en compagnies, en sections, en escouades.
 
-Il n'y a pas seulement dans la société bourgeoise pré- ee.
+[p. 27] Il n'y a pas seulement dans la société bourgeoise pré- ee.
 sente le militarisme dogmatique, le militarisme à objet
 militaire. Il y a aussi et surtout un militarisme intérieur, de mœurs, d'habitudes, de vice et de besoin. Ce
 n'est pas en vain que tant de civils parlent tant de
@@ -959,7 +959,7 @@ gauche, par les groupes du bloc, ou par les bureaux de À
 ces groupes; cela pour son action extérieure; et inté- 1%
 
 , vingtième cahier de la quatrième série
-rieurement il a donné tout son effort pour que les
+[p. 28] rieurement il a donné tout son effort pour que les
 députés dits socialistes se missent en un groupe parlementaire.
 Ce n'est pas seulement par les moyens du gouvernement parlementaire, ce n'est pas seulement par les
 moyens du gouvernement de parti parlementaire, c'est
@@ -983,7 +983,7 @@ forme politique de groupe parlementaire. IL s'était
 depuis longtemps, et dans un article au moins de
 Petite République, prononcé théoriquement et formellement contre la simple politique parlementaire etpour
 la politique parlementaire de groupe, avec ce qu'elle à
-d'occulte et d'étroit, et, pour dire le mot, d'oligarchique, en particulier pour la politique de groupe des NE
+d'occulte et d'étroit, et, pour dire le mot, [p. 29] d'oligarchique, en particulier pour la politique de groupe des NE
 quatre groupes républicains bloqués. Il ne pouvait pas,
 il ne voulut pas entamer une aussi grosse action politique parlementaire que lui semblaït être son recom- {000
 mencement de l'affaire sans avoir averti, entretenu ses
@@ -1015,7 +1015,7 @@ série, Études Socialistes. sait parfaitement de quoi
 les troupes radicales, et les chefs radicaux, sont
 
 vingtième cahier de la quatrième série
-capables. Si la conversation avait été pour ainsi dire
+[p. 30] capables. Si la conversation avait été pour ainsi dire
 privée, si la communication s'était faite sous le couvert.
 
 de l'entente parlementaire intérieure, Jaurès connaîtles
@@ -1053,7 +1053,7 @@ politique et juridique de M. le général Andrénemeparaît
 pas constante. Il est arrivé récemment au général André « un événement capital dans la vie d'un homme, unévénement dont les biographes et les historiens oublient souvent l'importance: il a pris sa retraite. On n'est plusle
 même homme après qu'avant cet événement. Les boutiquiers d'Orléans meurent six mois après qu'ils ont
 
-cédé. C'est surtout un événement fondamental dans la À
+[p. 31] cédé. C'est surtout un événement fondamental dans la À
 vié d'un militaire. Le général André a été admis dans la en,
 deuxième section, — réserve, — de l'état-major générai )
 de l'armée. Ceux qui ne connaissent pas bien l'armée À
@@ -1083,7 +1083,7 @@ vernement de M. Combes a payé d'un riche consulat
 général en Amérique la démission du possesseur
 
 vingtième cahier de la quatrième série
-nationaliste, M. Pierre-Marie Richard. Notons que "3
+[p. 32] nationaliste, M. Pierre-Marie Richard. Notons que "3
 M. Combes désobéit à ses propres circulaires. Il a À
 é formellement commandé à ses subordonnés de réserver
 1 les faveurs gouvernementales aux combistes, et luite même on vient de noter qu'il réserve beaucoup de ces
@@ -1108,7 +1108,7 @@ Par le seul fait qu'ils écoutaient des conversations commencées et poursuivies
 et sans contredire, ils ne pourraient plus dire qu'il n'y
 avait jamais rien eu.
 
-On sait ce qu'il advint de cette politique, et de cette
+[p. 33] On sait ce qu'il advint de cette politique, et de cette
 loyauté. La politique fut déçue; la loyauté fut jouée.
 Dès lors Jaurès avait mal compté avec la lâcheté de ses
 amis politiques. De jours en jours Jaurès, et Francis de
@@ -1135,7 +1135,7 @@ de sagesse et de fermeté politique; il ne réussit qu'à
 réveiller leur incurable couardise. Puisque Jaurès nous; À
 prévient, se dirent les radicaux, les célèbres hommes ne
 de gouvernement, les hommes d'État, les hommes d'auvingtième cahier de la quatrième série
-4% torité, les hommes laïques, puisqu'il fait appel à notre
+4% [p. 34] torité, les hommes laïques, puisqu'il fait appel à notre
 : courage politique et parlementaire, c'est donc qu'il y
 4 avoir du danger. Et dès lors ils dressèrent les oreiïlles,
 « se préparant pour la fuite rapide. Puisque Jaurès, penk saient-ils, nous prie d'avoir du courage politique et parlementaire, puisqu'il nous encourage d'avance et nous
@@ -1159,7 +1159,7 @@ gauche radicale, union démocratique; de jours en jours
 É se succédaient les procès-verbaux inquiétants, et ces
 3 communiqués sournois à la presse, que personne ensuite
 ne voulut avouer dans la publicité des séances.
-Par une opération beaucoup plus profonde et beaucoup plus grave, par une altération politique parlementaire beaucoup plus dangereuse, par une corruption 40)
+Par une opération beaucoup plus profonde et beaucoup plus grave, par une altération politique [p. 35] parlementaire beaucoup plus dangereuse, par une corruption 40)
 politique parlementaire Jaurès, qui avait soumis son
 recommencement de l'affaire à la politique parlementaire de groupe, introduisit la politique parlementaire “4
 de groupe au, cœur de l'affaire qu'il recommençait; RTE
@@ -1190,7 +1190,7 @@ pouvait avoir, devait avoir, menace d'avoir les consé-;
 quences les plus graves pour l'affaire Dreyfus et pour le
 
 7 vingtième cahier de la quatrième série
-te dreyfusisme, sinon pour le parlementarisme et pour la
+te [p. 36] dreyfusisme, sinon pour le parlementarisme et pour la
 politique. La décision de recommencer ainsi présentait
 donc une importance capitale. Pour en assurer la
 À valeur et le sérieux, il était indispensable qu'il y eût
@@ -1222,7 +1222,7 @@ adressa quelque chose d'oratoire à tout le monde. Mais
 à nous il n'adressa rien. Aux dreyfusistes il n'adressa
 rien.
 
-C'est que toute conversation lui était plus agréable Fe:
+[p. 37] C'est que toute conversation lui était plus agréable Fe:
 que la nôtre. Les résistances du grand publie, les” 1 AS
 machinations des politiques, les tergiversations des +0
 parlementaires, les lâchetés des radicaux, les faiblesses
@@ -1255,7 +1255,7 @@ pas bien sûr de soi. Il entretint toutlemonde;excepténous
 
 Le vingtième cahier de la quatrième série
 
-Ne les dreyfusistes, parce qu'il savait qu'il pouvait comp-
+Ne [p. 38] les dreyfusistes, parce qu'il savait qu'il pouvait comp-
 
 à ter sur nous. ne commença guère à se rappeler notre
 
@@ -1311,7 +1311,7 @@ C'était une décision capitale, et de conséquence incal-
 parlementaires une affaire qui n'avait jamais ététraitée,
 sommairement parlant, et en son chef, que par les
 
-noyens de la justice et de la révolution. Cette décision PA:
+[p. 39] noyens de la justice et de la révolution. Cette décision PA:
 apitale fut prise on ne sait par qui, on ne sait pour
 juoï, on ne sait comment, on ne sait quand. Cette inceritude, cette ignorance a donné lieu aux plus graves
 nquiétudes, et aux plus graves soupçons. Des dreyfu- Le a
@@ -1339,7 +1339,7 @@ ien savoir; pour les mêmes raisons que nous demanlons que l'action dreyfusiste 
 es mêmes raisons nous nous rendons compte qu'il faut on
 
 Ù vingtième cahier de la quatrième série
-que cette critique dreyfusiste reste ouverte. Ce qui est
+[p. 40] que cette critique dreyfusiste reste ouverte. Ce qui est
 constant, c'est que cette décision capitale fut prise avec
 ne une rapidité inquiétante, et même avec une certaine
 bâte. Un jour on nous dit: On va marcher. Une amitié
@@ -1371,7 +1371,7 @@ de bruit, nous disaient-ils; vous épouvantez les bonnes,
 ? volontés. Si vous vous teniez tranquilles, ou plus heu
 reusement encore si vous n'existiez pas, l'affaire "4
 
-fus marcheraït toute seule; sans vous l'injustice militaire et juridique se dissoudrait, l'armée militaire et An
+[p. 41] fus marcheraït toute seule; sans vous l'injustice militaire et juridique se dissoudrait, l'armée militaire et An
 démagogique romprait les rangs. — France comparaït
 ces bons conseilleurs aux excellents historiens qui décou- A
 vrent que sans Luther et sans Calvin la Réforme aurait
@@ -1399,7 +1399,7 @@ commandement. Quand un homme libre parle à des di:
 hommes libres, quand un homme libre s'entretient avec
 
 vingtième cahier de la quatrième
-; 1 des hommes libres, à aucun moment il ne peut y avoir
+; 1 [p. 42] des hommes libres, à aucun moment il ne peut y avoir
 “8 et il n'y a l'interférence d'une autorité de comman-
 4 dement; non seulement, et par définition même, il
 1 n'entre en jeu de l'un aux autres aucune autorité de
@@ -1437,7 +1437,7 @@ faire l'appoint, pour compenser la déperdition, pour
 corriger la déviation. L'autorité de commandement
 s'établit ainsi vraiment comme une monnaie fiduciaire.
 
-Tout le monde en et en éprouve, le besoin. Elle AUS
+[p. 43] Tout le monde en et en éprouve, le besoin. Elle AUS
 devient une institution de servitude mutuelle. Débar- F. LKR
 rassés de la servitude qu'ils subissent, les politiques #73
 parlementaires soumis ne seraient pas moins embarrassés de leur liberté nouvelle que ne le seraient leurs maï- me.
@@ -1467,7 +1467,7 @@ duisent immédiatement; ils font immédiatement la #4
 réduction nécessaire; ce langage appris leur est devenu «
 
 ï vingtième cahier de la quatrième série
-plus cher et plus familier que le langage maternel, que
+[p. 44] plus cher et plus familier que le langage maternel, que
 Se le patois du pays; d'abord ils entendent au sens vrai,
 À réduit, ce qui est dit au sens politique parlementaire;
 ils n'ont aucune hésitation. Quand un droitier, quand
@@ -1497,7 +1497,7 @@ de Jaurès comme si c'était du français et non pas
 comme étant du parlementaire. Ils ne font jamais la
 réduction, la traduction. De là vient la perpétuelle et
 
-inouïie confiance du peuple en ses mandataires. De là ne “4
+[p. 45] inouïie confiance du peuple en ses mandataires. De là ne “4
 vient aussi le perpétuel et inouï abusement du peuple
 par ses mandataires politiques. {1
 Mais le peuple commence à s'éclairer un peu; et les bS:
@@ -1528,7 +1528,7 @@ conventionnel par l'effet de cette surenchère et de cette
 
 à vingtième cahier de la quatrième série “4
 
-Fe, exagération constante et croissante ces mots: Nous
+Fe, [p. 46] exagération constante et croissante ces mots: Nous
 
 sommes assurés d'emporter la victoire signifient: Nous
 
@@ -1580,7 +1580,7 @@ que le langage politique des électeurs, les électeurs
 continueraient à ne rien savoir, mais au moins ils
 sauraient qu'ils ne savent rien; ils se trouveraient en
 
-présence d'une langue étrangère, mais qu'ils connai- aie LA
+[p. 47] présence d'une langue étrangère, mais qu'ils connai- aie LA
 traient pour étrangère. Ce qui fait presque tout le danger +10
 de la situation politique parlementaire actuelle, c'est que A il
 le langage politique parlementaire des élus etle langage RAR
@@ -1617,7 +1617,7 @@ inaperçu et doublé d'une sécurité fausse.
 La presse politique, si entrée de toutes parts dans la de
 
 : Le vingtième cahier de la quatrième série
-; politique parlementaire, a contribué pour beaucoup à À
+; [p. 48] politique parlementaire, a contribué pour beaucoup à À
 à l'établissement de cet universel faux entendu; elle en a
 fait la grande extension; elle en maïntient aujourd'hui
 1 la domination et le vice. Tous les journaux politiques,
@@ -1643,7 +1643,7 @@ on en vient à l'application des lois. Les meneurs parlementaires exercent leurs
 parlementaire; le peuple reçoit les coups en langage
 français. Le peuple des grévistes se fait fusiller en
 
-français. Les parlementaires ont traité le recommence- 1 si
+[p. 49] français. Les parlementaires ont traité le recommence- 1 si
 ment de l'affaire Dreyfus en langage parlementaire; et
 le petit peuple des anciens dreyfusistes a persisté à
 croire, — ou à espérer? — que c'était du français.
@@ -1679,7 +1679,7 @@ l'autre. Cette excuse est légitime, elle est valable, et Ne.
 pourtant. Il faut bien avouer que le peuple aime à
 
 cingiième cahier - de la quatrième. série
-entendre en français exprès même les discours politiques parlementaires, parce que c'est beau, parce que
+[p. 50] entendre en français exprès même les discours politiques parlementaires, parce que c'est beau, parce que
 . c'est grand, parce que c'est rassurant, réconfortant,
 confortable, parce que c'est excitant, et, comme on dit,
 ; enthousiasmant. Le peuple-se plaît à entendre en français. Il est ainsi victime et complice. Il y a là une com-
@@ -1706,7 +1706,7 @@ qu'il entend. Voulu ou non, ce faux entendu perpétuel
 et universel est vraiment le vice fondamental de la
 politique parlementaire, le mensonge fondamental de
 la politique parlementaire; c'est peut-être le phénomène le plus important de la politique parlementaire
-dans l'histoire contemporaine; et il fait la plus importante explication que l'on puisse donner de la confiance
+dans l'histoire contemporaine; et il fait la plus [p. 51] importante explication que l'on puisse donner de la confiance
 entière continuée inlassablement par le peuple aux
 politiques parlementaires. Cette confiance ne se meut
 pas dans le même ordre que les actes à qui elle est
@@ -1740,7 +1740,7 @@ et parmi lui, qui ne limitant pas la requête de justice
 et la recherche de vérité veulent que l'on sache avant
 
 vingtième cahier de la quatrième série
-tout en quel idiome se tient la conversation recommencée
+[p. 52] tout en quel idiome se tient la conversation recommencée
 récemment. ;
 La relation du langage politique parlementaire au
 Me langage français présente au lecteur avisé de telles
@@ -1776,7 +1776,7 @@ comme les gardes des sceaux de la troisième République ont plus que les autres
 
 garder eux-mêmes, — ce M. Lebret avait dit à ses
 
-collègues: Regardez vers vos circonscriptions. L'émoi
+[p. 53] collègues: Regardez vers vos circonscriptions. L'émoi
 fut énorme. Que faisaient pourtant les honorables
 collègues, dès lors, que faisaient les députés, que font
 
@@ -1810,7 +1810,7 @@ leurs chefs n'auraient pas besoin de parler fort, d'augmenter la réalité; si l
 honnêtes et courageux, si, parlementairement parlant,
 
 PNR vingtième cahier de la quatrième série
-ils étaient parfaitement bons, leurs chefs n'auraient pas
+[p. 54] ils étaient parfaitement bons, leurs chefs n'auraient pas
 besoin d'exercer une autorité de commandement et de
 parler sur un ton de commandement; il n'y aurait
 É pas de chefs, pas d'excitations, pas d'encouragements; chacun proposerait ses raisons. Et pour le
@@ -1839,7 +1839,7 @@ coups de sabre en l'air, ces visages convulsés: en
 : avant! en avant! chargez. La discipline parlementaire,
 exactement ainsi, fait la différence entre le bon député
 
-imaginaire et les mauvais députés réels, pour autant, Le
+[p. 55] imaginaire et les mauvais députés réels, pour autant, Le
 — et c'est pour beaucoup, — pour autant que les mauvais députés réels sont éloignés du bon député imaginaire. Plus les soldats sont mauvais, plus ils sont éloignés du courage modèle imaginaire, plus il faut de: it,
 discipline militaire. Plus les députés sont mauvais, plus
 ils sont malhonnêtes, faibles ou lâches, plus il faut de
@@ -1868,7 +1868,7 @@ modernes, il est beaucoup plus dangereux de fuir que
 d'avancer
 
 vingtième cahier de la quatrième série:
-Or il est notoire que Jaurès est non seulement un à
+[p. 56] Or il est notoire que Jaurès est non seulement un à
 chef de groupe politique parlementaire, qu'il n'exerce à
 pas seulement une autorité de commandement poli
 tique parlementaire, qu'il ne parle pas seulement sur
@@ -1895,7 +1895,7 @@ autorité de commandement l'avait un peu guéri de
 cette inclinaison. Anarchistes, socialistes libertaires,
 naires, mais socialistes, — nuls radicaux-socialistes,
 
-nuls radicaux anticléricalistes, nuls radicaux de gouvernement, — bourgeois libéraux ou libertaires, ouvriers, syndicalistes, gens de métier, hommes qui
+[p. 57] nuls radicaux anticléricalistes, nuls radicaux de gouvernement, — bourgeois libéraux ou libertaires, ouvriers, syndicalistes, gens de métier, hommes qui
 n'appartenaient à aucuns partis politiques, gens de
 travail, impolitiques, moraux et moralistes, on ne res
 pirait dans le grand atelier et dans la grande armée “+4
@@ -1923,7 +1923,7 @@ tribun. Il semble qu'impatient de respirer l'air politique Jaurès ait fait l'am
 ce sens l'amnistie n'est pas seulement un acte politique
 
 ; vingtième cahier de la quatrième série
-en elle-même, elle est la réintégration de la politique,
+[p. 58] en elle-même, elle est la réintégration de la politique,
 elle est le recommencement, la reprise de la politique;
 me et plût aux dieux, comme dit la grammaire grecque, À
 plût aux dieux que Jaurès eût réussi son recommencement de l'affaire comme il avait réussi son recommen- A
@@ -1952,7 +1952,7 @@ La première application que Jaurès fit de sa nou-
 recouvra dans le commandement politique parlementaire fut cette campagne singulière, vaine et forcenée,
 qu'il tenta, qu'il poursuivit pour l'unité socialiste. Il ne
 
-s'agit pas ici de critiquer cette campagne même. Nos à
+[p. 59] s'agit pas ici de critiquer cette campagne même. Nos à
 anciens abonnés se rappellent que nous en avons parlé
 autant que nous avons pu. Nous en reparlerons quel- Ne
 que jour si nous le pouvons. Tout ce que nous en
@@ -1980,7 +1980,7 @@ l'unité socialiste fut une campagne politique parle- NE
 
 vingtième cahier de la quatrième série
 
-: mentaire, une campagne militaire; dans sa forme, que
+: [p. 60] mentaire, une campagne militaire; dans sa forme, que
 
 5 nous rappelons seule aujourd'hui, dans le style, dans
 
@@ -2028,7 +2028,7 @@ faillite, vers quelle banqueroute politique parlemen-
 
 la deuxième grande application de la politique nouvelle, un deuxième exercice de l'autorité que Jaurès à
 
-recouvrée dans le commandement politique parlemen- je
+[p. 61] recouvrée dans le commandement politique parlemen- je
 taire. Pour nous qui avons assisté à la première cam- hé:
 pagne, tentée, poursuivie, abandonnée, pour l'unité Fes
 socialiste, ce fut le même ton, le même style, apparemment formé des mêmes assurances, intérieurement
@@ -2058,7 +2058,7 @@ de. C'est avec beaucoup de bon sens que Rouanet…,
 tout fait prévoir que l'article ou que le discours est “AR
 tout fait des dissentiments les plus graves qui soient
 
-4 vingtième cahier de la quatrième série à
+4 vingtième cahier de la quatrième série [p. 62] à
 A nés entre Jaurès et Millerand, Jaurès et Rouanet. Quand
 Jaurès dit évidemment, cela veut dire sans doute; quand
 il dit à coup sûr, au lieu de assurément, ce quiestun
@@ -2088,7 +2088,7 @@ peu comme en politique. Le mot tribun a participé du
 grand accroissement obtenu dans les temps modernes
 par la démocratie, par la politique, par l'éloquence
 
-politique et parlementaire. Mais l'accroissement géné- ‘#0
+[p. 63] politique et parlementaire. Mais l'accroissement géné- ‘#0
 ral du politique et du parlementaire ne paraît pas expliquèr toute la fortune du mot tribun. Le mot tribune,
 lui, n'a pas reçu un égal accroissement. Vous trouvez à
 quantité de gens qui osent mépriser la tribune et qui
@@ -2120,7 +2120,7 @@ le grand tribun est revêtu de la vieille autorité romaine,
 de l'autorité des tribuns militaires, et de la toute par- a
 
 4 vinglième cahier de la quatrième série -
-1 ticulière puissance tribunitienne. Je maiïntiens que dans
+1 [p. 64] ticulière puissance tribunitienne. Je maiïntiens que dans
 » la confuse imagination du peuple, et inconsciemment
 a dans l'imagination populaire, parlementaire et politique de plus d'un professeur agrégé d'histoire, quand
 À on dit un tribun, quand on répète un puissant tribun,
@@ -2149,7 +2149,7 @@ Il est très difficile, et peut-être faux par définition, de
 vouloir éclairer un peu le sens d'un mot obscur et puissant. Mais il semble bien que dans la riche et mou-
 ; vante imagination populaire des uns et des autres le
 
-grand tribun ne soit pas seulement le grand orateur;
+[p. 65] grand tribun ne soit pas seulement le grand orateur;
 c'est un cas particulier du grand orateur; c'est plus et
 mieux que le simple grand orateur; c'est dans l'imagi- (0
 nation du peuple un grand orateur qui fait un bruit “40
@@ -2178,7 +2178,7 @@ sa propre inspiration, à son propre enthousiasme, à
 son autorité militaire, à sa puissance proprement tri-
 
 À pinglième cahier de la quatrième série
-bunitienne, à son autorité sainte et à son commande-
+[p. 66] bunitienne, à son autorité sainte et à son commande-
 2 ment. Il manquerait lui-même et le premier à sa propre À
 de. discipline. Enthousiasme constant du grand tribun
 à pour lui-même, et enthousiasme constant du peuple
@@ -2206,7 +2206,7 @@ commandement politique parlementaire, l'autorité du
 commandement militaire, où ces autorités se confon-;
 dent sourdement, culminent et s'épanouissent.
 
-Pendant la première et la grande partie de l'affaire, a
+[p. 67] Pendant la première et la grande partie de l'affaire, a
 Jaurès n'était pas un tribun parmi nous; il n'exerçait a
 pas l'autorité du commandement tribunitien; il était un
 dreyfusiste, parmi nous tous. La raison, la justice, la De.
@@ -2241,7 +2241,7 @@ est indispensable pour choisir et pour déterminer la +0
 réalisation des possibles, au contraire avant toute
 
 ï vingtième cahier de la quatrième série
-expérience une telle contradiction acquiert l'impossiEE bilité. La possibilité n'acquiert pas l'existence, mais
+[p. 68] expérience une telle contradiction acquiert l'impossiEE bilité. La possibilité n'acquiert pas l'existence, mais
 ï ni l'impossibilité acquiert l'inexistence future.
 LA L'un chasse l'autre. Il était malheureusement à prévoir
 que le tribuniciat chasserait le dreyfusisme. Il avait
@@ -2272,7 +2272,7 @@ les dispositions de l'ennemi, et, ce qui était malheureusement le plus importan
 et beaucoup plus assuré de la victoire qu'il ne l'était,
 ce qui est l'enfance de l'art de la guerre, mais ce qui
 
-est en vérité la mort de l'art de la justice et de la je
+[p. 69] est en vérité la mort de l'art de la justice et de la je
 
 science de la vérité, mais le lendemain du débat parlementaire il écrivit dans son journal comme s'il était
 content du résuliat. On sait pourtant quel était ce à
@@ -2303,7 +2303,7 @@ derechef, qui continuent et qui continueront, ont été #4
 beaucoup moins aidés de son petit recommencement à a
 
 vinglième cahier de la quatrième série
-: qu'ils n'ont été gênés de sa grande et de sa petite
+: [p. 70] qu'ils n'ont été gênés de sa grande et de sa petite
 . 3 Dre amnistie, et de son recommencement même. il
 Pendant toute la grande et la première partie de …
 ne, l'affaire Jaurès avait parlé comme s'il ne dût jamais y
@@ -2332,7 +2332,7 @@ cite entière. Il a pu amnistier beaucoup de crimes et beaucoup de gens. Il a pu
 Au lieu de justifier cette confiance, comme il devait, À
 comme on doit, et ne rien faire pour l'exciter, Jaurès
 
-fit tout pour l'exciter et malheureusement ne fit rien
+[p. 71] fit tout pour l'exciter et malheureusement ne fit rien
 pour la justifier. Mais il fit tout pour l'exciter. Tout le ME
 temps qu'il parla, entre la résolution brusque de recom- AN
 mencer, et la résolution brusque d'arrêter son recom-: He)
@@ -2367,7 +2367,7 @@ singuliers encouragements. Nous n'en avions pas besoin, si
 Jaurès. Nous n'avons pas besoin, pour être avec vous, 1 A
 
 a. vingtième cahier de la quatrième série
-4 de savoir qu'il n'y a aucun danger. Tournez-vous, de #3
+4 [p. 72] de savoir qu'il n'y a aucun danger. Tournez-vous, de #3
 2 grâce, et parlez à vos amis.
 . Jaurès, ayant oublié toutes nos relations antérieures,
 24 nous a parlé comme un qui, ayant vécu dans la compa4: gnie des voleurs, nous dirait à déjeuner: Monsieur,
@@ -2401,7 +2401,7 @@ plus fidèlement, le plus exactement l'ancien, le constant
 
 et le véritable personnel dreyfusiste. L'État-Major «
 
-reyfusiste, comme tous les États-Majors, nous a 4 SE
+[p. 73] reyfusiste, comme tous les États-Majors, nous a 4 SE
 aités durement; maïs les petites gens, qui furent 4) à
 ime du dreyfusisme, et qui en ont seuls gardé la mésoire, ne s'y sont pas irompés; ils nous ont continué:
 ‘ur audience, leur travail, souvent leur aide. Ceux qui (4
@@ -2430,7 +2430,7 @@ antériorité ne confère pas, la constance ne la confère.°
 as, L'autorité que l'antériorité ne confère pas en une À je
 
 es vingtième cahier de la quatrième série
-fois, la constance ne la confère pas continûment. Si
+[p. 74] fois, la constance ne la confère pas continûment. Si
 nous prenions texte de ce que nous sommes et de ce
 que nous avons été des dreyfusistes constants pour
 G'A demander d'exercer une autorité de commandement
@@ -2457,7 +2457,7 @@ semble presque universel, d'exercer une autorité de
 commandement, il s'établit en eux comme un besoin
 mauvais d'équilibre, de rançon, de talion, d'équivaAN
 
-lence injuste; outre le zèle faux et l'outrance de l'inconstant, les inconstants se rattrapent à chaque instant
+[p. 75] lence injuste; outre le zèle faux et l'outrance de l'inconstant, les inconstants se rattrapent à chaque instant
 de leur ancienne faiblesse et de leur faiblesse toujours ne
 présente, à chaque instant de leur ancienne lâcheté, de
 leur lâcheté toujours sous-présente, ils se défendent, se;
@@ -2487,7 +2487,7 @@ ous demander si nos cahiers contribueraient au recomnencement de l'affaire, pour
 cahiers, pour leur part de travail, pour leur part d'ac-
 
 F. vingtième cahier de la quatrième série
-tion, pour leur part de responsabilité, n'avaient jamais
+[p. 76] tion, pour leur part de responsabilité, n'avaient jamais
 4 ne pouvait pas y avoir pour nous de recommencement
 de l'affaire, parce que depuis le commencement de
 3 4 l'affaire il n'y avait jamais eu pour nous d'interruption
@@ -2518,7 +2518,7 @@ F. On l'a trop oublié: au moment où certains auteurs »
 ; à ce recommencement. Une telle question, de con-.
 à tribuer ou de ne contribuer pas, se posait pour les
 
-autres auteurs de l'amnistie; elle ne pouvait pas
+[p. 77] autres auteurs de l'amnistie; elle ne pouvait pas
 se poser pour nous. Tout recommencement nous
 était bienvenu, nous revenait, parce que toutrecommen- si
 cement entrait dans la continuation, dans notre conti- ne
@@ -2550,7 +2550,7 @@ du recommencement, mais si en fait les auteurs du
 la question n'allait pas de nous à eux; mais elle reve- Lo.
 
 vingtième cahier de la quatrième série
-3 nait d'eux à nous; et s'il y avait arbitrage nous étions
+3 [p. 78] nait d'eux à nous; et s'il y avait arbitrage nous étions
 les arbitres. Deuxièmement ce qui était en cause n'était
 5 pas nos intentions envers eux, notre collaboration
 . envers eux, mais au contraire leurs intentions envers
@@ -2587,7 +2587,7 @@ leur ferions, à eux personnellement, et la réponse qu'ils
 
 _donneraient à cet accueil.
 
-Quand il s'agissait d'eux, jusqu'au recommencement En
+[p. 79] Quand il s'agissait d'eux, jusqu'au recommencement En
 les intentions étaient en cause, parce qu'on ne connais- ‘RE
 sait pas d'avance leurs intentions, puisqu'ils avaient
 souvent contrarié leurs propres intentions; mais puis- "+3
@@ -2617,7 +2617,7 @@ pourrons nous interpréterons ce détail du fait au regard
 du droit, nous éclairerons l'obscurité de l'événement à
 
 vingtième cahier de la quatrième série
-hi: la lumière, à la clarté du dreyfusisme. Autant que nous
+hi: [p. 80] la lumière, à la clarté du dreyfusisme. Autant que nous
 à le pourrons, pour employer l'expression la plus simple,
 mais aussi la plus juste et la plus puissante, nous
 ne essaierons de nous y retrouver, car je crois que l'on
@@ -2643,7 +2643,7 @@ même s'était présenté, s'était déroulé, s'était finalement
 En. compromis ou perdu le recommencement que l'on avait
 de voulu tenter de l'affaire Dreyfus par les moyens poliRe: tiques parlementaires. Aujourd'hui, et dans ce deuxième
 à cahier, nous n'avons vu le dreyfusisme qu'autant
-A que le jeu politique et parlementaire lui-même, annonétouffant ce recommencement de l'affaire, nous y mettait en présence du faux ou du véritable dreyfusisme;
+A que le jeu politique et parlementaire lui-même, [p. 81] annonétouffant ce recommencement de l'affaire, nous y mettait en présence du faux ou du véritable dreyfusisme;
 nous n'étions pas du côté du dreyfusisme; nous étions: il Re.
 pendant tout ce temps du côté politique parlementaire.
 Ayant à étudier le recommencement de l'affaire parles
@@ -2669,7 +2669,7 @@ du dreyfusisme en France;
 c)— une histoire de la décomposition du dreyfusisme 51°
 
 vingtième cahier de la quatrième série
-— une histoire du renversement, ou de la contrefa5 çon du dreyfusisme en France.
+[p. 82] — une histoire du renversement, ou de la contrefa5 çon du dreyfusisme en France.
 Le récent recommencement serait évidemment dans la
 contrefaçon. :
 Or, dans la première partie, dans une histoire de la
@@ -2691,7 +2691,7 @@ mouvement symétrique au mouvement dont se meut
 : l'identité de certains hommes, il ne faut pas que l'identité des noms et des mots nous abuse: le recommencement n'a pas été un recommencement du commencement.:
 Dans la réalité du commencement, et ainsi dans une:
 
-histoire du commencement, puisqu'il faut qu'avant tout A
+[p. 83] histoire du commencement, puisqu'il faut qu'avant tout A
 l'histoire accompagne la réalité, nous assistons à un
 mouvement de l'intérieur, partant de l'intérieur, à
 un mouvement moral, né dans le secret et dans la profondeur des consciences, à un mouvement de germina- LE
@@ -2720,7 +2720,7 @@ Pendant la grande première partie de l'affaire il est
 Dreyfus et que le dreyfusisme ne fonctionnèrent pas
 
 4 vingtième cahier de la quatrième série
-À dans le miracle et dans le vide; elles trouvèrent, a
+[p. 84] À dans le miracle et dans le vide; elles trouvèrent, a
 LANET comme tout ce qui se produit à l'événement, comme
 ‘RNONEE tout ce qui est matière d'histoire, des circonstances,
 des conditions extérieures, des situations, des hommes.
@@ -2753,7 +2753,7 @@ Dans le recommencement au contraire que l'on nous
 a fait récemment de l'affaire Dreyfus par les moyens
 politiques parlementaires, ce sont ces moyens politiques;
 
-parlementaires qui ont commandé le recommencement;
+[p. 85] parlementaires qui ont commandé le recommencement;
 ce n'est pas l'affaire qui s'est recommencéè, qui s'est
 refaite elle-même par les moyens politiques parlementaires, ce sont les moyens politiques parlementaires qui NUS
 ont refait l'affaire, qui l'ont refaite à leur image, qui
@@ -2781,7 +2781,7 @@ intentions, les combinaisons mêmes et le langage et le
 
 : vingtième cahier de la quatrième série
 
-jeu des partis, si réaliste que soit l'analyse ou la synthèse du monde mental et moral, d'un monde politique
+[p. 86] jeu des partis, si réaliste que soit l'analyse ou la synthèse du monde mental et moral, d'un monde politique
 
 et social, rien ne vaut une bonne histoire, et la réalité
 
@@ -2820,7 +2820,7 @@ La forme générale de cette méthode se ramasse en
 un cas individuel. Je sais parfaitement qu'ayant à étudier un recommencement de l'affaire Dreyfus nous
 n'avons presque jamais parlé que de Jaurès; et que
 
-j'ai presque toujours prononcé le nom de Jaurès, et
+[p. 87] j'ai presque toujours prononcé le nom de Jaurès, et
 que je n'ai presque jamais prononcé le nom de Dreyfus. Mais c'est la réalité même qui nous y a contraints. à
 Dans la réalité l'intervention de Jaurès était presque
 partout, et l'intervention de M. Dreyfus ne fut presque
@@ -2845,7 +2845,7 @@ en exploitation de l'ancienne affaire Dreyfus, par un
 Jaurès devenu proprement et uniquement parlementaire
 et politique.
 
-Dossier de l'affaire Dreyfus depuis son recommencement. On sait que le comité catholique pour la défense
+[p. 88] Dossier de l'affaire Dreyfus depuis son recommencement. On sait que le comité catholique pour la défense
 du Droit prit parti dans la première affaire Dreyfus en
 temps utile pour la revendication de la justice et pour
 la: manifestation de la vérité. Nous avons publié en leur
@@ -2856,7 +2856,7 @@ que nous préparons sur le recommencement de l'affaire.
 En attendant nous devons dès aujourd'hui, dans un
 dossier de l'affaire Dreyfus, publier l'importante communication que l'on lire:
 
-Le Temps daté du lundi 20 avril publiait la commu SE
+[p. 89] Le Temps daté du lundi 20 avril publiait la commu SE
 nication suivante: se
 Le comité catholique pour la Défense du Droit qui fut
 fondé, au cours de l'affaire Dreyfus, par quelques catho bte
@@ -2886,7 +2886,7 @@ de confier leurs enfants aux maîtres de leur choix. à +45
 En foulant aux pieds ces droits de l'homme, vous <5
 nous ramenez, monsieur le député, à Louis XIV etäla
 
-révocation de l'édit de Nantes. Le roi enlevait aux
+[p. 90] révocation de l'édit de Nantes. Le roi enlevait aux
 à protestants leurs enfants et chassait les pasteurs. Vous
 : enlevez aux catholiques leurs enfants et vous chassez
 les éducateurs.
@@ -2915,9 +2915,9 @@ nous écrit l'auteur, ce qui est énorme en France pour un
 livre honnête, et la deuxième édition va paraître bientôt.
 
 les catholiques français
-et leurs difficultés actuelles
+[p. 91] et leurs difficultés actuelles
 
-Ce livre est évidemment un livre écrit par quelqu'un
+[p. 92] Ce livre est évidemment un livre écrit par quelqu'un
 qui n'avait jamais écrit de livre; mais les livres écrits par
 de tels auteurs ont souvent un attrait particulier. C'est
 un livre à lire. Il est impossible d'avoir une idée même
@@ -2933,7 +2933,7 @@ L'auteur, maître Léon Chaine, avoué au tribunal civil,
 attitude générale, et dans son livre, l'impression d'un
 fort honnête homme.
 
-Vient de paraître chez Storck, Paris, en vente à la des
+[p. 93] Vient de paraître chez Storck, Paris, en vente à la des
 librairie des cahiers. AICE CNET
 Léon CHAINE. — Les Catholiques français et leurs
 difficultés actuelles, un volume de 416 pages,
@@ -2959,7 +2959,7 @@ distingués, à de hautes personnalités du monde des Lettres, Tan;
 des Sciences, de la Politique, à quelques parents et amis. 23 RTE
 (1) Voir l'Appendice, À 5; À
 
-- Deux Évêques ont bien voulu nous envoyer à son sujet
+[p. 94] - Deux Évêques ont bien voulu nous envoyer à son sujet
 leurs félicitations les plus vives, un troisième Evêque ses
 ES félicitations pures et simples.,
 Un Cardinal-Archevêque a pris la peine de nous écrire
@@ -2996,7 +2996,7 @@ Mgr Lecot exprime ici l'opinion de la grande majorité du clergé
 ï français auquel, en effet on ne pouvait demander de faire une étude
 À spéciale de ce colossal procès dont il était impossible de prévoir
 l'importance politique, sociale et religieuse que par la suite il prendrait.
-Par contre, si nos prêtres n'avaient ni le devoir strict ni la possi-
+Par contre, si nos prêtres n'avaient ni le devoir strict ni la [p. 95] possi-
 
 Ces envois de cartes ne comportent évidemment pas une
 adhésion formelle, pas même une adhésion tacite; mais,
@@ -3038,7 +3038,7 @@ pas assez, mais le mieux est aujourd'hui d'y rester fidèle. vai
 sens et la portée que lorsque l'on y est mêlé à l'agitation et au 5 #3)
 trouble. Sa Grandeur s'abstiendra donc de tout acte qui serait de 7308
 
-: 5 SRE Parmi les membres de l'épiscopat français auxque
+: 5 SRE [p. 96] Parmi les membres de l'épiscopat français auxque
 LE numéro de La Justice Sociale a été adressé il en est certaiARS nement beaucoup qui ne l'ont pas lu. Ce qui nous incite a a
 2 le croire c'est que plusieurs prélats que lon sait très libéraux ne figurent pas au nombre de ceux qui nous ont fait
 A pies Cette manifestation qui, dans notre pensée, était destinée
@@ -3076,7 +3076,7 @@ notre attitude. Nous n'avons même pas songé un seul instant à
 Le leur demander l'autorisation de publier ces lettres dont le carac-
 tère est purement confidentiel. Ne
 
-très orthodoxes. Mais où elle a été Ine avec une particulière sympathie, c'est dans les milieux universitaires catho- FRA
+[p. 97] très orthodoxes. Mais où elle a été Ine avec une particulière sympathie, c'est dans les milieux universitaires catho- FRA
 liques.
 Enfin, n'oublions pas de mentionner que notre lettre a 5%
 reçu un accueil vraiment trop flatteur de la part du Comité De:
@@ -3110,7 +3110,7 @@ cours de plusieurs sermons, de profiter de sa présencedans STRESS
 la chaire de vérité pour faire comprendre, d'une façon "1408
 diserète mais très claire, quelle était, sur ce sujet, sa mâle
 et fière conviction. Nous nous souvenons d'avoir entendu À
-tomber de ses lèvres hardies la plus éloquente des protestations contre la violation criminelle des droits imprescriptibles d'un accusé.
+tomber de ses lèvres hardies la plus éloquente des [p. 98] protestations contre la violation criminelle des droits imprescriptibles d'un accusé.
 : Depuis que nous avons lu les diverses brochures éditées
 ! par le Comité catholique pour la Défense du Droit et
 A notamment La Conscience chrétienne et l'Affaire Dreyfus,
@@ -3144,7 +3144,7 @@ de professeur de mathématiques qu'il occupait dans un des grands
 établissements de notre pays, fut appelé à l'une des cures de la ville
 de Monaco, par le Prince, ami de la France, qui s'honora en prenant si noblement parti pour la cause de la Justice.
 
-vus de sens critique et qui ont par trop la foi aveugle du
+[p. 99] vus de sens critique et qui ont par trop la foi aveugle du
 charbonnier, le dreyfusisme est devenu comme le huitième "4
 des péchés capitaux quand il n'a pas été érigé à la hauteur
 d'une monstrueuse hérésie.:
@@ -3179,7 +3179,7 @@ que de hontes auraient été évitées à notre malheureux
 pays!
 Ne pouvoir être condamné qu'après avoir été mis à même A
 
-4 de se défendre, avait toujours été considéré comme de droit
+4 [p. 100] de se défendre, avait toujours été considéré comme de droit
 Ma naturel. Cela est si vraiqu'en relisant, ces jours-ci, l'acte Il
 de Médée, nous avons constaté que Corneille lui-même
 es avait été un dreyfusard avant la lettre.
@@ -3215,7 +3215,7 @@ faveur de ce qu'il estime être la Vérité.
 Et qu'il lui soit permis par là de libérer sa pensée et son
 âme.
 
-Table à
+[p. 101] Table à
 Du Militarisme : ;
 Le Nationalisme ;
 
@@ -3235,7 +3235,7 @@ Autour des décrets Combes;
 Du clergé séculier et des congrégations;;
 De la genèse de notre lettre et de ce livre.
 
-Dossier de l'affaire Dreyfus depuis son recommencement. Sans attendre ce recommencement nous avons
+[p. 102] Dossier de l'affaire Dreyfus depuis son recommencement. Sans attendre ce recommencement nous avons
 annoncé en leur temps les volumes successifs de l'histoire de l'affaire Dreyfus, publiée aux éditions de la
 revue blanche puis chez Fasquelle par M.-Joseph Reinach: dans le dixième cahier de la deuxième série, cahier
 d'annonces, nous avons annoncé l'apparition du premier
@@ -3243,7 +3243,7 @@ volume, le Procès de 1894; dans le cinquième cahier de
 
 : la quatrième série, Émile Zola, nous avons annoncé l'apparition du deuxième volume, Esterhazy.
 
-Vient de paraître chez Fasquelle, en vente
+[p. 103] Vient de paraître chez Fasquelle, en vente
 librairie des cahiers: TRES
 Josspu REINACH. — Histoire de l'Affaire Dreyfis SE
 IT. — la Crise. — Procès Esterhazy. — Procès Fabre
@@ -3263,7 +3263,7 @@ Appendice. — Procès-verbal d'autopsie de Lemercier- A
 Les lettres du colonel Combe; 4 NES
 Les photographies de Carlsruhe. CRUE
 
-que Dossier de l'affaire Dre, vfus depuis son recommencement. Le colonel Picquart a publié dans la zette de
+que [p. 104] Dossier de l'affaire Dre, vfus depuis son recommencement. Le colonel Picquart a publié dans la zette de
 ans 7 RENE l'article important que nous reproduisons ci Vi
 après. En tout état de la cause, l'article de M.. Picquart
 est important pour l'histoire de l'affaire Dreyfus, et non
@@ -3285,7 +3285,7 @@ Sas Gazette Le laisse absolument libre des sujets à traiter.
 a Ily a jusqu'ici parlé de questions militaires, histo- A
 riques, et autres.
 
-ANR Net
+[p. 105] ANR Net
 
 Lausanne, le 2 juin - À non
 La première chambre de la cour d'appel de Paris; MES
@@ -3310,7 +3310,7 @@ Dans le Siècle du 6 décembre 1898, il écrit en effet: Dee
 k. Il s'agit seulement de savoir qui sont les traîtres;
 jusqu'à présent il n'y en a que deux qui soient avérés: où
 
-Esterhazy et Henry. Je crois pouvoir dire de mon hypothèse
+[p. 106] Esterhazy et Henry. Je crois pouvoir dire de mon hypothèse
 qu'Henry fut le complice d'Esterhazy, qu'elle devient,
 
 qu'elle est devenue une vérité.
@@ -3338,7 +3338,7 @@ cour d'assises, et par l'ardeur avec laquelle ces poursuites ont été continué
 ù longtemps, malgré tant d'obstacles.
 Ce n'est pas Esterhazy qui, même après son acquittement par le conseil de guerre, aurait osé poursuivre
 que celui-ci l'avait accusé publiquement, dans une
-lettre adressée au ministre de la guerre, d'être « lauteur de la trahison » pour laquelle Alfred Dreyfus avait
+lettre adressée au ministre de la guerre, d'être [p. 107] « lauteur de la trahison » pour laquelle Alfred Dreyfus avait
 été condamné !
 Je n'ai point assisté à la genèse du système de
 M. Reinach. Enfermé à la prison du Cherche-Midi et Re.
@@ -3367,7 +3367,7 @@ de dix-huit faits au sujet desquels il demandait une à
 - enquête et qui tendaient, disait-il, à prouver la vérité
 de ses aflirmations.
 
-La cour d'appel a jugé que ces faits n'étaïent ni per-
+[p. 108] La cour d'appel a jugé que ces faits n'étaïent ni per-
 ; tinents ni admissibles et elle par conséquent, rejeté
 à l'enquête, de même que le tribunal avait écarté les faits
 articulés et l'enquête demandée en 1902.
@@ -3398,7 +3398,7 @@ done qu'un autre soit sacrifié. Dreyfus est dénoncéet Henry,
 devant le conseil de guerre, est le principal auteur de la
 condamnation.
 
-Voilà donc toute l'affaire Dreyfus expliquée en deux
+[p. 109] Voilà donc toute l'affaire Dreyfus expliquée en deux
 mots. Y a-t-il rien de plus clair? De
 Malheureusement pour le système de M. Reïnach, les
 enquêtes et les débats judiciaires qui ont eu lieu depuis
@@ -3427,7 +3427,7 @@ On pourrait néanmoins l'admettre, car elle n'a rien Le
 d'impossible, ni d'improbable en soi. Il serait néceë- À
 saire, toutefois, d'avoir, à l'appui, autre chose que ce
 
-qu'on a eu jusqu'ici, c'est-à-dire autre chose que des
+[p. 110] qu'on a eu jusqu'ici, c'est-à-dire autre chose que des
 propos en l'air qui sont attribués à l'agent « intelligent
 . personnage sujet à caution s'il en fût, et qu'il n'aurait
 d'ailleurs pas tenus spontanément.
@@ -3456,7 +3456,7 @@ moins que jamais, d'élever la voix ou de soulever un
 conflit. Enfin, Henry avait la protection assurée du
 tout-puissant général Saussier qui n'aimait pas Sandherr, alors chef du service des renseignements, et qui
 
-ne négligeait aucune occasion de le dire. La situation
+[p. 111] ne négligeait aucune occasion de le dire. La situation
 d'Hepry lui permettait de faire ce qu'il eût voulu.
 D'ailleurs, quel mobile eût poussé Henry à trahir?
 Investi de la confiance de chefs tels que le général de
@@ -3485,7 +3485,7 @@ Son attitude au procès Dreyfus en 1894 lui valut la
 croix d'officier de la Légion d'honneur. Après son faux de:
 le plus connu, il fut inscrit au tableau d'avancement
 
-NE dans les conditions les plus brillantes, passant par110 dessus la tête d'une quantité d'officiers instruits et
+NE [p. 112] dans les conditions les plus brillantes, passant par110 dessus la tête d'une quantité d'officiers instruits et
 ù méritants, et il fut investi en même temps de la direc49 tion de ce bureau de renseignements dont il était incapable de contrôler les travaux les plus importants,
 k. c'est-à-dire tous ceux qui ont trait aux armées étran-!
 4 gères. L'année suivante, au plus fort de la collusion
@@ -3509,7 +3509,7 @@ petites fractions et acheva de se libérer en 1897. Les
 lettres ont été produites au procès. Voilà l'homme qui
 en une seule année aurait touché pour sa trahison près
 de cent mille francs, de compte à demi avec Esterhazy!
-J'ai fréquemment demandé dans les milieux dreyfuà sards,nonsansironie, je l'avoue, sil'onavaitenfin trouvé
+J'ai fréquemment demandé dans les milieux dreyfuà [p. 113] sards,nonsansironie, je l'avoue, sil'onavaitenfin trouvé
 à quoi Henry employait le prix de sa trahison. On m'a
 toujours répondu qu'il y avait eu d'excellentes pistes,
 mais qu'elles s'étaient trouvées brusquement arrêtées, 3188
@@ -3536,7 +3536,7 @@ un informateur, et que cet informateur était Henry. IL
 est d'ailleurs probable qu'Esterhazy ait tenu le propos. À à
 C'est bien un tour de sa façon. Cela expliquerait pourquoi on disait, en 1894, dans certains milieux, que quel- ASS;
 
-. qu'un trahissait au deuxième bureau, et pourquoi le
+. [p. 114] qu'un trahissait au deuxième bureau, et pourquoi le
 nom d'Henry a été plusieurs fois mis en avant par des
 agents ayant leurs attaches en Allemagne. Ravary, le
 ; rapporteur du procès Esterhazy, m'a parié, en 1897, de
@@ -3561,7 +3561,7 @@ facile. (
 Le procès Henry-Reinach a pesé lourdement sur toute
 la dernière partie de l'Affaire. C'était comme un boulet
 
-que le parti dreyfusard trainait après lui, et dont la
+[p. 115] que le parti dreyfusard trainait après lui, et dont la
 gêne fut particulièrement sensible à l'occasion de
 l'amnistie.
 
@@ -3594,7 +3594,7 @@ paru. Chaque volume est fort de 600 à 700 pages, et
 cependant le troisième nous mène seulement jusqu'à la; à
 fin de juin 1898. C'est dire combien le récit est détaillé.
 
-Point d'incident qui ne soit l'objet d'une documentation
+[p. 116] Point d'incident qui ne soit l'objet d'une documentation
 toujours abondante, le plus souvent exacte.
 REA Il est malheureusement impossible, quand on lit ce
 livre, de n'être pas frappé par l'importance qu'y prend
@@ -3624,7 +3624,7 @@ GEORGES PICQUART
 
 lieutenant - colonel en réforme
 
-Cette lettre porte non seulement contre l'hypothèse
+[p. 117] Cette lettre porte non seulement contre l'hypothèse
 de M. Joseph Reinach, mais contre plusieurs hypothèses de Jaurès, puisque Jaurès, avec son éloquence
 l'hypothèse de M. Reinach. Cherchant dans la Petite 40%
 République, numéro daté du mardi 9 juin, des rensei-;
@@ -3642,7 +3642,7 @@ On trouve des billets à l'avance.: à La Petite République; LA
 au café de la Mairie, 115, rue Ordener; à l'Université Populaire, 3 et 5, rue Jules-Jouy, de 9 heures à 10 heures du soir.
 
 3 vingtième cahier de la quatrième série
-“ral Les anciens et les véritables dreyfusistes liront cette
+“ral [p. 118] Les anciens et les véritables dreyfusistes liront cette
 annonce avec beaucoup de tristesse; nous n'avons pas
 perdu la mémoire des réunions héroïques, des grands
 meetings vraiment révolutionnaires. Ils se tenaient dans
@@ -3671,7 +3671,7 @@ On peut se procurer des billets à l'avance:
 qui lui avaient été confiés, tient aujourd'hui à la disposition de ses amis quelques places de loges, une vingtaine de
 fauteuils, une avant-scène et un certain nombre de places
 
-Moyens de communication: +0
+[p. 119] Moyens de communication: +0
 Métropolitain: station d'Anvers; tramways: Étoile et te
 Les citoyens Battesti, Bellat, Bilanges, Boileau, Lauffennier, Welch, ainsi que tous les membres du bureau:45$
 du Comité, sont très instamment priés de se trouver au
@@ -3697,7 +3697,7 @@ Il y avait un mot des comptes rendus que nous devons conserver. Je ne sais plus 
 République ou dans un journal ami de Jaurès que le
 
 vingtième cahier de la quatrième série
-du ‘journaliste, ayant à faire son compte rendu, a com-
+du [p. 120] ‘journaliste, ayant à faire son compte rendu, a com-
 ; mencé par parler de ce coquet théâtre. Coquet est dur.
 Nous ne serons jamais aussi sévères pour Jaurès que
 ne sont féroces pour lui les journalistes amis.
@@ -3721,7 +3721,7 @@ si dangereux de s'embarquer sur les prétendus aveux ou
 à français. Soyons internationalistes.
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 
-Dans le seizième cahier de la troisième série j'ai
+[p. 121] Dans le seizième cahier de la troisième série j'ai
 lemandé à nos abonnés de vouloir bien souscrire deux
 “ents actions de cent francs à un emprunt que je nomnais emprunt des cahiers. Les versements pouvaient
 -“mmencer pour le 28 mai de l'année dernière.

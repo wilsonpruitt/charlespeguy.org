@@ -143,7 +143,7 @@ ne peut pas partager comme un pain la preuve de
 l'histoire. À
 Si je ne connais pas avec certitude un événement, il
 
-suit automatiquement que je ne puis pas même imaginer avec certitude une loi dont cet événement soit la
+[p. 12] suit automatiquement que je ne puis pas même imaginer avec certitude une loi dont cet événement soit la
 matière; si je crois que je connais avec certitude un
 événement, il ne suit pas automatiquement, il reste à
 prouver que je puisse imaginer même avec certitude
@@ -175,7 +175,7 @@ L'histoire a de l'incertitude et n'a point de certitude
 pour la sociologie.
 
 En ce qui concerne la certitude et l'incertitude, l'histoire est également indépendante de la sociologie; en ce
-qui concerne la certitude, la sociologie est encore indépendante de l'histoire; mais en ce qui concerne l'incertitude cette indépendance cesse de fonctionner: la
+qui concerne la certitude, la sociologie est encore indépendante de l'histoire; mais en ce qui concerne [p. 13] l'incertitude cette indépendance cesse de fonctionner: la
 sociologie devient dépendante de l'histoire.
 En ce qui concerne la certitude, la sociologie est
 indépendante de l'histoire en ce sens que la certitude
@@ -206,7 +206,7 @@ que l'histoire soit certaine pour que la sociologie soit
 certaine.
 Tout ce qui est gagné par l'histoire n'est gagné
 
-que pour l'histoire, et tout ce qui est perdu par l'histoire
+[p. 14] que pour l'histoire, et tout ce qui est perdu par l'histoire
 est perdu tout à la fois pour l'histoire et pour la
 Toute preuve de certitude administrée pour l'histoire
 n'est valable que pour l'histoire, et tout est à recommencer pour la sociologie superposée; toute preuve
@@ -232,7 +232,7 @@ plus graves que de s''imaginer qu'en général on à
 recevra des historiens beauéoup de secours dans cette
 recherche.
 
-J'entends des historiens qualifiés ou professionnels.
+[p. 15] J'entends des historiens qualifiés ou professionnels.
 Et c'est peut-être parce que Taine et Renan n'étaient
 pas autant qu'on le croit, autant qu'eux-mêmes le À
 « croyaient, aussi proprement, aussi purement, aussi
@@ -257,7 +257,7 @@ Ltd Ceux qui appartiennent à l'enseignement primaire sont
 
 à officiellement chargés, sous le gouvernement des prépeuple une histoire gratuite, laïque et obligatoire; sous
 
-- le gouvernement de la République ils sont tenus d'enseigner au peuple une histoire de défense républicaïine; sous un gouvernement réactionnaire ils seraient
+- le gouvernement de la République ils sont tenus d'enseigner au peuple une histoire de défense [p. 16] républicaïine; sous un gouvernement réactionnaire ils seraient
 contraints, plus brutalement encore, d'enseigner au
 peuple une histoire de défense réactionnaire. Et quand
 même ils auraient la liberté politique et sociale d'enseigner une histoire simplement historique, il n'est point
@@ -283,7 +283,7 @@ c'est-à-dire d'hommes qui recherchent passionnément la
 vérité des événements passés, particulièrement des
 événements humains, et qui le plus ordinairement la!
 
-trouvent, dans la mesure où nous verrons qu'il est possible de la trouver.
+[p. 17] trouvent, dans la mesure où nous verrons qu'il est possible de la trouver.
 Quand un jeune homme ou quand un homme de
 quelque maturité dispute, arrache aux fatigues et aux
 tares professionnelles un temps, un esprit qu'ensuite il
@@ -308,7 +308,7 @@ pour accéder à la connaissance du passé. Je dis
 maigres pour que l'on ne puisse même pas me soupçonner de penser à notre bon camarade M. Thomas.
 Qui est, à ce que l'on m'assure, un agrégé d'histoire.
 
-C'est pourtant cette ignorance qui paraît le plus Fee
+[p. 18] C'est pourtant cette ignorance qui paraît le plus Fee
 communément requise par le gouvernement de l'État Era,
 pour le choix des fonctionnaires qu'il nomme et
 qu'il prépose à l'enseignement d'État d'une histoire
@@ -337,7 +337,7 @@ science un peu moins cinéraires, c'est au personnel actuel
 de l'enseignement secondaire qu'il faudra les demander.
 Ce n'est point en multipliant les internats, les instituts,
 
-eur les vases clos qu'on les obtiendra jamais:
+[p. 19] eur les vases clos qu'on les obtiendra jamais:
 ne c'est en donnant honnêtement les moyens de vivre en
 travaillant à ceux qui se sont mis dans les conditions a
 dela vie. Un État qui scrait vraiment soucieux de régé-;
@@ -369,7 +369,7 @@ RE.. pas sûrs de toujours nous retrouver, je tiens à déclarer
 combien de renseignements et d'enseignements, quel
 secours j'ai reçu de cet admirable personnel, générale- +58
 
-ment sous forme de confidences, quelquefois de confessions, rarement ou jamais sous forme de déclarations -
+[p. 20] ment sous forme de confidences, quelquefois de confessions, rarement ou jamais sous forme de déclarations -
 écrites, car ils ont femme et enfants.
 
 Ceux-là, quand ils font de l'histoire, savent ce que
@@ -399,7 +399,7 @@ ne serait rien; c'est la probité au contraire qui est
 centrale; un homme qui a de la probité, manquant
 d'instruments, a beaucoup plus de chances d'avoir accès
 
-à quelque vérité qu'un homme qui n'a que des instru- )
+[p. 21] à quelque vérité qu'un homme qui n'a que des instru- )
 ments, manquant de probité.
 De très grandes découvertes scientifiques, les plus
 grandes peut-être, au moins jusqu'ici, ont été faites
@@ -424,7 +424,7 @@ d'un fonctionnaire, qui a quelque sens de la réalité. Et
 les professeurs. Pensez donc: s'ils allaient enseigner
 quelque atome de réalité, transmettre quelque atome
 
-de sens de la réalité. A leurs élèves. Il n'y aurait plus
+[p. 22] de sens de la réalité. A leurs élèves. Il n'y aurait plus
 de gouvernement. Il sent bien qu'il y a là un ennemi, et
 l'ennemi le plus redoutable. Toute bureaucratie, rasse, à
 
@@ -456,7 +456,7 @@ des joints hermétiques, une succession de bourses communales, départementales,
 et d'écoles, jusqu'aux tièdes sinécures des secrétariats
 et des bibliothèques, les conduisent, les font arriver
 
-jusqu'à l'enseignement de l'histoire universelle sans
+[p. 23] jusqu'à l'enseignement de l'histoire universelle sans
 … jamais avoir éprouvé les courants d'air de la vie. nn.
 :te Ce sont enfin des filiformes.
 Nous obtiendrons au contraire un secours paternel et:
@@ -489,7 +489,7 @@ quand au courant de ces études, et assez près de leur
 
 Situation faite, entre autres parties du monde, à l'his- à
 
-toire et à la sociologie dans l'État moderne. Et c'est
+[p. 24] toire et à la sociologie dans l'État moderne. Et c'est
 alors que nous retrouverons les filiformes. Et nous verrons un peu en détail comme ïls sont parfaitement
 organisés en un parti de gouvernement. En un parti
 politique de gouvernement.
@@ -517,7 +517,7 @@ débrouille de même l'horrible chaos des deux empires,
 le Babylonien et l'Assyrien; il connaît à fond les
 Égyptiens et leurs dynasties. Il n'a jamais Versailles;
 
-il en compte les degrés; il sait combien d'architectes
+[p. 25] il en compte les degrés; il sait combien d'architectes
 ; ont présidé à cet ouvrage; il sait le nom des architectes. Dirai-je qu'il croit Henri IV (Henri le Grand) fils
 de Henri III? Il néglige du moins de rien connaître aux;
 maisons de France, d'Autriche et de Bavière: quelles
@@ -547,7 +547,7 @@ lautre; et il ajoute qu'il y a des auteurs graves qui
 à Hermag'oras n'est point seulement un maniaque, et il
 ù n'est point seulement ce qui est beaucoup plus, un
 
-caractère de la Bruyère; cest un don des grands
+[p. 26] caractère de la Bruyère; cest un don des grands
 
 siècles, et des siècles sérieux, et notamment ce fat un à
 
@@ -599,7 +599,7 @@ l'histoire moderne était d'épuiser le détail infini de
 
 l'événement proposé. A ce résultat nous avait conduits
 
-ne analyse un peu poussée de cette méthode si singu- Del
+[p. 27] ne analyse un peu poussée de cette méthode si singu- Del
 1604 lière des inépuisables circumnavigations de Taine. A ce
 résultat nous avaient conduits beaucoup moins les
 procédés que certains aveux de Renan.
@@ -626,7 +626,7 @@ presque impudiques. À défaut du don des larmes, il nd:
 +4 he: garda profondément, sous toutes les apparences, à tra-
 14 _vers tant d'insincérités, on oserait presque dire à travers +. » toutes les insincérités, sous toutes les mondanités, il
 
-garda éternellement ce don originel et métaphysique de
+[p. 28] garda éternellement ce don originel et métaphysique de
 tristesse; une longue expérience, une expérience personnelle de la vie religieuse l'avait introduit irrévocablement
 à la méditation métaphysique; un souci perpétuel de
 n'être pas ridicule, même auprès de soi-même, et pour
@@ -651,7 +651,7 @@ d'Euclide et sur les autres postulats et définitions
 mathématiques ne ferait peut-être pas avancer beaucoup
 les mathématiques elles-mêmes, les sciences mathématiques. Et peut-être en outre et en face, pourse rattraper, À
 
-ne ferait-il pas avancer beaucoup la métaphysique non
+[p. 29] ne ferait-il pas avancer beaucoup la métaphysique non
 plus, s'il n'était point métaphysicien bien doué, s'il
 n'était pas né philosophe. Un historien qui resterait A
 . fixé sur une méditation de la situation faite à l'histoire
@@ -711,7 +711,7 @@ stallent ensemble, au même point, comme une amicale à
 compagnie. C'est presque ce que nous modernes nommons une coopérative, moins les disputes. Mais apparente association: tout aussitôt après, aux premiers à
 mots de conversation, la scission éternelle intervient;
 
-ins lantanée; artistes et savants, toujours ensemble,:
+[p. 31] ins lantanée; artistes et savants, toujours ensemble,:
 descendent la facilité du fleuve; et leur tournant le dos,
 les solitaires philosophes entreprennent de remonter.
 Peu d'hommes, et ceux-là devons-nous les nommer
@@ -742,7 +742,7 @@ un peintre essentiel comme Rembrandt, un musicien
 à essentiel comme Beethoven, un tragique essentiel comme
 Corneille, un penseur essentiel comme Pascal, et je m'ar- RE:
 
-rête à ces quelques exemples pour ne point avoir à citer
+[p. 32] rête à ces quelques exemples pour ne point avoir à citer
 un trop grand nombre de nos Français, le jour que lon
 voudra bien se demander un peu profondément ce qui:
 fait ces œuvres essentielles, les pèlerins d'Emmaüs, la
@@ -773,7 +773,7 @@ ceux que ferait à Beethoven quelqu'un qui ne serait
 pas musicien, à Rembrandt quelqu'un qui ne serait pas
 peintre.
 
-C'est-à-dire, ainsi que nous le démontrerons, quelqu'un
+[p. 33] C'est-à-dire, ainsi que nous le démontrerons, quelqu'un
 dont il n'y a plus, absolument pas à s'occuper.
 Pour un homme comme Michelet ce point de distraction, qui existe et qui est capital pour tous les autres
 hommes, n'existe pas.
@@ -803,7 +803,7 @@ Nous savons par l'histoire des sciences, des arts et
 de la philosophie, surtout en ce que la troisième a eu
 de connexe aux deux premières, ou plutôt nous savons
 
-par l'histoire des savants, des artistes et des philosophes, #2
+[p. 34] par l'histoire des savants, des artistes et des philosophes, #2
 surtout en ce que la troisième a eu de connexe A
 aux deux premières, que les savants et que les artistes il
 professionnels qui ont voulu se mêler de métaphysique
@@ -830,7 +830,7 @@ a entre elles et l'intelligence une antipathie, profonde, à
 une invincible contrariété intérieure. Tous les gens
 intelligents que nous connaissons, et cette engeance
 
-à pullule à Paris en France, haïssent mortellement le
+[p. 35] à pullule à Paris en France, haïssent mortellement le
 génie et les œuvres du génie. C'est même le seul sentiment sincère qu'on leur connaisse. “40
 Tout autre est la situation d'un Renan, et c'est une
 . situation presque véritablement unique. D'une part en
@@ -856,7 +856,7 @@ libre qui fait une marque des génies. À «
 - cieux dans nos recherches. Un Michelet n'est pas ane
 ni commode pour des petites gens comme nous. De
 
-vient sa grande impopularité actuelle, surtout auprès
+[p. 36] vient sa grande impopularité actuelle, surtout auprès
 de nos historiens. Mais un Renan, justement par ce qu'il
 a de discontinué, de décontenancé, de désarticulé, nous
 sera particulièrement utile dans nos recherches. Il
@@ -890,7 +890,7 @@ monde. Un Michelet au contraire n'est jamais discernable comme historien de ce q
 ni comme philosophe de ce qu'il est comme historien.
 On ne peut jamais le prendre sur le fait. Il n'est jamais
 
-coupable. Il n'est jamais saisissable comme l'un ou
+[p. 37] coupable. Il n'est jamais saisissable comme l'un ou
 4 comme l'autre. Son œuvre, en ce sens, défie toute
 analyse et se présente indissoluble.
 à C'est pour cela qu'un homme comme Renan nous « à
@@ -917,7 +917,7 @@ carne mea. Témoignage d'avant la vie, pour être publié -
 après sa mort, publié à l'achèvement de sa vie, parce
 que la vie se faisait longue, parce que la mort tardait à
 
-venir, parce que l'éternité reniée se faisait attendre. Ou à
+[p. 38] venir, parce que l'éternité reniée se faisait attendre. Ou à
 plutôt témoignage entre deux vies, testament après
 ; l'achèvement, après un premier achèvement, qu'il
 pouvait croire définitif, de la vie sacerdotale et relile commencement de la deuxième carrière, avant
@@ -939,7 +939,7 @@ tout ce à quoy il faut auoir de l'attention. C'eft ce
 qui ma fait retirer aux champs; (Adam-Tannery,
 d''Egmond du Hoef) Observandum, non adeo incumbendum esse meditationibus, nec rebus metaphysicis, nec
 
-tant, nam ipse satis alte eas exorsus est. Sed sufficere
+[p. 39] tant, nam ipse satis alte eas exorsus est. Sed sufficere
 É et sensibilibus, et faciunt eam ineptam illas conside- «
 autem satis est persecutus res metaphysicas Meprra-
 TIONIBUS contra Scepticos, etc., et adstruxit earum
@@ -977,7 +977,7 @@ genre, dans leur classe, à leur place, dans leur forma-
 ; sibles, et le rendent inapte à considérer celles-là (les A
 choses physiques et sensibles), ce que (considération
 
-que) il faut pourtant souhaiter (choisir) au plus haut "4
+[p. 40] que) il faut pourtant souhaiter (choisir) au plus haut "4
 point que les hommes fissent, parce que [de] l'utilité «
 pour la vie en redonderait. Mais lui-méme a poursuivi
 1 assez les choses métaphysiques dans [ses] Méprramions
@@ -1003,7 +1003,7 @@ hommes, ce qui domine aujourd'hui, c'est, à beaucoup
 près, ce que nous nommons ici la métaphysique, et
 c'est vraiment ce qui en reste. Ainsi Renan. Son histoire
 
-4 ni passera, elle est déjà passée pour sa plus grande part.
+4 ni [p. 41] passera, elle est déjà passée pour sa plus grande part.
 Mais ses préoccupations ne passeront point. Que lisonsnous de lui aujourd'hui, sinon, aux deux extrémités de
 É sa vie, les ouvrages où il nous laisse quelque peu voir,
 très peu, de son arrière-pensée métaphysique. Nous ne
@@ -1032,7 +1032,7 @@ et poèmes ou drames philosophiques, certitudes, proba- a
 réellement, qu'est la pensée. Au moins ce qu'il veut à
 bien nous en laisser voir. (1
 
-- Des papiers de Renan récemment publiés dans un
+[p. 42] - Des papiers de Renan récemment publiés dans un
 certain nombre de revues et en librairie, lettres ou
 
 notes, il semble bien résulter que le livre publié dans
@@ -1077,7 +1077,7 @@ comme par hasard, fussent embarrassants, pour lui.
 Cela aussi est éminemment moderne. Et comme il À
 annonçait les modernes et les préparait, du même geste
 
-il nous les représentait, du même geste il devenait, il 4 )
+[p. 43] il nous les représentait, du même geste il devenait, il 4 )
 se faisait un de leurs plus éminents, peut-être leur plus
 éminent représentant. Chez les classiques jamais un
 livre de feinte et de duplicité n'eût été le livre d'un
@@ -1106,7 +1106,7 @@ plus. C'est un immense et perpétuel détournement d'en- 114 À
 ! thousiasme, disons le mot, un véritable abus de
 confiance, et il y aurait même dans le langage des tribunaux correctionnels un mot technique, le nom d'une ne
 
-sorte particulière de vol, qui désignerait mieux, et qui. À
+[p. 44] sorte particulière de vol, qui désignerait mieux, et qui. À
 suffirait à désigner ce genre d'opération. ILestincroyable
 déjà qu'un intellectuel ait pu, aussi constamment,
 déployer, comme on dit, tant d'astuce. On dirait d'un la
@@ -1138,7 +1138,7 @@ monde de feinte. Ce monde vieillard. Ou plutôt ce monde b:.
 vieillot. Cela est contre nature, presque hors nature, et
 ..
 
-vraiment monstrueux. Il fallait aussi qu'il eût gardé,
+[p. 45] vraiment monstrueux. Il fallait aussi qu'il eût gardé,
 1 aggravé la prudence ecclésiastique. Et enfin il y allait
 du caractère même de cet homme: ici apparaît déjà,
 ici apparaît dans sa manifestation peut-être la plus
@@ -1168,7 +1168,7 @@ Donc il n'était plus jeune. Et ce n'est pas en vain qu'il
 avait quitté la communion des fidèles pour l'agrégation
 de philosophie.
 
-Je me rangerais volontiers à cette explication, à cette.
+[p. 46] Je me rangerais volontiers à cette explication, à cette.
 leçon, à cette version, à cette sorte de défense et de
 plaidoyer. Un homme ne fait pas, dans sa même vie,
 deux conversions contraires. Surtout il ne les fait pas à
@@ -1197,7 +1197,7 @@ premiers, aient eu le deuxième courage de sacrifier
 aussi délibérément leurs deuxièmes intérêts, leurs
 deuxièmes amitiés. Malheur à l'homme seul, et ce
 
-qu'ils redoutent le plus dans la création, c'est la soli- pe.
+[p. 47] qu'ils redoutent le plus dans la création, c'est la soli- pe.
 54 tude. Ils veulent bien, pour la vérité, se brouiller avec Des,
 une moitié du monde. D'autant qu'en se brouillant
 ainsi avec une moitié du monde, non sans un peu de
@@ -1228,7 +1228,7 @@ nous citerons souvent sans doute, qui pour celle-ci en
 le chemin de nos recherches, fit semblant de départager les anciens partis et les départagea réellement,:
 - maïs ne les départagea, réellement, que pour instituer;
 
-des partis nouveaux; et non pas, comme on lPavait
+[p. 48] des partis nouveaux; et non pas, comme on lPavait
 
 espéré, comme on nous l'avait dit, et formellement promis, une humanité nouvelle. En sorte que l'humanité se
 trouva sensiblement aussi peu avancée après qu'avant
@@ -1264,7 +1264,7 @@ mais particulièrement quand c'est le leur, et qu'il ne
 s'agit plus que de gouverner tout le monde. Or pour
 exercer le gouvernement, dans nos sociétés démocratiques, et même dans les autres, il vaut mieux,
 
-en principe, être du côté où il y a beaucoup de
+[p. 49] en principe, être du côté où il y a beaucoup de
 monde.
 
 Tel fut le mécanisme, schématisé, de cette immortelle;
@@ -1298,7 +1298,7 @@ deuxième rupture: il n'y en a pour ainsi dire plus.
 Cumuler les ennemis inexpiables que l'on s'est faits
 par la première opération avec les contraires ennemis
 
-infiniment plus inexpiables que l'on se ferait par la
+[p. 50] infiniment plus inexpiables que l'on se ferait par la
 deuxième opération: qui oserait? Ajouter à des ennemis
 d'un premier bord autant et bientôt peut-être plus.
 d'ennemis du bord opposé; infiniment plus acharnés,
@@ -1328,7 +1328,7 @@ Je dis ennemis infiniment pius ennemis, parce que si
 les hommes ne nous pardonnent pas de leur fausser
 compagnie après tout un long temps de compagnonnage,
 
-ù. après tout un commencement de vie passé ensemble,
+ù. [p. 51] après tout un commencement de vie passé ensemble,
 ils pardonnent encore infiniment moins quand après
 tout cela, et après avoir ensemble rompu, après leur:
 avoir tenu compagnie dans la rupture, on leur fausse à
@@ -1358,7 +1358,7 @@ prunt. Voyez quelle était leur situation. Ils avaient à
 à rompu, d'avec la puissance. Ils avaient fait une révolution: À leur corps défendant, sans doute, mais enfin ils:
 avaient fait une révolution. Ils étaient sortis. Non sans
 
-une inquiétude, secrète, parce qu'il est doux d'être du
+[p. 52] une inquiétude, secrète, parce qu'il est doux d'être du
 côté du pouvoir, de la conservation, de la tradition. Ils
 se hâtaient donc de consolider tout cela. De se refaire
 une vie, de faire une fin. Ils se formaient hâtivement en
@@ -1389,7 +1389,7 @@ acharnés à la défendre. lis se conforment ainsi au
 grand principe de la conservation. Ils ont à la fois tous
 les avantages de la solidité, politique et sociale, et
 
-ensemble toutes les incommutables joies du vieil
+[p. 53] ensemble toutes les incommutables joies du vieil
 orgueil. Ils ont été des héros, peut-être authentiques, —
 une fois dans leur vie. Mais ils ne savaient pas ce que
 c'était, la première fois, quand ils ont entrepris d'être
@@ -1421,7 +1421,7 @@ non pas une opération comme il faut. Ces sortes de
 gens feraient croire qu'une telle opération était une
 
 Charles Péguy de
-opération de petites gens, petite elle-même, une opération vulgaire, populaire, une opération révolution=
+[p. 54] opération de petites gens, petite elle-même, une opération vulgaire, populaire, une opération révolution=
 naire enfin, et non point de ces révolutions qui se
 confirment, et qui se marient dans le grand monde.
 Ils éveillent, ils réveillent vraiment de fâcheux souvenirs. Ils vous délégitiment, d'un geste, d'un rappel, une
@@ -1453,7 +1453,7 @@ du danger, le premier degré du courage est aussi d'être
 une fois apostat. On sait que l'on s'aitire ainsi des
 haïnes propres, et comme des haïines d'élection. Mais
 
-on n'a peut-être jamais noté combien la deuxième
+[p. 55] on n'a peut-être jamais noté combien la deuxième
 . apostasie est infiniment plus dangereuse, combien elle 1 "4
 demande un courage infiniment plus rare, combien par
 suite elle est elle-même infiniment plus rare, au point À
@@ -1484,7 +1484,7 @@ Cette perpétuelle infidélité est d'autant plus difficile à À
 tenir, — j'entends cette expression au sens où l'on dit:
 . tenir sa foi, — que les puissances modernes ont des
 
-sanctions implacables. Généralement toutes. Mais particulièrement les puissances modernes intellectuelles,
+[p. 56] sanctions implacables. Généralement toutes. Mais particulièrement les puissances modernes intellectuelles,
 devenues politiques, ont des sanctions plus implacables
 encore, et plus redoutées, que les puissances politiques
 propres. Elles ont mis, elles gardent à leur service tous
@@ -1511,7 +1511,7 @@ ennemis de prédilection. Aïnsi s'organisent dans le
 è œuvre, autour d'une vie, autour d'une action, un de ces
 parfaits silences qui pour cette sorte sont plus mortels
 que la mort même.
-Et il y a encore l'immense tourbe, la foule innumérable, l'incalculable plèbe de tous ceux qui ne seront À
+Et il y a encore l'immense tourbe, la foule [p. 57] innumérable, l'incalculable plèbe de tous ceux qui ne seront À
 2 jamais ni amis ni ennemis, des morts indiflérents. Et il y
 avait aussi ceux qui étaient ennemis d'avant, d'avance, We:
 avant tout commencement de vie, avant toute explica-:&s
@@ -1539,7 +1539,7 @@ au moins un combat, une bataille, la guerre, le débat,
 tout plutôt qu'un de ces silences comme le monde
 moderne seul a su en organiser autour des œuvres et pe.
 … des hommes qui auraient seulement l'air de faire sem-
-.… blant d'être capables d'être suspects de vouloir seulement commencer à marcher contre les superstitions
+.… blant d'être capables d'être suspects de vouloir [p. 58] seulement commencer à marcher contre les superstitions
 modernes.
 Les haiïines intellectuelles modernes ont adopté, ont
 emprunté tout l'arsenal des haïnes politiques anciennes À
@@ -1567,7 +1567,7 @@ saient beaucoup plus écrasantes. Mais en réalité elles
 étaient moins hermétiques. Justement par ce qu'elles
 avaient de pugilaire, elles n'atteignaient pas uniformé- »
 
-. ment tout, et si elles retombaient lourdement quelques
+. [p. 59] ment tout, et si elles retombaient lourdement quelques
 
 “4 parts, elles laissaient beaucoup plus passer. Il y avait Ce
 une anarchie dans tout et une ignorance qui se retrouvait dans la sanction. Elles laissaient beaucoup plus
@@ -1595,7 +1595,7 @@ tagneux, les premiers profils, et ces dents, ces découpures, ces profilements b
 
 voyageur en marche, à l'homme de la plaine, les LS)
 ET à AUS
-4 mobiles montagnes; ainsi ont commencé -de se dessiner les premiers tracés de l'énorme question, du
+4 mobiles montagnes; ainsi ont commencé -de se [p. 60] dessiner les premiers tracés de l'énorme question, du
 système, comme disent nos géographes, du problème "3)
 . puissant et statutaire qui fera comme le réduit central
 de ces études. De
@@ -1620,7 +1620,7 @@ cahier que nous avons fait de l'inauguration du monument de Renan à Tréguier, 
 Cette question particulière et le problème général
 ï qu'elle introduit et représente a été de toutes paris si
 
-complètement résolu qu'il a été pour ainsi dire presque
+[p. 61] complètement résolu qu'il a été pour ainsi dire presque
 trop complètement résolu. La solution a été tellement De.
 parfaite qu'enfin elle est trop parfaite.
 ; Et surtout qu'elle a pour ainsi dire tué le problème. (1
@@ -1648,7 +1648,7 @@ eur vie dans des diflicultés infiniment plus difliciles,
 ARE des impossibilités infiniment plus impossibles,
 de des conirariétés infiniment plus contraires, enfin à
 
-dans des métaphysiques infiniment plus grossières, qui
+[p. 62] dans des métaphysiques infiniment plus grossières, qui
 sont proprement les difficultés, les impossibilités, les
 contrariétés, les métaphysiques de l'histoire et de la
 sociologie dans cet âge moderne.
@@ -1681,7 +1681,7 @@ Il n'y aurait plus pour nous aucun problème. La
 situation, la déjà ancienne et classique situation
 d'homme qui a quitté l'Église, qui a perdu le sentiment ‘ai
 
-religieux, qui a quitté le christianisme, qui particulièrement a quitté le catholicisme, qui de sa personne à
+[p. 63] religieux, qui a quitté le christianisme, qui particulièrement a quitté le catholicisme, qui de sa personne à
 : quitté l'état ecclésiastique est aujourd'hui si parfaitement connue, d'une connaissance si claire et si intellectuelle, nous l'avons connue par tant de personnes
 compétentes qui nous l'ont si complaisamment énumérée
 que nous ne pouvons plus, aujourd'hui, nous y intéresser. C'est une situation reçue, étabhie, acquise, usuelle,

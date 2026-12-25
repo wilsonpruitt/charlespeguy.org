@@ -9,7 +9,7 @@ wordCount: 207
 sourceProvenance: "Archive.org s1cahiersdelaquinz1pg leaf 29 (printed p.23), vision re-OCR (Opus 4.8) 2026-06-20 — replaces prior OCR that conflated this one-page note with Le Triomphe text (stored 3,195w)"
 ---
 
-Paris, lundi 25 décembre 1899,
+[p. 23] Paris, lundi 25 décembre 1899,
 
 Mon cher ami,
 

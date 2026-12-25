@@ -134,7 +134,7 @@ arrondissement.
 hommage d'amitié à la mémoire de Gustave Canton WWW
 Bernus et Péguy
 
-14. Note du gérant. — De ce petit index résulte que
+14. [p. 226] Note du gérant. — De ce petit index résulte que
 le présent travail de Bernus paraît en trois cahiers. Fe.
 Fi Comme on a pu le voir dans le deuxième et comme on
 11508 peut le voir ici dans le troisième de ces cahiers, ces trois
@@ -151,7 +151,7 @@ d'autres séries, mettront cet historique au point, à
 qui mesure que se développerdnt les événements qui en
 110 forment la matière. — Charles Péguy LE COM
 
-. Venons-en maintenant au centre du combat, c'est-à- ni
+. [p. 227] Venons-en maintenant au centre du combat, c'est-à- ni
 dire à l'attaque et à la défense de la langue polonaise.
 Cest là, les deux partis en sont parfaitement conscients,
 qu'est le point vital. Les Allemands veulent germaniser
@@ -172,7 +172,7 @@ l'allemand. Et comme il s'agit en définitive d'arracher
 4 tue sa personnalité, comme une pareille opération est
 
 4 ‘Adi de la résistance du peuple polonais
-! laide, odieusement brutale, vraiment révoltante, on:
+! [p. 228] laide, odieusement brutale, vraiment révoltante, on:
 1 n'ose l'avouer. Voilà pourquoi le gouvernement déclare
 sans cesse qu'il n'a aucunement l'intention d'empêcher
 les Polonais de parler leur idiome chez eux, comme
@@ -220,7 +220,7 @@ D. c'est la langue polonaise.
 ; Actuellement Delbrück est seul à défendre un point
 : de vue qui nous paraît quelque peu illogique. A son:
 
-avis, il y a un avantage énorme à posséder les deux
+[p. 229] avis, il y a un avantage énorme à posséder les deux
 langues, et comme ce sont surtout les classes cultivées
 ï polonaises qui sont bilingues, il serait utile de leur
 enlever ce privilège. Loin de forcer les allogènes à
@@ -253,7 +253,7 @@ de la résistance du peuple polonais
 
 tel
 
-devrait toujours penser: Maintenant une petite partie
+[p. 230] devrait toujours penser: Maintenant une petite partie
 se de moi-même, c'est-à-dire une petite partie de l'Alle-
 à magne, est conquise par les Polonais. » (1)
 C'est d'une logique à la Bismarck, mais d'une morale
@@ -282,7 +282,7 @@ les journaux de la région. Il est vrai qu'ils s'exposent
 
 1 ï a alors à faire publier leurs noms par l'Ostmarkenverein
 
-10 et à perdre la clientèle des germanisateurs de stricte
+10 [p. 231] et à perdre la clientèle des germanisateurs de stricte
 observance. Comme les Polonais de leur côté sont très
 À sévères pour ceux d'entre eux qui font des concessions
 sur le terrain linguistique, on peut facilement s'imaginer
@@ -330,7 +330,7 @@ ne parlent qu'un mauvais français?
 
 (2) Voyez Temps, 22 juin 1904, rubrique « Alsace-Lorraine ».
 
-privées sous la surveillance de l'État; (1) or celui-ci "As
+[p. 232] privées sous la surveillance de l'État; (1) or celui-ci "As
 s'arrange pour ne pas les tolérer dans les provinces de
 Les professeurs libres ont du reste besoin d'une auto-
 ï risation gouvernementale, qui doit être renouvelée
@@ -364,7 +364,7 @@ l'AS Die preussische Volksschule: Gesetze und Verordnungen. Stuttgart
 
 ON 6) Id., pages 188 et suivantes.
 
-dire qu'aucun membre d'une congrégation religieusene
+[p. 233] dire qu'aucun membre d'une congrégation religieusene
 peut enseigner dans une école publique. (1)
 . Par la loi du 15 juillet 1886, le gouvernement tient les VAR
 instituteurs dans sa main. Il a seul le droit de nomina- "0
@@ -393,7 +393,7 @@ se contenter de maîtres polonais, parce qu'on ne trouve Au
 Décret du 6 octobre 1873. Voyez E. von Bremen: Ouvrage LATE
 : cité, pages 369 et suivantes. 4 à
 
-pas assez d'instituteurs allemands pour les remplacer; …
+[p. 234] pas assez d'instituteurs allemands pour les remplacer; …
 car il ne faut pas oublier que la plupart des écoles sont
 confessionnelles et que pour les écoles catholiques il
 il faut des maîtres catholiques. Il y a pénurie d'instituteurs, }.
@@ -432,7 +432,7 @@ Du tobre 1905, le comité de l'Ostmarkenverein demande que ce traitement de fave
 1100 Silésie et de la Warmie. Voyez Ostmark, 11, page
 (as é (3) Voyez le récit d'un ancien instituteur: Ostmark, II,
 
-en allemand dans toutes les écoles. Il n'y a d'exception
+[p. 235] en allemand dans toutes les écoles. Il n'y a d'exception
 que pour l'enseignement religieux, qui peut être donné
 en polonais dans les basses classes. (1) Le décret du 1e
 16 mars 1894 autorise cependant, dans les écoles de le
@@ -461,7 +461,7 @@ consacrées au polonais. En 1900, il n'y en a plus du tout. Voyez
 de Posen, dans lOrendownik du 2 mars 1901.
 
 de la résistance du peuple polonais
-ments de Wreschen, dont nous aurons à parler plus “1
+[p. 236] ments de Wreschen, dont nous aurons à parler plus “1
 nn: loin, n'ont pas eu d'autre cause que cette brutale sub-
 "1 stitution de l'allemand au polonais pour l'enseignement
 du catéchisme.
@@ -487,7 +487,7 @@ inventer un système de roulement entre les différentes classes; parfois l'une 
 à 4) dor, jusqu'à ce qu'une salle soit libre. ILsarrive que des
 : lehrer oberschlesischen Industriebezirk, dans la Schlesische Schulzeitung des 18 février, 25 février et 3 mars 1904.: À
 
-enfants sont refusés et ajournés à un an, faute de place.
+[p. 237] enfants sont refusés et ajournés à un an, faute de place.
 Et pourtant les classes sont bourrées, si bien que l'insti-
 ; tuteur ne sait plus où donner de la tête. Dans le cercle
 d'inspection de Kônigshütte, qui est un des plus favorisés, il y a une moyenne de 70 élèves par maître; à LPRE
@@ -519,7 +519,7 @@ cent élèves, il y en a vingt-cinq à trente qui ne parlent
 que polonais et pour le moins autant qui ne parlent l'al- Ni
 lemand que très mal. Des familles, le maître n'a à
 
-14 attendre aucune aide. Elles excitent au contraire les
+14 [p. 238] attendre aucune aide. Elles excitent au contraire les
 enfants contre lui, car il est le germanisateur, l'étranger dont on se méfie. Il est surchargé: il a trente-deux
 ne, heures de classe par semaine.
 EN À Pour peu qu'il tombe malade, toute l'école se trouve
@@ -550,7 +550,7 @@ le cas, car les instituteurs silésiens se sont solidarisés
 1 avec leur collègue et ont déclaré que sa description
 4 n'est en rien exagérée.
 
-Dans les autres provinces polonaises, la situation est
+[p. 239] Dans les autres provinces polonaises, la situation est
 la même. Partout on se plaint du trop grand nombre LA
 d'élèves et du trop petit nombre des maitres.!
 En Posnanie, il y a en moyenne 90 enfants pour un
@@ -582,7 +582,7 @@ Occidentale, 1.019 en Prusse Orientale et 4.893 en Posnanie. Voyez
 (4) De 1871 à 1891, le nombre des écoles primaires a passé::
 
 de la résistance du peuple polonais:
-4 en croyons les statistiques scolaires. Voici les chiffres
+4 [p. 240] en croyons les statistiques scolaires. Voici les chiffres
 fournis par la statistique officielle pour 1886 et 1891. (x)
 Parmi les élèves des écoles primaires parlaient:
 
@@ -608,7 +608,7 @@ par Vallentin: Ouvrage cité, pages 6-7.
 te (3) Voyez Vallentin: Ouvrage cité, page 76, d'après l'Annuaire
 statistique de l'empire allemand, année 1890.
 
-É Mais la germanisation par l'école a un côté plus ne
+É [p. 241] Mais la germanisation par l'école a un côté plus ne
 sombre encore et plus triste. Pour mater les enfants
 
 polonais, les instituteurs usent et abusent des châtiments corporels, cette honte de la pédagogie alle- #0 À
@@ -647,7 +647,7 @@ plément de la Schlesische Schulzeitung du 18 février 1904.
 le 13 janvier 1902 Voyez aussi le point de vue allemand dans 1 en
 assow: Ouvrage cité, pages 184 et suivantes.
 
-4 refusèrent d'emporter chez eux leurs catéchismes allede mands, en donnant comme motif que leurs parents et
+4 [p. 242] refusèrent d'emporter chez eux leurs catéchismes allede mands, en donnant comme motif que leurs parents et
 
 À le vicaire Laskowski le leur avaient défendu. Puis, les
 
@@ -703,7 +703,7 @@ Posen, châtie un élève polonais de telle sorte, que celui-ci est
 
 forcé de garder la chambre pendant huit jours. Voyez Ostmark,
 
-Le résultat de cette méthode barbare, c'est l'hostilité
+[p. 243] Le résultat de cette méthode barbare, c'est l'hostilité
 déclarée entre le maître allemand et ses élèves. L'instituteur de Granowo, qui à blessé un enfant en le
 
 châtiant, est acquitté; mais la population casse les l'NU
@@ -744,7 +744,7 @@ me réjouis d'être Allemande! » s'écria: « Je me réjouis de ne pas: (NES
 È teur, qui faisait chanter « Ich bin ein Preusse « Je ne suis pas 11.110
 Prussienne, je suis Polonaise. » Son père fut déplacé.
 
-En ler et de Herder, n'hésitent pas à violer l'âme des
+[p. 244] En ler et de Herder, n'hésitent pas à violer l'âme des
 enfants. D'aussi monstrueuses inconséquences sont la à
 rançon ordinaire de l'injustice.
 Peut-être qu'un jour les Allemands se réveilleront; ils
@@ -774,7 +774,7 @@ sur les mêmes bancs que les polonais, paraissent dangeF reuses aux germanisateu
 des boucs.
 (2) Voyez E. von Bremen: Ouvrage cité, pages 31-32 et page 640.!
 
-On propose aussi de prolonger pour les enfants polo- A ni a
+[p. 245] On propose aussi de prolonger pour les enfants polo- A ni a
 nais d'une année ou deux le temps à passer à l'école
 primaire.
 On recommande en outre de généraliser les écoles
@@ -790,7 +790,7 @@ L'obligation pour les jeunes ouvriers industriels de fréquenter
 ans existe en Wurtemberg, en Saxe et dans le grand-duché de
 Bade, mais non en Prusse. et
 
-Si l'école doit être le moyen principal pour favoriser
+[p. 246] Si l'école doit être le moyen principal pour favoriser
 1 l'expansion de l'allemand, il va sans dire que bien
 d'autres mesures sont destinées à entraver l'emploi de À
 ï la langue polonaise. Le mouvement hakatiste a gagné;
@@ -810,7 +810,7 @@ La presse polonaise s'empressa de protester. (2) La
 (2) Voyez Orendownik du 10 février Gazeta Gradziadzka du
 février 1899.
 
-fédération polonaise organisa à Bochum, le 5 mars 1899,
+[p. 247] fédération polonaise organisa à Bochum, le 5 mars 1899,
 une réunion publique à laquelle assistèrent environ:
 
 800 mineurs. Les résolutions prises par cette assemblée
@@ -845,7 +845,7 @@ accepté sans embarras les lettres dont l'adresse était À
 Jfrage. Berlin 1902, pages 47-84 et Herr: Ouvrage cité, pages 78-81.
 
 de la résistance du peuple polonais
-à écrite en polonais. Mais devant la persécution de leur
+[p. 248] à écrite en polonais. Mais devant la persécution de leur
 . langue, les Polonais se mirent à écrire systématiquement toutes les adresses dans leur idiome. Ce fut un
 ! journal de la Haute-Silésie qui lança l'idée, (1) laquelle
 à fit rapidement son chemin. (2)
@@ -877,7 +877,7 @@ liste des noms polonais des principales localités Prusse Occi-
 À 53 dentale et Orientale.
 4,
 
-établissait des bureaux de traduction à Posen et à
+[p. 249] établissait des bureaux de traduction à Posen et à
 Bromberg, auxquels toutes les lettres avec adresse en
 polonais devaient être envoyées. (1) Quant aux paquets,
 mandats, lettres‘recommandées ou avec valeur déclarée, À
@@ -959,7 +959,7 @@ baden » comme infinitif — baigner) devient « Kapac-Kapac » À
 (6) Voyez Zorn, dans Verwaltungsarchiv, volume pages 1 et
 suivantes.
 
-conformément à leur théorie. Ils ont consulté le dictionnaire de Grimm et se basent sur sa définition du mot
+[p. 251] conformément à leur théorie. Ils ont consulté le dictionnaire de Grimm et se basent sur sa définition du mot
 « clairement » pour l'étendre à la langue elle-même. Ce
 
 qui est clair, disent-ils, c'est ce qui est compris, donc À
@@ -1007,7 +1007,7 @@ devient « Eichwalde « Czarnowo » fait place à « Scharnau etc,
 
 6) Ainsi « Sokolniki » devient « Falkenau ». à
 
-« Friedrichshuld « Bismarcksfeld ». Il y a une
+[p. 252] « Friedrichshuld « Bismarcksfeld ». Il y a une
 
 vexation désagréable pour les Polonais, qui tiennent à
 leurs souvenirs historiques... Abolir un nom ancien,
@@ -1049,7 +1049,7 @@ dE consacre les droits exclusifs de l'allemand: « La langue
 
 Voyez Stenographische Berichte des Reichstages, 1863. 1, page
 
-Dans les relations écrites avec eux, on se servira de la
+[p. 253] Dans les relations écrites avec eux, on se servira de la
 langue allemande. »
 Comme on le voit, la loi ne parle que des rapports
 écrits, mais l'administration l'a peu à peu étendue aux
@@ -1081,7 +1081,7 @@ menace les populations de l'Est. Il ne s'agit de rien ï à
 (2) Bürgerliches Gesetzbuch. Articles 2244 et 2945.
 
 où de la résistance du peuple polonais
-moins que de leur enlever le droit de réunion, en leur
+[p. 254] moins que de leur enlever le droit de réunion, en leur
 je interdisant l'usage de leur langue dans les assemblées
 politiques et les réunions publiques. (r) Aucune loi ne
 à peut être invoquée en faveur de cette défense. Mais le
@@ -1110,7 +1110,7 @@ von der Recke reprit la thèse d'Eulenburg et fit dis-:
 AUTANT ;
 (1) A consulter l'exposé de Herr: Ouvrage cité, pages 38-44,et
 
-soudre plusieurs réunions polonaises dans les districts
+[p. 255] soudre plusieurs réunions polonaises dans les districts
 industriels rhéno-westphaliens ainsi qu'en Silésie. La
 question fut de nouveau portée devant « Oberver- )
 waltungsgericht qui, par décision du 5 octobre 1897,
@@ -1141,7 +1141,7 @@ Arrêts: Volume XXXII, pages 396 et suivantes.;
 Voyez Külnische Zeitung du 13 février 1902.:
 
 44 de la résistance du peuple polonais
-4 tales: d'où nouvelles protestations des députés polonais
+4 [p. 256] tales: d'où nouvelles protestations des députés polonais
 et nouvel arrêt du Tribunal administratif supérieur. (1):
 "ui Deux auteurs allemands (2) ont facilement prouvé que
 ; tous les arguments invoqués en faveur de la thèse haka-:
@@ -1166,7 +1166,7 @@ conférence de Wagner sur le droit de réunion: supplément de
 4 (2) Paalzow: Ouvrage cité, et Hubrich: Die Sprachenfreiheit
 il (3) Voyez le vœu exprimé par le comité général de lPOstmarkenverein dans sa séance plénière du 29 octobre 1905. (Ostmark,
 
-précieuses conquêtes de 1848 sera escamotée, de telle a
+[p. 257] précieuses conquêtes de 1848 sera escamotée, de telle a
 sorte que la Prusse ressemblera de plus en plus à sa
 voisine, la Russie.
 Déjà certains vont plus loin encoré. Ils songent à
@@ -1196,7 +1196,7 @@ seulement de souligner l'importance considérable du se
 1 facteur religieux en tant que soutien du polonais. Sur
 
 ) de la résistance du peuple polonais
-le terrain ecclésiastique, le gouvernement se montre
+[p. 258] le terrain ecclésiastique, le gouvernement se montre
 hésitant et prudent. Il n'ose trop s'engager dans une
 lutte ouverte, qui rappellerait le Kulturkampf.
 Pour les églises protestantes, qui sont presque toujours
@@ -1226,7 +1226,7 @@ Bestehens. Leipzig 1882. Voyez aussi: Atlas des Gustav-Adolf-
 million de francs. Voyez Criegern: Ouvrage cité, page
 Voyez la liste dans Zenker: Ouvrage cité, pages 30-57.
 
-sur les doigts au clergé d'Alsace et de Posnanie, qui est
+[p. 259] sur les doigts au clergé d'Alsace et de Posnanie, qui est
 hostile à la germanisation ». (1)
 Ces attaques grossières et maladroiïtes ne sont guère
 faites pour pousser les catholiques allemands dans le
@@ -1256,7 +1256,7 @@ ministre des cultes à la Chambre des députés, 8 mars 1900.
 Voyez Kuryer Poznanski du 5 juillet 1901, et Ostmark, 6, Ai
 
 de la résistance du peuple polonais
-ne qui ont un grand succès. (1) Une association active, (2)
+ne [p. 260] qui ont un grand succès. (1) Une association active, (2)
 ‘dont le Siège central est à Posen, organise des biblio-
 1 thèques populaires. Il y a peu de bourgs ou de gros
 villages où, grâce à cette organisation patriotique, on
@@ -1273,7 +1273,7 @@ va (6) En 1903, la société a 23.329 marks de recettes. Avec cette nr.
 somme, elle fonde 49 bibliothèques nouvelles et met en circulation
 livres polonais.
 
-Quelques Allemands peu clairvoyants se sont réjouis
+[p. 261] Quelques Allemands peu clairvoyants se sont réjouis
 à de voir le bloc polonais se scinder en partis politiques
 distincts, comme si la manifestation naturelle de tendances différentes devait briser sa force de résistance. fe,
 Dans le hasard d'une lutte électorale, il se peut en effet
@@ -1294,7 +1294,7 @@ prussiens, dont la lente évolution à gauche est un signe À
 sont un symptôme de maladie.
 
 de la résistance du peuple polonais "1
-Le mouvement social qui a créé la bourgeoisie polonaise et réveillé les couches populaires de leur long
+[p. 262] Le mouvement social qui a créé la bourgeoisie polonaise et réveillé les couches populaires de leur long
 sommeil s'est naturellement répercuté dans le domaine
 politique.
 À L'idéal polonais a changé, et avec lui les partis se
@@ -1322,7 +1322,7 @@ la tâche difficile de moraliser les masses, en engageant
 un combat nécessaire contre l'alcoolisme, et qui ontpu,
 par leur persévérance, arriver à des résultats que leurs
 
-ennemis même sont forcés d'admirer. (1) Aussi leur
+[p. 263] ennemis même sont forcés d'admirer. (1) Aussi leur
 influence est-elle immense. Ils sont les conseillers, les
 guides des populations rurales aussi bien que des
 ouvriers slaves de l'Ouest. Ils sont les gardiens jaloux:
@@ -1351,7 +1351,7 @@ souples. (3) Et puis, résilier l'alliance du Centre, c'est.
 et sociale du parti catholique, voyez Kannengieser: D'étapes en à
 étapes. Le Centre catholique en Allemagne.
 
-rejeter dans le camp hakatisteles catholiques allemands
+[p. 264] rejeter dans le camp hakatisteles catholiques allemands
 
 de Posnanie, qui ont été souvent d'utiles auxiliaires.
 
@@ -1383,7 +1383,7 @@ can
 (2) Voyez Dziennik Poznanski du 15 février 1901.
 (3) Voyez son programme dans les Dziennik Berlinski du 22 mars
 
-sigeance nationale. Ennemi de toute compromission, il
+[p. 265] sigeance nationale. Ennemi de toute compromission, il
 a mené une lutte victorieuse contre les débris du parti
 de la Cour. C'est lui qui a préconisé la politique de à
 franchise, abattant la façade loyaliste, derrière laquelle
@@ -1416,7 +1416,7 @@ Voyez en particulier le Goniec Wielkopolski du 8 août
 
 ne de la résistance du peuple polonais
 
-la vie politique prussienne; il faut qu'ils marchent d'accord avec leurs frères de Russie et qu'ils entraînent la
+[p. 266] la vie politique prussienne; il faut qu'ils marchent d'accord avec leurs frères de Russie et qu'ils entraînent la
 pauvre Galicie, qui s'attarde dans un passé dangereux.
 
 à La politique pontificale, qui ne se soucie nullement
@@ -1454,7 +1454,7 @@ semble l'espoir de l'avenir. En Galicie, un mouvement démocra-
 F. Pologne russe et de la Galicie serait absolument nécessaire. Ne
 ; se trouvera-t-il pas un Polonais pour nous la donner?
 
-signifia au clergé polonais que son devoir était de
+[p. 267] signifia au clergé polonais que son devoir était de
 réaliser la promesse de Léon XIII.
 À Pie suit même voie. On se souvient de son
 encyclique aux Polonais russes, de cette condamnation
@@ -1488,7 +1488,7 @@ Voyez sa réponse à la délégation du gymnase polonais de Teschen.
 Kietz: Ouvrage cité, page 91. je
 
 1 de la résistance du peuple polonais
-de donner l'enseignement religieux en allemand partout Le
+[p. 268] de donner l'enseignement religieux en allemand partout Le
 ù où cela sera possible. Lors des élections de juin 1903, il
 lance, quelques jours avant le scrutin, une lettre pasto- à
 rale, dans laquelle il attaque violemment la presse hostile au Centre, et en particulier les socialistes et les
@@ -1516,7 +1516,7 @@ contraires à la prospérité de notre peuple. » (4) Dans
 À (2) Voyez Gazeta Torunska du 30 juillet et du 7 août 1901.:
 ES (4) Goniec Wielkopolski du 8 août PER
 
-: l'Ouest, le conflit était du reste déjà latent depuis
+: [p. 269] l'Ouest, le conflit était du reste déjà latent depuis
 plusieurs années.
 Dans l'Est, les catholiques allemands commencent à
 écouter les appels du parti hakatiste. En 1905, ceux de
@@ -1560,7 +1560,7 @@ ni 56 Voyez Gazeta Robotnicza du 3 mars es
 ù Voyez la réponse polonaise dans l'Orendownik du 5 décembre
 
 de la résistance du peuple polonais
-bouche les agitateurs polonais. En 1897, il refuse de
+[p. 270] bouche les agitateurs polonais. En 1897, il refuse de
 recevoir la demande d'ane société polonaise, parce
 
 qu'elle n'était pas écrite en allemand. (1)
@@ -1590,7 +1590,7 @@ radicaux et recommander l'abstention à tous les élec-
 6) Katolik du 5 novembre
 ï (6) Ce journal paraît actuellement à Kônigshütte, sous le titre de
 
-teurs polonais. Dans la circonscription de Pless-Rybnik,
+[p. 271] teurs polonais. Dans la circonscription de Pless-Rybnik,
 le Centre parvint à garder deux sièges sur trois, grâce
 aux scrupules de quelques Polonais, qui n'osèrent
 s'abstenir. Mais il perdit, au profit des candidats nationaux-libéraux, les deux sièges de Beuthen-Tarnowitz.
@@ -1623,7 +1623,7 @@ Courrier Européen du 6 janvier 1905. se
 4.778 voix; le candidat allemand, Dr. Voltz, 7.610. à
 
 de la résistance du peuple polonais 1)
-Le parti clérical jouait de malheur. Peu de temps
+[p. 272] Le parti clérical jouait de malheur. Peu de temps
 après, M. Krolik, député au Reichstag pour la circonscription Beuthen-Tarnowitz, sortait de la fraction du
 ) Centre pour entrer dans le groupe polonais. (1) «.
 La défection des Polonais est un grave danger pour
@@ -1652,7 +1652,7 @@ silésiens de Wartenberg et de Kreuzberg sont plus exposés à a
 l'influence allemande.
 (4) Voyez Krasinski: Histoire religieuse des peuples slaves, pages
 
-À beaucoup plus difficiles, et ce sont les Allemands qui
+[p. 273] À beaucoup plus difficiles, et ce sont les Allemands qui
 en profitent.
 Le parti socialiste commence à se développer parmi
 
@@ -1701,7 +1701,7 @@ revendications d'ordre économique et social.
 
 de la résistance du peuple polonais
 
-mandent entre autres: « Droit pour chaque nationalité
+[p. 274] mandent entre autres: « Droit pour chaque nationalité
 de décider d'elle-même; liberté, garantie par les lois,
 
 du développement national. » (1) La proclamation du À
@@ -1738,7 +1738,7 @@ prennent une résolution où se trouve cette phrase très nette
 ; « Attendu que le parti socialiste polonais ayant pour but politique
 l'indépendance de la Pologne et la débâcle du régime tsariste… »
 
-et Rosa Luxemburg. (1) Cette dernière prononça les
+[p. 275] et Rosa Luxemburg. (1) Cette dernière prononça les
 paroles suivantes, qu'il faut citer à cause de leur gravité et du danger qu'elles nous semblent renfermer:
 Vous savez qu'il y a dans le mouvement socialiste polonais deux courants. D'une part, les socialisies purement
 internationalistes, qui acceptent l'annexion, et qui veulent
@@ -1769,7 +1769,7 @@ Seizième cahier de la deuxième série.
 
 de la résistance du peuple polonais
 
-ï bases politiques actuelles ont été « créées historiquement Quel est l'état, quelle est l'habitude, quelle est
+ï [p. 276] bases politiques actuelles ont été « créées historiquement Quel est l'état, quelle est l'habitude, quelle est
 
 ‘la tendance, quelle est l'injustice qui n'ait été créée!
 historiquement? Cela ne veut rien dire du tout. L'autocratie russe, la barbarie hamidienne, le capitalisme
@@ -1821,7 +1821,7 @@ droit à la personnalité. Comment le nier? Que ce soit
 
 Mais il faut tout de même la résoudre, selon la justice.
 
-Car c'est une question de justice tout comme la question
+[p. 277] Car c'est une question de justice tout comme la question
 sociale; l'une n'exclut pas l'autre. Et voilà pourquoi
 
 nous déplorons l'étroitesse des socialistes qui ne le com- Ne
@@ -1865,7 +1865,7 @@ pas dédaigner les questions de nationalité. "10
 Jaurès lui-même a dit à la Chambre (15 décembre 1905) ces paroles, He. de
 
 4 de la résistance du peuple polonais
-ne fussent pas forcés de quitter leurs camarades allemands: leur route est différente. Le congrès de
+[p. 278] ne fussent pas forcés de quitter leurs camarades allemands: leur route est différente. Le congrès de
 Dresde (1903), en adoptant la résolution de Rosa
 Luxemburg, a abouti à la constatation officielle de la
 scission. (
@@ -1894,7 +1894,7 @@ révolution est le suprême essor vers la liberté des individus. Pour
 À dans l'esclavage. » à
 à (1) Voyez Le Congrès de Dresde, Cahiers de la Quinzaine. SeiD. zième cahier de la cinquième série, pages 72-79 et page
 
-Ces journaux trouvent de plus en plus de lecteurs; il
+[p. 279] Ces journaux trouvent de plus en plus de lecteurs; il
 0 naît chaque année de nouveaux périodiques. (1) Souvent, te
 le journal est l'unique lecture du paysan ou de l'ouvrier
 polonais; on se réunit à plusieurs pour le lire en!
@@ -1926,7 +1926,7 @@ En 1906, se fonde à Brème la Bremia, qui s'adresse spécialement
 AN Lech, sont très lus en Prusse.
 
 de la résistance du peuple polonais
-Pour l'océan de nos malheurs donnez-nous une goutte deconsolation.; À
+[p. 280] Pour l'océan de nos malheurs donnez-nous une goutte deconsolation.; À
 : Permettez-nous de résister, nous, vos chevaliers.
 à Pardonnez-nous nos fautes, nos anciens péchés,
 De même que nous pardonnons sincèrement à nos ennemis.
@@ -1944,7 +1944,7 @@ malgré toutes les armes dont dispose le gouvernement
 prussien.
 ke: (x) Voyez la traduction allemande complète de cette poésie, dans #1
 
-à CHAPITRE XIII
+[p. 281] à CHAPITRE XIII
 
 Celui-ci poursuit depuis quelques années une politique
 É administrative très ferme, visant nettement à l'écrasement des Slaves. Cependant son action, comme nous le nue
@@ -1966,7 +1966,7 @@ poméraniens (Lauenburg, Bütow et Rummelsburg), ne
 enfin sur le diaconat de Pomésanie (cercles de Neïden- à
 burg et d'Osterode), en Prusse Orientale.
 LR. L'archevêque de Posen-Gnesen est le chef ecclésiasde la résistance du peuple polonais "4
-tique de la Posnanie (moins le cercle rural de Bromberg),
+[p. 282] tique de la Posnanie (moins le cercle rural de Bromberg),
 
 ; du cercle de Deutsch-Krone et d'une partie de celui de (4
 Thorn, en Prusse Occidentale, enfin de deux cercles
@@ -2018,7 +2018,7 @@ de Posen-Gnesen reçut en échange le titre honorifique de Legatus
 
 4 lieu à une petite émeute contre le commissaire de district. (Voyez!
 
-assez égale entre ses administrés des deux nationalités. Il recommandait à ses prêtres d'avoir le même
+[p. 283] assez égale entre ses administrés des deux nationalités. Il recommandait à ses prêtres d'avoir le même
 Il amour pour leurs paroissiens, qu'ils fussent Polonais;
 : où Allemands. (1) Grand seigneur, aristocrate de naisN sance et de cœur, aimant le faste, il était en assez,:
 bonnes relations avec l'Empereur. (2) Mais il ne pouvait
@@ -2043,7 +2043,7 @@ mois impairs, l'archevêque à ceux devenus vacants )
 (Temps du 8 janvier 1906)
 ! (4) Voyez Zorn: Xirchenrecht, page 311. il
 
-Même pour la nomination des simples prêtres, l'État?
+[p. 284] Même pour la nomination des simples prêtres, l'État?
 n'est pas complètement désarmé. Les lois du 11 mai
 
 1876 et du 29 avril 1887 confèrent à l'Oberpräsident le
@@ -2074,7 +2074,7 @@ A (1) Sur la politique administrative, voyez surtout Herr: Ouvrage
 cité, et Massow: Ouvrage cité, chapitre xn.
 (2) Voyez la circulaire dans Deutscher Reichsanzeiger du 12 avril
 
-un employé de chemin de fer congédié, parce qu'il a
+[p. 285] un employé de chemin de fer congédié, parce qu'il a
 demandé que son fils reçoive l'instruction religieuse en
 polonais. (1) L'Ostmarkenverein pétitionne afin que
 ceux des employés subalternes des postes qui sont
@@ -2102,7 +2102,7 @@ aux Polonais l'unité administrative qui leur manque
 
 de la résistance du peuple polonais
 
-dans le second, ce serait renforcer l'élément polonais
+[p. 286] dans le second, ce serait renforcer l'élément polonais
 - en Silésie et en Prusse Occidentale.
 Par contre, il peut être avantageux pour la germanisation de diviser les cercles à majorité polonaise, de
 
@@ -2134,7 +2134,7 @@ Voyez Amisblatt der Regierung Posen, 1901, pages 324 et
 suivantes.
 (3) A consulter sur l'administration locale: Flandin: Znstitutions
 politiques de l'Europe contemporaine. Allemagne, pages 196-209 (très A
-insuffisant). — Oscar Pyfferven: L'électorat politique et adminisadministratif prussien est extrêmement compliqué: ilne "14
+insuffisant). — Oscar Pyfferven: L'électorat politique et [p. 287] adminisadministratif prussien est extrêmement compliqué: ilne "14
 varie pas seulement de province à province, mais encore;
 ; souvent de commune à commune. (1) D'une manière
 générale, les citoyens fortunés sont favorisés au détriment des pauvres, ce qui restreint considérablement les
@@ -2172,7 +2172,7 @@ a permet, dans de certaines limites, aux conseils communaux, de
 DE modifier les conditions du droit de suffrage,
 
 de la résistance du peuple polonais
-approbation quand il lui plaît et pour des motifs purement politiques. (1)
+[p. 288] approbation quand il lui plaît et pour des motifs purement politiques. (1)
 Avec cette législation, il est étonnant de trouver:
 encore quelques maires polonais. (2) Du reste, le
 à gouvernement peut toujours retirer l'administration
@@ -2204,7 +2204,7 @@ celui de Malin, voyez Kietz: Ouvrage cité, page 66. à
 65) Article 79 de la « Städteordnung » du 30 mai 1853. )
 (6) Article 142 de la « Landgemeindeordnung » du 3 juillet
 
-surveillance du « Landrat » et donner à l'action de ce
+[p. 289] surveillance du « Landrat » et donner à l'action de ce
 fonctionnaire une latitude plus grande, en ajoutant à la
 loi l'article suivant:
 Dans la province de Posen et en Prusse Occidentale, cette
@@ -2230,7 +2230,7 @@ des délégués. Cette représentation donne naturellement
 20 mai 1828 et la « Provinzialordnung du 27 mars
 
 4 de la résistance du peuple polonais
-si une prépondérance écrasante à la noblesse. Ainsi dans
+si [p. 290] une prépondérance écrasante à la noblesse. Ainsi dans
 A le cercle de Wongrowitz, les grands propriétaires ont
 55 voix, tandis que les villes ne nomment que 4 délégués
 à et les communes rurales 3. (1) C'est en vain que villes
@@ -2260,7 +2260,7 @@ Voyez Berichte des Abgeordneten-Hauses, 1889. Volume
 le droit de dissolution par Particle 179 de la « Kreisordnung » du
 décembre 1872.
 
-14 tique provinciale et locale, les Polonais n'ont rien à
+14 [p. 291] tique provinciale et locale, les Polonais n'ont rien à
 espérer d'un self-government de façade.
 À Au Landtag prussien, leur rôle est un peu plus consiD
 dérable.
@@ -2293,7 +2293,7 @@ Système censitaire à trois classes. Élection à deux degrés.
 Vote public.
 
 de la résistance du peuple polonais
-Polonais n'ont jamais été plus de vingt. C'est ce qui
+[p. 292] Polonais n'ont jamais été plus de vingt. C'est ce qui
 explique pourquoi ils sont forcés, dans mainte circonstance, d'avoir recours aux forces compactes du Centre.
 Les Polonais soutiennent de leur vote, lorsque l'occasion
 s'en présente, l'unique député danois dans ses revendi-
@@ -2320,7 +2320,7 @@ les circonscriptions, il faut consulter: Dr. Fritz Specht: Die
 Reichstags- Wahlen von 1867 bis 1897. Berlin 1898; et le volume
 es 1903. Pour les avant-dernières élections, voyez aussi Hermann
 
-1 montrera que les voix obtenues par les Polonais aux a
+1 [p. 293] montrera que les voix obtenues par les Polonais aux a
 élections pour le Reichstag ont été sans cesse en augmentant. ;
 Nombre de voix Nombre
 |. obtenues par de députés:Ve
@@ -2331,7 +2331,7 @@ trois en Prusse Occidentale, (1) qui depuis 1874 n'ont le
 (1) En voici la liste, avec le nombre de voix obtenues en 1903
 par le candidat polonais et par son concurrent le plus favorisé
 
-1 jamais été représentées que par des députés polo-
+1 [p. 294] jamais été représentées que par des députés polo-
 ! 2 nais. Dans cinq circonscriptions de la Prusse Occi-
 1 dentale, (1) une de Posnanie (2) et trois de la Haute-
 ; Silésie, (3) la lutte est particulièrement chaude, mais
@@ -2389,7 +2389,7 @@ conférenciers populaires.
 (1) Une société s'est aussi fondée dernièrement dans le but spé- MAL
 cial d'organiser des réunions publiques. Elle s'intitule « Towar-
 
-F. Il est vrai que, d'un autre côté, le parti socialiste
+F. [p. 298] Il est vrai que, d'un autre côté, le parti socialiste
 À polonais s'est rapproché des socialistes allemands.
 Dans le congrès qu'il a tenu à Kattowitz (avril 1906), il À
 a décidé de se réconcilier avec le grand parti allemand,
@@ -2418,7 +2418,7 @@ La situation dans les provinces orientales montre plus
 (2) D'après le rapport officiel de la Commission de colonisation
 au Landtag, l'hectare, qui coûtait en moyenne déjà 1.025 marks en
 
-demande les efforts les plus sérieux. Le gouvernement royal à
+[p. 299] demande les efforts les plus sérieux. Le gouvernement royal à
 est d'avis que l'exécution énergique et tenace des mesures.
 destinées à la solution de cette question s'impose. Il sou-
 à mettra à la Diète un projet de loi en concordance avec cette À
@@ -2446,7 +2446,7 @@ si favorable à la Prusse, trouvera-t-on un de ces compromis dont Rome a le secr
 4 la grève scolaire, peut-être l'empereur accepterait-il un
 Polonais modéré. La solution, quelle qu'elle soit, méritera d'attirer l'attention. à
 
-ï Le fait le plus saiïllant de cette dernière année est
+ï [p. 300] Le fait le plus saiïllant de cette dernière année est
 incontestablement la grève scolaire. Non que les petits
 Polonais se refusent à aller à l'école; ils se bornent
 demander l'instruction religieuse dans leur langue et à
@@ -2485,7 +2485,7 @@ pour avoir, dans ses sermons, excité à la résistance. À
 ‘leur résistance passive. En Haute-Silésie, un négociant
 est arrêté sous l'inculpation d'avoir encouragé la grève.
 
-Tout cela n'est rien en comparaison du terrible moyen
+[p. 301] Tout cela n'est rien en comparaison du terrible moyen
 de répression trouvé par le tribunal de Zabrze. Des
 parents, dont les enfants ont, sur leur ordre, refusé de
 recevoir l'instruction religieuse en allemand, ont été
@@ -2514,7 +2514,7 @@ Ostmark, XI, 11. Voyez aussi Die Wahrheit über den polnischen
 Schülerstreich, publié dernièrement par les soins de l''Ostmarkenverein, et distribué à plus d'un million d'exemplaires.
 
 de la résistance du peuple polonais
-grand romancier représente bien l'opinion de tous les va ;
+[p. 302] grand romancier représente bien l'opinion de tous les va ;
 Polonais, lorsqu'il dit
 Les territoires incorporés à l'État prussien sont devenus
 3 un enfer de souffrances, et ces souffrances, hélas! n'ont fait
@@ -2549,7 +2549,7 @@ Mais, d'après le Temps (premier février 1907), monseigneur Li- “3
 
 informé les'curés que le Pape désirait la fin de la grève scolaire.
 
-Il se trouve évidemment fort gêné, car le clergé polonais tout entier a pris parti pour la grève.,
+[p. 303] Il se trouve évidemment fort gêné, car le clergé polonais tout entier a pris parti pour la grève.,
 L'archevèque Stablewski, se basant sur une décision;
 du concile de Trente, avait demandé lui-même à plusieurs reprises le rétablissement de l'instruction reli-;
 gieuse en polonais, en particulier dans sa lettre pastorale du 8 octobre. (1) Ce qu'il y a de certain, c'est que
@@ -2576,7 +2576,7 @@ fonctions plutôt que de donner son enseignement en allemand.
 Graudenz, Schlochau et Gleiwitz.
 
 1 de la résistance du peuple polonais
-Les électeurs polonais de la Haute-Silésie ont aban-
+[p. 304] Les électeurs polonais de la Haute-Silésie ont aban-
 ‘donné le Centre, qui se trouve ainsi justement puni de
 n'avoir pas mieux soutenu la cause de ses coreligion-
 . naires opprimés. Partout les Polonais ont vu augmenter - (4
@@ -2597,7 +2597,7 @@ l'année 1906 :
 Untergange des polnischen Reiches. 1906, Berlin. Vossische Buch-
 Schiele: Briefe über Landflucht und Polenfrage. Berlin, 1906.
 
-Si le mot de Renan est juste: « L'existence d'une
+[p. 307] Si le mot de Renan est juste: « L'existence d'une
 
 : nation est un plébiscite de tous les jours la Pologne
 n'a cessé de prouver son existence. Elle est bien vivante, certes, cette nation que tant d'années d'oppression n'ont pas tuée. Pourra-t-on jamais la tuer? Nous
@@ -2619,7 +2619,7 @@ habilement ou brutalement ce qui constitue l'armature
 ï l'unité morale.;
 (1) Revue politique et littéraire. 1871, page
 
-Si son travail est méthodique et fort, si les circonstances la favorisent, si elle dispose d'une durée suffisante, l'assimilation forcée est possible.
+[p. 308] Si son travail est méthodique et fort, si les circonstances la favorisent, si elle dispose d'une durée suffisante, l'assimilation forcée est possible.
 Il n'en reste pas moins que le succès d'un pareil
 crime est très difficile, beaucoup plus difficile que les.
 Allemands ne se l'imaginent. La volonté consciente à

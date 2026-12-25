@@ -96,7 +96,7 @@ Prés et moissons, jardins, vergers et bois,
 
 Bourgs et hameaux, hérissement des villes, A
 
-nr. Les hauts clochers, les calvaires, les croix, FLAC
+nr. [p. 17] Les hauts clochers, les calvaires, les croix, FLAC
 Les cheveux blonds des anges et des cierges,
 : #40 Les vœux des jours et les fêtes des mois.
 ET Et les regards de la Très Sainte Vierge. TE
@@ -111,7 +111,7 @@ Des chevaliers, des anges, des prophètes, FSU
 A Le peuple entier du royaume charnel, A
 - Ceux des châteaux, ceux des bourgs, ceux des chaumes,
 
-: Les noirs tenants de l'Orgueil éternel,. RES
+: [p. 18] Les noirs tenants de l'Orgueil éternel,. RES
 Monstres debout et monstres accroupis,
 LA Rongeant des yeux le gîte des mortels, à
 Les fruits nouveaux, les grappes, les épis, HSE
@@ -135,7 +135,7 @@ La forte nuque et le glaive romain,
 Le col de cygne et l'olivier de paix, à ne.
 : La loi divine et l'effort des humains,
 
-Le cœur plongé dans les brouillards épais,
+[p. 19] Le cœur plongé dans les brouillards épais,
 É La folle erreur qui s'installe en puissance,.
 L'impureté qui dort ou se repaît,
 La trahison qui prône l'innocence,
@@ -159,7 +159,7 @@ Le désespoir et l'angoisse et l'attente, (Eh
 Le va-et-vient peureux des vierges folles,
 
 +. Il est aussi
-Tout le troupeau des âmes militantes,
+[p. 20] Tout le troupeau des âmes militantes,
 Le bel arroi des célestes milices,
 Le grouillement des péchés qui nous hantent... 11358
 : Tout cela siège et se dresse et se glisse
@@ -180,7 +180,7 @@ Le tout pareil aux arbres d'une allée,
 Aux vieux soldats qui gardent les murailles, “4
 A l'oraison des figures voilées, «
 
-: Au long souci des rustiques ouailles,:
+: [p. 21] Au long souci des rustiques ouailles,:
 A celui-là qui peint et vermillonne,
 . A celle-là qui brode sur des mailles,
 ; Le tout pareil au sage qui raisonne,,
@@ -202,7 +202,7 @@ Même ceux-là demeurent limités, -
 Même ceux-là demeurent en servage, à
 21,
 
-NE: Car dessus l'huis de la sainte cité? oh
+NE: [p. 22] Car dessus l'huis de la sainte cité? oh
 ane Trône Jésus dans la toute-puissance, ne
 Dans le Royaume et dans l'Éternité.… ESA
 Et devant lui l'Ange tient la Balance. SITE
@@ -215,7 +215,7 @@ a Et par les eaux lissant l'herbe du bord; LED
 Les beaux couchants le jardin vert de mousse,
 [#4 Et la gaîté les âmes sans orgueil;
 
-En sûreté dans les pénombres douces,
+[p. 23] En sûreté dans les pénombres douces,
 Près du foyer, des fenêtres, des lampes,;;
 À Du chat, du chien, des bouillotes qui gloussent,
 L'enfance rit ou pleure ou quête ou rampe,;
@@ -239,7 +239,7 @@ Le jugement qui stimule et redresse,
 Le repas calme et lent comme une messe,
 
 Il est aussi
-Le glissement paisible des Dimanches,
+[p. 24] Le glissement paisible des Dimanches,
 Un vague rire, un jet d'eau qui murmure,
 Un rayon bleu sur des écharpes blanches,
 Maïs, avant tout, les silences qui durent à
@@ -264,7 +264,7 @@ En plein repos, en pleine sûreté,
 Malgré ces heurts de l'huis et des fenêtres,
 Malgré ce bruit lointain des vanités.
 
-Et c'est l'instant monastique où pénètrent PT:
+[p. 25] Et c'est l'instant monastique où pénètrent PT:
 . A petits pas muets de rêveries
 \4 L'ombre des temps et l'ombre des ancêtres:
 E. La flamme rouge aux vieux doigts se marie,
@@ -287,7 +287,7 @@ ee. (Ceux qu'on raconte à mi-mots, à mi-voix) ne
 DE Flots déchaïînés qui renversent les digues,
 Salomé.
 
-Du fils prodigue absent des jours, des mois, pet
+[p. 26] Du fils prodigue absent des jours, des mois, pet
 Des ans, lâché dans la gueuse de ville,
 Puis revenant par quelque nuit des Rois.
 Se Car tous ceux-là dans la maison tranquille
@@ -302,7 +302,7 @@ Les longs récits d'hier et d'autrefois,
 
 von À.
 
-Re: Il est aussi comme un vaste jardin. '<06
+Re: [p. 27] Il est aussi comme un vaste jardin. '<06
 
 ne” nie fre
 
@@ -334,7 +334,7 @@ Tout le jardin est une grâce ailée, TE
 (ER Tout le jardin est un rêve glisseur,
 Dors Un souvenir de fillette exilée…
 
-Il est aussi a
+Il est aussi [p. 28] a
 De clairs enfants, les frères et les sœurs,:
 Y vont courant, dansant, chantant des rondes,
 Sous les rameaux tendres et caresseurs:
@@ -357,7 +357,7 @@ Brocéliande, Urgèle, avec leur suite,
 Les elfes roux se nichant dans les fleurs,
 L'ogre qui ronfle et les marmots en fuite, (
 
-. Une fontaine avec Peau d'âne en pleurs, - LUE
+. [p. 29] Une fontaine avec Peau d'âne en pleurs, - LUE
 Les Chevaliers du Lac et de la Table,
 Ceux du Graal et ceux de la Douleur.
 ‘+4 Ces marronniers, ces tilleuls, ces érables HUE
@@ -377,7 +377,7 @@ Bat les échos. et s'arrête soudain,
 Dès que les voix lointaines et mêlées
 Es Des Angélus tombent sur le jardin. 6 SUR
 
-CUS Il est aussi comme un aventurier
+CUS [p. 30] Il est aussi comme un aventurier
 Qui est parti dans l'averse et la brise
 Laissant un deuil autour du vieux foyer, Le
 Il a quitté maison, village, église, De:
@@ -395,7 +395,7 @@ De Toute diversité, tout changement,
 
 - Océanie, Antilles ou Bermudes, ces
 
-des.
+[p. 31] des.
 
 La terre chaude et les arbres dormants, PNA
 CT. La poudre d'or et les planches d'ébène, 3 ES
@@ -422,7 +422,7 @@ Sur les paquets de vagues en bataille
 É Vers l'inconnu qui happe comme un trou,
 
 Il est aussi TE TES
-Saignant, rompu, transi jusqu'aux entrailles,
+[p. 32] Saignant, rompu, transi jusqu'aux entrailles,
 Dans l'eau qui cingle et le froid qui cisaille,
 Accompagné des cris du cormoran,
 à Tour à tour dans un gouffre ou sur un dôme,
@@ -441,7 +441,7 @@ Bien que marin de peu d'expérience,
 Est demeuré jusqu'au bout du voyage
 Le saint Martin de son hameau d'enfance.
 
-Ne: Il est aussi comme un repas du soir "TE
+Ne: [p. 33] Il est aussi comme un repas du soir "TE
 Où sont assis tous ceux de la famille,
 
 Les grands-parents devant les deux dressoirs,
@@ -461,7 +461,7 @@ L'humble vertu qui goûte au pain moisi,
 Fait avant l'aube éclore un feu des cendres,
 Lorsque l'hiver étale son grésil,
 
-: PEN L'humble vertu en sa rudesse tendre,
+: PEN [p. 34] L'humble vertu en sa rudesse tendre,
 FAR Dont les récits ondulent en méandres, a
 RU: La lavandière au bord de l'eau rieuse, ï ne
 LES Celle qui fait reluire les faïences
@@ -501,7 +501,7 @@ Les vieux, tannés au frottis des saisons, “EAR
 Re. Hommes de faux, de soc et de cognée, A
 Hommes de chair, de cœur et de raison, LES
 
-Et les soldats issus de la lignée
+[p. 36] Et les soldats issus de la lignée
 POULE Et les curés, les moines, les vicaires, ï ras
 - Et, sous un voile en toile d'araignée, LE ES
 Quelque clarisse égrenant un rosaire.…
@@ -526,7 +526,7 @@ Les gens venus du fin fond des années “4
 At:, Viennent frôler les âmes et les corps.
 pute ne
 
-Pendant que sur la haute cheminée,
+[p. 37] Pendant que sur la haute cheminée,
 Saint Jean, celui qui préchait au désert,
 Saint Jean, rustique image enluminée,
 Bénit la table et les mets et les verres,
@@ -541,7 +541,7 @@ Il est aussi comme une ronde au bois,
 Blancheurs de linge entre les chênes cois, SUERSS
 Salomé.
 
-Lorsque le soir calme plantes et bêtes Es FERME
+[p. 38] Lorsque le soir calme plantes et bêtes Es FERME
 En Et lentement vient reposer sa tête
 a Sur le coussin des mousses violettes,
 Il est aussi comme ces enfants blondes
@@ -561,7 +561,7 @@ Abe Et tout autant, petites, avant elles, FRE
 En avaient fait des belles et des belles
 A Qui figuraient dans les rondes mortelles.
 
-Ces belles-là dont vous êtes issues, HER
+[p. 39] Ces belles-là dont vous êtes issues, HER
 ne Ces belles-là, pauvresses ou cossues, 2 ASE
 : A Avaient chanté dans les forêts moussues, ASE
 le Avaient chanté, s'étaient serré les doigts,
@@ -598,7 +598,7 @@ Les femmes vont, plus graves et plus fières
 Portant missels et livres de prières,
 Leurs blancs bonnets dans la fine lumière, 21000
 
-Les hommes vont dans leurs vêtements noirs
+[p. 41] Les hommes vont dans leurs vêtements noirs
 É Qu'on a sortis du fin fond des armoires, ER.
 Avec de grands chapeaux en entonnoirs,: EEE
 Tous vont parmi les moissons qui ondoient
@@ -620,7 +620,7 @@ Tous vont là-bas vers l'église sonnante
 Qui est pour eux la reine et la servante, ne à
 La vieille mère et l'épouse décente,
 
-: Et devant eux, derrière eux, parmi eux +5
+: [p. 42] Et devant eux, derrière eux, parmi eux +5
 La foule obscure et dense des aïeux
 Chemine aussi à pas silencieux
 ï Tous les colons, fermiers et tenanciers,;
@@ -653,7 +653,7 @@ Les mères grands des anciennes veillées,
 
 a Qui n'étaient plus que des cendres rouillées,
 
-É Le long cortège blanc des lavandières
+É [p. 43] Le long cortège blanc des lavandières
 ; Et celles qui filaient près des chaudières,
 à Qui n'étaient plus que des sous les pierres,
 Et les soldats nés jadis en ces lieux,
@@ -672,7 +672,7 @@ En attendant la suprême journée.
 
 Het) PAPE MES LAN à
 
-56440 Il est aussi comme la vie étroite; +1 ES
+56440 [p. 44] Il est aussi comme la vie étroite; +1 ES
 D'un journalier qui casse des caïlloux
 Pour soutenir sa famille humble et coite;
 te: Il trime, il peine, il rêve peu ou prou,
@@ -688,7 +688,7 @@ met Il trime, il peine, il donne la pâtée NAT
 A ses petits, écoute leurs prières, 1 SNS
 DS. Chante un refrain pour les faire sauter.
 
-Te Se tient debout et droit près des ornières: CEE
+[p. 45] Te Se tient debout et droit près des ornières: CEE
 Dès qu'il entend glisser la voix des cloches RU.
 WE, Dans la naissance ou la mort des lumières, Dee:
 Ne creuse point sa rocheuse caboche #0
@@ -710,7 +710,7 @@ Les raisonneurs et les pédants narquois,
 Dans les salons, les sorbonnes, les feuilles,
 Les mauvais lieux, les usines de lois, Lie
 
-de Ces gens d'esprit, d'avarice et d'orgueil
+de [p. 46] Ces gens d'esprit, d'avarice et d'orgueil
 Raiïllent en chœur les besognes gothiques,
 
 à. L'effort poussé des langes au cercueil, à
@@ -734,7 +734,7 @@ Le Charpentier aux mains sûres et prestes
 ma Qui travaillait des heures et des heures
 Sans relever ses prunelles célestes. "LR
 
-Car près de lui sans fin Notre Seigneur
+[p. 47] Car près de lui sans fin Notre Seigneur
 ; Essuie sa joue et baigne son front moite
 Et doucement lui souflle sur le cœur,
 L'acheminant jusqu'à la porte étroite.
@@ -748,7 +748,7 @@ Certe, il est bien de poussière et d'argile,
 (5 Certe, il est bien de vase et de limon,
 Certe, il est bien de chair, de sang, de bile….
 
-+2 Il est du siècle où règnent les démons,
++2 [p. 48] Il est du siècle où règnent les démons,
 Il est du vain charroi des convoitises, 4-10
 les à Il est du bagne énorme où nous trimons,
 LA Ce pécheur-là, parmi les heures grises,
@@ -770,7 +770,7 @@ Il sent passer les souflles de la nuit,,
 Il sent passer des souflles de luxure,
 LA Il sent la mort qui flaire son réduit. À
 
-Pourtant il a connu des heures pures,
+[p. 49] Pourtant il a connu des heures pures,
 Les clairs matins de joie et d'innocence,
 Er) Le chant des vœux qui coulent en murmures,
 Les oraisons vers la Toute-Puissance,
@@ -793,7 +793,7 @@ Hélas! au coin d'une rue ou d'un bois, Dee
 Parmi la brume éparse sur sa route,
 Il est tombé dans un piège sournois… Le
 
-- Et l'ennemi aux aguets, aux écoutes, LENS
+[p. 50] - Et l'ennemi aux aguets, aux écoutes, LENS
 EPS L'envie obscure autour de nous dissoute, ne.
 Le patient et souple séducteur
 HT. L'a ressaisi dans la faute première,
@@ -814,7 +814,7 @@ me. « Où, la clarté qui blanchissait vos lys?
 Et Où, vos matins calmes et doux-fleurants? Der
 Où, les travaux que vos regards bénissent? EN
 
-« Où, la franchise et les yeux transparents? Te me
+[p. 51] « Où, la franchise et les yeux transparents? Te me
 Où, l'amitié, l'amour et l'oraison::
 Et les beaux vœux des fidèles en rangs! CE
 « La nuit énorme enserre la maison, ne
@@ -834,7 +834,7 @@ rit De Celle qui porta dans ses entrailles A
 - Le Donateur de l'Affranchissement, Ma.
 Ce doux enfant qui rêve sur la paille. PEU
 
-: Il est aussi comme, aux jours de scandales,
+: [p. 52] Il est aussi comme, aux jours de scandales,
 STE Un vieil évêque en sa ville assiégée
 Par des Alains, des Goths ou des Vandales.… "1
 ù Le Il est partout, sagace ménager “4
@@ -849,7 +849,7 @@ Rien ne l'abat: il court au plus pressé,
 “530 Le long des rues, sur la place, à l'hospice,
 - Dans un taudis, une échoppe, un fossé.
 
-COMME, AUX JOURS DE SCANDALES 5e
+[p. 53] COMME, AUX JOURS DE SCANDALES 5e
 
 Vers l'humble tâche et le pauvre service,, à “Es ME
 Vers le danger des remparts et des tours,.
@@ -877,7 +877,7 @@ Derrière lui, sur le mur noir et froid, RCA
 
 Et devant lui Jésus meurt sur la Croix.
 
-SPES Il est aussi pareil au saint archange LA
+SPES [p. 54] Il est aussi pareil au saint archange LA
 Sauveur des blés, des vignes et des granges, 1: FFE
 Des prés, des bois, des huttes, des chaumières, QAR -
 “RER De nos cités, de nos bourgs, de nos murs, Le
@@ -907,7 +907,7 @@ A nos terroirs, à nos âmes commis, -
 Prudhomme aussi, sénéchal et baron:
 Qui vint quérir Jeannette à Domremy.
 
-Il est aussi pareil à la fileuse "#0
+[p. 56] Il est aussi pareil à la fileuse "#0
 Filant de jour, de nuit, filant sans cesse,: KS,
 Le Il est aussi pareil à la pauvresse:
 De nuit, de jour filant dans sa chaumière
@@ -922,7 +922,7 @@ Et recueillir des sous et des liards 1200
 ET. Et les porter au roi devenu gueux: Je
 Dedans un bas ou quelque boîte à lard,
 
-Pour que le roi par la grâce de Dieu:TÈAR
+[p. 57] Pour que le roi par la grâce de Dieu:TÈAR
 Paye aux Anglais la rançon de celui Je
 Qu'ils tiennent clos là-bas sous d'autres cieux, de
 De ce Breton que la Vierge conduit,
@@ -944,7 +944,7 @@ A la culotte, à la botte, aux houseaux,
 A la quenouille, à la laine, aux fuseaux, #7
 
 PR: 'ILest aussi N'ES
-Pour que l'on chante en piquant les aiguilles,
+[p. 58] Pour que l'on chante en piquant les aiguilles,
 Pour que le foin parfume le grenier,
 Pour que les fieux prennent la main aux filles,
 à Pour que la graine aïlle chez les meuniers,
@@ -965,7 +965,7 @@ Sous les grands vols qui passent et croassent,
 L'enfant, la veuve et l'église et la croix, AU
 À Le grenier plein, la fille prise au piège, AVES
 
-Niles hameaux, ni les chants, ni les bois,
+[p. 59] Niles hameaux, ni les chants, ni les bois,
 Niles jardins, ni les murs, ni les toits, A
 Niles travaux, ni l'honneur, ni la foi, FAR
 Pendant qu'au loin tout tombe en désarroi, 1,402
@@ -987,7 +987,7 @@ Pendant qu'au loin dans un bal outrageant,
 La pourriture et la perdition
 Font tournoyer les arbres et les gens...
 
-Le La nuit est close et dans sa passion
+Le [p. 60] La nuit est close et dans sa passion
 nn: La pauvre femme obstinément marmonne; à
 Des mots d'amour ou de contrition,
 Dans ses jupons un maigre chat ronronne,
@@ -1013,7 +1013,7 @@ Les Dont tout le corps à la tâche est rivé..
 
 De "PAREIL À LA FILEUSE LAS
 
-Cette fileuse en délire se fond, 6 a
+[p. 61] Cette fileuse en délire se fond, 6 a
 Laisse tomber au carreau sa quenouille, TRS
 Laisse tomber ses deux mains et son front; Me
 Les oraisons et le fil, tout s'embrouille, En.
@@ -1032,7 +1032,7 @@ Elle filait, modeste filandière, “13
 
 RNA de TE
 
-LES Il est aussi comme l'heure dernière
+LES [p. 62] Il est aussi comme l'heure dernière
 RUE ô De Vivien, neveu du preux Guillaume,
 Aux Aliscamps, la plaine meurtrière.
 Que serviraient les onguents et les baumes? JTE
@@ -1048,7 +1048,7 @@ Le calme naît, le jour éteint ses feux... MA
 L'oncle Guillaume a couché sous un hêtre STE
 : AREA L'enfant tout blanc, mais qui respire un peu. An
 
-Guillaume a ses hommes disparaître
+[p. 63] Guillaume a ses hommes disparaître
 Parmi les flots de la paiïennerie
 En combattant pour Jésus, notre Maître:
 sa Tous ces Chrétiens dans la Mahommerie, s. TES
@@ -1072,7 +1072,7 @@ Et vous aurais délié de vos torts... “LR
 
 Il est aussi! à
 ,
-Et là sur moi, j'ai dans cette aumônière
+[p. 64] Et là sur moi, j'ai dans cette aumônière
 Du pain bénit sur l'autel Saint-Germain.
 J'aurais sur vous récité mes prières,
 Puis vous aurais fait manger de ce pain,
@@ -1095,7 +1095,7 @@ Sire Guillaume, agenouillé, le fait,
 Avec un bras, dossier rude et solide,
 Se relever vers les Anges de paix...
 
-Dee De l'autre main, tout doucement, il guide TE
+Dee [p. 65] De l'autre main, tout doucement, il guide TE
 La faible main qui se bat la poitrine
 Puis il entend passer l'aveu candide….
 P. Au nom de Dieu, amoureuse victime,
@@ -1119,7 +1119,7 @@ pee Etles maisons, les celliers et les granges?
 Salomé.
 
 Mais il n'est pas
-Et les enfants, les femmes... et Guibourg, à
+[p. 66] Et les enfants, les femmes... et Guibourg, à
 Sa femme à lui, sa sœur, sa douce amie
 Qui dit là-bas ses Heures, nuit et jour?
 Pour balayer cette tourbe honnie
@@ -1133,7 +1133,7 @@ Le long regard généreux et hardi
 De saint Michel, glissant vers le blessé
 Pour emporter son âme en Paradis.
 
-É. Mais il n'est pas comme ces pacifistes: -
+É. [p. 67] Mais il n'est pas comme ces pacifistes: -
 Qui dans les alcôves humanitaires, TES
 Sur les poufs des boudoirs socialistes, Re:
 ! 3 - Dans les salons, les gazettes, les chaires,
@@ -1150,7 +1150,7 @@ Chez les larrons, chez les entremetteurs,
 Chez les malins qui cachent les farines,
 
 Mais il n'est pas be:
-Chez les escrocs et les maïîtres-chanteurs,
+[p. 68] Chez les escrocs et les maïîtres-chanteurs,
 Chez les vendeurs de femmes et de titres,
 
 A Chez les gâcheurs et chez les saboteurs,
@@ -1175,7 +1175,7 @@ Dans les accords flous et non cadencés,
 Dans un concert de mous bruissements,
 : Dans la musique en veine de glousser,
 
-Dans les salons unifiés dûment, Ke:
+[p. 69] Dans les salons unifiés dûment, Ke:
 
 Dans les boudoiïirs dûment sociologues,
 
@@ -1215,7 +1215,7 @@ Pour demeurer de maîtres ironistes, FAR
 
 x. Pour inventer des plastrons de chemise, ne
 
-VAS Pour conserver leur place dans la danse,
+VAS [p. 70] Pour conserver leur place dans la danse,
 Pour conserver rentes et pensions, no.
 Pour conserver leurs jetons de présence, AVE
 SRE Pour conserver leurs décorations, tes
@@ -1236,7 +1236,7 @@ Vendraient les cieux où nos âmes s'abreuvent, Le
 Nos blés, nos grains et les plaines picardes LES
 Avec les gars, les filles et les veuves, 1208
 
-Vendraient nos toits, nos meubles et nos hardes, LES
+[p. 71] Vendraient nos toits, nos meubles et nos hardes, LES
 Vendraient les tours, les nefs et les vitraux CLÉS
 É Et les clochers avec leurs savoyardes, ne
 Les Et cette Flandre où l'on boit à pleins brocs,
@@ -1254,7 +1254,7 @@ Vendraïent aussi, dans leur ignoble peur, de RUN À
 Denis, Martin, Geneviève et ce roi ‘KE
 
 Mais il n'est pas
-Mais ils vendraient aussi les vastes bois,
+[p. 72] Mais ils vendraient aussi les vastes bois,
 Le daim qui fuit avec le cerf qui brame
 Et saint Hubert, saint Fiacre et saint Eloi,
 Mais ils vendraient tous les draps de nos femmes,
@@ -1276,7 +1276,7 @@ Tout ce qui mène à tout ce que l'on aime,
 A ce foyer, nid d'ombre et de repos,
 Au proche puits comme au rivage extrême,
 
-A cette église, à ces mouvants drapeaux,
+[p. 73] A cette église, à ces mouvants drapeaux,
 
 . 4 Aux champs dorés, à ce champ de bataille,
 Au beau vignoble, au frisson sous la peau, Er.
@@ -1298,7 +1298,7 @@ Re: Les fleurs du champ, les pignons de la rue
 Et dans le creux de ce sillon qui fuit
 Les nobles que pousse la charrue.
 
-FRÈRE Il est aussi comme, devant les Mages,
+FRÈRE [p. 74] Il est aussi comme, devant les Mages,
 L'Étoile qui guidait
 qui guidait leur caravane
 Mens Au cours de ce premier pèlerinage.
@@ -1314,7 +1314,7 @@ b. Mères des ans, des semaines, des mois,
 MS: Mais au-dessous l'Étoile prophétique,
 Des Africains et des Asiatiques, TRÈS
 
-. Mais au-dessous l'Étoile bienheureuse À se
+. [p. 75] Mais au-dessous l'Étoile bienheureuse À se
 Qui cheminait dès l'enfance du monde Me
 Entre les flots lactés des nébuleuses,
 
@@ -1335,7 +1335,7 @@ Glissait aux cieux plus libre et plus légère De ne
 
 Vers l'humble paille et l'Enfance divine. BRTies
 
-Il est aussi comme le soir tombant Le
+[p. 76] Il est aussi comme le soir tombant Le
 Sur les rochers, les coteaux, les palmiers,
 à Les champs de blé, les cèdres du Liban,
 Comme ce soir où le long d'un sentier
@@ -1351,7 +1351,7 @@ Plus de ce pain rompu, donné par Lui, #4
 À Plus de repos sur l'épaule du Maître,
 Plus d'oraison le soir au bord des puits,
 
-ce Plus de leçons pour les princes des prêtres,
+ce [p. 77] Plus de leçons pour les princes des prêtres,
 Pour le docteur et pour le mauvais riche, Du
 Pour l'orgueilleux, le rapace, le traître. ATEN
 Les voyageurs sentent leur âme en friche,
@@ -1373,7 +1373,7 @@ Et les voici venus au croisement
 De leur chemin avec d'autres chemins: Lea
 ._ Un homme est là dans son long vêtement;
 
-"4 À Un homme est là dans le soir incertain
+"4 [p. 78] À Un homme est là dans le soir incertain
 Qui méle et fond les choses peu à peu, “4
 SE Un homme est là, vague, dans l'air éteint. « Ils se saluent, ils échangent des vœux, nas
 Et les voilà tous les trois qui cheminent,
@@ -1395,7 +1395,7 @@ es « Ce qui advint chez nous avant-hier?
 « Lui le Promis, l'Attendu, le Messie,
 à « Lui qui versait du baume sur nos cœurs, Ce
 
-« Qui remplissait toutes les prophéties,
+[p. 79] « Qui remplissait toutes les prophéties,
 « Qui guérissait l'aveugle et le muet, FOR
 « Qui nettoyait l'âme sale et rancie,
 « Qui pauvrement, petitement vivait,
@@ -1416,7 +1416,7 @@ Me Et le beau lys mieux habillé qu'un roi, TES
 Etle pasteur attentif à ses bêtes
 Et le festin des Noces qui s'apprête, ES
 
-Et dans la nuit les dix Vierges parées,
+[p. 80] Et dans la nuit les dix Vierges parées,
 é Les cinq avec des Lampes pleines d'huile,
 Les cinq ayant omis de s'éclairer… à
 É Ils vont tous trois, et les récits défilent,
@@ -1438,7 +1438,7 @@ Une servante erre et vaque au diner.
 ; A pas légers s'approche quelquefois A
 “nt De l'étranger muet et méditant.
 
-Mais celui-ci, tout à coup, de la voix +0
+[p. 81] Mais celui-ci, tout à coup, de la voix +0
 ; Dont ils aimaient le son doux, grave et pur,
 Dit aux amis: « Hommes de peu de Foi!
 4 « Ignorez-vous que, selon l'Écriture, se es
@@ -1462,7 +1462,7 @@ QEt ce grand cri tombant de la colline.
 ARRET »
 
 Il est aussi Pres, ES
-L'étranger parle, et la foi des enfances RAS
+[p. 82] L'étranger parle, et la foi des enfances RAS
 Rentre soudaine au cœur des deux amis
 Voici mourir ténèbres et silence;
 L'étranger parle et brille dans la nuit
@@ -1484,7 +1484,7 @@ Qrs « Remplis de grain qu'on n'épuisera pas;
 K. « Malgré les coups, la torture et la mort, Me.
 « Malgré la honte et la geôle et les chaînes,
 
-114 « Malgré Satan qui vous lèche ou vous mord, 7 1 #4 #4
+114 [p. 83] « Malgré Satan qui vous lèche ou vous mord, 7 1 #4 #4
 « Malgré le jeu des oublis, des silences, RES
 Re. « Malgré l'envie et les princes de l'or, 1} TETE
 Le « Malgré la nuit qui baigne vos souffrances
@@ -1506,7 +1506,7 @@ dit. Tous deux L'écoutent, haletants, te
 pet Tous deux voudraient qu'Il ne s'arrêtät plus.
 Mais Il retourne au Père qui L'attend. LTÉE
 
-Iiest parti vers l'aube des élus; CONCERTS
+[p. 84] Iiest parti vers l'aube des élus; CONCERTS
 Car Il demeure au Vin qu'il a versé. .
 HER Il est aussi l'apôtre qui d'abord ne,
 Ayant honni Dieu présent parmi nous,
@@ -1518,7 +1518,7 @@ Quand le soleil s'éteint dans les cieux roux...
 É je De notre Dieu tamentable apparu,
 11 prêcher de rivage en rivage, +.
 
-Il dans ses guenilles et pieds nus
+[p. 85] Il dans ses guenilles et pieds nus
 EX. Quand il n'a point quelques mauvais souliers,
 
 Il va, boiteux, pleurant sur ce qu'il fut, oe.
@@ -1544,7 +1544,7 @@ Parmi les fleurs de la molle indolence,
 
 Parmi le meurtre et la chanson des flûtes,
 
-RSS": Parmi les voix de ruse et de jactance, Mai AQU
+RSS": [p. 86] Parmi les voix de ruse et de jactance, Mai AQU
 A Parmi les voix des vendeurs au marché, FETES
 HAS Parmi les voix des vendeurs d'éloquence, has
 Parmi les ripailles des débauchés,
@@ -1566,7 +1566,7 @@ ne Et le voilà qui va dans les haros,
 Dans les sifflets des morveux et des pitres,
 Un. Dans la torpeur des hommes de bureau,
 
-Dans le niaïis sourire des behtres,
+[p. 87] Dans le niaïis sourire des behtres,
 mar. Dans l'infatuation des docteurs, 2 VETTEE
 ARS Dans ce bourbier que font l'or et les titres. de) “1
 Il est mal vu des illustres voleurs,
@@ -1598,7 +1598,7 @@ Ce jardin frais de mousse et de sureaux, he.
 - Cette chapelle où mon guide officie,
 Ces vieux en drap, ces vieilles en sarrau, ne:
 
-Dans le dortoir ces malades assis, Re.
+[p. 89] Dans le dortoir ces malades assis, Re.
 De - Ce parloir sombre où la Vierge rayonne, SE
 Ces longs couloirs et cette pharmacie
 Où travaillaient sans cesse les trois nonnes, De:
@@ -1621,7 +1621,7 @@ Qui est leur Mère en Son Éternité;: 1130
 
 asie À
 
-Sourire uni comme la robe en serge, RAA LEE
+[p. 90] Sourire uni comme la robe en serge, RAA LEE
 REC: Comme ce lin qui les recouvre d'ailes, De
 de À Dore
 Comme ce jour, ce demi-jour de cierges;
@@ -1642,7 +1642,7 @@ RE: Entre les bras de Celle qui console, ÊÈL,
 
 “3 L'Enfant Jésus les regarde sourire.
 
-Il est aussi pareil à la brebis, (728 ne,
+[p. 91] Il est aussi pareil à la brebis, (728 ne,
 Re. A l'âme de la sœur aux yeux modestes 2 REIN
 Se nourrissant de lait et de pain bis SÈCHE
 Qui dès l'aube abattre ses mains prestes CORRE
@@ -1657,7 +1657,7 @@ Qui elle aussi se lève de bonne heure
 Et qui ne connaît pas la nonchalance, 5 #.
 
 Il est aussi ne
-Et toutes deux portant la bonne humeur,
+[p. 92] Et toutes deux portant la bonne humeur,
 ; - Le pain, le vin, les doux soins, les remèdes,
 Toutes les deux, grande et petite sœur,
 Toutes les deux grimpent aux marches raides,
@@ -1679,7 +1679,7 @@ Et ce taudis noirâtre est un palais
 Quand toutes deux, trésorières de foi,
 Sans marchander y répandent la paix...
 
-Dieu, bénissez le sourire, les doigts,
+[p. 93] Dieu, bénissez le sourire, les doigts,
 Le blanc bonnet, les pas trotte-menu,;.
 mes Les yeux décents et la glissante voix:
 De la petite sœur qui est venue TER
@@ -1697,7 +1697,7 @@ Aux pieds de Dieu l'éternelle parole “44
 
 Et s'imprégner de l'éternel regard,
 
-Pendant que Marthe active se désole MAUR
+[p. 94] Pendant que Marthe active se désole MAUR
 ; De rester seule à chauffer le repas ES
 Et n'a plus âme à qui faire l'école.
 ne Marthe est ici, chez nous, n'en doutez pas, LEE
@@ -1719,7 +1719,7 @@ S'agenouiller très-bas sur le dallage,
 Obscurément la lampe de l'autel,
 pe:, Un front de marbre, un cuivre d'encoignure. ù De
 
-Elle écoutait notre Maître éternel
+[p. 95] Elle écoutait notre Maître éternel
 Pour ceux qui ne veulent pas l'écouter,
 PES Pour les distraits, les sourds et les charnels,
 Pour le malin qui prend ses sûretés,
@@ -1742,7 +1742,7 @@ Et vous savez que leur ménagerie
 Ne gagne rien que pauvreté finale,
 É Que camelote et que verroterie,
 
-Et vous savez que c'est vous sur les dalles
+[p. 96] Et vous savez que c'est vous sur les dalles
 Où vous mettez vos agenouillements
 Auprès des trois Vertus théologales,
 Que c'est vous seule en vos recueillements;

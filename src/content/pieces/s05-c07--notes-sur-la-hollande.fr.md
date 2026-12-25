@@ -66,7 +66,7 @@ est si spécial et si rare. Promeneur oisif dégagé de
 toute préoccupation d'affaires ou d'étude, je m'y suis
 
 je Henri Michel
-6 simplement mêlé dans les villes à la vie des rues,
+6 [p. 6] simplement mêlé dans les villes à la vie des rues,
 autant qu'on le peut en des courses hâtives; ai parcouru, comme il convient, les musées admirables de
 la Haye et d'Amsterdam. Mais je m'étais promis à
 À l'avance de ne pas tenter de tout voir. La curiosité du
@@ -96,7 +96,7 @@ horizons fermés au loin par la blonde ondulation des
 dunes ou la ligne sérieuse d'une digue, la Hollande
 tout entière est comme une vaste demeure close, pleine
 
-d'air, d'ombres et de lumière, de silence et de mouvement. Bien que l'espace y soit très libre etle payspartout découvert, l'homme ici a toujours l'impression
+[p. 7] d'air, d'ombres et de lumière, de silence et de mouvement. Bien que l'espace y soit très libre etle payspartout découvert, l'homme ici a toujours l'impression
 d'être étroitement et doucement chez lui. Tous les
 tableaux des maîtres hollandais, — si l'on en excepte
 Rembrandt et Ruysdaël dont il faut parler à part, —
@@ -125,7 +125,7 @@ interversion d'un charme étrange, de grandes barques
 avec leurs mâts et leur voilure y traversent des prairies
 dans les étroites rainures de canaux qu'on ne voit pas,
 
-et parfois des troupeaux de bœufs, les pieds dans l'eau
+[p. 8] et parfois des troupeaux de bœufs, les pieds dans l'eau
 basse où le ciel se reflète, y paraissent brouter une
 pâture de nuages.
 
@@ -161,7 +161,7 @@ qui s'afline et s'approfondit par sa durée même.
 C'est ainsi, d'ailleurs, que vécut le plus souvent le
 peuple de ce pays. Le réalisme de ses peintres est toujours comme pénétré de conscience. Descartes le choisit
 
-entre tous pour y venir poursuivre sa méditation et y
+[p. 9] entre tous pour y venir poursuivre sa méditation et y
 trouver le silence et la suite de vie dont Spinosa se
 montra, après lui, si jaloux. Et l'on peut, semble-t-il,
 reconnaître d'autres effets des mêmes goûts et d'une
@@ -192,7 +192,7 @@ poudré d'or. Cette sensibilité du paysage, d'un paysage
 fait de rien, est le grand charme de ce pays. C'est
 comme un délicat visage pâle, où le sang est pourtant
 
-à fleur de peau, qu'un sourire des yeux transfigure et
+[p. 10] à fleur de peau, qu'un sourire des yeux transfigure et
 où se reflètent les plus fugitives impressions.
 Deux ou trois fois, au cours de sa brève navigation,
 le bateau quitte les larges eaux de l'Escaut ou de la
@@ -220,7 +220,7 @@ clairs, la bouche édentée sous le nez pointu. Il suit la
 manœuvre des éclusiers de son regard fixe de vieux
 paysan, et je ne l'ai point vu bouger d'une ligne tout le
 
-temps que nous restâmes là. Mais le plus attrayant de
+[p. 11] temps que nous restâmes là. Mais le plus attrayant de
 la scène était assurément deux fillettes de sept ou huit
 ans, vêtues pareillement d'une robe noire, un peu
 ample, à la taille haute, et d'un corsage de velours. Un
@@ -249,7 +249,7 @@ qu'adoucit encore l'ombre des grands arbres, hommes
 et femmes vont sans hâte et tournent la tête ou s'arrêtent un moment pour nous voir passer. Le hennissement d'un cheval ou le beuglement d'une vache répond
 par instants au sifflet du vapeur; mais ces rares bruits
 
-s'harmonisent au tableau de vie et ne paraissent pas
+[p. 12] s'harmonisent au tableau de vie et ne paraissent pas
 en rompre le silence. Mouvement des voiles, glissement des nuages, routes passantes, ailes mobiles des
 moulins à vent, — le mouvement silencieux, c'est
 encore là une impression qui demeure.:
@@ -279,7 +279,7 @@ efforts et sans heurts du présent au passé, comme elle
 se fait de la nature à l'homme. Étant peu tourné vers
 le rêve, ce peuple a mis dans l'humble réalité toute la
 
-poésie qui est en lui. Son ingénieuse bonhomie le sauve
+[p. 13] poésie qui est en lui. Son ingénieuse bonhomie le sauve
 de la vulgarité et atteint à l'harmonie et à la profondeur à force de sincérité. L'adaptation et l'aménagement des choses aux fins de l'intime vie humaine, c'est
 le charmant secret qu'il a toujours à nous apprendre.
 On le pressent déjà rien qu'à traverser la campagne
@@ -309,7 +309,7 @@ plutôt une jeune ville. À quoi tient donc son originalité, par où nous touch
 est-elle bien un de ces lieux d'élection où l'on peut
 goûter dans l'air même qu'on respire quelque chose
 
-À d'invisible et d'unique, une âme singulière qu'on ne
+[p. 14] À d'invisible et d'unique, une âme singulière qu'on ne
 
 É trouverait pas ailleurs? Ce qu'on y goûte, me semble-
 
@@ -360,7 +360,7 @@ ma chambre, d'aller passer une petite heure au café de
 
 l'hôtel, le temps de somnoler un moment dans la fumée
 
-d'un cigare. La disposition des cafés hollandais est
+[p. 15] d'un cigare. La disposition des cafés hollandais est
 assez particulière. A la vérité, ce qui les distingue tient
 à peu de chose; mais rien ne révèle mieux le caractère
 d'un peuple que tels légers détails de ses habitudes et
@@ -388,7 +388,7 @@ plaisanteries, un baiser sonore, enveloppé d'une bourrade. Cette animation et c
 sans gouaillerie et sans fièvre, avec je ne sais quoi
 d'honnête, de tranquille et de bon enfant. A la Haye,
 
-c'est le Spui Straat qui prend chaque soir cet aspect
+[p. 16] c'est le Spui Straat qui prend chaque soir cet aspect
 de kermesse, et c'est précisément sur le Spui Straat que
 se trouvait le café de l'hôtel où j'étais descendu. Rien
 de saisissant comme de voir s'encadrer aux baies de la
@@ -420,7 +420,7 @@ qu'il nous fait pressentir de l'intérieur, une grâce
 hospitalière, une vie pleine et souriante, un goût
 et des habitudes de confort qu'on devine l'ordre et
 
-la règle des plus humbles maisons comme des plus
+[p. 17] la règle des plus humbles maisons comme des plus
 opulentes.
 
 Il faut bien entendre qu'il ne s'agit pas de ce confortable qui, sous prétexte de commodité, ne sert qu'à
@@ -448,7 +448,7 @@ Voilà ce que j'ai cru entrevoir ou deviner derrière les
 façades brunies des hôtels du Lange Voorhout ou derrière les grilles des jardins du Wilhelm Park. Les
 pelouses vallonnées, d'un vert si profond qu'il étonne et
 
-retient les yeux, imposent aux allées, depuis la grille
+[p. 18] retient les yeux, imposent aux allées, depuis la grille
 jusqu'au perron, une courbe avenante qu'il y aurait
 plaisir à suivre. Sur les balcons, des faïences et des
 fleurs; des fleurs encore derrière les vitres des vérandas; et, parfois, par une fenêtre entr'ouverte, un pli de
@@ -477,7 +477,7 @@ celui de la Haye et d'Amsterdam. Autant l'une des deux
 capitales hollandaises évoque l'idée d'une existence
 calme qui n'a plus qu'à jouir d'elle-même et n'a conservé d'activité que juste ce qu'il en faut pour la pleine
 
-conscience de son élégance et de son bien-être, autant
+[p. 19] conscience de son élégance et de son bien-être, autant
 l'autre, la capitale de la mer, étonne par l'animation de
 ses rues, son mouvement et son trafic de cité marchande. Place de banque et place de commerce, c'est
 à toute heure, dans tous les quartiers, le grouillement
@@ -507,7 +507,7 @@ l'Ij. Les canaux concentriques, en lignes parallèles et
 brisées, les rues qui les coupent dans le sens des
 rayons d'un cercle, imitent les fils de la toile, d'autant
 
-plus enchevètrés et pressés, qu'ils se rapprochent du
+[p. 20] plus enchevètrés et pressés, qu'ils se rapprochent du
 centre; et ce centre lui-même, le cœur de toute la
 figure, c'est la place du Dam, entre la Bourse et le
 Palais, où la vie de la cité bat son plein.
@@ -537,7 +537,7 @@ sur le monde, on dirait plutôt qu'il ramène le
 monde vers lui. Le mouvement des navires, le va-etvient des matelots suggèrent, je ne sais comment, des
 idées de retour plus que de départ. Les vieilles barques
 
-avec leurs voiles affaissées, le long des quais trempés
+[p. 21] avec leurs voiles affaissées, le long des quais trempés
 par la brume, y sont revenues vers les vieilles maisons
 qui les regardent de leurs innombrables petites fenétres. N'ont-elles pas avec celles-ci comme un air de
 parenté, la même architecture en hautes lignes verticales, la même couleur, la même odeur de bois mouillé?
@@ -563,7 +563,7 @@ viennent d'outre-mer et celles qui sont demeurées
 d'outre-temps, tout ce qui contient mystérieusement du
 soleiLet de la vie, prend un pouvoir intense de fascination sous ce ciel pluvieux, dans ce pays de marais,
 
-dans cette ville fourmillante et compliquée faite de
+[p. 22] dans cette ville fourmillante et compliquée faite de
 cachettes et de recoins. Il faut voir au Jardin des
 plantes la flore exotique amenée du Japon et de la
 Guyane, des îles de la Sonde. C'est la vision d'un
@@ -597,7 +597,7 @@ le comprend après l'avoir vue. Chaque maison est elle-
 à même un retrait. Le soir surtout, quand les lampes
 s'allument derrière les petits carreaux des fenêtres, on
 
-imagine qu'il doit y avoir là plus qu'ailleurs de ces
+[p. 23] imagine qu'il doit y avoir là plus qu'ailleurs de ces
 solitaires vies humaines, penchées sur quelque minu- À
 tieuse besogne, toutes retirées en elles-mêmes et
 jalouses de leur huis clos. Le long des quais, dans les
@@ -624,7 +624,7 @@ visibles. Il y mêla d'autres clartés qui semblent issues
 du fond le plus secret de la conscience et de l'émotion
 humaines. Il ne voulut peindre des êtres que le reflet
 de leur vie intérieure. Il ne chercha dans les formes et
-dans les couleurs que leur essence lumineuse et l'enveloppa dans l'ombre pour la concentrer et la posséder
+dans les couleurs que leur essence lumineuse et [p. 24] l'enveloppa dans l'ombre pour la concentrer et la posséder
 mieux, comme un avare qui cache un trésor. — L'autre,
 ; du seuil de l'existence la plus humble et la plus fer-
 : mée, eut la vision de l'univers infini. Mais, par une con-
@@ -656,7 +656,7 @@ si rapidement traversée, des ciels, des eaux et des
 grands herbages dont je retrouvais partout dans les
 musées la vision calme et profonde, aux tableaux des
 
-vieux maîtres. Un attrait me ramenaïit vers cette nature
+[p. 25] vieux maîtres. Un attrait me ramenaïit vers cette nature
 sobre et claire que j'avais à peine entrevue. Je résolus
 de consacrer les dernières journées de mon voyage à
 quelque région bien paysanne, sans trop de passé historique ni de richesses d'art, où le silence et l'uniformité des choses fit le silence aussi dans l'esprit, laissät
@@ -687,7 +687,7 @@ cours en a brisé la force. Son glissement invisible ne
 fait qu'accumuler de nouveaux sables au long des;
 dunes. La mer est plus redoutable, et l'on a dû, de ce
 
-côté, élever contre elle la plus robuste digue des PaysBas. Dunes et digues encerclent l'ile tout entière et la
+[p. 26] côté, élever contre elle la plus robuste digue des PaysBas. Dunes et digues encerclent l'ile tout entière et la
 séparent des autres terres. Une haute clôture barre
 partout l'horizon comme les bords d'une large coupe.
 L'intérieur, avec sa petite ville centrale de Middelbourg, ses villages tranquilles, ses routes étroites, ses
@@ -718,7 +718,7 @@ rais de lumière blanche perçaient à travers la pluie.
 : Une clarté d'argent brillait à l'horizon sur les dunes,
 puis, furtivement, se glissait dans les labours et dans
 les pâtures, parmi les ombres des nuages. Il y avait
-alors comme un rapide scintillement aux menus détails du paysage, et ces frissons de la lumière, qui
+alors comme un rapide scintillement aux menus [p. 27] détails du paysage, et ces frissons de la lumière, qui
 semblaient élargir la plaine, y rendaient tout plus vif et
 plus léger, y faisaient saillir mille traits délicats qu'on:
 n'avait point aperçus, comme des hachures dans une
@@ -750,7 +750,7 @@ qui nous touchent du plus près. Nous les séparons de
 tout le reste pour en composer un petit monde privé
 qui se suffise à lui-même etn'emprunte rien du dehors.
 
-La plus furtive clarté, la plus timide chaleur de ce
+[p. 28] La plus furtive clarté, la plus timide chaleur de ce
 foyer secret a plus de prix pour nous que toutes les
 splendeurs extérieures. Aucune barrière ne paraît asse:
 EN sûre, aucun rideau assez épais pour soustraire au
@@ -782,7 +782,7 @@ poursuit, c'est l'assimilation parfaite; ce que l'on veut,
 
 (1) Dans la cité idéale l'amour justifie l'appropriation individuelle, et la limite. -
 
-c'est d'avoir si bien ramené cet autre à soi qu'on se:
+[p. 29] c'est d'avoir si bien ramené cet autre à soi qu'on se:
 reconnaisse en lui tout entier et qu'il n'ait plus rien de
 secret pour nous. Dans les paroles de notre amie, nous
 voulons retrouver notre propre pensée qui nous revient
@@ -812,7 +812,7 @@ de tous ces petits tableaux des maîtres hollandais, des
 intérieurs de Peter Hooch, des joyeusetés de Jean
 Steen, des scènes bourgeoises de Metzu, de Terbug, de
 
-À Gaspard Netscher. Le sujet, ici, n'est rien, et peu
+[p. 30] À Gaspard Netscher. Le sujet, ici, n'est rien, et peu
 É importe qu'il soit le plus souvent d'une familiarité qui
 touche à l'insignifiance et quelquefois à la grossièreté.
 Ce qu'il y faut admirer, c'est l'amour et le sens de la
@@ -844,7 +844,7 @@ est peu de chose à dire; mais ce qu'on ne peut dire, c'est
 tableau lumineux; c'est la transparence et la circulation
 de l'air, le recueillement du jardin et le mystère de sa
 
-perspective; le sentiment de calme et de paix qui enveloppe tout d'une discrète magie. Comme on sent que
+[p. 31] perspective; le sentiment de calme et de paix qui enveloppe tout d'une discrète magie. Comme on sent que
 rien, dans la maison silencieuse, n'est indifférent à ceux
 qui l'habitent! Cette peinture contre le mur, cette délivrance d'Andromède, quel thème merveilleux elle a
 fournir aux étonnements de l'enfant! Les losanges
@@ -868,7 +868,7 @@ un champ trop vaste pour ce dessein, il cantonne sa vie
 dans un système clos où rien ne se perdra de sa chaleur et de son expansion. Il se crée un empire dans un
 empire avec le secret espoir d'y trouver le terme deses
 
-1 désirs et le refuge où il pourra tenir enfin le repos et la
+1 [p. 32] désirs et le refuge où il pourra tenir enfin le repos et la
 sécurité.
 Que cette espérance soit vaine, la Hollande le nie,
 ne. non par des mots qu'on peut toujours soupçonner de
@@ -893,7 +893,7 @@ rien de nouveau?.. Il a fait grand vent, le vent n'a donc
 rien détruit? La foudre a grondé, la foudre n'a donc
 rien frappé, ni vos champs, ni vos bêtes, ni vos tures, ni vos travailleurs? Les enfants meurent, il
 a donc pas de deuils? On ne pleure donc jamais chez
-vous? Vous avez tous été amoureux, comment le saïiton? » C'est que l'écueil, c'est que le mensonge de l'intimité est précisément sa réussite même. Croire toucher
+vous? Vous avez tous été amoureux, comment le saïiton? » C'est que l'écueil, c'est que le mensonge de [p. 33] l'intimité est précisément sa réussite même. Croire toucher
 le terme, c'est ne pas comprendre qu'il n'y a pas de;
 terme; penser tenir le bonheur, c'est en méconnaître
 l'énigme. Le rythme de nos désirs est plus compliqué,
@@ -921,7 +921,7 @@ Cela pourtant ne suflit pas. Dans la maison de la Marthe
 hollandaise, toutes les fleurs coutumières, les jacinthes
 et les tulipes qu'elle cultive avec tant de soin, nous lasseront vite après nous avoir charmés quelque temps, si
 
-! Magdeleine, occupée d'un plus haut souci, n'a su y
+! [p. 34] Magdeleine, occupée d'un plus haut souci, n'a su y
 garder, fraîche et vivante, la fleur passionnée de son
 rêve.
 Est-ce à dire qu'à cette pénétrante vie intime il faille
@@ -952,7 +952,7 @@ puisse, sans en franchir le seuil, si l'on a le cœur
 ; attentif, écouter un murmure infini. Rien n'est si connu
 qui ne soit encore à connaître; rien n'est si sûr qui ne
 
-soit fragile et précaire; rien n'est si proche qui ne soit À
+[p. 35] soit fragile et précaire; rien n'est si proche qui ne soit À
 lointain; rien n'est dit qui ne demeure à dire; rien Le
 n'est si familier qui ne puisse étonner par son mys- à
 tère.
@@ -982,7 +982,7 @@ la table un frugal repas d'auberge. Comme les deux
 disciples tiennent près d'eux, entre eux, l'ami divin:
 qu'ils ont rencontré sur la route! Qui pourrait le leur
 
-enlever dans l'abri secret où ils l'ont conduit, sous la
+[p. 36] enlever dans l'abri secret où ils l'ont conduit, sous la
 protection des épaisses murailles et de la porte massive? N'est-il pas d'ailleurs l'un d'entre eux, un homme
 comme ils sont? Il rompt le pain qu'ils vont manger
 ; ensemble; il parle, on voit trembler ses lèvres; et ses
@@ -1010,7 +1010,7 @@ délaissé toute la partie du ciel au-dessus de l'île. D'un
 côté, on ne voyait devant soi que le sable désert, la
 mer toute sombre et sans une voile, rudement fouettée
 
-par le vent, et des nuages confus et rapides qui s'engorgeaient à l'horizon. De l'autre, c'était le contraste
+[p. 37] par le vent, et des nuages confus et rapides qui s'engorgeaient à l'horizon. De l'autre, c'était le contraste
 de la campagne scintillante et rafraîchie, avec ses
 détails de vie champêtre, et, tout au loin, sur l'azur du
 ciel, le clocher, à peine visible, de Middelbourg. L'herbe
@@ -1032,7 +1032,7 @@ Nous publierons dans un cahier de la cinquième
 le relevé sommaire des romans et des contes pu |.
 758 dans la quatrième série de nos cahiers.
 
-Dans le neuvième cahier de la quatrième série, almanach des cahiers pour l'an 1903, nous avons publié,
+[p. 98] Dans le neuvième cahier de la quatrième série, almanach des cahiers pour l'an 1903, nous avons publié,
 d'après le Bulletin de l'Office du travail de novembre
 1902, et sous le faux-titre: courrier de France, un
 compte rendu de la, grève générale des mineurs; ce
@@ -1046,7 +1046,7 @@ Le Bulletin de l'Office du travail de novembre 1903
 publiait le compte rendu suivant, sous le titre: la grève
 des tisseurs d'Armentières et de la région:
 
-Le salaire des tisseurs de toile d'Armentières et de la
+[p. 99] Le salaire des tisseurs de toile d'Armentières et de la
 région avait été fixé par un tarif établi, en 1889, à la
 suite d'une grève. Ce tarif, plus élevé que celui des établissements similaires des autres centres textiles du
 Nord, avait subi de nombreuses variations. Sur certains
@@ -1067,7 +1067,7 @@ grève également; 5 établissements d'Armentières et
 2 d'Houplines étaient en chômage, avec un total de
 
 Bulletin de l'Office du travail
-1.100 grévistes. Le 4 octobre, la grève était générale
+1.100 [p. 100] grévistes. Le 4 octobre, la grève était générale
 dans les 37 tissages d'Armentières (11.000 grévistes) et
 les 10 tissages d'Houplines (4.000 grévistes). Du 5 au
 8 octobre, les grévistes se répandirent dans les centres
@@ -1094,7 +1094,7 @@ la dernière échéance de la loi du 30 mars 1900, réduisant à 10 heures au 31
 mêmes locaux, hommes, femmes et enfants, était
 motivée par les craintes qu'avaient fait concevoir aux
 
-ouvriers les vœux émis par les Chambres de commerce
+[p. 101] ouvriers les vœux émis par les Chambres de commerce
 de Lille (5 juin), Tourcoing (28 juillet) et Valenciennes
 (13 août). Les représentants des industriels visés parla
 
@@ -1127,7 +1127,7 @@ immédiate de la durée du travail à 10 heures, une
 augmentation de tarif compensatoire. À la Gorgue-
 
 Bulletin de l'Office du travail
-à Estaires, à Comines, à Werwicq, à Richebourg-l'Avoué,
+[p. 102] à Estaires, à Comines, à Werwicq, à Richebourg-l'Avoué,
 le travail fut repris le même jour. Les usines de Roncq
 rouvrirent leurs portes le 15; le 26, la grève était terminée à Roubaix. A Bailleul le conflit se prolongea
 jusqu'au 4 novembre, à Sailly-sur-la-Lys, jusqu'au
@@ -1155,7 +1155,7 @@ durée du travail. Les patrons mirent comme condition
 à leur acceptation la reprise du travail par les grévistes, avant tous pourparlers, « aux conditions du tarif
 de 1889, intégralement et loyalement appliqué dans
 
-toutes les usines ». Le préfet organisa un referendum
+[p. 103] toutes les usines ». Le préfet organisa un referendum
 qui eut lieu, le 18 octobre. Par 7.264 voix contre
 1.300, ces propositions furent repoussées, comme inacceptables, le tarif de 1889 ne réglant pas le salaire des
 ouvriers des filatures et des préparations. Cependant,
@@ -1188,7 +1188,7 @@ cas d'insuccès, après un délai à déterminer, le tarif de
 ne se trouvassent pas, du fait de l'augmentation des
 
 Bulletin de l'Office du travail
-frais de main-d'œuvre, en état d'infériorité vis-à-vis de
+[p. 104] frais de main-d'œuvre, en état d'infériorité vis-à-vis de
 leurs concurrents. Par lettre du 26 octobre, les patrons
 repoussèrent cette proposition. Le même jour, une filature d'Armentières rallumaïit ses feux et 192 ouvriers,
 sur 485 que comptait l'établissement, regagnaient l'atelier. Le Comité de la grève demanda au préfet de provoquer une entrevue entre les patrons et une délégation
@@ -1223,7 +1223,7 @@ pour les autres.
 Si tel est, et je n'en saurais douter, votre sentiment, je
 vous propose de mettre fin au conflit par un arbitrage.
 
-La mission donnée à l'arbitrage unique ou aux arbitres
+[p. 105] La mission donnée à l'arbitrage unique ou aux arbitres
 désignés par les deux parties pourrait être ainsi définie:
 
 1. — a-t-il lieu d'accorder aux ouvriers à façon, dans
@@ -1258,7 +1258,7 @@ d'ici au premier avril, la valeur d'une semaine de travail il concluait en ces t
 
 Bulletin de l'Office du travail
 
-vous ne resterez pas sourds à l'appel solennel que vous
+[p. 106] vous ne resterez pas sourds à l'appel solennel que vous
 
 adresse l'unanimité des représentants du pays et que
 
@@ -1312,7 +1312,7 @@ rétroactif à partir du jour de la reprise du travail.
 nouveau tarif de tissage destiné à remplacer, au premier
 avril prochain, le tarif de 1889, jugé défectueux et incomplet par les deux parties.
 
-Conformément aux engagements pris dans la réunion du
+[p. 107] Conformément aux engagements pris dans la réunion du
 30 octobre, il sera tenu compte dans l'établissement de ce
 tarif du préjudice causé à l'ouvrier par la diminution des
 heures de travail, conséquence de la loi Millerand-Colliard.
@@ -1350,7 +1350,7 @@ le lendemain samedi, à 9 heures. A cette date la grève
 continuait pour les ouvriers et les ouvrières de la
 filature et des tissages de la banlieue.
 
-é année. — 11 Prix du numéro: 20 centimes. Novembre 1993
+é [p. 108] année. — 11 Prix du numéro: 20 centimes. Novembre 1993
 1 (Ministère du Commerce, de l'Industrie, des Postes et des Télégraphes)
 Mouvement social en France
 Conciliation et arbitrage en octobre........
@@ -1365,7 +1365,7 @@ Allemagne: Revue du travail. — Placement. — Grèves.
 Autriche: Placement. — Grèves. — L'inspection du
 Belgique: Revue du travail. — Placement. — Grèves.
 
-Pages À
+[p. 109] Pages À
 
 Chine: Salaire et conditions du travail des ouvriers
 indigènes à Shanghaï et Hong-Kong........
@@ -1410,7 +1410,7 @@ premier ordre d'opérations, à qui nous devons laisser
 .- dation des cahiers, ils ont donné leurs souscriptions
 -. aux cahiers dès avant la fondation des cahiers sans
 « aucun esprit de retour; les souscriptions sont exacteseptième cahier de la cinquième série
-ment, absolument, parfaitement données; données au
+[p. 114] ment, absolument, parfaitement données; données au
 sens où donner et retenir ne vaut; ainsi nos souscripteurs sont littéralement avec nous les auteurs, les
 nourriciers et les fondateurs de nos cahiers; ils en sont
 les auteurs économiques ainsi que nos collaborateurs
@@ -1435,7 +1435,7 @@ car nous ne voulons pas condamner l'avenir; nous
 recevons de nos amis tant d'autres preuves de dévouement efficace et d'amitié que nous sommes obligés de
 croire que si les souscriptions mensuelles régulières que
 nous recevons sont aussi peu nombreuses encore au
-commencement de cette cinquième série, c'est uniquement parce que l'attention de nos amis ne s'est pas
+commencement de cette cinquième série, c'est [p. 115] uniquement parce que l'attention de nos amis ne s'est pas
 4 portée assez fermement sur ce moyen et sur son eflica-
 … cité. Nous ne saurions donc trop demander à nos amis
 à d'y penser, efficacement. Et l'on me permettra d'insister
@@ -1463,7 +1463,7 @@ d'exemplaires.
 à. Emprunt des cahiers. Nous avons nous-mêmes organisé, au cours de notre troisième série, une opération
 
 septième cahier de la cinquième série
-financière qui n'était pas une souscription extraordinaire collective, mais que nous avons nommée emprunt
+[p. 116] financière qui n'était pas une souscription extraordinaire collective, mais que nous avons nommée emprunt
 des cahiers; partant de la notion de l'emprunt comme
 il a cours dans les opérations financières bourgeoises,
 partant de la notion usuelle de l'emprunt, mais d'ailleurs considérant l'institution de nos cahiers et la
@@ -1491,7 +1491,7 @@ peuvent ne pas se représenter en valeurs espèces
 ni en valeurs marchandises dans nos inventaires; par
 exemple une souscription extraordinaire affectée par-
 
-à ticulièrement à la fabrication d'un cahier ou à l'achat
+[p. 117] à ticulièrement à la fabrication d'un cahier ou à l'achat
 d'un certain nombre d'exemplaires peut s'épuiser
 dans cet achat même et dans cette fabrication; au
 contraire les souscripteurs de parts sont des abonnés
@@ -1522,7 +1522,7 @@ destinée à nous garantir contre tous accidents; mais
 nos abonnés peuvent nous demander le remboursement
 
 septième cahier de la cinquième série
-de leurs parts; et allant au-devant de leur demande
+[p. 118] de leurs parts; et allant au-devant de leur demande
 nous nous réservons le droit de proposer nous-mêmes
 remboursement; et, à la rigueur, nous nous réservons
 de l'effectuer d'office; dans la première partie de l'opération même, et avant d'avoir obtenu sur son accomplissement des indications suffisantes, nous avons de
@@ -1550,7 +1550,7 @@ le renouvellement de polémiques anciennes, qui seraient
 justifiées, qui seraient justes, qui nous empêcheraient
 de travailler; mais c'est malheureusement un fait
 
-d'expérience aujourd'hui acquis que non seulement les
+[p. 119] d'expérience aujourd'hui acquis que non seulement les
 sociétés de librairie et d'édition, que dans tous les
 ; ordres du travail et de la production la plupart des entreprises prétendues socialistes fondées ces dernières
 années à grand renfort d'inaugurations et de statuts se
@@ -1582,7 +1582,7 @@ résultats d'un essai aussi rare; nous nous devons à
 nous-mêmes, nous devons au public, nous devons à nos
 
 souscripteurs, et à tous nos abonnés, de leur commuseptième cahier de la cinquième série
-niquer ici les résultats de cette opération; c'est un
+[p. 120] niquer ici les résultats de cette opération; c'est un
 compte que nous rendons, que nous devons rendre;
 dans cette opération même, et à ne considérer qu'elle,
 nous n'avons pas à récriminer; je ne m'étais pas
@@ -1610,7 +1610,7 @@ longtemps l'habitude; j'étais élève, boursier, de rhétorique ou de philosoph
 demandais à mes camarades leurs souscriptions pour
 Carmaux; et dès lors plusieurs amis accompagnaient
 
-mes démarches de leur amitié; c'était le temps des
+[p. 121] mes démarches de leur amitié; c'était le temps des
 
 grandes grèves, de la grande histoire, du bon travail et
 des grandes illusions; depuis j'ai découvert qu'il ne
@@ -1641,7 +1641,7 @@ gens que cette souscription n'incommoderait pas, par
 ces demi-bourgeois demi-capitalistes qui au lendemain
 d'une affaire inquiétante, aujourd'hui totalement oubliée, dépensèrent assez d'argent dans les entreprises
 de rénovation, de moralisation, quelquefois de révoluseptième cahier de la cinquième série
-tion; je m'étais trompé presque totalement; sauf de
+[p. 122] tion; je m'étais trompé presque totalement; sauf de
 - rares et d'honorables exceptions, les demi-bourgeois
 demi-capitalistes sur qui j'avais compté ne rendirent
 pas; les mêmes hommes qui ont à peu près laissé mourir d'inanition les Universités Populaires se préparaient
@@ -1669,7 +1669,7 @@ quoi le gouvernement des parlementaires politiques
 à radicaux et radicaux-socialistes, qui est éminemment
 un gouvernement de demi-bourgeoïis demi-capitalistes,
 
-À est aussi, de tous les gouvernements, le gouvernement
+[p. 123] À est aussi, de tous les gouvernements, le gouvernement
 le plus éloigné d'un gouvernement populaire.
 Quand vous allez trouver un capitaliste entrepreneur
 et que vous lui parlez d'entreprise, de fonds de roulement, de mouvement de fonds, de lancement, de mise en
@@ -1694,7 +1694,7 @@ elle vaut rigoureusement pour nos souscriptions mensuelles régulières, peut n'
 pauvre ou un misérable, qui sait donner; elle éloignera presque infailliblement un de ces politiques
 
 septième cahier de la cinquième série
-parlementaires, qui veulent tout tourner en intérêts
+[p. 124] parlementaires, qui veulent tout tourner en intérêts
 électoraux; elle éloignera presque infailliblement un
 de ces radicaux, et surtout un de ces radicauxsocialistes qui en toute matière, en matière politique
 et surtout en matière sociale, veulent donner et retenir; elle éloignera presque infailliblement un de ces
@@ -1722,7 +1722,7 @@ demandez pas de constituer une alimentation saine pour
 un enfant bien né qui a besoin de grandir; ils exigeront
 absolument que cet enfant soit préalablement rendu
 
-scrofuleux, si possible, ou qu'on lui casse au moins les
+[p. 125] scrofuleux, si possible, ou qu'on lui casse au moins les
 
 deux jambes; devenu sujet d'hôpital, quand une longue
 
@@ -1765,7 +1765,7 @@ de l'affaire Dreyfus; et commençant à se rassurer, elle
 
 septième cahier de la cinquième série
 
-. commençait à redevenir elle-même; je veux dire qu'elle
+. [p. 126] commençait à redevenir elle-même; je veux dire qu'elle
 commençait à redevenir paresseuse, avaricieuse; elle
 se désintéressait rapidement des entreprises qu'elle
 avait encouragées, fomentées, des entreprises qu'ellemême elle avait formées; par inertie elle condamnait à
@@ -1794,7 +1794,7 @@ pauvre, le misérable budget; je nai pu m'habituer
 encore à cette idée, je ne m'y habituerai jamais, que
 sur ma demande, ou ma recommandation, sur mon
 
-instance, ou enfin sur ma réquisition, il y a des hommes
+[p. 127] instance, ou enfin sur ma réquisition, il y a des hommes
 qui altèrent leur budget de famille; j'ai toujours professé que les devoirs de famille et que les devoirs d'état,
 que les devoirs simples, pauvres etnus, que les devoirs
 silencieux, obscurs et seuls et familiers, que les devoirs
@@ -1822,7 +1822,7 @@ années qui eût de moi l'idée qu'à vingt et quelques
 années j'avais de mes maîtres, et de mes entraîneurs,
 
 septième cahier de la cinquième série
-idée d'ailleurs qui ne n'était pas venue toute seule,,
+[p. 128] idée d'ailleurs qui ne n'était pas venue toute seule,,
 mais que l'on avait, qu'ils avaient eux-mêmes fortement contribué à me donner, par des moyens communément honnêtes, si je savais qu'il y eût un seul homme
 de vingt et quelques années qui eût de moi l'idée qu'à
 vingt et quelques années j'avais de Herr ou de Andler,
@@ -1847,7 +1847,7 @@ quand ils sont, par ailleurs, des hommes publics, ayant
 vigoureusement participé à des actions publiques,
 ayant publié, signé des livres, au moins des articles.
 
-Quand nous nous interdirions de les prononcer, respectueusement, des journalistes les publient, sans
+[p. 129] Quand nous nous interdirions de les prononcer, respectueusement, des journalistes les publient, sans
 ménagement. On me communique un article du
 Blas, numéro du 6 décembre 1903, intitulé la presse
 d'aujourd'hui, la Dépêche de Toulouse, signé Louis

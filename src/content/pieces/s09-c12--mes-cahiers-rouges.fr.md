@@ -5,7 +5,7 @@ lang: fr
 title: Mes cahiers rouges
 author: maxime-vuillaume
 isAvertissement: false
-wordCount: 22243
+wordCount: 22643
 ---
 Dans les vingt-et-un cahiers de leur troisième série,
 année Scolaire 1901-1902, nos cahiers ont publié:
@@ -116,7 +116,7 @@ un cahier blanc de 108 pages, marqué..... deux francs
 Le présent dousième cahier faisant suite à ce précédent dixième et à ce précédent onzième, et les cahiers
 rouges de notre collaborateur M. Maxime Vuillaume
 
-aux Cahiers de la Quinzaine
+[p. 247] aux Cahiers de la Quinzaine
 
 MaAxIME VUILLAUME. — mes cahiers rouges.— II. —
 un peu de vérité sur la mort des otages. — 24 et
@@ -147,7 +147,7 @@ trois cahiers à la suite.
 
 LIT. — quand nous faisions
 
-haie de 40 sai
+[p. 259] haie de 40 sai
 
 Premier mars 1871. Depuis le matin, les vainqueurs
 occupent les Champs-Élysées. Des drapeaux noirs
@@ -174,7 +174,7 @@ de France.
 
 quand nous faisions le Père Duchêne
 
-vient-il? Je me rappelle qu'il a quelque peu fait sa médecine. Je m'explique son uniforme. Tout le mondemat-il pas un uniforme? Gill (1) lui-même, le bon Gill, qui
+[p. 260] vient-il? Je me rappelle qu'il a quelque peu fait sa médecine. Je m'explique son uniforme. Tout le mondemat-il pas un uniforme? Gill (1) lui-même, le bon Gill, qui
 n'est cependant pas belliqueux, est apparu l'autre jour
 
 à notre brasserie de la rue Saint-Séverin, vêtu de pied
@@ -215,7 +215,7 @@ Allons à la Bastille.
 Administrateur du musée du Luxembourg sous la Commune.
 à Paris (1840). Mort à Paris (1885).
 
-Sur le parcours, tout le long de la rue de Rivoli, ce ne
+[p. 261] Sur le parcours, tout le long de la rue de Rivoli, ce ne
 
 sont qu'acclamations.
 
@@ -257,7 +257,7 @@ Siège, depuis le 31 octobre.
 
 Le quand nous faisions le Père Duchène
 
-mains se tendent. Les bouches grand ouvertes hurlent.
+[p. 262] mains se tendent. Les bouches grand ouvertes hurlent.
 Aussi loin que le regard peut porter, on ne voit que
 képis qui s'agitent, baïonnettes qui s'éclairent, bannières qui claquent. Des femmes élèvent au-dessus de
 leurs têtes leurs enfants, pour qu'ils conservent à
@@ -293,7 +293,7 @@ dût jamais finir.
 
 La République ou la Mort!
 
-A regret, nous nous sommes arrachés à l'enivrant
+[p. 263] A regret, nous nous sommes arrachés à l'enivrant
 spectacle. J'ai rendez-vous, rue du Croissant, avec Humbert. Un projet de journal. Non pas un journal à la vérité. Le cautionnement nous fait défaut. Maïs une suite
 de placards quotidiens, dans le genre des placards de
 la Révolution. Marat ou Hébert. L'Ami du Peuple ou
@@ -316,7 +316,7 @@ La maison d'édition Ferdinand Sartorius était alors rue de
 Seine, 27. Vermersch demeurait dans le même immeuble.
 
 quand nous faisions le Père Duchêne
-autrefois par Baudelaire, ce dont est très fier le maître
+[p. 264] autrefois par Baudelaire, ce dont est très fier le maître
 actuel du logis.
 
 — Oui, c'est sur cette table que Baudelaire a écrit
@@ -364,7 +364,7 @@ contre-révolution.….
 Le Grand Testament du sieur Vermersch. Une brochure,
 pages, chez l'auteur, rue de Seine, 27, 1868.
 
-Un peu plus loin:
+[p. 265] Un peu plus loin:
 - Numéro 260. La Grande Colère du Père Duckhesne,
 au sujet de la mort de Marat, assassiné à coups de couteau par une garce du Calvados.
 
@@ -400,7 +400,7 @@ Régamey, peintres et dessinateurs, étaient ses deux frères.
 Duchêne.
 
 quand nous faisions le Père Duchêne
-des deux initiales F..R. — ce fut plus que de la joie.
+[p. 266] des deux initiales F..R. — ce fut plus que de la joie.
 De l'enthousiasme.
 
 — Bravo! À quand le premier numéro! À quand la
@@ -443,7 +443,7 @@ Né à Poitiers (1845).
 
 (6) Passedouet (Auguste), journaliste. Maire du treizième arrondissement. Condamné à la déportation. Mort en Calédonie.
 
-Eugène Mourot, (1) moi — on avait décidé de lancer
+[p. 267] Eugène Mourot, (1) moi — on avait décidé de lancer
 quelque brülot, on frappait à la porte de la mère Gaittet.
 Je revois encore, à bientôt quarante années en
 arrière, la porte-cochère en plein cintre de la rue, l'allée
@@ -477,7 +477,7 @@ Rochefort. Condamné à la déportation.
 
 quand nous faisions le Père Duchêne
 
-— Le Père Duchéne ? —
+[p. 268] — Le Père Duchéne ? —
 
 Là. Au fond. La porte avec les marches.
 
@@ -518,7 +518,7 @@ nous dirigeant place Saint-Michel. La bande se réunissait alors au Café de la 
 ( Le Café de la Salamandre, place Saint-Michel, exactement
 aujourd'hui le numéro 4 du boulevard Saint-André.
 
-En route, nous avions raccroché Gill.
+[p. 269] En route, nous avions raccroché Gill.
 
 Au café, dans la salle du premier, nous trouvons
 Vallès, Longuet, Sornet, (1) — qui devait être notre
@@ -555,7 +555,7 @@ de lPéchange sous la Commune.
 
 quand nous faisions le Père Duchêne
 
-Où en prendre ?
+[p. 270] Où en prendre ?
 
 Nous sommes allés chez Vallée, l'imprimeur de la rue
 du Croissant (aujourd'hui l'Imprimerie de la Presse).
@@ -600,7 +600,7 @@ lui, c'est Aubouin.
 Nos deux commanditaires — car nous acceptons
 semblent ravis.
 
-Ça —
+[p. 271] Ça —
 
 — ira! déclarent-ils à l'unisson. Sûr que ça va
 s'enlever comme le Cri.
@@ -642,7 +642,7 @@ parut le 22 février 1871. Supprimé le 11 mars, en même temps que
 le Père Duchéne, le Vengeur (Félix Pyat),le Mot d'Ordre (Rochefort),
 la Bouche de Fer (Paschal Grousset), la Caricature (Pilotell).
 
-Il est bougrement en colère...
+[p. 272] Il est bougrement en colère...
 L'aflicher! Comment allons-nous annoncer aux « bons
 bougres de patriotes » l'apparition de notre journal?
 Le 5 mars, aux premières heures du jour, les murs
@@ -661,7 +661,7 @@ Achetez le Père Duchéne!
 (1) Voir la réductionde l'affiche sur papier rouge du Père Duchéne,
 dans les Murailles Politiques du 18 juillet 1870 au 25 mai 1871.
 
-Vermersch avait fait le premier article. Une grande
+[p. 273] Vermersch avait fait le premier article. Une grande
 colère. L'affaire des loyers était tout indiquée. Comment allaït-on payer ces trois termes de loyers du
 Siège !
 
@@ -701,7 +701,7 @@ chez Vallée.
 
 quand nous faisions le Père Duchêne
 
-Ce n'est pas dix mille qu'il nous fallut tirer à nouveau, mais vingt-cinq mille. Les pauvres machines
+[p. 274] Ce n'est pas dix mille qu'il nous fallut tirer à nouveau, mais vingt-cinq mille. Les pauvres machines
 plates demandaient grâce.
 
 Le soir, vers minuit — le deuxième numéro m'était
@@ -738,7 +738,7 @@ C'est le Père Duchène, qui vous le demande, à nos représentants du Peuple!
 
 L'armée de Paris — ce qui restait de l'armée — présentait, en ces tristes jours qui suivirent la capitulation,
 le plus lamentable des spectacles. Soldats errants, la
-peau de mouton qui les garantissait du froid aux avantpostes jetée sur l'épaule, l'uniforme souillé, débraillés,
+peau de mouton qui les garantissait du froid aux [p. 275] avantpostes jetée sur l'épaule, l'uniforme souillé, débraillés,
 sans armes, quelques-uns arrêtant les passants pour
 leur demander un secours — cela m'arriva — le désordre était à son comble. Et pourtant, cette armée
 pleine de rancœurs et tout près de verser dans la
@@ -770,7 +770,7 @@ par lui à Londres en 1859, reproduisant nos cinq premiers articles,
 signé de ses initiales.
 
 quand nous faisions le Père Duchène
-bougres de Strasbourg et de Metz sont sous le sabre de
+[p. 276] bougres de Strasbourg et de Metz sont sous le sabre de
 de Moltke et sous la schlague de Bismark.
 
 Venez avec nous, soldats!
@@ -786,7 +786,7 @@ faisions du reste aucune illusion à cet égard. Et chaque
 jour, nous attendions l'arrêté qui nous fermerait la
 bouche.
 
-Mort et Résurrection
+[p. 277] Mort et Résurrection
 Par une belle après-midi du 10 mars, nous étions tous
 
 trois occupés à rédiger notre numéro 6, quand, à travers
@@ -811,7 +811,7 @@ Humbert et Vermersch partaient pour Lyon. Moi, je
 restais à Paris, montant la garde. Le lendemain, on:
 ramasserait tout l'argent par les vendeurs. Et au
 large! S'il arrive quelque chose ici, eh bien! je m'arranquand nous faisions le Père Duchène
-; gerai. Du reste, nous conservons la composition du numéro. Ce sera toujours cela de fait.
+; [p. 278] gerai. Du reste, nous conservons la composition du numéro. Ce sera toujours cela de fait.
 Vermersch et Humbert, accompagnés de Simon, se
 mirent en route le soir même. Les affiches furent posées
 à Lyon. Mais il ne fut nul besoin de faire paraître le
@@ -827,7 +827,7 @@ Nous nous embrassâmes. C'est tout juste si nos larmes
 ne coulèrent pas dans les rognons sautés qui fumaient
 devant moi...
 
-dans la Fournaise
+[p. 281] dans la Fournaise
 
 Maintenant, c'est la fournaise, où nous allons tous
 trois nous jeter à corps perdu.
@@ -853,7 +853,7 @@ Je le vois tout de suite. Une large main tendue.
 factrice à la Halle. Le Père Duchéne a dit l'autre
 
 quand nous faisions le Père Duchêne
-jour qu'il fallait payer les Prussiens pour qu'ils fichent
+[p. 282] jour qu'il fallait payer les Prussiens pour qu'ils fichent
 le camp et que nous redevenions une nation libre. Moi,
 je n'ai pas d'argent. Maïs si vous voulez accepter cela,.
 je vous le donne.
@@ -899,7 +899,7 @@ sont tombés les bijoux de la brave citoyenne. (1)
 
 (1) Voir le numéro 40 du Père Duchéne (5 floréal/24 avril).,
 
-la Gommune Proclamée
+[p. 283] la Gommune Proclamée
 
 Vingt-huit Mars. Quatre heures. Je suis au beau mi-_
 lieu de mon article. Je n'ignore pas qu'au même instant,
@@ -926,7 +926,7 @@ revenir jadis, pendant le siège, couverts de boue, harassés, sentant la défai
 
 quand nous faisions le Père Duchène
 
-Comme ïls sont pimpants aujourd'hui, astiqués et
+[p. 284] Comme ïls sont pimpants aujourd'hui, astiqués et
 remis à neuf!
 
 Les tambours luisent et résonnent. Ce n'est plus la
@@ -963,7 +963,7 @@ La veille encore, je suis allé à l'Hôtel-de-Ville. Il paraît transfiguré.
 Hier, des barricades, des canons, des sentinelles qui
 vous interrogent avec défiance. Pour traverser la place,
 
-il faut suivre un à un, à travers une étroite trouée ménagée dans les pavés, le sentier que veillent jalousement les gardes, le fusil chargé. Une rangée de mitrail-;
+[p. 285] il faut suivre un à un, à travers une étroite trouée ménagée dans les pavés, le sentier que veillent jalousement les gardes, le fusil chargé. Une rangée de mitrail-;
 leuses défend la façade. Aux fenêtres, des groupes
 de fédérés. L'Hôtel-de-Ville a l'aspect d'une forteresse.
 Tout est changé aujourd'hui. Plus de grands airs belliqueux. Plus de barricades, plus de sentinelles. Couvrant la grande porte du milieu, cachant le Henri IV de
@@ -986,7 +986,7 @@ cuivres qui éclatent, vibrantes, les tambours qui battent,
 les ordres jetés d'une voix sonore.
 
 quand nous faisions le Père Duchêne
-Celui qui n'est pas là
+[p. 286] Celui qui n'est pas là
 
 Sur l'estrade sont groupés les membres du pouvoir
 d'hier et ceux du pouvoir nouveau, le Comité central et
@@ -1019,7 +1019,7 @@ cause avec Raoul Rigault, celui à la barbe, qui a un
 
 (1) Clément (J.-B.), journaliste et poète chansonnier, membre de
 
-lorgnon. Le grand pâle, aux pommettes saillantes, c'est
+[p. 287] lorgnon. Le grand pâle, aux pommettes saillantes, c'est
 Vermorel. Ce beau vieillard, à la longue barbe blanche,
 le regard encore pétillant, c'est Miot. (1) Il a été à Lambessa. C'est un vieux de la vieille. à À
 Il les nommaiït tous à la ménagère, qui l'écoutait,
@@ -1049,7 +1049,7 @@ par le gendarme Desmarets, le 3 avril 1857.
 comme doyen (sixième arrondissement). Délégué à la Banque de
 
 quand nous faisions le Père Duchêne
-qu'il était au Mont-Saint-Michel. Un vrai martyr, le
+[p. 288] qu'il était au Mont-Saint-Michel. Un vrai martyr, le
 citoyen Blanqui. —
 
 Vous vous trompez, citoyen, dis-je en intervenant.
@@ -1081,7 +1081,7 @@ s''illuminèrent. La Commune était installée.
 
 Je repris le chemin de la rue du Croissant. A la porte
 de l'imprimerie, je croisai un groupe de fédérés au
-milieu duquel parlait un lieutenant du 248°, mon bataillon du siège, le bataillon de Longuet. Il racontait ce
+milieu duquel parlait un lieutenant du 248°, mon [p. 289] bataillon du siège, le bataillon de Longuet. Il racontait ce
 qu'il avait vu sur la place de l'Hôtel-de-Viile. Il était
 tout au bas de l'estrade. Il avait pu, plus heureux que
 moi, entendre les discours.
@@ -1126,7 +1126,7 @@ délire.
 
 quand nous faisions le Père Duchène
 
-Lorsque, après dix années d'absence, l'amnistie me
+[p. 290] Lorsque, après dix années d'absence, l'amnistie me
 rouvrit les portes de Paris, ma première visite fut pour
 cet Hôtel-de-Ville que j'avais entrevu une dernière fois
 dans la bataille, rouge et flambant comme une forge.
@@ -1142,7 +1142,7 @@ trembler les colonnes du forum lors de la proclamation du nouveau César.
 
 III
 
-le Ganon du Père Duchéne
+[p. 291] le Ganon du Père Duchéne
 — Citoyen, vint nous dire un jour un de ces artilleurs
 de la Commune qui furent autant d'obscurs héros, nous
 vous attendons demain. Pas à la Porte Maillot, à celle
@@ -1166,7 +1166,7 @@ décidés. Et puis, ceux qui voudront filer, ma foi, je fer-
 
 quand nous faisions le Père Duchène
 
-Nous sommes aux alentours de l'Arc de Triomphe.
+[p. 292] Nous sommes aux alentours de l'Arc de Triomphe.
 De gros nuages de poussière montent, comme soulevés
 par les sabots d'un escadron.
 
@@ -1210,7 +1210,7 @@ clos, les rues désertes. Deux ou trois boutiques éventrées.;
 
 — Rue des Acacias — nous raconte un des rares
 
-passants, un obus est tombé dans la boutique du boulanger. Le garçon a été tué raide. La femme a eu la
+[p. 293] passants, un obus est tombé dans la boutique du boulanger. Le garçon a été tué raide. La femme a eu la
 jambe arrachée. Le patron est grièvement atteint. Ils
 sont tous deux, mari et femme, à Beaujon... Boulevard
 Pereire, au bureau de tabac, le gamin du buraliste
@@ -1237,7 +1237,7 @@ Ternes, que j'entrevoyais, ruinée et flamboyante,
 comme dans une perpétuelle tempête.
 
 quand nous faisions le Père Duchêne
-— Marche! marche! me disais-je. Qu'as-tu à hésiter?
+[p. 294] — Marche! marche! me disais-je. Qu'as-tu à hésiter?
 Et je marchai, très tranquille, jusqu'au chemin de
 ronde, où je sentis une main s'abaitre sur mon épaule.
 
@@ -1281,7 +1281,7 @@ avec sa petite barbiche blonde, ses yeux bleus et ses
 pommettes en dehors. Il nous a serré à tous la main, et
 il est reparti au grand galop par le chemin de ronde.
 
-A l'instant même où mon artilleur achevaïit son récit,
+[p. 295] A l'instant même où mon artilleur achevaïit son récit,
 use formidable détonation retentissait. Je crus qu'un Te a
 obus venait d'éclater à mes pieds. Involontairement je
 pliai le genou.
@@ -1301,7 +1301,7 @@ peur, n'ayant souci ni de la gloire, ni de la richesse, je
 me sentais tout petit, presque indigne de serrer leurs
 fortes mains.
 
-Henriette la jolie cantinière
+[p. 296] Henriette la jolie cantinière
 
 — Lieutenant, lieutenant !
 
@@ -1327,7 +1327,7 @@ chair de poule.:
 (1) Régère (Théophile), membre de la Commune (cinquième arron-:
 dissement). — Son fils, Henri Régère, avait été sous le siège capitaine adjudant-major du 248 bataillon. Il en prit le commandement pendant la Commune.
 
-— Mais enfin, où vas-tu ainsi, et pourquoi n'es-tu pas
+[p. 297] — Mais enfin, où vas-tu ainsi, et pourquoi n'es-tu pas
 à te reposer un brin avant de repartir?
 
 — Me reposer? Est-ce que j'ai besoin de cela? Nous
@@ -1370,7 +1370,7 @@ convoi jusqu'au Père-Lachaise.
 297 -
 
 quand nous faisions le Père Duchêne
-La belle fille eut comme un sursaut de révolte. Comment avais-je pu penser qu'elle manquerait à ses devoirs
+[p. 298] La belle fille eut comme un sursaut de révolte. Comment avais-je pu penser qu'elle manquerait à ses devoirs
 è de cantinière fédérée et de citoyenne!
 — Tu ne vois donc pas que je suis sur mon trenteet-un! me cria-t-elle avant de me quitter.
 Curieux type que cette Henriette — nous ne lui connaissions pas d'autre nom — qui s'était jetée, comme
@@ -1396,7 +1396,7 @@ Avant deux heures, j'étais devant le grand portail de …
 l'hôpital Beaujon.
 Quand vous serez devant ce portail, regardez-le. Sur
 
-ce mur, aujourd'hui remis à neuf, ont longtemps reparu
+[p. 299] ce mur, aujourd'hui remis à neuf, ont longtemps reparu
 -de petites taches blanches, qui étaient les traces des
 balles, Il y a comme cela, dans Paris, des angles de
 carrefours, des.façades de monuments, des cloîtres
@@ -1427,7 +1427,7 @@ Au moment où nous allions franchir la porte de
 l'amphithéâtre, une acclamation immense retentit.
 
 quand nous faisions le Père Duchêne
-Nous nous mîmes à une fenêtre du corridor. Au-dessous
+[p. 300] Nous nous mîmes à une fenêtre du corridor. Au-dessous
 de nous, un spectacle à la fois poignant et grandiose
 nous apparut. -
 
@@ -1466,7 +1466,7 @@ garda sa coiffure.
 
 Un garde se détacha du cortège, monta tranquillement les degrés, arriva en face de l'homme et, sans
 
-mot dire, d'un solide revers de main, fit voler le chapeau qui roula jusqu'à la chaussée.
+[p. 301] mot dire, d'un solide revers de main, fit voler le chapeau qui roula jusqu'à la chaussée.
 
 Quelqu'un le ramassa d'un coup de baïonnette. me
 
@@ -1500,7 +1500,7 @@ sa main.
 (2) Arnould (Arthur), membre de la Commune (quatrième arrondissement). Ancien rédacteur de la Marseillaise (1870).
 
 quand nous faisions le Père Duchêne
-à chaque pas. De chacune des voies qui coupent les
+[p. 302] à chaque pas. De chacune des voies qui coupent les
 boulevards se détachent des groupes de fédérés, qui
 viennent grossir le cortège. En passant devant les chars
 funéraires, les officiers saluent du sabre, les gardes se
@@ -1514,7 +1514,7 @@ Beaucoup versent des larmes. D'autres, qui veulent
 Je regarde ma petite cantinière. Elle marche très fière,
 en tête de sa compagnie. La pauvrette! Ses yeux, gonflés, humides de pleurs, brillent comme une source vive.
 
-Vingt-cinq mars, le matin.
+[p. 305] Vingt-cinq mars, le matin.
 
 Que fait Pyat? (1) Où est Pyat? Pourquoi n'a-t-il pas
 encore paru?
@@ -1539,7 +1539,7 @@ comme seul il sait vibrer... Nous le publierons dans le
 Duchêne.
 
 quand nous faisions le Père Duchêne
-Père Duchéne.. Nous le ferons afficher, s'il le veut...
+[p. 306] Père Duchéne.. Nous le ferons afficher, s'il le veut...
 : Nous ferons tout. Mais il nous faut l'appel...
 
 Rogeard n'hésite plus. Oui, il sait où est Pyat. Il est
@@ -1578,7 +1578,7 @@ quelque peu collaboré au Vengeur, supprimé le 11 mars
 
 Lo) Lachâtre (Maurice), éditeur, publia le grand dictionnaire désigné sous son nom.
 
-en même temps que le Père Duchéne — Pyat me tend DE
+[p. 307] en même temps que le Père Duchéne — Pyat me tend DE
 un papier. C'est notre appel. Était-il donc fait d'avance?
 
 — Lisez cela, citoyen.
@@ -1617,7 +1617,7 @@ et le donnait à la composition. L'épreuve qui lui était
 soumise était très interlignée. Sur ce canevas, il brodait, entre les lignes. L'esquisse se changeaït en un
 
 {1) Le texte entier dans le numéro 12 du Père Duchéne (7 gerquand nous faisions le Père Duchêne
-dessin aux couleurs éclatantes. Quand il avait trouvé
+[p. 308] dessin aux couleurs éclatantes. Quand il avait trouvé
 quelque flamboyante épithète, nous le voyions relever
 la tête, secouer sa crinière de vieux lion grisonnant,
 rouler ses yeux fulgurants, si gros et si brillants, qu'on
@@ -1653,7 +1653,7 @@ s'inclinant profondément.
 
 Un Vive la Commune! formidable, éclata. Les tambours battirent. La Marseillaise éclata, triomphante. Le
 
-bataillon s'éloigna, après avoir traversé la place, par la
+[p. 309] bataillon s'éloigna, après avoir traversé la place, par la
 rue de Rivoli.:
 
 Pyat était remonté. Il vint vers nous. A
@@ -1685,8 +1685,27 @@ Pilotell. Pyat le parcourt. Tout à coup, il se retourne
 vers moi, le doigt posé sur une ligne du texte.
 — Il ne faut jamais écrire cela! me dit-il avec une
 
-quand nous faisions le Père Duchène
-se dérober à Fhonneur de lutter pour le triomphe de nos
+quand nous faisions le Père Duchène [p. 310] poiute de mécontenlement. Il ne faut jamais écrire que la France est morte...
+
+Je relus le passage qui éveillait les susceptibilités de notre grand ami. J'avais écrit :
+
+« La Patrie est bien morte. Plus de bonnet phrygien, etc.. »
+
+— Non, non, répétait Pyat. Il ne faut jamais dire cela. La France n'est pas morte. Elle ne peut pas mourir.
+
+Ah ! c'est qu'il était patriote, le vieux Pyat. Et il ne badinait pas sur la tradition, la grande tradition du patriotisme révolutionnaire.
+
+Hélas! nous ne devions pas être longtemps amis. Bientôt l'attitude de Pyat à l'Hôtel-de- Ville nous sembla plutôt néfaste. Sa dispute avec Vermoi^el, l'âpreté avec laquelle il combattit son jeune collègue, qui devait, aux derniers jours, payer son courage de sa vie, nous éloignèrent de notre mentor. Le Père Duchêne dut attaquer Pyat à maintes reprises. Ce fut alors la brouille complète. Une discussion violente s'éleva vm soir. Le lendemain, Pyat ne revint pas s'asseoir, comme il le faisait tous les jours, à la table où il corrigeait son article. Nous ne nous revîmes plus. Et, faut-il l'avouer, nous en éprouvâmes, longtemps, un vrai chagrin.
+
+[p. 311] Rogeard
+
+Vingt-quatre avril. ïlixinbertet moi avons décidé d'aller passer la soii^ée rue de Madame, avec notre vieil ami Rogeard. Précisément, le Pèi^e Duchêne du jour lui consacre, ainsi qu'à Pyat, sa Grande Colère. Pyat et Rogeard viennent d'adresser leur démission de la Commime. Rogeard, que les électeurs du sixième arrondissement ont envoyé à l'Hôtel-de- Ville, refuse d'accepter son mandat. Il n'a été élu que par 2.292 voix. Cela ne lui semble pas suffisant. La loi de 1849 exige le huitième des électeurs inscrits. Rogeard n'a pas récolté ce huitième. Il ne se considère pas comme élu. (1)
+
+Nous avons déjà causé de cela avec notre ami. Nous lui avons fortement conseillé de passer outre. La Commune a besoin d'hommes de valeur. L'auteur des Propos de Labiénus ne peut pas, pour une cjuestion de légalité,
+
+(i) Les élections complémentaires du 16 avril avaient donné, pour le sixième arrondissement, les résultats suivants. Electeurs inscrits : 24.807; votants : 3.462. Courbet : 2.418 voix; Rogeard : 2.aga voix. La commission nommée pour la validation des élections (voir Officiel 20 avril) décida de valider tout élu ayant obtenu la majorité absolue des suftrag-es sur le nombre des votants. Courbet accepta. Rogeard refusa, expliquant son refus dans une lettre, insérée dans le Vengeur du 22 avril.
+
+[p. 312] se dérober à Fhonneur de lutter pour le triomphe de nos
 espérances à tous.
 Rogeard ne s'est pas laissé convaincre. Il est parti.
 Nous l'avons rencontré le jour même de sa démission.
@@ -1734,7 +1753,7 @@ plus votre concours?
 Vous, sur qui le Peuple compte?
 Voir le numéro 39 du Père Duchéne floréal 79/23 avril).
 
-… Citoyens, les Patriotes n'ont plus qu'une chose à faire:
+… [p. 313] Citoyens, les Patriotes n'ont plus qu'une chose à faire:
 Vous oublier, s'ils triomphent, vous maudire, s'ils sont
 Nous poussons la porte de la crèmerie de la rue
 Madame. Rogeard, qui, d'habitude, est là, lisant ses
@@ -1766,7 +1785,7 @@ Mines, la petite brochure. Tout près de moi — nous
 vêtu du dolman de cuir soutaché, fourré à l'intérieur de
 
 “0 quand nous faisions le Père Duchène
-: mouton biance, qu'il portait lors de l'insurrection. Notre
+: [p. 314] mouton biance, qu'il portait lors de l'insurrection. Notre
 professeur, M. Haton de la Goupillière, pendant qu'il
 - trace à la craie sur le tableau noir ses intégrales,
 regarde voltiger la brochure. Enfin, elle me revient, et
@@ -1782,7 +1801,7 @@ nous nous serrâmes les maïns, longuement, silencieuse-
 
 Piment.
 
-L'un des premiers amis du Père Duchéne.
+[p. 315] L'un des premiers amis du Père Duchéne.
 
 Il était chef d'état-major de Cluseret quand je le
 rencontrai, dans les premiers jours d'avril, à la délégation à la guerre.
@@ -1809,7 +1828,7 @@ A son arrivée à Paris, chef de la 17° légion, puis chef d'état-major
 de Cluseret à la guerre. Délégué à la guerre (1* mai). Démissionnaire le 10 mai, Fusiilé à Satory le 28 novembre 1871.
 
 quand nous faisions le Père Duchëne
-châtain entière, longue — j'ai une très belle photographie de lui, prise au camp de Nevers, peu de temps
+[p. 316] châtain entière, longue — j'ai une très belle photographie de lui, prise au camp de Nevers, peu de temps
 avant son départ pour Paris — les yeux brillants,
 enfoncés dans l'orbite, derrière le lorgnon, le front
 haut, la lèvre mince, Rossel n'avait rien de l'allure militaire. Il parlait doucement, sans éclats de voix, sans
@@ -1840,7 +1859,7 @@ de Salut Public. Condamné aux travaux forcés à perpétuité. Mort
 (pes (Louis), journaliste, rédacteur du Cri du Peuple. Condamné aux travaux forcés à perpétuité pour participation à laffaire des Dominicains. Président du conseil municipal de Paris (1899).
 Mort en 1903.
 
-Vermersch lui-même, qui, avant de quitter la rue du.
+[p. 317] Vermersch lui-même, qui, avant de quitter la rue du.
 Croissant, nous avait confié à l'oreille « qu'il voulait le
 vider était comme hypnotisé. C'est que Rossel nous
 disait, d'une parole brève, avec des phrases coupantes,
@@ -1875,7 +1894,7 @@ Un jour que nous étions au ministère de la guerre,
 (numéro 5), Le Père Duchesne (numéros 330 et 332), et les Hébertistes
 
 quand nous faisions le Père Duchêne
-dans le cabinet de Rossel ou dans une pièce voisine,
+[p. 318] dans le cabinet de Rossel ou dans une pièce voisine,
 s'approchant de la fenêtre et désignant du doigt un
 groupe d'officiers du Comité — au nombre desquels, il
 me souvient, était Lucien Combatz, (1) un de nos amis
@@ -1904,7 +1923,7 @@ Constant Martin, secrétaire de la Délégation à l'enseigne-
 ê ment. À sa rentrée en France, se mêla activement au mouvement
 anarchiste.
 
-un mot pour Eudes, alors membre du Comité de Salut:
+[p. 319] un mot pour Eudes, alors membre du Comité de Salut:
 public. Vaillant apostilla le mot. Je vis Eudes et tout
 s'arrangea. Je possède encore ce mot de Vaillant à
 Eudes. Il a échappé aux perquisitionneurs.
@@ -1932,7 +1951,7 @@ fois dédaigneux et attristé qu'il dirigea sur nous. Je me
 reproche encore cette grossièreté stupide à l'adresse de
 celui qui, bientôt, allait nous laisser à tous un si magnifique exemple.
 
-Raoul Rigault
+[p. 320] Raoul Rigault
 
 Cependant de nos amis les plus anciens et les plus
 chers, Rigault ne vint qu'une seule fois nous serrer la
@@ -1963,7 +1982,7 @@ C'était en 1870. Ranc et Rochefort montaient ensemble
 l'escalier de l'imprimerie de la rue d'Aboukir, où étaient
 les bureaux de la Marseillaise.
 
-Ils franchissaient le seuil, quand les notes bruyantes d'une discussion plus qu'animée arrivent jusqu'à
+[p. 321] Ils franchissaient le seuil, quand les notes bruyantes d'une discussion plus qu'animée arrivent jusqu'à
 eux.
 
 Tout à coup deux hommes sortent en coup de vent
@@ -2003,7 +2022,7 @@ titre comme ça!
 — Mais, mon vieux, nous n'en sommes pas là. Capet
 
 quand nous faisions le Père Duchêne
-À est mort. Samson est dans l'autre monde, s'il y en a
+[p. 322] À est mort. Samson est dans l'autre monde, s'il y en a
 
 un. Et il n'est pour le moment question de guillotiner
 personne.
@@ -2025,7 +2044,7 @@ Et il le fut!
 Hébert ne fut à la vérité que substitut du procureur de la
 Commune, qui était Chaumette.
 
-Déjeuner chez Protot
+[p. 323] Déjeuner chez Protot
 Mai. Ce matin, nous allons déjeuner, Humbert et moi,
 à la délégation de justice. Cela nous arrive assez
 souvent. Protot est un vieil ami. Nous rencontrons là,
@@ -2046,7 +2065,7 @@ moi. Déjeuner rapide, frugal, que chacun de nous payait te
 bel et bien quarante sous, quand, l'heure du café venue, À
 
 quand nous faisions le Père Duchëne Ru,
-le préposé à la caisse venait faire la collecte habituelle.
+[p. 324] le préposé à la caisse venait faire la collecte habituelle.
 C'étaient là les fameuses agapes de la Commune — du
 moins celles du ministère de la place Vendôme.
 Le déjeuner fini, les uns descendaient faire un tour de
@@ -2075,7 +2094,7 @@ du füt de bronze. En regardant avec attention, on se
 rend compte de la façon dont se forme le petit nuage.
 Les deux hommes scient la pierre, très tendre, dont est
 
-fait le gigantesque tube, recouvert d'une lamelle de
+[p. 325] fait le gigantesque tube, recouvert d'une lamelle de
 bronze, comme un sucre de pomme de foire enfermé
 dans sa gaine de papier doré.
 
@@ -2116,7 +2135,7 @@ Tout d'abord il apaise ceux qui ont arrêté l'homme,
 et l'ont assez fort malmené. Voyons. Qu''a:til fait? Il a
 
 quand nous faisions le Père Duchène AN
-injurié les gens qui scient la colonne, voilà le plus clair
+[p. 326] injurié les gens qui scient la colonne, voilà le plus clair
 de l'affaire. Sa face rasée l'a fait prendre pour un curé,
 pour un calotin. Ce n'est pas bien grave. Chaque jour,
 on arrête ainsi des énergumènes (c'étaient alors des
@@ -2139,7 +2158,7 @@ après qu'il a juré de ne plus « insulter la Colonne ».
 Du balcon, nous suivons du regard le curé, qui file
 rapidement en rajustant son col arraché...;
 
-notre citoyen curé
+[p. 327] notre citoyen curé
 
 — Citoyen, il y en bas, un curé qui veut vous
 parler.
@@ -2167,7 +2186,7 @@ dois-je l'honneur de votre visite?
 — Je Suis, commence mon visiteur, l'abbé Perrin,
 
 quand nous faisions le Père Duchêne
-vicaire de l'église Saint-Éloi, sise, comme vous le savez,
+[p. 328] vicaire de l'église Saint-Éloi, sise, comme vous le savez,
 rue de Reuilly. A vrai dire, je ne suis plus vicaire depuis quelques jours. Mon supérieur, l'abbé Denys, m'a
 signifié mon congé. La raison: je suis républicain.
 Lisez, du reste, cette lettre que je vous serais très reconnaissant de publier dans votre journal. Le prêtre
@@ -2203,7 +2222,7 @@ lettre ?
 Et, comme il acquiesçait du geste:
 — Eh bien! elle sera demain dans La Sociale.
 
-La lettre parut. Elle ne fit, bien entendu, qu'accentuer la brouille de l'abbé Perrin et de son curé Denys.
+[p. 329] La lettre parut. Elle ne fit, bien entendu, qu'accentuer la brouille de l'abbé Perrin et de son curé Denys.
 L'abbé Perrin revint nous voir. Il nous fit part de son
 désir de louer une des églises de Paris, (1) nous demandant notre appui. Loua-t-il l'église, je ne puis le dire.
 C'est peu probable. Le culte continua dans toutes les
@@ -2235,7 +2254,7 @@ avril) avait publié sa grande motion pour qu'on fasse payer aux
 calotins le loyer de leurs boutiques à messes, etc.
 
 quand nous faisions le Père Duchëne;
-qui fit huit bonnes années de séjour à lile Nou — le
+[p. 330] qui fit huit bonnes années de séjour à lile Nou — le
 bagne fut alors l'honneur des plus braves — connut
 l'abbé Perrin à la prison des Chantiers. Le curé révolté
 n'avait rien perdu de sa conviction. Quand il sut qu'il
@@ -2266,7 +2285,7 @@ Le président du conseil de guerre intervint à ce moment.
 crois avoir fait mon devoir mieux que le témoin. Je ne
 veux point rappeler certains détails qui lui seraient peu
 
-favorables. Je dirai seulement que ma charité était
+[p. 331] favorables. Je dirai seulement que ma charité était
 proverbiale dans le quartier, et que j'étais le plus
 assidu de mes collègues auprès des pauvres et des
 malades.
@@ -2281,7 +2300,7 @@ parler de lui.
 ( Voir Gazette des Tribunaux, le procès de l'abbé Perrin, devant
 le conseil de guerre (7 avril 1872).
 
-Vingt-sept mars. Lendemain des élections à la Commune. On en est toujours aux heures de joie. Le
+[p. 332] Vingt-sept mars. Lendemain des élections à la Commune. On en est toujours aux heures de joie. Le
 Père Duchéne exulte. Sa plume se trempe dans le
 lyrisme le plus éclatant:
 
@@ -2312,7 +2331,7 @@ Cet excellent Jouanne n'a pas laissé refroïdir son élan
 
 (1) Voir le Père Duchéne, numéro 12 (3 germinal 59/2; mars).
 
-de reconnaissance. Il a délégué vers nous un citoyen
+[p. 333] de reconnaissance. Il a délégué vers nous un citoyen
 officieux de sa maison de la rue Montorgueil, avec un
 bon pot de tripes de choix.
 
@@ -2357,7 +2376,7 @@ ne peut jamais vous faire du mal!
 C'est que ce n'est pas de la ripopée que la Commune vous
 
 quand nous faisions le Père Duchéne
-C'est du vrai et du bon!
+[p. 334] C'est du vrai et du bon!
 C'est un vin d'aristos!
 Et vous savez que vous pouvez le boire,
 Car c'est vous, travailleurs, qui avez fait pousser la vigne
@@ -2401,7 +2420,7 @@ Bien attrapé, le Père Duchéne!
 
 (1) Voir le numéro 36 du Père Duchéne (1°° floréal 59/20 avril).
 
-Si nous formions un bataillon!
+[p. 337] Si nous formions un bataillon!
 
 Fin avril. Promenade à la porte des Ternes. Il nous
 est venu, chemin faisant, une idée mirobolante. Nous
@@ -2423,7 +2442,7 @@ de Paris, pour les avertir qu'il forme son bataillon de
 francs-tireurs, sous le nom des « Enfants du Père Duchêne et qu'il en confie l'organisation au capitaine
 
 quand nous faisions le Père Duchêne
-Pierre, qui est un bougre à poil, et qui foutra de
+[p. 338] Pierre, qui est un bougre à poil, et qui foutra de
 sacrées piles aux jean-foutres
 
 La déclaration promet des merveilles:
@@ -2465,7 +2484,7 @@ faisait partie des types populaires.
 Voir la Sociale, numéro 33 du 2 mai 1871. En tête: Formation
 du Bataillon des Enfants du Père Duchêne.
 
-La tenue des simples gardes ne différait guère de
+[p. 339] La tenue des simples gardes ne différait guère de
 celle des fédérés. Vareuse et képi sont ceux de la garde
 nationale. Le pantalon est de velours gris à côtes. Et il
 y a deux chemises de flanelle rouge, « afin, explique le
@@ -2496,7 +2515,7 @@ Nous n'eñmes pas le temps, Vermersch, Humbert et
 de la Commune, combattaient alors à Issy. Ils avaient pour commandant le citoyen Naze. (Voir Officiel du 2 mai)
 
 quand nous faisions le Père Duchêne
-moi, d'accrocher à notre ceinture le sabre de cavalerie,
+[p. 340] moi, d'accrocher à notre ceinture le sabre de cavalerie,
 ni de rouler autour de notre échine la ceinture rouge
 frangée d'or.
 
@@ -2533,7 +2552,7 @@ passé quinze jours avec le bataillon qu'il commandait,
 (x) Voir numéro 32 du Père Duchéne, 27 germinal 59/16 avril. Candidats dans dix-huitième arrondissement: Dupas et A. Pierre,
 capitaine d'infanterie délégué.
 
-le 205°. Il nous avait manifesté le désir de voir Rossel, et
+[p. 341] le 205°. Il nous avait manifesté le désir de voir Rossel, et
 à qui il voulait communiquer certains renseignements
 sur les positions qu'il venait de quitter pour quelques:
 jours... Si nous remplacions Pierre par Maître!
@@ -2575,7 +2594,7 @@ Mais, Rossel coupe la phrase.
 (1) Maître, né à Liffol-le-Grand (Vosges), avait fait toute la campagne de 1870-71 au 18° bataillon de chasseurs à pied.
 
 quand nous faisions le Père Duchène
-Et Maître donne les nouvelles. Le fort est à demi
+[p. 342] Et Maître donne les nouvelles. Le fort est à demi
 ruiné... On se bat à quelque cent mètres de distance
 des Versaillais dans les tranchées.
 — Et croyez-vous que le fort puisse tenir encôre
@@ -2609,7 +2628,7 @@ réoccupé le lendemain par Cluseret. Il tombait définitivement aux
 après avoir fait afficher sa retentissante dépêche: « Le drapeau tri-
 É colore flotte sur le fort d'Issy,abandonné hier soir par sa garnison. »
 
-était occupée, avant le 18 mars, par la garde de Paris.
+[p. 343] était occupée, avant le 18 mars, par la garde de Paris.
 Les nouveaux venus ont vidé les chambres, jeté par les
 fenêtres les casques et les shakos, qui gisent, et là,
 dans la cour.
@@ -2641,7 +2660,7 @@ J'ai déjà parlé de ce sabre. C'est ce sabre que je
 devais revoir à la Cour martiale du Luxembourg. (1) À ‘ii
 Voir le récit précédent: Une journée à la Cour martiale du Tèl
 
-Mardi 23 mai. On se bat depuis deux jours. Les Enfanis du Père Duchéne défendent les approches de la
+[p. 344] Mardi 23 mai. On se bat depuis deux jours. Les Enfanis du Père Duchéne défendent les approches de la
 rue de Rennes. Je rencontre Maître au Panthéon. Il me
 cherche depuis le matin. Il me dit Les récentes nouvelles
 de la lutte.
@@ -2759,7 +2778,7 @@ Voilà des années que Vermersch et Rachel s'adorent,
 On a lu, page 10, les vers du Grand Testament qui se rapportent à Rachel, cités par Lucien Descaves dans son Avant-Propos,
 
 quand nous faisions le Père Duchêne
-se quittent, se.reprennent pour s'adorer de nouveau et
+[p. 352] se quittent, se.reprennent pour s'adorer de nouveau et
 se quitter encore. Cela dépend de l'état de la bourse du
 poète.
 L'aurait-il reprise? IL ne m'en a rien dit. Il en est
@@ -2789,7 +2808,7 @@ sur la table:
 Nous allons marcher... Il faut foutre la Commune par
 les fenêtres. Ces gens-là ne sont bons à rien... Nous
 
-nous partagerons la dictature, Rossel, Rigault, Eudes,:
+[p. 353] nous partagerons la dictature, Rossel, Rigault, Eudes,:
 É Dombrowski, nous... Le Père Duchéne est dans l'affaire. Et nous nous installerons aux Tuileries. Oui,
 aux Tuileries. Au Pavillon de Flore... Comme le:
 Comité de Salut Public. l'ancien... (1)
@@ -2834,7 +2853,7 @@ Rossel (pages 119 et suivantes) et la Commune vécue de G. Costa
 (tome II, pages 190 et suivantes).
 
 quand nous faisions le Père Duchêne
-main, la rue de Moscou était occupée. Adieu, les rêves
+[p. 354] main, la rue de Moscou était occupée. Adieu, les rêves
 de dictature, les meubles laqués et dorés, la vaisselle
 plate. Adieu Rachel...
 Le Père Duchëne a vécu
@@ -2873,7 +2892,7 @@ demander humblement de m'envoyer une collection. Il ne me
 répondit pas. Je n'imprime pas son nom ici. Il est mort depuis
 longtemps.
 
-Que faire?
+[p. 355] Que faire?
 
 La gare Saint-Lazare est prise, nous dit-on. La gare
 Montparnasse aussi. Le drapeau tricolore flottera sur
@@ -2950,7 +2969,7 @@ martiale installée au Luxembourg.
 (1) Vermersch oublie ici notre dîner du dimanche de l'entrée des
 troupes.
 
-notre ami Paget-Lupicin
+[p. 357] notre ami Paget-Lupicin
 
 Mercredi matin de la semaine de mai. Sur le pont au
 Change. Je croise un camion chargé de tonneaux que
@@ -2984,7 +3003,7 @@ revêtir une robe noire, avec ceinture rouge. Paget fut sauvé par
 elles, à l'entrée des troupes à l'Hôtel-Dieu.
 
 quand nous faisions le Père Duchêne
-Personne ne sait où est Paget. Il n'est pas dans son
+[p. 358] Personne ne sait où est Paget. Il n'est pas dans son
 cabinet. J'interroge une sœur, qui passe, affairée. Elle
 ne sait rien.
 ; J'allais retourner sur mes pas, quand ‘un infirmier se
@@ -3014,7 +3033,7 @@ Je sens une fraîcheur tomber sur mes épaules. Nous
 ordonnait de changer les noms dés salles et corridots de l'hôpital,
 et de substituer aux noms des saints les noms des héros févolutionnaires.
 
-nous engageons dans une demi-obscurité. Des marches
+[p. 359] nous engageons dans une demi-obscurité. Des marches
 glissantes, humides, des murs où brillent de longues
 larmes salpêtrées et verdies par les mousses.
 — Mais il me descend dans une oubliette! pensai-je.
@@ -3042,7 +3061,7 @@ _. Paget est heureux, il a vécu sa vie.
 
 quand nous faisions le Père Duchêne
 
-; — Mais, lui dis-je un peu impatienté, tu ne sens donc
+; [p. 360] — Mais, lui dis-je un peu impatienté, tu ne sens donc
 pas la fumée de l'Hôtel-de-Ville. Je viens de rencontrer
 l'ami H... sur le pont, conduisant une voiture chargée
 de tonneaux de pétrole... Mon vieux, ça chauffe, et je
@@ -3067,7 +3086,7 @@ attaqué.
 
 III :
 
-notre fortune
+[p. 361] notre fortune
 
 — Ils ont fait cela pour les gros sous!
 
@@ -3102,7 +3121,7 @@ avait en même temps entourés d'une armée de tapeurs.
 ; Sans rancune pour ces tapeurs, disparus du reste, de
 
 quand nous faisions le Père Duchêne
-la scène du monde, si quelques-uns d'entre eux n'eussent
+[p. 362] la scène du monde, si quelques-uns d'entre eux n'eussent
 glissé dans la presse versaillaise, quand nous étions
 encore cachés dans Paris, des notes perfides, des notes
 dénonciatrices et par cela même déshonorantes pour
@@ -3142,7 +3161,7 @@ son projet d'illumination générale de la Ville de Paris. » Imprimé;
 à 100 exemplaires numérotés. Je possède le numéro 89. Et je lai
 même payé 5 francs!
 
-Autre avis.
+[p. 363] Autre avis.
 
 Les dix premiers numéros du Père Duchéne eurent
 l'honneur d'un tirage spécial, à dix exemplaires, sur
@@ -3195,7 +3214,7 @@ devant, c'est à la lettre du prénom que
 lon trouvera l'ensemble des deux. Ainsi
 Gonstant Martin se trouve à sa place à
 
-à mes cahiers rouges
+[p. 366] à mes cahiers rouges
 Notes et corrections. — Dans la notice page 37 Delescluse a été
 à porté membre de la Commune pour le 19° arrondissement; dans
 la notice page 143 il a été porté membre de la Commune pour le

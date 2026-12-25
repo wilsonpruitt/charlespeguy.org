@@ -15,7 +15,7 @@ Renaissance latine; aujourd'hui nous en publion
 AURONE texte entier; ce courrier a été rédigé en commun
 : M. Henri Lebeau, et par Jérôme et Jean Tharaud:
 
-voyageur qui désire visiter les monastères de;
+[p. 41] voyageur qui désire visiter les monastères de;
 hos doit, à Constantinople, se munir d'une double reimandation. Il lui faut d'abord obtenir du patriarche
 œcuménique une lettre d'introduction pour le condes moines de la sainte montagne, — le protaton,
 siège à Karyès. Depuis l'époque où les empereurs
@@ -35,7 +35,7 @@ du représentant du tsar auprès du sultan, — alors À
 ans le caïque qui nous emmenait à travers la Corne à
 
 Lebeau et Tharaud
-d'Or de la rive de Galata au Phanar, on nous conte que
+[p. 42] d'Or de la rive de Galata au Phanar, on nous conte que
 Sa Sainteté Joachim III avait été deux fois élu patriarche
 de Constantinople: une première fois, il y avait de cela
 De: une quinzaine d'années, il s'était démis de ses hautes
@@ -68,7 +68,7 @@ sommes introduits auprès de Sa Sainteté, qui se lève.
 c'est un homme gigantesque, d'une grande beauté, dans
 la force de l'âge. Au mont Athos nous vimes des barbes
 
-merveilleuses: nous ne devions pas en voir de plus
+[p. 43] merveilleuses: nous ne devions pas en voir de plus
 belles. Une simple croix d'or brille sur sa poitrine. Il
 nous reçoit debout; son secrétaire lui chuchote d'où
 nous venons. Alors il s'écrie d'une voix retentissante
@@ -97,7 +97,7 @@ Munis de ces deux talismans, nous prenons passage
 sur le vapeur Princesse Olga. parti d'Odessa à destination de l'Athos, Salonique, Smyrne, Tripoli, Beyrout et Jaffa. Ce vapeur est des plus intéressants.
 
 Lebeau et Tharaud
-C'est un navire de pèlerins: pèlerins du mont Athos,
+[p. 44] C'est un navire de pèlerins: pèlerins du mont Athos,
 pèlerins de Jérusalem. Hommes et femmes sont étendus
 sur le pont, si serrés que les matelots ont peine
 à passer pour le service: moujiks en bottes et en
@@ -129,7 +129,7 @@ de la mer, se font remarquer les unes aux autres les
 menus incidents qui rompent la monotonie du voyage
 et les commentent avec des gestes animés. Nous les
 
-retrouverons bientôt à l'Athos, tous ces pèlerins, promenant de couvent en couvent leur foi aveugle et leurs
+[p. 45] retrouverons bientôt à l'Athos, tous ces pèlerins, promenant de couvent en couvent leur foi aveugle et leurs
 loques à l'indéfinissable odeur, pareils à un troupeau
 . de grands enfants mal tenus.
 
@@ -165,7 +165,7 @@ et les paysans assistent à l'office, groupés dérrière lui
 
 Lebeau et Tharaud
 
-dans un profond recueillement: ceux qui n'ont
+[p. 46] dans un profond recueillement: ceux qui n'ont
 trouver place au fond suivent d'en haut la cérémonie.
 Cet office dure longtemps: il est monotone. Prières et
 chants sont entonnés par des voix nasillardes, mais
@@ -200,7 +200,7 @@ forêts; sur le fond sombre des verdures éclatent des
 points blancs, les monastères etles skites.— On nomme
 ainsi des couvents en quelque sorte secondaires, parfois très considérables et très peuplés, mais n'ayant
 
-pas le rang officiel de couvent, parce qu'ils n'envoient
+[p. 47] pas le rang officiel de couvent, parce qu'ils n'envoient
 pas de délégué au conseil central de Karyès. — Un de
 nos voisins, un moine grec à la taille imposante, nous
 nomme les plus importants: voici Lavra, le plus ancien,
@@ -231,7 +231,7 @@ les attaques répétées des pirates, qui les assaiïllaient
 encore au seizième siècle. Les couvents de Saints-Pierreet-Paul, de Saint-Grégoire, de Simopétra, resteront
 
 Lebeau et Tharaud
-dans nos mémoires comme les plus singuliers types
+[p. 48] dans nos mémoires comme les plus singuliers types
 d'architecture à la fois militaire et religieuse qu'on
 puisse voir.
 A l'avant apparaissent déjà les innombrables coupoles coloriées du monastère russe de Saint-Pantéléimon, — souvent désigné sous le nom de Roussikon;—il
@@ -259,7 +259,7 @@ A. supérieurs.
 Il est trop tard pour songer à gagner Karyès: il faut
 s'arranger pour passer la nuit à Daphni. Nous entrons
 
-dans l'unique auberge de l'échelle, et nous prenons
+[p. 49] dans l'unique auberge de l'échelle, et nous prenons
 pour la première fois contact avec la saleté et la vermine de l'Athos. Le patron de l'auberge, un Albanais
 qui parle grec, nous mêne dans la chambre la plus
 confortable de sa maison: deux petites fenêtres, à travers un mur épais d'un mètre, ouvrent sur un verger en
@@ -288,7 +288,7 @@ Nous cherchons à tirer du kaïmakam des renseignements sur l'Athos, sur les rel
 eux, les rapports du protaton avec les autorités de Con-
 
 à FLebeau et Tharaud
-stantinople. Le jeune fonctionnaire nous paie poliment
+[p. 50] stantinople. Le jeune fonctionnaire nous paie poliment
 de mots vagues et de fins sourires. Il préfère nous parler
 de Paris, qu'il voudrait visiter; de la France, « dont
 sont sorties toutes les grandes idées de justice et de
@@ -316,7 +316,7 @@ hejbe, (1) et en route pour Karyès.
 Sac turc à deux poches, séparées par une ouverture qui
 s'engage dans le troussequin de la selle.
 
-Tout de suite l'étroit sentier grimpe dans la montagne.
+[p. 51] Tout de suite l'étroit sentier grimpe dans la montagne.
 
 Il n'y a pas une ‘Seule route dans la presqu'île athonique, rien que des chemins muletiers qui ont parfois
 des allures d'escaliers, généralement en mauvais état.
@@ -348,7 +348,7 @@ puise à la source dans une coupe de bois. A mesure
 que nous montons, les châtaigniers et les chênes remplacent les oliviers et les vignes. Des prairies étroites
 
 Lebeau et Tharaud
-au milieu de bois de sapins font songer à des paysages alpestres. Le sentier est bordé des deux côtés
+[p. 52] au milieu de bois de sapins font songer à des paysages alpestres. Le sentier est bordé des deux côtés
 d'arbres aux essences les plus variées qui se rejoignent
 au-dessus de nos têtes.
 
@@ -376,7 +376,7 @@ poules !.…
 Et le bonhomme, en nous regardant, éclate de rire.
 Les yeux de Johann disent en nous regardant:
 — Encore un fou, bien sûr. Pays cocasse!
-Pendant que l'hôtelier nous sert, une sorte de sacrisbtain assis à quelques pas de nous nous glisse un papier
+Pendant que l'hôtelier nous sert, une sorte de [p. 53] sacrisbtain assis à quelques pas de nous nous glisse un papier
 - dans la main, où nous lisons:
 
 — Méfiance! cet homme est atteint de la maladie de
@@ -412,7 +412,7 @@ les vieux couvents grecs. Pourtant ce sont les Grecs
 qui possèdent la terre de la sainte montagne. Ils n'en
 
 Lebeau et Tharaud
-aliènent aux Russes que des parcelles, et au prix de
+[p. 54] aliènent aux Russes que des parcelles, et au prix de
 quelles luttes !
 
 Le Seraï est construit sur le type traditionnel des couvents de l'Athos: une enceinte de bâtiments, une cour.
@@ -448,7 +448,7 @@ palikares, — à l'air insolent et qui font songer, avec
 leurs fustanelles bouffantes, à des paons, — la ceinture À
 pleine de pistolets et de coutelas, préparent sur un
 
-réchaud à charbon du café à la grecque. En face, de
+[p. 55] réchaud à charbon du café à la grecque. En face, de
 l'autre côté de la cour, sur un balcon tout semblable,
 des soldats turcs, — la garde du kaïmakam, — font
 également le café.
@@ -498,7 +498,7 @@ sonner à l'oreille des moines. Et, tout aussitôt, la question que l'on nous po
 les couvents:
 
 Lebeau et Tharaud
-— Combien de jours pensez-vous rester ici? Quand
+[p. 56] — Combien de jours pensez-vous rester ici? Quand
 partez-vous?
 
 Demain, nous devons revenir au protaton. Le secrétaire nous remettra une lettre pour les higoumènes et
@@ -533,7 +533,7 @@ quadrangulaire et aussi la disposition intérieure d'une
 curieuse particularité, l'absence de coupoles, qui lui
 donne un aspect inachevé et lourd. On y voit de très
 vieilles fresques, malheureusement bien effacées, une
-belle iconostase, un trésor d'or et d'argent, des sculptures sur bois d'une finesse admirable. Des moines
+belle iconostase, un trésor d'or et d'argent, des [p. 57] sculptures sur bois d'une finesse admirable. Des moines
 barbus débitent des psaumes d'une voix monotone,
 debout dans leurs stalles. Tout est noirci, les murs, les
 fresques, les bois dorés, par le temps et l'encens.
@@ -567,7 +567,7 @@ une Française de Châlons-sur-Marne, qu'il a fait ses
 de malheurs, qu'il ne s'explique pas, il s'est engagé à
 
 Lebeau et Tharaud
-la légion étrangère, a servi trois ans à Saïda. Il est à
+[p. 58] la légion étrangère, a servi trois ans à Saïda. Il est à
 l'Athos depuis six mois. Il est venu espérant devenir le
 médecin officiel des moines.
 
@@ -609,7 +609,7 @@ ottoman : —
 Des négriers, je vous dis, les chefs de la jonction...
 précisément... Cela est mystérieux qu'on les laisse
 
-ici.! ha! les jongleurs de la Turquie. Prenez garde
+[p. 59] ici.! ha! les jongleurs de la Turquie. Prenez garde
 surtout, si vous restez quelque temps ici, qu'on ne vous
 empêche ensuite de retourner à Constantinople.
 
@@ -641,7 +641,7 @@ coup ses yeux tombent sur une estampe barbare où l'on
 
 Lebeau et Tharaud
 
-voit une armée en déroute, sous la neige, poursuivie
+[p. 60] voit une armée en déroute, sous la neige, poursuivie
 
 7 par des Cosaques: Napoléon, la main droite passée
 
@@ -688,7 +688,7 @@ Pour sortir de l'église, il nous faut passer entre des
 corps, prosternés pêle-mêle, d'innombrables moujiks
 venus en pèlerins et qui assisteront, eux aussi, à l'office entier, priant et mélant leurs voix à celles des
 
-moines. Nous allons dormir, non sans qu'on nous ait
+[p. 61] moines. Nous allons dormir, non sans qu'on nous ait
 offert encore le thé cher aux moines russes, d'autres
 verres de vin, d'autres gâteaux acidulés au goût douceâtre.
 
@@ -717,7 +717,7 @@ bête, un immense parapluie d'un vert déteint sous le
 
 Lebeau et Tharaud
 
-130 bras et aspirant à de plus substantiels repas, dans ce
+130 [p. 62] bras et aspirant à de plus substantiels repas, dans ce
 0 décor prodigieusement beau d'arbres, de rochers, de
 . montagnes et de mer, nous rejette très loin dans le
 “4 passé. Au neuvième siècle, les forêts d'Occident ont
@@ -757,7 +757,7 @@ es au père supérieur. J'ai dû m'excuser sur ma santé.
 Nous arrivons à la plage. Le père Anaximène est le
 premier déshabillé, car il est sous sa robe.
 
-En revenant au couvent, il nous parle de Tolstoï, de à
+[p. 63] En revenant au couvent, il nous parle de Tolstoï, de à
 son excommunication par le saint synode.
 — Cette excommunication, nous dit-il, est une folie.
 On ne s'attaque pas à un homme comme Tolstoi. Pour
@@ -786,7 +786,7 @@ passeport pour faire un pèlerinage à l'Athos; il est surtout très difficile p
 Russie: ils doivent avoir une autorisation du saint
 
 Lebeau et Tharaud
-synode. On trouve qu'il nous arrive trop d'argent...
+[p. 64] synode. On trouve qu'il nous arrive trop d'argent...
 Ah! tenez, voici l'ossuaire du couvent. Voulez-vous
 voir l'ossuaire?
 
@@ -825,7 +825,7 @@ découpés à jour, de poissons, de petits cyprès.
 
 — Mon frère, demande le père Anaximène au vendeur, montrez-nous un suaire, je vous prie.
 
-Le frère vendeur déploie devant nous une bande de
+[p. 65] Le frère vendeur déploie devant nous une bande de
 toile grossière où est imprimé, dans toute sa longueur,
 un Christ en croix.
 
@@ -864,7 +864,7 @@ venu échouer ici et qu'y étant venu il y reste?
 Il n'a pas de livres. Pour se distraire, il résout des
 
 Lebeau et Tharaud
-problèmes de mathématiques. Il nous parle de M. Flamj” marion, qu'il considère comme un grand esprit et un
+[p. 66] problèmes de mathématiques. Il nous parle de M. Flamj” marion, qu'il considère comme un grand esprit et un
 grand artiste. Il voudrait relire quelques-uns de ses
 livres: la description de Mars, de Vénus, Les Terres du
 Ciel. Mais il ne sait s'il pourra se les procurer, à cause
@@ -893,7 +893,7 @@ ce bon terreau où croissent des cactus, des vignes, des
 figuiers, des glycines, de merveilleuses roses. Car
 aucun de ses élèves n'a la vocation du jardinage.
 
-— Voyer-les, dit-il au père Anaximène en lui désignant d'un mouvement de tête deux longs/jeunes gens
+[p. 67] — Voyer-les, dit-il au père Anaximène en lui désignant d'un mouvement de tête deux longs/jeunes gens
 hâves aux soutanes maculées, voyez-les, c'est toute une
 histoire pour les faire arroser.
 Le père Anaximène est un homme bien singulier. Ce
@@ -925,7 +925,7 @@ tout au plus, lorsqu'un moine important est malade,
 
 Lebeau et Tharaud
 
-envoie-t-on chercher le médecin du couvent grec de
+[p. 68] envoie-t-on chercher le médecin du couvent grec de
 
 Lavra. Les autres sont soignés ici, à l'hôpital. Ils
 
@@ -972,7 +972,7 @@ Les moines russes sont très hospitaliers, mais ils
 n'ont aucun souci de la liberté de leurs hôtes. Ils ne
 leur laissent pas faire un pas sans les surveiller. Cette
 
-gêne continuelle est insupportable. Aussi quittonsnous le Roussikon sans beaucoup de regrets. Nous
+[p. 69] gêne continuelle est insupportable. Aussi quittonsnous le Roussikon sans beaucoup de regrets. Nous
 allons voir si les Bulgares sont aussi tyranniques.
 
 Le couvent bulgare du Zôgraphe est à quatre heures
@@ -1002,7 +1002,7 @@ d''Excellence, ce qui nous étonne, étant donnée la façon
 méprisante dont il nous a parlé de l'honorable fonctionnaire.
 
 Lebeau et Tharaud
-1 — Le kaïmakam est en tournée, nous a-t-il dit en le
+1 [p. 70] — Le kaïmakam est en tournée, nous a-t-il dit en le
 voyant venir. Son gouvernement ne le paie pas. Il faut
 
 bien qu'il vive, cet homme! Alors il va ainsi de couvent
@@ -1032,7 +1032,7 @@ pas l'œuvre d'un peintre, mais bien du saint lui-même,
 
 vertu de son pouvoir surnaturel. C'est l'origine
 
-du nom même du couvent: Zôgraphe, qui signifie
+[p. 71] du nom même du couvent: Zôgraphe, qui signifie
 peintre.
 L'église est riche aussi en reliquaires d'argent. Le à
 sacristain qui découvre les reliques est un jeune frère!
@@ -1064,7 +1064,7 @@ légende de saint Georges. Dans le salon où nous
 reçoivent les deux supérieurs, dont l'air affable et la
 
 Lebeau et Tharaud
-, avec l'hostilité des moines de l'église, une admirable
+, [p. 72] avec l'hostilité des moines de l'église, une admirable
 tapisserie byzantine, digne pendant oriental des plus
 Ne beaux Bruges pour la finesse et le fondu des nuances,
 7 représente saint Michel terrassant le dragon. On nous
@@ -1093,7 +1093,7 @@ prenons la route de Vatopédi. Nous sommes confiés
 aux bons soins du père Euphorion, le seul moine du
 Zôgraphe qui parle français. La vie de couvent semble
 
-m'avoir aucune influence sur le père Anaximène.
+[p. 73] m'avoir aucune influence sur le père Anaximène.
 On ne saurait en dire autant du père Euphorion. Le
 pauvre homme semble bien déprimé. Il ne parle que
 par monosyllabes, avec un bizarre sourire ennuyé, qui
@@ -1143,7 +1143,7 @@ métaphysique.
 
 Lebeau et Tharaud
 
-— Le progrès, nous explique-t-il, est une illusion.
+[p. 74] — Le progrès, nous explique-t-il, est une illusion.
 Dans les choses, la forme seule change, la substance
 demeure identique. Ainsi, autrefois, à la guerre, les
 hommes se tuaient avec des frondes ou au moyen
@@ -1175,7 +1175,7 @@ Mais le père semble craindre d'en dire trop long.
 Nous lui parlons du genre de vie des moines bulgares,
 il nous répond:;
 
-— Messieurs, connaissez-vous Assouân? Quelles
+[p. 75] — Messieurs, connaissez-vous Assouân? Quelles
 cataractes! Vous savez, n'est-ce pas, qu'on a découvert
 à Lougsor, sur un bloc de granit rouge, le plan détaillé
 d'une locomotive et le tracé d'une voie ferrée. Les
@@ -1207,7 +1207,7 @@ ornée de fleurs, s'accolent aux murailles du couvent:
 bord de la mer. Des pêcheurs de Longos et de Cassandra, les jambes nues, habillés de haillons, tirent à la
 
 té, Lebeau et Tharaud
-À grève, rangés sur deux files, un long filet maintenu au
+[p. 76] À grève, rangés sur deux files, un long filet maintenu au
 fond par des plombs, dont une barque montée par deux
 moines vient de leur amener à la côte les deux extré-
 4 mités. Depuis combien de siècles les pêcheurs de
@@ -1234,7 +1234,7 @@ qu'on puisse imaginer: elle est haute, grande, éclairée
 par la double lumière qui vient du ciel et de la mer.
 Dans les murailles rougeâtres de la cour sont enchâs76
 
-, sées de vieilles faïences turques aux tons éteints; une
+, [p. 77] sées de vieilles faïences turques aux tons éteints; une
 double porte bardée de fer et qui date du haut moyen
 âge défend l'entrée principale. On y voit encore la
 trace des balles qui s'y enfoncèrent sans la traverser,
@@ -1266,7 +1266,7 @@ Là haut sûrement est la puissance, la richesse, mais
 ici est le passé, la poésie, la beauté.
 
 Lebeau et Tharaud
-De l'autre côté de la petite baie dont Pantocrator
+[p. 78] De l'autre côté de la petite baie dont Pantocrator
 occupe la pointe nord, s'élève, aussi sur un promontoire de rochers entaillés par la mer, un autre monastère grec, Stavronikita. Nous nous en sommes approchés, une après-midi de dimanche, en barque, avec le
 frère Alexis. Le couvent était silencieux et comme
 inhabité. Le grand soleil qui tombait d'aplomb sur ses
@@ -1302,7 +1302,7 @@ délices.
 ; quoi, une impression de chrétien des premiers temps
 du christianisme: un jeune Syrien, adorateur de
 
-Mithra, qui se serait converti à la doctrine du Christ.
+[p. 79] Mithra, qui se serait converti à la doctrine du Christ.
 Avec son teint chaud d'olive mûre, sa belle barbe
 frisée, ses traits réguliers, ses yeux d'une douceur
 féminine, on le verrait mieux prêtre d'une religion plus
@@ -1337,7 +1337,7 @@ plus pillés par des visiteurs peu scrupuleux, philologues ou collectionneurs. A
 devenus très méfiants. Le moine qui nous montre les
 
 "10 Lebeau et Tharaud;
-13, livres ne nous quitte pas des yeux: il nous fait voir
+13, [p. 80] livres ne nous quitte pas des yeux: il nous fait voir
 2 des manuscrits dont toutes les miniatures et initiales
 “5 enluminées ont été découpées au canif et volées.
 Sur la plage, où brisait une mer houleuse, magni-
@@ -1366,7 +1366,7 @@ et fin, où le bruit de la mer se mêle au bruit du vent
 ne. dans les arbres. Sur un escarpement rocheux qui
 s'avance en éperon dans la mer se dresse une tour
 
-carrée à baies en ogive; derrière, là où cesse le rocher,
+[p. 81] carrée à baies en ogive; derrière, là où cesse le rocher,
 s'étend un vaste enclos où des bosquets d'oliviers, de
 cyprès, se mêlent aux prés fleuris et aux pièces
 d'avoine mûre; de grands espaces incultes parsemés
@@ -1399,7 +1399,7 @@ Plus nous avançons vers Lavra, plus la forêt devient
 épaisse. Des sources s'égouttent dans les taillis au
 
 ï Lebeau et Tharaud:
-pied de châtaigniers séculaires. La lueur rosée qui
+[p. 82] pied de châtaigniers séculaires. La lueur rosée qui
 flamboyaïit au sommet du mont Athos s'est éteinte. La
 rocheuse Thasos n'a plus l'air irréelle. Nos mulets fatigués s'arrêtent pour boire à tous les ruisseaux qui
 ravinent le chemin. Notre agoyate se met à chanter
@@ -1429,7 +1429,7 @@ merveille de l'Athos. Le voyageur qui n'aurait visité
 que ce seul couvent emporterait de la montagne sainte
 144 une vision éternelle de beauté. L'antique enceinte
 
-carrée, flanquée de tours aux quatre angles, est restée
+[p. 83] carrée, flanquée de tours aux quatre angles, est restée
 debout. et dans la muraille, des lézardes, envahies
 de plantes grimpantes; au bas, des bosquets de houx,
 de cyprès, rompant la monotonie de la pierre; plus
@@ -1460,7 +1460,7 @@ byzantin du moyen âge. Au tympan de l'unique porte
 
 Lebeau et Tharaud
 
-d'entrée, un saint Athanase, peint à fresque, étend les
+[p. 84] d'entrée, un saint Athanase, peint à fresque, étend les
 mains. comme pour accueillir le visiteur; par un couloir voûté, tortueux, on accède à la cour, irrégulièrement plantée de cyprès. Au milieu, à la place d'honneur, le Catholicos, la grande église à murs et à
 coupoles écarlates; et là, dans la cour, parmi
 
@@ -1502,7 +1502,7 @@ hasard, ou groupées en bouquets. Quel poète, quel
 ; artiste a rêvé d'égayer ces vieux murs au laid badigeon
 rouge de la féerie de couleurs des jardins d'Orient?
 Ici, où toutes choses ont un air ancien, les moines ont
-conscience de la valeur des trésors d'orfèvrerie, présents des empereurs, que renferme leur église: ils ne les
+conscience de la valeur des trésors d'orfèvrerie, [p. 85] présents des empereurs, que renferme leur église: ils ne les
 montrent qu'avec respect et suivant les règles d'un
 cérémonial impressionnant. Devant l'iconostase en
 or, noircie par l'encens, les visiteurs attendent, debout:
@@ -1541,7 +1541,7 @@ Nous avons ainsi souvent regretté de ne pas avoir
 
 Lebeau et Tharaud
 
-emporté une photo-jumelle quelconque. Pour ces esprits
+[p. 86] emporté une photo-jumelle quelconque. Pour ces esprits
 
 simples un appareil photographique est encore une
 
@@ -1592,7 +1592,7 @@ Le sultan, c'est moi!
 gros yeux bleus à fleur de tête, que traversent parfois
 d'inquiétantes lueurs : —
 
-Ah! si vous saviez le russe, je vous en raconterais,
+[p. 87] Ah! si vous saviez le russe, je vous en raconterais,
 
 Oh grêle, l'occidental kaïmakam de Karyès! Cet
 épitrope l'aurait écrasé d'un coup de poing.
@@ -1627,7 +1627,7 @@ De bonne heure, à pied, nous avons commencé l'ascension de l'Athos. Par des es
 le chemin monte à travers des bosquets où errent en
 
 à Lebeau et Tharaud
-4 liberté de robustes chèvres; bientôt toute végétation
+4 [p. 88] liberté de robustes chèvres; bientôt toute végétation
 ; cesse, et l'on grimpe au milieu des éboulis calcaires
 jusqu'au cône dénudé qui, dès l'antiquité, portait le
 nom d'Athos et que les Grecs avaient eu l'idée de tailler
@@ -1659,7 +1659,7 @@ Ne par un jeune moine du pays des cosaques du Don,
 blond, les cheveux frisés, timide comme une fille, char-
 ! mant. Il nous parle de la vie des cosaques, de leurs
 
-chants, de leurs danses, de leurs oatumes, en un grec
+[p. 89] chants, de leurs danses, de leurs oatumes, en un grec
 très correct:
 
 — A Karyès, nous apprend-il, pendant l'hiver, est
@@ -1695,7 +1695,7 @@ tous.
 La petite échelle où nous atterrissons est gardée par
 
 Lebeau et Tharaud
-deux vieux moines pêcheurs qui ont bâti une cabane:
+[p. 90] deux vieux moines pêcheurs qui ont bâti une cabane:
 aux murs extérieurs sèchent des filets.
 
 Ils nous invitent à prendre le café sur une étroite
@@ -1730,7 +1730,7 @@ chapelles, le réfectoire commun, l'infirmerie, où dort
 ï un moine centenaire. À la pharmacie, le père pharmacien nous exhibe avec orgueil... de la teinture d'iode!
 L'air du dehors ne circule pas dans ces réduits séparés
 
-l'un de l'autre par des murs énormes, parfois creusés
+[p. 91] l'un de l'autre par des murs énormes, parfois creusés
 dans le roc vif: ‘des bosses, des arêtes de granit font
 saillie dans des corridors inhabilement maçonnés. Dernier refuge des défenseurs en cas de siège, une tour
 géante domine l'ensemble des bâtiments, percée d'une
@@ -1762,7 +1762,7 @@ Le mulet, une jeune bête au beau poil luisant, que
 
 Lebeau et Tharaud
 
-maintiennent les palikares dans la cour, restera plusieurs jours en prison, pour punir le muletier, qui se
+[p. 92] maintiennent les palikares dans la cour, restera plusieurs jours en prison, pour punir le muletier, qui se
 
 retire humilié et piteux. Ensuite il quittera l'Athos au
 _plus vite, lui et sa bête.
@@ -1801,7 +1801,7 @@ d'œil qui veut dire:
 
 Le soir, réception par l'higoumène, un grand vieillard
 
-à barbe blanche, très représentatif. Le père Anaximène
+[p. 93] à barbe blanche, très représentatif. Le père Anaximène
 est traité avec beaucoup de déférence par les hauts
 dignitaires. Il est prince. Peu à peu le salon se remplit
 de moines et de pèlerins russes, qui avant de se retirer
@@ -1835,7 +1835,7 @@ nous abandonnons la patène pour un bon diner.
 
 Lebeau et Tharaud
 
-À A peine sommes-nous au monastère que le père entre
+[p. 94] À A peine sommes-nous au monastère que le père entre
 
 effaré dans notre chambre:
 
@@ -1876,7 +1876,7 @@ nous heurtons à... notre ami le médecin fou de Karyès.
 
 Pendant les quinze jours que nous sommes restés à
 
-lAghion Oros, il est allé à Constantinople, et maintenant il va à Salonique. Il nous semble devenu plus
+[p. 95] lAghion Oros, il est allé à Constantinople, et maintenant il va à Salonique. Il nous semble devenu plus
 raisonnable depuis qu'il a quitté ce fantastique pays,
 merveilleux et baroque à la fois. Il parle des moines
 avec plus de liberté, moins d'amertume. Il répète sa

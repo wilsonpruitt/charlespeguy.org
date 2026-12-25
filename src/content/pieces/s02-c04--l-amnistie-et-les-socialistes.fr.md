@@ -7,7 +7,7 @@ author: hubert-lagardelle
 isAvertissement: false
 wordCount: 2048
 ---
-Le ministère Méline avait dit: Il n'y a pas
+[p. 63] Le ministère Méline avait dit: Il n'y a pas
 d'Affaire Dreyfus. Le ministère Waldeck-Rousseau
 vient de prononcer: Il n'y a plus d'Affaire Dreyfus.
 
@@ -30,7 +30,7 @@ Qu'on s'en souvienne: c'est sur ce point précis
 que les socialistes se sont divisés. Guesde, Vaillant
 et leurs amis ont condamné toute intervention
 
-directe et personnelle du parti socialiste, se réservant uniquement de tirer du conflit engagé la morale appropriée. Tandis que Jaurès et la grande
+[p. 64] directe et personnelle du parti socialiste, se réservant uniquement de tirer du conflit engagé la morale appropriée. Tandis que Jaurès et la grande
 majorité du socialisme français, forts de l'appui
 moral du socialisme international, se sont portés
 au secours des éléments bourgeois libéraux, pour
@@ -53,7 +53,7 @@ général Mercier criminel et factieux, mais encore
 l'effet contraire sera produit: la conscience morale
 de la masse sera troublée, elle se trouvera désorientée, elle ne comprendra pas pourquoi on a mis au
 
-même niveau et les accusateurs et les accusés, alors
+[p. 65] même niveau et les accusateurs et les accusés, alors
 que toute la périté et toute la justice lui avaient été
 solennellement promises.
 
@@ -79,7 +79,7 @@ bourgeoisie française apeurée. Il est incontestable
 que cette petite bourgeoisie — le gros du pays —
 veut la paix et le repos. Son état normal est l'inquiétude mais son aspiration constante est le calme.
 
-L'incertitude de sa situation économique la tour-!
+[p. 66] L'incertitude de sa situation économique la tour-!
 mente. Craintive, elle s'affole à toute crise, et
 appelle à cor et à cri un « gouvernement fort
 capable de ramener la paix propice à ses affaires
@@ -99,7 +99,7 @@ l'armée!
 Le gouvernement a espéré aussi enlever tout
 aliment de vie au nationalisme, du moins au nationalisme tapageur de la rue et des démonstrations
 populaires, qui ne vit que de démagogie et de confusion. Il a cru en finir avec l'agitation césarienne,
-d'autant plus qu'il laissait rêver sur la terre espagnole, loin du pavé parisien, Déroulède et ses
+d'autant plus qu'il laissait rêver sur la terre [p. 67] espagnole, loin du pavé parisien, Déroulède et ses
 compagnons d'exil.
 Toutes ces raisons expliquent l'attitude du ministère si elles ne l'excusent. On comprend bien aussi
 la conduite des radicaux et des modérés de gouvernement qui l'ont suivi, et dont il servait parfaitement les intérêts électoraux. Mais comment nos
@@ -118,7 +118,7 @@ les faits de grèves. La seconde a opéré une évolution inverse: elle a subord
 à son ministérialisme, etest restée fidèle au gouvernement. D'une facon générale, par suite des attaques
 Méline, les socialistes ont senti que la situation
 
-politique était grave et que la réaction allait tout
+[p. 68] politique était grave et que la réaction allait tout
 tenter pour mettre le ministère en mauvaise
 posture.
 Pris par les préoccupations parlementaires, ils
@@ -143,7 +143,7 @@ C'est d'ailleurs naïf de croire que l'Affaire Dreyfus
 va finir, parce que M. Waldeck-Rousseau, faisant
 violence à une Chambre facile, l'a voulu ainsi: toutes
 les affaires Cuignet et autres qui peuvent surgir n'en
-rouvriront pas moins le débat, qui ne restera définitivement clos que pour les Mercier et semblables
+rouvriront pas moins le débat, qui ne restera [p. 69] définitivement clos que pour les Mercier et semblables
 du Paty de Clam. Pas davantage, ne sera « apaisée »
 la fièvre chronique qui agite le monde de la petite
 bourgeoisie: son inquiétude a des causes moins momentanées et plus profondes.Enfin par cela seul que
@@ -168,7 +168,7 @@ qui nous arrive.
 
 Et quant aux socialistes mélés à l'Affaire, s'ils ont
 
-été battus c'est par leur propre faiblesse. Privés du
+[p. 70] été battus c'est par leur propre faiblesse. Privés du
 concours de ceux qui ont suivi Guesde et Vaillant,
 ils ont été impuissants à résister à leurs alliés bourgeois, qui les ont absorbés. De plus, ils se sont
 laissé paralyser par l'obsession ministérielle, et ont

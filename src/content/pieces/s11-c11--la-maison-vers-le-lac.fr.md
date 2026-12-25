@@ -39,7 +39,7 @@ périodique paraissant tous les deux dimanches
 
 la maison vers le lac
 
-DANCE 4 est Free
+[p. 7] DANCE 4 est Free
 
 ES vœux sages et nets dans un modeste enclos
 É Où notre humble destin serait ouvert et clos,
@@ -55,7 +55,7 @@ _Ouverts dès le matin et fermés dès la nuit.
 A dehors, on le sait, c'est un glissement d'êtres
 
 la maison vers le lac CLS
-Sur d'invisibles fils où s'aimantent leurs pas;
+[p. 8] Sur d'invisibles fils où s'aimantent leurs pas;
 Des intérêts trapus clamant par dés sirènes
 Promettent des édens dont on ne revient pas
 Et des Eldorados aux foules souveraines.
@@ -82,7 +82,7 @@ Le firmament grandit, recule et se dilate,
 : Le ciel est vertical — le jour il semble un toit,
 Mais à l'heure des nuits n'est plus que la paroi
 
-Se. D'un puits mystérieux où l'Humanité ronge,
+[p. 9] Se. D'un puits mystérieux où l'Humanité ronge,
 É L'immonde et noir lichen du doute et du mensonge. sa
 es: La nuit a résorbé dans l'horreur de son sein:
 à a Le monde rassurant que le jour avait peint, ne
@@ -99,7 +99,7 @@ J'ai laissé sur son front le baiser du mystère,
 Et mon cœur est tout blanc de mystiques amours
 _. Comme un verger nombreux d'arbres serrés et lourds!
 
-à les rondes d'enfants aux pentes des pelouses! RE:
+[p. 10] à les rondes d'enfants aux pentes des pelouses! RE:
 O Rondes de celles qui deviendront les épouses!
 Que leurs petites voix, qui causent aux jardins,
 Parlent d'étonnements et jamais de dédains!
@@ -114,7 +114,7 @@ Jette au puits où l'on dort les êtres par millions; AGE
 Et si parfois l'enfant s'éveille, sans rancune, à si
 à. Il adresse un baiser à madame la lune!
 
-; Le rondes ont fini, les rondeaux sont chantés,
+; [p. 11] Le rondes ont fini, les rondeaux sont chantés,
 Les prés sont en labour et les coteaux plantés;
 É Les dos endoloris sont courbés aux racines Fe.
 Et les pas révoltés se trainent aux usines,
@@ -141,7 +141,7 @@ Qui plonge dans le tout et n'en rapporte rien, à
 C'est à l'heure où la lune à travers le vitrail TR.
 _Tend d'un souple tapis le bureau du travail,
 
-: Et d'un regard ami qui m'invite et m'obsède EN.
+: [p. 12] Et d'un regard ami qui m'invite et m'obsède EN.
 M'accompagne à la table où son pas me précède. OR.
 Le beau globe en cristal qu'aucun fil ne retient,
 . Roule, silencieux, sur l'éther qui le tient;:
@@ -157,7 +157,7 @@ Qu'importe! que ce soit verbe ou bien mécanique! Le
 : Viens endormir ta peine à ce spectacle unique!
 5,583
 
-; a ÊTRE au sort incertain, l'enfant, sort de l'église,:
+; [p. 13] a ÊTRE au sort incertain, l'enfant, sort de l'église,:
 7% Le mystère d'aimer lui fit verser des pleurs;
 LE Il sort et voit s'ouvrir la porte des douleurs,
 La porte de la vie, au porche de l'église. À
@@ -172,7 +172,7 @@ Sur le lac non troublé des croyances premières
 Une nef lourde d'or, de feux et de prières
 Te conduit lentement aux rives de la mort! 3 à
 
-IL faut d'abord grandir - RARE.
+[p. 14] IL faut d'abord grandir - RARE.
 à faut d'abord grandir; c'est un long temps qui passe
 A se bâtir un corps, à se créer des sens
 À Te Dont nous nous servirons pour brûler des encens
@@ -188,7 +188,7 @@ Comme insensiblement le sablier s'écoule! De PRE.
 PTE Le palais supputé m'apparaît un réduit, es
 Plus rien entre les murs, tout glisse, tout s'écroule! FPE
 
-L'échelle de Jacob PARUS
+[p. 15] L'échelle de Jacob PARUS
 LKR abrite un instant sous de frêles poitrines TES
 [ES Le rêve clair obscur que des morts ont rêvé, LARASE
 Et la chair anonyme à l'œuvre inachevé
@@ -205,7 +205,7 @@ Sont des clairons d'ardeur pour l'ange et pour labrute;
 a Qui forgent en saignant un mutuel destin.
 NÉE : TRIER
 
-Je veux un masque
+[p. 16] Je veux un masque
 suis très las du masque indifférent et triste
 Que le destin m'a mis pour parcourir la piste;;
 Ni poète ni fou, je suis le figurant;
@@ -225,7 +225,7 @@ Cependant qu'aux tréteaux, devant moi, des bras forts
 : L'orchestre a des élans de rut et de fanfare,
 C'est un étalon fou qui se cabre et s'effare, -
 
-Et les grelots perdus dans les bois lourds et chauds Le
+[p. 17] Et les grelots perdus dans les bois lourds et chauds Le
 Sont l'appel énervant du sang et des couteaux.
 LE Cependant je m'enferme en une triste chambre
 - Où se meurt un pavot qui se parfume d'ambre,
@@ -246,7 +246,7 @@ Sur la brutalité consciente de l'esprit!
 Me. Ê Dans mon cœur vide et clair, hélas! plus d'hirondelles,
 a Plus de reflets mouvants, plus d'images, plus d'ailes!.
 
-Méchanceté A va
+[p. 18] Méchanceté A va
 
 LES CIGARE O sol! en te frappant mes pas sont très joyeux THE
 Es De sentir que tu sers de sarcophage immense! FEI
@@ -263,7 +263,7 @@ PRIT A leurs palais tremblants du tumulte des fêtes Pense À
 Mettaient d'épais rideaux et des vitres discrètes. Res A
 . Tu les renfermes tous — et je me sens joyeux! ONCREE
 
-ES les confins d'un champ où nul bétail ne broute
+[p. 19] ES les confins d'un champ où nul bétail ne broute
 Dissimule au passant, d'un rempart de roseaux;
 Les aspects croupissants et malsains de ses eaux.
 Nul bruit, nulle chanson lorsque la route est blanche
@@ -284,7 +284,7 @@ S'arrêtent un instant quand parfois un crapaud #4
 Vient respirer et montre un peu de laide peau
 
 la maison vers le lac
-Tout dort, et cependant tout vit et tout fermente
+[p. 20] Tout dort, et cependant tout vit et tout fermente
 Sous ces humidités que le soleil aimante
 Malgré l'hostilité de l'ombre et des fraîcheurs à
 Vers une éclosion de forme et de couleurs!
@@ -315,7 +315,7 @@ Dans un cachot charnel par la laideur lié.: 2544
 
 LE CRAPAUD
 
-à Sur le limon visqueux il se tend avec crainte,
+[p. 21] à Sur le limon visqueux il se tend avec crainte,
 
 à à Vibrante catapulte il projette la plainte
 
@@ -348,7 +348,7 @@ Fe. Il en est qui la nuit, cherchant la solitude
 
 ee. A deux, d'un même pas,.
 
--la maison vers le lof SERA à
+-la maison vers le lof SERA [p. 22] à
 Viennent très lentement sous la sollicitude LE TÉPRRNE
 Des arbres dans les champs, des astres dans la nue, LEE ee.
 Du doux crapaud chanteur. me.
@@ -377,7 +377,7 @@ O mes félicités précises et mystiques AS
 NE O jumelles ardeurs, à spasmes en cantique, Lines De;
 ; Avez-vous même été! ù 3104
 
-Les morts ne sont jamais dans la tombe ou dans l'urne Le
+[p. 23] Les morts ne sont jamais dans la tombe ou dans l'urne Le
 RER Enfant pieux, mais fol,
 "PE Ton père, ce matin est mort, prends son cothurne,
 , Sans peur frappe le sol!
@@ -406,7 +406,7 @@ Sauve leurs durs efforts, leurs vertus et leurs vices,
 Relève le flambeau! LES
 
 Fa. la maïson vers le lac
-: L'ouragan dérisoire a démoli la tente,! RU.
+: [p. 24] L'ouragan dérisoire a démoli la tente,! RU.
 Es Mais n'a rien emporté, -
 Sois le guerrier nouveau qui demeure et s'implante
 Par son fils escorté;
@@ -422,7 +422,7 @@ de La plainte du crapaud!
 SE Ni le son de la cloche expirant dans la brune
 ES Au-dessus du hameau!;
 
-É peu d'herbe qu'on voit par le grillage noir
+É [p. 25] peu d'herbe qu'on voit par le grillage noir
 Que forment les barreaux d'une triste cellule,
 Un vol intéressant de quelque libellule
 Qui disparaît, puis, seul, vous laisse avec le soir!
@@ -438,7 +438,7 @@ Ame, on renfermera comme un germe ce corps
 Dans le sol préparé par l'oflice des morts,
 “4 Et tu partiras seule à l'astre qui t'acelame!
 
-ourQUoOI semer des fleurs sur un parvis profane?
+[p. 26] ourQUoOI semer des fleurs sur un parvis profane?
 ect Le vent du carrefour, le vent méchant qui fuit,:
 Flétrira sur leur sein tes larmes de minuit. ue,
 à Pourquoi semer des fleurs sur un parvis profane?
@@ -453,7 +453,7 @@ Un cantique entendu dans un temple rêvé. RUE:
 a Plus de forme, plus de couleur, plus de parole!
 Se O cantique entendu dans un temple rêvé! 4]
 
-7 chaque matin — à Dieu, que je me trompe! —
+7 [p. 27] chaque matin — à Dieu, que je me trompe! —
 Les sons agonisants dans les bois d'une trompe; STE.
 . Ce n'est point un salut au jour victorieux - a.
 Qui vient de terrasser les ombres sous les cieux,
@@ -469,7 +469,7 @@ Plainte, se renforcer tragique et si dolente En
 De l'écho du rocher d'où s'enfuit un corbeau SE
 … Dans l'effroi de mon cœur où surgit un tombeau! Se:
 
-IGNY, noble habitant des champs interstellaires,
+[p. 28] IGNY, noble habitant des champs interstellaires,
 : Dit le drame sacré des âmes solitaires;
 ! Il allume la cire ardente de son cœur,;
 Puis son aile rejoint un angélique chœur
@@ -488,7 +488,7 @@ Les formes sont essence, immutabilité.
 Le verbe est enfermé par des sceaux de lumière
 È Sous des fronts qui jamais n'ont besoin de prière.
 
-Mais qu'une nuit terrestre a de langueur sacrée; RES
+[p. 29] Mais qu'une nuit terrestre a de langueur sacrée; RES
 Et que de feux vivants sa couronne est parée; PE:
 Comme elle s'assoupit, tendre sous la terreur
 Du réveil incertain du cœur contre le cœur; VE:
@@ -499,7 +499,7 @@ Porter à l'infini l'amour qu'elle rêva, TE
 Tandis que le rocher, le vallon et la dune RTE ES
 Absorbent l'âme fraiche et triste de la lune! AR.
 
-à En attendant.
+[p. 30] à En attendant.
 
 allons à pas lents vers un soir incertain.
 Le sentier tôt rompu, comme un fil qui se casse,
@@ -518,7 +518,7 @@ Il se peut que déjà, du haut de l'éther froid, CE
 Une invisible nef descende au monde étroit, RUES
 Et que, déjà, la Mort vers nos fronts appareille
 
-En qu'il est triste d'être un inlassable cœur, BEA ENS
+[p. 31] En qu'il est triste d'être un inlassable cœur, BEA ENS
 a À Un chemineau d'amour sur d'incertaines routes, ASTRA
 4 se Naïf et tendre enfant qui, sans cesse aux écoutes,
 Suit inlassablement un pire esprit moqueur!
@@ -534,7 +534,7 @@ Mes pleurs trop lourds, trop chauds, sont de mystiques fruits
 Pan sein délicieux qui nourrirait vos nuits!
 Pourquoi donc mépriser mon âme désolée!
 
-Sonnet sans titre
+[p. 32] Sonnet sans titre
 suis donc encor là; je rêve et me morfonds.
 Mes jours crachent le sang sur tant de feuilles mortes!
 C'est le vent du malheur qui fit fermer ces portes
@@ -550,7 +550,7 @@ Mon cœur se gonfle ainsi qu'une voile latine,
 Et si la Mort m'emporte à l'étoile voisine
 Je vivrai sans aimer pour être heureux et pur!
 
-2 es cygnes ont passé de l'une à l'autre rive
+2 [p. 33] es cygnes ont passé de l'une à l'autre rive
 ; Cependant que mon cœur allait à la dérive,
 
 Et les rames semblaient deux ailes qui jamais
@@ -576,7 +576,7 @@ Ses délicates mains vont langer ton esprit, —
 D. 11 enduira ton front et tes humbles méninges
 De son humilité plus fraîche que des linges!
 
-Dans le puits très profond de mes renoncements
+[p. 34] Dans le puits très profond de mes renoncements
 .. L'adorable reflet de vos rayons célestes res TA
 S'infiltre et transfigure en des enchantements
 L'infiniment petit de mes vertus modestes. de
@@ -585,7 +585,7 @@ L'infiniment petit de mes vertus modestes. de
 É Et mon cœur sous son toit construit de boue et d'os
 : Vibre comme une cloche en sa cage sonore. NE “4
 
-PRES L'étrange passant À Fate
+PRES [p. 35] L'étrange passant À Fate
 5e au sculpteur
 ET et dur passant que vous avez couvert SEINE
 ._ Du dédaigneux haïillon qui maudit et renonce, ANSE
@@ -602,7 +602,7 @@ Suivons-le pas à pas, pieds et fronts nus, sans bruit,
 Car, parfois il s'arrête, il regarde la nuit, TRE
 Et fait pleurer son cœur au fond des solitudes. Nes
 
-'AI déjà fait le tour des possibilités
+'AI [p. 36] déjà fait le tour des possibilités
 Et de vagues destins usé les avenues; —
 Les doigts frais du vent fou font aussi dans les nues
 Leur dessin dérisoire et plein d'étrangetés!
@@ -617,7 +617,7 @@ Or, je ne comprends rien au monde que je vois,.
 Je n'entends rien non plus de son intime voix, #4
 dE Mais sa détresse aiguë est chère aux âmes veuves! -.
 
-EST la voix gutturale et mâle des chanteurs
+[p. 37] EST la voix gutturale et mâle des chanteurs
 Qui m'empoisonne ainsi d'indicibles langueurs,
 Et qui me fait rêver des heures dissolues
 Où mon âme est si loin des forces résolues.
@@ -639,7 +639,7 @@ Vibrer! mais seulement sous la force du vent,
 CRT RENE RCE PNR AN RON TE nes dE
 
 la maison pers le lac EN
-ne 11 faut aller pleurer aux pieds d'une inconnue
+[p. 38] ne 11 faut aller pleurer aux pieds d'une inconnue
 a 7 D'une jeune de corps, la première venue, 22 OU
 Et se prendre au filet magique du plaise
 Où palpite en saignant la colombe désir!
@@ -647,7 +647,7 @@ La race a préparé pour l'amour, des esclaves AS
 
 Rene Brunes surtout — avec des lèvres, des yeux graves!
 
-È à É passé ne fut point à ceux qui sont passés À
+È à É [p. 39] passé ne fut point à ceux qui sont passés À
 Meilleur que le présent à qui soupire encore
 Et marche sans qu'un dieu sous ses pieds harassés?
 Fasse croître un gazon qui soulage et décore.:
@@ -663,7 +663,7 @@ Ayant avec la vie hérité l'espoir vain,
 Va, par les soirs bénins offrander à la lune?
 Un cœur plein d'idéal, d'émoi, de doux levain.
 
-On apporte à Moloch de tendres consciences,
+[p. 40] On apporte à Moloch de tendres consciences,
 Des fruits de pur bonheur müris en des Corfous,
 Les pains blancs de l'esprit, les gâteaux des seiences à
 Et les rêves de miel des sages et des fous.
@@ -688,7 +688,7 @@ Ont guidé le vieillard au seuil mystérieux
 D'un domaine qui s'ouvre où se ferme le monde,
 Et grâce à vous le mal est devenu le mieux.
 
-her Croyez-vous que jamais ces arcs et ces portiques,
+her [p. 41] Croyez-vous que jamais ces arcs et ces portiques,
 
 Ces temples aux degrés veinés de notre sang
 “ne Ces chemins tapissés de nos blanches tuniques,
@@ -702,7 +702,7 @@ O mortels obstinés dans vos nobles efforts;
 Sur les frontons sans dieu que le héros repose,
 Et consacrez le temple aux mânes de vos morts!:
 
-ne faut plus chanter le soir des chants d'amour.
+[p. 42] ne faut plus chanter le soir des chants d'amour.
 Jette au flot courroucé ta vaine mandoline
 Et son rythme indolent qu'un vain désir domine,
 .J ne faut plus chanter le soir des chants d'amour.
@@ -718,7 +718,7 @@ Redis des chants pieux sur une austère corde. ES.
 Il faut chanter, la nuit, sans l'espoir du matin,
 Un long cantique où l'âme à l'esprit pur s'accorde!
 
-: 4 A nuit m'a délivré de vos discours ingrats:
+: 4 [p. 43] A nuit m'a délivré de vos discours ingrats:
 54 1 Et me reprend au jour qui me tordait les bras;
 Je laisse les outils, les marteaux et l'enclume,
 Je souris à celui qui m'apporte la plume;:;
@@ -736,7 +736,7 @@ Ilsait ce qu'est l'amour et ce que vaut la lune À
 “FLE our guider le mortel en quête de fortune,
 
 la maison vers le lac
-C'est lui qui, par les temps, porte l'espoir, présent
+[p. 44] C'est lui qui, par les temps, porte l'espoir, présent
 Que les siècles méchants font tenir au présent,
 - Lui qui, les nuits d'été, tire les artifices,
 Sur les néants pompeux construits en édifices!;
@@ -751,7 +751,7 @@ Répand autour de nous des outres d'oxygène;
 La terre est en puissance et les réveils sont prêts.
 RE.".… Je veux bien écouter le vent dans les cyprès!
 
-à 'EST un grand parc perdu dans un cirque de bois
+à 'EST [p. 45] un grand parc perdu dans un cirque de bois
 
 Qui l'isole et l'encadre ainsi qu'un tableau rare.
 
@@ -774,7 +774,7 @@ Se tendent anxieux aux appels de l'azur,
 
 Dans l'étoile incertaine ils cherchent leur demeure!
 
-de jours enfuis dans des ans disparus;
+[p. 46] de jours enfuis dans des ans disparus;
 Sans qu'un chant de mon cœur ait modulé l'ivresse à
 De vivre, ni l''ardeur où notre amour s'empresse,
 Ni les nobles combats des penseurs jamais crus! De
@@ -790,7 +790,7 @@ Sur la carte du monde et la carte des cieux, GRR.
 Ce sont des cris perdus en appels anxieux HECTARES
 ê Dans le désert pérdu des neiges sans empreintes. … 2500
 
-De tout ce qui passait rien n'est resté vivant;
+[p. 47] De tout ce qui passait rien n'est resté vivant;
 
 Mon esprit a nourri des heures inutiles, -
 
@@ -837,7 +837,7 @@ Le spectacle pompeux de l'auguste univers,
 
 N'a jailli de mon cœur pour encenser la vie!
 
-O jour! superbes dons, à nuits, discrets bijoux, ESS #4
+O [p. 48] jour! superbes dons, à nuits, discrets bijoux, ESS #4
 Flots qui coùrez pareils aux larmes des poètes,
 Clairs et féconds, lointains d'or de tant de retraites,
 Éclats de tant de fleurs, de roses et de houx;
@@ -850,7 +850,7 @@ Pardon! le jour décroît; mes yeux sont fatigués à
 : Je vois bien la Patrie où votre àme moissonne, à
 Mais pour franchir la rive, où donc seront les gués
 
-A A tour est blanche au bord des flots indéfinis,
+[p. 49] A A tour est blanche au bord des flots indéfinis,
 Puis un désert encor du désert la sépare;
 Des flottes de l'éther elle semble le phare,
 Auprès d'elle les lacs sont des miroirs ternis.
@@ -870,7 +870,7 @@ Habitacle divin, d'où je vis Dieu souvent,
 Puisses-tu par la nuit de Noël — pas avant! —
 à 4. Te coucher solitaire en un linceul de neige!
 
-TRE RTE RITES ERA apte :
+[p. 50] TRE RTE RITES ERA apte :
 
 UEL archet traduira la royauté des cœurs, è à
 Des cœurs ardents, des cœurs plus chauds que les poitrines!
@@ -887,7 +887,7 @@ Le cœur, le divin cœur, très doucement s'allume.
 Meurt; — qui donc chantera? — tous les regards descieux
 Se penchent sur le cœur ardent qui se consume!
 
-Les volets.
+[p. 51] Les volets.
 
 ERMONS soigneusement les lourds volets de bois!
 LE La nuit vient: elle est triste; et dans l'ombre elle allume rent
@@ -908,7 +908,7 @@ Frappe d'un marteau d'or sur le balancier!
 Et si l'on voit la vie on la voit en estampes, ne
 Sous la protection circulaire des lampes! a
 
-Des maux, des mots.
+[p. 52] Des maux, des mots.
 nous promènerons sous des lunes d'étés; “4
 Nous parlerons d'amour et de théologie
 Afin d'illuminer d'un éclair de magie
@@ -924,7 +924,7 @@ Les lexiques sont pleins de mots... Dépêche-toi,
 La Mort emporte des tuiles de ton toit, » +38
 Et ton seuil est fendu par le pied des années! un
 
-A propos de « Dorian Gray »
+[p. 53] A propos de « Dorian Gray »
 
 È trouble byzantin qu'exhale l''Équivoque;:
 ; Fait rêver Lohengrin dans les jardins du soir,
@@ -941,7 +941,7 @@ La terre évolua comme veulent les nombres, À
 Mais l'encens byzantin fume sur ses décombres,
 LE Et Platon, en extase, attend l'Homme futur!
 
-Es archanges vieillis erraient au bord des flots;:
+[p. 54] Es archanges vieillis erraient au bord des flots;:
 Ils devisaient entre eux des jeunes matelots,
 Des veuves qui vont voir la mer du fond des rues, à
 
@@ -965,7 +965,7 @@ Soit que, sous son filet d'argent pâle, la lune +3
 Le matelot aussi, dans des yeux étrangers 2 à
 A vu passer l'éclair des ruts et des dangers,:
 
-Et dans des soirs d'orgie en de lointains bosphores,::
+[p. 55] Et dans des soirs d'orgie en de lointains bosphores,::
 Il a vu s'allumer de monstrueux phosphores!
 Mais quand il reviendra, la Madone et Jésus
 DE Souffleront sur son front l'oubli de tant d'abus, À
@@ -992,7 +992,7 @@ ET. Qui serait endormi, bercé par l'océan,
 Et qui, dès son réveil, d'une voix magnanime,
 Proclamerait le mot dont l'univers s'anime.
 
-la maison vers le lac
+[p. 56] la maison vers le lac
 Dans l'immense palais aux voûtes de corail,
 Un dieu de thaumaturge, un dieu nain en travail
 Végète aveuglément au fond d'une cellule;
@@ -1020,7 +1020,7 @@ Vers les lits d'hôpital et les chambres peureuses;
 Nous aidons le mourant à traverser la cour,
 Et ne l'abandonnons que quand Jésus accourt!
 
-Nous servons, servirons la Foi reine du monde,
+[p. 57] Nous servons, servirons la Foi reine du monde,
 Le Si belle, et cependant si forte, qu'elle émonde
 Les plants empoisonnés, les herbages amers
 é Que le suicide mâche en allant aux enfers;
@@ -1045,7 +1045,7 @@ quatrième volume de l'Inventaire des Dessins du
 Musée du Louvre et du Musée de Versailles vient
 de paraître. Chaque année, depuis 1906, a été régulièrement mis au jour un volume de cette publication qui
 
-rend déjà aux artistes, aux amateurs, aux critiques, etc.,
+[p. 62] rend déjà aux artistes, aux amateurs, aux critiques, etc.,
 les plus grands services, tant par la précision, la documentation scientifique de son texte, que par le nombre
 et la qualité des œuvres reproduites. Chaque volume,
 ; bien qu'il ne soit qu'un fragment de l'ensemble impors tant qui, dans quelques années, sera entièrement publié,;

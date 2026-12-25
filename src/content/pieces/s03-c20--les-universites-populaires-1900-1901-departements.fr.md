@@ -130,7 +130,7 @@ exemple l'état où en sont arrivées les U. P. en 19011902. Nous savons d'où s
 ont été leurs tendances à l'origine. Attendons quelques
 années avant d'entreprendre aucune publication d'ensemble sur elles.
 
-PRÉFACE
+[p. 3] PRÉFACE
 
 Les tendances que l'on trouve à l'origine des
 ‘$ù sont diverses; j'en vois au moins deux tout à fait
@@ -157,7 +157,7 @@ mourir les unes après les autres; dans beaucoup d'U.P. -
 de province l'on se plaint que les ouvriers ne viennent
 point, ou ne viennent plus beaucoup; ils fuiront définini
 
-tivement les U. P., si l'on y parle paix, union, amour,
+[p. 4] tivement les U. P., si l'on y parle paix, union, amour,
 au lieu d'y parler émancipation et justice.
 
 J'ai bien peur que la plupart des fondateurs d'U.
@@ -185,7 +185,7 @@ importante que la conquête d'un siège électoral, pour
 plusieurs raisons dont l'une est que cela exige une bien
 plus grande somme d'énergie; mais dans une
 
-y. d'où l'on bannit avec rigueur toute discussion politique,
+y. [p. 5] d'où l'on bannit avec rigueur toute discussion politique,
 AS s'opposera-t-on pas à la formation de syndicats et
 de coopératives, organisations de lutte contre le patronat industriel et la bourgeoisie commerçante? Ne
 - dira-t-on pas que l'U. P., étant un milieu de paix,,
@@ -214,7 +214,7 @@ On n'enseigne pas des ouvriers qui finissent tard leur
 . travail comme on enseigne des jeunes gens obligés de
 venir en classe; on ne conférencie pas devant un audidk toire d'ouvriers comme devant un auditoire de petits
 
-bourgeois constamment à la recherche de distractions
+[p. 6] bourgeois constamment à la recherche de distractions
 et d'amusements bon marché. La première règle de la
 pédagogie est que pour donner un enseignement convenable il est nécessaire d'étudier et de connaître son
 public; et cette règle n'est guère observée; dans les
@@ -242,7 +242,7 @@ j'ai eues dans plusieurs U. P. visitées. Par ce cahier l'on
 apercevra facilement que certaines U. P. font de.
 bonne besogne: il faudrait que toutes fissent de
 même.
-L'Université Populaire d'Alais a continué pendant l'hiver à
+[p. 7] L'Université Populaire d'Alais a continué pendant l'hiver à
 1900-1907 l'œuvre commencée l'année précédente. Som
 … bureau a dû s'occuper tout d'abord de réaliser la décision
 “ui prise dans l'assemblée générale du mois de juillet dernier,
@@ -270,7 +270,7 @@ Les réunions organisées par l'U. P. A. ont eu lieu réguet lièrement deux foi
 fixées à l'avance, il faut joindre d'autres réunions acciden-
 ;. telles. Deux ont été consacrées à des concerts, trois à des
 
-lectures, toutes les autres ont eu le caractère de conférences
+[p. 8] lectures, toutes les autres ont eu le caractère de conférences
 sur les sujets les plus divers: littérature, histoire, philosophie, législation usuelle, hygiène, éléments des sciences
 physiques, naturelles et mathématiques. Les conférenciers,
 qui jusqu'à cette année étaient tous universitaires, ont été
@@ -306,7 +306,7 @@ Nous comptons faire cet hiver la réouverture au Cirque- à
 Théâtre, salle qui contient plus d'un millier de personnes.
 M. Buisson nous a promis son concours.
 
-Jusque-là aucun professeur de l'État n'a pris la parole
+[p. 9] Jusque-là aucun professeur de l'État n'a pris la parole
 dans notre société. Cependant M. Lestang, directeur de
 l'École normale, devait nous en faire une et a été obligé de
 la remettre en octobre.
@@ -350,7 +350,7 @@ Je vais donc un dimanche à Trélazé (L. Ménard est de là),
 près de deux cents personnes répondirent à l'appel du
 camarade Ménard, leur collègue. A cette matinée, puisque
 
-c'était une après-midi de janvier, je parle done de la
+[p. 10] c'était une après-midi de janvier, je parle done de la
 Maison du Peuple et de son U. P., Ménard également, et
 d'accord on décide de lancer une U. P. basée comme je le
 disais plus haut (une coopération d'idées). à
@@ -380,7 +380,7 @@ Ceux-ci envoyèrent un délégué à celui qui signe ces lignes
 pour le prier de concourir avec eux à cette œuvre d'éducation mutuelle et de solidarité. Bientôt, un comité fut constitué, composé par moitié d'universitaires de tout ordre et
 d'ouvriers. L'inauguration de l''U. P. eut lieu le 24 novembre
 
-sous la présidencede M. Mulac, maire d'Angoulême, accompagné d'une grande partie des conseillers municipaux.
+[p. 11] sous la présidencede M. Mulac, maire d'Angoulême, accompagné d'une grande partie des conseillers municipaux.
 
 Notre siège social est la Bourse du Travail qui nous offre
 généreusement l'hospitalité, met à notre disposition une
@@ -414,7 +414,7 @@ Nos conférenciers habituels ont été les professeurs du lycée, de l'École No
 qui s'étaient mises à notre disposition, quand le mois d'avril est arrivé et qu'il nous a paru bon de cesser nos réunions.
 Cependant, le 20 avril, nous aurons la séance solennelle
 
-de clôture; et pour cette fois, l'U. P. sortira de son modeste
+[p. 12] de clôture; et pour cette fois, l'U. P. sortira de son modeste
 domicile; elle se transportera dans la grande salle desconcerts pour la soirée que nous organisons, avec le concours
 tout spontané et si précieux de Maurice Bouchor, auquel se
 joindront les élèves de nos deux Écoles Normales. Cette
@@ -446,7 +446,7 @@ Professeur de Philosophie au Lycée
 La Solidarité, U. P. d'Annecy, a trouvé, après bien des
 traverses, un local un peu petit, mais très central, composé
 
-8 de deux pièces, qu'elle partage avec plusieurs autres Sociétés (de tir, vélo-club, syndicats, etc.). Un roulement a été
+8 [p. 13] de deux pièces, qu'elle partage avec plusieurs autres Sociétés (de tir, vélo-club, syndicats, etc.). Un roulement a été
 établi, et l'une des pièces reste toujours à la disposition
 des membres de l'U. P., et est ouverte toute la journée.
 
@@ -489,7 +489,7 @@ de Courteline; les Coopératives belges; les Misérables;
 Société d'Instruction Populaire des arrondissements d'Annecy
 et de Saint-Julien (Haute-Savoie). ».,
 
-les Origines du socialisme; le Génie de la France; la
+[p. 14] les Origines du socialisme; le Génie de la France; la
 M. Schæœndeærffer, ingénieur en chef: la Coopération des
 idées; l'Exposition (avec projections); Théorie mécanique
 de la chaleur (3 conférences).
@@ -520,7 +520,7 @@ et de petits employés, dont chacune paye une cotisation annuelle de deux francs
 de membres honoraires qui versent au trésorier une cotisation d'au moins cinq franes par an. De plus, la Société a
 reçu 600 francs de la ville, 500 francs d'une banque locale,
 et 750 francs de la Brasserie de la Meuse. Une foule de dons
-moins importants, soit en argent, soit en nature, ont témoigné de la générosité des sympathies que la Société s'est rapidement conciliées dans la population des ouvriers et des
+[p. 15] moins importants, soit en argent, soit en nature, ont témoigné de la générosité des sympathies que la Société s'est rapidement conciliées dans la population des ouvriers et des
 petits bourgeois de Bar-le-Duc. La Société est administrée par
 un Conseil élu en assemblée générale et dont sept membres
 sur onze doivent être des ouvriers (article 12 des statuts).
@@ -550,7 +550,7 @@ semaine ont lieu au siège social des cours d'un caractère
 plus sérieux et d'un intérêt quelquefois plus restreint, comprenant chacun cinq ou six leçons, et suivis le plus souvent de diseussions. La bibliothèque et la buvette sont ouvertes tous les soirs de causeries et les dimanches dans
 l'après-midi. Nous nous sommes attachés plus particulièrement à traiter, à diverses reprises et sous toutes les formes,
 
-trois questions qui nous semblent devoir tenir la première!
+[p. 16] trois questions qui nous semblent devoir tenir la première!
 place dans le programme d'une Université Populaire: ArCOOLISME, GUERRE ET Paix, CoopÉRATION. Même en abordant d'autres sujets, les conférenciers se sont le plus souvent inspirés de cette préoccupation dominante. Voici un
 aperçu des causeries faites depuis le mois d'octobre 1900:
 
@@ -585,7 +585,7 @@ comédies de Molière qui ont figuré le plus souvent au programme et qui ont ob
 En Musique, on a évité les œuvres banales, et les ouvriers
 de Bar ont sincèrement applaudi un quatuor de Beethoven.
 
-; Les chœurs de jeunes filles organisés à l'École normale
+; [p. 17] Les chœurs de jeunes filles organisés à l'École normale
 . nous ont fourni une ressource précieuse et souvent utilisée.
 Deux Cours permanents ont réuni un public fidèle de
 trente à quarante personnes: un cours d'Allemand (conversation et grammaire), et un cours d'Économie domestique
@@ -623,7 +623,7 @@ est le moindre effet, et cette préface était nécessaire à l'en-
 
 4 seignement moral et social que nous avons donné cette
 
-année. L'année prochaine, nous voudrions provoquer dans
+[p. 18] année. L'année prochaine, nous voudrions provoquer dans
 la Société populaire l'organisation d'une série de cours professionnels et la création d'œuvres de mutualité dont nous
 avons déjà jeté les fondements en instituant un bureau
 de placement au sein même de notre Société. Ainsi se compléterait par la pratique l'éducation sociale des ouvriers
@@ -654,7 +654,7 @@ les cours, dont nous avons éclairé la foi et qui peuvent à
 être dans la masse laborieuse le ferment d'un progrès réel
 et durable.
 
-Exprimons un désir en finissant. Il nous faudrait des revues et des livres populaires et à bon marché pour notre
+[p. 19] Exprimons un désir en finissant. Il nous faudrait des revues et des livres populaires et à bon marché pour notre
 bibliothèque. La Société des U. P. ne pourrait-elle nous en
 indiquer ou nous en procurer? Il nous faudrait aussi des
 conférences toutes faites pour suppléer aux lacunes de
@@ -686,7 +686,7 @@ Le Cercle laïque d'éducation morale de Beauvais est dans
 sa troisième année d'existence. La nouvelle organisation
 de la Société, fondée sur l'adjonction aux membres
 
-teurs, payant une cotisation annuelle de francs, de
+[p. 20] teurs, payant une cotisation annuelle de francs, de
 membres actifs, payant une cotisation mensuelle de 25 centimes, a donné de bons résultats. La Société a été admi- à
 nistrée sans diflicultés par son comité, composé de cinq
 membres donateurs, de cinq membres actifs, et de einq
@@ -722,7 +722,7 @@ huit heures et demie du soir, dans un local mis à la disposition du Cercle laï
 rue des Flageots. — Les cours, faits par des professeurs du
 Lycée et de l'École normale d''instituteurs, ont été les suivants: Economie sociale, Histoire contemporaine, Science,
 
-Histoire des idées (le dix-huitième siècle en France),
+[p. 21] Histoire des idées (le dix-huitième siècle en France),
 Géographie économique, Anatomie et physiologie appliquées à la médecine et à l'hygiène. — Des causeries et lectures faites par des membres du Cercle, et des cours spéciaux pour les jeunes gens ont été organisés, et n'ont pas
 réuni de public suffisant (mercredi et jeudi). — Une bibliothèque a été montée et rend des services appréciables.
 — Des services gratuits de consultations juridiques et de
@@ -753,7 +753,7 @@ L'Université Populaire de Besançon, fondée aux débuts
 , de l'année 1900, donne ses conférences dans un vaste local
 pouvant contenir quatre cents personnes. Ce local, spécialement aménagé à cet effet, a été gracieusement mis à notre
 
-disposition par le conseil municipal, ainsi que l'éclairage
+[p. 22] disposition par le conseil municipal, ainsi que l'éclairage
 nécessaire.
 L'Université Populaire fonctionne sous la direction d'une
 commission exécutive de neuf membres; un secrétaire
@@ -795,7 +795,7 @@ fortune.
 
 Afin d'accroître son avoir, la commission délibérant aux
 
-termes des statuts a élevé pour une certaine catégorie
+[p. 23] termes des statuts a élevé pour une certaine catégorie
 d'adhérents le prix de l'inscription annuelle ou trimestrielle.
 Il va de soi que l'ancien tarif continué à être en vigueur
 pour les ouvriers et employés en faveur desquels l'œuvre a
@@ -835,7 +835,7 @@ qui a su obtenir et organiser pour nous le concours d'une
 
 élite d'artistes aussi dévoués que distingués; grâce aussi
 
-à M. Maldiney, le sympathique conférencier, dont la
+à M. [p. 24] Maldiney, le sympathique conférencier, dont la
 science égale la modestie, toujours prêt, le premier, à payer
 de sa personne.
 . Mais par dessus tout, et c'est le but essentiel de notre
@@ -867,7 +867,7 @@ Mais nous espérons trouver sous peu le moyen d'acquitter
 nos dettes. Mon sentiment — et celui de M. Mornay — est que,
 si nous voulons avoir un nombre plus considérable d'auditeurs, nous devons en arriver à avoir des membres admis
 
-sans cotisation. Le cercle catholique, qui nous fait concurrence, est gratuit.
+[p. 25] sans cotisation. Le cercle catholique, qui nous fait concurrence, est gratuit.
 
 Il y a normalement deux conférences par semaine, le
 
@@ -904,7 +904,7 @@ Allemagne. Je continuerai dans la mesure de mon temps et
 de mes moyens.
 MARTIN
 
-Les Universités Populaires 1900-rgo7
+[p. 26] Les Universités Populaires 1900-rgo7
 L'Université Populaire de Bourges, dite l'Éducation
 Mutuelle, a été fondée l'été dernier sous les auspices de
 la Bourse du Travail. C'est une association régulièrement
@@ -937,7 +937,7 @@ Cette salle est en voie d'appropriation.
 Enfin, il y a un petit logement pour la concierge chargée
 de la garde et de l'entretien de l'immeuble.
 
-La série des conférences a été inaugurée par une soirée
+[p. 27] La série des conférences a été inaugurée par une soirée
 donnée par M. Maurice Bouchor le 15 novembre, dans une
 vaste salle louée pour la circonstance, et qui n'a pas reçu
 ce soir-là moins de douze cents personnes.
@@ -979,7 +979,7 @@ l'une de ces soirées aura plus particulièrement le caractère
 
 ; de soirée récréative, littéraire et musicale.
 
-Un cours d'adultes, un cours d'allemand et peut-être un
+[p. 28] Un cours d'adultes, un cours d'allemand et peut-être un
 cours d'anglais seront ouverts pendant le même temps.
 
 Des cours professionnels seront faits pour les menuisiers,
@@ -1012,7 +1012,7 @@ d'une réunion préparatoire, un comité composé du contreamiral Réveillère; 
 Aubert, horloger; Bernus, Litalien, professeurs au lycée;
 fit aflicher un appel: « Aux travailleurs qui comprennent
 que leur perfectionnement intellectuel et moral est la condi- 1— DÉPARTEMENTS
-tion nécessaire de toute amélioration durable de leur sort,
+[p. 29] tion nécessaire de toute amélioration durable de leur sort,
 et de tout progrès réel pour la société tout entière; aux
 libres esprits qui, dans toutes les conditions sociales, comprennent que la démocratie serait le plus dangereux des régimes pour la liberté et la civilisation, si elle ne se fondaït sur la culture réfléchie de l'ensemble des citoyens, sur
 une opinion publique enfin éclairée. » Le comité précisait
@@ -1086,7 +1086,7 @@ par mois des séances de violon, chant et lecture.
 L'U. P. a adressé au conseil municipal de Brest une
 demande de subvention qui n'a pas encore été discutée; elle »
 
-compte surtout sur les cotisations de ses membres, qui
+[p. 31] compte surtout sur les cotisations de ses membres, qui
 étaient, à la fin de mars, plus de 260. à
 
 L'expérience est encore trop courte pour qu'on puisse
@@ -1126,7 +1126,7 @@ une œuvre née de ce rapprochement amical: le bureau du
 
 syndicat des travailleurs du port a demandé à quelques
 
-professeurs du lycée d'organiser, à son siège social, des
+[p. 32] professeurs du lycée d'organiser, à son siège social, des
 cours du soir à l'usage des syndiqués et de leurs enfants. à
 L'U. P. Brestoise semble destinée à vivre; mais dût-elle
 mourir demain, son œuvre morale lui survivrait; la formation d'un nouveau milieu profondément uni, en dehors et
@@ -1157,7 +1157,7 @@ Nos statuts sont actuellement soumis à l'approbation
 préfectorale.
 Pour subvenir aux frais, qui sont relativement élevés, les
 
-4% cotisations de nos membres, actifs ou adhérents, ont été
+4% [p. 33] cotisations de nos membres, actifs ou adhérents, ont été
 fixées à 1 franc par mois. Celles de nos membres honoraires sont fixées au minimum de 6 francs. Nous espérons
 pouvoir abaisser le taux des cotisations de 50 pour
 dès que nous aurons atteint le chiffre de cent membres.
@@ -1198,7 +1198,7 @@ c'est à eux que nous adressons cet appel.
 Puisse-t-il être entendu!
 GUSTAVE
 
-L'U. P. de Clermont, fondée en septembre dernier, a À
+L'U. P. de [p. 34] Clermont, fondée en septembre dernier, a À
 inauguré ses conférences le 19 novembre suivant dans une
 grande salle pouvant contenir quatre cents personnes,
 louée à raison de francs par mois, malheureusement le
@@ -1231,7 +1231,7 @@ ces excursions se feront en cars dans la région de nos lacs; y
 et dans notre chaîne de montagnes, si intéressante à visiter,
 une conférence scientifique, littéraire ou archéologique, sera
 faite au point terminus après le déjeuner en plein air. J'ai
-obtenu d'un loueur de voitures des prix extraordinaires
+[p. 35] obtenu d'un loueur de voitures des prix extraordinaires
 comme bon marché et qui sont à la portée de la bourse de
 tous les travailleurs. Pour la saison d'hiver nous n'avons
 encore rien prévu, mais je pense que notre programme
@@ -1264,7 +1264,7 @@ réunion fut tenue chez C. L** et nous décidämes d'aller
 demander l'avis du corps enseignant d'Épernaÿ en consultant M. l'Inspecteur primaire et M. le Principal du Collège.
 Ces messieurs nous encouragèrent à persévérer dans notre
 œuvre; spontanément ils nous offrirent leur précieux concours et celui des professeurs et instituteurs. Notre idée
-marchait donc sous de bons auspices. Une réunion préparatoire, à laquelle furent invitées toutes les personnes
+marchait donc sous de bons auspices. Une réunion [p. 36] préparatoire, à laquelle furent invitées toutes les personnes
 susceptibles de faire des conférences, eut lieu dans une
 salle que nous louâmes à cet effet. L'accord fut parfait et
 le Comité provisoire désigné.
@@ -1301,7 +1301,7 @@ choses, hélas! — beaucoup de timides, beaucoup de risquepeu; nous les aurons 
 Notre U. P. porte le nom d'Émancipation Intellectuelle.
 Dirigée par un comité de quinze membres (dix ouvriers et
 
-cinq membres du corps enseignant), l'U. P. sparnacienne
+[p. 37] cinq membres du corps enseignant), l'U. P. sparnacienne
 donne hebdomadairement une soirée dont le programme
 est généralement composé d'une conférence de trente à
 quarante minutes, avec projections quelquefois; d'une lec-
@@ -1343,7 +1343,7 @@ Marne qui, en toutes circonstances, ne manqua pas de nous
 être utile par ses conseils.
 En prévision des jolies soirées estivales, le Comité a
 
-songé qu'il serait peut-être nécessaire de laïsser une liberté
+[p. 38] songé qu'il serait peut-être nécessaire de laïsser une liberté
 entière à nos adhérents, leur permettant ainsi d'admirer
 de visu des paysages que seule la nature est à même
 d'expliquer.
@@ -1380,7 +1380,7 @@ et obligée un mois plus tard à déménager à cause de son
 extension rapide, n'a pu dès cet hiver avoir des conférences
 bien régulières; mais nous nous proposons de faire le
 
-nécessaire pour organiser, l'hiver prochain, ce mode d'en- » seignement. Des concours nombreux nous sont promis.
+[p. 39] nécessaire pour organiser, l'hiver prochain, ce mode d'en- » seignement. Des concours nombreux nous sont promis.
 
 Des cours de filetageet machines, mathématiques élémentaires, géométrie et dessin, ainsi que de musique, ontfonc-
 
@@ -1417,7 +1417,7 @@ Voici une petite ville de 11.000 âmes, toute industrielle,
 
 … quiest dotée d'une Université Populaire type, pourrionsnous dire, et fondée à bien peu de frais.
 
-Le fondateur de cette Université est M. G. Lemyre, rédacteur au Progrès du Nord, de Lille.
+[p. 40] Le fondateur de cette Université est M. G. Lemyre, rédacteur au Progrès du Nord, de Lille.
 
 Au mois de décembre dernier, il a réuni les professeurs
 du collège, les instituteurs, des médecins, d'autres personnes
@@ -1453,7 +1453,7 @@ Le Conseil municipal, dans sa session de février, a voté.
 à l'unanimité un crédit de cent francs à cette œuvre démocratique, mais ce crédit a été à peine entamé, grâce à
 l'excellente organisation.
 
-Et cependant l'Université Populaire du Cateau ne s'en est
+[p. 41] Et cependant l'Université Populaire du Cateau ne s'en est
 pas tenue à ses cours hebdomadaires.
 
 Pour récompenser ses auditeurs, le dimanche 24 février,
@@ -1498,7 +1498,7 @@ cours suivis par chacun des maîtres.
 Mais du rapport du secrétaire général, M. G. Lemyre, sur
 
 ; les travaux de l'année du début, il résulte que la limite d'âge pour les admissions devra être élevée et portée à dix- sept ou dix-huit ans: les tout jeunes gens, en effet, ne
-s'intéressent pas également à toutes les matières du programme et dès que les sujets traités sont un peu sérieux et
+s'intéressent pas également à toutes les matières du [p. 42] programme et dès que les sujets traités sont un peu sérieux et
 ne s'adressent pas à leur imagination, comme la littérature
 et l'histoire, ils se montrent dissipés et peu attentifs.
 En résumé, l'œuvre entreprise au Cateau a été couronnée
@@ -1527,7 +1527,7 @@ puissent non seulement s'instruire mais aussi se distraire.
 C'est là notre ambition, et peut-être se réalisera-t-elle, grâce
 au concours dévoué de nos amis.
 
-L'Université Populaire de Lisieux a été fondée le
+[p. 43] L'Université Populaire de Lisieux a été fondée le
 novembre 1900.
 
 Un local lui est spécialement affecté et porte le nom de
@@ -1560,7 +1560,7 @@ Projets pour l'hiver prochain. — 1° Établir des cours pratiques à mesure qu
 
 etc., etc.). IL existe déjà un cours d'anglais fait par les proi
 
-fesseurs du collège et très bien suivi par cinq élèves /ceux à
+[p. 44] fesseurs du collège et très bien suivi par cinq élèves /ceux à
 qui demandent seulement).
 
 Établir des communications entre l'U. P. de Lisieux et
@@ -1596,7 +1596,7 @@ une par M. Nail, avocat;
 une par M. Enjalran, professeur de philosophie au lycée;
 une par M. Suran, professeur de lettres au lycée;
 
-une par M. Dejean, professeur de mathématiques au
+[p. 45] une par M. Dejean, professeur de mathématiques au
 
 M. Merlant a parlé: du rire, du bon sens et de la pitié
 dans Molière; M. Lhuillier: de la science au seizième
@@ -1626,7 +1626,7 @@ conférenciers, sont la meilleure preuve que l'œuvre de l''Université Populair
 
 La Société de l'U. P. L., créée en décembre 1899, — sur l'initiative de madame Desparmet-Ruello, directrice du
 
-lycée de jeunes filles de Lyon, — sous le nom de Société.
+[p. 46] lycée de jeunes filles de Lyon, — sous le nom de Société.
 lyonnaise d'instruction et d'éducation populaire se compose
 de membres sociétaires et de membres participants, (x) au.
 nombre de 480 actuellement.
@@ -1661,7 +1661,7 @@ se trouvent: une grande salle de cours (avec estrade), contenant cinq cents pers
 (G) Les membres participants sont les ouvriers et ouvrières d'un À
 quartier qui ne paient que 2 franes par an de cotisation. Les sociétaires sont ceux qui versent de 6 à 100 francs par an et au-dessus.
 
-carrés de surface pouvant servir de salles de consultations
+[p. 47] carrés de surface pouvant servir de salles de consultations
 gratuites et d'une cour de quinze mètres de longueur (avec
 ses dépendances, w.-c., etc.)
 
@@ -1702,7 +1702,7 @@ assisté aux cours et conférences faits par la section de la
 
 Dans ces nombres sont comprises beaucoup de personnes
 
-qui ne sont point membres participants de l'U. P.L., l'entrée
+[p. 48] qui ne sont point membres participants de l'U. P.L., l'entrée
 de la grande salle du rez-de-chaussée ayant été laissée À
 libre pour permettre aux Croïix-Roussiens de se rendre
 compte des tendances de l'œuvre d'éducation entreprise.
@@ -1739,7 +1739,7 @@ l'amener à réaliser le plus possible, dans son organisation,
 l'idéal de justice sociale qui sera le plus haut degré de son
 évolution naturelle.
 
-MARSEILLE
+[p. 49] MARSEILLE
 
 L'Université Populaire: le Foyer du Peuple de Marseille, a été fondée dans le courant du mois de février
 1901. Cette création a acquis immédiatement une influence
@@ -1772,7 +1772,7 @@ lieu habituellement le vendredi à neuf heures précises du
 soir. En plus des conférences faites au siège même de la
 société, le Foyer du Peuple rayonne dans tous les quartiers de la ville de Marseille, Le caractère de l'enseignement
 est relativement ambulant. Les conférenciers se transportent selon les demandes des organisateurs de réunions,
-soit dans des salles préparées spécialement pour l'assemblée, soit dans les écoles communales, soit dans les bars,
+soit dans des salles préparées spécialement pour [p. 50] l'assemblée, soit dans les écoles communales, soit dans les bars,
 les brasseries et les cabarets.
 En dehors des séances destinées aux conférences, Le
 Foyer du Peuple a toutes les semaines une réunion parti-.
@@ -1807,7 +1807,7 @@ vement par des ouvriers et communiquées aux patrons,
 soit directement, soit dans les syndicats professionnels
 patronaux.
 
-L'Université Populaire Le Foyer du Peuple de Marseille
+[p. 51] L'Université Populaire Le Foyer du Peuple de Marseille
 est en relation permanente avec les principales sociétés
 d'enseignement et d'éducation pour les adultes de la région
 de Provence. Avec ces sociétés, elle constitue une sorte de
@@ -1848,7 +1848,7 @@ patronaux, est nouvelle. Jusqu'à ce jour, ce sont les patrons
 enseignement aux prolétaires et aux classes laborieuses. A
 l'aide de la méthode mise à l'étude par le Foyer du
 
-Peuple, ce seront les classes dirigeantes qui entendront
+[p. 52] Peuple, ce seront les classes dirigeantes qui entendront
 les vœux recueillis par les travailleurs. Sous la forme de?
 conférences faites aux patrons par les ouvriers, un échange *.
 permanent de vues fera certainement disparaître de nombreuses préventions, atténuera des haines et effacera bien À
@@ -1883,7 +1883,7 @@ destinées à combattre les malentendus qui aigrissent et
 divisent les populations.
 Secrétaire général du Foyer du Peuple
 
-Nous n'avons pas à revenir sur les débuts de l''U. P. de
+[p. 53] Nous n'avons pas à revenir sur les débuts de l''U. P. de
 Montauban: le second numéro du Bulletin de la Société
 des U. P. en a déjà rendu compte.
 
@@ -1917,7 +1917,7 @@ public différent de celui auquel ils s'adresseront la plupart
 du temps. Ainsi entraînés, ces jeunes gens n'hésiteront
 plus pour créer à leur tour sinon de petits centres de
 
-sociétés analogues, du moins des conférences dont les habitants des communes suburbaines pourront retirer un
+[p. 54] sociétés analogues, du moins des conférences dont les habitants des communes suburbaines pourront retirer un
 excellent profit.
 
 En présence de cette aflluence de bonnes volontés, nous.
@@ -1955,7 +1955,7 @@ une buvette de tempérance, et alors nous serons définitivement lancés.
 
 Nous avons été aidés pour ces premières dépenses par à
 
-notre municipalité, qui a bien voulu nous accorder une
+[p. 55] notre municipalité, qui a bien voulu nous accorder une
 subvention pour faire face à ces frais et qui a promis, je
 
 4 crois, une subvention annuelle. Le tout, bien entendu,
@@ -1995,7 +1995,7 @@ pas de vacances, nous nous arrangerons pour être toujours auprès d'eux. Lorsqu
 
 ) Pour la Solidarité de Montauban
 
-La Société d'enseignement populaire, fondée en 1898, est
+[p. 56] La Société d'enseignement populaire, fondée en 1898, est
 depuis deux ans en pleine prospérité. Elle s'applique d'une
 part à varier ses exercices, à diversifier ses modes d'action,
 à éviter la monotonie et la routine, d'autre part à rester
@@ -2023,7 +2023,7 @@ D'ordinaire c'est dans une salle d'école que nous convoquons nos auditeurs. Mai
 ! sition de nos camarades ouvriers, demandé l'hospitalité de
 la Bourse du travail. Elle passe pour être animée de sentiments très révolutionnaires, presque libertaires. Nous à
 
-avons commencé la série au moment où les esprits étaient
+[p. 57] avons commencé la série au moment où les esprits étaient
 surexcités par la grève de Marseille, nous avons débuté
 par un exposé historique du mouvement communaliste
 de 1871 et continué par une causerie du secrétaire de la
@@ -2061,7 +2061,7 @@ d'autre compliment que les applaudissements de l'auditoire.
 Pourtant nous avons publié et largement répandu trois
 conférences avec noms d'auteurs. »
 
-Chacune de nos réunions comporte deux parties: la conférence, et une lecture ou audition musicale. La lecture est
+[p. 58] Chacune de nos réunions comporte deux parties: la conférence, et une lecture ou audition musicale. La lecture est
 accompagnée de quelques mots d'explication sur l'auteur,
 l'ouvrage, les idées, la forme. Elle est souvent dialoguée.
 Tartuffe, la Robe Rouge, lues à plusieurs, ont paru intéresser vivement l'auditoire, qui a bien voulu ne pas sourire,
@@ -2095,7 +2095,7 @@ botanistes trouvent mille occasions de discourir familièrement. On bavarde, on 
 vraiment fraternelles s'établissent entre intellectuels et
 manuels.
 
-Nous avons d'autre part inauguré cette année des visites
+[p. 59] Nous avons d'autre part inauguré cette année des visites
 aux diverses collections que notre ville renferme: au
 Musée, qui est un des plus riches de province, au musée
 de moulage, que possède la Faculté des Lettres, à celui de
@@ -2129,7 +2129,7 @@ nous des Crésus, car nous n'avons que bien peu de choses
 et chauffés partout où nous allons. Nous pouvions done
 disposer d'un peu d'argent. D'autre part, nos édiles vont
 
-créer la Maison du peuple. Ils l'ont promis, je suis convaincu qu'ils tiendront leur promesse. Mais les plans ne
+[p. 60] créer la Maison du peuple. Ils l'ont promis, je suis convaincu qu'ils tiendront leur promesse. Mais les plans ne
 sont même pas faits, à plus forte raison les murs, et en
 attendant il nous a semblé qu'on pouvait et qu'on devait
 faire quelque chose pour nos amis, nos camarades de
@@ -2169,7 +2169,7 @@ mois. Si donc cela ne réussit pas, nous ne sommes liés que
 pour les six premiers mois..
 
 Mais cela réussit, et fort bien. Le jour de l'inauguration
-juillet), nous avons eu deux cents personnes. Depuis il y
+[p. 61] juillet), nous avons eu deux cents personnes. Depuis il y
 enaenviron soixante-dix à quatre-vingtstous les dimanches,
 et là-dessus une bonne moitié apporte son repas et le
 mange sur l'herbe ou sur les tables qui nous appartiennent.
@@ -2200,7 +2200,7 @@ ambition.
 La séance d'inauguration eut lieu le 7 juillet 1900, au
 Cirque municipal, où M. le baron d'Estournelles de
 
-Constant, député de la Sarthe, prononça en présence de
+[p. 62] Constant, député de la Sarthe, prononça en présence de
 dix-huit cents personnes, un brillant discours sur les
 « Résultats de la Conférence de la Haye ».— Puis vint
 l'automne et avec lui la période d'activité et de labeur. Un
@@ -2237,7 +2237,7 @@ En raison de la grande étendue de notre cité, nous nous!
 proposons de répéter nos conférences dans chacun des
 quatre cantons de la ville. Enfin, la science ne devant
 jamais prendre trop d'expansion, nous ouvrirons les portes
-toutes grandes au public. Toutefois, nous réserverons à nos
+[p. 63] toutes grandes au public. Toutefois, nous réserverons à nos
 adhérents des conférences spéciales et des récréations au
 - siège social.
 RENNES
@@ -2265,7 +2265,7 @@ De cette hospitalité, nous avons profité cette année
 encore. Ce sera certainement la dernière. Nous avons de
 sérieuses raisons de croire que la municipalité fera tous
 
-ses efforts pour nous faire déguerpir de la Bourse du Travail. Maintenant que nous avons un budget régulier, nous
+[p. 64] ses efforts pour nous faire déguerpir de la Bourse du Travail. Maintenant que nous avons un budget régulier, nous
 consentirons à notre éviction et nous comptons même la
 devancer. Nos ressources se composent des cotisations des
 membres actifs — trente centimes par semaine durant les
@@ -2298,7 +2298,7 @@ sur la condition des ouvriers en France depuis le moyenâge, et le signataire de
 
 De plus, nous avons eu, cette année, à côté de conférences
 
-sociales, comme celle de M. Charles Guieysse sur les coopé- à
+[p. 65] sociales, comme celle de M. Charles Guieysse sur les coopé- à
 ratives du Jura, de M. Léon Vignols, sur le prolétariat maritime, etc., des conférences scientifiques nombreuses et
 suivies. Nous avons eu la bonne fortune de trouver à
 l'École nationale d'agriculture les bons vouloirs qui nous
@@ -2337,7 +2337,7 @@ du beau rêve qu'avait esquissé Michelet, il y a un demisiècle?
 
 Que ferons-nous l'année prochaine? Tout d'abord, nous
 
-aurons à nous organiser matériellement, c'est-à-dire à
+[p. 66] aurons à nous organiser matériellement, c'est-à-dire à
 trouver un local, à l'aménager et faire face aux frais d'inslallation, de loyer etd'entretien. Pour les conférences, nous
 eomptons multiplier les séries. Nous croyons que la série
 de trois ou quatre conférences est le type de l'enseignement
@@ -2363,7 +2363,7 @@ réunion préparatoire des organisateurs. Des statuts furent élaborés, et les 
 Un appel aux travailleurs fut lancé à l'occasion de la
 séance d'ouverture, qui eut lieu le 8 février avec le concours de M. Charles Guieysse, secrétaire général de la
 
-! Société des U. P. — De six cents à huit cents personnes
+! [p. 67] Société des U. P. — De six cents à huit cents personnes
 parmi lesquelles cent cinquante adhérents, assistaient à
 cette première soirée qui était publique.
 
@@ -2404,7 +2404,7 @@ actifs et leur famiile seulement.
 mordi dans la bibliothèque par un camarade et parfois
 aussi une lecture le jeudi: de vingt à quarante personnes
 
-(les sympathiques et les enthousiastes de l'œuvre) assistent
+[p. 68] (les sympathiques et les enthousiastes de l'œuvre) assistent
 à ces causeries ou lectures qui sont toujours commentées
 et discutées ensuite.
 
@@ -2439,7 +2439,7 @@ Notre société existe officiellement depuis le 5 avril 1900,
 date de sa première conférence. Inaugurée avec cent
 cinquante-cinq membres, elle compte aujourd'hui, après
 
-une année d'existence, six cent un sociétaires. C'est dire
+[p. 69] une année d'existence, six cent un sociétaires. C'est dire
 que le succès a répondu aux efforts des fondateurs.
 
 Pour être accessible à la classe ouvrière, une cotisation
@@ -2484,7 +2484,7 @@ différentes et courtes valent mieux).
 
 Puis de la musique qui nous a si bien réussi; sur ce
 
-point nous sommes éclectiques, anciens et modernes sont à
+[p. 70] point nous sommes éclectiques, anciens et modernes sont à
 
 Enfin le chant, qui a toujours grand succès, et qui n'est
 pas à dédaigner comme propagande. La philosophie d'une
@@ -2522,7 +2522,7 @@ les ouvriers de la ville, syndiqués ou non.
 Les ressources de l''U. P. seront normalement assurées:
 par les cotisations des chambres syndicales; par les
 versements des membres libres; par le prix franc 50)
-4 des cartes d'identité délivrées aux élèves. Ces cartes donTS neront le droit d'assister gratuitement à tous les concerts
+4 [p. 71] des cartes d'identité délivrées aux élèves. Ces cartes donTS neront le droit d'assister gratuitement à tous les concerts
 et fêtes organisés tant par l'U. P. que par la Fédération des
 ._ chambres syndicales ouvrières. En s'acquittant volontairement de cette faible redevance annuelle,les élèves donneront un bel exemple de dignité, de reconnaissance et de
 solidarité, d'autant mieux que les sommes provenant des
@@ -2556,7 +2556,7 @@ politique.
 Ce programme arrêté en assemblée générale est l'exposé
 de nos projets pour la campagne prochaine.
 
-SAINT-QUENTIN
+[p. 72] SAINT-QUENTIN
 
 La Mutualité Intellectuelle, Université Populaire de SaintQuentin, se réunit dans une ancienne salle de café, dépendant du théâtre, et qui lui a été gracieusement octroyée
 par la Municipalité socialiste. Ce local ne lui est pas spécialement consacré; tous les mercredis, les membres de
@@ -2588,7 +2588,7 @@ d'autres sociétés que l''U. P. chaque jour de la semaine
 rend pour le moment impossible toute tentative de ce
 genre. Peut-être cependant pourra-t-on, si la saison se présente assez belle, essayer le dimanche quelques promenades instructives ou simplement récréatives dans les environs: l'idée s'est présentée à quelques esprits, mais n'a pas
 
-encore été examinée de près. La préoccupation générale
+[p. 73] encore été examinée de près. La préoccupation générale
 semble portée vers une conception un peu différente de,
 YU. P. Tout en laissant à la conférence la place importante
 marquée par son pouvoir éducateur, on voudrait placer à côté d'elle des exercices artistiques, et surtout multiplier
@@ -2615,7 +2615,7 @@ l'organe.
 Vers la fin de 1900 quelques ouvriers mécaniciens demandent à deux fonctionnaires des ponts et chaussées
 deux ou trois leçons de mathématiques par semaine.
 
-Bientôt après, ces premiers maîtres venant à faire défaut,
+[p. 74] Bientôt après, ces premiers maîtres venant à faire défaut,
 
 4 deux professeurs du Lycée et un industriel viennent prêter
 leur concours à l'œuvre obseure et l'on obtient de l'inspecteur d'Académie une salle d'école primaire. — Au mois de
@@ -2650,7 +2650,7 @@ ouvriers au moins pour reprendre ensemble l'œuvre de
 communion intellectuelle et morale où tout le monde aura
 sans doute à gagner également.
 
-Dire Je suis forcé de renvoyer à plus tard les détails: notre -
+Dire [p. 75] Je suis forcé de renvoyer à plus tard les détails: notre -
 histoire ne fait que de commencer.
 Professeur de philosophie au Lycée
 En septembre 1900, dans une réunion politique au cerele
@@ -2682,7 +2682,7 @@ ouvrières avant la Révolution.
 À Citoyen Claude, professeur au lycée: le Socialisme.
 Citoyen Segond, professeur au lycée: l'Idée de Justice.
 
-Citoyen Passeron, de Lorgues (Var): Victor Hugo.
+[p. 76] Citoyen Passeron, de Lorgues (Var): Victor Hugo.
 Citoyen Conil, de Lorgues (Var): Jeanne d'Arc.
 Citoyen Segond: le Patriotisme.
 
@@ -2722,7 +2722,7 @@ bonne parole et hâter l'émancipation du prolétariat.
 
 ancien conseiller municipal, ouvrier mécanicien
 
-C'est au mois de juin 1899 qu'un comité d'initiative se forma dans le sein de la loge les Perséverants Écossais.
+[p. 77] C'est au mois de juin 1899 qu'un comité d'initiative se forma dans le sein de la loge les Perséverants Écossais.
 Ce comité, à son tour, désigna un certain nombre de
 citoyens très connus pour leurs opinions républicaines et
 laïques, appartenant aux différentes classes de la société
@@ -2760,7 +2760,7 @@ relatifs aux Universités Populaires qui lui furent communiqués.
 
 Les tendances et le but de l'Union populaire de Tours y
 
-furent exposés; afin d'écarter toute espèce de doute dans
+[p. 78] furent exposés; afin d'écarter toute espèce de doute dans
 l'esprit des Tourangeaux, la création des U. P. fut représentée comme étant une conséquence naturelle de l'état de
 trouble dans lequel venait de vivre le pays. C'est au nom
 de la justice, de la vérité et de la solidarité que les citoyens
@@ -2803,7 +2803,7 @@ nous devons des débuts heureux.
 
 A partir de ce jour les attaques commencèrent.
 
-Rien ne pouvait nous être plus utile. Nous existions!
+[p. 79] Rien ne pouvait nous être plus utile. Nous existions!
 . Malheureusement pour certains d'entre nous, les diffi-
 - cultés vinrent de là où nous pouvions les attendre le moins.
 Nos adversaires nous calomnièrent, répandirent des mensonges pour nous nuire et nous perdre, mensonges entretenus et recueillis avec soin. Ils continuent d'ailleurs.
@@ -2847,7 +2847,7 @@ Ab! si nous avions de l'argent!
 
 Malgré tout nous espérons pouvoir nous installer mieux en octobre prochain.
 
-Au début nous avions jusqu'à trois causeries dans trois
+[p. 80] Au début nous avions jusqu'à trois causeries dans trois
 quartiers ouvriers. Le nombre d'auditeurs y variait de
 soixante-dix à quatre-vingt-dix dans chacun.
 
@@ -2882,7 +2882,7 @@ loisir? Que l'on songe aux journées de dix, onze, douze,
 treize et même quatorze heures de travail auxquelles ils
 sont astreints! Quelques-uns ne finissent qu'à huit heures
 
-du soir et même plus tard! Nous sommes obligés de faire
+[p. 81] du soir et même plus tard! Nous sommes obligés de faire
 nos réunions les samedis et les dimanches.
 ; Dans chaque centre ouvrier nous avons institué un
 « comité de quartier » chargé d'organiser nos réunions, de
@@ -2919,7 +2919,7 @@ l'homme dans la nature (M. le docteur Bougrier). — L'évolution des animaux su
 La lune et les planètes (M. Croccichia, répétiteur au lycée).
 — Un ouvrier de génie, G. Stephenson (M. Peyrot). —
 
-Cours: Hygiène pratique (consultations gratuites par M. le
+[p. 82] Cours: Hygiène pratique (consultations gratuites par M. le
 docteur Bougrier). — Algèbre et géométrie (M. Jaudel). —
 Géométrie (M. Filleteau, instituteur). — Comptabilité commerciale (M. Filleteau, instituteur). — Dessin industriel et
 pratique
@@ -2955,7 +2955,7 @@ autour des membres fondateurs qui à leur première séance
 
 ANT à
 
-LU. P. a lancé un appel de fonds dans la presse républicaine et socialiste, près de cent francs ont été recueillis,
+LU. P. [p. 83] a lancé un appel de fonds dans la presse républicaine et socialiste, près de cent francs ont été recueillis,
 mais c'est bien peu. Dotés, pour notre malheur, d'une
 municipalité d'un républicanisme plutôt pâle, nous doutons fort que la demande de subvention que nous avons
 faite, soit bien accueillie.
@@ -2988,7 +2988,7 @@ Les Veillées populaires (U. P.) ont été fondées en septembre dernier sur l'i
 MM. Roques et André, professeurs au lycée, avec le concours de M. Alengry, inspecteur d'Académie. Les statuts
 ont été approuvés et publiés, on les trouve en tête du carnet qui est délivré à chaque adhérent.
 
-L'U. P. a un Conseil d'administration qui a pour présisident M. Tavé, maire de Tulle; pour secrétaire M. Chartaingt, secrétaire de la Bourse du Travail; pour trésorier
+L'U. P. [p. 84] a un Conseil d'administration qui a pour présisident M. Tavé, maire de Tulle; pour secrétaire M. Chartaingt, secrétaire de la Bourse du Travail; pour trésorier
 M. André, professeur au lycée; le conseil est complété par
 des délégués de la Bourse du Travail et par des professeurs de l'enseignement secondaire et primaire.
 La Bourse du Travail a mis à la disposition de VU.
@@ -3018,7 +3018,7 @@ de Tulle a adhéré à la Ligue de l'Enseignement.
 Son existence est enfin assurée, elle vivra et prospérera
 grâce au concours intelligent et empressé qu'elle a
 
-jours rencontré autour d'elle dans toutes les classes de la
+[p. 85] jours rencontré autour d'elle dans toutes les classes de la
 société.
 
 Louis ANDRÉ
@@ -3051,7 +3051,7 @@ camarades du dehors.
 
 La Société a un local à elle, mais trop grand. Nous en
 cherchons un correspondant mieux à nos besoins et à nos
-ressources. Celles-ci sont alimentées par les seules cotisations: o franc par mois pour les membres actifs et la
+ressources. Celles-ci sont alimentées par les seules [p. 86] cotisations: o franc par mois pour les membres actifs et la
 même somme, seulement payée en une seule fois, pour les
 
 Nous nous préoccupons de former une bibliothèque. Nous
@@ -3083,7 +3083,7 @@ pouvons publier une petite feuille mensuelle, La pensée
 libre, qui donnerait avec un compte rendu de nos réunions des articles sur toutes les questions qui nous occupent. Ceci se fera un jour sans doute et bien d'autres choses
 encore, espérons-le,
 
-mars 1901
+[p. 87] mars 1901
 
 Monsieur et cher collègue
 
@@ -3123,7 +3123,7 @@ milieux les moins favorables.
 
 Le point le plus embarrassant a été de trouver un local.
 
-Le conseil municipal de Vannes, peu favorable à mon projet, n'a pas voulu nous en concéder un. Le temps avançait
+[p. 88] Le conseil municipal de Vannes, peu favorable à mon projet, n'a pas voulu nous en concéder un. Le temps avançait
 cependant: la date de la première séance était annoncée
 dans les journaux et nous ne savions pas où se ferait la
 réunion. Pour un peu j'en étais réduit à convoquer sous
@@ -3157,7 +3157,7 @@ une simple association de bonnes volontés. Pourtant, faisant acte de président
 dans mon cabinet une fois par mois pour établir le programme à aflicher des conférences. Je présidais à part les
 réunions des lecteurs populaires, pour décider des coupures
 et adaptations.
-; Enfin, je groupais à mon domicile particulier les douze à
+; [p. 89] Enfin, je groupais à mon domicile particulier les douze à
 quatorze amateurs qui répétaient trois à quatre fois leurs
 morceaux de musique avant chaque lecture populaire mensuelle.
 Nos ressources ont été tirées uniquement d'une souscription publique dont nous avons pris la tête, M. le Préfet et
@@ -3192,7 +3192,7 @@ vaste salle au rez-de-chaussée, trois autres au premier
 
 La première de ces pièces qui, en tous temps, sert de
 
-vestiaire, peut être, dans les mois d'été, utilisée comme salle
+[p. 90] vestiaire, peut être, dans les mois d'été, utilisée comme salle
 de récréation. Quelques jeux: tonneau... etc., y sont déposés. Il est question et il est possible d'y installer un tir à la
 
 Deux des pièces du premier étage ont été aménagées en
@@ -3225,7 +3225,7 @@ Lamartine.
 M. Lesœur, instituteur-adjoint à la même école: le
 Régime républicain. -
 
-La misère et les œuvres de bienfaisance à Paris (avec
+[p. 91] La misère et les œuvres de bienfaisance à Paris (avec
 projections lumineuses).
 M. Despiques, professeur au lycée de Reims: la Chine
 ) et les Chinois.
@@ -3244,7 +3244,7 @@ ouvertes non plus seulement le soir du mercredi, mais d'un
 autre jour de la semaine, quand la bibliothèque, devenue
 plus importante, sera complètement organisée.
 
-put Les notices que l'on vient de lire étaient classées par
+put [p. 92] Les notices que l'on vient de lire étaient classées par
 ordre alphabétique. RAD CES noi
 RE. Les notices que l'on va lire ont été classées à part, she
 en dernier lieu, parce qu'elles présentent, comme on PRE:
@@ -3252,7 +3252,7 @@ verra, un caractère particulier; pour la même son
 14 nous avons donné tout au long les documents à nnexés
 à ces notices. DE LOS
 
-Brioux-sur-Boutonne (Deux-Sèvres). — Societé d'instruction et d'éducation populaire
+[p. 93] Brioux-sur-Boutonne (Deux-Sèvres). — Societé d'instruction et d'éducation populaire
 
 Le 13 janvier dernier, je faisais appel à toutes les bonnes
 volontés de Brioux dans le but d'organiser une Université
@@ -3278,7 +3278,7 @@ La société a pour local la salle de classe. Là ont lieu
 chaque semaine les réunions ordinaires de ses membres au
 nombre de 90 actuellement, et chaque quinzaine des conférences y réunissent en moyenne plus de deux cents personnes.
 
-L'instituteur est président de droit de l'association et
+[p. 94] L'instituteur est président de droit de l'association et
 garantit ainsi le caractère de neutralité politique et religieuse qu'elle s'impose; il maintient l'œuvre dans la ligne
 qu'elle s'est tracée et évite les querelles et les rivalités personnelles qui affaiblissent le rôle des Universités.
 La cotisation de chaque membre, fixée à 3 francs, permet
@@ -3309,7 +3309,7 @@ La Société a son succès et son développement à l'activité de tous, en part
 institutions scolaires et aussi à l'appui de l'Université poitevine dont les membres'se sont mis gracieusement à sa
 disposition pour toutes ses conférences.
 
-WWN Disons que grâce au dévouement et à l'énergie de son
+WWN [p. 95] Disons que grâce au dévouement et à l'énergie de son
 vaillant président, M. le pasteur Soulier, l'Université poitesine va être le centre d'action de toutes les Universités
 : populaires de la région. Les neuf conférences qui ont été
 . faites dans notre canton par ses membres vont porter leur
@@ -3337,7 +3337,7 @@ Au mois de janvier 1898, M. Auguste Gaud donnait dans
 la grande salle des fêtes de l'Hôtel de Ville, sous la présidence
 de M. Paul Mercier, avocat à Niort, et avec le concours du
 
-poète mothais Henri Caillou, une conférence ethnographique et historique sur Chef-Boutonne et ses environs et
+[p. 96] poète mothais Henri Caillou, une conférence ethnographique et historique sur Chef-Boutonne et ses environs et
 sur les poètes des Deux-Sèvres. Cette fois encore, il réussit
 
 à grouper plus de 600 auditeurs.
@@ -3377,7 +3377,7 @@ M. Rillaud: des Engrais chimiques.
 5° M. Auguste Gaud: du rôle de la Poésie dans l'Édueation populaire; les poètes rustiques: André Theuriet,
 6° M. Faraud, instituteur: de la Mutualité.
 
-7° M. Dorléac, inspecteur primaire: de l'Éducation démocratique.
+7° M. [p. 97] Dorléac, inspecteur primaire: de l'Éducation démocratique.
 
 La fanfare municipale républicaine a prêté son concours
 à plusieurs de ces conférences. Dans le courant de l'hiver
@@ -3418,7 +3418,7 @@ entendre dans le courant de l'été.
 Notre Société d'Instruction populaire, fondée par M. Sillion, qui n'a ménagé ni son temps ni ses efforts pour
 assurer sa prospérité, mais qui, en raison de certaines
 
-divisions locales, n'a pu réussir à grouper plus tôt autour
+[p. 98] divisions locales, n'a pu réussir à grouper plus tôt autour
 de son œuvre de nombreux adhérents, sera prochainement
 organisée d'une manière définitive. Des projets d'organisation d'une section de tir, de chant, et de représentations
 théâtrales sont actuellement à l'étude.
@@ -3450,7 +3450,7 @@ La bibliothèque s'est enrichie de plusieurs dons, notamment de M. François Lal
 régional de la Ligue française pour la défense des Droits
 de l'homme et du citoyen; elle est abonnée à la Coopération des Idées, l'Émancipation, l'Union pour l'action morale,
 
-Pages Libres, tous périodiques qui intéressent fort, nourrissent et font penser instituteurs et conférenciers, mais d'aucun desquels — nous devons l'avouer — nous ne pou- vons dire qu'il est l'organe convenant à notre milieu tout:
+[p. 99] Pages Libres, tous périodiques qui intéressent fort, nourrissent et font penser instituteurs et conférenciers, mais d'aucun desquels — nous devons l'avouer — nous ne pou- vons dire qu'il est l'organe convenant à notre milieu tout:
 rural. Signaler un besoin, ne sera-ce pas le faire combler
 et la fonction ne créera-t-elle pas l'organe? M. Clément
 Coynault, secrétaire et bibliothécaire de la Coopération, a fait approuver un règlement pour les prêts de livres; et les
@@ -3482,7 +3482,7 @@ filasse du vieux Tobie, la musique et les vers, qui avaient
 eu un si prodigieux succès, ont beaucoup manqué aux
 spectateurs cette année. Le morceau de résistance du programme a pourtant intéressé; il était Cabotins! de Paille- ron, mis en trois actes et réduit à des rôles d'hommes. La
 
-pièce ainsi troussée demeurait si vivante que le publie l'a
+[p. 100] pièce ainsi troussée demeurait si vivante que le publie l'a
 crue faite exprès et y a vu des personnalités, notamment,
 sous les traits de l'imbécile M. de Laversée, Le baron que
 l'arrondissement, dans un moment d'oubli de ce qu'il se
@@ -3510,7 +3510,7 @@ sur l'initiative de madame Poupot, et grandie depuis; elle
 est devenue cantonale; seconde année, seconde fille, l'Universilé poilevine, dont il est question d'autre part; la troisième année verra quelque coopérative de production ou
 de consommation. à
 
-Article premier. — Il a été fondé à Chey (Deux-Sèvres),
+[p. 101] Article premier. — Il a été fondé à Chey (Deux-Sèvres),
 le 13 octobre 1899, une Association dite Coopération démocratique des idées et des bonnes volontés, qui se propose de
 répandre la culture supérieure et l'indépendance de l'individu par l'éducation mutuelle des citoyens.
 
@@ -3543,7 +3543,7 @@ Le Bureau est chargé de l'organisation des conférences,
 des leçons et de la bibliothèque. Les résumés des conférences, demandés aux conférenciers eux-mêmes, seront
 conservés aux archives.
 
-Le secrétaire remplit les fonctions de bibliothécaire et
+[p. 102] Le secrétaire remplit les fonctions de bibliothécaire et
 d'archiviste.
 Article 6. — Une Commission de contrôle de trois membres, pris en dehors du Comité, est nommée par l'Assemblée
 générale, chaque année, pour vérifier et arrêter les comptes
@@ -3587,7 +3587,7 @@ cas, — par neuf voix au moins, et le membre exclu peut
 alors en appeler à l'Assemblée générale.
 
 Article 12. — La dissolution de la Coopération ne peut
-être votée que par une Assemblée générale extraordinaire
+[p. 103] être votée que par une Assemblée générale extraordinaire
 expressément convoquée à cet effet, au scrutin secret et à la
 majorité des deux tiers des votants.
 En cas de dissolution, l'actif de la Coopération et sa
@@ -3614,7 +3614,7 @@ recteur, — il a pris un sens aristocratique de lieu d'honneur et de repos, alo
 désigne pas lui aussi une rangée de fauteuils pour vieillards glorieux, indique une maison d'éducation ou un asile
 de charité.
 
-Université est bien l'appellation qui convient, non tant
+[p. 104] Université est bien l'appellation qui convient, non tant
 parce qu'elle est à la mode que par toute l'allégresse d'esprit qu'elle implique, par les traditions de travail, de dévouement et de coopération intellectuelle qu'elle représente.
 
 L'Université poitevine donnerait des conférences à Melle,
@@ -3650,7 +3650,7 @@ nécessaire.
 
 Veuillez croire, monsieur, à mes sentiments très sympa- à
 
-Projet de statuts définitifs
+[p. 105] Projet de statuts définitifs
 
 Article premier. — Une société est fondée dans l'arrondissement de Melle, qui prend le nom d'Université poitevine.
 Son but est de réunir les ouvriers de la pensée et de fournir à leur travail des moyens et des encouragements. Elle
@@ -3693,7 +3693,7 @@ le Maire; le Président du Tribunal; le Procureur de la République
 l'Inspecteur de l'enseignement primaire; le Curé-Doyen; le Pasteur,
 président du Conseil presbytéral; le Principal; le Juge de paix.
 
-La cessation, pendant trois ans, du paiement de la cotisation est considérée comme une démission.
+[p. 106] La cessation, pendant trois ans, du paiement de la cotisation est considérée comme une démission.
 
 Article 8. — Tout membre de droit dont cesse la fonction d'où il tirait son droit demeure membre ou membre
 correspondant.
@@ -3738,7 +3738,7 @@ Article 17. — En cas de dissolution, les fonds et la
 bibliothèque seraient versés à la sous-préfecture de Melle
 pour être répartis entre les Universités populaires de l'arrondissement.
 
-à Article 18. — Toute modification aux présents statuts
+[p. 107] à Article 18. — Toute modification aux présents statuts
 ne pourra être votée que par les deux tiers des membres
 de l'Université, dans une séance spécialement convoquée à
 - ecteffet, et sera soumise à l'approbation de l'autorité compétente.
@@ -3759,7 +3759,7 @@ Les principales communes de l'arrondissement de Melle
 sont ou vont être incessamment pourvues d'universités
 populaires, de sociétés d'instruction populaire, de commisÀ sions de bibliothèques ou autre organisation travaillant à
 
-l'extension, à la propagation, à la vulgarisation des sciences
+[p. 108] l'extension, à la propagation, à la vulgarisation des sciences
 et des idées générales.
 
 Le moment était venu de donner aux collaborateurs de
@@ -3802,7 +3802,7 @@ de la dite loi punit toute infraction d'une amende de 100 à
 
 francs.
 
-et le talent rayonnent ensuite sur les universités populaires.
+[p. 109] et le talent rayonnent ensuite sur les universités populaires.
 
 Les membres font les uns avec les autres profonde connaissance et, s'entraînant les uns les autres, cèdent à une
 émulation intellectuelle dont le Poitou entier ne peut que.
@@ -3835,7 +3835,7 @@ Le titre qui fut choisi d''Université poitevine contient déjà
 l'indication sommaire du programme de l'association: d'une
 part, ses membres ne demandent qu'à être pour l'Université
 
-de France de réels auxiliaires, en étendant son action, et
+[p. 110] de France de réels auxiliaires, en étendant son action, et
 pour les universités populaires des collaborateurs utiles; et,
 d'autre part, si déjà l'habitante d'un coin du Poitou est poitevine tout comme celle de sa capitale, il est vrai, aussi, que,
 par les membres correspondants, les membres des jurys,
@@ -3870,7 +3870,7 @@ Des Français de tous les temps, les membres de l'Université
 ambitionnent de garder la qualité propre, la courtoisie;
 des Poitevins: la persévérance.
 
-à Les membres de l'Université poitevine sont, en second
+[p. 111] à Les membres de l'Université poitevine sont, en second
 lieu, républicains; l'exprimer n'est pas aborder la question
 politique, dont l'association entend se tenir éloignée; mais
 le républicanisme de l'Université fait partie du patriotisme
@@ -3899,7 +3899,7 @@ rien avoir de politique ni d'aristocratique; ils ont tenu à
 l'affirmer, en portant, pour la première année, à la présidence de l'Université, un homme dont le nom, incontestablement français et plébéien, ne figurera jamais dans tout
 l'arrondissement sur une afliche ou un bulletin électoral ni
 
-comme candidat ni comme patron. La vertu républicaine
+[p. 112] comme candidat ni comme patron. La vertu républicaine
 par excellence, — l'Université le proclame, — c'est le désintéressement.
 Les membres de l'Université poitevine sont, enfin, des
 gens ayant le goût très vif des arts, des lettres, et des
@@ -3926,7 +3926,7 @@ droit sont: d'une part, les deux représentants donnés par
 le suffrage universel à ces deux personnalités morales, la
 ,
 
-: ville de Melle et son arrondissement; d'autre part, les fonctionnaires dont la situation administrative et littéraire faisait, au point de vue de l'Université, les premiers de la
+: [p. 113] ville de Melle et son arrondissement; d'autre part, les fonctionnaires dont la situation administrative et littéraire faisait, au point de vue de l'Université, les premiers de la
 
 sous-préfecture. Parmi eux, un curé et un pasteur. Aucune
 question ne se posait à ce sujet, sans un débat soulevé récemment dans les universités populaires, des comités et des
@@ -3958,7 +3958,7 @@ Article premier. — Une société est fondée dans l'arrondissement de Melle, q
 d'étude et d'éducation sociales. Entreprise démocratique,
 œuvre nécessaire, son but est de réunir les ouvriers de la
 
-pensée, de fournir à leur travail des moyens et des encouragements, et de favoriser l'instruction populaire. Elle tient
+[p. 114] pensée, de fournir à leur travail des moyens et des encouragements, et de favoriser l'instruction populaire. Elle tient
 une séance régulière une fois par mois, d'octobre à juillet.
 Son siège social est à Melle.
 Article 2. — Toute discussion politique et religieuse y est
@@ -3989,7 +3989,7 @@ d'où il tirait son droit demeure membre ou membre correspondant.:!
 Article 9. — Tout membre qui quitte l'arrondissement
 de Melle devient membre correspondant, et tout membre À
 
-correspondant qui vient habiter l'arrondissement devient,
+[p. 115] correspondant qui vient habiter l'arrondissement devient,
 par ce seul fait, membre.
 Article 10. — Tout membre correspondant en séjour dans
 4 larrondissement dans les séances, etc., tous les mêmes
@@ -4023,7 +4023,7 @@ pourra être votée que par la majorité absolue des membres
 de l'association, dans une séance spécialement convoquée à.
 cet effet, et sera soumise à l'autorisation de l'autorité compétente. À
 
-Melle (Deux-Sèvres). — Cercle poitevin d'étude et
+[p. 116] Melle (Deux-Sèvres). — Cercle poitevin d'étude et
 d'éducation sociale, dit: Université poitevine
 
 C'était très bien d'arriver à constituer à Chey, il y a deux
@@ -4052,7 +4052,7 @@ d'où des conférenciers rayonneront dans toutes les Universités Populaires, et
 a pas, prêts à répondre à tout appel, animés d'un même
 esprit, inspirés d'une même méthode. Voilà pourquoi l'Uni- à
 
-versité poilevine, qui n'est pas une U. P., ce nous semble,
+[p. 117] versité poilevine, qui n'est pas une U. P., ce nous semble,
 sa place parmi elles; elle existe pour leur service; sans
 l'Université poitevine, les U. P. vivraient bien difficilement
 
@@ -4090,7 +4090,7 @@ donné le désir d'améliorer sans cesse leur entreprise en
 pesant tous les avis entendus; et elles les ont serrés les
 uns contre les autres dans une étroite, puissante et redoutable solidarité.
 
-Comprenant le secours qui était porté à l'esprit d'émancipation et de laïcisme, l'inspecteur de l'enseignement primaire, l'élite des institutrices et des instituteurs (l'un vient
+[p. 118] Comprenant le secours qui était porté à l'esprit d'émancipation et de laïcisme, l'inspecteur de l'enseignement primaire, l'élite des institutrices et des instituteurs (l'un vient
 de recevoir le diplôme d'honneur, un second la médaille de
 bronze, un troisième la médaille d'argent, un quatrième les
 palmes académiques) sont entrés dans l''Universitépoitevine,
@@ -4127,7 +4127,7 @@ leur propre Université.
 
 L'œuvre, désormais solidement établie, ne fait que grandir
 
-|_etse développer. Pour en faire partie, demander les statuts
+|_etse [p. 119] développer. Pour en faire partie, demander les statuts
 au secrétaire, M. François Lalot, directeur de l'École communale, à Chey, ou au trésorier, M. Guillaud, juge de paix
 à Melle.
 Commune de Lezay (Deux-Sèvres). — Enseignement
@@ -4157,7 +4157,7 @@ volontés.
 
 L'Instituteur
 
-À titre d'essai, et pour constituer comme une section,
+[p. 120] À titre d'essai, et pour constituer comme une section,
 analytique, de l'index que nous préparons pour la fin de
 la quatrième série, nous avons groupé ci-après, dans
 l'ordre où nous les avons publiés, un sommaire des
@@ -4167,7 +4167,7 @@ première série qui peuvent ou bien intéresser les publics
 des Universités Populaires ou bien contribuer à l'étude,
 à la connaissance, à l'histoire des Universités Populaires. à
 
-Les Cahiers de la Quinzaine ont publié
+[p. 121] Les Cahiers de la Quinzaine ont publié
 Travail des enfants. — Discussion à la Chambre de
 la proposition de loi, adoptée par le Sénat, portant modification de la loi du 2 novembre 1892 sur le travail
 des enfants, des filles mineures et dés femmes dans
@@ -4185,7 +4185,7 @@ Jérôme et Jean Tharaud.— La Lumière, deux francs
 Le Socialisme et les Intellectuels, compte rendu sténographique de la conférence donnée par M. Paul
 Lafargue à l'Hôtel des Sociétés Savantes, 8, rue Danton, le vendredi 23 mars 1900, sous la présidence de
 
-M. Édouard Vaillant, député de la Seine, et sous les
+M. [p. 122] Édouard Vaillant, député de la Seine, et sous les
 auspices du Groupe d'étudiants collectivistes, adhérents au Parti ouvrier français. — Discours du citoyen
 Vaillant, conférence du citoyen Lafargue. — Neuvième
 
@@ -4209,7 +4209,7 @@ Nouvelles du Jour, enregistrant, reproduisant et commentant la rectification de 
 ; de la première série, épuisé, À
 n'existe plus que dans les collections complètes;
 
-… - Le Socialisme et les Intellectuels, documents: un
+… [p. 123] - Le Socialisme et les Intellectuels, documents: un
 article de Paul Lafargue dans le Socialiste, 10 juin
 1900, les Intellectuels; une rectification de Hubert
 Lagardelle, directeur du Mouvement Socialiste, publiée
@@ -4233,7 +4233,7 @@ Jean Jaurès. — Le Théâtre social, conférence donnée
 un acte, en vers, de M. Louis Marsolleau, matinéeconférence organisée par le Parti Socialiste, Comité
 
 vingtième cahier _de la troisième série
-Général, avec le concours de la Presse socialiste, au
+[p. 124] Général, avec le concours de la Presse socialiste, au
 profit du Congrès international de 1900; compte rendu
 sténographique; dans le troisième cahier de la
 deuxième série, épuisé,
@@ -4256,7 +4256,7 @@ Lagardelle, les Intellectuels devant le Socialisme, dans
 le neuvième cahier de la deuxième série, épuisé,
 n'existe plus que dans les collections complètes;
 
-Collège libre des Sciences sociales, fondé en 1895,
+[p. 125] Collège libre des Sciences sociales, fondé en 1895,
 sixième année: 1900-1901, rue Danton, à Paris, entrée
 28, rue Serpente; programme pour l'année 1900-1901
 statuts; dans le onzième cahier de la deuxième série,
@@ -4284,7 +4284,7 @@ Société des Universités Populaires, Société pour l'enseignement supérieur 
 statuts, dans le quatorzième cahier de la deuxième
 série, un franc
 
-Mémoires et dossiers pour les libertés du personnel
+[p. 126] Mémoires et dossiers pour les libertés du personnel
 enseignant en France : interpellation Lavertujon ; Jean
 Jaurès, Vérité; Daniel Delafarge, M. Brunetière historien; attentats dans l'Yonne, affaires Hervé et Fradet;
 quinzième cahier de la deuxième série, un franc
@@ -4297,7 +4297,7 @@ série, un franc
 L'affaire Hervé, fin, dans le cinquième cahier de la
 troisième série, un franc
 Jean Hugues. — La Grève, pièce en trois actes, représentée pour la première fois le samedi 3 novembre 1909,
-sur la scène de l'Émancipation, Université Populaire du
+sur la scène de [p. 127] l'Émancipation, Université Populaire du
 quinzième arrondissement, sixième cahier de la troisième série, un franc
 particulières à M. Gustave Téry. Gustave Hervé, l'anniversaire de Wagram; à nos amis de l'Yonne, deux
 articles; — polémiques et dossiers, contributions à
@@ -4323,7 +4323,7 @@ Nous prions nos abonnés de vouloir bien acheter et
 faire relier leurs livres à la librairie des cahiers.
 Adresser les ordres à M. André Bourgeois, administrateur des cahiers, 8, rue de la Sorbonne, Paris, cinquième arrondissement.
 
-A propos d'une récente inauguration plusieurs de nos
+[p. 128] A propos d'une récente inauguration plusieurs de nos
 abonnés nous ont demandé comment aborder Auguste
 Comte et le positivisme. Nous leur avons indiqué
 
@@ -4361,7 +4361,7 @@ caractère historique d'Auguste Comte.
 
 Vient de paraître chez Calmann Lévy, en vente à la
 librairie des cahiers
-ErNEsr RENAN. — Lettres du séminaire, 18381846, un volume octavo de 350 pages
+[p. 129] ErNEsr RENAN. — Lettres du séminaire, 18381846, un volume octavo de 350 pages
 Ce recueil est ainsi annoncé
 Les lettres qu'on va lire s'étendent de l'année 1838 à l'année 1846. Ces lettres furent adressées par Ernest Renanà
 sa mère, alors qu'il était aux séminaires de Saint-Nicolas,
@@ -4386,7 +4386,7 @@ Histoire des origines du Christianisme
 Vie de Jésus.
 Les Apôtres
 
-Saint Paul, avec cartes des voyages de saint Paul.
+[p. 130] Saint Paul, avec cartes des voyages de saint Paul.
 L'Antéchrist.
 Les Évangiles et la seconde génération chrétienne.
 L'Église chrétienne.
@@ -4415,7 +4415,7 @@ Souvenirs d'enfance et de jeunesse, un volume.
 Feuilles détachées, un volume
 Discours et conférences, un volume
 
-de. L'Avenirdela science, un volume
+[p. 131] de. L'Avenirdela science, un volume
 Lettres intimes de Ernest Renan et Henriette Renan,
 un volume
 Lettres du séminaire, un volume
@@ -4429,7 +4429,7 @@ Pages choisies, un volume
 Ma Sœur Henriette, un volume -
 
 Vient de paraître chez Hachette, en vente à la librairie des cahiers:
-Hippolyte Taine. Sa vie et sa correspondance.
+[p. 132] Hippolyte Taine. Sa vie et sa correspondance.
 Correspondance de jeunesse 1847-1853, un volume
 de 372 pages, trois francs cinquante
 
@@ -4455,7 +4455,7 @@ Nous n'avons pas l'intention de présenter au public une
 biographie détaillée d'Hippolyte Taine; nous désirons seu-
 
 M. Paul Dupuy est surveillant général, et non bibliothécaire À
-à l'Ecole normale. — Note des cahiers; les autres notes appartiennent à l'introduction citée, lement lui fournir des points de repère qui faciliteront la à
+à l'Ecole normale. — Note des cahiers; les autres notes appartiennent à l'introduction citée, [p. 133] lement lui fournir des points de repère qui faciliteront la à
 
 lecture des lettres et fragments inédits, objets de cette.
 
@@ -4502,7 +4502,7 @@ prie instamment. Je viens de relire l'article; si aimable qu'il soit,
 c'est la même chose. Je souhaite avant tout que le moi, la personne
 vivante avec son ton de voix, son geste, ses meubles, échappe au
 
-un grand sacrifice qu'il fit à ses confrères des Débats que.
+[p. 134] un grand sacrifice qu'il fit à ses confrères des Débats que.
 de consentir à figurer dans le tableau de Jean Béraud,
 reproduit en 1889 dans le livre du Centenaire; (1) et quand
 son ami Léon Bonnat fit de lui à la même époque l'admirable portrait qu'on a pu voir à l'Exposition de 1900, (2) ce
@@ -4527,7 +4527,7 @@ Le Livre du Centenaire du Journal des Débats, 1 volume grand,
 (2) Le portrait, photographié par Braun, a été reproduit en têtede
 l'édition des Origines de la France contemporaine.
 
-conformer, tout en demeurant dans les limites qui nous ont
+[p. 135] conformer, tout en demeurant dans les limites qui nous ont
 été imposées par sa volonté suprême.
 I. — L'enfance et l'éducation.
 1 losophie, introduction de la Destinée humaine, examens
@@ -4554,7 +4554,7 @@ Plan des cours de philosophie et de logique, Nevers,
 
 Vient de paraître chez Alcan, en vente à la librairie
 des cahiers
-Gustave CANTON. — Napoléon antimilitariste,
+[p. 136] Gustave CANTON. — Napoléon antimilitariste,
 étude d'histoire contemporaine, un volume de
 Un discours du Premier Consul; la Révolution et le
 Pouvoir militaire; Napoléon et le Pouvoir militaire, opposition de principes et d'intérêts; la politique antimilitariste
@@ -4584,7 +4584,7 @@ supprimer tout à fait en temps de paix.
 
 rez-de-chaussée, Paris.
 
-: Les Cahiers de la Quinzaine paraissent par séries;
+: [p. 137] Les Cahiers de la Quinzaine paraissent par séries;
 
 les séries commencent et finissent avec l'année scolaire.
 

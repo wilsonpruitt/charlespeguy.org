@@ -5,7 +5,7 @@ lang: fr
 title: Un épisode
 author: daniel-halevy
 isAvertissement: false
-wordCount: 9550
+wordCount: 13089
 ---
 paraissant seize fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
@@ -158,7 +158,7 @@ Quartier lointain, Ménilmontant. Elle avait oette
 1 rapide allure des ouvrières habituées aux longues
 courses quotidiennes, le matin vers la ville, le soir
 
-vers le faubourg. Elle marchait vite, mais son
+[p. 16] vers le faubourg. Elle marchait vite, mais son
 visage jeune restait soucieux.
 Julien Guinou avait toujours été son camarade.
 Ils avaient habité la même rue, étudié dans des à
@@ -184,7 +184,7 @@ ne les désunit pas. La boutique de bijouterie où elle
 où il travaillait. Chaque jour tous deux cheminaient,
 déjeunaient ensemble, puis, le soir venu, se retrouvaient encore dans une petite université popu16;
 
-laire: ils y rencontraient quelques personnes, isolées
+[p. 17] laire: ils y rencontraient quelques personnes, isolées
 comme eux-mêmes dans le grossier faubourg et les à
 
 seules qu'ils consentissent à estimer.:
@@ -221,7 +221,7 @@ son université populaire, prit la peine d'intriguer
 et sut lui procurer un lit au sanatorium d'Angi- ne
 4 court: il partait à l'instant même et s'y rendait.
 
-Adeline se remémorait en marchant le pénible
+[p. 18] Adeline se remémorait en marchant le pénible
 passé et tâchait, mais tâchaïit en vain, d'espérer un
 meilleur avenir. Le singulier adieu de son ami
 l'avait impressionnée. « Pauvre Julien! » pensait-elle
@@ -251,7 +251,7 @@ doute ils sont venus au comité, Rudoul et le vieux
 Marot, ou monsieur Dorsel ou mademoiselle Gail-
 lon... J'y passerai.
 
-La jeune fille, dans la tristesse même, restait si
+[p. 19] La jeune fille, dans la tristesse même, restait si
 accessible aux impressions heureuses que ce rapide
 espoir d'un accueil franc, de mains tendues, de voix
 amicales répondant à la sienne, suffit à diminuer
@@ -285,7 +285,7 @@ et s'assit. Ses yeux étaient rouges et elle froissait
 Une table, sur laquelle des paperasses traînaient
 une bibliothèque, où quelques centaines de livres
 
-étaient rangés; une trentaine de chaises, dont plus
+[p. 20] étaient rangés; une trentaine de chaises, dont plus
 
 d'une cassée, encombraient ce local. Trois estampes,
 
@@ -311,7 +311,7 @@ pour lui assurer du bonheur. —Groslay, le serrurier,
 de mine campagnarde, âme ouverte, encline aux so-
 aimables, aux espoirs généreux, inaccessible
 
-à la vilenie parisienne. — Mégy, l'électricien, ado- (
+[p. 21] à la vilenie parisienne. — Mégy, l'électricien, ado- (
 lescent au front ample, aux yeux bleus, le plus de
 jeune du groupe et le plus grave. — Dorsel, différent d'allures et de tenue, bourgeois, seul de sa
 race. Il était un peu fonctionnaire, un peu homme
@@ -334,7 +334,7 @@ puis donnait le meilleur de ses jours aux amis en
 peine ou malades qu'elle allait visiter. A
 En d'autres temps ils se retrouvaient plus nombreux dans cette petite salle: quinze, vingt, zélés,,
 
-heureux et riches d'intentions. Aux soirs de confé-
+[p. 22] heureux et riches d'intentions. Aux soirs de confé-
 ; rences on ouvrait la porte de la boutique et les
 auditeurs s'y pressaient. Parfois il fallut s'établir
 dans un préau d'école: les hommes sérieux du
@@ -360,7 +360,7 @@ nullement; il n'est pas tuberculeux; c'est de repos À
 qu'il a besoin; c'est un temps de repos que nous lui
 avons procuré.
 
-Adeline hocha la tête comme pour décliner cette
+[p. 23] Adeline hocha la tête comme pour décliner cette
 pensée de réconfort.
 — J'aimerais mieux qu'il soit malade, et très
 malade, dit-elle, et qu'on me dise le nom de sa
@@ -385,7 +385,7 @@ autour de la chaise restée vide.
 de ses compagnons ne contredit cette prédiction de
 fin qu'il avait prononcée. Le départ de Guinou, les
 
-larmes d'Adeline avaient fait entrer en eux le sentiment de la défaite.
+[p. 24] larmes d'Adeline avaient fait entrer en eux le sentiment de la défaite.
 Ils n'eurent point de plaisir à s'attarder dans cette
 petite salle où ils avaient en vain si fidèlement
 peiné. La matinée étant fort avancée, ils sortirent.
@@ -408,7 +408,7 @@ Guinou.
 Cependant Guinou descendait de son train et,
 laissant ses paquets à la station, dédaignant
 
-l'omnibus où s'entassaient quelques malades, il
+[p. 25] l'omnibus où s'entassaient quelques malades, il
 monta seul, à travers bois, au sanatorium d'Angicourt. Ce jour de janvier était sombre, mais sans aigreur, et d'une apaisante tristesse. Guinou chemina;
 doucement, arriva, remit ses papiers, fut reçu dans;
 la grande maison.
@@ -433,7 +433,7 @@ luxe de solitude, de lecture et de silence qu'un
 hasard merveilleux apportait dans sa vie. à
 un épisode. — a
 
-Guinou dut subir une visite médicale qui lui
+[p. 26] Guinou dut subir une visite médicale qui lui
 fit perdre un temps dont il maudit la fuite.
 Libre, il prit en hâte quelques livres et s'installa
 sur la chaise longue qui lui avait été montirée.
@@ -465,7 +465,7 @@ sel. :
 Il considéra les titres en haut des pages: Spleen
 et idéal; Tableaux parisiens; Le Vin: Révolte:
 
-La Mort; il hésitait, feuilletait toujours; enfin,
+[p. 27] La Mort; il hésitait, feuilletait toujours; enfin,
 parvenant à la dernière page, il lut:
 O Mort, vieux capitaine, il est temps! levons l'ancre!
 Ce pays nous ennuie, 6 Mort! Appareillons!
@@ -490,7 +490,7 @@ Nos cœurs que tu connais sont remplis de rayons.
 Il réussit à sauvegarder sa solitude. Les poètes
 qu'il aimait, le souvenir innombrable des images,
 
-des rythmes que retenait sa mémoire jeune et
+[p. 28] des rythmes que retenait sa mémoire jeune et
 ferme, maintinrent son esprit dans un état bizarre
 de constante et douce obsession. Il continuait à lire
 Baudelaire; il en ressentait la magie. Il s'émouvait avec un instinct juste, exalté par l'orgueil de
@@ -519,7 +519,7 @@ Il lui parut que de mauvais amis lui déniaient son
 d'une façon cruelle les ombres qu'il avait chassées.
 Il prit les enveloppes closes, les déchira sans même
 
-Les ouvrir, les jeta d'un mouvement irrité: il retrouva soudain son calme et sa douceur de vie.
+[p. 29] Les ouvrir, les jeta d'un mouvement irrité: il retrouva soudain son calme et sa douceur de vie.
 Étendu sur sa chaise longue, il lisait. Quand il.
 se promenait, un livre à la main, il lisait encore. Il y
 ne disait mot à personne, il vivait seul, fier de sa
@@ -541,7 +541,7 @@ leur vaste faubourg plein d'enfants, de rires et de
 cris, de rixes et d'appels, de sensualité, de colère;
 et d'amour.
 
-Adeline était fâchée d'avoir montré ses larmes, sa
+[p. 30] Adeline était fâchée d'avoir montré ses larmes, sa
 faiblesse, et triste de l'abandon où Julien la laissait:
 elle ne vint plus. Un matin, elle rencontra Mégy qui
 
@@ -572,7 +572,7 @@ Ce n'était pas un mensonge. Mais son langage
 eût été plus véridique s'il eût avoué qu'il restait
 mal impressionné depuis le départ de Guinou, et
 
-très en doute sur la qualité des services qu'il pouvait rendre.
+[p. 31] très en doute sur la qualité des services qu'il pouvait rendre.
 
 La semaine suivante, on espéra la venue d'un
 
@@ -620,7 +620,7 @@ arrêter au nom du peuple le commissaire de police
 
 délégué pour surveiller son langage.
 
-Groslay, tout heureux de ces histoires françaises,
+[p. 32] Groslay, tout heureux de ces histoires françaises,
 riait.
 
 Marot connaissait bien l'histoire du siège de Paris.
@@ -661,7 +661,7 @@ y avait vécu fort mal, bien heureux encore d'y pouvoir vivre, car les Français
 
 et difficile dans l'énorme ville pressée, la ville;
 
-humide et noire. Beaucoup étaient morts: l'un,
+[p. 33] humide et noire. Beaucoup étaient morts: l'un,
 bon et gai camarade, de faim sur un grabat; et à
 Marot en avait connu trois qui s'étaient suicidés.
 Après sept années il était revenu à Paris où
@@ -685,7 +685,7 @@ ils font des bêtises comme nous autres.
 contre la-table, je dis bien, c'est l'ignorance
 
 à Daniel Halévy.
-qu'il faut combattre... Ah, si on savait, si on
+[p. 34] qu'il faut combattre... Ah, si on savait, si on
 savait...
 
 Marot et Groslay sortirent ensemble. Rudoul ne
@@ -710,7 +710,7 @@ venait de loin. Certain jour de son enfance, sa mère,!
 silencieux, retiré dans un coin, il avait réfiéchi à À
 l'avenir annoncé par ces mots surprenants. Il saurait: pourquoi ce verre sur cette table avait cette
 
-forme, il le saurait; pourquoi ce vin qu'on y voyait
+[p. 35] forme, il le saurait; pourquoi ce vin qu'on y voyait
 avait un goût si bon, il le saurait; et pourquoi les
 enfants, avant d'être grands, étaient petits, et pourquoi les arbres grandissaient ainsi, par, dessus à
 les maisons mêmes, et pourquoi les étoiles scintil- "al
@@ -739,7 +739,7 @@ brouillerait dans ce désordre, qui est le mal, et ce mal
 cesserait. Si on voulait bien attendre, avec un peu de
 patience, avant d'agir, et travailler comme n'importe
 
-quel ouvrier qui va doucement quand le travail
+[p. 36] quel ouvrier qui va doucement quand le travail
 est difficile, alors on pourrait voir clair, on pourrait trouver l'ordre, et les hommes sauraient leur
 place, leur place dans la vie: car cela surtout ils
 ne le savent pas.
@@ -762,7 +762,7 @@ Il était quatre heures. Pendant deux heures
 encore, il resta étendu, tâchant à jouir des rapides
 instants, de l'air, de son livre, de la clarté. Il répéta
 
-souvent la strophe de Baudelaire qu'un hasard lui a
+[p. 37] souvent la strophe de Baudelaire qu'un hasard lui a
 avait révélée au premier jour de sa retraite:
 O Mort, vieux capitaine, il est temps! levons l'ancre!
 Ce pays nous ennuie, 6 Mort! Appareillons! »
@@ -784,7 +784,7 @@ jour était humide et sans clarté. Les gens allaient
 ans la boue en regardant leurs pieds. Il se
 demanda: où irais-je? Il se sentait la victime d'une
 
-Il marcha pendant quelques minutes, puis s'assit
+[p. 38] Il marcha pendant quelques minutes, puis s'assit
 
 sur un banc des boulevards extérieurs.
 Sa valise était posée à terre et il tenait son sac sur
@@ -814,7 +814,7 @@ assailli par tous les souvenirs de cette vie où son
 destin le rejetait: cris, rudesses, bêtise épaisse, À
 désordre et négligence, clartés douteuses, odeurs
 
-__infâmes. Quelques rythmes de Baudelaire lui arrivèrent tout à coup, traversant, blessant son esprit ee:
+__infâmes. [p. 39] Quelques rythmes de Baudelaire lui arrivèrent tout à coup, traversant, blessant son esprit ee:
 de leurs moqueuses et lyriques cadences:
 Des meubles luisants, STE
 Polis par les ans,:.
@@ -835,7 +835,7 @@ Là, tout n'est qu'ordre et beauté, LE
 Ampuissant et furieux comme un animal pris au
 piège, Julien laissa tomber la nuit.
 
-Le lendemain, tardivement éveillé, il reconnut de
+[p. 40] Le lendemain, tardivement éveillé, il reconnut de
 ses yeux las la laide chambre et se rappela une à
 une les tristesses de son état. Un bruit de pas montait de la rue. Ils vont au travail pensa dédaigneusement Julien, moi je n'irai plus... » Il réfléchit un instant, puis murmura: QJe ne le peux
 pas. » Il lui semblait qu'il se fût déshonoré en
@@ -860,7 +860,7 @@ Enfin il descendit vers cette ville dont il entendait
 la rumeur.
 Il alla vers les quartiers riches et se promena
 
-toute la journée sur les boulevards, les Champs-
+[p. 41] toute la journée sur les boulevards, les Champs-
 Élysées, les quais. Il se réjouissait d'être à Paris
 seul, ignoré; il pensait avec une joie mauvaise que
 ses amis, ses parents, devaient s'étonner de son
@@ -888,7 +888,7 @@ retour devait être bien' proche: que devenait-il?
 Elle entendit:, Dee
 — Adeline!
 
-C'était Guinou qui l'appelait. Tournant un peu la
+[p. 42] C'était Guinou qui l'appelait. Tournant un peu la
 tête, elle l'aperçut, l'air pâle et singulier, et lui
 saisit les mains en riant de plaisir.
 
@@ -928,7 +928,7 @@ quand tu es de retour à Paris, pourquoi tu ne travailles pas, où tu demeures. 
 
 depuis deux longs mois rien. Je t'ai écrit, tu ne
 
-m'as pas répondu; Mégy a vu ton père, qui ne pouvait rien dire. Julien, sois comme autrefois, parle.
+[p. 43] m'as pas répondu; Mégy a vu ton père, qui ne pouvait rien dire. Julien, sois comme autrefois, parle.
 
 Julien Guinou fit un geste agacé, puis, à sa grand
 
@@ -961,7 +961,7 @@ serai contente. Mais tu me diras ton adresse. Je
 n'accepte pas que tu te caches de moi et que tu
 m'arrêtes dans la rue parce que tu as besoin d'argent.
 
-Julien Guinou, comprenant qu'il ne pouvait éluder
+[p. 44] Julien Guinou, comprenant qu'il ne pouvait éluder
 la demande, indiqua l'hôtel où il logeait. Adeline
 l'embrassa.
 — Attends-moi ce soir, dit-elle, je te porterai une
@@ -988,7 +988,7 @@ pas Julien, Julien ne l'aime pas, de tous tempsils
 se sont querellés... C'est Mégy que j'aurais dû
 prévenir, ou, mieux encore, monsieur Dorsel; il conde
 
-Ris Julien, il sait lui parler; monsieur Dorsel aurait
+[p. 45] Ris Julien, il sait lui parler; monsieur Dorsel aurait
 compris; j'aurais dû lui écrire; je peux le faire en- 4%
 core; il est bon, il ne refusera pas... j'irai; et il
 réparera peut-être ma faute de ce matin... » +4
@@ -1013,7 +1013,7 @@ Dorsel eut pitié d'elle.
 la seule figure dans son passé qu'il n'eût
 jamais détestée. Il avait eu l'imprudence de la cherAL 4 'FOl
 
-cher: l'ayant revue, et repris dans ses bras la faible
+[p. 46] cher: l'ayant revue, et repris dans ses bras la faible
 habitude de vivre, il se trouvait sans force. Si ellemême fût revenue ce matin-là, Julien lui eût sans
 doute confié le secret qu'il avait retenu la veille à
 grand peine. Il eût en pleurant tout avoué, tout promis comme un lâche enfant qui a peur.
@@ -1038,7 +1038,7 @@ Julien, cria-t-il d'une voix impérative, réponds,
 — Comme il crie, la brute! pensait Julien. Moi je
 
 de ipidate UN ÉPISODE
-ne veux plus le voir. Il a gâté ma vie, qu'il me
+[p. 47] ne veux plus le voir. Il a gâté ma vie, qu'il me
 laisse mourir.
 Le vieil homme se lassa. Julien l'entendit qui
 disait au garçon: « Je reviendrai ce soir et le
@@ -1065,7 +1065,7 @@ le faire souffrir mais surtout il désirait le voir.
 Il était indécis au milieu de la pièce, toujours en
 
 Daniel Haléey QAR Le ane
-chemise et pieds nus, quand Dorsel frappa contre
+[p. 48] chemise et pieds nus, quand Dorsel frappa contre
 la porte et l'appela:
 — Guinou, vous êtes là??
 Guinou tourna la clef et se rejeta dans son lit.
@@ -1093,7 +1093,7 @@ Et Guinou se taisant toujours, Dorsel insista
 longtemps. —
 Qu'est-ce que vous nous cachez? — Vous sen-,
 
-tez-vous encore malade? — Je ne peux pas com- LEA
+[p. 49] tez-vous encore malade? — Je ne peux pas com- LEA
 prendre! — Répondrez-vous? — Que voulez-vous?
 Que je m'en aille ? Je ne m'en irai pas, Guinou.
 sais que tout à l'heure vous avez renvoyé votre
@@ -1120,7 +1120,7 @@ hésitant auprès de ce lit; il aperçut les livres sur la 1 À
 table et lut les noms de Baudelaire et d'Huysmans.
 Il était gèné par l'angoisse.
 
-— Puisque vous ne voulez pas m'entendre, Guinou, dit-il, adieu!
+[p. 50] — Puisque vous ne voulez pas m'entendre, Guinou, dit-il, adieu!
 Il regardait encore cette nuque et ce dos immobile sous les draps. Il partit et ne sut pas que Guinou
 pleurait dans la ruélle du lit.
 Guinou, bientôt levé, quitta l'hôtel, emportant
@@ -1141,7 +1141,7 @@ bourgeois, la guillotine te guérira de la misère, » À
 Guinou pensa, les dents serrées: « Ouï, je devrais
 tuer. qui? Dorsel? » Il n'imaginait pas sans
 
-plaisir son geste brusque et le corps du jeune
+[p. 51] plaisir son geste brusque et le corps du jeune
 homme si bien vêtu soudain tombant à terre dans le
 sang. Mais il s'objectait à soi-même: « Non, je ne dois
 
@@ -1177,7 +1177,7 @@ ces pauvres devant qui tremblaient les riches; leurs:
 
 mains serraient ses mains enfantines; il leur parlait,
 
-on l'écoutait; il les suivait aux réunions, aux fêtes
+[p. 52] on l'écoutait; il les suivait aux réunions, aux fêtes
 et, avec Mégy qu'il avait connu là, colportait placards, brochures et chansons.
 
 Guinou approcha très prudemment: il reconnut à
@@ -1205,7 +1205,7 @@ colère, une conviction et un but.;
 À Il rentra, se coucha, fut longuement agité parmi:
 des pensées et des rêves, trouva enfin deux outrois
 
-heures d'un sommeil lourd. Un rayon de soleil
+[p. 53] heures d'un sommeil lourd. Un rayon de soleil
 matinal, s'insinuant sur son visage, l'éveilla: il se
 dressa sur son lit et tout aussitôt il compta
 — Ce jour qui vient... cette nuit... un jour encore, et puis.
@@ -1233,7 +1233,7 @@ reconnut que nulle part mieux qu'à l'hôtel on ne
 
 lee
 
-mettrait la main sur lui: il sortit de nouveau, erra
+[p. 54] mettrait la main sur lui: il sortit de nouveau, erra
 dans les rues sombres, dormit sur un bane de bois
 dans la gare d'Orsay, s'éveilla transi par la fraîcheur,
 marcha, suivit les quais, but du café au laït au milieu du Pont-Neuf. Une clarté intense montait de
@@ -1259,7 +1259,7 @@ un effort d'indolence l'eau mouvante du fleuve
 « Est-il possible, songeait-il, que cette eau, demain
 comme aujourd'hui, s'écoule, et que moi... » Nison
 
-instinct ni sa raison ne comprenaient qu'un abîme
+[p. 55] instinct ni sa raison ne comprenaient qu'un abîme
 infini pût s'ouvrir pour lui seul. Il se réfugia dans
 l'église: un rayon étiré, bleui par un vitrail, semblait posé sur le vaisseau désert. Guinou fut soulagé
 par l'immobilité des choses, l'enveloppement des
@@ -1289,7 +1289,7 @@ M. Dorsel avait vues et décrites. Il s'en souvint et
 il fut triste.
 ,
 
-Une heure avait sonné: Guinou sentit un peu la
+[p. 56] Une heure avait sonné: Guinou sentit un peu la
 faim, sortit et déjeuna de trois gâteaux, debout.
 dans une pâtisserie. Puis il reprit le chemin du musée. Il se dirigea vers le salon carré et voulut y
 ‘rester longtemps: mais de nouveau son ignorance
@@ -1312,3 +1312,219 @@ faubourg où il voulait mourir. La course fut longue!
 et diminua son courage. Il considérait avec trouble,
 avec mépris pourtant, cette multitude minable
 attachée à la vie, parmi laquelle il cheminait.
+
+[p. 57] — Je vais mourir, pensa-t-il, mourir l'ayant voulu ; je sais comme ils mourront, eux tous !
+
+Il se figura la misère, la crasse de leurs vieux jours.
+
+— Et je sais comme je vais mourir !
+
+Il frémit puis se ressaisit et marcha fier comme un soldat.
+
+Il acheta deux petits pains pour dîner, du charbon de bois pour mourir et prit sa dernière chambre dans un hôtel meublé. Il s'enferma, s'assit et le temps passa vite.
+
+— Voici mon dernier logis, pensa-t-il, je ne dois plus sortir.
+
+Il tourna la clef une deuxième fois et entendit un léger bruit métallique. Il sourit. Il se sentait loin et au-dessus de la vie, fort et calme.
+
+Il but un grand bol de café où il mouilla son pain. Alors, étant un peu moins las, il prit dans son sac les livres dont il voulait s'entourer jusqu'à la fin et les disposa sur la table. Puis il écrivit le mot d'explication qu'il avait décidé de faire court, de réduire à la phrase même qui lui était venue avec l'idée de son suicide :
+
+«r Je me tue parce que ma vie ne peut pas être belle. »
+
+Il la relut avec satisfaction. « C'est bref, pensat-il, c'est bien... »
+
+[p. 58] Dix heures sonnèrent : il lui restait encore cette nuit à vivre. Il s'étendit, bizarrement ému, tout las et frémissant, parfois sommeillant presque, et alors il voyait pressés autour de lui ces dieux, ces déesses de marbre parmi lesquels il avait passé quelques instants si doux ; parfois tout éveillé, et alors il était occupé par la pensée des journaux qui parleraient de lui. « Tous les journaux, pensait-il, tout Paris... » Mais il n'avait ni un doute, ni une crainte ; il sentait toujours en lui une grande fierté et un grand calme.
+
+Enfin le ciel parut blêmi par l'aube. Il se leva, alla vers la fenêtre et, curieux de sentir l'air, l'ouvrit : une brise fraîche lui passa sur la face, enveloppa son corps, apportant avec elle l'odeur fine du pain tiré brûlant des fours dans la ville endormie. Julien Guinou frémit et se retira très vite, comme si tous les désirs de la vie étaient rentrés vers lui par cette fenêtre ouverte. Il poussa, ferma les battants et demeura debout contre la vitre, tendu vers cet univers extérieur dont il voulait se retrancher. L'odeur, restée dans ses narines, lui rappelait la plus simple joie de sa vie : le pain joyeusement mordu chaque matin.
+
+Julien Guinou perçut soudain, à travers ce grand silence qui l'oppressait, un bruit rythmique; il reconnut un martellement de pas. Il tendit l'oreille [p. 59] et perçut d'autres bruits de môme rythmés, les échos de pas plus lointains. Il s'imagina tous ces hommes qui marchaient. « Ils vont au travail, » pensa-t-il ; et il les méprisa. « Ils marchent comme ils ont marché hier, comme ils marcheront demain, toujours... Moi, je n'irai plus! »
+
+Julien avait recouvré sa décision avec sa haine. Le bruit lugubre allait croissant, quelques voitures au loin roulaient. Le jour était venu : il devait se hâter. Il tira la grille hors de la cheminée et l'emplit de charbon de bois devant la trappe soigneusement baissée. « Ce sera bien ainsi », jugea-t-il. 11 ne sentait plus en lui le calme et la fierté, mais une cruelle agitation, un désh* de mal faire. Il lui fut amer de penser qu'il mourrait seul, sans venger sur personne sa vie brisée — sur personne, point même sur Dorsel. Une idée lui vint tout à coup. Il sourit, il prit la plume en hâte, il écrivit :
+
+« A l'heure où vous rece\Tez ceci, je me serai tué parce que je ne peux pas mener la même vie que vous. Prévenez ma famille, faites le nécessaire. »
+
+Il relut ce mot, l'adressa à Dorsel, rit de plaisir et la vengeance dilata son âme.
+
+La lumière était dans sa force, au dehors la rumeur humaine croissait toujours. « Vite ». pensa Guinou, « vite... » 11 lui sembla qu'on allait venir.
+
+[p. 60] l'empêcher d'agir, peut-être l'arrêter. Il entendit un bruit dans l'escalier, il eut peur, une sorte de panique précipita ses gestes. Agenouillé sur le sol il alluma son feu, souffla sur les charbons dont quelques-uns enfin rougirent. Alors il se jeta sur le lit. Il s'interrogea : « Souffrirai-je ? La mort viendra-t-elle vite? »
+
+Les yeux grands ouverts, il considérait ces murs, ces objets, les derniers qu'il dût voir. Il aperçut ses chers livres et fut humilié parce qu'ils étaient sales, tachés et défaits comme les vieilles femmes du peuple. La fumée montait, inclinait et tordait sa colonne mouvante, se brisait au plafond et bleuissait doucement toutes choses. Julien Guinou s'engourdit un peu : la fumée oscilla, la pièce entière parut osciller avec elle. Soudain une idée, un regret lui vinrent :
+
+— Ma lettre, se dit-il, je l'ai faite trop courte;* j'aurais dû raconter ma visite au Louvre... c'était si beau... ces marbres grecs... oui, ma lettre est manquée... j'aurais dû, je devrais...
+
+Il fit un etfort pour se relever, mais ne put mouvoir son corps.
+
+— C'est fini, pensa-t-il avec terreur; ma lettre, elle est manquée... ma lettre!
+
+Il fut un instant désespéré : ce ne fut qu'un instant. Sa tête devint lourde, sa mémoire oublieuse, [p. 61] son état presque doux. Trois noms traversèrent sa pensée :
+
+— Adeline... Baudelaire... Dorsel...
+
+Mais il sut à peine lequel de ces trois noms signifiait un poète, une amie, un bourgeois. II put ouvrir ses yeux, qui s'étaient refermés, et ne vit que fumée. Il désira tenir ses paupières levées : elles retombèrent. Aucune pensée ne lui vint plus, aucune image ni aucun nom : la mort avait dispersé cette âme malheureuse.
+
+Une femme sentit l'odeur du charbon en descendant l'escalier vers six heures du matin, et dit un mot au patron qui sur l'instant y fit peu d'attention. Mais vers le milieu -de l'après-midi, il observa qu'un de ses locataires, ce jeune homme aux allm-es singulières, ne donnait aucun signe de vie. Alors il monta frapper à la porte, puis l'ouvrit et vit le cadavre étendu sur le lit. La lettre adressée à Dorsel était posée bien en vue sur la table. Le patron la prit et courut la porter lui-même, très en hâte, étant peu satisfait d'avoir un mort dans son établissement.
+
+Il trouva Dorsel assis devant sa table de travail, le ramena tout aussitôt : le jeune homme, fort
+
+'■•' lin épisotlr. — ,{
+
+[p. 62] pâle, relut plusieurs fois la lettre et demanda quelques explications; le patron n'en savait aucune.
+
+Dorsel obéit aux désirs de Guinou. Il reconnut le cadavre, fit prévenir Mégy et voulut prévenir luimême le père. En route il se dit plusieurs fois : Mégy le connaît, mieux que moi il aurait pu... Plusieurs fois, et sur l'escalier même, il se sentit faible au point de reculer. Mais il pensa qu'il devait en tout obéir à Guinou. Il sonna à la porte indiquée : une petite fille ouvrit, sans doute la sœur du mort. Son père n'était pas là : il travaillait encore, elle ne pouvait dire où, et ne rentrerait pas avant l'heure du dîner.
+
+Dorsel descendit, laissa à la concierge des explications très longues et une lettre, puis revint à l'hôtel et s'assit au chevet du mort qui était seul. Il portait contre lui, dans son portefeuille, le dur avertissement qu'il avait reçu. Le cadavre avait un air calme et la tête un peu retombée vers la droite, dans l'attitude où l'asphyxie l'avait surprise, comme si elle eût considéré sans haine ce visiteur qui était là.
+
+Il entendit un bruit léger : Mégy entrait et Adeline le suivait, tenant un mouchoir pressé contre ses lèvres. Elle marcha doucement vers le lit : les jeunes gens reculèrent d'un pas derrière elle. Une minute elle resta debout, puis s'inclina, embrassa [p. 63] le visage : les jeunes gens virent son corps ému par les sanglots. Alors elle s'affaissa, glissa sur les genoux et demeura les lèvres attachées sur une main blême et gisante.
+
+Mégy dut partir : Dorsel restait toujours. Adeline, sans se retourner, dit :
+
+— Il vous a écrit ?
+
+Dorsel fit un signe de tête affirmatif.
+
+— Qu'est-ce qu'il vous a écrit ?
+
+Dorsel sentit qu'il devait tout dire, tout montrer, tira son portefeuille, ]Mnt la lettre et la donna.
+
+Adeline lut et comprit. Son premier mouvement fut de colère et d'approbation : « Julien avait raison, toujours raison ! pensa-t-elle. Il n'était pas né pour travailler comme nous... Ça été son malheur. Pourquoi peuvent-ils ne rien faire, les autres? » Elle jeta vers Dorsel un regard haineux mais l'aperçut si bouleversé qu'elle eut soudain pitié de lui comme de Julien et d'elle-même. Trop ému pour parler, il tendait la main, redemandant sa lettre. Elle la rendit.
+
+— Je la montre à vous seule, murmura-t-il.
+
+La tête inclinée du mort semblait toujours considérer, et Adeline avait reposé ses lèvres sur la main blême et gisante.
+
+Deux ouvriers entrèrent : l'un était le père de Guinou, l'autre un ami qui l'accompagnait. Adeline [p. 64] se leva, s'effaça, laissant approcher le vieil homme qui pleurait. Des larmes, échappées de ses yeux, glissaient en suivant les rides de sa face. Il vacillait un peu et son ami, lui touchant l'épaule, avec douceur le fit asseoir. Les trois autres restaient debout.
+
+L'atmosphère devenait mauvaise dans la petite chambre et Dorsel, remarquant la pâleur, l'air défaillant d'Adeline, la pressa de sortir. Ils firent quelques pas dans la nuit fraîche. Adeline eût voulu remonter : Dorsel sut l'en empêcher.
+
+— Demain matin, lui dit-il, vous reviendrez...
+
+Elle se laissa persuader, car elle était lasse. Dorsel retourna auprès du cadavre et du père, qui, l'apercevant, demanda :
+
+— C'est bien vous qui êtes venu tantôt ?
+
+— Oui, répondit Dorsel.
+
+Il craignait extrêmement que le père ne voulût voir la lettre, mais celui-ci ne fut pas si curieux.
+
+— Ayez des enfants, dit-il, voilà comme ça vous quitte !
+
+Il resta quelques instants silencieux, sa gorge contractée l'empêchant de parler.
+
+— Ma fille, dit-il enfin avec un geste vague, mon aînée, elle est Dieu sait où, je ne la vois plus ; mon fils, le voilà. J'ai encore ma cadette, c'est une bonne petite. Où sera-t-elle dans dix ans ?
+
+[p. 65] Il pleura. Dorsel resta jusqu'au matin. Tantôt il allait respirer dans la rue et tantôt il montait dans la pièce où le père, vaincu par la fatigue, somnolait.
+
+L'enterrement fut retardé à causedes constatations judiciaires. Enfin, le corps de Julien Guinou ayant été ramené à son domicile, on fixa le jour et l'heure.
+
+Une vingtaine de parents et d'amis suivirent le char. Il y avait le père et sa petite fille, deux ou trois cousins, deux ou trois voisins de palier ; il y avait ceux du Foyer : Rudoul, mademoiselle Gailion, Adeline, Dorsel, Mégy, Groslay, Marot; et puis les anciens camarades du groupe libertaire. Poutre suivi de quelques autres.
+
+On gravit une avenue. Le pavé était gras, on glissait. Le temps était humide et lourd, le ciel bas semblait posé comme un linceul au faîte des maisons.
+
+Après dix minutes, la route étant meilleure et l'impression mélancolique du départ diminuée , quelques voix s'élevèrent. Les cousins, les voisins, causèrent. Poutre, parlant haul, avec un évident désir qu'on l'écoute, attaquait les Universités populaires : elles prennent les meilleurs jeunes gens, disait-il , elles les détournent de l'action. Dorsel
+
+00 un rpisixie. — 4-
+
+[p. 66] écoutait. Marot reconnut son ennui et lui dit quelques mots. Mais il ne cessait d'écouter les phrases véhémentes que l'anarchiste continuait derrière lui et il imaginait ses gestes éaccadés, sa face aux traits creusés.
+
+On marcha longtemps. Il plut, la chaussée boueuse devint fort incommode et les plus loquaces, mouillés, glissant à chaque pas, se turent. Monsieur Guinou allait toujours, recevant l'eau avec sa petite fille. Les autres se mirent à deux sous chaque parapluie : mademoiselle Gaillon avec Adeline; Dorsel avec Mégy ; Rudoul avec Marot. Mais Poutre et ses amis marchaient sans parapluies, sombres et les mains dans les poches.
+
+On franchit les fortifications. On avança dans la rue de Pantin, large et droite, bordée de maisons disparates, les unes vieilles et basses, les autres neuves et hautes. On passa devant les raffineries énormes d'où émane sans cesse un parfum de charogne. Poutre fit le récit d'une grève récente et décrivit le travail des casseuses de sucre qui s'usent les mains jusqu'au sang. Il discourut si fort que tous l'entendirent et se turent pour l'écouter. On marcha dix minutes encore. Des fleurs étalées parèrent la voie lugubre.
+
+— Nous approchons, dit mademoiselle Gaillon.
+
+— Nous arrivons, dit Rudoul.
+
+[p. 67] Le char tourna, traînant sa suite fatiguée, et chacun aperçut les pylônes de pierre dressés à l'entrée de la nécropole.
+
+Mais la nécropole est immense et la fosse commune est au bout : la marche continua. Les uns, fatigués, s'attardèrent; les autres, voulant éviter les flaques boueuses, se rangèrent en file au bord des trottoirs. Monsieur Guinou et son enfant allaient toujours derrière le char. Dorsel et Mégy non loin d'eux.
+
+— Approchons-nous? s'enquit Dorsel.
+
+— Dix petites minutes, répondit Mégy. Adeline s'était rapprochée des deux jeunes
+
+hommes, et pleurait doucement.
+
+Deux fois encore le char tourna les angles droits des voies. La nécropole à demi déserte, avec ses arbres jeunes, ses régions frustes et ronceuses, ses trous béants qui attendaient les morts, avait un aspect administratif, cru et sans beauté.
+
+— Nous y voici, murmura Mégy.
+
+Le char avançait maintenant entre deux carrés vastes et dénudés, l'un, à gauche, couvert d'une multitude de croix noires, innombrables, pressées et chargées de couronnes, quelques-unes récentes, la plupart défraîchies, inclinées parmi les herbes et les plantes folles; l'autre, à droite, dépouillé sur toute son étendue, remué par les fossoyeurs au [p. 68] travail : trois files de croix neuves sur la terre meuble indiquaient les dépôts commencés. La suite du convoi, instinctivement resserrée, murmurait par toutes* ses voix, comme retrouvant un site familier.
+
+— Notre petit, c'est là-bas, chuchotait une femme, un doigt tendu vers les croix innombrables ; et cette pensée semblait la rendre heureuse.
+
+— Crépin, nous l'avons mis par là. disait Poutre, rappelant un camarade mort et montrant une rangée lointaine.
+
+Le char ayant fait halte, quatre hommes empoignèrent le cercueil de bois blanc où Guinou reposait. Ils quittèrent l'allée : tous les suivirent, tassés sur un étroit plancher posé entre deux fosses béantes et sur la boue. Le cercueil de Guinou, rudement descendu, fut placé contre terre à côté du minuscule cercueil d'un nouveau-né.
+
+Tous regardaient: voici que Poutre, écartant d'un coup d'épaule Dorsel arrêté devant lui, leva la main à la manière d'un chef, et dit :
+
+— Au nom de mes camarades du groupe libertaire du vingtième, je parle ! Je ne dirai pas adieu au mort, il ne m'entendi'ait pas ; et je ne dirai pas qui il était, nous l'avons tous connu. Je veux dire ceci : Guinou était venu à notre groupe, il y a sept ans, et nous en avions fait un révolutionnaire qui marchait bien! Nous espérions en lui. Nous disions : c'est [p. 69] un bon, c'est un vrai, ce Guinou; il est du sang des Ravachol, des Étiévant et des Henry ; il ira loin ! Vous vous rappelez, camarades ?
+
+— Oui! répondirent les camarades.
+
+— Eh bien, des bourgeois sont venus, des philanthropes ; ils ont attiré Guinou, ils ont fait son « é-du-ca-ti-on ». Guinou était un révolutionnaire, ils en ont fait un artiste ; Guinou était un homme d'action, ils en ont fait une chilïe. — Guinou s'est tué! Camarades, il n'y a pas d'art pour le prolétaire, il n'y a pas de science pour le prolétaire, et ceux qui vous disent le contraire, ils blaguent ! Pour le prolétaire, il n'y a que la Révolution, et un révolutionnaire ne se tue jamais ! Quand il en a assez de rouler sa misère, il ne se tue pas, il tue ! Il choisit le bourgeois qui l'a le plus embêté, il l'abat! Et le reste de la besogne, il y a un monsieur \<\[ui s'en charge sur la place de la Roquette. Camarades, nous ne respectons pas les morts, car nous n'avons pas de préjugés,' et nous ne nous gênons pas pour dire sur cette tombe : Guinou, tu as mal fait !
+
+Son poing énergiquement lancé sembla menacer et frapper l'adolescent couché dans le cercueil. Puis, soudain retourné vers le groupe que formail. tout contre lui, Rudoul, Dorsel et Marot. l'anarchiste les T-egardant en face s'écria :
+
+— Ceux qui l'ont perdu, les éducateurs, les voilà !
+
+[p. 70] Il se tut alors. Ses camarades, poussant une clameur confuse, l'approuvèrent ; tous, amis, parents, murmuraient, s'étonnaient. Marot toucha du coude le père Guinou qui attendait silencieux et passif.
+
+— Finissons-en, disait-il à mi-voix, qu'on s'en aille...
+
+Mais Rudoul indigné pressait Dorsel :
+
+— Parlez pour le groupe, il faut que vous parliez... Dorsel, très pâle, faisait signe qu'il ne parlerait
+
+pas et les libertaires observaient en riant ce débat.
+
+— Parlera ! fit l'un d'eux.
+
+— Parlera pas ! fit un autre. Et un troisième :
+
+— Il a honte ! Il est tout pâle ! C'est une fille ! Mais dis-le donc, que tu as honte !
+
+— Je parlerai pour les camarades du Foyer, déclara brusquement Rudoul, regardant les libertaires au fond des yeux. On vient de dire que les ouvriers n'ont pas besoin d'instruction...
+
+— Je n'ai pas dit ça, s'écria Poutre.
+
+— Tu mens, jésuite ! cria la bande.
+
+Rudoul voulut parler encore mais les voix des libertaires couvrirent la sienne, et il ne put.
+
+Quelques personnes s'indignèrent et crièrent : chut ! Au même instant, les cinq fossoyeurs, qui, debout au fond du trou, appuyés sur leurs outils, avaient considéré la scène avec beaucoup [p. 71] d'indifTérence, aperçurent un convoi montant sur l'avenue. Ils prévinrent leur chef qui, crachant dans ses mains et saisissant sa pioche, prononça :
+
+— Dépêchez, s'il vous plaît, pressez un peu ! Les fossoyeurs se mirent à faire tomber la terre et
+
+les parents, les amis, les libertaires même, soudain apaisés, défdèrent sur la digue étroite ménagée entre les deux fosses, celle du jour déjà comble à demi et celle du lendemain vide encore. Adeline, qui avait acheté pour dix sous un bouquet de violettes, le jeta et passa, faisant effort pour contenir les sanglots qui montaient dans sa gorge entre sa poitrine et son menton baissé.
+
+A l'issue de cette chaussée un chemin s'ouvrait et le père Guînou s'y arrêta, tenant par la main sa petite fille en larmes. Les libertaires lui firent de grands saints puis se postèrent non loin, groupés autour de Poutre, comme un parti vainqueur surveille l'ennemi. Marot, Uudoul et Dorsel passèrent les derniers. Le père Guinou, arrêtant Dorsel, lui dit :
+
+— Monsieur, je ne vous fais pas reproche; je sais que vous ne vouliez pas de mal à mon fils; et puis, moi, je le ctmnaissais bien : il a toujours été un peu fou.
+
+— Non, non, protesta Dorsel, mais il a toujours été très malheureux.
+
+[p. 72] Le vieil ouvrier parut froissé.
+
+— Comment ça, malheureux ? Il ne manquait de rien. Il est parti de chez moi, est-ce que je l'avais chassé ? Moi qui vous parle, je n'ai pas eu que du bonheur dans ma vie. J'ai perdu ma femme, mon aînée a tourné comme je ne voulais pas et voilà mon garçon que je laisse dans la terre. C'est dur, mais quoi ! tout de même je suis là devant vous. Je dis bien, il faut être un peu fou pour se faire malheureux au point de se détruire...
+
+La petite fille le tirait par un coin de sa vareuse.
+
+— C'est une bonne petite, dit-il posant une large main sur la tête de l'enfant. Elle a faim. Adieu, monsieur.
+
+Il partit avec elle. Mademoiselle Gaillon, Adeline, Marot, Dorsel et Rudoul le suivirent. Poutre ferma la marche avec ses amis , qui parlaient haut. Ceux du Foyer parlaient à peine ou parlaient bas.
+
+Rudoul était triste : il réfléchissait aux paroles de Poutre et s'avouait avec ennui qu'elles n'étaient pas dénuées de raison.
+
+— C'est vrai, dit-il tout à coup api^ès avoir écouté en silence les propos insolents de quelque libertaire, on faisait trop de littérature, au Foyer... Nous devions enseigner des choses tout à fait utiles, .siires, simples; c'est de travail, c'est d'action qu'il nous fallait parler toujours...
+
+Les libertaires et les camarades du Foyer rentrèrent à Paris dans le même tramway, se coudoyant et s'ignorant. Marot et Mégy étaient debout sur la plate-forme.
+
+— Gomme M. Dorsel est pâle ! observa Marot. Il s meut trop. Guinou, je l'aimais bien, c'était un
+
+I pauvre garçon. Mais quoi, il a raté sa vie, et puis après ? Il n'est pas le premier, il ne sera pas le dernier, et Dieu a bien raté le monde !
+
+I Mégy, surpris par cette boutade, éleva son sérieux regard vers le vieil homme qui se taisait. « Si c'était vrai... » pensa-t-il tout à coup. Un doute amer le traversa, menaçant toute sa pensée, tous ses espoirs; mais bientôt ce doute expira. Mégy retrouva sa Uxiive confiance, et sourit.
+
+— Marot, fit-il sur un ton de reproche, vous plaisantez toujours.

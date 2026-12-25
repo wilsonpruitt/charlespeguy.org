@@ -9,7 +9,7 @@ wordCount: 1605
 ocrSource: "Extracted 2026-05-25 from conflated s07-c07--les-suppliants-paralleles.fr.md (lines 2965-3175 — Porché's poem, which appeared at the end of the cahier following Péguy's commentary)."
 translationNotes: "OCR garble remains. La portion poétique de Porché (Les suppliants) figurait à la fin du cahier après l'essai commentaire de Péguy (Les suppliants parallèles). Cette extraction préserve les sauts de ligne du poème."
 ---
-“40 en vente à la librairie des cahiers
+“40 [p. 106] en vente à la librairie des cahiers
 de. A chaque jour, — poèmes, — dix-septième cahier
 
 de la cinquième série deux francs
@@ -18,7 +18,7 @@ Here ne À
 Met À ma grand mère, — un poème, — dans le deuxième
 Cahier de Noël, septième cahier de la sixième série
 
-110 -
+110 [p. 107] -
 Rien au dehors: la nuït et le froid sur la pierre.
 Eux, dans l'ombre entassés, ils rêvaient: leur paupière
 de Éblouie a cru voir la rue illuminée,
@@ -36,7 +36,7 @@ Mais lorsque, fous de joie, ils se dressaient, leur couche
 Ses longs cris sourds. Alors, comme pour fuir ce mal, à
 ; Ils tournaient dans leur cage obscure et, las, pesants, A
 
-; Semblaient courber le dos sous des ans et des ans
+; [p. 108] Semblaient courber le dos sous des ans et des ans
 De misère.
 Pitié! c'est un pauvre animal
 Qui souffre, c'est le froid qui prend la chair vivante
@@ -62,7 +62,7 @@ Sur les outils de l'établi, laisse en nos âmes
 Un peu de clair-obscur divin. Nous avons foi:
 C'est l'attente, au réveil, toujours, d'on ne sait quoi,
 
-Puis le recommencement du malheur, l'usure
+[p. 109] Puis le recommencement du malheur, l'usure
 De l'espérance au long du jour gris, à mesure
 Que du fond de l'échoppe au bord du toit en face
 Ta clarté se retire en montant et s'efface.
@@ -91,7 +91,7 @@ Dans l'escalier? des mains cherchent la porte noire.
 : Les enfants réveillés gémissent: ils ont faim.
 109 les suppliants.
 
-Ils ont peur. Viens, petit, dans les bras de ta mère, à.
+[p. 110] Ils ont peur. Viens, petit, dans les bras de ta mère, à.
 Tète, épuise à longs traits ses mamelles, afin
 ; Que sa douleur, ce soir, tout en lait nourrissant
 S'écoule, t''enveloppe et que la source amère,
@@ -117,7 +117,7 @@ Paraît confusément grandir, embrasser l'ombre.:
 Crépuscule du soir, heure, en toute saison,
 Complice: la fatigue obscurcit la raison;
 
-Une voix s'insinue, entraîne dans la brume
+[p. 111] Une voix s'insinue, entraîne dans la brume
 ER. Les cœurs faibles, les pieds hésitants, bientôt lâches.
 F. L'oubli, promet la voix, l'oubli des lourdes tâches
 : 5 A deux pas, où l'enseigne est dorée et s'allume...
@@ -143,7 +143,7 @@ Aimé, haï. Mon Dieu, que voulaient ces rancunes?
 Les fautes ne sont-elles pas toujours communes?
 a de - Oh! que cette heure soit tout pardon, tout amour!
 
-C'est alors, à midi, que très calmes, ensemble,
+[p. 112] C'est alors, à midi, que très calmes, ensemble,
 Hommes, femmes, enfants, les yeux tournés, il semble,
 Vers ce beau rêve intérieur qui les protège,
 Ils s'en viennent, les pas assourdis par la neige. SE
@@ -168,7 +168,7 @@ A son piétinement innombrable, à sa horde
 Errante, à son flot noir qui monte et qui déborde, À
 De l'espace, dans toute sa largeur la rue.
 
-Elle rit des cloisons, de ces petits carrés
+[p. 113] Elle rit des cloisons, de ces petits carrés
 . Où, voisins, entendant leurs voix sans se connaître,
 Le Des frères malheureux ont vécu séparés;
 DE. Et chacun, du dehors regardant sa fenêtre,
@@ -197,7 +197,7 @@ Non plus songe qui fuit nos bras quand nous dormons,
 Haleines des enfants, vapeurs des lèvres douces,
 Glace qui luit et fond dans les moustaches rousses,
 
-Femmes, troupeau serré de tristes châles noirs,
+[p. 114] Femmes, troupeau serré de tristes châles noirs,
 Cette âme est tout cela, crédulités, espoirs,:
 Bontés aux larges dos et l'empreinte que laisse
 a Un gros soulier qui vient droit sur la neige épaisse

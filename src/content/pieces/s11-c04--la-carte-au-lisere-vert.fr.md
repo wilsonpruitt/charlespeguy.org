@@ -15,7 +15,7 @@ périodique paraissant tous les deux dimanches
 
 Quarante ans sont passés, ce coin de la terre. MANU A
 
-: Le 14 août 1870, huit jours après la bataille de
+: [p. 7] Le 14 août 1870, huit jours après la bataille de
 Frœschwiller, un ordre de cabinet du roi de Prusse
 nommait le comte de Bismarck-Bohlen gouverneur
 : général de l'Alsace. Le 21, par une instruction adressée
@@ -37,7 +37,7 @@ servit de base à la fixation de la nouvelle frontière: le
 … l'Alsace-Lorraine. L'annexion que réalisait l'Allemagne
 - (x) Voir aux Annexes le texte des Préliminaires, article 1*.
 
-la carte au liséré vert NPA
+[p. 8] la carte au liséré vert NPA
 à la fin de la guerre était exactement celle dont elle
 avait arrêté le plan au début.;
 À Depuis lors, bientôt quarante ans auront passé. Des
@@ -71,7 +71,7 @@ lointain Hector à son fils dans la mélancolie de la mort
 prochaine, une génération qui vaudrait mieux et peut-;
 être serait plus heureuse. Mais les bonnes volontés,
 
-7 même enthousiastes et sincères, ne sont pas la volonté,
+7 [p. 9] même enthousiastes et sincères, ne sont pas la volonté,
 la volonté grave, tenace, constante, qui ne perd jamais
 - de vue, parmi les incidents multiples des existences
 - particulières, le but commun à atteindre. Hélas! il y
@@ -102,7 +102,7 @@ accompli, pour en rendre la révision plus difficile, et
 non avant, pour empêcher de l'accomplir. Et voilà
 
 la carte au liséré vert
-comment les fils d''Hector ne sont pas plus heureux que
+[p. 10] comment les fils d''Hector ne sont pas plus heureux que
 leur père.
 
 Il faudrait pourtant qu'ils fussent meilleurs. Les Allemands, si pareille mésaventure leur fût advenue, ne
@@ -133,7 +133,7 @@ jamais.
 De ces préoccupations est née l'idée de ce petit livre:
 Quelques-uns de ceux que leur origine attache à cette
 
-; terre depuis près de quarante ans étrangère, éprouvent
+; [p. 11] terre depuis près de quarante ans étrangère, éprouvent
 pour elle comme une tendresse d'exilés; ils y vivent par
 la pensée, le plus intimement qu'ils peuvent, se plaisent
 à l'étude des temps où ses destinées se confondaient
@@ -161,7 +161,7 @@ partage un peu l'émotion que j'ai éprouvée à l'écrire;
 J'ai tenu à m'acquitter d'une tâche que depuis longtemps je considérais comme un souvenir envers l'une,
 envers l'autre comme un devoir.
 
-e. 1. — Avant qu'il n'y eût Alsace ni Lorraine
+e. 1. [p. 15] — Avant qu'il n'y eût Alsace ni Lorraine
 4 Si inquiète que fût déjà l'existence des peuplades qui
 4 vivaient, avant l'ère chrétienne, sur le sol de la future
 Alsace et de la future Lorraine, — sans cesse occupées
@@ -182,7 +182,7 @@ déluge... Mais, puisqu'aussi bien, dans cette question
 ï LE fois, avant Jules César, le choc des envahisseurs d'auie delà du fleuve, et qu'un jour, pour être protégées contre
 
 la carte au liséré vert
-: le germain Arioviste, elles appelèrent à leur secours la.
+: [p. 16] le germain Arioviste, elles appelèrent à leur secours la.
 force et l'organisation romaines, — préludant ainsi à ce
 rôle éternel de pays-enclume entre deux civilisations,
 qui fera la triste unité de leur histoire. César vainqueur,
@@ -212,7 +212,7 @@ furent les ducs d'Alsace: le nom de la région physique
 Pour M. Chr. Pfister (Duc. mérov. d'Als., p. 6), le nom vient de
 Vexpression Alesacianes, (résidents à l'étranger que les Alamans
 
-devenait celui d'une région politique: ducatus Alsatiæ,
+[p. 17] devenait celui d'une région politique: ducatus Alsatiæ,
 et, même après la disparition du duché, son souvenir
 ._ subsistant constitua une sorte de lien nominal entre les
 Dot domaines alsaciens épars et indépendants les uns des
@@ -250,7 +250,7 @@ Valais, Genève, Berne, Bâle; la Bourgogne, l'Alsace, le Pala-
 parties du Luxembourg, du Limbourg; Cologne, Trèves; le HaiLEA naut, le Brabant, la Hollande, la Zélande.
 
 la carte au liséré pert
-Cependant les différences de l'avenir se dessinaient:
+[p. 18] Cependant les différences de l'avenir se dessinaient:
 dès 842, Louis le Germanique et Charles le Chauve, se
 promettant une aide mutuelle contre leur frère Lothaire,
 avaient employé deux langues dans l'échange de leurs
@@ -275,7 +275,7 @@ son tour, faisait désormais partie du Saint-Empire. Pourtant, —et malgré les
 ans seulement de distance, le ducatus Alsaciæ et le Lotharit regrnum entraient tous deux dans le Saint Empire
 Romain Germanique, — la différenciation allait continuer, leurs destinées allaient se poursuivre distinctes,
 
-2. — Du Saint-Empire à la Révolution
+2. [p. 19] — Du Saint-Empire à la Révolution
 Cette entrée commune dans le Saint-Empire n'avait
 pas en effet le sens qu'on pourrait croire et que d'aucuns ont voulu lui donner. Le nom du Saint Empire
 Romain Germanique ne saurait autoriser des rapprochements trop ingénieux: le Saint-Empire n'était pas
@@ -299,7 +299,7 @@ sans harmonie et sans lien; et le Saint Empire Romain
 Germanique, sans unité matérielle ni morale, n'était;
 qu'une fédération où entraient, pour tout ou partie de
 
-leurs domaines particuliers, des feudataires de rangs et
+[p. 20] leurs domaines particuliers, des feudataires de rangs et
 d'ordres très divers: rois et comtes, évêques et abbés,
 villes. Et que d'être pour ainsi dire collègues dans;
 l'Empire ne signifiait pas qu'on dût se développer suivant une même loi et vivre une histoire commune,
@@ -323,7 +323,7 @@ présentes à l'esprit dès le début, pour éviter de se
 Dans les premiers temps de son union au Saint
 - Empire Romain Germanique, elle ne fut pas négligée
 
-à par les empereurs, quand, pour des raisons de famille
+[p. 21] à par les empereurs, quand, pour des raisons de famille
 é antérieures à leur élévation à l'Empire, ils étaient plus
 directement touchés par les affaires d'Alsace: ainsi
 Frédéric Barberousse, un Hohenstauffen, dont la maïson, avant d'être impériale, gouvernait le duché de
@@ -351,7 +351,7 @@ débarrasser des Suisses, puis les Bourguignons de
 à Charles le Téméraire, appelés pour les mêmes raisons,
 
 la carte au liséré vert
-et contre lesquels les villes s'unirent avec les Suisses et
+[p. 22] et contre lesquels les villes s'unirent avec les Suisses et
 le duc de Lorraine — jusqu'à la défaite sous Nancy.
 Ajoutez enfin, pour mettre le comble aux difficultés au
 milieu desquelles le pays se débattait, les querelles
@@ -383,7 +383,7 @@ s'il n'eut pas à son égard de dessein arrêté et quoique
 
 la jolie légende ne soit sans doute qu'une légende: le
 cardinal accourant au lit de mort du Père Joseph, son
-Éminence grise, pour lui annoncer triomphalement: « Brisach est à nous! » A diverses reprises, des petites
+Éminence grise, pour lui annoncer triomphalement: [p. 23] « Brisach est à nous! » A diverses reprises, des petites
 : principautés (le comté de Hanau-Lichtenberg), des
 sous la garde des troupes françaises, ou suédoises à
 la solde du roi. Et en 1648, à la signature des traités
@@ -410,7 +410,7 @@ terres dépendant de l'évêché de Spire, du comté de
 Aussi les discussions en vue de la paix avaient-elles
 É été longues, subtiles et embrouillées, d'ailleurs sans
 conclusion nette sur ces points: que cédait exactela carte au liséré vert Free
-ment l'empereur? étaient-ce des droits de suzeraineté?
+[p. 24] ment l'empereur? étaient-ce des droits de suzeraineté?
 ou des territoires? que cédait-il comme chef de la
 maison d'Autriche? et que cédait-il comme représentant
 de l'Empire? La confusion subsiste dans le texte des
@@ -436,7 +436,7 @@ Ita tamen ut. « De façon toutefois que rien ne soit
 considéré comme changé par la présente déclaration
 à tout le droit de souveraineté suprême concédé plus
 haut. »
-Quoiqu'il y eût, à n'en pouvoir douter, cession, l'enchevêtrement de ces clauses les rendait parfois contradictoires. S'il s'agissait d'un chant homérique, on serait
+Quoiqu'il y eût, à n'en pouvoir douter, cession, [p. 25] l'enchevêtrement de ces clauses les rendait parfois contradictoires. S'il s'agissait d'un chant homérique, on serait
 tenté de chercher les interpolations, les passages
 tombés, déplacés, mal replacés.. Était-ce lassitude
 de négociations trop longues? stratagème impérial
@@ -467,7 +467,7 @@ plus dégagée que l'Allemagne d'alors des subtilités du
 cessions provenant des biens personnels et familiaux
 
 la carte au liséré vert
-de l'empereur) puisqu'elle avait la souveraineté sur
+[p. 26] de l'empereur) puisqu'elle avait la souveraineté sur
 le reste, elle posséderait bientôt le reste du territoire.
 D'ailleurs, l'incertitude où vacillait parfois, dans ces
 articles fameux, la lettre des traités de Westphalie, eut
@@ -494,7 +494,7 @@ méthodiquement et de « réunir » au royaume tout
 ce qui se rattachait, en vertu des anciens titres féodaux
 ou de traités plus récents, aux territoires de leur;
 
-Sort. (r) C'est ainsi qu'en outre de sa fonction normale
+[p. 27] Sort. (r) C'est ainsi qu'en outre de sa fonction normale
 3 de tribunal de dernier appel pour l'Alsace, le Conseil
 Supérieur de Brisach eut aussi, à partir de 1680, sa
 16 « chambre de réunion ».
@@ -525,7 +525,7 @@ malheureuse ne s'était point corrigée: aimant à
 le Cf. L. Lefébure, Drame de l'âme alsac., Corresp.,
 
 la carte au liséré vert
-celle dont elle craignait le plus à celle dont elle
+[p. 28] celle dont elle craignait le plus à celle dont elle
 craignait le moins, elle avait paru fixer sa conduite
 en faveur des Impériaux (pendant la guerre « de
 Hollande au moment précis où Louis XIV tenait
@@ -559,7 +559,7 @@ Empire sans bornes et sans homogénéité, qui, dans cette partie
 surtout, s''émieltait depuis plusieurs siècles déjà en municipalités
 ou en seigneuries. »
 
-L'Alsace faisait désormais partie du royaume de
+[p. 29] L'Alsace faisait désormais partie du royaume de
 France. Ici comme ailleurs, le roi gouverna par ses
 
 _. intendants; si l'œuvre à accomplir était délicate, le à
@@ -608,7 +608,7 @@ LA Cf. L. Lefébure, Drame de l'âme alsac. à
 
 la carte au liséré vert
 
-centenaire de sa réunion à la France, et le « Magistrat »
+[p. 30] centenaire de sa réunion à la France, et le « Magistrat »
 
 s'exprima alors en ces termes:
 
@@ -647,7 +647,7 @@ dans le t. III de l'Histoire de Strasbourg, Neue caterländische
 Geschichte der Stadt Strasburg, (5 vol. 1791-1801) par Jean Friese,
 Strasbourg, 1792 (cité dans Messager d'Als.-Lorr., 28 septembre
 
-L'Alsace était prête pour la grande fusion nationale
+[p. 31] L'Alsace était prête pour la grande fusion nationale
 à que fut la Révolution.
 
 Je m'arrêterai moins longuement à l'histoire de la
@@ -677,7 +677,7 @@ Lorraine, mais Trois-Evéchés; enclavée dans la Lorraine,on a pris,
 54 à tort, dans le langage courant, l'habitude de l'y incorporer.
 
 la carte au liséré vert
-de souverainetés, se coagula: au lieu de seigneuries
+[p. 32] de souverainetés, se coagula: au lieu de seigneuries
 multiples, éparses, domaines de principicules, morceaux
 de successions rattachés à quelque fief puissant d'Allemagne ou de France, le pays ne tarda pas à se diviser
 en quelques organismes nouveaux, grâce à ces chefs
@@ -708,7 +708,7 @@ particuliers sous la tutelle du Saint-Empire, mais qui,
 (1) L'autre, Basse-Lorraine ou Lothier, s'étendait entre le Rhin
 au-dessous de la Moselle, et la mer.
 
-04 français de langue et de coutume, desserrèrent insensiE blement les liens qui les rattachaient à lui.
+04 [p. 33] français de langue et de coutume, desserrèrent insensiE blement les liens qui les rattachaient à lui.
 Le duché de Lorraine, après avoir passé en diverses
 4 mains, s'arrêta dans celles de Gérard d'Alsace, dont la
 lignée devait constituer la famille ducale moderne de
@@ -737,7 +737,7 @@ ne se désunirent plus. La dynastie angevine faillit d'ailleurs être dangereuse
 - ou seigneurs du pays, sous lesquels, pacifiquement, il se
 …—. développa. Enfin, leurs successeurs, branche cadette de
 
-la carte au liséré vert
+[p. 34] la carte au liséré vert
 la maison de Lorraine, firent progresser d'un grand
 pas et l'unité des pays lorrains et leur indépendance à
 tendance française: René II, qui avait aflirmé énergiquement la personnalité de la Lorraine en brisant la
@@ -766,7 +766,7 @@ rarement. L'empereur possède bien, à Metz, à la fin du
 . douzième siècle, le commandement et la juridiction:
 ban et justice; maïs il les délègue à l'évêque et il ne les
 
-reprend que dans les cas où il est de sa personne présent
+[p. 35] reprend que dans les cas où il est de sa personne présent
 
 à Metz. (1) Et l'on ne tenait pas à sa présence. A mesure
 qu'augmentait la méfiance à son égard, la tendance
@@ -799,7 +799,7 @@ Lorr.,
 Cité par A. Sorel, Hist. diplom. de la guerre fr.-all.,
 
 la carte au liséré vert Le
-confiance et d'inquiétude: la main tendue, pour l'alliance, ou pour une bonne prise, puis qui se retient
+[p. 36] confiance et d'inquiétude: la main tendue, pour l'alliance, ou pour une bonne prise, puis qui se retient
 et se retire soudain, de peur d'être saisie jusqu'au
 poignet et trop serrée. Aïnsi le duc Charles III, gendre
 de Henri II, avait laissé le roi de France s'emparer des
@@ -831,7 +831,7 @@ cette neutralité si des occasions de guerre l'exigeaiïent.
 De siècle en siècle, au fur et à mesure que se relä-
 chaïent ou se brisaient ses liens avec l'agrégat germanique, la Lorraine, qui avait absorbé Bar et réalisé
 
-l'unité pour elle-même, tendait à son tour à se laisser
+[p. 37] l'unité pour elle-même, tendait à son tour à se laisser
 absorber par la monarchie unitaire des rois de France:
 telle une rivière, grossie elle-même de ses ruisseaux,
 qui va se confondre, par une pente fatale, dans l'unité
@@ -862,7 +862,7 @@ d'un goût très français, — juste en même temps qu'à
 Coislin élevaient aussi d'admirables monuments: les
 
 la carte au liséré vert
-deux villes voisines et sœurs recevaient simultanément,
+[p. 38] deux villes voisines et sœurs recevaient simultanément,
 quoique sous des administrations différentes, l'ineffaçable empreinte de l'art national.
 
 A la mort de Stanislas (1766), le duché revint à la
@@ -872,7 +872,7 @@ les yeux et consciente d'elle-même.
 
 .
 
-3. — Depuis la Révolution
+3. [p. 39] — Depuis la Révolution
 On peut dire qu'à partir de ce moment l'histoire des
 … provinces françaises perd chaque jour de sa person-
 É nalité. Toutefois, à l'ouverture de la période révolution34 paire, les traces apparaissent encore de leurs passés
@@ -897,7 +897,7 @@ Strasbourg furent convoqués dans les districts de
 
 la carte au liséré vert
 
-« Dix villes » « dans les districts dans lesquels chacune
+[p. 40] « Dix villes » « dans les districts dans lesquels chacune
 desdites dix villes se trouve située »; quant au Tiers-
 État, outre deux députés élus par le Tiers de Haguenau
 et Wissembourg, trois élus par le Tiers de Colmar et
@@ -925,7 +925,7 @@ de ses lettres de convocation aux prochains Etats-Généraux dans
 sa province d'Alsace » publié par Rod.Reuss, Alsace pend. la Révol.,
 : Erp. Muret, Af. des princes possess.,
 
-Douai put dire, à l'Assemblée Nationale, le 28 octobre
+[p. 41] Douai put dire, à l'Assemblée Nationale, le 28 octobre
 1790, que le temps n'était plus, quoique proche encore,
 
 ? « où les rois, habiles à profiter du titre de pasteurs des
@@ -960,7 +960,7 @@ dans les départements de la Meuse, de la Moselle et des Ardennes
 (1° juillet 1592), citée par Larchey, Pays messin, dans Lorr.,
 
 la carte au liséré vert
-tution dont leur cité a joui, constitution libre, républicaine, pendant laquelle les Messins ont contracté À
+[p. 42] tution dont leur cité a joui, constitution libre, républicaine, pendant laquelle les Messins ont contracté À
 des alliances avec de grands peuples et ont eu des souverains à leur solde « que la constitution nouvelle ne
 leur laisse rien à regretter dans l'ancienne existence
 de la République, et qu'au contraire leurs pères seraient
@@ -988,7 +988,7 @@ service pour que Dieu déjoue les projets de ceux qui veulent
 ruiner la Constitution. Le curé a entonné le bon psaume. A chaque
 vers et les filles et les femmes ajoutèrent ce répons: Deposuit
 
-avec un formidable accent de terroir les professions de
+[p. 43] avec un formidable accent de terroir les professions de
 E.. foi patriotique, des hommes partirent, qui furent les
 soldats de la Révolution, et ses généraux. On sait
 comment ces Alsaciens et ces Lorrains voulurent, de
@@ -1021,7 +1021,7 @@ cité par L. Larchey, Pays messin, dans Lorr.)
 
 - la carte au liséré vert
 
-sans aucun doute; mais de diminution dans l'héritage
+[p. 44] sans aucun doute; mais de diminution dans l'héritage
 
 : moral de la génération révolutionnaire, aucune: PAIsace et la Lorraine étaient françaises, et le restèrent,
 simplement, chaque jour davantage, vivant la vie nationale, participant au gouvernement du pays (Humann,
@@ -1036,7 +1036,7 @@ plus de l'histoire alsacienne que la tentative de 1840 ne
 fut de l'histoire boulonnaise. Leur histoire n'était plus
 de l'histoire provinciale: c'était celle de la France.
 
-: Donc, en 1870, le Bas-Rhin, le Haut-Rhin, la Meurthe,
+: [p. 47] Donc, en 1870, le Bas-Rhin, le Haut-Rhin, la Meurthe,
 la Moselle, les Vosges, étaient bien français, au même
 titre et du même cœur que tous les départements de
 France. L'Alsace, la Lorraine, les Trois-Évêchés, rem-
@@ -1055,7 +1055,7 @@ de donner chacun une personnalité politique conforme aux
 
 la carte au liséré pert
 
-a gagné la Savoie et le Comté de Nice, en récompense
+[p. 48] a gagné la Savoie et le Comté de Nice, en récompense
 de ses services, que « par le libre consentement du sou.
 verain légitime, appuyé de l'adhésion populaire (1)
 « sans nulle contrainte de la volonté des populations » (2):
@@ -1083,7 +1083,7 @@ qui lui apportaient les vœux du pays, le mars 1860, dans: Saint-
 
 (2) Article premier du traité de Turin (24 mars 1860): éd., ibid.,
 
-pour arracher d'elle l'Alsace et la Lorraine, que de
+[p. 49] pour arracher d'elle l'Alsace et la Lorraine, que de
 ces raisons auxquelles faisait allusion le grand ancêtre
 Frédéric IT, lorsqu'il disait, à propos de la Silésie, qu'il
 fallait annexer d'abord et qu'on trouverait toujours,
@@ -1112,7 +1112,7 @@ ou quatre Autriches? (2) Aussi bien, l'exemple des Polo-
 
 la carte au liséré vert
 
-nais, annexés à la manière de Frédéric II, prouve-t-il
+[p. 50] nais, annexés à la manière de Frédéric II, prouve-t-il
 que l'Allemagne ne saurait s'appuyer sur la théorie des
 races qu'avec une discrétion égoïste: bonne pour elle,
 la théorie ne vaudrait rien contre elle. — La langue?
@@ -1138,7 +1138,7 @@ symétriquement, de l'ouest à l'est du fleuve, et à revendiquer pour la France
 La France, théoriquement, rationnellement, pouvait
 donc être tranquille. Mais, en fait, elle aurait ne
 
-4 pas l'être, parce qu'elle aurait dû savoir: tous ces
+4 [p. 51] pas l'être, parce qu'elle aurait dû savoir: tous ces
 ; arguments, depuis de nombreuses années, circulaient
 ; en Allemagne, se répandaïient, par le livre, le journal,
 la parole, dans tous les esprits. Que la France eût à
@@ -1170,7 +1170,7 @@ déformation du principe des nationalités est exposée avec une
 ; Voir aux Annexes. -
 
 la carte au liséré vert
-Depuis longtemps l'Allemagne savait quelle blessure
+[p. 52] Depuis longtemps l'Allemagne savait quelle blessure
 elle voulait faire; depuis longtemps elle visait, sans se
 cacher. ;
 
@@ -1197,7 +1197,7 @@ guerres révolutionnaires, l'empereur se reprit à espé-
 (1) Frédéric II, Œueres Historiques, édit. Preuss, tome VI, et
 193, cité par L. Ehrard, Quest. d'Als.-Lorr. et Frédéric-le-Grand,
 
-rer: en entrant sur le territoire de la France, les alliés de
+[p. 53] rer: en entrant sur le territoire de la France, les alliés de
 1792 comptaient bien, s'ils ne réussissaient pas à sauver
 le roi, emporter quelque chose du royaume; et, en 1794,
 si l'Alsace et la Lorraine furent préservées, ce ne fut,
@@ -1229,7 +1229,7 @@ jusqu'au fond de son âme de l'effort commun vers l'indé-
 « Le Rhin, fleuve de l'Allemagne, non frontière de l'Allemagne. »
 
 la carte au liséré vert
-pendanceet sent que la lutte ne sera pas vaine. Brochures
+[p. 54] pendanceet sent que la lutte ne sera pas vaine. Brochures
 (Le Rhin est-il la frontière naturelle et sûre de l'Allemagne poésies (La Frontière, de Frédéric Stolberg),
 articles de journaux (Feuilles allemandes, Mercure
 rhénan) se multiplièrent, donnant le même mot d'ordre,
@@ -1255,7 +1255,7 @@ Heureusement, les alliés craignirent de rendre la
 tâche trop difficile aux Bourbons, si, les ramenant
 dans leurs fourgons, ils se faisaient encore, pour prix
 
-… de ce voyage impopulaire, céder une ou deux provinces françaises. En outre, « les alliés — ce ne fut
+… [p. 55] de ce voyage impopulaire, céder une ou deux provinces françaises. En outre, « les alliés — ce ne fut
 souvent qu'une expression diplomatique: on discutait
 entre soi, on s'épiait les uns les autres; or, le tsar
 : Alexandre voulait, de son duché de Varsovie (formé
@@ -1283,7 +1283,7 @@ Après le grand succès du « Rhin allemand » de Becker,
 
 la carte au liséré pert
 
-le vieil Arndt chantait à son tour: « Approche, ma chère
+[p. 56] le vieil Arndt chantait à son tour: « Approche, ma chère
 Allemagne, unie et hardie! —... Nous allons vous entretenir — De ce que la flatterie et la ruse vous ont acquis,
 — De Strasbourg et de Metz et de la Lorraine:
 Vous devrez payer, vous devrez restituer! » Dans
@@ -1315,7 +1315,7 @@ Raphaël, Rhin allemand,
 
 (2) J. Heimveh, Triple-All. et Als.-Lorr.,
 
-listes, vues politiques de souverains, conversations de
+[p. 57] listes, vues politiques de souverains, conversations de
 professeurs, cartels d'étudiants: plus d'un mot fut
 prononcé alors, qui aurait dû retentir en avertissement
 plus efficace. — A la fin de 1846, un publiciste allemand,
@@ -1346,7 +1346,7 @@ lui parlèrent du retour de l'Alsace à la Confédération,
 (2) A. de Rappolstein, A/s.-Lorr.,
 
 la carte au liséré vert EPS HAS
-et il dut, pour couper court à leur insistance, répondre;
+[p. 58] et il dut, pour couper court à leur insistance, répondre;
 sur le mode énergique: « Vous devriez au moins nous
 demander si nous avons quelque envie de revenir à
 vous... Nous voulons rester Français. » (1) Un peu plus
@@ -1383,7 +1383,7 @@ renier votre nationalité! marcher contre l'Allemagne,
 1867: « L'histoire de la Burschenschaft est le noyau de l'histoire du
 mouvement national et libéral en Allemagne. »
 
-notre et votre mère! Quoi! vous voudriez percer le sein de
+[p. 59] notre et votre mère! Quoi! vous voudriez percer le sein de
 votre alma mater?.… Quittez votre état de bâtards, étudiants d'Alsace et de Lorraine, redevenez préalablement
 dans vos cœurs les vrais enfants de la patrie allemande...
 Alors, nous aussi, quand nous serions victorieux dans la
@@ -1407,7 +1407,7 @@ Zmpartial du Rhin (Strasbourg), 19 mai 1865.
 (3) « Aussi loin que résonne la langue allemande. »
 
 la carte au liséré vert
-vants traités de Paris. Il dépend de nous qu'elles redeviennent enfin allemandes sur la carte politique de
+[p. 60] vants traités de Paris. Il dépend de nous qu'elles redeviennent enfin allemandes sur la carte politique de
 l'Europe. C'est le devoir de la presse, de l'école surtout,
 de nous y aider, de l'école, où il faut jeter la base de
 l'œuvre future, réveiller la honte des outrages subis,
@@ -1430,7 +1430,7 @@ Cette dernière phrase est soulignée dans le texte.
 recueil avaient été insérées d'abord dans deux journaux de Milan,
 La Perseveranza, du 10 août, et Z!{ Secolo, du 20 août 1870. La première de ces lettres porte la date du 33 juillet.
 
-à l'Alsace et à la Lorraine. Et de nombreux échos
+[p. 61] à l'Alsace et à la Lorraine. Et de nombreux échos
 répétèrent sa parole, dans toute l'Allemagne: « L'Alsace
 — province allemande par Wilhelm Maurenbrecher,
 professeur d'histoire à l'Université de Kænigsberg,
@@ -1460,7 +1460,7 @@ VAlsace et de la Lorraine pour l'étude des modifications territo-;
 riales aux dix-septième et dix-huitième siècles ».
 
 la carte au liséré vert
-les corbeaux ne volent plus autour de sa montagne. (1)
+[p. 62] les corbeaux ne volent plus autour de sa montagne. (1)
 Notre joie est grande; notre victoire sera complète. Quel
 en doit être le prix? Cette fois, nous aurons le bonheur;
 d'entrer dans Paris seuls, sans alliés, et nous nous?
@@ -1481,7 +1481,7 @@ Meyer — voir plus bas — demande lArtois, Dunkerque et Lille
 avec les Flandres, le Luxembourg français le comté de Montbéliard, et quelques colonies d'outre-mer: « Artois, Dünkirchen mit
 durch die
 
-SIREN Dieu le veuille! » (1) — A peine, de temps en temps,
+SIREN [p. 63] Dieu le veuille! » (1) — A peine, de temps en temps,
 . une objection timide, commerciale et intéressée: un
 … négociant de Bielefeld, membre de la Chambre de
 - Commerce, (2) faitremarquer que l'annexion de l'Alsace
@@ -1510,7 +1510,7 @@ Ni fes ses
 
 la carte au liséré vert
 
-contre Napoléon premier, c'était, sous l'inspiration des
+[p. 64] contre Napoléon premier, c'était, sous l'inspiration des
 poètes, des historiens, des philosophes, le souvenir de
 cette Allemagne ancienne que la Révolution française
 était venue bouleverser. Or, même si les principes de
@@ -1535,7 +1535,7 @@ Frankreich,
 
 2) F. Lichtenberger, Protest. guerre de 1870.
 
-notre adresse. Le poète Stolberg, à l'heure de Leipzig,
+[p. 65] notre adresse. Le poète Stolberg, à l'heure de Leipzig,
 honnissait déjà « le frivole voisin (1) et le général
 Scharnhorst, en 1840, déclarait que « la France représente le principe de l'immoralité si elle n'est pas
 anéantie, c'est qu' « il n'y aurait plus de Dieu au ciel ». (2)
@@ -1565,7 +1565,7 @@ plus grands souvenirs que ceux de la Révolution française, cette catastrophe p
 (6) Neue Evangelische Kirchenzeitung, 1870, 1871; cités par F. Lichtenberger, ibid.
 
 la carte au liséré vert FREE
-Dieu va lui infliger l'épreuve du fer et du feu; (1)
+[p. 66] Dieu va lui infliger l'épreuve du fer et du feu; (1)
 « cette guerre est un jugement de Dieu » (2). Le
 19 juillet 1870, avant la réunion où le Reïchstag entendit
 le roi faire appel solennellement à l'Allemagne entière
@@ -1579,7 +1579,7 @@ L'Allemagne avait assez tendu sa volonté; l'heure
 était venue de passer à l'acte; elle agit implacablement. à
 SAR par Albert Sorel, Hist. diplom. de la guerre fr.-all., LA,
 
-La Prusse, à la tête de la Confédération du Nord,
+[p. 69] La Prusse, à la tête de la Confédération du Nord,
 È ayant besoin d'une guerre pour entraîner les États du
 Sud et réaliser l'unité allemande contre quelqu'un; (1)
 Napoléon IIT affaibli, inquiet, son entourage désireux
@@ -1599,7 +1599,7 @@ la France n'aurait sans doute pas éclaté. (Cf. J. Heimweh, Triple
 Alliance et Als.-Lorr., p. 35.)
 
 la carte au liséré vert “TOR CE
-lieu d'entrer dans de nouvelles négociations à ce sujet;
+[p. 70] lieu d'entrer dans de nouvelles négociations à ce sujet;
 Bismarck s'emparant en maître de l'affaire pour en télégraphier le récit aux représentants de la Confédération
 et à la presse, dans un style condensé et brutal qui
 faisait d'un _embarras diplomatique un outrage à
@@ -1629,7 +1629,7 @@ l'armistice enfin, les élections, l'Assemblée Nationale
 
 (1) J. Heimweh, Triple Alliance et Als.-Lorr., p. 13.::
 
-réunie à Bordeaux, et le traité préliminaire signé le
+[p. 71] réunie à Bordeaux, et le traité préliminaire signé le
 
 à 26 février, (1) à Versailles: ce n'est pas ici le lieu de
 
@@ -1694,7 +1694,7 @@ Re: de France, lettres de change sur Londres et Berlin, un compte
 ES: devant être établi ultérieurement, avec décompte des intérêts:
 
 la carte au liséré vert
-fantastique, — payable par échelons sans doute, —
+[p. 72] fantastique, — payable par échelons sans doute, —
 s'augmentait encore — pour cette raison même — d'un
 intérêt de 5 pour cent à payer sur les trois derniers milliards, depuis le 2 mars 1871 jusqu'aux dates auxquelles
 leur paiement s'échelonnaïit: soit 315.359.073 francs
@@ -1731,7 +1731,7 @@ que 125 millions en billets de la Banque de France.
 (2) G. May, Occup. du territ., p. 11-14: « Le premier versement sur l'indemnité était d'un demi-milliard.. Pour cette fois,
 on nous avait admis à nous libérer en billets de la Banque
 
-départements, aux communes et aux parliculiers; et
+[p. 73] départements, aux communes et aux parliculiers; et
 7 millions d'indemnités aux compagnies de chemins de
 fer (autres que celle de l'Est); et 2 milliards pour la
 reconstitution du matériel militaire et naval; et les
@@ -1782,7 +1782,7 @@ A sigeante et pointilleuse. »
 cie Villefort, Recueil des traités.
 
 la carte au liséré vert
-crédit de l'Allemagne ou quinze au débit de la France,
+[p. 74] crédit de l'Allemagne ou quinze au débit de la France,
 ce n'était que de l'argent: l'argent paieraït à l'Allemagne, même avec bénéfice, ce que la guerre lui avait
 coûté, mais ce n'est pas pour cela qu'elle l'avait
 faite.
@@ -1812,7 +1812,7 @@ Lavisse, Quest.
 
 (3) Voir aux Annexes.
 
-à qu'avait rédigée Gambetta, triple affirmation solennelle,
+[p. 75] à qu'avait rédigée Gambetta, triple affirmation solennelle,
 
 que « l'Alsace et la Lorraine ne veulent pas être aliénées que « la France ne peut consentir ni signer la
 
@@ -1848,7 +1848,7 @@ de la tribune, et lorsque Thiers eut demandé à l'Assemblée d'agir logiquement
 voter, si elle se disposait à souscrire un traité de paix,
 une motion qui impliquait la continuation de la guerre,
 
-la carte au liséré vert
+[p. 76] la carte au liséré vert
 la commission chargée d'examiner la proposition remplaça le texte Keller par celui-ci, laudatif, mais fuyant,
 qui le trahissait en le traduisant:
 L'Assemblée Nationale, accueillant avec la plus vive sympathie la déclaration de M. Keller et de ses collègues, s'en
@@ -1879,7 +1879,7 @@ gravement, -dit les raisons profondes pour lesquelles
 (1) J. Favre, Gouvernement de la Défense Nationale, tome IL, à
 p. 118, cité par Hanotaux, Aist. contemp.,
 
-VAssemblée ne devait pas donner, par son vote, au
+[p. 77] VAssemblée ne devait pas donner, par son vote, au
 4. triomphe de la force une apparence de droit:
 -.
 Jusqu'ici les conquérants se contentaient de mettre la
@@ -1912,7 +1912,7 @@ agirez si vous ne voulez pas compromettre à la fois les
 …. même que vos intérêts les plus vulgaires; si vous ne
 
 la carte au liséré vert
-: voulez pas, surtout, braver le passé de la France, qui
+: [p. 78] voulez pas, surtout, braver le passé de la France, qui
 vous engage, et le jugement de la postérité, qui vous
 attend.
 
@@ -1946,7 +1946,7 @@ la fraternité
 Cette intervention de poète, chantre d'épopées qui
 furent, rêveur d'idylles qui ne seront pas, émut les
 Alsaciens; ils interrompirent aux noms de Mayence et
-de Coblentz, et l'un d'eux, Tachard, député du Haut-
+de Coblentz, et l'un d'eux, Tachard, député du [p. 79] Haut-
 
 Rhin, protesta dignement, qu'on n'avait que trop prononcé ces noms naguère, que
 ces deux noms nous ont perdus, c'est pour eux que nous
@@ -1986,7 +1986,7 @@ qui devrait parler à ma place, — car vous n'avez encore
 , entendu aucun député de l'Alsace, — le maire de Stras-
 
 : la carte au liséré vert SOUSSE
-bourg, le doyen de notre députation, à l'heure où Je VOUS SAP
+[p. 80] bourg, le doyen de notre députation, à l'heure où Je VOUS SAP
 parle, se meurt de douleur et de chagrin; son agonie est le ES
 plus éloquent des discours. Ce n'est pas seulement comme
 Alsacien, c'est comme Français que je souffre; je viens #4
@@ -2021,7 +2021,7 @@ Les représentants de l'Alsace et de la Lorraine ont
 déposé, avant toute négociation de paix, sur le bureau de
 . l'Assemblée Nationale, une déclaration affirmant de la
 
-manière la plus formelle, au nom de ces deux provinces,
+[p. 81] manière la plus formelle, au nom de ces deux provinces,
 me leur volonté et leur droit de rester françaises.
 DRE ri: 2 »... « Livrés, au mépris de toute justice et par un odieux abus
 .__ de la force, à la domination de l'étranger, nous avons un
@@ -2058,7 +2058,7 @@ spéciale de délimitation était nommée pour fixer la
 
 la carte au liséré vert
 
-frontière nouvelle. (1) La commission commença ses
+[p. 82] frontière nouvelle. (1) La commission commença ses
 travaux à Bruxelles, les continua à Francfort, et les
 acheva, jalons en mains, par les monts et par les
 plaines. IL faut suivre un instant ces hommes, leurs
@@ -2096,7 +2096,7 @@ nous nous sommes souvent reporté au cours de ce chapitre.
 
 Zbid!,
 
-i. 4 M. Thiers avait bien obtenu, en modification au
+i. 4 M. [p. 83] Thiers avait bien obtenu, en modification au
 tracé primitif et général, de conserver Belfort, « la ville
 —. et les fortifications de Belfort dit l'article 1° des
 : préliminaires du 26 février, avec un rayon qui sera
@@ -2126,7 +2126,7 @@ rapport à l'Assemblée Nationale pour la ratification du
 ee. (1) Cf. Villefort, Recueil des traités, t. II, p. 93 sqq.
 
 la carte au liséré vert
-sur notre frontière du Luxembourg « une longueur de à
+[p. 84] sur notre frontière du Luxembourg « une longueur de à
 8 à 10 kilomètres, une superficie de 10.000 hectares et à
 une population de 7.000 Français ». C'était un peu plus
 qu'il ne paraissait: « la perte de terrains miniers d'une
@@ -2156,7 +2156,7 @@ principal Allemand de la commission de délimitation
 (2) Voir aux Annexes: premier alinéa de l'article 1 du traité
 définitif.
 
-pour des villages et des habitants qu'ils disputaient, à
+[p. 85] pour des villages et des habitants qu'ils disputaient, à
 . mais pour un sous-sol riche, plein d'avenir monnayable:
 de fait, l'exploitation du minerai de fer dans cette
 à région d'Aumetz et d'Hayange a considérablement augmenté depuis la guerre, avec toutes les conséquences
@@ -2183,7 +2183,7 @@ compensation de Belfort, il n'y avait plus une seule maison debout, pas une piè
 
 la carte au liséré vert
 
-occupée par les troupes pendant la journée de SaintPrivat, Sainte-Marie-aux-Chênes était encore un monceau de décombres; « de rares habitants, raconte le À
+[p. 86] occupée par les troupes pendant la journée de SaintPrivat, Sainte-Marie-aux-Chênes était encore un monceau de décombres; « de rares habitants, raconte le À
 colonel Laussedat, cherchaïent dans des ruines les débris de leurs mobiliers. Sur seuil, une brave femme
 me demande s'il était vrai que Sainte-Marie-aux-Chênes
 allait devenir prussienne. Je fus bien obligé de répondre
@@ -2208,7 +2208,7 @@ en tant que forêt à près d'un million de francs et contenant sur toute l'éte
 de fer. Or, la petite commune de Crusnes, voisine de
 ce bois, et d'où dépendait aussi du minerai, avait été
 
-oubliée surla carte-base, mais, indubitablement, de par
+[p. 87] oubliée surla carte-base, mais, indubitablement, de par
 sa situation, elle devait rester en territoire français.
 Pourtant, hameau d'Aumetz, aflirmait le commissaire
 allemand, elle doit suivre le sort d'Aumetz. Assertion
@@ -2240,7 +2240,7 @@ Moyeuvre restât en France: outre les sentiments des
 ; populations, les Wendel insistaient sur le péril qui,
 
 la carte au liséré vert
-pour une si faible distance de la frontière nouvelle,
+[p. 88] pour une si faible distance de la frontière nouvelle,
 menacerait cette industrie, — région riche hier, peutêtre ruinée demain, si la séparation lui fermait ses
 anciens débouchés et jetait ses produits sur le marché
 allemand déjà trop plein. Maïs le traité avait été signé
@@ -2264,7 +2264,7 @@ des deux lignes) les expéditions de la manufacture de
 glaces de Cirey, ainsi que divers produits agricoles,
 industriels, forestiers de la région; le trafic pouvait
 même, non seulement s'embrancher sur Paris-Strasbourg, mais se continuer tout droit, au-delà d'Avricourt, par-dessus la grande ligne, jusqu'au canal de la
-Marne au Rhin, qu'une autre petite ligne, celle d'Avricourt à Dieuze, rencontrait près de Moussey. Trafic
+Marne au Rhin, qu'une autre petite ligne, celle [p. 89] d'Avricourt à Dieuze, rencontrait près de Moussey. Trafic
 …—._ inverse, également: de denrées alimentaires, et surtout
 de matières premières pour l'industrie, qui, la houille
 3 exceptée, venaient de France. Or, le tracé de la velle frontière faisait allemand tout un tronçon du
@@ -2292,7 +2292,7 @@ territoire était sur le versant oriental de la chaïne, fut,
 comme alsacien et annexé avec le Bas-Rhin, quoiqu'il fit
 
 la carte au liséré vert
-partie administrativement du département des Vosges.
+[p. 90] partie administrativement du département des Vosges.
 Donc, pour cette même raison, on aurait dû diviser le
 canton et laisser à la France ce qui lui en revenait géographiquement, sur le versant occidental de la montagne.
 Telle était la situation des deux villages de Raonsur-Plaine et de Raon-les-Leau; ce dernier même semblait, d'après le texte des préliminaires, devoir rester
@@ -2318,7 +2318,7 @@ que le sort d'Igney, de Raon-les-Leau, de Raon-surPlaine, les dernières localit
 .… Le grand Gœæthe avait dit, dans les champs de
 Valmy, qu'en ce jour, en ce lieu, commençait une ère
 
-… nouvelle pour l'histoire du monde. Parole vaine. Quatre-
+… [p. 91] nouvelle pour l'histoire du monde. Parole vaine. Quatre-
 
 - vingts ans plus tard, l'ère ancienne n'était pas close.
 Les monarchies germaniques n'avaient jamais pardonné
@@ -2349,7 +2349,7 @@ reprit peu à peu sa vie normale, elle persévéra dans
 son être d'avant la guerre. Les Français restaient
 
 . la carte au liséré vert FRET
-Français. Sans doute, les soldats ennemis occupaient
+[p. 96] Français. Sans doute, les soldats ennemis occupaient
 encore le territoire. Mais temporairement, jusqu'à ce que à
 les milliards fussent payés, et non comme une armée installée en maîtresse définitive. Le régime politique avait
 changé de nom; mais on restait toujours entre soi, le fond.
@@ -2380,7 +2380,7 @@ immédiatement: devenir Allemands ou rester Français,
 ù et, du même coup, rester au pays, ou le quitter: car,
 entre la nationalité et le domicile, il y avait, de par le
 
-traité, un lien absolu. L'article 2 du traité définitif
+[p. 97] traité, un lien absolu. L'article 2 du traité définitif
 disait que « les sujets français originaires des terri-
 - toires cédés, domiciliés actuellement sur ce territoire,
 qui entendront conserver la nationalité française »
@@ -2409,7 +2409,7 @@ originaires, les originaires domiciliés, comme il est dit
 de partir, s'ils voulaient rester Français, mais encore
 
 la carte au liséré vert
-les non-originaires, c'est-à-dire les Français natifs
+[p. 98] les non-originaires, c'est-à-dire les Français natifs
 d'autres départements, et domiciliés dans ceux d'Alsace et de Lorraine. Non seulement les majeurs, mais
 les mineurs aussi, et immédiatement, malgré les efforts
 des plénipotentiaires français qui avaient demandé
@@ -2438,7 +2438,7 @@ originaires, dont il a été question tout à l'heure, restèrent Français de p
 lPadministration allemande, ils devaient émigrer pour ne point
 devenir Allemands.
 
-la guerre, tandis que, si l'on partait... Et puis, où était
+[p. 99] la guerre, tandis que, si l'on partait... Et puis, où était
 le devoir, le devoir envers la France? Laisserait-on
 la place vide, à la plus grande commodité du flot de
 - remplaçants qu'enverrait la Germanie? Mais, rester.
@@ -2473,7 +2473,7 @@ lesquels quelquechose arrive de semblable. — Toul, le 22 janvier
 Lorr.,
 
 la carte au liséré vert
-dans l'esprit et dans le cœur duquel ne s'agitât à la fois
+[p. 100] dans l'esprit et dans le cœur duquel ne s'agitât à la fois
 une question de conscience, — et une question d'avenir
 personnel: pour tous délicate à résoudre, féconde
 en discussions avec soi-même et pleine d'imprévus;
@@ -2506,7 +2506,7 @@ l'Etat n'ont jamais eu à en souffrir, et la province, administrée
 en grande partie par ses concitoyens, gardait ainsi une sorte à
 d'autonomie. »
 
-qois appartenaient la commission d'initiative parle-
+[p. 101] qois appartenaient la commission d'initiative parle-
 - mentaire convint que cette proposition « provoquait;
 Le _tout d'abord la sympathie mais demanda qu'on ne
 à la prit point en considération: adoptée, elle entrainerait
@@ -2537,7 +2537,7 @@ espérer, s'ils rentraient en France, en des appuis bienveillants; mais la concu
 4 … Recueil des traités, t. IL, p. 382-3)
 
 la carte au liséré vert
-Les plus importants d'entre eux, (1) les magistrats,
+[p. 102] Les plus importants d'entre eux, (1) les magistrats,
 pouvaient être particulièrement intéressants pour le
 vainqueur: à cause du sens qu'on aurait donné à leur
 conversion, de l'éclat de leur dignité, de leur situation
@@ -2572,7 +2572,7 @@ des magistrats des ressorts de Metz et de Colmar non replacés et;
 non admis à la retraite continuera à leur être servi pendant
 l'année 1872. » (Villefort, Recueil des traités, t. 1, p. 334)?
 
-période de réorganisation lente et de transition favorable à l'accoutumance, quand on savait qu'il avait
+[p. 103] période de réorganisation lente et de transition favorable à l'accoutumance, quand on savait qu'il avait
 prétendu faire rendre la justice « au nom des hautes
 puissances allemandes dès l'occupation; ni douter de
 son mépris du passé, quand on avait entendu le procureur Popp, inaugurant le tribunal de Strasbourg, célébrer pompeusement la défaite de la « nation avide de
@@ -2598,7 +2598,7 @@ se dispersèrent, certaines cherchant un point de ralliement de l'autre côté d
 (1) A. de Rappolstein, A/s.-Lorr.,
 
 la carte au liséré vert
-Faculté de médecine, pourtant composée en grande
+[p. 104] Faculté de médecine, pourtant composée en grande
 partie d'indigènes, émigra vers « École Préparatoire » de Nancy, qui, grâce à cet apport alsacien
 Ritter,
 Bernheim, agrégés), fut aussitôt promue Faculté; tandis
@@ -2623,7 +2623,7 @@ l'Alsace, ses membres seraient-ils encore plus désemparés que d'autres: les pr
 a (x) Schutzenberger, Rapp. sur les trav.,
 1900, Chronique,
 
-théologie protestante, tous luthériens, sauf un, ne
+[p. 105] théologie protestante, tous luthériens, sauf un, ne
 4 pouvaient guère songer à se replacer en France, où il
 - n'y avait qu'une Faculté sœur, ou demi-sœur, la Faculté,
 .. réformée, de Montauban; et ce n'est qu'en 1877 que devait
@@ -2655,7 +2655,7 @@ ce n'est pas seulement parce que la confirmation par l'Etat leur
 … conférait une sorte d'assimilation avec leurs collègues du lycée,
 mais encore à cause du rôle considérable qu'il jouait, à côté
 du lycée, dans l'éducation de la jeune bourgeoisié strasbourla carte au liséré vert
-ville, la foule de tous ceux qui sont plus liés au sol,
+[p. 106] ville, la foule de tous ceux qui sont plus liés au sol,
 qui vivent davantage — appoint souvent indispensable
 au traitement — dans la maïson et de la terre paternelles. Devinez-vous l'état d'âme de cet instituteur
 des environs de Phalsbourg, attaché à son canton par
@@ -2679,7 +2679,7 @@ instituteurs, qui ne « servent » pas seulement de leur
 personne, — gêne intime et limitée, — mais qui, audelà d'elle, engagent l'avenir, il leur faudrait enseigner
 l'histoire allemande, et à l'allemande: méthode patriotique, ardemment, presque exclusivement, qui ne se
 préoccupe guère de faire à l'usage des écoles primaires de la science impartiale et sereine: l'Allemagne,
-« bienfaisante à tous, à personne redoutable Charlemagne, empereur allemand, rien qu'allemand; (1) l'AIsace insidieusement ravie par Louis XIII et Louis XIV,
+« bienfaisante à tous, à personne redoutable [p. 107] Charlemagne, empereur allemand, rien qu'allemand; (1) l'AIsace insidieusement ravie par Louis XIII et Louis XIV,
 
 . mais Frédéric II proclamé grand roi pour avoir pris la
 Silésie; (2) l'Allemagne touchant, au nord, la Baltique
@@ -2720,7 +2720,7 @@ nous plaçons dans ce chapitre; ce n'est pourtant pas un anachronisme que de le 
 
 apparentés de très près aux Lorrains orientaux; leur stature imla carte au liséré vert SÉPARER
 
-à enseigner que l'annexion récente de l''Alsace-Lorraine
+[p. 108] à enseigner que l'annexion récente de l''Alsace-Lorraine
 ne fut pas, pour les Allemands, une conquête (Zroberung), mais une reprise (Zurückeroberung)... Dans.
 cette atmosphère étrangère, des fonctionnaires français
 pourraient-ils vivre? A le tenter même, beaucoup en
@@ -2750,7 +2750,7 @@ publié par le Courrier du Bas-Rhin (janvier 1873): Prussiens:
 
 (2) Citée dans le Journal d'Alsace, 11 décembre 1873.
 
-Lorrains qui auraient accepté des fonctions publiques] se
+[p. 109] Lorrains qui auraient accepté des fonctions publiques] se
 trouveraient, a empêché un grand nombre d'Alsaciens et
 de Lorrains, anciens fonctionnaires français, de prendre du
 service dans l'administration allemande. Une pareille conduite n'était possible que pour ceux qui étaient animés
@@ -2795,7 +2795,7 @@ presque pas de communautés israélites (celies du Midi
 
 la carte au liséré vert
 
-étaient d'un rite différent). Mais d'autres raisons plus
+[p. 110] étaient d'un rite différent). Mais d'autres raisons plus
 hautes les retenaient aussi, et ils se trouveraient parfois,
 en restant, dans des situations si pénibles que l'émigration ne l'eût pas été davantage: leurs sentiments n'étaient
 pas douteux, et il ne leur convenait pas de les cacher.
@@ -2823,7 +2823,7 @@ règlement de la question. Par cette lettre, du 26 juillet
 cembre 1871 et en attendant les arrangements définitifs prévus
 par l'article 6 du traité de Francfort, les évêques établis dans les
 
-pour le septembre la fête du couronnement de NotreDame-de-Sion, invitant les fidèles à venir prier pour
+[p. 111] pour le septembre la fête du couronnement de NotreDame-de-Sion, invitant les fidèles à venir prier pour
 que la patrie « méritât de voir bientôt se lever sur elle
 des jours meilleurs rappelant la « guerre formidable
 qui a désolé notre chère Lorraine et la paix désastreuse
@@ -2851,7 +2851,7 @@ leurs soins
 III
 
 la carte au liséré pert VOTES
-hésiter: on serait sans doute, en restant, à la merci
+[p. 112] hésiter: on serait sans doute, en restant, à la merci
 du pouvoir nouveau, d'un pouvoir dont l'hostilité poli
 tique s'aggraverait peut-être d'hostilité religieuse, d'un
 : gouvernement qui aurait la main lourde le jour où
@@ -2884,7 +2884,7 @@ français morts pendant le siège de Metz.
 Mgr. Dupont des Loges au feld-maréchal de Manteuffel, quand il
 refusa la croix de la Couronne de Fer (16 décembre 1876)..
 
-parce que succédait pour eux, à l'inconvénient d'avoir
+[p. 113] parce que succédait pour eux, à l'inconvénient d'avoir
 
 … été minorité dans l'Empire français, l'avantage d'être,
 nu: dans l'Empire allemand, de la religion de l'Etat, la
@@ -2928,7 +2928,7 @@ autres, au contraire, empêcher l'invasion des pasteurs
 CCG Fischbach, Siège de Stre,
 
 la carte au liséré vert
-d'outre-Rhin qui ne manqueraïient pas de venir, officiants
+[p. 114] d'outre-Rhin qui ne manqueraïient pas de venir, officiants
 à la suite, sanctifier le résultat de cette guerre tant
 évangélique. Lorsque, quelques semaines après l'entrée
 des Allemands, inaugurant à Strasbourg une série
@@ -2956,7 +2956,7 @@ retour en arrière, très loin. Le grand-rabbin de Metz,
 16 janvier 1872. Cité par H. Dartigue, Aug. Sabatier à Str.
 novembre 1891.
 
-le grand-rabbin de Colmar, s'en allèrent; celui-ci, dans
+[p. 115] le grand-rabbin de Colmar, s'en allèrent; celui-ci, dans
 un dernier sermon, avant de quitter son temple,
 exprima des sentiments qu'il savait être ceux de tous
 les autres. Il se justifia « de ne pas rester au milieu de
@@ -2986,7 +2986,7 @@ conquis? Le gouvernement français réussit à faire recon-
 à naître cette propriété par les plénipotentiaires allemands;
 
 la carte au liséré vert
-aussi, lorsqu'en conséquence de la loi du 14 juillet 1871;
+[p. 116] aussi, lorsqu'en conséquence de la loi du 14 juillet 1871;
 sur la nouvelle organisation judiciaire de l'Alsace- et
 Lorraine il fut supprimé, ces titulaires eurent-ils droit à
 une indemnité compensatrice; l'indemnité serait même
@@ -3019,7 +3019,7 @@ France 2... Sur 276 notaires, 172 seulement restèrent en
 
 .
 
-fonctions. Oui, quelle vie nouvelle, si l'on partait?
+[p. 117] fonctions. Oui, quelle vie nouvelle, si l'on partait?
 É Voyez les avoués de Metz. La loi du 25 mars 1872 les
 tee autorisa bien à venir s'établir près la Cour d'Appel de
 Nancy. Mais, dès 1869, les avoués de Nancy, dont la
@@ -3050,7 +3050,7 @@ D. presque tous les « commissionnés même natifs du à
 M. Assemblée Nationale, 23 mai 1874, dans: A. Villefort, Recueil
 
 la carte au liséré vert
-pays, rentrant en France, (1) — les sous-ordres, désemparés, petits propriétaires d'un bout de champ au voisinage de leur barrière ou de leur lampisterie, matriculés
+[p. 118] pays, rentrant en France, (1) — les sous-ordres, désemparés, petits propriétaires d'un bout de champ au voisinage de leur barrière ou de leur lampisterie, matriculés
 désormais dans une administration étrangère, d'État,
 quasi-militaire, et qui serait sous l'autorité directe du
 chancelier de l'Empire. (2)
@@ -3080,7 +3080,7 @@ partie du réseau, il n'en resta que 300 en Alsace-Lorraine.:
 
 (2) Décret du 11 décembre 1851. Cf. Emm. Fochier, Exploit. Chem.
 
-de la houiïlle, du coton et de toutes les autres matières
+[p. 119] de la houiïlle, du coton et de toutes les autres matières
 nécessaires à la fabrication n'avaient pas laissé
 chômer leurs ateliers; maïs, faute de prompts débouchés, la production s'arrêterait fatalement; la crise était
 imminente. (1) Dès le 8 mars 1871 — entre les prélimipaires et le traité définitif — une « Commission pour
@@ -3107,7 +3107,7 @@ suisse pour entrer en France, avait décidé que l'AlsaceLorraine, étant, depui
 provenant de l'étranger. Cet incident ayant excité
 Cf. Lantz (L.), Notice hist. et stat., p. 13, sqq.
 
-la carte au liséré vert; A
+la carte au liséré vert; [p. 120] A
 encore l'ardeur des industriels menacés, ils avaient fini
 par obtenir du gouvernement français, d'abord, la levée:
 de l'interdit prononcé par le directeur des douanes de
@@ -3135,7 +3135,7 @@ fallait s'en préoccuper. On a vu déjà, dans les discussions relatives à la d
 et Cirey faire valoir des considérations économiques en;
 Cf. G. Bergmann, Rapport, p. 10-11. Voir aux Annexes.
 
-…. faveur de leur maintien sur territoire français. Du jour
+…. [p. 121] faveur de leur maintien sur territoire français. Du jour
 au lendemain, les forges et fonderies, les fabriques de
 glaces et de cristaux lorraines, les manufactures alsa-
 : ciennes de laine et de coton, qui avaient occupé un des
@@ -3165,7 +3165,7 @@ Me métallurgiques, ces diverses ambitions ne lui étaient
 il est vrai, des années et des succès, dans le dessein de
 
 la carte au liséré vert
-fabriquer elle-même et les tissus sur lesquels elle
+[p. 122] fabriquer elle-même et les tissus sur lesquels elle
 opérait et les machines et couleurs dont elle avait
 besoin: son début, c'était la peinture des toiles qui lui
 étaient confiées du dehors, et telle était encore une des
@@ -3198,7 +3198,7 @@ Claude (des Vosges), Rapport à l'Assemblée Nationale,
 
 É décembre 1872. (Villefort, Recueil des traités, t. NV., p. 101 sqq.)
 
-les hommes d'Alsace et de Lorraine, mais bouleversait
+[p. 123] les hommes d'Alsace et de Lorraine, mais bouleversait
 à encore, pour longtemps, — chez certains, pour toujours, — leurs existences personnelles. Lutte tragique.
 L'intérêt. Le devoir. Et l'intérêt qui sait prendre les
 formes d'un devoir: sauvegarder l'avenir des siens, ne
@@ -3231,7 +3231,7 @@ connaître, comme le moi au contact du non-moi
 
 la carte au liséré vert ENT
 
-on allait à la direction d'arrondissement faire sa déclaration d'option, pour soi, pour ses enfants, et l'on prenait
+[p. 124] on allait à la direction d'arrondissement faire sa déclaration d'option, pour soi, pour ses enfants, et l'on prenait
 ses dispositions de départ. Le 30 septembre était le terme #8
 du délai: à partir du r°" octobre 1872 seraient considérés
 comme Allemands tous ceux qui, même ayant opté, ne
@@ -3262,7 +3262,7 @@ Nationale, le 15 septembre 1871, sur la proposition de Keller, avait
 ; promis 100.000 hectares de terres aux Alsaciens-Lorrains qui viendraient se fixer en Algérie comme colons. Dès la fin de 1872, il à
 en était arrivé 2.500.
 
-Le 1° octobre 1872, près de 60.000 personnes étaient
+[p. 125] Le 1° octobre 1872, près de 60.000 personnes étaient
 parties. (1) Beaucoup ne revirent jamais la fumée du toit
 k. natal. Beaucoup, voulant un jour faire une rapide
 ê visite aux « vieux se heurtèrent à une frontière
@@ -3285,7 +3285,7 @@ maintenir, comme eût dit le Taciturne.
 4 à 160.000 environ, dont 100.000 furent annulées pour navoir pas
 3 été suivies de départ effectif. (Le mouvement d'émigration se conES: tinua pendant longtemps: on compte qwenviron 35.000 personnes
 
-; La Prusse avait mené la conquête; elle dirigea l'ork ganisation du pays conquis. Souverains d'un « Etat
+; [p. 129] La Prusse avait mené la conquête; elle dirigea l'ork ganisation du pays conquis. Souverains d'un « Etat
 3 allemand fondé hors des frontières d'Allemagne (1)
 È c'est — non moins que par la guerre et la politique —
 par leur sens administratif, leur méthode rigoureuse et
@@ -3306,7 +3306,7 @@ immédiatement. Aussi les ordonnances royales qui,
 Prusse, » disait le roi Frédéric-Guillaume I". (Zd., ibid., p. 3)
 
 la carte au liséré vert
-gouvernement général d'Alsace, firent-elles du gouverneur, comte de Bismarck-Bohlen, le chef de toute
+[p. 130] gouvernement général d'Alsace, firent-elles du gouverneur, comte de Bismarck-Bohlen, le chef de toute
 ladministration, en lui adjoiïgnant un commissaire civil
 muni de tous les pouvoirs que la loi française conférait aux ministres. Le gouverneur se considérait ainsi
 comme le nouveau souverain, au nom de l'Allemagne,
@@ -3336,7 +3336,7 @@ Mur.
 Gerber, Cond.
 (3) Depuis: Basse-Alsace et Haute-Alsace.
 
-préfets et de sous-prélets allemands, réglementation
+[p. 131] préfets et de sous-prélets allemands, réglementation
 des fournitures à livrer par les pays occupés pour l'en-;
 tretien de l'armée occupante, perception d'un impôt
 unique remplaçant les contributions directes et indirectes: ces mesures pouvaient du moins passer pour
@@ -3362,7 +3362,7 @@ doute d'avoir, en 1866, après Sadowa, triomphe préparatoire d'autres triomphes
 « dont la paternelle prévoyance, en répandant avec
 tant de zèle l'enseignement populaire, a jeté les germes
 
-dont on récolte aujourd'hui les fruits ». (1) Et à son tour,
+[p. 132] dont on récolte aujourd'hui les fruits ». (1) Et à son tour,
 d'une main impatiente, il semait la même graine.;
 La proclamation du gouverneur général, au mois
 d'août 1870, avait pu rassurer:
@@ -3388,7 +3388,7 @@ les protestataires — ne voudront être que « des vaincus,
 entièrement étrangers à la confection et à l'application
 (x) Cité par A. de Rappolstein, A!s.-Lorr.,
 
-des lois qu'il plaît au vainqueur de nous imposer (1) -
+[p. 133] des lois qu'il plaît au vainqueur de nous imposer (1) -
 et ils feront passer avant toute autre considération leur
 . volonté de protester contre le droit violé: protestation
 de dignité, et d'espoir aussi, car, à force de se répéter,
@@ -3418,7 +3418,7 @@ inspirés par l'esprit d'autonomie, ou du moins cherchant
 È 6) Le 24 mars à Colmar, le 16 avril à Strasbourg.
 
 la carte au liséré vert
-reprendre ensuite — ce fut le cas de plus d'un — par
+[p. 134] reprendre ensuite — ce fut le cas de plus d'un — par
 . l'esprit de protestation. On convint de la nécessité de
 présenter des vœux à Berlin: que le sort des deux
 provinces ne soit pas divisé, qu'aucune parcelle de ieur
@@ -3445,7 +3445,7 @@ publique en Alsace-Lorraine. L'Alsace-Lorraine est
 désormais une sorte de propriété indivise de l'Empire
 (x) Exposé des motifs de la loi du 9 juin 1871: cité par A. de
 
-allemand représenté par l'empereur — la « Terre
+[p. 135] allemand représenté par l'empereur — la « Terre
 d'Empire comme on l'appellera: Reichsland, — un
 souvenir de sa fondation et comme une garantie de sa
 durée. Mais, pour être impériale, et non prussienne
@@ -3473,7 +3473,7 @@ au Conseil fédéral — où elle n'avait pas de représen3: ‘(n Cf. Ph. Gerbe
 
 la carte au liséré pert. Es
 
-tant — et à l'empereur: la Terre d'Empire ne sera pas
+[p. 136] tant — et à l'empereur: la Terre d'Empire ne sera pas
 
 un État, mais un pays sujet de l'Empire tout entier:
 
@@ -3507,7 +3507,7 @@ cité par A. Laugel, Acen. intell.,
 (3) On a vu plus haut que l'organisation en préfectures et souspréfectures (départements et arrondissements) avait été maintenue
 par le gouverneur général; elle le fut aussi par la loi du 30 décembre, et subsiste toujours.
 
-la réunion; loi du 10 avril 1834 et décret du 15 mars
+[p. 137] la réunion; loi du 10 avril 1834 et décret du 15 mars
 1852 laissant les associations libres jusqu'à vingt mem-
 - bres, les soumettant à partir du vingt et unième à la
 ; nécessité d'une autorisation administrative qui peut
@@ -3543,7 +3543,7 @@ publications et les réunions qu'elle juge de nature à exciter ou à
 ‘ie entretenir le désordre. »
 
 à la carte au liséré vert
-pouvoirs qui, en France, n'auraient pu être dévolus
+[p. 138] pouvoirs qui, en France, n'auraient pu être dévolus
 que par une loi spéciale, pour un temps et pour un lieu
 déterminés, et à une autorité différente de celle qui les
 déléguait. Il y avait même, dans le texte du Paragraphe
@@ -3577,7 +3577,7 @@ Alsaciens-Lorrains sans délai, dès « la classe 1891
 
 Const.
 
-l'obligation du service militaire allemand a chassé du
+[p. 139] l'obligation du service militaire allemand a chassé du
 pays des milliers de jeunes gens qui ont pris le chemin
 de la France, quitté leur famille, peut-être pour toujours, couru des risques de séquestre et d'amende,
 plutôt que de s'y soumettre. (1) Le président supérieur
@@ -3609,7 +3609,7 @@ force (on se rappelle, parmi ce petit groupe, les noms du
 même sort en 1866).
 
 la carte au liséré vert.
-naux, tous avec des attributions très étendues — que
+[p. 140] naux, tous avec des attributions très étendues — que
 chaque jour des incidents nouveaux irritent les esprits.
 Pour avoir fondé une association que l'autorité soupçonnaïit de détourner les enfants de l'école et de voural de l'évêché de Strasbourg, avait dû choisir dans
 les vingt-quatre heures entre l'expulsion et la forteresse (mars 1873). Lichtenberger avait reçu l'ordre de
@@ -3634,7 +3634,7 @@ recevoir, mais non de donner une empreinte or, cire était
 devenu pâte molle pour le rédacteur, et pâté gras — eine felte
 Pastete — pour le traducteur de l'officieux Courrier du Bas-Rhin.
 
-naiïire chargé de l'administration municipale; puis, le
+[p. 141] naiïire chargé de l'administration municipale; puis, le
 conseil municipal ayant protesté contre cette nomination, le préfet avait suspendu le conseil qui sera
 dissous quelques mois plus tard et rétabli seulement en
 1886 —). Et lorsque l'administration s'était décidée, en
@@ -3677,7 +3677,7 @@ nationale. Ce qui a fait la popularité de l'armée française chez
 
 la carte au liséré vert
 
-tion (1830, 1848) pour aboutir, au moment précis où la
+[p. 142] tion (1830, 1848) pour aboutir, au moment précis où la
 mère-patrie devenait République, à la dépendance la
 plus étroite vis-à-vis d'une administration étrangère, la
 plus rude qui fût, — et qui n'avait rien fait, depuis trois
@@ -3712,7 +3712,7 @@ juin 1909.
 
 rapporte ce mot d'une vieille femme juive qui, la veille de l'élec- À
 
-Les-quinze députés protestataires (1) s'entendirent pour
+[p. 143] Les-quinze députés protestataires (1) s'entendirent pour
 déposer la proposition suivante, que l'un d'eux, Édouard
 Teutsch, député de Saverne, serait chargé de développer:
 
@@ -3756,7 +3756,7 @@ de Strasbourg (Schlestadt), abbé Philippi (Molsheim), Hartmann
 (Ribeauvillé), Mgr. Dupont des Loges, évêque de Metz (Metz),
 
 la carte au liséré vert nee
-rien de pareil ne peut être opposé à l'Alsace-Lorraine. C'est
+[p. 144] rien de pareil ne peut être opposé à l'Alsace-Lorraine. C'est
 À à la fin du dix-neuvième siècle, d'un siècle de lumière et de
 progrès, que l'Allemagne nous conquiert; et le peuple
 qu'elle réduit en esclavage, — car l'annexion faite sans notre
@@ -3797,7 +3797,7 @@ sans droit et sans volonté, dont on transmet la propriété. »
 enseignements de la morale et de la justice rien, abso- À
 iument rien, qui puisse faire pardonner notre annexion
 
-votre empire; et notre raison se trouve en cela d'accord
+[p. 145] votre empire; et notre raison se trouve en cela d'accord
 avec notre cœur. Notre cœur, en effet, se sent irrésistiblement attiré vers notre patrie française. Deux siècles de
 vie et de pensée en commun créent, entre les membres
 d'une même famille, un lien sacré, qu'aucun argument et
@@ -3834,7 +3834,7 @@ que les fidèles, sur son passage, détournaient la tête pour ne pas
 recevoir sa bénédiction. »
 
 la carte au liséré vert
-à Francfort protesta le lendemain contre le tumulte et les
+[p. 146] à Francfort protesta le lendemain contre le tumulte et les
 rires ironiques qui avaient accompagné la protestation. (1) Après la séance, Teutsch et sept de ses col-.
 lègues, Mgr. Dupont des Loges, Abel, Germain, Haeffely,;
 
@@ -3865,7 +3865,7 @@ Plus importantes furent les lois de 1879. Malgré quelques
 
 à DEPUIS …
 
-succès remportés aux élections de 1877, les autonomistes
+[p. 147] succès remportés aux élections de 1877, les autonomistes
 n'étaient pas sûrs du lendemain: d'une part, des:
 5 démarches inconsidérées à Berlin avaïent jeté la suspiE cion sur certains d'entre eux, et les autres cherchaïent
 à se dégager d'un voisinage compromettant; d'autre;
@@ -3893,7 +3893,7 @@ l'empereur (avec le contreseing du statthalter), sans
 responsabilité devant la Délégation, responsables en
 
 la carte au liséré vert
-fait devant l'empereur seul. En même temps la Délégation était modifiée sur deux points. Déjà, depuis 1877,
+[p. 148] fait devant l'empereur seul. En même temps la Délégation était modifiée sur deux points. Déjà, depuis 1877,
 sa voix n'était plus seulement consultative: quoique
 les lois particulières à l'Alsace-Lorraine pussent toujours être édictées par le Reïichstag, la Délégation, sauf
 cette menace d'intrusion, (1) suppléait le Parlement de
@@ -3923,7 +3923,7 @@ exceptions, par le Landesausschuss, mais le Reichstag reste un
 (2) Depuis 1882, les séances de la Délégation sont publiques et
 la langue allemande obligatoire dans les débats.
 
-le gouvernement faisait des concessions à l'esprit d'autonomie, — il ne concédait pas l'autonomie. Et c'est cette
+[p. 149] le gouvernement faisait des concessions à l'esprit d'autonomie, — il ne concédait pas l'autonomie. Et c'est cette
 Constitution qui a continué à régir la Terre d'Empire.
 Le statthalter nommé fut le feld-maréchal de Manteuffel. Dans sa carrière déjà longue, il avait été à la
 fois soldat et diplomate, même au cours des événements de 1870-1871: après avoir combattu dans le
@@ -3947,7 +3947,7 @@ les Allemands qui lui reprochaient sa modération et les
 Alsaciens-Lorrains qui la lui rendaient difficile, il per-
 
 : la carte au liséré vert
-dait patience, et sévissait. Jacques Kablé, le député de
+[p. 150] dait patience, et sévissait. Jacques Kablé, le député de
 Strasbourg, était représentant d'une Compagnie d'assurances françaises; le statthalter accusait d'autres agents
 de ces Compagnies de s'occuper comme lui de politique, et de la même politique; il expulsa ces Compagaies du territoire alsacien-lorrain, malgré l'article
 du traité de Francfort, qui comprenait dans la règle du
@@ -3972,7 +3972,7 @@ supprimés ont-ils violé ces lois plus que les autres journaux?...
 Je vous le demande, Messieurs, peut-on supprimer des journaux
 Ô en vertu d'une expression aussi vague ou d'une idée aussi peu
 
-5708 « n. de haute trahison, qu'au bout de quatorze mois la Cour
+5708 « n. [p. 151] de haute trahison, qu'au bout de quatorze mois la Cour
 “suprême de Leipzig devait déclarer injustifiée.…. Et les
 …._ électeurs continuaient d'envoyer au Reichstag les candidats de la protestation.;
 Le Manteuffel mourut en 1885. (1) Le modérateur disparu,
@@ -3999,7 +3999,7 @@ ne laissaient pas de doute aux Alsaciens-Lorrains sur
 offert à la Délégation, avait dit que le vote du septennat militaire
 serait la seule garantie de la paix. Cf. J. Heimweh, Quest. d'Als.,
 
-la carte au liséré vert -
+la carte au liséré vert [p. 152] -
 quinze candidats protestataires élus, quand même, (1)
 expulsé, le 31 mars; (2) contre Lalance, de Mulhouse,
 un arrêté d'expulsion aussi, mais qui fut suspendu, (3)
@@ -4043,7 +4043,7 @@ langues est nécessaire dans un pays-frontière — tandis que le
 français ne devait être considéré comme « supprimé » que dans
 les écoles primaires.
 
-une mesure administrative draconienne qui le contraignait à partir; (1) l'arrestation brutale, sur territoire
+[p. 153] une mesure administrative draconienne qui le contraignait à partir; (1) l'arrestation brutale, sur territoire
 annexé, de Schnaebelé, commissaire spécial de la gare
 française de Pagny-sur-Moselle, par son collègue allemand de Novéant qui l'avait convoqué pour affaires
 de service (20 avril 1887) et l'émotion que l'incident
@@ -4068,7 +4068,7 @@ mesure rapportée aussitôt après qu'il eut donné sa démission
 (2) « … Ces faits regrettables... sont une conséquence de nos
 À institutions dit la note remise, le 7 octobre 1887, par Je gouvernement allemand au gouvernement français. Cf. E. Lavisse, Quest.
 
-la carte au liséré vert -
+la carte au liséré vert [p. 154] -
 Boulanger en France — et en Alsace; puis, ce régime
 vexatoire et, pour beaucoup, terriblement cruel des passe-+ à
 ports, qui constituait encore une violation de l'article
@@ -4100,7 +4100,7 @@ Onze protestataires élus (quinze sièges à pourvoir).
 
 DEPUIS
 
-tager la Terre d'Empire entre la Prusse, la Bavière et
+[p. 155] tager la Terre d'Empire entre la Prusse, la Bavière et
 Due Bade. (1) Peut-être le chancelier, en exigeant du stattFe halter « tant de mesures vexatoires avait-il eu quelque
 arrière-pensée: « pousser les Alsaciens-Lorrains au
 désespoir et à l'insurrection, afin de pouvoir déclarer
@@ -4141,7 +4141,7 @@ Pétri parce que, « si Pétri est élu, Appell sera grâcié ». Pétri ne
 4 de 1893 donnèrent, sur 237.000 suffrages exprimés, 73.000 voix aux
 
 candidats du gouvernement, 165.000 aux opposants (Alsaciensla carte au liséré vert:
-revenir les parents, les amis, les clients de France, rentrer un peu d'air libre... Ils comprenaient maintenant
+[p. 156] revenir les parents, les amis, les clients de France, rentrer un peu d'air libre... Ils comprenaient maintenant
 comment l'Allemagne les tenait, combien elle pouvait
 contre eux, contre leurs intérêts, contre leurs sentiments! Pourtant ils étaient un peuple, et qui avait des
 droits. Plus séparés de la France qu'ils n'auraient cru,
@@ -4170,7 +4170,7 @@ preuve en éclatât aux yeux. Enfin leur passé même
 était brisé: Nancy, et Stanislas, Lunéville, et Voltaire,
 Bar-le-Duc, et Ligier-Richier, ils avaient trop laissé
 
-d'histoire, de littérature et d'art de l'autre côté de la
+[p. 157] d'histoire, de littérature et d'art de l'autre côté de la
 frontière, leurs souvenirs n'appartenaient plus à eux
 seuls, et, ainsi divisée, cette source d'inspiration n'avait
 plus toute sa vertu. L'Alsace, au contraire, annexée
@@ -4200,7 +4200,7 @@ venue, d'outre-Rhin, prendre la direction des affaires du
 pays, occuper les places qu'avait refusées, au lendemain de la guerre, la fierté des Alsaciens; mais tous,:
 
 la carte au -hisené perte FES
-merveille pour faire de l'Alsace-Lorraine « un champ
+[p. 158] merveille pour faire de l'Alsace-Lorraine « un champ
 d'expériences où le pangermanisme s'entraîne à gouverner (1) laissaient, par là même, les indigènes indifférents ou hostiles. Certes, l'Alsace-Lorraine s'était
 pauvrie, de 1871 à 1895, par l'émigration, d'environ 200.000 à
 personnes, mais ce chiffre, considérable, ne représentait pourtant qu'un huitième environ de la population de … à
@@ -4231,7 +4231,7 @@ dans les pays non allemands.
 (4) L'examen des enseignes en Alsace-Lorraine ne manque pas
 d'amuser au passage: non seulement à cause de certaines bizarreries administratives, dont la plus célèbre est celle qui autorise
 
-É tion de Jean — et non Johann, — de René — et non
+É [p. 159] tion de Jean — et non Johann, — de René — et non
 Renatus, — sur le registre des naissances: le champ
 des revendications s'étendait à l'infini, puisque rien,
 des grandes ni des moindres choses, n'avait échappé
@@ -4264,7 +4264,7 @@ de chose déjà ancienne, que de se rajeunir à l'allemande confor-
 É mément aux règlements de police.
 
 la carte au liséré vert
-lions à affecter aux « chemins de fer d'Alsace-Lorraïine
+[p. 160] lions à affecter aux « chemins de fer d'Alsace-Lorraïine
 et de Guillaume-Luxembourg (1) Etait-ce bien pour
 eux que le Reichstag avait voulu participer aux frais:
 de construction de cette somptueuse Université de Strasbourg qui devait être, dans l'esprit de ses fondateurs,
@@ -4297,7 +4297,7 @@ Bismarck en 1874, « c'est dans l'intérêt de l'empire que nous avons
 conquis ce pays..., pour avoir un glacis que nous puissions défendre
 avant qu'ils [les Français] attaquent le Rhin. »
 
-d'elle pour elle-même, ou, mieux encore, qu'on la laissât
+[p. 161] d'elle pour elle-même, ou, mieux encore, qu'on la laissât
 s'occuper d'elle toute seule.
 
 Cette personnalité alsacienne s'est manifestée sous
@@ -4342,7 +4342,7 @@ Association d'anciens militaires.
 1902, Chronique,
 
 la carte au liséré vert ARRETE
-prix aux concours agricoles, je fais partie de la Société des
+[p. 162] prix aux concours agricoles, je fais partie de la Société des
 anciens soldats, j'ai toujours recommandé l'engrais ariifi- a
 ciel, je salue le gendarme, je ne manque jamais le banquet
 officiel à la fête de l'empereur, je travaille toujours pour le
@@ -4372,7 +4372,7 @@ rougeaud, lunettes, chapeau tyrolien, elle, longue, revêche, et... « fagotée 
 ; « Comment donc le maître d'hôtel a-t-il pu savoir que
 nous sommes Allemands?.….. » Puis, descente à Gé-
 
-É rardmer, promenade au bord du lac: un officier passe,
+É [p. 163] rardmer, promenade au bord du lac: un officier passe,
 
 4 en grand uniforme, un lieutenant, épaulette à gauche,
 
@@ -4420,7 +4420,7 @@ Vogesenbilder, par Hansi, deux albums in-4°, Ch. Bahy,
 éditeur, à Mulhouse.
 
 la carte au liséré pert
-veilles d'élections, sur les murs de nos anciennes à
+[p. 164] veilles d'élections, sur les murs de nos anciennes à
 villes frontières. Depuis quinze ans donc, les élections
 ne se font plus, comme on dit, sur la protestation; mais,
 plus d'une fois, entre les lignes des proclamations,
@@ -4450,7 +4450,7 @@ réconciliation; même quand il y un moment, par
 Freie Presse, 27 janvier 1907: trad. par Messag. d'Als.-Lorr.,
 (2) Journal de Colmar, cité par le Messager (même n°). À
 
-quelque combinaison de campagne électorale, une sorte
+[p. 165] quelque combinaison de campagne électorale, une sorte
 d'alliance avec le parti allemand d'opinion correspondante, la différenciation ne tarde pas à se faire.
 Lorsqu'en 1905 le prince de Læœwenstein ouvrit, à
 Strasbourg, le congrès catholique, il s'écria, enthousiaste et séducteur: «... Et si les Alsaciens viennent
@@ -4484,7 +4484,7 @@ va de Mulhouse et de Strasbourg le suivront dans cette voie et tront à la porte
 Zeitung, cité par Messag. d'A.-L. du 13 novembre 1909)
 
 la carte au liséré vert NENMEEES
-Quel est le résultat de ce long effort? quelles modifications ont été apportées à l'administration de l'Alsace …
+[p. 166] Quel est le résultat de ce long effort? quelles modifications ont été apportées à l'administration de l'Alsace …
 Lorraine et à la vie politique des Alsaciens-Lorrains?—
 Une loi nouvelle d'Empire a modifié heureusement les
 : conditions du droit de réunion et d'association (1907), À
@@ -4515,7 +4515,7 @@ jour, sur lesquelles sont inscrites certaines personnes soupçonnées
 de sympathies pour la France, et dont les noms seraient soumis
 - à l'autorité militaire en cas de conflit. à
 
-et le chiffre du traitement, on paraît « autonomiste
+[p. 167] et le chiffre du traitement, on paraît « autonomiste
 
 Malgré ces améliorations, de droit et de fait, les Alsaciens-Lorrains n'ont encore rien obtenu quant à l'essentiel de leurs revendications. La Délégation n'est toujours
 pas un Parlement. La Terre d'Empire n'a toujours pas
@@ -4544,7 +4544,7 @@ Pérection d'un monument de Guillaume il eût été préférable
 d'y renoncer. » (Gazette de Francfort, 17 août 1905)
 
 la carte au liséré vert:
-qu'une indemnité de 2 millions et demi; tandis que, -
+[p. 168] qu'une indemnité de 2 millions et demi; tandis que, -
 d'autre part, l'Empire, non seulement se refuse à payer
 l'impôt industriel pour les chemins de fer qu'il exploite
 dans les deux provinces, mais encore exige de la Délégation une subvention de 40.000 marks pour chaque
@@ -4572,7 +4572,7 @@ législature.
 
 THON DEPUIS
 
-à peine, un boutiquier dut changer sur son enseigne
+[p. 169] à peine, un boutiquier dut changer sur son enseigne
 Liquidation totale, qui est français, en Totale Liquidation, qui est allemand; comment, l'avant-veille de la
 récente inauguration du monument de Wissemboureg, le
 gouvernement exigea la suppression des quatre emblèmes sculptés aux angles du socle: le soleil qui
@@ -4601,7 +4601,7 @@ provinces de l'Est d'un vaste système de canaux, admirable pour l'époque. Auss
 H. Haug, Navig. intér.; Paul Léon, Port de Str.; Ph. Gerber, Condit.
 
 la carte au liséré vert
-de l'industrie alsacienne se faisant de plus en plus vers
+[p. 170] de l'industrie alsacienne se faisant de plus en plus vers
 le centre de la France, l'attention de Strasbourg s'étaitelle peu à peu détournée du Rhin. Mais, séparée de la
 France par l'annexion à l'Allemagne, la ville avait dû
 songer à se créer des débouchés nouveaux, et sa pensée
@@ -4627,7 +4627,7 @@ qu'on pouvait arriver sans canal latéral au résultat sou-
 
 .haïté, qu'une régularisation du Rhin supérieur permettrait de créer, avec une dépense beaucoup moindre,
 
-une voie ouverte presque toute l'année. Cette régularisation serait moins avantageuse pour l'Alsace-Lorraine
+[p. 171] une voie ouverte presque toute l'année. Cette régularisation serait moins avantageuse pour l'Alsace-Lorraine
 ; qu'un canal latéral, parce que celui-ci seul pouvait
 assurer d'une façon certaine la permanence du trafic,
 que le Rhin supérieur, malgré tous les dragages, ne
@@ -4656,7 +4656,7 @@ a étaient inacceptables, qu'elle ne s'était intéressée au
 rapidement réalisable, qu'elle s'en désintéressait maintenant, et qu'il fallait en revenir au canal latéral (1903). À
 
 la carte au liséré vert
-Une Société fut créée, sous les auspices des Chambres à
+[p. 172] Une Société fut créée, sous les auspices des Chambres à
 de Commerce de Strasbourg et de Metz, « pour l'amé- à
 lioration des voies navigables en Alsace-Lorraine ». On
 calcula qu'un canal qui ne serait qu'alsacien, c'est-à-dire
@@ -4687,7 +4687,7 @@ simplement sa réponse à l'invitation de la Délégation
 (novembre 1904), sous prétexte que Bade reprenait le
 (à) Lettres d'Alsace, dans: Journal des Débats, 30 juin 1904.
 
-projet de régularisation: que le sous-secrétaire d'État
+[p. 173] projet de régularisation: que le sous-secrétaire d'État
 aux travaux publics, Zorn de Bulach, refusa à la
 te Chambre de Commerce de s'occuper du projet du canal:
 que le statthalter opposa à une même démarche une
@@ -4718,7 +4718,7 @@ favorable. Mais ce n'est qu'à la suite de la mise en
 écoles primaires.
 
 la carte au liséré pert
-: arrêta des règlements scolaires où le français tint la
+: [p. 174] arrêta des règlements scolaires où le français tint la
 première place, sans toutefois que l'allemand y fat
 négligé. Et même lorsque les efforts des inspecteurs,
 devinrent plus pressants, sous le ministère Duruy, ils
@@ -4749,7 +4749,7 @@ savoir les deux langues, — la motion ne plut pas au
 gouvernement, et M. Kübler dut lui demander, en
 mars 1909, quelle suite il y avait donnée. Les réponses
 
-de M. Zorn de Bulach, président du ministère le personnel enseignant fait défaut — il y a des régions où le
+[p. 175] de M. Zorn de Bulach, président du ministère le personnel enseignant fait défaut — il y a des régions où le
 français serait inutile — etc.), ne satisfirent point la
 Délégation. Une autre motion, plus restreinte (motion
 Back), fut alors déposée: le français serait enseigné
@@ -4776,7 +4776,7 @@ avec M. Kübler comme président et l'abbé Wetterlé
 présentées. Cette commission a conclu (6 juillet 1909) en
 ; demandant au gouvernement de favoriser par tous les
 ; moyens l'enseignement nécessaire de la langue frannie la carte au liséré vert
-çaise: eninstituant l'enseignementobligatoire dufrançais,
+[p. 176] çaise: eninstituant l'enseignementobligatoire dufrançais,
 à ‘avec un minimum de quatre heures par semaine, dansles
 classes supérieures des écoles primaires; en ne restreignant pas plus que dans les États confédérés l'enseignement privé du français par des personnes nappar- …
 tenant pas au personnel scolaire; en autorisant les
@@ -4804,7 +4804,7 @@ qui réclament cet enseignement; d'autre part, un clan
 des publications poursuivies; celui qui a provoqué et dirigé la
 campagne de presse est un autre. ».
 
-de pangermanistes, les Gneisse et consorts qui
+[p. 177] de pangermanistes, les Gneisse et consorts qui
 
 ; à deux mois de prison... L'Alsace-Lorraine enseignera
 
@@ -4850,7 +4850,7 @@ nationaliste qui dirige la résistance tacite, mais péremptoire de la
 population. »
 
 la carte au liséré vert
-voudrait les reprendre, leur est encore étrangère. Liens
+[p. 178] voudrait les reprendre, leur est encore étrangère. Liens
 matériels. En vain, par suite de la guerre et aussi du
 protectionnisme de la France depuis la guerre, l'Alsace;
 est-elle rattachée économiquement à l'Allemagne, « un
@@ -4878,7 +4878,7 @@ jour, lorsque nous aurons besoin d'une gouvernante pour "4
 nos autres enfants (2) aujourd'hui, souvent, les
 jeunes Allemands fonctionnaires, nés dans le pays,
 cessent d'entasser des pots de bière, le soir, autour des A
-tables de brasserie, sourient de la raideur des lieutenants, et disent déjà: « Nous autres Alsaciens-Lorrains ».
+tables de brasserie, sourient de la raideur des [p. 179] lieutenants, et disent déjà: « Nous autres Alsaciens-Lorrains ».
 « Au lieu de germaniser, nous nous francisons
 confiait un juge à un oflicier. (1) La Grèce captive
 séduisit son farouche vainqueur: joli souvenir classique,
@@ -4920,7 +4920,7 @@ de évolution du génie enr dans le sens du génie français
 qui séparent de l'Allemagne le génie alsacien. »
 
 la carte au liséré vert AVES
-de Barberousse ou de Habsbourg, mais celle de Keller-;
+[p. 180] de Barberousse ou de Habsbourg, mais celle de Keller-;
 mann, de Kléber et de Lefèvre, de Dollfus, de Risler et
 de Kæchlin, de toutes ses gloires et de tous ses intérêts
 français. Il ne songeait pas à tout ce qui les sépare et:
@@ -4947,7 +4947,7 @@ me raconte l'arrivée à Strasbourg, la réception par la;
 municipalité, l'empereur à cheval, entouré de ses tonitruantes musiques, le maire à pied, à distance respectueuse, obligé, visiblement, de s'époumonner jusqu'à la
 de géants.
 
-- congestion pour que quelque chose de sa harangue
+[p. 181] - congestion pour que quelque chose de sa harangue
 arrivât aux oreilles impériales: « Ah! était trop bon,
 . Schwander, (1) continuait mon homme en son
 savoureux dialecte; il aurait bien dû lui dire: « Fais
@@ -4977,7 +4977,7 @@ Pour: der Schwander, le Schwander: M. Schwander, maire
 
 actuel de Strasbourg.
 
-la défendre, sans « être agis » par ce commun souvenir
+[p. 182] la défendre, sans « être agis » par ce commun souvenir
 jusqu'en de lointains descendants. (1) Aussi « le peuple ETS
 conquérant » en estil arrivé lui-même, dit Werner
 Witch, à cette constatation « que les éléments du génie
@@ -4994,7 +4994,7 @@ ETS comte Zeppelin au-dessus de Strasbourg et de l'Alsace ne sauraient
 prise de la Bastille ou aux victoires des armées républicaines ou sir
 impériales. »
 
-Il est difficile, pour un Français, — surtout quand il
+[p. 183] Il est difficile, pour un Français, — surtout quand il
 
 comme on dit vulgairement, mais énergiquement,
 À des attaches avec ce pays, — d'en écrire sans rien laisser
@@ -5032,7 +5032,7 @@ und künftigen Geschlechtern zur Nachahmung — ».
 
 la carte au liséré vert! ARS.
 
-est tombée l'illusion française, là s'est élevée la gran-:
+[p. 184] est tombée l'illusion française, là s'est élevée la gran-:
 deur allemande, c'est de là qu'elle s'est installée, tout
 autour, en maîtresse toujours présente: ailleurs la vie
 française a repris ses droits, elle a passé sur ces jours
@@ -5073,7 +5073,7 @@ appel de souscription lancé par quelque société de germanisation,
 
 À Vintitulait: Les premiers sons du fifre.
 
-train vers Munster et la Schlucht, — cela a un sens;
+[p. 185] train vers Munster et la Schlucht, — cela a un sens;
 quand, un soir de 1905, à Strasbourg, sur la place Broglie,
 5 une société de musique alsacienne eut sa voix couverte
 par l'orchestre du casino militaire voisin qui jouait intentionnellement « L'Entrée des Allemands à Paris et
@@ -5103,7 +5103,7 @@ venu, (1) — cela n'est pas sans malice. Une inscription
 will nimm rüss. » Cf. cette plaisanterie dont la censure exigea la
 suppression dans une pièce récente du Théâtre alsacien: « Le plus
 grand malheur pour nous, dit un personnage alsacien, c'est qu'un
-; Allemand vienne à mourir ici. — … Pourtant..., cela en fait toula carte'au liséré vert DE à
+; Allemand vienne à mourir ici. — … Pourtant..., cela en fait toula carte'au liséré vert DE [p. 186] à
 commémorative aux portes d'une ville, y a-til là de « quoi s'émouvoir? Mais lorsque, sur des remparts de
 Vauban, (1) deux mots et deux dates saïllent du mur en
 — cela n'est pas sans arrogance. Qu'est-ce qu'un petit
@@ -5135,7 +5135,7 @@ nombreuses variantes, également populaires.
 
 A Neuf-Brisach.
 
-c'est sans doute Sedan qu'ils fêtent... La trahison nous
+[p. 187] c'est sans doute Sedan qu'ils fêtent... La trahison nous
 a livrés, et la surprise les rendit orgueilleux, » — cela
 émeut douloureusement. — Lutte perpétuelle qui n'est pas
 5 près de s'achever, entre le moi et le non-moi, l'opiniâtre
@@ -5162,7 +5162,7 @@ mon jeune ouvrier lorrain, que ce qui vient de France
 ne meurt pas si vite, et que beaucoup de choses vivent
 en eux, qui leur parlent toujours d'elle.!
 
-Déclaration des représentants de l'Alsace
+[p. 191] Déclaration des représentants de l'Alsace
 et de la Lorraine à l'Assemblée Nationale
 Annexe au procès-verbal du 16 février 1871
 relative à la déclaration des députés des départements du
@@ -5176,7 +5176,7 @@ D'après le document ayant appartenu à M. Scheurer1 Kestner, sénateur, et port
 Bordeaux.
 
 la carte au liséré vert
-Nous, soussignés, citoyens Français choisis et députés Le
+[p. 192] Nous, soussignés, citoyens Français choisis et députés Le
 par les départements du Bas-Rhin, du Haut-Rhin, de la:
 Moselle, de la Meurthe et des Vosges, pour apporter à
 l'Assemblée Nationale de France l'expression de la volonté
@@ -5211,7 +5211,7 @@ existence nationale, porter elle-même un coup mortel à sa À
 propre unité en abandonnant ceux qui ont conquis par;
 deux cents ans de dévouement patriotique le droit d'être
 
-défendus par le pays tout entier contre les entreprises de
+[p. 193] défendus par le pays tout entier contre les entreprises de
 la force victorieuse.
 Une Assemblée, même issue du suffrage universel, ne
 pourrait invoquer sa souveraineté pour couvrir ou ratifier
@@ -5246,7 +5246,7 @@ En foi de quoi nous prenons nos concitoyens de France,
 témoin que nous tenons d'avance pour nuls et non avenus
 1 tous actes et traités, vote ou plébiscite, qui consentiraient
 
-abandon, en faveur de l'étranger, de tout ou partie de nos ne
+[p. 194] abandon, en faveur de l'étranger, de tout ou partie de nos ne
 provinces de l'Alsace et de la Lorraine.
 À à Nous proclamons, par les présentes, à jamais inviolable
 le droit des Alsaciens et des Lorrains de rester memibres
@@ -5261,7 +5261,7 @@ De déposent sur le bureau de la Chambre la proposition sui
 ration unanime des députés du Bas-Rhin, du Haut-Rhin,
 de la Moselle, de la Meurthe et des Vosges. »
 
-: Traité de Francfort
+: [p. 195] Traité de Francfort
 Entre le Chef du Pouvoir exécutif de la République fran- à
 çaise, M. Thiers, et le Ministre des affaires étrangères,
 M. Jules Favre, représentant la France,
@@ -5281,7 +5281,7 @@ Les pleins pouvoirs des deux Parties contractantes ayant
 ; riale), sont empruntés à Villefort, Recueil des Traités, t. 1, p. 21,65,
 
 la carte au liséré vert ME.
-été trouvés en bonne et due forme, il a été convenu ce qui
+[p. 196] été trouvés en bonne et due forme, il a été convenu ce qui
 suit, pour servir de base préliminaire à la paix définitive à
 conclure ultérieurement :
 La France renonce en faveur de l'Empire allemand
@@ -5315,7 +5315,7 @@ non loin de Vourvenans, pour traverser le canton de Delle,;
 aux limites méridionales des communes de Bourogne et de;
 Froide-Fontaine, et atteindre la frontière suisse, en longeant
 
-les frontières occidentales des communes de Jonchery et
+[p. 197] les frontières occidentales des communes de Jonchery et
 de Delle.
 L'Empire allemand possédera ces territoires à perpétuité,
 en toute souveraineté et propriété. Une commission internationale, composée de représentants des Hautes Parties
@@ -5347,7 +5347,7 @@ Le payement d'au moins un milliard de francs aura lieu
 à cation des présentes.
 
 la carte au liséré vert EPS
-L'évacuation des territoires français occupés par les
+[p. 198] L'évacuation des territoires français occupés par les
 
 troupes allemandes commencera après la ratification du
 
@@ -5401,7 +5401,7 @@ les forts situés sur la rive droite. SES
 
 Après le payement de deux milliards, l'occupation allemande ne comprendra plus que les départements de la
 
-Marne, des Ardennes, de la Haute-Marne, de la Meuse, des
+[p. 199] Marne, des Ardennes, de la Haute-Marne, de la Meuse, des
 Vosges, de la Meurthe, ainsi que la forteresse de Belfort
 avec son territoire, qui serviront de gage pour les trois
 milliards restants, et où le nombre des troupes allemandes
@@ -5431,7 +5431,7 @@ aucune mesure atteignant leurs personnes ou leurs proDe priétés.
 - en liberté par voie d'échange seront rendus immédiatement
 
 la carte au liséré vert
-3 après la ratification des présents Préliminaires. Afin d'accélérer le transport des prisonniers français, le Gouvernement français mettra à la disposition des autorités allemandes, à l'intérieur du territoire allemand, une partie du
+3 [p. 200] après la ratification des présents Préliminaires. Afin d'accélérer le transport des prisonniers français, le Gouvernement français mettra à la disposition des autorités allemandes, à l'intérieur du territoire allemand, une partie du
 ; matériel roulant de ses chemins de fer, dans une mesure
 qui sera déterminée par des arrangements spéciaux et aux,
 prix payés en France par le Gouvernement français pour:
@@ -5458,7 +5458,7 @@ du territoire qu'elle n'occupe point actuellement.
 “Les présentes seront immédiatement soumises à la ratifi- à
 cation de l'Assemblée Nationale française siégeant à Bor- à
 
-En foi de quoi les soussignés ont revêtu le présent Traité
+[p. 201] En foi de quoi les soussignés ont revêtu le présent Traité
 préliminaire de leurs signatures et de leurs sceaux.
 
 Fait à Versailles, le 26 février 1871.
@@ -5496,7 +5496,7 @@ Stipulant au nom de $S. M. l'Empereur d'Allemagne,
 ; S''élant mis d'accord pour convertir en Traité de paix
 définitif le Traité de préliminaires de paix du 26 février de
 
-l'année courante, modifié ainsi qu'il va l'être par les dispo à
+[p. 202] l'année courante, modifié ainsi qu'il va l'être par les dispo à
 sitions qui suivent, Ê a
 Ont arrêté :
 
@@ -5552,7 +5552,7 @@ Traité, pour exécuter les travaux qui lui incombent et pour
 faire le tracé de la nouvelle frontière, conformément aux
 dispositions précédentes.
 
-ANNEXES
+[p. 203] ANNEXES
 
 Les sujets français originaires des territoires cédés,
 domiciliés actuellement sur ce territoire, qui entendront conserver la nationalité française, jouiront jusqu'au
@@ -5590,7 +5590,7 @@ Le montant des cautionnements des comptables de
 l'Etat;
 
 la carte au liséré pert 8):
-Le montant des sommes versées pour consignations
+[p. 204] Le montant des sommes versées pour consignations
 judiciaires, par suite de mesures prises par les autorités
 administratives ou judiciaires dans les territoires cédés.
 Les deux nations jouiront d'un traitement égal en ce qui
@@ -5617,7 +5617,7 @@ Gouvernement français dans la ville de Paris. Un milliard
 sera payé dans le courant de l'année et un demi-milliard au
 1° mai 1872. Les trois derniers milliards resteront payables
 
-au 2 mars 1874, ainsi qu'il à été stipulé par le Traité de paix
+[p. 205] au 2 mars 1874, ainsi qu'il à été stipulé par le Traité de paix
 préliminaire. A partir du 2 mars de l'année courante, les
 intérêts de ces trois milliards de francs seront payés chaque
 année le 3 mars, à raison de cinq pour cent par an.
@@ -5664,7 +5664,7 @@ droite de la Seine.
 Les stipulations du Traité du 26 février relatives à l'occupation des territoires français après le payement des deux
 
 la carte au liséré vert CRT
-milliards resteront en vigueur. Aucune des déductions que Re.
+[p. 206] milliards resteront en vigueur. Aucune des déductions que Re.
 le Gouvernement français serait en droit de faire ne te
 pourra être exercée sur le payement des cinq cents pre
 Les troupes allemandes continueront à s'abstenir des
@@ -5692,7 +5692,7 @@ en France sera maintenu pour un espace de temps de six
 mois, depuis le 1° mars, dans les conditions faites avec les
 délégués de l'Alsace. F::
 
-Frs A ANNEXES
+[p. 207] Frs A ANNEXES
 
 Le Gouvernement allemand continuera à faire rentrer les
 prisonniers de guerre, en s'entendant avec le Gouvernement
@@ -5727,7 +5727,7 @@ Toutefois, seront exceptées de la règle susdite, les faveurs;
 à qu'une des Parties contractantes, par des traités de com-,
 
 la carte au liséré vert De.
-merce, a accordées ou accordera à des États autres que;
+[p. 208] merce, a accordées ou accordera à des États autres que;
 ceux qui suivent: l'Angleterre, la Belgique, les Pays-Bas,
 la Suisse, l'Autriche, la Russie.
 
@@ -5770,7 +5770,7 @@ Les bâtiments allemands qui étaient condamnés par les
 conseils de prises avant le 2 mars 1871 seront considérés
 comme condamnés définitivement. à
 
-Ceux qui n'auraient pas été condamnés à la date sus-:
+[p. 209] Ceux qui n'auraient pas été condamnés à la date sus-:
 indiquée seront rendus avec la cargaison en tant qu'elle
 existe encore. Si la restitution des bâtiments et de la cargaison n'est plus possible, leur valeur, fixée d'après le prix
 de la vente, sera rendue à leurs propriétaires.
@@ -5817,7 +5817,7 @@ Tous les matériaux, combustibles et approvisionnements de tout genre, mobiliers
 
 as PAL
 
-LAS 4° Les sommes dues à la compagnie des chemins de fer
+LAS 4° [p. 211] Les sommes dues à la compagnie des chemins de fer
 de l'Est à titre de subventions accordées par des corpo-
 3 rations ou personnes domiciliées dans les territoires cédés.
 3. — Sera exclu de cette cession le matériel roulant.
@@ -5851,7 +5851,7 @@ stipulée dans l'article
 
 la carte au liséré vert SITES
 
-de l'Est et la société royale grand-ducale des chemins de ne à
+[p. 212] de l'Est et la société royale grand-ducale des chemins de ne à
 fer Guillaume-Luxembourg, en date du 6 juin 1857 et du
 21 janvier 1868, et celle conclue entre le Gouvernement +2
 du grand-duché de Luxembourg et les sociétés des chemins
@@ -5886,7 +5886,7 @@ Gouvernement allemand dans l'article 1“ du présent Traité,
 en échange de la rectification de frontière demandée à
 l'ouest de Thionville, sera augmentée des territoires des à
 
-villages suivants: Rougemont, Leval, la Petite-Fontaine,
+[p. 213] villages suivants: Rougemont, Leval, la Petite-Fontaine,
 Romagny, Félon, la Chapelle-sous-Rougemont, Angeot,
 Vauthiermont, la Rivière, la Grange, Reppe, Fontaine,
 Frais, Foussemagne, Cunelières, Montreux-le-Château, Bretagne, Chavannes-les-Grandes, Chavanatte et Suarce.
@@ -5898,7 +5898,7 @@ canton de Giromagny.
 
 Fait à Francfort, le 10 mai 1871.
 
-Convention additionnelle :
+[p. 214] Convention additionnelle :
 
 au Traité de Paix entre la France et l'Allemagne
 (douanière et territoriale) SE
@@ -5921,7 +5921,7 @@ Ce Les produits fabriqués dans l'Alsace-Lorraine ‘seront
 ne admis en France aux conditions ci-après fixées:
 franchise de tout droit de douane;;
 
-2° Du janvier au 30 juin 1872, un quart; et du 1° juillet
+2° [p. 215] Du janvier au 30 juin 1872, un quart; et du 1° juillet
 de la même année au 31 décembre 1872, moitié des droits
 qui sont ou pourront être appliqués à l'Allemagne, en
 vertu du traitement de la nation la plus favorisée, lequel
@@ -5954,7 +5954,7 @@ Les produits français tels que l'amidon, les fécules, les
 matières tinctoriales, les produits chimiques et autres
 à Les
 
-FAN matières analogues propres aux apprêts, introduits dans les
+FAN [p. 216] matières analogues propres aux apprêts, introduits dans les
 fabriques ou dans les manufactures de l'Alsace-Lorraine et
 Sas destinés à être incorporés dans les produits finis, seront
 ; admis en franchise jusqu'au 31 décembre de la présente
@@ -5987,7 +5987,7 @@ les produits français désignés dans l'article 5 de la pré.
 sente Convention, qui seront importés de France dans les
 territoires cédés, ne dépassent pas en quantité les limites
 
-à constater par lesdits syndicats du commerce ayant existé
+[p. 217] à constater par lesdits syndicats du commerce ayant existé
 entre les deux pays en l'année 1869;
 . 2° Délivrer à chaque établissement des certificats d'or
 gine;
@@ -6025,7 +6025,7 @@ exclusivement de toute propriété domaniale ainsi que des
 propriétés communales et particulières enclavées dans le
 
 la carte au liséré vert
-La commune d'Igney et la partie de la commune d'Avri- À
+[p. 218] La commune d'Igney et la partie de la commune d'Avri- À
 court située entre la commune d'Igney, jusques et y compris
 le chemin de fer de Paris à Avricourt, et le chemin de fer
 d'Avricourt à Cirey.
@@ -6054,7 +6054,7 @@ en seront échangées dans l'espace du mois d'octobre courant, à Versailles.
 tion présente et y ont apposé le cachet de leurs armes.
 Fait à Berlin, le douze du mois d'octobre de l'an
 mil huit cent soixante et onze.
-BISMARCK-
+[p. 219] BISMARCK-
 
 On croit devoir citer ici les trois passages d'Albert
 Sorel, de Fustel de Coulanges et d'Ernest Lavisse auxquels renvoient les notes de la page 51, parce qu'en
@@ -6132,7 +6132,7 @@ es BRAUME (Georges). — En Alsace (dans la Revue Hebdoma- ES
 
 index des principaux ouvrages
 
-BERGMANN (G.) — Rapport présenté à l'Assemblée Générale
+[p. 222] BERGMANN (G.) — Rapport présenté à l'Assemblée Générale
 des cinq bureaux du Syndicat industriel de la Basse-Alsace
 
 BernarD (Émile), — La réforme du notariat en Alsace-
@@ -6174,7 +6174,7 @@ la Revue alsacienne illustrée, 1” janvier 1906).
 EnRHARD (L.). — La Question d'Alsace-Lorraine et Frédéric- À
 le-Grand (Extrait de la Revuc d'Alsace, Strasbourg, Schlesier et Schweikhardt, 1901). RUN
 
-ELsreiN (G. D'). — L'Alsace-Lorraine sous la domination
+[p. 223] ELsreiN (G. D'). — L'Alsace-Lorraine sous la domination
 Fiscugacu (G.). — Le Siège de Strasbourg (in-4°, Strasbourg,
 Imprimerie alsacienne, 1899).
 Bâle, Bernheim, 1885).
@@ -6201,7 +6201,7 @@ Haxoraux (Gabriel). — Histoire de la France contempo1 raine, L. (in-8', Paris,
 HauG (Hugo). — La navigation intérieure en Alsace-Lorraine
 (Communication faite au 2° Congrès national de
 
-index des principaux ouvrages
+[p. 224] index des principaux ouvrages
 Paris, Berger et Chausse, 1909).
 bourg, Heinrich, 1897).
 Haussonvizze (Comte D'). — Histoire de la réunion de la
@@ -6226,7 +6226,7 @@ illustrée. — Voir: Prost). À
 Laucez (Anselme). — Le Théâtre alsacien (dans la Revue
 alsacienne illustrée, 1900, 1907). 8 de
 
-MAN EAUGEL (Anselme).— L'Art alsacien, ses origines et Les conditions de son développement (Extrait du Bulletin de la
+[p. 225] MAN EAUGEL (Anselme).— L'Art alsacien, ses origines et Les conditions de son développement (Extrait du Bulletin de la
 aus
 A Société industrielle de Mulhouse, Mulhouse, Bader, 1905).
 — — L'avenir intellectuel de l'Alsace (dans la Revue
@@ -6252,7 +6252,7 @@ Lévy (Isaac). — Adieu à l'Alsace (in-8", Paris, Sandoz et A
 À Ai Fischbacher, 1872).
 
 index des principaux ouvrages
-LIGHTENBERGER (E.). — L'Alsace pendant et après la guerre
+[p. 226] LIGHTENBERGER (E.). — L'Alsace pendant et après la guerre
 (in-8°, Paris, Sandoz et Fischbacher, 1873).
 — — L'Alsace en deuil (in-8, Paris, Sandoz et Fischbacher, 1873). il!
 LICHTENBERGER (H.). — La Question d'Alsace (dans la Revue
@@ -6287,7 +6287,7 @@ Tableau de Nancy et de la Lorraine pendant le règne
 
 (A.). — La Lorraine et l'Allemagne, Introduction à la
 
-RaApnAËL (Gaston). — Le Rhin allemand (in-16, Paris,
+[p. 227] RaApnAËL (Gaston). — Le Rhin allemand (in-16, Paris,
 Cahiers de la Quinzaine, 1903).
 
 RAPPOLSTEIN (Alfred pe). — L'Alsace-Lorraine {1870-1884}
@@ -6324,7 +6324,7 @@ STEPHANY (A.). — Les scandales allemands en Alsace-
 
 SorEL (Albert). — Histoire diplomatique de la guerre
 
-Srraus (Émile). — La Nouvelle Alsace (in18, Paris, tion
+[p. 228] Srraus (Émile). — La Nouvelle Alsace (in18, Paris, tion
 
 Teurscu (Edouard). — Notes pour servir à Phistoire à
 RAA l'annexion de l'Alsace-Lorraine (in-8, Nancy, Berge SAN

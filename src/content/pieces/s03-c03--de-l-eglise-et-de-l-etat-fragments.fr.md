@@ -283,7 +283,7 @@ entre les amis de l'accusé; ainsi quand un fait était déjà considéré
 ._ légale) il n'était pas admis qu'il y eût une preuve contraire à
 tenter.
 
-rateurs » (article 6); comme dans beaucoup de
+[p. 10] rateurs » (article 6); comme dans beaucoup de
 238 mesures prises par le gouvernement révolutionnaire on retrouve ici l'influence de l'esprit d'Ancien
 E. 4 Régime si puissant chez Robespierre.
 L'Église —comme les modernes criminologistes —
@@ -306,7 +306,7 @@ jeu devraient être subordonnés à des considérations
 RUE %. de conscience.
 (Eos Le testament est, pour l'Église, un acte qui
 74 aucune raison économique; il a pour objet des
-:04) œuvres satisfactoires destinées à permettre la purification de l'âme du moribond. (1) Tandis que, pour
+:04) œuvres satisfactoires destinées à permettre la [p. 11] purification de l'âme du moribond. (1) Tandis que, pour
 Le Play, le testament se justifie par les besoins du
 domaine paternel, qu'aux convenances de l'exploi- (0 Le à
 tation on doit sacrifier les intérêts des enfants, qu'on RUE
@@ -333,7 +333,7 @@ A catéchisme romain, la dignité de sacrement qu'on EUA:
 lui reconnaît, c'est qu'il sert à procréer des sujets
 
 : « La confession à l'article de la mort et les legs pieux étaient
-au Moyen-Age deux idées conjointes et, pour ainsi dire, insépa4 rables. » (Viollet. Précis de l'histoire du droit français, page 744) 4 a
+au Moyen-Age deux idées conjointes et, pour ainsi dire, insépa4 rables. » (Viollet. Précis de l'histoire du droit français, page 744) 4 [p. 12] a
 our l'Église; (1) en second lieu il sert à combattre le libertinage. Les tribunaux ecclésiastiques sont
 des bureaux de police chargés de surveiller les
 18 mœurs et d'assurer la complète exécution des fins
@@ -362,7 +362,7 @@ d'obligations civiles; mais elle ne voit pas que,
 —
 à populus veri Dei et Salvatoris nostri cultum et religionem
 
-dans l'État moderne, ce qui est essentiel dans le
+[p. 13] dans l'État moderne, ce qui est essentiel dans le
 mariagé est l'autorité déléguée au chef de famille
 par le magistrat. C'est à cause de cette délégation que les législateurs modernes ont retiré au prêtre le droit de rendre le mariage légitime; cette autorité
 reste toujours sous le contrôle des tribunaux. (1)
@@ -392,7 +392,7 @@ mariages dans la partie qui s'occupe des choses /de rebus] avec les
 bénéfices, l'administration des biens et tous les intérêts temporels
 de l'Église.
 
-que l'autorité puisse faire à peu près toutce qu'elle
+[p. 14] que l'autorité puisse faire à peu près toutce qu'elle
 juge convenable; il n'y a guère de cas où les canoRU..
 408 nistes ne fournissent le moyen de donner un décor
 “44 juridique aux décisions les plus arbitraires; mais
@@ -418,7 +418,7 @@ espèces principales de gouvernement, l'État où tout se fait à coup
 de décrets populaires n'est pas une démocratie, » {Politique,
 livre VI, chapitre 7) de
 
-En changeant patrie et République en Église, on
+[p. 15] En changeant patrie et République en Église, on
 aurait la règle du droit ecclésiastique.
 
 La doctrine de la souveraineté s'est maintenue
@@ -445,7 +445,7 @@ reparaître dans le monde c'est que les idées d'orià gine catholique sont touj
 Crispi a soutenu que les États, en raison de leur souveraineté, ne
 sont pas tenus de respecter les contrats qu'ils passent avec les particuliers, dans les mêmes conditions que le simple citoyen.
 
-- Appliquée au domaine économique, elle cond uità
+[p. 16] - Appliquée au domaine économique, elle cond uità
 des résultats absurdes; elle suppose une servitude
 nu universelle : défense aux producteurs d'innover
 sans la permission de la police, obligation pour les
@@ -470,7 +470,7 @@ leur manière de penser; on pourrait dire que
 ; d'idéalistes ils sont devenus matérialistes. La pratique du gouvernement leur a montré que les choses
 “2 ne se passent point aussi simplement qu'ils le
 
-croyaient autrefois et ils proclament maintenant
+[p. 17] croyaient autrefois et ils proclament maintenant
 que les contradictions idéologiques importent assez
 peu dans la pratique. Ils ne nient pas qu'il n'y ait
 une distance énorme entre les idées ecclésiastiques
@@ -495,7 +495,7 @@ est d'ordinaire si désireux d'apporter des preuves
 à l'appui de ses moindres affirmations, se contente
 1 ici d'un raisonnement. Sa psychologie intellectuaŸ (1) Taine. Le régime moderne, tome II, page
 
-liste et quasi-mathématique ne Jui perme tait pas de
+[p. 18] liste et quasi-mathématique ne Jui perme tait pas de
 SA comprendre qu'il n'y eût pas un parallélisme absolu
 LE entre les états d'âme et les conditions objectives;
 en conséquence toute contradiction entre deux
@@ -525,7 +525,7 @@ théologique.
 (1) J'emprunte ce renseignement à une notice de l'abbé Duchesne,
 publiée dans le Bulletin de l'Institut catholique de Paris, juin 1892.
 
-Aux yeux de Taine, le dogme de la transsubstantiation, tel qu'il a été rigoureusement défini au
+[p. 19] Aux yeux de Taine, le dogme de la transsubstantiation, tel qu'il a été rigoureusement défini au
 seizième siècle, est un de ceux qui « sont les mieux
 faits pour empêcher à jamais toute réconciliation
 entre la science et la foi ». L'exemple est, en effet,
@@ -549,7 +549,7 @@ Taine croyait certaines, devaient être complétées pour tenir compte de l'obse
 
 4 semblent contradictoires; mais, de tout temps, les
 
-40 théologiens ne sont-ils Leu Lis aire faire
+40 [p. 20] théologiens ne sont-ils Leu Lis aire faire
 bon ménage à des théories bien opposées VAS
 Es apparence — comme celles de la liberté et de la
 grâce?
@@ -577,7 +577,7 @@ près les seuls qui fussent destinés à faire des lettrés
 philosophie à l'usage des gens du monde; il devait
 donc désirer se concilier la faveur des directeurs
 
-des seuls établissements qui pouvaient accepter sa
+[p. 21] des seuls établissements qui pouvaient accepter sa
 philosophie.
 
 L'explication de Taïine, en tout cas, ne pourrait
@@ -602,7 +602,7 @@ Quand l'État républicain résolut d'établir l'éduca-
 
 (1) Galilée avait été dénoncé par des jésuites. Th.-H. Martin,
 
-tion populaire laïque, il n'était pas sousl'impression
+[p. 22] tion populaire laïque, il n'était pas sousl'impression
 de mobiles métaphysiques: le but à atteindre était
 118 très prochain et tout matériel. Les hommes qui
 venaient de conquérir le pouvoir étaient persuadés
@@ -631,7 +631,7 @@ Nationalité dans les Paradoxes sociologiques de M. Max Nordau.
 Au « Des millions d'êtres repensent ce qui a été pensé pour eux et ce
 54 quileur est devenu seulement accessible par la langue » (page 143).
 
-devenus “républicains parce qu'ils ne peuvent
+[p. 23] devenus “républicains parce qu'ils ne peuvent
 arriver à se représenter un autre gouvernement
 ayant le sens commun à leurs yeux que le gouvernement républicain; ils sont nationalistes parce
 que toutes leurs pensées sur la politique générale
@@ -655,7 +655,7 @@ qu'il s'est trop laissé aller à des considérations
 d'intérêt immédiat et matériel; c'est par son imprudence qu'il a créé une lutte de l'Église et de l'État.
 Quand il a vu que la République était bien assise,
 il a faussé compagnie aux monarchistes et a haute23
-114 ment proclamé son attachement a Constitution
+114 [p. 24] ment proclamé son attachement a Constitution
 Les prêtres ont vu que l'enseignement laïque
 avait si fort attaché les nouvelles générations à la
 4 te formule républicaine qu'il était dangereux de ne
@@ -680,7 +680,7 @@ défense de la République par l'enseignement pri
 me anticléricales semblèrent inintelligibles et souyerainement ridicules. Il a fallu l'affaire Dreyfus pour
 les faire renaître.!
 
-Ce ne sont pas des conflits idéologiques qui ont
+[p. 25] Ce ne sont pas des conflits idéologiques qui ont
 engendré les luttes politiques, maïs ce sont celles-ci
 qui ont amené des polémistes à attaquer les idées
 des catholiques et à les présenter comme dangereuses pour la civilisation moderne. Examinons à
@@ -705,7 +705,7 @@ Pour comprendre le rôle de l'Église dans le monde
 grande place occupée aujourd'hui par ce que Hegel
 appelait l'état pensant, c'est-à-dire par l'ensemble
 …. des hommes qui vivent en dehors de la production
-et s'occupent des intérêts généraux et idéaux pre
+[p. 26] et s'occupent des intérêts généraux et idéaux pre
 11 fesseurs, légistes, etc.). Les prêtres forment un
 groupement de théologiens qui raisonnent sur des
 textes sacrés, qui font de la haute philosophie et
@@ -732,7 +732,7 @@ l'esprit, à peu près complètement étrangers aux
 déterminations de la société civile: toute notre
 À 1 civilisation repose sur la liberté de l'esprit, qui peut
 
-se manifester comme il lui convient, au gré des
+[p. 27] se manifester comme il lui convient, au gré des
 tendances de ses facultés créatrices; rendre l'esprit
 indépendant de la police, voilà une des œuvres les
 plus importantes de la législation dans les démocraties modernes. Rien ne nous semble plus bouffon À
@@ -758,7 +758,7 @@ classes ignorantes des sociétés et surtout dans les ù campagnes, parce que le
 
 les rites que des incantations de sorciers qu'il paie.
 
-1460 Aujourd'hui le paysan aband onne le chemin de
+1460 [p. 28] Aujourd'hui le paysan aband onne le chemin de
 l'église, non point qu'il ait été converti à desidées
 nouvelles par des libres-penseurs urbains, mais
 744 parce qu'il n'a plus peur de son curé autant qu'au_ trefois. M. Gebhardt dit à propos de l'Italie
@@ -781,7 +781,7 @@ et s'en servir pour interpréter l'action de l'Église.
 :Net Son but essentiel est de faire la police du sentiment
 130 religieux: rien de pareil n'avait existé dans le
 MTS ï passé et par suite on ne saurait comparer l'Égliseà
-aucune des associations historiques. Il me semble
+[p. 29] aucune des associations historiques. Il me semble
 aujourd'hui acquis à la science que le catholicisme
 est un phénomène qui n'a pas d'analogues dans le
 cours des siècles; dès lors il est impossible de le
@@ -810,7 +810,7 @@ pages 104-105. — Il est à noter que durant les derniers siècles
 du paganisme il se produisit une sorte de concentration des magies,
 mais sans que les païens pussent parvenir àd'unité.
 
-dégagée des intérêts politiques de ses dignitaires,
+[p. 30] dégagée des intérêts politiques de ses dignitaires,
 24 pour acquérir la claire conscience de ses principes,
 :HÉGE plus aussi elle a compris que son essence était
 l'obéissance au pontife romain. Il n'y a aucune
@@ -838,7 +838,7 @@ page 177). Le problème est, au contraire, de trouver les raisons qui
 ont relativementdissous la force pontificale dans les temps modernes
 jusqu'à la renaissance ultramontaine actuelle.
 
-civilisés, ne laissera après lui aucune religion nouvelle. Ceux qui, désormais, ne seront pas chrétiens,
+[p. 31] civilisés, ne laissera après lui aucune religion nouvelle. Ceux qui, désormais, ne seront pas chrétiens,
 seront irréligieux.. Les matérialistes de l'histoire
 pensent, quant à eux, et en dehors de toute appréciation subjective, que les hommes de l'avenir
 renonceront très probablement à toute explication
@@ -860,7 +860,7 @@ J'estime, pour ma part, que le christianisme ne
 4 périra pas; la faculté mystique est chose très réelle
 (1) Ribot. Psychologie des sentiments, page
 
-5 dans l'homme, et l'expérience nous montre qu'elle
+5 [p. 32] dans l'homme, et l'expérience nous montre qu'elle
 ne diminue pas d'intensité au travers des âges; elle
 reste aussi puissante aujourd'hui qu'elle a toujours
 été; elle n'est pas affaiblie par le développement
@@ -886,7 +886,7 @@ ET périrait-il? Je ne puis parvenir à le comprendre.
 Ne Il y aurait ici à se demander si les destinées du
 y christianisme sont identifiables avec celles du
 +40 (2) Cf. Labriola. Essais sur la conception matérialiste de l'histoire,
-32 catholicisme; mais il est certain qu'à l'heure
+32 [p. 33] catholicisme; mais il est certain qu'à l'heure
 actuelle il y a une certaine concentration des
 croyants autour du pontificat et que les communautés protestantes semblent plutôt perdre que
 gagner. Quoi qu'il en soit, peu de gens croient,
@@ -912,7 +912,7 @@ m…. plaindre, des mesures contre lesquelles elle élèveraitles plus violentes
 1 (Paradoxes sociologiques, page 156). L'hypothèse comporte un laps de
 temps si grand pour se réaliser qu'il est inutile de s'en préoccuper.
 
-prises en Allemagne ou en Italie; au lieu d'en gager CE
+[p. 34] prises en Allemagne ou en Italie; au lieu d'en gager CE
 les catholiques français à s'agiter pour revendiquer
 ce qu'elle nomme d'ordinaire les droits imprescriptibles de l'Église, elle les calme ou même leur
 prescrit la soumission. Ce calcul est tout à fait
@@ -938,7 +938,7 @@ Pape des paroles d'encouragement, (1) capables de à
 4, (1) C'est du moins une opinion généralement répandue en Jialie. Il
 LE y eut, il y a quelques années, une assez vive polémique parce que À
 
-ê&* lui faire croire que la Fille aînée de l'Église défendrait le Vatican en cas de conflit avec l'Italie.
+ê&* [p. 35] lui faire croire que la Fille aînée de l'Église défendrait le Vatican en cas de conflit avec l'Italie.
 Depuis le Concordat, la cour de Rome a toujours
 considéré les intérêts particuliers des catholiques
 français comme pouvant être négligés et devant
@@ -956,7 +956,7 @@ puisse être regardée comme] la citadelle de l'influence française dans le Lev
 À Il est évident que cela serait incompréhensible si
 (1) D'après une pétition adressée aux Chambres, pendant la
 discussion de la loi sur les congrégations, par neuf membres de
-Institut et divers professeurs, l'État était une personne se vant en présence
+Institut et divers professeurs, [p. 36] l'État était une personne se vant en présence
 d'une autre personne qui serait l'Église; mais la
 difficulté disparaît (au moins en grande partie)
 lorsqu'on examine de quels éléments multiples se
@@ -986,7 +986,7 @@ chacun; — dans le Parlement se forment des
 "01 groupes qui participent aux instincts des masses,
 mais dont les tendances sont beaucoup plus intelVE lectualisées que celles des hommes qu'ils sont
 
-d': a ensé représenter (1) — ce ne sont pas encore ces “4
+d': [p. 37] a ensé représenter (1) — ce ne sont pas encore ces “4
 À rou es qui font les lois, mais un très petit nombre
 de personnages qui ont le flair politique, c'est-à-dire
 à 4 qui sont capables de rédiger des formules que la
@@ -1015,7 +1015,7 @@ es ment et la moyenne des opinions des citoyens, consulter: Kautsky,
 Parlementarisme et Socialisme, page 155 et page 173. — A l'heure
 - actuelle, les Parlements donnent des résultats plus favorables aux
 idées libérales que ne donnerait le gouvernement direct par le
-peuple. è plus savantes, à produire cette limitation de l'arbitraire; mais pour qu'il fonctionne convenablement, il faut que les mœurs se prêtent à cette tendance à
+peuple. è [p. 38] plus savantes, à produire cette limitation de l'arbitraire; mais pour qu'il fonctionne convenablement, il faut que les mœurs se prêtent à cette tendance à
 vers la modération et qu'elles ajoutent beaucoup à
 l'efficacité des règles. Chaque parti doit agiren À
 pensant que les lois qu'il pourrait faire contre ses
@@ -1037,7 +1037,7 @@ Révolution on annexait aux lois des instructions
 texte; mais cette pratique a été abandonnée; elle ne
 pouvait se justifier que par l'ignorance où étaient
 nos pères au sujet des vraies conditions de la sépaa
-ration des fonctions dans l'État et aussi par
+[p. 39] ration des fonctions dans l'État et aussi par
 l'absence momentanée de corps judiciaires réguN\.: liers.
 La jurisprudence a pour effet de passer un niveau
 sur les écarts législatifs et de ramener tout un À
@@ -1065,7 +1065,7 @@ Les institutions de guerre, fondées sur les tradi- tions de l'armée et de la d
 4 d'une manière durable, la politique d'un pays. Dans le travail compliqué de la genèse du droit, l'esprit cherche à satisfaire ses besoins logiques, en passant
 
 — par beaucoup de médiations — des instincts popu- laires à la doctrine des juristes; il y a un processus
-complet d'intellectualisation. Ici, au contraire, nous sommes en présence de tendances très élémentaires,
+complet d'intellectualisation. Ici, au contraire, nous [p. 40] sommes en présence de tendances très élémentaires,
 assez voisines de celles des primitifs et dominées
 par des superstitions. Tandis que la classe des
 juristes représente ce qu'il y a de plus intellectuel À
@@ -1093,7 +1093,7 @@ donner le plus d'ampleur et d'indépendance possible, Leur rôle est
 devenu considérable; elles sont généralement en opposition avec la
 classe des juristes.
 
-traduite seu ement par des maladresses insigneset
+[p. 41] traduite seu ement par des maladresses insigneset
 parle désastre de Khartoum. 15500
 Aufuretà mesure que le régime parlementaire
 ARC développe dans un pays, que les problèmes
@@ -1121,7 +1121,7 @@ quelletient à entretenir un courant de politique
 extérieure conforme aux intérêts catholiques. Ses efforts portent sur la marine plus encore que sur
 à l'armée de terre, parce que la marine met continuel_ lement la force du pays en contact avec des adver__ saires du catholicisme.
 
-Depuis trente ans, cette alliance de l'Église et de
+[p. 42] Depuis trente ans, cette alliance de l'Église et de
 la classe militaire a pu développer ses résultats en ES
 toute liberté et produire une fièvre nationaliste;
 cette propagande n'était génée par personne etelle
@@ -1145,7 +1145,7 @@ secondaire et assez provisoire, que nous devons
 progresser par échelons, tâtonner continuellement
 sans avoir de but bien déterminé, dirigés par un
 
-désir —ardent, mais vague — vers ce qui semble être »
+[p. 43] désir —ardent, mais vague — vers ce qui semble être »
 mieux. Le caractère vraiment neuf de la législation à
 moderne résulte de ce que le législateur se croit
 tenu de donner satisfaction à cette aspiration; on a
@@ -1174,7 +1174,7 @@ s'efforcent d'introduire dans leurs écrits le plus de mots et de morceaux de ph
 se font un vocabulaire très restreint tiré des œuvres de Marx; leurs
 4 écrits sont de vraies mosaïques.
 
-En sa qualité de corporation, soumise au pontife
+[p. 44] En sa qualité de corporation, soumise au pontife
 infaillible et chargée de surveiller la foi et les
 mœurs de chacun, l'Église ne saurait être un parti
 pouvant tâtonner: elle sait la vérité; elle ne peut!
@@ -1197,7 +1197,7 @@ L'Église aimerait assez à trouver partout des
 gouvernements absolus avec lesquels il fût pos_ sible de traiter suivant les règles de la diplomatie
 classique; les formules de la diplomatie flattent
 
-toujours l'amour-propre de ceux qui s'en servent;
+[p. 45] toujours l'amour-propre de ceux qui s'en servent;
 les prélats romains ont un amour-propre enfantin.
 Dans notre siècle, des catholiques zélés ont compris que les vieilles méthodes avaient fait leur
 temps et que le centre du pouvoir est aujourd'hui
@@ -1222,7 +1222,7 @@ de faire de l'anticléricalisme en France et du cléricalisme en Orient, lorsque
 la cour de Rome et le Centre catholique; ce parti était trop fort
 pour être facilement entamé.
 
-aurait un fort parti clérical luttant contre les partis
+[p. 46] aurait un fort parti clérical luttant contre les partis
 républicains. La politique catholique actuelle
 réussit grâce à l'emploi de mille petits moyens et
 parce qu'elle se dissimule presque toujours, n'apparaissant à découvert qu'en temps de crise.
@@ -1246,7 +1246,7 @@ sentiments patriotiques d'un pays récemment
 4 l'abstention dans les élections politiques; il avait
 l'espoir de gêner le gouvernement; aujourd'hui il À
 
-maintient cel te tactique, par nécessité, bien qu'elle
+[p. 47] maintient cel te tactique, par nécessité, bien qu'elle
 ne gêne pas du tout la marche des affaires de
 ne l'État. Les catholiques prennent part aux élections 4408
 administratives, ont des représentants dans les de
@@ -1272,7 +1272,7 @@ qu'ils peuvent; il y a des marchandages plus ou
 4 comme dans un régime parlementaire réel. Chaque
 fois qu'il s'agit de voter une loi militaire, le
 5 16 juin et premier juillet 1900.
-gouvernement négocie avec les partis; généralement le vote de la loi dépend des catholiques,
+[p. 48] gouvernement négocie avec les partis; généralement le vote de la loi dépend des catholiques,
 et ceux-ci exigent qu'on rapporte quelques-unes des mesures prises jadis contre l'Église.
 
 Un pareil trafic de votes serait impossible chez
@@ -1293,7 +1293,7 @@ serait impossible, par exemple, de comprendre en France
 
 que les députés socialistes votassent pour le rappel des Jésuites.
 
-Une grande difficulté pratique pour la formation
+[p. 49] Une grande difficulté pratique pour la formation
 d'un parti clérical en France résultera désormais
 de la nouvelle législation sur les congrégations; le
 contrôle que l'État est en train d'organiser surleu
@@ -1320,7 +1320,7 @@ que déjà il se plaignait d'un nouvel esprit qui (4)
 …. sombre, fanatique; il n'y a rien de gallican dans le
 nouveau clergé. » Le clergé se discipline; l'esprit ni (1) Taine, Op. cit., page
 
-de solidarité augmente en lui; les anciens intérêts
+[p. 50] de solidarité augmente en lui; les anciens intérêts
 mondains s'effacent devant les grands intérêts de
 l'Église.
 
@@ -1342,7 +1342,7 @@ Louis-Philippe, les cléricaux adoptent une nouvelle
 (1) Le cardinal Manning avait pris, dans sa jeunesse, pour devise
 SRE Aut Caesar, aut nihil. L'anglicanisme ne pouvait, évidemment,
 ! satisfaire un tel affamé de pouvoir.
-tactique; ils ne parlent plus que de défendre les
+[p. 51] tactique; ils ne parlent plus que de défendre les
 roits du peuple foulés aux pieds par la bourgeoisie
 
 orléaniste; en 1848, ils se signalent parmi les plus
@@ -1386,7 +1386,7 @@ dit que « la distinction entre l'uxor et la concubina était purement \1
 
 ù civile ». {Les Esclaves chrétiens, troisième édition, page 286)
 
-se, cette période fut presque totalement dominée par
+se, [p. 52] cette période fut presque totalement dominée par
 la question romaine; il s'agissait de savoir si la
 France, après avoir soutenu l'Église en Syrie et en
 Chine, la soutiendrait éternellement en Europe et
@@ -1414,7 +1414,7 @@ droits à l'invention de l'antisémitisme: « Les colères avaient entassé?
 la première charge à fond contre la juiverie que fut en 1876 ma
 Haute banque et les révolutions, sur ma collaboration à l'Antisémitique en 1882; ce précurseur de la Libre Parole, où avec ce pauvre
 Abel Fauverge, mort depuis à Sainte-Anne écrasé sous la persécution, j'avais mené le bon combat. » {Le Droit de vivre, page à
-52 où sujet des monopoles, des concessions scandaleuses
+52 où [p. 53] sujet des monopoles, des concessions scandaleuses
 et des profits capitalistes, ont toujours eu le défaut
 d'avoir une allure trop abstraite pour être parfaitement comprises des masses; et on a la malheureuse
 habitude d'exposer les idées de Marx sous une
@@ -1440,7 +1440,7 @@ habitude des calculs financiers peuvent facilement
 prétend même que le langage employé est inintelligible. /Le
 Congrès général du parti socialiste français, page 66)
 
-de comptes, pourraient permettre à l'Etat d'entreprendre de grandes choses sans qu'il en coutât
+[p. 54] de comptes, pourraient permettre à l'Etat d'entreprendre de grandes choses sans qu'il en coutât
 rien aux contribuables.
 Je ne crois pas que l'antisémitisme soit un accident passager, une aberration due à l'influence
 perverse de quelques hommes; je crois qu'il durera
@@ -1461,7 +1461,7 @@ un petit nombre de personnages représentatifs:
 ï Arton, Hertz, Reinach devinrent les héros du
 Panama dans la légende arrangée par M. Drumont.
 Les conservateurs s'aperçurent alors que l'anti6
-En mitisme pouvait avoir du bon, car il permettait ne
+[p. 55] En mitisme pouvait avoir du bon, car il permettait ne
 de rejeter sur un groupe infime de gens — à noms!
 étrangers pour la plupart — toutes les colères. Ils
 avaient, presque tous, gardé rancune aux Juifs
@@ -1488,7 +1488,7 @@ scandales du Panama. À des vengeances personnelles, à des rancunes vieilles de
 le ralliement du clergé à la République.
 Cette campagne réveilla de leur torpeur beaucoup
 
-de républicains qui commençaient à penser que
+[p. 56] de républicains qui commençaient à penser que
 l'anticléricalisme était une vieillerie. Les hommes
 qui croyaient de toutes les forces de leur âme aux
 principes de la Révolution et qui estimaient que!
@@ -1510,7 +1510,7 @@ formant une classe isolée, faite pour la lutte contre
 A le respect de l'armée. Les radicaux hésitaient
 ne beaucoup à prendre la défense d'un officier riche,
 parce qu'ils avaient peur d'être accusés de corruption, eux qui avaient si souvent dénoncé la corruption des opportunistes. Il leur paraissait extrêmeÀ ment dangereux de s'engager dans une affaire
-confuse, qui devait toujours rester mystérieuse et qui renfermait des aventures romanesques, alors
+confuse, qui devait toujours rester mystérieuse et [p. 57] qui renfermait des aventures romanesques, alors
 É. que, dans les souvenirs populaires, la guerre de
 1870 m'avait été qu'une suite de trahisons plus
 7 extraordinaires les unes que les autres. Ils étaient
@@ -1538,7 +1538,7 @@ Il y eut à l'étranger des gens qui s'intéressèrent à l'affaire
 Ê Dreyfus tout en étant fort réactionnaires; ce fait est remarquable
 en Hollande; il s'explique, sans doute, par des relations existant ‘(00
 A entre les pasteurs protestants de Hollande et de France.
-a cru souvent que les révolutions éclatent en
+[p. 58] a cru souvent que les révolutions éclatent en
 Europe à l'imitation des mouvements parisiens. (1)
 Depuis quelques années le cléricalisme poursuivait
 une campagne très active pour la domination
@@ -1568,7 +1568,7 @@ Allemagne /Manifeste communiste, page 73). Dans l'Allemagne en
 mouvement parisien changea tout le cours des événements en
 Allemagne.
 
-L'Église ne se représente pas les choses de cette
+[p. 59] L'Église ne se représente pas les choses de cette
 manière; elle se croit attaquée par une secte qui,
 de temps à autre, parvient, soit par force, soit par
 ruse, à s'emparer des forces de l'État. Projetant à
@@ -1596,7 +1596,7 @@ diaboliques et de ses analogies humaines, tome III, page 390. —
 À Lorsque Joseph de Maistre accusait la Révolution d'être satanique,
 il n'entendait pas employer une figure de rhétorique, il parlait au
 sens propre des mots.
-certaine dose de réalité: nous devons nous à
+[p. 60] certaine dose de réalité: nous devons nous à
 demander s'il ne se trouverait pas aujourd'hui un
 parti dans l'état pensant qui chercherait à disputer
 la domination à l'Église. Celle-ci depuis longtemps
@@ -1622,7 +1622,7 @@ cinquante ans et les chefs officiels de l'Église sont
 obligés de compter avec elle.
 La grande presse n'est pas, en général, hostile à
 l'Église: les journaux sont de puissantes entreMP PRET #4
-prises qui sont conduites en vue de procurer des
+[p. 61] prises qui sont conduites en vue de procurer des
 bénéfices à leurs actionnaires; les directeurs
 cherchent quels sont les courants de la mode et ils
 dirigent leurs rédacteurs dans les voies qui leur
@@ -1651,7 +1651,7 @@ leur éducation est plus distinguée; ils ont tué l'enseignement libre
 laïque; une réforme se fera, un jour ou l'autre, dans la presse
 religieuse, qui pourrait bien tuer aussi le journalisme conservateur.
 
-et l'Université; si l'on fait une enquête sur les
+[p. 62] et l'Université; si l'on fait une enquête sur les
 opinions de la plupart des professeurs de l'État on
 trouve qu'ils seraient en majorité plutôt favorables
 qu'hostiles aux idées catholiques; tout semble
@@ -1678,7 +1678,7 @@ Beaucoup de nos professeurs se soft mis en tête
 beaucoup plus encore auraient adhéré s'ils n'avaient craint de
 compromettre leur situation.
 
-Ma que leur profession serait chose assez méprisable
+Ma [p. 63] que leur profession serait chose assez méprisable
 s'ils n'avaient charge d'âmes, s'ils n'étaient destinés
 à former les hommes de l'avenir, si leur pédagogie Fe:
 à 1} ne devait avoir pour effet de produire une société Le
@@ -1706,7 +1706,7 @@ voulu mettre beaucoup plus en évidence l'action du
 professeur sur les élèves et, quel que soit le mérite
 (1) Voir dans la Revue politique et parlementaire les articles de
 
-5 des maîtres actuels, il est difficile de croire qu'ils
+5 [p. 64] des maîtres actuels, il est difficile de croire qu'ils
 vaillent Cicéron et Sénèque, qui avaient été les
 directeurs de la pensée de nos pères aux temps de
 grande liberté intellectuelle. L'apostolat scolastique
@@ -1733,7 +1733,7 @@ anciens saint-simoniens qui prétendaient tout conse stituer sous la forme hiér
 É La bataille que se livrent le parti clérical et ce
 4 parti politico-scolastique n'a pas un très grand
 
-intérêt direct pour la démocratie; quel que fût le
+[p. 65] intérêt direct pour la démocratie; quel que fût le
 es vainqueur, le peuple trouverait des maîtres impi-
 Ce quinous apparaît comme étant la plus haute
 4 mission de l'État, c'est de défendre la liberté de
@@ -1765,7 +1765,7 @@ L. (1) Les anciens avaient bien observé l'influence des bases éeono-
 
 discipline est difficile à imposer à une population qui se livre au commerce maritime. {Politique, livre IV, chapitre 3)
 
-que de supprimer dans l'enseignement tout ce qui
+[p. 66] que de supprimer dans l'enseignement tout ce qui
 tend à augmenter la force du pouvoir central. Marx
 avait bien raison quand, en 1855, (1) il signalait
 l'opportunité de créer, avec l'aide purement financière du Trésor public, des écoles soustraites à la
@@ -1789,7 +1789,7 @@ toutes les mesures anticléricales que propose le
 1% Dans l'adresse de l'Internationale, traduite sous le titre:
 Commune de Paris, pages 36-43.
 
-il vieux parti radical, lorsque celui-ci se trouve, par
+il [p. 67] vieux parti radical, lorsque celui-ci se trouve, par
 hasard, porté au pouvoir, Mais dans ces derniers
 2 xnpe, depuis que l'on a tant disserté sur ce que
 5 permet et ce que défend la lutte de classe, quelques ES
@@ -1814,7 +1814,7 @@ identifié les partis et les classes. Kautsky lui-même
 siècle, la différenciation économique existant entre
 whigs et tories allait toujours en décroissant et que
 à (@Kautsky. Parlementarisme et socialisme, page
-finalement elle devint inutile à considérer pour dis-.
+[p. 68] finalement elle devint inutile à considérer pour dis-.
 tinguer les partis. Il semble que le progrès de l'économie capitaliste ait pour effet de produire un plus
 grand mélange des couches sociales et d'effacer les
 marques professionnelles: s'il y a une plus grande
@@ -1838,7 +1838,7 @@ Le socialisme renferme des éléments spirituels et À
 
 rie ce nsrs
 
-tou; au moin en renferme-t-iken tant qu'il est inté- te
+[p. 69] tou; au moin en renferme-t-iken tant qu'il est inté- te
 je ressé au développement de la démocratie; car NE
 a démocratie n'a essentiellement que des fins spiriD tuelles: la liberté, le droit pour tous, etc. Je sais “5
 bien que pour Marx le socialisme n'est pas un:
@@ -1862,7 +1862,7 @@ L. _chent à développer l'esprit de liberté et à augmen_ ter les garanties ju
 leur attitude les éloigne des considérations économiques. Les socialistes ont aussi à lutter contre les
 
 mêmes ennemis que les démocrates et ils partiD #3 (1) Marx. La lutte des classes, page
-cipent à toutes les luttes pour la liberté, comme
+[p. 70] cipent à toutes les luttes pour la liberté, comme
 s'ils étaient, ainsi que les démocrates, affranchis du
 sentiment spécifique de classe.
 La lutte contre le militarisme est la plus difficile
@@ -1888,7 +1888,7 @@ des hommes appartenant à toutes les classes de la
 société et à des partis très opposés s'étaient réunis
 4 en vue de poursuivre une œuvre qui pouvait produire de très grands résultats pratiques et démocratiques. Les socialistes qui ont cru que le dogme de
 
-Jalutte de classe s'opposait à leur participation à ce
+[p. 71] Jalutte de classe s'opposait à leur participation à ce
 5 grand combat se sont montrés plus scrupuleux sur de
 leurs principes que n'avaient été les rois de France: po,
 ceux-ci, malgré leur dévotion, s'allièrent bien

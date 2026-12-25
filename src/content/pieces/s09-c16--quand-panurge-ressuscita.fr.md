@@ -5,7 +5,7 @@ lang: fr
 title: Quand Panurge ressuscita
 author: pierre-mille
 isAvertissement: false
-wordCount: 29838
+wordCount: 41792
 ---
 quand Panurge ressuscita
 paraissant seize fois par an
@@ -224,7 +224,7 @@ aucune vanité, puisque nul éloge peut égaler la
 puissance divine. C'était comme si quelqu'un eût appelé
 le grand Salomon « capitaine de cent hommes JérachSatan fut déçu de ce côté. Mais Joël lui donna des consolations. Ayant été miraculé, il en éprouva beaucoup
 
-d'orgueil. « Car, songea-t-il, si la faveur divine s'est
+[p. 19] d'orgueil. « Car, songea-t-il, si la faveur divine s'est
 manifestée sur moi d'une façon si singulière, c'est que
 j'en suis exceptionnellement digne. Le Dieu d'Israël n'a
 pas voulu que le fils du grand-prêtre Alkimos fût défiguré. Je ne m'en étonne pas. Quelque chose, sans parler
@@ -253,7 +253,7 @@ bien mieux fait de multiplier des gâteaux; les plus
 je gran' - qu'il aurait dû les faire encore plus grands,
 
 quand Panurge ressuscita
-très forts, très riches, très aimés: des rois! Et la plèbe,
+[p. 20] très forts, très riches, très aimés: des rois! Et la plèbe,
 puisque les meilleurs ne pouvaient s'entendre, ne formant pas les mêmes vœux, demeurait paresseuse,
 inerte et mécontente; elle avait seulement le sentiment
 vague qu'elle était lésée, sans savoir pourquoi; elle ne
@@ -295,7 +295,7 @@ Jérach se dirigea vers Jésus qui priait, et lui dit:!
 
 — Oui, répondit-il tristement. Mais si pourtant jaccède à leur désir, ils n'apprendront rien. Ils deviendront
 
-pareils aux brutes. Pareils aux sauvages qui sont làbas, plus loin que l'Égypte, au Midi.
+[p. 21] pareils aux brutes. Pareils aux sauvages qui sont làbas, plus loin que l'Égypte, au Midi.
 
 — Parfaitement! acquiesça Jérach-Satan. Ce miracle
 sera immoral. Mais si tu ne fais pas ce miracle, ils ne
@@ -338,7 +338,7 @@ opérations ?
 
 quand Panurge ressuscita HONTE
 
-— Je ne sais pas, répondit Jésus, stupéfait lui-même
+[p. 22] — Je ne sais pas, répondit Jésus, stupéfait lui-même
 de ne pas savoir.
 
 Il ne pouvait pas savoir, parce que Dieu ma pas
@@ -376,7 +376,7 @@ toi... C'est donc que tu es le Messie?
 
 Et l'on dit que celui-là s'appelait Jean.
 
-la Centenaire
+[p. 23] la Centenaire
 Ce fut vers la fin du second empire un grand bonbeur dans ma famille, et un grand scandale chez les
 . Rouges, lorsqu'il fut avéré que madame Espérandieu
 allait régulièrement le dimanche à la messe. Pour moi, je
@@ -401,7 +401,7 @@ de balustres et de vases d'où sortaient des fleurs de
 pierre. C'était derrière ces balustres qu'avait été jadis
 
 quand Panurge ressuscita
-le palais du roi. Mais elle ne menait plus à rien, l'avenue, à rien qu'à des terrains vagues, découpés en lots
+[p. 24] le palais du roi. Mais elle ne menait plus à rien, l'avenue, à rien qu'à des terrains vagues, découpés en lots
 qui ne se vendaient pas. Les deux derniers arbres,
 unissant leur cime en berceau, formaient une arche
 énorme qui s'ouvrait sur le vide; et il me semblait que
@@ -427,7 +427,7 @@ meilleur que j'aie connu est celui de Sa Majesté l'Empe-
 qu'il n'était qu'empereur et mauvaise copie de loriginal. Mais, comme la plupart des petits bourgeoïs élevés
 pendant la révolution, alors que les églises étaient fer-
 
-_mées et que les communautés enseignantes demeuraient -
+_mées [p. 25] et que les communautés enseignantes demeuraient -
 « en sommeil » si j'ose emprunter à leur concurrence
 une expression caractéristique, elle n'avait aucune re-:
 ligion, et ne s'était jamais souciée de s'en faire une à
@@ -459,7 +459,7 @@ de de saint Jean, dont elle disait qu'elle n'y
 
 quand Panurge ressuscita@
 
-pas l'esprit métaphysique. Mais elle avait beaucoup
+[p. 26] pas l'esprit métaphysique. Mais elle avait beaucoup
 d'affection pour la plupart des phrases de « FOrdinaire » et me les répétait d'un ton que j'ai encore dans
 les oreilles: « … Oui, grand Dieu, nous osons vous le
 dire, il y a plus ici que tous les sacrifices d'Abel,
@@ -493,7 +493,7 @@ moyen de poulies, avec les verres, les assiettes de porcelaine, les plats, les c
 , sur un signe du roi. Il y avait aussi des glaces, des
 sofas, des choses que je ne veux pas te dire mon petit.;
 
-Parfois le roi allait chasser au bois du Vert, de l'autre
+[p. 27] Parfois le roi allait chasser au bois du Vert, de l'autre
 
 côté de la Seine, et à cette époque il n'y avait pas de
 pont. Le roi s'embarquait avec sa cour, sa meute, ses
@@ -526,7 +526,7 @@ voyant sans cesse recommencer, se retrouvant en république, après avoir vu cro
 . pires, et toujours en vie, elle, avec les mêmes membres,
 
 quand Panurge ressuscita
-le même corps, le même esprit droit, étroit, entêté,
+[p. 28] le même corps, le même esprit droit, étroit, entêté,
 tranquille, et presque la même robe de soie pucé, elle
 perdit sa crainte de la mort, et celle du Très-Haut.
 
@@ -556,7 +556,7 @@ C'est toujours comme ça.
 Seulement, quand je suis dans un mode philosophique, je me demande tout de même à quel moment
 madame Espérandieu fut en enfance.
 
-quand ils soulevèrent la Russie.;
+[p. 29] quand ils soulevèrent la Russie.;
 Ceci se passa quand les révolutionnaires s'insurgèrent
 à Moscou.
 
@@ -585,7 +585,7 @@ reflétée sur la neige, lui entrait dans la cervelle comme
 un paquet de clous.
 
 quand Panurge ressuscita
-Aphanase Ivanovitch Sozonof avait été, vers l'année
+[p. 30] Aphanase Ivanovitch Sozonof avait été, vers l'année
 1880, un révolutionnaire excessivement dangereux. Je
 veux dire qu'avec ses amis, il parlaït de la nécessité de
 rétablir quelque honnêteté dans une administration
@@ -615,7 +615,7 @@ pas de marques. En hiver, on l'avait laïssé sans feu,
 lui enlevant ses couvertures. Il avait dû manger des
 choses immondes. Peine aussi dure, peut-être: on l'avait
 
-privé de livres. Et voilà que maintenant il était libre,
+[p. 31] privé de livres. Et voilà que maintenant il était libre,
 
 dans une Russie — ce fut ce qu'un employé de la forteresse lui murmura mystérieusement à l'oreille — où la
 révolution, cette révolution pour laquelle il avait souffert, fleuronnait de toutes parts. Son cœur était gonflé
@@ -654,7 +654,7 @@ forçait à planter des betteraves au lieu de blé. Les betteraves, ça ne se ma
 manger!
 
 quand Panurge ressuscita SRE
-:. — Mais, dit Aphanase, c'est de la très mauvaise économie politique. Il vous payait ces betteraves, le propriétaire, il vous payait pour travailler dans sa fabrique?
+:. [p. 32] — Mais, dit Aphanase, c'est de la très mauvaise économie politique. Il vous payait ces betteraves, le propriétaire, il vous payait pour travailler dans sa fabrique?
 
 Les paysans le regardèrent comme s'il parlait un langage incompréhensible. Ils crièrent en riant toujours:.
 
@@ -687,7 +687,7 @@ rougi au feu.
 
 Aphanase Ivanovitch s'aperçut qu'ils tuaient sans
 
-- songer à vaincre, et qu'ils pillaient sans conquérir. Il
+[p. 33] - songer à vaincre, et qu'ils pillaient sans conquérir. Il
 fut pris d'une grande inquiétude.
 
 A la fin, les raïls d'acier furent rétablis sur leurs traverses, la locomotive s'ébranla. Aphanase put gagner
@@ -722,7 +722,7 @@ ce fut tout. Aphanase Ivanovitch s'écria, plein d'horreur:
 
 quand Panurge ressuscita VOATEER. A
 
-êtes cause de la mort de ces pauvres gens. J'aime
+[p. 34] êtes cause de la mort de ces pauvres gens. J'aime
 
 mieux... j'aime mieux les autres!
 Mais comme il se dirigeait vers les soldats, il vit un
@@ -744,7 +744,7 @@ faveur d'être réintégré, comme prisonnier d'État, dans
 la forteresse de Schlüsselbourg, que j'ai quittée il y a
 une semaine... »
 
-la véridique histoire de Bellamano
+[p. 35] la véridique histoire de Bellamano
 Je vais vous raconter l'histoire authentique de Bellamano, bandit corse.
 
 Bellamano, du village de Roccanera, fit preuve dès
@@ -772,7 +772,7 @@ Bellamano possédait d'ailleurs de fort belles propriétés qu'il gérait avec s
 châtaigniers, trois fermes, un vignoble, un cheptel nombreux. Il pouvait s'asseoir sous plusieurs figuiers; il s'y
 
 quand Panurge ressuscita.
-asseyait comme un sage et réjouissait alors ses yeux
+[p. 36] asseyait comme un sage et réjouissait alors ses yeux
 de la vue des brebis pleines et des chèvres dont un lait.
 abondant durcissait les tétines pointues. Il est vrai que
 ses différends avec la justice l'empêéchaïent en apparence d'administrer lui-même les biens dont le ciel
@@ -805,7 +805,7 @@ contre les ponts et chaussées. La famille de Bellamano,
 toujours dirigée par lui du fond du maquis, eut encore
 d'autres relations heureuses avec les tribunaux. C'est
 
-ainsi qu'elle gagna plusieurs procès de mitoyenneté et
+[p. 37] ainsi qu'elle gagna plusieurs procès de mitoyenneté et
 fit, à la captation d'une source par un voisin dominant,
 une opposition couronnée de succès. Bellamano contri-
 - bua également par ses efforts au voyage en Guyane
@@ -834,7 +834,7 @@ avec tant de fonctionnaires, tous si parfaits dans l'exer_cice de leurs devoirs,
 Corse pour s'établir à Marseille. Il trouva, sur les allées
 
 quand Panurge ressuscit@
-de Meilhan, un logis modeste maïs confortable, etde
+[p. 38] de Meilhan, un logis modeste maïs confortable, etde
 tous points agréable à ses goûts. L'agitation de la ville
 lui plut, le climat lui parut presque aussi doux que celui
 de la Corse, et il sentait passer Sur sa tête, comme dans
@@ -864,7 +864,7 @@ lettres enthousiastes, l'objet d'art que lui avait décerné
 le fonctionnaire du second Empire, et l'épingle de era
 vate du souverain étranger.
 
-— Je vais de ce pas déposer plainte, dit Bellamano.
+[p. 39] — Je vais de ce pas déposer plainte, dit Bellamano.
 Ê — Pourquoi faire? lui demanda-t-on.
 
 — Belle question! répondit-il. Pour faire arrêter les
@@ -906,7 +906,7 @@ retourner dans le maquis!
 Il y retourna. Mais sa santé était détruite par de si
 déplorables spectacles, et il mourut bientôt le cœur brisé.
 
-, l'amant discret
+, [p. 40] l'amant discret
 
 … — C'est une chose certaine, mon cher, me dit
 
@@ -933,7 +933,7 @@ une rive, tirait nonchalamment l'extrémité droite. L'extrémité gauche était
 l'impressiôn la plus profonde. Touloumès me l'avait
 présenté comme « le Monarque ». Le Monarque portait
 
-des espadrilles sur ses pieds sans chaussettes, un vieux
+[p. 41] des espadrilles sur ses pieds sans chaussettes, un vieux
 
 pantalon retenu par une ficelle rouge, et sa chemise de
 
@@ -975,7 +975,7 @@ nus les galets noyés restaient chauds, demeurés en
 contact avec ceux de la berge, avec les rocs surchauftés
 des collines, avec toute la terre ivre de soleil. Parfois
 
-quand Panurge A
+quand Panurge [p. 42] A
 des racines de saule, souples et chevelues, s'enroulaient es
 autour de moi, exprès je l'aurais juré, et j'en frissonpais
 d'inquiétude et de plaisir. De très petits poissons, qui
@@ -1006,7 +1006,7 @@ Midi, la chasse est toujours ouverte — de pêches
 chaudes de couleur et tièdes de chair, et de pain dont
 la croûte cuite à la mode provençale était dureà casser
 
-"+3 les dents. Le tout arrosé de vin blanc de vieilles vignes.
+"+3 [p. 43] les dents. Le tout arrosé de vin blanc de vieilles vignes.
 
 Autour de nous, le paysage était indiscipliné à croire
 
@@ -1049,7 +1049,7 @@ Cette définition du régime monarchique avait le
 conception que les peuples s'en sont faite, depuis que
 
 quand Panurge ressuscita
-le roi Dagobert est mort. Je fis signe que je commen- Te,
+[p. 44] le roi Dagobert est mort. Je fis signe que je commen- Te,
 çais à comprendre. —
 Nous nous sommes mis à deux pour manger mes
 terres, continua-t-il, le phylloxéra et moi; mais je fis
@@ -1079,7 +1079,7 @@ quoi M. Beauvoisin étant rentré à l'improviste, je m'en
 fermai dans une grande armoire, dont sa femme mit la
 clef dans sa poche.
 
-Tu vas voir, cria Touloumès, orgueilleusement.
+[p. 45] Tu vas voir, cria Touloumès, orgueilleusement.
 
 — Je m'arrangeai comme je pus pour dormir. Une
 nuit est bien vite passée. Mais croiriez-vous, monsieur,
@@ -1119,7 +1119,7 @@ inventé cette histoire ensemble, et qu'ils pensaient que
 je ne la croirais pas. Mais ils n'en avaient point souci,
 la trouvant belle.
 
-l'inventaire A
+[p. 46] l'inventaire A
 C'était du côté de Marseille, au moment où l'État faisait procéder aux inventaires d'églises, après le vote de
 la loi de séparation.:
 .… L'inspecteur de l'enregistrement et le substitut
@@ -1143,7 +1143,7 @@ place !
 L'inspecteur de l'enregistrement hocha la tête, sans
 rien dire. Mais le substitut fit observer que telles étaient
 
-les âpres nécessités de la discipline; que si les officiers
+[p. 47] les âpres nécessités de la discipline; que si les officiers
 refusaient de prêter leur concours au gouvernement
 
 pour les inventaires, ils n'auraient plus aucune raison
@@ -1182,7 +1182,7 @@ chrétien pratiquant. Le sol était devenu montueux. Aux
 verts avaient succédé. Sous les ronciers aux feuilles
 
 quand Panurge ressuscita
-poilues, roussies par les frimas, quelques violettes
+[p. 48] poilues, roussies par les frimas, quelques violettes
 ouvraient leurs bons yeux. Le substitut dit enfin:
 
 — Nous sommes arrivés. Je crois que voilà Riboux.
@@ -1221,7 +1221,7 @@ les herbes. Puis tout redevint tranquille.
 
 Mais l'inspecteur de l'enregistrement et le substitut
 
-préférèrent n'avancer qu'à ses côtés, par prudence. Ils
+[p. 49] préférèrent n'avancer qu'à ses côtés, par prudence. Ils
 arrivèrent ainsi au village, et le commandant, regardant ses hommes, cria tout d'un coup:
 
 Les cavaliers restaient sur leurs chevaux, immobiles;
@@ -1390,7 +1390,7 @@ Il ajouta cependant, après avoir réfléchi:
 
 — En été, il y a quelqu'un! )
 
-Geïte communication causa une sorte de soulagement.
+[p. 51] Geïte communication causa une sorte de soulagement.
 
 — C'est M. Léon, l'employé aux tramways de Marseille. Vous le connaissez bien, peut-être? Il est chasseur.. alors il vient le dimanche, des fois, pour la
 chasse aux tourdes. Et le conseil municipal lui loue la
@@ -1429,7 +1429,7 @@ facteur. Il s'était décidé à attendre la suite des événements, comme le co
 la grande curiosité qui est au cœur des hommes.
 
 quand Panurge ressuscita
-— Il me faudrait cependant un sapeur du génie et à
+[p. 52] — Il me faudrait cependant un sapeur du génie et à
 une hache! insista l'inspecteur.
 Le commandant n'eut pas l'air d'entendre. Mais le
 facteur donna tout bonnement un grand coup de pied …
@@ -1459,7 +1459,7 @@ et un peu terrifiée en même temps. 3)
 Au-dessus du cadre, et comme suspendus à l'ombre
 de la voûte, luisaient deux yeux farouches, démoniaques, pleins de flammes vertes.
 
-— Dites donc, vous, là-haut! répéta le commandant.
+[p. 53] — Dites donc, vous, là-haut! répéta le commandant.
 Les yeux ne clignèrent même pas, mais une alouette,
 entrant par la porte ouverte, commença de siffler
 furieusement. Puis d'autres alouettes vinrent, et des
@@ -1486,7 +1486,7 @@ Mais le véritable inspecteur remplit tout de même
 son papier d'inventaire, parce que les formes sont
 saintes et inyariables.
 
-où Panurge causa de la loi de séparation
+[p. 57] où Panurge causa de la loi de séparation
 
 entre l'Église et l'État
 
@@ -1511,7 +1511,7 @@ queue, mie ni goutte, croûte ni point.
 un grand miracle! Depuis plus de cent années, nous
 
 quand Panurge ressuscita
-; étions déclarés patrons et ministrateurs des de de À
+; [p. 58] étions déclarés patrons et ministrateurs des de de À
 cette île Sonnante, comme aussi des Papefigues et des
 Judegauts. C'était nous qui leur disions: « Allez à cette
 place et ils y allaient, et: « Voici quelle est votre
@@ -1543,7 +1543,7 @@ nois, et qu'ainsi ne pouvons accepter que dérisoirement
 ils nous donnent la liberté, puisqu'ils nous devraient
 obéir. —
 
-Vouère, demanda Panurge. Mais paravant étiez_ vous leurs maîtres?
+[p. 59] Vouère, demanda Panurge. Mais paravant étiez_ vous leurs maîtres?
 — Non pas, fit Albian Camar, car ils nous payaïient.
 — Et manquiez-vous à leur obéir?
 — Cela n'était point aisé.
@@ -1570,7 +1570,7 @@ Belle demande! dirent les Lanternoïis: en lanter- -
 nois; et ainsi l'avions débattue entre Lanternois, dans
 
 quand Panurge ressuscita 4 es,
-l'Assemblée lanternoise, tout à la bonne manière Jante
+[p. 60] l'Assemblée lanternoise, tout à la bonne manière Jante
 noise, qui n'est pas briève. EN
 
 — Je vois déjà, fit le sage Pantagruel, que cer
@@ -1609,7 +1609,7 @@ le truchement que les Lanternois nourrissaient chez « vous? À
 — Seigneur, répondit Camar, c'est vous qui l'avez
 dit.
 
-où Panurge rencontra gens du Midi
+[p. 61] où Panurge rencontra gens du Midi
 Paris avec 300.000 hommes, pour
 forcer le gouvernement à mettre un
 terme à la mévente des vins.
@@ -1632,7 +1632,7 @@ galantement dans leurs naufs Pantagruel, Panurge,
 Ponocratès, frère Jean des Entommeures et tous les
 
 Se quand Panurge ressuscita
-autres. Mais paraissait ce pauvre Anarque tout emberrelucoqué, fort ébahi, et perplexe comme un écheveau
+[p. 62] autres. Mais paraissait ce pauvre Anarque tout emberrelucoqué, fort ébahi, et perplexe comme un écheveau
 de laine sur quoi vient de se coucher une portée de
 chats. —
 Que ferai-je, se disait-il, que ferai-je? Mieux aimerais être crieur de sauce verte, houssepaillier, botteleur
@@ -1656,7 +1656,7 @@ tout foupi. -
 ces pauvres extravagants dont est parlé au livre De frigidis et maleficiatis, lesquels ne peuvent boîre de vin?
 Viens-t'en, frère Jean! Quittons ce pays! Je me sens
 
-mourir de pépie, la gorge me sèche, j'ai la fressure
+[p. 63] mourir de pépie, la gorge me sèche, j'ai la fressure
 _encollée. Ils ne boivent pas de vin! Ce sont fous, mon
 bel ami; ce sont félons, ce sont diables flammivomes.
 - ne boivent pas de vin! Viens-t'en, frère Jean, vienst'en!
@@ -1686,7 +1686,7 @@ marri, je m'exposerai tout à trac à graves tourments
 péjoratifs de tique-torche-lorgne-tape avec ces quatre
 
 quand Panurge ressuscita or
-cents millions d'Albingois, leurs femmes, leurs petits,
+[p. 64] cents millions d'Albingois, leurs femmes, leurs petits,
 et leur grand chef Loupgarou. C'est un géant très épouvantable et farouche: il porte bonne barbe bougrisque,
 et monte es arbres.
 
@@ -1723,7 +1723,7 @@ mes pensements, tout neuf, car j'ai l'imaginoire en
 mouvement. Dégrevez aiguillons de beuverie. Donnez
 primes et compenses à tous producteurs et fabricateurs
 
-de jambons, langues fumées, porreaux, oignons, cibots,
+[p. 65] de jambons, langues fumées, porreaux, oignons, cibots,
 
 moutarde en pots,
 
@@ -1761,7 +1761,7 @@ sucre, on y met de tout: ce sont ces Albingois euxmêmes qui le disent. Est-ce d
 
 quand Panurge ressuscita FRS
 
-Ce sont ces Albingois eux-mêmes qui le disent: est-ce
+[p. 66] Ce sont ces Albingois eux-mêmes qui le disent: est-ce
 du vin? J'allais en faire d'une belle!
 
 donc, ainsi qu'un enfant une balle de feurre, jeta
@@ -1776,7 +1776,7 @@ Et ainsi manquèrent les Albingois à faire boïre leur
 vin, par cette male erreur d'avoir dit eux-mêmes qu'il
 était dépravé.
 
-Foù Panurge calomnia un élément
+[p. 67] Foù Panurge calomnia un élément
 
 .… ayant passé le pays d'Outre, qui est plus
 loin que tout, comme de son nom pouvez inférer, arrivèrent Pantagruel et Panurge, sans compter les autres,
@@ -1801,7 +1801,7 @@ viandes blanches; d'autres, viandes rouges et pain tarabiscoté; d'autres, légu
 . d'amour, qui sont tomates, ou pois verts, haricots,
 
 quand Panurge ressuscita
-fèves, à condition que soient en purées; et vénèrent
+[p. 68] fèves, à condition que soient en purées; et vénèrent
 toutes purées, excepté purée septembrale. Mais l'ignorait Pantagruel, sans quoi fût parti tout à trac, tête
 devant, pieds ballants, coudes au corps, et sans regarder derrière.
 Et quand vint le soir, fit ce bon géant, qui ne craignait rien, fors Dieu et le vide en son estomac, dresser
@@ -1824,7 +1824,7 @@ attendre, buvez un coup.
 Ce que disant, leur versa un plein gobelet. Aussi bien
 il en but deux.
 
-Pie Mais les Quinte-Essents, par grande horreur, repous__ sèrent les gobelets, faisant signe qu'ils étaient en peur
+Pie [p. 69] Mais les Quinte-Essents, par grande horreur, repous__ sèrent les gobelets, faisant signe qu'ils étaient en peur
 . de mourir.
 
 — Eh quoi, fit Panurge, eh quoi? Pensez-vous que ce
@@ -1859,7 +1859,7 @@ monde et dans l'autre. Et pour ce, buvons de l'eau.
 — Vouère! dit Panurge indigné. Croyez-vous en Dieu?
 
 RAS quand Panurge ressuscita
-Seigneur, répondirent-ils, nous le révérons, servons fes
+[p. 70] Seigneur, répondirent-ils, nous le révérons, servons fes
 — Et ne savez-vous point, continua Panurge, que
 Dieu est l'ennemi de l'eau, pour ce qu'il ne l'a point
 — Nous ne le savons pas, répondirent-ils, et même
@@ -1900,7 +1900,7 @@ Cette page de l'histoire de Panurge ne se trouvantque
 dans la Pantagruéline Prognostication doit avoir prédit
 une conversation de notre temps.: RMS
 
-: l'automobile du touriste
+: [p. 75] l'automobile du touriste
 
 … Mon ami le chauffeur m'avait dit:
 
@@ -1934,7 +1934,7 @@ C'était une petite promenade: 150 kilomètres à partir
 
 quand Panurge ressuscita A
 
-de la ville d'eaux où nous nous trouvions. Un rien pour
+[p. 76] de la ville d'eaux où nous nous trouvions. Un rien pour
 
 une automobile qui marche « très lentement ». Je consentis, sur la foi des traités.
 
@@ -1970,7 +1970,7 @@ Puis nous arrivâmes sur un plateau sauvage.La machine
 marcha plus vite, comme d'elle-même. Puis nous parvinmes à l'autre pente, celle qui descendait, et nous
 nous laissâmes aller. Ce n'était pas notre faute: puisque
 
-ça descendait! Nous eûmes l'impression d'être un torrent, d'être irrésistiblement forts, d'absorber cinq cent
+[p. 77] ça descendait! Nous eûmes l'impression d'être un torrent, d'être irrésistiblement forts, d'absorber cinq cent
 mille barriques d'oxygène par seconde, de nous joyeusement nourrir, comme des dieux immortels, d'une flamme
 impalpable et vivifiante. Vite, vite, vite! Nous ne distinguions plus rier de l'univers. D'abord parce que nous
 avions mis de grosses lunettes noires; ensuite parce que
@@ -2003,7 +2003,7 @@ un mortel, et je dois me casser la figure, mais ça n'est
 égal, puisque je mourrai fou de joie. Et puis, du reste,
 la mort, ça n'existe pas. Il n'existe que le mouvement,
 
-le mouvement éternel et infini. Et je suis dans lemou.
+[p. 78] le mouvement éternel et infini. Et je suis dans lemou.
 Je jure à la face du ciel que jamais ni la Pologne sous
 Auguste de Saxe, ni l'Angleterre un jour de bankholiday ou même de jubilé, ni les nègres de Brazzaville
 au Congo le quatorze juillet, n'ont été plus totalement
@@ -2032,7 +2032,7 @@ bien. Après quoi, il me dit:.
 Encore sur la terre, je le suppose, et je trouve même
 que c'est inattendu. AU 2028
 
-.: Mais nous vimes justement, à cet instant opportun,.
+.: [p. 79] Mais nous vimes justement, à cet instant opportun,.
 A un homme qui descendait une côte à bicyclette, les
 
 7 pieds au repos sur ses pédales. Il venait de cueillir des
@@ -2074,7 +2074,7 @@ château de Polignac qui est sur un rocher, à 820 mètres
 À d'altitude? Ni la cathédrale, qui est à 700, grande
 
 quand Panurge ressuscit@
-- comme deux fois Notre-Dame de Paris, et aussi haute
+[p. 80] - comme deux fois Notre-Dame de Paris, et aussi haute
 ni la Vierge, qui est si laide, mais encore au-dessus de
 la cathédrale; ni le musée Crozatier, qui a cent cinquante mètres de long, et où il y a le crâne de la Denise,
 les débris du temple romain, des tableaux de Le Nain;
@@ -2105,7 +2105,7 @@ Gaytte, à Saint-Paulien. Elle a toujours des perdreaux,
 du vin de côte, et l'eau y est fraîche. Or, de l'eau très
 fraîche est indispensable pour battre une bonne ab41180
 
-sinthe. Tenez, nous suivons la via Bolena. Elle passait
+[p. 81] sinthe. Tenez, nous suivons la via Bolena. Elle passait
 
 par Craponne et tombait sur le Puy.
 
@@ -2142,7 +2142,7 @@ pût s'abstraire au for de soi-même, et riait trop fort
 : pour qu'on ne désirât point savoir de quoi il riait, mais
 
 quand Panurge de
-aussi parce qu'il était tout rayonnant, d'une joie réelle,
+[p. 82] aussi parce qu'il était tout rayonnant, d'une joie réelle,
 innocente et communicative, d'une malignité raillarde de
 et gaillarde, d'une ironie frondeuse de petit bourgeois
 des temps passés. Voilà pourquoi il disaït des choses
@@ -2176,7 +2176,7 @@ expliquer, par des raisons qui lui paraïssaient très fortes, à
 
 ses instances et parce qu'il n'y a pas, en eflet, en
 
-France, de pays plus abondant en beauté que la région
+[p. 83] France, de pays plus abondant en beauté que la région
 du Puy, je décidai de prolonger mon séjour.
 Et j'allai à la Chaise-Dieu, et j'allai à Polignac, et à la
 Voûte, et à la Roche-Lambert, sans compter la Denise,
@@ -2205,7 +2205,7 @@ disais-je, voilà un homme qui a deux métiers, celui de
 - prodigieuse. » On daïgna rire de mon erreur et m'expliquer qu'un cafetier n'est pas un homme qui tient un
 
 quand Panurge ressuscit@
-café, mais au contraire celui qui va au café. C'est un à
+[p. 84] café, mais au contraire celui qui va au café. C'est un à
 titre honorifique et difficile à mériter. Pour l'acquérir, il
 ne suffit pas de prendre l'apéritif deux fois par jour,
 la demi-tasse de même et quelques bocks. Tout le
@@ -2233,7 +2233,7 @@ idée de ma bienveillance et de ma sagesse.
 C'est sans doute pourquoi il me dit un soir::
 — Nous pourrions peut-être y aller boire une bouteille
 de champagne, dans cette boutique?
-C'était pour lui une partie fine, quelque chose d'extraordinaire, ayant l'attrait de la nouveauté. Devant sa
+C'était pour lui une partie fine, quelque chose [p. 85] d'extraordinaire, ayant l'attrait de la nouveauté. Devant sa
 
 propre porte il hésita un petit moment, et murmura par
 manière d'excuse : —
@@ -2273,7 +2273,7 @@ dans votre genre.
 Je ne protestai pas contre cette assimilation, qui était
 
 TT) quand Panurge Fesstscie ORPI
-affreuse. C'était vrai: il n'y avait entre lui et moi qu'une QE:
+[p. 86] affreuse. C'était vrai: il n'y avait entre lui et moi qu'une QE:
 Sue différence de degré.
 M. Oustachon passa ensuite une bonne à me ».
 réciter ses œuvres. Il avait fait des vers « à la façonde
@@ -2289,7 +2289,7 @@ affection sincère, et sans gaité, comme la plupart des
 comme beaucoup d'autres, un Français gâché. Et
 comme il était très intelligent, il le savait. C'était très « douloureux. #74
 
-aux Eyzies
+[p. 87] aux Eyzies
 reliques d'ancêtres ,
 
 On m'avait dit: « Il faut aller aux Eyzies, sur les
@@ -2312,7 +2312,7 @@ nasses de jonc sèchent appuyées aux saules, sans doute
 toute plate et fertile, mais étroite: il ne faut pas une
 
 quand Panurge ressuscita:
-demi-heure à pied pour la traverser. Des murailles de
+[p. 88] demi-heure à pied pour la traverser. Des murailles de
 roches la ceignent et l'isolent, des murailles abruptes,
 plus qu'abruptes: elles ont des balcons, des consoles
 qui surplombent. Même les hommes modernes ont profité de ces balcons et de ces consoles. La plupart de
@@ -2340,7 +2340,7 @@ idées. Et quand elles sont encore toutes petites, toutes
 frêles, élles ont la beauté, la joie, l'imprudence des
 jeunes enfants.
 
-Des stalactites tombaient des voûtes. Restées toutes
+[p. 89] Des stalactites tombaient des voûtes. Restées toutes
 
 fraîches, presque vierges encore des souillures qu'apportent les flambeaux des hommes dans ces réduits
 souterrains à peine explorés, elles brillaient de petites
@@ -2371,7 +2371,7 @@ approfondi, travaillé longuement. C'est la caracté-
 - ristique de ces gravures: partout l'œil a été pris, visiblement, comme point de départ du dessin tout entier,
 
 : quand Panurge
-et l'artiste a su que c'était là, avant toutes choses, que
+[p. 90] et l'artiste a su que c'était là, avant toutes choses, que
 sont la vie et la beauté. Les proportions, presque
 partout, sont gardées avec une science inattendue, quelle
 que soit la taille de l'animal. Chose étonnante: plus
@@ -2403,7 +2403,7 @@ crocs. Des traits d'ocre rouge et jaune, de manganèse
 en plusieurs lieux, rappellent la silhouette d'une case
 ou d'une tente; et sur une paroi, isolé, tragique, avec
 
-deux trous noirs à la place des yeux, apparaït quelque
+[p. 91] deux trous noirs à la place des yeux, apparaït quelque
 
 ose qui ressemble terriblement à un crâne humain.
 
@@ -2455,7 +2455,7 @@ Les autres demeurèrent, et furent domptés par une race
 nouvelle.
 
 quand Panurge ressuscita
-Elle venait d'Orient, édifiait avec des pierres géantes -
+[p. 92] Elle venait d'Orient, édifiait avec des pierres géantes -
 les monuments barbares que nous appelons les dolmens et les menhirs, polissait des outils de pierre, semait l'orge et le blé, tissait des vêtements, asservissait
 les bêtes au lieu de les chasser; et toute pénétrée
 d'effroi devant les esprits perfides qu'elle croyait voir
@@ -2480,7 +2480,7 @@ comme jadis Luther à la Diète de Worms: « Me voici, « moi! Etje ne puis êtr
 
 Je ne sais pas si l'on me pardonnera cet étonnement
 devant le mystère des Eyzies, niles pensées qu'il m'a
-suggérées, et qu'on n'attendait pas sans doute. Je dois «
+suggérées, et qu'on n'attendait pas sans doute. Je dois [p. 93] «
 pourtant ajouter encore quelques mots. On possède,
 gravé sur un de renne, le portrait de cet homme
 … primitif, qui eut l'honneur infini de donner à l'humanité
@@ -2498,7 +2498,7 @@ expression désespérée le grand rire triomphant du
 chasseur. Ce fut là peut-être la plainte suprême et inconsciente d'un fils de ces artistes des cavernes. Mais
 en même temps, il avait prouvé de la sorte la survi_ vance de leur race.
 
-Sainte-Hélène
+[p. 94] Sainte-Hélène
 
 Je viens d'apprendre, comme tout le monde, que
 l'Angleterre, par raison d'économie, et parce que toute
@@ -2552,7 +2552,7 @@ lequel ils n'eussent été pour rien, et plus grand qu'eux.
 crainte. Elle s'est mise toute contre lui pour le battre, et
 
 quand Panurge ressuscita
-il était seul, et on l'a renversé. Les peuples étaient
+[p. 96] il était seul, et on l'a renversé. Les peuples étaient
 comme des chats sauvages, avec leurs dents sur un
 grand chien — comme de lâches chats! Ils lenvoyèrent
 dans une île de la mer, une île déserte, et on lattacha
@@ -2583,7 +2583,7 @@ elle est en vérité, immense, infranchissable, sans,
 bornes, autour de l'île rapetissée. Parfois, d'une seule
 vague, cette mer qui ne connaît pas sa force brise des
 
-baleines contre les rochers. Leur carcasse, dépecée par
+[p. 97] baleines contre les rochers. Leur carcasse, dépecée par
 
 les habitants, pourrit; il n'en reste que de grands
 blancs, à moitié broyés, pareils à de l'ivoire; et on les
@@ -2614,7 +2614,7 @@ branches et leurs troncs vers le sol; ils sont là, figés
 dans une attitude immuablement désespérée, battus
 
 es quand Panurge ressuseila
-par le vent fori et triste, pauvres arbres de deuil,
+[p. 98] par le vent fori et triste, pauvres arbres de deuil,
 vraiment douloureux, éloquents, ravagés, bien plus
 touchants que les cyprès noirs et droits qui gardent
 la tombe. APE à
@@ -2644,7 +2644,7 @@ l'avantage de la France — sa figure politique actuelle.
 Le fond de la population est formé par un mélange
 irrégulier de blancs, de nègres et de Chinois; et, pourtant, qui sait s'il ne reste pas, dans les veines de quel-.
 
-peus, parmi cette race, quelques gouttes de sang
+[p. 99] peus, parmi cette race, quelques gouttes de sang
 napoléonien? Qu'est-ce qu'ils vont devenir? Retourne_ ront-ils à la barbarie? Vont-ils, presque abandonnés
 … par leurs maîtres, oublier jusqu'à l'anglais, inventer un
 langage inconnu et neuf, où le nom même de Napoléon
@@ -2662,7 +2662,7 @@ _le coup le plus mystérieux du destin: que l'aigle aux
 ailes cassées soit venu tomber un jour dans cette île où
 les moucherons mêmes ne gardent pas leurs ailes.
 
-les rêves du Bosphore
+[p. 101] les rêves du Bosphore
 
 Le besoïn de repos et la passion toute contraire du
 vagabondage viennent de me conduire à l'autre bout de
@@ -2688,7 +2688,7 @@ eaux qui ruissellent, une fertilité vaste ‘et régulière.
 L'Asie! Sans ce fossé si étroit qu'un vol de mouche
 
 quand Parure ressnsea
-n'en a pas peur, elle aurait débordé sur cette petite,
+[p. 102] n'en a pas peur, elle aurait débordé sur cette petite,
 faible et terne Europe! Mais si le fossé eût été plus EME
 large et la Méditerranée moins peuplée d'îles, combien
 : plus de temps Europe n'eût-elle pas ignoré les grands
@@ -2718,7 +2718,7 @@ romantique, on se remet à vivre au temps où la nef « d'Argo, montée par des 
 ils étaient Grecs! — avançait vers le nord, tâtonnante,
 intrépide, hasardeuse et sublime.
 
-Le Bosphore. — Parler des beautés illustres de cette -
+[p. 103] Le Bosphore. — Parler des beautés illustres de cette -
 porte des eaux? Tout est dit sans doute, et l'on vient
 trop tard. Mais pour les goûter pleinement, pour les
 voir comme les empereurs de la Byzance grecque les
@@ -2749,7 +2749,7 @@ les minarets des mosquées, les dômes innombrables,
 les maisons par dizaines de mille qui s'écroulent en
 
 quand Panurge ressuscit@
-cascades figées sur les pentes de Pera et de Galata,
+[p. 104] cascades figées sur les pentes de Pera et de Galata,
 c'est la beauté de cette eau marine qui frappe, enchante
 et retient comme une sorcellerie, cette eau à la fois
 verte et bleue, luisante, transparente, profonde, comme
@@ -2783,7 +2783,7 @@ avaient pourtant une paradoxale douceur
 — C'était cruel, mais sage. A sa place, j'en aurais
 fait autant.
 
-Il voulait dire, je suppose, que c'est un des principes
+[p. 105] Il voulait dire, je suppose, que c'est un des principes
 
 du gouvernement absolu de ne pas s'entourer de serviteurs trop intelligents. Mais ce principe n'est pas ignoré
 d'autres gouvernements, qui n'ont rien d'absolu. Un
@@ -2822,7 +2822,7 @@ de juin, des conspirateurs chargèrent comme un canon
 
 .
 quand Panurge ressuscia:
-l'essieu d'une voiture rangée derrière les troupes. Le
+[p. 106] l'essieu d'une voiture rangée derrière les troupes. Le
 sultan ne fut pas atteint, mais l'explosion fit une cinquantaine de victimes. Le petit minaret élevé devant la
 grille de la mosquée fut percé comme par un obus. Un
 homme fut tué derrière Abdul Hamid, qui méchappa
@@ -2852,7 +2852,7 @@ triste. Tout à coup un grand cri rauque, sauvage, bref,
 mais répercuté par les murailles: tandis que tous les
 assistants restent muets, ce sont les soldats qui acclament leur souverain, offrent leur vie en présentant leurs
 
-armes. Il vient en effet, précédé de quelques voitures,
+[p. 107] armes. Il vient en effet, précédé de quelques voitures,
 
 l'une vide, les autres contenant des princesses de la:
 cour, formes voilées de noir à peine entrevues. Il vient,
@@ -2888,7 +2888,7 @@ qui a passé quarante ans dans la même chambre sans
 … en sortir une fois, méditant sur les attributs et la gloire
 
 5 quand Panurge ressuscit@
-d'Allah. Une pièce de dix pieds carrés, sans autres
+[p. 108] d'Allah. Une pièce de dix pieds carrés, sans autres
 meubles qu'une écuelle, une natte, un tapis de prière,
 un foyer où je n'aperçois que des cendres froides, Et
 voilà quarante ans, je vous dis, qu'il est là! Je lui fais
@@ -2922,7 +2922,7 @@ dans ce pays de ruines, où si souvent la vie n'a l'air
 que d'un champignon malsain, qui naît en une nuit, et
 sèche avant la fin du jour.
 
-derviches tourneurs et derviches hurleurs
+[p. 109] derviches tourneurs et derviches hurleurs
 Note pour les futurs Guides en Turquie d'Asie. — Il
 
 faut voir à Brousse une mosquée verte incomparable;
@@ -2944,7 +2944,7 @@ et quand, assis dans le kiosque inauguré jadis, en
 présence des imams de la mosquée verte, par son ami
 
 quand Panurge ressuscila
-Loti, on a partagé avec lui le pilaf et les aubergines
+[p. 110] Loti, on a partagé avec lui le pilaf et les aubergines
 farcies, mets nationaux, il conte, il conte, avec un air:
 Charmant de fausse ingénuité, de vieux contes orientaux tout pénétrés de malice, tout parfumés de poésie;
 ou bien il laisse couler les trésors de sa vieille expérience; ou enfin il vous mène chez ses amis les théolo-
@@ -2973,7 +2973,7 @@ sur les placides faces turques: la bouche, les yeux,
 jusqu'aux rides, tout y pétillait de malice. On m'a juré
 qu'il était parfaitement pénétré de la valeur mystique
 
-des rites singuliers auxquels il préside. Je veux bien le
+[p. 111] des rites singuliers auxquels il préside. Je veux bien le
 
 croire; mais alors Allah, dont les desseins sont insondables, a donné à son serviteur une physionomie
 trompeuse. —
@@ -3013,7 +3013,7 @@ chanteurs avec leurs familles, et les spectateurs de
 choix. Autour de la piste, où un plancher fort bien ciré
 
 quand Panurge ressuscit@.
-remplace la sciure de bois, une balustrade, derrière
+[p. 112] remplace la sciure de bois, une balustrade, derrière
 laquelle se tient le public ordinaire. Dans ce publie,
 beaucoup de femmes, les unes voilées, les autres le
 visage découvert, car, chose inattendue, voir tourner
@@ -3042,7 +3042,7 @@ car les fonctions de cheik des derviches sont héréditaires. Dans leur mouvemen
 que deux derviches arrivaient devant le prieur, ils s'arrêtaient, se faisant face, puis se saluaient profondément; et ce tout jeune derviche, qui suivait immédiatement le plus vieux, accomplissait ce cérémonial avec
 une grâce délicieuse, une aisance de petit prince. En « 112 De
 
-- même temps, au premier étage, un chanteur avait commencé à psalmodier l'histoire sacrée du Prophète, sur
+[p. 113] - même temps, au premier étage, un chanteur avait commencé à psalmodier l'histoire sacrée du Prophète, sur
 un ton d'abord sourd et très bas, puis d'une voix qui
 
 s'élevait par degrés. Une flûte fit entendre des soupirs
@@ -3074,7 +3074,7 @@ aussi, mais en décrivant des orbites très lentes autour
 de ce centre à la fois immobile et tourbillonnant; et
 
 quand Panurge Me
-l'on ne pouvait plus penser au monde qu'à ces grandes
+[p. 114] l'on ne pouvait plus penser au monde qu'à ces grandes
 cloches, ces jupes blanches, violettes et vertes, qui
 giraient, giraient, giraient, élargies par le bas. Se
 
@@ -3110,7 +3110,7 @@ tournons donc, pour lui faire plaisir.
 Comme j'étais, tout autant qu'Allah, satisfait de ma
 journée, je m'inclinai avec déférence.
 
-Les derviches hurleurs. — Les derviches hurleurs, du
+[p. 115] Les derviches hurleurs. — Les derviches hurleurs, du
 moins à Brousse, ne hurlent pas: ils dansent et ils chantent. Ceux des musulmans qui se piquent de théologie
 — et il y en a beaucoup — parlent d'eux sans sympathie. Il ne faut pas s'en étonner: des gens qui s'enorgueïllissent de raffiner sur les subtilités de l'exégèse
 coranique ne sauraient éprouver qu'un froid mépris
@@ -3132,7 +3132,7 @@ Les hurleurs ont pris à la lettre ce fier paradoxe sur
 une lettre. Voilà pourquoi les théologiens les méprisent.
 
 quand Panurge ressuscita SRE
-Cela n'empêche pas qu'ils offrent à l'Européen un
+[p. 116] Cela n'empêche pas qu'ils offrent à l'Européen un
 spectacle plus divers que les évolutions des derviches
 tourneurs, plus énervant aussi, et qu'on ne quitte que
 brisé.
@@ -3161,7 +3161,7 @@ et les fidèles, après s'être mis en rang, balancent lourdement leur tête en 
 sorte de double cercle, qui parfois s'élargit, parfois se
 resserre, À des intervalles très courts, la voix des chan-:
 
-teurs se presse et monte; et les fidèles, frappant le sol
+[p. 117] teurs se presse et monte; et les fidèles, frappant le sol
 d'un pied sonore, répondent par une espèce de gémissement sombre et terrible, sorti du fond de leur poicercle se resserre. « Hou! hou! hou! » Et ce hurlement
 
 suit pourtant la ligne de la mélopée, il lui fait une
@@ -3197,7 +3197,7 @@ du temps, leurs traits sont tirés, leurs yeux hagards. Et
 tourner! Mon cerveau s'égare, et je suis obligé de fuir.
 
 quand Panurge ressuscita
-Oui, ces gens sont convaincus; ce ne sont ni des
+[p. 118] Oui, ces gens sont convaincus; ce ne sont ni des
 acrobates, ni des histrions. Pourtant, le lendemain, je
 rencontrai l'un des acteurs de cette scène étrange, Il
 vint à moi avec un bon sourire, les mains tendues:
@@ -3209,7 +3209,7 @@ se faire dire qu'il était un grand artiste. Les mobiles
 des hommes sont toujours plus compliqués qu'on ne
 croit !
 
-La mosquée verte. — Faite de la même matière que
+[p. 119] La mosquée verte. — Faite de la même matière que
 la mosquée d'Omar à Jérusalem, elle est bien moins
 vaste, elle n'en offre pas les jeux de lumière miraculeux
 qui changent la couleur de l'air, donnent l'impression
@@ -3232,7 +3232,7 @@ d'intérieur, ce qu'on voit, je vais le dire bien simplement:
 et calmé: ce sont les faïences illustres de la mosquée
 
 quand Panurge ressuscita
-verte. Elles vêtent le mihrab, l'endroit vide et sacré qui,
+[p. 120] verte. Elles vêtent le mihrab, l'endroit vide et sacré qui,
 au chevet de l'édifice, indique la direction de la Mecque;
 elles l'encadrent, tombent en stalactites, inscrivent en
 caractères harmonieux les versets du Coran. Elles
@@ -3264,7 +3264,7 @@ on comprend son naïf orgueil!
 
 PAYSAGES
 
-Les ornements? Quelques fleurs, des arabesques, et;
+[p. 121] Les ornements? Quelques fleurs, des arabesques, et;
 surtout peut-être l'élégance des caractères tracés par
 les calligraphes. L'écriture arabe permet de donner au
 mot une physionomie analogue à sa signification. Autour
@@ -3294,7 +3294,7 @@ qui se dresse tout près de la mosquée verte, vert lui-
 tombes plus modestes et plus émouvantes encore. Il y
 
 quand Panurge ressuscita
-; avait, dit un vieil ouvrage, autour de ce Mohammed
+; [p. 122] avait, dit un vieil ouvrage, autour de ce Mohammed
 ami des lettres et des arts, quatre cent soixante-seize
 chanteurs, faiseurs de vers et théologiens. Jusqu'après
 la mort ils lui font cortège: on mit leurs sépulcres à
@@ -3325,7 +3325,7 @@ des vignobles à celle des olivettes et des poiriers, laissant croître et un be
 châtaignier dur et dramatique; car une extraordinaire
 fécondité réunit les essences exigeant les sols les plus
 
-divers, donne des démentis perpétuels aux agronomes.
+[p. 123] divers, donne des démentis perpétuels aux agronomes.
 Pays qui est l'orgueil du laboureur patient, pays qui
 réveille chez le voyageur le souvenir des paysages où
 vécut Virgile et qu'il aima: à
@@ -3355,7 +3355,7 @@ n'oublièrent jamais leurs origines, le rude temps des
 … migrations armées, alors qu'on s'endormait avec le ciel ES
 
 quand Panurge ressuscita
-pour toit; l'un de ces sultans a voulu ‘que sa tombe,
+[p. 124] pour toit; l'un de ces sultans a voulu ‘que sa tombe,
 comme celle de ses pères, fût arrosée par la pluie, et
 que l'herbe y poussât. Ses héritiers mirent à exécuter
 sa volonté suprême une pieuse hypocrisie. Ayant
@@ -3384,7 +3384,7 @@ a de mauvais anges. Un jour, trois héritiers allèrent
 trouver celui-là et lui dirent:
 — Notre père a laissé mille pièces d'or. Comme nous
 
-mesavons pas compter, nous venons te demander de
+[p. 125] mesavons pas compter, nous venons te demander de
 faire le partage.
 
 — Et comment désirez-vous que ce partage soit
@@ -3426,7 +3426,7 @@ Ils gravirent les pentes de l'Olympe et s'en revinrent,
 les pans de leurs robes tout gonflés de leur moisson.
 
 : quand Panurge ressuscita
-L'air autour d'eux en était parfumé. Un seul parmi les LA
+[p. 126] L'air autour d'eux en était parfumé. Un seul parmi les LA
 derviches ne rapportait qu'une violette, et les autres se
 moquaient de lui. His
 
@@ -3464,7 +3464,7 @@ sent d'une allégresse indéfinissable.
 
 Comment aurai-je le courage de m'arracher d'ici 2...
 
-le maître d'Yildiz à
+[p. 127] le maître d'Yildiz à
 : — … O mes amis, dis-je, adieu, si vous avez le
 courage d'abandonner ces rives! Pour moi, je reste en -
 Orient. Car j'estime, comme tout homme vraiment
@@ -3488,7 +3488,7 @@ promenade. Un homme qui ne pourrait aller où il veut,
 peut-on dire que cet homme est libre? Dans la capitale
 
 quand Panurge ressuscita de
-de la France, au moins six fois par an, quand j'ai voulu
+[p. 128] de la France, au moins six fois par an, quand j'ai voulu
 
 traverser une avenue, la route me fut barrée par une -
 haie de soldats: c'est qu'on recevait le roi d'Angleterre,
@@ -3526,7 +3526,7 @@ me désigna un livre.
 — Oui, répliquai-je. Ce sont les Études bysantines de
 M. Charles Diehl: un ouvrage bien intéressant!
 
-ES PAYSAGES
+[p. 129] ES PAYSAGES
 
 ne répondit pas, mais il prit le livre et me conduisit
 dans un bureau où il y avait un employé. Cet employé
@@ -3567,7 +3567,7 @@ j'aimais. —
 
 Qu'est devenue, disait-il, cette liberté dont vous
 
-— Il y a erreur, répondis-je. Je suis sûr quilya
+[p. 130] — Il y a erreur, répondis-je. Je suis sûr quilya
 eu erreur!
 Quelques jours plus tard, comme je vagabondaisavec
 cet étranger dans les rues de Galata, j'aperçus à l'étalage d'un bouquiniste une édition classique du TZélémaque de Fénelon, annotée par M. l'abbé Auger, « cha-:
@@ -3598,7 +3598,7 @@ Trente chambres qui communiquent les unes aux autres, et
 dont chacune a une porte de fer avec six gros verrous, sont
 le lieu où il se renferme: on ne sait jamais dans laquelle de
 
-. ces chambres il couche; et on assure qu'il ne couche
+. [p. 131] ces chambres il couche; et on assure qu'il ne couche
 jamais deux nuits de suite dans la même, de peur d'y être
 égorgé. Il ne connaît ni les doux plaisirs, ni l'amitié encore
 plus douce: si on lui parle de chercher la joie, il sent qu'elle
@@ -3619,7 +3619,7 @@ se hâtera de délivrer le monde de ce monstre.
 pris les Études byzantines que par erreur, puisqu'on
 laisse vendre ici pour quatre sous des ouvrages aussi
 
-le ménage Chimène-Rodrigue
+[p. 135] le ménage Chimène-Rodrigue
 Ce qui me fait paraître avantageusement différent
 des autres hommes, c'est que j'aperçois du premier
 coup d'œil les conséquences les plus lointaines des
@@ -3641,7 +3641,7 @@ d'une immoralité insupportable. Je rougirais de rapHE
 
 quand Panurge ressuscita
 
-peler ici le sujet de certaine églogue de Virgile. Platon
+[p. 136] peler ici le sujet de certaine églogue de Virgile. Platon
 a outragé la pudeur. Racine était si convaincu de sa
 culpabilité qu'il cessa d'écrire. On ne connaît de lui
 que deux pièces congrues, Athalie et Esther, qui justement ne pourront rester au programme: Car la première est entachée du plus violent cléricalisme théocratique, et la seconde a pour déplorable objet de porter
@@ -3667,7 +3667,7 @@ des tirades entières à faire l'éloge du métier des armes,
 on y parle de se rendre sans égal dans la carrière de:
 Mars, de forcer des murailles, dompter les nations, et
 
-« sur de grands exploits bâtir sa renommée ». Le
+[p. 137] « sur de grands exploits bâtir sa renommée ». Le
 comte et don Diègue s'abandonnent aux discours les
 plus sanguinaires: et ces pauvres Maures sont excessivement maltraités. Si encore c'étaient des chrétiens! On
 en pourraït dire du mal: mais ce sont des Maures, et
@@ -3698,7 +3698,7 @@ doute: elle a regretté don Sanche, chevalier courtois et
 
 - galant, et n'a pu souffrir sans révolte les grossiers éclats
 
-du Cid, ce soudard dont les premières paroles, dès l'ouverture de la tragédie de Corneille, sont pour menacer
+[p. 138] du Cid, ce soudard dont les premières paroles, dès l'ouverture de la tragédie de Corneille, sont pour menacer
 è l'auteur de ses jours. Aux grossièretés inévitables d'un
 mari sans éducation, cette femme violente ne peut donc
 faillir à répliquer: « Je ne pourrai jamais oublier que
@@ -3728,7 +3728,7 @@ les galeries du château de Bivar, résidence héréditaire
 du Campéador. a
 « Mais une autre circonstance est aflreuse, et elle suffit
 
-pour que l'existence du Cid soit devenue infernale. Il est
+[p. 139] pour que l'existence du Cid soit devenue infernale. Il est
 
 même incompréhensible que nul commentateur n'ait
 encore fait cette remarque si simple, et qui s'impose au
@@ -3750,7 +3750,7 @@ point de vue des conséquences antisociales qu'entraîne leur dénouement, est i
 conserver de bonnes mœurs à notre jeunesse républi-;
 caine.
 
-un moraliste surfait
+[p. 140] un moraliste surfait
 Jean de La Fontaine, né en 1621, mort en 1695, fut un
 assez bon poète, et sut même manier le vers libre. Mais
 il vivait dans un siècle peu éclairé. De plus il était à la
@@ -3767,4 +3767,534 @@ morale est invraisemblable et absurde. Le chêne porte
 la tête au ciel et les pieds jusque dans l'empire des
 morts. Mais vienne un coup de vent, il sera déraciné.
 Tandis que le roseau, dont il avait raillé la fragile souplesse, s'est empressé de plier et n'a pas rompu. Ce À
-chêne représente les grands de la terre, qui sont
+chêne représente les grands de la terre, qui sont [p. 141] orgueilleux, et le roseau les petites gens, qui courbent l'écbine. Conclusion : il arrive toutes sortes de malheurs aux grands de la terre, et rien du tout aux petites gens.
+
+Considérez maintenant les événements dans leur vérité. Le chêne est tombé tout de son long. Il pesait dix tomies. De ses branches, il couvrait un champ tout entier. Si, dans ces circonstances, le roseau n'a pas été broyé, il a eu de la chance. Admettons que par impossible il ait survécu à la catastrophe ; les bûcherons sont venus! Ils sont venus en troupe, avec leurs outils lourds et leurs souliers ferrés. Ils ont tourné autour de l'arbre, et piétiné ; ils ont fait des fagots avec les brindilles de l'arbre ; ils ont fait des bûches avec les branches et le tronc de l'arbre; ils ont amené avec eux des fardiers aux roues dévastatrices, attelés de chevaux géants, pour emporter les ruines de l'arbre. Et vous pourriez croire, après cela, qu'il est demeuré un seul roseau tout près de l'arbre ? Non, non, allez : le roseau est mort, je vous dis qu'il est mort! Il a été écrasé, on ne sait même plus, personne ne sait plus qu'il y a jamais eu un roseau; car sans mentir, lorsque meurt im grand, meurent bientôt les petits qu'il abritait de son ombre. Et on ne plie pas, sous la chute d'un chêne, les fers des chevaux, les roues des chars, les pieds pesants et sales des hommes : on se froisse, on est brisé, on crève. Telle est la véritable morale du Chêne et du Roseau.
+
+Il y a le Savetier et le Financier. Le savetier chante parce qu'il est pauvre. Le financier dort l^ien — parce qu'il est riche, je suppose : belle raison ! Il n'y a que la chanson du savetier qui trouble un peu son somme.
+
+[p. 142] Alors il donne au savetier cent écus de trois jfrancs, pour lui faire connaître les soucis de la richesse : il ignore les hommes, et surtout les savetiers. J'ai refait la fin de la fable, moi tout petit. La voilà :
+
+Le savetier crut voir tout l'argent que la terre
+
+Avait depuis plus de cent ans
+
+Produit pour l'usage des gens. On dit qu'il appela ce banquier juif son père. • Il s'en fut chez lui, contempla
+
+Ses cent écus, les empila,
+
+Les fit sonner comme des cloches.
+
+Puis les fît rentrer dans ses poches.
+
+En deux heures il éprouva
+
+Les jouissances de l'avarice. A la fin, il s'assit sur un banc, et songea :
+
+a Faut-il que je nourrisse Un tas d'embêtements pour trois cents pauvres francs? Je puis bien, il est vrai, les porter à la caisse
+
+D'épargne; au bout de cjuatorze ans,
+
+Si je ne suis pas mort j'encaisse
+
+Le double, six cents francs. Eh bien!
+
+Six cents francs, neuf cents ou mille,
+
+Qu'est-ce que c'est? Vraiment rien! La nature de l'or est d'être volatile ;
+
+Quand il dort, il est inutile ;
+
+Le dépenser, c'est faire bien :
+
+Pas de journal qui ne le dise.
+
+Buvons un coup : c'est la devise De l'ouvrier parisien. » Il mit les cent écus au creux de sa main noire.
+
+Et gaiement s'en alla les boire.
+
+[p. 143] Il fit. tant de bruit et d'éclat
+
+Que le banquier, cette nuit-là,
+
+Dormit plus mal que d'habitude.
+
+Il avait mal fait son étude
+
+Ou n'était pas intelligent :
+
+Ceux qui n'ont jamais eu d'argent
+
+Le dépensent sans crier gare.
+
+Un pauvre n'est jamais avare.
+
+Le financier le Ait bien :
+
+Seulement erreur n'est pas compte.
+
+Il commt la sienne sans honte
+
+Et prit un bien meilleur moyen :
+
+Il se plaignit au commissaire. Le savetier fut pris: son affaii'e fut claire.
+
+D'abord, d'où lui venait l'argent?
+
+Il se fâcha, battit l'agent.
+
+— Les savetiers ont la main leste —
+
+Coups, ivresse manifeste :
+
+Il fut coucher au ^-iol-on
+
+Et pinça huit jours de prison.
+
+Quand il s'en revint, plus d'échoppe, Il avait, en buvant, pris le goût de la chope,
+
+Il quitta la place ; aujourd'hui
+
+On n'entend plus parler de lui.
+
+Donc, si quelqu'un vous gêne et trouble votre somme, Ou s'il est impoli, si vous êtes un homme Bien honorablement connu dans le quartier, C'est-à-dire si vous êtes marchand, rentier, Notaire,
+
+Ou simplement propriétaire,
+
+Et le chanteur un prolétaire.
+
+[p. 144] Ne dépensez pas trois cents francs Pour lui faire rentrer sa chanson dans les dents ; N'y mettez pas tant de malice : Adressez-vous à la police.
+
+Si vous n'êtes pas aveuglé par le plus déplorable préjugé littéraire, vous serez bien forcé d'avouer que j'ai ici le bon sens pour moi. Mais la fable du Lahouî^eur et ses enfants m'a paru plus compromettante encore pour la gloire de La Fontaine. Elle démontre d'une façon péremptoire que ce poète ignorait les notions les plus élémentaires de l'agronomie. Le laboureur, on s'en souvient, réunit ses enfants autour de son lit de mort :
+
+Gardez-vous, leur dit-il, de vendre l'héritage Que nous ont laissé nos parents : Un trésor est caché dedans.
+
+Les enfants bouleversent le champ paternel pour y découvrir le trésor. Ils ne trouvent rien ; mais, décide La Fontaine avec une étrange naïveté, ils avaient si bien retom'né la terre qu'à l'août prochain la récolte fut excellente.
+
+Je n'aurai pas de peine à retrouver la véritable et fimeste aventure que dissimulent mal les détails erronés de cet apologue.
+
+Les fils de ce paysan astucieux, mais peu sage, ne retournèrent pas leur champ : ils y firent de grands trous, ce qui est bien différent, et ainsi ne manquèrent point de détruire les appareils de drainage qu'y avaient mtroduits leurs prudents ancêtres. Les cultures, inondées par le pied sur ce sol redevenu imperméable, ont pourri sur [p. 145] place. Fils d'un maître des Eaux et Forêts, La Fontaine, s'il n'eût pas été malencontreusement paresseux et distrait, n'aurait pas ignoré ces premiers principes de la géologie agricole. Bien plus, dans leur ardeiu* cupide, les chercheurs de trésor creusèrent profondément ce sous-sol rocheux. Ce sont des pierres inertes, des gravats, qu'ils avaient rejetés à la surface, accablant de leur poids injurieux la terre arable. Cultiver ces décombres ! Ils n'y pensèrent pas et, déçus dans leur avidité, vendirent leur champ pour un morceau de pain. Je me hâte d'ajouter que le tuf mis par eux en évidence était un excellent phosphate, trésor inappréciable, en effet, qui fut racheté par une société anonyme anglaise, dont les administratem^s étaient d'origine sémite.
+
+Telle est la véritable histoire du laboureur et de ses enfants, et il est infiniment regrettable qu'on ait attendu trois siècles et demi pour la dire.
+
+[p. 146] Cagayous
+
+Les amours de Cagayous. — Gagayous à la caserne. ~ Le mariage de Gagayous. — Cagayous philosophe, par Musette. {Pochades algériennes, Alger, imprimerie Rollet)
+
+Gagayous est le plus grand voyou d'Alger, et mon ami intime. Heureusement pour mes mœurs, il n'existe pas : c'est une création de l'esprit. Mais il a Tair si vivant ! Son père littéraii^e, qui signe Musette, et s'appelle de son vrai nom Robinet, a peint en traits si nets, lui, ses amis, le petit univers qui l'encadre, — les rues d'Alger, rien que les rues populaires d'Alger, et la plage, et les quais, et les pastéras, qui sont un autre nom pour les lourds chalands du port, — que ne pas voir Gagayous, quand on a lu le récit de ses imiombrables aventures, telles qu'elles sortirent de l'esprit fertile de M. Robinet, dit Musette, ce serait être aveugle d'imagination : la plus horrible forme de cécité.
+
+Je ne veux pas dire que les « Gagayous » soient jamais lus en France par un grand nombre de persomies : ils sont écrits en patois d'Alger. Mais voulez-vous que je vous di^e ? c'est justement par quoi ils m'intéressent, et passiomiément. Gar je serais très recomiaissant à quiconque pourrait me citer des exemples d'une œuvre littéraire originale, portant la marque du sol et des habitants, enfin écrite dans une langue neuve et [p. 147] constituant un apport au trésor commun de la langue — pareille, si vous voulez, à ce que M. Albert Le Roy a fait, avec Jacqiioii le Croquant, poiu* le Périg-ord, — issue d'une colonie française, espagnole ou portugaise. Je ne crois pas que l'espagnol écrit des journaux et des livres publiés dans les colonies espagnoles d'Amérique diffère beaucoup de celui qui s'écrit en Gastille, et l'architecture elle-même s'y est figée telle qu'elle était à Madrid ou à Séville, au dix-septième siècle. Enfin, je ne vois pas clairement en quoi 1' « accident » de leur naissance a modifié le talent ou le style de Leconte de Lisle, de José-Maria de Hérédia, ou même de Bernardin de Saint- Pierre. Car ce n'est pas tout que de placer des personnages dans un « milieu » exotique ; il faudrait que ce milieu eût changé i'àme et l'allure des personnages, et c'est ce que je n'aperçois pas trop, je l'avoue, dans Paul et Virginie.
+
+Il n'en est pas ainsi dans la littérature anglo-américaine, puisqu'il est éAident, à la simple lecture, que la langue anglaise a évolué en Amérique; et ni les personnages de Bret H art, ni ceux de Hamlin Garland, ni peutêtre même, plus anciennement, ceux de Hawthorne, ne parlent, ne pensent ni n'agissent comme des Anglais. Et au contraire, quand j'ouvi^e un journal d'Indo-Ghine, si j'y trouve un essai littéraire, je suis à peu près sûr qu'il sera dans le genre de Loti, même de Villiers de risle-Adam, si c'est de la prose, ou dans la manière déjà périmée des symbolistes, si c'est un poème. Gela est fort explicable. Dans nos lycées, il y a quinze ou vingt ans, on ne nous apprenait guère qu'à écrire. De ceux d'entre nous qui en sortirent, la plupart sont restés en France ; mais le métier d'écrivain ne nourrissant [p. 148] qu'assez rarement son homme, quelques-uns ont émigré en Asie : et ils s'y sont figés dans la forme de style qui était à la mode lorsqu'ils fréquentaient Montmartre ou le quartier latin. Dans une colonie plus ancienne que le Tonldn, on trouverait peut-être encore, derrière un bm^eau d'administrateur, de vieux disciples de l'école naturaliste ! Et tout ce qui, même en matière exotique, n'est pas du « déjà ati » continue à être fait par des gens qui ont gardé mi contact étroit avec la France et Paris.
+
+Une vue très profonde de M. Michel Bréal peut donner, je crois, la raison de ce phénomène. Il a expliqué, d'une façon parfaitement claire, comment s'était formé l'anglais : « Les classes supérieures de la société, dit-il, en se servant du français pendant plusieurs siècles, avaient abandomié l'usage de l'anglais aux classes populaires. Or, c'est la partie la plus cultivée de la nation qui ralentit l'évolution du langage. Là où les aristocrates se désintéressent de la langue nationale, cette évolution prend une marche accélérée. »
+
+Ce que M. Michel Bréal dit du langage, on peut le dire aussi de la littérature. Jusqu'ici, il n'y avait guère, dans chacmie de nos colonies , que des aristocrates , fonctiomiaires ou colons, aristocrates du fait même de leur couleur et de leur superposition à une race conquise, quelle que fût leur extraction, — et leurs goûts, leurs conceptions, leurs essais littéraires sont à l'instar de Paris, plus encore que leurs chapeaux et leurs cravates. Il existe une telle aristocratie, très nombreuse même, en Algérie. Mais voilà qu'en dessous, surtout dans les villes, commence à fourmiller une plèbe fort dilïérente et formée d'éléments singulièrement divers qui réagissent les uns sur les autres. Il y a des [p. 149] descendants d'anciens colons qui n'ont pas réussi, et peut-être aussi quelques vieux soldats du temps de Bugeaud ; des fils de la Provence, en bien plus grand nombre; des Espagnols qui, dès la deuxième génération, s'ils n'ont pas encore acquis notre nationalité ni appris notre langue, ont perdu tout au moins le souvenii' de leur patrie , et peut-être même leur foi religieuse ; et des Napolitains enfin, indisciplinés, intelligents, gais jusqu'à la bouffonnerie, passionnés d'une espèce d'honneur barbare et jouant alors du couteau. Leur langue est faite à l'image de leurs origines : elle garde le français pour base, mais sa grammaire a subi l'influence du provençal, tandis que son vocabulaire recevait des apports de tous les idiomes méditerranéens. L'arabe est mis à contribution, pour des mots assez rares : saha, bonjour; taîha, joli. Quand un travail les épouvante par sa complication, ils crient : cr Ma, que difficile ! » C'est presque de l'italien. Faire la grimace se dit ce faire la malafatche », trahir ic faire le falso » : encore de l'italien. Mais un fiancé est un novio, et une fiancée une novia : voilà de l'espagnol. Et je pourrais même vous présenter madame Solano, belle-mère de Gagayous, qui ne parle plus ni l'espagnol, ni le français, ni le patois que je cherche à défimi', mais quelcfue chose qui tient de tout cela, et que ce personne il comprend », comme dit Gagayous : A la maison yo bous pagarai iina colpa dé réal anis, abec la sympatia que bous m'abez baigné lo cor. Ne cherchez pas, cela signifie : « Je vous payerai un verre d'anis royal à cause de la sJ^npathie dont vous m'avez baigné le cœiu- ! »
+
+Admirez comme les langues romanes, après s'être différenciées, viennent ici s'entre-croiser et se fondre.
+
+[p. 150] Ces petites gens naissent' au hasard, on ne sait trop de quels pères la plupart du temps, et vivent de fort peu de chose. Ce n'est pas que cette population soit paresseuse ou malhonnête. Mais la vie est trop facile pour se donner la peine de voler, et de plus, ça serait « ressembler les Arabes », race méprisée. C'est tout au plus si on fait un peu de contrebande, et si on va en mer pêcher à la dynamite, ce qui est défendu, et fait que « Tonico et les autes tous, ils s'a fait choper par la poulice, et maintenant ils mangent les zaricots du gouvernement ». Ce qui veut dire qu'ils font de la prison.
+
+Cette plèbe amusante et bigarrée a elle-même des bas-fonds. Ou voit grouiller au-dessous d'elle un autre petit monde encore, qui vit de métiers improbables, et se divise en classes où l'on distmgue « les sacatrapes, les fourachaux, et les simples fout-la-faim », noms înagnificjues pour une com' des mii^acles.
+
+On loge comme on peut, les moins favorisés à la belle étoile, les plus favorisés dans les maisons bruyantes et malodorantes de la Cantéra — lisez « les Carrières » — et de Bablouette — lisez Bab-el-Oued, — les plus malins dans des demeures qui ne leur coûtent rien. Et je ne puis résister au plaisir de vous présenter l'mi de ceux-là. Mallard, ami de Cagayous.
+
+Mallard, il a fait écrivain pour les Apolilains qui s'envoyenl la lettre à la mairerie, à la prcféti^re, à le bureau de bienfaisance. Après, il a travaillé à le charbon de terre; après, il a fait le gai'çon dedans le restaurant qui se tient à le bassin du radoub; après, il a venu calafat, gratteur des chalands ; après, il a fait le fer et les sous à la plage Bablouette, ousqu'on jette les ordures; après, il a fait les commissions; après, il a travaillé à bord le palangrier; après, il a vendu les journals; après, il a fait croquemort; [p. 151] après, il a rentré dedans l'hôpital; quand y sort d'un, y rentre dans l'aute, ousqu'y donne un coup de main pour balier, ennettoyer les pots, porter les malades à le bain. Quand l'hôpital il a plus voulu qui rentre, il a parti pai* le côté de Sidi-Ferruch.
+
+Dedans une vigne morte, y s'a vu un carricolo \-ieux qu'il est à personne. A peu à peu, y se Ta poussé en bas la mer, y se l'a calé bien; il a fermé les fenêtres vec les bidons à pétrole, et c'est venu son cabanon.
+
+Barrière le carricolo. Mallard y s'a anrangé le petit jardin qui pousse les ognons, les pommes de terre, les pommes d'amour, les poivrons, les courges et tout ça qui faut pour remplii* la marmite.
+
+Des fois, quand une poule elle s'ensauve de une campagne. Mallard, pour ne pas qu'elle se noyé, y la fait rentrer dedans sa maison. Son chien y connaît bien ça qui faut faire, va : tous les bêtes bonnes à manger qu'elles passent en côté la villa-Mallard, elles viennent pas vieilles !
+
+Il manque de rien. Pour passer le temps, il fait des mèches de fouets, des chapeaux en palmier, et un tas de bricoles. Quand il passe un douanier, ou un type dimi-poulice (un mouchard), il s'entortille la jambe vec des chiffons, et il reste Couché, comme un qui va mourir...
+
+Paraît que dans l'ancien temps, quand il a été soldat, il s'a attrapé une balle qui s'y a cassé l'os. Chaqpie coup qu'il raconte ça, les douaniers ils pleurent !
+
+Et que d'autres types bien marqués, inoiil)liables î Voici Calcidone, le pêcheur, qui ne peut supporter ses souliers, «rapport qu'il a l'habitude de marcher à pieds nus », naïf, bon comme le bon pain, mais d'intelligence un peu lourde, et qui, de tout l'alphabet, n'a jamais pu. retenir « que la lettre O, à cause qu'elle se ressemble un bracelet. Les autres lettres, il s'en fout ». Voici « Çuilà-qu'il-a-la-calotte-jaune ». C'est son seul nom, on ne lui en a jamais connu d'autre ; il n'est pas plus haut qu'une table, mais c'est le plus malin. «Quand sa mère a \n [p. 152] ça qu'elle avait fabriqué, elle a venu folle, et son père il s'a ensucidé. Il veut rien savoir pour parler tout seul à la poulice, depuis qu'il a fait troisjoursàlageôle pour un autre; « chaque fois qu'il se voit un agent devant lui, il fait « au nom du père » et il s'embrasse un doigt ». Et des tas, des tas encore : Goïmbra « qui fait les trous à le cimitière, des charretiers qu'ils ont la flemme, et des maçons qu'ils s'ont attrapé même chose que la flemme : le gaz dedans le foie » ! Voici les femmes, aussi : Thérésine, qui a son certificat d'études et qui a de l'ambition. Sa mère tient une épicerie; elle appartient donc à l'aristocratie de ce peuple de gagnepetit. Elle épousera Gagayous, et le rendra horriblement malheureux. Voilà Chicanelle, sœur de Gagayous, active, travailleuse, abandonnée avec un enfant, l'extraordmaire vaurien Scaragolette. Voici le père de Gagayous « le povre qu'il est aveugue », ce qui ne l'a pas empêché de faire une treille où montent des fleurs, et « la cage avec l'oiseau petit dedans, qui chante, pourquoi (parce que) on lui a crevé les yeux ». Et voici Gagayous lui-même. Il paraît, et l'on rit.
+
+On rit, parce qu'il ne prend au sérieux ni sa vie ni même ses malhems. Il a le bon sens de Sancho Pança, l'ingéniosité de Panurge, avec son aff'ection pour les mots de haulte graisse, son mépris et sOn incompréhension des femmes, le verbe imagé de Stenterello, le joyeux Stenterello, délices du théâtre populaire de Florence. Son créateur, M. Robinet, l'a défini d'un mot : c'est un Latin d'Afrique. Et si quelqu'un a pu dire que quelques-uns de nos compatriotes de Toulon, de Marseille ou de Grasse étaient déjà du Midi trois quarts, quelle avance encore doit avoir un Latin d'Afrique !
+
+[p. 153] Ce Cagayous ! Il répond avant qu'on lui parle I Alger ? C'est lui cp-ii l'a fait, et il en est roi, ayant remplacé l'antijuivisme déjà siu-anné par « lantitoutisme » qui est encore quelque chose de bien plus fort et surtout « de plus rigolo ». Faut-il nager? Coumient voulezvous qu'il plonge ? « x\ l'aricade, à la bombe, à la mauresciue, à l'anglaise, à Talgériemie avec le souprieux (le saut périlleux) double ; de dos, de panse, de flanc, de pieds, de tète, à pic, à plat? Demandez, ho! » Et dans cette verbosité, ces accumulations de vocables, cette façon de parler pour la galerie, on croit tout de même entendre un petit écho de la grande voix de Rabelais. Parlez-vous théâtre ? Il n'y a qu'un théâtre : celui où l'on chante l'opéra. Et Cagayous, il le connaît bien, rOpéra, allez I II a été figurant dans toutes les pièces, et le lustre, c'est lui qui l'a « haïsse ». Le café-concert? Basta ! petite musique : mais la Favorite, mais Si j'étais roi, mais les Huguenots, écoutez ! — Et Cagayous chante. Les femmes ? Il aune bien Mariquita ; mais « toutes les autres femmes qu'on veut, aussi il se les aime ». Est-ce poiu* le bon motif? «Le motif, il est toujours bon, vous parlez de choses que vous connaissez pas. » Brave? II Test, chose curieuse, à la façon d'un rustre anglais. Rien ne l'amuse comme de taper et d'être tapé, et s'il est battu il ne réclame pas. Tout ce qu'on peut faire avec les poings, les pieds ou à coups de tête, il sait le faire. Mais des coups de couteau, il en reçoit, il n'en donne pas. C'est sa manière d'avoir des manières, et de l'honneur.
+
+Je vais vous dire la chose dernière : Cagayous a reçu le mauvais sort. Il se marie; sa femme le bat. Il est allé au régiment ; c'était un excellent soldat, mais on [p. 154] l'insulte, un caporal le soufflette, et il perd la tête, — toujours l'idée d'honneiu^. On le condamne à trois ans de travaux publics. Et pourtant Cagayous n'est pas triste. Regardez-le partir pour le pénitencier : « Qu'importe, dit-il, marche la route ! Aucun, qu'il soye civil ou militaire, il empêchera que je chante ma chanson à moi, cpiand le soleil il me dit bonjour ! » Et comme, malgré son mépris pour les Arabes, le fatalisme musulman a pénétré dans son crâne, il ajoute : « Gomme ça devait venir, c'est venu. »
+
+Mais le fatalisme, c'est encore trop de philosophie pour Cagayous. Ce qui fait qu'après tout il se console si vite, c'est qu'il a une âme d'enfant, que tout distrait, qu'uQ rien console; c'est une sensibilité raffinée, étonnamment raffinée, chez un homme d'une telle origine, — une sensibilité d'aitiste. Écoutez donc Cagayous racontant comme il fait la sieste :
+
+Par en haut les carrières, aousqu'elles sont, les carrières, que ça ressemble un trou carré en pierre, grand qu'on voit pas les hommes de tout petit qu'ils sont, et qu'ils sont habiUés comme la poussière ; juste en côté, y a les fours à chaux, que ça sent le soufre.
+
+... Oilà une fois que je monte par le chemin creux qu'on va à la Boudzaria. Roseau (la paresse) je faisais, j)ourquoi le travail à la marine il marche pas, et qu'y a pas la place pour l'embauche à les écuries. Patience ! La chance elle a fait fâché, ça va bien; roseau nous faisons, demain il fait jour, ho ! Moi tout seul je monte par le chemin que j'ai parlé dedans la montagne pour voir par là si les amandes elles sont venues mûres, et si des fois je trouve j^as un jardinier qu'il a besoin d'un coup de main pour mettre les cagnes à les zaricots, que c'est le temps qu'ils vont grimper en l'air.
+
+De l'autre côté de le ravin, c'était tout ^Dlein des chèvres, [p. 155] vec les petits pour qu'elles y apprend à marcher dessus les rochers qu'un lézard il tombe, de tant de tant que c'est droit. Des gosses maltais ils se les gardent à coups de cailloux. Et pour pas que les chcATeaux ils pompent le lait, on met les gourdes de chaque mère dedans un sac de la toile. Quand les petits ils s'amènent pour s'envoyer un peu de la crème, ils s'attrapent un bout de la corde et rouspètent en s'ensauvant.
+
+Pour voir ça, que toujours c'est rigolo, je m'avais assis dessus une pierre en fumant la cigarette. De l'endroit que je m'avais posé, on voit toule la Cautère et la Casba jusqu'à le phare de l'Amirauté, vec la mer que ça semble un grand baquet de l'eau bleue, que les femmes elles tremiîent le linge. Tout le potin qu'on fait dedans les rues, il se mélange et il monte en l'air, comme si ça serait des vagues qu'elles cassent dessus la plage. Hou-hou-houl Et le soleil il tapait si fort, que les oiseaux ils avaient la flemme pour chanter.
+
+Je n'ai pas besoin de pré venii:^ tous ceux qui aiment le travail du style, que c'est là du beau travail; que pour peindre avec des mots, c'est là ce qui s'appelle peindre : et que quand on sait mettre dans im paysage non seulement la couleur et les lignes, mais les ^dem-s, mais les sons, tout ce qu'on voit, tout ce qu'on entend, tout ce qu'on sent, on sait son métier ! Je connais peu de pages en français qui m'aient fait autant de plaisir. Et j'espère que malgré la nouveauté de la grammaire, la rusticité des mots, vous aurez pu goûter la même joie.
+
+Que manque-t-il donc à tout cela pom^ qu'on ait l'impression d'une œuvre d'art complète ? La composition et l'émotion. Je l'ai déjà dit. Cagayous n'a jamais l'air "Vraiment malheureux quand il est dans le malheur. Et comme il méprise les femmes, il ne rencontre que [p. 156] celles qu'il mérite : des créatures basses, ou sauvages comme des l)êtes, et méchantes, et sans cervelle, et sans même de cœur, sauf sa mère, dont il parle à peine, quand pom' le sauver du mauvais sort, elle dépense ses derniers sous chez une sorcière « pour faire brûler des os de chat, vec les cheveux d'un enfant qu'il a pas mis les dents, dedans un bol de porcelaine ». Je crains que M. Robinet ne sache pas a^éer une femme. Il avait annoncé a le pendant féminin » de Gagayous. Il ne nous l'a jamais donné. La composition manque également, et par conséquent l'intérêt. Chaque tableau est vivant; l'ensemble manque de vie.
+
+Et pourtant... l'intérêt manque-t-il tant que je le dis? J'ai lu ces sept ou huit petits volumes sans m'arrêter. C'est que, comme l'a dit M. E.-F. Gautier, ils montrent un type d'hommes violents, effrontés, peu scrupuleux, pas méchants cependant, heureux de ^dvre, durs à la peine, énergiques et intelligents, quoique très ignorants : une belle pâte à pétrir une race. Légalement ce sont les fils de la France, d'après l'axiome : Pater is est... Il faudi^a compter avec eux, et peut-être bien — je l'espère — sur eux.
+
+Sur eux, oui, je l'espère, et j'en suis même persuadé. Songez que dans un siècle, du train dont ils vont, ils seront plusieurs millions. Ils sont citoyens français, ils réagiront sur la France, ils reflueront même vers elle, avec des mœurs et des lois nouvelles, des énergies fraîches. Pour faire équilibre aux fortes, lourdes, puissantes nations du Nord, il faudra faire appel à eux. L'avenir, l'agrandissement des forces de nos nations latines est de l'autre côté de la Méditerranée. On ne l'a pas encore assez dit, pendant celte afl'ane du Maroc...
+
+[p. 157] pour servir, sous toutes réserves, à l'histoire de Galilée
+
+Dans une maison où il a coutume de fréquenter, M. Goltat-Chamot, qui est notre ami, rencontra l'autre soir monseigneur Spada, prélat romain. J'eus le plaisir d'entendre une partie de leur conversation, cpii fut intéressante. On me permettra de la reproduire. J'ose penser qu'elle jette un jour tout nouveau sur bien des choses : l'histoire de GaUlée, la séparation de l'Église et de l'État, l'esprit des gens d'Église, le manque d'esprit des gens qui ne sont pas d'Église — et de moi, par conséquent.
+
+M. Coltat-Chamot, qui va beaucoup dans le monde, s'y montre cependant anticlérical. Qu'on ne croie point que je l'en veuille blâmer : il y faut presque du courage, l'anticléricalisme étant beaucoup moins bien porté dans les salons que dans les réimions électorales. Il fut donc assez violent : les circonstances l'y autorisaient. Tout particulièrement, il blâma l'attitude du pape, qui refuse d'accepter de bonne grâce la loi sur la séparation, et de faire, ainsi qu'on l'y invite en d'excellents discours, a l'expérience de la liberté ». Au bruit de ses propres paroles, M. Coltat-Chamot s'échauffait ; et bientôt, [p. 158] transportant la question sur un terrain plus large, il finit par rappeler, ainsi qu'on y pouvait s'attendre, l'obscurantisme féroce et ridicule des cardinaux et du pontife qui mirent Galilée à la torture, afin de l'obliger à reconnaître que la terre ne tourne pas.
+
+Monseigneur Spada s'efforçait de montrer, par son maintien, la conviction, dont il est pénétré, que l'Église est éternelle. Et quand il lui fut permis de placer un mot, il murmura enfin, avec un bon sourire :
+
+— Ma, GaUleo, il n'a pas été mis du tout à la tortoure !
+
+— C'est de l'histoire, repartit M. Goltat-Chamot, fort indigné.
+
+— L'histoire, continua le haut dignitau^e ecclésiastique, elle n'a jamais, jamais été faite que par des Velches, qui n'étaient pas d'Église, et qui n'étaient pas Italiens, puisqu'ils n'étaient que de pauvres Velches; et ils n'y ont rien compris du tout. Ma, Galileo, il était Italien, et les cardinaux qui ont jugé Galileo, ils étaient tous Italiens : , alors, ils ont fait tous ensemble une petite comhinazione. Vous ne comprenez "pas la petite combinazione ?
+
+M. Coltat-Chamot manifesta, par son étonnement mêlé d'incrédulité, que cet aspect de la question. était pour lui plus qu'inattendu. Car il est fort certain que Galilée a été condanmé par l'Inquisition, puisque le poète Ponsard lui-même l'a su et en fit un long poème. Et l'on ne sam^ait croire qu'il se laissa condamner par plaisir.
+
+— Si, si, éminentissime seigneur français, poursuivit le prélat. Je vais vous expliquer toutes les choses, absolument toutes les choses.
+
+[p. 159] Galilée, c'était une personne très savante, et il avait démontré que la terre tourne. L' arche vècpie de Sienne le fît venir et il lui dit :
+
+— Galileo, vous nous mettez dans le plus cruel embarras. Nous avons toujours dit que la terre elle ne tournait pas. C'est inscrit dans la loi, telle que nous l'avons faite, que la terre ne doit pas tourner. Et si vous étiez brûlé comme hérétique, vous ne pourriez pas continuer vos études, ce qui serait un si grand malheur pour l'Italie î II faut cfue nous trouvions un petit arrangement.
+
+Galileo, il réfléchit une minute et il dit :
+
+— Je ne puis cependant pas empêcher la terre de tourner.
+
+— Justement, dit l'archevêque de Sienne, justement : ce n'est pas vous qui l'en empêcherez. Et alors cju' importe ce que vous dites !
+
+GaUleo répondit :
+
+— Je ne céderai qu'à la force î
+
+— Voilà qui va bien, répliqua l'archevêque de Sienne, je vois que nous nous comprenons. Vous allez être incarcéré dans mon palais, poiu* qu'il soit prouvé que l'Église maintient toutes ses prérogatives, dont l'mie veut qu'elle soit au-dessus de la science et n'ait point à lui obéh\ Mais j'ai d'excellent ^ân, un bon cuisinier ; vous voudi-ez bien partager mes repas.
+
+Au bout de quinze jours, l'archevêque de Sienne dit à Galileo.
+
+— Étes-vous convaincu?
+
+— Je suis persuadé, répondit Galileo, que votre vin de Ghj^re est excellent. Mais j'aimerais mieux m'en [p. 160] aller. 11 me semble que je pomrais me réfugier en France, par exemple, ou bien à Genève.
+
+— Mon ami, dit T archevêque d'mi air triste, — car il est si pénible d'avoir à médire de son prochain ! — vous ne sauriez croire combien le clergé de France est peu éclairé. Le cardinal de Richelieu, qui pense tout savoir, vient de se prononcer contre vos doctrines. C'est un homme très dur : il vous mettra en prison comme hérétique, et les prisons de France sont froides, dépourvues de 4umière et de commodités ; rien n'y est disposé pour vos travaux d'astronomie. Quant aux habitants de Genève, vous ne pouvez ignorer leur aveugle fanatisme : ils tiennent la doctrine de Copernic en grand soupçon, pour ce qu'elle n'est pas dans la Bible, et vous devez garder en mémoii'e qu'ils ont fait rôtir Michel Servet pour une hérésie bien plus petite que la vôtre. Suivez mon conseil : faites-vous juger à Rome. Vous y trouverez des gens charmants.
+
+— Eh bien, j'irai donc à Rome, dit Galileo presque résigné. Mais vous m'assurez que j'y pourrai travailler ?
+
+— Vous serez, affirma l'archevêque, l'honneur des États de l'Église.
+
+Galileo se rendit donc à Rome. Il fut donné à ce commencement de soumission une publicité suffisante. Ma, quand il fut devant le sacré tribunal, il dit :
+
+— Que voulez-vous que j'y fasse ? La terre tourne. Il faut donc qu'on mê force à dire qu'elle ne tourne pas. Ce que je dirai, une fois forcé, n'aura plus aucune valeur.
+
+On fit venir le bourreau, avec tous ses outils. Il entra
+
+[p. 161] par une porte et sortit par l'autre. Et les cardinaux demandèrent :
+
+— Vous avez vu la force ?
+
+— Je l'ai vue, dit Galileo. Elle est habillée de rouge, et bien laide. Où est la déclaration que vous avez préparée? Je la signerai; votre contrainte m'y oblige.
+
+— La voici, lui répondit-on.
+
+C'était un papier sur lequel était écrit, comme tout le monde le sait : « J'abjure et je maudis l'erreiu" et Thérésie du mouvement de la terre. »
+
+11 signa, et dit encore :
+
+— Mes chers seigneurs, pourtant, elle tourne î Et tous les cardinaux s'écrièrent :
+
+— Mais nous le savons, nous le savons aussi bien que vous ! Le greffier de notre saint tribunal est astronome. 11 a regardé dans toutes vos lunettes. Et il réclame l'honneur de vous aider dans vos calculs, et de servir sous vos ordres.
+
+— Je suis donc libre ? demanda Galileo.
+
+— Pas du tout ! La loi nous oblige à vous condamner à la prison perpétuelle.
+
+— 1] me semble alors, fit Galileo, que vous avez abusé de ma candem\
+
+Les cardinaux prirent mi air encore plus méchant et ajoutèrent :
+
+— Mais on vous domiera comme prison un observatoire !
+
+Galileo de^^Jlt donc dii'ecteur de l'observatoire de Rome, et le greffier du Saint-Office lui tenait ses registres. Cependant — et quatre ans s'étaient écoulés déjà — celui-ci entendit un jour Galileo qui soupirait :
+
+— Je voudrais bien aller à la campagne.
+
+[p. 162] — Vous voulez donc nous quitter ? fit le greffier en versant des larmes. Que le cœur des hommes est donc étroit à la reconnaissance ! I\Iais j'en parlerai au pape.
+
+Il en parla donc au pape.
+
+— Où veut-il aller? demanda le souverain pontife.
+
+— Près de Florence.
+
+Le pape s'empressa d'accéder à ce désir et laissa ce grand homme partir pour la campagne, où il mourut en 1642, chargé d'ans et de gloire. Il était aveugle pour avoir trop regardé le soleil ; mais ce n'était pas la faute du Saint-Office. Tous les cardinaux avaient pour lui la plus grande admiration : d'abord parce que c'était un illustre savant, et ensuite parce qu'il savait ce que c'est qu'une comhinazione .
+
+[p. 163] jeux de page
+
+Du petit genre littéraire qu'on nomme le pastiche, je n'ai pas l'intention d'inventer une théorie neuve. Tout ce que je puis dire, c'est que j'ai pour lui des faiblesses que je ne trouve pas déshonorantes. J'ai d'ailleurs conservé le vague souvenir que les professeurs de rhétorique distinguent « l'imitation », cju'ils traitent avec un beau mépris, du pastiche, envers lequel ils se montrent disposés à l'indulgence. Pour l'imitation, je ne sais pas bien s'ils sont parfaitement équitables, et c'est une affaire à voir : tout le monde a toujours imité tout le monde, et les gens qui ne veulent ressembler à persomie ont l'air bien plus bêtes que ceux qui s'efforcent d'être le mii-oir de quelqu'im. Mais quant au pastiche, comme les bons maîtres de mon enfance avaient raison de n'oser point le blâmer !
+
+D'abord c'est un joli jeu, bien plaisant. S'il n'était ni plaisant ni joli, M. Jules Lemaître n'y aurait pas excellé. On ne saurait y réussir sans avoir intimement vécu dans la fréquentation spirituelle de celui-là même sur le dos de qui on le joue. Pour se grimer de façon à prendre la mine d'une personne, il faut la très bien connaître : et l'on ne connaît parfaitement que ceux qu'oji [p. 164] a beaucoup aiiués. Il ne suffit pas d'avoir assez de malignité pour reproduire en les grossissant leurs tics et leurs erreurs ; un pastiche n'est pas une caricature, je veux dire ime parodie. C'est une critique, et probablement la plus flatteuse, puisqu'on ne saurait pasticher un auteur qui n'aurait pour lui que sa correction et sa médiocrité. Mais il arrive plus d'une fois que le pasticheur devance le travail du temps : il distingue dans un style tout ce qui plus tard en semblera désuet, il le marque d'im trait plus fort. Il arrive aussi, parce que bien souvent il aime ou il a aimé la manière qu'il emprunte et dont il s'amuse, qu'il la révèle au public : Verlaine et Mallarmé ont dû quelque gratitude aux auteurs des Déliquescences d'Adoré Floupette.
+
+J'espère que ce début est excusable ; toutefois, j'avoue qu'il est mi peu trop grave pour parler d'un petit volume très intelligent et très léger, écrit par MM. Paul Reboux et Charles MûUer. J'aurais dû dire tout simplement qu'il vient de me donner un plaisir extrême. Les a victimes » : Paul Adam, Maurice Barrés, Henry Bataille, Tristan Bernard, Conan Doyle, Hérédia, Huysmans, Francis Jammes, La Rochefoucauld, Maeterlinck, Mme Delarue- Mardrus, Mme de Noailles, Charles-Louis Philippe, Jules Renard et... Shakespeare, n'auront pas à s'indigner.
+
+MM. Paul Reboux et Charles MûUer se sont amusés à a retourner » les maximes de La Rochefoucauld. C'est un exercice déjà connu. Ils en ont relevé le goût par une lettre que ce grand seigneur lui-même, disent-ils^ leur envoya de l'autre monde pour se plaindre que son premier éditeur ait grossièrement altéré sa pensée, [p. 165] Vous saurez que jadis,
+
+écrit-il.
+
+par manière de passer le temï)S et pour ce que j'étais empêché par l'inlirmité de mes yeux d'aller aux armées, et ne me souciais point de faire le gracieux à la cour, il me prit fantaisie de composer quelques maximes. Je n'imaginais point qu'elles dussent plaire et je les mis au cabinet. Je ne sais comment il se fit, mais elles ont trouvé grâce aux yeux d'un compilateur, et qui n'a point borné sa malice à usurper mes écrits, s'étant mêlé d'y reprendre, d'y ôter et d'y remettre a", gré de son humeur. Je ne puis tenir à cela. Il faut le confondre. Le moyen de ne pas perdre patience avec un tel imposteur ! ~~
+
+Là-dessus ces deux jeunes gens, pleins d'une insolente audace, citent d'abord le véritable texte de La Rochefoucauld :
+
+C'est une grande folie de vouloir être sage tout seul.
+
+Mais ils écrivent en regard :
+
+C'est une grande sagesse de vouloir être sage tout seul.
+
+Et dii'e que nous avons bien envie de trouver cette fausse maxime la plus vraie I C'est que nous avons passé par le romantisme et par Ibsen. Il y aurait toutes sortes d'observations raisonnables à tirer de cette bonne folie.
+
+La Rochefoucauld décide, comme on sait :
+
+Il y a de bons mariages, mais il n'y en a point de délicieux.
+
+Les deux complices ont fait venir M. Léon Blum, je suppose, c\[ui leur a dicté :
+
+Il y a de délicieux mariages, mais il n'y en a point de bons. i65 [p. 166] La Rochefoucauld, nourri à la fois dans l'ascétisme clirétien et le stoïcisme de l'antiquité, professe :
+
+Le travail du corps délivre des peines de l'esprit, et c'est ce qui rend les pau\Tes Iieureu\<s.
+
+Il n'y a plus que Tolstoï pour le croire ! Le nouveau texte rétablit la pensée contemporaine ;
+
+Le travail du corps augmente les peines de l'esprit, et c'est cela qui rend les pauvres mallieureux.
+
+11 se peut d'ailleurs que ces deux iconoclastes n'aient pas eu des pensées si profondes ni si révolutionnaires, et qu'ils aient voulu seulement démontrer cpie ce qui donne à la forme \<c pensée » un air de profondeur, c'est sa concision, non pas son exactitude. La Rochefoucauld a dit :
+
+Qu'une femme est à plaindre lorsqu'elle a tout ensemble de Tamour et de la vertu.
+
+Lisez à la place ;
+
+Qu'une femme est heureuse lorsqu'elle a tout ensemble de l'amour et de la vertu !
+
+Est-ce que le sens ne vous paraît pas tout aussi plein et satisfaisant ? Voilà deux enfants terribles ! Mais excusez-les : je vous ai dit qu'ils ne travaillent tout à fait bien que quand ils aiment, et je pense qu'on peut le prouver. Voici unpastiche de la manière de M. Charles- Louis Philippe :
+
+Ce fut liref et touchant comme d'y penser plus tard. Eugénie Molosse, qui ne pouvait pas toujours marcher dans de la peine, s'était assise sur un pauvre banc banal du boulevard... Et alors, Pierre Capon l'aborda. 11 lui fit un pauvre [p. 167] salut d'homme qui sait la misère. La pauvreté est méfiante, car on ne sait pas quoi faire avec son cœur. Pourtant elle dit tout de suite, en lui présentant un sourire :
+
+— Je m'appelle Louise; je m'appelle encore Marie; mais mon nom est Eugénie Molosse.
+
+Pierre Capon comprit qu'elle avait été servante.
+
+Elle lui dit son altligeanee. Ah ! pourquoi le sort ne nourritil pas les siens !... Les portes s'étaient refermées pour elle à cause de ses yeux inégaux et des polypes qui lui faisaient jîarler du nez et de son odeur de rousse.
+
+Pierre connaissait un restaurant bon marché et alors ce fut autour d'eux du graillon, mais aussi de la pitance. Eugénie sentait ça lui descendre dans les genoux. Elle mangeait si vite que c'est pour ça, mon Dieu, qu'elle était née. Elle avait un hachoir dans sa tète et un creuset dans son estomac.
+
+Il s'emplissait de son appétit et ses yeux étaient comme deux cœurs qui la regardaient. Mais il pensait :
+
+— Et moi, est-ce que je ne vais pas aussi donner à manger à son rêve?...
+
+Et il l'emmena par les rues, portant sa tète et suivant sa pente. Eugénie parlait comme les riches qui dépensent tout leur argent et qui savent qu'ils en ont d'autre encore après.
+
+— C'est dur. On perd la vérité. On a le sang comme ça. J'étais assise dans du chagrin parce que les gens voient ce qui se passe sous ma robe. Je ne suis pas celle qui chauffera leurs yeux.
+
+— Et à l'hôpital ?
+
+— Ils m'ont dit : « On ne peut pas faire un certificat pour de la. pitié ! Si vous êtes malade, il y aura la visite, qui décide de tout. » Mais moi je me suis dit : La misère n'est pas une maladie...
+
+Je ne puis pas vous citer le reste, parce que ce n'est pas convenable. Ces jeunes gens sont vraiment jeunes, voyez-vous : ils n'ont peur de rien.
+
+Et il faudra aussi que je m'arrête au beau milieu du pastiche de Barrés, le meilleur de tous, je crois, saisi [p. 168] avec une pointe de malignité sans fiel... Mais l'auteur de Huit jours chez M. Renan peut-il s'en fâcher ? Cela s'appelle le Potager d'Iphigénie.
+
+Les environs de Ponl-à-Mousson participent des sentiments les plus âpres et les plus nobles du monde... J'y avais découvert un petit domaine où j'étais venu me fixer en compagnie de la jeune Iphigénie, une aimable fille de dixhuit ans dont le visage aux traits purs rappelait celui de la Victoire de Samolhrace...
+
+Je suis disposé à croire que c'est après avoir eu communication de cette phrase étonnante que la célèbre statue a perdu la tête ! Mais je continue :
+
+... Comme Iphigénie semblait aimer la vie rurale, j'avais ordonné que l'on composât pour elle un potager où toutes les essences d'arbres et de fleurs se mêlassent ingénieusement. Des myosotis qui n'oublient pas, eux, et des œillets rouges, frémissaient entre des choux autochtones fortement attachés au sol natal. J'avais ordonné qu'on entourât le bassin d'une plate-bande de narcisses, à cause de leur senteur à la fois lascive et cadavérique. J'aime cette fleur éprise d'elle-même, où je me retrouve. Nulle odeur n'est plus agréable, si ce n'est celle de la tubéreuse, aux privilégiés dont l'acuité sensorielle apprécie ce qu'un peu de décomposition ajoute en prestige aux plus rares arômes.
+
+Parfois, tandis qu'Iphigénie se retirait dans sa chambre pour écrire à une de ses amies qu'elle nommait assez plaisamment ; Chandelle Verte, j'allais m'exercer dans le potager à créer des sentimentalités nouvelles, afin de les projeter sur mon univers, ou bien je me reposais en considérant le sol lorrain.
+
+Devant les topinambours, ces déracinés de la terre des ancêtres, se ranimait mon activité cérébrale. Leurs tubercules troués de cavités poudreuses semblaient des crânes. Par une bizarrerie d'imagination, je m'appliquais, disciple d'Hamlet, à me croire dans un cimetière, et comme la [p. 169] subconscience m'avertissait de l'erreur, j'éprouvais une fastueuse délectation à méditer sur la mort au sujet d'une matière propre à l'entretien de la A'ie. Cette pensée m'eni^-^ait d'une tristesse ardente, et d'innombrables idées secondaires se cristallisaient autour d'elle. Nature ! Tu es belle et glorieuse! Depuis tes avalanches torrentielles jusqu'à tes sécheresses qui rendent la terre pareille à ma sensibilité contractée, depuis tes collines qui forment des croupes nues au ras de l'horizon, jusqu'à tes taupinières qui pointent comme un sein discret de vierge !
+
+Iphigénie était pour moi un constant sujet d'expérimentations mentales. Je m'observais en cette fille comme en un miroir où mon image se fût imparfaitement réfléchie, et c'était pour moi-même un plaisir perpétuellement renouvelé que de voir à la merveilleuse complexité de mon être s'ajouter encore des nuances et des déformations équivoques. Je tentais de l'instruire dans l'ascétisme raffiné qui consiste non pas à se priver, mais à mépriser les choses de choix dont on fait usage, et de lui faire comprendre combien il est logique qu'on pleure à l'idée de perdre une maîtresse aimée et qu'on demeui^e insensible pourtant à sa perte effective, par suite d'une singulière combinaison de mélancolie et de volupté.
+
+Mais elle ne participait que mollement à mon labeur d'ana- Ij'sle. Le meilleur usage que je pus tirer d'elle fut de l'attrister parfois, grâce à des affirmations désobligeantes, afin de l'inciter à vivre une vie plus ardente et plus passionnée. Toutefois, la chère perfection de sa beauté l'absolvait de n'être pas toujours une compagne en accord avec le penseur qui l'avait élue.
+
+Iphigénie avait mandé sa grand mère auprès de nous...
+
+Je vous ai avertis que je ne pourrais pas tout vous faire lire. La suite est un peu choquante; elle est aussi très drôle. Il ne tient qu'à vous... Mais je n'en prends pas la responsabilité.
+
+Shakespeare ferme la marche — sans doute pour faire plaisii^ à Tolstoï — avec un drame qui s'appelle [p. 170] le Duc Vespassio. Les personnages en sont : Remella, fille du duc ; le duc Vespassio ; le chevalier Trombono, amant de Remella; Hadeverh, écuyer du duc; l'archevêque d'York (parce que la scène se passe à Venise) ; Paidigri, intendant; un ermite, un premier assassin, un deuxième assassin, et un ours. Le duc crie tout de suite :
+
+Oh I Déshonneur ! Ma lille Remella, ma fille bien-aimée, s'est enfuie avec son cousin le chevaUer Trombono, Paraissez tous devant la majesté de Sa Majesté ma douleur!
+
+(Fanfares. Enti'ent les seigneurs.) LE DUC
+
+Du sang ! Du sang ! Quel est celui d'entre vous qui veut partager ma couronne après m'avoir ramené les fugitifs? Lève-toi, noire vengeance ! Inspire-nous !
+
+HADEVERH
+
+Je serai celui-là.
+
+Es-tu sûr de ta force ? N'as-tu pas une peau de veau sui' des membres de lâche ?
+
+Hadeverh affirme qu'il n'a pas une peau de veau sur des membres de lâche, et qu'il a des motifs particuliers de s'intéresser à Remella.
+
+Alors le duc l'appelle « œuf de coucou rouge, excrément de crapaud, et chien rasé ». Après quoi, il lui donne ses commissions. De temps en temps on lit : Une plaine. Alerte, Escarmouche, Retraite, Le duc entre avec son armée. De temps en temps aussi l'ours arrive. Et puis il s'en va, sans que nul sache pourquoi. Hadeverh tue tout le monde, en particulier l'ermite. Ceci [p. 171] nous est annoncé par ime indication de scène ainsi conçue : Il lui arrache l'œil gauche avec son éperon droit, le tue et sort. Il n'y a que les deux assassins qui ne tuent jamais personne, mais le numéro un dit : « Je crois que le merlan est recuit sur la table », et une note informe le lecteur qu' « il y a là mi jeu de mots intraduisible en français ». Naturellement, Remella tue Hadeverh. Puis elle chante :
+
+Le plus petit œil de la lune A fait cuire la sorcière. C'est pourquoi le jeune loriot Va retourner la marmite.
+
+Ces vers sont incompréhensibles afin de marquer fortement que personne ne doit rien y comprendre, parce qu'elle est devenue folle. Alors le duc s'écrie : « Enfer! » et il se tue pour faire comme les autres.
+
+C'est bien mal de dire du mal de Shakespeare, n'estce pas? Mais que c'est joli d'être jeune, d'être impertinent, d'être encore dans les pages, d'avoir la route, toute la route devant soi ! Même pour les autres, ceux qui regardent...
+
+[p. 172] littérature policière
+
+Lorsque M. Favet, son anii, fut introduit chez le professeur Paulin Gostepierre, il ne fut pas peu étonné de trouver celui-ci entouré d'ouvrages qui lui parurent incontestablement plus légers que ceux qu'il avait coutume de voir chez lui. Il y avait, sur un coin de sa table, les cent vingt-sept fascicules de Xick Carter, le grand détective américain; un peu plus loin, les œuvres de l'immortel M. Gaboriau; sur une chaise l'Omère û?e la corde et le Cambrioleur amateur, de Fingénieux M. Hornung; et sur un guéridon, bien à portée de la main , les volumes , maintenant innombrables, où M. Conan Do vie a célébré la gloire de Sherlock Holmes. Sans compter une grande quantité d'autres ouvrages en français. La frivolité de ces lectures révolta M. Favet.
+
+— Tu as donc, dit-il, abandonné ton étude ^u^ François d'Assise?
+
+— Je l'ai abandonnée, dit M. Gostepierre avec un soupir. Je l'ai abandonnée pour une foule de raisons, toutes excellentes. Mais la meilleure est que si je faisais [p. 173] un jour paraître cet ouvrage, auquel j'ai consacré dix ans de ma \ie, je n'en recueillerais que des critiques acerbes. Il ne serait lu, en effet, que par ceux de mes confrères cpii s'occupent eux-mêmes de François d'Assise, et ils n'auraient aucune raison pour en dire du bien. J'ai donc résolu de m'adonner à des travaux littéraires, et plus particulièrement à la fiction.
+
+— Hélas ! dit Favet avec franchise, faut-il te révéler, mon ami, que lu n'as aucune imagination?
+
+— Tu ne me le révèles pas, répliqua M. Costepierre ingénument, et je me suis fait cette objection à moimême. Mais après y avoir mûrement réfléchi, je me suis aperçu que cet obstacle n'était pas insurmontable. Il suffit d'aborder un genre où il n'est nullement besoin non seulement de style, mais du talent et de Tmiagina.- tion qu'il faut pour inventer des péripéties et créer des caractères.
+
+— Il me semble pourtant, repartit M. Favet, que ces qualités sont nécessaires.
+
+— Tu te trompes, persista M. Costepierre; elles sont inutiles lorsqu'il s'agit de passionner le public avec des histoires de détectives. Après avoii' dépouillé, avec tout le sens critique et le discernement que tu sais que j'apporte à l'étude des textes, la littérature du sujet, je viens de me rendre compte que le procédé est très simple. Je vais te le prouver sur l'hem-e.
+
+« Imagine-toi qu'un homme, qui n'aimait pas à travailler de ses mains ni de sa tête, avait inventé pour vivre de se livrer à la mendicité. Comme il appartenait au meilleur monde, et que d'ailleurs nul ne penserait à donner deux sous à une personne habillée de façon à ne pas pouvoir ne pas voyager en seconde classe sans [p. 174] attirer l'attention, il avait coutume de se déguiser en pauvre, et d'aft'ecter un bec de lièvre. Avec un coup de crayon sur la lèvre, il n'est rien de plus facile. Pour le reste, il suffit d'avoii' l'air bête. Je suppose qu'il le savait prendre ou qu'il l'avait naturellement. Il gagnait donc à ce métier cinquante francs par après-midi, quand un jour qu'il venait, dans un bouge, de reprendre ses vêtements d'homme du monde, il fut aperçu par sa femme, qui passait. Il recula brusquement, et reprit son déguisement. Mais sa femnie, épouvantée, requit la police, qui se précipita dans la maison. On n'y trouva qu'un horrible mendiant, avec une lèvre désagréable à regarder. Plus de doute : le mendiant avait assassiné l'homme du monde. On mit donc le mendiant en prison; mais Sherlock Holmes, avec astuce, lui passa une éponge sur sa figure. Et alors, l'homme du monde ressuscita.
+
+— Cette histoire, dit Favet, ne tient pas debout. De plus, elle est complètement dépourvue d'intérêt.
+
+— C'est justement là qu'est ma découverte, répondit M. Gostepierre. Pour la rendre mtéressante, il suffit de raconter la chose à l'envers. Toutes les histoires de Sherlock Hohnes, toutes celles de M. Hornung, toutes celles de Gaboriau, toutes celles de Nick Carter, toutes les histoires de détectives depuis six mille ans. ont toujours été racontées à l'envers. Écoute : « ...Comme elle passait dans Arundel street, infâme ruelle où ne frécpientent que les plus affreux bandits de Londres, elle aperçut son mari à la fenêtre. Il fit, en la reconnaissant, un geste incompréhensible. Désespoir ou appel? Ce fut, en tout cas, la dernière minute où le ciel lui permit de voir son époux. Quand la police entra dans ce bouge, [p. 175] empesté par les relents de l'opium, on n'y trouva que l'affreux mendiant au bec de lièvre, aux yeux hagards, et qui, possesseur d'mi mystère sans doute criminel, s'obstinait à rester muet. » Il est très simple de continuer de la sorte en remontant. Je t'afïii^me que l'aventiu^e demeure particulièrement passionnante, jusqu'au coup d'épongé de Sherlock Holmes.
+
+— Je le crois, dit Favet, très frappé.
+
+— En considérant d'après ces données, continua M. Gostepierre, n'importe quel fait historique, j'ai constaté avec ravissement que j'étais en présence d'une mine inépuisable de romans policiers. Prenons, paiexemple, les temps méro\ingiens. Il est scandaleux et attristant de voir combien Grégoire de Tours savait mal répartir l'intérêt. S'il avait connu la méthode de Sherlock Holmes, il eût produit, à n'en pas douter, une impression beaucoup plus forte. Je n'en veux pour preuve que l'histoire de Glodoric, fils de Sighebert. Gelid-ci, raconte Grégoire de Tours, fit aimoncer à Clovis la mort de Sighebert, en ces termes :
+
+— Mon père est mort. Je suis en possession de son royaume et de son trésor. Envoie-moi de tes hommes ; et ce qui te plaira du trésor, je le leur donnerai de bon gré.
+
+— Je te remercie de ta bonne volonté, dit Glovis. Montre seulement le trésor, sans plus, à ceux que j'ai désignés.
+
+Glodoric montra donc le trésor disant :
+
+— Voilà le coffre eu mon père mettait son argent.
+
+— Plonges-y la main jusqu'au fond, dit l'un des envoyés, afin de t'assurer qu'il n'y manque rien.
+
+[p. 176] C'est ce qu'il fit, et comme il se penchait très bas, un des envoyés lui fendit le crâne de sa hache.
+
+— Eh bien ? demanda Favet.
+
+— Il faut être complètement dépourvu d'expérience Littéraire, dit M. Costepierre, pour n'avoir pas écrit : « Un matin, le gardien du trésor, entrant dans le caveau, trouva le coffre grand ouvert. Un homme paraissait y plonger les bras avec avidité. Quelle ne fut pas son horreur, lorsque s'étant approché, il se rendit compte que cet homme était Clodoric lui-même ! Une horrible blessm^e... »
+
+— Je conçois, dit Favet. Il est certain, maintenant que j'y pense, que l'histoire de Napoléon P^, racontée à l'envers, gagnerait iufmiment beaucoup en dramatique. Rien ne paraîtrait plus prodigieux et incompréhensible que l'agonie, dans une île de l'Afrique du sud, d'un homme blanc, né en Corse; que les précautions qu'on prenait pour l'empêcher de fuir, le respect dont il était entouré, la crainte que ses gardiens avaient encore de lui. - Et AYaterloo, raconté ensuite, semblerait une catastrophe extrêmement romanesque.
+
+— Je suis heureux, dit doucement M. PauHn Costepierre, que tu aies enfin saisi. Tu sens bien qu'avec ce secret on peut écrire à l'infini des romans criminels et mystérieux. Ou plutôt tout devient mystérieux. Il y a bien encore d'autres petites malices, mais elles sont accessoires. C'est ainsi que le criminel est toujours, principalement dans les mémoh'es de M. Nick Carter, beaucoup plus mtelligent que le détective. Celui-ci s'engage, tête baissée, dans des entreprises dont un enfant de dix ans distinguerait sans hésiter l'imprudence et la [p. 177] folie. Mais quand il est tombé par sa sottise aux mains de son féroce ennemi, cet adversaire juscjue-là si délié fait preuve à son tour d'une naïveté sans bornes. « J'ai un revolver, dit-il. Eh bien, je ne m'en servirai pas ! Je t'attache à côté d'une bombe de dynamite qui n'éclatera que dans trois heures ! » Naturellement avant les trois heures écoulées, les amis de Nick Carter ont eu le temps de revenir de dîner, et ils déli^Tent le pauvre homme qui s'écrie : « Sans mon génie, qu'est-ce qui serait arrivé ? »
+
+— Mais, réfléchit tout à coup Favet, si nous en revenons à Waterloo, il me semble que c'est ce qui advint à Blùcher...
+
+[p. 178] romans à lire et romans à proscrire
+
+Bien que, trompant subitement son espoir, madame Bordin eût un jour, en voiture, repoussé ses avances, Bouvard continuait à se montrer galant envers cette veuve un peu mûre, mais aimable encore : il avait conservé de vagues desseins. Madame Bordin, qui s'ennuyait, demanda des romans. Bouvard, empressé à lui plaire, lui prêta Grandeur et décadence de César Birotteau, de Balzac, et un autre ouvrage de fiction, écrit tout récemment par une plume féminine, et dont la critique disait le plus grand bien.
+
+Mais la veuve ne tarda pas à rapporter les deux volumes. Elle avait trouvé César Birotteau tout à fait ennuyeux. L'autre livre, au contraire, lui avait plu infiniment. Regardant Bouvard avec des yeux fort étranges, elle avoua en avoir rêvé la nuit. Mais M. le curé de Chavignolles, dit-elle, ayant trouvé ce roman sur sa table, après en avoir lu quelques passages, avait déclaré qu'elle se damnait à de telles lectures, interdites aux personnes honnêtes. Madame Bordin, avec beaucoup de réserve dans le maintien et des yeux fort brillants, [p. 179] indiqua du doigt ces passages, il y en avait de remarquablement obscènes ; il y en avait de parfaitement polissons; mais le style, avec uniformité grand et tendu, montrait que Fauteur les avait tous pris également au sérieux.
+
+— C'est pourtant écrit par une dame, fît Bouvard, stupéfait lui-même.
+
+— C'est peut-être pour cela, répondit la veuve.
+
+Elle aurait sans doute expliqué sa pensée plus clairement si M. de Faverges n'était venu, au même instant, visiter les deux amis. Mis au courant de la conversation et des difficultés qu'éprouvait Bouvard à trouver pour madame Bordin des livres qui, sans l'ennuyer, pussent avoir l'approbation du curé de ChavignoUes, il s'écria :
+
+— N'est-ce que cela ! M. l'abbé Louis Bethléem vient de publier, avec un grand succès, car ce travail a eu déjà les honneurs de six éditions, im vaste recueil intitulé Romans à lire et romans à proscrire. « Quels sont les bons livres? Quels sont les mauvais li^Tcs? Que faut-il lire ou ne pas lire? Telles sont les c\[uestion& vraiment pratiques » que s'est posées l'abbé Bethléem, a écrit à ce sujet monseigneur Sonnois, archevêque de Cambrai. Et ce vénérable prélat ajoute : a Quiconque parcoiu'ra votre ouvrage y trouvera une liste d'auteurs sûrs et recommandables, et des indications aussi nettes que précises sur leur style, leur genre, leur valeur. » Vous voyez que c'est très exactement ce qu'il vous faut. Un de mes amis doit me l'envoyer. Je vous l'apporterai.
+
+Il tint parole. Les Romans à lire et romans àprosnire parurent dès l'abord à Bouvard et Pécuchet un ouvrage [p. 180] éminemment consciencieux. Tous les romanciers — sauf des lacunes inévitables — depuis l'année 1800 jusqu'à nos jours, y sont cités par leur nom, avec une brève analyse de leurs œuvres, depuis Victor Hugo jusqu'à M. Michel Datin, qui a écrit les Deux mères. Mais ce qui attira tout d'abord l'attention des deux amis, c'est qu'on prétend y définir avec beaucoup de clarté ce que c'est que l'Index.
+
+« Il y a d'abord, lut Bouvard, les livres dont la lec- « ture est défendue sous peine d'excommunication ré- « servée au pape (bulle Apostolicœ sedis). Le plus « connu s'intitule les Paroles d'un croyant, de,Lamen- « nais. »
+
+— Sapristi! s'écria M. de Faverges, je suis excommunié I
+
+— Moi aussi! dit Pécuchet.
+
+Bouvard n'avait pas lu les Paroles d'un croyant. Il fut satisfait, bien qu'anticlérical, d'avoir évité les peines portées par l'Église. Gela lui donnait un avantage sur Pécuchet. Madame Bordin déclara qu'elle non plus elle n'avait pas, grâce à Dieu, lu ce roman-là.
+
+— 'L'Ami du clergé, continua Bouvard, résumant le travail de l'abbé Bethléem, soutient de plus que Renan, Balzac, Dumas, Zola, ayant défendu des doctrines hérétiques, la lecture de leurs œuvres d'imagination doit être également interdite sous peine d'excommunication. En tout cas, ces œuvres sont à l'index. Un auteur peut être à l'index in globo comme, par exemple, jEmilius Zola : opéra omnia; ou, spécialement, comme M. de Lamartine pour Jocelyn, la Chute d'un ange, et même le Voyage en Orient; ou partiellement, comme Alexander Dumas, pater etfilius, omnes Jabulœ amatoriœ.
+
+— Ceci doit vouloir dire, réfléchit madame Bordin, les romans qui parlent d'amour.
+
+— D'amour impur, précise Fabbé Bethléem, par récits inventés formellement obscènes. C'est donc une question de savoir si l'on ne pourrait pas, à la rigueur, lire Monte-Cristo. L'ancien index le condamnait, ainsi que tous les autres romans d'Alexandre Dumas, « à cause de leurs tendances protestantes ». Le nouvel index n'en parle plus.
+
+— Serait-ce, demanda Pécuchet, que les rédacteurs de l'index ont changé d'avis siu* le protestantisme, ou bien que ces tendances protestantes se sont par enchantement évanouies ?
+
+— Cela n'est pas dit. Mais du reste l'index n'a pu désigner que quelques livres. En général, il condamne tous les ou\Tages qui attaquent non seulement le dogme, mais le « Saint-Siège apostolique ; les livres qui, de parti pris, attaquent la hiérarchie ecclésiastique et injurient l'état clérical et religieux ; ceux qui enseignent la licéité du duel, du suicide, du divorce: ceux qui représentent la Franc -Maçonnerie et les Sociétés secrètes comme utiles ou iuofTensives pour l'Église ou la Société civile »...
+
+— Comment, fit Pécuchet, l'index s'occupe aussi de la Société civile ?
+
+— Il s'occupe de tout, répondit Bouvard. Mais je poursuis : « ... ceux qui patronnent des erreurs condamnées par le Saint-Siège, ... enfin ceux qui sont ^.v professo obscènes, comme de nombreux romans... De ^a^is dos théologiens, c'est désobéir gravement à l'Église... de lire, dans un livre à l'index, une seule page répréhensible, ou même cinq ou six pages indemnes ».
+
+— Mais alors, demanda M. de Faverges, un peu inquiet, tout doit être à l'index?
+
+— Je le crains, dit Bouvard. 11 y a une liste... Elle contient les noms déjà cités, et bien d'autres : Michelet, Esquiros, Edgar Quinet, Aurélien Scholl, George Sand, Tabbé Michon, Victor Hugo, Ferdinand Buisson, Taine, Arthur Mangin (pour son ouvrage bien connu : Y Homme et la bête), Montaigne, MM. Aulard et Debidour, Montesquieu, Auguste Comte, Pigault-Lebrun, Voltaire, la Revue spirite, Stendhal, Jean-Jacques Rousseau et le dictionnaire Larousse.
+
+L'abbé Bethléem a joint à cette énuraération une courte analyse de l'œuvre' de ces auteurs. Voici celle de Zola : « Dans tous ses romans, il y a un milieu, une brute et un chœur composé de braillards... Il a pris une part considérable à l'affaire Dreyfus et il est mort misérablement. »
+
+— Ce critique écrit fort bien ! fit M. de Faverges.
+
+— Aux livres condamnés par l'index, dit BouA^rd, l'abbé Bethléem a joint l'énumération des romanciers qui sont à proscrire en vertu de la morale chrétienne. Il y en a bien sept à huit cents.
+
+— Les journaux du parti auquel j'ai l'honneur d'appartenir, dit M. de Faverges, traitent avec une bienveillance particulière les écrits de M. Maurice Barrés.
+
+— C'est en effet un des mieux traités, et vous allez voir! déclara Bouvard.
+
+11 lut :
+
+« Ce qui le met hors de pair, c'est sa conception de « l'énergie » : il est partisan de l'énergie, c'est-à-dire, en dernière analyse, de l'instinct, de l'impulsion naturelle, de la sensation... (Il a une drôle de façon de concevoir l'énergie, cet abbé I) Ses premiers ouvrages trahissent un égotisme antisocial. Mais les Déracinés, V Appel au soldat, Leurs figures marquent cependant une évolution que les Bastions de l'Est, les Amitiés françaises ont accentuée, et qui font espérer cpie Barrés, se souvenant de sa mère, finira par s'agenouiller. Cet auteur obscur, compliqué et profond, compte de nombreux amis et aussi de nombreuses victimes. Tel jeune homme qui l'a lu, l'a appelé son « assassin adoré ». Hélas! et holà! même pour certaines grandes personnes. »
+
+— Et M. Jules Lemaître? demanda Pécuchet. Il aimait l'ingéniosité perçante et la simplicité raffinée de cet auteur.
+
+Bouvard lut :
+
+« Les études qu'il publia au Figaro roulent tantôt sur des sujets graves, tantôt sur le chapeau haut de forme, la danse du ventre, l'afliche, etc.. Sa pièce Y Aînée est en faveur du célil:)at ecclésiastique. Son roman Les Rois est d'une lecture troublante : Otto y tient des propos malhonnêtes. Dans Serenus, il y a des réflexions contre l'Eucharistie. En 1897, ce sceptique, ce dilettante de l'art et de la vie, dépouillant son renanisrae, se convertit du moins à la foi laïque (?) et à l'action nationale. Ses Opinions cl répandre, et son opuscule sur la Franc- Maçonnerie sont inspirés par un véritable amour de la France. Cette action généreuse, mais très peu catholique, n'a pas arraché notre pays à la « décadence absolue » dont Jules Lemaître ne cessait de le menacer; et l'apôtre de la Patrie Française a prescjue complètement déserté la lutte. »
+
+— 11 a l'air très rosse, cet abbé ! dit madame Bordin.
+
+— Pas toujours. Il est plus favorable a M. Hugues Le Roux : a II consacra sa jeunesse à l'étude et au dévouement familial. Son talent et son énergie triomphèrent de toutes les difficultés ; ses voyages en Abyssinie, ses expéditions au Maroc, ses conférences en Amérique et son apostolat colonial dans dififérentes villes de France ajoutèrent à sa gloire littéraire celle de l'homme d'action. »
+
+— On ne m'ôtera pas de la tête, réfléchit Pécuchet, que ces phrases sont tirées des affiches que M. Hugues Le Roux lui-même rédigea pour sa candidature, lors de la dernière période électorale.
+
+— Anatole France, dit encore Bouvard, est nettement condamné. « Ondoyant, voluptueux et faux, il est l'un des écrivains les plus malfaisants de notre époque. Une respecte rien de ce qui est respectable. » Il en est de même de Pierre Loti. Bien qu'il soit un puissant charmeur et qu'il ait écrit, avoue l'abbé Ëethleem, des pages exquises sur le dévouement, la foi, le devoir, etc., « il n'en reste pas moins immoral et irréligieux. Et ses livres réputés honnêtes ? Oserons-nous les recommander à tous : le Roman d'un enfant a deux pages lestes; Pêcheur d'Islande renferme deux scènes voluptueuses, et même Vers Ispahan est légèrement sensuel ».
+
+— J'ai de l'affection, dit à ce moment M. de Fa^ verges, pour Rudyard Kipling, et j'espère bien, ei lisant ses contes, n'avoir offensé ni la foi ni la me raie.
+
+— On ne saurait, répondit Bouvard, le lire qu'avet
+
+circonspection. Voilà ce qu'en dit l'abbé Bethléem : « Ses ou^Tages sont surtout consacrés aux animaux sauvages, chameaux (Tiens! je pensais qu'il n'y avait pas de chameaux sauvages), mulets (Non ! les mulets sont sauvages ? Je ne les croyais qu'entêtés), éléphants, phoques, panthères, serpents, mangoustes, etc., dont il décrit les états d'âme... »
+
+— Je ne savais point, protesta Pécuchet, que les animaux eussent une âme. Ne serait-ce point là une hérésie condamnable, susceptible de faire mettre à l'index le livre de M. l'abbé Bethléem?
+
+— « ... Rappelons aussi, continua Bouvard, impatienté d'être interrompu, que ce « Tyrtée saxon », ce « Lafontaine anglais », a plusieurs fois insulté la France à l'occasion de l'affaire Dreyfus et qu'il a commis des pages très sensuelles. »
+
+Et Bouvard s'acharna. Il lut des pages, encore des pages. Toute la littérature d'imagination, depuis un siècle, fut passée en revue et immolée. Ils découvrirent des auteurs ignorés : madame Camille Bruno, de son vrai nom baronne de la Tombelle, « grande dame du monde parisien, dont les romans sont en général passionnés, voluptueux, scabreux ». Elle a aussi écrit des poésies : mais la façon dont l'abbé Bethléem les définit fit rougir le chaste Pécuchet, tandis que madame Bordin déclara qu'elle ne comprenait pas.
+
+— Quelle drôle de critique ! dit Pécuchet, stupide. Je n'y vois que du feu. Pourrais-je Ih'e au moins sans danger des romans judiciaires? Ce genre m'amuse. Et il doit être innocent.
+
+— N'en crois rien, répUqua Pécuchet. Yoîci par exemple Pierre Zaccone. « Il a composé, dit l'abbé Bethléem, des romans de bagnes et de cours d'assises. Charles Le Goffic, son ami, lui attribue une âme de boucher. »
+
+— Mais enfin, dit la belle veuve, alarmée, que puis-je Ure?
+
+— Je n'en sais trop rien, répondit Bouvard. Il n'y a guère de sûreté qu'avec M. René Bazin — pour les personnes d'âge mûr seulement — et M. Eugène Mouton, qui a écrit, sous le pseudonyme transparent de « Mérinos », des romans intéressants et honnêtes, entre autres V Invalide à la tête de bois.
+
+— Je le prendrai certainement, dit madame Bordin ; ça doit être passionnant!
+
+Bouvard ferma le livre de l'abbé Bethléem. Pécuchet en déclara les opinions révoltantes et ridicules. Il dénonça aussi la répugnante et tyrannique autorité que l'Église voulait exercer sur les productions de l'esprit. M. de Faverges répliqua :
+
+— Cette autorité vous paraît inacceptable, parce qu'en ce moment elle s'exerce contre vos amis. Et il se trouve que pour détruire, comme vous tentez de le faire, les principes conservateurs des formes antiques, de la société, vous avez besoin de l'appui des écrivains qui font profession de tourner ces principes en dérision. En échange, vous les autorisez, au nom de la « liberté de penser », à outrager les bonnes mœurs, ou même la simple décence. Mais quand vous aurez triomphé, si jamais vous instituez une société nouvelle, il faudra bien que vous en fassiez respecter les mœurs et les lois. Et vous aurez certainement vos abbés Bethléem. Vous verrez alors combien peu pèseront les prétendus droits sacrés de la littérature. On ne les considérera plus que comme un prétendu droit à la maladie.
+
+Bouvard trouva sous sa main Thaïs, d'Anatole France. Il l'ouvrit, et lut :
+
+... Paphnuce promena sur les livres de la bibliothèque de Nicias un regard sombre, et dit :
+
+— 11 faut les brûler tous.
+
+— O doux hôte, ce serait dommage, répondit Nicias. Car les rêves des malades sont parfois amusants... D'ailleurs, s'il fallait détruire tous les rêves et toutes les visions des hommes, la terre perdrait ses formes et ses couleurs, et nous nous endormirions dans une morne stupidité.
+
+— Vous allez chercher midi à quatorze heures, dit la veuve. Voulez-vous que je vous dise ? On ne s'appelle pas Bethléem, c'est un pseudonyme. Et il doit cacher un homme de lettres. Et cet homme de lettres s'est plu à dire du mal de ses confrères, ce qui est bien naturel, mais n'a pas d'autre importance.

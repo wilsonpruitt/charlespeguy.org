@@ -11,6 +11,18 @@
       "titleFr": "Dans la maison. 1",
       "author": "romain-rolland",
       "isAvertissement": false
+    },
+    {
+      "slug": "la-voce",
+      "titleFr": "La Voce",
+      "author": "romain-rolland",
+      "isAvertissement": false
+    },
+    {
+      "slug": "theatre-de-la-revolution",
+      "titleFr": "Théâtre de la Révolution",
+      "author": "romain-rolland",
+      "isAvertissement": false
     }
   ],
   "partOfWorks": [],

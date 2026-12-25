@@ -162,7 +162,7 @@ en Russie; — traduction J.-W. Bienstock; le premier, introduit par P. Birukov;
 dans le même cahier:
 Cahiers de la Quinzaine, — les œuvres de Tolstoi.
 
-Le courrier que l'on lire fait, comme tous les
+[p. XIII] Le courrier que l'on lire fait, comme tous les
 courriers des cahiers, dont on a pu lire ci-dessus un
 énoncé beaucoup trop succinct, un témoignage direct.
 Comme son titre l'indique, il est et il forme un témoignage direct sur cette précédente reprise de la Révolution en Russie que furent les événements du 22 janvier
@@ -178,7 +178,7 @@ loin me voir à l'imprimerie. De Passy à Suresnes, parle
 bois, la route est belle. Jaurès qui en ce temps-là travaillait beaucoup, beaucoup trop, à ses articles de
 Petite République, et surtout à son énorme Histoire socialiste de la Révolution française, Constituante, LégisXIU
 
-Convention, quatre énormes volumes au moins,
+[p. XIV] Convention, quatre énormes volumes au moins,
 
 si j'ai bon souvenir, quarto, sang-de-bœuf, ne portait
 pas toujours très bien tant de travail. Qui l'eût porté, à
@@ -229,7 +229,7 @@ avait jamais eu, comme il n'en a jamais eu depuis,
 
 comme il n'en aura jamais d'autres. Au demeurant, par!
 
-je ne sais quel obscur pressentiment des développements
+[p. XV] je ne sais quel obscur pressentiment des développements
 ultérieurs, ou par quelle obscure pénétration des présentes réalités profondes, — par une sage administration de ce commerce oratoire je m'étais toujours scrupuleusement conduit de telle sorte que je ne redusse rien
 à mon illustre partenaire. Non seulement je ne lui ai
 jamais demandé un de ces services d'amitié, un de ces
@@ -255,7 +255,7 @@ presque de tout le monde politique, il eut vraiment dans
 ce pays une situation qu'il n'a jamais retrouvée.
 Un assez grand nombre de personnes me reprochent
 
-d'avoir gardé pour Jaurès une tendresse secrète, qui
+[p. XVI] d'avoir gardé pour Jaurès une tendresse secrète, qui
 transparaît même, qui transparaît surtout dans mes
 sévérités les plus justifiées. C'est qu'elles ne connaissent
 point un Jaurès que. j'ai parfaitement connu, alors, un
@@ -292,7 +292,7 @@ pour toutes les capitulations. Une capitulation est essen-
 
 È à tiellement une opération par laquelle on se met à
 
-expliquer, au lieu d'agir. Et les lâches sont des gens
+[p. XVII] expliquer, au lieu d'agir. Et les lâches sont des gens
 qui regorgent d'explications.
 
 J'ai connu un Jaurès poétique. Une admiration commune et ancienne, en partie venue de nos études universitaires, nous unissait dans un même culte pour les
@@ -326,7 +326,7 @@ point trop de tort dans sa circonscription.
 
 Il n'y avait d'accidents que quand se rappelant qu'il
 
-à avait commencé, normalien, par être un brillant agrégé
+[p. XVIII] à avait commencé, normalien, par être un brillant agrégé
 à de philosophie, il entreprenait de faire le philosophe.
 à Alors ces entretiens devenaient désastreux. Un jour
 j'eus le malheur de lui dire que nous suivions très réguFA lièrement les cours de M. Bergson au Collège de France, à
@@ -354,7 +354,7 @@ orateur.
 Saint-Pétersbourg, Avenard tenait beaucoup à ce qu'il
 füt dit en tête de ce cahier quel bon souvenir il avait
 
-gardé de ses relations professionnelles et généralement
+[p. XIX] gardé de ses relations professionnelles et généralement
 de toutes ses relations avec le journal dont était
 devenu ainsi le collaborateur occasionnel, et dont
 j'ajouterai qu'il serait à souhaiter qu'il devint régulière- à
@@ -385,7 +385,7 @@ encore tout ce que l'on attendait de ce journal en formation. Le journal de Jaur
 à venir. Depuis des années on savait bien, on avait
 bien dit que Jaurès finirait par faire son journal. Enfin
 
-We. on aurait, on verrait, on allait voir le journal de Jaurès.
+We. [p. XX] on aurait, on verrait, on allait voir le journal de Jaurès.
 On attendait. Il ne fallait rien dire. Ce serait un journal
 comme on n'en avait jamais vu. Le journal de Jaurès,
 enfin. Ce mot disait tout. Ce mot valait tout. On verrait
@@ -415,7 +415,7 @@ ne je devais faire la deuxième démarche. Je me pré-
 À "4 sentai chez lui peut-être le lendemain matin. Il n'est pas
 une des maisons où je suis allé une fois où je ne puisse
 
-honorablement retourner. Peu d'hommes publics pourraient en dire autant.
+[p. XXI] honorablement retourner. Peu d'hommes publics pourraient en dire autant.
 
 Je me présentai chez lui. Je croyais qu'il avait quelque;
 chose à me dire. Il n'avait rien. Il était un tout autre
@@ -444,7 +444,7 @@ ne marchent pas. Les gens sont fatigués. Les gens ne
 valent pas cher. Il était lassé, voûté, ravagé. Je n'ai
 jamais vu rien ni personne d'aussi triste, d'aussi
 
-: désolant, d'aussi désolé, que cet optimiste professionnel.
+: [p. XXII] désolant, d'aussi désolé, que cet optimiste professionnel.
 Avait-il dès lors, et depuis quelque temps, par ces
 ni: démarches mêmes, un pressentiment de la vie atroce où
 :. il allait entrer. Ce jour, ce temps avait dans sa vie une
@@ -475,7 +475,7 @@ a 11 était embarrassé. J'insistai: Croyez-vous, par
 ê ï 1.20 à le Coste de Lavergne, cela n'aurait pas un sens? Alors
 4 ï À il commença d'élever un peu les bras au ciel d'un air
 
-désolé: Vous savez bien ce que c'est. J'avais mon personnel plein avant de commencer. Il est plus facile
+[p. XXIII] désolé: Vous savez bien ce que c'est. J'avais mon personnel plein avant de commencer. Il est plus facile
 d'avoir des collaborateurs que de trouver des commanditaires.
 
 Je le savais de reste. Une dernière poignée de mains.
@@ -506,7 +506,7 @@ que j'ai assisté à cette longue déchéance, que jai
 suivi, de l'une à l'autre continäment, cette série ininterrompue de capitulations et de complicités; capitulation
 par l'amnistie devant la démagogie réactionnaire natio-
 
-+4 aussitôt et comme en continuation du même geste capi-
++4 [p. XXIV] aussitôt et comme en continuation du même geste capi-
 
 54 tulation devant la démagogie combiste et complicité
 5 dans la démagogie combiste; religion, superstition du
@@ -554,7 +554,7 @@ patron veut que l'on voie.
 
 Son personnel, ce personnel dont il était plein avant
 
-même que d'avoir commencé ses premières démarches,
+[p. XXV] même que d'avoir commencé ses premières démarches,
 et dont lui-même il n'était pas si fier, à l'œuvre nous
 avons vu ce que c'était, son personnel. Pour la partie
 d'articles et de renseignements, cette horde affamée
@@ -584,7 +584,7 @@ malheureusement, le temps de remonter aux sources.]:
 
 Avenard.
 
-Il y a deux espèces de normaliens et d'agrégés: ceux
+[p. XXVI] Il y a deux espèces de normaliens et d'agrégés: ceux
 24 à métier équivalent; c'est-à-dire ceux qui de quelque
 de - manière font leur classe; nous en sommes; et nous
 devons les respecter comme on doit respecter tout honnête homme qui cherche à gagner honnêtement sa vie.
@@ -614,7 +614,7 @@ admettant qu'il soit ou qu'il ait été jamais en situation
 
 OR ne en PAPE DAS: .
 
-de baisser, aujourd'hui la situation est la suivante: que
+[p. XXVII] de baisser, aujourd'hui la situation est la suivante: que
 - Léon Blum le bon apôtre donnerait volontiers onze ans
 ._ de la vie du patron pour être ailleurs. Il a bien voulu
 - entrer dans l'Humanité pour se faire un nom. A présent Pour
@@ -644,7 +644,7 @@ sérieuses, qui, pour passer dans l'autre camp, n'attendent qu'un moment favorab
 par mois, qui enfin donneraient cent cinquante-et-un
 . ans de la vie de la cité socialiste pour seulement passer à
 
-Voilà des accidents que Jaurès n'eût pas craints s'il
+[p. XXVIII] Voilà des accidents que Jaurès n'eût pas craints s'il
 n'avait point été chercher ses hommes ailleurs, si luifi] même il n'était point parti se balader ailleurs, dans des
 - pays perdus; voilà des accidents qu'il n'eût point à
 redouter, des petits lâchages qu'il n'eût point risqué
@@ -670,7 +670,7 @@ Italie qui était, si mes souvenirs sont exacts, le voyage
 très remarqué était déjà un homme sur qui je n'ai assu-
 à rément aucuns droits à faire valoir, un homme que je
 
-ne veux point tirer à nous, un homme qui a pour Jaurès
+[p. XXIX] ne veux point tirer à nous, un homme qui a pour Jaurès
 une affection profonde, manifestée ici même dans son
 histoire de quatre ans, mais un homme enfin dont j'ai
 sans doute le droit de dire qu'il n'est point étranger,
@@ -702,7 +702,7 @@ j'aurais à faire, m'a dit simplement: « Arriver d'abord,
 — et puis, tâcher de débrouiller ce qui se passait, enfin
 XXIX Avenard.
 
-le rendre de la façon la plus claire et la plus vivante
+[p. XXX] le rendre de la façon la plus claire et la plus vivante
 
 run possible. » J'ai eu, continue notre collaborateur, j'ai
 TUE eu avec le journal d'excellents rapports. J'étais parti
@@ -732,7 +732,7 @@ nullement factice, nullement littéraire, cette opposition
 1 la réalité même m'a saisi comme je l'avais été rareeee ment. Ce mouvement libéral constitutionnel qui continue
 son petit bonhomme de chemin de mouvement libéral
 
-constitutionnel, ignorant tout du volcan souterrain, Lee
+[p. XXXI] constitutionnel, ignorant tout du volcan souterrain, Lee
 aussi tranquille, en un sens, et ignorant, que la bureau
 cratie, peut-être plus, et, en un sens, peut-être aussi ne
 bureaucratique. Et tout à coup ce mouvement révolutionnaire, ce soulèvement populaire qui éclate, imprévu,
@@ -760,7 +760,7 @@ loureux enfantements des libertés les plus indispensables par on ne sait combie
 avortements, guerres de peuples, guerres de races,
 guerres de classes, guerres civiles et plus que civiles,
 
-guerres militaires, massacres et boucheries, incendies
+[p. XXXII] guerres militaires, massacres et boucheries, incendies
 et tortures, démagogies sanglantes et crimes insensés,
 horreurs inimaginables, massacres des Polonais, masLYS sacres des Juifs, des massacres près de qui ceux de
 ‘ETTIRR Kichinef n'auront été qu'un incident sans gravité, masSn sacres des Russes, massacres des intellectuels, mas__ sacres des paysans, massacres des ouvriers, massacres

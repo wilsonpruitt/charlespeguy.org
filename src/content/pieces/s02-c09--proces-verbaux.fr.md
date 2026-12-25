@@ -215,7 +215,7 @@ le nouveau Comité général avait reconnu que le compte
 rendu analytique, élaboré comme il a été dit, méritait
 seul la reconnaissance officielle.
 
-Extrait du rapport lu à l'Assemblée générale du 18 janvier 1900. — Au nom du Conseil d'administration.
+[p. 8] Extrait du rapport lu à l'Assemblée générale du 18 janvier 1900. — Au nom du Conseil d'administration.
 Il s'est produit il y a quelques jours un incident qui a
 été notre seul grand chagrin au cours de ces cinq mois.
 . Nous devons nous expliquer là-dessus sans réticences.
@@ -240,7 +240,7 @@ ces renseignements; puis, au bout de huit jours, nous
 comprîmes rien à cette démission que rien ne motivait,
 et qui nous parut déraisonnable et insensée., J'ai su
 depuis que, dès ce moment, il estimait que sa place
-à n'était plus dans une maison qui n'était plus ce qu'il
+[p. 9] à n'était plus dans une maison qui n'était plus ce qu'il
 avait espéré qu'elle serait et qui prenait l'allure d'une
 simple maison de commerce. Je n'arrive pas à comprendre ce grief. Si le mot « commercial » veut dire que
 Von cherche, par tous les procédés usuels, à réaliser les
@@ -268,7 +268,7 @@ mieux, sans son aide, de la lourde besogne d'édition de
 Ne ce volume.
 :ÈA Vers le 25 décembre, Péguy nous avertit par une
 neuvième cahier de la deuxième série
-lettre qu'il aurait à entretenir le conseil d'administra- -
+[p. 10] lettre qu'il aurait à entretenir le conseil d'administra- -
 tion, le jeudi suivant, d'une proposition urgente. Le
 même jour ou le lendemain on nous dit qu'il allait publier un périodique, dont le premier numéro paraîtrait
 l'un des premiers jours de janvier, que ce périodique
@@ -295,7 +295,7 @@ ce périodique en dépôt, sans frais et sans risques.
 C'est moi qui lui répondis, et je le fis, j'en suis sûr,
 de tout cœur, avec toute la tendresse que j'ai pour lui
 et avec une infinie tristesse. Je lui dis qu'on ne faisait
-pas tenir en cent pages, ni en cinq cents ni en deux mille
+[p. 11] pas tenir en cent pages, ni en cinq cents ni en deux mille
 les documents authentiques de la vie politique d'une
 quinzaine; qu'il faudrait donc choisir; que son choix,
 à à en juger par les exemples qu'il nous avait cités, se
@@ -327,7 +327,7 @@ avons pu pour l'empêcher de nous quitter. Il était libre de
 partir, il est parti, et il s'est jeté, en toute indépendance,
 
 neuvième cahier de la deuxième série
-dans une aventure qui n'engage que lui. Nous tenions
+[p. 12] dans une aventure qui n'engage que lui. Nous tenions
 
 à vous dire tout simplement les motifs de notre con-.
 duite dans une affaire qui a été pour nous une sérieuse
@@ -356,7 +356,7 @@ La signature de M. Paul Fauconnet au bas de la communication officielle et court
 plus officiellement que M. Fauconnet a voté l'approbation du rapport. Ni le secrétaire du conseil d'administration ni le président de séance de l'assemblée
 générale ne sont tenus de voter comme la majorité du
 
-conseil d'administration et comme la majorité de
+[p. 13] conseil d'administration et comme la majorité de
 l'assemblée générale.
 Cette résolution m'est parvenue anonyme. Si l'on
 veut bien considérer que c'est la première fois que des

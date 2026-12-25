@@ -122,7 +122,7 @@ Premier quartier le 27, à 2 heures 32 minutes du matin.
 
 PAPERS A
 
-Le milieu de l'année est le jeudi 2 juillet à midi.
+[p. 17] Le milieu de l'année est le jeudi 2 juillet à midi.
 
 Le jour le plus long de l'année: le lundi 22 juin,
 le soleil se lève à 3 heures 58 minutes, et se couche
@@ -131,7 +131,7 @@ Jour solaire dure 16 heures 7, et la nuit solaire
 7 heures 53; le jour civil dure 17 heures 35, et la
 nuit civile 6 heures
 
-Dimanche 29 mars. — Invisible à Paris, partielle ou
+[p. 18] Dimanche 29 mars. — Invisible à Paris, partielle ou
 milieu à 2 heures 15, finit à 2 heures 45 du matin.
 à 2 heures 37, milieu à 5 heures 20, finit à 7 heures 1 du
 matin.
@@ -142,7 +142,7 @@ Mardi 6 octobre. — A peine visible à Paris au commencement de la nuit.
 
 courrier de Montfaucon
 
-L'an mil neuf cent deux, le dix-neuf décembre, à la
+[p. 20] L'an mil neuf cent deux, le dix-neuf décembre, à la
 requête de monsieur Colomb, président du Comité de
 l'Œuvre « les Journaux pour Tous dont le siège est
 
@@ -180,7 +180,7 @@ l'article incriminé, la réponse suivante en conformité
 de l'article 13 de la loi du 29 juillet 1887, sur la
 Presse.
 
-Dans l'article que vous avez bien voulu me consacrer (Cahiers de la Quinzaine, quatrième numéro de la
+[p. 21] Dans l'article que vous avez bien voulu me consacrer (Cahiers de la Quinzaine, quatrième numéro de la
 quatrième série), comme dans l'article que vous consacrez à M. Émile Terquem, plusieurs erreurs relatives à
 l'œuvre des « Journaux pour Tous » se sont glissées.
 Vous prenez par exemple à täche d'opposer les
@@ -198,7 +198,7 @@ prévisions, elle continuera, dans l'avenir comme par le
 passé, à opérer, dans les campagnes, la diffusion des
 journaux et brochures qui défendent ce que l'on est
 convenu d'appeler la politique du bloc à condition toutefois que de prétendus républicains n'essayent pas de
-jeter la suspicion sur elle et ne tentent pas de la discréditer aux yeux de tous ceux dont elle a besoïn pour
+jeter la suspicion sur elle et ne tentent pas de la [p. 22] discréditer aux yeux de tous ceux dont elle a besoïn pour
 vivre.
 
 Vous m'attaquez dans un article de treize pages. La
@@ -228,7 +228,7 @@ du procès, ou plutôt du différend survenu entre nous. Ils
 vont être satisfaits, puisque mon rapport ne se compose
 guère que d'une succession de documents dont je possède et conserve précieusement les originaux.
 
-Voici ce rapport, ou tout au moins la première partie
+[p. 23] Voici ce rapport, ou tout au moins la première partie
 de ce rapport:
 
 Messieurs,
@@ -263,7 +263,7 @@ Comment et par suite de quel miracle ce loyer de
 cent cinquante francs s'est-il transformé en un loyer de
 
 ; deux cent cinquante francs? Voilà ce que je ne puis
-dire. Toujours est-il que je n'ai appris cet accroissement subit du prix de la location que quand il n'y avait
+dire. Toujours est-il que je n'ai appris cet [p. 24] accroissement subit du prix de la location que quand il n'y avait
 plus moyen de reculer. Dispensez-moi, je vous prie,
 d'insister sur ce point: il est toujours pénible d'avouer
 qu'on s'est laissé berner par trop de confiance.
@@ -295,7 +295,7 @@ les pieds aux Journaux pour Tous tant qu'ils seraient
 installés là! » Il a tenu parole, et M. Alfred Alexandre
 donna sa démission provisoire d'administrateur de
 
-l'œuvre. J'avais bien envie d'imiter l'exemple de
+[p. 25] l'œuvre. J'avais bien envie d'imiter l'exemple de
 M. Alexandre; mais je considérai qu'ayant mis l'œuvre
 dans l'embarras, il était de mon devoir de l'en sortir. Je
 pris donc l'engagement de chercher à donner satisfaction aux légitimes observations du comité et je promis
@@ -325,7 +325,7 @@ de l'école.
 Si je n'avais pas fait plus tôt cette démarche, c'est
 que je nourrissais encore contre l'École des Hautes
 Études sociales des préventions dont vous trouverez
-l'écho dans une lettre que vous lirez tout à l'heure, préventions qui, je suis heureux de le dire, se sont entièrement dissipées lorsque j'ai eu l'occasion de prendre des
+l'écho dans une lettre que vous lirez tout à l'heure, préventions qui, je suis heureux de le dire, se sont [p. 26] entièrement dissipées lorsque j'ai eu l'occasion de prendre des
 informations plus complètes et de connaître les raisons
 très sérieuses qui avaient rendu obligatoire le départ
 de M. Péguy.
@@ -358,7 +358,7 @@ temps trop précieux;..... etc.
 
 PARU ENT à
 
-Si l'on ne tient pas compte de ce qu'avait d'incorrect
+[p. 27] Si l'on ne tient pas compte de ce qu'avait d'incorrect
 et même de blessant pour moi le début de cette lettre,
 je reconnais que M. Boivin avait raison, au fond, sinon
 dans la forme.
@@ -391,7 +391,7 @@ Sorbonne, où, à ma grande stupéfaction, j'appris que
 
 M. Boivin était parti sans en prévenir personne, afin de
 
-faire en Bretagne un petit voyage, parfaitement légitime
+[p. 28] faire en Bretagne un petit voyage, parfaitement légitime
 d'ailleurs, mais qui avait l'inconvénient de laisser (1)
 nos fiches et nos adresses à la discrétion d'un jeune
 homme, peut-être très recommandable et très honnête,
@@ -426,7 +426,7 @@ je cessai de rire: « Mais enfin, dis-je, faites-moi au
 
 Le service.
 
-moins savoir pourquoi vous ne voulez pas que nous
+[p. 29] moins savoir pourquoi vous ne voulez pas que nous
 déménagions. Avez-vous des réclamations à formuler,
 des objections à élever? Voyons! Parlez! Nous ne
 demandons pas mieux que de satisfaire tout le monde. »
@@ -470,7 +470,7 @@ ILest clair que ce changement de domicile n'implique en
 aucune façon un divorce des Journaux pour Tous avec des
 œuvres sœurs comme Pages Libres et les Cahiers de la
 
-Quinzaine, œuvres pour lesquelles nous navons cessé
+[p. 30] Quinzaine, œuvres pour lesquelles nous navons cessé
 
 avoir la plus grande sympathie. Il demeure entendu qu'en
 
@@ -501,7 +501,7 @@ m'écrivit :
 Pour ma part je serai prêt, à partir de demain, à
 disposer d'un peu de temps pour ce qu'on voudra.
 
-J'attends donc que vous vouliez bien me dire à partir
+[p. 31] J'attends donc que vous vouliez bien me dire à partir
 de quand, tout étant réglé, je pourrai entreprendre le
 transport du matériel.
 
@@ -532,7 +532,7 @@ Tous ont l'intention de quitter le local qu'ils occupent au
 8 de la rue de la Sorbonne et que le Comité a décidé que le
 déménagement se ferait immédiatement.
 
-Nous tenons done à votre disposition le prix de la
+[p. 32] Nous tenons done à votre disposition le prix de la
 location jusqu'en octobre. M. Boivin est chargé de vous le
 remettre.
 
@@ -568,7 +568,7 @@ donc qu'à vous répéter que je suis tout prêt, et que je
 partirai dès que vous ou Bourgeois m'aurez dit que je
 puis le faire.
 
-J'ajoute que je n'ai plus suffisamment d'argent:
+[p. 33] J'ajoute que je n'ai plus suffisamment d'argent:
 Voulez-vous m'envoyer deux cents francs.
 
 Merci et bien à vous.
@@ -604,7 +604,7 @@ Je crois donc nécessaire de vous répéter ce que je vous
 disais dans ma lettre qui s'est si malencontreusement
 égarée. Je vous informe que les Journaux pour Tous ont
 
-décidé de quitter le couloir que l'œuvre occupe dans la
+[p. 34] décidé de quitter le couloir que l'œuvre occupe dans la
 boutique dont vous êtes, m'a-t-on dit, le principal locataire.
 
 Conformément à l'usage, je vous préviens de notre intention de déménager, dans les délais de rigueur, c'est-à-dire
@@ -644,7 +644,7 @@ Je vous ferai d'abord remarquer que mon adresse étant,
 
 22, avenue de l'Observatoire, Paris (14°), vous avez commis
 
-une imprudence en déposant votre lettre au 16 de la rue de
+[p. 35] une imprudence en déposant votre lettre au 16 de la rue de
 la Sorbonne où je ne vais plus que par accident, l'établissement étant officiellement fermé. C'est donc un hasard si
 votre réponse ne m'est parvenue qu'avec deux jours de
 retard.
@@ -683,7 +683,7 @@ jolie patience, écrasé que j'étais entre un comité qui
 voulait aller trop vite et les Cahiers de la Quinsaine, ou
 plutôt nos propriétaires, qui ne marchaient pas du tout.
 
-Enfin le 30 juin, n'ayant toujours pas de nouvelle de nos
+[p. 36] Enfin le 30 juin, n'ayant toujours pas de nouvelle de nos
 propriétaires, j'écris, un peu énervé:
 Monsieur l'Administrateur,
 
@@ -724,7 +724,7 @@ centimes que je lui envoyais et m'écrire:
 Nous ne demandons qu'à entrer en pourparlers avec
 vous. Voici quelle est, selonnous, votresituation juridique
 
-En août dernier vous avez envoyé à M. Émile Boivin
+[p. 37] En août dernier vous avez envoyé à M. Émile Boivin
 la lettre suivante:
 
 Dimanche — je ne sais pas combien — août, 1901,
@@ -760,7 +760,7 @@ avec laquelle nous ne pouvons avoir que de bons rapports). De plus Jean Pierre s
 
 Même.
 
-vous avez vos deux bureaux sous la patte, si j'ose m'exprimer ainsi. Enfin Pages Libres et Guieysse suivant
+[p. 38] vous avez vos deux bureaux sous la patte, si j'ose m'exprimer ainsi. Enfin Pages Libres et Guieysse suivant
 
 le mouvement, il ne peut que résulter beaucoup de bien
 
@@ -796,7 +796,7 @@ Villa Maurice à Saint-Malo ou hôtel DuguayTrouin à Paramé..
 Cette lettre nous faisait une obligation de contracter
 pour les Journaux au même titre que pour nous. Nous
 
-nous sommes entendus avec Boivin, avec Pages Libres et
+[p. 39] nous sommes entendus avec Boivin, avec Pages Libres et
 avec Jean Pierre pour louer à nous quatre cette boutique; pour ne pas être exposés à déménager malgré
 nous, nous avons fait un bail de un, trois, six, neuf ans,
 résiliable à la volonté du preneur. Nous ne pouvons
@@ -829,7 +829,7 @@ aspect une attitude, passez-moi le mot, hérissonne.
 
 Je suis bien heureux de connaitre enfin, la raison de
 
-votre résistance jusqu'ici incompréhensible pour mon
+[p. 40] votre résistance jusqu'ici incompréhensible pour mon
 âme simple. Je sais maintenant que si vous vous opposez
 à notre déménagement c'est que vous étiez müû par la
 « soif de l'or
@@ -873,7 +873,7 @@ prémisse de votre raisonnement.
 Mais laissons cela. Que dit le passage intéressant de la
 lettre que j'ai écrite à Boivin le « je ne sais pas combien »
 
-août 1901? « Péguy cherche un local. Il le trouvera si les
+[p. 41] août 1901? « Péguy cherche un local. Il le trouvera si les
 Journaux pour Tous consentent à payer 150 francs par an.
 Or si les Journaux pour Tous sont incapables de trouver
 cette somme, il faut mettre les dits Journaux pour Tous en
@@ -910,7 +910,7 @@ ferai même pas à Boivin un reproche sur le manque de
 tact dont il a fait preuve en vous communiquant une lettre
 dont plusieurs passages pouvaient, à bon droit, être
 
-regardés comme confidentiels. Cette abstention de ma part
+[p. 42] regardés comme confidentiels. Cette abstention de ma part
 vous montrera je pense que je suis meilleur « patron » que
 vous n'êtes « bons amis ». Car, en m'envoyant copie de la
 lettre en question, vous m'avez prouvé que M. Boivin s'en
@@ -948,7 +948,7 @@ Monsieur le Président,
 Nous avons bien voulu entrer en pourparlers avec
 vous parce que nous espérions, malgré de nombreux
 
-précédents, que ces pourparlers seraient sérieux. Nous
+[p. 43] précédents, que ces pourparlers seraient sérieux. Nous
 avons reçu hier de vous une lettre de plaisanteries
 (sic) et de grossièretés (resic), nous ne pouvons continuer la conversation.
 
@@ -979,7 +979,7 @@ Bourgeois m'a répondu à peu près textuellement que
 
 sa réponse était la même qu'auparavant et que l'affaire
 
-en était au même point qu'avant que les pourparlers
+[p. 44] en était au même point qu'avant que les pourparlers
 fussent engagés (je garantis le sens sinon les mots), que
 faut-il entendre?
 Bien à vous,
@@ -1006,7 +1006,7 @@ remplacer dans l'affaire pour laquelle il est appelé
 devant vous; nous vous prions de vouloir bien prononcer la remise de cette affaire.
 
 Vous m'en auriez voulu, Messieurs, si je ne vous
-avais pas mis sous les yeux cette lettre écrite par monsieur Charles Péguy à un juge de paix: elle se passe de
+avais pas mis sous les yeux cette lettre écrite par [p. 45] monsieur Charles Péguy à un juge de paix: elle se passe de
 commemtaires qui, d'ailleurs, seraient plutôt attristants.
 
 Je n'usai pas du permis de citer qui me fut délivré par
@@ -1037,7 +1037,7 @@ sans que rien eût fait prévoir cette volte-face soudaine,
 en faisant claquer les portes, ainsi qu'en témoigne la
 lettre suivante...
 
-Nous arrêterons ici la citation du rapport, car la suite
+[p. 46] Nous arrêterons ici la citation du rapport, car la suite
 n'a plus trait à la question du déménagement. Nous
 reprendrons la publicationde ce rapport si nous jugeons
 
@@ -1068,7 +1068,7 @@ vous avez changé de camp.
 Et c'est pourquoi je vous prie d'agréer toutes mes
 condoléances.
 
-Lui déclarant que faute de satisfaire à la présente
+[p. 47] Lui déclarant que faute de satisfaire à la présente
 sommation, le requérant se pourvoira ainsi que de
 droit pour l'y contraindre. Sous toutes réserves;
 
@@ -1096,7 +1096,7 @@ Cujas, Paris, proposé de constituer des arbitres; — et
 que j'ai demandé à être entendu en témoignage par
 ces arbitres sur toutes les parties du débat.
 
-Le Bulletin de l'Office du travail de novembre 1902 contient un compte rendu de la grève générale des mineurs. Je
+[p. 50] Le Bulletin de l'Office du travail de novembre 1902 contient un compte rendu de la grève générale des mineurs. Je
 vous l'envoie par ce courrier. C'est du fait tout nu et moins
 amusant qu'un feuilleton de Zévaco. Peut-être jugerez-vous
 cependant que ce fait intéresserait vos lecteurs puisque —
@@ -1107,7 +1107,7 @@ des houillères.
 
 Jean le Clerc
 
-La grève générale des mineurs, décidée en principe
+[p. 51] La grève générale des mineurs, décidée en principe
 au congrès de Lens (avril 1901), ajournée par le Comité
 national de la fédération des mineurs de France à l'annonce du dépôt à la Chambre de propositions intéressant deux importantes revendications des ouvriers de
 la mine (modification du régime des retraites, limitation de la durée de travail), avait encore été votée, au
@@ -1128,7 +1128,7 @@ inscrite à l'ordre du jour du congrès national de Commentry, dont la réunion,
 l'arbitrage survenus pendant l'année 1900, page 590 et suivantes.
 
 Bulletin de l'Office du trapail
-d'août par le congrès d'Alaiïs, avait été reculée au 24 septembre, les syndicats du Nord et du Pas-de-Calais résolurent d'attendre ce terme.
+[p. 52] d'août par le congrès d'Alaiïs, avait été reculée au 24 septembre, les syndicats du Nord et du Pas-de-Calais résolurent d'attendre ce terme.
 
 Le juillet 1902, la Compagnie des mines de la Loire,
 bientôt suivie par toutes les compagnies minières du
@@ -1153,7 +1153,7 @@ leurs yeux, comme aux yeux de M. Gruner, leur arbitre
 (1) Voir Statistique des grèves et des recours à la conciliation et à
 l'arbitrage survenus pendant l'année 1899, page 605 et suivantes.
 
-en 1900, la sentence était périmée depuis le 30 juin
+[p. 53] en 1900, la sentence était périmée depuis le 30 juin
 1901. La seule concession qu'ils pussent faire était de
 maintenir la prime à 3 au lieu de la supprimer
 intégralement.
@@ -1182,7 +1182,7 @@ congrès, adressa le 36 septembre, une lettre au président du Conseil et une à
 
 Bulletin de l'Office du travail
 
-Comité des houillères de France. Dans sa lettre au président du Conseil, il demandait au gouvernement de
+[p. 54] Comité des houillères de France. Dans sa lettre au président du Conseil, il demandait au gouvernement de
 s'employer à faire aboutir les propositions ou projets
 de lois répondant aux revendications de la corporation
 (réduction de la journée de travail à 8 heures; retraite
@@ -1215,7 +1215,7 @@ Le président du Comité des houillères répondit, le
 6 octobre, au comité national. Il déclinait l'offre des négociations, attendu que les statuts du Comité des houillères excluent « des délibérations de l'association les
 conditions selon lesquelles il convient à ses membres
 
-de gérer l'exploitation économique, technique ou commerciale de leur entreprise ».
+[p. 55] de gérer l'exploitation économique, technique ou commerciale de leur entreprise ».
 
 A cette date, il y avait déjà, dans le Nord et le Pasde-Calais, 32.000 grévistes. Le comité national, assemblé à la Bourse du travail de Paris, le 7 et le 8 octobre,
 vota à l'unanimité la grève générale de la corporation
@@ -1245,7 +1245,7 @@ préfets acceptèrent la mission et écrivirent le 13 et le
 
 -
 Bulletin de l'Ofice du travail
-pagnies minières du Pas-de-Calais et du Nord. Ceux-ci
+[p. 56] pagnies minières du Pas-de-Calais et du Nord. Ceux-ci
 délai pour consulter leurs conseils d'administration.
 
 Le 19 octobre, la grève atteignit son maximum d'intensité. Elle était générale dans 11 départements; on
@@ -1269,7 +1269,7 @@ Dunkerque. Dans cette dernière ville éclatèrent, le
 déclinèrent toute responsabilité etinvitèrent les ouvriers
 à observer le plus grand calme et à reprendre le travail. Ces conseils furent suivis: la reprise du travail,
 
-votée par voie de referendum le 24, eut lieu le 25. A
+[p. 57] votée par voie de referendum le 24, eut lieu le 25. A
 Calais, le 24, et à Marseille, le 25, la grève s'était terminée sans incidents.
 
 Sur l'invitation qui leur fut adressée télégraphiquement par le président du Conseil, les préfets des départements atteints par la grève convièrent les Compagnies à accepter l'arbitrage. Dans le Nord et dans le
@@ -1295,7 +1295,7 @@ arbitre, M. Delafond, inspecteur général des mines: les
 Compagnies du Pas-de-Calais avaient désigné M. Bros-
 
 Bulletin de l'Office du travail
-selin, inspecteur général des ponts et chaussées; celles
+[p. 58] selin, inspecteur général des ponts et chaussées; celles
 du Nord, M. Heurteau, ingénieur des mines, directeur
 de la Compagnie des chemins de fer d'Orléans. Les
 deux sentences conclurent qu'il n'y avait pas lieu, aux
@@ -1325,7 +1325,7 @@ secondaires; la question des salaires a été réservée. Le
 15 novembre, les Compagnies r'avaient pas encore
 accepté l'arbitrage. Dans la Haute-Loire, les négociations sont sur le point d'aboutir à une entrevue.
 
-Dans la Loire, on décida de recourir à un arbitrage
+[p. 59] Dans la Loire, on décida de recourir à un arbitrage
 pour régler la question des primes. Les ouvriers
 demandèrent et obtinrent la nomination d'un tiers
 arbitre, mais l'entente n'a pu s'établir sur le choix de
@@ -1345,7 +1345,7 @@ Le Bulletin de l'Office du travail de décembre 1902
 
 publiait la suite et fin de cet article:
 
-année. — 12 Prix du numéro: 20 centimes Décembre 1902
+[p. 60] année. — 12 Prix du numéro: 20 centimes Décembre 1902
 (Ministère du Commerce, de l'Industrie, des Postes et des Télégraphes)
 Mouvement social en France
 Revue du travail en novembre.. 41853
@@ -1369,7 +1369,7 @@ Autriche : Placement. — Grèves.
 Canada : Revue du travail. — Grèves.
 États-Unis: Grève générale des mineurs de Pensylvanie. — L'assurance-accidents dans le Maryland..
 Grande-Bretagne: Revué du travail. — Grèves. — Le
-congrès des Trades-Unions. — Réparation des acci-
+congrès des Trades-Unions. — Réparation des [p. 61] acci-
 
 À dents du travail (1901). — Les sociétés coopératives
 de consommation et de production..,......
@@ -1397,7 +1397,7 @@ le trouve chez tous les libraires. On s'abonne également
 dans tous les bureaux de poste et à l'Imprimerie nationale.
 Les abonnements ne sont pas requs au Ministère du Commerce
 
-À la date du 15 novembre, la grève persiste dans les
+[p. 62] À la date du 15 novembre, la grève persiste dans les
 départements de la Loire, de la Haute-Loire, du Puyde-Dôme et du Tarn.
 
 Dans la Loire, les pourparlers engagés en vue du
@@ -1426,7 +1426,7 @@ comportant les trois clauses suivantes:
 1° La prime des salaires, réduite de 9 à 3 depuis le
 salaire de chaque ouvrier, sans pouvoir être, ni inférieure
 
-à 20 centimes, ni supérieure à 35 centimes par journée de
+à 20 [p. 63] centimes, ni supérieure à 35 centimes par journée de
 travail ; :
 
 Elle sera de 4 pour le deuxième semestre de 1903
@@ -1467,7 +1467,7 @@ Travail au Ministère du Commerce, se rendit à Messeix
 le 26 novembre et ne put que constater la baisse des
 
 Bulletin de l'Office du travail
-cours. Les ouvriers obtinrent cependant des mesures
+[p. 64] cours. Les ouvriers obtinrent cependant des mesures
 leur permettant de contrôler l'exécution de l'engagement
 de la Compagnie relatif au maintien des salaires actuels,
 et régularisant, sur la base de l'augmentation du salaire
@@ -1508,7 +1508,7 @@ ARTICLE PREMIER. — a) Les ouvriers renoncent, en l'état,
 aux revendications présentées dans leurs lettres des 6 et
 octobre 1902 précitées ;
 
-La Compagnie renonce à se prévaloir du cas de rupture
+[p. 65] La Compagnie renonce à se prévaloir du cas de rupture
 
 du contrat qu'elle croyait pouvoir invoquer;
 
@@ -1538,7 +1538,7 @@ La grève est terminée.
 Je-prie notre correspondant de vouloir bien continuer
 à dépouiller pour nous le Bulletin de l'Oflice du travail.
 
-Aux Français de bonne volonté il faut rappeler de
+[p. 69] Aux Français de bonne volonté il faut rappeler de
 temps à autre les souffrances lointaines de nos sujets
 annamites.
 
@@ -1566,7 +1566,7 @@ distrait une somme de cinquante cents au préjudice de son
 
 patron indigène! Les lambeaux de chair voltigeaient en
 
-l'air sous chaque coup de la cadouille, et le chef de la rue
+[p. 70] l'air sous chaque coup de la cadouille, et le chef de la rue
 qui assistait à cette horrible scène paraissait très satisfait
 du spectacle.
 

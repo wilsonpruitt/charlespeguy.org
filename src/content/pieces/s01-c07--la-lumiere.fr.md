@@ -9,7 +9,7 @@ wordCount: 3673
 ---
 *Jérôme et Jean Tharaud*
 
-— « Je Tai fait du mal. C'est sans le vouloir » —
+[p. 58] — « Je Tai fait du mal. C'est sans le vouloir » —
 
 Elle couvrit ses joues de baisers, peigna ses cheveux si blonds qu'ils semblaient blancs, et l'envoya jouer dans la cour, avec ses amis les lapins et
 les poules.
@@ -30,7 +30,7 @@ L'enfant répondit d'en bas
 
 Monte ici que je te voie.
 
-Clément courut vers la maison, les mains en
+[p. 59] Clément courut vers la maison, les mains en
 avant, la tête rejetée en arrière, levée vers le ciel.
 Son pied heurta une bâche abandonnée dans la cour
 — il tomba et sa tête porta sur un pavé. Du sang
@@ -55,7 +55,7 @@ Il glissa la main sur ses cils tremblants, étonné
 de ne sentir aucune douleur. Sa mère souleva délicatement ses paupières, le sang essuyé par des larmes avait disparu.
 — Non tes yeux ne sont pas atteints.
 la lumière
-Elle trembla quelques minutes qu'il n'y eût sous
+[p. 60] Elle trembla quelques minutes qu'il n'y eût sous
 l'orbe lisse quelque source invisible de sang.
 
 — Tes yeux ne sont pas meurtris; je les aime
@@ -78,7 +78,7 @@ Des heures tintèrent. Dans l'escalier des pas et
 des voix. Cinq garçons entrèrent à la file, avec des
 sarraux noirs d'écoliers, gais et heureux de vivre.
 
-Ils demandèrent —
+[p. 61] Ils demandèrent —
 
 Clément s'est blessé?
 
@@ -111,7 +111,7 @@ Poussés par le vent, des nuages s'avançaient d'un
 mouvement lent et invincible sur toute l'étendue de
 l'horizon. Les enfants regardaient le ciel en voyage.
 
-la lumière
+[p. 62] la lumière
 — Que regardez-vous?
 
 Vincent l'aîné répondit: 22 A
@@ -141,7 +141,7 @@ l'aveugle. Pourtant ces paroles brutales la surprirent.
 
 la lumière
 
-Les enfants couchés, madame Saint Adjutory revint près de son mari.
+[p. 64] Les enfants couchés, madame Saint Adjutory revint près de son mari.
 
 Il était au coin du foyer assis sur une chaise basse,
 le corps replié, la tête au-dessus des charbons morts
@@ -176,7 +176,7 @@ Elle soutint son regard.
 
 — Il faut partir. Le vapeur lever l'ancre.
 
-Entends ses appels vers la haute mer. Nous trouverons la nature plus indulgente ailleurs loin de
+[p. 65] Entends ses appels vers la haute mer. Nous trouverons la nature plus indulgente ailleurs loin de
 l'Europe impitoyable aux vaincus.
 — Je ne veux pas laisser ici un Être qui est né
 de toi et de moi.
@@ -203,7 +203,7 @@ enfants deviennent de beaux humains.
 
 la lumière bi:
 
-— Tu ferais le sacrifice d'un de tes fils, du plus
+[p. 66] — Tu ferais le sacrifice d'un de tes fils, du plus
 faible, de Celui qui a le plus besoin de notre tendresse!
 
 — La vie de Clément est assurée. Majorel m'a
@@ -238,7 +238,7 @@ avec l'eau trouble de ses idées. — Et si tu supportes
 si difficilement la misère, c'est que ta foi dans la
 Providence n'est plus.
 
-— Majorel est un esprit clair.
+[p. 67] — Majorel est un esprit clair.
 — Majorel est riche: abandonner Clément serait
 le vendre.
 — Nous recommanderons Clément au vicaire de
@@ -263,7 +263,7 @@ Voir des terres, des mers, des cieux nouveaux.
 — Redevenir de vrais humains!
 — La vie divine!
 
-la lumière -
+la lumière [p. 68] -
 — Dépenser sa force en liberté, défricher des
 bois.
 Madame Saint Adjutory écarta avec ses mains
@@ -286,7 +286,7 @@ jetée.
 Les hommes de cette contrée partent sur cette
 mer depuis des siècles! Nous sommes d'une race de
 
-commerçants hardis. La terre maternelle n'est pas
+[p. 69] commerçants hardis. La terre maternelle n'est pas
 pour nous. Les îles lointaines nous désirent — ne
 l'ivresse de la mer. Elle dit sans énergie:
 — Mais nous ne pouvons pas abandonne
@@ -297,7 +297,7 @@ femme se retournèrent. L'enfant aveugle, en chemise
 était debout, les yeux grands ouverts, les mains
 crucifiées contre la porte.
 
-La ville était une ville de désolation, car elle
+[p. 71] La ville était une ville de désolation, car elle
 était à l'embouchure d'un grand fleuve qui traversait un pays de houille. Antique résidence des Rois, he:
 elle avait des avenues distinguées par des rangées
 d'arbres en huit allées assez larges pour laisser passer dix cavaliers de front. Les perspectives des allées
@@ -320,7 +320,7 @@ chiens et ses maîtresses, le duc Charles XIII de Saxe
 ruiné avait vendu sa couronne. Et tout le tapage
 
 la lumière
-d'amour était éteint — la poussière des carrosses
+[p. 72] d'amour était éteint — la poussière des carrosses
 tombée — le sillage des barques effacé — les joueurs
 et les sensuels pourris. Le noir mineur embrassait
 la ville sur la bouche et des générations d'esclaves
@@ -349,7 +349,7 @@ par l'intelligente espérance.
 
 Les Saint Adjutory étaient perdus dans la foule.
 
-Ils furent appelés des derniers. Clément ne put s'approcher assez près de la passerelle pour que sa mère
+[p. 73] Ils furent appelés des derniers. Clément ne put s'approcher assez près de la passerelle pour que sa mère
 pût l'embrasser encore. Elle cria à l'abbé:
 
 venez-vous de votre promesse.
@@ -371,7 +371,7 @@ Le Timor passa à vingt mètres du môle. Ma-
 dame Saint Adjutory élargit vers son fils un immense baiser. Clément y répondit avec ses deux
 mains. Il fut trompé par ses oreilles, son baiser s'en
 alla vers un point de l'Océan où le navire qui emportait sa mère n'était déjà plus.
-la lumière
+[p. 74] la lumière
 Reims et Majorel revinrent par le quai. Chacun
 d'eux tenait une main de Clément dans sa main.
 la naissance de la jetée, ils quittèrent le port et suivirent le long d'un canal une allée d'ormeaux noircis par les pluies récentes. Derrière eux, la houle
@@ -386,7 +386,7 @@ et chaque fois il tournait involontairement la tête
 mais seuls, l'abbé Reims et Majorel pouvaient apercevoir, à travers les branches emmélées des arbres,
 les mâts du navire en fuite et la fumée des machines.
 
-Clément était seul. On apporta pour lui une
+[p. 75] Clément était seul. On apporta pour lui une
 lettre. Il dut garder toute une après-midi entre ses
 doigts le papier où il y avait écrit des paroles
 d'amour qu'il ne pouvait pas lire.
@@ -403,7 +403,7 @@ de leurs mains.
 — Sont-ils heureux de voir ces merveilles!
 
 la lumière
-Ému par ces lettres, Clément ne pouvait
+[p. 76] Ému par ces lettres, Clément ne pouvait
 s'endormir. Majorel dans la chambre voisine, les
 coudes sur l'appui d'une fenêtre ouverte, l'écoutait
 respirer. Quand l'enfant parut s'assoupir, il rêva.
@@ -429,7 +429,7 @@ A Greifswald autrefois ils avaient écouté ensemble un professeur qui enseigna�
 la pensée de Hegel: l'enchaïnement des causes et
 des effets dans l'Univers était la raison même. Et
 pourquoi le bonhomme n'aurait-il pas eu cet optimisme? Son gouvernement avait toujours eu pour
-lui les attentions les plus délicates? — Un même sentiment de dégoût pour l'enseignement de ce cuistre
+lui les attentions les plus délicates? — Un même [p. 77] sentiment de dégoût pour l'enseignement de ce cuistre
 avait rapproché les deux jeunes gens. Ils remplacèrent l'étude par le canotage sur la rivière.
 Reims n'avait rien alors d'un ascète; il ne portait
 pas encore la soutane. Il avait une âme joyeuse et

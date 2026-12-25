@@ -13,7 +13,7 @@ devant l'instruction
 
 8, rue de la Sorbonne, au rez-de-chaussée
 
-Nous avons publié dans nos cing premières séries,
+[p. II] Nous avons publié dans nos cing premières séries,
 ; 1900-1904, un si grand nombre de textes et comF mentaires, de documents et renseignements, de contributions, de dossiers et de travaux portant sur l'ensei-;
 gnement, sur les méthodes, en particulier sur l''ensei-
 ? gnement populaire, sur le Théâtre du Peuple, sur les
@@ -42,7 +42,7 @@ fait même en tête de la série; nous l'envoyons contre
 un mandat de cinq francs à toute personne qui nousen
 fait la demande.
 
-; Mes vieux Médecins: Le Corps et l'Esprit,
+; [p. VI] Mes vieux Médecins: Le Corps et l'Esprit,
 (vient de paraître en octobre 1904).
 Chez ALCAN ;
 (Bibliothèque de philosophie contemporaine)
@@ -59,7 +59,7 @@ Lexique de Philosophie, in-8°.
 Principes de Philosophie scientifique et de Philosophie
 morale,
 
-François Rude, in-#4°, avec gravures.
+[p. VII] François Rude, in-#4°, avec gravures.
 L'Éducation intellectuelle, morale, physique, traduit
 
 de l'anglais de Herbert Spencer, in-12. à
@@ -73,7 +73,7 @@ L'Effort musculaire; le Texte primitif du Contrat
 social; P.-J. Proudhon et les Lyonnais.
 En vente à la librairie des cahiers.
 
-: Pour la rentrée des classes, petites et grandes, un
+: [p. XI] Pour la rentrée des classes, petites et grandes, un
 cahier de l'enseignement; ce cahier rejoint tant de
 cahiers, et de tant d'enseignements, que nous avons
 publiés dans nos éditions antérieures et dans nos cinq
@@ -89,7 +89,7 @@ l'autre; d'une part elles sont fort loin d'épuiser tout le
 : sujet, qui est immense; elles sont des études, simplement, honnêtement; l'auteur y répète partout qu'elles
 ne sont que des contributions; d'autre part elles chevauchent, elles se recouvrent souvent; il en résulte,
 
-À ) dans l'ensemble du cahier, des répétitions nombreuses;
+À ) [p. XII] dans l'ensemble du cahier, des répétitions nombreuses;
 nous n'avons rien fait pour éliminer ces répétitions.
 É Il vaut toujours mieux donner les études exactement
 comme elles sont venues, comme elles sont nées des
@@ -117,7 +117,7 @@ LE de combien ce discours dépassait l'auditoire auquel il
 1 radical-socialiste, au lieu de courir les aventures
 politiques, au lieu de s'abandonner aux combinaisons
 
-de ses politiciens parlementaires, n'ait pas donné toute
+[p. XIII] de ses politiciens parlementaires, n'ait pas donné toute
 son attention aux problèmes de l'enseignement; car
 donner toute son attention aux problèmes de l'enseignement, ce n'est point penser à supprimer, par un effet
 de l'autorité de commandement, par un exercice du
@@ -145,7 +145,7 @@ compte rendu sténographique ofliciel, séance du
 22 mars 1899; nous l'avons sortie des volumes immenses
 où tout est enterré; cette sténographie est précédée
 
-ï d'une introduction où l'auteur parle fort justement, et
+ï [p. XIV] d'une introduction où l'auteur parle fort justement, et
 fort modestement, de la Commission, de l'Enquête, et
 de l'Enseignement; elle est accompagnée d'un commen-
 : taire, d'une confirmation extrêmement solide et obstinée; les conclusions forment dix-huit articles de la
@@ -173,7 +173,7 @@ temps où cette organisation était un peu plus française,
 elle était un peu moins une Ligue; vingt-deuxième congrès national, tenu à Lyon du 25 au 28 septembre 1902;
 elle forme une intéressante monographie d'une institu-
 
-_tion lyonnaise; on sait combien Lyon a une vie locale,
+_tion [p. XV] lyonnaise; on sait combien Lyon a une vie locale,
 personnelle, intense, une mémoire de ville, une histoire
 autonome, une existence; combien cette ville est un
 être, une personnalité, une personne; les institutions,
@@ -199,7 +199,7 @@ le lycée de quatre ans;
 vendu un beaucoup plus grand nombre d'exemplaires;
 - mais ce titre, le Lycée de quatre ans, appartient à un
 
-: autre travail du même auteur; et il ne recouvrait pas
+: [p. XVI] autre travail du même auteur; et il ne recouvrait pas
 
 la troisième étude, qui porte sur l'enseignement des
 
@@ -228,7 +228,7 @@ utile; comme il s'agit de remèdes honnêtes, modestes,
 utiles; nulle déclamation; nulle démagogie; un plan
 simple, innocent, modeste, pratique, usager.
 
-Débarbouiller l'enseignement secondaire des superfétations qui le dénaturent et le chargent; débarbouiller l'enseignement primaire dit supérieur des
+[p. XVII] Débarbouiller l'enseignement secondaire des superfétations qui le dénaturent et le chargent; débarbouiller l'enseignement primaire dit supérieur des
 pauvretés qui l'amaigrissent; faire un enseignement
 court, plein et court; un lycée de quatre ans; fonder cet
 enseignement plein et court sur cette classification des
@@ -255,7 +255,7 @@ M. Bertrand est un professeur; on a lu plus haut
 l'énoncé de ses nombreux ouvrages, travaux, brochures, études et contributions; en ce moment même j'ai
 en mains une étude de lui, un essai de cosmologie
 
-: sociale, les Thèses Monadolog'iques de G. Tarde; et son
+: [p. XVIII] sociale, les Thèses Monadolog'iques de G. Tarde; et son
 P.-J. Proudhon et les Lyonnais, (lettres inédites), par
 ? A. Bertrand, professeur à l'Université de Lyon, correspondant de l'Académie des Sciences Morales et Polik tiques, extrait du compte rendu de l'Académie des
 Sciences Morales et Politiques (institut de France),
@@ -282,7 +282,7 @@ Dijon; et de deux Universités, Dijon, Lyon.
 compte de tous les examens: baccalauréats, licence, -
 doctorat, que j'ai fait passer; plus brevets simples et
 
-complets, même certificat d'études primaires comme
+[p. XIX] complets, même certificat d'études primaires comme
 délégué cantonal. -
 
 . «
@@ -320,7 +320,7 @@ entre nous, » nr'écrivait-il en fin de cette même lettre.
 
 - être le plus monté contre la réforme Leygues, c'est que
 
-j'ai un fils qui a été obligé d'opter, treize ans
+[p. XX] j'ai un fils qui a été obligé d'opter, treize ans
 
 È entre les lettres et les sciences et un autre qui attend
 
@@ -351,7 +351,7 @@ vient de fonder au Lycée Henri IV un prix Georges
 de rhétorique supérieure qui sera le plus fort en latin,
 ayant obtenu le plus grand nombre de points pour
 l'ensemble de ses compositions latines, discours ou
-dissertation, ne saura jamais ce qu'était celui qu'à « Lakanal nous nommions familièrement, et familialement, et filialement le père Édet; je le dis à ce jeune
+dissertation, ne saura jamais ce qu'était celui qu'à « Lakanal nous nommions familièrement, et [p. XXI] familialement, et filialement le père Édet; je le dis à ce jeune
 rhétoricien, si jamais ces lignes lui tombent sous les
 yeux; ce jeune rhétoricien croira que ce vieux père
 Édet était un vieux prof, cérémonieux, latiniste et
@@ -382,7 +382,7 @@ expédition coloniale; honneur à ces vieilles gens; de
 tels hommes raisonnaient plus pour classer une copie
 que nos gouvernements ne déraisonnent pour déclasser
 
-tout un peuple; honneur à eux; ils n'avaient point
+[p. XXII] tout un peuple; honneur à eux; ils n'avaient point
 
 À inventé la pédagogie; mais ils faisaient leur classe; ils
 n'avaient point inventé la sociologie; mais ils étaient
@@ -430,7 +430,7 @@ congrégations industrielles et les agrégations universitaires; le mal était l
 
 Dans les tristesses du temps présent, et particulièrement dans les tristesses de mon métier, c'est une des
 
-plus grandes consolations que j'aie conservées que la
+[p. XXIII] plus grandes consolations que j'aie conservées que la
 consolation et l'encouragement que je reçois de la:
 paternelle bienveillance de mes vieux maîtres; la plupart des maîtres qui ont formé ma jeunesse ont bien À
 voulu m''accompagner dans le rude labeur de ces
@@ -459,7 +459,7 @@ et l'instant d'après il me grondait effroyablement; et il
 metapait toujours sur le genou; et quand il est parti
 nous nous sommes quittés heureux comme tout l'un de
 
-l'autre; et je n'ai jamais serré d'aussi bonne main;
+[p. XXIV] l'autre; et je n'ai jamais serré d'aussi bonne main;
 ne quel abîme entre la profonde bonté de ces objurgations
 abominables et l'aigre férocité frôïde de nos petits normaliens arrivistes, de nos Sorbonnards secs, de nos
 À bons camarades.
@@ -492,7 +492,7 @@ l'enseignement; elles sont des crises de vie; elles
 dénoncent, elles représentent des crises de vie et sont
 
 .
-4 des crises de vie elles-mêmes; elles sont des crises de
+4 [p. XXV] des crises de vie elles-mêmes; elles sont des crises de
 vie partielles, éminentes, qui annoncent et accusent
 ; - des crises de la vie générale; ou si l'on veut les crises
 de vie générales, les crises de vie sociales s'aggravent,
@@ -523,7 +523,7 @@ une culture; comment enseigner, quand tout le monde
 ment; je sais que l'on ment beaucoup dans l'enseignement; mais tout de même l'enseignement répugne plus
 … au mensonge que les autres opérations sociales; l'enXXV
 
-1 fance et la jeunesse ont, dans les sociétés les plus
+1 [p. XXVI] fance et la jeunesse ont, dans les sociétés les plus
 
 É. endommagées, une certaine force d'innocence propre
 
@@ -574,7 +574,7 @@ tout un, manque à la science pour exercer la fonction
 
 du véritable savant, comme si cette impuissance impolitique de la science n'était pas, aux yeux du véritable
 
-; savant, sa marque même, la cause de sa grandeur émi-.:
+; [p. XXVII] savant, sa marque même, la cause de sa grandeur émi-.:
 nente, la condition de sa dignité.
 Quand un démagogue met une grande à Science et
 
@@ -618,7 +618,7 @@ neveux, les gendres et les arrière-cousins des grands
 - maîtres franchissent les degrés de la hiérarchie à une
 - vitesse uniformément accélérée, quand enfin tous les
 
-23 jeunes professeurs éprouvent simultanément le même
+23 [p. XXVIII] jeunes professeurs éprouvent simultanément le même
 coup de foudre automatique pour toutes les filles de
 : 1500 tous les inspecteurs généraux.
 Comment enseigner l'enfance et la jeunesse quand
@@ -647,7 +647,7 @@ ouvrait une ère de révolution pour la justice, envahi
 contrefaçon parfaite; au lieu de se glorifier dans la
 vanité des cérémonies, dans la grandeur des majus4 cules, que le monde moderne commence par faire son
 
-examen de conscience; que la science, que l'art, que
+[p. XXIX] examen de conscience; que la science, que l'art, que
 : la philosophie se débarrasse des politiciens, que le
 socialisme, que le monde ouvrier se débarrasse des
 politiciens, que l'enseignement se débarrasse des politiciens, que le premier dreyfusisme revienne à sa
@@ -668,7 +668,7 @@ pages, presque toutes de sept, très denses, tiré à dix
 mille, représente pour nous un effort considérable; nous
 sommes assurés qu'à cet effort considérable de fabri7 cation nos amis, nos abonnés répondront par un effort,
 
-à au moins égal, de propagande; je dis au moins égal,
+[p. XXX] à au moins égal, de propagande; je dis au moins égal,
 
 4 car nous sommes peu, et ils sont beaucoup.
 
@@ -723,7 +723,7 @@ puis dans la fabrication d'un aussi énorme cahier, tenu
 
 5 tion de cette fin de la cinquième série, qui fut énorme
 
-aussi, comme je suis dès aujourd'hui tenu d'assurer le
+[p. XXXI] aussi, comme je suis dès aujourd'hui tenu d'assurer le
 commencement de cette sixième série, qui ne sera pas
 E. moins considérable, j'ai presque totalement négligé ma à
 correspondance particulière, et quelques-uns s'en sont
@@ -752,7 +752,7 @@ grande ville.
 veux point commencer incidemment ici d'étudier le
 - gouvernement des intellectuels, plus envahissant tous
 
-les jours; je veux noter seulement que ce manque est
+[p. XXXII] les jours; je veux noter seulement que ce manque est
 4 particulièrement grave pour ceux de nos camarades qui
 s'intitulent socialistes; qu'est-ce en effet que le socialisme, s'il n'est pas la bonne administration du travail
 è économique, et dès lors, comment s'attaquer au capiJe talisme, comment entendre au socialisme si l'on ne
@@ -778,7 +778,7 @@ même au cours de la quatrième, — et hier encore on
 me l'a dit une fois, mais c'était avec bonté, — il n'était
 point rare qu'un bon camarade, me rencontrant remonXXXIT:
 
-tant la rue de la Sorbonne, me dit amicalement, serrant
+[p. XXXIII] tant la rue de la Sorbonne, me dit amicalement, serrant
 ma main loyale: Eh bien, qu'est-ce que tu fais, avec les
 
 cahiers? Entendez bien, car ils ne parlaient point tous
@@ -843,7 +843,7 @@ premier discours à la Chambre. Vous allez voir combien c'est simple: j'affecte 
 Congrès des républicains radicaux et radicaux-socialistes, le
 octobre 1902.
 
-budget des cultes, les trois quarts du budget de la
+[p. 8] budget des cultes, les trois quarts du budget de la
 guerre et les deux tiers du budget de la marine. Par ce
 temps d'anticléricalisme et de pacifisme, qui donc oserait faire des objections? »
 Je ne fis pas d'objection. Je songeai seulement à supprimer le discours que je prononce aujourd'hui devant
@@ -867,7 +867,7 @@ un peu humiliante et aléatoire des bourses, d'aspirer à
 légalité par en haut, égalité dans la haute culture
 intellectuelle, égalité pour les hauts emplois qui
 
-devraient être départis, selon l'esprit de notre Déclaration, aux « vertus et aux talents » et qui fatalement
+[p. 9] devraient être départis, selon l'esprit de notre Déclaration, aux « vertus et aux talents » et qui fatalement
 sont plus ou moins réservés, dans la situation actuelle
 de nos études, aux privilégiés de la richesse. J'avais
 tort vraiment de craindre que cette réforme, si modeste
@@ -896,7 +896,7 @@ de l'ignorer; les os, les muscles, les nerfs, la chair, il
 
 a : set
 
-É ne voit tout cela qu'en gros et ne distingue vaguement
+É [p. 10] ne voit tout cela qu'en gros et ne distingue vaguement
 ces éléments dissemblables que comme un profane qui
 n'aurait fait ni anatomie ni physiologie. J'estime qu'il
 fallait se prononcer et dire résolument: dans notre
@@ -926,7 +926,7 @@ En second lieu, le réformateur ne s'est pas aperçu
 s'en apercevoir, mais quand ils s'en seront aperçus, ce
 seront de beaux cris de protestation. Remarquez, en
 
-effet, que des quatre sections du second cycle
+[p. 11] effet, que des quatre sections du second cycle
 c'est-à-dire latin-grec, latin-langues vivantes,
 latin-sciences, sciences-langues vivantes, les deux premières sont littéraires, les deux dernières scientifiques.
 Vous pouvez vous en assurer en compulsant les programmes, et alors vous sautera aux yeux cette énormité: pendant trois années consécutives les élèves des
@@ -952,7 +952,7 @@ de l'enfant naturellement peu réfléchi et qui se déci-
 motifs encore plus légers, parce que.le nez de tel pro-
 è fesseur lui aura déplu. C'est plus qu'un crime, c'est une
 
-faute d'avoir condamné un innocent à chercher à tâtons,
+[p. 12] faute d'avoir condamné un innocent à chercher à tâtons,
 fatalement exposé à être écrasé par Le lourd quadricycle.
 Et qui le guidera, qui pourra le conseiller avec compétence et certitude? Personne; et c'est mon sième grief: il n'a plus à proprement parler de profesf seur attitré, il a des répétiteurs, des maîtres de conférences. Tel est le morcellement des matières enseignées
 qu'à chaque heure du jour on voit le maître en quête
@@ -977,7 +977,7 @@ je me demande avec anxiété d'où viendra la direction
 efficace, l'unité de vie et d'esprit: vingt-cinq enfants
 réunis entre quatre murs, c'est un groupe de vingt-cinq
 
-enfants, ce n'est pas un homme. Vous aurez sans doute
+[p. 13] enfants, ce n'est pas un homme. Vous aurez sans doute
 
 confondu l'écolier avec l'étudiant et pris un Collège
 pour une Faculté.
@@ -1005,7 +1005,7 @@ l'humanité, ici condensée en brèves formules, développée en amples et savan
 lointaines époques, l'enseignement était intégral; et
 même, qui dit université, dit au fond la même chose
 qu'enseignement intégral. Rien donc de paradoxal et
-de trop ambitieux dans cette dénomination: l'enseignement primaire doit lui-même être un enseignement
+de trop ambitieux dans cette dénomination: [p. 14] l'enseignement primaire doit lui-même être un enseignement
 É intégral, le résumé mis à la portée des enfants de tout
 l'essentiel de la science de notre siècle.
 Mais il s'agit ici d'un enseignement secondaire. Que
@@ -1034,7 +1034,7 @@ développer méthodiquement toutes les facultés ou puisre sances des esprits pa
 à sciences classées et hiérarchisées.
 ï Voir l'Enseignement intégral, Paris, Alcan.
 
-Loin de moi la pensée de vous exposer par le menu
+[p. 15] Loin de moi la pensée de vous exposer par le menu
 le régime d'éducation intégrale qui remplacera certainement à plus ou moins longue échéance le régime des
 cycles: je l'ai trop longuement développé en deux
 in-octavo pour éprouver la moindre tentation d'y revenir une fois de plus. Mais je tiens à prouver que s'il
@@ -1063,7 +1063,7 @@ moindre velléité, en exposant la thèse de l'enseignement
 intégral, de briller par étalage d'un paradoxe, quelle
 déception! Le paradoxe était depuis près de cinquante ans singulièrement dépassé: il est vrai que
 
-à depuis cinquante ans aussi la thèse proudhonienne était
+[p. 16] à depuis cinquante ans aussi la thèse proudhonienne était
 à totalement oubliée. ;
 Il faut donc l'exposer brièvement. Trois lois succesk" sives ont régi, selon Proudhon, le travail humain et
 . gouverné la classe des travailleurs: loi d'égoïsme, dans
@@ -1090,7 +1090,7 @@ l'exploitation égoïste et brutale. Qu'est-ce que la dignité
 1 personne. Ayant conquis par la liberté sa personnalité,
 par la personnalité sa dignité, le travailleur désormais
 est « par lui-même ». Non seulement il s'appartient et
-cesse d'être l'homme d'un autre homme, mais il s'aperçoit qu'il est devenu, en fin de compte, le grand dispensateur des biens que la civilisation donne ou promet.
+cesse d'être l'homme d'un autre homme, mais il [p. 17] s'aperçoit qu'il est devenu, en fin de compte, le grand dispensateur des biens que la civilisation donne ou promet.
 Et dès lors surgit dans sa conscience réfléchie cette
 tion, flétrissure, le travail n'est rien de tout cela. Il est
 temps de fouler aux pieds les vieux préjugés et de se
@@ -1118,7 +1118,7 @@ méchant ». Et les malédictions sur les abus du machinisme industriel, broyeur
 sa plume ». Nous n'avons su organiser ni l'apprentissage
 ni l'atelier: à chaque révolution, 89 ou 48, nous nous
 
-à sommes endormis dans un beau rêve, pour nous
+[p. 18] à sommes endormis dans un beau rêve, pour nous
 réveiller dans une réalité plus affreuse par le contraste.
 
 Nous n'avons compris ni dans son sens purement
@@ -1154,7 +1154,7 @@ d'indignation me saisit rien que d'y penser. Si je
 à seraient les rugissements d'une bête féroce. » Eh bien!
 18.
 
-pour combler l'abîime qui sépare le rêve de la réalité,
+[p. 19] pour combler l'abîime qui sépare le rêve de la réalité,
 Proudhon ne trouve, dans son génie de penseur et dans
 son expérience d'ouvrier, qu'un seul moyen: une
 organisation rationnelle de l'apprentissage, continuée et
@@ -1187,7 +1187,7 @@ et cela en dépit des grèves, des règlements, des tarifs,
 de l'intervention du pouvoir, en dépit même des associations ouvrières. Il faut donc changer de tactique. Il
 faut, pour relever la condition de l'ouvrier, commencer
 
-par relever sa valeur. « Hors de là point de salut, que
+[p. 20] par relever sa valeur. « Hors de là point de salut, que
 les travailleurs se le tiennent pour dit. » Pour relever la
 valeur de l'ouvrier, étroitement enfermé dans la geôle,
 dans la géhenne du machinisme, lui-même moins que
@@ -1218,7 +1218,7 @@ démontrées à leurs principes, n'échouera pas éternellefl ment dans la tâch
 leurs instruments essentiels les métiers. IL accorde
 d'ailleurs, nous l'avons vu, toutes les transitions que
 
-l'on voudra. De ces instruments essentiels enseignez le
+[p. 21] l'on voudra. De ces instruments essentiels enseignez le
 fonctionnement et l'usage, puis dites à l'apprenti: choisis
 maintenant ta spécialité pour la posséder en perfection;
 tu l'auras effectivement choisie; tu n'y seras pas rivé et
@@ -1250,7 +1250,7 @@ pioche, il lime, il ahane, il sue mais, sachez-le bien,
 un jour viendra où, quand l'ouvrier relèvera la tête,
 vous vous apercevrez que « ce sont vos académiciens
 
-qui ont besoin d'avoine et de son ». Comment cela?
+[p. 22] qui ont besoin d'avoine et de son ». Comment cela?
 parce que l'ouvrier, que pourtant Proudhon est loin de
 flatter, qu'il traite même fort sévèrement, réalise seul
 la meilleure définition qu'on ait donnée de l'homme,
@@ -1280,7 +1280,7 @@ fait de la propriété un privilège, de l'aumône une vertu,
 de la justice une fiction, de l'égalité un blasphème et de
 1 la liberté une révolte ».
 
-La longueur de ce préambule se justifie par de fortes
+[p. 23] La longueur de ce préambule se justifie par de fortes
 raisons que vous avez certainement devinées, car je
 n'ai pas oublié un instant que je m'adresse à la Commission d'enseignement d'un Congrès politique. Votre
 Congrès, précisément parce qu'il est politique, doit
@@ -1299,7 +1299,7 @@ tout notre développement historique, que les considérations rationnelles les p
 l'aboutissement inévitable de ce mémorable débat
 pédagogique qui vient, pendant quatre années, de
 
-: sionner en France tous ceux qui s'occupent de l'avenir
+: [p. 24] sionner en France tous ceux qui s'occupent de l'avenir
 du pays et qui pensent.
 C'est pour vaincre les préventions de ceux que le
 5 nom même « enseignement intégral » inquiète et
@@ -1331,7 +1331,7 @@ prolétariennes: cet enseignement secondaire gratuit,
 qu'il soit entendu avant tout qu'il sera l'égal de l'autre;
 je ne demande aucune faveur pour la classe populaire,
 
-je ne fais que revendiquer son droit strict, l'égalité et
+[p. 25] je ne fais que revendiquer son droit strict, l'égalité et
 la justice.
 
 Mais dès qu'on nomme seulement l'École primaire
@@ -1354,7 +1354,7 @@ l'enseignement général, s'imposeraient à tous nos
 élèves; les autres s'offriraient à leur choix. Ainsi, au
 … lieu d'avoir de vagues connaissances, difficilement
 
-É lisables, l'adolescent, ayant l'intelligence ouverte et le
+É [p. 26] lisables, l'adolescent, ayant l'intelligence ouverte et le
 jugement formé, quitterait l'école après y avoir puisé
 les seules connaissances pratiques qui conviennent à sa
 profession et dont il pourrait tirer un profit immédiat.
@@ -1378,7 +1378,7 @@ sais bien qu'entre la note supérieure bémolisée et la
 note inférieure diézée, les musiciens reconnaissent une
 : différence qu'ils désignent par le nom de comma. Mais
 
-cette minime différence sufit-elle vraiment pour altérer,
+[p. 27] cette minime différence sufit-elle vraiment pour altérer,
 léquivalence du certificat de l'école gratuite et du
 certificat de l'école payante? J'ajoute que si vous ne à
 tenez pas compte du grec et du latin, que l'on n'étudie
@@ -1409,7 +1409,7 @@ avec les écoles élémentaires ». Il inclinait pour « instruction intermédia
 
 d'honneur à son imagination. Mais on comprend son
 
-Le Ô embarras à une époque où personne ne pouvait supLe poser qu'on püût, sans sacrilège, concevoir un enseiKi gnement secondaire sans grec ni latin: les « Collèges
+Le [p. 28] Ô embarras à une époque où personne ne pouvait supLe poser qu'on püût, sans sacrilège, concevoir un enseiKi gnement secondaire sans grec ni latin: les « Collèges
 4 royaux c'est-à-dire nos Lycées d'aujourd'hui, eussent
 protesté par des clameurs d'indignation.
 à Et pourtant dès sa fondation, en 1833, l'enseignement
@@ -1439,7 +1439,7 @@ en dépit même de la langue française et de
 démie qui définissait le Collège « un établissement où
 l'on enseigne les lettres, les sciences, les langues et
 
-où demeurent d'ordinaire plusieurs professeurs ou
+[p. 29] où demeurent d'ordinaire plusieurs professeurs ou
 
 Conséquence bizarre du mauvais choix d'un nom;
 
@@ -1491,7 +1491,7 @@ inventa enseignement spécial; ce fut Duruy qui fit un
 
 sort à cette dénomination en l'appliquant à la section
 
-4 moderne de l'enseignement des lycées et collèges.
+4 [p. 30] moderne de l'enseignement des lycées et collèges.
 À à Carnot proposa collèges industriels; Fortoul, collèges
 ES 1 scientifiques; Rouland, collèges français. J'en passe, et
 des meilleures! Cette énumération est instructive au
@@ -1522,7 +1522,7 @@ d'asile dans nos collèges. Il serait superflu et presque
 Je me serais bien gardé d''insister si longuement sur
 une simple question de nom si d'une part elle n'enveloppait une question de définition, puisque les mots ne
 
-sont que les étiquettes des choses; si, d'autre part, la
+[p. 31] sont que les étiquettes des choses; si, d'autre part, la
 désignation vicieuse qui a été choisie, et qui s'est maintenue contre toute raison, n'exposait périodiquement
 nos écoles primaires supérieures à un double danger
 de maladie et même de mort.
@@ -1550,7 +1550,7 @@ quand il restait, la fiole remplie, quelques gouttes d'une
 potion préparée: « Versez cela dans la thériaque! Ce
 sera bon pour la thériaque! » disait l'apothicaire à son
 
-apprenti. La thériaque, vous le savez, c'était le grand;
+[p. 32] apprenti. La thériaque, vous le savez, c'était le grand;
 bocal à panacée: un mélange de tous les remèdes
 n'est-il pas un spécifique propre à guérir toutes les
 maladies? Par malheur nous croyons encore aux thériaques pédagogiques, aux panacées de toutes les
@@ -1578,7 +1578,7 @@ secondaire, disait-il, est appelée à préparer des hommes
 à est un peu forte; car enfin, le travail industriel, dans
 ses diverses formes, l'agriculture, le commerce, ce n'est,
 
-dans l'État, ni un accessoire ni un accident: c'est le Ne
+[p. 33] dans l'État, ni un accessoire ni un accident: c'est le Ne
 principal. Si l'Université veut justifier son nom, il faut
 qu'elle prenne parti dans ce sens, sinon elle verra se
 dresser vis-à-vis d'elle une Université industrielle. Ce
@@ -1608,7 +1608,7 @@ ne sont pas leurs succédanées: si elles se réduisaient à
 ce rôle ce serait un suicide partiel de l'intelligence
 française, une brèche irréparable à notre capital intel-
 
-1 lectuel, réserve énorme mais non pas inépuisable de
+1 [p. 34] lectuel, réserve énorme mais non pas inépuisable de
 force vive.
 
 4! 3 Où donc ai-je lu cet apologue? Minerve et Gribouille
@@ -1633,7 +1633,7 @@ l'étude des langues soit anciennes, soit modernes, étude
 considérée non comme un accessoire, mais comme un
 2 indispensable complément, au double point de vue de
 
-la culture de l'esprit et de l'utilité pratique, de l'étude
+[p. 35] la culture de l'esprit et de l'utilité pratique, de l'étude
 des sciences. Nous reconnaissons, convaincus par un
 examen attentif de leur origine et de leur évolution, a
 par l'analyse exacte de leurs conditions d'existence
@@ -1661,7 +1661,7 @@ autres sections; c'est donc l'accès de l'enseignement
 supérieur, des Universités, ouvert aux fils de paysans
 et d'ouvriers. Ne me dites pas: voilà précisément le
 
-nn: danger; votre réforme produira non pas un grand bien,
+nn: [p. 36] danger; votre réforme produira non pas un grand bien,
 comme vous paraissez le croire, mais un grand mal, la
 course aux emplois, la curée des places, dont nous souf-
 à Fr. frons déjà cruellement. C'est une objection que nous
@@ -1693,7 +1693,7 @@ résulteraient de cette réforme si minime en apparence,
 : 3 si grosse de conséquences en réalité, j'ai à peine besoin
 :. de vous l'indiquer. Vous avez, comme moi, entendu
 
-hier vos plus vibrants orateurs s'élever avec une véhémence presque inquiétante et contre l'inamovibilité de
+[p. 37] hier vos plus vibrants orateurs s'élever avec une véhémence presque inquiétante et contre l'inamovibilité de
 nos magistrats et contre la constitution de nos conseils Fée
 de guerre. Pourtant, d'où sortent, dans un pays d'éga-;
 lité, les juges civils et les chefs militaires, sinon du
@@ -1723,7 +1723,7 @@ tants » me firent des objections qui me donnèrent beau-.
 coup à réfléchir. — L'instruction! disait le premier,;
 c'est fort beau; mais aux yeux du parti ouvrier, c'est
 
-un leurre, une duperie: le temps qu'on use à s'instruire,
+[p. 38] un leurre, une duperie: le temps qu'on use à s'instruire,
 4. c'est du temps volé à la lutte de classes. — Redoutable
 nil argument et irréfutable, car il se rattache à une quesMi tion mystérieuse de tactique des partis: je me contentai
 de dire à mon contradicteur que l'instruction, même en
@@ -1752,7 +1752,7 @@ en considérant le peu qu'il pourrait obtenir par la lutte,
 d'oublier ceux qui luttent encore. Qu'il se sente non
 Le plus isolé, supporté et dédaigné, mais entouré de
 
-pagnons de sa trempe et de sa classe, il relèvera la
+[p. 39] pagnons de sa trempe et de sa classe, il relèvera la
 
 tête et, avec la fierté, vous le verrez reprendre la volonté
 etl'audace. Qu'un seul puisse s'élever, avantage individuel socialement insignifiant; que tous le puissent, à la?
@@ -1780,7 +1780,7 @@ sur la surface du pays, éveillant partout les aptitudes
 et échauffant partout les vocations. En un mot, l'échelle
 de la connaissance humaine dressée fermement par la
 
-main de l'État, posée dans l'ombre des masses les plus
+[p. 40] main de l'État, posée dans l'ombre des masses les plus
 profondes et les plus obscures, et aboutissant à la
 lumière. Aucune solution de continuité. Le cœur du
 peuple mis en communication avec le cerveau de la
@@ -1811,7 +1811,7 @@ Les objections sont plutôt de l'ordre idéal que de
 l'ordre réel, sans être pour cela moins redoutables.
 Elles sont de deux sortes, les unes pédagogiques, les
 
-autres sociales et politiques. Les unes et les autres ce
+[p. 41] autres sociales et politiques. Les unes et les autres ce
 s'évanouissent devant un examen impartial et appro- à
 fondi.
 Me plaçant d'abord au point de vue pédagogique,
@@ -1836,7 +1836,7 @@ faix de nos richesses, nous paraissons éloignés de dix
 siècles de l'âge d'or dont parle Joseph Bertrand dans
 son éloge de Poinsot. Pour être admis dans la première
 École polytechnique, « les jeunes citoyens devaient
-donner des preuves d'intelligence, en subissant un examen sur les éléments des mathématiques ». La méthode
+donner des preuves d'intelligence, en subissant un [p. 42] examen sur les éléments des mathématiques ». La méthode
 - de 1794 donna, on le sait, d'assez bons résultats: des
 — élèves studieux à l'entrée, savants à la sortie, curieux
 et non saturés et dégoûtés de l'étude. Les maîtres alors
@@ -1866,7 +1866,7 @@ qui veut paraître sans être, qui emmagasine sans s'as-
 
 (4) Voir les annexes, à la fin du cahier.
 
-similer, est en raison directe de l'ampleur des grammes. Quand ils croissent en progression arithmé-
+[p. 43] similer, est en raison directe de l'ampleur des grammes. Quand ils croissent en progression arithmé-
 : - tique, elle s'accroît en progression géométrique. On
 ; avait promis d'instituer dans les Collèges et les Lycées
 ce qu'on appelait « la branche courte qui eût ressemblé
@@ -1895,7 +1895,7 @@ le primaire? Puis, croyez-vous que vos fils de bourgeois
 . déploient pendant sept ans le même effort tendu et
 énergique que déploieront pendant quatre années les
 
-mieux doués et les plus laborieux des fils de prolé-
+[p. 44] mieux doués et les plus laborieux des fils de prolé-
 - taires? Encore une fois, je m'en réfère à l'expérience:
 che elle nous a donné cent fois la démonstration que l'ancien
 +3 philosophe donnait du mouvement, en marchant. Ils
@@ -1924,7 +1924,7 @@ brutalement, mais qui se glissent entre les lignes des
 qu'à égalité de savoir, il y a la science des bons et
 solides esprits et la science des autres, des esprits boije teux et mal conformés: ce ne sont pas les mots de
 
-primaire et de secondaire qui en décident, c'est le
+[p. 45] primaire et de secondaire qui en décident, c'est le
 métal même de l'esprit.
 
 Si les objections d'ordre pédagogique n'étaient pas
@@ -1956,7 +1956,7 @@ places et de la course aux emplois.
 
 Ce fléau proprement français, vous avez sans doute à
 
-cœur de l'enrayer et vous devez craindre que l'extencs sion et la gratuité des études secondaires n'en redouble
+[p. 46] cœur de l'enrayer et vous devez craindre que l'extencs sion et la gratuité des études secondaires n'en redouble
 ï. les menaces et les ravages. Telle n'est pas mon opi-
 |. nion: l'enseignement que j'appelle intégral « et qui emde brasse tout l'homme et tout le peuple, porte en lui un
 à préservatif énergique, parce qu'à titre même d'intégral,
@@ -1985,7 +1985,7 @@ intensif, que Le labeur cérébral est plus dur encore que
 à et je plains nos fils qui auront à lutter contre la plus
 A redoutable des concurrences. Croyez-le, ceux qui se
 
-montrent si réfractaires à la vraie réforme et s'efforcent;
+[p. 47] montrent si réfractaires à la vraie réforme et s'efforcent;
 tant qu'ils peuvent de la retarder, sentent confusément
 ce péril de leur classe et de leur caste:; ils se refusent
 obstinément à jouer le rôle d'un Brutus qui sacrifie son
@@ -2011,7 +2011,7 @@ homme l'instinct irrésistible d'une bête de chasse et de
 proie. La fonction, disent les physiologistes, crée l'organe: ici, c'est l'organe qui exige sa fonction et la
 réclame impérieusement, la dent qui ne peut que
 
-ï broyer, la griffe qui ne peut que saisir et déchirer. Ma
+ï [p. 48] broyer, la griffe qui ne peut que saisir et déchirer. Ma
 
 He. part, mon lot, mon emploi ou je brise tout!
 Ni Laissez-moi vous conter une petite anecdote que j'ai
@@ -2041,7 +2041,7 @@ stéréotypée dans Le cerveau des chefs; l'école etla manœuvre ne perdent rie
 Tant que notre enseignement secondaire a oublié l'hy2: pothèse, il n'a pu produire que le factice et Le stérile.
 É L'hypothèse, dans l'armée, c'est la guerre; l'hypothèse,
 
-dans l'enseignement, c'est la vie, la vie sociale avec ses
+[p. 49] dans l'enseignement, c'est la vie, la vie sociale avec ses
 innombrables activités.
 
 Activités, dis-je, innombrables, et par conséquent
@@ -2067,7 +2067,7 @@ d'être et que les jeunes gens des campagnes, loin de
 se ruer aux places, vont nous laisser manquer d'instituteurs. Cette rupture d'équilibre entre l'offre et la
 demande, cette grève curieuse des coureurs de places,
 
-; méritent d'être analysées de près; je n'en retiens que
+; [p. 50] méritent d'être analysées de près; je n'en retiens que
 cette remarque: plus il y a de jeunes gens, semble-t-il,
 4 capables de remplir un emploi, moins il se rencontre
 de jeunes gens qui aspirent à cet emploi. Formule évife demment paradoxale et exagérée dans sa généralité,
@@ -2091,7 +2091,7 @@ de pères de famille demain, ne cessent de déclamer
 À contre ce qu'ils appellent le « monopole de l'État ». Le
 4 mot, au point de vue de la polémique, est parfaitement
 choisi; mais qu'est-ce qu'un monopole qui coûte des
-millions? En quoi mérite-t-il le même nom que le monopole des tabacs, qui remplit les caisses de l'État?
+millions? En quoi mérite-t-il le même nom que le [p. 51] monopole des tabacs, qui remplit les caisses de l'État?
 Dites au moins: service public, comme l'administration de la justice ou l'entretien d'une force publique;
 permanente, et reconnaissez que ce prétendu monopole,
 en réalité ce service public, coûte fort cher. L'objection
@@ -2118,7 +2118,7 @@ invite, au nom des intérêts politiques permanents du
 pays, qui résident dans l'éducation des citoyens, au
 nom des intérêts électoraux d'une politique à larges
 
-! vues et à longue échéance, à base de justice distribus tive, d'équité et d'égalité sociales, à adopter d'abord,
+! [p. 52] vues et à longue échéance, à base de justice distribus tive, d'équité et d'égalité sociales, à adopter d'abord,
 puis à m'autoriser à proposer et à défendre demain, en
 de séance plénière du congrès, le vœu suivant que votre
 commission réduira à son expression la plus simple:
@@ -2145,7 +2145,7 @@ désormais injuste de frustrer les adolescents qui fréquentent ces écoles grat
 5 droits que confèrent, à leurs camarades des lycées et
 1 des collèges payants, les certificats et diplômes de
 
-l'enseignement secondaire, alors qu'il y a identité d''efforts, de culture et de talents;
+[p. 53] l'enseignement secondaire, alors qu'il y a identité d''efforts, de culture et de talents;
 Émet le vœu
 1° Que le Parlement et l'Université fassent cesser “2
 cette première injustice qui ne reconnait même pas
@@ -2167,13 +2167,13 @@ emplois que leurs camarades de la section du second
 cycle des lycées et des collèges. (1)
 (1) Le vœu a été adopté à l'unanimité dans la séance du 12 octobre 1902.
 
-Contribution à la grande Enquête parlementaire su
+[p. 56] Contribution à la grande Enquête parlementaire su
 ne l'Enseignement secondaire, de 1899; introduction;
 déposition devant la Commission d'enquête, compte
 rendu sténographique officiel, séance du 22 mars 1899;
 commentaires.
 
-DEUXIÈME PARTIE
+[p. 57] DEUXIÈME PARTIE
 
 L'Enseignement intégral et les Humanités
 scientifiques «
@@ -2193,7 +2193,7 @@ on l'a sévèrement donné à entendre, semer le doute
 dans l'esprit des maîtres et des élèves, troubler imprudemment dans son cours une expérience qui n'est pas
 encore achevée et qui ne peut être légitimement interprétée que lorsqu'elle aura donné tous ses légitimes
 
-Ô résultats? — J'estime qu'il faut, à ses risques et périls,
+[p. 58] Ô résultats? — J'estime qu'il faut, à ses risques et périls,
 dire ce qu'on croit être la vérité, surtout ne pas regretter
 de l'avoir dite. Quant à l'Enquête elle-même, on doit
 désormais la juger comme un fait objectif et historique.
@@ -2222,7 +2222,7 @@ Hérodote nous en fournir une autre: ilraconte qu'en
 2 dénombrer de parties dans le corps humain, l'un pour
 le nez, l'autre pour les oreilles, celui-ci pour l'estomac,
 
-celui-là pour le ventre; chacun soignait la partie du À
+[p. 59] celui-là pour le ventre; chacun soignait la partie du À
 corps qui lui était dévolue, s'y bornait scrupuleusement,
 et si, chaque membre guéri, l'homme mourait, c'était
 son affaire.
@@ -2252,7 +2252,7 @@ République Platon, pour faire des mariages assortis et
 assurer l'avenir de la race, charge les magistrats de
 tirer au sort les conjoints, mais il leur permet, il leur
 
-recommande même de tricher un peu et de guider disLe crètement le sort, innocente supercherie qu'il croit
+[p. 60] recommande même de tricher un peu et de guider disLe crètement le sort, innocente supercherie qu'il croit
 ME nécessaire au bien de l'État. On pouvait aussi recourir
 à à la pratique du Moyen-Age des Sorts Virgiliens. On
 DE sait que les fervents du poète croyaient fermement
@@ -2280,7 +2280,7 @@ Falloux dominait, pédagogiquement parlant, tout le
 4 débat, à cause de la question du baccalauréat qui terje mine les études et qu'il était extraordinairement cile de supprimer ou de réformer, parce que l'enseigne-
 4.
 
-ment congréganiste était alors une pierre d'achoppement. Un décret ministériel avait antérieurement réorganisé l'enseignement des langues vivantes. Je me
+[p. 61] ment congréganiste était alors une pierre d'achoppement. Un décret ministériel avait antérieurement réorganisé l'enseignement des langues vivantes. Je me
 garderai bien de critiquer cette réforme, mais enfin la
 solution, venant trop tôt ou trop tard, ne laissait plus entière la réorganisation générale des études: celle-ci pouvait exiger qu'on n'enseignât pas les langues vivantes
 en vue seulement de former des interprètes pour les:
@@ -2308,7 +2308,7 @@ précisément à cause de son caractère syncrétique, trop
 de coins et de recoins obscurs et inquiétants. Je n'ai
 rencontré, pour l'approuver sans restriction, que ces
 
-: Pandores de la pédagogie dont le veule éclectisme,
+: [p. 62] Pandores de la pédagogie dont le veule éclectisme,
 230 l'optimisme béat dit à chaque système: Brigadier, vous
 avez raison! s'inclinent avec onction et componction
 devant celui qui triomphe aujourd'hui, faisant en euxF mêmes cette prudente restriction mentale: demain tu
@@ -2337,7 +2337,7 @@ ne visons pas à faire de nos élèves de petites ency-
 É pas assez de science. On oublie trop que dans la science
 même il ne faut estimer que ce qui nourrit et fortifie
 
-lesprit; que les sciences ont des coins et des recoins
+[p. 63] lesprit; que les sciences ont des coins et des recoins
 ténébreux où il est inutile de s'égarer et dangereux de
 se perdre; qu'à vouloir saisir toutes les branches, même
 les plus menues, de l'arbre de la science on risque fort, À
@@ -2389,7 +2389,7 @@ Qui vous dit qu'on n'a pas conscience en haut lieu de
 prouvé dans mon Enseignement intégral, à René Descartes et à Auguste Comte, c'est-à-dire à la plus pure
 tradition française et aux plus hautes autorités scientifiques et humaines.
 
-Je n'éprouverais de déception et de regret que si le
+[p. 65] Je n'éprouverais de déception et de regret que si le
 lecteur condamnait mon projet comme ayant l'apparence (c'en est l'écueil) de sacrifier la culture littéraire
 à la culture purement scientifique, comme si la science - À
 en elle-même, la science des Buffon et des Cuvier, la
@@ -2416,7 +2416,7 @@ parole, c'est-à-dire les Sciences auxquelles obéissent les
 Arts, que président les Muses. Vous me demandez
 quelle est la meilleure éducation: c'est la Science transformée en Sagesse.
 
-M. le Président. — Monsieur Bertrand, vous êtes
+M. [p. 66] le Président. — Monsieur Bertrand, vous êtes
 professeur de philosophie à la faculté des lettres de
 Lyon. Vous avez désiré être entendu par la Commission. Vous avez des idées personnelles sur notre système d'éducation. Vous avez la parole.
 
@@ -2440,7 +2440,7 @@ moins l'utilité d'une enquête, — donne la preuve trop
 
 (1) Compte rendu sténographique, séance du 22 mars 1899.
 
-décisive du contraire. La crise n'est pas localisée aux
+[p. 67] décisive du contraire. La crise n'est pas localisée aux
 É établissements de l'État: elle sévit partout, si l'on tend parler ni de l'enseignement primaire ni de l'ensei-
 ; gnement supérieur. J'ai cherché, en professeur et en
 philosophe, les causes de cette crise, qui ne date pas
@@ -2464,7 +2464,7 @@ qui ne répond plus à rien de réel, cette continuité vague
 condamnerait les jurys d'examens de passage à un inévitable arbitraire, singulièrement aggravé par la crainte
 : toujours plus grande, partout ressentie, de perdre des
 
-La cause de cette déformation est facile à reconnaître: c'est l'invasion des sciences; elles se sont précipitées toutes ensemble dans un système préparé uniquement pour l'enseignement des lettres et l'ont brisé.
+[p. 68] La cause de cette déformation est facile à reconnaître: c'est l'invasion des sciences; elles se sont précipitées toutes ensemble dans un système préparé uniquement pour l'enseignement des lettres et l'ont brisé.
 Cette invasion des sciences est-elle un bien? est-elle un
 mal? Question oiseuse, puisque c'est une loi, une nécessité. Ce qui est certain, c'est que nous n'y pouvons
 rien. Nous ne pouvons ni rétablir les lettres grecques et
@@ -2490,7 +2490,7 @@ toute une révolution dans notre système d'enseignement.
 Il y a une révolution célèbre en philosophie: c'est
 celle de Kant, qui déclare avoir imité Copernic.
 Voyant qu'il fallait imaginer orbe sur orbe, épicycle
-sur épicycle, pour expliquer tant bien que mal le mouvement du soleil autour de la terre, Copernic se dit:
+sur épicycle, pour expliquer tant bien que mal le [p. 69] mouvement du soleil autour de la terre, Copernic se dit:
 Supposons que les choses se passent autrement et que
 ce soit la terre qui tourne autour du soleil. Je demande
 
@@ -2523,7 +2523,7 @@ insiste, je ne demande pas moins de lettres; mais si
 : l'on considère les sciences, non les lettres, comme l'ossature intérieure des études, le noyau, le centre, je
 constate que tout devient intelligible et qu'il n'est plus
 
-besoin de tous ces orbes et épicycles pédagogiques. Ce
+[p. 70] besoin de tous ces orbes et épicycles pédagogiques. Ce
 “serait le terme d'une évolution ou l'achèvement d'une
 révolution qui se fait actuellement sans nous, sinon
 malgré nous.
@@ -2554,7 +2554,7 @@ Je vais essayer d'adapter à la réforme de l'enseigne-
 à ment la classification des sciences d'Auguste Comte.
 Non que je prône ou que je prêche le positivisme, mais
 
-parce que la classification de Comte, détachée du
+[p. 71] parce que la classification de Comte, détachée du
 système, me semble éminemment propre à guider la
 pédagogie de l'enseignement secondaire. Tout le monde
 sait qu'elle échelonne et hiérarchise les sciences de la
@@ -2583,7 +2583,7 @@ d'études secondaires se fera en moyenne de quatorze à
 dix-huit ou de treize à dix-sept ans.
 Je me hâte de répondre à plusieurs objections; et
 d'abord le mot « sociologie va » paraître insolite: il est
-. pourtant déjà consacré par un usage européen, universel. La sociologie de l'enseignement secondaire ne
+. pourtant déjà consacré par un usage européen, [p. 72] universel. La sociologie de l'enseignement secondaire ne
 sera guère autre chose que ce que nous avons étudié en
 philosophie sous le nom de morale sociale en y ajoutant
 (ils ont déjà figuré dans les programmes) des éléments
@@ -2611,7 +2611,7 @@ Voici ma réponse: je débute, il est vrai, par les
 mathématiques; seulement, la remarque est d'importance capitale, l'élève a quatorze ans; il a appris par!
 une solide initiation primaire tout ce qui, dans les
 
-mathématiques, est empirique et pratique; il sait
+[p. 73] mathématiques, est empirique et pratique; il sait
 
 effectuer toutes les opérations et résoudre une foule de
 problèmes élémentaires. Sur bien des points il ne lui
@@ -2641,7 +2641,7 @@ sa jeunesse; au fond, elle est presque familière à l'instituteur, sous le nom 
 professeur de philosophie, sous le nom de morale
 sociale; il n'y a sur ce point qu'à compléter et à systématiser un enseignement qui n'est pas à créer de toutes
 
-pièces. Un bon enseignement sociologique est de
+[p. 74] pièces. Un bon enseignement sociologique est de
 première nécessité pour notre pays à tous les degrés
 des études.
 ; M. le Président. — Vous convenez que ce plan
@@ -2668,7 +2668,7 @@ seul genre d'enseignement ?
 M. Bertrand. — Oui; un seul type de lycées; mais
 je serais enchanté que l'expérience fût faite d'abord,
 
-comme sont conduites les expériences scientifiques,
+[p. 75] comme sont conduites les expériences scientifiques,
 sous la formeprudente d'une expérimentation restreinte.
 . Voici mes raisons: Je tiens beaucoup à ce que l'ensei4 è gnement secondaire soit ramené à l'unité; je dis comme
 le fabuliste: N'en ayons qu'un, mais qu'il soit bon.
@@ -2699,7 +2699,7 @@ outre l'étude approfondie du français, et je laisse une
 liberté absolue à l'élève de résoudre pour son compte
 personnel, à ses risques et périls, ce qu'on a appelé la
 
-« question du latin ». L'élève, loin de se borner à son
+[p. 76] « question du latin ». L'élève, loin de se borner à son
 bagage scientifique, doit, outre le français, étudier à
 fond deux langues: je l'exhorterai, avec une profonde
 conviction personnelle, à choisir sans hésiter pour une
@@ -2732,7 +2732,7 @@ l'art d'écrire qu'il consiste à choisir et vit de perpétuels
 sacrifices. M. Fouillée, le grand interprète de Socrate et
 de Platon, qui connaît le « divin Platon » mieux qu'il
 
-ne se connaissait lui-même, semble se résigner à abandonner le grec; je suis sûr qu'il ne le fait pas de gaîté
+[p. 77] ne se connaissait lui-même, semble se résigner à abandonner le grec; je suis sûr qu'il ne le fait pas de gaîté
 
 de cœur et sans déchirements.
 
@@ -2769,7 +2769,7 @@ Pour résumer, je dresse ce tableau, qui représente,
 par le nombre d'heures dévolues à chaque professeur,
 l'importance relative des enseignements et toute l'économie du lycée ou du collège de demain:
 
-M. le Président. — Voulez-vous nous dire, en terminant, quelques mots du baccalauréat? Vous êtes à
+M. [p. 79] le Président. — Voulez-vous nous dire, en terminant, quelques mots du baccalauréat? Vous êtes à
 Lyon dans une grande faculté, vous faites passer des;
 examens; croyez-vous qu'il y ait utilité à toucher au
 mode d'examen?
@@ -2797,7 +2797,7 @@ Je compare le baccalauréat à une course de bicy_ clettes ou d'automobiles de L
 exemple, où iln'y aurait qu'un seul contrôle, à l'arrivée.
 S'il n'y a pas de contrôle sur la route, de distance en
 
-distance, beaucoup de coureurs, j'allais dire de fraudeurs,' mettront tout simplement leur machine au
+[p. 80] distance, beaucoup de coureurs, j'allais dire de fraudeurs,' mettront tout simplement leur machine au
 fourgon et monteront eux-mêmes en train express. Le
 baccalauréat est mauvais « en soi quels que soient
 
@@ -2832,7 +2832,7 @@ faire passer les examens convenablement?
 M. Bertrand. — Le temps est mesuré; je ne dirai
 pas que le temps ne fait rien à l'affaire, mais que le
 
-temps, même doublé ou triplé, ne changerait guère à la
+[p. 81] temps, même doublé ou triplé, ne changerait guère à la
 
 nature de l'examen. Le moyen de faire passer un tel
 examen, superficiel et encyclopédique, n'existe pas. Il
@@ -2868,7 +2868,7 @@ pas réformé les études, nous pourrons bouleverser,nous
 ne pourrons ni réformer sérieusement ni supprimer le
 ‘baccalauréat. ;
 
-Le principal avantage de mon plan, et je tiens à le
+[p. 82] Le principal avantage de mon plan, et je tiens à le
 faire ressortir, c'est que, notre enseignement secondaire
 ê étant réorganisé sur la base scientifique, ce serait
 É l'unité de vie et d'esprit, une réelle homogénéité intro-
@@ -2894,7 +2894,7 @@ se désigne elle-même. Si le fils d'une famille riche ou
 simplement aisée fait des études secondaires, ce ne
 sont pas les promesses de son intelligence, c'est simplement la situation de sa famille qui en décide. Je ne
 
-réclame pas contre ce « privilège mais je voudrais à
+[p. 83] réclame pas contre ce « privilège mais je voudrais à
 
 Autrefois il y avait un baccalauréat très démocratique; c'était le baccalauréat sciences; si les études
 avaient été instituées comme elles le sont aujourd'hui,
@@ -2926,7 +2926,7 @@ théorie est le meilleur guide de la pratique, l'utilita-
 Et tout à l'heure je n'ai pas complètement répondu à
 une objection très forte et qui reviendra sous toutes
 
-les formes: à quatorze ans l'élève est-il apte à comprendre les mathématiques? Je n'introduis pas les
+[p. 84] les formes: à quatorze ans l'élève est-il apte à comprendre les mathématiques? Je n'introduis pas les
 mathématiques dans une seule année; le professeur
 de mathématiques enseigne en première année, mais il
 continue son enseignement jusqu'à la fin. Réciproquement le professeur de morale enseigne dès la première année; il jette dès le début les bases de l'enseignement définitif de la dernière année.
@@ -2954,7 +2954,7 @@ Je crois donc qu'à quatorze ans, muni d'un bon enseignement primaire, — ajout
 complété par une année complémentaire d'enseignement
 primaire supérieur, — l'élève est apte à entrer dans le
 
-cycle secondaire par la porte des mathématiques. Au
+[p. 85] cycle secondaire par la porte des mathématiques. Au
 surplus, il n'y a pas, disait Euler, de route royale en
 mathématiques; je ne puis changer l'ordre naturel des
 choses, la loi même de l'esprit; je ne puis éviter de
@@ -2985,7 +2985,7 @@ exécution, pour l'éducation du Dauphin, le programme
 prétendu révolutionnaire que je propose. Et remarquez
 que tous nos enfants sont dauphins en France.
 
-Comment a-t-il mis la dernière main à cette éducation
+[p. 86] Comment a-t-il mis la dernière main à cette éducation
 royale, qui réussit médiocrement, il est vrai, mais par
 la faute de l'élève, irrémédiablement médiocre, non
 par celle du précepteur? Il écrivit deux livres élémentaires, qui sont l'un et l'autre des chefs-d'œuvre de
@@ -3016,7 +3016,7 @@ de conclure qu'une commission parlementaire de l'enseignement qui ferait triomph
 fil de nos plus grandes traditions, exécuterait l'œuvre
 de rénovation pédagogique que ni la Constituante ni
 
-la Convention n'ont pu mener à bonne fin, faute d'une
+[p. 87] la Convention n'ont pu mener à bonne fin, faute d'une
 classification des sciences qui leur servit de base
 d'appui, classification qu'il était impossible d'édifier à
 cette époque parce que plusieurs de nos sciences, et
@@ -3048,7 +3048,7 @@ comme j'ai commencé: je pressens une grande révolu-
 
 Voir les Études dans la Démocratie, Paris, Alcan.
 
-tion pédagogique que je caractérise d'un mot, une révolution semblable à celle de Copernic en astronomie, de
+[p. 88] tion pédagogique que je caractérise d'un mot, une révolution semblable à celle de Copernic en astronomie, de
 Kant en philosophie: les sciences placées systématiquement au centre des études, les lettres devenant leurs
 éclatants satellites. Qu'un seul lycée de ce type nouveau soit créé demain et je suis convaincu que cette
 expérimentation pédagogique, qui n'offre aucun danger,
@@ -3074,7 +3074,7 @@ l'esprit et la portée, quelques pages explicatives d'une
 courte brochure, intitulée Le Lycée de quatre ans. Cette
 brochure fut écrite sous la forme d'un article de la
 
-Revue Occidentale. Je devais bien ce témoignage de
+[p. 89] Revue Occidentale. Je devais bien ce témoignage de
 reconnaissance aux positivistes, puisque
 à leur maître Auguste Comte le principe et les dispositifs
 
@@ -3110,7 +3110,7 @@ haute conviction et de haut mérite, M. Alexis Bertrand,
 correspondant de l'Institut, professeur de philosophie à
 l'Université de Lyon. Travaillant chacun de notre côté,
 
-lui, sur des données philosophiques qui me manquent, et
+[p. 90] lui, sur des données philosophiques qui me manquent, et
 moi sur la simple considération des intérêts pratiques,
 
 ï nous sommes arrivés à peu près aux mêmes conclusions.
@@ -3143,7 +3143,7 @@ réformer la Chine! » Il résume en deux mots la portée
 négative de son programme: « Allégez les programmes,
 abrégez les études en deux mots également la partie
 
-positive: « Tous les petits Français devraient passer à
+[p. 91] positive: « Tous les petits Français devraient passer à
 des degrés divers par cet enseignement primaire élargi
 et fortifié qui est le véritable enseignement secondaire
 ce que, ajoute-t-il, « si je ne me trompe, les socialistes
@@ -3177,7 +3177,7 @@ la fortune a plutôt favorisée? A cette objection, fondée,
 
 je l'avoue, je ne puis faire qu'une réponse: je prends la
 
-question telle qu'elle se pose ». A quoi je répondrai que
+[p. 92] question telle qu'elle se pose ». A quoi je répondrai que
 ces adolescences dont il parlait tout à l'heure sont des
 adolescences plutôt démocratiques et prolétariennes
 que bourgeoises; qu'au contraire les flâneurs distingués
@@ -3201,7 +3201,7 @@ surtout et Sociologie « grands mots que Pradon croit
 par délicatesse, et le vulgaire, par ignorance, froncent
 les sourcils en s'éloignant, vaguement inquiets. Je m'accuse donc d'avoir négligé, dans l'intérêt de la précision,
 
-le grand art de la périphrase: je m'en accuse, dis-je,
+[p. 93] le grand art de la périphrase: je m'en accuse, dis-je,
 sans la moindre nuance de réticence ironique, car je
 sais que c'est un des vilains tours que nous jouent les
 études philosophiques. Parce que Comte est moins
@@ -3240,7 +3240,7 @@ déclarer que par conviction scientifique, par respect
 
 pour Comte, et, j'ose ajouter, par respect de moi-même, CARE
 
-je n'y ai pas songé un instant. Je ne me targue d'aucune
+[p. 94] je n'y ai pas songé un instant. Je ne me targue d'aucune
 13 orthodoxie. Il est telle opinion de Comte à laquelle je
 ! ne me rallierais pas: par exemple, et pour le dire en
 ; passant, je serais désolé que l'État suivit son conseil
@@ -3269,7 +3269,7 @@ plus; il constitue actuellement ce que Lamartine appe-
 ; mation du régime des classes, et je la trouve le plus
 aisément du monde: c'est l'invasion des sciences dans
 un système uniquement conçu pour l'enseignement des
-langues anciennes et c'est aussi l'invasion de la démocratie dans une institution qui avait pour but principal
+langues anciennes et c'est aussi l'invasion de la [p. 95] démocratie dans une institution qui avait pour but principal
 de former ce qu'on a très bien nommé « des hommes de
 luxe ». Rien ne sert de déplorer cette double invasion
 qui a tout emporté, tout ravagé: c'est un fait accompli. a
@@ -3298,7 +3298,7 @@ inventer épicycles sur épicycles, pour rendre compte
 des apparences, tout en se méprenant grossièrement
 sur les réalités. Replacez le Soleil au centre et faites
 
-graviter autour de lui la Terre et les planètes, tout s'é-
+[p. 96] graviter autour de lui la Terre et les planètes, tout s'é-
 ! claircit, tout devient intelligible et lumineux. SemblaL. blement, dans le système des études, on a placé au
 centre les lettres, surtout gréco-latines; les sciences
 À - gravitent comme elles peuvent autour de ce centre.
@@ -3325,7 +3325,7 @@ avec du désordre, réintroduire l'harmonie dans les
 è études et, au lieu de ce scepticisme qui nous tue, au
 lieu de ce système de contradictions pédagogiques qui
 
-nous réduit à l'impuissance, ramener la foi et la confiance sans lesquelles maîtres et élèves ne peuvent rien.
+[p. 97] nous réduit à l'impuissance, ramener la foi et la confiance sans lesquelles maîtres et élèves ne peuvent rien.
 C'est enfin procéder en pédagogie comme on procède À
 en science; déduire d'une théorie les conséquences
 qu'elle renferme et la juger sur ces conséquences;
@@ -3351,7 +3351,7 @@ en réalité qu'un enseignement primaire supérieur. Un
 mot essentiel le caractérise et le différencie profondément: il est théorique, tandis que l'enseignement primaire est empirique. Il se peut qu'on y enseigne les
 mêmes choses, mais on les y enseigne généralisées et
 systématisées: on ne se contente pas d'y introduire des
-vérités toutes faites en vue des applications immédiates; avec la chose, on y enseigne la raison de la
+vérités toutes faites en vue des applications [p. 98] immédiates; avec la chose, on y enseigne la raison de la
 qd. chose, en vue, sans aucun doute, des applications, mais
 en vue surtout du développement et de la fécondité de :
 l'esprit. Tout cela est compris dans ce mot: enseignement théorique.
@@ -3379,7 +3379,7 @@ ce mot « intégral » que l'on affecte assez sottement
 je de confondre avec « encyclopédique dont il est
 4 (1) Voir l'Enseignement intégral, librairie Alcan, Paris.
 
-presque l'opposé, car il implique qu'on enseignera Le A
+[p. 99] presque l'opposé, car il implique qu'on enseignera Le A
 tout, et exclut conséquemment que l'on enseigne tout.
 Coupez la série des sciences en haut ou en bas, mutilez
 l'arbre de la science, et je renonce tout de suite aux à
@@ -3406,7 +3406,7 @@ ne me sépare de la routine que pour me rattacher à
 nos plus hautes traditions. La Biologie n'est-elle pas
 enseignée sous le nom d'histoire naturelle et de physiologie dans nos lycées? Mettez bout à bout et reliez
 
-par une idée dominante d'unité l'histoire des institu-
+[p. 100] par une idée dominante d'unité l'histoire des institu-
 : tions, la morale sociale, les éléments d'économie polib tique, toutes études qui figurent déjà dans nos pro-
 : grammes, n'aurez-vous pas toute la matière de la
 Sociologie qui convient à l'enseignement secondaire?
@@ -3432,7 +3432,7 @@ un plan d'éducation qui semble calqué mot pour mot
 sur le plan d'Auguste Comte: même hiérarchie de
 sciences et d'études, qu'il couronne, il est vrai, par la
 
-théologie; mais dont le ciment, ou plutôt la sève et le
+[p. 101] théologie; mais dont le ciment, ou plutôt la sève et le
 sang, est la Morale, à qui seule appartient selon Comte
 (et c'est la grande pensée qui le met dans la famille de
 Kant et dans le grand concert de la pensée contemporaine), « la présidence philosophique ou, comme il
@@ -3459,7 +3459,7 @@ linternat. Au lieu d'en transformer inutilement un
 grand nombre en lycées onéreux, que ne les a-t-on multipliés en transformant au contraire en collèges les
 qui donnent un enseignement presque secondaire, quoiI0I VI. À
 
-4 que actuellement mutilé et déguisé? Mettez donc un
+4 [p. 102] que actuellement mutilé et déguisé? Mettez donc un
 À collège à la portée de toute famille où naît cette espérance, un enfant; n'essayez pas, craignez au contraire
 ù d'y attirer beaucoup d''internes et encouragez le système tutorial: pension chez les professeurs, pension
 1} dans les familles des petites villes. Voilà le salut; mais
@@ -3485,7 +3485,7 @@ premier: on ne comprend pas le principe positiviste de
 la spécificité des sciences; on s'obstine à déclarer
 qu'aux yeux de Comte, tout le savoir humain se ramène
 en dernière analyse aux mathématiques, et que la philosophie, selon le mot très injuste, mais excusable à
-cette date, de Guizot, est un « matérialisme mathématicien interprétation absolument fausse que la plu-;
+cette date, de Guizot, est un « matérialisme [p. 103] mathématicien interprétation absolument fausse que la plu-;
 part de nos historiens de la philosophie répètent encore À
 à la file. Et voici le second: on soutient, sur le témoignage de Stuart Mill, que le Positivisme est la négation
 de la psychologie; grave reproche, car sans psycho-:
@@ -3510,7 +3510,7 @@ IT. Il n'y a qu'un seul enseignement secondaire. L'opposition du classique et du
 
 Voir les Etudes dans la Démocratie, librairie Alcan, Paris.
 
-Ù l'esprit contre lui-même; une plus exacte notion du
+Ù [p. 104] l'esprit contre lui-même; une plus exacte notion du
 savoir fait cesser cette dualité et ramène dans les
 études secondaires l'unité de vie et d'esprit. Il est contraire à une bonne pédagogie et à l'intérêt social de
 chercher la diversité et la variété dans l'essentiel; elles
@@ -3537,7 +3537,7 @@ sérieux examens de passage d'une classe à l'autre, et
 c'est ce qui explique le maintien obstiné de l'examen
 factice et fictif du baccalauréat, en dépit de l'avis contraire des meilleurs esprits.
 
-IV. Les études secondaires nouvelles sont réparties en
+[p. 105] IV. Les études secondaires nouvelles sont réparties en
 quatre années d'enseignement: première année, Mathématiques; deuxième année, Physique; troisième année,
 Biologie; quatrième année, Sociologie. Il faut entendre
 chacune de ces désignations dans sa véritable extension; aux mathématiques, par exemple, il faut joindre
@@ -3564,7 +3564,7 @@ que celui de lécole primaire: notions pratiques ou
 empiriques sur les éléments des sciences, habitude des
 opérations de l'arithmétique et des problèmes élémentaires, connaissance pratique du français et premiers
 
-rudiments (mais cette dernière condition n'est pas absoD lument obligatoire) d'une langue étrangère.
+[p. 106] rudiments (mais cette dernière condition n'est pas absoD lument obligatoire) d'une langue étrangère.
 
 À physique, de biologie, de sociologie, devenant resil pectivement pour chaque année d'enseignement les professeurs principaux des classes successives, il est
 10 d'autant plus important que leur enseignement soit
@@ -3588,7 +3588,7 @@ la solidarité humaine et la piété du passé. La pensée
 a habituelle des fondateurs de la science, invisible, mais
 4! présente à son enseignement, lui confère un surcroît de
 
-vie et de vertu éducative. — 2 La science allant touvelles, il faut que chaque professeur comprenne que
+[p. 107] vie et de vertu éducative. — 2 La science allant touvelles, il faut que chaque professeur comprenne que
 l'art d'enseigner, comme l'art d'écrire, vit de perpétuels Ke:
 sacrifices, que l'élève et surtout le maître se garde de
 confondre un enseignement intégral avec un ensei- ke.
@@ -3611,7 +3611,7 @@ sciences en remontant l'échelle jusqu'à la morale. Réciproquement, la sociolo
 seules le but ultime et la cause finale de toutes les à
 autres études. Il y à partout pénétration et action réciproque. L'isolement pour chaque science serait mortel;
 
-à une science isolée, en dehors de son utilité pratique, ne
+[p. 108] à une science isolée, en dehors de son utilité pratique, ne
 vaut pas une heure de peine. C'est le sentiment confus
 4 de cette vérité qui a donné cours et crédit, à toutes les
 ; époques, aux déclamations sur les banqueroutes de la
@@ -3641,7 +3641,7 @@ sciences, ne seront donc pas considérées comme un
 simple complément: elles sont élément intégrant et
 inséparable des études et n'en peuvent pas plus être
 
-éliminées que la forme extérieure du corps ne peut se:
+[p. 109] éliminées que la forme extérieure du corps ne peut se:
 séparer de son organisation interne. Entre les études
 scientifiques placées au centre du système, mais qu'il À
 est illogique de considérer comme constituant tout le À
@@ -3671,7 +3671,7 @@ qu'elles sont fondées en raison; la conviction, certitude
 pour les professeurs qui deviendra persuasion pour les
 familles, que le latin est la clef non seulement du français, mais de presque toutes les langues modernes,
 
-dont il abrège et féconde l'étude; le désir soigneu-
+[p. 110] dont il abrège et féconde l'étude; le désir soigneu-
 
 : sement entretenu d'étendre l'horizon de l'esprit en
 ê lui ouvrant la perspective du passé, d'un passé d'où
@@ -3701,7 +3701,7 @@ renoncer pour elle-même à ses propres traditions, nul
 ne sera nommé professeur titulaire, même dans l'ordre
 ; des sciences, s'il ne possède une connaissance au moins
 élémentaire du latin. Il est puéril d'objecter qu'on n'a
-: pas besoin de savoir ce qu'on n'est pas obligé d'enseigner soi-même: le professeur qui ne sait que ce qu'il -
+: pas besoin de savoir ce qu'on n'est pas obligé [p. 111] d'enseigner soi-même: le professeur qui ne sait que ce qu'il -
 enseigne n'est qu'un médiocre professeur. Admettre
 qu'on puisse enseigner le français ou les langues vi- À
 vantes, la sociologie ou l'histoire sans aucune connaïssance du latin, serait presque aussi peu logique que
@@ -3728,7 +3728,7 @@ France; en quatrième année, où le professeur de géographie et d'histoire col
 histoire du commerce et de l'industrie. Ces indications
 sommaires n'ont d'autre portée que de signifier clairement que l'enseignement de l'histoire et de la géographie doit être synthétique et scientifique.
 
-XV. Pendant toute la durée des études secondaires,
+[p. 112] XV. Pendant toute la durée des études secondaires,
 
 le dessin et la musique sont des enseignements non
 
@@ -3769,7 +3769,7 @@ de licence s'inspireront des considérations suivantes:
 é n'est pas bon qu'une spécialisation hâtive soit, comme
 aujourd'hui, encouragée par cet examen; licence voulait dire permission d'enseigner; ce nom semble signifier aujourd'hui, pour la licence de philosophie, permission d'ignorer l'histoire; pour la licence d'histoire,
 
-permission d'ignorer la philosophie; pour la licence
+[p. 113] permission d'ignorer la philosophie; pour la licence
 littéraire, permission d'ignorer à la fois l'histoire et la
 philosophie, etc.; 2° Les diverses agrégations prendront un caractère plus strictement professionnel. Elles
 doivent sans doute prouver qu'on sait, mais elles
@@ -3786,7 +3786,7 @@ sont en dehors du cycle des études secondaires.
 
 te ne l'Enseignement. (XXII° congrès national, tenu à Lyon.
 
-L'organisation rationnelle des Universités
+[p. 117] L'organisation rationnelle des Universités
 
 pourrait être le titre de cette brève étude de l'enseignement supérieur municipal que le nouveau maire de Lyon,
 M. le docteur V. Augagneur, a organisé dès le lendemain
@@ -3804,7 +3804,7 @@ services et sa popularité n'ont fait que s'accroître, je
 
 (1) Communication au congrès de la Ligue française de l'Enseignement. (XXII: congrès national, tenu à Lyon du 25 au 28 septembre 1902)
 
-resterai toujours personnellement reconnaissant au
+[p. 118] resterai toujours personnellement reconnaissant au
 1 maire de Lyon, dont le suffrage universel vient de
 renouveler le mandat, et à la municipalité lyonnaise, de
 es m'avoir procuré la rare satisfaction de voir mon rêve
@@ -3833,7 +3833,7 @@ par le mode d'exposition plus oratoire que scientifique,
 1. Tel de ces cours a laissé de vivaces souvenirs chez les
 auditeurs, par exemple le cours de géographie de
 
-Berlioux; tel autre s'est survécu, condensé dans un (2
+[p. 119] Berlioux; tel autre s'est survécu, condensé dans un (2
 livre de valeur, Nos devoirs et nos droits, de Ferraz. Le
 talent des professeurs faisait presque oublier le défaut
 d'organisation et d'idée directrice. A vrai dire, c'était ion
@@ -3866,7 +3866,7 @@ organisés, puisque chaque professeur choisissait son de
 sujet au gré de ses préférences, selon son goût particu- 1%
 lier et ses études personnelles, du moins c'étaient des Le
 
-: cours, une suite de leçons se rapportant à un même
+: [p. 120] cours, une suite de leçons se rapportant à un même
 sujet. Que dire des conférences et de leur bigarrure
 invraisemblable? Je me souviens d'une semaine ainsi
 constituée: Rodogune, tragédie; la Tunisie; André
@@ -3891,7 +3891,7 @@ cendres, plus ou moins transformés et transfigurés:
 visitant Lyon en 1892 comme ministre de l'Instruction
 publique, M. Léon Bourgeois parla d'un cours de sociologie à M. l'adjoint Lavigne, délégué à l'instruction
 publique, et ce cours fut fondé l'année même; ce fut le
-centre de gravité de l'organisation nouvelle. La substitution de la traction mécanique à la traction animale et;
+centre de gravité de l'organisation nouvelle. La [p. 121] substitution de la traction mécanique à la traction animale et;
 l'établissement de nombreuses usines électriques décida
 l'adjoint Clavel, un ferme défenseur des cours, quoique
 conférencier, comme professeur à la Faculté des lettres, à créer un cours d'électricité appliquée. Le succès
@@ -3913,7 +3913,7 @@ comme le club, ou de convertir, comme le sermon? De
 vulgariser les connaissances utiles aux arts et métiers,
 comme l'enseignement professionnel? Dans ces trois
 
-! alternatives, il est bien inutile de se donner l'air nover, on n'aboutira sûrement qu'au double emploi et
+! [p. 122] alternatives, il est bien inutile de se donner l'air nover, on n'aboutira sûrement qu'au double emploi et
 À à la superfétation.
 Mais au peuple, tel que nous l'ont fait l'enseignement
 obligatoire et les œuvres complémentaires de l'école,
@@ -3943,7 +3943,7 @@ un bon sectionnement, une bonne classification des
 connaissances humaines, et ce n'est pas une œuvre
 municipale: à peine un homme de génie par siècle
 
-est-il capable de ce grand œuvre. Il en est une qui a
+[p. 123] est-il capable de ce grand œuvre. Il en est une qui a
 la prétention justifiée, semble-t-il, de se conformer
 1° à l'ordre historique de l'évolution des sciences; 2° à
 l'ordre logique de leur enchaînement ou de leur subordination hiérarchique; 3° à l'ordre didactique de leur À
@@ -3969,7 +3969,7 @@ est accessible à un auditoire populaire, ce sera l'affaire
 de nos professeurs. Chacun d'eux devra mériter, toute
 proportion gardée, un peu de l'éloge qu'on a fait de
 
-Montesquieu: il abrégeait tout, parce qu'il voyait tout.
+[p. 124] Montesquieu: il abrégeait tout, parce qu'il voyait tout.
 Choisissez-les surtout très savants, afin qu'ils ne soient
 point tentés de faire parade de leur science. Je définis
 le professeur d'enseignement supérieur populaire un
@@ -3996,7 +3996,7 @@ par Comte. Ajoutons que nulle science n'est plus propre
 scientifique et le sentiment non moins important de la
 continuité et de l'efficacité de l'effort humain dans la
 
-conquête du vrai. Elle a en outre l'incontestable mérite
+[p. 125] conquête du vrai. Elle a en outre l'incontestable mérite
 d'avoir la première chassé de l'univers les interventions
 arbitraires, le caprice divin, le miracle. Le cours populaire d'astronomie n'a été ni le moins intéressant, ni
 le moins utile. L'astronomie, disait Socrate, a l'avantage de nous faire tout de suite « regarder en haut ».
@@ -4023,7 +4023,7 @@ vaste auditoire, moins préparé, cela va sans dire, que
 l'auditoire restreint qui fréquente les laboratoires. Les
 sujets traités sont eux-mêmes très généraux, mais très
 précis dans leur généralité même: une année, les transformations de la matière, l'année suivante, l'air et l'eau.
-Les menus faits soutiennent l'intérêt, les grandes généralisations élargissent la pensée: la physique et la
+Les menus faits soutiennent l'intérêt, les grandes [p. 126] généralisations élargissent la pensée: la physique et la
 chimie ainsi enseignées deviennent le plus fécond et
 le plus philosophique des enseignements.
 
@@ -4053,7 +4053,7 @@ N'est-ce pas aussi la meilleure préparation, linitiation nécessaire à l'ensei
 De ce cours, je ne dirai rien, et pour cause (j'en suis
 chargé), sinon qu'il faudrait, pour qu'il fat dénué d'intérêt et de large utilité, une ignorance du sujet, une
 
-absence de méthode ou une indigence de talent vraisemblablement introuvables. Qu'il me soit permis seulement de noter un trait significatif: mon cours de
+[p. 127] absence de méthode ou une indigence de talent vraisemblablement introuvables. Qu'il me soit permis seulement de noter un trait significatif: mon cours de
 sociologie avait l'an dernier pour sujet la Psychologie
 d'une Révolution (1848) et j'avais presque autant de
 collaborateurs que d'auditeurs. Chacun m'apportait les
@@ -4083,7 +4083,7 @@ autres de quatre ou cinq mois. Ainsi l'histoire de l'art
 et l'histoire des religions sont respectivement traitées
 en demi-cours. Cette remarque est d'ordre pratique,
 
-car ces enseignements eussent aisément donné lieu à
+[p. 128] car ces enseignements eussent aisément donné lieu à
 des cours entiers. Celle qui suit est d'ordre théorique
 et a plus de portée que l'exigence d'une ingénieuse
 combinaison: à mesure qu'on s'élève dans la hiérarchie des sciences, il fallait, pour que le caractère popu-:
@@ -4112,7 +4112,7 @@ symbole des aspirations d'un peuple ou d'un siècle.
 Rien de plus expressif que ce signe, de plus éloquent
 que ce témoin; partant, rien de plus intéressant que
 
-l'analyse historique et esthétique d'un temple grec,
+[p. 129] l'analyse historique et esthétique d'un temple grec,
 d'une cathédrale gothique, d'un siècle d'art à Venise,
 quand elle est présentée avec la science impeccable
 d'un spécialiste et le goût parfait d'un artiste.

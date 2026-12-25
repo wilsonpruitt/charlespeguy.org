@@ -321,7 +321,7 @@ vous attendons; mettez-vous au fauteuil, nous avons
 des demandes à vous soumettre. » Le général, après
 quelques pourparlers, somme les étudiants de sortir
 
-trente par trente pour qu'on prenne leurs noms; cet
+[p. 14] trente par trente pour qu'on prenne leurs noms; cet
 ordre est exécuté sans résistance.
 Le lendemain, les trois cent quatre-vingt-douze étudiants dont on avait ainsi constaté la présence étaient
 déférés à une commission mixte, convoquée spécialement, par le ministre de l'instruction publique (x).
@@ -349,7 +349,7 @@ du pouvoir disciplinaire; des représentants des ministères
 se réunir pour examiner l'affaire et que la permission leur avait été
 refusée,
 
-Dès sa promulgation, les ministres de la guerre et de
+[p. 15] Dès sa promulgation, les ministres de la guerre et de
 la justice firent, chacun en ce qui le concernait, les
 réserves les plus expresses sur la légalité de ce règlement.
 Quant à la nécessité de cette juridiction d'exception,
@@ -376,7 +376,7 @@ plus sage comme la plus juste était une large indulgence.
 
 Mais les mesures étaient déjà prises indépendamment de ce rapport; l''oukase du 29 juillet avait été promulgué.
 
-Il, — LA RÉPRESSION
+[p. 16] Il, — LA RÉPRESSION
 
 Cet oukase n'avait pas encore été appliqué; on le
 considérait généralement en Russie comme devant rester à l'état d'épouvantail. Le Ministre de l'Instruction
@@ -406,7 +406,7 @@ partagées: pour l'incorporation, le curateur du district scolaire, le
 recteur, deux doyens, et le général Novitzky; contre, deux doyens,
 le procureur militaire et le procureur civil.
 
-1.4 Le ministre confirma le jugement pour les 2 étudiants de la première catégorie et les 5 étudiants de la
+1.4 [p. 17] Le ministre confirma le jugement pour les 2 étudiants de la première catégorie et les 5 étudiants de la
 deuxième; de plus, pour 176 étudiants de la troisième;
 les 209 autres eurent leur peine commuée.
 
@@ -439,7 +439,7 @@ une série de nouvelles fragmentaires, dans les journaux, déjà suffi- » sante
 communication de lettres privées, tout à fait dignes de confiance,
 qui éclairent ces nouvelles.
 
-fermées officiellement, ou bien les amphithéâtres sont
+[p. 18] fermées officiellement, ou bien les amphithéâtres sont
 vides à l'heure des cours.
 Les manifestations paraissent dans les rues.
 En beaucoup de villes, les ouvriers se joignent aux
@@ -469,7 +469,7 @@ répondre à l'appel de la justice. Mais la France vaut
 
 ses te ANA ENES
 
-mieux que ce que sa presse et son gouvernement voudraient faire croire.,
+[p. 19] mieux que ce que sa presse et son gouvernement voudraient faire croire.,
 L'Université française, du moins, a prouvé qu'elle a
 une conscience.
 
@@ -501,7 +501,7 @@ ont subi loyalement la poussée de leur conscience.
 Marc Sangnier, du Sillon, à signé l'affiche commune
 côté de Ludovic Marchand, des Socialistes Révolutionnaires internationalistes. L'officielle et timorée
 
-ciation générale des étudiants avait, elle, courageusement, pour une fois, décidé en Comité de prendre part
+[p. 20] ciation générale des étudiants avait, elle, courageusement, pour une fois, décidé en Comité de prendre part
 au meeting; ce n'est que devant le refus des groupes
 
 extrêmes qu'elle a renoncé à paraître en nom; le président et plusieurs membres de son comité ont signé.
@@ -534,7 +534,7 @@ pas le reconnaître; il nie la pensée libre, parce qu'il la
 redoute. Pierre Karpovitch a tué d'un coup de revolver
 le ministre de l'instruction publique, ce Bogoliepov qui
 avait fait prendre en 1899 l'oukase qu'il a faitappliqueren
-janvier 1901. Le gouvernement russe fait dire que ce n'est
+[p. 21] janvier 1901. Le gouvernement russe fait dire que ce n'est
 pas un crime politique. Karpovitch, qui est un « petit
 bourgeois » etnullement un étudiant, sera déféré à la justice de droit commun pour meurtre. Affaire sans relation,
 comme vous voyez, avec la crise universitaire. En réalité
@@ -553,7 +553,7 @@ Nous lisons dans la Petite République datée du
 dimanche 24 mars le texte annoncé par Lapicque de la
 grande protestation russe. Nous reproduisons ce texte
 dixième cahier de la deuxième série
-Nous soussignés, hommes de lettres russes, privés
+[p. 22] Nous soussignés, hommes de lettres russes, privés
 de la possibilité d'exprimer librement nos idéessur
 les besoins de notre pauvre patrie, empêchés par la
 censure de parler de ce qui se passe sous nos yeux,
@@ -580,7 +580,7 @@ merci, à coups de poing ou de sabre. Ceux du
 public, même des officiers en uniforme, qui imploraient la cessation du carnage, étaient brutalisés ou
 même arrêtés.
 
-Tels sont les faits dont plusieurs d'entre nous ont
+[p. 23] Tels sont les faits dont plusieurs d'entre nous ont
 été les témoins oculaires. Des atrocités analogues
 ont été commises récemment dans d'autres villes de
 la Russie.
@@ -605,7 +605,7 @@ témoins.
 
 Marie WATSON, PIERRE WEINBERG, exprofesseur à l'Université de Pétersbourg;
 
-dixième cahier de la deuxième série
+[p. 24] dixième cahier de la deuxième série
 l'Université de Pétersbourg; Gorky (ALExXIS
 directeur de la revue la Vie;
 à l'Université de Pétersbourg; VLaprmim
@@ -622,13 +622,13 @@ de Milukov, la nouvelle protestation russe, le compte
 
 rendu des réunions tenues au quartier.
 
-Vient de paraître à la librairie Armand Colin
+[p. 25] Vient de paraître à la librairie Armand Colin
 Origines et Développement
 
 Professeur à la Faculté des lettres de l'Université de Paris
 Ce livre est le premier en date qui mérite le nom
 d'histoire de la Révolution française. Extrait de l'avertissement
-Dans cette histoire politique de la Révolution française, je me propose de montrer comment les principes
+[p. 26] Dans cette histoire politique de la Révolution française, je me propose de montrer comment les principes
 de la Déclaration des droiïts furent, de 1789 à 1804, mis
 en œuvre dans les institutions, ou interprétés dans les
 discours, dans la presse, dans les actes des partis, dans
@@ -654,7 +654,7 @@ confié à un empereur. Mais la démocratie fut supprimée
 en 1795, par la constitution de l'an III, ou du moins
 altérée profondément par une combinaison du suffrage
 
-universel et du suffrage censitaire. On demanda d'abord
+[p. 27] universel et du suffrage censitaire. On demanda d'abord
 à tout le peuple d'abdiquer ses droits en faveur d'une
 classe, la classe bourgeoise, et ce régime bourgeois,
 c'est la période du Directoire. Puis on demanda à tout
@@ -684,7 +684,7 @@ leurs querelles, les grands courants d'opinion, les révo-
 - la lutte de l'esprit nouveau contre l'esprit du passé, des
 —. forces nouvelles contre les forces de l'ancien régime, de
 
-l'esprit laïque contre l'esprit clérical, du principe rationnel de libre examen contre le principe catholique
+[p. 28] l'esprit laïque contre l'esprit clérical, du principe rationnel de libre examen contre le principe catholique
 d'autorité, voilà surtout en quoi consista la vie politique
 de la France.
 D'autres faits eurent une influence, mais moins
@@ -715,7 +715,7 @@ qu'à exposer, à mesure qu'elles se rencontrent, les
 manifestations des idées démocratiques et républicaines, en les plaçant dans le cadre de la monarchie
 constitutionnelle et du régime bourgeois. Pour les trois
 
-autres périodes, république démocratique, république
+[p. 29] autres périodes, république démocratique, république
 
 bourgeoise, république plébiscitaire, il eût été difficile
 d'exposer à la fois, dans la même suite chronologique,
@@ -746,7 +746,7 @@ approfondir que quelques parties et n'aboutirait, dans
 ! lensemble, qu'à une esquisse superficielle, tracée de
 seconde ou de troisième main. Pour l'histoire politique,
 
-si on la réduit aux faits que j'ai choisis, il est possible
+[p. 30] si on la réduit aux faits que j'ai choisis, il est possible
 à un homme, en une vingtaine d'années, de lire les lois
 de la Révolution, les journaux influents, les correspondances, les délibérations, les discours, les procèsverbaux d'élection, la biographie des personnages qui
 ont joué un rôle. Or, voilà un peu plus de vingt ans que
@@ -770,7 +770,7 @@ Franco à domicile en province ou à l'étranger
 Seul ou dans une commande inférieure
 par exception, au lieu de 12 francs 10 francs
 Dans une commande égale ou supérieure
-Vient de paraître dans les éditions de la revue
+[p. 31] Vient de paraître dans les éditions de la revue
 Pris dans nos bureaux ou franco
 Franco à domicile en province ou à l'étranger
 Seul ou dans une commande inférieure
@@ -786,7 +786,7 @@ la Libre Parole. la chute de Mercier.
 be. la capitulation de Mercier.
 
 dixième cahier de la deuxième série de
-Une bibliothèque monumentaire de l'affaire Dreyfus
+[p. 32] Une bibliothèque monumentaire de l'affaire Dreyfus
 est ainsi constituée:
 Le Procès Zola devant la Cour d'assises de la Seine et
 la Cour de cassation (7 février-23 février; 31 marsavril 1898). Compte rendu sténographique extenso
@@ -827,7 +827,7 @@ ce livre. Ils y verront, sur une expérience déterminée,
 en quoi consiste l'unité formelle que l'on voulait nous
 faire.
 
-NOS ANNONCES
+[p. 35] NOS ANNONCES
 
 Plusieurs désabonnés dédaignaient nos annonces,
 Nous annonçons les institutions où un honnête homme
@@ -852,7 +852,7 @@ empressement à la librairie Georges Bellais au temps
 où j'en avais l'administration.
 
 dixième cahier de la deuxième série
-L'action des Journaux pour tous est moléculaire, en
+[p. 36] L'action des Journaux pour tous est moléculaire, en
 
 ce sens qu'elle attaque un par un les citoyens qu'on lui,
 
@@ -883,7 +883,7 @@ un traitement que l'on peut recommander contre la frivolité habituelle, contre 
 
 Nous reproduisons d'abord l'affiche récemment composée pour cette institution
 
-VOUS SAVEZ TOUS que la Croix estdistribuée gratuitement tous les dimanches dans tous les villages
+[p. 37] VOUS SAVEZ TOUS que la Croix estdistribuée gratuitement tous les dimanches dans tous les villages
 Que Le Petit Journal est le seul journal de Paris qui
 soit mis en vente régulièrement dans toutes les communes de France
 Que ces deux feuilles se valent et que la lecture en
@@ -911,7 +911,7 @@ vous fournira l'adresse d'un correspondant.
 (1) Si des camarades de bonne volonté se voyaient forcés de renoncer à cette
 légère dépense, qu'ils nous demandent des bandes toutes timbrées: nous les leur
 
-M. Émile Boivin, l'infatigable secrétaire des Journaux
+M. [p. 38] Émile Boivin, l'infatigable secrétaire des Journaux
 pour tous, a bien voulu rédiger pour nous la notice que
 l'on va lire: SAENDES
 L'œuvre des Journaux pour tous est une œuvre dreyfu- »
@@ -940,7 +940,7 @@ A Paris et dans quelques villes de province, elle a
 recruté jusqu'ici 2.300 adhérents. Ces adhérents n'ont
 pas donné leur collaboration par complaisance ou par
 
-enthousiasme momentané: ce sont des adhérents con__ vaincus et, sauf quelques rares exceptions, opiniâtres
+[p. 39] enthousiasme momentané: ce sont des adhérents con__ vaincus et, sauf quelques rares exceptions, opiniâtres
 chaque jour ils font œuvre efficace de collaboration en
 écrivant une ou plusieurs bandes pour leur journal, en
 allant, au besoin, au bureau de poste; quelques-uns,
@@ -972,7 +972,7 @@ autre chose à vous le moment,
 
 Émile Boivin »
 
-parmi ces demandeurs des avares qui ne sollicitent
+[p. 40] parmi ces demandeurs des avares qui ne sollicitent
 l'envoi que parce qu'il sera gratuit, l'œuvre ne peutni
 ne veut le savoir: mieux vaut donner en vain que de
 refuser à tort. Nous sommes assurés d'ailleurs que les
@@ -1001,7 +1001,7 @@ jamais connus.
 Aux bureaux de l'Œuvre même on reçoit chaque jour
 un courrier intéressant, plein d'une sympathie sincère,
 
-venue de tous les coins du pays. Nos correspondants
+[p. 41] venue de tous les coins du pays. Nos correspondants
 savent qu'ils parlent à des amis et nous content soigneusement tout ce qu'ils trouvent intéressant. Un
 cultivateur nous écrit du dernier orage, des gelées qu'il
 redoute; un instituteur nous écrit de la lutte qu'il
@@ -1032,7 +1032,7 @@ Déclaration des Droits de l'Homme,....
 Environ 20.000 brochures de Bouglé, Duclaux, Reinach,
 Havet, André Léo, Yves Guyot, Le Pic, Baggio, Fournière,
 
-Elle a pris des abonnements de propagande au
+[p. 42] Elle a pris des abonnements de propagande au
 Radical, à l'Aurore, à la Petite République, au Petit
 Bleu, au Paysan de France, au Réveil des Vosges,
 grâce à des collaborateurs qui préféraient la dépense
@@ -1058,7 +1058,7 @@ d'action de chacune des deux œuvres à l'égard de
 l'autre, et leur complète solidarité. À
 Nous reproduisons d'après les journaux le programme
 de la Propagande socialiste.
-ENVOI DE BROCHURES
+[p. 43] ENVOI DE BROCHURES
 Il importe de faire connaître les principes et la doctrine
 du socialisme, au moment où la lutte économique devient de
 plus en plus äâpre, et où le socialisme grandissant, s'il ne
@@ -1096,7 +1096,7 @@ des Halles.
 
 dans toutes les villes de province.
 
-Au dernier moment l'ami qui nous a communiqué les
+[p. 44] Au dernier moment l'ami qui nous a communiqué les
 renseignements suivants nous fait parvenir cette notice.
 pense avec raison que l'on ne connaît bien une œuvre "4
 que si l'on connaît l'histoire des initiateurs.
@@ -1133,7 +1133,7 @@ le combattit, ses chefs le méconnurent, ses amis le raiïllèrent. Il ne se lai
 de fabrique trop fine qui ont besoin de l'amitié de ce quiles
 entoure. Il mourut de chagrin le »5 octobre 1900, âgé de
 trente et un ans.
-Un ami nous avait communiqué cette annonce
+[p. 45] Un ami nous avait communiqué cette annonce
 
 rue de Lille
 Autorisée par Arrêtés du Préfet de Police en date des 19 février 1896 et 11 mars 1898
@@ -1165,7 +1165,7 @@ Les Visiteurs voient à domicile les familles qui sont
 adoptées après enquête, ils apportent à chacune d'elles
 l'appui moral ou matériel reconnu le plus efficace, sans
 se cantonner dans un mode unique d'assistance: pladixième cahier de la deuxième série
-cement, avances d'argent, dons de vêtements, recommandations aux œuvres spéciales et aux diverses administrations, etc. Taie
+[p. 46] cement, avances d'argent, dons de vêtements, recommandations aux œuvres spéciales et aux diverses administrations, etc. Taie
 
 Le secours pécuniaire est donné en principe sous la
 forme d'un prêt gratuit, aussi élevé que possible,
@@ -1212,7 +1212,7 @@ ARTICLE 5. — Les Visiteurs se répartissent en Groupes
 locaux et autonomes, dont le champ d'action tend à se
 limiter au territoire d'un quartier.
 Chaque Groupe tient des séances périodiques pour S'entretenir des besoins des familles admises, prendre les décidixième cahier de la deuxième série 74 te
-sions et voter les dépenses nécessaires. Il élit son bureau
+[p. 48] sions et voter les dépenses nécessaires. Il élit son bureau
 et arrête son règlement.:
 Anrice 6. — Chaque groupe désigne des membres char:
 gés spécialement des enquêtes. Ces enquêteurs, conjoin
@@ -1249,7 +1249,7 @@ TITRE
 Ressources de la Société
 1° Les cotisations annuelles ou mensuelles des Visiteurs
 
-3° Les subventions, dons et affectations spéciales
+3° [p. 49] Les subventions, dons et affectations spéciales
 4° Le produit des ressources créées à titre exceptionnel
 (loteries, quêtes, etc.)
 
@@ -1286,7 +1286,7 @@ ARTICLE 17. — Le Président fera connaître à l'autorité compétente tous le
 du bureau et chaque année il lui adressera un compte rendu
 sur la situation morale et financière de la Société.
 
-dixième cahier de la deuxième série -
+dixième cahier de la deuxième série [p. 50] -
 Anricie 18. — Nul ne peut assister aux réunions s'il n'a
 été reçu membre actif dans la forme prévue par les statuts.
 ARTICLE 19. — La Société devra se pourvoir d'une autorisation spéciale pour chaque fête organisée par ses soins, à
@@ -1305,7 +1305,7 @@ Un visiteur a bien voulu rédiger pour nous la notice
 que l'on va lire. Il nous a promis pour plus tard de Si
 nouveaux renseignements et un bref historique.
 
-Sous la présidence de M. Louis Havet, professeur au
+[p. 51] Sous la présidence de M. Louis Havet, professeur au
 Collège de France, la société des visiteurs a tenu le
 dimanche 10 février son assemblée générale.
 La société des visiteurs « a pour but de venir en aide
@@ -1328,7 +1328,7 @@ malheureux perdent toute initiative, toute capacité
 d'efforts, se résignent aux salaires de famine, aux
 aumônes des œuvres cléricales, à la déchéance définitive. Elle veut conserver à l'homme sa: dignité d'homme
 
-et avant qu'il ne soit tombé elle l'aide comme un ami
+[p. 52] et avant qu'il ne soit tombé elle l'aide comme un ami
 aide son ami. Ne.
 Mais, dira-t-on: pourquoi ajouter une œuvre nouvelle
 à tant d'œuvres de charité, impuissantes à résoudre la
@@ -1358,7 +1358,7 @@ malheureux. Mais ils s'y donnèrent beaucoup de peine,
 car ils avaient rarement dans leurs relations la relation y
 utile. Alors ils se syndiquèrent, et quand ils eurent mis
 leurs relations en commun ils réussirent quelquefois
-et quand au lieu de dix ils furent cent, ils furent deux
+[p. 53] et quand au lieu de dix ils furent cent, ils furent deux
 cents, ils réussirent presque toujours. Leur tâche est
 donc analogue à celle des syndicats et des coopératives. Ils s'efforcent de tirer, grâce à l'association, le
 meilleur parti possible de la société actuelle.
@@ -1384,7 +1384,7 @@ des œuvres de prière en commun. Dans ces dernières,
 hélas! vont beaucoup de généreux qui, dès l'enfance,
 ont besoin de partager leur pain ou leur cœur avec les
 misérables. Combien de jeunes gens, presque incroyants,
-navons-nous pas vu entrer dans des œuvres confessionnelles parce que les républicains n'avaient pas organiser des foyers d'amour, et qui, resserrés peu à peu”
+navons-nous pas vu entrer dans des œuvres confessionnelles parce que les républicains n'avaient pas [p. 54] organiser des foyers d'amour, et qui, resserrés peu à peu”
 ï dans de discrets réseaux, rentraient doucement dans #4
 le giron des Églises; certes, la Société des Visiteurs
 peut se vanter d'avoir conservé à la République bien
@@ -1411,7 +1411,7 @@ d'aider vos amis malheureux; envoyez-nous surtout
 ceux de vos amis que vous n'aurez convaincre par fe:
 vos plus habiles arguments: Nous en ferons des …
 
-Paraissant le premier et le 15 de chaque mois
+[p. 55] Paraissant le premier et le 15 de chaque mois
 BELGIQUE: Bruxelles, 14, rue du Béguinage
 Le Mouvement Socialiste paraît deux fois par mois,
 en une forte livraison de 64 pages. Il est avant tout une
@@ -1446,7 +1446,7 @@ DIRECTION - ADMINISTRATION
 
 Secrétaire de la Direction: Émile
 Société nouvelle de Librairie et d'Édition De
-Secrétaire de rédaction: Jean LONGUET
+[p. 57] Secrétaire de rédaction: Jean LONGUET
 
 depuis sa Fondation
 
@@ -1465,7 +1465,7 @@ Monod (Paris). — Anatole de Monzie (Paris). — A. Morizet
 — Louis Révelin (Paris). — Albert Richard (Paris). — Jules
 
 dixième cahier de la deuxième série
-bart (Paris).— Georges Sorel (Boulogne-sur-Seine). — Sopgue
+[p. 58] bart (Paris).— Georges Sorel (Boulogne-sur-Seine). — Sopgue
 (Paris). — André Spire (Paris). — Ernest Tharaud (Paris).
 BELGIQUE. — A. Anseele (Gand). — Louis Bertrand
 (Bruxelles). — Louis de Brouckère (Bruxelles). — Auguste
@@ -1476,7 +1476,7 @@ Max Quark (Francfort-sur-le-Mein). — Paul Singer (Berlin).
 ITALIE. — L. Bissolati (Rome). — Ettore Ciccotti (Milan).
 (Rome).
 SERBIE. — Popovitch.
-- PRINCIPAUX ARTICLES
+[p. 59] - PRINCIPAUX ARTICLES
 à PUBLIÉS PAR
 Articles de théorie ou de tactique
 ADLER: Théorie et tactique d'après Bernstein. — BELFORT
@@ -1512,7 +1512,7 @@ BorGB3ERG. — Le parti socialiste danois.
 
 dixième cahier de la deuxième série
 
-A. BrAux: Le prétendu « Caporalisme » des socialistes
+A. [p. 60] BrAux: Le prétendu « Caporalisme » des socialistes
 allemands. — PAuz FAucoxxer: Les débats sur la tactique
 au congrès de Hanovre. pe:
 
@@ -1552,7 +1552,7 @@ Jean Deck: La situation en Finlande. — Issayey « Les
 finances russes. — PABLo IGzesras: Les élections législatives
 en Espagne. — Marcez Mauss: La guerre du Transvaal.
 
-— FRANCIS DE PRESSENSÉ : L'Angleterre et le Transvaal. -
+[p. 61] — FRANCIS DE PRESSENSÉ : L'Angleterre et le Transvaal. -
 
 Supexum: La justice de classe en Allemagne. — PoPoviTcx
 Situation économique de la Serbie. — Rivière: Les Trusts
@@ -1588,7 +1588,7 @@ des travailleurs du livre. — H. Haxrior: Les employés de
 magasin au Havre. — Le mouvement ouvrier au Havre. —
 HixrerpiNG: La grève générale des mineurs autrichiens.
 dixième cahier de la deuxième série
-Laporte: Les travailleurs de la voie ferrée. — Deux
+[p. 62] Laporte: Les travailleurs de la voie ferrée. — Deux
 congrès des travailleurs de chemin de fer. — JEAN LoNGuer
 Le congrès international des mineurs. — Norrt: Organisation des ouvriers et employés de chemins de fer en Italie.
 — A. Ocrors: Les Dockers belges. — Le premier congrès
@@ -1616,7 +1616,7 @@ des villes sur les campagnes: le Limbourg et Anvers, la
 province de Liège. — Les villes tentaculaires. — Le recensement agricole en Belgique. — VLmGEn: La question
 agraire en Hollande.
 
-Socialisme municipal
+[p. 63] Socialisme municipal
 
 CraBrouIzLAUD: L'œuvre de la municipalité socialiste de
 Roubaix. — Maurice CHARNAY: L'action socialiste au conseil municipal de Paris. — Le gaz à Paris. — GHESQUIÈRE
@@ -1642,7 +1642,7 @@ Corot et les impressionnistes. — J. Dazou: L'art à l'Exposition. — ANATOLE 
 Feromwanp HéroLp: Henry Becque. — Le fruit d'immortalité (nouvelle). — JEAN Jaurès: L'art et le socialisme. —
 
 dixième cahier de la deuxième série
-Manrivs-Ary LeBLoxp: Résurrection, de Tolstoi. — La charpente, de J.-H. Rosny. — Maurice MAGRE: L'adieu du wer- À
+[p. 64] Manrivs-Ary LeBLoxp: Résurrection, de Tolstoi. — La charpente, de J.-H. Rosny. — Maurice MAGRE: L'adieu du wer- À
 rier (vers). — Le mineur (vers). — Octave MIRBEA&: Scrupule (nouvelle). — Wiczram Morris: Une lecon de roi
 (nouvelle). — CHaRLes PÉGux: Les récentes œuvres de Zola.
 GxAUD: De la constitution d'un théâtre populaire. — Hymne
@@ -1663,7 +1663,7 @@ nous avons déclaré dès le commencement: que nous.
 n'avons pas institué nos cahiers pour donner sur le.
 mouvement socialiste les nouvelles simultanées complètes et les renseignements rigoureusement contemporains. Pour se tenir au courant du mouvement sotialiste à mesure qu'il se meut, on doit s'abonner au
 
-Paraît le 10 de chaque mois
+[p. 65] Paraît le 10 de chaque mois
 d'Art dramatique
 Directeur : Eugène Morel.
 Éditeur: Société d'éditions artistiques et littéraires,
@@ -1703,7 +1703,7 @@ instamment d'y faire abonner les bibliothèques. La
 Revue d'Art dramatique a beaucoup à faire. Le retentissement d'une pauvreté misérable comme l'Aiglon fait
 voir que le public des représentations théâtrales est au
 moins aussi abruti que les autres publics bourgeois.
-Un camarade nous communique cette annonce
+[p. 67] Un camarade nous communique cette annonce
 Libraires de l'Institut Pasieur de Paris, de l'Institut Pasteur de Lille,
 de l'École Normale supérieure, du Ministère du Commerce,
 du Laboratoire d'Évolution des Êtres organisés, des Laboratoires de Botanique
@@ -1730,7 +1730,7 @@ du public des services de librairie bien organisés, et
 qui fonctionnent avec toute la précision, la rapidité et
 le bon marché désirables.
 - Elle est mesure d'exécuter aux meilleures condidixième cahier de la deuxième série
-tions tous les ordres relatifs aux publications françaises,.
+[p. 68] tions tous les ordres relatifs aux publications françaises,.
 aussi bien littéraires et courantes que scientifiques et “4
 techniques. Elle fournit les livres français avecles remises usuelles sur le marché parisien, sans frais supplémentaires de commission, le port seul étant à la
 charge du destinataire, sauf pour les commandes supérieures à 30 francs, qui sont expédiées franco à Paris
@@ -1771,7 +1771,7 @@ et je me permets de recommander que l'on suive assidû-
 - ment les cours de l'école socialiste instituée récemment
 par les actionnaires de la Société nouvelle.
 
-installée à l'Union Moufjetard, université pop du.
+[p. 70] installée à l'Union Moufjetard, université pop du.
 
 connET, agrégé de l'Université; LucIEN HERR, agrégé
 de l'Université; HuBerr LAGARDELLE, directeur dus
@@ -1796,7 +1796,7 @@ La Législation sociale.
 Le Le programme sera, d'année en année, A bte
 complété.
 
-Le Lundi à 9 heures du soir
+[p. 71] Le Lundi à 9 heures du soir
 COOPÉRATIVES » 111 février Histoire du mouvement coopératif.
 . » 925 février I. Nature des diverses institutions coopératives. -
 3 4 mars II. Le fonctionnement des coopératives de

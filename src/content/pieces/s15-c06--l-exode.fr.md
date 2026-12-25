@@ -5,7 +5,7 @@ lang: fr
 title: "L'Exode"
 author: georges-delahache
 isAvertissement: false
-wordCount: 56433
+wordCount: 52470
 ocrSource: "Existing charlespeguy.com vision OCR (raw/s15-c06-ocr.txt); ingested 2026-05-25"
 ---
 Alsace-Lorraine: La Carte au liséré vert.— 4»édition.
@@ -27,7 +27,7 @@ de la Revue Alsacienne Illustrée). — Librairies Dorbon-AIné
 TOM droits 4« trtdiHO de tept\MocUoo
 «l'adaptation rtaents pour toa* paya.
 
-« Les sujets français, originaires des territoires cédés,
+[p. 19] « Les sujets français, originaires des territoires cédés,
 domiciliés actuellement sur ce territoire, qui entendront
 conserver la nationalité française, jouiront, jusqu'au
 i*'octobre 1872, et moyennant nne déclaration préalable
@@ -47,7 +47,7 @@ sur les diverses catégories de personnes, comment se
 (1) Carte au liséré vert.
 
 l'exode
-posait pour chacune d'elles l'angoissante question:
+[p. 20] posait pour chacune d'elles l'angoissante question:
 partir ou rester? Mais si la préoccupation de l'avenir—
 pour la plupart, s'en aller, c'était leur vie à refaire —
 pouvait provoquer des résolutions différentes selon les
@@ -74,7 +74,7 @@ des parents moins proches, ou, simplement, la France,
 les Français... Les Alsaciens et les Lorrains se sont
 répandus par toute la France, lui apportant, de la
 
-même foi que leurs pères s'enrôlaient aux autels de la
+[p. 21] même foi que leurs pères s'enrôlaient aux autels de la
 Patrie, une énergique volonté de la servir. Des noms
 de là-bas reconnus soudain loin du pays, retrouvés, au.
 nord, au sud, à l'ouest, à travers tout ce qui reste du
@@ -106,7 +106,7 @@ France, qui pousse une petite voiture des « quatre-
 (1) Fête du village dans le Haut-Rhin.
 
 l'exode
-saisons » et qui m'a dit en pleurant: « 1 mon beau
+[p. 22] saisons » et qui m'a dit en pleurant: « 1 mon beau
 paysl... » tout cela, c'est l'Exode...
 On a souvent disenté, en Alsace, cette question de
 l'émigration: où était le devoir envers la grande comme
@@ -133,7 +133,7 @@ même ceux-là conviennent qu'il fallait que ce geste fût
 fait. était l'Indispensable complément de la protestation politique. Sans lui, les paroles prononcées par les
 représentants de l'Alsace n'auraient pas devant l'histoire la même autorité. Faire déclarer, à Bordeaux,
 
-« nul et non avenu un pacte qui dispose de nous sans
+[p. 23] « nul et non avenu un pacte qui dispose de nous sans
 notre consentement à Berlin, « que l'Allemagne a
 excédé son droit de nation civilisée en contraignant la
 France vaincue au sacrifice d'un million et demi de ses
@@ -161,7 +161,7 @@ que i'Alsace-Lorraine allait devenir un pays allemand
 France » (i), ce n'était qu'un argument de consolation
 
 l'exode
-qu'elle offrait à ses lecteurs, avec plus d'ingéniosité
+[p. 24] qu'elle offrait à ses lecteurs, avec plus d'ingéniosité
 sans doute que de sincérité. L'Europe était trop émue
 par les scènes dramatiques de l'émigration (i) pour que
 l'Allemagne y fût elle-même indifférente et n'éprouvât
@@ -188,7 +188,7 @@ de voir et d'agir des autorités. Ce n'est pas seulement
 
 (a) Sinon tout de suite, du moins quelques années après la guerre.
 
-au point de vue politique que le traité de Francfort
+[p. 25] au point de vue politique que le traité de Francfort
 séparait l'Alsace et la Lorraine de la France: la frontière nouvelle était, en même temps, une barrière
 douanière (i). Des Alsaciens,des Lorrain» s'en allaient,
 refoulés vers leur marché traditionnel, laissant derrière
@@ -216,7 +216,7 @@ Dévotion tendre à notre petite patrie, sensibilité toujours en éveil quand i
 (i) Voir plus loin, pages 30, or, et Annexe IV.
 
 l'exode
-moindre choc, sans doute; mais encore —puisse le mot
+[p. 26] moindre choc, sans doute; mais encore —puisse le mot
 ne point paraître prétentieux — ambition d'historien,
 volonté de saisir et de fixer, tandis qu'il en est temps
 encore, quelques-uns des aspects de grand mouvement de peuple, conséquence du désastre national.
@@ -247,7 +247,7 @@ Sarre-Union, Dollfus-Mleg de Mulhouse, Blin de Blschwiller ou Goldenberg de Save
 la guerre, les gardes montées ensemble à la Porte
 Pierres, l'escarmouche de Chalempé ou tes sorties
 
-de Belfort, encore des émotions éprouvées en commun
+[p. 27] de Belfort, encore des émotions éprouvées en commun
 et qu'on revit d'un même coeur; puis, la fin, après la
 brutalité de la guerre, la brutalité de la paix, quelles
 furent les répercussions du traité de Francfort sur les
@@ -276,7 +276,7 @@ même remerciement, pour la sympathie de leur accueil,
 pour les concours qu'ils m'ont offerts, pour les encouragements qu'ils m'ont prodigués. Ils m'ont assuré dans
 
 l'exode
-la confiance que mon effort n'était pas vain et, plus
+[p. 28] la confiance que mon effort n'était pas vain et, plus
 d'une fois, réconforté dans l'âpre poursuite de ma
 tâche. Mais ils sont trop nombreux pour que je puisse
 les nommer tous; et, pour quelques-uns, être cités ne
@@ -299,7 +299,7 @@ s'intéresser dés te début à travail et en accueillir les principaux
 chapitres dans la Reçue de Paris, avec une sympathie dont le
 souvenir m'est très précieux. Qu'il veuille bien trouver Ici l'hommage respectueux de ma vive et sincère reconnaissance.
 
-La guerre était à peine terminée qu'une petite ville
+[p. 31] La guerre était à peine terminée qu'une petite ville
 du Bas-Rhin, en pleine prospérité, vit partir près de la
 moitié de sa population, presque toute une industrie,
 qui s'en forent jusqu'en Normandie chercher les moyens
@@ -319,7 +319,7 @@ bientôt, Phalsbourg, oeuvre du comte palatin Jean-
 George de Veldençe, refuge largement ouvert aux prç.
 
 l'exode
-testants persécutés de France et des Pays-Bas, indus*
+[p. 32] testants persécutés de France et des Pays-Bas, indus*
 triels laborieux, commerçants actifs, qui vinrent en
 grand nombre s'y établir. Voici qu'en Jean-George
 vend sa ville an duc Charles de Lorraine, par une
@@ -348,7 +348,7 @@ apparurent comme d'autres sources de richesse, —
 mais accessoires: dans l'industrie drapière apportée
 par les premières colonnes de réfugiés, « il y avait
 
-dit un jour le Luroth, on bon administrateur de
+[p. 33] dit un jour le Luroth, on bon administrateur de
 Bischwiller, « il y avait un levain qui devait, tôt on
 tard, faire lever tonte la pâte ». Lorsqu'on 1811 l'adroirable préfet que fnt Lezay-Maraésia se fit rendre
 compte de la situation industrielle de Bischwiller, la
@@ -375,7 +375,7 @@ Il avait été étudiant Strasbourg. — La cérémonie d'inauguration
 eut lieu le 10 octobre Depuis plusieurs années, M. de Quatrefages passait Bischwiller la période des vacances.
 
 l'exode
-siaste éloge à la cérémonie d'inauguration du Progymnase. Les ouvriers affinèrent, attirés par l'appât de
+[p. 34] siaste éloge à la cérémonie d'inauguration du Progymnase. Les ouvriers affinèrent, attirés par l'appât de
 gros salaires facilement gagnés; on construisit, en
 un nouveau quartier: trois rues prolongeant des mes
 anciennes et six rues nouvelles, d'uno largeur uniforme, sur un plan d'alignement régulier, bordées de
@@ -398,7 +398,7 @@ l'Alsace démocratique, les Bischwillérols se vantaient
 particulièrement de n'avoir pas, en 1793, arboré le
 34-
 
-drapeau blanc l'approche des Autrichiens, d'avoir
+[p. 35] drapeau blanc l'approche des Autrichiens, d'avoir
 fait des réceptions triomphales à Benjamin Constant
 sous la Restauration (i), d'avoir naguère encore accumulé des non contre l'Empire (2), et leur cité républicaine, au moment précis où la patrie devenait République, serait hors de la patrlo pressentaient-ils
 pas confusément combien le régime à la prussienne
@@ -431,7 +431,7 @@ des Annexes l'Index des ouvrages consultés.
 (9) Au plébiscite de 1850,1455 non, oui.
 
 l'exode
-soutanes de curés, ou pour les petites vestes de paysans
+[p. 36] soutanes de curés, ou pour les petites vestes de paysans
 bretons; ils n'avalent pas clientèle allemande:
 vêtements fins? l'Allemagne était encore trop pauvre;
 soutanes? l'Allemagne était protestante. Or, s'ils
@@ -462,7 +462,7 @@ de sa personne... Raisons et raisonnements qui
 
 (1) Voir pages a5,91, et Annexe IV.
 
-soutenaient l'élai» premier, mais n'ôtalent rien à sa
+[p. 37] soutenaient l'élai» premier, mais n'ôtalent rien à sa
 beauté. On voulait, et on pouvait partir; on s'y décida,
 sans hésitation, non sans angoisse. Malgré tout, l'avenir
 était incertain. Ne serait-il pas plus hasardeux de
@@ -486,7 +486,7 @@ Reims, à Tourcoing. La plupart, les plus Importants, à
 L'antiquité d'Elbeuf était plus respectable encore que
 
 l'exode
-celle de Bischwiller. Mention est faite des drapiers
+[p. 38] celle de Bischwiller. Mention est faite des drapiers
 elbeuviens dès avant l'an 900. Depuis, au rythme de
 l'histoire politique ou religieuse non moins que des
 théories économiques ou des fantaisies de la mode, ils
@@ -514,7 +514,7 @@ fabriquait 9 à 10.000 pièces, valant plus de 2 millions
 en 1823, sa production atteignait 36 millions de francs;
 en 45 millions; en 1868, 85 millions. Elbeuf ne
 
-dérogeait pas en accueillant Bischwiller, ni Bischwiller
+[p. 39] dérogeait pas en accueillant Bischwiller, ni Bischwiller
 Toutefois, entre l'industrie de Bischwiller et celle
 d'BIbeuf, y avait analogie, non identité. Les produits
 manufacturés, ici et là, n'étalent pas absolument les
@@ -543,7 +543,7 @@ au contraire, étaient l'école de Mulhouse: ils
 apportaient et ils mirent en pratique à Elbeuf la formule moderne de la concentration dans les grandes
 Sans doute, l'action ne fut pas unilatérale, l'influence
 
-vint pas des Blschwillérois seuls; il y eut pénétralion réciproque. Au bout de quelque temps, les Blschwillérois fabriquèrent de la « nouveauté comme les
+[p. 40] vint pas des Blschwillérois seuls; il y eut pénétralion réciproque. Au bout de quelque temps, les Blschwillérois fabriquèrent de la « nouveauté comme les
 Elbcuviens; l'usage la Mousse se répandit; l'expérience et l'habileté des façonniers elbcuviens dans chacune des opérations distinctes où ils se spécialisaient
 depuis des siècles, assurèrent le goût des Blschwillérois,
 rendirent plus difficile à contenter leur désir du fini et
@@ -565,7 +565,7 @@ séparation d'avec la France, Bischwiller ne s'est pas
 fut d'abord, non pas la misèro: on l'a évitée
 en fuyant devant elle, — mais la désolation, dans
 le sens originel des livres sacrés, le vide, l'abandon,
-— une malédiction qui avait passé, destructrice peutêtre de l'avenir même. Puis, ceux des fabricants qui
+— une malédiction qui avait passé, destructrice [p. 41] peutêtre de l'avenir même. Puis, ceux des fabricants qui
 étaient restés, essayèrent reprendre courage, se
 remirent au travail; et quelques-uns sont venus à bout,
 tant bien que mal, des difficultés créées par la situation nouvelle. Au bon temps, deux fols par année,
@@ -595,7 +595,7 @@ ceux qui étaient partis. Avant la guerre, les ouvriers
 étaient les maîtres du travail, les patrons,.comme on
 
 l'exode
-disait, les attendaient au pas des portes; après, dans
+[p. 42] disait, les attendaient au pas des portes; après, dans
 les premières années qui suivirent, ils ne pouvaient
 plus travailler que deux ou trois jours, gagnant dix à
 douze francs par semaine, mais ils trouvaient à se
@@ -623,7 +623,7 @@ fait d'un camp à l'autre, le peuple se moque (1), le
 
 (1) Parfois, des ouvrières, ou des bonnes, épousent des immigrés, sous-ofltclcrs ou employés de bureau; mais elles ne s'en étonnent pas moins qu'on fasse comme elles quand on a les moyens
 
-monde en parle pendant des années, les relations sont
+[p. 43] monde en parle pendant des années, les relations sont
 rompues avec le transfuge, et, une fois plus, les
 « Immigrés » ne comprennent pas... Alors, malgré.la
 « Nouvelle Manufacture de Draps jute, les cigares,
@@ -657,7 +657,7 @@ elner tu hlrolhel » « J'aurais honte, si j'étais une demoiselle,
 d'en épouser un comme çà! »
 
 l'exode
-Elbeuf. Le chiffre d'affaires des Bischwiliérois est*
+[p. 44] Elbeuf. Le chiffre d'affaires des Bischwiliérois est*
 aujourd'hui le tiers du chiffre total des affaires de la
 place. Mais le succès ne leur a pas fait oublier les difficultés du début, la tristesse du départ, le passé, la
 petite patrie. chefs de maisons, plus d'un est encore
@@ -687,7 +687,7 @@ Toutefois les Alsaciens continuent de former un groupement original dans la popu
 beaucoup d'entre eux sont luthériens au milieu d'une
 population catholique, qui ne connaissait, avant la
 
-guerre, que quelques réformés; leur pasteur, un Alsacien
+[p. 45] guerre, que quelques réformés; leur pasteur, un Alsacien
 de bonne roche qui fut aux ambulances dans Strasbourg
 bombardé, leur fait un sermon en allemand tous les
 quinze jours, et, l'office terminé, s'entretient avec eux
@@ -715,7 +715,7 @@ De beaux types de là-bas subsistent, reconnaissables
 au plus lointain aspect: leur carrure, tout un air de
 vigueur laborieuse mêlée de bonhomie, la moustache et
 
-la « mouche vieux souvenir aussi... En voici un,
+[p. 46] la « mouche vieux souvenir aussi... En voici un,
 au hasard, — dans le pavillon des anciens métiers qui
 battent lentement et qu'on ne garde que pour ces vieux:
 il parle de son tirage au sort — avec un 6 très allongé et
@@ -743,7 +743,7 @@ véhiculer les petits quand ils étaient fatigués C'était
 en Le père ne trouvait plus de travail régulier làbas, ses six frères avaient été soldats français; il ne
 voulait plus rester. Il aurait bien emprunter quelque
 argent pour voyager d'une autre manière; mais il aurait
-fallu, pour cela, parler, écrire, apitoyer, attendre, peutêtre aussi se priver d'un plaisir très alsacien: celui de
+fallu, pour cela, parler, écrire, apitoyer, attendre, [p. 47] peutêtre aussi se priver d'un plaisir très alsacien: celui de
 montrer aux camarades de quoi on est capable, pour
 venir les rejoindre... Ils firent la route en trente-trois
 jours. A la frontière, le douanier français était de
@@ -756,7 +756,7 @@ dulcla linquimus arva. Mais Virgile est bien loin; tandis
 que Bischwiller, c'est de notre histoire à nous, de notre'
 chair, et de notre eceur.
 
-A l'ouverture d'un col des Vosges, le plus fréquenté
+[p. 51] A l'ouverture d'un col des Vosges, le plus fréquenté
 de toute la chaîne par les soldats et les marchands qui
 vont, depuis des siècles, d'Alsace en Lorraine et de
 Lorraine en Alsace, une petite ville qui commande le
@@ -781,7 +781,7 @@ mines, la boulangerie, la boucherie, l'ordre dans la rue,
 l'ordre dans la maison de ses sujets, tant de vin permis
 
 l'exode
-aux hommes, tant aux femmes, les chiens renvoyés de
+[p. 52] aux hommes, tant aux femmes, les chiens renvoyés de
 la table familiale, il réglemente tout, soucieux du
 moindre détail; il fixe la justice, fait rédiger un code
 complet de législation et de procédure, où s'amalgament avec le droit romain les dispositions des anciennes
@@ -809,7 +809,7 @@ d'Einhartzhausen avant de poursuivre vers Metz, et
 Jean-George vit sans doute dans l'acte de d'Haussonville une nouvelle manifestation de la politique française
 ambitieuse de progrès vers l'est, puisqu'il appela
 l'attention de l'empereur sur la nécessité d'intercepter
-le passage en y élevant une ville nouvelle, plus importante pour la défense qu'un château perdu. Ou encore,
+le passage en y élevant une ville nouvelle, plus [p. 53] importante pour la défense qu'un château perdu. Ou encore,
 luthérien qui pouvait continuer à vivre dans son pays,
 songea-t-ilavec une compassion fraternelle aux réformés
 de l'ouest et du nord, moins heureux que lui, et d'étonnantes visions d'avenir s'agitèrent-elles dans son imagination de précurseur: des villes, des régions entières
@@ -841,7 +841,7 @@ raasson, George le charpentier, Alleman... « tous
 (1) En français et en allemand.
 
 l'exode
-bâtissent de pierre, hors mis Georgele charpentier... » (i)
+[p. 54] bâtissent de pierre, hors mis Georgele charpentier... » (i)
 Et quelles destinées Jean-George entrevoyait pour
 Phalsbourg, quel avenir grandiose, infini Phalsbourg
 sera, entre l'Europe centrale et occidentale, une grande
@@ -868,7 +868,7 @@ l'ordre de Dieu »... Jean-George avait pu, pendant plus
 
 Petite-Pierre, Revue d'Alsace 1880, pages 100-ioj; WOLFRAM, op. cit.,
 
-de dix ans, tout à son aise, bâtir, réglementer et rêver.
+[p. 55] de dix ans, tout à son aise, bâtir, réglementer et rêver.
 Hélas! ce grand administrateur avait mal administré.
 Ruiné, il engagea, la ville et ses dépendances au duc de
 Lorraine, en pour 4°°'°oo florins. Il ne put se
@@ -900,7 +900,7 @@ ou « accroché par la serre de quelque prelgnant enthymème « le monstre, este
 la vérité, par excès d'obstination ne se veut pas
 
 l'exode
-rendre, encore qu'il donne la pistole et rende ses
+[p. 56] rendre, encore qu'il donne la pistole et rende ses
 armes... » (i); alors, le duc employa d'autres moyens,
 les contraignit au départ s'ils ne se laissaient pas
 ramener à la foi catholique: de ceux qui partirent, la
@@ -939,7 +939,7 @@ philosophie et de théologie, et régne entre les siens comme un
 borgne entre les aveugles ».
 (a) Voir plus haut, page
 
-payait pour le rachat de pillages que ce rachat n'empêchait point, payait et voyait sa maison brûler au départ
+[p. 57] payait pour le rachat de pillages que ce rachat n'empêchait point, payait et voyait sa maison brûler au départ
 des troupes, payait et mangeait des racines, des feuilles
 sèches, parfois des cadavres: par les chemins qui descendaient de Phalsbourg dans la plaine, un certain
 capitaine Rflst, surnommé La Plante, chef de partisans,
@@ -968,7 +968,7 @@ oulre,que lechemin cy-dèssuscommencera depuis le dernier village
 du Paîs Messin entre Metz et Vie, jusques à Phalsbourg Inclusivement, et appartiendra en toute souveraineté à Sa Majesté sans
 aucune Interruption pour la longueur, et aura de largeur demi
 
-géométrie magnifique, — marque de Vauban; deux
+[p. 58] géométrie magnifique, — marque de Vauban; deux
 portes, la « Porte de France » et la « Porte d'Allemagne avec leurs boucliers, leurs glaives, leurs étendards, leurs couronnes, leurs soleils de pierre, —
 marque du roi.
 Aussi bien ne pouvait-il suffire à la France de l'avoir
@@ -998,7 +998,7 @@ article des Lettres patentes du duc Léopold à la suite du
 traité du ai janvier 1718: nomenclature, modifiée, des villages qui
 seront compris dans la a demi lleuê de route » laquelle le roi de
 
-passer dans le bruissement des feuilles le rythme délicieux et mélancolique des Trois Marches de Marbre
+[p. 59] passer dans le bruissement des feuilles le rythme délicieux et mélancolique des Trois Marches de Marbre
 
 Mais Phalsbourg paya cher tant d'honneurs.
 ...
@@ -1029,7 +1029,7 @@ andern Morgen elnem ôffenllichen Werk, das hochst wûrdig
 den Eingang eln maehtiges Kônigreich erôffnet »
 
 l'exode
-Chemin des Cosaques ou des Alliés; la grande
+[p. 60] Chemin des Cosaques ou des Alliés; la grande
 chaussée, seule pratique pour des armées et leurs
 munitions, traversait la vlllo même, et Phalsbourg, si
 elle se défendait, en intercepterait l'usage à l'ennemi.
@@ -1059,7 +1059,7 @@ Lobau, aujourd'hui maréchal, pair de France, commandant supérieur des gardes n
 celui-là, le fils du boulanger de la rue du Rempart,
 malgré les grades, malgré les honneurs, malgré
 
-femme que l'Empereur lui avait donnée « pour assurer
+[p. 61] femme que l'Empereur lui avait donnée « pour assurer
 le repos son coeur ombrageux une aristocrate de
 haute lignée, descendante des princes souverains de
 Neuchâtel, il était resté « peuple et carrément
@@ -1092,7 +1092,7 @@ Metzinger, qui sont « électeurs adjoints au Collège
 de la maréchale Lobau; — CASTOXAMB, op. cit., page
 
 l'exode
-électoral il siège aux assises ou répartit de:
+[p. 62] électoral il siège aux assises ou répartit de:
 indemnités; lieutenant Cabanier, commandant Colli
 gnon, capitaine Lang, capitaine Lebrun,' « jurés noi
 électeurs général Thierry, capitaine Nicolinl, du Jurj
@@ -1126,7 +1126,7 @@ Lorrain, 5* numéro, août
 (a) Celui qui sera gouverneur de Strasbourg en 1830.
 (3) Futur ministre de la guerre, dans le cabinet Tirard (1885-1888]
 
-sur le numéro des régiments: « Lors de l'arrivée
+[p. 63] sur le numéro des régiments: « Lors de l'arrivée
 de ligne, qui revenait de Crimée... » Leurs remparts,
 leur garnison, ils les aimaient comme leur raison d'être.
 les aimaient, non sans orgueil: il y avait quelque
@@ -1157,7 +1157,7 @@ attribuèrent toujours à une haute et tenace rancune les
 Phalsbourg: Mon Mouton est un lion,
 
 l'exode
-mesures par lesquelles on diminuait l'importance de sa
+[p. 64] mesures par lesquelles on diminuait l'importance de sa
 garnison: un régiment remplacé par un bataillon, par
 un dépôt, par quatre compagnies qui ne formaient pas
 corps, et tout le monde allait rappelant l'ardeur des
@@ -1188,7 +1188,7 @@ Napoléon des majorités considérables, dans celui de Phalsbourg,
 en effet, la différence fut très faible: Bonaparte, 3407 voix,
 Cavaignac, 1.733. (Journal de la Meurlhe des Vosges, du
 
-soldat originaire du pays, des Quatre-Vents, entre en
+[p. 65] soldat originaire du pays, des Quatre-Vents, entre en
 ville, affolé, avec d'autres, qu'il a ramenés par la vallée
 de Dossenhcim; après ceux-là, dans la nuit, quelques
 cuirassiers, misérables débris des charges immortelles...
@@ -1219,7 +1219,7 @@ le prince Charles, devant Metz, a demandé i*< armistice
 à Bazaine; Napoléon s'est rendu à SeJéan avec
 
 l'exode
-80,000 hommes, — verbe double sens qui échauffa
+80,000 [p. 66] hommes, — verbe double sens qui échauffa
 également les optimistes et les pessimistes; grande
 victoire de Mac-Mahon à Chaumont, le kronprinz prisonnier; proclamation de la République; bataille du
 Mont-Valérfen, 160.000 Prussiens hors de combat. Pendant ce temps, le canon tonnait toujours du côté de
@@ -1246,7 +1246,7 @@ les Phalsbourgeois n'étaient plus chez eux dans Phalsbourg. L'article 2 du trai
 pourrait pas à la fois rester dans le territoire annexé,
 et rester Français. Sans doute, la prise de possession
 
-ne se manifesta pas Ici par de particulières rigueurs.
+[p. 67] ne se manifesta pas Ici par de particulières rigueurs.
 Même, on ne lésina pas sur les indemnités: dégâts
 causés dans Phalsbourg parles bombes de l'assiégeant,
 autour de Phalsbourg par le tir de la défense, le fonctionnaire allemand régla tout, assez largement. A vrai
@@ -1277,7 +1277,7 @@ municipalité avec le fisc: la ville payait francs par
 an à l'État français pour participation aux frais de
 
 l'exode
-casernement; les Allemands, maintenant, demandent
+[p. 68] casernement; les Allemands, maintenant, demandent
 4.000 francs. Aujourd'hui, discussion avec la souspréfecture: le nouvel instituteur catholique ne sait pas
 le français, or, plus du tiers des élèves comprend
 pas un mot d'allemand, les deux autres tiers ne savent
@@ -1299,7 +1299,7 @@ et Franzosenkopfl... je ne veux pas refaire des caricatures connues, et qui ne s
 prétexte à tumulte dans la classe, à moquerie en
 famille, — mais le professeur de latin prononçait
 
-dominons, et caousa, et tertsia, par où une habitude
+[p. 69] dominons, et caousa, et tertsia, par où une habitude
 germanique s'infiltrait, indéfectible et caractéristique
 pour la vie; et quand on allait à la promenade, sur la
 route de la Petite-Pierre ou sur colle de Saint-Jean, les
@@ -1328,7 +1328,7 @@ fils, quarante ans après, la situation des années qui
 suivirent la guerre, et, de ces expressions, la dernière,
 
 l'exode
-grammaticalement neutre, n'est pas, si l'on y réfléchit,
+[p. 70] grammaticalement neutre, n'est pas, si l'on y réfléchit,
 la moins précise ni la moins forte, lis s'en allèrent, un
 départ entraînant l'autre, les retraités, les bourgeois
 qui pouvaient « réaliser » rapidement ou qui avalent
@@ -1355,7 +1355,7 @@ comblés: des gens sont venus d'alentour, la campagne, se repliant sur la ville,
 assez exacte de la population ainsi défaite et refaite:
 on trouve plus dans le Conseil municipal les noms
 
-qui y figuraient d'habitude, avant la guerre, — Bender,
+[p. 71] qui y figuraient d'habitude, avant la guerre, — Bender,
 Hoffer, Antoni, Aron, Reeb..., — il se compose à
 peine pour la moitié de Phalsbourgeois de Phalsbourg, les autres étant des environs, un seul, d'Allemagne... Éléments honorables, mais qui succèdent
 et ne remplacent pas. « Phalsbourg est décapitée. »
@@ -1383,7 +1383,7 @@ de roi avec sa couronne royale, où le commandant
 Taillant avait son bureau; voici encore, sur la route
 
 l'exode
-des Quatre-Vents, la ferme qui appartenait à Lobau, et
+[p. 72] des Quatre-Vents, la ferme qui appartenait à Lobau, et
 même (les personnages de ces romans-là ne vivent-ils
 pas autant que les grands morts de l'histoire?) là, près
 de la Porte de France, en face de l'ancien Boeuf-Rouge,
@@ -1411,7 +1411,7 @@ dans la pierre, des numéros de corridors qui ont un
 grand air d'épigraphie louis-quatorzienne; mieux encore,
 des mots français, assez fraîchement peints, ceux-là,
 mais dans un ordre singulier: Offizier-Pavillon... Et
-cela dit tout: la caserne est toujours caserne, Phalsbourg a toujours une garnison, mais on sait laquelle,
+cela dit tout: la caserne est toujours caserne, [p. 73] Phalsbourg a toujours une garnison, mais on sait laquelle,
 et, comme dit avec une énergique simplicité la langue
 populaire, le coeur n'y est plus...
 Vers 1870 vivait à Phalsbourg (on m'y a souvent
@@ -1440,7 +1440,7 @@ pensée: dans Phalsbourg vivant, 11 y avait trop de
 France, et son silence est fait de trop de choses mortes,
 qui étaient françaises...
 
-Dans un même département français, deux souspréfectures, l'une, ville industrielle, l'autre, ville militaire; la frontière, déplacée par la guerre de 1870-71,
+[p. 77] Dans un même département français, deux souspréfectures, l'une, ville industrielle, l'autre, ville militaire; la frontière, déplacée par la guerre de 1870-71,
 les séparant soudain; la répercussion du fait brutal sur
 leur caractère ou leur développement; la transfusion
 partielle de l'une dans l'autre et l'intimité étroite entre
@@ -1461,7 +1461,7 @@ une des clefs de l'Alsace, et la situation avantageuse de son
 château lui a fait donner le nom de Belfort. »
 
 l'exode
-établissement industriel ancien et de très haute origine:
+[p. 78] établissement industriel ancien et de très haute origine:
 la forge de Mazarin, que le cardinal trouva dans son
 domaine de Belfort, lorsque Louis XIV lui eut fait don
 de quelques seigneuries de la haute Alsace pour le
@@ -1489,7 +1489,7 @@ puisque le camp retranché de 1792 ne fut que la réalisalion d'nn projet de Vau
 faute d'argent. Sans trêve, au cours du dix-huitième
 siècle, dans Belfort, chantier permanent, les constructions militaires se pressent le long du mur d'enceinte,
 
-« Quartier du Moulin « Quartier de l'Hôpital
+[p. 79] « Quartier du Moulin « Quartier de l'Hôpital
 « Quartier à droite de la Porte de France « Quartier
 à gauche de la Porte de France pavillon pour les officiers de cavalerie, pavillon pour les officiers d'infanterie, arsenal, manège pour la garnison... Un aprèsmidi d'octobre 1790, contre les officiers du Royal-
 Liégeois dont les cris vouaient « au diable la nation/»,
@@ -1514,7 +1514,7 @@ maisons. Jusqu'en 1845, la force armée n'y fut représentée que par un maréch
 (1) Ordre du jour du général Lccourbe, du juillet
 
 l'exode
-après 1845 — et jusqu'en 1864 seulement 1 — par deux
+[p. 80] après 1845 — et jusqu'en 1864 seulement 1 — par deux
 compagnies d'infanterie, logées dans des casernes qui
 étaient d'anciennes usines. Ville libre impériale, puis,
 au quinzième siècle, République, toujours obligée de se
@@ -1538,7 +1538,7 @@ allait déterminer pour Mulhoese toute la suite de son
 
 (1) Mémoires de deux voyages, op. cit., page
 
-histoire. J.-J. Schmaltzcr, un jeune Mulhousien qui avait
+[p. 81] histoire. J.-J. Schmaltzcr, un jeune Mulhousien qui avait
 l'indienne, Dollfu3, peintre, et Samuel Koechlin,
 ancien négociant, le « capitaliste » de l'affaire, s'associèrent pour la fabrication des toiles peintes, sous la
 raisoa sociale Koechlin, Schmaltzcr et C*. Ce fut l'acte
@@ -1566,7 +1566,7 @@ d'autres régimes sombrèrent, journées de juillet ou
 (1) Depuis: rue de la Loi.
 
 l'exode
-journées février; même l'émeute pour la cherté des
+[p. 82] journées février; même l'émeute pour la cherté des
 grains en 1847 ou famine du coton conséquence
 de la guerre américaine de Sécession, toutes ces
 causes, politiques ou sociales, locales ou générales, ne
@@ -1595,7 +1595,7 @@ connus d'eux, tous Mulhousiens: d'où la création de
 techniques, du Cercle Mulhousien, du Crédit populaire... Ils avaient fait de leur Mulhouse une ville
 industrielle-type, et devant eux s'ouvraient les « longs
 
-Survint la guerre. Dans Mulhouse sans remparts et
+[p. 83] Survint la guerre. Dans Mulhouse sans remparts et
 sans troupes, les premiers Allemands entrèrent le
 16 septembre 1870; dans Belfort, le 18 février 1871,
 après cent trois jours de siège, dont soixante-treize de
@@ -1623,7 +1623,7 @@ pour quelque acte diplomatique heureux: « Convenez,
 (a) ld., tbld., page la?.
 
 l'exode
-Talleyrand, que je suis bien pour quelque chose dans
+[p. 84] Talleyrand, que je suis bien pour quelque chose dans
 Le vendredi 24 février 1871, à Versailles, dans la
 petite maison de la rue de Provence où logeait
 Bismarck, pendant la discussion des Préliminaires de
@@ -1653,7 +1653,7 @@ dit, donnant, donnant. Thiers garderait son Belfort,
 
 (a) THIERS, Notes..., op. cit., pages ia{-ia5.
 
-mais Bismarck y gagnerait, lui, son entrée des troupes
+[p. 85] mais Bismarck y gagnerait, lui, son entrée des troupes
 dans Paris, (i) qui lui avait toujours été refusée
 jusqu'ici, mais à quoi il tenait comme à l'un « des fruits
 les plus précieux de notre victoire ainsi, il ne craindrait plus, « rentré chez lui, de rencontrer un pauvre
@@ -1685,7 +1685,7 @@ Bismarck en avouât son désappointement,avant que l'empereur
 Guillaume pût effectuer son entrée solennelle qui devait avoir lieu
 
 l'exode
-reux et une tradition nécessaire: le Territoire de
+[p. 86] reux et une tradition nécessaire: le Territoire de
 Alors, pendant des années, ce fut, par la trouée, un
 continuel passage. Du Haut-Rhin, de Mulhouse, de
 Thann, de Wesseriing, tout ce qui pouvait partir s'est
@@ -1719,7 +1719,7 @@ lesquels ils avalent été réellement domiciliés en France, sauvegarderaient p
 Français; — sources de difficultés sans nombre, et causes Initiales
 de certaines situations extraordinairemenlcompliquées.
 
-France suffisait, en vertu, écrivit un jour au Garde des
+[p. 87] France suffisait, en vertu, écrivit un jour au Garde des
 Sceaux le président de la Commission d'Émigration de
 Belfort, (i) de ce « sentiment accrédité en Alsace, que
 ses habitants n'ont pas cessé d'être nos compatriotes,
@@ -1748,7 +1748,7 @@ favorite des familles alsaciennes qui viennent y psalmodier le
 Saper /lamina Babylonls des Hébreux déportés. »
 
 l'exode
-Markolsheim, — au 7* dragons, au 4' hussards, au 18*,
+[p. 88] Markolsheim, — au 7* dragons, au 4' hussards, au 18*,
 3* zouaves, au au 8* chasseurs à cheval, au chasseurs d'Afrique, au cuirassiers: semble qu'on voie
 défiler tous les régiments de France, et toujours à leur
 rang malgré la séparation, répondant « Présent! » par
@@ -1773,7 +1773,7 @@ sa puissance, et de son âme même.
 Le déplacement de la frontière avait bouleversé les
 conditions d'existence de l'industrie et du commerce
 
-mulhousiens: Mulhouse, séparé tout à coup de la
+[p. 89] mulhousiens: Mulhouse, séparé tout à coup de la
 France, était désormais incorporé, non-seulement à
 l'Empire allemand, mais, du même coup, à l'Union
 douanière allemande (Zollverein). Or, Mulhouse étant
@@ -1809,7 +1809,7 @@ nvait alors une Importance à peu près égale aux deux tiers de
 celte du Zollverein.
 
 l'exode
-l'Assemblée Nationale, prirent part aux discussions sur
+[p. 90] l'Assemblée Nationale, prirent part aux discussions sur
 la ratification du traité, le général Chareton, Raoul
 Duval, Buffet, soulignèrent celte situation, parfois non
 sans emphase: l'Allemagne s'apercevait déjà « cruellement que ces deux millions d'Alsaciens produisent à
@@ -1834,7 +1834,7 @@ machines que le métier de tissage: les locomotives,
 par exemple, et, pour celles-ci, désormais, l'Alsace,
 ayant deux centres puissants (Graffenstaden, près de
 
-Strasbourg, et Mulhouse), serait une productrice trop
+[p. 91] Strasbourg, et Mulhouse), serait une productrice trop
 considérable par rapport à l'Empire allemand, qui
 avait déjà Cliemnilz, Berlin, Esslingen, Elbing, Cassel.
 Aux « indienneurs surtout, quoique de leur industrie
@@ -1859,7 +1859,7 @@ Y Est nouveau comme dit le comité industriel siégeant
 à Épinal, dans sa circulaire à tous les cotonniers de
 
 l'exode
-l'Est, du 14 mai 1871 (1), — l'Est nouveau était privé de
+[p. 92] l'Est, du 14 mai 1871 (1), — l'Est nouveau était privé de
 cette « branche complémentaire » de son activité, les
 industries « finisseuses » du versant alsacien ne travailleraient plus pour la région française voisine, ne
 feraient plus travailler par elle. Les diplomates pouvaient bien ménager une période transitoire (2), pour
@@ -1887,7 +1887,7 @@ fort sont particulièrement topiques, mais on retrouve Mulhouse
 dans tout le développement Industriel du versant occidental des
 Vosges depuis la guerre (voir plus loin, pages et suivantes).
 
-sinon que Belfort, c'était la France à cinquante kilomètres de chez eux: un autre Mulhouse que déléguerait
+[p. 93] sinon que Belfort, c'était la France à cinquante kilomètres de chez eux: un autre Mulhouse que déléguerait
 Mulhouse « annexé » pour le représenter dans l'Est
 nouveau. Deux des plus grands établissements de
 Mulhouse, fil à coudre et constructions mécaniques,
@@ -1912,7 +1912,7 @@ réponse que Nicolas Koechlin avait faite en 1814 à Napoléon, lorsque l'Empere
 « fabricants qui avaient amassé de la fortune — « Oui,
 
 l'exode
-Sire, nous avons amassé de la fortune, mais nous
+[p. 94] Sire, nous avons amassé de la fortune, mais nous
 saurons montrer à la France comment il faut s'en
 servir. » (i) lis s'en étaient bien servis, et ceux de
 1870 surent les imiter: 100.000 francs pour l'habillement
@@ -1941,7 +1941,7 @@ allemand au Conseil municipal, déclarant, dès le
 ne pas lâcher l'Alsace, je n'ai d'autre mission que
 d'administrer le Haut-Rhin dans le sens son annexion
 
-prochaine... » Malgré tout, ils avaient, eux aussi, pendant la discussiondes Préliminaires, envoyé à Versailles
+[p. 95] prochaine... » Malgré tout, ils avaient, eux aussi, pendant la discussiondes Préliminaires, envoyé à Versailles
 des délégués qui tentèrent d'agir, sur M. Thiers, sur
 M. de Bismarck. Même, pendant quelques jours, le bruit
 courut à Mulhouse que la ville deviendrait ville neutre,
@@ -1979,7 +1979,7 @@ reviendraient, la ville de Mulhouse voudrait-elle rester incorporée
 à la Confédération helvétique?
 
 l'exode
-protestataires, Hajffcly, puis Jean Dollfus. Ils étaient
+[p. 96] protestataires, Hajffcly, puis Jean Dollfus. Ils étaient
 « sujets allemands mais ils concouraient à tous les
 efforts que faisait la patrie pour se relever, pour
 effacer les traces du désastre. Les braves gens se
@@ -2009,7 +2009,7 @@ France. Pendant ce temps, le père était resté à
 Mulhouse, « sujet allemand ou, parfois, naturalisé
 suisse; citoyen français, à grand peine, dans des
 
-cas très exceptionnels. Aussi, quand les fils revenaient
+[p. 97] cas très exceptionnels. Aussi, quand les fils revenaient
 pour travailler avec le père, se préparer à « prendre sa
 suite il leur fallait, s'ils étaient citoyens français, se
 soumettre à des formalités diflicullucuscs,demander à
@@ -2039,7 +2039,7 @@ Mulhouse ne se sont pas maintenus constamment en
 faveur. En outre, les industriels'.mulhousicns se sont
 
 l'exode
-montrés trop généreux éducateurs, leur école de chimie
+[p. 98] montrés trop généreux éducateurs, leur école de chimie
 a accueilli trop de jeunes gens étrangers à la région,
 qui sont ensuite retournés dans leurs pays d'origine,
 clic a dangereusement exporté sa science, et, ce que les
@@ -2067,7 +2067,7 @@ quarts, et je crois pas que les Mulhousiens considèrent ceux qui restent, fusse
 d'une importance qu'on ne connaissait pas dans l'industrie d'autrefois, comme représentant l'ancienne puissance de l'Impression mulhousienne.
 Deux exemples sont particulièrement significatifs.
 
-D'abord, la filature elle lissage du colon. Aux principaux centres allemands d'il y a quarante ans (Augsbourg, le Wurtemberg, quelques établissements du
+[p. 99] D'abord, la filature elle lissage du colon. Aux principaux centres allemands d'il y a quarante ans (Augsbourg, le Wurtemberg, quelques établissements du
 pays de Bade et de la Prusse rhénane) se sont ajoutées,
 depuis, la Saxe et la Weslphalie; et avec quelle ardeur
 conquérante toute celte Allemagne unie a poussé sa
@@ -2087,7 +2087,7 @@ broches de laine peignée; l'Alsace, au même moment,
 en avait environ 200.000, aujourd'hui, l'Alsace en a
 
 l'exode
-Depuis la guerre, il n'y a que deux industries mulhousiennes qui aient presque normalement continué de
+[p. 100] Depuis la guerre, il n'y a que deux industries mulhousiennes qui aient presque normalement continué de
 prospérer. D'abord, le fil à coudre, parce que celte
 « marque » mulhousienne est de supériorité internationale, n'ayant toujours à lutter qu'avec l'Angleterre,
 seule. Ensuite, la construction des machines, — sinon
@@ -2114,7 +2114,7 @@ mais nous en aurions, sans la guerre, 125.000! » Aussi
 bien les Mulhousiens d'il y a quarante ans, si avertis
 qu'ils fussent, n'avaient-ils que calculé des chiffres,
 
-comparé des probabilités de production, de •corssorsv
+[p. 101] comparé des probabilités de production, de •corssorsv
 mation, de concurrence, d'après le passé; ils i\o pou*
 vaient évaluer, mémo approximativement, la-ciicw
 future de causes profondes qui échappent *u»X #ùli'
@@ -2145,7 +2145,7 @@ Allemagne ne pouvaient vendrequ'à condition d'accepter
 le paiement à six mois, plus le mois d'achat, aujourd'hui
 le client allemand est souvent — quand il ne veut pa-s
 
-« aller trop vito » — un Kassemann, un homme qui pale
+[p. 102] « aller trop vito » — un Kassemann, un homme qui pale
 à caisses ouvertes, « ont gegriindet, gegriindet,
 gegriindet, avec des queues de crédit... me disait
 plaisamment un Mulhousicn. Oui, ont fondé sans
@@ -2175,7 +2175,7 @@ jeune Empire, rechercher son appui dans les nombreuses
 questions où l'industrie a besoin du concours de l'Etat,
 tout ce « moyen parvenir » était incompatible avec
 
-souvenir d'hier comment ces industriels mulhousiens,
+[p. 103] souvenir d'hier comment ces industriels mulhousiens,
 Français de naissance, d'éducation, de languo. tradition, d'esprit, de relations, d'amitiés, comment
 auraient-ils poursuivi un succès meilleur, s'il fallait
 l'acheter à ce prix? Pour uno réadaptation économlquo
@@ -2202,7 +2202,7 @@ resté à Mulhouse; les mêmes administrateurs, frères,
 cousins, assument en commun la direction générale. La
 maison-mère n'oublie pas ses fils et l'on me permettra
 
-l'exode
+[p. 104] l'exode
 ne pas insister sur ce point,.. Dans telle usine de
 Belfort, sur 700 ouvriers, sont Alsaciens; dans telle
 autre, sur 6.000. La ville s'est étendue, très loin,
@@ -2235,7 +2235,7 @@ cousins à Fellering... » «... mes soeurs, à Habsheim... »
 « Et... vous ne les avez jamais revus?... vous ne les
 revoyez jamais? — Ah! si, je les vois, mais pas là-bas.
 
-Ils viennent; eux, toujours, 14 Juillet. Tenez, le ils
+[p. 105] Ils viennent; eux, toujours, 14 Juillet. Tenez, le ils
 étaient là, Surtout que c'était un dimanche.., »
 14 juillet, la Revue Belfort: la grande accolade fiévreuse et bruyante de ceux qui sont « restés » avec
 ceux qui sont « partis »...
@@ -2251,7 +2251,7 @@ leur entretien, l'un d'explication, l'autre conso-
 « Nous n'avons rien fait depuis la guerre.
 — Nous avons fait Belfort. »
 
-Quand la garnison française sortit de Mclz, dans la
+[p. 109] Quand la garnison française sortit de Mclz, dans la
 matinée du 29 octobro 1870, les Messins, si désespérés
 qu'ils fussent, mesuraient pas encore touto l'étendue
 leur malheur. Avec ces convois de soldats déjà
@@ -2271,7 +2271,7 @@ féodalité; l'unité frauçaiso attirant à sot des lambeaux
 par eux, gagnant jusqu'au Rhin: toutes ces révolutions
 
 l'exode
-avalent laissé derrière elles, dans Metz, des institutions
+[p. 110] avalent laissé derrière elles, dans Metz, des institutions
 qui duraient, et, dans la longue chaîne des générations
 messines, plus d'un souvenir fidèlement transmis. Metz,
 petit royaume d'un évêquo, Metz, république de ugrands
@@ -2300,7 +2300,7 @@ troupeau contre les Barbares tel l'évéque Wala, qui
 tomba, le jeudi saint de 882, à Rcmich-sur-Moselîe,
 sous les coups l'envahisseur normand, — ou,
 
-plus tard, contre la « malhcuretre gangraino » de
+[p. 111] plus tard, contre la « malhcuretre gangraino » de
 l'hérésio protestante, lorsque « l'Eglise et la Religion »
 furent en butto à « toute furie l'enfer » (i); chéris
 du peuplo Metz qui les avait élus et qui les soutenait contre quelque intrus soudaine investiture
@@ -2327,7 +2327,7 @@ de Porl-Saillis, d'Oulrc-Seille et du Commun Les
 Chaverson.et les Faulquenel, les Burthemin, les Collignon, les Renguillon, et ces Baudocho dont Barrés
 
 l'exode
-glorifia la descendance doucement obstinée: expressions et noms, quartiers clans, qu'on retrouve
+[p. 112] glorifia la descendance doucement obstinée: expressions et noms, quartiers clans, qu'on retrouve
 constamment, du treizièmo au seizièmo siècle, dans
 l'histoire messine. Au-dessus d'eux, mais longtemps
 dans leurs mains parco qu'il était issu de leurs familles
@@ -2355,7 +2355,7 @@ d'instinct, le peuple messin le retrouva. « Notro mattreéchevin», ce fut, un 
 1870... La lignée des caractères s'était perpétuée. Égal
 amour de l'ordre et de la liberté, dévouement passionné
 
-à la chose publique, tout l'esprit du patriclat disparu
+[p. 113] à la chose publique, tout l'esprit du patriclat disparu
 resta celui la bourgeoisie messine, Jusqu'à la fin,
 les hommes qui siégeront à l'Hôtel Ville de Metz
 ne furent point seulement Conseil municipal d'uno
@@ -2385,7 +2385,7 @@ de suite la jeune institution d'un oeil favorable, ils
 épousèrent les ressentiments de leurs Juges traditionnels, juges seigneuriaux, épiscopaux et municipaux,
 
 l'exode
-qui perdaient en importance tout ce que gagnait le
+[p. 114] qui perdaient en importance tout ce que gagnait le
 Parlement; mais, le premier mouvement d'humeur
 passé, ils firent confiance à la justice nouvelle. Sans
 aller jusqu'à l'enthousiasme d'un certain Gobineau de
@@ -2417,7 +2417,7 @@ divine, humaine et morale: l'establissement de la Cour du Parlement à Mets; et 
 de ladite Cour, par Esprit Gobineau, sieur de Mont-Luisant,
 Chartrain (Met*, Claude Félix, 16*4, ln-4').
 
-Monnler au mariage de sa fille avec M. de ValcUbon,
+[p. 115] Monnler au mariage de sa fille avec M. de ValcUbon,
 la plainte énergiquement soutenue du sieur Boulanger,
 ancien chirurgien-major, contre le baron d'Huaul, ancien.
 capitaine d'infanterie, pour un serin volé, un. séria
@@ -2450,7 +2450,7 @@ flots armés viennent, de l'est et de l'ouest, gronder à
 ses pieds: Metz subit quatre investissements au
 
 l'exode
-dixième siècle, un au quatorzième, trois au quinzième,
+[p. 116] dixième siècle, un au quatorzième, trois au quinzième,
 enfin, en à peine entré sous la protection
 royale, ce siège fameux qui popularisa tout ensemble,
 le tableau et l'image aidant, François, duc de Guise,
@@ -2482,7 +2482,7 @@ Nonfactlts sotvl, non expugnabills hostl...
 Mensurans lalum, stapeas suecreseere longum;
 Suspletens turres, Babylonls suspleor arees...
 
-depuis lors 1 et Metz fut de tout temps la ville bénie des
+[p. 117] depuis lors 1 et Metz fut de tout temps la ville bénie des
 Artillerie et génie s'y installèrent donc un jour comme
 dans leur capitale naturelle et prédestinée: ce fut, en
 l'an XI, lorsque le Premier Consul, par un décret du
@@ -2515,7 +2515,7 @@ vers le Théâtre — parce qu'on les y abonnait d'office
 de Mézléres, celle-ci transférée déjà à Metz depuis 179$.
 
 l'exode
-en leur retenant une journée de solde, soit, tout compte
+[p. 118] en leur retenant une journée de solde, soit, tout compte
 fait, trente centimes par représentation... Quels
 charmants souvenirs, pour chaque promotion, de ces
 deux années d'apprentissage et surtout, comme
@@ -2543,7 +2543,7 @@ ici le lieu. L'Armée du Rhin, — Borny, Gravetotte,
 Saint-Privat, — Bazaine: une ligne suffit pour ressusciter dans toutes les mémoires françaises l'Idstoire
 douloureuse Metz perdu. Mais, fût-on ramené à
 
-Metz par le souci d'y revivre les tristesses de l'exode
+[p. 119] Metz par le souci d'y revivre les tristesses de l'exode
 plutôt que celles de la défaite même, en errant par ses
 vieilles rues et ses vieux papiers, on n'échappe point
 au spectre: il est partout.
@@ -2575,7 +2575,7 @@ chef l'armée sous Metz, Batalne.
 Les voici, toutes les visions lugubres, dans la moindre
 
 l'exode
-conversation avec les vieux Messins ou leurs fils, dans
+[p. 120] conversation avec les vieux Messins ou leurs fils, dans
 leurs gestes et dans leur langage même, où se devine
 la présence familière du passé: « La bataille du
 « la bataille du 16 point n'est besoin d'une précision
@@ -2602,7 +2602,7 @@ apparatt à la foule, et, d'une voix lente, grave, donne
 lecture d'une lettre du Conseil au général Cofilnlères,
 dégageant la responsabilité de la ville, mais affirmant
 qu'elle fera tout son devoir, qu'elle veut lutter jusqu'à
-la dernière extrémité. Le lendemain ou le surlendemain,YIndépendant de la Moselle rappelait le texte des
+la dernière extrémité. Le lendemain ou le [p. 121] surlendemain,YIndépendant de la Moselle rappelait le texte des
 lois et règlements militaires qui condamnent à la
 dégradation et à la peine de mort le commandant d'une
 place de guerre, lorsqu'il capitule sans avoir repoussé
@@ -2632,7 +2632,7 @@ Fontainebleau. (1) De la vieille tradition militaire
 (t) L'École centrale de Pyrotechnie militaire, qui avait également son siège à Mets avant la guerre, fut transférée à Bourges.
 
 l'exode
-française, il ne restait, il ne pouvait tien rester dans
+[p. 122] française, il ne restait, il ne pouvait tien rester dans
 Metz annexé. Rien que le souvenir, et des souvenirs:
 statues, « nuisons natales noms de rues, Fabert,
 Ney, Lasalle, Rlchepance, Paixhans: tristes ombres
@@ -2668,7 +2668,7 @@ conseiller a Metz [né à Verdun, mais de famille messine]; comme
 conseillers: MM. des Godins de Souhesmes,Chonetde Bollemont
 [de Metz]; Henrlet, Thilloy (de Sarreguemtnes], Cotelle, Pidancet
 
-d'atteindre la limite d'âge, c'est « à la suite » de la
+[p. 123] d'atteindre la limite d'âge, c'est « à la suite » de la
 Cour de Nancy qu'ils furent nommés honoraires (i);
 le nom même Metz disparaissait des Annuaires
 Sans doute l'évéque resta. Et cet évoque fut grand.
@@ -2703,7 +2703,7 @@ le baron de Gérando, procureur général à Mets, nommé premier
 président honoraire à Nancy, le octobre
 
 l'exode
-gouvernement allemand l'occasion de décréter à son
+[p. 124] gouvernement allemand l'occasion de décréter à son
 propos, selon le mot spirituel d'un autre prêtre
 annexé, (i) « l'état de siège dans les affaires ecclésiastiques mais tenant à honneur de ne jamais cacher
 ses sentiments: le 7 septembre 1871, quelques mois
@@ -2735,7 +2735,7 @@ naître pour voir la ruine de mon peuple, ta ruine de la cité et
 pour demeurer au milieu d'elle, pendant qu'elle est livrée aux mains
 de l'ennemi »
 
-traité de Francfort avaient, depuis 1874, rattaché directement l'évéché de Metz (ainsi que celui de Strasbourg)
+[p. 125] traité de Francfort avaient, depuis 1874, rattaché directement l'évéché de Metz (ainsi que celui de Strasbourg)
 au Saint-Siège; mais cette solution élégante de nombreuses difficultés apparues à la suite de l'annexion,
 n'abrogeait nullement les autres dispositions du
 Concordat dans les diocèses séparés de la France et
@@ -2763,7 +2763,7 @@ cité et que devenait la cité même? Ils agirent fidèlement. Ils furent, à le
 1871, avant la signature des Préliminaires de paix, le
 
 l'exode
-Conseil municipal envoya à l'Assemblée de Bordeaux
+[p. 126] Conseil municipal envoya à l'Assemblée de Bordeaux
 un Mémoire pour la Ville de Mets, qu'il confirma et
 développa, le avril, par un second mémoire adressé
 aux plénipotentiaires réunis à Bruxelles pour négocier
@@ -2793,7 +2793,7 @@ exclusivement français et aujourd'hui (recensement
 française. Que l'on considère donc soit le « passé qui
 est mort soit la vie du présent, c'est-à-dire « ces
 
-grands intérêts qui constituent la vie morale et matérielle d'un peuple, il est impossible d'approuver et
+[p. 127] grands intérêts qui constituent la vie morale et matérielle d'un peuple, il est impossible d'approuver et
 même de comprendre la violente annexion d'une ville
 que la langue, les origines, commerce, les sentiments
 intimes, tout en un mot attache à la France comme tout
@@ -2822,7 +2822,7 @@ Messins envoyèrent au Reichstag, Paul Bezanson, maire
 de Metz, qui venait d'être révoqué pour avoir fait acte
 
 l'exode
-de candidat protestataire. Il saurait, lui aussi, «s'iuspirant des sentiments intimes de ses électeurs», « défendre
+[p. 128] de candidat protestataire. Il saurait, lui aussi, «s'iuspirant des sentiments intimes de ses électeurs», « défendre
 leurs droits imprescriptibles et sacrés et; en effet, il
 renouvela devant le Parlement de Berlin la plainte
 énergique de 1874: « De même que la question
@@ -2851,7 +2851,7 @@ l'armée, avec la Cour, avec la France. Pour des raisons
 qui n'étaient pas seulement d'ordre économique, les
 quelques industriels de Metz (ils étaient assez peu
 
-nombreus, l'industrie recherchant guère les enceintes
+[p. 129] nombreus, l'industrie recherchant guère les enceintes
 fortifiées où l'on est trop à l'étroit et le voisinage des
 frontières où l'on est vite en danger) transportèrent tout
 ou partie de leurs établissements de l'autre côté de la
@@ -2881,7 +2881,7 @@ de forges, M. Justin Worms, homme de lettres et banquier, M..Vever, bijoutier,' 
 musique: mais tous vieux Messins, Messins de famille
 
 l'e.xode
-et naissance, ou, quelques-uns, de fervente adoption,
+[p. 130] et naissance, ou, quelques-uns, de fervente adoption,
 non moins Messins que s'ils avaient en venant au
 monde respiré l'air de la place Sainte-Croix ou de la
 Porte Saint-Thlébault... «. annexion » dispersa toute
@@ -2914,7 +2914,7 @@ M. de BooteUler, les deux vlce-présldènts, MSI. qù|yeénè et
 Dommanget, le secrétaire, M. Durand de pistrofr, étalent tous
 partis pour France.
 
-avait à Mets habitants; le décembre 1871, Il
+[p. 131] avait à Mets habitants; le décembre 1871, Il
 in-folios banals, des noms de rues, des numéros de
 malsons, des noms de famille, des prénoms: c'est le
 a recensement » de la ville en 1869, nomenclatureadministrative, sèche et froide. Oui, mats regardez bien, et
@@ -2947,7 +2947,7 @@ VQsqy? ipsos possiderent; et, hier encore, interprètes
 tMiu sàts, fecphiïidmnm hoc sàlam tosqae Ipso* potsUUrent. »
 (Discours Cerlalls, TACITB, Hisl., IV,
 
-peut-être malicieux, mate non point infidèles, du vieux
+[p. 132] peut-être malicieux, mate non point infidèles, du vieux
 texte latin, de brillants polémistes alsaciens exerçaient
 leur verve aux dépens « des faméliques qui se sont
 abattus sur l'Alsace-Lorraine, au lendemain des désastres de 1870 » (1). Mais il semble bien que cette théorie
@@ -2975,7 +2975,7 @@ d'Allemagne; tous les autres, sauf quelques excep-
 un haut fonctionnaire allemand de Metz, et nous connaissons
 mieux encore ce que nous aurons à la place. (Cité par D'ELSTEI»,
 
-Luxembourgeois, quelques Belges, quelques Alsaciens), étaient de Metz même, ou du pays messin,
+[p. 133] Luxembourgeois, quelques Belges, quelques Alsaciens), étaient de Metz même, ou du pays messin,
 ou Lorrains des environs. Aujourd'hui, sur un petit
 groupe 37 habitants d'une rue ouvrière où prédomine pourtant l'élément lorrain, je trouve 16 Allemands immigrés; sur un autre ensemble plus considérable, 700 habitants d'un quartier pris au hasard, j'en
 relève a 16 qui sont étrangers au pays par leur naissance;
@@ -3006,7 +3006,7 @@ en moins, ce qui nous donne 48.6J5 habitants, soit à peu
 prés le chiffre d'avant la guerre.
 
 l'exode
-vrai qu'avec l'aide leurs compatriotes, des Banques
+[p. 134] vrai qu'avec l'aide leurs compatriotes, des Banques
 hypothécaires d'Allemagne, qui leur ont avancé probablement plus de trente millions, ils possèdent aujour-
 d'hui la moitié des immeubles de Mets, l'autre moitié
 appartenant des indigènes, restés dans le pays ou
@@ -3037,7 +3037,7 @@ il s'agit Ici de la maison familiale de M. Alfred Mésléres, de
 l'Académie française.
 ,.
 
-Les départs continuent. Point de semaine que des
+[p. 135] Les départs continuent. Point de semaine que des
 chargements de mobilier suivent cette route, et les
 Messins le savent bien, qui profitent du retour a vide
 pour faire venir leurs « commissions » de Nancy, « Il y
@@ -3069,7 +3069,7 @@ son Conseil municipal: le maire, Lorrain, quinze
 conseillers, Lorrains, trois autres qui sont d'assez bons
 
 l'exode
-ou de très bons Lorrains sans êtreLorrains de naissance,
+[p. 136] ou de très bons Lorrains sans êtreLorrains de naissance,
 dix-huit conseillers Allemands. Leur langue et leurs
 habitudes; le décor où ils se meuvent et tout ce qui
 reste de France dans leur vieille ville, la Cathédralo et
@@ -3095,7 +3095,7 @@ fécond, posséder ces habitants... » On en frémirait plus
 courage et jusque dans la tristesse fraternelle de ceux
 qui sont restés.
 
-Le 4 mars 1871, trois jours après la ratification des
+[p. 139] Le 4 mars 1871, trois jours après la ratification des
 Préliminaires de paix par l'Assemblée Nationale,
 M. de Beleastel, député de la Haute-Garonne, déposait
 le projet de loi suivant:
@@ -3121,7 +3121,7 @@ Nord. — Nous ne donnons Ici que l'essentiel du texte de M. de
 Beleastel: le préambule du projet et l'article 1-.
 
 l'exode
-étalent revenus en Afrique après leur libération; ceux
+[p. 140] étalent revenus en Afrique après leur libération; ceux
 qui étaient restés en Alsace y contaient leurs prouesses,
 familiarisaient leurs compatriotes avec les merveilles
 du pays où ils avaient servi, et ces histoires d'anciens,
@@ -3158,7 +3158,7 @@ Alger, Société angevine pour le placement de* colons en Algérie,
 Angers,; — Aug. Ronciére, Colonisation française de
 l'Algérie, Initiative bretonne, Salnt-Brleuc, 18», in*.
 
-qui naquit presque simultanément sur plusieurs points
+[p. 141] qui naquit presque simultanément sur plusieurs points
 du territoire: a fonder, en Algérie, un village pour
 chaque département français»,et qu'un notaire d'Alger
 développait en termes idylliques: « Là, s'élèvera un
@@ -3191,7 +3191,7 @@ méthode que l'Administrationalgérienne applique encore aujour-*
 d'bui, lorsqu'elle crée des villages nouveaux.
 
 l'exode
-l'Amérique, l'administration s'ingéniait à attirer les
+[p. 142] l'Amérique, l'administration s'ingéniait à attirer les
 Alsaciens chercheurs de fortune ou d'aventures, à les
 détourner du Nouveau-Monde vers ce monde africain
 encore plus nouveau. Le ministre de la Guerre fait
@@ -3219,7 +3219,7 @@ y retrouver un peu de la France perdue.
 (i) Kurttr und gtûndttcher Beschrteb ûbet die Kolonfe Afrlka,
 *«m Oebrauch der Auswanderer und Aaswanderangstmttgen,
 
-Le projet Beleastel était d'une simplicité spécieuse et
+[p. 143] Le projet Beleastel était d'une simplicité spécieuse et
 d'une générosité qui devaient séduire l'Ame populaire,
 à cette heure où, quoique vaincus, « les Français
 croyaient à la France » (i). Des approbations chaleureuses l'accueillirent. Le journal la Patrie, qui avait
@@ -3249,7 +3249,7 @@ nos malheurs... Cest d'offrir à nos concitoyens de l'Alsace et de
 la Lorraine une hospitalité digne de leur industrie et de leur
 
 l'exode
-la terre d'exil, ce n'est pas chez des étrangers que vous
+[p. 144] la terre d'exil, ce n'est pas chez des étrangers que vous
 allez transporter vos familles, vos industries, ce sont
 des frères qui vous ouvrent leurs bras... Et afin que la
 reconnaissance ne soit pas un poids trop lourd à nos
@@ -3275,7 +3275,7 @@ gratuitement des terres, on ne fera que de mauvaise
 colonisation, on recommencera la malheureuse expérience de 1848, beaucoup de millions seront dépensés
 en pure perte. M. de Beleastel, puis M. Lucet, député
 
-de Constantine, rapporteur de la loi, n'eurent pas de
+[p. 145] de Constantine, rapporteur de la loi, n'eurent pas de
 peine à triompher des arguments de l'opposant. Il ne
 s'agit pas de 1848: les émigrants d'alors, « c'était, en
 partie, le rebut des ateliers nationaux de Paris,... des
@@ -3308,7 +3308,7 @@ en Algérie est attribuée, à titre gratuit, aux habitants de l'Alsace
 et de la Lorraine qui voudraient conserver la nationalité française
 
 l'exode
-septembre, puis un décret, le 16 octobre, précisèrent
+[p. 146] septembre, puis un décret, le 16 octobre, précisèrent
 ou modifièrent quelques-unes des dispositions primitivement adoptées. Des commissions seraient constituées,
 à Belfort et à Nancy, pour recevoir les engagements,
 constater la moralité et l'aptitude des nouveaux colons;
@@ -3338,7 +3338,7 @@ Français, tandis que cette concession en outre, « pour objet de
 procurer a l'Algérie des colons dont elle a un si grand besoin
 pour assurer sa prospérité
 
-aux autres (i). Le nombre des départs allait augmenter
+[p. 147] aux autres (i). Le nombre des départs allait augmenter
 considérablement, et les charges de l'État avec lui.
 Pour les terres, on ne serait pas embarrassé. Entre le
 dépôt de la proposition Beleastel et le vote de la loi, un
@@ -3369,7 +3369,7 @@ culture de leur concession. — Voir Annexe VI, le texte de la loi
 du septembre et celui du décret du octobre.
 
 l'exode
-la loi du septembre, n'y suffirait certainement point.
+[p. 148] la loi du septembre, n'y suffirait certainement point.
 Ici aussi, l'imprévu s'en mêla: une suite d'événements,
 dont quelques-uns sont un peu oubliés aujourd'hui,
 quoiqu'ils se rattachent à l'histoire générale du désastre,
@@ -3400,7 +3400,7 @@ publiée dans le Droit (n* du décembre); la lettre d'un des jurés
 publiée dans le Journal des Débats du décembre; le Temps des
 novembre, 8 et décembre, etc...
 
-public, avaient acquitté les prévenus (14 et 34 novembre).
+[p. 149] public, avaient acquitté les prévenus (14 et 34 novembre).
 En vain M. Thiers, dans le message qu'il lut à l'Assemblée Nationale le 7 décembre, fit-il allusion à ces événements, « suppliant » la population d'être plus patiente,
 la justice plus stricte. Condescendance inutile. Trois
 jours après, dans une dépêche adressée à M. d'Arnim,
@@ -3433,7 +3433,7 @@ au Journal officiel. Le» dames de Mulhouse rappelèrent dans leur
 envoi l'exemple de cet officier et ce premier don isolé.
 
 l'exode
-Quelques jours plus tard, le 28, les Mulhousiennes
+[p. 150] Quelques jours plus tard, le 28, les Mulhousiennes
 écrivirent au président de la République, joignant à
 leur lettre un chèque de a'i.^S francs: « Vous l'accepterez comme l'obole de la veuve... » Puis, ce furent les
 dames de Saverno: francs, et celles de Bischwillcr:
@@ -3463,7 +3463,7 @@ d'autres artistes encoro, s'engagent à donner chacun
 Comité, initiateur de cette nouvelle forme de la souscription, que
 les députés des départements de l'Kst se chargèrent de recommander à toute la France ». Cf. Leroy, op. cit., pages 07-100.
 
-avoués de Château-Thierry souscrit i.SSo francs; les
+[p. 151] avoués de Château-Thierry souscrit i.SSo francs; les
 « officiers du bataillon d'infanterie de marine campé à
 Villencuve-l'Étang 1.600 francs; les employés au
 greffe du Conseil de préfecture de Lyon, une journée de
@@ -3493,7 +3493,7 @@ contre l'effort des initiatives individuelles et ratifiée par
 le vote de l'Assemblée, est un véritable arrêt de mort
 
 l'exode
-pour la souscription » (i). Elle avait déjà atteint plus
+[p. 152] pour la souscription » (i). Elle avait déjà atteint plus
 de six millions effectivement versés. Or, au mois de
 juillet, l'eînprunt de trois milliards ayant réussi, ces
 six millions se trouvèrent disponibles. Et ils furent, sur
@@ -3527,7 +3527,7 @@ elle peut recevoir une autre application et c'est cet excédent
 qui rut affecté aux Alsaciens-Lorrains. En deux fols: trois ralliions
 par la loi du décembre i8?a,le reste par la loi du 9 Janvier
 
-qu'au nom d'un groupe, mais de ce groupe il fut l'Ame.
+[p. 153] qu'au nom d'un groupe, mais de ce groupe il fut l'Ame.
 Un comité de quatre membres existait depuis quelque
 temps, constitué par M. Mannberguer, Strasbourgeois,
 banquier à Paris, ce pour venir en aide aux bombardés
@@ -3561,7 +3561,7 @@ Sorbonne, Cuvler, sous-gouverneur de la Banque de France, etc.
 s'ouvrit le »3 avril 1854.)
 
 l'exode
-Alsaciens-Lorrains, dont le souvenir prestigieux subsiste, nullement effacé par les « sensationnelles » collections qui se sont offertes depuis lors à la curiosité
+[p. 154] Alsaciens-Lorrains, dont le souvenir prestigieux subsiste, nullement effacé par les « sensationnelles » collections qui se sont offertes depuis lors à la curiosité
 publique; et ce furent a45.ooo. francs pour les protégés
 de la Société en Algérie, pour les maisons que
 M. d'Haussonville voulait leur faire construire, pour les
@@ -3593,7 +3593,7 @@ F. Coppée, A. Assolant, A. Houssaye, A. Barbier, Erekmann-
 Chàlrian, H. Malot, Tb. Gautier, Lud. Halévy, Th. de Banville,
 E. Legouvé, E. About, F. Passy, L. Ratlsbonne, etc.
 
-comités qui se formèrent alors, beaucoup de leurs
+[p. 155] comités qui se formèrent alors, beaucoup de leurs
 compatriotes, Algériens d'avant la guerre, dont les
 mains se tendaient vers eux: le D'Gros et le Bruch,
 le procureur général Kuenemann, le président Zeys, le
@@ -3621,7 +3621,7 @@ d'Alger, le troisième comme avocat, à Alger également,
 (i) Aujourd'hui, procureur général prés la Cour d'Appel de Pau.
 
 l'exode
-Boeraer, substitut à Saverne, procureur de la Répu-
+[p. 156] Boeraer, substitut à Saverne, procureur de la Répu-
 Mais, dans le désarroi de ces jours tragiques, quelles
 que fussent ces bonnes volontés, elles ne pouvaient
 suffire à toute la tâche. Les immigrants arrivaient,
@@ -3660,7 +3660,7 @@ Tizl-Ouzou. (M. Poulet, substitut du procureur général à Metz,
 ne resta que quelques mois en Algérie, comme avocat général
 à Alger: voir page isa, note
 
-ou les Installait dans les mauvaises masures en pierres
+[p. 157] ou les Installait dans les mauvaises masures en pierres
 sèches d'un village kabyle abandonné; quelquefois, par
 une heureuse chance, comme à Bou-Khanefis, un ancien
 pénitencier militaire qu'on n'utilisait plus que pour les
@@ -3693,7 +3693,7 @@ gérie, opération compliquée, qu'ils simplifiaient en ven-
 .
 
 l'exode
-dant vite et mal,à l'heure du départ. Point de mobilier.
+[p. 158] dant vite et mal,à l'heure du départ. Point de mobilier.
 L'administration militaire met à leur disposition des
 châlits réformés, avec lesquels Ils se font des lits, des
 tables, des bancs. Point de vêtements. Elle puise dans
@@ -3722,7 +3722,7 @@ les charrues, non sans quelques déceptions parfois: les
 vingt charrues du village de La Réunion, près de
 Bougie, très belles et qui ont coûter fort cher, sont
 
-beaucoup trop lourdes pour les boeufs d'Algérie; il en
+[p. 159] beaucoup trop lourdes pour les boeufs d'Algérie; il en
 faudrait trois paires pour les conduire, et elles sont
 restées sur la place du village.
 Mais ce n'étalent que contretemps sans gravité, occasions de plaisanterie, raisons ou prétextes à réclamations. Malgré quelques inadaptations risibles ou pour
@@ -3747,7 +3747,7 @@ et tous ceux qu'on a dénommés en souvenir: Strasbourg, Metz, Colmar, Belfort, 
 Sainte-Marie-aux-Mines, Marsal, Landser, Bltcbe,
 Eguisheïm, Altkirch, Ribeauvillé, Obernai, Rouffacb,
 
-La Robertsau (t); je ne pouvais songer à les voir tous;
+[p. 160] La Robertsau (t); je ne pouvais songer à les voir tous;
 mais, ambitieux de recueillir, où que les ait jetés le
 vent du désastre, les épaves l'Alsace dispersée,
 dussé-je limiter mon pèlerinage à trots ou quatre de ces
@@ -3777,7 +3777,7 @@ Uorbourg, Rouflach, la Robertsau, il fallait un Alsacien
 Dans le département d'Alger, à 48 kilomètres à l'est d'Alger.
 Centre de colonisation officielle.
 
-consultatifde colonisation relatif à la création de Belle-
+[p. 161] consultatifde colonisation relatif à la création de Belle-
 Fontaine: il faut « garantir la sécurité du pays par le
 peuplement de colons français Il faut « établir entre
 la Mitldja et Dellys une solide barrière de villages fortifiés, c'est par ce chemin seul que l'insurrection a
@@ -3805,7 +3805,7 @@ Ils.se rappellent la construction de l'église, avec ses
 (i) 96 octobre 1871 (Archives du Gouvernement général).
 
 l'exode
-créneaux et sa citerne. Les « cinquante feux pour cent
+[p. 162] créneaux et sa citerne. Les « cinquante feux pour cent
 fnsils » me reviennent à la mémoire, et aussi ce mot du
 maréchal Bugeaud: « Les cultivateurs paisibles ne
 s'expatrient pas sur un sol qu'ils ne peuvent cultiver
@@ -3837,7 +3837,7 @@ Monsieur Trouard, und Helje desùl » (i) et tous
 (i) a Deux sous de mélasse, et une image avec! Ilelje: originairement, lletllgenblld, image de saint; d'où, dans la langue
 populaire, toute Image coloriée.
 
-les coins et recoins du village, la Hintergmse,
+[p. 163] les coins et recoins du village, la Hintergmse,
 YRntenpfuhl, le MCthlberg, tout cela bondit et rebondit
 et se heurte dans notre conversation précipitée; et si
 je sais maintenant que sur l'emplacement de la brasserio Haag y avait jadis une fabrique de garance
@@ -3869,7 +3869,7 @@ que la tentative ne fût trop longue à produire d'heureux
 (i) A 4 kilomètres à l'ouest de Tizl-Ouzou. Centre de coloni-
 
 l'exode
-résultats? Comprit-il, après expérience, que d'autres
+[p. 164] résultats? Comprit-il, après expérience, que d'autres
 sauraient mieux que lui recruter des agriculteurs? ou
 bien, qu'à lui seul il ne pourrait pas suffire longtemps
 aux dépenses nécessaires, tandis que la Société de
@@ -3899,7 +3899,7 @@ pourvoira les famiUes de maisons, de cheptels et d'instruments
 aratoires,assureraleur subsistance Jusqu'à la première récolte,etc.,
 le tout à litre d'avances, dont le remboursement doit lui permettre de réaliser d'autres créations du même genre. (Le commandant Riff disait, à propos d'un de ces villages: ne faut
 pas qu'Azib-Zamoun devienne un hôtel où on ne pale pas.
-Quant au colon, Il s'engage résider sur ses terres et les cultlparatt-il, le service rendu n'était pas en rapport avec
+Quant au colon, Il s'engage résider sur ses terres et les [p. 165] cultlparatt-il, le service rendu n'était pas en rapport avec
 la dépense, la Société fut plus économe construisit
 sans véranda. Aussi, aujourd'hui encore, le long de
 l'unique rue de Bou-Khalfa, les maisons Dollfus et les
@@ -3934,7 +3934,7 @@ concédé en 1873 et auquel elle renonçait à ce moment même
 achevée entre Constantlne et Aîn-Tlnn, etc.)
 
 l'exode
-«rd'Haussonville » ou « Dollfus les maisons de
+[p. 166] «rd'Haussonville » ou « Dollfus les maisons de
 Bou-Khalfa ont gardé leur modestio un peu triste de la
 première heure, commo si elles attendaient toujours un
 
@@ -3963,7 +3963,7 @@ d'Alger à Del lys et d'Alger Fort-National par Tizi-Ouzou. Centre
 de colonisation privée.
 (a) Eug. Hcpp (Archives de la Société de protection).
 
-muslquo le soir mais « tout le pays, jusqu'à Dellys
+[p. 167] muslquo le soir mais « tout le pays, jusqu'à Dellys
 et à Tizl-Ouzou, s'est ému et a parlé de ce piano, chose
 nouvelle dans ces parages ». Trois des malsons.sont
 affectées aux « services publics l'une au représentant de la Société, une seconde au géomètre chargé de
@@ -3993,7 +3993,7 @@ arrive du Jardin d'Essai, à Alger, et une grande caisse,
 il) Ibld., a janvier
 
 l'exode
-recouverte d'un drap, avec des jouets, venus de Paris:
+[p. 168] recouverte d'un drap, avec des jouets, venus de Paris:
 la fête fut « aussi éclatante de jolp que de lumières ».
 Et te lendemain, jour de Noël, le desservant Bordj-
 Menalel vint dire la messe dans la salle même du
@@ -4026,7 +4026,7 @@ louée dans la maison du colon Sand leur servit d'oratoire. En
 1884, le pasteur de Tizl-Ouzou exprima le voeu que l'église d'Haussonvillérs fût soumise ce régime du slmultaneum qui est bien
 connu en Alsace (l'église servant tour à tour aux deux cultes)
 
-Marchai, et Starck, et Zlngraff, et Marlzloff, tous
+[p. 169] Marchai, et Starck, et Zlngraff, et Marlzloff, tous
 ceux-là connaissaient depuis longtemps l'agriculture,
 ils étaient déjà « colons » au pays, comme dit un de
 mes interlocuteurs. Mélange, on le volt, d'éléments
@@ -4055,7 +4055,7 @@ Mesloug, de Bergheim,celui de Datna, de Walbourg. J'en trouve
 une soixantaine d'autres, dans tous les emplois, garde-frein, ajus-
 
 l'exode
-rement, mais largementrémunérateurs,avaient détourné
+[p. 170] rement, mais largementrémunérateurs,avaient détourné
 beaucoup de colons de la colonisation. Ci, une population mal recrutée aurait certainement montré une
 résistance moindre, Haussonvillers s'est maintenu, et
 la poussée des Arabes qui, depuis plusieurs années,
@@ -4085,7 +4085,7 @@ que la partie de la ligne qui est dans la province d'Alger, a été
 construite par un Messin, et l'autre, celle qui est dans Constantlne, par un Wissembourgeots.
 (1) Entre Haussonvillers et Bou-Khalfa.
 
-commission devant laquelle comparaissaient les futurs
+[p. 171] commission devant laquelle comparaissaient les futurs
 colons de la Société de protection, à la mairie de
 Nancy (i), se montra-t-elle particulièrement sévère dans
 son examen? Peut-être, si j'en crois quelques-uns de
@@ -4117,7 +4117,7 @@ derlln, professeur à la Faculté de droit de Nancy, et de M. Penot,
 secrétaire général de la Société.
 
 l'exode
-maître, à Mulhouse, « chez André Koechlin ». La
+[p. 172] maître, à Mulhouse, « chez André Koechlin ». La
 guerre survient; la prise de possession par les Allemands; an corps de garde à l'entrée de la ville. On
 habitait Brunstatt, un faubourg; il fallait montrer « sa
 passe » tous les jours, en allant au travail, en revenant. Une insolence du factionnaire, une mauvaise
@@ -4146,7 +4146,7 @@ compagnons et consolateurs de l'exode. Alsaciennes
 place, dans cette jolie maison blanche où le comte
 d'Haussonville installait son bureau, lorqu'il venait au
 
-Camp, et qu'il depuis, offerte à la commune (i).
+[p. 173] Camp, et qu'il depuis, offerte à la commune (i).
 Alsacien aussi, le premier instituteur, M. Schoeffler,
 ancien élève de l'école normale de Colmar, instituteuradjoint à Wintzenheim avant la guerre, — et qui
 n'enseigna pas seulement les petits, car, jour,
@@ -4177,7 +4177,7 @@ les Greffulhe avalent, avec le comte d'Haussonville, participé aux
 frais de construction et d'entretien de cette école (F. Mannber-
 
 l'exode
-deux ans, dans le massacre de Fez. Tous ils en sont, de
+[p. 174] deux ans, dans le massacre de Fez. Tous ils en sont, de
 là-bas, et, presque tous, de deux mêmes villages, Seltz
 et Belnheim, dans l'arrondissement de Wissembourg.
 Tous ils en sont, même les byles: je n'ai pas
@@ -4209,7 +4209,7 @@ a Certainement, bien sûr 1 » Il est vrai qu'on cite un des Alsaciens
 d'ici qui peut tenir tous les discours du monde en allemand et en
 kabyle, mais, en français, point.
 
-village où il y a pas de religion, c'est rien m'a dit le
+[p. 175] village où il y a pas de religion, c'est rien m'a dit le
 Bernard; les processions, spectacle inconnu ailleurs en
 Algérie, sont une des joies du Camp-du-Maréchal, et
 même, ces jours-ci, à la dernière Fête-Dieu, la fanfare
@@ -4241,7 +4241,7 @@ qui porte ces mots: d'un côté, ALSACB, l'autre,
 LOBRAINB; parler de Wlsscmbourg avec M. Eininger,
 de Saverne avec Streicher, de Trimbach avec Kast
 
-l'exode-
+[p. 176] l'exode-
 Mathieu, d'Etlendorf avec Muller Xavier, le gardechampêtre, et, tout en causant, répondre par un salut
 militaire aux Arabes qui passent, les jambes pendantes,
 sur leurs mules, suivre longuement du regard, dans le
@@ -4298,7 +4298,7 @@ i.too) sont restés. Les uns ont continué la lutte avec le
 sol, énergiquement, victorieusement, eux-mêmes ou
 
 l'exode
-leurs descendants étant toujours « en possession » de
+[p. 178] leurs descendants étant toujours « en possession » de
 la concession primitive. Les autres, abandonnant
 l'agriculture, se sont créé des situations honorables,
 souvent brillantes, dans le commerce, dans l'industrie,
@@ -4324,7 +4324,7 @@ avant 1871, l'Algérie avait attiré beaucoup d'éléments
 étrangers; elle a continué, depuis quarante ans, à
 séduire, à absorber, à assimiler. Certes, les apports
 
-(1) Séance du Comité, du 96 octobre (Archives du Gouvermoraux de l'individu dans la collectivité, d'une petite
+(1) Séance du Comité, du 96 octobre (Archives du [p. 179] Gouvermoraux de l'individu dans la collectivité, d'une petite
 collectivité dans une collectivité plus grande, échappent
 aux évaluations précises. Il est permis d'affirmer,
 pourtant, que dans le creuset où de tant d'éléments
@@ -4355,7 +4355,7 @@ Cf. dépêche de l'amiral de Gueydon, gouverneur général, au
 préfet de Constantlne Juin 1831): « Il faut par tous les moyens
 
 l'exode
-graves, raison profonde qui inspira les de Beleastel, les
+[p. 180] graves, raison profonde qui inspira les de Beleastel, les
 Dollfus, les d'Haussonville, les Wolowski, et d'autres
 initiatives, et d'autres' dévouements moins notoires.
 Oui, il fallait « tout faire dans l'immensité du
@@ -4384,7 +4384,7 @@ faire réussir ces villages alsaciens-lorrains qui resteront comme la
 preuve de l'attachement de la France pour les provinces qu'elle a
 perdues. » (Archives de la Société de protection)
 
-Industries qui se sont transportées sur le territoire
+[p. 183] Industries qui se sont transportées sur le territoire
 demeuré français; petites villes qui ont perdu, avec une
 partie de leur population, leur caractère et leur âme;
 grandes villes déjà atteintes ou de plus en plus menacées par l'invasion administrative, militaire, commerciale d'outre-Rhin; agglomérations « indigènes » toujours compactes où 1' « immigré » se hasarde sans
@@ -4407,7 +4407,7 @@ Rehm... Ici aussi, comme à Phalsbourg, « tout le
 monde est parti la ville a été « décapitée ». De la
 
 l'exode
-vieille bourgeoisie française, il ne reste plus que sept ou
+[p. 184] vieille bourgeoisie française, il ne reste plus que sept ou
 huit familles, et qui meurent: les filles ne se sont pas
 mariées, les fils ne sont plus là. Industriels, fonctionnaires, officiers: tout ce petit monde wissembourgeois
 était attaché d'un même coeur aux mêmes traditions et
@@ -4434,7 +4434,7 @@ interlocuteurs: expression concise, imagée, doulou-
 a plus qu'au cimetière ». Là, du moins, à côté du monument élevé «Aux soldats français — nos frères —
 morts pour ta patrie il y a encore des Veling et des
 
-Hormis, des Zoegger et des Gauckler, des Boell et des
+[p. 185] Hormis, des Zoegger et des Gauckler, des Boell et des
 Weber, des Apffel, des Scherer, des Volpert, des
 Ehrweîn, — des noms qu'on a retrouvés presque tous,
 depuis la guerre, dans l'Annuaire de l'armée française.
@@ -4467,7 +4467,7 @@ symbolique. Un des Wissembourgeois les plus attachés
 de quitter, lui aussi, Wissembourg et l'Alsace; or,
 
 l'exode
-l'héritier d'une grande partie de sa clientèle est
+[p. 186] l'héritier d'une grande partie de sa clientèle est
 de ses employés, originaire d'au-delà de l'ancienm
 frontière, et chez qui l'on voit, pendue au mur de soi
 bureau, avec un portrait de Guillaume II, une «repro
@@ -4501,7 +4501,7 @@ On est trop loin de l'ancienne frontière, trop près de la
 nouvelle; et puis, une digue encore puissante protège,
 presque sans qu'elles aient à se défendre, les villes et
 
-les campagnes de cette région: leurs habitudes et leur
+[p. 187] les campagnes de cette région: leurs habitudes et leur
 langue, purement françaises, qui rebutent l'Allemand,
 même colonisateur. Ce n'est plus le Palatinat qui se
 déverse sur l'Alsace, mais la Lorraine sur la France.
@@ -4531,7 +4531,7 @@ Benoit, tailleur de pierre, s'en fut jusqu'à Bordeaux;
 Courteau Laurent, menuisier, n'a pas voulu rester,
 
 l'exode
-« à cause de ses trois fils — vous devinez pourquoi, — il est parti avec eux à Nancy; Grosjean Jean-
+[p. 188] « à cause de ses trois fils — vous devinez pourquoi, — il est parti avec eux à Nancy; Grosjean Jean-
 Pierre, vigneron, parti à Bezange; Parisot Silvain?
 garde-forestier à Champënoux; Rose Masson? marchande de bonbons à Essey-les-Nancy; Lefèvré Charles?
 chef de musique à Paris; Lhote, le charpentier? Nancy;
@@ -4560,7 +4560,7 @@ avant la guerre, s'est vendue trois mille vers 1880...
 On partait... Souvent, pour que l'administration allemande Ignorât plus longtemps la décision prise et ne
 compliquât pas de ses tracasseries les autres embarras
 
-du départ, on allait faire sa déclaration d'option
+[p. 189] du départ, on allait faire sa déclaration d'option
 Moncel, ou à Nancy. On partait... On loua des
 logements, quand on en put trouver, à Arracourt,
 revenait ici cultiver son champ; mais, parfois, les
@@ -4588,7 +4588,7 @@ et l'est restée. Elle n'est pas une formule emphatique: tout ce
 livre en démontre le sens précis. Français par la naissance, les
 optants devenaient, par cet acte, une deuxième fols Français.
 
-Vezouse. Plusieurs avaient déjà opté à Raon-sur-
+[p. 190] Vezouse. Plusieurs avaient déjà opté à Raon-sur-
 Plaine, le premier village qu'ils rencontraient à la
 descente des Vosges, mais Raon-sur-Plaine, n'ayant
 pas d'industrie, ne les retenait pas au passage, ils
@@ -4617,7 +4617,7 @@ nationalité française et fixer son domicile à Raon-
 (1) fins exactement: Lellembach, prés de Salnl-Qulrtn. Mais la
 dénomination: 1 Verreries de Satnt-Quirln est d'usage courant.
 
-l'Étape du 15 février au 9 juin, cent vingt
+[p. 191] l'Étape du 15 février au 9 juin, cent vingt
 familles sont inscrites, qui de cinq, qui de sept, qui de
 .neuf enfants; du 9 juin au septembre, cent quatre
 familles; ici, seize familles; là, vingt-six; ailleurs,
@@ -4647,7 +4647,7 @@ toutes les difficultés, les générosités, lés tristesses de
 l'exode: des comptes de la Préfecture avec ta Compagnie de l'Est, émigrants transportés de Neuf/château
 à Langres le 20 juillet 1871,9) de Neufchftleau à Gray
 
-l'exode
+[p. 192] l'exode
 — le relevé des opérations du Comité de Saint-
 Dié: 1.390 places de chemins fer et voitures:
 2.87} fr. 25 à recouvrer sur le gouvernement français
@@ -4680,7 +4680,7 @@ ailleurs, aboutit 4 Cornlmonl. Mais il a souffert de trop de privations, Il tomb
 jours après, à Cornlmonl, soigné chez un autre Alsacien, qui n'a
 pas voulu être dédommagé de ses frais.
 
-replacer ou de M. Windenberger, dont le traitement,
+[p. 193] replacer ou de M. Windenberger, dont le traitement,
 comme adjoint à Rarabervillers, est inférieur de près
 de moitié à celui qu'il touchait comme titulaire à
 Ballersdorf (Haut-Rhin), ou de M. Eschenbrunner, exinstituteur à Lixheim, nommé au Saulcy (Vosges), où il
@@ -4712,7 +4712,7 @@ leur modeste position... » (5 avril 1873, Archives départementale»
 des Vosges)
 
 l'exode
-Vosges. Mais le ministre, consulté par le préfet, soulève
+[p. 194] Vosges. Mais le ministre, consulté par le préfet, soulève
 des objections, a il lui semble pas qu'il y ait dans
 les Vosges des centres industriels assez importants,
 estime, en outre, que l'affluence des émigrants dans ce
@@ -4742,7 +4742,7 @@ autrefois aux industries a finisseuses » d'Alsace. Il ne
 
 (4) Il faut entendre par Mulhouse et sa région, Cernay,
 
-pouvait plus venir à elles. Elles vinrent à lui. Quelques
+[p. 195] pouvait plus venir à elles. Elles vinrent à lui. Quelques
 ..
 industriels haut-rhinois et vosglens s'unirent, décidèrent la création d'un établissement de blanchisserie et
 de teinturerie sur le versant français des Vosges. Sans
@@ -4771,7 +4771,7 @@ accueillir dignement l'avenir qui s'offrait. Elle demanda
 nouveaux habitants n'ayant ni culture ni récolte elle
 
 l'exode
-décida de créer des rues pour « relier la cité ouvrière à
+[p. 196] décida de créer des rues pour « relier la cité ouvrière à
 la commune de Thaon d'agrandir le cimetière, de
 « tripler les émoluments du personnel enseignant de
 payer un cantonnier communal elle dut pourvoir à
@@ -4801,7 +4801,7 @@ microcosme où la sagacité de l'ethnologue et du sociologue s'exercerait avec f
 
 (1) Cf. L. LArritie. Rapport... cité, page
 
-vivent en bonne harmonie, sans avoir encore perdu les
+[p. 197] vivent en bonne harmonie, sans avoir encore perdu les
 caractères particuliers qu'elles tiennent de leurs
 origines toutes proches, une diversité qui apparaît
 jusque dans leurs habitudes d'existence et de travail,
@@ -4831,7 +4831,7 @@ on disait de l'un d'entre eux (a), avaient chacun son
 à Thaon du moins.
 
 l'exode
-dimanche de méditation. Le souvenir du pasteur
+[p. 198] dimanche de méditation. Le souvenir du pasteur
 Oberlln, le célèbre éducateur du Ban-de-la Roche (i), a
 continué de vivre parmi eux; les moins Instruits mêmes
 ne l'ignorent point; on trouve dans plusieurs familles
@@ -4860,7 +4860,7 @@ des choses, l'heureux effet de quelque « révocation de
 (i) Jean-Frédéric Oberlin, à Strasbourg en 1740, pasteur à
 Waldersbach, prés de Rothau, pendant cinquante-neuf ans.
 
-l'Édit de Nantes » à rebours? Ou voudrait croire à la
+[p. 199] l'Édit de Nantes » à rebours? Ou voudrait croire à la
 réalité complète de ces Images réconfortantes. Mais je
 ne puis. Que la statistique cotonnlère du Hayon des
 Fosses indique quatre fols plus de broches et trois
@@ -4889,7 +4889,7 @@ de regret. Ne point penser d'une pensée constante à la
 (i) Cf. L. LAFFITTB, Rapport... cité, passlm.
 
 l'exode
-diminution subie, ce serait y acquiescer du coeur, se
+[p. 200] diminution subie, ce serait y acquiescer du coeur, se
 replier encore davantage. Même l'élan généreux
 l'exode et tout ce qui d'Alsace et de Lorraine continue
 de vivre dans la vie française, même l'admirable
@@ -4902,7 +4902,7 @@ plus araère la douleur de les avoir perdus.
 
 1914.
 
-L'auteur, très modéré, des lettres tFAlsace (t) qui parurent
+[p. 205] L'auteur, très modéré, des lettres tFAlsace (t) qui parurent
 dans i'Augsburger AUgemeine Zeltung, a rappelé en ces
 termes, peu de temps après l'événement (i8?4-35), l'impression produite en Alsace par l'obligation immédiate du
 service militaire, et quelles furent les conséquences de
@@ -4927,7 +4927,7 @@ qui pouvait les faire marcher demain contre leurs propres
 (i) Voir plus haut, page ao, et a Vtndex: Aus dem Hlsass.
 
 l'exode
-frères. 11 faut savoir combien étalent étroits, dans les
+[p. 206] frères. 11 faut savoir combien étalent étroits, dans les
 dernières années particulièrement, les rapports militaires
 qui unissaient l'Alsace à la Franco; il n'y avait pas une
 famille chez nous qui ne comptât dans l'armée française
@@ -4958,7 +4958,7 @@ devrait, à mon avis, se résumer en deux points: 1* Autonomie administrative de
 
 (a) Reproduite dans le Temps du «4 novembre
 
-facultatif pour tous ceux qui sont nés antérieurement à
+[p. 207] facultatif pour tous ceux qui sont nés antérieurement à
 l'annexion.
 « Celte exemption équivaudrait à remplacer en Alsace
 pendant dix-huit années environ (t) le service obligatoire
@@ -4989,7 +4989,7 @@ noble, de plus respectable chea les Alsaciens? car les Alsaciens, s'ils sont dig
 (i) Le délai partant de la date du traité. (Note de l'auteur de la
 
 l'exode
-donner l'Alsace, seraient méprisables, en subissant leur
+[p. 208] donner l'Alsace, seraient méprisables, en subissant leur
 sort, de ne pas ressentir, au lendemain de la défaite, la
 douleur de la conquête. Les Allemands eux-mêmes les
 mépriseraient,s'ils changeaient de patrie comme on change
@@ -5023,7 +5023,7 @@ nulle manière encouru la responsabilité.
 
 (i) Reproduite dans le Temps du » décembre 1871.
 
-« Mats paraîtrait qu'on se retranche à Berlin, pour ne
+[p. 209] « Mats paraîtrait qu'on se retranche à Berlin, pour ne
 rien concéder, derrière l'article $7 de la Constitution, qui
 dit que tout Allemand doit le service militaire et ne peut
 se faire remplacer dans l'accomplissement de ce devoir. Or,
@@ -5058,7 +5058,7 @@ intention le principe général soit aboli, elle demande que,
 le principe maintenu, l'on en diffère la mise en vigueur
 quant à elle, durant une période de temps suffisante pour
 
-qu'elle échappe à cette servitude horrible, à mépris
+[p. 210] qu'elle échappe à cette servitude horrible, à mépris
 d'elle-même qu'on voudrait lui infliger,,.
 « Si l'on juge qu'après avoir rois l'Alsace dans l'état où
 elle se trouve, après avoir porté de fond en comble
@@ -5094,7 +5094,7 @@ elle avait contre elle, en décembre dernier, d'être trop
 sensée. Eh bien, ne pourrait-on pas la ressaisir en partie et
 déolarer que l'Alsace, si ce n'est pas quant à son territoire
 et à sa constitution politique, sera reconnue neutre au
-moins dans la personne de ses habitants?... Et si cette ncutrallté des habitants pouvait s'étendre plus tard, d'un
+moins dans la personne de ses habitants?... Et si cette [p. 211] ncutrallté des habitants pouvait s'étendre plus tard, d'un
 commun accord entre la France et l'Allemagne, jusqu'à la
 Forêt-Noire, formant une zone de paix et de réconciliation
 entre les deux peuples unis et non plus séparés parla
@@ -5114,7 +5114,7 @@ d'Allemagne devraient le comprendre... »
 (i) Le délai serait, selon nous, insuffisant, ail était inférieur
 douze années partant d'octobre (Note de l'auteur de lettre)
 
-«... Quels que puif sent être les résultats de l'option, dit la
+«... [p. 212] Quels que puif sent être les résultats de l'option, dit la
 Provincial Correspondent, (i) les desseins et les espérances
 de l'Allemagne atteindront leur but. Si la nation allemande,
 comme prix de ses sacrifices et de ses combats, a fait de la
@@ -5139,7 +5139,7 @@ acquises et ne peuvent être mises en question par les résultats de l'option. L
 (i) Citée par le Journal de* Débats, du 8 octobre 1879. Voir
 plus haut, page a).
 
-anciens pays-frontières et de ses puissantes forteresses;
+[p. 213] anciens pays-frontières et de ses puissantes forteresses;
 la force et le dévouement de la nation, l'excellence éprouvée
 de nos institutions militaires et de notre administration de
 la guerre, la sagesse et la fermeté du gouvernement de
@@ -5162,7 +5162,7 @@ plus et que la population acquière bientôt avec orgueil et
 satisfaction la conscience d'être rentrée dans une pleine
 communauté d'existence avec l'empire allemand. »
 
-Le traité de Francfort était formel, et l'on ne pouvait pas
+[p. 214] Le traité de Francfort était formel, et l'on ne pouvait pas
 contester que l'Étal annexant eût le droit d'exiger des
 optants un transfert réel de leur domicile en France* (t)
 Mais, depuis la signature du traité, l'Allemagne en avait
@@ -5185,7 +5185,7 @@ départ. D'autre part, on a plus haut quelle émotion
 
 (1) Cf. O. May, op. cit., pages itfi et suivantes. — Voir plus haut,
 
-soulevèrent dans le pays les prescriptions relatives à
+[p. 215] soulevèrent dans le pays les prescriptions relatives à
 l'incorporation immédiate des recrues alsaciennes et lorraines. Ces diverses circonstances rendaient l'opinion (on
 ne parlera ici que de l'opinion hors de France) particulièrement impressionnable aux nouvelles de l'émigration.
 La Tages Presse de Vienne « fait un tableau navrant de
@@ -5220,7 +5220,7 @@ nous pourrions trouver un exemple d'une calamité aussi
 (1) Journal de* Débats, du 3 octobre
 
 ,
-« Il n'y a qu'un petit nombre de nos jeunes émigrants des
+« Il [p. 216] n'y a qu'un petit nombre de nos jeunes émigrants des
 voilures de 3* classe, nous écrit-on, qui connaissent parfaitement la langue française et cependant l'intensité de
 leur amour pour la France et de leur haine pour leurs
 nouveaux maîtres, qui sont du même sang et qui parlent
@@ -5250,7 +5250,7 @@ néanmoins conserver à leurs enfants la nationalité française, le gouvernemen
 d'accepter l'option de ces enfants, quoique validée par
 l'autorité de leurs tuteurs naturels, à moins que la famille
 
-entière ne parte pour l'exil. » (i)— Le Preeman, de Dublin:
+[p. 217] entière ne parte pour l'exil. » (i)— Le Preeman, de Dublin:
 « On prétend que les Français ne sont point colonisateurs.
 Ce qui est certain, c'est que les populations qui ont vécu
 de longues années sous la loi française conservent des
@@ -5276,7 +5276,7 @@ quelques-unes de ces opinions étrangères. (3)
 (a) Journal de* Débats, du 5 octobre 1879.
 (1) Article signé HKMRY AROJT, ld., Ibld.
 
-La frontière établie par le traité de Francfort était une
+[p. 218] La frontière établie par le traité de Francfort était une
 frontière (t) économique en même temps que politique. Non
 point qu'il en fût nécessairement ainsi. Mais la guerre avait
 rais Un au traité de commerce conclu en entre la France
@@ -5300,7 +5300,7 @@ délégués de l'industrie alsacienne, Aug. Dollfus, Spoerry,
 (1) Voir plus haut, page page 30, pages et et suivantes.
 (1) Voir plus haut, pages 65 et O. MAY, pages ifl et afo.
 
-Marin,—puis,article du Traité de paix) ne fut concédée par
+[p. 219] Marin,—puis,article du Traité de paix) ne fut concédée par
 M. Thiers qu'en échange d'avantages auxquels il attachait
 avec raison une grande importance: évacuation anticipée
 de six départements (Aisne, Aube, Cùte-d'Or, Haute-Saône,
@@ -5318,7 +5318,7 @@ de la part de la France ». (1) M. Thiers a rendu compte luimême de ces diverse
 réciproque dans son message du 7 décembre 1831 à l'Assemblée Nationale (dont il est question également, à propos de
 faits d'un autre ordre, page ifo du présent livre).
 
-Pour consacrer aux yeux de tous celte union de l'Algérie
+[p. 220] Pour consacrer aux yeux de tous celte union de l'Algérie
 et de l'Alsace (t), on songea à offrir un siège de député
 d'Alger à l'un des députes alsaciens. Il convient de rappeler
 Ici les diverses circonstances qui suggérèrent ce projet,
@@ -5381,7 +5381,7 @@ autres, individuelles, qu'ils envoyèrent l'Assemblée Nationale en
 pour prolester contre l'éventualité d'une restauration de la
 
 l'êxode
-D'autre part, à ce moment même, les deux sièges
+[p. 222] D'autre part, à ce moment même, les deux sièges
 députés d'Alger devenaient vacants. En effet, Alger aval!
 élu comme ses représentants à l'Asscrabléo Nationale Gara
 bclta et Garibaldi. Or, Gambclta, élu par plusieurs départements, avait opté pour le Bas-llbin et suivi le sort des
@@ -5418,7 +5418,7 @@ Alsaciens et des Lorrains de quitter le sol natal, préférant
 (1) «apport de M. Vente aur l'élection de Garibaldi à Alger,
 Journal officiel du mars
 
-l'exil à l'humiliation de vivre sur le sol étranger, et par
+[p. 223] l'exil à l'humiliation de vivre sur le sol étranger, et par
 l'Assemblée Nationale d'offrir à ces émigrants 100.000 hectares en Algérie. La Chambre, en acceptant la proposition
 Beleastel, a rempli un devoir, nous de faire le nôtre
 ayant à élire nos représentants, si nous en prenons un
@@ -5472,7 +5472,7 @@ tous les bons offices réclamés par leur situation.
 
 (1) Voir plus haut, pages {5-ifr.
 
-terres de parcours, dont l'étendue sera proportionnée au
+[p. 225] terres de parcours, dont l'étendue sera proportionnée au
 chiffre de la population présumée.
 5. — Chaque chef de famille sera mis, par les soins de
 l'administration, en possession de son lot urbain et rural,
@@ -5502,7 +5502,7 @@ Lorraine qui voudront profiter du bénéfice de la loi du
 septembre 1831, auront à produire, devant les commissions d'émigration, Instituées à l'article premier de ladite
 
 l'exode
-loi, une expédition en forme de la déclaration qu'ils doivent
+[p. 226] loi, une expédition en forme de la déclaration qu'ils doivent
 faire auprès de l'autorité municipale du lieu de leur domicile, aux termes de l'article a du traité du 10 mal 1871, pour
 conserver la qualité de citoyen français. Ce titre sera
 déposé, à l'arrivée des émigrants dans la colonie, au greffe
@@ -5531,7 +5531,7 @@ déchéance, il sera procédé conformément aux règles établies
 de tous impôts qui pourraient être établis sur la propriété
 5. — Chaque colonie sera constituée en commune de plein
 exercice aussitôt l'arrivée dés deux tiers des habitants qui
-doivent la former. En conséquence; les conditions de peuplemcnt «front réglées pour chacune d'elles de façon à ce
+doivent la former. En conséquence; les conditions de [p. 227] peuplemcnt «front réglées pour chacune d'elles de façon à ce
 que cette proportion puisse correspondre à l'existence d'un
 corps électoral de cent citoyens français au moins.
 
@@ -5564,7 +5564,7 @@ la réserve de la notification en due forme du contrat de
 substitution au receveur des domaines de la situation des
 
 l'exode
-biens. Le titre définitif de propriété est délivré, en fin de
+[p. 228] biens. Le titre définitif de propriété est délivré, en fin de
 bail, au dernier locataire occupant,
 n. — Le bail est résilié de plein droit par le fait de l'inexécution des conditions de résidence imposées à l'article 8. En
 cas de résiliation, l'État reprend purement et simplement
@@ -5579,7 +5579,7 @@ tous impôts qui pourraient être établis sur la propriété
 civil de l'Algérie sont chargés, chacun en ce qui le concerne,
 de l'exécution du présent décret.
 
-« Votre Excellence (i) a été informée par les journaux de
+[p. 229] « Votre Excellence (i) a été informée par les journaux de
 Vimpresston que acquittements prononcés Mcluh et
 à Paris ont produite sur l'opinion publique en Allemagne.
 Quelle que soit la diversité des partis qui existent ches nous,
@@ -5604,7 +5604,7 @@ Vadresse du gouvernement français les reproches de la
 communiquée par l'AgenceHavas (Le Temps du décembre 1871).
 
 l'exode
-presse allemande, mais pour prévenir Pobjectton qu'on
+[p. 230] presse allemande, mais pour prévenir Pobjectton qu'on
 pourrait nous adresser de n'avoir pas manifesté en temps
 utile notre opinion sur les conséquences qui peuvent découler
 du renouvellement de pareils Incidents.
@@ -5639,7 +5639,7 @@ même, dans les cas d'extrême nécessité, de recourir des
 mesures plus étendues, pour obtenir qu'il soit fait droit à
 notre demande, — éventualité dont nous souhaitons vivement
 
-a Abstractionfaite des dangers que nous aurions craindre
+[p. 231] a Abstractionfaite des dangers que nous aurions craindre
 de ce côté, au point de vue de nos relations réciproque», les
 Incidents de Paris et de Melon révèlent, même dans les
 classes éclairées et aisées de la population, des dispositions
@@ -5676,7 +5676,7 @@ donc que même ces faibles hommages rendus au droit se
 tairaient le jour notre occupation aurait cessé.
 
 l'exode
-Je prie Votre Excellence de communiquer ces.considérations à M. de Bêmusat, sans que, je le répète, votre
+[p. 232] Je prie Votre Excellence de communiquer ces.considérations à M. de Bêmusat, sans que, je le répète, votre
 tangage ne laisse percer la moindre trace d'irritation de
 notre part pour le gouvernement de la République. Loin de
 ta, Votre Excellence Insistera de préférence sur le regret
@@ -5698,7 +5698,9 @@ vient de m'exprlmer les sentiments de douleur qu'éveille
 en lui la lecture de l'inqualifiable dépêche adressée, le
 10 décembre, par M. de Bismarck à M. d'Arnim et publiée
 avant-hier par les Journaux de Berlin. Le général est
-confondu de la perfidie de cette pièce mensongère et calomterritoire, i8yt>p3 vol. ln-8*, Paris, 1900), tome pages IOJ-IIO.
+confondu de la perfidie de cette pièce mensongère et [p. 233] calomnieuse, de sa violence brutale et, plus encore, de l'outrage qui nous est fait par sa publication; il se demande avec effroi où tend M. de Bismarck, quel but mystérieux il poursuit, s'il veut réveiller toutes les fureurs, reprendre l'œuvre de destruction, nous écraser entièrement, et nous démembrer... Il est inquiet de ce qui se passe, autant pour son pays et pour son souverain que pour nous et pour lui... « Le chancelier, m'a-t-il dit, nous précipite à notre ruine; il imite Napoléon I" dans les allures et les fautes qui l'ont perdu ; ... il va soulever contre nous le sentiment public de l'Europe, et je crains que nous ne finissions par payer chèrement d'indignes et inutiles humiliations prodiguées aux vaincus ! » M. de Manteufîel tint même à examiner avec M. de Saint- Vallier la dépèche de M. de Bismarck, et arriva à « cette conclusion, que, si nous le voulions, il nous serait facile de la réfuter sans sortir de la modération à laquelle nous sommes, hélas! tenus. Suivant lui, nous aurions intérêt à ne pas demeurer sans répondre sous le coup de cette publication ». Et le général de Manteuffel réfuta lui-même, point par point, devant M. de Saint- Vallier, toutes les assertions du chancelier.
+
+territoire, i8yt>p3 vol. ln-8*, Paris, 1900), tome pages IOJ-IIO.
 
 ABBU (Gh.). — Une Cause célèbre à Mets (in-8% Mets, i854).
 AcKsn (Paul). — Une Ville industrielle alsacienne, dans:
@@ -5734,7 +5736,7 @@ DOLLFUS (Aug.). — Notes statistiques sur les diverses industries du Haut-Rhin,
 Société Industrielle de Mulhouse, année
 FAmiral de Gueydon (in-4% Alger, Jourdan, 1908).
 
-KttTBiN (G. d). — L'Alsace-Lorralne sons la domination
+[p. 239] KttTBiN (G. d). — L'Alsace-Lorralne sons la domination
 allemande (in-8*, Paris, Olmer, 1877).
 EMMRRY. — Recueil des Êdlts... enregistrés au Parlement
 ENOBL (Alfred).—Documentsofficiels concernant le 4* Bataillon de la Mobile tin Haut-Rhin (in-8*, Mulhouse, Mclnlngcr,
@@ -5755,7 +5757,7 @@ mission générale des Alsaciens-Lorrains au nom du Comité
 de colonisation de l'Algérie (in-4*, Paris, Imprimerie
 HALLAYS (André). — A travers FAlsace (ln-16, Paris, Perrin,
 
-index des principaux ouvrages
+[p. 240] index des principaux ouvrages
 — Met* ancien vol. in-fol.,
 HANOTAUX (G.). — Histoire de la France contemporaine,
 t. Le Gouvernement de M. Thiers (in-8*, Paris, Combel).
@@ -5777,7 +5779,7 @@ KLEIN (abbé Félix). — Vie de Mgr. Dupont des Loges
 KLIPFFEL (IL). — Les Paratges messins (in-8*, Metz-Paris,
 KOBCHLIN (A.). — L'Industrie cotonnlère en Allemagne (in-8',
 
-LAFFITTB (Louis). — Rapport général sur FBxpositlon Internationale de FBst de ta France (in-4*, Paris-Nancy, Berger-
+[p. 241] LAFFITTB (Louis). — Rapport général sur FBxpositlon Internationale de FBst de ta France (in-4*, Paris-Nancy, Berger-
 — — La Région lorraine, dans: Les divisions
 de la France (in-8*, Paris, Alcan, 1913).
 LALAKCB(A.).—Mulhousefrançais (ln-8% Paris, Chaix, 1898).
@@ -5804,7 +5806,7 @@ Société de Protection, dans: Revue des.Deux Mondes,
 à partir de Fannée 1840 (in-8*, Bischwiller, Posth, 1864).
 
 iudex des principaux ouvrages
-L. K. — Une ville de garnison sous Fanclen régime (In-8*,
+L. K. [p. 242] — Une ville de garnison sous Fanclen régime (In-8*,
 L. M. — Mulhouse, dans: Revue de Paris, mars 1898.
 MANNBBHOUBR (F.). — Éloge de feu M. te comte d'Haussonville, de l'Académie française, sénateur, président de la
 Société de Protection (in-8*, Paris, Châlx, 1884).

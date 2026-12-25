@@ -35,7 +35,7 @@ Nous demandons particulièrement à nos abonnés
 d'utiliser les déplacements des vacances pour nous
 chercher des abonnés nouveaux.
 
-Notre collaborateur Émile Buré nous avait proposé
+[p. II] Notre collaborateur Émile Buré nous avait proposé
 de nous faire un cahier de la double révolution de
 1848; il avait des documents intéressants; j'avais
 retenu ce cahier pour devenir un cahier de commémoration, le cahier de juin de la cinquième série. 3)
@@ -59,7 +59,7 @@ documents que nous aurons qui seront de l'ordre
 publication et de l'ordre de publicité de ces cahiers.
 Nous publions aujourd'hui ce livre non pas comme
 
-ne œuvre de Louis Ménard parmi plusieurs œuvres de
+[p. III] ne œuvre de Louis Ménard parmi plusieurs œuvres de
 Louis Ménard, mais comme un texte afférent aux jour- -
 nées de février et surtout aux journées de Juin 1848,
 comme un document par lequel nous contribuons à
@@ -69,7 +69,7 @@ utilisation du peuple par la bourgeoisie, de la perpé-
 . tuelle déception du peuple par la bourgeoisie, du perpétuel massacre du peuple par la bourgeoisie.
 Cette réimpression d'un livre témoin est la réimpres_ sion d'un témoignage, non d'une œuvre.
 
-Publié en 1849 au bureau du Peuple, le Prologue
+[p. IV] Publié en 1849 au bureau du Peuple, le Prologue
 d'une Révolution est aujourd'hui et depuis longtemps
 complètement épuisé; l'exemplaire sur lequel nous
 avons composé a été prété à Buré par M. Maxime
@@ -95,7 +95,7 @@ Le Prologue d'une Révolution, dans l'édition originale, 1849, forme un volume 
 316 pages, y compris la table des matières; nous à
 avons, dans le format des cahiers, reproduit aussi
 
-fidèlement que nous l'avons pu cette première édition;;
+[p. V] fidèlement que nous l'avons pu cette première édition;;
 nous reproduisons en tête la page de l'ancien titre;
 _. nousne nous sommes permis que de remplacer, dans la
 table des matières que nous avons reproduite, la pagination de l'ancienne édition par la pagination de
@@ -104,7 +104,7 @@ servilement peut-être, un peu puérilement; mais en:
 matière de réimpression il vaut mieux pécher par excès
 . de fidélité que par excès d'indépendance.
 
-Sur Louis Ménard et son œuvre on trouvera des.
+[p. VI] Sur Louis Ménard et son œuvre on trouvera des.
 renseignements circonstanciés dans Philippe Berthelot,
 Louis Ménard et son œuvre, étude précédée du
 portrait et d'un autographe de Louis Ménard, accom- “4
@@ -136,7 +136,7 @@ Louis Ménard, à sa place dans la vie et dans l'œuvre de!
 Louis Ménard; cette réaction, qui défend l'homme
 contre la série, est légitime et salutaire; cette divergence de résultat traduit exactement une divergence
 
-de situation dans le travail; et elle est, aussi, une À
+[p. VII] de situation dans le travail; et elle est, aussi, une À
 résultante et une manifestation de notre commune
 Mere.
 à Heureuse et juste liberté de travail; parce que ce
@@ -146,7 +146,7 @@ mais parce qu'elle est une notice biographique de Louis
 Ménard, elle marche un peu contre l'avertissement que
 - j'ai fait pour le cahier.
 
-Chacun sait que Louis Ménard mérite une renommée
+[p. IX] Chacun sait que Louis Ménard mérite une renommée
 qu'il n'a pas, et le respecte infiniment sans cesser
 ; de l'ignorer. Cette notoriété singulière est pourtant
 explicable.
@@ -170,7 +170,7 @@ Règne auprès de ton fils, rayonnante, étoilée,
 à On sait que ces fantaisies mirent en péril la rectitude
 3 de sa pensée, et que Louis Ménard eut une vieillesse
 
-troublée par la multitude de ses Dieux; mais on sait
+[p. X] troublée par la multitude de ses Dieux; mais on sait
 moins que cet homme triste et ravagé aux paradoxes
 duquel nous sourîmes, n'était que l'ombre d'un autre.
 homme, d'un vigoureux et franc esprit.
@@ -199,7 +199,7 @@ preuves pour un débat public. Mais les magistrats refusèrent de connaître ces
 débats.
 Il dut quitter la France, traîna trois années d'exil, et
 
-revint brisé par cette vie qu'il avait menée. La pièce
+[p. XI] revint brisé par cette vie qu'il avait menée. La pièce
 intitulée Cremutius Cordus, datée de 1852, est une des
 plus énergiquement tristes qu'il ait écrites.
 Les peuples vieillis ont besoin d'un maître;
@@ -231,7 +231,7 @@ Une philosophie anime ces divers ouvrages. Louis
 Ménard oppose au panthéisme des romantiques le poly-
 É théisme des anciens, à la notion d'un monde engrené
 
-où les êtres ne sont qu'éléments et rouages, la notion
+[p. XII] où les êtres ne sont qu'éléments et rouages, la notion
 d'un monde discontinu où se heurtent et se concertent
 des forces indépendantes. Cette idée porte loin. Louis
 Ménard la conçoit, d'autres la développeront, un
@@ -260,7 +260,7 @@ plus de promesses, la société des morts vaut mieux que
 celle des vivants. » 1}
 Que ce langage est mélancolique, et, malgré les apparences de la profondeur et de la sérénité, comme il
 
-est amer et borné! Il est assez beau d'être un homme,
+[p. XIII] est amer et borné! Il est assez beau d'être un homme,
 - dirions-nous, et il n'est que trop diflicile d'être de son
 ! pays et de son#emps. Nous ne savons, nous ne vons savoir si notre époque est stérile: nos successeurs
 en jugeront sur nos œuvres. Le présent, notre fuyante
@@ -374,7 +374,7 @@ qui précède les orages, nous en retrouvons l'image
 dans cette torpeur de l'opinion publique pendant les
 dernières années de la monarchie, torpeur que le parti
 bourgeois prenait ou feignait de prendre pour une inébranlable confiance de l'opinion, et que Lamartine
-caractérisait bien mieux en disant: La France s'ennuie. On avait perdu l'habitude et presque le souvenir
+caractérisait bien mieux en disant: La France [p. 5] s'ennuie. On avait perdu l'habitude et presque le souvenir
 de ces profondes secousses qui avaient plus d'une fois
 compromis l'existence de la dynastie de Juillet.
 Au milieu de ce calme, la décomposition du vieux
@@ -402,7 +402,7 @@ s'abattant comme des corbeaux sur un cadavre.
 La corruption avait passé des mœurs dans la politique. La chambre des députés, devenue une armée
 disciplinée et salariée de fonctionnaires, ne servait
 À plus qu'à couvrir d'une apparence de légalité la honteuse politique du pouvoir exécutif. A l'extérieur, cette
-… politique rayait la France du rang des nations indépendantes pour en faire l'instrument servile de tous les.
+… politique rayait la France du rang des nations [p. 6] indépendantes pour en faire l'instrument servile de tous les.
 gouvernements absolus; à l'intérieur, elle étouffait
 toutes les libertés politiques, organisait la vénalité des.
 charges d'un côté, celle des consciences de l'autre, et
@@ -432,7 +432,7 @@ longtemps oubliée de la réforme électorale apparut tout
 à coup comme un remède à cette pourriture qu'on ne
 pouvait plus cacher. Des banquets réformistes s'organisèrent dans toute la France. Presque partout, à la
 
-vérité, la bourgeoisie et ses représentants y dominaient,
+[p. 7] vérité, la bourgeoisie et ses représentants y dominaient,
 et, au milieu de cette effervescence de l'opposition
 à dynastique, le parti républicain se tenait dans l'ombre;
 cependant on perdit peu à peu l'habitude de porter la
@@ -462,7 +462,7 @@ toujours été reconnu, et rien dans notre législation
 du banquet, auxquels s'adjoignirent environ soixante
 députés et trois pairs de France, d'Alton-Shée, de
 
-Boissy et d'Harcourt, manifestèrent l'intention de
+[p. 8] Boissy et d'Harcourt, manifestèrent l'intention de
 passer outre.
 Au milieu de l'agitation des esprits, une telle résolu-;
 tion pouvait amener une émeute; le gouvernement ne:
@@ -489,7 +489,7 @@ livrait sans défense à leurs ennemis ceux qui répondaient à son appel; si le
 mouvement, il n'eût pas agi autrement. Enfin, les
 commissaires du banquet, pour rendre la manifestation
 
-plus imposante, invitèrent tous les membres de la garde
+[p. 9] plus imposante, invitèrent tous les membres de la garde
 nationale qui partageaient leurs opinions à se rendre
 en costume et en armes sur la place de la Concorde, et
 à former une haie sur leur passage. On comptait sur
@@ -524,7 +524,7 @@ ramifications parmi les ouvriers, se décidèrent à se
 porter au lieu du rendez-vous, sans armes et par petits
 groupes, pour agir sur l'esprit des masses, profiter des
 
-circonstances, et imprimer une direction au mouvement.
+[p. 10] circonstances, et imprimer une direction au mouvement.
 
 La veille du jour fixé pour le banquet, une réunion
 de conspirateurs et de journalistes républicains eut
@@ -555,7 +555,7 @@ hommes occupaient les forts. Le général Perrot, le
 même qui commanda le fort de Vincennes et l'attaque
 du faubourg Saint-Antoine en juin, avait rendu la
 
-chambre inabordable. Mais partout, sur le passage des
+[p. 11] chambre inabordable. Mais partout, sur le passage des
 troupes, le Peuple criait: Vive la ligne! Vivent les
 dragons! Ces témoignages de sympathie rappelaient
 aux soldats leur véritable devoir; ils passaient silencieusement au milieu de la foule, protestant peut-être
@@ -593,7 +593,7 @@ partagea les armes. Les rassemblements dissipés par
 
 , les charges de cavalerie se reformaient sur d'autres
 
-points, et bientôt le mouvement se répandit dans tout
+[p. 12] points, et bientôt le mouvement se répandit dans tout
 Paris. A l'exception d'un poste de municipaux désarmé
 au carré Marigny, aucun engagement n'avait eu lieu, et;
 cependant le Peuple comptait déjà de nombreux blessés. Deux femmes avaient été tuées rue Saint-Honoré.
@@ -625,7 +625,7 @@ tués.
 
 Aujourd'hui le neuvième. — Note des éditeurs.;
 
-CHAPITRE
+[p. 13] CHAPITRE
 
 à Journée du 23. — Neutralité de la garde nationale. — Progrès de l'insurrection. — Le peuple crie partout: Vive
 la ligne! il évite une lutte générale.
@@ -647,7 +647,7 @@ la garde nationale avait fait feu sur des groupes et tué
 plusieurs citoyens sans armes; d'ailleurs, le mouvement
 ? devenait si évidemment populaire que le gouvernement
 
-croyait pouvoir compter sur l'appui de la bourgeoisie;:
+[p. 14] croyait pouvoir compter sur l'appui de la bourgeoisie;:
 cependant, les gardes nationaux s'armèrent en petit
 nombre et restèrent généralement neutres la première À
 légion seule se rallia franchement à la cause du pouvoir. Dans d'autres légions, des manifestations eurent À
@@ -680,7 +680,7 @@ par les soldats, leur offrirent des provisions sans rien
 accepter d'eux, et les supplièrent d'épargner leurs
 maris.
 
-Cependant, la fusillade se fit bientôt entendre de
+[p. 15] Cependant, la fusillade se fit bientôt entendre de
 toutes parts. Le foyer de la lutte était entre la rue SaintMartin et la rue du Temple, dans les rues Transnonain,
 Beaubourg, du Cloître-Saint-Merry. Le peuple s'empara
 de plusieurs postes et y mit le feu après avoir désarmé
@@ -713,7 +713,7 @@ sauvée, évidemment.
 La bienheureuse nouvelle se répandit rapidement
 dans la ville, et partout la bourgeoisie libérale l'accueillit avec le même enthousiasme que ses députés. Les
 
-démocrates se montrèrent moins faciles à satisfaire. Le
+[p. 16] démocrates se montrèrent moins faciles à satisfaire. Le
 comité électoral démocratique rédigea la pétition
 suivante :
 
@@ -749,7 +749,7 @@ criait plus: « À bas Guizot! » comme le matin; mais à
 on criait: « À bas le système! pas de ministère Molé! »
 De nouvelles barricades s'élevaient dansle Marais. Des
 
-hommes du peuple disaient, en voyant les lampions
+[p. 17] hommes du peuple disaient, en voyant les lampions
 s'allumer: « Ils sont bien pressés de se réjouir; pensentils donc que tout est fini? — Que voulez-vous donc,
 leur répondait-on? — Nous voulons la République! »
 
@@ -780,7 +780,7 @@ crie: Aux armes! Le tocsin sonne dans plusieurs
 
 (1) A l'angle du boulevard et de la rue des Capucines. — Note des
 
-ches; comme on avait répandu le bruit qu'il y avait des
+[p. 18] ches; comme on avait répandu le bruit qu'il y avait des
 gardes nationaux parmi les morts du boulevard des
 Capucines, on pouvait compter, sinon sur le concours
 actif et dévoué de la bourgeoisie, au moins sur sa neu- À
@@ -807,7 +807,7 @@ Peuple de mettre bas les armes; partout on leur À
 répond: « Nous avons assez des endormeurs. » Et le
 combat recommence.
 
-Le roi, d'après le conseil de M. Crémieux, se décida
+[p. 19] Le roi, d'après le conseil de M. Crémieux, se décida
 alors à élever Odilon Barrot à la présidence du conseil.
 Mais quelque temps après, Émile de Girardin lui fait
 part de l'état de Paris et l'invite à abdiquer en faveur
@@ -839,7 +839,7 @@ théâtre de la dernière péripétie de la lutte: deux com-
 
 ; pagnies de ligne occupaient le poste formant l'aile
 
-gauche du Château-d'Eau. (1) Cet édifice, soigneusement
+[p. 20] gauche du Château-d'Eau. (1) Cet édifice, soigneusement
 fortifié, s'ouvrait par des fenêtres munies d'un double
 rang de barreaux et fermées de volets de chêne massif
 où étaient pratiquées des meurtrières; la porte, revêtue
@@ -871,7 +871,7 @@ petite en 1848 qu'aujourd'hui. — Note des éditeurs.
 sous Napoléon III la partie du Louvre qui est aujourd'hui le A
 ministère des Finances. — Note des éditeurs. À
 
-et d'argent, toutes les valeurs trouvées aux Tuileries,
+[p. 21] et d'argent, toutes les valeurs trouvées aux Tuileries,
 furent mises en sûreté sous la garde du Peuple; des
 
 hommes en blouse firent sentinelle aux portes, et ceux
@@ -887,7 +887,7 @@ respect pour la propriété, qu'il comprenait la sainteté
 
 de sa cause.
 
-Efforts suprêmes de la royauté. — La duchesse d'Orléans
+[p. 23] Efforts suprêmes de la royauté. — La duchesse d'Orléans
 à la chambre. — Dupin parle en faveur de la régence. —
 Marie et Crémieux demandent un gouvernement provi-
 
@@ -912,7 +912,7 @@ et qu'il le laissait à la libre transmission sur la tête du
 comte de Paris, avec la régence de madame la duchesse
 d'Orléans. »
 
-Les députés du centre répondent à ces paroles
+[p. 24] Les députés du centre répondent à ces paroles
 par les cris de: « Vive la régence! vive le comte de
 « Messieurs, continue M. Dupin, vos acclamations, si
 précieuses pour le nouveau roi et pour madame la
@@ -943,7 +943,7 @@ nombre de voix l'appellent à la tribune, maïs la tribune
 est occupée par M. Marie, qui prend la parole.
 « Messieurs, dans la situation où se trouve Paris,
 
-vous n'avez pas un moment à perdre pour prendre des
+[p. 25] vous n'avez pas un moment à perdre pour prendre des
 mesures qui puissent avoir autorité sur la population.
 Depuis ce matin le mal a fait d'immenses progrès, et
 vous ne savez pas jusqu'où le désordre peut aller. Quel
@@ -981,7 +981,7 @@ heureusement cette simplicité qui saisit toute une
 … nation; il s'adresse à ce qu'elle a de plus généreux et
 de plus intime: à son courage, à son honneur. La coui
 
-ronne de Juillet repose sur la tête d'un enfant et d'une
+[p. 26] ronne de Juillet repose sur la tête d'un enfant et d'une
 femme. »
 A ce moment la duchesse salue l'assemblée, elle
 invite le comte de Paris à en faire autant. Puis elle fait
@@ -1010,7 +1010,7 @@ tombé deux jours auparavant sous le poids du mépris:
 le ridicule l'achevait. Si
 « Il appartient peut-être, dit-il, à ceux qui dans le
 
-passé ont toujours servi les rois de parler maintenant
+[p. 27] passé ont toujours servi les rois de parler maintenant
 de la cause du Peuple. Aujourd'hui, Messieurs, vous
 n'êtes rien ici, vous n'êtes plus rien. »
 
@@ -1046,7 +1046,7 @@ régence possible. « —
 
 Non, non, s'écrie le Peuple, nous n'en voulons
 
-à « — Pas de régence possible, reprend Ledru-Rollin, « ainsi qu'on vient essayer de l'implanter d'une façon À
+[p. 28] à « — Pas de régence possible, reprend Ledru-Rollin, « ainsi qu'on vient essayer de l'implanter d'une façon À
 véritablement singulière et usurpatrice. Au nom du
 droit que, dans les révolutions mêmes, il faut savoir À
 respecter, je proteste contre cette usurpation. Vous
@@ -1077,7 +1077,7 @@ défendant avec son fils innocent et venant se jeter, du
 milieu d'un palais désert, au milieu dela représentation
 du Peuple. Mais je ne partage pas moins vivement le
 
-respect pour ce Peuple glorieux qui combat depuis trois
+[p. 29] respect pour ce Peuple glorieux qui combat depuis trois
 jours pour renverser un gouvernement perfide et pour
 rétablir, sur une base désormais inébranlable, l'empire
 de l'ordre et de la liberté. Messieurs, je ne me fais pas
@@ -1112,7 +1112,7 @@ bas la chambre! pas de députés!
 
 À tribune; il était dirigé contre Lamartine, qu'on prenait
 
-de loin pour Guizot. Le président Sauzet, épouvanté,
+[p. 30] de loin pour Guizot. Le président Sauzet, épouvanté,
 quitte le fauteuil et s'enfuit. Des voix nombreuses
 s'écrient: Un autre président! Dupont (de l'Eure!) à
 Dupont (de l'Eure!)!
@@ -1143,7 +1143,7 @@ noms furent proposés par des hommes du Peuple, entre
 autres celui de Louis Blanc.
 Presque tous les députés étaient sortis; le tumulte
 
-était au comble; de tous côtés on crie: à l'Hôtel-de-Ville! À
+[p. 31] était au comble; de tous côtés on crie: à l'Hôtel-de-Ville! À
 vive la République!
 : Un ouvrier, montant sur le bureau, s'écrie: — A bas
 Louis-Philippe! A bas le tableau qui représente le ser_ ment du parjure! En même temps un coup de fusil
@@ -1156,7 +1156,7 @@ Enfin la foule commence à diminuer. On se dirige
 
 vers l'Hôtel-de-Ville, et bientôt la salle est complètement
 
-Première proclamation. — Distribution des Ministères. —
+[p. 33] Première proclamation. — Distribution des Ministères. —
 à Le Peuple impose la République au Gouvernement provisoire.
 Composition hétérogène de ce gouvernement. — Trois
 partis hostiles. — La police républicaine.
@@ -1179,7 +1179,7 @@ Flocon, et surtout l'ouvrier Albert, eurent quelque peine
 nouveaux; celui de Lamoricière fut repoussé, celui
 d'Odilon Barrot accueilli avec hilarité, celui de Louis
 
-Bonaparte avec une profonde indifférence. Le Gou- "3
+[p. 34] Bonaparte avec une profonde indifférence. Le Gou- "3
 vernement s'installa dans une des salles de l'Hôtel-deVille.;
 Vers cinq heures la proclamation suivante fut affichée.
 dans Paris:
@@ -1206,7 +1206,7 @@ magasins ouverts à tous ceux qui en auraient besoin. À
 « Il est expressément recommandé au Peuple de ne
 point quitter ses armes, ses positions ni son attitude
 
-révolutionnaire. Il a été trop souvent trompé par la
+[p. 35] révolutionnaire. Il a été trop souvent trompé par la
 trahison; il importe de ne plus laisser de possibilité
 d'aussi terribles et d'aussi criminels attentats.
 
@@ -1240,7 +1240,7 @@ Dupont (de l'Eure). Elle partait de la préfecture de
 police à peu près à la même heure où le gouvernement
 se constituait à l''Hôtel-de-Ville. Cette proclamation ne
 fut pas insérée au Moniteur. Sans doute le conseil
-donné au Peuple de garder ses armes parut trop révolutionnaire à la partie bourgeoise du Gouvernement
+donné au Peuple de garder ses armes parut trop [p. 36] révolutionnaire à la partie bourgeoise du Gouvernement
 provisoire.
 
 La présence du Peuple en armes à l'Hôtel-de-Ville
@@ -1274,7 +1274,7 @@ grand et généreux Peuple.
 d'urgence par la voix du Peuple et des députés des
 départements, dars la séance du 24 février, est investi À
 
-momentanément du soin d'organiser la victoire nationale, il est composé de:
+[p. 37] momentanément du soin d'organiser la victoire nationale, il est composé de:
 
 MM. Dupont (de l'Eure),
 Lamartine,
@@ -1303,7 +1303,7 @@ consulté. «
 
 L'unité de la nation, formée de toutes les classes
 
-de citoyens qui la composent; le gouvernement de la
+[p. 38] de citoyens qui la composent; le gouvernement de la
 nation par elle-même; la liberté, l'égalité et la fraternité pour principe; le Peuple pour devise et mot
 d'ordre, voilà le gouvernement démocratique que la
 France se doit à elle-même et que nos efforts sauront
@@ -1326,7 +1326,7 @@ général Cavaignac, connu seulement alors par le sou- ni
 venir de son frère, et dont le nom acquit depuis une
 effrayante et sinistre célébrité.
 
-Le lendemain à midi, la République n'était pas encore
+[p. 39] Le lendemain à midi, la République n'était pas encore
 9 proclamée. Le Peuple voyait avec inquiétude que ses
 … mandataires d'un jour, tout en se partageant le pou-
 : voir, ne songeaient qu'à éluder ses ordres. Lamartine
@@ -1356,7 +1356,7 @@ place de l'Hôtel-de-Ville, et demanda la cause de l'agix tation du Peuple:
 « Nous avons mis là des hommes pour proclamer
 - la République, lui répondit-on, et ils se font bien
 
-attendre; heureusement, il est encore temps de défaire
+[p. 40] attendre; heureusement, il est encore temps de défaire
 ce que nous avons fait. »
 
 Raspail se dirige vers la porte de l'Hôtel-de-Ville
@@ -1386,7 +1386,7 @@ Rollin et Flocon, rédacteur de la Réforme. Sans aper- « cevoir encore la port
 
 ENT: “à
 
-s'accomplir, ce parti comprit que pour lui donner
+[p. 41] s'accomplir, ce parti comprit que pour lui donner
 un sens, il fallait renouer la chaîne des traditions,
 
 4 et reprendre l'œuvre de 93 à la veille du 9 thermidor.
@@ -1419,7 +1419,7 @@ résolut le problème le plus difficile de la politique révo-
 tâche par l'abnégation et le zèle infatigable du Peuple
 des barricades et surtout des Montagnards et autres
 
-sectionnaires des sociétés secrètes, qu'il cherchait
+[p. 42] sectionnaires des sociétés secrètes, qu'il cherchait
 à organiser en une garde révolutionnaire. Des hommes
 en haiïllons veillaient autour des maisons des riches et
 faisaient partout respecter la sûreté individuelle et la
@@ -1452,7 +1452,7 @@ Cependant, ceux contre lesquels on prenait tant de;
 
 précautions, le lendemain deleur victoire, se montraient
 
-sublimes de pardon, de clémence et d'oubli. Le Peuple
+[p. 43] sublimes de pardon, de clémence et d'oubli. Le Peuple
 7 embrassa tous ses ennemis dans une amnistie univerde Février étaient noyés dans un déluge de proclamations à la garde nationale, à l'école polytechnique,
 ( à l'armée elle-même; le régiment de ligne dont quelques
 ; compagnies avaient rendu leurs armes au Peuple fut
@@ -1486,7 +1486,7 @@ cloître Saint-Merry.
 
 Le Peuple savait bien et Lamartine aussi, qu'à une
 
-société nouvelle il faut un drapeau nouveau. On tran-;
+[p. 44] société nouvelle il faut un drapeau nouveau. On tran-;
 cha la question par un misérable subterfuge. On.
 conserva le drapeau tricolore, mais on changea l'ordre
 des couleurs, puis, quelques jours après, on le rétablit
@@ -1517,7 +1517,7 @@ de Robespierre, l'abolition de l'échafaud politique. À
 Voici comment fut formulée cette grande pensée d'amnistie populaire
 « Le Gouvernement provisoire, convaincu que la
 
-grandeur d'âme est la suprême politique, et que
+[p. 45] grandeur d'âme est la suprême politique, et que
 chaque révolution opérée par le Peuple français doit au
 à monde la consécration d'une vérité philosophique de
 plus;
@@ -1546,7 +1546,7 @@ de la monarchie.
 Quatre mois après, les vaincus de Février recon-
 è nurent cette amnistie par l'assassinat de trois mille
 
-La curée des places. — Inquiétude du Peuple. — Proclamation socialiste dictée au Gouvernement provisoire. — La
+[p. 47] La curée des places. — Inquiétude du Peuple. — Proclamation socialiste dictée au Gouvernement provisoire. — La
 question sociale posée par le Peuple à l''Hôtel-de-Ville. —
 : Création de la commission du Luxembourg. — Ses services, son premier décret.
 Manœuvres du Gouvernement contre les journaux. —
@@ -1566,7 +1566,7 @@ bien placer leurs amis.
 *4 la préférence marquée qu'il montra pour ses coreli-
 à gionnaires. On se plaignit aussi du grand nombre
 
-d'emplois confiés aux anciens rédacteurs du National.
+[p. 48] d'emplois confiés aux anciens rédacteurs du National.
 Ce journal était l'organe des opinions de la bourgeoisie À
 libérale, et le Peuple craignaïit que la révolution qu'il
 avait faite ne fût accaparée et exploitée par une faction.
@@ -1593,7 +1593,7 @@ frères. » «
 1° Droit au travail. Obligation pour le pouvoir public
 de fournir du travail, et au besoin un minimum à tous
 
-: les membres de la Société que l'industrie privée n'oc-
+: [p. 49] les membres de la Société que l'industrie privée n'oc-
 à cupe pas.
 
 « 2° Invalides de l'industrie.
@@ -1627,7 +1627,7 @@ capital et le travail.
 Le gouvernement avait pris, dès le lendemain de la
 Révolution, un engagement qu'il fallait remplir. Lorsqu'il était encore sous la pression du Peuple, il avait
 
-rendu le décret suivant dont les deux premières lignes “4
+[p. 50] rendu le décret suivant dont les deux premières lignes “4
 indiquaient le but et le sens de la Révolution : «
 Le gouvernement provisoire de la République française s'engage à garantir l'existence de l'ouvrier par le
 travail; ; «
@@ -1652,7 +1652,7 @@ de les faire rouvrir. Le Peuple prit enfin le parti de se:
 rappeler au souvenir de son gouvernement, qui paraissait l'oublier.
 Environ 20.000 ouvriers se présentèrent à l'Hôtel-de-
 
-Ville avec des drapeaux et en demandant l'organisation
+[p. 51] Ville avec des drapeaux et en demandant l'organisation
 É du travail et la création d'un ministère spécial des
 à travailleurs. Le gouvernement était effrayé et indécis.
 Louis Blanc, dont l'ascendant sur les ouvriers était bien
@@ -1682,7 +1682,7 @@ problème à résoudre, sans budget spécial, sans aucun
 à on se hâta d'ouvrir sur la proposition de M. Marie,
 ministre des travaux publics, des ateliers nationaux
 
-dans lesquels on enrégimenta une immense quantité
+[p. 52] dans lesquels on enrégimenta une immense quantité
 d'ouvriers et auxquels on donna une direction essen-
 - tiellement hostile aux principes de la commission du
 Luxembourg. Cependant, cette commission, dès les
@@ -1710,7 +1710,7 @@ l'empêchant de cultiver son intelligence, porte atteinte
 à la dignité de l'homme ; «
 2° Que l'exploitation des ouvriers par les sous-entrepreneurs ouvriers, dits marchandeurs ou tâcherons, est
 
-! essentiellement injuste, vexatoire, et contraire au principe de la fraternité;
+! [p. 53] essentiellement injuste, vexatoire, et contraire au principe de la fraternité;
 . « Le gouvernement provisoire de la République dé-
 Crete : «
 La journée de travail est diminuée d'une heure. En
@@ -1739,7 +1739,7 @@ Luxembourg, disait qu'il mettrait encore trois mois de
 misère au service de la République.
 Rassuré du côté du Peuple, le gouvernement provisoire se crut assez fort pour braver la presse, cet autre
 
-ennemi des pouvoirs inertes ou rétrogrades. Il annonça
+[p. 54] ennemi des pouvoirs inertes ou rétrogrades. Il annonça
 le rétablissement des cautionnements des journaux et
 de l'impôt du timbre. C'était tuer d'un seul coup la;
 presse du pauvre; tous les nouveaux journaux qui
@@ -1766,7 +1766,7 @@ clubs sont les églises de la religion nouvelle, la religion
 du droit. C'était un magnifique spectacle que de voir
 ces hommes qui la veille demandaient au vin ou à la À
 
-littérature pourrie des théâtres le délassement de leurs
+[p. 55] littérature pourrie des théâtres le délassement de leurs
 1 travaux, s'assembler chaque soir pour entendre la
 4 bonne nouvelle, l'évangile de la justice, et boire la
 parole de vie qui tombait des lèvres des initiateurs. La
@@ -1799,7 +1799,7 @@ de la réaction. Tel fut le club de la Société des droits
 de l'homme composé principalement des sectionnaires
 des sociétés secrètes.
 
-Des clubs s'ouvrirent dans tous les quartiers de
+[p. 56] Des clubs s'ouvrirent dans tous les quartiers de
 Paris; les royalistes en eurent aussi, et bientôt le
 Peuple entier prit part à ces luttes de la pensée qui À
 devaient le préparer à l'exercice de ses droits reconquis.
@@ -1813,7 +1813,7 @@ empêcha les chrétiens de s'assembler au grand jour,
 ils descendirent dans les catacombes: les clubs fermés
 deviennent les sociétés secrètes.
 
-CHAPITRE
+[p. 57] CHAPITRE
 
 Établissement de la République dans les départements. —
 Les Commissaires de Ledru-Rollin.
@@ -1834,7 +1834,7 @@ Peuple. Malheureusement le choix de ces commissaires
 se fit avec une grande précipitation, et si quelques-uns
 s'acquittèrent dignement de leur mission, d'autres n'y
 virent qu'un moyen de faire réussir leur propre candidature: plusieurs mêmes, pactisant avec les factions
-réactionnaires, s'cfforcèrent d'étouffer l'esprit démocratique au lieu d'en aider le développement. L'établissement de la République ne trouva pas d'opposition
+réactionnaires, s'cfforcèrent d'étouffer l'esprit [p. 58] démocratique au lieu d'en aider le développement. L'établissement de la République ne trouva pas d'opposition
 ouverte dans les provinces. Les partis aristocratiques,
 et notamment le clergé, jugèrent qu'il valait mieux
 accaparer la Révolution que de lui résister, et se préparèrent activement à diriger les élections.
@@ -1858,7 +1858,7 @@ comme le signal de la délivrance de tous les Peuples;
 d'un bout de l'Europe à l'autre, la presse libérale l'avait
 saluée d'unanimes acclamations; on croyait que, tout
 
-en repoussant toute pensée de conquête, la France promettrait son appui à tous les Peuples décidés à secouer
+[p. 59] en repoussant toute pensée de conquête, la France promettrait son appui à tous les Peuples décidés à secouer
 le joug. La Pologne, l'Irlande, l'Italie, croyaient pouvoir
 compter, sinon sur les armées, du moins sur la protection diplomatique de la France; le rayonnement pacifique dont parlait Lamartine leur semblait peu efficace,
 et ils avaient espéré mieux que cette politique de métaphore. Mais il y avait dans le Peuple une telle effervescence d'enthousiasme pour les Peuples opprimés qui
@@ -1882,7 +1882,7 @@ le même sort.
 octobre 1795 place de la Concorde, sous la Restauration place
 Louis XV, depuis 1830 place de la Concorde. — Note des éditeurs.
 
-Les Belges qui partirent les premiers furent en partie
+[p. 60] Les Belges qui partirent les premiers furent en partie
 massacrés à leur arrivée à la frontière. Des bruits de
 trahison se répandirent. Plusieurs clubs accusèrent
 Ledru-Rollin d'avoir fait prévenir le gouvernement belge
@@ -1912,7 +1912,7 @@ leur conduite.
 Quelques mesures furent prises en deux ou trois fois.
 Ainsi la prorogation de l'échéance des effets de commerce à dix jours fut décrétée d'abord pour Paris, puis
 
-pour les départements de la Seine et de la SeineInférieure, enfin pour toute la France. Mais il fallait un
+[p. 61] pour les départements de la Seine et de la SeineInférieure, enfin pour toute la France. Mais il fallait un
 expédient énergique pour relever le crédit et rendre à
 l'industrie et au commerce leur activité. On crut l'avoir
 trouvé en acquittant par anticipation le semestre des
@@ -1957,7 +1957,7 @@ banques, la remise entre les mains de l'État des che-
 
 4 mins de fer, canaux, mines, etc., et leur exploitation
 
-par des associations ouvrières, la soumission du capital au travail, la réduction du taux de l'intérêt, et par
+[p. 62] par des associations ouvrières, la soumission du capital au travail, la réduction du taux de l'intérêt, et par
 
 suite des loyers et fermages, la réforme budgétaire,
 à l'abolition des douanes, etc. Mais, pour adopter ces
@@ -1983,7 +1983,7 @@ finances Garnier-Pagès, qui avait succédé à Goudchaux,
 proposa quelques demi-mesures également impuissantes: la vente des diamants de la couronne, l'aliénation des forêts de l'ancienne liste civile, la réalisation
 du complément de l'emprunt voté sous la monarchie. Il
 fut décrété que les citoyens qui apporteraient des
-offrandes volontaires seraient considérés comme souscripteurs de l'emprunt national, et recevraient un coupon de rente 5 pour 100 au pair, quand bien même ce
+offrandes volontaires seraient considérés comme [p. 63] souscripteurs de l'emprunt national, et recevraient un coupon de rente 5 pour 100 au pair, quand bien même ce
 … fonds dépasserait le pair avant le complément de la
 … souscription. Mais tous ces palliatifs étaient des gouttes
 d'eau dans la mer. On se décida à demander des
@@ -2013,7 +2013,7 @@ le Peuple, au moment des élections, avec la corruption
 …—. tement. Dans ces circonstances, les démocrates sen-
 —. tirent combien il était important d'obtenir l'ajournement des élections. Blanqui le demanda deux fois au
 
-nom du club central républicain dont il était président.
+[p. 64] nom du club central républicain dont il était président.
 Enfin, les clubs prirent la résolution d'organiser une
 manifestation imposante dans ce but.
 
@@ -2044,7 +2044,7 @@ les termes les plus violents, et la plupart d'entre eux
 affichaient la prétention de forcer Ledru-Rollin à se
 retirer.
 
-La première colonne de gardes nationaux en uniforme arriva à l'Hôtel-de-Ville au milieu du silence
+La première colonne de gardes nationaux en [p. 65] uniforme arriva à l'Hôtel-de-Ville au milieu du silence
 
 ù dédaigneux du Peuple; une autre colonne la suivit de
 près. Le Peuple craignit que le Gouvernement provisoire ne fût forcé de céder à la violence, et empêcha
@@ -2118,7 +2118,7 @@ plus parfait. Outre les drapeaux des corporations et
 à drapeau vert de l'Irlande orné d'une harpe.
 É Quand la tête de la colonne arriva à la place de
 
-Î'Hôtel-de-Ville, le cortège se montait à près de
+[p. 68] Î'Hôtel-de-Ville, le cortège se montait à près de
 200,000 hommes, divisés en compagnies de 3 à 4,000. Au
 Chant du départ et à la Marseillaise se mêlaient les
 cris de: Vive la République! vive Ledru-Rollin! Le
@@ -2149,7 +2149,7 @@ l'exemple de l'union, de l'unité, de la confiance et de la
 fermeté, et l'ordre sera solide comme la liberté, et la
 République triomphera. »
 
-Ce conseil d'union et de concorde donné au Gouvertine qui, la veille, dans une réponse aux délégués d'un
+Ce conseil d'union et de concorde donné au [p. 69] Gouvertine qui, la veille, dans une réponse aux délégués d'un
 . club réactionnaire, avait paru désapprouver les actes
 de Ledru-Rollin. D'ailleurs, les divisions qui existaient
 au sein du gouvernement n'étaient un secret pour perL sonne. La coterie bourgeoise qui formait la majorité de
@@ -2179,7 +2179,7 @@ nécessaire, dans l'intérêt de la République, de reculer
 les élections, et qu'il attendait leur réponse dans un
 délai très court.
 
-« Vous ne pouvez vouloir, ajouta-t-il, que nous répon- )
+[p. 70] « Vous ne pouvez vouloir, ajouta-t-il, que nous répon- )
 dions avant de nous être éclairés.
 
 — Mais, dit un des délégués du Peuple, il y a deux
@@ -2215,7 +2215,7 @@ soutenu jusqu'à présent, nous le soutiendrons jusqu'à
 Assemblée constituante. Le Peuple a été héroïque pendant le combat, généreux après la victoire. Il est calme
 parce qu'il est fort et juste. Que les mauvaises passions,
 
-que les intérêts blessés se gardent de le provoquer. Nous
+[p. 71] que les intérêts blessés se gardent de le provoquer. Nous
 attendons avec confiance la réalisation des promesses
 du Gouvernement provisoire. Nous attendons, nous qui
 manquons souvent du nécessaire, que le Gouvernement
@@ -2255,7 +2255,7 @@ effrayés, accoururent sous le péristyle, etagitèrent leurs
 d'avant, l'aristocratie financière après une fête donnée:
 par le duc de Montpensier: A bas les voleurs!
 
-Le soir les maisons furent illuminées: des groupes
+[p. 72] Le soir les maisons furent illuminées: des groupes
 à parcouraient les rues en criant: Des lampions! Fêtez
 la victoire du Peuple! Ce fut en effet le dernier beau
 jour du parti démocratique. Le lendemain, tout en remerciant le Peuple d'une manifestation qu'il traita plus
@@ -2282,7 +2282,7 @@ obtint à grand'peine, et qu'on eut soin de justifier aux
 yeux de la bourgeoisie par l'impossibilité matérielle de
 les opérer à l'époque fixée précédemment.
 
-La réaction, intimidée par l'énergique attitude du
+[p. 73] La réaction, intimidée par l'énergique attitude du
 ; Peuple au 17 mars, sentit qu'elle s'était trop hâtée et
 que l'heure n'était pas venue de marcher à visage
 découvert. Alors commencèrent ces manœuvres habiles
@@ -2314,7 +2314,7 @@ probable de la convocation de l'assemblée, il posait en
 … supérieurs: Si l'Assemblée trahissait le Peuple, mar-
 - cheriez-vous contre elle?
 
-Tout. annonçait, en effet, que le parti démocratique
+[p. 74] Tout. annonçait, en effet, que le parti démocratique
 serait vaincu dans les élections de l'Assemblée. Et, il
 faut le dire, la responsabilité de cette défaite doit
 retomber en grande partie sur le Peuple lui-même.
@@ -2346,7 +2346,7 @@ permanent, qui, sous le titre de club des clubs et de
 comité révolutionnaire, s'établit au siège du journal de
 Sobrier, la Commune de Paris.
 
-Ce comité envoya dans les départements et dans
+[p. 75] Ce comité envoya dans les départements et dans
 l'armée des émissaires chargés de répandre les idées
 républicaines. Le ministère de l'intérieur fit les frais de
 ces missions, mais avéc une extrême parcimonie, et
@@ -2371,7 +2371,7 @@ avait pénétré dans les masses: leur influence fut com-
 À battue par une conspiration réactionnaire qui aboutit à
 un coup de théâtre.
 
-Complot réactionnaire du 16 avril. — Le rappel battu dans
+[p. 77] Complot réactionnaire du 16 avril. — Le rappel battu dans
 tout Paris. — Cris de mort contre les communistes. —
 Enthousiasme de la bourgeoisie pour Lamartine. — Les
 ouvriers reçustpar Louis Blanc à l''Hôtel-de-Ville.
@@ -2394,7 +2394,7 @@ républicain socialiste. En un instant et comme par un
 Cabet,' Blanqui, Raspail et Louis Blanc, et qu'ils
 ; (1) Alors place de l'Arc-de-l'Étoile. — Note des éditeurs.
 
-marchent en armes vers l'Hôtel-de-Ville, pour renverser
+[p. 78] marchent en armes vers l'Hôtel-de-Ville, pour renverser
 le Gouvernement provisoire. En même temps la générale bat dans tout Paris; la garde mobile, la garde
 nationale de Paris et de la banlieue se rassemblent aux
 cris de: A bas les communistes! à bas Cabet! à bas
@@ -2423,7 +2423,7 @@ tonnerre d'applaudissements éclate, l'enthousiasme
 tient du délire, comme l'écrivirent le lendemain les
 journaux royalistes.
 
-Cependant, les ouvriers réunis au Champ-de-Mars,
+[p. 79] Cependant, les ouvriers réunis au Champ-de-Mars,
 après avoir élu leurs officiers d'état-major, firent une
 collecte et résolurent de porter au Gouvernement provisoire le produit de cette quête, et d'émettre en même
 temps des vœux en faveur de l'organisation du travail
@@ -2455,7 +2455,7 @@ menaçante eut lieu contre la société fraternelle des
 communistes icariens; avant l'ouverture de leur séance,
 : les gardes nationaux de la banlieue annoncèrent qu'ils
 
-viendraient fermer la salle, et le propriétaire du local
+[p. 80] viendraient fermer la salle, et le propriétaire du local
 
 déclara qu'il ne pouvait plus le louer; en même temps
 
@@ -2493,7 +2493,7 @@ On ne saurait dire quelle fut la part respective des.
 principaux membres du Gouvernement dans cette
 affaire; Lamartine, Ledru-Rollin et Marrast revendiquèrent, chacun pour son compte, l'honneur d'avoir
 
-: sauvé la France en faisant battre le rappel; il est vraisemblable que Ledru-Rollin fut plutôt dupe que com-,
+: [p. 81] sauvé la France en faisant battre le rappel; il est vraisemblable que Ledru-Rollin fut plutôt dupe que com-,
 à plice. Cependant il voulut persister dans l'esprit de son
 ; rôle, et le surlendemain, il accusa les socialistes dans
 un bulletin officiel, et mêla ses insultes aux cris de
@@ -2523,7 +2523,7 @@ Paris fut en proie à une véritable terreur. On n'osait
 plus parler de socialisme, ni même d'organisation du
 : travail, dans la rue; un grand nombre de citoyens
 
-furent maltraités et menacés de mort pour avoir défendu les principes de Louis Blanc devant des gardes
+[p. 82] furent maltraités et menacés de mort pour avoir défendu les principes de Louis Blanc devant des gardes
 nationaux.
 N''osant pas encore crier à bas les républicains, on
 les poursuivait sous le nom de communistes; chaque
@@ -2550,7 +2550,7 @@ Ce fut dans ces circonstances qu'eurent lieu les élections pour l'Assemblée na
 supposer que le suffrage universel serait faussé dans
 cette première épreuve; le résultat dépassa les espérances des royalistes. Des provinces tout entières
 
-votèrent sous la direction du clergé; des prêtres
+[p. 83] votèrent sous la direction du clergé; des prêtres
 ; recommandaient en chaire des candidats royalistes
 et dévouaient à l'enfer les candidats républicains et
 leurs électeurs. Puis, au jour des élections, ils marchaient en tête de leur troupeau et surveillaient le
@@ -2581,7 +2581,7 @@ Le parti républicain fondait de grandes espérances
 sur les élections du département de la Seine, qui devait
 nommer à lui seul trente-quatre représentants. Les
 
-délégués des clubs et des corporations d'ouvriers s'entendirent pour former une liste, qu'ils recommandèrent
+[p. 84] délégués des clubs et des corporations d'ouvriers s'entendirent pour former une liste, qu'ils recommandèrent
 aux suffrages populaires. Cette liste contenait vingt
 noms d'ouvriers et quatorze noms de socialistes et de
 démocrates connus, la plupart anciens détenus politiques. On s'abstint de porter ceux de Blanqui et de
@@ -2611,7 +2611,7 @@ Peuple envahit la salle où s'opérait le dépouillement,
 brisa l'urne et brûla les bulletins. Les gardes nationaux
 se rassemblent sans être convoqués et chargent leurs
 
-fusils; quelques-uns tirent même des coups de fusil et
+[p. 85] fusils; quelques-uns tirent même des coups de fusil et
 chargent le Peuple à coup de baïonnettes. Aussitôt les
 ouvriers saisissent des bâtons et des pierres, s'emparent
 des postes, et, en quelques minutes, les armes des
@@ -2641,7 +2641,7 @@ garde nationale contre des bandes d'enfants qui chantaient la Marseillaise, et d
 peine quatre ans; ils furent bousculés et renversés;
 l'un d'eux fut frappé au ventre par un grenadier. Ces
 
-enfants se répandent aussitôt dans la ville en criant:
+[p. 86] enfants se répandent aussitôt dans la ville en criant:
 On nous assassine! aux armes! à la trahison! Des
 groupes nombreux se forment, la garde nationale se
 range en bataille sous le péristyle de l'Hôtel-de-Ville, (
@@ -2671,7 +2671,7 @@ femmes enceintes, des petites filles, des mères qui voulaient emporter les cada
 assassinés. On tirait sur des ambulances, on achevaït
 des blessés, on défendait aux ouvriers de suivre les
 
-cercueils de leurs frères; on tua une femme qui portait
+[p. 87] cercueils de leurs frères; on tua une femme qui portait
 1 un enfant à la mamelle. Les détails de ces tristes événements sont restés longtemps inconnus, l'enquête
 demandée par les républicains ayant été dirigée contre
 ; eux. Le plaidoyer de M. Théodore Bac, représentant du
@@ -2700,7 +2700,7 @@ arrestations sans nombre pour lesquelles la garde mobile prêta son concours à 
 qui par leurs discours, paraissaient blâmer les fureurs
 à de la garde nationale contre une population sans armes,
 
-étaient traînés dans les prisons au milieu des vociféra- à
+[p. 88] étaient traînés dans les prisons au milieu des vociféra- à
 tions, des coups et des injures. Les deux adjoints de la
 ville furent sur point d'être assassinés par les gardes
 nationaux qui vinrent les saisir. Des citoyens furent incarcérés uniquement pour leurs opinions républicaines,
@@ -2730,7 +2730,7 @@ cherché à se reconstituer au milieu de la décomposition
 de l'Autriche. à
 Maintenant ce magnifique mouvement s'arrêtait; les
 
-1 bandes républicaines parties pour la Belgique, le Rhin
+1 [p. 89] bandes républicaines parties pour la Belgique, le Rhin
 1 et les Alpes, avaient été décimées, dispersées ou emD prisonnées; la Lombardie se jetait de désespoir dans
 À les bras d'un roi deux fois parjure; l'Autriche, galva-
 É nisée, reprenait une vie factice; le roi de Prusse, obligé
@@ -2745,7 +2745,7 @@ terreurs des pouvoirs oppressifs s'étaient dissipées en
 1 voyant les progrès de la réaction en France; on avait
 cru à une révolution sérieuse, tout se bornaïit à un chank gement de cabinet.
 
-: Réunion de l'Assemblée nationale. — Acclamation unanime de la République. — Le Gouvernement provisoire
+: [p. 91] Réunion de l'Assemblée nationale. — Acclamation unanime de la République. — Le Gouvernement provisoire
 rend ses comptes. — On lui vote des remerciments. —
 Protestation de Barbès.
 
@@ -2767,7 +2767,7 @@ députés se placèrent à la droite et au centre, les républicains démocrates
 4 près un dixième de l'Assemblée, à gauche, surtout aux
 ; bancs supérieurs, qu'on appela bientôt les bancs de la
 Montagne: nom trop glorieux et trop lourd pour les
-républicains de notre époque; la Montagne de la Convention n'eût pas laissé périr la République; réduite à
+républicains de notre époque; la Montagne de la [p. 92] Convention n'eût pas laissé périr la République; réduite à
 quelques hommes, elle défendit jusqu'à la mort les
 principes de la Révolution. à
 
@@ -2808,7 +2808,7 @@ Français de toutes les opinions d'oublier d'anciens res-;
 sentiments, de ne plus former qu'une seule famille. Le À
 jour qui réunit les représentants du Peuple est pour
 
-tous les citoyens la fête de la concorde et de la fraternité. Vive la République! »
+[p. 93] tous les citoyens la fête de la concorde et de la fraternité. Vive la République! »
 
 Cependant, le Peuple attendait au dehors avec une
 
@@ -2845,7 +2845,7 @@ Les autres ministres exposèrent successivement les
 
 actes de leur gouvernement. L'Assemblée les écouta
 
-avec faveur et bienveillance: cependant bien des
+[p. 94] avec faveur et bienveillance: cependant bien des
 objections s'élevaient dans l'esprit des républicains,
 surtout quand Marie parla des ateliers nationaux, ce;
 chaos qu'on avait préféré à une organisation sociale du
@@ -2877,7 +2877,7 @@ centre. On crie: A l'ordre! à l'ordre!
 
 « Je rappellerai, continue Barbès, les tueries de la
 
-garde nationale de Rouen. Je rappellerai les massacres
+[p. 95] garde nationale de Rouen. Je rappellerai les massacres
 des colonnes belges. Je rappellerai que rien n'a été fait
 pour l'Italie, pour la Pologne. Quand le Gouvernement
 se sera expliqué, on votera des remerciements; en
@@ -2912,7 +2912,7 @@ qui eût fait de lui, aux yeux de tous, le chef de la
 
 réaction. Il fit de l'admission de Ledru-Rollin une
 
-question de portefeuille, comme on disait sous la monarchie. L'Assemblée s'en vengea comme un enfant boudeur, en donnant une leçon à Lamartine; Ledru-Rollin
+[p. 96] question de portefeuille, comme on disait sous la monarchie. L'Assemblée s'en vengea comme un enfant boudeur, en donnant une leçon à Lamartine; Ledru-Rollin
 et lui passèrent au scrutin secret après Arago, Marie et
 Garnier-Pagès. L'immense popularité bourgeoise de
 Lamartine s'écroula en un jour.
@@ -2943,7 +2943,7 @@ Son premier soin fut de s'entourer de précautions
 contre le Peuple; elle mit à la disposition de son prési- À
 dent toutes les forces militaires de la France, elle
 
-décréta que les pétitions ne pourraient lui être présentées que par un de ses membres, que jamais les pétitionnaires ne seraient admis à sa barre, etc. Elle
+[p. 97] décréta que les pétitions ne pourraient lui être présentées que par un de ses membres, que jamais les pétitionnaires ne seraient admis à sa barre, etc. Elle
 s'occupa du signe extérieur qui devait distinguer les
 représentants du reste des hommes dans les fêtes
 « publiques, et d'une foule de petits détails d'intérieur,
@@ -2990,7 +2990,7 @@ organisé en Posnanie et en Gallicie, et la Pologne ne
 cessait d'implorer l'appui de la France. Aucune nation
 n'excita jamais plus de sympathies dans le Peuple que
 
-la Pologne; la royauté de Juillet avait été moins dépopularisée par ses lois oppressives que par son lâche
+[p. 100] la Pologne; la royauté de Juillet avait été moins dépopularisée par ses lois oppressives que par son lâche
 abandon des Polonais. Aujourd'hui la question de
 l'honneur national se trouvait de nouveau posée, et le
 Peuple avait lieu de craindre que la honteuse politique
@@ -3020,7 +3020,7 @@ Pologne, de l'Italie et de l'Irlande. Cette immense
 colonne se déroulait le long des boulevards dans le plus
 grand ordre; personne n'avait d'armes. Les seuls cris:
 
-4 proférés étaient ceux de: Vive la Pologne, vive la
+4 [p. 101] proférés étaient ceux de: Vive la Pologne, vive la
 République.
 Il avait été convenu que le cortège s'arrêterait au
 pont de la Concorde, et qu'une députation de cinq délé-
@@ -3049,7 +3049,7 @@ pénétra, par les escaliers de la salle, jusque dans les
 ; tribunes publiques de l'Assemblée.
 Le général Courtais parut sur le mur; il protesta
 
-contre l'atteinte portée à la dignité de l'Assemblée et
+[p. 102] contre l'atteinte portée à la dignité de l'Assemblée et
 supplia le Peuple de se retirer. C'était demander l'impossible; le général ne put se résoudre à faire tirer sur
 cette foule compacte et désarmée: mouvement d'humanité que les royalistes appelèrentune trahison et qui
 faillit lui coûter la vie quelques heures après.
@@ -3084,7 +3084,7 @@ Louis Blanc se décide à se mettre aux ordres de
 
 l'Assemblée; il monte au bureau de la présidence et
 
-demande à Buchez ce qu'il doit faire. Buchez répond
+[p. 103] demande à Buchez ce qu'il doit faire. Buchez répond
 qu'il ne peut consulter l'Assemblée au milieu de ce
 tumulte. «
 
@@ -3121,7 +3121,7 @@ couvre, puis se découvre un instant après, et cherche à
 
 se faire entendre du Peuple. Barbès et Clément Thomas
 
-se disputent la tribune. Enfin, profitant d'un instant de:
+[p. 104] se disputent la tribune. Enfin, profitant d'un instant de:
 silence, Raspail lit, sur l'invitation de Buchez, la proclamation suivante:
 
 « Citoyens représentants, «
@@ -3160,7 +3160,7 @@ de l'insurrection qu'en marchant sur nos traces et en
 comptant sur notre coopération; que, vaincus, ils ont
 le droit de nous accuser de leur défaite; que la victoire
 
-de leurs oppresseurs est une menace contre nos libertés
+[p. 105] de leurs oppresseurs est une menace contre nos libertés
 
 publiques et une insulte aux principes que nous avons
 
@@ -3198,7 +3198,7 @@ doit être obtenue à l'amiable ou les armes à la main;
 « 3° Qu'une division de notre vaillante armée soit
 tenue prête à partir immédiatement après le refus qui
 
-serait fait d''obtempérer à l'ultimatum de la France.
+[p. 106] serait fait d''obtempérer à l'ultimatum de la France.
 Et ce sera justice, et Dieu bénira le succès de nos
 armes. »
 
@@ -3253,7 +3253,7 @@ demande que l'Assemblée nationale décrète sans
 désemparer que la France ne mettra l'épée au fourreau
 1, que lorsque la Pologne tout entière sera reconstituée
 
-dans ses vieilles limites de 1772, et brillera de nouveau,
+[p. 108] dans ses vieilles limites de 1772, et brillera de nouveau,
 comme une nation grande et indépendante, au soleil de
 l'Europe.
 
@@ -3289,7 +3289,7 @@ prononcé la phrase sacramentelle que le Peuple attend,
 
 « Tous les partis, citoyens, ne l'oubliez pas, sont
 
-d'accord pour cette grande œuvre. Ce n'est pas ici un
+[p. 109] d'accord pour cette grande œuvre. Ce n'est pas ici un
 parti, une fraction de parti qui vient de vous parler,
 c'est le Peuple tout entier, le Peuple parmi lequel il y a
 des divisions sans doute pour les questions intérieures,
@@ -3321,7 +3321,7 @@ Justice! justice! «
 Le Peuple demande aussi, continue Blanqui, que
 …. vous pensiez à sa misère. Il a dit qu'il avait trois mois
 
-de souffrance à offrir à la République. Ces trois mois
+[p. 110] de souffrance à offrir à la République. Ces trois mois
 sont bientôt écoulés, et il est possible, il est probable
 qu'on lui en demandera d'autres.
 
@@ -3355,7 +3355,7 @@ a été soulevée ici. Je dois dire, citoyens, que le Peuple
 ne vient pas ici principalement pour vous occuper de
 lui; il vient pour vous occuper de la Pologne; seulement il ne pouvait laisser passer cette occasion sans
 
-rappeler à ses représentants que lui aussi est malheureux, et que c'est là un nouveau point de similitude
+[p. 111] rappeler à ses représentants que lui aussi est malheureux, et que c'est là un nouveau point de similitude
 - entre le Peuple de France et le Peuple de Pologne.
 Mais enfin, citoyens, après avoir un instant parlé de
 lui, le Peuple appelle votre attention tout entière sur la
@@ -3384,7 +3384,7 @@ du pouvoir exécutif, car je n'ai pu consulter mes collègues: je parle comme ci
 Peuple: vous avez fait entendre vos vœux pour la logne, et vos vœux pour la misère du Peuple: soyez
 … convaincus que la fibre qui résonne dans votre cœur
 
-résonne également dans le nôtre, que, pas plus que.
+[p. 112] résonne également dans le nôtre, que, pas plus que.
 vous, nous ne voulons de peuples opprimés sur la terre.
 
 « Vous avez demandé que des mesures soient prises
@@ -3420,7 +3420,7 @@ vos portes demande à défiler devant vous. Je demande
 que vous le lui accordiez, et que, de plus, pour montrer …
 que vous vous associez à ses vœux, nous descendions,
 
-nous, les représentants du Peuple, pour lui dire que la
+[p. 113] nous, les représentants du Peuple, pour lui dire que la
 cause de la Pologne est la nôtre, et que, partout où il
 y aura des opprimés, la France interviendra. »
 Peut-être l'Assemblée se füt-elle rendue à ces paroles
@@ -3448,7 +3448,7 @@ par sa présence ce qu'il regardait comme une violence
 faite à l'Assemblée.
 Un petit nombre de personnes le suivirent, tandis
 
-qu'il en entrait à chaque instant de nouvelles dans la
+[p. 114] qu'il en entrait à chaque instant de nouvelles dans la
 salle et dans les tribunes. La plupart étaient seulement
 des curieux. Une des tribunes fléchissait sous le poids
 
@@ -3488,7 +3488,7 @@ population qui se pressaient du dehors.
 
 Les huissiers et les garçons de salle venaient à
 
-chaque instant avertir Louis Blanc qu'une foule immense
+[p. 115] chaque instant avertir Louis Blanc qu'une foule immense
 se pressait dans la cour donnant sur la rue de Bourgogne, que cette foule le demandait à grands cris, et
 menaçait de grossir violemment le flot qui déjà inondait
 salle. Louis Blanc se refusa longtemps aux instances -
@@ -3520,7 +3520,7 @@ Mais plus vos sentiments sont dignes de respect,
 plus il convient d'en présenter l'expression d'une
 manière légale et régulière. Je vous conjure, citoyens,
 
-de laisser l'Assemblée nationale à toute la liberté de
+[p. 116] de laisser l'Assemblée nationale à toute la liberté de
 ses délibérations. »
 
 Après ces paroles, Louis Blanc voulut se retirer pour
@@ -3556,7 +3556,7 @@ de lui au point de l'étouffer, Louis Blanc parvint à
 retourner, accablé de fatigue, sur les bancs de la Montagne. Un ouvrier vint alors lui dire: « Vous n'avez
 plus de voix, mais si vous voulez écrire sur un morceau
 
-4 de papier qu'une dernière fois vous conjurez la foule
+4 [p. 117] de papier qu'une dernière fois vous conjurez la foule
 de se retirer, peut-être parviendrai-je à lire ce papier
 
 1 assez haut pour être entendu. Louis Blanc trace à la
@@ -3620,7 +3620,7 @@ Cependant, le tumulte de la salle était à son comble.
 leur résistance. On proposa de former un nouveau
 4 gouvernement provisoire; plusieurs listes de noms
 
-furent lues à la tribune au milieu du bruit. Enfin le;
+[p. 120] furent lues à la tribune au milieu du bruit. Enfin le;
 Peuple sortit de la salle en tumulte, en criant:
 l'Hôtel-de-Ville! On voulut entraîner Barbès; il résista
 longtemps. Mais ses amis étaient compromis; il leur
@@ -3649,7 +3649,7 @@ de leur stupeur: ils réfléchirent que les hommes qu'ils
 avaient laissé se rendre maîtres de l'Hôtel-de-Ville
 étaient sans armes; en même temps de nouveaux bataillons, auxquels Marrast avait expédié des ordres,
 
-débouchèrent sur la place aux cris de Vive l'Assemblée
+[p. 121] débouchèrent sur la place aux cris de Vive l'Assemblée
 nationale! Bientôt l'Hôtel-de-Ville fut cerné de tous
 côtés, et les issues en furent gardées; quelques représentants parvinrent cependant à s'échapper. Barbès et
 Albert se rendirent sans aucune résistance. Ils furent
@@ -3689,7 +3689,7 @@ sur lequel il était monté, on s'élance sur lui: l'un lui
 
 he. arrache son épée et la brise, l'autre lui arrache ses
 
-épaulettes et l'en frappe au visage; des baïonnettes
+[p. 122] épaulettes et l'en frappe au visage; des baïonnettes
 sont dirigées contre sa poitrine, et, malgré son grade
 
 de général, son titre de représentant et ses cheveux
@@ -3726,7 +3726,7 @@ entra couvert de lambeaux. Il monta à la tribune: il y
 fut accueilli par des cris de fureur.
 « Citoyens, dit-il, c'est votre liberté, c'est votre droit,
 
-c'est votre dignité que je viens défendre en ma sonne... »
+[p. 123] c'est votre dignité que je viens défendre en ma sonne... »
 On lui répond par une explosion de murmures: « A
 l'ordre! vous insultez l'Assemblée! assez! descendez de
 la tribune.
@@ -3756,7 +3756,7 @@ pas y avoir de la haine.
 — voici: je jure par tout ce qu'il y a de plus
 sacré que je n'ai absolument rien fait pour conduire le
 
-Peuple ici, bien que je partage complètement les sentiments que le Peuple a manifestés.. »
+[p. 124] Peuple ici, bien que je partage complètement les sentiments que le Peuple a manifestés.. »
 Une explosion de cris: à l'ordre! se fait entendre:
 
 « J'ai toujours été l'homme du droit: je défie qu'on
@@ -3791,7 +3791,7 @@ cette violation anticipée de leur titre de représentant,
 
 en décrétant, sur la réquisition des procureurs-généraux
 
-Portalis et Landrin, leur arrestation, ainsi que celle de
+[p. 125] Portalis et Landrin, leur arrestation, ainsi que celle de
 Courtais.
 
 On sut depuis que Portalis et Landrin avaient été,
@@ -3838,7 +3838,7 @@ journal, rue de Rivoli; on envahit sa maison, on brüla
 de la Compagnie d'Orléans est mitoyenne aux bâtiments de la
 Caisse des dépôts et consignations. — Note des éditeurs.
 
-et on déchira les manuscrits, on brisa les meubles, on
+[p. 128] et on déchira les manuscrits, on brisa les meubles, on
 but le vin qui était dans les caves, on se partagea l'argent, la vaisselle et les objets précieux; toutes les
 personnes qui se trouvaient dans la maison furent
 saisies et mises en prison; quelques jours après, on
@@ -3872,7 +3872,7 @@ rouvrirent pour ceux qui avaient vieilli dans les prisons
 de la monarchie; la magistrature de Louis-Philippe
 poursuivit de nouveau les républicains qu'elle avait
 
-déjà condamnés, et qui ne s'étaient pas vengés au jour
+[p. 129] déjà condamnés, et qui ne s'étaient pas vengés au jour
 de leur victoire. On renouvela contre les précurseurs
 de la République les lentes tortures dés cachots de
 Doullens et du Mont-Saint-Michel. Une chambre étroite,
@@ -3899,7 +3899,7 @@ pays: tous ses désirs se traduisaient en votes de l'Assemblée ou en décrets d
 : criait sans cesse: à bas les clubs! Ce fut l'occasion
 d'un épisode sanglant qui termina la journée du 15. Des
 gardes nationaux de Charonne, conduits par un adjoint
-; de la mairie, pénétrèrent violemment et, comme jours, sans mandat et sans attendre l'arrivée du commissaire de police, dans une salle du passage Mo- “4
+; de la mairie, pénétrèrent violemment et, comme jours, sans mandat et sans attendre l'arrivée du [p. 130] commissaire de police, dans une salle du passage Mo- “4
 lière, (1) que la société des Droits de l'Homme avait
 louée la veille, mais où elle n'avait pas encore siégé, les!
 travaux d'appropriation étant à peine commencés. Des;
@@ -3930,7 +3930,7 @@ assez impertinente, sous les noms de Club Blanqui et
 Entre la rue Saint-Martin et la rue Quincampoix (troisième
 arrondissement actuel, quartier Sainte-Avoye). — Note des éditeurs.
 
-Club Raspail; elle prit pour prétexte que ces clubs
+[p. 131] Club Raspail; elle prit pour prétexte que ces clubs
 étaient armés; assertion notoirement fausse. Elle crut
 avoir beaucoup fait; mais le lendemain, un représentant
 ; nommé Isambert, proposa d'abolir tous les clubs sans
@@ -3961,7 +3961,7 @@ couronnes civiques que l'Assemblée se décernait à
 4 elle-même avec une si intarissable complaisance?
 ; La commission exécutive sentit bientôt que son existence était menacée et qu'il fallait se défendre: elle
 
-rédigea un rapport dans lequel elle énuméra longuement
+[p. 132] rédigea un rapport dans lequel elle énuméra longuement
 les précautions prises par elle Le 15 contre l'envahissement de l'Assemblée; elle rejeta lächementtoutelaresponsabilité du résultat sur Caussidière. Ce rapport
 contenait-une hypocrite insinuation contre les Montagnards, cette garde « organisée, non pour l''émeute,
 sans doute, mais pour l'ordre. » Le corps des Montagnards fut dissous ainsi que la garde républicaine,
@@ -3987,7 +3987,7 @@ partie de l'Assemblée. Néanmoins, il crut devoir se
 retirer devant un soupçon; il donna sa démission de
 représentant et de préfet de police.
 
-La Commission exécutive avait sacrifié Caussidière.
+[p. 133] La Commission exécutive avait sacrifié Caussidière.
 Pour combien de temps, par cet abandon, prolongeaitelle son existence? On fit annoncer par certains journaux sa démission prochaine et son remplacement par
 Marrast, Sénard et Cavaignac: c'était un ballon d'essai.
 En même temps, dans une réunion de représentants au
@@ -4014,7 +4014,7 @@ Bac vinrent tour à tour défendre Louis Blanc. Toutes
 
 VII
 
-on accusait Louis Blanc d'avoir parlé au Peuple; le
+[p. 134] on accusait Louis Blanc d'avoir parlé au Peuple; le
 président lui-même fut forcé d'avouer que c'était d'après
 son invitation; on prétendait qu'il avait félicité le Peuple
 d'avoir reconquis son droit de pétition: Barbès, dans
@@ -4031,7 +4031,7 @@ L'Assemblée n'était pas encore assez sûre de sa force
 pour m'être pas touchée d'un tel argument; elle repoussa l'autorisation des poursuites, mais seulement à
 - une majorité de 32 voix. C'était partie remise.
 
-Lois contre les attroupements. — Nouvelles élections. —
+[p. 135] Lois contre les attroupements. — Nouvelles élections. —
 ; Importance donnée à M. Louis Bonaparte par les maladresses de la Commission exécutive.
 Efforts des Républicains pour empêcher une insurrection.
 — Manœuvres des royalistes pour rendre la lutte inévitable. — Rôle équivoque de la Commission exécutive.
@@ -4053,7 +4053,7 @@ Le Gouvernement fit une loi contre les attroupe-
 - ments; cette loi, que M. Armand Marrast fit appliquer
 avant même qu'elle fût votée, était une nouvelle atteinte
 
-._ au droit de réunion, au nom duquel s'était faite la Ré-
+._ [p. 136] au droit de réunion, au nom duquel s'était faite la Ré-
 volution de Février. Elle était d'ailleurs d'une violence
 qui en rendait la stricte application impossible. Ainsi,
 elle condamnait à douze ans de prison et à la privation
@@ -4081,7 +4081,7 @@ l'attention générale; c'était celle d'un autre prétendant,
 Beaubourg qui va de la rue Michel le Comte à la rue au Maire.
 Note des éditeurs.
 
-le prince Louis Bonaparte. Toutes les ressources de la
+[p. 137] le prince Louis Bonaparte. Toutes les ressources de la
 réclame furent employées pour prôner cette candidature; sept journaux impérialistes fonctionnèrent à la
 fois. Les royalistes voyaient avec plaisir ces intrigues
 qui leur préparaient les voies, et une partie du Peuple,
@@ -4111,7 +4111,7 @@ sa présence était un danger sérieux pour ceux qui aspiraient à la Présidenc
 Marrast se trouvaient alors en première ligne. De là la
 résistance maladroite du Pouvoir à l'élection de Louis
 
-Bonaparte. Le jour où l'Assemblée devait valider cette
+[p. 138] Bonaparte. Le jour où l'Assemblée devait valider cette
 élection, il y eut un coup de théâtre qui rappela les
 beaux jours du Gouvernement provisoire..
 Lamartine charmait l'Assemblée par un de ses plus
@@ -4141,7 +4141,7 @@ envoya sa démission. L'attention était appelée sur lui;
 ses adversaires lui avaient fait un piédestal; c'était
 assez pour le moment.
 
-Les attaques de la Commission exécutive contre
+[p. 139] Les attaques de la Commission exécutive contre
 Louis Bonaparte attirèrent à celui-ci de nouvelles sympathies dans le Peuple, c'était un prétexte pour faire
 éclater le mécontentement général contre le pouvoir.;
 . La petite armée, recrutée par les agents du prince, se
@@ -4169,7 +4169,7 @@ républicains engageaient chaque jour le Peuple à se
 déjouer leurs manœuvres à force de calme, de modéraL tion et de patience.
 É Mais les partis royalistes et aristocratiques redoud blaient d'activité; ils rappelaient à l'armée qu'elle avait
 
-sa revanche à prendre, qu'il lui fallait laver sa défaite
+[p. 140] sa revanche à prendre, qu'il lui fallait laver sa défaite
 de Février; en même temps, ils exploitaient la misère
 du Peuple en enrégimentant pour l'émeute des prolétaires sans travail et sans pain. Il leur importait surtout que l'insurrection se fit au nom de la démocratie,
 car ils savaient qu'eux seuls devaient profiter de la
@@ -4200,7 +4200,7 @@ et contenu dans de justes limites; une victoire du
 Peuple eût emporté la commission exécutive elle-même,;
 absolument comme en Février l'opposition dynastique
 
-avait été balayée par le parti républicain; aussi
+[p. 141] avait été balayée par le parti républicain; aussi
 prenait-elle ses précautions contre le Peuple en rappelant force troupes à Paris. Elle donna les ordres les
 plus formels au général Cavaignac, ministre de la
 guerre, pour que la garnison de Paris füt portée à
@@ -4234,7 +4234,7 @@ employée à des travaux utiles et variés, on la condam-
 
 ,
 
-nait à une occupation stérile ou à une inaction forcée.
+[p. 142] nait à une occupation stérile ou à une inaction forcée.
 Il devint bientôt évident que l'on avait organisé une;
 armée pour l'émeute. Le pouvoir exécutif était trop
 impopulaire pour faire agir cette armée à son profit; il
@@ -4265,7 +4265,7 @@ Thomas, dont le véritable tort, aux yeux du pouvoir,
 travaux publics l'ayant fait venir chez lui, le fit.
 enlever et transporter à Bordeaux. Ce procédé, digne
 
-; des sultans des Mille et une Nuits, confondit tout le
+; [p. 143] des sultans des Mille et une Nuits, confondit tout le
 
 monde, et irrita profondément les ouvriers. On leur
 
@@ -4297,7 +4297,7 @@ célibataires de dix-sept à vingt-cinq ans.
 
 Cette mesure monstrueuse fut le signal de l'insurrection.
 
-CHAPITRE
+[p. 145] CHAPITRE
 
 Conférence entre Marie et les délégués des ateliers nationaux. — Préparatifs de la Commission exécutive. —
 
@@ -4321,7 +4321,7 @@ des travaux malsains, et en les disséminant pour
 Une députation de délégués et de chefs de brigades
 « des ateliers nationaux se réunit devant la grille princi4 pale du palais du Luxembourg, siége de la commission
 
-exécutive, pour protester contre l'enrôlement forcé des
+[p. 146] exécutive, pour protester contre l'enrôlement forcé des
 ouvriers et leur exil dans les départements. Ils obtinrent …
 avec peine que huit d'entre eux fussent admis en pré- À
 
@@ -4367,7 +4367,7 @@ groupes nombreux en criant: « Du pain, du travail ou à
 
 du plomb! »
 
-Paris prit en quelques heures cet aspect d'inquiétude
+[p. 147] Paris prit en quelques heures cet aspect d'inquiétude
 vague qui précède les jours d'émeute. Les partis royalistes, pressentant pour le lendemain la lutte qu'ils préleurs agents parcouraient les groupes populaires, excitant par mille récits l'irritation croissante des ouvriers;
 des distributions d'argent eurent lieu, et le cri de Vive
 Napoléon! se mêla sur quelques points aux cris de: A
@@ -4393,7 +4393,7 @@ régiments d'infanterie et un de cavalerie. Cet ordre ne
 fut pas exécuté: rien ne fut tenté pour empêcher l'inF surrection de s'organiser et de s'étendre.
 : Dans la nuit du 22 et dans la matinée du 23, les barri-
 
-. cades s'élevèrent sans résistance dans les faubourgs
+. [p. 148] cades s'élevèrent sans résistance dans les faubourgs
 Saint-Marceau et Saint-Antoine, et dans tout le Marais.
 Vers deux heures du matin, Ledru-Rollin demanda à
 Cavaignac combien il y avait de troupes dans Paris; le
@@ -4422,7 +4422,7 @@ chercher des pièces de canon à Vincennes, mais le À
 canon n'arriva que onze heures après. Des officiers
 supérieurs de la garde nationale vinrent au Luxembourg
 
-prévenir qu'on faisait des barricades et demander des
+[p. 149] prévenir qu'on faisait des barricades et demander des
 troupes pour les enlever. On leur répondit: laissez
 faire, avec une colonne on enlèvera ça. — La Commission exécutive n'était plus rien et Cavaignac ne
 jugeait pas les choses assez avancées pour qu'une victoire de l'armée servit ses projets.
@@ -4447,7 +4447,7 @@ sans aveu, qui pullule dans les grandes villes, n'avait
 pas eu de peine à s'y introduire. Après Février, tandis
 que les ouvriers laborieux attendaient patiemment la
 
-reprise du travail, les autres avaient accepté avec joie
+[p. 150] reprise du travail, les autres avaient accepté avec joie
 une vie oisive et facile avec une solde de trente sous
 par jour. Cette solde, qui explique, suivant le préfet de
 police Ducoux, le débordement de la prostitution à
@@ -4479,7 +4479,7 @@ régné le plus grand calme, tandis qu'à quelque distance À
 de là le Peuple cherchait à enfoncer la boutique d'un
 marchand de fer. Ce contraste est significatif. Sur
 
-- quelques-unes des boutiques fermées, le Peuple avait
+[p. 151] - quelques-unes des boutiques fermées, le Peuple avait
 
 É écrit: Respect aux propriétés; mort aux voleurs! On
 
@@ -4517,7 +4517,7 @@ combat. A ce moment, l'action s'était reportée du côté
 chargé de la défense de ce quartier. C'est alors qu'eut
 lieu le combat le plus meurtrier de la journée, à
 
-l'attaque de la barricade de la place Lafayette. (1)
+[p. 152] l'attaque de la barricade de la place Lafayette. (1)
 La garde mobile et le 5° léger finirent par s'en emparer. …
 
 Dans le même quartier, il s'était formé quatre barricades au point de jonction de la rue de Chabrol (2) et du
@@ -4546,7 +4546,7 @@ et non une grande artère. — Note des éditeurs.
 (2) C'était alors et uniquement la rue actuelle de Strasbourg, sans
 la gare de l'Est, ni l'énorme ouverture du boulevard de Strasbourg. Elle allait du faubourg Saint-Martin au faubourg SaintDenis, qu'elle rejoignait au point où celui-ci est aujourd'hui traversé par la trouée du boulevard Magenta. — Note des éditeurs.
 
-; Dans la cité, sur le parvis Notre-Dame, combat
+; [p. 153] Dans la cité, sur le parvis Notre-Dame, combat
 de trois heures s'engagea entre le Peuple et la troupe
 
 aidée de la garde mobile, dont une partie, dit-on, passa
@@ -4584,7 +4584,7 @@ Cité. — Note des éditeurs.
 (2) Aujourd'hui quartiers des cinquième, quatorzième et treizième.
 (3) La partie basse qui subsiste encore entre la Seine et le boulevard Saint-Germain, et celle qui va de la rue Soufflot à la rue
 
-étaient barricadées dans toute leur étendue, ainsi que
+[p. 154] étaient barricadées dans toute leur étendue, ainsi que
 ; la rue de la Harpe, (x) jusqu'au pont Saint-Michel;
 presque toutes les barricades étaient gardées par des
 gardes nationaux ralliés au Peuple; ceux qui défendaient
@@ -4619,7 +4619,7 @@ depuis 1848. Il faut l'étendre par la pensée à tous les quartiers
 avoisinants de la rive gauche, où il n'existait alors aucune grande
 artère ouvrant des vues étendues. — Note des éditeurs.
 
-; Le chef du 4° bataillon de la 11° légion de la garde
+; [p. 155] Le chef du 4° bataillon de la 11° légion de la garde
 nationale y fut tué au moment où il attaquait une barricade, et non pas en voulant parlementer, comme on
 l'a dit dans les premiers jours. La barricade la mieux
 défendue dans ce quartier s'élevait à l'extrémité de la
@@ -4655,7 +4655,7 @@ partir de la rue Galande et de la rue Saint-Séverin, rue du PetitPont; elle abo
 occupe en partie depuis 1783 l'emplacement du Petit-Châtelet. C'est
 sur cette place qu'était situé, face à la Seine, le magasin des DeuxPierrots, dont il est question plus bas. — Note des éditeurs.
 
-De ce nombre était Belval, le commandant de la barricade, homme d'un courage et d'un sang-froid remarquables, qui avait proposé à ses compagnons de se
+[p. 156] De ce nombre était Belval, le commandant de la barricade, homme d'un courage et d'un sang-froid remarquables, qui avait proposé à ses compagnons de se
 barricader dans la maison, de détruire l'escalier et
 d'écraser à coups de pavés tous ceux qui tenteraient de
 s'y introduire. Ce conseil fut repoussé: on espéra que
@@ -4673,7 +4673,7 @@ meuble et la muraille, échappa miraculeusement à la
 
 mort.
 
-CHAPITRE
+[p. 157] CHAPITRE
 
 Journée du 24 juin. — Proclamation de l'état de siége et de
 la dictature militaire. — Suppression des journaux.
@@ -4699,7 +4699,7 @@ demanda qu'une proclamation fût adressée au Peuple
 pour empêcher Paris de s'égorger pendant la nuit, l'As-
 semblée éclata en murmures. Quelques représentants se
 
-rendirent isolément sur le théâtre de la lutte, soit pour
+[p. 158] rendirent isolément sur le théâtre de la lutte, soit pour
 se mettre en tête des bataillons de la garde nationale,
 soit dans un but de conciliation. Trois d'entre eux
 furent blessés: Clément Thomas, Bixio, et Dornès qui
@@ -4734,7 +4734,7 @@ prendre une mesure énergique; dans une heure l''Hôtelde-Ville sera pris. » L'
 militaire. Pascal Duprat fut récompensé du rôle qu'il
 avait joué par une ambassade à Vienne.
 
-Jules Favre voulait ajouter à la proclamation de
+[p. 159] Jules Favre voulait ajouter à la proclamation de
 l'état de siége celle de la déchéance de la Commission
 exécutive. Celle-ci prévint le vote en envoyant immédiatement sa démission, dont la lecture fut à peine
 écoutée au milieu du dédain de l'Assemblée.
@@ -4757,7 +4757,7 @@ légale que de soumettre les autorités civiles aux autorités militaires, sous 
 3 affecta d'en tirer une conséquence monstrueuse, la suspension de toutes les lois. On avait commencé par
 violer la liberté individuelle et la propriété, il fallait
 
-aller plus loin: il fallait légitimer ces massacres, qui
+[p. 160] aller plus loin: il fallait légitimer ces massacres, qui
 s'accomplissaient déjà sur tous les points de la ville;
 partout, les agents de la réaction allaient répétant aux
 troupes que l'assassinat des prisonniers était la loi de
@@ -4791,7 +4791,7 @@ la défensive; ils se contentaient de garder leurs barricades sans chercher à s
 tant. L'Assemblée nationale n'était pas défendue.
 L'Hôtel-de-Ville, placé au point de jonction des fau- à
 
-bourgs insurgés, n'eût pas résisté à leurs forces combinées. On ne songea pas même à l'attaquer.
+[p. 161] bourgs insurgés, n'eût pas résisté à leurs forces combinées. On ne songea pas même à l'attaquer.
 
 Cavaignac avait fait signifier aux ouvriers qu'il ne
 leur donnait qu'une heure pour se rendre. Ils répondirent qu'ils aimaient mieux mourir en combattant que
@@ -4823,7 +4823,7 @@ coupé les pieds à des dragons. Toutes ces atroces et
 3 niaises imputations se sont évanouies depuis devant
 la publicité des conseils de guerre; mais pendant la
 
-bataille, elles produisaient leur effet. C'est à de tels
+[p. 162] bataille, elles produisaient leur effet. C'est à de tels
 é moyens qu'on avait recours pour augmenter l'exaspération des troupes.
 Aussi, dans les quartiers insurgés, la garde nationale et la troupe tiraient sur toutes les fenêtres, même
 lorsqu'elles étaient fermées. On ne saurait compter le
@@ -4851,7 +4851,7 @@ du Panthéon et renversa une statue colossale qui se
 trouvait à l'extrémité du monument. Pendant le combat,
 des gardes mobiles qui avaient occupé l'école de droit,
 
-à en sortirent tout à coup la crosse en l'air; puis, au
+[p. 163] à en sortirent tout à coup la crosse en l'air; puis, au
 . moment où les insurgés s'apprêtaient à les recevoir
 dans leurs rangs, ils croisèrent la baïonnette et firent
 feu. Une horrible mêlée s'ensuivit. Dans un autre
@@ -4885,7 +4885,7 @@ jours après, et assassiné rue Racine.
 
 3 dont il est question ici. — Note des éditeurs.
 
-Enfin, malgré la résistance désespérée du Peuple, le
+[p. 164] Enfin, malgré la résistance désespérée du Peuple, le
 Panthéon fut pris, et tout le quartier occupé par les
 troupes. Un grand nombre de prisonniers furent fusillés
 sur le théâtre même du combat. Quelques-uns s'étaient
@@ -4917,7 +4917,7 @@ actuellement le boulevard Saint-Michel. — Note des éditeurs.
 jardin du Luxembourg, qui fait angle entre la rue de Vaugirard et
 la rue du Luxembourg. — Note des éditeurs.
 
-prisonniers à la caserne de Tournon, occupée par la
+[p. 165] prisonniers à la caserne de Tournon, occupée par la
 garde républicaine; de temps en temps des gardes
 nationaux venaient chercher quelques-uns de ces
 prisonniers pour les conduire au Luxembourg, et une
@@ -4957,7 +4957,7 @@ boulevard Saint-Germain et se trouve en contre-bas depuis la
 place Maubert jusqu'à la rue Thénard. Elle rejoignait alors la rue
 de Bièvre, au point où celle-ci est coupée maintenant par le boulevard Saint-Germain. — Notes des éditeurs.
 
-les fois qu'un soldat était blessé, les insurgés cessaient
+[p. 166] les fois qu'un soldat était blessé, les insurgés cessaient
 le feu jusqu'à ce qu'on l'eût relevé. Au contraire, un
 insurgé ayant été blessé, ceux qui voulurent le ramasser
 furent assaillis de balles. La barricade fut bientôt prise
@@ -4987,7 +4987,7 @@ première décharge de six coups de feu sur la petite
 est rencontrée par la rue de Cluny. Ici aussi, en 1848, fouillis de
 petites rues, de passages, de petites places. — Note des éditeurs.
 
-volaient en lambeaux, mais il resta debout et attendit.
+[p. 167] volaient en lambeaux, mais il resta debout et attendit.
 Une seconde décharge suivit la première; il roula quelques pas, puis se releva en criant: je ne suis pas mort;
 allez! Un dernier coup de fusil lui fit sauter la cervelle.
 Parmi les autres prisonniers fusillés devant l'hôtel de
@@ -5007,7 +5007,7 @@ au grand jour et devant témoins, on frémit en pensant
 à ceux qui durent être ensevelis dans l'ombre des vastes
 caveaux des Thermes de Julien.
 
-à MUR : NES
+[p. 169] à MUR : NES
 
 Proclamations promettant l'amnistie. — Massacres des prisonniers rendus sur ces promesses.
 Journée du 25. — Le général Bréa à la barrière Fontainebleau. — Irritation des insurgés à la nouvelle des massacres du Panthéon. — Mort de Bréa.
@@ -5024,7 +5024,7 @@ gouvernement eut connaissance de ce fait, qui devait
 … vous serez sacrifiés de sang-froid; venez à nous, venez
 A comme des frères repentants et soumis à la loi, et les
 
-bras de la République sont tout prêts à vous recevoir. »
+[p. 170] bras de la République sont tout prêts à vous recevoir. »
 Lorsque cette proclamation fut connue des ouvriers,
 
 un grand nombre d'entre eux se rendirent prisonniers.
@@ -5075,7 +5075,7 @@ l'Hôtel-de-Ville au quai aux Fleurs, le pylône sur la pointe de l'ile
 
 Saint-Louis, où le terre-plein existe toujours. — Note des éditeurs.
 
-la place de l'Hôtel-de-Ville et causaient avec des offi-
+[p. 171] la place de l'Hôtel-de-Ville et causaient avec des offi-
 ; ciers. Des soldats de la garde républicaine qui amenaient un convoi de prisonniers leur demandèrent ce
 qu'il fallait en faire? Ils répondirent: Fusillez!
 fusillez !
@@ -5101,7 +5101,7 @@ On s'explique difficilement comment le quartier de
 … l'Hôtel-de-Ville, où commandait le général Duvivier, fut
 un de ceux où l'on massacra le plus de prisonniers : on
 
-ne saurait accuser non plus M. Marrast, qui, assuret-on, aimait mieux laisser les prisonniers entassés à
+[p. 172] ne saurait accuser non plus M. Marrast, qui, assuret-on, aimait mieux laisser les prisonniers entassés à
 l'Hôtel-de-Ville que de les confier à la garde nationale
 et à la garde mobile, et qui, dans une proclamation,
 qualifia d'exagéré le zèle de certains gardes nationaux,
@@ -5127,7 +5127,7 @@ d'officiers supérieurs, les jugeait à mesure qu'on les
 ; amenait; ils étaient conduits à l'interrogatoire au milieu
 des coups de crosses et de baïonnettes, quelques-uns
 furent pendus dans le corridor à des barreaux de fer.
-Tous ceux qui avaient les mains noires étaient condamnés à mort par le tribunal; le mot d'ordre était:
+Tous ceux qui avaient les mains noires étaient [p. 173] condamnés à mort par le tribunal; le mot d'ordre était:
 
 Faites-les passer par là, ou donnez-leur de l'air. La
 garde mobile en fusilla pendant plus d'une journée; les
@@ -5170,7 +5170,7 @@ portant les lignes suivantes:
 (1) Bien que l'enceinte fortifiée fût construite, le treizième arrondissement actuel était encore, comme on sait, dans la banlieue. —
 Note des éditeurs.
 
-Peuple de Paris et de la banlieue, que l'Assemblée
+[p. 174] Peuple de Paris et de la banlieue, que l'Assemblée
 nationale vient d'accorder trois millions aux travailleurs, et qu'elle a voté la République démocratique et
 sociale.
 « Signé : DE BRÉA. »
@@ -5200,7 +5200,7 @@ Panthéon exaspérait surtout les ouvriers. Plus d'une
 
 fois on entendit crier: « A mort l'exécuteur du Panthéon! à mort l'assassin de nos frères! » Le bruit
 
-s'étant répandu que le général n'était autre que Cavaignac lui-même, l'irritation n'eut plus de bornes.
+[p. 175] s'étant répandu que le général n'était autre que Cavaignac lui-même, l'irritation n'eut plus de bornes.
 
 Bréa avait essayé de s'évader par le mur d'un jardin,
 on le conduisit successivement dans le second étage de
@@ -5233,7 +5233,7 @@ profondément, on ne peut que s'étonner que les représailles n'aient pas été
 Plusieurs représentants s'étaient répandus dans les
 quartiers de l'insurrection, les uns comme messagers
 
-de l'état de siége, pour exciter le zèle des troupes, les
+[p. 176] de l'état de siége, pour exciter le zèle des troupes, les
 autres dans un but de pacification: aucun n'eut à
 souffrir de mauvais traitements de la part du Peuple.
 Deux d'entre eux cependant, Pierre Lefranc et Gambon,
@@ -5259,7 +5259,7 @@ avec énergie à cette calomnie, mais déjà les baïonnettes étaient dirigées
 Greppo renversa un des gardes nationaux d'un coup de
 poing. Les autres se précipitent aussitôt sur les deux
 représentants, les renversent et les traînent par les
-pieds. Ils ne durent la vie qu'à l'intervention courageuse des cuisiniers du café de Paris et d'un ou deux
+pieds. Ils ne durent la vie qu'à l'intervention [p. 177] courageuse des cuisiniers du café de Paris et d'un ou deux
 officiers.
 
 Le représentant Lagrange, qui s'était rendu sur les
@@ -5292,7 +5292,7 @@ opposaient une vigoureuse résistance. Le général
 Négrier y fut tué. Les ouvriers envoyèrent un parlementaire à Lamoricière, en demandant seulement à
 sortir sans être faits prisonniers. Le général lui répondit
 
-que les insurgés devaient se rendre à discrétion, que
+[p. 178] que les insurgés devaient se rendre à discrétion, que
 l'armée et la garde nationale étaient fortes et bien
 pourvues poudre et de plomb. « Et nous aussi
 ; répondit le parlementaire, et il retourna vers ses camarades. Pendant le combat, des hommes furent arrêtés
@@ -5323,7 +5323,7 @@ ne fusillent personne, » leur fut-il répondu.
 
 Le Peuple était maître de deux mairies, celle du 8° et
 
-celle du 9e arrondissement. (1) A la prise de la première,
+[p. 179] celle du 9e arrondissement. (1) A la prise de la première,
 située place des Vosges, les employés s'imaginaient,
 d'après les bruits répandus par la réaction, que tout
 allait être livré au pillage; mais les insurgés exigèrent
@@ -5356,7 +5356,7 @@ douzième, onzième, troisième et quatrième actuels; le neuvième,
 ceux de la Cité, de l'Ile-Saint-Louis, de l'Arsenal et de l'Hôtel-deVille, qui forment à peu près le quatrième actuel.
 (2) Elle était alors rue Geoffroy-l'Asnier. — Notes des éditeurs.
 
-lons par crainte de décourager les soldats. Trente-neuf
+[p. 180] lons par crainte de décourager les soldats. Trente-neuf
 coups de canon furent dirigés sur la barricade et sur
 les maisons voisines.
 
@@ -5392,7 +5392,7 @@ caserne Popincourt, tandis que, peu de temps aupara-
 (1) Pour tout ce quartier, supprimer par la pensée la rue de
 Rivoli. — Note des éditeurs.
 
-vant, le Peuple avait parfaitement traité quarante-cinq
+[p. 181] vant, le Peuple avait parfaitement traité quarante-cinq
 soldats qu'il avait faits prisonniers.
 
 Dans la rue du Temple, un prisonnier fut assommé à
@@ -5441,7 +5441,7 @@ de la rue des Francs-Bourgeois à la rue des Filles-du-Calvaire.
 
 : la rue Saint-Ambroise à la rue du Chemin-Vert. — Note des éditeurs.
 
-fusilla trente-sept sur trois points différents de la rue
+[p. 182] fusilla trente-sept sur trois points différents de la rue
 du Roi-de-Sicile. On fusilla aussi rue de Jouy et à la
 caserne de l'Ave-Maria. (1) Les cadavres de ceux qui
 furent fusillés à l'Arsenal (2) furent portés dans un
@@ -5478,7 +5478,7 @@ se trouve aujourd'hui un dépôt d'omnibus. — Note des éditeurs.
 fusillade se trouvait à peu près à l'angle que fait la caserne Napoléon sur la rue de Rivoli et la place Baudoyer. En face, de l'autre
 côté de la rue de Rivoli, l'élargissement de la rue du BourgTibourg est un reste de la place Saint-Jean. — Note des éditeurs.
 
-trouve à l'extrémité de la rue Lobeau, (1) on leur criait
+[p. 183] trouve à l'extrémité de la rue Lobeau, (1) on leur criait
 d'en bas: « Nous n'avons plus de place, donnez-leur de
 Vair. » Les prisonniers étaient poussés au bas de l'es-
 . calier au milieu d'une mare de sang et tombaient sous
@@ -5505,7 +5505,7 @@ deux casernes qui bordent aujourd'hui cette rue, en face de l'Hôtel-
 occupe, entre les deux portes, tout le rez-de-chaussée de la façade
 orientale de l'Hôtel de Ville. — Note des éditeurs.
 
-Ne, Point TRS
+[p. 185] Ne, Point TRS
 
 Attaque et prise du Clos Saint-Lazare. — Attaque du fau-
 : bourg Saint-Antoine. — Probité du Peuple.— La caserne
@@ -5528,7 +5528,7 @@ dans le clos Saint-Lazare (1) et dans les bâtiments d'un
 progressivement réduit. La nouvelle église de Saint-Vincent-de-Paul
 avait été récemment construite sur un tertre qui se trouvait à peu
 
-hôpital en construction. Ces bâtiments servirent aux
+[p. 186] hôpital en construction. Ces bâtiments servirent aux
 ouvriers de citadelle. Pendant trois jours on les attaqua
 sans succès. Ce fut là qu'ils fusillèrent un des leurs qui
 avait profité de l'occasion pour accomplir un acte de
@@ -5564,7 +5564,7 @@ siècle: caserne de la Nouvelle-France. — Note des éditeurs.
 
 (2) N'existe plus. — Note des éditeurs.
 
-fabriques de poudre: on forçait les pharmaciens à en
+[p. 187] fabriques de poudre: on forçait les pharmaciens à en
 faire. D'ailleurs, grâce aux cours de chimie du Conservatoire des Arts-et-Métiers, un grand nombre d'ouvriers
 connaissaient la fabrication facile de la poudre-coton.
 Le Peuple occupait la plupart des maisons du faubourg,
@@ -5592,7 +5592,7 @@ les autres points étaient déjà réduits.
 La caserne de Reuiïlly était occupée par des soldats
 ; du 48° de ligne. Parmi les ouvriers qui l'attaquèrent se
 
-trouvait un ancien sergent du régiment qui avait obtenu
+[p. 188] trouvait un ancien sergent du régiment qui avait obtenu
 un congé quelques mois auparavant. Ce sergent se présenta en parlementaire et demanda des cartouches. Le
 capitaine qui commandait la caserne répondit qu'il
 allait en envoyer, mais une à une, et ordonna immé-
@@ -5624,7 +5624,7 @@ empoisonnée aux troupes.
 Des analyses faites par les plus illustres chimistes, notamment par M. Pelouze, démontrèrent l'absurdité de
 ces bruits, aussi bien que de ceux qu'on répandait sur les
 
-balles empoisonnées dont se seraient servis les insurgés. Mais plusieurs cantinières faillirent payer de leur
+[p. 189] balles empoisonnées dont se seraient servis les insurgés. Mais plusieurs cantinières faillirent payer de leur
 - vie cette déplorable calomnie: un représentant, Germain
 Sarrut, sauva une de ces malheureuses femmes en lui
 faisant boire un verre de son eau-de-vie en présence
@@ -5656,7 +5656,7 @@ les insurgés crient à la trahison, l'archevèque tombe
 dans leurs bras frappé d'une balle qui l'avait atteint
 dans les reins, et qui, par conséquent, ne pouvait venir
 
-que du côté opposé à la barricade; quelques-uns
+[p. 190] que du côté opposé à la barricade; quelques-uns
 veulent que la balle soit partie d'une fenêtre: il y avait,
 à quelques pas, une maison occupée par la mobile. Les
 insurgés enveloppèrent l'archevêque, et, l'ayant relevé
@@ -5693,7 +5693,7 @@ jours. «
 
 Cette sainte cause compte déjà beaucoup de victimes; nous sommes tous résolus à venger ces nobles
 
-martyrs ou à mourir. Alerte! citoyens, que pas un seul
+[p. 191] martyrs ou à mourir. Alerte! citoyens, que pas un seul
 de nous ne manque à cet appel.
 
 « En défendant la République nous défendons la
@@ -5735,7 +5735,7 @@ ministre de l'intérieur Recurt, accompagné d'un capi-
 
 . taine d'artillerie de la garde nationale. Des paroles de
 
-regret réciproque furent échangées. L'amnistie fut promise, et à onze heures le Peuple capitula. Trois bataillons entrèrent dans le faubourg.
+[p. 192] regret réciproque furent échangées. L'amnistie fut promise, et à onze heures le Peuple capitula. Trois bataillons entrèrent dans le faubourg.
 Quelque temps après la reddition du faubourg, un
 coup de fusil parti des rangs de la troupe alla tuer un
 insurgé; comme à l'ordinaire, on l'attribua à un malentendu, et, quand les ouvriers ripostèrent, ce fut eux
@@ -5762,7 +5762,7 @@ A la barrière Ménilmontant, (2) comme on fusillait un
 chemin de ronde de Paris. — Note des éditeurs.
 (2) Aujourd'hui carrefour des rues Oberkampf et de Ménilmontant avec les boulevards de Belleville et de Ménilmontant, qui faisaient alors partie du chemin de ronde. — Note des éditeurs.
 
-grand nombre de prisonniers, deux soldats de la ligne,
+[p. 193] grand nombre de prisonniers, deux soldats de la ligne,
 qui avaient été faits prisonniers par le Peuple et rendus
 à la liberté sur parole, essayèrent, mais souvent sans
 succès, de s'opposer à ces actes de férocité, en disant
@@ -5800,7 +5800,7 @@ de l'avenue Gambetta qui borne au Nord le cimetière du PèreLachaise (vingtièm
 
 ,
 
-Le malheureux faubourg présentait l'aspect déplorable d'une ville saccagée et bombardée; les maisons
+[p. 194] Le malheureux faubourg présentait l'aspect déplorable d'une ville saccagée et bombardée; les maisons
 situées aux environs de la Bastille étaient criblées de
 balles, et quelques-unes à moitié démolies par les boulets. Aussitôt que les barricades furent détruites, les
 riches du faubourg Saint-Germain vinrent en équipages,
@@ -5828,7 +5828,7 @@ Heureux ceux qui vont la retrouver dans la mort!
 La part qui vous est faite, hélas! est la meilleure,
 Et c'est à vous, sans doute, à pleurer notre sort.
 
-Martyrs, dormez en paix: votre cause était sainte!
+[p. 195] Martyrs, dormez en paix: votre cause était sainte!
 
 Et vos noms blasphémés, qu'on veut enfin ternir,
 Après les jours de haïne affronteront sans crainte
@@ -5864,7 +5864,7 @@ Sans qu'il se lève un seul ami pour vous défendre
 
 À Et rejeter l'injure au front de vos bourreaux.
 
-: à Vous quittez avant nous une terre maudite
+: [p. 196] à Vous quittez avant nous une terre maudite
 Où Dieu même est toujours du parti du plus fort,
 ES Où le pauvre est esclave, où sa race est proscrite,
 Où la faim n'eut jamais qu'un remède, la mort.
@@ -5877,7 +5877,7 @@ L'ivresse des vainqueurs, leurs rires insultants, #4
 à Ù -Et la sanglante orgie, et les froides colères; a
 à A Frères, dormez en paix: vous êtes morts à temps.
 
-CHAPITRE
+[p. 197] CHAPITRE
 
 Suites de l'insurrection. — Récompenses données aux
 2 vainqueurs. — Dénonciations, perquisitions et arrestations. — Prisonniers fusillés dans les maisons, les rues
@@ -5908,7 +5908,7 @@ Depuis que Cavaignac s'était décidé à faire agir
 l'armée, il avait voulu lui laisser l'honneur exclusif de
 la victoire; dès le second jour la garde nationale avait
 
-été éloignée du théâtre du combat et reléguée dans les
+[p. 198] été éloignée du théâtre du combat et reléguée dans les
 postes où elle n'avait affaire qu'aux prisonniers. Aussi
 
 les gardes nationaux, si peu nombreux le vendredi, se
@@ -5940,7 +5940,7 @@ Médecine (6° arrondissement actuel), de la Sorbonne (5° actuel), du
 Palais de Justice (1: actuel). La mairie en était rue Garancière.
 Note des éditeurs.
 
-main: l'officier qui conduisait le convoi le saisit et le fit
+[p. 199] main: l'officier qui conduisait le convoi le saisit et le fit
 marcher avec les prisonniers.
 
 Les prisonniers étaient souvent fusillés dans leur
@@ -5974,7 +5974,7 @@ Commines. — Note des éditeurs.
 
 (3) Dans la rue du Foin-Saint-Jacques, qui allait de la rue SaintJacques à la rue de la Harpe; cette rue avait de trois à cinq mètres
 de largeur: le boulevard Saint-Germain l'a fait disparaître. La
-caserne se trouvait à l'angle de la rue Boutebrie. — Note des édirue des Grés, (1) occupée par la garde républicaine; un
+caserne se trouvait à l'angle de la rue Boutebrie. — Note des [p. 200] édirue des Grés, (1) occupée par la garde républicaine; un
 habitant de cette rue qui causait avec le commandant
 de cette caserne, s'écria, en entendant une décharge:
 « Voilà les insurgés qui reviennent; » le commandant
@@ -6005,7 +6005,7 @@ la rue Saint-Jacques au boulevard Saint-Michel. La caserne occupait une partie d
 se trouve aujourd'hui une école primaire. — Note des éditeurs.
 (2) Rue Du Sommerard. — Note des éditeurs.
 
-È peine, fusillez donc ça. » Aussitôt un mobile déchargea
+È [p. 201] peine, fusillez donc ça. » Aussitôt un mobile déchargea
 son arme à bout portant entre les épaules du prisonnier. Mais nous n'en finirions pas si nous voulions
 raconter tous ces assassinats isolés, dont chaque
 È qüartier a été témoin. Les hommes qui s'en sont rendus
@@ -6040,7 +6040,7 @@ nationaux de Paris, parce que la plupart étaient en
 
 blouse.
 
-Des gardes nationaux de province furent chargés de
+[p. 202] Des gardes nationaux de province furent chargés de
 la garde des Tuileries. Il y avait environ un millier de
 prisonniers dans le souterrain étroit de la terrasse du
 bord de l'eau. De tous les prisonniers, ce furent ceux-là
@@ -6071,7 +6071,7 @@ du caveau, qui était entre les mains du gardien; un chef
 de bataillon de la ligne s'y opposa, et menaça de les
 balayer avec son bataillon s'ils persistaient. Ils se retirèrent; mais le soir, vers onze heures, on fit sortir deux
 
-cents prisonniers en leur disant: « Mes amis, on va
+[p. 203] cents prisonniers en leur disant: « Mes amis, on va
 vous donner de l'air. » On sait que c'était le mot
 d'ordre. Ils marchèrent trois par trois avec quatre
 gardes nationaux de chaque côté. La colonne se dirigea
@@ -6103,7 +6103,7 @@ Haute maison isolée qui subsistait encore à cette époque sur
 
 : la place du Carrousel. — Note des éditeurs.
 
-Louvre: quand le jour fut venu, des femmes les dénoncèrent à des gardes nationaux, qui les lardèrent de
+[p. 204] Louvre: quand le jour fut venu, des femmes les dénoncèrent à des gardes nationaux, qui les lardèrent de
 
 coups de baïonnette. Cette exécution dura une demiheure; ils étaient déjà morts, mais on les frappait toujours. Le lendemain, on versa du sable sur la place pour
 couvrir le sang. Comme il y avait eu des gardes nationaux tués, on ne pouvait cacher ce massacre comme on
@@ -6132,7 +6132,7 @@ s'inquiéter de ces feux de pelotons nocturnes, il y eut
 un ordre, attribué à Lamoricière, de ne plus tirer de
 coups de fusil sur les prisonniers qui tenteraient de
 
-s'évader, mais d'user de la baïonnette; comme s'ils
+[p. 205] s'évader, mais d'user de la baïonnette; comme s'ils
 avaient pu fuir avec des portes murées et des fenêtres
 grillées.
 
@@ -6158,7 +6158,7 @@ savent ce qui les attend et ils s'entendent pour ne pas
 faire de bruit les prisonniers en conclurent que le
 moindre bruit serait le prétexte d'une exécution.
 
-Dans une des caves de l'École-Militaire, un prison-
+[p. 206] Dans une des caves de l'École-Militaire, un prison-
 é nier, devenu fou, s'étant mis à crier, la sentinelle tira
 au hasard dans le tas: plusieurs tombèrent. Un des
 prisonniers qui n'avait dû la vie qu'à la protection
@@ -6185,7 +6185,7 @@ les médecins, dont la plupart s'y opposaient avec
 énergie. Mais on conçoit qu'avec de pareils traitements,
 la mortalité fut bien plus grande parmi les blessés du
 
-Peuple que parmi leurs ennemis. Aussi la plupart des
+[p. 207] Peuple que parmi leurs ennemis. Aussi la plupart des
 insurgés blessés aimaïient-ils mieux, lorsqu'ils pouvaient échapper aux recherches, se faire soigner chez
 eux, où ils mouraient presque tous faute de secours et
 de médicaments.
@@ -6217,7 +6217,7 @@ forçats; quelques-uns furent obligés de faire le trajet
 nu-pieds.
 Après leur arrivée, ils eurent souvent beaucoup à
 
-: souffrir de l'irrégularité du service. Au fort de l'Est,
+: [p. 208] souffrir de l'irrégularité du service. Au fort de l'Est,
 
 les prisonniers, transférés par une pluie battante, au
 milieu de la nuit, ne purent pendant vingt-quatre
@@ -6252,7 +6252,7 @@ fusil. Dans une autre casemate du même fort deux coups
 de fusils furent tirés sans prétexte par la lucarne. Un
 des prisonniers fut tué. Au fort d'Ivry, on fit descendre
 
-des prisonniers dans des carrières où ils avaient de
+[p. 209] des prisonniers dans des carrières où ils avaient de
 l'eau jusqu'aux genoux. Quelques-uns y moururent; et
 cette eau, que les chevaux refusaient, fut donnée à
 boire aux prisonniers.
@@ -6296,7 +6296,7 @@ nommée à ce sujet combina les deux propositions: elle (
 proposa d'envoyer les chefs de barricades aux conseils
 de guerre et de transporter les autres; Cavaignac crut
 
-qu'on regardait sa proposition comme trop excessive
+[p. 212] qu'on regardait sa proposition comme trop excessive
 pour être généralisée, il dit qu'il repoussait le rôle
 violent qu'on lui donnait devant l'histoire: il paraît que
 le général s'inquiète fort du jugement de l'avenir; pour
@@ -6327,7 +6327,7 @@ Le général Lebreton dit que pendant trois jours il
 avait fait tous ses efforts pour empêcher la garde
 nationale de fusiller sans jugement, mais qu'elle ne!
 
-s'était quelquefois rendue à ses instances que sur la
+[p. 213] s'était quelquefois rendue à ses instances que sur la
 promesse d'une punition exemplaire infligée aux coupables. L'Assemblée vota le décret: tous ceux qui
 avaient pris part à l'insurrection furent condamnés à
 être transportés dans les colonies autres que celles de
@@ -6356,7 +6356,7 @@ Pendant une des dernières séances de juin, Lamennais, entouré, dans la salle 
 nombre de représentants, étendit les mains vers eux, et
 leur dit: « Il y a un Dieu qui vous demandera compte
 de tant de sang! » Dans la bouche d'un vieillard et
-d'un prêtre, ces paroles prenaient l'autorité d'une prophétie. Quelques jours après, Lamennais écrivit ces
+d'un prêtre, ces paroles prenaient l'autorité d'une [p. 214] prophétie. Quelques jours après, Lamennais écrivit ces
 lignes : «
 Le Peuple constituant (journal de Lamennais) a
 commencé avec la République, il finit avec la Répuk blique. Car ce que nous voyons, ce n'est pas, certes, la
@@ -6385,7 +6385,7 @@ le charnier où pourrissent les âmes cadavéreuses, les
 consciences mortes. »
 
 Il est inutile d'ajouter que le gérant du journal fut
-condamné: quant à Lamennais, malgré ses réclamations, on n'osa pas le mettre en jugement. Proudhon
+condamné: quant à Lamennais, malgré ses [p. 215] réclamations, on n'osa pas le mettre en jugement. Proudhon
 justifia aussi l'insurrection, en l'assimilant à l''homicide
 dans le cas de légitime défense:
 
@@ -6416,7 +6416,7 @@ croire de nombreux rapports, n'aurait pas été toujours
 aussi grand du côté de la répression que du côté de;
 l'émeute, sont là qui l'attestent. Ne répandons donc
 
-pas le sel et le vinaigre sur des plaies saignantes, ne
+[p. 216] pas le sel et le vinaigre sur des plaies saignantes, ne
 
 ; portons pas désespoir dans ces consciences assombries, ayons pitié de ces pauvres blessés qui se cachent
 
@@ -6450,7 +6450,7 @@ pour vous, pour vos femmes et pour vos enfants, c'est
 
 du sang et des cadavres! »
 
-Suivait un projet de décret destiné à sauver la bourgeoisie de la misère. On commença par supprimer le
+Suivait un projet de décret destiné à sauver la [p. 217] bourgeoisie de la misère. On commença par supprimer le
 journal de Proudhon, oublié, on ne sait pourquoi, dans
 la razzia africaine des journaux. Quant à son décret,
 on le livra à M. Thiers. Proudhon répondit aux puériles
@@ -6482,7 +6482,7 @@ condamnation certaine par l'exil.
 
 à XII
 
-La commission d'enquête avait essayé de faire condamner aussi Ledru-Rollin: elle avait poussé l'enquête
+[p. 218] La commission d'enquête avait essayé de faire condamner aussi Ledru-Rollin: elle avait poussé l'enquête
 jusqu'au commencement de la Révolution, et critiqué
 ; tous les actes accomplis depuis Février; quant à l'or
 répandu par les royalistes, elle n'en dit pas un mot.
@@ -6508,7 +6508,7 @@ accusés étaient condamnés sans être entendus, sans
 être confrontés avec leurs accusateurs. Il s'était organisé dans tous les quartiers une sorte de police secrète,
 une agence de dénonciations; comme il n'est pas
 
-d'honnête homme qui n'ait quelques ennemis, personne
+[p. 219] d'honnête homme qui n'ait quelques ennemis, personne
 m'était sûr de son lendemain. La négligence à faire le
 service de la garde nationale, des amis reçus trop tard:
 ou trop matin, une nuit passée hors du logis, pouvaient
@@ -6546,7 +6546,7 @@ que celle du dénuement des leurs. Quand des femmes
 
 et des enfants de détenus réclamaient des secours aux
 
-mairies on les leur refusait toujours. Plusieurs citoyens
+[p. 220] mairies on les leur refusait toujours. Plusieurs citoyens
 
 : ouvrirent des souscriptions en leur faveur; un commissaire de police alla saisir les registres d'une de ces
 
@@ -6581,7 +6581,7 @@ s'effectuait sans qu'on avertit les familles; dans un des
 
 forts on leur donna rendez-vous à cinq heures, mais dès
 
-trois heures du matin on avait fait partir les prisonniers.
+[p. 221] trois heures du matin on avait fait partir les prisonniers.
 Il y avait des femmes qui couchaïent sur le talus des
 forts afin de pouvoir embrasser leurs maris au passage.
 Mais on les empêchait d'approcher.
@@ -6613,7 +6613,7 @@ Constitution monarchique, dont la pensée se résume
 dans la négation du droit au travail. En décrétant que
 le pouvoir exécutif serait confié à un président, auquel » elle assigna des prérogatives exorbitantes, elle permit
 
-aux partis royalistes de se mesurer. Aussi l'agitation
+[p. 222] aux partis royalistes de se mesurer. Aussi l'agitation
 réactionnaire devint plus active que jamais dans les
 provinces, et chaque parti se prépara pour la guerre
 civile. Quant au rôle extérieur de la France, il se borna,
@@ -6640,7 +6640,7 @@ narchique, jetèrent comme un défi à la face du pays le
 nom de Louis Bonaparte, qui était la négation de la
 Révolution de Février. C'était faire appel à la guerre
 
-civile, car on pouvait penser que le Peuple qui avait
+[p. 223] civile, car on pouvait penser que le Peuple qui avait
 fait la République nela laisserait pas escamoter par un
 prétendant.
 
@@ -6671,7 +6671,7 @@ inconcevable que ni l'un ni l'autre des deux candidats
 de la bourgeoisie n'ait songé à s'en faire honneur. Les
 agents électoraux de Bonaparte promirent l'amnistie en
 
-son nom: lui-même la promit dans ses programmes,
+[p. 224] son nom: lui-même la promit dans ses programmes,
 et dans une conversation qu'il eut avec un représentant
 de la Montagne.
 
@@ -6707,7 +6707,7 @@ par Lagrange, fut toujours repoussée. Pendant ce temps,
 Louis Bonaparte faisait partir pour Brest les derniers
 convois de transportés, et expédiait vers les bagnes à
 les condamnés des conseils de guerre. Les pouvoirs se
-succèdent et se ressemblent; les nouveaux venus semblaient dire aux fusilleurs de juin: laissez-nous une
+succèdent et se ressemblent; les nouveaux venus [p. 225] semblaient dire aux fusilleurs de juin: laissez-nous une
 part dans la haine du Peuple.
 
 Maintenant les partis sont en présence: le fédéralisme est tout-puissant et se montre à découvert. Chez
@@ -6741,7 +6741,7 @@ Voilà l'œuvre des hommes qui depuis Février ont
 accaparé le pouvoir; lâcheté chez les uns, trahison chez
 les autres, tous, à des degrés divers, ont perdu la Ré-
 
-‘FER volution. Désormais le Peuple sera le seul acteur du
+‘FER [p. 226] volution. Désormais le Peuple sera le seul acteur du
 1448 drame révolutionnaire, et ilne lejouera qu'à sonheure:
 108 il repoussera les provocations de ses ennemis, et, si
 “HSE les diverses factions dynastiques appellent la guerre
@@ -6974,7 +6974,7 @@ de siège. — Contre-coup des journées de juin en Europe.
 de la France.
 DANIEL HALÉVY. — Annexes;
 
-Louis Ménard a écrit deux pièces de vers sur les de
+[p. 239] Louis Ménard a écrit deux pièces de vers sur les de
 - journées de Juin. L'une estreproduite dans le Prologue #4
 d'une Révolution; voici l'autre:
 
@@ -6992,7 +6992,7 @@ Le Et je voudrais aussi, secouant la poussière;
 À Evoquer leur douleur muette et satisfaire
 Tous les morts qu'on n'a pas vengés. PER à
 
-Car l'expiation est chose grande et sainte
+[p. 240] Car l'expiation est chose grande et sainte
 Et comme un reproche éternel,
 Les douleurs sans vengeance élèvent une plainte
 Qui monte de la terre au ciel.
@@ -7024,7 +7024,7 @@ Battaient des mains, et croyant voir:
 Ces cosaques maudits, chers jadis à leurs mères,
 Agitaient vers eux le mouchoir.
 
-Et puis le lendemain de la victoire impie
+[p. 241] Et puis le lendemain de la victoire impie
 L''insulte et la délation;
 Après l'assassinat, la lâche calomnie,
 L'implacable proscription.
@@ -7056,7 +7056,7 @@ Déjà terrible et menaçant,
 Le peuple est là qui veille: oh! fuyez, qu'il oublie
 Que le sang seul lave le sang.
 
-À Le procès
+[p. 242] À Le procès
 
 Le Prologue d'une Révolution avait paru en feuilleton
 dans le journal Le Peuple, que dirigeait Proudhon.
@@ -7085,7 +7085,7 @@ Mon cher ami,
 
 Les feuilletons que j'ai publiés sous le titre de Prologue
 
-d'une Révolution sont incriminés. Je m'étonne que la réaction nous fournisse l'occasion que nous attendions de jeter
+d'une Révolution sont incriminés. Je m'étonne que la [p. 243] réaction nous fournisse l'occasion que nous attendions de jeter
 enfin la lumière sur des actes qui déshonorent une nation
 quand ils ne sont pas hautement flétris par elle. J'ai les
 preuves des faits que j'ai avancés.
@@ -7129,7 +7129,7 @@ comme moi aux fusillades. Que fera-t-il alors?
 
 Salut et fraternité.
 
-Dans le supplément au Peuple du lundi 2 avril 1849
+[p. 244] Dans le supplément au Peuple du lundi 2 avril 1849
 Louis Ménard publia l'article suivant:
 Les poursuites dont quelques parties de mon livré sont
 l'objet, trois mois après leur publication, m'obligent, à
@@ -7156,7 +7156,7 @@ auraient été poursuivis. Après le combat, M. Adam fit
 sortir les habitans du faubourg pour défaire les barricades. C'était, dit-il, un moyen de leur sauver la vie..
 M. Edmond Adam croyait donc qu'un massacre était organisé contre les habitants du faubourg, puisqu'il cherche;
 
-un expédient pour les sauver? Je n'ai rien dit d'aussi violent dans mon livre. On devrait bien poursuivre M. Edmond
+[p. 245] un expédient pour les sauver? Je n'ai rien dit d'aussi violent dans mon livre. On devrait bien poursuivre M. Edmond
 Adam.
 
 qu'on voulait fusiller; il s'y opposa en disant qu'on pourrait en obtenir des renseignemens. Que dites-vous du
@@ -7189,7 +7189,7 @@ aussi heureux: le 25, il était rue St-Antoine lorsqu'un
 commandant du 59° le pria de venir voir comment le 59°
 travaillait, Il n'y alla pas, mais un gardien de Paris ayant
 
-; expliqué qu'il s'agissait d'une cinquantaine de prisonniers
+; [p. 246] expliqué qu'il s'agissait d'une cinquantaine de prisonniers
 fusillés, M. Jouy, surveillant à l'Assemblée nationale,
 envoyé en mission par M. Senard, y alla, lui, et à l'entrée
 de la rue du roi de Sicile il vit deux charrettes à bras
@@ -7223,7 +7223,7 @@ Royal, de Feydeau et du Faubourg-Montmartre, qui sont maintenant
 répartis entre le premier, le deuxième et le neuvième. La mairie
 … était dans la rue Pinon, qui est devenue la rue Rossini. — Note des
 
-on sait donna le signal de l'insurrection. Pujol donnait à
+[p. 247] on sait donna le signal de l'insurrection. Pujol donnait à
 entendre d'après cette lettre qu'il pourrait indiquer quel
 est le parti qui a dirigé l'insurrection, mais il refusait de
 s'expliquer plus clairement avant d'en avoir conféré en
@@ -7260,7 +7260,7 @@ depuis trois jours il emploie tous ses efforts pour empécher que les prisonnier
 É gardes nationaux, ajoute-t-il, ont compris qu'il fallait s'en
 remettre à la loi, quoiqu'assurément ils pussent accomplir
 
-une vengeance légitime! Si les fusillades sont légitimes,.
+[p. 248] une vengeance légitime! Si les fusillades sont légitimes,.
 pourquoi m'aceuse-t-on de les avoir racontées? Il est donc:
 mauvais de dire ce qu'il est bon de faire?
 Plusieurs assassinats de prisonniers ont été révélés
@@ -7294,7 +7294,7 @@ seule l'a gardé; il est probable qu'il s'agit ici de la première, qui
 allait de la rue de la Harpe à la rue Saint-Jacques, et dont ce qui
 subsiste porte aujourd'hui le nom de rue Malebranche. — Note des
 
-Raguinard avant M. Mathé, dont la déposition démontre
+[p. 249] Raguinard avant M. Mathé, dont la déposition démontre
 l'exactitude de mon récit. Le maître de pension chez qui
 cet homme fut pris s'appelle Amiel, et demeure rue SaintJacques à deux pas de la rue Soufllot. On peut le consulter.
 
@@ -7337,7 +7337,7 @@ empoisonnée, ajoute qu'il est faux que depuis la fin de la
 lutte on ait fusillé un seul prisonnier. Ah! et combien y en
 a-t-il eu pendant les quatre jours qu'a duré la lutte? On.
 
-devrait poursuivre ceux qui communiquent des notes
+[p. 250] devrait poursuivre ceux qui communiquent des notes
 comme celle-là.
 
 La Réforme du 925 juin parle des fusillades de la rue des
@@ -7392,7 +7392,7 @@ aujourd'hui encore, dix-huitième arrondissement, rue de la Nation,
 commence boulevard Barbès, finit rue de Clignancourt. — Note;
 des éditeurs.
 
-gons à pieds coupés /Débats), les pompes à vitriol {Débats},
+[p. 251] gons à pieds coupés /Débats), les pompes à vitriol {Débats},
 les cinq mobiles décapités avec un couteau de cuisine /Constitutionnel), les mobiles pendus par les poignets /Constitutionnel}, les balles mâchées ou en cuivre /Constilutionnel), l'officier aux poings coupés /Débats et Constitutionnel),
 les têtes plantées sur les barricades et coiffées de képis,
 celles qu'on avait disposées en lampions et autour desquelles on chantait: des lampions! /Constitutionnel).
@@ -7430,7 +7430,7 @@ On s'étonne qu'un point historique de cetie importance
 
 (2) Petite place qui avait été ouverte en 1839 devant le lycée Louisle-Grand; disparue depuis la construction de la nouvelle Sorbonne. — Note des éditeurs.
 
-soit resté ignoré d'une grande partie de la bourgeoisie; on
+[p. 252] soit resté ignoré d'une grande partie de la bourgeoisie; on
 sait qu'il en fut longtemps de même des massacres de
 Septembre. Le seul moyen d'empêcher le retour de ces
 faits était de leur donner une grande publicité. Il fallait
@@ -7467,7 +7467,7 @@ caveaux, ils s'y refusèrent. Le capitaine répondit qu'il
 avait reçu des ordres; mais M. Champon ayant jeté
 l'amorce de son fusil, M. Marchand demanda et obtint la
 
-levée de la consigne de tirer par les soupiraux. Aux noms
+[p. 253] levée de la consigne de tirer par les soupiraux. Aux noms
 
 de ces citoyens M. Bianchi ajoute ceux de M. Marchand,
 
@@ -7510,7 +7510,7 @@ les caveaux des Tuileries, les massacres du Carrousel et les
 
 (1) Aujourd'hui rue Monsieur-le-Prince. — Note des éditeurs.
 
-caves du Palais-National. Au Carrousel, son frère, voyant
+[p. 254] caves du Palais-National. Au Carrousel, son frère, voyant
 qu'on achevait les blessés à coups de baïonnette et de
 sabre, fit semblant d'être mort; alors, à cinq ou six reprises,
 on lui frappa la tête à coups de pied, de baïonnette et de
@@ -7555,7 +7555,7 @@ la rue de Clignancourt et le boulevard Barbès. — Note des éditeurs.
 
 -
 
-rai pas, qui cassa la tête à un prisonnier avec son pistolet,
+[p. 255] rai pas, qui cassa la tête à un prisonnier avec son pistolet,
 et qui en fit fusiller deux dans la seconde cour. « A défaut
 du témoignage des victimes qui ne sont plus, ajoute-t-il, il
 en reste d'autres. Celui qui fut chargé de relever les cadavres et de les porter dans le tombereau n'est pas mort,
@@ -7592,7 +7592,7 @@ M. Samson, déjà eité, me parle aussi des tortures des pri-
 Elle allait de la rue Richelieu à la rue Saint-Honoré, sur
 l'emplacement actuel de la place du Théâtre-Français. — Note des
 
-sonniers à l'École-Militaire, de deux malheureux qui y
+[p. 256] sonniers à l'École-Militaire, de deux malheureux qui y
 devinrent fous, et se déchirèrent entre eux en demandant
 à boire et de dix-neuf coups de fusil qui leur furent tirés
 dans les caves. M. Samson, témoin oculaire de ces faits,
@@ -7631,7 +7631,7 @@ qui ont suivi la prise de la barricade de la rue des Noyers,
 ainsi que sur les massacres qui ont eu lieu en face de l'hôtel
 de Cluny, rue de Sorbonne et rue Racine.
 
-Sur les fusillades de la rue des Mathurins, on peut encore
+[p. 257] Sur les fusillades de la rue des Mathurins, on peut encore
 consulter M. Gosse fils, marchand de tabac, rue de la
 Harpe, en face la Sorbonne, qui sauva un prisonnier au
 péril de sa vie, et M. Hauquelin, imprimeur, même rue,
@@ -7668,7 +7668,7 @@ Mathurins, Devant le mur de la maison démolie. On voit
 actuelle en suit le tracé entre la rue Du Sommerard et la rue des
 Écoles. — Note des éditeurs.
 
-encore, dit l'auteur, des traces de balles, maïs seulement à
+[p. 258] encore, dit l'auteur, des traces de balles, maïs seulement à
 six pieds au-dessus du sol, « car les poitrines étaient nombreuses, et il n'y a de traces que des balles perdues. »
 
 M. Madier de Monjau a raconté à l'audience du 10 juillet,
@@ -7710,7 +7710,7 @@ Note des éditeurs.
 Michel; elle a été remplacée par le boulevard du Palais. — Note
 des éditeurs.
 
-27, m'a également écrit sur la fusillade de la rue Cloche-
+27, [p. 259] m'a également écrit sur la fusillade de la rue Cloche-
 Perche; il cite aussi comme témoins le charbonnier et sa
 femme.
 M. Oysil, ex-caporal à la 1 compagnie du 7° bataillon
@@ -7749,7 +7749,7 @@ G@) Partie de la rue Saint-Sauveur actuellement comprise entre la
 rue Montorgueil et la rue Montmartre. La rue Saint-Sauveur n'allait
 en 1848 que de la rue Saint-Denis à la rue Montorgueil. — Note des'
 
-mois de juillet, d'août et de septembre, aux bureaux du
+[p. 260] mois de juillet, d'août et de septembre, aux bureaux du
 Représentant du Peuple, le seul endroit où les familles des
 insurgés pouvaient s'adresser pour ne pas mourir de faim!
 combien vous en auriez vu, de ces mères en deuil et de ces
@@ -7793,7 +7793,7 @@ trouver dans les parages de l'église Saint-Ambroise. Supprimer
 
 par la pensée la trouée énorme du boulevard Voltaire. — Note des
 
-à l'entrée de la rue Saint-Antoine, rue de Jouy, avenue
+[p. 261] à l'entrée de la rue Saint-Antoine, rue de Jouy, avenue
 Parmentier, rue des Amandiers-Popincourt, 19. (1)
 
 M. Joseph Héry, brigadier de la garde républicaine, rue
@@ -7842,7 +7842,7 @@ des éditeurs.
 encore partie de Paris. Il n'y a plus de rue du Havre dans ce
 quartier. — Note des éditeurs.
 
-malade, il sortait de l'hospice: la faim l'avait poussé dans
+[p. 262] malade, il sortait de l'hospice: la faim l'avait poussé dans
 
 l'insurrection. Pendant une trève, les gardes nationaux
 
@@ -7888,7 +7888,7 @@ Barbès (dix-huitième arrondissement). — Note des éditeurs.:
 qui s'ouvre entre la Bourse du commerce (ancienne Halle au blé)
 et la rue Coquillière. — Note des éditeurs.;
 
-encore fumant d'un prisonnier qu'on avait fusillé et jeté à
+[p. 263] encore fumant d'un prisonnier qu'on avait fusillé et jeté à
 l'eau malgré les cris de grâce des personnes présentes sur
 le quai de l'Hôtel-de-Ville.
 ; M. Aguogué m'a adressé le résultat d'une petite enquête
@@ -7920,7 +7920,7 @@ En 1848, comme aujourd'hui, l'orthographe officielle et exacte
 (2) A cette date, « nouveau nom du pont Louis-Philippe. » — Note
 des éditeurs.
 
-avoir fusillé, après la prise du pavillon d'Austerlitz, deux
+[p. 264] avoir fusillé, après la prise du pavillon d'Austerlitz, deux
 enfans, l'un de dix ans, l'autre de quatorze, parce que l'un
 avait un pistolet.
 
@@ -7960,7 +7960,7 @@ Réforme et jetés à l'eau après l'exécution.
 M. Lamiable, rue de la Roquette, 51, m'écrit avoir vu
 rue Saint-Antoine trois hommes fusillés sur le trottoir, en
 
-M. Carette, rue de Paris, 14, à Boulogne, m'a adressé un
+M. [p. 265] Carette, rue de Paris, 14, à Boulogne, m'a adressé un
 mémoire détaillé sur sa captivité. J'ai un grand nombre de
 mémoires de ce genre écrits par des détenus. Ces tortures
 
@@ -8003,7 +8003,7 @@ J'y joins un du Le Peuple qui contient le commencement des pièces justificative
 vous pourrez donc vous renseigner exactement sur les
 faits.
 
-En sacrifiant quelques heures à la lecture de l'ouvrage et
+[p. 266] En sacrifiant quelques heures à la lecture de l'ouvrage et
 1: des pièces justificatives, vous ne ferez pas seulement un
 acte de justice pour éclairer votre conscience, vous ferez
 une bonne action.
@@ -8040,7 +8040,7 @@ qui appartiennent maintenant aux sixième, premier et cinquième
 arrondissements. La mairie était rue Garancière. — Note des éditeurs.
 .
 
-J'ai les documents qui ont servi à son histoire et je
+[p. 267] J'ai les documents qui ont servi à son histoire et je
 puis affirmer qu'il n'a pas assombri le tableau, au contraire.
 
 Dans la position d'accusé que l'on fait à mon fils, ils'agit
@@ -8083,7 +8083,7 @@ Comment en effet pour un aussi grand nombre de faits
 qui sont énoncés faire assigner des témoins? Il s'agit des
 événements de Rouen, il s'agit des déplorables événements
 
-de Juin. On attaque toutes les légions de la garde nationale
+[p. 268] de Juin. On attaque toutes les légions de la garde nationale
 de Paris, toutes les légions de la garde nationale de la banlieue. /Signes de dénégation au banc de la défense.)
 Nous vous l'avons dit, Messieurs, nous sommes les premiers
 à regretter que la preuve ne puisse être faite. Mais les allégations sont si nombreuses, portent sur des points si différents, que n'ayant pas été avertis nous-mêmes des faits sur
@@ -8114,7 +8114,7 @@ celui de diffamation, ne sauraient être admis à la preuve
 de la vérité des faits énoncés dans les écrits incriminés, et
 qui ne sont point imputés à des individus déterminés;
 
-Dit qu'il n'y a lieu de lire la liste des témoins assignés à
+[p. 269] Dit qu'il n'y a lieu de lire la liste des témoins assignés à
 la requête de Duchêne et Ménard et qu'il sera passé outre
 aux débats.
 
@@ -8188,7 +8188,7 @@ qui appartiennent aujourd'hui aux cinquième, quatorzième et
 treizième arrondissements. La mairie était rue Saint-Jacques.
 Note des éditeurs.
 
-avocat-général excite à la haine contre la classe des parricides et des voleurs; moi, j'ai excité à la haine contre la
+[p. 271] avocat-général excite à la haine contre la classe des parricides et des voleurs; moi, j'ai excité à la haine contre la
 classe des assassins, et plus encore surtout à la haine contre
 ceux qui, dans une position élevée, ne savent que donner
 des ordres impitoyables.
@@ -8196,7 +8196,7 @@ La réponse du jury fut affirmative sur les deux miers points, négative sur le 
 L. Ménard et G. Duchêne furent condamnés, le mier à trois ans, le second à quinze mois de prison, et
 ) tous deux solidairement à 10.000 francs d'amende.
 
-Notre catalogue analytique sommaire
+[p. 274] Notre catalogue analytique sommaire
 ; de la couverture
 Avertissement, notre collaborateur Émile Buré.
 Renommée, ignorance ; notoriété singulière ;
@@ -8223,7 +8223,7 @@ dans Le Peuple, de Proudhon; samedi 3 mars
 1849, une lettre de Louis Ménard au citoyen
 
 dix-huitième cahier de la cinquième série
-secrétaire de la rédaction du Peuple; dans Le
+[p. 276] secrétaire de la rédaction du Peuple; dans Le
 Peuple du 25 mars une lettre de Louis Ménard
 au secrétaire de la rédaction, mon cher ami;
 dans le supplément au Peuple du lundi 2 avril
@@ -8301,7 +8301,7 @@ et d'institution. Toute correspondance d'administration
 adressée à M. Péguy peut entraîner pour la réponse
 un retard considérable.
 
-L'an mil neuf cent quatre, le vingt-cinq juin;
+[p. 282] L'an mil neuf cent quatre, le vingt-cinq juin;
 A la requête de M. l'abbé Dissard, Chanoïne de la
 Cathédrale demeurant à Laval. Avenue de la Gare.
 Pour lequel domicile est élu à Paris rue de la
@@ -8328,7 +8328,7 @@ quatre publié fin mars 1904, portant la mention:
 sous la signature de M. Felicien Challaye publié
 un article diffamatoire pour le requerant; — le dit
 
-article intitulé « la France vu de Laval » commençant
+[p. 283] article intitulé « la France vu de Laval » commençant
 par ces mots « Vers la psychologie d'une petite ville »
 et finissant par ceux-ci « les hypocrisies de Laval-laMorte ».
 
@@ -8371,7 +8371,7 @@ jour, paraît-il, des jeunes gens l'ont surpris étant le...
 
 ETAT RATES
 
-(le couvent sus-visé) à trois heures du matin; ils l'ont
+[p. 284] (le couvent sus-visé) à trois heures du matin; ils l'ont
 6 attaqué a coups de baton et meurtri au point qu'il dût
 ; garder trois jours la chambre ».
 Attendu que de telles allégations et Le reproche de se

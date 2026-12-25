@@ -5,7 +5,7 @@ lang: fr
 title: Texte sans commentaires. Catalogue analytique sommaire
 author: charles-peguy
 isAvertissement: false
-wordCount: 47142
+wordCount: 124391
 ---
 ; ne de paraissant vingt fois par an
 8, rue de la Sorbonne, au rez-de-chaussée …
@@ -301,7 +301,7 @@ La guerre hispano-américaine;
 Fashoda, l'Angleterre et la paix;
 L'action internationale.
 
-Premier cahier, du 5 janvier 1900, un cahier jaune
+[p. 6] Premier cahier, du 5 janvier 1900, un cahier jaune
 
 Lettre du Provincial; de la Province, jeudi 21 dé-
 A. cembre 1899 :
@@ -316,7 +316,7 @@ du premier décembre 1899: W. Liebknecht et l'affaire
 À Dreyfus; un article de la Libre Parole, mardi 5 décembre
 À 2 ‘na Petite République, lundi 11 décembre, l'article de Liebknecht;
 
-un incident au punch de Saint-Mandé, d'après la Petite:
+[p. 7] un incident au punch de Saint-Mandé, d'après la Petite:
 République du mardi 12 décembre; explications, deux lettres “4
 de Liebknecht, présentées par Gérault-Richard dans la
 Petite République du mercredi 20 décembre; chez Liebknecht, Ne
@@ -349,7 +349,7 @@ Deuxième cahier, du 20 janvier 1900, un cahier
 jaune de 144 pages:
 Du second Provincial; Nyons, 13 janvier 1900:
 
-À Réponse provisoire ; -
+[p. 8] À Réponse provisoire ; -
 
 La préparation du congrès socialiste national: un artielg
 de Jaurès dans La Petite République du samedi premier
@@ -382,7 +382,7 @@ de la loi du 2 novembre 1892 sur le travail des enfants, des
 filles mineures et des femmes dans les établissements
 . industriels; séances du mercredi 20 et du jeudi 21 décembre
 
-1899; compte rendu emprunté au Journal ofjiciel; plu- de
+1899; [p. 9] compte rendu emprunté au Journal ofjiciel; plu- de
 sieurs discours de M. Vaillant et de M. Millerand, détail à
 des scrutins pour les députés socialistes;
 Quinzaine, pour mémoire, un discours de M. Léon Bourgeois, prononcé au Comité d'action pour les réformes républicaines, le mercredi 10 janvier 1900, sous la présidence de
@@ -405,7 +405,7 @@ texte emprunté au Figaro du mercredi 10 janvier 1900;
 en réponse, de M. Jules Roche, contre le Socialisme.
 I. — Le danger, commencement de l'article, texte emprunté au Figaro du vendredi 12 janvier 1900; d'Anatole France, histoire contemporaine, spectacle conso-
 
-ù lant, conclusion de l'article, texte emprunté au Figaro
+ù [p. 10] lant, conclusion de l'article, texte emprunté au Figaro
 ne. du mercredi 17 janvier 1900;
 1164 La préparation du congrès socialiste national, suite: une
 (4: étude sur Jaurès; documents et renseignements: une lettre
@@ -437,7 +437,7 @@ Petite République du jeudi 20, de Gustave Rouanet, une
 à lettre ouverte au citoyen Bénézech, député de l'Hérault;
 Le dans la même Petite République, une protestation de BerFA
 
-nard Cadenat, député, contre le manifeste; une déclaration
+[p. 11] nard Cadenat, député, contre le manifeste; une déclaration
 du citoyen Pastre, député du Gard, et de son comité, datée
 du Vigan, 18 juillet, 5 heures 35, soir; une déclaration de
 Maxence Roldes, Montceau-les-Mines, 18 juillet, 3 heures
@@ -469,7 +469,7 @@ marqué un franc cinquante, ce cahier est en voie
 . d'épuisement; chacun des derniers exemplaires
 
 catalogue analytique sommaire
-Quatrième cahier, du 20 février 1900, un cahier
+[p. 12] Quatrième cahier, du 20 février 1900, un cahier
 : jaune de 72 pages:
 De la grippe;
 y La préparation du congrès socialiste national, suite:
@@ -500,7 +500,7 @@ une résolution du Parti Ouvrier Socialiste Révolutionnaire,
 Petite République du jeudi 3 août, une lettre de Baudin,
 ; datée de Saint-Briac, 31 juillet, adressée mon cher Jaurès;
 
-dans cette lettre une lettre du même Eugène Baudin au “4
+[p. 13] dans cette lettre une lettre du même Eugène Baudin au “4
 citoyen Breton, député de Vierzon, datée Saint-Briac,
 le 16 juillet 1899, adressée mon cher Breton; dans
 la Petite République du dimanche 6 août un article
@@ -530,7 +530,7 @@ sur l'article premier; sur l'article deux; sur
 l'ensemble; détail des scrutins pour les députés socialistes;
 marqué o franc 80, ce cahier est en voie d'épuisement; chacun des derniers exemplaires huit francs
 
-le Cinquième cahier, du 5 mars 1900, un cahier jaune
+le [p. 14] Cinquième cahier, du 5 mars 1900, un cahier jaune
 È La Consultation internationale ouverte à la Petite RépuA blique sur l'affaire Dreyfus et le cas Millerand: une lettre
 (sl du citoyen Anseele, député à la Chambre belge, datée de
 "4 Gand, 14 juillet 99, chambre des représentants, adressée
@@ -594,7 +594,7 @@ Sixième cahier, du 20 mars 1900, un cahier jaune
 
 De la grippe; inclus Prolétariat et science, allocution
 
-2 d'Anatole France, prononcée le dimanche 4 mars pour
+2 [p. 16] d'Anatole France, prononcée le dimanche 4 mars pour
 (4 la fête inaugurale de l'Université populaire Le Réveil des
 premier et deuxième arrondissements, texte emprunté
 13 5 à la Petite République datée du mardi 6 mars; et:
@@ -620,7 +620,7 @@ marqué 0 franc 80, ce cahier est en voie d'épuisement;
 chacun des derniers exemplaires huit francs
 Septième cahier, du 5 avril 1900, un cahier jaune
 
-Toûjours de la grippe
+[p. 17] Toûjours de la grippe
 La dernière préparation et la tenue du congrès socialiste
 national; dernière préparation: La Petite République du
 dimanche 15 octobre publiait du Comité d'entente la cireulaire préparatoire au Congrès général des Organisations a
@@ -649,7 +649,7 @@ du temps; conférences du groupe; un incident JaurèsSembat; le groupe des Etudi
 le groupe d'Étudiants Collectivistes de Paris; distinctions;
 
 ni. catalogue analytique sommaire
-Deuxième annonce, conférence de Jean Jaurès sur
+[p. 18] Deuxième annonce, conférence de Jean Jaurès sur
 es l'Art; l'Unité de l'Art, allocution prononcée par
 Anatole France à la représentation du Théâtre-Civique
 : donnée à la Porte-Saint-Martin le vendredi 13 avril 1900,
@@ -678,7 +678,7 @@ DE discours du citoyen Vaillant; conférence du citoyen
 Lafargue; discussion de la conférence; incidents; compte
 rendu sténographique ; quelques notes;
 
-Jérôme et Jean Tharaud, la lumière, troisième partie,
+[p. 19] Jérôme et Jean Tharaud, la lumière, troisième partie,
 Timor, et quatrième partie, les ténèbres;;
 
 marqué deux francs, ce cahier est en voie d'épuisement; chacun des derniers exemplaires douze francs
@@ -713,7 +713,7 @@ reproduisant et commentant la rectification de Guesde;
 
 Annonce ;
 
-Socialisme et collectivisme, conférence donnée par le
+[p. 20] Socialisme et collectivisme, conférence donnée par le
 Rte citoyen Émile Vandervelde, député de Charleroi, professeur à l'Université Nouvelle de Bruxelles, sous la
 présidence du citoyen Albert Poulain, député des
 Ardennes, le mardi 6 mars, à l'Hôtel des Sociétés
@@ -746,7 +746,7 @@ Comparaison: un article du Parti ouvrier, signé Jean
 Allemane, numéro du 3 juin 1900, nouvel effort; et un
 . article du Socialiste, numéro du 3 juin, l'affaire Dreyfus,
 
-le nouveau spectre rouge, signé Paul Lafargue; dans la À
+[p. 21] le nouveau spectre rouge, signé Paul Lafargue; dans la À
 Petite République du dimanche 10 un article Basile;
 
 La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand, fin: notice
@@ -776,7 +776,7 @@ de cette première série, fut republiée en un tirage à
 part, une piqûre de 1 6 pages, aujourd'hui complètement
 épuisée, et qui n'est pas même en vente dans les collections, complètes, de la première série.
 
-Premier cahier de la deuxième série, un cahier jaune
+[p. 22] Premier cahier de la deuxième série, un cahier jaune
 à de 76 pages, bon à tirer du jeudi 29 novembre 1900:
 Dit Ajournement;
 A Nouvelles communications;
@@ -792,7 +792,7 @@ et pour l'oyverture des cours;
 marqué un franc, ce cahier est en voie d'épuisement;
 chacun des derniers exemplaires douze francs
 
-Deuxième cahier de la deuxième série, un cahier
+[p. 23] Deuxième cahier de la deuxième série, un cahier
 blanc de 120 pages, fini d'imprimer le 17 décembre 1900:
 
 RENÉ SaLoMé. — Vers l'action; — mars 1897janvier 1898, Saint-Germain-en-Laye; épigraphe: un
@@ -828,7 +828,7 @@ la publication. Il ne souffrait pas l'idée qu'Aurélia se perdit
 totalement dans la mort. Aussi joignit-il aux manuscrits
 une sorte de mémoire, fait de souvenirs personnels, pour
 
-5% combler une lacune du journal. Ce mémoire, mademoiselle
+5% [p. 24] combler une lacune du journal. Ce mémoire, mademoiselle
 Violet et le graveur Delbove l'ont relu sans y rien changer.
 Les noms propres de personnes sont des noms fictifs que
 j'ai dû substituer aux noms véritables.
@@ -864,7 +864,7 @@ ni la vérité toute faite
 ni des vers de Jean Rameau
 ) à ni un guide remboursable
 
-ni des vers d'Edmond Rostand
+[p. 25] ni des vers d'Edmond Rostand
 ni nos pronostics
 ni le résultat complet des courses
 ni un pardessus pour dix francs
@@ -899,7 +899,7 @@ Je n'ai pas besoin d'attirer spécialement votre attention
 sur ce dernier point. Vous savez que la crise profonde qui
 a bouleversé les relations de notre vie nationale a fait
 
-affluer vers le socialisme, pour des raisons que nous tàche-
+[p. 26] affluer vers le socialisme, pour des raisons que nous tàche-
 ; rons de déterminer tout à l'heure, un nombre croissant
 d'intellectuels. Et vous savez aussi avec quelle àpreté les
 « anciens » intellectuels de notre parti ont dénoncé la
@@ -932,7 +932,7 @@ parce que partout le mouvement socialiste a été assez puis-
 traitements attribués aux intellectuels dans le parti alleKa mand, et le problème n'a pas prendre ainsi le caractère
 d'un problème général. Au contraire, en France, la lenteur
 
-de l'évolution industrielle, le faible degré de concentration
+[p. 27] de l'évolution industrielle, le faible degré de concentration
 de la classe ouvrière, les divisions du parti socialiste, le
 développement rapide de la classe intellectuelle, ont fait se
 rencontrer les deux mouvements à un moment où le socialisme n'était pas prêt à subir sans danger le contact des
@@ -971,7 +971,7 @@ jaune de 80 pages, bon à tirer du lundi 28 janvier 1901:
 
 où il y a des renseignements et des avis de l'administration;
 
-Pour moi;
+[p. 28] Pour moi;
 Contribution aux Preuves: dans la Petite République
 du mardi premier janvier 1901, un article de Jaurès,
 évanouissement; dans la Petite République du samedi
@@ -1002,7 +1002,7 @@ Se boutique où l'on puisse acheter à peu près honnêtement,
 je ne rapporterai rien de Chine.
 se Je tâcherai de vous écrire à chaque courrier.,
 
-Couverture: s'abonner aux Pages libres pour les recevoir
+[p. 29] Couverture: s'abonner aux Pages libres pour les recevoir
 le samedi et les lire le dimanche; un dessin de Christophe;
 
 marqué un franc, ce cahier est en voie d'épuisement;
@@ -1039,7 +1039,7 @@ Wagram pour la célébration de Diderot, Diderot, ami
 du peuple; un article du Socialiste, numéro du 5 août;
 citations de d'Alembert;
 
-Couverture: Librairie des Cahiers;
+[p. 30] Couverture: Librairie des Cahiers;
 3 marqué un franc, ce cahier est complètement épuisé;
 en dehors des collections complètes, il n'en reste aucun
 à exemplaire; il n'est donc mis en vente que dans les colh. lections, complètes, de la deuxième série;
@@ -1062,7 +1062,7 @@ ne chacun des derniers exemplaires huit francs
 
 DE du même quelques exemplaires sans couverture, l'un
 
-Dixième cahier de la deuxième série, un cahier jaune
+[p. 31] Dixième cahier de la deuxième série, un cahier jaune
 de 72 pages, bon à tirer du jeudi 4 avril 1901:
 
 Cahier d'annonces :
@@ -1097,7 +1097,7 @@ Couverture: Annonces des Cahiers;
 marqué un franc, ce cahier est en voie d'épuisement;
 chacun des derniers exemplaires douse francs
 
-Onsième cahier de la deuxième série, un cahier jaune
+[p. 32] Onsième cahier de la deuxième série, un cahier jaune
 de 72 pages, bon à tirer du jeudi 25 avril 1901:
 Compte rendu de mandat;
 Librairie des cahiers;
@@ -1125,7 +1125,7 @@ FRE se demandent s'il entre ou n'entre pas dans les formules
 des docteurs et dans les motions des congrès seront ici
 16 déçus. Nous les avertissons qu'ils seront toujours déçus par
 
-l'institution de nos cahiers. Justement parce que nous
+[p. 33] l'institution de nos cahiers. Justement parce que nous
 respectons nos convictions, nous éviterons scrupuleusement
 de demander aux auteurs qui nous font l'amitié d'accepter
 l'hospitalité de nos cahiers rien qui ressemble à des négociations.
@@ -1153,7 +1153,7 @@ vente à la librairie des cahiers;
 un volume de 316 pages, cartonné, couverture
 reliée toile de H. Goussé, trois francs cinquante
 
-Treizième cahier de la deuxième série, un cahier
+[p. 34] Treizième cahier de la deuxième série, un cahier
 
 À jaune de 72 pages, bon à tirer du samedi 22 juin 1901;
 
@@ -1210,7 +1210,7 @@ Ra: seil d'administration, extrait, signé pour le Conseil d'admi-
 
 : nistration, le dirécteur, Georges Deherme; une déclaration
 
-publiée dans la Coopération des idées du samedi 15 juin 1901,
+[p. 35] publiée dans la Coopération des idées du samedi 15 juin 1901,
 transformation de la Coopération des idées, signée Georges
 Deherme; nous avons reçu de M. Georges Deherme, en;
 réponse, et en augment, à ce dossier, une lettre amicale,
@@ -1239,7 +1239,7 @@ but et composition de l'Association, administration, comité
 de propagande, ressources annuelles et fonds de réserve,
 assemblées générales, démission et radiation, dissolution;
 
-Lionel Landry, courrier de Chine, un courrier daté
+[p. 36] Lionel Landry, courrier de Chine, un courrier daté
 
 de Tien-Tsin, 25 février 1901; et un courrier daté de
 
@@ -1290,7 +1290,7 @@ du Sans-Patrie dans le Travailleur, novembre 1900; l'archiprêtre et les conscri
 
 les conscrits, la quatrième et dernière de M. l'Archiprêtre;
 
-lettre ouverte de Sans-Patrie à M. l'Archiprêètre; christianisme et catholicisme, suite; christianisme catholicisme,
+lettre ouverte de Sans-Patrie à M. l'Archiprêètre; [p. 37] christianisme et catholicisme, suite; christianisme catholicisme,
 suite et fin; une épigraphe à un article de Sans-Patrie,
 notre glorieuse armée en Chine;
 
@@ -1321,7 +1321,7 @@ Nous avons publié cette sténographie comme les sténographes nous l'ont fourni
 
 une
 
-É texte. M. Sorel a bien voulu revoir les épreuves et annoter.
+É [p. 38] texte. M. Sorel a bien voulu revoir les épreuves et annoter.
 Mais ils ne se sont proposé que de rester fidèles à la sténoTics graphie, que nous avons voulu éditer en véritables histo11e 4 riens. Pour la même raison nous avons évité de communiER quer aux orateurs la sténographie de leurs discours.
 Ni Hubert Lagardelle préparait une introduction au compte
 ou rendu dont il avait relu le texte. Puis cette introduction dut
@@ -1352,7 +1352,7 @@ parlementaires ou toute autre dénomination; À
 socialiste français adresse en mai 1900 un appel aux orgaEn:. nisations ouvrières et socialistes des deux mondes en vue
 ne.; du Congrès international de 1900; texte de cet appel;
 adressé Citoyens et camarades; comité d'entente socialiste,
-1899, cinq organisations nationales, Parti socialiste fran-
+1899, cinq organisations nationales, Parti socialiste [p. 39] fran-
 
 circulaire antérieure, conférence préparatoire ; confé-
 
@@ -1383,7 +1383,7 @@ droite faisait un tumulte épouvantable; et quand les orateurs de la droite parl
 faisaient le même épouvantable tumulte; Jaurès président;
 Allemane assesseur; Vaillant assesseur, mais refuse de
 
-0 prendre place au bureau; Heppenheimer assesseur; Briand
+0 [p. 40] prendre place au bureau; Heppenheimer assesseur; Briand
 11222 secrétaire; Fribourg; Journoud; Tanger; parlementa-
 Briand; habile; Allemane; Jaurès,
 1 émouvant; la section française se rend dans la salle du
@@ -1419,7 +1419,7 @@ et acclamations unanimes; Singer; allemand; chargé par
 A congrès de Mayence venir ici vous souhaiter la bienvenue;
 4 apporter salut cordial de vos frères militants de toutes les
 
-races, de toutes les nations; la démocratie allemande est
+[p. 41] races, de toutes les nations; la démocratie allemande est
 unanimement convaincue de la nécessité de marcherla main
 dans la main avec les socialistes prolétaires de tous les
 pays, pour briser le joug du capitalisme et arriver à
@@ -1452,7 +1452,7 @@ acclamant la mémoire de Liebknecht; Jaurès; tout le Congrès international soc
 exprimés par Hyndman; Liebknecht une sorte de sympathie
 particulière pour la France; tribunal de Leipzig; socialistes
 
-français; le Congrès témoigne également toute sa symE pathie aux camarades russes pour cet autre grand militant
+[p. 42] français; le Congrès témoigne également toute sa symE pathie aux camarades russes pour cet autre grand militant
 de la Révolution qui s'appelait Pierre Lasroff; l'assemblée
 à debout applaudit; et s'associe enfin au deuil qui a frappé
 : nos camarades par la perte de la citoyenne Éléonore Marx,
@@ -1504,7 +1504,7 @@ Jaurès; donne lecture d'une lettre du camarade Katayama,
 à éditeur au Japon du Monde socialiste; enthousiasme; Jaurès;
 à commente; à l'heure même où l'Extrême-Orient est le
 
-théâtre de la guerre, il est consolant de voir que même là,
+[p. 43] théâtre de la guerre, il est consolant de voir que même là,
 l'esprit internationaliste s'éveille; Troelstra; hollandais; À
 
 au Congrès de Londres une scission parmi les socialistes
@@ -1550,7 +1550,7 @@ politiques; quoi qu'il en soit, le Parti ouvrier suisse donne
 l'exemple d'une unité parfaite, malgré la différence des
 langues, des usages, des différents cantons qui composent
 notre pays; Menander; suédois; nous espérons aboutir, en
-Suède, à des résultats importants par le groupement compact de toutes les forces ouvrières et socialistes de notre
+Suède, à des résultats importants par le groupement [p. 44] compact de toutes les forces ouvrières et socialistes de notre
 pays; à mesure que progresse l'industrie suédoise, le
 socialisme croît aussi, parallèlement, et prend place dans
 ! le grand mouvement socialiste international! Iglesias;
@@ -1584,7 +1584,7 @@ matin; présidence de Singer; ici commence la sténographie; Singer; bureau déf
 aux commissions; Furnémont; proposition adoptée; Singer; deux dépêches; une de Nimes, Maison du Peuple;
 deuxième, télégramme de Carmaux, militants socialistes;
 
-Fribourg; proteste contre méthode de travail proposée par
+[p. 45] Fribourg; proteste contre méthode de travail proposée par
 le bureau; Singer; propose de rejetet la proposition Fribourg; proposition du bureau adoptée à l'unanimité;
 qu'à cette heure-là, les camarades français seront arrivés à
 s'entendre; Furnémont; grève générale inscrite à l'ordre
@@ -1614,7 +1614,7 @@ noms, appariés, pour les douze commissions;
 Séance de l'après-midi; Singer président; Singer; satisprésidents par jour, de nationalités différentes; aujourd'hui
 Vaillant et lui; Vaillant; vive la ‘Commune! phrases lon-
 
-10 gues; oraisons funèbres; notre doyen, celui qui a toujours
+10 [p. 46] gues; oraisons funèbres; notre doyen, celui qui a toujours
 du. été pour nous tous un modèle et un exemple, notre ami
 : Liebknecht;
 reportant nos souvenirs vers l'homme qui a tant lutté
@@ -1680,7 +1680,7 @@ ceux qui auraient pu être délégués à ce Congrès sont des
 
 4 candidats qui font la guerre contre guerre; Karpeles;
 
-pour l'Autriche, c'est la même chose que pour l'Angleterre:
+[p. 47] pour l'Autriche, c'est la même chose que pour l'Angleterre:
 
 on vient de dissoudre le Parlement; le Parti socialiste doit
 
@@ -1717,7 +1717,7 @@ politiques existantes, créées historiquement, pour réaliser
 la conquête du pouvoir socialiste et la République sociale,
 qui seule pourra délivrer le prolétariat du monde entier;
 
-dans toutes nos rencontres sur le champ des principes et
+[p. 48] dans toutes nos rencontres sur le champ des principes et
 ? des théories, ce sont toujours eux, les socialistes nationaf: listes, qui sont obligés de capituler; ce sont eux-mêmes
 : qui se mettent en fuite; battus, ils n'osent plus nous rencontrer en plein jour et il ne leur reste comme moyen de
 É lutte contre nous que l'intrigue et la calomnie; fidèles au
@@ -1749,7 +1749,7 @@ attaque contre la citoyenne Rosa Luxemburg, je prends de
 
 2,
 
-À toute mon énergie la défense des camarades polonais, auxquels on vient d'adresser l'épithète de nationalistes, ce qui,
+[p. 49] À toute mon énergie la défense des camarades polonais, auxquels on vient d'adresser l'épithète de nationalistes, ce qui,
 dans une assemblée de socialistes français, est l'accusation
 la plus flétrissante que l'on puisse imaginer; conclusion;
 au bureau question d'ordre réglementaire ; malgré diffé-
@@ -1784,7 +1784,7 @@ la discipline part d'en bas et s'impose d'elle-même; avant
 d'admeitre quelqu'un dans le Parti Socialiste, nous nous
 assurons qu'il a des intentions honnêtes et qu'il est vraiment socialiste; puis, s'il commet un délit quelconque
 
-contre le socialisme, par un vote général du Parti, et non
+[p. 50] contre le socialisme, par un vote général du Parti, et non
 AUS par l'action de certains hommes, par le référendum, par
 1 un vote qui s'opère de l'Atlantique au Pacifique et des
 grands lacs du Nord au golfe du Mexique, il peut être définitivement exclu; il n'y a pas un homme imbu d'idées
@@ -1818,7 +1818,7 @@ Se; Van Kol; Van Kol; unanimité dans la commission sur prinh cipe utilité iné
 devient de plus en plus acharnée de la part de l'Interte nationale des capitalistes, il est urgent d'organiser l'Interr nationale du prolétariat; agiter les masses profondes; propa-
 4 gande gigantesque; faire dominer la volonté du prolétariat;
 
-organe permanent; première obligation, comité meilleure ;
+[p. 51] organe permanent; première obligation, comité meilleure ;
 
 organisation des Congrès; bon travail; facilités aux délégués; exécuter les résolutions; formulera ordre du jour
 des Congrès; demandera rapports, sur chaque question, à
@@ -1853,7 +1853,7 @@ mille ou cinq cent mille, exagérée; cinquante mille; que
 chaque organisation vote une somme de tant; Van Xol;
 on ne peut guère demander un supplément de cotisation à
 
-tous les membres adhérents aux organisations économiques
+[p. 52] tous les membres adhérents aux organisations économiques
 et politiques; je crois qu'en demandant trop on n'obtiendra
 6 rien;
 nable qui peut suffire pour la rémunération du secré- à
@@ -1897,7 +1897,7 @@ organisation, imprimerie, éviter certains frais; heureux ,
 
 ,
 
-témoignage de sympathie vaillants camarades belges;
+[p. 53] témoignage de sympathie vaillants camarades belges;
 Andrea Costa; par acclamation; adopté par acclamation;
 Vandervelde; au nom de la délégation socialiste, au nom
 du Parti Ouvrier Belge, je remercie nos camarades de
@@ -1928,7 +1928,7 @@ commission interparlementaire; contre impérialisme; en
 Chine toutes les nations civilisées dissimulent appétits les
 plus effrénés sous le masque de l'humanité; au Reichstag
 
-les socialistes et les crédits maritimes; on leur dit: vous
+[p. 54] les socialistes et les crédits maritimes; on leur dit: vous
 êtes des sans-patrie; vous refusez les millions nécessaires
 à la grandeur de l'Allemagne; les députés socialistes franRU: çais les voteraient!... eh bien! il faut que, dans tous les
 à pays, il y ait une entente interparlementaire, afin que, tou-
@@ -1961,7 +1961,7 @@ oubliions notre idéal révolutionnaire et que nous oubliions
 couronnes d'immortelles rouges; par souscription intern nationale: vive la Commune; Andrea Costa; accepté par
 13 acclamations; Wurm; rapport sur première question ordre
 
-; du jour examinée par deuxième commission législation internationale du travait pañ la limitation de la journée de tra- Le
+; [p. 55] du jour examinée par deuxième commission législation internationale du travait pañ la limitation de la journée de tra- Le
 vail; Wurm; la commission s'associe à la résolution prise
 par Congrès précédents; journée légale de huit heures;:
 mais provisoirement peut légiférer sur journée plus longue;
@@ -1999,7 +1999,7 @@ joug économique et capitaliste ne peut donner naissance à
 des enfants qui soient forts et prêts pour cette noble lutte;
 c'est pour cela que nous ne demandons pas seulement la
 
-protection législative au point de vue des heures de travail,
+[p. 56] protection législative au point de vue des heures de travail,
 mais une protection eflicace au point de vue de la liberté
 syndicale; nous demandons que la loi ne reste pas lettre
 : morte à cet égard; ces desiderata ont été déjà énoncés et
@@ -2030,7 +2030,7 @@ régler cette question; ni par la voie internationale; le
 réussi; encore moins en situation de réussir, parce que nous
 il n'aurions même pas de puissance pour fixer des prix quelconques; nous ne pouvons pas arriver à fixer partout à la
 
-fois un salaire minimum, puisque nous ne pouvons pas
+[p. 57] fois un salaire minimum, puisque nous ne pouvons pas
 exercer de pression sur le prix des choses nécessaires; la
 seule chose que nous -pouvons faire, c'est d'arriver à ce
 que les organisations syndicales se fassent partout de plus
@@ -2061,7 +2061,7 @@ Saône-et-Loire, Gueugnon, le Creusot; une collecte à la
 porte; parole au rapporteur dixième commission, Premier
 Mai; Boemelburg; maintenir décisions Congrès internationaux antérieurs; texte de la résolution; unanimité;
 outre, deux nationalités ont demandé Fête obligatoire;
-majorité d'avis impossible; faudrait des organisations syndicales ouvrières fortes et bien constituées; une bonne
+majorité d'avis impossible; faudrait des organisations [p. 58] syndicales ouvrières fortes et bien constituées; une bonne
 194 conception de cette manifestation; en attendant, démonset tration plus énergique, plus efficace et plus générale dans
 4 tous pays; propagande très active pour la réduction des,
 1 heures de travail; Journoud\; la section française était une
@@ -2095,7 +2095,7 @@ publier ses résolutions, je vous demande qui est-ce qui le
 ne. fera; Vandervelde; un de nos camarades français, dévoue-
 à 5 ment infatigable connu de tous, à la disposition du Congrès;:
 
-mais je crois interpréter les sentiments du bureau tout
+[p. 59] mais je crois interpréter les sentiments du bureau tout
 entier en exprimant le regret, qu'alors que dans tous les
 autres pays les frais d'organisation avaient été prévus
 par le Parti national, nous nous soyons trouvés,en France,
@@ -2137,7 +2137,7 @@ manque de fraternité, mais bien un manque d'organisation, qui trouve son excuse
 presque simultanément deux Congrès importants: arrêté
 hier que manifestation au mur des Fédérés vendredi huit
 
-1 heures et demie; communion de nos sentiments révolutionnaires;
+1 [p. 60] heures et demie; communion de nos sentiments révolutionnaires;
 aurait lieu vendredi prochain, à huit heures et demie;
 ce rendez-vous groupera certainement militants
 ï de toutes les fractions et de toutes les nationalités; Furné-
@@ -2182,7 +2182,7 @@ question Bernstein; coopération; un membre a dit qu'elle
 délégué belge lui a répondu: nous, qui pratiquons la
 coopération depuis si longtemps avec tant de succès, nous
 
-repoussons cette théorie; ce n'est pas un moyen d'expropriation de la classe capitaliste; c'est simplement un
+[p. 61] repoussons cette théorie; ce n'est pas un moyen d'expropriation de la classe capitaliste; c'est simplement un
 moyen de recrutement socialiste; c'est le moyen d'avoir un
 budget socialiste au service de la cause;
 
@@ -2218,7 +2218,7 @@ voix proposition, plus amendement Kritchevsky, ne peut
 donner lieu à aucune discussion; Ellenbogen; proteste;
 vice de forme; inadmissible; amendement rejeté; Vandervelde; résolution adoptée à l'unanimité moins trois voix;
 
-Adler préside; Vandervelde rapporteur pour la majorité
+[p. 62] Adler préside; Vandervelde rapporteur pour la majorité
 neuvième commission; Enrico Ferri minorité;
 TR) velde; le plus objectivement possible résumé du débat et
 résolutions; projets et résolutions, notamment Jules Guesde,
@@ -2263,7 +2263,7 @@ majorité; alliances et coalitions; elles sont toujours un
 mal; mais elles sont parfois un mal nécessaire; ni 4 damnation, ni approbation tacites de la tactique suivie par
 a. certains de nos camarades français; ce que nous dirions
 
-dans un Congrès national français; contre Millerand; pour a
+[p. 63] dans un Congrès national français; contre Millerand; pour a
 Millerand; le Congrès international n'est pas une Cour de à
 justice et d'arbitrage, destinée à prononcer des condamnations, des flétrissures et à lancer des décrets d'excommunication; au contraire un rôle de pacification, de conciliation
 et de tolérance; fermeté inébranlable, questions de principe;
@@ -2291,7 +2291,7 @@ fait défendue en principe, mais tout à fait permise en
 tactique; voté en commission; majorité; puis unanimité défense presque absolue des alliances; résolution
 63,
 
-Italie, battu au Congrès national de Rome; battu aujourj d'hui; mais tous des socialistes et des frères; des majorités et des minorités; ni des vainqueurs, ni des vaincus;
+[p. 64] Italie, battu au Congrès national de Rome; battu aujourj d'hui; mais tous des socialistes et des frères; des majorités et des minorités; ni des vainqueurs, ni des vaincus;
 si rapporteur de l'unanimité; balancement de la proposi4 tion Kautsky; état d'âme socialiste; traversons une phase
 11 décisive du développement et de l'évolution du grand
 parti socialiste international; en France, cas Millerand ;
@@ -2323,7 +2323,7 @@ Le 3 a dit: tout est dans le mouvement, rien n'est dans le but
 dit: rien n'est dans le mouvement, tout est dans le but
 final; Liebknecht a dit enfin: l'essentiel, c'est le but final;
 
-mais il faut le mouvement pour s'approcher; participation
+[p. 65] mais il faut le mouvement pour s'approcher; participation
 aux élections du Landtag; il y a deux ou trois ans défendues; il y a une quinzaine de jours, à Mayence, Bebel, le;
 frère d'armes de Liebknecht, a proposé une résolution qui pau"
 a été approuvée par la majorité, qui non seulement permet, mais rend obligatoire la participation au Landtag;
@@ -2355,7 +2355,7 @@ dissements à gauche) C'est là une question de tactique
 ne et non de principe, dit la motion Xautsky, alors que je
 la tactique et les
 
-principes ne sont que le droit et le revers de la même
+[p. 66] principes ne sont que le droit et le revers de la même
 44 médaille; on ne peut pas avoir une tactique bourgeoise
 ble avec des principes socialistes; la minorité de la commis-
 É À sion admet donc la règle de la motion Kautsky; mais
@@ -2434,7 +2434,7 @@ monde pratiquent des alliances; presque tout le socialisme
 international a proclamé que, dans l'affaire Dreyfus, le
 prolétariat aurait suivi des conseils funestes si, sous prétexte de ne pas confondre son action avec celle de la bourgeoisie, il avait laissé précisément à une action bourgeoise
 
-ù le monopole et l'honneur exclusif de la bataille contre le
+ù [p. 68] le monopole et l'honneur exclusif de la bataille contre le
 28 mensonge; de même pour la loi Heinse, en Allemagne, les
 4 socialistes n'ont pas refusé de défendre la liberté de l'art,
 de la science, de la pensée, d'accord avec les savants et les
@@ -2471,7 +2471,7 @@ ni peuple a mùri la question chez nous avant qu'elle ne soit
 Hs, lorsqu'ils porteront un jugement sur les choses françaises, —
 lorsqu'on leur dira, par exemple, que les socialistes ne
 
-doivent pas en France accepter des postes ministériels qui
+[p. 69] doivent pas en France accepter des postes ministériels qui
 
 leur sont offerts, non pas directement par le prolétariat,
 
@@ -2505,7 +2505,7 @@ si grave de la nation ou de la liberté que la bourgeoisie
 libérale elle-même reconnaîtra son impuissance à se sauver
 sans le concours des prolétaires organisés, ou lorsque la
 force du prolétariat sera telle que son abstention gouvercatalogue analytique sommaire:
-[3 nementale créerait un si grand vide que dans ce vide,
+[3 [p. 70] nementale créerait un si grand vide que dans ce vide,
 comme dans un abîme, la vie politique du pays dispa-
 TAN raîtrait; Sembat; rectification à Enrico Ferri sur les députés
 104 français pour l'expédition de Chine; à la tribune du Parlement français toutes manifestations nécessaires pour opi152 nions internationalistes; délégué par unanimité du groupe
@@ -2560,7 +2560,7 @@ l'ENS attaqué, chaque fois que, comme dans l'affaire Dreyfus,
 (QE à laquelle il a été fait allusion, toute une nation se pré-
 470 cipite contre un individu pour une question de race, le
 
-propose clôture; une voix; Vandervelde; Guesde parlera Len
+[p. 71] propose clôture; une voix; Vandervelde; Guesde parlera Len
 demain matin ;
 Cinquième journée; séance du Jeudi 27 septembre 1900;
 Van Kol; décidé par bureau que travaux Congrès terminés
@@ -2593,7 +2593,7 @@ international; étant donnée cette situation, il se produit un
 amoindrissement du travail et il n'est plus nécessaire que
 les Congrès internationaux siègent aussi souvent qu'autrefois; puis, j'estime qu'il ne peut pas entrer dans la tâche
 
-d'un Congrès international de s'immiscer dans les petits
+[p. 72] d'un Congrès international de s'immiscer dans les petits
 à ‘#4 détails du mouvement socialiste des différentes nationalités:
 un Congrès international socialiste peut seulement établir
 He. les grandes lignes de la marche du prolétariat universel;
@@ -2631,7 +2631,7 @@ coalitions, sans confusion de programme ou de tactique, réduites au minimum; ju
 groupe engagé; avec Kautsky, avec majorité neuvième comfi mission, entrée d'un socialiste isolé dans un gouvernement
 (re bourgeois ne peut être considérée comme le commcenement
 
-de la conquête des pouvoirs publics par le prolétariat orga”
+[p. 73] de la conquête des pouvoirs publics par le prolétariat orga”
 nisé;
 déclaration est considérée par nous comme étant d'une
 extrême importance, parce qu'au point de vue inter-: SYES
@@ -2685,7 +2685,7 @@ peut pas, en un mot, être à la fois l'agent de la conserva-
 
 -
 
-tion sociale et l'agent de la transformation ou de la lution sociale; il y a là une incompatibilité, une contraM, diction que ne fera pas disparaître l'autorisation donnée
+[p. 74] tion sociale et l'agent de la transformation ou de la lution sociale; il y a là une incompatibilité, une contraM, diction que ne fera pas disparaître l'autorisation donnée
 1 par un Parti socialiste à un de ses membres d'entrer dans
 1 un ministère; la même contradiction, la même incompatiME bilité subsistera; seulement il y aura quelque chose, je ne
 sit dis pas de plus, mais de pis: il y aura la responsabilité
@@ -2720,7 +2720,7 @@ capitaliste à l'extérieur, obligé de déposer des demandes
 De défendre, alors que dans les pays où cette promiscuité ne
 114 s'est pas encore produite, lorsque la bourgeoisie impériale
 
-allemande, la bourgeoisie royale italienne, la monarchie
+[p. 75] allemande, la bourgeoisie royale italienne, la monarchie
 constitutionnelle anglaise déposent ces mêmes crédits, les
 socialistes répondent: vous n'aurez pas un kilo de poudre,
 pas un boulet, pas un soldat !. Il y a là la destruction de
@@ -2752,7 +2752,7 @@ lui créez des responsabilités devant lesquelles elle a le
 droit de reculer; notre motion mise aux voix la première;
 vieille méthode; en dehors de la lutte de classe, il n'y a
 
-(Vl place que pour la duperie, que pour la conservation
+(Vl [p. 76] place que pour la duperie, que pour la conservation
 RL. sociale; Anseele; félicité Millerand par télégramme; non
 127 point pour questions particulières, mais généralement
 profits et intérêts nouveaux; motion Kauisky; vague;
@@ -2789,7 +2789,7 @@ eux; honneur à ces révolutionnaires du passé; Cipriani;
 74 seront nos électeurs et plus approchera la bataille suprême
 ; qui sera meurtrière, parce que le monde exploiteur sentira
 
-que c'est la dernière; force politique et force économique;
+[p. 77] que c'est la dernière; force politique et force économique;
 un ministère économique; proteste contre le mot défaillance; le mouvement socialiste grandit; si défaillances en
 France, non en Belgique;
 tous les moyens de lutte, ceux mêmes que
@@ -2832,7 +2832,7 @@ Costa; autonomie électorale ; résolution d'autonomie; texte ;
 tions; Costa; Rome autonomie des organisations régionales; aujourd'hui autonomie des organisations nationales
 
 74 catalogue analytique sommaire
-NL: À en matière de tactique; funérailles de Humbert; bruit; Van
+NL: [p. 78] À en matière de tactique; funérailles de Humbert; bruit; Van
 Kol; on votera pour majorité ou minorité; Vandervelde;
 accepte au nom de la commission; Van Kol; par vingt-neuf
 à voix contre neuf, motion Kautsky adoptée; détail du scru-
@@ -2871,7 +2871,7 @@ véiR majorité de la classe ouvrière anglaise; appel à ce congrès
 pour nous soutenir dans notre protestation contre la
 guerre; on dit qu'à l'étranger on n'aime pas l'Angleterre;
 
-eh bien, je suis convaincu que la classe ouvrière du conti- à
+[p. 79] eh bien, je suis convaincu que la classe ouvrière du conti- à
 
 nent n'a pas de querelle avec la classe ouvrière anglaise; à
 
@@ -2911,7 +2911,7 @@ sont nécessaires, qui voyons des vieillards mourir faute de
 Soins, nous avons répondu: eh bien, si vous voulez faire
 
 408 catalogue analytique sommaire
-te SA travailler la classe ouvrière, qu'on la fasse travailler chez
+te SA [p. 80] travailler la classe ouvrière, qu'on la fasse travailler chez
 ‘Me nous! expansion coloniale, cela veut dire: l'ouvrier tué sur
 10 les champs de bataille, ou taxé et grevé d'impôts formidables, afin que les capitalistes qui ont des actions dans les
 mines d'or aient les plus gros dividendes; vous avez fait
@@ -2950,7 +2950,7 @@ que ce sera au contraire une vaste crise
 ME 1: politique mondiale qui va sonner l'heure de mort du capitalisme; peut-être que notre esclavage sera encore plus long
 et plus pénible que nous ne le pensons; Marie Bonnevial;
 
-offre une gerbe de fleurs à Clara Zetkin; petit compliment;
+[p. 81] offre une gerbe de fleurs à Clara Zetkin; petit compliment;
 au citoyen Smith; féminisme socialiste ; à
 Zetkin; remerciements; femmes socialistes allemandes; un
 ban au camarade Smith; Rosa Luxemburg; résolution de
@@ -2985,7 +2985,7 @@ l'ordre du jour question très grave, grève générale, pas
 beaucoup de temps; Legien, rapporteur de la majorité,
 douzième commission, aura la parole pendant
 
-dix minutes; Briand, membre de la minorité, dix minutes;
+[p. 82] dix minutes; Briand, membre de la minorité, dix minutes;
 LE: Legien; discussion n'a pas été longue; parce que la
 3 plupart des commissaires étaient des représentants de
 pu syndicats; opinion faite; échanger respectivement des
@@ -3021,7 +3021,7 @@ nil soutient, qu'elle défend le principe de la grève générale de
 JE la manière dont la corde soutient le pendu... nous voulons
 1128 savoir si les représentants du prolétariat sont pour ou
 
-contre l'organisation de la grève générale! moralement le
+[p. 83] contre l'organisation de la grève générale! moralement le
 droit de considérer que je représentais le prolétariat syndiqué de ce pays tout entier; dans tous ses Congrès, nationaux et internationaux, organisation de la grève générale
 votée à la quasi unanimité; en 1892, au Congrès national
 des corporations ouvrières françaises, la plupart des guesdistes votèrent la grève générale; depuis, ils ont eu politi-:
@@ -3055,7 +3055,7 @@ cela, de mettre lui-même la main sur les instruments de
 production et de les garder; ce n'est plus une révolution
 dans les mots, c'est une révolution dansles choses; ce n'est
 
-: plus une révolution dans les formules, c'est une révolution
+: [p. 84] plus une révolution dans les formules, c'est une révolution
 LES dans les faits; camarades, nous sommes d'accord avec vous
 ni pour croire qu'à un moment donné, il y aura bataille, — la
 bataille finale, disait le camarade Guesde, — et qu'ensuite
@@ -3092,7 +3092,7 @@ Fil 2 à la victoire! dans trois ans, nous serons heureux de vous
 Le souhaiter la bienvenue dans notre ville d'Amsterdam; d'ici
 0 là, chacun de nous aura continué son œuvre de propaji a gande dans son pays respectif: vous, dans la belle France,
 
-camarades français; nous autres, dans la triste et brumeuse
+[p. 85] camarades français; nous autres, dans la triste et brumeuse
 Hollande, nous traverserons les prairies, les arides
 bruyères pour aller porter la bonne parole, qui délivrera à
 un moment donné l'humanité; dans trois ans donc, nous (410
@@ -3123,7 +3123,7 @@ complètes, de cette série cent francs
 De la deuxième série nous avons formé des collections incomplètes mais continues:
 
 Collections continues, complètes depuis le douzième,
-cahier, inclus, de la deuxième série, c'est-à-dire comprenant les douzième, treizième, quatorzième, quinzième,
+cahier, inclus, de la deuxième série, c'est-à-dire [p. 86] comprenant les douzième, treizième, quatorzième, quinzième,
 et seizième cahiers de la deuxième série;
 collections en nombre restreint, chacune de ces collecse tions vingt-cinq francs
 Le Collections continues, complètes depuis le treizième
@@ -3135,7 +3135,7 @@ La deuxième série, au Provincial, publiée dans le
 14 piqûre de 8 pages, aujourd'hui complètement épuisée,
 20 et qui n'est pas même en vente dans les collections, comqi plètes, de la première série.
 
-Premier cahier de la troisième série, un cahier jaune
+[p. 87] Premier cahier de la troisième série, un cahier jaune
 de 72 pages, bon à tirer du mardi premier octobre “34
 Compte rendu de congrès;
 Bilan ;
@@ -3153,7 +3153,7 @@ marqué o franc 60, ce cahier se vend aujourd'hui
 un franc En.
 Een‘?
 
-Charles Guieysse TARA
+[p. 88] Charles Guieysse TARA
 
 FL: Deuxième cahier de la troisième série, un cahier
 120 jaune de 72 pages, bon à tirer du jeudi 17 octobre
@@ -3212,7 +3212,7 @@ et de liberté, elles doivent avoir une vie extérieure; sans
 quoi, elles ne mériteraient aucun intérêt.
 Dans les départements, il semble bien qu'elles commencent à jouer ce rôle; à Paris, elles ont su aflirmer en
 
-sieurs occasions leur force extérieure (campagne contre
+[p. 90] sieurs occasions leur force extérieure (campagne contre
 
 l'emploi du blanc de céruse, mouvement de sympathie vers
 
@@ -3265,7 +3265,7 @@ Que la Société des U. P., sans prétendre à aucune direcpre tion précise et 
 manières utiles: qu'elle réunisse les forces intellectuelles
 pour les faire pénétrer dans la classe ouvrière, tout en
 
-Si laissant celle-ci maîtresse de ses destinées et de ses institutions. Voilà ce qu'elle peut et doit faire, sans réunir
+Si laissant celle-ci maîtresse de ses destinées et de ses [p. 91] institutions. Voilà ce qu'elle peut et doit faire, sans réunir
 autour d'elle, étroitement, organiquement, les U. P. institutions ouvrières.
 
 Quant aux liens qui pourront et devront exister entre
@@ -3302,7 +3302,7 @@ l'enseignement primaire.
 
 L'enseignement supérieur, entendu à peu près au sens
 
-usuel, commande l'enseignement primaire, et à plus forte
+[p. 92] usuel, commande l'enseignement primaire, et à plus forte
 4 raison l'enseignement secondaire, qui fait le trait d'union.
 Et de l'enseignement primaire à l'enseignement supérieur,
 “1 en passant par l'enseignement secondaire, il n'y a pas
@@ -3335,7 +3335,7 @@ Ainsi quand M. Vidal de la Blache fait un cours d'enseiHet. gnement supérieur s
 RRQ" que le professeur prononce la connaissance la plus exacte
 11100 qu'il pourra, scientifiquement, géographiquement, des hauji
 
-teurs européennes réelles. Quand un philologue fait une
+[p. 93] teurs européennes réelles. Quand un philologue fait une
 leçon d'enseignement supérieur sur un texte ancien, il ne
 s'agit absolument que de reconstituer et d'interpréter, le (54
 plus exactement que l'on pourra, l'ancien texte réel. Enfin
@@ -3370,7 +3370,7 @@ sous l'aspect des hommes. Il veut former des hommes et
 des citoyens.
 Nous savons que la distinction que nous voulons établir
 
-; est schématique. Mais nous ne croyons pas qu'elle en soit
+; [p. 94] est schématique. Mais nous ne croyons pas qu'elle en soit
 moins profonde. Nous savons que de l'enseignement priRE maire à l'enseignement supérieur, en passant par l'enseignement secondaire, de l'alphabet au laboratoire, et de
 à l'instituteur au professeur, s'étagent les innombrables
 D. nuances de l'art et de la vie. Mais nous croyons aussi que
@@ -3405,7 +3405,7 @@ pour l'élève, et ce qui est fait pour l'objet de la science et
 pour l'objet de la philosophie. Les deux intentions se comfe battent souvent. L'Université de l'État, dont quelques radiKe caux veulent nous faire un monopole infaillible, et qui
 102 ressemble tant à l'Église d'État, a beaucoup retardé, mir
 
-coup faussé le passage de l'enseignement primaire à l'ensei-:
+[p. 95] coup faussé le passage de l'enseignement primaire à l'ensei-:
 gnement supérieur en instituant des examens et concours
 tardifs, comme l'agrégation. Si les Facultés et l'Ecole normale réussissent assez souvent à donner de bons résultats, dE
 à former des esprits libres, c'est que la plupart des profes- dre
@@ -3433,7 +3433,7 @@ Ailleurs les hommes reçoivent l'enseignement primaire
 pendant l'enfance et l'adolescence, puis ils passent normalement à l'enseignement supérieur, s'ils y passent. Mais
 dans les Universités populaires les auditeurs qui reçoivent
 
-0 un enseignement primaire ne sont plus pour la plupart des
+0 [p. 96] un enseignement primaire ne sont plus pour la plupart des
 enfants ni des adolescents; ils sont des adultes, souvent
 30 des vieillards. Ils ont tous recu le maître enseignement de
 ù la vie. Et ils ont presque tous reçu le maître enseignement
@@ -3468,7 +3468,7 @@ ne No: pas l'indulgence mais la patience de nos nouveaux abonnés
 avons défini les mots, que nos cahiers font de l'enseigneOR ment supérieur. Que nous y réussissions plus ou moins, il
 ne appartient à l'événement de le dire. Mais telles sont nos
 
-intentions. Nous tâchons de faire pour la préparation de
+[p. 97] intentions. Nous tâchons de faire pour la préparation de
 la révolution sociale, au sens où nous l'entendons, exactement ce que l'enseignement supérieur fait pour l'orographie
 de l'Europe, le texte ancien, ou la philosophie d'Épicure.
 Nous publions vraiment ce que nous croyons la vérité,
@@ -3504,7 +3504,7 @@ l'invasion de la pédagogie d'agrément, ou pédagogie complaisante, l'ancien pu
 public est à faire. Nous nous y employons autant que nous
 le pouvons, sans aucune servilité ni complaisance. Que
 
-! PES nos abonnés nous y aident. Au moment où nous publions
+! PES [p. 98] nos abonnés nous y aident. Au moment où nous publions
 ce deuxième cahier, nous ne pouvons encore savoir COmia bien la troisième série sera lue. Nous recevons le témoi4? 4 gnage et la preuve d'amitiés profondes. Si ce mouvement
 4 continue constant, nous aurons avancé d'un pas dans cette
 é œuvre indispensable préliminaire: obtenir qu'un public
@@ -3532,7 +3532,7 @@ imposer l'obligation d'avoir une personnalité civile si nous
 4 poursuivis et qu'on puisse faire exécuter les jugements. La
 .
 
-question est de savoir si, en fait, nos représentants donnent
+[p. 99] question est de savoir si, en fait, nos représentants donnent
 toute garantie aux gens qui peuvent avoir à plaider contre À
 nous. Nous sommes exposés à être quelquefois trompés
 par nos hommes de confiance; mais nous nous contentons:
@@ -3560,7 +3560,7 @@ probe. Bien que ces articles n'eussent point été destinés,
 d'abord, à paraître en volume, je n'ai point serupule à les
 reproduire sous cette forme: car je n'ai jamais considéré
 
-l'article de journal comme une œuvre hâtive et superf-
+[p. 100] l'article de journal comme une œuvre hâtive et superf-
 - cielle; et j'y mets, par respect pour le prolétariat qui lit
 (SE les journaux socialistes, toute ma conscience d'écrivain.
 Je n'ai pas besoin d'avertir qu'ils ne prétendent pas épui-
@@ -3596,7 +3596,7 @@ groupés autour des Cahiers de la Quinzaine.
 
 ÉTUDES SOCIALISTES
 
-Préface, république et socialisme, datée du 13 octobre 1901;
+[p. 101] Préface, république et socialisme, datée du 13 octobre 1901;
 Il y a onze ans, au moment où la démocratie socialiste A
 allemande élaborait son programme, le projet de programme qui devait être bientôt adopté à Erfurt fut soumis He.
 à Engels, l'ami survivant de Marx. Engels fit de graves
@@ -3623,7 +3623,7 @@ De la propriété individuelle; les radicaux et la propriété individuelle; pro
 geois; la propriété individuelle et l'impôt; la propriété
 individuelle et le droit successoral; la Révolution fran-
 
-! çaise et le droit successoral; la propriété individuelle
+! [p. 102] çaise et le droit successoral; la propriété individuelle
 1 et les lois bourgeoises d'expropriation; la propriété
 individuelle et les sociétés de commerce; propriété individuelle et sociétés anonymes;
 à au commencement de ce cahier, Charles Péguy, averRU tissement, de la raison;
@@ -3656,7 +3656,7 @@ ne peut pas, la raison ne doit pas commander au nom
 d'un gouvernement. Faire ou laisser opérer par un préfet
 des perquisitions dans la chambre d'une institutrice, quand
 
-même le préfet serait un préfet républicain, quand même;
+[p. 103] même le préfet serait un préfet républicain, quand même;
 l'institutrice ne serait pas une institutrice républicaine, ce
 n'est pas attenter à la liberté seulement, c'est attenter à la
 raison. La raison ne demande pas, la raison ne veut pas,
@@ -3689,7 +3689,7 @@ un temps d'affolement, déclarons-le haut: la froide répétition politique de c
 non marqué, ce cahier n'est pas mis dans le com-
 , merce; il n'est donc mis en vente que dans les collec103.
 
-tions complètes de la troisième série; nous mettons en
+[p. 104] tions complètes de la troisième série; nous mettons en
 vente à la librairie des cahiers:
 À Ollendorff, un volume de Lxxvi+276 pages;
 L'avertissement que l'on a pu lire dans le quatrième
@@ -3718,7 +3718,7 @@ qu'il déblaie le terrain. Au cœur de l'affaire, sous la
 poussée des haines antisémitiques, nous répondions victo- à
 rieusement, par défi ou sincèrement, qu'il n'y a pas de
 
-question juive. On risque toujours de dire une bêtise
+[p. 105] question juive. On risque toujours de dire une bêtise
 quand on prétend qu'il n'y a pas une question. C'est la
 question qui manque le moins. Nous nous en sommes
 aperçus depuis. Des déchirements douloureux, des défec- a
@@ -3749,7 +3749,7 @@ qu'à lui seul.
 Vous le connaissez; nous le nommerons pour la commodité du réeit le docteur Durand: médecin dans un petit
 village de la Brie, abonné à Pages libres”, il est venu
 
-vous voir au 16 de la rue de la Sorbonne, où nous
+[p. 106] vous voir au 16 de la rue de la Sorbonne, où nous
 demeurions. Dans le petit village où il exerce, parmi les
 paysans, les cahiers n'intéressent rigoureusement que lui.
 Est-ce raison pour qu'il interrompe un abonnement
@@ -3798,7 +3798,7 @@ aux paysans. D'abordil peut, il doit leur donner à lire le
 Chine, l'histoire d'Hervé, le Danton même, en les y aidant
 beaucoup. Il peut leur donner à Kre nos Mémoires et
 
-Dossiers. Je m'en tiens à ces quelques exemples, ne voulant
+[p. 107] Dossiers. Je m'en tiens à ces quelques exemples, ne voulant
 pas refaire ici mon catalogue. à.
 Mais je veux pénétrer avec lui au cœur du débat. Je sais Gel
 qu'en effet la plupart de nos cahiers ne lui servent qu'à lui,
@@ -3832,7 +3832,7 @@ mal au courant, c'est moins grave. Mais qu'un instituteur
 d'action ne se renouvelle pas régulièrement, cela est inadmissible.
 Je vais plus loin: n'y aurait-il pas quelque orgueil, —
 
-venu du catholicisme? — à nous imaginer que nous
+[p. 108] venu du catholicisme? — à nous imaginer que nous
 . pouvons enseigner le prochain sans commencer par nous
 enseigner nous-mêmes, cultiver le voisin sans avoir comx mencé par nous cultiver nous-mêmes, apprendre au concitoyen sans avoir commencé par nous avoir appris à nousmêmes. C'est une illusion dangereuse que de croire que
 l'on peut publier sans recevoir, écrire sans lire, parler
@@ -3869,7 +3869,7 @@ qui pourrait provisoirement lui tenir lieu des cahiers. Je le
 lui demande en toute sincérité: a-t-il reçu dans les années
 de son apprentissage un enseignement assez vaste, assez
 
-surabondant, assez éternel, et pour tout dire assez sur-:
+[p. 109] surabondant, assez éternel, et pour tout dire assez sur-:
 humain, ou a-t-il en soi-même une source originelle assez
 redondante, assez surhumaine aussi, pour parler utilement Se
 aux paysans, aux ouvriers sans garder par l'intermédiaire
@@ -3910,7 +3910,7 @@ de réaliser l'humanité.
 
 VII
 
-Je ne crois plus, mon cher docteur, aux hommes pressés.
+[p. 110] Je ne crois plus, mon cher docteur, aux hommes pressés.
 Tous les affairés, tous les affolés, tous les rapides que j'ai
 connus n'ont jamais rien produit à ma connaissance; mais
 ; il m'a été donné d'approcher quelques-uns des hommes qui
@@ -3941,7 +3941,7 @@ Elle est aussi à élaboration plus souple. Il ne s'agit pas
 qu'on reçoive en son esprit des connaissances d'art, de philosophie ou de science, et qu'on les transvase, toutes crues,
 dans l'esprit du paysan. Ni les opérations de la vie corporelle, ni à plus forte raison les opérations de la vie mentale ne sont aussi grossières. Un élément reçu ne ressortira,
 
-que dans quinze ans, et quand il ressortira, qui le reconnaîtrait? L'esprit l'a décanté, analysé, composé, travaillé,
+[p. 111] que dans quinze ans, et quand il ressortira, qui le reconnaîtrait? L'esprit l'a décanté, analysé, composé, travaillé,
 filtré, parce que l'esprit vit.
 Nous avons eu par les soins de Léon Deshairs une
 photographie de Tolstoi et Gorki se promenant ensemble à Tasnaia Poliana; cette photographie a été prise
@@ -3966,7 +3966,7 @@ En un temps où l'on veut nous faire accroire que le
 romantisme est plus avancé que le classique, nous devons
 en effet noter que cette pièce particulièrement contemporaine est exactement classique. J'entends par là que l'auteur
 
-n'a rien fait pour épater le bourgeois. Les personnages
+[p. 112] n'a rien fait pour épater le bourgeois. Les personnages
 viennent quand ils ont à venir, et non quand ils ont à faire
 un effet de venue; ils parlent pour dire, agissent pour
 4 faire, paraissent comme ils sont, ils ne paradent ni ne
@@ -4004,7 +4004,7 @@ réalité.
 : aurait une espèce d'affectation à traduire en typographie
 toutes les nuances du parler populaire quand il ne s'agit
 
-pas de patois proprement dits. Les altérations typogra- a
+[p. 113] pas de patois proprement dits. Les altérations typogra- a
 phiques sont beaucoup plus désagréables au regard que
 les altérations ou les aliénations parlées ne sont désa- je
 gréables à l'ouie. Les acteurs feront le nécessaire. Ils:
@@ -4031,7 +4031,7 @@ Félicien Challaye, Courrier d'Indo-Chine; un courrier
 daté de novembre 1901; un deuxième courrier daté de
 novembre 1901;
 
-La Grève;
+[p. 114] La Grève;
 
 marqué un franc, ce cahier est complètement épuisé;
 : en dehors des collections complètes, il n'en reste aucun
@@ -4068,7 +4068,7 @@ se constituait sur le principe des nationalités, on le considérera comme un é
 vue du théologien ait disparu, bien au contraire, mais il
 n'est plus exposé ouvertement. Si la pensée de la réaction.
 
-cléricale est la reconstitution de l'État chrétien, elle la
+[p. 115] cléricale est la reconstitution de l'État chrétien, elle la
 dissimule sous un traditionalisme national qui, moins
 brutalement choquant, est susceptible de rallier un plus
 grand nombre d'adhérents. Le fait n'en subsiste pas moins,
@@ -4098,7 +4098,7 @@ dominicains, les Juifs avaient trouvé des défenseurs, des
 apologistes même, et le mouvement qui devait aboutir, à
 la veille de la Révolution, aux écrits de Mirabeau et de
 Grégoire en faveur de l'émancipation des Juifs, avait de
-Pendant la première moitié du dix-neuvième siècle, l'antisémitisme doctrinaire se réveilla. Le Juif libéré devint
+Pendant la première moitié du dix-neuvième siècle, [p. 116] l'antisémitisme doctrinaire se réveilla. Le Juif libéré devint
 pour l'Église le symbole de sa défaite, elle affecta de l'en
 tenir pour responsable, alors que son rôle dans la bataille
 avait été nul, et c'est par lui, qu'à plusieurs reprises, elle
@@ -4156,7 +4156,7 @@ en est qui soient indépendantes des changements à opérer
 
 dans l'état politique et économique de ces pays mêmes.
 
-dans le même cahier, Georges Sorel et Charles Péguy,
+[p. 117] dans le même cahier, Georges Sorel et Charles Péguy,
 Je forme une entreprise qui n'eut jamais d'exemple et dont
 l'exécution n'aura pas d'imitateur. Je vais montrer à mes
 semblables un homme dans toute la vérité de la nature et:
@@ -4188,7 +4188,7 @@ leur misère, tous deviennent songeurs; « aucune lueur de
 Lire les revues anarchico-littéraires qui paraissaient il y a
 sept ans.
 
-révolte ne brillait plus dans les yeux et les dos courbés
+[p. 118] révolte ne brillait plus dans les yeux et les dos courbés
 1 semblaient ployer sous le poids ».
 Je crois que les camarades apprécieront la vérité d'une
 situation de ce genre, que des lettrés corrompus par la vie
@@ -4225,7 +4225,7 @@ aisé de les remonter. Peu de gens croient à la possibilité de
 relever la femme tombée; chez elle l'humiliation a fini par
 éteindre toute volonté, elle est comme un automate. Peutêtre Jean rencontrera-t-il un aide avant que la force lui
 
-manque: le hasard est grand maître en ce monde: il y a à
+[p. 119] manque: le hasard est grand maître en ce monde: il y a à
 des braves gens, malheureusement leur puissance est le
 plus souvent irop faible, et l'auteur nous l'apprend luimême dans l'épisode du curé.
 
@@ -4260,7 +4260,7 @@ J'espère que ce livre, qui est plus qu'un beau livre, sera
 lu et apprécié comme il le mérite. Si les Universités populaires sont bonnes à quelque chose, qu'elles l'expliquent et
 en fassent ressortir les enseignements pratiques.
 
-À Tout dans Jean Coste est sincère et vrai. Il serait vain de
+[p. 120] À Tout dans Jean Coste est sincère et vrai. Il serait vain de
 disputer si les misères de grand seigneur annoncées dans
 . les récitations de Corneille, sincères et vraies, sont pires
 que les misères misérables d'un Jean Coste. Les misères
@@ -4297,7 +4297,7 @@ sible de nous retrouver en eux. Mais parce qu'ils sont nos
 À et ils se reconnaissent en nous.
 Je n'opposerai donc pas la misère d'un Jean Coste aux
 
-misères cornéliennes, la misère misérable d'un Jean Coste de
+[p. 121] misères cornéliennes, la misère misérable d'un Jean Coste de
 aux misères de grand seigneur, mais, en art, la grande
 misère misérable d'un Jean Coste et la grande misère misérable des cornéliens seront deux coupes, selon deux
 plans différents parallèles, de la grande misère misérable
@@ -4331,7 +4331,7 @@ grande beauté, c'est la grande réalité de ce livre que les
 misères n'y sont pas artificieuses, mais qu'elles se commandent mutuellement, qu'elles se tiennent comme les
 . pièces d'un enfer bien fait.
 
-J'ai le livre attentivement une fois en copie et trois
+[p. 122] J'ai le livre attentivement une fois en copie et trois
 
 fois en épreuves: je n'ai pas pu trouver le joint par où
 passer. Le cercle est serré de coins et de nœuds. Notre ami
@@ -4375,7 +4375,7 @@ Cet accaparement de sollicitude pour soi est peut-être
 la marque la plus profondément empreinte de la misère la
 plus basse.
 
-Neuvième cahier de la troisième série, un cahier blanc
+[p. 123] Neuvième cahier de la troisième série, un cahier blanc
 de 36 pages, papier fort, bon à tirer du samedi
 fini d'imprimer du mardi 25 février 1902;. un franc
 
@@ -4411,7 +4411,7 @@ semblait un aliment aussi indispensable à ma vie que le
 pain. — Aussi, combien fus-je troublé, en lisant chez celui
 que j'étais habitué à respecter et à croire, ces violentes
 
-invectives contre l'immoralité de l'art! Je sentais bien
+[p. 124] invectives contre l'immoralité de l'art! Je sentais bien
 pourtant que rien n'était plus pur que l'impression qui
 vient de l'œuvre d'un grand artiste. Dans une symphonie
 de Beethoven, ou un tableau de Rembrandt, on puise non
@@ -4450,7 +4450,7 @@ sur l'art d'une vérité absolue.
 Oui, « Les produits de la vraie science et du vrai art sont
 les produits du sacrifice et non des avantages matériels ».
 
-— Et ce n'est pas seulement la morale, c'est l'art même qui:
+[p. 125] — Et ce n'est pas seulement la morale, c'est l'art même qui:
 a intérêt à ce que l'art ne soit plus la propriété d'une
 caste sociale privilégiée. Artiste, je suis le premier à appe-:
 ler de mes vœux le moment où l'art rentrera dans la masse
@@ -4484,7 +4484,7 @@ somme de travail manuel, nécessaire à soutenir et à entretenir l'édifice soc
 assez écrasante pour empêcher les vrais artistes de faire
 leur art par surcroît; mais elle suflirait à enlever aux faux
 
-artistes tout désir de prendre sur leurs heures de loisir
+[p. 126] artistes tout désir de prendre sur leurs heures de loisir
 pour se livrer à une occupation intellectuelle, — Et combien l'art y gagnerait en santé!
 Goethe a dit quelque part: « À force d'écrire ou de lire
 ; des livres, on devient soi-même un livre. » — Le caractère
@@ -4519,7 +4519,7 @@ moins de pianistes, moins de cabotins, et moins de journalistes, — ce ne serai
 bonheur. Et même quand l'art y perdrait en correction, en
 style, en perfection technique, je ne m'en soucierais guère
 
-s'il gagnaït en énergie morale et en santé. — Il y a des
+[p. 127] s'il gagnaït en énergie morale et en santé. — Il y a des
 jours où je songe sans aucune indignation à l'incendie de
 la bibliothèque d'Alexandrie. Que nous fait ce passé mort
 qui nous écrase, et cet échafaudage de sciences, d'arts,
@@ -4551,7 +4551,7 @@ Si Tolstoi était né parmi nous, il n'eùt pas eu de plus
 grands ennemis que le troupeau des snobs tolstoïsants.
 Mais si ce grand chrétien était né parmi nous, il n'aurait
 
-pas de plus grands ennemis, de détracteurs plus acharnés,
+[p. 128] pas de plus grands ennemis, de détracteurs plus acharnés,
 d'envieux plus mangeurs que la foule de nos démagogues,
 - anticléricaux.
 Il est permis d'être antichrétien, et je crois bien qu'en un
@@ -4588,7 +4588,7 @@ Les Russes ne s'y sont pas trompés. Quand l'année der- à
 nière l'excommunication de Tolstoi eut donné le signal d'un
 mouvement pour la liberté en Russie et que je tâchai de a
 
-faire avec certains Russes réfugiés à Paris ce cahier que la
+[p. 129] faire avec certains Russes réfugiés à Paris ce cahier que la
 mauvaise foi des auteurs éventuels rendit impossible, je
 croyais que les Russes révolutionnaires avaient pour Tolstoi
 au moins du respect. Je fus étonné quand j'entendis comme
@@ -4629,7 +4629,7 @@ trouvera dans ces gaucheries mêmes quelque chose de
 touchant, à la pensée de ce vieux grand homme, qui s'applique laborieusement pour répondre, dans une langue
 étrangère, à un petit Français dans la détresse. Pour moi,
 
-voici bien longtemps que j'ai reçu cette lettre; mais j'en
+[p. 130] voici bien longtemps que j'ai reçu cette lettre; mais j'en
 garde à celui qui l'écrivit, aussi vive qu'au premier jour,
 ma reconnaissance de tout cœur pour sa bonté paternelle.
 Dixième cahier de la troisième série, un cahier jaune
@@ -4659,7 +4659,7 @@ des ouvriers qui sollicitent les intellectuels de venir parmi
 eux et d'y prendre la parole. Le besoin senti crée ainsi
 l'organe qui doit le satisfaire et qu'il modifiera.
 
-Il ne faut pas imaginer d'ailleurs que les U. P. soient
+[p. 131] Il ne faut pas imaginer d'ailleurs que les U. P. soient
 toutes conçues sur un type uniforme; elles sont très
 diverses, s'adaptent aux circonstances et au milieu, elles
 leurs moyens d'action à leurs ressources,
@@ -4689,7 +4689,7 @@ l'ordre des choses morales, on est tenté souvent de
 désespérer; les faits immatériels échappent à la mesure;
 chacun a la conscience de pouvoir bien peu, mais le
 
-grand effort qu'il accomplit, le petit résultat qu'il obtient
+[p. 132] grand effort qu'il accomplit, le petit résultat qu'il obtient
 se multiplie par des millions d'efforts et de résultats semblables: l'avenir fera le total du bien réalisé.
 L'U. P. n'est pas figée dans une forme invariable, elle se
 modifie selon les besoins auxquels elle doit s'adapter, elle
@@ -4723,7 +4723,7 @@ en donner l'intelligence et l'amour. Ainsi se scelle la
 liance du travail qui réussira sans doute un jour à suborF donner les forces qui l'exploitent et l'oppriment.
 L'esprit des U. P. répond à ce qu'attendent d'elles ceux
 
-qui les fréquentent, c'est un esprit positif et laïque. La
+[p. 133] qui les fréquentent, c'est un esprit positif et laïque. La
 curiosité ne se porte pas d'abord sur l'inconnaissable. On
 se refuse aux dogmes qui ne reposent que sur l'autorité de
 ceux qui les aflirment, on entend ne se soumettre qu'à la
@@ -4759,7 +4759,7 @@ assez d'attendre le grand jour, où le Messie, qui s'appelle
 aujourd'hui la Révolution, fera pour eux par un miracle
 soudain ce qu'ils n'auront pas su faire eux-mêmes; ils
 
-découvrent l'illusion de cette providence sans Dieu que
+[p. 134] découvrent l'illusion de cette providence sans Dieu que
 l'on charge de produire des effets sans cause. Ils veulent
 commencer quelque chose, se mettre à l'œuvre sur des
 points multiples, sérier les questions et les efforts; ils calculent leurs forces, ils tiennent compte des résistances; ils
@@ -4790,7 +4790,3573 @@ devoir qu'à lui-même son pain quotidien, il prend pour
 sa part la tâche qu'aucun Dieu ne s'est encore soucié d'accomplir, la justice dans les rapports des hommes. Pour
 accomplir cette tâche, il n'a que faire de théologie, de
 : métaphysique, de foi aveugle, il a besoin d'une intelligence
-lucide et d'une volonté ferme, des méthodes et des connais-
+lucide et d'une volonté ferme, des méthodes et des [p. 135] sanees qui permettent à l'homme de faire concourir à ses lins les fatalités naturelles dont il ne se libère qu'après les avoir rattachées à leurs causes. Le peuple est défendu contre les prêcheurs de morales et de religions mortes par sa foi vivante.
+
+Les jeunes gens très sincères qui voient le salut de notre société dans le retour aux vieux dogmes sont des archéologues, des lettrés, ou mieux des artistes émus qui s'enchantent de tout ce que ces dogmes ont créé de beauté dans 1 passé, des prières, des hymnes, des cathédrales, et plus encore des vies héroïques ou charmantes, dont le souvenir se mêla dès leur enfance à leurs pensées les plus hautes, à leurs sentiments les plus purs. Us ressemblent à ces derniers païens qui ne voyaient dans le crucifié qu'un dieu barbare, jaloux de toute joie, ennemi de toute beauté, et qui suivaient anxieux l'évanouissement des formes lumineuses qui si longtemps avaient rayonné dans les vers des poètes et les marbres des sculpteurs, Apollon, Zeus, Pallas et la divine Aphrodite, dont le sourire reste mêlé aux ondes légères qui baisèrent ses pieds i\us à l'heure de sa naissance. Mais rien de ce qui mérite de vivre ne meurt entièrement. Le nom d'Apollon est demeuré sur les lèvres du poète et le sculpteur cherche encore la forme d'Aphrodite. Il y a place pour le dieu de la souffrance volontaire comme pour les dieux de la joie bienfaisante dans le panthéon de la mémoire humaine.
+
+Condamné au labeur précoce, au dur apprentissage de la vie, le peuple n'a pas le loisir de se complaire dans la vision d'un passé, dont l'image lointaine, simplifiée, embellie se prête sans résistance au caprice de notre rêve. Il sait seulement crue dans le passé le poids de la société pesait plus lourdement encore sur les épaules des pauvres gens, et son bon sens l'avertit que les dogmes vieillis, affaiblis par l'âge ne seront pas capables de faire désormais ce qu'ils ont été impuissants à faire, alors qu'ils régnaient souA'erainement. Enfermé dans le présent par la vie qui le presse, il tourne son regard non pas vers le passé, dont il n'a rien à attendre, mais vers l'avenir qui est le j)ossible, ce qui n'est point encore, ce qui reste à faire. Moins chargé de souvenirs, son esprit est plus accessible aux faits nouveaux, [p. 136] à ce qu'il y a d'original et comme d'inédit dans la société moderne ; il est sans théorie, il n'a d'enseignement que celui du travail et de la vie ; le sentiment direct des maux, dont il est le premier à souffrir, le porte à chercher et à accueillir l'idée des réformes nécessaires. Il prend les choses au point où elles sont; il ne s'attarde pas à sonder les intentions de Dieu, il accepte le monde, tel qu'il lui est donné, pour la matière à laquelle il appliquera son intelligence et sa volonté. Sa morale n'est pas d'obéir aux ordres d'un souverain céleste, elle est l'action sur la terre, elle consiste à faire sa besogne d'homme, en améliorant la société humaine. Son idéal et sa foi se résument dans la volonté du règne de la justice sur la terre.
+
+Mais si la foi mystique, avec ses espérances intemporelles, peut s'enfermer dans la contemplation et la prière, celui qui veut agir, modilier ce qui est, tôt ou tard découvre qu'il ne suffit pas d'annoncer qu'il va se passer quelque chose et de se croiser les bras. Le verbe de l'homme n'est pas créateur. Parler n'est point encore agir ; pour agir, il faut traduire son idéal en lins définies et conçues dans leur rapport aux moyens qui permettent de les réaliser. L'action positive suppose la science, condition de la puissance. « Nous avons besoin d'hommes conscients » est un des mots qu'on entend le plus souvent répéter dans les U. P. Entendez que les choses ne se font pas toutes seules, mais par l'intelligence et paç l'énergie des individus. La société n'est qu'une abstraction quand on la sépare des éléments vivants qui la composent. L'individu doit agir sur lui-même et sur les autres, créer les sentiments nouveaux sans lesquels la société de demain ne sera qu'une forme inédite des tyrannies anciennes. L'U. P. répond à cette conscience de la nécessité de l'effort de chacun pour le salut de tous. Elle vivra, elle se développera, si le socialisme, en prenant ce mot au sens le plus large, cesse d'être une philosophie générale de l'histoire, une théorie de la nécessité, qui permet d'attendri' le bien au lieu de le faire, parce qu'il est déjà réel dans les lois de l'évolution sociale ; s'il passe de la phase théorique et mystique à la phase réaliste, positive et pratique ; s'il ne se borne plus à la constitution de partis politiques, de sectes [p. 137] qui se divisent, s'opposent et se déchirent; s'il se résout en œuvres multiples, reliées les unes aux autres, qui fassent L'éducation morale et sociale de tous ceux qui y collaborent, commençant tout à la fois la société future et préparant des hommes capables et dignes de la réaliser.
+
+Gabriel Séailles
+
+Toute la copie de ce cahier nous a été fournie par la Société des Universités Populaires.
+
+Les documents que l'on va lire ne se rapportent qu'à des Universités populaires de Paris et banlieue. Il est naturel de classer ainsi, en un premier groupe, les U. P. parisiennes.
+
+Les U. P. de Paris et banlieue diifèrent beaucoup entre elles; elles présentent cependant de grandes analogies aussi, étant nées et s'étant développées dans un milieu défini sous l'influence de préoccupations intellectuelles presque identiques.
+
+On ne trouvera pas ci-après des renseignements spéciaux sur toutes les U. P. La Société des Universités Populaires n'a reçu de notices que des U. P. qui désiraient faire connaître quelque particularité de leur naissance récente, de leur développement, de leur situation. Et les notices publiées ici ont toutes été rédigées en avril-mai 1901; elles n'indiquent donc pas la situation actuelle, elles montrent les résultats de l'hiver 1900-1901.
+
+Notices :
+
+La Fraternelle, troisième arrondissement, datée d'avril 1901, signée B. ;
+
+Union Mouffetard, cinquième arrondissement, signé les secrétaires ; lu et approuvé en séance du comité d'administration, le 20 avril 1901 ;
+
+Voltaire, onzième arrondissement, avril 1901 ;
+
+Diderot, douzième arrondissement, mai 1901 ;
+
+Le Contrat Social, Université Populaire des quartiers de Chaillot et de la Porte Dauphine, seizième arrondissement, avril 1901, signée F. I. ; [p. 138] L'Éducation sociale de Montmartre , dix-huitième arrondissement, avril 1901, signée madame TV. ;
+
+La Maison commune, dixneuvième arrondissement, mai 1901, signée madame T.;
+
+Fondation Universitaire de Belleville, dix-neuvième arrondissement, signée A. I. ;
+
+La Semaille, vingtième arrondissement, avril 1901;
+
+L'Émancipation de Vincennes, Vincennes, mai 1901;
+
+Germinal, Nanterre, mai 1901 ;
+
+Vidée, Putcaux, mai 1901 ;
+
+La Vérité, Levallois-Perret;
+
+L'Avenir, Colombes, avril 1901 ;
+
+Les principales diflicultés que rencontrent les U. P. de Paris sont d'ordre budgétaire. Ces mêmes diflicultés sont moindres dans la banlieue, et beaucoup moindres dans les départements.
+
+Il est utile de les signaler en publiant la note ci-après d'Edouard Dujardin, qui a rempli les fonctions de secrétaire adjoint delà Société des Universités populaires depuis sa fondation, et qui connaît bien la question;
+
+Edouard Dujardin, — la question budgétaire ;
+
+Liste et adresses des U. P. de Paris et banlieue à la date du premier mars 1902; Paris; banlieue;
+
+Onzième cahier de la troisième série, un cahier blanc de 262 pages, bon à tirer du mardi 18, fini d'imprimer du jeudi 20 mars 1902 ; trois francs cinquante
+
+Romain Rolland. — Le 14 juillet, action populaire , trois actes, — pièce représentée pour la première fois au théâtre de la Renaissance-Gémier, le 21 mars 1902; dédiée au peuple de Paris; la scène à Paris, du 12 au 14 juillet 1789; en épigraphe : Pour qu'une nation soit [p. 139] PERSONNALITES
+
+libre, il suffît qu'elle le veuille, la Fayette, n juillet 1789; iini d'écrire à Paris en juin 1901 ;
+
+L'auteur a cherché ici la vérité morale plus que la vérité anecdotique. 11 a cru devoir user, dans cette action qu'enveloppe une poésie légendaire, de plus de libertés avec l'histoire qu'il ne se l'était permis en écrivant Danton. Dans cette dernière œuvre, il s'était astreint à serrer d'aussi près que possible la psychologie de quelques personnages : car le drame tout entier était concentré dans l'âme de trois ou quatre grands hommes. — Ici, rien de pareil : les individus disparaissent dans l'océan populaire. Pour représenter une tempête, il ne s'agit pas de peindre chaque vague, il faut peindre la mer soulevée. L'exactitude minutieuse des détails importe moins que la vérité passionnée de l'ensemble. Il y a quelque chose de faux et de blessant pour l'intelligence dans la place disproportionnée qu'ont prise aujourd'hui l'anecdote, le fait divers, la menue poussière de l'histoire, aux dépens de l'àme vivante. — Ressusciter les forces du passé, ranimer ses puissances d'action, — et non offrir à la curiosité de quelques amateurs une froide miniature, plus soucieuse de la mode et du costume que de l'être des héros; — rallumer l'héroïsme et la foi de la nation aux flammes de l'épopée républicaine, afin que l'œuvre interrompue en 1794 soit reprise et achevée par un peuple plus mûr et plus conscient de ses destinées : tel est notre idéal. Si nous ne sommes pas assez forts pour le réaliser, nous le sommes toujours assez pour y travailler de notre mieux. — La fin de l'art n'est pas le rêve, mais la vie. L'action doit surgir du spectacle de l'action.
+
+Douzième cahier de la troisième série, un cahier jaune de 72 pages, bon à tirer du samedi 5 avril 1902;
+
+un franc Monographies. — Personnalités;
+
+Dernière page et couverture; A. Lavy; V œuvre de Miller and ; [p. 140] Treizième cahier de la troisième série, un cahier blanc de 88 pages, bon à tirer du samedi 12, fini d'imprimer du mardi io avril 1902; un franc
+
+Jérôme et Jean Tharaud. — Dingley, V illustre écrivain; — dédié à la mémoire de Mr. Cecil Rhodes, mort avant la consommation de son injustice; fini d'écrire à Paris en mars 1902;
+
+Partout où l'on parle anglais, personne n'ignore le nom de l'illustre écrivain Dingley. Les enfants eux-mêmes le connaissent : maint d'entre eux apprend à lire dans ses livres. C'était un homme d'une gaieté, d'une fantaisie, d'une fraîcheur d'imagination incomparable. Il semblait né à l'aurore du monde, dans un temps où les sens des hommes rivalisaient avec ceux des bêtes. Qu'il décrivît une forêt vierge de l'Inde, un office de commerce clans la cité de Londres, un lever de soleil sur la mer des Tropiques, un crépuscule d'Europe occidentale sali par la fumée des usines, sa vision toujours si imprévue était celle d'un homme qui ouvre sur tous les spectacles du monde des yeux neufs. Ses histoires étaient peintes avec l'exactitude d'un réaliste japonais ou la folle, la délicieuse fantaisie d'un poète persan. Les personnages de ses contes habitaient presque tous un pays où la puissante imagination de l'homme a poussé des fleurs merveilleuses : les plaines du Gange, témoins de l'effort le plus désespéré des penseurs pour découvrir un sens à la vie. Du contraste entre les préoccupations mesquines des Européens émigrés là-bas et une civilisation indigène saturée par les rêves des philosophes morts il y a des milliers d'années Dingley avait su tirer les effets les plus saisissants. Car lui, dans sa cervelle d'artiste né sur cette terre, il unissait l'esprit pratique, concret, des hommes de race anglaise à l'âme insatisfaite de la vie et passionnée pour le rêve d'un Hindou : il avait l'ardeur d'un pirate normand et le goût des interminables siestes, à l'ombre, les yeux clos, tandis que dans le champ [p. 141] de la vision intérieure passent comme des visions d'une autre existence, la vie mouvementée d'hommes ayant appartenu à d'autres âges. D'une de ces rêveries de l'après-midi était surgie cette prodigieuse histoire d'un jeune commis de Londres très ignorant de l'antiquité et qui peut reconstituer avec l'exactitude d'un homme qui l'aurait soufferte, toute la vie d'un rameur enchaîné au banc d'une galère phénicienne, mille ans avant le Christ. Evocateur de l'àme des hommes d'autrefois, Dingley avait aussi la divination de l'àme obscure des bêtes. Il connaît tous les animaux de la forêt ; il analyse l'âme collective des buffles, l'esprit anarchiste des singes, la bonté méditative de l'éléphant, la stupide brutalité du tigre, l'intelligence souple et bariolée de la panthère. Il sait les lois de la forêt. Il assiste aux conseils des fauves. Il voit comment se développe un enfant élevé dans une famille de loups et il vous dira comment parvenu à l'âge d'homme, ce fils d'un homme et d'une femme quitte la libre vie des bois pour s'enterrer au fond d'une boutique parce qu'il s'est épris d'une fille des villes. Et tout ce monde des bois vit d'une vie à la fois réelle et fantastique. Cette œuvre était un jeu merveilleux dont le succès dépassa les limites de la langue anglaise. Dingley connut la gloire : il fut l'homme le plus lu de l'univers. Sa photographie était partout : dans les revues, les magazines, les journaux. Elle s'étalait aux boutiques de tous les libraires du nouveau et de l'ancien monde. Sur les grands navires qui le transportaient, toute l'année, d'un bout du monde à l'autre, dans les palace-hôtels qui étaient pour lui comme une maison du berger, les misses se montraient du doigt ce petit homme aux traits anguleux et secs, à la moustache raide tombant en herse sur la bouche, aux yeux fureteurs, jamais immobiles derrière les vitres de ses lunettes d'acier. Quand la guerre du Transvaal fut déclarée
+
+Quatorzième cahier de la troisième série, un cahier jaune de 72 pages, bon à tirer du mardi 22 avril 1902 ;
+
+un franc
+
+[p. 142] Une citation ; du Mouvement Socialiste, numéro 79, du samedi i5 février 1902, sous la signature de M. W.-H. VJiegen, Amsterdam, premier février 1902, Étranger, Hollande, le Ministère et le militarisme ; commentaires; citations de Jaurès, Action Socialiste;
+
+Georges Sorel, Socialismes nationaux; daté novembre 1901 ;
+
+Il y a dans le monde beaucoup de thèses qui se maintiennent par la force de la routine et qui ne sont plus fondées sur les faits : c'est ainsi qu'il n'est pas exact de dire aujourd'hui que les partis socialistes nationaux ne sont que des fractions d'une grande armée prolétarienne, répandue dans le monde entier, animée d'un même esprit, poursuivant un but identique pour tous. Lorsque l'on veut faire ressortir les ressemblances qui existent entre les divers socialismes, on est obligé de se contenter de formules dénuées de portée pratique ou d'en revenir aux déclarations purement démocratiques.
+
+En réalité, il y a au moins autant de socialismes qu'il y a de grandes nations ; pour les étudier, il ne faut pas seulement connaître le développement industriel de chaque pays, il faut savoir aussi quelles sont les vues politiques dominantes et les diverses manières de comprendre les rapports sociaux, c'est-à-dire les sentiments juridiques du peuple. On a pu dire qu'il y a autant de socialismes que de races, et M. G. Le Bon s'est efforcé de mettre en lumière les grandes différences qui existent, à ce point de vue, entre les Latins et les Anglo-Saxons ; son étude est insuffisante, parce qu'elle est fondée sur les qualifications de la psychologie classique; et nous savons que celle-ci a été conçue pour décrire la vie des classes supérieures ; les explications de l'histoire par la psychologie sont toujours superficielles parce qu'elles supposent que presque tout, dans l'histoire, dépend des sentiments des gens du monde.
+
+On admet, comme une chose évidente, que les idées socialistes se rattachent étroitement à l'organisation du travail ; mais cela ne signifie rien tant que l'on ne spécifie [p. 143] LA RUSSIE VUE DE VLADIVOSTOCK
+
+point ce qu'on entend par ce terme. Dans un premier sens, on peut dire que la manière de vivre et d'agir des ouvriers se rattache à leur métier; mais il ne s'agit pas seulement de connaître l'outillage dont se servent les travailleurs : le métier est, en quelque sorte, une technique vivante, qui l'ait de l'homme un élément du mécanisme de la production.
+
+L'homme n'est pas un instrument passif, dont le mouvement soit donné par une définition géométrique ; il faut savoir de quelle manière il s'adapte à son travail; on est ainsi amené à se poser des questions qui se rattachent à la psychologie de l'attention et qui ne doivent pas être examinées d'une manière générale, mais à propos de chaque genre d'occupation. Marx considérait la race comme un facteur essentiel dans l'histoire de l'industrie humaine ; mais peu de recherches ont été faites par les marxistes dans cet ordre d'idées ; — cette omission de leur part ne doit pas trop étonner, car ils ont, généralement, fort négligé la différenciation technologique dans l'économie et beaucoup trop raisonné suivant la tradition démocratique, qui nivelle toutes choses.
+
+Les idées sociales apparaissent seulement quand le travailleur fait un retour sur lui-même pour juger les rapports qui se sont réalisés dans l'atelier : c'est ainsi que la conscience juridique du peuple se remplit de notions qui sont en rapport étroit avec la constitution des classes et qui persistent fréquemment durant des siècles, longtemps après que les conditions primitives ont disparu. Tous les voyageurs nous apprennent que les émigrants transatlantiques
+
+Félicien Challaye, la Russie vue de Vladivostock, journal d'un expulsé, daté vendredi 21 juin 1901, samedi 22 juin, dimanche 23 juin, lundi 24 juin;
+
+J'arrive devant Vladivostock, venant du Japon, et voulant traverser la Sibérie et la Russie pour rentrer en France. Envoyé en mission d'études pour l'Université de Paris, muni de lettres d'introduction officielles du Recteur [p. 144] de l'Université de Paris et du Ministre des Affaires étrangères de la République française, je suis bien sûr de pouvoir voyager sans difficulté dans l'empire ami et allié. Cependant, pour être tout à fait correct, je me suis muni au consulat de France à Yokohama d'un passeport en règle que j'ai fait viser au consulat russe de cette ville ; et j'ai, accepté volontiers des lettres d'introduction offertes par l'ambassadeur de Russie à Tokio pour les plus hauts fonctionnaires de la Sibérie.
+
+Le bateau allemand sur lequel je me trouve, le Tsinlau, est arrivé dans le port de bonne heure. Mais les passagers doivent attendre, avant de descendre à terre, que la police russe ait examiné les passeports. Un des lieutenants du bord les a réunis pour les présenter à l'examen. Vers huit heures s'approche une chaloupe surmontée du drapeau de la marine russe ; nous voyons monter à bord un certain nombre d'uniformes : un « capitaine de port » (harbourmaster), des agents de police de divers grades. Nous ne pouvons nous empêcher de remarquer l'expression brutale et presque sinistre du visage des policiers ; et tous nous nous sentons envahis d'une vague terreur irraisonnée. D'où vient que nous nous sentions ainsi angoissés sans raison ?
+
+Cependant un jeune Chinois, passager de seconde classe, se précipite vers les policiers, leur offre de gros cigares qu'ils acceptent. Ce jeune Chinois
+
+Couverture ; Papeterie des cahiers ;
+
+Quinzième cahier de la troisième série, un cahier blanc de 72 pages, bon à tirer du mardi 29 avril, fini d'imprimer du jeudi premier mai 1902 pour la première édition ; un franc
+
+Anatole France. — Cahiers de la Quinzaine :
+
+La liberté par V étude, discours prononcé par Anatole France à l'inauguration de V Émancipation, université [p. 145] populaire du quinzième arrondissement, texte reproduit d'après les journaux du jeudi 23 novembre 1899 ;
+
+Citoyennes et citoyens,
+
+L'association que nous inaugurons aujourd'hui est formée pour l'étude. C'est un groupe d'hommes qui se réunit pour penser en commun. Vous voulez acquérir des connaissances qui donneront à vos idées de l'exactitude et de l'étendue et qui vous enrichiront ainsi d'une richesse intérieure et véritable. Vous voulez apprendre pour comprendre et retenir, au rebours de ces fils de riches qui n'étudient que pour passer des examens et qui, l'épreuve finie, ont hâte de débarrasser leurs cerveaux de leur science, comme d'un meuble encombrant. Votre désir est plus noble et plus désintéressé. Et comme vous vous proposez de travailler à votre propre développement, vous rechercherez ce qui' est vraiment utile et ce qui est vraiment beau.
+
+Les connaissances utiles à la vie ne sont pas seulement celles des métiers et des arts. S'il est nécessaire que chacun sache son métier, il est utile à chacun d'interroger la nature qui nous a formés et la société dans laquelle nous vivons. Quel que soit notre état parmi nos semblables, nous sommes avant tout des hommes et nous avons grand intérêt à connaître les conditions nécessaires à la vie humaine. Nous dépendons de la terre et de la société, et c'est en recherchant les causes de cette dépendance que nous pourrons imaginer les moyens de la rendre plus facile et plus douce. C'est parce que les découvertes des grandes lois physiques qui régissent les mondes ont été lentes, tardives, longtemps renfermées dans un petit nombre d'intelligences, qu'une morale barbare, fondée sur une fausse interprétation des phénomènes de la nature, a pu s'imposer à la masse des hommes et les soumettre à des pratiques imbéciles et cruelles.
+
+Croyez-vous, par exemple, citoyens,
+
+Histoire contemporaine : La loi est morte, mais le juge est vivant ; [p. 146] Vol domestique ;
+
+Les juges intègres;
+
+Pensées de Riquet ;
+
+Discours pour la liberté, prononcé par M. Anatole France, membre de l'Académie française, Président de la Section du quartier de la Porte-Dauphine (seizième arrondissement), à l'assemblée générale extraordinaire, du 20 avril 1902, de la
+
+Ligue française pour la défense
+
+des Droits de l'Homme et du Citoyen ;
+
+Citoyens,
+
+Il y a un petit conte de nourrice qu'on retrouve chez tous les peuples. C'est celui du lutteur merveilleux. Dans une version lorraine, je crois, de ce conte, le lutteur, lorsqu'il est vaincu sous sa forme naturelle, se métamorphose en dragon ; puis, terrassé sous cette nouvelle forme, il se change en canard. (Rires) Je me suis rappelé le lutteur merveilleux en lisant les programmes affichés sur les murs par les nationalistes. (Rires et applaudissements) Nous les avions vus, dans les rues et les boulevards, ces nationalistes, vomir des flammes par les yeux, la gueule et les narines. Dragons épouvantables, ils déployaient leurs ailes et leurs griffes horribles. Pourtant ils furent vaincus, et voici qu'ils renaissent, pour une autre lutte, avec des plumes lisses, un air de familiarité, une voix domestique et paisible. (Rires prolongés) Quelle merveilleuse transformation !
+
+Sous leur première figure, il vous en souvient, citoyens, c'étaient des Hippogriffes et des Tarasques ; c'étaient des géants, des ogres affamés
+
+résolution votée à la même assemblée générale ;
+
+Du même, second tirage, deuxième édition, bon à tirer du mardi i3, fini d'imprimer du jeudi i5 mai 1902; un franc [p. 147] Seizième cahier de la troisième série, un cahier jaune de 72 pages, bon à tirer du samedi 24 mai 1902 ;
+
+un franc Les élections ;
+
+Emprunt des cahiers ;
+
+Dix-septième cahier de la troisième série, un cahier jaune de 72 pages, bon à tirer du mardi 3 juin 1902 ;
+
+un franc Cahier de courriers :
+
+Félicien Challaye, — impressions sur la vie japonaise : — envoi du 11 mai 1902;
+
+Mon cher Péguy
+
+Je t'envoie l'article sur le Japon. Je l'intitule Impressions sur la vie japonaise. J'entends dire par là que certaines remarques sont des impressions personnelles plutôt que des vérités objectivement certaines. C'est un point de vue sur le Japon : beaucoup de ceux qui connaissent le Japon le voient ainsi ; mais non pas tous ; — par exemple sur le sens de la vie religieuse au Japon les opinions et les impressions sont très diverses.
+
+Félicien Challaye
+
+Trois mois de voyage au Japon : c'est comme si on avait vécu, pendant cent jours trop rapides, une succession cohérente de rêves étranges et charmants. Un pays d'Utopie, où, dans une société très différente de celle que nous, socialistes, voulons créer, beaucoup des souhaits intimes de nos cœurs se trouvent pourtant réalisés : voilà l'impression générale que m'a laissée le Japon. Quand on a été là-bas, on garde toute la vie quelque regret de n'y plus être. Chez [p. 148] certains la nostalgie est telle qu'ils se décident à changer leur existence, pour y retourner. Je ne crois pas qu'on puisse échapper à cette séduction, quand on a vu le Japon comme il faut le voir.
+
+Il faut voir le Japon dans un esprit japonais, dans un esprit de simplicité. L'esprit bourgeois, l'esprit de vanité mondaine, le besoin du luxe ou même du confort, font un obstacle infranchissable à l'intelligence des choses et des âmes japonaises. La plupart des voyageurs assez riches pour aller au Japon ne sont pas dignes de le comprendre : leur vie européenne a mis en eux trop de besoins et de préjugés qui limitent leur action et resserrent leur pensée. Ils ne peuvent vivre que dans les hôtels anglais des grandes villes ; ils n'osent se hasarder dans les quartiers indigènes; ils voient ce que leur interprète veut bien leur montrer. Ce qu'ils découvrent et ce qu'ils décrivent c'est un Japon truqué, faux, menteur, — corrompu pour eux ou par eux.
+
+Il faut adopter une autre méthode de vie pour acquérir une intelligence un peu délicate du Japon vrai. On apprend assez de japonais pour pouvoir voyager sans guide dans l'intérieur du pays; on descend partout dans les auberges indigènes ; on vit exactement la vie quotidienne de tous les Japonais.
+
+Le premier caractère de la vie japonaise,
+
+Edmond Bernus, — la Russie vue de la Vistule, — histoire de 189,5 ;
+
+Nos abonnés savent comme il est difficile d'obtenir des renseignements exacts de tout ce qui intéresse la barbarie moscovite. Il va de soi que les deux courriers que l'on va lire nous ont été envoyés par deux hommes sérieux. J'ajoute que les deux auteurs sont Français.
+
+Mon cher Péguy Vous m'avez demandé de raconter les quelques jours que j'ai passés en Russie. Je n'ai pas ici les notes que j'ai écrites [p. 149] immédiatement après mon voyage. Mais les faits sont restés gravés dans ma mémoire. Voici donc mon récit :
+
+En 1895, j'étais étudiant à l'Université de Berlin.
+
+Je me décidai à profiter des congés de Pâques pour visiter la Pologne prussienne. La question polonaise, que les incidents récents de Wreschen viennent seulement de rappeler aux Français, était alors spécialement intéressante et soulevait de vives polémiques en Allemagne. Gaprivi avait inauguré une politique de conciliation vis-à-vis des éléments slaves de l'empire, et les Polonais avaient remporté un grand succès aux dernières élections : ils étaient dix-neuf députés; même la Warmie avait nommé un représentant polonais, et l'on disait que le mouvement gagnait la Silésie. Les nationalistes prussiens hurlaient, disant sans rire que la race allemande des provinces de l'Est était en train de se dénationaliser. J'avais lu une brochure anonyme, intitulée Caveant consules, qui prêchait la croisade contre le polonisme. J'avais entendu Treitschke dire textuellement en plein cours, à propos de la Posnanie: « Les Allemands s'enthousiasment de temps en temps pour ce qu'il y a de plus vulgaire ; actuellement il y en a même qui s'enthousiasment pour un Gaprivi. » Seuls, les Preussische Jahrbûcher de Delbrùck cherchaient à prouver que la politique de persécution ne pouvait donner que de tristes résultats.
+
+Le moment me semblait donc bien choisi pour visiter ces fameuses « marches orientales », où deux races luttaient, l'une au nom de la liberté nationale et des souvenirs historiques, l'autre au nom de ce qu'elle appelait « l'intérêt de la civilisation supérieure ».
+
+La première ville que je visitai
+
+Jean Deck, — courrier de Finlande; — en particulier sur les troubles des 17 et 18 avril 1902;
+
+Les journaux français ont tous parlé, dans les derniers jours d'avril, de troubles qui ont eu lieu en Finlande, en particulier à Helsingfors les 17 et 18 avril. Ces démonstrations constituent le dernier chapitre — le dernier [p. 150] jusqu'à ce jour — de la lutte soutenue par la Finlande contre le despotisme russe. J'avais pensé d'abord les décrire à leur place, c'est-à-dire dans l'exposé de la question finlandaise que je prépare pour les Cahiers et qui verra bientôt le jour. Si je les en détache, c'est à cause de leur actualité, et pour les pouvoir décrire plus en détail.
+
+J'ai encore une autre raison plus sérieuse. Toutes les dépêches publiées en France, à une ou deux exceptions près — je citerai entre autres l'article du Français du 28 avril, celui de l'Européen du 27 avril et le mien dans le Mouvement socialiste du 26 avril — trahissent une source commune : le récit fait parle journal du gouverneur-général de Finlande. En outre, quelques articles, parus surtout en province, traitent de la question finlandaise en général, à l'occasion des troubles actuels : et on sent qu'eux aussi sont inspirés par le gouvernement russe, qui cherche sans doute à profiter du regain d'attention provoqué par ces manifestations pour tromper l'opinion en France. Il faut essayer de s'y opposer.
+
+J'ai été témoin oculaire d'une partie des événements; je me suis informé pour le reste auprès de personnes sûres. Voici ce qui s'est passé.
+
+Les « troubles » — plus exactement les démonstrations — ont été provoquées par l'application de la loi militaire décrétée en juillet 1901 par le tsar, en violation de la constitution finlandaise. Cette loi supprimait les troupes finlandaises à l'exception du régiment de dragons — supprimé depuis — et du bataillon de la garde. Les recrues finlandaises n'ont donc plus que de faibles chances de servir dans l'unique corps subsistant ; la plupart doivent s'attendre à être versées dans des troupes russes. Pour prévenir les résistances et essayer de faire passer la réforme en douceur, le tsar avait décidé que pendant trois ans on n'enrégimenterait que ce qu'il fallait d'hommes pour compléter le bataillon restant — pour 1901, 280 hommes, sur un total de 20.000 à 26.000 conscrits — : Le Sénat et les gouverneurs avaient agi de leur côté pour briser ou rendre inutiles les oppositions. Les communes refusant d'élire des [p. 151] MONOGRAPHIES
+
+délégués aux commissions de recrutement, les gouverneurs leur imposaient des amendes — 3o.ooo francs pour Helsingfors, 1.000 à 2.000 francs pour des communes rurales — et le Sénat décidait que la présence des délégués communaux ne serait pas nécessaire pour rendre valables les opérations du recrutement.
+
+C'est dans ces conditions que s'ouvrit la période des appels. La Finlande est divisée
+
+Bernard- Lazare, — une lettre adressée à monsieur Th. Delcassé, ministre des affaires étrangères, monsieur le ministre, datée de Budapest, le 23 mai 1902 ;
+
+Notre collaborateur nous préparait :
+
+L'Oppression des Juifs dans l'Europe orientale. —
+
+Les Juifs en Galicie ; Les Juifs en Russie ;
+
+Pour vérifier et pour compléter sa documentation, il entreprit un voyage dans l'Europe orientale ; ce voyage donna lieu en Roumanie à des manifestations antisémitiques; Bernard-Lazare dut écrire à M. Delcassé, ministre des affaires étrangères, une lettre dont nous avons emprunté le texte à V Aurore du mercredi 28 mai ;
+
+Couverture ; Courriers des Cahiers ;
+
+Dix-huitième cahier de la troisième série, un cahier jaune de 72 pages, bon à tirer du mardi 10 juin 1902;
+
+un franc Personnalités. — Monographies :
+
+M. Urbain Gohier, dossier; M. Urbain Gohier quitte l'Aurore; Consultation électorale, article de M. Vaughan dans V Aurore du vendredi 11 avril 1902 ; dans V Aurore du dimanche i3 avril, du même un article, intitulé le départ d'Urbain Gohier, où inclus une lettre d'Urbain Gohier, datée de Paris, 11 avril igo2, adressée mon cher Vaughan, [p. 152] portant départ et démission ; ensuite inclus la démission de M. B. Guinaudeau, datée de Paris, le 12 avril 1902, adressée mon cher Vaughan ; dans la Raison datée du dimanche i3 avril M. Gohier avait publié un long article d'intérêt général, intitulé Bilan; une note, Gohier et V « Aurore », dans la Raison datée du dimanche 20 avril, sous la rubrique les actes ; une réponse de M. Gohier ; dans la Raison datée du dimanche 25 mai, M. Gohier a publié un article intitulé larmes d'assassins ; post-scriptum de cet article ;
+
+Ligue française pour la défense des Droits de l'Homme et du Citoyen, rue Jacob, 1, Paris, sixième arrondissement, manifeste ; le comité central; commentaires;
+
+Élection Beauregard, dossier préparé par M. Emile Terquem : Paul Beauregard, à ses électeurs, mes chers concitoyens, signé Paul Beauregard, député sortant, texte emprunté à VUnion du seizième arrondissement, journal politique et littéraire, cinquième année, numéro 27, du dimanche 20 avril 1902; une lettre ouverte à M. Paul Beauregard, de M. Emile Terquem, étudiant inscrit à la Faculté de droit de l'Université de Paris, adressée monsieur le Professeur, signée Emile Terquem, ancien élève de VÉcole polytechnique ; une circulaire linancière de la France économique et financière, organe des intérêts locaux, régionaux et nationaux, 4?> rue Taitbout, neuvième, Paris, le premier mai 1902, intéressant le cas Beauregard ; commentaires ;
+
+Elections dans l'Yonne, dossier préparé par M. Fradet, ancien élève à l'École normale d'instituteurs d'Auxerre ; une affiche nationaliste, et réactionnaire, sur M. Cornet; une affiche républicaine, radicale, et socialiste, sur M. Fillot; une chanson, la veste à Fillot ; commentaires ;
+
+Du Mouvement Socialiste; une lettre de M. André Morizet, datée du Mouvement Socialiste, revue hebdomadaire internationale, 10, rue Monsieur-le-Prince, Paris sixième, rédaction, Paris, le 3o avril 1902, adressée mon cher et intègre Péguy, signée ton bien cordial, André Morizet ;
+
+Au Mouvement Socialiste ; citation de M. André Morizet;
+
+[p. 153] COURRIER DE BELGIQUE
+
+numéro ?3, du samedi 4 janvier 1902 ; numéro 70, du samedi 18 janvier 1902, au Comité Général; numéro 78, du samedi 8 février 1902 ; numéro 80, du samedi 22 février 1902; numéro 81, du samedi premier mars 1902, la scission de Roubaix ; numéro 85, du samedi 29 mars 1902 ; numéro 87, du samedi 12 avril 1902, où inclus une affiche type du Parti Socialiste de France, Unité Socialiste Révolutionnaire, élections législatives du...; numéro 90, du samedi 3 mai 1902 ; commentaires ; une lettre du même, parvenue le 3i mai, même en-tête que la première, intitulée fiche rectificative à joindre au dossier du Mouvement Socialiste (lettre de l'inculpé Morizet); commentaires;
+
+René Salomé, — courrier de Belgique ; — grève dite générale d'avril dernier ; choses vues, documents ; daté jeudi 10 avril, vendredi 11, samedi 12, dimanche i3, où inclus le fameux article 47> constitution revisée de la Belgique, lundi 14, mardi i5, du mercredi 16 au vendredi 18 ; un envoi du 3 juin ; commentaires.
+
+Avertissement. — Pour avoir une vue d'ensemble des mouvements populaires et de la grève dite générale qui troublèrent le pays belge en avril dernier, lire dans le Mouvement Socialiste l'article de M. Emile Vandervelde (numéro du 3 mai). C'est nécessairement une version officielle des événements, — la version officielle du Parti ouvrier belge. Mais c'est un travail complet et bien composé, qu'il faut connaître pour mettre en place les quelques documents et quelques témoignages qui viennent ci-après, ainsi que tous les documents et tous les témoignages qui pourront être produits ultérieurement dans les Cahiers ou ailleurs.
+
+Jeudi 10 avril. — J'entends à la Monnaie le Crépuscule des Dieux. Après le premier acte, souper aux Mille Colonnes. Puis je rentre dans le théâtre et m'arrête à causer devant le contrôle avec un wagnérien. Au moment où nous allons monter, des cris éclatent sur la place. Le wagnérien regagne son perchoir et je me risque dehors.
+
+[p. 154] Une soixantaine de manifestants sont groupés devant la Grande Poste, sifflant et braillant. Je distingue dans le nombre beaucoup de gamins. Cinq ou six agents, les cochers des vigilantes (i) qui stationnent devant le théâtre, un petit nombre de curieux massés devant les tavernes, regardent les manifestants.
+
+Les braillards s'engagent dans la rue des Fripiers. J'entends tirer des coups de feu; j'en compte neuf. Puis les cris s'éloignent. M'étant approché de la Grande Poste, j'aperçois un rassemblement de curieux devant la vitrine du magasin de cigares dont l'éclairage flamboie tout à côté des Mille Colonnes. Un passant me dit :
+
+— Ils ont démoli la vitrine à coups de revolver pour forcer le patron à fermer boutique.
+
+Je vais constater les dégâts : la vitrine est trouée de cinq trous ; les glaces des Mille Colonnes ont également reçu deux balles.
+
+L'afïblement règne parmi les badauds, et les esprits battent la campagne.
+
+— Les balles sifflaient dans toutes les directions, dit un vieux monsieur ; on a tiré au moins vingt coups de feu.
+
+— Beaucoup plus, corrigent d'autres badauds.
+
+Dans la même soirée du 10 avril, le fait suivant se produisit aux galeries Saint-Hubert.
+
+Ce n'est pas moi qui parle, c'est un honorable israélite, voyageur de commerce.
+
+— Je passais aux Galeries, vers dix heures du soir, allant de la rue d'Aremberg à la rue de la Madeleine quand je vis s'approcher
+
+Éditions d'art Edouard Pelletan, 120, boulevard Saint- Germain, Paris ;
+
+Couverture ; Reliures des Cahiers ;
+
+(1) Fiacres bruxellois.
+
+### POUR L ARMENIE
+
+[p. 155] Dix-neuvième cahier de la troisième série, un cahier jaune de 16S pages, bon à tirer du mardi 24, fini d'imprimer du jeudi 26 juin 1902; trois francs:
+
+Pierre Quillard. — Pour l'Arménie, mémoire et dossier :
+
+Introduction :
+
+Le traité de San Stefano, conclu le 3 mars 1878, contenait la clause suivante :
+
+Article xvi. — Comme l'évacuation par les troupes russes du territoire qu'elles occupent en Arménie et qui doit être restitué à la Turquie pourrait donner lien à des conflits et à des complications préjudiciables au maintien des bonnes relations entre les deux pays, la Sublime Porte s'engage à mettre à exécution, sans retard, les améliorations et les réformes que nécessitent les besoins locaux des provinces habitées par des Arméniens et d garantir leur sécurité contre les Kurdes et les Circassiens.
+
+Pendant le Congrès de Berlin, le patriarche Xersès Varjabédian lit remettre secrètement aux représentants des Puissances un long mémoire où il exposait le sort lamentable de ses compatriotes : nulle égalité réelle devant la loi; nulle liberté réelle de conscience; nulle sécurité pour les personnes et pour les biens. Il demandait donc en leur nom non point rétablissement d'un État indépendant sous certaines conditions de vassalité, comme la principauté bulgare, « mais une organisation chrétienne autonome entourée des mêmes garanties que celles du Liban ».
+
+Dans le traité, non plus russo-turc, mais européen, qui fut signé à Berlin, le i3 juillet 1878, la clause de San Stefano fut remplacée par un texte qui liait plus étroitement les Puissances signataires et assurait certaines garanties contre le mauvais vouloir de la Porte :
+
+Article lxi. — La Sublime Porte s'engage à mettre à exécution sans autre délai les améliorations et les réformes [p. 156] nécessitées par les besoins locaux dans les provinces habitées par les Arméniens et à garantir leur sécurité contre les Circassiens et les Kurdes. Elle fera périodiquement connaître les mesures prises à cet effet aux Puissances qui veilleront à leur application.
+
+Ainsi pour le peuple arménien dont l'histoire tout entière est faite de persécutions et de massacres, qui s'est trouvé sur la route des grandes invasions asiatiques et a subi les conquêtes successives sans perdre sa langue, sa religion et ses traditions nationales, il semblait qu'une vie nouvelle allait commencer et que toutes les aptitudes de la race pourraient dès lors se développer librement. De grandes espérances s'éveillèrent : dans les écoles de Constantinople et d'Asie toute une génération se forma qui rêvait d'un sort meilleur, tandis qu'en Allemagne, en France, en Angleterre, comme au temps des hétairies grecques, des étudiants et des commerçants s'initiaient à la culture occidentale.
+
+Le rêve dura peu. En guise de réformes, le sultan Abdul-Hamid II prépara et exécuta de 1893 à 1896 les plus épouvantables massacres qu'ait enregistrés l'histoire des souverains illustres : en temps de paix, avec la complicité des Puissances signataires du traité de Berlin, il fit pendre, écarteler, brûler vifs trois cent mille Arméniens.
+
+Bien qu'il ait négligé de notifier aux Puissances ces mesures de définitif apaisement, les tueries furent connues en Europe et dénoncées, mais vainement, aux ministres des divers Etats. Il dut renoncer cependant, par pudeur provisoire, aux égorgements en masse à partir du mois de novembre 1896, et depuis cette date le système de l'extermination sournoise s'est substitué à celui de l'extermination violente, qui est repris depuis quelque temps seulement.
+
+On voudrait exposer ici l'état présent des Arméniens. En l'absence de Livres Jaunes, les documents utilisés n'ont pas un caractère d'authenticité diplomatique. Toutefois, de l'aveu même du ministre des affaires étrangères français, qui n'a rectifié ou nié aucun des faits apportés à la tribune [p. 157] par M. Gustave Rouanet, ces documents, qui ont été publiés dans Pro Armenia depuis le mois de novembre 1901, sont exacts. Ils sont de deux ordres :
+
+a) Documents de caractère officiel (rapport des vicaires patriarcaux Papghen, de Bitlis, et X., de R. — Communications émanant d'un très haut notable arménien). Toutes ces pièces sont connues des chancelleries européennes, auxquelles elles ont été transmises.
+
+b) Documents de caractère privé (correspondances émanant de simples particuliers ou de représentants des comités révolutionnaires). Toutes ces correspondances sont confirmées par les documents officiels énumérés ci-dessus : la véracité de leur témoignage est donc présumable pour les faits qui sont connus par elles seules et on leur doit accorder la plus sérieuse créance.
+
+Je montrerai d'abord quelle est la situation présente des Arméniens ; j'établirai que cette situation s'aggrave de jour en jour et que la suppression de ce peuple est poursuivie selon un plan méthodique, méthodiquement exécuté.
+
+Je tâcherai ensuite de détruire certaines légendes et préjugés courants, parfois contradictoires, par exemple que les Arméniens ne forment la majorité en aucune partie de l'empire ottoman; qu'ils sont tous des usuriers et manieurs d'argent; qu'ils sont, par une irrémédiable couardise, incapables de se défendre : que leurs mouvements révolutionnaires sont soudoyés par la Russie ou par l'Angleterre : sur le dernier point j'ai reçu des révolutionnaires tant droschakistes que hentchakistes les explications les plus probantes, confirmées d'ailleurs par certains documents recueillis dans les Bine Books.
+
+J'indiquerai ensuite par quels moyens il serait encore possible de sauver la race arménienne d'une disparition totale.
+
+Interdiction de circuler; perception des impôts; police et prisons ; installation d'émigrés sur les terres [p. 158] arméniennes; évictions brutales, assassinats et brigandages, complicité des beys kurdes et des autorités ottomanes : massacres proprement dits : Zeïtoun et Sassoun ;
+
+Arguments opposés aux défenseurs des Arméniens : a) les Arméniens ne méritent aucun intérêt, c'est un peuple de changeurs et d'intermédiaires indélicats; b) nulle part en Turquie les Arméniens ne forment la majorité ; c) le mouvement arménien est dirigé par les Anglais, — ou par les Russes ; d) au reste les Arméniens se laissent égorger comme des moutons et sont incapables d'énergie ; e) enfin une intervention en leur faveur est impossible et amènerait la guerre européenne ; réfutation de ces arguments ; où inclus expédition de Khannazor, coup de main d'Antranik, pendaison d'Andrinople ;
+
+Documents annexes :
+
+Mémorandum du il mai i8g5 ; réduction éventuelle du nombre des vilayets ; nomination des valis, garanties; amnistie ; rentrée des émigrés ; règlement des procès ; état des prisons; haut commissaire de surveillance pour l'application des peines ; commission permanente de contrôle ; réparations à accorder aux Arméniens, victimes des événements du Sassoun, de Talori, etc. ; conversions religieuses ; maintien des privilèges des Arméniens; situation des Arméniens dans les autres vilayets de la Turquie dAsie;
+
+Projet de réformes administratives à introduire dans les provinces arméniennes, vilayets actuels d'Erzeroum, Bitlis, Van, Sivas, Mamouret-ul-Aziz, Diarbékir ; valis ; mutessarifs ; kaïmakams ; cercles communaux (nahiés) ; police ; gendarmerie ; prisons ; comité d'enquête préliminaire ; contrôle des Kurdes; cavalerie hamidié; question des titres de propriété ; la perception des dîmes ; justice ; deux dépêches : Sir Philipp Currie au comte de Kimberley, Constantinople, g mai i8g5, du Blue Book, numéro i, février 1896, numéro 42 ; le comte de Montebello à M. [p. 159] Hanotaux, Saint-Pétersbourg-, le 10 mai 1896, Livre Jaune, 1897, numéro 55 ;
+
+Projet minimum de réformes pour l'Arménie turque, sur la base du mémorandum du 11 mai 1895, élaboré par le parti droschakiste, remis le i3 septembre 1901 par M. Pierre Quillard à M. Delcassé, ministre des affaires étrangères de la République française ;
+
+Manifestation de Bab-Ali, le 3o septembre i8g5 ; lettre circulaire du comité hentchakiste aux ambassadeurs européens, datée de Constantinople, le 16/28 septembre 1895, adressée Excellence, signée Comité organisateur (sceau de la Société Hentchakiste), Blue Book, pièce annexe numéro 1 au numéro 5o ; pétition du comité hentchakiste, datée de Constantinople, le 3o septembre i8g5, Blue Book, pièce annexe numéro 2 au numéro 5o ; note des ambassades, Blue Book, pièce annexe numéro 3 au numéro 5o ;
+
+Affaire de la banque ottomane, mercredi 14/26 août 1896; récit d'un témoin, signé Manaskitch; lettre circulaire du comité droschakiste aux ambassadeurs européens, datée Constantinople, le août 1896, adressée Excellences, signée le peuple arménien ; manifeste du comité droschakiste (le Comité Central de Constantinople de la Fédération des Révolutionnaires Arméniens dite « Dachnaktzoutioun »), Blue Book, Turkey, numéro 1, 1897, pièce annexe numéro 1 (lettre circulaire) et pièce annexe numéro 2 (manifeste) au numéro 20 ; déclaration des droschakistes enfermés dans la Banque, le comité révolutionnaire arménien au chargé d'affaires français, (les représentants du Comité Central de Constantinople de la Fédération Révolutionnaire Arménienne dite « Dachnaktzoutioun »), cinq signatures arméniennes, Blue Book, Turkey, numéro 1, 1897, pièce annexe numéro 3 au numéro 25 ; manifeste de Tigrane Yergate, copie conforme à l'original du manifeste de Tigrane Yergate, transmis à monsieur Paul Cambon, ambassadeur de France, et à tous les ambassadeurs accrédités auprès du gouvernement ottoman à Constantinople, au lendemain des massacres survenus dans la capitale les 26 et 27 août 1896, signé la nation arménienne, daté d&Constantinople, j septembre 1896 ; note collective des Ambassades, présentée le 27 août par le [p. 160] premier drogman de l'ambassade d'Autriche au nom des représentants des Grandes Puissances, Blue Book, Turkey, numéro i, 1897, pièce annexe numéro 1 au numéro 26 ; deuxième note collective des Ambassades, le 3i août 1896, Blue Book, Turkey, numéro 1, 1897, pièce annexe au numéro 28 ;
+
+Annonces du Pro Armenia; comité de rédaction; rédacteur en chef Pierre Quillard; secrétaire de la rédaction Jean Longuet; paraît le 10 et le 25 de chaque mois; administration, 10, rue Monsieur-le-Prince ; rédaction, 10, rue Nollet; sommaire du numéro du 10 juin 1902; une circulaire du Pro Armenia, datée de Paris, le i5 juin 1902, organisation d'un congrès philarmène à Bruxelles pour la seconde ou la troisième semaine de juillet ; formule d'adhésion au congrès; citations du Pro Armenia, numéro 1, première année, 25 novembre 1900; numéro 2, première année, 10 décembre 1900; numéro 3, première année, 25 décembre 1900; la presse des opprimés, liste des principaux journaux arméniens, jeunes-turcs, macédoniens, arabes, albanais, kurde; bibliographie sommaire des principaux ouvrages concernant la question arménienne ;
+
+Vingtième cahier de la troisième série, un cahier jaune de i56 pages, bon à tirer du mardi 22 juillet 1902 ;
+
+deux francs
+
+Les Universités populaires 1900-1901. — II.
+
+Départements :
+
+Charles Guieysse, annonce, préface;
+
+Ce cahier, notices d'U. P. départementales pour 1900-1901, le dixième cahier de la troisième série, notices d'U. P. parisiennes pour 1900-1901, le Bulletin numéro 2 de la Société des U. P. — qu'il suffit de demander au secrétariat de la Société, 28, rue Serpente, Paris sixième, — forment un ensemble de documents nécessaires sur la période de naissance (1899- 1901) des Universités Populaires.
+
+### LES UNIVERSITES POPULAIRES I9OO-I90I
+
+[p. 161] Je ne crois pas qu'il y ait lieu de publier les années prochaines de nouvelles notices, d'enregistrer par exemple l'état où en sont arrivées les U. P. en 1901-1902. Nous savons d'où sont parties les U. P., quelles ont été leurs tendances à l'origine. Attendons quelques années avant d'entreprendre aucune publication d'ensemble sur elles.
+
+Charles Guieysse
+
+Les tendances que l'on trouve à l'origine des U. P. sont diverses ; j'en vois au moins deux tout à fait opposées.
+
+La première — qui n'apparaît guère à Paris — dérive de cette idée que ce qui est désirable avant tout, c'est la paix et l'union entre tous les individus, l'amour entre tous les hommes. La seconde dérive de cette tout autre idée que ce qu'il faut poursuivre avant tout, c'est le développement intellectuel des ouvriers, de manière qu'ils puissent convenablement lutter contre les institutions et obtenir justice par leurs propres efforts.
+
+Ces deux tendances, nous ne les trouvons guère à l'état de pureté caractéristique dans telles ou telles U. P. Elles sont plus ou moins combinées, elles coexistent avec plus ou moins de force. Mais elles ne peuvent se développer simultanément, et précisément ce que nous aurons à faire dans quelques années, ce sera de rechercher laquelle de ces deux tendances se sera développée plus que l'autre, laquelle aura détruit l'autre.
+
+Je crains d'ailleurs beaucoup que ce soit la première qui l'emporte sur la seconde, je le crains parce qu'alors les U. P., dont nous avons tant attendu, nous les verrons mourir les unes après les autres; dans beaucoup d'U. P. de province l'on se plaint que les ouvriers ne viennent point, ou ne viennent plus beaucoup ; ils fuiront définitivement les U. P., si l'on y parle paix, union, amour, au lieu d'y parler émancipation et justice.
+
+J'ai bien peur que la plupart des fondateurs d'U. P. n'aient commis une grave erreur, qu'ils n'aient confondu la lutte et la haine, la force et la brutalité, l'énergie et la violence. Et parce que le mouvement ouvrier se manifeste [p. 162] Charles Guiejysse
+
+parfois avec des cris de haine et par des actes brutaux, parce que l'énergie ouvrière parfois est violente, ils se laissent aller à détruire l'énergie, à condamner la force, à blâmer la lutte, comme si en France il y avait trop d'individualités fortes, comme si la Déclaration des Droits et la République n'étaient pas sorties de mouvements révolutionnaires, comme s'il fallait se réjouir de l'apaisement qui a tué l'affaire Dreyfus, comme si l'objet de toute éducation n'était pas surtout de développer les énergies individuelles!
+
+Dans plusieurs U. P., l'on insiste continuellement sur la nécessité de ne point faire de politique. Cette insistance effraie un peu ; elle semble dénoter le désir de fonder un parti nouveau qui s'opposerait à tous les partis anciens, un parti qui se désintéresserait de toute action publique ; il est bien facile de faire rentrer toutes les questions dans la politique; alors ne point faire de politique, ne serait-ce point interdire certaines discussions qui empêcheraient de se fonder la paix sociale? Certes, personnellement, je crois que les ouvriers ont mieux à faire que de se passionner pour les luttes parlementaires et même municipales; la fondation d'un syndicat ou d'une coopérative me paraît bien plus importante que la conquête d'un siège électoral, pour plusieurs raisons dont l'une est que cela exige une bien plus grande somme d'énergie; mais dans une U. P. d'où l'on bannit avec rigueur toute discussion politique, ne s'opposera-t-on pas à la formation de syndicats et de coopératives, organisations de lutte contre le patronat industriel et la bourgeoisie commerçante ? Ne dira-t-on pas que l'U. P., étant un milieu de paix, d'union et d'amour, suffît pour le bonheur des ouvriers ?
+
+Il ne me paraît pas que les U. P. doivent constituer des milieux factices où les individus viennent pour s'isoler du reste du monde; il me semble qu'elles doivent être des milieux où l'on vient apprendre à être fort pour agir.
+
+La neutralité, voilà je crois la cause principale de la faiblesse de l'auditoire ouvrier dans bon nombre d'U. P. départementales. Mais il est une autre cause : il ne faut pas seulement rendre responsables les bourgeois de [p. 163] l'éloignement des ouvriers, mais aussi les universitaires, les conférenciers de toute sorte.
+
+Dans un très grand nombre d'U. P., la question de l'enseignement dans les D. P. n'a pas été considérée en effet comme une question à résoudre, mais comme une question résolue. L'on ne s'est pas demandé comment il convenait d'enseigner les ouvriers, l'on a seulement cherché les moyens de former un auditoire ouvrier pour entendre tels et tels conférenciers traitant tels et tels sujets de leur choix. Quoi d'étonnant que dans ces conditions les ouvriers délaissent l'U. P.? Ils ne méritent point de reproches; ce sont les conférenciers qui ne font pas ce qu'ils doivent.
+
+On n'enseigne pas des ouvriers qui finissent tard leur travail comme on enseigne des jeunes gens obligés de venir en classe ; on ne conférencie pas devant un auditoire d'ouvriers comme devant un auditoire de petits bourgeois constamment à la recherche de distractions et d'amusements bon marché. La première règle de la pédagogie est que pour donner un enseignement convenable il est nécessaire d'étudier et de connaître son public ; et cette règle n'est guère observée: dans les notices publiées ici, et qui en général ont été rédigées par des professeurs, on ne trouve guère de renseignements sur la vie ouvrière du lieu; les professeurs d'U. P. ne s'avisent point, souvent, d'étudier les conditions d'existence de ceux qu'ils appellent leurs camarades ouvriers. Et qu'ils n'objectent pas qu'ils n'en ont pas le loisir, que leur dévouement est déjà grand de préparer et de faire des conférences et des leçons; je ne pense pas qu'il faille parler beaucoup de dévouement à faire son travail, son devoir, ou son œuvre.
+
+Pour être bon conférencier, bon professeur d'U. P., il faut s'intéresser au développement de la classe ouvrière; et il n'y a qu'une manière de s'y intéresser, c'est d'étudier ses conditions d'existence.
+
+Dans tout ceci, je paraîtrai bien sévère, sans avoir grande qualité pour l'être. Mais le désir même que j'ai que les énergies se développent fait que je regrette profondément que des efforts se dépensent en tant d'endroits sans produire les résultats qu'on pouvait attendre; et je crois [p. 164] devoir donner l'impression que m'a laissée la lecture des
+
+notices d'U. P. départementales, impression renforcée par
+
+les conversations que j'ai eues dans plusieurs U. P. visitées.
+
+Par ce cahier l'on apercevra facilement que certaines U. P.
+
+font de bonne besogne : il faudrait que toutes lissent de
+
+même.
+
+Charles Guieysse
+
+Notices :
+
+Alais, 20 avril 1901, signée F. Dugas ; continué pendant l'hiver 1900-1901 l'œuvre commencée l'année précédente ;
+
+Angers, 3 septembre 1901, Mercier, fondée du mois de mai 1901 ;
+
+Angoulême, 7 avril 1901, Jules Delvaille, président du comité de l'U. P., professeur de philosophie au lycée, fondée et organisée dans le courant du mois de novembre 1900 ;
+
+Annecy, la Solidarité, 6 avril 1901, G. Martin;
+
+Bar-le-Duc, la Société populaire de Bar-le-Duc, constituée en janvier 1900, 3o avril 1901, L. L. L. ;
+
+Beauvais, le Cercle laïque d'éducation morale de Beauvais était dans sa troisième année d'existence ;
+
+Besançon, fondée aux débuts de l'année 1900, Georges Drouhard ;
+
+Bourg, Cercle Edgar Quinet, 17 avril 1901, cher monsieur, Martin, inspecteur d'académie;
+
+Bourges, l'Éducation mutuelle, avait été fondée l'été d'avant, 20 avril 1901, C. Siméon, secrétaire-trésorier;
+
+Brest, assemblée constitutive le premier décembre 1900, prit plus tard le nom de la Solidarité, René Litalien, secrétaire de l'U. P.
+
+Calais, en germe depuis novembre 1899, a pris forme au mois de février dernier, le président Ledoux, le secrétaire Gustave Brullé ;
+
+Clermont-Ferrand, 19 avril 1901, fondée en septembre dernier, a inauguré ses conférences le 19 novembre suivant, Demay ; [p. 165] Épernay, l'Emancipation intellectuelle, C. Lœwenguth, secrétaire général de l'U. P. d'Epernay (Marne) ;
+
+Firminy, 19 avril 1901, fondée au mois de novembre, L. Laporte, bibliothécaire ;
+
+Le Cateau, réunion en décembre dernier, cours ouverts le 10 janvier ;
+
+Le Mans, inaugurée le 3i octobre 1900 ;
+
+Lisieux, fondée le 20 novembre 1900;
+
+Lorient ;
+
+Lyon, Société de TU. P. L., créée en décembre 1899, sous le nom de Société lyonnaise d'instruction et d'éducation populaire, déclarée comme Société d'enseignement supérieur libre ; section de la Croix-Rousse ; section de la Guillotière ;
+
+Marseille, le Foyer du Peuple, fondée dans le courant du mois de février 1901, Emile Roubaud, secrétaire général du Foyer du Peuple ;
+
+Montauban, 24 avril 1901, fin juin 1900 extension, statuts adoptés par l'autorité administrative le 22 décembre 1900, alors intitulé la Solidarité, association laïque d'éducation populaire, pour la Solidarité de Montauban le secrétairegénéral ;
+
+Montpellier, la Société d'enseignement populaire, fondée en 1898, Bouniol ; du 4 août 1901 détails complémentaires sur le Mazet du peuple, Louis Planchon ;
+
+Reims, 3 mai 1901, séance d'inauguration le 7 juillet 1900, le secrétaire général E. Lesourd ;
+
+Rennes, Victor Basch ;
+
+Rochefort-sur-Mer, 11 avril 1901, les Veillées du Peuple, fondées à la date du premier janvier 190 1, séance d'ouverture le 8 février, L. Poitevin ;
+
+Rouen, la Coopération des Idées de Rouen, première conférence le 5 avril 1900, le secrétaire F. Millot ;
+
+Saintes, 16 avril 1901, constituée, ne fonctionnera pas avant un mois, A. du Bouays;
+
+Saint-Quentin, la Mutualité intellectuelle ;
+
+[p. 166] Tarbes, 9 septembre 1901, née vers la fin de 1900, E. Récéjac, professeur de philosophie au lycée ;
+
+Toulon, 3o avril 1901, vœu émis en septembre 1900, comité formé, première conférence quelques jours après, V Aurore, au début de 1901 l'Union, l'Émancipation sociale se forme au Mourillon, vu le président Henri Guinard, ancien conseiller municipal, ouvrier mécanicien ;
+
+Tours, comité d'initiative au mois de juin 1899, l'Union populaire ;
+
+Troyes, 26 août 1901, l'Éducation sociale, fondée depuis deux mois ; compte ouvrir son local au mois d'octobre, le vice-secrétaire Maurice Gerson ;
+
+Tulle, 8 avril 1901, les Veillées populaires, fondées en septembre dernier, Louis André, professeur au lycée, trésorier de l'U. P. à Tulle ;
+
+Valréas, avril 1901, Société d'éducation populaire mutuelle, Léo Cherfils secrétaire adjoint;
+
+Vannes, 12 mars 1901, monsieur et cher collègue, concours assurés dans le courant de Tannée 1900, intention annoncée le 29 juillet dernier, conférences commencées du i5 novembre 1900, Toureng, inspecteur d'académie ;
+
+Vitry-le-François, l'Union fraternelle, régulièrement orga-- nisée dans les premiers mois de l'année 1900, autorisée arrêté préfectoral portant la date du premier août même année ;
+
+Deux-Sèvres :
+
+Brioux-sur-Boutonne, Société d'instruction et d'éducation populaire, appel du i3 janvier dernier, Edouard Naudon;
+
+Ghef-Boutonne, Société d'instruction populaire , au mois de mai 1896 trois conférences, au mois de novembre 1899 idée de fonder une Université Populaire, non encore définitivement organisée, mais a donné sept conférences ;
+
+Chey, Coopération démocratique des idées et des bonnes volontés, seconde année d'existence, Edouard Soulier; statuts; la Mutualité scolaire de Chey la première année; l'Université poitevine la seconde année; fondé à Chey le i3 [p. 167] octobre 1899, le secrétaire C. Coynault, le président Edouard Soulier;
+
+Circulaire, Chey, Ç octobre 1900, monsieur, Edouard Soulier, préparatoire à la fondation d'une Université générale poitevine ; projet de statuts définitifs, dans l'arrondissement de Melle Université poitevine; statuts provisoires; cercle poitevin d'études et d'éducation sociales, dit Université poitevine, ses raisons d'être, son organisation el son programme, statuts votés dans les séances des premier, i5 et 22 novembre 1900 ;
+
+Melle, notice, cercle poitevin d'étude et d'éducation sociale, dit : Université poitevine, Edouard Soulier ;
+
+Commune de Lezay, enseignement des adultes, conférences, école publique de garçons du bourg, les trois années scolaires de 1898 à 1901, l'instituteur P. Braud ;
+
+Annonces de librairie : Lucien Lévy-Bruhl, la Philosophie d'Auguste Comte; Ernest Renan, Lettres du séminaire; Hippolyte Taine, sa vie et sa correspondance; Gustave Canton, Napoléon antimilitariste;
+
+Dans le même cahier une rectification de notre collaborateur mademoiselle Louise Lévi, une lettre Paris, le ig juin igo2, citoyen Péguy ; une deuxième lettre Paris, premier juillet igo2 ;
+
+Vingt-et-unième cahier, cahier supplémentaire, de la troisième série, un cahier jaune de xn-f-242 pages, bon à tirer du samedi 16 août 1902; trois francs cinquante
+
+Jean Deck. — Pour la Finlande, mémoire et documents :
+
+Notes bibliographiques ; généralités ; le conflit finlandais ; [p. 168] Jean Deck
+
+Introduction : Conquête de la Finlande ;
+
+La Finlande est placée par sa situation géographique entre deux Etats dont l'un, la Suède, s'est de bonne heure répandu hors de la péninsule Scandinave vers le sud et vers l'est, et dont l'autre, la Russie, s'est cherché depuis le commencement des temps modernes une issue vers l'Europe, c'est-à-dire à l'ouest. Elle était presque fatalement destinée à devenir l'objet des convoitises de ces deux empires, à être le champ clos où se videraient leurs querelles, et finalement à rester la conquête du plus fort. C'est en effet le résumé de son histoire.
+
+Les circonstances historiques favorisèrent d'abord la Suède, qui, dès le douzième siècle, commença à s'emparer du pays, où s'étaient établies des tribus finnoises. La conquête, la colonisation suédoise et la conversion au christianisme marchèrent du même pas. Au seizième siècle le pays, qui constituait une province distincte, reçut le titre de Grand-Duché ( Storfurstendôme) . Au dix-septième siècle, le gouverneur général Per Brahe fondait l'Université d'Abo (1640), et déployait dans son administration une activité bienfaisante.
+
+En ce temps, du reste, les guerres avec la Russie avaient déjà commencé. La première
+
+La Finlande jusqu'en 1890 ;
+
+La Constitution de la Finlande avait été garantie par Alexandre I. Une nouvelle période s'ouvrait pour le pays. Le tsar recueillit bientôt les fruits de sa modération politique. La Finlande se trouva bien de sa situation autonome ; pendant la guerre contre Napoléon, des volontaires finlandais assurèrent la garde de Saint-Pétersbourg.
+
+Mais on put bientôt voir le principal défaut de la situation politique de la Finlande. Le fonctionnement de la constitution dépendait en somme de la volonté du tsar de tenir la promesse qu'il avait faite. Alexandre ne tint pas la sienne. Il avait remis l'administration suprême du [p. 169] pays à un Conseil de Régence. En 1816, il transforma ce conseil en un Sénat Impérial, par une ordonnance datée du 9/21 février, dont le préambule rappelait la garantie constitutionnelle de 1809.
+
+Mais la diète ne fut pas convoquée, même après que la chute définitive de Napoléon eut rendu la paix à l'Europe. Il me paraît incontestable qu'il faut en rendre responsable le mouvement de réaction général en Russie. Speranski était tombé en disgrâce, à la suite d'intrigues auxquelles prit part un Finlandais, Gustave Armfelt, ancien favori de Gustave III : faute grave et peut-être fatale. Armfelt, devenu ministre de Finlande, était conservateur, et ne paraît pas avoir beaucoup employé son crédit personnel en faveur d'une convocation de la diète. Le tsar semble
+
+La question finlandaise :
+
+De 1890 à 1898; les premières tentatives contre la constitution finlandaise ;
+
+Le régime sous lequel vivait la Finlande depuis 1809, et surtout depuis i863, avait eu d'heureux résultats, à la fois pour le pays et pour les souverains. Le loyalisme n'a peutêtre été nulle part plus sûr qu'en Finlande ; nulle part on n'a aussi vivement condamné les méthodes révolutionnaires et nihilistes : on peut même trouver que dans cette voie, les Finlandais ont été plus loin qu'il ne convenait. — On n'en est que plus étonné de voir les attaques dirigées contre la constitution et l'autonomie finlandaises.
+
+Celles-ci avaient de nombreux ennemis en Russie : la presse panslaviste, surtout les Moskovskja Vjedomosti, organe de KatkofT, la Novojé Vremja, et plus tard le Svjet ; les partisans de l'autocratie, poussés par une haine mystique contre tout régime constitutionnel, tels que Pobedonostseff, procureur du Saint-Synode et précepteur d'Alexandre III et de Nicolas II ; et aussi les bureaucrates, ministres et fonctionnaires de tout genre. Les mobiles qui les poussaient dans cette campagne étaient multiples. D'abord la tendance à la centralisation unitaire, commune aux grands [p. 170] Etats, mais plus forte en Russie, qui désignait la Finlande au même sort que la Pologne et que les provinces baltiques ; puis l'hostilité contre le régime constitutionnel, aggravée encore de la crainte que le bien-être matériel et social de la Finlande ne fût un exemple contagieux et un argument toujours prêt sous la plume des libéraux russes ; enfin, et surtout, dans l'avide bureaucratie russe, le désir d'exploiter un domaine encore neuf et à l'abri de la corruption.
+
+De son côté, la Finlande se défendit mal; ou plutôt ses défenseurs naturels la soutinrent mollement. Contre les polémiques de presse, les journaux finlandais ne pouvaient riposter parce qu'on leur imposait silence; et les personnages officiels se montrèrent au-dessous de leur tâche. Sous Alexandre II, la Finlande avait eu
+
+La question militaire ; le manifeste de février 1899 ; La promulgation du manifeste ; la grande adresse ; La diète de 1899 ;
+
+L'administration intérieure de 1898 à 1900; Les manifestes de 1900; l'administration en 1900 et 1901 ; la loi militaire de 1901 ;
+
+a). — La restriction de la liberté de la presse et de réunion ;
+
+b). — La russification des administrations finlandaises;
+
+c). — Réorganisation de la police;
+
+à). — La suppression des timbres-poste finlandais;
+
+La résistance à la loi militaire ; l'appel de 1902 ; Les derniers événements ; les questions prochaines ;
+
+a) la question scolaire ;
+
+b) la question douanière ;
+
+c) la réforme de la diète ;
+
+d) autres questions ;
+
+[p. 171] Conclusion ;
+
+Si quelque chose ressort nettement des derniers événements en Finlande, c'est la volonté bien arrêtée, chez le gouvernement russe, de poursuivre jusqu'au bout l'œuvre de destruction qu'il a entreprise. En 1899, devant une ferme résistance du sénat, il aurait peut-être reculé. Le gouvernement russe n'aime guère le scandale; et une démission en masse des sénateurs, ou la perspective d'avoir à les révoquer tous lui eût inspiré de la prudence. Mais le temps des hésitations est visiblement passé. L'empereur a montré à plusieurs reprises qu'il soutient personnellement la politique de ses ministres ; il n'est pas possible de se faire d'illusions à cet égard.
+
+En face de ces attaques imminentes, quelle est la défense possible de la Finlande? Je crois bien qu'elle est aléatoire. Il n'y a rien à attendre du sénat : son attitude pendant ce printemps l'a démontré avec la plus criante évidence. D'autre part, le sénat est et restera soutenu par un groupe assez nombreux et influent du parti vieux-finnois. Sans doute, on a vu durant le printemps dernier un changement dans l'orientation du parti jeune-finnois, décidé à se rapprocher du parti suédois pour une lutte commune sur le terrain constitutionnel. Mais il faut attendre quels seront les fruits de cette union, et même si elle sera durable. Et il reste toujours à envisager les formes possibles de lutte.
+
+Il y a une première solution, qui à vrai dire est l'absence même de solution : la fuite, c'est-à-dire l'émigration. J'ai réservé cette question pour maintenant, parce que l'émigration n'a été qu'un moyen de se soustraire aux dangers de la situation.
+
+Annonce de librairie : Henri-Charles Lea, Histoire de l'Inquisition au Moyen- Age ; traduction Salomon Reinach;
+
+Dans le même cahier, le Livre pour tous, Emile Boivin, secrétaire administrateur, 8, rue de la Sorbonne, [p. 172] Paris, cinquième arrondissement, une circulaire datée du jeudi 3 1 juillet 1Q02; un commentaire à cette circulaire ;
+
+Pour et contre les congrégations, dossier : un appel du Comité catholique pour la défense du droit, daté de Paris, 21 juillet, publié par les journaux du mardi 22, signé pour le comité L. Chaîne, J. Quincampoix, Paul Violiet, membre de l'Institut; une lettre de M. René Goblet, adressée monsieur le directeur de l'Éclair, dans l'Éclair du jeudi 24 juillet; une lettre de M. Goblet au Progrès de la Somme, adressée monsieur le rédacteur, dans le Temps du vendredi premier août; dans le même Temps, une lettre de M. Gabriel Monod, Paris, le 29 juillet, adressée à M. Violiet, mon cher ami, signée votre tout dévoué; de Bernard-Lazare une consultation, la loi et les congrégations, datée de Paris, 6 août 1902, adressée mon cher Péguy, signée bien votre; annexe : une lettre de M. Gabriel Monod à M. Yves Guyot, publiée dans le Siècle du samedi 2 août, adressée mon cher confrère; dans le Temps du jeudi 7 août une lettre de M. Michel Bréal à M. Violiet, datée de Paris, le 5 août 1902, adressée mon cher confrère; dans la Petite République du dimanche 3 août, un article de Jaurès, conclusion; commentaires; V Aurore du samedi 9 août reproduisait la conclusion de l'article publié par son collaborateur, Francis de Pressensé, dans VEuropéen de la semaine; une phrase de cet article; dans l'Aurore du jeudi 7 août, article de M. Ferdinand Buisson, le rôle de M. Combes, lettre ouverte à M. Gabriel Monod; la première phrase de cet article; Aurore du jeudi 14 août, lettre de M. Guieysse, député du [p. 173] Morbihan, citation; même lettre de M. Buisson, citation commentaires;
+
+De la troisième série, nous avons, à la date d'aujourd'hui, un nombre de collections complètes restreint ; depuis le premier janvier igo3 nous vendons ces troisièmes séries complètes un prix sensiblement égal au total des prix marqués, soit Vune trente-trois francs
+
+Aussitôt que ces collections complètes de la troisième série seront en voie d'épuisement, leur prix sera porté l'une à cent francs
+
+De la troisième série nous avons formé des collections incomplètes mais continues, complètes depuis le huitième cahier de la troisième série, inclus, comprenant par conséquent les huitième, neuvième, dixième, onzième, douzième, treizième, quatorzième, quinzième, seizième, dix-septième, dix-huitième, dix-neuvième, vingtième et vingt-et-unième cahiers de la troisième série, collections en nombre restreint, chacune de ces collections vingt-deux francs [p. 174] Premier cahier de la quatrième série, un cahier blanc de 80 pages, bon à tirer du mardi 7, fini d'imprimer du jeudi 9 octobre 1902 ;
+
+Anatole France. — L'affaire Grainquebille, —
+
+édition complète ;
+
+Avant que l'on commence à relire l'histoire de Crainquebille, Anatole France me pardonnera d'y épingler une citation, parce que cette citation jette une lumière sur les débats engagés pour et contre la liberté de l'enseignement :
+
+Le système scolaire serait calqué sur le système judiciaire : les magistrats de la raison diraient le vrai, dans les mêmes conditions et sous les mêmes garanties que les juges disent le juste.
+
+(Gustave Téry, dans la Petite République du mardi 23 septembre igo2)
+
+Je m'en voudrais de commenter ce texte.
+
+Charles Péguy
+
+De la majesté des lois;
+
+La majesté de la justice réside tout entière dans chaque sentence rendue par le juge au nom du peuple souverain. Jérôme Crainquebille, marchand ambulant, connut combien la loi est auguste, quand il fut traduit en police cor- [p. 175] CRAINQUEBILLE
+
+rectionnelle pour outrage à un agent de la force publique. Ayant pris place, dans la salle magnifique et sombre, sur le banc des accusés, il vit les juges, les greffiers, les avocats en robe, l'huissier portant la chaîne, les gendarmes et, derrière une cloison, les têtes nues des spectateurs silencieux. Et il se vit lui-même assis sur un siège élevé, comme si de paraître devant des magistrats l'accusé lui-même en recevait un funeste honneur. Au fond de la salle, entre les deux assesseurs, M. le président Bourriche siégeait. Les palmes d'officier d'académie étaient attachées sur sa poitrine. Un buste de la République et un Christ en croix surmontaient le prétoire, en sorte que toutes les lois divines et humaines étaient suspendues sur la tête de Crainquebille. Il en conçut une juste terreur. N'ayant point l'esprit philosophique, il ne se demanda pas ce que voulaient dire ce buste et ce crucifix et il ne chercha pas si Jésus et Marianne, au Palais, s'accordaient ensemble. C'était pourtant matière à réflexion, car enfin la doctrine pontificale et le droit canon sont opposés, sur bien des points, à la Constitution de la République et au Code civil. Les Décrétales n'ont point été abolies, qu'on sache. L'Eglise du Christ enseigne comme autrefois que seuls sont légitimes les pouvoirs auxquels elle a donné l'investiture. Or la République française prétend encore ne pas relever de la puissance pontificale. Crainquebille pouvait dire avec quelque raison :
+
+— Messieurs les juges, le Président Loubet n'étant pas oint, ce Christ, pendu sur vos têtes, vous récuse par l'organe des Conciles et des Papes. Ou il est ici pour vous rappeler les droits de l'Eglise, qui infirment les vôtres, ou sa présence n'a aucune signification raisonnable.
+
+A quoi le président Bourriche aurait peut-être répondu :
+
+— Inculpé Crainquebille, les rois de France ont toujours été brouillés avec le Pape. Guillaume de Nogaret fut excommunié et ne se démit pas de ses charges pour si peu. Le Christ du prétoire n'est pas
+
+L'aventure de Crainquebille ; Crainquebille devant la justice ; apologie pour M. le Président Bourriche ; de la soumission de Crainquebille aux lois de la République ; [p. 176] Crainquebille devant l'opinion ; les conséquences ; les dernières conséquences ;
+
+Éditions d'art Edouard Pelletan ; plusieurs annonces ;
+
+marqué un franc, ce cahier est aujourd'hui retiré du commerce ; il n'est donc mis en vente que dans les collections complètes de la quatrième série;
+
+Deuxième cahier, cahier de la Toussaint de la quatrième série, un cahier jaune de 96 pages, fini d'imprimer du jeudi 23 octobre 1902;
+
+Moselly. — L'aube fraternelle ;
+
+Monsieur
+
+Je vous adresse quelques papiers que j'ai tout lieu de croire assez intéressants. C'est le journal d'un jeune dispensé de l'article a3. Voici comment il est tombé dans mes mains :
+
+Il y a deux mois, on amenait dans mon service à l'hôpital militaire de X... un soldat du 33e bataillon d'artillerie de forteresse. Au cours de manœuvres, dans la montagne, par un temps assez dur, il avait contracté une pneumonie, qui, dans une constitution appauvrie par le surmenage intellectuel, et déjà entamée par suite d'hérédités fâcheuses, se transforma bientôt en phtisie galopante.
+
+Il faut vous dire que dans les hôpitaux, notre attitude à nous, médecins, est assez différente de la hauteur voulue des majors de corps de troupe. Tout en faisant la part des tempéraments et des humeurs particulières, il faut bien reconnaître que, n'ayant pas à faire face aux exigences de la discipline et à déjouer les subterfuges des fricoteurs, nous aimons à nous relâcher de notre brusquerie et d'aucuns, dont je suis, causent volontiers avec leurs malades.
+
+Le mien m'intéressa tout de suite.
+
+C'était un grand garçon, maigre, aux traits rudes, mais
+
+L [p. 177] AUBE FRATERNELLE
+
+dont la physionomie rude s'éclairait d'un regard profond Il y avait tant de douceur intelligente dans son visage amenuisé par la maladie, ses yeux bleus brillaient d'une lumière si éteinte, et si pâle, que j'allai vers lui attiré par un brusque élan de sympathie.
+
+Je fus heureux d'apprendre qu'il était étudiant d'une de nos grandes facultés. Licencié de lettres, il préparait l'agrégation, quand l'année du service militaire était venue interrompre ses études. Moi-même, j'avais rapporté de mon séjour au Val-de-Grâce un goût assez vif des méthodes scientifiques et des choses de l'esprit. Ce fut un lien entre nous. Je lui prêtai des journaux et des revues.
+
+Il n'avait plus de famille, ses parents étaient morts quand il était au collège, il ne lui restait qu'un vieil oncle, dans le midi, célibataire indifférent et médiocre, propriétaire de vignobles et grand chasseur, avec qui il n'avait pas deux idées en commun.
+
+Il ne se faisait pas d'illusion sur son cas. Je ne vous dirai pas qu'il attendit la mort avec la sérénité des sages antiques, discutant avec moi de l'immortalité de l'âme. Il était trop simple pour vouloir se hausser jusqu'à ce stoïcisme.
+
+Les premiers moments où il vit nettement l'anéantissement prochain furent pénibles et même terribles. Il était pris d'un grand frisson à la pensée de la destruction totale et ses mains maigres se cramponnaient aux choses avec une énergie farouche et des gestes de révolte. Les instants les plus durs étaient ceux où on le transportait sur un fauteuil d'osier dans une longue galerie vitrée qui entoure le premier étage du bâtiment. C'étaient de claires journées de septembre; les montagnes à l'horizon étaient bleues, la lumière d'automne coulait doucement sur les arbres en clartés blondes, et des vignes se teintaient de pourpre. Dans la cour, des malades en longue redingote grise, coiffés d'un bonnet de coton blanc, se promenaient sans bruit. Il y avait tant de tiédeurs molles dans l'air, dans le soleil, sur la terre et sur les eaux, qu'il s'effarait devant elles, et qu'un immense désespoir passait dans ses yeux vitreux.
+
+[p. 178] Puis cela même s'apaisa. A mesure que la maladie le minait plus profondément, les forces de résistance s'usaient et avec elles, le déchirement des regrets. Il mourut sans convulsions, sans agonie, dans un demi-sommeil, inconscient et léger. Ses voisins ne s'en aperçurent même pas. Un matin, la sœur qui le secouait pour le réveiller, s'aperçut qu'il était mort. La vie s'était détachée dans un souffle, tombant dans le néant d'une chute lente et silencieuse comme ces fils de la Vierge qu'il regardait longuement onduler dans le jour tiède, aux derniers moments de son repos solitaire dans la longue galerie vitrée.
+
+J'ai trouvé parmi ses effets dans son paquetage avec quelques livres classiques, annotés pour la préparation des examens, ce mince carnet recouvert de toile jaune que je vous envoie... Ce n'est rien moins qu'une autobiographie en ces quelques feuilles.
+
+Fatigué par la vie, ce petit cahier l'est aussi. Les pages, couvertes d'une fine écriture, sont parfois en lambeaux et se détachent. Vous remarquerez que la couverture en est salie par un assez long séjour que le soldat X... lit au camp d'Eaubonne. Il plut beaucoup cette année-là; comme ils étaient logés sous la tente, leurs effets placés sous le sol, à la tête de leurs paillasses, à l'endroit où la toile de la tente s'accroche aux piquets, étaient trempés par l'averse. Le petit carnet dut recevoir sa part des eaux du ciel, et faire un assez long séjour dans les flaques, si l'on en juge par sa toile décolorée et toutes les pages où l'encre s'est délayée.
+
+C'est une sincérité de plus, parmi tant d'autres.
+
+Medecin-major de deuxième classe
+
+L'arrivée ; au camp ; au fort ;
+
+marqué un franc, ce cahier est complètement épuisé ; en dehors des collections complètes, il n'en reste aucun exemplaire; il n'est donc mis en vente que dans les collections, complètes, de la quatrième série; [p. 179] DE JEAN COSTE
+
+Troisième cahier de la quatrième série, un cahier jaune de 72 pages, bon à tirer du mardi 4 novembre 1902 ; un franc
+
+De Jean Coste ; conclusion :
+
+Il ne faut pas que l'instituteur soit dans la commune le représentant du gouvernement ; il convient qu'il y soit le représentant de l'humanité; ce n'est pas un président du conseil, si considérable que soit un président du conseil, ce n'est pas une majorité qu'il faut que l'instituteur dans la commune représente : il est le représentant né de personnages moins transitoires, il est le seul et l'inestimable représentant des poètes et des artistes, des philosophes et des savants, des hommes qui ont fait et qui maintiennent l'humanité. Il doit assurer la représentation de la culture. C'est pour cela qu'il ne peut pas assumer la représentation de la politique, parce qu'il ne peut pas cumuler les deux représentations.
+
+Mais pour cela, et nous devons avoir le courage de le répéter aux instituteurs, il est indispensable qu'ils se cultivent eux-mêmes ; il ne s'agit pas d'enseigner à tort et à travers ; il faut savoir ce que l'on enseigne, c'est-à-dire qu'il faut avoir commencé par s'enseigner soi-même; les hommes les plus éminents ne cessent pas de se cultiver, ou plutôt ies hommes les plus éminents sont ceux qui n'ont pas cessé, qui ne cessent pas de se cultiver, de travailler; on n'a rien sans peine, et la vie est un perpétuel travail. Afin de s'assurer la clientèle des instituteurs, on leur a trop laissé croire que l'enseignement se conférait. L'enseignement ne se confère pas : il se travaille, et se communique. On les a inondés de catéchismes républicains, de bréviaires laïques, de formulaires. C'était avantageux pour les auteurs de ces volumes, et pour les maisons d'édition. Mais ce n'est pas en récitant des bréviaires qu'un homme se forme, c'est en lisant, en regardant, en écoutant. Qu'on lise Rabelais ou Calvin, Molière ou Montaigne, Racine ou Descartes, Pascal ou Corneille, Rousseau ou Voltaire, Vigny ou Lamartine, [p. 180] c'est en lisant qu'un homme se forme, et non pas en récitant des manuels. Et c'est, aussi, en travaillant, modestement.
+
+Charles Péguy
+
+dans le même cahier :
+
+Flétri, par L. Maillard; et une bonne réponse de Clément Marot;
+
+Quatrième cahier de la quatrième série, un cahier jaune de 112 pages, fini d'imprimer du jeudi 20 novembre 1902 ; un franc
+
+Antonin Lavergne. — La médaille ; — la lettre de convocation ;
+
+Cahiers de la Quinzaine ; subventionné ; où inclus un article de M. Henry Bérenger, V équivoque, publié dans la Raison du dimanche 19 octobre 1902 ; le Mouvement Socialiste ; M. André Morizet, une enquête sur l'anticléricalisme et le socialisme, avant-propos ; M. Buré, le second Congrès du Parti Radical; M. Emile Terquem, une lettre datée de Versailles, 3i août igo2, adressée mon cher Péguy; commentaires ; questionnaire Terquem ; M. Georges Colomb ; désabonnements ;
+
+Cinquième cahier de la quatrième série, un cahier jaune de i44 Pa»es> fi*1* d'imprimer du jeudi 4 décembre 1902 ; deux francs
+
+Textes et commentaires. — Emile Zola ;
+
+Emile Zola est mort le lundi 29 septembre 1902. Ses funérailles ont eu lieu le dimanche 5 octobre au cimetière Montmartre.
+
+### EMILE ZOLA
+
+[p. 181] Trois discours ont été prononcés :
+
+le premier par M. Chaumié, ministre de l'Instruction publique et des Beaux- Arts ;
+
+le deuxième par M. Abel Hermant, président de la Société des Gens de Lettres ;
+
+le troisième et dernier par M. Anatole France.
+
+Discours de M. Chaumié ; Discours de M. Abel Hermant ;
+
+Discours de M. Anatole France :
+
+Messieurs,
+
+Appelé par les amis d'Emile Zola à parler sur cette tombe, j'apporterai d'abord l'hommage de leur respect et de leur douleur à celle qui fut durant quarante années la compagne de sa vie, qui partagea, allégea les fatigues des débuts, égaya les jours de gloire et le soutint de son infatigable dévouement aux heures agitées et cruelles.
+
+Messieurs,
+
+Rendant à Emile Zola au nom de ses amis les honneurs qui lui sont dus, je ferai taire ma douleur et la leur. Ce n'est pas par des plaintes et des lamentations qu'il convient de célébrer ceux qui laissent une grande mémoire, c'est par de mâles louanges et par la sincère image de leur œuvre et de leur vie.
+
+L'œuvre Littéraire de Zola est immense. Vous venez d'entendre le président de la Société des Gens de lettres en définir le caractère avec une admirable précision. Vous avez entendu le ministre de l'instruction publique en développer éloquemment le sens intellectuel et moral. Permettez qu'à mon tour je la considère un moment devant vous.
+
+Messieurs, lorsqu'on la voyait s'élever pierre par pierre, cette œuvre, on en mesurait la grandeur avec surprise. On admirait, on s'étonnait, on louait, on blâmait. Louanges et blâmes étaient poussés avec une égale véhémence. On fît parfois au puissant écrivain — j e le sais par moi-même — des reproches sincères, et pourtant injustes. Les invectives et les apologies s'entremêlaient. Et l'œuvre allait grandissant.
+
+[p. 182] Anatole Finance
+
+Aujourd'hui qu'on en découvre dans son entier la forme colossale, on reconnaît aussi l'esprit dont elle est pleine. C'est un esprit de bonté. Zola était bon. Il avait la candeur et la simplicité des grandes âmes. Il était profondément moral. Il a peint le vice d'une main rude et vertueuse. Son pessimisme apparent, une sombre humeur répandue sur plus d'une de ses pages cachent mal un optimisme réel, une foi obstinée au progrès de l'intelligence et de la justice. Dans ses romans, qui sont des études sociales, il poursuivit d'une haine vigoureuse une société oisive, frivole, une aristocratie basse et nuisible, il combattit le mal du temps : la puissance de l'argent. Démocrate, il ne flatta jamais le peuple et il s'efforça de lui montrer les servitudes de l'ignorance, les dangers de l'alcool qui le livre imbécile et sans défense à toutes les oppressions, à toutes les misères, à toutes les hontes. Il combattit le mal social partout où il le rencontra. Telles furent ses haines. Dans ses derniers livres, il montra tout entier son amour fervent de l'humanité. Il s'efforça de deviner et de prévoir une société meilleure.
+
+Il voulait que sur la terre, sans cesse un plus grand nombre d'hommes fussent appelés au bonheur. Il espérait en la pensée, en la science. Il attendait de la force nouvelle, de la machine, l'affranchissement progressif de l'humanité laborieuse.
+
+Ce réaliste sincère était un ardent idéaliste. Son œuvre n'est comparable en grandeur qu'à celle de Tolstoi. Ce sont deux vastes cités idéales élevées par la lyre aux deux extrémités de la pensée européenne. Elles sont toutes deux généreuses et pacifiques. Mais celle de Tolstoi est la cité de la résignation. Celle de Zola est la cité du travail.
+
+Zola, jeune encore, avait conquis la gloire. Tranquille et célèbre, il jouissait du fruit de son labeur, quand il s'arracha lui-même, d'un coup, à son repos, au travail qu'il aimait, aux joies paisibles de sa vie. Il ne faut prononcer sur un cercueil que des paroles graves et sereines et ne donner que des signes de calme et d'harmonie. Mais vous savez, messieurs, qu'il n'y a de calme que dans la justice, de repos que dans la vérité. Je ne parle pas de la vérité [p. 183] philosophique, objet de nos éternelles disputes, mais de cette vérité morale que nous pouvons tous saisir parce qu'elle est relative, sensible, conforme à notre nature et si proche de nous qu'un enfant peut la toucher de la main. Je ne trahirai pas la justice qui m'ordonne de louer ce qui est louable. Je ne cacherai pas la vérité dans un lâche silence. Et pourquoi nous taire? Est-ce qu'ils se taisent, eux, ses calomniateurs ? Je ne dirai que ce qu'il faut dire sur ce cercueil, et je dirai tout ce qu'il faut dire.
+
+Devant rappeler la lutte entreprise par Zola pour la justice et la vérité, m'est-il possible de garder le silence sur ces hommes acharnés à la ruine d'un innocent et qui, se sentant perdus s'il était sauvé, l'accablaient avec l'audace désespérée de la peur. Comment les écarter de votre vue alors que je dois vous montrer Zola se dressant, faible et désarmé devant eux? Puis-je taire leurs mensonges? Ce serait taire sa droiture héroïque. Puis-je taire leurs crimes? Ce serait taire sa vertu. Puis-je taire les outrages et les calomnies dont ils l'ont poursuivi? Ce serait taire sa récompense et ses honneurs. Puis-je taire leur honte? Ce serait taire sa gloire. Non ! je parlerai.
+
+Avec le calme et la fermeté que donne le spectacle de la mort, je rappellerai les jours obscurs où l'égoïsme et la peur étaient assis au conseil du gouvernement. L'iniquité commençait à être connue, mais on la sentait soutenue et défendue par de telles forces publiques et secrètes, que les plus fermes hésitaient. Ceux qui avaient le devoir de parler se taisaient. Les meilleurs, qui ne craignaient pas pour euxmêmes, craignaient d'engager leur parti dans d'effroyables dangers. Egarée par de monstrueux mensonges, excitée par d'odieuses déclamations, la foule du peuple, se croyant trahie, s'exaspérait. Les chefs de l'opinion, trop souvent caressaient l'erreur, qu'ils désespéraient de détruire. Les ténèbres s'épaississaient. Un silence sinistre régnait. C'est alors que Zola écrivit au président de la République cette lettre mesurée et terrible qui dénonçait le faux et la forfaiture.
+
+De quelles fureurs il fut alors assailli par les criminels, par leurs défenseurs intéressés, par leurs complices [p. 184] involontaires, par les partis coalisés de toutes les réactions, par la foule trompée, vous le savez et vous avez vu des âmes innocentes se joindre avec une sainte simplicité au hideux cortège des aboyeurs à gages. Vous avez entendu les hurlements de rage et les cris de mort dont il fut poursuivi jusque dans le palais de justice, durant ce long procès jugé dans l'ignorance volontaire de la cause, sur de faux témoignages, dans le cliquetis des épées.
+
+Je vois ici quelques-uns de ceux qui, se tenant alors à son côté, partagèrent ses périls : qu'ils disent si jamais plus d'outrages furent jetés à un juste ! Qu'ils disent aussi avec quelle fermeté il les supporta ! Qu'ils disent si sa bonté robuste, sa mâle pitié, sa douceur se démentirent une seule fois et si sa constance en fut ébranlée.
+
+En ces jours scélérats plus d'un bon citoyen désespéra du salut de la patrie et de la fortune morale de la France. Les républicains défenseurs du régime actuel n'étaient pas seuls atterrés. On entendit un des ennemis les plus résolus de ce régime, un socialiste irréconciliable s'écrier amèrement : « Si cette société est à ce point corrompue, ses débris immondes ne pourront même pas servir de fondement à une société nouvelle. » Justice, honneur, pensée, tout semblait perdu.
+
+Tout était sauvé. Zola n'avait pas seulement révélé une erreur judiciaire, il avait dénoncé la conjuration de toutes les forces de violence et d'oppression unies pour tuer en France la justice sociale, l'idée républicaine et la pensée libre. Sa parole courageuse avait réveillé la France.
+
+Les conséquences de son acte sont incalculables. Elles se déroulent aujourd'hui avec une force et une majesté puissantes ; elles s'étendent indéfiniment : elles ont déterminé un mouvement d'équité sociale qui ne s'arrêtera pas. Il en sort un nouvel ordre de choses fondé sur une justice meilleure et sur une connaissance plus profonde des droits de
+
+tous.
+
+Messieurs,
+
+Il n'y a qu'un pays au monde dans lequel ces grandes choses pouvaient s'accomplir. Qu'il est admirable le génie de notre patrie ! Qu'elle est belle cette âme de la France, [p. 185] qui, dans les siècles passés, enseigna le droit à l'Europe et au monde ! La France est le pays de la raison ornée et des pensées bienveillantes, la terre des magistrats équitables et des philosophes humains, la patrie de Turgot, de Montesquieu, de Voltaire et de Malesherbes. Zola a bien mérité de la patrie, en ne désespérant pas de la justice en France.
+
+Ne le plaignons pas d'avoir enduré et souffert. Envionsle. Dressée sur le plus prodigieux amas d'outrages que la sottise, l'ignorance et la méchanceté aient jamais élevé, sa gloire atteint une hauteur inaccessible.
+
+Envions-le : il a honoré sa patrie et le monde par une œuvre immense et par un grand acte. Envions-le, sa destinée et son cœur lui firent le sort le plus grand : il fut un moment de la conscience humaine.
+
+Anatole France
+
+texte définitif, remis par Anatole France à M. Maurice Kahn ; emprunté à Pages libres, numéro 9/4, deuxième année, du 18 octobre 1902 ;
+
+Gabriel Trarieux, Emile Zola, homme d'action, plus de la moitié, toute la fin d'un article publié dans le même numéro de Pages libres;
+
+Son œuvre est là, née de sa doctrine et — la méthode mise à part — en conformité avec elle. Elle nous promène lentement à travers les cloaques, les jardins de la vie. Etrange puissance systématique d'explorer un à un les milieux, d'évoquer un à un les décors, d'accumuler tant de documents, de faits précis, de choses mortes î Une crudité italienne, une sombre verve satirique, une bonté, une candeur enfantine, parfois une splendide émotion humaine animent ces opulents tableaux. Le Rubens s'y mêle au Téniers. Il nous gorge de victuailles géantes. Il ne semble jamais rassasié. Et pourtant ce n'est pas l'ample amour, l'ample afflux de sang rouge et tiède qui empourpre les Titans de Balzac, ce n'est pas cette fureur sacrée « d'un Curtius qui se jette dans le gouffre » et nous y entraîne avec lui. C'est une volonté tenace, réfléchie, studieuse, un [p. 186] peu morne. On fait halte soudain avec délices en de charmantes oasis: la Faute de l'Abbé Mouret, une Page d'Amour font pendant aux visions sinistres de l'Assommoir et de la Débâcle. Plus souvent on ahanne avec peine. Parfois on s'arrête, rebuté. On admire, on subit, plus qu'on n'aime...
+
+S'il faut préciser ce qui manque à cette œuvre rude et massive, ce sera sans doute un soupir, le pressentiment d'autre chose, une revanche à tant de défaites, à tant de douleurs amassées. Je ne ferai pas à Zola le reproche, pudique ou perfide, d'en avoir « trop mis » dans ses fresques. Trop osé, non. Pas assez plutôt, puisqu'il annonçait u 1 cycle total. Après les flores du Paradou, les nourritures de Paris, les relents de l'Assommoir, les houilles de la Mine, le fumier de la Terre, le sang de la Débâcle, et quoi encore ? après ces orgies de nature épuisantes ou charmeresses, on souhaiterait une lumière, un repos, je ne sais quelle porte entr'ouverte. Il n'a pas voulu, ou il n'a pas pu. C'était contraire à son système. C'est dommage, c'eût été plus beau. Un autre a tenu la gageure. La Guerre et la Paix a des pages atroces. Il s'y trouve aussi quelques lignes qui s'appellent la mort du Prince André. De ces quelques lignes, plus tard est sorti ce chef-d'œuvre unique : Résurrection. On les chercherait vainement dans les trente romans de Zola. Je n'indique pas un regret. Je constate une lacune immense.
+
+C'est que la tâche de l'Artiste, c'est de dénombrer, il me semble, non point les mille reflets des choses, mais les mille forces de l'esprit. Ce, n'est pas « Nature » qu'il suffit de dire. La Nature est beaucoup. L'Art est plus. Le sujet, le seul tout de l'Art, c'est l'Homme. Le plus grand art n'est pas réaliste, il est, en ce sens précis, humaniste. Car l'Homme enferme la Nature — qui est l'humanité passée — et aussi l'avenir humain, dont nul ne peut entrevoir le terme.
+
+Je sais bien que Zola ne l'eût pas nié. Telle phrase de ses essais va étrangement loin dans ce sens. Je sais bien que ses derniers livres, les « Trois Villes », les « Trois Evangiles », s'efforcent vers des synthèses plus hautes, abordent [p. 187] des notions plus complexes, les conflits de la vie et de la foi, l'ébauche des rénovations sociales. Il est sans doute permis de dire qu'il s'y montre moins à son aise que dans les cyniques et fortes peintures delà bourgeoisie impériale. L'effort demeure intiniment noble, le résultat est rudimentaire. Ne nous laissons pas éblouir par l'éloge pompeux : « œuvres socialistes ». Ou le socialisme est un leurre, une fiction agréable, ou c'est un système précis. Zola, sur ce point, n'a rien qui m'éclaire. Il se contente d'édifier un paradis problématique. Nous sommes tous socialistes à ce prix. Il est dangereux, il est même improbe — je parle pour nous qui suivons — de se contenter en pareil cas de généreuses équivoques. Charles Guieysse le disait l'autre jour, avec une irrévérence qui me plaît : les rêves en prose ont du bon; la comptabilité aussi. Et. d'abord, il faudrait s'entendre... Inutile, ici, d'insister. Mais puisque France, avec raison, rapproche Zola de Tolstoi, je veux dire que la Cité d'Amour édiliée par le vieux mystique slave — dont je ne partage pas les doctrines — me paraît tout de même autrement sublime, autrement réelle et vivante que les Evangiles fumeux et grandiloquents de Zola. Je crois qu'elle sera plus chère à la conscience de l'avenir.
+
+Au total, et malgré ces réserves, une puissance indéniable. L'auteur de Germinal vivra... Il n'a pas connu l'art suprême de créer à son image des âmes d'hommes, secret de quelques demi-dieux. La notion de beauté est absente de son épopée matérielle. Il n'a pas suscité de héros. Mais il a aimé, célébré les aspects de la terre adorable, il a fait mouvoir en ombres tragiques les masses anonymes des foules. La Foule a été son héros, en elle il a mis tout l'espoir, toutes les chaleurs d'enthousiasme qu'il déniait à l'individu. C'est assez pour beaucoup de gloire, et pour survivre dans le temps. Enfin son effort, plus haut que son œuvre, commande la stupeur et le respect.
+
+Et nous arrivons à son Acte. Rien de plus logique, en un sens, que cette éclosion finale. Les études quotidiennes de [p. 188] Zola le prédisposaient à se passionner pour tous les conflits de son temps. Ayant revécu son passé, achevé les «Rougon- Macquart ». il était forcément amené à se soucier du présent. La Politique l'attirait. Sa haine même pour elle en est une preuve. Paul Alexis a finement noté que Son Excellence Eugèîie Rougon est le portrait de Zola ministre bien plus que celui du pâle Eugène Rouher. Dans le manifeste intitulé : République et Littérature, dans les diatribes enragées d'Uîie Campagne, au Figaro, il avait maintes fois manifesté sa passion pour la chose publique. Un drame judiciaire, mieux que tout autre, devait captiver le romancier épris d'intrigues compliquées — se rappeler le goût de Balzac pour les aventures de police. — Ce drame, de plus, était humain, s'incarnait en une victime, une ombre d'homme torturé, et par là dépassait la politique pour atteindre, émouvoir toute pensée vivante. Enfin Zola touchait à l'âge où l'artiste le plus obstiné entend sonner un glas intime qui lui conseille une action plus humble, un dévouement plus immédiat : Byron a eu Missolonghi, Lamartine a eu 48, Victor Hugo a eu Jersey, Tolstoi a croisé Soutaieff... On dirait qu'une fatalité les pousse, pour être bien sûrs d'épuiser leur force, à tàter toutes les issues. Emile Zola écrivit J'accuse!... Ici, pour la première fois, son idéal fut réalisé. Il eut la divination géniale, la précision scientifique, et l'expérience, pour le coup, vint contrôler son hypothèse.
+
+Je ne reviens pas sur l'histoire. Elle est trop près de nous, vit encore. Je note un point laissé dans l'ombre. Zola n'avait pas toutprévu. Il avait escompté le triomphe. Ce fut l'écrasement qui survint. Je ne dis pas qu'il n'eût point risqué même une défaite assurée. Mais ce victorieux, d'abord, ne pouvait pas croire au martyre. Il ne croyait qu'à la lutte atroce suivie de la revanche totale. Il vécut assez pour voir son erreur. Ah ! c'est ici qu'il est très grand. Je lui sais moins de gré, quant à moi, d'avoir poussé son fameux cri de guerre que d'avoir persévéré vaincu, quand l'espoir n'était plus possible, toujours plus lucide et plus affermi. A suivre la Vérité en Marche, on peut comparer les divers articles qu'il jeta au vent des tempêtes. On [p. 189] y constate un progrès constant, on y discerne un son qui monte et qui chante toujours plus haut. Je me rappelle, au lendemain de Rennes, l'admirable impression vécue à lire ses paroles venues d'exil. Et plus tard, après l'amnistie, quand il la vit acceptée par tous — même par Jaurès, « le grand Jaurès! » — quelle âpre douleur d'homme libre détaché de tous les partis! Sa dernière parole en public, dans un banquet où régnait, au dessert, la fameuse « chaleur communicative », fut : « Ne nous félicitons pas... » Voilà l'attitude de l'Artiste en face du perpétuel, du nécessaire avortement qu'est toute action politique : il maintient les droits du solitaire, la sauvagerie de l'absolu. Qu'il se soit levé de la sorte, nous en sommes tous restés debout.
+
+Et il en reste, lui, plus grand. C'est beaucoup, c'est trop peu de dire que son œuvre impliquait un tel acte, qu'il n'a fait qu'appliquer sa méthode. Oui, certainement, c'est un signe qu'un homme uniquement épris de science et de vérité ait été, par surcroît, « un voyant », que le rôle d'apôtre ait été tenu par un écrivain libéré de tout dogme, de toute attache chrétienne, et que nul écho, à sa voix, n'ait vibré dans les sanctuaires. C'est le signe que l'idéal est une chose naturelle, qu'on y marche invinciblement dès qu'on veut essayer d'être probe, et qu'au bout de tout acte ordinaire se trouve l'immense héroïsme. Mais ne disons pas que cet homme ne s'est pas dépassé lui-même, qu'il est demeuré, après cet acte, 'celui qu'il était auparavant, qu'il n'est pas entré, à dater de ce jour, dans un grave royaume inconnu qu'il avait ignoré jusque-là. Chacun l'a senti, et le vide que cela faisait autour de lui. Qu'il n'ait pas trouvé de formule pour baptiser sa découverte, il n'importe : nous l'avons déjà...
+
+Je crois qu'il n'était pas très loin d'être, après tout, de cet avis. Puisque chacun, en ce moment, évoque des souvenirs personnels, voici celui que je conserve. Je n'ai rencontré Zola — seul à seul — qu'une fois, en hiver, voici deux ans. Je le vois assis à son bureau, le soir, dans son cabinet de travail, une couverture grise sur ses genoux, le cou protégé d'un foulard blanc. Une lampe brûlait sur la table, éclairant le grand front découvert, la face [p. 190] tourmentée, indécise, l'intense regard d'amertume. Il me semble, à distance, que ce visage sort des ténèbres où Carrière se plaît à noyer ses portraits. Nous parlâmes littérature, théâtre. Je risquai, sur la fin, une allusion aux événements politiques. Il répondit deux mots, se tut, puis reprit de sa voix mordante : « Cette affaire m'a rendu meilleur. » Tout ce qu'on pourrait dire de plus sur les rapports mystérieux de son action et de son œuvre serait moins simple, et donc moins beau.
+
+Il est mort, comme Balzac, en pleine force, après avoir fait sa carrière, sans avoir connu le déclin. C'est une mort enviable entre toutes. On a déploré qu'il n'ait point goûté les justes retours, la vieillesse heureuse, l'apothéose inévitable, la vaste bacchanale émue qui roula, par un soir de printemps, autour du calme cercueil d'Hugo endormi sous les claires étoiles. Petites choses, en face de la mort, que les gestes de ceux qui survivent. Je trouve que son enterrement, qui fut sa dernière bataille, avait l'allure qui convient à ce guerroyeur impénitent, trop chagrin pour faire un patriarche. Le heurt des vivats et des outrages est une apothéose aussi, la preuve qu'on est vivant encore. Hugo l'aurait connue, celle-là, au lendemain de ses Châtiments. Et chacun a sa destinée.
+
+Il est mort debout, foudroyé soudain, dans une atmosphère irrespirable, en allant ouvrir la fenêtre qui lui eût rendu la vie, l'espace. Chute au plus haut point symbolique. Moralement aussi, il était en route, émergeant des miasmes putrides, pour ouvrir la haute fenêtre au delà de laquelle est l'air pur. C'est la mort qu'il a rencontrée. Qui oserait dire avec certitude qu'elle a terminé sa Piecherche ?
+
+Gabriel Trarieux
+
+Charles Péguy, les récentes œuvres de Zola;
+
+On me permettra de reproduire ici un article qui fut publié pour la première fois dans le Mouvement Socialiste, numéros 20, du premier novembre, et 21, du i5 novembre [p. 191] LES RECENTES ŒUVRES DE ZOLA
+
+1899\. Sauf de très rares exceptions nous ne reproduisons pas les articles publiés dans les cahiers. Nous reproduisons cet article précédemment publié dans le Mouvement Socialiste parce que la région de nos abonnés actuels a, — malheureusement, — gardé peu d'éléments communs avec la région des socialistes qui en novembre 1899 lisaient le Mouvement.
+
+Nous reproduisons cet article exactement tel qu'il fut publié la première fois. Puisqu'il porte sa date, je n'ai pas le droit de le modifier. D'ailleurs il vaut mieux, pour l'œuvre d'alors, s'en tenir à la critique pieuse d'alors. Nous n'avons pas à renier nos anciennes affections, même littéraires. Nous devons croire que la critique affectueuse et pieuse est plus intelligente que la critique raide. Elle est celle aussi qui doit paraître après la piété de la mort.
+
+Le Conseil de guerre, qui s'était réuni le 10, acquitta Esterhazy le 11 janvier. Ce fut un rude coup porté à la justice. Plusieurs se demandèrent si la justification de l'innocent serait jamais réalisée. Zola ne bougea pas : « Mais puisque nous avons raison ! » répétait-il assis dans les bureaux de V Aurore. Il écrivit le lendemain sa Lettre au Président de la République. Elle parut le surlendemain jeudi matin. Ce fut la révélation du protagoniste. Il y eut un sursaut. La bataille pouvait recommencer. Toute la journée dans Paris les camelots à la voix éraillée crièrent l'Aurore, coururent avec l'Aurore en gros paquets sous le bras, distribuèrent l'Aurore aux acheteurs empressés. Ce beau nom de journal, rebelle aux enrouements, planait comme une clameur sur la fiévreuse activité des rues. Le choc donné fut si extraordinaire que Paris faillit se retourner.
+
+Pendant plusieurs jours il y eut comme une oscillation de Paris. J'allai voir Emile Zola, non par curiosité vaine. Je le trouvai dans son hôtel, rue de Bruxelles, 21 bis, dans sa maison de bourgeois cossu, de grand bourgeois honnête. Je ne l'avais jamais vu. L'heure était redoutable et je voulais avoir, de l'homme qui prenait l'affaire sur son dos, cette impression du face à face que rien ne peut remplacer. L'homme que je trouvai n'était pas un bourgeois, mais un [p. 192] paysan noir, vieilli, gris, aux traits tirés, et retirés vers le dedans, un laboureur de livres, un aligneur de sillons, un solide, un robuste, un entêté, aux épaules rondes et fortes comme une voûte romaine, assez petit et peu volumineux, comme les paysans du Centre. C'était un paysan qui était sorti de sa maison parce qu'il avait entendu passer le coche. Il avait des paysans ce que sans doute ils ont de plus beau, cet air égal, cette égalité plus invincible que la perpétuité de la terre. Il était trapu. Il était fatigué. Il avait une assurance coutumière, commode. Son assurance lui était familière. Il avait une impuissance admirable à s'étonner de ce qu'il faisait, une extraordinaire fraîcheur à s'étonner de ce que l'on faisait de laid, de mal, de sale. Il trouvait tout à fait ordinaire tout ce qu'il avait fait, tout ce qu'il venait de faire, tout ce qu'il ferait. « Rien », dit Pascal, « n'est plus commun que les bonnes choses : il n'est question que de les discerner ; et il est certain qu'elles sont toutes naturelles et à notre portée, et même connues de tout le monde. » (i)
+
+Il me dit la tristesse qu'il avait de l'abandon où les socialistes laissaient les rares défenseurs de la justice. 11 pensait à la plupart des députés, des journalistes, des chefs socialistes. Il ne connaissait guère qu'eux. Je lui répondis que ceux qui l'abandonnaient ne représentaient nullement le socialisme. — « J'ai reçu », me dit-il, « beaucoup de lettres d'ouvriers de Paris, une lettre qui m'est allée au cœur. Les ouvriers sont bons. Qu'est-ce qu'on leur a donc fait boire pour les rendre ainsi? Je ne reconnais plus mon Paris. »
+
+Je ne l'ai plus revu. Mais je l'ai retrouvé dans ses actes et dans ses œuvres.
+
+Cette Lettre au Président de la République ne fit scandale que parce que le public ne savait rien. A présent que nous sommes renseignés, c'est une surprise de la relire. Elle n'est pas scandaleuse. Elle est profondément révolutionnaire. Mais elle est modeste, et même un peu humble. Zola lui-même l'a fort bien jugée à son retour : « Et voilà que ma pauvre Lettre n'est plus au point, apparaît comme tout à fait enfantine, une simple
+
+(1) De l'esprit géométrique.
+
+[p. 193] INVENTAIRE DES CAHIERS
+
+Emile Zola, lettre à monsieur Félix Faure, Président de la République, publiée pour la première fois dans V Aurore du i3 janvier 1898, J'Accuse...! lettre au Président de la République, adressée Monsieur le Président, signée Emile Zola; texte critique, d'après V Aurore, la brochure, et la Vérité en marche ; déclaration de Zola qui précède cette lettre dans la Vérité en marche :
+
+Bibliographie ; les œuvres de Zola; énumération de librairie complète ; les Rougon-Macquart ; les trois villes ; les quatre Évangiles ; romans et nouvelles ; œuvres critiques ; l'affaire Dreyfus ; théâtre ; en collaboration; œuvres de Emile Zola; toutes dédicaces, dates, préfaces et notes, texte; tables des matières toutes les fois qu'il y en a ; statistique ; théâtre ; en collaboration ; brochures ; l'affaire Dreyfus ; éditions de luxe ; petite bibliothèque Charpentier ;
+
+dans le même cahier :
+
+Éditions d'art, Edouard Pelletan, 125, boulevard Saint- Germain, Paris ; deux éditions d'Anatole France ;
+
+dans le même cahier, une rectification de M. Urbain Gohier, datée de Paris, 23 novembre igo2, adressée Monsieur le rédacteur des Cahiers de la Quinzaine, signée Urbain Gohier ;
+
+Sixième cahier de la quatrième série, un cahier jaune de "ji pages, bon à tirer du jeudi 18 décembre 1902 ;
+
+un franc
+
+Cahier de Courrier, courrier de Paris, — inventaire des cahiers, — en forme de catalogue; [p. 194] Matériel et frais généraux ; éditions des cahiers antérieures à la fondation des cahiers ; première série; deuxième série ; troisième série ; librairie des cahiers ; total général ;
+
+Septième cahier de la quatrième série, un cahier blanc de 88 pages, bon à tirer du samedi 20 décembre 1902, fini d'imprimer du mardi 23 décembre ; un franc
+
+Cahier de Noël;
+
+le Grant Testament de maistre Françoys Villon, — 1461, — LXXIX;
+
+Item, donne à ma poure mère
+
+Pour saluer nostre Maistresse,
+
+Qui pour nioy ot douleur amere,
+
+Dieu le scet, et mainte tristesse ;
+
+Autre chastel n'ay, ne fortresse,
+
+Où me retraye corps et ame,
+
+Quand sur moy court malle destresse,
+
+Ne ma mère, la poure femme !
+
+Ballade
+
+qve Villon feit a la reqveste de sa mère povr prier Xostre Dame ;
+
+Trois lettres de Tolstoi ;
+
+Ces lettres ont été publiées dans YAthenaeum du 4 octobre 1902, avec la permission de M. Aylmer Maude.
+
+La première, écrite en anglais, est adressée à John Bellows, président du Comité des Amis des Doukhobors, qui avait refusé, au nom de ce comité, l'argent offert par M. Aylmer Maude et provenant de sa traduction de Résurrection. Il avait écrit à Tolstoi pour lui reprocher l'immo- [p. 195] TROIS LETTRES DE TOLSTOÏ
+
+ralité de son livre, se plaignant surtout du chapitre xvii du livre I. Les deux autres lettres sont en russe.
+
+Traduction établie pour les cahiers par les soins de Romain Rolland.
+
+Première lettre ;
+
+7 décembre 1901 A John Bellows
+
+Cher ami, j'ai reçu votre lettre et je voulais y répondre, mais j'ai été si faible depuis deux mois que je n'ai pu le faire. Ainsi, il faut excuser mon long silence.
+
+J'ai lu deux fois votre lettre et j'ai considéré la chose aussi bien que j'ai pu mais je n'ai pas réussi à résoudre la question d'une manière définitive. Il est possible que vous ayez raison, mais pas pour tous ceux qui liront le livre. Il est possible que j'aie une mauvaise influence sur les gens qui ne liront pas le livre tout entier et n'en saisiront pas le sens. Mais il peut aussi, comme c'a été mon intention, avoir l'influence tout à fait opposée.
+
+Tout ce que je puis dire pour ma défense, c'est que, quand je lis un livre, ce qui m'intéresse surtout, c'est la Weltanschauung des Autors : ce qu'il aime et ce qu'il hait. Et j'espère que quiconque
+
+la deuxième, datée du 26 août 1902, adressée cher Aylmer Maude, sur l'enquête de la revue blanche, Tolstoi et la question des sexes ;
+
+la troisième, tout récemment écrite à une proche parente, adressée chère S..., sur l'éducation des enfants ;
+
+J'ai été très heureux d'avoir une sérieuse conversation avec I... sur l'éducation des enfants. Lui et moi, nous sommes tombés tout à fait d'accord sur un point qui est seulement négatif, c'est que les enfants doivent apprendre le moins possible. Il n'est pas à beaucoup près aussi mauvais pour des enfants de grandir sans avoir appris certaines choses, que d'avoir une indigestion d'éducation et d'en venir à la [p. 196] détester : — ce qui arrive à presque tous, surtout à ceux dont l'éducation est dirigée par des mères qui ne connaissent pas les sujets appris par leurs enfants. Un enfant ou un homme peut apprendre quand il a de l'appétit pour ce qu'il étudie. Sans appétit, l'instruction est un mal, un mal terrible qui rend les gens mentalement infirmes. Pour l'amour du ciel, chère S..., si vous n'êtes pas tout à fait de mon avis, soyez sûre que je ne vous écrirais pas à ce sujet, si ce n'était pas une affaire d'une aussi énorme importance. Surtout, croyez votre mari qui voit les choses tout à fait raisonnablement.
+
+Mais alors, vient l'objection habituelle. Si l'on n'enseigne rien aux enfants, comment les occupera-t-on ? Faut-il qu'ils jouent aux osselets avec les enfants du village et qu'ils apprennent toutes sortes
+
+Jérôme et Jean Tharaud, — la légende de la Vierge ;
+
+M. Joseph Bédier avait indiqué à Tharaud ces contes de la Vierge. Tharaud les a lus, et nous les donne aujourd'hui.
+
+En face de ces contes anciens, et authentiques, deux attitudes se présentent. On peut, comme savant, comme historien, tâcher de restituer le plus exactement possible, de restaurer en sa forme la plus personnellement exacte, le conte. On peut comme artiste, comme historien, conter le conte à son tour, librement, sous sa responsabilité d'artiste.
+
+Il y aurait bien une troisième méthode, qui serait d'obtenir la coïncidence parfaite de la méthode de science et de la méthode d'art ; c'est cette troisième méthode que M. Bédier a pu tenir dans sa restitution de Tristan et Iseut. A défaut de cette troisième méthode, les Tharaud ont opté pour la deuxième. Ils n'ont pas altéré la légende ancienne. Mais ils se sont réservé le droit de la conter librement à leur tour, comme la contaient librement, sans altérer le texte commun, les anciens conteurs mêmes. La légende, commune, appartient à tout le monde. Ceux qui nous ont légué la légende l'avaient faite, la faisaient et la refaisaient sans cesse. Les Tharaud ne sont que deux conteurs de plus, après et parmi tant de conteurs .
+
+[p. 197] LA LEGENDE DE LA VIERGE
+
+Les cinq contes que l'on va lire sont les premiers d'une série qui sera intitulée la légende de la Vierge.
+
+Du moine qui voulut voir Notre Dame ;
+
+Un jeune moine chantait :
+
+Marie est un doux mot dans la bouche ; Marie est un doux chant à l'oreille : Marie est une chanson du cœur; Marie est l'unique merveille ; Marie est douceur de Harpe ;
+
+tandis qu'il peignait sur le vélin d'un livre d'heures le nom de Notre Dame en lettres d'or, d'azur et de blanc, de vermillon et de safran.
+
+Nul moine, du couvent, n'était plus chaste de corps et de cœur. Nul n'avait une àme plus candide, filée du lin de plus blanches vertus.
+
+Mais son àme se consumait d'un grand désir.
+
+Ne verrait-il qu'après sa mort celle qu'il aimait, la douce dame sur toutes choses précieuse, entre toutes femmes élue, entre toutes bénie, la gloire du monde, la joie du ciel, le trésor de toute merci, l'espérance de tout salut, la gemme, la fleur de lys et d'églantier, Notre Dame Sainte Marie. Il aurait voulu la voir, ne fût-ce qu'une fois, des yeux de son corps.
+
+Exact à chanter chaque jour ses Heures, il la priait très humblement, à la lin de chaque office, de lui faire, à lui très indigne, la grâce accordée à quelques saints hommes de jadis, de lui apparaître seule ou dans la Compagnie des Anges.
+
+Pour tromper un désir que les jours, les semaines, les années exaltaient sans le satisfaire, il peignit sur les parchemins les plus précieux des images de celle qu'il n'avait jamais vue et qui emplissait son cœur.
+
+Aucune de ces peintures n'était pareille : car ses visions de la Reine d'amour étaient changeantes comme le ciel. Même il s'était essayé à ne pas représenter Notre Dame sous une forme et une apparence de femme : les perles, les [p. 198] Jérôme et Jean Tharaud
+
+sources, les fleurs devinrent sous son pinceau les figures de Celle qui éclaire toutes les belles choses du monde d'un reflet de sa beauté.
+
+Pourtant une image qu'il peignit de la mère de Dieu, dans un buisson de roses fleuri, son fils enfant entre ses bras, le plongea en un tel ravissement qu'il s'arrêta de peindre, épuisé d'une fatigue délicieuse. Son pinceau lui tomba des doigts et son corps s'alanguit dans les bras de sa chaise. Par la fenêtre ouverte entraient dans la cellule les derniers rayons du jour. La Vierge qu'il venait de peindre sur le vélin ouvrit les lèvres et lui dit :
+
+— Bel ami cher, vis sans inquiétude. Ton âme sera recueillie dans la troupe des bienheureux. Parce que tu as peint mon image et écrit mon nom le plus bellement que tu pouvais, ton nom sera écrit au livre de vie.
+
+Le moine tomba à genoux :
+
+— Douce dame du Paradis, merveilleuse est cette promesse et de tout mon cœur vous en crie : merci! Mais, dites, emportez-moi tout de suite au royaume de votre fils ; que je meure sur l'heure et vous voie non plus sous les traits de cette image imparfaite, mais telle que vous êtes en vérité.
+
+— Beau fils, répondit l'image, tes jours ne sont pas à jnoi : ils appartiennent à mon fils. Je n'annonce l'heure de mourir à personne. Mais si tu tiens tant à me voir, tu me verras. Apprends seulement que nul homme vivant ne m'a vue sans devenir aveugle.
+
+Le moine se mit à trembler de tout son corps, de joie et d'espoir :
+
+— Qui ne consentirait pour vous voir, Impératrice des Anges, à perdre la lumière de ses yeux?
+
+Mais vivement le moine couvrit de sa main son autre œil, et d'un seul regarda. Ce fut une éblouissante vision d'or, d'azur et de blanc, de vermillon et de safran, où il distingua, au milieu d'archanges flamboyants, d'anges et de vierges musiciennes, la reine de gloire vêtue d'une robe couleur de nuit de mai, semée de toutes les planètes et les étoiles du ciel. Si clair était son visage que près de sa splendeur paraîtrait noir un jour d'été.
+
+[p. 199] DU MOINE QUI VOULUT VOIR NOTRE DAME
+
+La Vierge et son cortège passèrent devant L'œil du moine ébloui comme une silencieuse tempête, laissant dans son àme un tel regret qu'il fondit en larmes et s'écria :
+
+— Reine de beauté, ayez pitié de votre serviteur. Celui qui vous a vue une fois peut-il ne pas désirer vous voir toujours? Au nom de votre fils, permettez qu'une seconde fois je vous voie.
+
+— Tu me verras, répondit limage posée sur le pupitre, si tu consens à perdre le second de tes yeux.
+
+— Il est à vous, reine des Anges, répondit le moine, et tout ce que je possède et ma vie.
+
+— Regarde-moi donc encore une fois si ma vue t'est si délectable.
+
+Et le moine vit, dans une immense plaine nue, sur un étroit chemin où quelques arbres se tordaient tourmentés par un vent furieux, venir à lui, une humble femme, dont il ne pouvait distinguer ni le visage, ni les mains, ni les pieds perdus dans les plis d'une robe sombre. Quand la pauvresse passa près de lui elle leva doucement la tête, et le moine contempla un visage qui n'était ni celui d'une jeune ni celui d'une vieille femme, ni celui d'un enfant, un visage d'éternité où toute la douleur du monde était empreinte.
+
+— Reine de pitié, s'écria le moine en tendant les bras pour retenir une seconde, devant lui, sur le chemin cette apparition désolée, — reine de pitié, vous êtes plus belle encore dans votre tristesse que dans votre gloire et votre joie.
+
+Notre Dame allait disparaître dans le lointain de la route, elle se retourna pour dire au moine en extase :
+
+— Continue, beau doux ami, de jouir de la douce clarté de Dieu.
+
+Longtemps après que la plaine, le chemin, les arbres et la passante divine se furent évanouis, une odeur plus suave qu'encens, myrrhe, cinnamome, flotta par la cellule, où le peintre pieux distinguait dans la pénombre grandissante avec la tombée du soir, toutes choses demeurées en leur place, le pupitre, l'Image, les couleurs, avec la lumière de ses yeux.
+
+[p. 200] — Reine de bonté, s'écria-t-il, vous n'avez pas voulu me rendre aveugle. Vous m'avez pris un de mes yeux et puis me l'avez rendu. Merci. Mais volontiers j'aurais consenti à ne plus rien voir de ma vie et garder dans la nuit le souvenir de votre passage béni.
+
+A nul clerc de son moutier le moine dit qu'il avait vu Notre Dame, et de ce jour ne toucha plus un pinceau. Au prieur qui s'en étonnait répondit :
+
+— Pauvres sont les lignes, pauvres les couleurs, pauvre notre art, pour exprimer la douleur et la gloire.
+
+L'image; les trois roses de Notre Dame Sainte Marie ; du cierge qui vint se poser sur la viole de Pierre de Syglar ; du clerc qui priait Notre Dame pour sa luxure ;
+
+Louis Gillet, — la tour d'Armor, — gwerz de Cornouailles ; datée de Lesneven, octobre 1901 ;
+
+NOTE
+
+Le poème suivant n'est que la traduction d'une gwerz en breton de Cornouailles; ou plutôt, comme je ne sais pas le breton, c'en est une traduction en prose que j'ai tournée en vers. Je l'ai fait aussi exactement que j'ai pu: j'ai observé le rythme et le nombre des strophes de mon texte, jusque laque j'ai respecté les deux dernières, que j'eusse retranchées sans doute si j'avais écrit d'invention; j'en ai rendu de mon mieux le mouvement rude et sauvage, et conservé, de ses idiotismes, tout ce que j'en ai pu distinguer dans la version française. Je ne me suis permis qu'un seul changement dans l'ordre des vers, au cinquième morceau, dont voici la première strophe :
+
+« Qu'as-tu vu, marin, sur la mer?
+
+« — Une barque sans rames et sans voiles ; et sur l'arrière, pour pilote, un ange debout les ailes étendues. »
+
+J'ai cru mieux faire de réserver les vers 3 et 4 pour le dernier trait.
+
+Quand j'écrivis cette pièce, dans le premier mois d'un
+
+[p. 201] LA TOUR D ARMOR
+
+long séjour en Bretagne, je crus avoir affaire à une œuvre populaire. Je l'ai trouvée à la suite de la légende de saint Budoc, publiée par Albert Le Grand, de Morlaix, en 1640, dans la nouvelle édition que les chanoines de Quimper ont donnée de son grand ouvrage (La vie des Saints de la Bretagne Armorique, in quarto, cinquième édition, 1901, page 645). Ils l'y donnent pour 1' « œuvre d'un poète anonyme », et l'ont extraite du Barzaz-Breiz, où elle se lit en effet (neuvième édition, page 490). J'ignorais alors tout le travail de critique qui s'est fait depuis trente ans sur le « macphersonnage » de Hersart de la Villemarqué : on peut lire sur la composition de ces pastiches ce qu'en écrit M. Luzel (Gwerziou Breiz-Izeil, volume I, page 284), et le petit travail qu'il a consacré au Barzaz-Breiz (Bouillon, éditeur).
+
+Je ne saurais toutefois déterminer dans quelle mesure mon original breton est un faux, et jusqu'à quel point la Villemarqué a remanié ou fabriqué de toutes pièces son document. Mais tout ceci suffit pour la conscience scientifique : car le poème ne laisse pas d'être beau, et le plus diligent des bretonnants d'aujourd'hui, M. Anatole Le Braz, m'a dit toute l'estime qu'il en fait.
+
+Il ne me reste qu'à m'excuser des libertés que j'ai prises dans mes vers avec la prosodie : elles se réduisent à la négligence de la fameuse règle « que le singulier ne doit pas rimer avec le pluriel ». C'est une règle absurde, surannée, et dont l'énoncé même est faux, puisque matois rime fort bien avec toits qui est pluriel, et non avec toi qui est singulier, Brutus avec vertus mais non avec têtu, etc. Tout cela n'empêche pas que je ne me reproche ces licences, et que sans trouver des vers moins bons pour manquer à cette règle, je ne travaille de tout mon cœur à y conformer les vers que j'écris aujourd'hui.
+
+i5 décembre 1902
+
+du même cahier, dix exemplaires sans couverture; après Vépuisement prochain des autres exemplaires, seront vendus Vun cinq francs [p. 202] René Salomé
+
+Huitième cahier, premier janvier de la quatrième série, un cahier blanc de 96 pages, bon à tirer du samedi 27, iîni d'imprimer du mardi 3o décembre 1902;
+
+deux francs
+
+René Salomé. — Monsieur Matou et les circonstances de sa vie ; — écrit à Bruxelles en 1902 ;
+
+avec les bons souhaits des cahiers pour cette nouvelle année de travail;
+
+voyez ci après V image véritable de monsieur Matou; un portrait de monsieur Matou, par la photographie, reproduit par la photographie, Photo-Bromure, 39, rue de Châteaudun, Paris, par les soins de notre collaborateur M. Georges Bellais ;
+
+dédié pour nos petits; pour nos petites; pour Marianne Mayer;
+
+L'armoire à linge et la salamandre;
+
+Monsieur Matou est dans la dixième année de son âge. C'est dire qu'il devrait être un chat sérieux. Neuf ans pour un chat, c'est quarante ans pour un homme. Or, monsieur Matou n'est pas un chat sérieux.
+
+Il aime à se rouler dans le coke et dans le charbon de terre. Le coke et le charbon de terre noircissent son beau gilet blanc et ses beaux pantalons blancs à la turque.
+
+Quand il revient de la cave, monsieur Matou nettoie son beau gilet et ses beaux pantalons à la turque avec sa petite langue rose qui gratte en léchant. Ce faisant, monsieur Matou avale des poils de gilet et des poils de pantalon : il s'en suit qu'il tousse et qu'il a mal au cœur.
+
+— Ce monsieur Matou est stupide, déclare la vieille
+
+[p. 203] MONSIEUR MATOU ET LES CIRCONSTANCES DE SA VIE
+
+armoire normande à ses protégés, les draps, les serviettes et les essuie-mains. S'il ne noircissait pas chaque jour son gilet et ses pantalons à la turque, il n'aurait pas à les nettoyer avec sa langue. S'il n'avait pas à les nettoyer avec sa langue, il n'avalerait point les poils qui sont dessus. Et s'il n'avalait pas les poils qui sont dessus, il n'aurait pas mal au cœur.
+
+— Ce raisonnement est admirable, murmurent les draps, les serviettes et les essuie-mains. Et la vieille armoire normande est flattée qu'on l'approuve. Car elle met sa gloire à faire de bons raisonnements.
+
+Mais monsieur Matou n'écoute jamais les raisonnements de l'armoire normande. Il continue à salir ses beaux habits, à les nettoyer, et à ne pas digérer les poils.
+
+Ce matin, voilà qu'il s'est accroupi auprès de la salamandre qui chauffe et qui rougeoie. Il s'est mis en boule, le nez dans son gilet, les pattes et la queue repliées dans la fourrure de son ventre. Monsieur Matou se sent indisposé.
+
+— Ne restez pas aussi près de moi, monsieur Matou, conseille la salamandre. Mieux vaudrait pour vous une petite promenade sur le mur qui sépare la rue du jardin.
+
+La salamandre parle ainsi parce qu'elle a de la sagesse, du cœur et de l'éducation. Admirez comme elle sait les inconvénients de sa chaleur pour les gens indisposés, comme elle s'intéresse à monsieur Matou et comme elle parle poliment. Vraiment, c'est une excellente personne. Il y a bien des poêles et des calorifères qui devraient lui ressembler.
+
+La table à ouvrage ; le peloton de laine grise ; monsieur Matou amateur de musique; monsieur Matou et l'araucaria; histoire de monsieur Mouton, racontée à monsieur Matou; monsieur Matou propriétaire ; sagesse de monsieur Matou; un voyage de monsieur Matou; monsieur Matou à la fontaine ; caprices ; circonstances de sa vie ; lettre à monsieur Matou, datée de Bruxelles, [p. 204] catalogue analytique sommaire
+
+premier novembre igo2, adressée cher monsieur Matou;
+
+du même cahier, vingt-six exemplaires sans la photographie de monsieur Matou; après V épuisement prochain des autres exemplaires, seront vendus Vun
+
+cinq francs
+
+Neuvième cahier de la quatrième série, un cahier jaune de 72 pages, bon à tirer du mardi i3 janvier 1903 ;
+
+un franc
+
+Almanach des Cahiers pour l'an 1903 ; Almanach des cahiers;
+
+Le printemps commence le samedi 21 mars, à 7 heures 24 minutes du soir;
+
+l'été commence le lundi 22 juin, à 3 heures 14 minutes du soir;
+
+l'automne commence le jeudi 24 septembre, à 5 heures 53 minutes du matin;
+
+l'hiver commence le mercredi 23 décembre, à minuit 29 minutes.
+
+Les douze mois; le milieu de l'année; le jour le plus long de l'année ; les éclipses pour 1903 ; soleil; lune;
+
+courrier de Montfaucon;
+
+courrier de France; grève générale des mineurs ;
+
+4 décembre 1902 Mon cher Péguy
+
+Le Bulletin de V Office du travail de novembre 1902 contient un compte rendu de la grève générale des mineurs. Je vous l'envoie par ce courrier. C'est du fait tout nu et moins amusant qu'un feuilleton de Zévaco. Peut-être jugerez-vous cependant que ce fait intéresserait vos lecteurs [p. 205] ALMANACH DES CAHIERS POUR LAN I\<)o3
+
+puisque — selon la couleur de leur journal — ils n'ont entendu parler que des bons mineurs et des méchantes compagnies, — ou inversement des affreux grévistes et du généreux Comité des houillères.
+
+Jean le Clerc
+
+Bulletin de l'Office du travail, décembre 1902, sommaire ; suite et fin du même article ;
+
+Félicien Challaye, — Second courrier d' Indo-Chine;
+
+Aux Français de bonne volonté il faut rappeler de temps à autre les souffrances lointaines de nos sujets annamites.
+
+Dans un premier Courrier d' Indo-Chine paru dans le septième cahier de la troisième série (janvier 1902) j'ai dit, d'après mon expérience personnelle, comment les Français en général et les missionnaires en particulier traitent les indigènes. D'un paquet de journaux tonkinois récemment reçus, je détache deux articles significatifs.
+
+Le premier découvre assez bien quels sentiments ont pour les Annamites les colons français.
+
+Indépendance Tonkinoise du 10 août 1902 : Chronique locale (Hanoï) :
+
+Vendredi soir, vers deux heures, des cris de douleur, des hurlements déchirants partaient d'une maison sise à l'angle de l'avenue Henri d'Orléans et d'une petite impasse voisine. Un Européen, qui demeure non loin de là, voulant se rendre compte de ce qui se passait se dirigea vers l'endroit d'où semblaient partir ces cris. Quelle ne fut pas sa surprise en apercevant un malheureux nhaqué (paysan), coolie de la poste, parait-il, étendu à terre et subissant le terrible et si appréhendé châtiment du rotin. Pourquoi ? Pour avoir distrait une somme de cinquante cents au préjudice de son patron indigène ! Les lambeaux de chair voltigeaient en
+
+courrier de barbarie; Laurent Tailhade, lettre familière à M. Joseph Viollet, ratichon, dans la Raison du dimanche 21 décembre 1902 ; [p. 206] Dixième cahier de la quatrième série, un cahier vert de 96 pages, Paris, janvier igo3 ; bon à tirer du samedi 24, fini d'imprimer du mardi 27 janvier 1903 ;
+
+Romain Rolland. — Vies des hommes illustres, — Beethoven;
+
+L'air est lourd autour de nous. La vieille Europe s'engourdit dans une atmosphère pesante et viciée. Un matérialisme sans grandeur pèse sur la pensée, et entrave l'action des gouvernements et des individus. Le monde meurt d'asphyxie dans son égoïsme prudent et vil. Le monde étouffe. — Rouvrons les fenêtres. Faisons rentrer l'air libre. Respirons le souffle des héros.
+
+La vie est dure. Elle est un combat de chaque jour pour ceux qui ne se résignent pas à la médiocrité de l'âme, et un triste combat le plus souvent, sans grandeur, sans bonheur, livré dans la solitude et le silence. Oppressés par la pauvreté, par les âpres soucis domestiques, par les tâches écrasantes et stupides, où les forces se perdent inutilement, sans espoir, sans un rayon de joie, la plupart sont séparés les uns des autres, et n'ont même pas la consolation de pouvoir donner la main à leurs frères dans le malheur, qui les ignorent, et qu'ils ignorent. Ils ne doivent compter que sur eux-mêmes; et il y a des moments où les plus forts fléchissent sous leur peine. Ils appellent un secours, un ami.
+
+C'est pour leur venir en aide, que j'entreprends de grouper autour d'eux les Amis héroïques, les grandes âmes qui souffrirent pour le bien. Ces Vies des Hommes illustres ne s'adressent pas à l'orgueil des ambitieux; elles sont dédiées aux malheureux. Et qui ne l'est, au fond ? A ceux qui souffrent, offrons le baume de la souffrance sacrée. Nous ne sommes pas seuls dans le combat. La nuit du monde est éclairée de lumières divines. Même aujourd'hui, près de nous, nous venons de voir briller deux des plus pures flammes, la flamme de la Justice et celle de la Liberté : le colonel Picquart et le peuple des Boers. S'ils [p. 207] n'ont pas réussi à brûler les ténèbres épaisses, ils nous ont montré la route, dans un éclair. Marchons-y à leur suite, à la suite de tous ceux qui luttèrent comme eux, isolés, disséminés dans tous les pays et dans tous les siècles. Supprimons les barrières du temps. Ressuscitons Le peuple des héros.
+
+Je n'appelle pas héros ceux qui ont triomphé par la pensée ou par la force. J'appelle héros, seuls ceux qui furent grands par le cœur. Comme l'a dit un des plus grands d'entre eux, celui dont nous racontons ici même la vie : ce Je ne connais pas d'autre signe de supériorité que la bonté. » Où le caractère n'est pas grand, il n'y a pas de grand homme, il n'y a même pas de grand artiste, ni de grand homme d'action : il n'y a que des idoles creuses pour la vile multitude : le temps les détruit ensemble. Peu nous importe le succès. 11 s'agit d'être grand, et non de le paraître.
+
+La vie de ceux dont nous essayons de faire ici l'histoire, presque toujours fut un long martyre. Soit qu'un tragique destin ait voulu forger leur àme sur l'enclume de la douleur physique et morale, de la misère et de la maladie; soit que leur vie ait été ravagée et leur cœur déchiré par la vue des souffrances et des hontes sans nom dont leurs frères étaient torturés, ils ont mangé le pain quotidien de l'épreuve ; et s'ils furent grands par l'énergie, c'est qu'ils le furent aussi par le malheur. Qu'ils ne se plaignent donc pas trop, ceux qui sont malheureux : les meilleurs de l'humanité sont avec eux. Nourrissons-nous de leur vaillance ; et, si nous sommes trop faibles, reposons un instant notre tète sur leurs genoux. Ils nous consoleront. Il ruisselle de ces âmes sacrées un torrent de force sereine et de bonté puissante. Sans même qu'il soit besoin d'interroger leurs œuvres, et d'écouter leur voix, nous lirons dans leurs yeux, dans l'histoire de leur vie. que jamais la vie n'est plus grande. plus féconde, — et plus heureuse, — que dans la peine.
+
+En tète de cette légion héroïque, donnons la première place au fort et pur Beethoven. Lui-même souhaitait, au [p. 208] milieu de ses souffrances, que son exemple pût être un soutien pour les autres misérables, « et que le malheureux se consolât en trouvant un malheureux comme lui, qui, malgré tous les obstacles de la nature, avait fait tout ce qui était en son pouvoir, pour devenir un homme digne de ce nom ». Parvenu par des années de luttes et d'efforts surhumains à vaincre sa peine et à accomplir sa tâche, qui était, comme il disait, de souffler un peu de courage à la pauvre humanité, ce Prométhée vainqueur répondait à un ami qui invoquait Dieu : « O homme, aide-toi toi-même! »
+
+Inspirons-nous de sa fière parole. Ranimons à son exemple la foi de l'homme dans la vie et dans l'homme.
+
+Romain Rolland
+
+ci-contre le masque de Beethoven, moulé par Franz- Klein en 1812; photographie du masque, sur fond noir, sur cliché de M. Edouard Château, reproduite par la photographie, Photo-Bromure, 39, rue de Châteaudun, Paris, par les soins de notre collaborateur M. Georges Bellais ;
+
+BEETHOVEN
+
+11 était petit et trapu, de forte encolure, de charpente athlétique. Une large figure, de couleur rouge brique, sauf vers la fin de sa vie, où le teint devint maladif et jaunâtre, surtout l'hiver, quand il restait enfermé, loin des champs. Un front puissant et bosselé. Des cheveux extrêmement noirs, extraordinairement épais, et où il semblait que le peigne n'eût jamais passé, hérissés de toutes parts, « les serpents de Méduse ». (i)Les yeux brûlaient d'une force prodigieuse, qui saisit tous ceux qui le virent ; mais la plupart se trom-
+
+(1) J. Russel (1822). — Charles Czerny, enfant, qui le vit en 1801, avec une barbe de plusieurs jours et une crinière sauvage, vêtu d'un veston et d'un pantalon en poil de chèvre, crut rencontrer Robinson Crusoé.
+
+[p. 209] pèrent sur leur nuance. Comme ils flambaient d'un éclat sauvage dans une ligure brune et tragique, on les vit généralement noirs ; ils ne l'étaient pas, mais bleu gris, (i) Petits et très profondément enfoncés, ils s'ouvraient brusquement dans la passion ou la colère, et alors roulaient rapidement dans leurs orbites, reflétant toutes leurs pensées avec une vérité merveilleuse. (2) Souvent ils se tournaient vers le ciel avec un regard mélancolique. Le nez était court et carré, large, un mufle de lion. Une bouche délicate, mais dont la lèvre inférieure tendait à avancer sur l'autre. Des mâchoires redoutables, qui auraient pu broyer des noix. Une fossette profonde au menton, du côté droit, donnait une étrange dissymétrie à la face. « Il avait un bon sourire, dit Moscheles, et dans la conversation, un air souvent aimable et encourageant. En revanche, le rire était désagréable, violent et grimaçant, du reste court », — le rire d'un homme qui n'est pas accoutumé à la joie. Son expression habituelle était la mélancolie, « une tristesse incurable ». Rellstab, en 1S20, dit qu'il a besoin de toutes ses forces pour s'empêcher de pleurer, en voyant « ses doux yeux et leur douleur poignante ». Braun von Braunthal, un an plus tard, le rencontre à une brasserie : il est assis dans un coin, il fume une longue pipe, et il a les yeux fermés, comme il fait de plus en plus, à mesure qu'il approche de la mort. Un ami lui adresse la parole. Il sourit tristement, tire de sa poche un de ses petits carnets de conversation ; et, de la voix aiguë que prennent souvent les sourds, il lui dit d'écrire ce qu'on veut lui demander. — Son visage se transfigurait, soit dans ses accès d'inspiration soudaine qui le prenaient à l'improviste, même dans la rue, et qui frappaient d'étonnement les passants, soit quand on le surprenait au piano. « Les muscles de sa face saillaient, ses veines gonflaient ; les yeux sauvages devenaient deux fois plus terribles ; la bouche trem-
+
+(1) Note du peintre Kloeber, qui fit son portrait vers 1818.
+
+(2) « Ses beaux yeux parlants », dit le docteur W.-C. Mueller, « tantôt gracieux et tendres, tantôt égarés, menaçants et terribles ». (1820)
+
+[p. 210] blait ; il avait l'air d'un enchanteur vaincu par les démons qu'il avait évoqués. » Telle une figure de Shakespeare; (i) Julius Benedict dit : « Le roi Lear ».
+
+Ludwig van Beethoven naquit le 16 décembre 1770, à Bonn, près de Cologne, dans une misérable soupente d'une pauvre maison. Il était d'origine flamande. (2) Son père était un ténor inintelligent et ivrogne. Sa mère était domestique, fille d'un cuisinier, et veuve en premières noces d'un valet de chambre.
+
+Une enfance sévère, à laquelle manqua la douceur familiale, dont Mozart, plus heureux, fut entouré. Dès le commencement, la vie se révéla à lui, comme un combat triste et brutal. Son père voulut exploiter ses dispositions musicales et l'exhiber comme un petit prodige. A quatre ans, il le clouait pendant des heures devant son clavecin, ou l'enfermait avec un violon, et le tuait de travail. Peu s'en fallut qu'il ne le dégoûtât à tout jamais de l'art. Il fallut user de violence pour que Beethoven apprît la musique. Sa jeunesse fut attristée par les préoccupations matérielles, le souci de gagner son pain, les tâches trop précoces. A onze ans, il faisait partie de l'orchestre du théâtre; à treize, il était organiste. En 1787, il perdit sa mère, qu'il adorait. « Elle m'était si bonne, si digne d'amour, ma meilleure amie! Oh! qui était plus heureux que moi, quand je pouvais prononcer le doux nom de mère, et qu'elle pouvait
+
+(1) Kloeber dit : « d'Ossian ». Tous ces détails sont empruntés aux notes d'amis de Beethoven, ou de voyageurs qui le virent, — tels que Czerny, Moscheles, Kloeber, Daniel Amadeus Atterbohm, W.-C. Mueller, J. Russel, Julius Benedict, Rochlitz, etc.
+
+(2) Le grand-père Ludwig, l'homme le plus remarquable de la famille, celui à qui Beethoven ressemblait le plus, était né à Anvers et ne s'établit que vers sa vingtième année à Bonn, où il devint maître de chapelle du prince-électeur. — Il ne faut pas oublier ce fait, si l'on veut comprendre l'indépendance fougueuse de la nature de Beethoven, et tant de traits de son caractère qui ne sont pas proprement allemands.
+
+[p. 211] l'entendre?» (i) Elle était morte phtisique; et Beethoven se croyait atteint de la même maladie ; il souffrait
+
+Beethoven, — textes ;
+
+testament d'Heiligenstadt, pour mes frères Cari et (Johann) Beethoven, Heiligenstadt, le 6 octobre 1802 ;
+
+— testament d'Heiligenstadt, pour mes frères Cari et (Johann). A lire et à exécuter après ma mort ; Heiligenstadt, le 10 octobre 1802 ;
+
+Lettres
+
+au pasteur Amenda, en Courlande, probablement écrit en 1801 ;
+
+au docteur Franz Gerhard Wegeler, Vienne, 2g juin (1801) ; à Wegeler, Vienne, 16 novembre 1801 ;
+
+lettre de Wegeler et d'Eléonore (von Breuning) à Beethoven;
+
+lettre de Wegeler, Coblentz, 28 décembre 182a, adressée mon cher vieux Louis;
+
+lettre d'Eléonore Wegeler, Coblentz-, 2g décembre 182a ;
+
+Beethoven à Wegeler, Vienne, y octobre 1826 ; à Wegeler, Vienne, 1février 1823; à Moscheles, Vienne, 14 mars 182 y ;
+
+Bibliographie
+
+pour les lettres de Beethoven ; pour la vie de Beethoven ; pour l'œuvre de Beethoven ; portraits de Beethoven ;
+
+marqué deux francs, ce cahier est complètement épuisé; même dans les collections complètes, il n'en reste aucun exemplaire ; il n'est donc pas mis en vente dans les collections, complètes, de la quatrième série;
+
+(1) Lettre au docteur Schade, à Augsbourg, 15 septembre 1787. (Sohl : Lettres de Beethoven, IL)
+
+[p. 212] mais en septembre 1903 nous avons fait établir du même cahier et nous avons mis en vente une deuxième édition, un cahier de 104 pages, bon à tirer du mardi 22, fini d'imprimer du jeudi 24 septembre 1903 ; édition identique à la première; bibliographie mise au courant; quelques corrections ou additions; une table;
+
+deux francs
+
+La photographie du masque moulé par Franz Klein en 18 12 n'a été reproduite pour la deuxième édition qu'à quatre cents exemplaires ; ces quatre cents exemplaires ont été réservés pour autant d exemplaires du cahier, exemplaires du cahier que nous avons euxmêmes réservés pour nos collections complètes;
+
+La photographie du masque moulé par Franz Klein en 181 2 a été reproduite en outre à cent exemplaires pour grand papier ; ces exemplaires portent reproduite par la photographie la signature de Beethoven; ces exemplaires, collés sur feutre, se vendent l'un
+
+cinq francs
+
+Onzième cahier de la quatrième série, un cahier jaune de 72 pages, bon à tirer du mardi 3 février 1903;
+
+un franc
+
+Edouard Berth. — La politique anticléricale et le socialisme ;
+
+L'essai que l'on va lire a été publié pour la première fois dans la Revue Socialiste, numéro de novembre, i5 novembre 1902. On doit noter à l'avantage de Gustave Rouanet, député, directeur de la Revue Socialiste, qu'il a justement et libéralement, comme directeur de la Revue, accueilli et mis [p. 213] LA POLITIQUE ANTICLERICALE ET LE SOCIALISME
+
+en bonne place un article fortement contraire à la politique de gouvernement qu'il soutient comme député. Non seulement ce déplacement d'attitude est tout à l'avantage personnel de M. Gustave Rouanet, mais il est en général a l'avantage personnel de certains métiers.
+
+C'est un fait notoire, et notable, que dans les longs débats qui se poursuivent pour et contre la liberté de la conscience les revues et les livres, qui sont d'une matière et d'une forme plus épaisse, d'un travail plus épais, et, ainsi, presque toujours plus sérieux, ont pour la plupart défendu la liberté; au contraire la liberté n'a guère été opprimée que par des hommes de travail léger ou de nul travail, par des hommes de gouvernement, de parlement, de conférence, de discours, d'allocution, de journal, d'élections, de viceprésidence, toutes formes où les responsabilités s'atténuent, s'effacent et disparaissent.
+
+On peut avoir ou n'avoir pas, on peut avoir plus ou moins l'opinion de Berth sur la politique anticléricale et le socialisme ; personnellement je crois que je suis devenu anarchiste comme il ne l'est pas; toutes opinions libres sont librement discutables; — ce qui est indiscutable, c'est qu'il y a plus, beaucoup plus de travail et beaucoup plus de réalité, beaucoup plus de pensée, beaucoup plus de réalité repensée, beaucoup plus de justice et de vérité dans ce simple article qu'il n'y en a eu depuis trois ans dans tous les discours de tous les ministres, de tous les sénateurs, de tous les députés, de tous les conseillers généraux, de tous les conseillers municipaux, de tous les conseillers d'arrondissement, et dans les articles de tous les journalistes, sur les conflits primordiaux qui font l'objet de ces importants débats.
+
+Charles Péguy
+
+Edouard Berth, — la politique anticléricale et le socialisme ;
+
+Les beaux temps de l'anticléricalisme sont revenus. Toute la politique actuelle gravite autour du péril clérical, et la lutte contre l'Église reprend plus vigoureuse que [p. 214] jamais. L'affaire Dreyfus a mis à nu le travail souterrain accompli par le catholicisme pour reconquérir la société moderne. Comme on l'a fait observer très justement, l'Église est en train de payer son attitude antirevisionniste ; on n'a pas osé toucher à l'Etat-Major; les conseils de guerre sont encore debout; dans un pays aussi chauvin que le nôtre, aucun gouvernement n'oserait heurter de front la religion patriotique, cette religion que la Troisième République, pour sa part, a si diligemment cultivée. Mais si le pays est ardemment patriote, il est non moins ardemment anticlérical. — M. Jules Lemaître, qui a dû se séparer de M. François Coppée, en sait quelque chose : seul en France un nationalisme radical et anticlérical^ aurait peut-être des chances de triompher, — et le ministère Waldeck-Rousseau a pu faire voter cette loi de représailles et de « défense républicaine » qui s'appelle la loi sur les associations ou plutôt la loi contre les congrégations.
+
+A cette lutte contre le cléricalisme, les socialistes s'associent pleinement, sans réserves et sans réticences d'aucune sorte ; ils renchérissent même sur les simples radicaux et vont jusqu'à proposer des mesures du plus pur jacobinisme. Et ce n'est pas seulement au Parlement que les socialistes tiennent le record de l'anticléricalisme : les maires socialistes passent leur temps à prendre les arrêtés les plus étranges et les plus bizarres dans le seul but de « taquiner » les curés. Et qu'on ne se permette pas la moindre observation! Le « Bloc » ne badine pas, et on aura vite fait, si l'on tient à rester poli, de vous traiter de « métaphysicien », de « dupe candide », de « légiste ahuri », de « libérâtre », à moins qu'on n'insinue, plus brutalement et plus simplement, que vous trahissez la République, la Démocratie, l'Esprit moderne. Et cet état d'esprit est presque universel parmi les socialistes. Je relève seulement, comme protestations, un article de Briquet dans le Mouvement socialiste, (i) déplorant les excès d'anticléricalisme où versent de propos délibéré les socialistes actuels, faisant
+
+(1) Numéro du 15 août 1902.
+
+[p. 215] COURRIER DE BRETAGNE
+
+voir combien la loi sur les associations contient de dispositions inquiétantes pour le socialisme, s'étonnant des propositions jacobines que Breton, Allemane et d'autres osèrent déposer à la Chambre; je relève aussi la consultation de Bernard-Lazare, dans les Cahiers de la Quinzaine, (i) et les observations dont Péguy la fait suivre, et où, du point de vue dreyfusiste, l'étrangeté de la conduite actuelle des ex-dreyfusards est très justement mise en relief. Mais, à part ces deux articles, nous n'avons vu nulle part faire des réserves : et tous les journaux socialistes, y compris l'Aurore, sont unanimes pour accabler de leurs louanges la politique du ministère.
+
+Malgré tout, et au risque de donner, nous aussi, dans la métaphysique et la libéràtrerie, nous voudrions examiner si cette fureur d'anticléricalisme est bien conforme aux principes socialistes et si, dans la lutte contre l'Église, d'autres moyens ne seraient pas plus réellement efficaces, en même temps que plus respectueux de la liberté.
+
+Edouard Berth
+
+dans le même cahier, Edmond Lebret, courrier de Bretagne;
+
+Le courrier que l'on va lire laisse une impression pénible ; mais nous savons de longtemps que la misère n'est pas un exercice de vertu, qu'elle est laide.
+
+Notre correspondant est un instituteur ; non pas un de ces instituteurs que l'on a introduits du dehors pour mater la Bretagne, la franciser et la républicaniser ; mais un instituteur breton, né breton, aimant et sachant la Bretagne.
+
+La lettre est adressée à M. Emile Boivin, fondateur-gérant de Y Œuvre du Livre pour tous, 8, rue de la Sorbonne, rezde-chaussée, Paris, cinquième arrondissement.
+
+A peine ai-je besoin d'avertir que nous n'avons maintenu ni le nom de cet instituteur, ni le nom de sa commune ; écrasés entre la réaction des réactionnaires et la réaction des radicaux, entre la stupidité des foules nationalistes
+
+(1) Vingt-et-unième cahier de la troisième série.
+
+[p. 216] réactionnaires et la stupidité des foules radicales nationalistes, les petites gens ne publient pas impunément ce qu'ils savent de vérité; nos cahiers s'en aperçoivent; mais nous avons le droit et le devoir de compromettre, quand il est juste, la prospérité de nos cahiers; nous n'avons pas le droit de jouer la vie d'un homme pauvre ; nous laissons aux politiciens ce jeu redoutable. Nous prions notre correspondant de vouloir bien nous
+
+continuer ses courriers.
+
+Charles Péguy
+
+Samedi 24 janvier 1903 Cher Monsieur,
+
+C'est avec plaisir que je m'empresse de vous donner lefc renseignements que vous demandez sur la question à l'ordre du jour dans la presse : la misère de nos pêcheurs sardiniers et des ouvriers de friterie.
+
+Comme vous l'avez deviné, il y a dans toutes les histoires que l'on ressasse une grosse part d'exagération. La pêche de la sardine est surtout localisée dans le Finistère, aux ports de Douarnenez, Audierne, Penmarch, Guilvinec, Lesconil, l'Ile-Tudy et Concarneau.
+
+Elle a lieu pendant l'été, de mai en octobre généralement, époque de l'année où le poisson apparaît sur nos côtes.
+
+Depuis quelques années, cette pêche devenait de moins en moins rémunératrice, par suite de la rareté du poisson.
+
+La campagne de 1902 a été particulièrement mauvaise. Aussi les bateaux sardiniers ont-ils pratiqué, en très grand nombre, d'autres pêches : congres, raies, et principalement celle des langoustes.
+
+Il n'est donc pas tout à fait exact de dire que la saison a été entièrement perdue pour les sardiniers.
+
+Toutefois, la concurrence faite de cette façon aux pêcheurs de langoustes a été fâcheuse pour ces derniers. Les bateaux sardiniers se servent, en effet, de filets pour capturer les crustacés et causent souvent des dégâts
+
+annonce du Vieux Cordelier par Urbain Gohier, 64, rue Claude-Bernard, Paris cinquième ; [p. 217] INTRODUCTION A LA METAPHYSIQUE
+
+Douzième cahier de la quatrième série, un cahier
+
+jaune de 80 pages, bon à tirer du mardi 17 février 1903;
+
+un franc Vient de paraître ;
+
+Henri Bergson. — Introduction à la métaphysique, — conclusion ;
+
+Travaillons. La Revue de Métaphysique et de Morale, dans son numéro de janvier, publiait de M. Henri Bergson : Introduction à la métaphysique, un article dont il ne suffit pas de dire, ce que je ne dis presque jamais, qu'il est très admirable, mais dont on peut dire, je crois, qu'il est capital.
+
+Je ne me retiens pas de reproduire dans ces cahiers le dernier tiers de cet article; je regrette seulement de n'être pas en mesure de reproduire l'article tout entier; je regrette enfin de n'être pas en mesure de reproduire tous les articles de M. Bergson.
+
+Il est indispensable que les travaux de ce véritable philosophe parviennent à un public plus large ; le public tous les jours plus nombreux qui se presse au Collège de France aux leçons du vendredi est un public d'honnêtes gens, plutôt qu'un public de professionnels; j'ai pour les professionnels, dont je fus, le plus grand respect; mais il est indispensable que les grands actes de l'action, que les grandes œuvres de la philosophie et de l'art, que les grands résultats de la science et de la philosophie atteignent des hommes de tous métiers et de toutes cultures. Cela est mutuellement indispensable, et pour ces hommes, et pour ces œuvres.
+
+Sachons nous limiter, pour aujourd'hui :
+
+Henri Bergson, — introduction à la métaphysique, — conclusion :
+
+Il en est tout autrement si l'on s'installe d'emblée, par un effort d'intuition, dans l'écoulement concret de la durée. Certes, nous ne trouverons alors aucune raison logique de [p. 218] vient de paraître
+
+poser des durées multiples et diverses. A la rigueur il pourrait n'exister d'autre durée que la nôtre, comme il pourrait n'y avoir au monde d'autre couleur que l'orangé, par exemple. Mais de même qu'une conscience à base de couleur, qui sympathiserait intérieurement avec l'orangé au lieu de le percevoir extérieurement, se sentirait prise entre du rouge et du jaune, pressentirait même peut-être, au-dessous de cette dernière couleur, tout un spectre en lequel se prolonge naturellement la continuité qui va du rouge au jaune, ainsi l'intuition de notre durée, bien loin de nous laisser suspendus dans le vide comme ferait la pure analyse, nous met en contact avec toute une continuité de durées que nous devons essayer de suivre soit vers le bas, soit vers le haut : dans les deux cas nous pouvons nous dilater indéfiniment par un effort de plus en plus violent, dans les deux cas nous nous transcendons nousmêmes. Dans le premier, nous marchons à une durée de plus en plus éparpillée, dont les palpitations plus rapides que les nôtres, divisant notre sensation simple, en diluent la qualité en quantité : à la limite serait le pur homogène, la pure répétition par laquelle nous définirons la matérialité. En marchant dans l'autre sens, nous allons à une durée qui se tend, se resserre, s'intensifie de plus en plus : à la limite serait l'éternité. Non plus l'éternité conceptuelle, qui est une éternité de mort, mais une éternité de vie. Éternité vivante et par conséquent mouvante encore, où notre durée à nous se retrouverait comme les vibrations dans la lumière, et qui serait la concrétion de toute durée comme la matérialité en est l'éparpillement. Entre ces deux limites extrêmes l'intuition se meut, et ce mouvement est la métaphysique même.
+
+Il ne peut être question de parcourir ici les diverses étapes de ce mouvement. Mais après avoir présenté une vue générale de la méthode et en avoir fait une première application, il ne sera peut-être pas inutile de formuler, en termes aussi précis qu'il nous sera possible, les principes sur lesquels elle repose. Des propositions que nous allons [p. 219] énoncer, la plupart ont reçu, dans le présent travail, un commencement de preuve. Nous espérons les démontrer plus complètement quand nous aborderons d'autres problèmes.
+
+Revue de Métaphysique et de Morale, numéro de janvier 1903, première page de la couverture, où sommaire ;
+
+Bulletin de la Société française de Philosophie; annonce ; Bibliothèque du Congrès international de Philosophie ;
+
+un article de Perrin, annonce, le principe d'équivalence et la notion d'énergie, extrait d'un livre alors à paraître chez Gauthier -Villars, les Principes; et, annonce, un article d'Adolphe Landry, la superstition des principes ;
+
+les deux livres de M. Bergson, rappel ; et le cours du Collège de France; articles de revue;
+
+Vient de paraître chez Calmann-Lévy, en vente à la librairie des cahiers :
+
+M. Ostrogorski. — La Démocratie et l'organisation des partis politiques, — deux gros volumes grand in octavo, le premier de xiv + 610, le second de 760 pages, les deux volumes vingt francs
+
+Il m'a été donné de lire de très près ce livre et j'en fus vraiment le premier lecteur ; c'est une œuvre capitale, et qui dépasse de beaucoup son intention première.
+
+L'auteur, historien, nous a voulu donner l'histoire des partis politiques, nous énoncer, nous exposer le jeu des partis dans les deux pays du monde où l'exercice de la politique parlementaire et démocratique a pris la plus longue et la principale importance ; il pouvait nous faire ainsi, et M. [p. 220] Ostrogorski
+
+il nous a fait une œuvre capitale d'histoire moderne et contemporaine ; il a fait beaucoup plus.
+
+Car son livre, si longtemps, si patiemment, si constamment élaboré, si purement historique, si proprement scientifique paraît à l'heure même où le fonctionnement du gouvernement démocratique inspire à l'humanité les plus vives inquiétudes, au moment où nous nous demandons anxieusement si c'est l'exercice ou si c'est l'abus du gouvernement parlementaire, si c'est l'exercice ou si c'est l'abus du gouvernement démocratique, si c'est l'exercice ou si c'est l'abus de tout gouvernement qui pousse inévitablement les foules dans l'injustice et dans le mensonge, dans la brutalité, dans l'erreur, dans le vice, et dans toute barbarie.
+
+L'historien n'avait pas à se poser ce problème formidable; c'est parce qu'il n'avait pas à se le poser, c'est parce qu'il ne se l'est pas posé, au moins formellement ainsi, que ces deux volumes laissent une impression si amère.
+
+C'est un livre à mettre dans toutes les bibliothèques publiques, bibliothèques municipales, bibliothèques populaires, bibliothèques scolaires, bibliothèques de groupes et d'universités populaires ; plus il y aura de vrai peuple q^ii lira ce livre, plus il y aura de vrai peuple d'averti et peutêtre de gardé contre la corruption.
+
+Contribuons tant que nous pouvons, s'il en est temps encore, à l'éducation de la démocratie ; et d'abord, sincèrement, par l'histoire de la démocratie.
+
+AVANT-PROPOS
+
+Il faut une science politique nouvelle à un monde tout nouveau.
+
+Mais c'est à quoi nous ne songeons guère ; placés au milieu d'un fleuve rapide, nous fixons obstinément les yeux vers quelques débris qu'on aperçoit encore sur le rivage ; tandis que le courant nous entraîne et nous pousse à reculons vers les abîmes.
+
+TOCQUEVILLE
+
+(De la Démocratie en Amérique, Introduction)
+
+J'étudie dans ce livre le fonctionnement du gouvernement démocratique. Mais ce ne sont pas les institutions qui sont 'objet [p. 221] de cet ouvrage : ce n'est pas aux formes politiques, ï'est aux forces politiques que je m'attache. Jusqu'ici on j'était trop exclusivement appliqué à l'étude des formes politiques. La méthode d'observation elle-même, introduite lans la science politique avec l'Esprit des lois, s'est exercée le préférence sur les institutions, sur les lois, en négligeant presque totalement, pendant longtemps, les hommes con- 3rets qui les créent et les mettent en œuvre. L'idée même les forces politiques distinctes des formes politiques n'était pas assez manifeste aux esprits. Masquée d'abord par la simplicité relative de la vie politique, où les formes et les forces paraissaient se confondre, elle eut de la peine à se dégager même après le grand essor de la pensée politique ît l'avènement de la liberté au dix-huitième siècle : ce siècle était trop dominé par la notion métaphysique de l'homme en soi considéré comme base universelle et immuable de L'ordre politique, et par la conception mécanique de l'ordre moral. D'autre part, il fallut l'expérience et la pratique de la liberté, pour que le rôle des volontés agissantes et de leurs combinaisons variées dans la vie politique pût s'afûrmer et ressortir en pleine lumière. A mesure que le gouvernement démocratique se développait, et rendait la vie politique plus complexe, se développait aussi et se compliquait le libre jeu des forces politiques, et il devint de plus en plus nécessaire, pour la réalisation la meilleure des fins de la cité, d'acquérir une connaissance exacte du jeu de ces forces.
+
+Comment acquérir cette connaissance des forces politiques ? De la même manière dont on connaît les forces de la nature ; les unes aussi bien que les autres ne se perçoivent que dans le mouvement, qu'il faut observer. Il faut appliquer la méthode d'observation à l'action politique, il faut observer les manifestations de cette action, et elles nous révéleront les dispositions, les tendances d'esprit, les opérations des volontés qui font fonctionner la société politique. Ces observations auront d'autant plus de valeur qu'elles porteront sur des actes qui se produisent sous des aspects plus ou moins réguliers, d'une façon plus ou moins méthodique. En d'autres termes, le moyen le plus propre [p. 222] à étudier les forces politiques est d'étudier les méthodes politiques. Il est bien entendu que cette étude ne pourrait se borner à l'analyse purement formelle des procédés politiques. Elle aurait dans ce cas à peine un intérêt d'érudition, et, au point de vue pratique, ne servirait tout au plus qu'aux manipulateurs politiques en quête de recettes. Pour comprendre réellement le caractère de l'action sociale, il faut en étudier les modes à la lumière du caractère de ceux qui les mettent en œuvre, et des conditions sociales et politiques où leurs volontés se forment et se manifestent. C'est seulement ainsi comprise que l'étude des méthodes politiques aura, en même temps qu'une portée philosophique, une véritable portée pratique. C'est une étude des méthodes du gouvernement démocratique conçue dans cet, esprit, étude de psychologie sociale et politique, fondée sur l'observation, que j'ai voulu entreprendre, et c'est elle qui fait l'objet de ce livre.
+
+avant-propos signé de Paris, mars igo2 ; à défaut des deux tables des matières, titres des chapitres, tome premier, Angleterre, tome second, États-Unis d'Amérique ; bilan de l'Angleterre, bilan des Américains, conclusion, qui est pour ainsi dire un bilan général ; table des matières de ces trois chapitres ;
+
+Cahiers de la Quinzaine;
+
+11 est dit que nous ne sortirons pas de la politique. Dans ce cahier même où nous avons marqué l'éloignement que nous avons d'elle, où nous avons indiqué l'éloignement que nous voulons nous donner d'elle, dans ce cahier même il faut que nous signalions un événement qui sera capital dans l'histoire de la politique parlementaire en France.
+
+La séance du mardi 10 février dernier, à la Chambre, et les séances des jours suivants, toutes attribuées aux bouilleurs de cru, furent et demeurent les séances les plus importantes, les seules séances sincères que nous ayons eues depuis le commencement de cette législature, [p. 223] peutêtre depuis le commencement de la troisième République, j'irais jusqu'à dire depuis le commencement du gouvernement parlementaire en France.
+
+Nous avons lu dans les journaux le compte rendu de ces mémorables et capitales séances.
+
+Pour la première fois depuis que nos pères ont institué, depuis que nous subissons le gouvernement des parlementaires, les députés élus au scrutin d'arrondissement ont parlé strictement comme ils pensaient, ont agi exactement comme ils étaient, furent très rigoureusement comme ils représentaient.
+
+Non pas que les députés d'arrondissement n'aient souvent sacrifié les intérêts généraux aux intérêts individuels et particuliers, les intérêts du pays aux intérêts de leur circonscription, les intérêts de la France et du monde aux intérêts de leurs électeurs ; non qu'ils n'aient presque toujours sacrifié les intérêts vrais et durables aux intérêts faux et transitoires; non qu'ils n'aient presque toujours sacrifié les intérêts bien entendus aux intérêts mal entendus ; non qu'ils n'aient presque toujours sacrifié les intérêts féconds aux intérêts stériles ; non qu'ils n'aient pour ainsi dire toujours sacrifié le droit aux intérêts, la justice aux faveurs, la raison, la sagesse aux fureurs et aux insanités.
+
+Mais dans cette mémorable séance du 10 février et dans les séances des jours suivants, pour la première fois les députés d'arrondissement ont parlé, agi, voté formellement au nom de l'arrondissement qu'ils représentaient ; pour la première fois les députés d'arrondissement ont ouvertement, formellement, publiquement, officiellement sacrifié les intérêts généraux aux intérêts individuels et particuliers, les intérêts du pays aux intérêts de leur circonscription, les intérêts de la France et du monde aux intérêts de leurs électeurs ; pour la première fois ils ont expressément, à séance ouverte, sacrifié les intérêts vrais et durables aux intérêts faux et transitoires ; pour la première fois ils ont à séance ouverte sacrifié les intérêts bien entendus aux intérêts mal entendus ; pour la première fois ils ont à séance ouverte sacrifié les intérêts féconds aux intérêts stériles ; pour la première fois ils ont avec une sorte d'appa- [p. 224] Charles Péguy
+
+rat, une solennelle unanimité, sacrifié le droit aux intérêts, la justice aux faveurs, la raison, la sagesse aux fureurs et aux insanités.
+
+On sait de quoi il s'agissait. 11 ne s'agissait nullement, comme on pourrait le croire,
+
+conclusion ;
+
+En face de l'empoisonnement alcoolique l'honnête homme, le simple citoyen ne se pose qu'une question : comment résister à l'envahissement de ce mal. Deux remèdes apparaissent.
+
+Premièrement une infatigable propagande morale. Infatigable, énergique, résolue, mais libertaire. Il ne s'agit pas de s'attaquer aux libertés individuelles respectables ; nous ne sommes pas l'Etat, n'attentons pas aux libertés. Parlons infatigablement à la seule raison; publions infatigablement la vérité que nous savons de l'empoisonnement alcoolique ; adressons-nous raisonnablement et rationnellement à la raison ; éliminons le poison par les moyens rationnels ; exterminons de la cité l'intoxication. Mais ici apparaît, brusquement, toute la formidable vanité du monopole.
+
+Je vous le demande, Jaurès. Quand vous aurez établi votre monopole d'Etat, nous les antialcooliques résolus nous continuerons tant que nous pourrons, nous tâcherons d'achever cette propagande libertaire, libre ; nous dissuaderons donc tant que nous pourrons des consommateurs d'Etat d'acheter les produits de l'État ; autant que nous pourrons nous diminuerons le commerce et l'industrie d'Etat, nous diminuerons les recettes ; nous tarirons les sources de l'impôt; nous compromettrons le fameux équilibre budgétaire; nous ferons baisser la rente ; nous serons les ennemis de l'Etat ; l'État nous traitera-t-il en ennemis ? Malheur à l'État qui traite en ennemis les meilleurs citoyens. Et l'État lui-même, comment se conduira-t-il envers sa propre marchandise ? Comment l'État enseignant, comment l'État policier, comment l'État judiciaire traiterat-il cet État empoisonneur ? Comment les instituteurs d'État parleront-ils aux enfants des distilleries nationales ?
+
+[p. 225] En d'autres termes, est-ce pour exterminer l'alcoolisme, ou est-ce au contraire pour l'exploiter que vous établirez le monopole de l'Etat? Si c'est pour exterminer l'alcoolisme, ne nous dites pas que vous fondez sérieusement un budget sur des ressources dont vous voulez anéantir la source même. Si au contraire c'est pour exploiter l'alcoolisme, vous êtes des financiers sérieux, mais ne nous dites pas que vous êtes antialcoolistes, et ne nous parlez pas de morale. Et ne nous parlant pas de morale, ne nous parlez pas de justice. Et ne nous parlant pas de justice, ne nous parlez pas de justice sociale, et de révolution sociale, et ne nous parlez pas de socialisme.
+
+Cette propagande morale est ce que quelques-uns nommeront idéaliste ; le second moyen d'exterminer l'empoisonnement est ce que l'on pourra nommer un moyen matérialiste ; c'est l'utilisation industrielle de l'alcool ; que les différents alcools servent à la motion des moteurs mécaniques, à l'alimentation des machines industrielles, que l'usage industriel de l'alcool soit plus avantageux pour le producteur que l'usage humain, que l'usage industriel de l'alcool soit plus avantageux pour l'industriel que l'usage des autres combustibles, le chimiste qui aura découvert, inventé l'utilisation industrielle de l'alcool aura plus fait sans doute que nous tous moralisateurs et prédicateurs pour la moralisation du monde. N'en soyons point jaloux.
+
+Une philosophie scolaire opposerait ce matérialisme à cet idéalisme, les confronterait, les contrarierait ; une rhétorique en ferait des antithèses ; nous n'avons pas le temps de nous livrer à ces jeux ; nous n'avons pas les moyens de nous payer ce luxe ; une philosophie pragmatique et vivante prend de toutes mains ; une philosophie morale n'est point occupée à distribuer des prix ; une philosophie de la solidarité n'est point occupée à susciter des émulations ; pourvu que l'humanité sorte sauve de l'aventure, qu'importe que le résultat soit acquis plus ou moins par un travail de laboratoire ou par un travail de prédication morale, ces deux formes hautement respectables du respectable travail humain. _ ,
+
+Chaules Pegi ri
+
+[p. 226] Félicien Challaye
+
+Je voulais traiter d'ensemble ces grosses questions ; mais pour les traiter même utilement, il fallait s'inscrire en temps utile. Par exemple notons dès à présent les efforts faits par M. Jean Dupuy, quand il était ministre de l'agriculture dans le ministère de M. Waldeck-Rousseau, pour susciter les découvertes ci-dessus demandées de chimie industrielle.
+
+Notons aussi qu'on ne repousse les bouilleurs qu'en s'appuyant sur les zoniers ; ainsi on contrarie les uns aux autres les mauvais intérêts, au lieu de les subordonner tous aux bons intérêts, et aux droits.
+
+Couverture; annonces de librairie des cahiers;
+
+Treizième cahier de la quatrième série, un cahier jaune de 84 pages, bon à tirer du mardi 24 février io,o3;
+
+un franc Cahier de courriers ;
+
+Félicien Challaye, — impressions sur Java, — fragments de journal ;
+
+Batavia
+
+Mercredi 28 novembre 1900
+
+Premières impressions sur la ville, les habitants, l'hôtel, le club.
+
+Batavia est une immense ville, ou plutôt un immense jardin. Des arbres partout; des parcs autour de toutes les maisons. L'emplacement occupé doit être étonnamment vaste ; les distances sont prodigieuses. Pour faire quelques visites d'arrivée, je circule pendant des heures entières, en une de ces légères voiturettes où le cocher indigène et le voyageur se trouvent assis dos à dos : d'où, — paraît-il, — leur nom de sado ! — Des canaux, pleins d'une eau jaunâtre, traversent la ville de tous côtés, se coupant à angle droit : nous sommes ici en Hollande, en une Hollande tropicale.
+
+[p. 227] IMPRESSIONS SUR JAVA
+
+Quelques quartiers aperçus ce matin ont laissé en ma mémoire une image plus distincte : le vieux Batavia, aux canaux bordés d'entrepôts plus ou moins abandonnés ; le quartier des banques et des maisons de commerce, le seul où. les habitations européennes se touchent toutes ; une plaine immense, Koenigsplein, vaste prairie sans arbres entourée de jolis hôtels.
+
+Dans la rue, beaucoup d'indigènes, à la peau brune, au corps bien fait, aux traits du visage trop accentués. Les femmes, serrées dans leur sarong, sont parfois d'une beauté vraiment sculpturale. Toute la journée, dans les eaux jaunâtres des canaux, se baigne toute la population : enfants, jeunes gens, jeunes filles, hommes et femmes de tout âge. D'autres femmes y lavent du linge. Le vêtement mouillé, collé au corps, révèle l'harmonie des belles formes : ces groupes de baigneuses et de laveuses sont pittoresques et séduisants.
+
+Beaucoup de Chinois aussi dans les rues, la tête couverte de chapeaux pointus, la natte continuée très bas par des fils de soie noire ou rouge. La plupart sont de petits marchands ambulants : ils promènent au bout d'un bambou leur marchandise, appellent le client en agitant un instrument de bois au son de castagnettes. — Tout à l'heure, devant l'hôtel, j'ai acheté à un de ces Chinois un beau vêtement blanc tout neuf ; quelques minutes après j'y découvre une énorme tache d'encre ancienne : le Chinois l'avait soigneusement dissimulée en l'enduisant de craie, pour vendre comme neuve sa marchandise !
+
+Vers la fin de l'après-midi et dans la soirée, Hollandais et Hollandaises sortent de chez eux ; tous se promènent tête nue ; beaucoup de jeunes femmes ont les bras nus, la robe à demi décolletée. Quelques personnes, devant leur maison, sont en pijamas, en sarongs indigènes, en camisoles, les pieds nus dans des pantoufles. Les métis sont aisément
+
+Buitenzorg, lundi 3 décembre; Garoet et le Papandayan, mardi Ç décembre ; mercredi 5 décembre ; jeudi 6 décembre; les ruines du Boro Boedoer, dimanche [p. 228] François Dagen
+
+g décembre; Tosari et le Bromo, mardi 1 1 décembre; mercredi 12 décembre ; jeudi i3 décembre; quelques remarques sur la colonisation hollandaise, Batavia, mercredi ig décembre; conclusion;
+
+François Dagen, — courrier d'Algérie, — considérations sur les causes de la grandeur et de la décadence de l'antisémitisme en Algérie ;
+
+Avant 1898 les six députés algériens sont républicains. En 1898, deux seulement sont réélus, MM. Etienne et Thomson. Le premier n'arrive à rentrer au Parlement que grâce à son autorité en matière coloniale et aux nombreux services qu'il n'a cessé de rendre à l'Algérie entière et plus particulièrement aux habitants de la deuxième circonscripti on d'Oran, ses électeurs. Le second, qui sentait sa popularité diminuer à Constantine même, ville qu'il représentait depuis si longtemps à la Chambre, était allé se présenter dans la deuxième circonscription, que lui abandonnait le député sortant, M. Forcioli; et il ne réussissait à passer que grâce au prestige de M. Dominique Bertagna, maire de Bône. Quant aux quatre autres candidats républicains, ils étaient blackboulés par les candidats antijuifs. A Constantine, M. Morinaud battait M. Cuttoli, qui avait essayé de prendre la succession de M. Thomson; à Oran, M. Firmin Faure l'emportait sur M. Saint-Germain, député sortant; à Alger (deuxième circonscription), M. Marchai triomphait de M. Mauguin, ancien sénateur, qui se présentait à la place de M. Bourlier, député sortant; et dans la première circonscription M. Edouard Drumont écrasait M. Samary, député sortant de nuance antisémite modérée, et M. Bertrand, candidat officiel de M. Lépine, par plus de 7.000 voix de majorité. Ainsi en 1898 l'antisémitisme souffle en tempête; on eût dit un ouragan, une manière de cyclone, renversant, emportant, balayant tout, idées, sentiments, principes, traditions.
+
+Et voici qu'en 1902 le calme apparaît de nouveau, les haines s'apaisent, et l'idée républicaine se fait jour, plus [p. 229] COURRIER D ALGERIE
+
+forte, plus rayonnante, pîr.s sereinement lumineuse : c'est l'apothéose après les ténèbres. M. Etienne est réélu sans concurrent; M. Thomson remporte sur M. Rasteil une de ces victoires qui laissent l'adversaire anéanti pour toujours; à Constantine, le docteur Aubry bat M. Morinaud; M. César Trouin vient à bout du docteur Gieure, dans la première circonscription d'Oran, délaissée pour Saint-Denis (Seine) par M. Fiimin Faure; à Blida, M. Begey l'emporte facilement au second tour sur M. Marchai, et enfin M. Maurice Colin parvient à tomber dans Alger même, la forteresse de l'antisémitisme, celui que l'on a parfois appelé le « pape » des antijuifs, M. Edouard Drumont.
+
+Une question intéressante se pose : comment les antisémites ont-ils pu être chassés de l'Algérie? Pour la résoudre, il suffira de passer en revue les forces antijuives et les forces républicaines en 1898, et de montrer, — dans une deuxième partie, — comment les premières se sont disloquées, dispersées, émiettées, tandis que les secondes grossissaient sans cesse des défections ennemies, se groupaient, se rassemblaient, se disciplinaient, prêtes enfin pour l'assaut.
+
+Les Antijuifs; français et naturalisés ; Français ; raisons politiques ; royalistes et bonapartistes ; cléricaux ; l'élément clérical ne compte pour ainsi dire pas en Algérie ; les républicains ; la très grosse majorité des antijuifs était républicaine; opportunistes et radicaux; le gouverneur général et le gouvernement général; les socialistes; la classe ouvrière; les raisons économiques; les commerçants; le colon ; les naturalisés ; Italiens, Maltais, Espagnols ; scrupules religieux; intérêt personnel; catholicisme; les manifestations de l'antisémitisme ; les Judaïsants ; les Juifs, un petit nombre de Français ; quelques naturalisés ; deux çofs ; défaite subite des antijuifs trois ordres de causes ; les dissensions du parti, qui s'émiette ; la lutte habile et acharnée des républicains judaïsants; enfin, certaines circonstances qu'on ne pouvait prévoir; dissentiments politiques entre républicains et réactionnaires ; dissensions d'intérêts ; M. Régis ; action gouvernementale, [p. 230] préfectorale ; défendaient la République, l'Algérie, la France ; raisons économiques retournées ; les hiverneurs et touristes ; les faveurs gouvernementales ; le péril séparatiste, étrangers, immigrés, nouveau-nés ; une mentalité nouvelle, une race nouvelle, un peuple nouveau ; l'âme algérienne ; la concurrence étrangère pour les ouvriers ; appel aux pouvoirs gouvernementaux ; le chômage ; la mévente des vins; des naturalisés; le rapport Périllier, modifications à la loi de 1889 sur la naturalisation ; la loi militaire de deux ans ; conclusion ; la question juive, la question étrangère ; éventualités et interrogations;
+
+Bernard-Lazare, — Juifs de Roumanie, — une lettre à monsieur Anatole Leroy -Beaulieu ;
+
+Grasse, 18 février 1903 Monsieur,
+
+C'est non seulement parce que vous avez rédigé et présenté l'ordre du jour de la réunion du Château-d'Eau, en faveur des Macédoniens et des Arméniens, mais encore parce que vous avez élevé la voix en faveur des persécutés juifs de Roumanie, que je vous adresse les quelques observations d'ordre particulier et général que me suggèrent les manifestations diverses faites contre le gouvernement ottoman.
+
+J'ai toujours été de ceux qui ont protesté contre l'oppression subie par l'Arménie et qui ont réprouvé les massacres. A côté de Jaurès, de Pressensé, j'ai pris part au congrès de Bruxelles en faveur des Arméniens. La barbarie turque, ou musulmane, comme on a trop de tendances à l'écrire, a toujours trouvé en moi un adversaire déterminé, mais je ne voudrais pas qu'elle servît à faire oublier la barbarie chrétienne. Or, c'est ce qui arrive et il n'en peut être autrement, puisqu'à vos côtés je trouve ces nationalistes qui hier applaudissaient quand on insultait les juifs dans les rues de Paris, quand on les massacrait et qu'on fouettait publiquement leurs femmes sur les places d'Alger; ces coloniaux qui ont approuvé la création des tribunaux [p. 231] LA CHANSON DU ROI DAGOBERT
+
+répressifs oppresseurs des Arabes algériens, qui acceptent la spoliation des Canaques par les colons, celle des Tonkinois parles missionnaires.
+
+Faire voter un ordre du jour invitant le gouvernement français à faire exécuter par le sultan le traité de Berlin
+
+couverture ; annonce de librairie ; docteur Oyon, précis de Vaffaire Dreyfus, lettre à un ami qui ne sait pas, préface d'Anatole France ;
+
+Quatorzième cahier de la quatrième série, un cahier blanc de 162 pages, bon à tirer du mardi 10, fini d'imprimer du jeudi 12 mars 1903 ; trois francs
+
+Le temps viendra ; — trois actes de Romain Rolland; — ce drame met en cause, non un peuple européen, mais l'Europe. Je le dédie — à la civilisation ; Romain Rolland; février 1902; daté de Paris, 1902;
+
+Le drame que l'on va lire fut écrit dans le même temps que le Dingley de Jérôme et Jean Tharaud, treizième cahier de la troisième série. Romain Rolland et les Tharaud ont travaillé séparément.
+
+La scène, en 1902, à Christburg, en Afrique ;
+
+Quinzième cahier, pour le premier avril de la quatrième série, un cahier blanc de 72 pages, bon à tirer du mardi 24, fini d'imprimer du jeudi 26 mars 1903 ;
+
+un franc
+
+Pierre Baudouin. — La chanson du roi Dagobert;
+
+— première chansonnée ;
+
+[p. 232] Orsay en Hurepoix, Ile de France, inclus aujourd'hui dans le département de Seine-et-Oise, pour les élections dans la deuxième ou dans la troisième circonscription de Versailles, à moins que ce ne soit dans la quatrième, s'il y en a une quatrième,
+
+le dixième jour avant les calendes d'avril de l'an mil neuf cent trois,
+
+Mon cher Péguy,
+
+Voici le premier traité où je mets mon système du monde. Les vingt premiers couplets sont les couplets traditionnels, que nous chantons le soir pour endormir nos enfants. Je me suis permis de faire les couplets suivants. Je ne suis pas celui qui fait la leçon à nos anciens auteurs. Je suis tout comme celui qui lit ou ceux qui firent les couplets traditionnels.
+
+Ces couplets nouveaux se meuvent entre le rythme des couplets traditionnels et deux bases qui sont la prose et l'alexandrin ; les couplets traditionnels et les couplets nouveaux construits sur le rythme traditionnel se chanteront sur l'air traditionnel; des deux bases, la prose est à dire, et l'alexandrin se déclame ; les airs des autres couplets nouveaux se meuvent entre cet axe et les deux bases.
+
+Il fallait arrêter les airs nouveaux dérivés de l'air ancien, les airs seconds dérivés de l'air premier. En ce sens, il fallait écrire la musique de cette chanson. J'ai demandé à Romain Rolland de vouloir bien l'écrire. Il m'a fait l'amitié d'accepter.
+
+dédicace ;
+
+Pierre Baudouin
+
+à la mémoire de ma grand mère,
+
+paysanne,
+
+qui ne savait pas lire,
+
+et qui première m'enseigna
+
+le langage français,
+
+Pierre Baudouin 232
+
+[p. 233] épigraphe ;
+
+JOSEPH D ARIM ATHEE
+
+Le roi faisait des vers Mais il les faisait de travers ;
+
+Le grand saint Éloi Lni dit ô mon roi, Laissez aux oisons Faire des chansons ;
+
+— C'est vrai, lui dit le roi, C'est toi qui les feras pour moi.
+
+dans le même cahier :
+
+Éditions d'art Edouard Pelletan, iid, boulevard Saint- Germain, Paris; plusieurs annonces d'Anatole France;
+
+l'affaire Crainquebille, administration ;
+
+Seizième cahier, cahier de Pâques de la quatrième série, un cahier blanc de 108 pages, bon à tirer du mardi 7, fini d'imprimer du jeudi 9 avril 1903 ;
+
+trois francs
+
+Gabriel Trarieux. — Les Vaincus, — Joseph d'Arimathée, — trois actes ;
+
+A monsieur Edouard Schuré Monsieur,
+
+Je vous prie d'accueillir ce drame, dont l'idée, en ce soir d'hiver où je vous l'avais exposée, vous avait plu, je me le rappelle, car j'en ai été fortifié. Incertain de ce que le sort lui réserve, en ces jours où les mots de poème et de drame sont rarement associés l'un à l'autre, et ceux d'Art et de Religion plus rarement encore, je vous le dédie sachant bien que ces raisons de défaveur ne compteront pour rien à vos yeux. Maintes pages de vos beaux livres en témoignent avec assez de force. Et je serai heureux si vous jugez, malgré la défaite de l'effort devant l'Idéal implacable, [p. 234] que j'ai bien mérité d
+
+devrait voir qu'une seule, do Drame et de Ja Po4
+
+Mais surtout je vous le dédit, parée que J--; pensée qui l'aninu coimue sans surprise par l'aub ' -/ds
+
+Inities. I \< qui puisse
+
+heurter et blesser, même si d* priment pas leur
+
+croyant raiment reli{ pendant je
+
+crains \[jour elles je ,n\<; sais quel malentendii que
+
+J.j poussière amassée pai L'adoration des fiêelet mr une
+
+pure divine ne fasse ju; lui qui, même d
+
+eceur sina Boree de Is restaurer dans m primif
+
+splendeur. Mon espoii ceux qui. eommi rient
+
+Ja vérité toute pure plus tragique i . pJus sublime
+
+que les plus saintes fictions. Nous ne po détourner de prier à notre manière ni par eux qui i
+
+fisquent Jésus dans une gloire surnaturelle, ni par e\< qui Je tenant pour un homme pensent Je dépouiller de
+
+quelqm nous serons plus nom! I qui les prophéties noi
+
+et les croyances ancien; nblent au méi
+
+titre, et qui se sentent i\< / DUT Cm!
+
+dans SS plénitude Je patrimoine de J human
+
+Gabriel Irai lem graphe
+
+O vraiment tu es un D ché,
+
+Jjieu d'Israël qui
+
+ntlque hétn
+
+Le drame se passe a. Jérusalem, les j'î, i5 et 16 de an, iJ y a dix-huit sièclei
+
+La pièce que l'on va lire •■\< été lue a la Bodiniére, par M. Coquelin aine. avril 1897 et jouée au tJjéâtre
+
+Antoine Je 8 avril IÉ
+
+reprise au Théâtre Antoine pour L odredi'Saint, notamment l'aune pai t le
+
+cahier, pour Je vendredi 10 avril 191
+
+[p. 235] DEBATS PARLEMENTAIRES
+
+Dix-septième cahier de la quatrième série, un cahier jaune de vm-f 260 pages, bon à tirer du mardi 28 avril ic)o3 : trois francs cinquante
+
+Affaire Dreyfus, — Débats parlementaires, — Intervention Jaurès ;
+
+Intervention Jaurès ; — invalidation Syveton ; — Chambre des Députés ; — Séances du lundi 6 et du mardi 7 avril io,o3 ; — compte rendu sténographique in extenso d'après le Journal officiel ; — édition complète ;
+
+affaire Dreyfus, — textes et documents :
+
+Chambre des Députés, huitième législature, session ordinaire de 1903, compte rendu in extenso, soixantecinquième séance, séance du lundi 6 avril. — Journal officiel du mardi 7 avril 1903 :
+
+Présidence de M. Etienne, vice-président.
+
+Discussion des conclusions du rapport de la commission chargée de procéder à une enquête sur les opérations électorales du deuxième arrondissement de Paris et tendant à la validation de ces opérations : MM. Jaurès, Lucien Millevoye, Henri Brisson, Godefroy Cavaignac, Syveton, Massabuau, Paul Beauregard, rapporteur. Renvoi, au scrutin, de la suite de la discussion au lendemain.
+
+Annexe au procès-verbal de la séance du lundi 6 avril ; scrutin sur le renvoi de la séance à demain ; détail du scrutin ;
+
+Chambre des Députés, huitième législature, session ordinaire de 1903, compte rendu in extenso, soixantesixième séance, séance du mardi y avril. — Journal officiel du mercredi 8 avril 1903 :
+
+Présidence de M. Etienne, vice-président. Suite de la discussion des conclusions du rapport de la commission chargée de procéder à une enquête sur les [p. 236] affaire Dreyfus
+
+opérations électorales du deuxième arrondissement de Paris et tendant à la validation de ces opérations : MM. Jaurès, Syveton, Georges Grosjean, le ministre de la guerre, Camille Krantz, Godefroy Cavaignac, Henri Brisson, Lasies, de Pressensé, Paul Beauregârd, rapporteur. Scrutin. Pointage. Rejet. — Annulation des opérations électorales.
+
+Projets de résolution : i° de M. Jaurès et plusieurs de ses collègues; 2° de M. Paul Constans et plusieurs de ses collègues ; 3° de M. Magniaudé. — Demande de priorité en faveur de l'ordre du jour de M. Jaurès. — Demande de l'ordre du jour pur et simple : MM. Ribot, Chapuis, Cavaignac, le président du conseil, ministre de l'intérieur et des cultes ; Walter, Magniaudé, Charles Bos, Emile Chautemps, Astier. — Projets de résolution : i° de M. Astier; 2° de M. Chapuis et plusieurs de ses collègues. — Demande de l'ordre du jour pur et simple : MM. le président du conseil, Ribot, Chapuis, Vazeille. Retrait. — Rejet, au scrutin, de la priorité en faveur du projet de résolution de M. Jaurès et plusieurs de ses collègues. — Sur la priorité en faveur du projet de résolution de M. Chapuis et plusieurs de ses collègues : MM. Magniaudé, Massabuau. Adoption, au scrutin. — Adoption, au scrutin, au fond, de la première partie de ce projet de résolution. — Adoption, au scrutin, delà seconde partie. — Adoption, au scrutin, de l'ensemble.
+
+Annexe au procès-verbal de la séance du mardi 7 avril ; scrutin sur les conclusions de la commission d'enquête tendant à la validation des opérations électorales du deuxième arrondissement de Paris, résultat du pointage ; détail du scrutin;
+
+scrutin sur la priorité en faveur de l'ordre du jour de MM. Jaurès, Henri Brisson, Jean Codet et Maujan; détail du scrutin;
+
+scrutin sur la priorité en faveur de l'ordre du jour de M. Chapuis ; détail du scrutin ; [p. 237] scrutin sur la première partie de l'ordre du jour de M. Chapuis ; détail du scrutin ;
+
+scrutin sur la seconde partie de l'ordre du jour de M. Ghapuis ; détail du scrutin ;
+
+scrutin sur l'ensemble de l'ordre du jour de M. Chapuis ; détail du scrutin;
+
+rectifications portées au Journal Officiel du jeudi 9 avril; du vendredi 10 avril; du samedi 11 avril; du dimanche 12 avril; du mercredi i5 avril ; du jeudi 16 avril ;
+
+dans le même cahier ; deuxième annonce de docteur Oyon, — précis de l'Affaire Dreyfus :
+
+Dix-huitième cahier de la quatrième série, un cahier jaune de 72 pages, bon à tirer du mardi 12 mai 1903;
+
+un franc
+
+Affaire Dreyfus. — Cahiers de la Quinzaine ; —
+
+Débats parlementaires ;
+
+V avertissement qui suit devait passer en tête du cahier précédent, dix-septième cahier de la quatrième série, compte rendu sténographique in extenso, d'après le Journal officiel, de l'intervention Jaurès dans l'invalidation Syveton, Chambre des députés, séances du lundi 6 et du mardi 7 avril 1903. J'avais commencé de l'écrire en même temps que j'envoyais aux imprimeurs la copie du cahier. Mais l'établissement industriel d'un aussi gros cahier, — 268 pages, — correction des épreuves et le collationnement des textes m'empêchèrent de continuer mon avertissement. D'ailleurs, il vaut mieux que le commentaire ne paraisse pas en même temps et en même lieu que le texte; il est bon que le texte paraisse libre de tout commentaire, que le texte paraisse quelque part et que le commentaire paraisse quelque autre part après ; nos abonnés sont des hommes libres, qui savent lire un texte, et se former eux-mêmes, [p. 238] librement, une opinion, personnelle ; nous avons toujours évité rigoureusement, dans ces cahiers, ce qu'on nomme communément de la pédagogie et qui est devenu vraiment une des formes les plus dangereuses de l'universelle démagogie ; enseigner à lire, telle serait la seule et la véritable lin d'un enseignement bien entendu ; que le lecteur sache lire, et tout est sauvé ; rien ne vaut la lecture pure d'un
+
+dans le même cahier, dossier ; d'après le Temps daté du jeudi 23 avril, l'affaire Dreyfus, demande d'enquête, lettre adressée au ministre de la guerre par M. Alfred Dreyfus ; datée de Paris, le 21 avril iqo3, adressée monsieur le ministre; trois paragraphes; brefs commentaires ;
+
+dans la Dépêche de Toulouse, datée du samedi 11 avril, un article, opinions, clôture! de M. Henry Bérenger ;
+
+La clôture de la session a été en même temps la clôture de la « reprise » de l'affaire Dreyfus.
+
+Cette « reprise » avait été annoncée, non sans fracas, comme un des événements sensationnels de la politique de demain.
+
+Sans doute beaucoup d'excellents républicains se demandaient quelle utilité pouvait bien avoir, quelques jours avant l'application difficile et délicate de la loi de 1901, la réouverture de débats qu'avaient clos, tant bien que mal, la grâce de Dreyfus et l'amnistie de Mercier.
+
+Politiquement, il était à craindre qu'une pareille reprise ne tendît à séparer de nouveau l'Armée et la République, dans un moment où la République doit compter sur l'Armée pour exécuter les lois contre les Congrégations Romaines.
+
+Socialement, l'on pouvait aussi se demander si la « reprise » n'aurait pas pour conséquence de retarder indéfiniment l'examen des problèmes économiques, tels que [p. 239] l'impôt sur le revenu et les retraites ouvrières, qui passionnent à juste titre le prolétariat tout entier. L'heure paraissait donc assez mal choisie, à tous les
+
+de notre collaborateur Bernard-Lazare, Nice, mercredi 4 mars igo3, mon cher Péguy, plusieurs, cinq brèves rectifications au courrier d'Algérie;
+
+Dix-neuvième cahier, pour le premier mai de la quatrième série, un cahier blanc de 80 pages, bon à tirer du mardi 26 mai 1903 ; un franc
+
+Gaston Raphaël. — Le Rhin allemand; — Becker; Lamartine; Musset; tous autres; la Marseillaise de la Paix ; histoire de l'affaire et du débat qui s'ensuivit ; les textes ; traductions ; quelques commentaires ; sommaire bibliographique ;
+
+En 1840, l'Europe et l'Orient étaient troublés par le pacha d'Egypte Méhémet-Ali. Soldat de fortune, conquérant, il dépouillait progressivement son suzerain, le sultan de Turquie. Les diplomates européens avaient en i832 déjà -obligé le pacha à rappeler ses troupes qui menaçaient Gonstantinople. Mais ils lui avaient fait reconnaître, par la convention de Kutayeh (i833), la possession de la Syrie. La tranquillité fut rétablie. Mais, en 1839, Mahmoud II pensa qu'il avait reconstitué des forces suffisantes pour vaincre le pacha et annuler la convention. Ses troupes envahirent la Syrie. Ibrahim-pacha , un fils de Méhémet-Ali , détruisit l'armée turque à Nézib le 24 juin 1839. De nouveau l'Europe s'interposa. Pour sauver la Turquie, les cinq grandes Puissances, — Angleterre, Autriche, France, Prusse, Russie, — se mettent d'accord. Le 27 juillet, le prince de Metternich remet en leur nom une note à la Sublime-Porte. Elles l'engageaient à « s'abstenir de toute délibération définitive sans leur concours et à attendre l'effet de l'intérêt qu'elles lui portaient ».
+
+[p. 240] Gaston Raphaël
+
+Les représentants des cinq Puissances et celui de la Turquie ouvrirent des négociations à Londres. Personne ne montrait de disposition à les presser. Il apparut bientôt qu'elles n'aboutiraient pas et cela par la faute de la France. L'influence française était alors prépondéraDte dans l'Orient et Méhémet-Ali était le favori des Français. M. Thiers, président du conseil des ministres depuis le premier mars 1840, voulut terminer seul le différend oriental. Ses agents secrets s'efforcèrent de décider Mahmoud et Méhémet-Ali à conclure directement, sans l'aide européenne, un accord. Etablie à Ancône, possédant l'Algérie, influente en Grèce, la France eût fait de la Méditerranée un lac français.
+
+Mais Thiers s'abusait. 11 était impossible que l'Angleterre tolérât la formation d'un empire égyptien ami de la France, qui lui eût coupé la route des Indes. Plutôt briser l'alliance du moment avec la France, l'entente cordiale, comme on l'appelait. Lord Palmerston, instruit des menées françaises, les prévint. Il négocia avec les trois autres Puissances à l'insu de la France. Le i5 juillet 1840 il signa avec elles la convention de Londres. L'intégrité de l'empire ottoman devait être maintenue et Méhémet-Ali deAait rappeler ses troupes. La France était exclue du concert européen.
+
+Vers la fin de juillet le traité fut connu en France. Il causa une émotion violente.
+
+Ce que l'on ressentit d'abord ce fut l'affront fait à la France. La traiter ainsi, au moment même où sa suprématie politique semblait établie! La guerre seule pouvait effacer un tel outrage. « Le traité est une insolence que la France ne supportera pas, imprimait le Journal des Débats, son honneur le lui défend. »
+
+La Revue des Deux Mondes ; Baour-Lormian ; question européenne; i8i5 et le désir de la revanche; le maréchal Soult ; Edgar Quinet ; les revendications se précisent ; Edgar Quinet; la guerre serait révolutionnaire; le National d'Armand Carrel; le Temps; le Journal des Débats; Louis- [p. 241] Philippe ; Thiers ; plans de campagne ; armements ; dans le public; Heine; le 28 juillet 1840 la colonne de juillet; M. Guizot ;
+
+Les Allemands ; stupéfaits ; effrayés ; menaces ; comme en i8i3 ; dans le fond ils désiraient la paix ; le roi de Prusse Frédéric-Guillaume IV; la convention du i5 juillet 1840; inquiets ; le parti libéral ; le Rhin ; l'unité allemande ;
+
+Nicolas Becker ; biographie; comment il composa le Rheinlied ; texte allemand, paru dans la Gazette de Trêves, le 18 septembre 1840 ; traduction française; Becker célèbre; honneurs; cadeaux; un petit volume en mars 184 1 ; envieux ; le Rheinlied contesté ; M. Jules Janin ; en 1840 succès du Rheinlied; en impression; sur le théâtre; en musique ; plus de deux cents compositions ; traductions ; premières traductions françaises, en Belgique ; une, en prose, dans le Journal de Belgique, dès novembre 1840 ; une traduction en vers ; the Morning Chronicle dès novembre une traduction anglaise en vers signée Charles White ; une traduction flamande de Theodor van Ryswyck ; Wamich une ode à la manière d'Horace, Rhenodia Beckeriana ; imitations; satire; Arndt, lorsque Thiers avait soulevé les Welches; sur la table du prince de Prusse, futur empereur Guillaume premier; le roi de Bavière, aux Allemands depuis 18^0 ; Georges Herwegh, le vin du Rhin ; Max Schneckenburger, en novembre 1840, die Wacht am Rhein ; musique de Karl Wilhelm ; texte allemand ; traduction; Hoffmann von Fallersleben, das Lied aller Deutschen ; parodies ; Becker chansonné ; Henri Heine, en 1844 ; répliques des libéraux allemands; Robert Prutz, le Rhin; poésies nettement internationalistes; Rudolph Gottschall, au Rhin;
+
+Lorsque la poésie de Becker fut connue en France au printemps de 1841, l'opinion publique avait tourné à la paix ; le roi; Thiers ; les événements en Orient; réflexions; les bourgeois eurent peur des révolutionnaires ; démission de Thiers; ministère Soult; Guizot; aboutissement pacifique; i3 juillet 1841, Convention des Détroits ; dès octobre 1840, crise virtuellement résolue ; à la Chambre politique [p. 242] intérieure, ministérielle ou antiministérielle ; hors la Chambre, polémiques « littéraires » ; le National; la Revue des Deux Mondes ; le Charivari ;
+
+La réponse de Lamartine ; le Rheinlied dédié à monsieur Alphonse de Lamartine ; le 16 mai 1841 ; le lendemain 17 ; opinions de Lamartine sur le conflit ; la religion napoléonienne ; la paix ; cosmopolitisme fraternel ; humanité ; compétent; voyage en Orient; discours sur l'Orient; une solution personnelle; un partage amiable de l'Orient turc: la Revue des Deux Mondes; numéro du premier juin 1841,
+
+la Marseillaise de la Paix;
+
+Notice introductive ; le Rhin allemand, traduction ; la Marseillaise de la Paix, — réponse à M. Becker, — texte,, daté de Saint-Point, 28 mai 18Ç1 ; dans les éditions de Lamartine ;
+
+Mal reçue; ouvriers; traductions allemandes, dont poète Freiligrath; Edgar Quinet ; la Gazette de Cologne ; le comte Le Noble Aubert du Bayet, capitaine de l'Empire; le National; le Charivari ; une parodie, la politique de M. de Lamartine; la Revue des Deux Mondes, numéro du i5juin 1841, une réponse de Quinet, le Rhin, à M. de Lamartine ; le Charivari du 11 juin, une riposte au Rheinlied ; le comte Le Noble Aubert du Bayet, capitaine de l'Empire, en une plaquette, le Rhin français ; Alfred de Musset ; dans la chronique parisienne de la Presse du 5 juin, le vicomte de Launay (madame Emile de Girardin) raconte l'origine de la poésie de Musset ; le texte; dans la Revue de Paris, du i5 juin 1841, intitulée le Rhin allemand; annonce; bien accueillie; fureur allemande; une réponse, en français, d'un Allemand, Kessels, à Cologne;
+
+Conclusion ; en France ; en Allemagne ; la paix armée ; mouvement allemand national ; unité allemande ; le prince de Metternich; le prince de Bismarck;
+
+Sommaire bibliographique; ouvrages généraux; documents, articles et mémoires; Becker et le Rheinlied ; Lamartine et Musset; [p. 243] Vingtième cahier de la quatrième série, un cahier jaune de 120 pages, bon à tirer du mardi 16 juin 1903 ;
+
+deux francs
+
+Affaire Dreyfus. — Cahiers de la Quinzaine ; — reprise politique parlementaire ;
+
+Je savais depuis longtemps que l'on préparait un recommencement, ou, comme on l'a nommée, une reprise de l'affaire Dreyfus; je pense que je le sus un des premiers, peut-être avant Jaurès; j'avais de bonnes raisons pour le savoir; mais comme je ne tiens pas à savoir des secrets, et que l'action ouverte sutlit amplement à notre activité, je n'en demandai pas plus; je ne demandai pas ce qu'on avait; je me laissai ainsi aller à l'impression qu'on avait plus, et plus solide, plus net, plus fait, que Jaurès n'a sorti. Car le discours de Jaurès était fait; mais ses preuves n'étaient pas faites. Elles étaient à construire. Elles étaient des éléments de preuve, matière à travailler, démonstrations à élaborer.
+
+Aux funérailles de Zola, aux obsèques de M. David Hadamard, beau-père de M. Dreyfus, des allusions fort claires, pour qui savait, avaient été faites au recommencement que l'on méditait. Dans notre vingt-et-unième cahier de la troisième série, bon à tirer du samedi 16 août 1902, si l'on veut bien se reporter à la consultation que notre collaborateur Bernard-Lazare nous donna sur la loi et les congrégations, datée de Paris, 6 août 1902, on y trouvera plusieurs phrases qui annonçaient déjà, et non moins clairement, pour qui savait, l'intention du recommencement. Page 207 : Je suis convaincu même, disait Bernard-Lazare, je suis convaincu même que si nous constatons tant d'incohérence chez la plupart de ceux, et non des moindres, qui ont participé au mouvement de jadis, dont tout le rythme d'ailleurs n'est pas accompli, c'est qu'ils ont oublié ces règles et ces principes dont je vous parlais. — Page 214 et page 2i5, dans un paragraphe capital :
+
+— Fait notoire, si nous faisons abstraction du Comité
+
+[p. 244] catholique, de ses adhérents, et de M. Goblet, tous les réactionnaires, de M. Drumont à M. de Mackau, de M. Méline à M. de Cassagnac, de M. François Coppée à M. Jules Roche, de l'abbé Gayraud à M. Jules Leniaître, de M. Cavaignac à M. Aynard, ont protesté au nom de la liberté violée. Les fractions diverses du parti républicain ont approuvé au nom des droits de la société civile et ont applaudi la légitimité de la force mise au service de ces droits. C'est là un fait grave, car il ne constitue rien moins que le renversement des positions prises dans ces dernières années. Il permet d'établir que l'attitude des politiciens dans une affaire où nous pensions que la justice seule était engagée fut motivée par des considérations extérieures, absolument étrangères à la justice même; et ce sera une raison désormais valable pour tous ceux qui veulent penser librement et logiquement développer leur pensée, de se séparer radicalement des professionnels de la politique et d'accomplir leur œuvre en dehors d'eux. —
+
+Cette phrase véritablement prophétique domine le débat, le double débat de la démagogie anticatholique et de la démagogie antidreyfusiste. La situation de Bernard-Lazare, qui était la nôtre, qui était celle
+
+Dossier de l'affaire Dreyfus depuis son recommencement. On sait que le comité catholique pour la défense du Droit prit parti dans la première affaire Dreyfus en temps utile pour la revendication de la justice et pour la manifestation de la vérité. Nous avons publié en leur temps plusieurs manifestations importantes de ce comité. Elles sont à confronter avec les manifestations contraires de M. Henry Bérenger et de tous les radicaux anticatholiques antidreyfusistes.
+
+dans le même cahier, dossier de l'affaire Dreyfus depuis son recommencement, d'après le Temps du lundi 20 avril une communication; le comité catholique pour la Défense du Droit, lettre à Jaurès, datée de Paris, le [p. 245] LES CATHOLIQUES FRANÇAIS
+
+iy avril igo3, adressée monsieur le député; ainsi présentée dans le Temps :
+
+Le comité catholique pour la Défense du Droit qui fut fondé, au cours de l'affaire Dreyfus, par quelques catholiques partisans de la revision, et ayant à leur tête M. Paul Viollet, membre de l'Institut, adresse à M. Jean Jaurès la lettre suivante :
+
+la lettre ; signatures ;
+
+Vient de paraître chez Storck, Paris et Lyon, en vente à la librairie des cahiers :
+
+Léon Chaîne. — Les Catholiques français et leurs difficultés actuelles, — un volume in-18 de 416 pages;
+
+trois francs cinquante
+
+Ce livre n'a pas été fait pour les besoins du moment, et quand l'auteur envisageait un recommencement de l'affaire il ne pensait nullement à utiliser le recommencement que l'on nous a fait depuis. Ce livre a reçu, contrairement à ce que l'auteur attendait, un accueil nombreux ; la presse en a beaucoup, et assez bien parlé. Il s'en est vendu un grand nombre d'exemplaires, cinq mille, nous écrit l'auteur, ce qui est énorme en France pour la première édition d'un livre honnête.
+
+Ce livre est évidemment un livre écrit par quelqu'un qui n'avait jamais écrit de livre; mais les livres écrits par de tels auteurs ont souvent un attrait particulier. C'est un livre à lire. Il est impossible d'avoir une idée même approchée du dreyfusisme et du jeu des partis envers le dreyfusisme si l'on n'a pas lu ce livre, parce que l'attitude et l'action des catholiques dreyfusistes fait une partie essentielle de la situation dreyfusiste et de l'action dreyfusiste, en face de l'antidreyfusisme radical. Dans l'amoncellement des documents et des renseignements produits par l'auteur, quelques erreurs se sont glissées, qui seront sans doute réparées [p. 246] dans la deuxième édition. L'auteur, maître Léon Chaîne, avoué près le tribunal civil, 90, rue de l'Hôtel-de-Ville, Lyon, donne et par son attitude générale, et dans son livre, l'impression d'un fort honnête homme.
+
+Avant-propos
+
+La Lettre d'un Catholique lyonnais à un Évèque sur l'attitude de la grande majorité de ses coreligionnaires dans l'affaire Dreyfus a été publiée par la Justice Sociale du 29 mars 1902.
+
+Elle a été reproduite in extenso par le Soir, le Signal, le National, le Petit National, l'Univers Israélite, le Haut- Rhin. Ce dernier, croyons-nous, est le seul journal départemental qui l'ait publiée en entier. Divers journaux de Paris et de province en ont donné des extraits. Elle a été vivement prise à partie par la Vérité Française, dans son numéro du 9 avril et, de nouveau, dans celui du 19 avril. La Revue Idéaliste, dans sa livraison du premier mai, a bien voulu lui en emprunter un fragment pour l'insérer sous sa rubrique « Opinions à recueillir ».
+
+Le numéro de la Justice Sociale du 29 mars 1902 a été adressé à NN. SS. les Archevêques et Évêques de France (à l'exception d'un prélat auquel il nous a paru convenable et discret de ne point le faire envoyer), à Messieurs les Curés de Paris et de Lyon, à d'autres ecclésiastiques distingués, à de hautes personnalités du monde des Lettres, des Sciences, de la Politique, à quelques parents et amis.
+
+Deux Évoques ont bien voulu nous envoyer à son sujet
+
+table de ce volume ;
+
+Lieutenant-colonel Picquart, — Vaffaire Henry- Reinach, Lausanne, le 2 juin ;
+
+Dossier de Vaffaire Dreyfus depuis son recommencement . — Le colonel Picquart a publié dans la Gazette de Lausanne l'article important que nous reproduisons ci-après. En tout état de la cause, l'article de M. Picquart est important pour l'histoire de l'affaire Dreyfus, et non moins important pour une histoire du dreyfusisme, que nous ne confondons pas I. [p. 247] AFFAIRE HENRY-REINACH
+
+avec L'histoire de l'affaire Dreyfus. A ce double titrr il doit entrer dans Le dossier que nous formons. Les journaux français qui se disent dreyfusistes n'ont donné de cet article que des citations insuffisant 3.
+
+Gazette de Lausanne et Journal suisse, fondée en 1798, numéro du mardi 2 juin.
+
+La collaboration du colonel Picquart à la Gazette de Lausanne est mensuelle. Son article paraît généralement le premier ou le deux. Exceptionnellement au mois d'avril, au moment du discours de Jaurès sur L'affaire, il envoya quelques communications sous forme de lettre, en dehors de ses articles habituels. La Gazette le laisse absolument libre des sujets à traiter. Il y a jusqu'ici parlé de questions militaires, historiques, et autres.
+
+Lausanne, le 2 juin
+
+La première chambre de la cour d'appel de Paris vient de confirmer, par un arrêt fortement motivé, le jugement du tribunal civil de la Seine, qui, le 12 juin 1902, dans l'instance introduite par madame veuve Henry, avait condamné M. Joseph Reinach et le gérant du journal le Siècle, à 5oo francs de dommages-intérêts chacun, pour diffamation.
+
+Ce procès remonte à plus de quatre ans. Madame Henry avait poursuivi d'abord M. Reinach devant la cour d'assises, mais l'amnistie arrêta l'action pénale dans cette affaire, comme dans toutes celles du même genre, et le procès avait dû être repris au civil, sur nouveaux frais.
+
+On sait que M. Joseph Reinach avait accusé Henry d'être un traître, complice d'Esterhazy. Dès le mois de novembre 1898, dans le journal le Siècle, il avait émis cette allégation sous forme d'hypothèse. Mais bientôt, jugeant que l'opinion était suffisamment préparée, il donnait à son accusation un caractère formel.
+
+Dans le Siècle du 6 décembre 1898, il écrit en effet :
+
+une annonce ; quelques commentaires ; Couverture : emprunt des cahiers; [p. 248] Vingt-et-unième cahier, premier cahier supplémentaire, de la quatrième série, un cahier jaune de 96 pages, bon à tirer du mardi 21 juillet 1903 ; deux francs
+
+Edgar Quinet;
+
+Edgar Quinet — i83i; portrait au crayon par Flora Gèraldy ;
+
+Henry Michel, Edgar Quinet;
+
+Nous reproduisons ci-après la leçon d'ouverture, — 9 décembre 1902, — du cours professé en Sorbonne par M. Henry Michel. M. Henry Michel fait en Sorbonne le cours d'histoire des doctrines politiques. Après avoir étudié, les années précédentes, le réveil de l'idée libérale sous la Restauration ; la poussée de l'idée démocratique sous la Monarchie de Juillet, son avènement avec la Révolution de Février; la crise de 1849-01, il a choisi pour sujet, en 1901- 1902, la contribution de Michelet et celle de Quinet à l'idée démocratique, dans la période 1820-1801. Il voulait, cette année-ci, les étudier, tous deux, de 1862 à la fin de leur vie. 11 a pu remplir son programme, pour Quinet, avant Pâques. U a commencé, pour Michelet, à la rentrée de Pâques, mais, après la première leçon, il a été interrompu par la maladie. L'an prochain il a déjà annoncé, comme sujet, les idées politiques d'Auguste Comte et leur influence. Il est donc probable qu'il ne reviendra pas sur la fin de Michelet. Il a l'intention de publier ce cours sur Quinet. Il a l'intention aussi de publier les cours précédents. Il achève, en ce moment, un gros volume sur la loi Falloux, qui contient des documents inédits, et qui jettera quelque jour sur la question de la liberté d'enseignement, historiquement ; c'est une partie du cours sur la réaction de i849-5o. Sauf imprévu, ce volume paraît en novembre.
+
+M. Henry Michel a bien voulu relire pour les cahiers les épreuves de cette leçon.
+
+[p. 249] Henry Michel, — Edgar Quinet;
+
+La démocratie a célébré, en 1898, le centenaire de Michelet, poète, historien, moraliste, àme plébéienne et française, qni, mieux qu'aucune autre, a su parler du peuple de France. La démocratie doit à Edgar Quinet, au citoyen fidèle et intègre, au républicain exemplaire, qui a poussé jusqu'à l'héroïsme le dévouement à ses idées, au grand cœur, au vaste et puissant esprit, à l'intrépide confesseur de l'idée laïque que fut Edgar Quinet, même récompense, mêmes honneurs.
+
+Michelet est plus populaire. Quinet a exercé sur la marche des événements et des idées une influence qui, pour avoir été lente à se produire, et pour ne pas avoir encore dit sori dernier mot, n'en est pas moins très profonde. Je voudrais adresser ici à l'opinion, aux pouvoirs publics, aux militants de l'idée démocratique et du progrès social, un pressant appel. Il faudrait que, le 17 février prochain, (1) le centenaire d'Edgar Quinet fût célébré en grande pompe. L'homme et l'œuvre en sont dignes.
+
+L'homme, je ne le considère pas dans la riche variété de ses dons. Je n'entends parler que du philosophe politique. Comment s'est-il formé? Quelle est la dominante de son tempérament moral, la tendance caractéristique de sa pensée, et, si l'on peut dire, l'allure naturelle de son âme?
+
+Le père d'Edgar Quinet, mathématicien distingué, chercheur original, était commissaire des guerres à l'armée du Rhin. Quand l'enfant eut trois ans, madame Quinet alla rejoindre son mari à Wesel. (2) Ils y habitèrent un palais
+
+(1) Edgar Quinet est né à Bourg, le 17 février 1803 (et non à Strasbourg, comme l'ont dit les biographes allemands). Il est mort à Versailles le 27 mars 1875.
+
+(2) Ces détails sont empruntés à l'autobiographie que Quinet nous a laissée sous ce titre : Histoire de mes idées. Cette autobiographie,
+
+[p. 250] Daniel Halévy
+
+rempli de soldats. C'étaient des cavaliers qui revenaient d'Austerlitz. Ils prirent l'enfant en affection. L'enfant, de son côté, ne voulait pas les quitter. Il mangeait à la gamelle. Il allait au fourrage sur un grand mouton, bridé, harnaché. Il revenait en ville avec le régiment, au son de la trompette. Puis il faisait la litière, garnissait le râtelier de sa bête,
+
+trois paragraphes ;
+
+Daniel Halévy, — Michelet et Quinet;
+
+Ils se rencontrèrent chez Cousin, un matin de mai 1825. Michelet, jeune homme de vingt-sept ans, avec des cheveux gris, un corps souffreteux, une physionomie nerveuse ; Quinet, à vingt-deux ans, plus impétueux qu'un enfant, grand, fort, magnifique, l'air plus militaire que professoral. Ils s'intéressèrent l'un l'autre et sortirent ensemble. Ils avaient un penchant commun pour la philosophie de l'histoire, où tous deux reconnaissaient un merveilleux progrès depuis Démosthènes jusqu'à Royer-Collard. Michelet traduisait Vico, et Quinet, Herder. Ils causèrent de leurs grands hommes, puis de maints sujets. Michelet projetait de longues suites d'études : une histoire romaine, puis toute une histoire de France ; Quinet avait des voyages en tête, — entre autres une certaine excursion en Angleterre dont « l'idée seule, écrit-il, lui faisait aimer la vie ». Avant de
+
+écrite en 1858, ne concerne que la jeunesse de Quinet, et s'arrête à sa dix-septième année. L'Histoire de mes idées forme le tome XV0 des Œuvres complètes d'Edgar Quinet dans l'édition Hachette. C'est à cette édition que je renvoie, sauf pour les Lettres d'Exil (4 volumes Galmann-Lé vy) .
+
+Tous les éléments d'une biographie complète se trouvent dans les ouvrages de madame Edgar Quinet : Mémoires d'Exil (première et deuxième séries), Paris : journal du Siège, Sentiers de France, Edgar Quinet depuis l'Exil, Cinquante ans d'amitié (avec les lettres de Quinet à Michelet). M. Valès, professeur d'histoire au lycée Voltaire, prépare une vie d'Edgar Quinet qui va paraître incessamment, et où il utilise, outre les pièces imprimées, des manuscrits encore inédits de madame Quinet.
+
+[p. 251] MICHELET ET QUI NET
+
+se quitter ils prirent rendez-vous pour les jours suivants, et leurs vies étaient liées.
+
+Ce ne fut pas vers l'Angleterre que se dirigea Quinet, mais vers l'Allemagne, la douce et savante Allemagne d'alors. Il y étudie Schelling, Hegel : « Notre philosophie de l'histoire me semble encore tout à fait jeune, écrit-il à Michelet, jeune comme nous, et je me réjouis de voir combien il nous reste à travailler. » Il lui communique ses découvertes et ravi d'être toujours compris par son ami : « Que les liens se resserrent, s'écrie-t-il, à mesure que la pensée se développe !... Aimons-nous dans la science et nous ne nous perdrons jamais. »
+
+Michelet, cédant aux instances de Quinet, vint à Heidelberg. Ce fut une occasion de conversations infinies, commencées à voix basse dans la bibliothèque, continuées en promenade à travers bois et prolongées jusqu'à la nuit dans les rues de la petite ville universitaire. Ces heures d'ivresse intellectuelle scellèrent leur intimité, et ils se séparèrent avec une tristesse un peu sentimentale. « Après vous avoir quitté, écrit Quinet à Michelet, j'ai voyagé pendant la nuit, à pied sur les bords du Rhin. Il me fallait cela après votre départ. »
+
+Michelet, pris de passion pour l'Allemagne, s'en était allé vers Bonn et Francfort. Quinet formait des projets nouveaux : il voulait voir la Grèce, qui était en révolte et où l'on se battait. Son prudent ami cherchait à l'en dissuader : « Cela n'est-il pas bien imprudent?... » Mais Quinet n'avait nulle peur du danger. Il obtint une mission, partit, chevaucha dans le Péloponèse dévasté, vit les ruines d'Athènes et le désert de Sparte, puis s'en revint « l'air hâve, hirsute d'un prisonnier de guerre », et plus heureux qu'il n'avait jamais été.
+
+Le charmant jeune homme s'établit à Paris et tous les mondes le fêtèrent. Il fréquenta madame Récamier et son petit cercle, M. de Gérando et les philhellènes, et toute la société libérale du « Globe »; depuis Guizot jusqu'à Sainte- Beuve et Pierre Leroux. Mais le plus souvent il dînait chez Michelet qui, mal portant et casanier, sortait peu. « Si je ne te dis rien de lui, [p. 252] Gabriel Trarieux
+
+Gabriel Trarieux, — Edgar Quinet ;
+
+« J'ai choisi le silence, le monde a choisi le tumulte. J'ai « choisi la justice, et le monde, l'iniquité. J'ai préféré la « liberté, et le monde a préféré l'esclavage. J'ai aimé la « lumière, et le monde, les ténèbres. J'ai aimé la vérité, et « lui, le mensonge. Il est juste, il est bon, il est sage que a nous habitions aux deux bords opposés, lui dans ce qu'il « appelle la fête, moi dans ce qu'il appelle le deuil ; lui « dans ce qu'il nomme la vie, moi dans ce qu'il nomme la « mort. »
+
+Par ce chant de Merlin au sépulcre, Edgar Quinet a résumé le sens général de sa destinée, le secret de sa force et de sa douleur.
+
+D'autres ont eu la gloire sonore, la chaude acclamation des foules, le sourire délicieux du monde. Celui-ci a fait un effort immense dont jamais il ne fut payé que par la joie intérieure. Hanté d'un grand songe d'artiste, il n'a su qu'à demi le réaliser. La lumière hellénique d'un Chateaubriand, la fièvre païenne d'un Michelet, la splendeur verbale d'un Flaubert lui ont trop souvent fait défaut. Malgré des pages admirables, ses poèmes, Ahasvérus, Merlin l'Enchanteur, Napoléon, qui embrassent tous les horizons de l'histoire et de la légende, restent éclipsés par les Martyrs, la Montagne et la Mer, saint Antoine. Passionné de la chose publique, il resta sans action sur elle. Il en fut violemment séparé pendant dix-huit ans de silence. L'exil, qu'un Hugo, tout bouillant, peuplait d'innombrables fanfares, fut pour lui la prison, le suaire. Il rentra dans le deuil national. Et, même alors, sa voix mesurée ne domina point le tumulte. Toute sa vie il appartint à cette noble famille de Taciturnes qui entreprennent sans espoir et, sans réussir, persévèrent. Son pain de chaque jour fut la Vérité.
+
+La Vérité l'en récompense. Elle donne à ce pur, à ce juste, qui, dans les temps les plus obscurs, prédit les retours de l'Idéal, la résurrection partielle qu'il mérite, qu'il eût souhaitée. Comme une source souterraine, sa pensée jaillit devant nous. On s'étonne de sa vertu fraîche, de sa puissance régénératrice. Après trente ans de vie orageuse, mais [p. 253] soutenue d'un salubre espoir, la France républicaine, en Quinet, se plaît à saluer son prophète, annonciateur dans le passé et messager pour l'avenir.
+
+Approchons-nous de cette rare figure et voyons comme elle s'est formée. Dans le plus vivant de ses livres, où la grâce enjouée du récit colore l'amertume du sage, Quinet nous conte, avec son enfance, l'histoire morale du siècle au lendemain de la Révolution. C'est d'abord la vie solitaire parmi les marais de Certines quand chacun, après tant d'orages, ne songeait plus qu'à chercher un abri. Là, entre un père démocrate,
+
+Quelques textes, choisis et présentés par Daniel Halévy;
+
+Edgar Quinet, — Quelle est la raison d'être de l'enseignement laïque;
+
+\[passage extrait de l'Enseignement dupeuple, petit ouvrage publié en i85o; Edgar Quinet y détermine l'idée d'un service public d'éducation laïque ; Œuvres complètes, tome XI, page 118;]
+
+Répondez donc une fois clairement à ceci : Sur quelle base repose l'enseignement laïque en France? Vous ne pouvez espérer ni grandeur, ni puissance, ni ordre, aussi longtemps que vous n'aurez pas tranché cette question. Dans la confusion établie entre la théologie sacerdotale et la science humaine, qu'arrive-t-il ? L'instituteur laïque, en intervenant dans l'Église, y fait entrer l'hérésie. Le prêtre, en intervenant dans l'école, y fait entrer la servitude. Que faut-il donc faire ? Les séparer.
+
+Quoi! le sacerdoce n'aurait plus rien à faire dans les écoles ! il n'aurait plus les yeux ouverts sur les générations nouvelles ! Quelle impiété ! Je dis, moi, que c'est le seul moyen de respecter, tout ensemble, la liberté de conscience et la liberté des cultes.
+
+La grande prétention du sacerdoce est qu'il n'a
+
+[p. 254] Edgar Quinet, — une lettre à monsieur Henri Martin, à Paris, datée de Bruxelles, janvier i85/f ;
+
+insérée dans le tome premier des Lettres d'Exil, page n3;
+
+Cher ami. Voici une année nouvelle, et ce que nous devons souhaiter à tous, ce sont, il me semble, des idées nouvelles et vraies, qui nous rajeunissent. Nous avons tous notre confession à faire pour le passé, vous peut-être moins que personne. Pour moi je me confesse franchement d'avoir vu autrefois dans le napoléenisme un élément de liberté qui n'y a jamais été. Cet homme a tout foulé, tout écrasé, il a mis l'humanité en poussière; il a ainsi jeté l'Europe dans le chemin de l'égalité, mais d'une égalité matérielle/ servile, dégradée, et cette progression, si elle continuait, aurait pour dernier terme un troupeau, un maître.
+
+Voilà sur ce point ce que les événements ont montré. Je le reconnais, je l'avoue et, non content de cela, je le publierai très haut. Mais si telle est ma confession, il me semble que beaucoup d'autres ont à faire des aveux de ce genre et même beaucoup plus graves. Vous avez eu la bonne fortune et le bon esprit de ne pas porter de système dans l'Histoire de France et par là vous avez
+
+Edgar Quinet, — Un peuple peut-il vivre sans religion et sans philosophie ? Profession de foi du Vicaire savoyard ;
+
+chapitre II du Livre cinquième de la Révolution ;
+
+Tous les changements qui avaient éclaté chez d'autres peuples étaient le développement d'une certaine institution du passé. La Révolution d'Angleterre s'appuie sur l'Eglise anglicane; celle des États-Unis, sur les traditions presbytériennes ; celle de Hollande, sur la foi nouvelle dans le calvinisme; ainsi des autres. En France, la Révolution ne peut être le développement ni de la royauté ni de l'Eglise. Ne pouvant adapter l'édifice nouveau à aucune des pièces importantes de l'édifice ancien, il s'agit de chercher une base qui n'ait rien de commun avec la tradition. Là est la [p. 255] BIBLIOGRAPHIE
+
+grandeur, la sublimité, et en même temps le péril de la Révolution française.
+
+Comme l'ancienne Eglise ne fournissait la base d'aucune des innovations, on se trouva par la force des choses contraint de chercher ce fondement dans la philosophie. Pour la première fois dans le monde, la philosophie dut tenir lieu d'institution, de croyance et d'archives. Elle avait jusque-là fécondé, remué quelques rares esprits dans la solitude, il fallait qu'elle descendît sur la place publique, qu'elle devînt l'âme même, ou plutôt l'Égérie d'un peuple.
+
+Par ce peu de mots, on voit déjà combien tout était nouveau, et quelle expérience inouïe allait se faire sur une nation.
+
+Il fallait que la philosophie transformât l'ancienne religion ou que la philosophie devînt
+
+Albert Valès, — Bibliographie ;
+
+La bibliographie suivante a été relue sur épreuves et établie pour la deuxième partie par M. Albert Valès.
+
+M. Albert Valès, professeur d'histoire au lycée Voltaire, a, pendant les quinze dernières années de la vie de madame Edgar Quinet, revu en manuscrit ou en épreuves, ou à ces deux titres, soit les œuvres d'Edgar Quinet que madame Quinet éditait, — les deux derniers volumes des Lettres d'Exil, — soit les propres ouvrages de madame Edgar Quinet. C'est à M. Valès que madame Edgar Quinet a laissé le soin de ses papiers et des papiers de Quinet qui ne sont pas à la Bibliothèque nationale. M. Valès a collaboré au volume : Edgar Quinet, extraits de ses œuvres, publiés à l'occasion du centenaire, 17 février 1903, par la Société Edgar Quinet, propriétaire des œuvres, dont M. Valès fait partie. Cette collaboration a consisté à participer, avec quelques personnes, au choix et aux coupures, et à rédiger la notice biographique.
+
+La Société publiera très prochainement, chez Hachette, une biographie de Quinet en deux cents pages environ, que M. Valès a presque Uni de rédiger. Le ton est celui d'une œuvre de vulgarisation adressée au grand public, mais elle est faite exclusivement d'après les sources.
+
+[p. 256] Enfin, M. Valès a entrepris une thèse sur Edgar Quinet, sa vie et son œuvre, qui sera terminée dans deux ou trois ans, et pour laquelle il compte tirer parti des documents inédits qu'il a à sa disposition, et qui ne sont pas encore entièrement recensés.
+
+Œuvres complètes ; œuvres inédites ; travaux relatifs à Quinet ;
+
+de la reproduction publiée en tête de ce cahier, Edgar Quinet i83i, portrait au crayon par Flora Géraldy, un tirage à part, sur grand papier, deux francs
+
+Vingt-deuxième cahier, deuxième cahier supplémentaire, de la quatrième série, un cahier jaune de 120 pages, bon à tirer du mardi 25 août 1903 ;
+
+deux francs
+
+Cahiers de courriers, — Maurice Kahn, — courriers de Macédoine;
+
+Paris, samedi 22 août igo3
+
+Ce cahier de courriers n'est pas un livre, mais un recueil d'articles (1) écrits au cours d'un voyage hâtif et inconfortable. Leur premier défaut est d'avoir été écrits au jour le jour, leur mérite d'avoir été rédigés sur place.
+
+Je ne me risquerais point à faire un livre, aprè\s deux mois de séjour dans un pays aussi vague (2) que la Turquie, et sur une question aussi compliquée que la question macédonienne. Un volume d'ailleurs ne suffirait pas. Plusieurs volumes seraient nécessaires. Mais il faudrait posséder la question à fond. Ce n'est pas encore mon cas.
+
+(1) Ils ont paru dans le Temps, de mars à mai, sous le titre peu adéquat, et que je n'avais pas choisi, de d travers la Macédoine.
+
+(2) La Turquie est un pays où « deux et deux font environ quatre ». Moravitz, les Finances de la Turquie. — Définition admirable de justesse.
+
+### COURRIERS DE MACEDOINE
+
+[p. 257] Je sais toute mon ignorance. Je l'ai souvent bénie. Elle m'a rendu le plus grand service. Elle m'a permis de voir sans être influencé.
+
+En débarquant à Salonique, je ne connaissais rien de la Macédoine, rien de la Turquie, rien de la question d'Orient. J'exagère un peu, mais pas beaucoup. J'avais lu, naturellement, l'excellent exposé de la question macédonienne, fait d'une façon si claire, si complète et si impartiale par M. Georges Gaulis dans Pages Libres, (i) J'avais lu du même auteur un article intitulé Bulgarie et Macédoine. (2) Je connaissais le Livre jaune (3) publié par M. Delcassé. Enfin j'avais entendu à Athènes, pendant près d'un mois, la critique ardente de ce même Livre jaune, auquel les Grecs ne reprochaient rien moins que mauvaise foi, mensonges, faux ...
+
+Donc je ne savais rien. Mais j'étais averti. Le Livre jaune et les politiciens grecs m'avaient présenté deux thèses contradictoires. Je me méfiais, et des uns et de l'autre. Ignorant et méfiant, j'étais, je crois, en excellente posture pour apercevoir la vérité. En outre je la recherchais passionnément, et sans autre intérêt que celui de la découvrir.
+
+Désireux avant tout d'exposer des faits précis, j'ai dû nécessairement limiter le champ de mes investigations. Je me suis occupé fort peu de la politique des Puissances. Je ne me suis pas occupé du tout de la question ethnographique, et j'ai renoncé sans regrets à dresser une statistique nouvelle des différentes populations chrétiennes de la Macédoine : je n'aurais pas abouti sur ce point à plus d'exactitude que mes devanciers. Enfin j'ai négligé de parti-pris le détail des rencontres journalières, toujours les mêmes, et toujours aussi obscures, entre les bandes bulgares et la troupe turque. Il en était invariablement de toutes ces affaires comme de l'affaire d'Ichtip, que j'ai choisie pour exemple : deux versions contradictoires circulaient, toutes deux « officielles », émanant la première des autorités
+
+(1) Numéro 109, du 31 janvier 1903.
+
+(2) Revue de Paris, du premier novembre 1902.
+
+(3) Documents diplomatiques, Affaires de Macédoine.
+
+[p. 258] turques, la seconde du consulat ou de l'évêché bulgares, et entre lesquelles on ne pouvait discerner la vérité.
+
+J'ai concentré mon attention sur ce que je pouvais voir par moi-même. Je me suis mis en contact direct avec les choses et avec les hommes. Aux uns et aux autres j'ai demandé les causes profondes et permanentes de la situation. J'ai rapporté les faits qui m'ont crevé les yeux. J'ai transcrit les propres paroles qui m'ont été dites. J'ai fort peu jugé et ne suis intervenu que pour restituer l'indéfinissable, pour essayer de conserver aux choses leur couleur, aux paroles leur sonorité vécue.
+
+Je ne me flatte point d'avoir atteint à la vérité. Mais le mécontentement général que j'ai provoqué m'a été la plus douce des satisfactions : les Turcs m'ont trouvé bulgarophile ; les Bulgares, encore indulgent aux Turcs ; les Russes, peu aimable pour les Slaves ; les Grecs, trop favorable au panslavisme. Cette unanimité m'assure du moins que je suis resté impartial.
+
+La sincérité que j'ai apportée à mon travail, la conscience avec laquelle j'ai mené mes différentes enquêtes, me donnent à penser que ces documents pris sur le vif sont à leur place dans la collection des cahiers.
+
+Quelques soins que j'aie pris de contrôler scrupuleusement tous mes renseignements, plusieurs erreurs se sont glissées dans mes articles. Je les ai respectées et j'ai signalé toutes celles qui sont venues à ma connaissance. J'ai corrigé seulement les fautes d'orthographe, d'impression et de ponctuation. Pour le reste je n'ai rien ajouté, rien retranché, rien modifié. Je me suis contenté d'indiquer en note l'origine de l'erreur commise, ou dans quelle mesure l'assertion, sans être absolument erronée, cependant ne laisse pas de n'être pas absolument exacte.
+
+J'ai le devoir, en terminant, et je ne veux pas manquer au plaisir, de remercier tous ceux — fonctionnaires, publicistes, diplomates et consuls, Turcs et Européens — qui m'ont aidé à me reconnaître dans l'inextricable confusion d'intérêts qu'est la Macédoine. Nos consuls français me permettront de leur consacrer un souvenir particulier : c'est [p. 259] une rare fortune pour le voyageur que de rencontrer le concours efficace et l'accueil réconfortant de M. Steeg à Salonique, de M. Choublier à Uskub, de M. Gautier à Monastir.
+
+Je tiens enfin à dire ici un mot personnel de reconnaissance à M. Georges Gaulis, qui fut longtemps correspondant du Temps à Constantinople, et qui a accompli avant moi plusieurs voyages dans les pays balkaniques. J'ai trouvé partout les traces de son passage; et les souvenirs qu'il avait laissés n'ont pas peu contribué à faciliter mon séjour et mon travail sur cette terre lointaine et si atrocement malheureuse.
+
+Maurice Kahn
+
+Les réformes à Monastir. — L'opinion et les réformes. — Les bandes et l'action des comités. — Lenteurs administratives. — Conversation avec Riza pacha. — Monastir, vendredi 6 mars;
+
+Le mouvement de l'opinion publique, quant aux réformes, n'est pas encore absolument net. On attend. En dépit de quelque flottement, il semble cependant que la note austrorusse et l'iradé impérial soient plutôt favorablement accueillis. Les représentants des Puissances estiment que les réformes sont de nature à rétablir la paix en Macédoine. Les Turcs sont enchantés : les fonctionnaires avouent leur joie devant la perspective de toucher leurs appointements régulièrement. Les Grecs sont satisfaits. Ceux que j'ai rencontrés la semaine dernière à Athènes repoussaient les réformes. « Des réformes en Macédoine, disaient-ils, ce serait le prélude d'une annexion bulgare! Nous voulons bien des réformes, mais des réformes générales qui profitent à tous les Grecs de toutes les provinces de la Turquie, Epire, Thrace, les îles... » Et ils partaient en guerre contre les réformes avant de savoir en quoi elles consisteraient. Les Grecs d'Athènes, politiciens et chauvinistes à outrance, sont-ils aujourd'hui convertis aux réformes? Je ne sais. Mais la population grecque de Macédoine est satisfaite. Elle pense que, si la Porte tient ses promesses, l'agitation bulgare cessera, et elle espère être enfin débarrassée des [p. 260] comités, dont elle souffre autant que de la mauvaise administration turque. La population bulgare serait également satisfaite. Elle est très malheureuse : le peu qu'elle obtiendra lui sera précieux.
+
+La Bulgarie officielle est méfiante. Elle ne croit pas que les réformes soient exécutées. Elle regrette que le contrôle des Puissances ne s'exerce pas d'une façon efficace sur l'inspection générale nouvellement créée. Elle demande où sont les garanties.
+
+Quant aux comités, il est clair que les réformes ne font point du tout leur affaire. Les bandes, qui s'étaient tenues tranquilles dans le vilayet de Monastir depuis une vingtaine de jours environ, ont recommencé leurs exploits.
+
+Dimanche dernier, premier mars, à Ljoubona, — caza de. Presba, — une bande ayant été signalée, la gendarmerie vint l'attaquer, sous le commandement du capitaine Osman-Aga. La bande se réfugia dans deux maisons se faisant vis-à-vis, tandis que les habitants, bulgares, du village voisin, — Prototchina, — occupaient les hauteurs et faisaient feu sur la gendarmerie, laquelle, prise ainsi entre deux feux, dut céder la place : deux gendarmes avaient été tués, un blessé. Le vali de Monastir avait envoyé une troupe de renfort commandée par un major, Riza bey. Lorsque cette troupe arriva à Ljoubona, la bande avait disparu, et les habitants de Prototchina avaient abandonné leurs maisons, sans doute pour suivre la bande, dont cette journée aurait donc sensiblement accru la force. Le chef de la bande, Kotté, a été blessé ; un homme tué. On dit
+
+L'œuvre de Hilmi pacha à Uskub. — Uskub, lundi 16 mars; une note additionnelle ; quatre objections de Hilmi pacha; sur le déplacement des fonctionnaires ; sur la réforme financière ; sur la situation du paysan ; sur le respect et l'attachement de l'inspecteur pour son souverain;
+
+Ce que l'on dit en Serbie. — Belgrade, dimanche 22 mars ;
+
+Chez les révolutionnaires bulgares. — L'Organisation intérieure et les comités macédoniens. — Sarafof et Tzontcheff. — Trois dangereux personnages : Mikhaïlowski, [p. 261] Tatartcheff, Radeff. — Y aura-t-il une insurrection? — Des garanties, s. v. p. — Sofia, samedi 28 mars ;
+
+L'affaire d'Ichtip. — Uskub, mercredi premier avril ;
+
+En wagon. — Uskub, dimanche 5 avril;
+
+Une après-midi à Mitrovitza. — Doux pays. — M. Chtcherbina. — Mitrovitza. — La troisième commission. — Un tour dans le quartier serbe. — L'hôtel Risto. — Uskub, mercredi 8 avril;
+
+Les bandes. — Uskub, dimanche 12 avril;
+
+Le fond de la question. — Insécurité et misère. — Une maison à une heure d'Uskub. — Le marché de Soiia. — Difficultés d'une enquête. — Grande et petite propriété. — Trois modes d'exploitation. — Un bail entre propriétaires et ouvriers, Monastir. — Concurrence et émigration. — Transformation de la propriété. — Travaux nécessaires. — Améliorations projetées. — Les charges d'un village. — Le budget d'une famille. — Conclusion. — Uskub, mercredi i5 avril;
+
+Les attentats de Salonique . — Les responsabilités. — La répression. — Salonique, vendredi i5 mai;
+
+Note bibliographique ; documents; études; revues; ouvrages de propagande ;
+
+De la quatrième série nous avons, à la date d'aujourd'hui, un nombre de collections complètes restreint ; depuis le premier janvier 1904 nous vendons ces quatrièmes séries complètes un prix sensiblement égal au total des prix marqués, soit Vune trente-cinq francs
+
+Aussitôt que ces collections complètes de la quatrième série seront en voie d'épuisement, leur prix sera porté l'une à cent francs [p. 262] CINQUIÈME SÉRIE
+
+Premier cahier de la cinquième série, un cahier jaune de 120 pages, bon à tirer du mardi i3 octobre 1903 ;
+
+deux francs
+
+Henri Dagan. — V Oppression des juifs dans l'Europe orientale, — les massacres de Kichinef et la situation des prolétaires juifs en Russie; dédié à la mémoire de Bernard-Lazare ;
+
+l'oppression des juifs dans l'Europe orientale ;
+
+Pendant que les chrétiens orthodoxes célébraient leurs Pâques, au mois d'avril dernier, une émeute sanglante éclatait dans la ville de Kichinef, en Bessarabie. Des scènes sauvages qui égalent en horreur les tueries du Moyen-Age et des temps barbares se déroulaient, en plein jour, sous l'œil indifférent des autorités russes.
+
+La gravité de ces faits, leur répercussion dans l'Europe entière, leur signification sociale nous ont déterminé à écrire ce cahier. Il renseigne sur les événements récents et antérieurs ; il éclaire la situation générale du prolétariat russe; il expose les prétextes des conflits et leurs causes profondes; il suggère, ou peut suggérer, des idées, — plus précises que les idées courantes, — sur la nature des déchirements sociaux, présents ou futurs.
+
+Henri Dagan
+
+[p. 263] LES MASSACRES DE KICHINEF
+
+les massacres de Kichinef et la situation des prolétaires juifs en Russie ;
+
+LES PERSÉCUTIONS ET MASSACRES ANTÉRIEURS l88l-l882
+
+A l'avènement d'Alexandre III, le parti vieux-russe aggrava la politique de réaction qu'il avait entreprise sous Alexandre II, lequel inclinait à concéder quelques réformes. Sans doute, il serait inexact de dire que ce parti fut l'auteur exclusif des persécutions qui marquèrent la lin de l'année 1881 et le commencement de 1882. Mais on peut affirmer qu'il les encourageait, directement, par son attitude et son système législatif.
+
+Un grand nombre de juifs furent égorgés, plusieurs centaines de milliers furent ruinés. Et l'on vit d'Ekatérinoslaf à Vilna la terreur et la panique s'emparer des populations, qui fuyaient en masse au delà des frontières. Quand on demandait aux émeutiers pourquoi ils couraient ainsi sus aux juifs, ils répondaient : on dit que notre petit père le tsar le veut ainsi. (1) La suggestion administrative était manifeste.
+
+Les maux qu'ils avaient soufferts attirèrent aux juifs les calamités des lois d'exception.
+
+Ce furent les célèbres Lois de mai 1882, dont le général Ignatief fut l'auteur. En voici
+
+Les persécutions et massacres antérieurs, 1881-1882;
+
+Lois de mai 1882, texte ; tableau des persécutions qui eurent lieu du mois de décembre 1881 au mois de juin 1882 ; mouvement de protestation en Europe; grand meeting du premier février 1882 convoqué par le Lord Maire de Londres au Mansion-House ; appel du comité parisien, Victor Hugo président.
+
+(1) Les Juifs russes, par Léo Errera, professeur à l'Université de Bruxelles; Falk éditeur, Bruxelles.
+
+[p. 264] Henri Dagan
+
+Les persécutions de 1890, 1891, 1892 et 1893 ;
+
+Ordonnance du 22 avril 1890; les effets, lettre publiée par le Times du 5 mai; circulaire de M. Jurkovski, directeur de la police ; nouvelles instructions du même ; instructions exécutées ; Kief, expulsions ; autres expulsions; Kalouga, expulsions, d'après le correspondant du Times du 5 mai ; circulaire du gouverneur de Saint- Pétersbourg, datée du i5 mars 1891, portant sur les enseignes des magasins juifs; troubles àElisabethgrad; émeutes à Gharaïevo ; circulaire du commissaire M. Ivachenko; graves émeutes à Starodoub; autres persécutions; le tribunal de Kief, Kievlamin du 23 janvier; autres émeutes, dans les gouvernements de Saratof et de Pensa, Neuzeit du i5 janvier 1892, à Samozansk et à Kerson; désordres à Yousofka, Odesski Listok du 21 octobre -2 novembre; ordonnance du ministre de l'intérieur aux gouverneurs, 14-26 janvier 1893, Odesski Listok du 3o janvier-n février 1893; exécutions ;
+
+Les massacres de Kichinef, avril 1903 ;
+
+Kichinef; l'assassinat de Rybalenko; campagne de Bessarabetz ; instruction; commission; les massacres; lettre d'un correspondant des Novosti, numéro des 14-27 avril; récit d'un témoin oculaire; récit du journal Viedomosti, numéro du i5-28 avril, correspondance de Kichinef; extraits d'une lettre particulière; détails empruntés au Peterbourgskia Viedomosti; renseignements fournis aux Novosti, 23 avril -6 mai; la version de Bessarabetz; appréciation du Drapeau; récit du journal Voskhod, numéro du 24 avril- 7 mai, interdit par une ordonnance du ministre de l'intérieur en date du 18 avril, dont la teneur; passages de l'article incriminé ; interdiction du Bravo ; extraits de lettres particulières, citées par Roubanovitch dans Pages Libres;
+
+L'opinion en Europe;
+
+Ordre du jour de la plupart des grands écrivains et publicistes russes ; télégrammes des chrétiens de Moscou [p. 265] LES PROLETAIRES JUIFS EX RUSSIE
+
+au maire de Kichinef ; extrait d'une lettre adressée par Tolstoï à un israélite; opinion de Maxime Gorki; à Paris réunion du i5 mai, ordre du jour; à Bruxelles, meeting; appel du Bureau socialiste international; discours de M. Roosevelt;
+
+Les explications du gouvernement russe;
+
+Circulaire officielle adressée par M. de Plehwe aux gouverneurs, maires et chefs de police; plusieurs inexactitudes de cette circulaire; sur la situation économique des juifs, le Peterbourgskia Viedomosti; sur les responsabilités, Voskhod; sur l'inaction de la police et des autorités, d'après le Times du 18 mai, circulaire confidentielle que M. de Plehwe aurait adressée au gouverneur de Kichinef; les juifs de Doubossary; sur l'attitude de la police, extraits d'une lettre particulière ;
+
+Prétextes des troubles ;
+
+L'accusation de meurtre rituel; résumé très sommaire de la question ; Thomas de Cantimprey ; accusations contre les chrétiens dans l'antiquité ; apologie des chrétiens ; exemples d'accusations politiques; interdiction biblique de consommer le sang; interdiction talmudique; autres protestations ;
+
+Les causes de l'antisémitisme en Russie. — La situation juridique des juifs ;
+
+Causes générales et économiques. — Conflit permanent d'intérêts; législation d'exception; résumé très sommaire; la rivalité mercantile et concurrence des bas salaires; misère du prolétariat juif; les juifs de Berditchef, la Gazette de Moscou; statistiques;
+
+Causes particulières et administratives. — Situation juridique des juifs de Russie. — Les Lois de mai; le Territoire ; les artisans; les habiles ; villes, bourgades, villages; une circulaire du préfet de police de Kief; exécutions; les écoles; professions libérales; interdictions; les juifs et l'agriculture; essais de colonisation; [p. 266] catalogue analytique sommaire
+
+une attestation officielle; commerce; interdiction de circuler; impôts spéciaux; résumé; conclusion;
+
+Nous n'avons pas la prétention d'avoir épuisé tout le sujet. Mais ce qui précède peut suffire pour éclairer les gens de bonne foi, dissiper des préventions et renseigner sur la cause des événements tragiques auxquels nous \[assistons et qui ne semblent pas devoir finir de sitôt.
+
+En résumé :
+
+L'antisémitisme russe, comme l'antisémitisme français,
+
+— et, l'on peut dire, comme toute espèce connue d'antisémitisme, — est une expression particulière de la concurrence vitale, déguisée sous des prétextes divers, (i)
+
+Dans la classe des commerçants et des négociants de religion « orthodoxe » il s'agit d'une rivalité mercantile nettement affirmée dans les cas précis que nous avons cités.
+
+Chez les artisans non juifs, c'est le ressentiment naturel contre une catégorie de travailleurs, — les juifs pauvres,
+
+— dont la présence multipliée accentue la baisse des salaires.
+
+Chez les paysans russes, généralement très misérables, c'est une manifestation de mécontentement et une occasion favorable, — nous l'avons vu, — de butin et de pillage, sous l'œil complaisant des autorités.
+
+Enfin, de la part du gouvernement russe, l'hostilité évidente contre les israélites résulte en partie de la pression de l'opinion, — nous voulons dire des éléments sus-nommés,
+
+— en partie de la crainte que l'on voie un jour le judaïsme contrebalancer la puissance « orthodoxe ». (2)
+
+Ces haines sont considérablement aggravées par les lois restrictives et particulières appliquées à la population israé-
+
+(1) Voir dans mon Enquête sur l'Antisémitisme (chez Stock) le chapitre sur la Signification de la Presse antisémitique.
+
+(2) M. Pobedonostzef, procurateur général du Saint-Synode, ancien précepteur du tsar, a dit publiquement ces paroles significatives : « Si les juifs continuent comme ils font, il y a quelques années, on doit craindre qu'ils n'arrivent à dépasser les Russes en tout. » D'ailleurs, Pobedonostzef s'est efforcé de combattre également et avec la même énergie l'influence des Polonais, des Finlandais, des Allemands; il poursuit sans distinction toutes les commu-
+
+### LA VIE D EVARISTE GALOIS
+
+[p. 267] lite. D'abord, elles jettent un discrédit moral sur cette population et, par là-même, donnent une apparence de justice à l'animosité latente qui se manifeste contre elle et dont elle est victime. Ensuite, en reléguant les juifs dans les villes, et dans certaines villes, ces lois augmentent les difficultés d'existence non seulement des juifs, mais des non-juifs. La pauvreté de ce peuple augmente, et comme sa proliiicité est extrême, la concurrence des artisans et des boutiquiers s'accentue, et rend plus difficiles les affaires de tous. D'où aggravation de l'animosité, persécutions, massacres, pogromes.
+
+Cet état de choses ne pourrait s'améliorer que par l'application aux juifs de la législation commune. Ce ne serait pas seulement une mesure d'équité, — ce langage n'est pas entendu des gouvernements, — mais une mesure de bonne politique.
+
+Henri Dagan
+
+Deuxième cahier de la cinquième série, un cahier vert de 108 pages, bon à tirer du mardi 27 octobre 1903 ;
+
+deux francs
+
+Paul Dupuy. — La vie d'Évariste Galois ;
+
+M. Jules Tannery, sous-directeur de l'Ecole normale supérieure, a écrit pour ce cahier l'avertissement suivant :
+
+Les œuvres mathématiques de Galois forment un volume de soixante et une pages ; (1) l'auteur est mort à vingt ans,
+
+nautés qui n'appartiennent pas à l'Église orthodoxe, les luthériens, les catholiques romains, les raskolniks, les uniates; mais contre les juifs il a des griefs particuliers. Ils se convertissent plus difficilement que les autres à la religion dont Nicolas II est le Pape. Et Pobedonostzef considère cela comme une « dépravation »...
+
+(1) Elles ont été réunies par Liouville qui les a publiées en 184G dans son Journal de mathématiques pures et appliquées. La Société mathématique de France en a donné une édition définitive, précédée d'une Introduction par M. Emile Picard.
+
+[p. 268] Jules Tannery
+
+tué en duel. La veille de sa mort, il a écrit à son ami Auguste Chevalier une lettre où sont résumées ses principales découvertes, les résultats certains qui « étaient depuis un an dans sa tète », et où sont indiquées, d'un trait, les idées qui fermentaient en lui; « ... mais je n'ai pas le temps, et mes idées ne sont pas encore bien développées sur ce terrain, qui est immense ». Elle se termine par ces mots : « Après cela, il y aura, j'espère, des gens qui trouveront leur profit à déchiffrer ce gâchis. »
+
+Cette phrase méprisante est trop dure ; mais il est vrai que ceux qui ont retrouvé ou éclairci la pensée de Galois, et qui en ont développé les conséquences ont aussi été les plus grands mathématiciens du dix-neuvième siècle.
+
+Tant qu'il y aura des mathématiciens sur la terre, le nom de Galois sera illustre ; il restera attaché aux plus belles découvertes du dernier siècle ; les quelques pages qu'il a laissées seront lues par un petit nombre de savants, seuls capables d'en comprendre le sens ou d'en saisir la portée.
+
+Elles se rapportent aux parties les plus élevées et les plus abstraites de l'Algèbre et de l'Analyse; mais la pensée y est si profonde qu'elle dépasse le plus souvent son objet, et les doctrines de Galois ont pénétré dans presque toutes les parties des mathématiques, qu'elles dominent aujourd'hui.
+
+LeS travaux comme ceux de Galois sont regardés comme inutiles par les philosophes à vue courte, qui ne veulent regarder dans la science que ses applications immédiates : ces applications ne sont possibles que parce que nous connaissons mieux le monde au milieu duquel nous vivons ; seules les mathématiques peuvent mettre dans notre connaissance l'ordre et l'enchaînement; elles ont elles-mêmes un ordre et un enchaînement logique qui leur sont propres, et qu'il faut découvrir en ne s'attachant qu'à elles. Ceux qui en sont capables seront toujours rares.
+
+Que dire du génie de Galois, qui, peut-être, a été unique? Combien de semaines de sa vie brève et agitée, cet enfant de vingt ans a-t-il données à la science, qui lui doit tant ?
+
+Jules Tannery
+
+[p. 269] Paul Dupuy, — la vie d'Évariste Galois ;
+
+en tête un très beau portrait de Galois, héliogravure Du jardin ;
+
+Les premiers éléments de cette étude ont été réunis au cours de recherches relatives à l'histoire de l'École normale. Je m'étais proposé de les utiliser en rédigeant une courte biographie, comme annexe à l'étude purement scientifique que M. Sophus Lie a écrite sur Galois, dans le Livre du centenaire de VEcole normale. Le temps m'a fait défaut, moins pour écrire que pour compléter les recherches qui me semblaient indispensables. Je les ai reprises lorsque la Société mathématique a annoncé une édition des œuvres de Galois, jusqu'ici dispersées dans les divers recueils scientifiques où elles ont paru, ou réunies dans le Journal de Liouville, que les mathématiciens n'ont pas toujours facilement à leur disposition. L'occasion m'a paru bonne pour achever mon enquête, que j'ai poussée dans toutes les directions, en cherchant à pénétrer la personne de Galois le plus intimement possible, et à l'éclairer aussi du dehors par une connaissance exacte du temps et des circonstances particulières où il a vécu.
+
+Il va sans le dire que je me suis efforcé de contrôler les uns par les autres tous les documents que j'ai eus entre les mains. Je me suis efforcé de le faire sans parti pris, bien qu'avec une sympathie sans cesse croissante pour le génial et infortuné jeune homme, qui paya de tant de souffrances l'incroyable puissance de ses facultés ; j'ai tenu surtout à l'expliquer, ou du moins à expliquer ce qu'il y avait d'explicable dans son caractère et dans ses aventures. Je l'ai toujours vu au milieu des choses, des gens, des événements, des institutions de son époque; un intérêt d'histoire s'ajoutait ainsi pour moi à un intérêt de biographie. Mon souhait essentiel est de substituer un portrait exact de cet illustre mathématicien aux vagues croquis que l'on en possédait ; mais j'avoue que ce serait aussi pour moi une vive satisfaction, si l'on jugeait qu'en racontant la vie de Galois j'ai pu éclairer d'un jour curieux [p. 270] Paul Dupuy
+
+quelques coins de la Révolution de i83o, et des années troublées et si vivantes entre lesquelles elle s'insère.
+
+I
+
+Evariste Galois est né le 2.5 octobre 1811, au Bourg-la- Reine, dans une maison qui porte aujourd'hui le numéro 20 de la Grand Rue. Avant d'être peinte en vert et en saumon et de s'appeler pour le Parisien Villa de Bourg-la- Reine, cette maison était naguère encore une institution déjeunes gens, dont l'origine remontait au delà de la Révolution. Elle avait eu alors pour propriétaire le grand-père d'Evariste. Loin de souffrir de la Révolution, le grand-père Galois lui avait dû au contraire la prospérité de son pensionnat : le Bourg-la-Reine, devenu le Bourg-l'Egalité, jouissait d'un calme relatif à petite distance de Paris ; la plupart des collèges ou des autres pensionnats, tenus presque tous par des prêtres, avaient disparu ou étaient devenus suspects: c'étaient autant de circonstances favorables dont l'institution Galois avait profité ; elle avait dû aussi une part de son succès aux sentiments ardents avec lesquels la famille Galois s'était ralliée d'abord à la Révolution, puis à l'ordre de choses qui en était issu. Pendant que son fils aîné, officier dans la garde
+
+deux parties ; conclusion ;
+
+Telle a été cette vie si courte et si extraordinaire. Il n'est pas rare d'entendre les mathématiciens en déplorer la brièveté : que n'eût pas donné un tel génie si la mort ne l'avait pris à vingt ans ! Mais non, Galois, semble-t-il, a rempli toute sa destinée. Si, comme il l'avait ardemment souhaité, il était entré à l'Ecole polytechnique, il aurait été tué avec Vaneau sur une des barricades de Juillet. Et comme il avait raison, deux ans plus tard, en regrettant de mourir « pour quelque chose d'aussi méprisable » ; car s'il n'avait pas péri dans son duel, c'eût été certainement aux journées de juin i832, et il aurait pu croire alors qu'il [p. 271] mourait pour son pays. Mais la mort avait marqué sa jeunesse, et il le savait bien lui-même, lui qui écrivait au milieu de ses calculs :
+
+L'éternel cyprès m'environne : Plus pâle que la pâle automne, Je m'incline vers le tombeau.
+
+Du moins le tombeau ne l'a-t-il pas pris tout entier; les quelques pages qu'il a laissées ont suffi pour que la patrie sache son nom : sa vraie patrie, la plus belle et la plus large de toutes, celle où fraternisent nécessairement, dans les conceptions rigoureuses et profondes des mathématiques, tant de nobles intelligences dispersées sur tous les points du monde. Si, comme il le disait, l'immortalité n'est que la trace laissée dans la mémoire des hommes, il est assuré de l'immortalité tant qu'il y aura des hommes : ignoré de la foule, son nom est défendu contre l'oubli par l'admiration d'une élite ; c'est pour elle que j'ai écrit cette étude, en souhaitant d'ajouter à l'admiration du génie quelque sympathie pour l'âme ardente, pour le cœur tourmenté et misérable, et de dresser enfin, à côté de ce nom qui ne représentait que des idées, la figure vivante d'un homme.
+
+Paul Dupuy
+
+pièces justificatives
+
+I. — Acte de naissance d'Evariste Galois ;
+
+II. — Lettre de M. Laborie, proviseur du collège Louisle-Grand, au père de Galois;
+
+III. — Notes trimestrielles de Galois, au collège Louis-le-
+
+Grand, de 1826 à 1829;
+
+IV. — Article de la Gazette des Écoles, du 5 décembre
+
+i83o, dans lequel se trouve insérée la lettre de Galois, qui motiva son renvoi de l'Ecole normale ;
+
+V. — Lettres de M. Guigniault au Ministre sur l'expulsion de Galois; Inclus, dans la deuxième, lettre de Bach ; W. [p. 272] — Extrait d'une lettre d'un camarade de Galois relative à son expulsion ; Y1I. — Arrêté d'expulsion de Galois, relevé sur les registres du Conseil royal de l'Instruction publique, 4 janvier i83i; VIII. — Dernier écrou de Galois à Sainte-Pélagie ; IX. — Acte de décès de Galois; X. — Procès-verbal de l'autopsie de Galois;
+
+Le portrait de Galois, héliogravure Dujardin, a été tiré en outre à trente exemplaires sur grand papier;, chacun de ces exemplaires deux francs
+
+Troisième cahier de la cinquième série, un cahier jaune de 108 pages, bon à tirer du mardi 10 novembre 1903 ; deux francs
+
+Textes et commentaires. — Le monument de Renan, — cahier de l'inauguration du monument de Renan à Tréguier le dimanche treize septembre dixneuf cent trois ;
+
+au commencement de la cérémonie , mademoiselle Moreno, de la Comédie Française, a récité la Prière sur l'Acropole;
+
+Ernest Renan. — Prière que je fis sur V Acropole quand je fus arrivé à en comprendre la parfaite beauté; le texte;
+
+M. Paul Guieysse, député du Morbihan, — remise du monument au maire de Tréguier; monsieur le président du conseil, monsieur le ministre; M. [p. 273] Guillerm, maire de Tréguier, répond; monsieur le ministre, mesdames, messieurs;
+
+discours de M. Chaumié, ministre de l'instruction publique; messieurs;
+
+discours de M. Berthelot, sénateur, membre de l'Académie française, secrétaire perpétuel de l'Académie des sciences; messieurs; cinq parties;
+
+discours de M. Anatole France, membre de l'Académie française;
+
+Mesdames et messieurs,
+
+Je sens vivement l'honneur qui m'est échu de porter à la mémoire d'Ernest Renan l'hommage des « Bleus de Bretagne » et de parler dans ces fêtes de l'intelligence, après l'homme illustre que vous venez d'applaudir. Berthelot, Renan. J'unis vos deux noms pour les honorer l'un par l'autre. Hommes admirables qui, situés sur les deux extrémités des sciences, en avez élargi les frontières. Tandis que Renan, avec une perspicacité sans égale et un rare courage intellectuel, appliquait au langage et aux religions la critique historique, vous Berthelot, par des expériences innombrables, toujours délicates et souvent périlleuses, vous établissiez l'unité des lois qui régissent la matière, et vous rameniez les énergies chimiques aux conditions de la mécanique rationnelle. Ainsi tous deux, portant la lumière dans des régions inconnues, vous avez gagné à la raison humaine, sur les larves et les fantômes, un immense territoire.
+
+Cette réflexion, messieurs, m'a mis au cœur de mon sujet.
+
+Renan avait l'esprit fait pour sentir très vite la difficulté de croire. Tout jeune, au séminaire, il esquissa dans son esprit une philosophie des sciences. Il n'avait pas entendu parler de Lamarck, ni de Geoffroy Saint-Hilaire. Darwin n'avait pas encore publié son livre sur V Origine des [p. 274] espèces. Ecartant, comme enfantine et fabuleuse, l'idée de la création telle qu'elle est exposée dans les vieilles cosmogonies, sans initiateur et sans guide, il conçut une théorie du transformisme universel, une doctrine de la perpétuelle évolution des êtres et des métamorphoses de la nature. Ses croyances fondamentales étaient dès lors établies. En réalité, Renan, dans le cours de sa vie, changea peu. Ceux qui le croyaient flottant et mobile n'avaient pas pris la peine d'observer son monde de pensées. Il ressemblait à sa terre natale ; les nuées y couraient dans un ciel agité, mais le sol en était de granit et des chênes y plongeaient leurs racines. A vingt-six ans, après cette révolution de février, source pour lui de grandes espérances, de grandes illusions, il déposa toute sa philosophie dans ce livre de l'Avenir de la science, que plus tard il appelait son vieux Pourâna, entendant par là que c'était le recueil de ses jeunes et chères croyances, les premières incarnations de ses dieux bons. A cela près que le livre est un peu plus optimiste que de raison et n'a pas cette douceur, ce moelleux de la maturité, on y trouve Renan tout entier, Renan dévoué à la science, attendant le règne de la science et le salut du monde par la science.
+
+Ses premières contributions à la linguistique et à la critique furent un Essai sur l'origine du langage, une étude sur Averroès et la philosophie arabe au moyen âge, et cette Histoire générale des langues sémitiques, dont l'esquisse date de 1847. Messieurs, je n'étalerai pas devant vous les titres des nombreux ouvrages de
+
+M. Psichari, gendre d'Ernest Renan, parle au nom de la famille ;
+
+après les discours, mademoiselle Moreno a dit la Réponse de la déesse, poésie de M. Anatole Le Braz;
+
+la musique des équipages de la flotte s' est fait entendre à la fin de la cérémonie ;
+
+Cahiers de la Quinzaine ;
+
+[p. 275] LA CRISE RELIGIEUSE DE RENAN
+
+René Litalien, professeur au lycée de Brest, — la crise religieuse de Renan, — une étude ;
+
+De 1842 à i845, toute la vie de Renan se décide. Avant 1842, il est encore, chez les prêtres de Saint-Nicolas-du- Chardonnet, et même dlssy, l'élève docile que les prêtres de Tréguier ont préparé à devenir prêtre. En 1845, il a cessé non seulement d'être clerc, mais d'être catholique; il sera un savant laïque, libre de tout lien avec toute Église. Cette crise dont le dénouement fut, pour un si loyal esprit, l'abandon à jamais des croyances et des rêves de son adolescence, la rupture avec les traditions et les souvenirs les plus vénérés, la naissance aune vie nouvelle et redoutable, ne fut connue jusqu'à la mort de Renan que par quelques chapitres des Souvenirs d'enfance et de jeunesse. Renan s'attache surtout à y faire connaître d'une façon précise l'enseignement théologique de Saint-Sulpice, à montrer comment l'examen critique de la Bible fait échec aux théories du surnaturel et de la révélation, comment l'examen critique des Évangiles fait échec à la théorie catholique des sacrements. Il y met en relief les raisons « d'ordre philologique et critique » qui l'ont guidé. Ni les dogmes, ni l'histoire de l'Église n'ont suffi à le détacher du catholicisme; dans cette lutte, c'est l'hébraïsant, c'est le patient analyste des Écritures qui a vaincu le scolastique.
+
+Les Lettres publiées depuis, et surtout les Lettres intimes de Renan et de sa sœur Henriette, permettent, en confirmant la vérité essentielle des Souvenirs, d'exposer, dans l'ordre où ils se sont succédé, les motifs assez complexes qui ont agi sur l'àme de Renan. Elles permettent de substituer au tableau un peu impersonnel des Souvenirs, qui pourrait presque s'intituler : « Pourquoi un critique moderne ne peut pas être catholique », une description plus particulière où l'on voit se révéler les tendances personnelles de Renan, et l'action dominante de sa sœur.
+
+conclusion ;
+
+Ainsi se dénoua la crise religieuse de Renan, par un de ces actes de volonté comme cet irrésolu sut en accomplir [p. 276] catalogue analytique sommaire
+
+toutes les fois que l'exigèrent de lui la science ou la conscience; cet acte prend peut-être plus de valeur encore quand on sait ce qu'il lui en a coûté d'angoisses et de faiblesses; et plus on reconnaîtra d'importance à l'influence d'Henriette dans toute cette lutte, plus on saura de gré à Renan de cette décision finale, par laquelle, loin de sa sœur et de ses conseils, il se montra digne d'elle.
+
+Les Lettres complètent le récit des Souvenirs ; elles nous font mieux connaître la première crise d'Issy, où il s'agit de sa vocation, avant celle de Saint-Sulpice, où il s'agit de sa foi. Mais elles mettent décidément en relief la vérité essentielle des Souvenirs. Dans cette nature d'une étonnante richesse, bien des éléments expliquent son évasion définitive de l'Église romaine. Son irrésistible besoin de liberté intellectuelle, son tempérament d'audacieux « chercheur de vérité », sont les tendances essentielles qui se font jour très tôt, dès que sa personnalité se dégage de l'autorité de ses premiers maîtres. Mais la critique proprement philosophique, qui s'éveilla la première, ne joua qu'un rôle secondaire et passager dans cette lutte; l'opposition de l'esprit libéral et de l'Eglise autoritaire n'a eu elle-même qu'un temps le premier rang ; la victoire finale est bien celle de la critique historique des livres sacrés, et non de la critique métaphysique des dogmes ; si, dans ses lettres à sa sœur, Renan n'a pu que l'indiquer, (i) il l'a indiqué nettement ; il n'a pas considéré le christianisme comme un système de doctrines, mais comme « un point historique important » ; (2) et ce n'est pas quarante ans après qu'il l'a écrit, pour se composer une attitude devant la postérité; c'est au moment même où la crise venait de se dénouer. (3) Son
+
+(1) Renan devait être beaucoup plus précis dans ses lettres à Liart, son ancien condisciple de Tréguier et de Saint-Nicolas, depuis élève du séminaire de Saint-Brieuc, qui prit les ordres, et mourut àTréguier dans les derniers jours de mars 1845. Cf. Souvenirs, page306, note : « Sa famille me fit rendre, après sa mort, les lettres que je lui avais écrites ; je les ai toutes. » Elles sont encore inédites.
+
+(2) Lettres intimes, page 350.
+
+[p. 277] « éloignement de l'orthodoxie » (i) n'est pas le dernier acte
+
+de son éducation théologique, mais le premier, et le plus
+
+décisif, de sa carrière d'historien.
+
+Rexé Litalien
+
+couverture ;
+
+dans l'Action, numéro daté du vendredi n septembre 1903, programme officiel des fêtes qui entouraient et comprenaient cette inauguration ;
+
+Quatrième cahier de la cinquième série, un cahier jaune de 216 pages, bon à tirer du mardi 24 novembre 1903 ; trois francs cinquante
+
+Romain Rolland. — Le Théâtre du Peuple ;
+
+épigraphe : le nouveau est venu, l'ancien a passé, Schiller à Goethe, 1804 ; dédié à Maurice Pottecher, premier fondateur en France du Théâtre du Peuple ;
+
+Au moment où paraît ce cahier, se font les premiers efforts sérieux pour fonder à Paris le Théâtre du Peuple. Déjà, depuis septembre, un Théâtre Populaire régulier est ouvert, à Belleville. Un autre, cette semaine même, vient de s'ouvrir à Clichy. On y tâche, sans fracas, sans représentations extraordinaires, par un travail modeste et régulier, d'établir entre Fart et le peuple un courant ininterrompu. D'autres tentatives analogues doivent être faites, cette année, sur divers points de Paris. A côté de ces essais loyaux, des contrefaçons prétentieuses, qui attestent du moins la puissance du mouvement populaire, tentent de s'emparer du beau nom de Théâtre du Peuple, pour le dénaturer. Il importe de distinguer impitoyablement la plante populaire des parasites qui s'efforcent de vivre à ses dépens. Le Théâtre du Peuple n'est pas un article de
+
+(1) Lettres intimes, page 350.
+
+[p. 278] mode et un jeu de dilettantes. C'est l'expression impérieuse d'une société nouvelle, sa pensée et sa voix ; et c'est, par la force des choses, en cette heure de crise, sa machine de guerre contre une société caduque et déchue. Les années qui viennent seront décisives pour le Théâtre du Peuple de Paris. Non que rien puisse l'empêcher maintenant de s'établir. Il est nécessaire et il sera. Mais il ne faut point d'équivoque. Il ne s'agit pas d'ouvrir de nouveaux vieux théâtres dont le titre seul est neuf, des théâtres bourgeois qui tâchent de donner le change, en se disant populaires. Il s'agit d'élever le Théâtre par et pour le Peuple. Il s'agit de fonder un art nouveau pour un monde nouveau.
+
+Romain Rolland 15 novembre 1903
+
+Introduction ;
+
+LE PEUPLE ET LE THÉÂTRE
+
+Il s'est produit un fait remarquable depuis dix ans. L'art français, le plus aristocratique de tous les arts, s'est aperçu que le Peuple existait. — Il le connaissait bien comme matière à discours, à roman, à drame, ou à tableau,...
+
+Admirable sujet à mettre en vers latins !...
+
+Mais il ne comptait pas avec lui, comme avec un être vivant, un public et un juge, (i) Les progrès du socialisme ont attiré l'attention et les convoitises des artistes vers le souverain nouveau dont les politiciens étaient jusqu'à présent les interprètes uniques : auteurs et acteurs tout ensemble. Ils ont découvert le peuple à leur tour, — découvert, si j'ose dire, un peu à la façon dont les explorateurs d'aujourd'hui découvrent une terre inconnue : comme un débouché pour leurs produits. Les auteurs y veulent intro-
+
+(1) Alors le poète belge Rodenbacb écrivait : « L'art n'est pas fait pour le peuple... Pour qu'il soit compris par le peuple, il faudrait l'abaisser à sou niveau. »
+
+### LE PEUPLE ET LE THEATRE
+
+[p. 279] duire leurs œuvres, l'Etat son répertoire, ses acteurs, et ses fonctionnaires. C'est toute une comédie, où chacun joue son rôle ; mais il n'y a peut-être lieu pour personne de trouver là un sujet d'ironie ; car il n'y a peut-être personne qui soit tout à fait à l'abri de l'ironie. Aussi bien il faut prendre les hommes comme ils sont, et ne pas décourager l'intérêt particulier de chercher à se confondre, ou de se confondre naïvement, avec l'intérêt général, pourvu que ce dernier en profite. Or il en est ainsi ; et, de ce grand mouvement qui s'étend avec trop de force et d'universalité pour que le bien n'y soit pas mêlé au mal, et la pensée de l'utilité publique aux soucis personnels, je ne veux retenir que deux faits : — c'est d'abord l'importance subite prise par le Peuple en art, — ou plutôt, l'importance prêtée au Peuple ; car le Peuple, comme d'habitude, ne parle guère, et chacun parle pour lui. — Et c'est, en second lieu, l'extraordinaire diversité des opinions qui s'abritent sous le nom général d'art populaire.
+
+En réalité, il y a, parmi ceux qui se disent les représentants du Théâtre du Peuple, deux partis absolument opposés : les uns veulent donner au peuple le théâtre tel qu'il est, le théâtre quel qu'il soit. Les autres veulent faire sortir de cette force nouvelle: le Peuple, une forme d'art nouvelle, un théâtre nouveau. Les uns croient au théâtre. Les autres espèrent dans le Peuple. Entre eux, aucun rapport. Champions du passé. Champions de l'avenir.
+
+Je n'ai pas besoin de dire de quel côté s'est rangé l'Etat. L'Etat, par définition, et si paradoxal qu'il semble, est toujours du passé. Quelque nouvelles que soient les formes de vie qu'il représente, dès l'instant qu'il les représente, il les arrête et il les fige. On ne fixe pas la vie. C'est le rôle de l'Etat de pétrifier tout ce qu'il touche, de faire de tout idéal vivant un idéal bureaucratique.
+
+Cet idéal a été représenté, dans l'occasion, par l'Œuvre des Trente ans de Théâtre. Grâce à son intelligent promoteur, M. Adrien Bernheim, quelques représentations classiques ont été données dans les faubourgs parisiens par les acteurs des grands théâtres subventionnés. Aussitôt M. Bernheim et ses amis de s'écrier : « Le théâtre du Peuple est fondé ! »
+
+[p. 280] — Voilà une belle invention ! On baptise le théâtre bourgeois théâtre populaire, et le tour est joué ! Donc, rien ne changera, et, dans la société en transformation incessante, l'art seul restera immobile, nous serons condamnés pour l'éternité à un idéal caduc, à un théâtre dont la pensée, le style, le jeu, n'ont plus rien de vivant, à la tradition dégénérée d'une maison de comédiens!
+
+Je dirai plus loin ce que je pense de l'entreprise des Trente ans de Théâtre. Je tâcherai d'en parler avec le respect que mérite toute tentative généreuse. Mais elle suppose une confiance en la bonté de notre civilisation en général, et de notre théâtre en particulier, que je suis loin départager; et je combattrai sans pitié ses illusions. Ces illusions, je le sais, sont partagées par la majorité des esprits de l'élite actuelle. Gela nous prouve ce que nous savons depuis longtemps : qu'il n'y a guère à compter sur cette élite pour l'avenir. Elle s'efforce en vain de donner le change : elle est conservatrice et bourgeoise, elle est du passé, elle ne peut créer la société ni l'art nouveau; elle disparaîtra.
+
+La vie ne peut être liée à la mort. Or, l'art du passé est plus qu'aux trois quarts mort. Ce n'est pas là un fait particulier à notre art français. C'est un fait général. Un art passé ne suffit jamais à la vie; et souvent il risque de lui nuire. La condition nécessaire d'une vie saine et normale, c'est la production d'un art incessamment renouvelé, au fur et à mesure de la vie.
+
+Je ne sais si la société qui s'élève créera son art nouveau comme elle. Mais ce que je sais, c'est que si cet art n'est pas, il n'y a plus d'art vivant, il n'y a plus qu'un musée, une de ces nécropoles où dorment les momies embaumées du passé. Nous avons été élevés dans le culte des souvenirs ; il nous est difficile de nous en dégager. Une poésie les enveloppe, et leur donne ces teintes adoucies et fondues des horizons lointains. Mais de ces belles formes qui palpitèrent jadis, la vie s'est retirée, ou se retire de jour en jour. Si même quelques chefs-d'œuvre, plus robustes que les autres, ont gardé jusqu'à nous une partie de leur puissance, il n'est pas sûr que cette puissance soit bonne aujourd'hui. Rien n'est bien qu'à sa place et en son temps.
+
+[p. 281] On peut croire que le bien et le beau existent de façon absolue, qu'ils sont d'éternelles idées. Mais leurs expressions varient selon les formes des esprits humains; et telles qui firent le charme et la noblesse d'un siècle, risquent, dépaysées dans un autre, d'y être monstrueuses et blessantes. Un des dangers de l'art signalés par Tolstoy vient peut-être de ce que ces forces du passé, détournées de leur emploi, transportées dans un milieu auquel elles ne sont pas accommodées, causent de graves désordres. Ce n'est pas seulement en morale qu' « un méridien décide de la vérité », et qu' « une rivière la borne ». Il en est de même dans l'art. Des siècles ont proscrit le nu, au nom de scrupules, non seulement moraux, mais esthétiques. Les statuaires du Moyen-Age l'écartaient comme difforme, pensant que « le vêtement est nécessaire à la grâce du corps ». Les peintres de l'école de Giotto ne trouvaient dans le corps de la femme « aucune mesure parfaite ». (i) Les hommes du dix-septième siècle qui connaissaient le mieux l'architecture gothique, (2) la condamnaient précisément au nom des raisons qui nous la font aimer. Un génie du dix-huitième siècle (3) s'indignait comme d'une injure d'être comparé à Shakespeare. Un grand peintre italien (4) traite la peinture flamande d'art de sacristie, « bon pour les femmes, les moines et les dévots ». Et le moujik, dont parle Tolstoy, regarde avec dégoût la Vénus de Milo. Il est possible que le beau pour l'élite soit le laid pour la foule, qu'il ne réponde pas à ses besoins, aussi légitimes que les nôtres. N'imposons donc pas, sans examen, au peuple du vingtième siècle l'art et la pensée des sociétés aristocratiques et passées. D'ailleurs le théâtre populaire a beaucoup mieux à faire qu'à ramasser les restes du théâtre bourgeois. Nous ne tenons pas à étendre la clientèle des théâtres actuels : ce n'est pas pour eux que nous travaillons; nous n'avons à prendre en considération que le bien de l'art ou le bien du peuple. Il
+
+(1) Cennino Cennini, en 1437.
+
+(2) Fénelon.
+
+(3) Gluck.
+
+[p. 282] faudrait un lier optimisme pour croire que l'un ou l'autre soit intéressé à la diffusion de notre culture artistique, prise dans son ensemble.
+
+Osons secouer l'orgueilleuse superstition de notre précieux art, dont nous sommes si fiers. Examinons franchement s'il y a rien pour le peuple dans le bagage dramatique du passé. — Et s'il n'y a rien, disons-le, sans souci des préjugés.
+
+PREMIÈRE PARTIE
+
+LE THÉÂTRE DU PASSÉ
+
+MOLIERE
+
+Je commencerai par convenir qu'il semble que nous ayons les éléments d'un théâtre comique populaire : Molière en est la pierre angulaire. Par certains côtés, il appartient même plus, en apparence, au peuple qu'à la bourgeoisie. Notre classe n'est plus toujours en parfaite harmonie avec les idées et les sentiments de Molière. Si nous étions francs, nous avouerions parfois des mouvements de révolte, presque d'antipathie, que retiennent et qu'étouffent aussitôt la puissance d'un grand nom et la peur du ridicule, (i) La vie animale s'est trop appauvrie chez nous, pour que nous trouvions un plaisir bien vif aux Scapins et aux Sbriganis, aux coups de bâton et aux clystères, aux grasses gaillardises, et surtout à l'âpreté brutale d'une verve souvent cruelle, qui s'attaque indifféremment aux faibles et aux forts, et ne ménage ni l'âge, ni les infirmités, ni tout ce qu'il y a
+
+II. — La tragédie classique ; Racine, Corneille;
+
+(1) L'échec tout récent du Bourgeois gentilhomme, à la représentation de gala donnée à l'Opéra, en octobre dernier, pour le roi et la reine d'Italie, en est un indice frappant.
+
+[p. 283] II. — Le drame romantique ;
+
+V. — Le théâtre bourgeois ;
+
+V. — Le répertoire étranger ; les tragiques grecs ; Shakespeare ; Schiller ; Wagner ;
+
+Sophocle ; Lope et Calderon ; Shakespeare ; Henri de Kleist ; Schiller; Rainiund, Anzengruber ; Tolstoy et Gorki ; Hauptmann ; Wagner ;
+
+il. — Il n'existe dans le passé qu'un répertoire de lectures populaires, non de théâtre populaire ; — les lectures ne suffisent point ; le théâtre est nécessaire ;
+
+III. — L'Œuvre des Trente ans de Théâtre et les galas populaires ;
+
+DEUXIÈME PARTIE
+
+Le théâtre nouveau;
+
+. — Les précurseurs du théâtre du peuple : Rousseau, Diderot, la Révolution française, Michelet; — les premières tentatives de théâtres du peuple ; — le théâtre de Bussang ;
+
+Rousseau, lettre à d'Alembert sur les spectacles; Diderot, paradoxe sur le comédien, deuxième entretien sur le Fils naturel ; les Shakespeariens allemands de la Sturm und Drangperiode, Gerstenberg, Herder, Goethe adolescent ; Louis-Sébastien Mercier, nouvel essai sur l'Art dramatique, nouvel examen de la Tragédie française ; Bernardin de Saint-Pierre, treizième Étude de la Nature ; Marie-Joseph Chénier, Charles IX; Schiller;
+
+La Révolution française : le théâtre du peuple préconisé par tous les partis; rapport de David, n juillet 1793, pour la fête du 10 août ; 2 août 1793, proposition du comité de Salut public ; adoptée par la Convention, après un discours de Gouthon ; décret de la Convention ; novembre 1793, après discours de Marie-Joseph Chénier [p. 284] sur les fêtes populaires, Fabre d'Églantine fait adopter l'idée de créer des théâtres nationaux ; commission spéciale ; Bouquier, plan général d' Instruction publique ; 4 pluviôse an II, la Convention répartit cent mille livres; 12 pluviôse an II, recommandation du comité de Sûreté générale ; 25 pluviôse an II, demande de Boissy d'Anglas à la Convention et au comité d'Instruction ; 20 ventôse an II, arrêté du comité de Salut public, véritable charte de fondation du Théâtre du Peuple; 5 floréal an II, appel du comité de Salut public ; 25 floréal, arrêté ; 27 floréal, appel du Comité, pour assurer un répertoire ; 18 prairial, arrêté, tâche transmise à la commission de l'Instruction publique ; 5 messidor, cirv culaire de cette commission; Joseph Payan; 11 messidor, un arrêté de la commission ; résultats dérisoires ;
+
+Michelet, leçons aux étudiants;
+
+Le Volkstheater à Vienne; à Berlin le Schiller Theater ; deuxième théâtre Schiller ; à Bruxelles, section d'art de la Maison du Peuple; s'unit au Toekomst; à Gand le Vooruit; en Suisse ; en France, le Théâtre du Peuple de Maurice Pottecher à Bussang ; Louis Lumet et le Théâtre civique ; en Poitou, théâtre populaire de M. Pierre Corneille; en Bretagne ; représentations de Nîmes, de Béziers, d'Orange; Nancy, Lille, pays basque, Universités populaires, Émancipation du quinzième, Coopération des idées; la Revue d'art dramatique, projet d'un congrès international de théâtre populaire, projet d'une enquête, lettre au ministère de l'instruction publique, concours, le travail d'Eugène Morel, projet de théâtres populaires; Danton au Théâtre civique, précédé d'un discours de Jaurès; le 14 Juillet, action populaire, à la Renaissance-Gémier ; à la Chambre, dans le rapport de M. Couyba, pour le budget des beaux-arts en 1902, et dans son discours du 5 mars 1902 ;
+
+La Coopération des Idées ; le Théâtre populaire de M. Berny à Belleville ; le Théâtre du Peuple de M. Beaulieu à Clichy; M. Camille de Sainte-Croix propose de former un groupe de quatre grands théâtres populaires [p. 285] parisiens, projet qui sera présenté au Conseil municipal par M. Turot et à la Chambre par M. Sembat;
+
+Les campagnes de presse ;
+
+IL — Le théâtre nouveau. — Conditions matérielles et morales ;
+
+Le projet d'Eugène Morel; la première condition d'un théâtre populaire, c'est d'être un délassement; que le théâtre soit une source d'énergie, c'est la seconde loi ; le théâtre doit être une lumière pour l'intelligence ; avec ces conditions morales, plusieurs conditions matérielles, architecture de la salle, organisation de la scène, les décors; les acteurs; Grétry, essai sur la musique: le théâtre du peuple pour et par le peuple. Ébauche d'un art dramatique nouveau ;
+
+III. — Quelques genres de théâtre populaire ; — le mélodrame ;
+
+Souci d'émotions variées ; souci de réalisme vrai ; souci de moralité simple; souci de probité commerciale ;
+
+IV. — L'épopée historique;
+
+Shakespeare; — épopées françaises vécues; Vitet ; histoire nationale et histoire universelle;
+
+V. — De quelques autres genres: — drame social; — drame rustique ; — cirque :
+
+TROISIÈME PARTIE
+
+Au delà du théâtre;
+
+Les fêtes du peuple; — conclusion;
+
+Rousseau ; Mirabeau, discours de l'organisation des fêtes nationales ; un rapport de Talleyrand; n juillet 1793, David, rapport et décret sur la fête de la réunion [p. 286] républicaine du 10 août; du même, autres projets de fêtes; Marie-Joseph Ghénier, discours à la Convention, io brumaire an II; Danton, 6 frimaire; Anacharsis Gloots; Condorcet; Lakanal; Robespierre, discours du 18 floréal an II sur les rapports des idées religieuses et morales avec les principes républicains, et sur les Fêtes nationales ; décrets; 20 prairial, fête de l'Etre Suprême ; 26 messidor, fête du 14 Juillet; 11 et i3 messidor, arrêté de la commission d'Instruction publique et du comité de Salut public interdisant aux théâtres la reproduction de ces fêtes; les Fédérations;
+
+Conclusion ;
+
+Cette heure inoubliable, nous voulons qu'elle revive. Nous voulons que le peuple puisse encore une fois goûter cette ivresse fraternelle, ce réveil de la liberté. C'est l'espoir de cette heure qui m'avait fait rêver pour le peuple de spectacles dramatiques, ayant pour conclusion des fêtes populaires, non pas jouées sur la scène, et réservées aux acteurs, mais où le public entier eût pris part : « C'est ici, écrivais-je à la fin du 14 juillet, la fête du Peuple d'hier et d'aujourd'hui, du Peuple éternel. Pour qu'elle prît tout son sens, il faudrait que le public lui-même y participât, qu'il se donnât à lui-même le spectacle de son triomphe, qu'il se mêlât aux chants et aux danses de la fin, que le Peuple devînt acteur lui-même dans la fête du Peuple. » (1) — Mais ceci est encore du théâtre ; et si le grand mouvement social qui nous emporte s'achève, si le peuple atteint enfin à la souveraineté, il y a mieux à faire pour lui que des théâtres. Embellissons sa vie publique, donnons-lui par des fêtes conscience de sa personnalité, glorifions la Vie.
+
+Je ne parle pas seulement de ces solennités triomphales, où la Révolution voulait transfigurer ses propres actions, et dont la Belgique et la Suisse ont encore conservé, ou repris la tradition : la première, par ses puissantes manifestations politiques, d'où le souci de l'art n'est point
+
+(1) Le th Juillet. — Scène Finale (Fête du Peuple).
+
+[p. 287] absent, — l'autre surtout, par ses fêtes dramatiques en plein air, où des milliers d'hommes prennent part, soutenus par l'orgueil et l'amour de la petite patrie : — représentations vraiment monumentales, qui sont peut-être à l'heure actuelle ce qui donne le mieux l'idée des spectacles antiques.
+
+Mais il est des t'êtes plus simples; et nous n'avons pas besoin, comme dit Rousseau,
+
+de renvoyer aux jeux des anciens Grecs : il en est de plus modernes, il en est d'existants encore... Nous avons tous les ans des revues, des prix publics, des rois de l'arquebuse, du canon, de la navigation. On ne peut trop multiplier des établissements si utiles et si agréables; on ne peut trop avoir de semblables rois...
+
+Les plus simples de ces fêtes sont peut-être les meilleures. Et Morel, qui reprend, sans s'en douter, une idée de Rousseau, — Morel a bien raison d'ouvrir son théâtre idéal aux bals populaires.
+
+La danse se perd en France, et, surtout à Paris, réservée à des établissements louches, elle n'est plus que prétexte à des obscénités. Il serait fort moral que les jeunes gens puissent connaître des jeunes filles, la rencontre ayant lieu ailleurs que dans la rue, et sans que l'endroit couvert soit dangereux; enfin, la danse, c'est un plaisir réel, vif. et l"un des plaisirs les plus sains à tout point de vue, elle est un grand excitant à la gaité et ne dégénère guère en vice. — Mais le peuple ne sait plus danser ? Il faut donc lui apprendre. (1)
+
+« Est-ce donc à ce bel objet que doit aboutir l'effort grandiose de notre civilisation ? », diront dédaigneusement les artistes ; « et le terme du théâtre et de l'art populaire est-il l'anéantissement du théâtre et de l'art ?» — Peut-être. Mais qu'ils se tranquillisent : c'est là un idéal, où il est douteux que nous arrivions jamais, car il supposerait un bonheur dans la vie, que nous ne pouvons nous flatter d'atteindre. Le plus grand des artistes de notre temps, Wagner, n'a pas craint de dire avec une amère franchise, que « si nous avions la vie, nous n'aurions pas besoin d'art. L'art commence exactement au point où finit la vie. Quand elle ne
+
+(1) Eugène Morel : Projet de théâtres populaires.
+
+[p. 288] nous offre plus rien, nous crions par l'œuvre d'art : « Je voudrais ! » Je ne comprends pas comment un homme vraiment heureux peut avoir l'idée de faire de l'art... L'art est un aveu de notre impuissance... L'art n'est qu'un désir... Pour ravoir ma jeunesse, ma santé, pour jouir de la nature, pour une femme qui m'aimerait sans réserve, pour de beaux enfants, je donne tout mon art ! Le voilà ! donnemoi le reste. » (i) — Si seulement nous arrivions à donner un peu de « ce reste » aux malheureux, à mettre un peu de joie dans la vie, et que ce fût aux dépens de l'art, nous ne le regretterions pas.
+
+Je sais de quels liens le cœur est enlacé par le charme du passé. Mais faut-il s'hypnotiser dans la contemplation vaine de la beauté qui fut, et dans l'effort inutile pour la ressusciter? Ne soyez pas si timorés. Ne tremblez pas autour de vos Louvres et de vos bibliothèques, dans la crainte de les perdre. Regardez moins derrière vous, et davantage devant. Tout passe. Qu'importe? Ayons le courage de vivre et de mourir, et de laisser les choses vivre et mourir comme nous, autour de nous, sans vouloir immortaliser les choses mortelles, et sans attacher l'avenir au cadavre des siècles morts. Ce qui a été, a été; et nous cherchons en vain à en réchauffer l'ombre. Les œuvres meurent comme les hommes. Œuvres écrites ou œuvres peintes, tragédie de Racine ou campanile San Marco, elles s'effritent et croulent. Même ce qui dure le plus : les génies, disparaissent. Ils pâlissent peu à peu. Ce sont comme de grands mondes, qui dans la nuit de l'Espace se refroidissent et s'éteignent. Il est vain de le déplorer et plus vain de le nier. Pourquoi Dante et Shakespeare même échapperaient-ils à la loi commune ? Pourquoi ne mourraient-ils pas comme de simples hommes ? Ce qui importe, ce n'est pas ce qui fut, c'est ce qui sera; ce n'est pas que la mort s'arrête, mais que la vie éternellement renaisse. Et vive la mort, si elle est nécessaire à fonder la vie nouvelle ! Loin de la retarder, hâtonsla plutôt. Puisse l'art populaire s'élever sur les ruines du passé !
+
+(1) Lettres à Vhlig.
+
+[p. 289] Mais pour que cet art populaire triomphe, ce n'est pas assez des seuls efforts de l'art. — « Un jour », raconte Mazzini, — il était tout jeune encore, et voulait se consacrer aux lettres, — « un jour, je pensai que pour qu'il y eût un art, il fallait qu'il y eût un peuple; et l'Italie d'alors n'en était pas un. Sans patrie et sans liberté, nous ne pouvions pas avoir d'art. Il fallait donc se vouer d'abord au problème : Aurons-nous une patrie ? et tâcher de la créer. Ensuite, l'art italien fleurirait sur nos tombes. » — A notre tour, nous disons : Vous voulez un art du peuple ? Commencez par avoir un peuple, un peuple qui ait l'esprit assez libre pour en jouir, un peuple qui ait des loisirs, que n'écrase pas la misère, le travail sans répit, un peuple que n'abrutissent pas toutes les superstitions, les fanatismes de droite et de gauche, un peuple maître de soi, et vainqueur du combat qui se livre aujourd'hui. Faust l'a dit
+
+Au commencement, est l'Action.
+
+Romain Rolland
+
+documents
+
+I. — Textes de la Révolution relatifs aux théâtres et aux fêtes du peuple ;
+
+Séance de la Convention nationale du 2 août 1793, président Danton ; décret;
+
+Discours prononcé à la Convention nationale pai Marie-Joseph Chénier, député du département de Seineet-Oise, le i5 brumaire an H, — 5 novembre 1793 ;
+
+Rapport et projet de décret formant un plan général d'instruction publique, par G. Bouquier, membre de la Convention nationale et du Comité d'instruction, — 11 frimaire an II, — premier décembre 1793 ; — plan général d'instruction publique ; section IV, du dernier degré d'instruction ;
+
+Écrit d'Anacharsis Cloots, cultivateur et député du département de l'Oise, — nivôse an II, — décembre 1793 ;
+
+Séance de la Convention nationale, du 4 pluviôse an II, — 23 janvier 1794, — président Vadier; décret ; [p. 290] catalogue analytique sommaire
+
+Affiche des spectacles du même jour ;
+
+Comité de Salut public. — 20 ventôse an II, — 10 mars
+
+Comité de Salut public. — 5 floréal an II, — 24 avril
+
+Séance de la Convention nationale, du 18 floréal an H, — 7 mai 1794, — discours de Robespierre sur les rapports des idées religieuses et morales avec les principes républicains et sur les fêtes nationales ;
+
+Dans ce discours, proposition de décret sur les fêtes populaires ;
+
+Comité de Salut public. — 21 floréal an II, — 10 mai
+
+1794; Comité de Salut public. — 25 floréal an II, — 14 mai
+
+1794; Comité de Salut public. — 27 floréal an II, — 16 mai
+
+1794; Comité de Salut public. — 18 prairial an II, — 6 juin
+
+1794 ; — arrêté ;
+
+Commission d'instruction publique. — 5 messidor an II, — 23 juin 1794 ; — Spectacles ;
+
+Commission d'instruction publique. — 11 messidor an II, — 29 juin 1794 ; — Fêtes à l'Être Suprême ; pièces dramatiques ; rapport et arrêté (approuvé par le Comité de Salut public, le i3 messidor) ;
+
+Commission d'instruction publique. — 19 messidor an II, — 7 juillet 1794, — Rapport et projet d'arrêté au Comité de Salut public pour la fête du 26 messidor, époque anniversaire du 14 Juillet ;
+
+Vu et approuvé le 21 messidor ;
+
+II. — Plans des fêtes de David ;
+
+I. — Rapport et décret sur la fête de la réunion républicaine du 10 août, présenté à la Convention nationale, le 11 juillet 1793 ;
+
+II. — Rapport sur la fête de la reprise de Toulon. — 5 nivôse an II, — 25 décembre 93 ;
+
+III. — Rapport sur la Fête de l'Être Suprême. — ■ 19 prairial an II, — 7 juin 94 ; [p. 291] IV. — Rapport sur la fête de Bara et Viala. — 23 messidor an II, — ii juillet 94 ;
+
+III. — Les représentations de mai (maggi) en Toscane ;
+
+IV. — Le Théâtre du Peuple de Bussang ;
+
+V. — Textes relatifs aux travaux de la Revue d'art dramatique pour fonder à Paris un théâtre du peuple ;
+
+Projet de circulaire rédigé en mars-avril 1899, pour provoquer la réunion d'un Congrès international de théâtre populaire;
+
+Projet de théâtre populaire à Paris;
+
+Le Théâtre populaire de Belleville;
+
+Le Théâtre du Peuple de Clichy :
+
+Le Théâtre du Peuple de Neuvy-sur-Loire (Nièvre) ;
+
+Bibliographie ;
+
+Cinquième cahier de la cinquième série, un cahier jaune de 168 pages, bon à tirer du mardi 8 décembre 1903 ; deux francs
+
+Georges Clemenceau. — Discours pour la liberté ;
+
+Un des événements les plus intéressants des récentes opérations politiques parlementaires est la remontée constante et graduelle, raisonnée, de M. Clemenceau. M. Clemenceau a été élu sénateur du Var le dimanche 6 avril igo2. Nous publions ci-après le texte officiel du discours prononcé par lui au Sénat dans la séance du mardi iy novembre dernier pour la déjense des libertés communes contre les usurpations de VÉtat ; [p. 292] Georges Clemenceau, — discours pour la liberté, — prononcé au Sénat dans la séance du mardi 17 novembre 1903 ;
+
+Sénat, session extraordinaire de 1903, compte rendu in extenso, neuvième séance, séance du mardi 17 novembre. — Journal officiel du mercredi 18 novembre 1903 ;
+
+Présidence de M. Fallières, président
+
+Suite de la première délibération : i° sur la proposition de loi de M. Béraud et plusieurs de ses collègues, tendant à l'abrogation du chapitre premier du titre III de la loi du i5 mars i85o sur l'enseignement ; 20 sur le projet de loi sur^ l'enseignement secondaire libre : M. le président. — Article 2, texte nouveau, à titre d'amendement proposé par M. Louis Legrand : MM. Louis Legrand, Thézard, rapporteur; Chaumié, ministre de l'instruction publique et des beauxarts. — Retrait de l'amendement par son auteur. — Article 2 de la commission : MM. de Lamarzelle, Clemenceau. — Renvoi de la suite de la discussion à la prochaine séance ;
+
+discours de M. Clemenceau d'après le Journal officiel ;
+
+M. le Président. — La parole est à M. Clemenceau.
+
+M. Clemenceau. — Messieurs, cette longue et grave discussion aboutira-t-elle enfin à des résolutions de clarté ? Je voudrais, pour ma part, y contribuer de mon modeste effort, d'autant plus obstinément que la confusion des idées, des partis, paraît plus grande. Un bulletin de liberté générale va se rencontrer avec le bulletin d'hommes qui ne réclament la liberté que pour eux-mêmes. (Très bien ! très bien ! à gauche. — Rumeur à droite)
+
+Je repousse l'omnipotence de l'État laïque parce que j'y vois une tyrannie ; d'autres la repoussent parce que ce n'est pas leur tyrannie. (Très bien! à gauche)
+
+Lorsque nous examinerons la question des garanties de
+
+[p. 293] la liberté, je me trouverai en désaccord absolu avec eux et j'aurai la joie de me retrouver avec mes amis.
+
+M. de Lamarzelle. — Nous avons souvent confondu nos votes ensemble dans notre jeunesse, monsieur Clemenceau.
+
+M. Clemenceau. — Vous voyez que je n'hésite pas à les confondre de nouveau lorsque ma conscience l'ordonne. /Très bien! à droite/
+
+M. l'amiral de Cuverville. — La liberté pour tous.
+
+M. Clemenceau, s'adressant à la gauche. — Vous voulez, mes chers amis, enlever le pouvoir politique aux ennemis de la République : c'est quelque chose; ce n'est pas assez, parce que le pouvoir politique est éphémère et passe ; je veux encore enlever le pouvoir sur les âmes et je ne puis le faire que par la liberté, parce que l'àme ne se rend pas à la contrainte. (Très bien.' à gauche/
+
+Si la contrainte avait pu prévaloir. l'Eglise serait maîtresse du monde. Je profite de la leçon.
+
+Ma préoccupation ici. celle qui me guidera au cours de mes observations est unique : je veux préserver de toute atteinte dans la République l'idéal républicain de libération humaine: je veux montrer que la défense républicaine ne peut marcher de pair qu'avec le maintien intégral, le développement du droit républicain.
+
+Messieurs, définissons les termes. Dans l'enseignement, comme dans toutes les autres parties de la construction politique tout dérive de deux principes primordiaux : l'autorité et la liberté. Ce sont les mêmes mots, ce sont deux conceptions absolument différentes et absolument contraires dans la monarchie et dans la République.
+
+Dans la monarchie, l'autorité vient d'en haut: c'est une délégation du pouvoir divin ; la liberté, je serais bien embarrassé de la définir : elle n'existe pas ; mettons que. de temps à autre, le souverain peut avoir des accès de tolérance.
+
+Dans la République, la liberté c'est le droit commun de chacun ; et l'autorité. — ici je me tourne du côté de mes [p. 294] amis, — ne peut être que la garantie de la liberté de chacun. (Très bien ! à gauche)
+
+Seulement, il se produit une circonstance qui modifie quelque peu la position de chacun.
+
+Les républicains ont renversé la monarchie au nom de la liberté. Puis, maîtres de l'autorité, ils ont éprouvé quelque peine à se dessaisir d'une puissance qui n'a pu sauver la monarchie.
+
+Et, d'autre part, des monarchistes qui n'avaient jamais accordé la liberté, ne pouvaient faire autrement que de la réclamer dans l'opposition. De là une interversion des rôles, et c'est précisément ce qui m'amène à expliquer à mes collègues comment, tout à l'heure, mon bulletin va se trouver confondu, pour un très court instant, avec ceux de la droite.
+
+plus loin :
+
+Oui ! nous avons guillotiné le roi, vive l'Élat-roi ! Nous avons détrôné le pape, vive l'État-pape ! Nous chassons Dieu, comme disent ces messieurs de la droite, vive l'Etat- Dieu î
+
+Messieurs, je ne suis pas de cette monarchie, je ne suis pas de ce pontificat. (Très bien ! très bien !)
+
+L'État, je le connais : il a une longue histoire, toute de meurtre et de sang. Tous les crimes qui se sont accomplis dans le monde, les massacres, les guerres, les manquements à la foi jurée, les bûchers, les supplices, les tortures, tout a été justifié par l'intérêt de l'Etat, par la raison d'Etat. (Assentiment sur divers bancs )
+
+L'Etat a une longue histoire; elle est toute de sang.
+
+Je ne dirai pas, par principe républicain, qu'il y a eu de bons rois, — cela ferait trop plaisir à ces messieurs de la droite, (Rires) — mais cependant je dirai qu'il y a eu des rois bons.
+
+M. Victor Leydet. — L'exception confirme la règle.
+
+M. Clemenceau. — H y a eu des papes religieux; (Nouveaux rires) il se peut qu'il y en ait eu qui se soient essayés à la tolérance. L'Etat e,st de sa nature implacable, il [p. 295] n'a pas d'âme, il n'a pas d'entrailles, il est sourd au cri de la pitié ; on n'émeut pas l'Etat, on ne peut pas l'apitoyer.
+
+Parce que je suis l'ennemi du roi, de l'empereur et du pape, je suis l'ennemi de l'Etat omnipotent, souverain maître de l'humanité.
+
+En vérité, croyez-vous que j'aie quitté la monarchie, que j'aie renoncé à cette antique providence qui tient les clefs de l'enfer et du paradis, à l'évangile de douceur et de charité qui fut proclamé sur la montagne, pour adorer le monstre Etat tout dégouttant de sang humain, qui est responsable de toutes les abominations dont a gémi et dont gémit encore l'humanité? , Non, je ne le peux pas.
+
+Hier ne nous disait-on pas que l'Etat était supérieur à la justice? Je ne suis pas le sujet de cet Etat; et si vous regardez les chrétiens, les catholiques, quelle leçon pour vous !
+
+Vous êtes-vous jamais demandé pourquoi et comment les chrétiens, qui furent une liberté dans le cirque, en étaient arrivés à traduire le précepte : « Aimez-vous les uns les autres » par des massacres, par des bûchers ?
+
+La question est intéressante, messieurs, parce qu'elle est pleine d'enseignements pour vous à cette heure.
+
+Eh bien, je vais vous le dire. C'est qu'ils ont été victimes de la même illusion que vous : ils ont voulu être l'Etat. (Très bien! très bien!) Le christianisme était une chose admirable, un des plus beaux élans qu'on ait vus dans le monde, jusqu'au jour où les chrétiens ont cru trouver dans l'Etat une force pour leur propagande. Ce jour-là le christianisme a sombré, il n'a plus été qu'une corporation de domination par le fer et le feu : il a été la pire tyrannie que le monde ait connue, et aujourd'hui, bien que murmurant encore les paroles qui leur viennent de la tradition, les catholiques n'aspirent à rien qu'à reconquérir le pouvoir politique pour refuser les libertés qu'ils nous demandent aujourd'hui, c'est-à-dire pour continuer contre vous l'oppression d'autrefois. (Protestations à droite. — Applaudissements à l'extrême gauche et sur plusieurs bancs à gauche) [p. 296] et ainsi de suite, il faudrait tout citer ; la forme même de Clemenceau, toute vive et soudaine, procédant par bonds, formules, allusions, attaques et passages, rend très difficile de choisir des citations ; péroraison :
+
+Vous me rendrez cette justice, qu'en m'élevant au-dessus des considérations de groupes et d'amitiés, j'ai uniquement cherché à servir, dans la mesure de mes forces, l'idée républicaine. Cette idée, je la résume d'un mot.
+
+Messieurs, le monde est à la force, le monde est aux conflits, aux luttes d'intérêts; mais, sous ces luttes sauvages d'appétits plus ou moins furieux, dans la profondeur des masses, une idée a surgi qui meut les hommes et les pousse à la conquête d'une société meilleure : c'est l'idée du droit humain, l'idée du droit de l'homme, de l'homme grandi en roi, en souverain, dont la souveraineté ne connaît de limites que la souveraineté des autres. C'est cette idée qui a changé la société depuis les temps anciens, qui en a fait ce qu'elle est aujourd'hui; c'est en elle qu'est la force de l'avenir; elle est notre palladium, c'est l'idée que nous ne devons jamais, quoi qu'il arrive, déserter.
+
+Jamais, pour ma part, je ne permettrai qu'elle passe de ce côté (la droite) de l'Assemblée. C'est avec elle qu'est la force de l'avenir. Nous avons été vainqueurs parce que nous l'avions avec nous, parce que nous détenions cette grande idée du droit où la justice et la liberté se rencontrent. On l'a invoquée contre nous; mais comme ce n'était que le déguisement d'une réalité de privilège, la force est restée de notre côté.
+
+Nos pères ont fait, il y a cent ans passés, une révolution de droit dans le monde. Pour les continuer, nous ne pouvons que maintenir et développer la notion de droit qu'ils nous ont léguée ; et comment développer le droit, si ce n'est par le développement de l'homme qui en est la substance? C'est pourquoi le mot d'ordre de cette civilisation moderne que la Révolution a fondée et que le Syllabus maudit, ne peut être, à travers toutes les incertitudes d'une si longue bataille, que de libérer, de grandir, d'accroître l'homme [p. 297] toujours. (Très bien! très bien! et applaudissements. — L'orateur, en retournant à sa place, reçoit les félicitations d'un grand nombre de ses collègues.)
+
+Avant tout commentaire nous devons publier ici un article du Bloc, première année, numéro 3o, dimanche 18 août igoi, qui fait corps avec le discours que Von vient de lire; le Bloc était sous-intitulé gazette hebdomadaire :
+
+Georges Clemenceau. — Croire ou savoir;
+
+Les deux maîtres. — Devine si tu peux, et choisis si tu l'oses ! — Questions d'intérêts. — La liberté de l'éducation. — Unité ou duplicité de l'enseignement. — La double pratique. — La beauté d'agir ;
+
+dans le même cahier :
+
+Le droit des fonctionnaires, avertissement bref;
+
+Gustave Hervé. — Le droit des fonctionnaires, — un article paru dans le Travailleur Socialiste de V Yonne, numéro du samedi 16 mai iqo3;
+
+Cahiers de la Quinzaine. — Jeudi 3 décembre igo3, une note de l'Aurore sur le rappel de MM. Buret et Desemblanc;
+
+Les libertés internationales ;
+
+En même temps que se poursuivait pour et contre la liberté de renseignement le débat dont nous constituons peu à peu un dossier, un débat s'engageait, qui se continuera sans doute quelque jour, pour et contre les libertés nationales et internationales ; nous jaunissons aujourd'hui les premières pièces de ce nouveau dossier ; conformément à notre institution, nous publions, après [p. 298] le premier article de M. Clemenceau, la réponse de M. Francis de Pressensé.
+
+Georges Clemenceau. — D'abord, il faut être, — un article paru dans V Aurore du mercredi 20 novembre 1903 ;
+
+Dossier. — Francis de Pressensé. — Une réponse, — parue dans V Aurore du jeudi 26 novembre; nous avons reçu de M. Francis de Pressensé la lettre suivante, que nous insérons avec empressement ; datée de Paris, le 20 novembre igo3; adressée mon cher Clemenceau; signée Francis de Pressensé, député du Rhône ;
+
+Georges Clemenceau. — Contre la résignation, — un article paru dans V Aurore du vendredi 27 novembre;
+
+Georges Clemenceau. — La paix, — un article paru dans V Aurore du samedi 28 novembre; dont un postscriptum;
+
+ou inclus, un passage du discours de M. Berthelot à la réception des parlementaires anglais;
+
+Georges Clemenceau. — Pro domo, — un article du Bloc, première année, numéro Çy, dimanche i5 décembre igoi ;
+
+Le rapprochement de la France et de l'Allemagne. — Socialistes de gouvernement et radicaux. — La politique coloniale et ses conséquences. — La question de la revanche;
+
+tout cet article est un article de polémique avec Jaurès sur les matières indiquées à ce sommaire, et originellement sur Vattitude, critiquée par Jaurès, de [p. 299] Clemenceau et des anciens radicaux envers Jules Ferry et sa politique;
+
+Jaurès ne me répond pas sur les trente millions des moines. En revanche, bien qu'il ait notablement évolué depuis lors, il lui vient rétrospectivement une envie de prendre la défense de la politique de Jules Ferry contre l'opposition radicale de ce temps et en particulier contre le signataire de ces lignes.
+
+Dossiers, — le Bloc;
+
+LE BLOC, gazette hebdomadaire rédigée par Georges Clemenceau, a paru du 27 janvier 1901, inclus, au i5 mars 1902, inclus. M. Georges Clemenceau signait le Bloc à titre de rédacteurgérant.
+
+Indications de librairie complètes ;
+
+M. Louis Lamaud, qui travaillait au Bloc sous la direction de M. Clemenceau, et qui est aujourd'hui rédacteur à la nouvelle Aurore, a bien voulu établir pour nos cahiers le relevé numérique du Bloc et le catalogue analytique sommaire des soixante numéros parus; ce catalogue n'avait jamais été établi; M. Lamaud seul pouvait Vétablir; ce catalogue analytique sommaire donne véritablement le contenu de la collection:
+
+Louis Lamaud. — Relevé numérique, catalogue analytique sommaire du Bloc; numéros et collections;
+
+Nous nous sommes rendus acquéreurs de ces collections et de ces numéros; nous sommes assurés que les unes et les autres ont une grande valeur, et que cette valeur ne pourra que s'accroître à mesure que les collections et que les numéros s'épuiseront; nous les mettons en vente au bureau des cahiers aux conditions [p. 300] suivantes, qui sont des conditions économiquement justes; ces conditions;
+
+Complément;
+
+Georges Clemenceau. — A propos de l'arbitrage, — un article publié dans l'Aurore du vendredi 4 décembre.
+
+Cahiers de la Quinzaine ;
+
+Bernard-Lazare et Trarieux, — une communication de M. Clemenceau dans l'Aurore du jeudi 3 décembre ; où inclus une lettre de M. Fernand Bernard datée de Paris, premier décembre, adressée Monsieur le Sénateur; commentaires ;
+
+Nous ne saurions trop engager nos abonnés, — particulièrement ceux qui travaillent et ainsi ont besoin d'instruments, — et ceux qui se composent une bibliothèque, — à nous commander , pendant qu'il en est temps encore, une collection complète du Bloc ; à plus forte raison ne pouvons-nous trop engager ceux de nos abonnés qui ont acheté les numéros du Bloc en leur temps, ou qui ont été abonnés à cette gazette, et qui n'ont pas des collections complètes, à compléter leurs collections;
+
+Sixième cahier, almanach des cahiers pour la cinquième série, un cahier blanc de i52 pages, bon à tirer du mardi 22, fini d'imprimer du jeudi 24 décembre 1903 ;
+
+deux francs
+
+Daniel Halévy. — Histoire de quatre ans, 1997- 2001 ;
+
+### HISTOIRE DE QUATRE AXS
+
+[p. 301] épigraphe :
+
+Ailes regt sich, als wollte die Welt, die gestaltete, rùckwàrts Lôsen in Chaos und Xacht sich auf, und neu sich gestalten.
+
+Hermann et Dorothée, IX. première partie ;
+
+En 1925, l'allemand Ziegler avait réussi à fabriquer de l'albumine, matière organique admirable pour l'alimentation des hommes; les procédés qu'il avait découverts étaient fort coûteux et sans applications industrielles possibles. Mais les chercheurs des deux mondes, animés par l'espoir d'une invention extraordinaire et prodigieusement lucrative, s'appliquèrent au problème, et, très vite, ils trouvèrent non pas une, mais trois ou quatre solutions pratiques. En 1929, le kilo d'albumine fut vendu 1 franc; en 1951, o franc ;5; en 1952, o franc 45.
+
+C'avait d'abord été une clameur enthousiaste. L'humanité avait donc vaincu les servitudes de la terre et de l'usine, elle avait réussi son émancipation. Un ouvrier pourrait gagner sa vie en travaillant quatre, trois ou deux heures au lieu de huit, dix ou onze. Mais ce fut bientôt un cri de désarroi : la plus soudaine des révolutions ruinait la société.
+
+Le pain, les pommes de terre devinrent en trois années des aliments de luxe, des amusements de table, et deux vastes cultures se trouvèrent abandonnées. Les villages furent désertés et les villes encombrées par une multitude immense : tous les paysans, seize millions d'êtres sur trente-cinq qui peuplaient alors la France. La concurrence avilit les salaires et les fit descendre si bas qu'en 1933, dans les grandes villes d'Europe, ce fut être bien payé qu'obtenir deux francs pour dix heures de travail. Des miséreux, par centaines de milliers, émigrèrent, sans réfléchir qu'aux Etats-Unis et en Australie la crise était la même. Ces nations interdirent leur entrée et les paquebots ramenèrent les premiers partis.
+
+Il y eut des émeutes dans toutes les grandes villes. On incendia des usines, on massacra des ingénieurs. Incendies [p. 302] et massacres ne rendaient pas au paysan l'antique travail de la terre. Les sociétés humaines étaient troublées dans leur vie traditionnelle par la propagation foudroyante d'une invention chimique.
+
+Les démagogues, ravis de l'aubaine, emplissaient le monde de leurs voix. Soutenus par la formidable colère des agrariens dépossédés, par la rancœur des urbains déçus après des espoirs inouïs, ils dénonçaient la science toujours alliée aux juifs et maniée par eux ; ils dénonçaient Siméon Kohnson, qui, directeur et propriétaire à peu près unique du trust des albumines, réalisait dans le désarroi universel une prodigieuse fortune; ils réclamaient que ses usines fussent confisquées, que la fabrication des albumines fût interdite. Mais les urbains s'y opposaient, y
+
+Alors les démagogues trouvèrent autre chose : ils réclamèrent pour chaque journée de travail un minimum de salaire et un maximum de durée. Des manifestations furieuses pressèrent le Parlement qui vota, en une aprèsmidi, la loi des six heures et des six francs. Mais la concurrence agit avec plus de force et de continuité que la loi : ni les salaires ne s'élevèrent, ni les heures ne diminuèrent.
+
+Alors les foules signifièrent un désir nouveau : L'Albumine gratuite! crièrent-elles; et deux usines sautèrent en une même nuit. Les socialistes commentèrent ce cri obscur. Nationalisons l'albumine, dirent-ils. Et ils déposèrent un projet de loi que la Chambre et le Sénat votèrent aussitôt. Le trust de Siméon Kohnson fut dépossédé sans indemnité, et l'albumine largement distribuée aux indigents.
+
+La mesure eut un succès heureux. Les distributions atténuèrent la férocité de la concurrence. L'Etat, directement intéressé à restreindre le nombre des indigents, utilisa les bénéfices du monopole pour tripler le corps des inspecteurs du travail, et appliquer avec rigueur la loi des six-six. (i)
+
+D'autre part, les syndicats ouvriers reprirent quelque
+
+(1) Telles étaient les abréviations courantes. Le premier chiffre désignait le nombre des heures occupées, le deuxième le taux du salaire.
+
+[p. 303] force et certains d'entre eux obtinrent les cinq-six ou les quatre-six. La situation économique retrouva un peu de stabilité, et la vie devint tolérable.
+
+On se félicita du changement survenu. La vie était facile, plus facile qu'elle n'avait jamais été. Grâce à la diminution des heures de travail, le loisir, ce rare privilège d'autrefois, était devenu chose commune. On allait passer quelques instants à l'usine ou au bureau, puis on était libre. Aussi le nombre des lieux de plaisir avait-il décuplé, et les théâtres jouaient chaque jour en matinée comme en soirée. La qualité des spectacles était fort basse, les mœurs très dégradées ; mais on respirait, on s'amusait, rendu peu difficile par la rigueur de la crise traversée. Les sages disaient : Il faut laisser à ce nouveau public le temps de faire son éducation; il la fera... Et il ne manquait pas d'optimistes qui affirmaient : Nous touchons au but. Le paupérisme est vaincu. L'émancipation réelle est proche.
+
+Mais on pressentit bientôt que cette paix était un répit, et qu'on vivait sur des abîmes. Des maux nouveaux naissaient dans cette humanité nouvelle. L'attention fut d'abord attirée
+
+deuxième partie;
+
+tâ^t; àta^tav Suoxet.
+
+L'ordre poursuit le désordre, troisième partie;
+
+— Qui est celui qui vient d'Edom, ayant les vêtements teints en rouge; cet homme magnifiquement vêtu, et qui marche avec tant de force ?
+
+— C'est moi qui parie avec justice, et qui ai tout pouvoir de sauver.
+
+— Pourquoi y a-t-il du rouge dans ton vêtement, et pourquoi tes habits sont-ils comme les habits de ceux qui foulent au pressoir?
+
+— J'ai été tout seul à fouler au pressoir et aucun homme d'entre les peuples n'a été avec moi; et j'ai marché sur eux dans ma colère, et je les ai foulés dans mon indignation ; leur sang a rejailli sur mes vêtements, et j'ai souillé tous mes habits.
+
+Isaïe, LXIII, versets 1, 2, 3.
+
+[p. 304] Henri Michel
+
+Septième cahier de la cinquième série, un cahier jaune de i44 Pa£>es? bon à tirer du mardi 5 janvier 1904 ;
+
+deux francs cahier de courriers;
+
+Henri Michel. — Notes sur la Hollande et sur l'intimité ;
+
+Nos abonnés ne confondront pas avec notre collaborateur M.Henry Michel, qui fait en Sorbonne le cours d'histoire des doctrines politiques, et dont nous avons reproduit une leçon d'ouverture, Edgar Quinet, en tête de notre cahier Edgar Quinet, vingt-et-unième cahier, premier cahier supplémentaire de la quatrième série, — notre nouveau collaborateur M. Henri Michel, conservateur de la bibliothèque d'Amiens.
+
+Le goût de l'aventure et celui de l'intimité sont peut-être les deux sentiments primitifs dont les alternances et les conflits expliqueraient le mieux le rythme de la sensibilité humaine. Vivre en soi et sortir de soi, c'est toujours l'un ou l'autre de ces vœux qui préside à toutes les démarchts des âmes. Aucune passion profonde qui ne soit faite de connu et d'inconnu, de sécurité et de risque, d'intimité qui en est la force et la douceur et de quelque aventure qui en est le mystère, l'audace, le mouvement. La conciliation de ces contradictoires est la pierre d'achoppement du bonheur ou le miracle de l'amour. Nos désirs et nos regrets sont faits de leur antinomie, et n'est-ce point là, transportée à la vie sentimentale, cette opposition fameuse du sujet et de l'objet qui demeure l'un des problèmes les plus difficiles de la pensée?
+
+Je viens de passer quelques semaines en Hollande. J'y suis allé voir cette nature hollandaise dont le charme est si spécial et si rare. Promeneur oisif dégagé de toute préoccupation d'affaires ou d'étude, je m'y suis simplement mêlé dans les villes à la vie des rues, autant qu'on le peut en [p. 305] NOTES SUR LA HOLLANDE ET SUR L INTIMITE
+
+des courses hâtives ; j'y ai parcouru, comme il convient, les musées admirables de la Haye et d'Amsterdam. Mais je m'étais promis à l'avance de ne pas tenter de tout voir. La curiosité du détail, ne rien laisser derrière soi qu'on n'y ait un moment arrêté ses yeux, est un souci un peu puéril en même temps qu'une entreprise bien fatigante. La multiplicité des impressions ne fit jamais les longs souvenirs, et tout voir est peut-être le meilleur moyen de tout oublier. Il est à la fois bien plus sage et bien plus aisé de laisser les impressions venir d'elles-mêmes sans les trop chercher, et de se résigner à ne connaître des choses que ce qu'on en retient quand on ne les regarde pas tout exprès. Après tout, cela n'est-il pas l'essentiel, ce qui se répète, ce qui s'impose de soi-même à nos yeux et à notre pensée, l'âme partout présente du pays visité ? Or l'essentiel, en Hollande, c'est précisément le goût et comme la culture de l'intimité. Aucun peuple ne l'eut plus naturellement, d'une façon plus profonde, plus délicate. Le pays lui-même y convie. Conquis sur la mer, il faut sans relâche le défendre contre elle, et cette patrie que l'homme dut en quelque sorte créer de proche en proche par ses efforts et par son industrie, dont la conservation lui coûte tant de soucis et tant de labeurs, en est d'autant plus jalousement sienne. Avec son ciel voilé de nuages, ses eaux tranquilles, ses basses prairies semées de troupeaux, ses moulins qui tournent, ses barques qui glissent, ses horizons fermés au loin par la blonde ondulation des dunes ou la ligne sérieuse d'une digue, la Hollande tout entière est comme une vaste demeure close, pleine d'air, d'ombres et de lumière, de silence et de mouvement. Bien que l'espace y soit très libre et le pays partout découvert, l'homme ici a toujours l'impression d'être étroitement et doucement chez lui. Tous les tableaux des maîtres hollandais, — si l'on en excepte Rembrandt et Ruysdaël dont il faut parler à part, — même les paysages, même les marines ont l'air de tableaux d'intérieur. Mais c'est un intérieur spacieux, élargi jusqu'à l'horizon, meublé d'arbres et de navires, de clochers et de nuages, où le peintre a su faire entrer le ciel et la mer et la campagne illimitée. Tout y est sérieux, recueilli, profond, et cependant heureux et [p. 306] Lebeau et Thavaud
+
+souriant et jamais austère. Là même où l'homme est absent, on devine que la vie humaine est le centre et le but des choses, et que la nature y a été vue par des yeux et réfléchie par une pensée. C'est un pays fidèle fait pour y méditer ou pour y aimer longuement.
+
+« Si, passant de Belgique en Hollande, dit Michelet dans ses notes de voyage, vous voulez avoir du premier regard une impression vraie des Pays-Bas, prenez-les par leur côté le plus aquatique, par Bréda, Rotterdam. » Le conseil est judicieux ; c'est celui d'un grand devin qui ne se trompa guère en ces choses. Je lis mieux que de le suivre ; je pris par un côté encore plus aquatique, par cette curieuse province de Zélande qui n'est que le limon de trois fleuves et où la terre et l'eau sont si bien mêlées et confondues qu'on ne sait souvent où commence l'une et où finit l'autre. Par une interversion d'un charme étrange, de grandes barques avec leurs mâts et leur voilure y traversent des prairies dans les étroites rainures de canaux qu'on ne voit pas, et parfois des troupeaux de bœufs, les pieds dans l'eau basse où le ciel se reflète, y paraissent brouter une pâture de nuages.
+
+La traversée d'Anvers à Rotterdam dure une douzaine d'heures.
+
+Henri Lebeau, Jérôme et Jean Tharaud. — Moines de l'Athos ;
+
+Constantinople, 21 juin 1902
+
+Le voyageur qui désire visiter les monastères de l'Athos doit, à Constantinople, se munir d'une double recommandation. Il lui faut d'abord obtenir du patriarche grec œcuménique une lettre d'introduction pour le conseil des moines de la sainte montagne, — le protaton, — qui siège à Karyès. Depuis l'époque où les empereurs d'Orient ont cessé d'être les maîtres suprêmes des couvents, dont beaucoup s'étaient élevés grâce à leur munificence, le patriarcat orthodoxe est la seule autorité que reconnaissent les moines grecs de l'Athos. Mais à côté des couvents grecs, les plus nombreux et les plus vénérables par l'antiquité de leurs [p. 307] MOINES DE L ATHOS
+
+traditions, de riches monastères russes, peuplés d'une véritable armée de moines, se sont établis dans la presqu'île. Moines grecs et moines russes se disputent l'hégémonie de la sainte montagne, et si en principe les moines russes reconnaissent la suprématie du patriarche grec, il n'est pas mauvais, nous dit-on, pour être reçu avec beaucoup de bonne grâce, d'arriver chez eux avec une lettre du représentant du tsar auprès du sultan, — alors M. Zinovief.
+
+Dans le caïque qui nous emmenait à travers la Corne d'Or de la rive de Galata au Phanar, on nous conte que Sa Sainteté Joachim III avait été deux fois élu patriarche de Gonstantinople : une première fois, il y avait de cela une quinzaine d'années, il s'était démis de ses hautes fonctions pour revenir à la vie cénobitique qui avait plus de charme pour lui que les grandeurs du pouvoir. C'est dans son ermitage, près de Lavra, où il s'adonnait aux exercices de piété, à la lecture et au jardinage que, pour la seconde fois, on était venu le prendre pour l'élever au patriarcat.
+
+Nous étions naturellement curieux de voir un patriarche dont le désintéressement rappelle des traits de la vie des anciens solitaires. Quand nous arrivâmes au Phanar, — le Vatican de l'église grecque, — tout le palais était en rumeur : des prêtres grecs à la haute toque en forme de cylindre ; des moines, des moines, dans la cour, sur les terrasses, sur les marches de l'escalier extérieur... L'aimable secrétaire du patriarcat nous apprit que le patriarche espérait en ce moment même la visite d'un grand-duc de Ru-ssie. La visite ne serait pas longue, nous pouvions en attendant nous reposer dans son bureau. Un domestique apporte du café, des cigarettes. Nous fumons cinq, six, dix cigarettes : le grand-duc ne s'annonçait toujours pas. Le patriarche donne l'ordre de nous introduire auprès de lui... Nous traversons une antichambre remplie de prêtres et de moines qui aurait pu sembler modeste si par les fenêtres ouvertes toute la splendeur de la Corne d'Or, un jour d'élô éclatant, n'était entrée dans la pièce. Nous sommes introduits auprès de Sa Sainteté, qui se lève : c'est un homme gigantesque, d'une grande beauté, dans la force de l'Age. Au mont Athos nous vîmes des barbes merveilleuses : nous [p. 308] quatre courriers
+
+ne devions pas en voir de plus belles. Une simple croix d'or brille sur sa poitrine. Il nous reçoit debout ; son secrétaire lui chuchote d'où nous venons. Alors il s'écrie d'une voix retentissante qui remplirait Sainte-Sophie, — si Sainte-Sophie, hélas, n'était devenue mahométane :
+
+— Ah î ah ! Sie kommen von Pest !
+
+Nous acquiesçons de la tête. La conversation se serait ainsi poursuivie quelques minutes en allemand, — Sa Sainteté Joachim a étudié dans des universités allemandes, — si des roulements de voiture ne s'étaient fait entendre dans la cour du Phanar. C'est le grand-duc ! Sa Sainteté visiblement est émue. Elle nous expédie en hâte. Nous aurons notre lettre pour le protaton ! C'est tout ce que nous demandons et nous exécutons une retraite rapide à travers des couloirs bruissants. L'arrivée du grand-duc met le Phanar sens dessus dessous. Que de péchés de curiosité ce matin-là! Tous les religieux sont aux fenêtres. Sa Sainteté, dans son cabinet, doit être un peu nerveuse.
+
+Quelques jours plus tard Elle réparait le négligé de sa réception par une lettre fleurie où Elle nous présentait aux épitropes des monastères comme des voyageurs « très pieux, très généreux et très nobles ».
+
+La seconde lettre de recommandation nécessaire pour être admis dans les couvents de l'Athos est celle de l'ambassadeur de Russie à Constantinople.
+
+Munis de ces deux talismans, nous prenons passage sur le vapeur Princesse Olga, parti d'Odessa à destination de l'Athos, Salonique, Smyrne, Tripoli, Beyrout et Jaffa. Ce vapeur est des plus intéressants. C'est un navire de pèlerins : pèlerins du mont Athos, pèlerins de Jérusalem. Hommes et femmes sont étendus sur le pont, si serrés que les matelots ont peine à passer pour le service : moujiks en bottes et en blouse, barbes incultes, odeurs douteuses... Sur le pont de ce navire, c'est tout un morceau de la sainte Russie. Beaucoup de ces pèlerins
+
+22 juin; Daphni 23 juin; Karyès 23 juin ; 24 juin ; 25 juin; 26 juin ; 28 juin; 2g juin ; premier juillet ; 3 juillet ; 4 juillet ; 5 juillet ; [p. 309] GREVE D ARMENTIERES
+
+Bulletin de l'Office du Travail, — grèves d'Armentières ;
+
+Dans le neuvième cahier de la quatrième série, almanach des cahiers pour Van igo3, nous avons publié, d'après le Bulletin de l'Office du travail de novembre 1902, et sous le faux-titre : courrier de France, un compte rendu de la grève générale des mineurs ; ce compte rendu nous avait été envoyé par notre collaborateur Jean le Clerc; ainsi que nous le lui avons alors demandé, notre collaborateur a continué depuis à dépouiller pour nous le Bulletin de l'Office du travail ; il nous a indiqué récemment ce nouveau compte rendu. Le rédacteur en chef du bulletin, gérant, est M. Charles Picquenard.
+
+Le Bulletin de l'Office du travail de novembre igo3 publiait le compte rendu suivant, sous le titre: la grève des tisseurs d'Armentières et de la région :
+
+Le salaire des tisseurs de toile d'Armentières et de la région avait été fixé par un tarif établi, en 1889, à la suite d'une grève. Ce tarif, plus élevé que celui des établissements similaires des autres centres textiles du Nord, avait subi de nombreuses variations. Sur certains articles, les prix de façon avaient été réduits et la rétribution d'articles nouveaux, non prévus par ce tarif, ne suffisait pas à compenser les réductions opérées d'autre part. En septembre, se produisirent à Armentières trois grèves partielles, intéressant 320 ouvriers ; deux de ces conflits aboutirent à la consolidation du tarif de 1889 avec maintien des prix consentis pour les articles nouveaux; la troisième grève , commencée le 21 septembre, durait encore au moment où le conflit se généralisa.
+
+Le 3o septembre, dans un établissement, les ouvriers de la « préparation » (dont les salaires, ainsi que ceux des ouvriers de filature, n'avaient pas été fixés par le tarif de 1889, qui ne concernait que le tissage) demandèrent une augmentation de salaire et, ayant essuyé un refus, cessèrent le travail. Le lendemain, le mouvement s'étendit à deux [p. 310] Charles Péguy
+
+autres tissages d'Armentières ; le 2 octobre, les tisseurs proprement dits se mettaient en grève également ; 5 établissements d'Armentières et 2 d'Houpelines étaient en chômage, avec un total de
+
+Bulletin de V Office, du Travail, couverture, sommaire d'un numéro, novembre 1903 ;
+
+Charles Péguy. — Cahiers de la Quinzaine ;
+
+Nos cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires ; la souscription ne confère aucune autorité sur la rédaction ni sur V administration : ces fonctions demeurent libres ; souscriptions mensuelles régulières; souscriptions extraordinaires ; emprunt des cahiers; du socialiste de V espèce dite universitaire ; du collectivisme normalien ; de V entraînement ;
+
+Le monde est plein d'hommes qui pratiquent l'entraînement; il est encore plus plein d'hommes qui le subissent; dans la mentalité, dans la sentimentalité de ceux qui le subissent il y a des vertus et des vices, des bonnes et des mauvaises qualités, du dévouement, de la bonté, du sacrilice, de la solidarité, de la charité, de la vaillance, du courage, et aussi de la faiblesse, de la paresse; du don, et aussi de l'abandon ; mais que dirons-nous de ceux qui font profession d'exercer un entraînement; le monde est plein d'hommes qui d'un cœur léger exercent les ravages des entraînements politiques, parlementaires, démagogiques, démocratiques, populaires; quand je vois des orateurs, des tribuns, des conférenciers, des députés, des sénateurs, le grand tribun, des congressistes, des conseillers, municipaux, généraux, des commissaires, des officiers de gouvernement ou de révolution, révolutionnaires ou non d'étiquette, presque tous bourgeois de vie, quand je les vois [p. 311] DE L ENTRAINEMENT
+
+prendre le train, arriver sur un champ de grève, parler, faire appel au dévouement de la classe ouvrière, à l'esprit de sacrifice, à tous les sentiments de la solidarité ; quand je les vois faire appel aux souscriptions, aux contributions, aux subventions, aux gros sous des pauvres et des misérables, aux misérables souscriptions de plus pauvres qu'eux; je me demande comment la parole ne leur manque pas, je me demande où ils trouvent le courage, j'entends le courage physique, épidermique, de pérorer, de haranguer ces foules miséreuses, ce peuple d'hommes hâves, de femmes émaciées, d'enfants avortés en retard; je sais que l'accueil même de ces miséreux parait donner à leurs entraîneurs comme un blanc-seing d'entraînement; et dans l'affaire d'Armentières ce qu'il y eut de plus prodigieux ce ne fut pas la formidable inconscience de Jaurès courant aux champs de grève au sortir des banquets royaux, — comme si des banquets royaux, plus ou moins démocratiques, des représentations et des fêtes royales n'étaient pas éminemment bourgeoises; — dans les lamentables affaires d'Armentières ce qu'il y eut de plus prodigieux, à beaucoup près, ce fut l'inconscience encore plus formidable de ce peuple, les enthousiasmes fous de ces misérables foules ; mais je sais aussi que les acclamations des entraînés n'ont jamais justifié les entraînements des entraîneurs; l'homme qui demeure dans un palais somptueux sur un champ d'usines et de mort, le grand patron capitaliste féodal et réactionnaire, le Motte et le Rességuier, est éminemment un homme hors nature; j'entends par là qu'en outre de toutes les responsabilités mentales, morales, sociales qu'il encourt, en outre c'est un homme qui ne sent pas la nature, qui ne sent pas, physiquement, l'horreur de la juxtaposition, la profonde incompatibilité, la physique, la naturelle contrariété de son palais et de son usine; ainsi le grand orateur, le grand tribun, le grand entraîneur est aussi, à sa manière, un homme hors nature; en outre de toutes les responsabilités mentales, morales, sociales qu'il encourt, en outre c'est un homme qui ne sent pas la nature, qui ne se représente pas la réalité, réellement, qui vit de discours, de phrases, de textes, qui vit sur des livres et des [p. 312] souvenirs livresques, un homme qui ne sent pas, physiquement, l'horreur de la juxtaposition, de la comparaison fatale, la profonde incompatibilité, la physique, la naturelle contrariété de son discours et de son auditoire, de son discours palais et de son auditoire usine; je sais qu'il y a tout un endurcissement professionnel, et qu'un orateur en vient à faire son discours aussi indifféremment qu'un mauvais prêtre célèbre le saint sacrifice de la messe; mais justement cet endurcissement professionnel n'est que l'endurcissement de l'inconscience et de la dureté; comme l'accueil enthousiaste fait aux entraînements par les entraînés ne justifie pas les entraînements des entraîneurs, non plus Pendurcissement des entraîneurs ne les justifie pas; car si un acte est délictueux ou criminel en lui-même, par ses caractères intrinsèques, le bon accueil qu'il reçoit des innombrables dupes et des innombrables victimes ne fait pas qu'il est juste ; et quand un acte est délictueux ou criminel chaque fois, l'innombrable répétition de ce même acte ne fait pas qu'il est juste; et pas plus la répétition par tout le monde que la répétition par l'auteur incriminé; quand même un acte délictueux ou criminel est devenu en usage commun, quand il reçoit l'approbation générale tacite ou formelle, quand il est commis par tout un monde, par toute une classe, par tout un corps de métier, quand même on devient ridicule de ne le pas commettre, si l'acte est intrinsèquement, intérieurement, unitairement injuste, aucune répétition, sociale, aucun usage ne fait qu'il est juste; voilà ce que devraient méditer nos entraîneurs professionnels; si oubliant un jour l'émoussement de l'habitude, les entraînements du métier, les sophismes de l'intérêt, les commodités de l'usage, ils contemplaient d'un regard simple la réalité de leur action, la voix leur manquerait; d'un seul regard ils sauraient ce qu'ils font; et cessant d'être éloquents, ils redeviendraient justes. Heureux l'homme qui sait bafouiller quelquefois, qui ne connaît pas toujours la fin de sa phrase, et qui n'est pas le maître impeccable de sa péroraison.
+
+Charles Péguy 3l2
+
+### MAXIMILIEN ROBESPIERRE
+
+[p. 313] Huitième cahier de la cinquième série, un cahier jaune de 160 pages, bon à tirer du mardi 19 janvier 1904 : deux francs
+
+Dr. KarlBrunnemanx. — Maximilien Robespierre ; — traduction et notes de L. Lévi;
+
+En même temps que ce cahier paraît chez Schleicher :
+
+Dr. Karl Bru.vnemann*. — Maximilien Robespierre, traduction et notes de L. Lévi, premier volume, un volume in-16 à trois francs cinquante, en vente à la librairie des cahiers.
+
+Le livre allemand, que j'ai en mains, porte le titre suivant :
+
+Maximilian Robespierre, ein Lebensbild, nach zum Theil noch unbenutzten Quellen, von Dr. Karl Brunnemaxn, \[zweite Auflage], Leipzig und Berlin, Yerlag von Wilhelm Friedrich, K. Hofbuchhandler.
+
+Il fait un volume in-octavo de 220 pages.
+
+Il a eu deux éditions : la préface de la première édition est datée de Tété de 1879 ; la préface de la deuxième édition est datée de septembre 1884. Le livre est aujourd'hui à peu près introuvable. L'auteur est mort.
+
+Autorisée par son fils, M. Brunnemann, notre collaborateur mademoiselle Louise Lévi en avait commencé depuis longtemps la traduction : la publication du livre traduit en français était impatiemment attendue; mais le traducteur, engagé lui-même depuis longtemps dans des études personnelles sur la Révolution française, en particulier sur Maximilien Robespierre, ne se contentait pas d'effectuer une transcription littérale ; il a voulu nous donner une traduction annotée ; et ces annotations soigneuses, consciencieuses, ne forment pas la partie la moins importante du volume.
+
+Les recherches nécessitées par ce travail personnel ont
+
+xvnr
+
+[p. 314] ainsi demandé au traducteur un très long temps ; ce n'est pas en quelques années que l'on acquiert de la compétence dans l'histoire des vies et des événements les plus considérables, les plus riches d'actes et de faits, les plus mêlés, complexes, les plus difficiles et les plus mal connus.
+
+La traduction française fera deux volumes in-16; le premier volume seul paraît aujourd'hui ; le traducteur et les éditeurs ont bien voulu mettre à la disposition des cahiers les bonnes feuilles de ce premier volume : au moment où je fais cette annonce, nous ne pouvons dire exactement combien il y a de pages, parce qu'il nous manque la feuille de tête et la feuille de la fin ; nous l'indiquerons aussitôt que nous le pourrons.
+
+Ayant librement à choisir dans le volume, j'ai choisi pour en faire un cahier les débuts de Maximilien Robespierre jusqu'à la Convention. Rien n'est aussi passionnant que l'histoire de ces grands hommes dans le temps et à l'âge qu'ils ne sont pas encore des grands hommes, quand ils sont des hommes comme tout le monde, quand ils exercent des métiers ordinaires, quand ils occupent des situations ordinaires, et rien n'est aussi passionnant que le commencement de leur grandeur, leur premier contact avec la réalité d'une grande histoire.
+
+Les rectifications, additions, suppressions et corrections portées aux errata du volume ont été incorporées par le traducteur au texte qui nous a servi de copie ; nous présentons donc un texte net.
+
+Les annotations du traducteur deviennent de plus en plus
+
+abondantes à mesure que l'on avance dans l'ouvrage ; elles
+
+sont plus abondantes encore dans la partie du premier
+
+volume que nous ne reproduisons pas que dans celle que
+
+nous reproduisons; elles seront sans doute plus importantes
+
+encore dans le deuxième volume.
+
+Charles Péguy
+
+Nous publions ci-après la préface de la première édition allemande :
+
+Si quelque chose peut fournir la preuve de la faiblesse humaine, c'est la triste expérience, faite chaque jour [p. 315] même à toute heure du jour, que le succès est la seule base du jugement chez la plupart des individus. L'homme qui, après le coup d'État heureux du 2 décembre, fut encensé dans presque toute l'Europe comme le sauveur delasociété; vers lequel se rendaient en foule les potentats d'Europe qui venaient processionnellement déposer leurs hommages à ses pieds; cet homme, dis-je, n'avait recueilli, à la suite des affaires de Strasbourg et de Boulogne, que des haussements d'épaule universels, des sourires compatissants et moqueurs, et les épithètes rien moins que flatteuses d'aventurier et de fou ambitieux. Cette même destinée le ressaisit quand il eut le petit malheur, à Sedan, de ne pas trouver la mort qu'il prétend avoir cherchée au milieu des obus; les chauvins allemands, ces fameux patriotes, qui, peu auparavant, pullulaient empressés autour de lui, tâchant d'attraper au vol un billet de mille francs, ou la croix de la Légion d'honneur, — naturellement toujours au premier rang, — ne trouvèrent plus de mots assez forts pour exprimer leur dégoût. Et si nous voulons rester sur le sol natal, n'avonsnous pas vu les vaillants qui ont versé, jadis, tout le sang de leur cœur, dans le Palatinat et le Grand-Duché de Bade, pour la liberté et l'unité de l'Allemagne, ne récolter que dédains et sarcasmes, — quand une balle ne les avait pas frappés auparavant? — et celui (1) qui nourrissait encore en lui, à cette époque, la noble pensée de rendre les grandes villes aussi rases que le sol, lorsque, vingt ans plus tard, l'unité allemande, — et non la liberté ; car, de liberté, nous n'en avons pas vu sortir beaucoup, depuis lors, — quand cette unité donc fut tombée comme un fruit mûr entre ses mains, ne l'avons-nous pas vu encensé et porté aux nues, pour ne pas dire plus, par les jeunes comme par les vieux, parles humbles comme par les puissants? Et son monarque ne l'a-t-il pas fait comte et prince, sans parler d'une dotation de deux millions? C'est que le succès décide précisément, sur notre pauvre globe, de ce qui doit être blanc ou noir. Et il est de même du grand homme qui fait l'objet de
+
+(1) Bismarck. — Note du traducteur.
+
+[p. 316] cette étude. Quand ses ennemis personnels furent parvenus à le faire tomber dans leur piège, les contemporains le laissèrent impunément couvrir de boue ; et les historiens de coterie répétèrent avec légèreté et sans le moindre esprit critique ce que les meurtriers avaient semé dans l'univers pour couvrir leur forfait. — On ne pouvait attendre mieux du poète autrefois libéral des Echappés de la Censure et des Immortelles viennoises, (i) depuis qu'il a passé dans le camp des nationaux-libéraux et hurlé avec les loups; et il l'a bien montré dans la deuxième partie de son Nouveau Plutarque, clucubration qui renferme autant d'inexactitudes et de mensonges qu'on peut en apporter à grand renfort de rhétorique dans 122 pages de format in-octavo. Il est malheureusement à craindre que, par ses rapports avec une librairie aussi importante que celle de Brockhaus, des vues erronées ne trouvent beaucoup d'écho dans le public allemand. C'est le désir d'y remédier et de montrer Robespierre tel qu'il était à ce même public allemand, qui nous met la plume à la main. S'il nous était donné de faire aimer et respecter le nom de Robespierre, nous nous sentirions plus que dédommagé de notre peine ; car c'est incontestablement une des plus belles tâches, que de rétablir dans ses droits le mérite méconnu ou insuffisamment
+
+apprécié.
+
+Dr. Karl Brunnemann
+
+Elbing, été 1879
+
+Maximilien Robespierre
+
+JUSQU A SON ENTRÉE DANS L'ASSEMBLÉE NATIONALE (1758-1789)
+
+Maximilien-Marie-Isidore Robespierre ou, plus exactement, Derobespierre, — car tel était le nom de la famille, sans que cette dernière ait appartenu cependant à la noblesse, — naquit à Arras, le 6 mai i?58. Son père, Maxi-
+
+(1) Rudolf von Gottschall, qui donna en 1876 une biographie grossièrement erronée de Robespierre. — Note du traducteur.
+
+[p. 317] milien-Barthélémy-François Derobespierre, exerçait la profession d'avocat au conseil provincial d'Arras, comme le grand-père l'avait été avant lui. La famille, originaire d'Irlande, avait émigré sous le règne d'Henri V11I ou d'Edouard VI, à la suite de persécutions religieuses; (i) elle était devenue propriétaire dans le bourg de Carvin, sur la route d'Arras à Lille ; et c'est là que naquit encore le père de Maximilien. Dans la lutte pour la couronne entre les Stuarts catholiques et la maison protestante de Hanovre, les Derobespierre, fidèles à la foi de leurs ancêtres, soutinrent les premiers; et c'est ainsi que nous voyons un oncle de Maximilien grand-maître de la loge écossaise Constance fondée en 1767 à Arras par le prétendant Charles-Edouard Comme toutes les loges écossaises de cette époque, elle avait un but politique et poursuivait spécialement le réta blissement du trône des Stuarts. Quant à la mère de Maximilien, Jacqueline-Marguerite Carrault, elle était la fille d'un brasseur aisé du faubourg de Rouville. Outre Maximilien, qui fut leur premier enfant, le jeune ménage donna encore le jour à deux filles, Charlotte et Henriette, et à un fils, Augustin.
+
+En 1765, les enfants eurent le malheur de perdre leur mère, qui mourut d'une maladie de poitrine. Le père avait montré déjà auparavant des dispositions à la mélancolie : la mort de sa compagne l'affecta si profondément qu'on trouva bon de lui conseiller un voyage de distraction. Il partit donc, parcourut ainsi l'Angleterre et l'Allemagne et mourut en 1768, à Munich, le cœur brisé par la perte de l'épouse bien-aimée. (2)
+
+(1) D'après E. Hamel (Histoire de Robespierre, tome I), c'est là une simple tradition accréditée par la présence d'un oncle de Maximi lien dans la loge Constance. Au seizième siècle, les branches de la. famille Derobespierre étaient déjà fort nombreuses en Artois. L'éminent historien ne combat point d'ailleurs cette tradition, mais il n'a pu découvrir 'aucune pièce de nature à l'établir. Quoi qu'il en soit, il y avait dans l'âme profonde et mélancolique de Maximilien quelque chose des races septentrionales, comme l'avait déjà remarqué Louis Blanc. — Note du traducteur.
+
+(2) D'après M. E. Hamel, il serait revenu à Arras, après un premier voyage en Angleterre et en Allemagne, et il aurait essayé de
+
+3l~ XVIII.
+
+[p. 318] Maximilien avait hérité quelque peu de la mélancolie paternelle. Après la mort de ses parents, il devint très sérieux et pensif, dans la conscience de ses devoirs vis-àvis de ses sœurs et de son frère. Deux tantes paternelles, qui n'étaient pas encore mariées, se chargèrent d'abord de l'éducation des deux petites filles, puis on les mit au couvent de Tournay, où elles grandirent parmi les filles nobles de la province. Le grand-père maternel prit les fils dans sa maison ; mais Maximilien continua à fréquenter les cours du collège d'Arras, où il passait aux yeux de tous pour un élève modèle. A ses heures de loisir, au lieu de se distraire par le jeu, comme les autres petits garçons, il élevait des oiseaux et en particulier des pigeons.
+
+Son application et sa bonne conduite lui valurent, dès l'âge de onze ans, une bourse au collège Louis-le-Grand, à Paris. Cette bourse était à la disposition de l'abbé de Saint- Waast d'Arras qui avait été frappé des aptitudes extraordinaires de l'enfant. Robespierre tint à Paris les promesses d'Arras. Il se plongea en particulier dans l'étude de l'Antiquité, pour laquelle il avait une prédilection, grâce à l'eneignement du professeur de rhétorique, du savant Hérivaux qui, estimant fort son travail, aimait à le nommer son « Romain », et qui le désigna pour orateur lors d'une visite que le roi fit au collège, après son couronnement, (i)
+
+reprendre l'exercice de sa profession ; mais en proie à une mélancolie persistante, il ne put rester dans la ville qui lui rappelait trop vivement sa compagne, femme d'une grâce et d'un esprit charmants (Biographie Michaud, nouvelle édition); et alla mourir à Munich. On a avancé, — mais sans preuves, — qu'il s'était suicidé. — Note du traducteur.
+
+(1) Sur cette harangue adressée au jeune roi Louis XVI, voir E. Hamel, Histoire de Robespierre, tome I. Robespierre, « dont les compositions respiraient toujours une sorte de morale stoïcienne et d'enthousiasme sacré de la liberté », fut choisi comme le meilleur élève, dans cette circonstance solennelle. « Son discours, plein d'allusions mordantes, était plus rempli de remontrances que de louanges, et signalait au monarque les abus nombreux de son gouvernement. Soumis au principal, il fut, comme on pense, profondément modifié, et le roj'al visiteur en parut, dit-on, satisfait. »
+
+Une autre question intéressante est soulevée par une phrase d'un discours de Robespierre aux Jacobins, le premier frimaire- [p. 319] Nous ne pouvons naturellement établir un sommaire d'un livre qui est une narration biographique poussée et même, au delà, un livre, une narration d'histoire générale ; nous renvoyons au cahier même ; deuxième partie, à V Assemblée nationale, 1 789-1 791 ; troisième partie, pendant V Assemblée législative, 1791-1792;
+
+Neuvième cahier de la cinquième série, un cahier blanc de 180 pages, bon à tirer du mardi 2, fini d'imprimer du jeudi 4 février 1904 ; deux francs
+
+an II, — c'est le grand discours contre les Hébertistes : « J'ai été, dès le collège, un assez mauvais catholique. » Aux historiens qui mettent en doute la sincérité de ces paroles et ont voulu voir dans Robespierre un catholique déguisé, ancré dès le collège dans la pure orthodoxie, on peut opposer un témoignage fort curieux, celui de l'abbé Proyart, sous-principal du collège Louis-le-Grand : « De tous les exercices qui se pratiquent dans une maison d'éducation, il n'en était point qui coûtassent plus à Robespierre et qui parussen t le contrarier davantage, que ceux qui avaient plus directement la religion pour objet. Ses tantes, avec beaucoup de piété, n'avaient pas réussi à lui en inspirer le goût dans l'enfance ; il ne le prit pas dans un âge plus avancé ; au contraire. La prière, les instructions religieuses, les offices divins, la fréquentation du sacrement de pénitence, tout cela lui était odieux, et la manière dont il s'acquittait de ces devoirs, ne décelait que trop d'opposition de son cœur à leur égard. Obligé de comparaître à ces divers exercices, il y portait l'attitude passive de l'automate. Il fallait qu'il eût des heures à la main, il les avait, mais il n'en tournait pas les feuillets. Ses camarades priaient, il ne remuait pas les lèvres ; ses camarades chantaient, il restait muet ; et jusqu'au milieu des saints mystères et au pied de l'autel chargé de la Victime sainte, où la surveillance contenait son extérieur, il était aisé de s'apercevoir que ses affections et ses pensées étaient fort éloignées du Dieu qui s'offrait à ses adorations. » La vie et les crimes de Robespierre, par M. Le Blond de Neuvéglise (l'abbé Proyart), Augsbourg 1795, in-8. — Ainsi, dès l'âge de quinze ou seize ans, Robespierre avait secoué le joug du catholicisme. A sa sortie du collège, il demeura en très bons termes avec l'abbé Proyart, comme avec tous ses anciens professeurs. L'abbé Proyart, fervent royaliste, émigra sous la Révolution. C'est un an après la mort de Robespierre qu'il écrivit contre ce dernier le livre très violent dont nous avons détaché une page. — Xote du traducteur.
+
+[p. 320] Romain Rolland. — Jean-Christophe. — î. — L'aube ;
+
+Ce roman, sans que je veuille le limiter en le définissant d'un mot, est essentiellement, éminemment, le roman d'un musicien; — Charles Péguy; — épigraphe :
+
+Dianzi, nell' alba che précède al giorno, quando l'anima tua dentro dormia...
+
+Purg. IX première partie ;
+
+Corne, quando i vapori umidi e spessi a diradar cominciansi, la spera del sol debilemente entra per essi...
+
+Purg. XYII deuxième partie;
+
+L'alba vinceva l'ora mattutina
+
+che fuggia innanzi, si che di lontano
+
+conobbi il tremolar délia marina...
+
+Purg. I
+
+C'est au milieu des lourdes ténèbres de cette vie, dans la nuit étouffante qui semblait s'épaissir d'heure en heure autour de lui, que commença de briller, comme une étoile perdue dans les sombres espaces, la lumière qui devait illuminer sa vie : la divine musique...
+
+Grand-père venait de donner à ses enfants un vieux piano, dont un de ses clients l'avait prié de le débarrasser, et que sa patiente ingéniosité avait remis à peu près en état. Le cadeau n'avait pas été très bien accueilli. Louisa trouvait que la chambre était déjà bien assez petite, sans l'encombrer encore; et Melchior dit que papa Jean-Michel ne s'était pas ruiné : c'était du bois à brûler. Seul, le petit Christophe fut joyeux du nouveau venu, sans bien savoir pourquoi. 11 lui semblait que c'était une boîte magique, pleine d'histoires merveilleuses, comme dans ce livre de contes, — un volume des Mille et une Nuits, — dont grand-père lui lisait de temps en temps quelques pages, qui les enchantaient tous deux. Il avait entendu, le premier [p. 321] jour, son père, pour essayer les notes, en faire sortir une petite pluie d'arpèges, pareille à celle qu'un souffle de vent tiède fait tomber, après une averse, des branches mouillées d'un bois. Il avait battu des mains, et crié : « Encore ! » ; mais Melchior, dédaigneusement, ferma le piano, disant qu'il ne valait rien. Christophe n'insista plus ; mais depuis, il rôdait sans cesse autour de l'instrument ; et, dès qu'on avait le dos tourné, il soulevait le couvercle, et poussait doucement une touche, comme il eût remué du doigt la carapace verte de quelque gros insecte : il voulait faire sortir la bête enfermée là. Quelquefois, dans sa hâte, il frappait un peu trop fort ; et sa mère lui criait : « Ne te tiendras-tu pas tranquille ? Ne touche pas à tout ! » ; ou bien, il se pinçait cruellement, en refermant la boîte ; et il faisait de piteuses grimaces, en suçant son doigt meurtri... Maintenant, sa plus grande joie est quand sa mère doit passer la journée en service, ou faire une course en ville. Il écoute ses pas descendre dans l'escalier : les voilà dans la rue ; ils s'éloignent. Il est seul. Il ouvre le piano, il approche une chaise, il se juche dessus; ses épaules arrivent à hauteur du clavier : c'est assez pour ce qu'il veut. Pourquoi attend-il d'être seul ? Personne ne l'empêcherait de jouer, pourvu qu'il ne fasse pas trop de bruit. Mais il a honte devant les autres, il n'ose pas. Et puis, on cause, on se remue; cela gâte le plaisir. C'est tellement plus beau, quand on est seul ! — Christophe retient son souffle, pour que ce soit plus silencieux encore, et aussi parce qu'il est un peu ému, comme s'il allait tirer un coup de canon. Le cœur lui bat, en appuyant le doigt sur la touche; quelquefois, il le relève, après l'avoir enfoncé à moitié, pour le poser sur une autre. Sait-on ce qui va sortir de celle-ci, plutôt que de celle-là ? — Tout à coup, le son monte ; il y en a de profonds, il y en a d'aigus ; il y en a qui tintent, il y en a d'autres qui grondent. L'enfant les écoute longuement, un à un, diminuer et s'éteindre ; ils se balancent comme les cloches, quand on est dans les champs, et que le vent les apporte et les éloigne tour à tour ; puis, quand on prête l'oreille, on entend dans le lointain d'autres voix différentes, qui se mêlent et tournent, comme des vols [p. 322] d'insectes; elles ont l'air de vous appeler, de vous attirer au loin... loin... de plus en plus loin, dans des retraites mystérieuses, où elles plongent et s'enfoncent... Les voilà disparues !... Non! elles murmurent encore... Un petit battement d'ailes !... — Que tout cela est étrange ! Ce sont comme des esprits. Qu'ils obéissent ainsi, qu'ils soient tenus captifs dans cette vieille caisse, voilà qui ne s'explique point !
+
+Mais le plus beau de tout, c'est quand on met deux doigts sur deux touches à la fois. Jamais on ne sait au juste ce qui va se passer. Quelquefois les deux esprits sont ennemis ; ils s'irritent, ils se frappent, ils se haïssent, ils bourdonnent d'un air vexé; leur voix s'enfle; elle crie, tantôt avec colère, tantôt avec douleur. Christophe adore cela : on dirait des monstres enchaînés, qui mordent leurs liens, qui heurtent les parois de leur prison ; il semble qu'ils vont les rompre, et faire irruption au dehors, comme ceux dont parle le livre de contes, les génies emprisonnés dans des coffrets arabes sous le sceau de Salomon. — D'autres vous flattent ; ils tâchent de vous enjôler ; mais on sent qu'ils ne demandent qu'à mordre, et qu'ils ont la fièvre. Christophe ne sait pas ce qu'ils veulent ; mais ils l'attirent, et le troublent ; ils le font presque rougir. — Et d'autres fois encore, il y a des notes qui s'aiment ; les sons s'enlacent, comme on fait avec les bras, quand on se baise ; ils sont gracieux et doux. Ce sont les bons esprits ; ils ont des figures souriantes et sans rides ; ils aiment le petit Christophe, et le petit Christophe les aime ; il a les larmes aux yeux de les entendre, et il ne se lasse pas de les rappeler. Ils sont ses amis, ses chers et tendres amis...
+
+Ainsi l'enfant se promène dans la forêt des sons, et il sent autour de lui des milliers de forces inconnues, qui le guettent et l'appellent, pour le caresser, ou pour le dévorer...
+
+Un jour, Melchior le surprit ainsi. Il le fît tressauter de peur avec sa grosse voix. Christophe, se croyant en faute, porta précipitamment ses mains à ses oreilles, pour les préserver des redoutables claques. Mais Melchior ne grondait pas, par extraordinaire ; il était de bonne humeur, il riait.
+
+[p. 323] — Cela t'intéresse donc, gamin ? demanda-t-il, en lui tapant amicalement la tête. Veux-tu que je t'apprenne à jouer?
+
+S'il le voulait !... 11 murmura que oui, ravi. Ils s'assirent tous deux devant le piano, Christophe juché, cette fois, sur une pile de gros livres ; et, très attentif, il prit sa première leçon. Il apprit d'abord que ces esprits bourdonnants avaient de singuliers noms, des noms à la chinoise, d'une seule syllabe, ou même d'une seule lettre. Il en fut étonné, il les imaginait autres : de beaux noms caressants, comme les princesses des contes de fées. Il n'aimait pas la familiarité avec laquelle son père en parlait. Du reste, quand Melchior les évoquait, ce n'étaient plus les mêmes êtres ; ils prenaient un air indifférent, en se déroulant sous ses doigts. Cependant Christophe fut content d'apprendre les rapports qu'il y avait entre eux, leur hiérarchie, ces gammes qui ressemblent à un roi, commandant une armée, ou à une troupe de nègres attachés à la file. Il vit avec étonnement que chaque soldat, ou chaque nègre, pouvait devenir à son tour monarque, ou tête de colonne d'une troupe semblable et même qu'on pouvait en dérouler des bataillons entiers du haut en bas du clavier. Il s'amusait à tenir le fil qui les faisait marcher. Mais tout cela était devenu plus puéril que ce qu'il voyait d'abord : il ne retrouvait plus sa forêt enchantée. Pourtant il s'appliquait ; car ce n'était pas ennuyeux, et il était surpris de la patience de son père. Melchior ne se lassait point; il lui faisait répéter la même chose dix fois. Christophe ne s'expliquait pas qu'il se donnât tant de peine : son père l'aimait donc ? Qu'il était bon ! L'enfant travaillait, le cœur plein de reconnaissance.
+
+Il eût été moins docile, s'il avait su ce qui se passait dans la tête de son maître.
+
+troisième partie ;
+
+e la faccia del sol nascere ombrata
+
+Purg. XXX Christofori faciem die qiiacumqae tueris, llla nempe die non morte rnala morieris.
+
+[p. 324] Dixième cahier de la cinquième série, un cahier blanc de 188 pages, bon à tirer du mardi 16, fini d'imprimer du jeudi 18 février 1904 ; deux francs
+
+Romain Rolland. — Jean-Christophe. — II. — Le matin ;
+
+première partie ; la mort de Jean-Michel;
+
+Quelques années ont passé. Christophe va avoir onze ans. Il continue son éducation musicale. Il apprend l'harmonie avec Florian Holzer, l'organiste de Saint-Martin, un ami de grand-père, qui est un homme très savant, et qui lui enseigne que les accords, les successions d'accords qu'il aime le mieux, des harmonies qui lui caressent doucement l'oreille et le cœur, et qu'il ne peut entendre sans qu'un petit frisson lui coure le long de l'échiné sont mauvais et défendus. Quand il demande pourquoi, il n'y a d'autre réponse, sinon que c'est ainsi: la règle les défend. Gomme il est naturellement indiscipliné, il ne les en aime que mieux. Sa joie est d'en trouver des exemples chez les grands musiciens qu'on admire, et de les apporter à grandpère, ou à son maître. A cela, grand-père répond que, chez les grands musiciens, c'est admirable, et que Beethoven ou Bach pouvaient tout se permettre. Le maître, moins conciliant, se fâche, et dit aigrement que ce n'est pas ce qu'ils ont fait de mieux.
+
+Christophe a ses entrées aux concerts et au théâtre ; il apprend à toucher un peu de tous les instruments. Il est même d'une jolie force déjà sur le violon; et son père a imaginé de lui faire donner un pupitre à l'orchestre. Il y tient si bien sa partie, qu'après quelques mois de stage, il a été nommé officiellement second violon du Hof Musik Verein. Ainsi, il commence à gagner sa vie; et ce n'est pas trop tôt ; car les affaires se gâtent de plus en plus à la maison. L'intempérance de Melchior a empiré, et le grandpère vieillit.
+
+[p. 325] Christophe se rend compte des tristesses de la situation ; il a déjà l'air sérieux et soucieux d'un petit homme. Il s'acquitte vaillamment de sa tâche, bien qu'elle ne l'intéresse guère, et qu'il tombe de sommeil, le soir, à l'orchestre, parce qu'il est tard, et quïl s'ennuie. Le théâtre ne lui cause plus l'émotion d'autrefois, quand il était petit. Quand il était petit, — il y a quatre ans de cela, — sa suprême ambition eût été d'occuper cette place, où il est aujourd'hui. Aujourd'hui, il n'aime pas la plupart des musiques qu'on lui fait jouer ; il n'ose pas encore formuler son jugement sur elles : au fond, il les trouve sottes ; et quand, par hasard, on joue de belles choses, il est mécontent de la bonhomie avec laquelle on les joue : les œuvres qu'il aime le mieux finissent par ressembler à ses voisins, ses collègues de l'orchestre, qui, le rideau tombé, lorsqu'ils ont fini de souffler ou de gratter, s'épongent en souriant, et racontent tranquillement leurs petites histoires, comme s'ils venaient de faire une heure de gymnastique. Il a aussi revu de près son ancienne passion, la chanteuse blonde aux pieds nus ; il la rencontre souvent, pendant l'entr'acte, à la restauration. Comme elle sait qu'il a été amoureux d'elle, elle l'embrasse volontiers ; il n'en éprouve aucun plaisir : il est dégoûté par son fard, son odeur, ses bras énormes, et sa voracité; il la hait maintenant.
+
+Le grand-duc n'oubliait pas son pianiste ordinaire : non que la modique pension qu'il lui attribuait pour ce titre lui fût exactement payée, — il fallait toujours la réclamer ; — • mais, de temps en temps, Christophe recevait l'ordre de se rendre au château, quand il y avait des invités de marque, ou bien, tout simplement, quand il prenait fantaisie à Leurs Altesses de l'entendre. C'était presque toujours le soir, à des heures où Christophe eût voulu rester seul. Il fallait tout laisser, et venir en toute hâte. Parfois, on le faisait attendre dans une antichambre, parce que le dîner n'était pas fini. Les domestiques, habitués à le voir, lui parlaient familièrement. Puis on l'introduisait dans un salon, plein de glaces et de lumières, où des personnes gourmées le dévisageaient avec une curiosité blessante. 11 devait traverser la pièce trop cirée, pour aller baiser la main dp M. M. [p. 326] Mangasarian
+
+Leurs Altesses ; et plus il grandissait, plus il devenait gauche ; car il se trouvait ridicule, et son orgueil souffrait. Ensuite, il se mettait au piano, et il devait jouer pour ces imbéciles : — il les jugeait tels. — Il y avait des moments où l'indifférence environnante l'oppressait tellement, pendant qu'il jouait, qu'il était sur le point de s'arrêter net au milieu du morceau. L'air manquait autour de lui ; il était comme asphyxié ; il tombait dans le vide. On le comblait de félicitations, quand il avait uni ; on l'assommait de compliments ; on le présentait de l'un à l'autre. Il pensait qu'on le regardait comme un animal curieux, qui faisait partie de la ménagerie du prince, et que les éloges s'adressaient plus à son maître qu'à lui. Il se croyait avili, et il devenait d'une susceptibilité maladive, dont il souffrait d'autant plus,^ qu'il n'osait pas la montrer. Il voyait une offense dans les façons d'agir les plus simples : si l'on riait dans un coin du. salon,
+
+deuxième partie ; Otto ; troisième partie ; Minna ;
+
+Christofori faciem die quacumque tueris, Illa nempe die non morte mala morieris.
+
+dans le même cahier, une rectification typographique au cahier précédent, à la page 42> dans le bas de la page, où l'on avait composé Taurus pour Taunus ;
+
+Onzième cahier de la cinquième série, un cahier jaune de lu -f- 144 pages, bon à tirer du mardi premier mars 1904 ;
+
+M. M. Mangasarian, lecturer of the Independent Religious Society of Chicago. — Le monde sans Dieu ; — a new catechism ; [p. 327] Charles Péguy ; — avertissement ;
+
+J'ai dit plusieurs fois dans ces cahiers, je redirai autant que je le pourrai, autant qu'il sera nécessaire, autant qu'il sera convenable, à quel point et pourquoi je suis personnellement opposé à la fabrication de catéchismes laïques ; provisoirement nous publions ci-après la traduction française d'un catéchisme rationaliste américain.
+
+Premièrement ce nouvel exemple, après tant d'autres, et avant tant d'autres, prouve que, intellectuellement, nos différents cahiers sont, dans les séries, parfaitement libres.
+
+Deuxièmement le catéchisme rationaliste américain dont nous publions ci-après la traduction française a des qualités toutes particulières; qu'on oublie pour un instant, qu'on ajourne ou qu'on laisse à leur place les critiques préalables que nous avons accoutumé de faire à tout catéchisme, et ces qualités apparaîtront.
+
+Etant donné que le vice profond des catéchismes religieux est le dogmatisme, l'audace et l'affirmation dogmatique, étant donné d'autre part que les catéchismes laïques s'opposent aux catéchismes religieux comme une puissance à une autre puissance, et qu'une opposition est tentée de ressembler à la position à qui elle s'oppose, la tentation d'un catéchisme laïque est d'opposer au catéchisme religieux, à l'autorité de commandement exercée par le catéchisme religieux, une autorité de commandement, égale, ou plutôt supérieure, et de sens contraire ; ainsi le vice profond des catéchismes laïques est aussi le dogmatisme, l'audace, l'affirmation dogmatique ; les catéchismes laïques, étatistes, que nous connaissons ne sont pour la plupart que des catéchismes religieux, en particulier des catéchismes catholiques, retournés, des catéchismes contre-catholiques, des contre-catéchismes ; ils ne se proposent pas de libérer l'esprit humain ; ils ne se proposent que d'exercer une autorité de commandement; ils parlent de la société moderne, ils traitent, ils enseignent de l'État moderne et du monde moderne au moins aussi catégoriquement, au moins aussi merveilleusement, au moins aussi miraculeusement que les vieux catéchismes enseignaient de l'Église et de la [p. 328] Charles Péguy
+
+chrétienté; ils ne sont pas moins mystiques; ils ne sont pas moins autoritaires ; ils ne sont pas même une réplique aux catéchismes religieux ; ils sont de leur droite filiation ; ils sont des catéchismes religieux plus particulièrement affectés au culte rituel d'un nouveau Dieu qui est l'État moderne.
+
+Le nouveau catéchisme de M. M. Mangasarian n'est nullement un catéchisme religieux, un catéchisme catholique retourné.
+
+C'est ce que l'on verra dès la première page : le baptême liminaire du vingtième siècle au nom de la Paix, de la Liberté et du Progrès n'est nullement un de ces baptêmes laïques et civils, répliques, imitations grossières et contrefaçons grotesques d'une cérémonie religieuse, du baptême, catholique ; cette invocation, cette réclamation, cette revendication du vingtième siècle est profondément humaine ; et, pour qui ne s'arrête pas à quelques imitations de forme, symboliques et voulues, elle est profondément originale ; pareillement les épigraphes ne sont pas deux citations, produites superstitieusement, de nouveaux livres saints.
+
+Par Yintroduction anglaise on connaîtra qui est l'auteur américain, et comment le livre est né ; l'auteur du livre, M. M. Mangasarian, est Arménien d'origine, et pour nous qui nous sommes tant occupés de l'Arménie et des Arméniens, qui personnellement connaissons quelques Arméniens, cette origine est extrêmement intéressante ; l'auteur est le conférencier de la Société de Religion indépendante de Chicago, lecturer of the Independent Religious Society of Chicago, que le traducteur français aimerait mieux traduire : orateur de la Société de Libre Pensée religieuse de Chicago ; on nous dit qu'une assemblée de deux mille personnes entend toutes les semaines sa parole ; ce sont là des mœurs que nous n'avons guère en France, et qui, à première vue, pourraient nous déplaire un peu ; pour ce qui est d'un service hebdomadaire, nos prétendus librespenseurs n'ont su rien imaginer que de manger gras, rituellement, tous les vendredis ; et, véritables libres penseurs, nous nous représentons malaisément ces sortes de [p. 329] sermons laïques américains ; mais nous sommes internationalistes; nous admettons en notre entendement les mœurs des peuples étrangers, pourvu qu'elles soient honnêtes; il ne nous suffit pas qu'une coutume s'établisse, qu'une institution naisse et fonctionne en dehors de cette nation française pour que nous la réprouvions ; nous n'avons rien de commun avec ces radicaux de gouvernement nationalistes qui croient avoir tout dit contre l'Eglise catholique aussitôt qu'ils ont découvert, dans le catéchisme de leur enfance, qu'elle était l'Eglise romaine ; si l'Eglise catholique nous apportait la vérité, nous accepterions que l'Eglise et que la vérité, l'un portant l'autre, nous vînt de Rome ; c'est parce que nous croyons que l'Eglise catholique ne nous apporte pas la vérité, non parce qu'elle est romaine, que nous avons rejeté ses enseignements ; et nous ne croyons pas qu'il suffise que l'Etat français réside à Paris pour que les enseignements de l'État soient, plus que ceux de l'Eglise, miraculeusement soustraits aux critiques légitimes rationnelles.
+
+Edité par la Open Court publishing company de Chicago, ce nouveau catéchisme obtint plusieurs éditions ; édité par la Rationalist Press Association, de Londres, on m'assure qu'il s'en est vendu plusieurs milliers d'exemplaires, quatre ou six mille, en quelques semaines, quatre mille en six semaines ; on ne doit pas m'attribuer l'initiative de la présente édition française ; notre collaborateur habituel, M. Jean le Clerc de Pulligny, ayant connu ce catéchisme nouveau, nous apporta la traduction toute prête.
+
+En même temps que ce cahier parvient à nos abonnés paraît chez MM. Cornély et compagnie, éditeurs, loi, rue de Vaugirard, Paris, un volume identique, sous cette réserve que le présent avertissement n'y est pas reproduit ; ce volume a été tiré à quinze cents exemplaires, au moins pour la première édition ; il forme la seule édition française qui soit aujourd'hui mise dans le commerce ; elle est donc la seule aussi qui soit en vente à la librairie des cahiers ; l'auteur, le traducteur, les éditeurs ont entendu en faire une édition de propagande ; ils ont donc marqué le volume [p. 330] catalogue analytique sommaire
+
+un franc cinquante, ce qui est un prix de propagande, un prix réduit, un prix inférieur au prix de revient strictement économique, au prix commercial, au prix marchand.
+
+Le traducteur et les éditeurs, considérant que le mot de catéchisme avait subi en français une dépréciation que le mot de catechism n'avait pas subie dans l'anglais et dans l'américain, ont jugé qu'il valait mieux intituler la traduction française le monde sans Dieu ; toutefois, par loyauté intellectuelle bien entendue, par simple fidélité de traducteur, ils ont, sur le livre français, fait mention du titre américain : a new catechism ; nous avons, pour le cahier correspondant, respecté scrupuleusement leurs intentions.
+
+Quelque opinion que l'on ait de ce catéchisme nouveau, nous le présentons d'abord à nos abonnés, et les éditeurs le présentent au public particulier de leur maison, historiquement et géographiquement parlant, comme un exemple, eomme un spécimen de ce que l'on fait en Amérique, et peut-être comme un modèle de ce que, une fois le genre admis, on peut se proposer de faire en France.
+
+A ce titre, comme spécimen, et peut-être comme
+
+Cet avertissement se continue, et il ne se finit pas, à la quatrième page de la couverture ;
+
+traduction de V américain
+
+avec V autorisation de l'auteur
+
+par
+
+le Clerc de Pulligny
+
+de
+
+a new catechism
+
+par M. M. Mangasarian ;
+
+adresse linéaire ;
+
+Nous baptisons le vingtième siècle au nom de la Paix, de la Liberté et du Progrès. Nous le nommons — Le Siècle du Peuple. Nous demandons à ce siècle nouveau une Religion sans surnaturel; une Politique sans guerre ; une Science et [p. 331] un Art sans grossièreté ; et de la Richesse sans misère ni injustice !
+
+épigraphes ;
+
+Notre pensée grandissante nous est une révélation grandissante.
+
+George Eliot
+
+Croyez-le, mes bons amis, aimer la vérité pour l'amour de la vérité est la partie principale de la perfection humaine dans ce monde. De là découlent toutes les autres vertus.
+
+Locke
+
+George Jacob Holyoake ; — introduction ;
+
+L'auteur de ce livre, M. M. Mangasarian, Arménien d'origine, a l'honneur d'être le conférencier de la Société de Religion indépendante de Chicago, et chaque semaine, sa parole charme, paraît-il, une assemblée de deux mille personnes qui, pour leur qualité, constituent la plus nombreuse chambrée de fidèles qui soit connue dans aucun pays. Nous en avons de plus nombreuses en Angleterre, mais ce sont des enfants du Dogme qui s'y entassent. Les auditeurs de M. Mangasarian sont des fils de la Raison, qui cherchent l'Esprit et la Morale. C'est une race bien plus rare. La Open Court publishing company, (i) de cette cité vivante et tumultueuse qu'est Chicago, a publié plusieurs éditions de ce livre, pour la commodité des lecteurs américains. La Rationalist Press Association (2) a eu raison, je crois, de décider qu'elle donnerait aux lecteurs de Grande- Bretagne une pareille facilité pour posséder ce catéchisme original et nouveau.
+
+La forme la plus difficile de composition littéraire, qui ait la qualité d'intéresser le lecteur, est sans aucun doute le catéchisme.
+
+(1) Société américaine d'édition.
+
+(2) L'association d'édition rationaliste (de Londres). La préface de M. George Jacob Holyoake a été écrite pour l'édition de A neir catechism publiée par cette société.
+
+[p. 332] George Jacob Hotyoake
+
+L'auteur doit être expert à plonger dans l'océan profond des polémiques pour y retrouver les faits essentiels cachés dans ces profondeurs. Un catéchisme est une méthode courte et commode pour acquérir un savoir précis. Il n'y a que deux personnes en scène — le Questionneur et le Répondant. Un bon questionneur est un type distinct. Il doit savoir quels renseignements demander. S'il est banal, il ne sert à rien ; s'il est vague, on ne peut lui répondre. Le Répondant doit être maître du sujet en discussion et précis dans l'expression de sa pensée. Le « Nouveau Catéchisme » possède ces qualités. C'est le plus hardi, le plus vif, le plus varié et le plus instructif de tous les ouvrages qui existent dans ce genre. Il fait irruption dans les principaux champs du savoir humain que les Religions ont entourés comme de barrières par des terreurs surnaturelles : il chérit ce qui est beau et montre ce qui a été déformé. Les notes sont nombreuses, et touchent à l'antiquité comme aux temps modernes : les unes et les autres sont aussi frappantes que le texte. Ce livre est une encyclopédie de théologie et de raison logée dans une coquille de noix.
+
+L'Esprit de Recherche, dont la curiosité a pour objet salutaire la vérification de la vérité, est l'instrument de savoir le plus efficace dont dispose l'humanité. Une question bien posée est comme le pic du mineur, — qui libère l'or du quartz qui l'environne. Des systèmes entiers d'erreur tombent parfois à terre sous l'effort de questions auxquelles il n'est pas de réponse.
+
+Toute erreur renferme une contradiction intérieure : celle-ci peut être révélée par une interrogation libératrice là où une artillerie de contre-affirmations n'ouvrirait pas de brèche.
+
+On peut éluder des arguments, tandis qu'une question loyale et pertinente ne crée pas d'animosité et exige une réponse, ou bien le silence est un aveu d'erreur ou d'ignorance.
+
+L'auteur du catéchisme a montré beaucoup de jugement dans le choix des questions. Les réponses sont simples et sans prétention; elles arrivent avec promptitude et [p. 333] décision, apportant souvent une documentation inédite qui a l'attrait de la surprise. Ces réponses ne se traînent pas comme un attelage surchargé, mais elles volent comme un message de télégraphie sans fil, rompant les entraves, franchissant les obstacles, par dessus l'océan de la pensée nouvelle. Gomme il convient à la célérité de notre époque, ces réponses sont exprimées brièvement. La prodigalité des mots appauvrit celui qui les distribue et déprave le goût de ceux qui les acceptent.
+
+M. Mangasarian, comme Phocion, conquiert avec peu de soldats et convainc avec peu de paroles. Il n'est pas de meilleure définition, dit Landor, d'un capitaine ou d'un maître vraiment grands.
+
+Eastern Lodge, Brighton. — 20 octobre 1902
+
+Note du traducteur français. — Tout dans ce volume, textes et notes, appartient à V auteur américain. Si le traducteur avait écrit ce livre pour exprimer sa pensée propre, il l'aurait fait différent sur quelques points. Tel quel, il a jugé utile de le faire connaître au public français. Il n'y a rien ajouté. — Jean le Clerc.
+
+PRÉFACE DE L'AUTEUR
+
+Les vieux catéchismes qui furent imposés à notre jeunesse — quand notre intelligence ne pouvait pas encore se défendre — ne commandent plus notre respect.
+
+Ils se rouillent à l'abandon. Les temps où ils furent conçus et composés sont morts — bien morts!
+
+Il faut un catéchisme nouveau pour exprimer ce que pensent les hommes, femmes et enfants qui vivent dans les temps nouveaux.
+
+Ce livre est un modeste effort dans cette direction.
+
+table ;
+
+Chapitre premier. — Raison et Révélation; Chapitre II. — La Révélation chrétienne; M, M. [p. 334] Mangasarian
+
+Chapitre III. — Le canon de la Bible ;
+
+Chapitre IV. — Dieu;
+
+Chapitre V. — La Terre ;
+
+Chapitre VI. — L'homme;
+
+Chapitre VII. — Jésus ;
+
+Chapitre VIII. — Les enseignements de Jésus ;
+
+Chapitre IX. — L'Eglise ;
+
+Chapitre X. — L'Eglise libérale ;
+
+Chapitre XL — - Les « credo » ;
+
+Chapitre XII. — Le Clergé;
+
+Chapitre XIII. — Prière et Salut;
+
+Chapitre XIV. — La mort;
+
+Chapitre XV. — Immortalité;
+
+Chapitre XVI. — La fin suprême de l'homme;
+
+marqué deux francs, ce cahier n'est pas mis dans le commerce; il n'est donc mis en vente que dans les collections complètes de la cinquième série; nous mettons en vente à la librairie des cahiers :
+
+M. M. Mangasarian, lecturer of the Independent Religious Society of Chicago. — Le Monde sans Dieu, — a new catechism, — traduit avec l'autorisation de l'auteur par Leclerc de Pulligny, préface par Emile Vandervelde, député au Parlement Belge ; Paris ; Edouard Cornély et Compagnie, éditeurs, 101, rue de Vaugirard, 101 ; 1904; tous droits réservés; un volume blanc de xii + i44 pages ; un franc cinquante
+
+Ce volume est identique au cahier précité, sauf qu'il contient à la fin quelques annonces de Cornély éditeurs et que /'avertissement que Von a pu lire en tête du cahier a été remplacé dans le volume par une préface [p. 335] de Vandervelde ; cette préface est ainsi introduite dans V édition Cornély :
+
+Emile Vandervelde, député socialiste au Parlement belge, ayant lu le Monde sans Dieu dans les Cahiers de la Quinzaine parus le 6 mars, a écrit le 9 mars dans le Peuple de Bruxelles la noble page qu'on lira ci-après.
+
+Il a bien voulu m' autoriser à la reproduire comme préface en tête de l'édition de librairie. Je le prie d'accepter mes respectueux remerciements. Au moment où il écrivait ces lignes, Vandervelde ne connaissait ni l'auteur, ni le traducteur de A New Catechism.
+
+Leclerc de Pulligny
+
+Nous lisons dans la préface de Vandervelde :
+
+Le Parti ouvrier et la libre pensée sont des organisations distinctes. Leur sphère d'action n'est pas la même. On peut appartenir au Parti ouvrier sans être libre penseur. On peut être libre penseur sans appartenir au Parti ouvrier. Mais, dans un pays comme le nôtre, où les prêtres sont, de plus en plus, les gendarmes en soutane du capitalisme, il est inévitable que les points de contact se multiplient entre la propagande socialiste et la propagande rationaliste. Le plus souvent, en effet, les gens ont la religion de leur économie sociale : l'affranchissement économique prépare la libération intellectuelle ; la libération intellectuelle favorise l'affranchissement économique.
+
+Dans ces conditions, l'active propagande menée par les groupes de libres penseurs exerce nécessairement une influence considérable sur le mouvement socialiste. Quand elle est menée avec intelligence, largeur de vues, respect des croyances sincères, quand elle a pour but et pour résultat de faire l'éducation scientifique et morale des travailleurs, c'est pour nous un précieux adjuvant. Par contre, quand elle se réduit à des attaques grossières, des facéties outrageantes, de véritables attentats à la conscience individuelle, elle est de nature à nous causer un très grave préjudice.
+
+[p. 336] Emile Vandervelde
+
+Or, on ne saurait méconnaître que trop souvent la propagande rationaliste laisse fortement à désirer, au point de vue du fond, aussi bien que de la forme, du choix des arguments, aussi bien que de la manière dont ils sont présentés.
+
+Au lieu de s'inspirer des travaux récents de la critique, de montrer les contradictions et les incompatibilités qui existent entre la conception théologique et la conception scientifique du monde, de mettre en lumière la subordination croissante de l'Eglise aux intérêts de la classe capitaliste, on s'en va chercher, dans l'arsenal de la bourgeoisie voltairienne, des facéties pesantes, des plaisanteries qui sentent le moisi, des pamphlets surannés, qui ont eu, sans doute, leur raison d'être, à l'époque où ils furent pu-' bliés, mais qui ne peuvent plus avoir d'autre effet, aujourd'hui, que de nous rendre ridicules, aux yeux des catholiques éclairés, ou de nous rendre odieux, auprès des âmes simples.
+
+Nous nous plaignons souvent, avec raison, de la stupidité des libelles que les cléricaux éditent contre le socialisme. Ils auraient le droit de nous répondre que certains numéros des collections rationalistes ne valent pas beaucoup mieux ! Car il est vraiment inouï qu'au lendemain du dix-neuvième siècle, après les travaux des Renan, des Comte, des Harnack et de tant d'autres, sur les origines et l'évolution du sentiment religieux, on en soit encore à enseigner que le christianisme est une invention de charlatans et de saltimbanques, que Jésus-Christ «s'amusait à faire des tours de passe-passe », que les martyrs chrétiens « étaient plus bêtes que méchants », que les sacrements « sont des signes sensibles de la fourberie des prêtres », qu'il faut travailler le dimanche, pour affirmer son anticléricalisme et transformer les confessionnaux en water-closet, pour proclamer son affranchissement intellectuel!
+
+N'est-ce pas chose lamentable que des hommes, qui ont charge d'âmes, fassent des sacrifices de temps et d'argent, pour répandre de telles élucubrations, alors qu'il existe tant de belles et bonnes œuvres, qui permettraient de [p. 337] mettre les travailleurs au courant des derniers résultats de la critique ou de la science expérimentale.
+
+Je me borne à citer, parmi les publications qui viennent de paraître et qui, par leur bon marché, sont à la portée des bourses modestes, l'excellente brochure de Léo Errera sur le Darwinisme, (i) le Syllabus des leçons que Goblet d'Alviella fait à l'Extension Universitaire sur les Origines du Christianisme, (2) ou bien encore le Nouveau Catéchisme de Mangasarian, qui vient de paraître dans les Cahiers de la Quinzaine , sous le titre : Le Monde sans Dieu.
+
+L'auteur de ce dernier livre, Arménien d'origine, sïntitule lecturer de la « Société de Religion indépendante » de Chicago. Il serait plus exact de dire « Société indépendante de toute Religion », car les quelques pages que M. Mangasarian nous donne, pourraient être signées par n'importe quel positiviste.
+
+Peut-être ceux qui liront le Nouveau Catéchisme trouveront-ils un peu longues certaines pages se rattachant à des préoccupations courantes en Amérique, mais inconnues en Europe. Néanmoins, dans son ensemble, l'œuvre de Mangasarian mérite à tous égards les éloges que lui accordent son traducteur, Leclerc de Pulligny, et son éditeur, Charles Péguy.
+
+Je ne connais aucune publication de ce genre qui soit aussi claire, aussi loyale, aussi accessible à tous, en même temps qu'instructive pour tous. L'homme d'études la lira avec intérêt. L'homme de labeur y trouvera, sous une forme brève et facilement compréhensible, des notions exactes sur l'état actuel des problèmes religieux.
+
+Avec le Nouveau Catéchisme nous sommes à cent lieues du cléricalisme à rebours, du catholicisme retourné, qui a trop souvent cours dans les milieux rationalistes. On n'op-
+
+(1) Errera. Une leçon élémentaire sur le Darwinisme, 85 pages avec 22 figures. Bruxelles, Lamertin, 1904.
+
+(2) Goblet d'Alviella. Les Origines du Christianisme. Bruxelles. Lamertm, 1904, 75 ceutiraes.
+
+[p. 338] catalogue analytique sommaire
+
+pose pas de dogmes scientifiques à des dogmes religieux, la Science avec un grand S à la Religion avec un grand R. On ne se donne pas le ridicule de prétendre que tous les catholiques sont des fourbes ou des crétins et que toutes les religions sont des produits du charlatanisme ou de l'imposture. On reconnaît pleinement les services rendus par l'Eglise dans le passé, mais on montre, en même temps, que la croyance au surnaturel recule, à mesure que les sciences positives progressent, et que, par conséquent, la religion, ou si l'on préfère Yirréligion de l'avenir, ne sera pas autre chose que « la foi dans la vérité, la confiance qu'on peut compter sur ce savoir pour atteindre les fins les plus élevées de la vie ».
+
+C'est en se plaçant sur ce terrain, en apprenant à comprendre avant de réfuter, en opposant au catholicisme une conception du monde plus large et plus haute, et non pas en se bornant à des plaisanteries faciles, en se contentant de chausser les vieilles savates de l'anticléricalisme bourgeois que la libre pensée sera ce qu'elle doit être : le prolongement philosophique de l'action sociale du prolétariat.
+
+Et maintenant, que mes amis des groupes rationalistes me pardonnent la brutalité de ma franchise.
+
+En écrivant ces lignes, qui les froisseront peut-être, je n'ai pas eu d'autre but que de rendre notre propagande commune plus efficace, et plus digne de la grande cause qu'ensemble nous défendons !
+
+Emile Vandervelde
+
+Douzième cahier de la cinquième série, un cahier jaune de 188 pages, bon à tirer du mardi i5 mars 1904;
+
+deux francs
+
+Cahier de courriers ; — petites garnisons ; — Laval, — Orléans, — Paris;
+
+la France vue de Laval;
+
+### PETITES GARNISONS
+
+[p. 339] Charles Péguy, — avertissement;
+
+Dans le quatorzième cahier de la troisième série, bon à tirer du mardi 22 avril 1902, nous avons publié de notre collaborateur Félicien Challaye un bref courrier : la Russie vue de Vladivostock, journal d'un expulsé; le premier jour de ce journal était le vendredi 21 juin 1901, et le dernier le lundi 24 juin.
+
+De Vladivostock Challaye revint, enseigner, à Laval en France; tout aussitôt je lui demandai un courrier réciproque : la France vue de Laval; j'entendais par là qu'il y aurait de bons courriers à faire de France et de pays que nous croyons connus; l'étrange n'est pas toujours au pays étranger; on ferait d'immenses découvertes chez soi; on obtiendrait de singuliers résultats, si l'on savait regarder le pays habituel d'un regard inhabitué ; regarder la France comme si on n'en était pas; j'entendais un peu aussi par là qu'une France vue de Laval ne serait pas sans répondre à une Russie vue de Vladivostock, parce que toutes les servitudes ne résident pas en Russie.
+
+Je suis particulièrement heureux que ce nouveau courrier de Challaye soit prêt au moment des élections municipales; comment se font les élections d'arrondissement et de commune, c'est ce que permet de se représenter un courrier comme celui que l'on va lire ; comment elles se préparent, c'est ce que Challaye lui-même a pu éprouver récemment; il avait accepté de faire à Evreux, autre petite garnison, où il a enseigné, où il a conservé des relations amicales, une série de conférences populaires sur le socialisme ; ces conférences étaient organisées sous les auspices, comme on dit, de la Société de la jeunesse républicaine ; cette Société fait là-bas, si l'on veut, fonctions d'Université Populaire; les conférences étaient fixées à certaines dates; elles se faisaient le dimanche; la première conférence, la critique socialiste, alla bien ; c'était la première ; et puis on est habitué à ce que les socialistes critiquent; c'est même un peu devenu leur fonction sociale, dans le monde bourgeois, par entente mutuelle; et s'ils ne critiquaient pas, ils auraient l'air de vouloir être des [p. 340] révolutionnaires; de vouloir changer les habitudes; un certain instinct conservateur des bourgeois républicains et réactionnaires est flatté quand ils voient que les socialistes critiquent; c'est signe, évidemment, que rien n'est changé encore; s'ils ne critiquaient pas, c'est alors qu'on s'inquiéterait; enfin les bourgeois sont contents d'eux-mêmes, de leur courage, comme des dompteurs, de leur libéralisme, quand dans une salle populaire ils écoutent un socialiste critiquer; on voit bien qu'ils n'ont pas peur d'un socialiste ; on voit bien qu'ils savent écouter toutes les opinions; ils n'ont pas peur des idées avancées; la deuxième conférence, Vidéal socialiste, n'excita presque point de mouvements divers; le bourgeois aime qu'on lui parle d'idéal; par une bonne après-midi, ou par une bonne après-dînée, parler d'idéal réchauffe un peu le cœur; pendant la troisième conférence, la réalisation de l'idéal socialiste, le conférencier remarqua des mouvements divers ; les gens se regardaient; une salle très légèrement houleuse; car si parler d'un idéal après un bon repas réchauffe le cœur, un idéal que l'on parle de réaliser devient singulièrement inquiétant; Challaye expliquait à ses auditeurs que la révolution sociale, bien entendue, ne fermait pas l'avenir, qu'elle ne prétendait pas instituer un état définitif, stable, arrêté, que le progrès, qui a tant marché, marche et marcherait toujours ; que par exemple il n'était pas défendu d'imaginer que la liberté croîtrait tous les jours davantage et que l'on parviendrait à des organisations d'anarchisme croissant, à des anarchies croissantes; ce mot d'anarchie a, dans les petites garnisons, une extraordinaire valeur d'épouvantement; les gens se regardaient, gênés, peines, honteux de se trouver là, d'avoir entendu ce mot, devant tel ou tel, qui l'avait entendu aussi, d'avoir été à une conférence où on avait prononcé, entendu ce mot ; en public; devant tout le monde; et en sortant Challaye vit bien que les gens se regardaient, encore, et qu'il y avait quelque chose.
+
+Rentré à Paris, il reçut une lettre de ses amis d'Évreux, lui demandant, au nom de leur amitié même, et dans l'intérêt supérieur de la République, de ne pas faire sa [p. 341] LA FRANGE VUE DE LAVAL
+
+quatrième conférence; les élections municipales approchaient; et de telles conférences enlèveraient énormément de voix à la liste républicaine.
+
+Dédié aux quelques socialistes sincères qui s'imaginent, aujourd'hui encore, après tant d'expériences malheureuses, que le radicalisme électoral politique parlementaire fait un acheminement au socialisme; avis et renseignement aux démocrates soucieux d'étudier dans la réalité le fonctionnement du suffrage universel; tout le jeu du radicalisme électoral revient à faire tout ce que les électeurs demandent, quoi que ce soit, pour être assuré que l'on aura les voix des électeurs; hâtons-nous, républicains, de faire de la réaction, pour que ce ne soient pas les réactionnaires qui en fassent.
+
+Charles Péguy
+
+Félicien Challaye. — La France vue de Laval ;
+
+Faire la psychologie d'une petite ville de 3o.ooo habitants, située à l'ouest de la France ; décrire sa vie morale, religieuse, politique, sociale, en étudiant les événements qui s'y passent pendant une année ; établir ainsi quelles forces de résistance et quelles forces de progrès s'y combattent; tel est l'objet de cette monographie sur Laval.
+
+Stendhal disait que pour connaître la France il faut passer huit à dix mois dans une petite ville de province, peu accoutumée à voir des étrangers : Laval répond à cette définition.
+
+Il serait faux de dire que toute la France subisse, comme Laval, la tyrannie d'un état d'esprit catholique et réactionnaire. Mais il faut comprendre au sens large le mot de tyrannie. Quand ce n'est pas le cléricalisme catholique qui opprime les consciences, c'est l'anticléricalisme radical, ou le patriotisme nationaliste, ou le moralisme protestant, ou le socialisme verbal de certains révolutionnaires. Partout des tyrannies occultes limitent la liberté des individus. Partout l'opinion publique, médiocre et lâche, cherche à écraser les initiatives intéressantes. Les hommes qui osent vouloir sont rares partout. Ce qu'il faut aux petites villes [p. 342] pour qu'elles s'éveillent, à la nation pour qu'elle prospère, à l'humanité pour qu'elle progresse, au socialisme pour qu'il s'accomplisse, c'est un nombre croissant de consciences audacieuses.
+
+la ville
+
+Laval, chef-lieu du département de la Mayenne, est une ville de 3o.3?4 habitants, sur la Mayenne, à 74 mètres d'altitude. Les géographies disent que Laval est à 3oi kilomètres de Paris ; les Lavalois pensent que Paris est à 3oi kilomètres de Laval.
+
+La ville s'étend sur un double coteau au pied duquel coulent les eaux lentes de la Mayenne. On peut en avoir une harmonieuse vue d'ensemble, du haut du viaduc, haut de 28 mètres, sur lequel passe la ligne de chemin de fer Paris-Brest. Aux matins d'automne surtout, le paysage est évocateur de rêveries et de pensées. Un brouillard léger enveloppe la ville, voilant le détail des rues et des toits ; on n'aperçoit nettement que les flèches de nombreuses églises et les ruines d'un vieux château. De mystiques sons de cloches traversent les brumes grises. On devine une cité fidèle au passé, vivant de souvenirs, pieuse et féodale. Impression mélancolique, dont aurait su jouir Rodenbach : c'est Laval-la-Morte...
+
+La ville est agréable à habiter. Les quartiers neufs sont d'une élégante propreté. Les vieilles rues sont pittoresques, mêlées de ruelles et de culs-de-sac si étroits que le soleil n'y descend jamais. Quelques monuments historiques éveillent le sentiment des siècles lointains : le vieux château des comtes de Laval, onzième et douzième siècles, très pittoresque, servant aujourd'hui de prison ; la cathédrale de la Trinité, commencée au douzième siècle ; les ruines de fortifications anciennes, l'imposante Pointe Beucheresse, quinzième siècle, couverte de lierres, couronnée de broussailles ; la Maison du Grand Veneur, et d'autres maisons du quinzième et du seizième siècle ; le nouveau château des comtes de Laval, seizième et dix-septième siècles, servant de Palais de Justice; la. Halle aux toiles, élevée au dix-huitième siècle par le comte de la Trémouille. Parfois, en se promenant [p. 343] ORLEANS VU DE MONTARGIS
+
+dans les rues, on a le sentiment précieux d'un contact direct avec les siècles lointains ; l'imagination du passé enrichit l'âme presque autant que la vision d'un pays nouveau : c'est comme un voyage autour de l'histoire.
+
+Les rues sont généralement bien entretenues, mais mal éclairées. On n'allume qu'un réverbère sur quatre les nuits pour lesquelles l'almanach promet l'apparition de la lune, — même quand des nuages en interceptent les rayons. — Dans l'obscurité de la ville, des grincheux verraient un symbole. L'éteigneur de réverbères, qu'on rencontre à onze heures du soir accomplissant sa médiocre tâche, symbolise d'autres éteigneurs de lumière, plus dangereux, (i)
+
+Aux environs de Laval la campagne est charmante. Les rives de la Mayenne sont exquises, en automne surtout, au coucher du soleil, quand la lune rose s'élève parmi les peupliers jaunis.
+
+les habitants
+
+A qui cherche à faire la psychologie d'une petite ville, les monographies anciennes sont précieuses. Car
+
+les groupes sociaux ; les journaux ; la vie religieuse ; la vie administrative, l'enseignement ; la vie politique, les élections ; la classe ouvrière, le mouvement syndical ; l'Université Populaire ; la ville contre l'Université Populaire; l'action ouvrière depuis 1902 ; conclusion, — le socialisme à Laval ;
+
+Orléans vu de Montargis ;
+
+Charles Péguy ; — avertissement ; — trois comptes rendus ;
+
+Obsèques du docteur Gebaûer, — dans le Progrès du Loiret, — numéro daté du vendredi 29 janvier 1904 ;
+
+(1) On me dit que depuis 1903 les rues sont beaucoup mieux éclairées. Serait-ce aussi un symbole?
+
+[p. 344] Obsèques de M. Amédée Bonhaume, — dans le Progrès du Loiret, — numéro daté du jeudi 21 janvier 1904, nouvelles du département, arrondissement d'Orléans ; Sandillon, obsèques de M. Amédée Bonhaume ;
+
+Cérémonie laïque et républicaine, — dans le Progrès du Loiret, — numéro daté du samedi 19 décembre 1903, arrondissement de Montargis , cérémonie laïque et républicaine, mariage de M. Henri Guingand, fils du sympathique député de Gien;
+
+Charles Péguy. — Cahiers de la Quinzaine ;
+
+Georges Clemenceau. — Discours pour la liberté. — Je n'ai pu revenir plus tôt sur ce cahier, cinquième cahier de la cinquième série; je n'ai pu apporter plus tôt les quelques commentaires que je préparais; l'édition, la fabrication de cahiers tous les jours plus considérables, la publication de textes tous les jours plus considérables m'ont totalement empêché pendant deux mois d'écrire ces commentaires ; mais nous sommes ici d'accord sur ce que nous devons avant tout éditer, fabriquer, autant que nous le pouvons, des cahiers tous les jours plus considérables, publier, autant que nous le pouvons, des textes tous les jours plus considérables; que les textes valent par euxmêmes et passent avant les commentaires ; que nous devons réduire nos commentaires autant que la publication de nos textes nous le demande ; que nous savons lire des textes ; et que nous nous passons aisément de commentaires.
+
+Ce que je voulais noter seulement, c'était d'abord ce que ne pouvaient pas bien imaginer d'eux-mêmes ceux de nous qui n'avaient pas assisté à la séance même, c'est ce que nous ont rapporté tous ceux de nos abonnés qui avaient assisté à la séance ; beaucoup d'entre eux n'étaient pas des habitués des séances parlementaires ; habitués et non habitués rapportaient cette impression à peu près unanime :
+
+[p. 345] que dans sa plus grande part cette séance ne fut vraiment pas »
+
+Cahiers delà Quinzaine. — Souscriptions mensuelles; Souscriptions extraordinaires ; Bernard-Lazare; conclusion ;
+
+Nous avons reçu, nous, ce contact immédiat et glacial de la tyrannie; j'ai vu la poste française, qui est libre, sommairement, nous rapporter des cahiers que la censure tsariste avait refusés; nous avons vu revenir des cahiers marqués, soigneusement annotés, — car leur travail paraît du travail assez proprement fait ; — nous avons vu dans ces cahiers des passages oblitérés; c'étaient justement, aije besoin de le dire, les passages de liberté; comme c'étaient justement les cahiers libres, les cahiers de revendications de ces populations opprimées; et ce n'étaient pas seulement des sujets russes, abonnés aux cahiers, à qui le gouvernement du Tsar interdisait ainsi, matériellement, de recevoir un ouvrage fait pour eux, mais c'étaient des citoyens français; et non seulement des citoyens français résidant habituellement en Russie, ou en Finlande ; mais j'ai vu revenir des cahiers adressés par mutation ou par faire suivre à un ingénieur français que ses travaux avaient momentanément appelé à Odessa ; quand on a dans sa main tenu un de ces fragiles cahiers à qui tout un empire est barré, on ne saurait croire combien le combisme paraît peu spirituel, et combien le monopole de l'enseignement excite peu d'enthousiasme; car le gouvernement ami et allié refusa des cahiers qui pour le moment en France nous paraissent l'innocence même : ainsi le Joseph d'Arimathée, de M. Gabriel Trarieux ; ce que voyant, je sentis parfaitement que jamais je ne donnerais les mains à rien de tel, fût-ce fait par mes amis les plus puissants ; fût-ce fait contre mes ennemis les plus redoutés; car je connus que la vieille liberté a du bon; que la respiration de la liberté a du bon ; que la France est un bon pays, et Paris une bonne ville; qu'il ne fallait pas que l'effort de tant de générations fût perdu ; car nos aïeux [p. 346] n'ont pas tant souffert et tant lutté, tant vécu et ils ne sont pas morts seulement pour assurer la multiplication des palmes académiques; mais ils ont peiné, lutté, souffert leur vie et leur mort pour que ce peuple devînt un peuple libre, pour que ce coin de terre devînt le chaud foyer de la liberté dans le monde, pour que Paris devînt ce qu'il est, littéralement la capitale de la liberté dans le monde.
+
+Charles Péguy
+
+Treizième cahier, cahier de Pâques de la cinquième série, un cahier blanc de i5s pages, bon à tirer du mardi 29 mars 1904; trois francs
+
+Gabriel Trarieux. — Les Vaincus. — Hypatie;
+
+— quatre actes;
+
+du même auteur, en vente à la librairie des cahiers ; Charles Péguy, — avertissement ;
+
+Nous avons publié, formant le seizième cahier, cahier de Pâques, de la quatrième série, de M. Gabriel Trarieux, les Vaincus, — Joseph d'Arimathée, — trois actes; les Vaincus forment une trilogie ; nous publions aujourd'hui, formant le treizième cahier, cahier de Pâques, de la cinquième série, la seconde pièce de cette trilogie, — Hypatie,
+
+— quatre actes.
+
+Nos cahiers et nos séries mêmes sont préparées longtemps à l'avance et la plupart de nos cahiers sont indéplaçables dans nos séries; ce cahier en particulier était tout prêt quand nous est parvenue la nouvelle de la mort de M. Ludovic Trarieux, décédé le dimanche i3 mars, dans la matinée.
+
+Retenu par son deuil, M. Gabriel Trarieux, fils du sénateur, n'a pu relire en seconde ses épreuves, qu'il avait corrigées en première; nous les avons relues pour lui; [p. 347] pareillement nous avons lu et corrigé les épreuves de M. Clemenceau.
+
+M. Gabriel Trarieux nous avait proposé dès le principe, et avant la publication du Joseph d'Arimathée, de publier en forme d'avant-propos trois articles que M. Clemenceau avait jadis écrits sur les Vaincus dans la Dépêche de Toulouse et que lui, Trarieux, aimait particulièrement; comme gérant je ne pouvais qu'accueillir cette proposition, puisque tout auteur est libre dans son cahier; mais personnellement j'étais très heureux de l'accueillir, parce que, ainsi que je le disais dans le dernier cahier, les articles non politiques de M. Clemenceau me paraissent présenter beaucoup d'intérêt.
+
+Nous publions les trois articles de M. Clemenceau exactement tels qu'ils parurent dans la Dépêche; nous n'avons fait dans ces trois articles que quelques corrections pour ainsi dire typographiques, les textes d'un journal étant rarement conformes à la copie, au texte original; nous nous sommes interdit toute correction de sens ou de texte proprement dite; l'intérêt de telles reproductions diminuerait considérablement si les textes étaient, si peu que ce fût, modifiés; les textes que l'on va lire, fidèlement reproduits, remontent aux mois de juillet et d'août 1900; nos abonnés, qui savent lire, et qui sont des gens avertis, qui d'ailleurs n'ont point oublié par l'amnistie les événements de l'année 1900 et des années immédiatement précédentes, replaceront ces articles à leur date, feront d'eux-mêmes la mise au point, le peu de rajeunissement nécessaire, les quelques transpositions indispensables.
+
+Nous publions aujourd'hui et dès aujourd'hui ces trois articles formant avant-propos pour une raison typographique et pour une raison toute organique; pour une raison administrative et pour une raison littéraire; typographiquement Savonarole forme un cahier beaucoup plus considérable qxHHypatie; organiquement Hypatie, étant la deuxième pièce, est au cœur de la trilogie; et c'est ici que devait venir un avant-propos général; mis en tête, avant Joseph d'Arimathée, il eût été trop loin de Savonarole, dont il parle également.
+
+[p. 348] les Vaincus
+
+Voici donc des articles de journal reproduits, exactement, près de quatre ans après leur première publication ; c'est le plus grand éloge que l'on puisse faire d'un article de journal, que de le reproduire, quatre ans après sa première publication, et dans un périodique broché ; combien peu d'articles supporteraient cette épreuve.
+
+Je me garderai de faire aucun commentaire dans un cahier d'œuvre, qui appartient tout entier à son auteur ; et en outre il ne faut pas commenter des commentaires ; mais je ne puis m'empêcher de noter, dans les trois articles de M. Clemenceau, des jugements sur la politique, en général, qui me paraissent particulièrement précieux, étant particulièrement pertinents.
+
+Charles Péguy
+
+Georges Clemenceau ; — avant-propos ;
+
+Georges Clemenceau, — les Vaincus, — Joseph d'Arimathée, — article publié dans la Dépêche de Toulouse, numéro daté du mardi 3i juillet 1900;
+
+On a depuis dix-neuf cents ans épuisé tous les commentaires sur l'événement, tous les jugements sur les personnages. Le fanatisme religieux et la politique firent cette œuvre de mort. Depuis les premiers temps de l'humanité jusqu'à nos jours c'est en de telles besognes que nous dépensons la vie. Hanan, Caïphe, Judas, Pilate, Pierre, Jésus même sont des personnages éternels de l'éternel conflit d'humanité. Les noms changent, et les formes, et les cadres. Le fonds demeure. Toujours le fanatisme refuse de se rendre, la violence de s'apaiser. Toujours le dogmatique, enragé d'impuissance, veut la mort du rêveur dont l'esprit chargé de vie s'envole au delà de la lettre rigide qui tue. Toujours la politique, lâche, contresigne, avec la conscience plus ou moins nette de son crime, le meurtre qui lui est demandé. Toujours une trahison surgit du fond de la bassesse humaine. Toujours le penseur expie plus ou moins cruellement le crime d'avoir pensé. Toujours de l'injuste supplice naît l'espérance d'une justice future. Toujours le [p. 349] parti de la justice, triomphant après de longs efforts, devient, — parce qu'il est d'hommes, — injuste à son tour. Toujours la lutte recommence : l'appel au droit dans la bouche du vaincu, la haine de l'idéal au cœur farouche du maître dans sa victoire.
+
+Georges Clemenceau. — les Vaincus, — Hypatie. — article publié dans la Dépêche de Toulouse, numéro daté du vendredi 3 août 1900 ;
+
+Georges Clemenceau. — les Vaincus. — Savonarole, — article publié dans la Dépêche de Toulouse, numéro daté du mardi ; août 1900 : conclusion :
+
+Restons-en là. Sur cette parole d'espérance, je veux fermer le beau livre de M. Trarieux. C'est une grande pensée de ce jeune homme de nous avoir offert, à l'heure précise où nous sommes, de hautes méditations sur les grands vaincus de l'Histoire. D'autres s'offraient en foule. J'aurais voulu montrer le lien profond des âmes dans les trois drames qu'il a choisis. Le lecteur se lasserait de tant d'articles sur le même sujet. Je saurai me borner. Il me suffit d'avoir fait entrevoir que toutes ces accumulations de défaites sont des victoires en devenir et qn'il n'y a jamais de vaincus historiquement que ceux qui ont tort. Que M. Trarieux, surtout, soit remercié de nous avoir donné la forte joie de sa poésie, de sa pensée. Il y a encore une jeunesse en France. Espérons.
+
+Georges Clemenceau
+
+Gabriel Trarieux; — Hypatie;
+
+épigraphe ;
+
+Je suis née. non pour une haine mutuelle, mais pour un mutuel amour.
+
+Sophocle. — Antigone
+
+[p. 350] A MADAME SEGOND^YEBER
+
+Nos songes sont pareils aux fantômes d'Homère A qui manquent la force et la chaleur du sang, Peuple obscur et silencieux et frémissant Que fascine la flamme éclose en l'ombre amère.
+
+Pour qu'ils puissent goûter une vie éphémère 11 leur faut affronter le cercle éblouissant : Le Théâtre est ce lieu magique où, se dressant, Ressuscite, tressaille et parle la Chimère!
+
+Quand incarnerez-vous la vierge d'autrefois, La sereine Prêtresse éprise des symboles Dont le Galiléen renversa les idoles,
+
+L'animant, pour un soir, du geste et de la voix?... Je vous offre, endormie en ces pages de livre, Madame, l'Ombre en deuil qui sans vous ne peut vivre.
+
+Gabriel Trarieux
+
+Cette pièce a été reçue et répétée au Théâtre -Antoine. Elle n'a pas été jouée par suite de Ventrée de madame Segond-Weber à la Comédie-Française.
+
+Le drame se passe à Alexandrie, en /fi5 de Vère chrétienne ;
+
+Acte premier
+
+Premier tableau. — La fin d'un monde; Deuxième tableau. — La montée au temple ;
+
+Acte ii
+
+Troisième tableau. — Athêné Polias ; Quatrième tableau. — Le Caesareum ;
+
+Acte ni Cinquième tableau. — Hypatie et Krysès;
+
+[p. 351] Acte iv
+
+Sixième tableau. — Les moines de Nitria; Septième tableau. — La mort d'Hypatie;
+
+Quatorzième cahier de la cinquième série, un cahier jaune de 116 pages, bon à tirer du mardi 12, fini d'imprimer du jeudi 14 avril 1904; deux francs
+
+Gaston Paris;
+
+épigraphe ;
+
+Tu m'hai di servo tratto a libertate Per tutte quelle vie, per tutt'i modi, Che di ciô fare avean la potestate.
+
+La tua magnificenza in me custodi Si, che l'anima mia che fatta hai sana, Piacente a te dal corpo si disnodi.
+
+Dante, Paradis, XXXI, 85.
+
+en tête le portrait de Gaston Paris, photographie ;
+
+Né à Avenay, — Marne, — le g août i83g, Gaston Paris est mort le 5 mars igo3, à Cannes.
+
+Nous proposant de constituer, dans la série de nos b iographies, et sur le même plan, un cahier de Gaston Paris, nous avons demandé à M. Joseph Bédier , qui a succédé à Gaston Paris dans sa chaire du Collège de France, de bien vouloir nous donner sa leçon d'ouverture, sur l'œuvre de Gaston Paris, prononcée le mercredi 3 février igo/f.
+
+Joseph Bédier ; — sur V œuvre de Gaston Paris ;
+
+Messieurs,
+
+Gaston Paris me comprendrait, lui qui comprenait tant de choses dans l'ordre du cœur comme dans l'ordre de l'esprit.
+
+[p. 352] si je vous disais: « Souffrez que je rompe avec l'usage qui m'impose de consacrer à mon maître cette leçon d'ouverture. Souffrez que je m'en tienne à ces quelques paroles, simples et vraies: il fut grand, il fut bon; je l'ai tendrement aimé, entre tous les hommes ; je lui dois des bienfaits sans nombre; je saurai vouer ma vie à sauver ici quelque chose de sa tradition. Souffrez donc qu'abordant aussitôt le sujet de mon cours, je vous montre de quel cœur j'entends tenir cette promesse, et que ce soit là ma façon de le louer. »
+
+Mais puisque vous êtes venus, les uns l'ayant aimé, les autres sur le seul renom de sa gloire, pour entendre encore parler de lui, du moins n'attendez de moi rien qui rappelle la leçon, à la fois si filiale et si critique, que jadis, dans cette chaire, Gaston Paris consacra à Paulin Paris. Il savait, lui, comment, « continuant l'œuvre de son père, il la modifierait » ; il pouvait en marquer à la fois l'importance et les limites ; il pouvait l'analyser et la juger, en critique ; je ne puis que méditer sur la sienne, en disciple fervent.
+
+I
+
+Et d'abord, je veux qu'elles soient de lui, les premières paroles que je prononcerai dans cette chaire. Avant de retracer sa biographie, je veux redire les rares passages de ses écrits où, s'interrogeant sur la signification de sa vie et de son labeur, il a défini son attitude intellectuelle. Ces quelques phrases éparses, ces quelques phrases précieuses, je les recueille, et vous y reconnaîtrez l'accent de sa voix et le son de son âme.
+
+Il disait : « Ce qui éveille et soutient l'ardeur du savant dans le cours de ses recherches, qui pourraient parfois sembler peu dignes du temps et de la peine qu'elles exigent, c'est la pensée qu'il concourt à l'édification de ce grand monument, l'histoire de l'esprit humain. » Cette pensée créait pour lui la sainteté de toute besogne d'érudition. En des vers datés du 20 novembre 1806, qui fut le dixième jour après son arrivée à l'Université de Bonn, cet écolier de dixsept ans déclarait que l'avidité de savoir, la libido sciendi, [p. 353] serait pour lui religion. Et, dès qu'une vocation héréditaire lui eut désigné pour son domaine propre les études ronianes, il s'y livra, non par curiosité frivole de bel esprit ou d'érudit, mais en philologue, c'est-à-dire pour fonder sur l'analyse linguistique et sur l'interprétation des textes littéraires la connaissance vraie du passé.
+
+« Nous nous attachons moins », disait-il, « à apprécier et à faire apprécier le moyen âge qu'à le connaître et à le comprendre. Ce que nous y cherchons avant tout, c'est de l'histoire. Nous regardons les œuvres poétiques elles-mêmes comme étant avant tout des documents historiques... Elles sont des faits historiques, des phénomènes soumis à des conditions. Comprendre ces phénomènes dans leurs caractères multiples, assigner à chacun d'eux sa date et sa signification, en démêler les rapports, en dégager enfin les lois, telle est la tâche du savant. » Il estimait qu'il ne suffit pas de considérer les productions de l'esprit sous la catégorie du beau, car elles ne valent pas seulement selon qu'elles nous plaisent ou nous déplaisent ; qu'il ne s'agit pas de les juger au gré de nos préférences artistiques, ou plus ambitieusement au nom de lois esthétiques universellement décrétées, car c'est toujours, en dernière analyse, notre goût individuel qui les juge ; qu'il faut, non pas rapporter les choses à nous, mais nous à elles, nous soumettre, en toute humilité et passionnément, aux faits ; poursuivre, par la connaissance érudite de toutes les manifestations de la vie, la pleine intelligence du passé. Il disait qu'il faut « apporter à ces études, autant que possible, la disposition d'esprit que demandent les sciences naturelles, cherchant non à juger ni à prouver, mais à connaître et à comprendre ». Il disait qu' « il n'y a pas de vérités indifférentes, de vérités inutiles ». Il disait, reprenant une parole de Bossuet, que « le plus grand dérèglement de l'esprit est de croire les choses parce qu'on veut qu'elles soient ». Il disait qu'il faut accepter en leur rigueur et en leur plénitude les exigences de l'esprit critique, et il est beau de trouver ceci sous la plume d'un tout jeune homme :
+
+« La critique arrive devant l'objet qu'elle étudie sans prévention comme sans arrière-pensée ; elle ne cherche qu'en [p. 354] cet objet même les raisons de la sentence qu'elle va rendre et ne se laisse influencer par aucune considération extérieure. Elle ignore complètement les conséquences heureuses ou regrettables que pourra avoir sa décision, et ne se préoccupe que de savoir la vérité. D'ailleurs la vérité ne peut jamais être dangereuse. »
+
+conclusion;
+
+Mais ceux-là entre tous le pleurent, étrangers ou français, les jeunes et les vétérans, ceux-là qu'il appelait ses élèves. Quand il mourut : « O mon plus que père ! » disait l'un, et cet autre : ce O et praesidium et dulce decus meum ! » et cet autre : « Nous sommes tous comme des orphelins. » Ils se cherchaient les uns les autres, eux tous qui s'aimaient en lui. Ils se redisaient ce qu'il avait fait, non seulement pour le bien de leurs travaux, mais pour la formation de leur vie morale ; comment chacun d'eux tour à tour, en telle crise de sa vie, s'était confié à lui, et s'était cru alors le disciple bien-aimé, et l'avait été, en effet, au jour de sa souffrance. Ils se redisaient les heures de leur jeunesse où il leur avait appris comment et pourquoi l'on travaille. Et moi, ne dirai-je rien à mon tour de ce qu'il fut pour moi ? Ne devrais-je pas les décrire devant vous, ces heures chères, ces heures sacrées, et n'est-ce pas ce qu'attendait de moi mon ami, M. Alfred Jeanroy, lorsqu'il m'écrivait, il y a quelques jours : « Je m'associe aux paroles que vous allez prononcer; laissez-y seulement parler votre cœur...»? Oui, au lieu de cette image comme officielle et comme publique du philologue et du savant, j'aurais préféré, moi qui pendant dix-sept ans ai vécu de ses bienfaits, en retracer une autre, plus intime et plus riche, et plus tendre, au gré de mon émotion et de mes souvenirs personnels; et je souffre à considérer que d'une existence si diverse et si complexe, de la magnificence de son âme, de ma reconnaissance et de mon amour, je n'aurai montré que le peu que j'en ai laissé transparaître pendant cette heure. Mais j'ai été contraint aujourd'hui, comme lui-même l'avait fait pour son père, à « ne rien dire ici qui ne dût être dit par tout autre à ma place ». Je dirai donc seulement : si la meilleure leçon que [p. 355] j'ai apprise de lui est qu'il faut travailler de toute son honnêteté intellectuelle, de tout son cœur aussi, selon ce que l'on est, selon ce que l'on peut, à chercher la vérité et à en répandre le culte, cette leçon, je l'ai bien retenue, et par là, par là seulement, mais par là du moins, sa chaire du Collège de France ne sera pas diminuée.
+
+Joseph Bédier
+
+Nous proposant de publier ensuite, conformément au plan que nous suivons dans ces biographies, un ou plusieurs exemples de notre auteur, il nous fallait, si fai bien lu la leçon précédente, il nous fallait non pas découper artificiellement dans Vœuvre de Gaston Paris quelques textes littéraires accessibles à un soi-disant grand public, mais au contraire il nous fallait rester au cœur de Vœuvre, et donner un ou plusieurs exemples ordinaires de son travail ordinaire; madame Gaston Paris, qui a bien voulu approuver le projet de ce cahier, nous a permis d'extraire de Vœuvre de Gaston Paris et de reproduire les deux études suivantes :
+
+travaux ;
+
+Le travail que Von va lire est extrait de la Revue historique, tome LUI, année i8g3; il porte, comme on le verra, sur le texte même d'où nous est venue la légende de la Princesse lointaine.
+
+Gaston Paris ; — Jaufré Rudel ;
+
+Jaufré Rudel est moins connu par les six poésies qu'il nous a laissées que par la touchante et romanesque histoire que raconte en tête de ces poésies son antique biographe provençal. Voici dans sa concise élégance le texte de cette histoire :
+
+Jaufres Rudels de Blaia si fo moût gentils hom, princes de Blaia, et enamoret se de la comtessa de Tripol ses vezer, per lo gran bon qu'el n'auzi dir als pelegrins que vei.[p. 356] - d'Antiochia, e fetz de lieis mains vers, ab bons sons, ab paubres motz. E per voluntat de lieis vezer el se crozet, e mes se en mar ; e près lo malautia en la nau, e fo condutz a Tripol en un alberc per mort. E fo fait a saber a la comtessa, et ella venc ad el al sien lieit, e près lo entre sos braz. Et el saup qu'ella era la comtessa, si recobret lo vezer e l'auzir el flairar ; e lauzet Dieu que l'avia la vida sostenguda tro qu'el l'agues vista. Et enaissi el mori entre sos braz ; et ella lo fetz a gran honor sepellir en la maison del Temple. E pois en aquel dia ella si rendet monga per la dolor que ella ac de la mort de lui. (i)
+
+L'aventure de Jaufré Rudel devait inspirer la poésie, et depuis le temps du premier romantisme jusqu'à nos jours elle n'a pas cessé de le faire. Pour ne citer que les maîtres, elle a fourni les thèmes d'interprétations diverses à Uhland, à Henri Heine, à Swinburne, et tout récemment à Giosué Carducci et à Mary Robinson. Mais est-elle ellemême dès l'origine une fiction poétique ou contient-elle au moins une part de réalité ? C'est une question qui a été souvent discutée dans ces derniers temps, et à laquelle je voudrais essayer de répondre. Fixons d'abord l'époque et le milieu dans lesquels l'aventure devrait se placer.
+
+Le biographe provençal ne nous fournit aucune date pour l'époque où florissait notre héros, mais un témoignage contemporain nous en donne une fort précise. Le troubadour Marcabrun termine ainsi une pièce composée en 1148 :
+
+Lo vers el so vuelh enviar An Jaufre Rudelh oltra mar, E vuelh que l'aion li France s Per lor coratges alegrar. (2)
+
+(1) Cette biographie a été souvent imprimée ; voyez Chabaneau, les Biographies des troubadours (Toulouse, 1885), page 10. Je donne, avec quelques très légères variantes, le texte de MM. Paul Meyer (Recueil de textes bas-latins, provençaux et français, page 99) et Stimming {Jaufre Rudel, page 40), qui est le plus court et certainement le plus ancien.
+
+(2) Cortezamen vuelh comensar (Raynouard, Choix, III, 373). C'est par distraction que M. Chabaneau (Biographies, page 10, note 4) attribue cet envoi à la pièce bien connue : .4 la fontana del vergier. Le vers qu'il accompagne n'a en lui-même aucun rapport avec la croisade.
+
+### JEAN DES BREBIS
+
+[p. 357] Jaufré avait donc pris part à la deuxième croisade, dirigée par Louis VII, et où les Français étaient de beaucoup les plus nombreux; il était déjà connu comme poète, puisque Marcabrun lui adressait spécialement son sirventes.
+
+Il était, dit la biographie, « prince de Blaye ». Ce titre surprend au premier abord, et on se demande s'il n'est pas du à l'imagination du narrateur ; mais il est au contraire fort exact. Le bisaïeul de Jaufré, Guillaume Frédéland,
+
+Gaston Paris, — appendice, — la chanson VI de Jaufré Rudel ; — leçons des manuscrits, établissement du texte ;
+
+Gaston Paris, — une étymologie, — dôme;
+
+V étymologie que Von va lire est prise dans la Romania, tome XXIV, année i8g5, page 23$-
+
+Du portrait publié en tête de ce cahier, un tirage à part, sur grand papier, deux francs
+
+Quinzième cahier, pour le premier mai de la cinquième série, un cahier blanc de 216 pages, bon à tirer du mardi 26 avril 1904; trois francs cinquante
+
+Emile Moselly. — Jean des Brebis ou le livre de la misère;
+
+dédicace ;
+
+C'est à toi, Jean des Brebis, que je veux dédier ces quelques pages, à toi l'être vivant de chair et d'os que le malheur des temps et l'intensité de ta souffrance ont élevé à la dignité d'un symbole douloureux. O mon cher pâtre lorrain, tu ne sais pas lire, — à dire vrai, je n'ai guère eu le moyen de m'en assurer, au cours des longues conversations que nous avons ensemble, par les plaines de chaumes grisâtres et décolorés, pareils à des cheveux d'aïeule, sous [p. 358] Emile Mosellj
+
+l'averse frissonnante des pluies d'automne. — Aussi tu prieras le maître de chez nous, de te raconter cette simple histoire, par un long soir de veillée, alors qu'on boit le vin gris encore un peu trouble, alors que le grillon, — le cri-cri tu sais bien, — redouble sa petite musique d'argent, alors que la pierre du manteau de la cheminée se mouille d'un suintement humide. Y a pas plus grand signe de pluie, comme tu te plais à le dire.
+
+Jean des Brebis;
+
+Cette année-là, la fête du Comice agricole devait se célébrer à Sexey-aux-Groseilles et le paisible village était en révolution.
+
+C'était un grand honneur pour le petit bourg, joliment situé au bord de la Meuse claire, au bas d'un coteau planté de vignes, parmi les prairies dont le velours tendre s'étendait sans un pli au fond de la vallée.
+
+Il y avait plus de trente ans que le village ne s'était trouvé à pareille fête ; à peine si les gens avaient gardé le souvenir des réjouissances autrefois célébrées. Aussi tout chacun, sentant bien que c'était un moment solennel dans la vie du petit village, se promettait à part soi de faire tous ses efforts pour rehausser l'éclat de la cérémonie.
+
+Sur le coup de midi, comme tous les travailleurs étaient rentrés des champs, le tambour communal parcourut les rues, sa caisse de cuivre accrochée sur le genou, allant et venant suivant le rythme de sa marche. Il s'arrêtait aux carrefours, tapant à tour de bras sur la peau d'âne, dont le ronflement sonore faisait fuir les volailles épeurées ; puis, prenant la précaution d'assujettir ses lunettes sur son nez, il tirait un papier blanc plié sous son baudrier de cuir, et le déployant lentement, il se mettait à lire, d'une voix forte, un peu déroutée par la splendeur insolite de certains termes du style administratif.
+
+« Le maire de cette commune fait assavoir à ses administrés que demain, 20 septembre 1887, aura lieu dans cette localité la réunion du Comice agricole de l'arrondissement de Colombey. Il compte sur le bon esprit des habitants, [p. 359] dont il a su maintes fois apprécier l'empressement, pour donner à cette solennité toute l'importance qu'elle comporte. En conséquence, lesdits habitants devront enlever les fumiers devant les maisons, parer, par tous les moyens qui sont à leur disposition, les édifices publics et privés, pavoiser leurs chaumières, à seule lin que les étrangers de passage dans la localité et les autorités compétentes remportent un bon souvenir de l'accueil qui leur aura été fait. »
+
+Debout sur leurs portes basses, qui semblaient trop petites pour leur haute stature, les paysans écoutaient en hochant la tête d'un air entendu et connaisseur. Pour sûr que le maire était un homme capable, et qui n'avait pas son pareil pour tourner une phrase et dire ses quatre volontés. Un maire comme ça, c'était l'orgueil d'une commune.
+
+Puis ils retournaient s'attabler devant leurs assiettes fumantes, où des morceaux de lard rose tremblaient parmi des platées de choux.
+
+Tout à coup, un clair carillon tomba en volées frémissantes du haut du clocher d'ardoise, faisant courir une pluie d'ondes sonores sur les petits toits de tuile brune rongés de mousses, envahis de joubarbes et d'herbes sauvages. Les sons tombaient dans les rues claires, traversaient les ruelles bordées de sureaux et d'osiers vivaces, prenaient leur vol à travers les campagnes ensoleillées, où des bouquets d'arbres dormaient dans la lumière argentée et fine, comme aiguisée par le vent léger. Et quand les notes, joyeuses, arrivaient au bord de la rivière, on eût dit qu'elles recevaient une force nouvelle, et elles s'en allaient au loin, portées sur les eaux éclaboussées de soleil, jusqu'aux petits villages blottis dans les tournants de la vallée.
+
+Gomme si cette musique d'allégresse eût ragaillardi les êtres et les choses, le petit village, sortant de sa longue torpeur, s'animait soudain de bruits joyeux et de cris d'animaux de toute espèce. Les coqs, battant des ailes sur leurs fumiers, tiraient de leur gosier des sons d'un éclat * plus cuivré. Prise d'une sorte de folie, une troupe d'oies, qui revenaient en jacassant de la mare voisine, partit [p. 360] soudain d'un vol lourd, tandis qu'elles emplissaient la rue du rauque claironnement de leurs voix. Puis elles allèrent s'abattre sur la grande place, et elles y restèrent longtemps, frémissantes, inquiètes, tendant leur grand cou et poussant de temps à autre un long sifflement de colère.
+
+L'après-midi, on se mit en devoir d'exécuter les ordres de l'autorité municipale. On chargea les fumiers sur des voitures et on les emmena dans les champs, loin de tous les regards. On rentra dans les bûchers les tas de fagots amoncelés devant les granges. Tout le monde s'était mis à la besogne, sentant vaguement qu'il y allait de l'honneur et du bon renom de la commune dans l'opinion des étrangers.
+
+Pour une fois, les dissensions intestines, qui travaillent ces petits villages, s'étaient tues; les républicains, les rouges comme on dit là-bas, s'attelaient à la besogne avec la même ardeur que les calotins et les mangeurs de bon Dieu, car la cérémonie qui se préparait était chose d'importance et chacun avait à cœur d'être prêt.
+
+à la belle étoile; le revenant; la mort du Bouif; le Trompion ; Cri-cri ;
+
+Seizième cahier de la cinquième série, un cahier jaune de iv -+- 260 pages, bon à tirer du mardi 24 mai 1904 ; quatre francs
+
+Textes et documents ; — le congrès de Dresde ; — septembre igo3 ;
+
+Charles Péguy, — avant-propos ;
+
+\- Je n'oublie pas que je dois à mon vieux grand cousin, à mon ami Pierre Baudouin le philosophe, et à mon ami l'historien Pierre Deloire, un compte rendu des congrès où [p. 361] j'ai assisté pendant les années de mon apprentissage ; voici que je le leur dois depuis plusieurs années ; d'anciens abonnés veulent bien de loin en loin me rappeler ces vieilles dettes ; on serait surpris si je ne répondais pas que j'ai commencé de préparer ce compte rendu; que l'on ne soit pas surpris ; j'ai commencé de préparer ce compte rendu.
+
+Ne sais quand finirai ; la croissance régulière de ces cahiers, — celui-ci même est un des plus considérables que nous ayons mis sur pied, — faisant un accroissement de mon travail, de mes charges et de mes responsabilités de gérance, réduit d'autant mes forces et mon temps d'écriture ; je ne suis point de ces grands génies qui travaillent sans se fatiguer jamais ; je ne suis point de ces grands écrivains qui peuvent écrire au kilomètre ; et je me permets quelquefois de réfléchir, entre mes repas, ce qui fait perdre énormément de temps.
+
+Ne sais quand finirai ; ne nous hâtons point ; travailler n'est pas toujours écrire ; il y a des courbes, de pensée, d'action, qui sont fort loin d'être achevées.
+
+J'expliquerai, continuant mon compte rendu de gérance, comment sont organisés, comment fonctionnent nos cahiers de courriers ; mais je suis assuré que nos abonnés n'ont pas attendu cette continuation pour s'apercevoir qu'autant que nous le pouvons nos cahiers de courriers apportent des renseignements directs ; immédiats ; où la part de la déformation est nulle, autant que nous le pouvons ; où la part de l'interprétation est réduite au minimum inévitable ; en ce sens mon compte rendu des congrès fera un cahier de courrier.
+
+Avant tout il faut savoir ce que l'on dit ; un matin nous lisons dans les journaux que les élections législatives allemandes ont donné trois millions de socialistes et des centaines de mille ; le lendemain matin nous lisons dans les journaux qu'il ne s'est rien passé en Allemagne ; le surlendemain matin nous lisons dans les journaux que les socialistes allemands se chamaillent pour savoir s'ils feront un vice-président parlementaire qui aille à la cour en habit de cour; il faut donc que ces innombrables socialistes [p. 362] Chaires Péguy
+
+électeurs allemands soient comme trop de socialistes français que nous connaissons, et ne soient pas comme certains socialistes français, révolutionnaires, que nous connaissons aussi ; ainsi pour toute conversation, et avant même d'engager la conversation, il faut savoir en quel idiome on parle, quel est le langage ; et avant toute numération il faut savoir en quelles unités on compte ; plus de trois millions peuvent ne pas valoir moins de trois cent mille.
+
+A défaut de renseignement direct et parmi les renseignements indirects les comptes rendus officiels sont particulièrement précieux; non qu'ils soient particulièrement exacts; au contraire ; mais parce que les déformations y appartiennent à un type connu; et qu'ainsi l'interprétation peut se régler presque automatiquement ; tout le monde sait aujourd'hui ce que c'est que le langage officiel; pour qui sait lire, ce langage est sensiblement le même dans tous les pays du monde ; l'intelligence du texte en est facilitée d'autant.
+
+Le compte rendu officiel allemand du congrès de Dresde forme un épais volume in-octavo de 44$ pages très denses; gris ; la première page de la couverture porte ce titre :
+
+Protokoll
+
+neber die Verhandlungen des Parteitages der Sozialdemokratischen Parlei Deutschlands abgehalten zu Dresden vom i3. bis 20. September i&o3 Preis y5 Pfennig Berlin iqo3
+
+Verlag : Expédition der Buchhandlnng Vorwaerts (Th. Glocke in Berlin)
+
+Le dimanche 14 août prochain doit s'ouvrir, à Amsterdam, le sixième congrès socialiste international; ce sixième congrès socialiste international sera le deuxième de notre connaissance ; le premier, cinquième du nom, et que nos abonnés n'ont pas oublié, fut ce grand congrès de Paris 1900, l'un de ceux, le principal de ceux dont je dois le compte rendu ; en attendant ce compte rendu direct, nous [p. 363] avons eu la bonne fortune de publier de ce cinquième ou premier congrès un compte rendu qui avait le double avantage d'être sténographique et de n'être pas officiel: seizième cahier de la deuxième série, bon à tirer du mardi i3 août 1901, compte rendu sténographique non officiel de la version française du cinquième congrès socialiste international, tenu à Paris du 23 au 2septembre igoo ; un fort cahier de 216 pages et couverture, trois francs cinquante : on se rappelle que les organisateurs internationaux ou si éminemment français du congrès, tout occupés à préparer pour le lendemain matin la révolution sociale universelle, ou peut-être à se jouer mutuellement de bons tours parlementaires politiques, car on était au temps où régnait l'unité, avaient négligé de retenir un sténographe : le compte rendu des cahiers, sténographique, fut pris par nos sténographes assermentés, MM. Corcos frères, alors sténographes habituels du Parti socialiste français ; le texte fut revu par notre collaborateur Hubert Lagardelle ; notre collaborateur M. Sorel voulut bien revoir les épreuves et annoter; ce compte rendu n'étant pas officiel, je n'ai pas besoin de dire qu'il présente toute garantie ; ainsi établi, ce cahier demeure le seul monument que nous ayons authentique d'un congrès qui fut important, moins par ses déclarations officielles que par ses élaborations sourdes ; je dois ajouter qu'en dehors des collections complètes il ne nous en reste plus que 108 exemplaires.
+
+Sur tous les autres textes et documents, renseignements, notes et commentaires que nous avons publiés du mouvement socialiste dans nos cinq premières séries, je renvoie au catalogue analytique sommaire que nous préparons pour être le premier cahier de la sixième série ; ce sera la fonction de ce catalogue analytique sommaire que de présenter d'ensemble un énoncé de tous nos travaux, de toutes nos publications antérieures.
+
+Au moment où va s'ouvrir le congrès d'Amsterdam, nous avons voulu donner à nos abonnés un exemple de congrès national allemand ; nos abonnés ne connaissent que trop, par eux-mêmes et par nos cahiers, ce que sont les congrès français et ce qu'est devenu le socialisme français ; il est [p. 364] bon, au moment où va s'ouvrir le deuxième grand congrès international qui sera de notre connaissance, que l'on ait un compte rendu d'un grand congrès national allemand ; nous avons pris naturellement le dernier congrès, le congrès de Dresde, tenu en septembre dernier.
+
+Non seulement le socialisme français et le socialisme allemand forment deux parties capitales du socialisme international, mais le socialisme français et le socialisme allemand forment, en qualité, en nature, peut-être les deux types autour desquels se grouperaient, théoriquement, les différentes espèces que nous connaissons de socialisme dans le monde.
+
+Le compte rendu allemand, sur qui nous avons travaillé, , est un compte rendu officiel ; mais il est sténographique ; d'ailleurs, si de tous les comptes rendus indirects un compte rendu officiel est le moins aventuré, un compte rendu officiel vaut mieux qu'un compte rendu officieux.
+
+Notre collaborateur Gaston Raphaël, traducteur juré de nos cahiers pour l'allemand, a pris le Protocole allemand; il a traduit sténographiquement les parties sténographiques essentielles ; il a traduit analytiquement les parties de la sténographie qui admettaient l'analyse ; il a transporté les annexes, qui, dans leur sévère et ingrate uniformité apparente, sont d'une importance capitale, comme tout document premier, ennuyeux, non malaxé.
+
+Nous avons mis en sept, c'est-à-dire en plus petits caractères, les parties sténographiques traduites sténographiquement; nous avons mis en huit, c'est-à-dire en plus gros caractères, les parties sténographiques traduites analytiquement; j'ai, sur le texte de Raphaël, établi une table analytique sommaire.
+
+Charles Péguy
+
+le congrès de Dresde, — édition Raphaël ;
+
+Réunion préparatoire tenue le dimanche i3 septembre igo3 à sept heures du soir;
+
+L'ordre du jour du congrès est fixé définitivement ainsi; ordre du jour; [p. 365] Première journée. — Lundi i $ septembre . — Séance du matin ;
+
+I. — Rapport du comité directeur; a) Généralités; Pfannkuch, rapporteur ; b) i. — Rapport du trésorier ; Gerisch, rapporteur ; b) 2. — Rapport des contrôleurs ; Meister, rapporteur; c) Collaboration de camarades à la presse bourgeoise; Pfannkuch, rapporteur; dossier de l'affaire; plainte des camarades Braun, Lily Braun, Heine, Goehre, Berthold au comité directeur du parti socialiste d'Allemagne; réponse du comité;
+
+Séance de l'après-midi;
+
+Même débat ; Braun ; sur Mehring ; et Harden ; Kautsky; sur l'article de Bernhard, Morale de parti; la Zukunft ; pour Mehring ; Edmund Fischer ; Beyer ; Clara Zetkin; contre la revue de Harden; contre la participation aux revues bourgeoises ; Adolf Hoffmann; défend Mehring; et contre la collaboration aux journaux bourgeois; Stadthagen; contre la Zukunft; pour la Neue Zeit; contre la collaboration; Victor Adler; une rectification de détail sur Liebknecht;
+
+Deuxième journée. — Mardi 10 septembre. — Séance du matin ;
+
+Vérification des mandats; collaboration des camarades aux organes bourgeois; Ulrich ; contre la collaboration ; contre l'abus des intellectuels ; Quarck ; contre Braun; contre la collaboration; contre les intellectuels; Zubeil; contre Braun; Bernhard; sa défense; eût mieux valu ne pas écrire son article ; ne recommencera plus; opinion des ouvriers; contre Mehring; contre la résolution du comité; ne pas diviser les camarades en camarades de première et deuxième classe ; hommes de confiance;
+
+Séance de l'après-midi ;
+
+Grand discours de Bebel; opération chirurgicale inévitable; indispensable; question non secondaire; grave; [p. 366] formule de résolution non parfaite; dans la pratique, il faut examiner chaque cas; distinguer la Berliner Morgenpost de la Zukunft; contre la Zukunft; contre Harden; souvenirs personnels; boutades; histoire apologétique de Mehring; souvenirs; Braun et Mehring; et Kautsky; c'est Braun qui a introduit Mehring dans la rédaction de la ?^eue Zeit; comment Mehring amené à écrire l'histoire du parti; comment publication des œuvres posthumes de Marx; la lettre au sujet de Schoenlank ; citations de la Zukunft ; Harden méprisable ; vigueurs; le terrain de la lutte de classe; éprouvez bien tout camarade nouveau, mais éprouvez deux et trois fois les intellectuels ; doivent s'informer auprès des masses; colère et indignation montées d'en bas; intellectuels nul sentiment pour ce que pense et sent vraiment la masse; Mehring et Kautsky trop doux; perdu en partie le contact aAec les masses; le parti aura l'œil ouvert ; Bernhard n'écrira plus pour la Zukunft; principes dangereux; anti-démocratiques; âmes de cultivés; ne demandera pas exclusion de Bernhard; accepte rétractation; terrorisme des chefs; celui qui chez nous veut être chef, doit agir comme veut le parti et non comme il veut; objurgations; il faut voter la rédaction du comité; enthousiasmes; Michels; où se séparent la science et la politique; conversion des intellectuels ; que la défiance ne soit pas le premier de nos principes;
+
+Troisième journée. — Mercredi 10 septembre. — Séance du matin;
+
+Ledebour; Werner; Heine; un mot, personnel, au camarade Hoffmann; votera contre la résolution du comité parce qu'elle est insuffisante ; contre une parole de Bebel; oui, ce sont les masses qui font le parti; défense de Bernhard ; défense de Harden ; liberté de pensée et imité d'action; Goehre; sa défense; vivacités; son histoire apologétique; pasteur des ouvriers; discours et brochure comment il devint socialiste ; vigueurs; nulle propagande religieuse dans le parti; coopératives de consommation; gravités; péroraison; [p. 367] Hoffmann; Seger; Goehre a fait de la propagande religieuse; ce congrès augmentera notre dégoût des intellectuels; Brann ; explications personnelles; Bebel; l'affaire Mehring; pourquoi introduit Mehring à la Xeue Zeit; agitation; dialogue Singer; camarades peines édition œuvres complètes de Marx confiée à Mehring; Mehring au pilori; conclusion; les différends sont dans l'essentiel effacés; Singer; Krueger; Katzenstein; contre la clôture; deux lettres de rectitication, de Jaeckh et de Harden; Mehring; un coup monté; calomnies; ceux qui m'attaquent attaquent les anciens congrès; suspend sa collaboration à la Xeue Zeit et à la Leipziger Volkszeitung jusqu'à ce que les autorités compétentes du parti l'invitent à la reprendre; Boemelburg;
+
+Séance de l'après-midi;
+
+Pfannkuch, rapporteur; défend le texte adopté par le comité; scrutin; motion 7 adoptée; d) différend entre Bebel et le ce Vorwaerts » ; Bebel; non affaire d'État: quelques observations ; attitude politique du Vorwaerts; la commission de la presse; les électeurs de Marbourg; pris entre deux décisions ; phrases non offensantes pour Heine; rédaction trop rigoureuse; incident clos; Eisner; demande qu'on travaille; Auer; personnellement nulle action dans cette affaire; devons être très prudents votes sur la tactique du parti qui engagent l'avenir; explication personnelle; Gerisch; explications personnelles; Heine; Bebel à Kuessnacht; honore Bebel; interruption Stadthagen; Stadthagen : Heine ; ej question polonaise; Gerisch, nouveau rapporteur; pour entente avec l'organisation spéciale polonaise, négociations échoué; propositions faites; presse: candidatures au Reichstag ; Winter ; procès-verbal : erreur; malentendu; circulaire confidentielle aux camarades delà Haute-Silésie: dernière conférence; second procès-verbal; questions de nationalité; Haenisch; revendications polonaises aussi légitimes que toutes autres; Katzenstein; deux observations; autonomies 'ocales et nationales; question des langues; Ledebouv; [p. 368] la camarade Rosa Luxembourg; ennemie déclarée de l'organisation polonaise; mauvaise conseillère du comité directeur; minorité des camarades polonais; la Gazetta Ludowa; Rosa Luxembourg ; candidats polonais contre les candidats socialistes; les Polonais n'ont pas d'autres véritables défenseurs que les socialistes; question nationale au premier plan; conception matérialiste de l'histoire ; incidents ; personnalités ; Ledebour; Loebe ; Pfannkuch, nouveau rapporteur; conclusion ; scrutin ; résolution Luxembourg adoptée ;
+
+Quatrième journée. — Jeudi iy septembre. — Séance du matin ;
+
+Rapport sur l'activité parlementaire ; le rapporteur Stadthagen; parlementarisme; nouveaux traités de commerce; tarif; questions ouvrières; droit de coalition; journée de huit heures; service d'un an; armée de milices; justice et code militaires; mode de vote; autres motions; plusieurs orateurs; Stadthagen;
+
+Le congrès international d'Amsterdam; Singer; la question du droit de vote pour les femmes; assurances ouvrières; Clara Zetkin; suffrages des femmes; parmi les autres réformes électorales et au même titre ; Molkenbuhr ; assurances ouvrières ; protection ouvrière ; le camarade Millerand; Braun; féministes et libéraux ; Niemeyer ; Clara Zetkin; Singer; scrutins; Kaden ; Peuss;
+
+Séance de l'après-midi;
+
+Singer; les tarifs usur aires; obstruction au Reichstag ; IV. — La tactique du parti; grand discours de Bebel ; gains électoraux du parti, voix, députés; partis de droite unis; électeurs non socialistes ont voté pour candidats socialistes; pourquoi; la politique impériale; intérieure, extérieure; la situation financière; nouvelles dépenses, armée, marine, pensions aux invalides, dettes; soutiens de l'État déjà minés; devons-nous [p. 369] changer notre tactique; tactique et principes; tactique victorieuse; tactique suffisante; l'action parlementaire; projets de loi; accepter des concessions; si le congrès donne une direction au groupe, il faut que le groupe s'y conforme; nous devons remplacer, au sens de dépasser, le libéralisme bourgeois ; Bernhard, son article, et sa rétractation ; Goehre et l'article de la Zukunft; qu'on ne vienne pas parler d'union et d'unité dans le parti; jamais et à aucune époque nous n'avons été plus divisés que maintenant ; bonnes paroles ; pour mon compte j'en ai cordialement assez; la brochure de Bernstein; le crédit moral de Bernstein; l'enfant terrible de ses amis; la vice-présidence et la visite à la cour; les discours de Breslau et d'Essen; l'empereur et l'armée; vous devez tirer sur votre père et votre mère: approbations reçues; on a perdu dans les postes capitaux le contact; tempête d'indignation; Vollmar; le discours-programme de Vollmar au Golosseum, à Munich en 1891; plaisanteries sur Vollmar et Munich: hilarités; Munich la Capoue de la social-démocratie allemande; plaisanteries; Vollmar, le roi non couronné de Bavière; Bayreuth puis toutes autres grandes villes de la Bavière séparées de Vollmar; aussi députés ; indignation partie d'en bas; un mot de Auer; la question de la vice-présidence; non conjuration; éloges des adversaires; un avertissement à Heine; les journaux bourgeois; les journaux du parti; incident Eisner; une semonce à Eisner; le fond du révisionnisme; c'est la même théorie que de l'autre côté des Vosges; la tendance à voter les budgets ; vient aussi de l'Allemagne du Sud; conditions économiques moins avancées dans l'Allemagne du Sud; la tactique des Bavarois dans la question des droits électoraux; dans la question des chemins de fer; contre une décision du congres de Mayence; une union des chemins de 1er du Sud; le révisionnisme se distingue par sa grande modestie; les droits électoraux en Bavière et les ouvriers catholiques; plus nous serons modestes, moins nous obtiendrons; on ne peut sauter une phase, mais on peut l'abréger; [p. 370] force intellectuelle du prolétariat; syndicats, conseils de prud'hommes, parlements; boutades; révisionnistes grands hommes d'Etat; au milieu le marais; révisionnistes soutenus par nos adversaires; la Hilfe de Xaumann ; révisionnisme ne réussit pas, mais cause du tort au parti; les intellectuels; les anciens prolétaires parvenus; les soi-disant prolétaires; le révisionnisme aurait un bel État-Major, mais l'armée derrière lui serait fort petite; péroraison; nous serons obligés plus qu'auparavant de nous adresser au parti afin qu'il décide de la tactique du groupe; approbation enthousiaste et prolongée;
+
+Cinquième journée. — Vendredi 18 septembre. — Séance du matin;
+
+Grand discours de Vollmar; qui répond à Bebel; non aussi grand talent d'orateur; appel non au sentiment et à la passion mais à la réflexion; devenu très difficile en Allemagne ; la question de la vice-présidence ; Bernstein ; Bebel et les Munichois; Bebel; il ne faut pas que la liberté de pensée ressemble au droit qu'on a au régiment de se plaindre; défense personnelle; si la viceprésidence est inutile, pourquoi sommes-nous d'accord pour la revendiquer sans accepter toutefois les devoirs de représentation; l'empereur; simples formalités qui n'atteignent aucun des principes du parti : une rectification à un mot de Bebel; si nous avions une république en Allemagne, elle réagirait énergiquement contre toute extension de la liberté politique; nous ne sommes pas près encore de devenir une république; nous ne sommes point des républicains bourgeois dont toute la pensée s'épuise dans la forme de l'Etat; pour nous, l'organisation sociale est plus importante; conception matérialiste de l'histoire ; nulle péroraison ; ceux qui ne sont à leur aise que lorsqu'ils voient le parti dans un danger, afin de pouvoir l'en sauver; ce que serait une histoire de la tactique; une histoire de la décadence du parti; hilarités; historique; Liebknecht et la participation aux débats parlementaires; participation [p. 371] à la réunion des anciens; la lettre de Marx sur le programme d'union de Gotha ; les bureaux de placement mixtes; les syndicats et l'unification des tarifs ; les lois d'assurance et de protection ouvrière; participation aux élections municipales; berlinoises; participation aux élections pour les Landtags; en Bavière en 1886; à Cologne en 1893; à Mayence en 1900; depuis; évolution non terminée ; ne s'achèvera jamais; prudents; le discours de Munich ; variations des opinions de Bebel sur ce discours; trop hérétique pour croire, sans autre examen, aux explosions populaires; la flatterie est aussi condamnable lorsqu'elle s'adresse au peuple qu'aux grands; flatterie de raconter que le sentiment populaire est sur et infaillible; cette conscience populaire peut se tromper ou être trompée aussi bienque l'individu; concepts vagues; Bebel; tempérament; honnêteté; autres aussi; le tempérament ne peut fournir une lettre de franchise pour tout; nulle situation d'exception ; les trônes des partis ; se dominer soi-même ; non camarades de première et de deuxième classe ou qualité; intellectuels; instinct de classe; non pays de diverses qualités ; duché de Bade ; Munich ; vin et bière ; le Sud économiquement arriéré; tout le monde ne peut pas être Prussien; congrès de Munich; élections au Landtag bavarois; les je de Bebel; c'est ainsi que le lord protecteur Cromwell a parlé au Long Parlement; au congrès d'Erfurt; après le congrès de Cologne; Bebel plus souvent dans la minorité qu'autrefois; le parti est devenu trop grand; n'est-ce pas la masse qui élit les députés; millerandisme; et Millerand; un programme du chancelier; les éloges des adversaires vont aussi à Bebel; byzantinisme de la presse du parti; quelle comédie ? menaces de violences; Kautsky ; le professeur allemand devenu parti ; laisserait plutôt périr le monde ou même le parti, que d'enlever une seule cheville à ses belles constructions théoriques; « il est ridicule de demander dans le parti la même liberté de pensée que nous réclamons de l'État »; parlera contre interrupteurs; Singer; Vollmar; Bernstein et Kautsky; discours [p. 372] de Munich; leçons de catéchisme; liberté de critique: critique suspendue, comme chez le pape et dans l'Église; racine vitale de la social-démocratie, liberté absolue de pensée, de recherche, d'examen des principes, des buts et de la tactique ; conséquence de la servitude le dépérissement du parti; force apparente et force réelle; si l'on me destine une muselière, il m'est assez indifférent que ce soit une muselière policière ou religieuse ou démocratique; risquer sa vie; ni bebelien, ni bernsteinien, ni marxiste; seulement socialiste; ni radicaux ni réactionnaires absolus; sur la rédaction de la proposition; atteindre certains individus; union et unité dans le parti soient plus grandes que jamais: péroraison ; moyens adaptés aux milieux ; repousser autoritaire; contre l'ennemi pour le combat commun; Ledebour; Singer ;
+
+Séance de l'après-midi ;
+
+Kolb ; Jaeckh ; révisionnistes ; vice-présidence ; tactique, en tous pays ; catastrophes ou évolution ; conquérir ; contre l'amendement ; réponse à Bebel ; Allemands du Sud ; ouvriers parvenus ; c'est Bebel qui a perdu le contact avec les masses ; les réunions ; syndicats et coopératives ; Goehre ; le congrès n'est-il ici que pour les Berlinois ; Stuecklen; dissidences ; intellectuels ; vice-présidence; Bavarois; Vorwaerts ; limite à la liberté d'opinion; Meist; révisionnisme et sentiment des masses ; liberté d'opinion ; Bebel ; un chef; Kautsky ; péroraison ; montrer la porte aux éléments nouveaux ; Katzenstein ; débats théoriques réconfortants ; limites à la liberté, mais libre à l'intérieur de ces limites ; évolution et révolution, intelligence prolétarienne ; syndicats, coopératives, institutions de culture des ouvriers ; grève générale ; reviser programme ; travail pratique ; la plupart des camarades ne veulent plus se rattacher à aucune aile ; intellectuels; Timm; Yollmar à Munich ; Bebel intermittent ; la vice-présidence ; personnalités ; exemples de participation à des cérémonies officielles ; réceptions bourgeoises ; non [p. 373] obligatoires ; Bebel démagogue; Kautsky ne bouge pas de Friedenau; Bebel orateur; dictateur génial ; Bernstein ; incident Auer ; agitation ; chef et démocratie ; Auer ; deux affaires personnelles ; une lettre de Bebel ; éloges des adversaires; Mehring n'est pas en possession de secrets ; tactique évolue ; législateur ; non différences de principe, mais de tempéraments ; Bebel; avaler est un acte nécessaire à la vie; millerandisme et jaurésisme ; révisionnisme ; il fallait avertir avant les élections ; deux anciens exemples d'évolution ; en 1874-70 une lettre de Bebel ; élections au Landtag prussien ; Liebknecht ; — observations pour fait personnel ; Hoffmann; incident Auer; Bebel; Badois et lac de Constance ; Fischer ; incident Auer ; Hoffmann ; Taeterow; Singer; Fischer ; Liepmann ; Stadthagen ; Bebel; Hoffmann ; Fischer ; Stadthagen ; Auer ; Fischer ; Singer ; une déclaration apologétique de Mehring ;
+
+Sixième journée. — Samedi 19 septembre. — Séance
+
+du matin ;
+
+Singer; une lettre du camarade Borchardt; il continuera à publier des articles dans la Zukunft; sur la tactique ; grand discours de Kautsky; quelques observations personnelles; n'est pas un pape socialiste ; nous appartenons à l'Etat, que nous le voulions ou non, nous entrons volontairement dans un parti ; nouvelle méthode française ; révisionnisme et même anarchisme ; Vollmar et les bruits qui courent ; non pas seulement différences et haines personnelles, mais contraste réel; ou marxisme ourevisionnisme ; une résolutionde Hanovre; avances aux pouvoirs établis ; si bourgeoisie non vaincue, ne voudra jamais partager ; si vaincue, il n'est plus besoin de partager avec elle ; quelques faits ; résultat pratique ; fabianisme en Angleterre ; Jaurès et Millerand en France ; congrès de Paris ; discours de Auer ; contre entrée d'un socialiste dans un ministère bourgeois ; un cas Millerand n'est pas possible chez nous ; nul espoir d'une grande gauche libérale ; former avec les partis de gauche une majorité de gouvernement ; [p. 374] Bernstein ; un parti démocrate-socialiste de réformes; les ouvriers anglais ; Broadhurst et Burt ; révisionnisme allemand n'en est qu'à ses débuts ; antagonismes de classe; la politique coloniale; en montrant que la masse nous approuve, nous ferons passer aux révisionnistes le goût de la revision ; péroraison historique ; grand discours de Bernstein; discussion théorique; révisionnisme ; défense personnelle ; action personnelle ; le socialisme considère la forme de gouvernement comme secondaire, mais il est un parti démocratique donc républicain ; la question de la vice-présidence ; les socialistes belges ; nous protéger contre une surprise au Reichstag ; antagonismes de classe ; hostilités entre bourgeois ; protectionnistes et libre-échangistes ; agrariens et industriels; il n'est pas possible d'opérer avec des concepts si uns que bourgeoisie et réaction ; l'empereur allemand n'est pas un monarque de l'empire allemand, mais seulement le pouvoir exécutif ; députés socialistes dans commissions parlementaires ; nulle indignation ; Bebel dit que les chefs doivent suivre les masses; je crois qu'ils sont les avoués des masses; doivent s'entendre avec leurs mandants, mais doivent avant tout défendre selon leur conviction les intérêts des ouvriers, au besoin s'opposer à ceux-ci et donner leurs arguments ; éloges de la presse bourgeoise ; liberté de pensée ; principes politiques ; évolution ; Millerand ; les ouvriers anglais ; opinion de Hyndman ; Burt et Broadhurst; la résolution de Hanovre ; la politique coloniale ; la lutte contre le libéralisme ; résolution d'/iunieur; péroraison ; Singer ; incident Auer ;
+
+Séance du soir;
+
+Lettre de quatre camarades polonais regrettant le vote de la motion Luxembourg; Molkenbuhr; article de Bernstein maladroit; vice-président; tradition parlementaire; le parti est plus uni que jamais; aller à la cour; un précédent; faire partie de la majorité gouvernementale; Singer; une déclaration de Rosa Luxembourg; Bebel; incident Eisner; bureaux de placement [p. 375] mixtes; autres explications personnelles; Heine; répond à Kautsky; les révisionnistes sont libres entre eux et envers Bernstein; — scrutins; texte de la résolution votée; — Heine; incident de Gerlach; explications personnelles; Michels; — Y. — Fête du Premier Mai; Pfannkuch; Friedeberg ; Weidner;
+
+Septième journée. — Dimanche 20 septembre. — Séance du matin ;
+
+Premier Mai; Eitzerodt ; Krueger; Bushold; Gewehr ; Loebe; — VIL — Résolutions touchant le programme et l'organisation; Singer; — VIII. — Autres résolutions ; Schmalfeld ; Singer; conclusion; franchise; il ne faut pas s'arrêter aux personnalités qui devaient nécessairement être faites; le congrès, et dans son immense majorité le parti, veulent que le programme, la tactique, l'action, la propagande du parti ne soient pas modifiés; les masses conservent leur point de vue révolutionnaire de la lutte de classe; c'est ce qu'a montré notre résolution, que tout le monde devra suivre et respecter; nous pouvons être contents du résultat de ce congrès ; que la volonté du parti se soit aussi
+
+ANNEXES ;
+
+Motions ; texte des i44 motions ; rapport du comité directeur; tactique; organisation; propagande; presse; Neue Welt, journaux de mars et de mai; publications pour la jeunesse; agenda ouvrier; annonces; brochures et feuilles volantes; fête du Premier Mai; programme; parlement; congrès; résolutions; motions parvenues ultérieurement ou présentées pendant les débats;
+
+députés au Reichstag ;
+
+situation financière des journaux et revues;
+
+situation de la caisse du parti;
+
+librairie du Vorwaerts ; les comptes rendus des Congrès précédents; lieux et dates; énoncé très sommaire; prix; comptes rendus des congrès internationaux; lieux et dates; énoncé très sommaire; prix; [p. 376] dans le même cahier ;
+
+table analytique sommaire, — Études Socialistes, — paraissant tous les deux mois, G. Jacques éditeur; première année, les six fascicules ;
+
+Laval le 20 Avril igo/j. Monsieur, une réquisition de M. le chanoine Dissard, portant demande en rectification au courrier de Challaye, la France vue de Laval ;
+
+Couverture ;
+
+G. Jacques, éditeur, Études Socialistes; annonce; administration; notre collaborateur M. Sorel était un des principaux collaborateurs des Études Socialistes ;
+
+conditions auxquelles nous publions de la copie ;
+
+Dix-septième cahier de la cinquième série, un cahier blanc de i44 pages, bon à tirer du mardi 7, fini d'imprimer du jeudi 9 juin 1904; deux francs
+
+François Porche; — à chaque jour; — poèmes; dédié à Lucie ;
+
+Visiteur du jardin ;
+
+Visiteur du jardin, prends garde que les roses Ne s'effeuillent au cri des grilles longtemps closes. Ne va pas réveiller le lion de granit, Qui depuis tant de jours bâille sur un pilastre Que des abeilles dans sa gueule ont fait leur nid. Vole, rends tes talons plus légers que les astres Qui glissent dans les nuits chaudes, silencieux...
+
+### A CHAQUE JOUR
+
+[p. 377] Ami, nos grands parents vécurent là très vieux.
+
+C'étaient de bonnes gens dont, en nous, la mémoire
+
+S'allie à l'odeur saine et franche de l'armoire
+
+De famille, parfums de fruits, de linge frais,
+
+Parfums nourris de vertu sobre et sans apprêts.
+
+Cœurs simples, ils gardaient dans leur sagesse affable
+
+Un doux air suranné de proverbe et de fable,
+
+Et, volontiers parlant de leurs jeunes saisons,
+
+Ils bénissaient le soir évanoui d'automne
+
+Où, le seigneur du lieu mettant son vin en tonne,
+
+Tous deux, loin des vivats, des flambeaux, des chansons,
+
+Loin des flûtes menant le bal sur les pelouses,
+
+Ils s'étaient fiancés sous les yeuses jalouses...
+
+C'est là, dans cet enclos, de leur àme encor plein,
+
+Que ma petite enfance a croisé leur déclin,
+
+Et mon premier regard s'étonna de leurs rides.
+
+Maintenant, dans le lit des fontaines arides,
+
+Des lézards dorment sous les pierres, engourdis.
+
+L'herbe amoureusement monte aux genoux verdis
+
+D'une nymphe effrayée, et seul, au grand silence,
+
+Un taon dans une fleur bourdonne et se balance...
+
+Cependant, lourd de suc, imprimant son pied nu
+
+Dans la vase, Septembre obèse est revenu,
+
+Et son souffle a rôti les raisins dans les treilles.
+
+Des mains, j'entends des mains froisser les pampres roux,
+
+Les ciseaux zézayer insinuants et doux,
+
+J'entends crier l'osier fléchissant des corbeilles...
+
+O charme du passé qui s'évade le soir,
+
+Et rôde, et fait craquer les feuilles des allées !
+
+Un caillou sous des pas a roulé ; l'arrosoir
+
+Retentit invisible aux citernes dallées ;
+
+Le jet d'eau se réveille ; une voix, qu'on dirait
+
+Du fond des temps venue, entonne une ariette.
+
+Et dans le vieux bassin tout frissonnant s'émiette
+
+L'image pâle de l'Amour qui s'y mirait...
+
+Visiteur du jardin, si tes pieds sur la route Ont saigné, rougissant l'herbe dure que broute [p. 378] L'àne veuf de Silène errant et détrôné.
+
+Si ton cœur, fastueux et misérable, est né
+
+Poète, apte à souffrir du mal visionnaire,
+
+Viens, le dieu du logis est un dieu débonnaire,
+
+Assieds-toi sur le banc de mousse et ne crains plus.
+
+Jette à l'oubli les mauvais livres que tu lus,
+
+Jette au soir embrasé le fagot de tes fautes.
+
+Puis, retrempe ton âme au souvenir des hôtes
+
+Qui, simplement, pour prix d'un bel amour bien droit,
+
+Ont savouré la paix divine en cet endroit.
+
+Heureux, ils ont connu les longues hyménées,
+
+Tendre alanguissement féminin des années,
+
+Caresse, au cœur, d'un vieux soleil de Saint-Martin ;
+
+Heureux, car ils ont pu, guéris de l'acre envie,
+
+Sourire, par dessus l'épaule, vers la vie
+
+Vécue, et qui n'est plus, au bord du ciel lointain,
+
+Comme Paris, le soir, vu des tristes banlieues,
+
+Qu'un peu d'or qui palpite au fond des cendres bleues.
+
+François Porche
+
+enfance ; fumées ;
+
+imagerie ;
+
+à G. de Soria
+
+Province, soleil d'août, maisons blanches et mortes, Pots de fleurs sur les fenêtres, chats somnolents, Vieillards rasant les murs l'un vers l'autre, très lents, Ou ruminant sans lin leur vie au seuil des portes.
+
+Et parfois ils sont là, côte à côte, les vieux, Sur un banc, dans l'ombre verte qui pleut des arbres, Le teint pétri d'or chaud comme d'antiques marbres, Impassibles, muets, des mouches plein les yeux...
+
+Province, langueur des cloches dominicales. Derrière les rideaux d'une croisée, on voit Des jeunes filles souriant, le buste droit Sur leur chaise... O récréations monacales !
+
+[p. 379] Ainsi vous souriiez, en nos après-midis,
+
+Lorsque j'avais douze ans, ma cousine, et vous seize,
+
+Et que, la joue en feu, plein d'étrange malaise,
+
+Je respirais vos doigts entre les miens tiédis...
+
+Province, vieilles mains qui mouchiez les chandelles, Vieilles mains alignant des fruits sur les dressoirs, Province, quels regrets te poignent dans les soirs, Et les vitres de tes maisons, qu'attendent-elles ?
+
+Autrefois,, des galops, des trompes et des cris, Des vols claquants de fouets, amour, hasard et guerre, Et les vitres tremblaient de tout leur corps de verre, Au vacarme roulant des coches vers Paris.
+
+Maintenant, poussière tombée et vie éteinte. Morte l'auberge où les postillons haut bottés, Prêts à partir, jouaient un coup de vin aux dés, Plus de valets aux abreuvoirs, de seau qui tinte.
+
+Fini le drame des grand routes, épuisé Le merveilleux trésor de belle imagerie, Et la Province aux vitres pleure, endolorie... Puissent ces vers aller jusqu'à son cœur brisé.
+
+François Porche
+
+l'Autre ;
+
+I
+
+II III
+
+derrière la porte ; volets tirés; pose ta chère tète ; fugitifs ; départ; promenades ; [p. 380] catalogue analytique sommaire
+
+à madame Simone Le Bargy
+
+I: II
+
+ni
+
+IV
+
+routes;
+
+à M. Pierre Quillard; des soirs;
+
+à Alfred Porche; I
+
+II III IV
+
+PAUL ALPHANDERY;
+
+après-midi ; notre amitié revenir;
+
+aube de Juillet ;
+
+à Jérôme et Jean Tharaud;
+
+dans le soir; errants ;
+
+à Henry Gousse; nuits;
+
+i; il;
+
+banlieue ;
+
+ni;
+
+pour Verlaine;
+
+### PROLOGUE D UNE REVOLUTION
+
+[p. 381] Dix-huitième cahier, cahier de Juin de la cinquième série, un cahier jaune de xvi-f-288 pages, bon à tirer du mardi 28 juin 1904; quatre francs
+
+Louis Ménard. — Prologue d'une Révolution;
+
+Notre collaborateur Emile Buré nous avait proposé de nous faire un cahier de la double révolution de 1848 ; il avait des documents intéressants; j'avais retenu ce cahier pour devenir un cahier de commémoration, le cahier de juin de la cinquième série.
+
+Avant de se mettre au travail, il voulut me montrer les textes et documents qu'il avait; à peine y avions-nous jeté les yeux que d'un commun accord et spontanément nous résolûmes de commencer par publier, en réimpressions, ces textes et ces documents, aujourd'hui rares ou définitivement épuisés.
+
+Cette résolution présentait de nombreux avantages ; elle renvoyait à beaucoup plus tard le travail de rédaction ; généralement nous pensons tous que le premier des commentaires ne vaut pas le dernier des textes; et qu'ainsi tout texte passe avant tout commentaire; particulièrement rien ne vaut ces vieux textes révolutionnaires, vieux et jeunes, rien ne vaut de tenir en mains ces vieux livres de révolutionnaires, d'hommes qui firent ou virent des révolutions moins vite avortées que les nôtres.
+
+En tête de ces textes et de ces documents le Prologue d'une Révolution, de Louis Ménard; ce livre sera donc en tête de nos réimpressions aussi; puis nous continuerons d'année en année à publier les textes et les documents que nous aurons qui seront de l'ordre de publication et de l'ordre de publicité de ces cahiers.
+
+Nous publions aujourd'hui ce livre non pas comme une œuvre de Louis Ménard parmi plusieurs œuvres de Louis Ménard, mais comme un texte afférent aux journées de février et surtout aux journées de juin 1848, comme un document par lequel nous contribuons à l'histoire de la [p. 382] Charles Péguy
+
+double révolution de 1848, comme un témoignage du temps, un monument de la perpétuelle utilisation du peuple par la bourgeoisie, de la perpétuelle déception du peuple par la bourgeoisie, du perpétuel massacre du peuple par la bourgeoisie.
+
+Cette réimpression d'un livre témoin est la réimpression d'un témoignage, non d'une œuvre.
+
+Publié en 1849 au bureau du Peuple, le Prologue d'une Révolution est aujourd'hui et depuis longtemps complètement épuisé; l'exemplaire sur lequel nous avons composé a été prêté à Buré par M. Maxime Vuillaume, aujourd'hui rédacteur au Radical.
+
+M. Vuillaume a connu un deuxième exemplaire de cette , utilisation, de cette déception, de ce massacre ; en 1871 il était rédacteur au Père Duchêne ; si l'on veut bien se reporter à la récente revue blanche on verra, huitième année, premier avril i8gy, tome XII, numéro Q2, page 3j2, comment, condamné à mort par la prévôté militaire du Luxembourg, il fut tiré d'affaire par un sergent de la ligne, qui était étudiant en médecine ; on verra sur son exemple dans quelles formes on rendait la justice pendant la semaine de mai ; c'étaient les mêmes formes où nous voyons par le témoignage de Louis Ménard qu'on l'avait rendue pendant la semaine de juin ; on sait que la revue blanche avait dans son numéro précédent, du i5 mars 1897, ouvert une vaste enquête sur la Commune auprès des personnes qualifiées ; M. Vuillaume a publié tout récemment dans le Radical, en feuilleton, une étude assez brève sur le massacre des otages, de l'archevêque de Paris.
+
+Le Prologue d'une Révolution, dans l'édition originale, 1849, forme un volume in octavo de 3i6 pages, y compris la table des matières ; nous avons, dans le format des cahiers, reproduit aussi fidèlement que nous l'avons pu cette première édition; nous reproduisons en tête la page de l'ancien titre ; nous ne nous sommes permis que de remplacer, dans la table des matières que nous avons reproduite, la pagination de l'ancienne édition par la pagination de l'édition présente ; nous avons suivi le texte un peu servilement [p. 383] peut-être, un peu puérilement ; niais en matière de réimpression il vaut mieux pécher par excès de fidélité que par excès d'indépendance.
+
+Sur Louis Ménard et son œuvre on trouvera des renseignements circonstanciés dans Philippe Berthelot, Louis Ménard et son œuvre, étude précédée du portrait et d'un autographe de Louis Ménard, accompagnée de deux reproductions de tableaux et suivie de pages choisies, un volume in-18 de 3i6 pages, le dernier païen, Louis Ménard, V homme, V œuvre, pages choisies, poésie, variétés littéraires, dialogues philosophiques, rêveries historiques, symbolique des religions, problèmes sociaux, état actuel des croyances, chez Juven, trois francs cinquante, en vente à la librairie des cahiers.
+
+Si nous présentons ce Prologue d'une Révolution comme un témoignage de Louis Ménard historien, non comme une œuvre de Louis Ménard auteur, il n'en était pas moins équitable de commencer par présenter à nos abonnés tout Louis Ménard, au moins en bref; avant le témoignage, le témoin ; nous avons demandé à notre collaborateur Daniel Halévy la notice préliminaire ; on notera que la notice de Daniel Halévy ne cadre pas tout à fait avec ce que j'ai dit dans le présent avertissement ; c'est bien comme cela ; et il fallait qu'il en fût ainsi; gérant de ces cahiers je suis naturellement porté à voir ce Prologue d'une Révolution en série dans les réimpressions du même ordre que nous préparons et plus généralement en série dans nos cahiers; biographe, au contraire, Daniel Halévy voit surtout ce Prologue d'une Révolution comme une œuvre de son auteur, de Louis Ménard, à sa place dans la vie et dans l'œuvre de Louis Ménard ; cette réaction, qui défend l'homme contre la série, est légitime et salutaire ; cette divergence de résultat traduit exactement une divergence de situation dans le travail ; et elle est, aussi, une résultante et une manifestation de notre commune liberté.
+
+Heureuse et juste liberté de travail ; parce que ce cahier est un cahier de juin 1848, et non pas encore un cahier de Louis Ménard, la notice de Halévy est brève ; mais parce [p. 384] qu'elle est une notice biographique de Louis Ménard, elle marche un peu contre Y avertissement que j'ai fait pour le cahier.
+
+Daniel Halévy ; — Louis Ménard;
+
+Chacun sait que Louis Ménard mérite une renommée qu'il n'a pas, et le respecte infiniment sans cesser de l'ignorer. Cette notoriété singulière est pourtant explicable.
+
+Le public adresse une double demande à ceux qui font profession d'écrire. Il veut qu'on l'instruise, car la vie impose le travail ; il veut qu'on le distraie, car le travail impose le repos. Et il donne un peu de gloire à ceux qui le satisfont, à ses amuseurs et à ses maîtres. Mais Louis Ménard ne fut ni un amuseur, ni un maître. Il fut un curieux des choses de l'esprit, et sa récompense, ou sa punition, fut que les curieux des choses de l'esprit, les dilettantes, l'ont seuls apprécié.
+
+On sait qu'il fut polythéiste, commentateur de tous les mythes, divinateur de tous les mystères ; qu'il célébra les rites de Vénus et révéra dévotement la chaste sœur de cette déesse, Marie, vierge et mère de Jésus.
+
+Fleur du paradis, Vierge immaculée, Puisque ton chaste sein conçut le dernier Dieu, Règne auprès de ton fils, rayonnante, étoilée,
+
+Les pieds sur la lune, au fond du ciel bleu.
+
+On sait que ces fantaisies mirent en péril la rectitude de sa pensée, et que Louis Ménard eut une vieillesse troublée par la multitude de ses Dieux ; mais on sait moins que cet homme triste et ravagé aux paradoxes duquel nous sourîmes, n'était que l'ombre d'un autre homme, d'un vigoureux et franc esprit.
+
+En 1848, Louis Ménard, âgé de vingt-six ans, était un jeune poète admiré par quelques amis, Leconte de Lisle, Baudelaire, Banville, et un chimiste heureux: son ingéniosité l'avait bientôt mené à d'importantes trouvailles. Il avait découvert le collodion, et un puissant explosif, la nitro-mannite. Mais la justice lui parut plus désirable que [p. 385] le rythme d'une phrase ou le secret d'une substance, et la Révolution le prit tout entier. Assidu au club de Blanqui, il préconisait l'action la plus rapide et la plus révolutionnaire.
+
+11 assista aux batailles de juin, et eut le rare courage de tenir les yeux ouverts pendant ces jours terribles. Il vit la férocité des vainqueurs, massacrant et torturant à loisir les vaincus. Il mesura la force des instincts brutaux qui sommeillaient dans cette France orgueilleuse de son humanité, et résolut d'écrire les faits, de raconter l'événement. La résolution était courageuse, car il s'était fait dans l'opinion lassée une sorte d'accord pour affaiblir, voiler, excuser ou se dissimuler entre soi la réalité de la catastrophe. Louis Ménard écrivit le Prologue d'une Révolution, qui reste un des plus forts témoignages sur les journées de Juin.
+
+Poursuivi, Louis Ménard s'en réjouit et rassembla ses preuves pour un débat public. Mais les magistrats refusèrent de connaître ces preuves et le condamnèrent sans débats.
+
+Il dut quitter la France, traîna trois années d'exil, et revint brisé par cette vie qu'il avait menée. La pièce intitulée Cremutius Cordus, datée de 1862, est une des plus énergiquement tristes qu'il ait écrites.
+
+Les peuples vieillis ont besoin d'un maître; Ce n'est plus en eux qu'ils cherchent la loi. Dans un autre siècle il m'eût fallu naître : Il n'est point ici de place pour moi.
+
+L'idéal qu'avait rêvé ma jeunesse, L'étoile où montaient mes espoirs perdus, Ce n'était pas l'art, l'amour, la richesse, C'était la justice ; et je n'y crois plus.
+
+Mais je suis bien las de ces tyrannies Qu'adore en tremblant le monde à genoux : Peuples énervés, races accroupies, Nous léchons les pieds qui marchent sur nous.
+
+Le présent est plein d'odieuses choses, L'avenir est morne et désespéré : Si l'on peut choisir ses métempsycoses, Ce n'est pas ici que je renaîtrai.
+
+[p. 386] Quand la mort, brisant la dernière fibre, Au limon natal viendra m'arracher, S'il est quelque part un astre encor libre, Là-haut, dans l'éther, je Tirai chercher.
+
+Louis Ménard avait trente années d'âge, et toute sa vie d'homme devant lui. Il fit un peu de peinture, écrivit quelques essais, quelques poèmes. Sollicité par ses amis, fatigué de loisirs, il écrivit deux petits livres, la Morale avant les philosophes, et le Polythéisme hellénique ; puis son Histoire des Grecs.
+
+Une philosophie anime ces divers ouvrages. Louis Ménard oppose au panthéisme des romantiques le polythéisme des anciens, à la notion d'un monde engrené où les êtres ne sont qu'éléments et rouages, la notion d'un monde discon- ^ tinu où se heurtent et se concertent des forces indépendantes. Cette idée porte loin. Louis Ménard la conçoit, d'autres la développeront, un Renouvier, un William James.
+
+Louis Ménard écrivit peu. La joie, qui est le ressort des grandes productions, lui manqua. Il parla de la Grèce même avec un accent de tristesse. Elle lui apparut comme une sorte de miracle sur les voies sanglantes et souillées de l'histoire : ce n'est pas un signe précurseur qui illumine l'avenir, c'est un souvenir qui avive les regrets. Les lecteurs du Polythéisme hellénique n'ont pas oublié la belle période qui achève ce livre :
+
+« Qu'importe aux principes éternels que l'humanité les connaisse ou les ignore ? Ils vivent dans leur sphère immobile sans s'inquiéter des croyances changeantes. Laissons l'avenir sur les genoux des dieux, et puisque le présent seul nous appartient, contentons-nous de rendre une justice impartiale à toutes les formes de la pensée humaine. C'est bien assez peu d'être un homme, sans se condamner à n'être que de son pays et de son temps. Les époques stériles, qui ne peuvent plus donner à l'idéal une forme nouvelle, peuvent du moins comparer celles sous lesquelles il s'est révélé au passé. La vieillesse du monde serait trop triste, s'il ne restait aux races fatiguées la consolation suprême du souvenir. Quand le présent n'a plus d'espérances, l'avenir plus [p. 387] de promesses, la société des morts vaut mieux que celle des vivants. »
+
+Que ce langage est mélancolique, et, malgré les apparences de la profondeur et de la sérénité, comme il est amer et borné ! Il est assez beau d'être un homme, dirionsnous, et il n'est que trop difficile d'être de son pays et de son temps. Nous ne savons, nous ne pouvons savoir si notre époque est stérile : nos successeurs en jugeront sur nos œuvres. Le présent, notre fuyante richesse, nous ne l'userons pas à rendre une vaine justice aux idéalités du passé. Qu'ont-elles besoin de notre justice, de notre impartialité? A travers les instants nous viserons l'avenir, que nous ne voulons pas laisser sur les genoux des dieux : car les dieux, l'expérience et la mythologie nous l'enseignent d'accord, sont le plus souvent aveugles ou mauvais.
+
+Louis Ménard entendrait peut-être un tel langage, et ses plus vieux instincts se réveilleraient en lui pour nous approuver. Il se souviendrait de sa jeunesse militante, des jours d'espoir et de combat qui furent les plus doux de sa vie. et il nous saurait gré d'avoir choisi dans son œuvre oubliée, pour le réimprimer ici, ce travail d'adolescent, ce petit livre irrité, le Prologue cVune Révolution.
+
+Daxiel Halévy
+
+Restait la topographie de l'ancien Paris, 1848 ; ici nous ne pouvions pas ne pas mettre de notes ; ces notes ne constituent pas un vain étalage d'érudition archéologique ; elles forment l'appareil indispensable de la lecture même et de l'intelligence du texte ; comment se représenter ces anciennes luttes, ces anciennes guerres urbaines, ces anciens massacres, si l'on n'essaie pas de se représenter la ville, aujourd'hui transformée, qui en fut le siège et L'instrument.
+
+Une représentation de cet ordre est particulièrement difficile ; on se représenterait plus facilement de l'avenir préliguré dans le présent que du passé aboli dans ce même présent ; dans une ville moderne on se représenterait plus facilement la ville plus moderne encore, qu'on ne se représente la ville ancienne; on se représente plus facilement [p. 388] un pâté de maisons coupé par une avenue non ouverte encore que l'on ne se représente tout un quartier plein non fendu encore par le boulevard Saint-Germain, le boulevard Saint-Michel, par la rue Soufflot, par la rue Gay-Lussac, par la rue Claude-Bernard.
+
+Notre collaborateur M. Paul Dupuy, dont on connaît la sûreté de compétence pour tout ce qui tient à l'histoire de Paris, n'a donc pas seulement restitué les noms anciens, remis de beaux noms anciens sur de vilains noms modernes; il a réussi, dans les brèves notes des éditeurs qu'on lira au cours du texte, à restituer des aspects topographiques et sociaux.
+
+Prologue d'une Révolution ; février-juin. — 1848; par Louis Ménard ;
+
+Une révolution qui n'a pas pour but d'améliorer profondément le sort du peuple n'est qu'un crime remplaçant un autre crime.
+
+Maximiliex Robespierre Paris; au Bureau du Peuple; 3, rue Coq-Héron;
+
+CHAPITRE I.
+
+Introduction. — Causes générales de la révolution de Février. — Agonie de la vieille société. — Corruption dans les mœurs et dans la politique. — Session des scandales. — La bourgeoisie se détache de son gouvernement. — Les banquets réformistes. — Le ministère viole le droit de réunion. — L'opposition recule. — Attitude du peuple et des sociétés secrètes. — Conseil de guerre aux bureaux de la Réforme.
+
+Journée du 22 février. — Rassemblements populaires. — Préparatifs du pouvoir. — Hésitation des troupes et de la garde nationale. — Premières barricades.
+
+CHAPITRE II. Journée du 23. — Neutralité de la garde nationale. — Progrès de l'Insurrection. — Le peuple crie partout : Vive la Ligne ! il évite une lutte générale.
+
+[p. 389] connais-
 
 Séance de la chambre. — Ministère Molé. — Joie de la bourgeoisie. — Pétition du comité électoral démocratique. —
 Le peuple veut compléter sa victoire.
@@ -4837,7 +8403,7 @@ Manœuvres du Gouvernement contre les journaux.
 
 Louis Ménard —
 
-Développement de la presse républicaine. — Ouverture
+[p. 390] Développement de la presse républicaine. — Ouverture
 des clubs. — Initiation du Peuple à la vie démocratique.
 CHAPITRE
 Établissement de la République dans les départements. —
@@ -4880,7 +8446,7 @@ suffrage universel faussé partout.
 Troubles en province à l'occasion des élections. — Victoire;
 pacifique du peuple de Limoges. — Massacres de Rouen.
 
-CHAPITRE
+[p. 391] CHAPITRE
 
 Réunion de l'Assemblée nationale. — Acclamation unanime de la République. — Le Gouvernement provisoire
 rend ses comptes. — On lui vote des remerciments. —
@@ -4921,7 +8487,7 @@ garde nationale ne leur oppose aucun obstacle.
 
 Louis Ménard
 
-L'Hôtel-de-Ville est envahi par la garde nationale. —
+[p. 392] L'Hôtel-de-Ville est envahi par la garde nationale. —
 L'EGTR Barbès et Albert sont trainés en prison.
 Les Représentants rentrent à l'Assemblée, — Tentatives
 d'assassinat contre Courtais et Louis Blanc. — Louis
@@ -4950,7 +8516,7 @@ Résistance de Cavaignac. — Ressources du pouvoir.
 Journée du 93 juin. — Étendue de l'insurrection. — Modération du Peuple. — Premiers combats à la porte SaintDenis, au faubourg Poissonnière, et aux abords de la
 Cité.
 
-CHAPITRE
+[p. 393] CHAPITRE
 
 Journée du 24 juin. — Proclamation de l'état de siége et de
 la dictature militaire, — Suppression des journaux.
@@ -4991,7 +8557,7 @@ CHAPITRE
 
 Suites de l'insurrection. — Récompenses données aux vainqueurs. — Dénonciations, perquisitions et arrestations.
 
-8. — Prisonniers fusillés dans les maisons, les rues et les
+8. [p. 394] — Prisonniers fusillés dans les maisons, les rues et les
 casernes.
 Le fédéralisme. — Invasion des gardes nationaux de proFe. vince. — Les prisonniers des caveaux des Tuileries, —
 Massacre du Carrousel. — Translation des prisonniers
@@ -5018,7 +8584,7 @@ lundi 2 avril 1849 un long article de Louis Ménard, Prologue d'une Révolution,
 à plaire du Prologue d'une Révolution qui appartient à la
 ; Bibliothèque de l'Institut, une lettre, manuscrite, du père
 de Louis Ménard; procès appelé devant la Cour d'assises
-de la Seine à l'audience du 7 avril 1849; prévenus demannard de Franc fait opposition; conclusions de la défense;
+de la Seine à l'audience du 7 avril 1849; prévenus [p. 395] demannard de Franc fait opposition; conclusions de la défense;
 répondu par la Cour; plaidoirie Madier de Montjau; protestation de Louis Ménard; réponse du jury; arrêt;
 
 dans le même cahier;
@@ -5056,7 +8622,7 @@ les assiettes les truffes qui tendaient à crever leurs peaux
 
 dorées.
 
-Ê Les hobereaux étaient partis le matin, de bonne heure,
+Ê [p. 396] Les hobereaux étaient partis le matin, de bonne heure,
 à cheval; ils avaient bataillé dans les auberges avec les
 bouchers; il était plus de deux heures: les chapons étaient
 à point, ils mangèrent.
@@ -5093,7 +8659,7 @@ aurais une avant lui. à
 — Le Sourd m'avait prêté des terriers.. Je passe chez la
 Sicotière. Nous lächons les terriers dans sa garenne... Un
 
-coup de fusil... La Sicotière lève son chapeau... « Nom d'un
+[p. 397] coup de fusil... La Sicotière lève son chapeau... « Nom d'un
 chien, c'est une fille!.. » Le diable m'emporte si je savais
 ce qu'il voulait dire. Sa femme accouchait quand nous
 étions partis et il avait dit à son gar de: « Un coup de fusil
@@ -5130,7 +8696,7 @@ Le cahier que l'on va lire a été établi par la Fédération
 des Universités populaires de Paris et banlieue; il est le
 
 vinglième cahier de la cinquième série
-compte rendu officiel du congrès tenu à Paris les dimanche
+[p. 398] compte rendu officiel du congrès tenu à Paris les dimanche
 22 et lundi 23 mai, — Pentecôte, — 1904, par les Universités
 ï populaires de tout le pays.
 La copie a été refondue par M. Maurice Kahn, les épreuves
@@ -5157,7 +8723,7 @@ Ouverture de la séance; souhaits de bienvenue;
 appel nominal; nomination du bureau; allocution de
 ; M. Gabriel Séailles, nommé président; quelques renseignements sur l'organisation du Congrès; le déjeuner;
 
-un bureau par commission; nomination de ces bureaux;
+[p. 399] un bureau par commission; nomination de ces bureaux;
 cinq commissions; réunion de ces commissions; cinq
 À rapports généraux;
 Séance du Dimanche 22 Mai, après-midi:

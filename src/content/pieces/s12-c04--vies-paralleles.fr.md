@@ -36,7 +36,7 @@ nous perdîimes l'occasion d'être admis dans cette
 ne À PRESENT Te PAL PEN
 
 vies parallèles d'un soldat et d'un écolier
-Société, dont le but reste très beau, malgré ce qu'il y …
+[p. 12] Société, dont le but reste très beau, malgré ce qu'il y …
 a d'un peu suranné dans quelques-uns de ses rites.
 Paul avait treize ans. Ayant toujours été, à BonneEt ville, à la tête de sa classe, il espérait pouvoir entrer à
 Peu. Genève en première latine; mais il s'aperçut bientôt de CE
@@ -66,7 +66,7 @@ ete (1) A Bonneville, il était le premier de sa classe, à Genève, en
 seconde, il fut le quinzième. TE
 A (2) Les versions étaient faites sans dictionnaire. SRE
 
-Paul à sa mère
+[p. 13] Paul à sa mère
 Chère Bonti,
 
 Si tu savais comme tout est triste quand tu n'es plus là,
@@ -108,7 +108,7 @@ Maman est allée à Valence et elle n'est restée que trois;
 jours en voyage, grâce au chemin de fer que nous avons
 
 vies parallèles d'un soldat et d'un écolier CAE
-maintenant. Fernand est toujours à la banque, Alix continue ses leçons de dessin; pour moi, j'ai eu un prix de HER
+[p. 14] maintenant. Fernand est toujours à la banque, Alix continue ses leçons de dessin; pour moi, j'ai eu un prix de HER
 “littérature et un accessit d'arithmétique. La distribution A
 des prix est ici une fête nationale; la ville entière prend
 part au plaisir des écoliers. La grande salle du Bâtiment
@@ -144,7 +144,7 @@ inspection générale. C'est l'examen passé par un général de -
 É division de toutes les parties du service, instruction, admi- SE
 nistration, etc. Seulement il n'y a pas de distribution de
 
-. prix ni de vacances. Aussitôt le général parti, on n'a pas; #4
+. [p. 15] prix ni de vacances. Aussitôt le général parti, on n'a pas; #4
 même un jour de congé, on recommence de plus belle. Be.
 ._ Quoiqu'il n'y ait pas de distribution de prix, il y a
 cependant des récompenses, et les plus méritants sont pro- A #3
@@ -183,7 +183,7 @@ La une petite orgie. Il arriva enfin, pâle, défait, et à
 — peine au lit, fut pris de vomissements. Ma mère le
 
 ; vies parallèles d'un sold et d'un écolier
-DA, soigna avec sa douceur habituelle; l'expérience la.
+DA, [p. 16] soigna avec sa douceur habituelle; l'expérience la.
 vie rend indulgent. Je ne l'étais pas alors; je se! tais à
 bouillonner en moi une sourde colère, mêlée d'un profond dégoût. Les Spartiates soûlaient de force leurs
 . esclaves, pour les donner en spectacle à leurs fils et 17$
@@ -212,7 +212,7 @@ me remit mes notes. Le livret me brûlait les doigts; j'y
 lus ces simples mots: « Milliet a oublié ce que l'on se
 SE doit à soi-même. » CHUTES a
 
-Il fallait faire signer cela à ma mère, à elle qui avait
+[p. 17] Il fallait faire signer cela à ma mère, à elle qui avait
 une si bonne opinion de mon honnêteté! J'étais accablé
 de honte. Ma mère vit la sincérité de mon repentir et
 m'épargna les reproches. Un de ces regards noirs que
@@ -252,7 +252,7 @@ dans la récitation et dans la composition française.
 à « A. OLTRAMARE, régent. »
 
 vies parallèles d'un soldat et d'un écolier SOS
-à mettre en prose quelques vers français d'auteurs
+[p. 18] à mettre en prose quelques vers français d'auteurs
 célèbres, et je constatai que les difficultés de la versification classique étaient véritablement excessives, puisqu'elles ont forcé les meilleurs poètes à user d'une
 quantité regrettable de chevilles et de mots impropres.
 M. Oltramare combattait avec raison mon lyrisme
@@ -281,7 +281,7 @@ métalloïdiques. Cela m'a fait une singulière impression. Je
 (1) J'étais allé passer une partie de mes vacances à Bonneville
 chez mon ami Miche] Rey.
 
-étoyais voir cette mère empoisonnant son enfant, puis ses 1%
+[p. 19] étoyais voir cette mère empoisonnant son enfant, puis ses 1%
 remords, sa condamnation, son exécution... tout cela dans
 cette tache! M. Dumont va faire une seconde expérience “7
 . sur le reste des intestins; il doit retrouver de l'arsenie dans RES
@@ -312,7 +312,7 @@ Avocat? « Les chicanes du barreau me semblent bien
 mesquines et les accoutrements ridicules ne sont pas
 
 'HÉSRNSE vies parallèles d'un soldat et d'u écolier
-RAR de mon goût. (1) Puis cette justice humaine qui pun es
+RAR [p. 20] de mon goût. (1) Puis cette justice humaine qui pun es
 2 le crime, ne sait pas le prévenir et ne récompense
 De jamais la vertu. » “.
 Fonctionnaire? « Il faudrait savoir flatter le pouvoir
@@ -346,7 +346,7 @@ le commerce et la vérité. On m'enseignait au catéchisme et FLE
 : magasin pour m'y façonner de bonne heure au noble métier du Le
 mensonge ou art de vente. Choqué des tricheries et
 
-grand. D'abord, il faut de l'activité et de l'intelligence; » le corps et l'esprit sont toujours occupés; le négociant ES
+[p. 21] grand. D'abord, il faut de l'activité et de l'intelligence; » le corps et l'esprit sont toujours occupés; le négociant ES
 est libre, il ne dépend que de son honnêteté. Cette car
 rière exige des connaissances variées; plus le commers
 Gant sera instruit, plus il aura de chances de réussir;
@@ -379,7 +379,7 @@ Eee. goût pour la vérité, s'écrièrent d'un ton de réprobation: Cet
 - enfant ne vaudra jamais rien pour le commerce. » de. -
 
 vies parallèles d'un soldat et d'un écolier
-m'auras tracé la voie, je ferai tout ce qui dépendra de
+[p. 22] m'auras tracé la voie, je ferai tout ce qui dépendra de
 moi pour parvenir au but que tu m'auras indiqué. » ni
 Lorsqu'il se montrait si raisonnable, Fernand subissait l'influence heureuse de sa mère. Mais, on le verra
 et il est triste de le constater, la meilleure éducation
@@ -394,7 +394,7 @@ acceptait ces occupations sédentaires, si peu conformes
 sont proportionnelles aux destinées ». Un beau jour,
 sans prévenir personne, Fernand disparut. Il était parti
 pour Turin, afin de s'engager comme volontaire dans
-larmée de Garibaldi.
+[p. 25] larmée de Garibaldi.
 
 FERNAND -
 
@@ -427,7 +427,7 @@ aucur IL serait tro
 Hervé le; cts pee 1)
 
 vies parallèles d'un soldat et d'un écolier
-J'écrirai de Turin à mes parents pour leur donner mes
+[p. 26] J'écrirai de Turin à mes parents pour leur donner mes
 raisons d'avoir agi ainsi; en attendant, qu'ils soient tranquilles et me pardonnent le chagrin que je leur cause. Je
 les embrasse mille et mille fois. Que j'ai eu de peine à
 retenir mes larmes lorsque je suis parti, seul, sans un ami,
@@ -458,7 +458,7 @@ en échange Nice et la Savoie. On ferait semblant de”
 consulter les populations par un plébiscite. La Haute-
 Savoie eût voulu devenir un canton suisse, mais son
 
-… choix fut strictement limité entre l'union au Piémont et
+… [p. 27] choix fut strictement limité entre l'union au Piémont et
 .… l'annexion à la France.
 Garibaldi n'entrait pas dans ces honteux marchés de
 peuples; il n'avait qu'un but, l'unité de lItalie, délivrée
@@ -500,7 +500,7 @@ de proportions si élégantes, qu'un sculpteur l'aurait pris volontiers
 Le pour modèle; mais les gars du Mans ne sont pas tous aussi bien
 
 vies parallèles d'un soldat et d'un écolier
-soins, que d'attentions vous avez toujours eus pour moi!
+[p. 28] soins, que d'attentions vous avez toujours eus pour moi!
 LAS Comme vous m'aimiez! Moi aussi je vous aime:
 les forces de mon âme; avec quel bonheur je vous reverrai;
 É quand donc pourrai-je vous serrer sur mon cœur! Ma BARS
@@ -542,7 +542,7 @@ jour passés en voiture, je ne suis pas fatigué et suis très
 j'en suis fàché pour eux, mais c'est comme ça! 6% “4
 Je suis avec Michel (Rey) qui n'a pas encore terminé ses ne
 
-examens de droit, Il m'a appris qu'Émile (Reynaud) n'était
+[p. 29] examens de droit, Il m'a appris qu'Émile (Reynaud) n'était
 pas avec Garibaldi à Côme, mais que sa Légion allait le
 rejoindre. IL à fait des masses de conquêtes à Turin.
 Je voudrais bien rejoindre aussi Garibaldi; je ferai plus
@@ -577,7 +577,7 @@ mais le voilà désormais tout seul, sans guide et sans soutien. FAT REE
 … avec quelle rapidité naît l'esprit de corps. 4 Eat
 
 vies parallèles d'un soldat et d'un écolier
-a des pantalons bleus et des tuniques blanches. Ils ne se
+[p. 30] a des pantalons bleus et des tuniques blanches. Ils ne se
 distinguent que par la couleur des parements.
 J'aimerais bien, cher père, que pour régulariser ma
 - position et me faire bien voir de mes chefs, tu m'envoies
@@ -612,7 +612,7 @@ peut-être n'irai pas en Italie. 3 À
 Le 7" Lanciers fait partie de l'armée de Paris.
 ; (Il n'avait pas pu s'engager d'une façon définitive sans papiers.
 
-3 mon escadron est au dépôt, ce qui me fait désirer encore
+3 [p. 31] mon escadron est au dépôt, ce qui me fait désirer encore
 plus vivement mon épaulette de chef d'escadrons, c'est la
 ._ seule manière de sortir de Saint-Mihiel…
 à Adieu, ma chère Louise, du courage pour supporter cette
@@ -645,7 +645,7 @@ Le 4 juin 1859, l'armée française avait remporté à
 femmes. ;
 
 llèles d'un soldat et d'un école
-ke: complètement. Les grenadiers et les zouaves, dont:
+ke: [p. 32] complètement. Les grenadiers et les zouaves, dont:
 l'élan était irrésistible, réussirent à s'emparer du Ponte-: …
 ES Nuovo. Mais l'ennemi ayant repris l'offensive, la
 È bataille semblait perdue, et le général autrichien avait Le
@@ -676,7 +676,7 @@ front intelligent, on y voyait resplendir le calme de la vraie bra:
 LE voure, la sérénité d'une conscience droite, avec une expression de «
 ._ franchise et de bonté si puissante, qu'elle attirait irrésistiblement
 
-1150 Chère mère,;
+1150 [p. 33] Chère mère,;
 …. Le bruit court que nous partons samedi pour Milan ou
 pour rejoindre Garibaldi. Nous sommes ici, à Alexandrie,
 - pour être équipés. Je t'enverrai mon portrait quand je
@@ -715,7 +715,7 @@ Se -petit morceau de bœuf; j'ai assez de pain, mais ce n'est pas __..
 . trop bon à manger sec, surtout celui-là qui l'esi diablement.
 
 vies parallèles. d'un soldat et d'un écolier
-Dis bien à papa que si j'ai eu un instant l'intention
+[p. 34] Dis bien à papa que si j'ai eu un instant l'intention
 d'entrer dans l'armée française, c'est en la voyant si belle,
 mais je savais combien cela aurait déplu à papa, et moimême en y réfléchissant je n'ai pas voulu...
 Notre capitaine parle très bien français; il veut que sa
@@ -752,7 +752,7 @@ maintenant que je vous écris, les larmes me viennent aux
 yeux.
 ù Mais, allons, point de tristesse, nous nous reverrons
 
-tous. Quelle joie! oh, quel jour de fête pour moi quand je
+[p. 35] tous. Quelle joie! oh, quel jour de fête pour moi quand je
 pourrai vous serrer Sur MOn CŒUr...
 Ton fils affectionné,
 Chère mère,
@@ -787,7 +787,7 @@ plus de six millions de matériel de guerre, des convois.
 … une foule de choses. Nous avons rétabli le pont de bateaux, qu'ils avaient brülé. Je puis dire que j'ai ….. dans
 le Pô. C'est un grand beau fleuve, l'eau est trouble comme
 . celle de lArve et assez froide. Il fait ici une chaleur épouvies parallèles d'un soldat et d'un écolier
-vantable, aussi tout le monde ne sort-il que le soir. a voit
+[p. 36] vantable, aussi tout le monde ne sort-il que le soir. a voit
 des toilettes superbes, portées par des femmes qui méritent
 bien ce luxe. Je n'ai jamais vu de pays où il y
 25 belles femmes! C'est maintenant que je regrette de ne
@@ -818,7 +818,7 @@ entre eux, formaient autant d'obstacles à l'élan de la
 ÉrS cavalerie. Les Autrichiens occupaient les hauteurs, d'où
 faisaient pleuvoir les obus et les boulets. La chaleur
 
-était torride et la soif si ardente qu'on buvait « dans
+[p. 37] était torride et la soif si ardente qu'on buvait « dans
 des mares boueuses et parfois sanglantes. » (R. Kemp.)
 L'aspect du champ de bataille était affreux. Les am_ bulances ne suffisaient pas au nombre effrayant des
 blessés. Les obus avaient massacré médecins et infirmiers.:
@@ -847,7 +847,7 @@ cela la maraude est très sévèrement punie. Tu ne saurais:
 une longue vieillesse dans la retraite à Saint-Gall.
 
 PAR pres parallèles d'un solda te d'un écolier
-timaginer la peine que j'ai eue pour me procurer papier
+[p. 38] timaginer la peine que j'ai eue pour me procurer papier
 n'ayant pas de plume, je écris avec un bout de bois. La Se
 mauvaise nourriture a mis la dysenterie parmi nous, heu
 ce: reusement qu'elle m'a passé et maintenant je vais bien. a
@@ -885,7 +885,7 @@ KES rien dire, prend son fusil et me fait un signe. Je le comprends de
 nous sommes allés à un quart d'heure du village et là nous nous …
 LITE sommes battus à la baïonnette. Le combat ma pas duré cinq
 
-Assurément il est très beau de donner sa vie pour SE
+[p. 39] Assurément il est très beau de donner sa vie pour SE
 délivrer une grande nation de la servitude, et pour
 préparer son unité. 77600
 … Ne sera-t-il pas permis cependant d'ajouter que, dans a
@@ -922,7 +922,7 @@ Chan sensiblement l'impression générale que laisse le récit.
 Petites baies d'un arbrisseau. ON
 
 vies parallèles d'un soldat et d'un écolier
-38 hommes, la compagnie était réduite au Mont Tonale à
+38 [p. 40] hommes, la compagnie était réduite au Mont Tonale à
 quatre-vingt-dix-sept. Pour moi, vais bien, sauf que jai
 les pieds en compote, parce que j'ai de mauvais souliers et
 point de bas, ni de linges de pieds à mettre dedans.
@@ -958,7 +958,7 @@ l'avaient forcé d'abandonner. Alors, le soir, nous y sommes
 4 - retournés, sept hommes avec le lieutenant, et nous nous
 Et sommes mis à l'affût. Nous avons passé là une partie de la
 
-nuit. Enfin, maître Martin est venu et nous l'avons tué. Tu
+[p. 41] nuit. Enfin, maître Martin est venu et nous l'avons tué. Tu
 ne saurais croire quel régal nous avons fait avec. Toute la
 compagnie s'en est léché les doigts; cependant je ne trouve
 pas fameux...
@@ -992,7 +992,7 @@ longues fatigues et mille dangers, nous était revenu,
 mais dans quel état! La jaunisse d'abord, puis la fièvre à
 
 vies parallèles d'un soldat et d'un écolier
-typhoïde, furent la récompense de sa courageuse esca- …
+[p. 42] typhoïde, furent la récompense de sa courageuse esca- …
 pade. J'occupais la même chambre que lui et je fus
 En? témoin des soins assidus qu'une mère seule sait donner
 à un fils chéri. C'est bien grâce à elle qu'il fut sauvé.
@@ -1022,7 +1022,7 @@ monarchistes et donna sa démission. Retiré à Caprera, il y mourut
 
 1860-1861
 
-Fernand Chasseur d'Afrique. — Paul étudiant. — La Société
+[p. 45] Fernand Chasseur d'Afrique. — Paul étudiant. — La Société
 
 de Belles-Lettres. — Etudes de peinture. — Un Moine,
 
@@ -1045,7 +1045,7 @@ ai demandé à qui j'avais l'honneur de parler. Il a fallu qu'il
 {1) Notaire à Valence, ami d'enfance de M. Milliet.
 
 vies parallèles d'un soldat et d'un écolier se
-déclinàt le nom de Fernand pour me mettre sur la voies
+[p. 46] déclinàt le nom de Fernand pour me mettre sur la voies
 alors la connaissance a été bientôt refaite. Chez madame:
 ; Marquet, (1) ça s'est mieux passé; on a dit: « Mais je crois à
 que c'est Fernand! » Une dame qui était en visite, madame
@@ -1076,7 +1076,7 @@ où j'ai payé ma place de secondes, et là, le capitaine m'a
 6 heures; si bien que je suis sorti, accompagné de plus de la
 Autre amie d'enfance.
 
-moitié des passagers, pour aller manger et coucher en ville,
+[p. 47] moitié des passagers, pour aller manger et coucher en ville,
 et le lendemain matin, à six heures, je suis arrivé comme
 les roues du bateau se mettaient en mouvement. Me voilà
 donc cloué ici pour jusqu'à vendredi prochain. Je suis avec
@@ -1116,7 +1116,7 @@ rient de tous les côtés à gorge déployée, et je ne sais pas ce
 moi, car ils veulent absolument me quitter.
 
 : vies parallèles d'un soldat et d'un écolier
-É J'oubliais de te dire que les dimanches nous allons à la Se
+É [p. 48] J'oubliais de te dire que les dimanches nous allons à la Se
 à messe et que nous chantons des cantiques.;,
 Vendredi.
 Grande nouvelle, je pars aujourd'hui.
@@ -1150,7 +1150,7 @@ sa bienvenue aux camarades de la chambrée, mais je pense
 qu'il sera bon de lui régler son budget. Je lui donnerai sa
 5 semaine tous les dimanches, 2 fr. 50 ou 3 francs seront bien;
 
-suffisants pendant qu'il sera simple chasseur; quand il sera
+[p. 49] suffisants pendant qu'il sera simple chasseur; quand il sera
 plus avancé en grade, vous l'augmenterez un peu. Ce
 
 Il est placé au premier peloton du 5” escadron, camarade:
@@ -1201,7 +1201,7 @@ la cuisine et connaissant son métier à fond... J'oubliais le
 brigadier Lobret, grand gaillard de près de sept pieds de
 
 _pies parallèles d'un sol dat et d'un écolier
-haut, ayant recu de l'instruction, parlant très bien anglais,
+[p. 50] haut, ayant recu de l'instruction, parlant très bien anglais,
 ex-sous-off. de carabiniers; c'est l'individu le plus drèle
 3% le plus jovial du monde, ayant toujours le mot pour rire et
 de En attendant le départ, nous sommes campés à Bône;
@@ -1234,7 +1234,7 @@ d'autre part, n'est-il pas regrettable de constater à quel
 point la culture intellectuelle des soldats est négligée.
 ES. L'existence matérielle étant assurée, l'homme n'a plus
 
-6 le souci de l'avenir; l'obéissance passive oblitère en
+6 [p. 51] le souci de l'avenir; l'obéissance passive oblitère en
 … Jui le sentiment de la responsabilité; il ne lui reste
 … qu'une idée fixe: l'avancement. Son but, son idéal,
 …. son rêve, c'est la guerre. La guerre devient pour lui un
@@ -1280,7 +1280,7 @@ Sorbonne; Ed. Sarasin; W. Favre; Louis Ferrière; Gouy qui;
 fut architecte; L. Deppe qui fit d'excellentes traductions d'ouvrages
 
 oies parallèles d'in soldat et d'un école
-de cette bonne amitié qui dure toute la vie,
+[p. 52] de cette bonne amitié qui dure toute la vie,
 ; qu'elle est fondée sur une estime réciproque. Jules
 Nicole, auquel la philologie grecque doit de si belles …
 trouvailles, entra en même temps que moi dans la à
@@ -1312,7 +1312,7 @@ allemands: le spirituel E. Richard qui devint un avocat très en
 3 la Société de Belles-Lettres, Roehrich, Balayoine et Doret qui sont
 d'éloquents pasteurs. -
 
-lourd), et même un Censeur, dont la frimousse imberbe
+[p. 53] lourd), et même un Censeur, dont la frimousse imberbe
 
 répondait mal à ses graves fonctions. Il les remplissait
 
@@ -1370,7 +1370,7 @@ Desdémone? Un travesti eût été ridicule; le rôle fut sans façon A
 
 audaces.
 
-vies parallèles d'un soldat ‘et d'un écoier.
+[p. 54] vies parallèles d'un soldat ‘et d'un écoier.
 : Ses donne ma démission! » On le suppliait de garde
 charge, ce dont il avait grande envie, et il finissait par
 ne céder à nos instances. Cette petite comédie se renouvelait si souvent qu'elle nous amusait beaucoup.
@@ -1400,7 +1400,7 @@ etc. De longs et éloquents discours étaient prononcés: à
 20 franchise dont un savoureux breuvage peut seul favoriser l'éclosion. Puis se tournant vers ses adversaires
 48 personnels, nos honnêtes étudiants en théologie, le si
 
-virulent et anticlérical avocat les attaquait avec une
+[p. 55] virulent et anticlérical avocat les attaquait avec une
 _énérgie superbe mais malheureusement très injuste:
 - « Hypocrisie! hypocrisie!! hypocrisie!!! » s'écriaitil;et
 c'est sous les plus noires couleurs, — car, hélas! la
@@ -1432,7 +1432,7 @@ vous a touché, vous lui montrez que vous
 l'avez compris.
 
 vies parallèles d'un soldat et d'un écolier
-Hélas, ces belles paroles furent impuissantes à déraciner d'anciennes et déplorables traditions.
+[p. 56] Hélas, ces belles paroles furent impuissantes à déraciner d'anciennes et déplorables traditions.
 Déjà à cette époque, je constatais en moi les germes
 
 de deux tendances dont le développement a suivi celui
@@ -1465,7 +1465,7 @@ utilisée dans un régime social rationnel. En attendant, elle exerce
 ses ravages dans la société acluelle.
 (Voir Théorie de l'Unité Universelle, 1, page 145).
 
-Mes parents rêvaient de me faire entrer à l'École
+[p. 57] Mes parents rêvaient de me faire entrer à l'École
 
 Centrale, mais ma passion pour la peinture commençait
 2: à l'emporter sur mon goût pour les mathématiques. Je
@@ -1512,7 +1512,7 @@ Un moine solitaire était venu s'asseoir, SES
 Loin du bruit, et pensif, son regard dans l'espace
 
 vies parallèles d'un soldat et d'un écolier
-Se perdait. Les regrets amers et les douleurs
+[p. 58] Se perdait. Les regrets amers et les douleurs
 Se lisaient sur son front tout chargé de pensées. …
 Lui, contemplant du jour les dernières lueurs,
 En silence il rêvait... Ses mains étaient posées,
@@ -1550,7 +1550,7 @@ De ses pinceaux émus il les a retracées,:
 Moins pour nous que pour l'avenir.
 (Genève, août 1860).
 
-Le M. Morizot m'avait inspiré le goût des mathéma- » tiques. La géométrie et l'algèbre me plaisaient à peu
+Le M. [p. 59] Morizot m'avait inspiré le goût des mathéma- » tiques. La géométrie et l'algèbre me plaisaient à peu
 près autant que le jeu des échecs et j'ai regretté plus
 « d'une fois d'avoir abandonné trop tôt ces belles études.
 - J'aimais aussi beaucoup musique, « cet exercic@æ » inconscient d'arithmétique » comme dit Leibniz. Mon
@@ -1619,7 +1619,7 @@ pra: (2) Le vers dont mon ami se moque avait êté écrit sur mOn:
 es album par M. Fleury.
 TRES - SA En
 
-É Eu) Coup de sonnette. — Qui est-ce qui est venu? — Madame
+É Eu) [p. 61] Coup de sonnette. — Qui est-ce qui est venu? — Madame
 Une Telle. — Mon Albert, va la saluer pendant que ton
 frère boire.— Et comme l'élève Nicole n'a que deux élèves,
 ne sa classe se trouve fort amoindrie par ces évolutions.
@@ -1657,7 +1657,7 @@ jamais servi depuis. Trente ans plus tard, j'ai raconté cette avenke: ture à M
 a Ê ment de l'Instruction Pubiique. Il ne s'en souvenait plus, le malheureux! » _!.
 
 vies parallèles d'un sol et d'un écolier
-|. demandai de copier sur mon album ses Romains en A
+|. [p. 62] demandai de copier sur mon album ses Romains en A
 Pourquoi les cris de l'ours au fond de son repaire
 l'OS Troublent-ils des forêts la triste majesté? à
 Es Pourquoi l'oiseau de proie, abandonnant son aire A
@@ -1687,7 +1687,7 @@ Pourvu que, près de là, ces conquérants fameux,
 DENT Défilant un par un, courbent leur infamie CELA
 ; Sous le sapin d'un joug à bœufs.
 
-‘Un vieux pâtre tient l'aigle et flétrie et sanglante,
+[p. 63] ‘Un vieux pâtre tient l'aigle et flétrie et sanglante,
 L'enfonce impatient dans le flanc des vaincus,
 Pour hâter sous le joug la démarche trop lente
 Des enfants de Brutus.
@@ -1717,7 +1717,7 @@ Ce serait égaler les buveurs d'ambroisie.
 … Musée de Lausanne.
 
 À vies parallèles d'un soldat et d'un écolier
-Re. Seize ans! C'est l'âge heureux où, sorti de l'enfance,
+[p. 64] Re. Seize ans! C'est l'âge heureux où, sorti de l'enfance,
 Le jeune homme, soudain, d'un pas hardi s'élance
 Vers le vaste horizon qui rayonne à ses yeux.
 Il contemple à la fois et la terre et les cieux,;
@@ -1748,7 +1748,7 @@ Comme les paysans de Virgile, l'étudiant ne connaît
 Comme ils me plaisantaient, bien doucement pourtant,
 2 sur ma mélancolie, je rêvais d'un ami idéal, sentimental.
 
-. comme moi. À l'âge où l'enfant devient homme, il passe
+. [p. 65] comme moi. À l'âge où l'enfant devient homme, il passe
 souvent par une crise douloureuse, et sa sensibilité
 maladive s'exhale en plaintes sans raison. Une précoce
 misanthropie — il faudrait peut-être dire une maladie
@@ -1783,7 +1783,7 @@ Je voudrais épancher mon âme dans une âme.
 — Pour le Bien, tous les deux, nous aurons même flamme.
 
 vies parallèles d'un soldat et d'un écolier
-“HER Souvent, quand je suis seul, je rêve à toi, le soir,
+“HER [p. 66] Souvent, quand je suis seul, je rêve à toi, le soir,
 ; Et sur mon front je sens voltiger mes pensées... Es tas
 A Sur leurs ailes d'azur s'élancent pour te voir.
 À ï L'une te dit tout bas: C'est à toi que je songe; es
@@ -1813,7 +1813,7 @@ d'auteur. C'est ce qu'avaient imaginé dans le temps, au
 profit de la littérature française, deux étudiants de ma
 Me (x) Reoue des Études grecques, tome 18, numéro 80, 3%
 
-É. con aissance (qu'on me pardonne ce souvenir de jeunesse):
+É. [p. 67] con aissance (qu'on me pardonne ce souvenir de jeunesse):
 peu contents de l'accueil fait par la Société dont ils étaient
 membres aux travaux qui portaient leur signature, ils
 - eurent l'idée de lui offrir une tragédie de Coriolan, due âla
@@ -1848,7 +1848,7 @@ conseils, dont nous l'aurions volontiers dispensé. Malgré a
 - son réel talent de régisseur, il professait une méthode Sa
 
 ; vies parallèles d'un soldat et d'un écolier.
-détestable, qui consiste à « faire valoir » le moindre
+[p. 68] détestable, qui consiste à « faire valoir » le moindre
 mot, ce qui est la négation même de tout naturel. Il
 avait un travers très fréquent aux hommes de sa génération, celui d'émailler sa conversation de citations
 savantes; nos petites moqueuses en avaient fait de
@@ -1876,7 +1876,7 @@ et des phrases à panaches.
 Mes parents étaient abonnés au Rappel, journal où
 Vacquerie publiait chaque jour des articles tout étincesd
 
-_lants du choc des antithèses. Nous lisions aussi son
+_lants [p. 69] du choc des antithèses. Nous lisions aussi son
 curieux volume intitulé: Profils et Grimaces, dans
 lequel il expose avec une verve insolente sa haine du
 style classique; Racine y est traité de la belle façon, il
@@ -1910,7 +1910,7 @@ sans les imiter, ceux qui se chaussent de tragédies éculées…
 eroient exprimer une idée quand ils ont trouvé
 
 vies parallèles d'un soldat et d'un écolier
-NE une image, et ils ne choisissent pas leurs images avec assez
+NE [p. 70] une image, et ils ne choisissent pas leurs images avec assez
 : de goût, car elles sont tantôt pompeuses et tantôt triviales,
 ce qui fait un contraste choquant, et ce qui répugneessens tiellement à la grave simplicité du style historique. »
 Nous supposons une commission d'ânes chargés de juger
@@ -1941,7 +1941,7 @@ Faquins, de vanité gorgés; nRÈEES
 Au diable les repus, crétins dormant leurs sommes
 MSN Sur l'oreiller des préjugés! À
 
-Foin des tristes rhéteurs gourmés, des doctrinaires,
+[p. 71] Foin des tristes rhéteurs gourmés, des doctrinaires,
 Des chastes épiciers et des parfaits notaires,
 De tous les hommes positifs!
 Loin, ces sages rimeurs dont la muse discrète,
@@ -1978,7 +1978,7 @@ Courtisez hardiment les blondes fantaisies,
 É Enivrez-les de votre encens!
 
 vies parallèles d'un soldat et d'un écolier
-SES A vous l'air et l'espace et les élans lyriques!
+SES [p. 72] A vous l'air et l'espace et les élans lyriques!
 à Nul joug à vos fronts indomptés! TRES
 ; Vous, classiques bâtés, suez des vers tragiques,
 Le Cloitrés dans les trois unités!
@@ -2008,7 +2008,7 @@ she Tomber tristement sans s'épanouir. à
 
 se RTS
 
-Plus tard, j'ai vu, parmi mes camarades d'études, de
+[p. 73] Plus tard, j'ai vu, parmi mes camarades d'études, de
 jeunes artistes et de jeunes poètes, dont les brillants
 débuts étaient pleins de promesses, mourir ou du moins
 s'étioler et languir dans une impuissante médiocrité, à
@@ -2047,7 +2047,7 @@ Tu succombes. Déjà j'entends un bruit moqueur,
 ET Le rire sans pitié des lescives Sirènes. a
 
 : vies parallèles d'un soldat ‘ét Annee Fes
-Où trouver la vérité? Faut-il se rallier à la thèse épieu
+[p. 74] Où trouver la vérité? Faut-il se rallier à la thèse épieu
 
 : rienne, ou à celle des ascètes? Evidemment la sagesse est
 dans la voie moyenne, mais qui nous dira la juste mesure
@@ -2099,7 +2099,7 @@ Devenu vieux, j'assiste souvent à la Sorbonne à
 
 quelques-unes de ces brillantes conférences d'agréga- à
 
-lion où, sous la direction de maîtres éminents, de très
+[p. 75] lion où, sous la direction de maîtres éminents, de très
 bass À
 
 jeunes philosophes, déjà étonnamment érudits, agitent ce”
@@ -2126,7 +2126,7 @@ apporter dans votre existence, sauf la faculté de venir en MMS.
 France vaquer à vos affaires. Je pense que vos intérêts de DU
 
 vies parallèles d'un soldat et d'un écolier
-toute sorte vous retiendront encore quelque temps en
+[p. 76] toute sorte vous retiendront encore quelque temps en
 Suisse, où vous êtes si bien installés.:
 Quels sont vos projets? Où vous trouverai-je, si je puis
 m'absenter d'ici une quinzaine. Je voudrais profiter dela …
@@ -2152,7 +2152,7 @@ pardonné. Il fallut donc me remettre au travail, à.
 Genève d'abord, puis à Versailles, où mon ancien professeur, M. Fleury, avait fondé une institution.;
 (1) Ludovici Magni morientis pareum puerum, regni heredem et
 
-Adrien de Tucé et son neveu. — Baalbeck, Jérusalem,: Au
+[p. 79] Adrien de Tucé et son neveu. — Baalbeck, Jérusalem,: Au
 À Le gouvernement ture avait nommé un Xaïmakan où
 - lieutenant druse (1) pour les districts du sud de la
 - Syrie où les Druses et les chrétiens Maronites étaient à
@@ -2178,7 +2178,7 @@ vies parallèles d'un soldat et d'un écolier
 
 tite :
 
-musulmans excitaient leur envie. D'autre part, les
+[p. 80] musulmans excitaient leur envie. D'autre part, les
 Druses se sentaient favorisés par le gouvernement. (1)
 Ce fut au mois d'août 1859, que commencèrent les
 assassinats isolés et les incendies. Les Maronites
@@ -2215,7 +2215,7 @@ blonde, le geste noble, la voix grave et gutturale, les manières
 polies sans bassesse, le costume splendide et les armes éclatantes.
 (Lamartine, Voyage en Orient). »
 
-Kader, qui, aidé de ses Algériens, recueillit dans son
+[p. 81] Kader, qui, aidé de ses Algériens, recueillit dans son
 palais et nourrit ceux qu'il put dérober à la fureur des
 assassins. Les consulats européens et tous les établissements religieux furent livrés aux flammes. »
 
@@ -2248,7 +2248,7 @@ suivante :
 Louis-Adrien de Tucé est né à Montoire (Loir-et-Cher), le 8 mai
 
 vies parallèles d'un soldat et d'un écolie: Me,
-à l'hôpital, et moi pour aller au camp, où nous avons reçu
+[p. 82] à l'hôpital, et moi pour aller au camp, où nous avons reçu
 l'ordre de monter à cheval pendant la nuit, et nous courons
 encore. Fernand n'est pas resté à l'ambulance le temps
 are nécessaire pour se rétablir; il prétend qu'il s'y ennuyait et
@@ -2285,7 +2285,7 @@ capitaine. En 1859, il passa, avec le grade de chef d'escadron, au
 y la Légion d'honneur fut la récompense de la distinction avec
 laquelle il avait concouru à cette mission. è CES
 
-Druses, n'a pas dû leur faire beaucoup de mal. Ils les ont
+[p. 83] Druses, n'a pas dû leur faire beaucoup de mal. Ils les ont
 laissé passer tranquillement de l'autre côté de Damas, dans;
 … le pays de Haurann, de sorte que nous n'en avons pas
 un seul et que nous n'avons pas eu la moindre action de
@@ -2323,7 +2323,7 @@ Pics, des nattes et des couvertures; les approvisionne- Le
 
 vies parallèles d'un soldat et d'un écolier
 
-è ments se font bien; les habitants apportent des poules, des
+è [p. 84] ments se font bien; les habitants apportent des poules, des
 veaux, des fruits en quantité: les raisins sont les plus.
 beaux et les meilleurs qui soient au monde; ceux de Fontainebleau n'en approchent pas de bien loin; nous avons dés +4
 grenades, des oranges et des citrons; le pays fournit aussi
@@ -2360,7 +2360,7 @@ leur donne, ainsi qu'à leurs enfants, vingt-huit centimes par
 jour. Nous vivons très bien ici; l'administration nous
 fournit de bonne viande; nous ne recevons ni pain ni
 
-biscuit. Les oranges, les limons, les citrons sont pour rien;
+[p. 85] biscuit. Les oranges, les limons, les citrons sont pour rien;
 le lait est très bon marché. J'ai mangé de la pâtisserie
 turque, elle est excellente, mais beaucoup trop sucrée,
 parce qu'ils y mettent du miel et du sucre. Chaque fois que
@@ -2395,7 +2395,7 @@ Se zephiri et amachboubé). Elles adorent les Français, et il y
 2 en a beaucoup qui seraient très disposées à venir en France.
 
 vies parallèles d'un soldat et d'un écolier
-. Moi, je vais pour apprendre l'arabe seulement; ma
+. [p. 86] Moi, je vais pour apprendre l'arabe seulement; ma
 maîtresse de langue s'appelle Basseïa, c'est une belle brune, …
 avec des yeux superbes et des cheveux traînant jusqu'à Te
 : terre. Je ne lui reproche que deux choses, c'est de marcher Si
@@ -2430,7 +2430,7 @@ il ne nous reste que des ruines, mais, avec celles de a
 Palmyre, ce sont les plus imposantes du monde: des
 temples de dimensions colossales; celui de Jupiter,
 
-construit par Septime Sévère, celui du Soleil, par
+[p. 87] construit par Septime Sévère, celui du Soleil, par
 
 Hadrien et Antonin. Cette merveilleuse floraison de à
 
@@ -2482,7 +2482,7 @@ guirlandes soutenues, d'espace en espace, par des têtes
 Le: Voyage en Syrie, de Volney (1787).
 
 vies parallèles d'un soldat et d'un écolier
-drements en losanges, des bas-reliefs représentent Le
+[p. 88] drements en losanges, des bas-reliefs représentent Le
 « Jupiter assis sur son aigle, Léda caressée par le à
 cygne, Diane portant l'arc et le croissant, et divers
 bustes qui paraissent être des figures d'empereurs et À
@@ -2544,7 +2544,7 @@ dHéliopolis, dont les seules ruines opposent à la majesté mena-
 richesses. » (Histoire Romaine,
 
 vies parallèles d'un soldat et d'un écolier FRE
-culière, une veste et un grand pantalon à la mamelouck;
+[p. 90] culière, une veste et un grand pantalon à la mamelouck;
 par-dessus la veste, ils ont un petit surtout dont les ECS
 manches pendent par derrière, en espèce de drap blanc,
 couvert de broderies; puis une ceinture garnie de toutes
@@ -2584,7 +2584,7 @@ et de souffrance dégrade ces formes si pures; un teint cuivré:
 telles que je viens de les peindre, il faut les contempler d'un peu =.
 se. loin, se contenter de l'ensemble, et ne pas entrer dans les détails. »
 
-suis allé dîner chez M. Duchesne; tous les enfants se sont
+[p. 91] suis allé dîner chez M. Duchesne; tous les enfants se sont
 mis à jouer avec moi, l'un traînait mon sabre, l'autre se
 mettait mon taconnet sur la tête, tous étaient contents:
 ._ d'avoir un soldat avec eux. Tu ne saurais croire le plaisir:
@@ -2618,7 +2618,7 @@ ni camp. Avec cela peu de vivres, nous avons été sur le point Ne
 … de manquer despain et de biscuit. Enfin tous ceux qui ont » été en Crimée disent qu'ils n'ont pas tant souffert qu'ici.
 
 vies parallèles d'un soldat et d'un écolier
-- Moi je m'en suis assez bien tiré: je suis allé m'installer =.
+[p. 92] - Moi je m'en suis assez bien tiré: je suis allé m'installer =.
 dans la tente de mon oncle avec ses ordonnances, et comme
 lon peut y faire du feu, j'ai eu un peu moins froid. Mon LE.
 oncle doit être de retour de son voyage à Jérusalem, mais
@@ -2659,7 +2659,7 @@ Encore adieu, chère mère, j'espère pouvoir bientôt:
 
 CURE EN SYRIE
 
-t'annoncer que je suis brigadier. Toutes les nominations se
+[p. 93] t'annoncer que je suis brigadier. Toutes les nominations se
 font au mois de mai, à la naissance du petit prince. Tu
 dois savoir que mon oncle est décoré depuis le premier
 
@@ -2697,7 +2697,7 @@ est peu animée (elle n'a que 28.000 habitants). Les chrétiens
 habitent autour du Saint-Sépulcre, les musulmans autour
 
 - vies parallèles d'un soldat et d'un écolier
-. de la Mosquée d'Omar. (1) Mais si vous voulez la deseription de ces lieux, des nommés Chateaubriand et Lamartine
+. [p. 94] de la Mosquée d'Omar. (1) Mais si vous voulez la deseription de ces lieux, des nommés Chateaubriand et Lamartine
 l'ont faite bien mieux que je ne saurais la faire.
 Nous avons ensuite fait le voyage au couvent grec de
 Saint-Saba, à la Mer Morte, au Jourdain, Jéricho, Béthanie, a
@@ -2739,7 +2739,7 @@ furent à peine séchées, qu'elles se couvrirent de sel; nos vête-
 : imprégnés de ce minéral. » PR:
 
 de een dau
-É pendant huit jours, qu'il se présentät an bateau. Enfin, le
+É [p. 95] pendant huit jours, qu'il se présentät an bateau. Enfin, le
 Lloyd Autrichien est arrivé, qui nous a ramenés à Beyrouth.
 Pendant ce voyage, il est tombé tellement de neige dans
 le Liban, que les communications avec Kabélias sont inter-
@@ -2775,7 +2775,7 @@ peu de renseignements.:
 
 vies parallèles d'un soldat et d'un écolier
 
-oncle. Nous avons été en plein pays Druse. Chaque fois que À
+[p. 96] oncle. Nous avons été en plein pays Druse. Chaque fois que À
 nous étions campés, nous avions des vedettes, et les gardes
 d'écurie faisaient faction avec le fusil chargé. Nous n'avons
 pas été inquiétés, bien que nous fussions peu nombreux.
@@ -2819,7 +2819,7 @@ Je suis revenu à Kabélias sitôt que les neiges ont
 un peu fondu dans le Liban et ont rendu les sentiers ce
 qu'on appelle praticables dans ce pays-ci, ce qui ne veut
 
-pas dire qu'on y passe facilement, je vous prie de le croire.
+[p. 97] pas dire qu'on y passe facilement, je vous prie de le croire.
 Le colonel est venu avec une partie des spahis pour nous
 conduire en expédition, et nous rentrons depuis deux jours.
 Nous avons reçu ton portrait qui nous a fait infiniment de
@@ -2854,7 +2854,7 @@ les Druses révoltés venir rançonner les villages de la
 y vallée:
 à Le pacha nous a reçus avec le cérémonial habituel en
 
-Orient. Il était entouré des ofliciers supérieurs de son com-.
+[p. 98] Orient. Il était entouré des ofliciers supérieurs de son com-.
 Les mandement; ils ont tous l'air de vraies brutes.
 De là nous sommes allés à Hasbeya en deux jours. La
 ville a encore plus souffert que Racheya; le sérail où les —
@@ -2893,7 +2893,7 @@ soie rouge, remplies de yatagans, coiffés d'un immense turban
 détoffes de diverses couleurs, avec un large pan de soie pourpre
 retombant sur l'épaule; vous croiriez voir un peuple de rois » UN
 
-Je m'occupe de faire passer Fernand brigadier, mais il à
+[p. 99] Je m'occupe de faire passer Fernand brigadier, mais il à
 +1 a pas de place dans l'escadron et d'anciens sous
 officiers, ayant rendu leurs galons, sont beaucoup plus
 méritants que lui. Fernand met dans sa lettre une fleur

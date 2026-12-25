@@ -5,7 +5,7 @@ lang: fr
 title: Dostoïevski
 author: andre-suares
 isAvertissement: false
-wordCount: 20870
+wordCount: 21919
 sourceProvenance: "Wikisource (Dostoïevski_(Suarès), status=validated); pulled 2026-06-20"
 ---
 
@@ -83,7 +83,7 @@ Il ne nie pas qu’il n’ait eu un amour-propre sans limites. Son caractère ma
 
 Il n’a jamais été de loisir. Les peines moindres ne le quittent que pour faire place aux plus grandes douleurs. La maladie le hante sans relâche ; elle est toujours sur ses talons. Quand lui-même n’est pas malade, la maladie est encore dans la maison : elle lui tient sa mère, ou son frère, et plus tard sa femme. Avec les ans, ses soucis n’ont pas cessé de croître.
 
-Dostoïevski est malheureux dans toutes ses affections. Je m’étonne de lui trouver moins d’orgueil que d’amour-propre. Tout l’orgueil est pour sa nation. Quant à l’amour-propre, il n’est point en lui de vanité, ni le signe qu’il se préfère à autrui ; mais, comme il ne connaît point le contentement de soi, il craint le jugement des autres : il redoute en eux la fausse note ; il pressent l’erreur à son endroit ; il devance l’injustice qui l’afflige. Sa défiance est toujours dans l’ordre du sentiment : enfin, il veut qu’on l’aime ! Le risque de n’être point aimé l’irrite ou l’indigne. C’est le seul homme qui ne soit pas plus petit, à mesure qu’on le voit plus susceptible.
+Dostoïevski est malheureux dans toutes ses affections. Je m’étonne de lui trouver moins d’orgueil que d’amour-propre. Tout l’orgueil est pour sa nation. Quant à l’amour-propre, il n’est point en lui de vanité, ni le signe qu’il se préfère à autrui ; mais, comme il ne connaît point le contentement de soi, il craint le jugement des autres : il redoute en eux la fausse note ; il pressent l’erreur à son endroit ; il devance l’injustice qui l’afflige. Sa défiance est toujours dans l’ordre du sentiment : enfin, il veut qu’on l’aime ! Le risque de [p. 20] n’être point aimé l’irrite ou l’indigne. C’est le seul homme qui ne soit pas plus petit, à mesure qu’on le voit plus susceptible.
 
 Rien ne lui sied moins que les usages de la haute société. Ce n’est pas qu’il soit d’allures ni de mœurs populaires. La vulgarité lui est encore plus étrangère que la distinction naturelle à l’homme du monde. Il n’est bien vêtu et bien élevé que selon sa propre règle. L’effacement est la politesse, en société. Une âme originale, plus qu’au génie, fait crier au scandale. Si les gens du monde sont une monnaie d’or, pour qu’elle ait cours, il faut que la pièce ne soit plus neuve, que la frappe ait cessé d’être nette, que l’effigie ne se laisse pas reconnaître. D’or ou de plomb, un Dostoïevski ne souffre pas d’être effacé. Il peut avoir l’élégance de sa simplicité, dans la mise la plus simple ; mais il ne sait pas porter l’habit ; il n’est pas à l’aise dans les vêtements que la coutume impose, ou la mode : il y est déguisé. Il y a des hommes qui transparaissent, quoi qu’ils fassent, à travers tous les usages du monde : ils offrent le scandale de la nudité. Les usages ne sont faits que pour donner une enveloppe commune à l’animal commun. Tel héros de salon n’est lui-même que dans l’habit de tout le monde. Mais Dostoïevski ne peut vêtir l’habit de tout le monde sans paraître porter une défroque, et s’être glissé dans le vêtement d’autrui.
 
@@ -91,7 +91,7 @@ Rien ne lui sied moins que les usages de la haute société. Ce n’est pas qu�
 
 Plus il tâche à vivre en société, et moins il est sociable.
 
-Plus il aspire à l’amour, moins il se croit digne d’être aimé. Il ne peut se faire à l’idée d’être tout pour les autres ; et moins d’être tout pour eux, il ne veut pourtant rien être. Voilà le tourment des cœurs passionnés.
+Plus il aspire à l’amour, moins il se croit digne d’être aimé. Il ne peut se faire à l’idée d’être tout pour les [p. 21] autres ; et moins d’être tout pour eux, il ne veut pourtant rien être. Voilà le tourment des cœurs passionnés.
 
 Un besoin d’amour toujours déçu. Il pressent, il sait trop qu’il pèse cruellement à ceux qu’il aime.
 
@@ -99,7 +99,7 @@ Tout jeune homme encore, il ne dort pas, « à cause des pensées qui le tortur
 
 Avant le temps de sa grande révolution morale, le dégoût de ce qui l’entoure, la gêne, les transes nerveuses, les soucis le rendent presque fou. L’idée du suicide le hante. Il tourne à l’hypocondrie. Il est rongé d’insomnies. Plusieurs ont alors pensé qu’il dût perdre la raison. Il est avide de plaisir, mais le plaisir l’écorche vif ; la volupté le détraque, la jouissance l’atterre. S’il se prive, il souffre ; et il souffre encore plus quand il sort de privation. La ville ne lui vaut rien, et il est condamné à y vivre. « Pétersbourg est un enfer pour moi. »
 
-La gêne et même la misère l’ont tourmenté sans répit. Le malheur l’accable, à tous les âges. Entre les deux extrémités de la douleur matérielle et de la douleur morale, il se débat dans une lutte perpétuelle.
+La gêne et même la misère l’ont tourmenté sans [p. 22] répit. Le malheur l’accable, à tous les âges. Entre les deux extrémités de la douleur matérielle et de la douleur morale, il se débat dans une lutte perpétuelle.
 
 Au début comme à la fin, il gémit : « Que m’importe la gloire, quand je travaille pour mon pain ? »
 
@@ -110,11 +110,11 @@ On dit parfois que la misère est bonne aux grandes âmes. Il paraît qu’elle 
 La correspondance de Dostoïevski est un monument à la misère du génie, un long cri de désespoir. Lettres lamentables, en vérité : car on y entend l’éternelle lamentation d’un éternel mendiant. À vingt ans ou à quarante, et à cinquante comme à trente, c’est le même gémissement. Il pleure famine. Il appelle au secours. Il n’a plus de vêtements, il ne sait où trouver de quoi payer son terme. « Il s’agit de payer toutes mes dettes
 
 a DURE.
-avec mon prochain roman. Si l’affaire ne réussit pas, il est possible que je me pende. » Un quart de siècle ensuite, ayant femme et enfant, il crie : « Il m’a fallu engager mes pantalons pour me procurer deux thalers. Elle, ma femme, qui nourrit son enfant, elle va engager *elle-même* sa dernière jupe d’hiver, en laine ! Et pourtant, voilà deux jours qu’il neige ici. »
+avec [p. 23] mon prochain roman. Si l’affaire ne réussit pas, il est possible que je me pende. » Un quart de siècle ensuite, ayant femme et enfant, il crie : « Il m’a fallu engager mes pantalons pour me procurer deux thalers. Elle, ma femme, qui nourrit son enfant, elle va engager *elle-même* sa dernière jupe d’hiver, en laine ! Et pourtant, voilà deux jours qu’il neige ici. »
 
 La dette a été son Tartare : il n’en est jamais sorti. Après *Crime et Châtiment*, déjà célèbre, il a dû fuir la Russie pour se soustraire à la prison. Il a erré six ans à l’étranger, sous le fouet de la dette. Exil, pour un homme comme Dostoïevski, peut-être plus dur que son temps de bagne en Sibérie.
 
-Ce sont les dettes qui lui arrachent les aveux pitoyables dont ses lettres sont pleines. Elles le pressent ; elles l’épouvantent ; il ne fait pas un mouvement qu’il n’en sente la gêne aux entournures, pas un geste qui ne les envenime. La dette est toujours là, pour l’empêcher de satisfaire aux plus humbles besoins qui le tiraillent. Dans sa correspondance, il n’est question que de roubles, de prêts, d’avances, de gages. « Je rendrai tant ; j’aurai tant ; il me faut tant. » Voilà le nœud de ses convulsions. « Je vous supplie ! Pour l’amour du ciel ! Au nom du Christ ! Pour l’amour de Dieu ! » Il y a des lettres où ce cri du mendiant revient jusqu’à neuf fois. À tout instant, il se prosterne, atterré par la peine : « Je suis au désespoir. Je suis perdu. » On tremble de sa propre impatience ; on a les nerfs tendus d’attendre avec lui. « Au nom du ciel, répondez-moi ! Une réponse immédiate, pour l’amour de Dieu ! » c’est la prière qu’il répète dix fois, cent fois, mille fois, à toutes les pages.
+Ce sont les dettes qui lui arrachent les aveux pitoyables dont ses lettres sont pleines. Elles le pressent ; elles l’épouvantent ; il ne fait pas un mouvement qu’il n’en sente la gêne aux entournures, pas un geste qui ne les envenime. La dette est toujours là, pour l’empêcher de satisfaire aux plus humbles besoins qui le tiraillent. Dans sa correspondance, il n’est question que de roubles, de prêts, d’avances, de gages. « Je rendrai tant ; j’aurai tant ; il me faut tant. » Voilà le nœud de ses convulsions. « Je vous supplie ! Pour l’amour du ciel ! Au nom du Christ ! Pour l’amour de Dieu ! » Il y a des lettres où ce cri du mendiant revient jusqu’à neuf fois. À tout instant, il se prosterne, atterré par la peine : « Je suis au désespoir. Je suis perdu. » On tremble de sa propre impatience ; on a les nerfs tendus [p. 24] d’attendre avec lui. « Au nom du ciel, répondez-moi ! Une réponse immédiate, pour l’amour de Dieu ! » c’est la prière qu’il répète dix fois, cent fois, mille fois, à toutes les pages.
 
 Et la misère des misères n’est pas de jeûner, ni de manger son pain sec au chevet d’une femme malade. Il peut y avoir pis : qu’il faille gagner ce pain de chaque jour avec son âme, quand on est plein d’œuvres qui n’ont point cours. La plus noire infortune n’est pas de souffrir, tant qu’on peut suffire à la souffrance ; mais d’être dans les chaînes, quand il faut vivre en Tantale, séparé de son art par la maladie et tous les vils soucis de la vie quotidienne : ils font la vie d’autant plus abjecte qu’elle devait être plus grande. « Comment puis-je écrire, tandis que je meurs de faim ? » demande le malheureux ; « et là-dessus, qu’exigent-ils de moi ? ils exigent de l’art, de la pureté poétique, sans effort, sans délire ; ils me donnent Tourguenev, Gontcharov et Tolstoï pour modèles ! Qu’ils voient donc la condition, moi, où je travaille ! » Et, pour conclure : « Toute ma vie, j’ai dû travailler pour de l’argent ; et toute ma vie j’ai continuellement été dans le besoin, à présent plus que jamais. »
 
@@ -122,11 +122,11 @@ Voilà bien le cri de toute une vie. Voilà Dostoïevski entre la maladie, la mi
 
 Lettre d'octobre 1869.
 
-qui sépare de la fosse celui qui fait halte. Pour venir jusque là, un chemin affreux dans les orties et les tourments. Et, une fois sur la terrasse, qu’elle est vite traversée ! La main nocturne, dont le ciel infini est la paume, tient l’homme aux épaules et le pousse dans le dos. Encore un pas, et la place dorée tombe à pic dans une marge de nuit, étroite hélas comme un corps d’homme ramené au cocon, mais d’une profondeur insondable.
+[p. 25] qui sépare de la fosse celui qui fait halte. Pour venir jusque là, un chemin affreux dans les orties et les tourments. Et, une fois sur la terrasse, qu’elle est vite traversée ! La main nocturne, dont le ciel infini est la paume, tient l’homme aux épaules et le pousse dans le dos. Encore un pas, et la place dorée tombe à pic dans une marge de nuit, étroite hélas comme un corps d’homme ramené au cocon, mais d’une profondeur insondable.
 
 Ni Tolstoï, ni Tourguenev, ni les autres fameux Russes n’ont connu le sort du pauvre et du malade. Je ne parle pas de l’homme humilié : car Dostoïevski, s’il a dévoré les colères et la rage de l’artiste méconnu, n’a jamais été sensible à la honte du bagne. Un bagne politique, à la russe, est un lieu plein d’honneur. Et d’ailleurs les criminels même, là-bas, acceptant la peine en conscience, ne sont point honteux de leur crime, puisqu’ils l’expient. Pouchkine, Tolstoï, Tourguenev, tant d’autres, ce sont de riches seigneurs, libres de leur temps, en possession de la fortune et de ce bien sans prix : une santé robuste. Ils obéissent à leur fonction créatrice, et rien ne la combat. Le bonheur du poète est là même et non ailleurs.
 
-Dostoïevski n’est pas de loisir. Dostoïevski n’est pas plus libre que la Russie, sa mère. Il est dans les larmes ; il est dans les prisons ; il est dans les chaînes. On le mène, comme elle, à la potence. On ne lui fait grâce que de la vie. Il échappe au gibet ; mais on le réserve à la suite infinie des supplices. Or, il ne s’y dérobe pas. Il ne prêche ni la soumission au mal, ni la révolte. Il ose se prononcer pour l’usage héroïque de la souffrance. Il ose faire choix de l’exercice puissant que le mal propose à notre âme, celui qu’on nous fait et celui que nous sommes tentés de faire. Pour lui et pour toute sa race, il embrasse le parti de l’amour souffrant, lequel, selon moi, est le seul amour, étant le seul qui accepte l’épreuve du sacrifice. Et, dans l’horreur de tout ce qui l’entoure, pour lui-même et pour son peuple, Dostoïevski souscrit à la beauté de vivre.
+Dostoïevski n’est pas de loisir. Dostoïevski n’est pas plus libre que la Russie, sa mère. Il est dans les larmes ; il est dans les prisons ; il est dans les chaînes. On le mène, comme elle, à la potence. On ne lui fait grâce que de la vie. Il échappe au gibet ; mais on le réserve à la suite infinie des supplices. Or, il ne s’y dérobe pas. Il ne prêche ni la soumission au mal, ni la révolte. Il ose se prononcer pour l’usage héroïque de la souffrance. Il ose faire choix de l’exercice puissant que le mal [p. 26] propose à notre âme, celui qu’on nous fait et celui que nous sommes tentés de faire. Pour lui et pour toute sa race, il embrasse le parti de l’amour souffrant, lequel, selon moi, est le seul amour, étant le seul qui accepte l’épreuve du sacrifice. Et, dans l’horreur de tout ce qui l’entoure, pour lui-même et pour son peuple, Dostoïevski souscrit à la beauté de vivre.
 
 D’ensemble, c’est une vie hideuse que celle-ci. À peine si l’on peut en supporter l’idée ; mais que l’on considère la vie apparente de Dostoïevski comme le moyen de sa vie intérieure : toutes les duretés de la fortune, les injures du malheur, autant de coutres et de socs qui servent, tranchants, au labour de la beauté cachée, et que seul le déchirement du sein devait rendre visible.
 
@@ -138,10 +138,111 @@ Voilà comme en Dostoïevski s’opère la révélation de tout un monde. Tel il
 4.  Lettre d’octobre 1869.
 5.  Lettre du 26 février 10 mars 1870.
 
+[p. 27] De taille moyenne, il était petit pour on Rosse.
+
+ux et saccadé, il y avait de l'inquiétude en tous
+
+ses gestes, un* attente fébrile. Ou bien, 1 action
+
+l'allure lente, il semblait abattu et comme
+
+jmme a^ité on défait, toujou
+
+ir. toujours en peine. Je sens •
+
+.tent. il paraissait vieux et malade. Et, soudain, le contentement lui rendait l'air de la j-
+
+:ie pouvait rien remarquer en lui. quand on
+
+▼usa tète. Dr tout >on c\<_ : it que
+
+rue d'un* ait #ro>> .-te en
+
+tous si — ant. rude même;
+
+v pression totale, pourtant, pleine de douceur et de
+
+Inesse.
+
+•u rare et pale, couleur de cend.
+
+ebau> le front très nu. de
+
+bonne heure. Ce front n'en parait que plus grand, haut
+
+et laiyr. À deux fortes bosses au-dessus do pli qui le
+
+entre les so me homme, il a dû [p. 28] ressem-
+
+bler au prince Muichkine, qu'il a seulement lavé de toute chair, et décharné jusqu'à le rendre exsangue. La barbe est pauvre, irrégulière, longue d'ailleurs, roussâtre, à reflets gris.
+
+11 a de grandes oreilles, hautes et épaisses, plus longues que le nez. Des poches sous les yeux, et deux fossés de rides, un double ravin des narines aux lèvres. Toute la face est large et maigre, avec de gros plis. A la joue droite, s'arrondit une verrue bien populaire.
+
+Et voici les yeux, qui sont toute la vie. Clairs, pâles, de vieille ardoise, assez reculés dans l'orbite meurtrie, ils sont étroitement bridés du haut, et cousus par la paupière supérieure au sourcil.
+
+Ils sont pleins de tristesse voilée, où perce une pointe de feu, le grain noir de la prunelle, qui tantôt s'éteint dans la rêverie, tantôt luit en vrille. Sous les sourcils froncés, quel regard admirable! Présent, et à l'afTût, mais non pas de ce que voit le monde : il cherche la profondeur; il guette l'homme intérieur; il plonge au dedans; il dépasse l'apparence. Il ne tient pas à rien cacher de lui-même, ni ses sentiments, ni ses idées. Avec une attention passionnée, il se donne. 11 offre à toutes peines toute la douleur dont il dispose. La souffrance est toujours présente. Dostoïevski est le grand cœur, que je trouve sain malgré tout, parce que la grandeur, selon moi, est la seule santé.
+
+Regard d'un terrible sérieux, et presque dur, tant il surveille, sombre, le moment de bondir sur sa proie. Mais une immense tristesse y réside. Une tristesse religieuse, et quasi populaire : la tristesse de la misère, la tristesse du charpentier qui essaie les bois de la vie, qui fait voler tous les copeaux de la conscience, et qui [p. 29] se La Bciare pour boire le sang répanda. Voilà
+
+lli nime de douleur, s'il en l'ut an. El il est bon, même s'il est injust lèvres le dû \n-llentes,
+
+obstinées el - té lui
+
+tordait la bouche «l'un mau rire; el la satisfac-
+
+tion du cœur y ramenait une gravité nourrie d'inno-
+
+I a douleur est derrière tous les traita de cet homme Tour Saisissant qu'il soit, SOU aspect nie séduit moins
+
+• qu'il montre de L'homme, que par ce qu'il en cache. L\< m masque, s'il rit.
+
+M, tis. an repos des muscles, quand il médite, Le \ de Dostoïevski est le reflet, surgi dans l'ombre, d'an autre visage tourné au dedans. I étrange,
+
+d'une Intensité rare : l'homme visible est le spectre de L'homme intérieur. De la. que tout \<-st douleur sur cette Bgure : le grand
+
+Iront, aussi haut que vaste; la ride entre les deux
+
+sourcils ; les petits iverts, qui s'enfon-
+
+cent sons la brume des peines, enchâssés an cercle d\<-s Larmes ; et la bouche entr*ouverte, comme les enfants
+
+Les s.injnt^ ; |,,ut 68! profondeur douloureuse au
+
+fantôme de La ique trait est une Ligne qu'il tant
+
+Suivre, pour passer de la \<hair jusqu'à L'Ame, et pour
+
+s'enfoncer dans Le secret ou dans les repaii L'homme Intérieur.
+
+La sensibilité d'un i«-l homme est sublime.
+
+idhal est à L'intelligence pure, et a la
+
+dqne de L'automa ïevskJ L'est ■• L'ordre et
+
+a la fatalité des sentiments.
+
+[p. 30] Stendhal atteint an fond des passions par l'analyse de leurs effets, et des actes. Dostoïevski touche au plus secret des esprits par l'analyse des sentiments et des impressions qui les déterminent. Dostoïevski est le prodige de l'analyse sentimentale; et il est le plus grand inventeur que l'on sache en cet ordre. Avec des moyens opposés, ils ont la même puissance ; mais de Dostoïevski à Stendhal, il y a la même différence qu'entre la géométrie de Pascal et l'analyse de Lagrange. Pascal voulait résoudre tout problème par la considération visible des figures. Ainsi Stendhal : tout comprendre. La mathématique moderne veut approcher l'essence du nombre par la détermination de l'élément intérieur, et par le tin discernement du symbole. Ainsi Dostoïevski : tout pénétrer.
+
+Stendhal et Dostoïevski sont dans les passions ; et rien ne les intéresse, rien ne les retient que d'y être. Stendhal les montre, comme un sculpteur qui modèle ses formes. Dostoïevski les anime, et vit en elles comme un autre Pygmalion. Stendhal tient tous les lil> du drame, et il s'en amuse quelques fois. Dostoïevski ne joue même pas le drame des passions : il est sur la croix avec elles.
+
+Entre les plus intenses, homme insatiable de sentir l'homme vivant. Dostoïevski, sensible à toute vie. et aux bètes, d'un cœur si juste, malgré tout revient toujours à l'homme. C'est le fond de l'homme qui l'occupe d'un souci constant. Tout est en fonction de l'homme pour lui, et même toute la nature.
+
+C'est en vertu de ce sentiment insondable, du moins je l'éprouve ainsi, que Dostoïevski, ayant découvert la croix et Jésus-Christ, n'a jamais pu voir la vie que >ur [p. 31] IMA'-E
+
+la croix et en Jésus-Christ. Ltant au bagne, une femme
+
+pieuse, qui visitait les prisons, lui lit don de L'Évangile. Le vrai D i date de ce moment. Il avait, de
+
+tout temps, beaucoup lu la Bible ; mais il n'avait pas
+
+Bon âme interpréter la lettre. Le cœur i truchement qui révèle un texte divin.
+
+L'art de Dostoïevski est une peinture directe de l'intuition. Voilà pourquoi tout, chef lui. étant >i vrai, semble du rêve. Il faut y consentir, pour bien l'entendre; et cet accord ne se t'ait pas du premier coup, ni même du second.
 
 * * *
 
-Dès le début, il sait où est sa force. Et même s’il ne le montre pas encore dans ses œuvres, il pressent quelle sorte de génie il y fera plus tard paraître.
+[p. 33] Dès le début, il sait où est sa force. Et même s’il ne le montre pas encore dans ses œuvres, il pressent quelle sorte de génie il y fera plus tard paraître.
 
 Je suis original, dit-il à peu près, en ce que mon moyen est l’analyse, non la synthèse. Je vais au dedans ; et examinant les atomes, je m’enquiers du tout.
 
@@ -149,17 +250,17 @@ Je suis original, dit-il à peu près, en ce que mon moyen est l’analyse, non 
 
 Il a toujours répugné aux sciences, comme vaines.
 
-Son éducation, après tout, fut très littéraire. De bonne heure, il sut le français et l’allemand. Les petits Dostoïevski ont eu un précepteur de français, nommé Souchard. Dans la pauvre maison de son père, Dostoïevski a pris le goût de la lecture. Il l’avait, comme on doit l’avoir : à la passion. Sa plus dure privation, au bagne, fut de ne pas lire. Étudiant ou banni, dans sa prison, en Sibérie, de mansarde en mansarde, il a toujours des livres avec lui : la Bible, Shakspeare, Schiller, Racine, Dante, Pouchkine. Quand il ne demande pas de l’argent à ses amis, il implore qu’on lui envoie des livres.
+Son éducation, après tout, fut très littéraire. De bonne heure, il sut le français et l’allemand. Les petits Dostoïevski ont eu un précepteur de français, nommé Souchard. Dans la pauvre maison de son père, Dostoïevski a pris le goût de la lecture. Il l’avait, comme on doit l’avoir : à la passion. Sa plus dure privation, au bagne, fut de ne pas lire. Étudiant ou banni, dans sa prison, en Sibérie, de mansarde en mansarde, il a toujours des livres avec lui : la Bible, Shakspeare, Schiller, Racine, Dante, Pouchkine. Quand il ne demande pas [p. 34] de l’argent à ses amis, il implore qu’on lui envoie des livres.
 
 Il est très nourri d’œuvres françaises. Elles lui ont tenu lieu de l’antique. Le français est son grec et son latin. Il avale tout, d’un égal appétit, Voltaire et Balzac, Eugène Sue et Racine. Jeune homme, sa lecture est immense. Quant aux Russes, il n’en ignore rien. Toute sa vie, il est curieux de ses émules ; il est avide de tout ce qu’ils publient : il réclame sans cesse les romans de Tourguénev, de Gontcharov et de Tolstoï ; il suit les auteurs de tout ordre, et même les critiques. Seuls, à ses yeux, Pouchkine et Gogol ont du génie ; à Tolstoï, il le refuse. D’ailleurs, l’exemple de Gogol, mort fou, le hante.
 
 On fait souvent de Dostoïevski une espèce de barbare inculte, qui ne doit rien qu’à lui-même. Rien n’est si faux. Idée bonne aux maîtres d’école et aux sergents de lettres : ils y flattent leur propre barbarie, pour la tirer du rang. Et, pour qu’on soit sensible à leur originalité, ils trouvent du barbare en toute âme originale. Le barbare ne sait même pas parler : il bégaye. Dostoïevski est un homme de longue culture, tant par la race que par l’éducation. Il n’a jamais été en friche. Ce fils de la petite noblesse a reçu la nourriture noble. Il ne s’est pas mis, sur le tard, à apprendre. Loin de là, on l’a instruit dès le berceau. Pauvre ou non, c’est ce qui distingue la petite noblesse des bourgeois et des marchands russes. Le père Dostoïevski n’est pas seulement un homme austère, uniquement occupé d’idées religieuses : il lit, lui aussi ; il a servi dans les camps ; il a fait la guerre contre Napoléon. Il voit au delà de son quartier, de la ville, et même de la Russie.
 
-Il faut chercher Dostoïevski où il est : au centre de la pléiade qui a fait la gloire de l’esprit russe. Il a deux ans de moins que Tourguénev, et sept ans de plus que Tolstoï. Il est donc à mi-chemin de Tolstoï et de Gogol. Tous, ils sont nés sous le règne mystique d’Alexandre, et ont grandi dans les ténèbres et le silence de Nicolas. Leurs pères, à tous, sont les hommes de 1812, qui ont délivré la patrie, et qui ont imposé la Russie temporelle à l’Europe. La Russie ne retrouvera sans doute plus des pères et des fils comme ceux-là. Ils sont nobles, au sens de l’élite : ils sont le choix de la nature, et ils y répondent généreusement. Être généreux, c’est toute la noblesse. Bref, ils sont de bonne race. Ardents à l’œuvre, ils croient à ce qu’ils font ; ils se donnent, d’une âme libérale ; ils ont l’illusion d’être nécessaires à leur temps, à leur pays, à tous les hommes : à soi-même.
+[p. 35] Il faut chercher Dostoïevski où il est : au centre de la pléiade qui a fait la gloire de l’esprit russe. Il a deux ans de moins que Tourguénev, et sept ans de plus que Tolstoï. Il est donc à mi-chemin de Tolstoï et de Gogol. Tous, ils sont nés sous le règne mystique d’Alexandre, et ont grandi dans les ténèbres et le silence de Nicolas. Leurs pères, à tous, sont les hommes de 1812, qui ont délivré la patrie, et qui ont imposé la Russie temporelle à l’Europe. La Russie ne retrouvera sans doute plus des pères et des fils comme ceux-là. Ils sont nobles, au sens de l’élite : ils sont le choix de la nature, et ils y répondent généreusement. Être généreux, c’est toute la noblesse. Bref, ils sont de bonne race. Ardents à l’œuvre, ils croient à ce qu’ils font ; ils se donnent, d’une âme libérale ; ils ont l’illusion d’être nécessaires à leur temps, à leur pays, à tous les hommes : à soi-même.
 
 D’ailleurs, Tourguénev excepté, ils sont âpres, durs et cruels les uns pour les autres. Dostoïevski ne peut se lier solidement avec personne. La bonté qu’ont eue, d’abord, pour lui, Biélinski, Tourguénev et quelques autres, ne leur sert bientôt de rien, ni à lui. Comme il arrive si souvent, c’est un Dostoïevski à leur ressemblance qu’ils aimaient dans l’auteur des *Pauvres Gens ;* et le vrai Dostoïevski les dépite. Celui-là leur en veut de ne pas assez faire, après ce qu’ils ont fait pour l’autre. Son cœur est humble, à la fois, devant l’amour et despote : il est profondément avide. Il se brouille avec tous les gens de lettres, qu’il approche. Règle : pas un artiste de génie n’aura jamais la paix avec les gens de lettres, ni ne voudra la faire. Dostoïevski ne peut pas garder un ami. Il exige trop de l’amitié, sans doute.
 
-Humeur mélancolique ! Aimer trop ceux qu’on aime. On s’en fait une trop belle idée. Il voudrait, ce cœur passionné, qu’on vécût pour lui seul, je le crains : car il serait capable de vivre pour ceux qu’il préfère.
+Humeur mélancolique ! Aimer trop ceux qu’on aime. [p. 36] On s’en fait une trop belle idée. Il voudrait, ce cœur passionné, qu’on vécût pour lui seul, je le crains : car il serait capable de vivre pour ceux qu’il préfère.
 
 §
 
@@ -171,7 +272,7 @@ Il adore l’état de création. Mais écrire le tue. Car il est aux gages du be
 
 §
 
-Il semble bâiller d’ennui, lui-même, en certaines de ses œuvres. Elles sont d’une longueur, d’une recherche, d’une subtilité insupportables. Elles sentent la folie. L’analyse y fait penser au délire, au scrupule, et le détail intérieur à la manie de l’infiniment petit. L’incohérence de Dostoïevski est piteuse, quand il ne trouve pas son ordre. Elle ricane, elle grimace. Quel sourire contraint ! Alors Dostoïevski va d’un pas terriblement lent ; il est obscur, diffus, ennuyeux comme une cave. Ses œuvres manquées, on dirait les fragments, les traits, les notes sans choix d’une œuvre qui n’a pas obtenu la grâce de l’unité. Plus l’analyse est curieuse, plus l’unité est nécessaire. Il en est de tous les détails et de tous les éléments intérieurs comme d’un corps chimique : tous les atomes y étant, il faut l’étincelle qui les assemble et qui les groupe : il faut que le cristal rencontre sa forme.
+Il semble bâiller d’ennui, lui-même, en certaines de ses œuvres. Elles sont d’une longueur, d’une recherche, d’une subtilité insupportables. Elles sentent la folie. L’analyse y fait penser au délire, au scrupule, et le détail intérieur à la manie de l’infiniment petit. L’incohérence de [p. 37] Dostoïevski est piteuse, quand il ne trouve pas son ordre. Elle ricane, elle grimace. Quel sourire contraint ! Alors Dostoïevski va d’un pas terriblement lent ; il est obscur, diffus, ennuyeux comme une cave. Ses œuvres manquées, on dirait les fragments, les traits, les notes sans choix d’une œuvre qui n’a pas obtenu la grâce de l’unité. Plus l’analyse est curieuse, plus l’unité est nécessaire. Il en est de tous les détails et de tous les éléments intérieurs comme d’un corps chimique : tous les atomes y étant, il faut l’étincelle qui les assemble et qui les groupe : il faut que le cristal rencontre sa forme.
 
 §
 
@@ -181,7 +282,7 @@ Mais son ordre est un prodige, quand il l’atteint.
 
 Rien n’y trahit la symétrie, ni ce qu’on appelle la composition, d’un mot grossier qui peint l’œuvre grossière. Dans l’ordre de Dostoïevski, tout est organes, et relations d’organes. Tout est produit par la nécessité intérieure. Ici, la vie des faits est bien l’image, sur les murailles de la caverne, l’image et l’ombre de la vie intérieure, au grand feu du foyer invisible. Ainsi, les chefs-d’œuvre de Dostoïevski sont plongés dans le rêve ; et ils ont seuls le caractère du rêve, comme ceux de Shakspeare, et parfois d’Ibsen.
 
-L’ordre d’une œuvre comme *Crime et Châtiment* est inouï. J’en ferai quelque jour l’analyse. Je me contente de dire que ce drame admirable se passe tout entier, actes sur actes, dans la conscience de Raskolnikov. Les deux longs volumes ne contiennent que la suite des sentiments, des visions et des pensées créées par l’imagination du héros, et que sa conscience déroule. Ils n’enferment qu’un très petit nombre d’heures ; mais chaque instant de ces heures est totalement épuisé de son essence pensive et de son action, de ses échos et de ses contre-coups. Une telle œuvre, quand on l’a saisie, semble la merveille longtemps souhaitée par l’esprit : l’art est enfin le rêve de la vie, qui elle-même est un rêve.
+L’ordre d’une œuvre comme *Crime et Châtiment* est inouï. J’en ferai quelque jour l’analyse. Je me contente de dire que ce drame admirable se passe tout entier, actes sur actes, dans la conscience de Raskolnikov. Les deux longs volumes ne contiennent que la suite des [p. 38] sentiments, des visions et des pensées créées par l’imagination du héros, et que sa conscience déroule. Ils n’enferment qu’un très petit nombre d’heures ; mais chaque instant de ces heures est totalement épuisé de son essence pensive et de son action, de ses échos et de ses contre-coups. Une telle œuvre, quand on l’a saisie, semble la merveille longtemps souhaitée par l’esprit : l’art est enfin le rêve de la vie, qui elle-même est un rêve.
 
 §
 
@@ -189,7 +290,7 @@ Dostoïevski est riche en mots inoubliables, qui montent des abîmes. Ce sont de
 
 À un malheureux, gangrené de phtisie et d’envie, qui va mourir avant d’avoir eu vingt ans, le prince Muichkine, ouvrant la porte, dit : « Passez le premier, et pardonnez-nous notre bonheur. » — « Pourquoi avez-vous tout détruit en vous ? crie la jeune fille passionnée au prince innocent ; pourquoi n’avez-vous pas d’orgueil ? » — Et lui, de dire, insensible à toutes vanités et à sa perte même : « Qu’est-ce que ma peine et mon mal, si je suis en état d’être heureux ? »
 
-Raskolnikov assassin à la sainte prostituée : « Toi aussi, tu t’es mise au-dessus de la règle : tu as détruit une vie, la tienne : cela revient au même. » — Et encore : « J’ai voulu oser : j’ai tué. Et c’est moi que j’ai tué. » — Ou ces traits dignes de l’oraison : « Le Christ est avec les bêtes avant d’être avec nous. » — « Si le juge était juste, peut-être le criminel ne serait pas coupable. »
+Raskolnikov assassin à la sainte prostituée : « Toi aussi, tu t’es mise au-dessus de la règle : tu as détruit une vie, la tienne : cela revient au même. » — Et encore : « J’ai voulu oser : j’ai tué. Et c’est moi que j’ai [p. 39] tué. » — Ou ces traits dignes de l’oraison : « Le Christ est avec les bêtes avant d’être avec nous. » — « Si le juge était juste, peut-être le criminel ne serait pas coupable. »
 
 §
 
@@ -203,13 +304,13 @@ J’ai vécu avec lui dans la ville ardente et morne, où les ivrognes et les my
 
 Un monde à part.
 
-Dans l’œuvre de Dostoïevski, il y a une société complète, à savoir une société religieuse. Car tous les porte-totems de la terre n’y feront rien, et leur étymologie moins encore : pour l’homme, la religion, quelle qu’elle soit, c’est le lien. Dostoïevski ne rompt pas le faisceau. Il serre le nœud de la cité : tout y entre, du plus humble artisan au maître d’hommes altier. Chez lui, non pas des rangs et des titres, la hiérarchie est de la vertu vivante et des caractères. Il a ses voleurs et ses boucs, ses assassins pareils à des conquérants, ses lâches, ses vils coquins et ses bouffons énormes, comme il a ses princes, ses vierges, ses saintes héroïques et ses saints. Il est riche de toute élite et de toute plèbe. La condition sociale n’y est presque pour rien. Que ce génie m’est intime ! Que ce sens de la valeur me touche !
+Dans l’œuvre de Dostoïevski, il y a une société complète, à savoir une société religieuse. Car tous les porte-totems de la terre n’y feront rien, et leur étymologie moins encore : pour l’homme, la religion, quelle qu’elle soit, c’est le lien. Dostoïevski ne rompt pas le faisceau. Il serre le nœud de la cité : tout y entre, du plus humble artisan au maître d’hommes altier. Chez lui, non pas des rangs et des titres, la hiérarchie est de la vertu vivante et des caractères. Il a ses voleurs et ses boucs, ses [p. 40] assassins pareils à des conquérants, ses lâches, ses vils coquins et ses bouffons énormes, comme il a ses princes, ses vierges, ses saintes héroïques et ses saints. Il est riche de toute élite et de toute plèbe. La condition sociale n’y est presque pour rien. Que ce génie m’est intime ! Que ce sens de la valeur me touche !
 
 C’est le monde de la conscience profonde. Les passions y paraissent frénétiques, parce qu’elles résistent à être nues ; convulsives, parce qu’elles sont peu à peu dépouillées de tout ce qui les habille. Dostoïevski sait bien que la simplicité n’est pas dans les objets ; mais seulement dans l’œil qui les examine. La vie la plus simple est en soi un prodige de complexe. La simplicité n’est que le sommeil de l’apparence.
 
 Un monde, où les sentiments sont portés au dernier degré de l’acuité et de l’ardeur, semble l’enfer de la souffrance et le paradis des fous. Là, où tout est intense, tout est excès. La règle ordinaire est abolie. L’ordre commun est l’ordre moyen. Et le moyen est l’espace du médiocre.
 
-La mesure, telle quelle, est un élément de la vie ordinaire. La mesure, en art, paraît la vérité, comme la moyenne des statistiques. La mesure varie avec les grandeurs que l’on compare. Elle n’est pas la même pour les hôtes de l’Olympe et pour les captifs de l’Érèbe ; ni surtout pour ceux-là et pour les petites âmes de métier, dont la conscience vit en boutique. Âmes de métier, elles font nombre, comme les fourmis. Elles nourrissent les moyennes. Mais, à le bien prendre, la moyenne est fausse comme toute statistique morale. Car, chiffres et mesure ne révèlent que le monde de la quantité. La qualité est la règle suprême, ainsi que le lieu de tous les sentiments et de tous les actes en relation avec la conscience.
+La mesure, telle quelle, est un élément de la vie ordinaire. La mesure, en art, paraît la vérité, comme la moyenne des statistiques. La mesure varie avec les grandeurs que l’on compare. Elle n’est pas la même pour les hôtes de l’Olympe et pour les captifs de l’Érèbe ; ni surtout pour ceux-là et pour les petites âmes de métier, dont la conscience vit en boutique. Âmes de métier, elles font nombre, comme les fourmis. Elles nourrissent les moyennes. Mais, à le bien prendre, la moyenne est fausse comme toute statistique morale. Car, chiffres et mesure ne révèlent que le monde de la quantité. La qualité est la règle suprême, ainsi que le [p. 41] lieu de tous les sentiments et de tous les actes en relation avec la conscience.
 
 §
 
@@ -219,7 +320,7 @@ Dans Stendhal, cette merveilleuse analyse étant tout intellectuelle, même si l
 
 §
 
-Nulle puissance plus proche de la vie. Les grands rêveurs sont les grands vivants. Où ils semblent s’éloigner le plus de la vie, ils y touchent encore de plus près que les autres.
+Nulle puissance plus proche de la vie. Les grands rêveurs sont les grands vivants. Où ils semblent [p. 42] s’éloigner le plus de la vie, ils y touchent encore de plus près que les autres.
 
 Tout est intérieur. Ce n’est même pas la pensée qui crée le monde, en le figurant. C’est l’émotion qui suscite toute vie, en la rendant sensible au cœur. Le monde n’est même plus l’image d’un esprit. L’univers est la création de l’intuition.
 
@@ -229,7 +330,7 @@ Voilà le nouvel art. Voilà, du moins l’art que je veux, celui que je cherche
 
 Tel est cet art dont les prophètes me sont si chers dans le passé, et qui furent toujours si rares. Mais par ce qu’ils furent en vérité, ils sont.
 
-Je dirai plus, pour être compris de ceux qui sont déjà de l’ère nouvelle, et pour ne l’être pas des autres. Ce qui était le propre de la musique, jusqu’ici, sans le vouloir même, nous le faisons passer, selon les moyens de la pensée, et du langage, dans la poésie. Ils croiront qu’il s’agit d’harmonie imitative, de timbres et de sonnailles dans les mots, d’allitérations et d’autres fadaises ; toutes habiletés de métier, qui doivent toujours s’effacer de l’art, quand elles y entrent ; et qui ne cessent d’être vaines qu’à la condition de n’en pas être vain. C’est une autre musique et moins vulgaire que je pense, dont l’harmonie matérielle n’est que l’enveloppe. Plonger toutes les idées dans l’amour, et en donner l’émotion, non plus la notion telle quelle, voilà la musique que je veux dire. En un tel art, nous voulons que tout soit émotion, et que la preuve soit réduite à rien. Or, plus l’émotion est reine, plus il faut que l’art, son roi, s’en rende maître.
+Je dirai plus, pour être compris de ceux qui sont déjà de l’ère nouvelle, et pour ne l’être pas des autres. Ce qui était le propre de la musique, jusqu’ici, sans le vouloir même, nous le faisons passer, selon les moyens de la pensée, et du langage, dans la poésie. Ils croiront qu’il s’agit d’harmonie imitative, de timbres et de sonnailles dans les mots, d’allitérations et d’autres fadaises ; toutes habiletés de métier, qui doivent toujours s’effacer de l’art, quand elles y entrent ; et qui ne cessent d’être vaines qu’à la condition de n’en pas être vain. C’est une autre musique et moins vulgaire que je pense, dont l’harmonie matérielle n’est que l’enveloppe. Plonger [p. 43] toutes les idées dans l’amour, et en donner l’émotion, non plus la notion telle quelle, voilà la musique que je veux dire. En un tel art, nous voulons que tout soit émotion, et que la preuve soit réduite à rien. Or, plus l’émotion est reine, plus il faut que l’art, son roi, s’en rende maître.
 
 Le rythme de l’amour mène tout. L’intelligence est la charrue, non pas le grain ni la moisson. Ni l’éloquence, ni l’idée évidente ne sont le pain qui nourrit. Ce n’est plus la recherche ni la peinture de l’objet qui nous sollicite : mais l’évocation de sa forme et de toute la grâce qu’il recèle, de la magie enfin qui y est incluse, pour nous faire croire à la vie. Il faut que l’art nous séduise à la vie.
 
@@ -239,7 +340,7 @@ On ne croit à la vie qu’en ce qu’on aime, et dans le rêve de ce qu’on ai
 2.  *L’Idiot*, IV, 5.
 3.  *L’Idiot*, III, 2.
 4.  *L’Idiot*, IV, 7.
-5.  *Crime et Châtiment*, IV, 4 ; V, 4.
+5.  [p. 45] *Crime et Châtiment*, IV, 4 ; V, 4.
 6.  *Crime et Châtiment*, IV, 4 ; V, 4.
 7.  *Frères Karamazov*, XI, 6.
 8.  *Frères Karamazov*, XI, 6.
@@ -249,7 +350,7 @@ On ne croit à la vie qu’en ce qu’on aime, et dans le rêve de ce qu’on ai
 
 Son art ne vient pas de son mal. Mais il y a de son mal dans son art. Et puisque ce mal sacré n’a point tué l’art dans le malade, l’artiste s’en aide pour étendre son art. De mille épileptiques, il en est un seul qui ne soit pas imbécile ; mais celui-là a des lueurs que la santé ne connaît pas. C’est le miracle de l’esprit, qu’il peut faire son bien de la maladie même. Je ne me lasserai pas de parler pour l’esprit. *Et spiritus adjuvat infirmitatem nostram*, dit l’Apôtre. Il souffle où il veut ; et même dans le patient, que ces chiens de savants voudraient mettre à l’asyle.
 
-Malade donc, donnant parfois l’idée d’un fou, toujours bizarre, d’une humeur extrême, sujet à la tristesse et à la mélancolie comme à une passion ; tombant du rire strident, et d’ailleurs le plus rare, à la plus noire rêverie ; l’homme le moins sain, si la santé est cet état d’heureux équilibre où, ni le corps ne se plaint à l’âme, ni l’âme ne se plaint de tout le mal que le corps peut faire à l’esprit : Dostoïevski, tout de même, n’a été atteint d’épilepsie qu’en prison et au bagne. Il avait trente ans, alors, et trente années durant, qu’il lui restait à vivre, il s’est courbé sous la main dure qui atterre. Était-ce la véritable épilepsie, ou quelqu’une des formes nerveuses qui l’imitent ? En tout cas, les accès n’étaient point rares : il en a eu jusques à trois et quatre dans le mois ; parfois même, tous les jours.
+Malade donc, donnant parfois l’idée d’un fou, toujours bizarre, d’une humeur extrême, sujet à la tristesse et à la mélancolie comme à une passion ; tombant du rire strident, et d’ailleurs le plus rare, à la plus noire rêverie ; l’homme le moins sain, si la santé est cet état d’heureux équilibre où, ni le corps ne se plaint à l’âme, ni l’âme ne se plaint de tout le mal que le corps peut faire à l’esprit : Dostoïevski, tout de même, n’a été atteint d’épilepsie qu’en prison et au bagne. Il avait trente ans, alors, et trente années durant, qu’il lui restait à vivre, il s’est courbé sous la main dure qui atterre. Était-ce la véritable épilepsie, ou quelqu’une des formes nerveuses qui l’imitent ? En tout cas, les [p. 46] accès n’étaient point rares : il en a eu jusques à trois et quatre dans le mois ; parfois même, tous les jours.
 
 Dostoïevski a vécu dans le mal sacré. Et ce mal lui a révélé la terreur sacrée, qu’il appelait terreur mystérieuse. Ce n’est pas seulement l’aura de la crise, ce souffle qui balaie le monde de la vision et de l’objet, pour en faire un tourbillon total, en giration autour d’une idée fixe. J’y reconnais le mouvement magique de la contemplation, le train de l’extase, cette révolution qui emporte l’homme tout entier dans l’effroi de la vision qui lui est promise, qu’il redoute et désire, de tout son être, dans le même moment. L’amour au comble obéit à la même incantation : l’amour qui, toujours, va au delà de son objet, et, dans l’homme, toujours au delà de la femme la plus aimée.
 
@@ -257,11 +358,11 @@ Mal sacré, mal de terre, comme on dit au village, perte du sens. Perte de soi, 
 
 *Aura quaedam frigida*, un composé de sensations et de mouvement. Une haleine mystérieuse se met à ourdir une toile, qui sépare l’âme de tout ce qui l’entoure, sans pourtant l’en priver : un tissu complexe de passion et de possession, un abîme pour le sens propre, une obscure révélation d’univers.
 
-Si l’on veut à tout prix que ce soit un mal, je l’appelle la maladie du trépied. C’est l’état des voyants, la condition même de la présence mystique. Car, ne croyez pas que cet oubli de l’étendue soit une absence, ni que les objets disparaissent parce qu’ils ne comptent plus un à un. Mais, au contraire, tout y prend sa juste place, et les formes de l’univers s’assemblent autour du seul point fixe. Voilà saint Paul, quand la parole attendue fond sur lui avec le soleil, au chemin de Damas ; et il entend, il voit, il sent, il est engendré par ce qu’il engendre ; il s’ouvre tout entier à la conception de son Dieu, que le feu darde sur son âme, et dont elle le pénètre comme à la pointe d’un glaive rougi à blanc.
+Si l’on veut à tout prix que ce soit un mal, je l’appelle la maladie du trépied. C’est l’état des voyants, la condition même de la présence mystique. Car, ne croyez pas que cet oubli de l’étendue soit une absence, ni que les objets disparaissent parce qu’ils ne comptent plus un à un. Mais, au contraire, tout y prend sa juste place, et les formes de l’univers s’assemblent autour du seul point fixe. Voilà saint Paul, quand la parole attendue [p. 47] fond sur lui avec le soleil, au chemin de Damas ; et il entend, il voit, il sent, il est engendré par ce qu’il engendre ; il s’ouvre tout entier à la conception de son Dieu, que le feu darde sur son âme, et dont elle le pénètre comme à la pointe d’un glaive rougi à blanc.
 
 Ce tourbillon emporte le sens même du mouvement, parce qu’il souffle sur le temps comme un grand vent sur la fleur de pissenlit. L’excès de la vitesse aplanit la totalité du temps : tout est profondeur, sous la pellicule éclatante d’un éternel et redoutable apaisement. Là, tout s’explique ; et là, tout est conçu comme expliqué. L’homme n’est plus rien que sa passion parfaite, cette connaissance qui passe de bien loin la perfection du désir. Il n’est plus rien de soi, parce qu’il est la conscience de son monde. Il est sa propre fin, il en est pénétré, et il la pénètre. Il n’est plus le misérable volant de l’énergie qui l’anime ; il se fond dans cette énergie même, il en est le noyau, le centre stable et l’explosion universelle.
 
-Les témoins de l’extase comptent par minutes et par secondes, ce que le sujet sacré ne saurait pas compter, sans l’anéantir avec soi-même. Mahomet disait qu’en un de ces instants, il déplaçait les montagnes et empilait les siècles, pour en faire la coupe unique où il buvait. Dostoïevski a pratiqué ces excès. Il en avait l’angoisse. Crainte qui se double d’une terreur mystique, dans l’ordinaire de la vie : non pas seulement parce qu’on attend le retour de l’extase ; mais parce que l’âme qui a visité la profondeur ne peut plus vivre que dans les grands fonds : elle y plonge tous les objets de la vie, toutes les pensées et tous les actes. La profondeur est sans repentance comme elle est sans pardon. Qui a senti une présence éternelle, ne veut rien connaître qu’en fonction de l’éternité. Et, tel il y aspire, tel il s’obstine à rêver, si on lui dit qu’il rêve.
+Les témoins de l’extase comptent par minutes et par secondes, ce que le sujet sacré ne saurait pas compter, sans l’anéantir avec soi-même. Mahomet disait qu’en un de ces instants, il déplaçait les montagnes et empilait les siècles, pour en faire la coupe unique où il buvait. Dostoïevski a pratiqué ces excès. Il en avait l’angoisse. Crainte qui se double d’une terreur mystique, dans l’ordinaire de la vie : non pas seulement parce qu’on attend le retour de l’extase ; mais parce que l’âme qui a visité la profondeur ne peut plus vivre que dans les grands fonds : elle y plonge tous les objets de la vie, toutes les pensées et tous les actes. La profondeur est sans repentance comme elle est sans pardon. Qui [p. 48] a senti une présence éternelle, ne veut rien connaître qu’en fonction de l’éternité. Et, tel il y aspire, tel il s’obstine à rêver, si on lui dit qu’il rêve.
 
 §
 
@@ -271,11 +372,11 @@ Jamais sa pensée ne bégaie, quoiqu’il semble : elle dénombre, elle palpe l
 
 Il faut qu’il débrouille le nœud des sensations et des mouvements obscurs, qui font le corps du sentiment dans les ténèbres. Il cherche tous les fils, un à un ; il les tient, à la fin ; mais toujours, il va de l’un à l’autre, en se dirigeant vers le bulbe de la racine. Un infaillible instinct lui sert de guide.
 
-Sa ligne paraît incertaine et lente : c’est la courbe vivante, faite de petites droites en nombre infini. C’est pourquoi Dostoïevski ne conte point : raconter, c’est tout de même déduire. Le dialogue seul, ou le colloque, peut rendre tous les moments, les incidents et les inflexions de la courbe intérieure. Les grandes œuvres de Dostoïevski se font elles-mêmes dans notre esprit, à mesure que nous les incarnons à notre rêve. Elles naissent de toutes les touches et de toutes les nuances qu’elles peignent en nous. On ne comprend Dostoïevski, chacun qu’à raison de sa propre vie intérieure. Jamais poète ne donna moins à l’entendement seul et à la simple notion. Ses chefs-d’œuvre sont des moments, que le dialogue épuise, en épuisant totalement les caractères : moments choisis, d’ailleurs, où toute une vie fait masse, à peine reliés les uns aux autres par un brin de récit.
+Sa ligne paraît incertaine et lente : c’est la courbe vivante, faite de petites droites en nombre infini. C’est pourquoi Dostoïevski ne conte point : raconter, c’est tout de même déduire. Le dialogue seul, ou le colloque, peut rendre tous les moments, les incidents et les inflexions de la courbe intérieure. Les grandes œuvres de Dostoïevski se font elles-mêmes dans notre esprit, à mesure que nous les incarnons à notre rêve. Elles naissent de toutes les touches et de toutes les nuances qu’elles peignent en nous. On ne comprend Dostoïevski, [p. 49] chacun qu’à raison de sa propre vie intérieure. Jamais poète ne donna moins à l’entendement seul et à la simple notion. Ses chefs-d’œuvre sont des moments, que le dialogue épuise, en épuisant totalement les caractères : moments choisis, d’ailleurs, où toute une vie fait masse, à peine reliés les uns aux autres par un brin de récit.
 
 La descente de Dostoïevski dans les émotions inconnues tient du calcul et de la découverte. Elle est toute en pressentiments, en essais, en allusions, en prodromes, les uns prochains, les autres qui se perdent dans un éloignement immense, mais dont l’approche est certaine, dès qu’ils ont paru poindre à l’horizon de la conscience. Et le ciel de l’inquiétude règne au-dessus de la forêt. L’insomnie y erre avec ces bonds lassés qui la jettent, parfois, dans les trous d’un sommeil accablant. Là se forme le rêve, où le moi, de plus en plus aigu, recule de plus en plus dans l’ombre, pour soi-même. Alors, ce moi souffrant est comme le point d’ardeur sacrifiée, le sommet qui projette tout le cône de la vision ; et l’univers entier de l’émotion entre dans les secteurs de la lumière. Pour bien lire Dostoïevski, il faudrait se souvenir de ce qu’on ne connaît pas encore : la passion fait ainsi, qui, dès la première vue, pressent dans l’objet aimé tout ce qu’elle en ignore : et mille traits, qui échappent d’abord, entrent pourtant dans l’âme qui butine et qui mire l’objet de sa passion. De tous les poètes, Dostoïevski est celui que je peux le plus et toujours mieux relire.
 
-Il se peut que la maladie ait préparé Dostoïevski à ces états les plus rares de l’intuition, où l’élément pensant et l’élément sensible naissent l’un de l’autre, où l’on touche dans le sentiment la pensée à l’état naissant, où le sentiment se lève, comme l’aube douloureuse, dans le chaos nocturne des sensations.
+Il se peut que la maladie ait préparé Dostoïevski à ces états les plus rares de l’intuition, où l’élément pensant et l’élément sensible naissent l’un de l’autre, où [p. 50] l’on touche dans le sentiment la pensée à l’état naissant, où le sentiment se lève, comme l’aube douloureuse, dans le chaos nocturne des sensations.
 
 D’abord, l’absence de soi.
 
@@ -291,7 +392,7 @@ La vie entière est cette femme voilée, que l’homme cherche, dont il fait son
 
 Voilà cette pâleur, ce tremblement qui précède l’embrassement de l’époux. Et sa crainte, peut-être, et son dégoût. Voilà l’homme voué à la connaissance : il est d’abord cadavre à soi-même. Sa chair éclate en rébellion, et se dissocie d’avec lui : elle se fait discorde. Elle bave, elle se vide, elle vomit ; elle s’étrangle, elle se souille ; elle veut fuir l’esclavage qu’elle pressent. Elle ne veut pas se perdre dans le voyage des ténèbres ardentes. Et, parce qu’elle résiste, *elle est abandonnée*.
 
-Ô terreur ! Elle est laissée là, comme une guenille vile, par l’âme au seuil de la connaissance. Elle est là, comme une peau de rat, crevé de la peste, dans une rue de Chine ; et la foule est autour, le peuple des hommes ou le peuple des vers.
+Ô terreur ! Elle est laissée là, comme une guenille [p. 51] vile, par l’âme au seuil de la connaissance. Elle est là, comme une peau de rat, crevé de la peste, dans une rue de Chine ; et la foule est autour, le peuple des hommes ou le peuple des vers.
 
 Et quand la chair retrouve l’esprit, qu’il daigne rentrer en elle, et la combler de sa présence — *ô Dieu, je te recouvre !* — la serve conscience hésite : elle va lentement, par le dédale ; elle vacille, comme épuisée ; elle tâte les murs de la prison ; elle compte les pierres, et les mousses, et les araignées, et les insectes hideux, et les larves dans les fentes. Elle reconnaît son chemin, en ne négligeant pas un signe, en renouvelant les plus humbles démarches par l’ingénuité des pas qu’elle tente : elle découvre, comme si elle venait de naître, ce qu’elle a connu et pratiqué naguère, mais dont elle a perdu le souvenir.
 
@@ -299,7 +400,7 @@ Et telle est aussi l’allure de Dostoïevski, quand il explore un sentiment ou 
 
 Ils sont redoutables, ces moments qui ont le goût et le sens de l’éternel. Et il est fatal qu’une sorte de mort suive un instant de vie divine. Il faut au moins payer d’une mort temporaire ce vol au delà du temps. Il faut perdre connaissance, pour racheter la terrible faveur d’avoir eu, un moment, la toute connaissance.
 
-Au fond, il n’est pas vrai qu’on puisse tenir l’équilibre entre la chair et l’esprit. Toujours l’un des deux l’emporte. Dans tous les grands poètes, la matière est vaincue. Plus ils aiment la chair, plus ils la craignent. Ou bien, ils s’en défient. En vérité, qu’est-ce donc qu’un art qui n’est pas idéaliste ? Mais qu’est-ce même qu’une pensée ?
+Au fond, il n’est pas vrai qu’on puisse tenir l’équilibre entre la chair et l’esprit. Toujours l’un des deux [p. 52] l’emporte. Dans tous les grands poètes, la matière est vaincue. Plus ils aiment la chair, plus ils la craignent. Ou bien, ils s’en défient. En vérité, qu’est-ce donc qu’un art qui n’est pas idéaliste ? Mais qu’est-ce même qu’une pensée ?
 
 §
 
@@ -307,7 +408,7 @@ Comme il est en amour, voilà le grand secret de l’homme, et que l’artiste c
 
 De livre en livre, Dostoïevski fait un ménage bizarre avec les femmes. Quelles noces tristes et ardentes que les siennes ! Je cherche en lui la clé de ses chefs-d’œuvre. Sa vie n’a pas osé tout ce que ses œuvres accomplissent. Ses œuvres n’ont plus d’obscurité, quand on les éclaire de sa vie.
 
-Il avait fait un mariage étrange, en Sibérie, avec la veuve d’un médecin, une femme malheureuse et déjà un peu vieillie : mariage comme on en voit dans ses romans, noces de la compassion et du délire, un mélange de pleurs, d’hystérie, de souffrances et de remords. Dostoïevski et ses héros se marient comme on choisit la plus longue torture en tous les genres de supplices. Il s’agit de prendre la croix, et souvent sans espoir.
+Il avait fait un mariage étrange, en Sibérie, avec la veuve d’un médecin, une femme malheureuse et déjà un peu vieillie : mariage comme on en voit dans ses romans, noces de la compassion et du délire, un mélange de pleurs, d’hystérie, de souffrances et de remords. Dostoïevski et ses héros se marient comme on choisit la plus longue torture en tous les genres de [p. 53] supplices. Il s’agit de prendre la croix, et souvent sans espoir.
 
 Le désir n’y est qu’un attrait de plus au sacrifice. La chair, même faible, ne cherche pas son plaisir, mais son épreuve et sa tristesse.
 
@@ -317,7 +418,7 @@ Il a, pour les femmes, une tendresse brûlante et douloureuse. On dirait qu’il
 
 Un désir d’elles comme infini, et une crainte d’y toucher, une terreur d’y satisfaire. Une peur d’elles toutes est en lui, et c’est par là surtout qu’elles l’attirent. Il ne pouvait sans doute pas se passer de la présence féminine ; et sans pouvoir faire, en rien, le bonheur d’une femme, il lui fallait rêver qu’une femme fît le sien.
 
-Son premier mariage est affreux : il pue la laideur et le taudis. C’est un amour grabataire. Là, Dostoïevski a voulu son propre sacrifice. Il a cherché un châtiment ; il a expié un péché que je sens, que je vois, et que je ne veux pas dire.
+[p. 54] Son premier mariage est affreux : il pue la laideur et le taudis. C’est un amour grabataire. Là, Dostoïevski a voulu son propre sacrifice. Il a cherché un châtiment ; il a expié un péché que je sens, que je vois, et que je ne veux pas dire.
 
 Plus tard, à peine veuf de cette veuve, il prend pour femme une jeune fille. Il a la passion des jeunes filles, et nul n’a su jusqu’où. Il est de ceux pour qui l’innocence et la prime jeunesse sont la fleur dans la fleur, la mandarine dans l’orange, et l’amour de l’amour.
 
@@ -327,7 +428,7 @@ Je considère avec terreur la vie d’une femme avec un tel homme, et la vie d�
 
 De tels hommes, leur joie est toujours muette, tant elle compte peu. La douleur seule est éloquente.
 
-Il faut qu’une femme souffre avec lui. Il le faut, dis-je ; parce qu’il sait que telle est sa vocation, si elle est vraiment femme. Il faut qu’elle souffre ; et il faut, lui, qu’il souffre de la faire souffrir. Ainsi se reconnaissent les sexes, et ils s’aiment à la fin. L’amour est inné à cette pratique. Sans quoi, le plaisir égoïste masque tout.
+Il faut qu’une femme souffre avec lui. Il le faut, dis-je ; parce qu’il sait que telle est sa vocation, si elle est [p. 55] vraiment femme. Il faut qu’elle souffre ; et il faut, lui, qu’il souffre de la faire souffrir. Ainsi se reconnaissent les sexes, et ils s’aiment à la fin. L’amour est inné à cette pratique. Sans quoi, le plaisir égoïste masque tout.
 
 Quelle patience, dans une femme, pour supporter la souffrance qui naît d’un tel homme ! La patience d’une femme est sa force. Sa bonté, sa vertu. Quel courage, en elle, pour garder sa foi à la vie ! Pour lui, si elle l’aime, il faut qu’elle y ait foi, l’eût-elle perdue pour elle-même. Elle ne peut pas trahir la volonté d’un tel homme ; elle ne peut pas oublier l’enseignement unique de son œuvre : que la foi dans la vie, coûte que coûte, est mère inépuisable de toute beauté.
 
@@ -337,7 +438,7 @@ Il est dur d’être femme. Mieux la vaut être pourtant, qu’une de ces grosse
 
 Parce qu’il les a vu souffrir, et qu’il a fait souffrir les femmes, tout en souhaitant avec passion de les élever et de les guérir, Dostoïevski les connaît mieux qu’un autre.
 
-Il les voit tantôt cruelles comme le reproche de la chair, tantôt plus douces que le lait nourricier dans la bouche, mais toujours toutes folles : folles d’égoïsme, ou folles de se donner, folles de tuer l’homme, ou folles de s’immoler à lui.
+Il [p. 56] les voit tantôt cruelles comme le reproche de la chair, tantôt plus douces que le lait nourricier dans la bouche, mais toujours toutes folles : folles d’égoïsme, ou folles de se donner, folles de tuer l’homme, ou folles de s’immoler à lui.
 
 Il connaît leur passion unique, cette attente éternelle où elles s’agitent : elles sont là, toujours la même Ève endormie, qui attend que le doigt de son Dieu lui communique l’étincelle, et l’appelle à la vie.
 
@@ -345,7 +446,7 @@ Et dans cette éternelle attente, il devine toujours leur éternelle déception,
 
 Il a donc soupçonné leur ardeur cruelle, ces rancunes glacées qui menacent le foyer de la tendresse et du désir. Il a laissé comme une ébauche de cette âme sensuelle, de ces pudeurs perverses, de cette luxure innocente et virginale, qui tremblent dans le sentiment des jeunes filles, et que les fureurs de la femme coupable attisent comme un inextinguible regret.
 
-Tout est passif en elles. Leur sacrifice a parfois la violence d’un appel égoïste à la violence qu’elles repoussent. Elles mettent, à être prises, une espèce de brûlante complaisance, pour en faire plus tard un reproche sans pitié. Elles sont bien, dans leurs parfums acides, la fleur qui exige le pollen, et qui réclame d’être fécondée, tandis qu’elle a l’illusion de s’y résigner seulement. Elles sont aussi le fruit qui espère le soleil pour mûrir ; et qui veut maudire la maturité, dont sa pulpe est avide.
+Tout est passif en elles. Leur sacrifice a parfois la violence d’un appel égoïste à la violence qu’elles repoussent. Elles mettent, à être prises, une espèce de brûlante complaisance, pour en faire plus tard un reproche sans pitié. Elles sont bien, dans leurs parfums acides, la fleur qui exige le pollen, et qui réclame d’être fécondée, tandis qu’elle a l’illusion de s’y résigner [p. 57] seulement. Elles sont aussi le fruit qui espère le soleil pour mûrir ; et qui veut maudire la maturité, dont sa pulpe est avide.
 
 Attendre, toujours attendre ! pour n’être jamais exaucée ! Telle est la femme.
 
@@ -357,13 +458,13 @@ Tous ces hommes, en lui, et toutes ces femmes, sont, chacun totalement soi-même
 
 Dostoïevski, si divers et si un, conçoit l’amour avec deux ou trois femmes, ou plusieurs : car il y a en lui deux ou trois ou plusieurs hommes pour toute femme qu’il aime. Soit qu’il la désire en sa chair, soit qu’il voue en elle un culte à quelque rare idole ou à la vierge. Profusion de l’amour, partage qui répond à un besoin puissant et mystérieux. Il lui faut l’âme, avec la chair ; avec la joie, il lui faut les larmes. Et dans l’ardeur de la femme en fruit, il lui faut aussi la jeunesse, la fleur ou l’enfance même.
 
-Il n’est pas loin d’admettre deux ou trois hommes pour la même femme, parce qu’il les trouve en lui ; et tous les trois, en lui, ont besoin de la femme qu’il aime. C’est de ce fond obscur que se lèvent les héros étranges de ses livres : à tous ensemble, dans le même amour, ils n’en font qu’un, qui est lui, Dostoïevski. De là, cette patiente analyse, qui ne considère une face du caractère qu’en fonction des autres faces. De là, enfin, l’accord dans la vie, et surtout dans l’extrême amour, de ce qui est contrariété inintelligible pour l’esprit.
+Il n’est pas loin d’admettre deux ou trois hommes pour la même femme, parce qu’il les trouve en lui ; et tous les trois, en lui, ont besoin de la femme qu’il aime. C’est de ce fond obscur que se lèvent les héros étranges de ses livres : à tous ensemble, dans le même amour, ils n’en font qu’un, qui est lui, Dostoïevski. De là, cette [p. 58] patiente analyse, qui ne considère une face du caractère qu’en fonction des autres faces. De là, enfin, l’accord dans la vie, et surtout dans l’extrême amour, de ce qui est contrariété inintelligible pour l’esprit.
 
 Le désir de cet homme pour la jeune fille tremble, comme un œillet de feu dans un parterre d’épis et de lourdes corolles. La passion de l’innocence, l’élan vers la forme virginale, cette essence d’ardeur, si puissante et si subtile, qu’une goutte répandue en parfume tout autre amour, et se révèle jusque dans l’amour le plus infâme, jamais Dostoïevski n’y résiste. D’ailleurs, la jeune fille n’est qu’en nous.
 
 Selon moi, il cherche la vierge en toute femme ; il ne peut aimer qu’elle. Cette prédilection l’emporte ; elle le ravit au troisième ciel, ou elle le fait descendre jusqu’à cette fureur vernale, où la convoitise de l’homme s’adresse à l’enfance. Il y va, non par vice, mais par vertu de passion pèlerine. Ô que je ferai peu comprendre cet excès aux serfs du brutal appétit.
 
-Dans l’homme insatiable d’amour, une passion palpite, qui domine sur tous les désirs : d’avoir un amour, où toutes les amours se confondent et s’enlacent. Il est femme et il est homme ; il est amant et il est père ; il est de chair pour son âme en folie ; il est tout âme pour le délire de sa chair. Et il veut l’innocence, parce qu’entre toutes les essences de l’amour, elle est irréparable. Il me souvient de Wagner, qui penche, avec un zèle du même ordre, à multiplier l’amour des amants par la parenté, et qui ne s’arrête pas aux degrés défendus. L’amant est le frère de son amante. Siegfried est presque le fils de sa bien-aimée, et pensant à elle, toujours il pense à sa mère. Kundry vole un baiser filial aux lèvres de Parsifal pantelant.
+Dans l’homme insatiable d’amour, une passion palpite, qui domine sur tous les désirs : d’avoir un amour, où toutes les amours se confondent et s’enlacent. Il est femme et il est homme ; il est amant et il est père ; il est de chair pour son âme en folie ; il est tout âme pour le délire de sa chair. Et il veut l’innocence, parce qu’entre toutes les essences de l’amour, elle est irréparable. Il me souvient de Wagner, qui penche, avec un zèle du même ordre, à multiplier l’amour des amants par la parenté, et qui ne s’arrête pas aux degrés défendus. L’amant est le frère de son amante. Siegfried est presque le fils de sa bien-aimée, et [p. 59] pensant à elle, toujours il pense à sa mère. Kundry vole un baiser filial aux lèvres de Parsifal pantelant.
 
 On me dirait de Dostoïevski qu’il a fait ménage avec une petite fille, je n’en aurais point de surprise. Et j’en suis sûr, si laissant ici le plan des faits visibles, j’entr’ouvre les annales de l’homme secret.
 
@@ -373,7 +474,7 @@ Dostoïevski est bigame, pour le moins. Je ne parle que des intentions. La passi
 
 La pitié pour la femme qu’on aime moins qu’on n’est aimé est une terrible passion. Elle mène, parfois, à la mort plus sûrement que l’autre. Ainsi, l’ardeur du sacrifice de soi passe infiniment l’ardeur que l’on met à se sacrifier les autres.
 
-Il les voudrait toutes les deux : l’une pour lui, et lui pour l’autre encore. Taciturne secret que Dostoïevski confesse : se donner à la femme qui nous aime et qui attend de nous son salut ; et prendre la femme que nous aimons, dont nous attendons la joie ; celle que la passion fait vivre et celle qui la tue. N’est-ce point, au soir ténébreux de *l’Idiot*, les deux hommes, le mari et l’amant, la victime et le bourreau, que l’on voit veiller la même femme, qui fut double et qui est morte, victime elle aussi et bourelle ? À la fin, la joie qu’on exige et le salut qu’on dispense se confondent dans l’insondable peine.
+Il les voudrait toutes les deux : l’une pour lui, et lui pour l’autre encore. Taciturne secret que Dostoïevski confesse : se donner à la femme qui nous aime et qui attend de nous son salut ; et prendre la femme que nous aimons, dont nous attendons la joie ; celle que la passion fait vivre et celle qui la tue. N’est-ce point, au soir ténébreux de *l’Idiot*, les deux hommes, le mari [p. 60] et l’amant, la victime et le bourreau, que l’on voit veiller la même femme, qui fut double et qui est morte, victime elle aussi et bourelle ? À la fin, la joie qu’on exige et le salut qu’on dispense se confondent dans l’insondable peine.
 
 §
 
@@ -385,7 +486,7 @@ Pour qu’un homme et une femme se puissent souffrir, il faut qu’ils souffrent
 
 L’accord ne vient que du sacrifice. Celui qui aime le plus, souffre le plus. À l’ordinaire, la femme reçoit la part douloureuse ; et souvent, elle choisit d’en jouer le rôle. Mais le meilleur homme ne le lui laisse pas.
 
-En amour, le cœur est trop avili, s’il ne souffre. La souffrance seule nous rétablit dans notre dignité d’homme. Quel est l’amant profond qu’Amour n’abaisse pas au pardon des pires offenses ? Il faut grandement souffrir de la femme, pour rester digne de soi dans l’amour qu’on lui consent, et même dans l’amour qu’elle nous accorde.
+[p. 61] En amour, le cœur est trop avili, s’il ne souffre. La souffrance seule nous rétablit dans notre dignité d’homme. Quel est l’amant profond qu’Amour n’abaisse pas au pardon des pires offenses ? Il faut grandement souffrir de la femme, pour rester digne de soi dans l’amour qu’on lui consent, et même dans l’amour qu’elle nous accorde.
 
 Et ce n’est pas assez des natures qui s’opposent, dans l’homme et dans la femme. Quand les cœurs sont complices, c’est le destin qui ne l’est pas. La misère, la maladie, le deuil, tout ce qui menace chaque homme sous un masque fatal, dans l’amour se démasque, et, entre amants, pour l’un prend visage de l’autre.
 
@@ -399,7 +500,7 @@ Le mystère de l’amour est celui de la douleur même. Je ne crois que les amou
 
 Les Anciens ignoraient la douleur, puisqu’ils croyaient la vaincre. Et nous, nous devons la sauver.
 
-La douleur n’est point le lieu de notre désir, mais celui de notre certitude. Les Anciens sont trop charnels. Je ne prétends pas que nous devions faire élection de la douleur. Tant s’en faut, qu’on doit tout faire pour s’en tirer. Mais il faut la connaître. L’homme véritable n’est pas le maître de sa douleur, ni le fuyard, ni l’esclave : il en doit être le sauveur.
+La douleur n’est point le lieu de notre désir, mais [p. 62] celui de notre certitude. Les Anciens sont trop charnels. Je ne prétends pas que nous devions faire élection de la douleur. Tant s’en faut, qu’on doit tout faire pour s’en tirer. Mais il faut la connaître. L’homme véritable n’est pas le maître de sa douleur, ni le fuyard, ni l’esclave : il en doit être le sauveur.
 
 Sur la passion chrétienne qui a tant donné d’échos et de profondeur à la vie, c’est à nous d’élever une vie nouvelle. La grandeur seule en fera la joie. Car, où est la vie, est aussi la joie, même dans les supplices. Vivre, c’est avoir joie, à quelque prix que ce soit. Ni la grandeur, ni la beauté ne sont valables sans souffrance. Ainsi l’homme ne va plus sans une tristesse intérieure, qui donne du prix à tout ce qu’il sent comme la rosée des larmes à un merveilleux visage.
 
@@ -410,7 +511,7 @@ Au lieu de rien détruire, il faut tout accomplir en nous, et y tout achever.
 La passion chrétienne, s’il fallait la justifier, je dirais qu’elle a créé l’amour, par le prix infini que la douleur y attache. L’art est un excès du même ordre, si on le compare au jeu. L’amour n’est qu’une flamme jeune, qui brille et qui se consume, chez les Anciens. Notre amour est un feu qui dure, et qui exige de durer, un brasier qui ranime ses flammes à mesure qu’il les dévore, une ardeur qui nourrit toute la vie. L’Amour des Anciens n’est que l’enveloppe du nôtre : aux sens est ajouté le cœur.
 
 1.  *Di quella sozza e scapigliata fante,  *
-    *Che là si graffia con l’unghie merdose,  *
+    *Che [p. 63] là si graffia con l’unghie merdose,  *
     *Ed or s’accoscia, ora è in piedi stante.*
 
     *Inf.*, XVIII, 44.
@@ -424,19 +525,19 @@ Vous ne savez pas jusqu’où peut aller l’amour de la vie dans les êtres pro
 
 L’amour de l’amour fera, d’un homme à la Dostoïevski, le bourreau d’une femme et le jouet d’une autre. Mais, pour toutes les deux, il n’aura que des caresses dans l’âme, et toutes de son sang.
 
-La passion de l’innocence le poussera, peut-être, à vivre en amant avec une petite fille. Non pour la corrompre, que le ciel en soit témoin ! pour approcher sa fraîche pureté et s’y purifier soi-même ; pour la connaître : on ne connaît que dans la possession, et toute possession touche au crime, hélas ; pour l’accroître de ses propres larmes, cette adorable innocence. Enfin, pour y retrouver la sienne.
+[p. 64] La passion de l’innocence le poussera, peut-être, à vivre en amant avec une petite fille. Non pour la corrompre, que le ciel en soit témoin ! pour approcher sa fraîche pureté et s’y purifier soi-même ; pour la connaître : on ne connaît que dans la possession, et toute possession touche au crime, hélas ; pour l’accroître de ses propres larmes, cette adorable innocence. Enfin, pour y retrouver la sienne.
 
 Jamais assez de bonheur ! Jamais assez de joie ! Et toujours dans la tendresse. Et le rire dans les larmes. Car où est-il le bonheur, sinon dans la folie de tout ce qu’il nous coûte ? L’âme souffrante est seule égale à cet insatiable appétit. Et elle n’est point, si d’abord elle ne soupire.
 
 A-t-il des regrets et des remords, Dostoïevski, lui qui va si loin dans l’art cruel de se connaître ? Il s’en donne toute l’apparence. Mais remords est un gros mot, qui cache ce qu’il devrait définir. Dostoïevski a le désespoir de ne jamais atteindre ce plein de la passion qu’il poursuit. Suave désespoir, déception terrible, espace du désaveu, déserts de l’entier délaissement de soi-même. L’unique passion est, en somme, la passion de la plénitude.
 
-Un artiste créateur voudrait presque participer, de moment en moment, à la création universelle. C’est pourquoi il se déteste, en vain, lui-même à l’infini : il ne se méprise pas. Il peut, au contraire, mépriser beaucoup les autres : et sans jamais les détester, pourtant. Il est, en lui, une ardeur éternelle pour le noyau du fruit. Tous les crimes pourront hanter son âme : elle ne saurait rien perdre de sa pure volonté, qui est de ne pas nuire, ni de sa primitive convoitise, qui est l’innocence, après tout. Elle n’aspire qu’à saisir l’objet vivant, à l’adorer en lui-même, à le posséder jusqu’à le détruire. Enfin, je dirai qu’elle veut le tuer, cet objet d’amour, pour le recréer ensuite aux dépens de sa propre vie.
+Un artiste créateur voudrait presque participer, de moment en moment, à la création universelle. C’est pourquoi il se déteste, en vain, lui-même à l’infini : il ne se méprise pas. Il peut, au contraire, mépriser beaucoup les autres : et sans jamais les détester, pourtant. Il est, en lui, une ardeur éternelle pour le noyau du fruit. Tous les crimes pourront hanter son âme : elle ne saurait rien perdre de sa pure volonté, qui est de ne pas nuire, ni de sa primitive convoitise, [p. 65] qui est l’innocence, après tout. Elle n’aspire qu’à saisir l’objet vivant, à l’adorer en lui-même, à le posséder jusqu’à le détruire. Enfin, je dirai qu’elle veut le tuer, cet objet d’amour, pour le recréer ensuite aux dépens de sa propre vie.
 
 Dostoïevski n’est pas du tout Rousseau étalant ses misères, et bravant à mesure qu’il dit : « Vous êtes plus misérables que moi ; et je vaux mieux que vous, du moins en ce que je vous montre que je ne vaux rien. »
 
 Pour lui, Dostoïevski, il vaut un grand prix ; et tous valent le leur. Il touche le fond, qui est la valeur même de la vie, comme au-dessous des océans, pourvu qu’on jette assez la sonde, c’est toujours la solidité immuable de la terre ; et toutes les mers ne sont qu’une robe de rosée sur l’écorce.
 
-Dostoïevski ne réprouve que la méchanceté sans amour. Le désir lui est sacré, pour peu qu’il porte flamme : le désir même impur. Pour lui, il n’y a rien de médiocre en soi : parce qu’en lui, même les forfaits de la chair, tout est cœur et âme, ou, du moins, en recèle. Rien n’est vil, à ses yeux, sur la terre, que les peuples et les hommes sans âme. Verser dans tous les péchés, au besoin, pour être capable de les tous expier, les eût-on même caressés, dans le brasier que le cœur alimente. Où est l’amour, là est la vie, encore un coup. Où est la vie, là est le bien. Voilà pourquoi il est si bon d’expier l’erreur incluse au crime : tout châtiment est injuste, et l’œuvre du démon dans celui qui l’inflige. Juste et salutaire, dans le coupable qui l’accepte : car son cœur le réclame. Ou avoir la force de se punir soi-même, ou être puni. La vie, perdue dans la faute, se retrouve dans l’expiation. Le crime égare le cœur, et n’a peut-être pas d’autre horreur que cet égarement.
+Dostoïevski ne réprouve que la méchanceté sans amour. Le désir lui est sacré, pour peu qu’il porte flamme : le désir même impur. Pour lui, il n’y a rien de médiocre en soi : parce qu’en lui, même les forfaits de la chair, tout est cœur et âme, ou, du moins, en recèle. Rien n’est vil, à ses yeux, sur la terre, que les peuples et les hommes sans âme. Verser dans tous les péchés, au besoin, pour être capable de les tous expier, les eût-on même caressés, dans le brasier que le cœur alimente. Où est l’amour, là est la vie, encore un coup. Où est la vie, là est le bien. Voilà pourquoi il est si bon d’expier l’erreur incluse au crime : tout châtiment est injuste, et l’œuvre du démon dans celui qui l’inflige. Juste et salutaire, dans le coupable qui l’accepte : car son cœur le réclame. Ou avoir la force de se punir soi-même, ou être puni. La vie, perdue dans la faute, se [p. 66] retrouve dans l’expiation. Le crime égare le cœur, et n’a peut-être pas d’autre horreur que cet égarement.
 
 Dostoïevski a souvent paru méchant homme, et il a passé pour envieux. Un être trop aigu semble toujours méchant. La force blesse. Le regard qui pénètre les cœurs est un poignard pour eux : on lui en veut de la piqûre, fût-il de la pointe la plus fine, et quand il l’émousserait dans l’effusion des plus tendres larmes. Les hommes refusent d’être devinés. Encore moins acceptent-ils qu’on les révèle à eux-mêmes. On ne les dépouille pas sans leur faire violence ; et ils gémissent de se reconnaître. Dostoïevski ne ménage rien. Le mensonge, qui est au fond de la nature humaine, l’irrite jusqu’à la rage. Il est celui qui se mesure avec tout vainqueur selon le monde, quel qu’il soit ; et il le frappe, il l’atterre, il l’écorche vif. Il condamne tous ceux qui osent porter condamnation sur la créature. Il ne juge que les juges.
 
@@ -444,7 +545,7 @@ Fait pour la solitude, ou pour tout un peuple, mais non pour se plier au goût d
 
 Il pouvait être exquis ou cynique, par un désir égal d’être soi-même, de plaire à qui lui plaisait, et de déplaire à qui ne lui aurait plu jamais. Et comme il traitait les gens tête à tête, le public est traité par ses livres.
 
-Piqué d’amour-propre, dans l’extrême ivresse de ses sentiments, plutôt que dans l’orgueil de ses pensées, il se portait à cet excès qui offense le plus les autres : qui est, eux présents, de les oublier. Ou bien, s’il pouvait croire à leur sympathie, il les associait à sa passion, il se les y incorporait, il les baignait dans le torrent de sa ferveur. Perdant toute retenue, avec un sens raffiné pourtant de la mesure sentimentale, il ne prétendait pas convaincre, mais faire aimer l’objet de son amour ; et, sans doute, il y mettait d’autant plus de caresse ou de violence, qu’un tel désir enveloppe la convoitise que l’on a de tout amour. Alors, il précipite les paroles, il lève les vannes, il lâche les écluses de sa raison passionnée. Il est hagard. Il fait peur. Cet homme, au cœur désespéré d’amour, a les bonds et les griffes du chat tigre. Il en avait aussi les doux miaulements, les tendresses morbides et le velours. Ha, quel don des larmes, des saintes larmes ! Quel élan aux pleurs ! Comme il ouvre la source intarissable, la fontaine aux affligés, qui sont, dans le désert, tous les pèlerins du cœur, que la soif tourmente entre l’aridité du ciel et la sécheresse des sables !
+[p. 67] Piqué d’amour-propre, dans l’extrême ivresse de ses sentiments, plutôt que dans l’orgueil de ses pensées, il se portait à cet excès qui offense le plus les autres : qui est, eux présents, de les oublier. Ou bien, s’il pouvait croire à leur sympathie, il les associait à sa passion, il se les y incorporait, il les baignait dans le torrent de sa ferveur. Perdant toute retenue, avec un sens raffiné pourtant de la mesure sentimentale, il ne prétendait pas convaincre, mais faire aimer l’objet de son amour ; et, sans doute, il y mettait d’autant plus de caresse ou de violence, qu’un tel désir enveloppe la convoitise que l’on a de tout amour. Alors, il précipite les paroles, il lève les vannes, il lâche les écluses de sa raison passionnée. Il est hagard. Il fait peur. Cet homme, au cœur désespéré d’amour, a les bonds et les griffes du chat tigre. Il en avait aussi les doux miaulements, les tendresses morbides et le velours. Ha, quel don des larmes, des saintes larmes ! Quel élan aux pleurs ! Comme il ouvre la source intarissable, la fontaine aux affligés, qui sont, dans le désert, tous les pèlerins du cœur, que la soif tourmente entre l’aridité du ciel et la sécheresse des sables !
 
 §
 
@@ -452,7 +553,7 @@ La force du style emporte tout. Mais la profondeur du sentiment enferme tout, et
 
 Avoir les mêmes larmes ! ne serait-ce pas le dernier mot de l’art ? Les cœurs musiciens sauront m’entendre.
 
-Je dirai que la dureté de Dostoïevski à l’égard des étrangers et des Juifs est une raison de style : Ils n’ont pas les mêmes larmes. Il déteste tous les peuples de l’Ouest ; il se moque de l’Occident. Forcé de vivre en Suisse, en France ou en Allemagne, il étouffe. Tout lui est vide, quand il quitte la Russie. Il se venge sur les étrangers du dégoût et de l’ennui, qu’il respire avec eux. Mais il est capable, à Pétersbourg ou à Moscou, de leur rendre justice. Il les veut employer au bien de la Russie, à la condition qu’ils s’y prêtent. Or, ils s’y refusent, et même ils haïssent les larmes russes, bien loin de mêler leurs pleurs aux pleurs de ce grand visage.
+Je dirai que la dureté de Dostoïevski à l’égard des étrangers et des Juifs est une raison de style : Ils n’ont pas les mêmes larmes. Il déteste tous les peuples de [p. 68] l’Ouest ; il se moque de l’Occident. Forcé de vivre en Suisse, en France ou en Allemagne, il étouffe. Tout lui est vide, quand il quitte la Russie. Il se venge sur les étrangers du dégoût et de l’ennui, qu’il respire avec eux. Mais il est capable, à Pétersbourg ou à Moscou, de leur rendre justice. Il les veut employer au bien de la Russie, à la condition qu’ils s’y prêtent. Or, ils s’y refusent, et même ils haïssent les larmes russes, bien loin de mêler leurs pleurs aux pleurs de ce grand visage.
 
 Voilà comment tout finit, chez Dostoïevski, par la condamnation des Juifs. Au lieu d’être Juifs en Russie, que ne sont-ils Russes en Judaïe ? Mais ils ne seraient plus. Entre Dostoïevski et les Juifs, il y a la même querelle qu’entre l’Ancien et le Nouveau Testament. Le second abroge l’autre, puisqu’il l’accomplit. Le mort enté sur le vivant corrompt le vivant.
 
@@ -464,19 +565,19 @@ Pourquoi joue-t-il ? Dans l’homme malheureux, qui est deux fois passionné, l
 
 J’ai souvent dit que la loterie, ou le coup de dés, me semble le plus honnête moyen de faire fortune. Pour ceux, il va de soi, qui n’ont point le génie à faire fortune. Et il est vrai qu’ils ne la font pas. La morale est donc satisfaite.
 
-Ceux qui ne croient pas au sort n’ont jamais regardé la vie. Le hasard est le nom public de la fatalité. Le jeu est la consultation populaire du destin. Œdipe joue sur la route de Thèbes. Oreste naît joué. Les Anciens, grands connaisseurs de l’action, n’ont pas de doute là-dessus. Ils en viennent jusqu’à tricher avec la chance, pour garder un atout contre la série noire : tel est le sage Polycrate de Samos, lequel fait en vain une part au malheur : comme il est juste, sa réserve ne le protège point. Le destin n’entend pas qu’on le flatte. Il punit l’un pour son humilité, et l’autre pour son insolence.
+Ceux qui ne croient pas au sort n’ont jamais regardé la vie. Le hasard est le nom public de la fatalité. Le jeu [p. 69] est la consultation populaire du destin. Œdipe joue sur la route de Thèbes. Oreste naît joué. Les Anciens, grands connaisseurs de l’action, n’ont pas de doute là-dessus. Ils en viennent jusqu’à tricher avec la chance, pour garder un atout contre la série noire : tel est le sage Polycrate de Samos, lequel fait en vain une part au malheur : comme il est juste, sa réserve ne le protège point. Le destin n’entend pas qu’on le flatte. Il punit l’un pour son humilité, et l’autre pour son insolence.
 
 Dostoïevski, inquiet en tout, devait avoir l’âme au jeu. Il jouait ses six derniers roubles, comme on sème dans les champs d’Eldorado, pour en récolter dix mille, payer toutes ses dettes et sortir de la gêne. Persuadé que le gain est toujours possible, pourvu que le destin y consente : il ne faut qu’un instant d’oubli, après tout ; il suffit que la male fortune regarde ailleurs, un clin d’œil, et l’on gagne. Bien pensé, et d’autant mieux que la sueur d’effroi fait encore la part de la mauvaise chance.
 
 Celui qui perd toujours n’a pas de raison pour ne pas toujours tenter l’aventure. L’orgueil le veut ainsi, et le sens du juste. Dans le joueur d’un certain ordre, il y a un homme passionné de justice. Toujours perdre l’irrite. En principe, on ne doit pas perdre plus souvent que l’on ne gagne. La foi s’en mêle, et l’on s’obstine. Cet amour-propre n’est pas ridicule, parce qu’il est fondé sur un culte ingénu de la vie. L’homme malheureux joue pour sortir du malheur ; mais il joue encore pour forcer le bonheur qui le fuit. Le jeu est une interrogation de la fortune. Et plus elle refuse de répondre, plus on l’interroge.
 
-Si je gagnais toujours, je voudrais jouer pour perdre. Comme il est plus ordinaire de toujours perdre, on joue pour gagner, ce soir ou demain, ou la semaine prochaine, ou quelque jour, enfin. Je gage, en jouant, que Dostoïevski priait.
+[p. 70] Si je gagnais toujours, je voudrais jouer pour perdre. Comme il est plus ordinaire de toujours perdre, on joue pour gagner, ce soir ou demain, ou la semaine prochaine, ou quelque jour, enfin. Je gage, en jouant, que Dostoïevski priait.
 
 §
 
 Qu’il manque de dignité avec noblesse ! Qu’il s’élève bien au-dessus des usages ! Comme il en tient justement compte, en n’en tenant pas compte, en faisant fi de ce qu’on attend de lui ! Quel profond honneur le dispense de satisfaire à l’honneur selon le monde, cette suite infinie de petites bassesses, que recouvre un masque d’impudence banale, peint aux couleurs d’une politesse propre à tout usage !
 
-L’honneur, dans la société moderne, n’est qu’une façade d’argent sur un palais où il n’y a plus rien, ni salles, ni meubles, ni chambre des époux : l’incendie a passé par là, et la maison est vide même du secret nuptial. Dostoïevski n’a point de part à cet honneur des salons et des capitales.
+L’honneur, dans la société moderne, n’est qu’une façade d’argent sur un palais où il n’y a plus rien, ni salles, ni meubles, ni chambre des époux : l’incendie a passé par là, et la maison est vide même du secret nuptial. Dostoïevski n’a point de part à cet honneur des salons et des [p. 71] capitales.
 
 Dostoïevski ne se cache pas pour pleurer. Il ne rougit pas de mendier. Il ne donne pas tant de valeur à l’argent. Il n’a pas tant de respect pour l’or, ni pour celui qu’il n’a pas, ni pour celui des autres. Il ne cède rien de son Dieu ; il ne trahit jamais ce que son Dieu exige de lui ; et voilà le véritable honneur. La Yancaille a peut-être le sien, après tout : le dollar et le bain froid.
 
@@ -484,7 +585,7 @@ Mais plutôt, Dostoïevski subit l’avanie que la turque fortune fait sans cess
 
 Il faudrait être bien bas pour le lui reprocher. Il a l’amour de la perfection : telle est la main qui le courbe. Travaillé par tant de maux, il sacrifie sa dignité selon le monde à sa mission selon l’esprit. Il ne serait pas le plus russe des Russes, s’il ne croyait à sa mission. Plus il accepte, moins il reçoit pour lui. Il s’inquiète d’être toujours en retard avec ses éditeurs ; mais il n’a pas honte d’être toujours en dette avec ses amis. Et s’il en souffre, il y trouve une occasion de servir encore.
 
-C’est qu’il n’arrive jamais à se satisfaire. Celui qu’on prend pour un Barbare, aime la perfection comme un artiste de France ou d’Athènes. Il se laisse abaisser aux yeux de tout le monde ; mais il ne saurait trahir l’œuvre qu’il porte.
+C’est qu’il n’arrive jamais à se satisfaire. Celui qu’on prend pour un Barbare, aime la perfection comme un artiste de France ou d’Athènes. Il se laisse abaisser [p. 72] aux yeux de tout le monde ; mais il ne saurait trahir l’œuvre qu’il porte.
 
 Par là, il me rappelle Wagner, une fois de plus. Et certes, en des arts si opposés, d’une matière si diverse et d’une forme si contraire, Wagner et Dostoïevski se touchent de plus près que pas deux autres. L’analyse de Wagner et celle de Dostoïevski procèdent du même fond. Les mêmes mouvements intérieurs, qui se combinent, s’enlacent, se nouent et se dénouent, la même volonté du cœur, ici et là, enveloppent un sentiment unique. Elles vivent d’émotion, et, en deux ordres différents, elles tendent à produire une émotion semblable.
 
@@ -492,9 +593,9 @@ Par là, il me rappelle Wagner, une fois de plus. Et certes, en des arts si oppo
 
 Les arbres ne sont pas de la même essence. Les feuillages diffèrent ; et les branches se dirigent vers des horizons contraires ; mais les racines sont communes.
 
-Je reconnais Wagner même au rire de Dostoïevski. Wagner n’a ri qu’une fois ; et sa joie, non pas sa gaîté, trempe dans l’émotion. Il n’y a pas l’ombre de gaîté dans le grand Russe. Pour moi, le comique énorme et douloureux de Dostoïevski me touche le plus. Lébédev, Marméladov, le père Karamazov, tant d’autres, figures étonnantes, d’une plénitude incomparable, à la Falstaff. Elle vient de l’amour, comme le reste. Ils s’aiment, ces bouffons ! ils s’aiment à fond, comme des monstres ou des enfants. Et ils aiment la vie, comme des saints. On peut donc les aimer, jusque dans le mépris qu’ils inspirent. À la vérité, Dostoïevski est un des croyants magnifiques à la beauté de ce monde, qui seraient capables de guérir les esprits fins de tout mépris, si l’on pouvait guérir la petitesse d’être petite, et la morale d’être étroite. Criminels ou ridicules, Dostoïevski est pour ses héros, comme il est pour tout ce qu’il anime. La vie, il n’a pas d’autre parti. Voilà la source d’un comique sans second, à mon goût : il n’est pas destructeur ; il est purgé de toute ironie. Il est net de tout blâme, même dans l’invective.
+Je reconnais Wagner même au rire de Dostoïevski. Wagner n’a ri qu’une fois ; et sa joie, non pas sa gaîté, trempe dans l’émotion. Il n’y a pas l’ombre de gaîté dans le grand Russe. Pour moi, le comique énorme et douloureux de Dostoïevski me touche le plus. Lébédev, Marméladov, le père Karamazov, tant d’autres, figures étonnantes, d’une plénitude incomparable, à la Falstaff. Elle vient de l’amour, comme le reste. Ils s’aiment, ces bouffons ! ils s’aiment à fond, comme des monstres ou des enfants. Et ils aiment la vie, comme des saints. On peut donc les aimer, jusque dans le mépris qu’ils inspirent. À la vérité, Dostoïevski est un des croyants magnifiques à la beauté de ce monde, qui seraient [p. 73] capables de guérir les esprits fins de tout mépris, si l’on pouvait guérir la petitesse d’être petite, et la morale d’être étroite. Criminels ou ridicules, Dostoïevski est pour ses héros, comme il est pour tout ce qu’il anime. La vie, il n’a pas d’autre parti. Voilà la source d’un comique sans second, à mon goût : il n’est pas destructeur ; il est purgé de toute ironie. Il est net de tout blâme, même dans l’invective.
 
-Marméladov, Lébédev, et toute la bande, tendres coquins, et chers cyniques, bouffons de la vie elle-même qui se contemple, dans les pleurs autant que dans le rire. Parce que Dostoïevski ne nie rien, même quand il détruit, ses bouffons affirment tout un monde qui n’a pas réussi, — mais qui, tout de même, a continué sa croissance dans la honte, le péché, la coquinerie, la crapule et les remords. Ils portent leur excuse avec eux ; et bien plus, leur privilège légitime. Ils sont sûrs, à la fois, de leur indignité et du droit qu’elle a, elle aussi, à vivre : je dirai même de sa prérogative en ce monde et dans l’autre ; car ils souffrent, ces luxurieux et ces ivrognes, soit qu’ils subissent les plus sales misères, soit qu’on les méprise et les haïsse. Quelle différence de Lébédev et Marméladov à Bouvard et Pécuchet, ces caricatures immortelles ! Ceux-là, on ne peut même pas les mépriser. Ils font d’abord rire, puis ricaner ; à la fin, leur comique est pareil à la chatouille interminable de la pensée : on crève d’ennui et d’énervement, à ce rire. Ils sont abstraits et mornes. Ils figurent la Science, et ses travaux à perpétuité. Marméladov et Lébédev sont si hommes, qu’ils sont justifiés. Dostoïevski dirait qu’il y a un Lébédev et un Marméladov en chaque père de famille, pour peu qu’il eût à vivre dans les conditions où ceux-là ont vécu. Ils ne sont pas dans la mort, ni impitoyablement condamnés, comme les deux secrétaires perpétuels de Flaubert, automates de l’universelle dérision.
+Marméladov, Lébédev, et toute la bande, tendres coquins, et chers cyniques, bouffons de la vie elle-même qui se contemple, dans les pleurs autant que dans le rire. Parce que Dostoïevski ne nie rien, même quand il détruit, ses bouffons affirment tout un monde qui n’a pas réussi, — mais qui, tout de même, a continué sa croissance dans la honte, le péché, la coquinerie, la crapule et les remords. Ils portent leur excuse avec eux ; et bien plus, leur privilège légitime. Ils sont sûrs, à la fois, de leur indignité et du droit qu’elle a, elle aussi, à vivre : je dirai même de sa prérogative en ce monde et dans l’autre ; car ils souffrent, ces luxurieux et ces ivrognes, soit qu’ils subissent les plus sales misères, soit qu’on les méprise et les haïsse. Quelle différence de Lébédev et Marméladov à Bouvard et Pécuchet, ces caricatures immortelles ! Ceux-là, on ne peut même pas les mépriser. Ils font d’abord rire, puis ricaner ; à la fin, leur comique est pareil à la chatouille interminable de la pensée : on crève d’ennui et d’énervement, à ce rire. Ils sont abstraits et mornes. Ils figurent la Science, et ses travaux à perpétuité. Marméladov et Lébédev sont si hommes, qu’ils sont justifiés. Dostoïevski dirait qu’il y a un Lébédev et un Marméladov en chaque père de famille, pour peu qu’il eût [p. 74] à vivre dans les conditions où ceux-là ont vécu. Ils ne sont pas dans la mort, ni impitoyablement condamnés, comme les deux secrétaires perpétuels de Flaubert, automates de l’universelle dérision.
 
 §
 
@@ -506,13 +607,13 @@ Comme il est libre, en dédaignant toute liberté politique ! Il sait que la li
 
 Il faut qu’un homme en vaille bien la peine, pour qu’il se donne à l’univers. Ou quel don ferait-il ? Qu’il tombe du plus haut, ou qu’il s’agenouille d’abord, s’il se couche enfin sur le corps de la terre, comme il le doit, c’est pour rendre à cette mère tous ses baisers et toutes ses larmes, un grand amour et une grande joie. Tout donner enfin n’est pas assez, si l’on ne donne beaucoup.
 
-Dostoïevski exalte le moi pour en faire à la vie un sacrifice digne d’elle. Tout de même, il porte au plus haut point sa race et sa patrie pour en offrir le miracle au genre humain. Il n’est pas aigrement l’homme de la Russie contre l’Europe. Mais il ne veut pas que l’Europe soit appelée par la Russie même à corrompre la Russie, à la déformer et à la détruire. Qui absorbe, détruit. Il faut se nourrir de la pensée étrangère, mais ne pas se laisser digérer par elle.
+[p. 75] Dostoïevski exalte le moi pour en faire à la vie un sacrifice digne d’elle. Tout de même, il porte au plus haut point sa race et sa patrie pour en offrir le miracle au genre humain. Il n’est pas aigrement l’homme de la Russie contre l’Europe. Mais il ne veut pas que l’Europe soit appelée par la Russie même à corrompre la Russie, à la déformer et à la détruire. Qui absorbe, détruit. Il faut se nourrir de la pensée étrangère, mais ne pas se laisser digérer par elle.
 
 L’amour du sol et de la race n’invite pas Dostoïevski à l’isolement. C’est un amour qui aime et se prodigue, non pas une possession jalouse qui thésaurise. Il n’écarte rien, il ne repousse que la confusion. Plus la Russie sera russe, plus l’Europe sera l’Europe, et plus en sera noblement accrue la vie du genre humain.
 
 Amour du sol sans petitesse ni rancune. La terre est d’un seul tenant. Droit à la terre, pour qui baise et qui aime la terre. Sans doute, on tient d’abord au coin de terre qui nous tient. Mais pour Dostoïevski, les morts ne gouvernent pas les vivants : jamais Dostoïevski ne remue ce poison mortel ; jamais il ne convoque les morts, fût-ce dans leurs vertus. C’est à la générosité des vivants qu’il en appelle, et à leur grand amour qui fait vivre les morts. Dostoïevski est bien trop fort pour s’enfermer dans un cimetière. Nous ne vivons pas dans un charnier, mais dans une pépinière au soleil, bénie de nos larmes. Il ne s’agit pas d’enterrer la vie, mais de la renouveler. L’œuvre de l’homme n’est pas de cultiver les germes d’un sépulcre, mais de rajeunir la terre, et le sépulcre même, en y semant des cultures nouvelles, avec piété.
 
-Point d’avarice, ni de ressentiment acide. Dostoïevski ne craint pas que l’Europe lui dévore la Russie ; mais il s’oppose à ce qu’on jette la Russie comme un os à l’Europe. En tout ordre, à tous les degrés, Dostoïevski annonce le devoir d’être soi-même le plus possible, pour être plus homme. À ce prix seulement, l’humanité sera meilleure et plus belle. La race enfin n’est, à ses yeux, qu’un moyen de parvenir à l’humanité supérieure.
+Point d’avarice, ni de ressentiment acide. Dostoïevski [p. 76] ne craint pas que l’Europe lui dévore la Russie ; mais il s’oppose à ce qu’on jette la Russie comme un os à l’Europe. En tout ordre, à tous les degrés, Dostoïevski annonce le devoir d’être soi-même le plus possible, pour être plus homme. À ce prix seulement, l’humanité sera meilleure et plus belle. La race enfin n’est, à ses yeux, qu’un moyen de parvenir à l’humanité supérieure.
 
 Ce que l’Occident connaît par la mesure, le Russe le devine par le sentiment. L’Occident énumère et calcule : il est nombre et géométrie. Le Russe évoque et pressent : il est mouvement intérieur et musique.
 
@@ -524,7 +625,7 @@ Telle est la raison pourquoi le Russe ne vaut rien, s’il n’aime. Il ne criti
 
 Avant quarante-deux ans, Dostoïevski n’a rien produit qui vaille. Toutes ses grandes œuvres sont de l’âge plein, entre quarante et soixante ans, où il est mort. Les autres Russes sont plus précoces : Pouchkine, Lermontov et Gogol ont peu vécu, mais d’une vie ardente. Téodor Mikaïlovitch n’était pas de ces jeunes gens.
 
-La Russie ne s’est reconnue en Dostoïevski, que peu de temps avant de le perdre. Il a été le héros de sa nation, l’homme qui pense, le cœur qui bat pour toute la race ; mais il ne le fut que cinq ou six ans avant de mourir. Il lui fallut toucher à cette extrémité encore, pour prendre le rang auguste que Tolstoï lui-même n’a pas obtenu. Pendant près d’un demi-siècle, Tolstoï a pu passer pour le plus grand artiste de son pays. Mais pendant quelques saisons, Dostoïevski a été l’homme de la Russie, celui qui aime et qui hait, qui pense, qui veut et qui parle pour tous, l’aîné vénérable de la maison, le guide entre tous les frères.
+[p. 77] La Russie ne s’est reconnue en Dostoïevski, que peu de temps avant de le perdre. Il a été le héros de sa nation, l’homme qui pense, le cœur qui bat pour toute la race ; mais il ne le fut que cinq ou six ans avant de mourir. Il lui fallut toucher à cette extrémité encore, pour prendre le rang auguste que Tolstoï lui-même n’a pas obtenu. Pendant près d’un demi-siècle, Tolstoï a pu passer pour le plus grand artiste de son pays. Mais pendant quelques saisons, Dostoïevski a été l’homme de la Russie, celui qui aime et qui hait, qui pense, qui veut et qui parle pour tous, l’aîné vénérable de la maison, le guide entre tous les frères.
 
 Il est l’homme de la douleur : est-ce là son seul titre ? On aurait bien tort de le croire. J’ai compris la douleur russe dans Dostoïevski : elle n’est pas seulement féconde : elle a la force active qui purifie. La joie russe n’a aucune vertu. Les peuples jeunes ont toujours assez de joie, puisqu’ils veulent vivre. La joie que vous cherchez vous déprime.
 
@@ -532,20 +633,20 @@ Pour en venir à ce règne douloureux, il fallait que la vie de Dostoïevski fû
 
 Personne ne doit plus à ses souffrances que Dostoïevski. Personne ne doit plus à ses erreurs. En personne, la faute ne fut plus féconde. Là, il s’est fait cette vue incomparable du revers qu’il applique aux sentiments des hommes. Il lit les deux côtés de la page, et la face visible ne lui est qu’un moyen de mieux connaître l’autre.
 
-L’erreur d’une grande âme n’est jamais que dans l’action : la volonté ni le cœur n’errent point, étant toujours fidèles à la grandeur qui les anime. On ne se trompe que sur la route à suivre. Quand on revient sur ses pas, on possède tout l’horizon et toutes les perspectives, qu’on n’eût peut-être jamais bien vus sans cette erreur-là. Elle est la racine commune de la peine et de la puissance.
+[p. 78] L’erreur d’une grande âme n’est jamais que dans l’action : la volonté ni le cœur n’errent point, étant toujours fidèles à la grandeur qui les anime. On ne se trompe que sur la route à suivre. Quand on revient sur ses pas, on possède tout l’horizon et toutes les perspectives, qu’on n’eût peut-être jamais bien vus sans cette erreur-là. Elle est la racine commune de la peine et de la puissance.
 
 L’œuvre qui fit la fortune de Dostoïevski jeune homme, et celles qui vinrent ensuite jusqu’à la catastrophe du bagne, me semblent d’une invention médiocre et d’un très faible prix. Elles sentent la crasse sentimentale des galetas. Elles sont geignardes et larmoyantes. Le peu de gaîté qu’elles ont grimace. Elles annonçaient le Gogol des mansardes, s’il peut y avoir un Gogol moins la force et le style. Le trait est forcé, le dessin sans beauté, les ombres épaisses. Elles ressemblent aux tableaux d’un peintre oublié, Tassaert, qui pleurnichait lourdement dans les taudis, de grabat en grabat. Subtiles enfin, mais sans profondeur. Or, la profondeur du sentiment corrige seule la subtilité qu’elle implique ; seule, la profondeur de l’analyse suppose l’extrême complexité et la justifie. Ce double don, qui devait porter Dostoïevski à une hauteur où personne ne le dépasse, ne se fait sentir dans les premières œuvres que par l’embarras de l’action et la contorsion des caractères.
 
 Au début comme à la fin, Dostoïevski ne peint que
 Les Pauvres Gens, 1846 ; Le Double, Les Nuits blanches, etc., ;
 
-des jeunes gens, et quelquefois des vieillards. Là encore, c’est la Russie même, qui n’est pas mûre, toujours trop verte ou trop avancée ; elle a ses adolescents pourris et de vieilles gens à l’âme plus fraîche que l’enfance. Souvent là-bas, les jeunes femmes portent un cœur de cadavre, plein de vermine et de cendres, sous une chair en fleur. La Russie vit dans l’excès : en tout, jusqu’ici, elle ignore l’entre deux.
+[p. 79] des jeunes gens, et quelquefois des vieillards. Là encore, c’est la Russie même, qui n’est pas mûre, toujours trop verte ou trop avancée ; elle a ses adolescents pourris et de vieilles gens à l’âme plus fraîche que l’enfance. Souvent là-bas, les jeunes femmes portent un cœur de cadavre, plein de vermine et de cendres, sous une chair en fleur. La Russie vit dans l’excès : en tout, jusqu’ici, elle ignore l’entre deux.
 
 Dostoïevski lui-même et ses livres sont au centre de ce monde inconnu. Lui et ses livres sont les grandes œuvres de l’âge mûr. C’est l’homme dans toute sa force, qui possède la jeunesse : les jeunes gens ne connaissent pas les jeunes gens. Dostoïevski est cet homme, celui qui ne fait tort ni de la réalité au rêve, ni du rêve à la réalité, qui peut seul comprendre toute la profondeur de la vie.
 
 Peu importent ses erreurs de fait, les premières et les dernières, celles qui l’ont mené au bagne, et celles qui le feraient prendre pour un conseil des Cent Hommes Noirs. Peu importe que la Troisième Section soit la face cachée et le bras visible de l’Évangile dans l’horrible empire. Peu importe Son Excellence Pot-de-vin, les princes qui volent les fonds de la Croix-Rouge aux malades et aux blessés, ou le règne des Allemands, forcenés policiers, qui gouvernent au nom du Christ et de la race slave. Toutes les erreurs de fait n’empêchent pas de croire à la Russie que Dostoïevski nous incarne. Elle n’est pas seulement en lui ; mais il nous la révèle, il achève tout ce qu’on en voit dans Pouchkine et dans Gogol, dans Tourguénev et Tolstoï.
 
-Il faut qu’il y ait un peuple russe dans les langes. Il faut que ces esclaves politiques soient admirables de liberté morale. Il faut que ces brutes, dans l’enfer de l’ivrognerie et des massacres, soient tout de même riches d’une conscience qui n’a plus d’égale en Europe. Il faut que ce peuple, capable de tout parfois, comme les enfants cruels, et qui dort, le reste du temps, dans une affreuse impuissance, il faut pourtant qu’il soit le seul peuple d’Europe qui ait encore un Dieu.
+Il faut qu’il y ait un peuple russe dans les langes. Il [p. 80] faut que ces esclaves politiques soient admirables de liberté morale. Il faut que ces brutes, dans l’enfer de l’ivrognerie et des massacres, soient tout de même riches d’une conscience qui n’a plus d’égale en Europe. Il faut que ce peuple, capable de tout parfois, comme les enfants cruels, et qui dort, le reste du temps, dans une affreuse impuissance, il faut pourtant qu’il soit le seul peuple d’Europe qui ait encore un Dieu.
 
 La Russie, même folle, même lâche, même noyée dans le sang et dans l’eau-de-vie sans parfum, la Russie ne vit pas pour l’argent, ni pour la haine, ni pour la balance du commerce, ni pour les triomphes ignominieux de la violence. La Russie vit pour rendre une conscience religieuse au genre humain : elle a, malgré tout, le cœur fraternel à tous les hommes, même au milieu des boucheries et des vomissements où la jette son hystérie.
 
@@ -553,9 +654,9 @@ Dostoïevski était né pour la douleur, et pour s’élever dans la douleur, au
 
 Il lui fallait la maladie, les tortures du cœur, l’angoisse de l’esprit, la présence de la mort pour conquérir ce que j’appelle l’appétit et la santé d’une vie universelle. Un peu plus, c’eût été trop : il faut pouvoir respirer, pour vivre. Mais un peu moins, il fût resté, comme tant d’autres, à mi-chemin de l’ascension sainte et terrible. Ce n’est pas à un moindre prix que l’on prend à soi toute souffrance et tout supplice. On ne gravit sûrement la montagne que sur des échelons sanglants.
 
-Surtout, il lui fallait le bagne et l’enfer des crimes, pour se purger à fond d’un amour-propre qui fut toujours féroce, et d’une naturelle jalousie. Mais bien plus encore, cette damnation devait lui révéler les grands fonds de l’âme humaine, où nul n’est descendu plus avant, Shakspeare et Wagner exceptés. Là, il connut que le crime a ses vertus, et qu’il peut être plein de la vertu même ; que la qualité d’homme ne se prescrit jamais ; que le cœur présente tout grief et toute excuse ; que la sécheresse de l’âme est le seul péché, si même il en est un ; que la faute est partout, qu’elle a toujours une dispense, qu’elle obtient remise, pourvu qu’elle consente un peu à l’expiation ; et la souffrance vaut le consentement, quand la rebelle le refuse ; que l’amour est le salut de tous et de chacun ; que la rédemption est le prix du sang : que le châtiment, horrible en ceux qui osent châtier, est nécessaire à tout coupable, pour rassurer en lui l’orgueil de son destin et la dignité de l’homme : Car toute vie, avant d’être à son terme de beauté, toute vie est une expiation que l’amour nous propose, et qui doit être expiée.
+[p. 81] Surtout, il lui fallait le bagne et l’enfer des crimes, pour se purger à fond d’un amour-propre qui fut toujours féroce, et d’une naturelle jalousie. Mais bien plus encore, cette damnation devait lui révéler les grands fonds de l’âme humaine, où nul n’est descendu plus avant, Shakspeare et Wagner exceptés. Là, il connut que le crime a ses vertus, et qu’il peut être plein de la vertu même ; que la qualité d’homme ne se prescrit jamais ; que le cœur présente tout grief et toute excuse ; que la sécheresse de l’âme est le seul péché, si même il en est un ; que la faute est partout, qu’elle a toujours une dispense, qu’elle obtient remise, pourvu qu’elle consente un peu à l’expiation ; et la souffrance vaut le consentement, quand la rebelle le refuse ; que l’amour est le salut de tous et de chacun ; que la rédemption est le prix du sang : que le châtiment, horrible en ceux qui osent châtier, est nécessaire à tout coupable, pour rassurer en lui l’orgueil de son destin et la dignité de l’homme : Car toute vie, avant d’être à son terme de beauté, toute vie est une expiation que l’amour nous propose, et qui doit être expiée.
 
-Voilà où Dostoïevski a saisi l’âme de son peuple, et de tous les peuples, et de ceux même qui l’ont tuée. Il a pesé que les premiers selon le rang sont souvent les derniers selon la vie ; et les derniers selon le monde, les premiers suivant l’âme cachée du monde. Là, il apprit à se mettre au-dessus de toute apparence. Là, il s’est fait à vivre en profondeur : car toute l’œuvre de Dostoïevski est une vie dans la profondeur et dans la vérité secrète, qui est l’unique vérité, sans doute. Là, il s’est établi inébranlablement au-dessus de tous les préjugés ; et ceux de la raison n’ont pas tenu devant lui plus que ceux de la morale et de la politique.
+Voilà où Dostoïevski a saisi l’âme de son peuple, et de tous les peuples, et de ceux même qui l’ont tuée. Il a pesé que les premiers selon le rang sont souvent les derniers selon la vie ; et les derniers selon le monde, les premiers suivant l’âme cachée du monde. Là, il apprit à se mettre au-dessus de toute apparence. Là, il s’est fait à vivre en profondeur : car toute l’œuvre de Dostoïevski est une vie dans la profondeur et dans la [p. 82] vérité secrète, qui est l’unique vérité, sans doute. Là, il s’est établi inébranlablement au-dessus de tous les préjugés ; et ceux de la raison n’ont pas tenu devant lui plus que ceux de la morale et de la politique.
 
 Le grand Dostoïevski a montré, le premier, que la fin de la vie est la vie même. Mais il a été plus loin : il a connu, profondément, que la vie elle-même est une forme vide sans le cœur qui l’anime, et ainsi que l’amour est la fin de cette fin unique. Qu’est-ce donc, sinon que l’homme est fait pour se toujours passer soi-même ? L’homme n’est point une figure achevée, mais un élan à la forme parfaite, un essai continuel à l’homme. Je trouve cette vertu héroïque dans Dostoïevski, et cette grandeur intérieure.
 
@@ -567,11 +668,11 @@ L’intuition est bien le luminaire de la profondeur. Elle est la conscience amo
 
 En Dostoïevski, je finis par tout référer à l’intuition. Dostoïevski a conscience de son intuition, et tel est son miracle. Il faut le lire en musicien.
 
-La chasteté n’est que le signe le plus visible des âmes pures. La pureté suprême est l’innocence de la bonté : l’horreur de faire le mal. Dostoïevski n’hésite pas à produire des prostituées plus chastes et des assassins plus purs, à l’en croire, que les honnêtes gens : c’est qu’ils aiment ; et que le crime, en eux, n’est pas le mal qui dure, mais l’erreur, la folie et la misère du moment. Jamais il ne dit avec emphase que la prostituée ou le criminel valent mieux que l’honnête femme et le juge. Mais la prostituée qu’il défend est une victime : il montre en elle, non pas l’excellence de son infamie, mais l’excellence de la douleur que l’infamie lui coûte. Et enfin, toute créature qui se donne avec passion est victime, quel que soit son bourreau, son complice ou son idole.
+La chasteté n’est que le signe le plus visible des [p. 83] âmes pures. La pureté suprême est l’innocence de la bonté : l’horreur de faire le mal. Dostoïevski n’hésite pas à produire des prostituées plus chastes et des assassins plus purs, à l’en croire, que les honnêtes gens : c’est qu’ils aiment ; et que le crime, en eux, n’est pas le mal qui dure, mais l’erreur, la folie et la misère du moment. Jamais il ne dit avec emphase que la prostituée ou le criminel valent mieux que l’honnête femme et le juge. Mais la prostituée qu’il défend est une victime : il montre en elle, non pas l’excellence de son infamie, mais l’excellence de la douleur que l’infamie lui coûte. Et enfin, toute créature qui se donne avec passion est victime, quel que soit son bourreau, son complice ou son idole.
 
 Nulle trace, en cet homme admirable, de morgue vertueuse. Nul ne s’est moins juché sur les échasses du devoir et de la morale. À la profondeur où il sait chercher les origines, il trouve, en soi, la semence et l’excuse de tous les péchés. Et le crime des crimes, qui est la cruauté, il en débrouille aussi les racines, avec un saint effroi : il touche, il voit que la cruauté et la luxure se tiennent comme deux sœurs monstrueuses, unies par le même os de désir. Plus il les déteste, plus il en épouse la connaissance. Dostoïevski n’a pas proprement pitié du mal : à moins que le châtiment ne soit plus pitoyable à la faute, que la rémission. Mais sa compassion est merveilleuse pour la peine, ou publique ou cachée, que le péché exige. Pitié qui n’est point vague ni fumeuse ; elle ne comporte aucune faiblesse, elle ne tient pas au larmoiement : elle est la vertu humaine par éminence, la vertu des vertus, la charité sans quoi tout reste mort et vide.
 
-L’amour véritable est là, où celui qui aime s’oublie soi-même et se confond entièrement dans l’objet aimé. Larmes de la compassion, vous faites une honte éternelle aux baisers sans pitié.
+[p. 84] L’amour véritable est là, où celui qui aime s’oublie soi-même et se confond entièrement dans l’objet aimé. Larmes de la compassion, vous faites une honte éternelle aux baisers sans pitié.
 
 Le plus haut point de la vertu est toujours de se vaincre, et d’embrasser parfaitement l’objet : lui être le cœur et l’âme qu’il a si peu, ou qu’il n’a point.
 
@@ -579,7 +680,7 @@ Cette conquête est d’une autre grandeur et d’une autre fécondité, que la 
 
 Voilà le magnifique courage de la vision, que seuls les Russes ont eu avec nos Français. Ils ne font pas un pauvre choix dans les passions humaines : ils les considèrent toutes. Ils ne feignent point de croire que les amants n’ont point de lèvres. La profondeur du sentiment russe, et la puissance de l’esprit français : les deux ailes à l’essor de la nouvelle connaissance.
 
-Il n’est pas de profondeur sans un rêve fervent de l’éternel. La profondeur est sous-jacente au sentiment, et non à l’intelligence. La profondeur est le privilège de l’âme religieuse, et de cette âme seulement. Il n’y a pas de vérité religieuse. Mais le sentiment religieux a sa connaissance. Quelle intelligence forte ne cherche pas une relation de soi à l’univers ? Mais ce n’est rien d’en avoir l’idée : elle n’est qu’un chiffre. Il faut en avoir le sentiment. Et telle est l’âme religieuse. Après bien des routes et des chutes cruelles, l’âme religieuse se fixe dans l’amour : là est son lieu, et sa conquête ; là, sa force et la vocation de sa puissance ; là serait son repos, s’il en existait un. Dostoïevski n’a pas manqué la couronne promise à l’amour errant. Il est entré au port de la recherche idéale.
+Il n’est pas de profondeur sans un rêve fervent de l’éternel. La profondeur est sous-jacente au sentiment, et non à l’intelligence. La profondeur est le privilège de l’âme religieuse, et de cette âme seulement. Il n’y a pas de vérité religieuse. Mais le sentiment religieux a sa connaissance. Quelle intelligence forte ne cherche pas une relation de soi à l’univers ? Mais ce n’est rien d’en avoir l’idée : elle n’est qu’un chiffre. Il faut en avoir le sentiment. Et telle est l’âme religieuse. Après bien des routes et des chutes cruelles, l’âme religieuse se fixe dans l’amour : là est son lieu, et sa conquête ; là, sa force et la vocation de sa puissance ; là serait son repos, s’il en existait un. Dostoïevski n’a pas [p. 85] manqué la couronne promise à l’amour errant. Il est entré au port de la recherche idéale.
 
 La réalité ! font-ils ; la réalité ! Hé, oui ! Nous savons, nous aussi, qu’il n’y a point d’arbre sans le sol qui le porte, sans fumier ou sans terre. Mais s’il ne quittait jamais le sol, s’il n’était pas ce qui s’évade du fumier et ce qui sort de la terre, l’arbre ne serait pas l’arbre ; et sa racine même pourrirait.
 
@@ -587,7 +688,7 @@ Les grands Français ont toute la force dans l’esprit. La plupart, ils n’ont
 
 L’amour de Dieu, ou la charité que je veux dire, quel nom qu’on y donne, implique toutes les autres amours. C’est l’amour de Dieu que Dostoïevski respire. Et le peuple russe avec lui. On doit avoir foi au peuple russe, sur la foi de Dostoïevski.
 
-Dostoïevski, victime des puissances, parle pour les puissances : la tyrannie, la police, l’église, les riches. À ses yeux, tout le mal qu’elles peuvent faire, est compensé, de bien loin, par l’action qu’elles ont sur l’âme humaine : elles en provoquent l’excellence, en y prodiguant la douleur. S’il finit par les défendre, ces puissances mortelles, j’y vois un triomphe de l’affirmation. Dostoïevski connaît son peuple par soi-même. Toute révolte de la race déchaîne son instinct d’aveugle destruction et d’anéantissement. Le joug, qui lui fléchit la tête jusqu’à terre, la garde étroitement de l’anarchie. La tête russe nie. Sa liberté tourne aussitôt en négation affreuse. La race des Russes obéit et souffre avec excellence. Elle se rebelle et se fait justice avec infamie. Cette race ne peut aller à la perfection que par les voies de la douleur. En un mot, elle ne veut choisir qu’entre la foi mystique et le néant, entre l’amour de Dieu et la haine de la vie.
+Dostoïevski, victime des puissances, parle pour les puissances : la tyrannie, la police, l’église, les riches. À ses yeux, tout le mal qu’elles peuvent faire, est compensé, de bien loin, par l’action qu’elles ont sur l’âme humaine : elles en provoquent l’excellence, en y prodiguant la douleur. S’il finit par les défendre, ces [p. 86] puissances mortelles, j’y vois un triomphe de l’affirmation. Dostoïevski connaît son peuple par soi-même. Toute révolte de la race déchaîne son instinct d’aveugle destruction et d’anéantissement. Le joug, qui lui fléchit la tête jusqu’à terre, la garde étroitement de l’anarchie. La tête russe nie. Sa liberté tourne aussitôt en négation affreuse. La race des Russes obéit et souffre avec excellence. Elle se rebelle et se fait justice avec infamie. Cette race ne peut aller à la perfection que par les voies de la douleur. En un mot, elle ne veut choisir qu’entre la foi mystique et le néant, entre l’amour de Dieu et la haine de la vie.
 
 §
 
@@ -595,7 +696,7 @@ Dostoïevski, maître en toutes passions, et tenant toutes les clés de l’abî
 
 Je ne crois pas aux Prométhées qui perdent la tête sur le rocher. Mon Prométhée fait peur à Jupiter même, qui s’imagine de l’avoir bien cloué. Je ne ferai pas crédit à des dieux, qui finissent à quatre pattes, dans un asile. Et si la foudre me frappe, dussé-je tenir bon contre elle, le ciel me soit témoin que je ne me serai pas vanté.
 
-Tout ce qui est mort et négation dans les philosophes, Dostoïevski l’a surpassé ; mais telle est sa grandeur, qu’il monte d’un degré encore. Il porte à la rédemption l’accablement de nos fatalités. Si je l’ai peint comme il est, je ne sais ; mais jamais, il me semble, on ne mesura mieux la distance qui sépare la mortelle théorie de l’œuvre vivante, et le penseur sans amour du véritable artiste.
+Tout ce qui est mort et négation dans les philosophes, Dostoïevski l’a surpassé ; mais telle est sa grandeur, qu’il monte d’un degré encore. Il porte à la rédemption l’accablement de nos fatalités. Si je l’ai peint comme il est, je ne sais ; mais jamais, il me semble, on ne mesura mieux la distance qui sépare la [p. 87] mortelle théorie de l’œuvre vivante, et le penseur sans amour du véritable artiste.
 
 §
 
@@ -605,13 +706,13 @@ Je dirai de Nietzsche et des Anciens qu’ils peuvent suffire au monde de l’in
 
 Ce que Schopenhauer est à Spinosa, les grands témoins de la vie le seront toujours à Nietzsche. Et ce sont les grands artistes : les confidents de l’amour. J’en sais plus d’un. Mais Dostoïevski est le premier de tous, dans le temps : il a prévenu toutes les insolences de Nietzsche. Wagner aussi était là. Il n’y a pas si loin de *l’Idiot* à *Parsifal* sublime.
 
-Toute philosophie, d’ailleurs, qui n’est pas un simple jeu de la logique, prend forme dans une œuvre d’art. Il faut sortir de la cage à l’écureuil. Une pensée vivante sur la vie n’a pas d’autre expression qu’un chef-d’œuvre. Les livres de Nietzsche sont des essais au chef-d’œuvre ; mais cet Apollon est toujours dans la cage ; il fait le dieu, en vrai Phébus d’Université, à bésicles d’or ; tout de même, son char est une chaire, et son Pégase une rosse allemande harnachée de lexiques in-folio.
+Toute philosophie, d’ailleurs, qui n’est pas un simple jeu de la logique, prend forme dans une œuvre d’art. Il faut sortir de la cage à l’écureuil. Une pensée vivante sur la vie n’a pas d’autre expression qu’un chef-d’œuvre. [p. 88] Les livres de Nietzsche sont des essais au chef-d’œuvre ; mais cet Apollon est toujours dans la cage ; il fait le dieu, en vrai Phébus d’Université, à bésicles d’or ; tout de même, son char est une chaire, et son Pégase une rosse allemande harnachée de lexiques in-folio.
 
 Nietzsche peut servir de guide à l’Enfant Prodigue dans ses routes de jeune homme. Nietzsche est une bonne méthode pour la rébellion. Et, comme à la façon des docteurs, il est ivre de ses principes et tout aveugle sur la vie, il despotise. Par là, il apprend la discipline à ceux qui n’ont point de règle intérieure. De même il satisfait l’instinct de l’art dans les demi-artistes.
 
 Wagner vieillard, qui avait passé par toute négation, ne pouvait que lever les épaules, aux jours de *Parsifal*, devant ce corybante infatué qui, impuissant à toute création et incapable même de plaisir, lançait contre le monde de l’amour ses vieilles idoles de pierre, son Bacchus, son Apollon et son trépied. Il nous faut de nouveaux dieux pour posséder la vie. Mais les dieux morts ne ressuscitent pas. Wagner savait que *Parsifal* est vivant ; et si, pour l’offrir au monde, il fallait tourner le dos à un professeur d’orgie logique, il tournait le dos à Nietzsche.
 
-Dostoïevski en eût fait autant, avec le même droit. Dostoïevski est l’homme de la vie, mais non pas seulement dans les livres. Parce qu’il est l’homme de la vie, son monde est le monde de la force, uniquement. Encore les Anciens sont-ils les maîtres de l’action, tandis que Nietzsche est insupportablement l’homme du cabinet et des livres. Par lui-même, il ne sait rien de la vie, rien de l’action, rien des passions ; et il donne des lois aux passions et à la vie. Je ne m’étonne pas qu’il soit le prophète des professeurs et le dieu des femmes sourdes qui tranchent de la bonne ou de la mauvaise musique. Les plus rebelles, et qui se flattent de l’être, sont, la plupart, des esprits nés disciples.
+Dostoïevski en eût fait autant, avec le même droit. Dostoïevski est l’homme de la vie, mais non pas seulement dans les livres. Parce qu’il est l’homme de la vie, son monde est le monde de la force, uniquement. Encore les Anciens sont-ils les maîtres de l’action, tandis que Nietzsche est insupportablement l’homme du cabinet et des livres. Par lui-même, il ne sait rien de la vie, rien de l’action, rien des passions ; et il donne [p. 89] des lois aux passions et à la vie. Je ne m’étonne pas qu’il soit le prophète des professeurs et le dieu des femmes sourdes qui tranchent de la bonne ou de la mauvaise musique. Les plus rebelles, et qui se flattent de l’être, sont, la plupart, des esprits nés disciples.
 
 Que Nietzsche tienne donc lieu des Anciens et de la vie héroïque aux gens qui ne savent pas lire. Et s’ils n’ont pas compris les Grecs, ni les Italiens du Moyen Âge, ni Pascal, ni Stendhal, ni la Révolution, qu’ils lisent Nietzsche, lequel leur fait, de toute cette grandeur, un manuel avec toute la commodité grossière que ce format comporte.
 
@@ -625,7 +726,7 @@ L’intuition est le lieu de toutes les intelligences.
 
 §
 
-Il n’est rien dans Nietzsche, qui ne soit dans Dostoïevski. Mais tandis que tout est négation, dans Nietzsche, même ce qu’il affirme, — et lui, d’abord, le malheureux, — toutes les négations, que la douleur de vivre arrache à Dostoïevski, se résolvent dans une affirmation invincible : de la douleur, l’amour conclut, en lui, à la beauté de la vie. Ce n’est pas le : Oui ! de la volonté ou de l’orgueil, ce oui glacé qui est le soleil polaire des stoïques ; mais l’amour qui, en portant la vie, l’affirme.
+[p. 90] Il n’est rien dans Nietzsche, qui ne soit dans Dostoïevski. Mais tandis que tout est négation, dans Nietzsche, même ce qu’il affirme, — et lui, d’abord, le malheureux, — toutes les négations, que la douleur de vivre arrache à Dostoïevski, se résolvent dans une affirmation invincible : de la douleur, l’amour conclut, en lui, à la beauté de la vie. Ce n’est pas le : Oui ! de la volonté ou de l’orgueil, ce oui glacé qui est le soleil polaire des stoïques ; mais l’amour qui, en portant la vie, l’affirme.
 
 Un tel arbre donne les fruits de toute douceur. J’en ai ployé les branches, et je les veux réunir dans la rosée qui les trempe depuis l’offrande de l’aube jusqu’au sacrifice du crépuscule, et même dans l’ardeur de midi.
 
@@ -636,7 +737,7 @@ Dostoïevski pleure avec délices, et ses amis pleurent bien souvent comme lui. 
 Larmes de la tendresse, pluie qui espère et qui renouvelle la forêt humaine, vous êtes la source ouverte aux cœurs pleins d’amour. Et partout où l’on frappe ce tendre rocher, l’ondée s’épanche ; et elle n’est jamais tarie, cette eau amoureuse. Quel orgueil vient de plus haut ? Or, elle ne fond pas sur les feuilles : elle se donne et les pénètre. Et parce qu’elle se penche vers la prairie, on la
 
 pee LA PROFONDEUR RUSSE ;
-dédaigne de s’abaisser. Mais tant elle a de pieuse complaisance, que nulle offense ne l’atteint, et qu’elle sourit au mépris même.
+[p. 91] dédaigne de s’abaisser. Mais tant elle a de pieuse complaisance, que nulle offense ne l’atteint, et qu’elle sourit au mépris même.
 
 Baiser la terre avec transports, dans la joie ou dans la douleur, dans l’ivresse du bien ou dans l’aveu du crime, baiser la terre en pleurant, s’y renouer, y remplir au griffon du sang le cœur qui se vide et s’altère, voilà le culte où Dostoïevski convie ses enfants. Et ces pleurs sont riches d’un bonheur ineffable : ils ont la vie, qui est la seule joie et toute joie.
 
@@ -648,7 +749,7 @@ Ainsi tes pleurs ont la joie, toute celle que tu attends, en celle que tu donnes
 
 §
 
-Ce n’est pas cet amour de tête, qui crie : Vivre ! Vivre ! avec la bouche affreuse d’un mort. C’est la mélodie du cœur qui se retrouve, et qui répond à toute la nature : me voici ! me voici ! Il chante la vie, il en est l’éternelle modulation jusque dans la mort : parce qu’il l’a, parce qu’il la porte, parce qu’il la donne. Et que donnerait-on, réellement, qu’on ne prît de soi et sur soi ? Quel don ferai-je, si je ne me dépouille ? Voilà l’orgueil de l’amour, et son humilité sublime.
+Ce n’est pas cet amour de tête, qui crie : Vivre ! Vivre ! avec la bouche affreuse d’un mort. C’est la [p. 92] mélodie du cœur qui se retrouve, et qui répond à toute la nature : me voici ! me voici ! Il chante la vie, il en est l’éternelle modulation jusque dans la mort : parce qu’il l’a, parce qu’il la porte, parce qu’il la donne. Et que donnerait-on, réellement, qu’on ne prît de soi et sur soi ? Quel don ferai-je, si je ne me dépouille ? Voilà l’orgueil de l’amour, et son humilité sublime.
 
 En vérité, l’orgueil qui se vante et qui s’estime, l’orgueil de l’esprit qui se compare est une espèce d’humilité un peu basse, à mon sens. Qui se compare, s’abaisse. Ainsi l’orgueil de l’esprit.
 

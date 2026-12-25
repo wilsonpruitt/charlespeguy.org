@@ -25,7 +25,7 @@ Débuts de la guerre. — Niederbronn. — Buzancy. — Sedan. — Le 4 Septembr
 
 Nous l'avons vu, le parti clérical porte devant l'histoire la responsabilité de l'expédition du Mexique : Une armée de quarante mille hommes combattant pendant cinq années hors de notre pays, les millions de notre trésor engloutis en pure perte, notre ancien prestige militaire effacé, la sympathie des nations européennes et la bienveillance des États-Unis aliénées pour longtemps, l'impossibilité de porter secours à l'Autriche et à l'Italie, seules puissances qui, au jour du danger, auraient pu nous venir en aide, telles sont les conséquences de cette faute.
 
-Les charges militaires étaient devenues si lourdes qu'une réduction du contingent fut réclamée d'un bout à l'autre de la France. Ce ne furent pas seulement les « cinq » républicains de l'opposition, mais 938 candidats officiels ou officieux qui, dans leurs professions de foi, promirent un désarmement partiel, invitant le gouvernement à imiter en cela l'exemple donné par l'Angleterre, l'Autriche et l'Italie. (1) Si leur sage conseil eût été suivi, la guerre n'aurait pu être déclarée.
+Les charges militaires étaient devenues si lourdes qu'une réduction du contingent fut réclamée d'un bout à l'autre de la France. Ce ne furent pas seulement les « cinq » républicains de l'opposition, mais 938 candidats [p. 16] officiels ou officieux qui, dans leurs professions de foi, promirent un désarmement partiel, invitant le gouvernement à imiter en cela l'exemple donné par l'Angleterre, l'Autriche et l'Italie. (1) Si leur sage conseil eût été suivi, la guerre n'aurait pu être déclarée.
 
 Le proverbe latin n'est pas toujours exact ; qui prépare la guerre est bientôt forcé de la faire.
 
@@ -36,7 +36,7 @@ Le maréchal Niel avait fait de louables efforts pour réorganiser notre armée,
 ---
 (1) « Aux élections de 1869, sur 960 candidats, nous fûmes 22 seulement à ne pas réclamer une diminution notable des contingents. » Dugué de la Fauconnerie. *(Echo de Paris)*
 
-avertissements ne manquèrent pas à ce fat imprévoyant ; il ne voulut écouter ni Ducrot, ni Bénédetti, ni Stoffel qui lui signalaient le danger avec insistance. (1)
+[p. 17] avertissements ne manquèrent pas à ce fat imprévoyant ; il ne voulut écouter ni Ducrot, ni Bénédetti, ni Stoffel qui lui signalaient le danger avec insistance. (1)
 
 On sait sous quel futile prétexte s'engagea cette lutte que l'impératrice Eugénie appelait « ma guerre ». La couronne d'Espagne offerte à un Hohenzollern, puis après le désistement, Bismarck prenant au piège l'orgueil français au moyen d'une dépêche falsifiée.
 
@@ -55,7 +55,7 @@ Chère dame et amie. — Vous me manquez bien en ce moment. Nous vivons dans une
 ---
 (1) En marge des rapports de ce dernier, il écrivait : « Exagération » !
 
-est un spectacle heureusement rare : on y chante beaucoup mais de quelle voix ! On y pleure beaucoup aussi. Sur les boulevards on promène des drapeaux, qui ont la prétention de représenter la guerre, et encore plus de branches d'arbres quelconques, qui ont la prétention de représenter la paix. Que de forces perdues, ô mon Dieu ! Le fils Regnault est parti ; le jeune Bureau parti ; un fils adoptif de madame Pickaert est déjà sur la route, mais sur laquelle ? Et votre fils ? et votre frère, où sont-ils ?... Dites-le nous.
+[p. 18] est un spectacle heureusement rare : on y chante beaucoup mais de quelle voix ! On y pleure beaucoup aussi. Sur les boulevards on promène des drapeaux, qui ont la prétention de représenter la guerre, et encore plus de branches d'arbres quelconques, qui ont la prétention de représenter la paix. Que de forces perdues, ô mon Dieu ! Le fils Regnault est parti ; le jeune Bureau parti ; un fils adoptif de madame Pickaert est déjà sur la route, mais sur laquelle ? Et votre fils ? et votre frère, où sont-ils ?... Dites-le nous.
 
 Pendant que je vous écris, la rue des Bernardins est en feu, et le vent rabat la fumée sur tout le faubourg Saint-Germain qui en étouffe. C'est d'un immense chantier de bois et charbon qu'est parti l'incendie. Les maisons voisines sont entamées, on jette tout par les fenêtres. *C'est un avant-goût...* Ah, chère dame, quel supplice que l'impuissance devant de tels sinistres !
 
@@ -67,7 +67,7 @@ Juillet 70.
 
 Le mouvement de chauvinisme que le gouvernement s'efforce de créer est tout à fait factice. C'est par ordre que des actrices chantent la *Marseillaise* sur les places publiques, mais le peuple français a l'horreur de la guerre, surtout d'une guerre de conquête, d'une guerre injustifiable. Je n'étais pas le seul, je t'assure, à lever les épaules, lorsque hier, sur les grands boulevards, j'ai vu passer une troupe de figurants, déguisés en ouvriers avec des blouses blanches, braillant sans conviction : A Berlin ! A Berlin ! — De quel droit irions-nous attaquer nos voisins ? Et si
 
-nous parvenions à leur voler une province, à quoi bon ?... (1)
+[p. 19] nous parvenions à leur voler une province, à quoi bon ?... (1)
 
 Pour bien comprendre à quel degré d'abaissement moral l'empire avait réduit notre pays, il faut se souvenir de ce qui se passa à Hautefaye, dans la Dordogne ; un jeune homme, M. de Moneys, fut brûlé vif par des paysans qui l'accusaient d'avoir crié : *A bas l'empereur !*
 
@@ -89,7 +89,7 @@ J'ai été très malheureux pour mon début. J'ai perdu mes 4 chevaux. Le wagon 
 (1) Des citoyens essayaient parfois de crier : « Vive la paix ! » Ils étaient aussitôt entourés, insultés, frappés même.
 (2) Jules Claretie. *Histoire de la Révolution de 1870-71*, page 124.
 
-jument alezan est assez blessée, mais je pense qu'elle s'en tirera promptement ; les deux autres seront en état d'être montés sous peu de jours. Je vais tâcher de trouver ici un autre cheval.
+[p. 20] jument alezan est assez blessée, mais je pense qu'elle s'en tirera promptement ; les deux autres seront en état d'être montés sous peu de jours. Je vais tâcher de trouver ici un autre cheval.
 
 Nous gardons la frontière avec des postes placés en différents points. Il est probable que nous ferons bientôt quelque mouvement en avant.
 
@@ -111,7 +111,7 @@ Metz, le 2 juillet 1870.
 (1) Le 5* corps s'étendait sur un front de 40 kilomètres, entre Sarreguemines et Niederbronn.
 (2) Exception faite de l'engagement à Niederbronn, le 5* corps resta immobile, même le 6 août (bataille de Forbach et de Frœschwiller) et battit en retraite le 7, sans avoir combattu.
 
-*Général commandant 2e corps à Guerre, Paris*
+[p. 21] *Général commandant 2e corps à Guerre, Paris*
 
 Saint-Avold, le 21 juillet 1870.
 
@@ -143,7 +143,7 @@ Les historiens monarchistes vous diront que c'est la faute des républicains.
 
 La situation a bien changé depuis ma dernière lettre, et les théories humanitaires ne sont plus de saison. Les ridicules fanfaronnades des chauvins ont fait place à des préoccupations plus graves : les Allemands ont franchi la frontière ; il ne s'agit plus d'aller à Berlin, mais de défendre
 
-notre pays envahi. Je n'ai pas attendu d'être appelé sous les drapeaux, je me suis immédiatement engagé dans le Génie auxiliaire. Nos bataillons sont formés par les ouvriers qui exécutent d'ordinaire les travaux de la Ville de Paris. Les architectes municipaux, MM. Davioud, Bruyerre, Delbrouck, Demimuid, sont nos officiers, Viollet-le-Duc est notre lieutenant-colonel. — On nous a de suite équipés tant bien que mal, on m'a mis sur l'épaule, non pas un léger chassepot, mais un lourd fusil à tabatière, une pelle, une pioche, et me voilà parti sac au dos. Les premiers jours, la besogne de simple sapeur m'a paru un peu rude, mais je m'y ferai promptement...
+[p. 22] notre pays envahi. Je n'ai pas attendu d'être appelé sous les drapeaux, je me suis immédiatement engagé dans le Génie auxiliaire. Nos bataillons sont formés par les ouvriers qui exécutent d'ordinaire les travaux de la Ville de Paris. Les architectes municipaux, MM. Davioud, Bruyerre, Delbrouck, Demimuid, sont nos officiers, Viollet-le-Duc est notre lieutenant-colonel. — On nous a de suite équipés tant bien que mal, on m'a mis sur l'épaule, non pas un léger chassepot, mais un lourd fusil à tabatière, une pelle, une pioche, et me voilà parti sac au dos. Les premiers jours, la besogne de simple sapeur m'a paru un peu rude, mais je m'y ferai promptement...
 
 *Madame Pape à madame Milliet (à la Colonie)*
 
@@ -159,7 +159,7 @@ Le 18 août 1870 madame Pape écrivait à une de ses amies du Mans :
 
 Si les événements nous trahissaient, consentiriez-vous à me garder mes filles pendant le siège de Paris ? Un mot seulement. Si c'est non, je saurai que cela vous est impossible. Mon cœur est serré comme dans un étau... Nous allons devenir une ambulance ; les lits sont prêts. Nous aurons, après demain, vingt blessés, français et prussiens.
 
-Peu m'importe. Les malheureux sont des hommes ; les souverains seuls n'en sont pas.
+[p. 23] Peu m'importe. Les malheureux sont des hommes ; les souverains seuls n'en sont pas.
 
 L'amie était absente du Mans. Madame Pape se réfugia avec ses filles à Angers :
 
@@ -185,7 +185,7 @@ Nous n'avons pas souffert de l'ennemi, mais des longues
 ---
 (1) Bataille de Frœschwiller-Reichshoffen, 6 août.
 
-marches et des fatigues. Je ne sais pas trop où nous allons. Nous formons l'arrière-garde du 5e corps, qui va se reformer je ne sais où. (1)
+[p. 24] marches et des fatigues. Je ne sais pas trop où nous allons. Nous formons l'arrière-garde du 5e corps, qui va se reformer je ne sais où. (1)
 
 Le moral et la santé ne laissent rien à désirer. Adieu, je vous embrasse tous.
 
@@ -204,7 +204,7 @@ BUZANCY
 ---
 (1) Cette reconcentration eut lieu à Châlons, d'où les 1er, 5e, 7e et 12e corps repartirent le 23 août dans la direction de Sedan.
 
-morts et vont se reformer derrière le corps du général Goltz.
+[p. 25] morts et vont se reformer derrière le corps du général Goltz.
 
 « Nos chasseurs arrêtent alors la poursuite et se comptent. Soixante-deux ont reçu des blessures ; deux d'entre eux seulement ont été tués sur place.
 
@@ -226,7 +226,7 @@ Mac-Mahon arrive au galop devant la Moncelle, mais, blessé par un éclat d'obus
 (1) Ce récit a été reproduit pour un anniversaire par le *Petit Parisien* du 29 août 1890.
 (2) Pour raconter ce grand désastre, je m'aide du très beau récit qu'en ont donné MM. P. et V. Margueritte.
 
-Malheureusement Palikao a remis à Wimpffen une lettre de commandement. L'aveuglement de ce chef est tel qu'il dit à Lebrun : « Tu auras les honneurs de la journée. »
+[p. 26] Malheureusement Palikao a remis à Wimpffen une lettre de commandement. L'aveuglement de ce chef est tel qu'il dit à Lebrun : « Tu auras les honneurs de la journée. »
 
 Cependant à Bazeilles tout le village flambe, méthodiquement incendié, brasier énorme où le féroce vainqueur égorge pêle-mêle, grille habitants et soldats. Il se répand une horrible odeur « d'oignons brûlés », comme disait Bismarck agréablement le soir.
 
@@ -240,7 +240,7 @@ Tout est fini. Le drapeau blanc flotte sur Sedan. Napoléon III rend son épée 
 (1) L'empereur envoya son aide de camp porteur de cette lettre mensongère : « N'ayant pu mourir à la tête de mes troupes, je dépose mon épée aux pieds de Votre Majesté. » Il télégraphiait au Ministère de la Guerre :
 « L'armée est défaite et captive, moi-même je suis prisonnier. »
 
-« Prussiens, Bavarois et Saxons se serrent la main, entonnent gravement des lieds. Ils n'avaient à pleurer que 460 officiers et 8.500 soldats. »
+« Prussiens, Bavarois et Saxons se serrent la main, [p. 27] entonnent gravement des lieds. Ils n'avaient à pleurer que 460 officiers et 8.500 soldats. »
 
 Le lendemain 2 septembre Wimpffen signait la capitulation. Nous perdions 124.000 hommes dont 21.000 pris dans la bataille et 3.000 désarmés en Belgique.
 
@@ -260,7 +260,7 @@ Le mercredi 31 août, la division avait passé la nuit dans un hameau nommé Lou
 
 Le lendemain, premier septembre, la division était prête à monter à cheval à 4 heures du matin. Les grand'gardes furent retirées et l'on monta à cheval à 7 heures.
 
-... Vers 2 heures, la division était adossée à un bois. Le mouvement d'investissement des Prussiens semblait terminé, et les obus commençaient à tomber sur nous, lorsque M. le général de Bernis demanda des ordres à M. le général Brahaut qui prescrivit de passer dans le bois. Il resta de sa personne jusqu'à ce que le dernier homme fût passé, avertissant les cavaliers pour le passage d'un fossé qui était assez difficile. — Ce bois était un taillis épais qui se terminait par un ravin très escarpé.
+... [p. 28] Vers 2 heures, la division était adossée à un bois. Le mouvement d'investissement des Prussiens semblait terminé, et les obus commençaient à tomber sur nous, lorsque M. le général de Bernis demanda des ordres à M. le général Brahaut qui prescrivit de passer dans le bois. Il resta de sa personne jusqu'à ce que le dernier homme fût passé, avertissant les cavaliers pour le passage d'un fossé qui était assez difficile. — Ce bois était un taillis épais qui se terminait par un ravin très escarpé.
 
 Après ce passage, je ralliai le régiment. Ce fut alors que M. le général de la Mortière qui arrivait avec le 5° lanciers, me donna ordre de me joindre à lui et de marcher sous son commandement. M. Brahaut avait été fait prisonnier pendant la traversée du taillis.
 
@@ -274,7 +274,7 @@ Mon ami Léon C..., tout jeune garçon qui se préparait à entrer à l'École d
 
 Que de changements depuis que nous nous sommes quittés! Te serais-tu doutée que partant sous l'empire, tu reviendrais sous la République? Cela s'est passé si vite et si bien que nous n'en revenons pas.
 
-Le samedi soir, 3 septembre, des bruits de défaite circulaient : Mac-Mahon avait été complètement battu; on en disait autant de Bazaine. D'autres racontaient que Mac-Mahon était tué, qu'il avait été trahi. La République seule pouvait nous sauver. Devant quelques petites manifestations, les agents de M. Piétri se mirent à charger et blessèrent plusieurs personnes; j'étais là. Je rentrai, le cœur gros, repassant dans ma tête tout ce que j'avais entendu dire. Il y avait eu trahison, cela était bien prouvé. Je n'ai pu dormir. Ma nuit s'est passée à faire des plans de campagne plus ou moins absurdes. J'employais surtout la cavalerie, je coupais des ailes droites, des ailes gauches, et finalement j'étais vainqueur.
+Le samedi soir, 3 septembre, des bruits de défaite circulaient : Mac-Mahon avait été complètement battu; on en disait autant de Bazaine. D'autres racontaient que Mac-Mahon était tué, qu'il avait été trahi. La République seule pouvait nous sauver. Devant quelques petites manifestations, les agents de M. Piétri se mirent à charger et blessèrent plusieurs personnes; j'étais là. Je rentrai, le [p. 29] cœur gros, repassant dans ma tête tout ce que j'avais entendu dire. Il y avait eu trahison, cela était bien prouvé. Je n'ai pu dormir. Ma nuit s'est passée à faire des plans de campagne plus ou moins absurdes. J'employais surtout la cavalerie, je coupais des ailes droites, des ailes gauches, et finalement j'étais vainqueur.
 
 Le lendemain, la nouvelle de la capitulation de Sedan était confirmée. La place de la Concorde était pleine de gens surexcités. Des gendarmes barraient le pont, ils tirent leurs sabres, puis, déconcertés, les remettent au fourreau. Aussitôt la foule se précipite et pénètre dans la salle de l'Assemblée. M. Delbrouck, avec sa fille, était au premier rang. Comme le peuple veut entrer dans les tribunes désertées, un garde s'y oppose : « J'ai l'ordre de ne laisser entrer personne. » — Et M. Delbrouck de lui répondre : « Les valets de l'empire n'ont plus d'ordres à donner sous la République. » On va jeter le garde en bas des escaliers, il pâlit et balbutie : « Entrez donc! Moi j'ai servi vingt ans et je ne connais que ma consigne. » Les journaux ont dû t'apprendre la suite des événements.
 
@@ -284,7 +284,7 @@ Alors la foule se divise, les uns vont à l'Hôtel de Ville et proclament la Ré
 
 (1) Déjà en 1848, le 15 mai, alors que la foule venait d'envahir la Chambre des Députés, et que des furieux cherchaient Armand Barbès pour l'écharper, Delbrouck s'était avancé : « Me voici », avait-il dit, profitant d'une vague ressemblance avec celui qu'on poursuivait. On le prend pour Barbès auquel il donne ainsi le temps de s'évader, on le frappe, il est fait prisonnier et se donne « la joie qu'il rêve sans cesse de souffrir pour autrui ». (Emile Trélat)
 
-baïonnette un portrait de Napoléon III, on casse son buste en marbre; mais dans tout cela, pas un vol, pas une goutte de sang. Tous s'embrassent, se serrent les mains et oublient un instant le deuil de la France pour chanter *la Marseillaise*.
+[p. 30] baïonnette un portrait de Napoléon III, on casse son buste en marbre; mais dans tout cela, pas un vol, pas une goutte de sang. Tous s'embrassent, se serrent les mains et oublient un instant le deuil de la France pour chanter *la Marseillaise*.
 
 J'ai suivi le flot qui se rendait sous les fenêtres de Trochu. Celui-ci monte aussitôt à cheval et se dirige vers la Chambre, au milieu d'une foule compacte qui le presse. En route, il rencontre Jules Ferry qui lui annonce la proclamation de la République. Nous redescendons alors aux Tuileries; au pavillon de l'empereur, un gardien nous ouvre les portes; on enlève le drapeau laissé en place pour faire croire que l'impératrice était encore là, quoiqu'elle fût déjà partie depuis plusieurs heures. Les gardes nationaux font la haie, ainsi que les mobiles pour empêcher les maraudeurs de pénétrer dans les appartements. Partout, ordre parfait, partout on voit écrit : « Mort aux voleurs, vive la République! » (1)
 
@@ -296,7 +296,7 @@ Tout ce qui rappelle l'empire est brisé; on coupe la tête aux aigles de nos mo
 
 (1) Les appartements de l'impératrice Eugénie livraient le secret des extravagances et des contradictions de son intelligence. Dans sa bibliothèque, les œuvres de Proudhon coudoyaient les petits romans badins tirés de la bibliothèque de Marie-Antoinette ou des ouvrages mystiques. Des os de saints, des reliques s'étalaient sur les murailles, au-dessous des plafonds, où voltigeaient des amours, dans le goût de Boucher. (CLARETIE, page 254)
 
-On dit que les Prussiens vont arriver dans Paris à marches forcées. Mais la France ne peut accepter une paix honteuse, elle ne traitera pas. Espérons encore. Paris n'est pas pris, et avec l'aide de notre chère République, nous triompherons.
+[p. 31] On dit que les Prussiens vont arriver dans Paris à marches forcées. Mais la France ne peut accepter une paix honteuse, elle ne traitera pas. Espérons encore. Paris n'est pas pris, et avec l'aide de notre chère République, nous triompherons.
 
 Le gouvernement impérial ne fut pas renversé, il s'effondra. J'étais avec mon ami le sculpteur Alfred Lenoir devant la Chambre des Députés, au moment où la foule venait d'envahir la salle des séances. La droite s'enfuit sous les huées, et Gambetta proclama la République au milieu des acclamations enthousiastes : « Louis Napoléon Bonaparte et sa famille ont à jamais cessé de régner sur la France. »
 
@@ -304,7 +304,7 @@ Ministère, Sénat, tout disparut en un clin d'œil. Un soleil radieux illuminai
 
 (1) La foule demandait cependant qu'on ajoutât les noms de Louis Blanc, Victor Hugo, Delescluze, Ledru-Rollin.
 
-Madame Pape à madame Milliet
+[p. 32] Madame Pape à madame Milliet
 
 Angers, 11 sept. 1870.
 
@@ -318,13 +318,13 @@ Où êtes-vous, chère amie? Où êtes-vous tous et que faites-vous? M. Paul est
 
 Thiers adressa un rapport à nos ambassadeurs et son jugement sur le deuxième empire est resté celui de la postérité :
 
-*Le gouvernement qui vient de précipiter la France dans les abîmes d'une guerre décidée avec folie et conduite avec absurdité, a pour toujours terminé sa fatale existence et ne reste dans la nation française que comme un souvenir honteux et pénible... Il appartient maintenant aux puissances neutres de juger si une attention suffisante a été donnée à leur conseil. Nous les faisons juges entre les deux puissances belligérantes. Pour ma part, je les remercie de l'appui qu'elles m'ont accordé dans mes efforts pour rendre à mon pays les bienfaits de la paix, de la paix qu'il a perdue, non par sa faute, mais par celle d'un gouvernement dont l'existence a été la seule erreur de la France.*
+*Le gouvernement qui vient de précipiter la France dans les abîmes d'une guerre décidée avec folie et conduite avec absurdité, a pour toujours terminé sa fatale existence et ne reste dans la nation française que comme un souvenir honteux et pénible... Il appartient maintenant aux puissances neutres de juger si une attention suffisante a été donnée à leur conseil. Nous les faisons juges entre les deux puissances belligérantes. Pour ma part, je les remercie de l'appui qu'elles m'ont accordé dans mes efforts pour rendre à mon pays les [p. 33] bienfaits de la paix, de la paix qu'il a perdue, non par sa faute, mais par celle d'un gouvernement dont l'existence a été la seule erreur de la France.*
 
 Peu d'exemples dans l'histoire montrent aussi clairement combien la morale est distincte de la religion. Voici Bismarck et le roi de Prusse, hommes supérieurs par l'intelligence et l'instruction, sincèrement pieux, religieux jusqu'au mysticisme, et pourtant le sens moral semble leur avoir fait défaut. Lorsque Bismarck a osé dire : « La force prime le droit », ce n'était point un mot à effet, une bravade, c'était le fond même de son âme vile qu'il étalait avec le cynisme de l'inconscience. Il était d'ailleurs approuvé par son roi. Comme dit un proverbe oriental : « C'est par la tête que le poisson pourrit. » Ces imprévoyants ambitieux n'ont pas vu les conséquences que d'autres tireront bientôt de leur maxime, négation de toute civilisation et de tout ordre social. Ils ont abaissé pour longtemps le niveau des âmes, mais leur caste le paiera. Quand les classes dirigeantes enseignent de tels principes, elles oublient que la plèbe a pour elle le nombre et la force et qu'elle commence à s'en apercevoir. C'est au nom de cette belle doctrine qu'elle s'emparera des pouvoirs et des biens que détiennent injustement les privilégiés.
 
 Voici quelques passages de la circulaire adressée dès le 6 septembre par Jules Favre à nos agents diplomatiques :
 
-... *Nous avons défendu énergiquement la politique de la paix. Nous y persévérons avec une conviction de plus en plus profonde... Notre cœur se brise au spectacle de ces massacres d'êtres humains dans lesquels disparaît la fleur des deux nations, qu'avec un peu de bon sens et beaucoup de liberté on aurait préservées de ces effroyables catastrophes.*
+... *Nous avons défendu énergiquement la politique de la paix. Nous y persévérons avec une conviction de plus en plus profonde... Notre cœur se brise au spectacle de ces massacres d'êtres humains dans lesquels [p. 34] disparaît la fleur des deux nations, qu'avec un peu de bon sens et beaucoup de liberté on aurait préservées de ces effroyables catastrophes.*
 
 *Nous avons hautement condamné la guerre, et, protestant de notre respect pour le droit des peuples, nous avons demandé qu'on laissât l'Allemagne maîtresse de ses destinées. Nous étions convaincus que les forces morales assureraient le maintien de la paix. Mais, comme sanction, nous réclamions une arme pour chaque citoyen, une organisation civique, des chefs élus; alors nous demeurions inexpugnables sur notre sol.*
 
@@ -336,7 +336,7 @@ Voici quelques passages de la circulaire adressée dès le 6 septembre par Jules
 
 *Nous ne céderons ni un pouce de notre territoire, ni une pierre de nos forteresses. Une paix honteuse serait une guerre d'extermination à courte échéance. Nous ne traiterons que pour une paix durable.*
 
-*Nous avons une armée résolue, des forts bien pourvus, une enceinte bien établie, mais surtout les poitrines de trois cent mille combattants décidés à tenir jusqu'au dernier.*
+[p. 35] *Nous avons une armée résolue, des forts bien pourvus, une enceinte bien établie, mais surtout les poitrines de trois cent mille combattants décidés à tenir jusqu'au dernier.*
 
 *Après les forts, les remparts, après les remparts, les barricades. Paris peut tenir trois mois et vaincre; s'il succombait, la France, debout à son appel, le vengerait : elle continuerait la lutte et l'agresseur y périrait.*
 
@@ -354,7 +354,7 @@ Les socialistes lancèrent alors cet appel au peuple allemand : (1)
 
 *Proclamons la Liberté, l'Égalité, la Fraternité des peuples.*
 
-*Par notre alliance fondons les États-Unis d'Europe. Vive la République universelle!*
+[p. 36] *Par notre alliance fondons les États-Unis d'Europe. Vive la République universelle!*
 
 Laissons les hommes pratiques sourire de notre naïveté. Nous supposions, il est vrai, chez nos ennemis un respect de la justice qui dépassait leur mentalité de sauvages. Cette erreur, nous l'avons payée de nos milliards et de notre sang. La circulaire de Jules Favre et l'appel des socialistes n'en manifestent pas moins notre supériorité morale. Devant la postérité, au milieu de nos ruines, cet honneur nous reste : le droit était de notre côté. La sympathie des gens de cœur est aussi une force avec laquelle il faudra compter, et les lâches bombardeurs de Paris apprendront peut-être un jour que le mépris public est un lourd fardeau.
 
@@ -368,7 +368,7 @@ Clermont-Ferrand, 17 sept. 70.
 
 Ma chère amie, je ne sais si ma lettre te parviendra, car on dit que les chemins de fer de Lyon et d'Orléans sont coupés. — Ici nous nous refaisons. Je pense qu'il nous faudra encore une dizaine de jours pour être tout à fait en état. (1)
 
-Il est triste de voir les énormes ressources de notre pays si mal employées : c'est un nombre immense d'hommes que l'on met sur pied; quant à nous, nous en avons beaucoup plus que nous ne pourrons en utiliser. On en dirige une partie sur différents dépôts du voisinage, où ils recevront une instruction plus rapide; mais tout cela ne fera pas des soldats et n'aura guère de consistance. Il faut des cadres plus solides et l'habitude de la discipline. Si l'on eût levé tout ce monde dès que l'on a voulu faire la guerre, nous n'en serions pas réduits où nous en sommes.
+[p. 37] Il est triste de voir les énormes ressources de notre pays si mal employées : c'est un nombre immense d'hommes que l'on met sur pied; quant à nous, nous en avons beaucoup plus que nous ne pourrons en utiliser. On en dirige une partie sur différents dépôts du voisinage, où ils recevront une instruction plus rapide; mais tout cela ne fera pas des soldats et n'aura guère de consistance. Il faut des cadres plus solides et l'habitude de la discipline. Si l'on eût levé tout ce monde dès que l'on a voulu faire la guerre, nous n'en serions pas réduits où nous en sommes.
 
 Je n'ai de nouvelles ni de mes bagages, ni de mes chevaux. Je n'en espère pas et en ai fait le sacrifice, ainsi que de mon argent. C'est un peu raide, mais qu'y faire?
 
@@ -400,7 +400,7 @@ Dès les premiers jours de septembre, les habitants des environs de Paris se ré
 
 (1) *Mémoire sur la Défense de Paris.* — A. Morel, éditeur, 1871. Je compléterai le Journal du Siège par quelques renseignements empruntés au livre de l'amiral La Roncière le Noury, *la Marine au Siège de Paris*, Plon, éditeur, 1872.
 
-à bras, charrettes pleines de sacs de blé, de légumes, de meubles, de femmes, d'enfants, de malades, se trouvèrent arrêtés aux barrières par des troupeaux de porcs, de vaches et de moutons. L'encombrement était indescriptible et lamentable. L'hospitalité fut généreusement offerte à ces malheureux fugitifs.
+[p. 42] à bras, charrettes pleines de sacs de blé, de légumes, de meubles, de femmes, d'enfants, de malades, se trouvèrent arrêtés aux barrières par des troupeaux de porcs, de vaches et de moutons. L'encombrement était indescriptible et lamentable. L'hospitalité fut généreusement offerte à ces malheureux fugitifs.
 
 On regrette que, dans leur précipitation excessive, ils aient brûlé avant de partir des approvisionnements qui auraient pu prolonger la résistance de Paris assiégé.
 
@@ -416,7 +416,7 @@ Mais le Gouverneur de Paris ne voyait que les difficultés de la situation :
 
 (1) Viollet-le-Duc.
 
-tiles... (1) Quelques ouvrages extérieurs ont bien été entrepris aux environs de la ville, mais j'ai eu tant à faire *au point de vue politique et militaire*, que je n'ai pu m'occuper de ces travaux. La plupart de ces ouvrages ont été négligés, quelques-uns même abandonnés. »
+[p. 43] tiles... (1) Quelques ouvrages extérieurs ont bien été entrepris aux environs de la ville, mais j'ai eu tant à faire *au point de vue politique et militaire*, que je n'ai pu m'occuper de ces travaux. La plupart de ces ouvrages ont été négligés, quelques-uns même abandonnés. »
 
 L'armée était pourtant assez nombreuse pour occuper Le Raincy, Avron, Villiers, Montmesly, Choisy, Le Moulin Saquet, Les Hautes-Bruyères, Sceaux, Fontenay-aux-Roses, Clamart, Le Plessis-Picquet, Velizy, Meudon, Sèvres, Garches, etc... Jamais l'armée allemande n'aurait pu investir complètement la place ainsi élargie.
 
@@ -431,7 +431,7 @@ De notre côté, Ducrot le reconnaît, (2) la plupart des
 (1) Tout cela n'était pas exact; Clément Duvernois avait déjà fait entrer 72.000 tonnes de farine, 68.000 têtes de bétail, etc...
 (2) *La Défense de Paris* (Dentu 1875).
 
-ouvrages entrepris étaient assez avancés au moment de l'arrivée des Prussiens, pour qu'il fût possible de les mettre promptement en état de défense.
+[p. 44] ouvrages entrepris étaient assez avancés au moment de l'arrivée des Prussiens, pour qu'il fût possible de les mettre promptement en état de défense.
 
 Les forts d'Issy, de Vanves, de Montrouge et de Bicêtre sont, il est vrai, beaucoup trop rapprochés de l'enceinte, et la redoute de Châtillon, n'étant pas reliée aux forts, pouvait être tournée. Elle fut abandonnée dès la première démonstration offensive et ce fut une faute grave.
 
@@ -449,7 +449,7 @@ Cette lettre est caractéristique. Le Gouverneur, au lieu de défendre jusqu'au 
 
 (1) Voir plus loin page 47, note 4.
 
-Le même jour, à midi, nos derniers fils télégraphiques étaient coupés. « Plus de communications, plus de lettres, plus de dépêches, plus de nouvelles. La grande ville était investie. »
+[p. 45] Le même jour, à midi, nos derniers fils télégraphiques étaient coupés. « Plus de communications, plus de lettres, plus de dépêches, plus de nouvelles. La grande ville était investie. »
 
 Le 19 septembre, au moment où le 17° régiment s'avançait contre la Garenne de Villacoublay, de jeunes zouaves, engagés volontaires qui voyaient le feu pour la première fois, furent pris de panique. Le général Ducrot arrive au galop, se jette au milieu des fuyards, les interpelle, les menace; les officiers de son état-major courent après ces hommes entassés comme un troupeau de moutons... On leur barre la route, on les ramène... mais à la vue de nouveaux obus, dont un blesse cinq d'entre eux, ils s'enfuient affolés à travers bois. La plupart rentrent à Paris, criant qu'on les a trahis.
 
@@ -459,7 +459,7 @@ Ce malheureux combat de Châtillon eut des conséquences désastreuses; la princ
 
 Trochu n'a pas su deviner le plan très rationnel des Allemands. Il avait tout disposé pour une succession de combats contre un ennemi qui aurait forcé le rempart et chercherait à pénétrer dans la ville. La surface entière de Paris avait été divisée en neuf secteurs triangulaires, dont les sommets se réunissaient à la place Vendôme, leurs bases aboutissant à
 
-l'enceinte, et chacun d'eux formant un champ de bataille *particulier*. Or, toutes ces dispositions inutiles devinrent nuisibles.
+l'enceinte, et chacun d'eux formant un champ de [p. 46] bataille *particulier*. Or, toutes ces dispositions inutiles devinrent nuisibles.
 
 Le 20 septembre, le général Trochu ordonna à toutes les troupes de se retirer à l'intérieur de Paris.
 
@@ -473,7 +473,7 @@ Le 18 septembre, Jules Favre demanda à Bismarck une entrevue, dans l'espoir d'o
 
 (1) Viollet-le-Duc.
 
-vigoureuse, une parole si simple, un art si loyal de mettre en évidence la majesté du vrai, un attendrissement si communicatif, pouvait-on attendre tant d'un tel vieux politique révolutionnaire, académicien et avocat?... Le roi de Prusse ne pouvait en rien nous favoriser autant que par l'étalage de sa brutalité. Il nous avait vaincus, c'était le sort des armes; il a voulu se donner le plaisir de nous souffleter. Qu'il en écrive à sa reine tout ce qu'il voudra, il ne nous fera jamais croire que Dieu l'avait chargé de cette besogne, et le soufflet lui sera rendu. » (1)
+[p. 47] vigoureuse, une parole si simple, un art si loyal de mettre en évidence la majesté du vrai, un attendrissement si communicatif, pouvait-on attendre tant d'un tel vieux politique révolutionnaire, académicien et avocat?... Le roi de Prusse ne pouvait en rien nous favoriser autant que par l'étalage de sa brutalité. Il nous avait vaincus, c'était le sort des armes; il a voulu se donner le plaisir de nous souffleter. Qu'il en écrive à sa reine tout ce qu'il voudra, il ne nous fera jamais croire que Dieu l'avait chargé de cette besogne, et le soufflet lui sera rendu. » (1)
 
 Le 22 septembre, l'ennemi occupe Villejuif. A sept heures du soir, la division Maud'huy sort de Paris pour *reprendre* les Hautes-Bruyères. Une autre colonne occupe le Moulin-Saquet sans coup férir. (2) On commençait à reconnaître l'importance des positions que Trochu avait si malencontreusement abandonnées.
 
@@ -486,7 +486,7 @@ Il fallait profiter de cette supériorité du nombre. L'artillerie de campagne d
 (3) Il était formé de 122.660 fantassins, 24.325 cavaliers et 622 canons. C'est seulement vers la fin d'octobre que l'armée allemande compta environ 250.000 hommes.
 (4) Ducrot avec 105.000 hommes; Vinoy avec le 13° corps d'armée et 115.000 mobiles; Clément Thomas avec 130.000 gardes nationaux (ce nombre fut bientôt porté à 300.000). Enfin comme réserve l'amiral la Roncière le Noury avec l'infanterie de marine et 14.000 marins d'élite.
 
-leurs pièces de gros calibre sur les hauteurs d'où ils allaient bientôt nous bombarder.
+[p. 48] leurs pièces de gros calibre sur les hauteurs d'où ils allaient bientôt nous bombarder.
 
 Cependant Trochu ne cessait de répéter que la défense de Paris n'était qu'une « héroïque folie ». Persuadé que nous ne résisterions pas quinze jours, il resta inactif. Son devoir eût été de remettre le commandement aux mains d'un chef plus résolu. L'un des premiers Flourens le comprit, il ne suffisait pas de stimuler ce chef découragé, il fallait le remplacer.
 
@@ -501,7 +501,7 @@ Il le reconnaît pourtant, le zèle était extrême. « Partout, le jour, la nui
 (1) « On a fourré à notre tête tous les podagres de l'annuaire. Ils ont accepté la responsabilité en s'arrachant les cheveux de terreur, et ont péri par leur propre impuissance beaucoup plus que par l'habileté de leurs adversaires. » ROSSEL, *Papiers posthumes*, page 71.
 (2) Viollet-le-Duc.
 
-laissant aux généraux la libre disposition des troupes de l'armée active, postée en dehors de l'enceinte.
+[p. 49] laissant aux généraux la libre disposition des troupes de l'armée active, postée en dehors de l'enceinte.
 
 Ce fut pour répondre aux vœux unanimement exprimés par la garde nationale que l'on organisa des compagnies de guerre (266 bataillons).
 
@@ -513,7 +513,7 @@ La légion du Génie travailla à la défense de Paris sous les ordres de Violle
 
 (1) Alphand, notre colonel, ne s'occupait guère que de l'administration.
 
-jours le premier au danger, doué d'une grande sûreté de coup d'œil, il donnait les ordres nécessaires avec promptitude et précision. Nous l'aimions beaucoup, parce que nous sentions en lui une haute intelligence mise au service d'un ardent amour pour notre pays.
+[p. 50] jours le premier au danger, doué d'une grande sûreté de coup d'œil, il donnait les ordres nécessaires avec promptitude et précision. Nous l'aimions beaucoup, parce que nous sentions en lui une haute intelligence mise au service d'un ardent amour pour notre pays.
 
 J'aurai plus d'une fois l'occasion de citer son « Mémoire sur la défense de Paris ». Immédiatement après la guerre, il a relevé avec soin notre humble travail de fourmis, et aussi les travaux de nos adversaires. Je ne trouve à ce livre qu'un défaut : l'excessive modestie de l'auteur. Systématiquement, il ne donne aucun nom; il ne parle jamais de lui, et ne laisse pas même soupçonner la part importante et parfois glorieuse qu'il a prise aux opérations militaires.
 
@@ -523,7 +523,7 @@ Avec les arbres abattus au Bois de Boulogne, nos architectes construisirent d'ab
 
 A côté de nous travaillaient des agents de police et des sergents de ville; ce voisinage amenait des disputes et des rixes continuelles. Presque exclusivement recrutés en Corse, les policiers de l'empire étaient détestés de
 
-la population parisienne qu'ils avaient tant de fois maltraitée avec brutalité. Nos officiers essayaient vainement de calmer les colères. Seul, le capitaine Delbrouck parvenait à se faire entendre. Ses opinions avancées, le soin extrême qu'il prenait des hommes placés sous ses ordres, sa bonté, sa justice, son courage, en avaient fait l'idole des soldats. Un jour, je le vis s'avancer au plus fort d'une bagarre; il parvint à réunir en cercle les hommes de sa compagnie, et, avant de prendre la parole, écouta leurs griefs exposés avec fureur : « Vous avez raison, dit-il, de détester ces policiers de l'empire », et il les traita très durement, se conciliant ainsi les esprits; puis, par un magnifique mouvement d'éloquence, montrant à l'horizon, sur les hauteurs voisines, l'ennemi construisant ces batteries qui allaient réduire en poudre nos maisons, massacrer nos femmes et nos enfants : « Voilà ce qu'il faut voir, oubliez tout le reste. » Sa voix, faible pourtant, avait un tel accent de conviction, une telle force de sympathie, que la colère tomba comme par enchantement. Merveilleux effet de l'éloquence! L'orateur avait amené ceux qui l'écoutaient à penser comme lui.
+[p. 51] la population parisienne qu'ils avaient tant de fois maltraitée avec brutalité. Nos officiers essayaient vainement de calmer les colères. Seul, le capitaine Delbrouck parvenait à se faire entendre. Ses opinions avancées, le soin extrême qu'il prenait des hommes placés sous ses ordres, sa bonté, sa justice, son courage, en avaient fait l'idole des soldats. Un jour, je le vis s'avancer au plus fort d'une bagarre; il parvint à réunir en cercle les hommes de sa compagnie, et, avant de prendre la parole, écouta leurs griefs exposés avec fureur : « Vous avez raison, dit-il, de détester ces policiers de l'empire », et il les traita très durement, se conciliant ainsi les esprits; puis, par un magnifique mouvement d'éloquence, montrant à l'horizon, sur les hauteurs voisines, l'ennemi construisant ces batteries qui allaient réduire en poudre nos maisons, massacrer nos femmes et nos enfants : « Voilà ce qu'il faut voir, oubliez tout le reste. » Sa voix, faible pourtant, avait un tel accent de conviction, une telle force de sympathie, que la colère tomba comme par enchantement. Merveilleux effet de l'éloquence! L'orateur avait amené ceux qui l'écoutaient à penser comme lui.
 
 ### 3
 
@@ -531,7 +531,7 @@ La Commission des barricades encombra de la façon la plus fâcheuse les voies p
 
 (1) Viollet-le-Duc.
 
-Pendant toute la durée du siège, les matelots furent employés avec nous aux travaux du Génie; nous avons pu apprécier leur discipline et leur courage. Six de nos forts, Romainville, Noisy, Rosny, Ivry, Bicêtre, Montrouge et les deux batteries de Saint-Ouen et de Montmartre furent, dès le principe, exclusivement confiés à la marine. (1)
+[p. 52] Pendant toute la durée du siège, les matelots furent employés avec nous aux travaux du Génie; nous avons pu apprécier leur discipline et leur courage. Six de nos forts, Romainville, Noisy, Rosny, Ivry, Bicêtre, Montrouge et les deux batteries de Saint-Ouen et de Montmartre furent, dès le principe, exclusivement confiés à la marine. (1)
 
 Construites depuis longtemps, nos fortifications ne pouvaient résister à la puissance des nouveaux canons. Pour les renforcer, on y plaça des sacs à terre sur une épaisseur de trois mètres. Cent mille grands sacs avaient été achetés en Angleterre, avant l'investissement. Quatre wagons blindés, portant chacun deux canons, étaient armés par des marins.
 
@@ -545,7 +545,7 @@ La ligne des forts de l'Est est aujourd'hui reliée par des chemins couverts jus
 
 (1) On avait fait venir des ports 183 canons de o m. 16 et 23 de o m. 19 dont les portées vont jusqu'à 6.500 et 7.000 mètres.
 
-*11 octobre.* — Chaque jour, l'ennemi renouvelle ses tentatives d'espionnage. Aujourd'hui, à Auteuil, un poste de pompiers a arrêté pendant la nuit un homme déguisé en vieille mendiante. Cet homme s'est empoisonné en arrivant au poste du quartier général. Le docteur Tardieu constate l'empoisonnement.
+*11 [p. 53] octobre.* — Chaque jour, l'ennemi renouvelle ses tentatives d'espionnage. Aujourd'hui, à Auteuil, un poste de pompiers a arrêté pendant la nuit un homme déguisé en vieille mendiante. Cet homme s'est empoisonné en arrivant au poste du quartier général. Le docteur Tardieu constate l'empoisonnement.
 
 *13 octobre.* — Bagneux est pris par nos mobiles qui s'y établissent solidement. « Vers onze heures, la lutte était partout à notre avantage, quand l'ordre de cesser le combat fut apporté. » (1)
 
@@ -555,7 +555,7 @@ Pourquoi les positions conquises furent-elles abandonnées ? Bien mieux que les 
 
 Le 16 octobre, Trochu affirmait que l'enceinte de Paris était devenue inabordable ; il rendait hommage à l'ardeur des citoyens qui réclamaient le combat, mais il ajoutait avec un regrettable orgueil : « M'inspirant des devoirs et des *responsabilités* que personne ne partage avec moi, je suivrai jusqu'au bout le plan que je me suis tracé, sans le révéler. »
 
-Ce fut seulement pour donner une apparente satisfaction à l'opinion publique qu'une sortie sans but fut tentée le 21 octobre. L'élan de nos soldats fut tel qu'il y eut un instant de panique à Versailles. Guillaume l'avoue dans une dépêche à la reine Augusta. Pourquoi nos troupes ne furent-elles pas soutenues ? Pourquoi reçûmes-nous l'ordre de battre en retraite ?
+Ce fut seulement pour donner une apparente satisfaction à l'opinion publique qu'une sortie sans but fut tentée le 21 octobre. L'élan de nos soldats fut tel qu'il y eut un instant de panique à Versailles. Guillaume [p. 54] l'avoue dans une dépêche à la reine Augusta. Pourquoi nos troupes ne furent-elles pas soutenues ? Pourquoi reçûmes-nous l'ordre de battre en retraite ?
 
 (1) Ducrot, page 339.
 
@@ -571,7 +571,7 @@ Pendant la nuit, le génie commença à relier le Bourget à Drancy par une tran
 
 Un récit inexact fut envoyé par Trochu au *Journal officiel* :
 
-*Le village du Bourget ne faisait pas partie de notre système général de défense ; son occupation était d'une importance très secondaire... Le pénible accident survenu par le fait d'une troupe qui, après avoir surpris l'ennemi, a manqué absolument de vigilance et s'est laissé surprendre à son tour, a vivement affecté l'opinion.*
+*Le village du Bourget ne faisait pas partie de notre système général de défense ; son occupation était d'une importance très secondaire... Le pénible accident [p. 55] survenu par le fait d'une troupe qui, après avoir surpris l'ennemi, a manqué absolument de vigilance et s'est laissé surprendre à son tour, a vivement affecté l'opinion.*
 
 En effet, l'opinion fut profondément irritée ; et voici ce qu'elle répondait : « Ou le Bourget est un point stratégique important, et l'ayant pris, il fallait s'efforcer de le conserver ; ou cette position était sans valeur, et on ne devait pas sacrifier nos soldats pour s'en emparer. »
 
@@ -583,7 +583,7 @@ Dès le 5 octobre, le major Flourens, à la tête de dix bataillons de Bellevill
 
 Ces demandes étaient légitimes, et le Gouvernement de la Défense Nationale, issu lui-même d'une révolution, ne pouvait pas s'étonner de cette façon révolutionnaire d'apporter une pétition. Paris bloqué voulait élire légalement ses chefs. Il avait le droit d'espérer qu'il en trouverait de plus énergiques et de plus dévoués à la République.
 
-*8 octobre.* — Quatre mille gardes nationaux en armes descendent de nouveau de Charonne, Belleville, Ménilmontant et envahissent la place de l'Hôtel-de-Ville.
+*8 octobre.* — Quatre mille gardes nationaux en armes [p. 56] descendent de nouveau de Charonne, Belleville, Ménilmontant et envahissent la place de l'Hôtel-de-Ville.
 
 Nous ne pouvions oublier que les membres du Gouvernement de la Défense Nationale avaient tous prêté autrefois serment à l'empire, et l'irrégularité de leur élection nuisait à leur autorité. Le 8 octobre, le comité central des vingt arrondissements de Paris réclamait par une affiche la nomination *légale* d'une Commune. Cette demande ayant été refusée, une manifestation pacifique eut lieu sur la place de l'Hôtel-de-Ville. Tout se borna à quelques cris de : Vive la Commune ! Trochu et Tamisier passèrent en revue les bataillons de la garde nationale. De son côté, Jules Favre, par un discours habile, parvint à calmer les esprits.
 
@@ -593,7 +593,7 @@ Les membres du Gouvernement furent protégés cette fois par les mobiles bretons
 
 Le 28 octobre, dans une grande réunion publique, Ledru-Rollin s'écriait :
 
-« C'est la grande Commune qui a sauvé de l'étranger le sol sacré de la Patrie... Lyon l'a déjà instituée... Resterez-vous en arrière de Lyon, vous, Parisiens, qui avez toujours marché à la tête de la Révolution ? »
+« C'est la grande Commune qui a sauvé de l'étranger le sol sacré de la Patrie... Lyon l'a déjà instituée... [p. 57] Resterez-vous en arrière de Lyon, vous, Parisiens, qui avez toujours marché à la tête de la Révolution ? »
 
 La veille, Félix Pyat écrivait dans le *Combat* :
 
@@ -609,7 +609,7 @@ Aussi découragé que Trochu, Thiers songeait déjà à se rendre. Il assurait q
 
 (1) C'était presque se rendre solidaire du traître. D'Aurelle s'indignera aussi, lorsque Gambetta osera dire aux soldats qu'un chef les avait trahis. Il y a toujours des gens qui ont peur de la vérité.
 
-Au Conseil, lorsque Thiers parla de se rendre :
+[p. 58] Au Conseil, lorsque Thiers parla de se rendre :
 
 « Nous n'en avons pas le droit, répondit Ducrot ; nous avons des vivres, des armes, des munitions ; nous devons défendre Paris aussi longtemps que possible, pour permettre au pays de former des armées nouvelles. Une grande nation se relève toujours de ses ruines matérielles, elle ne se relève jamais de ses ruines morales. Nos enfants bénéficieront de l'honneur que nous aurons sauvé. »
 
@@ -619,7 +619,7 @@ Une colère indescriptible s'empara de la population tout entière. Par une gén
 
 Trochu restait inactif, en prières, attendant un miraculeux secours d'en haut. (1) Ce théoricien mystique possédait, il est vrai, une des vertus chrétiennes : la Prudence ; à coup sûr, il n'avait ni l'Espérance ni la Foi. Ses indécisions et ses lenteurs doivent être comptées au nombre des causes principales de nos défaites. Le peuple frémissant s'écria : Le Gouvernement a fait preuve d'incapacité, il faut le remplacer d'urgence.
 
-Trochu lui-même venait d'écrire dans une proclamation : « Quand un général a compromis son commandement, on le lui enlève. Quand un gouvernement a mis en péril par ses fautes le salut de la Patrie, on le destitue. »
+Trochu lui-même venait d'écrire dans une proclamation : « Quand un général a compromis son [p. 59] commandement, on le lui enlève. Quand un gouvernement a mis en péril par ses fautes le salut de la Patrie, on le destitue. »
 
 Des hommes modérés, tels que le maire du 6e arrondissement, se firent l'écho de l'indignation générale en affichant cette proclamation :
 
@@ -638,7 +638,7 @@ Le 31 octobre, l'émeute gronde autour de l'Hôtel de Ville. Le peuple irrité s
 
 (1) Tous les chefs de l'armée étaient des ennemis déclarés de la République.
 
-Étienne Arago, Floquet, Clamageran font de vains efforts pour calmer cette foule houleuse. Enfin Trochu paraît et obtient un peu de silence :
+[p. 60] Étienne Arago, Floquet, Clamageran font de vains efforts pour calmer cette foule houleuse. Enfin Trochu paraît et obtient un peu de silence :
 
 *Citoyens, dit-il, que demandez-vous ? Quand nous sommes arrivés au Gouvernement, l'état de Paris était tel que l'ennemi eût pu s'en rendre maître en quarante-huit heures. A l'heure qu'il est, nous pouvons le dire avec certitude, Paris est imprenable.*
 
@@ -654,7 +654,7 @@ Les maires des vingt arrondissements étaient déjà réunis à l'Hôtel de Vill
 
 — Mais, citoyens, répond Rochefort avec un haussement d'épaules, c'est la même chose !
 
-Il se trompait. Les mots changent de sens selon les circonstances. En ce moment, dans l'esprit des Parisiens, la Commune, c'était un gouvernement nouveau qui donnerait aux opérations militaires une impulsion plus vigoureuse.
+[p. 61] Il se trompait. Les mots changent de sens selon les circonstances. En ce moment, dans l'esprit des Parisiens, la Commune, c'était un gouvernement nouveau qui donnerait aux opérations militaires une impulsion plus vigoureuse.
 
 Bientôt se répandent des listes diverses qui désignent les membres d'un Comité de Salut Public. Un seul nom réunit tous les suffrages, celui de Dorian, l'énergique ministre des Travaux Publics, qui a réussi à fondre rapidement les nouvelles pièces de 7. Vive Dorian ! A bas Trochu !
 
@@ -662,7 +662,7 @@ Les membres du Gouvernement se réunissent dans la Salle des délibérations ; i
 
 Soudain, voici que, sur la place de l'Hôtel-de-Ville, la grande porte s'entr'ouvre pour donner passage à un bataillon menaçant. Sabre au clair, le commandant Dauvergne va donner l'ordre de tirer sur le peuple. Les fusils sont en joue ; la foule s'écarte, c'est un sauve-qui-peut ; les femmes et les enfants poussent des cris de terreur.
 
-A ce moment, le capitaine Delbrouck, (1) seul, les bras étendus, s'avance au-devant des soldats : « Arrêtez, s'écrie-t-il, qu'allez-vous faire ? » Et de la main, par un geste presque aussi beau que celui de Winkelried, il relève les canons des fusils.
+A ce moment, le capitaine Delbrouck, (1) seul, les bras étendus, s'avance au-devant des soldats : « Arrêtez, s'écrie-t-il, qu'allez-vous faire ? » Et de la [p. 62] main, par un geste presque aussi beau que celui de Winkelried, il relève les canons des fusils.
 
 Saisi au collet, le commandant Dauvergne a été traîné sous la voûte ; ses soldats tombent sur les émeutiers à coups de crosse et le délivrent. Trochu donne aux mobiles l'ordre de rentrer dans l'Hôtel de Ville. (1)
 
@@ -680,7 +680,7 @@ Le fougueux Flourens est entré et, à la tête de ses tirailleurs de Belleville
 
 « Jamais ! » répond encore une fois Jules Favre.
 
-Le tumulte est indescriptible. S'il faut en croire Flourens, (1) Jules Ferry, debout, parlait d'union et de concorde, Jules Favre, assis, tenait une plume pour se donner une contenance, Jules Simon cherchait dans sa philosophie des remèdes à cette aventure et n'en trouvait pas. Trochu, recommandant son âme à Dieu, mettait sa décoration dans sa poche. Le vieux Garnier-Pagès se démenait comme un possédé. Tamisier, tout hébété, ne comprenait rien.
+Le tumulte est indescriptible. S'il faut en croire [p. 63] Flourens, (1) Jules Ferry, debout, parlait d'union et de concorde, Jules Favre, assis, tenait une plume pour se donner une contenance, Jules Simon cherchait dans sa philosophie des remèdes à cette aventure et n'en trouvait pas. Trochu, recommandant son âme à Dieu, mettait sa décoration dans sa poche. Le vieux Garnier-Pagès se démenait comme un possédé. Tamisier, tout hébété, ne comprenait rien.
 
 Cependant les soldats du 106e bataillon ont aperçu un petit vieillard d'apparence frêle, mais à regard éner­gique et à cheveux blancs vénérables : « Voilà Blanqui ! » s'écria l'un d'eux. Aussitôt tous se précipitent lâchement sur ce vieillard désarmé, l'accablent de coups, lui arrachent les cheveux. Flourens averti envoie des tirailleurs qui le dégagent ; il arrive, boit un verre d'eau et se met immédiatement au travail. Blanqui, qu'on a appelé le théoricien de l'émeute, « homme de volonté ardente et de conscience pure », envoie des ordres à la préfecture de police, au ministère des Finances, aux commandants des forts. Puis les chefs de l'insurrection s'entendent avec Dorian. Tous se rallient à l'idée de faire des élections dès le lendemain.
 
@@ -690,7 +690,7 @@ Cependant Ernest Picard, qui a réussi à s'échapper, prenait des dispositions 
 
 (1) *Paris livré*, page 141.
 
-Germain marchait sur l'Hôtel de Ville. (1) Comme il était impossible de distinguer ceux qui voulaient délivrer le Gouvernement de ceux qui le tenaient prisonnier, quelques hommes du 106e ayant crié : Vive la Commune ! se glissèrent dans la salle où Flourens haranguait la foule. Le commandant Ibos monta à côté de lui. Une dispute s'engageait entre les deux orateurs, quand la moitié de la table se renversa et tous deux chavirèrent.
+[p. 64] Germain marchait sur l'Hôtel de Ville. (1) Comme il était impossible de distinguer ceux qui voulaient délivrer le Gouvernement de ceux qui le tenaient prisonnier, quelques hommes du 106e ayant crié : Vive la Commune ! se glissèrent dans la salle où Flourens haranguait la foule. Le commandant Ibos monta à côté de lui. Une dispute s'engageait entre les deux orateurs, quand la moitié de la table se renversa et tous deux chavirèrent.
 
 Profitant du tumulte, quelques gardes nationaux ont entouré Trochu ; un homme de haute taille l'enveloppe dans sa capote, lui met un képi de simple garde sur la tête, cache le képi galonné du général et l'entraîne avec Jules Ferry vers l'escalier.
 
@@ -700,7 +700,7 @@ Vers 7 h. 1/2, à la porte Maillot, Ducrot achevait de dîner avec son état-maj
 
 (1) A la tête d'un bataillon s'avançait le colonel Ferri-Pisani, le commandant Ibos et le capitaine Charles Ferry, frère du préfet de la Seine.
 
-Le général se leva immédiatement en disant : « Messieurs, à cheval, nous entrons dans Paris, prévenez les troupes. » (1)
+[p. 65] Le général se leva immédiatement en disant : « Messieurs, à cheval, nous entrons dans Paris, prévenez les troupes. » (1)
 
 Mais le Gouverneur arrêta encore ce mouvement ; il insista pour que la garde nationale seule fût employée à réprimer l'émeute.
 
@@ -713,7 +713,7 @@ Lorsque Picard avait voulu faire marcher les troupes à la délivrance de ses co
 (1) Ducrot, page 55.
 (2) Cité par Ducrot.
 
-ne se sent pas à la hauteur de la situation, qu'il donne sa démission et qu'il nous laisse agir. »
+[p. 66] ne se sent pas à la hauteur de la situation, qu'il donne sa démission et qu'il nous laisse agir. »
 
 Cependant, à onze heures et demie, pour seconder un mouvement des gardes nationaux dévoués au Gouver­nement, les bataillons des mobiles de l'Indre et du Finistère se rangèrent en bataille devant la caserne Lobau, depuis le quai jusqu'à la rue de Rivoli. Mais comment traverser cette place toute couverte de bataillons d'opinions les plus diverses ? Il était impossible de distinguer les amis des adversaires.
 
@@ -723,7 +723,7 @@ Le capitaine Mauduit débouchant le premier avec quelques hommes près de la por
 
 Le capitaine Mauduit, avec vingt-cinq hommes seulement, était monté jusqu'au premier étage ; sa position était critique, au milieu de « trois ou quatre mille gardes nationaux ». Il redescendit en faisant marcher ses hommes à reculons, baïonnettes en avant, « comme un porc-épic ». L'officier de la garde nationale qui gardait l'entrée du souterrain fut enlevé, désarmé et
 
-fait prisonnier ; la porte fut ouverte aux Bretons qui se trouvèrent au nombre de deux cent trente hommes environ. Dorian et le général le Flô, escortés par les Éclaireurs de Flourens, furent envoyés vers eux en parlementaires. Le capitaine Mauduit raconte ainsi cet épisode. (1)
+[p. 67] fait prisonnier ; la porte fut ouverte aux Bretons qui se trouvèrent au nombre de deux cent trente hommes environ. Dorian et le général le Flô, escortés par les Éclaireurs de Flourens, furent envoyés vers eux en parlementaires. Le capitaine Mauduit raconte ainsi cet épisode. (1)
 
 « Le général (le Flô) me fait demander ; je lui saute au cou et le fais entrer dans les rangs des mobiles. Il essaie de calmer notre exaltation en disant : « Si vous avez le malheur de tirer un coup de fusil, les membres du Gouvernement vont être massacrés. » — Étienne Arago, qui descendait par l'escalier des cuisines, se trouve en présence d'un lieutenant de la 4e compagnie du Finistère, qui l'arrête malgré ses protestations. »
 
@@ -731,7 +731,7 @@ Le général le Flô fait ouvrir une porte de l'Hôtel de Ville ; c'est par là 
 
 (1) Dans De La Rochethulon, *Du rôle de la garde nationale*, Paris, Techener, 1872.
 
-hommes des deux partis étaient contraints de se protéger mutuellement. Ce fut un curieux spectacle de voir le général Tamisier donnant le bras au vieux Blanqui. Après cette nuit d'émotions, les membres du Gouvernement étaient défaits, livides, les cheveux collés aux tempes. De la salle des séances jusqu'à la porte Lobau, ils défilèrent entre les mobiles qui formaient la haie ; les clairons sonnaient la marche et les tambours battaient aux champs. Il était deux heures du matin.
+[p. 68] hommes des deux partis étaient contraints de se protéger mutuellement. Ce fut un curieux spectacle de voir le général Tamisier donnant le bras au vieux Blanqui. Après cette nuit d'émotions, les membres du Gouvernement étaient défaits, livides, les cheveux collés aux tempes. De la salle des séances jusqu'à la porte Lobau, ils défilèrent entre les mobiles qui formaient la haie ; les clairons sonnaient la marche et les tambours battaient aux champs. Il était deux heures du matin.
 
 De son côté, Trochu était monté à cheval. « Il pouvait recevoir un coup de pistolet, mais il y a des circon­stances où il faut braver ces chances-là. » (1) Suivi de son aide de camp, le commandant Bibesco, et entouré de son état-major, le Gouverneur se mit en marche avec le général Ducrot. La foule était tellement compacte qu'il était difficile d'avancer. Les gardes nationaux vociféraient ; les uns acclamaient Trochu et lui tendaient les bras, les autres le menaçaient du poing et criaient : « Vive la Commune ! » (2)
 
@@ -741,7 +741,7 @@ Mais sur l'ordre de Jules Ferry et d'Edmond Adam, la plupart des hommes arrêté
 
 (1 et 2) Ducrot.
 
-fait des promesses formelles ; Ducrot s'étonne qu'ils se soient crus liés par la parole donnée. (1)
+[p. 69] fait des promesses formelles ; Ducrot s'étonne qu'ils se soient crus liés par la parole donnée. (1)
 
 « Équipée stérile, triste spectacle offert à l'ennemi ! » disent les historiens. — Peut-être. (2)
 
@@ -755,7 +755,7 @@ Il semble regrettable que les chefs de l'armée ne se soient pas rendu compte de
 
 (2) Bien des gens estimèrent que si ce mouvement eût réussi, la défense de Paris eût été conduite avec plus de vigueur. Cette émeute contraignit du moins Trochu à organiser les bataillons de marche de la garde nationale.
 
-quence. Leur imprévoyance et leur découragement contagieux paralysèrent la défense. Que ne s'est-il trouvé là un véritable chef d'armée républicain ?
+[p. 70] quence. Leur imprévoyance et leur découragement contagieux paralysèrent la défense. Que ne s'est-il trouvé là un véritable chef d'armée républicain ?
 
 Le lendemain, premier novembre, notre amie madame André-Léo, collaboratrice de Delescluze, écrivait dans le *Réveil* :
 
@@ -763,7 +763,7 @@ Le lendemain, premier novembre, notre amie madame André-Léo, collaboratrice de
 
 « Que ces honnêtes gens rentrent dans la vie privée, laissant à de plus jeunes, à de plus énergiques, une tâche qui dépasse leurs forces. Que les hommes de cœur se lèvent ; que tous courent à l'ennemi ! Les femmes, les vieillards, les enfants eux-mêmes resteront à la garde des remparts, et nous retrouverons tous la
 
-grande âme révolutionnaire qui sut vaincre en d'autres temps, qui nous fera vaincre encore. » (1)
+[p. 71] grande âme révolutionnaire qui sut vaincre en d'autres temps, qui nous fera vaincre encore. » (1)
 
 Percer la ligne d'investissement, rejoindre l'armée de la Loire, puis lancer toutes nos forces réunies contre l'ennemi, et, si l'on ne parvenait pas à lui faire lever le siège, essayer du moins de ravitailler Paris, tel est le but que l'on pouvait se proposer. Quiconque examinera les forces respectives des armées en présence recon­naîtra que ce plan n'était pas irréalisable.
 
@@ -777,7 +777,7 @@ Léonie Béra, née en 1829 à Lusignan (Vienne), s'enthousiasma pour les idées
 
 ### LE CERCLE DE FER
 
-Incohérence du commandement. — 9 novembre, victoire de Coulmiers. — 30 novembre, la sortie. — Attaque d'Épinay. — Le plateau de Villiers. — 1er décembre, suspension d'armes. — 2 décembre, Champigny. — L'armée de secours, 1er décembre, Villepion. — 2 décembre, Loigny. — 4 décembre, Patay. — Prise d'Orléans. — Retraite dans Paris.
+[p. 75] Incohérence du commandement. — 9 novembre, victoire de Coulmiers. — 30 novembre, la sortie. — Attaque d'Épinay. — Le plateau de Villiers. — 1er décembre, suspension d'armes. — 2 décembre, Champigny. — L'armée de secours, 1er décembre, Villepion. — 2 décembre, Loigny. — 4 décembre, Patay. — Prise d'Orléans. — Retraite dans Paris.
 
 ### 1
 
@@ -789,7 +789,7 @@ A la nouvelle de la capitulation de Metz, Gambetta avait lancé cette proclamati
 
 *... Vous avez été trahis, mais non déshonorés... Débarrassés de chefs indignes de vous et de la France, êtes-vous prêts, sous la conduite de chefs qui méritent votre confiance, à laver dans le sang des envahisseurs l'outrage infligé au vieux nom français ?...*
 
-*Vous ne luttez plus pour l'intérêt et les caprices d'un despote, vous combattez pour le salut même de la patrie...*
+[p. 76] *Vous ne luttez plus pour l'intérêt et les caprices d'un despote, vous combattez pour le salut même de la patrie...*
 
 *D'indignes citoyens ont osé dire que l'armée était solidaire de son chef. Honte à ces calomniateurs qui, fidèles au système de Bonaparte, cherchent à séparer l'armée du peuple, les soldats, de la République.*
 
@@ -801,7 +801,7 @@ D'Aurelle s'indigne d'une pareille audace : Signaler aux soldats la trahison de 
 
 Mais, à la tête de l'armée, d'Aurelle hésite, il voit des difficultés partout, tout lui semble impossible et, lorsqu'il se décide à marcher, c'est à contre-cœur.
 
-Les mouvements de l'armée française furent incohérents, parce qu'il n'y eut jamais d'unité ni dans le commandement, ni dans le but poursuivi. D'Aurelle s'obstinait à s'enfermer dans Orléans, (1) Gambetta et Freycinet lui ordonnaient d'aller délivrer Paris. Chanzy n'avait sous ses ordres qu'une partie de l'armée ; personne n'osait prendre l'initiative d'un plan d'ensemble.
+Les mouvements de l'armée française furent incohérents, parce qu'il n'y eut jamais d'unité ni dans le [p. 77] commandement, ni dans le but poursuivi. D'Aurelle s'obstinait à s'enfermer dans Orléans, (1) Gambetta et Freycinet lui ordonnaient d'aller délivrer Paris. Chanzy n'avait sous ses ordres qu'une partie de l'armée ; personne n'osait prendre l'initiative d'un plan d'ensemble.
 
 *Gambetta à Jules Favre*
 
@@ -821,7 +821,7 @@ Napoléon Ier savait choisir son champ de bataille et trouvait moyen d'imposer s
 
 (2) Je ne fais guère que résumer les récits des généraux d'Aurelle et Chanzy.
 
-généraux, au contraire, « subissaient lourdement l'ini­tiative de l'adversaire ». (1) On attendit que l'armée allemande se fût retranchée dans les villages, les châteaux et les fermes qu'elle avait crénelés et dont elle défendait l'approche par des ouvrages de fortifica­tion passagère. Au lieu d'attaquer ces positions, il fallait tenter de les tourner et se frayer un chemin en les évitant.
+[p. 78] généraux, au contraire, « subissaient lourdement l'ini­tiative de l'adversaire ». (1) On attendit que l'armée allemande se fût retranchée dans les villages, les châteaux et les fermes qu'elle avait crénelés et dont elle défendait l'approche par des ouvrages de fortifica­tion passagère. Au lieu d'attaquer ces positions, il fallait tenter de les tourner et se frayer un chemin en les évitant.
 
 *9 novembre.* — Le temps est froid et sombre ; au jour le brouillard commence à se dissiper. Les régiments se dirigent vers les positions qui leur ont été assignées. Un silence solennel règne partout dans ces champs où va retentir bientôt le bruit du canon.
 
@@ -839,7 +839,7 @@ Les tirailleurs du 33e de mobiles marchent résolument à découvert sur Baccon,
 
 (3) D'Aurelle. *La première armée de la Loire*. H. Plon, édi­teur, 1872.
 
-Cependant le général Reyau, qui commandait la cavalerie, avait l'ordre de couper la retraite de l'ennemi sur la route de Paris. Par une erreur inconcevable il prit les francs-tireurs de Lipowski pour des Prussiens et battit en retraite, en prévenant Chanzy que son flanc était menacé.
+[p. 79] Cependant le général Reyau, qui commandait la cavalerie, avait l'ordre de couper la retraite de l'ennemi sur la route de Paris. Par une erreur inconcevable il prit les francs-tireurs de Lipowski pour des Prussiens et battit en retraite, en prévenant Chanzy que son flanc était menacé.
 
 A droite, la marche de la division Barry avait été lente, mais à midi Coulmiers fut attaqué avec vigueur.
 
@@ -853,7 +853,7 @@ Chanzy n'a vu qu'après coup ce qu'il aurait dû faire alors :
 
 (1) Où commandait le général de Tucé.
 
-que le prince Charles, parti de Metz, amenait avec la plus grande célérité. » (1)
+[p. 80] que le prince Charles, parti de Metz, amenait avec la plus grande célérité. » (1)
 
 « Depuis onze jours le général d'Aurelle n'avait pas avancé d'une lieue. Au lieu de 40 ou 5o mille hommes que l'armée française avait devant soi, quinze jours auparavant, c'était maintenant plus de 120.000 hommes et près de 4oo bouches à feu. » (2)
 
@@ -873,7 +873,7 @@ Ainsi, la route de Paris était libre. D'Aurelle s'enferma dans Orléans. « Par
 (2) Claretie, page 42o.
 (3) Robert Kemp.
 
-Chanzy avait peine à contenir son impatience. Il écrit au général en chef et s'efforce de le convaincre de la nécessité d'un mouvement en avant. D'Aurelle répond : « Il eût été plus conforme à nos véritables intérêts d'attendre dans nos lignes fortifiées l'attaque de l'armée allemande que de la provoquer. »
+[p. 81] Chanzy avait peine à contenir son impatience. Il écrit au général en chef et s'efforce de le convaincre de la nécessité d'un mouvement en avant. D'Aurelle répond : « Il eût été plus conforme à nos véritables intérêts d'attendre dans nos lignes fortifiées l'attaque de l'armée allemande que de la provoquer. »
 
 Et ce même d'Aurelle qui vient de faire un si bel éloge du courage de nos troupes, commence déjà à les dénigrer : « Ces masses d'hommes sans organisation, sans instruction militaire, sans cadres, mal équipés, mal vêtus, mal armés, etc... » ne lui inspirent aucune confiance.
 
@@ -887,7 +887,7 @@ Le simple et vulgaire bon sens est parfois plus voisin de la vérité pratique q
 
 (1) Le 15 novembre, la ration de viande fut réduite à cent grammes.
 
-raison. Une armée assiégée beaucoup trop nombreuse se trouvait en présence d'un mince cordon d'investissement. Les Allemands se gardaient bien de risquer l'assaut de nos forts, et ils ne pouvaient résister à une sortie qu'en concentrant leurs troupes sur un point déterminé. Nous devions empêcher cette concentration, et profiter de notre supériorité numérique pour immobiliser l'ennemi sur tous les points du cercle à la fois.
+[p. 82] raison. Une armée assiégée beaucoup trop nombreuse se trouvait en présence d'un mince cordon d'investissement. Les Allemands se gardaient bien de risquer l'assaut de nos forts, et ils ne pouvaient résister à une sortie qu'en concentrant leurs troupes sur un point déterminé. Nous devions empêcher cette concentration, et profiter de notre supériorité numérique pour immobiliser l'ennemi sur tous les points du cercle à la fois.
 
 Je ne raconterai pas toutes les péripéties de la lutte livrée autour de Paris, mais seulement quelques épisodes dont j'ai été témoin. Ils suffiront, je crois, pour démontrer à la fois la bravoure folle de nos chefs et leur imprévoyance coupable.
 
@@ -900,7 +900,7 @@ Le 28 novembre, la proclamation du général Ducrot, toute vibrante d'énergie v
 *Le moment est venu de rompre le cercle de fer qui nous enserre depuis trop longtemps et menace de nous étouffer dans une lente et douloureuse agonie. A vous est dévolu l'honneur de tenter cette grande entreprise : vous vous en montrerez dignes, j'en ai la conviction.*
 *Sans doute, vos débuts seront difficiles; nous aurons*
 
-à surmonter de sérieux obstacles; il faut les envisager avec calme et résolution comme sans faiblesse.
+[p. 83] à surmonter de sérieux obstacles; il faut les envisager avec calme et résolution comme sans faiblesse.
 
 Pour préparer notre action, la prévoyance de celui qui vous commande en chef a accumulé plus de 4oo bouches à feu; vous commande en chef a accumulé plus de 4oo bouches à feu; aucun obstacle matériel ne saurait y résister; et pour vous élancer dans cette trouée, vous serez plus de 15o.ooo, tous bien armés, bien équipés, abondamment pourvus de munitions, et, j'en ai l'espoir, tous animés d'une ardeur irrésistible.
 
@@ -914,7 +914,7 @@ Pour moi, j'y suis bien résolu, j'en fais le serment devant vous, devant la nat
 
 (1) Ducrot avait écrit : « outragées ». Trochu lui fit observer que rien dans la conduite de nos ennemis n'autorisait cette accusation.
 
-voir tomber, mais vous ne me verrez pas reculer. Alors ne vous arrêtez pas, mais vengez-moi.
+[p. 84] voir tomber, mais vous ne me verrez pas reculer. Alors ne vous arrêtez pas, mais vengez-moi.
 
 *En avant donc! en avant! et que Dieu nous protège!*
 
@@ -931,7 +931,7 @@ Au moment même où l'armée de Ducrot s'avançait vers le Sud, le vice-amiral L
 (1) Chaper (cité par Ducrot).
 (2) Avertie de ce succès, la délégation de Tours confondit Épinay-sur-Seine avec Épinay-sur-Orge, près de Longjumeau. Mais cette erreur n'eut pour effet que de hâter la marche en avant de l'armée de la Loire. Il y a quelque mauvaise foi à lui attribuer des conséquences funestes.
 
-A quatre heures, un aide de camp du Gouverneur apportait l'ordre de rentrer à Saint-Denis avant la nuit. (1)
+[p. 85] A quatre heures, un aide de camp du Gouverneur apportait l'ordre de rentrer à Saint-Denis avant la nuit. (1)
 
 L'amiral La Roncière avait du moins réussi à maintenir quelques forces allemandes loin de l'action qui se livrait le même jour de l'autre côté de Paris.
 
@@ -948,7 +948,7 @@ Le parc de Villiers était la clé du champ de bataille. Une première faute, ir
 (1) Les redoutes allemandes établies sur les hauteurs environnantes ne permettaient pas de garder Épinay. Peut-être nos troupes auraient-elles pu attaquer ces redoutes, ou mieux, tenter de se frayer un chemin vers la Normandie par la route du Havre.
 (2) Viollet-le-Duc.
 
-de défense; en arrière, d'autres tranchées donnaient deux étages de feux. Au milieu du parc, sur une plate-forme, une pièce blindée battait tout le plateau de son tir circulaire. Enfin, sur une éminence, s'élevait le château, crénelé, barricadé, constituant un réduit formidable. (1)
+[p. 86] de défense; en arrière, d'autres tranchées donnaient deux étages de feux. Au milieu du parc, sur une plate-forme, une pièce blindée battait tout le plateau de son tir circulaire. Enfin, sur une éminence, s'élevait le château, crénelé, barricadé, constituant un réduit formidable. (1)
 
 Seule l'artillerie aurait pu nous permettre d'attaquer ces retranchements avec quelque chance de succès. Les forts de Rosny, de Nogent, les batteries du plateau d'Avron auraient dû préparer l'assaut du parc de Villiers par un bombardement prolongé. (2)
 
@@ -962,7 +962,7 @@ Vers onze heures le général d'Exea n'avait pas encore commencé le passage de 
 (2) Par une négligence inconcevable, le plateau d'Avron ne fut occupé que le 28 novembre, et ce fut seulement le lendemain de la bataille (1er décembre) qu'on eut l'idée d'envoyer une pièce de marine à longue portée. Le colonel Stoffel avait cependant déjà des batteries de 24 et des batteries de 62. Qu'ont-elles fait? (Voir La Roncière, page 18o)
 (3) Ce qui est certain c'est qu'elle ne l'a pas tentée.
 
-par l'impatience, Ducrot lança quand même ses troupes contre ce mur imprenable.
+[p. 87] par l'impatience, Ducrot lança quand même ses troupes contre ce mur imprenable.
 
 Arrivés à portée, nos soldats sont reçus par un feu roulant de mousqueterie. Un moment de trouble se produit. Les officiers entraînent leurs hommes qui fondent sur l'ennemi. Les Allemands plient, mais en reculant ils démasquent le long mur d'où part une fusillade meurtrière. Nos soldats se couchent, s'élancent une deuxième fois et gagnent du terrain par bonds successifs.
 
@@ -974,7 +974,7 @@ A la nouvelle de cet incroyable incident, le général, dans un premier mouvemen
 
 (1) Ducrot, II, 208.
 
-Rien ne pouvait motiver cette retraite, et cependant la division Faron refluait déjà vers la Marne, évacuant Champigny.
+[p. 88] Rien ne pouvait motiver cette retraite, et cependant la division Faron refluait déjà vers la Marne, évacuant Champigny.
 
 Ce mouvement rétrograde fut arrêté; les troupes réoccupèrent leurs positions, sans que l'ennemi tentât de s'y opposer. L'attaque du parc, qui aurait dû être faite simultanément par les deux corps d'armée, fut reprise séparément par le troisième corps tout seul. (1)
 
@@ -988,7 +988,7 @@ Les jeunes zouaves, qui s'étaient déjà si vaillamment comportés à la Malmai
 
 (1) Trois mille gardes nationaux mobilisés étaient en avant du fort de Rosny, sous les ordres du général d'Hugues; ils auraient pu tourner l'obstacle par Noisy-le-Grand. Les travaux allemands au Raincy étaient à peine commencés.
 
-Cependant ces braves n'ont pas inutilement versé leur sang; ils ramènent les deux pièces de canon laissées sur le plateau faute d'attelages.
+[p. 89] Cependant ces braves n'ont pas inutilement versé leur sang; ils ramènent les deux pièces de canon laissées sur le plateau faute d'attelages.
 
 « Il était fort tard... Après ce dernier insuccès, il n'y avait plus rien à tenter. Le gros des troupes est reporté en arrière de la crête, sur laquelle nous laissons seulement des avant-postes. Des ordres sont donnés sur toute la ligne pour que la nuit soit employée à enlever les blessés, enterrer les morts et renouveler les munitions. » (1)
 
@@ -1000,7 +1000,7 @@ La température était devenue glaciale, et nos chefs n'avaient rien prévu : «
 
 (1) Ducrot, pages 194 à 251. L'attaque du plateau de Villiers résume assez bien la stratégie de hannetons qui fut celle de nos généraux pendant toute cette campagne.
 
-naient que des vivres et des munitions; les officiers se trouvaient également sans bagages. Toute la ligne des avant-postes était à quelques pas de l'ennemi; on ne pouvait pas allumer de feux. Chefs et soldats, accablés de fatigue, demeuraient exposés au froid très vif d'une longue nuit d'hiver. » (1)
+[p. 90] naient que des vivres et des munitions; les officiers se trouvaient également sans bagages. Toute la ligne des avant-postes était à quelques pas de l'ennemi; on ne pouvait pas allumer de feux. Chefs et soldats, accablés de fatigue, demeuraient exposés au froid très vif d'une longue nuit d'hiver. » (1)
 
 ### 6
 
@@ -1015,7 +1015,7 @@ Nous allions perdre ce village, et le retour offensif des Allemands pouvait avoi
 (1) Nos hommes, épuisés de fatigue et de faim, refusaient de travailler. Je pris la pioche pour leur donner l'exemple et je tâchai de les remonter : « De notre travail de cette nuit, leur disais-je, peut dépendre le succès de la bataille de demain. »
 (2) Le pauvre Pickaert, malade, dormait, la tête complètement ensevelie sous la neige. Il était si pâle, que nous l'avons cru mort. Léon C... et moi nous l'avons mené à l'ambulance, mais le major Pouchet l'a renvoyé rudement, le confondant avec les « fricotteurs ». Ce faible enfant, engagé volontaire à l'âge de 17 ans, mourut d'une maladie de poitrine.
 
-treuses « si ce commencement de déroute n'eût été arrêté par quelques braves gens ». (1)
+[p. 91] treuses « si ce commencement de déroute n'eût été arrêté par quelques braves gens ». (1)
 
 Grâce aux ouvrages que Viollet-le-Duc nous avait fait creuser pendant l'avant-dernière nuit et perfectionner pendant la journée du premier décembre, nous arrêtions tous les efforts des troupes ennemies jusqu'à deux heures. « A ce moment, l'arrivée d'une division nous permit de reprendre l'offensive, et notre ligne put être portée à 5oo mètres plus loin. » (2)
 
@@ -1030,7 +1030,7 @@ L'avant-dernière nuit, nous avons fait des travaux pour installer une batterie 
 (1) Chaper (cité par Ducrot).
 (2) Viollet-le-Duc.
 
-sur les Prussiens. La terre était humide de sang. (1) Nous ne sommes revenus au camp qu'à la fin de la nuit.
+[p. 92] sur les Prussiens. La terre était humide de sang. (1) Nous ne sommes revenus au camp qu'à la fin de la nuit.
 
 Nous couchons sur la grande place, devant le château de Vincennes. Nos tentes-abris sont très basses et nous n'avons pas su les bien planter. Ce matin, nous nous sommes levés tout couverts de verglas. (2)
 
@@ -1050,7 +1050,7 @@ Dans l'après-midi du 1er décembre, un ballon, le *Jules-Favre*, apporta à Tou
 (1) Nos hommes, épuisés de fatigue et de faim, refusaient de travailler. Je pris la pioche pour leur donner l'exemple et je tâchai de les remonter : « De notre travail de cette nuit, leur disais-je, peut dépendre le succès de la bataille de demain. »
 (2) Le pauvre Pickaert, malade, dormait, la tête complètement ensevelie sous la neige. Il était si pâle, que nous l'avons cru mort. Léon C... et moi nous l'avons mené à l'ambulance, mais le major Pouchet l'a renvoyé rudement, le confondant avec les « fricotteurs ». Ce faible enfant, engagé volontaire à l'âge de 17 ans, mourut d'une maladie de poitrine.
 
-*avons combinées hier. Redoublez de vitesse et d'énergie... Continuez vos opérations avec la même prudence, seulement exécutez-les avec une* foudroyante *rapidité.*
+[p. 93] *avons combinées hier. Redoublez de vitesse et d'énergie... Continuez vos opérations avec la même prudence, seulement exécutez-les avec une* foudroyante *rapidité.*
 
 Mais cette foi héroïque dont Garibaldi a si bien montré la puissance, d'Aurelle ne la possédait pas plus que Trochu. Ces chefs désillusionnés étaient vaincus d'avance. Ce sont eux qui arrêtèrent la marche vers Paris, parce qu'ils la jugeaient téméraire. Eh! oui, téméraire, mais possible pour des hommes énergiques et résolus. (1)
 
@@ -1064,7 +1064,7 @@ L'armée de la Loire, dispersée sur une ligne de 70 kilomètres sans profondeur
 
 (1) Ennemi de la République et du gouvernement civil que la France s'était donné, d'Aurelle, en écrivant le récit de cette campagne, n'a eu qu'un seul but : rejeter sur Gambetta et de Freycinet la responsabilité de nos défaites.
 
-l'ordre d'opérer une concentration et de marcher sur Paris.
+[p. 94] l'ordre d'opérer une concentration et de marcher sur Paris.
 
 Le 1er décembre, écrit Chanzy, le 16e corps se mit en mouvement à dix heures du matin, l'infanterie à travers champs, l'artillerie sur les routes. L'amiral Jauréguiberry établit promptement ses pièces... Cependant le général Michel dessinait son mouvement tournant sur la gauche. Le village de Gommiers fut vigoureusement attaqué de front par les chasseurs à pied, et enlevé.
 
@@ -1078,7 +1078,7 @@ Le combat de Villepion était un brillant succès pour le 16e corps. Il avait eu
 
 ### 8
 
-### LOIGNY-POURPRY (1)
+### [p. 95] LOIGNY-POURPRY (1)
 
 Du côté d'Orléans, la nuit du 1er au 2 décembre n'avait pas été moins froide qu'à Paris. Nos troupes bivouaquaient non loin de l'armée ennemie. « Contrairement à leurs habitudes, les Allemands n'avaient pas pris la peine de dissimuler leurs feux que nos soldats apercevaient distinctement. »
 
@@ -1093,7 +1093,7 @@ Dès le matin, le général Barry entre dans Loigny qu'occupent seulement quelqu
 (1) La bataille de Loigny a été racontée en détail par d'Aurelle, Chanzy et H. Morel.
 (2) Général Niox, page 68.
 
-qu'il néglige de faire préparer l'attaque par l'artillerie. L'ennemi, qui s'est replié d'abord dans le parc, ne tarde pas à reprendre l'offensive. La division Barry se retire en désordre dans une plaine découverte, où elle ne trouve aucun abri; et le général Michel recule jusqu'à Gommiers.
+[p. 96] qu'il néglige de faire préparer l'attaque par l'artillerie. L'ennemi, qui s'est replié d'abord dans le parc, ne tarde pas à reprendre l'offensive. La division Barry se retire en désordre dans une plaine découverte, où elle ne trouve aucun abri; et le général Michel recule jusqu'à Gommiers.
 
 Alors les Allemands attaquent Loigny du côté de l'Est. La brigade Bourdillon résiste énergiquement. On se fusille dans les rues; chaque maison est devenue une forteresse dont l'ennemi doit faire le siège. L'artillerie allemande cesse le feu pour ne pas atteindre les siens dans cette mêlée furieuse. A la fin, les Français sont forcés de se retirer. Seuls quelques isolés, oubliés dans le cimetière de Loigny, se font tuer inutilement. L'ordre de retraite ne leur était pas parvenu. — A cinq cents mètres de Loigny, une de nos batteries est surprise et enlevée par deux escadrons de cavalerie allemande; elle n'avait pas même eu le temps d'ouvrir le feu.
 
@@ -1101,7 +1101,7 @@ Les batteries ennemies, formant un demi-cercle d'environ 2.ooo mètres de rayon,
 
 A ce moment, le général de Sonis, avec le 17e corps, arrête la déroute. Ses canons tiennent tête aux batteries allemandes. Dans l'espoir de reprendre Loigny, il appelle sa réserve, huit cents hommes commandés par le colonel Charrette. Volontaires de l'Ouest (anciens zouaves pontificaux), mobiles des Côtes-du-Nord, francs-tireurs de Tours et de Blidah, s'avancent crânement à travers la plaine sous une pluie de feu. Ils sont soutenus par la cavalerie du général Michel et du général de
 
-Tucé. On sonne la charge et, sans brûler une amorce, nos mobiles enlèvent la ferme de Villours.
+[p. 97] Tucé. On sonne la charge et, sans brûler une amorce, nos mobiles enlèvent la ferme de Villours.
 
 Mais le général de Sonis est tombé à l'entrée du bois, il a la jambe fracassée. Charrette a son cheval tué sous lui; tout l'état-major est dispersé. Aucun renfort n'est envoyé pour soutenir les zouaves qui marchent toujours de l'avant. Déjà ils ont pris d'assaut les premières maisons de Loigny, quand le général de Treskow lance contre cette poignée d'hommes ses nombreux bataillons prussiens. Nos héroïques soldats se retirent; les Allemands exténués n'essaient pas de les poursuivre.
 
@@ -1113,7 +1113,7 @@ Néanmoins, le général d'Aurelle se décida enfin à se diriger vers Chevilly,
 
 (1) Chanzy.
 
-Dupanloup, évêque d'Orléans, qu'il s'adresse pour cela :
+[p. 98] Dupanloup, évêque d'Orléans, qu'il s'adresse pour cela :
 
 « L'armée de la Loire part aujourd'hui pour marcher au devant de l'armée du général Ducrot, qui a rompu les lignes prussiennes à Paris et qui se dirige vers nous.
 
@@ -1129,7 +1129,7 @@ Il est permis de contester que *toutes* les forces enne-
 
 (1) D'ordinaire un général blessé est immédiatement remplacé par un colonel.
 
-mies fussent accourues : une armée d'investissement restait autour de Paris.
+[p. 99] mies fussent accourues : une armée d'investissement restait autour de Paris.
 
 D'Aurelle avait entouré Orléans de lignes fortifiées; éperdu, il renonça à les défendre. Sa hâte de fuir était telle qu'il fit enclouer les canons et abandonna la ville. Ce n'était plus une retraite, mais une immense déroute de 200.000 hommes.
 
@@ -1147,7 +1147,7 @@ Les Allemands arrivèrent à six heures du soir aux
 
 (1 et 2) Chanzy, page 90.
 
-portes d'Orléans. « Le général de Treskow négocia aussitôt avec l'autorité militaire française l'occupation de la ville. A dix heures, une convention fut conclue, et peu après minuit, le Grand-Duc entra dans Orléans. »
+[p. 100] portes d'Orléans. « Le général de Treskow négocia aussitôt avec l'autorité militaire française l'occupation de la ville. A dix heures, une convention fut conclue, et peu après minuit, le Grand-Duc entra dans Orléans. »
 
 D'Aurelle n'avait pas trouvé le temps de faire sauter le pont de la Loire; il lui restait pourtant une armée de 200.000 hommes pourvue de plus de 5oo bouches à feu, retranchée dans un camp fortifié, avec des pièces de marine à longue portée.
 
@@ -1169,7 +1169,7 @@ Pourquoi abandonner ces positions? Les Allemands seraient revenus pour les attaq
 
 (1) De Moltke, *Mémoire.*
 
-presqu'île de Joinville et le champ de manœuvres de Vincennes étaient remplis de nos troupes en bon ordre et prêtes à la lutte ». (1)
+[p. 101] presqu'île de Joinville et le champ de manœuvres de Vincennes étaient remplis de nos troupes en bon ordre et prêtes à la lutte ». (1)
 
 A midi, le général Ducrot donne l'ordre de replier les deux ponts de Brie sur l'île de Beauté. Notre armée repasse la Marne sur les autres ponts.
 
@@ -1186,7 +1186,7 @@ Lorsque Ducrot avait donné lecture de sa proclamation au Gouverneur de Paris et
 (1) Viollet-le-Duc. Cette batterie eût permis à nos troupes de prendre à revers la redoute de Villiers et de nous y installer pour élargir le cercle d'investissement.
 (2) Viollet-le-Duc.
 
-Trochu demanda la suppression de la phrase célèbre, et fit ressortir ce qu'un pareil engagement avait de téméraire. Ducrot lui répondit : « Dans la partie qui va s'engager, se joue le sort de Paris, de la France tout entière. Chacun doit être décidé à donner sa vie contre un tel enjeu; pour mon compte personnel, j'y suis fermement résolu, et il faut que je fasse passer ce sentiment dans le cœur de mes soldats. » (1)
+[p. 102] Trochu demanda la suppression de la phrase célèbre, et fit ressortir ce qu'un pareil engagement avait de téméraire. Ducrot lui répondit : « Dans la partie qui va s'engager, se joue le sort de Paris, de la France tout entière. Chacun doit être décidé à donner sa vie contre un tel enjeu; pour mon compte personnel, j'y suis fermement résolu, et il faut que je fasse passer ce sentiment dans le cœur de mes soldats. » (1)
 
 Le but de Ducrot avait été atteint; il avait enflammé tous les courages, et si l'on peut regretter pour sa gloire personnelle des paroles qui prirent l'apparence d'une fanfaronnade, personne n'a jamais mis en doute ni sa bravoure, ni sa sincérité.
 
@@ -1199,9 +1199,9 @@ D'autre part, Ducrot l'avoue, il n'a pas su profiter de l'infériorité numériq
 (1) « Ceux-là seuls, a-t-il écrit, qui combattaient avec nous au plateau de Villiers, peuvent dire s'il a dépendu de notre volonté que nos engagements ne fussent remplis. » Ducrot avait, en effet, poussé son cheval vers les Allemands et brisé son épée dans la poitrine d'un soldat saxon. Son aide de camp, le capitaine Béverlée, était mort à ses côtés.
 (2) Ducrot, II, page 286.
 
-troupes inexpérimentées; ils ne se sont occupés ni de les loger ni de les nourrir; ils leur ont demandé des efforts qui dépassaient les forces humaines; ils les ont envoyées à une mort certaine contre des ennemis solidement retranchés derrière des murailles, sans avoir seulement la précaution d'y faire brèche et de bombarder préalablement la garnison. Quand on lit attentivement les livres maladroits qu'ils ont écrits pour leur défense, on est forcé d'avouer qu'il n'y a pas grande exagération dans le mot fameux : « Les Français sont des lions conduits par des ânes. »
+[p. 103] troupes inexpérimentées; ils ne se sont occupés ni de les loger ni de les nourrir; ils leur ont demandé des efforts qui dépassaient les forces humaines; ils les ont envoyées à une mort certaine contre des ennemis solidement retranchés derrière des murailles, sans avoir seulement la précaution d'y faire brèche et de bombarder préalablement la garnison. Quand on lit attentivement les livres maladroits qu'ils ont écrits pour leur défense, on est forcé d'avouer qu'il n'y a pas grande exagération dans le mot fameux : « Les Français sont des lions conduits par des ânes. »
 
-## ANNEXE AU CHAPITRE III
+## [p. 105] ANNEXE AU CHAPITRE III
 
 ### Guerre à général d'Aurelle
 
@@ -1223,7 +1223,7 @@ Remettez immédiatement le commandement au général des Paillères. Vous êtes 
 
 ## LE GÉNIE AUXILIAIRE
 
-Le plateau d'Avron. — Le Bourget. — La ferme de Groslay.
+[p. 109] Le plateau d'Avron. — Le Bourget. — La ferme de Groslay.
 
 ### 1
 
@@ -1233,7 +1233,7 @@ En avant du fort de Rosny, les hauteurs d'Avron dominent la vallée de la Marne.
 
 Nos travaux tardifs furent exécutés dans des conditions déplorables. Si l'incapacité militaire de Trochu et de son état-major avait encore besoin d'être démontrée, on en trouverait ici quelques preuves précises.
 
-Par exemple, l'infanterie de marine fournissait chaque jour six cents hommes de corvée au génie pour les travaux de terrassements. « Ces bataillons, sauf celui de Bicêtre, ont constamment vécu sous la tente. » (1)
+Par exemple, l'infanterie de marine fournissait chaque [p. 110] jour six cents hommes de corvée au génie pour les travaux de terrassements. « Ces bataillons, sauf celui de Bicêtre, ont constamment vécu sous la tente. » (1)
 Pourquoi ?
 
 ### Paul M. à sa mère
@@ -1256,7 +1256,7 @@ Pourquoi les chefs ne réprimèrent-ils pas ce pillage qui fut une cause de dém
 
 ---
 
-vrir les cachettes où ils espéraient trouver quelques objets précieux. J'ai vu découper le tapis d'un billard pour le transformer en couvertures. Les troupes ne songeaient ni à se garder, ni à se garantir contre les batteries ennemies, ni à en empêcher la construction.
+[p. 111] vrir les cachettes où ils espéraient trouver quelques objets précieux. J'ai vu découper le tapis d'un billard pour le transformer en couvertures. Les troupes ne songeaient ni à se garder, ni à se garantir contre les batteries ennemies, ni à en empêcher la construction.
 
 *Jeudi 15 décembre. (1)*
 
@@ -1282,7 +1282,7 @@ Nous voyons distinctement les épaulements que les Prussiens élèvent au Raincy
 
 ---
 
-qui servaient d'abri aux Prussiens. Les postes ennemis se sont repliés; nous en profitons pour faire provision de légumes.
+[p. 112] qui servaient d'abri aux Prussiens. Les postes ennemis se sont repliés; nous en profitons pour faire provision de légumes.
 
 Des lettres de ma mère et de mes sœurs sont parties par ballon à l'adresse de Fernand et de mon oncle. Alix a aussi écrit à Euphémie Barbier, et Louise à mademoiselle Madeleine Pape.
 
@@ -1296,7 +1296,7 @@ L'année suivante (31 août 71) madame Pape écrivait à madame Milliet : « Nou
 
 ---
 
-On dit que deux de nos pigeons voyageurs, qui avaient été pris par les Prussiens, nous sont revenus porteurs de dépêches fausses.
+[p. 113] On dit que deux de nos pigeons voyageurs, qui avaient été pris par les Prussiens, nous sont revenus porteurs de dépêches fausses.
 
 *Mardi 20. — Les batteries prussiennes établies au Raincy commencent à nous envoyer quelques obus énormes. Nos ouvrages sont beaucoup trop faibles pour résister. Une quarantaine de marins sont blessés.*
 
@@ -1322,7 +1322,7 @@ Trochu est à la Suiferie avec son état-major. Quelques soldats s'étant heurt�
 
 ---
 
-crénelé, il ordonne à l'artillerie de tirer contre ce mur, sans s'inquiéter de nos troupes qui tiennent bon dans le village et que cette maladresse oblige à l'abandonner.
+[p. 114] crénelé, il ordonne à l'artillerie de tirer contre ce mur, sans s'inquiéter de nos troupes qui tiennent bon dans le village et que cette maladresse oblige à l'abandonner.
 
 *Jeudi 22. — Dans l'après-midi d'hier, nous sommes partis sac au dos, avec armes et outils, pour Drancy. Mais nous n'y étions pas encore arrivés qu'on nous ordonna de faire demi-tour.*
 
@@ -1334,7 +1334,7 @@ crénelé, il ordonne à l'artillerie de tirer contre ce mur, sans s'inquiéter 
 
 Tandis que les Allemands dormaient tranquilles, chaudement logés dans nos maisons, nos troupes ont couché sans abri dans la plaine d'Aubervilliers.
 
-« Quelle cruelle soirée! rapporte Ducrot, quelle cruelle nuit! Pour faire la soupe dans ce camp du froid, quelques grains de riz, quelques miettes de biscuit, de l'eau qu'on puisait à grand'peine en perçant la glace et qui gelait pendant le transport. La nuit arriva dès 4 heures, sombre, triste; une bise du nord aiguë, déchirante, lacérait le visage des malheureux groupés autour de rares et chétifs feux de bois vert... La terre était trop dure pour qu'on pût enfoncer des piquets de tente, ils se brisaient. Bien peu dormirent cette nuit-
+« Quelle cruelle soirée! rapporte Ducrot, quelle cruelle nuit! Pour faire la soupe dans ce camp du froid, quelques grains de riz, quelques miettes de biscuit, de l'eau qu'on puisait à grand'peine en perçant la glace et qui gelait pendant le transport. La nuit arriva dès 4 heures, sombre, triste; une bise du nord aiguë, déchirante, lacérait le visage des malheureux groupés autour de rares et chétifs feux de bois vert... La terre était trop dure pour qu'on pût enfoncer des piquets de tente, ils se brisaient. Bien peu dormirent cette [p. 115] nuit-
 
 là... et parmi les dormeurs, on constata le lendemain 900 cas de congélation. » (1)
 
@@ -1362,7 +1362,7 @@ là... et parmi les dormeurs, on constata le lendemain 900 cas de congélation. 
 
 ---
 
-approches du Bourget, mais comment remuer la terre par une gelée pareille? Je voudrais bien savoir si vous retournez coucher à Pantin.
+[p. 116] approches du Bourget, mais comment remuer la terre par une gelée pareille? Je voudrais bien savoir si vous retournez coucher à Pantin.
 
 Hier dimanche, nous sommes allées entendre une conférence de M. Legouvé; nous avions amené Marie Delbrouck avec nous. Il a très bien parlé, mais j'avais l'esprit ailleurs.
 
@@ -1390,7 +1390,7 @@ se trouvent bloqués dans l'écluse. — En prévision d'une attaque, il devient
 
 ---
 
-pour répondre au feu de 60. Pourquoi n'avons-nous pas devancé l'ennemi? Il était assurément plus difficile aux Allemands qu'à nous d'amener devant Paris des pièces de gros calibre. Si de Moltke avait eu la mentalité de Trochu, il aurait déclaré la chose impossible. Pourquoi n'avons-nous pas, les premiers, tiré 120 coups à l'heure sur les batteries en construction? Non seulement nous aurions gardé Avron, mais nous nous serions emparés du Raincy, et le cercle de fer eût été notablement élargi. Il a fallu au général Le Flô une prodigieuse dose de sottise pour s'étonner, au Conseil du 28 décembre, qu'on attachât tant d'importance à la possession de « ce plateau d'Avron »!
+[p. 117] pour répondre au feu de 60. Pourquoi n'avons-nous pas devancé l'ennemi? Il était assurément plus difficile aux Allemands qu'à nous d'amener devant Paris des pièces de gros calibre. Si de Moltke avait eu la mentalité de Trochu, il aurait déclaré la chose impossible. Pourquoi n'avons-nous pas, les premiers, tiré 120 coups à l'heure sur les batteries en construction? Non seulement nous aurions gardé Avron, mais nous nous serions emparés du Raincy, et le cercle de fer eût été notablement élargi. Il a fallu au général Le Flô une prodigieuse dose de sottise pour s'étonner, au Conseil du 28 décembre, qu'on attachât tant d'importance à la possession de « ce plateau d'Avron »!
 
 Sa perte allait rendre impossible toute attaque ultérieure, soit sur Villiers, soit sur le Bourget.
 
@@ -1398,7 +1398,7 @@ Sa perte allait rendre impossible toute attaque ultérieure, soit sur Villiers, 
 
 Paris a gardé une profonde reconnaissance à ces braves marins. De son côté l'amiral la Roncière, plus équitable que ses collègues, a écrit : « Que Paris le sache, que la France le sache, les matelots n'oublieront jamais qu'au milieu de tant de douleurs, dans les succès comme dans les revers, ils ont vu des poignées d'enfants inexpérimentés de la mobile, ou leurs aînés de la garde nationale, les seconder dans ces luttes stériles, les accompagner dans ces fatigues à chaque instant renouvelées, et combattre avec eux comme des hommes de cœur, beaucoup comme des héros. »
 
-*Six soldats du 114^e^ de ligne ont été trouvés gelés l'autre nuit dans la tranchée que nous venions d'achever à Groslay. L'un d'eux était mort.*
+[p. 118] *Six soldats du 114^e^ de ligne ont été trouvés gelés l'autre nuit dans la tranchée que nous venions d'achever à Groslay. L'un d'eux était mort.*
 
 ### Paul M. à sa mère
 
@@ -1420,7 +1420,7 @@ Les Prussiens sont là devant nous à 250 mètres; nous ne comprenons pas pourqu
 
 ---
 
-Quelques marins et des francs-tireurs ont eu la malheureuse idée de tirer des coups de fusil sur les sentinelles avancées que nous voyons se replier. Pickaert, avec trois autres sapeurs, ont voulu aller chercher des légumes de ce côté; ils ont essuyé des coups de feu qui heureusement n'ont atteint personne.
+[p. 119] Quelques marins et des francs-tireurs ont eu la malheureuse idée de tirer des coups de fusil sur les sentinelles avancées que nous voyons se replier. Pickaert, avec trois autres sapeurs, ont voulu aller chercher des légumes de ce côté; ils ont essuyé des coups de feu qui heureusement n'ont atteint personne.
 
 *Mercredi 28. — Nous continuons notre travail à Drancy : c'est une tranchée-abri pour relier entre elles deux batteries nouvelles qui seront formidables.*
 
@@ -1438,7 +1438,7 @@ Le 30 décembre, je recevais de ma sœur Louise, âgée de 15 ans, la lettre sui
 
 *A Paul Milliet, sergent. — Légion du Génie auxiliaire, 1^er^ bataillon, 1^re^ compagnie de marche, 1^er^ peloton, 2^e^ section, à Pantin.*
 
-... Nous pensons continuellement à toi et nous sommes bien inquiets et bien tristes de te savoir exposé non seule-
+... Nous pensons continuellement à toi et nous sommes bien inquiets et bien tristes de te savoir exposé non [p. 120] seule-
 
 ment aux coups des Prussiens, mais encore au froid et à la fatigue; aussi nous avons été heureux de recevoir ta lettre qui nous a rassurés un peu. Nous passerions un jour de l'an bien triste, si tu ne pouvais pas nous revenir. — Henri est revenu malade après une faction de nuit qui a duré huit heures. Il a les jambes enflées.
 
@@ -1460,7 +1460,7 @@ Jules Favre demandait aussi qu'on donnât satisfaction à la population qui réc
 
 ## DERNIERS COMBATS
 
-Bombardement. — Illusions. — Buzenval. — Capitulation.
+[p. 123] Bombardement. — Illusions. — Buzenval. — Capitulation.
 
 ### 1
 
@@ -1470,7 +1470,7 @@ Le 30 décembre, toutes les batteries de siège étant prêtes, le bombardement 
 
 *Premier janvier. — En permission à Paris.*
 
-*2 janvier. — Retour à Pantin. Continuation des tranchées-abris sous une pluie d'obus. (1)*
+*2 [p. 124] janvier. — Retour à Pantin. Continuation des tranchées-abris sous une pluie d'obus. (1)*
 
 *3 janvier. — Nous avons fait ce matin un chaleureux accueil aux Éclaireurs Poulizac qui revenaient d'une reconnaissance de nuit. Ils ont surpris les postes prussiens du chemin de fer de Soissons et ramènent six prisonniers. Un septième, qui n'a pas voulu se rendre, a été tué sur place. (2)*
 
@@ -1488,7 +1488,7 @@ Sans qu'aucun avertissement préalable ait été signifié aux assiégés, le bo
 
 ---
 
-« Au lieu d'apporter le découragement, ce bombardement sauvage, inutile au point de vue militaire, et qui ne sera jamais pardonné à la Prusse chez aucune nation civilisée, ne fit qu'exaspérer la résistance. » (1)
+[p. 125] « Au lieu d'apporter le découragement, ce bombardement sauvage, inutile au point de vue militaire, et qui ne sera jamais pardonné à la Prusse chez aucune nation civilisée, ne fit qu'exaspérer la résistance. » (1)
 
 *6 janvier. — Construction d'une casemate entre le fort de Rosny et la redoute de la Boissière.*
 
@@ -1510,7 +1510,7 @@ Nous sommes cinq cent mille combattants et deux cent mille Prussiens nous étrei
 
 ---
 
-sont refusés à la levée en masse. Ils ne se sont décidés à agir enfin contre les Prussiens qu'après deux mois, au lendemain du 31 octobre. Par leur lenteur, leur indécision, leur inertie, ils nous ont conduits jusqu'au bord de l'abîme : Ils n'ont su ni administrer, ni combattre... Sorties sans but, luttes meurtrières sans résultat, insuccès répétés, Paris bombardé. Le Gouvernement nous a donné sa mesure, il nous tue.
+[p. 126] sont refusés à la levée en masse. Ils ne se sont décidés à agir enfin contre les Prussiens qu'après deux mois, au lendemain du 31 octobre. Par leur lenteur, leur indécision, leur inertie, ils nous ont conduits jusqu'au bord de l'abîme : Ils n'ont su ni administrer, ni combattre... Sorties sans but, luttes meurtrières sans résultat, insuccès répétés, Paris bombardé. Le Gouvernement nous a donné sa mesure, il nous tue.
 
 Si les hommes de l'Hôtel de Ville ont encore quelque patriotisme, leur devoir est de se retirer, de laisser le peuple de Paris prendre lui-même le soin de sa délivrance.
 
@@ -1527,7 +1527,7 @@ Le Gouverneur de Paris ne capitulera pas.
 Le Gouverneur de Paris,
 Général Trochu.
 
-Le 8 janvier, Delescluze, maire du dix-neuvième arrondissement et ses adjoints adressaient leur démission au Gouvernement.
+[p. 127] Le 8 janvier, Delescluze, maire du dix-neuvième arrondissement et ses adjoints adressaient leur démission au Gouvernement.
 
 Le *Monde Illustré*, organe de la classe moyenne, commençait aussi à critiquer sévèrement la conduite de Trochu : « Le public se demande s'il n'y aurait pas autre chose à faire que de fausses attaques et des proclamations diffuses. »
 
@@ -1543,7 +1543,7 @@ Nous avons fait un grand tour avec Alix pour nous rendre compte des effets produ
 
 Un jour, je me trouvais pour quelques instants en permission, et je venais d'embrasser ma mère, heureuse
 
-de me voir encore vivant, lorsque mes deux sœurs rentrèrent à la maison, pâles, haletantes, bouleversées. Voici ce qu'elles nous racontèrent : Comme elles traversaient la Seine, une foule compacte se pressait sur le quai avec des cris de fureur. Elles s'approchent, et aperçoivent un homme que l'on venait de jeter à l'eau. A tort ou à raison, quelqu'un, un ennemi personnel peut-être, l'avait accusé d'être un espion. Le malheureux, après un plongeon dans le fleuve glacé, luttait désespérément contre la mort. Il nageait, et sa tête convulsée apparaissait par intervalles au-dessus de l'eau. Alors les vociférations redoublèrent et on lui jeta des pierres, jusqu'au moment où l'infortuné disparut une dernière fois.
+[p. 128] de me voir encore vivant, lorsque mes deux sœurs rentrèrent à la maison, pâles, haletantes, bouleversées. Voici ce qu'elles nous racontèrent : Comme elles traversaient la Seine, une foule compacte se pressait sur le quai avec des cris de fureur. Elles s'approchent, et aperçoivent un homme que l'on venait de jeter à l'eau. A tort ou à raison, quelqu'un, un ennemi personnel peut-être, l'avait accusé d'être un espion. Le malheureux, après un plongeon dans le fleuve glacé, luttait désespérément contre la mort. Il nageait, et sa tête convulsée apparaissait par intervalles au-dessus de l'eau. Alors les vociférations redoublèrent et on lui jeta des pierres, jusqu'au moment où l'infortuné disparut une dernière fois.
 
 Mes sœurs conservèrent longtemps présente à la mémoire l'horrible vision de cette scène de meurtre. (1)
 
@@ -1557,7 +1557,7 @@ Qu'il y ait eu des espions prussiens dans Paris, cela est certain, (2) mais nous
 
 ---
 
-réguliers »; l'autre la voyait changer de couleur. Autant de signaux convenus! Et l'on arrêtait d'inoffensifs veilleurs.
+[p. 129] réguliers »; l'autre la voyait changer de couleur. Autant de signaux convenus! Et l'on arrêtait d'inoffensifs veilleurs.
 
 Dans la nuit du 8 au 9 janvier, le quartier de l'Odéon et de Saint-Sulpice recevait un obus toutes les deux minutes. « Une école de la rue de Vaugirard avait quatre enfants tués et cinq blessés par un seul projectile. La cervelle de ces petits êtres rejaillissait contre la muraille. L'Académie en avait appelé au monde civilisé; les représentants des puissances neutres adressaient une protestation contre ces faits de guerre horribles dans leur inutilité. » (1)
 
@@ -1579,7 +1579,7 @@ Richard Wallace, ému de pitié, provoqua une souscription en faveur de ces info
 
 ---
 
-de la rue Soufflot, chez le libraire; et un autre chez un pâtissier.
+[p. 130] de la rue Soufflot, chez le libraire; et un autre chez un pâtissier.
 
 Nous couchons dans l'appartement que nous a offert madame Huet. Nous trouvions d'abord sa chambre trop sourde, on n'entendait rien; puis nous n'avons pas tardé à la trouver trop sonore. Les bombes ne nous laissent pas dormir. Nous venons de promettre à Alix d'aller coucher demain chez elle (rue Martel), si nous continuons à ne pas dormir.
 
@@ -1617,7 +1617,7 @@ Pantin, 13 janvier 71.
 
 Je suis bien heureux de vous savoir sains et saufs, mais les nouvelles m'arrivent tellement en retard qu'elles ne suffisent pas pour me rassurer. Je voudrais vous savoir chez Alix, vous y seriez plus en sûreté.
 
-Nous continuons à travailler au milieu d'une grêle d'obus, mais nous sommes tellement habitués que nous n'y faisons à peine attention. Les premiers jours, quelques hommes se couchaient à terre; cela me semble peu efficace. M. Delbrouck, toujours sans armes, lit tranquillement son journal et surveille les travaux en se promenant dans l'endroit le plus périlleux. L'exemple du courage est contagieux.
+Nous continuons à travailler au milieu d'une grêle d'obus, mais nous sommes tellement habitués que [p. 132] nous n'y faisons à peine attention. Les premiers jours, quelques hommes se couchaient à terre; cela me semble peu efficace. M. Delbrouck, toujours sans armes, lit tranquillement son journal et surveille les travaux en se promenant dans l'endroit le plus périlleux. L'exemple du courage est contagieux.
 
 Nos marins répondent admirablement aux Prussiens. Nous avons eu de véritables combats d'artillerie. C'est un vacarme épouvantable qui n'a pas abouti jusqu'ici à de bien grands résultats.
 
@@ -1634,7 +1634,7 @@ Notre quartier n'est pas le seul à recevoir des obus; ils en lancent un peu par
 (1) Boulevard Saint-Michel, n° 95.
 (1) Grâce à ses blindages en madriers recouverts de sacs à terre, ces précieux chefs-d'œuvre ont pu être préservés des obus ennemis.
 
-dessus; et maintenant qu'ils tuent leurs soldats s'ils le veulent! (1) Je trouve vraiment qu'on les laisse faire bien tranquillement et qu'on ne les inquiète guère.
+[p. 133] dessus; et maintenant qu'ils tuent leurs soldats s'ils le veulent! (1) Je trouve vraiment qu'on les laisse faire bien tranquillement et qu'on ne les inquiète guère.
 
 Nous avons descendu à la cave différentes choses; nous pourrions y descendre nous-mêmes, si le danger était trop grand. D'ailleurs nous n'avons pas peur et nous ne perdons pas la tête, c'est le principal. Nous sommes bien plus tourmentées pour toi; tu es bien plus exposé que nous, et tu n'as pas de maisons ni de caves pour t'abriter.
 
@@ -1656,7 +1656,7 @@ Les vivres devenaient de plus en plus rares. Les femmes montrèrent une fermeté
 
 (1) Huit cent quatre-vingt blessés étaient soignés dans les baraquements du Luxembourg, le sauvetage fut aussitôt organisé par la garde nationale, sous le feu des obus. On plaçait les malades sur des brancards ou bien sur des chaises; d'autres durent être portés sur les épaules jusqu'au Val-de-Grâce. C'est là que l'on fit transporter aussi les blessés allemands, et de Moltke fut prévenu de ces décisions.
 
-flées dans leurs capelines, tenant à la main leurs petits enfants, qu'elles n'avaient pu laisser seuls chez elles; pauvres moutards! leur figure disparaissait sous les plis d'un gros cache-nez de laine tricoté par la grand mère. Nous les avons vus, les pauvres vieux, un panier à la main, battant des pieds sur le sol pour ne pas rester gelés. Tous grelottants. — Ils venaient chercher quelque maigre pitance : du cheval, de la viande salée, du bœuf d'Australie conservé, et quelles portions! » (1)
+[p. 134] flées dans leurs capelines, tenant à la main leurs petits enfants, qu'elles n'avaient pu laisser seuls chez elles; pauvres moutards! leur figure disparaissait sous les plis d'un gros cache-nez de laine tricoté par la grand mère. Nous les avons vus, les pauvres vieux, un panier à la main, battant des pieds sur le sol pour ne pas rester gelés. Tous grelottants. — Ils venaient chercher quelque maigre pitance : du cheval, de la viande salée, du bœuf d'Australie conservé, et quelles portions! » (1)
 
 Les enfants mouraient par milliers.
 
@@ -1667,7 +1667,7 @@ Chaque arrondissement avait nommé un *Comité républicain de vigilance*, et le
 (1) Francis Enne.
 (2) Ducrot, III, 224.
 
-devant subir mêmes privations, se seraient sentis égaux devant le péril commun. — Mais l'abnégation est rare, et les riches renoncent malaisément à leurs privilèges. Au moment où tant de prolétaires mouraient de faim, quatorze bons vivants, par exemple, se réunissaient périodiquement pour faire bombance chez un célèbre restaurateur. Aussitôt après le siège, comme ils avaient la reconnaissance du ventre, ils firent frapper à la Monnaie une belle médaille d'or pour l'offrir à Brébant. L'inscription est le honteux monument d'un égoïsme qui s'étale avec le cynisme de l'inconscience. La voici :
+[p. 135] devant subir mêmes privations, se seraient sentis égaux devant le péril commun. — Mais l'abnégation est rare, et les riches renoncent malaisément à leurs privilèges. Au moment où tant de prolétaires mouraient de faim, quatorze bons vivants, par exemple, se réunissaient périodiquement pour faire bombance chez un célèbre restaurateur. Aussitôt après le siège, comme ils avaient la reconnaissance du ventre, ils firent frapper à la Monnaie une belle médaille d'or pour l'offrir à Brébant. L'inscription est le honteux monument d'un égoïsme qui s'étale avec le cynisme de l'inconscience. La voici :
 
 PENDANT
 LE SIÈGE DE PARIS,
@@ -1687,7 +1687,7 @@ Au revers, on regrette de trouver des noms illustres que par pitié je préfère
 
 Je suis bien anxieuse, mon cher enfant, de te savoir aussi exposé. Ne vous laissera-t-on point vous reposer un peu? J'irais bien aux nouvelles chez madame Mazard, mais on sort le moins possible, les rues ne sont pas saines à habiter. C'est fort triste de rester sans communications avec le dehors. Le brouillard me désole et m'inquiète. Ils vont tenter l'attaque de quelque fort, et on ne les verra pas
 
-venir. On dit qu'ils ont attaqué cette nuit le fort d'Issy; je ne sais rien de positif.
+[p. 136] venir. On dit qu'ils ont attaqué cette nuit le fort d'Issy; je ne sais rien de positif.
 
 Jules Favre va partir pour Londres. Pour moi, je vois ce départ avec peine. Il paraît cependant que c'est l'avis de Gambetta. (1)
 
@@ -1702,7 +1702,7 @@ Pour comprendre et excuser un peu le manque de confiance de leurs chefs, il faut
 (1) Une conférence allait s'ouvrir à Londres pour « régler les affaires d'Orient » au moment où l'existence de la France était en péril. Jules Favre fut invité comme Ministre des Affaires étrangères, et Bismarck lui offrit un laissez-passer. Gambetta lui conseillait d'accepter parce qu'il voyait dans cet acte une reconnaissance officielle de la République française, mais Jules Favre ne voulut pas abandonner Paris bombardé.
 (2) Sous ces collines sont creusées d'immenses carrières, qui furent occupées quelque temps par 20.000 mobiles, en prévision d'une attaque. Pourquoi retira-t-on ces troupes? On craignit sans doute que l'étroite issue de ces souterrains ne permît pas aux soldats de sortir assez vite et qu'ils fussent pris comme dans une souricière.
 
-leur couverture pliée et repliée autour du corps, les jambes enveloppées de loques, n'ayant plus formes de soldats. » (1) C'était bien, suivant l'expression de Jules Simon, « Moscou aux portes de Paris ».
+[p. 137] leur couverture pliée et repliée autour du corps, les jambes enveloppées de loques, n'ayant plus formes de soldats. » (1) C'était bien, suivant l'expression de Jules Simon, « Moscou aux portes de Paris ».
 
 ### 5
 
@@ -1719,7 +1719,7 @@ Dans une ville assiégée, les imaginations travaillent et il arrive souvent que
 (1) Ducrot, page 212.
 (2) « La flotte, très forte en navires de combat comme en transports, devait être employée à jeter sur le littoral allemand un corps de débarquement considérable, afin de retenir dans le nord une partie des forces prussiennes. » (De Moltke, *Mémoire*)
 
-suivie de convois d'armes et de munitions pour nos prisonniers qui seraient délivrés. L'armée de Faidherbe couperait les communications entre l'armée prussienne et l'Allemagne.
+[p. 138] suivie de convois d'armes et de munitions pour nos prisonniers qui seraient délivrés. L'armée de Faidherbe couperait les communications entre l'armée prussienne et l'Allemagne.
 
 La temporisation de Trochu n'a eu pour but que de retenir les Prussiens autour de Paris. Son plan n'était connu que de Gambetta et de Jules Favre; il ne sera publié que quand notre armée sera à Berlin. Les Prussiens, voyant que nous mettons tout à feu et à sang chez eux, courront défendre Berlin et nous serons débloqués, sans avoir eu besoin de faire de sorties.
 
@@ -1733,7 +1733,7 @@ Chacun de nous faisait alors son plan de campagne. Parmi tous ces projets plus o
 
 Prendre Paris, les Allemands le savaient bien, ce serait pour eux le triomphe définitif. Dans ce but, leurs armées formèrent autour de la ville une double ceinture; la première occupée à resserrer l'investissement, la seconde à empêcher le ravitaillement de la place. A cette concentration des forces ennemies, il fallait opposer une autre concentration, celle des troupes dont la France pouvait encore disposer. Toutes devaient accourir à marches forcées autour de Paris. Quatre sorties formidables, en sens divers, auraient été combinées et exécutées simultanément. Le même jour, à la
 
-même heure, quatre armées de secours se seraient jetées sur les assiégeants : Bourbaki à l'est, Faidherbe au nord, d'Aurelle au sud, Chanzy à l'ouest. Tout en refusant le combat en bataille rangée, nous aurions harcelé l'ennemi sans relâche par des alertes continuelles, de jour et de nuit; tous les coups de main nocturnes qui furent tentés ont réussi. Grâce à la rapidité de nos mouvements, nous pouvions nous jeter en nombre sur des corps d'armée plus faibles, nous emparer de quelques redoutes, vaincre l'ennemi en détail, alors que ses réserves, menacées elles-mêmes, n'auraient pu secourir les positions attaquées. Et le cercle de fer eût été brisé.
+[p. 139] même heure, quatre armées de secours se seraient jetées sur les assiégeants : Bourbaki à l'est, Faidherbe au nord, d'Aurelle au sud, Chanzy à l'ouest. Tout en refusant le combat en bataille rangée, nous aurions harcelé l'ennemi sans relâche par des alertes continuelles, de jour et de nuit; tous les coups de main nocturnes qui furent tentés ont réussi. Grâce à la rapidité de nos mouvements, nous pouvions nous jeter en nombre sur des corps d'armée plus faibles, nous emparer de quelques redoutes, vaincre l'ennemi en détail, alors que ses réserves, menacées elles-mêmes, n'auraient pu secourir les positions attaquées. Et le cercle de fer eût été brisé.
 
 Les généraux considéraient notre situation comme désespérée; mais la population parisienne ne pouvait pas admettre qu'il n'y eût plus rien à faire.
 
@@ -1741,7 +1741,7 @@ On demandait une sortie générale sur tous les points du périmètre, avec la g
 
 ### 6
 
-### BUZENVAL
+### [p. 140] BUZENVAL
 
 *19 janvier.* — Cédant aux vœux de la population, Trochu organise bruyamment une nouvelle sortie. Il pourrait être prêt dès le vendredi, mais il veut éviter ce jour-là. « J'avoue, dit-il, que le jour du vendredi me contrarie; nous avons déjà tant de chances contre nous qu'il ne faut pas les augmenter. » — Jules Favre, craignant l'impatience publique, insiste pour qu'on avance l'opération. Trochu, bien que le temps lui manque pour achever les préparatifs, accepte le jeudi 19.
 
@@ -1756,7 +1756,7 @@ Dès trois heures du matin, 90.000 hommes, dont 42.000 gardes nationaux, se mett
 (1) Viollet-le-Duc.
 (2) Lieutenant-colonel Rousset, III, 368.
 
-massent entre le rond-point de Courbevoie et le pont de Neuilly. Nos troupes sont formées en trois colonnes sous les ordres de Ducrot, de Vinoy et de Bellemare. Elles sont appuyées par 138 pièces de campagne et 32 mitrailleuses.
+[p. 141] massent entre le rond-point de Courbevoie et le pont de Neuilly. Nos troupes sont formées en trois colonnes sous les ordres de Ducrot, de Vinoy et de Bellemare. Elles sont appuyées par 138 pièces de campagne et 32 mitrailleuses.
 
 L'action qui devait commencer à 6 heures du matin, est retardée par le brouillard. La marche a été si mal réglée que les routes s'encombrent aussitôt; les colonnes se confondent, c'est un fouillis inextricable.
 
@@ -1770,7 +1770,7 @@ Partout, à Saint-Cloud, à Montretout, à Garches, « les bataillons de la gard
 
 Treize compagnies allemandes garnissaient le mur de Longboyau. Le général Ducrot, impatienté de leur résistance, donne l'ordre de faire sauter l'obstacle contre lequel deux fois déjà est venu se briser l'élan des nôtres.
 
-Sous un feu d'enfer, le général Tripier jette contre le mur une brigade de dix sapeurs et d'un sergent. Des dix hommes et de leur chef, aucun ne survit; tous, victimes de leur héroïsme, sont foudroyés avant d'arriver au
+[p. 142] Sous un feu d'enfer, le général Tripier jette contre le mur une brigade de dix sapeurs et d'un sergent. Des dix hommes et de leur chef, aucun ne survit; tous, victimes de leur héroïsme, sont foudroyés avant d'arriver au
 
 (1) C'est l'Etat-major prussien qui fait cette remarque.
 
@@ -1780,7 +1780,7 @@ pied de la muraille; seul, le sergent, atteint de trois blessures mortelles, par
 
 L'ennemi parfaitement à couvert ne pouvait éprouver de pertes sérieuses, tandis que les nôtres, mal protégés par les bois dans lesquels ils se tenaient, étaient touchés à coups sûrs. A la nuit le feu cessa; nos troupes, et notamment les bataillons de guerre de la garde nationale, avaient fait des pertes sensibles. (3) On conserva ses positions à quelques mètres de l'ennemi : un simple mur séparait les Français des Prussiens.
 
-Les généraux allemands, qui connaissaient l'importance stratégique de Montretout, donnèrent l'ordre de reprendre à tout prix cette position. A huit heures du soir trois colonnes s'ébranlaient pour prononcer une attaque convergente sur cette redoute, mais elles n'y trouvèrent plus que quelques soldats isolés qui furent faits prisonniers.
+Les généraux allemands, qui connaissaient l'importance stratégique de Montretout, donnèrent l'ordre de reprendre à tout prix cette position. A huit heures du soir trois colonnes s'ébranlaient pour prononcer une attaque convergente sur cette redoute, mais elles n'y trouvèrent [p. 143] plus que quelques soldats isolés qui furent faits prisonniers.
 
 A Saint-Cloud, la résistance des nôtres fut si opiniâtre que l'ennemi dut se contenter de cerner les maisons.
 
@@ -1798,7 +1798,7 @@ Devant le parc de Buzenval mourut héroïquement un de mes camarades de l'École
 
 (1) Etat-major prussien. — Nous avions cependant des canons en nombre considérable. « Viollet-le-Duc offrait de transporter ces pièces à bras d'hommes, en une heure, avec le concours de la Légion auxiliaire. Les militaires n'acceptèrent pas. » (Claretie, page 479)
 
-s'étaient collées les feuilles mortes. Ce fut une consternation profonde parmi les artistes. (1)
+[p. 144] s'étaient collées les feuilles mortes. Ce fut une consternation profonde parmi les artistes. (1)
 
 « Chacun sentit qu'une flamme venait de s'éteindre, que quelque chose de précieux et d'irréparable venait d'être à jamais brisé. Une si belle jeunesse, un talent si précoce et si éclatant, la renommée d'un maître conquise avant l'âge, un avenir rayonnant et plein de promesses, le bonheur qui l'attendait, au seuil du mariage, sous la figure d'une jeune fille accomplie... une balle stupide a détruit en un instant tout cela. Elle a frappé ce front plein de lumière et de rêves, marqué du signe des élus de l'art. Une fatalité si cruelle donne l'idée d'un crime commis par la mort. » (2)
 
@@ -1811,7 +1811,7 @@ La journée d'hier a été terrible. Nous sommes fatigués, mais tous sains et s
 (1) Cette inscription était cousue à sa capote brune : *Regnault, peintre, fils de Regnault de l'Institut.* — Le père, chimiste, directeur de la Manufacture de Sèvres, était gardé par les Prussiens comme otage.
 (2) Paul de Saint-Victor.
 
-*Revue des Deux Mondes* un article sur la dynamite, recherche-le, je t'en prie, et donne-moi tous les détails pratiques que tu y trouveras...
+[p. 145] *Revue des Deux Mondes* un article sur la dynamite, recherche-le, je t'en prie, et donne-moi tous les détails pratiques que tu y trouveras...
 
 ### Léon C. à sa sœur
 
@@ -1825,7 +1825,7 @@ Le 20, repos. — Le 21 nous partions pour Neuilly, où nous sommes aujourd'hui.
 
 (1) Le musicien Vincent d'Indy, âgé de 19 ans, assista comme nous à ce spectacle horrible, le défilé des blessés qu'on ramenait, les uns entassés dans des voitures d'ambulance, d'autres dans des cacolets, ou des civières : « C'était vraiment navrant de voir ces hommes tout couverts de sang; les uns inertes et comme morts, les autres poussant des cris déchirants, à chaque mouvement du cacolet, laissaient couler un ruisseau de sang, comme d'une fontaine intermittente... De temps à autre une civière couverte passait, portée par deux hommes; c'était le corps d'un officier supérieur... Et tout cela parce qu'un homme a voulu « consolider sa dynastie » et qu'un autre veut voler deux provinces! » (Histoire du 105e bataillon de la garde nationale. Téqui, éditeur)
 
-Je suis très fatigué, et tout cela pour rien, pour une action manquée qui pouvait si bien réussir, car les gardes nationaux ont très bien marché. La compagnie de M. Delbrouck a eu cinq blessés par des balles. Chez nous, personne de blessé, mais tous exténués.
+[p. 146] Je suis très fatigué, et tout cela pour rien, pour une action manquée qui pouvait si bien réussir, car les gardes nationaux ont très bien marché. La compagnie de M. Delbrouck a eu cinq blessés par des balles. Chez nous, personne de blessé, mais tous exténués.
 
 Nous partons démolir des barricades, en attendant mieux.
 
@@ -1849,7 +1849,7 @@ Ma couverture et ma toile de tente ont été perdues, ou plutôt volées le 19, 
 
 Nous voudrions bien savoir ce qui se passe à Paris et comment on a accueilli les rapports stupides qui ont paru à l'Officiel.
 
-J'apprends que le bombardement continue sur votre quartier. Je vous en prie, allez chez Alix et écrivez-moi.
+[p. 147] J'apprends que le bombardement continue sur votre quartier. Je vous en prie, allez chez Alix et écrivez-moi.
 
 Trochu jeta la consternation dans Paris par cette dépêche effarée :
 
@@ -1866,7 +1866,7 @@ Après cette bataille inutile, « entreprise sans but précis, sans espoir de r�
 
 (1) Lieutenant-Colonel Rousset, III, page 389.
 
-étaient convoqués à une séance du Gouvernement, ils repoussèrent énergiquement toute idée de capitulation et réclamèrent une sortie en masse.
+[p. 148] étaient convoqués à une séance du Gouvernement, ils repoussèrent énergiquement toute idée de capitulation et réclamèrent une sortie en masse.
 
 Une affiche de l'Alliance Républicaine fut aussi l'interprète fidèle des sentiments qui animaient la population parisienne :
 
@@ -1878,7 +1878,7 @@ Vinoy, ancien sénateur de l'empire et détesté dans Paris, ne pouvait avoir au
 
 On pensa aux hommes énergiques détenus à Mazas. Tambour battant, drapeau rouge déployé, une troupe de gardes nationaux s'avança et pénétra dans la prison. Flourens et ses compagnons furent délivrés. Ils auraient voulu organiser la lutte suprême, mais ils ne furent pas secondés par les chefs de bataillons. C'est qu'à ce
 
-moment la situation était désespérée. Paris venait d'apprendre la défaite de Chanzy au Mans et celle de Faidherbe à Saint-Quentin. Le 25 janvier, Longwy capitulait avec 40.000 hommes et 200 pièces de canon. De toutes nos citadelles assiégées, il nous restait seulement Bitche et Belfort que le colonel Denfert-Rochereau défendit avec tant de vaillance.
+[p. 149] moment la situation était désespérée. Paris venait d'apprendre la défaite de Chanzy au Mans et celle de Faidherbe à Saint-Quentin. Le 25 janvier, Longwy capitulait avec 40.000 hommes et 200 pièces de canon. De toutes nos citadelles assiégées, il nous restait seulement Bitche et Belfort que le colonel Denfert-Rochereau défendit avec tant de vaillance.
 
 ### 7
 
@@ -1890,7 +1890,7 @@ Voici deux nuits que nous couchons chez Alix. La nuit précédente, maman n'avai
 
 Les affaires politiques ne marchent pas bien. Hier, nous quittions notre appartement, chargées de paquets; nous savions que l'omnibus ne part plus que de la fontaine Saint-Michel. Là on nous dit qu'il ne marche plus du tout; on craint que les voitures soient renversées pour faire des barricades. — Impossible de passer sur le pont Saint-Michel; nous faisons un grand détour, mais il y avait une foule de brancardiers qui allaient et de blessés qui revenaient. Bien des gens, tombés dans la bousculade, étaient tout beurrés de boue. Le bataillon de Belleville était allé délivrer Flourens emprisonné à Mazas. Ils voulaient renverser le Gouvernement et proclamer la Commune. On a pillé deux mille rations de pain dans les boulangeries municipales. Cela va priver bien des pauvres gens. On criait : « A bas Trochu! » Il a été obligé de donner sa démission de Gouverneur de Paris. C'est Vinoy qui a pris sa place : on ne gagne pas beaucoup au change. — Le bataillon de Belleville voulait la Commune; les mobiles bretons défendaient Trochu, et ils se
 
-sont tiré des coups de fusil. Il y a eu 20 morts et 40 blessés. (1) On a lancé de petites bombes sur l'Hôtel de Ville et l'on a tiré avec des balles explosibles. C'est vraiment triste de voir qu'on se tue entre Français.
+[p. 150] sont tiré des coups de fusil. Il y a eu 20 morts et 40 blessés. (1) On a lancé de petites bombes sur l'Hôtel de Ville et l'on a tiré avec des balles explosibles. C'est vraiment triste de voir qu'on se tue entre Français.
 
 Trochu n'a plus la confiance de personne; il a parlé et agi de façon à épouvanter la population et à semer le découragement. L'armistice de deux jours qu'il demandait pour enterrer les morts et enlever les blessés lui a été refusé.
 
@@ -1912,7 +1912,7 @@ Une affiche officielle annonçait la fin de la résistance; mais comme on redout
 
 (1) « Sans aucune sommation préalable une décharge effroyable sema la mort parmi cette foule inoffensive de curieux, de femmes, d'enfants qui couvraient la place. » (A. Arnould)
 
-*lutte sans condamner à une mort certaine deux millions d'hommes, de femmes et d'enfants.*
+[p. 151] *lutte sans condamner à une mort certaine deux millions d'hommes, de femmes et d'enfants.*
 
 *Depuis le 15 janvier, la ration de pain est réduite à 300 grammes; la ration de viande de cheval, depuis le 10 décembre, n'est que de 30 grammes. La mortalité a plus que triplé. Au milieu de tant de désastres, il n'y a pas eu un seul jour de découragement.*
 
@@ -1934,7 +1934,7 @@ Le blocus avait duré 132 jours.
 
 ### APRÈS LA LUTTE
 
-Lettres. — Opinions. — La part du blâme. — La part de l'éloge. — Enseignements.
+[p. 155] Lettres. — Opinions. — La part du blâme. — La part de l'éloge. — Enseignements.
 
 ### 1
 
@@ -1948,7 +1948,7 @@ A Rouen j'ai été envoyé aux avant-postes. J'y ai mené une vie assez dure, ju
 
 (1) Dans la journée du 15 décembre, « le 16e corps avait soutenu une lutte acharnée qui lui fait grand honneur, et qui est le dernier combat réellement important de la campagne ». (Chanzy, page 357)
 
-Nous sommes enfin arrivés à Laval, où la cavalerie que je commande doit garder le cours de la Mayenne jusqu'à Château-Gontier. — Les froids intenses m'ont occasionné une maladie légère qui me rend incapable de faire aucun service. J'ai dû entrer à l'hôpital d'Angers. J'en ai pour une quinzaine de jours.
+[p. 156] Nous sommes enfin arrivés à Laval, où la cavalerie que je commande doit garder le cours de la Mayenne jusqu'à Château-Gontier. — Les froids intenses m'ont occasionné une maladie légère qui me rend incapable de faire aucun service. J'ai dû entrer à l'hôpital d'Angers. J'en ai pour une quinzaine de jours.
 
 Comment avez-vous traversé ce temps d'épreuve? J'ai su que les bombes sont tombées bien près de vous. J'ai reçu de vos nouvelles trois fois par ballon. Fernand m'a écrit plusieurs fois de Guelma, toujours bien désolé de ne pas partir.
 
@@ -1970,7 +1970,7 @@ Je sors de l'hôpital demain pour reprendre mon service, quoique je ne sois pas 
 
 Saint-Pétersbourg, 12 février 1871.
 
-Je n'ai pas besoin de te dire que je n'ai fait que penser à toi tout l'hiver. Donne-moi bien vite de tes nouvelles, de vos nouvelles; réponds-moi d'un mot, mais tout de ... A Saint-Pétersbourg, nous organisons collecte sur collecte en faveur des victimes de la guerre, pour qu'on nous pardonne en quelque sorte notre sécurité égoïste au milieu de si grandes souffrances. — A Genève et dans toute la Suisse, c'est à qui soignera le mieux son Français...
+Je n'ai pas besoin de te dire que je n'ai fait que penser à toi tout l'hiver. Donne-moi bien vite de tes nouvelles, de vos nouvelles; réponds-moi d'un mot, mais tout de ... [p. 157] A Saint-Pétersbourg, nous organisons collecte sur collecte en faveur des victimes de la guerre, pour qu'on nous pardonne en quelque sorte notre sécurité égoïste au milieu de si grandes souffrances. — A Genève et dans toute la Suisse, c'est à qui soignera le mieux son Français...
 
 ### Fernand à son frère
 
@@ -1987,7 +1987,7 @@ L'insurrection arabe est presque apaisée ; pourtant ces imbéciles continuent �
 ---
 (1) On verra plus loin que je ne partage aucunement les sentiments de mon frère sur ce point. Il ne faut pas rendre tout un peuple responsable des crimes de ses gouvernants.
 
-son service funèbre. Il a été tué en France. Les autres étaient à leur ferme au moment de l'insurrection arabe. Ils ont été sauvés par un Caïd qui jouait double jeu et avait pris leurs troupeaux. Les malheureux l'ont échappé belle. Toute leur ferme, qui est la plus importante des environs, a été pillée et saccagée. Heureusement ils avaient une maison en ville, où habite leur mère, et ils ont pu s'y réfugier. Comme ils sont encore sept ou huit ici, j'en rencontre un à tous les coins de rue. Avec ce que nous faisons payer aux Arabes, les colons seront indemnisés. On donne dix mille francs par tête de colon tué ; mais les morts ne se compensent pas.
+[p. 158] son service funèbre. Il a été tué en France. Les autres étaient à leur ferme au moment de l'insurrection arabe. Ils ont été sauvés par un Caïd qui jouait double jeu et avait pris leurs troupeaux. Les malheureux l'ont échappé belle. Toute leur ferme, qui est la plus importante des environs, a été pillée et saccagée. Heureusement ils avaient une maison en ville, où habite leur mère, et ils ont pu s'y réfugier. Comme ils sont encore sept ou huit ici, j'en rencontre un à tous les coins de rue. Avec ce que nous faisons payer aux Arabes, les colons seront indemnisés. On donne dix mille francs par tête de colon tué ; mais les morts ne se compensent pas.
 
 ### Fernand à sa mère
 
@@ -1995,7 +1995,7 @@ Soukaras, 23 février 1871.
 
 J'ai reçu en même temps ta lettre du 8 de ce mois et celle d'Alix du 10. Que de souffrances, que de privations vous avez eu à supporter! Heureusement aucun de vous n'a péri. Si Paul ou Henri avaient été blessés ou tués, je les aurais pleurés, mais enfin ils étaient soldats et par conséquent exposés à ce sort; mais si ces Vandales avaient eu le malheur de tuer ou de blesser seulement une de vous, je vous aurais vengées, allez! Je te jure que je serais parti, sans ordres, sans rien dire, et sur le premier groupe de Prussiens que j'aurais rencontré, j'aurais fait usage de mon revolver, de toutes mes armes; je me serais rué sur eux comme une bête enragée et j'aurais tué jusqu'à mon dernier souffle.
 
-Je n'ai pas souffert physiquement, c'est vrai, pendant toute cette guerre, mais moralement! Comprends-tu cela? Moi, soldat depuis mon enfance, ne pas pouvoir faire mon métier dans une occasion semblable! J'ai envoyé deux fois ma démission des bureaux arabes pour pouvoir partir, elle a toujours été refusée. Quatre escadrons de mon régiment ont été appelés dernièrement, je n'ai pas pu me joindre à eux. J'ai fait l'impossible pour partir avec les goums, pas moyen! Entre parenthèse, ils ont été recrutés et formés en dépit du bon sens. J'ai écrit lettre sur lettre à mon oncle pour qu'il me fasse venir auprès de lui, il n'a pas voulu. J'ai écrit au général de Kératry à l'armée de Bretagne, à Garibaldi, enfin aucune de mes démarches n'a pu aboutir.
+Je n'ai pas souffert physiquement, c'est vrai, pendant toute cette guerre, mais moralement! Comprends-tu cela? Moi, soldat depuis mon enfance, ne pas pouvoir faire mon métier dans une occasion semblable! J'ai envoyé deux fois ma démission des bureaux arabes pour pouvoir partir, elle a toujours été refusée. Quatre escadrons de mon régiment ont été appelés dernièrement, je n'ai pas pu me joindre à eux. J'ai fait l'impossible pour partir avec les goums, pas moyen! Entre parenthèse, ils ont été recrutés et formés en dépit du bon sens. J'ai écrit lettre sur lettre à mon oncle pour qu'il me fasse venir auprès de lui, il n'a pas voulu. [p. 159] J'ai écrit au général de Kératry à l'armée de Bretagne, à Garibaldi, enfin aucune de mes démarches n'a pu aboutir.
 
 Je suis en ce moment à Soukaras, ville frontière de la Tunisie. Les Arabes se figuraient que toutes les troupes étaient parties; ils ont entraîné avec eux un escadron de spahis d'Aïn-Guettar, que l'on voulait envoyer en France, et se sont soulevés. A grand'peine on a de suite réuni 2.000 hommes qui ont suffi à débloquer Soukaras et à apaiser la révolte de ce côté. En Kabylie ils ont bougé également, mais à l'heure qu'il est, ce doit être fini.
 
@@ -2008,7 +2008,7 @@ Dire qu'il ne s'est pas trouvé un seul général capable! Il n'y a qu'une grand
 ---
 (1) « Lui seul possédait l'ardeur, la sincérité et l'audace qu'exigeaient les circonstances; seul il devait sortir grandi de cette période tragique. Les faits parlent d'eux-mêmes, avec leur invincible éloquence, et si dans leur étude se relèvent bien des erreurs et bien des fautes, ils laissent au moins l'impression d'une conviction ardente, d'un patriotisme enflammé et d'un désintéressement unique devant qui les rancunes les plus vivaces ont fini par tomber. » (Lieutenant-Colonel Rousset, III, 55)
 
-Continuer la guerre à outrance, voilà ce que nous devrions faire, mais pour cela il faudrait cesser de criailler comme nous le faisons, les chefs rejetant la faute sur les soldats et les soldats sur les chefs. Et puis, nous n'avons plus de canons, plus de ressources; ils nous ont tout pris, plus par ruse et par trahison que par courage, les misérables!...
+[p. 160] Continuer la guerre à outrance, voilà ce que nous devrions faire, mais pour cela il faudrait cesser de criailler comme nous le faisons, les chefs rejetant la faute sur les soldats et les soldats sur les chefs. Et puis, nous n'avons plus de canons, plus de ressources; ils nous ont tout pris, plus par ruse et par trahison que par courage, les misérables!...
 
 Quand pourrons-nous nous retrouver tous ensemble, chère mère? Que je voudrais revoir Paul en sergent et ma grande Louison. Si tu savais combien j'étais inquiet pendant le bombardement! Les dépêches le disaient bien; votre quartier a été le plus exposé. Et je n'étais pas là auprès de vous! Ah, j'enrage!
 
@@ -2028,7 +2028,7 @@ A l'heure du danger,
 
 la France, qui s'était montrée toujours prête à soutenir la cause des opprimés contre leurs tyrans, s'est vue abandonnée de tous.
 
-Les peuples sont pour nous des frères... ennemis. Nous avons vécu de cheval, de chien, de rat et de 300 grammes de pain noir... Nous allons prochainement avoir du pain blanc, dit-on, et nous pourrons le beurrer avec de la honte. Pauvre France!
+Les peuples sont pour nous des frères... ennemis. [p. 161] Nous avons vécu de cheval, de chien, de rat et de 300 grammes de pain noir... Nous allons prochainement avoir du pain blanc, dit-on, et nous pourrons le beurrer avec de la honte. Pauvre France!
 
 La génération actuelle est pour les trois quarts gangrenée, pourrie. C'est de celle qui vient qu'il faut s'occuper. Élever dès le berceau des citoyens en même temps que de futurs soldats. Dès l'enfance songer à faire des hommes au physique et au moral. On peut mener de front l'instruction scientifique, industrielle, artistique ou mécanique, avec la militaire. On peut être savant et soldat, commerçant et soldat, artiste et soldat, prêtre même et soldat.
 
@@ -2044,7 +2044,7 @@ La justice et le droit ne sont plus avec vous.
 
 Il nous reste à poser un difficile problème, celui des responsabilités; problème poignant par la gravité des conséquences qu'entraîne pour l'avenir la réponse qui lui sera donnée.
 
-Nos défaites ont-elles eu pour causes des circonstances fortuites, des défaillances personnelles, l'ignorance et l'incapacité de nos généraux, ou bien un affaiblissement, une déchéance, une décrépitude irrémédiable de notre race? Les avis sont divers, j'en indiquerai quelques-uns seulement :
+Nos défaites ont-elles eu pour causes des circonstances fortuites, des défaillances personnelles, l'ignorance et l'incapacité de nos généraux, ou bien un affaiblissement, une déchéance, une décrépitude irrémédiable de notre [p. 162] race? Les avis sont divers, j'en indiquerai quelques-uns seulement :
 
 On essaie aujourd'hui d'incriminer les doctrines pacifistes, mais c'est aux mœurs développées chez nous par vingt années d'empire que l'on doit attribuer notre faiblesse militaire.
 
@@ -2059,7 +2059,7 @@ Quant à nos chefs : « Ils ont fait ce qu'ils pouvaient
 ---
 (1) Tome VII, page 338.
 
-faire; on ne saurait blâmer les gens de ne pas posséder le génie, et un génie seul, à défaut de l'âme affaissée de la nation, pouvait rendre vie à ce corps tombant en ambeaux sous le coup de nos désastres. » (1)
+[p. 163] faire; on ne saurait blâmer les gens de ne pas posséder le génie, et un génie seul, à défaut de l'âme affaissée de la nation, pouvait rendre vie à ce corps tombant en ambeaux sous le coup de nos désastres. » (1)
 
 L'histoire de cette guerre a été écrite principalement par les chefs responsables de nos défaites. Avec une regrettable mauvaise foi, pour s'excuser, ils ont cherché à rejeter leurs fautes sur le compte de leurs ennemis politiques. L'histoire proteste contre ces témoignages haineux et mensongers. Vinoy, par exemple, a lancé contre les gardes nationaux des accusations auxquelles le second siège de Paris a infligé un éclatant démenti : « De coupables exemples de lâcheté, écrit-il, sont donnés surtout par des hommes appartenant aux bataillons de Belleville et autres quartiers *excentriques et populeux*. » (2) Cependant, pour ménager l'amour-propre des gens riches de sa connaissance, il ajoute aussitôt que « leurs bataillons ont montré devant l'ennemi une attitude réellement solide, faisant honneur par leur conduite à leur position sociale, et prouvant que le vrai courage se développe dans les milieux où règnent l'ordre et la régularité ».
 
@@ -2072,14 +2072,14 @@ Ce jugement partial est réfuté par Ducrot lui-même : (3)
 (2) Est-ce un crime de ne pas habiter un palais entouré de jardins au centre de Paris?
 (3) III, 217.
 
-d'ardeur, de dévouement. Chacun mettant de côté ses affections et ses espérances, ne songea qu'au pays menacé. Cet élan a été réel, vivace... et si nos gouvernants n'avaient pas péché autant par maladresse politique que par *incapacité militaire*, on aurait pu mieux utiliser ce dévouement, cette ardeur à servir au bien public. »
+[p. 164] d'ardeur, de dévouement. Chacun mettant de côté ses affections et ses espérances, ne songea qu'au pays menacé. Cet élan a été réel, vivace... et si nos gouvernants n'avaient pas péché autant par maladresse politique que par *incapacité militaire*, on aurait pu mieux utiliser ce dévouement, cette ardeur à servir au bien public. »
 
 Selon C. Farcy, (1) ce qui a rendu la continuation de la guerre difficile, ce fut bien plus l'absence de patriotisme chez le plus grand nombre des citoyens et le souci des intérêts matériels que la destruction des moyens de résistance. « Croit-on, dit-il, que l'Espagne avait des ressources suffisantes pour battre Napoléon? Elle n'a point cherché à le battre, elle l'a usé. Est-ce que Juarès était un grand homme de guerre? Quelles ressources avait-il, quand il était poursuivi de ville en ville jusqu'aux confins du Mexique? Il a duré, et cela suffit. L'insurrection polonaise de 1863 n'a jamais compté 30.000 combattants. Elle a coûté 80.000 hommes à la Russie... L'armée allemande était absolument épuisée. L'Allemagne avait fourni tout ou presque tout ce qu'elle pouvait donner. Plus de 125.000 soldats étaient restés sur le champ de bataille ou gémissaient dans les hôpitaux. Il ne fallait pour sauver la France, en imposant une effroyable consommation d'hommes à l'ennemi, il ne fallait qu'un peu de patriotisme et beaucoup de résignation. Souhaitons que nos fils sachent retrouver la vigueur perdue, et que la France républicaine efface un jour, en chassant l'étranger de nos
 
 ---
 (1) *Histoire de la guerre de 1870-1871*.
 
-provinces, la tache de boue dont nous avons sali son histoire. »
+[p. 165] provinces, la tache de boue dont nous avons sali son histoire. »
 
 ### 3
 
@@ -2089,7 +2089,7 @@ Et c'est chez nos ennemis qu'il va chercher des témoignages dont l'impartialit�
 
 M. de Moltke est le premier des témoins, celui dont la déposition est capitale dans cette cause... Le 21 septembre, il écrit à son frère : « Je nourris le secret espoir de tuer des lièvres à Creisau vers la fin d'octobre. » — Or, dès ce mois d'octobre, l'étonnement et la déception commencent à se manifester dans ses lettres : « Il faut reconnaître la force d'endurance et l'obstination de ces Français. C'est qu'ils ne peuvent pas admettre qu'ils soient vaincus. » Et après la chute de Metz : « Voilà encore 150.000 Français à emmener en captivité et la puissante place de Metz en notre pouvoir. Depuis la captivité de Babylone, le monde n'a rien vu de pareil. Il nous faut une armée pour surveiller nos 300.000 prisonniers. La France n'a plus de soldats. Et malgré tout, il faut attendre encore pour voir si ces
 
-Parisiens enfiévrés renonceront à cette résistance sans issue. »
+[p. 166] Parisiens enfiévrés renonceront à cette résistance sans issue. »
 
 La même surprise se manifeste dans l'*Historique du grand état-major prussien* : « Après que l'ennemi eut réussi, avec une étonnante promptitude, à mettre de nouvelles troupes en campagne sur la Loire, les divisions de cavalerie allemande ne suffisaient plus à couvrir efficacement les derrières de l'armée d'investissement de Paris. » (1)
 
@@ -2104,7 +2104,7 @@ L'on disait : « Pour les Français, l'issue de la première bataille est décis
 (2) Page 384.
 (3) *Gambetta et ses armées*, page 358.
 
-« A cinq ou six reprises, depuis trente-cinq ans, écrit M. H. Genevois, la guerre a été à la merci d'une parole. Qu'est-ce donc qui nous a protégés, si ce n'est le souvenir d'une lutte qui dura cinq mois après Sedan et trois mois après Metz... En sauvant notre honneur, nous avons par surcroît gagné notre sécurité... Nous avons succombé non par l'affaiblissement des qualités de la race, mais par l'impéritie du commandement. »
+[p. 167] « A cinq ou six reprises, depuis trente-cinq ans, écrit M. H. Genevois, la guerre a été à la merci d'une parole. Qu'est-ce donc qui nous a protégés, si ce n'est le souvenir d'une lutte qui dura cinq mois après Sedan et trois mois après Metz... En sauvant notre honneur, nous avons par surcroît gagné notre sécurité... Nous avons succombé non par l'affaiblissement des qualités de la race, mais par l'impéritie du commandement. »
 
 ### 4
 
@@ -2114,7 +2114,7 @@ Je sais bien que les voleurs sont très fiers de leurs larcins et les meurtriers
 
 Nous ferons aussi cette constatation consolante : Depuis l'abbé de Saint-Pierre jusqu'à Nicolas II, en passant par Rousseau, Kant, Lamartine, Victor Hugo et bien d'autres esprits qui ne sont pas tout à fait négligeables, les doctrines pacifistes n'ont pas ralenti un instant leur marche invincible, bientôt triomphale. Les idées de justice et d'humanité ne mourront pas. Elles ont enthousiasmé Gambetta, Jules Simon, Taine, Renan, Leconte de Lisle, Sully-Prudhomme... Elles animaient les cœurs généreux des étudiants français, lorsqu'ils envoyèrent
 
-naïvement à leurs frères arriérés d'Allemagne ces belles paroles, que nous sommes prêts à prononcer encore : « De guerre nous n'en voulons pas; proclamons bien haut ce que la raison nous crie : que la guerre est le recul de la civilisation, la source des misères des peuples, que le champ de bataille est le terrain où grandit le despotisme. » (1)
+[p. 168] naïvement à leurs frères arriérés d'Allemagne ces belles paroles, que nous sommes prêts à prononcer encore : « De guerre nous n'en voulons pas; proclamons bien haut ce que la raison nous crie : que la guerre est le recul de la civilisation, la source des misères des peuples, que le champ de bataille est le terrain où grandit le despotisme. » (1)
 
 Certes l'éducation de la démocratie ne se fera pas en un jour ; elle se fera pourtant. Peu à peu la notion des droits et des devoirs internationaux pénétrera partout, même en Allemagne, et avec elle le sentiment profond et doux de la fraternité des peuples. Ceux-là seuls se moquent de nos espoirs qui regrettent la honte et les profits de la servitude.
 
@@ -2126,7 +2126,7 @@ Certes l'éducation de la démocratie ne se fera pas en un jour ; elle se fera p
 (1) Nous n'oublions pas cependant qu'il y a des guerres saintes.
 (2) *La Guerre en Province*.
 
-capable de la défendre et de lui rendre le rang qui lui a été assigné dans le monde... Deux réformes s'imposent immédiatement : celle de l'institution militaire et celle de l'instruction populaire. C'est en instruisant les citoyens qu'on préparera de bons soldats. L'instruction doit être à la base et au sommet de notre armée. Qu'on ne l'oublie pas, c'est par le savoir plus encore que par le nombre que nous avons été vaincus.
+[p. 169] capable de la défendre et de lui rendre le rang qui lui a été assigné dans le monde... Deux réformes s'imposent immédiatement : celle de l'institution militaire et celle de l'instruction populaire. C'est en instruisant les citoyens qu'on préparera de bons soldats. L'instruction doit être à la base et au sommet de notre armée. Qu'on ne l'oublie pas, c'est par le savoir plus encore que par le nombre que nous avons été vaincus.
 
 « Si certaines qualités morales qui sont l'âme des armées, comme la bravoure, l'entrain, l'enthousiasme, semblent en quelque sorte spontanées chez le soldat français, d'autres, non moins utiles à la guerre, la patience, l'esprit de sacrifice, la constance, se lient d'une manière évidente à l'éducation.
 
@@ -2139,7 +2139,7 @@ capable de la défendre et de lui rendre le rang qui lui a été assigné dans l
 ---
 (1) De Freycinet.
 
-Peut-être est-il permis de rêver et d'espérer qu'une ère de progrès s'ouvrira, permettant à tous les peuples de s'associer à leur gré et de décider librement de leurs destinées, sans qu'il soit besoin pour cela de verser le sang.
+[p. 170] Peut-être est-il permis de rêver et d'espérer qu'une ère de progrès s'ouvrira, permettant à tous les peuples de s'associer à leur gré et de décider librement de leurs destinées, sans qu'il soit besoin pour cela de verser le sang.
 
 Au lendemain de nos désastres, l'honnête Laprade, enfiévré par un patriotisme très respectable, embouchait la trompette héroïque et se mit à exhaler en beaux vers ses fureurs de mouton enragé. Peut-être forçait-il un peu la note, lorsqu'il se laissait aller à des sentiments d'une férocité abominable, comme dans les vers suivants :
 
@@ -2172,7 +2172,7 @@ Les peuples à l'envi célèbrent ta beauté;
 Tous les nobles esprits qui cherchent la clarté,
 Tournent les yeux vers toi, radieuse lumière.
 
-Démontrant l'unité de tout le genre humain
+[p. 171] Démontrant l'unité de tout le genre humain
 Accourez, accourez, foules cosmopolites;
 Oubliez les leçons des maîtres hypocrites,
 Qui du glaive sauvage ont armé votre main !

@@ -187,7 +187,7 @@ organisation. Un double travail se poursuit ici: on y
 étend la science humaine, la connaissance désintéressée
 du réel; on tire de la science une série de conclusions
 
-pratiques indispensables à l'agriculture, pour le plus
+[p. 8] pratiques indispensables à l'agriculture, pour le plus
 grand profit de la richesse nationale.
 
 Au point de vue artistique aussi le Jardin est bien
@@ -219,7 +219,7 @@ Avant le rijstafel, causé avec les propriétaires de
 l'hôtel, qui s'appelle d'un nom français: Hôtel du
 Chemin de fer. Ce sont deux jeunes Français, mariés
 
-tous deux à des Françaises. Il paraît que la plupart
+[p. 9] tous deux à des Françaises. Il paraît que la plupart
 - des Français et Françaises établis à Java y réussissent
 fort bien. Je suis venu à Batavia sur le même bateau
 qu'une Française qui est une des premières couturières
@@ -251,7 +251,7 @@ harmonieux groupement de nuances allant du rose
 tendre au rouge ardent, s'étendent, au hasard, des
 taches jaunes et des taches noires, formées sans doute
 
-par les nuages; on dirait qu'après avoir tenté d'ordonner avec soin des couleurs sur la toile, le peintre
+[p. 10] par les nuages; on dirait qu'après avoir tenté d'ordonner avec soin des couleurs sur la toile, le peintre
 mécontent y a ensuite essuyé et ses pinceaux...
 Jamais sans doute je ne reverrai un ciel semblable; je
 le contemple longuement; je l'aime pour sa rareté, pour
@@ -280,7 +280,7 @@ Tout le long de la route, on assiste au déroulement
 des paysages javanais. Des rizières entourées de petits
 murs de terre, superposées au-dessus les unes des
 
-autres; beaucoup sont inondées; dans la boue travaillent
+[p. 11] autres; beaucoup sont inondées; dans la boue travaillent
 les paysans javanais: corps brun, chapeau conique en
 D'énormes buflles gris les aident, tirent patiemment la
 charrue. Souvent le train traverse de merveilleuses
@@ -309,7 +309,7 @@ paisibles; jouissant du plaisir d'exotisme qu'on éprouve
 toujours au spectacle d'existences très différentes des
 nôtres, vécues en un tout autre milieu, parmi une tout
 
-autre nature, avec de tout autres mœurs, — infiniment
+[p. 12] autre nature, avec de tout autres mœurs, — infiniment
 moins agitées, plus normales, plus sages.
 
 Quand je reviens à l'hôtel, la nuit commence à tomber. Mais voici que de brèves et multiples étincelles
@@ -337,7 +337,7 @@ d'un grand châle mon vêtement de toile blanche..
 
 Quand le jour commence à paraître, ma voiture file à
 
-toute vitesse sur une route bordée de longs arbres
+[p. 13] toute vitesse sur une route bordée de longs arbres
 maigres portant et des paquets de verdure. Cette
 allée me remet en mémoire un paysage d'Hobbéma, vu
 à la National Gallery, à Londres. Je jouis de sentir un
@@ -364,7 +364,7 @@ au loin, dans les rizières. Les femmes, pour saluer,
 détournent la tête et abaissent leur ombrelle, leur
 bizarre ombrelle plane, de couleur claire. Des petites
 filles, des vieillards s'agenouillent; une femme s'accroupit dans l'ornière, enveloppant son enfant de ses
-bras comme pour le protéger contre le méchant Européen... On s'étonne, quand on est ici depuis peu de
+bras comme pour le protéger contre le méchant [p. 14] Européen... On s'étonne, quand on est ici depuis peu de
 temps, de l'attitude si humble des indigènes: j'ai été
 surpris, l'autre jour, de voir un Javanais s'agenouiller
 devant moi pour me remettre une lettre d'un haut fonctionnaire. Cette servilité de toute une race produit une
@@ -394,7 +394,7 @@ foncé aux feuilles luisantes alternent avec les bouquets
 vert clair de bambous très hauts. Puis c'est une allée
 charmante, bordée et comme recouverte de plantes portant de longues clochettes blanches. Ensuite commence
 
-la forêt. Véritable forêt vierge, où l'on s'étonne que
+[p. 15] la forêt. Véritable forêt vierge, où l'on s'étonne que
 l'homme ait pu percer une route. C'est à gauche et à
 droite un fouillis de plantes et d'arbres. De magnifiques
 fougères arborescentes, si gracieuses, des arbres
@@ -426,7 +426,7 @@ rocheuses constituant le cratère, si bien qu'une brèche
 s'est faite, par laquelle la route conduit directement à
 la région brûlante.
 
-L'ardeur du volcan s'est bien atténuée depuis l'éruption. Nous attachons nos chevaux, et nous nous promenons à pied parmi les étranges phénomènes volcaniques,
+[p. 16] L'ardeur du volcan s'est bien atténuée depuis l'éruption. Nous attachons nos chevaux, et nous nous promenons à pied parmi les étranges phénomènes volcaniques,
 précédés par le guide qui connaît les sentiers où la
 terre, moins chaude qu'ailleurs, ne brûle pas les souliers. Des champs de cendre grise; des champs de soufre
 d'un beau jaune; de petites mares dont l'eau bout; des
@@ -456,7 +456,7 @@ laprès-midi, pendant qu'au dehors l'orage éclate, et
 que de véritables torrents tombent du ciel noir de
 nuages.
 
-Ce matin, avant de quitter Garoet, je fais en voiture
+[p. 17] Ce matin, avant de quitter Garoet, je fais en voiture
 une délicieuse excursion, par des chemins ombragés,
 jusqu'à Sitoe Bagendit. C'est un minuscule village de
 pêcheurs, situé au bord d'un petit lac. Je prends un
@@ -482,7 +482,7 @@ pour visiter le Boro Boedoer.
 Vers cinq heures du matin, je quitte Djokjakarta,
 ville royale, chef-lieu d'une principauté indigène.
 
-Ma somptueuse voiture, commandée à l'Hôtel (pour
+[p. 18] Ma somptueuse voiture, commandée à l'Hôtel (pour
 14 florins, 28 francs), est traînée par quatre chevaux
 attelés à la Daumont; un cocher sur le siège, un groom
 par derrière. Il y a trente-six kilomètres à faire pour
@@ -517,7 +517,7 @@ il est actuellement en réparations, et tellement couvert
 d'échafaudages qu'on le voit fort mal; à peine peut-on
 pénétrer en une cellule sombre où on distingue difficilement les statues en marbre blanc d'un très beau
 
-Bouddha, et de deux princes, grandeur naturelle, placés
+[p. 19] Bouddha, et de deux princes, grandeur naturelle, placés
 sous sa bénédiction.
 
 La première impression que fait le Boro Boedoer,
@@ -550,7 +550,7 @@ possibles du mot, beau d'une beauté classique et d'une
 beauté orientale, beau d'immensité, de légèreté, de
 blancheur, de poésie. — Le temple de Madura, dans le
 
-sud de l'Inde, est beau aussi à sa manière, expression
+[p. 20] sud de l'Inde, est beau aussi à sa manière, expression
 puissante et complexe de la plus mystérieuse des races,
 de la plus étrange des religions. — Je ne puis trouver
 au Boro Boedoer aucun de ces genres de beauté. (1)
@@ -582,7 +582,7 @@ incomparablement plus forte: le temple si bien conservé d'Angkor
 Wat aussi bien que les prodigieux monuments d'Angkor Thom tout
 envahis par la forêt.
 
-certaines scènes de prédication: le Bouddha, la tête
+[p. 21] certaines scènes de prédication: le Bouddha, la tête
 ceinte d'une auréole, prononce des paroles de douceur,
 de résignation; ses auditeurs l'écoutent, le visage transfiguré; ils jouissent des paroles du Maître, en une pieuse
 extase, les yeux mi-clos; leur volupté mystique est
@@ -614,7 +614,7 @@ tombants: symbole exprimant admirablement un profond sentiment bouddhique, un pr
 
 humain, la lassitude devant la vie, le désir du repos
 
-définitif, l'espoir de l''anéantissement conçu comme la
+[p. 22] définitif, l'espoir de l''anéantissement conçu comme la
 récompense suprême... — Quant au Bouddha que renferme la grande coupole du sommet, il est presque
 informe, volontairement inachevé: est-ce une façon
 d'exprimer avec force l'impuissance de l'homme à se
@@ -641,7 +641,7 @@ Cependant, à bien des détails, on peut s'apercevoir
 que ce temple, sincère à sa manière, est l'œuvre de disciples lointains du Maître; que beaucoup de temps s'est
 écoulé entre son apparition terrestre et l'œuvre destinée
 
-à la célébrer. Avec le temps la religion s'est cléricalisée: le Boro Boedoer est encore une œuvre religieuse,
+[p. 23] à la célébrer. Avec le temps la religion s'est cléricalisée: le Boro Boedoer est encore une œuvre religieuse,
 c'est déjà une œuvre cléricale. Les bas-reliefs rappelant
 la vie humaine de Bouddha sont moins nombreux que
 les scènes glorifiant le Dieu: limitation de la vie du
@@ -673,7 +673,7 @@ moi une sympathie étrange pour ces ruines pleines de
 souvenirs. J'éprouve un très vif plaisir à me promener,
 tout seul, entre les bas-reliefs des galeries, à monter
 
-jusqu'au sommet de la plus haute coupole. D'ici on distingue mieux la lamentable décrépitude du pauvre
+[p. 24] jusqu'au sommet de la plus haute coupole. D'ici on distingue mieux la lamentable décrépitude du pauvre
 temple abandonné. L'impression est mélancolique,
 presque douloureuse. Les Javanais, devenus mahométans, ont oublié entièrement leur religion ancienne; le
 Bouddhisme est mort à Java. Le temps triomphe des
@@ -702,7 +702,7 @@ l'âme cachée des amitiés intellectuelles qui rapprochent
 
 Herr ;
 
-les meilleurs d'entre nous. Elle constate l'immensité de
+[p. 25] les meilleurs d'entre nous. Elle constate l'immensité de
 l'Univers; elle découvre en l'homme le besoin d'étendre
 infiniment sa personnalité finie par la connaissance et
 par l'amour. Elle unit l'homme à l'Univers par la science,
@@ -730,7 +730,7 @@ Arabes; des Chinois; une petite mariée chinoise, bien
 drôle en sa robe bleu clair et rose saumon, couverte de
 fantastiques broderies.
 
-A Pasoeroean je prends une voiture pour Poespo. La
+[p. 26] A Pasoeroean je prends une voiture pour Poespo. La
 petite voiture file très vite en plaine, sur une large
 route, entre de beaux arbres que mon guide nomme
 des tamarindes: c'est une admirable voûte de verdure,
@@ -761,7 +761,7 @@ le riz. Les prêtres craignaient que, fixée au sol par la
 culture du riz, la peuplade hindouiste ne fût obligée
 d'accepter la religion des vainqueurs. Maintenant les
 
-Tengérèses vivent tranquilles dans leurs montagnes, le
+[p. 27] Tengérèses vivent tranquilles dans leurs montagnes, le
 commandement antique a perdu son sens: tous cependant continuent à lui obéir, à remplacer la culture
 habituelle du riz par la culture des légumes, extraordinaire à Java.
 
@@ -792,7 +792,7 @@ en Europe, ont été reçus par la reine de Hollande...
 Les princes, les princesses et moi, nous nous faisons,
 en arrivant à table, de cérémonieuses révérences. Ils
 
-ont le visage brun, l'air assez intelligent; ils sont vêtus
+[p. 28] ont le visage brun, l'air assez intelligent; ils sont vêtus
 d'étoffes blanches, drapées d'une façon originale, qui
 n'est ni tout à fait européenne, ni tout à fait indigène.
 La princesse la plus âgée a le visage un peu trop
@@ -825,7 +825,7 @@ meilleur des Indes néerlandaises. — La température
 est très fraîche. On quitte le costume de toile blanche
 pour des vêtements plus chauds. IL y a des vitres aux
 
-fenêtres; le lit a deux draps, des couvertures, un seul
+[p. 29] fenêtres; le lit a deux draps, des couvertures, un seul
 traversin, comme en Europe.
 
 Le soir, en attendant le dîner, les pensionnaires de
@@ -857,7 +857,7 @@ une vue aussi étendue.
 
 .
 
-Les chevaux de l'hôtel étant tous loués, je n'irai que
+[p. 30] Les chevaux de l'hôtel étant tous loués, je n'irai que
 demain au Bromo. Je profite de la journée libre pour me
 promener à pied dans les environs de Tosari. Je prends
 un guide pour me mener au village indigène de Ngadivono. Mais ce guide a une singulière façon de guider:
@@ -887,7 +887,7 @@ Tosari; deux paysannes portant des légumes s'y rendent aussi. Me montrant un va
 passe, elles me parlent en malais; je leur réponds en
 français. Nous échangeons ainsi quelques phrases sans.
 
-nous comprendre. Puis, sentant tout d'un coup le
+[p. 31] nous comprendre. Puis, sentant tout d'un coup le
 comique de la situation et nous amusant à nous découvrir si éloignés les uns des autres, nous nous mettons à
 rire ensemble.
 
@@ -919,7 +919,7 @@ Sable. D'en bas le spectacle est encore fort imposant;
 imposant d'une autre manière: on perçoit l'énormité
 des volcans que tout à l'heure on imaginait seulement,
 
-Remonté à cheval, je passe entre le Batok, aux flancs
+[p. 32] Remonté à cheval, je passe entre le Batok, aux flancs
 tout boursouflés, et la paroi rocheuse, presque à pic,
 étrangement verdâtre, qui domine et entoure la Mer de
 Sable. Grisé par la joie des impressions rares que
@@ -953,7 +953,7 @@ Je me mets à penser que si j'avais en moil'âme pieuse
 et craintive et l'imagination mystique d'un homme du
 moyen-âge, je serais terrifié sans doute à la vue de ce
 
-cratère: je croirais découvrir à mes pieds une. des
+[p. 33] cratère: je croirais découvrir à mes pieds une. des
 ouvertures de cet enfer, où, par la volonté du Dieu
 d'amour, brûle éternellement l'innombrable foule des
 damnés.
@@ -982,7 +982,7 @@ fait penser que l'homme est, après tout, supérieur à
 l'immense Nature, plus intelligent, plus aimable qu'elle,
 quand il s'efforce de comprendre tout le réel par la
 
-science, quand il travaille à diminuer la souffrance
+[p. 34] science, quand il travaille à diminuer la souffrance
 à accroître la joie de quelques-uns des êtres qui participent à La vie de l'Univers.
 Quelques remarques sur la colonisation
 hollandaise
@@ -1010,7 +1010,7 @@ militairement et économiquement faible est destiné à
 être le sujet d'un peuple européen militairement et
 économiquement fort. Si le fait de la colonisation est
 
-provisoirement inévitable, c'est par des réformes précises réalisables progressivement, non par l'espérance
+[p. 35] provisoirement inévitable, c'est par des réformes précises réalisables progressivement, non par l'espérance
 vague d'une lointaine révolution totale, qu'on peut travailler à libérer les indigènes, comme le réclame la
 justice. Il faut, par conséquent, s'intéresser au détail des
 problèmes coloniaux, étudier toutes les théories coloniales, tous les faits coloniaux. Alors seulement, connaissant ce qui est, on pourra tenter utilement de
@@ -1033,7 +1033,7 @@ cultures, sucre, tabac, thé, indigo, fut peu à peu limité
 à la culture du café. — Organisation économique singulière, à la fois étatiste, puisqu'elle réserve à l'État le
 monopole d'un certain commerce, — et antidémocratique, puisqu'elle repose sur l'oppression des travailleurs contraints de travailler à trop bas prix. Il est
 curieux cependant d'observer que la population, sous
-ce régime qui devait, semble-t-il, la ruiner et l'affaiblir, s'est, au contraire, prodigieusement accrue, et
+ce régime qui devait, semble-t-il, la ruiner et [p. 36] l'affaiblir, s'est, au contraire, prodigieusement accrue, et
 même enrichie: tant sont grands les avantages économiques d'une organisation méthodique du travail social.
 Si ce régime étatiste eût été en même temps démocratique, si les sommes énormes confisquées par la Hollande avaient été employées au bénéfice des travailleurs
 indigènes, la situation des Javanais en eût été très vite
@@ -1065,7 +1065,7 @@ comment se juxtaposent en un tel système l'intervention
 
 de l'État, défenseur des droits de la collectivité et des
 
-droits des indigènes, et la libre activité individuelle des
+[p. 37] droits des indigènes, et la libre activité individuelle des
 colons; nous aurons intérêt à étudier ces formes de
 propriétés relatives, limitées, temporaires, pour les
 introduire peu à peu chez nous, à mesure que se révélera
@@ -1095,7 +1095,7 @@ conditions de leur développement, l'influence des terrains
 et des engrais, les maladies et les remèdes. L'État et
 les particuliers se sont associés pour cette œuvre: les
 
-planteurs paient un tiers des dépenses du Jardin de
+[p. 38] planteurs paient un tiers des dépenses du Jardin de
 Buitenzorg; l'État fournit aux planteurs des semences,
 des boutures, leur avance même parfois des capitaux.
 Par cette habile politique coloniale, les Hollandais ont
@@ -1127,7 +1127,7 @@ des nouveaux traités: qui sait, se demandaient certains
 Hollandais, si l'ambitieux Japon n'acceptera pas un
 jour une telle prière, et ne trouvera pas, dans la protection de ces nouveaux nationaux, un prétexte pour
 
-s'emparer avec sa flotte excellente de l'île mal défendue?.. — Ainsi l'admirable colonie d'autrefois
+[p. 39] s'emparer avec sa flotte excellente de l'île mal défendue?.. — Ainsi l'admirable colonie d'autrefois
 décline, mais à la suite d'événements de politique et
 d'économie mondiales, sur lesquels les Hollandais ne
 peuvent rien. Ce n'est pas la faute, en tout cas, de leur
@@ -1154,7 +1154,7 @@ comme à Java; qu'ils soient protégés dans leurs propriétés individuelles ou
 (1) « A l'époque actuelle, une colonie ne saurait être qu'un marché
 privilégié de vente et d'achat. » Capitaine Fernand Bernard. L'IndoChine (page 208).
 
-qu'ils soient gouvernés par des administrateurs de leur
+[p. 40] qu'ils soient gouvernés par des administrateurs de leur
 race, dirigés eux-mêmes par des Européens connaissant
 leur langue et leurs usages, comme à Java; qu'ils soient
 jugés, au moins en première instance, par des juges de
@@ -1176,13 +1176,13 @@ contribuera à avancer l'heure où toutes les nations
 
 (1) En Indo-Chine française, par exemple.
 
-Le courrier que l'on va lire était composé à l'impri-
+[p. 42] Le courrier que l'on va lire était composé à l'impri-
 ; merie depuis plus de trois mois; je tenais beaucoup à le
 Jaire passer dans un cahier qui fût tout de courriers; je
 suis particulièrement heureux de le joindre au courrier
 de Challaye et de publier les deux ensemble.
 
-Considérations sur les causes de la grandeur et de
+[p. 43] Considérations sur les causes de la grandeur et de
 la décadence de l'antisémitisme en Algérie
 
 Avant 1898 les six députés algériens sont républicains. En 1898, deux seulement sontréélus, MM. Étienne
@@ -1199,7 +1199,7 @@ prestige de M. Dominique Bertagna, maire de Bône.
 Quant aux quatre autres candidats républicains, ils
 étaient blackboulés par les candidats antijuifs. A Constantine, M. Morinaud battait M. Cuttoli, qui avait
 essayé de prendre la succession de M. Thomson; à
-Oran, M. Firmin Faure l'emportait sur M. SaintGermain, député sortant; à Alger (deuxième circonsceription), M. Marchal triomphait de M. Mauguin, ancien
+Oran, M. Firmin Faure l'emportait sur M. SaintGermain, député sortant; à Alger (deuxième [p. 44] circonsceription), M. Marchal triomphait de M. Mauguin, ancien
 sénateur, qui se présentait à la place de M. Bourlier,
 député sortant; et dans la première circonscription
 M. Édouard Drumont écrasait M. Samary, député sortant de nuance antisémite modérée, et M. Bertrand,
@@ -1230,7 +1230,7 @@ montrer, — dans une deuxième partie, — comment les
 premières se sont disloquées, dispersées, émiettées,
 tandis que les secondes grossissaient sans cesse des
 
-défections ennemies, se groupaient, se rassemblaient,
+[p. 45] défections ennemies, se groupaient, se rassemblaient,
 
 se disciplinaient, prêtes enfin pour l'assaut.
 
@@ -1258,7 +1258,7 @@ les voix judaïsantes et selon toute apparence le docteur Gieure, qui arrivait e
 candidat antisémite dont personne n'ignore l'esprit
 républicain, refusa de se désister en faveur de M.Gieure
 
-qui passait, à juste titre sans doute, pour clérical. Et
+[p. 46] qui passait, à juste titre sans doute, pour clérical. Et
 de la sorte M. César Trouin, candidat républicain,
 passa assez facilement. — Peut-être même ne suffit-il
 pas d'affirmer que l'idée cléricale a peu de faveur en
@@ -1287,7 +1287,7 @@ leçons du pasteur. Faut-il d'autres faits? Les candidats
 antijuifs sont parfois eux-mêmes des libres penseurs, et
 leurs actes s'accordent avec leurs principes. Exemple:
 
-M. Morinaud, ancien député de Constantine, s'est marié
+M. [p. 47] Morinaud, ancien député de Constantine, s'est marié
 civilement, et ses enfants n'ont pas reçu le baptème.
 En somme, une expérience même superficielle permet
 de constater que le Français d'Algérie n'est pas clérical,
@@ -1315,7 +1315,7 @@ tous les Français, du moins est-ce un acheminement
 vers la pensée républicaine ou, si l'on veut, comme un
 premier balbutiement de l'idéal démocratique.
 
-Il faut donc admettre ce qu'en France on a nié passionnément, c'est que la très grosse majorité des antijuifs était républicaine. Le noyau antijuif n'était pas
+[p. 48] Il faut donc admettre ce qu'en France on a nié passionnément, c'est que la très grosse majorité des antijuifs était républicaine. Le noyau antijuif n'était pas
 formé de cléricaux, auxquels les républicains se seraient
 adjoints; au contraire il était formé de républicains
 et renforcé de quelques éléments cléricaux. Et il ne
@@ -1341,7 +1341,7 @@ changeant de rubrique, devenaient des antisémites. Le
 succès dépassa les espérances, la France effrayée
 nomma M. Lépine gouverneur, avec mission de réagir.
 
-Mais le courant antijuif était déjà si fort qu'il semblait
+[p. 49] Mais le courant antijuif était déjà si fort qu'il semblait
 
 bien qu'on ne pourrait plus ni l'arrêter ni l'endiguer.
 Le parti radical était donc devenu le parti antisémite,
@@ -1371,7 +1371,7 @@ leur assure une caisse toujours alimentée, et ils ne
 manquent pas de cet argent, qui est le nerf de la lutte
 électorale. Les républicains judaïsants ne l'ignorent pas,
 
-et aujourd'hui ils demandent eux-mêmes, tout comme
+[p. 50] et aujourd'hui ils demandent eux-mêmes, tout comme
 les antijuifs, que les droits des Gonsistoires soient
 réduits à ceux des conseils de fabrique chez les catholiques. C'est ce que M. Colin, élu député d'Alger contre
 M. Édouard Drumont, sur un programme républicain, a
@@ -1399,7 +1399,7 @@ Saint-Eugéne et d'Alger l'agglomération urbaine cornue en France
 sous le nom d'Alger, Saint-Eugène étant au nord, Mustapha au sud.
 Saint-Eugène a près de 1.000 électeurs, Mustapha environ 6.000,
 
-fonda des journaux pour soutenir que les Juifs étaient,
+[p. 51] fonda des journaux pour soutenir que les Juifs étaient,
 en Algérie comme en France, les principaux détenteurs
 de la richesse, et que la lutte contre eux était la latte
 des petits contre les grands, des prolétaires contre le
@@ -1430,7 +1430,7 @@ court vous le chercher chez son collègue du coin. Il
 ressemble à ces Orientaux, à ces Hindous, que l'on
 voit passer par les rues d'Alger, un ballot sur l'épaule.
 
-Ils vous accostent, et, même si vous n'avez nulle envie
+[p. 52] Ils vous accostent, et, même si vous n'avez nulle envie
 d'acheter, ils déplient leur paquet et font miroiter à vos
 yeux l'éclat des soieries, les ciselures des vases de
 cuivre, la nacre des coffrets de santal, l'or et l'argent
@@ -1459,7 +1459,7 @@ exalté; car l'antijuif se sert chez le Juif. Et dès lors, estce merveille si l
 antijuifs? Le commerçant est antijuif, parce que le Juif.
 est un concurrent; il serait antiitalien, antiespagnol,
 
-antimaltais, si la concurrence lui venait de l'Italien, de
+[p. 53] antimaltais, si la concurrence lui venait de l'Italien, de
 l'Espagnol, du Maltais. La rivalité de métier le rend
 antisémite, comme elle le rend antimoutchou. Mais
 avez-vous entendu parler des Moutchous? Le Moutchou
@@ -1492,7 +1492,7 @@ Si de la ville vous passez au village et à la ferme, de
 chez le marchand chez le colon, vous trouvez toujours
 le mème sentiment de haine pour l'Israélite. Sur les
 
-coteaux du Sahel, dans les plaines grasses dela Mitidja
+[p. 54] coteaux du Sahel, dans les plaines grasses dela Mitidja
 et du Chéliff, sur la Hammada des Hauts Plateaux, partout en un mot l'antisémitisme pousse aussi dru que le
 blé, la vigne ou l'alfa. Et ici encore ce sont des raisons
 d'ordre économique qui expliqueront cette floraison des
@@ -1518,7 +1518,7 @@ devoir rapporter davantage: hier celle de la vigne,
 demain celle du géranium. Qu'il y ait mévente, il ne
 peut se rattraper sur l'orge ou sur le blé, puisqu'il n'en
 
-a pas semé. Quant au colon des Hauts Plateaux, qui
+[p. 55] a pas semé. Quant au colon des Hauts Plateaux, qui
 s'occupe surtout de l'élevage des moutons, il redoute
 sans cesse, avec les maladies et le froid qui tuent les
 troupeaux, quelque mesure administrative comme la
@@ -1548,7 +1548,7 @@ plus divers: ouvriers dans les manufactures, ouvriers
 
 ; agricoles, pêcheurs, charretiers, garçons de café,
 
-employés de commerce, petits et gros patrons, ils font
+[p. 56] employés de commerce, petits et gros patrons, ils font
 aux Français d'origine une concurrence de tous les instants. Les Italiens, dont les colonies couvrent les côtes
 algérienne et tunisienne, se consacrent plus volontiers
 à la pêche, dont ils ont en quelque façon le monopole.
@@ -1575,7 +1575,7 @@ l'intérêt personnel l'exalte.
 
 Personne n'ignore le profond attachement des Espagnols et des Italiens au catholicisme. Chez eux le sentiment religieux s'exaspère jusqu'au délire, et la superstition ne connaît pas de limites. Les prêtres français en
 
-sourient, à leurs heures; et je n'ai pas oublié la confidence attristée de l'un d'eux. Nous étions sur la colline
+[p. 57] sourient, à leurs heures; et je n'ai pas oublié la confidence attristée de l'un d'eux. Nous étions sur la colline
 d'Hippone; derrière nous se dressait la nouvelle église
 dédiée à saint Augustin; à gauche, dans le lointain,
 l'Edough barrait l'horizon d'une ligne aux nuances
@@ -1604,7 +1604,7 @@ tout cas ils sont aussi religieux. Un fait ofliciel le mettra pleinement en lumi
 très connu à Malte, M. Enrico Zamith, un article de
 protestation contre la formule du serment qu'avait
 
-prêté Édouard VII. Et savez-vous pourquoi? Parce que
+[p. 58] prêté Édouard VII. Et savez-vous pourquoi? Parce que
 cette formule, vieille de plusieurs siècles, contient quelques mots de bläme à l'adresse du catholicisme. —
 Ainsi Espagnols, Italiens, Maltais, sont profondément
 catholiques, et sans doute il faut y voir la cause de leur
@@ -1633,7 +1633,7 @@ Périllier l'a rappelé à ceux qui auraient été tentés de
 l'oublier, et l'on sait la panique qu'il jeta parmi les
 immigrés, jusqu'au seuil du désert. Ainsi s'explique
 
-aisément lanecdote que conta la Dépéche algrérienne. Au lendemain des dernières élections législatives, un fonctionnaire surprit sa bonne, une Espagnole,
+[p. 59] aisément lanecdote que conta la Dépéche algrérienne. Au lendemain des dernières élections législatives, un fonctionnaire surprit sa bonne, une Espagnole,
 qui pleurait et gémissait. Il lui en demanda la raison,
 et la pauvre petite répondit en sanglotant: « C'est qu'il
 faut que je vous quitte. On m'a dit que si M. Colin était
@@ -1662,7 +1662,7 @@ en agissant sur lopinion. Un parti ne devient fort, en
 "effet, que s'il donne l'illusion de la force, s'il paraît
 répondre aux sentiments et aux vœux de la nation.
 
-Aussi s'efforce-t-on de provoquer des manifestations
+[p. 60] Aussi s'efforce-t-on de provoquer des manifestations
 publiques, dont le retentissement sera considérable.
 Bien des gens qui seraient restés indifférents, sont ainsi
 gagnés à la cause et se transforment en fanatiques et
@@ -1693,7 +1693,7 @@ Italiens, des Espagnols, dont quelques-uns venaient à
 peine de débarquer, qui rugissaient ainsi leur haine du
 Juif. C'étaient eux qui défonçaient et dévalisaient les
 
-magasins des « sales youpins c'étaient eux, qui, en
+[p. 61] magasins des « sales youpins c'étaient eux, qui, en
 plein jour, sur la place du Gouvernement, insultaient
 le colonel Demassieux, aujourd'hui général directeur de
 Fontainebleau; c'étaient eux qui pillaient les devantures
@@ -1722,7 +1722,7 @@ clairsemées: les Juifs, un petit nombre de Français, et
 dans certaines villes, par suite de circonstances spéciales, quelques naturalisés.
 
 Jusqu'alors les Juifs avaient été divisés. Ils se partageaient en deux « cçofs dont l'un votait avec les
-opportunistes, l'autre avec les radicaux. Mais, à l'approche du danger, ils écoutèrent les conseils des Consistoires, qui prêchaient l'apaisement, et ils s'unirent
+opportunistes, l'autre avec les radicaux. Mais, à l'approche du danger, ils écoutèrent les conseils des [p. 62] Consistoires, qui prêchaient l'apaisement, et ils s'unirent
 contre le danger commun. Sans doute il y eut quelques
 trahisons, et l'on vit par exemple à Alger un Moïse Chaloum signer des articles à l'Antijuif. Mais ces désertions restèrent isolées, et les suffrages israélites allèrent
 aux candidats judaïsants: le « bloc » juif ne fut pas
@@ -1752,7 +1752,7 @@ Le dénombrement des forces en présence est suffisamment suggestif, La victoire
 En 1898, aux élections législatives, ils remportent un
 succès sans précédent; et les élections municipales de
 
-1900 achèvent leur triomphe. — Arrive 1902, et c'est,
+1900 [p. 63] achèvent leur triomphe. — Arrive 1902, et c'est,
 d'un coup, l'écrasement: la France en fut interloquée,
 
 en Algérie on le prévoyait, Pourquoi?
@@ -1778,7 +1778,7 @@ M. Max Régis l'attaqua à plusieurs reprises dans son
 journal, l'Antijuif. M. Morinaud, à son tour, ne tardait
 pas à suivre l'exemple de M. Marchal: l'ancien chef du
 
-parti radical de Constantine comprit qu'il risquait de
+[p. 64] parti radical de Constantine comprit qu'il risquait de
 perdre son prestige à marcher dans le sillage de
 M. Drumont, de M. Firmin Faure, des réactionnaires,
 majorité. D'ailleurs la nouvelle tactique de M. Morinaud
@@ -1807,7 +1807,7 @@ apprenant que cette fois on va l'arrêter, il s'enfuit à
 bord d'une balancelle et gagna l'Espagne. Surviennent
 les élections municipales de 1900; la liste antijuive est
 
-Régis en queue. La mairie revenait naturellement à
+[p. 65] Régis en queue. La mairie revenait naturellement à
 M. Voinot; mais « lexilé d'Alicante » commençait à
 regretter Alger; la « nostalgérie » le prenait. Bientôt
 l'Antijuif publia une lettre où M. Max Régis suppliait
@@ -1833,7 +1833,7 @@ et, se séparant bruyamment, il fonda L'Étendard antiJuif, où, sans recourir �
 
 (1) En Algérie, les maires reçoivent des honoraires, celui d'Alger
 
-l'ancien maire. Il lui rappela son échec contre Allemane, à une époque où le nationalisme était triomphant; sa couardise et sa fuite devant Laberdesque,
+[p. 66] l'ancien maire. Il lui rappela son échec contre Allemane, à une époque où le nationalisme était triomphant; sa couardise et sa fuite devant Laberdesque,
 qui fut réduit à le suivre à Paris pour l'obliger à croiser
 le fer. Il insista sur les promesses que M. Régis n'avait
 jamais tenues: à Alger promesse de ne jamais demander une charge, fût-ce de garde-champèêtre; à Alicante,
@@ -1863,7 +1863,7 @@ antisémites essayèrent-ils de le retenir; diffamés eux
 aussi, ils ripostèrent. Un antijuif de la première heure,
 M. Mallebay, directeur du Turco, et ami personnel de
 
-Max Régis, fut vilipendé par le directeur de l'Antijuif
+[p. 67] Max Régis, fut vilipendé par le directeur de l'Antijuif
 et répliqua vertement. Louis Régis lui-même, écœuré de
 la campagne que menait son frère contre M. Voinot,
 écrivit à ce dernier une lettre ouverte pour l'assurer de
@@ -1888,7 +1888,7 @@ commence à sentir les bienfaits de l'ordre: la rue est
 libre. Et les républicains, les Algériens, les Français de
 cœur se ressaisissent: contre l'antisémitisme ils défendent la République, l'Algérie, la France.
 
-Les républicains sont debout: opportunistes et radicaux, ils se savent trahis; car ils ont vu leurs députés à
+[p. 68] Les républicains sont debout: opportunistes et radicaux, ils se savent trahis; car ils ont vu leurs députés à
 l'œuvre. M. Firmin Faure et M. Édouard Drumont luttent
 sans merci contre le gouvernement; quant à MM. Marchal et Morinaud, ils s'exercent à un jeu de bascule:
 aujourd'hui ils flattent la Droite, le lendemain ils prodiguent leurs sourires à la Gauche. Les premiers sont
@@ -1912,7 +1912,7 @@ du Peuple » à Alger, la « Chambrée républicaine » à
 Mustapha, rassemblent les forces ouvrières, si bien
 qu'en 1902 l'élément socialiste sera représenté à l'assemblée municipale par quelques conseillers et un
 
-adjoint. — Autour de l'idée républicaine tous les républicains se sont groupés; elle va triompher.
+[p. 69] adjoint. — Autour de l'idée républicaine tous les républicains se sont groupés; elle va triompher.
 
 Mais la République n'était pas seule en cause; le
 combat se livrait aussi au nom de l'Algérie. Marchands
@@ -1940,7 +1940,7 @@ indigènes, profitent de cette manne bienfaisante, partout, dans les villes de l
 l'intérieur, sous les palmeraies des oasis. Et voilà que
 soudain les troubles de 1898 chassèrent les touristes.
 
-En quelques jours les hôtels de Mustapha et d'Alger se
+[p. 70] En quelques jours les hôtels de Mustapha et d'Alger se
 trouvèrent vidés; les hiverneurs fuyaient des villes où
 la sécurité était si incertaine qu'il fallait en occuper les
 places et les avenues militairement. Ce départ inattendu
@@ -1970,7 +1970,7 @@ délégué financier, élu sur le programme antijuif, me
 disait quelques jours avant les élections législatives de
 1902: « Je ne voterai pas pour M. Drumont; il me
 
-naît rien aux affaires du pays. » Le délégué avait
+[p. 71] naît rien aux affaires du pays. » Le délégué avait
 raison; mais il pouvait ajouter que MM. Marchal et
 Morinaud connaissaient bien les choses de l'Algérie; et
 que pourtant les résultats de leur intervention étaient
@@ -1997,7 +1997,7 @@ court, n'atteint pas la cheville: et ils marchent, chaussés de ces « alpargate
 -cou-de-pied et les orteils. Quelques-uns ont un châle
 sur les épaules. Ce sont des « pataouètes » où Espagnols
 
-nouvellement débarqués: sous peu, ils deviendront des
+[p. 72] nouvellement débarqués: sous peu, ils deviendront des
 citoyens français. A Philippeville, à Bône, ce sont plutôt
 ) des Italiens qui viennent s'établir, mêlés de Maltais. Et
 partout ils trouvent des compatriotes déjà installés: la
@@ -2021,7 +2021,7 @@ métropole. De la sorte l'élite et la masse de la jeunesse
 se familiariseraient avec les mœurs et les institutions de
 la France: l'âme algérienne resterait l'âme française.
 
-Mais ces projets n'ont pas prévalu: ils lésaient, l'un les
+[p. 73] Mais ces projets n'ont pas prévalu: ils lésaient, l'un les
 intérêts des particuliers, l'autre les intérêts de l'État.
 On s'est rejeté alors sur l'Enseignement primaire, on
 s'est reposé sur l'instituteur du soin d'assimiler les
@@ -2049,7 +2049,7 @@ militaire même, accéléra encore son progrès.
 
 A Alger, dès 1901, les ouvriers français se ressentirent vivement de la concurrence des étrangers et des
 
-- indigènes. Les entrepreneurs embauchaient de préférence des Espagnols et des Italiens, des Arabes et des
+- indigènes. Les entrepreneurs embauchaient de [p. 74] préférence des Espagnols et des Italiens, des Arabes et des
 Kabyles, gens sobres et accoutumés à une vie de
 misère et de privations. En même temps les travaux se
 faisaient rares; il en résulta que plusieurs centaines de
@@ -2081,7 +2081,7 @@ vins de coteaux se vendaient, d'aïlleurs péniblement et
 à des prix à peine rémunérateurs, en revanche les vins
 de plaine ne trouvaient pas d'acquéreur. La surproduction des vignobles est aussi funeste à la population des
 
-campagnes que la surproduction industrielle à la population des villes. Pas de transactions. Aussi, à demi
+[p. 75] campagnes que la surproduction industrielle à la population des villes. Pas de transactions. Aussi, à demi
 ruiné, sans avances, le colon algérien se trouve-t-il
 réduit à solliciter des emprunts. Des conférences s'organisent; on s'adresse à la bienveillance du gouvernement, on le prie d'intervenir auprès des sociétés financières, de développer le crédit agricole. Plus d'attitudes
 arrogantes, plus d'opposition systématique, plus d'antisémitisme. On se repent d'avoir lutté, on se reprend, on
@@ -2105,7 +2105,7 @@ audience. Cependant les élections approchaient, le
 projet de loi fut ajourné. Mais la menace n'avait pas
 disparu; et les naturalisés se convainquirent aisément
 
-que, s'ils ne votaient pas pour les candidats républicains, le rapport serait repris à la session de la législature suivante. Aussi la crainte les détourna-t-elle de
+[p. 76] que, s'ils ne votaient pas pour les candidats républicains, le rapport serait repris à la session de la législature suivante. Aussi la crainte les détourna-t-elle de
 l'antisémitisme; antijuifs de cœur, ils se firent judaisants par intérêt.
 
 Une autre menace surgit enfin, plus générale celle-là,
@@ -2140,7 +2140,7 @@ ces formules simplistes: « A la porte les Juifs! » —
 
 telle amputation, en admettant qu'elle soit possible,
 
-aurait de conséquences fâcheuses? Aussi bien faut-il se
+[p. 77] aurait de conséquences fâcheuses? Aussi bien faut-il se
 garder de méconnaître que, pour être une cause de
 péril, les Juifs et les étrangers sont cependant utiles,
 indispensables même à l'Algérie. Les premiers y ont

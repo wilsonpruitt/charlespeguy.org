@@ -5,7 +5,7 @@ lang: fr
 title: "Les chants de l'âme réveillée"
 author: rene-salome
 isAvertissement: false
-wordCount: 11750
+wordCount: 10758
 ocrSource: "Existing charlespeguy.com vision OCR (raw/s14-c08-ocr.txt); ingested 2026-05-25"
 ---
 *les chants*
@@ -55,7 +55,7 @@ Encore émerveillées de ta voix qui s'est tue,
 Et je sens remonter de leur cœur à mon cœur
 Ton âme parfumée de modestes vertus.
 
-LA route fuit entre deux murs sous cette porte
+LA [p. 19] route fuit entre deux murs sous cette porte
 Monumentale, que la mousse et le lierre décorent
 Et dont tu entrevois les joints que le temps creuse.
 Par elle on pénétrait dans les allées mystérieuses
@@ -66,7 +66,7 @@ par les oraisons dès le matin bercées,
 
 *les chants*
 
-Ces âmes blanches se mêlaient aux cheminements
+[p. 20] Ces âmes blanches se mêlaient aux cheminements
 De la lumière parmi les sous-bois dormants
 Et à la voix des cloches, que le vent apporte...
 La route fuit entre deux murs sous cette porte.
@@ -97,7 +97,7 @@ Ta pensée ressaisit dans un regret soudain
 Les élévations des âmes innocentes
 Qui méditaient les oraisons le long des sentes
 
-Du parc, où elles oubliaient le commerce du monde.
+[p. 21] Du parc, où elles oubliaient le commerce du monde.
 Peut-être on y laissait danser et chanter des rondes
 Quelques élèves, demoiselles de qualité,
 Dont tu trouves en toi le fantôme gîté
@@ -109,7 +109,7 @@ Et nous gardons en vain des profanes rumeurs...
 
 Ce n'est plus ici la porte où le siècle meurt.
 
-UN instant détaché du livre grand ouvert,
+[p. 25] UN instant détaché du livre grand ouvert,
 Enfant je pense à toi dans ces heures d'hiver,
 Pendant que la rumeur lointaine de la ville
 Circule aux alentours, monotone et tranquille,
@@ -121,7 +121,7 @@ Que la bouillote chante et que craque la bûche...
 
 *les chants*
 
-Les contes que disait l'aïeule au coin des huches
+[p. 26] Les contes que disait l'aïeule au coin des huches
 Ce serait le moment de te les rappeler,
 Ce serait le moment de suivre les allées
 Qui mènent au donjon où dormit la princesse...
@@ -150,7 +150,7 @@ Car leur adresse est dans ton âme et dans tes doigts.
 
 Par ces heures d'hiver, enfant, je pense à toi.
 
-TA voix m'a réveillé de l'épaisse torpeur;
+[p. 29] TA voix m'a réveillé de l'épaisse torpeur;
 
 Plus douce que l'haleine innombrable des fleurs
 De la prairie connue où je courais enfant
@@ -160,7 +160,7 @@ Ta voix, ayant le fin murmure des fontaines
 
 *les chants*
 
-Qui jadis étaient fées, a cheminé en moi
+[p. 30] Qui jadis étaient fées, a cheminé en moi
 Et m'a réveillé dans une aube d'autrefois,
 Du temps où l'aube était une communiante.
 
@@ -177,7 +177,7 @@ Ta voix est le ruisseau de la jeune prairie...
 
 *Dans cette solitude...*
 
-DANS cette solitude et parmi ce silence,
+[p. 33] DANS cette solitude et parmi ce silence,
 Dans la buée d'hiver où pointe une espérance,
 Des âmes sont venues des lointaines années,
 Elles ont murmuré des chants graves et tendres
@@ -185,7 +185,7 @@ Et depuis je ne cesse plus de les entendre;
 
 *les chants*
 
-Dans le travail longtemps ingrat de nos journées,
+[p. 34] Dans le travail longtemps ingrat de nos journées,
 Dans nos peines toujours d'autres peines bornées,
 Des âmes sont venues des lointaines souffrances:
 Et les chants résolus qu'elles nous ont chantés
@@ -215,7 +215,7 @@ J'ai retrouvé les bonnes âmes d'autrefois:
 Elles m'ont conté la patience éternelle
 De ceux qui pourvoient aux nourritures charnelles;
 
-Dans la cité de démence et de désarroi,
+[p. 35] Dans la cité de démence et de désarroi,
 En de vieillots quartiers perdus sous des cieux cois,
 J'ai rencontré de fortes âmes d'artisans
 Qui m'ont conté leur vie pieusement étroite
@@ -243,7 +243,7 @@ Nous avons retrouvé les âmes de la Race.
 
 *Nous avons aimé...*
 
-NOUS avons aimé le silence de la maison,
+[p. 39] NOUS avons aimé le silence de la maison,
 Le défilé calme et régulier des saisons,
 Les travaux que l'on fait toujours aux mêmes heures,
 Les matins blancs, les volets clos, les jours qui meurent,
@@ -254,7 +254,7 @@ Cette absence de bruit, de tumulte et de gloire
 
 *les chants*
 
-Qui rend la vie si douce à l'ombre des clochers,
+[p. 40] Qui rend la vie si douce à l'ombre des clochers,
 Et les ombres qu'on voit lentement s'approcher
 Du pied de ces coteaux où se posent les yeux.
 
@@ -269,7 +269,7 @@ Et les germes à peine éclos de tant d'espoirs,
 Échappés aux douceurs des rêveries dormantes,
 Nous exerçons notre âme à souffrir les tourmentes.
 
-TU emploies au foyer tes journées et tes veilles
+TU emploies au foyer [p. 43] tes journées et tes veilles
 Afin que les vieux temps renaissent bien pareils
 En sagesse, en labeurs, en douce gravité,
 A ce que dans cette ombre ils ont toujours été,
@@ -280,7 +280,7 @@ Effleurant les meubles dociles de tes doigts
 
 *les chants*
 
-Qui sans cesse font l'ordre où les âmes se calment,
+[p. 44] Qui sans cesse font l'ordre où les âmes se calment,
 J'ai rêvé que moi, loin des foyers et des femmes,
 Je m'en allais avec des soldats en chantant
 Sur les routes les airs que l'on chantait du temps
@@ -308,7 +308,7 @@ Je sentais près de moi tes prières glisser.
 
 *Nous avons parlé...*
 
-NOUS avons parlé tous deux près de la bouilloire
+[p. 47] NOUS avons parlé tous deux près de la bouilloire
 Pendant qu'au loin régnait le silence du soir
 Sur le vieux pays dont les morts vivent en nous.
 La lumière filtrée venait baigner ta joue
@@ -321,7 +321,7 @@ Pendant que les foules s'enfonçaient dans la torpeur.
 
 *les chants*
 
-L'horloge ramenait la cadence des heures
+[p. 48] L'horloge ramenait la cadence des heures
 D'autrefois qui tintaient sur de mâles soucis;
 L'eau de la bouilloire faisait un récit
 Interminable de vieille dame édentée.
@@ -350,9 +350,9 @@ Pendant qu'au loin régnait le silence du soir
 Sur le vieux pays dont les âmes vivent en nous
 Et que la lumière filtrée baignait ta joue.
 
-Dans cette même salle…
+[p. 49] Dans cette même salle…
 
-Dans cette même salle où nous causons ce soir,
+[p. 51] Dans cette même salle où nous causons ce soir,
 Le soldat, qui fut un grand oncle, vint s'asseoir
 Près de la flamme, quelquefois, entre deux guerres.
 
@@ -363,7 +363,7 @@ Autour du soldat qui tisonne et grommelle?
 
 *les chants*
 
-Quelque grand mère tousse et mouche les chandelles;
+[p. 52] Quelque grand mère tousse et mouche les chandelles;
 Au jardin les rameaux chuchotent doucement;
 Dans son coin familier, le chien rêve en dormant
 Et s'éveille parfois lorsque le soldat jure…
@@ -377,9 +377,9 @@ Entrent vainqueurs dans les étranges capitales.
 
 La gloire à larges flots pénètre dans la salle.
 
-Jadis nous avons vu…
+[p. 53] Jadis nous avons vu…
 
-JADIS nous avons sous verre dans des cadres,
+[p. 55] JADIS nous avons sous verre dans des cadres,
 Au mur des chambres où vient le marchand de sable
 De bonne heure fermer les paupières d'enfants,
 Ces croix d'honneur que l'Empereur triomphant
@@ -392,7 +392,7 @@ Et qui le regardaient encore dans un songe.
 
 *les chants*
 
-A l'heure où l'enfant choit, léger, parmi les mondes
+[p. 56] A l'heure où l'enfant choit, léger, parmi les mondes
 Du sommeil, la croix du grand oncle militaire
 Lui apparaissait comme une étoile salutaire
 Qui sert de guide aux égarés dans la nuit close.
@@ -417,7 +417,7 @@ Parmi des bibelots de l'Inde et de la Chine.
 
 Bien d'autres soldats…
 
-BIEN d'autres soldats en des siècles plus lointains,
+[p. 59] BIEN d'autres soldats en des siècles plus lointains,
 En de vieux temps qui semblent des soleils éteints,
 Ont quitté ce logis pour s'en aller en guerre.
 Dans le livre où tu lis les choses de naguère
@@ -428,7 +428,7 @@ Ceux-là n'ont pas connu la vieillesse et la goutte
 
 *les chants*
 
-Dans un sûr logis, dans un fauteuil confortable
+[p. 60] Dans un sûr logis, dans un fauteuil confortable
 Et dans la considération des notables.
 Depuis qu'ils ont suivi leurs inquiets désirs,
 La maison qui n'avait pas les retenir,
@@ -460,7 +460,7 @@ Nous nous sentons si bien où nous sommes nés,
 Et travaillons, aimons, prions d'une âme égale.
 C'est par eux que paisiblement nos bourgs s'étalent
 
-Dans les nobles vallées ou sur les douces pentes
+[p. 61] Dans les nobles vallées ou sur les douces pentes
 Ou sur les flancs ondulés des plaines dormantes.
 Car c'est eux qui plus loin toujours ont écarté
 Les désirs convoitant nos champs et nos cités.
@@ -478,9 +478,9 @@ De chêne bien lustré s'argente de reflets,
 Et vois se redresser et marcher en cadence
 Les soldats d'autrefois vernis sur les faïences.
 
-Vous êtes retournée…
+[p. 63] Vous êtes retournée…
 
-VOUS êtes retournée au poste où Dieu vous mit
+[p. 65] VOUS êtes retournée au poste où Dieu vous mit
 Pour le garder nuit et jour contre l'ennemi
 Qui dévore vos sens, votre cœur, vos pensées.
 L'hiver dans la maison vous a cadenassée;
@@ -492,7 +492,7 @@ Vous hésitez devant les contraintes sévères.
 
 *les chants*
 
-Mais n'entendez-vous point parmi les voix d'hiver
+[p. 66] Mais n'entendez-vous point parmi les voix d'hiver
 Qui glissent sur les toits et dans la cheminée,
 D'autres voix prononçant, du fin fond des années,
 Des appels graves et des mots brefs de chef de guerre.
@@ -521,7 +521,7 @@ Les pieds en sang et qui ne peuvent plus aller,
 La blessure heurtée qui se rouvre et qui saigne,
 La mort obscure loin des paroisses chrétiennes
 
-Dans quelque fossé noir où la vase croupit...
+[p. 67] Dans quelque fossé noir où la vase croupit...
 Et les oiseaux de proie ont fait de la charpie
 Avec leur pauvre corps de soldats inconnus:
 
@@ -552,7 +552,7 @@ Soyons dignes de ceux qui moururent en guerre.
 
 Je prie tous les aïeux...
 
-Je prie tous les aïeux dont les vertus obscures
+[p. 71] Je prie tous les aïeux dont les vertus obscures
 Se sont encloses jadis entre d'humbles murs
 De nous assister en ces luttes que nous livrons...
 Les longues veillées appesantissent nos fronts
@@ -564,7 +564,7 @@ De nous prêter un peu leur âme de soldats,
 
 *les chants*
 
-Car nous vivons en proie aux subtils ennemis,
+[p. 72] Car nous vivons en proie aux subtils ennemis,
 Et la valeur que le passé nous a commis,
 La voilà sur un lit de mollesse gisant.
 
@@ -596,7 +596,7 @@ Arrêtés au milieu de la fatale route,
 Je me tourne vers les aïeux, vers les aïeules
 Qui, dans les cloîtres ajourés, sous les tilleuls
 
-Conventuels, dans les reflets veloutés des verrières,
+[p. 73] Conventuels, dans les reflets veloutés des verrières,
 Contemplèrent souvent les êtres de lumière
 Qui ne se laissent voir qu'aux âmes innocentes
 (Et maintenant au sein de l'éternel, ils chantent
@@ -606,9 +606,9 @@ Dans leurs cœurs, pour nos cœurs misérables et seuls...
 
 Je prie tous nos aïeux et toutes nos aïeules.
 
-Je songe à vous...
+[p. 75] Je songe à vous...
 
-Je songe à vous qui n'êtes plus dans la grand ville.
+[p. 77] Je songe à vous qui n'êtes plus dans la grand ville.
 Vous avez regagné les tâches difficiles,
 Le foyer, les enfants, les choses qu'on gouverne,
 Les devoirs alignés le long des heures ternes
@@ -620,7 +620,7 @@ En marchant dans les rues, chaque matin, je pense
 
 *les chants*
 
-Que le ciel est plus pur et le froid plus sévère
+[p. 78] Que le ciel est plus pur et le froid plus sévère
 Chez vous, aux champs déjà possédés par l'hiver,
 Et que vous travaillez près des bûches flambantes.
 A travers les rideaux vous regardez les plantes
@@ -648,7 +648,7 @@ Pourquoi m'en parliez-vous d'une âme indifférente?
 
 *Ayez pitié, mon Dieu, de cette âme lointaine.*
 
-Quand vous aurez des cheveux gris et des mitaines
+[p. 79] Quand vous aurez des cheveux gris et des mitaines
 Et que les jours d'apaisement seront venus,
 Puissiez-vous dans le clair-obscur des avenues
 Crépusculaires ou sous les fraîches charmilles,
@@ -669,7 +669,7 @@ De ces deux grands enfants purs comme des fontaines...
 
 A la fin d'un long jour...
 
-A la fin d'un long jour d'ombre et de désespoir
+[p. 83] A la fin d'un long jour d'ombre et de désespoir
 N'avez-vous pas tiré de votre vieille armoire
 Où meurent doucement des souffles de verveine,
 Un voile un peu jauni, plié dans une gaîne
@@ -681,7 +681,7 @@ C'est l'âme de la douce enfant qui vous caresse
 
 *les chants*
 
-Quand elle voit des pleurs briller à vos paupières.
+[p. 84] Quand elle voit des pleurs briller à vos paupières.
 Un beau matin, le cœur ruisselant de prières,
 Ayant coiffé les cheveux fins de cette enfant,
 Vous-même y poserez un léger voile blanc,
@@ -708,7 +708,7 @@ Vous qui ne pouvez plus ressaisir les espoirs
 De jadis, ni réunir de blanches pensées
 Parmi de frais jardins pleins d'ombre et de rosée.
 
-Me voici revenu dans le pays de France.
+[p. 87] Me voici revenu dans le pays de France.
 Je passe un mois près des forêts de pins. Je pense
 A tout ce que j'ai dans les brumes du Nord
 Et je me sens heureux parmi les sables d'or,
@@ -722,7 +722,7 @@ Les pins et les maïs me chantent des histoires
 
 *les chants*
 
-Très simples qui trouvent les accès de mon cœur.
+[p. 88] Très simples qui trouvent les accès de mon cœur.
 Un vieux curé landais, gasconnant et rieur,
 Me dit les gens, la foi, les pins, les oies, les bœufs,
 Les chèvres, les marchés où l'on jase et les lieux
@@ -750,7 +750,7 @@ Un coq d'or s'élançant dès l'aube des journées...
 
 Je reviens, mon Seigneur, chez votre fille aînée.
 
-Je retrouve dans mes automnales pensées
+[p. 91] Je retrouve dans mes automnales pensées
 Cette église, débris d'un vigoureux passé,
 Qui semble faite pour soutenir un long siège.
 Tout autour, sur l'étroit plateau, le cimetière
@@ -760,7 +760,7 @@ Le plateau choit en pente douce vers la plaine.
 
 *les chants*
 
-J'y écoute jaser une proche fontaine
+[p. 92] J'y écoute jaser une proche fontaine
 Et la voix des enfants du bourg chanter les vêpres.
 Le visage noueux et barbu d'une chèvre
 Perce les feuilles où la haie s'entrebâille.
@@ -800,7 +800,7 @@ Près d'un champ, d'une vigne, ou du jardin qu'on toise
 
 *les chants*
 
-Pour qu'il ait des allées nobles et raisonnables...
+[p. 96] Pour qu'il ait des allées nobles et raisonnables...
 D'être fixés pour la vie, comme aux arbres
 Géants des bois se fixe la montée du lierre.
 
@@ -830,7 +830,7 @@ Pendant que se mourait le tintement des cloches.
 
 Dans la crypte...
 
-Dans la crypte éclairée de falotes veilleuses
+[p. 99] Dans la crypte éclairée de falotes veilleuses
 Où parmi les piliers des abîmes se creusent,
 Je suis seul par ce matin d'arrière-saison.
 
@@ -841,7 +841,7 @@ Et joint les mains en levant les yeux vers la voûte.
 
 *les chants*
 
-Dans le silence épais de la crypte, j'écoute
+[p. 100] Dans le silence épais de la crypte, j'écoute
 Le bruit des pavés martelés par les semelles
 Lourdes ou légères des gens qui renouvellent
 Aujourd'hui la journée monotone d'hier,
@@ -867,7 +867,7 @@ O vous, étoile du matin, reine du ciel,
 Je vous implore pour ces passants du matin,
 Pour ces êtres qui vont sans joie gagner leur pain,
 
-Leur gîte et les vêtements dont ils s'enveloppent,
+[p. 101] Leur gîte et les vêtements dont ils s'enveloppent,
 Afin que dans la crypte aux lumières falotes
 Ils se sentent un jour attirés doucement
 Et qu'ils vous offrent leur journée d'un cœur aimant
@@ -877,7 +877,7 @@ Et presque tous sauront vous prier mieux que moi.
 
 Vous que j'aime...
 
-Vous que j'aime, chers incroyants, chers infidèles,
+[p. 105] Vous que j'aime, chers incroyants, chers infidèles,
 Le soir et le matin je supplie l'Éternel
 D'éclairer votre nuit d'une clarté nouvelle...
 
@@ -887,7 +887,7 @@ Lorsqu'il ne fut jamais plus brûlant ni plus tendre.
 
 *les chants*
 
-Je prie pour vous afin que Dieu vienne lui-même
+[p. 106] Je prie pour vous afin que Dieu vienne lui-même
 Vous dire: Heureux celui qui me connaît et m'aime
 Et qui fait succéder la prière au blasphème.
 
@@ -919,7 +919,7 @@ Et de faire briller une étoile des cieux
 Pour les guider le long des sentiers tortueux
 Vers le repas du soir qui fume au coin du feu.
 
-Les petites églises de chez nous s'écroulent
+[p. 109] Les petites églises de chez nous s'écroulent
 Sur les dalles où s'agenouillèrent les foules
 Pendant que Monsieur le maire et Monsieur l'adjoint
 Fricotent leur manille au cabaret du coin,
@@ -932,7 +932,7 @@ En vantant la science et la libre pensée.
 
 *les chants*
 
-Les petites églises dans les nuits glacées
+[p. 110] Les petites églises dans les nuits glacées
 Sentent la bise aiguë et l'eau noire qui entrent
 Pendant que les deux ivrognes chauffent leur ventre
 En narguant les superstitions d'autrefois.
@@ -963,9 +963,9 @@ Et ne sonnera plus les heures solennelles
 De joie et de malheur qui partagent la vie...
 Cependant, sirotant quelque vieille eau-de-vie,
 
-En marchant par les rues...
+[p. 113] En marchant par les rues...
 
-En marchant par les rues boueuses ce matin
+[p. 115] En marchant par les rues boueuses ce matin
 Dans le suaire gris tombant du ciel éteint,
 J'ai songé au temps où cette ville des villes
 Tenait ou peu s'en faut en deux petites îles
@@ -977,7 +977,7 @@ Des hommes saints qui apportaient les vérités
 
 *les chants*
 
-Enseignées par Notre Seigneur à ses apôtres...
+[p. 116] Enseignées par Notre Seigneur à ses apôtres...
 Et chacun trouvait dans son cœur la foi qui sauve
 Comme on découvre un trésor caché dans un mur,
 En écoutant parler ces hommes vieux et durs
@@ -1011,7 +1011,32 @@ Sans fin vous engager et vous offrir pour nous,
 
 *les chants*
 
-Et qui reviendrait un jour, modeste et soumise,
+[p. 117] Sans fin recommencer la besogne d'hier,  
+Sans fin recommencer la suite des prières,  
+Sans fin recommencer les mêmes litanies,  
+Sans fin recommencer l'œuvre de votre vie ?
+
+Vous aviez usé votre chair jusqu'à la corde,  
+Vous aviez plongé votre âme dans les désordres "  
+Et dans les immondices pour tout nettoyer.  
+Les bourreaux vous avaient déchirés et broyés :  
+Et ce n'était pas tout, vieux saints de cette ville...  
+Vous aviez pourtant mérité d'être tranquilles  
+Et de vivre enfin des rentes que vous fait Dieu  
+Et de vous promener dans les jardins des cieux  
+Au bord des ruisselets d'argent et de cristal...  
+Comme cette cité vous a donné de mal !  
+Gomme elle vous en a donné, dans notre histoire !  
+Comme elle est tumultueuse et blasphématoire !  
+Comme elle est voluptueuse et riche d'orgueil !  
+Combien de fois sa nef a frôlé les écueils !
+
+Et pourtant elle n'a point sombré dans l'abîme :  
+Vous avez détourné le souffle de ruine,  
+Vous avez gardé ses églises et ses foyers,  
+Vous avez plaint son troupeau d'âmes dévoyées...  
+Car vous saviez que c'était une grande enfant  
+Qui faisait avec bruit tout ce qu'on lui défend [p. 118] Et qui reviendrait un jour, modeste et soumise,
 S'agenouiller auprès de vous dans vos églises
 Afin de mêler sa prière à vos prières...
 
@@ -1025,7 +1050,7 @@ Lorsque les premiers saints cheminaient dans l'espace.
 
 Nous avons parlé..
 
-Nous avons parlé de ces bons saints, nés du sol,
+[p. 121] Nous avons parlé de ces bons saints, nés du sol,
 Qui furent autrefois de petits dieux champêtres
 Et subirent l'attrait des divines paroles;
 
@@ -1035,7 +1060,7 @@ Dans la prairie en fleurs où les vaches vont paître,
 
 *les chants*
 
-Ces esprits de nos champs, soit lourdauds, soit agiles,
+[p. 122] Ces esprits de nos champs, soit lourdauds, soit agiles,
 Venus au jour avec les premiers éléments,
 Ont tressailli de joie au son des Évangiles.
 
@@ -1063,7 +1088,7 @@ L'abeille déposant le miel en sa cellule,
 Le tisserand tissant la toile des chemises,
 Le meunier cheminant dès l'aube sur sa mule,
 
-Tous ceux qu'on voit gratter la terre noire et grise,
+[p. 123] Tous ceux qu'on voit gratter la terre noire et grise,
 Tous ceux qu'on voit mener les bêtes aux pâtures,
 Tous ceux qu'on voit guetter les souffles de la bise,
 
@@ -1093,9 +1118,9 @@ Les vignobles tordus et la glèbe mouvante...
 
 Et le Seigneur sourit à leur humilité.
 
-C'est un vieux curé de...
+[p. 125] C'est un vieux curé de...
 
-C'est un vieux curé de la France d'autrefois,
+[p. 127] C'est un vieux curé de la France d'autrefois,
 Un vieux curé du vieux Paris: je le revois
 En rêve après cette lecture de Nicole.
 Il est docte, il retient ce qu'il sut à l'école,
@@ -1109,7 +1134,7 @@ La bouilloire crachote un peu: sur la console
 
 *les chants*
 
-Fleurit dans la paix onctueuse une tulipe
+[p. 128] Fleurit dans la paix onctueuse une tulipe
 Qui fit chanter en lui un vers des Bucoliques
 Ce midi, quand il eut dîné petitement.
 L'horloge de l'Église, avec un grondement
@@ -1141,7 +1166,7 @@ Dans les égarements, dans les aveuglements,
 Dans la molle stupeur, dans l'orgueil endurci,
 Dans le relâchement, dans les fiévreux soucis,
 
-Dans une complaisante et fade lâcheté,
+[p. 129] Dans une complaisante et fade lâcheté,
 Dans une impie et sacrilège dureté,
 Dans tous ces maux qui se soulèvent en flots noirs...
 Non, pour ta nef immense et si lourde d'espoir,

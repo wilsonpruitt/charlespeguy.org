@@ -9,7 +9,7 @@ wordCount: 4705
 ---
 *Jérôme et Jean Tharaud*
 
-Il avait neigé. La mer descendante laissait entre
+[p. 46] Il avait neigé. La mer descendante laissait entre
 elle et la dune une marge humide et de sable dur.
 Majorel et Clément suivaient cette route.
 — Maître, comment est la nuit?
@@ -33,7 +33,7 @@ dans une meule de foins l'odeur confondue des
 trèfles et des luzernes. Tu comprendras les paysages
 sans les voir.
 
-Quand Persée partit à la conquête d'Andromède, il trouva trois vieilles femmes sur sa route.
+[p. 47] Quand Persée partit à la conquête d'Andromède, il trouva trois vieilles femmes sur sa route.
 Seules, elles savaient le chemin qui menait à la
 captive. Elles refusèrent au héros l'œil unique
 qu'elles possédaient et qu'elles cachaïent la nuit
@@ -59,7 +59,7 @@ son visage retrouva la beauté de sa jeunesse.
 héros vaut mieux que le tien — la vie intérieure tue
 
 la lumière
-le simple bonheur de vivre. — Clément — Clément
+[p. 48] le simple bonheur de vivre. — Clément — Clément
 à — l'amitié se rompt entre les êtres qui n'ont ni les
 mêmes sentiments ni les mêmes pensées. Je redoute
 — Vous ne pourriez pas ne plus m'aimer.
@@ -84,7 +84,7 @@ main le gouvernail, de l'autre le bout de l'écoute
 plusieurs fois enroulée autour d'une amarre d'acier.
 Clément était à l'avant. L'embrun ruisselait sur
 
-sa casaque goudronnée. Abrité par le mâtet penché; À
+[p. 49] sa casaque goudronnée. Abrité par le mâtet penché; À
 sur le nez du bateau, il tendait la tête au vent. Sa
 respiration était coupée et ses yeux pleuraient. Ses
 lèvres étaient brûlées par le sel. Son oreille appli- +2
@@ -109,7 +109,7 @@ Mais le souvenir de ces paroles — l'amitié se
 rompt entre des êtres qui n'ont pas les mêmes pensées — abolit la joie de Clément.
 
 . la lumière
-L'étonnement triste qu'il avait eu dans son enfance à sentir Reims et Majorel ennemis s'expliquait.
+[p. 50] L'étonnement triste qu'il avait eu dans son enfance à sentir Reims et Majorel ennemis s'expliquait.
 1 se demanda avec tristesse
 — Si ces deux êtres sont devenus ennemis pour
 des idées, de qui suis-je l'ennemi?
@@ -125,7 +125,7 @@ porte de Majorel, le prêtre embrassa l'aveugle —
 Clément devina au frémissement de ses lèvres qu'il
 - était triste à pleurer.
 
-— Vous ne m'aimez donc plus que vous me cachez
+[p. 51] — Vous ne m'aimez donc plus que vous me cachez
 une inquiétude.
 — C'est parce que je t'aime que mon cœur est en
 peine. Je sens mourir en toi des choses que j'aurais
@@ -151,7 +151,7 @@ ne sois pas cet aveugle.
 — Le Christianisme est une vie. Si tes pensées et
 tes actes sont chrétiens ton Espérance deviendra
 chrétienne.
-Un jour, Majorel dit à Clément:
+[p. 53] Un jour, Majorel dit à Clément:
 — Quittons cette ville. Je veux t''emmener dans
 un pays où il reste des vestiges merveilleux de
 beauté passée.
@@ -177,7 +177,7 @@ Vous êtes impitoyable et jaloux. Comment
 choisirais-je entre vos deux amitiés? Puis-je partager mon cœur? Comment choisirais-je entre vos
 
 la lumière
-pensées? Elles forment en moi une confuse harmonie. Quand je les isole, les vôtres me tentent et
+[p. 54] pensées? Elles forment en moi une confuse harmonie. Quand je les isole, les vôtres me tentent et
 m'effraient — celles de l'abbé me rassurent — elles
 sont d'accord avec mes plus lointains souvenirs.
 Majorel s'imagina que Clément cherchait des
@@ -213,7 +213,7 @@ très loin de moi.
 — Alors, pourquoi l'as-tu laissé partir?
 
 la lumière
-Clément garda tout le jour sa tête à la portière du
+[p. 56] Clément garda tout le jour sa tête à la portière du
 wagon. Les gouttelettes fines d'une pluie tenace
 brûlaient son visage. Il reconnaissait les rivières
 aux stridences des ponts de fer, à l'écoulement.
@@ -245,7 +245,7 @@ La montagne s'élève à plus de mille mètres
 dans la nuit. La neige qui la couvre est encore
 dure. Et c'est pour cela que les eaux se sont tues.
 
-Clément, accablé par la fatigue du voyage, dormait encore. Majorel l'éveilla en ouvrant les
+[p. 57] Clément, accablé par la fatigue du voyage, dormait encore. Majorel l'éveilla en ouvrant les
 fenêtres de sa chambre. Le bruit des vagues méditerranéennes entra joyeusement.
 
 — Écoute la mer qui bat la côte. La mer de Circé,
@@ -274,7 +274,7 @@ Clément n'écoutait plus Majorel — il murmura
 — Nous irons vers ces collines qui sont au nord.
 Les pluies qui les ravinent leur ont sculpté des
 la lumière
-crêtes singulières: il y en a qui ont la forme de
+[p. 58] crêtes singulières: il y en a qui ont la forme de
 doigts — d'autres ressemblent à des couronnes —
 à des mamelles — à des tours — à des croissants.
 ù La plus lointaine est pareille à un casque avec un
@@ -299,7 +299,7 @@ réalité suprème de l'Univers — 4 fut juste — 7 fut
 sacré — l'octave fut l'accord parfait.
 É — Les astres, en tournant, donnaient une note.
 
-Mais si personne n'entend l'harmonie des Sphères, "OP
+[p. 59] Mais si personne n'entend l'harmonie des Sphères, "OP
 c'est que leur musique est continue.
 — Ce fut lui qui créa, sous une discipline austère,
 ce collège de savants qu'une brutalité ignorant.
@@ -313,7 +313,7 @@ oreilles l'écho de paroles prononcées il y avaitsi
 longtemps.
 
 la lumière
-Après avoir monté tout un jour, ils arriverent, le
+[p. 60] Après avoir monté tout un jour, ils arriverent, le
 soir, au faite de l'Apennin, à ce point de la route
 d'où l'on voit la Toscane. Les prés de l'Arno étaient
 divisés par le signet du fleuve. Florence était posée,
@@ -345,7 +345,7 @@ jouissait de la souplesse de son corps, des marches
 matinales, des siestes les après-midi, des arrivées
 l'étape quand la nuit tombe, du bon vin qu'ils
 
-buvaient dans les auberges, des mots sonores dits vue
+[p. 61] buvaient dans les auberges, des mots sonores dits vue
 par les gens qu'ils croisaient sur les routes. Souvent
 s'arrêtait pour entendre, dans les bourgs, des
 paysans musiciens.
@@ -374,7 +374,7 @@ Les Échevins répondirent brutalement
 ducats.
 
 la lumière
-Le roi et la reine fouillèrent dans leurs escarcelles, ils n'avaient que soixante-treize ducats. La
+[p. 62] Le roi et la reine fouillèrent dans leurs escarcelles, ils n'avaient que soixante-treize ducats. La
 cour donna l'argent qu'elle avait: il manqua trois:
 ducats à la somme réclamée par les juges. Ils
 sa dirent
@@ -400,7 +400,7 @@ des artistes impénétrables!
 — Console-toi. Je sais au moins une infortune
 plus grande que la tienne.
 Majorel emmena Clément dans une salle du
-monastère; il s'assit devant un vieil harmonium,
+[p. 63] monastère; il s'assit devant un vieil harmonium,
 essaya les notes et se mit à jouer. — Des notes
 basses tenues très longtemps exprimaient une douleur sûre d'elle-même, si profonde, qu'elle dédaignait
 le désespoir. Des notes éclatantes se perdirent dans
@@ -425,7 +425,7 @@ eut un soir le désir de conduire lui-même
 l'orchestre de Fidelio. Dès les premières mesures
 
 la lumière
-l'orchestre ne fut en ‘accord ni avec les paroles, ni
+[p. 64] l'orchestre ne fut en ‘accord ni avec les paroles, ni
 avec les gestes des acteurs. Le public trépignait.
 Beethoven lui ne voyait, n'entendait rien. Et per-!
 sonne n'osait lui faire comprendre qu'il était fou de
@@ -444,7 +444,7 @@ plaindre. Mais Beethoven imaginait les sons: il se
 souvenait! Moi je n'ai la mémoire de nulle couleur.
 Et puis, il avait du génie...
 
-Reims hésitait: Zachée l'accusait de lächeté: Ne
+[p. 65] Reims hésitait: Zachée l'accusait de lächeté: Ne
 préviendrez-vous pas sa mère?
 4 — J'ai peur de perdre son amitié. Clément lui
 écrivait: Réjouissez-vous, si vous m'aimez. Je suis
@@ -464,7 +464,7 @@ bot des Indes,:
 Ent Va CET
 
 la lumière
-Majorel et Clément rencontrèrent l'abbé sur le
+[p. 66] Majorel et Clément rencontrèrent l'abbé sur le
 quai. —
 Pourquoi m'avez-vous trahi?
 , — Je n'ai pas voulu que tu t'endurcisses dans le.
@@ -490,7 +490,7 @@ sur eux.
 souvenir du départ de sa famille et son désespoir
 [ne quand il avait envoyé son baiser d'adieu aux
 
-grants. Aurait-il pu penser alors que le retour de sa
+[p. 67] grants. Aurait-il pu penser alors que le retour de sa
 mère lui serait si indifférent, si hostile? Il essaya de
 RTE « s'entraîner à la tendresse, en rappelant des his- nu.
 toires de son enfance. — Une chute dans une cour “10
@@ -518,7 +518,7 @@ où ils m'ont regardée avec haine. M'as-tu souvent Ne.
 reproché, en toi-même, det'avoir abandonné?
 
 la lumière
-— Mère, n'évoquez pas les anciens souvenirs.
+[p. 68] — Mère, n'évoquez pas les anciens souvenirs.
 — Évoquons-les, au contraire, pour relier par eux (
 le bateau, tu aurais pleuré si tu avais connu ma détresse. J'avais peur de-ne retrouver en toi qu'un
 étranger. Je ne pouvais chasser cette pensée qui

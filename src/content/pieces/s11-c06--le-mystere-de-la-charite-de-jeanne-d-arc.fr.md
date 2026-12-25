@@ -55,7 +55,7 @@ Notre Père qui êtes aux cieux ; que votre nom soit sanctifié ; que votre r�
 
 Je vous salue Marie, pleine de grâce ; le Seigneur est avec vous ; vous êtes bénie entre toutes les femmes ; et Jésus le fruit de vos entrailles est béni. Sainte Marie, mère de Dieu, priez pour nous pauvres pécheurs, maintenant et à l’heure de notre mort. Ainsi soit-il.
 
-Saint Jean, mon patron ; sainte Jeanne, ma patronne ; priez pour nous ; priez pour nous.
+[p. 22] Saint Jean, mon patron ; sainte Jeanne, ma patronne ; priez pour nous ; priez pour nous.
 
 Au nom du Père ; et du Fi ; et du Saint-Esprit ; Ainsi soit-il.
 
@@ -67,9 +67,9 @@ Notre père, notre père qui êtes au royaume des cieux, de combien il s’en fa
 
 Notre père, notre père qui êtes aux cieux, de combien il s’en faut que votre volonté soit faite ; de combien il s’en faut que nous ayons notre pain de chaque jour.
 
-De combien il s’en faut que nous pardonnions nos offenses ; et que nous ne succombions pas à la tentation ; et que nous soyons délivrés du mal. Ainsi soit-il.
+De combien il s’en faut que nous pardonnions nos [p. 23] offenses ; et que nous ne succombions pas à la tentation ; et que nous soyons délivrés du mal. Ainsi soit-il.
 
-Ô mon Dieu si on voyait seulement le commencement de votre règne. Si on voyait seulement se lever le soleil de votre règne. Mais rien, jamais rien. Vous nous avez envoyé votre Fils, que vous aimiez tant, votre Fils est venu, qui a tant souffert, et il est mort, et rien, jamais rien. Si on voyait poindre seulement le jour de votre règne. Et vous avez envoyé vos saints, vous les avez appelés chacun par leur nom, vos autres fils les saints, et vos filles les saintes, et vos saints sont venus, et vos saintes sont venues, et rien, jamais rien. Des années ont passé, tant d’années que je n’en sais pas le nombre ; des siècles d’années ont passé ; quatorze siècles de chrétienté, hélas, depuis la naissance, et la mort, et la prédication. Et rien, rien, jamais rien. Et ce qui règne sur la face de la terre, rien, rien, ce n’est rien que la perdition. Quatorze siècles (furent-ils de chrétienté), quatorze siècles depuis le rachat de nos âmes. Et rien, jamais rien, le règne de la terre n’est rien que le règne de la perdition, le royaume de la terre n’est rien que le royaume de la perdition. Vous nous avez envoyé votre Fils et les autres saints. Et rien ne coule sur la face de la terre, qu’un flot d’ingratitude et de perdition. Mon Dieu, mon Dieu, faudra-t-il que votre Fils soit mort en vain. Il serait venu ; et cela ne servirait de rien. C’est pire que jamais. Seulement si on voyait seulement se lever le soleil de votre justice. Mais on dirait, mon Dieu, mon Dieu, pardonnez-moi, on dirait que votre règne s’en va. Jamais on n’a tant blasphémé votre nom. Jamais on n’a tant méprisé votre volonté. Jamais on n’a tant désobéi. Jamais notre pain ne nous a tant manqué ; et s’il ne manquait qu’à nous, mon Dieu, s’il ne manquait qu’à nous ; et s’il n’y avait que le pain du corps qui nous manquait, le pain de maïs, le pain de seigle et de blé ; mais un autre pain nous manque ; le pain de la nourriture de nos âmes ; et nous sommes affamés d’une autre faim ; de la seule faim qui laisse dans le ventre un creux impérissable. Un autre pain nous manque. Et au lieu que ce soit le règne de votre charité, le seul règne qui règne sur la face de la terre, de votre terre, de la terre votre création, au lieu que ce soit le règne du royaume de votre charité, le seul règne qui règne, c’est le règne du royaume impérissable, du péché. Encore si l’on voyait le commencement de vos saints, si l’on voyait poindre le commencement du règne de vos saints. Mais qu’est-ce qu’on a fait, mon Dieu, qu’est-ce qu’on a fait de votre créature, qu’est-ce qu’on a fait de votre création ? Jamais il n’a été fait tant d’offenses ; et jamais tant d’offenses ne sont mortes impardonnées. Jamais le chrétien n’a fait tant d’offense au chrétien, et jamais à vous, mon Dieu, jamais l’homme ne vous a fait tant d’offense. Et jamais tant d’offense n’est morte impardonnée. Sera-t-il dit que vous nous aurez envoyé en vain votre Fils, et que votre Fils aura souffert en vain, et qu’il sera mort. Et faudra-t-il que ce soit en vain qu’il se sacrifie et que nous le sacrifions tous les jours. Sera-ce en vain qu’une croix a été dressée un jour et que nous autres nous la redressons tous les jours. Qu’est-ce qu’on a fait du peuple chrétien, mon Dieu, de votre peuple. Et ce ne sont plus seulement les tentations qui nous assiègent, mais ce sont les tentations qui triomphent ; et ce sont les tentations qui règnent ; et c’est le règne de la tentation ; et le règne des royaumes de la terre est tombé tout entier au règne du royaume de la tentation ; et les mauvais succombent à la tentation du mal, de faire du mal ; de faire du mal aux autres ; et pardonnez-moi, mon Dieu, de vous faire du mal à vous ; mais les bons, ceux qui étaient bons, succombent à une tentation infiniment pire : à la tentation de croire qu’ils sont abandonnés de vous. Au nom du Père, et du Fils, et du Saint-Esprit, mon Dieu délivrez-nous du mal, délivrez-nous du mal. S’il n’y a pas eu encore assez de saintes et assez de saints, envoyez-nous en d’autres, envoyez-nous en autant qu’il en faudra ; envoyez-nous en tant que l’ennemi se lasse. Nous les suivrons, mon Dieu. Nous ferons tout ce que vous voudrez. Nous ferons tout ce qu’ils voudront. Nous ferons tout ce qu’ils nous diront de votre part. Nous sommes vos fidèles, envoyez-nous vos saints ; nous sommes vos brebis, envoyez-nous vos bergers ; nous sommes le troupeau, envoyez-nous les pasteurs. Nous sommes des bons chrétiens, vous savez que nous sommes des bons chrétiens. Alors comment que ça se fait que tant de bons chrétiens ne fassent pas une bonne chrétienté. Il faut qu’il y ait quelque chose qui ne marche pas. Si vous nous envoyiez, si seulement vous vouliez nous envoyer l’une de vos saintes. Il y en a bien encore. On dit qu’il y en a. On en voit. On en sait. On en connaît. Mais on ne sait pas comment que ça se fait. Il y a des saintes, il y a de la sainteté, et ça ne marche pas tout de même. Il y a quelque chose qui ne marche pas. Il y a des saintes, il y a de la sainteté et jamais le règne du royaume de la perdition n’avait autant dominé sur la face de la terre. Il faudrait peut-être autre chose, mon Dieu, vous savez tout. Vous savez ce qui nous manque. Il nous faudrait peut-être quelque chose de nouveau, quelque chose qu’on n’aurait encore jamais vu. Quelque chose qu’on n’aurait encore jamais fait. Mais qui oserait dire, mon Dieu, qu’il puisse encore y avoir du nouveau après quatorze siècles de chrétienté, après tant de saintes et tant de saints, après tous vos martyrs, après la passion et la mort de votre Fils.
+Ô mon Dieu si on voyait seulement le commencement de votre règne. Si on voyait seulement se lever le soleil de votre règne. Mais rien, jamais rien. Vous nous avez envoyé votre Fils, que vous aimiez tant, votre Fils est venu, qui a tant souffert, et il est mort, et rien, jamais rien. Si on voyait poindre seulement le jour de votre règne. Et vous avez envoyé vos saints, vous les avez appelés chacun par leur nom, vos autres fils les saints, et vos filles les saintes, et vos saints sont venus, et vos saintes sont venues, et rien, jamais rien. Des années ont passé, tant d’années que je n’en sais pas le nombre ; des siècles d’années ont passé ; quatorze siècles de chrétienté, hélas, depuis la naissance, et la mort, et la prédication. Et rien, rien, jamais rien. Et ce qui règne sur la face de la terre, rien, rien, ce n’est rien que la perdition. Quatorze siècles (furent-ils de chrétienté), quatorze siècles depuis le rachat de nos âmes. Et rien, jamais rien, le règne de la terre n’est rien que le règne de la perdition, le royaume de la terre n’est rien que le royaume de la perdition. Vous nous avez envoyé votre Fils et les autres saints. Et rien ne coule sur la face de la terre, qu’un flot d’ingratitude et de perdition. Mon Dieu, mon Dieu, faudra-t-il que votre Fils soit mort en vain. Il serait venu ; et cela ne servirait de rien. C’est [p. 24] pire que jamais. Seulement si on voyait seulement se lever le soleil de votre justice. Mais on dirait, mon Dieu, mon Dieu, pardonnez-moi, on dirait que votre règne s’en va. Jamais on n’a tant blasphémé votre nom. Jamais on n’a tant méprisé votre volonté. Jamais on n’a tant désobéi. Jamais notre pain ne nous a tant manqué ; et s’il ne manquait qu’à nous, mon Dieu, s’il ne manquait qu’à nous ; et s’il n’y avait que le pain du corps qui nous manquait, le pain de maïs, le pain de seigle et de blé ; mais un autre pain nous manque ; le pain de la nourriture de nos âmes ; et nous sommes affamés d’une autre faim ; de la seule faim qui laisse dans le ventre un creux impérissable. Un autre pain nous manque. Et au lieu que ce soit le règne de votre charité, le seul règne qui règne sur la face de la terre, de votre terre, de la terre votre création, au lieu que ce soit le règne du royaume de votre charité, le seul règne qui règne, c’est le règne du royaume impérissable, du péché. Encore si l’on voyait le commencement de vos saints, si l’on voyait poindre le commencement du règne de vos saints. Mais qu’est-ce qu’on a fait, mon Dieu, qu’est-ce qu’on a fait de votre créature, qu’est-ce qu’on a fait de votre création ? Jamais il n’a été fait tant d’offenses ; et jamais tant d’offenses ne sont mortes impardonnées. Jamais le chrétien n’a fait tant d’offense au chrétien, et jamais à vous, mon Dieu, jamais l’homme ne vous a fait tant d’offense. Et jamais tant d’offense n’est morte impardonnée. Sera-t-il dit que vous nous aurez envoyé en vain votre Fils, et que votre Fils aura souffert en vain, et qu’il sera mort. Et faudra-t-il que ce soit en vain qu’il se sacrifie et que nous le sacrifions [p. 25] tous les jours. Sera-ce en vain qu’une croix a été dressée un jour et que nous autres nous la redressons tous les jours. Qu’est-ce qu’on a fait du peuple chrétien, mon Dieu, de votre peuple. Et ce ne sont plus seulement les tentations qui nous assiègent, mais ce sont les tentations qui triomphent ; et ce sont les tentations qui règnent ; et c’est le règne de la tentation ; et le règne des royaumes de la terre est tombé tout entier au règne du royaume de la tentation ; et les mauvais succombent à la tentation du mal, de faire du mal ; de faire du mal aux autres ; et pardonnez-moi, mon Dieu, de vous faire du mal à vous ; mais les bons, ceux qui étaient bons, succombent à une tentation infiniment pire : à la tentation de croire qu’ils sont abandonnés de vous. Au nom du Père, et du Fils, et du Saint-Esprit, mon Dieu délivrez-nous du mal, délivrez-nous du mal. S’il n’y a pas eu encore assez de saintes et assez de saints, envoyez-nous en d’autres, envoyez-nous en autant qu’il en faudra ; envoyez-nous en tant que l’ennemi se lasse. Nous les suivrons, mon Dieu. Nous ferons tout ce que vous voudrez. Nous ferons tout ce qu’ils voudront. Nous ferons tout ce qu’ils nous diront de votre part. Nous sommes vos fidèles, envoyez-nous vos saints ; nous sommes vos brebis, envoyez-nous vos bergers ; nous sommes le troupeau, envoyez-nous les pasteurs. Nous sommes des bons chrétiens, vous savez que nous sommes des bons chrétiens. Alors comment que ça se fait que tant de bons chrétiens ne fassent pas une bonne chrétienté. Il faut qu’il y ait quelque chose qui ne marche pas. Si vous nous envoyiez, si seulement vous vouliez nous envoyer l’une de vos saintes. Il y en a bien encore. On dit qu’il y en a. On en voit. On en sait. [p. 26] On en connaît. Mais on ne sait pas comment que ça se fait. Il y a des saintes, il y a de la sainteté, et ça ne marche pas tout de même. Il y a quelque chose qui ne marche pas. Il y a des saintes, il y a de la sainteté et jamais le règne du royaume de la perdition n’avait autant dominé sur la face de la terre. Il faudrait peut-être autre chose, mon Dieu, vous savez tout. Vous savez ce qui nous manque. Il nous faudrait peut-être quelque chose de nouveau, quelque chose qu’on n’aurait encore jamais vu. Quelque chose qu’on n’aurait encore jamais fait. Mais qui oserait dire, mon Dieu, qu’il puisse encore y avoir du nouveau après quatorze siècles de chrétienté, après tant de saintes et tant de saints, après tous vos martyrs, après la passion et la mort de votre Fils.
 
 Elle se rassied et recommence à filer.
 
@@ -86,7 +86,7 @@ Jeannette
 
 Mon Dieu, mon Dieu, nous serons bien sages, nous serons bien soumis, nous serons bien obéissants. Nous serons bien fidèles.
 
-Mon Dieu, mon Dieu, nous sommes vos enfants, nous sommes vos enfants.
+[p. 27] Mon Dieu, mon Dieu, nous sommes vos enfants, nous sommes vos enfants.
 
 Hauviette apparaît venant. Jeannette
 
@@ -108,7 +108,7 @@ Jeannette Un assez long silence.
 
 — Je faisais ma prière. Il y a tant de manque. Il y a tant à demander.
 
-Hauviette
+[p. 28] Hauviette
 
 — Le bon Dieu sait bien ce qu’il nous faut, le bon Dieu sait bien ce qui nous manque.
 
@@ -122,13 +122,13 @@ Jeannette Un silence.
 
 Hauviette
 
-— Moi je suis bonne chrétienne comme tout le monde, je fais ma prière comme tout le monde, je suis bonne paroissienne comme tout le monde. Hein, je fais ma prière tous les matins et tous les soirs, mon *Notre Père* et mon *Je vous salue Marie*, pour commencer et pour finir ma journée. Et puis ça m’emplit ma journée ; hein ça suffit pour m’emplir toute ma journée, pour me faire tenir ma journée ; ça me tient le cœur toute la journée. Ça me fait passer toute ma journée. Je suis une bonne chrétienne. On fait ses deux prières comme on fait ses trois repas. C’est aussi naturel. C’est la même chose. C’est ça qui fait la journée. On ne mange pas toute la journée. On ne fait pas sa prière toute la journée. Je suis une bonne paroissienne. Je fais aussi ma prière à l’*Angelus* du matin et à l’*Angelus* du soir, quand même que je ferais n’importe quoi, je m’arrête de le faire, naturellement, pour répondre à la cloche. Je suis une bonne paroissienne de la paroisse de Domremy. Je vais au catéchisme comme tout le monde. Et le dimanche je vais au bourg à la messe et à l’église comme tout le monde. Seulement, voilà, moi, il ne faut pas que le dimanche ressemble aux jours de la semaine et que les jours de la semaine ressemblent au dimanche. Et que les heures de la prière ressemblent aux autres heures de la journée et les autres heures de la journée aux heures de la prière. Sans ça, alors, autrement, c’est comme si il (n’)y avait pas de dimanche. Dans la semaine. Et pas d’heures de la prière. Dans la journée. Alors c’est pas la peine d’avoir un dimanche. Il ne faut pas travailler le dimanche. Mais alors il faut travailler (dans) la semaine. Il y a un jour pour le bon Dieu, et les autres jours c’est pour travailler. Travailler, c’est prier. Je vais au catéchisme le dimanche matin avant la messe. Il y a temps pour tout. À chaque heure suffit sa peine. Et son travail. Chaque chose en son temps. Travailler, prier, c’est tout naturel, ça, ça se fait tout seul.
+— Moi je suis bonne chrétienne comme tout le monde, je fais ma prière comme tout le monde, je suis bonne paroissienne comme tout le monde. Hein, je fais ma prière tous les matins et tous les soirs, mon *Notre Père* et mon *Je vous salue Marie*, pour commencer et pour finir ma journée. Et puis ça m’emplit ma journée ; hein ça suffit pour m’emplir toute ma journée, pour me faire tenir ma journée ; ça me tient le cœur toute la journée. Ça me fait passer toute ma journée. Je suis une bonne chrétienne. On fait ses deux prières comme on fait ses trois repas. C’est aussi naturel. C’est la même chose. C’est ça qui fait la journée. On ne mange pas toute la journée. On ne fait pas sa prière toute la journée. Je suis une bonne paroissienne. Je [p. 29] fais aussi ma prière à l’*Angelus* du matin et à l’*Angelus* du soir, quand même que je ferais n’importe quoi, je m’arrête de le faire, naturellement, pour répondre à la cloche. Je suis une bonne paroissienne de la paroisse de Domremy. Je vais au catéchisme comme tout le monde. Et le dimanche je vais au bourg à la messe et à l’église comme tout le monde. Seulement, voilà, moi, il ne faut pas que le dimanche ressemble aux jours de la semaine et que les jours de la semaine ressemblent au dimanche. Et que les heures de la prière ressemblent aux autres heures de la journée et les autres heures de la journée aux heures de la prière. Sans ça, alors, autrement, c’est comme si il (n’)y avait pas de dimanche. Dans la semaine. Et pas d’heures de la prière. Dans la journée. Alors c’est pas la peine d’avoir un dimanche. Il ne faut pas travailler le dimanche. Mais alors il faut travailler (dans) la semaine. Il y a un jour pour le bon Dieu, et les autres jours c’est pour travailler. Travailler, c’est prier. Je vais au catéchisme le dimanche matin avant la messe. Il y a temps pour tout. À chaque heure suffit sa peine. Et son travail. Chaque chose en son temps. Travailler, prier, c’est tout naturel, ça, ça se fait tout seul.
 
 Il faut que le dimanche ressorte dans la semaine et que l’*Angelus* et l’heure de la prière sorte dans la journée.
 
 Oui Jeannette, ma belle, je fais ma prière, mais toi tu ne sors pas de la faire, tu la fais tout le temps, tu n’en sors pas, tu la fais à toutes les croix du chemin, l’église ne te suffit pas. Jamais les croix des chemins n’avaient tant servi…
 
-Jeannette
+[p. 30] Jeannette
 
 — Hauviette, Hauviette…
 
@@ -148,7 +148,7 @@ Jeannette
 
 — Il n’y a rien de plus que la messe.
 
-Hauviette
+[p. 31] Hauviette
 
 — Je suis une bonne paroissienne de la paroisse de Domremy en Lorraine, dans ma Lorraine de chrétienté. Voilà. C’est tout. Mais toi jamais les croix de ces pays-ci n’avaient autant servi depuis qu’elles étaient venues au monde, jamais les croix de pierre n’avaient autant servi, jamais les croix de chrétienté en par ici, les croix de ces pays-ci de chrétienté n’avaient reçu autant de prières, depuis tout le temps qu’elles étaient venues au monde, que depuis treize ans et demi que toi tu es venue au monde. Voilà ce que je sais. Et la croix qui est à la croisée du chemin de Maxey.
 
@@ -168,7 +168,7 @@ Jeannette
 
 Hauviette
 
-— Tellement que tu as honte, d’être toujours en prière, et que tu te caches. Tu dis le signe de la croix, au lieu de le faire, au commencement et à la fin de tes prières, pour qu’on ne te voie pas, parce que tu le ferais tout le temps.
+— Tellement que tu as honte, d’être toujours en prière, et que tu te caches. Tu dis le signe de la croix, au lieu de le faire, au commencement et à la fin de tes [p. 32] prières, pour qu’on ne te voie pas, parce que tu le ferais tout le temps.
 
 Jeannette
 
@@ -192,7 +192,7 @@ Je ne t’en veux pas. Je suis dans la main du bon Dieu. Nous sommes dans la mai
 
 Jeannette
 
-— Il y a eu des saints de toute sorte. Il a fallu des saints et des saintes de toute sorte. Et aujourd’hui il en faudrait. Il en faudrait peut-être encore d’une sorte de plus.
+— Il y a eu des saints de toute sorte. Il a fallu des saints et des saintes de toute sorte. Et aujourd’hui il en [p. 33] faudrait. Il en faudrait peut-être encore d’une sorte de plus.
 
 Hauviette
 
@@ -220,7 +220,7 @@ Jeannette
 
 Hauviette
 
-— Malheureuse, malheureuse, je suis malheureuse quand c’est mon tour. C’est pas toujours mon tour. Seulement je suis une fille qui voit clair. Tu veux voir madame Gervaise à cause de cette détresse que tu as dans l’âme, jusqu’au fond, jusqu’au dernier fond de l’âme. On s’imagine ici, dans la paroisse, que tu es heureuse de ta vie parce que tu fais la charité, parce que tu soignes les malades et que tu consoles ceux qui sont affligés ; et que tu es toujours là avec ceux qui ont de la peine. Mais moi, moi Hauviette, je sais que tu es malheureuse.
+— Malheureuse, malheureuse, je suis malheureuse quand c’est mon tour. C’est pas toujours mon tour. [p. 34] Seulement je suis une fille qui voit clair. Tu veux voir madame Gervaise à cause de cette détresse que tu as dans l’âme, jusqu’au fond, jusqu’au dernier fond de l’âme. On s’imagine ici, dans la paroisse, que tu es heureuse de ta vie parce que tu fais la charité, parce que tu soignes les malades et que tu consoles ceux qui sont affligés ; et que tu es toujours là avec ceux qui ont de la peine. Mais moi, moi Hauviette, je sais que tu es malheureuse.
 
 Jeannette
 
@@ -238,7 +238,7 @@ Hauviette
 
 — Alors pourquoi faire semblant, pourquoi vouloir ressembler à tout le monde.
 
-Jeannette
+[p. 35] Jeannette
 
 — Parce que j’ai peur.
 
@@ -260,7 +260,7 @@ Jeannette
 
 Hauviette
 
-— Je les ai rencontrés en venant. Je montais, ils descendaient. Ils descendent toujours. Ils m’ont appelée madame. C’est rigolo. Oui, ils m’ont dit : (imitant) Bonjour, madame. C’est très rigolo. Ils m’ont dit aussi : Madame, il y a une madame bergère qui garde ses moutons là-haut au bout du chemin et qui fait de la laine. Oui, oui, c’est toi madame la bergère. Malicieusement. Ils avaient bonne mine, tes deux. Ils avaient très bonne mine. Ils étaient contents. Ils avaient l’air heureux de vivre.
+— Je les ai rencontrés en venant. Je montais, ils descendaient. Ils descendent toujours. Ils m’ont appelée madame. C’est rigolo. Oui, ils m’ont dit : (imitant) [p. 36] Bonjour, madame. C’est très rigolo. Ils m’ont dit aussi : Madame, il y a une madame bergère qui garde ses moutons là-haut au bout du chemin et qui fait de la laine. Oui, oui, c’est toi madame la bergère. Malicieusement. Ils avaient bonne mine, tes deux. Ils avaient très bonne mine. Ils étaient contents. Ils avaient l’air heureux de vivre.
 
 Jeannette
 
@@ -280,7 +280,7 @@ Hauviette
 
 Jeannette
 
-— Ils criaient : Madame j’ai faim, madame j’ai faim. Ça m’entrait dans le ventre et dans le cœur, ça me broyait comme si des cris pouvaient broyer le cœur. Ça me faisait mal. Regardant brusquement Hauviette dans les yeux. Je ne suis peut-être pas la seule madame qui ne peut pas supporter les cris des enfants.
+— Ils criaient : Madame j’ai faim, madame j’ai faim. Ça m’entrait dans le ventre et dans le cœur, ça me broyait comme si des cris pouvaient broyer le cœur. Ça me faisait mal. Regardant brusquement Hauviette dans les [p. 37] yeux. Je ne suis peut-être pas la seule madame qui ne peut pas supporter les cris des enfants.
 
 Hauviette
 
@@ -288,11 +288,11 @@ Hauviette
 
 Jeannette
 
-— Je leur ai donné tout mon pain, mon manger de midi et mon manger de quatre heures. Ils ont sauté dessus comme des bêtes, ils se sont jetés dessus comme des bêtes ; et leur joie m’a fait mal, encore plus mal, parce que tout d’un coup malgré moi j’ai saisi, ça m’a travaillé tout d’un coup dans ma tête, ça s’est éclairé tout d’un coup dans ma tête ; et malgré moi j’ai pensé ; j’ai compris ; j’ai vu ; j’ai pensé à tous les autres affamés qui ne mangent pas, à tant d’affamés, à des affamés innombrables ; j’ai pensé à tous les malheureux, qui ne sont pas consolés, à tant et tant de malheureux, à des malheureux innombrables ; j’ai pensé aux pires de tous, aux derniers, aux extrêmes, aux pires, à ceux qui ne veulent pas qu’on les console, à tant et tant qui ne veulent plus être consolés, qui sont dégoûtés de la consolation, et qui désespèrent de la bonté de Dieu. Les malheureux se lassent du malheur et ensemble de la consolation même ; ils sont plus vite fatigués d’être consolés que nous de les consoler ; comme s’il y avait au cœur de la consolation un creux ; comme si elle était véreuse ; et quand nous sommes encore toutes prêtes à donner, ils ne sont plus prêts à recevoir, ils ne veulent plus recevoir ; ils ne consentent plus ; ils n’ont plus faim de recevoir ; ils ne veulent plus rien recevoir ; comment donner à celui qui ne veut plus recevoir ; il faudrait des saintes ; il faudrait des nouvelles saintes, qui inventeraient des nouvelles sortes. Et j’ai senti que j’allais pleurer. Alors j’avais les yeux gonflés, j’ai tourné la tête, parce que je ne voulais pas leur faire de la peine, à ces deux-là, du moins.
+— Je leur ai donné tout mon pain, mon manger de midi et mon manger de quatre heures. Ils ont sauté dessus comme des bêtes, ils se sont jetés dessus comme des bêtes ; et leur joie m’a fait mal, encore plus mal, parce que tout d’un coup malgré moi j’ai saisi, ça m’a travaillé tout d’un coup dans ma tête, ça s’est éclairé tout d’un coup dans ma tête ; et malgré moi j’ai pensé ; j’ai compris ; j’ai vu ; j’ai pensé à tous les autres affamés qui ne mangent pas, à tant d’affamés, à des affamés innombrables ; j’ai pensé à tous les malheureux, qui ne sont pas consolés, à tant et tant de malheureux, à des malheureux innombrables ; j’ai pensé aux pires de tous, aux derniers, aux extrêmes, aux pires, à ceux qui ne veulent pas qu’on les console, à tant et tant qui ne veulent plus être consolés, qui sont dégoûtés de la consolation, et qui désespèrent de la bonté de Dieu. Les malheureux se lassent du malheur [p. 38] et ensemble de la consolation même ; ils sont plus vite fatigués d’être consolés que nous de les consoler ; comme s’il y avait au cœur de la consolation un creux ; comme si elle était véreuse ; et quand nous sommes encore toutes prêtes à donner, ils ne sont plus prêts à recevoir, ils ne veulent plus recevoir ; ils ne consentent plus ; ils n’ont plus faim de recevoir ; ils ne veulent plus rien recevoir ; comment donner à celui qui ne veut plus recevoir ; il faudrait des saintes ; il faudrait des nouvelles saintes, qui inventeraient des nouvelles sortes. Et j’ai senti que j’allais pleurer. Alors j’avais les yeux gonflés, j’ai tourné la tête, parce que je ne voulais pas leur faire de la peine, à ces deux-là, du moins.
 
 Hauviette
 
-— Oui, oui, vous avez inventé ça, aussi. Tout ça c’est très perfectionné. Vous avez un secret pour ça. Vous réussissez à souffrir plus que ceux qui souffrent eux-mêmes. Où les malheureux sont malheureux une fois, vous vous rendez malheureux cent fois, pour le même malheur. Quand les malheureux sont malheureux, vous êtes malheureux ; quand les malheureux sont heureux, vous êtes malheureux ; pour changer. Quand les malheureux sont malheureux, vous êtes malheureux avec eux ; quand les malheureux sont heureux, pour vous rattraper, vous êtes encore plus malheureux. Il faudra changer ça, ma fille, il faudra changer ça. Ou ça finira mal. Ils étaient heureux, ces deux gamins, pendant qu’ils mangeaient ton pain. Ça leur a toujours fait un quart d’heure de bon. Alors vous autres vous en profitez pour que ça vous fasse encore un quart d’heure de mauvais. C’est toujours ça de pris. Vous êtes malins. Vous ne perdez rien. Un quart d’heure de plus mauvais. Vous savez profiter, vous profitez de tout. Un quart d’heure de pire. C’est toujours autant de bon. C’est toujours autant de gagné. Vous êtes des profiteurs.
+— Oui, oui, vous avez inventé ça, aussi. Tout ça c’est très perfectionné. Vous avez un secret pour ça. Vous réussissez à souffrir plus que ceux qui souffrent eux-mêmes. Où les malheureux sont malheureux une fois, vous vous rendez malheureux cent fois, pour le même malheur. Quand les malheureux sont malheureux, vous êtes malheureux ; quand les malheureux sont heureux, vous êtes malheureux ; pour changer. Quand les malheureux sont malheureux, vous êtes malheureux avec eux ; quand les malheureux sont heureux, pour vous rattraper, vous êtes encore plus malheureux. Il faudra changer ça, ma fille, il faudra changer ça. Ou ça finira mal. Ils étaient heureux, ces deux gamins, pendant qu’ils mangeaient ton pain. Ça leur a toujours fait un quart d’heure de bon. Alors vous autres vous en [p. 39] profitez pour que ça vous fasse encore un quart d’heure de mauvais. C’est toujours ça de pris. Vous êtes malins. Vous ne perdez rien. Un quart d’heure de plus mauvais. Vous savez profiter, vous profitez de tout. Un quart d’heure de pire. C’est toujours autant de bon. C’est toujours autant de gagné. Vous êtes des profiteurs.
 
 Jeannette
 
@@ -312,7 +312,7 @@ On jeûnerait tout le temps si ça servait une fois. On jeûnerait tout le temps
 
 Hauviette
 
-— Ni les embêtements de demain, ni les embêtements d’hier : aujourd’hui seulement les embêtements d’aujourd’hui. Il faut prendre le temps comme il vient, même le temps des autres. Il faut prendre le temps comme le bon Dieu nous l’envoie, même comme il l’envoie aux autres, comme il nous envoie le temps des autres.
+— Ni les embêtements de demain, ni les embêtements d’hier : aujourd’hui seulement les embêtements d’aujourd’hui. Il faut prendre le temps comme il vient, même le temps des autres. Il faut prendre le temps [p. 40] comme le bon Dieu nous l’envoie, même comme il l’envoie aux autres, comme il nous envoie le temps des autres.
 
 Jeannette
 
@@ -320,11 +320,11 @@ Jeannette
 
 Un silence bref.
 
-Les voilà repartis sur la route affameuse. Dans la poussière, dans la boue, dans la faim. Dans l’avenir, dans la détresse, dans l’anxiété de l’avenir. Qui leur donnera, mon Dieu qui leur donnera le pain de chaque jour. Mais au contraire ils marcheront dans la détresse et dans la faim de chaque jour. Ils pleuraient encore en riant. Et ils riaient en pleurant, comme un rayon de soleil tout à travers leurs larmes. Leurs grosses larmes oubliées glissaient et tombaient sur leur pain. C’était comme les dernières gouttes de pluie quand le soleil est revenu. Ils mangeaient sur leur pain, tartinées, le reste de leurs larmes. Qu’importent nos efforts d’un jour ? qu’importent nos charités ? Je ne peux pourtant pas donner toujours. Je ne peux pas donner tout. Je ne peux pas donner à tout le monde. Je ne peux pourtant pas faire manger aux passants tout le pain de mon père. Et même alors, est-ce que ça paraîtrait ? dans la masse des affamés. Elle cesse insensiblement de filer. Pour un blessé que nous soignons par hasard, pour un enfant à qui nous donnons à manger, la guerre infatigable en fait par centaines, elle, et tous les jours, des blessés, des malades et des abandonnés. Tous nos efforts sont vains ; nos charités sont vaines. La guerre est la plus forte à faire la souffrance. Ah ! maudite soit-elle ! et maudits ceux qui l’ont apportée sur la terre de France.
+Les voilà repartis sur la route affameuse. Dans la poussière, dans la boue, dans la faim. Dans l’avenir, dans la détresse, dans l’anxiété de l’avenir. Qui leur donnera, mon Dieu qui leur donnera le pain de chaque jour. Mais au contraire ils marcheront dans la détresse et dans la faim de chaque jour. Ils pleuraient encore en riant. Et ils riaient en pleurant, comme un rayon de soleil tout à travers leurs larmes. Leurs grosses larmes oubliées glissaient et tombaient sur leur pain. C’était comme les dernières gouttes de pluie quand le soleil est revenu. Ils mangeaient sur leur pain, tartinées, le reste de leurs larmes. Qu’importent nos efforts d’un jour ? qu’importent nos charités ? Je ne peux pourtant pas donner toujours. Je ne peux pas donner tout. Je ne peux pas donner à tout le monde. Je ne peux pourtant pas faire manger aux passants tout le pain de mon père. Et même alors, est-ce que ça paraîtrait ? dans la masse des affamés. Elle cesse insensiblement de filer. Pour [p. 41] un blessé que nous soignons par hasard, pour un enfant à qui nous donnons à manger, la guerre infatigable en fait par centaines, elle, et tous les jours, des blessés, des malades et des abandonnés. Tous nos efforts sont vains ; nos charités sont vaines. La guerre est la plus forte à faire la souffrance. Ah ! maudite soit-elle ! et maudits ceux qui l’ont apportée sur la terre de France.
 
 Elle s’est complètement arrêtée de filer. Un silence.
 
-Nous aurons beau faire, nous aurons beau faire, ils iront toujours plus vite que nous, ils en feront toujours plus que nous, davantage que nous. Il ne faut qu’un briquet pour brûler une ferme. Il faut, il a fallu des années pour la bâtir. Ça n’est pas difficile ; ça n’est pas malin. Il faut des mois et des mois, il a fallu du travail et du travail pour pousser une moisson. Et il ne faut qu’un briquet pour flamber une moisson. Il faut des années et des années pour faire pousser un homme, il a fallu du pain et du pain pour le nourrir, et du travail et du travail et des travaux et des travaux de toutes sortes. Et il suffit d’un coup pour tuer un homme. Un coup de sabre, et ça y est. Pour faire un bon chrétien il faut que la charrue ait travaillé vingt ans. Pour défaire un chrétien il faut que le sabre travaille une minute. C’est toujours comme ça. C’est dans le genre de la charrue de travailler vingt ans. C’est dans le genre du sabre de travailler une minute ; et d’en faire plus ; d’être le plus fort. D’en finir. Alors nous autres nous serons toujours les moins forts. Nous irons toujours moins vite, nous en ferons toujours moins. Nous sommes le parti de ceux qui construisent. Ils sont le parti de ceux qui démolissent. Nous sommes le parti de la charrue. Ils sont le parti du sabre. Nous serons toujours battus. Ils auront toujours le dessus dessus nous, par dessus nous.
+Nous aurons beau faire, nous aurons beau faire, ils iront toujours plus vite que nous, ils en feront toujours plus que nous, davantage que nous. Il ne faut qu’un briquet pour brûler une ferme. Il faut, il a fallu des années pour la bâtir. Ça n’est pas difficile ; ça n’est pas malin. Il faut des mois et des mois, il a fallu du travail et du travail pour pousser une moisson. Et il ne faut qu’un briquet pour flamber une moisson. Il faut des années et des années pour faire pousser un homme, il a fallu du pain et du pain pour le nourrir, et du travail et du travail et des travaux et des travaux de toutes sortes. Et il suffit d’un coup pour tuer un homme. Un coup de sabre, et ça y est. Pour faire un bon chrétien il faut que la charrue ait travaillé vingt ans. Pour défaire un chrétien il faut que le sabre travaille une minute. C’est toujours comme ça. C’est dans le genre de la charrue de travailler vingt ans. C’est dans le genre du sabre de travailler une minute ; et d’en faire plus ; d’être le plus fort. D’en finir. Alors nous autres nous serons toujours les moins forts. Nous irons [p. 42] toujours moins vite, nous en ferons toujours moins. Nous sommes le parti de ceux qui construisent. Ils sont le parti de ceux qui démolissent. Nous sommes le parti de la charrue. Ils sont le parti du sabre. Nous serons toujours battus. Ils auront toujours le dessus dessus nous, par dessus nous.
 
 Nous aurons beau dire.
 
@@ -334,7 +334,7 @@ Pour un blessé qui se traîne au long des routes, pour un homme que nous ramass
 
 Un silence.
 
-Et le pain éternel. Celui qui manque trop du pain quotidien n’a plus aucun goût au pain éternel, au pain de Jésus-Christ.
+[p. 43] Et le pain éternel. Celui qui manque trop du pain quotidien n’a plus aucun goût au pain éternel, au pain de Jésus-Christ.
 
 Un silence.
 
@@ -346,7 +346,7 @@ Un silence.
 
 Mon Dieu, mon Dieu nous ne vous faisons pas faire votre métier.
 
-Un silence. Elle se remet à filer.
+Un silence. [p. 44] Elle se remet à filer.
 
 Et puis ! qu’est-ce que ça lui fait ? mes malédictions. Je pourrais passer ma vie entière à la maudire, du matin au soir, et les villes n’en seront pas moins efforcées, et les hommes d’armes n’en feront pas moins chevaucher leurs chevaux dans les blés vénérables.
 
@@ -368,7 +368,7 @@ Et vous vigne, sœur du blé. Grain de la grappe de vigne. Raisin des treilles. 
 
 Vin qui fûtes servi sur la table de Notre-Seigneur. Vigne, vin qui fûtes bu par Notre-Seigneur même, qui un jour entre tous les jours fûtes bu.
 
-Vigne, vigne sacrée, vin qui fûtes changé au sang de Jésus-Christ, un jour entre tous les jours, et qui tous les jours aux mains du prêtre êtes changé, n’étant plus vous-même, mais étant le sang de Jésus-Christ.
+[p. 45] Vigne, vigne sacrée, vin qui fûtes changé au sang de Jésus-Christ, un jour entre tous les jours, et qui tous les jours aux mains du prêtre êtes changé, n’étant plus vous-même, mais étant le sang de Jésus-Christ.
 
 Un silence.
 
@@ -390,7 +390,7 @@ Une fois, cette fois ; et depuis tant de fois.
 
 Sera-t-il dit que vous abandonnerez, que vous aurez abandonné la chrétienté de vos enfants.
 
-Tout est plein de la guerre et de perdition. Et c’est la guerre qui fait la perdition. Sera-t-il dit que vous nous abandonnerez à la guerre.
+Tout est plein de la guerre et de perdition. Et c’est [p. 46] la guerre qui fait la perdition. Sera-t-il dit que vous nous abandonnerez à la guerre.
 
 Un silence.
 
@@ -408,7 +408,7 @@ Autrement qu’est-ce que ça lui fait, nos malédictions. Nous pourrions passer
 
 Un silence.
 
-Mais nous petits de quel pouvoir la maudire, et de quelle efficacité. J’aurais mieux fait de filer tranquille. Tant qu’il n’y aura pas eu quelqu’un pour tuer la gueuse, pour meurtrir le meurtre et pour sauver ce peuple, tant qu’il n’y aura pas eu quelqu’un pour tuer la guerre, nous serons comme les enfants quand on s’amuse en bas dans les prés à faire des digues et des levées avec de la terre et avec le sable, avec la boue de la Meuse. La Meuse finit toujours par passer par dessus.
+Mais nous petits de quel pouvoir la maudire, et de [p. 47] quelle efficacité. J’aurais mieux fait de filer tranquille. Tant qu’il n’y aura pas eu quelqu’un pour tuer la gueuse, pour meurtrir le meurtre et pour sauver ce peuple, tant qu’il n’y aura pas eu quelqu’un pour tuer la guerre, nous serons comme les enfants quand on s’amuse en bas dans les prés à faire des digues et des levées avec de la terre et avec le sable, avec la boue de la Meuse. La Meuse finit toujours par passer par dessus.
 
 Un jour ou l’autre.
 
@@ -440,13 +440,13 @@ Hauviette
 
 — Je suis une fille qui voit clair. On n’est pas l’amie d’une fille de Dieu.
 
-Jeannette
+[p. 48] Jeannette
 
 — Madame Gervaise est au couvent. Nulle fille n’entre au couvent que Dieu ne l’ait appelée par son nom. Il y a une vocation. Il faut qu’il y ait une vocation. Nulle fille n’entre au couvent, nulle âme ne se réfugie au couvent, nulle âme, nul corps aussi, hélas, que Dieu ne l’ait convoquée, par son nom, instruite, commandée, désignée, par son nom, conduite par la main, et quelquefois forcée et prise pour lui. Il faut une vocation. Il faut que Dieu l’ait destinée. Nommée. Alors aussi Dieu leur a révélé, sans doute, Dieu doit leur avoir dit de ce que nous ne savons pas, de ce que nous ignorons nous autres. Dieu doit leur avoir fait des révélations particulières.
 
 Hauviette
 
-— Il n’y a point de révélations particulières. Il n’y a qu’une révélation pour tout le monde ; et c’est la révélation de Dieu et de Notre-Seigneur-Jésus-Christ. De Dieu par lui-même et par Notre-Seigneur-Jésus-Christ. C’est une révélation pour tous les bons chrétiens, pour tous les chrétiens, même pour les mauvais, et pour les pécheurs, pour tous les bons paroissiens. Pour tout homme et toute femme, pour toute personne de la paroisse. On fait savoir aux personnes de la paroisse. Qu’il y a promesse de salut… Entre Dieu et sa créature. On fait assavoir. Quand on sonne, quand on bat le ban de moisson, on le bat pour tout le monde, pour tous les moissonneurs. Et après la moisson quand on bat le ban de glanage, on le bat pour tout le monde, le ban de glanée, pour toutes les glaneuses, pour toutes les pauvres femmes qui vont glaner, ramasser les épis dans les champs, les épis qui sont tombés des gerbes. Quand on bat le ban de vendange, on le bat pour tout le monde, pour tous les vendangeurs. Et après la vendange quand on bat le ban de grappillage, on le bat pour toutes les pauvres bonnes femmes qui vont grappiller, pour toutes les vieilles bonnes femmes qui vont ramasser ce qui reste sur le bois, et qui n’était pas encore bien mûr au temps de la vendange. Tout ce qui était encore un peu vert, un peu verduret. Or il y a quatorze siècles que l’on a fait battre le ban du salut. Pour toutes les paroisses. Pour toutes les personnes de toutes les paroisses. C’est la révélation commune. La révélation chrétienne. La révélation paroissiale. Le bon Dieu a appelé tout le monde, il a convoqué tout le monde, il a nommé tout le monde. Sa Providence pourvoit. Sa Providence prévoit. Sa Providence veille sur tout le monde, voit sur tout le monde, voit pour tout le monde. Il a vue sur tout le monde. Il conduit tout le monde par la main. Il nous a toutes désignées. Nous sommes toutes entrées au couvent de chrétienté. Nous nous sommes toutes réfugiées au grand couvent de chrétienté. Dieu nous a toutes instruites, convoquées, il nous a toutes commandées. Nous sommes tous de la maison, de la même maison, et c’est Dieu qui conduit toute la maisonnée. Il nous a toutes appelées par notre nom, qui est notre nom de baptême. Il nous a toutes fait la même révélation, qui est que nous irons en paradis si nous vivons en bons chrétiens. Il nous a toutes fait la même vocation, d’aller à notre tour en paradis si nous vivons en bons chrétiens. Il n’y en a point qui communiquent avec Dieu de plus près que les autres. Toute parole d’homme et de femme, du père, de la mère et des enfants arrive directement aux oreilles de Dieu, toute prière humaine, toute prière chrétienne arrive, monte directement à l’oreille de Dieu. Toute parole des lèvres, toute parole du cœur. Et vous autres, les grandes, celles qui avez commencé, vous autres qui avez fait votre première communion, vous voyez, vous mangez directement le bon Dieu, vous vous nourrissez directement de Dieu.
+— Il n’y a point de révélations particulières. Il n’y a qu’une révélation pour tout le monde ; et c’est la révélation de Dieu et de Notre-Seigneur-Jésus-Christ. De Dieu par lui-même et par Notre-Seigneur-Jésus-Christ. C’est une révélation pour tous les bons chrétiens, pour tous les chrétiens, même pour les mauvais, et pour les pécheurs, pour tous les bons paroissiens. Pour tout homme et toute femme, pour toute personne de la paroisse. On fait savoir aux personnes de la paroisse. Qu’il y a promesse de salut… Entre Dieu et sa créature. On fait assavoir. Quand on sonne, quand on bat le ban de moisson, on le bat pour tout le monde, pour tous les moissonneurs. Et après la moisson quand on bat le ban de glanage, on le bat pour tout le monde, le ban [p. 49] de glanée, pour toutes les glaneuses, pour toutes les pauvres femmes qui vont glaner, ramasser les épis dans les champs, les épis qui sont tombés des gerbes. Quand on bat le ban de vendange, on le bat pour tout le monde, pour tous les vendangeurs. Et après la vendange quand on bat le ban de grappillage, on le bat pour toutes les pauvres bonnes femmes qui vont grappiller, pour toutes les vieilles bonnes femmes qui vont ramasser ce qui reste sur le bois, et qui n’était pas encore bien mûr au temps de la vendange. Tout ce qui était encore un peu vert, un peu verduret. Or il y a quatorze siècles que l’on a fait battre le ban du salut. Pour toutes les paroisses. Pour toutes les personnes de toutes les paroisses. C’est la révélation commune. La révélation chrétienne. La révélation paroissiale. Le bon Dieu a appelé tout le monde, il a convoqué tout le monde, il a nommé tout le monde. Sa Providence pourvoit. Sa Providence prévoit. Sa Providence veille sur tout le monde, voit sur tout le monde, voit pour tout le monde. Il a vue sur tout le monde. Il conduit tout le monde par la main. Il nous a toutes désignées. Nous sommes toutes entrées au couvent de chrétienté. Nous nous sommes toutes réfugiées au grand couvent de chrétienté. Dieu nous a toutes instruites, convoquées, il nous a toutes commandées. Nous sommes tous de la maison, de la même maison, et c’est Dieu qui conduit toute la maisonnée. Il nous a toutes appelées par notre nom, qui est notre nom de baptême. Il nous a toutes fait la même révélation, qui est que nous irons en paradis si nous vivons en bons chrétiens. Il nous a toutes fait la même vocation, d’aller à notre tour en paradis si nous vivons [p. 50] en bons chrétiens. Il n’y en a point qui communiquent avec Dieu de plus près que les autres. Toute parole d’homme et de femme, du père, de la mère et des enfants arrive directement aux oreilles de Dieu, toute prière humaine, toute prière chrétienne arrive, monte directement à l’oreille de Dieu. Toute parole des lèvres, toute parole du cœur. Et vous autres, les grandes, celles qui avez commencé, vous autres qui avez fait votre première communion, vous voyez, vous mangez directement le bon Dieu, vous vous nourrissez directement de Dieu.
 
 Jeanne baisse la tête.
 
@@ -458,7 +458,7 @@ Nous aussi nous avons été appelées par le baptême, par notre baptême, pour 
 
 Jeannette
 
-— Madame Gervaise est au couvent : les saintes et les saints fondateurs. Il y a eu tellement de grands saints, et des si grands saints, à la fondation des couvents, que toute leur sainteté doit se reporter, se reverser particulièrement sur ceux qui sont appelés dans leurs couvents.
+— Madame Gervaise est au couvent : les saintes et les saints fondateurs. Il y a eu tellement de grands saints, et des si grands saints, à la fondation des couvents, que toute leur sainteté doit se reporter, se [p. 51] reverser particulièrement sur ceux qui sont appelés dans leurs couvents.
 
 Hauviette
 
@@ -484,7 +484,7 @@ Toutes ses filles et tous ses fils, tous ses frères et toutes ses sœurs que le
 
 Que la vocation du baptême lui a faits.
 
-Il y a la communion des saints ; et elle commence à Jésus. Il est dedans. Il est à la tête. Toutes les prières, toutes les épreuves ensemble, tous les travaux, tous les mérites, toutes les vertus ensemble de Jésus et de tous les autres saints ensemble, toutes les saintetés ensemble travaillent et prient pour tout le monde ensemble, pour toute la chrétienté, pour le salut de tout le monde. Ensemble.
+Il y a la communion des saints ; et elle commence à Jésus. Il est dedans. Il est à la tête. Toutes les prières, toutes les épreuves ensemble, tous les travaux, tous les [p. 52] mérites, toutes les vertus ensemble de Jésus et de tous les autres saints ensemble, toutes les saintetés ensemble travaillent et prient pour tout le monde ensemble, pour toute la chrétienté, pour le salut de tout le monde. Ensemble.
 
 Je suis une petite Française qui voit clair ; et je ne laisse pas dire. Je suis une petite Lorraine qui voit clair.
 
@@ -510,7 +510,7 @@ Jeannette, Jeannette, si nous en faisions tous autant.
 
 Notre-Seigneur-Jésus-Christ n’a pas été au couvent. Il n’a pas vécu dans un couvent. Il a vécu chez son père et chez sa mère, comme un garçon. Il était charpentier ; de son état. Et après il ne s’est pas retiré. Au contraire il est allé pendant trois ans faire sa prédication publique.
 
-Jeannette
+[p. 53] Jeannette
 
 — Je voulais voir madame Colette, mais elle a beaucoup d’âmes à sauver. Alors j’ai dit à mon oncle d’aller trouver madame Gervaise à Nancy.
 
@@ -528,7 +528,7 @@ Hauviette
 
 — La dernière fois qu’il y a eu des soldats, sa mère s’est sauvée dans l’île avec nous ; seulement il n’y avait personne, avec elle, pour emporter ses affaires ; moi, je ne pouvais pas, l’aider, lui porter ses affaires, puisqu’il y avait maman, qui avait besoin de moi. Ma pauvre Jeannette, ma pauvre Jeannette, alors elle se sauvait comme une pauvre vieille bonne femme toute seule. C’était affreux, c’était affreux. On en pleurait. Ça crevait le cœur, c’était une pitié. Mais on ne pouvait rien y faire. Elle baissait le dos, en courant. Je la vois encore. C’était honteux. On aurait eu envie d’y prêter des enfants. Aussi, après ça, alors quand elle est revenue, chez elle, quand elle est rentrée dans sa maison, elle n’a plus rien trouvé du tout de tout ce qu’elle avait avant : les soldats avaient tout volé, tout brûlé. On avait honte pour elle.
 
-Elle se sauvait comme une pauvre vieille bonne femme de grand’mère qui n’aurait pas d’enfants.
+[p. 54] Elle se sauvait comme une pauvre vieille bonne femme de grand’mère qui n’aurait pas d’enfants.
 
 Un silence bref.
 
@@ -552,7 +552,7 @@ Jeannette
 
 — Alors tu y tiens ? à ce que nous fassions, ensemble, des digues et des levées en terre, avec la terre et la boue du fleuve, avec le sable, devant ce fleuve de perdition ?
 
-Hauviette
+[p. 55] Hauviette
 
 — Voyons, Jeannette, il ne faut pas te fâcher. Tu as raison. Le mieux, si on pouvait, ce serait de tuer la guerre, comme tu dis.
 
@@ -574,7 +574,7 @@ Par une paix d’homme.
 
 Hauviette
 
-— Tu as raison, ma grande, tu as raison. Le mieux, si on pouvait, ce serait de tuer la guerre, comme tu dis. Mais pour tuer la guerre, il faut faire la guerre ; pour tuer la guerre, il faut un chef de guerre ; riant comme de la plaisanterie la plus énorme, comme de l’imagination la plus invraisemblable ; et ce n’est pas nous ? n’est-ce pas ? qui ferons la guerre ? ce n’est pas nous qui serons jamais des chefs de guerre ? Alors nous, en attendant qu’on ait tué la guerre, il nous faut travailler, nous, chacun de son côté, chacun de son mieux, à garder sauf tout ce qui n’est pas encore gâté.
+— Tu as raison, ma grande, tu as raison. Le mieux, si on pouvait, ce serait de tuer la guerre, comme tu [p. 56] dis. Mais pour tuer la guerre, il faut faire la guerre ; pour tuer la guerre, il faut un chef de guerre ; riant comme de la plaisanterie la plus énorme, comme de l’imagination la plus invraisemblable ; et ce n’est pas nous ? n’est-ce pas ? qui ferons la guerre ? ce n’est pas nous qui serons jamais des chefs de guerre ? Alors nous, en attendant qu’on ait tué la guerre, il nous faut travailler, nous, chacun de son côté, chacun de son mieux, à garder sauf tout ce qui n’est pas encore gâté.
 
 Chacun de notre côté.
 
@@ -586,11 +586,11 @@ Hauviette
 
 — Jeannette, écoute-moi bien :
 
-Voilà bientôt cinquante ans passés, au dire des anciens, que le soldat moissonne à sa fantaisie ; voilà bientôt cinquante ans passés que le soldat écrase, ou brûle, ou vole, à sa guise, la moisson mûre ; et pour le moins qu’il foule au pied des chevaux la moisson mûre. Eh bien ! après tout ce temps-là, tous les ans, à l’automne, les bons laboureurs, ton père, le mien, tes deux grands frères, les pères de nos amies, toujours les mêmes, les mêmes paysans, les mêmes paysans français, labourent avec le même soin les mêmes terres, à la face de Dieu, les terres de là-bas, et les ensemencent. Voilà ce qui garde tout. Les maisons démolies, on les rebâtit. Les églises, les églises mêmes, les paroisses démolies, on les rebâtit. La paroisse n’a jamais chômé. Et avec tous ces embroussaillements le culte, le culte de Dieu n’a jamais chômé. Voilà ce qui garde tout. Ce sont des bons chrétiens. La messe n’a jamais chômé ; ni les vêpres ; ni aucun office ; ni aucun service de Dieu. Et ils n’ont jamais manqué de faire leurs Pâques, au moins une fois par an. Voilà ce qui garde tout. Le travail. Le travail du bon Dieu. Ils n’auraient, eux aussi, qu’à se faire soldats ; ça n’est pas difficile : on reçoit moins de coups, puisqu’on en donne aux autres. Une fois soldats, ils n’auraient, eux aussi, qu’à faire la moisson sans avoir fait les semailles. Mais les bons laboureurs aiment les bons labours et les bonnes semailles…
+Voilà bientôt cinquante ans passés, au dire des anciens, que le soldat moissonne à sa fantaisie ; voilà bientôt [p. 57] cinquante ans passés que le soldat écrase, ou brûle, ou vole, à sa guise, la moisson mûre ; et pour le moins qu’il foule au pied des chevaux la moisson mûre. Eh bien ! après tout ce temps-là, tous les ans, à l’automne, les bons laboureurs, ton père, le mien, tes deux grands frères, les pères de nos amies, toujours les mêmes, les mêmes paysans, les mêmes paysans français, labourent avec le même soin les mêmes terres, à la face de Dieu, les terres de là-bas, et les ensemencent. Voilà ce qui garde tout. Les maisons démolies, on les rebâtit. Les églises, les églises mêmes, les paroisses démolies, on les rebâtit. La paroisse n’a jamais chômé. Et avec tous ces embroussaillements le culte, le culte de Dieu n’a jamais chômé. Voilà ce qui garde tout. Ce sont des bons chrétiens. La messe n’a jamais chômé ; ni les vêpres ; ni aucun office ; ni aucun service de Dieu. Et ils n’ont jamais manqué de faire leurs Pâques, au moins une fois par an. Voilà ce qui garde tout. Le travail. Le travail du bon Dieu. Ils n’auraient, eux aussi, qu’à se faire soldats ; ça n’est pas difficile : on reçoit moins de coups, puisqu’on en donne aux autres. Une fois soldats, ils n’auraient, eux aussi, qu’à faire la moisson sans avoir fait les semailles. Mais les bons laboureurs aiment les bons labours et les bonnes semailles…
 
 Comme se reprenant :
 
-Écoute, je ne voudrais pas dire une bêtise. Mais au fond je crois bien qu’ils aiment tout de même autant le labour et les semailles que la moisson. Ils aiment autant au fond labourer que moissonner et semer que récolter, parce que tout cela c’est le travail, le même travail, le même sacré travail à la face de Dieu.
+Écoute, je ne voudrais pas dire une bêtise. Mais au fond je crois bien qu’ils aiment tout de même autant le labour et les semailles que la moisson. Ils aiment autant au fond labourer que moissonner et semer que [p. 58] récolter, parce que tout cela c’est le travail, le même travail, le même sacré travail à la face de Dieu.
 
 Au fond ils ne veulent pas moissonner sans avoir labouré, récolter sans avoir semé. Ça ne serait pas juste. Ça ne serait pas dans l’ordre du bon Dieu.
 
@@ -610,7 +610,7 @@ Jeannette
 
 — Hauviette, Hauviette…
 
-Hauviette
+[p. 59] Hauviette
 
 — Parce que le jeu des créatures est agréable à Dieu. L’amusement des petites filles, l’innocence des petites filles est agréable à Dieu. L’innocence des enfants est la plus grande gloire de Dieu. Tout ce que l’on fait dans la journée est agréable à Dieu, pourvu naturellement que ça soit comme il faut. Tout est à Dieu, tout regarde Dieu, tout se fait sous le regard de Dieu ; toute la journée est à Dieu. Toute la prière est à Dieu, tout le travail est à Dieu ; tout le jeu aussi est à Dieu, quand c’est l’heure de jouer. Je suis une petite Française, je n’ai pas peur de Dieu, parce qu’il est notre père. Mon père ne me fait pas peur. La prière du matin et la prière du soir, l’*Angelus* du matin et l’*Angelus* du soir, les trois repas par jour et le goûter de quatre heures et l’appétit aux repas et le *Benedicite* avant les repas, le travail entre les repas et le jeu quand il faut et l’amusement quand on peut, prier en se levant parce que la journée commence, prier en se couchant parce que la journée finit et que la nuit commence, demander avant, remercier après, et toujours de la bonne humeur, c’est pour tout ça ensemble et pour tout ça l’un après l’autre que nous avons été mis sur terre, c’est tout ça ensemble, tout ça l’un après l’autre qui fait la journée du bon Dieu. Si tout à l’heure on me disait : Tu sais, Hauviette, c’est pour dans une demi-heure…
 
@@ -618,7 +618,7 @@ Jeannette
 
 — Ma petite Hauviette, ma petite Hauviette.
 
-Hauviette
+[p. 60] Hauviette
 
 — Je continuerais à filer, si je filais, et à jouer, si je jouais. Et en arrivant je dirais au bon Dieu : Notre père, qui êtes aux cieux, je suis la petite Hauviette, de la paroisse de Domremy en Lorraine ; pour vous servir ; de votre paroisse de Domremy dans votre Lorraine de chrétienté. Vous nous avez rappelés un peu de bonne heure, vu que je n’étais encore qu’une toute petite fille. Mais vous êtes un bon père et vous savez ce que vous faites.
 
@@ -628,7 +628,7 @@ Je suis une petite Française têtue. Jamais on ne me fera croire qu’il faut a
 
 Un silence.
 
-Je suis comme eux. Nous sommes leurs filles. Il faut moins de force pour abattre un bonhomme que pour abattre un chêne. Il faut moins de peine, il est plus facile d’être soldat que d’être bûcheron, il est plus facile d’être soldat que d’être paysan ; il est plus facile, il est plus agréable, à ce qu’il semble, du moins on le dit, on dirait, il semblerait qu’il est plus agréable d’être bourreau que d’être victime. C’est un fait extraordinaire pourtant, c’est une des plus grandes preuves, c’est une des plus grandes marques de la bonté de Dieu qu’avec ça il y ait toujours autant de paysans que de soldats, autant de martyrs que de bourreaux ; autant de paysans qu’il en faut, autant de martyrs, autant de victimes qu’il en faut ; toujours autant des uns et des autres ; c’est la plus grande preuve qu’il y ait de la présence de Dieu parmi nous, qu’on a beau faire, qu’on dirait qu’on fait tout ce qu’on peut pour rendre certains métiers impossibles, pour décourager certains métiers, et qu’il y en ait toujours autant dans ces métiers-là, autant qu’il en faut pour faire marcher le monde. Et qu’on ne peut pas décourager les paysans, et qu’on ne peut pas décourager les victimes et les martyrs. Et que les soldats se lasseront avant les paysans, et que les bourreaux se lasseront avant les victimes et les martyrs.
+Je suis comme eux. Nous sommes leurs filles. Il faut moins de force pour abattre un bonhomme que pour abattre un chêne. Il faut moins de peine, il est plus facile d’être soldat que d’être bûcheron, il est plus facile d’être soldat que d’être paysan ; il est plus facile, il est plus agréable, à ce qu’il semble, du moins on le dit, on dirait, il semblerait qu’il est plus agréable d’être bourreau que d’être victime. C’est un fait extraordinaire pourtant, c’est une des plus grandes preuves, c’est une des plus grandes marques de la bonté de Dieu qu’avec ça il y ait toujours autant de paysans que de soldats, autant de martyrs que de bourreaux ; autant de paysans qu’il [p. 61] en faut, autant de martyrs, autant de victimes qu’il en faut ; toujours autant des uns et des autres ; c’est la plus grande preuve qu’il y ait de la présence de Dieu parmi nous, qu’on a beau faire, qu’on dirait qu’on fait tout ce qu’on peut pour rendre certains métiers impossibles, pour décourager certains métiers, et qu’il y en ait toujours autant dans ces métiers-là, autant qu’il en faut pour faire marcher le monde. Et qu’on ne peut pas décourager les paysans, et qu’on ne peut pas décourager les victimes et les martyrs. Et que les soldats se lasseront avant les paysans, et que les bourreaux se lasseront avant les victimes et les martyrs.
 
 On croit, on pourrait croire qu’il vaut mieux être à la place du bourreau qu’à la place de la victime, à la place du bourreau qu’à la place du martyr. Il faut croire que c’est une erreur.
 
@@ -638,7 +638,7 @@ Jeannette
 
 Hauviette
 
-— Je suis une bonne chrétienne. Je suis une bonne Française. Pour que le bon Dieu bénisse les moissons, Jeannette, il faut d’abord que nous ayons fait les semailles ; c’est pour cela que nous commençons par les faire tous les ans. Puis, quand la terre bien prête est bien ensemencée, nous faisons nos prières pour que le soldat ne vienne pas, pour que le blé nouveau naisse et pousse en moisson. Pour que la moisson croisse et que le blé foisonne. Nous, c’est tout ce que nous pouvons faire, c’est tout ce que nous avons à faire : le reste au bon Dieu ; nous sommes dans sa main ; il est le maître ; il nous exauce à sa volonté.
+— Je suis une bonne chrétienne. Je suis une bonne Française. Pour que le bon Dieu bénisse les moissons, Jeannette, il faut d’abord que nous ayons fait les semailles ; c’est pour cela que nous commençons par les [p. 62] faire tous les ans. Puis, quand la terre bien prête est bien ensemencée, nous faisons nos prières pour que le soldat ne vienne pas, pour que le blé nouveau naisse et pousse en moisson. Pour que la moisson croisse et que le blé foisonne. Nous, c’est tout ce que nous pouvons faire, c’est tout ce que nous avons à faire : le reste au bon Dieu ; nous sommes dans sa main ; il est le maître ; il nous exauce à sa volonté.
 
 Jeannette
 
@@ -652,7 +652,7 @@ Lui demander raison. Lui chercher des raisons.
 
 Toi-même tu travailles bien. Tu travailles comme tout le monde. Tu travailles mieux que moi. Tu travailles mieux que personne. Tu files la laine ; la laine, seule utilité. Tu en fais plus que moi. Ce matin tu en auras fait plus que moi. Je cause et en même temps je ne fais rien. Tu causes et en même temps tu travailles.
 
-Fille inquiète, âme insatiable, âme inquiète, si tu crois ce que tu dis, alors au moins ne travaille pas.
+[p. 63] Fille inquiète, âme insatiable, âme inquiète, si tu crois ce que tu dis, alors au moins ne travaille pas.
 
 Jeannette
 
@@ -672,7 +672,7 @@ Un silence. Hauviette
 
 Par ici. Par là.
 
-C’est honteux. C’est affreux. Sa mère à présent en veut au bon Dieu. Sa mère est jalouse du bon Dieu. Sa mère fait des reproches au bon Dieu. Elle reproche au bon Dieu de lui avoir volé sa fille. C’est une impiété, une impiété comme on n’en avait jamais vu. Qui n’a pas de nom. Sa mère a dit ça, que le bon Dieu était un voleur.
+C’est honteux. C’est affreux. Sa mère à présent en veut au bon Dieu. Sa mère est jalouse du bon Dieu. Sa [p. 64] mère fait des reproches au bon Dieu. Elle reproche au bon Dieu de lui avoir volé sa fille. C’est une impiété, une impiété comme on n’en avait jamais vu. Qui n’a pas de nom. Sa mère a dit ça, que le bon Dieu était un voleur.
 
 Qu’il lui avait volé sa fille.
 
@@ -686,7 +686,7 @@ Au revoir. L’appétit aux repas. L’appétit aux prières.
 
 Elle sort. Jeannette Un long silence.
 
-Mon Dieu, mon Dieu, qu’est-ce qu’il y a donc ? De tout temps, hélas, dans tous les temps on s’est perdu ; mais depuis quarante ans hélas on ne fait plus que cela, on ne fait plus que de se perdre. Qu’est-ce qu’il y a, mon Dieu, qu’est-ce qu’il y a. Il y en avait encore qui se sauvaient. Il y en avait qui en réchappaient. Mais maintenant, mon Dieu, qui répondrait qu’il y en a qui se sauvent, qui répondrait qu’il y en a quelques-uns seulement, même seulement, même au moins, qui en réchappent. C’était la terre, hélas, quelquefois, souvent c’était la terre qui préparait à l’enfer. Aujourd’hui ce n’est plus même cela ; ce n’est plus la terre qui prépare à l’enfer. C’est l’enfer même qui redéborde sur la terre. Qu’est-ce qu’il y a donc, mon Dieu, qu’est-ce qu’il y a donc de changé, qu’est-ce qu’il y a donc de nouveau. Qu’avez-vous fait de ce peuple, de votre peuple chrétien. Faudra-t-il que vous ayez envoyé votre Fils en vain et sera-t-il dit que Jésus sera mort en vain, votre Fils qui est mort pour nous. Sera-t-il dit que vous n’aurez point fait cesser la grande pitié qui est au royaume de France.
+Mon Dieu, mon Dieu, qu’est-ce qu’il y a donc ? De tout temps, hélas, dans tous les temps on s’est perdu ; mais depuis quarante ans hélas on ne fait plus que cela, on ne fait plus que de se perdre. Qu’est-ce qu’il y a, mon Dieu, qu’est-ce qu’il y a. Il y en avait encore qui se sauvaient. Il y en avait qui en réchappaient. Mais maintenant, mon Dieu, qui répondrait qu’il y en a qui se sauvent, qui répondrait qu’il y en a quelques-uns seulement, même seulement, même au moins, qui en réchappent. C’était la terre, hélas, quelquefois, souvent [p. 65] c’était la terre qui préparait à l’enfer. Aujourd’hui ce n’est plus même cela ; ce n’est plus la terre qui prépare à l’enfer. C’est l’enfer même qui redéborde sur la terre. Qu’est-ce qu’il y a donc, mon Dieu, qu’est-ce qu’il y a donc de changé, qu’est-ce qu’il y a donc de nouveau. Qu’avez-vous fait de ce peuple, de votre peuple chrétien. Faudra-t-il que vous ayez envoyé votre Fils en vain et sera-t-il dit que Jésus sera mort en vain, votre Fils qui est mort pour nous. Sera-t-il dit que vous n’aurez point fait cesser la grande pitié qui est au royaume de France.
 
 Un silence.
 
@@ -696,13 +696,13 @@ Jésus, Jésus, Jésus, aujourd’hui votre peuple a faim et vous ne rassasiez p
 
 Vous ne pleurerez pas sur cette multitude.
 
-Un silence. En vision.
+Un silence. [p. 66] En vision.
 
 Heureux ceux qui l’ont vu passer dans son pays ; heureux ceux qui l’ont vu marcher sur cette terre ; ceux qui l’ont vu marcher sur le lac temporel ; heureux ceux qui l’ont vu ressusciter Lazare. Quand on pense, mon Dieu, quand on pense que cela n’est arrivé qu’une fois. Quand on pense, mon Dieu, quand on pense. Quand je pense que c’était un homme comme tous les autres, un homme ordinaire ; apparemment comme tous les autres, apparemment ordinaire. Il marchait sur la route comme un homme ordinaire ; ses pieds portaient par terre ; et il montait les sentiers du coteau. Jérusalem, Jérusalem, tu as été plus bénie que Rome. En vérité, en vérité, tu as été plus favorisée, Jérusalem, tu as été plus fortunée. Un homme comme les autres. Et toi Nazareth, petit bourg, petite ville de Judée, tu es plus heureuse que Reims et que Saint-Denis. Et toi Bethléem, petit bourg de Juda, le plus petit des bourgs de Juda, le plus brillant des bourgs de Juda, tu brilleras éternellement aussi au dessus de tous les bourgs de la terre, tu brilleras éternellement au dessus de tous les bourgs de la chrétienté, éternellement infiniment au dessus de nos bourgs obscurs, de nos petites paroisses chrétiennes. Qui connaîtra jamais cette petite paroisse de Domremy. Qui saura jamais seulement le nom de cette petite paroisse de Domremy. Qui saura seulement qu’elle a jamais existé.
 
 *Et toi, Bethlehem, terre de Juda, tu n’es pas la moindre entre les principales villes de Juda ; car c’est de toi que sortira le Conducteur qui paîtra Israël, mon peuple.*
 
-Mais vous, paroisses chrétiennes, paroisses lorraines, paroisses françaises, vous avez été moins favorisées. Les plus grandes de vous, les plus saintes parmi vous, les plus pleines, les plus bourrées de sainteté d’entre vous, les plus grandes en sainteté de vous toutes n’ont rien eu qui approchât, même d’infiniment loin, de ce qui a été donné à ce petit bourg perdu. Vous Chartres, ville unique du pays de France, cathédrale unique au monde, Chartres, diocèse, ville unique au royaume de France, Chartres, qui êtes dévouée à notre Dame, Chartres qui êtes dévouée, dédiée, donnée à notre Dame, Chartres qui êtes vouée, qu’est-ce que vous êtes, Chartres, grande ville, en comparaison de ce petit bourg. Et vous aussi vous n’êtes rien, vous-même Saint-Michel, bourg unique, ville unique au monde, unique en toute chrétienté, basilique au monde. Et vous Tours, ville de Loire, ville de saint Martin, qui fûtes capitale des Gaules, qui en ce pays-ci, au royaume de France, fûtes capitale des premières chrétientés. Métropole, ville mère, mère des autres villes. Vous toutes, qu’est-ce que vous êtes, grands diocèses, grandes villes, grandes paroisses, qu’est-ce que vous êtes auprès de ce petit bourg, au prix de ce bourg obscur, qui hélas hélas, n’est peut-être plus même une paroisse, une paroisse chrétienne. Et vous, les tours de Notre-Dame, Paris, qui fûtes capitale du royaume de France, doublement dévouée, doublement dédiée, doublement donnée, vouée doublement, et aussi à vous, notre Dame, et à notre grande sainte Geneviève ; qu’est-ce que vous êtes. Et vous aussi, Orléans, vous enfin vous n’êtes rien, Orléans ville de Loire, dédiée à ce grand saint Aignan. Grandes villes, villes illustres, villes de chrétienté, vous avez de grands saint et de grands patrons, les plus saints, les plus grands patrons du monde, et au dessus de tous les saints vous êtes patronné, vous avez la sainte Vierge notre Dame. Vous avez donné le jour et vous avez donné l’exercice à de grands saints et éternellement ils veilleront sur vous, éternellement ils vous patronneront, car éternellement assis à la droite ils prieront pour vous. Éternellement ils vous protégeront, éternellement ils vous couvriront de leurs prières. Or vous n’êtes rien, villes chrétiennes, grandes villes, résidences de chrétienté, chaires, cathédrales de sainteté vous n’êtes rien. Car tout a été pris, une fois pour toutes ; et rien n’est plus à prendre. Tout a été pris, tout ce qui compte, une fois pour toutes, un jour pour éternellement. Et il ne reste plus rien, mes enfants, rien à prendre, de ce qui compte. Car je vous le dis en vérité ce petit bourg perdu a tout pris, un jour, une fois dans le temps ; une fois dans l’éternité ; une fois pour toutes, une fois pour toutes les fois ; un jour, furtif, il a tout pris pour éternellement tout ce qui compte. Et vous, grandes villes, villes chrétiennes, qu’est-ce qui vous reste. Qu’est-ce que vous êtes. Car vous vous attardez à produire des saintes et des saints, et pendant ce temps-là Jésus est le saint de cette paroisse-là, qui n’est peut-être plus, hélas, une paroisse. Chrétienne. Même une paroisse. D’autres ont saint Loup et saint Gratien ; d’autres ont saint François ; d’autres ont notre Dame même. Vous autres gens du pays picard vous en avez d’autres ; et d’autres aussi vous autres gens du pays de Bourges. Et vous Nancy, ville proche, paroisses prochaines, vous autres, vous gens de Nancy, vous avez le grand saint Nicolas. Vous Toul, notre diocèse, vous avez ce que vous avez. Accentuant de se tourner vers l’église. Et vous ma paroisse vous avez le grand saint Remi. Mais où allez-vous, paroisses. Pendant ce temps-là Jésus, Jésus même est le propre saint, le saint, le patron de cette paroisse-là. Pendant que vous vous attardez. Vous vous attardez à produire des saintes et des saints, des saintes et des saints ordinaires, mon Dieu, et pendant ce temps-là, pendant qu’on ne se méfiait pas, sans qu’on ait averti personne en ce pays-ci, pendant qu’on n’y prenait pas garde, sans que nos pères et nos grands-pères en ce pays-ci aient reçu aucun avertissement, et pourtant c’étaient de si braves gens, un petit bourg est venu, qui avait déjà tout emporté. Il a été donné à cette paroisse ce qui n’a jamais été donné à vous, paroisses de France, ce qui jamais, éternellement jamais ne sera donné à nulle autre paroisse. À aucune paroisse. Pendant qu’on ne s’y attendait pas. Car ça a été fait, ça s’est fait une fois pour toutes, un jour dans le temps, dans ce pays-là, une fois pour toutes les fois, dans l’éternité une fois pour éternellement, de toute éternité pour toute éternité. Et il est venu dans la nuit comme un voleur. Et jamais plus on ne recommencera. Vous vous attardez, paroisses vous vous attardez à produire des saintes et des saints les plus grands. Et pendant ce temps-là, sans avertir, sans prévenir personne, une petite paroisse de rien du tout avait enfanté le saint des saints. D’un seul coup, du premier coup, elle était arrivée, elle avait enfanté le saint des saints. Dans un éclair elle avait réussi, elle avait fait ce qui ne se refera jamais plus, elle avait fait, enfanté celui qui éternellement ne s’enfantera plus. Et comme vous autres, paroisses, vous avez pour patrons saint Crépin et saint Crépinien, tout de même, Bethléem, tu as pour patron saint Jésus. D’autres ont saint Marceau et saint Donatien ; et Rome a saint Pierre. Mais toi, Bethléem, petite paroisse obscure, petite paroisse perdue, toi maline tu as saint Jésus, et nul ne pourra te l’enlever éternellement jamais. Car il est ton propre patron, comme saint Ouen est le patron de Rouen. Car c’est ce saint-là que tu as mis au monde ; un jour du monde que tu as mis au monde. Tu as produit ce saint-là, tu as enfanté ce saint-là. Et nous autres nous ne sommes que des petites gens.
+[p. 67] Mais vous, paroisses chrétiennes, paroisses lorraines, paroisses françaises, vous avez été moins favorisées. Les plus grandes de vous, les plus saintes parmi vous, les plus pleines, les plus bourrées de sainteté d’entre vous, les plus grandes en sainteté de vous toutes n’ont rien eu qui approchât, même d’infiniment loin, de ce qui a été donné à ce petit bourg perdu. Vous Chartres, ville unique du pays de France, cathédrale unique au monde, Chartres, diocèse, ville unique au royaume de France, Chartres, qui êtes dévouée à notre Dame, Chartres qui êtes dévouée, dédiée, donnée à notre Dame, Chartres qui êtes vouée, qu’est-ce que vous êtes, Chartres, grande ville, en comparaison de ce petit bourg. Et vous aussi vous n’êtes rien, vous-même Saint-Michel, bourg unique, ville unique au monde, unique en toute chrétienté, basilique au monde. Et vous Tours, ville de Loire, ville de saint Martin, qui fûtes capitale des Gaules, qui en ce pays-ci, au royaume de France, fûtes capitale des premières chrétientés. Métropole, ville mère, mère des autres villes. Vous toutes, qu’est-ce que vous êtes, grands diocèses, grandes villes, grandes paroisses, qu’est-ce que vous êtes auprès de ce petit bourg, au prix de ce bourg obscur, qui hélas hélas, n’est peut-être plus même une paroisse, une paroisse chrétienne. Et vous, les tours de Notre-Dame, Paris, qui fûtes capitale du royaume de France, doublement dévouée, doublement dédiée, doublement donnée, vouée doublement, et aussi à vous, notre Dame, et à notre grande sainte Geneviève ; qu’est-ce que vous êtes. Et vous aussi, Orléans, vous enfin vous n’êtes rien, Orléans ville de Loire, dédiée à ce [p. 68] grand saint Aignan. Grandes villes, villes illustres, villes de chrétienté, vous avez de grands saint et de grands patrons, les plus saints, les plus grands patrons du monde, et au dessus de tous les saints vous êtes patronné, vous avez la sainte Vierge notre Dame. Vous avez donné le jour et vous avez donné l’exercice à de grands saints et éternellement ils veilleront sur vous, éternellement ils vous patronneront, car éternellement assis à la droite ils prieront pour vous. Éternellement ils vous protégeront, éternellement ils vous couvriront de leurs prières. Or vous n’êtes rien, villes chrétiennes, grandes villes, résidences de chrétienté, chaires, cathédrales de sainteté vous n’êtes rien. Car tout a été pris, une fois pour toutes ; et rien n’est plus à prendre. Tout a été pris, tout ce qui compte, une fois pour toutes, un jour pour éternellement. Et il ne reste plus rien, mes enfants, rien à prendre, de ce qui compte. Car je vous le dis en vérité ce petit bourg perdu a tout pris, un jour, une fois dans le temps ; une fois dans l’éternité ; une fois pour toutes, une fois pour toutes les fois ; un jour, furtif, il a tout pris pour éternellement tout ce qui compte. Et vous, grandes villes, villes chrétiennes, qu’est-ce qui vous reste. Qu’est-ce que vous êtes. Car vous vous attardez à produire des saintes et des saints, et pendant ce temps-là Jésus est le saint de cette paroisse-là, qui n’est peut-être plus, hélas, une paroisse. Chrétienne. Même une paroisse. D’autres ont saint Loup et saint Gratien ; d’autres ont saint François ; d’autres ont notre Dame même. Vous autres gens du pays picard vous en avez d’autres ; et d’autres aussi vous autres gens du pays de Bourges. Et vous Nancy, [p. 69] ville proche, paroisses prochaines, vous autres, vous gens de Nancy, vous avez le grand saint Nicolas. Vous Toul, notre diocèse, vous avez ce que vous avez. Accentuant de se tourner vers l’église. Et vous ma paroisse vous avez le grand saint Remi. Mais où allez-vous, paroisses. Pendant ce temps-là Jésus, Jésus même est le propre saint, le saint, le patron de cette paroisse-là. Pendant que vous vous attardez. Vous vous attardez à produire des saintes et des saints, des saintes et des saints ordinaires, mon Dieu, et pendant ce temps-là, pendant qu’on ne se méfiait pas, sans qu’on ait averti personne en ce pays-ci, pendant qu’on n’y prenait pas garde, sans que nos pères et nos grands-pères en ce pays-ci aient reçu aucun avertissement, et pourtant c’étaient de si braves gens, un petit bourg est venu, qui avait déjà tout emporté. Il a été donné à cette paroisse ce qui n’a jamais été donné à vous, paroisses de France, ce qui jamais, éternellement jamais ne sera donné à nulle autre paroisse. À aucune paroisse. Pendant qu’on ne s’y attendait pas. Car ça a été fait, ça s’est fait une fois pour toutes, un jour dans le temps, dans ce pays-là, une fois pour toutes les fois, dans l’éternité une fois pour éternellement, de toute éternité pour toute éternité. Et il est venu dans la nuit comme un voleur. Et jamais plus on ne recommencera. Vous vous attardez, paroisses vous vous attardez à produire des saintes et des saints les plus grands. Et pendant ce temps-là, sans avertir, sans prévenir personne, une petite paroisse de rien du tout avait enfanté le saint des saints. D’un seul coup, du premier coup, elle était arrivée, elle avait enfanté le saint des saints. Dans un [p. 70] éclair elle avait réussi, elle avait fait ce qui ne se refera jamais plus, elle avait fait, enfanté celui qui éternellement ne s’enfantera plus. Et comme vous autres, paroisses, vous avez pour patrons saint Crépin et saint Crépinien, tout de même, Bethléem, tu as pour patron saint Jésus. D’autres ont saint Marceau et saint Donatien ; et Rome a saint Pierre. Mais toi, Bethléem, petite paroisse obscure, petite paroisse perdue, toi maline tu as saint Jésus, et nul ne pourra te l’enlever éternellement jamais. Car il est ton propre patron, comme saint Ouen est le patron de Rouen. Car c’est ce saint-là que tu as mis au monde ; un jour du monde que tu as mis au monde. Tu as produit ce saint-là, tu as enfanté ce saint-là. Et nous autres nous ne sommes que des petites gens.
 
 Et il n’y aura plus que des petites gens, depuis qu’une paroisse est venue, qui a tout pris pour elle.
 
@@ -712,7 +712,7 @@ Il n’y aura plus jamais, éternellement jamais, que des petites gens.
 
 Un silence.
 
-Heureuse celle qui versa sur ses pieds le parfum de l’amphore, celle qui versa sur sa tête le parfum du vase d’albâtre, à Béthanie, dans la maison de Simon, surnommé le lépreux ; sur ses pieds, sur ses vrais pieds, sur son corps charnel, sur sa tête réelle, sur la tête de son corps ; heureuses toutes et tous, heureux pêle-mêle, pécheurs et saints. Il a été accordé, mon Dieu, aux pécheurs de ce temps-là, aux pécheurs de ce temps et de ce pays-là ce que vous avez refusé, mon Dieu, ce qui n’a pas été accordé aux saints, ce que vous n’avez pas accordé à vos saints de tous les temps. Il a été donné aux plus grands pécheurs d’alors et de là ce qui n’a pas été donné aux plus grands saints des plus grands siècles. Ce qui n’a pas été donné depuis. Jamais. À personne. Heureuse celle qui d’un mouchoir, d’un vrai mouchoir, d’un mouchoir pour se moucher, d’un mouchoir impérissable essuya cette face auguste, sa vraie face, sa face réelle, sa face d’homme, d’un blanc mouchoir blanc cette face périssable ; sa face pitoyable ; et de le voir alors, dans cet état, le sauveur du genre humain, de le voir ainsi, lui, le sauveur de tout le genre humain, quel cœur insensible ne se fût amolli, quels yeux, quels yeux humains n’eussent versé des larmes ; cette face de sueur, toute en sueur, toute sale, toute poussiéreuse, toute pleine de la poussière des chemins, toute pleine de la poussière de la terre ; la poussière de sa face, la commune poussière, la poussière de tout le monde, la poussière sur sa face ; collée par la sueur. Heureuse Madeleine, heureuse Véronique ; heureuse sainte Madeleine, heureuse sainte Véronique, vous n’êtes pas des saintes comme les autres. Tous les saints sont saints, toutes les saintes sont saintes, mais vous vous n’êtes pas des saintes comme les autres. Tous les saints, toutes les saintes sont assis avec Jésus à la droite du Père. Tous les saints, toutes les saintes contemplent Jésus assis à la droite du Père. Et il y a, dans le ciel il a son corps d’homme, son corps humain glorieux, puisqu’il y est monté, tel que, le jour de l’Ascension. Mais vous autres, vous seuls, vous avez vu, vous avez touché, vous avez saisi ce corps humain dans son humanité, dans notre commune humanité, marchant et assis sur la terre commune. Vous seuls vous l’avez vu par terre. Vous seuls vous l’avez vu deux fois et non pas une seulement ; non pas une fois seulement, comme tous les autres, dans votre éternité ; non pas seulement la deuxième fois, qui dure éternellement ; mais une première fois, une fois antérieure, une fois terrestre ; et c’est cela qui ne fut donné qu’une fois, c’est cela qui n’a pas été donné à tout le monde. Il y a plusieurs classes de saints, il y en a deux, et vous êtes de la première classe, et nous tous tous les autres, pécheurs et saints, nous ne sommes tous après que des ouvriers de la onzième heure ; et les saints mêmes, les autres saints dans le ciel, ils ne sont, après, désormais ils ne sont que des saints de la onzième heure. Car ils ne le voient que dans l’éternité, où on a le temps, et vous vous le voyez aussi dans l’éternité ; et vous l’aviez vu, vous l’avez vu sur la terre, où l’on n’a pas le temps. Histoire unique, histoire terrestre, qui passa si vite, qui ne recommencera point. Mystère effrayant, vous avez approché ce mystère effrayant. Villes cathédrales, vous n’avez point vu cela. Vous enfermez dans vos églises cathédrales des siècles de prière, des siècles de sacrements, des siècles de sainteté, la sainteté de tout un peuple, montant de tout un peuple, mais vous n’avez pas vu cela. Et eux ils l’ont vu. Tous ils l’ont vu, sans se déranger, ceux qui étaient là et ceux qui étaient venus, ceux qui étaient venus exprès et ceux qui n’étaient pas venus exprès ; les bergers, les mages, et l’âne, et le bœuf qui soufflait dessus pour le réchauffer. Il était à portée de la voix, il était à portée de la main, il était à portée des yeux, du regard des yeux, et cela ne recommencera point. Reims, vous êtes la ville du sacre. Vous êtes donc la plus belle ville du royaume de France. Et il n’y a pas de cérémonie plus belle au monde, il n’y a pas dans le monde de cérémonie aussi belle que le sacre du roi de France, dans aucun pays. Mais d’où venez-vous, ville de Reims, que faites-vous, cathédrale de Reims. Qui êtes-vous. Une étable, dans ce bourg perdu, une pauvre étable, dans ce pauvre petit bourg de Bethléhem, une étable a vu naître une royauté qui ne périra pas, une simple étable, une royauté qui ne disparaîtra point dans les siècles des siècles, jamais, une étable a vu naître un roi qui régnera éternellement. Dans ce pays-là. Voilà ce qu’ils font dans ce pays-là. Et le roi de France, qui est le plus grand roi du monde, fait des entrées solennelles, il fait dans Reims une entrée solennelle, et rien n’est plus beau que l’entrée du roi dans Reims, rien n’est plus beau au monde, rien dans le monde n’est aussi beau, dans tout le monde ; et vingt rois de France ont fait dans Reims, dans la cathédrale de Reims vingt entrées solennelles, vingt entrées somptueuses. Mais vous Jérusalem vous êtes plus heureuse ; vous êtes heureuse entre toutes les villes ; vous êtes infiniment plus grande, et plus heureuse, et plus honorée. Vous avez reçu un honneur infiniment plus grand. Vous êtes heureuse par dessus la tête de toutes les villes, car il est entré dans vos murs, monté sur l’ânon d’une ânesse ; et cela ne recommencera point ; et le peuple de ce pays-là jetait des palmes et des feuilles, des rameaux et des fleurs sous les pieds de l’ânesse. D’autres paroisses ont vu naître, ont fait naître, ont produit d’autres saints. Mais ces paroisses-là elles ont vu naître, elles ont fait naître, elles ont produit le grand saint, le saint des saints : quelle élection. Pendant que vous vous amusez, paroisses chrétiennes, à faire des saintes et des saints, une paroisse s’était levée de bonne heure. Elle s’était levée avant tout le monde. Et elle avait produit le saint qu’on ne refera point. Heureux celui qui se trouva là, juste au moment où il fallait porter sa croix, l’aider à porter sa croix, une lourde croix, sa vraie croix, cette lourde croix de bois, de vrai bois, sa croix de supplice, une lourde croix bien charpentée. Comme pour tout le monde, pour tous les autres suppliciés du même supplice. Un homme qui passait par là, sans doute. Ah il avait bien pris son temps, celui-là, cet homme qui passait par là, juste à ce point, juste alors, juste à ce moment-là. Cet homme qui passait juste là. Combien d’hommes depuis, des infinités d’hommes dans les siècles des siècles auraient voulu être là, à sa place, avoir passé, être passés là juste à ce moment-là. Juste là. Mais voilà, il était trop tard, c’était lui qui était passé, et dans l’éternité, dans les siècles des siècles il ne donnerait pas sa place à d’autres ; et eux, les tard venus, ils ont été forcés de se rabattre sur d’autres croix, de s’exercer, de faire des exercices, de se rabattre à porter d’autres croix. De s’en fabriquer, eux-mêmes, d’autres croix. De s’en faire fabriquer. Artificiellement. Cela ne revient pas au même. Un homme de Cyrène, nommé Simon, qu’ils *contraignirent* de porter la croix de Jésus. Il n’a plus besoin, aujourd’hui, qu’on le contraigne d’*avoir porté* la croix de Jésus. Heureux surtout, heureux celui, et lui aussi il ne donnerait pas sa place à un autre, lui non plus, heureux celui qui pourtant ne le vit qu’une fois. Heureux celui, heureux surtout, heureux sur tous, le plus heureux de tous, heureux celui qui le vit dans le temps, et qui pourtant ne le vit qu’une fois. Heureux celui qui le vit dans le temple ; et ensuite ; car cela suffisait ; fut rappelé comme un bon serviteur. C’était un vieil homme de ce pays-là ; un homme qui approchait du soir et qui touchait au soir, au dernier soir de sa vie. Mais il ne vit pas se coucher son dernier soir sans avoir vu se lever le soleil éternel. Heureux cet homme qui prit l’enfant Jésus dans ses bras, qui l’éleva dans ses deux mains, le petit enfant Jésus, comme on prend, comme on élève un enfant ordinaire, un petit enfant d’une famille ordinaire d’hommes ; de ses vieilles mains tannées, de ses vieilles mains ridées, de ses pauvres vieilles mains sèches et plissées de vieil homme. De ses deux mains ratatinées. De ses deux mains toutes parcheminées. *Et voici qu’il y avait un homme en Jérusalem, nommé Siméon, et cet homme juste et craignant (Dieu), attendant la consolation d’Israël, et l’Esprit saint était en lui. Et il avait reçu réponse de l’Esprit saint, qu’il ne verrait point la mort, qu’il n’eût vu avant le Christ du Seigneur.*
+Heureuse celle qui versa sur ses pieds le parfum de l’amphore, celle qui versa sur sa tête le parfum du vase d’albâtre, à Béthanie, dans la maison de Simon, surnommé le lépreux ; sur ses pieds, sur ses vrais pieds, sur son corps charnel, sur sa tête réelle, sur la tête de son corps ; heureuses toutes et tous, heureux pêle-mêle, pécheurs et saints. Il a été accordé, mon Dieu, aux pécheurs de ce temps-là, aux pécheurs de ce temps et [p. 71] de ce pays-là ce que vous avez refusé, mon Dieu, ce qui n’a pas été accordé aux saints, ce que vous n’avez pas accordé à vos saints de tous les temps. Il a été donné aux plus grands pécheurs d’alors et de là ce qui n’a pas été donné aux plus grands saints des plus grands siècles. Ce qui n’a pas été donné depuis. Jamais. À personne. Heureuse celle qui d’un mouchoir, d’un vrai mouchoir, d’un mouchoir pour se moucher, d’un mouchoir impérissable essuya cette face auguste, sa vraie face, sa face réelle, sa face d’homme, d’un blanc mouchoir blanc cette face périssable ; sa face pitoyable ; et de le voir alors, dans cet état, le sauveur du genre humain, de le voir ainsi, lui, le sauveur de tout le genre humain, quel cœur insensible ne se fût amolli, quels yeux, quels yeux humains n’eussent versé des larmes ; cette face de sueur, toute en sueur, toute sale, toute poussiéreuse, toute pleine de la poussière des chemins, toute pleine de la poussière de la terre ; la poussière de sa face, la commune poussière, la poussière de tout le monde, la poussière sur sa face ; collée par la sueur. Heureuse Madeleine, heureuse Véronique ; heureuse sainte Madeleine, heureuse sainte Véronique, vous n’êtes pas des saintes comme les autres. Tous les saints sont saints, toutes les saintes sont saintes, mais vous vous n’êtes pas des saintes comme les autres. Tous les saints, toutes les saintes sont assis avec Jésus à la droite du Père. Tous les saints, toutes les saintes contemplent Jésus assis à la droite du Père. Et il y a, dans le ciel il a son corps d’homme, son corps humain glorieux, puisqu’il y est monté, tel que, le jour de l’Ascension. Mais vous autres, vous seuls, vous avez vu, vous avez touché, [p. 72] vous avez saisi ce corps humain dans son humanité, dans notre commune humanité, marchant et assis sur la terre commune. Vous seuls vous l’avez vu par terre. Vous seuls vous l’avez vu deux fois et non pas une seulement ; non pas une fois seulement, comme tous les autres, dans votre éternité ; non pas seulement la deuxième fois, qui dure éternellement ; mais une première fois, une fois antérieure, une fois terrestre ; et c’est cela qui ne fut donné qu’une fois, c’est cela qui n’a pas été donné à tout le monde. Il y a plusieurs classes de saints, il y en a deux, et vous êtes de la première classe, et nous tous tous les autres, pécheurs et saints, nous ne sommes tous après que des ouvriers de la onzième heure ; et les saints mêmes, les autres saints dans le ciel, ils ne sont, après, désormais ils ne sont que des saints de la onzième heure. Car ils ne le voient que dans l’éternité, où on a le temps, et vous vous le voyez aussi dans l’éternité ; et vous l’aviez vu, vous l’avez vu sur la terre, où l’on n’a pas le temps. Histoire unique, histoire terrestre, qui passa si vite, qui ne recommencera point. Mystère effrayant, vous avez approché ce mystère effrayant. Villes cathédrales, vous n’avez point vu cela. Vous enfermez dans vos églises cathédrales des siècles de prière, des siècles de sacrements, des siècles de sainteté, la sainteté de tout un peuple, montant de tout un peuple, mais vous n’avez pas vu cela. Et eux ils l’ont vu. Tous ils l’ont vu, sans se déranger, ceux qui étaient là et ceux qui étaient venus, ceux qui étaient venus exprès et ceux qui n’étaient pas venus exprès ; les bergers, les mages, et l’âne, et le bœuf qui soufflait [p. 73] dessus pour le réchauffer. Il était à portée de la voix, il était à portée de la main, il était à portée des yeux, du regard des yeux, et cela ne recommencera point. Reims, vous êtes la ville du sacre. Vous êtes donc la plus belle ville du royaume de France. Et il n’y a pas de cérémonie plus belle au monde, il n’y a pas dans le monde de cérémonie aussi belle que le sacre du roi de France, dans aucun pays. Mais d’où venez-vous, ville de Reims, que faites-vous, cathédrale de Reims. Qui êtes-vous. Une étable, dans ce bourg perdu, une pauvre étable, dans ce pauvre petit bourg de Bethléhem, une étable a vu naître une royauté qui ne périra pas, une simple étable, une royauté qui ne disparaîtra point dans les siècles des siècles, jamais, une étable a vu naître un roi qui régnera éternellement. Dans ce pays-là. Voilà ce qu’ils font dans ce pays-là. Et le roi de France, qui est le plus grand roi du monde, fait des entrées solennelles, il fait dans Reims une entrée solennelle, et rien n’est plus beau que l’entrée du roi dans Reims, rien n’est plus beau au monde, rien dans le monde n’est aussi beau, dans tout le monde ; et vingt rois de France ont fait dans Reims, dans la cathédrale de Reims vingt entrées solennelles, vingt entrées somptueuses. Mais vous Jérusalem vous êtes plus heureuse ; vous êtes heureuse entre toutes les villes ; vous êtes infiniment plus grande, et plus heureuse, et plus honorée. Vous avez reçu un honneur infiniment plus grand. Vous êtes heureuse par dessus la tête de toutes les villes, car il est entré dans vos murs, monté sur l’ânon d’une ânesse ; et cela ne recommencera point ; et le peuple de ce pays-là jetait des palmes et des feuilles, des rameaux et des fleurs sous [p. 74] les pieds de l’ânesse. D’autres paroisses ont vu naître, ont fait naître, ont produit d’autres saints. Mais ces paroisses-là elles ont vu naître, elles ont fait naître, elles ont produit le grand saint, le saint des saints : quelle élection. Pendant que vous vous amusez, paroisses chrétiennes, à faire des saintes et des saints, une paroisse s’était levée de bonne heure. Elle s’était levée avant tout le monde. Et elle avait produit le saint qu’on ne refera point. Heureux celui qui se trouva là, juste au moment où il fallait porter sa croix, l’aider à porter sa croix, une lourde croix, sa vraie croix, cette lourde croix de bois, de vrai bois, sa croix de supplice, une lourde croix bien charpentée. Comme pour tout le monde, pour tous les autres suppliciés du même supplice. Un homme qui passait par là, sans doute. Ah il avait bien pris son temps, celui-là, cet homme qui passait par là, juste à ce point, juste alors, juste à ce moment-là. Cet homme qui passait juste là. Combien d’hommes depuis, des infinités d’hommes dans les siècles des siècles auraient voulu être là, à sa place, avoir passé, être passés là juste à ce moment-là. Juste là. Mais voilà, il était trop tard, c’était lui qui était passé, et dans l’éternité, dans les siècles des siècles il ne donnerait pas sa place à d’autres ; et eux, les tard venus, ils ont été forcés de se rabattre sur d’autres croix, de s’exercer, de faire des exercices, de se rabattre à porter d’autres croix. De s’en fabriquer, eux-mêmes, d’autres croix. De s’en faire fabriquer. Artificiellement. Cela ne revient pas au même. Un homme de Cyrène, nommé Simon, qu’ils *contraignirent* de porter la croix de Jésus. Il n’a plus besoin, aujourd’hui, qu’on le contraigne d’*avoir porté* [p. 75] la croix de Jésus. Heureux surtout, heureux celui, et lui aussi il ne donnerait pas sa place à un autre, lui non plus, heureux celui qui pourtant ne le vit qu’une fois. Heureux celui, heureux surtout, heureux sur tous, le plus heureux de tous, heureux celui qui le vit dans le temps, et qui pourtant ne le vit qu’une fois. Heureux celui qui le vit dans le temple ; et ensuite ; car cela suffisait ; fut rappelé comme un bon serviteur. C’était un vieil homme de ce pays-là ; un homme qui approchait du soir et qui touchait au soir, au dernier soir de sa vie. Mais il ne vit pas se coucher son dernier soir sans avoir vu se lever le soleil éternel. Heureux cet homme qui prit l’enfant Jésus dans ses bras, qui l’éleva dans ses deux mains, le petit enfant Jésus, comme on prend, comme on élève un enfant ordinaire, un petit enfant d’une famille ordinaire d’hommes ; de ses vieilles mains tannées, de ses vieilles mains ridées, de ses pauvres vieilles mains sèches et plissées de vieil homme. De ses deux mains ratatinées. De ses deux mains toutes parcheminées. *Et voici qu’il y avait un homme en Jérusalem, nommé Siméon, et cet homme juste et craignant (Dieu), attendant la consolation d’Israël, et l’Esprit saint était en lui. Et il avait reçu réponse de l’Esprit saint, qu’il ne verrait point la mort, qu’il n’eût vu avant le Christ du Seigneur.*
 
 *Et il vint dans l’esprit dans le temple. Et comme l’enfant Jésus y entrait, conduit par ses parents, pour qu’ils fissent pour lui selon la coutume de la loi ;*
 
@@ -720,7 +720,7 @@ Heureuse celle qui versa sur ses pieds le parfum de l’amphore, celle qui versa
 
 *Maintenant tu laisses aller ton serviteur, Seigneur, selon ta parole en paix.*
 
-*Parce que mes yeux ont vu ton salutaire,*
+[p. 76] *Parce que mes yeux ont vu ton salutaire,*
 
 *Que tu as préparé devant la face de tous les peuples ;*
 
@@ -740,7 +740,7 @@ La consolation est venue ; et elle n’a pas consolé assez ; elle n’a pas c
 
 Mais lui, ce vieillard, ce vieillard de ce pays-là, on ne sait pas qu’il ait plus rien vu ensuite. Et heureux il ne connut plus aucune histoire. Heureux, le plus heureux de tous, il ne connut plus nulle autre histoire de la terre.
 
-Il pouvait se vanter, celui-là aussi, de s’être trouvé au bon endroit. Il avait tenu, car il avait tenu, dans ses faibles mains, le plus grand dauphin du monde, le fils du plus grand roi ; roi lui-même, le fils du plus grand roi ; roi lui-même Jésus-Christ ; dans ses mains il avait élevé le roi des rois, le plus grand roi du monde, roi par dessus les rois, par dessus tous les rois du monde.
+Il pouvait se vanter, celui-là aussi, de s’être trouvé au bon endroit. Il avait tenu, car il avait tenu, dans ses faibles mains, le plus grand dauphin du monde, le fils du plus grand roi ; roi lui-même, le fils du plus grand roi ; roi lui-même Jésus-Christ ; dans ses mains il avait [p. 77] élevé le roi des rois, le plus grand roi du monde, roi par dessus les rois, par dessus tous les rois du monde.
 
 Il avait tenu dans ses mains la plus grande royauté du royaume du monde.
 
@@ -760,7 +760,7 @@ La plus grande histoire de tout le monde.
 
 La seule histoire intéressante qui soit jamais arrivée.
 
-Ainsi tout un chacun pouvait vous approcher. Et ce vieil homme, au soir de sa vie, vous a embrassé comme un petit enfant ordinaire. Il vous a sûrement embrassé. Comme un vieillard, comme les vieilles gens aiment à embrasser les enfants, les petits, les tout petits enfants. Mais vous, flèche de Chartres, nef d’Amiens, où allez-vous. Que faites-vous, qui êtes-vous, d’où venez-vous. Vous n’êtes rien. Et vous flèche de Chartres et tombeaux de Saint-Denis, saintetés du royaume de France, vous n’êtes rien. Et dans ce petit pays, dans ce petit bourg, dans cette petite paroisse on a vu ce qu’on n’a pas vu à Château-Thierry ; dans cette autre petite paroisse de ce pays-là, où il n’y a peut-être pas même une église, à présent ; aujourd’hui ; on y a vu ce qu’on n’a jamais vu à Château-Thierry. Une autre paroisse s’était levée de plus bonne heure. Comment s’y sont donc pris, mon Dieu, les gens de ce temps-là et de ce pays-là, les gens d’alors, les gens de là. Que vous ont donc fait, que vous avaient donc fait les hommes de ce temps-là et de ce pays-là. Quel mystère, quel effrayant mystère. Quel mystère effrayant. Ils n’eurent qu’à s’approcher de ce mystère effrayant. Ceux qui se trouvèrent juste à point. Sans rien faire pour cela ils eurent, ils ont eu ce qui a été refusé ; forcément ; puisque ça n’a eu lieu qu’une fois ; naturellement ça ne pouvait avoir lieu qu’une fois. Ce qui n’a pas été donné aux plus grands saints des autres temps et des autres pays. Ils n’eurent qu’à s’approcher de ce mystère effrayant. Les derniers de ce temps et de ce pays-là ont eu ce que les premiers de nous, les plus saints, les plus grands saints parmi nous n’auront éternellement jamais. Quel mystère, mon Dieu, quel mystère. Quand on pense, quand on pense, il fallait être là, il suffisait d’être né juste là, dans ce temps et dans ce pays. Mon Dieu, mon Dieu vous avez donné à vos bourreaux ce qui fut refusé à tant de vos martyrs. Le soldat romain qui vous perça le flanc eut ce que tant de vos saints, tant de vos martyrs n’ont pas eu. Il eut de vous toucher. Il eut de vous voir. Il eut sur terre un regard de votre miséricorde. Il eut sur terre un regard de vos propres yeux. Heureux ceux qui buvaient le regard de vos yeux ; heureux ceux qui mangeaient le pain de votre table ; et Judas, Judas même a pu vous approcher. Heureux ceux qui buvaient le lait de vos paroles. Heureux ceux qui mangèrent, un jour, un jour unique, un jour entre tous les jours, heureux d’un bonheur unique, heureux ceux qui mangèrent un jour, un jour unique, ce jeudi saint, heureux ceux qui mangèrent le pain de votre corps ; vous-même consacré par vous-même ; par une consécration unique ; un jour qui ne recommencera donc jamais ; quand vous-même vous dîtes la première messe ; sur votre propre corps ; quand vous célébrâtes la première messe ; quand vous vous consacrâtes vous-même ; quand de ce pain, devant les douze, et devant le douzième, le treizième, vous fîtes votre corps ; et quand de ce vin, vous fîtes votre sang ; ce jour que vous fûtes ensemble la victime et le sacrificateur, le même la victime et le sacrificateur, l’offrande et l’offertoire, le pain et le panetier, le vin et l’échanson ; le pain et celui qui donne le pain ; le vin et celui qui verse le vin ; la chair et le sang, le pain et le vin. Cette fois que vous fûtes le prêtre et qu’ils étaient les fidèles, cette fois que vous fûtes le prêtre opérant, sacrifiant pour la première fois. Cette fois que vous fûtes l’invention du prêtre, le premier prêtre opérant, sacrifiant pour la première fois. Et vous étiez tout ensemble le prêtre et la victime. Cette fois que vous fîtes le premier sacrifice. Que vous fûtes le premier sacrifié, la première hostie. La première victime. Quand on pense, mon Dieu, quand on pense que vous étiez là, qu’il n’y avait qu’à s’approcher de vous, mystère effrayant ; et qu’il n’y avait qu’à s’approcher de ce mystère effrayant. Non, quand on pense que c’est arrivé une fois. Qu’on a vu ça sur la terre. Que tout un chacun pouvait vous toucher, *pasteur visible*, les bonnes femmes, les enfants, les mendiants des routes. Et que vous parliez comme un simple homme qui parle. Que vous avaient-ils donc fait, mon Dieu, ces gens-là, pour être honorés de cet honneur, favorisés, fortunés, bénis, graciés de cette grâce. Et vous Juifs, peuple de Juifs, peuple des Juifs, mon Dieu mon Dieu, que vous avait donc fait ce peuple ; pour que vous l’ayez ainsi préféré à tous les peuples ; pour que vous l’ayez ainsi fait passer avant tous les peuples ; pour que vous l’ayez ainsi mis par dessus ; au-dessus de tous les peuples ; par dessus la tête ; au dessus de la tête de tous les peuples. Que vous ont-ils donc fait, *que vous a-t-il donc fait pour être votre élu* ? Pour que vous l’ayez, ainsi, comblé de cette grâce ; pour que vous l’ayez ainsi préféré à tous les autres, élu parmi tous les autres au dessus de tous les autres. Pour que vous l’ayez illustré d’un tel éclat, d’un éclat éternel. Pour que de siècle en siècle, et je compte d’abord les siècles de la terre, vous ayez pris en lui, parmi lui la lignée des prophètes, la race des prophètes. De siècle en siècle, de marche en marche, de génération en génération, d’ascension en ascension la lente ascension, la lignée des prophètes, la race des prophètes. Quel peuple mon Dieu ne se fût estimé heureux, quel peuple parmi tant de peuples, quel peuple parmi les innombrables peuples, d’être votre peuple ; quel peuple n’eût voulu être à leur place ; peuple élu ; race élue, quelle race n’eût voulu être la race élue ; votre race ; élue parmi tant d’autres ; parmi toutes les races ; parmi les innombrables autres ; au dessus des autres ; par dessus les têtes de toutes les innombrables autres ; quel peuple n’eût demandé à être votre peuple ; quel peuple n’eût joui d’être votre peuple ; élu, de quelle élection ; à n’importe quel prix, mon Dieu, à n’importe quel prix temporel, fût-ce au prix de cette dispersion. Vous avez choisi, vous avez trié, vous avez pris parmi eux, d’ascension en ascension vous avez pris parmi eux la longue lignée, la haute, la montante lignée des prophètes ; et comme une cime le dernier de tous ; le dernier des prophètes, le premier des saints ; Jésus qui fut juif, un juif parmi vous ; race qui reçûtes la plus grande grâce ; et celle qui fut refusée à tout le peuple chrétien ; mystère de la grâce ; race élue ; ce qui n’a pas été donné aux plus grands saints ; aux plus grands saints du peuple chrétien vous l’avez eu ; et non seulement sur terre ; mais dans le ciel même et pour ainsi dire encore plus dans le ciel ; car vous autres, saints chrétiens, grands saints de la chrétienté, dans votre éternité vous ne contemplez Jésus que dans sa gloire ; et vous autres Juifs, singuliers Juifs, peuple singulier, peuple unique, peuple premier vous autres vous l’avez considéré dans sa misère. Vous l’avez considéré une fois pour toutes, la fois qui comptait. Et sa misère était votre misère. Sa misère propre était votre misère propre. C’était un Juif, un simple Juif, un Juif comme vous, un Juif parmi vous. Vous l’avez connu comme on dit d’un homme : Je l’ai connu dans le temps. Et pendant ce temps-là nos aïeux, nos grands-pères païens, nos grands-pères paysans, nos pères et les pères de nos pères dans ce pays-ci continuaient de travailler la terre ; ils continuaient de travailler ce pays-ci ; tout continuait comme toujours, tout continuait comme si de rien n’était ; ils continuaient de travailler la vigne et le blé, mais ni cette vigne ni ce blé n’avaient encore servi à aucune consécration ; ni ce pain ni ce vin n’avaient encore été consacrés ; les femmes continuaient à cuire le pain ; mais c’était un pain uniquement temporel, un pain de blé temporel, un pain du blé de la terre ; un pain uniquement pour la faim du corps ; et le vin aussi était uniquement un vin de la vigne de la terre ; les filles gardaient les moutons, les filles continuaient de filer la laine ; tous innocents, mais tous païens, tous laborieux Hauviette ils travaillaient déjà, ils ne cessaient de travailler. Ils continuaient. C’étaient de bonnes gens, c’étaient de pauvres gens, mais ils ne savaient pas. Ils ne travaillaient que d’un travail temporel. Ils ne travaillaient que d’un travail de la terre. Ils ne savaient pas ce qui se préparait. Ils ne se doutaient pas, les bonnes gens, de la bonne nouvelle qui était arrivée, qui arrivait dans le pays des Juifs. Ils ne soupçonnaient pas. Et ils ne furent avertis qu’un peu de temps après. Alors aussi nous autres nous sommes frères de Jésus dans notre éternité. Et dans notre temps nous fûmes ses frères, nous sommes ses frères en Adam, en notre père Adam ; nous sommes frères de Jésus dans notre humanité. Mais vous, Juifs, vous fûtes ses frères dans sa famille même. Frères de sa race et de la même lignée. Sur vous-mêmes il versa des larmes uniques. Sur vous-mêmes il pleura sur cette multitude. Vous avez vu la couleur de ses yeux ; vous avez entendu le son de ses paroles. De la même lignée pour éternellement. Vous avez entendu le son même de sa voix. Comme des petits frères vous vous êtes acouflés dans la chaleur, dans la tiédeur de son regard. Vous vous êtes abrités, vous vous êtes couverts à l’abri de la bonté de son regard. Sur vous-mêmes il eut pitié sur cette foule. Jésus, Jésus, nous serez-vous jamais ainsi présent. Si vous étiez là, Dieu, ça ne se passerait tout de même pas comme ça. Ça ne se serait jamais passé comme ça.
+Ainsi tout un chacun pouvait vous approcher. Et ce vieil homme, au soir de sa vie, vous a embrassé comme un petit enfant ordinaire. Il vous a sûrement embrassé. Comme un vieillard, comme les vieilles gens aiment à embrasser les enfants, les petits, les tout petits enfants. Mais vous, flèche de Chartres, nef d’Amiens, où allez-vous. Que faites-vous, qui êtes-vous, d’où venez-vous. Vous n’êtes rien. Et vous flèche de Chartres et tombeaux de Saint-Denis, saintetés du royaume de France, vous n’êtes rien. Et dans ce petit pays, dans ce petit bourg, dans cette petite paroisse on a vu ce qu’on n’a pas vu à Château-Thierry ; dans cette autre petite paroisse de ce pays-là, où il n’y a peut-être pas même une église, à présent ; aujourd’hui ; on y a vu ce qu’on n’a jamais vu à Château-Thierry. Une autre paroisse s’était levée de plus bonne heure. Comment s’y sont donc pris, mon Dieu, [p. 78] les gens de ce temps-là et de ce pays-là, les gens d’alors, les gens de là. Que vous ont donc fait, que vous avaient donc fait les hommes de ce temps-là et de ce pays-là. Quel mystère, quel effrayant mystère. Quel mystère effrayant. Ils n’eurent qu’à s’approcher de ce mystère effrayant. Ceux qui se trouvèrent juste à point. Sans rien faire pour cela ils eurent, ils ont eu ce qui a été refusé ; forcément ; puisque ça n’a eu lieu qu’une fois ; naturellement ça ne pouvait avoir lieu qu’une fois. Ce qui n’a pas été donné aux plus grands saints des autres temps et des autres pays. Ils n’eurent qu’à s’approcher de ce mystère effrayant. Les derniers de ce temps et de ce pays-là ont eu ce que les premiers de nous, les plus saints, les plus grands saints parmi nous n’auront éternellement jamais. Quel mystère, mon Dieu, quel mystère. Quand on pense, quand on pense, il fallait être là, il suffisait d’être né juste là, dans ce temps et dans ce pays. Mon Dieu, mon Dieu vous avez donné à vos bourreaux ce qui fut refusé à tant de vos martyrs. Le soldat romain qui vous perça le flanc eut ce que tant de vos saints, tant de vos martyrs n’ont pas eu. Il eut de vous toucher. Il eut de vous voir. Il eut sur terre un regard de votre miséricorde. Il eut sur terre un regard de vos propres yeux. Heureux ceux qui buvaient le regard de vos yeux ; heureux ceux qui mangeaient le pain de votre table ; et Judas, Judas même a pu vous approcher. Heureux ceux qui buvaient le lait de vos paroles. Heureux ceux qui mangèrent, un jour, un jour unique, un jour entre tous les jours, heureux d’un bonheur unique, heureux ceux qui mangèrent un jour, un jour unique, ce jeudi saint, heureux ceux qui [p. 79] mangèrent le pain de votre corps ; vous-même consacré par vous-même ; par une consécration unique ; un jour qui ne recommencera donc jamais ; quand vous-même vous dîtes la première messe ; sur votre propre corps ; quand vous célébrâtes la première messe ; quand vous vous consacrâtes vous-même ; quand de ce pain, devant les douze, et devant le douzième, le treizième, vous fîtes votre corps ; et quand de ce vin, vous fîtes votre sang ; ce jour que vous fûtes ensemble la victime et le sacrificateur, le même la victime et le sacrificateur, l’offrande et l’offertoire, le pain et le panetier, le vin et l’échanson ; le pain et celui qui donne le pain ; le vin et celui qui verse le vin ; la chair et le sang, le pain et le vin. Cette fois que vous fûtes le prêtre et qu’ils étaient les fidèles, cette fois que vous fûtes le prêtre opérant, sacrifiant pour la première fois. Cette fois que vous fûtes l’invention du prêtre, le premier prêtre opérant, sacrifiant pour la première fois. Et vous étiez tout ensemble le prêtre et la victime. Cette fois que vous fîtes le premier sacrifice. Que vous fûtes le premier sacrifié, la première hostie. La première victime. Quand on pense, mon Dieu, quand on pense que vous étiez là, qu’il n’y avait qu’à s’approcher de vous, mystère effrayant ; et qu’il n’y avait qu’à s’approcher de ce mystère effrayant. Non, quand on pense que c’est arrivé une fois. Qu’on a vu ça sur la terre. Que tout un chacun pouvait vous toucher, *pasteur visible*, les bonnes femmes, les enfants, les mendiants des routes. Et que vous parliez comme un simple homme qui parle. Que vous avaient-ils donc fait, mon Dieu, ces gens-là, pour être honorés de cet honneur, favorisés, fortunés, bénis, graciés de cette [p. 80] grâce. Et vous Juifs, peuple de Juifs, peuple des Juifs, mon Dieu mon Dieu, que vous avait donc fait ce peuple ; pour que vous l’ayez ainsi préféré à tous les peuples ; pour que vous l’ayez ainsi fait passer avant tous les peuples ; pour que vous l’ayez ainsi mis par dessus ; au-dessus de tous les peuples ; par dessus la tête ; au dessus de la tête de tous les peuples. Que vous ont-ils donc fait, *que vous a-t-il donc fait pour être votre élu* ? Pour que vous l’ayez, ainsi, comblé de cette grâce ; pour que vous l’ayez ainsi préféré à tous les autres, élu parmi tous les autres au dessus de tous les autres. Pour que vous l’ayez illustré d’un tel éclat, d’un éclat éternel. Pour que de siècle en siècle, et je compte d’abord les siècles de la terre, vous ayez pris en lui, parmi lui la lignée des prophètes, la race des prophètes. De siècle en siècle, de marche en marche, de génération en génération, d’ascension en ascension la lente ascension, la lignée des prophètes, la race des prophètes. Quel peuple mon Dieu ne se fût estimé heureux, quel peuple parmi tant de peuples, quel peuple parmi les innombrables peuples, d’être votre peuple ; quel peuple n’eût voulu être à leur place ; peuple élu ; race élue, quelle race n’eût voulu être la race élue ; votre race ; élue parmi tant d’autres ; parmi toutes les races ; parmi les innombrables autres ; au dessus des autres ; par dessus les têtes de toutes les innombrables autres ; quel peuple n’eût demandé à être votre peuple ; quel peuple n’eût joui d’être votre peuple ; élu, de quelle élection ; à n’importe quel prix, mon Dieu, à n’importe quel prix temporel, fût-ce au prix de cette dispersion. Vous avez choisi, vous avez trié, vous avez pris parmi eux, d’ascension en ascension [p. 81] vous avez pris parmi eux la longue lignée, la haute, la montante lignée des prophètes ; et comme une cime le dernier de tous ; le dernier des prophètes, le premier des saints ; Jésus qui fut juif, un juif parmi vous ; race qui reçûtes la plus grande grâce ; et celle qui fut refusée à tout le peuple chrétien ; mystère de la grâce ; race élue ; ce qui n’a pas été donné aux plus grands saints ; aux plus grands saints du peuple chrétien vous l’avez eu ; et non seulement sur terre ; mais dans le ciel même et pour ainsi dire encore plus dans le ciel ; car vous autres, saints chrétiens, grands saints de la chrétienté, dans votre éternité vous ne contemplez Jésus que dans sa gloire ; et vous autres Juifs, singuliers Juifs, peuple singulier, peuple unique, peuple premier vous autres vous l’avez considéré dans sa misère. Vous l’avez considéré une fois pour toutes, la fois qui comptait. Et sa misère était votre misère. Sa misère propre était votre misère propre. C’était un Juif, un simple Juif, un Juif comme vous, un Juif parmi vous. Vous l’avez connu comme on dit d’un homme : Je l’ai connu dans le temps. Et pendant ce temps-là nos aïeux, nos grands-pères païens, nos grands-pères paysans, nos pères et les pères de nos pères dans ce pays-ci continuaient de travailler la terre ; ils continuaient de travailler ce pays-ci ; tout continuait comme toujours, tout continuait comme si de rien n’était ; ils continuaient de travailler la vigne et le blé, mais ni cette vigne ni ce blé n’avaient encore servi à aucune consécration ; ni ce pain ni ce vin n’avaient encore été consacrés ; les femmes continuaient à cuire le pain ; mais c’était un pain uniquement temporel, un pain de blé temporel, un [p. 82] pain du blé de la terre ; un pain uniquement pour la faim du corps ; et le vin aussi était uniquement un vin de la vigne de la terre ; les filles gardaient les moutons, les filles continuaient de filer la laine ; tous innocents, mais tous païens, tous laborieux Hauviette ils travaillaient déjà, ils ne cessaient de travailler. Ils continuaient. C’étaient de bonnes gens, c’étaient de pauvres gens, mais ils ne savaient pas. Ils ne travaillaient que d’un travail temporel. Ils ne travaillaient que d’un travail de la terre. Ils ne savaient pas ce qui se préparait. Ils ne se doutaient pas, les bonnes gens, de la bonne nouvelle qui était arrivée, qui arrivait dans le pays des Juifs. Ils ne soupçonnaient pas. Et ils ne furent avertis qu’un peu de temps après. Alors aussi nous autres nous sommes frères de Jésus dans notre éternité. Et dans notre temps nous fûmes ses frères, nous sommes ses frères en Adam, en notre père Adam ; nous sommes frères de Jésus dans notre humanité. Mais vous, Juifs, vous fûtes ses frères dans sa famille même. Frères de sa race et de la même lignée. Sur vous-mêmes il versa des larmes uniques. Sur vous-mêmes il pleura sur cette multitude. Vous avez vu la couleur de ses yeux ; vous avez entendu le son de ses paroles. De la même lignée pour éternellement. Vous avez entendu le son même de sa voix. Comme des petits frères vous vous êtes acouflés dans la chaleur, dans la tiédeur de son regard. Vous vous êtes abrités, vous vous êtes couverts à l’abri de la bonté de son regard. Sur vous-mêmes il eut pitié sur cette foule. Jésus, Jésus, nous serez-vous jamais ainsi présent. Si vous étiez là, Dieu, ça ne se passerait [p. 83] tout de même pas comme ça. Ça ne se serait jamais passé comme ça.
 
 Madame Gervaise En vision à elles deux.
 
@@ -792,7 +792,7 @@ Le même sacrifice crucifie le même corps, le même sacrifice fait couler le m�
 
 Le même sacrifice immole la même chair, le même sacrifice verse le même sang.
 
-Le même sacrifice sacrifie la même chair et le même sang.
+[p. 84] Le même sacrifice sacrifie la même chair et le même sang.
 
 C’est la même histoire, exactement la même, éternellement la même, qui est arrivée dans ce temps-là et dans ce pays-là et qui arrive tous les jours dans tous les jours de toute éternité.
 
@@ -816,7 +816,7 @@ Montrant tous les bourgs, les paroisses, les clochers de la vallée, Domremy, Ma
 
 Tous les bourgs sont aimés sous le regard de Dieu,
 
-Tous les bourgs sont chrétiens, tous les bourgs sont sacrés,
+[p. 85] Tous les bourgs sont chrétiens, tous les bourgs sont sacrés,
 
 Tous les bourgs sont à Dieu sous le regard de Dieu.
 
@@ -842,7 +842,7 @@ Jeannette
 
 Madame Gervaise
 
-— Dieu nous conduit, mon enfant, Dieu nous conduit par la main. Nous sommes dans la main de Dieu. Nous ne faisons rien que Dieu n’y consente et ne le veuille. C’est Dieu, c’est Dieu même qui ce matin m’a conduit vers vous.
+— Dieu nous conduit, mon enfant, Dieu nous conduit par la main. Nous sommes dans la main de Dieu. Nous ne faisons rien que Dieu n’y consente et ne le veuille. [p. 86] C’est Dieu, c’est Dieu même qui ce matin m’a conduit vers vous.
 
 Jeannette
 
@@ -866,7 +866,7 @@ Je sais. Je sais que tu as consommé au contraire toute la tristesse d’une âm
 
 Un silence.
 
-J’ai passé par là. Les saintes et les saints, toutes les saintes et tous les saints ont passé par là. C’est la condition même, c’est la dure condition, c’est la dure loi, c’est le dur apprentissage de la sainteté. J’ai passé par là aussi, moi aussi, moi indigne. Tu y passes à ton tour. Chacun son tour. Chacun son heure. Dieu nous travaille quand il veut. Dieu nous travaille chacun notre tour. Tu n’es pas la première. Tu ne seras pas la dernière.
+[p. 87] J’ai passé par là. Les saintes et les saints, toutes les saintes et tous les saints ont passé par là. C’est la condition même, c’est la dure condition, c’est la dure loi, c’est le dur apprentissage de la sainteté. J’ai passé par là aussi, moi aussi, moi indigne. Tu y passes à ton tour. Chacun son tour. Chacun son heure. Dieu nous travaille quand il veut. Dieu nous travaille chacun notre tour. Tu n’es pas la première. Tu ne seras pas la dernière.
 
 Jeannette Comme une attaque.  
 Brusquement.
@@ -885,7 +885,7 @@ Madame Gervaise
 
 — Je le sais, ma fille. Et ils ont dit que ça faisait une bonne mangeoire, une mangeoire très commode, et juste à hauteur pour la tête des chevaux.
 
-Jeannette
+[p. 88] Jeannette
 
 — Et qu’ils disent des horreurs à la Sainte Vierge, à notre mère la Sainte Vierge ; et qu’ils injurient, et qu’ils blasphèment Jésus en croix.
 
@@ -915,7 +915,7 @@ Madame Gervaise
 
 Jeannette
 
-Faut-il avoir à vous dire encore cela ? Savez-vous qu’ils font ripaille avec les très saintes hosties consacrées ?
+Faut-il avoir à vous dire encore cela ? Savez-vous [p. 89] qu’ils font ripaille avec les très saintes hosties consacrées ?
 
 Madame Gervaise
 
@@ -939,7 +939,7 @@ Jeannette
 
 — Le sang de Jésus, le sang de Jésus.
 
-Madame Gervaise
+[p. 90] Madame Gervaise
 
 — Ils démolissent nos maisons ; quand ils démoliraient tout nous avons, s’il plaît à Dieu, nous aurons dans la maison de notre père une maison que les soldats ne démoliront jamais.
 
@@ -967,7 +967,7 @@ Madame Gervaise
 
 — Ils démolissent les églises. Nous en rebâtirons toujours. Nous rebâtirons toujours des églises de pierre.
 
-Il y a un autre père que notre père.
+[p. 91] Il y a un autre père que notre père.
 
 Nous rebâtirons toujours des églises temporelles. Nous édifierons toujours des églises périssables.
 
@@ -983,7 +983,7 @@ Jeannette
 
 Madame Gervaise
 
-— Il y a une autre Église que toutes les églises (les montrant) de la Meuse et de la Lorraine, que Domremy et Maxey, que Vaucouleurs et Nancy, que Reims et que Rouen, que Paris et que Rome. Il y a une Rome céleste. Il y a une Jérusalem céleste. Il y a une autre église que toutes les églises de la terre. Il y a une autre Église que toutes les églises de la chrétienté même. Il y a une Église que les mains pécheresses ne démoliront, ne souilleront éternellement jamais. Il y a une autre Église que toutes les églises de la terre de chrétienté.
+— Il y a une autre Église que toutes les églises (les montrant) de la Meuse et de la Lorraine, que Domremy et Maxey, que Vaucouleurs et Nancy, que Reims et que Rouen, que Paris et que Rome. Il y a une Rome céleste. Il y a une Jérusalem céleste. Il y a une autre église que toutes les églises de la terre. Il y a une autre Église que toutes les églises de la chrétienté même. Il y a une Église que les [p. 92] mains pécheresses ne démoliront, ne souilleront éternellement jamais. Il y a une autre Église que toutes les églises de la terre de chrétienté.
 
 Jeannette
 
@@ -1003,7 +1003,7 @@ Jeannette
 
 — Savez-vous, madame Gervaise, que nous, qui voyons tout cela se passer sous nos yeux sans rien faire à présent que des charités vaines…
 
-Madame Gervaise
+[p. 93] Madame Gervaise
 
 — Mon enfant, mon enfant, mon enfant, les charités ne sont jamais vaines.
 
@@ -1025,7 +1025,7 @@ Un silence.
 
 Complice, complice, c’est comme auteur. Nous en sommes les complices, nous en sommes les auteurs. Complice, complice, c’est autant dire auteur.
 
-Celui qui laisse faire est comme celui qui fait faire. C’est tout un. Ça va ensemble. Et celui qui laisse faire et celui qui fait faire ensemble c’est comme celui qui fait, c’est autant que celui qui fait. Comme se relevant. C’est pire que celui qui fait. Car celui qui fait, il a au moins le courage de faire. Celui qui commet un crime, il a au moins le courage de le commettre. Et quand on le laisse faire, il y a le même crime ; c’est le même crime ; et il y a la lâcheté par dessus. Il y a la lâcheté en plus.
+Celui qui laisse faire est comme celui qui fait faire. [p. 94] C’est tout un. Ça va ensemble. Et celui qui laisse faire et celui qui fait faire ensemble c’est comme celui qui fait, c’est autant que celui qui fait. Comme se relevant. C’est pire que celui qui fait. Car celui qui fait, il a au moins le courage de faire. Celui qui commet un crime, il a au moins le courage de le commettre. Et quand on le laisse faire, il y a le même crime ; c’est le même crime ; et il y a la lâcheté par dessus. Il y a la lâcheté en plus.
 
 Il y a partout une lâcheté infinie.
 
@@ -1045,7 +1045,7 @@ Ce n’est rien.
 
 Un long silence.
 
-Ma fille, pardonne-moi les paroles que je vais t’oser dire ; je suis une pauvre femme ; j’en ai tant vu aussi, dans mon enfance, quand j’étais une petite fille. Comme toi. Comme tu es. Ils croient qu’ils ont tout dit quand ils ont dit : Elle est partie au couvent. On ne parle jamais assez. Et on ne parle jamais assez tôt. On n’en dit jamais assez à ses amis. Ni assez tôt. À plus forte raison à ses confidents. J’aime mieux t’offenser, et te servir ; devant Dieu ; que de ne point t’offenser, et de te trahir. Je dois t’offenser, s’il faut. Pardonne-moi les paroles que je vais t’oser dire ; après, je m’en irai, si tu le veux, sans te voir plus jamais.
+[p. 95] Ma fille, pardonne-moi les paroles que je vais t’oser dire ; je suis une pauvre femme ; j’en ai tant vu aussi, dans mon enfance, quand j’étais une petite fille. Comme toi. Comme tu es. Ils croient qu’ils ont tout dit quand ils ont dit : Elle est partie au couvent. On ne parle jamais assez. Et on ne parle jamais assez tôt. On n’en dit jamais assez à ses amis. Ni assez tôt. À plus forte raison à ses confidents. J’aime mieux t’offenser, et te servir ; devant Dieu ; que de ne point t’offenser, et de te trahir. Je dois t’offenser, s’il faut. Pardonne-moi les paroles que je vais t’oser dire ; après, je m’en irai, si tu le veux, sans te voir plus jamais.
 
 Un silence bref.
 
@@ -1061,7 +1061,7 @@ Que tu aimes, que tu aimes, que tu aimes, ma fille, ma pauvre enfant.
 
 Ce mouvement de révolte tombe.
 
-Tu as raison, ma fille, ma pauvre enfant.
+[p. 96] Tu as raison, ma fille, ma pauvre enfant.
 
 Mon enfant, mon enfant, on aime toujours. Mais d’aimer ceux que l’on méprise, c’est un grand bien. Mais de mépriser ceux que l’on aime, c’est la plus grande souffrance qu’il y ait.
 
@@ -1086,7 +1086,7 @@ Mengette, que j’ai vue ce matin ; Hauviette, qui ne veut pas me voir ;
 
 Secouant la tête sur un geste de Jeannette.
 
-Je sais, je sais. Sec, et en même temps très tristement. Non, elle ne veut pas. Tu as connu qu’ils sont lâches tous, et complices du Mal universel ; complices, auteurs du Péché ; complices, auteurs de cette universelle perdition ; et qu’ils en sont donc responsables. Comptables. Responsables des âmes qui se damnent à ces âmes elles-mêmes, et responsables à Dieu, car les âmes sont à lui, et vous les laissez damner sans rien faire, et vous vous damnez vous-mêmes à laisser ainsi damner les âmes de Dieu.
+Je sais, je sais. Sec, et en même temps très tristement. Non, elle ne veut pas. Tu as connu qu’ils sont lâches [p. 97] tous, et complices du Mal universel ; complices, auteurs du Péché ; complices, auteurs de cette universelle perdition ; et qu’ils en sont donc responsables. Comptables. Responsables des âmes qui se damnent à ces âmes elles-mêmes, et responsables à Dieu, car les âmes sont à lui, et vous les laissez damner sans rien faire, et vous vous damnez vous-mêmes à laisser ainsi damner les âmes de Dieu.
 
 Un silence.
 
@@ -1096,7 +1096,7 @@ Un silence.
 
 Tu mens.
 
-Depuis que tu as connu cela, tu es menteuse : Menteuse à ton père, menteuse à ta mère, à tes frères, à ta grande sœur, à tes amies, car tu fais semblant de les aimer, et tu ne peux pas les aimer. Et pourtant tu les aimes tout de même. Menteuse à toi-même, car tu veux te faire croire que tu les aimes, et tu ne peux pas les aimer. Et pourtant tu les aimes tout de même.
+Depuis que tu as connu cela, tu es menteuse : Menteuse à ton père, menteuse à ta mère, à tes frères, à ta grande sœur, à tes amies, car tu fais semblant de les aimer, et tu ne peux pas les aimer. Et pourtant tu les aimes tout de même. Menteuse à toi-même, car tu veux [p. 98] te faire croire que tu les aimes, et tu ne peux pas les aimer. Et pourtant tu les aimes tout de même.
 
 Tu ne les aimes pas et pourtant tu les aimes.
 
@@ -1104,7 +1104,7 @@ Tu les aimes tout de même. De quelle amour. Comment peux-tu les aimer. D’une 
 
 Un grand silence.
 
-Un espoir te restait. Tu venais sur tes douze ans. Dans cette grande détresse tu attendais au moins, tu te disais qu’elle finirait bientôt, car tu approchais de la communication du corps de Notre-Seigneur, tu touchais à la communication du corps de Notre-Seigneur, et la communication du corps de Notre-Seigneur guérit tous les maux.
+Un espoir te restait. Tu venais sur tes douze ans. Dans cette grande détresse tu attendais au moins, tu te disais qu’elle finirait bientôt, car tu approchais de la communication du corps de Notre-Seigneur, tu touchais à la communication du corps de Notre-Seigneur, et la [p. 99] communication du corps de Notre-Seigneur guérit tous les maux.
 
 Un grand silence.
 
@@ -1120,7 +1120,7 @@ Après quatorze siècles à ton tour de recevoir. À ton tour d’approcher.
 
 À ton tour tu reçus pour la première fois le corps de Notre-Seigneur-Jésus-Christ.
 
-Jour attendu. Jour d’un deuil infini, car la communication du corps de Notre-Seigneur guérit tous les maux ; et tu te retrouvas le soir ; et tu étais seule ; et tu avais reçu le même corps, le même que les saints et que les saintes ont reçu ; et la communication du corps de Notre-Seigneur guérit tous les maux ; et Dieu était venu ; et le soir tu te retrouvas seule dans la même situation ; mais elle n’était pas la même, elle était infiniment pire ; tu te retrouvas dans la même souffrance ; elle n’était pas la même, elle était infiniment pire, elle était devenue infinie ; tu te retrouvas dans la même détresse ; la même, la même, hélas ; mais elle n’était pas la même ; elle était devenue infiniment pire, elle était devenue infinie ; elle était devenue autre ; car le plus grand médecin du monde était passé, et il n’y avait rien fait.
+Jour attendu. Jour d’un deuil infini, car la communication du corps de Notre-Seigneur guérit tous les maux ; et tu te retrouvas le soir ; et tu étais seule ; et tu avais reçu le même corps, le même que les saints et que les saintes ont reçu ; et la communication du corps de Notre-Seigneur guérit tous les maux ; et Dieu était venu ; et le soir tu te retrouvas seule dans la même [p. 100] situation ; mais elle n’était pas la même, elle était infiniment pire ; tu te retrouvas dans la même souffrance ; elle n’était pas la même, elle était infiniment pire, elle était devenue infinie ; tu te retrouvas dans la même détresse ; la même, la même, hélas ; mais elle n’était pas la même ; elle était devenue infiniment pire, elle était devenue infinie ; elle était devenue autre ; car le plus grand médecin du monde était passé, et il n’y avait rien fait.
 
 La même solitude. Dans la même solitude. Et elle n’était plus la même.
 
@@ -1134,7 +1134,7 @@ Brusquement, presque brutalement :
 
 Enfin tu avais manqué ta première communion.
 
-Un silence. Sombre :
+Un silence. [p. 101] Sombre :
 
 C’est presque pire que si on manquait le jour de son jugement et le jour de sa mort.
 
@@ -1166,7 +1166,7 @@ Madame Gervaise
 
 — Le seul remède qu’il y ait au monde est venu, et le seul médecin ; et le remède ne t’a rien fait ; le médecin ne t’a rien fait ; et le soir de ce jour tu t’es trouvée comme le matin …
 
-Jeannette
+[p. 102] Jeannette
 
 — Hélas.
 
@@ -1200,7 +1200,7 @@ Jeannette
 
 Ô mon Dieu j’ai pitié de notre vie humaine où ceux que nous aimons sont à jamais absents.
 
-Madame Gervaise
+[p. 103] Madame Gervaise
 
 — Enfant ! ayez pitié de la perdition ; enfant ayez pitié de la vie infernale où les damnés maudits, où les damnés perdus ont la pire souffrance : que Dieu même est absent de leur éternité.
 
@@ -1229,7 +1229,7 @@ Que mon âme s’en aille en l’Absence éternelle.
   
 Mon âme à cette absence qui ne s’éteindra jamais.
 
-Madame Gervaise
+[p. 104] Madame Gervaise
 
 — Taisez-vous, ma sœur : vous avez blasphémé : Dieu, dans sa miséricorde infinie, a bien voulu que la souffrance humaine servît à sauver les âmes ; je dis la souffrance humaine ; la souffrance terrestre ; la souffrance militante ; non pas sans doute la souffrance souffrante ; certainement non pas, nullement assurément la souffrance infernale.
 
@@ -1248,7 +1248,7 @@ De la souffrance qui n’est pas perdue nous sommes tous, quand nous le voulons 
 
 De Jésus même au dernier des pécheurs.
 
-Il y a, ailleurs il y a une souffrance qui est perdue ; qui est toute perdue ; qui est toujours perdue ; quand même on ne voudrait pas ; quoi qu’on veuille ; quoi qu’ils veuillent ; quoi qu’ils veuillent éternellement.
+[p. 105] Il y a, ailleurs il y a une souffrance qui est perdue ; qui est toute perdue ; qui est toujours perdue ; quand même on ne voudrait pas ; quoi qu’on veuille ; quoi qu’ils veuillent ; quoi qu’ils veuillent éternellement.
 
 Quoi qu’ils fassent. Éternellement quoi qu’ils fassent.
 
@@ -1272,7 +1272,7 @@ Toute souffrance qui peut servir, toute souffrance qui sert est sœur de la souf
 
 Il n’y aurait pas eu de jugement.
 
-Il y a, ailleurs il y a une souffrance qui ne sert pas, qui ne sert éternellement pas. Qui est toujours vaine, vide, qui est toujours creuse, toujours inutile, toujours stérile, toujours non appelée, toujours donc non élue, toute, toujours, éternellement toute, éternellement toujours, quoi qu’ils veuillent.
+Il y a, ailleurs il y a une souffrance qui ne sert pas, qui ne sert éternellement pas. Qui est toujours vaine, [p. 106] vide, qui est toujours creuse, toujours inutile, toujours stérile, toujours non appelée, toujours donc non élue, toute, toujours, éternellement toute, éternellement toujours, quoi qu’ils veuillent.
 
 Quoi qu’ils fassent. Quoi qu’ils fassent éternellement.
 
@@ -1296,7 +1296,7 @@ Ils seraient des hommes comme nous ; ils seraient vivants, terrestres ; ils se
 
 Un silence.
 
-Ma fille, ma fille, il y a beaucoup d’Églises ; dans l’Église. Mais il n’y en a qu’une. Il n’y a qu’une Église. Il y a plusieurs Églises. Il y a la militante, où nous sommes. Il y a la souffrante, où nous éviterons d’être ; s’il plaît à Dieu. Il y a la triomphante, où nous devons demander d’être. S’il plaît à Dieu. Mais il n’y a pas une Église infernale.
+[p. 107] Ma fille, ma fille, il y a beaucoup d’Églises ; dans l’Église. Mais il n’y en a qu’une. Il n’y a qu’une Église. Il y a plusieurs Églises. Il y a la militante, où nous sommes. Il y a la souffrante, où nous éviterons d’être ; s’il plaît à Dieu. Il y a la triomphante, où nous devons demander d’être. S’il plaît à Dieu. Mais il n’y a pas une Église infernale.
 
 Il n’y a pas une Église d’enfer.
 
@@ -1316,7 +1316,7 @@ Il y a l’Église militante ; nous en sommes ; c’est l’Église des soldat
 
 Nous y passons. Tout le monde y fait un service, un certain temps de service.
 
-Un service qu’on ne recommence pas.
+[p. 108] Un service qu’on ne recommence pas.
 
 On ne rengage pas.
 
@@ -1328,7 +1328,7 @@ C’est le mouvement propre, le mouvement naturel de notre amour.
 
 De notre amour humain, de notre amour familial, de notre amour filial.
 
-Il y a l’Église triomphante. Nous devons tâcher d’en être. Il n’y a pas à s’en cacher. Il n’y a pas à faire le modeste. Nous devons tâcher, nous devons demander d’en être. C’est la loi ; c’est la règle. Commune. Nous devons les prier, et en attendant nous devons les prier pour les autres et pour nous, on n’a pas besoin de s’en cacher, les prier, pour les autres de la souffrante et pour les autres de la militante, pour les autres de la terre et pour nous et pour les autres d’ailleurs, leur demander leur intercession, leur demander d’intercéder pour les autres et pour nous, pour tous ceux de la souffrante et pour tous ceux de la militante. Pour être avec eux plus tard. Parmi eux. Pour être avec eux comme eux. Ce n’est pas seulement la loi et la règle. C’est aussi notre mouvement même. C’est aussi notre amour même. C’est aussi la communion même. C’est notre mouvement propre.
+Il y a l’Église triomphante. Nous devons tâcher d’en être. Il n’y a pas à s’en cacher. Il n’y a pas à faire le modeste. Nous devons tâcher, nous devons demander d’en être. C’est la loi ; c’est la règle. Commune. Nous devons les prier, et en attendant nous devons les prier [p. 109] pour les autres et pour nous, on n’a pas besoin de s’en cacher, les prier, pour les autres de la souffrante et pour les autres de la militante, pour les autres de la terre et pour nous et pour les autres d’ailleurs, leur demander leur intercession, leur demander d’intercéder pour les autres et pour nous, pour tous ceux de la souffrante et pour tous ceux de la militante. Pour être avec eux plus tard. Parmi eux. Pour être avec eux comme eux. Ce n’est pas seulement la loi et la règle. C’est aussi notre mouvement même. C’est aussi notre amour même. C’est aussi la communion même. C’est notre mouvement propre.
 
 C’est le mouvement propre, le mouvement naturel de notre amour. Le mouvement de notre charité.
 
@@ -1352,7 +1352,7 @@ Sur l’une des deux routes.
 
 Telle est la communion, telle est la vie des trois Églises vivantes. Mais il n’y a point d’Église morte, il n’y a pas une Église qui ne communierait pas.
 
-Qui ne serait pas une Église, qui donc ne serait pas une Église. Il n’y a pas une Église morte.
+[p. 110] Qui ne serait pas une Église, qui donc ne serait pas une Église. Il n’y a pas une Église morte.
 
 Un silence.
 
@@ -1376,7 +1376,7 @@ Madame Gervaise
 
 Un silence.
 
-Il y a une souffrance utile, et une souffrance inutile. Il y a une souffrance féconde, et une souffrance inféconde.
+[p. 111] Il y a une souffrance utile, et une souffrance inutile. Il y a une souffrance féconde, et une souffrance inféconde.
 
 Un silence.
 
@@ -1396,7 +1396,7 @@ Jeannette
 
 Madame Gervaise
 
-— Il devait savoir, lui. C’était son métier. De sauver. C’était son office. Il devait savoir. Il est notre maître à sauver. C’est pour cela que notre maître à tous, le fils de l’homme savant à donner sa souffrance, a bien voulu donner pour sauver nos âmes toute souffrance, valable, et jusqu’à la valable souffrance de la tentation, mais qu’il n’est jamais allé jusqu’à donner la vaine souffrance même du péché. Le Sauveur a bien voulu donner toute la souffrance humaine ; c’était dans le contrat, c’était dans le pacte. Il s’était fait homme. Sa souffrance aussi s’était faite humaine, toute humaine. Mais il n’a pas voulu se damner ; et c’est insensé, c’est inconcevable, c’est absurde ; ce serait un blasphème, commettre un blasphème infini que d’avoir même cette imagination ; ce serait commettre un sacrilège inouï ; car il savait que sa souffrance infernale, même à lui, qu’une souffrance infernale de lui ne pourrait pas servir à nous sauver.
+— Il devait savoir, lui. C’était son métier. De sauver. C’était son office. Il devait savoir. Il est notre maître à sauver. C’est pour cela que notre maître à tous, le fils de l’homme savant à donner sa souffrance, a bien voulu donner pour sauver nos âmes toute souffrance, valable, et jusqu’à la valable souffrance de la tentation, mais qu’il n’est jamais allé jusqu’à donner la vaine souffrance même du péché. Le Sauveur a bien voulu donner toute la souffrance humaine ; c’était dans le contrat, c’était dans le pacte. Il s’était fait homme. Sa souffrance aussi s’était faite humaine, toute humaine. Mais il n’a pas [p. 112] voulu se damner ; et c’est insensé, c’est inconcevable, c’est absurde ; ce serait un blasphème, commettre un blasphème infini que d’avoir même cette imagination ; ce serait commettre un sacrilège inouï ; car il savait que sa souffrance infernale, même à lui, qu’une souffrance infernale de lui ne pourrait pas servir à nous sauver.
 
 Non, c’est fou, d’avoir cette pensée.
 
@@ -1422,7 +1422,7 @@ Jeannette
 Les corps des morts damnés s’affolant de souffrance,  
 Laisser longtemps mon corps à la souffrance humaine,  
 Mon Dieu, gardez mon corps à la souffrance humaine ;  
-Et s’il faut, pour sauver de l’Absence éternelle  
+[p. 113] Et s’il faut, pour sauver de l’Absence éternelle  
 Les âmes des damnés s’affolant de l’Absence,  
 Laisser longtemps mon âme à la souffrance humaine,  
 Qu’elle reste vivante en la souffrance humaine.
@@ -1457,7 +1457,7 @@ La rédemption était finie et couronnée ;
 
 couronnée d’épines, la suprême couronne.
 
-C’est à ce moment-là qu’il devait ; qu’il aurait dû être heureux.
+[p. 114] C’est à ce moment-là qu’il devait ; qu’il aurait dû être heureux.
 
 Ô fils le plus aimé qui retrouvait son père ;  
 Fils de dilection qui remontait aux cieux ;  
@@ -1486,7 +1486,7 @@ Comme un moissonneur las au soir de sa moisson,
 Aux deux mains de son père il versait son salaire,  
 Les âmes des justes qu’il avait rachetées,  
 Le salaire qu’il avait gagné si durement.  
-Les âmes des saints qu’il avait sanctifiées.  
+[p. 115] Les âmes des saints qu’il avait sanctifiées.  
 Les âmes des justes qu’il avait justifiées.  
 Et les âmes des pécheurs qu’il avait justifiés de l’une et de l’autre main.  
 Qu’il avait ramassés comme un épi tombé.  
@@ -1514,7 +1514,7 @@ Tant qu’il en pouvait tenir dans ses deux bras.
   
   
 Il était comme un fils au soir de sa journée ;  
-Son père l’attendait pour l’embrasser enfin ;  
+[p. 116] Son père l’attendait pour l’embrasser enfin ;  
 Un éternel baiser laverait son flanc pur ;  
 Un paternel baiser laverait son front pur ;  
 Un éternel baiser de son père laverait ses plaies vives,  
@@ -1546,7 +1546,7 @@ Les anges l’attendaient pour lui baigner ses plaies.
 Pour tamponner ses plaies vives.  
 Cinq pansements pour les cinq Plaies.  
 Avec du linge bien fin.  
-De lin.  
+[p. 117] De lin.  
 Mais un peu usagé.  
 Parce que c’est plus doux.  
 Une source éternelle pour baigner ses plaies.  
@@ -1576,7 +1576,7 @@ Encore bien tranquille et bien close.
 Et à présent ce serait dans le ciel.  
 Maintenant ce serait dans le ciel.  
 Désormais.  
-Les esprits l’attendaient après la mort des corps ;  
+[p. 118] Les esprits l’attendaient après la mort des corps ;  
 Et les purs esprits purs après les corps charnels.  
 Et les fins esprits purs après la mort charnelle, après la mort grossière.  
 Et les fins esprits purs après les grossiers corps.  
@@ -1605,7 +1605,7 @@ Comme il allait rentrer dans son éternité,
 Sur le point de rentrer dans son éternité,  
 C’est alors, tous les textes concordent, les textes sont  
 formels, c’est alors qu’il poussa cette clameur effrayante.  
-Et marchant derechef dans son éternité.  
+[p. 119] Et marchant derechef dans son éternité.  
   
 Après des années et des années, après des siècles et  
 des siècles un seul acte.  
@@ -1634,7 +1634,7 @@ Jeannette
 
 — Il naquit à Bethlehem dans une pauvre étable.
 
-Madame Gervaise
+[p. 120] Madame Gervaise
 
 — Les présents que lui avaient apportés les bergers et les rois.  
 Il revoyait l’humble berceau de Bethlehem  
@@ -1664,7 +1664,7 @@ Madame Gervaise
 
 — Les rois mages présentèrent l’or, l’encens et la myrrhe. De l’or comme à leur Roi.
 
-Jeannette
+[p. 121] Jeannette
 
 — De l’encens comme à leur Dieu.
 
@@ -1703,7 +1703,7 @@ une fructification de prière et de grâce.
 
   
 
-Tout cela se passait dessous les chœurs des anges.  
+[p. 122] Tout cela se passait dessous les chœurs des anges.  
 Tout cela se passait sous la bonté des cieux.  
 L’étoile dans la nuit brillait comme un clou d’or.  
 L’étoile dans la nuit brillait éternellement,  
@@ -1736,7 +1736,7 @@ Et du plus grand péché.
 Qui est de désespérer.  
 Le péché de désespoir.
 
-Plus que les deux larrons pendus à ses côtés ;  
+[p. 123] Plus que les deux larrons pendus à ses côtés ;  
 Qui hurlaient à la mort ainsi que des chiens maigres.  
 Les larrons ne hurlaient qu’un hurlement humain ;  
 Les larrons ne hurlaient qu’un cri de mort humaine ;  
@@ -1762,7 +1762,7 @@ Aussi les larrons ne poussèrent-ils qu’un cri qui s’éteignit dans la nuit.
 
 Et lui poussa le cri qui retentira toujours, éternellement toujours, le cri qui ne s’éteindra éternellement jamais.
 
-Dans aucune nuit. Dans aucune nuit du temps et de l’éternité.
+[p. 124] Dans aucune nuit. Dans aucune nuit du temps et de l’éternité.
 
 Car le larron de gauche et le larron de droite  
 Ne sentaient que les clous dans le creux de la main.  
@@ -1790,7 +1790,7 @@ Son pied gauche qui lui brûlait.
 Et son pied droit.  
 Parce que sa main gauche était percée.  
 Et sa main droite.  
-Et son pied gauche était percé.  
+[p. 125] Et son pied gauche était percé.  
 Et son pied droit.  
 Tous ses quatre membres.  
 Ses quatre pauvres membres.
@@ -1822,7 +1822,7 @@ Le goût de l’amertume dans la gorge.
 Dans le gosier.  
 La gorge sèche et amère d’amertume.  
 Sèche de ravaler l’amertume.  
-Sèche, amère de ravaler l’ingratitude.  
+[p. 126] Sèche, amère de ravaler l’ingratitude.  
 Des hommes.  
 Amère, suffoquée de ravaler.  
 Suffoquée des flots d’ingratitude.  
@@ -1855,7 +1855,7 @@ Où il faut que tout homme se couche.
 Pour dormir.  
 Censément.  
 Apparemment.  
-Pour enfin reposer.  
+[p. 127] Pour enfin reposer.  
 Pour pourrir.  
 Son corps.  
 Entre quatre planches.  
@@ -1885,7 +1885,7 @@ Qu’il fit avec son propre corps, avec le même corps.
   
   
 Le linge de son ensevelissement ;  
-Blanc comme le mouchoir de cette nommée Véronique ;  
+[p. 128] Blanc comme le mouchoir de cette nommée Véronique ;  
 Le linge blanc comme un lange.  
 Et que l’on entoure tout à fait comme un lange.  
 Mais plus grand, beaucoup plus grand.  
@@ -1917,7 +1917,7 @@ Ils ne chercheraient pas querelle à son corps pendu.
 Et dépendu.  
 Ils ne feraient point des misères à sa dépouille.  
 Mortelle.  
-Ils ne chercheraient pas des disputes à ces pauvres femmes.  
+[p. 129] Ils ne chercheraient pas des disputes à ces pauvres femmes.  
 Aux saintes femmes.  
 Ni à ce vieux Joseph d’Arimathée.  
 Ce bon vieux.  
@@ -1948,7 +1948,7 @@ Ce vieil avisé.
 Cet homme à la barbe blanche.  
 Aux cheveux tout blancs.  
 Ce vieux sage.  
-Cet homme tout blanc.  
+[p. 130] Cet homme tout blanc.  
 Le sépulcre qu’il avait fait faire.  
 Qu’il s’était fait faire pour lui-même.  
 Puisque Dieu le père en avait décidé ainsi.  
@@ -1977,7 +1977,7 @@ Il savait parler. Il savait causer.
 Il n’avait pas peur de causer.  
 Il savait quoi dire.  
 Il n’avait pas peur.  
-Même à Pilate.  
+[p. 131] Même à Pilate.  
 Il savait se présenter.  
   
 *Celui-ci alla trouver Pilate.*  
@@ -2009,7 +2009,7 @@ Dans un linceul blanc.
 Dans son sépulcre neuf.  
 *Fosuit illud.* Il le posa.  
 *Qu’il avait fait tailler dans la pierre.*  
-Dans le roc.  
+[p. 132] Dans le roc.  
 *Et il roula une grande pierre.*  
 Il fit rouler un grand rocher.  
 *À la porte du monument.*  
@@ -2037,7 +2037,7 @@ La séparation n’avait qu’un temps humain.
 Tout ce qui tenait à lui, tout ce qui venait de lui, tout  
 ce qui tenait de lui, de ce côté là, n’était qu’humain.
 
-Un berceau lointain, une crèche dans une étable ; sous le chœur des chansons ; sous le chœur des anges ; sous les ailes calmes mais frissonnantes, mais palpitantes des anges.
+Un berceau lointain, une crèche dans une étable ; sous le chœur des chansons ; sous le chœur des anges ; [p. 133] sous les ailes calmes mais frissonnantes, mais palpitantes des anges.
 
 Il mesura plus qu’eux la grandeur de la peine ;  
 Ils ne la mesuraient que d’un regard humain ;  
@@ -2066,7 +2066,7 @@ N’avaient point accomplie ;
 Que trente ans de famille et trois ans de disciples,  
 Sa nouvelle famille,  
 Cette autre famille,  
-Sa famille charnelle et sa famille élue,  
+[p. 134] Sa famille charnelle et sa famille élue,  
 L’une et l’autre charnelles, l’une et l’autre élues,  
 Toutes les deux charnelles, toutes les deux élues,  
 N’avaient point consommée ;  
@@ -2097,7 +2097,7 @@ Il voyait, il revoyait aussi l’établi et le rabot.
 L’établi. Le billot pour appuyer le morceau de bois que  
 l’on fend.  
 La scie et la varlope.  
-Les beaux vrillons, les beaux copeaux de bois.  
+[p. 135] Les beaux vrillons, les beaux copeaux de bois.  
 La bonne odeur du bois frais.  
 Fraîchement coupé.  
 Fraîchement taillé.  
@@ -2129,7 +2129,7 @@ De tous les meubles.
 Car il ne faut oublier personne.  
 Il ne faut décourager personne.  
 Le métier des buffets, des armoires, des commodes.  
-Des mées.  
+[p. 136] Des mées.  
 Pour mettre le pain.  
 Des escabeaux.  
 *Et le monde n’est que l’escabeau de vos pieds.*  
@@ -2160,7 +2160,7 @@ Pour son père qui êtes aux cieux.
   
 Comme il avait été un bon camarade pour ses petits camarades.  
 Un bon camarade d’école.  
-Un bon camarade de jeux.  
+[p. 137] Un bon camarade de jeux.  
 Un bon compagnon de jeu.  
 Un bon compagnon d’atelier.  
 Un bon compagnon charpentier.  
@@ -2192,7 +2192,7 @@ Trouvaient cela très bien.
 Jusqu’au jour où il avait commencé sa mission.  
 Les camarades trouvaient qu’il était un bon camarade.  
 Les amis un bon ami.  
-Les compagnons un bon compagnon.  
+[p. 138] Les compagnons un bon compagnon.  
 Pas fier.  
 Les citoyens trouvaient qu’il était un bon citoyen.  
 Les égaux un bon égal.  
@@ -2225,7 +2225,7 @@ Qu’il y ait jamais eu dans le monde.
   
 Jusqu’au jour où il s’était dérangé.  
 Et en se dérangeant il avait dérangé le monde  
-Jusqu’au jour où il se révéla  
+[p. 139] Jusqu’au jour où il se révéla  
 Le seul Gouvernement du monde.  
 Le Maître du monde.  
 Le seul Maître du monde.  
@@ -2255,7 +2255,7 @@ Elle s’en glorifiait peut-être en elle-même et elle glorifiait Dieu.
 Jusqu’au jour où il avait commencé sa mission.  
 Mais depuis qu’il avait commencé sa mission.  
 Elle ne magnifiait peut-être plus.  
-Depuis trois jours elle pleurait.  
+[p. 140] Depuis trois jours elle pleurait.  
 Elle pleurait, elle pleurait.  
 Comme aucune femme n’a jamais pleuré.  
 Nulle femme.  
@@ -2286,7 +2286,7 @@ Comme si ça avait été son métier.
 De pleurer.  
 Elle suivait comme une pauvre femme.  
 Comme une habituée du cortège.  
-Comme une suivante du cortège.  
+[p. 141] Comme une suivante du cortège.  
 Comme une servante.  
 Déjà comme une habituée.  
 Elle suivait comme une pauvresse.  
@@ -2317,7 +2317,7 @@ Qui est une montagne escarpée.
 Et elle ne sentait seulement pas qu’elle marchait.  
 Elle ne sentait seulement pas ses pieds qui la portaient.  
 Elle ne sentait pas ses jambes sous elle.  
-Elle aussi elle avait gravi son calvaire.  
+[p. 142] Elle aussi elle avait gravi son calvaire.  
 Elle aussi elle avait monté, monté  
 Dans la cohue, un peu en arrière.  
 Monté au Golgotha.  
@@ -2349,7 +2349,7 @@ Enfin.
 Puisqu’éternellement on devait les nommer ainsi.  
 Qui gagnaient ainsi.  
 Qui assuraient ainsi leur part de paradis.  
-Et pour sûr elles auraient une bonne place.  
+[p. 143] Et pour sûr elles auraient une bonne place.  
 Aussi bonne que celle qu’elles avaient en ce moment.  
 Puisqu’elles auraient la même place.  
 Car elles seraient aussi près de lui qu’en ce moment.  
@@ -2379,7 +2379,7 @@ Comme jamais il ne sera demandé
 À aucune femme.  
 Voilà ce qu’il avait fait de sa mère.  
 D’une mère maternelle.  
-Ce qu’il y a de curieux c’est que tout le monde la respectait.  
+[p. 144] Ce qu’il y a de curieux c’est que tout le monde la respectait.  
 Les gens respectent beaucoup les parents des condamnés.  
 Ils disaient même : *la pauvre femme*.  
 Et en même temps ils tapaient sur son fils.  
@@ -2409,7 +2409,7 @@ Tout le monde la plaignait.
 On disait *la pauvre femme*.  
 C’est que tous ces gens n’étaient peut-être pas méchants.  
 Ils n’étaient pas méchants au fond.  
-Ils accomplissaient les Écritures.  
+[p. 145] Ils accomplissaient les Écritures.  
 Ce qui est curieux, c’est que tout le monde la respectait.  
 Honorait, respectait, admirait sa douleur.  
 On ne l’écartait, on ne la repoussait que modérément.  
@@ -2439,7 +2439,7 @@ Mais elle comprenait très bien que le gouvernement
 Ce qui est une mauvaise affaire.  
 Que le gouvernement était pour le mettre à mort.  
 Toujours une mauvaise affaire.  
-Et qui ne pouvait pas bien finir.  
+[p. 146] Et qui ne pouvait pas bien finir.  
 Tous les gouvernements s’étaient mis d’accord contre lui.  
 Le gouvernement des Juifs et le gouvernement des  
 Romains.  
@@ -2470,7 +2470,7 @@ Il est bien rare que le gouvernement et le peuple soient
 d’accord.  
 Et alors celui qui est contre le gouvernement  
 Est avec le peuple.  
-Pour le peuple.  
+[p. 147] Pour le peuple.  
 Et celui qui est contre le peuple  
 Est avec le gouvernement.  
 Pour le gouvernement.  
@@ -2501,7 +2501,7 @@ Au contraire.
 Les gens ne la regardaient même pas trop.  
 Afin de mieux la respecter.  
 Pour la respecter davantage.  
-Elle aussi elle était montée.  
+[p. 148] Elle aussi elle était montée.  
 Montée avec tout le monde.  
 Jusqu’au faîte.  
 Sans même s’en apercevoir.  
@@ -2533,7 +2533,7 @@ Autant que le gouvernement.
 C’était jouer de malheur.  
 Quand on a l’un pour soi, l’autre contre soi quelquefois  
 on en réchappe.  
-On s’en tire.  
+[p. 149] On s’en tire.  
 On peut s’en tirer.  
 On peut en réchapper.  
 Mais il n’en réchapperait pas.  
@@ -2564,7 +2564,7 @@ Il avait été arrêté au jardin des Oliviers.
 Qui était un lieu de promenade.  
 Pour les gens le dimanche.  
 Il avait été arrêté la veille au soir au jardin des Oliviers  
-Elle se rappelait bien.  
+[p. 150] Elle se rappelait bien.  
 Elle se rappelait très bien.  
 Mais il lui semblait.  
 Elle croyait qu’il y avait trois jours.  
@@ -2596,7 +2596,7 @@ Car ils accomplissaient les Écritures.
 On peut dire qu’ils tapaient religieusement.  
 Puisqu’ils accomplissaient les Écritures.  
 Des prophètes.  
-Tout le monde était contre lui.  
+[p. 151] Tout le monde était contre lui.  
 Depuis Ponce Pilate.  
 Ce Ponce Pilate.  
 *Pontius Pilatus*.  
@@ -2628,7 +2628,7 @@ Tous. Et Caïphe le grand-prêtre.
 Les généraux, les officiers, les soldats.  
 Les sous-officiers, centeniers, centurions, décurions.  
 Les prêtres et les princes des prêtres.  
-Les écrivains.  
+[p. 152] Les écrivains.  
 C’est-à-dire les scribes.  
 Les pharisiens, les publicains, les peagers.  
 Les Pharisiens et les Sadducéens.  
@@ -2659,7 +2659,7 @@ Pour les jours où elle avait été heureuse dans son passé.
 L’innocente.  
 Pour effacer les jours où elle avait été heureuse dans  
 son passé.  
-Pour effacer ses jours de bonheur.  
+[p. 153] Pour effacer ses jours de bonheur.  
 Ses anciens jours de bonheur.  
 Parce que ces jours l’avaient trompée.  
 Ces jours trompeurs.  
@@ -2691,7 +2691,7 @@ Elle s’était trahie elle-même en ne pleurant pas.
 
 Elle s’était volée elle-même.  
 Elle s’était trompée elle-même.  
-En ne pleurant pas.  
+[p. 154] En ne pleurant pas.  
 En acceptant ces jours de bonheur.  
 Elle s’était trahie elle-même.  
 Elle était entrée dans le jeu.  
@@ -2726,7 +2726,7 @@ Ni pas respectable.
 
 Il avait contre lui ceux qui travaillaient et ceux qui ne  
 faisaient rien.  
-Ceux qui travaillaient et ceux qui ne travaillaient pas.  
+[p. 155] Ceux qui travaillaient et ceux qui ne travaillaient pas.  
 Ensemble.  
 Également.  
 Le peuple des ouvriers.  
@@ -2757,7 +2757,7 @@ On exagère toujours.
 Le monde est mauvaise langue.
 
 On exagérait.  
-Enfin il n’avait pas fait du mal à tout le monde.  
+[p. 156] Enfin il n’avait pas fait du mal à tout le monde.  
 Il était trop jeune.  
 Il n’avait pas eu le temps.  
   
@@ -2788,7 +2788,7 @@ Elle avait vieilli de sa vie.
 Les imbéciles.
 
 De toute sa vie.  
-Elle avait vieilli de sa vie entière et de plus que de  
+[p. 157] Elle avait vieilli de sa vie entière et de plus que de  
 sa vie, de plus que d’une vie.  
   
 Car elle avait vieilli d’une éternité.  
@@ -2820,7 +2820,7 @@ Depuis.
 Par la suite.  
 Jamais plus.
 
-Jamais désormais elle ne verrait bien clair.  
+[p. 158] Jamais désormais elle ne verrait bien clair.  
 Pour travailler.  
   
 Et pourtant après il faudrait travailler pour gagner  
@@ -2850,7 +2850,7 @@ dans les joues.
   
   
 Les yeux lui cuisaient, lui brûlaient.  
-Jamais on n’avait autant pleuré.
+[p. 159] Jamais on n’avait autant pleuré.
 
 Et pourtant ce lui était un soulagement de pleurer.  
 La peau lui cuisait, lui brûlait.  
@@ -2881,7 +2881,7 @@ d’Arimathée.
 Un homme de bien, ce vieux, sans aucun doute.  
 Et heureusement surtout que ce vieil homme voulait  
 bien s’intéresser à lui.  
-À sa dépouille.  
+[p. 160] À sa dépouille.  
 Mortelle.
 
   
@@ -2910,7 +2910,7 @@ Et pour tout dire il serait enterré dans le sépulcre d’un riche.
 Heureusement que ce vieil homme allait s’occuper de lui.  
 S’intéresser à lui.  
 À son corps. À sa dépouille.  
-Mortelle.  
+[p. 161] Mortelle.  
 Voyez-vous il est toujours bon d’être protégé.  
 Ce vieux sage homme.  
 Un homme de bien.  
@@ -2942,7 +2942,7 @@ Taillé dans la pierre, dans le roc.
   
   
 Il avait dépensé un peu d’argent pour sa sépulture.  
-Pour être bien.  
+[p. 162] Pour être bien.  
 Et voilà qu’il prêtait, qu’il donnait, qu’il abandonnait  
 son sépulcre à Jésus.  
 Oh oh voilà qui prouvait que son fils n’était pas si abandonné.  
@@ -2973,7 +2973,7 @@ Il était même peut-être très bien avec Pilate.
 On ne sait pas.  
 On ne sait jamais.  
 Il avait d’autant plus de mérite à s’occuper de son fils.  
-Elle pleurait. Elle pleurait. Elle fondait.  
+[p. 163] Elle pleurait. Elle pleurait. Elle fondait.  
 Elle fondait en larmes.  
 Elle ravalait ses larmes avec sa salive.  
 Et en même temps elle avait la gorge sèche, brûlante.  
@@ -3004,7 +3004,7 @@ En charité.
 C’était un trop grand malheur.  
 Sa douleur était trop grande.  
 C’était une trop grande douleur.  
-On ne peut pas en vouloir au monde pour un malheur  
+[p. 164] On ne peut pas en vouloir au monde pour un malheur  
 qui dépasse le monde.  
 Ce n’était plus la peine d’en vouloir au monde.  
 D’en vouloir à personne.  
@@ -3034,7 +3034,7 @@ de Beauté que dans le ciel.
 Le jour de sa mort et de son assomption.  
 Après le jour de sa mort et de son assomption.  
 Éternellement.  
-Mais aujourd’hui elle devenait la Reine de Miséricorde.  
+[p. 165] Mais aujourd’hui elle devenait la Reine de Miséricorde.  
 Comme elle sera dans les siècles des siècles.  
   
   
@@ -3066,7 +3066,7 @@ Mais ce n’était pas à elle à charger son fils.
   
 On a quelquefois bien du mal avec les enfants.  
 Madame.  
-Celui-là ne leur avait jamais donné que de la satisfaction.  
+[p. 166] Celui-là ne leur avait jamais donné que de la satisfaction.  
 Toutes les satisfactions que l’on peut demander dans  
 l’existence.  
 Tant qu’il était resté garçon.  
@@ -3095,7 +3095,7 @@ Quand ils grandissent.
   
 Elle l’avait bien dit à Joseph.  
 Ça finirait mal.  
-Ils avaient été si heureux jusqu’à trente ans.  
+[p. 167] Ils avaient été si heureux jusqu’à trente ans.  
 Ça ne pouvait pas durer.  
 Ça ne pouvait pas bien finir.  
 Ça ne pouvait pas finir autrement.  
@@ -3126,7 +3126,7 @@ Jamais un garçon n’avait autant fait pleurer sa mère.
   
   
 Que lui elle  
-Depuis ces trois jours et ces trois nuits.  
+[p. 168] Depuis ces trois jours et ces trois nuits.  
   
 Depuis ces trois années.  
   
@@ -3157,7 +3157,7 @@ Les anges l’adoraient.
 Qu’étaient donc devenus tous ces gens-là.  
   
 Qu’est-ce que tout ce monde-là était devenu.  
-Pourtant c’étaient les mêmes gens.  
+[p. 169] Pourtant c’étaient les mêmes gens.  
 C’était le même monde.  
 Les gens étaient toujours les gens.  
 Le monde était toujours le monde.  
@@ -3185,7 +3185,7 @@ On avait donc changé le monde depuis trente ans.
 Elle ne voyait pas.  
 Qu’en effet il avait changé le monde.  
 Qui hurlait à la mort à ses trousses.  
-Elle ne voyait pas qu’en effet.  
+[p. 170] Elle ne voyait pas qu’en effet.  
 Il avait changé le monde.  
   
   
@@ -3216,7 +3216,7 @@ Et c’était pourtant le même homme.
 Personne ne voulait plus rien savoir.  
 Et ils ne connaissaient rien, tous, que de taper dessus.  
 Avec des hurlements.  
-Des hurlements affreux.  
+[p. 171] Des hurlements affreux.  
 Et des cris de mort.  
   
 Ils ne voyaient, ils n’entendaient plus rien.  
@@ -3248,7 +3248,7 @@ Les hommes sont bien changés.
   
 Petits enfants, petits tourments. Grands enfants, grands  
 tourments.  
-On a quelquefois bien de la peine, madame, avec les  
+[p. 172] On a quelquefois bien de la peine, madame, avec les  
 enfants.  
 On ne pourrait pas dire qu’elle avait joui de son garçon.  
 Elle qui s’en était tant promis.  
@@ -3280,7 +3280,7 @@ En avaient-ils eu du contentement.
 Le jour que ce vieillard Siméon  
 Avait entonné ce cantique au Seigneur.  
 Qui sera chanté dans les siècles des siècles.  
-Ainsi soit-il.  
+[p. 173] Ainsi soit-il.  
 Et il y avait aussi cette vieille bonne femme dans le temple.  
   
 En avaient-ils été fiers.  
@@ -3311,7 +3311,7 @@ Un grand garçon de douze ans.
 Heureusement ils l’avaient retrouvé dans le temple  
 au milieu des docteurs.  
 Assis au milieu des docteurs.  
-Les docteurs l’écoutaient religieusement.  
+[p. 174] Les docteurs l’écoutaient religieusement.  
 Il enseignait, à douze ans il enseignait au milieu des docteurs.  
 Comme ils en avaient été fiers.  
   
@@ -3342,7 +3342,7 @@ Les docteurs ont la mémoire longue.
   
   
 Il aurait dû se méfier. Ces gens-là ont la mémoire longue.  
-Et puis ils se tiennent entre eux.  
+[p. 175] Et puis ils se tiennent entre eux.  
 Ils se soutiennent.  
 Les docteurs ont la mémoire longue.  
 Il les avait sûrement blessés ce jour-là.  
@@ -3374,7 +3374,7 @@ Ils ne le lâcheraient plus.
 Ah il ne brillait plus au milieu des docteurs.  
 Assis au milieu des docteurs.  
 Il ne brillait pas.  
-Et pourtant il brillait éternellement.  
+[p. 176] Et pourtant il brillait éternellement.  
 Plus qu’il n’a jamais brillé.  
 Plus qu’il n’a brillé nulle part.  
   
@@ -3405,7 +3405,7 @@ Celui qui est mort pour les péchés du monde.
 D’avoir porté.  
 D’avoir enfanté.  
 D’avoir allaité.  
-D’avoir porté.  
+[p. 177] D’avoir porté.  
 Dans ses bras.  
 Celui qui est mort pour le salut du monde.  
   
@@ -3430,7 +3430,7 @@ Avec la mort au bout.
   
   
 On a tant de mal avec les enfants.  
-On les élève et puis après.  
+[p. 178] On les élève et puis après.  
 Elle sentait tout ce qui se passait dans son corps.  
 Surtout la souffrance.  
 Les enfants ne vous donnent que du tourment.  
@@ -3462,7 +3462,7 @@ Plaies.
   
 Et lui en lui-même il se disait : Voilà ma mère. Qu’est-ce  
 que j’en ai fait.  
-Voilà ce que j’ai fait de ma mère.  
+[p. 179] Voilà ce que j’ai fait de ma mère.  
 Cette pauvre vieille femme.  
 Devenue vieille.  
 Qui nous suit depuis vingt-quatre heures.  
@@ -3493,7 +3493,7 @@ Il en avait fait cette vieille femme.
 C’est l’habitude, quand les parents sont vieux.  
 Que les enfants nourrissent leurs père et mère.
 
-Quand les père et mère sont devenus vieux.  
+[p. 180] Quand les père et mère sont devenus vieux.  
 C’est l’habitude. Et c’est la loi.  
 Quand les enfants ont grandi.  
 Quand les enfants sont devenus grands.  
@@ -3524,7 +3524,7 @@ Mais lui-même c’était de fiel et d’amertume.
   
 C’est l’habitude, c’est la loi, c’est la règle.  
 Que les fils rapportent quelque chose à leurs parents.  
-Que les enfants.
+[p. 181] Que les enfants.
 
 En grandissant.  
 Apportent quelque chose à leurs parents.  
@@ -3555,7 +3555,7 @@ Toute la vie à Nazareth.
 Il se revoyait tout le long de sa vie entière.  
 Et il se demandait comment il avait pu se faire tant  
 d’ennemis.  
-C’était une gageure. Comment il avait réussi à se faire  
+[p. 182] C’était une gageure. Comment il avait réussi à se faire  
 tant d’ennemis.  
 C’était une gageure. C’était un défi.
 
@@ -3588,7 +3588,7 @@ Seulement c’était lui qui en faisait les frais.
   
   
 Les marchands, il comprenait encore.  
-C’était lui qui avait commencé.  
+[p. 183] C’était lui qui avait commencé.  
 Il s’était mis un jour en colère après eux.  
 Dans une sainte colère.
 
@@ -3619,7 +3619,7 @@ Et les sièges de ceux qui vendaient des pigeons.
 Et il ne permettait pas que personne portât aucun  
 vaisseau par le temple.  
 *Et non sinebat ut quisquam transferret vas per templum*.  
-Mais aussi ces marchands c’était de leur faute.  
+[p. 184] Mais aussi ces marchands c’était de leur faute.  
 Pourquoi avaient-ils transformé en une caverne de voleurs  
 La maison de Dieu.
 
@@ -3650,7 +3650,7 @@ Fussent accomplies.
   
   
 D’ailleurs il n’aimait pas les commerçants.  
-Ouvrier.  
+[p. 185] Ouvrier.  
 Fils d’ouvriers.  
 Fils nourricier.  
 Fils nourri.
@@ -3682,7 +3682,7 @@ Et il n’avait pas été prophète en son pays.
   
 Chrétiens, vous savez pourquoi :  
 C’est qu’il était venu annoncer le règne de Dieu.  
-Tout le monde l’avait trouvé trop grand.  
+[p. 186] Tout le monde l’avait trouvé trop grand.  
 Ça se voyait trop qu’il était le fils de Dieu.
 
   
@@ -3711,7 +3711,7 @@ Le fruit de ses entrailles.
 Et c’étaient les mêmes qui le jour des rameaux.  
 Quelques jours avant.  
 Quelques mois, quelques semaines.  
-Le dimanche des Rameaux.  
+[p. 187] Le dimanche des Rameaux.  
 Lui avaient fait cette entrée triomphale.  
 Une entrée triomphale à Jérusalem.
 
@@ -3741,7 +3741,7 @@ ennemis le poursuivaient.
 Ses disciples, ses disciples l’aimaient-ils autant que ses  
 ennemis le haïssaient.  
 Son père le savait.  
-Ses apôtres ne le défendaient point autant que ses  
+[p. 188] Ses apôtres ne le défendaient point autant que ses  
 ennemis le poursuivaient.  
 Ses apôtres, ses apôtres l’aimaient-ils autant que ses  
 ennemis le haïssaient.  
@@ -3774,7 +3774,7 @@ Qu’est-ce que c’était donc que l’homme.
 Cet homme.  
 Dont il avait revêtu la nature.  
 Son père le savait.  
-Et ces soldats qui l’avaient arrêté.  
+[p. 189] Et ces soldats qui l’avaient arrêté.  
 Qui l’avaient conduit de prétoire en prétoire.  
 Et de prétoire en place publique.  
 Et ces bourreaux qui l’avaient crucifié.  
@@ -3805,7 +3805,7 @@ Trente ans de vie privée et trois ans de publique.
 (Il avait mis sa vie privée avant sa vie publique.  
 Sa retraite avant sa prédication)  
 (Avant sa passion et sa mort)  
-Puisqu’il y fallait encore le couronnement de cette mort.  
+[p. 190] Puisqu’il y fallait encore le couronnement de cette mort.  
   
 Puisqu’il y fallait l’accomplissement de ce martyre.  
   
@@ -3828,7 +3828,7 @@ Puisqu’il y fallut.
   
 C’est que le Fils de Dieu savait que la souffrance  
 Du fils de l’homme est vaine à sauver les damnés,  
-Et s’affolant plus qu’eux de la désespérance,  
+[p. 191] Et s’affolant plus qu’eux de la désespérance,  
 Jésus mourant pleura sur les abandonnés.  
   
 De la désespérance commune.  
@@ -3859,7 +3859,7 @@ il pleura sur cette mort éternelle.
 Lui le premier des saints sur le premier damné ;  
 Lui le plus grand des saints sur le plus grand damné ;  
 Lui l’auteur, l’inventeur de la rédemption,  
-Sur le premier objet de la damnation,  
+[p. 192] Sur le premier objet de la damnation,  
 Lui l’auteur, l’inventeur du rachat de nos âmes ;  
   
 Lui l’inaugurateur de la salvation,  
@@ -3888,7 +3888,7 @@ De ne jamais les fabriquer.
 Malheureux celui qui les frappa.  
 À l’effigie de César.  
 Malheureux celui qui les reçut.  
-À l’effigie de César.  
+[p. 193] À l’effigie de César.  
 Malheureux tous ceux qui eurent affaire à eux.  
 À l’effigie de César.  
 Malheureux tous ceux qui eurent commerce avec eux.  
@@ -3920,7 +3920,7 @@ Par le regret, par le remords, par le repentir.
 *Il rapporta les trente* deniers *d’argent.*  
 *Aux princes des prêtres.*  
 *Et aux sénateurs.*  
-*Disant :*  
+[p. 194] *Disant :*  
 *J’ai péché, livrant le sang juste.*  
 *Mais ils dirent :*  
 *Qu’est-ce que ça nous fait ?*  
@@ -3951,7 +3951,7 @@ Sacré.
   
 *Alors fut empli ce qui fut dit par le prophète Jérémie.*  
 *Disant.*  
-*Et ils reçurent trente deniers d’argent prix du mis à prix.*  
+[p. 195] *Et ils reçurent trente deniers d’argent prix du mis à prix.*  
 *Qu’ils mirent à prix par les fils d’Israël.*  
   
 *Et ils les donnèrent pour le champ d’un potier.*  
@@ -3980,7 +3980,7 @@ Il connaissait l’argent et le champ du potier.
 *Les trente* deniers *d’argent*.  
 Étant le Fils de Dieu, Jésus connaissait tout,  
 Et le Sauveur savait que ce Judas, qu’il aime,  
-Il ne le sauvait pas, se donnant tout entier.  
+[p. 196] Il ne le sauvait pas, se donnant tout entier.  
   
   
   
@@ -4000,7 +4000,7 @@ Clameur dont chancela Marie encor debout.
 
 Et par pitié du Père il eut sa mort humaine.
 
-Pourquoi vouloir, ma sœur, sauver les morts damnés de l’enfer éternel, et vouloir sauver mieux que Jésus le Sauveur ?
+Pourquoi vouloir, ma sœur, sauver les morts damnés [p. 197] de l’enfer éternel, et vouloir sauver mieux que Jésus le Sauveur ?
 
 Jeannette Elle cesse de filer.
 
@@ -4022,7 +4022,7 @@ Madame Gervaise
 
 Un silence.
 
-Le maître sauveur n’a pas même essayé de sauver les damnés, *après*, car il avait connu que l’enfer éternel est enclos sans espoir.
+[p. 198] Le maître sauveur n’a pas même essayé de sauver les damnés, *après*, car il avait connu que l’enfer éternel est enclos sans espoir.
 
 Il avait connu que ce sont des âmes forcloses, déclarées forcloses.
 
@@ -4042,7 +4042,7 @@ Le maître sauveur n’a pas semé ni voulu que l’on semât, car il savait mul
 
 *Or je vous le dis, que Salomon dans toute sa gloire n’a pas été couvert comme l’un d’eux.*
 
-*Or si le foin des champs, qui est aujourd’hui, et demain est envoyé au four, Dieu le vêt ainsi ; combien plus vous, gens de modique foi ?*
+*Or si le foin des champs, qui est aujourd’hui, et [p. 199] demain est envoyé au four, Dieu le vêt ainsi ; combien plus vous, gens de modique foi ?*
 
 *Ne soyez donc pas soucieux, disant : Que mangerons-nous, ou que boirons-nous, ou de quoi nous couvrirons-nous ?*
 
@@ -4066,7 +4066,7 @@ Jeannette
 
 Madame Gervaise
 
-— Ils avaient donc des épées. *Tira son épée, et frappant le serviteur du prince des prêtres, lui coupa l’oreille.*
+— Ils avaient donc des épées. *Tira son épée, et [p. 200] frappant le serviteur du prince des prêtres, lui coupa l’oreille.*
 
 *Alors lui dit Jésus : Remets ton épée à sa place : tous ceux en effet qui auront pris l’épée, périront par l’épée*.
 
@@ -4090,7 +4090,7 @@ Jeannette
 
 — Je crois,… je crois…
 
-Madame Gervaise
+[p. 201] Madame Gervaise
 
 — Ma fille, mon enfant, qu’oses-tu dire ?
 
@@ -4112,7 +4112,7 @@ Jeannette
 
 Madame Gervaise
 
-— Ma fille, mon enfant, comme tu parles. Tu ne parles pas comme les autres, tu ne parles pas comme tout le monde.
+— Ma fille, mon enfant, comme tu parles. Tu ne [p. 202] parles pas comme les autres, tu ne parles pas comme tout le monde.
 
 Jeannette
 
@@ -4144,7 +4144,7 @@ Jeannette
 
 — Ils étaient heureux.
 
-Madame Gervaise
+[p. 203] Madame Gervaise
 
 — C’était pas facile. La terre toute entière, la terre était toute embarbouillée de paganisme. La terre tout entière était toute asservie au culte des faux dieux. Ils furent les premiers chrétiens du christianisme. Ils eurent à débarbouiller la terre, toute la terre, comme un enfant souillé.
 
@@ -4162,13 +4162,13 @@ Madame Gervaise
 
 Après Dieu, avec Dieu, s’il plaît à Dieu les créateurs de toute chrétienté.
 
-Jeannette
+[p. 204] Jeannette
 
 — Jamais les gens de par ici ne l’auraient abandonné.
 
 Madame Gervaise
 
-— Il fallait que les Écritures fussent accomplies. Ne parlons point légèrement, mon enfant, ma fille, ne parle point à la légère de ces vieux saints, des premiers saints. Ils furent les premiers patrons, nos premiers patrons. Ils furent les instituteurs et les fourriers des autres, de tous ceux qui vinrent après. De nous ingrats. Ceux qui préparèrent le logement. Le logement de la terre périssable. Le logement éternel périssable impérissable de la terre périssable. Ils firent les logis, ils firent le logement, le cantonnement, ils préparèrent les logements pour les autres. Pour tous les autres. Et pour nous par conséquent. Pour nous dedans les autres. Pour nous ingrats. Ils avaient des noms. Ils furent les premiers disciples, ils furent les douze apôtres. Les vieux saints, les saints éternels, les premiers vieux saints, les éternels vieux saints. Ils avaient des noms qui comptent, mon enfant. Ils ne portaient pas des noms d’avant-hier matin. Du treizième et du quatorzième siècle. Ils ont commencé tout. Après Jésus. Avec Jésus. Les vieux saints éternels. Ils portèrent des noms qui retentiront éternellement. Ils portèrent, ils inaugurèrent des noms que des milliers et des milliers et des centaines de milliers de chrétiens revêtirent ensuite, ont revêtus depuis, pour s’en faire des patrons ; et parmi ces milliers et ces milliers, dans ces milliers et ces milliers et ces centaines de milliers de chrétiens des saints eux-mêmes, qui revêtirent le même nom, des saints à leur tour, des milliers et des milliers de saints qui ayant revêtu le même nom, eux aussi pour s’en faire un patron, à leur suite eux-mêmes devinrent eux-mêmes patrons, à leur tour eux-mêmes patrons, resanctifièrent le nom, le revêtirent d’une gloire nouvelle, par dessus l’ancienne gloire, comme une longue file, comme une compagnie spirituelle, comme une famille éternelle, temporelle éternelle, derrière le chef de file, comme une famille particulière, une famille spirituelle particulière, une famille spirituelle temporelle éternelle, derrière le particulier père de famille, chef de famille, derrière le patron initial, derrière le premier patron ; qui ainsi doublèrent, triplèrent le nom, qui en doublèrent, qui en triplèrent la sainteté, qui en doublèrent, qui en triplèrent la gloire, qui en doublèrent, qui en triplèrent le patronage, qui doublèrent, qui triplèrent, qui quadruplèrent, qui quintuplèrent, qui sextuplèrent, qui décuplèrent, qui centuplèrent le patronage. Voilà ce que c’est, mon enfant. Voilà les noms qu’ils portaient. C’est comme ça que ça se gouverne. Ils furent les saints des saints, de ceux qui ensuite devinrent les saints. Ils furent les patrons des patrons, de ceux qui depuis sont devenus les patrons. Ils furent les saints des premiers jours.
+— Il fallait que les Écritures fussent accomplies. Ne parlons point légèrement, mon enfant, ma fille, ne parle point à la légère de ces vieux saints, des premiers saints. Ils furent les premiers patrons, nos premiers patrons. Ils furent les instituteurs et les fourriers des autres, de tous ceux qui vinrent après. De nous ingrats. Ceux qui préparèrent le logement. Le logement de la terre périssable. Le logement éternel périssable impérissable de la terre périssable. Ils firent les logis, ils firent le logement, le cantonnement, ils préparèrent les logements pour les autres. Pour tous les autres. Et pour nous par conséquent. Pour nous dedans les autres. Pour nous ingrats. Ils avaient des noms. Ils furent les premiers disciples, ils furent les douze apôtres. Les vieux saints, les saints éternels, les premiers vieux saints, les éternels vieux saints. Ils avaient des noms qui comptent, mon enfant. Ils ne portaient pas des noms d’avant-hier matin. Du treizième et du quatorzième siècle. Ils ont commencé tout. Après Jésus. Avec Jésus. Les vieux saints éternels. Ils portèrent des noms qui retentiront éternellement. Ils portèrent, ils inaugurèrent des noms que des milliers et des milliers et des centaines de milliers de chrétiens revêtirent ensuite, ont revêtus depuis, pour s’en faire des patrons ; et parmi ces milliers et ces milliers, dans ces milliers et ces milliers et ces centaines de milliers de chrétiens des saints eux-mêmes, qui revêtirent le [p. 205] même nom, des saints à leur tour, des milliers et des milliers de saints qui ayant revêtu le même nom, eux aussi pour s’en faire un patron, à leur suite eux-mêmes devinrent eux-mêmes patrons, à leur tour eux-mêmes patrons, resanctifièrent le nom, le revêtirent d’une gloire nouvelle, par dessus l’ancienne gloire, comme une longue file, comme une compagnie spirituelle, comme une famille éternelle, temporelle éternelle, derrière le chef de file, comme une famille particulière, une famille spirituelle particulière, une famille spirituelle temporelle éternelle, derrière le particulier père de famille, chef de famille, derrière le patron initial, derrière le premier patron ; qui ainsi doublèrent, triplèrent le nom, qui en doublèrent, qui en triplèrent la sainteté, qui en doublèrent, qui en triplèrent la gloire, qui en doublèrent, qui en triplèrent le patronage, qui doublèrent, qui triplèrent, qui quadruplèrent, qui quintuplèrent, qui sextuplèrent, qui décuplèrent, qui centuplèrent le patronage. Voilà ce que c’est, mon enfant. Voilà les noms qu’ils portaient. C’est comme ça que ça se gouverne. Ils furent les saints des saints, de ceux qui ensuite devinrent les saints. Ils furent les patrons des patrons, de ceux qui depuis sont devenus les patrons. Ils furent les saints des premiers jours.
 
 Ils ne portaient pas des noms d’aujourd’hui ni d’hier.
 
@@ -4178,7 +4178,7 @@ Jeannette
 
 Madame Gervaise
 
-— Ils portèrent, ils soutinrent les premiers noms du monde, ils soutinrent, ils avancèrent, ils lancèrent, ils inventèrent les premiers noms de la chrétienté. Mon enfant, mon enfant, ils inventèrent la chrétienté même ; après Jésus, avec Jésus ils soutinrent, ils avancèrent, ils lancèrent, ils inventèrent la chrétienté. À présent que c’est fait, c’est pas malin, il est facile de parler d’eux à la légère, fait pour toujours, fait pour éternellement, fait par eux et indéfaisable. Fait par eux pour nous. Quand nous le faisons, mon enfant, c’est fait. Mais quand ils le faisaient, ce n’était pas fait. Ils ont eu, mon enfant, ils ont eu à débarbouiller le monde, tout le monde, ils ont eu à débarbouiller la terre.
+— Ils portèrent, ils soutinrent les premiers noms du [p. 206] monde, ils soutinrent, ils avancèrent, ils lancèrent, ils inventèrent les premiers noms de la chrétienté. Mon enfant, mon enfant, ils inventèrent la chrétienté même ; après Jésus, avec Jésus ils soutinrent, ils avancèrent, ils lancèrent, ils inventèrent la chrétienté. À présent que c’est fait, c’est pas malin, il est facile de parler d’eux à la légère, fait pour toujours, fait pour éternellement, fait par eux et indéfaisable. Fait par eux pour nous. Quand nous le faisons, mon enfant, c’est fait. Mais quand ils le faisaient, ce n’était pas fait. Ils ont eu, mon enfant, ils ont eu à débarbouiller le monde, tout le monde, ils ont eu à débarbouiller la terre.
 
 La face de la terre.
 
@@ -4190,7 +4190,7 @@ Jeannette
 
 Madame Gervaise
 
-— Ils soutinrent de grands noms. C’étaient de grands noms, mon enfant, ces noms dont tu parles à la légère, c’étaient de sacrés noms. Ils furent les premiers des chrétiens. Ils furent les premiers des saints. Leurs noms furent les premiers des noms. Ils furent les premiers des noms chrétiens. Ils furent le nom chrétien même. Après Jésus, avec Jésus ils imaginèrent, ils soutinrent, ils inventèrent, ils portèrent, ils introduisirent, ils avancèrent, ils lancèrent d’être saint, d’être chrétien même, de porter le nom chrétien. Ils rirent le commencement. Ils commencèrent d’être chrétien. Ils commencèrent d’être saint. Ils furent les initiaux, les saints initiaux, les chrétiens initiaux, les initiateurs de tout.
+— Ils soutinrent de grands noms. C’étaient de grands noms, mon enfant, ces noms dont tu parles à la légère, c’étaient de sacrés noms. Ils furent les premiers des chrétiens. Ils furent les premiers des saints. Leurs noms furent les premiers des noms. Ils furent les premiers des noms chrétiens. Ils furent le nom chrétien même. Après Jésus, avec Jésus ils imaginèrent, ils soutinrent, ils inventèrent, ils portèrent, ils introduisirent, ils avancèrent, ils lancèrent d’être saint, d’être chrétien même, de porter le nom chrétien. Ils rirent le commencement. Ils commencèrent d’être chrétien. Ils [p. 207] commencèrent d’être saint. Ils furent les initiaux, les saints initiaux, les chrétiens initiaux, les initiateurs de tout.
 
 Nous autres nous faisons la suite, nous avons pris la suite. Ce n’est pas la même chose.
 
@@ -4222,7 +4222,7 @@ Jeannette
 
 Madame Gervaise
 
-— Ils furent donc un peu comme Jésus. Ils furent les saints des saints, des autres saints, des saints leurs successeurs, des lignées des autres saints leurs successeurs. Ils furent les patrons des patrons, des autres patrons, des patrons leurs successeurs, des lignées des autres patrons leurs successeurs. Ils furent donc ainsi un peu comme Jésus. Jésus fut le saint de tous les saints, le patron de tous les patrons, le saint, le patron de toute la chrétienté. Ce que Jésus fut pour tout le monde, pour toute la chrétienté, pour eux-mêmes et pour tous les autres saints, pour eux-mêmes et pour tous les autres chrétiens, pour tous ceux du christianisme, pour tous ceux de la chrétienté, pour tous ceux de la communion, eux-mêmes ils le furent à leur tour, par l’organisation du patronage, par une délégation, par une répartition, par un partage, par une communication, par une distribution, par un report, par une véritable imitation de Jésus, eux-mêmes ils le furent pour leurs familles particulières, pour leurs lignées particulières, pour leurs lignées spirituelles, dans la grande famille chrétienne, dans la grande famille commune, dans la grande famille de la communion. Une sorte de redistribution éternelle avait été opérée d’avance pour leur gloire. Et dans la famille particulière de chacun, dans la famille spirituelle, dans chaque famille particulière il y a eu de grands saints.
+— Ils furent donc un peu comme Jésus. Ils furent les [p. 208] saints des saints, des autres saints, des saints leurs successeurs, des lignées des autres saints leurs successeurs. Ils furent les patrons des patrons, des autres patrons, des patrons leurs successeurs, des lignées des autres patrons leurs successeurs. Ils furent donc ainsi un peu comme Jésus. Jésus fut le saint de tous les saints, le patron de tous les patrons, le saint, le patron de toute la chrétienté. Ce que Jésus fut pour tout le monde, pour toute la chrétienté, pour eux-mêmes et pour tous les autres saints, pour eux-mêmes et pour tous les autres chrétiens, pour tous ceux du christianisme, pour tous ceux de la chrétienté, pour tous ceux de la communion, eux-mêmes ils le furent à leur tour, par l’organisation du patronage, par une délégation, par une répartition, par un partage, par une communication, par une distribution, par un report, par une véritable imitation de Jésus, eux-mêmes ils le furent pour leurs familles particulières, pour leurs lignées particulières, pour leurs lignées spirituelles, dans la grande famille chrétienne, dans la grande famille commune, dans la grande famille de la communion. Une sorte de redistribution éternelle avait été opérée d’avance pour leur gloire. Et dans la famille particulière de chacun, dans la famille spirituelle, dans chaque famille particulière il y a eu de grands saints.
 
 Par un répartement, par une répercussion de la sainteté ; par une redistribution, par un reversement du patronage.
 
@@ -4230,7 +4230,7 @@ Jeannette
 
 — Ils furent heureux.
 
-Madame Gervaise
+[p. 209] Madame Gervaise
 
 — C’étaient *Jacques* et Jean, fils de Zébédée. Ces noms dont tu parles à la légère, mon enfant, ils se nommaient deux frères, *Simon, qui est appelé Pierre, et André son frère, envoyant leur filet dans la mer (ils étaient en effet pêcheurs).*
 
@@ -4250,7 +4250,7 @@ Madame Gervaise
 
 — Ils inaugurèrent la cité de Dieu, le royaume de Dieu sur la terre. Que votre règne arrive. Le règne de Dieu sur terre. Pour les saints leurs successeurs. Pour les chrétiens, pour tous les chrétiens leurs successeurs. Pour nous. Le salaire qu’il avait gagné si durement. Les âmes des pécheurs qu’il avait rachetés. Ils se nommaient, n’y en avait-il pas un qui se nommait Zacharie ; ils se nommaient *le premier, Simon, qui se nomme Pierre*, Simon, dit Pierre, *et André son frère ;*
 
-*Jacques, fils de Zébédée, et Jean son frère ; Philippe, et Barthélemy ; Thomas, et Matthieu le publicain* ; il y en avait de plusieurs métiers ; *Jacques, fils d’Alphée, et Thaddée ;*
+*Jacques, fils de Zébédée, et Jean son frère ; Philippe, et Barthélemy ; Thomas, et Matthieu le publicain* ; il [p. 210] y en avait de plusieurs métiers ; *Jacques, fils d’Alphée, et Thaddée ;*
 
 *Simon le Chananéen* …
 
@@ -4268,7 +4268,7 @@ Jeannette
 
 Madame Gervaise
 
-— Malheureuse, malheureuse enfant, quelle idée court derrière ta tête ? *Et ne nos inducas in tentationem*. Gardons-nous, mon enfant, gardons-nous du péché d’orgueil, gardons-nous de la tentation d’orgueil. Il reçut son nom des mains mêmes de Jésus-Christ. Ce fut un beau baptême de nom, mon enfant. Jésus-Christ fut son parrain et sa marraine. Cet homme, dont vous parlez si légèrement, ce chrétien, ce saint, *primus*, le premier de tous, il n’eut pas seulement ce que nous avons tous eu : le baptême de l’eau. Il n’eut pas seulement ce que nous n’avons pas : le baptême du sang. Il eut aussi, par un surcroît, le baptême du nom. Ce fut Jésus-Christ qui lui donna son nom. Quel nom. Son nom éternel pour l’éternité de l’Église. Il reçut son nom, son nouveau nom, son vrai nom, son seul nom, des propres mains, des mains mêmes de Jésus.
+— Malheureuse, malheureuse enfant, quelle idée court derrière ta tête ? *Et ne nos inducas in tentationem*. Gardons-nous, mon enfant, gardons-nous du péché d’orgueil, gardons-nous de la tentation d’orgueil. Il reçut son nom des mains mêmes de Jésus-Christ. Ce fut un beau baptême de nom, mon enfant. Jésus-Christ fut son parrain et sa marraine. Cet homme, dont vous parlez si légèrement, ce chrétien, ce saint, *primus*, le premier de tous, il n’eut pas seulement ce que nous avons tous eu : le baptême de l’eau. Il n’eut pas seulement ce que nous n’avons pas : le baptême du sang. Il eut aussi, par un surcroît, le baptême du nom. Ce fut Jésus-Christ qui lui donna son nom. Quel nom. Son nom éternel pour [p. 211] l’éternité de l’Église. Il reçut son nom, son nouveau nom, son vrai nom, son seul nom, des propres mains, des mains mêmes de Jésus.
 
 Le premier Pontife. Le premier Romain.
 
@@ -4294,7 +4294,7 @@ Jeannette
 
 Madame Gervaise entrant comme dans une sainte colère :
 
-— Le reniement de Pierre, le reniement de Pierre. Vous n’avez que ça à dire, le reniement de Pierre. Balbutiant, bafouillant presque. De colère. On allègue ça, ce reniement, on dit ça pour masquer, pour cacher, pour excuser nos propres reniements. Pour faire oublier, pour oublier nous-mêmes, pour nous faire oublier à nous-mêmes nos propres reniements. Pour parler d’autre chose. Pour détourner la conversation. Pierre l’a renié trois fois. Et puis après. Nous nous l’avons renié des centaines et des milliers de fois pour le péché, pour les égarements du péché, dans les reniements du péché.
+— Le reniement de Pierre, le reniement de Pierre. Vous n’avez que ça à dire, le reniement de Pierre. Balbutiant, bafouillant presque. De colère. On allègue ça, ce reniement, on dit ça pour masquer, pour cacher, pour excuser nos propres reniements. Pour faire oublier, pour oublier [p. 212] nous-mêmes, pour nous faire oublier à nous-mêmes nos propres reniements. Pour parler d’autre chose. Pour détourner la conversation. Pierre l’a renié trois fois. Et puis après. Nous nous l’avons renié des centaines et des milliers de fois pour le péché, pour les égarements du péché, dans les reniements du péché.
 
 *Tu es Petrus*, lui seul reçut son nom ainsi, directement, des propres mains de Dieu depuis Jésus. Et Jésus le tutoyait.
 
@@ -4312,7 +4312,7 @@ Madame Gervaise
 
 Jeannette
 
-— Ils auraient laissé à d’autres le soin de les accomplir. Jamais le roi de France ne l’aurait abandonné. Jamais Charlemagne et Roland, jamais les gens de par ici n’auraient laissé faire ça. Jamais les ouvriers des villes, jamais les ouvriers des bourgs n’auraient laissé faire ça. Le maréchal aurait pris son marteau. Les femmes, les pauvres femmes, les glaneuses auraient pris des serpettes. Jamais Charlemagne et Roland, les hommes de la croisade, monseigneur Godefroy de Bouillon, jamais saint Louis et même le sire de Joinville ne l’auraient abandonné. Jamais nos Français ne l’auraient renoncé. Saint Louis, roi de France, saint Louis des Français. Jamais saint Denis et saint Martin, sainte Geneviève et saint Aignan, jamais saint Loup, jamais saint Ouen ne l’auraient abandonné. Jamais nos saints ne l’auraient renoncé. C’était des saints qui n’avaient pas peur.
+— Ils auraient laissé à d’autres le soin de les accomplir. Jamais le roi de France ne l’aurait abandonné. Jamais Charlemagne et Roland, jamais les gens de par ici n’auraient laissé faire ça. Jamais les ouvriers des villes, [p. 213] jamais les ouvriers des bourgs n’auraient laissé faire ça. Le maréchal aurait pris son marteau. Les femmes, les pauvres femmes, les glaneuses auraient pris des serpettes. Jamais Charlemagne et Roland, les hommes de la croisade, monseigneur Godefroy de Bouillon, jamais saint Louis et même le sire de Joinville ne l’auraient abandonné. Jamais nos Français ne l’auraient renoncé. Saint Louis, roi de France, saint Louis des Français. Jamais saint Denis et saint Martin, sainte Geneviève et saint Aignan, jamais saint Loup, jamais saint Ouen ne l’auraient abandonné. Jamais nos saints ne l’auraient renoncé. C’était des saints qui n’avaient pas peur.
 
 Madame Gervaise
 
@@ -4326,7 +4326,7 @@ Jeannette
 
 — Je dis ce que je crois. Je connais la race des gens de ce pays-ci.
 
-Madame Gervaise
+[p. 214] Madame Gervaise
 
 — Tu introduis la division dans l’Église une, que Notre Seigneur a fondée une, qu’il a voulue une, qu’il maintiendra éternellement une. Tu introduis la division, tu introduis un débat dans la communion une.
 
@@ -4344,7 +4344,7 @@ Qui est la sainteté même de Jésus.
 
 Jeannette
 
-— Sainte Geneviève, saint Aignan, saint Loup n’ont pas eu peur d’aller au devant des armées païennes. Ils n’ont pas eu peur des armées païennes. Et saint Martin était un soldat. Ce n’était pas une petite troupe de soldats romains et de bourreaux romains. Ce n’étaient plus quelques décurions. Et leur petite décurie, leurs misérables petites décuries. Qu’il fallait mettre en fuite. Il ne s’agissait plus de quelques centeniers. De quelque centurion et du tiers ou du quart de leur centurie. Ils se sont précipités d’un cœur ferme au devant d’armées innombrables, des armées païennes. Ils ne baissaient pas les yeux, ceux-là. Ils ne tremblaient pas de tous leurs membres. Ils ne reniaient pas. Ils ne renonçaient pas. Et saint Bernard, qui prêcha la deuxième croisade. C’était aussi un deuxième saint. Ils portèrent le corps de Jésus au devant d’armées innombrables. Et sainte Geneviève était une pauvre femme, une petite fille de Paris. Et c’étaient des armées innombrables, des armées païennes, pleines de meurtre et de sang. Et il n’y avait pas une épée, il n’y avait plus une épée, il ne s’agissait plus d’une épée, comme l’épée du soldat serviteur du prince des prêtres. Comme l’épée ou le bâton de ce Malchus. D’une épée, d’un sabre de sergent de ville. D’un sabre de garde champêtre. C’étaient des milliers et des milliers et des centaines de milliers de sabres. Et qui avaient servi. Et qui serviraient encore. Beaucoup. Longtemps.
+— Sainte Geneviève, saint Aignan, saint Loup n’ont pas eu peur d’aller au devant des armées païennes. Ils n’ont pas eu peur des armées païennes. Et saint Martin était un soldat. Ce n’était pas une petite troupe de soldats romains et de bourreaux romains. Ce n’étaient plus quelques décurions. Et leur petite décurie, leurs misérables petites décuries. Qu’il fallait mettre en fuite. Il ne s’agissait plus de quelques centeniers. De quelque centurion et du tiers ou du quart de leur centurie. Ils se sont précipités d’un cœur ferme au devant d’armées innombrables, des armées païennes. Ils ne baissaient pas les yeux, ceux-là. Ils ne tremblaient pas de tous leurs membres. Ils ne reniaient pas. Ils ne renonçaient [p. 215] pas. Et saint Bernard, qui prêcha la deuxième croisade. C’était aussi un deuxième saint. Ils portèrent le corps de Jésus au devant d’armées innombrables. Et sainte Geneviève était une pauvre femme, une petite fille de Paris. Et c’étaient des armées innombrables, des armées païennes, pleines de meurtre et de sang. Et il n’y avait pas une épée, il n’y avait plus une épée, il ne s’agissait plus d’une épée, comme l’épée du soldat serviteur du prince des prêtres. Comme l’épée ou le bâton de ce Malchus. D’une épée, d’un sabre de sergent de ville. D’un sabre de garde champêtre. C’étaient des milliers et des milliers et des centaines de milliers de sabres. Et qui avaient servi. Et qui serviraient encore. Beaucoup. Longtemps.
 
 Qui savaient servir.
 
@@ -4360,7 +4360,7 @@ Madame Gervaise
 
 Jeannette
 
-— C’étaient des barbares, des armées barbares, des armées innombrables, des armées païennes. Cent fois plus barbares, cent fois pires, infiniment plus barbares, infiniment pires que les Anglais même. Et que les Bourguignons.
+— C’étaient des barbares, des armées barbares, des armées innombrables, des armées païennes. Cent fois [p. 216] plus barbares, cent fois pires, infiniment plus barbares, infiniment pires que les Anglais même. Et que les Bourguignons.
 
 Ils y allèrent pourtant. Dans les plis de leur manteau ils portaient la gloire de Dieu et le corps de Jésus. Et les fronts barbares se courbèrent devant eux. Vainqueurs dans la défaite, ils vainquirent, ils triomphèrent des victorieux mêmes.
 
@@ -4372,7 +4372,7 @@ Jeannette
 
 — Saint François ne l’aurait jamais renoncé.
 
-Madame Gervaise
+[p. 217] Madame Gervaise
 
 — Tu introduis le débat là où il ne doit jamais y avoir de débat. Tu introduis la division là où éternellement jamais il n’y aura de division.
 
@@ -4394,7 +4394,7 @@ Madame Gervaise Cette colère lui remonte.
 
 — Mais enfin, mais enfin, ces saints que tu allègues contre les premiers saints, ces chrétiens que tu sors contre les premiers chrétiens, de Charlemagne à saint François et à notre sainte Claire, ces saints, ces chrétiens que tu retournes contre eux-mêmes, en les retournant contre les autres, ils n’en jugeaient pas comme toi. Ils ne se retournaient point contre leurs frères. Ils ne se retournaient point contre leurs aînés. Ils ne se retournaient point contre leurs premiers. Ils ne se retournaient point contre la source éternelle.
 
-Contre leurs modèles, contre leurs exemples, contre les objets de leur imitation.
+[p. 218] Contre leurs modèles, contre leurs exemples, contre les objets de leur imitation.
 
 Jeannette
 
@@ -4422,7 +4422,7 @@ Jeannette
 
 — Renoncer, non, renoncer. Comment a-t-on pu renoncer le Fils de Dieu.
 
-Madame Gervaise
+[p. 219] Madame Gervaise
 
 — Juifs, Grecs, Latins, Français, il n’y a pas plusieurs sortes, il n’y a pas quatre races de saints. Saints juifs, saints grecs, saints latins et romains, saints français ; saints anglais et saints bourguignons il n’y en a qu’une race qui en est la race éternelle. Il n’y en a qu’une race qui est la race qui ne finira point ; la race spirituelle ; la race éternelle ; qui ne finira jamais, éternellement jamais. Car elle procède, car elle vient de la source qui ne tarira éternellement jamais.
 
@@ -4432,7 +4432,7 @@ Jeannette
 
 — Je dis seulement ceci : jamais nous, nous ne l’aurions lâché.
 
-Madame Gervaise
+[p. 220] Madame Gervaise
 
 — Nous le lâchons tous les jours, malheureuse enfant, nous le lâchons tous les jours. Tu invoques saint François, ma pauvre enfant. Par madame Colette, par sainte Claire, par la filiation spirituelle de sainte Claire, fille spirituelle, sœur spirituelle, filleule spirituelle, compagne spirituelle, je me suis rangée sous la règle de saint François ; du même saint, de ce saint que tu invoques ; je me suis liée, pour éternellement je me suis liée, éternellement pour éternellement je me suis liée à la règle de saint François ; je me suis réfugiée sous la règle de saint François ; éternellement pour éternellement je me suis abritée sous la règle de saint François. Du même saint que tu m’opposes. Je vivrai et je mourrai, s’il plaît à Dieu, si Dieu veut je vivrai et je mourrai sous la règle, dans la règle de saint François. C’est pour cela que tu m’invoques saint François. Tu n’es pas bête. Tu n’es pas sotte. Tu m’opposes mon maître. Tu m’opposes mon patron. Tu m’opposes mon saint. Tu m’opposes mon maître.
 
@@ -4446,7 +4446,7 @@ Jeannette vivement :
 
 — à moi qui n’est de rien. Tout beau, madame. On est toujours de quelque part, on est toujours de quelque chose et de quelqu’un dans la chrétienté.
 
-Il n’y a pas de va nu pieds et de propres à rien dans la chrétienté. Il n’y a pas de vagabonds, d’errants.
+[p. 221] Il n’y a pas de va nu pieds et de propres à rien dans la chrétienté. Il n’y a pas de vagabonds, d’errants.
 
 Vous qui êtes de saint François ; à moi qui suis de saint Remy, et de saint Jean et de sainte Jeanne. De saint Remy pour ma paroisse ; et de saint Jean et de sainte Jeanne pour mon baptême, pour le baptême de mon nom, pour le parrainage de mon baptême. De saint Remy comme paroissienne. Et de saint Jean et de sainte Jeanne comme chrétienne, comme baptisée, comme baptisée chrétienne. Saint Remy le patron, le grand patron de ma paroisse. Et saint Jean et sainte Jeanne mes patrons, mes grands patrons.
 
@@ -4468,17 +4468,17 @@ Moi qui suis de saint François ; à toi qui es de saint Remy, et de saint Jean
 
 Moi qui suis de Jésus ; à toi qui es de Jésus, je dis :
 
-Je dis : Si mon maître était là, mon patron et mon père ; et je dis si tes patrons étaient là, tes pères et tes parrains, tes parrains spirituels ; si François était là, mon père, mon maître François ; et si saint Remy, et saint Jean et sainte Jeanne étaient là, je dis tu filerais doux, ma fille. Tu ne serais pas si fière, mon enfant ; tu ne serais pas si haute. Car c’étaient de grands saints. Tout pliait devant eux. Tu profites de ce que moi je ne suis qu’une pauvre femme, une pauvre pécheresse hélas comme tout le monde. Une pécheresse. Une pauvre. Une pauvresse de grâce. Et toi aussi tu aurais plié devant eux. Ensemble avec moi, ensemble avec tout le monde nous aurions plié devant eux. Ensemble pêle-mêle, ensemble communément, ensemble en communion. Ils étaient si près de la grâce, ils étaient si pleins de la source, ils étaient si près de la source, ils étaient si pleins de la grâce que la grâce coulait d’eux, coulait visiblement d’eux, débordait d’eux comme une source vive. Et non seulement, mon enfant, tout le monde obéissait, tout le monde suivait ; tout le monde pliait ; non pas seulement cela ; mais tout le monde était heureux ; tout le monde se réjouissait en eux, tout le monde se réjouissait d’eux, tout le monde se nourrissait d’eux ; tout le monde était heureux d’obéir, heureux de suivre, heureux de se soumettre, heureux de plier le front. Tu aurais plié, mon enfant, tu aurais courbé le front. Tout le monde obéissait, suivait avec joie. Ce n’étaient pas comme aujourd’hui astreintes et ingratitudes, rigueurs et duretés, ce n’étaient pas que contraintes et forcements. C’était une joie intarissable, une bénédiction perpétuelle, une joie, une douceur de suivre, un contentement d’y aller. Il aurait fallu faire effort, au contraire, pour n’y point aller, un effort ingrat, un effort impossible, un effort aussi que nul ne faisait, que l’on n’avait point le courage de faire. Une joie de plénitude et de bénédiction. On était comme une terre éclairée, chauffée du soleil, arrosée des bonnes pluies tièdes de printemps, des bonnes pluies tièdes d’automne. On se rendait. On se fondait. Et on se sentait dans la liberté, on sentait que l’on était dans la liberté. On était dans la joie, tu comprends. On pleurait de joie. Tu en aurais pris pour ton grade. On pleurait de joie. On se rendait. On pleurait de grâce. Tout le monde. On buvait ce lait. On se ravitaillait, on se rassasiait, on se baignait dans cette grâce. Il y en avait de trop. On en perdait. On en a trop perdu. On ne savait plus quoi en faire. Ça coulait de toutes parts. Ce n’était pas comme aujourd’hui. Aujourd’hui on en manque. Aujourd’hui nous canalisons. Aujourd’hui nous sommes comme des cultivateurs, comme des paysans, comme des laboureurs, comme des jardiniers qui manquent d’eau ; et alors nous faisons des barrages pour ne rien perdre de ce maigre filet ; pour ne rien laisser perdre. Nous faisons des barrages, et des canaux, et des canalisations ; nous administrons, nous régularisons, nous utilisons ce mince filet d’eau ; d’une eau éternelle ; de l’eau, d’une eau d’une source éternelle. Nous l’utilisons au plus, tant que nous pouvons. Et nos terres demeurent maigrement arrosées. Nos terres demeurent maigres. Un maigre filet d’eau. De maigres terres. De maigres moissons. Dans nos bras maigres nous ne rapporterons que des moissons maigres. Heureux encore si nous en rapportons. Un fleuve coulait. Un fleuve intarissable coulait. Il y a de la différence entre un grand fleuve et des amusements d’enfant. Entre un grand fleuve et des canaux, artificiels, des amusements d’eau. Mais moi je ne suis qu’une pauvre femme. Alors tu en profites. Tu en abuses. Tu es plus forte que moi. Mais Dieu est plus fort que toi et que moi. Tu résistes. Tu raisonnes. Tu te rebelles. Mais Dieu, s’il plaît à Dieu, est plus fort que tout le monde. Dieu, si Dieu veut, fera peut-être ce que je ne peux pas faire, moi indigne. Les mérites et les prières de Jésus, les promesses de Jésus, les mérites et les prières de tous les saints travaillent pour nous. Et qui sait, toute infime, toute indigne, toute infirme Dieu accordera peut-être quelque chose à mes prières. Il accordera peut-être, il accordera sans doute beaucoup aux tiennes, car il faut prier pour soi, il faut commencer par prier pour soi, Dieu aime que l’on prie et que l’on commence par prier pour soi. Autrement il y aurait de l’orgueil. Il y a de l’orgueil, c’est qu’il y a déjà une pointe d’orgueil. Dieu t’arrachera, Dieu te libérera de cette servitude. Dieu te sauvera, Dieu te calmera de cette inquiétude. De cette dangereuse, de cette périlleuse inquiétude. Au péril de ton âme. De cette inquiétude mortelle. Dieu t’éclairera de cette obscurité, de cette ombre où tu cherches.
+Je dis : Si mon maître était là, mon patron et mon père ; et je dis si tes patrons étaient là, tes pères et tes parrains, tes parrains spirituels ; si François était là, mon père, mon maître François ; et si saint Remy, et saint Jean et sainte Jeanne étaient là, je dis tu filerais doux, ma fille. Tu ne serais pas si fière, mon enfant ; tu [p. 222] ne serais pas si haute. Car c’étaient de grands saints. Tout pliait devant eux. Tu profites de ce que moi je ne suis qu’une pauvre femme, une pauvre pécheresse hélas comme tout le monde. Une pécheresse. Une pauvre. Une pauvresse de grâce. Et toi aussi tu aurais plié devant eux. Ensemble avec moi, ensemble avec tout le monde nous aurions plié devant eux. Ensemble pêle-mêle, ensemble communément, ensemble en communion. Ils étaient si près de la grâce, ils étaient si pleins de la source, ils étaient si près de la source, ils étaient si pleins de la grâce que la grâce coulait d’eux, coulait visiblement d’eux, débordait d’eux comme une source vive. Et non seulement, mon enfant, tout le monde obéissait, tout le monde suivait ; tout le monde pliait ; non pas seulement cela ; mais tout le monde était heureux ; tout le monde se réjouissait en eux, tout le monde se réjouissait d’eux, tout le monde se nourrissait d’eux ; tout le monde était heureux d’obéir, heureux de suivre, heureux de se soumettre, heureux de plier le front. Tu aurais plié, mon enfant, tu aurais courbé le front. Tout le monde obéissait, suivait avec joie. Ce n’étaient pas comme aujourd’hui astreintes et ingratitudes, rigueurs et duretés, ce n’étaient pas que contraintes et forcements. C’était une joie intarissable, une bénédiction perpétuelle, une joie, une douceur de suivre, un contentement d’y aller. Il aurait fallu faire effort, au contraire, pour n’y point aller, un effort ingrat, un effort impossible, un effort aussi que nul ne faisait, que l’on n’avait point le courage de faire. Une joie de plénitude et de bénédiction. On était comme une terre éclairée, chauffée du soleil, arrosée des [p. 223] bonnes pluies tièdes de printemps, des bonnes pluies tièdes d’automne. On se rendait. On se fondait. Et on se sentait dans la liberté, on sentait que l’on était dans la liberté. On était dans la joie, tu comprends. On pleurait de joie. Tu en aurais pris pour ton grade. On pleurait de joie. On se rendait. On pleurait de grâce. Tout le monde. On buvait ce lait. On se ravitaillait, on se rassasiait, on se baignait dans cette grâce. Il y en avait de trop. On en perdait. On en a trop perdu. On ne savait plus quoi en faire. Ça coulait de toutes parts. Ce n’était pas comme aujourd’hui. Aujourd’hui on en manque. Aujourd’hui nous canalisons. Aujourd’hui nous sommes comme des cultivateurs, comme des paysans, comme des laboureurs, comme des jardiniers qui manquent d’eau ; et alors nous faisons des barrages pour ne rien perdre de ce maigre filet ; pour ne rien laisser perdre. Nous faisons des barrages, et des canaux, et des canalisations ; nous administrons, nous régularisons, nous utilisons ce mince filet d’eau ; d’une eau éternelle ; de l’eau, d’une eau d’une source éternelle. Nous l’utilisons au plus, tant que nous pouvons. Et nos terres demeurent maigrement arrosées. Nos terres demeurent maigres. Un maigre filet d’eau. De maigres terres. De maigres moissons. Dans nos bras maigres nous ne rapporterons que des moissons maigres. Heureux encore si nous en rapportons. Un fleuve coulait. Un fleuve intarissable coulait. Il y a de la différence entre un grand fleuve et des amusements d’enfant. Entre un grand fleuve et des canaux, artificiels, des amusements d’eau. Mais moi je ne suis qu’une pauvre femme. Alors tu en profites. Tu [p. 224] en abuses. Tu es plus forte que moi. Mais Dieu est plus fort que toi et que moi. Tu résistes. Tu raisonnes. Tu te rebelles. Mais Dieu, s’il plaît à Dieu, est plus fort que tout le monde. Dieu, si Dieu veut, fera peut-être ce que je ne peux pas faire, moi indigne. Les mérites et les prières de Jésus, les promesses de Jésus, les mérites et les prières de tous les saints travaillent pour nous. Et qui sait, toute infime, toute indigne, toute infirme Dieu accordera peut-être quelque chose à mes prières. Il accordera peut-être, il accordera sans doute beaucoup aux tiennes, car il faut prier pour soi, il faut commencer par prier pour soi, Dieu aime que l’on prie et que l’on commence par prier pour soi. Autrement il y aurait de l’orgueil. Il y a de l’orgueil, c’est qu’il y a déjà une pointe d’orgueil. Dieu t’arrachera, Dieu te libérera de cette servitude. Dieu te sauvera, Dieu te calmera de cette inquiétude. De cette dangereuse, de cette périlleuse inquiétude. Au péril de ton âme. De cette inquiétude mortelle. Dieu t’éclairera de cette obscurité, de cette ombre où tu cherches.
 
 Il faut prier pour soi dans les autres, parmi les autres, dans la communion de tout le monde.
 
-Tout ce que je veux te dire ; tout ce que je peux te dire, moi pauvre femme, c’est que si le grand saint François était là, *notre frère François*, je ne dis pas seulement qu’il ne parlerait pas comme toi, mon enfant ma fille ; je dis qu’il n’aurait entendu de telles paroles qu’avec horreur ; je dis qu’elles lui auraient crevé le cœur. Ou plutôt non, mon enfant, ma pauvre enfant. Riant presque. Elles ne lui auraient rien fait du tout. Car il n’aurait rien entendu du tout, riant, et ce n’est pas parce qu’il est sourd, il ne les aurait pas entendues du tout. Et elles auraient été épargnées à tout le monde, elles auraient été épargnées à la face du ciel. Car lui présent, mon enfant, notre frère François étant là, s’il était là ma pauvre enfant, ma chère enfant, c’est toi qui ne les aurais pas dites, lui présent tu aurais courbé le front, belle enfant, ton cœur se serait fondu. Et tu aurais suivi, tu aurais suivi. Ton cœur se serait fondu dans une véritable piété. Mon Dieu, vos saints devraient vivre toujours. Ils partent trop tôt ; toujours trop tôt. Vous les rappelez toujours trop tôt. Vous en avez bien assez pour vous. Vous en avez bien assez chez vous. Et nous nous en manquons. Nous autres nous en manquons. Ils nous font faute. Ils nous font tant faute. Nous en manquons toujours. Eux autres ils réussissaient. Et nous nous sommes de pauvres femmes qui ne réussissons point.
+Tout ce que je veux te dire ; tout ce que je peux te dire, moi pauvre femme, c’est que si le grand saint François était là, *notre frère François*, je ne dis pas seulement qu’il ne parlerait pas comme toi, mon enfant ma fille ; je dis qu’il n’aurait entendu de telles paroles qu’avec horreur ; je dis qu’elles lui auraient crevé le cœur. Ou plutôt non, mon enfant, ma pauvre enfant. Riant presque. Elles ne lui auraient rien fait du tout. Car il n’aurait rien entendu du tout, riant, et ce n’est pas [p. 225] parce qu’il est sourd, il ne les aurait pas entendues du tout. Et elles auraient été épargnées à tout le monde, elles auraient été épargnées à la face du ciel. Car lui présent, mon enfant, notre frère François étant là, s’il était là ma pauvre enfant, ma chère enfant, c’est toi qui ne les aurais pas dites, lui présent tu aurais courbé le front, belle enfant, ton cœur se serait fondu. Et tu aurais suivi, tu aurais suivi. Ton cœur se serait fondu dans une véritable piété. Mon Dieu, vos saints devraient vivre toujours. Ils partent trop tôt ; toujours trop tôt. Vous les rappelez toujours trop tôt. Vous en avez bien assez pour vous. Vous en avez bien assez chez vous. Et nous nous en manquons. Nous autres nous en manquons. Ils nous font faute. Ils nous font tant faute. Nous en manquons toujours. Eux autres ils réussissaient. Et nous nous sommes de pauvres femmes qui ne réussissons point.
 
 Je vais plus loin, ma fille, *et si l’on peut au ciel sentir quelques douleurs*, des paroles comme celles que tu viens, que tu venais de prononcer, sont tout ce qui peut faire le plus de peine, s’ils les entendent, si jamais ils les entendaient, tout ce qui peut faire le plus de peine aux saints qui sont dans le ciel.
 
 Jeannette
 
-— J’ai dit seulement, pardonnez-moi, je dis seulement : jamais nous autres nous ne l’aurions abandonné, jamais nous autres nous ne l’aurions renoncé. C’est la vérité. Je dis seulement : jamais les gens de par ici, jamais nous autres, jamais des Lorrains, jamais les gens de la vallée de la Meuse, jamais des paroissiens de nos paroisses, jamais ceux de Vaucouleurs, jamais ceux de Domremy, — jamais ceux de Maxey nous ne l’aurions abandonné. Nous sommes de grands criminels, nous sommes de grands pécheurs. Mais jamais nous n’aurions fait cela.
+— J’ai dit seulement, pardonnez-moi, je dis seulement : jamais nous autres nous ne l’aurions abandonné, jamais nous autres nous ne l’aurions renoncé. C’est la vérité. Je dis seulement : jamais les gens de par ici, jamais nous autres, jamais des Lorrains, jamais les gens de la [p. 226] vallée de la Meuse, jamais des paroissiens de nos paroisses, jamais ceux de Vaucouleurs, jamais ceux de Domremy, — jamais ceux de Maxey nous ne l’aurions abandonné. Nous sommes de grands criminels, nous sommes de grands pécheurs. Mais jamais nous n’aurions fait cela.
 
 Jamais nous n’aurions laissé faire cela.
 
@@ -4498,11 +4498,11 @@ Qui nous conduisaient, qui nous mettaient au service de Dieu.
 
 Nous avons deux sortes de sentiments, mon enfant. Deux races de sentiments croissent en nous, poussent en nous, mon enfant, se partagent notre âme, deux races de passions ; deux versants de plans inclinés nous entraînent ; deux jeux de mécanisme nous font pencher, nous inclinent ; deux mécanismes, deux versants de pentes nous entraînent ; deux mécanismes d’inclination, deux inclinaisons nous font glisser, nous font tomber d’un côté ou de l’autre.
 
-Il y a les sentiments qui nous inclinent, qui nous conduisent vers Dieu, qui nous mènent, qui nous ramènent à Dieu ; il y a les passions qui nous jettent à Dieu ; il y a les mécanismes, les jeux de mécanisme qui nous poussent à Dieu ; il y a le versant, le plan incliné, l’inclination, l’inclinaison qui nous fait glisser, qui nous fait tomber du côté de Dieu.
+[p. 227] Il y a les sentiments qui nous inclinent, qui nous conduisent vers Dieu, qui nous mènent, qui nous ramènent à Dieu ; il y a les passions qui nous jettent à Dieu ; il y a les mécanismes, les jeux de mécanisme qui nous poussent à Dieu ; il y a le versant, le plan incliné, l’inclination, l’inclinaison qui nous fait glisser, qui nous fait tomber du côté de Dieu.
 
 Et malheureusement, hélas hélas il y a l’autre côté. Il y a les sentiments qui nous déclinent, qui nous déduisent, qui nous séduisent, qui nous détournent de Dieu ; qui nous démènent, qui nous déconduisent, qui nous déramènent, qui nous séduisent de Dieu ; il y a les passions qui nous arrachent de Dieu ; il y a les mécanismes, les jeux de mécanisme qui nous tirent de Dieu ; il y a le versant, le plan incliné qui nous fait déraper de Dieu ; l’inclination, l’inclinaison qui nous fait glisser, qui nous fait tomber de l’autre côté, hélas, que le côté de Dieu.
 
-Mais enfin, tant que le démon travaille de son côté, ma pauvre enfant ma pauvre enfant on peut presque dire qu’il n’y a rien à dire ; hélas hélas, malheureusement hélas, c’est triste à dire, c’est affreux à dire : mais enfin, quand il travaille de son côté, on pourrait presque dire, tu me comprends bien, ma petite enfant, en un sens on pourrait presque dire que c’est son droit ; que c’est légitime, comme légitime ; quand il travaille dans son domaine, dans son royaume, hélas dans son royaume de perdition ; quand il travaille dans les sentiments qui travaillent pour lui ; quand il travaille dans les sentiments qui le servent, qui lui servent, naturellement ; qui sont faits, hélas, qui sont comme faits pour lui ; quand il travaille, quand il joue dans les passions qui lui reviennent ; quand il joue son jeu, le misérable ; quand il descend les pentes qui lui sont, hélas, comme réservées.
+Mais enfin, tant que le démon travaille de son côté, ma pauvre enfant ma pauvre enfant on peut presque dire qu’il n’y a rien à dire ; hélas hélas, malheureusement hélas, c’est triste à dire, c’est affreux à dire : mais enfin, quand il travaille de son côté, on pourrait presque dire, tu me comprends bien, ma petite enfant, en un sens on pourrait presque dire que c’est son droit ; que c’est légitime, comme légitime ; quand il travaille dans son domaine, dans son royaume, hélas dans son royaume de perdition ; quand il travaille dans les sentiments qui travaillent pour lui ; quand il travaille dans les sentiments qui le servent, qui lui servent, naturellement ; qui sont faits, hélas, qui sont comme faits pour [p. 228] lui ; quand il travaille, quand il joue dans les passions qui lui reviennent ; quand il joue son jeu, le misérable ; quand il descend les pentes qui lui sont, hélas, comme réservées.
 
 Comme abandonnées.
 
@@ -4512,7 +4512,7 @@ Il atteindrait de la main les saints mêmes de Dieu.
 
 Le misérable, le doublement misérable, le misérable de l’une et de l’autre main.
 
-Un péché qui n’est plus seulement comme tous les autres. Comme les autres péchés. Comme tout le monde des péchés. Comme les péchés ses frères, ses misérables frères. Un péché nouveau. Un péché bien inventé. Un péché en dehors des autres. De tous les autres. Un péché qui fait jouer ensemble les vertus et les vices, également les vertus et les vices. Et même plus, et peut-être mieux, certainement mieux les vertus que les vices. Qui règne d’abord sur les autres péchés ses frères, ses petits frères, ses honteux frères, ses frères de perdition. Qui règne pour ainsi dire également sur les vertus. Et même plus sur les vertus, plutôt sur les vertus, pour ainsi dire mieux sur les vertus. Qui réunit, qui unit dans une basse, dans une honteuse servitude, qui utilise, qui égalise dans une bassesse, dans une commune, dans une honteuse égalité les vertus et les vices.
+Un péché qui n’est plus seulement comme tous les autres. Comme les autres péchés. Comme tout le monde des péchés. Comme les péchés ses frères, ses misérables frères. Un péché nouveau. Un péché bien inventé. Un péché en dehors des autres. De tous les autres. Un péché qui fait jouer ensemble les vertus et les vices, également les vertus et les vices. Et même plus, et peut-être mieux, certainement mieux les vertus que les vices. Qui règne d’abord sur les autres péchés ses frères, ses petits frères, ses honteux frères, ses frères de perdition. Qui règne pour ainsi dire également sur les vertus. [p. 229] Et même plus sur les vertus, plutôt sur les vertus, pour ainsi dire mieux sur les vertus. Qui réunit, qui unit dans une basse, dans une honteuse servitude, qui utilise, qui égalise dans une bassesse, dans une commune, dans une honteuse égalité les vertus et les vices.
 
 Qui joue également l’un et l’autre jeu.
 
@@ -4526,11 +4526,11 @@ Le vieil orgueil ne se couche jamais. Prends garde, prends garde, mon enfant, le
 
 Le vieil orgueil ne connaît pas le sommeil de la nuit. Le vieil orgueil ne connaît aucun lit de repos.
 
-C’est la plus grande invention du malin, mon enfant, ma pauvre enfant. On l’admirerait presque pour ainsi dire, tu comprends, tu entends bien, mon enfant, tu comprends comme je le dis, tu entends bien ce que je veux dire. C’est vraiment son chef d’œuvre, on pourrait dire c’est presque un chef d’œuvre. Car ainsi il a tenté, il a pu tenter, il a réussi à tenter les saints mêmes de Dieu. Et toute la force que la nature nous avait donnée, il nous la retourne, c’est celle-là qu’il nous retourne contre la nature et contre Dieu ; et toute la force que la grâce de Dieu nous donne, il nous la retourne, c’est celle-là même qu’il nous retourne contre Dieu. C’est une canalisation admirable, tu m’entends bien, un détournement incroyable, un retour, un retournement de canalisation, une dérivation prodigieuse. Ah oui, ah oui, c’est un chef d’œuvre. Comment Dieu a-t-il pu lui laisser inventer ça. Par ce ministère, par ce moyen, par cette canalisation. Par le ministère de ce moyen, par le ministère de cette canalisation. C’est affreux. Vraiment c’est affreux à penser. Ainsi les sentiments qui nous tournaient vers Dieu, c’est par ceux-là, par ceux-là mêmes, qu’il nous en détourne. Les sentiments qui nous conduisaient naturellement vers Dieu, qui nous acheminaient à Dieu, qui nous faisaient aboutir à Dieu, c’est par ceux-là qu’il nous en écarte. Les passions, les flots de passion qui nous jetaient à Dieu, c’est par eux qu’il nous en arrache. Et les flots de la grâce, malheureuse enfant, les flots de la grâce de Dieu, c’est dans ces flots-là, c’est dans ces flots mêmes qu’il nous noie dans le péché. Voilà comme il travaille mon enfant, voilà ce que c’est que l’orgueil. Le malin est toujours le malin. Il fait son jeu dans le jeu de Dieu, dans le jeu même de Dieu. Et tout ce que Dieu nous a donné pour nous aider à faire notre salut, Jésus même et les mérites, Jésus et les promesses, il l’emploie pour nous perdre, il le fait servir à nous perdre, il le fait servir à notre perdition éternelle.
+C’est la plus grande invention du malin, mon enfant, ma pauvre enfant. On l’admirerait presque pour ainsi dire, tu comprends, tu entends bien, mon enfant, tu comprends comme je le dis, tu entends bien ce que je veux dire. C’est vraiment son chef d’œuvre, on pourrait dire c’est presque un chef d’œuvre. Car ainsi il a tenté, il a pu tenter, il a réussi à tenter les saints mêmes de Dieu. Et toute la force que la nature nous avait donnée, il nous la retourne, c’est celle-là qu’il nous retourne [p. 230] contre la nature et contre Dieu ; et toute la force que la grâce de Dieu nous donne, il nous la retourne, c’est celle-là même qu’il nous retourne contre Dieu. C’est une canalisation admirable, tu m’entends bien, un détournement incroyable, un retour, un retournement de canalisation, une dérivation prodigieuse. Ah oui, ah oui, c’est un chef d’œuvre. Comment Dieu a-t-il pu lui laisser inventer ça. Par ce ministère, par ce moyen, par cette canalisation. Par le ministère de ce moyen, par le ministère de cette canalisation. C’est affreux. Vraiment c’est affreux à penser. Ainsi les sentiments qui nous tournaient vers Dieu, c’est par ceux-là, par ceux-là mêmes, qu’il nous en détourne. Les sentiments qui nous conduisaient naturellement vers Dieu, qui nous acheminaient à Dieu, qui nous faisaient aboutir à Dieu, c’est par ceux-là qu’il nous en écarte. Les passions, les flots de passion qui nous jetaient à Dieu, c’est par eux qu’il nous en arrache. Et les flots de la grâce, malheureuse enfant, les flots de la grâce de Dieu, c’est dans ces flots-là, c’est dans ces flots mêmes qu’il nous noie dans le péché. Voilà comme il travaille mon enfant, voilà ce que c’est que l’orgueil. Le malin est toujours le malin. Il fait son jeu dans le jeu de Dieu, dans le jeu même de Dieu. Et tout ce que Dieu nous a donné pour nous aider à faire notre salut, Jésus même et les mérites, Jésus et les promesses, il l’emploie pour nous perdre, il le fait servir à nous perdre, il le fait servir à notre perdition éternelle.
 
 Il joue du côté où il ne devrait pas jouer, où il ne devait jamais jouer, dans le jeu de Dieu avec le jeu de Dieu.
 
-Il emploie tout, il retourne tout, il sait retourner tout. Jésus même et l’histoire de Jésus.
+[p. 231] Il emploie tout, il retourne tout, il sait retourner tout. Jésus même et l’histoire de Jésus.
 
 Jeannette
 
@@ -4538,7 +4538,7 @@ Jeannette
 
 Madame Gervaise
 
-— Le vieil orgueil veille toujours. Quand le diable travaille par les autres péchés, par les six péchés capitaux, il fait son métier, le misérable ; il fait de son métier, il travaille dans sa partie. Mais quand il fait par l’orgueil, mon Dieu, quand il chemine, quand il s’avance dans les voies de l’orgueil, quand il passe par ces voies ; par ces voies détournées ; par ces voies de détournement ; par ces voies retournées ; par ces voies de retournement ; quand il prend le manteau d’orgueil, non alors, non, mon Dieu, il en fait trop. Vous lui laissez faire plus que son métier.
+— Le vieil orgueil veille toujours. Quand le diable travaille par les autres péchés, par les six péchés capitaux, il fait son métier, le misérable ; il fait de son métier, il travaille dans sa partie. Mais quand il fait par l’orgueil, mon Dieu, quand il chemine, quand il s’avance dans les voies de l’orgueil, quand il passe par ces voies ; par ces voies détournées ; par ces voies de détournement ; [p. 232] par ces voies retournées ; par ces voies de retournement ; quand il prend le manteau d’orgueil, non alors, non, mon Dieu, il en fait trop. Vous lui laissez faire plus que son métier.
 
 Jeannette
 
@@ -4562,7 +4562,7 @@ Madame Gervaise dans un effort incroyable, dans un effort terrible d’humilité
 
 — Mon enfant, je suis comme tout le monde.
 
-Je ne vaux pas mieux que les autres.
+[p. 233] Je ne vaux pas mieux que les autres.
 
 Je ne suis pas venue au monde dans ce temps-là. Dieu nous fait venir au monde quand il veut. Il a toujours raison. Dieu fait bien ce qu’il fait.
 
@@ -4580,7 +4580,7 @@ dans un trouble encore :
 
 Le vieil orgueil veille. Dieu nous fait naître quand il veut. Le vieil orgueil n’est pas mort. Le vieil orgueil ne meurt jamais.
 
-L’abandon, l’abandon, vous n’avez que ça à dire ; l’abandonnement des disciples, la révocation des apôtres, la renégation, le reniement de Pierre, vous n’avez que ça à dire. Dans la vie de tout un saint vous prenez, vous retenez ceci : qu’il fut, qu’un jour il fut renégat. Il est facile à présent d’être chrétienne, il est facile d’être paroissienne. C’était moins facile quand ils ont commencé. Vous faites les malins, à présent, vous faites les fiers, vous faites les forts, vous faites les grands. Vous faites les saints. Il est facile à présent d’être paroissienne. C’était moins facile quand il n’y avait pas de paroisse, et que toute la terre était inlabourée. Treize siècles de chrétiens, treize siècles de saints vous ont débarbouillé la terre ; treize siècles de chrétiens, treize siècles de saints vous ont désabusé la terre ; treize siècles vous ont labouré la terre. Ingrats, peuple ingrat : Treize siècles vous ont christianisé, treize siècles de saints vous ont sanctifié la terre. Et alors, c’est tout ce que vous trouvez à dire. Treize siècles de chrétiens, treize siècles de saints vont ont bâti vos paroisses, vous ont essuyé la terre, la face de la terre, vous ont bâti vos églises. Et alors c’est tout ce que vous avez à dire. Ingrats, peuple ingrat. En venant au monde, vous avez trouvé la maison faite et la table mise. La table sainte. Et ce que vous dites, c’est qu’un jour, un jour de deuil, le jour d’un deuil éternel, c’est qu’un jour il fut un renégat.
+L’abandon, l’abandon, vous n’avez que ça à dire ; l’abandonnement des disciples, la révocation des apôtres, la renégation, le reniement de Pierre, vous n’avez que ça à dire. Dans la vie de tout un saint vous prenez, vous retenez ceci : qu’il fut, qu’un jour il fut renégat. Il est facile à présent d’être chrétienne, il est facile d’être paroissienne. C’était moins facile quand ils ont commencé. Vous faites les malins, à présent, vous faites les fiers, vous faites les forts, vous faites les grands. Vous faites les saints. Il est facile à présent d’être [p. 234] paroissienne. C’était moins facile quand il n’y avait pas de paroisse, et que toute la terre était inlabourée. Treize siècles de chrétiens, treize siècles de saints vous ont débarbouillé la terre ; treize siècles de chrétiens, treize siècles de saints vous ont désabusé la terre ; treize siècles vous ont labouré la terre. Ingrats, peuple ingrat : Treize siècles vous ont christianisé, treize siècles de saints vous ont sanctifié la terre. Et alors, c’est tout ce que vous trouvez à dire. Treize siècles de chrétiens, treize siècles de saints vont ont bâti vos paroisses, vous ont essuyé la terre, la face de la terre, vous ont bâti vos églises. Et alors c’est tout ce que vous avez à dire. Ingrats, peuple ingrat. En venant au monde, vous avez trouvé la maison faite et la table mise. La table sainte. Et ce que vous dites, c’est qu’un jour, un jour de deuil, le jour d’un deuil éternel, c’est qu’un jour il fut un renégat.
 
 La terre, la face de la terre était si sale, mon enfant. Toute souillée de saleté, toute souillée, toute sale de paganisme.
 
@@ -4590,7 +4590,7 @@ Du culte des faux dieux.
 
 Et il n’y avait pas une paroisse à la face du ciel.
 
-Renégat, renégat. C’est vite dit. Une fois il renia Jésus, — trois fois. Et nous, et nous, combien de fois l’avons-nous renié. Le reniement de Pierre, le reniement de Pierre : et le reniement de vous, le reniement de vous autres. Le reniement de nous, le reniement de moi. Le reniement de tout le monde : toujours de tout le monde ; de tout vous autres, de tout nous autres tout le monde. Des milliers et des milliers de fois nous le renions. Et c’est d’un reniement pire. Des centaines et des milliers de fois nous l’abandonnons, nous le trahissons, nous le renions, nous le renonçons. De quel reniement. D’un reniement infiniment pire. Car il y a une différence. Eux autres, ils étaient des pauvres gens qui ne savaient rien. On ne leur avait rien demandé. On ne leur avait pas demandé leur avis. Jésus était passé et les avait emportés. Un jour il était passé comme un voleur. Il avait emporté tout le monde. Il avait tout pris, tout emporté. Tous ceux qui étaient marqués. Tous ceux qui se trouvaient là. Qui se trouvaient au droit. C’étaient de pauvres pêcheurs ; du lac de Tibériade. Que l’on nommait aussi la mer de Galilée. Et ces deux qui raccommodaient leurs filets avec leur père. Et un jour, dans la stupeur de cette histoire foudroyante, dans le tremblement de cette révélation extraordinaire, un jour, les pauvres gens, eh bien oui, ils ont manqué leur affaire. Ils n’y étaient pas ce jour-là. C’est qu’ils n’étaient pas entraînés, ils n’étaient pas habitués à une aussi grande histoire. Ils n’étaient pas habitués, ils n’étaient pas faits à leur propre grandeur. Ils n’y étaient aucunement préparés. Par toute leur vie antérieure. Par leurs parents, par leur métier, par leur famille. Par leurs habitudes, par leurs amis, par leurs compagnons. Par leurs conversations, par leurs occupations de tous les jours. Ils n’étaient pas avertis. Ils ne pensaient pas, ils ne savaient pas qu’ils étaient venus au monde pour ça. Exprès pour ça, uniquement pour ça. Ils ne connaissaient pas leur grandeur, leur propre grandeur, leur vocation, la destination de leur grandeur. Ils n’avaient pas été avertis. Ils n’avaient reçu aucun avertissement. Enfin, ils furent surpris. Naturellement. Ils ne s’y attendaient pas. Ça se comprend. C’était la première fois. Mais nous.
+Renégat, renégat. C’est vite dit. Une fois il renia Jésus, — trois fois. Et nous, et nous, combien de fois l’avons-nous renié. Le reniement de Pierre, le reniement de Pierre : et le reniement de vous, le reniement de vous autres. Le reniement de nous, le reniement de moi. Le reniement de tout le monde : toujours de tout le monde ; de tout vous autres, de tout nous autres tout le monde. Des milliers et des milliers de fois nous le renions. Et c’est d’un reniement pire. Des [p. 235] centaines et des milliers de fois nous l’abandonnons, nous le trahissons, nous le renions, nous le renonçons. De quel reniement. D’un reniement infiniment pire. Car il y a une différence. Eux autres, ils étaient des pauvres gens qui ne savaient rien. On ne leur avait rien demandé. On ne leur avait pas demandé leur avis. Jésus était passé et les avait emportés. Un jour il était passé comme un voleur. Il avait emporté tout le monde. Il avait tout pris, tout emporté. Tous ceux qui étaient marqués. Tous ceux qui se trouvaient là. Qui se trouvaient au droit. C’étaient de pauvres pêcheurs ; du lac de Tibériade. Que l’on nommait aussi la mer de Galilée. Et ces deux qui raccommodaient leurs filets avec leur père. Et un jour, dans la stupeur de cette histoire foudroyante, dans le tremblement de cette révélation extraordinaire, un jour, les pauvres gens, eh bien oui, ils ont manqué leur affaire. Ils n’y étaient pas ce jour-là. C’est qu’ils n’étaient pas entraînés, ils n’étaient pas habitués à une aussi grande histoire. Ils n’étaient pas habitués, ils n’étaient pas faits à leur propre grandeur. Ils n’y étaient aucunement préparés. Par toute leur vie antérieure. Par leurs parents, par leur métier, par leur famille. Par leurs habitudes, par leurs amis, par leurs compagnons. Par leurs conversations, par leurs occupations de tous les jours. Ils n’étaient pas avertis. Ils ne pensaient pas, ils ne savaient pas qu’ils étaient venus au monde pour ça. Exprès pour ça, uniquement pour ça. Ils ne connaissaient pas leur grandeur, leur propre grandeur, leur vocation, la destination de leur grandeur. Ils n’avaient pas été avertis. Ils n’avaient reçu aucun avertissement. [p. 236] Enfin, ils furent surpris. Naturellement. Ils ne s’y attendaient pas. Ça se comprend. C’était la première fois. Mais nous.
 
 elle prononce des paroles grises :
 
@@ -4622,13 +4622,13 @@ Jeannette
 
 Madame Gervaise
 
-— Ils ne soupçonnaient pas leur histoire, leur propre histoire, la grandeur de leur histoire. Comment l’eussent-ils deviné. On n’avait jamais rien vu de pareil. Mais nous. Nous, nous avons reçu treize siècles d’avertissement. Nous avons reçu treize siècles d’admonitions. Avons-nous été assez avertis. Nous avons treize siècles d’exercice. Treize siècles d’existence. Nous avons treize siècles d’habitude même. Nous savons. Nous connaissons. Nous ne devrions pas être surpris.
+— Ils ne soupçonnaient pas leur histoire, leur propre histoire, la grandeur de leur histoire. Comment l’eussent-ils deviné. On n’avait jamais rien vu de pareil. Mais [p. 237] nous. Nous, nous avons reçu treize siècles d’avertissement. Nous avons reçu treize siècles d’admonitions. Avons-nous été assez avertis. Nous avons treize siècles d’exercice. Treize siècles d’existence. Nous avons treize siècles d’habitude même. Nous savons. Nous connaissons. Nous ne devrions pas être surpris.
 
 En avons-nous assez reçu, des avertissements. Treize siècles de chrétiens, treize siècles de saints, treize siècles de chrétienté. Nous devrions savoir. Une fois. Une fois, deux fois, trois fois. Et le coq chanta. Mais nous c’est la millième, c’est la cent millième, c’est la centième de millième fois que nous le livrons ; que nous l’abandonnons, que nous le trahissons ; que nous le renonçons, que nous le renions. Peuple ingrat, peuple ingrat, mais aussi renégat. Des milliers et des centaines de milliers de fois que nous le renions pour les égarements du péché.
 
 Combien de fois, des milliers et des centaines de milliers de fois les coqs des fermes, de toutes les fermes ont chanté après que nous l’avions renié trois fois ; sur nos simples, sur nos doubles, sur nos triples reniements. Les coqs dans la paille. Sur le fumier des fermes.
 
-C’est drôle on parle toujours de ce coq-là, il est célèbre, du coq qui se trouva là pour chanter, pour sonner, pour enregistrer le reniement de Pierre. C’est pour changer, c’est pour détourner la conversation. C’est pour donner le change. Il y a eu des coqs depuis. Il y a des coqs dans nos pays. Et ils ne sont pas inoccupés. Nous ne les laissons pas inoccupés. On dirait qu’il n’y a pas de coqs dans nos pays. On ne parle jamais des coqs de nos pays. Hélas hélas il n’y a pas un coq dans pas une ferme qui n’ait chanté, qui n’ait sonné, qui n’ait annoncé au soleil levant, qui n’ait enregistré, chaque jour, chaque soleil, des reniements pires. Des reniements plus que triples. Qui n’ait proclamé la turpitude de l’homme. Le coq chante au point du jour. Ce que le coq chante au point du jour, au point de tous les jours ; dressés sur le fumier de toutes les fermes ; dressés sur leurs ergots, ce qu’ils vantent, ce qu’ils célèbrent, ce qu’ils proclament, ce qu’ils annoncent c’est nos reniements sans nombre. Comment peut-on entendre le matin le chant du coq, comment peut-on entendre chanter le coq, chanter un coq, le matin, et ils recommencent tous les jours, et combien de fois chaque jour, combien de fois par jour, sans penser aussitôt au triple reniement, sans pleurer aussitôt le triple reniement, et nos reniements, qui sont plus que triples. Chaque jour.
+C’est drôle on parle toujours de ce coq-là, il est célèbre, du coq qui se trouva là pour chanter, pour sonner, pour enregistrer le reniement de Pierre. C’est pour changer, c’est pour détourner la conversation. C’est pour donner le change. Il y a eu des coqs depuis. Il y a des coqs dans nos pays. Et ils ne sont pas inoccupés. Nous ne les laissons pas inoccupés. On dirait [p. 238] qu’il n’y a pas de coqs dans nos pays. On ne parle jamais des coqs de nos pays. Hélas hélas il n’y a pas un coq dans pas une ferme qui n’ait chanté, qui n’ait sonné, qui n’ait annoncé au soleil levant, qui n’ait enregistré, chaque jour, chaque soleil, des reniements pires. Des reniements plus que triples. Qui n’ait proclamé la turpitude de l’homme. Le coq chante au point du jour. Ce que le coq chante au point du jour, au point de tous les jours ; dressés sur le fumier de toutes les fermes ; dressés sur leurs ergots, ce qu’ils vantent, ce qu’ils célèbrent, ce qu’ils proclament, ce qu’ils annoncent c’est nos reniements sans nombre. Comment peut-on entendre le matin le chant du coq, comment peut-on entendre chanter le coq, chanter un coq, le matin, et ils recommencent tous les jours, et combien de fois chaque jour, combien de fois par jour, sans penser aussitôt au triple reniement, sans pleurer aussitôt le triple reniement, et nos reniements, qui sont plus que triples. Chaque jour.
 
 Un coq a chanté pour Pierre ; combien de coqs chantent pour nous ; la race n’en est pas perdue.
 
@@ -4640,7 +4640,7 @@ Hélas, hélas, il doit commencera y être habitué. Nous lui en avons donné l�
 
 Nous lui avons fait prendre cette habitude.
 
-La même histoire arrive toujours. Par la présence réelle, par la présence de Jésus la même histoire arrive toujours.
+[p. 239] La même histoire arrive toujours. Par la présence réelle, par la présence de Jésus la même histoire arrive toujours.
 
 Mais ces saints dont tu parles si légèrement ; et non pas seulement toi ; mais tout le monde, partout on en parle légèrement ; ce Pierre, notre fondateur, dont tu parles à la légère ; que tout le monde blague ; le maître des clefs. Ils furent les apôtres investis. Ils furent les premiers disciples.
 
@@ -4656,7 +4656,7 @@ Cette habitude et non pas seulement l’autre.
 
 Pierre notre pierre. Pierre la pierre de notre fondation.
 
-Ils furent les premiers. Ils furent les disciples. Ils furent les apôtres. Ils furent les martyrs. Pierre obtint l’honneur suprême d’être crucifié. Crucifié comme Jésus ! Quelle marque. Quel honneur ; unique. Quelle marque de sa destination. Il fut seulement crucifié la tête en bas, par esprit d’humilité, parce que naturellement personne ne peut être crucifié tout à fait comme Jésus. Jésus était la tête et lui est la base. Jésus était la tête et lui les pieds. Le pied.
+Ils furent les premiers. Ils furent les disciples. Ils furent les apôtres. Ils furent les martyrs. Pierre obtint l’honneur suprême d’être crucifié. Crucifié comme Jésus ! Quelle marque. Quel honneur ; unique. Quelle marque de sa destination. Il fut seulement crucifié la tête en bas, par esprit d’humilité, parce que naturellement personne ne peut être crucifié tout à fait comme Jésus. [p. 240] Jésus était la tête et lui est la base. Jésus était la tête et lui les pieds. Le pied.
 
 Et André, son frère André fut crucifié en croix de saint André.
 
@@ -4668,7 +4668,7 @@ Leur béatitude. La béatitude qu’ils ont gagnée. Dans le royaume où l’on 
 
 Parce qu’il n’y a plus rien à dire.
 
-Jésus a prêché ; Jésus a prié ; Jésus a souffert. Nous devons l’imiter dans toute la mesure de nos forces. Oh ! nous ne pouvons pas prêcher divinement ; nous ne pouvons pas prier divinement ; et nous n’aurons jamais la souffrance infinie. Mais nous devons tâcher de toutes nos forces humaines à dire, à communiquer du mieux que nous pouvons la parole divine ; nous devons tâcher de toutes nos forces humaines à prier du mieux que nous pouvons selon la parole divine ; nous devons tâcher de toutes nos forces humaines à souffrir du mieux que nous pouvons, et jusqu’à la souffrance extrême sans nous tuer jamais, tout ce que nous pouvons de la souffrance humaine. Voilà ce que nous devons faire ici-bas, si vraiment nous ne voulons pas lâchement laisser damner les autres, si nous ne voulons pas lâchement nous laisser ainsi damner avec eux.
+Jésus a prêché ; Jésus a prié ; Jésus a souffert. Nous devons l’imiter dans toute la mesure de nos forces. Oh ! nous ne pouvons pas prêcher divinement ; nous ne pouvons pas prier divinement ; et nous n’aurons jamais la souffrance infinie. Mais nous devons tâcher de toutes nos forces humaines à dire, à communiquer du mieux que nous pouvons la parole divine ; nous devons tâcher [p. 241] de toutes nos forces humaines à prier du mieux que nous pouvons selon la parole divine ; nous devons tâcher de toutes nos forces humaines à souffrir du mieux que nous pouvons, et jusqu’à la souffrance extrême sans nous tuer jamais, tout ce que nous pouvons de la souffrance humaine. Voilà ce que nous devons faire ici-bas, si vraiment nous ne voulons pas lâchement laisser damner les autres, si nous ne voulons pas lâchement nous laisser ainsi damner avec eux.
 
 Jeannette
 
@@ -4682,13 +4682,13 @@ Il y a dans le ciel, dans le ciel et sur la terre, dans le ciel et de là sur la
 
 Elle est toujours pleine. Elle est toujours éternellement aussi pleine. Voilà ce que n’ont pas compris les docteurs de la terre.
 
-Il y a un trésor des souffrances, un trésor éternel des souffrances. La passion de Jésus l’a empli d’un seul coup ; l’a tout empli : l’a empli infiniment ; l’a empli pour éternellement. Et pourtant il attend toujours que nous l’emplissions, voilà ce que n’ont pas compris les docteurs de la terre.
+[p. 242] Il y a un trésor des souffrances, un trésor éternel des souffrances. La passion de Jésus l’a empli d’un seul coup ; l’a tout empli : l’a empli infiniment ; l’a empli pour éternellement. Et pourtant il attend toujours que nous l’emplissions, voilà ce que n’ont pas compris les docteurs de la terre.
 
 Il y a un trésor des prières, un trésor éternel des prières. La prière de Jésus l’a empli d’un seul coup ; l’a tout empli ; l’a empli infiniment, l’a empli pour éternellement ; cette fois qu’il inventa le Notre Père ; cette fois, cette première fois ; cette unique fois ; la première fois que le Notre Père sortit dans le monde ; la fois, l’unique fois, la première fois que le Notre Père parut sur la face du monde ; prononcé de ces lèvres divines ; éclaira la face de la terre ; sorti de quelles lèvres ; la prière qui devait être ensuite, éternellement ensuite, prononcée tant de fois ; résonner tant de fois sur des lèvres indignes ; la prière qui devait être répétée tant de fois ; résonner tant de fois sur des lèvres humaines ; ensuite éternellement tant de fois ; la prière qui tant de fois devait sonner, devait trembler aux lèvres pécheresses ; tant de fois monter aux lèvres fidèles. Tant de fois chanter ; murmurer. Tant de fois trembler aux chœurs des fidèles, au secret des cœurs.
 
 Quand la prière sortit pour cette fois, pour la première fois, la prière dont nous ne ferons jamais que des échos.
 
-La première fois que le Notre Père sortit sur la face de la terre, sortit dans la création, éclaira la face de la terre ; sortit de lui.
+La première fois que le Notre Père sortit sur la face [p. 243] de la terre, sortit dans la création, éclaira la face de la terre ; sortit de lui.
 
 Sortit sur la face du monde, éclaira la face du monde.
 
@@ -4704,13 +4704,13 @@ Il espère que nous y ajoutions.
 
 Voilà ce que nous devons faire ici-bas. Heureuses quand le bon Dieu, dans sa miséricorde infinie, veut bien accepter nos œuvres, nos prières et nos souffrances pour en sauver une âme. Une âme, une seule âme est d’un prix infini.
 
-Jeannette
+[p. 244] Jeannette
 
 — Quel sera donc le prix de tout un peuple d’âmes ; quel sera donc le prix d’une infinité d’âmes.
 
 Madame Gervaise
 
-— Il y a un trésor des promesses. D’un seul coup, du premier coup Jésus a tenu toutes les promesses. Il est venu et il a tenu toutes les promesses. Il a tenu toutes les promesses de Dieu, toutes les promesses des prophètes. Toutes les promesses de Dieu remémorées, répercutées par les prophètes, par la lignée des prophètes. Toutes les promesses faites à son peuple, au peuple d’Israël ; et en Israël à toute humanité. Singulières promesses. Elles ont toutes été accomplies du premier coup, elles furent toutes couronnées d’un seul coup. Et éternellement c’est de nous, c’est aussi de nous, c’est finalement de nous qu’elles attendent leur accomplissement, qu’elles attendent leur couronnement. Singulières promesses. Encore singulières. Doublement singulières. C’est à nous qu’elles furent données. C’est à nous qu’elles furent promises. Et c’est de nous en définitive que dépend leur accomplissement, c’est de nous qu’elles attendent leur couronnement. C’est en nos mains, en nos faibles mains, en nos maigres mains, en nos mains indignes, en nos mains pécheresses que réside leur accomplissement même et la promesse de leur couronnement. C’est le monde renversé. Celui à qui la promesse est faite est aussi celui qui en définitive tient la promesse, se tient la promesse à lui-même. C’est le monde à l’envers. Celui qui tient est le même que celui à qui c’est promis. C’est nous qui nous tenons parole à nous-mêmes, qui avons à nous tenir parole à nous-mêmes. Voilà ce que n’ont pas compris les docteurs de la terre.
+— Il y a un trésor des promesses. D’un seul coup, du premier coup Jésus a tenu toutes les promesses. Il est venu et il a tenu toutes les promesses. Il a tenu toutes les promesses de Dieu, toutes les promesses des prophètes. Toutes les promesses de Dieu remémorées, répercutées par les prophètes, par la lignée des prophètes. Toutes les promesses faites à son peuple, au peuple d’Israël ; et en Israël à toute humanité. Singulières promesses. Elles ont toutes été accomplies du premier coup, elles furent toutes couronnées d’un seul coup. Et éternellement c’est de nous, c’est aussi de nous, c’est finalement de nous qu’elles attendent leur accomplissement, qu’elles attendent leur couronnement. Singulières promesses. Encore singulières. Doublement singulières. C’est à nous qu’elles furent données. C’est à nous qu’elles furent promises. Et c’est de nous en définitive que dépend leur accomplissement, c’est de nous qu’elles attendent leur couronnement. C’est en nos mains, en nos faibles mains, en nos maigres mains, en nos mains indignes, en nos mains pécheresses que réside leur accomplissement même et la promesse de leur couronnement. C’est le monde renversé. Celui à qui la promesse est faite est aussi celui qui en définitive tient la promesse, se tient la promesse à lui-même. C’est le monde à l’envers. Celui qui tient est le même [p. 245] que celui à qui c’est promis. C’est nous qui nous tenons parole à nous-mêmes, qui avons à nous tenir parole à nous-mêmes. Voilà ce que n’ont pas compris les docteurs de la terre.
 
 Jeannette
 
@@ -4736,7 +4736,7 @@ Jeannette Comme n’entendant pas :
 
 — Que sera-ce le prix d’une infinité d’âmes ?
 
-Madame Gervaise
+[p. 246] Madame Gervaise
 
 — On doit penser à tous, on doit prier pour tous. Trop heureuses quand sa faveur infinie veut bien choisir cette âme parmi celles que nous avons aimées. Ah ! Jeannette, si tu savais …
 
@@ -4752,7 +4752,7 @@ Jeannette Elle cesse de filer pour engager la discussion.
 
 — Alors, madame Gervaise, quand vous voyez qu’une âme se damne …
 
-Madame Gervaise avec une sourde violence extrême ; comme un cri d’en dessous :
+[p. 247] Madame Gervaise avec une sourde violence extrême ; comme un cri d’en dessous :
 
 — Jamais nous ne savons si une âme se damne.
 
@@ -4778,7 +4778,7 @@ rougissant et se reprenant vite :
 
 Ou plutôt nous savons que la prière n’est jamais vaine. Il y a le trésor des prières. Depuis que Jésus a dit son Notre Père. Depuis la première fois que Jésus a dit le Notre Père.
 
-très ferme.
+[p. 248] très ferme.
 
 Et quand cela serait, c’est affaire au bon Dieu : nos âmes sont à lui. Quand j’ai fait ma prière et bien fait ma souffrance, il m’exauce à sa volonté : ce n’est pas à nous, ce n’est à personne à lui en demander raison.
 
@@ -4796,7 +4796,7 @@ Jeannette
 
 Madame Gervaise
 
-— On verra, on verra, mon enfant. Qu’est-ce que tu en vois. Qu’est-ce que tu en sais. Qu’est-ce que tu sais. Qu’est-ce que nous en savons. On verra voir. Laissons courir, laissons venir la volonté de Dieu. Le monde se perd, le monde s’enfonce dans la perdition. Tu t’en aperçois, tu le vois, depuis quand ? mettons depuis huit ans. Tu l’entends dire, aux vieux, depuis quand ? mettons depuis quarante, depuis cinquante ans. Mettons de père en fils depuis cinquante et cent ans. Et puis après. Que sont quarante, que sont cinquante et cent ans auprès de ce qui est promis à l’Église. Et quand ce serait depuis les treize siècles que ça dure. Que sont des siècles de jours et des siècles d’années. Que sont des siècles de minutes ? Il y aura des siècles de siècles. Nous sommes de l’Église éternelle. Nous sommes dans la chrétienté éternelle. Nous sommes de la chrétienté éternelle. Ces temps sont venus, il y aura d’autres temps. Ces temps sont venus, il y aura, il y a l’éternité. Que pèsent des siècles de siècles du temps en face de l’éternité.
+— On verra, on verra, mon enfant. Qu’est-ce que tu en vois. Qu’est-ce que tu en sais. Qu’est-ce que tu sais. Qu’est-ce que nous en savons. On verra voir. Laissons courir, laissons venir la volonté de Dieu. Le monde se perd, le monde s’enfonce dans la perdition. Tu t’en aperçois, tu le vois, depuis quand ? mettons depuis huit ans. Tu l’entends dire, aux vieux, depuis quand ? mettons depuis quarante, depuis cinquante ans. Mettons de père en fils depuis cinquante et cent ans. Et puis après. Que sont quarante, que sont cinquante et cent ans auprès de ce qui est promis à l’Église. Et quand ce serait depuis les treize siècles que [p. 249] ça dure. Que sont des siècles de jours et des siècles d’années. Que sont des siècles de minutes ? Il y aura des siècles de siècles. Nous sommes de l’Église éternelle. Nous sommes dans la chrétienté éternelle. Nous sommes de la chrétienté éternelle. Ces temps sont venus, il y aura d’autres temps. Ces temps sont venus, il y aura, il y a l’éternité. Que pèsent des siècles de siècles du temps en face de l’éternité.
 
 De la véritable, de la réelle éternité.
 

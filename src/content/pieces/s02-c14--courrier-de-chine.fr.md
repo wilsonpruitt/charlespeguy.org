@@ -33,7 +33,7 @@ commises de Tien-Tsin à Pékin.
 
 Je suis moins bien informé sur ce qu'ont fait
 
-autour de Pao-Ting les colonnes lancées par le
+[p. 66] autour de Pao-Ting les colonnes lancées par le
 général Bailloud. Mon impression néanmoins est
 à la Chambre, et surtout méconnaissance de l'état
 desprit des gens qui se sont rendus coupables de
@@ -59,7 +59,7 @@ Un certain nombre d'officiers, plus nombreux que
 je n'aurais pensé, ont la conscience et le raisonnement de leurs idées (analogues aux nôtres ou différentes), l'intelligence des idées des autres. Et je n'ai
 pas été étonné de trouver ces derniers parmi ceux
 
-qui ont le plus vu et le plus agi. En fait, il y avait
+[p. 67] qui ont le plus vu et le plus agi. En fait, il y avait
 distinction bien trancliée entre la masse et l'élite,
 hétérogénéité dans l'ensemble.
 
@@ -87,7 +87,7 @@ vie intellectuelle. même que chez nous, les plus
 intéressants et les mieux raisonnant sont ceux qui
 ont fait campagne.
 
-Je ne parlerai pas de nos amis les Russes, qui
+[p. 68] Je ne parlerai pas de nos amis les Russes, qui
 inspirent ici un dégoût général par leur ivrognerie
 et leur brutalité. Ce sont les pillards les plus enragés
 et les plus féroces (Cf. Blagovestchenk). Ils ont en
@@ -115,7 +115,7 @@ Mais le fond reste. Je me souviens du capitaine S...,
 ancien élève de Polytechnique et de Fontainebleau,
 me montrant le maniement de son sabre à deux
 
-mains, destiné à couper d'un grand coup de revers
+[p. 69] mains, destiné à couper d'un grand coup de revers
 la tête de l'ennemi, et expliquant que le « chic »
 était de laisser la tête adhérente au corps par un
 petit morceau de peau, et que dans son pays, on
@@ -144,7 +144,7 @@ situation actuelle est curieuse à connaître.
 
 Les missionnaires qui disent, font dire ou laissent
 
-dire en France quïls sont à l'étranger de constants
+[p. 70] dire en France quïls sont à l'étranger de constants
 et actifs propagateurs de Tinfluence française, i^rétendent ici n'avoir aucun rapport avec les puissances européennes et demandent avec insistance
 le départ des troupes, dont la présence, disent-ils,
 leur fait le plus grand tort dans l'esprit des Chinois,

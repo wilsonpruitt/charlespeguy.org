@@ -11,6 +11,12 @@
       "titleFr": "Jean-Christophe. III. L'adolescent",
       "author": "romain-rolland",
       "isAvertissement": false
+    },
+    {
+      "slug": "librairie-des-cahiers",
+      "titleFr": "Librairie des cahiers",
+      "author": "charles-peguy",
+      "isAvertissement": false
     }
   ],
   "partOfWorks": [],

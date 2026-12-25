@@ -107,7 +107,7 @@ N.-B. — Le Groupe des Étudiants Collectivistes de Paris se réunit
 
 tous les vendredis soirs à son siège social, 23, rue de Pontoise (près le
 
-square Monge), pour discussions, conférences, causeries, élaboration
+[p. 4] square Monge), pour discussions, conférences, causeries, élaboration
 d'articles et de brochures. Il est en relation permanente avec les
 groupes d'étudiants socialistes de Lille, Lyon, Montpellier, Toulouse,
 Rennes, Bruxelles, Liège, Genève, Zurich, Berlin, Vienne, Prague, etc.
@@ -123,7 +123,7 @@ milices et la suppression des armées per-
 l'évolution
 de BROUCKÈRE L'oplimisme économique au dix-huitiè-
 
-Causeries à l'intérieur du groupe, à son siège social, 23, rue de
+[p. 5] Causeries à l'intérieur du groupe, à son siège social, 23, rue de
 Pontoise, près le square Monge
 N. — Chaque Causerie est suivie d'une discussion générale sur
 la question traitée par le Conférencier.
@@ -145,7 +145,7 @@ membre du Groupe
 ÉMILE BURÉ Communisme et anarchisme
 membre du Groupe
 Docteur FAUQUET L'inspection du travail en France
-membre du Groupe
+[p. 6] membre du Groupe
 
 agrégé de philosophie
 PHILIPPE LANDRIEU Les projets de législation contre
@@ -171,7 +171,7 @@ VEDITZ Les trade-unions américaines
 membre du Groupe
 EDGARD MILHAUD L'organisation syndicale en Alle-.
 agrégé de philosophie magne
-membre du Groupe
+[p. 7] membre du Groupe
 LOUIS RÉVELIN L'unité socialiste en France
 LOUIS DUBREUILH L'unité socialiste et les grandes
 rédacteur organisations ;
@@ -196,7 +196,7 @@ La conférence du citoyen Francis de Pressensé, Le « Ne
 Transvaal et l'Angleterre, fut donnée le mardi 12 décembre 1899, sous la présidence du citoyen Jaurès; nous
 l'avons lue dans le Mouvement Socialiste, numéros 26 du
 
-dervelde, député de Charleroi, professeur à l'Université
+[p. 8] dervelde, député de Charleroi, professeur à l'Université
 
 Nouvelle de Bruxelles, Socialisme et Collectivisme, fut
 donnée le mardi 6 mars, sous la présidence du citoyen
@@ -225,7 +225,7 @@ et qui est annoncé presque invariablement sur l'affiche,
 Et non pas le 10, comme l'indique le Mouvement par une erreur
 typographique,
 
-dans les bulletins et dans les journaux. Voici le schème
+[p. 9] dans les bulletins et dans les journaux. Voici le schème
 de cette annonce
 Lundi premier janvier 1900, à huit heures et demie du soir
 rue Serpente !
@@ -254,7 +254,7 @@ Ces conférences traditionnelles, sérieuses, utiles,
 moitié Quartier Latin moitié Paris même, ces conférences bien rythmées se passent traditionnellement,.
 familièrement, presque familialement. Des orateurs
 
-habituels, Jaurès, Ferri, Vandervelde surtout, y reviennent périodiquement. Un public habituel y revient fréquemment. Ce sont vraiment des conférences de travail
+[p. 10] habituels, Jaurès, Ferri, Vandervelde surtout, y reviennent périodiquement. Un public habituel y revient fréquemment. Ce sont vraiment des conférences de travail
 et d'étude, et non pas ce que l'on est malheureusement
 forcé de nommer des réunions publiques. À plus forte
 raison n'ont-elles rien, mais rigoureusement rien de
@@ -279,7 +279,7 @@ dans la même salle. Des citoyens garçons, s'il est permis de parler
 ainsi, passent après la conférence et distribuent des consommations
 aux citoyens consommateurs,
 
-c'est qu'à travers cette mêlée, ce tumulte des éléments il agisse toujours avec sa conscience de classe,
+[p. 11] c'est qu'à travers cette mêlée, ce tumulte des éléments il agisse toujours avec sa conscience de classe,
 avec sa force distincte et organisée, et si, parti distinct,
 il étend sa surface de contact avec d'autres classes, moi
 je ne m'en plains pas. Nous voulons la révolution, mais
@@ -303,7 +303,7 @@ heure révolutionnaire. » Et maintenant, camarades, laissez-moi vous le dire,
 tout cela n'est possible qu'à une condition, c'est que,
 pour se conduire à travers cette mêlée des événements
 et des hommes, le parti socialiste soit sûr de lui-même,
-et pour être sûr de lui-même il faut qu'il soit organisé
+[p. 12] et pour être sûr de lui-même il faut qu'il soit organisé
 et unifié, pour porter à travers les événements la
 lumière de sa conscience communiste. Voilà pourquoi
 je considère que l'acte de classe, l'acte révolutionnaire
@@ -330,7 +330,7 @@ parlerait pas irréprochablement, — les étudiants n'avaient parlé ni pensé 
 que les auteurs et que les signataires du manifeste le
 regrettaient, mais qu'ils étaient heureux et fiers et contents de le maintenir, que ce manifeste était bien
 
-fait. Telles furent à peu près les paroles du prince président. Elles jetèrent un froid, comme on dit. Jaurès dut
+[p. 13] fait. Telles furent à peu près les paroles du prince président. Elles jetèrent un froid, comme on dit. Jaurès dut
 répliquer quelques mots. Plusieurs citoyens laissèrent
 échapper plusieurs appréciations sévères: Il nous fait
 dire ce que nous n'avons jamais dit. C'est odieux. C'est
@@ -358,7 +358,7 @@ singulier, dont aucune loi bourgeoise n'interdit l'us et
 l'abus à aucun citoyen français, et même étranger: ces
 ingénieux citoyens pouvaient donc se nommer groupe.
 
-Ils se nommèrent Groupe. Ensuite l'industrieuse minorité s'avisa que le mot étudiants est un nom presque
+[p. 14] Ils se nommèrent Groupe. Ensuite l'industrieuse minorité s'avisa que le mot étudiants est un nom presque
 aussi commun, plus proprement masculin, mais pluriel, dont toutes les lois bourgeoises et dont les mœurs.
 permettent l'usage et l'abusage à la plupart des citoyens
 français et de leurs concitoyens étrangers: nos ingénieux citoyens avaient quelque peu étudié; les uns
@@ -384,7 +384,7 @@ et tristesse des tactiques. — Saine solidité de l'histoire,
 constance immuable et tristesse meilleure de la vérité.
 (1) Rédaction et administration, 5, rue Rodier, Paris.
 
-Si l'assemblage avait donné Groupe des Étudiants
+[p. 15] Si l'assemblage avait donné Groupe des Étudiants
 Collectivistes de Paris, l'ancien Groupe des Étudiants
 Collectivistes de Paris aurait été fort embarrassé, car
 je ne sais pourquoi il n'avait pas l'air de tenir du tout
@@ -407,7 +407,7 @@ plupart des citoyens conférenciers sont des citoyens
 intellectuels. Par un non moins malheureux hasard la
 plupart des citoyens intellectuels ne sont pas des citoyens guesdistes. Ils sont contaminés. Il fallait ima- à
 giner un conférencier qui ne fût pas intellectuel, inventer un intellectuel qui ne fût pas non guesdiste. Il
-n'y en avait qu'un, celui qui est ofliciellement l'intellectuel du Parti, chargé de penser pour tous les camarades, celui qui est intellectuel et qui ne l'est pas, celui
+n'y en avait qu'un, celui qui est ofliciellement l'intellectuel du Parti, chargé de penser pour tous les [p. 16] camarades, celui qui est intellectuel et qui ne l'est pas, celui
 dont on dit fièrement: C'est un intellectuel, celui-là, mais
 ce n'est pas un intellectuel comme vous: j'ai nommé
 le citoyen Lafargue. Et naturellement on choisit pour
@@ -434,7 +434,7 @@ mars, au Bulletin social, cet avertissement
 Le groupe des étudiants collectivistes de Paris nous informe que la conférence de vendredi soir, à l'hôtel des
 Sociétés savantes, n'est point organisée par lui.
 
-Elle l'est, en effet, par le groupe des étudiants collectivistes adhérent au Parti ouvrier français.
+[p. 17] Elle l'est, en effet, par le groupe des étudiants collectivistes adhérent au Parti ouvrier français.
 Je résolus de t'envoyer une image fidèle de la conférence elle-même. Je ne pouvais y assister, car la situa- à
 tion géographique de ma maison et les interdictions
 médicales sont conjurées pour m'empêcher d'assister,
@@ -460,7 +460,7 @@ nillés par les orateurs. Il n'en est pas de même ici, et
 tu dois en tenir compte à l'avantage des intéressés. Je
 me suis permis d'ajouter quelques notes à peine, ayant
 à souligner, ou à éclaircir quelques passages. Mais ces
-notes ne passent pas l'expression des réflexions intérieures qu'aurait faites pendant la conférence un citoyen ordinaire, d'intelligence moyenne, simple, volontairement discret et muet. Je me suis permis d'attribuer
+notes ne passent pas l'expression des réflexions [p. 18] intérieures qu'aurait faites pendant la conférence un citoyen ordinaire, d'intelligence moyenne, simple, volontairement discret et muet. Je me suis permis d'attribuer
 .au citoyen sténographe les rectifications indispen-.
 sables et les conjectures indiquées. Bien qu'ils fussent
 deux, j'ai préféré les nommer le citoyen sténographe,
@@ -483,7 +483,7 @@ le Socialiste a donné la conférence toute seule, sans
 l'introduction du citoyen Vaillant, sans les interruptions et, sans doute, sans la discussion suivante. Nous
 avons, nous, à présenter une image de tout cela.
 
-Mon ami,
+[p. 19] Mon ami,
 
 Si tu étais à Paris, tu serais allé à la grande fête organisée pour le vendredi 13 avril, avant-veille de Pâques,
 par la Petite République.
@@ -500,7 +500,7 @@ Dutheil, E. Givort, Gourdeau, L. Jousseaume, Lecoint,
 Edgard Longuet, Jean Longuet, Massieu, Mauclair,
 Modé, Ollivier, Paul-Martin,
 L'annonce habituelle était à peu près disposée ainsi:
-THÉATRE CIVIQUE
+[p. 20] THÉATRE CIVIQUE
 Représentation du vendredi 13 avril 1900
 Poèmes de Victor Hugo
 Mademoiselle LOUISE GRANDJEAN (de l'Opéra)
@@ -522,7 +522,7 @@ Pour les avant-scènes, baignoires, loges de première, on traite de gré à gr�
 S'adresser à la direction du journal.
 Fauteuils d'orchestre, fauteuils de balcon, 5 francs: deuxième balcon, 3 francs;
 
-Le dernier jour, samedi 14, la récapitulation des ar-
+[p. 21] Le dernier jour, samedi 14, la récapitulation des ar-
 présente quelques modifications.
 Tu connais beaucoup moins ces fêtes que tu ne connais les conférences données à l'Hôtel des Sociétés savantes par le Groupe des Étudiants Collectivistes. Elles
 sont beaucoup plus récentes. La première, à ma connaissance, remonte à peu près au temps où le socialisme avoisinait avec le dreyfusisme et où le dreyfucelle-ci à ton intention. Mais je ne le pouvais, pour la
@@ -541,7 +541,7 @@ des citoyens, au milieu toutes les gradations indispensables. Disposition non pa
 distribution automatique selon les gradations des prix
 des places. Contribution précieuse à la théorie ou,
 comme on dit, à la conception matérialiste, en attendant la théorie mathématique, de l'histoire des représentations théâtrales. .
-Au moment où le public, avant toutes les représentations, commence à s'impatienter, au moment où les spectateurs des galeries sublimes scandent rigoureusement
+Au moment où le public, avant toutes les [p. 22] représentations, commence à s'impatienter, au moment où les spectateurs des galeries sublimes scandent rigoureusement
 de la voix et des pieds, quelquefois dela canne, sur l'air
 et sur le rythme connu: les lampions, les lampions, cette
 expression technique: au rideau, au rideau, à ce
@@ -569,7 +569,7 @@ d'un goût un peu douteux, et qui ne tardera pas à commencer à vieillir, comme
 à peine acceptable en un grand jour de sincère manifestation républicaine, un peu trop ironique, c'est-à-dire
 malsain, et soulignant désagréablement l'incohérence
 morale de la fête, amusement douteux que de verser
-d'en haut sur les crânes inférieurs le refrain que l'histoire nous interdit malheureusement de ne pas prendre
+d'en haut sur les crânes inférieurs le refrain que [p. 23] l'histoire nous interdit malheureusement de ne pas prendre
 ‘au sérieux : Le
 Tous les bourgeois à la lanterne!
 Tous les bourgeois on les pendra!
@@ -594,7 +594,7 @@ voix, expression d'une forte pensée, qui nous découvrira les harmonies profond
 cime aux racines de l'arbre social, je voudrais, si vous 1%
 le permettez, vous préparer quelques mots à concevoir l'idée de l'art dans son unité et dans sa plénitude.
 
-Il n'est peut-être pas inutile en effet de vous montrer
+[p. 24] Il n'est peut-être pas inutile en effet de vous montrer
 d'un coup l'art tout entier et d'en réunir à votre pensée
 toutes les parties, après qu'on en a donné si longtemps
 une image mutilée, après qu'on a voulu le couper en
@@ -624,7 +624,7 @@ qui n'est pas artiste.
 Effaçons, citoyens, ces distinctions inintelligentes,
 renversons celle méchante barrière, et considérons l'indivisible unité de l'art dans ses manifestations infinies.
 
-Non! Il n'y a pas deux sortes d'arts, les industriels et
+[p. 25] Non! Il n'y a pas deux sortes d'arts, les industriels et
 les beaux; il n'y a qu'un art qui est tout ensemble industrie et beauté, et qui s'emploie à charmer la vie en
 multipliant autour de nous de belles formes, exprimant
 de belles pensées. L'artiste et l'artisan travaillent à la
@@ -650,7 +650,7 @@ Venez donc, vous par qui les objets usuels sont revétus de beauté, venez en fo
 du plâtre, fondeurs de caractères et typographes, imprimeurs sur étoffe et sur papier, peintres de décors, bijouteurs, qui nous donnez la joie des formes heureuses et
 des couleurs charmantes, bienfaiteurs des hommes,
 
-venez avec les peintres, les sculpteurs et les architectes.
+[p. 26] venez avec les peintres, les sculpteurs et les architectes.
 Avec eux, la main dans la main, acheminez-vous vers
 se la cité future.
 RER Elle nous annonce un peu plus de justice et de joie.
@@ -678,7 +678,7 @@ Quand Jaurès eut parlé, des messieurs d'en bas admiraient disant: Les théorie
 c'est beau!
 Les éminents artistes furent vivement goûtés.
 
-Le camarade Charles Rappoport nous a fait judicieusement observer que la consultation internationale que
+[p. 27] Le camarade Charles Rappoport nous a fait judicieusement observer que la consultation internationale que
 nous avons reproduite n'aurait pas un caractère scientifique si nous ne reproduisions pas la réponse du citoyen
 Liebknecht, — que nos lecteurs sans doute connaissaient
 les sentiments du citoyen Liebknecht, mais qu'ils ne les
@@ -701,7 +701,7 @@ que je pense. Et après tout, est-ce une affaire étrangère
 pour nous socialistes Allemands, ce qui vous occupe en
 France ?
 
-4: Vraiment, le socialisme est international, et chaque jour
+4: [p. 28] Vraiment, le socialisme est international, et chaque jour
 il le devient davantage. Nous sommes une nation pour nous,
 une même nation internationale dans tous les pays du
 monde. Et les capitalistes, avec leurs agents, instruments
@@ -735,7 +735,7 @@ simplement impossible. Et le malheureux socialiste qui par
 hasard entre dans un tel gouvernement, s'il ne veut pas
 trahir sa classe, est condamné à l'impuissance. La bourgeoisie anglaise a compris cela depuis un siècle, et c'est
 
-une pratique systématique de tous ses gouvernements
+[p. 29] une pratique systématique de tous ses gouvernements
 que le membre le plus radical de l'opposition, qui est te
 assez naïf pour se prêter à ce jeu, est pris dans le gou- \4
 vernement. Il sert comme couverture et désarme ses amis, a
@@ -771,7 +771,7 @@ conclure un pacte avec ce système; il faut rompre, et certes
 ce n'est pas la classe dominante et exploitante qui lui don- FRONE
 nera le coup de grâce. C'est pourquoi l'Internationale a
 
-prêché au prolétariat que l'émancipation des travailleurs ne
+[p. 30] prêché au prolétariat que l'émancipation des travailleurs ne
 peut être que l'œuvre des travailleurs eux-mêmes.
 Sans doute il y a des bourgeois qui, par justice et par
 humanité, se mettent du côté des socialistes, mais ce sont
@@ -813,7 +813,7 @@ possible, selon moi, qu'à la condition que l'on conçoive la
 lutte de classe d'une manière également juste.
 
 (1) Au cinquième cahier, page 9, reproduisant les questions mêmes
-adressées par la Petite République aux militants socialistes intérna-
+adressées par la Petite République aux militants socialistes [p. 31] intérna-
 
 Il y avait un temps où l'on croyait — et bien des socialistes le croient encore — que la révolution sociale résulterait d'une lutte désespérée du prolétariat, misérable et ne
 profitant d'aucune manière des biens que met à notre disposition la civilisation moderne. On admettait que ce
@@ -851,7 +851,7 @@ d'Europe, a le mieux connu les militants internationaux. Mais il est Mu.
 difficile d'atteindre à l'entière exactitude. Et il est plus difficile
 d'éviter les fautes en copiant un journal à rectifier qu'en écrivant soi- Ur,
 même.
-me semble que l'évolution sociale, comme celle de la
+[p. 32] me semble que l'évolution sociale, comme celle de la
 pensée socialiste, qui se rend compte de ce qui se passe, a
 pleinement démontré la fausseté de ces conceptions.
 La révolution sociale ne résultera pas d'une situation
@@ -884,7 +884,7 @@ les socialistes forcent les classes bourgeoises à faire des
 concessions aux classes travailleuses. Mais pour y arriver
 il est nécessaire de cesser de considérer toutes les classes
 
-bourgeoises comme formant un bloc réactionnaire. Il est
+[p. 33] bourgeoises comme formant un bloc réactionnaire. Il est
 nécessaire de classer les groupes selon leur caractère plus
 ou moins réactionnaire, selon leur disposition plus ou
 moins grande à faire des concessions.
@@ -918,7 +918,7 @@ pouvoir exécutif est la conséquence logique et inévitable
 de sa participation aux assemblées législatives. Qui collabore à la confection des lois doit nécessairement s'occuper
 de leur application régulière, doit empêcher la classe domi- a
 
-nante de les interpréter dans son propre intérêt. Personne,
+[p. 34] nante de les interpréter dans son propre intérêt. Personne,
 en effet, ne voudrait nier que la lutte contre Les abus du
 pouvoir, un contrôle rigoureux des actes du gouvernement,
 est autrement utile à la classe ouvrière qu'une critique
@@ -962,7 +962,7 @@ déjà compromis.
 
 Salut fraternel.
 
-DOCTEUR BORIS KRITCHEWSKI
+[p. 35] DOCTEUR BORIS KRITCHEWSKI
 
 Membre de la Rédaction de la revue Rabotcheïe Délo {la Cause
 Ouvrière), organe de l'Union des Socialistes-Démocrates-Russes
@@ -1006,7 +1006,7 @@ dans tous les pays modernes, éclate en France avec le plus
 de violence, parce que nulle part les deux éléments en
 conflit ne sont aussi fortement développés que dans ce
 
-pays. La domination bourgeoise, souveraine ici en fait, la
+[p. 36] pays. La domination bourgeoise, souveraine ici en fait, la
 bourgeoisie ayant éliminé ou absorbé les classes dominantes de l'ancien régime, se heurte d'autant plus violemment à la démocratie, souveraine en droit, et inversement.
 
 Pour parer au choc, la bourgeoisie cherche à s'entourer.
@@ -1046,7 +1046,7 @@ d'intervenir dans les conflits où, comme dans l'affaire
 Dreyfus, les intérêts de la démocratie sont en jeu.
 
 En prenant parti dans l'affaire Dreyfus, le prolétariat a
-lutté contre ses propres ennemis. Et son action était d'autant plus nécessaire que les éléments plus ou moins démocratiques de la bourgeoisie, abstraction faite des intellectuels,
+lutté contre ses propres ennemis. Et son action était d'autant plus nécessaire que les éléments plus ou moins [p. 37] démocratiques de la bourgeoisie, abstraction faite des intellectuels,
 agissant en dehors des partis bourgeois, ont trop longtemps
 déserté leur devoir, ont trop longtemps pensé aux circonscriptions, au lieu de penser aux intérêts véritables de
 la masse égarée.
@@ -1080,7 +1080,7 @@ la lutte politique devient l'affaire et le souci de tous les
 citoyens? Un parti qui fait le mort aux époques troublées
 commet un suicide.
 
-en Force oblige. Les responsabilités d'un parti croissent avec
+en [p. 38] Force oblige. Les responsabilités d'un parti croissent avec
 sa force. Le parli socialiste pouvait, à la rigueur, ne pas
 intervenir ou se montrer hésitant et tätonnant pendant le
 boulangisme, parce que, à celte époque, il ne comptait
@@ -1116,7 +1116,7 @@ le pouvoir ministériel représente l'ensemble de l'ordre capitaliste dont il a 
 parti prolétarien ne saurait, sans renier le principe de la
 lutte de classe, assumer cette charge et cette responsabinus lité-là.
 D'une façon générale, ceux des socialistes qui croient
-une réalisation pacifique et pour ainsi dire subreptice du
+[p. 39] une réalisation pacifique et pour ainsi dire subreptice du
 socialisme peuvent seuls admettre la prise de possession (8
 partielle du pouvoir gouvernemental quelle que soit la si- à
 tuation politique. Je n'en suis pas. Je pense, au contraire,
@@ -1154,7 +1154,7 @@ Dans des conditions normales un ministre socialiste ne
 pourrait que discréditer son parti en des compromissions
 fâcheuses avec les nécessités soi-disant gouvernementales,
 
-expression vague et euphémique pour désigner Les exigences
+[p. 40] expression vague et euphémique pour désigner Les exigences
 de la classe dominante, la sauvegarde des intérêts permanents de la bourgeoisie.
 On a bien vu en France même de simples radicaux, ainsi
 que des cabinets radicaux homogènes, compromettre leur
@@ -1196,7 +1196,7 @@ que le pouvoir bourgeois capitule devant la force socialiste,
 le parti socialiste peut et même, selon les cas, doit prendre
 acte de cette capitulation et faire entrer les siens dans le
 
-gouvernement avec un programme bien défini et adapté
+[p. 41] gouvernement avec un programme bien défini et adapté
 la situation exceptionnelle.
 
 serait oiseux de vouloir indiquer d'avance les traits
@@ -1235,7 +1235,7 @@ les ministres socialistes, entrés au pouvoir pour une tâche
 strictement limitée et avec un programme bien défini,
 devront se retirer aussitôt que la situation sera redevenue
 
-normale ou qu'ils se seront heurtés, dans l'exécution du
+[p. 42] normale ou qu'ils se seront heurtés, dans l'exécution du
 programme élaboré par le parti, à la résistance de leurs
 collègues bourgeois. Des ministres socialistes ne sauraient
 rester au pouvoir une minute de plus que ne l'exige la
@@ -1255,7 +1255,7 @@ l'autre cas, le parti socialiste sortira de l'épreuve ministérielle grandi et 
 Salutations socialistes.
 Boris KRITCHEWSKI
 
-Reims fit asseoir Zachée pendant qu'on emplissait
+[p. 44] Reims fit asseoir Zachée pendant qu'on emplissait
 sa besace.
 Le vieux s'informa de Clément
 Reims lui exprima son inquiétude
@@ -1275,7 +1275,7 @@ tenter par des sons, par des contacts — par des
 parfums. —
 Depuis dix-neuf siècles, ses ancêtres vivent
 
-dans la foi — lui, s'est révolté contrela volonté du
+[p. 45] dans la foi — lui, s'est révolté contrela volonté du
 — Peut-être un jour abandonnera-t-il notre ami- 11008
 tié, comme il a abandonné nos croyances.
 Zachée partit quand sa besace fut pleine, irrité

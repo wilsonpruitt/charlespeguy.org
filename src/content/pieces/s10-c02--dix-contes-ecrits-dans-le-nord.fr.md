@@ -200,7 +200,7 @@ Et nous deux, quand nous avons vu que la douane
 nous voulait, morts ou vifs, nous aurions dû aller nous
 embarquer à Anvers pour l'Amérique.
 
-Les gendarmes belges avaient l'ordre de nous arrêter.
+[p. 17] Les gendarmes belges avaient l'ordre de nous arrêter.
 Pendant trois semaines, le temps de guérir mon frère, de
 ni. il a fallu vivre dans une meule de foin où, plus nous
 “#2 restions, plus le trou que nous agrandissions nous
@@ -231,7 +231,7 @@ ne tenaient pas. On soigna ma jambe cassée à l'hôpital te
 de Lille.
 J'en sortis pour aller au tribunal. Le petit jeune
 
-homme qui écrivait à la fenêtre de la capitainerie, le
+[p. 18] homme qui écrivait à la fenêtre de la capitainerie, le
 ; matin où j'y brisai des vitres, témoigna. Il était très
 rouge et me regardait avec insolence. Je ne lui voulais ee.
 pas de mal moi à ce petit. SHENR
@@ -259,7 +259,7 @@ votre frère. »
 Il se remit à boire sa chope qu'il serraït très fort. Et
 on sentait qu'il avait envie de se battre, ce vieux.
 
-184 uAND Mirza, la chienne noire, mit bas cinq petits,
+184 [p. 21] uAND Mirza, la chienne noire, mit bas cinq petits,
 à madame Courtecuisse, la cabaretière d'Auby, réfléchit à quels clients, les meilleurs buveurs, elle les don- à
 ES nerait, afiligeant sa petite fille Lydie qui voulait tous les
 garder. Alignés sur un banc, elle leur faisait la classe, HAS
@@ -279,7 +279,7 @@ qu'elle chérissait davantage ceux qui restaient, leur (4
 rendait pâle.
 Sa mère, assujettie au comptoir, la surveillait peu, la
 
-petite qui avait éprouvé les farces stupides des ivrognes
+[p. 22] petite qui avait éprouvé les farces stupides des ivrognes
 fuyait le tour des tables, aimait les coins où jouer
 seule; aussi son angoisse était ignorée. Il lui restait
 une chienne dont personne ne voulait; ce dédaïn envers
@@ -326,7 +326,7 @@ Lydie, toute menue, répondait:
 
 Oui, maman, » et joignait gentiment ses mains sur
 
-ses genoux qui tremblaient un peu. Cependant, il fallut
+[p. 23] ses genoux qui tremblaient un peu. Cependant, il fallut
 
 . la gronder pour lui faire manger la soupe et, sitôt;
 soupé, elle eut froid, très froid. On la mit au lit, La
@@ -390,7 +390,7 @@ criant:
 
 PRO on Le:
 
-bêtes comme ça! Qu'il vienne un peu, Coucou; je
+[p. 24] bêtes comme ça! Qu'il vienne un peu, Coucou; je
 parlerai, moi! »
 Coucou vint, le jour même; il lui demanda:
 « Qu'est-ce que tu prends?
@@ -421,7 +421,7 @@ n'aurait pas échangé la bête contre un ballot de point
 , de Malines, rendu franc de droits, à domicile.
 Un beau soir plein d'étoiles que Courtecuisse prome24
 
-1 nait Lydie sur la route de Belgique, des coups de
+1 [p. 25] nait Lydie sur la route de Belgique, des coups de
 revolver claquèrent dans le lointain bleu.
 Trois chiens silencieux, surgissant de l'ombre en
 1 arrière, parurent et disparurent, se ruant dans l'ombre
@@ -451,7 +451,7 @@ enfouit sa charge dans une meule complice. A deux:
 lieues de là, Follette égarée tomba dans un fossé, au;
 bord d'un champ de glaise duveté de blé en herbe.
 
-Ayant de nombreuses fois tenté l'assaut du talus et
+[p. 26] Ayant de nombreuses fois tenté l'assaut du talus et
 retombé au fond, elle en sortit enfin au jour, meurtrie,
 épuisée et chercha le gîte. Être hors la loi, mis à prix,
 de qui la méfiance faisait le salut, elle allait sans plus
@@ -483,7 +483,7 @@ milieu d'elles, un petit frère brun et méchant qui voulait aller et qu'elles r
 Quand la chienne parvint au quartier d'asile, un vieux
 brigadier de douane et un tout jeune préposé en sortaient, venant de perquisitionner.
 
-Les enfants la rabattirent en sens contraire, trop
+[p. 27] Les enfants la rabattirent en sens contraire, trop
 
 avertis pour la porter; il ne fallait pas être secourant un chien de contrebandier. Les douaniers couraient
 
@@ -531,7 +531,7 @@ en tuiles : 1814.
 C'était une vieille petite maison basse en face de la à
 gare. On lorna ce jour-là d'un drapeau neuf qui pendait sur l'entrée sombre où se pressaient des hommes,
 
-De chaque côté de la porte stationnait un groupe qui
+[p. 32] De chaque côté de la porte stationnait un groupe qui
 se prenait de bec avec les arrivants:
 — « Te v'la ti, gros quien! »
 — « Ta point dit à t'femme que t'vené pinter! Ah!
@@ -556,7 +556,7 @@ En réponse au: « Què nouvelles? » cet homme considéré dit::
 et se sauva vers la gare proche où une locomotive sifflait l'arrivée.
 Tiberghien, le propriétaire de l'estaminet n'avait plus
 
-ni cheveux, ni sourcils, ni barbe, sauf, près de l'oreille
+[p. 33] ni cheveux, ni sourcils, ni barbe, sauf, près de l'oreille
 1 4 gauche, une touffe d'une dizaine de poils roux qui inté- (10
 _ressaient comme les survivants d'un grand désastre; il
 Jlouchait sous le rebord d'un chapeau mou cousu à une
@@ -588,7 +588,7 @@ poids du corps sur une jambe. Son père l'apostropha:
 : Le chef de gare, de retour, cherchait son verre. IL
 choisit, à tout hasard, le plus plein; l'ayant vidé il À
 
-afirma fortement qu'il fallait « battre les coqs » tout de
+[p. 34] afirma fortement qu'il fallait « battre les coqs » tout de
 suite, ou on n'y verrait plus clair.
 
 Tiberghien ne décida rien. On n'avait pas encore
@@ -629,7 +629,7 @@ celui de Broutin; puis vint Gilles dit « Tit Bleu un
 à chicoretier aux mains jaunies dans sa profession et
 célèbre pour avoir possédé pendant deux ans le Maître.
 
-coq de Bersée, une bête vaincue seulement au vingt-
+[p. 35] coq de Bersée, une bête vaincue seulement au vingt-
 troisième combat.
 Broutin et « Tit Bleu » se placèrent chacun à une porte
 du parc, les mains nouées sous le poitrail de leur coq à
@@ -661,7 +661,7 @@ pierres précieuses. « Tit Bleu la face collée à la grille
 1 du parc, sifflait vers son coq une note interminable
 comme un coup de vent du soir dans les arbres qui à
 
-plient. Soudain, le chef de gare, un des mieux placés, se
+[p. 36] plient. Soudain, le chef de gare, un des mieux placés, se
 jeta par terre:
 « Bon Dieu! mon train! » y
 On entendait les conducteurs fermer les portières et
@@ -690,7 +690,7 @@ de la main de son maître, il se redressa vaillamment et
 
 A Mine. »
 
-Broutin, jurant comme une fontaine coule, le remit LES
+[p. 37] Broutin, jurant comme une fontaine coule, le remit LES
 dans son sac et en frappa, à toute volée, le mur de la TRUE
 JIlne s'arrêta que lorsque la toile du sac se teignit de: À
 rouge et marqua le mur en lui éclaboussant le visage. RES
@@ -715,7 +715,7 @@ La divine paix des jours qui meurent planait sur le MEME
 Quittantle mur et les pintes, ils se serrèrent à nouveau autour du parc. On apportait d'autres coqs. CE
 
 -5 un bon ouvrier
-3 maisons d'articles de voyage recherchaïent les
+3 [p. 41] maisons d'articles de voyage recherchaïent les
 à apprentis de Victor. C'était un de ces ouvriers a
 
 de qui on dit qu'ils travaillent « en conscience cela
@@ -740,7 +740,7 @@ toque, et dès qu'on le priait de se couvrir, enlevait de
 nouveau ses lunettes.
 - Il lui fallait quelque chose dans les mains. "3
 
-Étant veuf, il prenait place à la table de M. Gossin.
+[p. 42] Étant veuf, il prenait place à la table de M. Gossin.
 IL y avait un fils Gossin, jeune homme célèbre dans les
 cafés, licencié es lettres, qui comptait, à la mort de papa,
 vendre la maison. M. Gossin, aussi bon vivant que son
@@ -770,7 +770,7 @@ Quand le vieil ouvrier eut passé la porte, le jeune
 patron respira copieusement et dit:
 « Enfin je suis chez moi. » La boutique lui semblait
 
-plus large. Les anciens serviteurs, nourris de respect,
+[p. 43] plus large. Les anciens serviteurs, nourris de respect,
 
 finissent par devenir encombrants. Le lendemain, au
 réveil, M. Victor ressentit un malaise étrange, tout nou-
@@ -807,7 +807,7 @@ A la pensée du travail proche, un peu de joie tiède
 - soufla dans l'âme déserte et froide du vieil ouvrier. IL
 rangea là des planchettes, de la toile, des coupes de
 
-… cuiret fabriqua des malles. Le jour du soupirail ne parcourait pas toute la cave et M. Victor devait travailler
+… cuiret fabriqua des malles. Le jour du soupirail ne [p. 44] parcourait pas toute la cave et M. Victor devait travailler
 exactement sous l'ouverture. RES
 Beaucoup de mendiants quêétaiént dans ce quartier.
 pauvre. Le jeudi, on entendait sauter un gros sou
@@ -835,7 +835,7 @@ la famille: le petit dernier. de
 pépia dans le quartier:
 Es « Vous avez vu? C'est des affaires de riches. » “4
 
-Des voyageurs de commerce, en route vers la gare, … es
+[p. 45] Des voyageurs de commerce, en route vers la gare, … es
 s'arrêtaient, flairant la bonne affaire. SE. me
 Bientôt, des gens le pressèrent, criant par le soupi-
 - « Monsieur Victor! Quand commencerez-vous ma
@@ -862,7 +862,7 @@ qu'elles sont en peau de fesse. Cet homme aimait tou-
 fumée de sa pipe:
 « Il faudrait voir à fiche la paix. » 6 À
 
-Il y eut une grande dispute. M. Victor fut traité par "4
+[p. 46] Il y eut une grande dispute. M. Victor fut traité par "4
 toutes les femmes à la fois de vieux rat: à
 « vit dans un trou! Ça n'a pas de linge! »
 Finalement, la blanchisseuse donna congé et M. Victor
@@ -907,7 +907,7 @@ en quête panachait en battant les larges feuilles.
 comme un plumet, apparaissait le « château une RER
 maison blanche à toit d'ardoise. Tout proche, le village CRE
 
-gris couvé par le clocher noir. Des fumées montaient,
+[p. 50] gris couvé par le clocher noir. Des fumées montaient,
 rêveuses, comme quittant la terre à regret. À
 Le temps frais évoquait le désir du coin du feu. On se
 pelotonnait déjà dans le grand regret de l'été fini et le
@@ -938,7 +938,7 @@ timidité réelle, campa son binocle sur son nez de docteur, boutonna ferme sa r
 mène d'intérêt public. — «
 Min poulet, c'est min poulet dit la mère
 
-"4 sigue. « Vous ne prenez rien?.. Allez-vous-en dans vô?
+"4 [p. 51] sigue. « Vous ne prenez rien?.. Allez-vous-en dans vô?
 maison. »
 2 « Grandes Eaux » concevait le monde comme un
 . espace où l'on s'aventure, pas trop loin, pour rapporter:
@@ -970,7 +970,7 @@ chaises noires.
 4 nissée qui collait aux mains et, l'ayant remis, demanda:
 « Qu'est-ce que vous boirez ben?
 
-Quelle vieille! Peut-être n'avait-elle plus de cheveu -
+[p. 52] Quelle vieille! Peut-être n'avait-elle plus de cheveu -
 É mais on n'en savait rien; Son bonnet blanc calé par les.:
 à oreilles lui couvrait le crâne, de la nuque aux sour-*
 cils. Rien à racler sur son maigre visage dur comme
@@ -998,7 +998,7 @@ merle sifla et changea de perchoir. On entendit, net, le
 — « sent si mauvais ici, se plaignit madame du
 Trieux. Allons-nous-en, dites. » Dans le groupe des
 
-es journaliers, un homme se frappait glorieusement la
+es [p. 53] journaliers, un homme se frappait glorieusement la
 poitrine.
 D. — « Mi, je vous dis qu'ils ne peuvent point boire. de
 C'est pas des hommes, ça. Nous au moins, voilà! »
@@ -1030,7 +1030,7 @@ IL défiait le riche que la mère Bousigue, guettant À
 Fatiguée d'énervement, elle s'appuya du dos à la;
 À chaise dont elle tenait le bord. JE
 
-La vieille donnait un litre que le grand blond empoigna. Il dit: « Voilà! » et, campé devant le comptoir
+[p. 54] La vieille donnait un litre que le grand blond empoigna. Il dit: « Voilà! » et, campé devant le comptoir
 emboucha le goulot. À
 Sous la peau de son cou tendue par le renversement
 de la tête on voyait descendre les gorgées. Très rouge, À
@@ -1061,7 +1061,7 @@ dernières gorgées lui remuaïit le torse.
 Ses compagnons le flattaient.;.
 — « Gagné! Voilà un homme! »
 
-Tout bu, il se tordit et mit ses pieds l'un sur l'autre,
+[p. 55] Tout bu, il se tordit et mit ses pieds l'un sur l'autre,
 écrasant celui de dessous. Appuyé des reins au comptoir, il ne s'occupa plus de rien autour de lui.
 4. Madame Bousigue lui ôta la bouteille vide et il tomba
 … lourd comme un mort. #3
@@ -1080,7 +1080,7 @@ pompe: …._
 Plus la peine. C'est de l'eau bénite qu'il lui faut. »
 
 3 une bonne âme
-ONSIEUR de Samer, blond et créé pour le bonheur
+[p. 59] ONSIEUR de Samer, blond et créé pour le bonheur
 FE. des femmes des autres, rendait la sienne malheuk reuse. Il aimait, il chassait, il mangeait. Elle priait.
 Voilà qu'il mourut. Elle pria davantage. Cette âme
 catholique et forte entreprit une œuvre colossale:;
@@ -1100,7 +1100,7 @@ mais chichement. Les bonnes œuvres appauvyrissaient
 : madame de Samer. La politique du curé réprimait les
 récalcitrants. «
 
-Laissez en paix cette sainte femme qui est la Providence du pays. »
+[p. 60] Laissez en paix cette sainte femme qui est la Providence du pays. »
 Elle donnaïit à tous: au pape, aux hautes et grandes
 dames patronnesses, à l'évêque doucereux, au curé
 caressant, au sacristain furtif et aux madrés chemineaux qui se confiaient son adresse pour y venir
@@ -1128,7 +1128,7 @@ recevaient des injures:
 « Sale espèce! Allez-vous-en chez vous! » Et ils les
 rendaient, -
 
-Tous les bandits du département accouraient vers
+[p. 61] Tous les bandits du département accouraient vers
 
 l'auréole éclatante de la Bienfaitrice. Pendant la
 4 messe, on volait dans les maisons. Chaque semaine, les
@@ -1180,7 +1180,7 @@ baronne mangent mon pré. Ses mendiants font s'enfuir
 
 mes pratiques. M'servante m'vole. Et j'vons être vendue.
 
-J'aurons plus de maison. Pourtant, j'ons rèn fait de mal
+[p. 62] J'aurons plus de maison. Pourtant, j'ons rèn fait de mal
 et je suis ben vieille. Y a pas de bon Dieu! »
 
 Le curé l'adressa à madame de Samer qui lui fit l'au- à
@@ -1221,7 +1221,7 @@ Un soir, comme ils étaient tous ainsi bien clos et
 
 l'âme inquiète dans leurs maisons troublées, le village
 
-flamba par les deux bouts. L'odeur de roussi remplis-
+[p. 63] flamba par les deux bouts. L'odeur de roussi remplis-
 ._ sait d'épouvante les paysans réveillés par les hurlements
 7 des mâtins. Ils sortaient sur la route, en linge de nuit,
 3 dans la sueur de leur dur sommeil. Et, sur le pas des
@@ -1255,7 +1255,7 @@ haut, très haut, vers le calme énorme des étoiles. La
 4 grandes oreilles des ânes inquiets marquaient noires
 sur l'incendie rouge. On entendait les coups de trique
 
-surles des bêtes. Les pleurs des enfants,
+[p. 64] surles des bêtes. Les pleurs des enfants,
 
 é sements des femmes, les jurons des hommes variaient
 
@@ -1278,7 +1278,7 @@ des. qu'il mettait à épreuve. me
 
 . Buvons la bière du Nord!
 
-y yNe chaude journée. L'ombre symétrique des peu-;
+[p. 69] y yNe chaude journée. L'ombre symétrique des peu-;
 pliers, traversant la route poussiéreuse, évoquait
 les bâtons que de petits écoliers, qui se mordent les
 
@@ -1314,7 +1314,7 @@ plus étroit du fossé pour sauter vers l'une d'elles quand,
 
 depuis une fois que je l'avais ramené chez lui, ivre à
 
-indigner ses cochons. Se trouver dans cet état et tenir
+[p. 70] indigner ses cochons. Se trouver dans cet état et tenir
 
 quelquefois sur deux pieds le distinguait d'eux qui
 
@@ -1355,7 +1355,7 @@ fléchissaient sous le poids de son grand corps plié aux
 reins. Les bras flottants, il raclait le sol des clous de
 ses semelles et du fer de son bâton.
 
-À L'âme de Vancoppenhole contient encore ceci de gé-
+[p. 71] À L'âme de Vancoppenhole contient encore ceci de gé-
 
 4 néreux: la joie d'offrir à boire. Même lorsqu'il meurt de:
 
@@ -1415,7 +1415,7 @@ son grand dos boucha.
 
 -
 
-toit de tuiles neuves au-dessus duquel se rejoignaient
+[p. 72] toit de tuiles neuves au-dessus duquel se rejoignaient
 les arbres. De tous côtés, la caresse des branches
 venait à elle. Les oiseaux l'entouraient comme une
 proie friande; la grappe lourde d'un vieux poirier
@@ -1450,7 +1450,7 @@ mauves montaient d'une forêt dont on éprouvait, à dis-
 
 . tance, l'horreur sacrée. Adossée aux teintes lilas qui se
 
-dégradaient dans le ciel, elle traçait sur cette mélancolique lumière, l'ondulation noire de ses sommets d'arbres sous lesquels il faisait déjà nuit. Un vent frais,
+[p. 73] dégradaient dans le ciel, elle traçait sur cette mélancolique lumière, l'ondulation noire de ses sommets d'arbres sous lesquels il faisait déjà nuit. Un vent frais,
 courant d'un horizon à l'autre, remua davantage, par
 toute la plaine, les moissons épaisses. Le vol pur des
 hirondelles, en chasse d'insectes, effleurait le remous
@@ -1476,7 +1476,7 @@ précaution, piqua son bâton dans le gravier de la cour
 Derrière lui sortit en dansant un petit homme sans
 . chapeau, coiïffé en nonne par un pan de sa blouse.
 
-Sabrant de la irique, on eût dit qu'il écartait des bêtes. A
+[p. 74] Sabrant de la irique, on eût dit qu'il écartait des bêtes. A
 fit plusieurs fois le tour de Vancoppenhole, l'atteignit
 enfin et s'appuya subitement sur lui. A cette surcharge, À
 le bâton de Vancoppenhole oscilla, faisant crier le
@@ -1507,7 +1507,7 @@ jambons, affirmait évidemment qu'il n'avait plus soif;
 le petit homme moins encore. Celui-ci renonçait à l'idée
 de marcher seul. Il s'aidait sans gêne de son compagnon
 
-et, chaque fois qu'il manquait tomber, tournait vers lui
+[p. 75] et, chaque fois qu'il manquait tomber, tournait vers lui
 
 sa face de joyeux abruti qu'assombrissait une grande
 
@@ -1550,7 +1550,7 @@ disparu.
 4 2419.
 
 4 une ville riche ME REU
-F. A fortune d'Armentières est récente. Elle fait partie A
+F. [p. 79] A fortune d'Armentières est récente. Elle fait partie A
 de ce mouvement de prospérité industrielle qu'ont » suivi les cités du Nord: Roubaix, Tourcoing, et qui fait
 déborder la population de Lille hors des vieilles railles, dans des quartiers de maisons en bois soumis
 : aux servitudes militaires. De temps ancien et jusque
@@ -1570,7 +1570,7 @@ Très peu de gens très riches, beaucoup de gens très
 pauvres, cela faisait une ville productrice, florissante.
 … On disait au loin: « La fortune d'Armentières.. »
 
-; Les petits patrons devenus grands industriels étaient à
+; [p. 80] Les petits patrons devenus grands industriels étaient à
 tous atteints de cette maladie des fortunes jeunes: la
 crainte de mourir de faim. Ils organisaient en conséquence la misère autour d'eux, par l'accaparement du
 bénéfice.
@@ -1595,7 +1595,7 @@ contre-maître. Ils se parlaient. Il la vu se marier richement, prospérer; il a
 que l'autre sa vie riche, et ils ne se sont plus parlé. Le
 fils de l'ouvrier pauvre voit la prospérité du patron
 grandir et sa misère, à lui, succéder à la pauvreté de
-son père. De là, entre le petit nombre de patrons devenus très riches et le grand nombre des ouvriers restés
+son père. De là, entre le petit nombre de patrons [p. 81] devenus très riches et le grand nombre des ouvriers restés
 très pauvres, une jalousie chez ces derniers qui fait
 d'Armentières un ardent foyer de haine. Et cela transforme grève en une luite sans merci, où les passions
 À vieilles et profondes bondissent des cœurs dans les faits,
@@ -1628,7 +1628,7 @@ Le quartier aristocratique des habitations patronales
 est élégant, orné, bâti d'orgueil, chaque villa envieuse
 des autres. On y rencontre des domestiques replets,
 
-bien en chair, et leurs maîtres qui paraissent pres- #50
+[p. 82] bien en chair, et leurs maîtres qui paraissent pres- #50
 que aussi bien nourris: des êtres d'abondance, des
 fleurs de luxe. Voulez-vous voir le fumier qui leur: À
 donne tant de vie? Traversez la Lys. De la Grand Place
@@ -1659,7 +1659,7 @@ brise avec entrain dès que l'exemple est donné. Ils
 détruisent les biens acquis à l'aide et sous les yeux de;
 la race misérable; ils brisent les vitres en passant, les
 
-volets quand ils s'arrêtent, toute la maison du riche
+[p. 83] volets quand ils s'arrêtent, toute la maison du riche
 lorsqu'ils y entrent.
 
 Selon la coutume du Nord, où l'abri contre le soleilet à
@@ -1711,7 +1711,7 @@ toute la largeur de la rue, la croupe des chevaux frôlant
 L. le mur des maisons. Quand les soldats mettent sabre
 au clair, la foule est loin, disséminée en une galopade à
 
-furieuse de ses gros souliers, parmi les courettes, dans
+[p. 84] furieuse de ses gros souliers, parmi les courettes, dans
 les corons sombres dont les petits rideaux blancs
 cachent des têtes émues et narquoises.
 Ils fuient devant le soldat, mais ne le haïssent pas.
@@ -1738,7 +1738,7 @@ reluisant: quelqu'un de ces petits hussards qui ont l'air
 de dames déguisées. Et, naturellement, un patron.
 Quinze jours après, un dimanche, au sortir de la
 gare d'Armentières, je fus content du silence des rues.
-J'y avais tellement entendu le bruit des sabots des chevaux qui chargeaient et les gros souliers en fuite. Soude guenilles, quittèrent le mur où elles s'appuyaient et
+J'y avais tellement entendu le bruit des sabots des chevaux qui chargeaient et les gros souliers en fuite. [p. 85] Soude guenilles, quittèrent le mur où elles s'appuyaient et
 me demandèrent l'aumône avec ardeur. L'une avait
 les cheveux tirés sur la nuque par un nœud de ruban
 rouge devenu corde, et cela faisait paraître énorme le
@@ -1778,7 +1778,7 @@ deux sous et dit:
 
 La voyant traverser la chaussée vers un monsieur
 
-è. mieux vêtu que moi, elles me quittèrent pour parvenir Le
+è. [p. 86] mieux vêtu que moi, elles me quittèrent pour parvenir Le
 à avant elles auprès de lui. à 1 NI
 . Maintenant, dans la rue silencieuse, venaient de loin. …
 en loin des couples de filles mal habillées d'étoffes pro-
@@ -1811,7 +1811,7 @@ de scie. Tout en haut, il en demeurait une entière..
 Dimanche, les feux éteints, lon voyait, ainsi qu'en
 temps de grève, toutes les cheminées sans fumée.
 
-Comme les pavés encore disséminés étaient boueux par
+[p. 87] Comme les pavés encore disséminés étaient boueux par
 ce temps mou, et que les enfants portaient leurs pauvres belles petites affaires du dimanche, ils n'osaient
 toucher aux grosses pierres et les regardaient avec
 désir et regret. Elles sont hostiles, ces longues rues de
@@ -1858,7 +1858,7 @@ possible des chevaux dont on entendait grandir le cré-;
 
 comme une fissure.
 
-Devant nous, dans le cadre de la devanture, parut au
+[p. 88] Devant nous, dans le cadre de la devanture, parut au
 3 milieu de la rue, d'un vide de gouffre, la cuirasse étincelante d'un officier. Les rideaux de l'estaminet, soulevés
 à devant les têtes pâles, tombèrent tous. Parmi l'éparpillement des pavés, les cavaliers avançaientsau pas,
 guidant les bêtes avec soin. Ils tenaient toute la rue
@@ -1888,7 +1888,7 @@ sourcils, dit:
 — Si on n'avait rien cassé, on n'aurait rien des
 Ils crachèrent et se remirent à sucer le long tuyau
 
-blanc de leur pipe. Le tour des tables fumait comme un
+[p. 89] blanc de leur pipe. Le tour des tables fumait comme un
 chaudron de soupe, et l'air était tout bleu.
 
 — À c't heure, tout le monde est en dettes, et ils sont
@@ -1923,7 +1923,7 @@ des corbeaux. Et, de nouveau, la face fermée des
 petites maisons. Oh! cette misère enclose dans des
 
 1 dix contes es: je
-rideaux blancs! Il passait toujours des « coqueleux »
+[p. 90] rideaux blancs! Il passait toujours des « coqueleux »
 triomphaux et stupides, qui parlaient orgueilleusement
 des bêtes qu'ils menaïent mourir. J'entrai, par un passage étroit, dans une courette bordée de corons. Entre
 or, ces murs, on se sentait comme dans un trou, mais on
@@ -1957,7 +1957,7 @@ laquelle soufflait le grand vent des plaines. Et je ne
 
 À l'oublierai de ma vie.
 
-AUVRE homme. Les chiens et les enfants le poursui1% vaient car il ne ressemblait pas à tout le monde.
+[p. 93] AUVRE homme. Les chiens et les enfants le poursui1% vaient car il ne ressemblait pas à tout le monde.
 sa grande maigreur. Dans les bourgs où les gens s'ennuient et s'agacent, il y a souvent un Maudit qui soulage la méchanceté publique et vit parmi les morsures à
 et les coups de pierres.
 Des haines anciennes et durables poursuivaient Sac
@@ -1973,7 +1973,7 @@ pu répéter.
 Il distribuait pour lui des bulletins de vote à la porte
 de la mairie et buvait avec enthousiasme à la santé
 
-de ses Éternels Principes, proclamés sur afliches
+[p. 94] de ses Éternels Principes, proclamés sur afliches
 rouges.
 Dans les batailles d'après le scrutin, autour des cafés
 
@@ -2008,7 +2008,7 @@ de leurs malles.
 Placide décidait: « Tu n'allumeras plus le poêle. ».
 Alors, Sac d'Os se cramponnait à la route, craquait ses
 
-pauvres vieux dans leur sac de vieille peau, et atteignait l'étage, rompu par ce labeur formidable. Il achetait, à ce prix, le droit d'allumer le feu. Il avait toujours
+[p. 95] pauvres vieux dans leur sac de vieille peau, et atteignait l'étage, rompu par ce labeur formidable. Il achetait, à ce prix, le droit d'allumer le feu. Il avait toujours
 froid. Cela permettait à Placide, un garçon joufflu qui
 portait la tête à gauche et fauchait des deux pieds vers Din
 la droite, de rester couché le matin, une demi-heure à
@@ -2036,7 +2036,7 @@ fumait pas. Sac d'Os, traité d'incendiaire, fut menacé
 de contravention. IL y eut même des gens pour prétendre l'arrêter, mais on ne le fit pas.
 Or, il arriva que Sac d'Os hérita. Il avait, du côté
 
-d'Houplines, un petit rentier de frère qui, malgré sa
+[p. 96] d'Houplines, un petit rentier de frère qui, malgré sa
 piété, mourut sans onction et intestat, parce que subitement. Ainsi Sac d'Os dépouilla l'Église et cependant
 devint cher au curé de son pays qui entreprit d'avoir
 plus de chance que son collègue et de ramener à une
@@ -2069,7 +2069,7 @@ pas de préférence.
 payer, du bon argent. » Il frappait le marbre d'une
 pièce de vingt sous. Stimulé par sa patronne, Placide
 accourait, oblique de stupéfaction; les portes étroites
-semblaient l'avaler de travers et, d'un côté, il s'y embarrassait les pieds pendant que, de l'autre, il les frappait
+semblaient l'avaler de travers et, d'un côté, il [p. 97] s'y embarrassait les pieds pendant que, de l'autre, il les frappait
 du front.
 
 Aussitôt servi, Sac d'Os abritait son verre de la main
@@ -2102,7 +2102,7 @@ gendarmerie, qui buvait en face, à l'enseigne:
 « Allons tous chez Piévrel »
 
 Témoin de l'indignation des gens considérés de la
-commune contre ce vieillard de réputation épouvantable, il l''empoigna et demanda de l'aide car il se faisait traîner. Zoulou s'offrit. Le tenant serré, ils traversèrent le bourg où les gens endimanchés s'appelaient
+commune contre ce vieillard de réputation épouvantable, il l''empoigna et demanda de l'aide car il se [p. 98] faisait traîner. Zoulou s'offrit. Le tenant serré, ils traversèrent le bourg où les gens endimanchés s'appelaient
 de porte en porte:
 
 Les enfants peuplaient les rues par ce temps sec.
@@ -2115,7 +2115,7 @@ Sébastien Lenne, traqué à merci, aurait besoïn de lui
 pour arranger son affaire, sa vilaine affaire.
 
 la plus grande canaille de la terre
-OURNES, c'est un « tout petit pays » dans le Nord;
+[p. 101] OURNES, c'est un « tout petit pays » dans le Nord;
 ses maisons basses semblent en prière autour du
 clocher. On en sort pour se perdre dans la plaine vaste
 où d'autres villages sont tapis au ras du sol. L'horizon à
@@ -2138,7 +2138,7 @@ Blondeau, « si ce n'était Siméon Leru, la plus grande
 canaille de la terre ».
 Ce fut un enfant blond fièrement vif à la maraude.
 
-un Surpris, il filait plus vite que les pierres qu'on lui jetait.:
+un [p. 102] Surpris, il filait plus vite que les pierres qu'on lui jetait.:
 Un peu avant l'âge, il se méla de trousser les fille
 ‘émerveillées par ses cheveux frisés et la brutalité splen
 y à dide de son rire à belles dents. Sauf faire le cog, rien Ds:
@@ -2171,7 +2171,7 @@ PAtAt Le front bas et les poings levés, il s'élança, criant:
 « Tonnerre de Dieu! Le premier qui m'em... je lui
 rentre dedans! »
 
-Fe. Ceux qui étaient là s'enfuirent raconter leur épou_ vante et sa maison inspira la terreur. Le buraliste chuchota qu'il avait écrit deux fois à mademoiselle Char-;
+Fe. [p. 103] Ceux qui étaient là s'enfuirent raconter leur épou_ vante et sa maison inspira la terreur. Le buraliste chuchota qu'il avait écrit deux fois à mademoiselle Char-;
 À lotte Rey, à Saint-Lazare et sans recevoir de réponse.
 1% Fatiguée de le nourrir, sa mère lui dit qu'on embaull chaït dans le canton de Pont-à-Marcq, mais travailler
 ï aux champs lui répugnait::
@@ -2209,7 +2209,7 @@ auprès de madame qui courut elle-même mettre Siméon
 
 à la porte.
 
-Traversant le salon devant elle qui le chassait, il prit #4
+[p. 104] Traversant le salon devant elle qui le chassait, il prit #4
 ) une coupe parmi les bibelots et dit:
 « Vous n'avez pas besoin de ça? » Du
 — « Je vais appeler monsieur! » à Ru.

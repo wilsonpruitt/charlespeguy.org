@@ -371,7 +371,7 @@ Quand je te possédais, j'étais le roi d'un rêve:
 Garnier.
 
 les sonnets de Shakespeare Fra
-Quand tu croiras venu le moment du mépris, À
+[p. 126] Quand tu croiras venu le moment du mépris, À
 Jetant à ton dédain mon mérite en pâture,
 J'enrèôlerai pour toi mon amour aguerri,
 ) Afin de me prouver la vertu du parjure. À
@@ -386,7 +386,7 @@ Et qui font mon amour doublement triomphante.
 : L'amour t'a fait mon maître: un signe de ton doigt,
 À Et je prends tous les torts pour exalter ton droit.
 
-Dis que tu m'as quitté pour tel de mes forfaits,
+[p. 127] Dis que tu m'as quitté pour tel de mes forfaits,
 Et, pour toi, je me mets à noircir cette offense
 Montre mon pas boiteux et je boite à jamais,; à de
 Sans faire à tes assauts un semblant de défense.
@@ -402,7 +402,7 @@ En ton nom, je me livre une guerre à toujours, à
 ( Ne devant plus, pour qui tu hais, nourrir d'amour.
 
 les sonnets de Shakespeare TÉÉTRUTE
-Si tu dois me haïr, hais-moi maintenant même,
+[p. 128] Si tu dois me haïr, hais-moi maintenant même,
 Maintenant que le monde est ligué contre moi
 Sers sa colère et courbe-moi d'un coup suprême À
 Sans vouloir relancer ta victime aux abois.
@@ -418,7 +418,7 @@ Et le flot douloureux qui monte dans mon cœur, à
 Toi perdu, n'est pas même un semblant de douleur!
 
 LA l'éutil F'NTFARI
-Les uns mettent leur gloire en leur haute naissance,
+[p. 129] Les uns mettent leur gloire en leur haute naissance,
 , D'autres en leur argent, la force de leur corps, SAME
 Ou dans leurs vêtements, dernière extravagance,:
 Leurs faucons ou leurs chiens, leurs chevaux ou leurs cors.
@@ -434,7 +434,7 @@ m'a rendu plus fier que faucons et cavales, LE
 à Mon unique misère est que tu peux te plaire
 À te reprendre, à me laisser à ma misère !
 
-tous tes efforts pour te ravir à moi:
+[p. 130] tous tes efforts pour te ravir à moi:
 Tu m'appartiens, Ami, pour le bail de la vie.
 É Ma vie est suspendue au geste de ta foi, à
 Et le même moment verra leur agonie!
@@ -449,7 +449,7 @@ Quand ta révolte abîme à tout jamais mon sort.
 Mais il n'est front si pur qui ne craigne une tache
 Tu peux m'être infidèle, et sans que je le sache.
 
-à: AN ait
+à: [p. 131] AN ait
 
 Il me faut vivre en te croyant toujours fidèle, a
 Comme un mari trompé; dans les yeux de amour?
@@ -466,7 +466,7 @@ Tes yeux seraient jamais qu'un hymne de douceur. Mn!
 À Traîtresse est ta beauté comme la pomme d'Eve, AN
 14. Sites vertus, au ciel de tes yeux ne s'élèvent!
 
-qui sont équipés pour la guerre du mal, or.
+[p. 132] qui sont équipés pour la guerre du mal, or.
 Et ne font jamais rien des armes qu'ils aiguisent,
 Qui consument les cœurs mais restent de cristal,
 je D'amiante et de glace aux ardeurs qu'ils attisent;
@@ -482,7 +482,7 @@ Le plus doux miel toujours devient le plus acide; *.
 Pourri, le lis bien plus que la ronce, est fétide.
 ne Net fil
 
-Ton doux philtre ennoblit jusqu'à cette impudeur: NAT
+[p. 133] Ton doux philtre ennoblit jusqu'à cette impudeur: NAT
 Qui, pareille au cancer des roses consumées, Ne
 Infeste la beauté de tes gloires en fleur!
 Ah! de quel nard suave est ta honte embaumée!
@@ -499,7 +499,7 @@ Mal manié, l'acier s'émousse et perd son fil. A
 
 8 4 les sonnets de Shakespeare
 
-À « Son crime est la jeunesse et le sang qui se joue. »
+[p. 134] À « Son crime est la jeunesse et le sang qui se joue. »
 « Sa grâce est la jeunesse et les jeux éperdus.
 Et sa grâce et son crime, on les aime, on les loue,
 Car tu fais de ton crime une grâce de plus. "1
@@ -514,7 +514,7 @@ Que d'éblouis tu traînerais à tes genoux! Je
 A Ne le fais plus, Ami; préserve ta mémoire:
 1 "0 Tout ton être étant mien, mienne est aussi ta gloire.
 
-4 à disparu, soleil des jours aïlés qui passent, Le
+4 [p. 135] à disparu, soleil des jours aïlés qui passent, Le
 L'absence est descendue en moi comme un hiver.
 Quel décembre partout et quel désert de glace!: HU.
 Quelle nuit en mes yeux et quel gel en ma chair!
@@ -530,7 +530,7 @@ Ou s'il chante, ce sont des chansons qui gémissent: nn:
 Ni Sentant passer l'hiver, les feuilles en pâlissent.
 
 ; MCE les sonnets de Shakespeare TA
-VER Loin de vous, quand les fleurs du printemps se déclosent,
+[p. 136] VER Loin de vous, quand les fleurs du printemps se déclosent,
 Quand Avril, émaillé de somptueux atours,
 Met âme de jeunesse au cœur ému des choses, Don
 ni Et danse aux bras rieurs d'un Saturne moins lourd, Ne
@@ -548,7 +548,7 @@ Mais c'est toujours l'hiver, à cher, en votre absence.
 
 LATIN
 
-Je gronde, en mon regret, la violette osée: PRO
+[p. 137] Je gronde, en mon regret, la violette osée: PRO
 « suave friponne, où pris-lu ces parfums
 Sinon dans les soupirs de mon Amour lésée? il
 Et la pourpre fierté de ce fard diaprun à
@@ -564,7 +564,7 @@ A. Un chancre justicier à mort ronge son cœur. (
 ‘il J'en vois mille et toujours je reconnais en elles
 Et coupables parfums et couleurs criminelles. non
 
-peux-tu laisser dans un si long oubli
+[p. 138] peux-tu laisser dans un si long oubli
 Ce qui donne à tes vers toute leur énergie?
 
 « Épuiser tes transports en des chants avilis?
@@ -581,7 +581,7 @@ ai Et livre à l'univers qui rit le Temps livide!
 Sème plus de lauriers qu'il n'épand de fléaux
 ue: Sur eux s''émoussera le tranchant de sa faulx! RENE,
 
-Tu négligeas le vrai qu'empourpre la beauté: À ne
+[p. 139] Tu négligeas le vrai qu'empourpre la beauté: À ne
 Du vrai comme du beau mon amour est la châsse; ù ai
 Avec eux il t''enferme, et c'est ta dignité, ‘is
 Peut-être réponds-tu: « Quel besoin de peinture Au jun:
@@ -595,7 +595,7 @@ Glorieux en des jours qui sont à naître encor!
 Viens faire ton office, et laisse-moi t'apprendre
 ï A le dresser en pied dessus sa propre cendre. PEL
 
-Plus débile à tes yeux, plus forte est mon amour;
+[p. 140] Plus débile à tes yeux, plus forte est mon amour;
 J'aime aussi chaudement sous plus froide apparence
 Qui publie en tous lieux son cœur et ses discours
 de Trafique en amitié comme un autre en finance.
@@ -611,7 +611,7 @@ Un: Comme le rossignol qui craint par ses concerts
 De lasser un ami, moi je suspends mes vers.
 PENSE
 
-Hélas! quels pauvres fruits produit ma triste Muse!
+[p. 141] Hélas! quels pauvres fruits produit ma triste Muse!
 ù Elle eut, pour étaler l'orgueil de ses couleurs,
 Un modèle parfait; et lui, tout nu, sans ruse, ‘ri
 De mes éloges peints surpasse la splendeur!
@@ -625,7 +625,7 @@ Est de dire en chantant ta grâce et tes talents!
 C'est un rien, c'est un rien qui dans mes vers s'enchâsse,
 pi: Au prix du vrai vivant que tu vois en ta glace.
 
-4 de. moi, mon bel Ami, tu ne saurais vieillir: il
+4 [p. 142] de. moi, mon bel Ami, tu ne saurais vieillir: il
 La beauté qu'en tes yeux mes yeux avaient surprise
 Autrefois, reste entière; et je vis assaillir
 L'orgueil feuillu de trois étés par l'âpre brise;
@@ -641,7 +641,7 @@ Je tremble et je l''évoque, à siècle à naître encor:
 
 à à PUR
 
-N'allez pas regarder comme une idolâtrie (tt
+[p. 143] N'allez pas regarder comme une idolâtrie (tt
 Mon amour, ni l'aimé comme idole d'autel, “jo ni
 Parce que tous mes chants, ma voix jamais tarie {Sri
 Monte au même être, unique, immuable, éternel. À
@@ -658,7 +658,7 @@ Triple sujet qui m'ouvre horizons merveilleux.
 Jamais sur un seul chef n'ont tressé leur couronne! y
 
 les sonnets de Shakespeare
-Dedans les chroniqueurs des âges en-allés!
+[p. 144] Dedans les chroniqueurs des âges en-allés!
 
 Luisent les médaillons de très gentes figures
 ; Leur beauté réchauffante embellit ces vieux lais
@@ -677,7 +677,7 @@ Pour voir sommes tout yeux, mais sans voix pour l'éloge.
 
 INTERPRÉTATION
 
-Ni l'effroi de mon cœur, ni l'âme prophétique
+[p. 145] Ni l'effroi de mon cœur, ni l'âme prophétique
 Du monde méditant l'avenir en chemin (1
 Ne sauraient limiter mon bail d'amour unique,
 Gage fatal promis aux ordres du Destin! CH:
@@ -692,7 +692,7 @@ Mais respecte l'auteur de ces humbles sonnets.
 Le bronze écussonné des tombes écroulées
 Passe, et toi, dans ces vers, gardes ton mausolée!
 
-be. Tout émoi du cerveau que l'encre peut trahir
+[p. 146] be. Tout émoi du cerveau que l'encre peut trahir
 T'a montré mon esprit, son vrai fil et sa trame.
 À Quel mot neuf reste encore et quel nouveau soupir
 Pour révéler ton cœur ou le fond de mon âme?
@@ -707,7 +707,7 @@ Il prend même le Temps pour esclave et pour page.
 Pour lui, dans les vaincus de l'âge ou de la mort
 Vibre le premier rais de l'amour toujours fort, ‘+0
 
-( mon cœur fut perfide, oh! ne le dis jamais: 51008
+[p. 147] ( mon cœur fut perfide, oh! ne le dis jamais: 51008
 L'absence peut pâlir mais non glacer la flamme. 4 ni
 Je ne puis renoncer à l'être que j'aimais; À
 Je vis en toi: le corps peut-il bannir son âme?
@@ -724,7 +724,7 @@ Et ce vaste univers est un rien à mes yeux
 À Toi seule y vit, ma Rose, et c'est tout sous les cieux!
 
 4) les sonnets de Shakespeare
-ne Hélas! il est trop vrai, je dus courre en tous lieux,
+ne [p. 148] Hélas! il est trop vrai, je dus courre en tous lieux,
 Vendre l'âme au rabais et fouiller ma pensée
 Au sang, et, vil bouffon, pitre facétieux,
 Navrer d'amours nouveaux l'ancienne amour blessée!
@@ -739,7 +739,7 @@ De l'ancienne amitié divine et triomphante!
 À Tout grands et tout aimants ouvre-moi tes deux bras
 Et sur ton cœur me presse, à mon dieu d'ici-bas!
 
-Ù Oh! pour l'amour de moi, provoque la Fortune, il
+Ù [p. 149] Oh! pour l'amour de moi, provoque la Fortune, il
 Qui seule m'imposa ce coupable trafic,: ‘+4
 Sans me laisser pour vivre, en sa basse rancune,
 Qu'un public baillé par les mœurs du publie!
@@ -754,7 +754,7 @@ Et nul fouet trop cuisant pour cette guérison.
 pe] Pitié donc, cher Ami, car cette pitié même
 Est assez pour sauver celui qui toujours l'aime. (00
 
-ÎTa pitié, ton amour comblent la marque infâme À
+[p. 150] ÎTa pitié, ton amour comblent la marque infâme À
 5} Que creusa le scandale au front de ton ami;
 1 Qu'importe donc qui me maudit ou qui m'acelame
 De Si tu remplis d'un sang pourpré mon cœur blêmi?
@@ -769,7 +769,7 @@ Se ferment au flatteur comme au censeur infime! ATAUe
 Ent Tu plonges en mon sein des racines si fortes LUE À
 LA Que, hors toi, la nature entière est une morte! ‘#4
 
-nil Mes yeux, quand je m'éloigne, en mon esprit habitent, DL.
+[p. 151] nil Mes yeux, quand je m'éloigne, en mon esprit habitent, DL.
 Et le sens qui me guide, aux trois quarts déréglé, TU Ni #1
 De sa tâche diverse à grand peine s'acquitte: RER
 Il semble toujours voir, mais il est aveuglé.
@@ -784,7 +784,7 @@ La corneille ou le cygne: il leur donne tes traits! à LA
 Mon vrai cœur, débordant de ta vive lumière, pie
 Trop sincère, a rendu mes regards peu sincères.
 
-Bal Vous ayant pour couronne, est-ce que mon esprit À
+Bal [p. 152] Vous ayant pour couronne, est-ce que mon esprit À
 Boit à longs traits la mort des rois, la flatterie?
 Dirai-je que mes yeux, du seul vrai tout épris, ni.
 ha: Doivent à votre amour cette étrange alchimie de,
@@ -800,7 +800,7 @@ Ne Et prépare à son goût la coupe enchanteresse! te
 S'il y trouve un poison, mes yeux amourachés
 Sont les premiers à boire, — et moindre est mon péché.
 
-Quand ils te murmuraient que mon amour grandie DELL
+[p. 153] Quand ils te murmuraient que mon amour grandie DELL
 Ne croîtrait jamais plus, ils te mentaient, mes vers.
 Pouvait-elle juger, ma pensée enhardie,
 Qu''à mon flambeau luirait plus tard un feu plus clair? 11608
@@ -816,7 +816,7 @@ Couronnant le présent et voilant l'avenir!
 Je ne pouvais, Ami, — car l'amour c'est l'aurore — ‘oi
 Donner pleine croissance à ce qui croît encore!
 
-Non! il n'est point d'obstacle à l'union des âmes
+[p. 154] Non! il n'est point d'obstacle à l'union des âmes
 “15 Et des sincérités! L'amour n'est pas l'amour:
 É S'il penche à la nuit sombre où penche l'autre flamme, à
 Si, la voyant pälir, il pâlit à son tour.
@@ -831,7 +831,7 @@ ne. Il s'avance inchangé jusqu'au bord du chaos!
 mer Ici-bas, si ma foi devient une hérésie, À
 Jamais on n'eut d'amour! ni moi de poésie!
 
-Formulez vos griefs: c'est vrai, je fus avare
+[p. 155] Formulez vos griefs: c'est vrai, je fus avare
 En payant de retour vos bienfaits opulents; 1 {11
 Je désertai l'amour où toutes les amarres TES
 De la vie attachaient mon esquif vacillant.
@@ -847,7 +847,7 @@ Que prouvait mon appel? — Il voulait, sans offense, ne
 Éprouver votre amour, sa force et sa constance!
 
 nue les sonnets de Sha tespeure "IR
-Li: L'homme, pour relever son appétit baissant,
+[p. 156] Li: L'homme, pour relever son appétit baissant,
 é À 4 Excite son palais de condiments acides;
 VIS Pour tenir à l'écart de ses sens languissants
 ni Le mal qui les guettait, au mal il se décide..
@@ -862,7 +862,7 @@ Cherchant en la faiblesse une aise à leur puissance.
 : 34 Et de là j'ai tiré la leçon qui m'absout:
 Remèdes sont poisons quand on souffre de vous. h).
 
-Je me suis abreuvé des larmes de sirène
+[p. 157] Je me suis abreuvé des larmes de sirène
 Que distillaient les flancs d'alambies infernaux!
 La haine armant l'amour, l'amour armant la haine, À
 J'ai perdu, croyant vaincre en ces sanglants assauts!
@@ -878,7 +878,7 @@ Se redresse plus bel et plus fort, jusqu'aux cieux! rURRR
 Repoussé, je reviens à mon amour suprême
 Et récolte trois fois ce que la douleur sème. A
 
-Que vous me fûtes traître, Ami, me rend heureux::
+[p. 158] Que vous me fûtes traître, Ami, me rend heureux::
 L'incisive douleur qui m'entra jusqu'à l'âme
 A sous mon péché courber mon front poudreux,
 Point n'ayant nerfs d'airain martelés à la flamme. à
@@ -893,7 +893,7 @@ Le baume humble et cordial qui ferme les blessures!
 ___. Nos deux crimes pareils ont müri des moissons mu.
 Où nous puisons tous deux une juste rançon.
 
-Il est mieux d'être vil que d'être estimé vil,
+[p. 159] Il est mieux d'être vil que d'être estimé vil,
 ù Quand on voit le néant prendre manteau de vie,
 Quand on voit condamner, au nom d'un vain péril,; DRE:
 Un plaisir juste et non par soi, mais par l'envie!
@@ -908,7 +908,7 @@ Ma vie, en traversant leur cœur vil, se gangrène! AU.
 A moins ce cœur vil ne soit celui du monde
 ; Et que le mal soit roi, roi d'un royaume immonde!
 
-Ce cahier, ton présent, demeure en ma mémoire
+[p. 160] Ce cahier, ton présent, demeure en ma mémoire
 
 D. Gravé par le burin de l'immortalité: à
 Sur ton humble crayon je gagne la victoire:
@@ -931,7 +931,7 @@ Garder cette aide morte eût été faire croire
 
 Qu'un lâche oubli pouvait envahir ma mémoire.
 
-Jamais tu ne pourras te vanter que je change! LA
+[p. 161] Jamais tu ne pourras te vanter que je change! LA
 pyramide, à Temps, que d'un nouvel effort
 Toujours tu rebâtis, n'a pour moi rien d'étrange: 4 Ne
 Rhabillage piteux d'un éternel décor!
@@ -947,7 +947,7 @@ Moi, je fais le serment de demeurer fidèle, RL”
 Fidèle malgré toi, malgré ta faulx cruelle!
 
 1108 ( les sonnets de Shakespeare
-Si mon amour n'était que l'enfant des grandeurs,
+[p. 162] Si mon amour n'était que l'enfant des grandeurs,
 Bâtard de la Fortune, il deviendrait, sans père,
 Le serf du Temps, de ses mépris, de ses faveurs,:
 Herbe qu'on foule aux pieds, pauvre fleur éphémère!
@@ -962,7 +962,7 @@ Il se dresse, tout seul, politique accompli,
 J'en appelle aux amours bouffons de notre temps
 È Dont la mort est un bien, fauchant des jours méchants.
 
-A quoi me servirait de tenir le dais rouge ait
+[p. 163] A quoi me servirait de tenir le dais rouge ait
 Et par de tels dehors d'honorer tes dehors? "hi
 De bâtir « pour jamais » une base qui bouge
 DE Et s'effondre aussi vite, Ami, qu'un vain décor?
@@ -977,7 +977,7 @@ Sur le don mutuel de notre être total! FA:
 Arrière, délateur! Plus une âme sincère
 Est en butte à tes coups, plus elle se libère!
 
-DOLESCENT aimé, qui tiens en ton pouvoir à
+[p. 164] DOLESCENT aimé, qui tiens en ton pouvoir à
 L'Heure et le sablier du Temps, fragile et noir;
 Ton déclin même est une aurore, et, fleur suave
 Tu t'ouvres, quand se clôt le cœur de ton esclave;
@@ -990,7 +990,7 @@ Trésor qu'elle conserve, hélas, non pour toujours:..
 Il peut tarder, mais il viendra le jour peu tendre
 Où, pour avoir quitus, il lui faudra te rendre!
 
-É. brune, aux yeux de tous, jadis, passait pour laide.
+É. [p. 167] brune, aux yeux de tous, jadis, passait pour laide.
 Belle, on lui refusait le titre de beauté; (UT
 Mais la brune à présent à la blonde succède: ‘Si
 
@@ -1007,7 +1007,7 @@ Calomniant le vrai de leur vérité feinte.
 
 Que désormais le Beau doit porter leur couleur.
 
-UAND tu viens, ma Musique, aux lamelles bénies À
+[p. 168] UAND tu viens, ma Musique, aux lamelles bénies À
 Du berçant virginal promener tes doigts blancs,
 Et de ses fils d'argent tirer des harmonies
 
@@ -1030,7 +1030,7 @@ Verse à ces impudents le lait dont-tu me sèvres,
 
 Réserve-leur tes doigts, mais livre-moi tes lèvres! Hi,
 
-qui se dépense en un désert de honte
+[p. 169] qui se dépense en un désert de honte
 
 Voilà la passion: avant d'agir, elle est
 Désir honni, sanglant, parjure et qui vous dompte ner
@@ -1046,7 +1046,7 @@ Félicité qui passe et, passée, un enfer!
 Personne ne sait fuir — quand tous savent ce drame—
 ) Le ciel qui nous conduit au tourment de ces flammes!
 
-JL: soleil luit plus vif que l'œil de ma maîtresse;
+[p. 170] JL: soleil luit plus vif que l'œil de ma maîtresse;
 Et sa lèvre est d'un rouge humble au prix du corail;
 Si le blanc c'est la neige, alors, je le confesse,
 Le satin de ses seins n'est qu'un sombre camail.
@@ -1062,7 +1062,7 @@ Elle, foule en marchant le sol de nos chemins.
 Et pourtant, par le ciel, mon amante est plus rare
 à Que les tristes objets qu'à tort on lui compare!
 
-Belle ou non, tu régis mon empire en tyran,
+[p. 171] Belle ou non, tu régis mon empire en tyran,
 Tout comme une beauté fière, arrogante et dure; Ne.
 Tu sais que pour mon pauvre cœur idolâtrant (eh
 Il n'est gemme ici-bas et plus chère et plus pure.
@@ -1079,7 +1079,7 @@ Noire en rien ne te vois sauf peut-être en ta vie,
 ; Et c'est de là, je crains, que sort la calomnie, ne.
 
 148 les sonnets de Shakespeare
-J'aime tes yeux et tes chers yeux, comme en pitié:
+[p. 172] J'aime tes yeux et tes chers yeux, comme en pitié:
 Des tourments que m''inflige une àme dédaigneuse, "4
 Jetant sur ma douleur leur sanglante amitié,
 Se sont vêtus de noir ainsi que des pleureuses.
@@ -1094,7 +1094,7 @@ Le deuil et la pitié parent ta grâce altière.
 si Oh, lors! je jurerai que noire est la Beauté
 “1 Et que, sans ta couleur, on n'est qu'indignité!
 
-Que maudit soit le cœur qui fait gémir mon cœur
+[p. 173] Que maudit soit le cœur qui fait gémir mon cœur
 Saignant pour moi, pour mon Ami, double carnage!
 N'est-ce assez que je sois en butte à tes fureurs,
 Sans que mon doux aimé souffre ton esclavage?
@@ -1122,7 +1122,7 @@ Pour moi qui l'ai perdu par un indigne abus. [40
 A Je l'ai perdu, sans me reprendre, ample faillite: “4
 "à Il a payé ma dette, et je ne suis pas quitte!
 
-Femme riche en succès comme une autre en désirs,
+[p. 175] Femme riche en succès comme une autre en désirs,
 En désirs drus et qui débordent en fontaine,
 Je suis de trop, hélas! j'encours ton déplaisir "4!
 En jetant mon pétale à ta coupe trop pleine. A
@@ -1137,7 +1137,7 @@ Qu'encor il s'enrichisse, encor se dulcifie!
 Laisse tes suppliants t'aimer, vivre et jouir,
 Tous — dont je suis — fondus en un même désir! Ant
 
-S'il rage de me voir pénétrer ta langueur,
+[p. 176] S'il rage de me voir pénétrer ta langueur,
 Jure à ton cœur que Will fut son désir sincère; À
 À Il sait que le Désir a sa place en un cœur
 É Par amour, mon Aimée, exauce ma prière!
@@ -1152,7 +1152,7 @@ Si le rien que je suis t'est doux à caresser,
 En Chère, garde mon nom, mon nom seul à chérir "08
 Et ce sera m'aimer, car mon nom c'est Désir!
 
-, aveugle sot, qu'as-tu fait de mes yeux? ne:
+, [p. 177] aveugle sot, qu'as-tu fait de mes yeux? ne:
 
 Ils regardent sans voir, voilés d'étranges taies. 111608
 
@@ -1173,7 +1173,7 @@ Dans le marais du faux ils se sont enfoncés!
 
 |.
 les sonnets de Shakespeare
-Elle est, me jure-t-elle, être de vérité.
+[p. 178] Elle est, me jure-t-elle, être de vérité.
 Je suis sûr qu'elle ment; mais je crois sa parole
 à Pour qu'elle eroie encore à ma naïveté
 À Neuve aux détours subtils de ce monde frivole. à
@@ -1188,7 +1188,7 @@ Ne Ah! c'est que l'art d'amour west que long artifice!
 Mentons donc avec elle, et, tous deux, flattons-nous
 Au mensonger accord de mensonges si doux.
 
-Oh! ne m'appelle pas pour excuser les affres
+[p. 179] Oh! ne m'appelle pas pour excuser les affres
 Que tes actes méchants infligent à mon cœur!
 . Que tes mots acérés, non tes yeux, me balafrent:
 Navre-moi d'un fer sûr, mais sans art d'escrimeur! "Lt
@@ -1204,7 +1204,7 @@ Et tu portes plus loin leur ravage et leurs feux.
 D'un coup, viens achever ma vie et ma misère!
 
 ANT les sonnets de Shakespeare
-Sois sage aussi, cruelle; et, ma langue liée,
+[p. 180] Sois sage aussi, cruelle; et, ma langue liée,
 LA Ne va pas l'aceabler sous un trop lourd dédain!
 Prends garde; il peut jaillir de la douleur criée
 Le Des mots où la pitié se distille en venin!
@@ -1219,7 +1219,7 @@ Qui sait? des fous croiraient à ma folle rancœur.
 Pour sauver ma raison et ta gloire adultère,
 Garde le regard droit, — si torse est l'âme altière!
 
-Sur l'honneur, ce ne sont point mes yeux qui t''adorent,
+[p. 181] Sur l'honneur, ce ne sont point mes yeux qui t''adorent,
 Eux qui notent milliers de souillures en toi;
 C'est mon cœur qui chérit ce que tant ils abhorrent,!
 Et qui malgré mes yeux, raffole de ta foi. À
@@ -1235,7 +1235,7 @@ Mon cœur de s'affranchir du désir souverain
 ; Qui cause mon péché cause aussi mon supplice!
 
 les sonnets de Shakespeare
-L'amour est mon péché, ta vertu c'est la haine, À
+[p. 182] L'amour est mon péché, ta vertu c'est la haine, À
 À Haine de mon péché, — fille des vils amours
 Ah! compare un instant à la mienne ta chaîne
 Et tu découvriras que mon crime est moins lourd! À
@@ -1250,7 +1250,7 @@ Grandie, elle pourra te valoir la pitié!
 b), Si tu veux posséder ce que ton cœur refuse de.
 Crains que ton propre exemple un jour soit mon excuse! A
 
-Voit-elle un volatile emplumé s'échapper,
+[p. 183] Voit-elle un volatile emplumé s'échapper,
 Déposant son bambin, l'active ménagère
 Court de toute sa force et cherche à rattraper ( Ai
 L'oiseau qui toujours fuit, pareil à la Chimère.
@@ -1266,7 +1266,7 @@ Puisses-tu donc posséder Will, fuyant désir, à
 Si tu veux bien alors apaiser mes soupirs!
 
 D. les sonnets de Shakespeare
-à J'ai deux Amours qui font mon heur et mon tourment!
+[p. 184] à J'ai deux Amours qui font mon heur et mon tourment!
 Deux Esprits qui toujours me soufflent leur haleine: -
 Le bon ange est un homme aux yeux de diamant,
 L'ange mauvais, femme fardée, âme vilaine. Ni.
@@ -1281,7 +1281,7 @@ J'en conclus que chaque ange est pour l'autre un enfer!
 D. Je vivrai dans le doute et sans savoir jamais, —
 Sauf quand brûlera l'Ange aux flammes du Mauvais.
 
-Es lèvres qu'Amour fit de sa main blanche
+[p. 185] Es lèvres qu'Amour fit de sa main blanche
 M'ont lancé ce mot, ce souffle: « Je hais! » Ne
 A moi qui languis pour leur amour franche.
 Quand Eile aperçoit mes traits tout défaits, A
@@ -1296,7 +1296,7 @@ Aux enfers sombrant du haut du pourpris. +0
 À Le haineux « Je hais » tombe en sons plus doux,
 Se fond et me sauve en ces mots «.… pas vous! » ne
 
-4: pige âme, centre obscur de mon limon pécheur,.
+4: [p. 186] pige âme, centre obscur de mon limon pécheur,.
 À Que harasse un assaut de puissances rebelles,
 Pourquoi, quand tu languis de faim et de douleur,
 4# Peindre d'un or joyeux tes murs et tes tourelles?
@@ -1311,7 +1311,7 @@ Au dehors, misérable; au dedans richissime !
 “14 Repais-toi de la Mort qui se repaît de nous:
 Morte la Mort, mort le mourir, et pour nous tous!
 
-amour est la fièvre encor passionnée
+[p. 187] amour est la fièvre encor passionnée
 Pour tout ce qui nourrit le foyer de son mal;
 11 se repaît de cette flamme empoisonnée
 Qui flatte les-accès d'un appétit brutal.
@@ -1327,7 +1327,7 @@ J'avais juré ton âme belle et ton front clair,:
 Et tu n'es que nuit noire et ténébreux enfer!
 
 les sonnets de Shakespeare
-Hélas, quels yeux Amour a donc mis en ma tête,
+[p. 188] Hélas, quels yeux Amour a donc mis en ma tête,
 Sans harmonie avec le vrai qu'ils devraient voir!,
 Ou s'ils voient juste, il sombre alors en la tempête, à
 Mon jugement qui juge faux leur vrai miroir! NET
@@ -1342,7 +1342,7 @@ Sans surprise apprends-le, ma vue est peu lucide: À
 2: ù Ah! le perfide Amour qui m'aveugle de larmes Le:
 Pour que jamais mon œil ne voie et ne s'alarme!
 
-Comment peux-tu nier que je taime, cruelle,
+[p. 189] Comment peux-tu nier que je taime, cruelle,
 Quand je me joins à toi contre moi conspirant, ‘Am
 Quand ton àpre pensée à ce point m'ensorcelle
 Que pour l'amour de toi je deviens mon tyran? à
@@ -1359,7 +1359,7 @@ Suspendue à l'arc noir de tes sourcils divins!
 
 “tie les sonnets de Shakespeare
 
-Oh! quel Pouvoir te vaut cette insigne puissance
+[p. 190] Oh! quel Pouvoir te vaut cette insigne puissance
 
 De dominer mon cœur par ce qui manque au tien:
 Tu me fais démentir ma propre clairvoyance
@@ -1379,7 +1379,7 @@ ne! Oh! j'aime en toi ce que tous les autres abhorrent:
 Si ton indignité plante l'amour en moi, “4
 Plus digne je grandis d'être adoré de toi.
 
-L'Amour, trop jeune enfant, n'a point de conscience,
+[p. 191] L'Amour, trop jeune enfant, n'a point de conscience,
 Pourtant la conscience est fille de l'Amour
 
 À ma faute, n'attache implacable vengeance, En.

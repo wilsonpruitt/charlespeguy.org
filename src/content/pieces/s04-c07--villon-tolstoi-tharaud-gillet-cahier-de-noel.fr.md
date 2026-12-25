@@ -296,7 +296,7 @@ toutes femmes élue, entre toutes bénie, la gloire
 du monde, la joie du ciel, le trésor de toute merci,
 
 la légende de la Vierge
-l'espérance de tout salut, la gemme, la fleur de lys
+[p. 24] l'espérance de tout salut, la gemme, la fleur de lys
 et d'églantier, Notre Dame Sainte Marie. Il aurait
 voulu la voir, ne fût-ce qu'une fois, des yeux de son
 corps.
@@ -326,7 +326,7 @@ Dieu, dans un buisson de roses fleuri, son fils
 enfant entre ses bras, le plongea en un tel ravissement qu'il s'arrêta de peindre, épuisé d'une fatigue
 délicieuse. Son pinceau lui tomba des doigts et son
 
-corps s'alanguit dans les bras de sa chaise. Par la
+[p. 25] corps s'alanguit dans les bras de sa chaise. Par la
 fenêtre ouverte entraient dans la cellule les derniers rayons du jour. La Vierge qu'il venait de
 peindre sur le vélin ouvrit les lèvres et lui dit:
 
@@ -359,7 +359,7 @@ joie et d'espoir:
 Mais vivement le moine couvrit de sa main son
 autre œil, et d'un seul regarda. Ce fut une éblouisla légende de la Vierge
 
-sante vision d'or, d'azur et de blanc, de vermillon
+[p. 26] sante vision d'or, d'azur et de blanc, de vermillon
 
 et de safran, où il distingua, au milieu d'archanges
 flamboyants, d'anges et de vierges musiciennes,
@@ -399,7 +399,7 @@ tourmentés par un vent furieux, venir à lui, une
 humble femme, dont il ne pouvait distinguer ni le
 visage, ni les mains, ni les pieds perdus dans les
 
-plis d'une robe sombre. Quand la pauvresse passa
+[p. 27] plis d'une robe sombre. Quand la pauvresse passa
 près de lui elle leva doucement la tête, et le moine
 contempla un visage qui n'était ni celui d'une jeune
 ni celui d'une vieille femme, ni celui d'un enfant,
@@ -433,7 +433,7 @@ voulu me rendre aveugle. Vous m'avez pris un de
 mes yeux et puis me l'avez rendu. Merci. Mais
 
 la légende de la Vierge
-volontiers j'aurais consenti à ne plus rien voir de
+[p. 28] volontiers j'aurais consenti à ne plus rien voir de
 ma vie et garder dans la nuit le souvenir de votre
 passage béni.
 
@@ -448,7 +448,7 @@ et la gloire.
 
 fils,
 
-Pour honorer et servir l'émeraude, la gemme,
+[p. 31] Pour honorer et servir l'émeraude, la gemme,
 
 la fleur de lys et d'églantier si pure, si précieuse
 
@@ -471,7 +471,7 @@ pécheresses, lasses. Un soir d'hiver, la pieuse dame
 ouvrit la porte à un pauvre clerc morfondu. Quand
 il eut séché devant la flamme sa robe lourde de
 
-la légende de la Vierge
+[p. 32] la légende de la Vierge
 neige et quand d'une écuelle profonde de soupe,
 il eut réchauffé son cœur:
 
@@ -505,7 +505,7 @@ votre manteau une image de Notre Dame de Jérusalem. Ma lasse d'âme, mon las de
 grand joie, si dans mon oratoire était la face de la
 douce mère de Dieu.
 
-— Ma dame, répondit le clerc, la mort seule
+[p. 33] — Ma dame, répondit le clerc, la mort seule
 pourra m'empêcher de repasser par ici et de me
 souvenir de la prière que vous me faites si
 
@@ -538,7 +538,7 @@ ceux qui lui demanderaient:
 
 la légende de la Vierge
 
-Elle est ainsi et ainsi. Là est la maison de
+[p. 34] Elle est ainsi et ainsi. Là est la maison de
 Pilate, là le saint tombeau, Et
 
 ce moment, tout près de lui, il entendit une
@@ -575,7 +575,7 @@ loyales de bons artistes.
 
 C'est la nuit: sculpteurs et peintres ont allumé
 
-dans leurs boutiques des lanternes. Le clerc va et
+[p. 35] dans leurs boutiques des lanternes. Le clerc va et
 vient dans la rue étroite, sous l'œil des Saintes et
 des Saints, de la Vierge et de son fils.
 
@@ -611,7 +611,7 @@ pour l'imagette plus petite, et moins fragile.
 
 la légende de la Vierge
 
-— Votre choix est bon, dit l'imagier. Nulle n'est
+[p. 36] — Votre choix est bon, dit l'imagier. Nulle n'est
 meilleure pour emporter au loin.
 
 Sans long marché, sans long devis, le clerc achète
@@ -640,7 +640,7 @@ yeux baissés comme s'il n'avait pas vu.
 
 Le clerc releva la tête, fit mine de s'étonner,
 s'approcha de la dame et pénétra dans l'ermitage.
-Comme jadis, la dame lui servit une écuelle profonde de soupe. Elle n'osait lui demander s'il avait
+Comme jadis, la dame lui servit une écuelle [p. 37] profonde de soupe. Elle n'osait lui demander s'il avait
 tenu sa promesse. Ils se tinrent longtemps silencieux. Le clerc se disputait avec son âme pour
 savoir s'il abandonnerait l'image cachée sous sa
 robe de bure aux mains de la nonnain. La dame
@@ -668,7 +668,7 @@ poitrine, seulement à cette minute, je me souviens
 de la promesse que je vous fis. Hélas! que n'en
 
 la légende de la Vierge
-ai-je eu plus tôt souvenance! Pardonnez-moi,
+[p. 38] ai-je eu plus tôt souvenance! Pardonnez-moi,
 bonne dame, le cœur est sûr mais la mémoire est
 faible.
 
@@ -697,7 +697,7 @@ paroi de tombeau. Une sueur froide perle aux
 tempes du pèlerin: il recommence une fois, deux
 fois, trois fois sa promenade autour de la chapelle.
 
-Sous ses ongles la pierre grince. Il frappe du poing
+[p. 39] Sous ses ongles la pierre grince. Il frappe du poing
 fortement la muraille qui ne répond pas. S'il était
 enterré vivant! il saute en avant, en arrière, à
 droite, à gauche. Partout il se heurte à la pierre.
@@ -738,7 +738,7 @@ teau.
 
 Beowulfe descendit de cheval, et la bride négligemment passée sous son bras, il suivit la nonnain.
 
-la légende de la Vierge
+[p. 44] la légende de la Vierge
 
 La route était longue, jusqu'au château. Pourtant
 elle parut brève au chevalier; il crut s'éveiller d'un
@@ -769,7 +769,7 @@ chemins, plongé dans une rêverie délicieuse; l'en
 tirèrent des sons de trompes, un bruit de rires et de
 voix encore lointaines. Beowulfe se jeta dans le
 
-fourré; c'était la chasse de son seigneur qui revenait; il laissa passer les cavaliers. Quand le dernier
+[p. 45] fourré; c'était la chasse de son seigneur qui revenait; il laissa passer les cavaliers. Quand le dernier
 homme eut franchi la poterne, la nuit déjà était
 presque venue; le chevalier s'étonnait que la nonnain ne fût pas encore de retour. Il commençait à
 douter qu'elle fût revenue au couvent par un autre
@@ -805,7 +805,7 @@ sommeillait l'ombre immense des hautes murailles
 
 la légende de la Vierge
 
-d'un couvent bâti sur la falaise d'une île de granit.
+[p. 46] d'un couvent bâti sur la falaise d'une île de granit.
 Beowulfe s'arrêta à la limite des arbres sur la lisière
 du pré: il entendit la voix légère de la nonnaïn qui
 appelait le passeur:
@@ -834,7 +834,7 @@ visage; elle dit:
 — Notre passeur, le vieux Jacob, s'est endormi
 là-bas près du puits.
 
-Le chevalier sauta dans le bac amarré près du
+[p. 47] Le chevalier sauta dans le bac amarré près du
 bord, dénoua la chaîne.
 
 La nonnain s'assit à l'avant, son sac posé devant
@@ -867,7 +867,7 @@ Beowulfe repoussa la rive du pied: il ramenait
 distraitement la barque sur l'autre rive, les yeux
 
 la légende de la Vierge
-fixés sur le couvent. Une des nombreuses fenêtres
+[p. 48] fixés sur le couvent. Une des nombreuses fenêtres
 qui trouaient la haute muraille s'éclaira: Beowulfe
 vit se mouvoir une forme dans la clarté; il ne douta
 point que la cellule éclairée ne fût celle d'Apollonie,
@@ -893,7 +893,7 @@ cette lumière, se dépouilla de ses vêtements, entra
 dans l'eau et se mit à nager vers la haute muraille
 du couvent.
 
-Quand il fut au milieu du lac, la nonnain l'aperçut qui nageait sans bruit, une épaule à demi hors
+[p. 49] Quand il fut au milieu du lac, la nonnain l'aperçut qui nageait sans bruit, une épaule à demi hors
 de l'eau, laissant traîner derrière lui un sillage
 d'argent. Elle eut une grande joie et une grande
 terreur quand elle vit que ce qu'elle espérait dans
@@ -922,7 +922,7 @@ perdu.
 
 la légende de la Vierge
 
-Mais lui secoua la tête et répondit:
+[p. 50] Mais lui secoua la tête et répondit:
 
 — J'aime mieux mourir que de vous perdre.
 
@@ -951,7 +951,7 @@ rive. Il sentit qu'il était perdu et recommanda son
 âme pécheresse à la Vierge. Certes il regrettait
 en ce moment son coupable amour et il en avait
 
-grande contrition. S'il réchappait de ce péril, il
+[p. 51] grande contrition. S'il réchappait de ce péril, il
 irait le reste de sa vie en un cloître faire pénitence.
 
 Mais son remords ne le sauvera pas. La tempête
@@ -983,7 +983,7 @@ l'abbesse.
 
 la légende de la Vierge
 
-Le passeur tira de l'eau le chevalier et l'amena
+[p. 52] Le passeur tira de l'eau le chevalier et l'amena
 dans sa barque sur l'autre rive.
 
 L'abbé qui avait la direction du couvent refusa
@@ -1008,7 +1008,7 @@ chaque pétale était marqué du sceau de Marie:
 
 Le chevalier fut enterré en terre bénie.
 
-Roc Amadour est un pèlerinage très ancien: on
+[p. 55] Roc Amadour est un pèlerinage très ancien: on
 dit que saint Amadour n'était rien d'autre que ce
 petit homme nommé Zachée qui grimpa sur un
 figuier pour voir Notre Seigneur quand il entrait à
@@ -1031,7 +1031,7 @@ entre les roues. La chaleur était très lourde; il
 était couvert de poussière, il avait faim, il avait
 
 la légende de la Vierge
-soif. Les auberges nombreuses pendaïent au-dessus
+[p. 56] soif. Les auberges nombreuses pendaïent au-dessus
 de sa tête leurs alléchantes enseignes: il y avait Le
 Cerf qui boit, le Cœur en peine, l'Écu d'argent, la
 Harpe d'or. Pierre de Syglar passe devant, les yeux
@@ -1059,7 +1059,7 @@ il se mit à vieller doucement, tandis qu'il chantait à
 mi-voix une chanson en l'honneur de Notre Dame.
 Si pure était la voix, si belle la chanson, si délicieux le son de la viole, que des pèlerins qui déjà
 
-passaient la porte revenaient vers l'autel discrètement, sur la pointe du pied, pour ne pas troubler
+[p. 57] passaient la porte revenaient vers l'autel discrètement, sur la pointe du pied, pour ne pas troubler
 le chanteur. Et de tous les coins d'ombre de l'église
 souterraine, des hommes, des femmes abîimées dans
 la prière, entendant la musique du jongleur,
@@ -1088,7 +1088,7 @@ admirèrent qu'un archet promené sur trois cordes et
 la plus simple des chansons, eussent plus de puissance sur les âmes que parole la plus éloquente
 
 la légende de la Vierge;
-d'homme d'église. Le ménestrel se grise lui-même
+[p. 58] d'homme d'église. Le ménestrel se grise lui-même
 de sa musique et de son chant: à peine s'il voit la
 foule des pèlerins qui tendent l'oreille et ferment
 les yeux pour le mieux entendre; il est hors de ce
@@ -1118,7 +1118,7 @@ fois devant Notre Dame, il dit à haute voix:
 daigné te plaire à ma chanson, je te demande, en
 témoignage de ta grâce, pour m'éclairer dans mon
 
-auberge et faire la fête de mon souper, un des
+[p. 59] auberge et faire la fête de mon souper, un des
 cierges qui environnent ton corps gracieux et béni,
 et rien plus.
 
@@ -1152,7 +1152,7 @@ Des murmures hostiles circulent maintenant dans
 les rangs des pèlerins qui s'écartent de Pierre
 
 la légende de la Vierge
-de Syglar avec des mouvements d'hostilité craintive.
+[p. 60] de Syglar avec des mouvements d'hostilité craintive.
 Pierre de Syglar sourit d'un énigmatique sourire.
 Que lui font les paroles de ce naïn? Que lui importent les murmures? Il n'a souci de leur admiration ni de leur haine: une joie surhumaine emplit
 son cœur: Notre Dame l'a entendu, Notre Dame
@@ -1176,7 +1176,7 @@ des cierges et redescend se poser sur les cordes;
 encore frémissantes de la viole de Pierre de Syglar.
 .
 
-Le sacristain forcené bondit et saisit le cierge:
+[p. 61] Le sacristain forcené bondit et saisit le cierge:
 
 — Non, jamais, s'écrie-t-il de sa voix aigre,
 on n'a vu tel sortilège. A mort! A mort, l'enchanteur!
@@ -1209,7 +1209,7 @@ toute noire, pensaient être dans la campagne, un
 matin d'avril, quand les hirondelles montent en
 
 la légende de la Vierge
-chantant vers le soleil. Le ménestrel disait de sa
+[p. 62] chantant vers le soleil. Le ménestrel disait de sa
 voix jeune et sonore:
 
 — Marie, étoile de la mer, joie des cieux, espérance du monde, clarté de l'aube, nef de salut,
@@ -1236,7 +1236,7 @@ que sa musique monte à Dieu. Et pour la troisième
 fois, flamboyant comme l'épée de l'ange Gabriel, le
 cierge descend et se pose sur la viole de Pierre de
 
-Il y avait à Rome un jeune clerc patricien, de à
+[p. 65] Il y avait à Rome un jeune clerc patricien, de à
 famille sénatoriale, nommé Césaire, dont l'âme fort
 pieuse était aux prises avec un tempérament très
 charnel: une dure lutte où le malin finissait toujours de
@@ -1257,7 +1257,7 @@ seulement la porte de la ville. Toutes les femmes
 
 la légende de la Vierge
 
-qu'il avait possédées, il les avait aimées un temps
+[p. 66] qu'il avait possédées, il les avait aimées un temps
 très court, et puis quittées gaiement pour d'auires.
 Or il se sentait lié à la femme de son frère par un
 sentiment nouveau, qui faisait que nulle autre
@@ -1328,7 +1328,7 @@ toi qui m'as ensorcelée!
 
 la légende de la Vierge
 
-Le frère de Césaire parut dans l'atrium. Domitilla
+[p. 68] Le frère de Césaire parut dans l'atrium. Domitilla
 essuya vivement ses yeux. Quand son frère fut
 près de lui, Césaire se mit à ses genoux et lui baisa
 les pieds. Le mari de Domitilla étonné lui demanda :
@@ -1360,7 +1360,7 @@ successeur dans la chaire de saint Pierre.
 Césaire apprit avec tristesse la nouvelle que le?
 conclave avait ratifié les vœux du pape défunt.
 
-Quand il dut quitter son couvent, le cœur lui
+[p. 69] Quand il dut quitter son couvent, le cœur lui
 défaillit; il avait été si heureux dans cette haute et
 solitaire maison. Maintenant il lui fallait rentrer
 .. dans Rome, dans cette cité qu'il avait scandalisée
@@ -1394,7 +1394,7 @@ cœur. Il avait à la fois le dégoût et le regret de la
 luxure, l'amour et la terreur de la pénitence.
 
 la légende de la Vierge
-Maintenant la paix était en lui: sans regrets, sans
+[p. 70] Maintenant la paix était en lui: sans regrets, sans
 désir, sans tristesse, sans joie. Il s'abandonnaït à
 Dieu comme un bâton dans la main du voyageur.
 
@@ -1424,7 +1424,7 @@ dont les yeux brülaient d'une flamme pécheresse.
 Au moment où le pape posait l'hostie dans sa bouche, elle baisa de ses lèvres, jadis tant aimées, le;
 bout de ses doigts. Ce baiser ralluma l'ardeur de;
 
-l'ancien amour, le pape sentit couler du feu dans ses
+[p. 71] l'ancien amour, le pape sentit couler du feu dans ses
 veines, le souvenir de toutes les jouissances d'autrefois passa dans son esprit!
 
 Tout étourdi, il remonta vers l'autel appuyé sur
@@ -1451,7 +1451,7 @@ posé sur ses cheveux d'or fin. Elle passait si diaFE
 
 la légende de la Vierge
 
-phane, — personne que le pape Léon ne la voyait, —
+[p. 72] phane, — personne que le pape Léon ne la voyait, —
 et si belle que sa beauté éclipsait toute beauté
 humaine. Les rayons de son auréole pénétraient au
 fond des prunelles de Césaire, chassant les visions
@@ -1489,7 +1489,7 @@ Si ta main te scandalise, coupe-la.
 
 Le pape Léon, ayant fait oindre son bras de
 
-baume et de myrrhe, fit savoir par la ville qu'il ne
+[p. 73] baume et de myrrhe, fit savoir par la ville qu'il ne
 pouvait se lever, étant malade. Les nobles romains
 venaient souvent le visiter et lui apporter du réconfort. La plaie s'était cicatrisée; le pape reprit bonne
 mine. Mais il restait au lit étendu. Les Romains le
@@ -1516,7 +1516,7 @@ rayon de soleil. Elle passe au-dessus des Romains
 assemblés.
 
 la légende de la Vierge
-Le Pape tremblant la voit qui vient à lui. Elle
+[p. 74] Le Pape tremblant la voit qui vient à lui. Elle
 s'approche de son oreille et lui dit:
 — Parce que tu n'as cessé de me servir et de
 m'honorer; parce que tu as ta chasteté bien gardée;
@@ -1532,7 +1532,7 @@ se leva, étendit des deux doigts sur le Concile
 un geste paisible de bénédiction; et sans un mot
 se rendit à l'église de Latran célébrer l'office divin.
 
-Le poème suivant n'est que la traduction d'une
+[p. 76] Le poème suivant n'est que la traduction d'une
 gwerz en breton de Cornouaïilles; ou plutôt, comme
 je ne sais pas le breton, c'en est une traduction en
 prose que j'ai tournée en vers. Je l'ai fait aussi exacte- À
@@ -1558,7 +1558,7 @@ de Morlaix, en 1640, dans la nouvelle édition que les
 chanoïnes de Quimper ont donnée de son grand ouvrage.
 (La vie des Saints de la Bretagne Armorique,
 
-quarlo, cinquième édition, 1901, page 645). l'y donnent pour « œuvre d'un poète anonyme et l'ont
+[p. 77] quarlo, cinquième édition, 1901, page 645). l'y donnent pour « œuvre d'un poète anonyme et l'ont
 extraite du Barzaz-Breiz, où elle se lit en effet (neuvième édition, page 490). J'ignorais alors tout le travail
 de critique qui s'est fait depuis trente ans sur le
 « macphersonnage » de Hersart de la Villemarqué: on
@@ -1581,7 +1581,7 @@ mais non avec {étu, etc. Tout cela n'empêche pas que
 je ne me reproche ces licences, et que sans trouver des
 vers moins bons pour manquer à cette règle, je ne travaille de tout mon cœur à y conformer les vers que
 
-— Pécheurs si ces vagues décombres
+[p. 79] — Pécheurs si ces vagues décombres
 Furent bien Armor, nul de vous
 N'a-t-il vu, vers l'heure des ombres,
 Madame Azénor à genoux ? —
@@ -1594,7 +1594,7 @@ On voit des housses sur la croupe
 Des chevaux gris harnachés d'or.
 
 cahier de Noël
-Descend l'homme de l'échauguette: es
+[p. 80] Descend l'homme de l'échauguette: es
 — Sire ils sont là de manteaux bleus à
 Une douzaine, dit la guette;
 Faut-il ouvrir? — Ouvre parbleu!
@@ -1615,7 +1615,7 @@ Officiait l'évêque d'Ys;
 Quinze jours la danse se mène:
 Des harpes, comme en Paradis.
 
-— Maintenant veux-tu, ma mignonne,
+[p. 81] — Maintenant veux-tu, ma mignonne,
 Veux-tu nous en venir chez nous?
 — Seigneur, que mon seigneur ordonne:
 Où vit mon roi, vivre m'est doux.
@@ -1637,7 +1637,7 @@ Sot! Le renard pille tes treilles,
 Et ton nid loge le coucou.
 
 cahier de Noël
-— Merci madame. Ah! fini d'elle.
+[p. 82] — Merci madame. Ah! fini d'elle.
 La perfide! Gueuse en prison!
 Seules les mères sont fidèles.
 Dans trois jours au feu ce poison!
@@ -1659,7 +1659,7 @@ Dans l'ombre, oiseau mélodieux.
 Elle chantait un air tranquille:
 — Pitié pour eux! pitié mon Dieu!
 
-Azénor se rend vers les bûches
+[p. 83] Azénor se rend vers les bûches
 En chemise longue et pieds nus.
 L'essaim d'or vibre autour des ruches:
 Tels ses beaux cheveux ingénus.
@@ -1681,7 +1681,7 @@ C'est du bois sec, monsieur, du frêne,
 Qu'est-ce qu'il a ce bois, bon Dieu?
 
 cahier de Noël
-— C'est vrai, pas même une étincelle,
+[p. 84] — C'est vrai, pas même une étincelle,
 Fait le juge de Goello;
 Ce bois, démon, tu l'ensorcelles:
 Ah! tu ne brûles pas: à l'eau!
@@ -1702,7 +1702,7 @@ Mais ton père est perdu, chétif.
 Or son ange, droit derrière elle, de
 Pilotait des aïles l'esquif.
 
-Sur Armor plane une épouvante.
+[p. 85] Sur Armor plane une épouvante.
 Au pied des murs pleins de rumeur
 Les hêtres que l'ombre âpre évente
 Parlent! La vieille reine meurt.
@@ -1724,7 +1724,7 @@ Sousse, repaire du pirate,
 Parut le pilote chagrin.
 
 : cahier de Noël SRE
-Tant qu'il aborde à la grande île.
+[p. 86] Tant qu'il aborde à la grande île.
 Un enfant gréait, doux minois,.
 Au bord d'une grève d'idylle,
 D'un fil la coque d'une noix.

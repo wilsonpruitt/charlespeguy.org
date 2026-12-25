@@ -173,3 +173,20 @@ hr {
 }
 
 .rule-ornament::before { content: '⁂'; }
+
+/* Printed page numbers of the original cahier (src/lib/rehype-page-marks.mjs).
+   Wide screens: in the left margin. Narrow: small, in the line. Not copied with the text. */
+.pg {
+  font-size: 0.68rem; font-style: normal; font-weight: 400; font-variant: normal; letter-spacing: 0;
+  line-height: 1; text-indent: 0; text-decoration: none; border: none;
+  color: var(--ink-muted); vertical-align: 0.45em; margin-right: 0.3em;
+  user-select: none; -webkit-user-select: none; scroll-margin-top: 4rem;
+}
+a.pg:hover, a.pg:focus-visible, .pg:target { color: var(--rouge); }
+@media (min-width: 60rem) {
+  .piece-body { position: relative; }
+  .piece-body .pg {
+    position: absolute; left: -4rem; width: 3rem; text-align: right;
+    margin: 0.65em 0 0; vertical-align: baseline;
+  }
+}

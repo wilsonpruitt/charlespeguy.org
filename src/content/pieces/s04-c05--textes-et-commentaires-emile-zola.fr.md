@@ -85,7 +85,7 @@ d'en sentir les frissons, d'en dégager l'âme, la puissance
 saisissante de ses descriptions, le relief de ses tableaux;
 ils mettront en pleine lumière les grandes pages qui doivent
 
-rester, jetant peut-être un voile sur certaines, qui ont provoqué chez les uns tant de protestations et de colères,
+[p. 6] rester, jetant peut-être un voile sur certaines, qui ont provoqué chez les uns tant de protestations et de colères,
 chez les autres tant de froissements de délicatesse et de
 pudeur, et qu'il a considérées comme inévitables, dans son
 souci profond de sincérité et de vérité.
@@ -128,7 +128,7 @@ haute encore.
 
 pis LE
 
-Qu'importe que l'idéal entrevu soit souvent inaccessible?
+[p. 7] Qu'importe que l'idéal entrevu soit souvent inaccessible?
 Qui a cherché à l'atteindre a monté.
 
 Le rêve irréalisé n'en garde pas moins sa beauté; l'effort,
@@ -159,7 +159,7 @@ hommages, laissant derrière lui un nom glorieux et des
 pages impérissables, le maître écrivain entre dans la
 tombe.
 
-Au bord de cette glorieuse tombe, devant laquelle même
+[p. 8] Au bord de cette glorieuse tombe, devant laquelle même
 les inimitiés littéraires ne se sont pas tues, je voudrais de
 tout mon cœur, comme on veut ce qu'on doit, rendre à
 Émile Zola un hommage digne de lui. Hélas! dans ces
@@ -190,7 +190,7 @@ manque s'est ajoutée pour lui à l'angoisse du génie qui se
 cherche. Mais le mauvais sort, en s'acharnant à gêner son
 énergie, n'a fait que la multiplier. Il en avait accumulé au
 
-début de telles réserves que, plus tard, il ne s'est pas trouvé
+[p. 9] début de telles réserves que, plus tard, il ne s'est pas trouvé
 moins pourvu contre la fortune pernicieuse que contre la
 pauvreté salutaire, et il a gardé dans le luxe, qui en eût
 amolli tant d'autres, la noble allure d'un bon ouvrier.
@@ -227,7 +227,7 @@ pour personnages des villes, la cité de misère et de foi —
 la Rome éternelle — Paris qui travaille, qui pense, qui
 brise les idoles et qui fait les révolutions.
 
-Tandis qu'il posait une par une, avec son calme et sa
+[p. 10] Tandis qu'il posait une par une, avec son calme et sa
 sûreté coutumière, les assises de ce nouvel édifice, son
 imagination devançait encore la tâche d'aujourd'hui et lui
 en préparait d'autres pour demain. Ce passionné de grandeur, qu'on a incriminé de bassesse et de terre à terre,
@@ -266,7 +266,7 @@ se défia moins de ce romantisme invétéré, il s'efforça
 É moins de s'y dérober que Flaubert, qui écrivit, dit-on,
 Madame Bovary par pénitence et pour asservir sa fantaisie
 
-fougueuse au joug minutieux de la réalité. C'est qu'il avait
+[p. 11] fougueuse au joug minutieux de la réalité. C'est qu'il avait
 de cette réalité une vision autre que Flaubert, et capable
 justement d'emplir les cadres d'une imagination romantique.
 
@@ -305,7 +305,7 @@ façon si àpre et si chagrine que ces deux mots inscrits en
 tête d'un de ses livres y font l'effet d'une ironie; — plus
 tard avec une sérénité profonde. Et je note que son optimisme, un peu artificiel peut-être aux jours de triomphe,
 
-est devenu sincère et imperturbable aux jours d'épreuve et
+[p. 12] est devenu sincère et imperturbable aux jours d'épreuve et
 d'amertume.
 
 Non moins que la nature innombrable, il a aimé la foule,
@@ -344,7 +344,7 @@ Mais je ne sors pas de mes attributions littéraires en rappelant qu'avec une ab
 de la gloire, a fait bon marché de son repos, risqué la
 fortune acquise, joué sa gloire même. Le caractère ne se
 
-disjoint pas du génie. Et puisque je suis ici pour rendre
+[p. 13] disjoint pas du génie. Et puisque je suis ici pour rendre
 l'hommage suprême au génie d'Émile Zola, son caractère
 m'appartient: je dois proclamer qu'il fut une conscience,
 une conscience entêtée, une conscience stoïque.
@@ -376,14 +376,14 @@ ma faible voix pour répéter en son nom, à tout le peuple
 qui m'environne, cette humble et magnifique devise de
 toute sa vie: « Travaillons! »
 
-Nous avons emprunté les deux textes précédents à la
+[p. 14] Nous avons emprunté les deux textes précédents à la
 Petite République, numéro daté du mardi 7 octobre.
 Nous empruntons le texte suivant à Pages libres,
 numéro 94%, deuxième année, du 18 octobre 1902. Anatole France a bien voulu remettre à M. Maurice Kahn,
 de Pages libres, un texte revu et définitif. C'est sur le
 méme texte que M. Pelletan a établi son édition d'art.
 
-Appelé par les amis d'Émile Zola à parler sur cette
+[p. 15] Appelé par les amis d'Émile Zola à parler sur cette
 tombe, j'apporterai d'abord l'hommage de leur respect
 et de leur douleur à celle qui fut durant quarante
 années la compagne de sa vie, qui partagea, allégea
@@ -402,7 +402,7 @@ d'entendre le président de la Société des Gens de
 lettres en définir le caractère avec une admirable précision. Vous avez entendu le ministre de l'instruction
 publique en développer éloquemment le sens intellectuel et moral. Permettez qu'à mon tour je la considère un moment devant vous.
 
-Messieurs, lorsqu'on la voyait s'élever pierre par
+[p. 16] Messieurs, lorsqu'on la voyait s'élever pierre par
 pierre, cette œuvre, on mesurait la grandeur avec
 surprise. On admirait, on s'étonnait, on louait, on blä-
 mait. Louanges et blâmes étaient poussés avec une
@@ -433,7 +433,7 @@ il montra tout entier son amour fervent de l'humanité. Il s'efforça de deviner
 meilleure.
 
 Il voulait que sur la terre, sans cesse un plus grand
-nombre d'hommes fussent appelés au bonheur. Il espérait en la pensée, en la science. Il attendait de la force
+nombre d'hommes fussent appelés au bonheur. Il [p. 17] espérait en la pensée, en la science. Il attendait de la force
 nouvelle, de la machine, l'affranchissement progressif
 de l'humanité laborieuse.
 
@@ -466,7 +466,7 @@ justice et la vérité, m'est-il possible de garder le silence
 sur ces hommes acharnés à la ruine d'un innocent et
 qui, se sentant perdus s'il était sauvé, l'accablaient
 
-avec l'audace désespérée de la peur. Comment les écarter de votre vue alors que je dois vous montrer Zola se
+[p. 18] avec l'audace désespérée de la peur. Comment les écarter de votre vue alors que je dois vous montrer Zola se
 dressant, faible et désarmé devant eux? Puis-je taire
 
 leurs mensonges? Ce serait taire sa droiture héroïque.
@@ -501,7 +501,7 @@ les réactions, par la foule trompée, vous le savez et
 vous avez vu des âmes innocentes se joindre avec une
 sainte simplicité au hideux cortège des aboyeurs à
 
-. gages. Vous avez entendu les hurlements de rage et les
+. [p. 19] gages. Vous avez entendu les hurlements de rage et les
 cris de mort dont il fut poursuivi jusque dans le palais
 de justice, durant ce long procès jugé dans l'ignorance
 volontaire de la cause, sur de faux témoignages, dans
@@ -535,7 +535,7 @@ majesté puissantes; elles s'étendent indéfiniment: elles
 ont déterminé un mouvement d'équité sociale qui ne
 s'arrêtera pas. Il en sort un nouvel ordre de choses
 
-fondé sur une justice meilleure et sur une connaissance
+[p. 20] fondé sur une justice meilleure et sur une connaissance
 plus profonde des droits de tous.
 
 Il n'y a qu'un pays au monde dans lequel ces grandes
@@ -557,14 +557,14 @@ Envions-le: il a honoré sa patrie et le monde par une
 destinée et son cœur lui firent le sort le plus grand: il
 fut un moment de la conscience humaine.
 
-Il faut avoir lu, dans ce méme numéro de Pages
+[p. 21] Il faut avoir lu, dans ce méme numéro de Pages
 libres, vingt centimes, en vente à la librairie des cahiers,
 un article de M. Gabriel Trarieux: Émile Zola, homme
 d'action. Que l'on partage ou non la pensée de M. Trarieux, cet article, je crois, est le plus plein, le plus
 sage, le plus historique de tous ceux que l'on a publiés
 sur Zola dans les jours qui ont suivi sa mort. Nous
 devons en reproduire plus de la moitié, toute la fin:
-numéro de Pages libres;
+[p. 22] numéro de Pages libres;
 
 Son œuvre est là, née de sa doctrine et — méthode
 mise à part — en conformité avec elle. Elle nous promène lentement à travers les cloaques, les jardins de
@@ -590,7 +590,7 @@ S'il faut préciser ce qui manque à cette œuvre rude et
 massive, ce sera sans doute un soupir, le pressentiment
 d'autre chose, une revanche à tant de défaites, à tant
 
-de douleurs amassées. Je ne ferai pas à Zola le reproche, pudique ou perfide, d'en avoir « trop mis » dans
+[p. 23] de douleurs amassées. Je ne ferai pas à Zola le reproche, pudique ou perfide, d'en avoir « trop mis » dans
 ses fresques. Trop osé, non. Pas assez plutôt, puisqu'il
 annonçait un cycle total. Après les flores du Paradou,
 les nourritures de Paris, les relents de l''Assommoir, les
@@ -623,7 +623,7 @@ bien que ses derniers livres, les « Trois Villes les
 « Trois Évangiles s'efforcent vers des synthèses plus
 hautes, abordent des notions plus complexes, les conflits
 
-de la vie et de la foi, l''ébauche des rénovations sociales.
+[p. 24] de la vie et de la foi, l''ébauche des rénovations sociales.
 Il est sans doute permis de dire qu'il s'y montre moins
 à son aise que dans les cyniques et fortes peintures de
 la bourgeoisie impériale. L'effort demeure infiniment
@@ -652,7 +652,7 @@ adorable, il a fait mouvoir en ombres tragiques les
 masses anonymes des foules. La Foule a été son héros,
 en elle il a mis tout l'espoir, toutes les chaleurs d'enthousiasme qu'il déniait à l'individu. C'est assez pour
 
-beaucoup de gloire, et pour survivre dans le temps.
+[p. 25] beaucoup de gloire, et pour survivre dans le temps.
 Entin son effort, plus haut que son œuvre, commande la
 stupeur et le respect.
 
@@ -682,7 +682,7 @@ fatalité les pousse, pour être bien sûrs d'épuiser leur
 forcé, à tâter toutes, les issues. Émile Zola écrivit
 J'accuse!.… Ici, pour la première fois, son idéal fut
 
-réalisé. Il eut la divination géniale, la précision scientifique, et l'expérience, pour le coup, vint contrôler son
+[p. 26] réalisé. Il eut la divination géniale, la précision scientifique, et l'expérience, pour le coup, vint contrôler son
 hypothèse.
 
 Je ne reviens pas sur l'histoire. Elle est trop près de
@@ -713,7 +713,7 @@ sorte, nous en sommes tous restés debout.;
 
 Et il en reste, lui, plus grand. C'est beaucoup, c'est
 
-trop peu de dire que son œuvre impliquait un tel acte,
+[p. 27] trop peu de dire que son œuvre impliquait un tel acte,
 qu'il n'a fait qu'appliquer sa méthode. Oui, certaine-;
 ment, c'est un signe qu'un homme uniquement épris
 
@@ -746,7 +746,7 @@ d'amertume. Il me semble, à distance, que ce visage
 sort des ténèbres où Carrière se plaît à noyer ses portraits. Nous parlâmes littérature, théâtre. Je risquai, sur
 la fin, une allusion aux événements politiques. Il répondit deux mots, se tut, puis reprit de sa voix mordante:
 
-« Cette affaire nva rendu meilleur. » Tout ce qu'on
+[p. 28] « Cette affaire nva rendu meilleur. » Tout ce qu'on
 pourrait dire de plus sur les rapports mystérieux de
 son action et de son œuvre serait moins simple, et
 done moins beau.
@@ -772,7 +772,7 @@ fenêtre au delà de laquelle est l'air pur. C'est la mort
 qu'il a rencontrée. Qui oserait dire avec certitude
 qu'elle a terminé sa Recherche?
 
-On me permettra de reproduire ici un article qui fut
+[p. 29] On me permettra de reproduire ici un article qui fut
 publié pour la première fois dans le Mouvement Socialiste, numéros 20, du premier novembre, et 21, du
 15 novembre 1899. Sauf de très rares exceptions nous
 ne reproduisons pas les articles publiés dans les cahiers..
@@ -791,7 +791,7 @@ critique affectueuse et pieuse est plus intelligente que
 la critique raide. Elle est celle aussi qui doit paraître
 après la piété de la mort.
 
-Je retiens parmi les récentes œuvres de Zola:
+[p. 30] Je retiens parmi les récentes œuvres de Zola:
 
 Sa Lettre au Président de la République, publiée dans
 l'Aurore le jeudi 13 janvier 1898, après qu'un Conseil
@@ -820,7 +820,7 @@ justice. Plusieurs se demandèrent si la justification de
 
 ,
 
-l'innocent serait jamais réalisée. Zola ne bougea pas:
+[p. 31] l'innocent serait jamais réalisée. Zola ne bougea pas:
 « Mais puisque nous avons raison! » répétait-il assis
 dans les bureaux de /'Awrore. Il écrivit le lendemain sa
 Lettre au Président de la République. Elle parut le surlendemain jeudi matin. Ce fut la révélation du protago-
@@ -858,7 +858,7 @@ invincible que la perpétuité de la terre. Il était trapu.
 Il était fatigué. Il avait une assurance coutumière,
 
 cinquième cahier de la quatrième série
-commode. Son assurance lui était familière. Il avait
+[p. 32] commode. Son assurance lui était familière. Il avait
 une impuissance admirable à s'étonner de ce qu'il faisait, une extraordinaire fraîcheur à s'étonner de ce que
 l'on faisait de laid, de mal, de sale. Il trouvait tout à
 fait ordinaire tout ce qu'il avait fait, tout ce qu'il venait
@@ -890,7 +890,7 @@ point, apparaît comme tout à fait enfantine, une simple
 
 (1) De l'esprit géométrique.
 
-berquinade, une invention de romancier timide, à côté
+[p. 33] berquinade, une invention de romancier timide, à côté
 de la superbe et farouche réalité. » (1)
 
 Je ne veux retenir ici de cette Lettre que sa belle
@@ -926,7 +926,7 @@ Hugo se l'est sans doute imaginé, à introduire dans le
 (1) Justice, dans l'Aurore du lundi 5 juin 1899.
 
 cinquième cahier de la quatrième série
-discours des répétitions artificielles. Au contraire elle
+[p. 34] discours des répétitions artificielles. Au contraire elle
 consiste à ne pas introduire dans le discours des variatons artificielles, à dire toujours la même chose, quand
 c'est toujours la même chose. Ainsi entendue, l'ordonnance classique est un effet de la sincérité. Je croïs bien
 que la sincérité est le caractère le plus profond de Zola.
@@ -955,7 +955,7 @@ Notre-Seigneur-Jésus-Christ selon saint Matthieu, com-
 
 (1) La revue blanche du 15 octobre 1899.
 
-mence par le Livre de la génération de Jésus-Christ,
+[p. 35] mence par le Livre de la génération de Jésus-Christ,
 fils de David, fils d'Abraham:
 
 « Abraham engendra Isaac. Isaac engendra Jacob.
@@ -992,7 +992,7 @@ serait l'évangile du socialisme. Car nous n'éprouvons
 aucune fausse honte à constater le socialisme partout
 
 cinquième cahier de la quatrième série
-où ilest en réalité, à le demander, sous son nom, partout où il doit être. Plusieurs descriptions des misères
+[p. 36] où ilest en réalité, à le demander, sous son nom, partout où il doit être. Plusieurs descriptions des misères
 industrielles nous encouragèrent dans notre espoir.
 Nous fames finalement déçus.
 Tout au commencement du livre, Mathieu est pauvre.
@@ -1020,7 +1020,7 @@ on n'est pas socialiste. Sully-Prudhomme ne la pas
 (1) Vœu, dans les Vaines Tendresses (Poésies, 1872-1878), pages 108 et
 suivantes, petite édition Lemerre.
 
-résolue, mais supprimée par l'artifice de la stérilité.
+[p. 37] résolue, mais supprimée par l'artifice de la stérilité.
 Zola ne l'a pas résolue, mais tournée par l'artifice du
 premier occupant et de la déshérence.
 
@@ -1049,7 +1049,7 @@ y a là évidemment un crédit accordé par la cité aux
 générations naissantes et croissantes.
 
 cinquième cahier de la quatrième série
-Zola n'a pas voulu, pour ainsi dire, que ce crédit fat
+[p. 38] Zola n'a pas voulu, pour ainsi dire, que ce crédit fat
 demandé. Il n'a pas voulu que les fils de Mathieu dussent rien à la société. Mathieu ne demande rien à personne. Mathieu ne prend rien à personne. Mathieu fait
 pousser les moissons les plus luxuriantes dans les terriioires de chasse abandonnés jusqu'à lui. « On n'avait
 qu'à faire comme lui, à créer les subsistances nécessaires, chaque fois qu'on mettait un enfant au monde;
@@ -1074,7 +1074,7 @@ une immense étendue de terres et fournit de l'argent
 pour acheter l'usine, — aussitôt que Mathieu devient;
 un patron, tout ce travail devient illégitime, toute cette
 
-vie devient illégitime. On a beaucoup trop salué Fécondité comme un livre nouveau, (1) comme le livre d'une
+[p. 39] vie devient illégitime. On a beaucoup trop salué Fécondité comme un livre nouveau, (1) comme le livre d'une
 génération nouvelle, comme le Livre d'un âge nouveau. Laurent Taïlhade salue cette « annonciation des
 temps futurs pour un monde nouveau ». (2) Hélas non!
 Ce livre est un livre ancien, cet évangile est un livre
@@ -1100,7 +1100,7 @@ Kahn.
 Venus Victrix, dans la Petite République du mercredi 25 octobre.
 
 cinquième cahier de la quatrième série
-réflexion, que Mathieu et Marianne ont recommencé
+[p. 40] réflexion, que Mathieu et Marianne ont recommencé
 une ancienne humanité.
 Mieux vaut sans doute une ancienne humanité saine
 qu'une ancienne humanité malade. Il n'en est pas moins
@@ -1123,7 +1123,7 @@ il avait voulu l'hôtel de l'avenue d'Antin... » (1) « Maintenant, l'hôtel en
 l'hiver d'un bruit de fêtes, égayé du rire des quatre
 enfants, de l'éclat de cette fortune vivante que renouvelait sans cesse l'effort de la conquête. » (2) Je demande
 
-simplement quelle différence il y a entre cet Ambroise
+[p. 41] simplement quelle différence il y a entre cet Ambroise
 et un homme de proie. Je demande combien cet
 Ambroise a mangé d'hommes et de maisons avant
 d'aller fêter le Père et la Mère à Chantebled.
@@ -1157,7 +1157,7 @@ qui des régions du ciel montrait la tête, menaçante audessus des mortels par 
 Article cité.
 
 cinquième cahier de la quatrième série
-première fois un homme grec osa lever des yeux mortels encontre, et le premier s'asseoir encontre. » Je n'ai
+[p. 42] première fois un homme grec osa lever des yeux mortels encontre, et le premier s'asseoir encontre. » Je n'ai
 pas à concilier Lucrèce avec Lucrèce, mais au moins
 soyons comme cet homme grec. Levons nos regards
 humains vers les dieux. Ne croyons pas qu'il suflise de
@@ -1182,7 +1182,7 @@ enfant. » (2) « De toutes parts, la vie féconde charriaït -
 les germes, créait, enfantait, nourrissait. Et, pour l'éternelle œuvre de vie, l'éternel fleuve de lait coulait par le
 monde. » (3) Jamais sans doute un hymne aussi éclatant ne fut chanté à la gloire de Vénus perpétuelle, et
 
-près de cette ardente prière le Sacre de la Femme semblera un excellent exercice de bonne rhétorique. Pourquoi faut-il que les enfants nourris de ce lait, qui au
+[p. 43] près de cette ardente prière le Sacre de la Femme semblera un excellent exercice de bonne rhétorique. Pourquoi faut-il que les enfants nourris de ce lait, qui au
 commencement de ce livre bondissaient innocemment
 parmi les jeunes feuillages, deviennent à la fin des
 hommes aussi durs. La mémoire de leur enfance lactée,
@@ -1209,7 +1209,7 @@ Levons nos regards humains vers les dieux du ciel.
 Vénus ne fut pas une déesse de paix, de bonté. Si
 Iahvèh fut un dieu jaloux, les dieux de l'Olympe étaient
 des dieux envieux. Les dieux d'en haut n'ont pas toucinquième cahier. de la quatrième série
-jours aimé la fécondité humaine. La morne Niobé
+[p. 44] jours aimé la fécondité humaine. La morne Niobé
 ne s'enorgueillit pas un long temps de ses sept filles
 et de ses sept fils.
 Fécondité n'est pas un livre de charité. Si la maison
@@ -1238,7 +1238,7 @@ quelques exceptions près, une victoire si facile, si
 écrasante, si abondante, que la pensée du lecteur ne À
 s'attache pas à la considération de la bataille. Mais les À
 
-guerres victorieuses n'en. sont pas moins des guerres.
+[p. 45] guerres victorieuses n'en. sont pas moins des guerres.
 Les invasions faciles n'en sont pas moins des envahissements. Les oppressions aisées n'en sont pas moins
 des étouffements, des écrasements.
 
@@ -1267,7 +1267,7 @@ meurent tout à fait quand Grégoire exerce, en aflaires,
 .
 
 cinquième cahier de la quatrième série
-sa rudesse d'homme sanguin contre des hommes qui ne
+[p. 46] sa rudesse d'homme sanguin contre des hommes qui ne
 sont pas des Froment.;
 Que l'on y fasse attention: dans cette aventure de la
 ferme et du moulin, c'est la guerre qui est naturelle, et
@@ -1290,7 +1290,7 @@ travailler, car la ferme est grande, l'usine est grande,
 la maison d'Ambroise est grande: c'est qu'il manque
 de place pour fonder, pour commander, pour être à son;
 
-tour un patriarche, un chef de dynastie. « Ses frères,
+[p. 47] tour un patriarche, un chef de dynastie. « Ses frères,
 ses sœurs, avant que son tour fût venu, avaient déjà
 pris toutes les terres environnantes, à ce point qu'il
 étouffait, menacé de famine, en quête du large champ
@@ -1319,7 +1319,7 @@ sont tout de même des coups de fusil. Tirer un coup de
 fusil ailleurs qu'au stand est une opération grave.
 
 Loin que Fécondité soit un livre d'humanité, de solicinquième cahier de la quatrième série
-darité, c'est le livre de la conquête de l'humanité par
+[p. 48] darité, c'est le livre de la conquête de l'humanité par
 
 les Froment. C'est, en un sens, le recommencement,
 beaucoup plus dangereux, parce qu'il paraît moral, de
@@ -1348,7 +1348,7 @@ le Père et la Mère seront morts. S'ils ne font qu'une
 nation de plus parmi les nations, que m'importe? S'ils
 ne font qu'une jeune nation parmi les vieilles nations,
 que m'importe? Auront-ils des guerres civiles, aurontils entre eux l'horreur des guerres fraternelles? Mais
-toutes les guerres ne sont-elles pas des guerres fraternelles? Et quand les Froment seront nombreux comme
+toutes les guerres ne sont-elles pas des guerres [p. 49] fraternelles? Et quand les Froment seront nombreux comme
 les Anglais, quand leur envahissement sera barré,
 feront-ils des expéditions pour passer le Vaal? Feront-ils
 eux-mêmes la guerre? La feront-ils faire à des mercenaires? Auront-ils des esclaves, comme ils ont des salariés? Tout cela finira-t-il par du nationalisme?
@@ -1379,7 +1379,7 @@ nance classique admirée dans la Lettre au Président
 de la République et, dans la Lettre à Monsieur le
 
 cinquième cahier de la quatrième série
-Ministre de la Guerre. On a vu, non sans raison, des
+[p. 50] Ministre de la Guerre. On a vu, non sans raison, des
 motifs conducteurs dans les admirables couplets:
 « Et c'était toujours la grande œuvre, la bonne œuvre,
 l'œuvre de fécondité qui s'élargissait par la terre et
@@ -1408,7 +1408,7 @@ tout un cortège de phrases ou identiques Chantebled, Mathieu et (
 Marianne fondaient, créaient, enfantaient.), ou apparentées.
 (2) Paul Brulat, dans Les Droits de l'Homme du dimanche 2 octobre.
 
-poème, se sont ennuyés de ces recommencements.
+[p. 51] poème, se sont ennuyés de ces recommencements.
 J'ai peur que ceux-là ne s'ennuient aussi des inévitables recommencements de la vie. « Deux ans se passèrent. »
 
 Profondément sincère à cet égard comme à tous les
@@ -1433,7 +1433,7 @@ beaucoup mieux. Mathieu aussi, du moins je l'espère,
 (3) Fécondité, page 82 et suivantes.
 
 cinquième cahier de la quatrième série
-vaut mieux que de choisir pour un amour eflicace un
+[p. 52] vaut mieux que de choisir pour un amour eflicace un
 soir de maladie morale, de laideur et de crise mauvaise. (1) Le livre manque ici de cette raideur droite et
 de cette moralité ridicule, impudente, sans laquelle on
 ne fera rien de nouveau. Mathieu manque notablement (2) du ridicule indispensable, en morale, à sa
@@ -1461,7 +1461,7 @@ charrue. Cela n'a aucun sens. Mais cela est de la SRE
 Fécondité, page 85 et suivantes.
 (2) Fécondité, pages 33, 35 et suivantes.
 
-lité bourgeoise. Séguin est un bourgeois, Mathieu
+[p. 53] lité bourgeoise. Séguin est un bourgeois, Mathieu
 est un bourgeois. Justement parce que Séguin a des
 besoins d'argent croissants, il doit faire chanter
 Mathieu. La théorie des mitoyennetés, des contiguités
@@ -1491,7 +1491,7 @@ les œuvres de Zola. Elles ne sont pas vraiment des
 (1) Henri Bergson. — Essai sur les données immédiates de la conscience. — Matière et mémoire.
 
 cinquième cahier de la quatrième série
-volitions, les volitions de personnes humaines qui
+[p. 54] volitions, les volitions de personnes humaines qui
 veulent, mais trop souvent comme des déclanchements,
 comme des remplacements: à un état d'esprit donné
 succède brusquement un nouvel état d'esprit étranger
@@ -1519,7 +1519,7 @@ du poète Zola. Ou bien Mathieu n'est pas un caractère,
 et alors il est tout à fait vrai si l'on veut. Ou bien il est
 un caractère, un type, et alors il n'est pas tout à fait
 
-vrai, tout à fait réussi. Ce serait diminuer la pensée de
+[p. 55] vrai, tout à fait réussi. Ce serait diminuer la pensée de
 Zola, le sens, la valeur, la portée de l'œuvre, que de
 s'en tenir à la première hypothèse. Non. Fécondité n'est
 pas une œuvre moyenne absolument réussie, mais une
@@ -1552,7 +1552,7 @@ peu, car je crois qu'on doit lire Fécondité sans aucune malice,
 finesse, ni symbole, et que « faire des enfants » y signifie simplement faire des enfants.
 
 cinquième cahier de la quatrième série
-dable intensité de vie: hommes, femmes, enfants,
+[p. 56] dable intensité de vie: hommes, femmes, enfants,
 bêtes et plantes. » J'avoue que cette postérité de Zola
 ne me laisse pas moins inquiet que la race née de
 Mathieu.
@@ -1584,7 +1584,7 @@ très pernicieuse.
 Le malheur fut, si nous en croyons les indications
 données au verso du faux-titre de Fécondité, que cette
 
-fréquentation devint très nombreuse. (1) Le romancier
+[p. 57] fréquentation devint très nombreuse. (1) Le romancier
 se fit ainsi une clientèle considérable, puissante,
 mélangée. Comme il était fécond il donna un très grand
 nombre d'images à un très grand nombre de mémoires
@@ -1602,7 +1602,7 @@ service de la justice et de la vérité en danger. Alors il se
 (1) Il est intéressant de classer les romans de Zola d'après leur
 
 cinquième cahier de la quatrième série
-produisit un phénomène extraordinaire et peut-être
+[p. 58] produisit un phénomène extraordinaire et peut-être
 sans exemple dans l'histoire. Zola changea brusquement de clientèle, ou plutôt il quitta une puissante
 clientèle de lecteurs pour une ardente compagnie
 d'hommes libres. Un très grand nombre de jeunes gens
@@ -1654,7 +1654,7 @@ sans compter les exemplaires non millésimés, des
 autres volumes, et sans compter les traductions, qui
 sont, paraît-il, innombrables.
 
-Travail a été publié en feuilleton dans l'Aurore du
+[p. 60] Travail a été publié en feuilleton dans l'Aurore du
 
 : lundi 3 décembre 1900 au jeudi 11 avril 1901; puis il
 
@@ -1684,7 +1684,7 @@ Pages libres. Nous avons collationné sur le texte publié
 dans la Vérité en marche. La présente édition est
 donc, si l'on veut, une édition critique.
 
-La lettre que l'on va relire a été publiée définitivement
+[p. 62] La lettre que l'on va relire a été publiée définitivement
 dans le recueil intitulé la Vérité en marche, un volume
 de la Bibliothèque-Charpentier, chez Fasquelle, trois
 francs cinquante. Elle y est précédée, au verso du fauxtitre, de la déclaration suivante:
@@ -1733,7 +1733,7 @@ nuits seraient hantées par le spectre de l'innocent qui
 
 ,
 
-expie là-bas, dans la plus afireuse des tortures, un
+[p. 66] expie là-bas, dans la plus afireuse des tortures, un
 crime qu'il n'a pas commis.
 
 Et cest à vous, monsieur le Président, que je la
@@ -1769,7 +1769,7 @@ un brusque flot de lumière et surprendre ainsi son …
 
 (2) Une virgule dans l'Aurore.
 
-crime, dans l'émoi du réveil. Et je n'ai pas à tout dire,
+[p. 67] crime, dans l'émoi du réveil. Et je n'ai pas à tout dire,
 qu'on cherche, on trouvera. Je déclare simplement que
 le commandant du Paty de Clam, chargé d'instruire
 l'affaire Dreyfus, comme oflicier judiciaire, est, dans
@@ -1802,7 +1802,7 @@ bien le chef de l'état-major, le général de Boisdeftre,
 
 Sans alinéa dans l''Aufrore.
 
-qui paraît avoir cédé à sa passion cléricale, et le
+[p. 68] qui paraît avoir cédé à sa passion cléricale, et le
 sous-chef de l'état-major, le général Gonse, dont la
 conscience a pu s'accommoder de beaucoup de choses.
 Mais, au fond, il n'y a d'abord que le commandant
@@ -1825,7 +1825,7 @@ ici, d'où va sortir plus tard le vrai crime, l'épouvantable
 déni de justice dont la France est malade. Je voudrais
 faire toucher du doigt comment l'erreur judiciaire a pu
 être possible, comment elle est née des machinations
-(4) La Vérité en marche porte: On ne saurait concevoir les expédu commandant du Paty de Clam, comment le général
+(4) La Vérité en marche porte: On ne saurait concevoir les [p. 69] expédu commandant du Paty de Clam, comment le général
 Mercier, les généraux de Boisdeffre et Gonse ont pu s'y
 laisser prendre, engager peu à peu leur responsabilité
 dans cette erreur, qu'ils ont cru devoir, plus tard, imposer comme la vérité sainte, une vérité qui ne se discute
@@ -1853,7 +1853,7 @@ conseil de guerre.
 (2) Une virgule dans l'Aurore.
 . (3) Sans virgule dans l'Aurore.
 
-Ah! le néant de cet acte d'accusation! Qu'un homme
+[p. 70] Ah! le néant de cet acte d'accusation! Qu'un homme
 ait pu être condamné sur cet acte, c'est un prodige
 d'iniquité. Je défie les honnêtes gens de le lire, sans que
 leur cœur bondisse d'indignation et crie leur révolte, en
@@ -1881,7 +1881,7 @@ Donc, il ne restait que le bordereau, sur lequel les
 experts ne s'étaient pas entendus. On raconte que, dans
 la chambre du conseil, les juges allaient naturellement
 acquitter. Et, dès lors, comme l'on comprend lobstination désespérée avec laquelle, pour justifier la condamnation, on aflirme aujourd'hui l'existence d'une
-pièce secrète, accablante, la pièce qu'on ne peut montrer, qui légitime tout, devant laquelle nous devons
+pièce secrète, accablante, la pièce qu'on ne peut [p. 71] montrer, qui légitime tout, devant laquelle nous devons
 nous incliner, le bon Dieu invisible et inconnaissable! (1)
 Je la nie, cette pièce, je la nie de toute ma puissance!
 Une pièce ridicule, oui, peut-être la pièce où il est
@@ -1907,7 +1907,7 @@ sont passés, beaucoup de consciences restent troublées
 (2) exigeant: quelque... dans la Vérité en marche.
 (3) non! C'est un mensonge; et. dans l'Aurore.
 
-profondément, s'inquiètent, cherchent, finissent par se
+[p. 72] profondément, s'inquiètent, cherchent, finissent par se
 convaincre de l'innocence de Dreyfus.
 
 Je ne ferai pas l'historique des doutes, puis de la:
@@ -1939,7 +1939,7 @@ condamnation d'Esterhazy entraînait inévitablement la À
 
 (1) Le bordereau ne fût... dans la Vérité en marche. À
 
-revision du procès Dreyfus; et c'était ce que l'étatmajor ne voulait à aucun prix.
+[p. 73] revision du procès Dreyfus; et c'était ce que l'étatmajor ne voulait à aucun prix.
 
 Il dut y avoir là une minute psychologique pleine
 d'angoisse. Remarquez que le général Billot n'était
@@ -1973,7 +1973,7 @@ chose! dans la Vérité en marche.
 
 Une virgule, dans la Vérité en marche.
 
-l'adjurant par patriotisme de prendre en main l'affaire,
+[p. 74] l'adjurant par patriotisme de prendre en main l'affaire,
 de ne pas la laisser s'aggraver, au point de devenir un
 désastre public. Non! crime était commis, l'étaimajor ne pouvait plus avouer son crime. Et le lieutenantcolonel Picquart fut envoyé en mission, on l'éloigna de
 plus loin en plus loin, (1) jusqu'en Tunisie, où l'on voulut
@@ -2009,7 +2009,7 @@ son imagination fertile. Son œuvre, la culpabilité de
 
 (2) qui l'aurait sûrement fait massacrer,.… dans la Vérité en marche.
 
-Dreyfus, était en péril, et il a voulu sûrement défendre
+[p. 75] Dreyfus, était en péril, et il a voulu sûrement défendre
 son œuvre. La revision du procès, mais c'était l'écroulement du roman-feuilleton si extravagant, si tragique,
 dont le dénouement abominable a lieu à l'île du Diable!
 C'est ce qu'il ne pouvait permettre. Dès lors, le duel va
@@ -2039,7 +2039,7 @@ Donnez un motif. Est-ce que celui-là aussi est payé par
 (2) prodigieuse est que l'honnête homme, là-dedans... dans la Vérité
 en marche.
 
-les juifs? Le joli de Fhistoire est qu'il était justement
+[p. 76] les juifs? Le joli de Fhistoire est qu'il était justement
 antisémite. Oui! nous assistons à ce spectacle infâme,
 des hommes perdus de dettes et de crimes dont on proclame l'innocence, tandis qu'on frappe l'honneur même,
 un homme à la vie sans tache! Quand une société en
@@ -2064,7 +2064,7 @@ leur pouvoir d'équité? dans la Vérité en marche.
 (2) ministère dans l'Aurore par coquille.
 (3) l'autorité de la chose jugée. dans la Vérité en marche.
 
-jugée, vous voulez qu'un conseil de guerre lui donne
+[p. 77] jugée, vous voulez qu'un conseil de guerre lui donne
 un formel démenti? Hiérarchiquement, cela est impossible. Le général Billot a suggestionné les juges par sa
 déclaration, et ils ont jugé comme ils doivent aller au
 feu, sans raisonner. L'opinion préconçue qu'ils ont
@@ -2097,7 +2097,7 @@ Virgule, dans la Vérité en marche.
 
 (5) Virgule, dans la Vérité en marche.
 
-sabre, le maître qu'on nous donnera demain peut-être.
+[p. 78] sabre, le maître qu'on nous donnera demain peut-être.
 Et baiser dévotement la poignée du sabre, le dieu,
 non !
 
@@ -2130,7 +2130,7 @@ lui rentrant dans la gorge son cri de vérité et de jus-
 
 Dreyfus. Quel coup de balai dans la Vérité en marche.
 
-tice, sous le prétexte menteur et sacrilège de la raison
+[p. 79] tice, sous le prétexte menteur et sacrilège de la raison
 d'État !
 
 Et c'est un crime encore que de s'être appuyé sur la
@@ -2160,7 +2160,7 @@ Sans virgule dans la Vérité en marche.
 
 (2) et c'est un crime, enfin, que de... dans la Vérité en marche.
 
-lächant tout le paquet, pour tout jeter à bas. Il a été le
+[p. 80] lächant tout le paquet, pour tout jeter à bas. Il a été le
 grand honnête homme, l'homme de sa vie loyale, il a
 cru que la vérité se suffisait à elle-même, surtout lorsqu'elle lui apparaissait éclatante comme le plein jour.
 À quoi bon tout bouleverser, puisque bientôt le soleil
@@ -2190,7 +2190,7 @@ d'autant plus que. dans la Vérité en marche.
 
 (2) Je dis que ceci. dans la Vérité en marche.
 
-pas moins un devoir d'homme, auquel vous songerez,
+[p. 81] pas moins un devoir d'homme, auquel vous songerez,
 et que vous remplirez. Ce n'est pas, d'ailleurs, que je
 désespère le moins du monde du triomphe. Je le répète
 avec une certitude plus véhémente: la vérité est en
@@ -2217,7 +2217,7 @@ grandes iniquités du siècle.
 
 (1) soit faite. Je l'ai dit ailleurs, et je le répète ici: quand. dans la
 
-J'accuse le général Billot d'avoir eu entre les mains
+[p. 82] J'accuse le général Billot d'avoir eu entre les mains
 les preuves certaines de l'innocence de Dreyfus et de
 les avoir étouftfées, de s'être rendu coupable de ce
 crime de lèse-humanité et de lèse-justice, dans un but
@@ -2251,7 +2251,7 @@ violé le droit, en condamnant un accusé sur une pièce
 restée secrète, et j'accuse le second conseil de guerre
 d'avoir couvert cette illégalité, par ordre, en commettant à son tour le crime juridique d'acquitter sciemment un coupable.
 
-En portant ces accusations, je n'ignore pas que je me
+[p. 83] En portant ces accusations, je n'ignore pas que je me
 mets sous le coup des articles 30 et 31 de la loi sur la
 presse du 29 juillet qui punit les délits de diffamation. Et c'est volontairement que je m'expose.
 
@@ -2272,7 +2272,7 @@ J'attends.
 Veuillez agréer, monsieur le Président, l'assurance de
 mon profond respect.
 
-Bernard-Lazare me préte son exemplaire de la même
+[p. 84] Bernard-Lazare me préte son exemplaire de la même
 lettre en brochure. Cette brochure ne fut pas mise en
 vente. Comme la lettre à la Jeunesse et La lettre à la
 France, qui au contraire furent mises en vente et portaient un prix de vente, c'était une grande brochure,
@@ -2304,7 +2304,7 @@ Page 74, ligne 6: de plus en plus loin, jusqu'en..;
 
 Page 79, ligne 21: croulent dans le mépris...;
 
-Page 75, ligne 22: prodigieuse est que l'honnéte
+[p. 85] Page 75, ligne 22: prodigieuse est que l'honnéte
 homme, là-dedans,;
 
 Page 77, ligne 6: leur siège, est évidemment...;
@@ -2319,7 +2319,7 @@ Page 78, ligne 8: innocent sans que.….;
 Page 79, ligne 19: crime, enfin, que...;
 Page 80, ligne 10: d'autant plus que...
 
-Pour constituer la bibliographie que l'on va lire, nous
+[p. 86] Pour constituer la bibliographie que l'on va lire, nous
 avons dû commander et acheter chez Fasquelle éditeur
 une collection complète.
 J'ai en mains le catalogue de Fasquelle, février 1902.
@@ -2334,7 +2334,7 @@ volumes de la Bibliothèque-Charpentier, aujourd'hui
 chez Fasquelle, éditeur; ces volumes sont uniformément
 à trois francs cinquante.
 
-ZoLa À
+[p. 87] ZoLa À
 
 Histoire naturelle et sociale d'une famille sous
 le Second Empire
@@ -2363,7 +2363,7 @@ et qui déterminent, selon les milieux, chez chacun des
 individus de cette race, les sentiments, les désirs, les passions, toutes les manifestations humaines, naturelles et
 instinctives, dont les produits prennent les noms convenus
 
-de vertus et de vices. Historiquement, ils partent du peuple,
+[p. 88] de vertus et de vices. Historiquement, ils partent du peuple,
 ils s'irradient dans toute la société contemporaine, ils montent à toutes les situations, par cette impulsion essentiellement moderne que reçoivent les basses classes en marche
 à travers le corps social, et ils racontent ainsi le second
 empire, à l'aide de leurs drames individuels, du guet-apens
@@ -2391,7 +2391,7 @@ Son Excellence Eugène Rougon, édition complète
 en un volume, 462 pages;
 L'Assommoir, édition complète en un volume,
 
-Les Rougon-Macquart doivent se composer d'une vingtaine de romans. Depuis 1869, le plan général est arrêté, et
+[p. 89] Les Rougon-Macquart doivent se composer d'une vingtaine de romans. Depuis 1869, le plan général est arrêté, et
 je le suis avec une rigueur extrême. L'Assommoir est venu à
 son heure, je l'ai écrit, comme j''écrirai les autres, sans me
 déranger une seconde de ma ligne droite. C'est ce qui fait
@@ -2424,7 +2424,7 @@ qui ne mente pas et qui ait l'odeur du peuple. Et il ne faut
 point conclure que le peuple tout entier est mauvais, car
 mes personnages ne sont pas mauvais, ils ne sont qu'ignorants et gâtés par le milieu de rude besogne et de misère
 où ils vivent. Seulement, il faudrait lire mes romans, les
-comprendre, voir nettement leur ensemble, avant de porter les jugements tout faits, grotesques et odieux, qui circulent sur ma personne et sur mes œuvres. Ah! si l'on
+comprendre, voir nettement leur ensemble, avant de porter les jugements tout faits, grotesques et odieux, qui [p. 90] circulent sur ma personne et sur mes œuvres. Ah! si l'on
 savait combien mes amis s'égayent de la légende stupéfiante dont on amuse les foules! Si l'on savait combien le
 buveur de sang, le romancier féroce, est un digne bourgeois, un homme d'étude et d'art, vivant sagement dans
 son coin, et dont l'unique ambition est de laisser une
@@ -2461,7 +2461,7 @@ qui m'ont accusé de courir après l'actualité et le scandale.
 Depuis 1868, je remplis le cadre que je me suis imposé,
 l'arbre généalogique en marque pour moi les grandes;
 
-lignes, sans me permettre d'aller ni à droite ni à gauche.
+[p. 91] lignes, sans me permettre d'aller ni à droite ni à gauche.
 Je dois le suivre strictement, il est en même temps ma
 force et mon régulateur. Les conclusions sont toutes prêtes.
 Voilà ce que j'ai voulu et voilà ce que j'accomplis.
@@ -2496,7 +2496,7 @@ harmonique qu'il occupe dans cet ensemble. On se prononcera dès lors sur mon œ
 Suit l'arbre généalogique, portant 26 noms.
 Nana, édition complète en un volume, 524 pages:
 
-Pot-Bouille, édition complète, un volume, 495 pages;
+[p. 92] Pot-Bouille, édition complète, un volume, 495 pages;
 Au Bonheur des Dames, édition complète en un
 La Joie de Vivre, édition complète en un volume,
 Germinal, édition complète en un volume, pages;
@@ -2514,7 +2514,7 @@ qui est le résumé et la conclusion
 de toute mon œuvre
 Au commencement de ce volume l'arbre généalogique, portant 32 noms.
 
-AMEN En
+[p. 93] AMEN En
 
 Lourdes, édition complète en un volume, 598 pages;
 
@@ -2547,7 +2547,7 @@ donnent chaque soir la gazette des alcdves et des cabinets
 particuliers, se sont bouché le nez en parlant d'ordure et
 de puanteur. Je ne me plains nullement de cet accueil; au
 
-contraire, je suis charmé de constater que mes confrères
+[p. 94] contraire, je suis charmé de constater que mes confrères
 ont des nerfs sensibles de jeune fille. Ilest bien évident que
 mon œuvre apparlient à mes juges, et qu'ils peuvent la
 trouver nauséabonde sans que j'aie le droit de réclamer.
@@ -2582,7 +2582,7 @@ me poser et à résoudre certains problèmes: ainsi, j'ai tenté
 d'expliquer l'union étrange qui peut se produire entre deux
 tempéraments différents, j'ai montré les troubles profonds
 
-d'une nature sanguine au contact d'une nature nerveuse.
+[p. 95] d'une nature sanguine au contact d'une nature nerveuse.
 Qu'on lise le roman avec soin, on verra que chaque chapitre
 est l'étude d'un cas curieux de physiologie. En un mot, je
 mai eu qu'un désir: étant donné un homme puissant et une
@@ -2618,7 +2618,7 @@ misérable hystérique qui se plait à étaler des pornographies, » j'ai vainem
 s'oublier dans la pourriture humaine, mais qui s'y est
 oublié comme un médecin s'oublie dans un amphithéâtre. »
 
-Remarquez que je ne demande nullement la sympathie de
+[p. 96] Remarquez que je ne demande nullement la sympathie de
 la presse pour une œuvre qui répugne, dit-elle, à ses sens
 délicats. Je n'ai point tant d'ambition. Je m'étonne seulement que mes confrères aient fait de moi une sorte
 dégoutier littéraire, eux dont les yeux exercés devraient
@@ -2654,7 +2654,7 @@ défaut qui vous fermera toutes les portes: vous ne pouvez
 causer deux minutes avec un imbécile sans lui faire comprendre qu'il est un imbécile. » Cela doit être, je sens le
 tort que je me fais auprès de la critique en laccusant
 
-d'inintelligence, et je ne puis pourtant m'empécher de
+[p. 97] d'inintelligence, et je ne puis pourtant m'empécher de
 témoigner le dédain que j'éprouve pour son horizon borné
 et pour les jugements qu'elle rend à l'aveuglette, sans aucun
 esprit de méthode. Je parle, bien entendu, de la critique
@@ -2687,7 +2687,7 @@ Quelles que dussent être leurs conclusions, ils admettraient
 mon point de départ, l'étude du tempérament et des modifications profondes de l'organisme sous la pression des
 milieux et des circonstances. Je me trouverais en face de
 
-véritables juges, d'hommes cherchant de bonne foi la vérité,
+[p. 98] véritables juges, d'hommes cherchant de bonne foi la vérité,
 sans puérilité ni fausse honte, ne croyant pas devoir se
 montrer écœurés au spectacle de pièces d'anatomie nues
 et vivantes. L'étude sincère purifie tout, comme le feu.
@@ -2722,7 +2722,7 @@ naturalistes auquel j'ai l'honneur d'appartenir a assez de
 courage et d'activité pour produire des œuvres fortes, portant en elles leur défense. Il faut tout le parti pris d'aveuglement d'une certaine critique pour forcer un romancier
 à faire une préface. Puisque, par amour de la clarté, j'ai
 
-commis la faute d'en écrire une, je réclame le pardon des
+[p. 99] commis la faute d'en écrire une, je réclame le pardon des
 gens d'intelligence, qui n'ont pas besoin, pour voir clair,
 qu'on leur allume une lanterne en plein jour.
 avril 1868.
@@ -2755,7 +2755,7 @@ secret d'une confession. Puis, lorsque je relisais ces lettres
 haletantes et fiévreuses, vides de faits, se liant à peine les
 unes aux autres, je me décourageais, je me disais que les
 
-lecteurs accueilleraient sans doute fort mal une pareille
+[p. 100] lecteurs accueilleraient sans doute fort mal une pareille
 publication, toute diffuse, toute folle etemportée. La douleur
 n'a qu'un cri: l'œuvre est une plainte sans cesse répétée.
 J'hésitais comme homme et comme écrivain.
@@ -2791,7 +2791,7 @@ un jour. Il cherche avec un désespoir immense une vérité À
 qui le soutienne. Aujourd'hui, il nous conte sa jeunesse;
 désolée, il nous montre ses plaies, il crie ce qu'il a souffert,;
 
-afin d'éviter à ses frères de pareilles souffrances. Les temps
+[p. 101] afin d'éviter à ses frères de pareilles souffrances. Les temps
 sont mauvais pour les cœurs qui ressemblent aux siens,
 
 Je puis d'un mot caractériser son œuvre, lui accorder le
@@ -2828,7 +2828,7 @@ Aventures du grand Sidoine et du petit Médéric.
 
 un volume, 308 pages;
 
-A Ninon, daté de Paris premier octobre 1874;
+[p. 102] A Ninon, daté de Paris premier octobre 1874;
 Contes. — Un Bain;
 Les Fraises;
 Le Jeûne;
@@ -2854,7 +2854,7 @@ L' Inondation.
 Les Mystères de Marseille, édition complète en
 un volume, 448 pages;
 
-Le Vœu d'une morte, édition complète en un
+[p. 103] Le Vœu d'une morte, édition complète en un
 
 Ce volume contient, outre le Vœu d'une morte:
 
@@ -2891,7 +2891,7 @@ Proudhon et Courbet;
 Le Catholique hystérique ;
 La Littérature et la Gymnastique;
 
-Gustave Doré ;
+[p. 104] Gustave Doré ;
 
 Les Chansons des rues et des bois;
 La Mère ;
@@ -2922,7 +2922,7 @@ Qu'il me soit permis de témoigner publiquement toute ma
 gratitude à la grande nation qui a Bien voulu m'accueillir
 et m'adopter, au moment où pas un journal, à Paris, ne à
 
-m'acceptait et ne tolérait ma bataille littéraire. La Russie,
+[p. 105] m'acceptait et ne tolérait ma bataille littéraire. La Russie,
 dans une de mes terribles heures de gêne et de découragement, m'a rendu toute ma foi, toute ma force, en me
 donnant une tribune et un public, le plus lettré, le plus
 passionné des publics. C'est ainsi qu'elle m'a fait, en critique, ce que je suis maintenant. Je ne puis en parler sans
@@ -2978,7 +2978,7 @@ son vrai sens, sa valeur exacte. Elle n'est, après les autres
 montravail complet. J'espère qu'on voudra bien comprendre.
 Il me reste à m'excuser de donner sur Balzac une étude
 
-absolument indigne de lui. Ce n'est là qu'une compilation
+[p. 107] absolument indigne de lui. Ce n'est là qu'une compilation
 faite à l'aide de sa Correspondance. Je comptais reprendre
 ce travail, l'élargir en étudiant plus particulièrement en lui,
 le romancier. Mais, comme le temps et le courage m'ont
@@ -3018,7 +3018,7 @@ et sous le coup de l'actualité, mon ambition serait d'avoir
 écrit un livre. En tout cas, telles sont mes idées sur notre
 théâtre, j'en accepte hautement la responsabilité,
 
-Comme mes articles étaient nombreux, j'ai dû les répartir
+[p. 108] Comme mes articles étaient nombreux, j'ai dû les répartir
 en deux volumes. Le Naturalisme au Théâtre n'est donc
 qu'une première série. La seconde: Nos auteurs dramatiques,
 paraîtra prochainement.
@@ -3045,7 +3045,7 @@ Nos Auteurs dramatiques, édition complète en un
 Voulant réunir les articles de critique dramatique publiés,
 par moi dans Le Bien public et dans le Voltaire, j'ai les )
 
-Le premier volume a paru dernièrement sous ce titre:
+[p. 109] Le premier volume a paru dernièrement sous ce titre:
 Le Naturalisme au Théâtre. Je donne aujourd'hui le second,
 sous cet autre titre: Nos Auteurs dramatiques.
 
@@ -3075,7 +3075,7 @@ Théodore de Banville;
 Edmond et Jules de Goncourt;
 Erckmann-Chatrian.
 
-Documents littéraires, études et portraits, édition
+[p. 110] Documents littéraires, études et portraits, édition
 complète en un volume, 422 pages;
 Les études que je réunis aujourd'hui ont toutes paru dans
 le Messager de l'Europe, une revue de Saint-Pétersbourg,
@@ -3104,7 +3104,7 @@ les pures fantaisies, les airs de flûte que je jouais entre
 deux batailles, et que je réserve pour un autre recueil. Je
 publie les seuls articles de polémique.
 
-Aujourd'hui, me voilà dans la retraite. Depuis quatre
+[p. 111] Aujourd'hui, me voilà dans la retraite. Depuis quatre
 mois, j'ai quitté la presse, et je compte bien n'y point rentrer, sans vouloir toutefois m'engager à cela par un
 serment solennel. C'est un état de bien être profond, ce
 désintéressement de l'actualité, cette paix de l'esprit appliqué tout entier à une œuvre unique, surtout au sortir de
@@ -3142,7 +3142,7 @@ dans mes sept volumes de critique, que le développement
 . continu, et seulement de plus en plus appuyé, de la même
 idée. L'homme qui, l'année dernière, à quarante et un ans,
 
-publiait les articles d'Une Campagne, est encore celui qui,
+[p. 112] publiait les articles d'Une Campagne, est encore celui qui,
 à vingt-cinq ans, écrivait Mes Haines. La méthode est
 restée la même, et le but, et la foi. Ce n'est pas à moi de
 décider si j'ai fait quelque lumière, mais je puis constater
@@ -3178,7 +3178,7 @@ le penser, et quitte à gâter les joies de sa vie! Voilà quelle a
 été ma passion, j'en suis tout ensanglanté, mais je l'aime, et
 si je vaux quelque chose, C'est par elle, par elle seule!
 
-. D'ailleurs, elle est la grande force. Malgré les erreurs que
+. [p. 113] D'ailleurs, elle est la grande force. Malgré les erreurs que
 j'ai pu commettre, on a entendu ma voix, parce que j'étais
 convaineu et que j'étais passionné. Dans notre effroyable
 charivari contemporain, j'ai réussi à me faire écouter, parfois. Refusez-moi tout, discutez et niez: je n'en ai pas
@@ -3212,7 +3212,7 @@ Un homme très fort..
 Les trente-six Républiques.
 Le parti de l'indignation.
 
-L'encre et le sang.
+[p. 114] L'encre et le sang.
 Impuissance de la critique.;
 Futur ministre.
 Une statue pour Balzac.
@@ -3240,7 +3240,7 @@ Pro domo
 Le suffrage universel.
 Pluie de couronnes.
 
-Esclaves ivres.
+[p. 115] Esclaves ivres.
 Adieux.
 
 Nouvelle campagne, 1896, édition complète en un
@@ -3267,7 +3267,7 @@ Les Droiüs du Romancier;
 Auteurs et éditeurs;
 Les Droits du Critique.
 
-La Vérité en marche, édition complète en un
+[p. 116] La Vérité en marche, édition complète en un
 
 La vérité est en marche
 et rien ne l'arrêtera,
@@ -3302,7 +3302,7 @@ Pour plus tard, mon intention est d'utiliser, en deux
 œuvres, les notes que j'ai prises. Je voudrais, sous le titre:
 « Impressions d'audiences conter mes procès, dire toutes
 
-à les monstrueuses choses et les étranges figures qui ont
+[p. 117] à les monstrueuses choses et les étranges figures qui ont
 défilé devant moi, à Paris et à Versailles. Et je voudrais,
 sous le titre: « Pages d'exil conter mes onze mois d'Angleterre, les échos tragiques qui retentissaient en moi, à
 chaque dépêche désastreuse de France, tout ce qui s'évoquait loin de la patrie, les faits et les personnages, dans la
@@ -3341,7 +3341,7 @@ j'ai tenu à laisser le recueil à l'Histoire, à la Justice de
 demain.
 
 Paris, le premier février 1901.
-Émize ZOLA
+[p. 118] Émize ZOLA
 
 M. Scheurer-Kestner, article paru dans le Figaro du
 novembre 1897;
@@ -3367,7 +3367,7 @@ dans l'Aurore du 28 mai 1898, des 23, 24 et 31 janvier
 La préface du volume a été publiée dans l'Aurore
 du samedi 16 février 1901.
 
-Théâtre, édition complète en un volume, 518 pages;
+[p. 119] Théâtre, édition complète en un volume, 518 pages;
 
 Les trois pièces que je réunis dans ce volume n'ont eu
 aucun succès. Thérèse Raquin a été jouée neuf fois; Les
@@ -3400,7 +3400,7 @@ nettement où je voulais aller. On ne tue pas un livre. On
 peut chercher à l'enterrer sous le silence ou sous le scandale, mais il ressuscite à son heure, il a quand même le
 succès qu'il doit avoir. Malheureusement, au théâtre, les
 
-conditions changent. Une pièce sifflée est une pièce tuée. À
+[p. 120] conditions changent. Une pièce sifflée est une pièce tuée. À
 Il faut des circonstances extraordinaires pour qu'elle soit
 reprise un jour dans de bonnes conditions, et qu'un nou-:
 veau public casse le jugement du premier, s'il y a lieu.
@@ -3430,7 +3430,7 @@ Cluny, le 3 novembre 1874;
 Le Bouton de rose, comédie en trois actes, représentée
 pour la première fois, à Paris, sur le théâtre du PalaisRoyal, le 6 mai 1878.
 
-EN COLLABORATION
+[p. 121] EN COLLABORATION
 
 Les Soirées de Médan, édition complète en un
 volume, 298 pages, dont 50 de Zola;
@@ -3465,7 +3465,7 @@ En dénombrant les douze cents personnages des Rougon-
 
 Macquart, en résumant Jeurs faits et gestes à travers vingt
 
-volumes, l'auteur n'a pas perdu de vue que, pour avoir un;
+[p. 122] volumes, l'auteur n'a pas perdu de vue que, pour avoir un;
 intérêt véritable, son livre devait respecter, non seulement
 le fond, mais la forme même de l'œuvre si considérable
 d'Émile Zola. Aussi trouvera-t-on ici certaines tournures
@@ -3500,7 +3500,7 @@ comme Léon Josserand ou sceptiques comme Camy-Lamotte,
 des militaires comme le colonel Jobelin ou le général
 Bourgain-Desfeuilles, justifient par leur mentalité tout le
 
-trouble où s'enlize notre époque. Si chacun d'eux n'est qu'un
+[p. 123] trouble où s'enlize notre époque. Si chacun d'eux n'est qu'un
 comparse, ils prennent dans l'ensemble un aspect redoutable, ils sont la vérité même. Du Poizat, Mélanie Correur,
 Gilquin, Kahn, la terrible bande d'Eugène Rougon, toujours
 affamée, toujours prête à mordre, expliquent chez les
@@ -3534,7 +3534,7 @@ fortune aux pauvres et s'enterre vivante, possède un trait
 commun, la pureté de l'idéal, avec la farouche Annouchka,
 qui meurt courageusemient pour sa foi. Et si la critique est
 
-en veine de découvertes, elle doit apercevoir, à travers les
+[p. 124] en veine de découvertes, elle doit apercevoir, à travers les
 rudesses des Rougon-Macquart, toute une pléiade d'adorables femmes, telles que nul auteur féministe n'en imagina À
 jamais. Si elle veut faire une étude sur les Femmes dans
 l'œuvre d'Émile Zola, elle ajoutera à tous ces noms ceux de
@@ -3568,7 +3568,7 @@ de Bismarck; le peintre Gagnière fera défiler devant nous
 les maîtres de la musique, depuis Haydn et Mozart jusqu'au
 dieu Wagner; Angélique ouvrira la Légende dorée, avec sa
 
-longue théorie de saintes et son envolée hors du réel; avec
+[p. 125] longue théorie de saintes et son envolée hors du réel; avec
 le chasseur d'Afrique Prosper Sambuc, nous assisterons à
 la mort glorieuse du général Margueritte. Et, à plusieurs
 reprises, comme en un fond nécessaire au tableau colossal,
@@ -3604,7 +3604,7 @@ l'enquête universelle? Cette machine éventrée, ces bêtes
 souffrantes et aimantes, vieillies et sacrifiées, sont comme
 les ombres douloureuses de tant de vaincus de la bataille
 
-sociale, le maigre Florent, le malchanceux Henri Deloncle,
+[p. 126] sociale, le maigre Florent, le malchanceux Henri Deloncle,
 et le petit François Quittard, et le père Josserand, et le
 remisier Massias, et le vieux Bonnemort, et Pauvre-Enfant,
 le pâle troupier du 5° de ligne, dont Henriette Weiss berce
@@ -3636,7 +3636,7 @@ Nous sommes en mesure d'envoyer les quarante-six
 volumes parus franco à domicile à Paris, en province
 ou à l'étranger pour la somme de 435 francs.
 
-Le catalogue de Fasquelle, février 1902, outre les
+[p. 127] Le catalogue de Fasquelle, février 1902, outre les
 mille que nous avons comptés, donne les millésimations
 suivantes :
 Si nous ajoutons ce nouveau total de
@@ -3648,7 +3648,7 @@ sans compter les exemplaires non millésimés, des
 autres volumes, et sans compter les traductions, qui
 sont, paraît-il, innombrables.
 
-En dehors de la Bibliothèque-Charpentier, Charpentier puis Fasquelle ont édité de Zola:
+[p. 128] En dehors de la Bibliothèque-Charpentier, Charpentier puis Fasquelle ont édité de Zola:
 
 pour la première fois à Paris, sur le théâtre de la
 
@@ -3671,7 +3671,7 @@ la scène de l'Académie Nationale de Musique, le
 15 février 1897; le poème, un volume grand de
 70 pages, Paris, Fasquelle, 1898, un franc
 
-L'Ouragan, drame lyrique en quatre actes, poème de
+[p. 129] L'Ouragan, drame lyrique en quatre actes, poème de
 Émire ZocA, musique de Arrrep BRUNEAU, représenté
 pour la première fois sur le Théâtre National de l'OpéraComique, le 29 avril 1907; le poème, un volume grand
 de 54 pages, Paris, Fasquelle, 1901, un franc
@@ -3689,7 +3689,7 @@ musique de ALFRED BRUNEAU, représenté, pour la première fois, à Paris, sur l
 Carvazno; le poème, un volume grand de
 66 pages, Paris, Fasquelle, 1894, un franc
 
-À La République et la Littérature, une plaquette
+[p. 130] À La République et la Littérature, une plaquette
 octavo de 40 pages, Paris, G. Charpentier, éditeur,
 13, rue de Grenelle-Saint-Germain, 1879, un franc
 Discours prononcé au Banquet de l'Association
@@ -3704,7 +3704,7 @@ Humanité — Vérité — Justice. — L'affaire Dreyfus.
 — Lettre à M. Félix Faure, président de la République, une plaquette octavo de 16 pages, Paris,
 Fasquelle, 1898.
 
-Enfin le catalogue de Fasquelle, février 1902, porte les
+[p. 131] Enfin le catalogue de Fasquelle, février 1902, porte les
 suivantes : .
 sur papier du Japon, les deux volumes,
 trente francs ;
@@ -3721,7 +3721,7 @@ les principaux artistes
 ZoLa. — Contes à Ninon, avec 2 dessins de Jeanniot,
 1 un volume
 
-Zoza. — Nouveaux Contes à Ninon, avec 2 des-:
+[p. 132] Zoza. — Nouveaux Contes à Ninon, avec 2 des-:
 sins de F. Fau, gravés à l'eau-forte par
 
 F. Massé, un volume
@@ -3758,14 +3758,14 @@ d'Anatole France...
 Gabriel Trarieux. — Émile Zola, homme d'action...
 Émile Zola. — Lettre à M. Félix Faure, président de la
 
-Fini d'imprimer deux mille exemplaires de ce
+[p. 136] Fini d'imprimer deux mille exemplaires de ce
 cinquième cahier le jeudi 4 décembre 1902
 
 à l'Imprimerie de Suresnes
 
 9, rue du Pont:
 
-Vient de paraitre
+[p. 138] Vient de paraitre
 de l'Académie française
 Gravées par ERNEST FLORIAN,
 quarto et octavo, imprimé en quatre couleurs par
@@ -3794,7 +3794,7 @@ gravures, sur japon ancien, au prix net de 125 francs
 26 collections d'épreuves d'artiste, de toutes les gravures,
 sur chine, au prix net de 100 francs
 
-Pour paraitre en décembre
+[p. 139] Pour paraitre en décembre
 de l'Académie française
 Décoré de compositions en camaïeu et en noir
 d'EUGÈNE GRASSET
@@ -3826,10 +3826,10 @@ Il sera tiré en outre:
 
 sur chine.?
 
-à Nous avons reçu de M. Urbain Gohier, sur papier
+[p. 140] à Nous avons reçu de M. Urbain Gohier, sur papier
 libre, la rectification suivante:
 
-UNE RECTIFICATION DE
+[p. 141] UNE RECTIFICATION DE
 
 Monsieur le rédacteur
 des Cahiers de la Quinzaine,
@@ -3859,7 +3859,7 @@ Mais l'approbation « du fond » me suflisait.
 
 cinquième cahier de la quatrième série
 
-Mon loyal ami, M. de Pressensé, m'approuvait si bien
+[p. 142] Mon loyal ami, M. de Pressensé, m'approuvait si bien
 qu'il me fournissait quelquefois des munitions. Par
 exemple, à propos des manœuvres qu'exécuta le citoyen
 Jaurès pour tirer d'un multi-millionnaire des subsides

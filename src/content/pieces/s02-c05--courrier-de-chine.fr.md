@@ -7,7 +7,7 @@ author: lionel-landry
 isAvertissement: false
 wordCount: 3074
 ---
-Quand notre ami Lionel Landry partit volontaire pour
+[p. 67] Quand notre ami Lionel Landry partit volontaire pour
 tenir dans le corps expéditionnaire un emploi de non
 belligérant, il vint rapidement nous dire adieu. On pouvait croire alors que l'expédition ne serait pas ce qu'elle
 est devenue.
@@ -60,7 +60,7 @@ ont été détruites par les Chinois. Beaucoup ont été
 pillées par les troupes auxquelles d'habiles Européens ont racheté de quoi monter leurs magasins.
 Les autres concessions ont été épargnées.
 
-Les ruines s'entassent dans les faubourgs de
+[p. 69] Les ruines s'entassent dans les faubourgs de
 Tien-Tsin, où le colonel de Pélacot livra les engagements sévères des 11 et 12 juillet.
 
 Yang-Tsoun, qui avait entre et 60.000 habitanis, est peuplée maintenant de 3 ou 4.000 Chinois
@@ -87,7 +87,7 @@ nations l'ont ensuite massacrée et pillée jusqu'à
 l'anéantissement. On a là, sans conteste, tué des
 femmes et des enfants — autre part aussi probablement. Les Russes ont brûlé et saccagé d'immenses
 
-magasins de thé et de porcelaine. La ville est
+[p. 70] magasins de thé et de porcelaine. La ville est
 déserte, mais les chiens sont revenus aux foyers
 qu'ils gardaïent, et maintenant y meurent de faim,
 résignés.
@@ -115,7 +115,7 @@ pas de résistance sur la route; Pékin, défendu, eût
 Le pillage de Pékin fut complet et l'exemple vint
 de haut. Ce ne sont pas des accusations que j'apporte ici: car je n'ai pas de preuve absolue, mais
 
-des faits vrais dans leur ensemble, vérifiés généralement par moi quant à leurs résultats, et qui
+[p. 71] des faits vrais dans leur ensemble, vérifiés généralement par moi quant à leurs résultats, et qui
 caractérisent l'œuvre que l'on accomplit ici.
 
 Le palais impérial a été complètement vidé;
@@ -143,7 +143,7 @@ dessus à Rome, où l'on dit qu'il va.
 Les religieuses se firent donner des corvées d'infirmiers, qu'elles menaient aux bons endroits; elles
 ont retrouvé sous les ruines des objets de haute
 
-valeur, fourrures, meubles, etc. D'ailleurs elles n'en
+[p. 72] valeur, fourrures, meubles, etc. D'ailleurs elles n'en
 tiennent pas boutique et en font bénéficier libéralement les malades; inutile de dire que les infirmiers ne se sont pas oubliés.
 On discute sur le nombre de caisses emportées
 par un officier très haut placé. Les uns disent deux
@@ -165,7 +165,7 @@ des officiers protester hautement contre la destinée
 parce que leur part n'était que de 1.500 francs.
 La férocité a égalé l'avidité.
 
-Au début le massacre était général; on tuait les
+[p. 73] Au début le massacre était général; on tuait les
 Chinois pour le plaisir, ou bien parce qu'on ne
 voyait pas leurs mains. Plus tard, on ne tirait plus
 que sur ceux qui n'avaient pas le drapeau d'une des
@@ -196,7 +196,7 @@ revendre à d'autres coolies.
 J'ai entendu un médecin de la marine dire à des
 soldats qui embarquaient sur des jonques: « Ne
 
-prenez pas de bois, vous prendrez celui des coolies; À
+[p. 74] prenez pas de bois, vous prendrez celui des coolies; À
 ce n'est pas la peine d'installer un fourneau; vous
 prendrez le fourneau des Chinois, ces gens-là n'ont
 pas besoin de manger. »
@@ -222,7 +222,7 @@ aise de les voir partir en Mandchourie.
 
 Des gens bien informés m'ont dit que les articles
 
-publiés par la Dépêche de Toulouse sur l'attitude
+[p. 75] publiés par la Dépêche de Toulouse sur l'attitude
 de la Russie étaient l'exacte vérité. Je n'ai pu encore les lire; ils annonçaient ce que nous voyons
 ici.
 
@@ -244,7 +244,7 @@ progrès ont été faits. Dans les colonnes du lieutenant-colonel Drude, du lieu
 général Baïlloud a su faire complètement respecter,
 du moins des témoins sérieux et honnêtes me l'ont
 
-dit, la partie de la ville occupée par les troupes
+[p. 76] dit, la partie de la ville occupée par les troupes
 françaises. Il a refusé un présent assez considérable
 que lui apportaient de notables Chinois, et il a demandé des peaux de moutons pour ses troupes, qui
 ne seront sans doute pas inutiles.
@@ -272,7 +272,7 @@ de Pékin:
 « Je suis dégoûté d'être venu ici, car j'ai vu
 des choses écœurantes. Je serais désolé de n'être
 
-pas venu, car l'impression que j'ai eue est inoubliable. »
+[p. 77] pas venu, car l'impression que j'ai eue est inoubliable. »
 
 « À Madagascar, j'avais vu des canailleries. J'ai
 eu l'humiliation de m''entendre traduire par un
@@ -298,7 +298,7 @@ de la moralité chez tous ceux qui arrivent ici. »
 l'infanterie de marine (et ils ont des officiers qui ont
 réfléchi, qui se rendent compte des choses et qui les
 
-tiennent, par exemple le capitaine D****à T°******),
+[p. 78] tiennent, par exemple le capitaine D****à T°******),
 nos troupes sont encore celles qui ont le moins
 pillé. J'ai rencontré ces officiers allemands si chics
 qui redescendent de Pékin en étalant des fourrures

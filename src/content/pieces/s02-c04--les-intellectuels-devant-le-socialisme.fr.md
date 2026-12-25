@@ -270,7 +270,7 @@ ce fait est souvent méconnu. On considère parfois
 le socialisme comme le produit de conceptions philosophiques ou idéologiques, — ou encore comme
 le développement progressif des institutions étaliques. C'est une double erreur. Insistons d'autant
 
-plus sur ce fait qu'il est travesti: que le socialisme
+[p. 12] plus sur ce fait qu'il est travesti: que le socialisme
 ruine les systèmes d'idées et d'institutions existants,
 parce qu'il est essentiellement constitué par un ensemble d'idées, de sentiments et d'institutions qui
 sont propres à la classe ouvrière et qui s'opposent
@@ -292,7 +292,7 @@ des atteintes de la réaction les conquêtes de
 la démocratie républicaine, et sauvegarder les
 droits essentiels de la personne. En Allemagne,
 
-vous avez vu avec quelle force la démocratie
+[p. 13] vous avez vu avec quelle force la démocratie
 socialiste s'est dressée naguère pour protéger la
 liberté de l'art et de la science menacée par la loi
 Heinze, et empêcher, comme l'a dit Jaurès, que la
@@ -314,7 +314,7 @@ et collaborer au mouvement des faits viennent au
 socialisme, et le socialisme les arrache au monde
 capitaliste.
 
-Qu'entend-on par intellectuels? C'est une expression vague, dont il est difficile de préciser le contenu, parce qu'elle s'applique à des catégories
+[p. 14] Qu'entend-on par intellectuels? C'est une expression vague, dont il est difficile de préciser le contenu, parce qu'elle s'applique à des catégories
 disparates d'individus, qui ne comportent pas une
 définition commune. On comprend d'abord sous
 cette expression tous les gens qui ont une culture
@@ -329,7 +329,7 @@ Vous savez que cette distinction instituéeentre travail manuel ettravailintelle
 le travail manuel, tout effort intellectuel ne disparaît pas, — et que de travaux dits intellectuels ne
 le sont guère! Mais cette différenciation nous est
 
-historiquement donnée par le développement de la
+[p. 15] historiquement donnée par le développement de la
 production moderne. Marx a marqué ce processus
 La grande industrie mécanique, dit-il, active la
 séparation entre le travail manuel et les puissances
@@ -354,7 +354,7 @@ la remarque. Les intellectuels forment des catégories
 très différentes, des coteries à part, et ne sont unis
 dans ces subdivisions que par une sorte de lien corporatif. Et même dans chacune de ces catégories,
 les intérêts professionnels des individus sont loin
-d'être semblables. La situation d'un pauvre journaliste à 150 ou 200 franes par mois n'a rien de commun
+d'être semblables. La situation d'un pauvre [p. 16] journaliste à 150 ou 200 franes par mois n'a rien de commun
 avec la situation d'un rédacteur en chef à 1000 ou
 francs d'appointements mensuels. Vous pouvez
 voir ainsi combien il est inexact de parler, au sens -
@@ -378,7 +378,7 @@ raison qu'ils ne sont unis par aucun lien effectif de
 solidarité, mais qu'il existe au contraire entre eux,
 plus furieusement que dans aucune autre classe, une: à
 
-concurrence jalouse, une rivalité féroce, un esprit
+[p. 17] concurrence jalouse, une rivalité féroce, un esprit
 d'intrigues, une course aux places. Donc ce n'est
 que par un abus de mots que l'on dit: la classe
 des intellectuels. Sous-classe conviendrait davantage, ou mieux hors-classe.
@@ -400,7 +400,7 @@ Je n'ai pas à insister sur le rôle décisif joué
 par l'idéologie dans l'histoire. Je ne veux pas
 recommencer devant vous un débat qui pourrait durer longtemps. Engels, dans ses fameuses
 lettres sur le matérialisme historique, y a suffisamment insisté pour que tous ceux qui se réclament
-aujourd'hui plus ou moins du marxisme le reconnaissent pleinement avec lui. Les systèmes idéologiques, en tant qu'ils traduisent des réalités
+aujourd'hui plus ou moins du marxisme le reconnaissent pleinement avec lui. Les systèmes [p. 18] idéologiques, en tant qu'ils traduisent des réalités
 économiques et sociales, sont un moteur puissant
 du mouvement historique. Nul ne conteste l'influence des systèmes juridiques et moraux qui ont
 été successivement l'œuvre des moines de l'Église
@@ -424,7 +424,7 @@ intérêts généraux de la société. Dans la lutte menée
 contre les forces existantes, ils représentent l'esprit
 critique. Leur rôle essentiel est de ruiner l'autorité
 qui est à la base de l'ancien régime. Ils dépassent
-par la pensée le moment historique où ils se trouvent, sans tenir compte des formes d'appropriation
+par la pensée le moment historique où ils se [p. 19] trouvent, sans tenir compte des formes d'appropriation
 traditionnelles ou nouvelles: ils pressentent l'avenir
 historique, et par cela seul se trouvent singulièrement favoriser le triomphe de la bourgeoisie.
 
@@ -446,7 +446,7 @@ sur cette classe, et elle la développe prodigieusement. Des capacités techniqu
 ingénieurs, chimistes, agronomes, etc., sont créées
 à jet continu, selon les exigences croissantes
 de l'évolution industrielle. L'État se développe,
-l'administration publique et privée s'accroît, l'enseignement s'organise, le journalisme s'étend
+l'administration publique et privée s'accroît, [p. 20] l'enseignement s'organise, le journalisme s'étend
 autant de causes d'une évocation prodigieuse de
 forces intellectuelles, qui se traduit bientôt par une
 véritable surproduction.
@@ -469,7 +469,7 @@ Il est vrai que la classe bourgeoise accroît sans
 interruption la production de capacités techniques,
 si bien que le prolétariat intellectuel tend de plus
 
-en plus à mériter son nom, parce qu'il se forme de
+[p. 21] en plus à mériter son nom, parce qu'il se forme de
 plus en plus à l'état de classe stable. Les couches
 inférieures des intellectuels descendent à une position voisine de celle des prolétaires. Les traitements diminuent, les appointements tombent à un
 niveau de misère. Ce n'est plus seulement lorsqu'ils
@@ -494,7 +494,7 @@ joindre à celle que nous avons déjà indiquée, vous
 voyez avec quelle rapidité se développe la classe
 des intellectuels.
 
-Si nous essayons donc de situer la classe intellectuelle dans le système de la production capitaliste,
+[p. 22] Si nous essayons donc de situer la classe intellectuelle dans le système de la production capitaliste,
 nous nous rendons compte qu'elle n'est pas liée
 directement à la division de la société en classes,.
 mais bien au système lui-même, considéré dans
@@ -514,7 +514,7 @@ sans peine les plus aptes à tout comprendre, les
 plus capables de tout gouverner, les plus dignes de
 tout diriger. Le travail aux ouvriers, le pouvoir aux
 gens cultivés! C'est ainsi qu'ils entendent la hiérarchie sociale. N'est-ce pas un publiciste français,?
-M. Henry Bérenger, qui, dans un livre symptomatique autant que prétentieux: L'Aristocratie intellectuelle, a posé la candidature des intellectuels
+M. Henry Bérenger, qui, dans un livre [p. 23] symptomatique autant que prétentieux: L'Aristocratie intellectuelle, a posé la candidature des intellectuels
 la dictature du monde?.
 
 Ils ont pour eux, en quelque mesure, la tradition.
@@ -532,7 +532,7 @@ proposé: nous savons ce que nous entendons par
 socialisme et par intellectuels. Nous connaissons
 l'évolution de ces deux facteurs sociaux. Comment
 se rencontrent-ils et que résulte-t-il de leur combinaison?
-Il est facile de comprendre comment à un moment
+[p. 24] Il est facile de comprendre comment à un moment
 donné les intellectuels allaient pénétrer dans le
 socialisme. Le double caractère de notre mouvement, son caractère prolétarien et son caractère
 la fois idéaliste et scientifique étaient les deux
@@ -551,7 +551,7 @@ de plus en plus au prolétariat. La conscience de
 classe doit s'éveiller en eux sans difficulté, parce
 que la vie pratique, les conditions réelles de la production moderne sont la dure école où ils sont élevés. Ils peuvent se reconnaître les frères de misère
 
-des travailleurs manuels, parce que leurs fonctions
+[p. 25] des travailleurs manuels, parce que leurs fonctions
 dans l'œuvre de la production sont du même ordre,
 sinon du même degré, et parce que c'est le même
 engrenage économique qui les broie tous deux. La
@@ -574,7 +574,7 @@ vastes espoirs de domination qu'avait fait naître en
 eux l'éducation privilégiée, l'instruction bourgeoise,
 l''émulation concurrentielle. Tels que le monde capitaliste les a vomis, tels aussi le mouvement socialiste les reçoit. Ils ne sont que des déchets.
 
-Si la conscience de classe ou l'intérêt personnel
+[p. 26] Si la conscience de classe ou l'intérêt personnel
 poussent dans le socialisme la partie des intellectuels qui tend à se prolétariser de plus en plus,
 d'autres motifs d'action déterminent à venir au
 mouvement de transformation sociale d'autres
@@ -601,7 +601,7 @@ sociaux, les mystiques, tous ceux que trouble le
 prodigieux désordre de notre société, tous se sentent plus ou moins attirés vers un mouvement qui
 doit changer le monde!
 
-Il y a là-dessus d'Engels une page pénétrante
+Il [p. 27] y a là-dessus d'Engels une page pénétrante
 dans ses Contributions à l'Histoire du Christianisme primitif, il rappelle combien, à cet égard,
 l'histoire de ce christianisme primitif présente de
 ressemblances avec le mouvement ouvrier moderne.
@@ -625,7 +625,7 @@ avec lui, des scories et des rebuts.
 Mais à côté de ces éléments troubles ouincertains,
 la classe lettrée a fourni et fournit au socialisme
 
-ses forces intellectuelles les plus pures. La science
+[p. 28] ses forces intellectuelles les plus pures. La science
 et le prolétariat se pénètrent. L'un et l'autre, par
 des voies différentes, aboutissent aux mêmes conelusions. Dans le Manifeste des Communistes, Marx
 avait déjà fait remarquer que le prolétariat absorbe
@@ -646,7 +646,7 @@ moins rendu à la pensée socialiste les plus éminents
 services. La conquête de ces intellectuels d'élite est
 en quelque sorte le rachat du danger de l'arrivisme.
 
-Il va sans dire que ces divers mobiles et ces
+[p. 29] Il va sans dire que ces divers mobiles et ces
 diverses raisons d'adhérer au socialisme se
 dans la réalité. Un prolétaire intellectuel peut avoir
 été déterminé par des motifs scientifiques, et il est
@@ -656,7 +656,7 @@ historique se rencontrent dans le même individu.
 La différenciation des mobiles que nous avons
 essayée a eu pour utilité de faciliter l'analyse psychologique et de déterminer plus exactement quels
 sont les éléments complexes que la classe des intellectuels fournit au socialisme.
-Ces éléments complexes étant donnés, quel rôle
+[p. 30] Ces éléments complexes étant donnés, quel rôle
 jouent-ils dans l'organisation et dans la direction
 du mouvement socialiste? C'est là le problème que
 nous nous sommes posé.
@@ -675,7 +675,7 @@ réelles du développement historique. A cette phase
 initiale, que nous pouvons placer avant et vers
 la manière utopique de voir subsiste encore
 fortement. L'organisation de la classe ouvrière
-commence à peine, l'évolution de la société capitaliste est imparfaitement connue, et les constructions purement idéologiques dominent le mouvement. On assiste à cette floraison de systèmes communistes, les plans de société abondent, l'imagination des réformateurs sociaux se donne libre carrière. Tous ces théoriciens viennent de la classe
+commence à peine, l'évolution de la société capitaliste est imparfaitement connue, et les constructions purement idéologiques dominent le mouvement. On assiste à cette floraison de systèmes [p. 31] communistes, les plans de société abondent, l'imagination des réformateurs sociaux se donne libre carrière. Tous ces théoriciens viennent de la classe
 intellectuelle, et bien que la plupart soient des
 hommes de génie, ils n'en apportent pas moins à la
 classe ouvrière des systèmes fabriqués par eux en
@@ -701,7 +701,7 @@ doivent fournir les directeurs et les fonctionnaires
 du nouvel ordre de choses. D'autres sont simplement
 désespérés par les inégalités sociales, vouent une
 haine à mort au régime bourgeois: ils annoncentles
-blanquistes. D'autres encore, plus doux et plus sentimentaux, rappellent nos Fabiens actuels. Il y en a
+blanquistes. D'autres encore, plus doux et plus [p. 32] sentimentaux, rappellent nos Fabiens actuels. Il y en a
 aussi qui, fatigués de toute autorité, se révoltent, et
 constituent les précurseurs de l'anarchie. Mais tous
 ces membres de la classe intellectuelle tendent
@@ -726,7 +726,7 @@ Le rôle des idéologues dans la première phase
 du mouvement socialiste contemporain a donc
 - été de lui fournir des systèmes et des théories,
 
-qui n'ont pas été sans influence sur son développement. Ils ont de plus dirigé contre le régime capitaliste la plus décisive des critiques. Et de même
+[p. 33] qui n'ont pas été sans influence sur son développement. Ils ont de plus dirigé contre le régime capitaliste la plus décisive des critiques. Et de même
 que, dans la période précédente, leurs devanciers
 avaient battu en brèche le principe d'autorité, et
 préparé ainsi l'ascension de la classe bourgeoise, de
@@ -745,7 +745,7 @@ intellectuels, pour toutes ces médiocrités bavardes
 et bruyantes, aptes à jeter de la poudre aux yeux
 des masses, capables de manier tant bien que mal
 
-un langage abstrait éblouissant, et prêts à parler de
+[p. 34] un langage abstrait éblouissant, et prêts à parler de
 tout sans rien savoir. La pénétration des socialistes
 dans le Parlement, la conquête des municipalités,
 la création de journaux du parti: autant de raisons
@@ -763,7 +763,7 @@ d'État, créant à ses dépens des situations aux intellectuels, vont en sens i
 Ce qui favorise, au surplus, le succès de ces derniers intellectuels, c'est que le mouvement, dans
 cette phase, est divisé en fractions rivales, à la tête
 desquelles se trouvent des chefs puissants. Ces
-chefs ont besoin d'une clientèle, et ce sont naturellement ces intellectuels déclassés qui la leur
+chefs ont besoin d'une clientèle, et ce sont [p. 35] naturellement ces intellectuels déclassés qui la leur
 fournissent.
 
 Il faut dire que d'habitude les chefs valent singulièrement mieux que les parasites qui leur font cortège. Leurs hautes qualités personnelles, le rayonnement de leur action, la puissance de leur parole,
@@ -788,7 +788,7 @@ force la conception particulière qu'ils se font du
 
 Vous vous rendez facilement compte du résultat.
 
-Le mouvement socialiste tend à se couper en deux
+[p. 36] Le mouvement socialiste tend à se couper en deux
 catégories d'éléments contradictoires, et à reproduire la subdivision même des classes de la société
 bourgeoise: en haut, une aristocratie de meneurs,
 avec des intérêts particuliers et une mentalité spéciale; en bas, la classe ouvrière, se laissant plus ou
@@ -810,7 +810,7 @@ de places. Bien intentionné ou intéressé, le mépris
 de la masse est donc, la plupart du temps, au fond
 de l'action des intellectuels.
 
-Quant à la masse ouvrière, une partie accepte,
+[p. 37] Quant à la masse ouvrière, une partie accepte,
 durant cette seconde période, cette domination de
 gens qui lui en imposent par leur langage et par
 leur audace. C'est Proudhon qui, dans sa Capacité
@@ -831,7 +831,7 @@ Mais au moins quelle influence l'action des intellectuels — et je parle de tou
 contre les intellectuels en général, et contre l'action
 politique en particulier. C'est l'origine du manuellisme et du syndicalisme antiparlementaire.
 
-Le manuellisme est l'exagération d'un sentiment
+[p. 38] Le manuellisme est l'exagération d'un sentiment
 de légitime défiance à l'égard d'arrivistes sans scrupules ou de chefs autoritaires. Sa forme brutale
 exclusion des intellectuels de toute représentation
 du parti, n'est en rien défendable, sans nul doute.
@@ -853,7 +853,7 @@ mais elle est fondée.
 
 De toutes les observations qui précèdent, remarquez bien que je ne tire pas de condamnation
 l'égard des intellectuels. Je ne conteste pas qu'ils
-ne soient dans cette seconde période utiles en
+[p. 39] ne soient dans cette seconde période utiles en
 quelque manière au mouvement. J'indique seule-
 
 ment leur psychologie et leur rôle dans cette phase.
@@ -877,7 +877,7 @@ recevant son impulsion que d'elle-même.
 
 Un phénomène nouveau s'est produit: le prolétariat organisé a tiré de son propre milieu les capacités qui s'y sont lentement créées. Par une sorte de
 
-sélection, les ouvriers les plus capables, les plus
+[p. 40] sélection, les ouvriers les plus capables, les plus
 conscients ont acquis une importance et une autorité décisives. Ils contrebalancent l'influence des
 intellectuels et la modèrent. Ces représentants naturels de la classe ouvrière forment une catégorie
 nouvelle: Les intellectuels du prolétariat.
@@ -900,7 +900,7 @@ déterminées et qui leur sont plus spécialement
 propres, la politique par exemple, mais ils se trouvent en dehors des institutions proprement ouvrières. Ils sont impuissants à nuire au groupement
 collectif, parce que ce dernier ne le leur permettrait
 
-pas. Il a de ses intérêts une consciencesuffisante pour
+[p. 41] pas. Il a de ses intérêts une consciencesuffisante pour
 les faire respecter. Rappelez-vous ce que nous disait
 Anseele, il y a quelques mois, dans sa lumineuse
 conférence sur la Coopération et le Socialisme
@@ -926,7 +926,7 @@ le groupement socialiste est ou doit être le plus
 parfait des groupements démocratiques. C'est la
 masse qui a ou doit avoir le premier et le dernier
 
-mot. Dans cet organisme, le contrôle des représentants ou délégués est rigoureux. Les intellectuels
+[p. 42] mot. Dans cet organisme, le contrôle des représentants ou délégués est rigoureux. Les intellectuels
 sont ainsi sous la dépendance stricte du mouvement
 ouvrier, qu'ils ne peuvent corrompre. Journalistes,
 ils sont à sa solde, députés, à son service, propagandistes, à ses ordres.
@@ -949,7 +949,7 @@ préserver de toute intrusion étrangère, autant
 elle peut trouver dans les intellectuels d'utiles
 fonctionnaires et de précieux auxiliaires sur tous
 
-les autres terrains de son action. S'il y a danger,
+[p. 43] les autres terrains de son action. S'il y a danger,
 d'une façon générale, à ce que les intellectuels
 portent leur activité et leur mentalité dans les
 organisations purement ouvrières, s'ils sont incompétents pour tout ce qui touche à la vie économique du prolétariat, du moins sont-ils capables
@@ -972,7 +972,7 @@ Ces intellectuels ainsi employés par le parti.
 comment le parti les traite-til, matériellement?
 
 Cela a son importance! Nous sommes dans une
-organisation démocratique, ouvrière, où les divisions de la hiérarchie bourgeoise, fondées sur
+organisation démocratique, ouvrière, où les [p. 44] divisions de la hiérarchie bourgeoise, fondées sur
 la fausse supériorité des intellectuels, ne doivent
 pas se retrouver. La loi générale qui tend
 s'établir c'est que les appointements ne doivent
@@ -996,7 +996,7 @@ théorie toute conception de l'action socialiste,
 c'est-à-dire du but final et des moyens pratiques.
 J'ai marqué tout à l'heure que, dans les périodes
 
-d'organisation commencante ou attardée du prolétariat socialiste, la théorie était le résultat de
+[p. 45] d'organisation commencante ou attardée du prolétariat socialiste, la théorie était le résultat de
 points de vue personnels aux théoriciens, et
 qu'elle n'avait ainsi qu'une valeur subjective. Dans
 un mouvement de masses fortement constitué, la
@@ -1018,7 +1018,7 @@ les lignes directrices de l'action socialiste. Le prolétariat fournit les élé
 façon? L'agitateur socialiste renseigne la classe
 ouvrière sur son propre pouvoir, sur les conditions
 de la lutte; il fait le départ de ce qui est accessoire
-et de ce qui est essentiel, élimine le particulier et
+[p. 46] et de ce qui est essentiel, élimine le particulier et
 retient le général. En un mot, il cherche la formule
 la plus compréhensive des revendications qui
 s'imposent aujourd'hui à la classe ouvrière et qu'a
@@ -1046,7 +1046,7 @@ surtout lorsque cette conception a été sanctionnée
 par l'Internationale à ses débuts. Pour Marx, ce qui
 importe tout d'abord, c'est la réunion des éléments
 
-divers qui composent la classe ouvrière, le groupement total des membres du prolétariat militant.
+[p. 47] divers qui composent la classe ouvrière, le groupement total des membres du prolétariat militant.
 Cette unité d'organisation une fois réalisée, l'œuvre
 du théoricien est d'en extraire les revendications
 communes et de les synthétiser.
@@ -1063,13 +1063,13 @@ masse, instruits par elle, transformés par elle, assimilés par elle.
 C'est ce qui explique comment le socialisme devient de plus en plus réaliste, c'est-à-dire plus préoccupé des conditions réelles de la lutte, et moins
 hypnotisé par le cataclysme final. Tant que les intellectuels sont les directeurs exclusifs du mouvement,
 nous sommes en plein dans l'utopie. Nous allons au
-contraire vers la science, c'est-à-dire vers la conscience des nécessités de l'action pratique, à mesure que l'influence des intellectuels de la classe
+contraire vers la science, c'est-à-dire vers la [p. 48] conscience des nécessités de l'action pratique, à mesure que l'influence des intellectuels de la classe
 bourgeoise devient moins personnelle et que le
 
 développement des institutions économiques de la
 classe ouvrière donne naissance aux intellectuels
 du prolétariat.
-Nous avons examiné l'aspect général de notre
+[p. 49] Nous avons examiné l'aspect général de notre
 question. Mais c'est en France que le problème a
 été posé: c'est pour le socialisme français qu'il
 nous faut maintenant l'envisager.
@@ -1090,7 +1090,7 @@ un organisme collectif, ne peut dégager sa pensée
 commune. Le personnalisme domine tout. Le mouvement socialiste, sous l'influence d'individualités
 en lutte, s'attarde dans un émiettement stérile.
 
-Le fameux prolétariat intellectuel trouve dans ce
+[p. 50] Le fameux prolétariat intellectuel trouve dans ce
 désordre un élément de vie. Il profite, d'abord, de
 
 - l'absence de tout contrôle de la masse et agit en
@@ -1113,7 +1113,7 @@ bride à toutes les ambitions.
 
 Du côté des intellectuels, tout les a poussés à se
 
-diriger vers le socialisme. La croissance prodigieuse de la classe lettrée, l'impossibilité de satisfaire tous les désirs éveillés ont créé tout un monde
+[p. 51] diriger vers le socialisme. La croissance prodigieuse de la classe lettrée, l'impossibilité de satisfaire tous les désirs éveillés ont créé tout un monde
 de déclassés et de mécontents, avides de places et
 impatients d'emplois. Nulle part, au monde, il n'y a
 tant de diplômes et de parchemins distribués,
@@ -1137,7 +1137,7 @@ inutilisables par la vie pratique. La politique les
 reçoit tous, et le socialisme — en partage avec les
 mouvements de mécontentement, comme l'antisémitisme — en recueille une notable partie.
 
-Le socialisme en prend d'autant plus que la décomposition des vieux partis démocratiques, surtout du parti radical et du parti radical-socialiste,
+Le socialisme en prend d'autant plus que la décomposition des vieux partis démocratiques, [p. 52] surtout du parti radical et du parti radical-socialiste,
 ont encouragé singulièrement la venue au socialisme des professionnels de la politique. Le vent est
 au socialisme: qui n'est pas socialiste?
 
@@ -1162,7 +1162,7 @@ usum Delphini — des morales supérieures, des
 philosophies inédites et des cosmogonies nouvelles
 ne semble pas connaître de trêve. Il faut les prier
 
-de revenir de leur erreur au plus vite. Le prolétariat
+[p. 53] de revenir de leur erreur au plus vite. Le prolétariat
 a un fonds de richesses inépuisables: il donne
 beaucoup et prend peu.
 
@@ -1188,7 +1188,7 @@ les mêmes cadres de vie, il sera livré, comme une
 proie facile, à toutes les ambitions, les plus nobles
 comme les plus basses.
 
-C'est donc dans l'unification du parti socialiste
+[p. 54] C'est donc dans l'unification du parti socialiste
 que se trouve la solution de la question que nous
 nous sommes posée. Les intellectuels ne joueront
 de rôle efficace dans notre mouvement que le jour
@@ -1206,7 +1206,7 @@ La classe intellectuelle peut lui fournir ces spécialistes, comme elle lui donn
 le surplus, le prolétariat prendra lui-même dans son
 sein les meilleurs de ses membres capables de diriger
 l'action spécifiquement prolétarienne.
-Mais, camarades, tout en espérant que l'unification de notre parti imposera bientôt aux intellectuels qui viendront prendre place dans ses rangs le
+[p. 55] Mais, camarades, tout en espérant que l'unification de notre parti imposera bientôt aux intellectuels qui viendront prendre place dans ses rangs le
 rôle qui leur convient, il est un point sur lequel
 action des groupes d'étudiants socialistes — comme
 le Groupe des Étudiants collectivistes de Paris —
@@ -1224,7 +1224,7 @@ forcément dans les cadres sociaux: les uns
 parmi lesquels peut-être beaucoup d'étudiants —
 pauvres d'aujourd'hui — iront se souder à la bourgeoisie, les autres — parmi lesquels peut-être beaucoup d'étudiants riches ou aisés d'aujourd'hui —
 
-tomberont dans le prolétariat intellectuel. Ils n'ont
+[p. 56] tomberont dans le prolétariat intellectuel. Ils n'ont
 d'intérêts de classe que dans l'avenir. non dans le
 présent. Et ces intérêts futurs sont à la vérité trop
 incertains pour qu'ils puissent, en ce moment,
@@ -1249,7 +1249,7 @@ Par là peuventse conquérir les intelligences désintéressées, les conscience
 Rappelez-vous les déclarations d'Enrico Ferri, au
 récent Congrès international des Étudiants et
 
-Anciens Étudiants Socialistes. Vous n'avez pas
+[p. 57] Anciens Étudiants Socialistes. Vous n'avez pas
 oublié avec quelle vigueur il a exposé les résultats
 de sa longue expérience de professeur.
 simple préparation des esprits, par la seule prédisposition des consciences, accomplies par une méthode
@@ -1272,7 +1272,7 @@ diants Socialistes, en votant la déclaration dont
 vous vous souvenez: « Le Congrès considère que,
 tout en faisant appel aux intérêts de classe des
 
-futurs prolétaires intellectuels, la propagande s0cialiste dans les milieux universitaires doit s'adresser plus particulièrement à l'esprit scientifique, aux
+[p. 58] futurs prolétaires intellectuels, la propagande s0cialiste dans les milieux universitaires doit s'adresser plus particulièrement à l'esprit scientifique, aux
 
 sentiments moraux etaux aspirations démocratiques
 
@@ -1287,7 +1287,7 @@ l'appel aux intérêts: c'est un réconfortant présage
 d'avenir. Puisse-t:il signifier que parmi les intellectuels qui pénétreront demain dans le parti, ils
 seront nombreux ceux qui auront de leur rôle une
 juste notion!
-Camarades, nous avons ainsi esquissé le rôle des
+[p. 59] Camarades, nous avons ainsi esquissé le rôle des
 intellectuels dans le socialisme. Pour un mouvement inorganique, ils sont un danger: pour un
 parti unifié, ils sont une force. Leur tâche consiste
 à servir le prolétariat dans la lente formation de
@@ -1305,7 +1305,7 @@ délibérément dans l'action.
 
 Vous le voyez, il reste à poser et à résoudre bien
 
-d'autres problèmes. La situation de la classe intellectuelle est imparfaitement connue, parce que
+[p. 60] d'autres problèmes. La situation de la classe intellectuelle est imparfaitement connue, parce que
 difficile — ou peut-être impossible — à déterminer. Seuls les {echniciens peuvent être utilisés
 par la production moderne. Voilà ce qu'on peut
 affirmer en toute certitude. Les autres ne semblent
@@ -1329,7 +1329,7 @@ aux colonies ou de créer à leur profit des entreprises
 d'État. On s'est préoccupé aussi de modifier les
 programmes d'enseignement afin de créer des
 capacités plus conformes à l'évolution industrielle.
-Le professeur Stein voit le remède dans le développement indéfini du Socialisme d'État, qui permettrait de distribuer sans compter places et fonctions
+Le professeur Stein voit le remède dans le [p. 61] développement indéfini du Socialisme d'État, qui permettrait de distribuer sans compter places et fonctions
 aux inoccupés de la classe intellectuelle!
 
 Je ne nie pas l'importance du problème. Mais
@@ -1353,7 +1353,7 @@ Il est de ceux sur qui le socialisme doit se prononcer. La solution que nous avo
 au problème partiel, peut fournir une première
 contribution à la solution du problème général.
 
-Et peut-être estimerez-vous que nous sommes arrivés à un résultat, et que nous pouvons donner
+[p. 62] Et peut-être estimerez-vous que nous sommes arrivés à un résultat, et que nous pouvons donner
 comme conclusion à nos recherches cette formule
 Dans le socialisme, les intellectuels ne peuvent
 servir qu'à titre d'employés ou de légistes.

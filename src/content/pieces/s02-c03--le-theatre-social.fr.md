@@ -9,7 +9,7 @@ wordCount: 4999
 ---
 Citoyennes et citoyens,
 
-En annonçant une conférence sur le Théâtre
+[p. 55] En annonçant une conférence sur le Théâtre
 Social, je me suis servi d'une expression un peu
 trop générale et un peu vague, car le théâtre est
 toujours nécessairement social en ce sens qu'il est
@@ -27,7 +27,7 @@ bientôt passer.
 Eh bien, le jour où le théâtre à tendance socialiste
 s'acclimatera, le jour où il se répandra, le jour où
 
-il s'imposera au pouvoir lui-même et où ce ne seront
+[p. 56] il s'imposera au pouvoir lui-même et où ce ne seront
 plus seulement des allégories sociales comme celles
 de Marsolleau qui seront représentées à la scène,
 mais de véritables drames humains, dans lesquels
@@ -54,7 +54,7 @@ propagées par le livre. Les idées nouvelles portées
 et montantes portées sur le théâtre, ce n'est plus
 seulement l'idée nouvelle allant trouver l'individu
 
-dans le recueillement de la lecture solitaire; c'est le
+[p. 57] dans le recueillement de la lecture solitaire; c'est le
 prolétaire, c'est l'exploité, c'est l'écrasé se dressant
 tous son affranchissement. (Applaudissements)
 
@@ -76,7 +76,7 @@ principales: d'abord, dans la deuxième moitié du
 dix-huitième siècle, il contribue à la préparation de
 la Révolution Française et à l'avènement de la société bourgeoise; — puis, dans la première moitié
 
-et presque dans toute l'étendue du dix-neuvième
+[p. 58] et presque dans toute l'étendue du dix-neuvième
 siècle, il apparaît comme une critique partielle que
 la société bourgeoise, vaincue par l'évidence de ses
 propres maux et de ses propres contradictions, est
@@ -99,7 +99,7 @@ faut bien le dire, avec une étrange timidité; dans la
 deuxième moitié du dix-huitième siècle, le mouvement intellectuel, le mouvement social a été beaucoup plus hardi que le théâtre du temps. Il y avait
 un prodigieux mouvement d'idées dans cette Encyclopédie qui minait peu à peu par la critique tous
 
-les vieux dogmes et préparait la souveraineté de la
+[p. 59] les vieux dogmes et préparait la souveraineté de la
 raison. Il y avait un prodigieux mouvement social
 dans cette bourgeoisie grandissante de l'industrie,
 du grand commerce, des grandes villes manufacturières, des grands ports, dans cette grande bourgeoisie de Lyon, Nantes, Bordeaux, Paris, de toutes
@@ -122,7 +122,7 @@ profondeurs ignorées de misère et de souffrance, et
 il aurait voulu appeler sur ces profondeurs ignorées
 de souffrance l'attention de ses contemporains,
 
-même l'attention des grands, des puissants. C'est
+[p. 60] même l'attention des grands, des puissants. C'est
 ainsi que dans sa dédicace du Père de Famille,
 adressée à Son Altesse Sérénissime madame la
 Princesse de Nassau Saarbrück, il essaie de l'inviter
@@ -155,7 +155,7 @@ que vos flatteurs chercheront à vous dérober.
 
 Rappelez-vous souvent à vous-même qu'il ne faut qu'un
 
-seul homme méchant et puissant pour que cent mille
+[p. 61] seul homme méchant et puissant pour que cent mille
 autres hommes pleurent, gémissent et maudissent leur
 existence.
 
@@ -179,7 +179,7 @@ Et voyez dans l'œuvre de Beaumarchaïs, si éblouis-.
 sante, si étincelante qu'elle soit: quelle disproportion avec l'énorme mouvement révolutionnaire qui
 se préparait. Eh oui, Figaro critique les choix des
 
-dirigeants, les choix qu'ils font de leurs fonctionnaires: Il fallait un calculateur, ce fut un danseur
+[p. 62] dirigeants, les choix qu'ils font de leurs fonctionnaires: Il fallait un calculateur, ce fut un danseur
 qui l'obtint. » Eh oui, il dit aux gentilshommes
 « Vous vous êtes donné, Monseigneur, la peine de
 naître... » Mais que sont ces courtes flèches, que
@@ -204,7 +204,7 @@ anarchiste bourgeoise.
 Vous savez, citoyens, ce qu'est le drame de Schiller: le fils d'un bourgeois, faisant ses études
 Leipzig, a fait des dettes; mais ila le cœur généreux
 
-et noble; son père lui aurait pardonné s'il n'y avait
+[p. 63] et noble; son père lui aurait pardonné s'il n'y avait
 pas, à côté du père, un autre fils qui envenime ses
 blessures et qui décide le père à maudire l'enfant
 généreux, mais indiscipliné, qui, à un moment,
@@ -228,7 +228,7 @@ dans les esprits, de la fermentation révolutionnaire
 de la jeune bourgeoisie allemande, qu'elle ait pu
 acclamer, admirer même, sous cette forme du brigandage, la poussée révolutionnaire nouvelle. Mais,
 
-remarquez-le bien, et c'est la caractéristique de ce
+[p. 64] remarquez-le bien, et c'est la caractéristique de ce
 temps: parmi ces révoltés, parmi ces anarchistes
 de la fin du dix-huitième siècle, il n'y a pas un
 ouvrier; pas un ouvrier des usines, pas un ouvrier
@@ -253,7 +253,7 @@ Pendant près d'un demi-siècle, nous allons voir le
 régime bourgeois s'étaler, triompher, et s'il est
 obligé, comme je le disais au début, de se critiquer
 partiellement lui-même, s'il est obligé d'avouer ses
-propres vices et ses propres contradictions, il n'accepte pas que ce soit une autre classe que la classe
+propres vices et ses propres contradictions, il [p. 65] n'accepte pas que ce soit une autre classe que la classe
 bourgeoise qui lui adresse ces reproches; c'est la
 bourgeoisie encore assez puissante pour se critiquer
 et se censurer elle-même.
@@ -277,7 +277,7 @@ ne peut pas méconpaître que cette constitution de
 la famille réglée par le Code civil, que cette propriété individuelle se heurte bien souvent aux affections, aux sentiments les plus naturels et les plus
 profonds de l'humanité; il ne peut pas méconnaître
 
-que, parfois, rarement, suivant lui, la femme tombée, la courtisane, comme dit son théâtre, a gardé
+[p. 66] que, parfois, rarement, suivant lui, la femme tombée, la courtisane, comme dit son théâtre, a gardé
 une noblesse d'âme qui devrait lui permettre de
 reprendre sa place dans les cadres de la société régulière, si les rigueurs de la propriété ne le lui
 interdisaient; et il ne peut pas méconnaître, non
@@ -307,7 +307,7 @@ norvégien Ibsen. Vous savez qu'Ibsen appartenait
 
 d'abord à une famille riche; qu'ayant subitement
 
-perdu sa fortune, il fut à même de découvrir combien d'affections et d'amitiés apparentes étaient
+[p. 67] perdu sa fortune, il fut à même de découvrir combien d'affections et d'amitiés apparentes étaient
 liées seulement à la possession de la richesse; puis,
 quand il essaya, comme créateur d'art, de produire,
 de traduire sa révolte première, il se heurta à l'indifférence ou à l'hostilité, ou à la sottise de la plupart de ses concitoyens. Une révolte nouvelle grandit en lui; il jeta un regard pénétrant et amer sur
@@ -323,7 +323,7 @@ il ne voyait partout que déguisement, hypocrisie,
 la considération attachée à ce qui grandit par n'importe quel moyen, et dans cette sorte de bagarre
 des intérêts aveugles, la petite bourgeoisie routinière, moutonnière, aveugle, s'entretenant de cancans misérables, suivant au hasard ceux qui diffament ou ceux qui imaginent, mais incapable de
 
-discerner la vérité. Et Ibsen cria: partout déguisela liberté aux individus! (Vifs applaudissements)
+[p. 68] discerner la vérité. Et Ibsen cria: partout déguisela liberté aux individus! (Vifs applaudissements)
 
 Citoyens, vous voyez quelle est la différence du
 
@@ -364,7 +364,7 @@ dans la pensée marxiste, le drame social est constitué aujourd'hui par la lutt
 
 une autre classe, — dans Ibsen, c'est la lutte d'un
 
-individu, de l'individu qui veut la vérité, qui veut
+[p. 69] individu, de l'individu qui veut la vérité, qui veut
 la pensée, qui la trouve et qui la dit contre toute
 une société de convention, d'oppression et de mensonge.
 
@@ -387,7 +387,7 @@ journaux, la presse, mais qui infecte tous ces morceaux de papier des mensonges 
 
 Donc, nous avons le droit de protester contre la
 
-société d'aujourd'hui, non seulement avec Marx,
+[p. 70] société d'aujourd'hui, non seulement avec Marx,
 
 au nom du prolétariat qui souffre, maïs encore avec
 Ibsen, au nom de la vérité qui se meurt... (Applaudissements, cris de: À bas Rochefort! et huées prolongées) — Ne rapetissons pas un mouvement
@@ -414,7 +414,7 @@ me diront: c'estta faute... — Et il n'y a pas une
 minute chez cet homme la pensée qu'il pourra trouver secours dans la détresse ou le combat à côté
 d'autres ouvriers, comme lui exploités. Ibsen ignore
 
-la marche, la constitution d'un prolétariat qui s'organise et qui sera le véritable outil, non seulement,
+[p. 71] la marche, la constitution d'un prolétariat qui s'organise et qui sera le véritable outil, non seulement,
 je l'ai dit, de révolution, mais de vérité, eten somme
 dans Ibsen, si hardie que paraisse une partie de son
 œuvre, c'est encore la société bourgeoise qui se critique elle-même.
@@ -433,7 +433,7 @@ bien la vérification de la loi que je traduisais au
 début, car la classe, ouvrière, comme classe consciente, dénommée, existe au moins depuis un demisiècle; elle existe au moins depuis les journées de
 juin 1848; à cette époque, elle s'est nettement séparée, nettement distinguée des autres classes et nettement séparée de la démocratie bourgeoise, pour
 
-constituer une classe nouvelle. Il y a donc au moins
+[p. 72] constituer une classe nouvelle. Il y a donc au moins
 un demi-siècle que le prolétariat est dans l'histoire
 un personnage avec sa figure distincte.
 
@@ -461,7 +461,7 @@ mentionner la Clairière et les Mauvais Bergers:;
 vous avez raison de vous les rappeler; je voulais les
 marquer, les noter précisément comme un des
 
-nombreux symptômes de cette tendance socialiste
+[p. 73] nombreux symptômes de cette tendance socialiste
 nouvelle du théâtre.
 
 Mais, remarquez-le bien, ni dans les Mauvais

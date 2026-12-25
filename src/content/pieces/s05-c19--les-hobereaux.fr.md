@@ -69,7 +69,7 @@ heures: les chapons étaient à point, ils mangèrent.
 de guerre est écartée.
 
 Jérôme et Jean Tharaud AU:
-à — Ma foi, je le regrette, répondit Jean de Vivans.
+[p. 12] à — Ma foi, je le regrette, répondit Jean de Vivans.
 Les Prussiens méritaient une lecon... Vous avez
 le Conservateur ?.…..
 Du Landier s'étonna d'entendre parler de guerre.
@@ -93,7 +93,7 @@ manteau. ».. Impossible de retrouver le pied...
 Nous rentrons.. Dans la cour, du Landier se
 penche pour rattacher son soulier... son loup se
 
-jette sur lui, le mord au bras... mon fusil était
+[p. 13] jette sur lui, le mord au bras... mon fusil était
 armé... —
 Il ne m'aurait pas fait de mal, dit du Landier
 qui regrettait son loup.
@@ -122,7 +122,7 @@ La pluie tombait. La goutte le prend. La douleur
 le tord. Il enfonce, long comme ça, ses éperons;
 
 Jérôme et Jean Tharaud Le
-dans Péchard... la bête s'effare, le jette la tête la
+[p. 14] dans Péchard... la bête s'effare, le jette la tête la
 première dans un bourbier. On l'a retrouvé le -
 lendemain, planté dans la tourbe comme un pieu.
 Le — Sacré Léonard! dit Montcharmin.
@@ -146,7 +146,7 @@ région du Périgord le caractère d'une forêt, bien
 que les grands boïs y soient rares.
 Un homme accourait vers le village à travers
 champ. Vivans reconnut Plus-Petit, le porteur de
-dépêches, qui avait hérité ce surnom de son grandpère, le plus petit de quatorze enfants. Il se hâtait,
+dépêches, qui avait hérité ce surnom de son [p. 15] grandpère, le plus petit de quatorze enfants. Il se hâtait,
 sautant les haïes, traversant les blés noirs, disparaissant dans les chemins creux; il apparut derrière le mur du verger.
 — Plus-Petit! annonça Vivans.
 Les hobereaux se turent, anxieux comme des
@@ -171,7 +171,7 @@ Vive l'empereur! à
 tambour ! —
 Et moi sonner les cloches, dit le curé.
 
-Jérôme et Jean Tharaud
+[p. 16] Jérôme et Jean Tharaud
 ; A la fenêtre, Jean de Vivans criait: « La guerre
 la guerre! » du ton dont il annonçait: « Un lièvre!
 : un lièvre! » à la chasse. #4
@@ -201,7 +201,7 @@ Vivans se grisait de ses paroles et de cette passion à
 
 pre
 
-que sa voix dégageait peu à peu des forces endor-.
+[p. 17] que sa voix dégageait peu à peu des forces endor-.
 
 mies de cette foule. Il évoquait le premier Empire,
 
@@ -240,7 +240,7 @@ cuisine et ses amours.
 Des Borgnes s'enfuyait vers le grenier, où il à
 
 à. Jérôme et Jean Tharaud
-dessinait sur de grandes feuilles de papier, avec des
+[p. 18] dessinait sur de grandes feuilles de papier, avec des
 : encres de couleurs diverses, les arbres généalo-
 À giques des familles nobles du pays.
 Les Vivans continuèrent leur route seuls; leurs
@@ -267,7 +267,7 @@ perdrix, suivie de ses petits, traversa la route, des
 lapins se terrèrent dans un fossé, un faisan s'en-
 : vola sous le nez de leurs chevaux. Ces bêtes ne À
 
-purent distraire Jean de sa méditation mélancolique.
+[p. 19] purent distraire Jean de sa méditation mélancolique.
 
 — Allons, pas de tristesse, lui dit Pierre. Nous
 ne pouvons partir tous les deux. Il en faut bien un
@@ -302,7 +302,7 @@ Ils s'engagèrent sous les châtaigniers. Le pas
 È clair de leurs chevaux s'assourdit dans l'allée, où
 
 Jérôme et Jean Tharaud
-1 l'ombre des arbres entretenait une humidité d'hiver,
+1 [p. 20] l'ombre des arbres entretenait une humidité d'hiver,
 1 même au cœur de l'été.
 Ils trouvèrent leur mère dans le petit salon, près
 ne du feu: madame de Vivans avait toujours froid.
@@ -329,7 +329,7 @@ il ouvrit la double porte, et levant au bout de son à
 bras un candélabre dont une seule bougie était.
 à allumée, précéda madame de Vivans, qui donnait le.
 
-bras à Jean. La bougie éclaira la rampe de bois
+[p. 21] bras à Jean. La bougie éclaira la rampe de bois
 d'un escalier, le cuivre d'une trompe dans le vestibule, des lignes, l'armoire à fusils... Sa lumière
 glissa sur le parquet ciré d'une longue pièce nue,
 éclairée sur les côtés par de hautes fenêtres aux
@@ -355,7 +355,7 @@ la surprenante nouvelle qui l'avait grisé et qui
 n'éveillait plus en lui que le désespoir d'être boiteux.
 
 Jérôme et Jean Tharaud FETE
-Jamais il n'avait senti comme ce soir la gravité
+[p. 22] Jamais il n'avait senti comme ce soir la gravité
 ne d'un misérable accident d'enfance:
 à Une querelle, là, tout près, sur la terrasse, avec
 son frère; Pierre l'avait poussé, il était tombé du
@@ -381,7 +381,7 @@ l'armée.
 Madame de Vivans regarda Jean avec hauteur
 — Je vous prie de changer de ton...
 Emprunté dans une vieille redingote à Pierre, un
-nœud blanc remonté sur son cou mal rasé, le domestique promenait autour de la table des pièces d'une
+nœud blanc remonté sur son cou mal rasé, le [p. 23] domestique promenait autour de la table des pièces d'une
 argenterie lourde et dépareillée.
 
 Madame de Vivans se taisait irritée qu'un de ses
@@ -418,7 +418,7 @@ Je donnerais mes deux jambes pour te raccommoder la tienne et mes deux bras auss
 ta jambe, ne m'en parle plus!
 
 Jérôme et Jean Tharaud
-à Pendant quelques minutes, personne ne parla
+[p. 24] à Pendant quelques minutes, personne ne parla
 plus.
 Madame de Vivans rompit le silence:
 — Je suis vieille, mes enfants.
@@ -449,7 +449,7 @@ remercia ses fils et leur donna, comme tous les soirs,
 pendant qu'elle faisait ses prières, la liberté d'aller « fumer sur la terrasse.:
 Pierre décrocha sa trompe dans le vestibule; la
 
-nuit était noire; ils marchèrent avec la sûreté
+[p. 25] nuit était noire; ils marchèrent avec la sûreté
 d'aveugles dans le dédale des massifs de fleurs:
 campagnardes jusqu'aux fauteuils de châtaignier
 qui attendaient leur sieste de tous les soirs.
@@ -474,7 +474,7 @@ bêtes abattues. Par moment il s'arrêtait de souffler,;
 palpitant comme des oiseaux qui vont se poser sur À
 
 ï Jérôme et Jean Tharaud
-des branches. À son souffle, ils s'envolaient par
+[p. 26] des branches. À son souffle, ils s'envolaient par
 dessus les bois.
 — Tu ne sonneras plus de longtemps, dit Jean
 ï en posant la trompe.
@@ -499,7 +499,7 @@ mer entre la houle et le ciel orageux.
 Les langues de feu jouaient avec le portrait, le
 léchaient de leurs lueurs intermittentes, l'animaient
 
-quelques secondes de leur vie et l'abandonnaient à
+[p. 27] quelques secondes de leur vie et l'abandonnaient à
 son ombre.
 
 Quand Pierre ouvrit la porte, la rumeur des
@@ -531,7 +531,7 @@ autour de lui, pour affirmer son droit de possession
 sur la terre. Il avait ainsi vécu quelques années.
 
 Jérôme et Jean Tharaud
-à Du haut de la terrasse qui dominait les bois,
+[p. 28] à Du haut de la terrasse qui dominait les bois,
 4 il ordonnait des manœuvres d'escadre, jetait des
 commandements aux cimes des arbres qui geaient de la houle des feuilles et des branches.
 de Pour ces manœuvres imaginaires, il choisissait
@@ -558,7 +558,7 @@ SUN froid qu'elle leur donnait tous les soirs. Les jeunes
 184 celles qu'ils se disaient en se séparant tous les soirs.
 à Ils ne trouvèrent rien.
 
-— Bonne nuit, dit Pierre, en tendant la main à
+[p. 29] — Bonne nuit, dit Pierre, en tendant la main à
 son frère.
 — Bonne nuit.
 Le lendemain Pierre frappa à la porte de sa mère
@@ -584,7 +584,7 @@ congédia la servante.
 ,
 
 ; Jérôme et Jean Tharaud
-n'avait qu'une idée, en finir au plus vite. Il fit un
+[p. 30] n'avait qu'une idée, en finir au plus vite. Il fit un
 pas vers sa mère les bras ouverts.
 ÿ. Elle l'arrêta.
 — Attendez.
@@ -611,7 +611,7 @@ Pierre ouvrit de nouveau les bras avec la joïe que;
 dans quelques secondes la porte retomberait sur ces
 adieux.
 
-Mais quand il tint sa mère enlacée, il regretta À
+[p. 31] Mais quand il tint sa mère enlacée, il regretta À
 cette hâte de partir et il la garda longtemps, amolli
 par une tristesse inattendue.
 
@@ -643,7 +643,7 @@ s'intéressait à la culture et à l'entretien de son
 domaine. Ils longèrent un étang.;
 
 Jérôme et Jean Tharaud MAENNER
-148 — Vois-tu, dit Jean, si on desséchait cet étang
+148 [p. 32] — Vois-tu, dit Jean, si on desséchait cet étang
 
 on aurait une terre magnifique, on cultiverait ce
 188 qu'on voudrait, même du blé et de la vigne.
@@ -685,7 +685,7 @@ pièces de son domaine. Ce sont les seules qui soient.
 48 bien tenues... Mais je n'aime pas les Boucille.
 — Ce sont pourtant de bons métayers.
 
-— Sans cela, il y a longtemps que je les aurais
+[p. 33] — Sans cela, il y a longtemps que je les aurais
 mis dehors! Ses fils et lui ont un air faraud. Dès #1
 que les paysans cessent d'être des brutes, ils
 deviennent odieux... —
@@ -716,7 +716,7 @@ broutait, dans l'ombre d'un châtaignier, l'herbe du
 ! talus. Pierre et Jean se promenèrent le long du quai,
 
 Jérôme et Jean Tharaud
-éprouvant l'un envers l'autre ce même embarras
+[p. 34] éprouvant l'un envers l'autre ce même embarras
 que Pierre avait senti le matin devant sa mère: la
 frayeur de laisser paraître leur émotion et la crainte
 À de sembler indifférents. Ils attendaient, avec la
@@ -741,7 +741,7 @@ vers l'unique wagon de voyageurs. Sur une banquette un militaire dormait. À
 — Eh bien! dit Jean, tu ne partiras pas en fan-
 Pierre se tenait debout sur le quai les yeux tournés
 
-vers le chef de gare qui chargeait des cercles de
+[p. 35] vers le chef de gare qui chargeait des cercles de
 barrique. L'impatience qu'il eût fini les irritait tous
 les deux. #.
 Les cercles chargés ils crurent que le train allait
@@ -779,7 +779,7 @@ chef de gare dans les allées noires de son jardin À
 arrosait de pauvres fleurs. Vivans se dirigea vers;
 
 4; Jérôme et Jean Tharaud
-lui; mais apercevant son cheval qui arrachaït avec
+[p. 36] lui; mais apercevant son cheval qui arrachaït avec
 A ses dents les feuilles d'un pommier, il alla droit
 
 É à la bête, se mit en selle, rassembla ses rênes et se
@@ -809,7 +809,7 @@ toit. — Mais à quoi bon? Il ne lui en reviendrait
 É des crapauds annonçaient le soir. Il continua sa
 1 route. La petite bergère avait ramené ses bêtes dans
 
-la plantation de chênes; Jean l'aperçut au milieu de DES
+[p. 37] la plantation de chênes; Jean l'aperçut au milieu de DES
 ses moutons au pied de son arbre. Il haussa les HA.
 épaules. Pourquoi crier, se fâcher, injurier, tout. RES
 était bien inutile.
@@ -818,7 +818,7 @@ ses terres d'être pauvres, à ses paysans de leur “SE
 routine, à sa mère d'être malade, à lui-même d'être
 boiteux et à Pierre d'être parti. #1 #8
 
-Le facteur n'arrivait à Vivans que le soir, souvent
+[p. 38] Le facteur n'arrivait à Vivans que le soir, souvent
 il à la nuit tombée. Jean lui commanda de laisser à
 [uet Villefaignes ses lettres et ses journaux chez le curé.
 pairs Il partait à chevaltous les matins, au bourg, chercher
@@ -838,7 +838,7 @@ l'épicier, apparaissait à la fenêtre.
 ANR Les hobereaux penchés sur son journal commen
 taient les manœuvres de l'escadre du nord. On allait
 
-porter la terreur au cœur de l'Allemagne en débarquant une armée sur les côtes de la Baltique.
+[p. 39] porter la terreur au cœur de l'Allemagne en débarquant une armée sur les côtes de la Baltique.
 
 On saluait le retour de l'ecclésiastique par ces:
 mots : —
@@ -864,7 +864,7 @@ après le dîner quand il avait fumé sa pipe, il relisait à
 des journaux vieux d'une semaine.
 
 , Jérôme et Jean Tharaud he:
-La nuit, plus que la distance, plus que les collines,
+[p. 40] La nuit, plus que la distance, plus que les collines,
 plus que les vallées, plus que les boïs, l'isolait du
 monde dans cette maison.
 Dans quel bivouac dormait Pierre? Sur quelles
@@ -890,7 +890,7 @@ La fanfare arrivait, assourdie, épuisée, hors
 d'haleine, triomphante comme les dernières paroles
 du soldat de Marathon.:
 
-Jean embrassa madame de Vivans. « — Une victoire! mère. C'est une victoire!
+[p. 41] Jean embrassa madame de Vivans. « — Une victoire! mère. C'est une victoire!
 
 — Dieu soit loué et que votre frère soit en sa
 garde.
@@ -920,7 +920,7 @@ fenêtres du premier étage n'eussent été éclairées.
 11 monta à tâtons un escalier de pierre descellé,
 trébucha sur un palier, poussa une porte et trouva
 du Landier à califourchon sur une chaise qui drestan Jérôme et Jean Tharaud D.:
-sait un merle à siffler un air de chasse. L'oiseau à
+[p. 42] sait un merle à siffler un air de chasse. L'oiseau à
 s'envola sur la corniche de la cheminée; des caïlles
 ensommeillées s'enfuirent caquetant et battant des Se
 ailes à travers la chambre. "10
@@ -947,7 +947,7 @@ prince était là-bas. il a ramassé une balle après la
 bataille... Ah! si vous aviez été à Périgueux,
 aujourd'hui !.. J'y ai laissé Montcharmin.
 
-Le tapecul de Dagoury qui amenait le curé roula
+[p. 43] Le tapecul de Dagoury qui amenait le curé roula
 dans la cour.
 
 Vivans cria de la fenêtre:
@@ -985,7 +985,7 @@ vautré sur la table, expliquait au curé sa parenté
 avec Charlemagne; l'ecclésiastique attentif, remplissait méthodiquement son verre et le vidait sur
 
 Jérôme et Jean Tharaud
-sa soutane; Vivans, en pays conquis, brisait les
+[p. 44] sa soutane; Vivans, en pays conquis, brisait les
 chaises, et donnait la chasse au merle qui lui sautait au visage. [1 chancela, tomba et ne se releva
 plus.
 Dagoury descendit dans la cour, pour partir.
@@ -1021,7 +1021,7 @@ D'un coup de pied dans la table il fit sauterle
 flambeau, la cruche et les verres. Des Borgnes se
 souleva sur le coude essuyant ses yeux.
 
-— Quoi, quoi, qu'y a-t-il?..
+[p. 45] — Quoi, quoi, qu'y a-t-il?..
 
 — Baitus! nous sommes battus!
 
@@ -1065,7 +1065,7 @@ la salle.
 
 ! Jérôme et Jean Tharaud
 
-2 à la Kataille.… Une reconnaissance venait derentrer, n'avait rien vu... L'ennemi est sorti des bois.
+2 [p. 46] à la Kataille.… Une reconnaissance venait derentrer, n'avait rien vu... L'ennemi est sorti des bois.
 
 On dit qu'un bataillon de turcos a résisté pendant
 
@@ -1110,7 +1110,7 @@ dans une châtaigneraie, délivré de ses amis, Vivans
 sentit plus äprement l'amertume de cette défaite, et
 ses regrets de n'être pas parti quand il croyait à la
 
-victoire devinrent plus cuisants maintenant qu'on
+[p. 47] victoire devinrent plus cuisants maintenant qu'on
 était vaincu.
 Il visita l'après-midi quelques métairies où l'on
 avait commencé la moisson. Mais la bataille perdue
@@ -1137,7 +1137,7 @@ Jean grimpa planter sur la dernière gerbe une
 branche de houx et revint à Vivans étendu sur les
 
 Jérôme et Jean Tharaud
-gerbes au rythme lent des bœufs. Des paysans, par
+[p. 48] gerbes au rythme lent des bœufs. Des paysans, par
 groupes, bavardaient sur la route. Le soleil embrasait l'horizon, quelques éclairs sillonnaient le:
 ciel. Ce pays de rochers et de boïs semblait inexpugnable.
 La confiance rentrait en Jean comme le blé dans
@@ -1160,7 +1160,7 @@ de Villefaignes, Bourgueil et Chamboreau, à l'armée.
 Si, monsieur Jean, nous avons été battus.
 — Oui, oui, je sais, à Wissembourg.
 
-— À Wissembourg, il y a trois jours; mais hier
+[p. 49] — À Wissembourg, il y a trois jours; mais hier
 on a été battu deux fois.
 
 — Où ça, cria de Vivans.
@@ -1180,7 +1180,7 @@ répondit Francillou. Et il s'éloigna sur la route,
 jetant à la campagne l'appel sourd et impérieux de
 son tambour.;
 
-Beaucoup de métayers partirent à l'armée: on
+[p. 50] Beaucoup de métayers partirent à l'armée: on
 4 finit lentement la moisson. Jean ne s'en occupait
 Le plus, il vivait dans les rochers de la rivière, les
 derniers numéros du Conservateur ouverts près de
@@ -1203,7 +1203,7 @@ jetait un regard, en passant, dans la cuisine.
 Lite, —
 Pas encore, monsieur Jean.
 
-IL allait attendre le facteur à l'entrée de l'allée,
+[p. 51] IL allait attendre le facteur à l'entrée de l'allée,
 s'asseyait sur une racine de châtaignier, regardant
 la route.
 
@@ -1234,7 +1234,7 @@ mais l'empereur avait déclaré que le « charme était
 rompu ». Le journal commentait longuement l'heu- À
 
 : Jérôme et Jean Tharaud
-reux augure de cette victoire, la veille du 15 août,
+[p. 52] reux augure de cette victoire, la veille du 15 août,
 ï fête de l'empereur.
 À Jean recommença d'aller sur la route guetter:
 à Mapa. Deux jours s'écoulèrent sans nouvelles. Le
@@ -1259,7 +1259,7 @@ plus fort.;
 Madame de Vivans, glacée comme si les défaites
 avaient hâté l'hiver, ne descendait plus de sa
 
-chambre où les flammes du feu éteignaient les reflets
+[p. 53] chambre où les flammes du feu éteignaient les reflets
 du soleil sur les meubles.
 Jean déjeunait seul; il vit un jour entrer Montcharmin, le visage en sueur luisant de graisse et de
 sang. —
@@ -1287,7 +1287,7 @@ depuis le matin courait chez ses amis, tâchant de
 mettre les rieurs de son côté. Mais Jean le sentait
 
 Jérôme et Jean Tharaud Vis
-4, humilié, furieux. Il lui servit une tranche de galan-
+4, [p. 54] humilié, furieux. Il lui servit une tranche de galan-
 à tine —
 Fameux!... je mourais de faim... A propos, ça
 ne marche pas là-bas!
@@ -1313,7 +1313,7 @@ Jean, irrité d'entendre cet homme vigoureux, qui!
 aurait dû être à l'armée, parler de la guerre, s'informa de des Borgnes.
 — Il s'est foulé le pied avec sa manie de grimper À
 
-sur des échelles pour atteindre ses paperasses;
+[p. 55] sur des échelles pour atteindre ses paperasses;
 l'échelle a glissé.
 
 La perspective d'une après-midi entière en tête à
@@ -1350,7 +1350,7 @@ Vous avez lu les journaux? Vous savez ce qui se
 passe à Paris... Gambetta et ses amis préparent la
 
 Jérôme et Jean Tharaud
-révolution... l'impératrice est seule dans leurs
+[p. 56] révolution... l'impératrice est seule dans leurs
 mains, ils n'attendent qu'une occasion pour proclamer la République.
 : — Avant-hier, dit Montcharmin, les réservistes
 sont partis en chantant Marseillaise, à tue-tête.
@@ -1375,7 +1375,7 @@ Ton grand-père aussi a voulu faire le patriote. Ça
 l'avait caché dans sa cave... Tu étais impérialiste, « te voilà républicain!
 Vivans se leva furieux.
 
-— Républicain? moi! Je ne permets à personne
+[p. 57] — Républicain? moi! Je ne permets à personne
 de me traiter de républicain! mais je peux bien
 dire que nos paysans ont le droit de nous mépri-
 
@@ -1414,7 +1414,7 @@ Ages; c'est ma route. On te verra à la foire du
 allongé de sa jument.
 
 Jérôme et Jean Tharaud
-A la côte des Herses, Myrtho prit le pas. Jean
+[p. 58] A la côte des Herses, Myrtho prit le pas. Jean
 abandonna les rênes, dégagea ses pieds des étriers.
 ï Dans son esprit, le souvenir de Junien Boucille et
 : celui de son frère se mêlaient, comme deux arbres,
@@ -1448,7 +1448,7 @@ Fast le Conservateur sur ses genoux. ne.
 
 de — Rien.
 
-La métairie des Ages eut fini de battre la
+[p. 59] La métairie des Ages eut fini de battre la
 première. Jean faisait avec sa mère le compte des
 sacs qui leur revenait, quand ils entendirent dans
 la cuisine la voix de Mapa; des exclamations, des
@@ -1484,7 +1484,7 @@ depuis dix heures, sa jument l'attendait, harnachée,
 
 Jérôme et Jean Tharaud
 
-— Allez au bourg, lui dit sa mère, vous vous
+[p. 60] — Allez au bourg, lui dit sa mère, vous vous
 
 rendrez malade d'ennui.
 
@@ -1528,7 +1528,7 @@ lui ressemblaient par la race et par l'attachement
 à la terre, gentilshommes et paysans, restaient
 dévoués à l'empereur dans la détresse.
 Un empereur, un roi de France prisonnier, cela
-ne s'était pas vu depuis François Premier. Le souvenir de Pavie réveilla dans son âme de gentilhomme, volontairement ignorante de la différence
+ne s'était pas vu depuis François Premier. Le [p. 61] souvenir de Pavie réveilla dans son âme de gentilhomme, volontairement ignorante de la différence
 des temps, dans la loyauté de la France qui n'abandonnait pas ses rois parce qu'ils étaient vaincus,
 une confiance qu'affermissait la vigoureuse allure
 de sa jument et la vue des hautes meules de paille
@@ -1559,7 +1559,7 @@ glycines de la porte.
 
 Jérôme et Jean Tharaud
 
-La bouche pleine, il lui cria:
+[p. 62] La bouche pleine, il lui cria:
 
 — Arrive ! arrive!
 
@@ -1603,7 +1603,7 @@ disparue, Gambetta et ses amis maîtres de Paris.
 
 Vivans demeurait stupide.
 
-La république c'était la ruine achevée du pays, le
+[p. 63] La république c'était la ruine achevée du pays, le
 résultat terrible des défaites, la catastrophe plus
 irréparable que Sedan. Enfin saisissant une chaise
 et la faisant voler sur le plancher:
@@ -1632,7 +1632,7 @@ servante.
 
 Jérôme et Jean Tharaud
 
-— Croyez-vous, lui répondit Jean, que les paysans
+[p. 64] — Croyez-vous, lui répondit Jean, que les paysans
 acceptent la révolution. Que disent-ils ce matin?
 
 Le curé ouvrit les bras.
@@ -1666,7 +1666,7 @@ Marseillaise, les discussions passionnées dans les
 cafés, sur les places; les mairies envahies, les
 Tuileries désertes…
 
-Que devient Pierre?.. Mort ou prisonnier?
+[p. 65] Que devient Pierre?.. Mort ou prisonnier?
 Il se représenta sur des routes pareilles à celle
 où les premiers paysans qui quittaient la foire
 poussaient leurs bœufs, des convois de prisonniers
@@ -1693,7 +1693,7 @@ de la grande révolution. Paris! la ville des sansfoyer, qui n'ont ni une maison
 défendre. la ville des fous, des repris de justice, (3
 
 Jérôme et Jean Tharaud
-des ambitieux, — la tête pourrie d'une France
+[p. 66] des ambitieux, — la tête pourrie d'une France
 
 saine. Ah non! on ne lui obéirait pas...
 
@@ -1736,7 +1736,7 @@ entendit la voix de Martin, l'aubergiste, qui disait:
 
 Des ricanements partirent au fond de la salle.;
 
-— Le premier qui criera devantmoi vive la Répu- À
+[p. 67] — Le premier qui criera devantmoi vive la Répu- À
 blique, s'écria Vivans, je lui frotterai les oreilles; et
 s'il recommence, je l'assomme.
 Des Borgnes le tira par sa veste: A
@@ -1763,7 +1763,7 @@ Qui pourra dire ce qui se passa dans ces cervelles
 sombres?
 
 Jérôme et Jean Tharaud
-Tous ces gens rassemblés dans l'auberge avaient
+[p. 68] Tous ces gens rassemblés dans l'auberge avaient
 à l'armée des parents, dont ils étaient sans nouvelles depuis des semaines. Ils en voulaient à l'Empereur de la défaite. Ils acclamaient dans la
 République l'espérance de la victoire.
 L'inquiétude, la colère, la haïne, l'ivresse excita

@@ -74,7 +74,7 @@ sont dignes.
 (1) Edgar Quinet est né à Bourg, le 17 février 1803 (et non à Stras- ne
 bourg, comme l'ont dit les biographes allemands). IL est mort à PAUL à HAN
 
-L'homme, je ne le considère pas dans la riche variété
+[p. 10] L'homme, je ne le considère pas dans la riche variété
 4 de ses dons. Je n'entends parler que du philosophe
 politique. Comment s'est-il formé? Quelle est la domide nante de son tempérament moral, la tendance caracté-;
 à ristique de sa pensée, et, si l'on peut dire, l'allure
@@ -109,7 +109,7 @@ de Quinet à Michelet). M. Valès, professeur d'histoire au lycée
 Voltaire, prépare une vie d'Edgar Quinet qui va paraître inces- « samment, et où ilutilise, outre les pièces imprimées, des manuscrits
 encore inédits de madame Quinet.;
 
-tue es
+[p. 11] tue es
 
 le plus tard possible. Ce furent là ses premiers
 jeux. A huit ans, il entre au collège de Charolles, et
@@ -142,7 +142,7 @@ lisière des bois. ee.
 Patriote d'abord, et avant tout, Quinet ne pardonne
 . pas à la Restauration les traités de 1815. Il pleure de
 
-hu, joie à revoir le drapeau tricolore, en juillet. (x) Mais la à
+hu, [p. 12] joie à revoir le drapeau tricolore, en juillet. (x) Mais la à
 monarchie nouvelle se montre faible et timide, au …
 LA; dehors comme au dedans, timide au dehors, parce
 qu'elle l'est au dedans, parce que la rue, selon la forte »
@@ -171,7 +171,7 @@ c'est sa politique intérieure, ou sa politique étrangère?
 drapeau claque au vent. L'instinct militaire s'émeut. Il
 (1) Correspondance, Lettres à mère, tome II, page
 
-semble que la gloire des armes compenser, en ASE
+[p. 13] semble que la gloire des armes compenser, en ASE
 quelque mesure, l'ignominie des origines du pouvoir?
 Quinet, quoique cocardier, n'est pas un instant
 ébranlé. (1) Sans doute, il a désiré l'affranchissement STAGES
@@ -202,7 +202,7 @@ Au lendemain de la proclamation de la République,
 complètes.
 (4) Cf. France et Allemagne (1867), tome XXIV des Œuvres complètes.
 
-Edgar Quinet rentre à Paris; avec Victor Hugo. Ia,
+[p. 14] Edgar Quinet rentre à Paris; avec Victor Hugo. Ia,
 AUS lui aussi, fait le serment de ne revoir la France quele
 à jour où elle aura vomi le régime issu du coup d'État.
 Et ce serment, il l'a tenu. Il rentre à Paris pour prendre À
@@ -239,7 +239,7 @@ Paris et la Défense nationale, tome XXV des Œuvres complètes. Le
 
 voyages {Sentiers de France, Paris, Dentu, 1875).
 
-çais que ce grand humanitaire. Iln'y apas, dans toute
+[p. 15] çais que ce grand humanitaire. Iln'y apas, dans toute
 notre langue, un écrivain dont les livres enseignent
 
 avec plus de force persuasive la patrie, la nationalité.
@@ -269,7 +269,7 @@ où Quinet comprendre madame de Staël.
 Histoire de mes idées, page 74.: ti:
 (2) Histoire de mes idées, page 75. Ni Geuc
 
-me En 1820, — il est alors âgé de dix-sept ans, — il traverse une crise intellectuelle, la crise que beaucoup de
+me [p. 16] En 1820, — il est alors âgé de dix-sept ans, — il traverse une crise intellectuelle, la crise que beaucoup de
 LPS jeunes gens ont connue vers cette date. La France, si
 abaissée, doit reprendre son rang. Ses destinées, si
 humbles sous la Restauration, doivent briller de nou-
@@ -295,7 +295,7 @@ rappeler ce que fut son éducation religieuse.
 ; Le père de Quinet était, de naissance, catholique. Sa À
 (1) Histoire de mes idées, pages 242-245.
 
-mère était protestante. Elle fit néanmoins baptiser l'en- PET
+[p. 17] mère était protestante. Elle fit néanmoins baptiser l'en- PET
 fant, le catholicisme étant le seul culte pratiqué en
 Bresse. Comme il reçut le baptème, Quinet fit sa pre- La à
 mière communion. Il a été préparé à cet acte religieux, be.
@@ -322,7 +322,7 @@ soupçonner le conflit des dogmes, et sans en soufirir. de
 Une sorte de conciliation spontanée du protestantisme si,
 (1) Histoire de mes idées, page 31. QU.
 
-Es et du catholicisme s'était faite en lui. Le jour où il
+Es [p. 18] et du catholicisme s'était faite en lui. Le jour où il
 É s'approcha des mystères de l'Église, il y porta une âme "1
 sincèrement, mais librement religieuse. Cette âme-là, «
 ei. PÉglise, mais il n'a jamais cru que l'on püût lutter avec À
@@ -348,7 +348,7 @@ FES sommeil des autres nations! C'est dans la douleur que
 la France engendrera le dogme nouveau. Ce dogme À
 (1) Lettres d'Exil, tome page
 
-tient en deux mots: démocratie et liberté. La vie civile 500)
+[p. 19] tient en deux mots: démocratie et liberté. La vie civile 500)
 n'a pas d'autre sens, elle n'a pas d'autre fin. Tous les
 peuples connaîtront un jour la liberté et la démocratie,
 la liberté par la démocratie. La France a été la première àles connaître, à les expérimenter. Elle a souffert, LRU
@@ -380,7 +380,7 @@ l'Ultramontanisme (cours de 1844), le Christianisme et la
 Révolution française (cours de 1845), tomes II et III des Œuvres +498)
 complètes. .
 
-Nous connaissons l'homme: passons à l'œuvre.
+[p. 20] Nous connaissons l'homme: passons à l'œuvre.
 Ici encore, il faut se restreindre. Je ne parlerai ni de
 la critique religieuse de Quinet, bien qu'elle ait précédé
 celle de Renan, et lui ait frayé le chemin, (1) ni de sa
@@ -406,7 +406,7 @@ en particulier, Examen de la Vie de Jésus (de Strauss), 1838,
 À (2) La Révolution, tomes XVIII, XIX et des Œuvres com- À
 plètes.
 
-qui a été leur maître à tous, le véritable initiateur du DANS
+[p. 21] qui a été leur maître à tous, le véritable initiateur du DANS
 mouvement qu'ils ont continué.:
 
 En 1850, Quinet publie l'Enseignement du peuple, (LPS
@@ -439,7 +439,7 @@ Il faut pourtant que ces trois ou quatre mondes, dont: À
 la loi est de s'exécrer mutuellement, soient réunis RS.
 dans une même amilié. Qui fera ce miracle? Qui réunira ces trois ennemis acharnés, irréconciliables? Évidemment, un principe supérieur et plus universel, Ce ‘Le
 
-principe, qui n'est celui d'aucune église, voilà la pierre bi:
+[p. 22] principe, qui n'est celui d'aucune église, voilà la pierre bi:
 3% de fondation de l'enseignement laïque. » (1) RER.
 : Remarquez la formule de Quinet. Il ne dit pas que le
 catholique doit au juif, ou le luthérien au catholique, la
@@ -466,7 +466,7 @@ ne de Quinet est connue. Combien y a-t-il de maîtres qui
 expliquée. Que tous nos collèges aussi, tous nos lycées
 à L'Enseignement du peuple, pages 125-126.
 
-s'ouvrent, ce jour-là, au grand souffle salubre de la
+[p. 23] s'ouvrent, ce jour-là, au grand souffle salubre de la
 pensée de Quinet! A
 Il y dans le livre d'où cette page est tirée, vingt
 autres pages très belles. Il y dans l'œuvre entière de eue
@@ -493,7 +493,7 @@ Quinet a déposé un amendement, pour ajouter ces
 mots: sans acceplion de dogmes particuliers aux
 diverses communions ». Il monte à la tribune pour é ei:
 
-défendre cet amendement. Voici, en bref, son argu-
+[p. 24] défendre cet amendement. Voici, en bref, son argu-
 et mentation. :.
 L'État a été sécularisé, le domaine ecclésiastique À
 É séparé partout du domaine laïque: par exemple le
@@ -524,7 +524,7 @@ tout. C'est là une des vues les plus chères de Quinet.
 (1) Ce discours est reproduit dans l'Enseignement du peuple,
 pages 157 et suivantes.
 
-On ne fait pas sa part au dogme. « Il commande, il est
+[p. 25] On ne fait pas sa part au dogme. « Il commande, il est
 le maître, il règne, ou il n'est pas. » Et Quinet cite De -
 l'exemple de la Hollande, peuple qui est non seulement
 « l'un des plus anciens dans la liberté, mais l'un des
@@ -556,7 +556,7 @@ son successeur. Avisant un volume sur une étagère, il
 
 : l'IRORS Henng Michel: "17" 0 NES
 
-leprit, en disant au nouveau ministre: « Celuï-là, je
+[p. 26] leprit, en disant au nouveau ministre: « Celuï-là, je
 55 l'emporte, c'est mon bréviaire. » C'était un volume
 Qu'est-ce enfin que l'esprit laïque, tel que Quinet le
 (A conçoit ? «
@@ -581,7 +581,7 @@ ES que le dix-huitième siècle a manqué d'une certaine À vité sincère et é
 sérieux moral n'ont pas été les dons propres du Je tiens ce mot de M. Gréard, qui assistant par hasard à la
 à remise du service, l'a recueilli.
 
-huitième siècle, et ce sont précisément ces qualités que,
+[p. 27] huitième siècle, et ce sont précisément ces qualités que,
 tout jeune encore, il aspire à conquérir, sans doute Si:
 parce qu'il les possède déjà. (1) Il creuse la notion de
 raison, et il y trouve, impliquées, deux autres réalités,
@@ -611,7 +611,7 @@ L'homme porte en lui la personnalité: elle suflit à expliquer le monde civil. 
 De même, l'idée de personnalité morale conduit Qui- À
 Lettres à sa mère, tome pages 353 et suivantes.
 
-net à réfuter la thèse de Strauss sur Jésus. Strauss
+[p. 28] net à réfuter la thèse de Strauss sur Jésus. Strauss
 MAT dans la figure du Christ une création de l'imagination
 .; et de l'âme des masses. Mais si le Christ n'a pas été En
 personne, une personne morale plus haute, plus pure à
@@ -643,7 +643,7 @@ l'unique puissance dont il aurait pu lobtenir, à sa
 ; conscience. Le pouvoir spirituel n'est pas loin de nous, à
 au-dessus de nous, hors de nous. Il est en nous, ilest
 
-nouS-même, il est ce qui, chez nous, est le plus vrai-: y
+[p. 29] nouS-même, il est ce qui, chez nous, est le plus vrai-: y
 ment, le plus complètement nôtre. Dépouillez l'homme
 de tous ses attributs, de toutes ses facultés, réduisez-le
 à la plus extrême indigence d'éléments: il est un élément que vous ne réussirez pas à éliminer, sans que
@@ -670,7 +670,7 @@ ment et de métamorphoses, Quinet substitue au vieil
 léal statique des dogmes et de la plupart des philoophies, un idéal dynamique, sans cesse en rénovation, à
 a progrès. Il ne dit pas à l'homme, avec ces philoso- sa à
 
-%. phies, avec ces dogmes: sois obéissant, humbl le juste,
+%. [p. 30] phies, avec ces dogmes: sois obéissant, humbl le juste,
 A 16 bon. Il lui dit: sois toi-même, sois de plus en plus, de
 ï Ta mieux en mieux, toi-même. À mesure que tu y réus4: 0 siras davantage, tu verras le champ de ton action.
 Me à 1 s'étendre sous tes pieds, et les perspectives de ta vie
@@ -700,7 +700,7 @@ je supérieur à la gratitude de la démocratie, qui a besoï
 d'entendre ce mot, et de le méditer. N'est-elle pas le
 ; seul régime où chaque membre de la cité soit rép:
 
-d'avance, et par définition, — en attendant qu'il le à
+[p. 31] d'avance, et par définition, — en attendant qu'il le à
 devienne en fait, — une conscience vivante? N'est-elle
 pas le régime qui se sera pleinement réalisé, le jour où "ANS
 la conscience aura ordonné elle-même et sanctionné
@@ -724,7 +724,7 @@ nous demandons. Non pas seulement parce qu'il a déjà
 (1) Le livre de l'Exilé (1831), page 53, tome XXIV des Œuvres
 complètes.
 
-servi au centenaire de Michelet, au centenaire de Victor
+[p. 32] servi au centenaire de Michelet, au centenaire de Victor
 Hugo, mais parce que Quinet lui-même a défini, dans:
 un écrit de 1866, avec son habituelle élévation de pen
 la fonction sociale de ce monument, et qu'il ne es
@@ -754,7 +754,7 @@ un crime politique, l'homme qui a travaillé toute sa vie
 (1) Le Panthéon (1866), page 165, tome XXIV des Œuvres com-.
 plètes.
 
-IL faudrait que tout cela fat redit, et redit au Pan-
+[p. 33] IL faudrait que tout cela fat redit, et redit au Pan-
 théon.
 Mais nous ne serons pas quittes envers la mémoire de NE.
 Quinet, si un orateur la glorifie, même en un langage ‘FA
@@ -780,7 +780,7 @@ indiquée; nos abonnés en ont lu le compte rendu dans
 les journaux; nous traiterons de ce centenaire dans un Ne
 cahier de la cinquième série. Rs.
 
-Ils se rencontrèrent chez Cousin, un matin de mai à
+[p. 35] Ils se rencontrèrent chez Cousin, un matin de mai à
 825. Michelet, jeune homme de vingt-sept ans, avec
 les cheveux gris, un corps souffreteux, une physioomie nerveuse; Quinet, à vingt-deux ans plus impéueux qu'un enfant, grand, fort, magnifique, l'air plus
 dilitaire que professoral. Ils s'intéressèrent lun l'autre
@@ -801,7 +801,7 @@ alors. Il y étudie Schelling, Hegel: « Notre philoophie de l'histoire me sembl
 crit-il à Michelet, jeune comme nous, et je me réjouis AU
 le voir combien il nous reste à travailler. » Il lui
 
-0 communique ses découvertes et ravi d'être toujours
+0 [p. 36] communique ses découvertes et ravi d'être toujours
 compris par son ami: « Que les liens resserrent,
 a s'écrie-t-il, à mesure que la pensée se développe
 Aimons-nous dans la science et nous ne nous perdrons.
@@ -832,7 +832,7 @@ ne les mondes le fêtèrent. Il fréquenta madame Récamier et.
 ME souvent il diînait chez Michelet qui, mal portant et
 F. casanier, sortait peu. « Si je ne te dis rien de lui,
 
-Scrit-il à sa mère d'un trait qui le peint tout entier,
+[p. 37] Scrit-il à sa mère d'un trait qui le peint tout entier,
 c'est que son amitié m'est devenue tellement intime
 que je n'y songe guère plus qu'à moi-même. »
 Il était à Strasbourg en juillet 1830. « Quelle désolaion!.… écrit-il, je ne me consolerai jamais de n'avoir À
@@ -862,7 +862,7 @@ Ahasvérus, revint à Paris où il se prodigua dans le
 monde, puis retourna passer trois années dans les
 forêts voisines de Heidelberg. Cependant Michelet,
 
-4 malgré les fatigues d'une neurasthénie toujours enais8.8 sante, organisait lentement dans sa pensée et comm çait à publier sa colossale Histoire de France. Son -
+4 [p. 38] malgré les fatigues d'une neurasthénie toujours enais8.8 sante, organisait lentement dans sa pensée et comm çait à publier sa colossale Histoire de France. Son -
 de autorité croissait: en 1838 il avait été nommé profes0 ‘eu seur au Collège de France. La vie mal réglée de son
 Et ami l'affligeait. Il lui répétait ses conseils de sagesse.
 Il lui servait à la fois de modérateur et de banquier.
@@ -889,7 +889,7 @@ L. qu'il choisit d'étudier fut l'Église, cause de mort pour.
 les races latines. Il retrouvait ainsi toutes ses passions.
 ï Le public ne fut pas déçu par sa leçon d'ouverture, et à
 
-elles qui suivirent maintinrent l'excitation. On applaulit, on dénigra. Michelet, professeur très pacifique
+[p. 39] elles qui suivirent maintinrent l'excitation. On applaulit, on dénigra. Michelet, professeur très pacifique
 lepuis 1838, reçut, par contre-coup, quelques attaques..
 1 s'anima; l'année suivante, les deux amis firent pacte À
 traitèrent le même sujet: Les Jésuites, l'éducation
@@ -922,7 +922,7 @@ La collaboration des deux amis dura quelque temps
 
 are : Daniel Haléoy
 
-encore. Ils publièrent ensemble leurs cours sur les
+[p. 40] encore. Ils publièrent ensemble leurs cours sur les
 Jésuites, puis se dédièrent l'un à l'autre, Michelet son
 ee. livre du Peuple, et Quinct son livre sur Le Christianisme et la Révolution. « Depuis le premier instant où
 Æ. nous nous sommes connus, écrivait Quinet, par quel
@@ -951,7 +951,7 @@ Nommé représentant du peuple par les électeurs de
 ; pagne au village des Ternes. Les deux amis savaient
 que leurs préoccupations étaient les mêmes. Ils s'écrivaient souvent, mais ne se voyaient plus.
 
-Au soir du coup d'État, une jeune femme, —ellede
+[p. 41] Au soir du coup d'État, une jeune femme, —ellede
 vaitbientôts'appeler madame Quinet,— vint frapper à la
 porte de Michelet. Elle lui dit que son ami était caché
 dans une mansarde du faubourg Poissonnière et qu'il
@@ -983,7 +983,7 @@ Cette communion parfaite dura peu. Le temps n'atté- » nua pas l'indignation de
 1 tuait, ou, — c'est presque la même chose, —onserésignait.
 Ce fut pour Quinet une dure surprise. Le coup d'État, a
 
-a il l'avait prévu; maïs il n'avait prévu ni l'aisance avec
+[p. 42] a il l'avait prévu; maïs il n'avait prévu ni l'aisance avec
 laquelle le pays accepta, ni la rapidité de son oubli, ni
 son ihgratitude envers les proscrits. Cette légèreté le
 frappa douloureusement. Il craignit qu'un abîme ne se
@@ -1011,7 +1011,7 @@ sur l'aviculture et parut éviter toute allusion politique.
 En 1859, l'Empire, vainqueur de l'Autriche et décidément installé, proclama l'amnistie générale. Hugo,
 Quinet, Charras refasèrent avec éclat et publièrent leurs
 
-motifs. Nous ne sommes pas les coupables, dirent-ils. à
+[p. 43] motifs. Nous ne sommes pas les coupables, dirent-ils. à
 Nous n'admettons pas qu'on nous amnistie. Nous rentrerons à notre heure. Mais les Parisiens, de plus en 1566
 plus habitués à leur brillant régime, n'approuvèrent pas Ex:
 ces obstinés. Madame Michelet fit à son mari une maison
@@ -1040,7 +1040,7 @@ blämait sa retraite obstinée, prit l'initiative d'une
 adresse que trente personnalités signèrent. Au nom
 des intérêts mêmes du parti républicain, on priait Quinet! ma Le
 
-du comme élargie autour de lui. « Chaque année, écrivaitsic il, augmente la différence d'accent et de langage entre
+du [p. 44] comme élargie autour de lui. « Chaque année, écrivaitsic il, augmente la différence d'accent et de langage entre
 les Français du dedans et nous autres exilés. Ala
 Se songue nous formerions deux idiomes séparés dont la
 langue-mère serait morte. »
@@ -1086,7 +1086,7 @@ progrès dans l'histoire humaine. En 1827, Quinet avait
 à l'espérance dans ceux qui la perdent et contribuer à
 qe” rassurer les caractères chancelants. » En 1865, déçus et
 
-va même divisés par l'histoire des hommes, les deux amis me
+va [p. 45] même divisés par l'histoire des hommes, les deux amis me
 se rassérénaient par l'histoire de la nature. Au moment
 
 des adieux, madame Michelet, avec une grâce un: peu
@@ -1118,7 +1118,7 @@ France était restée déséquilibrée au point d'accepter la
 dictature de Napoléon II, et il avait cherché dans la #4
 Révolution même une faute initiale. IL avait écrit
 
-É une œuvre critique aujourd'hui vigoureuse après
+É [p. 46] une œuvre critique aujourd'hui vigoureuse après
 quarante années. L'effet produit fut considérable et
 À THEN Michelet, qui avait composé son histoire en 1848, dans
 à la manière enthousiaste d'alors, éprouva de l'agace-
@@ -1143,7 +1143,7 @@ qu'il laissait, un regret enfin pour sa popularité et sa
 é œuvre vivante, c'est-à-dire passagère: la pratique dela
 vertu, l'héroïsme.
 
-On se quitta avec, de part et d'autre, plus de soula
+[p. 47] On se quitta avec, de part et d'autre, plus de soula
 È gement que de regret. Mais l'échange de lettres qui PR.
 suivit continua d'entretenir l''amertume. Michelet expri- SUCNS
 mait sans cesse des réserves qui, même légères, étaient Past:
@@ -1175,7 +1175,7 @@ Une extraordinaire épître vint compléter cette déce- à
 vante visite. IL est sûr que nos rapports ont changé, ASS
 ; écrivait Michelet;.… expliquons-nous donc une fois. »
 
-Et, après avoir rappelé leurs manières diverses de comprendre la Révolution, il faisait à Quinet le reproche de
+[p. 48] Et, après avoir rappelé leurs manières diverses de comprendre la Révolution, il faisait à Quinet le reproche de
 n'avoir pas cité son histoire dans la sienne. « … Cela a
 surpris tout le monde... Je ne dis pas cela par une sotte
 6 vanité, mais pour marquer ce surprenant oubli de celui
@@ -1205,7 +1205,7 @@ pourra même pas se défendre, on n'aura pas d'armes.
 ; et presque de bonheur. « Heureux les jours où nous.
 mangions notre pain noir mêlé de paille, où les obus
 
-4 pleuvaient sur nos toits! » Mais Quinet n'avait pas; ROUE "1
+4 [p. 49] pleuvaient sur nos toits! » Mais Quinet n'avait pas; ROUE "1
 retrouvé Michelet dans Paris. Celui-ci avait quitté la S'uERA Ne:
 France au moment où son ami y rentrait. Toujours
 épuisé, toujours brisé, il était allé s'établir à Fiesole où ‘#4
@@ -1235,7 +1235,7 @@ la France devant l'Europe, qu'il a dû n'envoyer à personne parce qu'il était 
 il en concluant, « si je suivais mes pensées! mais je me
 fatigue encore aisément ». Ce fut la fin de leur correspondance. Michelet traîna ses dernières années dans
 
-les stations du midi de la France, au bord de la mer ou
+[p. 50] les stations du midi de la France, au bord de la mer ou
 à la campagne. Ilne vit plus son ami ni ne communiqua
 - à avec lui. A grand peine, avec une dépense d'énergie
 à nerveuse dont l'œuvre se ressent, ilacheva son Histoire.
@@ -1264,7 +1264,7 @@ volontiers aux très vieilles gens.
 Le 11 février 1874, il apprit la mort de Michelet en
 ouvrant son journal. Il pâlit et tendit la feuille à sa
 
-._ femme. Elle était donc tranchée, cette cin-
+._ [p. 51] femme. Elle était donc tranchée, cette cin-
 . que nte années; elle n'était plus, cette intelligence aux
 "ref ets innombrables, cette âme merveilleuse, plus fémi- Rite
 nine que virile, qui décevait parfois, mais qui se faisait
@@ -1281,7 +1281,7 @@ C'est une force simple qui survit à l'intelligence et
 
 relève ses dernières lueurs. SLT
 
-« J'ai choisi le silence, le monde a choisi le tumulte. 1:68
+[p. 53] « J'ai choisi le silence, le monde a choisi le tumulte. 1:68
 « J'ai choisi la justice, et le monde, l'iniquité. J'ai pré-: à
 « féré la liberté, et le monde a préféré l'esclavage. J'ai
 « aimé la lumière, et le monde, les ténèbres. J'ai aimé sa
@@ -1305,7 +1305,7 @@ splendeur verbale d'un Flaubert lui ont trop souvent se
 fait défaut. Malgré des pages admirables, ses poèmes,
 Ahasvérus, Merlin l''Enchanteur, Napoléon, qui embras_ sent tous les horizons de l'histoire et de la légende, Rs:
 
-4 restent éclipsés par les Martyrs, la Montagne et la
+4 [p. 54] restent éclipsés par les Martyrs, la Montagne et la
 Mer, Saint Antoine. Passionné de la chose publique, il
 resta sans action sur elle. Il en fut violemment séparé
 ï pendant dix-huit ans de silence. L'exil, qu'un Hugo,
@@ -1340,7 +1340,7 @@ morale du siècle au lendemain de la Révolution. C'est
 ; quand chacun, après tant d'orages, ne songeait plus
 qu'à chercher un abri. Là, entre un père démocrate,
 
-_irréductible ennemi de l'empire, et une mère d'esprit
+_irréductible [p. 55] ennemi de l'empire, et une mère d'esprit
 libre et grave, née dans un milieu calviniste, l'enfant à
 connut, pour son éveil, la nature seule, et les livres.
 Premières impressions décisives qui façonnent la petite
@@ -1372,7 +1372,7 @@ plus réglée, les nécessités du collège. On l'envoie chez #4
 les Pères jésuites. Après la subite agonie de cette
 
 Gabriel Trarieux et
-4 claustration imprévue, il s'y console, par la lecture, du
+4 [p. 56] claustration imprévue, il s'y console, par la lecture, du
 3 monde réel qu'il a perdu. Il s'initie au passé humain, à
 
 l'histoire, et les rudes tableaux qu'il vit défiler devant
@@ -1420,7 +1420,7 @@ L'Histoire de mes idées se borne à cette période de
 É développer. Cette idée, c'estle rapport nécessaire entre « É la croyance et la politique, — rapport de la pensée à
 
 de eue cote
-l'acte, — et l'évolution parallèle, au cours des siècles,
+[p. 57] l'acte, — et l'évolution parallèle, au cours des siècles,
 . des empires et des religions. Avec une ardeur infati-;
 gable, Quinet, d'abord, l'applique au passé, cherche en "LEE
 Orient, berceau des races, puis dans la civilisation hellène, les premiers fondements solides de sa philosophie
@@ -1446,7 +1446,7 @@ long séjour parmi les morts, cette érudition poussiéreuse n'ont pour but que 
 modernes. Avec plus de force impérieuse, plus de déci- ne:
 sive clarté qu'aucun de ses rivaux en histoire, Taine,
 Renan ou Michelet, l'auteur du Génie des Religions, de HN.
-la Révolution française, des Jésuites et de l'Ultramontanisme, de la Création et de l'Esprit nouveau s'est
+la Révolution française, des Jésuites et de [p. 58] l'Ultramontanisme, de la Création et de l'Esprit nouveau s'est
 À attaqué au problème vital qui déchire en effet notre:
 4 temps. De là sa fortune paradoxale. Sans influence de
 son temps, voici qu'il grandit chaque jour. Depuis 1870,
@@ -1473,7 +1473,7 @@ essaie dans la Création d'entrevoir les stades futurs,
 terrestres et ultra-terrestres, car il admet, — comme
 Blanqui dans l'Éternité par les Astres, — les profondes
 
-perspectives cosmiques. Acte de foi plus spécial dans la NES
+[p. 59] perspectives cosmiques. Acte de foi plus spécial dans la NES
 mission de la France, qui est pour lui « le soldat du tar EN.
 monde dont il chante, au lendemain de la défaite, en
 ses pagesles plus vibrantes (Rég'énération de la France) TEE
@@ -1485,10 +1485,10 @@ que honte réchauffer nos désirs d'action. Ce serait;
 lhommage intérieur qui siérait le mieux à la mémoire
 du véridique Edgar Quinet. DE
 
-: MESSE M. Daniel Halévy a bien voulu choisir pour a
+: MESSE M. [p. 62] Daniel Halévy a bien voulu choisir pour a
 présenter les textes suivants: FAT ÉRENNS
 
-Ce passage est extrait de l'Enseignement du peuple, ne
+[p. 63] Ce passage est extrait de l'Enseignement du peuple, ne
 petit ouvrage publié en 1850 ; Edgar Quinet y déter-
 mine l'idée d'un service public d'éducation laïque. — “5
 
@@ -1516,7 +1516,7 @@ La grande prétention du sacerdoce est qu'il n'a:
 
 Life Edgar Quinet LOT RER
 
-aucun besoin de l'école, tandis que celle-ci ne peut #1
+[p. 64] aucun besoin de l'école, tandis que celle-ci ne peut #1
 passer de lui. Cela est-il vrai? Examinons.
 N'est-il pas incontestable que l'édifice entier de
 l'esprit humain, depuis sa première fondation jusqu'à
@@ -1546,7 +1546,7 @@ que celui qui est distribué au nom des Eglises particulières; j'ai montré que
 ne pourrait subsister telle qu'elle est. Chacun suivant
 rigoureusement le principe exclusif déposé dans son »
 
-glise, il y aurait en France des sectes et point de
+[p. 65] glise, il y aurait en France des sectes et point de
 nation. Le juif serait ramené au ghetto, le protestant
 enfermé dans ses villes de sûreté; le catholique, acharné
 contre l'un et contre l'autre, travaillerait à les faire ma.
@@ -1577,7 +1577,7 @@ L'instituteur n'est pas seulement le répétiteur du NES
 prêtre; il enseigne ce qu'aucun prêtre ne peut ensei- "4
 gner, l'alliance des Églises dans une même société..
 
-L'instituteur a un dogme plus universel que le prêtre,
+[p. 66] L'instituteur a un dogme plus universel que le prêtre,
 À car il parle tout ensemble au catholique, au protestant,
 au juif, etilles fait entrer dans la même communion
 civile. -
@@ -1609,7 +1609,7 @@ tout était perdu depuis que la loi moderne avait ôté
 enfants.
 La société laïque possède aujourd'hui plus de justice
 
-que l'Église. C'est la raison pour quoi son droit civil et ce
+[p. 67] que l'Église. C'est la raison pour quoi son droit civil et ce
 politique s'est constitué indépendant du droit canon. le
 La société laïque possède aujourd'hui plus de vérités
 que l'Église. Cest la raison pour laquelle son ensei- ini
@@ -1641,7 +1641,7 @@ pourquoi donc cherche-t-elle de siècle en siècle à s'en ‘#4
 rapprocher dans le développement de son droit? Si elle
 ne croit pas à la vérité, pourquoi la poursuit-elle dans
 
-à la science? Si elle ne croit pas à l'ordre, pourquoi de à A
+[p. 68] à la science? Si elle ne croit pas à l'ordre, pourquoi de à A
 É poursuit-elle dans la suite de sesinstitutions et deses
 de révolutions? KNENEY À
 ; Justice, vérité, ordre absolu, qu'est-ce que cela,
@@ -1705,7 +1705,7 @@ déduit de tout ce qui précède, n'est-il pas clair qu'il ne 1540
 peut être réglé qu'à la condition d'être pleinement
 séparé de l'éducation ecclésiastique?
 
-Mais quoi! vous me proposez de ne faire donner
+[p. 70] Mais quoi! vous me proposez de ne faire donner
 aucune instruction religieuse à mon fils? Eh! qui vous
 le dit rien de semblable? Qui vous empêche de choisir,
 au sortir de l'école, le dogme particulier dans lequel:
@@ -1737,7 +1737,7 @@ par des événements subits, d'être mêlé de près aux
 yeux un fait qui ne n'ait confirmé la vérité de tout ce
 que j'avais avancé.
 
-Non! dans ces deux dernières années, si pleines
+[p. 71] Non! dans ces deux dernières années, si pleines
 d'instructions pour qui sait lire dans les choses, pas un
 jour ne s'est écoulé sans enraciner en moi chacune des ‘ie
 paroles qui dans un autre temps sont tombées de ma Ne.
@@ -1756,7 +1756,7 @@ Tout ceci est une allusion au cours du. Collège de France. A
 
 se SAME AU se ; DROLE:
 
-Cette lettre est insérée dans le tome premier
+[p. 72] Cette lettre est insérée dans le tome premier
 |. 4680 Cher ami. Voici une année nouvelle, et ce que nous …
 devons souhaiter à tous, ce sont, il me semble, des”
 LARSER idées nouvelles et vraies, qui nous rajeunissent. Nous
@@ -1775,7 +1775,7 @@ TE. de ce genre et même beaucoup plus graves. Vous avez
 À la bonne fortune et le bon esprit de ne pas porter deu
 système dans l'Histoire de France et par là vous avez
 
-moins de péchés sur la conscience qu'aucun autre.
+[p. 73] moins de péchés sur la conscience qu'aucun autre.
 D'ailleurs, si vous aviez péché, et là, vous avez tant
 de loyauté et de vitalité dans l'esprit, que vous trouveriez dans vos propres erreurs une source de progrès
 nouveaux vers la vérité. “1
@@ -1804,7 +1804,7 @@ bâti a disparu. Je demande maintenant, ce que sont
 devenus leurs systèmes?
 En les examinant aujourd'hui, j'ai été étonné plus "4
 
-que je ne puis dire. Ce qui en fait le fond, c'est la formule implacable, inhumaine avec laquelle ils déduisent
+[p. 74] que je ne puis dire. Ce qui en fait le fond, c'est la formule implacable, inhumaine avec laquelle ils déduisent
 À 3 la liberté comme une conséquence de la tyrannie. Cette
 logique violente, antiphilosophique, était supportable
 a quand ils avaient le fait pour eux. Ils disaient: Nous
@@ -1833,7 +1833,7 @@ société française peut aller s'abimer sans retour. Ce à
 mal vient de ce que les historiens se sont fait une idée
 superficielle et fausse de la liberté. Partout où ils ont
 
-vu le progrès dans l'ordre matériel ou même dans
+[p. 75] vu le progrès dans l'ordre matériel ou même dans
 légalité, ils se sont dit: la Révolution est! là D'abord ‘il
 laplanissement du sol, la servitude de tous sous un Te
 maître, l'extirpation de toutes les anciennes franchises;
@@ -1864,7 +1864,7 @@ que dans notre histoire le Tiers État, le peuple, fait
 entendre des plaintes contre l'oppression, contre la À
 violence de la Royauté, c'est-à-dire toutes les fois que à
 la conscience humaine éclate, que la dignité morale “4 Edgar Quinet
-réagit, notre historien châtie durement ces générations,
+[p. 76] réagit, notre historien châtie durement ces générations,
 De petits esprits bourgeois qui ne comprenaient pas que
 de l'on travaillait à assurer pour leurs descendants la
 à liberté constitutionnelle. Voilà le sens, si ce ne sont les
@@ -1893,7 +1893,7 @@ définitive il ne nous conduit pas au point opposé à celui à
 vers lequel nous croyons et nous voulons marcher. Tel
 historien me représente en ce moment un astronome
 
-qui a passé sa vie à calculer la courbe d'une certaine
+[p. 77] qui a passé sa vie à calculer la courbe d'une certaine
 étoile et il se trouve malheureusement que cette étoile ‘Es
 prend une direction tout opposée à celle que l'astronome a marquée. J'en conclus que le calcul n'est pas “00
 juste et qu'il faut avoir le courage de se l'avouer. Nos
@@ -1911,7 +1911,7 @@ l'air de la liberté. L'éducation du peuple par ses institu-:
 tions, c'était là le fond des historiens de l'antiquité.
 Comment se fait-il que nos théoriciens aient absolument oublié ces larges bases?
 
-Cet extrait forme le chapitre II du Livre cinquième
+[p. 78] Cet extrait forme le chapitre II du Livre cinquième
 À de La Révolution. Dans cet ouvrage, Edgar Quinet réa-
 ; git contre les théories historiques auxquelles il s'est
 : attaqué dans sa lettre à Henri Martin. Il ne considère
@@ -1934,7 +1934,7 @@ base qui n'ait rien de commun avec la tradition. Là est
 à la Révolution française.
 Comme l'ancienne Église ne fournissait la base d'aucune des innovations, on se trouva par la force des
 
-choses contraint de chercher ce fondement dans la ‘ai
+[p. 79] choses contraint de chercher ce fondement dans la ‘ai
 philosophie. Pour la première fois dans le monde, la be.
 philosophie dut tenir lieu d'institution, de croyance et
 d'archives. Elle avait jusque-là fécondé, remué quelques
@@ -1961,7 +1961,7 @@ ce qu'il y avait de faux dans ses croyances, et ne
 tarda pas à en avoir honte et à les abandonner. Dans ce
 sens, il est très exact de dire que Socrate et Platon,
 pour avoir rencontré un dieu meilleur, ont corrompu le
-paganisme et avec lui le monde antique; car la plupart des hommes qui s'étaient dégoûtés de leur ancien
+paganisme et avec lui le monde antique; car la [p. 80] plupart des hommes qui s'étaient dégoûtés de leur ancien
 À culte ne purent s'élever à la religion pure des idées. Ils
 4; se trouvèrent privés de religion, sans avoir acquis
 ; aucune philosophie, ce qui est la pire condition où
@@ -1990,7 +1990,7 @@ A çaise.
 Ai Au fond toutes ces questions étaient renfermées dans
 celles-ci: 1° La France peut-elle changer de religion?
 
-Quelle religion la France peut-elle adopter? 3° Les
+[p. 81] Quelle religion la France peut-elle adopter? 3° Les
 Français peuvent-ils vivre en corps de peuple sans
 aucune religion ?
 Un des signes étranges de ces temps, c'est qu'aucune
@@ -2019,7 +2019,7 @@ Je crois en trouver la raison dans les conclusions
 mêmes du Vicaire savoyard
 « Dans l'incertitude où nous sommes, c'est une inex- À
 
-cusable présomption de professer une autre religion
+[p. 82] cusable présomption de professer une autre religion
 que-celle où l'on est né. »
 à Ainsi, point de révolution religieuse, point de changement dans le culte établi, voilà la pensée que Rous-
 ; seau lègue à la Révolution politique qu'il prépare.
@@ -2047,7 +2047,7 @@ né, c'est le solliciter de mal faire, et par conséquent
 ; Un curé qui dit la messe sans croire ni à l'Évangile,
 ni à l'Église, ni à la papauté, ni à la tradition, ni même ;
 
-à la divinité de Jésus, et qui se contente de laisser 6 à
+[p. 83] à la divinité de Jésus, et qui se contente de laisser 6 à
 penser qu'il y croit, voilà donc l'idéal de réformation à
 que Jean-Jacques Rousseau propose à la Révolution
 qui le suit! Que tout cela est artificiel et cède à la
@@ -2079,7 +2079,7 @@ humain et la duplicité qui en naissait naturellement,
 il y avait une impossibilité qu'il suffit de signaler pour
 
 on Edgar Quinet tee
-la démontrer. En admettant qu'il se trouvât des india vidus pour jouer le rôle étrange du prêtre qui ne croit
+[p. 84] la démontrer. En admettant qu'il se trouvât des india vidus pour jouer le rôle étrange du prêtre qui ne croit
 pas à l'autel, n'est-il pas visible que l'influence sociale
 à de ces individus eût été nulle en comparaison de celle:
 ai de l'institution qui restait inébranlable? Qu'importe à
@@ -2106,7 +2106,7 @@ Voilà donc une révolution religieuse qui s'accompli4 rait sans que personne en
 « les anciennes cérémonies, les anciens sacrements, resterait persuadé que l'ancien dogme est conservé. Le;
 prêtre seul aurait le secret des changements qu'il y
 
-apporte dans son for intérieur; il n'aurait fait de révo-:
+[p. 85] apporte dans son for intérieur; il n'aurait fait de révo-:
 
 _lution que pour lui-même; le reste du monde n'en ‘es
 saurait rien.
@@ -2149,7 +2149,7 @@ après avoir essayé vainement de franchir la dernière
 barrière, rentre à pas lents, la tête baissée, le désespoir “US
 au cœur, dans son cachot.
 
-La bibliographie suivante a été relue sur épreuves et
+[p. 88] La bibliographie suivante a été relue sur épreuves et
 établie pour la deuxième partie par M. Albert Valès.
 À M. Albert Valès, professeur d'histoire au lycée » Voltaire, pendant les quinze dernières années de la
 ï vie de madame Edgar Quinet, revu en manuscrit ou en
@@ -2185,7 +2185,7 @@ Quinet, sa vie et son œuvre, qui sera terminée dans
 parti des documents inédits qu'il a à sa disposition,
 ! et qui ne sont pas encore entièrement recensés.
 
-Œuvres complètes. — Hachette, dépositaire.
+[p. 89] Œuvres complètes. — Hachette, dépositaire.
 
 Tome I. — Le Génie des Religions; l'Origine des Dieux. sa
 Tome IL. — Les Jésuites; l'Ultramontanisme. ARE.
@@ -2203,7 +2203,7 @@ avant l'Exil.
 Tome XV.— Histoire de mes Idées. 5 “3
 Tomes XXII et XXII. — La Création.
 
-Tome XXIV. — Le livre de l''Exilé. — La Révolution
+[p. 90] Tome XXIV. — Le livre de l''Exilé. — La Révolution
 religieuse au dix-neuvième siècle. — Œuvres politiques
 pendant l'Exil.
 Tome XXV. — Le Siège de Paris. — Œuvres politiques
@@ -2228,7 +2228,7 @@ Il existe une ou deux malles de papiers Quinet, qui je.
 renferment peut-être des œuvres de jeunesse inédites, mais
 dans un tel désordre que madame Quinet elle-même n'a
 
-s'y reconnaitre. Je verrai, dans le courant de cet été, s'il y
+[p. 91] s'y reconnaitre. Je verrai, dans le courant de cet été, s'il y
 a quelque chose à en tirer.
 Travaux relatifs à Quinet:
 Il n'existe aucune étude d'ensemble. Pourtant: ce

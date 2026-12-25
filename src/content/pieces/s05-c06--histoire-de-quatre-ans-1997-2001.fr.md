@@ -5,10 +5,43 @@ lang: fr
 title: Histoire de quatre ans, 1997-2001
 author: daniel-halevy
 isAvertissement: false
-wordCount: 25233
+wordCount: 25585
 ocrSource: "Archive.org s5cahiersdelaquinz06pg leaves 15-149, vision re-OCR (Opus 4.8) 2026-06-23 — replaces noisy prior OCR"
 ---
-— Entrez ! répondit une voix grave.
+
+### PREMIERE PARTIE
+
+— Adieu, les camarades, adieu ! nous partons ! Ainsi criaient Jean Schrader et Claude Touron,
+
+frappant à tour de bras sur les portes closes qui s'ouvraient, de cinq en cinq mètres, à droite et à gauche d'un long corridor.
+
+Des exclamations vagues, des voix ensommeillées et peu satisfaites, répondirent aux deux jeunes gens qui tambourinaient et appelaient sans cesse. Une porte s'ouvrit et un homme en chemise apparut.
+
+— Voilà un adieu ! fit-il. Il est cinq heures à peine. Il faut donc que personne ne dorme parce que vous partez !
+
+Il regardait avec envie Jean et Claude dont les deux jeunes et honnêtes visages exprimaient une joie plaisante à voir ; et il répétait en se frottant les yeux:
+
+— Veinards ! Veinards !
+
+— Oui, nous sommes des veinards ! et puis, disnous adieu : c'est l'heure. En route pour Paris !
+
+Ils s'embrassèrent gaiement avant de se quitter,
+
+[p. 10] puis les deux voyageurs descendirent l'escalier. Jean proposa :
+
+— Si nous passions au laboratoire ? le vieux y est sans doute, lui, toujours le premier levé.
+
+— Allons vite, répondit Claude.
+
+Les deux jeunes gens allaient passer quelques mois dans un établissement de hautes études scientifiques, à Bellevue, près de Paris, et c'était la cause de leur contentement, car ils étaient studieux.
+
+Ils traversèrent une cour de ferme vaste et méticuleusement propre, ouverte d'un côté sur une large vallée au fond de laquelle roulaient les pesantes volutes d'une brume matinale. Des vaches tournèrent leurs yeux vers ces enfants pressés, puis majestueusement se remirent à brouter. Jean et Claude n'eurent ni un regard, ni une pensée pour le décor familier. Ils étaient nés sur ce flanc de montagne jurassienne. Depuis dix-huit années, ils grandissaient, travaillaient dans cette même Colonie et leur joie était de s'en éloigner un peu.
+
+Ils se dirigèrent vers un petit corps de bâtiment isolé, construction légère et gracieuse, dont l'ossature métallique, tout entière visible, encadrait des assises de brique et des revêtements de faïence rosée qui scintillaient dans la lumière humide.
+
+Ils frappèrent aune porte au-dessus de laquelle était écrit : laboratoire.
+
+[p. 11] — Entrez ! répondit une voix grave.
 
 Ils entrèrent. La salle était éblouissante par la blancheur et la clarté que renvoyaient de partout aux yeux les faïences du sol et des murs, et les marbres des tables, et les jattes sur les tables, et le lait dans les jattes.
 
@@ -24,7 +57,7 @@ Il écrivit l’observation sur un ample registre, puis tendit les mains à Clau
 
 — Vous voilà donc partis ? Vous avez une année de bon travail devant vous. Tillier vous emploiera comme préparateurs. Et puis il vous fera faire des exercices pratiques, et des résumés. Il n’y en a pas deux comme lui pour ouvrir les yeux d’un commençant. Plus d’une fois, quand je suis là, penché sur mes jattes et mes éprouvettes, je pense à lui, grâce à qui je vois tant de choses. Vous allez à Paris, directement, ou par Besançon ?
 
-— Par Besançon. Nous avons rendez-vous avec trois camarades qui feront avec nous un stage à Bellevue.
+— Par Besançon. Nous avons rendez-vous avec [p. 12] trois camarades qui feront avec nous un stage à Bellevue.
 
 — Besançon ce matin ! dit le chimiste avec une voix soudain attristée. Ce sera un hideux spectacle. Quelle saleté, ces jours d’élections générales ! Ici nous ferons passer Lombard : c’est à peu près sûr. Mais ailleurs ? Quand l’aurons-nous maîtrisé, ce damné suffrage universel ? Pauvre France ! toujours menée par les alcooliques, les inconscients !
 
@@ -38,7 +71,7 @@ Ils serrèrent la main du vieil homme et descendirent d’un pas rapide et gai v
 
 — Ils dorment tous, remarqua Jean. Nous avons eu raison de leur dire adieu dès hier.
 
-Ils marchèrent une demi-heure. Puis une barrière blanche traversa leur chemin, à la croisée d’une autre route. Les jeunes gens s’arrêtèrent après l’avoir franchie. Ils étaient parvenus à la limite de leurs domaines, et presque aussitôt survint et s’arrêta le tramway de Besançon.
+[p. 13] Ils marchèrent une demi-heure. Puis une barrière blanche traversa leur chemin, à la croisée d’une autre route. Les jeunes gens s’arrêtèrent après l’avoir franchie. Ils étaient parvenus à la limite de leurs domaines, et presque aussitôt survint et s’arrêta le tramway de Besançon.
 
 Ils y montèrent, et à peine assis, causèrent des vastes travaux, des merveilleuses recherches qu’ils allaient entreprendre. Ils dissertaient avec cette vivacité, cette naïveté intellectuelle qui donne une grâce à la jeunesse virile. Ils parlaient inlassablement et n’accordaient pas un coup d’œil au paysage.
 
@@ -48,17 +81,17 @@ Qu’elle était grandiose et triste, pourtant, cette campagne qu’ils parcoura
 
 Comment avait pu s’accomplir une telle transformation ? Il faut dire cette curieuse histoire où la chimie tient plus de place que la politique.
 
-En 1925, l’allemand Ziegler avait réussi à fabriquer de l’albumine, matière organique admirable pour l’alimentation des hommes ; les procédés qu’il avait découverts étaient fort coûteux et sans applications industrielles possibles. Mais les chercheurs des deux mondes, animés par l’espoir d’une invention extraordinaire et prodigieusement lucrative, s’appliquèrent au problème, et, très vite, ils trouvèrent non pas une, mais trois ou quatre solutions pratiques. En 1929, le kilo d’albumine fut vendu 1 franc ; en 1951, o franc 75 ; en 1952, o franc 45.
+[p. 14] En 1925, l’allemand Ziegler avait réussi à fabriquer de l’albumine, matière organique admirable pour l’alimentation des hommes ; les procédés qu’il avait découverts étaient fort coûteux et sans applications industrielles possibles. Mais les chercheurs des deux mondes, animés par l’espoir d’une invention extraordinaire et prodigieusement lucrative, s’appliquèrent au problème, et, très vite, ils trouvèrent non pas une, mais trois ou quatre solutions pratiques. En 1929, le kilo d’albumine fut vendu 1 franc ; en 1951, o franc 75 ; en 1952, o franc 45.
 
 Ç’avait d’abord été une clameur enthousiaste. L’humanité avait donc vaincu les servitudes de la terre et de l’usine, elle avait réussi son émancipation. Un ouvrier pourrait gagner sa vie en travaillant quatre, trois ou deux heures au lieu de huit, dix ou onze. Mais ce fut bientôt un cri de désarroi : la plus soudaine des révolutions ruinait la société.
 
-Le pain, les pommes de terre devinrent en trois années des aliments de luxe, des amusements de table, et deux vastes cultures se trouvèrent abandonnées. Les villages furent désertés et les villes encombrées par une multitude immense : tous les paysans, seize millions d’êtres sur trente-cinq qui peuplaient alors la France. La concurrence avilit les salaires et les fit descendre si bas qu’en 1933, dans les grandes villes d’Europe, ce fut être bien payé qu’obtenir deux francs pour dix heures de travail. Des miséreux, par centaines de milliers, émigrèrent, sans réfléchir qu’aux États-Unis et en Australie la crise était la même. Ces nations interdirent leur entrée et les paquebots ramenèrent les premiers partis.
+Le pain, les pommes de terre devinrent en trois années des aliments de luxe, des amusements de table, et deux vastes cultures se trouvèrent abandonnées. Les villages furent désertés et les villes encombrées par une multitude immense : tous les paysans, seize millions d’êtres sur trente-cinq qui peuplaient alors la France. La concurrence avilit les salaires et les fit descendre si bas qu’en 1933, [p. 15] dans les grandes villes d’Europe, ce fut être bien payé qu’obtenir deux francs pour dix heures de travail. Des miséreux, par centaines de milliers, émigrèrent, sans réfléchir qu’aux États-Unis et en Australie la crise était la même. Ces nations interdirent leur entrée et les paquebots ramenèrent les premiers partis.
 
 Il y eut des émeutes dans toutes les grandes villes. On incendia des usines, on massacra des ingénieurs. Incendies et massacres ne rendaient pas au paysan l’antique travail de la terre. Les sociétés humaines étaient troublées dans leur vie traditionnelle par la propagation foudroyante d’une invention chimique.
 
 Les démagogues, ravis de l’aubaine, emplissaient le monde de leurs voix. Soutenus par la formidable colère des agrariens dépossédés, par la rancœur des urbains déçus après des espoirs inouïs, ils dénonçaient la science toujours alliée aux juifs et maniée par eux ; ils dénonçaient Siméon Kohnson, qui, directeur et propriétaire à peu près unique du trust des albumines, réalisait dans le désarroi universel une prodigieuse fortune ; ils réclamaient que ses usines fussent confisquées, que la fabrication des albumines fût interdite. Mais les urbains s’y opposaient.
 
-Alors les démagogues trouvèrent autre chose : ils réclamèrent pour chaque journée de travail un minimum de salaire et un maximum de durée. Des manifestations furieuses pressèrent le Parlement qui vota, en une après-midi, la loi des six heures et des six francs. Mais la concurrence agit avec plus de force et de continuité que la loi : ni les salaires ne s’élevèrent, ni les heures ne diminuèrent.
+Alors les démagogues trouvèrent autre chose : ils [p. 16] réclamèrent pour chaque journée de travail un minimum de salaire et un maximum de durée. Des manifestations furieuses pressèrent le Parlement qui vota, en une après-midi, la loi des six heures et des six francs. Mais la concurrence agit avec plus de force et de continuité que la loi : ni les salaires ne s’élevèrent, ni les heures ne diminuèrent.
 
 Alors les foules signifièrent un désir nouveau : *L’Albumine gratuite !* crièrent-elles ; et deux usines sautèrent en une même nuit. Les socialistes commentèrent ce cri obscur. *Nationalisons l’albumine*, dirent-ils. Et ils déposèrent un projet de loi que la Chambre et le Sénat votèrent aussitôt. Le trust de Siméon Kohnson fut dépossédé sans indemnité, et l’albumine largement distribuée aux indigents.
 
@@ -73,55 +106,55 @@ force et certains d’entre eux obtinrent les cinq-six ou les quatre-six. (1) La
 
 On se félicita du changement survenu. La vie était facile, plus facile qu’elle n’avait jamais été. Grâce à la diminution des heures de travail, le loisir, ce rare privilège d’autrefois, était devenu chose commune. On allait passer quelques instants à l’usine ou au bureau, puis on était libre. Aussi le nombre des lieux de plaisir avait-il décuplé, et les théâtres jouaient chaque jour en matinée comme en soirée. La qualité des spectacles était fort basse, les mœurs très dégradées ; mais on respirait, on s’amusait, rendu peu difficile par la rigueur de la crise traversée. Les sages disaient : Il faut laisser à ce nouveau public le temps de faire son éducation ; il la fera… Et il ne manquait pas d’optimistes qui affirmaient : Nous touchons au but. Le paupérisme est vaincu. L’émancipation réelle est proche.
 
-Mais on pressentit bientôt que cette paix était un répit, et qu’on vivait sur des abîmes. Des maux nouveaux naissaient dans cette humanité nouvelle. L’attention fut d’abord attirée par certaines déformations de l’instinct sexuel, par une licence à la fois ordurière et raffinée, et partout répandue. Puis on écouta les médecins qui signalaient l’augmentation du nombre des aliénés : de 55.378 en 1875, il était monté en 1900 à 87.428 ; en 1920 à 164.971 ; en 1930 à 256.001 ; en 1936 à 378.126 ; et en même temps ils indiquaient les causes : d’abord, et à l’origine de toutes les autres, la vacance de l’esprit déterminée par les trop longs repos ; puis, conséquences de cette cause première : l’intoxication par l’alcool, mal ancien et qui ne progressait pas ; l’intoxication par la morphine et par l’opium, qui pénétrait avec une force irrésistible dans toute la profondeur de la société.
+Mais on pressentit bientôt que cette paix était un répit, et qu’on vivait sur des abîmes. Des maux nouveaux naissaient dans cette humanité nouvelle. L’attention fut d’abord attirée par certaines déformations de l’instinct sexuel, par une licence à la fois ordurière et raffinée, et partout répandue. Puis on écouta les médecins qui signalaient l’augmentation du nombre des aliénés : de 55.378 en 1875, [p. 18] il était monté en 1900 à 87.428 ; en 1920 à 164.971 ; en 1930 à 256.001 ; en 1936 à 378.126 ; et en même temps ils indiquaient les causes : d’abord, et à l’origine de toutes les autres, la vacance de l’esprit déterminée par les trop longs repos ; puis, conséquences de cette cause première : l’intoxication par l’alcool, mal ancien et qui ne progressait pas ; l’intoxication par la morphine et par l’opium, qui pénétrait avec une force irrésistible dans toute la profondeur de la société.
 
 Certains moralistes s’écrièrent : « Le progrès matériel va trop vite. On interdit aux automobiles les vitesses excessives ; mais c’est la science même qu’il faut ralentir. » Ce vœu demeurait platonique. On inventait constamment de nouveaux procédés techniques, et de jour en jour montait cette richesse fangeuse où l’humanité paraissait s’enliser.
 
 Il apparut alors que la suppression de la misère, loin de résoudre les problèmes de l’humanité, les posait tous au contraire en constituant pour la première fois une réelle humanité. Ces multitudes autrefois besogneuses, qu’allaient-elles faire de leurs âmes et de leurs corps oisifs ? L’utilisation des loisirs devint la plus pressante des questions sociales.
 
-Une élite recrutée parmi les universitaires, les médecins, les ouvriers d’art, ou mécaniciens, ou chimistes, donnait en vain l’exemple. Elle employait ses heures vacantes à des exercices variés de culture, à la gymnastique et à la musique. Quelques-uns eurent l’idée d’organiser des concerts gratuits où les œuvres de Palestrina, Bach, Haendel, Beethoven, Mozart et Gluck furent exécutées par des orchestres et des chœurs d’amateurs. Ils croyaient que les ondes musicales auraient assez de puissance pour régénérer les masses. Quelle était leur illusion ! Cette élite travaillait pour une élite. Elle seule bénéficiait de la fréquentation des grands hommes, et son influence était imperceptible dans l’énorme dégradation ambiante. Ceux qui la constituaient le reconnurent bientôt et se résignèrent à leur isolement. Ils se retrouvaient constamment dans leurs maisons du peuple, leurs universités populaires, dans les colonies industrielles ou rurales qu’ils fondèrent. On les appela « socialistes libertaires » parce qu’ils ne demandaient rien à l’État, que la liberté de s’organiser à leur guise. Ils disaient : C’est par l’exemple qu’il faut instruire les inconscients. Mais sans doute l’exemple ne suffisait pas, car les vices et les tares continuaient de se propager.
+Une élite recrutée parmi les universitaires, les [p. 19] médecins, les ouvriers d’art, ou mécaniciens, ou chimistes, donnait en vain l’exemple. Elle employait ses heures vacantes à des exercices variés de culture, à la gymnastique et à la musique. Quelques-uns eurent l’idée d’organiser des concerts gratuits où les œuvres de Palestrina, Bach, Haendel, Beethoven, Mozart et Gluck furent exécutées par des orchestres et des chœurs d’amateurs. Ils croyaient que les ondes musicales auraient assez de puissance pour régénérer les masses. Quelle était leur illusion ! Cette élite travaillait pour une élite. Elle seule bénéficiait de la fréquentation des grands hommes, et son influence était imperceptible dans l’énorme dégradation ambiante. Ceux qui la constituaient le reconnurent bientôt et se résignèrent à leur isolement. Ils se retrouvaient constamment dans leurs maisons du peuple, leurs universités populaires, dans les colonies industrielles ou rurales qu’ils fondèrent. On les appela « socialistes libertaires » parce qu’ils ne demandaient rien à l’État, que la liberté de s’organiser à leur guise. Ils disaient : C’est par l’exemple qu’il faut instruire les inconscients. Mais sans doute l’exemple ne suffisait pas, car les vices et les tares continuaient de se propager.
 
-En 1945, un congrès des sociétés savantes, réuni sur l’initiative des médecins, publia un manifeste où les périls publics furent exposés avec une certaine solennité : « Nous demandons une loi contre l’alcool, — contre la morphine, — contre l’opium », concluait-on. « Nous demandons à être écoutés… Nous, savants, sommes aujourd’hui les principaux créateurs de la richesse. Nous avons le droit, et vis-à-vis de l’humanité, nous avons le devoir d’en gouverner scientifiquement la consommation… *Ceux-là se trompent gravement, et s’en repentiront un jour, trop tard peut-être, qui s’imaginent pouvoir bénéficier de nos découvertes et répudier notre discipline.* »
+En 1945, un congrès des sociétés savantes, réuni sur l’initiative des médecins, publia un manifeste [p. 20] où les périls publics furent exposés avec une certaine solennité : « Nous demandons une loi contre l’alcool, — contre la morphine, — contre l’opium », concluait-on. « Nous demandons à être écoutés… Nous, savants, sommes aujourd’hui les principaux créateurs de la richesse. Nous avons le droit, et vis-à-vis de l’humanité, nous avons le devoir d’en gouverner scientifiquement la consommation… *Ceux-là se trompent gravement, et s’en repentiront un jour, trop tard peut-être, qui s’imaginent pouvoir bénéficier de nos découvertes et répudier notre discipline.* »
 
 Les socialistes libertaires, oubliant toute divergence doctrinale, donnèrent un énergique appui aux savants autoritaires. L’effort fut sérieux. Des brochures furent répandues, des conférences prononcées. L’interdiction légale des alcools et stupéfiants fut uniformément réclamée.
 
-Si les propagandistes n’avaient eu que l’opinion à convertir, peut-être auraient-ils réussi, car l’opinion était faible. Mais ils se heurtaient aux dix ou vingt financiers qui exploitaient l’avilissement des foules. La fabrication, le commerce de l’alcool et de la morphine étaient entièrement monopolisés par le trust Rodrigue-Kohnson et Lefort. Kohnson était, par ailleurs, maître absolu des cafés-concerts, des théâtres et des huit principaux journaux. Dirigée par quelques familles juives, tempérantes et de bonnes mœurs, cette administration formidable était l’instrument de la dégénérescence européenne. Ce lui fut un jeu d’amortir l’agitation des hygiénistes. Blagués au café-concert, blâmés au parlement, insultés par la presse, ils furent vite discrédités.
+Si les propagandistes n’avaient eu que l’opinion à convertir, peut-être auraient-ils réussi, car l’opinion était faible. Mais ils se heurtaient aux dix ou vingt financiers qui exploitaient l’avilissement des foules. La fabrication, le commerce de l’alcool et de la morphine étaient entièrement monopolisés par le trust Rodrigue-Kohnson et Lefort. Kohnson était, par ailleurs, maître absolu des cafés-concerts, des théâtres et des huit principaux journaux. [p. 21] Dirigée par quelques familles juives, tempérantes et de bonnes mœurs, cette administration formidable était l’instrument de la dégénérescence européenne. Ce lui fut un jeu d’amortir l’agitation des hygiénistes. Blagués au café-concert, blâmés au parlement, insultés par la presse, ils furent vite discrédités.
 
 La campagne n’avait pas été totalement vaine. Elle avait rallié quelques centaines d’individus, tous de sérieuse valeur, qui s’étaient affiliés aux sociétés de culture, aux colonies communistes, aux coopératives des libertaires.
 
 Mais l’action sur les masses demeurait insensible. Rien ne pouvait entraver l’aveugle mouvement qui les entraînait, par toute l’Europe, vers une irrémédiable dégradation, vers les formes diverses de la mort, — mort lente par la débauche, ou rapide par les poisons d’Orient. L’usage de la morphine était chose courante depuis qu’une invention du docteur Bourmont en avait atténué les conséquences pathologiques aiguës. On avouait aussi le goût de l’opium. L’usage du terrible hachich restait un goût secret dont il était malaisé d’évaluer l’extension.
 
-Un physiologue russe, Novgorod, inventa des excitants grâce auxquels on put mourir dans des spasmes de joie après cinquante heures d’érotisme continu. C’était un homme austère qui publia sa découverte, parce qu’un homme de science, pensait-il, doit publier toute chose.
+Un physiologue russe, Novgorod, inventa des excitants grâce auxquels on put mourir dans des spasmes de joie après cinquante heures [p. 22] d’érotisme continu. C’était un homme austère qui publia sa découverte, parce qu’un homme de science, pensait-il, doit publier toute chose.
 
 Une société financière exploita bientôt cette nouveauté et, en 1950, le novgorodisme prit à Vienne les proportions d’une épidémie. La police était indifférente et, d’ailleurs, qu’eût-elle pu faire ? La simplicité des procédés imaginés par Novgorod, la diffusion des produits et de l’outillage chimiques, rendaient le contrôle illusoire. Le culte de la mort attrayante, l’euthanasie, oublié depuis la décadence romaine, retrouva ses fidèles.
 
-Ces vertiges eurent leurs poètes, leurs philosophes, qui opposèrent théorie à théorie. Et pourquoi, disaient-ils, le processus vers la vie vaudrait-il mieux que le processus vers la mort ? La vie est une conquête, une accumulation de forces, et réciproquement toutes les jouissances sont des pertes, des exhalaisons lentes qui dépensent et donnent à savourer les forces aveuglément accumulées par la vie. Pourquoi cette imposition d’une discipline éternelle, et qui n’autorise jamais ce que tous nos instincts appellent : la jouissance ? Nous affirmons la supériorité de la détente sur la tension, de la dissolution sur l’organisation. Nous affirmons que la vie n’a de sens que par la jouissance, c’est-à-dire l’épanouissement, — annonciateur de la mort.
+Ces vertiges eurent leurs poètes, leurs philosophes, qui opposèrent théorie à théorie. Et pourquoi, disaient-ils, le processus vers la vie vaudrait-il mieux que le processus vers la mort ? La vie est une conquête, une accumulation de forces, et réciproquement toutes les jouissances sont des pertes, des exhalaisons lentes qui dépensent et donnent à savourer les forces aveuglément accumulées par la vie. Pourquoi cette imposition d’une discipline éternelle, et qui n’autorise jamais ce que tous nos instincts appellent : la jouissance ? Nous affirmons la supériorité de la détente sur la tension, de la dissolution sur l’organisation. Nous affirmons que la vie n’a de sens que par la jouissance, c’est-à-dire [p. 23] l’épanouissement, — annonciateur de la mort.
 
 Quelques individus, névropathes, épileptiques, tuberculeux guéris, doués par leur dégénérescence même d’une sensibilité suraiguë et parfois exquise, dénaturèrent la poésie, la musique, la peinture, et jusqu’à la sculpture. La pure invention des Grecs, l’art, forme visible de la vertu, ils la modifièrent en un poison mortel et saturé d’amertumes. Il y avait au fond de leur sadisme un irrémédiable désarroi, une interruption de l’instinct vital. Les mieux doués d’entre eux, un Bouhours, une Marolle exprimaient cette mélancolie avec une intensité poignante. Ils allaient vers la mort à travers la jouissance et logiquement ils étaient menés aux pratiques euthanasiques : ils y entraînaient leurs lecteurs.
 
-Les asiles, quoique vastes et multipliés, ne suffisaient pas à recueillir les idiots et les fous qu’on rencontrait, divaguant par les rues, comme au dix-neuvième siècle les ivrognes. Ils circulaient sans qu’on y prît garde. En 1972, ceux de Limoges assommèrent leurs gardiens, envahirent la ville au nombre de douze cents, pillèrent les débits d’alcool et de morphine, désarmèrent un poste, battirent la police, coururent à l’Institut de Régénération Obligatoire (c’est ainsi qu’on appelait les prisons), et mirent en liberté deux mille voleurs. Il fallut envoyer du canon pour réduire l’effroyable insurrection de tous les dégénérés.
+Les asiles, quoique vastes et multipliés, ne suffisaient pas à recueillir les idiots et les fous qu’on rencontrait, divaguant par les rues, comme au dix-neuvième siècle les ivrognes. Ils circulaient sans qu’on y prît garde. En 1972, ceux de Limoges assommèrent leurs gardiens, envahirent la ville au nombre de douze cents, pillèrent les débits d’alcool et de morphine, désarmèrent un poste, battirent la police, coururent à l’Institut de Régénération Obligatoire (c’est ainsi qu’on appelait les [p. 24] prisons), et mirent en liberté deux mille voleurs. Il fallut envoyer du canon pour réduire l’effroyable insurrection de tous les dégénérés.
 
 L’opinion s’étant fort émue, les socialistes libertaires et les savants positivistes crurent opportun de publier ensemble un manifeste où ils rappelaient leurs déclarations de 1945. Ils répétaient leurs avertissements, leurs sommations.
 
 Le premier accueil fut favorable; on écouta les idées énoncées. Mais ce fut un mouvement d’opinion et de causerie, rien de plus. Cette humanité était devenue incapable de suivre une pensée, d’accepter une influence. Elle se dérobait, elle fuyait comme un fluide.
 
-Le trust Rodrigue-Kohnson et Lefort eut bientôt réassuré sa maîtrise. Les journalistes firent diversion. Un crime sadique venait d’être accompli. Ils en publièrent, ils en magnifièrent les détails. Toute l’attention publique fut ramenée sur la personnalité du meurtrier. Sa biographie, ses portraits à tous les âges de la vie, ses lettres intimes, que les éditeurs se disputaient à prix d’or, emplirent les journaux et les devantures des libraires. Le héros demeurait introuvable et les amateurs se désolaient à l’idée de manquer un si beau procès. Mais un journaliste réussit où la police échouait. Il découvrit l’homme, le cacha dans un lieu secret, et pour prix de la liberté lui fit écrire ses mémoires. Les livraisons, simultanément publiées en russe, en allemand, en anglais, en français, étaient répandues à plus d’un million d’exemplaires. Luther, caché dans la Wartbourg, avait moins agité le monde avec ses manifestes que ce héros du crime avec le récit de ses expériences.
+Le trust Rodrigue-Kohnson et Lefort eut bientôt réassuré sa maîtrise. Les journalistes firent diversion. Un crime sadique venait d’être accompli. Ils en publièrent, ils en magnifièrent les détails. Toute l’attention publique fut ramenée sur la personnalité du meurtrier. Sa biographie, ses portraits à tous les âges de la vie, ses lettres intimes, que les éditeurs se disputaient à prix d’or, emplirent les journaux et les devantures des libraires. Le héros demeurait introuvable et les amateurs se désolaient à l’idée de manquer un si beau procès. Mais un journaliste réussit où la police échouait. Il découvrit l’homme, le cacha dans un lieu secret, et pour [p. 25] prix de la liberté lui fit écrire ses mémoires. Les livraisons, simultanément publiées en russe, en allemand, en anglais, en français, étaient répandues à plus d’un million d’exemplaires. Luther, caché dans la Wartbourg, avait moins agité le monde avec ses manifestes que ce héros du crime avec le récit de ses expériences.
 
 On oublia les événements de Limoges, et les élections générales de 1973 envoyèrent aux Chambres la même majorité immuable de « libéraux populistes », démagogues soudoyés par le trust et qui vivaient de la déchéance commune.
 
-La minorité assista plus qu’elle ne prit part aux incohérents débats. On résolut de lui faire payer cher la peur qu’elle avait un instant inspirée. On persécuta ses associations en retournant contre elles les lois élaborées par les républicains du dix-neuvième siècle pour contenir l’organisation cléricale : déclarations toujours révocables, droits d’accroissement, interdiction d’enseigner et de fonder des établissements, etc. Tout fut en vain : les procédés qui avaient réussi contre les moines incapables et superstitieux, ne purent affaiblir les coopérateurs socialistes. Ils continuèrent de fournir la quasi totalité du personnel savant dont la société avait besoin. Leurs femmes administrèrent toujours les hôpitaux, les écoles. Leurs établissements ne cessèrent de se développer, malgré les entraves. Quoi qu’on tentât contre eux, ils demeuraient puissants, par la simple raison qu’ils étaient l’indispensable élite. Sans cesse les meilleurs se joignaient à eux, et entraient dans leurs colonies, comme les sages, au Moyen-Age, dans les communautés, — mais pour le travail, non pour la prière.
+La minorité assista plus qu’elle ne prit part aux incohérents débats. On résolut de lui faire payer cher la peur qu’elle avait un instant inspirée. On persécuta ses associations en retournant contre elles les lois élaborées par les républicains du dix-neuvième siècle pour contenir l’organisation cléricale : déclarations toujours révocables, droits d’accroissement, interdiction d’enseigner et de fonder des établissements, etc. Tout fut en vain : les procédés qui avaient réussi contre les moines incapables et superstitieux, ne purent affaiblir les coopérateurs socialistes. Ils continuèrent de fournir la quasi totalité du personnel savant dont la société avait besoin. Leurs femmes administrèrent toujours les hôpitaux, les écoles. Leurs établissements [p. 26] ne cessèrent de se développer, malgré les entraves. Quoi qu’on tentât contre eux, ils demeuraient puissants, par la simple raison qu’ils étaient l’indispensable élite. Sans cesse les meilleurs se joignaient à eux, et entraient dans leurs colonies, comme les sages, au Moyen-Age, dans les communautés, — mais pour le travail, non pour la prière.
 
 Un groupe nouveau les seconda. Des catholiques sérieux l’avaient constitué. Obligés de rompre avec les misérables restes de l’Église Romaine, défigurée par la sorcellerie, ils avaient formé une Église dissidente, que dirigeait un concile de trois évêques. Schismatiques, ils se rachetaient par l’orthodoxie doctrinale. Ils professaient une théologie toute augustinienne et janséniste ; ils croyaient à la malfaisance radicale des hommes, à la valeur absolue des sacrements conférés par le prêtre, à la nécessité de la grâce gratuite pour le salut. Cette lugubre foi, qui avait effrayé les chrétiens du dix-septième siècle, parut acceptable à certains libres penseurs du vingtième. Nombre de familles s’unirent à ces « vieux-catholiques », qui avaient établi le centre de leur Église dans une colonie coopérative installée à Port-Royal-des-Champs. Séparés des socialistes libertaires par la théorie, mais rapprochés par la pratique, ils entretinrent avec eux des rapports d’estime.
 
-Isolés par la nécessité des choses, parce qu’ils étaient différents et supérieurs, cette solitude imposée fut pour ces quelques milliers d’individus un bienfait qui les rendit plus différents, plus supérieurs encore. Animés par le mépris que la presque totalité des hommes leur inspirait ; heureux d’être si hauts, ambitieux de se hausser encore, ils cherchaient en eux seuls de nouvelles raisons de vivre, et les trouvaient. Ils se fortifiaient par la discipline dans un monde qu’entraînait la dissolution. Ils jouissaient de leur activité et d’eux-mêmes dans une humanité qui semblait ne plus apprécier que le divertissement. Fidèles à leur passé, maîtres de leurs passions, braves devant l’avenir, ils réalisaient une vraie existence humaine. Ils pratiquaient *la vertu*, merveille d’art et de réalité depuis si longtemps méconnue.
+[p. 27] Isolés par la nécessité des choses, parce qu’ils étaient différents et supérieurs, cette solitude imposée fut pour ces quelques milliers d’individus un bienfait qui les rendit plus différents, plus supérieurs encore. Animés par le mépris que la presque totalité des hommes leur inspirait ; heureux d’être si hauts, ambitieux de se hausser encore, ils cherchaient en eux seuls de nouvelles raisons de vivre, et les trouvaient. Ils se fortifiaient par la discipline dans un monde qu’entraînait la dissolution. Ils jouissaient de leur activité et d’eux-mêmes dans une humanité qui semblait ne plus apprécier que le divertissement. Fidèles à leur passé, maîtres de leurs passions, braves devant l’avenir, ils réalisaient une vraie existence humaine. Ils pratiquaient *la vertu*, merveille d’art et de réalité depuis si longtemps méconnue.
 
-Cette renaissance du sentiment héroïque avait déterminé la restitution d’un type oublié, — le sage de l’antiquité, le saint, la sainte du Moyen-Age. Chaque colonie avait ses philosophes, ses maîtres de vie. Ils rendaient à ceux qui les entouraient les mêmes services qu’avaient pu rendre, en d’autres temps, à leurs amis, à leurs quelques élèves, ces grandes forces à peine ou mal utilisées, un Théophile Dufour, un Vacherot, un Bersot, un Bixio, un Lagneau, un Pécaut. Ils savaient méditer, et il est nécessaire en société que quelques-uns méditent pour tous, car la méditation est une tâche qui prend la vie entière, et tous ne peuvent la donner. Écrivains sobres, ils enseignaient, par l’exemple et la parole, l’expérience intégrale où l’âme se livre avec le corps, la pureté du plaisir lié à l’acte comme à la fleur son parfum, la vertu créatrice de vie. On les entourait, on les écoutait. On recueillait ces mots qui semblaient venir de si loin, on observait, on imitait leurs habitudes vitales. Morts, on leur continuait une sorte de culte. De petits monuments, placés au jardin ou dans la salle commune, perpétuaient leur mémoire. A la colonie agricole de Saint-Éverest (Forez), on gardait précieusement les morceaux de papier sur lesquels Clément Vallon, rendu muet par un cancer, crayonnait ce qu’il voulait dire à ses amis. Sur le socle de son buste on avait gravé la dernière de ces lignes : « A l’heure de la mort nous ne possédons plus que ce que nous avons donné. »
+Cette renaissance du sentiment héroïque avait déterminé la restitution d’un type oublié, — le sage de l’antiquité, le saint, la sainte du Moyen-Age. Chaque colonie avait ses philosophes, ses maîtres de vie. Ils rendaient à ceux qui les entouraient les mêmes services qu’avaient pu rendre, en d’autres temps, à leurs amis, à leurs quelques élèves, ces grandes forces à peine ou mal utilisées, un Théophile Dufour, un Vacherot, un Bersot, un Bixio, un Lagneau, un Pécaut. Ils savaient méditer, et il est [p. 28] nécessaire en société que quelques-uns méditent pour tous, car la méditation est une tâche qui prend la vie entière, et tous ne peuvent la donner. Écrivains sobres, ils enseignaient, par l’exemple et la parole, l’expérience intégrale où l’âme se livre avec le corps, la pureté du plaisir lié à l’acte comme à la fleur son parfum, la vertu créatrice de vie. On les entourait, on les écoutait. On recueillait ces mots qui semblaient venir de si loin, on observait, on imitait leurs habitudes vitales. Morts, on leur continuait une sorte de culte. De petits monuments, placés au jardin ou dans la salle commune, perpétuaient leur mémoire. A la colonie agricole de Saint-Éverest (Forez), on gardait précieusement les morceaux de papier sur lesquels Clément Vallon, rendu muet par un cancer, crayonnait ce qu’il voulait dire à ses amis. Sur le socle de son buste on avait gravé la dernière de ces lignes : « A l’heure de la mort nous ne possédons plus que ce que nous avons donné. »
 
-La gloire de ces individus était considérable parce que le besoin qu’on avait d’eux était senti par tous. La foi naïve du dix-neuvième siècle en une sorte de Providence matérialiste qui eût porté les hommes au mieux ayant été ruinée par les faits, tous, ou presque tous, estimaient que le bien est une création de l’homme, qui doit, non pas contrarier la nature, mais s’ajouter à elle, comme le génie du sculpteur au bloc de marbre. Ainsi, le sage avait retrouvé la place élevée qui normalement lui revient, comme au plus utile.
+La gloire de ces individus était considérable parce que le besoin qu’on avait d’eux était senti par tous. La foi naïve du dix-neuvième siècle en une sorte de Providence matérialiste qui eût porté les hommes au mieux ayant été ruinée par les faits, tous, ou presque tous, estimaient que le bien est une création de l’homme, qui doit, non pas contrarier la nature, [p. 29] mais s’ajouter à elle, comme le génie du sculpteur au bloc de marbre. Ainsi, le sage avait retrouvé la place élevée qui normalement lui revient, comme au plus utile.
 
 Nulle part, sinon peut-être dans les cités de la Grèce primitive, l’existence ne fut mieux réglée que dans certaines colonies coopératives : cordonniers d’Amiens, horlogers du Doubs, éleveurs du Jura, bûcherons et sculpteurs sur bois de la Nièvre. Le travail manuel, alternant avec l’intellectuel, maintenait leurs facultés en équilibre. L’affinement de l’esprit n’entraînait aucune dégénérescence physique, et le bonheur croissait avec la conscience. En dépit des lois restrictives, les sociétaires élevaient leurs enfants qui recevaient une éducation admirable, et ces enfants, devenus adultes, s’unissaient entre eux, formant de nobles couples qui perpétuaient une tradition, et peut-être commençaient une race. Leurs magnifiques santés éloignaient la tristesse, et ni l’incertitude, ni la laideur des temps, ne ralentirent jamais leur énergie.
 
-Quel avenir pouvaient espérer ces quelques milliers d’hommes ? S’érigeraient-ils en aristocratie de l’intelligence et de la volonté, saisiraient-ils le pouvoir par une imposition lente ? Cette perspective de régner sur un asile de dégénérés était leur meilleur espoir. Mais ils craignaient, et à bon droit, les caprices de ces multitudes méchantes qui détestaient leur supériorité. A chaque consultation du suffrage universel, ils voyaient revenir une majorité plus haineuse, plus passionnée contre eux, et à chaque fois ils s’interrogeaient : Allons-nous être accablés par les impôts et les lois d’exception ? Sommes-nous condamnés ?
+Quel avenir pouvaient espérer ces quelques milliers d’hommes ? S’érigeraient-ils en aristocratie de l’intelligence et de la volonté, saisiraient-ils le pouvoir par une imposition lente ? Cette perspective de régner sur un asile de dégénérés était leur meilleur espoir. Mais ils craignaient, et à bon droit, les [p. 30] caprices de ces multitudes méchantes qui détestaient leur supériorité. A chaque consultation du suffrage universel, ils voyaient revenir une majorité plus haineuse, plus passionnée contre eux, et à chaque fois ils s’interrogeaient : Allons-nous être accablés par les impôts et les lois d’exception ? Sommes-nous condamnés ?
 
 Au jour où ce récit commence, ils attendaient avec une nuance d’anxiété. Le soir même ils sauraient le résultat de ces élections générales qui donneraient peut-être une force écrasante aux agitateurs « libéraux populistes ». On connaissait leurs desseins : ils voulaient interdire l’accès de toutes les fonctions publiques, et premièrement des fonctions enseignantes, aux membres d’associations fermées. Une telle mesure eût rudement atteint le peu de civilisation véritable qui avait pu être sauvé.
 
@@ -129,7 +162,7 @@ Au jour où ce récit commence, ils attendaient avec une nuance d’anxiété. L
 
 — Voici Besançon : nous sommes arrivés, fit Touron, interrompant une démonstration de son ami.
 
-Le tramway s’engagea dans une rue dont les maisons, au tiers ruinées, offraient un aspect lamentable. Les rares passants avaient un air débile, comme certains habitants des régions paludéennes où la fièvre sévit. Claude et Jean observaient en silence.
+Le tramway s’engagea dans une rue dont les maisons, au tiers ruinées, offraient un aspect lamentable. Les rares passants avaient un air débile, comme certains habitants des régions paludéennes [p. 31] où la fièvre sévit. Claude et Jean observaient en silence.
 
 Le tramway s’arrêta et ils descendirent, cherchant des yeux la Maison du peuple, qu’ils savaient proche. Ils l’aperçurent bientôt : sa façade avenante détonnait agréablement parmi les autres. Pourtant ils virent, en s’approchant, qu’une persienne pendait d’une manière lamentable, et que presque toutes les vitres étaient cassées.
 
@@ -141,7 +174,7 @@ Le gérant de la maison, debout sur le seuil de la porte, les interpella d’une
 
 — Vous allez bien, à Besançon ! dit Claude Touron.
 
-— Ils criaient je ne sais quoi, des vraies paroles de fou. Il paraît qu’il est mort hier pas mal de monde à l’hôpital. Tous les jours, d’ailleurs, il en meurt des flottes : ces alcooliques, ces dégénérés, c’est moins qu’une mouche. Mais enfin, il paraîtrait qu’hier ils mouraient encore plus vite que de coutume ; et les vieilles femmes ont imaginé de dire que c’était la faute aux médecins, qui, pour en finir plus vite, veulent empoisonner les pauvres gens. Des folies, je vous dis ; mais les folies, ça prend avec les fous, et vous voyez le résultat.
+— Ils criaient je ne sais quoi, des vraies paroles de fou. Il paraît qu’il est mort hier pas mal de monde à l’hôpital. Tous les jours, d’ailleurs, il en meurt des flottes : ces alcooliques, ces dégénérés, [p. 32] c’est moins qu’une mouche. Mais enfin, il paraîtrait qu’hier ils mouraient encore plus vite que de coutume ; et les vieilles femmes ont imaginé de dire que c’était la faute aux médecins, qui, pour en finir plus vite, veulent empoisonner les pauvres gens. Des folies, je vous dis ; mais les folies, ça prend avec les fous, et vous voyez le résultat.
 
 — Empoisonner les gens ! c’est une histoire du Moyen-Age.
 
@@ -151,7 +184,7 @@ Il les fit asseoir et leur versa deux pleins bols de lait.
 
 — Vous avez le temps. Vous prenez le train de dix heures quarante, le rapide de Paris. Vos compagnons de route, qui vont avec vous travailler la chimie, sont arrivés hier soir. Ils ont couché ici, — les voici qui descendent.
 
-Ils parurent en effet : Trois jeunes gens, une jeune fille, et le gérant fit les présentations. Il y eut pendant quelques minutes un rapide échange de paroles. On nomma les colonies de chacun, on se découvrit des amis communs, puis, connaissance faite, on mangea silencieusement. Le gérant lisait un journal.
+Ils parurent en effet : Trois jeunes gens, une jeune [p. 33] fille, et le gérant fit les présentations. Il y eut pendant quelques minutes un rapide échange de paroles. On nomma les colonies de chacun, on se découvrit des amis communs, puis, connaissance faite, on mangea silencieusement. Le gérant lisait un journal.
 
 — Mais, mais ! fit-il tout à coup, elle paraît sérieuse, cette maladie, à l’hôpital.
 
@@ -165,7 +198,7 @@ Un des jeunes gens répondit :
 
 On entendit une voix qui, de la rue, criait :
 
-— A bas les assassins !
+[p. 34] — A bas les assassins !
 
 Et une pierre tomba sur la table où les déjeuners étaient servis. Les jeunes gens se dressèrent d’un bond et coururent à la porte. Ils rattrapèrent l’individu qui fuyait, le châtièrent avec des taloches puis revinrent en devisant.
 
@@ -175,7 +208,7 @@ Et une pierre tomba sur la table où les déjeuners étaient servis. Les jeunes 
 
 Le gérant eut un joyeux rire.
 
-— La Chambre ! vous êtes jeune. Croyez-vous que ça existe, la Chambre ? Que les bonnes gens aillent voter, et nomment qui leur plaît ! Moi, j'irai me promener aux champs, avec ma compagne et mes deux filles ; c'est plus sérieux.
+— La Chambre ! vous êtes jeune. Croyez-vous que ça existe, la Chambre ? Que les bonnes gens [p. 35] aillent voter, et nomment qui leur plaît ! Moi, j'irai me promener aux champs, avec ma compagne et mes deux filles ; c'est plus sérieux.
 
 * * *
 
@@ -191,13 +224,13 @@ Claire Vuillemot (c'était le nom de la jeune fille) appuya d'une voix indignée
 
 — Non, il ne le faut pas ; ce seraient de nouveaux maîtres.
 
-Et Claude reprit :
+[p. 36] Et Claude reprit :
 
 — Voyez des hommes comme Benjamin Raband, c'est très dangereux.
 
 Benjamin Raband était le chef des positivistes autoritaires. Chimiste et biologiste, hygiéniste éminent, il avait été conduit par ses recherches sur la vie et la pathologie cellulaires à une connaissance exacte des principales lois de l'hérédité. Son *Manuel de Zootechnie* (d'élevage, pour employer un mot brutal) était tenu pour une œuvre définitive. Sûr de posséder les règles qui eussent assuré l'élévation indéfinie de son espèce, Benjamin Raband s'était livré avec une sorte d'emportement à ses tendances despotiques. Au seul mot de « liberté », il s'irritait. Son imagination lui représentait sans cesse l'humanité géniale qu'il était prêt à façonner, et il ressentait contre ses adversaires la fureur de l'artiste auquel on interdit son art. Ses disciples, nombreux et véhéments comme lui, avaient fait inscrire au fronton des temples positivistes la devise de l'humanisme contre-révolutionnaire : DISCIPLINE-HIÉRARCHIE-AMOUR. Le jacobinisme des Rabandistes avait eu pour effet de compromettre cette alliance des libertaires et des positivistes dont une expérience presque séculaire avait montré la possibilité.
 
-— Oui, répondit l'enfant aux yeux candides, Benjamin Raband, je ne le défends pas ; mais tous les savants ne sont pas comme lui ; Tillier, par exemple...
+— Oui, répondit l'enfant aux yeux candides, Benjamin Raband, je ne le défends pas ; mais tous [p. 37] les savants ne sont pas comme lui ; Tillier, par exemple...
 
 En effet, Tillier, directeur du Collège des hautes études scientifiques où se rendaient nos étudiants, s'était élevé contre les thèses autoritaires de Raband et des positivistes. Il s'était toujours maintenu en bon accord, non pas (cela va de soi) avec la démocratie dégradée du suffrage universel, mais avec la démocratie organisée des associations ouvrières. Tillier était d'ailleurs relativement isolé dans le monde savant, où ses opinions ne prévalaient point.
 
@@ -209,7 +242,7 @@ C'était une association très réputée pour l'excellence de ses produits alime
 
 — En effet, répondit Claire Vuillemot, avec un mouvement d'orgueil qui anima son regard et colora ses joues.
 
-— Récemment, un conférencier de passage chez nous a parlé de vos écoles ; il nous a fort intéressés.
+[p. 38] — Récemment, un conférencier de passage chez nous a parlé de vos écoles ; il nous a fort intéressés.
 
 — Je peux vous renseigner : je suis monitrice, fit-elle. Notre directrice a voulu révolutionner le système des grandes classes, des classes casernes, dit-elle, où un maître est seul avec trente et quarante enfants. Elle nous a demandé, à nous les jeunes filles, si nous voulions l'aider. Nous avons accepté. Nous sommes vingt, qui donnons une matinée sur deux pour les enfants de la petite classe, vingt jeunes filles pour soixante enfants. Eux-mêmes choisissent leur monitrice, et travaillent avec elle ce qu'ils aiment le mieux. Moi, j'enseignais l'histoire naturelle. Pour les études communes, les langues, les mathématiques, on reforme les grandes classes. Notre directrice dit toujours qu'il y a deux parties dans l'éducation : l'entraînement à la discipline, pour lequel il faut réunir les enfants, et la culture du don, pour laquelle il faut les laisser se grouper eux-mêmes. Voilà, conclut-elle un peu intimidée par un si long discours.
 
@@ -217,19 +250,19 @@ C'était une association très réputée pour l'excellence de ses produits alime
 
 — Ah ! fit tristement Claire Vuillemot, c'est mon inquiétude. Espérons que les élections ne seront pas trop mauvaises.
 
-Il y eut un silence. Jean Schrader et Pierre Vimeu lisaient. Claire Vuillemot regardait la campagne broussailleuse que traversait le glissement rapide et doux du wagon.
+[p. 39] Il y eut un silence. Jean Schrader et Pierre Vimeu lisaient. Claire Vuillemot regardait la campagne broussailleuse que traversait le glissement rapide et doux du wagon.
 
 A partir de Combs-la-Ville, les maisons se pressèrent de plus en plus nombreuses, comme autant de cabanons juxtaposés, avec leurs jardins mal tenus et la ceinture rectangulaire de leurs murs formidablement défendus par des hérissements de verre cassé. Paris s'était propagé comme une lèpre sur les parcs de la vallée de l'Yères autrefois si charmante. Les tramways électriques avaient disséminé la population de la ville et de la banlieue sur un énorme espace de campagnes souillées.
 
 Le wagon croisait des voies spacieuses, solitaires et tristes malgré que ce fût un dimanche. Les fêtes populaires, si bonnes et si franches encore au début du siècle, étaient tombées en désuétude. A vrai dire, le peuple, ce grand être enfantin qui faisait un fond de santé aux anciennes civilisations, n'existait plus. Tous les extrêmes de la vieille humanité s'étaient fondus en un type unique, très semblable à l'employé du dix-neuvième siècle, jouisseur débile et vêtu en bourgeois. Cette race méprisait la griserie du vin qui fait chanter, et recherchait les ivresses silencieuses et les vices d'intérieur.
 
-Il était six heures et demie quand les jeunes gens descendirent les rampes de la gare de Lyon. Ils délibérèrent : iraient-ils droit à Bellevue ? Resteraient-ils à Paris, jusque vers neuf ou dix heures, pour apprendre avec la foule le résultat des élections ? La tentation était grande, ils restèrent.
+[p. 40] Il était six heures et demie quand les jeunes gens descendirent les rampes de la gare de Lyon. Ils délibérèrent : iraient-ils droit à Bellevue ? Resteraient-ils à Paris, jusque vers neuf ou dix heures, pour apprendre avec la foule le résultat des élections ? La tentation était grande, ils restèrent.
 
 Dès qu'ils eurent dîné, ils se dirigèrent vers le centre. La curiosité les animait tous six, et, sans même le savoir, ils marchaient un peu vite, émus de connaître enfin cette ville extraordinaire qui avait donné au monde ses pensées les plus hautes et ses corruptions les plus fines.
 
 L'aspect des boulevards était grandiose. Les branches entre-croisées des arbres s'unissaient en forme d'ogive par dessus la chaussée, et au lieu des maisons nues et pressées d'autrefois, s'élevaient d'immenses hôtels, entourés de jardins spacieux, où les riches étrangers du monde entier affluaient vers le plaisir. De Paris, ils aimaient l'art, les manières, et surtout les merveilleuses pratiques de la volupté. Paris, à cet égard, était demeuré la ville unique. L'instinct de sensualité, diminué en d'autres pays par l'usage des poisons orientaux, n'y avait pas fléchi. La femme y avait gardé tout son charme animal.
 
-Les six jeunes puritains avançaient dans une foule étrange qui les bousculait et parfois les séparait : ils se rejoignaient aussitôt avec une hâte inquiète. Ils ouvraient grands leurs yeux troublés et regardaient sans comprendre. Ils ne savaient pas respirer cet air subtil, chargé de senteurs amoureuses et d'émanations intellectuelles. Huit heures avaient sonné ; la majestueuse après-midi de juillet expirait dans une lumière équivoque, faite d'électricité, de gaz et de soleil.
+Les six jeunes puritains avançaient dans une foule étrange qui les bousculait et parfois les [p. 41] séparait : ils se rejoignaient aussitôt avec une hâte inquiète. Ils ouvraient grands leurs yeux troublés et regardaient sans comprendre. Ils ne savaient pas respirer cet air subtil, chargé de senteurs amoureuses et d'émanations intellectuelles. Huit heures avaient sonné ; la majestueuse après-midi de juillet expirait dans une lumière équivoque, faite d'électricité, de gaz et de soleil.
 
 Jean Schrader, qui marchait à côté de Claire Vuillemot, l'entendit murmurer quelques syllabes. Il crut qu'elle lui avait parlé, et, l'interrogeant :
 
@@ -241,7 +274,7 @@ Jean Schrader, qui marchait à côté de Claire Vuillemot, l'entendit murmurer q
 
 Quand ils furent parvenus à l'extrémité de la rue Royale, la place de la Concorde, avec sa clarté blanche, les attira. Ils traversèrent le vaste espace. Mais quand ils arrivèrent au bas des Champs-Élysées, ils s'arrêtèrent soudain. Jamais ils n'avaient rien vu, rien imaginé de si beau.
 
-Qu'elle était belle en effet, la puissante cité ! Le monument triomphal détachait au loin, sur le ciel rouge, son arche ouverte ; un frémissement de lumières, de murmures, s'insinuait à travers les feuillages des arbres centenaires ; des fusées montaient et s'inclinaient dans l'air en bruissant ; des pluies d'or tombaient silencieusement. Quelque chose de la grandeur des ancêtres avait passé dans la corruption des fils.
+Qu'elle était belle en effet, la puissante cité ! Le monument triomphal détachait au loin, sur le ciel rouge, son arche ouverte ; un frémissement de lumières, de murmures, s'insinuait à travers les feuillages des arbres centenaires ; des fusées [p. 42] montaient et s'inclinaient dans l'air en bruissant ; des pluies d'or tombaient silencieusement. Quelque chose de la grandeur des ancêtres avait passé dans la corruption des fils.
 
 Les jeunes gens, rendus silencieux par l'admiration, échangèrent un regard : ils pensaient à la ville du dix-neuvième siècle et, l'orgueil du passé faisant plus cruelle la tristesse du présent, ils avancèrent sans mot dire sur la voie grandiose que les Français d'un autre âge avaient tracée pour une autre humanité.
 
@@ -249,7 +282,7 @@ Ils passèrent devant les cafés chantants et les arènes, le Palais du Sang, le
 
 — Bêta !
 
-Les jeunes gens avancèrent encore de quelques pas. Puis, soucieux de ne pas gêner la jeune fille qu'ils accompagnaient, silencieusement ils firent demi-tour.
+Les jeunes gens avancèrent encore de quelques pas. Puis, soucieux de ne pas gêner la jeune fille [p. 43] qu'ils accompagnaient, silencieusement ils firent demi-tour.
 
 Ils retournèrent aux boulevards qu'encombrait une foule nerveuse et méchante. Les résultats des élections commençaient à être connus, et les nouvelles qui parvenaient s'écrivaient à mesure, en lettres de feu, sur le balcon du Palais des journaux. Plus de vingt députés sortants, positivistes ou socialistes libertaires, étaient vaincus. Les libéraux populistes revenaient partout avec des majorités accrues.
 
@@ -259,7 +292,7 @@ A chaque victoire proclamée, la foule répondait par des aboiements plus furieu
 
 Les jeunes gens écoutaient. Ils étaient nés, ils avaient grandi dans les communautés rurales, et, pour la première fois, ils éprouvaient le contact d'une foule. Ils reculèrent instinctivement, et le hasard fit qu'ils joignirent ainsi un petit groupe de socialistes libertaires réfugiés à l'écart, dans l'ombre d'un coin de rue.
 
-On y échangeait à mi-voix des observations banales : — La canaille triomphe encore ! — Que fera-t-elle ? — Rien, parbleu ! Est-elle capable ? — Elle fera quelque chose ; écoutez comme elle crie ! — Voilà cent ans ! — Elle fermera nos écoles, vous verrez ; elle exclura nos maîtres. — Qu'elle essaie !
+On y échangeait à mi-voix des observations banales : — La canaille triomphe encore ! — Que fera-t-elle ? — Rien, parbleu ! Est-elle capable ? [p. 44] — Elle fera quelque chose ; écoutez comme elle crie ! — Voilà cent ans ! — Elle fermera nos écoles, vous verrez ; elle exclura nos maîtres. — Qu'elle essaie !
 
 Pendant une heure, les jeunes gens écoutèrent ces propos et les cris. La scène leur semblait horrible et attachante. Cette masse noire qui s'agitait confusément, fluant et refluant comme de la boue qu'on pousse ; ces yeux vides, ces physionomies stupides et furieuses, les impressionnaient ainsi qu'une chose immonde. Pourtant ils restaient là. Touron dit enfin :
 
@@ -271,7 +304,7 @@ Claire Vuillemot, qui semblait plus frappée que les autres, considéra longueme
 
 Au même instant, des porteurs de journaux envahissaient la chaussée, offrant une édition nouvelle. On se disputait leurs exemplaires, on se groupait à plusieurs pour les lire : Tel, tant de voix ; tel autre, tant... On étudiait les ballottages, on supputait les suffrages par dizaines, et personne, semble-t-il, ne lut ou n'attacha la moindre importance à une courte dépêche, ainsi conçue :
 
-« Hôpital de Villejuif ; neuf heures. — Quatre-vingt-trois hospitalisés viennent d'être frappés d'un mal étrange et foudroyant. Dix ont succombé et l'état de la plupart des autres est désespéré. Le bruit court que des cas ont éclaté dans le pays. L'administration croit à un empoisonnement. »
+« Hôpital de Villejuif ; neuf heures. — Quatre-vingt-trois [p. 45] hospitalisés viennent d'être frappés d'un mal étrange et foudroyant. Dix ont succombé et l'état de la plupart des autres est désespéré. Le bruit court que des cas ont éclaté dans le pays. L'administration croit à un empoisonnement. »
 
 Quand ils eurent franchi, une heure plus tard, la porte du collège des hautes études scientifiques, les jeunes gens furent soulagés. La propreté éblouissante des murs, les fleurs dans les jardinières, la grâce digne de l'étudiant qui les accueillit, tout les ramenait dans un milieu familier.
 
@@ -279,15 +312,15 @@ Ils furent introduits au salon, d'où sortaient des bruits de rire et de musique
 
 L'entretien ne se prolongea pas. Dès que les voyageurs eurent absorbé quelques tasses de camomille, on les mena dans leurs chambres, car ils étaient poudreux et semblaient las.
 
-Le lendemain, à la première heure, chacun d'eux reçut un petit mot : Vincent Tillier les invitait à déjeuner avec lui.
+Le lendemain, à la première heure, chacun d'eux [p. 46] reçut un petit mot : Vincent Tillier les invitait à déjeuner avec lui.
 
 * * *
 
 Tillier était un homme de cinquante ans. Il avait au cours de sa vie beaucoup joui par son travail, beaucoup souffert par ses affections. Agé de trente ans à peine, il avait perdu, dans un accident d'automobile, sa jeune femme et sa fille unique.
 
-Tillier avait toujours été un laborieux ; sa ressource contre le désespoir fut un redoublement d'ardeur au travail. Aidé par une dizaine d'élèves, en moins de sept années, il rédigea cette admirable bibliographie systématique des sciences chimiques, œuvre devant laquelle avait reculé la patience allemande. Il crut qu'il pourrait s'accorder un peu de relâche après ce long effort, et il essaya de se reposer. Mais il s'aperçut aussitôt que sa peine était entière dans son cœur : les visages des deux mortes l'accompagnaient toujours. Il comprit que désormais sa tristesse ne le quitterait plus, et il accepta cette destinée. Il souffrirait, il travaillerait, et constamment il entendrait les deux voix incessantes de la vie : celle-là, plaintive et lamentable, qui prolonge les destructions ; celle-ci, glorieuse et rajeunissante, qui fait écho à toutes les créations et rassérène les cœurs brisés. Il demanda, il obtint la direction du laboratoire de chimie végétale fondé à Bellevue, vers 1880, par Marcellin Berthelot. Il entreprit aussitôt de le transformer d'une manière conforme à ses goûts, qui étaient ceux d'un organisateur plutôt que d'un inventeur. Il résolut d'y adjoindre un collège de hautes études scientifiques où les syndicats ouvriers, les associations productrices enverraient leurs sujets d'élite. Tillier voyait dans cette institution un moyen d'unir plus étroitement ces deux mondes du savoir et du travail où s'était concentrée toute la noblesse humaine, et de fortifier ainsi l'influence de cette haute culture qu'il aimait surtout. Il parcourut la France, visita, convainquit les principaux administrateurs socialistes, fit voter les subventions nécessaires, et, après dix-huit mois de diplomatie, il eut cette joie de recevoir un premier groupe de quinze étudiants dans l'annexe édifiée à cet effet.
+Tillier avait toujours été un laborieux ; sa ressource contre le désespoir fut un redoublement d'ardeur au travail. Aidé par une dizaine d'élèves, en moins de sept années, il rédigea cette admirable bibliographie systématique des sciences chimiques, œuvre devant laquelle avait reculé la patience allemande. Il crut qu'il pourrait s'accorder un peu de relâche après ce long effort, et il essaya de se reposer. Mais il s'aperçut aussitôt que sa peine était entière dans son cœur : les visages des deux mortes l'accompagnaient toujours. Il comprit que désormais sa tristesse ne le quitterait plus, et il accepta cette destinée. Il souffrirait, il travaillerait, et constamment il entendrait les deux voix incessantes de la vie : celle-là, plaintive et lamentable, qui prolonge les destructions ; celle-ci, glorieuse et rajeunissante, qui fait écho à toutes les créations et rassérène les cœurs brisés. Il demanda, il obtint [p. 47] la direction du laboratoire de chimie végétale fondé à Bellevue, vers 1880, par Marcellin Berthelot. Il entreprit aussitôt de le transformer d'une manière conforme à ses goûts, qui étaient ceux d'un organisateur plutôt que d'un inventeur. Il résolut d'y adjoindre un collège de hautes études scientifiques où les syndicats ouvriers, les associations productrices enverraient leurs sujets d'élite. Tillier voyait dans cette institution un moyen d'unir plus étroitement ces deux mondes du savoir et du travail où s'était concentrée toute la noblesse humaine, et de fortifier ainsi l'influence de cette haute culture qu'il aimait surtout. Il parcourut la France, visita, convainquit les principaux administrateurs socialistes, fit voter les subventions nécessaires, et, après dix-huit mois de diplomatie, il eut cette joie de recevoir un premier groupe de quinze étudiants dans l'annexe édifiée à cet effet.
 
-Le nouveau collège réussit à merveille, et prit l'activité entière de Vincent Tillier. Il travaillait énergiquement, et il exigeait de tous l'observance de ses rigoureuses méthodes. Les occupations étaient incessantes et réglées. La matinée appartenait aux cours, l'après-midi aux recherches individuelles et aux travaux pratiques ; à la fin de chaque journée, les étudiants, réunis sous la direction du chef, exposaient et discutaient quelques-uns des résultats obtenus. Les indications les plus intéressantes étaient consignées dans les Annales semestrielles du collège. Le soir était laissé aux chants, aux danses et aux jeux.
+Le nouveau collège réussit à merveille, et prit l'activité entière de Vincent Tillier. Il travaillait énergiquement, et il exigeait de tous l'observance de ses rigoureuses méthodes. Les occupations étaient incessantes et réglées. La matinée appartenait aux cours, l'après-midi aux recherches individuelles et aux travaux pratiques ; à la fin de chaque journée, les étudiants, réunis sous la direction du chef, exposaient et discutaient quelques-uns des résultats [p. 48] obtenus. Les indications les plus intéressantes étaient consignées dans les Annales semestrielles du collège. Le soir était laissé aux chants, aux danses et aux jeux.
 
 Ainsi vivaient Tillier et ses élèves, avec une régularité qui faisait passer les jours et qui donnait au travail sa fécondité et sa douceur entières. Les élèves étaient heureux. Tillier, s'il avait pu l'être, l'eût été. Mais il sentait toujours sa brisure intérieure. Les menus faits de la vie, en le touchant, rendaient un son douteux comme le marteau qui tombe sur une cloche fêlée et quand il se retrouvait chaque soir, seul à table, il s'étonnait de n'être pas découragé : ce sentiment lui était tout à fait inconnu. « C'est comme une lacune qu'il y aurait en moi, pensait-il en souriant à travers sa tristesse, — une heureuse lacune. »
 
@@ -295,7 +328,7 @@ Ainsi vivaient Tillier et ses élèves, avec une régularité qui faisait passer
 
 Le lendemain, à l'heure convenue, les jeunes gens se dirigèrent vers la maison de Tillier. Très simple, et restée telle qu'au dix-neuvième siècle Berthelot l'avait construite, elle s'élevait en haut de la colline, dominant un verger en pente qui laissait entrevoir, à travers ses verdures, l'étendue immense de Paris, hérissée de flèches et de dômes : vue de loin et de haut la vieille cité avait grand air.
 
-Tillier apparut sur le perron de la modeste entrée, et voyant les nouveaux venus, tout de suite il alla vers eux. Des yeux profonds et doux, un sourire affable humanisaient son étrange visage qu'on eût dit taillé à coups de bêche dans quelque motte de terre dure.
+[p. 49] Tillier apparut sur le perron de la modeste entrée, et voyant les nouveaux venus, tout de suite il alla vers eux. Des yeux profonds et doux, un sourire affable humanisaient son étrange visage qu'on eût dit taillé à coups de bêche dans quelque motte de terre dure.
 
 — Nous vous attendions hier soir pour dîner, leur dit-il ; mais notre capitale vous a retenus, paraît-il.
 
@@ -305,7 +338,7 @@ Tillier apparut sur le perron de la modeste entrée, et voyant les nouveaux venu
 
 On fut douze à table : Tillier avait invité, avec les six nouveaux venus, son secrétaire Raoul Herdey et quatre de ses meilleurs élèves : Anatole Bergougnan, Pierre Coudroit, Vittoria Vivanti, une italienne, et Bezoukoff, un russe. Les présentations faites, on s'assit. Les divers services avaient été disposés simultanément sur la nappe blanche et parsemée de fleurs : œufs, laitages, légumes verts, boulettes d'albumine au café, fruits et miel. Chacun se servait à sa guise, car il n'y avait aucun domestique dans l'établissement.
 
-— Ah ! mademoiselle, dit Herdey, s'adressant à Claire, vous ne trouverez ici ni le lait, ni le miel de vos montagnes. Comme il est bon, votre miel ! et votre pain d'épices ! Il faut le manger au sortir du four, tout chaud ! quel régal !
+— Ah ! mademoiselle, dit Herdey, s'adressant [p. 50] à Claire, vous ne trouverez ici ni le lait, ni le miel de vos montagnes. Comme il est bon, votre miel ! et votre pain d'épices ! Il faut le manger au sortir du four, tout chaud ! quel régal !
 
 — N'êtes-vous pas de Poligny, mademoiselle ? interrogea Vittoria Vivanti.
 
@@ -319,7 +352,7 @@ On fut douze à table : Tillier avait invité, avec les six nouveaux venus, son 
 
 Vincent Tillier écoutait en silence. Posément il arrêtait son regard sur celui qui parlait, — regard un peu tendu, et qui semblait fixé par une continuelle recherche. Il avait du plaisir à voir ces jeunes gens. Il aimait leurs voix franches, leurs teints clairs, leurs manières aisées ; il aimait à retrouver en eux ces qualités que le vingtième siècle, après le dix-neuvième, avait lentement désapprises : le goût de l'action et de la politesse, de la décence et de la gaieté, de l'énergie et de l'équilibre ; le goût, en toutes choses, d'une forte et gracieuse rectitude. Il demanda :
 
-— J'ai su qu'on avait essayé de nouvelles méthodes pédagogiques à Poligny ; pourriez-vous me les exposer, mademoiselle ?
+— J'ai su qu'on avait essayé de nouvelles [p. 51] méthodes pédagogiques à Poligny ; pourriez-vous me les exposer, mademoiselle ?
 
 La jeune fille répéta de bonne grâce les explications qu'elle avait données la veille en chemin de fer, et quand elle eut achevé :
 
@@ -331,13 +364,13 @@ Vittoria Vivanti, Bergougnan demandèrent quelques renseignements supplémentair
 
 Herdey intervint :
 
-— L'erreur, dit-il, je la comprends. C'est une sorte d'illusion optique. La situation des hommes aujourd'hui est tout à fait étrange, pitoyable. Non seulement ils sont privés d'instinct, et tous les animaux en ont ; c'est bien pis. Ils ont des instincts qui les trompent. Ils sont restés, n'est-ce pas ? identiquement tels que la nature les a façonnés en trois ou quatre cent mille années. Ils ont des instincts qui les inclinent à bien manger, à bien dormir, à préférer les choses agréables. Et ces goûts étaient sans danger pour des malheureux que la vie pressait terriblement, et qui avaient le choix entre peu de douceurs. Mais voici qu'en deux siècles à peine, nous, savants, nous avons transformé la réalité, diminué les périls, atténué les souffrances, multiplié les plaisirs. Résultat : nos instincts portent à faux, ils nous font trébucher en aveugles dans une nature pour laquelle ils n'ont pas été faits.
+— L'erreur, dit-il, je la comprends. C'est une [p. 52] sorte d'illusion optique. La situation des hommes aujourd'hui est tout à fait étrange, pitoyable. Non seulement ils sont privés d'instinct, et tous les animaux en ont ; c'est bien pis. Ils ont des instincts qui les trompent. Ils sont restés, n'est-ce pas ? identiquement tels que la nature les a façonnés en trois ou quatre cent mille années. Ils ont des instincts qui les inclinent à bien manger, à bien dormir, à préférer les choses agréables. Et ces goûts étaient sans danger pour des malheureux que la vie pressait terriblement, et qui avaient le choix entre peu de douceurs. Mais voici qu'en deux siècles à peine, nous, savants, nous avons transformé la réalité, diminué les périls, atténué les souffrances, multiplié les plaisirs. Résultat : nos instincts portent à faux, ils nous font trébucher en aveugles dans une nature pour laquelle ils n'ont pas été faits.
 
 Herdey se tut ; puis, nul ne répondant, il poursuivit :
 
 — Tenez, dit-il ; il y a un effort dont la nature nous avait donné l'habitude et presque l'instinct, c'était l'effort guerrier. Pour la guerre, l'humanité sortait de son apathie. Et depuis cent ans on ne s'est pas battu. Notre seul instinct héroïque est devenu inutile. Pour moi, je plains les hommes : ce sont de pauvres êtres désorientés dans le monde nouveau de la science.
 
-Un des nouveaux venus, qui jusqu'alors avait timidement écouté, se hasarda :
+[p. 53] Un des nouveaux venus, qui jusqu'alors avait timidement écouté, se hasarda :
 
 — Mais alors, dit-il, ils auraient donc raison, ces naturiens qui renoncent aux machines et qui labourent la terre ?
 
@@ -345,7 +378,7 @@ Un des nouveaux venus, qui jusqu'alors avait timidement écouté, se hasarda :
 
 Bergougnan leva son visage grave et carré.
 
-— Je ne crois pas au succès, dit-il.
+[p. 54] — Je ne crois pas au succès, dit-il.
 
 — Et pourquoi non ?
 
@@ -357,7 +390,7 @@ Bergougnan leva son visage grave et carré.
 
 Bezoukoff, le Slave aux traits de Kalmouk, leva un visage irrité où clignotaient deux petits yeux.
 
-— Vous ne comprenez pas, s'écria-t-il, vous ne comprendrez donc jamais ! Il y a des forces nouvelles, pour la conscience comme pour la nature. Qui connaissait, il y a cent cinquante ans, les ondes herziennes ? Elles nous donnent l'énergie, la lumière aujourd'hui. Eh bien, il y a des ondes psychiques, je vous dis... on peut les saisir dans les états profonds de l'hypnose ; moi-même, je les ai saisies ; et c'est là qu'il faut chercher. Mais vous ne voulez pas comprendre ! vous dites : c'est de l'occultisme, et vous haussez les épaules.
+[p. 55] — Vous ne comprenez pas, s'écria-t-il, vous ne comprendrez donc jamais ! Il y a des forces nouvelles, pour la conscience comme pour la nature. Qui connaissait, il y a cent cinquante ans, les ondes herziennes ? Elles nous donnent l'énergie, la lumière aujourd'hui. Eh bien, il y a des ondes psychiques, je vous dis... on peut les saisir dans les états profonds de l'hypnose ; moi-même, je les ai saisies ; et c'est là qu'il faut chercher. Mais vous ne voulez pas comprendre ! vous dites : c'est de l'occultisme, et vous haussez les épaules.
 
 — Nous croyons, expliqua doucement Tillier, que vous méprenez pour une force une combustion de réserves nerveuses ; votre méthode...
 
@@ -371,7 +404,7 @@ A cette minute, un coup de gong résonna, et, comme tous passaient dans la pièc
 
 — M. Blaise de Bruyère, de *la Dépêche du Soir,* demande à vous dire un mot.
 
-— Que veut-il ?
+[p. 56] — Que veut-il ?
 
 — Il parle d'une interview sur cette maladie...
 
@@ -387,7 +420,7 @@ M. Blaise de Bruyère fut bientôt introduit. Il entra, chapeau bas, avec des pa
 
 — Mais c'est affreux, monsieur ! Il est mort cette nuit plus de cinq cents personnes. La terreur est partout.
 
-Le malheureux semblait, effectivement, très effrayé. Il serrait un journal dans ses mains fiévreuses. Tillier le prit et l'ouvrit. C'était une sorte d'immense liasse, un imbroglio de douze pages accolées les unes aux autres. Il n'y avait pas d'article à proprement parler, mais une multitude de petites dépêches, précédées chacune d'un gros titre et d'une image qui épargnaient presque au lecteur la peine de lire. Tillier, perdu dans ce fatras, demanda :
+Le malheureux semblait, effectivement, très effrayé. Il serrait un journal dans ses mains fiévreuses. Tillier le prit et l'ouvrit. C'était une sorte d'immense liasse, un imbroglio de douze pages accolées les unes aux autres. Il n'y avait pas d'article à proprement parler, mais une multitude de petites dépêches, précédées chacune d'un gros titre et d'une [p. 57] image qui épargnaient presque au lecteur la peine de lire. Tillier, perdu dans ce fatras, demanda :
 
 — Où sont vos nouvelles ?
 
@@ -402,11 +435,11 @@ jourd'hui. —
 
 Mais n'avez-vous pas une appréciation générale ?
 
-— Je peux seulement vous indiquer ce que Vermorel n'a pas écrit, mais ce qu'il dit en conversation : il croit possible qu'une maladie inconnue apparaisse et élimine durement les affaiblis que nous traitons dans nos hôpitaux. Un tel événement, monsieur, ne serait pas tout à fait un mal. La mort est une bonne éducatrice, — plus exactement, la peur de la mort.
+[p. 58] — Je peux seulement vous indiquer ce que Vermorel n'a pas écrit, mais ce qu'il dit en conversation : il croit possible qu'une maladie inconnue apparaisse et élimine durement les affaiblis que nous traitons dans nos hôpitaux. Un tel événement, monsieur, ne serait pas tout à fait un mal. La mort est une bonne éducatrice, — plus exactement, la peur de la mort.
 
 — Vous plaisantez...
 
-— Non, monsieur, je ne plaisante pas, répondit Tillier avec une violence soudaine. Ces morts dont vous m'apportez la nouvelle, j'en parle sans ironie, mais sans pitié, je vous le déclare. Quoi, monsieur ! depuis cent années vous piétinez, vous et les vôtres, et vous vous enlizez dans le monde admirable que nous savants, nous seuls, avions inventé ; vous vous perdez avec vos folies et vous perdez en même temps ce que nous avions créé ; et quand vous êtes châtiés, il faudrait que nous eussions pitié ? C'est impossible. Vous avez choisi l'ivresse, l'extatisme : subissez les conséquences. Tenez : je me souviens d'une forte idée qu'exprimait à la fin du dix-neuvième siècle l'Allemand Nietzsche. En certains cas, disait-il, une philosophie nihiliste peut être utile, comme un marteau puissant, pour briser les races mourantes, les rejeter hors du chemin et ouvrir les voies à un nouvel ordre de vie en satisfaisant les dégénérés dans leur désir de mort. Cette idée, je vous la livre, monsieur, et vous l'applique. Répétez-la donc à vos lecteurs. Ils ont méprisé nos conseils, répudié notre discipline. L'épidémie qui s'annonce pourra satisfaire leur désir de mort.
+— Non, monsieur, je ne plaisante pas, répondit Tillier avec une violence soudaine. Ces morts dont vous m'apportez la nouvelle, j'en parle sans ironie, mais sans pitié, je vous le déclare. Quoi, monsieur ! depuis cent années vous piétinez, vous et les vôtres, et vous vous enlizez dans le monde admirable que nous savants, nous seuls, avions inventé ; vous vous perdez avec vos folies et vous perdez en même temps ce que nous avions créé ; et quand vous êtes châtiés, il faudrait que nous eussions pitié ? C'est impossible. Vous avez choisi l'ivresse, l'extatisme : subissez les conséquences. Tenez : je me souviens d'une forte idée qu'exprimait à la fin du dix-neuvième siècle l'Allemand Nietzsche. En certains cas, disait-il, une philosophie nihiliste peut être utile, comme un marteau puissant, pour briser les races mourantes, les rejeter hors du chemin et ouvrir les voies à un nouvel ordre de vie en satisfaisant les [p. 59] dégénérés dans leur désir de mort. Cette idée, je vous la livre, monsieur, et vous l'applique. Répétez-la donc à vos lecteurs. Ils ont méprisé nos conseils, répudié notre discipline. L'épidémie qui s'annonce pourra satisfaire leur désir de mort.
 
 — Votre commission sera faite, monsieur, n'en doutez pas, dit le journaliste tout blême.
 
@@ -420,7 +453,7 @@ Et un autre, qui était assis auprès de Jean Schrader, lui dit en manière d'ex
 
 En effet : après le grand effort d'émancipation qu'elle avait fourni au début du vingtième siècle, la Russie occidentale, écrasée sous un flot de milices barbares, kurdes, circassiennes, afghanes et mongoles, s'était abandonnée. Le mysticisme avait consolé les révolutionnaires vaincus, et une multitude de sectes, silencieusement répandues, s'étaient taillé chacune leur domaine dans la prison orientale irrémédiablement close.
 
-Raoul Herdey confirma la parole qui venait d'être dite :
+[p. 60] Raoul Herdey confirma la parole qui venait d'être dite :
 
 — Bezoukoff est un extatique, un fanatique. Vous êtes trop bon de l'inviter ici, monsieur Tillier. Il vous déteste, — et avec vous nous tous, d'ailleurs.
 
@@ -430,15 +463,15 @@ Puis, s'adressant à Claire :
 
 — Mademoiselle, lui dit-il, voudriez-vous passer un instant dans mon bureau ? Il faut que nous causions travail. Messieurs, je vous verrai ensuite.
 
-## DEUXIÈME PARTIE
+## [p. 61] DEUXIÈME PARTIE
 
 > τάξις ἀταξίαν διώκει.
 >
 > L’ordre poursuit le désordre.
 
-Les journaux du soir publièrent d’effrayantes dépêches. Expédiées de tous les coins de France et d’Europe, elles disaient toutes : le mal est apparu ; tant d’atteints, autant de morts. Presque toujours l’épidémie avait éclaté dans les asiles de fous et d’épuisés. En plus d’un cas elle y avait exercé de foudroyants ravages : à Nuremberg, Harlem, Innspruck, Côme, Reggio, Senlis, au Mans, la quasi unanimité des hospitalisés avait été frappée en quelques heures d’une décomposition immonde.
+[p. 63] Les journaux du soir publièrent d’effrayantes dépêches. Expédiées de tous les coins de France et d’Europe, elles disaient toutes : le mal est apparu ; tant d’atteints, autant de morts. Presque toujours l’épidémie avait éclaté dans les asiles de fous et d’épuisés. En plus d’un cas elle y avait exercé de foudroyants ravages : à Nuremberg, Harlem, Innspruck, Côme, Reggio, Senlis, au Mans, la quasi unanimité des hospitalisés avait été frappée en quelques heures d’une décomposition immonde.
 
-Les gens achetaient les journaux avec fièvre et s’attroupaient dans la rue pour les lire. Les questions, les réponses, s’entre-croisaient, mais brèves et comme retenues par la peur. L’explosion simultanée du fléau terrifiait. Sans doute le mal avait longtemps couvé avant d’avoir acquis la force et l’essor. Les dépêches parcourues, on lisait l’interview de Tillier : « Répétez-le donc à vos lecteurs : ils ont dédaigné nos conseils, répudié notre discipline ; l’épidémie qui s’annonce pourra satisfaire leur désir de mort… » Alors s’élevaient des rumeurs :
+Les gens achetaient les journaux avec fièvre et s’attroupaient dans la rue pour les lire. Les questions, les réponses, s’entre-croisaient, mais brèves et comme retenues par la peur. L’explosion simultanée du fléau terrifiait. Sans doute le mal avait longtemps couvé avant d’avoir acquis la force et l’essor. Les dépêches parcourues, on lisait l’interview de Tillier : « Répétez-le donc à vos lecteurs : ils ont dédaigné nos conseils, répudié notre [p. 64] discipline ; l’épidémie qui s’annonce pourra satisfaire leur désir de mort… » Alors s’élevaient des rumeurs :
 
 — Ils n’acceptent pas leur défaite d’hier, les sectaires ! — Ils sont haineux, ils nous tueraient ! — Nous, les inadaptés, comme ils prononcent !
 
@@ -448,7 +481,7 @@ Et si quelque modéré protestait, les voix, jusqu’alors isolées, se pressaie
 
 Ces formules de colère, à peine trouvées, se propageaient de groupe en groupe. Elles entraient vite dans ces cerveaux, énervés par les excès et par la peur. Elles les fanatisaient. Une invincible association d’idées unit la défaite électorale des positivistes et l’explosion de l’épidémie : celle-ci était une vengeance, et le commencement du grand attentat de la caste orgueilleuse contre la multitude des hommes.
 
-Des bandes se formèrent, grondant des menaces rythmées. Dans les cirques bondés le public était inattentif. Il écoutait les rumeurs de l’émeute et regardait à peine les spectacles qui lui étaient offerts. Deux lutteurs moururent au Palais de la Mort. A peine si les vainqueurs furent applaudis. A la Maison du Rêve, où quinze cents individus pressés recevaient, les yeux fixes et la mine extatique, les effluves magnétiques jetés vers eux par de puissants radiateurs, une femme s’écria tout à coup :
+Des bandes se formèrent, grondant des menaces [p. 65] rythmées. Dans les cirques bondés le public était inattentif. Il écoutait les rumeurs de l’émeute et regardait à peine les spectacles qui lui étaient offerts. Deux lutteurs moururent au Palais de la Mort. A peine si les vainqueurs furent applaudis. A la Maison du Rêve, où quinze cents individus pressés recevaient, les yeux fixes et la mine extatique, les effluves magnétiques jetés vers eux par de puissants radiateurs, une femme s’écria tout à coup :
 
 — Je suis prise… je suis morte ! Elle tremblait de tous ses membres. Une rumeur effroyable s’éleva dans la salle.
 
@@ -466,7 +499,7 @@ Mais ceux mêmes qui l’accompagnaient s’écartèrent d’elle. Les spectateu
 
 * * *
 
-Tillier était assis avec quelques amis sur la terrasse de Meudon. Tous savaient les nouvelles récentes, et considéraient avec un sentiment d’angoisse la ville immense étendue à leurs pieds. Un casque de brume souillée, planant au-dessus d’elle, cachait les étoiles au bas de l’horizon, et traçait une barre sombre entre la ville et le ciel pur.
+Tillier était assis avec quelques amis sur la terrasse de Meudon. Tous savaient les nouvelles [p. 66] récentes, et considéraient avec un sentiment d’angoisse la ville immense étendue à leurs pieds. Un casque de brume souillée, planant au-dessus d’elle, cachait les étoiles au bas de l’horizon, et traçait une barre sombre entre la ville et le ciel pur.
 
 — Terrible chose ! dit le docteur Vermorel, mais ces conditions morbides ne pouvaient durer longtemps… nous étions sur la limite d’une catastrophe ; elle est venue, que sera-t-elle ?
 
@@ -480,7 +513,7 @@ On entendit un bruit de pas qui approchaient.
 
 — C’est affreux, dit Jean avec animation, on vous insulte.
 
-— Je sais, je sais, répondit-il, et il ouvrit *la Dépêche du Soir*, que lui tendait Claude Touron. Voici l’article : « Au moment où une catastrophe inouïe, où un fléau d’un autre âge plane sur les cœurs et les étreint, on appréciera le message de M. Tillier. On n’oubliera pas la façon cavalière dont il envoie ses semblables à la mort. On prendra note. On tirera des conséquences. Où sont-ils donc, les temps où les savants voulaient être les serviteurs de l’humanité, où ils étaient Français ? » et caetera… et caetera… cela continue… Je comprends leur révolte. Les paroles de Nietzsche étaient dures, elles avaient un accent brutal. Mais avec toute la douceur et toute la bonté du monde, qu’y pouvons-nous ? Nous sommes à une heure de destruction.
+— Je sais, je sais, répondit-il, et il ouvrit *la Dépêche du Soir*, que lui tendait Claude Touron. Voici l’article : « Au moment où une catastrophe inouïe, où un fléau d’un autre âge plane sur les cœurs et les étreint, on appréciera le message de M. Tillier. On n’oubliera pas la façon cavalière [p. 67] dont il envoie ses semblables à la mort. On prendra note. On tirera des conséquences. Où sont-ils donc, les temps où les savants voulaient être les serviteurs de l’humanité, où ils étaient Français ? » et caetera… et caetera… cela continue… Je comprends leur révolte. Les paroles de Nietzsche étaient dures, elles avaient un accent brutal. Mais avec toute la douceur et toute la bonté du monde, qu’y pouvons-nous ? Nous sommes à une heure de destruction.
 
 — N’entendez-vous rien ? fit quelqu’un.
 
@@ -500,7 +533,7 @@ Ces hommes étaient debout, appuyés contre les rudes arêtes du vieux parapet ;
 
 — Nos silhouettes se détachent sur le ciel clair.
 
-— Retirons-nous.
+[p. 68] — Retirons-nous.
 
 Comme ils remontaient à pas lents vers le jardin, une clameur triomphante salua leur retraite, que suivit une nouvelle et drue volée de projectiles.
 
@@ -514,7 +547,7 @@ Comme ils remontaient à pas lents vers le jardin, une clameur triomphante salua
 
 — Mais je suis venu avec des amis, monsieur Tillier ; savez-vous que ces fanatisés parlent d’envahir votre établissement et de tout casser dans vos laboratoires ? Ils disent que la maladie est dans vos cornues. Mais ne craignez rien. Il y a cinquante militants là-haut, qui font bonne garde.
 
-— Quoi, fit Tillier en pressant le pas, les choses en sont là ? Merci beaucoup, à vous et à vos amis… d’autant qu’hier nous étions en querelle, vous libertaires et moi positiviste…
+— Quoi, fit Tillier en pressant le pas, les choses [p. 69] en sont là ? Merci beaucoup, à vous et à vos amis… d’autant qu’hier nous étions en querelle, vous libertaires et moi positiviste…
 
 — Oui ! répondit Jouandanne, des querelles, nous en avons eu, nous en aurons encore. Mais, voyez-vous, contre les inconscients, nous serons toujours d’accord.
 
@@ -526,7 +559,7 @@ Ils étaient arrivés en haut du parc, près de la maison et des laboratoires ; 
 
 — Laissez donc, répondit le médecin. Je sais m’y prendre avec les fous depuis trente ans que je les soigne.
 
-Il tourna du côté des bois, se dirigeant vers son asile de Velizy. Et Jouandanne et les cinquante militants descendirent à gauche, vers Meudon. Au-dessus de l’ombre où ils disparurent, le ciel, éclairé par le reflet des splendeurs parisiennes, était livide et sans étoiles, pareil à une chair malsaine.
+Il tourna du côté des bois, se dirigeant vers son [p. 70] asile de Velizy. Et Jouandanne et les cinquante militants descendirent à gauche, vers Meudon. Au-dessus de l’ombre où ils disparurent, le ciel, éclairé par le reflet des splendeurs parisiennes, était livide et sans étoiles, pareil à une chair malsaine.
 
 * * *
 
@@ -540,7 +573,7 @@ Les foules en appelaient aux gouvernants. Que pouvaient-ils ? En France, les min
 
 « Nous avons le droit et, vis-à-vis de l’humanité, nous avons le devoir de gouverner la consommation des richesses que nous avons créées.
 
-« Ceux-là se trompent gravement, et s’en repentiront un jour, qui s’imaginent pouvoir bénéficier de nos découvertes et répudier notre discipline. »
+« Ceux-là se trompent gravement, et s’en [p. 71] repentiront un jour, qui s’imaginent pouvoir bénéficier de nos découvertes et répudier notre discipline. »
 
 « Ces paroles étaient prophétiques. Elles ne furent pas écoutées. Les pouvoirs publics, les individus ont persisté dans les errements par nous signalés. Contre la dissolution libérale et démocratique rien n’a été fait.
 
@@ -554,19 +587,19 @@ Les foules en appelaient aux gouvernants. Que pouvaient-ils ? En France, les min
 
 « Ou bien vous nous consulteriez sur les règles de l’hygiène sociale, et nous aurions des avis nombreux et précis à donner. Mais vous les connaissez sans doute, car nous les avons maintes fois répétés, à vos prédécesseurs et à vous-même.
 
-« Monsieur le Ministre, nous sommes prêts à assumer toutes les responsabilités et toutes les charges du pouvoir ; mais nous en réclamons d’abord toutes les prérogatives. »
+[p. 72] « Monsieur le Ministre, nous sommes prêts à assumer toutes les responsabilités et toutes les charges du pouvoir ; mais nous en réclamons d’abord toutes les prérogatives. »
 
 Donc, ils refusaient leur aide, ces bienfaiteurs de l’humanité ; satisfaits, ils constataient la catastrophe : elle est *enfin* survenue, disaient-ils. Les feuilles populistes détachèrent ce maladroit *enfin*, l’imprimèrent en lettres énormes. Elles demandèrent des lois contre les positivistes, un régime de terreur. Ne fallait-il pas les traiter en chiens, puisqu’ils traitaient en chiens le commun des hommes ? C’était un long cri de haine et de folie par où s’exprimait l’horrible peur de tous : mort aux savants !
 
 Voyez où leur progrès nous mène ! clamaient les démagogues. Et ils opposaient la vie des vieux âges, qui était douce, en somme, puisqu’on l’acceptait, à la vie insupportable de leur siècle, l’âge d’or de l’ancien régime à l’enfer du monde scientifique. La foule écoutait, et, de toute la force de sa lourde pensée, elle approuvait.
 
-Il apparut bientôt que les positivistes, les tempérants, étaient à peine touchés par le fléau : ce fait étrange envenima l’irritation publique. Des malheureux crurent avec une foi brutale que les savants voulaient et combinaient leur perte. En plus de trente villes, médecins, pharmaciens furent massacrés, et, dans les hôpitaux, des malades en délire trouvèrent assez de force pour se lever, frapper et mordre avec leurs dents empestées.
+Il apparut bientôt que les positivistes, les tempérants, étaient à peine touchés par le fléau : ce fait étrange envenima l’irritation publique. Des malheureux crurent avec une foi brutale que les savants [p. 73] voulaient et combinaient leur perte. En plus de trente villes, médecins, pharmaciens furent massacrés, et, dans les hôpitaux, des malades en délire trouvèrent assez de force pour se lever, frapper et mordre avec leurs dents empestées.
 
 Ce fut une rage : elle passa. L’épidémie n’avait point de relâche et les foules se découragèrent d’écouter les démagogues, qui eux-mêmes se lassèrent de crier.
 
 Le mois d’août fut très chaud. Les symptômes de la maladie devinrent plus atroces. La mortalité de la région parisienne, que six millions d’habitants encombraient, dépassa le chiffre de trente-cinq mille par semaine. Les services publics étant désorganisés et débordés, des volontaires, presque tous socialistes et tempérants, firent le travail de l’administration. Ils allèrent de maison en maison enlever les cadavres dont la puanteur décelait la présence.
 
-L’épidémie avait d’abord déterminé un brusque mouvement vers la tempérance. La consommation de la morphine et de l’éther avait baissé. Mais, soit que la privation fût trop dure, soit que le bénéfice n’en eût pas assez vite paru, les chiffres de la consommation se relevèrent avec rapidité, et bientôt égalèrent les maxima antérieurs. Les pratiques euthanasiques devinrent ordinaires. Chaque semaine, à Paris seulement, cinq ou six cents personnes se donnèrent une mort choisie.
+L’épidémie avait d’abord déterminé un brusque mouvement vers la tempérance. La consommation de la morphine et de l’éther avait baissé. Mais, soit que la privation fût trop dure, soit que le bénéfice n’en eût pas assez vite paru, les chiffres de la consommation se relevèrent avec rapidité, et bientôt égalèrent les maxima antérieurs. Les pratiques euthanasiques devinrent ordinaires. Chaque [p. 74] semaine, à Paris seulement, cinq ou six cents personnes se donnèrent une mort choisie.
 
 Pourtant quelques-uns cherchaient à se ressaisir, à rompre leurs habitudes de narcotiques et de paresse. Ceux-là s’étaient éloignés des grandes villes. Profitant de la saison chaude, ils avaient installé de vastes campements aux abords des forêts dont les senteurs, croyait-on, prévenaient la maladie. De telles agglomérations s’étaient formées dans les régions boisées qui s’étendent autour de Paris, et vers Nevers, et dans les Landes et les Ardennes.
 
@@ -574,11 +607,11 @@ Ces fugitifs rêvaient d’imiter les tempérants dont l’immunité relative in
 
 Les visiteurs furent émerveillés de ce qu’ils avaient vu. Ils voulurent s’imposer des tâches, des disciplines. Mais le fléau continua de trancher parmi eux, et lorsque survint l’ennui des premières fraîcheurs, la plupart s’en retournèrent vers les villes, mourir, puisqu’il fallait mourir, avec des amis et des habitudes.
 
-D’autres s’obstinèrent. La peur, peut-être un sentiment plus noble, l’horreur de la déchéance, les avait rendus persistants. Ils avaient bravement pratiqué la vie rustique et ne voulaient pas laisser perdre l’énergie qu’ils avaient reconquise. Parmi eux il y avait beaucoup de mères, de femmes enceintes, qui, même abandonnées des hommes, restaient là maintenues par la volonté de sauver leurs enfants, par un instinct de maternité que la civilisation n’avait pu abolir. Mais à l’entrée de la saison mauvaise, le découragement les gagna, et brusquement, leur espoir se tourna vers les colonies libertaires. Là ne trouveraient-ils pas un asile, une direction ? Ils supplièrent qu’on les admît, qu’on les recueillît tout au moins.
+D’autres s’obstinèrent. La peur, peut-être un [p. 75] sentiment plus noble, l’horreur de la déchéance, les avait rendus persistants. Ils avaient bravement pratiqué la vie rustique et ne voulaient pas laisser perdre l’énergie qu’ils avaient reconquise. Parmi eux il y avait beaucoup de mères, de femmes enceintes, qui, même abandonnées des hommes, restaient là maintenues par la volonté de sauver leurs enfants, par un instinct de maternité que la civilisation n’avait pu abolir. Mais à l’entrée de la saison mauvaise, le découragement les gagna, et brusquement, leur espoir se tourna vers les colonies libertaires. Là ne trouveraient-ils pas un asile, une direction ? Ils supplièrent qu’on les admît, qu’on les recueillît tout au moins.
 
 Libertaires et tempérants hésitaient à répondre. Vermorel et Tillier proposèrent une solution qui prévalut. Certes, dirent-ils, nous ne devons pas compromettre nos seuls points de résistance contre une épidémie exterminatrice. Mais pourquoi ne créerions-nous pas, en dehors de nos colonies, des résidences, des stations hygiéniques, où nous recevrions comme stagiaires ceux que nous ne pouvons admettre d’emblée ? Nous pourrions les éprouver, et concilier ainsi la prudence et l’humanité.
 
-Une colonie auvergnate, située à Vic-sur-Cère, aussitôt tenta l’essai. A peine eut-elle annoncé l’ouverture d’une station hygiénique, vingt mille suppliques lui furent adressées. Parmi cette multitude apeurée il fallut choisir les deux cents meilleurs. Ils furent prévenus qu’ils allaient endurer les disciplines régénératrices les plus dures. Ils promirent obéissance, et dès lors furent soumis à l’autorité absolue d’un médecin assisté par cinq aides.
+Une colonie auvergnate, située à Vic-sur-Cère, aussitôt tenta l’essai. A peine eut-elle annoncé l’ouverture d’une station hygiénique, vingt mille [p. 76] suppliques lui furent adressées. Parmi cette multitude apeurée il fallut choisir les deux cents meilleurs. Ils furent prévenus qu’ils allaient endurer les disciplines régénératrices les plus dures. Ils promirent obéissance, et dès lors furent soumis à l’autorité absolue d’un médecin assisté par cinq aides.
 
 Les autres colonies suivirent l’exemple donné par Vic-sur-Cère, et des milliers de stagiaires furent bientôt recueillis dans des locaux vacants ou des villages abandonnés.
 
@@ -586,11 +619,11 @@ Les autres colonies suivirent l’exemple donné par Vic-sur-Cère, et des milli
 
 Bientôt Tillier se trouva presque seul à Bellevue. La plupart des élèves avaient rejoint leurs colonies. Bezoukoff était mystérieusement parti, laissant à deviner qu’il avait découvert dans les forces occultes un remède au fléau. Herdey organisait une station hygiénique dans la vallée de Port-Royal. Vittoria Vivanti, Jean Schrader et Claire Vuillemot, qui seuls étaient demeurés, vivaient étroitement unis, comme serrés les uns contre les autres par l’horreur qui les entourait.
 
-Depuis le départ de Herdey, Vittoria travaillait constamment avec Tillier, et celui-ci, qui d’abord avait redouté cette rupture d’habitudes, s’aperçut bientôt qu’il gagnait au change. Il fut charmé par la finesse toute féminine que la jeune fille mettait au service d’un savoir déjà vaste, et peut-être fut-il inconsciemment séduit par la promptitude toute féminine aussi de son attention et de son obéissance.
+Depuis le départ de Herdey, Vittoria travaillait constamment avec Tillier, et celui-ci, qui d’abord avait redouté cette rupture d’habitudes, s’aperçut bientôt qu’il gagnait au change. Il fut charmé par [p. 77] la finesse toute féminine que la jeune fille mettait au service d’un savoir déjà vaste, et peut-être fut-il inconsciemment séduit par la promptitude toute féminine aussi de son attention et de son obéissance.
 
 Ils étudiaient la maladie. Chaque soir, le docteur Vermorel venait de son hospice de Velizy, apportant des substances à analyser, excréments ou débris de membres gangrenés. On lui rendait compte des recherches du jour, on préparait celles du lendemain. Les difficultés étaient extrêmes. Les affinités d’un grand nombre de bactéries avaient changé. Ces petits êtres subissaient capricieusement l’action des matières colorantes qui autrefois les décelaient à coup sûr. Certains dépérissaient dans les plus énergiques bouillons de culture. Le monde des micro-organismes semblait bouleversé comme celui des hommes. Le moindre examen exigeait cent précautions minutieuses qui ne prévenaient pas les déceptions les plus imprévues et parfois les plus ridicules. Tillier, Vittoria, Claire et Jean travaillaient avec une ardeur à laquelle ces deux derniers mêlaient les rires exubérants de leurs dix-huit ans. Ces manipulations de laboratoire avaient leur agrément et leur gaieté.
 
-Les sujets d’entretien étaient peu variés. Ils étaient imposés par la nature, constamment répétés et pareils à eux-mêmes. L’extermination des foules continuait. En trois mois quatre cent mille Parisiens eurent péri, et dans les colonies même, le nombre des atteints croissait un peu.
+Les sujets d’entretien étaient peu variés. Ils étaient imposés par la nature, constamment répétés et pareils à eux-mêmes. L’extermination des foules [p. 78] continuait. En trois mois quatre cent mille Parisiens eurent péri, et dans les colonies même, le nombre des atteints croissait un peu.
 
 — Mes dernières recherches, dit Vermorel, ont confirmé notre mémoire du mois dernier. La maladie respecte ceux qui ont dans leur sang l’acquit de deux générations saines, parents et grands-parents ; plus ou moins rudement, elle frappe tous les autres.
 
@@ -602,7 +635,7 @@ Les sujets d’entretien étaient peu variés. Ils étaient imposés par la natu
 
 — C’est exact, dit la jeune fille.
 
-— Il y avait aussi un Schrader, ajouta Jean. Et nous sommes cousins depuis lors.
+[p. 79] — Il y avait aussi un Schrader, ajouta Jean. Et nous sommes cousins depuis lors.
 
 Un soir Vermorel arriva, fort animé par les nouvelles du jour.
 
@@ -612,7 +645,7 @@ C’était la plus récente folie. Venue de Russie, elle avait gagné de proche 
 
 Bientôt la multitude s’était tournée vers eux. Ils demandaient si peu, ils promettaient tant, et flattaient si bien les instincts mystiques que développait l’angoisse ! Il y eut partout des cercles de thérapeutes psychiques. Quelques soi-disant « moines », sortis on ne sait d’où, eurent l’idée géniale d’en organiser dans les églises même, et elles s’étaient soudain remplies. Le vieux culte, réduit pour s’adapter aux besoins du temps à quelques parades de sorcellerie, sembla rénové. Les paroisses furent de nouveau ouvertes, les offices fréquentés.
 
-A Notre-Dame même, quelques milliers de spirites avaient tenu une séance de méditation, et c’était cela qui avait si fort affecté Vermorel. La messe, donnée avec cette grandiose mise en scène dont l’habitude était perdue depuis un demi-siècle, avait impressionné profondément. Pendant le silence de la communion eucharistique, des femmes s’étaient évanouies, des hommes avaient crié. Une ardeur atavique avait entraîné ces malheureux, et, à genoux, le front contre les dalles, ils avaient appelé la santé.
+A Notre-Dame même, quelques milliers de spirites avaient tenu une séance de méditation, et c’était cela qui avait si fort affecté Vermorel. La messe, donnée avec cette grandiose mise en scène [p. 80] dont l’habitude était perdue depuis un demi-siècle, avait impressionné profondément. Pendant le silence de la communion eucharistique, des femmes s’étaient évanouies, des hommes avaient crié. Une ardeur atavique avait entraîné ces malheureux, et, à genoux, le front contre les dalles, ils avaient appelé la santé.
 
 — A Notre-Dame, répétait Vermorel, dix mille fous ! Cette église catholique ! On la croit toujours parvenue à la dernière déchéance, et elle réussit à déchoir encore.
 
@@ -620,7 +653,7 @@ A Notre-Dame même, quelques milliers de spirites avaient tenu une séance de m�
 
 Il avait parlé avec découragement et la sonorité de sa voix l’impressionna. Il devenait triste ; il avait perdu son plus intime ami, puis son beau-frère, tous deux si vite enlevés qu’il n’avait pu les revoir. Il était d’ailleurs incommodé par des malaises physiques très singuliers, et qu’il ne pouvait expliquer que par une influence légère du mal régnant. Il sentait son activité diminuée par cette démoralisation qui est le pire des épidémies. Il n’en témoignait rien et jouait son rôle de maître, mais c’était un véritable rôle, parfois un peu lourd à porter.
 
-Lorsque le temps était propice, la petite société de Bellevue reconduisait Vermorel, au soir tombant, vers Velizy. Le plus souvent, on traversait la plaine de Villebon et on s’arrêtait à mi-route, dans la forêt.
+Lorsque le temps était propice, la petite société de Bellevue reconduisait Vermorel, au soir tombant, vers Velizy. Le plus souvent, on traversait la [p. 81] plaine de Villebon et on s’arrêtait à mi-route, dans la forêt.
 
 On revenait alors ; Claire et Jean allaient en avant. Vincent Tillier et Vittoria, d’un pas moins vif, les suivaient.
 
@@ -636,7 +669,7 @@ Vittoria le reprit avec vivacité.
 
 — Désespérer ? un gros mot. Mais j’espère peu.
 
-— Pourquoi, pourquoi ? Tenez, je voudrais que vous connaissiez la Bible. Moi qui suis un peu protestante par ma mère, je l’ai lue enfant, et je ne l’ai pas oublié. Il y a dans la Bible plusieurs histoires qui ressemblent à celle d’aujourd’hui : le Déluge, Babel, Gomorrhe ; souvenez-vous ! Les gens meurent par milliers et puis il y a un juste, qui sauve tout. Eh bien, il y a des justes aujourd’hui : ils survivront.
+— Pourquoi, pourquoi ? Tenez, je voudrais que vous connaissiez la Bible. Moi qui suis un peu [p. 82] protestante par ma mère, je l’ai lue enfant, et je ne l’ai pas oublié. Il y a dans la Bible plusieurs histoires qui ressemblent à celle d’aujourd’hui : le Déluge, Babel, Gomorrhe ; souvenez-vous ! Les gens meurent par milliers et puis il y a un juste, qui sauve tout. Eh bien, il y a des justes aujourd’hui : ils survivront.
 
 — C’est une assurance bien mystique.
 
@@ -646,7 +679,7 @@ Vittoria le reprit avec vivacité.
 
 — Vous voyez bien, s’écria triomphalement la jeune fille, qu’il ne faut pas désespérer. Puisque tout repose sur nous, nous devons tout soutenir. Et pourquoi nous attrister ? Nous restons sains, robustes… Cher maître, j’ai honte de vous dire ces choses, à vous si brave ; mais enfin, le bonheur, n’est-ce pas une affaire de bravoure ?
 
-Tillier, qui avait soigneusement écouté, retint ces dernières paroles : bonheur, bravoure ; il se souvint avoir compris de telles pensées, et il tâcha de les ressaisir, de les réintégrer en lui. Mais vainement : les sonorités fugitives des deux mots s’évanouirent, et Tillier détourna les yeux. Vittoria, qui attendait une réponse, demeura tout interdite, et, sa jeune sérénité n’osant pas affronter la tristesse d’un homme d’âge, elle se tut.
+Tillier, qui avait soigneusement écouté, retint ces dernières paroles : bonheur, bravoure ; il se souvint avoir compris de telles pensées, et il tâcha de les ressaisir, de les réintégrer en lui. Mais [p. 83] vainement : les sonorités fugitives des deux mots s’évanouirent, et Tillier détourna les yeux. Vittoria, qui attendait une réponse, demeura tout interdite, et, sa jeune sérénité n’osant pas affronter la tristesse d’un homme d’âge, elle se tut.
 
 Ils rentrèrent. Un courrier volumineux les attendait. De toutes parts on écrivait à Tillier pour lui donner et lui demander des renseignements sur l’organisation des stations hygiéniques. La soirée fut occupée par un travail de classement.
 
@@ -654,7 +687,7 @@ Avant de s’endormir, Tillier examina certaines émotions de sa vie intime. Il 
 
 * * *
 
-Les froids survinrent en décembre très vifs, et la santé publique s’améliora. A la fin de janvier, le nombre des décès était tombé de quarante mille à six mille par semaine.
+Les froids survinrent en décembre très vifs, et la santé publique s’améliora. A la fin de janvier, le [p. 84] nombre des décès était tombé de quarante mille à six mille par semaine.
 
 Ce fut, par comparaison, un répit. Enfin, on put respirer dans ces colonies libertaires et tempérantes, qui dirigeaient depuis cinq mois la lutte contre le mal. Les sociétaires surmenés avaient besoin de repos. Depuis la fin de novembre, plusieurs d’entre eux avaient été atteints de fièvre et de langueur, de phénomènes morbides à forme lente et déprimante.
 
@@ -670,24 +703,24 @@ Un matin, à la toute fin de mars, Élisa Kohnson vint frapper à la porte de Ma
 
 — Les enfants meurent…
 
-Trois étaient morts, cinq se mouraient.
+[p. 85] Trois étaient morts, cinq se mouraient.
 
 Soudain comme une bourrasque, le fléau s’abattit dans sa force. Les cas lents, dont quelques-uns avaient été observés l’autre année, se répétèrent, et l’épidémie, en cette forme insidieuse, atteignit les tempérants même. Le mal commençait doucement ; il fatiguait sans épuiser, et suscitait des symptômes atténués comme les échos d’un cataclysme lointain : c’étaient des sensations de chaleur, à la longue intolérables ; des soifs légères, mais inapaisables. Le mal errait à travers les organes, cherchant aux profondeurs du corps quelque tare, quelque hérédité secrète aux dépens de laquelle il pourrait se nourrir. Il se fixait enfin. Alors se produisait un curieux phénomène, la reviviscence des maladies anciennes : vieilles d’un siècle, de deux siècles peut-être, elles sortaient d’un sommeil qui semblait définitif ; tuberculeuses, syphilitiques, cancéreuses, généralement bénignes, mais presque toujours longues et déprimantes, elles ressaisissaient leur homme.
 
 Ainsi le fléau enveloppa toute l’humanité. Les trains ne circulèrent plus qu’à très longs intervalles. Les correspondances ne furent plus distribuées. Plus que les bras peut-être, l’énergie fit défaut.
 
-Les tempérants valides travaillèrent pour sauver de la faim leurs camarades et les masses. Ils ne réussirent pas à prévenir les famines.
+Les tempérants valides travaillèrent pour sauver [p. 86] de la faim leurs camarades et les masses. Ils ne réussirent pas à prévenir les famines.
 
 Les habitants de Bellevue s’étaient dispersés ; Claire et Jean avaient été rejoindre Herdey à la cité hygiénique de Port-Royal. Vittoria était partie pour l’Auvergne, où elle était tombée malade. Peut-être elle était morte : Tillier, Marie ne savaient pas.
 vaient pas.
 
-Tillier ressentit les malaises qu’il avait éprouvés l’autre année, et reconnut les premiers symptômes du mal. Il voulut s’arracher à cette torpeur où il fonçait. Il essaya d’aider dans leur travail les quelques militants dont l’énergie et la santé faisaient vivre les habitants de Meudon. En peu de jours, il s’épuisa et dut se renfermer chez lui. Alors il tenta de fixer sa pensée sur les fins générales qu’il se souvenait avoir tant aimées : la culture de l’esprit et du caractère, honneur de la pauvre race des hommes. Il s’imposa de relire quotidiennement cinq pages de Marc Aurèle. La voix du grand empereur le toucha d’abord, puis cessa de le persuader. En vain il relisait : « Regarde au dedans de toi ; c’est au dedans de toi qu’est la source du bien, une source intarissable, pourvu que tu fouilles toujours. » Au dedans de lui-même il ne découvrait que le frémissement de ses hérédités malsaines, sa tête encombrée, ses fonctions difficiles, son haleine fétide. Tillier, renonçant à toute résistance, se laissa prendre par le mal. Pendant quelques semaines, sa sœur Marie le soigna. Puis elle fut elle-même atteinte.
+Tillier ressentit les malaises qu’il avait éprouvés l’autre année, et reconnut les premiers symptômes du mal. Il voulut s’arracher à cette torpeur où il fonçait. Il essaya d’aider dans leur travail les quelques militants dont l’énergie et la santé faisaient vivre les habitants de Meudon. En peu de jours, il s’épuisa et dut se renfermer chez lui. Alors il tenta de fixer sa pensée sur les fins générales qu’il se souvenait avoir tant aimées : la culture de l’esprit et du caractère, honneur de la pauvre race des hommes. Il s’imposa de relire quotidiennement cinq pages de Marc Aurèle. La voix du grand empereur le toucha d’abord, puis cessa de le persuader. En vain il relisait : « Regarde au dedans de toi ; c’est au dedans de toi qu’est la source du bien, une source intarissable, pourvu que tu fouilles toujours. » Au dedans de lui-même il ne découvrait que le frémissement de ses hérédités malsaines, sa tête encombrée, ses fonctions difficiles, son haleine [p. 87] fétide. Tillier, renonçant à toute résistance, se laissa prendre par le mal. Pendant quelques semaines, sa sœur Marie le soigna. Puis elle fut elle-même atteinte.
 
 * * *
 
 Alors le plus inattendu des événements survint. Les centres de l’énergie aryenne étant frappés, les races vaincues réapparurent. De Shangaï à Tanger les musulmans, protégés par leur loi contre les ivresses d’Europe, dirigèrent l’attaque, simultanée sur cette ligne immense. Abaissés au seizième siècle par le progrès scientifique de l’Occident, ils avaient, depuis, silencieusement attendu, réservant leurs forces intactes, et leurs dominateurs se furent à peine affaissés qu’ils reprirent l’offensive. Le signal fut donné par les Indes. L’insurrection propagée à travers l’Asie souleva jusqu’au Maroc. A l’intérieur de la Russie une révolution de même ordre s’effectuait : les aristocraties musulmanes, kurdes, persanes et mongoles, acquirent l’hégémonie sur cet immense Empire décidément gagné à l’Asie.
 
-Les rares journaux publièrent ces nouvelles et l’Europe exténuée parut se ranimer pour souffrir dans son plus vieil instinct, — l’honneur militaire. Des malades s’intéressèrent à la poignée d’hommes qui tenaient dans Bizerte : Bizerte tomba, et les pirates arabes descendirent aux côtes de Sicile.
+Les rares journaux publièrent ces nouvelles et l’Europe exténuée parut se ranimer pour souffrir dans son plus vieil instinct, — l’honneur militaire. Des malades s’intéressèrent à la poignée d’hommes [p. 88] qui tenaient dans Bizerte : Bizerte tomba, et les pirates arabes descendirent aux côtes de Sicile.
 
 Hélas, ils n’étaient plus, les Doriens de Timoléon, les légionnaires de Scipion, les Gaulois de César, les Francs de Théodose, les Côtes-de-Fer de Cromwell, les Suédois de Gustave-Adolphe, les grognards de Napoléon : l’Occident avait perdu ses hommes.
 
@@ -703,7 +736,7 @@ Vers la mi-octobre quelqu’un sonna à la porte du Collège de Bellevue. Vincen
 
 Marie, toute somnolente, ouvrit les yeux.
 
-— Qu’est-ce ?
+[p. 89] — Qu’est-ce ?
 
 — On a sonné… regarde par la fenêtre.
 
@@ -721,7 +754,7 @@ Elle se portait bien, et la fraîcheur de son teint fut une joie pour les malade
 
 — Rien, hors de notre cercle. On y vit affaissé, comme vous dites, on y vit enfermé. L’empoisonnement nous mine ; et dans la basse ville on meurt de faim, de gangrène, on se tue… D’ici nous entendons crier les fous. Il y a beaucoup de fous à Vic-sur-Cère ?
 
-— Oui, c’est le pire. L’autre mois, nous avons dû en fusiller une centaine. Nous n’étions pas assez nombreux pour les surveiller et ils entravaient le travail. Ça été affreux. J’entends leurs clameurs.
+— Oui, c’est le pire. L’autre mois, nous avons dû en fusiller une centaine. Nous n’étions pas [p. 90] assez nombreux pour les surveiller et ils entravaient le travail. Ça été affreux. J’entends leurs clameurs.
 
 — Horrible chose ! Combien êtes-vous là-bas ? vous rendez-vous compte du nombre des morts, des vivants ?
 
@@ -737,7 +770,7 @@ Elle se portait bien, et la fraîcheur de son teint fut une joie pour les malade
 
 — Enfin, murmura Tillier avec une voix anxieuse, que dit-on ? Que dites-vous ? Tout est perdu, n’est-ce pas ?
 
-— Non ! Moi, j’espère… ce mal de langueur qui nous abat est guérissable : j’ai été malade comme vous l’êtes, je suis guérie. Je vous assure, je vais bien.
+— Non ! Moi, j’espère… ce mal de langueur qui nous abat est guérissable : j’ai été malade comme [p. 91] vous l’êtes, je suis guérie. Je vous assure, je vais bien.
 
 — Ah ! firent ironiquement Vincent et Marie.
 
@@ -755,13 +788,13 @@ Tillier répondit :
 
 Ils passèrent la soirée ensemble. Tillier, ressuscité pour la visiteuse, causa, refusant toujours d’espérer.
 
-— Non, disait-il, c’est la fin… Vous souvenez-vous du travail de Defnet sur l’*Extinction des espèces ?* Defnet montre parfaitement que les plus grands serpents, les plus grands fauves, disparaissent au moment où ils ont éliminé tous leurs ennemis, en pleine victoire. Pourquoi ? Defnet croit le problème insoluble. Mais je me demande si la nature n’est pas en train de le résoudre devant nous. Les espèces disparaissent quand elles ont vaincu tous leurs ennemis, quand elles ont supprimé les dangers qui les tenaient en haleine… Et voilà pourquoi les Européens meurent, en plein triomphe : ils n’ont plus rien à combattre, et ils tombent… La force, la perfection pratiquées pour elles-mêmes, quelques-uns en étaient capables, mais quelques-uns seulement : c’était un rêve héroïque, et l’héroïsme…
+— Non, disait-il, c’est la fin… Vous souvenez-vous du travail de Defnet sur l’*Extinction des espèces ?* Defnet montre parfaitement que les plus [p. 92] grands serpents, les plus grands fauves, disparaissent au moment où ils ont éliminé tous leurs ennemis, en pleine victoire. Pourquoi ? Defnet croit le problème insoluble. Mais je me demande si la nature n’est pas en train de le résoudre devant nous. Les espèces disparaissent quand elles ont vaincu tous leurs ennemis, quand elles ont supprimé les dangers qui les tenaient en haleine… Et voilà pourquoi les Européens meurent, en plein triomphe : ils n’ont plus rien à combattre, et ils tombent… La force, la perfection pratiquées pour elles-mêmes, quelques-uns en étaient capables, mais quelques-uns seulement : c’était un rêve héroïque, et l’héroïsme…
 
 Sa voix, qui s’était ranimée, s’éteignit.
 
 — Non, fit doucement Vittoria, non, cher maître, ce n’est pas l’extinction, c’est l’épreuve et la purification. Puisque votre imagination divague, je laisserai divaguer la mienne. Ce que je vois répété devant nous, c’est la vieille histoire de la catastrophe glaciaire. Vous savez : les glaciers qui sont redescendus dans nos pays, il y a deux cent mille ans ; le climat impitoyable qui a tué tous les faibles et qui a formé, dans le froid, notre race, les Hellènes, les Germains, les Gaulois. Oui, c’est cela que je vois répété : les faibles avaient pullulé, le froid passe, et demain…
 
-— Demain ! interrompit Tillier avec une amertume obstinée. Ce sera la fin du monde, car, on peut le dire, n’est-ce pas ? ce ne sera plus notre monde, un globe habité par des chinois et des nègres…
+[p. 93] — Demain ! interrompit Tillier avec une amertume obstinée. Ce sera la fin du monde, car, on peut le dire, n’est-ce pas ? ce ne sera plus notre monde, un globe habité par des chinois et des nègres…
 
 — Et des juifs.
 
@@ -779,7 +812,7 @@ Trois jours après, elle dut partir. Tillier lui dit qu’il n’oublierait pas 
 
 — Où irez-vous d’abord ?
 
-— A Messine. Depuis neuf mois j’ignore tout des miens.
+[p. 94] — A Messine. Depuis neuf mois j’ignore tout des miens.
 
 — C’est vrai, vous êtes sicilienne ! J’ai visité votre île quand j’avais vingt-cinq ans.
 
@@ -791,7 +824,7 @@ Ils parlèrent de Syracuse, de la plaine blanchie par les pierres, du théâtre 
 
 Sa tête s’était inclinée tandis qu’il murmurait ainsi. Quand il la releva, il y avait des larmes dans ses yeux, et quelques-unes roulaient sur ses joues.
 
-Vittoria s’en aperçut : elle resta silencieuse, remuée dans son cœur de femme par cette vue d’un homme en pleurs.
+[p. 95] Vittoria s’en aperçut : elle resta silencieuse, remuée dans son cœur de femme par cette vue d’un homme en pleurs.
 
 * * *
 
@@ -809,7 +842,7 @@ Jean Schrader parut, tenant à la main les provisions hebdomadaires. Claire le s
 
 — Nous avons demandé à faire la tournée aujourd’hui, parce que nous avions une nouvelle à vous dire.
 
-Il prit la main de sa compagne, qui se tenait un peu en arrière, et ajouta :
+[p. 96] Il prit la main de sa compagne, qui se tenait un peu en arrière, et ajouta :
 
 — Claire et moi, nous sommes unis.
 
@@ -827,7 +860,7 @@ Il donna l’accolade à Jean, puis à Claire, que Marie embrassa, naïvement he
 
 — Au revoir, ajouta gracieusement Marie, revenez.
 
-Ils partirent. Le frère et la sœur rentrèrent au logis, silencieux tous deux. *Pour nous sauver,* avait dit Vincent Tillier. Depuis longtemps, l’idée ne lui était venue qu’il restait une possibilité de salut.
+Ils partirent. Le frère et la sœur rentrèrent au logis, silencieux tous deux. *Pour nous sauver,* avait dit Vincent Tillier. Depuis longtemps, l’idée [p. 97] ne lui était venue qu’il restait une possibilité de salut.
 
 Après dîner, la soirée étant douce, il eut la tentation de faire quelques pas, et sortit. La vue était immense et sombre ; depuis deux ans les lumières de Paris ne brillaient plus.
 
@@ -835,13 +868,13 @@ Tillier fut attiré par le bâtiment du laboratoire. Avec peine il manœuvra la 
 
 Adossé au chambranle, il regarda. Puis, à pas lents et retenus comme s’il eût violé une tombe, il avança ; il s’assit à sa table de travail et se cacha la tête dans les mains.
 
-Il lui vint des souvenirs innombrables, précis et minutieux parfois jusqu’au ridicule. Tel jour il avait ouvert tel livre pour trouver tel renseignement, et avait cherché en vain, — et tels autres jours, tels autres petits faits. C’était comme un flot qui venait du plus loin de sa vie laborieuse, un flot bienfaisant et fort qui montait, et qui l’enveloppait, et qui le soulevait. Il dégagea son front, rouvrit les yeux : « J’aimerais lire », songea-t-il, et il considéra la bibliothèque tournante où reposaient, dans la poussière, ses meilleurs livres. Il aperçut d’abord son dernier ami, Marc Aurèle ; puis Montaigne, Darwin, Stendhal, Goethe, Sophocle, une Bible. Hésitant, il poussa du pied le petit meuble pour examiner d’autres casiers. Et comme il hésitait toujours, et comme se défilé de titres l’amusait, derechef il poussa, cette fois avec une vivacité qui lui brouilla la vue. Mais cinq lettres épaisses, gravées en rouge sur un dos noir, restaient lisibles et fixaient le regard : BIBLE. Il accepta l’oracle et prit le lourd volume.
+Il lui vint des souvenirs innombrables, précis et minutieux parfois jusqu’au ridicule. Tel jour il avait ouvert tel livre pour trouver tel renseignement, et avait cherché en vain, — et tels autres jours, tels autres petits faits. C’était comme un flot qui venait du plus loin de sa vie laborieuse, un [p. 98] flot bienfaisant et fort qui montait, et qui l’enveloppait, et qui le soulevait. Il dégagea son front, rouvrit les yeux : « J’aimerais lire », songea-t-il, et il considéra la bibliothèque tournante où reposaient, dans la poussière, ses meilleurs livres. Il aperçut d’abord son dernier ami, Marc Aurèle ; puis Montaigne, Darwin, Stendhal, Goethe, Sophocle, une Bible. Hésitant, il poussa du pied le petit meuble pour examiner d’autres casiers. Et comme il hésitait toujours, et comme se défilé de titres l’amusait, derechef il poussa, cette fois avec une vivacité qui lui brouilla la vue. Mais cinq lettres épaisses, gravées en rouge sur un dos noir, restaient lisibles et fixaient le regard : BIBLE. Il accepta l’oracle et prit le lourd volume.
 
 Il ouvrit aux premières pages, à la Genèse, et tout de suite fut saisi par ce grandiose récit de crimes, de destructions et de vie obstinée. Il suivit avec un frémissement les péripéties du Déluge :
 
-« Et l’Éternel vit que la malice de l’homme était grande sur la Terre et que toute l’imagination des pensées de son cœur n’était que mauvaise en tous temps. Et l’Éternel se repentit d’avoir fait l’homme sur la Terre, et il en fut affligé dans son cœur. Et l’Éternel dit : « J’exterminerai de dessus la Terre l’homme que j’ai créé ; depuis l’homme jusqu’au bétail, jusqu’au reptile, et jusqu’à l’oiseau des cieux, car je me repens de les avoir faits. » Pourtant toute la vie ne disparaîtra pas, car « Noé trouva grâce aux yeux de l’Éternel ». « Et les eaux crûrent, et les eaux grossirent prodigieusement sur la terre ; et toutes les hautes montagnes qui sont sous les cieux furent couvertes. Et toute chair, qui se mouvait sur la terre, expira… Il ne resta que Noé et ce qui était avec lui dans l’arche… Et les eaux furent grosses sur la terre pendant cent cinquante jours… Et Dieu fit passer un vent sur la terre, et les eaux s’arrêtèrent, et les eaux allèrent en diminuant… Au dixième mois, au premier jour du mois, apparurent les sommets des montagnes. »
+« Et l’Éternel vit que la malice de l’homme était grande sur la Terre et que toute l’imagination des pensées de son cœur n’était que mauvaise en tous temps. Et l’Éternel se repentit d’avoir fait l’homme sur la Terre, et il en fut affligé dans son cœur. Et l’Éternel dit : « J’exterminerai de dessus la Terre l’homme que j’ai créé ; depuis l’homme jusqu’au bétail, jusqu’au reptile, et jusqu’à l’oiseau des [p. 99] cieux, car je me repens de les avoir faits. » Pourtant toute la vie ne disparaîtra pas, car « Noé trouva grâce aux yeux de l’Éternel ». « Et les eaux crûrent, et les eaux grossirent prodigieusement sur la terre ; et toutes les hautes montagnes qui sont sous les cieux furent couvertes. Et toute chair, qui se mouvait sur la terre, expira… Il ne resta que Noé et ce qui était avec lui dans l’arche… Et les eaux furent grosses sur la terre pendant cent cinquante jours… Et Dieu fit passer un vent sur la terre, et les eaux s’arrêtèrent, et les eaux allèrent en diminuant… Au dixième mois, au premier jour du mois, apparurent les sommets des montagnes. »
 
-Vincent Tillier lut alors, et relut par deux fois l’admirable passage qui fit monter des larmes dans ses yeux : « Et il arriva qu’au bout de quarante jours Noé ouvrit la fenêtre qu’il avait faite à l’arche. Et il lâcha la colombe d’avec lui, pour voir si les eaux avaient fort diminué à la surface de la terre. Mais la colombe ne trouva pas où poser la plante de son pied, et elle retourna vers lui dans l’arche ; car il y avait de l’eau à la surface de toute la terre. Et Noé avança sa main, la prit et la ramena vers lui dans l’arche. Et il attendit encore sept autres jours, puis il lâcha de nouveau la colombe hors de l’arche. Et la colombe revint à lui vers le soir, et voici, une feuille d’olivier fraîche était à son bec ; et Noé comprit que les eaux avaient fort diminué sur la terre. Et il attendit encore sept autres jours, puis il lâcha la colombe, mais elle ne revint plus à lui. »
+Vincent Tillier lut alors, et relut par deux fois l’admirable passage qui fit monter des larmes dans ses yeux : « Et il arriva qu’au bout de quarante jours Noé ouvrit la fenêtre qu’il avait faite à l’arche. Et il lâcha la colombe d’avec lui, pour voir si les eaux avaient fort diminué à la surface de la terre. Mais la colombe ne trouva pas où poser la plante de son pied, et elle retourna vers lui dans l’arche ; car il y avait de l’eau à la surface de toute la terre. Et Noé avança sa main, la prit et la ramena vers lui dans l’arche. Et il attendit encore sept autres jours, puis il lâcha de nouveau la colombe hors de l’arche. Et la colombe revint à lui vers le soir, et voici, une feuille d’olivier fraîche était à son bec ; et Noé [p. 100] comprit que les eaux avaient fort diminué sur la terre. Et il attendit encore sept autres jours, puis il lâcha la colombe, mais elle ne revint plus à lui. »
 
 Vers onze heures, Tillier, ressentant un peu de fatigue, ferma le livre et rentra chez lui. Comme il traversait la terrasse, il pensait à l’avenir. Il s’interrogeait : Que pourrait-on faire ?
 
@@ -863,7 +896,7 @@ Le lendemain, le surlendemain, il continua d’aller mieux. La santé agissait e
 
 — Je l’observe partout, répondait Tillier.
 
-Il donnait aux uns des nouvelles des autres, et on l’écoutait avec avidité.
+[p. 101] Il donnait aux uns des nouvelles des autres, et on l’écoutait avec avidité.
 
 Mais plus Tillier savait et voyait, plus il voulait savoir et voir. Qu’advenait-il en Bourgogne, au Jura ? il lui sembla qu’il ne pouvait plus utilement servir qu’en rétablissant des liens dans cette humanité rompue. Il communiqua son projet à sa sœur et lui dit qu’il voulait partir, malgré sa fatigue persistante.
 
@@ -877,7 +910,7 @@ A travers les rues de la petite ville, demeurée gracieuse malgré l’air d’a
 
 — Vincent Tillier.
 
-— Tillier, le savant ! s’exclamèrent les hommes ; et on fit descendre le frère et la sœur, et ce furent des récits, des interrogations infinies. Les militants racontèrent les péripéties de leurs luttes contre la contagion, la famine, les fous.
+— Tillier, le savant ! s’exclamèrent les hommes ; et on fit descendre le frère et la sœur, et ce furent des récits, des interrogations infinies. Les militants [p. 102] racontèrent les péripéties de leurs luttes contre la contagion, la famine, les fous.
 
 — Partout ce fut ainsi, disait Tillier. Mais partout aussi, depuis dix jours, j’ai remarqué un mieux léger. Et parmi vous ?
 
@@ -889,13 +922,13 @@ Le lendemain il les quitta, non sans leur faire promettre, et promettre lui-mêm
 
 Trois jours après, à bout de forces, il s’échouait à Poligny, où, comme dans tout le Jura, ses amis étaient nombreux.
 
-Le frère et la sœur furent joyeusement reçus par des hommes qui décidément commençaient à revivre. On les fit reposer, étendus dans le vent frais de la montagne, parmi les lilas, les cytises en fleurs, et ils eurent pour se nourrir les meilleurs laitages de France. On approuva l’idée de Tillier. On décida qu’il fallait briser l’isolement sauvage où végétaient les hommes, et un délégué, chargé de lettres, reprit le chemin de Paris.
+Le frère et la sœur furent joyeusement reçus par des hommes qui décidément commençaient à revivre. On les fit reposer, étendus dans le vent frais de la montagne, parmi les lilas, les cytises en fleurs, et ils eurent pour se nourrir les meilleurs laitages de France. On approuva l’idée de Tillier. On décida qu’il fallait briser l’isolement sauvage où [p. 103] végétaient les hommes, et un délégué, chargé de lettres, reprit le chemin de Paris.
 
 Marie alla jusqu’à Genève, où elle rencontra un Italien, qui lui donna l’adresse de Vittoria Vivanti et le moyen de communiquer avec elle. Tillier écrivit aussitôt : Vittoria répondit une lettre tendre et toute d’espoir.
 
 Le frère et la sœur visitèrent Saint-Claude, Bellegarde, observant à loisir. Partout, les militants étaient initiateurs. Ils trouvaient de bons aides parmi les résidents des cités hygiéniques, qu’on appelait plus commodément les *stagiaires.* La masse, diminuée des deux tiers, brisée par une longue terreur, toujours talonnée par la mort et minée par ses incurables vices, était inerte. Elle fournissait quelques ouvriers pour la main-d’œuvre : on appelait ceux-là les *astreints,* parce qu’ils étaient tenus d’exécuter les ordres qui leur étaient donnés.
 
-Tillier observait curieusement ces mœurs nouvelles, si jeunes et si vigoureuses. Comparable à tels cyclones volcaniques, qui liquéfient en peu d’instants, et façonnent à nouveau les métaux les plus durs, l’épidémie avait modifié les habitudes sociales les plus enracinées. Elle avait créé des instincts. Par exemple, il n’arrivait pas, et les militants eussent réprouvé, qu’un des leurs épousât quelqu’un des stagiaires. Ceux-ci, retenus par un même sentiment de supériorité, ne frayaient pas avec la masse.
+Tillier observait curieusement ces mœurs nouvelles, si jeunes et si vigoureuses. Comparable à tels cyclones volcaniques, qui liquéfient en peu d’instants, et façonnent à nouveau les métaux les plus durs, l’épidémie avait modifié les habitudes sociales les plus enracinées. Elle avait créé des instincts. Par exemple, il n’arrivait pas, et les militants eussent réprouvé, qu’un des leurs épousât [p. 104] quelqu’un des stagiaires. Ceux-ci, retenus par un même sentiment de supériorité, ne frayaient pas avec la masse.
 
 Nul n’avait encore su reconnaître, dans ces phénomènes inconscients, ce qu’y discernait Tillier, avec une surprise et un plaisir d’observation extrêmes : le principe d’une réorganisation positive et durement aristocratique.
 
@@ -905,11 +938,11 @@ Tillier fit imprimer cette lettre avec un certain nombre de notes qu’il avait 
 
 Depuis longtemps aucune brochure n’avait été publiée ; et l’apparition de celle-ci fut accueillie par un mouvement joyeux dans ces colonies que la convalescence avait gagnées, et rapprochait chaque jour.
 
-On demanda des exemplaires nouveaux ; on demanda l’auteur lui-même, Tillier. Dix régions l’appelèrent, et malgré la fatigue et les reproches de sa sœur, séduit par la magie d’un tel réveil, il partit.
+[p. 105] On demanda des exemplaires nouveaux ; on demanda l’auteur lui-même, Tillier. Dix régions l’appelèrent, et malgré la fatigue et les reproches de sa sœur, séduit par la magie d’un tel réveil, il partit.
 
 Tillier ressentit cette joie de l’homme d’action dont l’initiative détermine les élans. Dans ses pérégrinations incessantes, il prenait garde à communiquer toujours avec ses amis qui maintenant lui écrivaient, de tous pays : Van Busch, de Hollande ; Edmundo Kunz, d’Allemagne ; William Bruce, d’Angleterre ; Vittoria, d’Italie. Il apparaissait ainsi comme l’ambassadeur d’une renaissance européenne. Il parcourait une région où dix groupes s’ignoraient et s’aigrissaient dans la solitude. Il faisait dix visites, parlait une heure, et quittait cette même région, où dix groupes unis travaillaient avec une force infiniment accrue. Il semblait investi d’un pouvoir divin. Et c’est vraiment une manière de Dieu, l’homme qui sait distinguer l’instant et inventer la formule. Il ne commande pas, il suffit qu’il indique. Il est dispensé d’effort et n’a presque pas la peine de convaincre. Tous reconnaissent leur voix en la sienne. Ils écoutent, et ils vont de l’avant plutôt qu’ils ne suivent.
 
-Tillier lança de Toulouse une deuxième brochure, puis il remonta vers le nord. Dans la vieille Auvergne, dorée par les genêts, bourdonnante d’abeilles et ruisselante d’eaux, il trouva debout une jeunesse ardente. Il se reposa quelques jours avec les vachers sur la montagne, et continua sa route.
+Tillier lança de Toulouse une deuxième brochure, puis il remonta vers le nord. Dans la vieille [p. 106] Auvergne, dorée par les genêts, bourdonnante d’abeilles et ruisselante d’eaux, il trouva debout une jeunesse ardente. Il se reposa quelques jours avec les vachers sur la montagne, et continua sa route.
 
 Un soir, dépouillant son courrier dans la salle commune d’une auberge berrichonne, il poussa une exclamation légère qui étonna Marie.
 
@@ -927,7 +960,7 @@ Quelqu’un entra soudain : c’était le gérant de la coopérative locale. Til
 
 — Quoi de nouveau ? interrogea-t-il. Une difficulté ?
 
-L’homme parla. Ses phrases étaient gauches, et Tillier dut s’appliquer pour les bien saisir. Volontiers, d’ailleurs, il se laissa reprendre par ce mouvement des choses, grossier sans doute, mais entraînant.
+L’homme parla. Ses phrases étaient gauches, et [p. 107] Tillier dut s’appliquer pour les bien saisir. Volontiers, d’ailleurs, il se laissa reprendre par ce mouvement des choses, grossier sans doute, mais entraînant.
 
 Tillier revint à Bellevue. Les documents lui arrivaient de toutes parts, si nombreux, que, seul, il n’aurait pu les mettre en œuvre. Herdey, Claire et Jean, revenus auprès de lui, l’aidèrent à publier chaque semaine une série de *Documents pour l’action.*
 
@@ -937,13 +970,13 @@ La mortalité décroissait toujours, et les divers phénomènes pathologiques s�
 
 Les Fédérations régionales, légalisant ce qui depuis deux ans existait en fait, déclarèrent services publics la production et la distribution des richesses. Les louches intermédiaires, pour qui la vente de l’albumine était un prétexte à vendre la morphine, furent poursuivis.
 
-L’ancienne Confédération socialiste-libertaire, autrefois bureau modeste, fut reconstituée, et, d’accord avec la Fédération des Sociétés Savantes, prit la direction du pays. Elle brisa les résistances que certains spéculateurs s’efforçaient de susciter. Une législation sévère prévint les désordres de la presse. Les Églises spirites, les chambres de magie et de sorcellerie, les cercles de fumeurs d’opium, que l’on commençait à rouvrir, furent clos.
+[p. 108] L’ancienne Confédération socialiste-libertaire, autrefois bureau modeste, fut reconstituée, et, d’accord avec la Fédération des Sociétés Savantes, prit la direction du pays. Elle brisa les résistances que certains spéculateurs s’efforçaient de susciter. Une législation sévère prévint les désordres de la presse. Les Églises spirites, les chambres de magie et de sorcellerie, les cercles de fumeurs d’opium, que l’on commençait à rouvrir, furent clos.
 
 Dès lors, le nouveau pouvoir, libre de soucis, s’efforça de régulariser le travail qui s’opérait, spontanément et un peu au hasard, sur tous les points du territoire. Une existence légale fut donnée aux trois castes des sociétaires, des stagiaires et des astreints. Ces derniers furent soumis à la plus dure discipline. Ceux d’entre eux dont on désespérait furent internés dans les casernes vides, et les hommes séparés des femmes, pour arrêter la propagation d’un sang vicié. D’ailleurs, on les traitait doucement, comme des condamnés à mort. On leur donnait libéralement de l’alcool et de la morphine. Ils mouraient satisfaits et vite.
 
 Ces lois sévères étaient acceptées. Du haut en bas de la hiérarchie, nul ne discutait les ordres donnés parce que réellement ils correspondaient à l’ordre des êtres et des choses.
 
-Au plaisir profond que faisait à Tillier cette résurrection, des inquiétudes se mêlèrent parfois. Un jour qu’il dictait à Claire une curieuse monographie, il s’arrêta soudain, et dit :
+Au plaisir profond que faisait à Tillier cette [p. 109] résurrection, des inquiétudes se mêlèrent parfois. Un jour qu’il dictait à Claire une curieuse monographie, il s’arrêta soudain, et dit :
 
 — Que notre œuvre est étrange ! N’en êtes-vous pas choquée par instant ? C’est la nécessité qui nous presse, — ce n’est pas nous, c’est la nature qui travaille : et l’œuvre n’est pas humaine, elle est dure.
 
@@ -957,17 +990,17 @@ Il continua la dictée interrompue :
 
 La rapide guérison obligeait à l’action rapide. De même qu’ils avaient été menés de l’organisation régionale à la nationale, les chefs de la France et de l’Europe furent bientôt menés aux problèmes de l’organisation internationale. La reprise des transports, des postes nécessita des conciliabules fréquents : Bâle fut choisie comme ville de rencontre.
 
-Pendant les mois d’août et de septembre, deux cents délégués anglais, italiens, allemands, scandinaves, latins, collaborèrent dans une vieille demeure de la haute ville. Deux tendances furent immédiatement marquées. Comme au vingtième siècle, les associations savantes, centralisatrices et autoritaires, s’opposèrent aux associations ouvrières, fédéralistes et libertaires. Mais de part et d’autre on voulait l’entente, et des résolutions provisoires furent aisément prises.
+Pendant les mois d’août et de septembre, deux cents délégués anglais, italiens, allemands, scandinaves, latins, collaborèrent dans une vieille demeure de la haute ville. Deux tendances furent [p. 110] immédiatement marquées. Comme au vingtième siècle, les associations savantes, centralisatrices et autoritaires, s’opposèrent aux associations ouvrières, fédéralistes et libertaires. Mais de part et d’autre on voulait l’entente, et des résolutions provisoires furent aisément prises.
 
 Restait à fonder l’avenir : à perfectionner le droit international, à garantir la paix, peut-être à promouvoir les États-Unis d’Europe. On décida de laisser à un congrès spécial, qui se réunirait à Paris en février 2001, la tâche d’achever cette œuvre grandiose.
 
 Avant les séances et après les repas, on se retrouvait, pour causer, sous les galeries enchevêtrées du cloître dont les arcades dominent le passage du Rhin. Que de questions furent là discutées ! L’espoir était rapide alors ; la convalescence enivrait. Les voix se répondaient d’un bout à l’autre de l’Europe. Délesté du poids mort de cent cinquante millions d’hommes, l’esprit occidental jaillissait.
 
-On avait oublié les horreurs de la crise, on en parlait avec une sorte de légèreté. On disait : « Il s’est fait une sélection », et c’était assez d’un mot, semblait-il, pour que tout fût légitime. Darwin, moins insensible, ému par sa propre découverte, avait cherché des motifs de consolation : « Dans le monde animal », avait-il écrit, « la lutte n’est pas constante, la crainte est ignorée, la mort est généralement prompte… » Mais depuis trois années, parmi les hommes, la lutte et la crainte avaient été constantes, et la mort lente. N’importe : on était heureux. On avait eu toutes les inquiétudes, et, maintenant qu’on était sauvé, on s’accordait toutes les joies.
+On avait oublié les horreurs de la crise, on en parlait avec une sorte de légèreté. On disait : « Il s’est fait une sélection », et c’était assez d’un mot, semblait-il, pour que tout fût légitime. Darwin, moins insensible, ému par sa propre découverte, avait cherché des motifs de consolation : « Dans le monde animal », avait-il écrit, « la lutte n’est [p. 111] pas constante, la crainte est ignorée, la mort est généralement prompte… » Mais depuis trois années, parmi les hommes, la lutte et la crainte avaient été constantes, et la mort lente. N’importe : on était heureux. On avait eu toutes les inquiétudes, et, maintenant qu’on était sauvé, on s’accordait toutes les joies.
 
 Une tristesse, une seule, vint traverser les semaines de Bâle. Un jour, on apprit que les Fédérations socialistes et tempérantes de Varsovie, enhardies par les succès de leurs sœurs occidentales, avaient demandé une entrevue au prince Kouropatkine, gouverneur de Pologne, pour présenter certaines revendications. Le prince Kouropatkine avait accepté l’entrevue : la nouvelle était bonne ; on se réjouit. Quarante-huit heures après, on apprit que les délégués, à peine entrés au palais du prince, avaient été saisis, pendus, et que dix mille cavaliers kurdes, nuitamment introduits, terrorisaient la classe ouvrière. Ce fut un bruit, ni confirmé, ni infirmé. Les dépêches, les lettres même furent interceptées. Aucune indiscrétion ne troubla ce redoutable silence qui succède aux cruautés russes.
 
-Quand Tillier revint à Bellevue avec Marie, après avoir parcouru la France et séjourné huit jours à Bâle, l’automne avait rougi les bois. Tous deux s’assirent sur un banc, près du perron, et regardèrent longtemps la vue.
+Quand Tillier revint à Bellevue avec Marie, après avoir parcouru la France et séjourné huit jours [p. 112] à Bâle, l’automne avait rougi les bois. Tous deux s’assirent sur un banc, près du perron, et regardèrent longtemps la vue.
 
 Un clairon sonna tout à coup, et ce tintamarre militaire offusqua la sereine journée. Marie interrogea :
 
@@ -985,7 +1018,7 @@ Ils se levèrent ensemble, et, appuyés au bras l’un de l’autre, passèrent 
 
 ## TROISIÈME PARTIE
 
-> — Qui est celui qui vient d’Edom, ayant les vêtements teints en rouge ; cet homme magnifiquement vêtu, et qui marche avec tant de force ?
+> [p. 113] — Qui est celui qui vient d’Edom, ayant les vêtements teints en rouge ; cet homme magnifiquement vêtu, et qui marche avec tant de force ?
 >
 > — C’est moi qui parle avec justice, et qui ai tout pouvoir de sauver.
 >
@@ -995,7 +1028,7 @@ Ils se levèrent ensemble, et, appuyés au bras l’un de l’autre, passèrent 
 >
 > Isaïe, LXIII, versets 1, 2, 3.
 
-Claire et Jean demandèrent un congé à Tillier.
+[p. 115] Claire et Jean demandèrent un congé à Tillier.
 
 — Revenez dans huit jours, leur dit-il. Nous aurons beaucoup de travail pour préparer le congrès de février.
 
@@ -1003,7 +1036,7 @@ Les jeunes gens allèrent au Jura. Ils voyagèrent en motocycle, traversant un g
 
 Jean avait hâte de revoir sa colonie natale. Il la trouva florissante. A l’extrémité du domaine, au point exact où, quatre années auparavant, il avait pris le tramway pour Besançon, une cité hygiénique, forte de huit cents habitants, s’était groupée. Pour devenir membres actifs de la colonie, les résidents de cette cité devaient présenter un certificat médical d’intégrité physiologique, et obtenir au scrutin des sociétaires une majorité des deux tiers.
 
-Jean subissait la séduction de ce monde nouveau. Il ne se lassait pas de se promener, seul ou avec sa compagne, sur les flancs de ces collines où il avait joué enfant, et tel était le contraste entre les temps dont il se souvenait et ceux où il se retrouvait, que la surprise demeurait toute vive.
+[p. 116] Jean subissait la séduction de ce monde nouveau. Il ne se lassait pas de se promener, seul ou avec sa compagne, sur les flancs de ces collines où il avait joué enfant, et tel était le contraste entre les temps dont il se souvenait et ceux où il se retrouvait, que la surprise demeurait toute vive.
 
 — Il me semble, disait-il à Claire, que j’ai voyagé dans une barque à travers une bourrasque, et qu’une grosse vague vient de me rejeter ici, tout contre toi… C’est ahurissant, mais agréable, comme une douche.
 
@@ -1015,11 +1048,11 @@ Il la prit en ses bras et elle offrit ses lèvres avec un sourire. Pour la premi
 
 Et ils échangèrent un long regard confiant. Puis Jean se détourna pour suivre une pensée. Un éclair d’imagination lui représenta la société nouvelle, disciplinée en bas, en haut libertaire, semblable à un grand arbre dont les racines plongent au sol qui les fixe, tandis que les hautes branches, souples et vierges de souillures, oscillent dans l’azur et vers le soleil.
 
-— Qu’elle est belle, dit-il, notre société ! Je la vois toute en hauteur, toute en activité. L’ancienne nivelait : et c’était sa justice. La nôtre connaît les inégalités vraies : c’est sa justice, à elle, et c’est la véritable. Et pourquoi donc l’égalité ? Claire, conçois-tu un niveau où tu veuilles fixer l’humanité ? Es-tu jamais plus heureuse que lorsque tu travailles avec un bon chef, lorsque tu lui obéis ? Pour moi, l’idéal, ce n’est pas l’égalité ; c’est la supériorité : des supérieurs qui m’ordonnent, et des inférieurs que j’ordonne. Et la liberté, Claire, pourquoi la liberté ? Qu’est-ce donc, ce grand mot ? La liberté d’un sot produit des sottises, celle d’un fort produit de la force ; et l’idéal, c’est cela : plus de force et de conscience.
+— Qu’elle est belle, dit-il, notre société ! Je la [p. 117] vois toute en hauteur, toute en activité. L’ancienne nivelait : et c’était sa justice. La nôtre connaît les inégalités vraies : c’est sa justice, à elle, et c’est la véritable. Et pourquoi donc l’égalité ? Claire, conçois-tu un niveau où tu veuilles fixer l’humanité ? Es-tu jamais plus heureuse que lorsque tu travailles avec un bon chef, lorsque tu lui obéis ? Pour moi, l’idéal, ce n’est pas l’égalité ; c’est la supériorité : des supérieurs qui m’ordonnent, et des inférieurs que j’ordonne. Et la liberté, Claire, pourquoi la liberté ? Qu’est-ce donc, ce grand mot ? La liberté d’un sot produit des sottises, celle d’un fort produit de la force ; et l’idéal, c’est cela : plus de force et de conscience.
 
 L’heure avançait : ils se levèrent pour s’en retourner à la colonie. Claire se taisait, retenue par cette docilité instinctive qu’inspire souvent aux femmes la réflexion d’un homme. Elle était heureuse, parce qu’elle sentait Jean heureux et actif près d’elle, mais aussi un peu troublée, parce qu’elle n’aimait pas tout ce qu’il avait dit. Elle acceptait, et sans réserve aucune, les règles sociales que les circonstances rendaient indispensables ; mais, fille de libertaires, elle gardait un préjugé contre les disciplines imposées et n’avait pas d’enthousiasme pour les idées hiérarchiques. Elle se taisait pourtant, car elle craignait d’avoir tort.
 
-Claire et Jean furent arrêtés au croisement d’un chemin par une bande de terrassiers *astreints*. Les malheureux allaient au pas, leurs outils sur l’épaule, vêtus de bourgerons et de pantalons bis, semblables à ceux que portaient au dix-neuvième siècle les soldats en corvée. Quelques-uns, fort peu, regardèrent Claire et Jean. Ceux-là même avaient des yeux voilés, des physionomies éteintes. Tous disparurent au détour d’un talus et on continua d’entendre leur marche lourdement rythmée.
+[p. 118] Claire et Jean furent arrêtés au croisement d’un chemin par une bande de terrassiers *astreints*. Les malheureux allaient au pas, leurs outils sur l’épaule, vêtus de bourgerons et de pantalons bis, semblables à ceux que portaient au dix-neuvième siècle les soldats en corvée. Quelques-uns, fort peu, regardèrent Claire et Jean. Ceux-là même avaient des yeux voilés, des physionomies éteintes. Tous disparurent au détour d’un talus et on continua d’entendre leur marche lourdement rythmée.
 
 — Jean, fit Claire, ne voulions-nous pas autre chose ?
 
@@ -1031,7 +1064,7 @@ Elle se tut, et Jean, silencieux parce qu’il la sentait résistante, poursuivi
 
 Ils passaient leurs après-midi à causer avec Touron qui, médecin et pédagogue, dirigeait le service de puériculture. Il fit voir à Claire et à Jean son système de fiches individuelles où toutes les phases du développement de chaque sujet étaient notées de mois en mois.
 
-— Grâce à mes fiches, expliquait-il, je les suis tous. Notre vieux docteur Marcou me renseigne sur les parents, les grands-parents, et il me donne ses vieilles notes, qui sont précieuses. Elles m’aident à comprendre quelle chose est un enfant : une force qui vient de loin.
+[p. 119] — Grâce à mes fiches, expliquait-il, je les suis tous. Notre vieux docteur Marcou me renseigne sur les parents, les grands-parents, et il me donne ses vieilles notes, qui sont précieuses. Elles m’aident à comprendre quelle chose est un enfant : une force qui vient de loin.
 
 — Comme c’est étrange ! interrompit Jean qui s’amusait à manier les fiches une à une. Avoir pour maîtres Jean-Jacques Rousseau, tous les égalitaires, et aboutir à ces notes individuelles, à ces recherches de différences, à ces organisations de castes, — car au fond, c’est cela !
 
@@ -1041,7 +1074,7 @@ Et les deux amis, soudain rendus sensibles à ce qu’il y avait de comique dans
 
 — Liberté ! Égalité ! s’écriait Jean à travers les éclats de sa joie ; on se bat, on triomphe : résultat… Dans tout notre programme, il y a un article, un seul, que nous avons réalisé : c’est la dictature du prolétariat… mais d’une manière si drôle ! Dis, Touron, quelle comédie !
 
-Certain jour, un vieillard entra dans le bureau où les trois jeunes gens causaient. De petits yeux, aigus comme des vrilles, brillaient dans son visage parcheminé, couronné de cheveux blancs. Touron le fit asseoir, et la conversation reprit. Jean parlait avec horreur des foules disparues, et, tout à coup, il vit avec surprise que le vieillard faisait des gestes désapprobatifs.
+Certain jour, un vieillard entra dans le bureau où les trois jeunes gens causaient. De petits yeux, aigus comme des vrilles, brillaient dans son visage [p. 120] parcheminé, couronné de cheveux blancs. Touron le fit asseoir, et la conversation reprit. Jean parlait avec horreur des foules disparues, et, tout à coup, il vit avec surprise que le vieillard faisait des gestes désapprobatifs.
 
 — Quoi, monsieur, n’êtes-vous pas d’avis ?…
 
@@ -1053,7 +1086,7 @@ Certain jour, un vieillard entra dans le bureau où les trois jeunes gens causai
 
 Le vieillard vit qu’on l’écoutait avec ennui : il continua.
 
-— Vous n’avez pas connu la vieille humanité, vous dis-je, et moi j’ai vécu avec elle. J’ai vu les grandes fêtes, les grandes funérailles, — celles de Jaurès : deux cent mille parisiens qui suivaient le corps de cet homme si bon. C’était un jour de printemps. Il y avait des enfants, des femmes, et chacun portait un petit bouquet de fleurs. C’était franc, naïf et sensuel… c’était…
+[p. 121] — Vous n’avez pas connu la vieille humanité, vous dis-je, et moi j’ai vécu avec elle. J’ai vu les grandes fêtes, les grandes funérailles, — celles de Jaurès : deux cent mille parisiens qui suivaient le corps de cet homme si bon. C’était un jour de printemps. Il y avait des enfants, des femmes, et chacun portait un petit bouquet de fleurs. C’était franc, naïf et sensuel… c’était…
 
 Le vieillard frappa sur la table, et brusquement il s’en alla, faisant claquer la porte.
 
@@ -1073,17 +1106,17 @@ Elle prit sur la table un volume relié en veau et lut à haute voix le titre :
 
 Ils parlèrent de la Fédération Européenne. Touron était fort partisan des nouveaux États-Unis.
 
-— Nous causons tranquillement ici, dit-il ; c’est un répit. N’oublions pas que la condition du monde est épouvantable. Toutes les forces sont déplacées, celles de l’intérieur, celles de l’extérieur. Nous recommençons à nous disputer et, au dehors, on nous guette. L’autre jour j’ai vu à Genève un Allemand, très intelligent, qui m’a effrayé en me parlant de la Russie. Il m’a expliqué que la Russie, maintenant, c’était l’Asie, les Mongols, les Kurdes, les Turcs, l’Islamisme. Trois des ministres du Tsar sont chinois. Leur haine de l’Europe est profonde. D’ailleurs, notre organisation si nouvelle les inquiète. Ils pensent qu’il faut l’écraser chez nous pour l’empêcher de se propager en Pologne et dans les provinces Baltiques. Affaiblis, diminués que nous sommes, ils croient l’occasion venue de nous exterminer ; ils essaieront. Le monde est de plus en plus un mauvais lieu. Unissons-nous !
+[p. 122] — Nous causons tranquillement ici, dit-il ; c’est un répit. N’oublions pas que la condition du monde est épouvantable. Toutes les forces sont déplacées, celles de l’intérieur, celles de l’extérieur. Nous recommençons à nous disputer et, au dehors, on nous guette. L’autre jour j’ai vu à Genève un Allemand, très intelligent, qui m’a effrayé en me parlant de la Russie. Il m’a expliqué que la Russie, maintenant, c’était l’Asie, les Mongols, les Kurdes, les Turcs, l’Islamisme. Trois des ministres du Tsar sont chinois. Leur haine de l’Europe est profonde. D’ailleurs, notre organisation si nouvelle les inquiète. Ils pensent qu’il faut l’écraser chez nous pour l’empêcher de se propager en Pologne et dans les provinces Baltiques. Affaiblis, diminués que nous sommes, ils croient l’occasion venue de nous exterminer ; ils essaieront. Le monde est de plus en plus un mauvais lieu. Unissons-nous !
 
 * * *
 
 Pendant les mois qui suivirent, Claire et Jean travaillèrent auprès de Tillier à la préparation du Congrès. Tâche difficile et qui requérait beaucoup de tact diplomatique.
 
-Touron l’avait dit avec exactitude : toutes les forces étaient déplacées, tous les équilibres étaient rompus, nationaux et internationaux. Durant les premières semaines de la convalescence publique il s’était fait un accord pour la solution des problèmes élémentaires. Mais les divergences réapparurent bientôt et, dès lors, il n’y eut question si minime qui ne provoquât défiances, rancœurs et colères.
+Touron l’avait dit avec exactitude : toutes les forces étaient déplacées, tous les équilibres étaient [p. 123] rompus, nationaux et internationaux. Durant les premières semaines de la convalescence publique il s’était fait un accord pour la solution des problèmes élémentaires. Mais les divergences réapparurent bientôt et, dès lors, il n’y eut question si minime qui ne provoquât défiances, rancœurs et colères.
 
 Les positivistes autoritaires avaient acquis la majorité au Conseil général. Un picard, le docteur Chavin, biologiste qui voulait disposer les hommes dans la société comme la nature dispose les cellules dans les organes, soutenu par les Fédérations de l’Auvergne, du Limousin, de la Normandie et du Nord, réussissait à imposer ses volontés ordonnatrices. Les socialistes libertaires étaient incapables d’entraver ce que l’un d’eux, le jurassien Talobre, appelait « une mise en carte de l’humanité ». Ils luttaient, mais, de jour en jour, voyaient disparaître une liberté.
 
-Des bas-fonds de la société où elle vivait reléguée, la multitude des astreints s’intéressait au conflit. Accablée par le mal, obéissante par nécessité, elle gardait la haine de ses maîtres et prenait plaisir à les voir en discorde. Les spirites reformaient en secret quelques groupes. Ils se réunissaient pour causer du vieux monde, si doux à vivre, et pour évoquer les âmes de leurs morts. Ils les interrogeaient. Mais souvent elles refusaient de répondre, et disaient seulement :
+Des bas-fonds de la société où elle vivait reléguée, la multitude des astreints s’intéressait au conflit. Accablée par le mal, obéissante par nécessité, elle gardait la haine de ses maîtres et prenait plaisir à les voir en discorde. Les spirites reformaient en secret quelques groupes. Ils se réunissaient pour causer du vieux monde, si doux à vivre, et pour évoquer les âmes de leurs morts. Ils les [p. 124] interrogeaient. Mais souvent elles refusaient de répondre, et disaient seulement :
 
 — Vengez-nous !
 
@@ -1095,7 +1128,7 @@ Elles s’évanouissaient alors et les objurgations les plus énergiques ne pouv
 
 Dans une telle désunion, comment établir l’unité de l’Europe ? En France, en Italie, en Angleterre, en Belgique, les positivistes la désiraient ; mais les libertaires la critiquaient. « Nous avons assez d’un État sur nos têtes, disaient-ils, nous nous passerons de vos États-Unis. » D’autres pays la réclamaient d’une seule voix. C’étaient les Fédérations scandinaves, germaniques, balkaniques, la Hongrie. Situées aux frontières orientales de l’Europe, elles éprouvaient l’effrayante pression des Slaves et des masses musulmanes : la peur les réconciliait. Elles signalaient le péril aux nations occidentales, qui, assourdies par le tapage de leurs querelles, n’entendaient pas.
 
-En janvier les desseins de la Russie devinrent évidents. La chancellerie de Saint-Pétersbourg publia une note menaçante : elle accusait les organisations socialistes allemandes d’encourager par leur exemple les sociétés ouvrières de Pologne ; elle donnait un avertissement sévère.
+En janvier les desseins de la Russie devinrent évidents. La chancellerie de Saint-Pétersbourg [p. 125] publia une note menaçante : elle accusait les organisations socialistes allemandes d’encourager par leur exemple les sociétés ouvrières de Pologne ; elle donnait un avertissement sévère.
 
 Dans l’Europe entière l’alarme fut extrême. Au début de février, toutes les perspectives étaient sombres, et les délégués commencèrent d’arriver.
 
@@ -1109,7 +1142,7 @@ Un soir Tillier dit à Claire et à Jean :
 
 — Assurément.
 
-Et quand, le lendemain matin, ils se rencontrèrent dans le cabinet de Tillier, jeunes gens devenus hommes, jeunes filles devenues femmes, tous mûris, avec des physionomies, des voix et des regards aggravés par la sévérité des temps, ils eurent une minute d’émotion profonde et de rires nerveux. Claire et Vittoria s’étreignirent étroitement, et tous ensuite s’embrassèrent l’un l’autre. Puis ils pensèrent aux absents.
+Et quand, le lendemain matin, ils se rencontrèrent dans le cabinet de Tillier, jeunes gens devenus [p. 126] hommes, jeunes filles devenues femmes, tous mûris, avec des physionomies, des voix et des regards aggravés par la sévérité des temps, ils eurent une minute d’émotion profonde et de rires nerveux. Claire et Vittoria s’étreignirent étroitement, et tous ensuite s’embrassèrent l’un l’autre. Puis ils pensèrent aux absents.
 
 — Bergougnan et Coudroit, pauvres amis ! Ils ont bien milité. Comme ils seraient heureux !
 
@@ -1123,7 +1156,7 @@ Ils se mirent à table et s’entre-regardèrent pendant une minute, silencieux 
 
 L’impétueux Jean exprima le sentiment de tous.
 
-— Nous avons bien travaillé, s’écria-t-il, nous pouvons être fiers !
+[p. 127] — Nous avons bien travaillé, s’écria-t-il, nous pouvons être fiers !
 
 — Oui, nous avons bien travaillé, firent toutes les voix comme un écho joyeux.
 
@@ -1141,23 +1174,23 @@ Elle se tut. Tillier réfléchit quelques secondes, et il y avait dans ses yeux 
 
 — Vittoria, dit-il enfin, je crois que vous avez dit vrai. J’ai toujours pensé que l’amitié était une force dans l’histoire, et si nous avons pu, nous qui sommes ici, en fournir une preuve nouvelle, Vittoria, ma vie est comblée.
 
-Jusqu’à la fin du repas on parla des deux morts, Bergougnan et Coudroit.
+[p. 128] Jusqu’à la fin du repas on parla des deux morts, Bergougnan et Coudroit.
 
 * * *
 
 Les congressistes tenaient séance au Grand Palais des Champs-Élysées. Ils fournissaient un travail acharné et les premières journées furent de bon augure. Il parut évidemment que la majorité voulait l’unité. Cela était dû en grande partie à la note comminatoire du cabinet de Saint-Pétersbourg, qui avait ému tous les esprits sérieux. La crainte du Russe, disait-on, est le commencement de la sagesse.
 
-Le cabinet de Saint-Pétersbourg, averti par son ambassadeur parisien, le gros et fin baron Gourvitch, de la maladresse commise, essaya de la réparer. La note de Janvier avait été mal comprise ; elle n’avait rien de comminatoire ; elle établissait quelques faits ; c’était une note, rien de plus ; une note, comme s’en écrivent les puissances amies, un signe d’intimité plutôt que de mauvais vouloir. L’escadre de la Méditerranée fit des politesses à La Spezzia et à Toulon. Deux difficultés de frontière furent réglées avec l’Allemagne. En Finlande, les autorités eurent une complaisance pour la Fédération ouvrière. Le baron Gourvitch donna une grande fête en l’honneur des congressistes et la baronne eut une gracieuseté pour chacun. Elle causa une demi-heure avec les deux célèbres anthropologues, Ernest Damm, de Heidelberg, et Guglielmo Corradini, de Turin. Les séductions slaves enveloppaient l’Europe.
+Le cabinet de Saint-Pétersbourg, averti par son ambassadeur parisien, le gros et fin baron Gourvitch, de la maladresse commise, essaya de la réparer. La note de Janvier avait été mal comprise ; elle n’avait rien de comminatoire ; elle établissait quelques faits ; c’était une note, rien de plus ; une note, comme s’en écrivent les puissances amies, un signe d’intimité plutôt que de mauvais vouloir. L’escadre de la Méditerranée fit des politesses à La Spezzia et à Toulon. Deux difficultés de frontière furent réglées avec l’Allemagne. En Finlande, les autorités eurent une complaisance pour la Fédération ouvrière. Le baron Gourvitch donna une grande fête en l’honneur des congressistes et la baronne eut une gracieuseté [p. 129] pour chacun. Elle causa une demi-heure avec les deux célèbres anthropologues, Ernest Damm, de Heidelberg, et Guglielmo Corradini, de Turin. Les séductions slaves enveloppaient l’Europe.
 
 Le piège était grossier, mais bon, parut-il un instant, pour duper une assemblée. L’opposition socialiste libertaire se ranima, reprit influence et nombre. La majorité, décontenancée, faiblit. Pendant deux jours consécutifs, les celtes firent un merveilleux tumulte. Groupés à l’extrême droite et à l’extrême gauche, ils s’insultèrent, et leurs poings tendus semblaient vouloir s’entre-heurter par dessus la masse paisible des Germains, qui, assis au centre, attendaient. L’œuvre unitaire progressait pourtant à travers les disputes.
 
 Les amabilités russes redoublèrent. Y eut-il excès, maladresse ? Toujours est-il que la méfiance reparut. Les nouvelles qui venaient de Turquie et d’Afrique étaient mauvaises. Les musulmans s’agitaient ; des commerçants leur vendaient des armes à vil prix, et ces commerçants, disait-on, étaient Russes, — des officiers en mission secrète, peut-être. Deux importants articles de la Constitution furent votés en une seule séance.
 
-Dès lors les amitiés cessèrent. Le baron Gourvitch, qui avait annoncé une deuxième fête, la décommanda. Un effroi saisit la malheureuse Europe. Avril commençait. Le soleil allait fondre la neige sur les steppes, et il sembla qu’on entendait au loin le galop des cavaliers kurdes.
+Dès lors les amitiés cessèrent. Le baron Gourvitch, qui avait annoncé une deuxième fête, la décommanda. Un effroi saisit la malheureuse [p. 130] Europe. Avril commençait. Le soleil allait fondre la neige sur les steppes, et il sembla qu’on entendait au loin le galop des cavaliers kurdes.
 
 Le 9 avril 2001 un incident survint à la frontière russe. Trois révolutionnaires polonais passèrent en Allemagne, juste à temps pour échapper aux policiers qui les pourchassaient. Était-il vrai, comme l’affirmaient ces policiers, que cinquante socialistes prussiens eussent secouru et délivré les Polonais par la force ? La question était difficile à éclaircir et les diplomates allemands commencèrent à l’examiner avec cette honnêteté qui est la ressource des faibles. Mais on reconnut bientôt que les diplomates russes tenaient ce litige pour tranché dès l’abord. Ils voulaient l’extradition des révolutionnaires polonais. Ils la réclamèrent si haut, et menacèrent si fort, qu’au cinquième jour l’Allemagne céda.
 
-L’opinion occidentale frémissait encore quand on apprit les exigences nouvelles de la Russie : elle réclamait des excuses et mobilisait ses armées. Alors la fourberie apparut : les amabilités offertes au Congrès comme un piège ; puis, la manœuvre ayant échoué, la soudaine brutalité, l’attaque au dépourvu. Une angoisse, une volonté, unifièrent l’Europe en un jour. Une résolution fière anima tous les cœurs. « Nous sommes peu nombreux, disait-on, mais qu’importe ? Contre ces barbares armés de canons et de fusils, nous avons la science, l’invention ; contre ces esclaves nous avons le civisme. » Toutes les Fédérations télégraphièrent à leurs délégués : n’abandonnez pas l’Allemagne ; votez la constitution, votez la guerre.
+L’opinion occidentale frémissait encore quand on apprit les exigences nouvelles de la Russie : elle réclamait des excuses et mobilisait ses armées. Alors la fourberie apparut : les amabilités offertes au Congrès comme un piège ; puis, la manœuvre ayant échoué, la soudaine brutalité, l’attaque au dépourvu. Une angoisse, une volonté, unifièrent l’Europe en un jour. Une résolution fière anima tous les cœurs. « Nous sommes peu nombreux, disait-on, mais qu’importe ? Contre ces barbares [p. 131] armés de canons et de fusils, nous avons la science, l’invention ; contre ces esclaves nous avons le civisme. » Toutes les Fédérations télégraphièrent à leurs délégués : n’abandonnez pas l’Allemagne ; votez la constitution, votez la guerre.
 
 La Russie avait donné trois jours pour répondre : le Congrès résolut de constituer l’Europe en trois jours. Les dissensions s’apaisèrent. Les autoritaires acceptèrent certaines autonomies, les libertaires certaines lois. On travaillait avec la hâte de l’enthousiasme et de l’inquiétude.
 
@@ -1167,13 +1200,13 @@ Le 16 avril, terme de l’ultimatum, dès neuf heures du matin, tous les délég
 
 Les membres des bureaux avaient passé la nuit au travail, préparant des rédactions transactionnelles. Il y eut unanimité sur les sept articles qui restaient à voter, unanimité sur l’ensemble. Aussitôt la séance fut levée, et les délégués communiquèrent avec leurs pays respectifs.
 
-Le temps était magnifique et une multitude cosmopolite roulait sur les Champs-Élysées, sur l’avenue entre les deux palais et jusqu’au loin vers les jardins des Invalides. Des trains de nuit avaient amené ces foules de fort loin, d’Écosse, d’Allemagne et de Lombardie. Des musiciens, répartis dans les kiosques, jouaient et chantaient toutes les musiques d’Europe, les rythmes de Séville et de Scandinavie. Des camelots vendaient la constitution et la carte des frontières russo-européennes. On achetait, on examinait, on commentait.
+[p. 132] Le temps était magnifique et une multitude cosmopolite roulait sur les Champs-Élysées, sur l’avenue entre les deux palais et jusqu’au loin vers les jardins des Invalides. Des trains de nuit avaient amené ces foules de fort loin, d’Écosse, d’Allemagne et de Lombardie. Des musiciens, répartis dans les kiosques, jouaient et chantaient toutes les musiques d’Europe, les rythmes de Séville et de Scandinavie. Des camelots vendaient la constitution et la carte des frontières russo-européennes. On achetait, on examinait, on commentait.
 
 A midi seize exactement, le canon des Invalides tonna, et un immense drapeau de la République Italienne, doucement élevé, déroula ses longs replis sur la façade du Grand Palais. Le public, un peu diminué par l’heure du repas, murmurait interrogativement, quand dix, vingt délégués, courant sous la colonnade, crièrent :
 
 — L’Italie adhère !
 
-Au bruit du canon qui tirait toujours et des fanfares qui entonnaient l’Hymne Italien, les restaurants se vidèrent, les rues dégorgèrent des foules. Les gens se renseignaient : Qu’est-ce donc ? — On leur disait : L’Italie, première, a répondu *oui* à la double question, pour l’unité et pour la guerre. Et sur trois lieues carrées deux cent mille êtres furent heureux. Nul ne retourna déjeuner. Tous demeurèrent là, guettant les hampes nues qui hérissaient d’une manière bizarre les toitures du Palais.
+Au bruit du canon qui tirait toujours et des fanfares qui entonnaient l’Hymne Italien, les restaurants se vidèrent, les rues dégorgèrent des foules. Les gens se renseignaient : Qu’est-ce donc ? — On leur disait : L’Italie, première, a répondu *oui* à la double question, pour l’unité et pour la guerre. Et sur trois lieues carrées deux cent mille êtres furent heureux. Nul ne retourna déjeuner. Tous [p. 133] demeurèrent là, guettant les hampes nues qui hérissaient d’une manière bizarre les toitures du Palais.
 
 A midi cinquante-cinq, des camelots se précipitèrent en hurlant :
 
@@ -1189,7 +1222,7 @@ Claire et Vittoria, sorties pour un instant de la
 
 nue
 
-salle du Congrès, marchèrent sur l’avenue. Elles allaient, bras dessus bras dessous, avec une allure légère, et leurs physionomies étaient dilatées par un continuel sourire.
+[p. 134] salle du Congrès, marchèrent sur l’avenue. Elles allaient, bras dessus bras dessous, avec une allure légère, et leurs physionomies étaient dilatées par un continuel sourire.
 
 — Madame Schrader ! fit une voix.
 
@@ -1207,7 +1240,7 @@ Elles touchaient au seuil du Palais quand Vittoria, tout à coup, s’arrêta, e
 
 — Regardez…
 
-Elle montrait un homme d’assez pauvre mine, inquiétant et décharné, qui, immobile au premier rang de la foule, considérait les drapeaux.
+[p. 135] Elle montrait un homme d’assez pauvre mine, inquiétant et décharné, qui, immobile au premier rang de la foule, considérait les drapeaux.
 
 — Le reconnaissez-vous ?
 
@@ -1221,7 +1254,7 @@ Toutes deux le regardaient et il les aperçut. Il parut hésiter, puis salua et 
 
 Les éditions incessantes des journaux publiaient les dépêches des villes européennes. Partout les démonstrations joyeuses répondaient à celles de Paris. Le télégraphe, reliant ces foules, établissait entre elles une émulation d’enthousiasme. On hissait des drapeaux, on tirait le canon. Les municipalités débaptisaient et rebaptisaient les voies publiques. Chacune voulait avoir sa place d’Europe. A Londres, ce fut Trafalgar square ; à Venise, la Place Saint-Marc ; à Florence, la Place de la Seigneurie. Saint-Pierre fut proclamé Temple de l’Humanité.
 
-Le soleil s’abaissait, prolongeant les ombres. A cinq heures, toutes les adhésions étaient acquises, sauf une. La Hollande n’avait pas répondu. La foule, un peu lasse, roulait, et attendait avec des plaisanteries l’heure où cet honnête petit peuple aurait achevé ses réflexions. A cinq heures et demie le premier coup d’une salve fit pousser un grand « ah ! ». La journée était donc finie. Les fanfares jouèrent l’hymne national hollandais.
+Le soleil s’abaissait, prolongeant les ombres. A cinq heures, toutes les adhésions étaient acquises, sauf une. La Hollande n’avait pas répondu. La foule, un peu lasse, roulait, et attendait avec des [p. 136] plaisanteries l’heure où cet honnête petit peuple aurait achevé ses réflexions. A cinq heures et demie le premier coup d’une salve fit pousser un grand « ah ! ». La journée était donc finie. Les fanfares jouèrent l’hymne national hollandais.
 
 Mais la foule n’écouta, ni ne chanta. Elle s’agita, murmurante, émue, avec un brouhaha de paroles échangées : l’Europe existait donc ! Et chacun répétait ces mots avec un étonnement qui ne s’atténuait pas. Elle existait, qu’un être familier ; elle était sentie et créée par l’amour, cette patrie depuis si longtemps divisée des grands hommes ; dès lors, une même volonté associerait les pâles enfants du soleil scandinave et les enfants brûlés du soleil de Sicile ; dès lors, les quatre langues immortelles, l’italien, le français, l’anglais et l’allemand allaient s’unir pour une même tâche, pour harmoniser la nature aveugle et conquise. C’était l’union ; c’était aussi la guerre. Les cœurs s’animaient à l’idée des périls. Que réservait l’avenir prochain ? De l’héroïsme et de la souffrance, peut-être une catastrophe. Mais rien n’abolirait cette minute d’histoire où l’Europe s’était connue.
 
@@ -1229,7 +1262,7 @@ Mais la foule n’écouta, ni ne chanta. Elle s’agita, murmurante, émue, avec
 
 Ce cri inusuel rencontra peu d’écho, et la foule prolongea son intense murmure.
 
-Alors glissa vers l’extrémité de la hampe centrale, — la plus haute, — le drapeau traditionnel des Fédérations internationales, le drapeau rouge. Un coup de brise le prit tandis qu’il montait, et doucement, triomphalement, l’ouvrit sur le ciel bleu. Le gros canon des Invalides et toutes les batteries du Mont-Valérien tirèrent une formidable salve. Des chapeaux volèrent, des hommes s’embrassèrent.
+Alors glissa vers l’extrémité de la hampe [p. 137] centrale, — la plus haute, — le drapeau traditionnel des Fédérations internationales, le drapeau rouge. Un coup de brise le prit tandis qu’il montait, et doucement, triomphalement, l’ouvrit sur le ciel bleu. Le gros canon des Invalides et toutes les batteries du Mont-Valérien tirèrent une formidable salve. Des chapeaux volèrent, des hommes s’embrassèrent.
 
 — Hourrah ! bravo ! cria la foule cosmopolite.
 
@@ -1242,7 +1275,7 @@ Alors, le hasard fit qu’un groupe de Parisiens chanta la mélodie finale de la
 > Sachons enfin que nous sommes
 > Une même humanité…
 
-Les Germains, enthousiasmés, soutinrent le chant avec toute leur vigueur, entraînant avec eux quelques Italiens, quelques Anglais. L’hymne se répandit à travers les Champs-Élysées et, comme une vague immense, couvrit la place de la Concorde. Les fanfares soutenaient de leurs cuivres le rythme formidable :
+[p. 138] Les Germains, enthousiasmés, soutinrent le chant avec toute leur vigueur, entraînant avec eux quelques Italiens, quelques Anglais. L’hymne se répandit à travers les Champs-Élysées et, comme une vague immense, couvrit la place de la Concorde. Les fanfares soutenaient de leurs cuivres le rythme formidable :
 
 > Plus de haine, plus de guerres,
 > Plus de bagne et de prison :
@@ -1251,7 +1284,7 @@ Les Germains, enthousiasmés, soutinrent le chant avec toute leur vigueur, entra
 
 La puissante mélodie que Beethoven avait trouvée à la fin de sa vie douloureuse, ces hommes en ressentaient la force entière. Ils pouvaient, comme le vieux maître, chanter le bonheur qui suit et précède les luttes. Ébranlés par le bruit de la canonnade et le son même de leurs voix ; partagés entre les souvenirs du passé, les plaisirs de cette minute et l’attente de l’avenir, ils ne savaient plus ce qu’ils éprouvaient : la joie nouvelle de l’union, ou celle antique des combats.
 
-La foule se tut après avoir longtemps chanté. L’interruption fut triste. Quelques voix recommencèrent la mélodie. En vain : l’instant avait passé. Les coups espacés de la canonnade retentissaient dans le silence, donnant une réalité au temps menaçant qui fuyait.
+La foule se tut après avoir longtemps chanté. L’interruption fut triste. Quelques voix recommencèrent la mélodie. En vain : l’instant avait passé. Les coups espacés de la canonnade retentissaient [p. 139] dans le silence, donnant une réalité au temps menaçant qui fuyait.
 
 Les bousculades autour des voitures firent diversion. L’une emportait Ehrenfels, nouveau ministre de la guerre. Dans une autre on reconnut Tillier, ministre de l’instruction publique. On l’acclama ; il salua, puis, déclanchant les pistons, partit à bonne allure au long des quais.
 
@@ -1269,13 +1302,13 @@ Herdey parcourut :
 
 Puis, après une pause :
 
-— Je vois dans l’histoire un instant aussi tragique que celui-ci, un seul : l’instant des guerres médiques. La Judée était prisonnière à Babylone. Les Grecs étaient attaqués en Grèce par les Asiatiques, en Sicile par les Africains. Alors nous avons pu nous tirer d’affaire. Mais que l’humanité tint à peu de chose… qu’elle tient encore à peu de chose !
+— Je vois dans l’histoire un instant aussi tragique que celui-ci, un seul : l’instant des guerres [p. 140] médiques. La Judée était prisonnière à Babylone. Les Grecs étaient attaqués en Grèce par les Asiatiques, en Sicile par les Africains. Alors nous avons pu nous tirer d’affaire. Mais que l’humanité tint à peu de chose… qu’elle tient encore à peu de chose !
 
 — Les guerres médiques, répondit Herdey, voilà un beau précédent. Pourquoi semblez-vous pessimiste ?
 
 — Moi, pessimiste ? rétorqua Tillier, comme atteint par une vérité froissante. Assurément non. Je crois que nous vaincrons, je le crois fermement. Sinon demain, du moins dans vingt, cinquante ou cent années… ou dix siècles ; mais nous vaincrons. Nous, je veux dire l’élite humaine, les races qui savent raisonner et coordonner, les races morales. Elles vaincront parce que leur tâche est liée. Leurs efforts, si distants soient-ils, se complètent. Quand nous travaillons au laboratoire, nous continuons Empédocle. Les erreurs, au contraire, s’entredétruisent. Il y a une tradition de ce qui est raisonnable, il n’y en a pas pour l’absurde. La barbarie n’a pas empêché l’organisation de la science ; elle n’empêchera pas celle de la justice. Je vous le répète, Herdey, c’est ma conviction : la victoire de l’élite humaine est assurée. Il ne lui faut que du temps… mais il lui en faut beaucoup, une multitude de siècles imprévisible.
 
-— Ce temps, dit Herdey, l’aurons-nous ? Le crédit de nos années est limité.
+[p. 141] — Ce temps, dit Herdey, l’aurons-nous ? Le crédit de nos années est limité.
 
 — Oui, en ce monde… répondit Tillier, avec une voix ralentie ; mais il en est d’autres, et de toutes sortes. Du moins je l’espère. D’ailleurs, à quoi bon spéculer ainsi sur les siècles ; — les siècles, qu’est-ce donc ? Une addition d’instants, et l’addition n’ajoute rien. C’est dans l’instant que nous vivons et que nous créons notre bonheur, s’il se peut.
 
@@ -1295,7 +1328,7 @@ Quand Tillier rentra chez lui, l’étudiant de service l’aborda, et lui dit e
 
 — Et que veut-il, ce fou ? répondit Herdey.
 
-— Nous l’avons vu cette après-midi, Vittoria et moi, dit Claire ; il regardait les drapeaux. Il nous a reconnues, et saluées.
+— Nous l’avons vu cette après-midi, Vittoria et [p. 142] moi, dit Claire ; il regardait les drapeaux. Il nous a reconnues, et saluées.
 
 Herdey reprit :
 

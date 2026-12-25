@@ -152,7 +152,7 @@ pas de nous que-nous soyons assez barbares
 pour aller alourdir, altérer un texte, — surtout et infiniment moins un tel texte, — le
 « déshonorer de nos misérables commentaires.
 
-Pareillement, — et parallèlement, — je
+[p. 17] Pareillement, — et parallèlement, — je
 aura naturellement pas un seul signe dans
 tout le livre qui ne soit de la typographie
 pure; on nattend pas de nous en effet non
@@ -183,7 +183,7 @@ Mayeur (Allainguillaume et compagnie
 successeurs), 21, rue du Montparnasse, à
 Paris, sixième arrondissement.
 
-La composition typographique, la lecture!
+[p. 19] La composition typographique, la lecture!
 et la correction des épreuves typogra_ phiques, la mise en pages, l'imposition, le
 tirage seront confiés à imprimeurs
 ordinaires, imprimerie ERNEST PAYEN, 13 et
@@ -206,7 +206,7 @@ Les volumes seront brochés par la maison
 seront livrés aux souscripteurs brochés couverts sous une deuxième couverture dans un
 cartonnage lui-même enveloppé dans un
 
-Toutefois les souscripteurs qui voudront
+[p. 21] Toutefois les souscripteurs qui voudront
 
 recevoir leurs exemplaires non brochés
 
@@ -237,7 +237,7 @@ aucun exemplaire ne sera mis dans le commerce.
 Littéralement il ne sera ni donné, ni vendu
 un seul exemplaire..
 
-La rareté d'une édition peut s'entendre en
+[p. 23] La rareté d'une édition peut s'entendre en
 deux sens : )
 Premièrement et en ce premier sens que
 l'édition dont il s'agit est rare elle-même À
@@ -262,7 +262,7 @@ Elle aura donc un caractère de sorte, de »
 famille, et de date rigoureusement unique.
 
 Outre que le texte lui-même apporte un
-caractère unique indiscutable et qu'on trouverait malaisément un deuxième texle
+caractère unique indiscutable et qu'on [p. 25] trouverait malaisément un deuxième texle
 comme Polyeucte.
 Deuxièmement la rareté de l'édition en-
 : tendue au deuxième sens de ce mot rareté,
@@ -308,7 +308,7 @@ Les papiers seront gradués, et proportionnellement les prix seront eux-mêmes
 Premier papier. — Exemplaires sur vergé
 anglais; l'exemplaire.......... 85 franos
 
-Deuxième papier.— Exemplaires sur alfa;
+[p. 29] Deuxième papier.— Exemplaires sur alfa;
 Troisième papier. — où commence la
 famille des pélins. — Exemplaires sur vélin
 blanc à la cuve; exemplaire. 120 francs
@@ -334,7 +334,7 @@ Dixième et dernier papier. — Exemplaires
 sur Vieux Japon à la forme; texte réim-;
 posé; l'exemplaire.......... 5.000 francs tort
 
-Ces soins et ces conditions feront de cette
+[p. 31] Ces soins et ces conditions feront de cette
 . édition un monument unique.
 Cette édition sera une édition classique;
 dans toute la force du terme; essentiellement et très purement classique; très pure; 1}
@@ -358,7 +358,7 @@ L'adresse pour qu'un colis aussi précieux
 parvienne bien à sa destination.
 l'édition est rare elle-même, que sera-ce d'un
 
-imprimé au nom du souscripleur; un tel
+[p. 33] imprimé au nom du souscripleur; un tel
 exemplaire, perdu, ne peut plus se refaire).
 Le nom complet, c'est-a-dire non pas seule-
 CAE ment le nom de famille, mais le prénom
@@ -377,7 +377,7 @@ libellé très complet, très exact, et très lisi-
 
 l'enfant et la reine morte
 
-aux Cahiers de la Quinzaine
+[p. 39] aux Cahiers de la Quinzaine
 Le présent petit index donne automati- AS
 ; quement pour tout volume et pour tout
 cahier indiqué :
@@ -405,7 +405,7 @@ TOP SNL....L 0: trois francs cinquante
 
 nie que
 
-en vente à la librairie des cahiers
+[p. 41] en vente à la librairie des cahiers
 Prerre Mie. — De Thessalie en Crète, — impressions de campagne Avril-Mai 1897; — avec 16 gra- à
 vures hors texte, — Berger-Levrault et Cie éditeurs,
 1898; En Thessalie; de Nisch à Pharsale; de Pharsale
@@ -418,7 +418,7 @@ Armand Colin et Ci° éditeurs, 1899; caractéristiques du
 Congo Belge; le bas fleuve; de Matadi au Stanley-
 Pool; le chemin de fer; le système d'exploitation; l'État
 et son souverain; le Congo français; les sociétés dans
-les deux Congos; les points faibles du Congo léopolen vente à la librairie des cahiers
+les deux Congos; les points faibles du Congo [p. 43] léopolen vente à la librairie des cahiers
 
 Prerre Mie. — Sur La Vaste Terre; — Calmann-
 Lévy éditeurs, 1906; — Ramary et Kétaka; Barnavaux, 2]
@@ -434,7 +434,7 @@ l'Ile aux Lépreux; Barnavaux vainqueur: le Romancero; la Nef morte; l'Homme qui
 l'Attaque; le Japonais; la Justice; l'Aventure de Sara;
 Au delà du bien et du mal; les Pigeons; la Victoire
 
-aux Cahiers de la Quinzaine!
+[p. 45] aux Cahiers de la Quinzaine!
 
 Prerre Mure. — quand Panurge ressuscita:
 six contes: le Miracle; la Centenaire; quand ils soulevèrent la Russie; la véridique histoire de Bellamano;!
@@ -454,7 +454,7 @@ seisième cahier de la neuvième série; un cahier blanc
 de 216 pages; grand jésus.. trois francs cinquante,
 
 l'enfant et la reine morte
-La reine Isabelle d'Espagne est
+[p. 49] La reine Isabelle d'Espagne est
 C'était un de ces derniers soirs. On me prévint que
 Sa Toute-Puissance « monsieur Pierre » me faisait la à
 grâce de me mander à son petit coucher. J'avais dîné
@@ -479,7 +479,7 @@ plein d'étoiles.
 Il m''embrassa. Il met, à embrasser, une condescendance délicieuse. Il sent qu'il fait plaïsir, et il en est
 heureux de tout son cœur magnifique. Il embrasse
 
-comme les chiens, les chats, les chevaux — des
+[p. 50] comme les chiens, les chats, les chevaux — des
 bêtes si grosses, plus belles que les hommes! — et pen
 , aussi les caïlloux du jardin, quand approuve leur:
 physionomie: pour leur faire plaisir, je vous assure!
@@ -513,7 +513,7 @@ répit, courir avec lui au château de Versailles, « où il y
 a le Grand Roi ainsi que l'affirme une édition des
 contes de Perrault qu'on lui a donnée. À
 
-Etil a été très ému, monsieur Pierre, une fois là-bas, À
+[p. 51] Etil a été très ému, monsieur Pierre, une fois là-bas, À
 à cause des rapports qu'il a établis, je ne sais comment, REA Ne
 entre Peau-d'Ane et ce monarque. Cest Peau-d'Ane,
 selon lui, que Louis XIV a vue, en robe couleur du temps,
@@ -542,7 +542,7 @@ riche, très riche, et qui peut remonter à deux générations d'aïeux, presque
 parle beaucoup chez eux des choses dont il est séant
 de parler, et par conséquent des rois, du respect qu'on
 
-doit aux rois, de la grandeur qu'avait la France quand
+[p. 52] doit aux rois, de la grandeur qu'avait la France quand
 ; elle avait des rois, et que les ancêtres de la famille
 - étaient quelque part, on ne sait où, dans les champs ou
 dans les boutiques; et aussi des rois qui règnent
@@ -570,7 +570,7 @@ mots solitaires et magiques, comme lion, navire, ca- À
 verne, serpent, hache, couronne, et nous nous communiquons ce que fait naître en nous leur féconde lumière:
 des choses dont vous n'avez pas idée, vous autres,
 
-Ah tristes gens sérieux, mais qui sont secrètes, très secrètes,
+Ah [p. 53] tristes gens sérieux, mais qui sont secrètes, très secrètes,
 et resteront éternellement notre commun trésor. Je
 savais déjà qu'il s'était plaint d'avoir très mal vu le roi
 d'Italie, qui n'est pas bien grand, et même Édouard VII,
@@ -598,7 +598,7 @@ hôtel comme tous les hôtels.
 11 pensait: « Comme le mien, » mais il ne le dit pas,
 ayant déjà la modestie orgueilleuse d'un grand seigneur.
 
-Devant la loge du concierge, il voulut signer sur le:
+[p. 54] Devant la loge du concierge, il voulut signer sur le:
 registre. On ne résiste pas à un seul de ses désirs sil
 est toujours si grave, si ferme, si royal! On lui apporta
 donc une grande chaise et il signa: Pierre Mouvenot,
@@ -631,7 +631,7 @@ cette femme qui avait régné cinquante ans, puis couru
 les routes d'exil, pour bien des raisons dont nulle n'était
 mesquine: parce que les temps étaient changés, parce
 
-qu'elle avait un cœur de femme, et que la grande
+[p. 55] qu'elle avait un cœur de femme, et que la grande
 Catherine de Russie elle-même ne pourrait plus être
 toute la grande Catherine, parce que les peuples maïn- À
 tenant ont une âme indisciplinée.. Mais M. Pierre me A.
@@ -663,7 +663,7 @@ noires. Mon ombre blonde est plus heureuse! À
 
 are
 
-é mémoires posthumes de Paul Jones
+é [p. 56] mémoires posthumes de Paul Jones
 Paul Jones, le célèbre corsaire
 des guerres de l'Indépendance
 américaine, avait été enterré à
@@ -693,7 +693,7 @@ Maïs elles se maintenaient sur le ton de la bonne com- À
 pagnie; elles étaient, si j'ose m'exprimer ainsi, notre
 santé. Les Suisses se prétendaient généralement
 
-tionnaires, sous prétexte qu'ils avaient eu des malheurs
+[p. 57] tionnaires, sous prétexte qu'ils avaient eu des malheurs
 le 10 août; par bonheur, ainsi que la plupart des anciens
 soldats, ils n'étaient pas très combatifs. Le plus difficile
 à vivre était Simonnot. Il s'obstinait à garder son cœur
@@ -721,7 +721,7 @@ vivement : —
 Il faut le faire partir tout de suite, avant qu'il soit
 réclamé par mon collègue préfet de police!
 J'avais bien quelques petites peccadilles à me reprocher, mais elles dataient du temps où j'étais corsaire,
-et j'ose affirmer que depuis très longtemps, ma conduite est restée au-dessus de toute critique. Je crus:
+et j'ose affirmer que depuis très longtemps, ma [p. 58] conduite est restée au-dessus de toute critique. Je crus:
 donc devoir protester. 1 FAT
 — On craint sans doute, dis-je, que je ne cause du.
 : désordre, comme jadis quand je ravageai les côtes à
@@ -748,7 +748,7 @@ Ne mètre de sa poche, me mesura comme un stère de bois,
 — Il à 1 mètre 71, et il ne devrait avoir que 1 mètre
 “ee C'est peut-être un usurpateur!
 
-Je n'ai jamais été patient. Si j'avais pu ramasser un
+[p. 59] Je n'ai jamais été patient. Si j'avais pu ramasser un
 moellon, je le lui aurais jeté à la figure. Franklin n'aurait pas fait tant d'histoires, et pourtant c'était un
 grand homme: il a inventé les paratonnerres. Mais je
 me contins, et parvins à faire comprendre à ce savant
@@ -778,7 +778,7 @@ tranquillité.
 Je dois reconnaître que M. Mac Cormick fit preuve
 de beaucoup de tact. II me répondit que malgré tout À
 
-mon mérite, qu'il fallait porter aux nues, le gouverne-:
+[p. 60] mon mérite, qu'il fallait porter aux nues, le gouverne-:
 ment de Washington n'avait pas l'intention de m'imposer un commandement, d'autant plus qu'une récente
 expérience, faite par la Russie dans la mer Noire, avait
 démontré que les bateaux manœuvraïent beaucoup
@@ -809,7 +809,7 @@ de quoique plus vêtues, me paraissent moins bien que
 cette personne difficile à gouverner, mais charmante. .
 J'ai bien peur aussi d'avoir fait une gaffe. On m'a
 
-; présenté à M. Clémentel, ministre des colonies. Je suis
+; [p. 61] présenté à M. Clémentel, ministre des colonies. Je suis
 
 allé droit à lui, la main tendue, et je lui ai dit:
 
@@ -859,7 +859,7 @@ n'aurez pas votre nouveau home. » Mais je ne suis plus
 habitué à être logé si grandement. Je me trouve tout
 désorienté. Aussi M. Mac Cormick, ainsi que le général
 
-; Horace Porter, se sont-ils mis aimablement à ma disposition pour choisir avec moi mon installation définitive.
+; [p. 62] Horace Porter, se sont-ils mis aimablement à ma disposition pour choisir avec moi mon installation définitive.
 Je penchais pour le modern style, mais le général
 Horace Porter s'est écrié:
 
@@ -872,7 +872,7 @@ Alors, pourquoi pas quelque chose de Louis XVI?
 J'ai connu jadis un lit en bois de rose... Mais je ne
 m'appartiens pas!
 
-ï journal d'un condamné à mort
+ï [p. 63] journal d'un condamné à mort
 Ne On vient encore une fois de
 prendre un saule pleureur aux pésur la tombe d'Alfred de Musset. UNE,
 Le sol du Père-Lachaise ne con- a MSA
@@ -897,7 +897,7 @@ mais notre santé est loin d'en souffrir. Car nos plus À
 lointains ancêtres habitaient au bord des fleuves:;
 lEuphrate a reflété la douleur un peu affectée de nos ANNE
 
-attitudes. Nous avons eu, dès les époques les plus
+[p. 64] attitudes. Nous avons eu, dès les époques les plus
 reculées, des relations sémites, et si l'on découvrait un. #4
 jour que nous accompagnâmes l'une des dix tribus
 emmenées par Nabuchodonosor en esclavage, il ne
@@ -930,7 +930,7 @@ sans doute à l'antiquité de notre origine, — et de ne
 pouvoir vivre sans eau, habitude que nous avons puisée,
 il y a très longtemps, au bord des quais de Babylone.
 
-Mais intimement, nous sommes assez gais. Nous aimons;
+[p. 65] Mais intimement, nous sommes assez gais. Nous aimons;
 les reflets du ciel dans les mares poissonneuses, les:
 grands roseaux dont les hampes de graines paraissent À
 tout velours pourpre, comme la poignée des hallebardes que les suisses portent dans les églises, le vol
@@ -962,7 +962,7 @@ une femme qui possède six mamelles, trois de chaque
 côté. Il est très rare de rencontrer, dans la nature et
 dans la vérité, des femmes qui possèdent six mamelles,
 
-mais pour nous autres saules pleureurs, ce n'est
+[p. 66] mais pour nous autres saules pleureurs, ce n'est
 qu'un détail sans importance: celui d'Ermenonville a
 la tête au soleil et les pieds dans l'eau, il jouit d'une
 solitude agréable, il engraisse, il en a pour des siècles;
@@ -992,7 +992,7 @@ qu'Alfred de Musset exigea qu'on nous fit subir ce dou-
 à loureux traitement: est-ce que cest une raison? Et Si
 l'amiral Bruix, qui est aussi au Père-Lachaise, avait
 
-demandé à être enterré sous des goémons verts, com- ‘ee
+[p. 67] demandé à être enterré sous des goémons verts, com- ‘ee
 ment est- ce qu'on aurait fait? Et Dumont d'Urvile
 S'il existe encore des hommes justes sur la terre, ils
 penseront que nous avons droit à une réparation. Il à 44]
@@ -1003,7 +1003,7 @@ MERS à.
 qu'on mette maintenant un buste d'Alfred de Musset
 auprès de tous les saules pleureurs qui sont déjà morts. ‘en
 
-le langage de la Nature #7
+[p. 68] le langage de la Nature #7
 
 « Je voudrais posséder un beau jardin, et vivre à
 ; l'orée d'un bois. » Ainsi jadis s'exprimait le sage
@@ -1027,7 +1027,7 @@ Regarde grandir les ombres que font maintenant tes
 souvenirs sur ton âme. Mais vieillis sans mal faire, et en
 travaillant. » Le bois ne commence pas avant une prai- «
 
-rie, plantée de pommiers. Il y paît un vieux cheval gris
+[p. 69] rie, plantée de pommiers. Il y paît un vieux cheval gris
 souris, qui ronfle en broutant. Oui, je voyais tout cela!
 Alors, ces vacances, je suis parti pour chercher mon
 domaine.
@@ -1059,7 +1059,7 @@ Saisi d'horreur, je pris un'autre train, plus rapide.
 Mais je n'osais plus rien regarder. Je pressentais trop!
 ce qui m'arriverait. Cependant quelqu'un me cria —
 
-c'était quelque part, du côté des Andelys — d'une voix
+[p. 70] c'était quelque part, du côté des Andelys — d'une voix
 y — Voici les ruines de Château-Gaillard. Admirez les
 grandes ruines, les ruines sublimes de Château-Gaillard!
 ; J'évoquais la majesté de mes souvenirs, l'histoire de « la forteresse, faite pour des géants, que Richard Cœurde-Lion, il y a sept siècles, bâtit en quelques mois sur
@@ -1088,7 +1088,7 @@ je levai les yeux, candide, enfin rassuré. Une montagne!
 à pic bornaït le paysage. Elle montait si haut dans le à
 1 ciel que les aigles n'atteignaient pas jusque-là; mais
 
-comme sa paroi était blanche, raclée, nettoyée! Depuis
+[p. 71] comme sa paroi était blanche, raclée, nettoyée! Depuis
 le haut jusqu'en bas, en lettres de' pourpre et d'or,
 larges. comme un boulevard, hautes comme les pyramides, elle annonçait ceci: Les meilleures saucisses:
 sont les saucisses Schweitzer! Le soir, ces paroles ma-!
@@ -1120,7 +1120,7 @@ caines, des apéritifs hygiéniques, du champagne et des:
 
 Pierre; Mile"
 
-pneumatiques antidérapants. Mais j'ai encore une place
+[p. 72] pneumatiques antidérapants. Mais j'ai encore une place
 à louer: c'est entre Véga de la Lyre, les Trois Mages,
 et le Chasseur Orion: la voulez-vous, pour réclamer un
 PIN bon roman pornographique, ou bien le à travers
@@ -1152,7 +1152,7 @@ qu'il ne prenait pas la Tisane thibétaine des bluffers!
 
 AS AN ORNE EN à »
 
-Où bien: « Il avait cent trois ans, et pas un cheveu
+[p. 73] Où bien: « Il avait cent trois ans, et pas un cheveu
 gris. Voilà le résultat du Comagène! »
 Il dit encore: À
 Je n'ai pas besoin d'ajouter que nous ferons la À
@@ -1187,7 +1187,7 @@ der un beau jardin et vivr
 jardin, il y a des fleurs.
 la publicité. Si vous voule
 
-les jardins de la Veuve
+[p. 74] les jardins de la Veuve
 ) - la Roquette étant démolie, décou5 vert dans Paris une autre place
 publique, sur laquelle désormais
 les journaux, 1900 à
@@ -1208,7 +1208,7 @@ bon endroit, et s'il ne dit pas lequel, c'est qu'il tient à
 : garder un secret si précieux. Je suis obligé de citer
 si ici quelques mots d'une interview remarquablement
 
-brillante, qu'il a bien voulu accorder à lun de mes
+[p. 75] brillante, qu'il a bien voulu accorder à lun de mes
 confrères. —
 Permettez, a dit notre distingué préfet de police, que je
 garde pour moi seul un renseignement: de cette importance.
@@ -1240,7 +1240,7 @@ connaît à Paris! Voulez-vous que je vous dise: ils ont
 
 dat DEN ANSE : ET ANNEE
 
-À été au-dessous de tout. Mais moi, je vais me couvrir de
+[p. 76] À été au-dessous de tout. Mais moi, je vais me couvrir de
 : gloire, car je sais le secret de M. Lépine, et tel fut l'art
 de mes déductions qu'il ne reste plus à ce magistrat
 qu'une chose à faire: me nommer chef de la Sûreté. Et
@@ -1267,7 +1267,7 @@ Ainsi, fidèle aux enseignements de mes illustres maîtres
 5 en littérature criminelle, Gaboriau, Edgar Poe et Conan
 Doyle, j'arrivai à restreindre le champ de mes investigations.
 Et je découvris d'abord la cour de l'Institut. On eût
-dit d'une prairie, et la plus champêtre. Une herbe abondante y croissait, drue mais courte. Je soupçonne que
+dit d'une prairie, et la plus champêtre. Une herbe [p. 77] abondante y croissait, drue mais courte. Je soupçonne que
 
 le concierge de ce petit parc désert la coupe, à des
 intervalles réguliers, pour donner à manger à ses lapins.
@@ -1301,7 +1301,7 @@ devrait —
 
 Mais enfin, continuai-je, vous n'avez pas été ofliciellement prévenus?
 
-— Officieusement, me répondit M. Pingard avec discrétion, officieusement peut-être avons-nous été pres-! à
+[p. 78] — Officieusement, me répondit M. Pingard avec discrétion, officieusement peut-être avons-nous été pres-! à
 sentis. Maïs nous ne sorymes pas les seuls. Ignorez-vous
 à que tout près de nous, de l'autre côté de la Seine... À
 — N'ajoutez rien, fis-je, j'ai compris: vous faites « aïilusion au square de la cour du Louvre! J'aurais dûy « penser plus tôt. Ne vous formalisez pas si je vous quitte
@@ -1326,7 +1326,7 @@ les Américains, qui sont des gens riches, ont tenu à
 . donner à la République française ma statue en plâtre
 AUTER métallisé, et la métallisation n'a pas tenu, à cause des
 
-intempéries. Je déteins, mon cher monsieur! Mais que
+[p. 79] intempéries. Je déteins, mon cher monsieur! Mais que
 de cela ne vous empêche pas de me dire ce qui vous;
 amène.
 Je lui exposai en peu de mots la mission que j'avais
@@ -1347,7 +1347,7 @@ Le Palais-Royal! m'écriai-je illuminé.
 puisqu'on a démoli les galeries de bois, n'est-il pas je
 juste qu'on les remplace par les bois de justice?
 
-les vaches et l'Académie
+[p. 80] les vaches et l'Académie
 M. Jules Claretie a publié quelque part une anecdote
 . dont la lecture fit sur moi une impression profonde. Il
 s'agit du dictionnaire de l'Académie.
@@ -1376,7 +1376,7 @@ Voilà, n'écriai-je, une Académie française pleine de
 ; délicatesse et de sens commun. Il n'y a rien de plus ri-!
 dicule et plus stupide que de donner des noms de
 
-bêtes aux personnes, Comment s'arrêter sur cette pente,
+[p. 81] bêtes aux personnes, Comment s'arrêter sur cette pente,
 sice n'est pour la remonter par l'escalier de la folie:
 on donnerait des noms de personnes aux bêtes, des
 noms de poissons aux éléphants et des noms d'éléphants
@@ -1404,7 +1404,7 @@ un poisson de mer, qu'elle diffame je ne sais pourquoi,
 ainsi qu'à un mammifère très fréquent à la campagne,
 et auquel, d'accord avec l'Académie, les paysans disent
 
-généralement, quand il se roule dans le purin, qu'il est
+[p. 82] généralement, quand il se roule dans le purin, qu'il est
 bien nommé.
 Je n'y étais plus du tout. Du moment qu'on peut appeler un homme ou une femme de tous ces noms d'ani-:
 meux, pourquoi l'illustre compagnie exclut-elle de ce
@@ -1430,7 +1430,7 @@ du froufrou dans le sens de faire des embarras, n'enregistre-t-elle pas « faire
 dans les enceintes de l'Université. Au collège Rollin,
 où je fis mes études, et même, affirme-t-on, jusque
 
-chez les jésuites de la rue des Postes, il n'est pas A
+[p. 83] chez les jésuites de la rue des Postes, il n'est pas A
 inconnu. ._ —
 Vous me permettrez de croire, protesta M. Gréard!
 avec dignité, que vous calomniez les établissements de
@@ -1461,7 +1461,7 @@ puisque les mots qui servent à parler argot seront sup-
 Je félicitai vivement M. Henri Lavedan de cette idée
 géniale et me dirigeai vers la demeure de M. Anatole 1#
 
-France. Mais je réfléchis en route qu'il valait bien mieux de:
+[p. 84] France. Mais je réfléchis en route qu'il valait bien mieux de:
 
 aller trouver M. Bergeret, son ami et son meilleur lui
 
@@ -1493,7 +1493,7 @@ lostracisme de M. Octave Feuillet. Vous connaissez
 toute l'horreur que j'ai pour les façons de parler violentes et grossières. J'évite de les employer, parce
 qu'elles affaiblissent la pensée. Mais, malgré mes répugnances personnelles, j'aurais été, je crois, obligé de
 
-faire observer à l'Académie que l'énumération des différents sens du mot vache me paraissait indispensable au
+[p. 85] faire observer à l'Académie que l'énumération des différents sens du mot vache me paraissait indispensable au
 salut de la société. a
 — Ceci, murmurai-je, est un aspect de la question (4
 que je n'aperçois pas encore.:
@@ -1520,7 +1520,7 @@ paru fort. Cependant, au lieu de m'en tenir là, je décidai
 d'aller consulter la vache elle-même. On le sait, depuis
 que le jeune hindou Mowgli a fait ses confidences à
 
-! Rudyard Kipling, il n'est plus permis d'ignorer lelangage
+! [p. 86] Rudyard Kipling, il n'est plus permis d'ignorer lelangage
 des bêtes. La vache me reçut fort bien. Du plus loin
 qu'elle m'aperçut elle s'écria:
 ; — Tiens, c'est toi! Comment vas-tu?
@@ -1545,7 +1545,7 @@ Par conséquent le sens dont ne voulait pas M. Octave
 Feuillet a été maintenu. Mais l'histoire contée par
 M. Claretie est jolie tout de même.
 
-une grande calomniée ni:
+[p. 87] une grande calomniée ni:
 M. Baudry d'Asson est arrivé {4
 aujourd'hui à la séance de la.
 Chambre, en brandissant une cas- RME
@@ -1573,7 +1573,7 @@ Jai toujours de la chance: c'était à moi qu'il apparte- +1
 naït de la retrouver! Tout arrive, et il ne faut jamais
 s'étonner de rien; m'efforçant de conserver l'air le plus:
 
-paturellement affable, je me contentai de demander à À
+[p. 88] paturellement affable, je me contentai de demander à À
 cette casserole par quel heureux concours de circonstances j'avais le plaisir de la rencontrer sur le boule-
 è vard Saint-Germain. Elle me répondit, d'une voix
 cuivrée, mais maussade:
@@ -1607,7 +1607,7 @@ M. Doumer, pour remplacer sa sonnette, qui ne fait pas;
 assez de bruit. À ma vue, et aux sons retentissants
 issus de mes côtes de métal, les députés se rappelleront
 
-que leurs paroles ne font pas bouillir la marmite. Et si
+[p. 89] que leurs paroles ne font pas bouillir la marmite. Et si
 quelque jour je succombe au champ d'honneur, si je me
 fêle, on me déposera glorieusement dans un musée,.
 près de l'assiette au beurre, je suppose. Mais je me
@@ -1637,7 +1637,7 @@ les a rétamés? Et pourquoi, par conséquent, les appeler
 spécialement casseroles, de tous les noms qui existent
 dans la langue française? Pourquoi pas « commode
 
-à pourquoi pas « tiroir Pourquoi pas cafetière, bouil-
+[p. 90] à pourquoi pas « tiroir Pourquoi pas cafetière, bouil-
 4 lotte, compotier, arrosoir ou pot-à-tabac? Et, le plus
 fort, c'est que cela vous amuse follement. Avouez-le:
 vous seriez profondément désolés, au fond, qu'il n'y ait
@@ -1665,7 +1665,7 @@ qualités sublimes qui définissent pour vous l'être que
 
 te eu run
 
-ï yous appelez un homme, au lieu de dire: « C'estun
+ï [p. 91] yous appelez un homme, au lieu de dire: « C'estun
 . Homme vous nous l'envoyez. Merci bien! A la fin, si
 vous persistez à encombrer le français de ces métaphôres saugrenues, personne ne saura plus que par- è “4
 ler veut dire. Vous vous promènerez, sans vous y
@@ -1688,7 +1688,7 @@ On a prétendu, murmurai-je, qu'ils allaient faire
 . encore beaucoup de. bouillie pour les chats.
 — Casserole! me cria cette casserole. A ï je
 
-entre quatre grands personnages
+[p. 92] entre quatre grands personnages
 ; Quatre événements en une seae: maine: Un homme politique a
 essayé d'escroquer la Grande Ghar-
 . treuse; un canard « au sang » à
@@ -1707,7 +1707,7 @@ je suis accroupi: donc semblable au Sphinx. Enfin, je
 a suis terrible. Quand j'arrive sur une table, il n'est plus
 d'espoir pour les convives. Car je suis le canardf
 
-dilemme, une bête que Jean de Pathmos, homme cependant plein d'imagination, n'avait pas songé à inventer.
+[p. 93] dilemme, une bête que Jean de Pathmos, homme cependant plein d'imagination, n'avait pas songé à inventer.
 Si les convives ne me mangent pas, ils meurent de
 faim. S'ils me mangent, ils meurent empoisonnés. Et,,
 quand ils sont morts et qu'on commence à me maudire, À
@@ -1736,7 +1736,7 @@ devoir paternel et leur métier, ce sont eux qui m'ont
 faite. Et après m'avoir faite, ils m'ont obligée à traîner
 des choses immorales: des wagons-bars, par exemple,
 
-ou des wagons-suicides, avec plateformes pour décapitation dans les tunnels; et des gens très lourds ettrès
+[p. 94] ou des wagons-suicides, avec plateformes pour décapitation dans les tunnels; et des gens très lourds ettrès
 exigeants, qui ne daignent même pas payer leurs
 
 places: des ministres, des députés, des journalistes. IL
@@ -1771,7 +1771,7 @@ Compagnie: « Pourquoi cette brute de locomotive n'estelle pas allée faire aïl
 Artbur, les torpilleurs n'y arrivent pas. Cette machine-:
 là est plus impertinente qu'un Japonais. »
 
-Quant au Concordat, il continuait à gémir que sa
+[p. 95] Quant au Concordat, il continuait à gémir que sa
 . situation n'était pas tenable, et qu'il voulait s'en aller.
 — Je n'y comprends rien. Il n'y a pas de sphinx qui
 ait jamais posé des énigmes plus ridicules que celles “1
@@ -1798,7 +1798,7 @@ commission parlementaire qui l'a dit. Et cependant,:
 ayant fait revenir M. Lagrave d'Amérique, je l'ai
 dévoré. Je suis à la fois sphinx et chimère, et bien
 
-d'autres choses. Je suis le néant, la folie, la férocité,
+[p. 96] d'autres choses. Je suis le néant, la folie, la férocité,
 la bêtise, le retentissement des mots dans le vide. On
 à ne m'a jamais vu. Et pourtant je mange des hommes.
 — Tout cela n'empêche pas, dit le Canard à la rouennaise, en réfléchissant, que nous avons été les grands
@@ -1813,7 +1813,7 @@ aucune bonne raison pour qu'il n'arrive pas n'importe
 quoi plutôt qu'autre chose, et qui s'en console, pourvu
 que ce qui arrive soit absurde, et prête à la converdu sation.
 
-la sagesse du Taureau
+[p. 97] la sagesse du Taureau
 A Saint-Sébastien, on a tenté de
 faire battre un taureau contre un
 4 » tigre; mais le tigre s'est échappé,
@@ -1840,7 +1840,7 @@ taureau, à force de travailler les côtes de ce pauvre à
 tigre, a fini par défoncer les barreaux de la cage, ce qui
 
 Pierre Mille de
-7 a eu pour résultat de mettre en liberté le tigre, qui alors
+7 [p. 98] a eu pour résultat de mettre en liberté le tigre, qui alors
 s'est efforcé d'exprimer, par des rugissements lamen-!
 tables, le violent désir qu'il éprouvait de revoir les
 rives du Bengale. Au lieu de faire droit à cette requête
@@ -1869,7 +1869,7 @@ raison qu'ils n'y voient pas, étant des animaux nocturnes,
 et que nous, nous y voyons. Voilà pourquoi, quand nous
 rencontrons un tigre entre six heures du matin et sept
 
-1 heures du soir, nous l'assommons bien tranquillement.
+1 [p. 99] heures du soir, nous l'assommons bien tranquillement.
 Au lieu que, après le coucher du soleil, c'est l'inverse
 qui se passe. C'est nous qui n'y voyons plus, et le tigre
 
@@ -1903,7 +1903,7 @@ le tigre fut en liberté.:
 
 Pierre Mile). « …
 
-Et le tigre fut en liberté! Tu m'entends? cet animal qu'on insultait, qu'on rouait de coups, qu'on grillait
+[p. 100] Et le tigre fut en liberté! Tu m'entends? cet animal qu'on insultait, qu'on rouait de coups, qu'on grillait
 vivant avec des fusées, insolemment, parce qu'on
 croyait qu'il n'y avait pas de danger! La grande lumière du ciel le forçait à serrer ses pupilles doulou:
 reuses, il venait d'être éclopé par moi, broyé par moi,
@@ -1939,7 +1939,7 @@ Je me mis à mugir triomphalement sur sable foulé.
 
 l'étrange événement qui suivit. On a prétendu que des
 
-mil La res voulant tuer le tigre, ont atteint par mé- 1 RTE
+[p. 101] mil La res voulant tuer le tigre, ont atteint par mé- 1 RTE
 Le garde une douzaine de ces assistants aflolés. Je suis
 persuadé que c'est le contraire, et que ces soldats dont
 (4 la mission est d'être courageux, ayant voulu, dans leur (LS
@@ -1952,7 +1952,7 @@ inutiles, une petite représentation, meurtrière et bien HQE jou
 organisée, dont vous ferez seuls les frais, ainsi que VAN TAN
 l'exige une saine morale. »
 
-un discours de madame Séverine
+[p. 102] un discours de madame Séverine
 Une trop courte note, égarée dans les journaux, a
 informé le public que madame Séverine avaït prononcé,
 à la distribution des prix de l'école communale de
@@ -1973,7 +1973,7 @@ lecteurs quelques-uns des passages les plus marquants
 de la chaude et vibrante allocution improvisée par
 l'oratrice.
 
-« Est-ce bien moi, mes enfants, moi qui vous parle, A.
+[p. 103] « Est-ce bien moi, mes enfants, moi qui vous parle, A.
 sous ces lambris gothiques, en face de ces armures,
 près de ces oubliettes qui jadis auraient étouffé ma
 voix et ma vie? Ils ont vu Bosquiaux des Armagnacs,
@@ -2005,7 +2005,7 @@ me suis senti cette vocation. Il y a de méchants enfants
 qui font du mal aux animaux: moi, je nourrissais des
 mille-pattes, je faisais l''aumône aux cancrelats, je
 
-favorisais les amours des hannetons, je disais du bien
+[p. 104] favorisais les amours des hannetons, je disais du bien
 des imbéciles pour les défendre d'autres imbéciles. On
 
 se figure que je suis féministe, socialiste, nihiliste. Où
@@ -2041,7 +2041,7 @@ vous n'aurez pas de chance! J'aurai à dire que le gouvernement ne vous paie pas
 la médiocrité de pensée dont ils ne sont pas responsables. Les malheurs de votre vie privée, vos amours,:
 vos divorces m'appartiendront également. Enfin, vous
 
-pouvez songer avec allégresse, mes enfants, que lorsque
+[p. 105] pouvez songer avec allégresse, mes enfants, que lorsque
 vous passerez en cour d'assises, je serai là, et que ceux he:
 d'entre vous qui parviendront jusqu'au bagne auront
 mon attention particulière, et mon inaltérable affection. a
@@ -2131,7 +2131,7 @@ reconstituer une de ces compositions. La voici:
 « obéissant serviteu par conséquent, nous nous gar-
 Une autre preuve de l'utilité des oiseaux est qu'ils
 
-« disant que tout bon douanier doit commencer par
+[p. 108] « disant que tout bon douanier doit commencer par
 « vivre avec les morts. Caron était douanier aux fron-
 « tières d'un État bien connu et très peuplé qu'on à
 « parfois appelé l''Hadès et d'autres fois les Enfers. Les
@@ -2161,7 +2161,7 @@ Ajoutons, que les vivants les plus agréables aux
 « immédiatement à la cantine, et des allumettes bou-
 « gies. Ceux qui tentent de franchir la frontière avec,
 
-à « du blé, de la farine, des pièces d'étoffe ou des instru- à
+[p. 109] à « du blé, de la farine, des pièces d'étoffe ou des instru- à
 . « ments ridicules en fer ou en acier sont de mauvais?
 « plaisants, qui méritent d'être traités en conséquence,
 - « et de payer de lourdes amendes. IL est recomman-
@@ -2192,7 +2192,7 @@ les considérations suivantes:
 « Une autre preuve de l'utilité des oiseaux est qu'ils
 « sont comestibles, pesants, incapables de se mouvoir,
 
-É « et par cette raison exigent pour se transporter d'un
+É [p. 110] « et par cette raison exigent pour se transporter d'un
 « « point à un autre le concours des forts de la Halle.
 ; « Au point de vue de l'histoire naturelle, les oiseaux
 « se divisent en deux grandes classes: celle des oïseaux
@@ -2224,7 +2224,7 @@ Tout porte à croire, si l'on sait réfléchir, que les …
 « scientifique n'échappera sans doute à personne. Ce
 qui confirme d'ailleurs l'opinion que les oiseaux morts.
 
-« sont d'origine végétale, c'est que ceux qui proviennent
+[p. 111] « sont d'origine végétale, c'est que ceux qui proviennent
 « des régions septentrionales, comme les tétras, mettant
 « évidemment beaucoup plus de temps à mürir, n'ar-
 « rivent que quand les autres commencent à manquer.
@@ -2257,7 +2257,7 @@ qui confirme d'ailleurs l'opinion que les oiseaux morts.
 « seaux paraissent d'ailleurs aimer passionnément la
 « société de leurs semblables. Il est bien rare, en effet,
 
-« qu'on les aperçoive autrement que dans de vastes
+[p. 112] « qu'on les aperçoive autrement que dans de vastes
 « paniers, où ils se trouvent rassemblés en grand nom-
 « bre. Ils se racontent alors, avec une incroyable
 « vivacité, des histoires dont nous ne sommes pas encore
@@ -2293,7 +2293,7 @@ qui confirme d'ailleurs l'opinion que les oiseaux morts.
 
 « graphe et du gramophone, instruments infiniment)
 
-techomnés. Cependant il était plus portatif.
+[p. 113] techomnés. Cependant il était plus portatif.
 é « L'autre est le serin. On le peint ordinairement en
 
 É « jaune ou en vert et on lui met un sifflet dans le ventre
@@ -2316,7 +2316,7 @@ des objets peu définissables qu'on aperçoit de temps
 
 « mais les oiseaux qui méritent ce nom.
 
-Inaugurations ; »
+[p. 114] Inaugurations ; »
 
 On a inauguré hier le chemin de
 fer métropolitain de Paris qui est
@@ -2340,7 +2340,7 @@ ne marcheraient pas; mais il y a si longtemps qu'ils « ont accoutumé de ne s'e
 Le concierge n'avait pas l'air content. Ce fut donc avec! à
 les"
 
-plus de froideur, je le crains, que de courtoisie, que
+[p. 115] plus de froideur, je le crains, que de courtoisie, que
 
 . je leur demandai à tous deux ce qu'ils venaient faire.
 
@@ -2379,7 +2379,7 @@ seulement les choses qui n'avaient pas encore commencé À
 à marcher, ou qui n'avaient encore servi à rien, ou qui
 
 ne serviraient jamais à rien, comme par exemple les
-statues, ou le Petit-Palais. Mais du moment qu'on procède à cette solennité pour le Métropolitain, qui a.
+statues, ou le Petit-Palais. Mais du moment qu'on [p. 116] procède à cette solennité pour le Métropolitain, qui a.
 à déjà transporté cinq cent millions de voyageurs, nous
 sommes, croyons-nous, en posture d'exiger qu'on en
 fasse autant pour nous. "0
@@ -2420,7 +2420,7 @@ Et je vis arriver une masse énorme. Elle tenait
 tout le boulevard, débordait sur les demeures, levait
 jusqu'au ciel sa tête pourtant humiliée. C'était Notre
 
-Dame: on ne l'a pas inaugurée depuis le treizième
+[p. 117] Dame: on ne l'a pas inaugurée depuis le treizième
 siècle! Quelque chose mugit affreusement dans les
 entrailles de la terre; et je crus qu'un volcan pleurait.;
 C'étaient les catacombes: on ne les a pas inaugurées.
@@ -2450,7 +2450,7 @@ Vraiment? fis-je inquiet et respectueux. Qui donc
 — Ne me reconnaissez-vous point? dit-elle; je suis la
 guillotine. :
 
-le Fantôme et les Élections
+[p. 118] le Fantôme et les Élections
 On ne peut se figurer que difficilement combien il me
 fut désagréable, lorsqu'à quatre heures du matin, cos- à
 tumé en garde national, je revins du bal Gavarni, de
@@ -2470,7 +2470,7 @@ en mon absence, continuai-je; vous n'avez une fois,
 déux fois, trois fois pas le droit de venir m'ennuyer!;
 Une fois, parce que je ne suis pas costumé en lord
 
-Byron, mais en garde national: que lord Byron reçoive
+[p. 119] Byron, mais en garde national: que lord Byron reçoive
 des fantômes, c'est tout naturel; mais pour un g&fde
 . national, c'est contraire aux usages, à la couleur locale
 et au sens commun. Deux fois, parce qu'il est trop tard: “4
@@ -2504,7 +2504,7 @@ ment. Il paraît que les morts votent presque toujours:
 
 STE RES à
 
-contre le gouvernement, malgré ce qu'on croit à tort là
+[p. 120] contre le gouvernement, malgré ce qu'on croit à tort là
 à dans le public, et que le ministère n'a aucun motif,
 en raison de notre attitude, de nous être agréable.
 ù Mais justement, si ça continue — et c'est ce que ce haut
@@ -2533,7 +2533,7 @@ nous avons le plus énergiquement exprimées de notre
 vivant. Par exemple, voilà Allan Kardec, le fondateur
 du spiritisme. Il n'a plus qu'un désir dans l'autre monde,
 
-cest de voter pour M. Paulin Méry. Eh bien, on lui fait à
+[p. 121] cest de voter pour M. Paulin Méry. Eh bien, on lui fait à
 toujours donner sa voix au candidat anticlérical: ce
 n'est pas juste! La plupart des fédérés de la Villette-:
 Combat sont forcés par leurs représentants de voter à
@@ -2568,7 +2568,7 @@ rien n'est plus simple et plus juste. Vous pouvez être
 assuré que je donnerai la plus grande publicité à cette À
 car À :
 
-proposition. Elle sera, n'en doutez pas, discutée pendant
+[p. 122] proposition. Elle sera, n'en doutez pas, discutée pendant
 la prochaine législature.
 
 — Et, fit le fantôme avec un sourire de triomphe,
@@ -2584,7 +2584,7 @@ mais éligibles!
 Sur ces derniers mots, qui me laissèrent anéanti, il
 disparut.
 
-Un accident assez grave vient À
+[p. 123] Un accident assez grave vient À
 d'avoir lieu authéâtre des Variétés.
 lienne d'Alençon ont été blessés.
 : — On croit que l'affaire Dreyfus de
@@ -2606,7 +2606,7 @@ feuillues comme des tiges de maïs, offre un abri commode aux personnes malveill
 perdre leur poudre en tirant de trop loin. On devrait
 toujours faire fouiller ces plantations par des éclaireurs.
 
-C'est à quoi pensa, un peu tard, le général -Henriquez
+[p. 124] C'est à quoi pensa, un peu tard, le général -Henriquez
 ù Alvaro: il avait déjà une douzaine d'hommes par
 terre.
 Presque dans le même temps, une voix le somma de
@@ -2635,7 +2635,7 @@ composé de vils conservateurs.
 Cette observation ayant paru juste au colonel Carvajal Ceron, celui-ci présenta galamment ses excuses
 pour la douzaine d'alliés possibles qu'il venait de faire À
 
-passer de vie à trépas. Elles furent acceptées avec
+[p. 125] passer de vie à trépas. Elles furent acceptées avec
 . grâce, et l'on résolut d'attendre le courrier qui devait
 apporter les journaux de Colon. Le Tiempo, en général
 . bien informé, ne manquerait pas de jeter la lumière sur; À
@@ -2664,7 +2664,7 @@ quitter.
 Mais don Francisco Carvajal dit tout à coup:
 — Il y a toute une colonne de nouvelles de France!
 
-.. Un accident aux Variétés: sept acteurs blessés,
+.. [p. 126] Un accident aux Variétés: sept acteurs blessés,
 dont Lassouche et six actrices. SAR
 — Lisez, au nom du ciel, lisez! s'écria le général
 Alvaro.
@@ -2692,7 +2692,7 @@ de La Tour, qui pose pour la tête et le buste chez les
 artistes. Dans quelques jours, elle sera sur pied.
 Les deux armées respirèrent. Mais elles poussèrent
 
-un grand gémissement en apprenant que mademoiselle
+[p. 127] un grand gémissement en apprenant que mademoiselle
 Angèle Delys avait deux d'une jambe cassés.
 L'alferez Ruiz Tavilla, le soldat l'Arbolanche et le!
 péon Najera-le-Bossu prirent la parole ensemble pour
@@ -2722,7 +2722,7 @@ pas moi qu'elle appelait.
 car j'ai pris douze inscriptions à la Faculté de droit, à
 place du Panthéon. Mais ce n'est pas moi qu'elle appelait. —
 
-Je la connaissais, pleura Ostrapolski. Je la vis
+[p. 128] Je la connaissais, pleura Ostrapolski. Je la vis
 deux jours avant l'arrêté d'expulsion que prit contre
 moi le ministère de l'intérieur, après ma première »
 bombe. Je n'avais que seize ans, et ce n'est pas moi
@@ -2749,7 +2749,7 @@ des deux a lâché l'autre. Mais on croit que l'affaire
 Dreyfus va recommencer.
 Longlemps, ceux qui l'avaient écouté restèrent muets, à
 
-let tout pâles. Tout à coup, le géñéral Alvaro courut à
+[p. 129] let tout pâles. Tout à coup, le géñéral Alvaro courut à
 — Jetez vos armes! RÉRERE
 le regardèrent avec stupeur, ne comprenant pas
 — Jetez vos armes, criat-il, jetez vos cartouches,
@@ -2761,7 +2761,7 @@ occuper des nôtres! C'est la paix de la Colombie, la
 mondé, car le monde n'aura plus une minute à lui: il A
 faudra qu'il lise les nouvelles de France. EN
 
-; le chien qui parle
+; [p. 130] le chien qui parle
 Pour savoir si vraiment M.Syve- « ton a pu se suicider en se mettant
 la tête sur un fourneau à gaz, les
 médecins experts se sont transportés au domicile du défunt, à
@@ -2784,7 +2784,7 @@ dogue bâtard qui n'avait jamais eu de maître, quêtant
 du pain et des à la porte des casernes, du sucre à la
 terrasse des brasseries, et même des dragées aux bap-
 
-_têmes, à la porte des églises, Fouillot, dit Albert, dédai_gnait de faire un seul mouvement. Replié sur lui-même,
+_têmes, [p. 131] à la porte des églises, Fouillot, dit Albert, dédai_gnait de faire un seul mouvement. Replié sur lui-même,
 il préparait ses crocs: plus instruit de son sort que ses
 compagnons, il ne désirait plus rien, que mordre un bon
 coup avant de mourir. Au-dessus d'eux, contre le mur;
@@ -2813,7 +2813,7 @@ loin que le bout de son museau, dit à Fouillot
 — Pourquoi les as-tu mordus? Ils sont venus pour
 nous tirer de la fourrière.:
 
-Lizzie ajouta : : —
+[p. 132] Lizzie ajouta : : —
 
 Moi j'aime déjà celui-là!
 Elle désignait celui qui avait l'air d'être le chef des
@@ -2845,7 +2845,7 @@ idiote. Celui de gauche, sur le siège d'arrière, qui est
 un chimiste, vient de dire que nos globules sanguins
 ne sont pas faits comme les leurs, et que, par conséquent, l'oxyde de carbone doit agir différemment sur
 
-eux et sur nous. Maïs ne croyez pas que cela les empêche de nous assassiner!
+[p. 133] eux et sur nous. Maïs ne croyez pas que cela les empêche de nous assassiner!
 Tout à coup, il ricana plus fort.:
 ._ — sont en train de s'étonner, dit-il, qu'un journaliste, croyant faire un paradoxe, ait fort approché de
 la vérité en disant que c'était Bidegain qui avait tué ce
@@ -2871,7 +2871,7 @@ confiante. La rudesse calleuse du chimiste en fut attendrie. « Au moins, lui di
 pas! » Et tirant d'un étui un petit objet brillant, il lui
 fit, tout en la caressant, une injection de morphine.
 
-- Une femme entra, en grand deuil. Elle se sentait
+[p. 134] - Une femme entra, en grand deuil. Elle se sentait
 
 entourée de menaces et de soupçons. Quand elle cédait
 JA, à l'angoisse qui l'étreignait depuis des jours, les gens.
@@ -2907,7 +2907,7 @@ Peu après, il expira.
 
 .
 
-aui traite de l'Amour, tout simplement
+[p. 135] aui traite de l'Amour, tout simplement
 Madame Ménard, sœur de madame Syveton, a écrit, on le sait,
 au concierge Jondeau des lettres
 fort enflammées. Depuis que ce
@@ -2933,7 +2933,7 @@ car je quitte cette maison-ici; et demain monsieur ne
 me verra plus.
 M. Paulin Costepierre, de l'Académie des inscriptions
 
-; et belles-lettres, professeur au Collège de France, Ai
+; [p. 136] et belles-lettres, professeur au Collège de France, Ai
 un homme simple et bon. Cependant il fit la grimace.
 « Me voilà, songea-t-il, obligé de donner de nouvelles.
 
@@ -2981,7 +2981,7 @@ elle supprimera la plus grande partie de l'histoire, et
 les programmes en seront heureusement allégés. »
 PRE Or, une opération d'esprit assez semblable le portait
 
-soupçonner que les hommes capables de se précipiter
+[p. 137] soupçonner que les hommes capables de se précipiter
 . d'eux-mêmes dans les orages de la passion sont infiniment rares. « Le mariage, songeait-il, a été institué par A
 les sociétés justement parce que, si par malheur on
 laissait les deux sexes à eux-mêmes, ils demeureraient
@@ -3010,7 +3010,7 @@ ter chez let locataires du second. Plus qu'un feu de À
 cheminée: le tapis du salon s'est enflammé, il est tout
 rouge! Courez à l'avertisseur, l'avertisseur des pompiers ! —
 
-Je ne sais pas où il est, l'avertisseur! dit M. Coste
+[p. 138] Je ne sais pas où il est, l'avertisseur! dit M. Coste
 pierre effaré. —
 Eh bien, j'y vais moi-même. Gardez la loge!
 Il partit en courant. M. Paulin Costepierre, de l'Aca=
@@ -3038,7 +3038,7 @@ première dit en riant:
 à L'autre ne lui dit rien du tout, mais le regarda fort
 étrangement. De sa vie M. Costepierre n'avait été
 
-regardé de la sorte. Il en ressentit un grand trouble,
+[p. 139] regardé de la sorte. Il en ressentit un grand trouble,
 dont il n'aurait pu dire la cause.
 La grande brune prit sa main, pour faire amitié sans:
 doute. Maïs jamais on ne lui avait pris la main de cette
@@ -3070,7 +3070,7 @@ confusion. Parfois, il ne peut se défendre de les évoquer.
 L'unité de sa vie est rompue: c'est un grand malheur
 pour un homme de cinquante-trois ans.
 
-_. Cette situation, pleine d'angoi es et de délices, prit
+_. [p. 140] Cette situation, pleine d'angoi es et de délices, prit
 12088 0 per l'arrivée des pompiers. Le et
 les accompagnait. M. Paulin Costepierre FRE tro
 complètement hors de lui-même pour ne pas lui faire
@@ -3083,7 +3083,7 @@ certaines aventures a produit l'effet le plus imprévu:
 nous avons remplacé les tziganes. Je n'y tiens plus. Et
 TER Cest pourquoi, à mon grand regret, j'ai envoye MA
 
-la vérité sur l'Agrach et l'Agrachien
+[p. 141] la vérité sur l'Agrach et l'Agrachien
 à La police a arrêté, aux environs; de
 du Mont-Valérien, un étrange vagahond qui parle une langue que SE
 nul ne connait, et à laquelle il
@@ -3109,7 +3109,7 @@ pièces par une police et une magistrature dénuées de
 scrupules, se déguise une illustre personnalité, dont on
 a voulu cacher le nom au public aveuglé.; À
 
-Nous intéresserions passionnément nos lecteurs si
+[p. 142] Nous intéresserions passionnément nos lecteurs si
 nous leur faisions savoir à quelles difficultés matérielles,
 à quels obstacles politiques nous nous sommes heurtés.
 à au cours de notre enquête. Mais nous dédaignons ces”
@@ -3139,7 +3139,7 @@ qu'il avait perdu à la Bourse une quarantaine de mil
 lions qui n'étaient pas à lui, il fallait le relâcher immé-"
 diatement; mais que s'il se contentait de n'avoir pas le
 
-sou, cet individu devait être considéré comme très A
+[p. 143] sou, cet individu devait être considéré comme très A
 suspect et l'arrestation maintenue,
 L'inconnu fut donc, au bout de deux ou trois jours, “1
 conduit devant un juge d'instruction. Il n'avait pas À
@@ -3170,7 +3170,7 @@ loucherbem, dont le regretté Marcel Schwob fit, il y a quelques
 années, une savante étude. Mais il est ici mélé de quelques mots
 empruntés à l'ancien argot de la Cour des Miracles. À
 
-Le prisonnier fit un geste d'horreur et protests
+[p. 144] Le prisonnier fit un geste d'horreur et protests
 — Les laventurmuches colonialduco alteqbi et Iyni « 5 quemençudi rouvertuches, lournironfez une liversiondem
 
 Jabomaicheux lationalèsmuche. Loufoc! (1) 2)
@@ -3216,7 +3216,7 @@ ment ouvertes, fourniront une diversion au problème social et un
 réaction l'âme de l'armée, représente pour moi le véritable amour,
 de patrie.
 
-Il fut impossible à ce moment de ne pas remarquer
+[p. 145] Il fut impossible à ce moment de ne pas remarquer
 Jindignation du prévenu. Ce fut avec un accent de #0
 fureur qu'il s'écria: Eux
 — Le Boitard listilleduche lonsem soirne leninvdure
@@ -3246,7 +3246,7 @@ ancienne.
 Personne ne le sait plus.
 « Le Temps distille son noir venin contre la splendeur de la
 
-tot fous m'épouvantez! ige. Qui en eflet sait
+[p. 146] tot fous m'épouvantez! ige. Qui en eflet sait
 LA — Le concierge de l'École normale, at-être, suggé
 ‘es On manda ce fonctionnaire. Il accourut.
 Het 14 prisonnier, il fit un geste de surprise; mais se contenant
@@ -3257,7 +3257,7 @@ singulier événement: M. Jaurès avait imaginé de parler
 une langue que personne ne comprend, pour pouvoir
 RAR A s'expliquer enfin sur la question du patriotisme.
 
-FAUNE"
+[p. 147] FAUNE"
 
 Les choses que je vais dire se passent quelques
 années en avant. J'entends qu'elles ne sont pas encore
@@ -3283,7 +3283,7 @@ bond hardi les conceptions surannées du collectivisme
 occidental, les exilés d'hier, devenus à cette heure les
 conseillers écoutés du peuple, entreprirent la réalisation
 
-d'un large programme de communisme libertaire. Dans
+[p. 148] d'un large programme de communisme libertaire. Dans
 la mémoire des Slaves, cette étonnante et brusque flo-
 - raison de nouveautés prit un nom. Elle fut appelée « le
 grand printemps russe ». Aux Pâques, les hommes restés
@@ -3314,7 +3314,7 @@ de terre, subirait des assauts.:
 Il ne se trompait pas. On apprit bientôt qu'une
 puissance, demeurée monarchique, s'inquiétait déjà, et.
 
-peut-être à juste titre, de la formidable force d'expansion — et d'explosion — qu'allait posséder ce peuple de
+[p. 149] peut-être à juste titre, de la formidable force d'expansion — et d'explosion — qu'allait posséder ce peuple de
 comme certaines sociétés d'insectes, avec ses travail-:
 leurs spécialisés et heureux, producteurs de nourriture,
 constructeurs d'engins, soldats peut-être intellectuelle-
@@ -3339,7 +3339,7 @@ ligues nationalistes et réactionnaires de Paris et du territoire entier s'agita
 crier: « À bas l'alliance! A bas la Russie! » Elles se;
 plaignaient que les chefs du mouvement en Russie Et
 eussent, non pas emprisonné — ils avaient supprimé la à
-prison — mais « mis hors d'état de nuire dans une enceinte fortifiée un assez bon homme, bien que d'idées
+prison — mais « mis hors d'état de nuire dans une [p. 150] enceinte fortifiée un assez bon homme, bien que d'idées
 un peu arrêtées, M. Pobiedonostzef, ancien président du
 Saint-Synode. Par des listes couvertes de signatures,
 elles exigeaient qu'il fût immédiatement relâché, au
@@ -3371,7 +3371,7 @@ un dernier effort peut-être, de la France de Kléber et de
 Hoche contre les successeurs actuels des meurtriers de
 Marceau. Et ce peuple, ce peuple qu'un vieil adversaire …
 
-de la France héroïque se préparait à écraser, le lien
+[p. 151] de la France héroïque se préparait à écraser, le lien
 . sacré d'un serment solennel l'unissait à nous! Il somma
 
 le ministre des affaires étrangères de dire comment
@@ -3399,7 +3399,7 @@ doucement que si, en janvier 1905, il était parvenu
 nous n'approuvions point!
 
 2-0
-Lequel des deux?..
+[p. 152] Lequel des deux?..
 d'exil et l'arrêté d'expulsion pris
 HEAR contre le prince Kropotkine a été
 rapporté.
@@ -3422,7 +3422,7 @@ HER — Sans doute, songeait-il, M. Déroulède va me serrer
 la main, et ce doit être un grand honneur pour moi:
 Puis il me donnera une médaille à son effigie, comme il;
 
-se a déjà fait pour ses admirateurs de Belfort, en disant: «
+se [p. 153] a déjà fait pour ses admirateurs de Belfort, en disant: «
 « C'est ma çarte de visite en métal. »
 &Il faudra que je regarde bien si cette effigie est.#
 ceinte d'une couronne: en vérité cela ne m'étonnerait 3 de
@@ -3454,7 +3454,7 @@ démonstration. »
 Le train s'arrêta, La direction des regards, chez les ni
 agents et la petite délégation qui attendait sur le quai,
 
-lui désignèrent le personnage qu'il était venu saluer:
+[p. 154] lui désignèrent le personnage qu'il était venu saluer:
 sans pompe il descendait d'un wagon de troisième
 classe.
 C'était un homme pas bien grand, chauve, avec une
@@ -3491,7 +3491,7 @@ que l'Angleterre. Et on ne prendrait pas un fusil, et
 on ne se ferait pas tuer pour ce pays-là, on n'essayerait
 pas de réagir contre un autre: celui qui depuis trente
 
-ans nous a valu, et à valu à l'Europe d'être où nous en
+[p. 155] ans nous a valu, et à valu à l'Europe d'être où nous en
 sommes et où elle en est! (1):
 — Ah!s'écria M. Léger, que votre retour était nécessaire! Nul, depuis bien longtemps, n'avait prononcé
 des paroles si braves et si chaleureuses. On ne nous
@@ -3520,7 +3520,7 @@ chouans et de vos chauffeurs. Et quand le peuple a
 (à) Ces paroles sont empruntées à une lettre que M. Kropotkine
 écrivit au Temps.
 
-triomphé, on les retrouve, essayant de fuir, déguis ésen
+[p. 156] triomphé, on les retrouve, essayant de fuir, déguis ésen
 femmes, et cachant sur leur peau sale les bijoux qu'ils
 Ce dernier fait, protesta M. Léger, malgré son.
 ï ÉVAArEL respect mêlé à cette heure d'un peu d'épouvante, me
@@ -3535,7 +3535,7 @@ vous parlez, même de nom. Je n'appelle Pierre Kropot-
 HER kine. Et je suis un homme très doux. 5100
 De NES
 
-l'École du Plein-Air
+[p. 157] l'École du Plein-Air
 .… « Avant de se séparer, le Parlement a voté, sur la FRE,
 proposition de M. Dujardin-Beaumetz, sous-secrétaire Six
 d'État aux beaux-arts, les fonds nécessaires pour la RAD
@@ -3560,7 +3560,7 @@ penses dont le besoin se faisait sentir.
 Quoi qu'il en soit, nous pouvons dès maintenant aflir-:
 LES me :
 
-mer que toutes les mesures ont été prises pour que
+[p. 158] mer que toutes les mesures ont été prises pour que
 l'École du Plein-Air soit véritablement digne de son
 nom. Rendons au public le service de le renseigner
 pleinement à cet égard.:
@@ -3596,7 +3596,7 @@ sera contigu à ce monument. Ce sera un terrain vague,
 aux aspects artificiellement incultes, sauf pour un hectare qui sera soigneusement et régulièrement labouré,
 de façon que deux figurants y puissent en toute saison
 
-représenter au naturel l''Angelus de Millet, lequel devra
+[p. 159] représenter au naturel l''Angelus de Millet, lequel devra
 
 , être copié tous les trois jours par tous les élèves, sans
 
@@ -3635,7 +3635,7 @@ Notons également — comment pourrions-nous l'oublier!
 — une réduction élégante et précise du lac de Nemi à
 qu'illustrèrent déjà les brosses de l'immortel Corot.
 
-Des négociations viennent d'être engagées à ce sujet:
+[p. 160] Des négociations viennent d'être engagées à ce sujet:
 par notre diplomatie avec le gouvernement italien. à
 Tout porte à espérer qu'elles réussiront, nos rapports
 avec la nation sœur ne laissant plus, comme on sait,
@@ -3665,7 +3665,7 @@ arc-en-ciel, un jeu d'éclairs assortis, un endroit où on
 fera pleuvoir, un endroit où il fera beau, un endroit où
 ça sera le matin, un endroit ou ça sera le soir, divers
 : nuages, brumes, brouillards et bruines, une tempête, il
-deux petites brises, un coup de vent. L'école du Plein-
+deux petites brises, un coup de vent. L'école du [p. 161] Plein-
 
 Air ayant été déclarée personne civile et d'utilité publi- 5 #1
 . que, on peut espérer que les dons et legs de personnes
@@ -3696,7 +3696,7 @@ pêtres seront chargés de les arrêter et de les conduire ANS
 au violon s'ils sont jamais rencontrés, dans un champ #1
 ou au coin d'un bois, se livrant à leur coupable industrie. de.
 
-le nouveau livre de la Jungle
+[p. 162] le nouveau livre de la Jungle
 M. l'abbé Delarue, desservant de
 la petite paroisse de Chatenay,
 près d'Étampes, a disparu depuis
@@ -3719,7 +3719,7 @@ fût, sans perdre une minute, envoyé dans la région « d'Étampes. Ce jeune ho
 rompu à tous les sports, devra nous rendre compte,
 sans jamais omettre un seul détail, des événements sin
 guliers dont cet arrondissement est le théâtre depuis la
-disparition de l'abbé Delarue. Avant toutes choses, estil besoin de le dire, il lui a été recommandé de s'attacher aux pas de l'hyène qu'un de nos confrères vient
+disparition de l'abbé Delarue. Avant toutes choses, estil besoin de le dire, il lui a été recommandé de [p. 163] s'attacher aux pas de l'hyène qu'un de nos confrères vient
 d'engager comme collaborateur, de ne la quitter ni jour
 ni nuit, et de tenir un registre exact et complet de ses
 
@@ -3771,7 +3771,7 @@ mue j'attendais, en:ai l'Étampes, les à
 qu'une hyène
 te chacals ont été
 
-immédiatement làchés dans la campagne et paraissent
+[p. 164] immédiatement làchés dans la campagne et paraissent
 pleins d'ardeur. Ils ont déjà failli mettre en pièces le
 professeur Dêvah, qui était en train de manger de la
 terre, suivant son habitude invétérée, dans les environs
@@ -3800,7 +3800,7 @@ antilope bleue. C'est l'ancien sorcier, le gang'a préféré. À
 de Behanzin, que nous envoie gracieusement ce roi en
 exil. Il est guidé dans ses recherches par le grand
 
-serpent sacré d'Abomey, magnifique boa qu'il tient par
+[p. 165] serpent sacré d'Abomey, magnifique boa qu'il tient par
 . la queue. Tous les quarts d'heure il s'arrête pour danser RER
 la danse du vaudou. Nous prenons tous des notes, et on ES
 le photographie au magnésium.
@@ -3829,7 +3829,7 @@ table; le condor venait d'enlever le chien du sous-préfet.
 « On annonce l'arrivée de madame de Thèbes, de
 vingt-sept fakirs hindous, de quarante-troïis hodjas:
 
-turcs, de la confrérie des Aïssaouas, au grand complet,
+[p. 166] turcs, de la confrérie des Aïssaouas, au grand complet,
 d'un mage esquimau, et de Papus.; 2 ne.
 « Le boa du sorcier dahoméen a déjà découvert une
 foule de choses: dix-neuf poules, plusieurs dindons,
@@ -3857,7 +3857,7 @@ rapport reçu par le ministre de l'intérieur et dont voici
 : les termes
 « L'accumulation des mages noirs et de toutes les
 
-couleurs, ainsi que de tous les sexes, et d'animaux à
+[p. 167] couleurs, ainsi que de tous les sexes, et d'animaux à
 féroces lâchés en liberté sur une superficie assez large À
 du territoire français, constitue un danger publie. Ces: "4
 mages se livrent, dans les bourgs et dans les campagnes, à À
@@ -3870,7 +3870,7 @@ d'instruction, charger du soin des enquêtes judiciaires
 des animaux plus ou moins sauvages, non assermentés, É a
 et qui n'ont aucune teinture appréciable de droit cri- #3
 
-l'Empereur FES
+[p. 168] l'Empereur FES
 M. Jacques Lebaudy vient de se
 proclamer empereur du Sahara.
 les journaux, août 1905
@@ -3895,7 +3895,7 @@ les garçons de bureau qui viendront lui demander sa
 copie, et ceux de ses confrères qui voudront lui sou- -
 mettre humblement une observation. de
 
-Dès ce matin, à la première heure, nous nous sommes: 1 il
+[p. 169] Dès ce matin, à la première heure, nous nous sommes: 1 il
 rendu chez lui. Hâtons-nous de le dire, il nous a reçu Ta
 avec la dignité la plus affable. Il y avait de la race FAR à
 dans la façon dont il nous a lui-même ouvert sa porte. 7.748
@@ -3927,7 +3927,7 @@ fait contre moi. On me reproche d'avoir constitué mon
 empire avant que celui-ci ait été reconnu par les grandes
 puissances. Ce n'est pas sérieux! Voyez le prince de
 
-Bulgarie. Il a régné je ne sais combien d'années, avant:
+[p. 170] Bulgarie. Il a régné je ne sais combien d'années, avant:
 d'être reconnu par les puissances. Est-ce que ça lui a
 
 jamais nui, même auprès des femmes? »
@@ -3964,7 +3964,7 @@ ARTICLE 2. — Peuples, respectez la propriété individuelle! Que la propriét�
 à comme elle l'est à votre Empereur. Votre Empereur se
 réserve seulement le droit exclusif de fabriquer le
 
-tabac, les allumettes, et par analogie directe, tout
+[p. 171] tabac, les allumettes, et par analogie directe, tout
 ce qui brûle, c'est-à-dire le pétrole, l'alcool, les bou-
 _gies, le charbon de bois et le charbon de terre, qu'il
 tirera lui-même des mines. Et puisqu'on brûle du
@@ -4012,7 +4012,7 @@ Ce “a, TES
 Fait en notre Palais-Palace-Konak-Sérai de Néphélo-
 A Le 20 Dante 119 du calendrier positiviste. Late
 
-Nous allons les rendre fous ROME
+[p. 173] Nous allons les rendre fous ROME
 : Le roi Sisowath, successeur de RÈRE
 les journaux, 1906
 L'histoire que je vais vous raconter se passe avant, La
@@ -4035,7 +4035,7 @@ du front, et frappant de ce front la terre, trois fois au
 début de l'audience, et trois fois à la fin. Mais c'étaitun
 très pauvre homme. ARE TRES
 
-Les mantri, qui sont les ministres, les amrat, qui sont
+[p. 174] Les mantri, qui sont les ministres, les amrat, qui sont
 
 les conseillers, les eriddha, qui sont les anciens, avaient.
 dit à son prédécesseur: O toi qui es élevé parmi les
@@ -4070,7 +4070,7 @@ son voyage.
 
 La traversée dura près d'un mois. Le navire passa
 
-non loin de trois rochers, qui sont le Taureau, la Vache
+[p. 175] non loin de trois rochers, qui sont le Taureau, la Vache
 et le Veau, et indiquent aux navigateurs la route qu'il #2
 faut suivre aux abords de la Corse. Peu après, on vit
 Marseille. Le cœur de Sisowath devint douloureux!
@@ -4137,7 +4137,7 @@ fut dans le port. Le roi Sisowath, assez inquiet,
 cendit les premières marches de échelle qui le dev
 conduire du pont Sur le quai. Ce quai était noir
 
-monde. Dix mille personnes, le chapeau à la main,
+[p. 177] monde. Dix mille personnes, le chapeau à la main,
 saluaïent, saluaient, saluaient. Et l'envoyé du ministre
 ! saluait. Et le préfet saluait. Et les pavillons saluaient.
 C'était la salutation universelle, FEV il

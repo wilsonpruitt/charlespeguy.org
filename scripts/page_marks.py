@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""Write the printed page numbers into the French pieces as `[p. 17] `, placed just before
+the first word of that page, and the matching scan addresses into src/data/page-scans.json.
+
+Needs raw/ia/page-map.json (scripts/page_map.py). A page whose number or starting place is not
+certain gets NO mark: a gap in the numbers is honest, a guess is not. Safe to re-run: old marks
+are taken out first. Taking the marks out gives back the text exactly; that is checked on disk.
+Dry run by default; --apply writes.
+"""
+import sys
+from page_map import *
+PC = ROOT + '/src/content/pieces/'
+MARK = re.compile(r'\[p\. (?:\d+|[IVXLC]+)\] ')
+
+def roman(n):
+    s = ''
+    for v, r in ((100,'C'),(90,'XC'),(50,'L'),(40,'XL'),(10,'X'),(9,'IX'),(5,'V'),(4,'IV'),(1,'I')):
+        while n >= v: s += r; n -= v
+    return s
+ROMAN = {roman(i): i for i in range(1, 300)}
+
+def add_roman(M):
+    """Prefaces numbered I, II, III: accept a page when two or more pages within six leaves agree with it."""
+    for v in M:
+        L = [p for p in M[v] if p['num'] is None]; val = {p['leaf']: ROMAN.get((p['raw'] or '').strip().upper()) for p in L}
+        for p in L:
+            votes = collections.Counter(val[q] - q for q in range(p['leaf']-6, p['leaf']+7) if val.get(q))
+            if not votes: continue
+            off, n = votes.most_common(1)[0]
+            if n >= 3 and n > .7 * sum(votes.values()) and p['leaf'] + off > 0: p['num'], p['rom'] = p['leaf'] + off, roman(p['leaf'] + off)
+
+def lis(v):
+    best = [1]*len(v); prev = [-1]*len(v)
+    for i in range(len(v)):
+        for j in range(max(0, i-60), i):
+            if v[j] < v[i] and best[j]+1 > best[i]: best[i], prev[i] = best[j]+1, j
+    i = max(range(len(v)), key=best.__getitem__); out = []
+    while i >= 0: out.append(i); i = prev[i]
+    return out[::-1]
+
+def spot(b, at):
+    """Nearest safe place: never inside a word, a tag, a link target or before an opening mark's partner."""
+    while 0 < at < len(b) and re.match(r"[\w'’\-]", b[at-1]) and re.match(r"[\w'’\-]", b[at]): at += 1
+    while at < len(b) and not b[at-1:at].isspace() and at and not b[at].isspace() and b[at] in '.,;:!?»)*_”"': at += 1
+    while at < len(b) and b[at].isspace(): at += 1
+    while at and b[at-1] in '*_«"“‘(\u00a0\u202f—': at -= 1
+    return at
+
+def main(apply):
+    M = json.load(open(IA + 'page-map.json')); add_roman(M); by = collections.defaultdict(list)
+    for v in M:
+        for p in M[v]:
+            if p['piece'] and p['at'] is not None and p['num'] is not None and not p['absent']: by[p['piece']].append(p)
+    scans, n, dropped, odd = {}, 0, [], []
+    for k, L in sorted(by.items()):
+        L.sort(key=lambda p: p['leaf']); keep = set(lis([p['at'] for p in L]))
+        dropped += [(k, p['num']) for i, p in enumerate(L) if i not in keep]; L = [p for i, p in enumerate(L) if i in keep]
+        ok = []
+        for i, p in enumerate(L):   # a number that agrees with neither neighbour is a stray
+            near = [q for q in L[max(0, i-2):i] + L[i+1:i+3]]
+            if not near or any(q['num']-p['num'] == q['leaf']-p['leaf'] for q in near) or len(L) < 3: ok.append(p)
+            else: dropped.append((k, p['num']))
+        f = PC + k + '.fr.md'; head, body = body_of(f)
+        spots = {}
+        for p in ok:
+            s = spot(body, p['at'])
+            if abs(s - p['at']) > 40 or s >= len(body) or s in spots: dropped.append((k, p['num'])); continue
+            spots[s] = p
+        out, last = [], 0
+        for s in sorted(spots): out += [body[last:s], f"[p. {spots[s].get('rom') or spots[s]['num']}] "]; last = s
+        new = ''.join(out) + body[last:]
+        assert MARK.sub('', new) == body, k
+        for m in MARK.finditer(new):
+            if m.start() and not new[m.start()-1].isspace(): odd.append((k, new[max(0, m.start()-15):m.end()+15]))
+        scans[k] = {'vol': ok[0]['vol'], 'n': [spots[s]['n'] for s in sorted(spots)]} if ok else None
+        n += len(spots)
+        if apply:
+            open(f, 'w', encoding='utf-8').write(head + new)
+            assert open(f, encoding='utf-8').read() == head + new and body_of(f)[1] == body, k
+    scans = {k: v for k, v in scans.items() if v}
+    if apply: open(ROOT + '/src/data/page-scans.json', 'w').write(json.dumps(scans, separators=(',', ':')).replace('},"', '},\n"') + '\n')
+    print(f'{n} pages marked in {len(scans)} pieces; {len(dropped)} left unmarked as doubtful', dropped[:12])
+    print('marks not after a space', len(odd), odd[:12])
+
+if __name__ == '__main__': main('--apply' in sys.argv)

@@ -7,7 +7,7 @@ author: charles-peguy
 isAvertissement: false
 wordCount: 13445
 ---
-Nos anciens abonnés savent quelles annonces nous
+[p. 29] Nos anciens abonnés savent quelles annonces nous
 publions habituellement. Nous ne nous vantons pas
 d'annoncer tout ce qui se fait à Paris et dans le monde,
 parce que cela dépasserait nos intentions. Nous ne supposons pas que l'abonné soit plus que nous un homme
@@ -28,7 +28,7 @@ commérages de quartier. Nous voulons espérer que les
 rivalités renaissantes ne seront jamais de misérables
 concurrences bourgeoises.
 
-Nous annonçons les institutions, les publications et les
+[p. 30] Nous annonçons les institutions, les publications et les
 œuvres qui nous paraissent devoir intéresser nos
 abonnés, sans demander aux auteurs, aux éditeurs, aux
 initiateurs ni leur avis ni leur finance. Nos annonces
@@ -50,7 +50,7 @@ Les personnes amies du travail bien fait remarqueront
 l'art avec lequel nos collaborateurs les ouvriers compositeurs, le metteur en pages et le prote ont résolu la
 difficulté.
 
-ÉCOLE
+[p. 31] ÉCOLE
 
 École de Morale, École sociale, École de Journalisme
 
@@ -73,7 +73,7 @@ Les administrateurs sont délégués par le Conseil de direction. Le
 Conseil de direction se recrute par cooptation,.
 
 premier cahier de la deuxième série
-de Paris. — DARLU, maître de conférences à l'École normale de Sèvres. — DAurrAG, professeur honoraire à la
+[p. 32] de Paris. — DARLU, maître de conférences à l'École normale de Sèvres. — DAurrAG, professeur honoraire à la
 , Faculté des lettres de l'Université de Montpellier. —
 DERERME, directeur de la Coopération des Idées. — Éme
 Ducraux, directeur de l'Institut Pasteur. — Dumay, administrateur de la Bourse du Travail. — Espinas, professeur à la Faculté des lettres de l'Université de Paris. —
@@ -124,7 +124,7 @@ membres des Conseils d'enseignement, sont nommés par le Conseil
 ancien élève de l'école normale supérieure, agrégé d'histoire et de.
 géographie.
 
-premier cahier de la deuxième série
+[p. 34] premier cahier de la deuxième série
 
 1. Éducation morale: traditions et tendances de l'Univer-
 
@@ -163,7 +163,7 @@ pendant les vacances, un suppléant lui a été désigné à la rentrée et
 présenté au public, à la première leçon du jeudi 15 novembre, par
 le président Croiset. — Ce suppléant était M. Lévy-Brubl.
 
-II. Le premier séjour en Suisse, 1788-1790. — Le préceptorat
+[p. 35] II. Le premier séjour en Suisse, 1788-1790. — Le préceptorat
 dans la famille Ott. — La vie et les amis de Fichte à Zurich. —
 Le roman d'amour de Fichte avec Jeanne Rahn.
 
@@ -210,7 +210,7 @@ I. L'habitude et la tradition. — II. La loi et Ta contrainte sociale.
 — II. La suggestion et l'imitation sociales. — IV. La morale obligas
 toire et la morale idéale.
 
-premier cahier de la deuxième série
+premier cahier de [p. 36] la deuxième série
 le pasteur WAGNER
 La douleur. Ses sources. Ses formes. Ses manifestations dans la
 religion, la morale, l'art et la poésie. La lutte contre la douleur.
@@ -262,7 +262,7 @@ de Médecine de l'Université de Paris.
 
 la Faculté des Lettres de l'Université de Paris.
 
-premier cahier de la deuxième série
+[p. 38] premier cahier de la deuxième série
 M. Pauz Bureau, professeur à la Faculté libre de droit
 de Paris
 I. La fonction de l'ouvrier dans la production industrielle: en
@@ -290,7 +290,7 @@ du positivisme: Descartes, Turgot, Condorcet, Saint-Simon, Burdin. — C. Origin
 Série de leçons par des administrateurs des sociétés ouvrières
 directeur du Travail
 1. Discours d'ouverture par M. ARTHUR FONTAINE.
-Coalitions: conciliation, arbitrage, grève et lock-out. — M. Keü- à
+Coalitions: conciliation, arbitrage, grève et lock-out. — M. Keü- [p. 39] à
 secrétaire de la Fédération française des Travailleurs du
 livre.
 
@@ -350,7 +350,7 @@ sur les littérateurs contemporains.
 
 premier cahier. de la deuxième série
 
-Fourier. — Le travail attrayant. La réhabilitation des passions.
+[p. 40] Fourier. — Le travail attrayant. La réhabilitation des passions.
 Le garantisme social. La part de Considérant dans l'œuvre fouriériste. Sa contribution aux doctrines sociales de ce temps-ci.
 
 François VipaL. — Dissident de Fourier, précurseur du collectivisme,
@@ -389,7 +389,7 @@ et Bibliothèques
 
 La succession intestat et les testamentaires. — Vues et sentiments qui, dans l'ancienne France, décrétèrent les dispositions les
 
-plus communes de la coutume et de la loi. Critique de ces dispositions. — Dispositions actuelles de la législation. Critique de ces dispositions. — Quelles doivent être, en matière de succession, les
+[p. 41] plus communes de la coutume et de la loi. Critique de ces dispositions. — Dispositions actuelles de la législation. Critique de ces dispositions. — Quelles doivent être, en matière de succession, les
 idées du législateur? — Réformes à proposer pour mettre la loi sur
 les successions en accord avec les tendances de notre époque, avec
 la logique et avec le principe fondamental de la responsabilité individuelle. — Concordance à établir entre la réforme du droit successoral et la réforme de l'éducation.
@@ -454,7 +454,7 @@ l'année.
 
 teur au Temps.
 
-1. — L'évolution de la presse anglaise. — M. PrErRRE Mure,
+1. [p. 43] — L'évolution de la presse anglaise. — M. PrErRRE Mure,
 rédacteur au Temps.
 
 2. — La Presse sous la Restauration. — M. Lucrex Maury,
@@ -496,7 +496,7 @@ Leçon d'ouverture: Interview du professeur John French
 Johnson.
 
 premier cahier de la deuxième série
-Comment se rédige un journal américain. — L'information à outrance. — Reportage et coup de télégraphe. — Une conséquence de
+[p. 44] Comment se rédige un journal américain. — L'information à outrance. — Reportage et coup de télégraphe. — Une conséquence de
 la guerre hispano-américaine.
 
 ANTONIN BERGOUGNAN, avocat à la Cour d'appel de
@@ -542,7 +542,7 @@ Travaux pratiques, sous le patronage du Conseil
 de lÉcole, dans les ateliers des grands journaux de
 Paris.
 
-EXTRAITS DES STATUTS
+[p. 45] EXTRAITS DES STATUTS
 
 ARTICLE PREMIER. — Un établissement libre d'enseignement supérieur est organisé à Paris sous ce titre
 École des Hautes Études sociales.
@@ -575,7 +575,7 @@ francs au moins. Les membres fondateurs ont droit
 et de la salle de lecture (journaux, revues, etc.).
 
 premier cahier de la deuxième série
-d'assister en tout temps aux cours, conférences, visites, et reçoivent toutes les publications de l'École.
+[p. 46] d'assister en tout temps aux cours, conférences, visites, et reçoivent toutes les publications de l'École.
 
 Recevront le titre de membres donateurs les personnes ayant versé une somme de 100 francs au moins;
 _elles pourront assister en tout temps aux cours, conférences et visites.
@@ -602,7 +602,7 @@ toujours celui de l'École sociale.
 ARTICLE 4. — Une réduction de la durée des études
 pourra être accordée aux étudiants étrangers, sur demande appuyée par les présidents de section.
 
-Nos anciens abonnés savent comment nous rendons
+[p. 47] Nos anciens abonnés savent comment nous rendons
 compte. Nous allons voir pour eux, quand nous le pouvons, les cérémonies, séances et manifestations qu'ils
 iraient voir s'ils en avaient le loisir ou les moyens. Nous
 
@@ -627,7 +627,7 @@ seront pas tirés à part.
 Nous avons assisté le lundi 12 novembre à l'inauguration des locaux et à l'ouverture des cours de l'École
 des Hautes Études sociales. Nous reproduisons le discours de M. Boutroux, président du Conseil de direction, et l'allocution de M. Duclaux, directeur de l'École.
 
-Public habituel de ces inaugurations, un peu plus
+[p. 48] Public habituel de ces inaugurations, un peu plus
 nourri. Je n'avais pas entendu M. Boutroux depuis le
 cours public fait en Sorbonne sur Pascal. Dès les leçons
 et la conclusion de ce cours M. Boutroux continuait
@@ -659,7 +659,7 @@ sociale et son évolutionnisme non révolutionnaire. Mais
 cela même avait un autre accent, dit honnêtement par
 lui, que répété commodément par M. Millerand.
 
-Mesdames, messieurs,
+[p. 49] Mesdames, messieurs,
 
 L'école des hautes études sociales est l'expression
 d'une idée très conforme à l'esprit général de notre
@@ -682,7 +682,7 @@ collective.
 Nous avons relu nos épreuves sur le texte écrit de M. Boutroux.
 
 école des hautes études sociales
-ci, la rencontre de nombreuses personnes, venues
+[p. 50] ci, la rencontre de nombreuses personnes, venues
 de points divers et peut-être éloignées, présente un
 intérêt double. Car, non seulement ces personnes
 sont mises en mesure de travailler plus efficacement
@@ -708,7 +708,7 @@ scientifique, l'École des Hautes Études sociales
 poursuit expressément l'utilité pratique. Elle souhaite de contribuer efficacement et immédiatement
 au bien public. Elle s'adresse donc, non seulement
 
-aux hommes d'études proprement dits, mais à tous
+[p. 51] aux hommes d'études proprement dits, mais à tous
 ceux que préoccupent les questions sociales, à
 ceux-là surtout qui, engagés dans les professions
 pratiques, vivant au cœur des réalités, parmi les
@@ -738,7 +738,7 @@ rechercher les conditions de la propagation et de la
 diffusion, à travers les intelligences, des principes
 
 école des hautes éludes sociales
-et des méthodes reconnues scientifiquement comme
+[p. 52] et des méthodes reconnues scientifiquement comme
 les plus sûrs et les plus efficaces. C'est là une
 troisième tâche impliquée, comme les deux premières, dans l'objet que nous avons défini.
 
@@ -761,7 +761,7 @@ dans les autres modes de l'activité humaine.
 L'École sociale étudie pour lui-même, à la manière
 du naturaliste, cette sorte de règne spécial que
 
-constitue l'ensemble des faits sociaux. Elle l'étudie
+[p. 53] constitue l'ensemble des faits sociaux. Elle l'étudie
 suivant la méthode d'observation et d'analyse. En
 même temps qu'elle cherche à déterminer les faits
 avec une rigoureuse exactitude, elle tâche de découvrir leurs relations causales, leur dépendance
@@ -781,7 +781,7 @@ Tel est l'objet de nos trois écoles. On s'efforce,
 pour chacune d'elles, de constituer un enseignement
 
 école des hautes études sociales
-complet, c'est-à-dire où le cadre des études soit
+[p. 54] complet, c'est-à-dire où le cadre des études soit
 exactement représenté dans son entier. Car, outre
 la nécessité d'étudier, sans omission, toutes les
 questions impliquées dans la vie pratique, rien n'est
@@ -808,7 +808,7 @@ On conçoit, à cet égard, entre le sophiste qui
 démontre tout ce qu'on veut parce qu'il ne serre pas
 de près les conditions des problèmes mais se joue
 
-parmi les généralités vagues, et l'empirique, qui
+[p. 55] parmi les généralités vagues, et l'empirique, qui
 ne sait qu'universaliser les trois ou quatre faits
 qu'il a sous les yeux, et dont il n'aperçoit ni la
 raison ni le sens véritable, un esprit éclairé autant
@@ -832,7 +832,7 @@ d'une entière liberté intellectuelle, Ils ne sont assujettis à aucune doctrin
 condition est impliquée dans l'idée même d'une
 
 école des hautes études sociales
-recherche scientifique, puisque le savant, par définition, est un homme qui ne sait pas d'avance à quel
+[p. 56] recherche scientifique, puisque le savant, par définition, est un homme qui ne sait pas d'avance à quel
 résultat il aboutira, mais qui suit, avec une docilité
 et une abnégation parfaites, le fil conducteur de l'expérience et du raisonnement.
 Et liberté, ici, n'est pas anarchie ou conflit. Il n'est
@@ -853,7 +853,7 @@ donc nécessairement l'un l'autre. Ce n'est pas assez
 dire; et l'on ne saurait douter qu'une science commune, aussi complète et objective que possible, ne
 soit pour les esprits un principe de rapprochement
 singulièrement puissant. Largement instruits, et
-capables de considérer les questions sous toutes
+[p. 57] capables de considérer les questions sous toutes
 leurs faces, les hommes, en général, ne seraient
 pas loin de s'entendre. Ils ne sont pas si mauvais,
 qu'ils se plaisent à agir contrairement à ce qu'ils
@@ -878,7 +878,7 @@ sociales le sont, en outre, par la croyance à la nécessité et à l'eflicacit�
 Quelle est aujourd'hui l'autorité qui peut s'imposer
 
 école des hautes études sociales “100
-au nom du fait, de la tradition ou du sentiment?
+[p. 58] au nom du fait, de la tradition ou du sentiment?
 problèmes qui nous pressent seront insolubles si l'on
 ne consent à en demander la solution qu'à la force
 ou à l'autorité. Pourtant on ne peut se désintéresser
@@ -901,7 +901,7 @@ légalité durable et bienfaisante, ce sont des sentiments, en même temps que d
 la science n'a pas de prise sur les sentiments.
 Plus l'homme est instruit et porté à la réflexion,
 plus il consent, plus il aspire à régler ses actions
-et ses sentiments sur ce que sa raison lui réprésente
+[p. 59] et ses sentiments sur ce que sa raison lui réprésente
 comme vrai.
 
 ce double caractère, enseignement surtout pratique, recherche absolument libre mais serupuleusement scientifique, l'École, si le vœu de ses
@@ -925,7 +925,7 @@ Telle est, dans son objet et dans ses principes,
 l'École des Hautes Études sociales. Elle fait appel
 
 école des hautes études sociales
-à tous ceux qui sont désireux d'appliquer aux problèmes sociaux le pur esprit scientifique. Elle ne
+[p. 60] à tous ceux qui sont désireux d'appliquer aux problèmes sociaux le pur esprit scientifique. Elle ne
 prétend pas que la science, sans les vertus actives,
 suffise à résoudre ces problèmes dans la réalité concrète et vivante, mais elle part de ce principe, assurément incontestable, que, dans le domaine social
 comme dans les autres, il y a des faits à connaître
@@ -944,7 +944,7 @@ cours préparatoire à l'enseignement des universités
 populaires, que nous avons fait sténographier cette
 leçon, et que nous la publierons dans un prochain
 
-M. Duclaux n'a pas revu la sténographie.
+M. [p. 61] Duclaux n'a pas revu la sténographie.
 
 Mesdames, messieurs,
 
@@ -979,7 +979,7 @@ aurai dit que M. le pasteur Wagner abordera la dificile et
 toujours présente question de la douleur, vous trouverez
 tout naturel qu'un homme qui est habitué depuis si longtemps à vibrer au contact de toutes les douleurs humaines
 école des hautes études sociales
-— douleurs de famille, douleurs de conscience, douleur
+[p. 62] — douleurs de famille, douleurs de conscience, douleur
 patriotique — continue ici son œuvre de consolateur.
 Le cours de M. Mariilier sur l'obligation morale et la
 coutume; le cours de M. Charles Guieysse sur la morale et
@@ -1010,7 +1010,7 @@ J'aurai à entrer dans un peu plus de détails à propos du
 sujet que vous voyez inscrit sous le titre l'éducation morale
 dans les lycées. Ce mouvement est commencé depuis longtemps; d'abord par l'enseignement secondaire de l''Université, ensuite par le programme des établissements rivaux.
 L'enseignement secondaire ne s'est pas jusqu'ici préoccupé
-de l'éducation morale de ses élèves; je dis dans les programmes, Car vous savez que si elle n'a pas prêché par
+de l'éducation morale de ses élèves; je dis dans les [p. 63] programmes, Car vous savez que si elle n'a pas prêché par
 la parole, l'Université a souvent préché par l'exemple, et
 que si chacun de nous veut descendre dans le fond de sa
 conscience, il y trouvera le souvenir d'un professeur
@@ -1046,7 +1046,7 @@ peu près négligé.
 Vous comprendrez, dans ces conditions, qu'un certain
 nombre de professeurs de l'enseignement secondaire, émus
 de cette situation, préoccupés de l'avenir des jeunes généécole des hautes études sociales
-rations dont ils avaient la garde, se soient posé la question suivante: Remplissons-nous notre devoir vis-à-vis de
+[p. 64] rations dont ils avaient la garde, se soient posé la question suivante: Remplissons-nous notre devoir vis-à-vis de
 ces enfants?
 
 Cette question posée par ces universitaires devait aboutir
@@ -1082,7 +1082,7 @@ des notions à ce sujet et que ces conférences soient fructueuses. Quand elles 
 spéciale répandra les résultats qu'elles auront produits,
 dans la masse du public.
 
-Comme nous sommes à l'avance convaincus que cette
+[p. 65] Comme nous sommes à l'avance convaincus que cette
 enquête portera ses fruits et qu'elle donnera de bons résultats, nous avons immédiatement demandé à notre collègue
 et ami M. Buisson, toujours prêt à toutes les œuvres
 ætiles, de faire une enquête toute pareille pour l'enseignement primaire; M. Buisson était plus caractérisé qu'un
@@ -1118,7 +1118,7 @@ dans une conférence qui n'est pas inscrite au programme,
 traitera d'une question dont l'énoncé seul vous paraîtra
 de suite intéressant: l'usage et l'abus de la solidarité.
 école des hautes éludes sociales
-J'arrive à l'école sociale. Le plan de l'école sociale est
+[p. 66] J'arrive à l'école sociale. Le plan de l'école sociale est
 exactement celui qu'indiquait M. Boutroux tout à l'heure
 il est conforme au précepte indiqué par Buffon et qui revient
 à ceci: colliger des faits pour avoir des idées.
@@ -1152,7 +1152,7 @@ Tous ces documents historiques apparaissent les uns après
 les autres dans un ordre qu'on peut faire quelconque, mais
 vous comprenez qu'ils visent tous au même résultat: nous
 
-renseigner sur le passé pour savoir ce que nous pouvons
+[p. 67] renseigner sur le passé pour savoir ce que nous pouvons
 attendre dans une certaine mesure de l'avenir.
 
 Pour chacun de ces cours, on pourrait répéter ce que
@@ -1193,7 +1193,7 @@ petit territoire, de cette province se disputant des territoires
 
 école des hautes études sociales
 
-intermédiaires et arrivant ainsi peu à peu à faire régner la
+[p. 68] intermédiaires et arrivant ainsi peu à peu à faire régner la
 
 paix sur ce territoire; de telle sorte que peu à peu, ce qu'il
 appelle l'ère de la paix s'étend de plus en plus et a atteint
@@ -1237,7 +1237,7 @@ permettent de lutter contre la maladie; il y aurait là un
 ensemble descriptif très intéressant à faire, mais ce n'est
 pas l'objet que je me propose. Je voudrais montrer qu'ici
 
-encore, comme partout, l'introduction des idées pasteuriennes — on peut s'étonner d'en entendre parler ici, mais
+[p. 69] encore, comme partout, l'introduction des idées pasteuriennes — on peut s'étonner d'en entendre parler ici, mais
 j'y suis bien — a produit dans cette question une révolution
 comme elle en a produit une partout, qu'elle a créé, je ne
 dirai pas une nouvelle forme de loi morale — car je crois
@@ -1272,7 +1272,7 @@ Fontaine. Ceei correspond à un certain nombre de faits
 sur lesquels je veux appeler votre attention.
 
 école des hautes études sociales
-importe de connaître ce que les associations ouvrières
+[p. 70] importe de connaître ce que les associations ouvrières
 ont fait avec leurs propres ressources financières, intellectuelles et morales: il y a là un immense effort qui est trop
 ignoré du grand public. Pendant que les théoriciens dissertaient sur ce sujet, et sans dédaigner, du reste, les enseignements qui leur venaient de ce côté, les ouvriers, aux prises
 avec les nécessités de la vie, se sont organisés en vue de la
@@ -1305,7 +1305,7 @@ C'est ce travail que M. Arthur Fontaine a demandé aux
 personnes que vous trouverez inscrites dans ce programme
 notre ami, M. Coupat, que je rencontrais tout à l'heure
 
-dans cette salle, M. Riom, M. Briat, M. Quillent, M. Guérard,
+[p. 71] dans cette salle, M. Riom, M. Briat, M. Quillent, M. Guérard,
 M. Guillemin, M. Moreau, M. Keüfer viendront nous dire
 ce qu'ils ont fait dans ce sens et je crois pouvoir leur
 assurer que tout le monde leur sera reconnaissant de sortir
@@ -1344,7 +1344,7 @@ n'accepteraient pas et nous ne serions pas bien placés
 pour le faire; il ne s'agit pas pour eux de se présenter
 
 école des hautes études sociales
-comme des élèves, et pour nous comme des maîtres: il
+[p. 72] comme des élèves, et pour nous comme des maîtres: il
 s'agit simplement de leur éviter les difficultés du début,
 devant un auditoire qui est différent des auditoires auxquels
 ils sont habitués, un auditoire qui, déjà aux prises avec les
@@ -1380,7 +1380,7 @@ travail pour approprier la leçon à son nouvel auditoire.
 
 Nous sommes d'autant plus désireux de faire bénéficier
 
-ces professeurs de nos observations, des observations de
+[p. 73] ces professeurs de nos observations, des observations de
 ceux qui ont été les premiers sur la brèche, qw'il arrive
 ceci, c'est qu'à ce travail du professeur sur lui-même, ce
 n'est pas seulement l'auditoire qui y gagne, c'est le professeur lui-même: il gagne à changer son point de vue, et
@@ -1420,7 +1420,7 @@ Si le journal est devenu l'éducateur des temps modernes,
 la préparation des journalistes est quelque chose de bien
 
 école des hautes études sociales
-plus important que la préparation des professeurs aux
+[p. 74] plus important que la préparation des professeurs aux
 Universités populaires. Il s'agit là de diffuser largement des
 notions précises venues d'ailleurs. Nous avons affaire à une
 population très nombreuse, qui augmente de plus en plus.

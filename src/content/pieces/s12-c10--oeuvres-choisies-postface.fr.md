@@ -8,11 +8,11 @@ isAvertissement: false
 wordCount: 5797
 ocrSource: "Existing s12-c10-ocr.txt vision OCR (charlespeguy.com), pp.149-174, 2026-05-25"
 ---
-*Œuvres choisies de Charles Péguy* 1900-1910. — Sous ce titre vient de paraître chez Bernard Grasset, éditeur, en vente à la *librairie des cahiers,* un très fort volume de viii+416 pages très denses, jésus, marqué trois francs cinquante.
+[p. 149] *Œuvres choisies de Charles Péguy* 1900-1910. — Sous ce titre vient de paraître chez Bernard Grasset, éditeur, en vente à la *librairie des cahiers,* un très fort volume de viii+416 pages très denses, jésus, marqué trois francs cinquante.
 
 J'étais bien incapable d'établir ce livre moi-même. L'ami et le confident de vingt ans, *amicus et frater et consilium et auctor et salutis custos rerum temporalium,* Pesloüan seul était capable d'établir ce livre. Il y pensait depuis plusieurs années. Je ne me rendais que peu à peu. A quel point il a aujourd'hui réussi, c'est-à-dire quel volume il a obtenu, c'est-à-dire quelle *construction* il a obtenue, c'est-à-dire à quel point il a été *heureux,* (et c'est tout dans les entreprises), à quel point il a réussi, sans rien sacrifier de l'*ordre* organique, de l'organisation interne, de l'organisation première, à trouver, à créer, en même temps, à instituer ensemble un ordre de composition, je dirai presque une ordonnance, à quel point il a pu faire un livre *ordonné,* presque plus que *composé,* j'en ai été
 
-saisi moi-même et quiconque ouvrira le livre en sera saisi.
+[p. 150] saisi moi-même et quiconque ouvrira le livre en sera saisi.
 
 Et quiconque l'aura lu en demeurera saisi.
 
@@ -20,15 +20,15 @@ Il a su, il a admirablement évité le grand danger de ces sortes d'entreprises,
 
 Aussi le simple énoncé de ces cinq actes, de ces cinq parties permettra-t-il de voir d'un regard ce qu'est le livre. Première partie, *portraits d'hommes*. Deuxième partie, *philosophie et méthode.* Troisième partie, *la chronique et l'histoire.* Quatrième partie, *les tragiques.* Cinquième partie, *la mort, la misère, le mystère de la charité de Jeanne d'Arc.* Telle est cette ordonnance classique même et ordonnamcement. C'est dans le tragique, dans le comique, et comme dans le classique et comme dans le français et comme dans le tragique et comme dans le comique, on voit tout de suite où l'on est, où l'on va, de quoi on parle.
 
-On voit ce que ça veut dire et notamment, (si j'ai le droit de le dire), qu'il s'agit bien ici d'un livre et que ce n'est pas seulement un volume.
+[p. 151] On voit ce que ça veut dire et notamment, (si j'ai le droit de le dire), qu'il s'agit bien ici d'un livre et que ce n'est pas seulement un volume.
 
 Nous avons été impitoyables, et l'on m'a rendu généralement cette justice que j'ai été plus impitoyable que les autres. Nous avons coupé tout ce qui ne tenait pas. Nulles tendresses particulières, les plus légitimes, les plus authentiques, n'ont été respectées. N'ont été sauvées, je puis me vanter qu'il n'y a pas dans tout le volume un seul plan incliné; ni une seule dégradation. Je me vante qu'il n'y a pas dans tout le volume un *morceau* qui ne commence et qui ne finisse en falaise.
 
-Dans le tissu même du livre, dans le texte je n'ai pas besoin de dire que nous n'avons rien tripoté. Il ne s'agissait point de faire des morceaux comme on fait des morceaux d'une *poterie*: en tapant dessus. Si on vent bien me passer la grossièreté de le dire, l'opération était un peu plus délicate. Nous n'avons jamais procédé que par abrasement et décantation. Il s'agissait de désarticuler. Il ne s'agissait point de *faire des morceaux.* Il s'agissait de retrouver dans le texte, et quelquefois (et souvent) sous le texte les véritables anciens membres, anciennement faits, primitivement faits, les membres réels, les membres naturels, les membres antérieurs, antérieurement faits, les membres premiers, les membres éléments de ces organismes et de ces organisations. Nous avons donc résolu, nous avons délié, nous avons essentiellement désarticulé. Nous avons peut-être dépecé. Nous n'avons jamais scié ni cassé. A quel point, avec quel bonheur Pesloüan a réussi à obtenir ainsi des *membres,* à deviner, à découvrir, à saisir, isoler), trouver), à configurer pour ainsi dire des membres en mouvement, des membres comme cinématiques et dynamiques dans des textes qui couraient, c'est ce qui saute aux yeux par le simple énoncé de ces membres mêmes, de ces quarante-trois chapitres, par la table, c'est ce qui saute aux yeux dans la table-sommaire du livre comme nous la donnons ci-après.
+Dans le tissu même du livre, dans le texte je n'ai pas besoin de dire que nous n'avons rien tripoté. Il ne s'agissait point de faire des morceaux comme on fait des morceaux d'une *poterie*: en tapant dessus. Si on vent bien me passer la grossièreté de le dire, l'opération était un peu plus délicate. Nous n'avons jamais procédé que par abrasement et décantation. Il s'agissait de désarticuler. Il ne s'agissait point de *faire des morceaux.* Il s'agissait de retrouver dans le texte, et quelquefois (et souvent) sous le texte les véritables anciens membres, anciennement faits, primitivement faits, les membres réels, les membres naturels, les membres antérieurs, antérieurement faits, les membres premiers, les membres éléments de ces organismes et de ces organisations. Nous avons donc résolu, nous avons délié, nous avons [p. 152] essentiellement désarticulé. Nous avons peut-être dépecé. Nous n'avons jamais scié ni cassé. A quel point, avec quel bonheur Pesloüan a réussi à obtenir ainsi des *membres,* à deviner, à découvrir, à saisir, isoler), trouver), à configurer pour ainsi dire des membres en mouvement, des membres comme cinématiques et dynamiques dans des textes qui couraient, c'est ce qui saute aux yeux par le simple énoncé de ces membres mêmes, de ces quarante-trois chapitres, par la table, c'est ce qui saute aux yeux dans la table-sommaire du livre comme nous la donnons ci-après.
 
 C'est dans le même esprit que je me suis permis d'écrire, pour ces membres anciens, des titres nouveaux. C'est que mes titres nouveaux sont eux-mêmes en réalité les titres anciens mêmes, les titres anciens propres, retrouvés, les titres que ces membres eussent portés si dans les anciens cahiers nous avions fait des sommaires où ces membres eussent été représentés. Ce sont les titres mêmes que ces chapitres, que ces membres porteront ou eux-mêmes ou dans des sommaires si je suis conduit quelque jour à écrire des sommaires pour des réimpressions plus complètes.
 
-Pesloüan a merveilleusement discerné dans des textes, sous des textes qui couraient, où étaient, où couraient réellement les membres, quels étaient, qui étaient les membres réels, anatomiques, physiologiques. Et ainsi nous avons peut-être découpé. (Peutêtre désossé). Nous n'avons jamais disloqué.
+Pesloüan a merveilleusement discerné dans des textes, sous des textes qui couraient, où étaient, où couraient réellement les membres, quels étaient, qui étaient les membres réels, anatomiques, [p. 153] physiologiques. Et ainsi nous avons peut-être découpé. (Peutêtre désossé). Nous n'avons jamais disloqué.
 
 Cela étant, voici, sous le titre, par parties et par
 chapitres, par les cinq parties et par les quarante-trois
@@ -58,7 +58,7 @@ portrait, par Pierre Laurens.
 7. — Deux fragments du projet d'un grand portrait
 de Bernard-Lazare...................... A.
 
-8. — Un trait de M. Alfred Dreyfus; quelques traits
+8. [p. 154] — Un trait de M. Alfred Dreyfus; quelques traits
 de notre maître M. Gabriel Monod;
 
 II. — philosophie et méthode;
@@ -91,7 +91,7 @@ l'État ;
 d'État sera fondée sans aucun doute sur quelque
 métaphore d'État ;
 
-17. — Que les métaphysiques inavouées, notamment
+17. [p. 155] — Que les métaphysiques inavouées, notamment
 celles que nous font les savants modernes, sont
 des métaphysiques tout de même;
 
@@ -126,7 +126,7 @@ d'elle, pour une honnête Sorbonne; et qu'une fois
 de plus, cette fois sous le nom de sociologie, la
 Sorbonne est tombée dans la scholastique;
 
-III. — la chronique et l'histoire;
+[p. 156] III. — la chronique et l'histoire;
 
 24. — De ce jeune homme qui vint me voir et qui,
 sans le faire exprès, l'innocent, dans un éclair me
@@ -160,7 +160,7 @@ voir passer le roi d'Espagne. Des mœurs singulières de ce peuple de Paris;
 33. — Mais que Hugo aussi était dans tout ce
 peuple ;
 
-34. — D'un saisissement que nous eûmes dans le
+34. [p. 157] — D'un saisissement que nous eûmes dans le
 même temps;
 
 35. — Épître votive pour engager quelque jour dans
@@ -194,7 +194,7 @@ charité de Jeanne d'Arc;
 
 — De la misère ;
 
-— Le mystère de la charité de Jeanne d'Arc.
+[p. 158] — Le mystère de la charité de Jeanne d'Arc.
 Une prière ;
 
 Bibliographie.
@@ -220,7 +220,7 @@ se retrouve dans *auctoritas,* qui marque la qualité
 
 (1) Quel mot admirable.
 
-dans ce livre, (je ne parle plus seulement du Bréal et
+[p. 159] dans ce livre, (je ne parle plus seulement du Bréal et
 Bailly, je parle du Pesloüan et Péguy), il est si vrai que
 dans ce volume, dans cette quintuple formation un
 rythme intérieur court, un rythme secret, que je
@@ -247,7 +247,7 @@ volume entièrement composé, entièrement constitué
 par un ami, une reproduction d'un portrait peint par
 un ami, pour aller à tant d'amis connus et inconnus, à
 qui je dois tant. Quel accord intérieur. Et doublant la
-première quelle entente secrète, quelle joie de reproduire ici, de présenter un portrait portant cette signature, (non seulement une signature amie), une signature
+première quelle entente secrète, quelle joie de [p. 160] reproduire ici, de présenter un portrait portant cette signature, (non seulement une signature amie), une signature
 filiale de la grande stature de notre Jean-Paul-
 Laurens. Depuis que le père, depuis que le patron,
 depuis que le peintre, depuis que Jean-Paul-Laurens,
@@ -277,7 +277,7 @@ infatigablement je l'avais fait pour tant de nos contemporains dont presque un t
 reconnaissance. Celui qui à qu'à faire de la copie est
 bien heureux. Je viens de m'en apercevoir. (Et à plus
 
-gnements d'expérience, de carrière; d'amitié; un cœur
+[p. 161] gnements d'expérience, de carrière; d'amitié; un cœur
 si jeune, le plus jeune cœur que je connaisse actuellement. Je dirai quelque jour, j'essaierai de donner
 quelque idée de tout cela, je n'y réussirai que très
 imparfaitement dans cette *Épître votive* à laquelle je
@@ -307,7 +307,7 @@ autres arts plastiques.* Sous réserve des lignes de
 discernement qui courent tout au travers, ou plutôt tout
 au long de ces arts mêmes, de ces arts parents. Plus
 
-qu'apparentés, plus que conjoints, sortis, poussés des
+[p. 162] qu'apparentés, plus que conjoints, sortis, poussés des
 mêmes souches. Et quand ce ne serait que la reconnaissance, que l'immédiate, que la reconnaissance
 préliminaire de cette vérité élémentaire que nous
 autres littéraires quand nous voulons parler en
@@ -335,7 +335,7 @@ fabrique et vend le volume. L'établissement du texte,
 et qu'il se fît sans moi, me remplissait d'un émerveillement continuel, d'un émerveillement et d'une joie
 d'enfant. Qu'un livre de moi se fît, (et se fît aussi bien),
 
-sans que j'eusse à le faire, (qu'il se fît beaucoup mieux
+[p. 163] sans que j'eusse à le faire, (qu'il se fît beaucoup mieux
 que je ne l'eusse fait), je n'en revenais pas. Dans cette
 grande différence des œuvres et des talents, où les
 enfants poussent (censément) tout seuls, dans cette
@@ -368,7 +368,7 @@ qu'il son office et parce qu'il se vouait (ferme) dans son
 office, *ex officio,* je ne surprenais à faire en retour ou en
 arrière, sur moi-même, et sur quelques autres, je me
 
-surprenais à me dire, à me redire, de même beau
+[p. 164] surprenais à me dire, à me redire, de même beau
 métier je l'exerce, que de même office je l'exerce depuis
 déjà douze et treize ans; que je l'accomplis; que ce
 beau métier est aussi mon métier; que cet office est
@@ -396,7 +396,7 @@ infatigablement je l'avais fait pour tant de nos contemporains dont presque un t
 reconnaissance. Celui qui n'a qu'à faire de la copie est
 bien heureux. Je viens de m'en apercevoir. (Et à plus
 
-forte raison celui qui n'a qu'à en avoir fait). Celui qui
+[p. 165] forte raison celui qui n'a qu'à en avoir fait). Celui qui
 n'a qu'à apporter sa copie ne soupçonne pas ce qui
 reste à faire, ce qu'on fait pour lui. Je viens de m'en
 apercevoir. Surtout quand il s'agit d'un auteur qui n'est
@@ -427,7 +427,7 @@ où tout est contre le producteur.
 
 Dans le même ordre d'idée je veux remercier
 
-mon vieux compatriote M. Rigolet, 68, rue Royale,
+[p. 166] mon vieux compatriote M. Rigolet, 68, rue Royale,
 Orléans, imprimeur de M. Grasset, pour la célérité
 avec laquelle, sans rien sacrifier du travail, il a réussi
 à établir en quelques semaines un volume typographi-
@@ -457,7 +457,7 @@ rien à personne. Et cette joie fut naturellement doublée d'une autre, conjoint
 besoin de dire que j'ai prié notre M. André Bourgeois
 de verser directement ces 1.500 francs dans la caisse
 
-des cahiers. Cela aussi m'était nouveau. Depuis le
+[p. 167] des cahiers. Cela aussi m'était nouveau. Depuis le
 temps, depuis bientôt quinze ans que je fais aux cahiers
 cet odieux métier de solliciteur, depuis quinze ans, il
 faut le dire, il ne faut pas avoir peur des mots, depuis
@@ -484,7 +484,7 @@ payer une grande joie, (j'en avais envie depuis longtemps), une joie troisième 
 une grande et merveilleuse nouveauté, une grande troisième découverte: (l'homme est insatiable): celle
 d'envoyer enfin ce volume à toutes les personnes à qui
 
-j'avais si bonne envie de l'envoyer; en envoi d'auteur;
+[p. 168] j'avais si bonne envie de l'envoyer; en envoi d'auteur;
 à tant d'amis avérés à qui je dois tant. Je commençais
 à composer des listes dans ma tête, et j'avoue que ces
 listes croissaient à vue d'œil quand les décemvirs, qui
@@ -513,7 +513,7 @@ et surtout le bon conseil serait peut-être encore une
 affaire d'amitié, mais le conseil, qui est chose infiniment plus grave, n'est pas tellement une affaire
 d'amitié. Ces décemvirs sont des hommes avérés,
 
-éprouvés, durcis, dressés par la dure vie de Paris, par
+[p. 169] éprouvés, durcis, dressés par la dure vie de Paris, par
 une vie dont nos amis de province, heureusement pour
 eux, n'ont absolument aucune idée. Il ne faut point,
 pour le conseil, des amis qui soient demeurés innocents.
@@ -543,7 +543,7 @@ amitié provinciale.
 Les autres sont innocents et purs. Mais les décemvirs
 sont purs et avertis. Cette fois-ci encore ils avaient
 
-raison. Si je voulais envoyer des exemplaires en envoi
+[p. 170] raison. Si je voulais envoyer des exemplaires en envoi
 d'auteur à toutes les personnes qui ont rendu aux
 cahiers des services capitaux, et à moi personnellement des services capitaux, je le dis à la gloire de
 l'amitié il ne me fallait pas en envoyer moins de neuf
@@ -567,7 +567,7 @@ avaient formé de n'en point recevoir un seul exemplaire de ma main et que nul n
 exemplaire qui ne vînt de la main pour ainsi dire si je
 puis dire mercantile de M. Bourgeois, nul pas même
 
-celui qui avait établi et littéralement fait le livre, pas
+[p. 171] celui qui avait établi et littéralement fait le livre, pas
 même celui qui pourtant, dans le besoin, pour gagner
 quarante-huit heures, en avait rapporté cinq cents
 exemplaires d'Orléans à Paris par la force de son
@@ -588,7 +588,7 @@ d'hui autant et peut-être plus que jamais.
 Enfin je veux remercier notre collaborateur M. Paul
 Milliet de m'avoir permis à la fin d'un cahier qui était
 
-sien et qui lui revenait tout entier de publier une aussi
+[p. 172] sien et qui lui revenait tout entier de publier une aussi
 longue annonce d'un livre qui par ailleurs a forcément
 retardé un peu la publication de ses propres cahiers.
 Car on a beau conjoindre les deux travaux, il y a une

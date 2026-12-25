@@ -192,7 +192,7 @@ Ils cassaient les morceaux de pain savoureux, dont la
 mie blanche tachaït vaguement leurs mains noires. Le:
 lard savonneux s'écrasait sous leurs pouces gras, et ils
 
-en coupaient des tranches avec précaution, la lame
+[p. 17] en coupaient des tranches avec précaution, la lame
 5 de leurs couteaux jetant une lueur aiguë entre leurs
 doigts. Un d'eux cria: « Hohé, le mousse. » Et un TA
 gamin d'une douzaine d'années, frêle et blond, se dressa
@@ -223,7 +223,7 @@ L'enfant mangeait, ses mains allaient et venaient, EL.
 tirant d'un bissac en peau de vache des poignées de
 _mirabelles, des fruits dorés, à la pulpe juteuse. Luisant
 
-de convoitise, les yeux du miséreux suivaient ce ne.
+[p. 18] de convoitise, les yeux du miséreux suivaient ce ne.
 mouvement, malgré lui. L'enfant s'en aperçut: il s'apitoya. #4
 — Si le cœur t'en dit...
 Et il poussa le sac; les rondeurs tentantes des fruits
@@ -251,7 +251,7 @@ dit le mousse jovial.
 Il montrait par delà les eaux lumineuses, le flanc
 du val tailladé, le banc de roches blanches, qui pre
 
-une coloration chaude, dans la poussière du "40
+[p. 19] une coloration chaude, dans la poussière du "40
 soleil.
 ni Y a deux ans. Ça a coûté de l'argent, un travail
 RAS pareil. Y a fallu faire sauter la mine. Puis le mousse se. Ne
@@ -280,7 +280,7 @@ donnent de l'importance, et sont enchantés d'avoir à »
 À 7 dire quelque chose.
 — On l'a emmené en prison. Des mois passent, on
 
-n'y pensait plus. Tout d'un coup, le v'là qui revient sans
+[p. 20] n'y pensait plus. Tout d'un coup, le v'là qui revient sans
 crier gare. Je vois encore la chose: le vieux était assis
 d'vant le feu, arrangeant les braises avec le soufilet. La
 mère faisait des brôlages, des bricoles. Lui il entre, toujours fier, un peu soûl. Il avait dû faire la bombe dans
@@ -310,7 +310,7 @@ rien, et nous les p'tits, on n'osait pas piper dans not
 coin, rapport aux colères du vieux qu'étaient terribles.
 — En route, dit le père. Mon frère prend sa boule. Moi
 
-j'courais derrière. Le père l'a conduit jusqu'à la croix
+[p. 21] j'courais derrière. Le père l'a conduit jusqu'à la croix
 4 des Vaulx, en haut de la côte. Y s'a arrêté. Y faisait
 noir comme dans un four. On ne voyait que la route
 4 qui dévalait, les champs, et tout au fond, deux ou trois
@@ -337,7 +337,7 @@ comme une pointe de sabot. Le bordage plat rasait l'eau.;
 Debout à la barre du gouvernail, le pilote se démenait.
 À Ses gros souliers sonnaient sur le pont de tôle, et sa
 
-ï stature se détachaït, toute noire, sur l'eau brillante, où “1
+ï [p. 22] stature se détachaït, toute noire, sur l'eau brillante, où “1
 des remous tournoyaient.
 
 3 — En route, cria le surveillant.
@@ -368,7 +368,7 @@ ne les répétait. Et la monotonie du chant disait bien le
 labeur des forçats, leur dur effort répété au long des À
 jours, l'anéantissement de la pensée qui somnole, tour-
 
-Et ant dans un cercle étroit, comme un cheval de mamonta dans la nuit, ce chant désespéré, cherchant Ne
+Et [p. 23] ant dans un cercle étroit, comme un cheval de mamonta dans la nuit, ce chant désespéré, cherchant Ne
 à étendre ses ailes dans l'air pesant, embrasé, où les
 
 11108 créatures étouffaient. Plus haut, là haut, bien haut, il
@@ -395,7 +395,7 @@ autre il lui adressait une parole. NI
 Ils avançaient lentement. La grappe humaine hale- me
 Ke. tait. Les lourds souliers ferrés de pioches s'agrip- à
 
-paient aux larges dalles du chemin, les éraflant. Alors
+[p. 24] paient aux larges dalles du chemin, les éraflant. Alors
 une fusée d'étincelles semblait jaillir de la pierre.
 
 — Attention! cria l'homme qui tenait la barre.
@@ -438,7 +438,7 @@ dalles. Ils ne chantaient plus. Parfois ils traversaiïent
 des ponceaux qu'ils ne voyaient pas, qu'ils devinaiïent
 seulement au roulement sonore de leur pas ébranlant
 
-les madriers. Le val s'ouvrit. Des eaux mortes devaient
+[p. 25] les madriers. Le val s'ouvrit. Des eaux mortes devaient
 s'étaler dans la profondeur des prairies, où des saules
 étêtés levaient la noirceur de leurs têtes difformes. Un
 souffle d'air plus large, une odeur d'eau croupissante
@@ -499,7 +499,7 @@ clarté phosphorescente. Un homme prit la tête et la
 leurs prunelles une monstrueuse épouvante.
 Alors l'homme se baissa. On l'entendit qui froissait
 
-les vêtements, déboutonnait la chemise. Sa main palpait
+[p. 27] les vêtements, déboutonnait la chemise. Sa main palpait
 la poitrine. 1 Le
 2 — Son cœur ne bat plus. Faut croire qu'il est mort. A
 _Etles hantes statures des haleurs se dessinaient vague- De.
@@ -530,7 +530,7 @@ _soufller, et d'autres les reprenaient. nu.
 arrivèrent à l'usine. Qi.
 Sous le grésillement des lampes électriques, dont les
 
-globes laïteux disparaissaient dans un tourbillon de
+[p. 28] globes laïteux disparaissaient dans un tourbillon de
 papillons nocturnes, l'immense hall s'animait de la trépidation silencieuse des machines. Les pompes élévatoires, dans leurs bâtis de fonte rivés au sol, semblaient
 des monstres accroupis, peinant pour des besognes
 inconnues. Les coups sourds des pistons revenant à
@@ -562,7 +562,7 @@ sa rigidité semblait enfermer un secret, laissait par
 moment rayonner quelque chose du calme surhumain,
 qui l'environnait là-bas. Il paraissait très grand, étendu
 
-4 sur les dalles, sous le givre étincelant des lampes électriques. Et les haleurs se taisaient, surpris à la fois par
+4 [p. 29] sur les dalles, sous le givre étincelant des lampes électriques. Et les haleurs se taisaient, surpris à la fois par
 1 le brutalité de cette mort, un peu effarés aussi par
 Vlanonymat de ce cadavre.
 4% Une pitié monta au cœur de ces esclaves, racorni par #19
@@ -593,7 +593,7 @@ Mais si, on lui avait fait ça au régiment. Même
 amie :
 29 les retours. — a. (Sn
 
-Un des ouvriers releva la manche, le nom apparaissait
+[p. 30] Un des ouvriers releva la manche, le nom apparaissait
 en grosses lettres bleues.
 
 Le mousse s'affala près du cadavre:
@@ -635,7 +635,7 @@ On arrivait au village.
 Le cortège s'engagea dans les ruelles, à travers les
 jardins. L'orage avait dû glisser le long des côtes. Des
 
-Ne draps que des femmes avaient mis sécher, sur des cordeaux, s'agitaient vaguement, comme des blancheurs de.
+Ne [p. 31] draps que des femmes avaient mis sécher, sur des cordeaux, s'agitaient vaguement, comme des blancheurs de.
 spectrales. Mince comme un fil, le croissant de la [118
 lune, à son dernier quartier, flottait mélancolique-; Fo.
 54 ment dans les couches d'air bleuâtre: Et la lueur
@@ -662,7 +662,7 @@ Nous arrivons, dit le mousse, qui les précédait. 358)
 clocher!Ils passèrent si près, etle silence était si profond,
 qu'ils entendirent distinctement le tic-tac de l'horloge, À
 « lentet régulier, éparpillant ses battements dans la nuit. de
-Tout à coup il y eut un grincement de poulies et de ressorts, et l'heure sonna, avec cette vibration grave, que
+Tout à coup il y eut un grincement de poulies et de [p. 32] ressorts, et l'heure sonna, avec cette vibration grave, que
 le bronze répand dans les espaces silencieux de la
 nuit.
 
@@ -706,7 +706,7 @@ plus loin le fer d'un soc.
 
 — Quoi qu'y dit une voix.
 
-— Vois donc. Nos gens ne sont pas couchés!
+[p. 33] — Vois donc. Nos gens ne sont pas couchés!
 Les hommes s'approchèrent, et ce qu'ils virent, les
 Derrière les vitres poussiéreuses, verdies par l'humi-;
 "4 dité, obstruées de toiles d'araignée, la salle basse
@@ -735,7 +735,7 @@ ouaté, d'où sortaient sur les tempes quelques mèches
 À noir dans sa face. Le vieux, écroulé sur sa chaise, dormait anéanti, ses bras tombant inertes le long de son
 4 corps. Ils étaient rudes et émouvants. Autour d'eux
 
-s'amoncelaient des cordeaux, des paniers de jonc, des
+[p. 34] s'amoncelaient des cordeaux, des paniers de jonc, des
 passes d'osier vert. Et pendant qu'ils dormaient, les
 choses habituellement inertes, les meubles, les solives
 brunes, les engins de pêche, s'animaient d'une sorte de
@@ -767,7 +767,7 @@ Ils n'ont pas l'air de se douter de quelque chose. À
 Y ne remuent pas. Comme c'est drôle.
 . — Y n'savent pas c'qu'y a derrière la porte.
 
-— en a autant pour tout le monde. A
+[p. 35] — en a autant pour tout le monde. A
 : Tes C'est vrai qu'y n'ont pas de chance. Y z'ont trimé
 dur pour élever leurs enfants! Tous ces petiots,
 4 oûte gros à habiller et à nourrir. Le vieux, qui était
@@ -796,7 +796,7 @@ paroles. Il faisait un geste dans la direction de la ne
 rue. Les vieux le faisaient répéter, ne comprenant y
 Le as.: Tout à coup, une stupeur s'abattit sur eux, et les
 
-Tournant sur lui-même, les bras levés, le vieux
+[p. 36] Tournant sur lui-même, les bras levés, le vieux
 
 frappa le sol du talon. La mère prit le coin de son
 tablier et le porta à ses yeux. Elle pleuraïit silencieusement, accablée, sans un geste de révolte. Elie tournait
@@ -840,7 +840,7 @@ La mère s'empressait, les mains tremblantes. Elle tira
 des draps blancs de l'armoire, donna une chemise de
 grosse toile. Et quand le mort fat couché, elle plaça au
 
-chevet un verre où un brin de buis trempait dans l'eau
+[p. 37] chevet un verre où un brin de buis trempait dans l'eau
 bénite. Puis elle aspergea le corps, fit un signe de croix
 et tombant à genoux, se mit en prières.
 
@@ -858,7 +858,7 @@ n'nous à jamais fait que du mal!
 
 que Mare ETES
 
-; Etallez donc!
+; [p. 41] Etallez donc!
 Jean Gérard d'un brusque mouvement d'épaule,
 … envoya l'as de carreau rouler dans le fossé.
 +4 étaient là, une compagnie de lignards, revenant;
@@ -882,7 +882,7 @@ dans des pays de sauvages! Là-bas, en Crimée, les
 - gens habitaient des gourbis, des trous creusés dans la 19)
 terre, comme des bêtes. Il n'y avait pas de chemins,
 
-mais des ravins coupés d'ornières, hautes comme la
+[p. 42] mais des ravins coupés d'ornières, hautes comme la
 
 jambe. Et les chariots bizarres, étaient assemblés avec
 des chevilles de bois, sans qu'un seul clou entrât dans A
@@ -923,7 +923,7 @@ chaïit presque le sol. Une femme en sortit, et elle se mit
 à appeler ses poules. leur jetant des poignées d'avoine
 qu'elle prenait dans son tablier: « Petits, cocottes,
 
-petits, cocottes ». Les volailles picorant se pressaient à
+[p. 43] petits, cocottes ». Les volailles picorant se pressaient à
 de ses pieds dans un tournoiement d'ailes battantes. Alors
 
 Jean Gérard chancela, il crut entendre sa mère qui
@@ -967,7 +967,7 @@ D.. — Dis donc, v'là ta mère qui met la soupe au cra-
 
 Toute la compagnie s'esclaffa, secouée d'un gros rire. À
 
-Jean Gérard ne répondait pas, restait tout rêveur, le
+[p. 44] Jean Gérard ne répondait pas, restait tout rêveur, le
 . regard perdu dans le lointain.:
 Dans une prairie en contre-bas, un ruisseau coulait,
 rapide, tournoyant, glissant sur des lits d'herbes brillantes. La nappe verte, frétillant au soleil, s'en allait:
@@ -997,7 +997,7 @@ pâte attachés à leur peau. Des fumées bleues rôdaient,
 odeur de galette au lard et de pain chaud flottait,.
 É exquise, sortait des bougeries et des hangars, pénétrait #4
 
-._ le village entier. Puis venait la fête: après la grand
+._ [p. 45] le village entier. Puis venait la fête: après la grand
 121 messe, les familles s'attablaient dans les cassines om-
 54 breuses, pour lamper le vin gris, manger les quiches
 15 aux quouèches et les tartes au semsan qu'on servait sur
@@ -1027,7 +1027,7 @@ Jean Gérard alla poser son sac, son fusil, son équipement dans la voiture du m
 Il marchait, prenant à travers champs des raccourcis.
 Il marchait d'un bon pas de lignard, les basques de sa
 
-capote envolées derrière lui, le képi posé sur sa nuque
+[p. 46] capote envolées derrière lui, le képi posé sur sa nuque
 : que le soleil mordait. Colombey, Crépey, Ochey, défilèrent comme dans un rêve. À mesure qu'il approchaït,
 une fièvre, une impatience d'arriver le prenaient, précipitant ses pas sur la route blanche. Son cœur battaità
 se rompre; ses artères gonflées mettaient dans sagorge
@@ -1054,7 +1054,7 @@ même place, heureuses, tranquilles, immuables, n'ayant
 pas l'air de savoir qu'il existât des Turcs, des Tartares,
 des Kayserlicks. Il s'étonnait: au bord des prés, la
 
-sat Matte bouillonnante lavait les planches vermoulues du ‘is
+[p. 47] sat Matte bouillonnante lavait les planches vermoulues du ‘is
 lavoir, où les battoirs sonnaient dans la semaine. Une
 rangée de grands peupliers frissonnants dans la lumière [4
 . matinale, s'avivaient à leurs cimes de lueurs d'argent sous De
@@ -1084,7 +1084,7 @@ En des noms bizarres. Lui-même avait presque oublié ce EN
 …._ village, qui se faisait tout petit, au delà des mers, dans
 ni: ces pays sans fin, aux étendues éternellement silen- "+00
 cieuses.
-14 aie Avaient-ils acheté la chènevière si longtemps convoitée? Le bien n'avait-il pas dépéri sous leur gouverna
+14 aie Avaient-ils acheté la chènevière si longtemps [p. 48] convoitée? Le bien n'avait-il pas dépéri sous leur gouverna
 tion? Avec une douceur recueillie, il pensait aussi à la #2
 
 È Virginie Millet, sa bonne amie, une belle brune à la;
@@ -1133,7 +1133,7 @@ Jean Gérard tressaillit. Où était le jeune gars bien
 4 planté, aux joues rondes, qui avait quitté le pays? Un;
 vieux brisquard revenait, au nez en lame de couteau, à A
 
-la moustache rude, aux yeux luisants comme ceux d'un
+[p. 49] la moustache rude, aux yeux luisants comme ceux d'un
 épervier.
 Il balbutiait, le cœur tordu d'angoisse, ayant peur À
 De d'apprendre des choses. Il se décida, tout d'un coup, de.
@@ -1164,7 +1164,7 @@ vaguement le glissement mat de la boule, sur les plan- se
 . ches du jeu, le fracassement des quilles, cerclées de te
 fer, projetées sur le talus. Ces bruits familiers à son
 
-enfance, le jetaient dans une rêverie prolongée, créant
+[p. 50] enfance, le jetaient dans une rêverie prolongée, créant
 autour de lui une sorte d'illusion à la fois émouvante et
 
 fugace.
@@ -1216,7 +1216,7 @@ se mit à pleurer.
 
 De grosses larmes, lentes, coulaient sur ses joues. Il
 
-ouchait, reniflait, le corps tout secoué de sanglots. “1
+[p. 51] ouchait, reniflait, le corps tout secoué de sanglots. “1
 
 Et s'essuyant le visage de ses mains souillées de terre, Li.
 il devenait une chose grotesque, émouvante.
@@ -1253,7 +1253,7 @@ La Célestine allait et venait dans le petit jardin, que die
 
 … échorbant l'herbe d'une plate-bande, sarclant un plant
 
-d'asperges, en bonne ménagère qui ne perd pas une 5%
+[p. 52] d'asperges, en bonne ménagère qui ne perd pas une 5%
 minute. Jean Gérard la regardait, cloué sur place, tout
 frissonnant de tendresse. Elle lui paraissait toute petite. à
 Une mèche de cheveux blancs sortait de la coiffe de
@@ -1300,7 +1300,7 @@ L''émotion calmée, on parla. pi:
 La mère se reculait d'un pas, pour mieux voir SOn
 garçon, pour mieux le tenir sous son regard.
 
-— C'est donc toi, not Jean. — T'es donc pas mort.
+[p. 53] — C'est donc toi, not Jean. — T'es donc pas mort.
 
 — Pas si bête. —
 
@@ -1345,7 +1345,7 @@ reflet d'eau. Le buffet de noyer aux panneaux fendillés
 par la sécheresse, luisait. L'horloge battait dans sa
 gaine de bois. Au-dessus des fourrés d'orties, le sentier
 
-courait dans la côte en friche, oblique et sinueu
+[p. 54] courait dans la côte en friche, oblique et sinueu
 comme#un animal rampant. Une seconde fois Jean
 Gérard ressentit la même impression étrange, la même #3
 stupéfaction à la fois enveloppante et triste, en retrou-. A
@@ -1377,7 +1377,7 @@ le moment des gros ouvrages.
 Le vieux rentrait. La mère fit un clignement d'yeux
 entendu et détourna la conversation. Et
 
-— Ah çà, dit le père, tu ne nous quittes plus.
+[p. 55] — Ah çà, dit le père, tu ne nous quittes plus.
 
 — Pas plus tard que d'main. Faut que j'rejoigne à
 
@@ -1429,7 +1429,7 @@ battues encore et qui montaient jusqu'aux charpentes
 du toit, sous la tuile, bourrant le grenier,
 
 Émile Moselly ne
-A l'écurie, il retrouva la Minouche, une vieille pouliche À
+[p. 56] A l'écurie, il retrouva la Minouche, une vieille pouliche À
 grise, la mère des autres chevaux, et il eut plaisir à
 appliquer une claque sonore sur la croupe luisante de
 la jument.
@@ -1460,7 +1460,7 @@ daient sèches, cassantes. Des enfants passaient, soufflant à
 à tue-tête dans des trompettes, et les chevaux de bois
 tournaient dans un éblouissement d'or, de glaces, de
 
-La curiosité se levait sur le passage de Jean Gérard. ta
+[p. 57] La curiosité se levait sur le passage de Jean Gérard. ta
 Desgensl'accostaient. Il racontait ses campagnes, tandis
 : … quele vieux, derrière lui, s'enorgueillissait. à
 
@@ -1502,7 +1502,7 @@ Le mari s''avançait:
 à — Sans rancune, mon vieux. — Qui va à la chasse,
 É perd sa place.
 
-Puis il insista: à 211600
+[p. 58] Puis il insista: à 211600
 1 — Puisqu'on se retrouvait, on ne se ferait pas la
 . figure. On boiraïit un coup ensemble et on se quitterait
 bons amis.
@@ -1532,7 +1532,7 @@ A grande, nous nous marierons…
 ‘A Il ajouta doucement :
 mA — Tu m'attendras au moins, toi.; A
 
-femme ne dit rien, et s'étant penchée à la fenêtre,
+[p. 59] femme ne dit rien, et s'étant penchée à la fenêtre,
 
 elle par regarder avec attention des gens de la ville!
 

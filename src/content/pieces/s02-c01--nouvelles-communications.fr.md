@@ -151,7 +151,7 @@ Je crois que vous faites bien de vous adresser en
 particulier aux instituteurs, — à condition de choisir,
 
 premier cahier de la deuxième série
-bien entendu, et il est probable que vos adresses ne
+[p. 10] bien entendu, et il est probable que vos adresses ne
 sont pas libellées au hasard.
 
 Il faudrait que vos cahiers, — qui ne s'adressent qu'à
@@ -183,7 +183,7 @@ La méthode gagnerait-elle de proche en proche
 
 Dans Le Matin de ce matin, ou, comme on dit, dans ce
 
-Matin, je lis sous la rubrique On réclame cette lettre,
+[p. 11] Matin, je lis sous la rubrique On réclame cette lettre,
 qui ne reproduit ni l'opinion du Matin ni la mienne
 Monsieur le directeur,
 
@@ -213,7 +213,7 @@ Le Matin a commencé à donner souvent, en particulier sous cette rubrique, des 
 proposés. La méthode gagnerait-elle de proche en proche? Ton
 
 ! premier cahier de la deuxième série
-rue du Lac, Ixelles Bruxelles, 16 juillet 1900
+[p. 12] rue du Lac, Ixelles Bruxelles, 16 juillet 1900
 Cher monsieur Péguy,
 Nous trouvons dans vos cahiers des parties intéressantes, les lettres des abonnés de province — instituteurs et autres jeunes gens — désireux de nous débarrasser de l'ignorance et du cléricalisme. Maïs nous sommes déçus de trouver dans ces cahiers une deuxième
 et même une troisième édition du Mouvement Socialiste.
@@ -236,7 +236,7 @@ le calomnient pas. Il réserve son temps et son éloquence pour les
 groupements et agglomérations guesdistes. — Note antérieure aux
 derniers congrès.
 
-son grand cœur et sa largeur d'idées, autant qu'ils
+[p. 13] son grand cœur et sa largeur d'idées, autant qu'ils
 détestent la raideur et l'intolérance de Guesde: malgré
 tout, ils conservent à l'égard de Jaurès une certaine
 défiance, à cause de ses origines bourgeoises, et son
@@ -261,7 +261,7 @@ M. Lebourdieu commençait par sourire: écoutons,
 disait-il, écoutons patiemment les arguments de saint
 
 premier cahier de la deuxième série
-Anselme. Alors il m'écoutait. Cette plaisanterie hebdo_ madaire me valait une audience hebdomadaire. Les
+[p. 14] Anselme. Alors il m'écoutait. Cette plaisanterie hebdo_ madaire me valait une audience hebdomadaire. Les
 mathématiciens aiment les calembours et les autres
 jeux d'un esprit incontesté. Tous les mercredis matin,
 jour où nous avons classe tous les deux à huit heures,
@@ -292,7 +292,7 @@ jour où M. Bourdieu ne me le dit pas une deux cent
 quatorzième fois. J'ajoute, pour l'intelligence de ce qui
 suit, que l'éclatante ignominie du commandant comte
 
-avait le plus fortement contribué à cet ébranlement de
+[p. 15] avait le plus fortement contribué à cet ébranlement de
 conscience.
 
 Or j'attendais serein le mercredi demain matin habituel quand hier lundi M. Bourdieu vint me trouver
@@ -335,7 +335,7 @@ est à craindre que la littérature ne subisse de fâcheuses
 
 premier cahier de la deuxième série
 
-— N'ayez pas cet air embarrassé, me dit-il froidement: ce sont nos amis de l'Aurore qui ont inséré cela
+[p. 16] — N'ayez pas cet air embarrassé, me dit-il froidement: ce sont nos amis de l'Aurore qui ont inséré cela
 dans leur memento bibliographique de ce matin.
 
 Je demeurai baba, comme disait l'ami Tharaud. Mon
@@ -359,7 +359,7 @@ Faudra-t-il que je fasse mon discours moi-même”? Aidemoi de ta subtilité. Fa
 (1) Notre ami Anselme Legourd a dû faire et prononcer lui-même
 son discours, qui fut excellent, sur le souci de la vérité dans l'histoire de la littérature française.
 
-Cher camarade,
+[p. 17] Cher camarade,
 
 En jetant les yeux sur le Socialiste que reçoit un de
 mes amis, je viens de m'apercevoir qu'il contient une
@@ -390,7 +390,7 @@ Montrez-leur que seule la sincérité est socialiste et que
 seule par suite elle peut être utile à la cause, car,
 
 premier cahier de la deuxième série
-comme le disait très bien Jaurès dans un de ses récents
+[p. 18] comme le disait très bien Jaurès dans un de ses récents
 articles, en habituant le peuple au mensonge, à la
 calomnie gratuite, nous cultivons un terrain qui sera
 tout prêt à recevoir la semence nationaliste.
@@ -421,7 +421,7 @@ boulevard Émile Augier, Paris
 (1) Ces cahiers ne peuvent et ne veulent tirer personne, si intéressant soit-il, d'aucune situation, si pénible soit-elle. Nous collaborons
 seulement avec nos abonnés. Des hommes libres se tirent d'affaire eux-mêmes librement. Comme collaborateurs nous prions nos
 
-Je profite de la même occasion pour vous signaler les
+[p. 19] Je profite de la même occasion pour vous signaler les
 poursuites dirigées par le gouvernement contre DuboisDesaulle, et contre lesquelles La Petite République n'a
 pas protesté; — je ne crois même pas qu'elle les ait
 signalées.
@@ -459,7 +459,7 @@ la Petite République publiant en entier les deux grands discours de
 Jaurès et de Guesde à Lille.
 
 premier cahier de la deuxième série
-dépasse toutes nos prévisions. Nos lecteurs pourront d'ail- à
+[p. 20] dépasse toutes nos prévisions. Nos lecteurs pourront d'ail- à
 leurs se rendre compte de la portée sociale de ce courageux
 livre dont nous donnons sous ce titre: « Au bureau de placement » un extrait à notre première page.
 Chez Fasquelle, 11, rue de Grenelle.
@@ -485,7 +485,7 @@ Mirbeau a dû faire son roman pour éprouver jusqu'où
 irait la platitude et la moutonnerie de ses bons camarades les journalistes. Il est déplorable que tu en sois
 devenu un. Au moins par le silence.
 
-Beaune-la-Rolande, lundi 23 juillet 1900
+[p. 21] Beaune-la-Rolande, lundi 23 juillet 1900
 
 Je lis dans l'Aurore de ce matin, reoue des livres
 Oh! sans doute, Tartufe et Basile sortiront encore tout
@@ -515,7 +515,7 @@ public pour faire une recherche de toxicologie.
 
 premier cahier de la deuxième série
 
-Je ne suis pas clérical, mais il est immonde un peu
+[p. 22] Je ne suis pas clérical, mais il est immonde un peu
 d'attribuer aux épandages de M. Mirbeau la belle parabole des semailles.
 
 Enfin et surtout, il est extraordinaire qu'on ne puisse
@@ -546,7 +546,7 @@ lettre.
 
 La carte postale portail ces simples mots
 Si j'étais candidat à la dictature, au lieu d'être un
-candidat malheureux à l'agrégation, je ferais des romans comme {le Journal d'une femme de chambre et je
+candidat malheureux à l'agrégation, je ferais des [p. 23] romans comme {le Journal d'une femme de chambre et je
 les ferais vendre sur les boulevards pour deux sous.
 
 Bien entendu on reparle de Flaubert, on va reparler
@@ -575,7 +575,7 @@ Il est assez amusant que le monsieur journaliste se
 soit obstiné à nommer ce roman les Mémoires d'une
 femme de chambre. Dès repue blanche le roman se
 nommait le Journal d'une Femme de chambre. Le jourpremier cahier de la deuxième série
-naliste aura pensé obscurément que Mémoires était plus
+[p. 24] naliste aura pensé obscurément que Mémoires était plus
 grand, plus historique. M. Gaston Méry n'a:t-il pas, autant
 
 que je me rappelle, publié les Mémoires de Vacher?
@@ -606,7 +606,7 @@ soufrées de M. Drumont nous ont confirmé que
 
 M. Rochefort et que M. Drumont avaient la mentalité
 
-antisémitique. Pourquoi nos journalistes ont-ils fait un
+[p. 25] antisémitique. Pourquoi nos journalistes ont-ils fait un
 sort aux chemises et aux araignées, si les mêmes imaginations sont à la gloire de M. Mirbeau. Avons-nous
 assez exclamé après Rochefort et après Drumont..
 
@@ -643,7 +643,7 @@ romans de M. Mirbeau. Si l'on dessinait la région de
 ces imbéciles et de ces désœuvrés, et d'ailleurs la
 
 ) premier cahier de la deuxième série
-région des gens qui achètent le Mirbeau sachant ce
+[p. 26] région des gens qui achètent le Mirbeau sachant ce
 que c'est, M. Mirbeau n'ignore pas que les deux régions
 coïncideraient presque. Cest même là-dessus qu'il
 compte pour avoir le fort tirage. Enfin le monsieur jourh naliste constate cette coïncidence dans son tout dernier paragraphe — parabole des semaïlles. Non, je vais
@@ -671,7 +671,7 @@ Car, en ces Mémoires d'une femme de chambre, Mirbeau,
 Surmontant tous les dégoüts — tel le chirurgien de quelque
 sombre Saint-Lazare — a mis patiemment à nu la plus
 
-hideuse de nos plaies sociales: la domesticité avec toutes
+[p. 27] hideuse de nos plaies sociales: la domesticité avec toutes
 
 - ses misères physiques et morales, la domesticité, ce moderne esclavage dont les affranchies forment les gros contingents de la prostitution, libre ou cloîtrée, ne faisant en
 somme que changer d'ergastule.
@@ -717,7 +717,7 @@ magie d'un art prodigieux.
 (1) Je ne le lui ai pas fait dire, au monsieur journaliste.
 
 premier cahier de la deuxième série
-Mais qu'on ne s'y trompe pas: Les Mémoires d'une femme
+[p. 28] Mais qu'on ne s'y trompe pas: Les Mémoires d'une femme
 de chambre ne seront jamais fauteurs de corruption, et
 donneront au contraire l'horreur des vices que célèbrent
 quotidiennement certains académiciens rédacteurs des maisons Tellier de Paris. Mirbeau a vu et observé un monde

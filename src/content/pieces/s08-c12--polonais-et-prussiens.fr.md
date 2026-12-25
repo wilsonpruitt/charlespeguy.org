@@ -5,7 +5,7 @@ lang: fr
 title: Polonais et Prussiens
 author: edmond-bernus
 isAvertissement: false
-wordCount: 15123
+wordCount: 22452
 ---
 Pol et Prussiens
 paraissant seize fois par an
@@ -146,7 +146,7 @@ par une coïncidence vraiment tragique la crise de la Sa
 "498 maladie et la mort de Canton est venue pendant la
 semaine même où Bernus avait ses épreuves à corriger.
 
-CHAPITRE
+[p. 119] CHAPITRE
 
 Ù La cause polonaise a contre elle un gouvernement
 
@@ -177,7 +177,7 @@ dans cette voie, ils ont été en progressant, créant sans
 
 de la résistance du peuple polonais
 
-cesse des sociétés nouvelles, les fédérant entre elles,
+[p. 120] cesse des sociétés nouvelles, les fédérant entre elles,
 
 ‘les perfectionnant, les soutenant financièrement avec un
 esprit de sacrifice admirable. (1) La plupart de ces
@@ -223,7 +223,7 @@ Berlin, 1901, pages 53 et suivantes.
 
 4 (3) Sur ces associations, voyez l'ouvrage déjà cité: Die Polen
 
-De Rheinisch-westfälischen Steinkohlen-Bezirke, et la collection du Wia-
+De Rheinisch-westfälischen Steinkohlen-Bezirke, et la collection du [p. 121] Wia-
 
 En 1901, il y avait déjà 125 associations analogues
 dans les districts de l'Ouest. La plupart de ces organisations portent le nom d'un saint, qui est le patron du
@@ -257,7 +257,7 @@ Les sociétés qui comptent plus de membres sont rares. L'as-
 1 sociation de Sainte-Barbe, à Bottrop, avait 410 membres en
 
 de la résistance du peuple polonais
-Les associations vivent surtout de minimes cotisa-
+[p. 122] Les associations vivent surtout de minimes cotisa-
 We: tions et de dons volontaires. Elles ne sont pas riches.
 ex. Celles qui; comme le Jednosc, à Bochum, ou « Saint- Le
 À Casimir » à Bankau, ont un millier de marks à la a
@@ -287,7 +287,7 @@ Des sociétés entières, bannières en tête, participent à
 des pèlerinages à Kewlar. Dans les occasions solen- -
 ) nelles, les groupements s'invitent entre eux. Ainsi la -
 
-; Société de Saint-Adalbert, fêtant la commémoration de
+; [p. 123] Société de Saint-Adalbert, fêtant la commémoration de
 ! la consécration de son drapeau, réunit dix-sept sociétés
 sœurs.
 Les Polonais ont toujours aimé les pompes brillantes,
@@ -326,7 +326,7 @@ marcher en rangs. Défense fut faite au porte-drapeau a.
 vue
 (1) Voyez Wiarus Polski, 28 avril 1898.
 
-de la résistance du peuple polonais pin
+[p. 124] de la résistance du peuple polonais pin
 de ceindre son écharpe et au président de porter une épée.
 « Ce n'est pas carnaval aujourd'hui dit assez grossiè-;
 
@@ -372,7 +372,7 @@ sont naturellement encore plus nombreuses. Là aussi la:
 
 ; Voyez Wiarus Polski du 22 novembre 1898.
 
-fédération des différentes associations a donné plus de
+[p. 125] fédération des différentes associations a donné plus de
 cohésion à tout le mouvement. Des congrès réunissent
 de temps à autre les délégués de toutes les branches
 À d'une fédération. Très souvent la Galicie y envoie des
@@ -401,7 +401,7 @@ LA polonais se réunit à Posen.
 (3) On trouvera une bonne photographie dans Tetzner: Die
 
 4 "aid de la résistance du peuple polonais
-D'après leurs statuts, les Sokols ne s'occupent que de.
+[p. 126] D'après leurs statuts, les Sokols ne s'occupent que de.
 gymnastique. Mais, sans aller jusqu'à dire comme cer-
 é tains Allemands, qu'ils sont organisés de manière à
 servir de premier groupement militaire en cas d'insur- a
@@ -434,7 +434,7 @@ de Sokols, semblable au faucon, bien au-dessus de la vie
 4 la pensée doit devenir parole, et la parole action. ‘te
 (1) Cité par Wagner: Der Polenring, page
 
-Devant ces manifestations, le gouvernement a pris
+[p. 127] Devant ces manifestations, le gouvernement a pris
 peur. La police se montre chaque jour plus tracassière,
 les tribunaux plus sévères. En 1896, la police et, sur
 14 appel, le président de la province, défendent au Sokol à
@@ -464,7 +464,7 @@ nationale dont l'organe principal est le Prseglond Wszechpolski, A
 à Léopol. Ce parti, que les éléments plus avancés accusent de cléricalisme (voyez article de Wierny dans le Courrier Européen du
 
 de la résistance du peuple polonais
-des ramifications dans la Pologne allemande. Ses chefs
+[p. 128] des ramifications dans la Pologne allemande. Ses chefs
 
 sont en Galicie ou à l'étranger. C'est à elle qu'appartient
 
@@ -507,7 +507,7 @@ aussi la revue Dla Ojczyzny, qui paraît à Paris depuis 1906.
 1 dans Polenstimmen, page
 (4) Voyez Massow: Polennot, pages 115 et suivantes; Ostmark,
 
-La dernière création polonaise est la « Straz » (garde), À
+[p. 129] La dernière création polonaise est la « Straz » (garde), À
 vaste ligue de défense, fondée en 1905 (1) par ce même.
 M. de Koscielsky, en qui l'empereur avait naguère cru
 deviner un allié. Cette société est la contre-partie slave
@@ -538,7 +538,7 @@ Ostrowo, et quatre pour la ville de Posen.
 surveiller.
 
 "144088 de la résistance du peuple polonais
-ï ces sacrifices n'ont pas été perdus. Non seulement les
+ï [p. 130] ces sacrifices n'ont pas été perdus. Non seulement les
 Polonais ont maintenu leur nationalité, mais ils ont fois absorbé une partie de la population allemande. Ce
 à travail d'assimilation, qui s'est accompli dans le cou-!
 rant du dix-neuvième siècle, surtout à partir de 1850, est À
@@ -610,7 +610,7 @@ zur Geschichte der Polonisierungsbestrebung'en der Provinz Posen,
 Posen, 1882.
 
 de la résistance du peuple polonais
-venaient des environs de Bamberg, et le nom de « Bamberger » fut appliqué aussi aux quelques familles venues
+[p. 132] venaient des environs de Bamberg, et le nom de « Bamberger » fut appliqué aussi aux quelques familles venues
 un peu plus tard du Wurtemberg. Les colons s'établirent dans les villages de Ratai, Demsen (Dabrèc en
 polonais), Luban, Wilda, Ierzye, Wirnary, Gurczyn, et
 Hi. même un peu plus loin, à Czapary et Wivrek. Chose
@@ -638,7 +638,7 @@ peu plus tôt. En 1858, à propos d'une inspection scolaire
 à enfants répondent beaucoup mieux en polonais qu'en
 allemand. Un rapport de 1867 constate que les enfants
 
-lisent mal l'allemand et sans le compréndre. En 1882,;
+[p. 133] lisent mal l'allemand et sans le compréndre. En 1882,;
 les pères, qui portent presque tous des noms germaniques, protestent, parce que l'on veut apprendre à
 3 leurs enfants le catéchisme en allemand. « Nous
 sommes, disent-ils, de religion catholique et de nationalité polonaise. »
@@ -662,7 +662,7 @@ père, converti au catholicisme, est Allemand, que la:
 mère est Allemande et protestante, et que les deux
 il: parents savent mal le polonais.
 
-CHAPITRE
+[p. 134] CHAPITRE
 
 Mais les Allemands à leur tour,se sont organisés. Et
 ne devant leur offensive redoutable, les Polonais doivent,
@@ -690,7 +690,7 @@ Marches de l'Est ». (1) Mais ce nom un peu long fut rem-
 É 4 l'Est). A la tête de cette organisation se trouvaient trois sul
 4 (1) « Verein zur Fôrderung des Deutschtums den Ostmarken ».
 
-grands propriétaires allemands de la province de Posen: de
+[p. 135] grands propriétaires allemands de la province de Posen: de
 
 MM. Ferdinand von Hansemann, Kennemann, et le site
 major en retraite von Tiedemann. Les Polonais, réunissant les initiales de ces trois noms, surnommèrent cette peu
@@ -724,7 +724,7 @@ demployés postaux faisant partie de la société (Chambre des
 députés, séance du 21 janvier 1896). CE
 
 de la résistance du peuple polonais
-A la fin de la première année, la société comptait
+[p. 136] A la fin de la première année, la société comptait
 déjà environ 3.500 membres rien qu'en Posnanie et
 environ 1.000 en Prusse Occidentale. En peu de temps,
 elle fit des progrès étonnants. En juin 1903, elle avait
@@ -751,7 +751,7 @@ Ensuite un membre fait une conférence sur un sujet
 Nu. 5.110 en Silésie, 1.750 en Prusse Orientale, et 11.992 dans le reste
 de l'Empire.
 
-touchant la question polonaise. La partie officielle se
+[p. 137] touchant la question polonaise. La partie officielle se
 termine par les classiques « hoch! » en l'honneur de le
 l'empereur. D''ordinaire les membres restent encore
 1 quelques heures ensemble à boire de la bière en chantant des chansons patriotiques. De temps à autre, les
@@ -774,7 +774,7 @@ montre inlassable dans sés efforts pour faire connaître
 ce qu'elle appelle « le danger polonais ». Elle répand
 des brochures à des milliers d'exemplaires. (3) Les
 titres en sont bien suggestifs: Le capital allemand et le
-Polonisme, Le petit livre de Sedan, Allemagne veutelle conserver les Marches de l'Est où non? En 1992
+Polonisme, Le petit livre de Sedan, Allemagne [p. 138] veutelle conserver les Marches de l'Est où non? En 1992
 paraît un Recueil de chants de la Société des Marches
 4 orientales. Des rimailleurs patriotiques s'empressent
 4 d'emboucher la trompette de guerre. Toutes sortes de
@@ -801,7 +801,7 @@ BA. conciliation, par M. Goldbeck, #dont les sentiments hakatistes
 De. étaient connus. Voyez Massow: Ouvrage cité, page 253, puis
 Der: et suivantes.
 
-naise et publie des extraits soigneusement choisis des
+[p. 139] naise et publie des extraits soigneusement choisis des
 journaux slaves. (1) Elle est d'autant plus redoutable
 qu'elle a parmi ses chefs des hommes connaissant admirablement les conditions économiques des provinces à
 orientales, sachant le polonais, n'ignorant aucun des
@@ -823,7 +823,7 @@ Presse. Berlin, 1902.
 (3) Id., VI, 4: Deutsche Lehrlinge für den Osten.
 
 de la résistance du peuple polonais,
-germaniques, il enrpêche même pariois qu'un magasin
+[p. 140] germaniques, il enrpêche même pariois qu'un magasin
 ne tombe en main polonaise. (1)
 L'argent ne lui manque pas, car outre les cotisations,
 des dons importants viennent alimenter sa caisse.
@@ -850,7 +850,7 @@ L'Ositmarkenverein est soutenu par deux autres asso-
 allemande, (4) et « Alldeutscher Verband ». Cette der-
 (4) Voyez son organe périodique: Das Handbuch des Deutschtums
 
-nière ligue, la plus agressivement chauvine que nous
+[p. 141] nière ligue, la plus agressivement chauvine que nous
 A connaissions, a des prétentions autrement grandes que
 notre pauvre « Ligue des patriotes ». C'est l'association
 impérialiste par excellence. (r) Dans la déclaration de
@@ -882,7 +882,7 @@ Docteur Reissmann-Grone: Die slatwische Gefahr der Ostmark,
 : louvrage déjà cité sur les Polonais du bassin rhéno-westphalien.
 (4) Voyez Petzet: Ouvrage cité, pages 67-68, et Ostmark, 12 de
 
-charité chrétienne ne peut qu'être agréable au Dieu des
+[p. 142] charité chrétienne ne peut qu'être agréable au Dieu des
 armées.
 Il est inutile de dire que l''Ostmarkenvereiïn est bien
 à 4 en haut lieu. Les ministres le comblent d'éloges du haut
@@ -908,7 +908,7 @@ Le majorité du Reichstag, dans la presse comme dans la littérature et l'histoi
 4 signe H. K. T., le cri unanime: Crucifiez, détruisez, anni-
 (70 hilez la nation polonaise récalcitrante... On a créé un (n) Voyez Temps du 19 novembre 1904. 3 à
 
-table enfer dantesque pour deux ou trois millions de
+[p. 143] table enfer dantesque pour deux ou trois millions de
 sujets, et à l'entrée on a mis l'inscription: Poloni! Lasciate 1208 ne
 ogni speranza! L'Allemand met un genou sur la poitrine du
 Polonais, il lui serre la gorge, lui arrache la langue et réclame encore de l'affection.
@@ -942,7 +942,7 @@ g. Der Polenring, pages 65 et 66. Voyez aussi Ostmark, Il, 10, page
 
 de la résistance du peuple' polonais
 
-de haine avec toutes ses manifestations, avec ses colères Le
+de [p. 144] haine avec toutes ses manifestations, avec ses colères Le
 légitimes, avec ses exagérations aussi. Les Polonais se
 
 replient sur eux-mêmes. Ils fêtent avec bruit leurs anniversaires nationaux: la constitution de 1793, les.révolutions de 1830 et de 1863, même la bataille de Tannen-
@@ -990,7 +990,7 @@ du 15 janvier 1901; Dziennik Kujawski du 18 janvier 1901.
 
 (7) Numéro du 31 janvier 1go01.
 
-Premier. (1) On ose ce qu'on n'avait jamais osé. Un
+[p. 145] Premier. (1) On ose ce qu'on n'avait jamais osé. Un
 comte polonais hisse sur son château un drapeau avec
 l'inscription: « Mort aux Allemands ». (2) Les conûlits
 sont journaliers. À Posen, on parodie les chants natio-
@@ -1022,7 +1022,7 @@ avec leurs poules et leurs cochons. Voyez aussi la description burlesque d'un ha
 Particle violent des Dziennik Polski du 25 mai 1897.
 
 de la résistance du peuple polonais Faut TE
-à presse qui est haïneux, (1) ce sont les actes des auto-
+[p. 146] à presse qui est haïneux, (1) ce sont les actes des auto-
 1° rités qui deviennent de plus en plus... russes.
 Les étudiants polonais de l'école technique de Dresde
 avaient formé une société, la « Letichia ». Cette société
@@ -1053,7 +1053,7 @@ il n'y a pas de peuple polonais. Le peuple polonais a cessé d'exisRe ter avec l
 plus de peuple. »
 SARA te
 
-Agé de vingt et un ans, est condamné, en mai 1902, à
+[p. 147] Agé de vingt et un ans, est condamné, en mai 1902, à
 Tout membre de l''Ostmarkenverein a le droit d'intenter un procès, pour injure personnelle, à un Polonais
 qui a mal parlé de la puissante société. C'est ce qui
 ( ressort d'un jugement intéressant. Le fait vaut la peine ni
@@ -1080,7 +1080,7 @@ prussienne, dans la séance du 17 février 1902. Le
 
 4 de la résistance du peuple polonais
 
-ministre écarta dédaigneusement cette protestation, aux
+[p. 148] ministre écarta dédaigneusement cette protestation, aux
 
 applaudissements de la majorité. Et l''Ostmark, rendant
 
@@ -1130,7 +1130,7 @@ président d'une société de Schroda est condamné pour
 
 La même amende est infligée à un ouvrier du nomde.
 
-(4) Id., IV, 12, page 104. Les considérants du jugement sont sin-
+(4) Id., IV, 12, page 104. Les considérants du jugement sont [p. 149] sin-
 
 Stiller, qui a osé orthographier son nom à la polonaise À
 
@@ -1167,7 +1167,7 @@ LA entre gens de même opinion. Ces chants sont donc à
 interdits non quant à leur effet, mais pour eux-mêmes;
 leurs paroles ou leur mélodie sont punissables « en soi ».
 
-Enr Cette opinion philosophique ou juridique est si caractéristique, que l'on peut en faire un critérium, et diviser
+Enr [p. 150] Cette opinion philosophique ou juridique est si caractéristique, que l'on peut en faire un critérium, et diviser
 a les pays en ceux où il y a des chants punissables « en
 he. soi » et les autres. Dans la première catégorie il y a la
 À Prusse, la Russie et peut-être la Turquie; dans la
@@ -1188,7 +1188,7 @@ De après, dans un discours électoral, il rappela l'incident A
 jolie fable à morale politique: « Le député polonais et
 les chanteurs reconnaissants. »
 
-Tous ces jugements de tribunaux sont importants
+[p. 151] Tous ces jugements de tribunaux sont importants
 comme symptômes d'un état d'esprit; ils sont graves en À
 tant que manifestations d'un état moral particulier. A ne
 ce point de vue, certes, on ne saurait trop les méditer.
@@ -1214,7 +1214,7 @@ l'Ouest dans les provinces orientales. Celles-ci, excep- A
 
 de la résistance du peuple polonais du.
 
-tion faite de la Silésie, sont pauvres, presque misérables; et nous avons déjà vu que cette pauvreté a été
+[p. 152] tion faite de la Silésie, sont pauvres, presque misérables; et nous avons déjà vu que cette pauvreté a été
 
 va jusqu'ici la plus solide garantie contre l'envahissement
 
@@ -1268,7 +1268,7 @@ provinces occidentales. La population est habituée à se
 
 71008 cité, pages 34 et suivantes.
 
-4 passer de tout confort. Dans beaucoup de grands
+4 [p. 153] passer de tout confort. Dans beaucoup de grands
 domaines, il n'y a ni lits ni même de couvertures pour
 
 les domestiques et les ouvriers agricoles. Chacun se case
@@ -1327,7 +1327,7 @@ qui ne prépare cependant pas aux examens. (4) Car les
 : déjà 220 élèves. Voyez professeur H. Albrecht: Handbuch der
 Dr. (4) Voyez une critique assez acerbe de cette création dans le À
 
-Allemands ne veulent pas entendre parler d'une Uni
+[p. 155] Allemands ne veulent pas entendre parler d'une Uni
 versité régulière à Posen, qui deviendrait très vite le à
 lieu de rassemblement des étudiants polonais. (1) Par
 
@@ -1357,7 +1357,7 @@ Lande dont l'organe est Das Land, publié par Sohnrey, un spéle cialiste pour l
 À Pologne.
 
 1 de la résistance du peuple polonais
-; dit, la Posnanie et la Prusse Occidentale sont des pays
+; [p. 156] dit, la Posnanie et la Prusse Occidentale sont des pays
 agricoles, qui ne se prêtent pas à l'industrie. « industrialisation de l'Est que prêchent certains écono-;
 mistes allemands, (1) ne semble pas avoir de grandes
 chances.
@@ -1380,7 +1380,7 @@ e. La conquête du sol est un des points principaux du
 - de Flottwell. Seulement le gouvernement prussien a
 : longtemps commis l'erreur de-chercher à maintenir en
 
-Posnanie le régime de la grande propriété terrienne, (1)
+[p. 157] Posnanie le régime de la grande propriété terrienne, (1)
 qui s'est développée au détriment de la petite propriété.
 Or, la grande propriété, telle qu'elle existe dans l'Est, 4)
 14 est un obstacle à la germanisation, bien que la plupart
@@ -1414,7 +1414,7 @@ LA (représentant 161.631 hectares) vivaient autre part. Des 75 grands
 traient eux-mêmes leurs terres. Voyez Petzet : Ouvrage cité; ‘à
 
 140 de la résistance du peuple polonais FOIE
-dans les cRittergüter » aussi bien que dans les domaines à à.
+[p. 158] dans les cRittergüter » aussi bien que dans les domaines à à.
 de la couronne. Ainsi, dans le domaine de Krotoschin
 1 compte plus que
 Le même phénomène se produit dans les grands maines affermés: dans ceux du prince de Reuss, dans
@@ -1440,7 +1440,7 @@ déperdition énorme, qui fait tort à la cause alle__ mande. (3) Beaucoup de gr
 d'hypothèques.
 Les possesseurs de biens équestres (Rittergüter) ont,
 
-À il est vrai, des privilèges politiques, grâce auxquels les”
+[p. 159] À il est vrai, des privilèges politiques, grâce auxquels les”
 Allemands conservent la majorité au Landtag provincial et dans plusieurs assemblées de cercle (Kreistage) à
 : de la Posnanie. Mais cet avantage est peu de chose en
 comparaison du détriment occasionné par le régime
@@ -1470,7 +1470,7 @@ gebiete Posen und Westpreussen. Berlin, 1897 (avec deux cartes
 
 400 de la résistance du peuple polonais L'ART
 
-pour le même but cent nouveaux millions, et en 1902,
+[p. 160] pour le même but cent nouveaux millions, et en 1902,
 
 “4 150 millions de marks. Une pareille dépense prouve
 
@@ -1530,7 +1530,7 @@ Ne (2) Au début, le président était le gouverneur de la Posnanie,
 
 de l'instruction publique pour donner à la commission un présine dent particulier,
 
-tants, qu'elle ne perd jamais de vue, même lorsqu'ils
+[p. 161] tants, qu'elle ne perd jamais de vue, même lorsqu'ils
 ont acquitté leurs dettes envers elle.
 
 Les achats sont faits d'après une tactique savante. (1)
@@ -1564,7 +1564,7 @@ de la surface totale.
 Ouvrage cité, pages 22-29. Pour les années 1886-1896, on trouvera
 des chiffres dans Petzet: Ouvrage cité, pages 53 et suivantes.
 
-: Jusqu'en 1900, la commission avait acheté 64.400 hec-
+: [p. 162] Jusqu'en 1900, la commission avait acheté 64.400 hec-
 : tares (soit 43,7 0/0) à des Allemands et 83.035 hectares
 Avant la terrible loi de 1904, elle avait à lutter contre
 de grandes difficultés. Grâce à la concurrence que lui
@@ -1597,7 +1597,7 @@ Ee. sont convertis en prés. Les routes sont empierrées; des
 
 dentale.
 
-granges, étables, laiteries, etc., ou tout au moins de À
+[p. 163] granges, étables, laiteries, etc., ou tout au moins de À
 réparer ceux qui existent. Ici aussi on a tâtonné avant
 
 de contenter les colons. Lorsqu'on leur livrait les bâti
@@ -1637,7 +1637,7 @@ Voyez les plans et descriptions des différents types de fermes
 ! dans Sohnrey: Ouvrage cité, pages 52-83. Ni
 
 de la résistance du peuple polonais
-Le) Le domaine équestre de Tarnowo (cercle de Posen-
+Le) [p. 164] Le domaine équestre de Tarnowo (cercle de Posen-
 Ouest), qui a une superficie totale de 1.195,55 hectares,
 ; fut divisé de la manière suivante
 1,78 hectare fut employé pour la maison d'école
@@ -1698,7 +1698,7 @@ Sohnrey: Ouvrage cité, pages 113 et suivantes.
 
 \‘he de la résistance du peuple polonais
 
-À En général, on fait venir de préférence des Protes
+[p. 166] À En général, on fait venir de préférence des Protes
 
 tants, parce qu'on craint pour les Catholiques l'influenee
 
@@ -1742,7 +1742,7 @@ hé. (3) Pour empêcher la spéculation, il est stipulé (paragraphe 4 des 4e
 courant des cinq premières années, le colon doit au fisc la rente
 ; 0 de la première année.
 
-ï bâtiments et son mobilier contre l'incendie ainsi que ses a
+ï [p. 167] bâtiments et son mobilier contre l'incendie ainsi que ses a
 récoltes contre la grêle. IL n'a pas la faculté de morceler son lot. En cas de vente, la commission garde le
 À droit de préemption; en cas de location, elle peut à
 4 refuser le gérant ou le fermier proposé par le colon. Ces
@@ -1776,7 +1776,7 @@ lonka (cercle de Marienwerder).
 
 : 2: 0/NÈet de la résistance du peuple polonais
 
-1% des représentants de différentes sectes. (1) La chapelle
+1% [p. 168] des représentants de différentes sectes. (1) La chapelle
 
 ù neuve d'une colonie resta absolument vide, tous les
 
@@ -1830,7 +1830,7 @@ ni montrer plus bienveillante que tracassière, et en cas de
 
 ) (2) En 1900, 120 nouvelles communes avaient été fondées.
 
-L'administration a fait preuve d'initiative intelligente
+[p. 169] L'administration a fait preuve d'initiative intelligente
 en encourageant la mutualité sous toutes ses formes.
 Grâce à elle, il existe des distilleries et des laiteries
 communales. A la fin de l'année 1900, il y avait dans
@@ -1860,7 +1860,7 @@ Landbank für die Jahre 1896 und 1897, et la conférence du directeur de la banq
 actionnaires ont reçu un dividende de 7 o/o.
 
 4 de la résistance du peuple polonais
-plus grandes demandent un capital élevé, souvent difficile à trouver, elles exigent une domesticité nombreuse;
+[p. 170] plus grandes demandent un capital élevé, souvent difficile à trouver, elles exigent une domesticité nombreuse;
 
 et ce sont ordinairement des ouvriers et domestiques
 polonais que ‘les colons allemands sont obligés de
@@ -1895,7 +1895,7 @@ A achète la terre du Polonais, qui avec la somme reçue
 4 acquiert la propriété de son voisin allemand. j'ut
 ( Voyez Stumpfe: Ouvrage cité, page
 
-Malgré tout, l'œuvre de colonisation est, croyons-
+[p. 171] Malgré tout, l'œuvre de colonisation est, croyons-
 
 nous, un danger sérieux pour la cause polonaise. Il ne
 
@@ -1950,4 +1950,384 @@ nouveau à la défensive.
 
 Avec beaucoup d'habileté, ils ont su se servir d'une A
 
-ï institution prussienne, la « Commission générale de il
+ï institution prussienne, la « Commission générale de il [p. 172] Bromberg », créée par les lois du 27 juin et du 7 juillet 1891. Cette commission achète des terres, sur lesquelles elle établit des cultivateurs, moyennant le payement d'une rente annuelle. Le but de cette organisation n'était pas, comme celui de la Commission de colonisation, de faire passer la propriété foncière en mains allemandes, mais de combattre le surpeuplement des villes en repeuplant les campagnes. La Commission générale de Bromberg a, pendant plusieurs années, vendu de nombreux lots de terrain aux Polonais, travaillant ainsi à l'encontre de la Commission de colonisation, (i) De 1891 à 1896, elle a établi dans les provinces de son ressort (Posnanie, Prusse Occidentale et Prusse Orientale) 1.9-5 Polonais à côté de 3.988 Allemands. Stumpfe, (2) dont les calculs semblent sérieux, estime qu'en tout elle a donné des terres à environ 2.400 Polonais, c'est-à-dire que pendant plusieurs années elle a établi plus de Polonais que la Commission de colonisation ne pouvait attirer d'Allemands. Souvent les acquisitions faites par elle et cédées à des Polonais sont venues contrecarrer la tactique savante de la colonie allemande.
+
+(i) Sur les « Rentengùtergesetze » et Pattitude de la Commission générale de Bromberg, voyez l'article de Paul Waldlecker, dans Schmollers Jahrbuchfûr Gcsetz-gebiing, XXI, erste Heft, pages 201 et suivantes.
+
+Chûden : Zur Rent^ngutshildung (dans Tàgliche Rundschau, 1897, numéros iSS-iSg). — Id., Die streitcnden Interessen bei der Rentengutsbildung (dans Deutsche Landwirtschaftliche Presse. Vingtquatrième année, numéro 10). — Dix : Ouvrage cité, pages ^4 et suivantes. — Sohnrey : Ouvrage cité, pages 198-207. — Sering : Ouvrage cité, page 240. — Petzet : Ouvrage cité, pages 5j et suivantes.— Massow : Ouvrage cité, pages 376-378. — Gehre : Ouvrage cité, pages 5o-5i. — Alldeutsche Blàtter, numéro 5 : Zur Abànderung des Rentengûtergeseizes vom ^ Juli 1891.
+
+(2) Ouvrage cité, page 4-
+
+[p. 173] Grâce à elle, nous voyons la colonie de Joachimsdorf flanquée des établissements polonais de Dombruwko et de Zalesie. Elle brise le front d'attaque allemand, en intercalant entre ce même Joachimsdorf et la colonie de Radlowo la possession polonaise de Leuten, qui auparavant était en mains allemandes, (i)
+
+Ce fut elle encore qui sauva de la faillite la ce Bank Ziemski », institution polonaise fondée pour combattre la colonisation germanique. (2) Actuellement les choses ont changé, et la Commission générale ne vend plus de terres aux Polonais. Il n'en reste pas moins que pendant nombre d'années elle les a inconsciemment soutenus dans leur lutte.
+
+Les Polonais ont très vite compris qu'il fallait répondre à l'envahissement des colons allemands en morcelant le plus grand nombre de propriétés possible, pour y établir des paysans polonais, qui peuvent vivre sur des parcelles infimes. Des banques nombreuses et des sociétés de morcellement furent fondées dans cette intention. La «Bank Ziemski», après avoir traversé une période difficile, ne tarda pas à prospérer. En 1899, elle payait 7 0/0 de dividendes, tout comme sa rivale, la « Landbank » de Berlin. A la fin de 1896, elle avait déjà morcelé 11.962 hectares, qu'elle avait distribués à 1.073 colons polonais. D'autres sociétés travaillèrent dans le même but : la cf Bank par celacyjny », la « Spolka rolnikow parcelacyjna », la « Spolka ziemska », etc. Toutes prospérèrent. La « Bank ludowy » à Oppeln n'avait,
+
+(i) Voyez Gehre : Ouvrage cité, page 5i, et la carte de Sohnrey • Ouvrage cité, page 200. (a) Voyez Petzet : Ouvrage cité, page 58.
+
+173 Polonais.—^.
+
+[p. 174] en 1898, que 74 actionnaires et un fonda de roulement de 57.133 marks. Six années après, elle avait 744 actionnaires, et son fonds de roulement se montait à 1. 296.610 marks. Ces institutions ne vendent que par très petites parcelles, de 3 à 5 hectares, de sorte qu'avec un capital restreint elles peuvent établir un grand nombre de familles. Si les Allemands accaparent la grande propriété, la petite passe peu à peu aux Polonais. En comparant les acquisitions polonaises et allemandes (y compris les achats de la Commission de colonisation) de 1897 ^ 190O) tant en Posnanie qu'en Prusse Occidentale, on trouve que les Allemands sont en perte de 30.627 hectares. Il arrive que les Polonais réussissent même à tromper la « Landbank », en faisant acheter des terres par des hommes de paille, (i) Dans son fameux discours du i3* janvier 1902,1e chancelier de Bûlow avoue que malgré la colonisation officielle les Polonais ont gagné plus de terre qu'ils n'en ont perdu.
+
+Les sociétés polonaises cherchent à déjouer la tactique de leurs adversaires et y réussissent souvent. Elles enlèvent à la Commission de colonisation les terrains qu'elle convoite, elles interrompent la ligne allemande et entourent les colonies germaines d'un cercle de possessions slaves.
+
+Les ventes de Polonais à des Allemands deviennent plus rares. Elles ne cesseront évidemment jamais, car il se trouvera toujours des hommes préférant leur intérêt personnel à celui de leur nation. Mais le mépris qui entoure les traîtres, la honte qui en résulte, arrêtent
+
+(i) Voyez Kietz : Ceteram censeo, page 62.
+
+[p. 175] bien des propriétaires, (i) Par contre, les ventes d'Allemands à des Polonais ne sont pas rares. En 1899, un grand propriétaire allemand vendit sa terre au prince Czartoryski. Or cette propriété se trouvait entre trois créations de la Commission de colonisation, qui vit ainsi ses plans compromis. (2) L'aristocratie prussienne semble se moquer de la colonisation. En 1906, la baronne de Sierstorff-Cramin vend sa terre d' « Alt-Kramzig » (cercle de Bomst) à un Polonais. (3) La même année, le comte Kospoth, conseiller supérieur de gouvernement, curateur de l'académie équestre de Liegnitz, vend ses biens d'Ossen et de Hassig, contenant 10.000 arpents, à l'agitateur polonais Martin Biedermann, de Posen. (4)
+
+Une des ventes qui firent le plus de scandale fut celle d'une terre située dans le cercle de Preussisch-Stargart. Le vendeur, un nommé Zibell, était membre de l'Ostmarkenverein. Circonstance aggravante, la Commission de colonisation lui avait offert une somme de très peu inférieure à celle donnée par l'acquéreur polonais. (5)
+
+Le gouvernement s'inquiète de ce qu'il appelle des trahisons. Le commandant d'un régiment de hussards, M. de Keszycki, est mis à la retraite pour avoir vendu sa propriété à un Slave. (6) En août 1906, l'empereur
+
+(i) En 1904, un comte Bninskl contribue à l'acquisition par la commission de colonisation de la terre de Modltschewo. Sa famille se réunit en conseil, déclare qu'elle rompt toute relation avec lui et fait publier cette déclaration par la presse polonaise.
+
+(a) Voyez Ostmark, V, i, page 3. Voyez aussi la liste des terres vendues en igoS par des Allemands à des Polonais : Id., IX, i, pages 8-9; et des faits analogues : Id., X, 6, pages 4^-48.
+
+(3) Voyez l'article violent de VOstdeiitsche Korrespondenz, 4 avril 1905.
+
+(4) Gazette de Francfort, citée par le Temps du 10 octobre igoS.
+
+(5) Voyez Ostmark, X, 8-9, page Sg.
+
+(6) Id., X, 10 : Die Fàlle Keszycki und Plehn.
+
+[p. 176] passe une revue des troupes à Gnesen et profite de l'occasion pour lancer un avertissement : « Les Allemands qui aliènent sans raison leurs propriétés trahissent leurs obligations envers la patrie. » En décembre 1905, le discours du trône revient sur la question. Il se termine par des exhortations adressées aux propriétaires allemands des provinces orientales, pour les engager à avoir désormais conscience de leurs devoirs nationaux et à défendre fidèlement ce qu'ils possèdent, afin de le conserver à la nation allemande, (i) Le parti hakatiste fut stupéfait des résultats obtenus par les Polonais. Il se demanda comment ces pauvres paysans, d'aspect misérable, trouvaient les moyens d'acheter tant de lopins de terre. Quelques-uns insinuèrent assez niaisement que l'argent venait des Jésuites. (2)
+
+(i) Voyez Temps des 6 et j décembre ioo5. (a) Voyez Kreuzzeitung du 22 novembre 1901.
+
+[p. 177] CHAPITRE VIII
+
+Efn réalité, l'acquisition des petites propriétés est en rapport direct avec le phénomène économique que les Allemands nomment « Sachsengângerei », c'est-à-dire l'émigration temporaire des ouvriers agricoles polonais dans la province de Saxe ou dans l'Ouest en général, (i) Les paysans, ne trouvant pas assez de travail rémunérateur chez eux, vont en chercher dans l'Ouest de l'Allemagne, absolument comme les Piémontais ou les Flamands viennent en demander chez nous. Ce sont les parties les plus pauvres et les moins fertiles du pays qui envoient le plus d'ouvriers à l'extérieur. Le district de Posen en Jivre plus que celui de Bromberg, qui est plus riche, et dans celui de Posen ce sont les trois cercles les moins fertiles (Filehne, Kolmar, Czarnikau) qui participent le plus à ce mouvement. Il en est de même dans la Prusse Occidentale. Cette province peut, au point de vue économique, se diviser en trois parties : la basse plaine de la Vistule, qui est fertile; les landes de Tuchel et la Cassubie, contrées sablonneuses et ingrates ; enfin le reste de la province, qui est de fertilité moyenne. Or, la plaine de la basse Vistule non seulement n'exporte pas d'ouvriers, mais en importe, tandis
+
+(i) A consulter sur la « Sachsengàngerei » : Léo Wagner : Der wirtschaftliche Kampf mit den Polen um die Provinz Posen. — Karl Kaerger : Die Sachsengànf^erei. Berlin, 1890. — Fritz Bley : Der Kernpunkt der Polengefahr, dans Deutsche Zeitschrift, XIV, 11 et 12. — Conférez Tetzner : Ouvrage cité, pages 4:2-4;4.
+
+[p. 178] que la Cassubie et la contrée de Tuchel envoient beaucoup d'éniigrants temporaires. Un exemple choisi sur une étendue plus restreinte est encore plus frappant. Le cercle de Konitz appartient à deux régions très différentes au point de vue géographique aussi bien qu'économique. L'une, consistant en mauvais terrains sablonneux, fait partie de la Cassubie. Elle est pauvre; le rapport moyen des champs et prés y est de 3,9 marks par hectare. L'autre, qui porte le nom bizarre de (T Koschneiderei », sans être riche, est néanmoins beaucoup plus fertile ; le rapport moyen de la terre y est de 7,8 marks. Or, seulement 0,74 0/0 des habitants de la « Koschneiderei » émigrent, tandis que 5,96 0/0 de ceux de la partie cassubienne vont chercher du travail ailleurs, (i)
+
+Le mouvement est considérable. Il a attiré l'attention du ministère de l'intérieur, qui depuis 1891 fait faire des enquêtes annuelles sur l'émigration temporaire. Malheureusement, pour des raisons politiques, les résultats n'ont pas été publiés. Seules les statistiques pour 1891 et 1892 ont paru dans les comptes rendus de la société de sociologie (« Verein fiir Sozialpolitik »).
+
+Voici ces chiffres :
+
+Nombre
+
+des émigrés Années temporaires
+
+Posnanie \ '^' ^^'^^
+
+Prusse Occi- ( 1891 33. 012
+
+Silésie S'»9' "9?»^
+
+(i) Voyez Kaerger : Ouvrage cité, pages la;? et suivantes.
+
+[p. 179] On peut aussi utiliser les chiffres globaux embrassant la période de 1895 à 1900; mais il ne faut pas oublier que ces chiffres comprennent aussi les émigrés partis définitivement, (i)
+
+Nombre
+
+d'habitants Pourcentage
+
+ayant quitté de la
+
+Provinces la province population
+
+Prusse Orientale 1 46 . 6o3 7 » 4 7.
+
+Posnanie 127 . 899 7 7.
+
+Prusse Occidentale 69.679 4>6 7.
+
+Les ouvriers allemands de ces provinces partent aussi bien que les travailleurs polonais. Seulement, et cette constatation est importante, beaucoup d'Allemands ne reviennent pas. Lorsqu'ils se retrouvent, dans l'Ouest, au milieu de leurs compatriotes, ils sont facilement tentés de s'établir dans cette nouvelle patrie, où la vie leur est plus agréable. Une fois qu'ils sont restés deux ou trois ans en pays allemand, surtout s'ils s'y marient, ils sont perdus pour les provinces de l'Est. (2)
+
+Le Polonais, au contraire, n'a qu'une idée : gagner de l'argent et revenir au milieu des siens. Là-bas, parmi les Allemands, il se sent méprisé. Il est le « PoUak » détesté, qui fait baisser les salaires; il se sent enveloppé d'hostilité. Loin des siens, il devient économe. Tout son désir, c'est de gagner assez pour pouvoir acheter un champ chez lui, en Posnanie, où la terre
+
+(i) Voyez Slutzke : Die Preussengàngerei russisch-und galizischpolnischer Arheiter, page 11.
+
+(2) En 1889, 17,7 0/0 des émigrants du cercle de Czarnikau, qui est en majorité allemand, sont restés dans l'Ouest. Voyez Kaerger : Ouvrage cité, page 191.
+
+[p. 180] n'est pas trop cher et où il sera aidé par une des nombreuses sociétés de morcellement.
+
+La plus grande partie des émigrants vont dans les terres à betteraves de la Saxe prussienne. C'est en avril que les bandes se mettent en marche, pour revenir au commencement ou au milieu de novembre. Le travail est pénible, aussi bien pour les femmes que pour les hommes. Il dure en général de cinq heures du matin à sept heures du soir. Mais il y a souvent des heures supplémentaires à fournir. Les ouvriers logent dans des sortes de vastes casernes aménagées à cet efTet. Ce qui leur fait supporter la monotonie de cette vie laborieuse, ce qui les attire vers ce pénible travail, c'est l'appât d'un salaire plus élevé que celui qu'ils pourraient gagner chez eux. (i)
+
+C'est dans l'Est en effet que les salaires agricoles sont le plus bas. En i883, le salaire moyen pour la journée d'un homme adulte était ;
+
+Silésie i ,02 mark
+
+Posnanie 1,09 —
+
+Prusse Orientale 1,17 —
+
+Prusse Occidentale i ,26 —
+
+Poméranie i ,26 —
+
+Dans toutes les autres provinces les salaires sont plus élevés, depuis la Westphalie (1,49 mark) jusqu'au Sleswig-Holstein (2 marks).
+
+(i) A consulter sur la question des salaires : Vallentin, Ouvrage cité, pages 60 et suivantes, pages i5i et suivantes, ainsi que les tables à la tin de l'ouvrage. — Hirschberg : Erf(ebnisse derfur die Arbeiterkrankenversicherung vorgenommenen Lohnstatislik in Preussert (dans Conrad's Jahrbùcherfûr Nationalôkonomie und Statistik. y eue Folge, 10). — Buschmann-Gôtze : Taschenkalender zum Gebrauch bel Handhabung der Unfall-und Krankenversicherungsgesetze. 1889. — Kaerger : Ouvrage cité, table V.
+
+[p. 181] En travaillant dans les champs de betteraves saxons, un homme gagne environ i,5o mark par jour, un garçon 1,25 mark, une femme i mark. Lors de la récolte, quand le travail est intensif, les ouvriers gagnent de 25 à 5o pfennigs de plus, (i) Nous sommes évidemment loin de certains salaires agricoles français. (2) Pourtant le paysan polonais trouve encore moyen de faire des économies.
+
+En comparant le maximum et le minimum de salaire, en déduisant la moyenne de dépenses pour la nourriture, il est possible de calculer à peu près combien les ouvriers peuvent économiser pendant leur travail de trente-quatre semaines. On arrive au chiffre de 3oo marks pour les hommes, de 240 pour les femmes. Mais il est bien rare que les Polonais rapportent autant. D'après l'enquête de Kaerger, les deux sexes économisent en moyenne i5o marks. (3)
+
+Les émigrés temporaires des trois communes les plus pauvres du cercle d'Adelnau (Granowiec, Bogdy et Mlynik) ont envoyé chez eux, en 1889, 42.565 marks par mandats postaux. (4)
+
+On estime que grâce à ce Wavail dans l'Ouest huit millions de marks entrent annuellement dans la province de Poscn. Cette somme, qui peut paraître minime, a une portée politique considérable. C'est grâce à elle
+
+(i) Il y a naturellement des différences selon les contrées. La proximité d'une mine fait hausser les salaires. Il y a aussi des salaires à la tâche.
+
+(2) En Brie, la main-d'œuvre paraît singulièrement bien payée. Un faucheur peut parfois gagner de 5 à 6 francs par jour, un botteleur de 6 à 7 francs. Voyez Ledoux : Petits cultivateurs-propriétaires de la Brie (dans Pages Libres du 14 mars igoS, page 227).
+
+(3) Voyez Kaerger : Ouvrage cité, page 5t).
+
+[p. 182] que les campagnes se polonisent et que, bien que par petites parcelles, les Polonais ont commencé à reconquérir leur sol.
+
+L'émigration temporaire favorise encore la cause slave d'une autre manière. En enlevant des bras à l'agriculture, elle force les propriétaires à faire venir des Polonais de Russie et de Galicie. En outre, elle exerce une influence bienfaisante sur les ouvriers agricoles, en les habituant à une plus grande propreté, à plus de soin dans leurs vêtements, (i) à une meilleure nourriture.
+
+Du côté allemand, où rien ne doit nous surprendre, on a proposé d'arrêter ce mouvement, soit en imposant à chaque émigré temporaire une taxe fixe, soit en augmentant le prix des billets de chemin de fer ou du moins en supprimant les compartiments de quatrième classe. (2)
+
+Le gouvernement et la chambre des députés prussienne n'auraient peut-être pas reculé devant le caractère odieux de pareilles mesures, si la province de Saxe n'avait pas un besoin absolu des bras polonais. Mais l'arrêt, voire le simple ralentissement de l'émigration temporaire compromettrait la récolte de l'Ouest. Tel est le besoin de main-d'œuvre, que les patrons paient très cher les agents chargés de leur recruter les ouvriers de l'Est. (3) Ceux-ci ont souvent de la peine à parfaire le nombre de travailleurs demandé. Une fois les ouvriers embauchés, on les surveille étroitement, de crainte qu'ils ne se laissent enlever par un autre agent.
+
+(i) Les jeunes filles, parties pieds nus, reviennent en général avec des souliers. Voyez Kaerger : Ouvrage cité, page 1^9.
+
+(3) L'agent reçoit d'ordinaire trois marks par tête. En outre, il se fait souvent payer par les ouvriers embauchés. La vente des contrats donne lieu à une industrie spéciale.
+
+[p. 183] On prend leurs billets et on les parque comme du bétsfil dans des wagons de quatrième classe. A Berlin, on les transporte d'une gare à l'autre dans des voitures louées d'avance, et lorsqu'ils sont arrivés à destination, on s'empresse de les enfermer dans leurs casernes.
+
+Grâce à l'argent gagné par les « Sachsengânger », grâce à l'organisation et au développement des banques de morcellement, les Polonais avaient réussi à faire échec à la Commission de colonisation. Celle-ci, armée de ses millions, arrivait bien à augmenter la population allemande, mais non à conquérir le sol. Devant cette constatation déconcertante, le parti hakatiste n'hésita pas à proposer de nouvelles lois d'exception. Quelques-uns émirent l'avis de donner à la Commission de colonisation un droit de préemption, (i) ou même d'expropriation. (2) D'autres allèrent jusqu'à conseiller de retirer aux Polonais le droit d'acquisition, en le soumettant dans chaque cas particulier à l'autorisation administrative. (3)
+
+Quant aux textes gênants, par une habile interprétation, on pourrait vaincre cette difficulté. L'article 3 de la constitution de l'Empire et l'article premier de la loi du premier novembre 1867 garantissent, il est vrai, à chaque citoyen le droit d'acquérir des propriétés foncières. (4) Mais en étendant un peu le droit d'expropriation, on pourrait escamoter ces lois.
+
+(1) Massow : Ouvrage cité, page Sjô.
+
+(2) Conférez Ostmark, VI, i : Das Enteignangsrecht fur die A nsiedlinigskommission.
+
+(3) Voyez en particulier Herr : Ouvrage cité, pages 56-57-
+
+(4) La loi de 1867, votée par la Confédération de l'Allemagne du Nord, est devenue loi d'Empire. L'article premier dit : « Tout ressortissant de la Confédération a le droit, dans la limite du [p. 184] terri-
+
+Le gouvernement n'osa présenter le projet tel quel. Il présenta un autre projet qui, défendu par le ministre de la justice, M. Schônstedt, fut adopté par le Landtag et devint la loi du 3o juin 1904. La disposition essentielle de cette loi permet d'interdire aux Polonais de s'établir sur les terres qu'ils peuvent acquérir dans les provinces orientales, (i) Voici les articles fondamentaux de cette loi d'exception :
+
+Paragraphe i3. — Quiconque veut construire une habitation ou transformer un bâtiment déjà construit en habitation, en dehors d'une localité à bâtiments continus, (2) ne le peut qu'avec l'autorisation donnée par le comité du cercle, (3) ou, dans les cercles urbains, par les autorités de police.
+
+Paragraphe i3 bis. — Dans la limite du territoire auquel s'applique la loi du 26 avril 1886 sur l'organisation des colonies allemandes dans les provinces de la Prusse Occidentale et de Posen, l'autorisation de s'établir doit être refusée, à moins d'un certilical du président du district constatant que l'établissement projeté n'est pas en opposition avec le but de ladite loi.
+
+Cette prescription s'applique aussi aux provinces de Prusse Orientale et de Silésie ainsi qu'aux districts de Franofort-sur-Oder, Stettin et Koslin. (4)
+
+En cas de refus d'autorisation, on ne peut en appeler qu'au Président supérieur, qui juge en dernier ressort.
+
+toire de la Confédération : a) de s'établir partout où il est capable de se procurer une habitation ou un logis ; b) d'acquérir des propriétés foncières en tout endroit,... etc.
+
+(i) Parmi les journaux français qui se sont occupés de cette loi, voyez Temps, 14 mai et 10 juillet 1904; Européen, 9 juillet 1904.
+
+(2) La loi ne s'applique uaturcUemeut qu'à la campagne.
+
+(3) « Kreisauschuss ».
+
+(4) Le projet ministériel ne s'appliquait qu'à la Posnanie et à la Prusse Occidentale. Sur les réclamations de l'Ostmarkcnverein (voyez Ostmark, IX, 3), la Chambre des Seigneurs ajouta non seulement la Silésie et la Prusse Orientale, mais encore les districts frontièies de la Pomérauie et du Brandebourg.
+
+[p. 185] Cette loi passa à une grande majorité malgré l'opposition des Polonais, du Centre et des libéraux. C'est en vain que les représentants de ces partis firent valoir que la nouvelle loi violait à la fois la constitution prussienne, dont l'article 4 proclame l'égalité de tous les Prussiens devant la loi, et celle de l'Empire, qui permet à tout Allemand d'acquérir des terres et de résider où bon lui semble.
+
+Aucune garantie ne vaut contre la volonté du plus fort.
+
+Les textes les plus clairs, les plus formels, peuvent être tournés et annihilés par un gouvernement sans scrupules et une chambre servile. Les Prussiens sont trop ancrés actuellement dans leur étroitesse nationaliste pour comprendre qu'une atteinte à la liberté de quelques-uns est une menace pour la liberté de tous.
+
+La loi du 3o juin 1904 est la condamnation du régime parlementaire prussien.
+
+L'application suivit immédiatement le vote de la loi.
+
+L'autorisation de bâtir fut refusée à des Polonais, (i)
+
+Pour les banques polonaises ces mesures représentent ime perte énorme. Non seulement elles auront de la peine à vendre à l'avenir des terrains sur lesquels il est interdit d'élever des constructions, mais elles ne peuvent même pas espérer pouvoir se débarrasser au prix coûtant des terres qu'elles possédaient au moment du vote de la loi.
+
+Pour la cause polonaise, c'est indubitablement un coup terril)le. Dans la situation qui leur est faite, les Polonais cherchent du moins à atténuer les effets de la nouvelle législation. Le problème est difficile. Il s'agit
+
+(i) Voyez les considérants d'une de ces interdictions, Ostmark, IX, j-8, page 62.
+
+[p. 186] de continuer à acquérir des terres, sans pouvoir y fixer des propriétaires. Dans une réunion publique, le député de Skaszyski recommande de continuer à acheter des terrains.
+
+Les propriétaires demeureraient chez un voisin. Tout paysan polonais devrait faire en sorte de recevoir chez lui d'autres cultivateurs. Ce moyen ne semble guère pratique, les maisons polonaises n'ayant pas beaucoup de place. En tout cas, l'hygiène n'aura pas à gagner à ces entassements éventuels. Le Goniec propose de faire cultiver les terres par des sociétés constituées à cet effet. Mais la difficulté reste la même : où loger les travailleurs ?
+
+Du moins, si l'on ne peut continuer la reconquête du sol, il importe de ne pas perdre le terrain gagné.
+
+Il faut avant tout empêcher que les biens appartenant aux Polonais ne tombent au pouvoir des Allemands. La « Straz », dont nous avons déjà parlé, est prête à venir en aide au petit propriétaire. Il s'agit de soutenir financièrement le paysan, afin qu'il ne soit en aucun cas acculé à la vente de sa propriété; car depuis la nouvelle loi, la Commission de colonisation guette toutes les occasions d'agrandir le domaine allemand, (i) La lutte est donc entrée dans une nouvelle phase. Ce n'est que dans quelques années que l'on pourra juger les effets de la loi de 1904.
+
+L'émigration temporaire des habitants de l'Est, dont nous avons cherché à montrer la grande importance économique, a pour les Allemands un autre inconvénient que celui de fournir des petits capitaux aux Polonais. Grâce à cette émigration, le pays manque de bras
+
+(i) Voyez Temps, 7 mai igoS.
+
+[p. 187] pour la moisson. Si bien que les grands propriétaires allemands sont forcés de s'adresser à des étrangers, en particulier aux travailleurs de Galicie et de la Pologne russe. (ï) Ce mouvement économique, que les Allemands nomment «la migration slave vers l'Ouest», ne manque pas d'inquiéter les Prussiens.
+
+Quand bien même ces Polonais étrangers ne restent pas dans le pays et repassent la frontière en automne, cet envahissement annuel exerce une influence considérable, qui est tout en faveur des Polonais. Les chifl'res suivants, cités par Stutzke d'après les statistiques des chambres d'agriculture, montreront l'importance de cette émigration :
+
+Nombre Ouvriers Ouvriers
+
+des ouvriers originaires oripinaircs Provinces Années étrangers (2) de Russie de Galicie
+
+Prusse Orientale
+
+Posnanie
+
+lit
+
+Prusse Occiden-
+
+tale
+
+Silésie
+
+Brandebourg (4)
+
+(i) Sur la question des ouvriers étrangers, voyez en particulier : Docteur Fritz Stutzke : Die Preussengàngerei russisch-und galizischpolnischer Arbeiter. Neudamm, 1903. Dix : Die Vôlkerwandernng von igoo.
+
+(2) Les chiffres manquants sont ceux qui n'ont pas été établis par les chambres d'agriculture.
+
+(3) Environ.
+
+(4) Non compris Berlin.
+
+[p. 188] La Poméranie emploie également plusieurs milliers d'ouvriers étrangers.
+
+On remarquera l'augmentation des travailleurs originaires de Galicie. On s'adresse à eux de plus en plus, parce que les progrès immenses de l'industrie dans la Pologne russe (i) ont fait hausser les salaires. On commence aussi à faire venir des Hongrois.
+
+Or, parmi ces ouvriers il en est qui ne sont pas retournés chez eux et qui, en restant, ont accru d'autant la population polonaise. (2) Actuellement le gouvernement prussien se montre très sévère et ne permet à aucun de ces Polonais étrangers de s'établir en Prusse. En 1886, il a même essayé d'^enrayer tout le mouvement. Les ouvriers agricoles russes furent expulsés en masse, et défense leur fut faite de repasser la frontière. Mais comment lutter contre une nécessité économique ? Les propriétaires lésés poussèrent les hauts cfis ; les réclamations prirent un ton de plus en plus vif. On dut atténuer les mesures prises et, au bout de quatre aùs, revenir tout simplement à l'ancien état de choses. Tous les essais pour ralentir le mouvement d'immigration ont échoué. (3)
+
+En 1891, le ministre Herrfurth permet aux ouvriers étrangers de séjourner en Prusse du printemps à l'automne ; peu à peu » on tolère leur présence jusqu'au i5 novembre. En 1898, on leur permet de prolonger leur séjour jusqu'au premier décembre. Enfin en 1900,
+
+(1) Voyez Rosa Luxemburg : Die industrielle Entwickiung Polens. Leipzig, 1898.
+
+(2) Voyez les chiffres pour 1880. Dix : Ouvrage cité, page 47-
+
+[p. 189] le gouvernement est obligé de les laisser travailler en Prusse du premier février au 20 décembre, de sorte qu'il y a à peine deux mois de l'année pendant lesquels leur influence ne se fait pas sentir.
+
+Si les Allemands n'ont pas réussi à résoudre le problème d'une manière satisfaisante pour leur plan de germanisation, ce n'est pas que les propositions aient manqué, (i) La chambre d'agriculture de la province de Saxe propose, entre autres moyens, d'employer aux travaux agricoles les soldats et les forçats. Elle recomm£^ide en outre d'organiser les écoles campagnardes de manière à ce qu'en été les enfants puissent travailler l'après-midi aux champs. (2) Depuis 1904 il existe à Berlin une société (3) qui a pour but d'introduire en Prusse une main-d'œuvre germanique, en attirant spécialement des Flamands ou des Allemands de Galicie et de Hongrie. (4)
+
+Il est probable que ces palliatifs resteront plus ou moins inutiles. Pour empêcher le mouvement puissant qui pousse les Slaves vers l'Ouest, il faudrait supprimer les causes économiques de ce phénomène, ce qui, pour le moment, paraît impossible.
+
+Ce qui inquiète aussi les Allemands (et ce qui n'est pas assez connu chez nous), ce sont les progrès des
+
+(i) Voyez le programme de l'Ostmarkenvereiu : Supplément de VOstmark, 1901, numéro 10. (a) Voyez Stutzke : Ouvrage cité, page 77.
+
+(3) « Zentralstelle zur Beschaffung deutscher Ansiedler und Feldarbeiler ». Son organe hebdomadaire est Die deutsche Landwacht.
+
+(4) La chambre d'agriculture de Westphalie engage de son côlé les agriculteurs allemands à employer des ouvriers flamands plutôt aue des Polonais. Voyez Temps, 23 décembre it)o4.
+
+[p. 190] Polonais dans les domaines agricole, industriel et commercial. C'est une véritable transformation qui s'est accomplie dans les trente dernières années. Bien des choses ont contribué à ce résultat. Il serait injuste de ne pas attribuer une part d'influence au régime allemand, à l'esprit d'ordre et de méthode du gouvernement prussien, à l'exemple de travail et de ponctualité donné par les commerçants germaniques. L'ordre, même quand il est imposé, est favorable au progrès économique. Les Polonais ne songent pas à le nier. Un de leurs grands journaux en fait l'aveu sincère : « Il nous faut reconnaître une fois de plus que nous devons bien des choses à l'influence allemande. Cela est vrai, dans la servitude prussienne nous avons appris à travailler et à calculer ; nous nous sommes corrigés de maint défaut particulier à notre nation, de la légèreté, du manque de persévérance, etc. » (i)
+
+Les Polonais peuvent contempler leur œuvre avec une légitime fierté. Il y a quelque mérite à savoir se mettre à l'école de maîtres que l'on déteste. L'état du pays n'est plus celui que décrivait, avec une sorte de dédain orgueilleux, le romancier Fre\i;ag dans Soll und Haben. Aujourd'hui les Allemands eux-mêmes sont obligés d'avouer que les Polonais les ont presque rattrapés, et qu'à quelques rares exceptions près il est injuste de parler du « désordre polonais ». (2) Un auteur hakatiste cite une grande propriété près de Thorn, qui est comme le symbole de l'heureux changement opéré
+
+(1) Dziennik Bcrlinski, i5 janvier 1901.
+
+(2) Le terme consacré, dont les Allemands ont abusé, est « Polnische Wirtschaft ».
+
+[p. 191] parmi les Polonais. Cette propriété s'appelle « Przepigewo », ce qui sig-nifie « perdu par la boisson », parce que ses anciens propriétaires, ivrognes et paresseux, durent la vendre à des Allemands. Or, les descendants de ces Polonais ancienne manière ont pu, grâce à leur travail, racheter la propriété, qui se trouve actuellement dans un état très prospère, (i) .
+
+Les Polonais ne se sont pas lassés de développer l'agriculture et d'améliorer la situation des paysans. Le clergé en particulier a fait preuve d'un dévouement et d'un esprit d'initiative peu communs.
+
+La « Fédération des sociétés polonaises de paysans^ », qui débuta en 1873 en groupant dix sociétés, englobe actuellement environ 220 associations et compte plus de 8.000 membres. Ces sociétés sont pour la plupart dirigées par des ecclésiastiques. Leur but est le développement moral, intellectuel et économique de la classe rurale. On y combat l'alcoolisme, la manie des procès; on y apprend aussi aux agriculteurs à trouver de nouvelles sources de revenus par l'apiculture et la culture des légumes; on leur explique l'utilité de l'assurance contre la grêle et l'incendie, etc.
+
+Une autre organisation, la « Société centrale polonaise d'agriculture » (2) réunit les grands propriétaires, qu'elle tient au courant de toutes les inventions et de tous les progrès dans le domaine agricole. La « Société de soutien mutuel des agriculteurs », qui date de 1900, unit les grands et les petits propriétaires. Dès la pre-
+
+(i) Voyez Petzet : Ouvrage cité, page 49-
+
+(2) « Centralne Towarzystwo gospodarze». En igoi, elle comptait 610 membres.
+
+[p. 192] mière année de son activité, elle avait empêché cinq fois que des propriétés polonaises ne tombassent en mains allemandes. Une autre association s'occupe des intérêts spéciaux des agents des grands propriétaires, gérants, administrateurs, etc. A noter aussi qu'en 1905, sur les 879 associations « Raiffeisen » des provinces orientales, 119 étaient absolument polonaises et 619 mixtes, les autres étant allemandes, (i)
+
+(I) Voyez Oslmark, X, 11, page 83.
+
+[p. 193] CHAPITRE IX
+
+En même temps que l'élément slave fortifiait sa position dans les campagnes, il prenait aussi peu à peu possession des villes, en éliminant les Allemands. Il est vrai que dès 1822 le tarif russe porta un coup terrible à toute une catégorie d'industriels allemands, en ruinant le commerce des draps, qui était assez florissant en Posnanie. La disparition de cette industrie obligea les tisserands soit à émigrer en Russie, soit à cliercher en Allemagne un nouveau débouché. La plupart quittèrent la province. En 1816, on comptait 1.586 tisserands en Posnanie; en 1866, il n'y en avait plus que 16, qui végétaient péniblement.
+
+Toutefois, dans presque toutes les villes, et même dans les bourgs, l'élément germanique resta prépondérant pendant la première moitié du dix-neuvième siècle, tant que le prolétariat agricole polonais, privé de capitaux, ne pouvait pénétrer dans les cités. Les Allemands furent longtemps protégés par des lois spéciales, qui opposaient une solide barrière à l'entrée des Polonais. Ainsi la loi du 3o mai i853 permettait aux communes urbaines de frapper d'une taxe d'entrée tous ceux qui voulaient établir un commerce dans la ville, elle créait [p. 194] également une taxe particulière pour l'établissement d'un ménage indépendant (Hausstandsgeld).
+
+Les choses changèrent, lorsqu'en 1867 toutes les lois gui entravaient le libre développement des villes furent abrogées. Désormais les villes allaient se trouver ouvertes à la population pauvre des campagnes, et le petit commerce allemand était menacé d'une concurrence d'autant plus redoutable que les Polonais, avec leurs besoins restreints, pouvaient travailler à meilleur marché. Du coup la population citadine fut transformée. Presque toutes les positions tombèrent l'une après l'autre devant l'assaut du prolétariat slave. (1) Ce furent d'abord les métiers les plus humbles, les plus pénibles et les moins rémunérateurs, en particulier ceux dont l'établissement ne demandait pas ou peu de capitaux, qui passèrent des Allemands aux Polonais. Les statisticpies publiées par le docteur Wegener sont très intéressantes à cet égard. Les cordonniers, les tailleurs, les domestiques, les portefaix, les coiffeurs, puis enfin les boulangers devinrent polonais. (2) Les marchands allemands, alarmés, forcés de plaire à leur clientèle, durent prendre des apprentis et des commis-voyageurs polonais. Ainsi ils se virent contraints de se préparer eux-mêmes de dangereux concurrents pour l'avenir. Et le mouvement continue, envahit le haut commerce et aboutit à la formation de classes moyennes polonaises, d'une bourgeoisie slave, qui jusqu'alors avait à peine
+
+(i) Sur ce changement, voyez l'ouvrage déjà cité de Wegener, ainsi que Massow : Ouvrage cité, chapitre vu.
+
+(2) A Inowraziaw, il n'y avait aucun boulanger polonais en i885; aujourd'hui il y en a huit. A Schrimm, il n'y a plus un seul boulanger allemand. Voyez Petzet : Ouvrage cité, page 48.
+
+[p. 195] existé. Actuellement, en dehors des fonctionnaires, il n'y a guère que la profession d'hôtelier, cabaretier et marchand de vin qui soit restée en grande majorité allemande, vu que l'exercice de ce métier est soumis à une autorisation de l'État et que le gouvernement favorise naturellement l'élément germanique.
+
+Pour conquérir les professions libérales et le commerce, les Polonais ont trouvé un auxiliaire précieux dans la société qui porte le nom de son fondateur, Marcinkowski. (i)
+
+Ce patriote a contribué plus qu'aucun autre à l'essor des nouvelles classes polonaises, en fondant (1841) une association dans le but d'aider de jeunes Posnaniens à faire leurs études. (2)
+
+En principe, la société pouvait accorder des secours aussi bien aux Allemands qu'aux Polonais. Bien vue par Flottwell, soutenue par le clergé, elle prospéra rapidement, malgré quelques difficultés après les désordres de 1846. Elle ne tarda pas à devenir complètement polonaise et à travailler dans un but sciemment national. Grâce à elle, des ingénieurs, des instituteurs, (3) des pharmaciens, des médecins, des séminaristes polonais peuvent faire leurs études et trouver ensuite des places. Elle dispose d'un capital
+
+(1) Né à Posen en 1800, Marcinkowski étudia la médecine à Berlin, puis se fixa dans sa ville natale, dont il devint un des meilleurs médecins. Après avoir participé à l'insurrection de i83o, il voyagea en France et en Angleterre. A son retour à Posen, il fut condamné à six mois de prison (1837), mais gracié pour pouvoir aider à lutter contre une terrible épidémie de choléra. Il mourut le 7 novembre 1846.
+
+(2) Sur la société, voyez Massow : Ouvrage cité, pages 241 et suivantes.
+
+(3) De 1841 à 1881, elle a accordé des subsides à 801 instituteurs,
+
+[p. 196] important, car aux cotisations de ses membres (i) s'ajoutent de nombreux dons. (2)
+
+En 1903, son fonds de réserve s'élevait à la jolie somme de 1.089.249 marks. En 1901, elle dépense 65.499 marks et accorde des subventions à 178 étudiants, à 327 techniciens, architectes et pharmaciens, à 712 élèves de l'enseignement secondaire. En 1903, elle dépense 77.106 marks en faveur de 4^8 boursiers.
+
+On peut juger par ces chiffres à quel point cette utile société a favorisé la création de la classe bourgeoise polonaise. Le gouvernement n'a pas encore osé l'attaquer directement. Comme il s'agit d'une société de bienfaisance, c'est difficile. Mais il la surveille. En i885, il interdit aux instituteurs d'en faire partie ; un an après même interdiction est faite aux professeurs de l'enseignement secondaire.
+
+Ce que l'association Marcinkowski fait pour la Posnanie, une autre société le fait pour la Prusse Occidentale. (3) Une troisième, fondée en 187 1, accorde des subsides aux jeunes Polonaises désireuses d'apprendre un métier. (4)
+
+Les sociétés industrielles et commerciales sont très nombreuses. Chacune possède sa bibliothèque particulière et met à la disposition de ses membres des journaux polonais et des revues techniques. Elles organisent
+
+(i) En 1900, elle comptait 4-498 membres. Les cotisations à elles seules rapportaient 29.314 marks en 1901.
+
+(2) Voyez Polenstimmen, pages 248-249.
+
+(3) Voyez un extrait du rapport annuel de cette société dans Ostmark, I, 4, page 29.
+
+(4) Voyez Ostmark, I, 7, page 53. Pendant les vingt-cinq premières années de son activité, cette société a soutenu 808 jeunes filles, dont 63 institutrices. En 1899, elle comptait 1.585 membres. En 1900, elle disposait d'un capital de 65.459 marks.
+
+[p. 197] des conférences et accordent des avances de fonds à des commerçants désireux d'étendre leurs affaires.
+
+Les professions libérales ne sont plus comme jadis monopolisées par les Allemands, (i) Ceux-ci se plaignent en particulier de l'augmentation des médecins, avocats et pharmaciens polonais. (2) Il en est de même pour les autres professions. A Inowrazlaw, il y avait, en 1895, seize magasins de denrées coloniales allemands et seulement deux polonais. Actuellement sept appartiennent à des Allemands et dix à des Polonais. A Posen, l'industrie du bâtiment était jadis presque entièrement en mains allemandes. Les choses ont bien changé, car, en 1902, on trouve dans cette branche : (3)
+
+Allemands , . i33 patrons 5o8 ouvriers et i3i apprentis Polonais 187 — 1.212 — 809 —
+
+L'exode des Juifs fut également très préjudiciable à la cause allemande, dont ils étaient les plus utiles auxiliaires. (4) La germanisation y a perdu d'autant plus, que les Juifs étaient plus prolifiques encore que les Po-
+
+(i) Voyez la partie du rapport du Président supérieur de la province de Posen (4 janvier 1902) citée par Bûlow dans son discours du i3 janvier 1902^ ainsi que le rapport du Président de la Prusse Occidentale, cité dans le même discours. On y trouvera des chiffres intéressants.
+
+(2) En 1892, il y avait en Posnanie laS pharmacies, dont 98 allemandes, et seulement 27 polonaises. En igoa, sur i34 pharmaciens, 49 étaient polonais.
+
+(3) Voyez Stumpfe : Ouvrage cité, page 7.
+
+(4) Les Allemands mirent longtemps à comprendre que, dans l'Est, les Juifs étaient leurs alliés. Au Landtag uni de 1847, le gouvernement, en présentant une loi favorable aux Juifs, restreignait cependant leur droit de s'établir dans la province de Posen. (Voyez Matter : La Prusse et la Révolution de 1848, page 81.)
+
+L'antisémitisme polonais s'explique en partie par l'action germanisatrice des Juifs. De là les excès commis en 1848 contre la population juive. ' [p. 198] lonais. Les causes du départ des Juifs sont diverses. L'antisémitisme aveugle des Allemands a pu y contribuer. Les villes de la frontière ont aussi perdu leur population sémite, parce que la surveillance russe a rendu le trafic de contrebande trop dangereux. Mais la raison principale est la concurrence polonaise, devenue de plus en plus redoutable, (i)
+
+Le mouvement général qui entraîne les campagnards dans les centres urbains, (2) les conditions économiques particulières aux provinces orientales, l'avènement d'une bourgeoisie polonaise, tout cela a eu pour effet, à des degrés divers, de poloniser les villes de la Posnanie. Dans cette province, si singulièrement riche en bourgs (car beaucoup de villes ne sont pas autre chose), 39 villes sont aujourd'hui presque exclusivement polonaises, (3) 23 ont une majorité polonaise de 70 à 80 0/0 (4) et 8 de 5o à 60 0/0. (5) Même dans les villes à forte majorité allemande, comme Fraustadt, les Polonais augmentent. (6)
+
+(i) Sur la diminution des Juifs, voyez Salomon Neumann : Zur Statistik der Jnden in Preussen. Berlin, 1884. — Wegener : Ouvrage cité, table V. Pour la Prusse Occidentale, Vallentin : Ouvrage cité, pages 7-9.
+
+(a) Voyez Lair : LHmpârialisme allemand, pages •j^-'^^.
+
+(3) Adelnau, Rasilkow, Sulmierzyce, Gzempin, Kosten, Kriewen, Grabow, Mixstadt, Schildberg, Berun, Nicolai, Stenchewo, Gostyn, Kroben, Sandberg, Miloslaw, Wreschen, Neustadt-sur-Wartha, Zerkow, Baranow, Guttentag, Mieltschin, Schwarzenau,Witkhowo, Pleschen, Kostschin, Pudewitz, Santomischel, Schroda, Leschnitz, Gonsawa, Janowitz, Ragowo, Znin, Borek, Koschmin, Pogorzela, Wielichowo, Powidz.
+
+(4) Bnin, Dolzig, Kurnik, Moschin, Schrimm, Buk, Grâtz, Opalenitza, Ostrowo, Kruschwitz, Strelno, Kanernick, Gollantsch, Mielschisko, Wongrowitz, Georgeuberg, Konigshutte, Gembitz, Mogilno, Pakosch, Tremessen, Samter, Scharfenort.
+
+(5) Gollub, Bartschin, Exin, Schubin, Gôrchen, Jarotschin, Posen, Dubin.
+
+(6) Voyez les chiffres dans Ostmark, II, 12, page 99.
+
+[p. 199] Aussi peu à peu les Polonais sont arrivés à s'émanciper du commerce allemand. Ce ne fut d'abord qu'une tendance à s'approvisionner chez des compatriotes. Mais la lutte devenant chaque jour plus ardente et plus âpre, il était évident que les Polonais en viendraient forcément à encourager leur propre commerce de telle sorte, que l'on pût, sans exagérer, parler du boycottage des Allemands.
+
+L'idée était déjà ancienne. L'année 1848 avait vu surgir une ligue, dont le mot d'ordre était de cesser toute relation commerciale avec les Allemands, (i) Mais à cette époque l'exécution d'un pareil plan était impossible, le commerce polonais n'existant pour ainsi dire pas. A mesure qu'il devint plus important et dès qu'il put offrir des ressources suffisantes, on s'adressa à lui plutôt qu'à ses concurrents allemands. Rien de plus naturel, du reste. En 1890, les Allemands se plaignent d'être délaissés par leur clientèle slave, bien qu'ils aient des commis sachant le polonais et que leurs réclames paraissent dans les journaux des deux langues. Ce n'est que lorsque, par la création de l'Ostmarkenverein, le combat fut devenu tout à fait violent, que les Polonais songèrent à organiser le boycottage et à s'en servir comme arme réguhère. On imprime alors des livres d'adresses du commerce polonais. (2) Les journaux publient des listes de magasins polonais et ne manquent aucune occasion (spécialement lors des fêtes de Noël et du Nouvel an) de recommander de n'acheter que chez des
+
+(i) Voyez Meyer : Die Deutschen der Provinz Posen gegenûher dem polnischen Aufstand vom Jahre i8/f8, page 41. (2) Voyez Wagner : Ouvrage cité, page 11.
+
+[p. 200] compatriotes, (i) Ils désignent au mépris public les sociétés polonaises qui s'approvisionnent chez les étrangers. (2)
+
+La rage des Allemands prouve que l'arme est bonne et que les coups portent. Certains commerçants sont forcés de quitter la province. ALôbau (Prusse Occidentale), un boulanger, qui perd toute sa clientèle, est contraint de donner sa démission de l'Ostmarkenverein. (3) Les hakatistes se sentent désarmés, car il n'y a aucun moyen de forcer les Polonais à se fournir dans tel magasin plutôt que dans tel autre. Ils cherchent à se servir de la même arme. Le commandant du cinquième corps d'armée décide de ne faire des commandes de fourniture qu'aux industriels allemands. (4) L'organe de l'Ostmarkenverein insère au bas de chacune de ses pages la réclame suivante : « Allemands, soutenez l'industrie et le commerce allemands » ; ce qui est une invitation à boycotter les Polonais. Mais comme les Allemands n'ont jamais beaucoup acheté aux commerçants slaves, ce sont eux qui supportent les coups dans cette 'guerre économique.
+
+(i) Voyez : Gazeta Gdanska, 1897, numéro iSj. — Gazeta Grudzionska, 1898, numéro 5;. — Dziennik Berlinaki, 19 décembre 1900. — Lech, 1903, numéro 288, et d'autres nombreux exemples soigneusement recueillis dans Der Polenring et dans Polenstimmen.
+
+Voyez une scène caractéristique dans Ostmark, I, 9, page 71, et Der Fall Ebhccke : Ostmark, II, 11, page 89. — Conférez Massow : Ouvrage cité, pages 95 et suivantes. Petzet : Ouvrage cité, page ai.
+
+(a) Voyez Gazeta Bydgoska, 1898, numéro ii3.
+
+(3) Voyez Massow : Ouvrage cité, page 97.
+
+(4) Voyez le discours du ministre de la guerre von Gossler, au Reichstag, séance du a6 février 1901.

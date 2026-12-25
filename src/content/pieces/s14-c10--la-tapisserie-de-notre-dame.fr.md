@@ -9,7 +9,7 @@ wordCount: 6846
 sourceProvenance: "Wikisource (La_Tapisserie_de_Notre_Dame, status=validated); pulled 2026-05-27"
 ---
 
-Étoile de la mer voici la lourde nef  
+[p. 23] Étoile de la mer voici la lourde nef  
 Où nous ramons tout nuds sous vos commandements ;  
 Voici notre détresse et nos désarmements ;  
 Voici le quai du Louvre, et l’écluse, et le bief.  
@@ -22,7 +22,7 @@ Il a la tête dure et le geste un peu bref.
 
   
   
-Reine qui vous levez sur tous les océans,  
+[p. 24] Reine qui vous levez sur tous les océans,  
 Vous penserez à nous quand nous serons au large.  
 Aujourd’hui c’est le jour d’embarquer notre charge.  
 Voici l’énorme grue et les longs meuglements.  
@@ -56,7 +56,7 @@ Du poids de nos péchés payés par votre fils.
 
 * * *
 
-Double vaisseau de charge aux deux rives de Seine,  
+[p. 29] Double vaisseau de charge aux deux rives de Seine,  
 Vaisseau de pourpre et d’or, de myrrhe et de cinname,  
 Vaisseau de blé, de seigle, et de justesse d’âme,  
 D’humilité, d’orgueil, et de simple verveine ;  
@@ -69,7 +69,7 @@ Et que nul bâtiment n’a la panse aussi pleine.
 
   
   
-Mais nous apporterons un regret si sévère,  
+[p. 30] Mais nous apporterons un regret si sévère,  
 Et si nourri d’honneur, et si creusé de flamme,  
 Que le chef le prendra pour un sac de prière,  
   
@@ -83,7 +83,7 @@ Double vaisseau de charge aux pieds de Notre Dame.
 
 * * *
 
-Depuis le Point du Jour jusqu’aux cèdres bibliques  
+[p. 35] Depuis le Point du Jour jusqu’aux cèdres bibliques  
 Double galère assise au long du grand bazar,  
 Et du grand ministère, et du morne alcazar,  
 Parmi les deuils privés et les vertus publiques ;  
@@ -96,7 +96,7 @@ Fidèlement courbés sur tes rames obliques.
 
   
   
-Et nous prenant leur place au même banc de chêne,  
+[p. 36] Et nous prenant leur place au même banc de chêne,  
 Nous ramerons des reins, de la nuque, de l’âme,  
 Pliés, cassés, meurtris, saignants sous notre chaîne ;  
   
@@ -110,7 +110,7 @@ Galériens couchés aux pieds de Notre Dame.
 
 * * *
 
-Double vaisseau de ligne au long des colonnades,  
+[p. 41] Double vaisseau de ligne au long des colonnades,  
 Autrefois bâtiment au centuple sabord,  
 Aujourd’hui lourde usine, énorme coffre-fort  
 Fermé sur le secret des sourdes canonnades.  
@@ -123,7 +123,7 @@ Bondissait le troupeau des graves caronnades.
 
   
   
-Mais nous apporterons à tes destins géants  
+[p. 42] Mais nous apporterons à tes destins géants  
 Un cœur si sérieux et si brûlé de flamme,  
 Un cœur si curieux de tous les océans,  
   
@@ -137,7 +137,7 @@ Monstres verts accroupis aux pieds de Notre-Dame.
 
 * * *
 
-Étoile de la mer voici la lourde nappe  
+[p. 47] Étoile de la mer voici la lourde nappe  
 Et la profonde houle et l’océan des blés  
 Et la mouvante écume et nos greniers comblés,  
 Voici votre regard sur cette immense chape  
@@ -150,7 +150,7 @@ Et notre lassitude et notre force pleine.
 
   
   
-Étoile du matin, inaccessible reine,  
+[p. 48] Étoile du matin, inaccessible reine,  
 Voici que nous marchons vers votre illustre cour,  
 Et voici le plateau de notre pauvre amour,  
 Et voici l’océan de notre immense peine.  
@@ -181,7 +181,7 @@ La route nationale est notre porte étroite.
 
   
   
-Nous allons devant nous, les mains le long des poches,  
+[p. 49] Nous allons devant nous, les mains le long des poches,  
 Sans aucun appareil, sans fatras, sans discours,  
 D’un pas toujours égal, sans hâte ni recours,  
 Des champs les plus présents vers les champs les plus proches.  
@@ -212,7 +212,7 @@ N’est là que pour laver les pieds de ce coteau.
 
   
   
-Nous sommes nés au bord de votre plate Beauce  
+[p. 50] Nous sommes nés au bord de votre plate Beauce  
 Et nous avons connu dès nos plus jeunes ans  
 Le portail de la ferme et les durs paysans  
 Et l’enclos dans le bourg et la bêche et la fosse.  
@@ -243,7 +243,7 @@ Et le plus beau fleuron dedans votre couronne.
 
   
   
-Un homme de chez nous a fait ici jaillir,  
+[p. 51] Un homme de chez nous a fait ici jaillir,  
 Depuis le ras du sol jusqu’au pied de la croix,  
 Plus haut que tous les saints, plus haut que tous les rois,  
 La flèche irréprochable et qui ne peut faillir.  
@@ -274,7 +274,7 @@ La laine et le fuseau des plus modestes sorts.
 
   
   
-Nous arrivons vers vous du lointain Parisis.  
+[p. 52] Nous arrivons vers vous du lointain Parisis.  
 Nous avons pour trois jours quitté notre boutique,  
 Et l’archéologie avec la sémantique,  
 Et la maigre Sorbonne et ses pauvres petits.  
@@ -305,7 +305,7 @@ Se couche chaque soir devant votre parvis.
 
   
   
-Nous arrivons vers vous du noble Hurepoix.  
+[p. 53] Nous arrivons vers vous du noble Hurepoix.  
 C’est un commencement de Beauce à notre usage,  
 Des fermes et des champs taillés à votre image,  
 Mais coupés plus souvent par des rideaux de bois,  
@@ -336,7 +336,7 @@ C’est un village au bord d’une route en biseau.
 
   
   
-Nous avons débouché, montant de ce coteau,  
+[p. 54] Nous avons débouché, montant de ce coteau,  
 Sur le ras de la plaine et sur Gometz-la-Ville  
 Au-dessus de Saint-Clair ; ce n’est pas une ville ;  
 C’est un village au bord d’une route en plateau.  
@@ -367,7 +367,7 @@ Faisaient des draps du lit une couche éternelle.
 
   
   
-Nous avons fait semblant d’être un gai pèlerin  
+[p. 55] Nous avons fait semblant d’être un gai pèlerin  
 Et même un bon vivant et d’aimer les voyages,  
 Et d’avoir parcouru cent trente-et-un bailliages,  
 Et d’être accoutumés d’être sur le chemin.  
@@ -398,7 +398,7 @@ Et que c’est bien assez de se lever matin.
 
   
   
-Le jour était en route et le soleil montait  
+[p. 56] Le jour était en route et le soleil montait  
 Quand nous avons passé Sainte-Mesme et les autres.  
 Nous avancions déjà comme deux bons apôtres.  
 Et la gauche et la droite était ce qui comptait.  
@@ -429,7 +429,7 @@ Et l’immense horizon que le regard embrasse.
 
   
   
-Et notre indignité cette immuable masse,  
+[p. 57] Et notre indignité cette immuable masse,  
 Et notre basse peur en un pareil moment,  
 Et la juste terreur et le secret tourment  
 De nous trouver tout seuls par devant votre face.  
@@ -459,7 +459,7 @@ De l’extrême horizon ce n’est point une yeuse,
 
   
   
-Ni le profil connu d’un arbre interchangeable.  
+[p. 58] Ni le profil connu d’un arbre interchangeable.  
 C’est déjà plus distante, et plus basse, et plus haute,  
 Ferme comme un espoir sur la dernière côte,  
 Sur le dernier coteau la flèche inimitable.  
@@ -490,7 +490,7 @@ Nous dormirons tout près de votre illustre tour.
 
   
   
-Nous serons si fourbus que nous regarderons,  
+[p. 59] Nous serons si fourbus que nous regarderons,  
 Assis sur une chaise auprès de la fenêtre  
 Dans un écrasement du corps et de tout l’être,  
 Avec des yeux battus, presque avec des yeux ronds,  
@@ -521,7 +521,7 @@ Et la seule grandeur et le reste est bassesse.
 
   
   
-Voici la seule foi qui ne soit point parjure.  
+[p. 60] Voici la seule foi qui ne soit point parjure.  
 Voici le seul élan qui sache un peu monter.  
 Voici le seul instant qui vaille de compter.  
 Voici le seul propos qui s’achève et qui dure.  
@@ -552,7 +552,7 @@ Et dans la salle en bas l’innocente ripaille.
 
 Nome Dame De
 
-Ni les rouliers venus pour le jour du marché.  
+[p. 61] Ni les rouliers venus pour le jour du marché.  
 Ni la feinte colère et l’éclat des jurons :  
 Car nous contemplerons et nous méditerons  
 D’un seul embrassement la flèche sans péché.  
@@ -583,7 +583,7 @@ Où votre fils naquit dans la paille et le son.
 
   
   
-Ô Vierge il n’était pas le pire du troupeau.  
+[p. 62] Ô Vierge il n’était pas le pire du troupeau.  
 Il n’avait qu’un défaut dans sa jeune cuirasse.  
 Mais la mort qui nous piste et nous suit à la trace  
 A passé par ce trou qu’il s’est fait dans la peau.  
@@ -614,7 +614,7 @@ Se coud et se découd la ruse du traqueur.
 
   
   
-Et vous savez ainsi sur quel accent du chœur  
+[p. 63] Et vous savez ainsi sur quel accent du chœur  
 Se noue et se dénoue un accompagnement,  
 Et ce qu’il faut d’espace et de déboisement  
 Pour laisser débouler la meute du piqueur.  
@@ -645,7 +645,7 @@ Où la mort a passé, passera bien la grâce.
 
   
   
-Nous, nous retournerons par ce même chemin.  
+[p. 64] Nous, nous retournerons par ce même chemin.  
 Ce sera de nouveau la terre sans cachette,  
 Le château sans un coin et sans une oubliette,  
 Et ce sol mieux gravé qu’un parfait parchemin.  
@@ -676,7 +676,7 @@ Le long cheminement que nous faisons en Beauce.
 
   
   
-Quand nous aurons quitté ce sac et cette corde,  
+[p. 65] Quand nous aurons quitté ce sac et cette corde,  
 Quand nous aurons tremblé nos derniers tremblements,  
 Quand nous aurons râlé nos derniers râclements,  
 Veuillez vous rappeler votre miséricorde.  
@@ -696,7 +696,7 @@ Et contempler de loin votre jeune splendeur.
 
 ‌
 
-Ô reine voici donc après la longue route,  
+[p. 71] Ô reine voici donc après la longue route,  
 Avant de repartir par ce même chemin,  
 Le seul asile ouvert au creux de votre main,  
 Et le jardin secret où l’âme s’ouvre toute.  
@@ -709,7 +709,7 @@ Et plus que le péché, la sagesse en déroute.
 
   
   
-Voici le lieu du monde où tout devient facile,  
+[p. 72] Voici le lieu du monde où tout devient facile,  
 Le regret, le départ, même l’événement,  
 Et l’adieu temporaire et le détournement,  
 Le seul coin de la terre où tout devient docile,  
@@ -740,7 +740,7 @@ Et les rameaux cueillis pour cette unique fête.
 
   
   
-Voici le lieu du monde où tout rentre et se tait,  
+[p. 73] Voici le lieu du monde où tout rentre et se tait,  
 Et le silence et l’ombre et la charnelle absence,  
 Et le commencement d’éternelle présence,  
 Le seul réduit où l’âme est tout ce qu’elle était.  
@@ -771,7 +771,7 @@ N’est ici que bassesse et que dépression.
 
   
   
-Ce qui partout ailleurs est une oppression  
+[p. 74] Ce qui partout ailleurs est une oppression  
 N’est ici que l’effet d’un noble écrasement.  
 Ce qui partout ailleurs est un empressement  
 N’est ici qu’héritage et que succession.  
@@ -802,7 +802,7 @@ Une fidélité plus tendre que la foi.
 
   
   
-Ce qui partout ailleurs est une obsession  
+[p. 75] Ce qui partout ailleurs est une obsession  
 N’est ici sous vos lois qu’une place rendue.  
 Ce qui partout ailleurs est une âme vendue  
 N’est ici que prière et qu’intercession.  
@@ -833,7 +833,7 @@ Nous nous sommes lavés d’une si basse écume,
 
   
   
-Nous avons délavé nos malheureuses têtes  
+[p. 76] Nous avons délavé nos malheureuses têtes  
 D’un tel fatras d’ordure et de raisonnement,  
 Nous voici désormais, ô reine des prophètes,  
 Plus clairs que l’eau du puits de l’ancien testament.  
@@ -864,7 +864,7 @@ Nous voici revenus, au déclin de nos âges,
 
   
   
-Ce qui partout ailleurs est de dispersion  
+[p. 77] Ce qui partout ailleurs est de dispersion  
 N’est ici que l’effet d’un beau rassemblement.  
 Ce qui partout ailleurs est un démembrement  
 N’est ici que cortège et que procession.  
@@ -895,7 +895,7 @@ N’est ici qu’un beau peuple et des épis épais.
 
   
   
-Ce qui partout ailleurs est une immense armée  
+[p. 78] Ce qui partout ailleurs est une immense armée  
 Avec ses trains de vivre et ses encombrements,  
 Et ses trains de bagage et ses retardements,  
 N’est ici que décence et bonne renommée.  
@@ -926,7 +926,7 @@ Et les fils deviendront des hommes résolus.
 
   
   
-Les âges rentreront dans un âge absolu,  
+[p. 79] Les âges rentreront dans un âge absolu,  
 Les fils retourneront vers le seuil paternel  
 Et raviront de force et l’amour fraternel  
 Et l’antique héritage et le bien dévolu.  
@@ -957,7 +957,7 @@ N’est ici qu’un soleil au ras de l’horizon.
 
   
   
-Ce qui partout ailleurs est un dur labourage  
+[p. 80] Ce qui partout ailleurs est un dur labourage  
 N’est ici que récolte et dessaisissement.  
 Ce qui partout ailleurs est le déclin d’un âge  
 N’est ici qu’un candide et cher vieillissement.  
@@ -988,7 +988,7 @@ N’est ici que la laine et la blanche toison.
 
   
   
-Ce qui partout ailleurs serait un tour de force  
+[p. 81] Ce qui partout ailleurs serait un tour de force  
 N’est ici que simplesse et que délassement ;  
 Ce qui partout ailleurs est la rugueuse écorce  
 N’est ici que la sève et les pleurs du sarment.  
@@ -1019,7 +1019,7 @@ N’est ici qu’un passant dedans votre maison.
 
   
   
-Ce qui partout ailleurs est une obédience  
+[p. 82] Ce qui partout ailleurs est une obédience  
 N’est ici qu’une gerbe au temps de fauchaison ;  
 Ce qui partout ailleurs se fait par surveillance  
 N’est ici qu’un beau foin au temps de fenaison.  
@@ -1050,7 +1050,7 @@ N’est ici que la pente et le pli du gazon.
 
 PAR TE SRE Te.
 
-Ce qui partout ailleurs est une écorcherie  
+[p. 83] Ce qui partout ailleurs est une écorcherie  
 N’est ici qu’un modeste et beau dévêtement ;  
 Ce qui partout ailleurs est une affouillerie  
 N’est ici qu’un durable et sûr dépouillement.  
@@ -1085,7 +1085,7 @@ L’attente d’une mort plus vivante que vie.
 
 ‌
 
-Nous ne demandons pas que le grain sous la meule  
+[p. 87] Nous ne demandons pas que le grain sous la meule  
 Soit jamais replacé dans le cœur de l’épi,  
 Nous ne demandons pas que l’âme errante et seule  
 Soit jamais reposée en un jardin fleuri.  
@@ -1098,7 +1098,7 @@ Y reviennent jamais se gorger de rosée.
 
   
   
-Nous ne demandons pas que la rose vermeille  
+[p. 88] Nous ne demandons pas que la rose vermeille  
 Soit jamais replacée aux cerceaux du rosier,  
 Et que le paneton et la lourde corbeille  
 Retourne vers le fleuve et redevienne osier.  
@@ -1129,7 +1129,7 @@ Sauve une cime au moins dans la forêt noyée.
 
   
   
-Nous ne demandons pas que le pli de la nappe  
+[p. 89] Nous ne demandons pas que le pli de la nappe  
 Soit effacé devant que revienne le maître,  
 Et que votre servante et qu’un malheureux être  
 Soient libérés jamais de cette lourde chape.  
@@ -1160,11 +1160,11 @@ Une fidélité plus forte que la mort.
 
 ‌
 
-3\. — prière de confidence
+3\. [p. 91] — prière de confidence
 
 ‌
 
-Nous ne demandons pas que cette belle nappe  
+[p. 93] Nous ne demandons pas que cette belle nappe  
 Soit jamais repliée aux rayons de l’armoire,  
 Nous ne demandons pas qu’un pli de la mémoire  
 Soit jamais effacé de cette lourde chape.  
@@ -1177,7 +1177,7 @@ Ce que c’est que la halte et le recueillement.
 
   
   
-Maîtresse de la race et du recroisement,  
+[p. 94] Maîtresse de la race et du recroisement,  
 Ô temple de sagesse et de jurisprudence,  
 Vous seule connaissez, ô sévère prudence,  
 Ce que c’est que le juge et le balancement.  
@@ -1208,7 +1208,7 @@ Et de prendre le mal dans sa pleine justesse.
 
   
   
-Par ce vieux tour de main, par cette même adresse,  
+[p. 95] Par ce vieux tour de main, par cette même adresse,  
 Qui ne servira plus à courir le bonheur,  
 Puissions-nous, ô régente, au moins tenir l’honneur,  
 Et lui garder lui seul notre pauvre tendresse.
@@ -1219,7 +1219,7 @@ Et lui garder lui seul notre pauvre tendresse.
 
 ‌
 
-Nous avons gouverné de si vastes royaumes,  
+[p. 99] Nous avons gouverné de si vastes royaumes,  
 Ô régente des rois et des gouvernements,  
 Nous avons tant couché dans la paille et les chaumes,  
 Régente des grands gueux et des soulèvements.  
@@ -1232,7 +1232,7 @@ Régente des frontons, des palais et des dômes.
 
   
   
-Nous avons combattu de si ferventes guerres  
+[p. 100] Nous avons combattu de si ferventes guerres  
 Par devant le Seigneur et le Dieu des armées,  
 Nous avons parcouru de si mouvantes terres,  
 Nous nous sommes acquis si hautes renommées.  

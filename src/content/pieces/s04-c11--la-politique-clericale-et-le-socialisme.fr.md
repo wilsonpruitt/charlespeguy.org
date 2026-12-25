@@ -74,7 +74,7 @@ France un nationalisme radical et anticlérical
 aurait peut-être des chances de triompher, — et le
 ministère Waldeck-Rousseau a pu faire voter cette
 
-loi de représailles et de « défense républicaine »
+[p. 4] loi de représailles et de « défense républicaine »
 qui s'appelle la loi sur les associations ou plutôt la.
 loi contre les congrégations.
 
@@ -98,7 +98,7 @@ comme protestations, un article de Briquet dans Le
 Mouvement socialiste, (x) déplorant les excès d'anticléricalisme où versent de propos délibéré les
 socialistes actuels, faisant voir combien la loi sur
 
-les associations contient de dispositions inquiétantes pour le' socialisme, s'étonnant des propositions jacobines que Breton, Allemane et d'autres
+[p. 5] les associations contient de dispositions inquiétantes pour le' socialisme, s'étonnant des propositions jacobines que Breton, Allemane et d'autres
 osèrent déposer à la Chambre; je relève aussi la
 consultation de Bernard-Lazare, dans les Cahiers
 de la Quinzaine, (x) et les observations dont Péguy
@@ -124,7 +124,7 @@ contre l'Église, puisque l'Église représente par ex-
 
 (1) Vingt-et-unième cahier de la troisième série.
 
-cellence l'esprit de domination et l'opposition au
+[p. 6] cellence l'esprit de domination et l'opposition au
 libre examen. Mais le socialisme doit dans cette
 lutte conserver une attitude originale et rester
 fidèle à lui-même. Or, son esprit est nettement antiidéologique; j'oserai même dire anti-idéaliste: Le
@@ -147,7 +147,7 @@ concevoir à leur manière la Vérité, la Justice, la
 
 Raison et la Liberté.
 Que l'esprit du socialisme soit bien tel cependant
-et qu'il se caractérise essentiellement par l'opposition à toute idéologie nouvelle, rien de plus clair et
+et qu'il se caractérise essentiellement par [p. 7] l'opposition à toute idéologie nouvelle, rien de plus clair et
 de plus certain: qu'est-ce, en définitive, que le
 socialisme? Ce n'est pas autre chose qu'un mouvement social déterminé par la révolte du prolétariat
 contre l'ordre économique actuel. La classe ouvrière
@@ -170,7 +170,7 @@ le prolétariat se sera élevé à la capacité et qu'il aura
 économique, son droit deviendra le droit social
 général, puisque le droit n'a rien d'absolu, mais se
 réfère toujours au système dominant des relations
-économiques. Or, c'est là une évolution toute objective, toute réaliste, où l'idéologie n'a rien à faire et
+économiques. Or, c'est là une évolution toute [p. 8] objective, toute réaliste, où l'idéologie n'a rien à faire et
 par où se concilient pratiquement des antagonismes
 théoriquement irréductibles. Et la révolution, qui en
 sera le terme, pourrait être pacifique, si le prolétariat accomplissait son devenir d'un mouvement
@@ -191,7 +191,7 @@ des institutions modernes. Sans doute, à cette vie,
 des rapports sociaux et pour tout dire, si l'on veut,
 une métaphysique originale; car, selon les principes
 
-marxistes, ce n'est pas la théorie qui domine la
+[p. 9] marxistes, ce n'est pas la théorie qui domine la
 pratique, mais la pratique qui détermine la théorie;
 et, en dernière analyse, si le socialisme implique
 un idéal nouveau, c'est que cet idéal surgira des
@@ -216,7 +216,7 @@ puissance de l'Idée, ou plutôt y croit si peu, malgré
 l'idéalisme professé, qu'elle veut mettre à son service la force très positive, très matérialiste et très
 brutale, de l'État centralisé, — et ce n'est pas la
 
-moindre ironie des choses que de voir nos idéalistes
+[p. 10] moindre ironie des choses que de voir nos idéalistes
 se réclamer du très réaliste droit des Majorités,
 alors que nous, marxistes, qui soi-disant nous soucions fort peu de morale, nous sommes au contraire
 très jaloux en pratique de ne rien faire qui blesse
@@ -242,7 +242,7 @@ ingénument avec la Raison et la Liberté et pour
 dire: je suis la Liberté; donc, si mon parti triomphe,
 c'est la Liberté qui l'emporte sur la servitude et le
 
-dogme! Mais vraiment, est-ce nous, socialistes, qui
+[p. 11] dogme! Mais vraiment, est-ce nous, socialistes, qui
 pouvons adopter une semblable façon de raisonner,
 nous à qui l'on reproche de créer un État socialiste
 dans l'État, d'opposer classe à classe, prolétariat à
@@ -265,7 +265,7 @@ imprudente, hypnotisée par le moment présent;
 parti d'avenir, nous devons avoir au plus haut degré
 cette prévoyance, sauvegarde contre l'arbitraire,
 
-qui doit caractériser toute grande et large politique.
+[p. 12] qui doit caractériser toute grande et large politique.
 A voir l'esprit dont républicains et socialistes sont
 animés aujourd'hui, ne dirait-on pas que les ministères sont soudain devenus éternels et les réactions
 impossibles? Et puis, non seulement la classe
@@ -287,7 +287,7 @@ semble aux socialistes actuels que rien ne doive
 échapper à l'action miraculeuse de l'État: sa puissance mystique doit violenter le corps social, précipiter l'évolution, créer de toutes pièces une bienheureuse unité dogmatique. Il suffirait, par exemple,
 que l'État reprit le monopole de l'enseignement
 
-pour que, par dessus les antagonismes sociaux et
+[p. 13] pour que, par dessus les antagonismes sociaux et
 par dessus tes classes, l'unité intellectuelle et morale
 de la nation fût rétablie: préjugé que de simples
 démocrates peuvent caresser, mais dont les socialistes ne sauraient que sourire. Autrefois, c'était
@@ -308,7 +308,7 @@ pourrait dire qu'il est antisocialiste. Faut-il rappeler ce qu'écrivait Proudho
 centralisation gouvernementale, en matière d'instruction publique, est impossible dans le ré-
 (1) Idée générale de la Révolution, pages 290-291.
 
-gime industriel, par la raison décisive que l'instruction est inséparable de l'apprentissage, l'éducation scientifique de l'éducation professionnelle.
+[p. 14] gime industriel, par la raison décisive que l'instruction est inséparable de l'apprentissage, l'éducation scientifique de l'éducation professionnelle.
 Il répugne que l'école soit séparée de l'atelier,
 et sous prétexte de perfectionnement, qu'elle
 tombe sous une puissance extérieure: séparer,
@@ -329,7 +329,7 @@ sont pas des établissements de luxe ou des prétextes
 à sinécure, sont les séminaires de l'aristocratie. Ce
 n'est pas pour le peuple qu'ont été fondées les écoles
 Polytechnique, Normale, Saint-Cyr, de Droit, etc.;
-c'est pour entretenir, fortifier, augmenter la distinction des classes, pour consommer et rendre irrévocable la scission entre la bourgeoisie et le prolétariat. » — Ces paroles de Proudhon sont bien remarquables: non seulement elles indiquent, avec une
+c'est pour entretenir, fortifier, augmenter la [p. 15] distinction des classes, pour consommer et rendre irrévocable la scission entre la bourgeoisie et le prolétariat. » — Ces paroles de Proudhon sont bien remarquables: non seulement elles indiquent, avec une
 admirable netteté, quel est en matière d'éducation
 l'idéal socialiste, mais elle font voir quelle valeur
 antisocialiste possède l'enseignement étatiste. Les
@@ -353,7 +353,7 @@ indiscutables. Oui, que les syndicats ouvriers éten-
 Voir: Marx, à propos d'unité (lettre sur le programme de
 Gotha). Jacques, éditeur.
 
-dent leurs attributions, créent tout un réseau
+[p. 16] dent leurs attributions, créent tout un réseau
 d'œuvres sociales intéressant l'ensemble de la classe
 ouvrière et l'enveloppant, que les syndicats et coopératives de la ville donnent la main aux syndicats
 et coopératives de la campagne; et l'unité de la classe
@@ -374,7 +374,7 @@ des producteurs par les producteurs eux-mêmes. Ce
 n'est pas après tout de réciter tel ou tel catéchisme,
 fût-ce celui des Droits de l'Homme, qui fait les
 hommes libres et les producteurs sérieux dont la
-classe ouvrière a besoin pour parvenir à s'émanciper: ce qu'elle doit acquérir, c'est la capacité technique et l'aptitude à se diriger dans l'atelier auto-
+classe ouvrière a besoin pour parvenir [p. 17] à s'émanciper: ce qu'elle doit acquérir, c'est la capacité technique et l'aptitude à se diriger dans l'atelier auto-
 -nome, débarrassé de la tutelle capitaliste, afin de
 pouvoir démontrer l'inutilité du patronat et de
 résorber en elle, devenue majeure, l'État pensant,
@@ -396,7 +396,7 @@ travailler au développement des institutions républicaines? N'est-ce pas l'opi
 la pleine et mûre démocratie est une condition
 nécessaire à la réalisation du socialisme, et Sorel
 
-lui-même n'a-t-il pas reconnu qu'au moins sur le
+[p. 18] lui-même n'a-t-il pas reconnu qu'au moins sur le
 côté spirituel de la vie sociale, il y avait accord
 entre la démocratie et le socialisme, si sur le côté
 économique il y avait contradiction? Or l'anticléricalisme n'est-il pas fatalement la maîtresse pièce
@@ -417,7 +417,7 @@ bourgeois. Que les syndicats ouvriers créent un
 enseignement spécifiquement ouvrier, destiné à
 compléter dans un sens nettement socialiste l'éducation ébauchée à l'école primaire, fort bien: mais
 cette ébauche n'est-elle pas meilleure à l'école primaire laïque qu'à l'école des Frères? C'est ici où
-vraiment la démocratie prépare le terrain au socialisme. D'autre part, n'est-ce pas l'intérêt du socialisme que la bourgeoisie soit à la hauteur de sa
+vraiment la démocratie prépare le terrain au [p. 19] socialisme. D'autre part, n'est-ce pas l'intérêt du socialisme que la bourgeoisie soit à la hauteur de sa
 mission historique, et développe au plus haut
 degré les forces productives du pays? Une bourgeoisie hardiment révolutionnaire au point de vue
 économique, un prolétariat s'élevant librement à la
@@ -437,7 +437,7 @@ libérale, telle que l'enseignement laïque est certainement plus capable de la 
 du socialisme serait donc doublement compromis,
 si on laissait l'Église continuer à instruire la bourgeoisie. Allons-nous, maintenant, prendre au sérieux les objections d'un libéralisme abstrait?
 On ne peut pas assimiler la liberté d'enseigner
-aux autres libertés: celles-ci concernent des majeurs, celle-là des mineurs. On conçoit un enseignement supérieur libre; un enseignementprimaire,
+aux autres libertés: celles-ci concernent des majeurs, celle-là des mineurs. On conçoit un [p. 20] enseignement supérieur libre; un enseignementprimaire,
 un enseignement secondaire libres, non.Ilne s'agit
 nullement de faire violence à des croyances; quoi
 qu'on en dise, l'enseignement de l'État est vraiment
@@ -458,7 +458,7 @@ des intérêts purement capitalistes, une force qui se
 pénètre et se charge de plus en plus de préoccupations morales, scientifiques, hygiéniques. Comprendrait-on, autrement, toute la législation sociale contemporaine? Et Marx, lui-même, ne faisait-il pas
 appel, entre autres mobiles, aux motifs d'ordre
 
-élevé, qui devaient guider la bourgeoisie dans sa
+[p. 21] élevé, qui devaient guider la bourgeoisie dans sa
 conduite vis-à-vis de la classe ouvrière? Sans doute
 l'État actuel n'enseigne pas la morale, ni la politique, ni l'économie socialistes; mais sont-ce là matières entrées définitivement dans la science? ‘Au
 surplus, c'est trop lui demander: il nous suflit en
@@ -479,7 +479,7 @@ de l'esprit? L'État ne saurait donc le supporter,
 pas plus qu'il ne saurait supporter une justice catholique, une justice protestante, une justice maçonnique, une justice, en un mot, livrée à l'arbitraire et
 au subjectivisme des croyances individuelles. Son
 
-rôle est de défendre la liberté de penser, de dire le
+[p. 22] rôle est de défendre la liberté de penser, de dire le
 Vrai impersonnel, comme il dit le Droit. serait
 assurément incapable de remplir ce rôle, s'ilétait la
 chose d'une secte ou d'une classe: mais, encore une
@@ -502,7 +502,7 @@ veut progresser dans le sens de la liberté, il faut
 done, comme disait Proudhon, que le spirituel de
 la Révolution se subordonne le spirituel chrétien.
 n'est nullement question de ravir aux catholiques
-les libertés essentielles: liberté de la presse, de réunion, d'association, liberté d'enseignement supérieur, toutes libertés, encore une fois, qui concernent des majeurs: ce qu'ils ne sauraient garder,
+les libertés essentielles: liberté de la presse, de réunion, d'association, liberté d'enseignement [p. 23] supérieur, toutes libertés, encore une fois, qui concernent des majeurs: ce qu'ils ne sauraient garder,
 c'est la liberté de l'enseignement primaire et secondaire: ici l'enseignement requiert, en définitive, La
 même sorte d'unité que la justice: on a aboli les
 justices locales et particulières; on doit abolir l'enseignement congréganiste. Il n'y aurait là aucune
@@ -520,7 +520,7 @@ Sans doute, démocrates et socialistes sont d'accord
 pour réclamer le maximum de liberté, de droit égal
 pour tous, etc.; mais cet accord finaliste cesse dès
 
-qu'on en vient aux moyens. La démocratie, par
+[p. 24] qu'on en vient aux moyens. La démocratie, par
 cela même qu'elle ignore la distinction des classes,
 se fait une conception mystique et surnaturelle de
 l'État et tend par son seul organe à réaliser la
@@ -547,7 +547,7 @@ toute tutelle, capitaliste ou administrative. La
 liberté socialiste possède un contenu plus concret,
 plus riche; sa notion est celle d'une capacité, d'un
 
-pouvoir réel, qui touche aux racines mêmes de la
+[p. 25] pouvoir réel, qui touche aux racines mêmes de la
 vie etne s'embarrasse pas de formes mensongères.
 Le démocrate croit avoir tout conquis avec la
 liberté intellectuelle et métaphysique; en réalité,
@@ -573,7 +573,7 @@ oublier qu'il est surtout cela, encore aujourd'hui.
 Et les influences, étrangères aux intérêts strictement
 capitalistes, qu'il peut subir, sont des influences
 
-petites-bourgeoises, peu favorables, en somme, au
+[p. 26] petites-bourgeoises, peu favorables, en somme, au
 
 socialisme. La démocratie radicale, en France, a de
 telles traditions, est animée d'un tel esprit, que le
@@ -602,7 +602,7 @@ Dépêche a publiée, (x) ne voit qu'un moyen de
 
 août 1902. .
 
-lutter contre le nationalisme, c'est d'être plus nationaliste que lui.
+[p. 27] lutter contre le nationalisme, c'est d'être plus nationaliste que lui.
 
 Mais ce n'est pas seulement sur le terrain du
 patriotisme qu'il y a opposition entre le socialisme
@@ -623,7 +623,7 @@ socialistes est l'extension des attributions syndicales
 et la résorption de l'organisme politique gouvernemental dans l'organisme prolétarien. Dira-t-on que
 le socialisme, en France surtout, ne peut rester
 
-exclusivement ouvrier et qu'on ne peut attendre du
+[p. 28] exclusivement ouvrier et qu'on ne peut attendre du
 prolétariat seul la transformation totale de la
 société? Opposera-t-on à la formule de Marx, selon
 laquelle c'est au prolétariat à éduquer la société,
@@ -648,7 +648,7 @@ français, mais qui n'est nullement « socialiste ».
 L'État, en France, a toujours traité les associations
 comme les parents français traitent leurs enfanis,
 
-en mineurs éternels. Que l'on ait peu, chez nous, le
+[p. 29] en mineurs éternels. Que l'on ait peu, chez nous, le
 sens de la liberté, que l'esprit public soit peu développé, que l'individualisme français soit un individualisme puéril, fait plutôt de caprice, d'arbitraire,
 d'un amour de l'indépendance animale, mesquinement égoïste, bien différent en cela de l'individualisme anglo-saxon, qui unit, lui, si fortement
 au sens de l'initiative personnelle celui de la
@@ -673,7 +673,7 @@ devait pas être brisée, mais au contraire organisée
 d'après la constitution communale et devenir une
 réalité par la destruction du pouvoir central qui
 
-prétendait être le corps même de cette unité, indépendant de la nation, — dont il n'était qu'une
+[p. 30] prétendait être le corps même de cette unité, indépendant de la nation, — dont il n'était qu'une
 excroissance parasite, — et supérieur à elle. En
 même temps qu'on amputait le vieux pouvoir gouvernemental de ses organes purement répressifs,
 on arrachait à une autorité qui usurpait la prééminence et se plaçait au-dessus de la société ses
@@ -697,7 +697,7 @@ combattre cette tradition, et c'est ce qui rend, encore
 
 (1) La Commune de Paris, traduction Charles Longuet, Jacques
 
-une fois, le concours du socialisme et de la simple
+[p. 31] une fois, le concours du socialisme et de la simple
 démocratie si périlleux, si délicat, si aventureux.
 
 Mais examinons le problème de plus près. L'avenir du socialisme, dit-on, est suspendu à deux conditions: il faut, d'une part, que la bourgeoisie soit
@@ -721,7 +721,7 @@ timorée et si réactionnaire, de cette vigueur industrielle et de ce large espr
 Nous savons tout le mal qu'on peut dire de l'enseignement clérical, mais nous demanderons, à
 notre tour, si ce n'est pas se bercer d'étranges illusions que de compter sur le monopole universitaire
 
-pour redonner à la bourgeoisie cette hardiesse et
+[p. 32] pour redonner à la bourgeoisie cette hardiesse et
 cette liberté d'esprit dont l'enseignement de l'Église
 l'aurait soi-disant châtrée. Sans doute, nous n'irons
 pas jusqu'à mettre absolument sur le même plan
@@ -745,7 +745,7 @@ affirment que la réforme actuelle ne fera qu'augmenter encore le nombre des asp
 naires. Et il faudrait compter sur le monopole
 universitaire pour infuser à la bourgeoisie française,
 
-fatiguée et craintive, une vigueur, une hardiesse
+[p. 33] fatiguée et craintive, une vigueur, une hardiesse
 nouvelles! Il nous donnera, assure-t-on, des esprits
 libres, affranchis de tout dogme. Cela même est-il
 sûr? Un esprit libre, c'est un esprit qui sait voir le
@@ -771,7 +771,7 @@ pu parler d'un « enseignement de la liberté ».
 
 (1) Voir à ce sujet l'essai de Sorel sur l'Église et l'État, page
 
-liberté se conquiert par un contact incessant avec le
+[p. 34] liberté se conquiert par un contact incessant avec le
 réel, la vie, le mouvement des choses et des idées;
 seule la participation effective et pratique à des
 institutions peut la développer. Nous avons exposé
@@ -794,7 +794,7 @@ mais c'est savoir s'organiser avec le réel pour le
 dominer. Et le réel, c'est la complexité et la variété:
 plus donc il y aura d'écoles diverses, avec des
 
-méthodes diverses et des enseignements divers, et
+[p. 35] méthodes diverses et des enseignements divers, et
 plus il y aura de chances pour que les esprits soient
 libres. Le malheur, en France, c'est qu'il n'y a
 guère, pour distribuer l'enseignement, que deux
@@ -816,7 +816,7 @@ déblayé le terrain des ennemis trop encombrants,
 rentrerait dans la coulisse et laisserait la liberté
 s'avancer librement sur la scène. Cette hypothèse
 nous paraît bien peu probable. Ce n'est pas à l'heure
-(1) Problèmes politiques, voir article sur la Liberté de l'enseigneoù les républicains songent à rétablir le serment
+(1) Problèmes politiques, voir article sur la Liberté de [p. 36] l'enseigneoù les républicains songent à rétablir le serment
 politique, à surveiller de près tous les fonctionnaires; ce n'est pas à l'heure où le vent politique
 souffle au jacobinisme officiel, où l'on veut créer
 l'unité morale du pays par la récitation unanime
@@ -835,7 +835,7 @@ Dire: l'État seul, par son indépendance des intérêts privés, locaux, des co
 donner un haut enseignement vraiment scientifique
 et assurer à ses professeurs toute la liberté intellectuelle dont ils ont besoïn; assimiler l'enseignement
 à la justice et donner pour fonction à l'enseignement public de proclamer le Vrai comme les tribunaux déclarent le Droit; et vouloir supprimer
-l'enseignement privé, comme on a aboli les juridictions ecclésiastiques, c'est là une théorie très séduisante, mais un peu spécieuse, il nous semble.
+l'enseignement privé, comme on a aboli les juridictions ecclésiastiques, c'est là une théorie très [p. 37] séduisante, mais un peu spécieuse, il nous semble.
 L'impartialité de la justice, nous la connaissons,
 nous socialistes, pour qui la justice n'est encore le
 plus souvent que la plus partiale des justices de
@@ -860,7 +860,7 @@ le fait, et l'État bourgeois actuel enseigne sa morale,
 son économie, son histoire. Mais nous tombons en
 pleine partialité, en pleine tyrannie: que devient la
 
-liberté? que devient le vrai impersonnel? Soutiendra-t-on qu'il y soustraites déjà à la controverse,
+[p. 38] liberté? que devient le vrai impersonnel? Soutiendra-t-on qu'il y soustraites déjà à la controverse,
 un certain nombre de vérités morales, historiques,
 littéraires, philosophiques, et que, d'ailleurs, ce qui
 importe, c'est moins ce qu'on enseigne que la
@@ -886,7 +886,7 @@ liberté de l'enfant; mais on pourrait tout aussi bien,
 avec un tel argument, limiter la liberté de la presse,
 par exemple, que la liberté d'enseignement. A voir
 
-comment la presse arrive à façonner l'esprit des
+[p. 39] comment la presse arrive à façonner l'esprit des
 foules, à créer d'étranges fanatismes, on pourrait,
 au nom de la liberté de ces mineurs que sont encore
 les peuples, demander le monopole de la presse par
@@ -908,7 +908,7 @@ comme Pasteur, des philosophes comme Lachelier,
 des observateurs sociaux comme MM. Paul Bureau
 et Paul de Rousiers, sont catholiques: ont-ils
 
-l'esprit moins moderne que n'importe quel député
+[p. 40] l'esprit moins moderne que n'importe quel député
 du « Bloc républicain La vie religieuse, c'est la
 vie intérieure, domaine complexe et mystérieux, —
 royaume de la liberté spirituelle, incommensurable
@@ -931,7 +931,7 @@ M. Le Bon, les Anglo-Saxons et les Latins? Les
 peuples imprègnent beaucoup plus une religion de
 leur esprit que la religion ne les imprègne euxmêmes du sien. Sans doute, il y a réaction de la
 
-religion sur l'homme, et renforcement par elle des
+[p. 41] religion sur l'homme, et renforcement par elle des
 qualités ou défauts naturels d'un peuple. Mais en
 gros, il reste plutôt vrai de dire avec Marx que
 c'est l'homme qui fait la religion et non la religion
@@ -953,7 +953,7 @@ que les élèves des écoles techniques de l'État sont
 malaisément utilisés par l'industrie ou l'agriculture.
 C'est un exemple de la facilité d'adaptation de
 
-l'Église à la civilisation moderne. On a beau dire:
+[p. 42] l'Église à la civilisation moderne. On a beau dire:
 l'initiative individuelle est plus souple, plus inventive, qu'une administration, une bureaucratie. Et
 les vraies racines de l'esprit de liberté qui nous
 anime aujourd'hui ne sont pas dans telle ou telle
@@ -977,7 +977,7 @@ responsabilité, que leur autorité morale puisse
 s'imposer aux patrons et à la masse ouvrière, — ei,
 en conquérant de hauts salaires et de courtes journées, ils forceront la bourgeoisie à renouveler son
 
-outillage industriel, à sortir de sa quiétude, à devenir hardiment progressiste; ils la contraindront
+[p. 43] outillage industriel, à sortir de sa quiétude, à devenir hardiment progressiste; ils la contraindront
 aussi à renoncer à tout paternalisme, à toute fausse
 philanthrophie, à tout gouvernement patronal, et à
 reconnaître dans la classe ouvrière une force matérielle et morale qu'on ne peut plus domestiquer,
@@ -1001,7 +1001,7 @@ Angleterre même le mouvement ouvrier a dû passer
 
 par cette phase de faiblesse inorganique; et s'il y a
 
-incontestablement des différences de race et de traditions historiques qui créent entre la classe ouvrière
+[p. 44] incontestablement des différences de race et de traditions historiques qui créent entre la classe ouvrière
 anglaise et la classe ouvrière française de notables
 différences psychologiques, il ne faut pas oublier
 non plus que la caractéristique de l'ère moderne,
@@ -1017,7 +1017,7 @@ prolétariat français la possibilité messianique d'une
 conquête rapide des pouvoirs publics; trop matérialiste, en ne pénétrant pas les ouvriers français
 d'une idée assez haute de leur mission et de leur
 responsabilité dans le devenir moderne, en négligeant de leur dire que leur émancipation dépendra
-autant de leur élévation morale que de leur élépation politique. Nous n'avons pas encore essayé, en
+autant de leur élévation morale que de leur [p. 45] élépation politique. Nous n'avons pas encore essayé, en
 définitive, les voies de la liberté: pourquoi désespérer d'elle? Ou le socialisme se dégagera, lui et la
 société française, du bourbier où l'étatisme, combiné avec la démagogie, risque de les enlizer l'un
 et l'autre, et la classe ouvrière s'engagera résolument dans les voies de la liberté; ou il faut déclarer
@@ -1036,7 +1036,7 @@ de cet événement tragique, qui a secoué si violemment la société française
 apparu et qu'on a vu la nécessité de reprendre
 l'offensive contre l'Église. Cependant, de quoi s'agissait-il, dans cette fameuse affaire? — De droit indi45 ni.
 
-viduel, supérieur à toute raison d'État; le dreyfusisme, c'est lanégation intrépide, héroïque, obstinée,
+[p. 46] viduel, supérieur à toute raison d'État; le dreyfusisme, c'est lanégation intrépide, héroïque, obstinée,
 farouche, de toute raison d'État. Or aujourd'hui,
 — et Bernard-Lazare l'a parfaitement marqué dans
 sa consultation aux Cahiers de la Quinzaine, (1) —
@@ -1060,7 +1060,7 @@ rond. Nous avons connu les débordements sauvages
 
 PAR Ne
 
-de la rage nationaliste: nous connaissons aujourd'hui ceux de la rage anticléricale; ils ne nous
+[p. 47] de la rage nationaliste: nous connaissons aujourd'hui ceux de la rage anticléricale; ils ne nous
 changent guère: dent pour dent, œil pour œil; pour
 Jaurès lui-même, la justice, c'est le talion! Il semblait que, d'une lutte comme l'affaire Dreyfus, la
 d'autre lumière que celle de la Vérité et du Droit, et
@@ -1079,7 +1079,7 @@ ferait bien de ne pas mal parler d'un gouvernement
 qui le paie, comme si le socialisme n'était pas précisément la révolte de la liberté contre tout patropat, collectif autant qu'individuel! On y lit des
 appels à l'arbitraire administratif contre des professeurs nationalistes, dans le même temps où l'on
 
-proteste au nom de la liberté des professeurs socialistes. On y approuve l'idée monstrueuse du serment
+[p. 48] proteste au nom de la liberté des professeurs socialistes. On y approuve l'idée monstrueuse du serment
 politique, renouvelée de l'Empire, et que M. Combes
 veut remettre en honneur. Nous enfin, qui journellement protestons contre l'emploi de l'armée dans
 les grèves, et qui tressons des couronnes de gloire
@@ -1100,7 +1100,7 @@ tout au moins, l'attitude du Parti ouvrier français, combien plus respectueuse 
 individuelle, combien plus digne et plus haute! Le
 maire de Roubaix, Carrette, — le fait est cité par
 
-Briquet, (x) et mérite d'être signalé — faisait faire
+[p. 49] Briquet, (x) et mérite d'être signalé — faisait faire
 maigre aux enfants le vendredi dans les cantines
 scolaires instituées par la municipalité collectiviste.
 Aujourd'hui, on l'accuserait sans doute d'être un
@@ -1124,7 +1124,7 @@ accroître la nôtre, nous ne ferons, sans grand profit,
 que nous mentir à nous-mêmes; car, s'il est au
 moins étrange d'entendre les cléricaux crier: vive
 
-la liberté, il ne l'est pas moins que des libéraux se
+[p. 50] la liberté, il ne l'est pas moins que des libéraux se
 réclament d'elle pour la ravir à leurs adversaires.
 Il ne faudrait pas justifier la spirituelle boutade de
 M. Faguet, faisant dire aux libéraux: (Nous vous
@@ -1146,7 +1146,7 @@ concrètes et vivantes la beauté supérieure et la
 valeur intrinsèque de son idéal. Trois mesures
 générales, à notre sens, s'imposeraient:
 1° Une mesure négative: la séparation de l'Église
-et de l'État; plus de budget des cultes; une législation précise et sévère sur la mainmorte territoriale
+et de l'État; plus de budget des cultes; une [p. 51] législation précise et sévère sur la mainmorte territoriale
 et foncière; car, sans vouloir enlever à l'Église la
 possibilité économique de vivre, et faire de la
 séparation une tentative déloyale d'égorgement
@@ -1169,7 +1169,7 @@ pur se constituait, comme en Allemagne, les questions n'en seraient posées qu'a
 (t) Voir à ce sujet ce que dit Sorel, Essai sur l'Église et l'Etat,
 pages 41-42 et suivantes.
 
-décentralisation politique et administrative qui
+[p. 52] décentralisation politique et administrative qui
 redonnerait la vie, avec l'autonomie, à la société
 française, assurerait un franc et large essor à toutes
 les libertés, et permettrait ainsi à la cité moderne
@@ -1191,7 +1191,7 @@ saint Paul fabriquait des tentes pour vivre, le prêtre
 fera du commerce, de l'industrie, de l'enseignement, de la politique enfin, et de l'économie politique avec tous les citoyens et vous verrez bien
 Du Principe fédératif, chapitre VII, pages 120-122-123.
 
-autre chose. Pour moi, si l'on me demande comment je pense sortir de cet effrayant cercle vicieux
+[p. 53] autre chose. Pour moi, si l'on me demande comment je pense sortir de cet effrayant cercle vicieux
 qui nous montre dans les éventualités de l'avenir,
 parmi les suggestions d'une société redevenue
 mystique à force de matérialisme, un califat universel sortant d'un scrutin universel, je déclare,
@@ -1213,7 +1213,7 @@ en cas de conflit, l'intérêt politique et économique,
 c'est-à-dire temporel, anticlérical, l'emportera sur
 l'intérêt ecclésiastique... Contre un cataclysme des
 
-consciences, je ne connais, je le répète, de remède
+[p. 54] consciences, je ne connais, je le répète, de remède
 que la division des masses, non seulement par États,
 communes et corporations, mais par églises, synaj gogues, consistoires, associations, sectes, écoles.
 Ici l'unité, loin de faire obstacle au péril, l'aggraverait encore. L'entraînement des masses, un jour
@@ -1232,7 +1232,7 @@ catholique. »
 3° Proudhon nous indique aussi la troisième mesure générale à prendre, mesure, celle-là, tout à fait
 positive et décisive: joindre à la fédération politique la fédération industrielle, pratiquer une politique hardiment sociale. De quoi, en effet, s'agit-il
 en définitive? D'arracher le peuple à la domination
-de l'Église. Après tout, quela bourgeoisie s'encapucine, c'est son affaire, il n'y a que demi-mal; l'essentiel, c'est de tirer le peuple ouvrier et paysan, qui
+de l'Église. Après tout, quela bourgeoisie [p. 55] s'encapucine, c'est son affaire, il n'y a que demi-mal; l'essentiel, c'est de tirer le peuple ouvrier et paysan, qui
 forme l'immense majorité du pays. hors du joug
 clérical. Mais, en fait, le peuple est déjà, spirituellement, détaché de l'Église; l'ouvrier, le paysan ne
 croient plus, et s'ils pratiquent encore, s'ils mettent
@@ -1256,7 +1256,7 @@ l'État s'est, en partie, substitué à l'Église dans les
 l'Église, quoique plus prochaine, une entité qui
 pour le prolétariat est transcendante; la solidarité
 oficielle et laïque, si elle est moins humiliante que
-la charité chrétienne, fait encore l'effet d'une aumône et le peuple. à l'hôpital comme à l'école,
+la charité chrétienne, fait encore l'effet d'une [p. 56] aumône et le peuple. à l'hôpital comme à l'école,
 quoique laïcisés, ne se sent pas encore tout à fait
 chez lui. Ce qui donc serait tout à fait décisif, ce
 serait d'opérer un transfert plus profond et plus
@@ -1276,7 +1276,7 @@ lui suffit. On parle toujours de l'impossibilité pour
 la classe ouvrière de résister à elle seule à une coalition de toutes les puissances réactionnaires. On
 assure que si l'État ne venait mettre sa force au service de la démocratie, l'Église, unie au capital, arriverait vite à écraser tout mouvement ouvrier. Mais
 les meilleures lois sociales, si la classe ouvrière
-est trop faiblement organisée pour en assurer ellemême l'exacte application, sont, on le sait bien, la
+est trop faiblement organisée pour en assurer [p. 57] ellemême l'exacte application, sont, on le sait bien, la
 chose la plus vaine du monde. Rien ne saurait dispenser le prolétariat de défendre lui-même tous ses
 droits, y compris sa liberté de conscience. Le paternalisme clérical d'un Schneider ou d'un Chagot
 suppose une classe ouvrière encore inorganique.
@@ -1293,7 +1293,7 @@ de parlementarisme industriel, où la pointe révolutionnaire des revendications
 académiques? C'est un exemple saisissant du caractère équivoque de cette législation soi-disant sociale
 etouvrière où se plaisent les démocrates. On prétend créer la paix sociale, atténuer les conflits entre
 
-les classes: on aboutit à susciter des embarras au
+[p. 58] les classes: on aboutit à susciter des embarras au
 mouvement ouvrier et à favoriser la dispersion
 syndicale. Les ouvriers, en général, regardent avec
 une défiance extrême, parfois exagérée et mal
@@ -1319,7 +1319,7 @@ contre la domination de la caste ecclésiastique et
 sont prêts à s'associer à toute politique anticléricale.
 Mais ils pensent avec Proudhon que, pour s'opposer
 
-véritablement aux intérêts cléricaux, il faut développer l'intérêt politique et économique, c'est-à-dire
+[p. 59] véritablement aux intérêts cléricaux, il faut développer l'intérêt politique et économique, c'est-à-dire
 anticlérical, et que par conséquent la véritable politique anticléricale, ce n'est pas une politique jacobine et pseudo-démocratique, mais une politique
 libérale et socialiste. L'État, lui aussi, incarne
 l'esprit de domination, non moins peut-être que
@@ -1338,7 +1338,7 @@ décisive résorption dans le corps même de la société de ces deux oppresseur
 la liberté, l'Église et l'État.
 (1) Du Principe fédératif, page
 
-Sur les documents, renseignements, contributions et
+[p. 60] Sur les documents, renseignements, contributions et
 
 les œuvres intéressant le socialisme et la politique anticléricale publiés dans les éditions des cahiers antérieures à la fondation des cahiers et dans les trois premières séries des cahiers, se référer au
 
@@ -1348,7 +1348,7 @@ Sixième cahier de la quatrième série, cahier de
 
 un cahier de 72 pages, un franc
 
-Le courrier que l'on va lire laisse une impression
+[p. 62] Le courrier que l'on va lire laisse une impression
 
 pénible; mais nous savons de longtemps que la misère
 
@@ -1394,7 +1394,7 @@ Nous prions notre correspondant de vouloir bien nous
 
 continuer ses courriers.
 
-Cher Monsieur,
+[p. 63] Cher Monsieur,
 
 C'est avec plaisir que je m'empresse de vous donner
 
@@ -1424,7 +1424,7 @@ Toutefois, la concurrence faite de cette façon aux
 pècheurs de langoustes a été fâcheuse pour ces derniers.
 Les bateaux sardiniers se servent, en effet, de filets
 
-pour capturer les crustacés et causent souvent des
+[p. 64] pour capturer les crustacés et causent souvent des
 dégâts aux engins des langoustiers, nasses ou casiers.
 De plus, la pêche se faisant sur une plus grande
 échelle, il est tout naturel que les profits soient
@@ -1459,7 +1459,7 @@ parisiens.
 
 Pour moi, je tiens pour certain que les auteurs de ces
 
-articles n'ont pu trouver partout la situation vraiment
+[p. 65] articles n'ont pu trouver partout la situation vraiment
 navrante qu'ils dépeignent.
 
 Les logis de nos marins sont certes bien pauvres,
@@ -1500,7 +1500,7 @@ millier de francs, en moyenne.
 Les soudeurs-boîtiers se font de 900 à 1.000 francs
 pendant le même temps (j'en connais qui se font 1.500
 
-et 1.500 francs par an); les femmes employées aux
+[p. 66] et 1.500 francs par an); les femmes employées aux
 usines atteignent 200 ou 250 francs.
 
 Avec ces salaires, auxquels s'ajoutent, pour les!

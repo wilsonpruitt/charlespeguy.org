@@ -20,7 +20,7 @@ Société des Universités Populaires. PNR te
 nie:. les Universités Populaires, 1900-1901. — Départeoise
 14% ments. Un fort cahier d'au moins cent pages.
 
-has à
+[p. 3] has à
 arr 2e
 
 Les notices que nous publions dans ce Bulletin ont
@@ -49,7 +49,7 @@ qui doit le satisfaire et qu'il modifiera.
 toutes conçues sur un type uniforme; elles sont très
 diverses, s'adaptent aux circonstances et au milieu,
 
-elles proportionnent leurs moyens d'action à leurs
+[p. 4] elles proportionnent leurs moyens d'action à leurs
 ressources, aux exigences de ceux qui les fréquentent;
 les unes ont un local à elles où elles tiennent leurs
 réunions et donnent leurs conférences; les autres
@@ -78,7 +78,7 @@ lieue ne sont pas fédérées, rattachées à un même organe À
 où leurs secrétaires se réunissent au siège de la société
 des U. P., mettent commun leurs expériences, disPh: cutent leurs intérêts, parfois prennent des décisions,
 4 organisent une fète comme celle que nous donnons 10 4 chi ou,
-le 2 mars en l'honneur de Victor Hugo. Par tout le pays,
+[p. 5] le 2 mars en l'honneur de Victor Hugo. Par tout le pays,
 de Lille à Marseille et à Montpellier, des amis inconnus
 savent qu'ils travaillent à une même œuvre. Le sentiment de cette coopération soutient les courages. Dans
 l'ordre des choses morales, on est tenté souvent de
@@ -108,7 +108,7 @@ dans la science une force dont ils ne peuvent se passer.
 Les intellectuels répondent à cet appel. Ils vont au
 peuple sincèrement, sans arrière-pensée, parce que,
 
-eux aussi, ont besoin de lui, parce qu'ils veulent lui
+[p. 6] eux aussi, ont besoin de lui, parce qu'ils veulent lui
 confier ce qu'ils ont de plus précieux, les biens sans
 lesquels il ne vaudrait plus la peine de vivre. Ils voient
 ce qu'il y a d'absurde et de monstrueux à entretenir de
@@ -136,7 +136,7 @@ peut donner, la méthode qui permet d'accorder l'effort
 aux lois des choses. La nature est une machine redoutable qui broie les ignorants et les maladroïts, mais
 qui porte ceux qui savent prendre la direction de ses
 
-forces et les faire concourir dans le sens même où ils
+[p. 7] forces et les faire concourir dans le sens même où ils
 veulent aller. L'ouvrier n'accumule pas des connaissances pour le plaisir ou pour la gloire, il demande à la
 science une éducation de l'esprit et de la volonté, des
 vertus intellectuelles, et des vérités qui éclairent la
@@ -166,7 +166,7 @@ de produire des effets sans cause. Ils veulent commencer quelque chose, se mettr
 multiples, sérier les questions et les efforts; ils calculent leurs forces, ils tiennent compte des résistances
 ils s'instruisent au contact des faits, ils apprennent que
 
-ces faits ont des lois qu'on ne viole pas impunément, et
+[p. 8] ces faits ont des lois qu'on ne viole pas impunément, et
 ils veulent la science qui permet l'action efficace. D'ailï leurs ils ne renient ni ne trahissent leur foi ancienne,
 ils ne renoncent à aucune de leurs espérances, ils pas-
 ‘sent seulement du rêve à la science et à l'action, de
@@ -198,7 +198,7 @@ devoir qu'à lui-même son pain quotidien, il prend pour sa part la tâche qu'au
 
 26, Pour accomplir cette tâche, il n'a que faire de théolo- de
 
-gie, de métaphysique, de foi aveugle, il a besoin d'une
+[p. 9] gie, de métaphysique, de foi aveugle, il a besoin d'une
 intelligence lucide et d'une volonté ferme, des méthodes
 et des connaissances qui permettent à l'homme de faire
 concourir à ses fins les fatalités naturelles dont il ne se
@@ -230,7 +230,7 @@ bienfaisante dans le panthéon de la mémoire humaine.
 Condamné au labeur précoce, au dur apprentissage
 de la vie, le peuple n'a pas le loisir de se complaire
 dans la vision d'un passé, dont l'image lointaine, simLes Universités Populaires 1900-1901
-plifiée, embellie se prête sans résistance au caprice de
+[p. 10] plifiée, embellie se prête sans résistance au caprice de
 notre rêve. Il sait seulement que dans le passé le poids
 de la société pesait plus lourdement encore sur les
 épaules des pauvres gens, et son bon sens l'avertit que
@@ -261,7 +261,7 @@ découvre qu'il ne suffit pas d'annoncer qu'il va se
 passer quelque chose et de se croiser les bras. Le verbe
 de l'homme n'est pas créateur. Parler n'est point encore
 
-agir; pour agir, il faut traduire son idéal en fins définies
+[p. 11] agir; pour agir, il faut traduire son idéal en fins définies
 et conçues dans leur rapport aux moyens qui permettent
 de les réaliser. L'action positive suppose la science,
 condition de la puissance. « Nous avons besoin d'hommes
@@ -338,7 +338,7 @@ Kr) avoir plus encore de ressources anormales, car si la régularité
 des premières nous rend de grands services, l'irrégularité
 des autres est largement compensée par leur valeur réelle.
 
-Les membres adhérents apportent une moyenne de
+[p. 14] Les membres adhérents apportent une moyenne de
 50 francs par mois (soit 100 cotisations), les membres actifs
 à peu près autant; ce qui donne en somme 100 francs
 par mois d'assuré; hélas! ils représentent la totalité de nos
@@ -369,7 +369,7 @@ la soirée. Il me reste peu de place pour parler de nos projets
 que nous cherchons de plus en plus à faire de l'U. P. un
 centre intellectuel, un foyer d'éducation mutuelle et émancipatrice, Les résultats obtenus jusqu'à ce jour nous indiquent que nous devons continuer dans la même voie.
 
-Il y cependant, une proposition toute personnelle que
+[p. 15] Il y cependant, une proposition toute personnelle que
 ï je tiens à vous faire, et qui n''émane de personne, je veux
 dire que j'en suis responsable. Étant essentiellement communiste, et très épris de l'art social, je voudrais que chaque
 citoyen apportât son quantum d'art à nos P.; done qu'il
@@ -398,7 +398,7 @@ conférenciers étrangers à la maison. Le Conseil d'adminis4 tration a réussi 
 ( méthodique dirigé par des professeurs de la Sorbonne et de
 l'École normale, qui ont accepté les fonctions de délégués.
 À Chaque délégué a assuré le service hebdomadaire de son à » « 4 2. 2%
-groupe d'études, en collaboration avec un membre ouvrier.
+[p. 16] groupe d'études, en collaboration avec un membre ouvrier.
 5: Autant que possible les sujets appartenant à une science
 déterminée, à un même ordre de recherches, ont été traités
 à un jour fixé de la semaine. Nos auditeurs savaient, en venant, quel délégué ils allaient trouver, à quel genre de discussion ou d'étude ils allaient participer. Ainsi ont pu se
@@ -427,7 +427,7 @@ Le jeudi (délégué: Louis Lapicque, maitre de conférences
 à la Sorbonne) est consacré aux sciences physiques et naturelles, considérées dans leurs applications. Ces causeries
 sont autant que possible accompagnées d'expériences. Siy gnalons les sujets suivants: Comment doit-on se nourrir
 
-; (6 causeries); le cerveau et l'intelligence (3 causeries); ce
+; (6 [p. 17] causeries); le cerveau et l'intelligence (3 causeries); ce
 que nous devons au Soleil (2 causeries); l'homme et les
 Le vendredi, une série de conférences a été faite sous la
 direction de Gustave Lanson, maître de conférences à la
@@ -462,7 +462,7 @@ sont constitués, groupes de camarades et d'amis unis par
 la similitude des occupations et des goûts, attachés les uns
 ‘Æ: aux autres par la pratique journalière de la vie en comæ mun: groupes pour les soirées dramatiques et musicales,
 
-pour l'allemand, l'anglais, l'escrime, pour les études fessionnelles et techniques. D'autres associations déjà formées sont venues nous demander asile (groupe des nesses socialistes). Enfin, jugeant stérile l'œuvre d'éducation
+[p. 18] pour l'allemand, l'anglais, l'escrime, pour les études fessionnelles et techniques. D'autres associations déjà formées sont venues nous demander asile (groupe des nesses socialistes). Enfin, jugeant stérile l'œuvre d'éducation
 4 démocratique qui s'adresse à l'homme et néglige l'enfant,
 7 nous avons formé pour les enfants de nos camarades,
 garçons et filles, un patronage du jeudi.
@@ -493,7 +493,7 @@ la phase des essais et des tâtonnements à celle de la
 constitution définitive.
 Lu et approuvé en séance du comité d'administration, le -
 
-Sur l'initiative de quelques camarades, une première
+[p. 19] Sur l'initiative de quelques camarades, une première
 réunion eut lieu le 19 mars dernier. Les journaux l'avaient
 annoncée, et cette convocation groupa environ 60 personnes.
 La fondation d'une U. P. dans le centre du XJ° fut décidée
@@ -529,7 +529,7 @@ besogne utile.
 Actuellement l'élément bourgeois domine plutôt dans nos
 . nieurs, employés de commerce, voyageurs); le milieu où
 
-nous nous fondons va, pensons-nous, nous permettre d'y
+[p. 20] nous nous fondons va, pensons-nous, nous permettre d'y
 ES associer largement l'élément ouvrier manuel; c'est le but
 Ceci ne peut encore être qu'un simple avis de naissance.
 L'enfant se porte bien, à nous de le faire vivre!
@@ -561,7 +561,7 @@ ne d'ouvriers volontaires, furent réduits à l'achat des matières
 premières.
 ù 1 La soirée d'ouverture, où nul n'entra sans payer la.
 
-cotisation mensuelle, souleva un tel mouvement d'enthou4 siasme, que l'on dut refuser plus de cent personnes, et
+[p. 21] cotisation mensuelle, souleva un tel mouvement d'enthou4 siasme, que l'on dut refuser plus de cent personnes, et
 ; qu'un grand nombre ayant pris leur carte ne purent pénétrer dans la salle bondée. CHR
 Sous ces heureux auspices, la jeune Université se développa; maintenant, elle vit et assurera, par le recouvrement
 de la cotisation de o franc 50 par mois, ses frais généraux,
@@ -589,7 +589,7 @@ Lorsque la saison d'hiver reprendra, l'Université PopuÀ laire Diderot espère 
 sur place et de travail, et d'autres services destinés à facil liter à tous l'acquisition des connaissances utiles pour
 l'émancipation de la pensée.
 Peut-être même certaines conférences, devenant pério_ diques, constitueront-elles un enseignement d'un caractère à Les Universités Populaires 1900-19017
-véritablement universitaire, peut-être même des cours
+[p. 22] véritablement universitaire, peut-être même des cours
 seront-ils fondés, cours d'enseignement élémentaire ou professionnel.
 C'est le secret de l'avenir.
 “AC Quoi qu'il en soit, l'Université Populaire « Diderot
@@ -620,7 +620,7 @@ qui lui permettait de donner des soirées on matinées littéraires et artistiqu
 Chacun apporta sa part de labeur, soit au point de vue
 pécuniaire, soit au point de vue manuel. Le
 
-Et Jon peut voir aujourd'hui au 12 de la rue Herran,
+[p. 23] Et Jon peut voir aujourd'hui au 12 de la rue Herran,
 dans cet arrondissement qué l'on dit pourri par le cléricalisme et le capital, un local affecté à une université populaire, association autorisée, et gérée par un Comité d'administration et deux sous-commissions, qui ont à charge,
 l'une d'organiser les conférences des mercredis et vendredis
 de chaque semaine, l'autre les soirées et matinées littéraires
@@ -653,7 +653,7 @@ A campagne, soit aux bains de mer, que certains d'entre eux
 rompront avec l'usage et viendront en été discuter avec
 … le travailleur beaucoup plus heureux, car les journées sont
 
-longues, le soleil est chaud, et le chômage beaucoup moins
+[p. 24] longues, le soleil est chaud, et le chômage beaucoup moins
 fréquent.
 À Et c'est là que nous serons heureux de constater que les
 à intellectuels ont aussi bien la volonté pratique quel'énergie
@@ -686,7 +686,7 @@ en Nous avons organisé le mardi de chaque semaine, l'après--
 midi, des réunions consacrées à des questions intéressant.
 particulièrement les femmes. Les conférences, faites
 
-général par des femmes, sont suivies de lectures et de À
+[p. 25] général par des femmes, sont suivies de lectures et de À
 musique. La réunion se termine à l'heure où les enfants
 sortent de l'école.
 Les réunions de jour ont l'avantage de permettre l'accès
@@ -717,7 +717,7 @@ Les travaux nécessaires furent faits pour l'approprier à À
 ; sa destination, et notre salle prit un aspect clair et gai
 4 tout à fait engageant.
 
-Désirant faire de notre inauguration une solennité
+[p. 26] Désirant faire de notre inauguration une solennité
 ( publique et... grandiose, nous décidàmes qu'elle aurait lieu
 non dans notre local que nous jugions trop étroit, mais
 : dans un préau d'école, et le 9 décembre, sous la présidence
@@ -759,7 +759,7 @@ La libre discussion des opinions a créé entre nous une estime mutuelle, et le 
 tous, traduit bien la cordialité des relations qui règne dans
 notre
 
-Fondation Universitaire de Belleville
+[p. 27] Fondation Universitaire de Belleville
 La F.U. B. n'est pas à proprement parler une U. P.:
 Créée par un groupe d'étudiants, organisée d'ailleurs bien-,
 tôt par la collaboration progressive des adhérents ouvriers
@@ -790,7 +790,7 @@ soit, — pendant le laps de temps qu'il s'est fixé, — présent
 tous les soirs. Le résident est d'abord au point de vue
 matériel, administratif, une sorte de gérant chargé de ler au fonctionnement de l'association et à la bonne tenue
 de toute la maison; de contrôler les recettes de la buvette, sa Les Universités Populaires 1900-1907
-la rentrée des cotisations, ete. Il doit d'autre part présenter
+[p. 28] la rentrée des cotisations, ete. Il doit d'autre part présenter
 (2 les conférenciers, pourvoir à leur remplacement quand ils
 sont empêchés — ou au besoin les suppléer. Mais son prinDR cipal rôle est celui-là même qui répond au premier but de
 la F.U.B., j'entends la formation de relations d'amitié
@@ -824,7 +824,7 @@ Le: Groupes d'études. — Nous entendons par là la réunionun à
 jour fixe par semaine de tous les camarades qu'intéresse un
 ordre particulier de questions. Les sujets sont passés en
 
-revue méthodiquement suivant un programme fixé à
+[p. 29] revue méthodiquement suivant un programme fixé à
 Javance et discuté par chaque groupe dans sa première “#4
 É séance. Quelques jours avant chaque réunion un résumé
 4 autographié de la conférence est remis aux camarades, à
@@ -860,7 +860,7 @@ exactement ce qui se passe dans ces « University's settlements » qui ont servi
 Conférences. — Un jour par semaine est réservé aux
 conférences proprement dites, conférences d'actualité,
 
-4 récits de voyages, conférences de propagande, données par
+4 [p. 30] récits de voyages, conférences de propagande, données par
 : diverses sociétés (Ligue contre la tuberculose — Société pour
 4 l'arbitrage entre nations; — contre le blanc de céruse, etc.)!
 D. Bibliothèque. — Environ 2.600 volumes, — prêts du
@@ -892,7 +892,7 @@ buvette, une chambre de résident. Au premier: bibliothèque,
 les deux autres servant de chambres de résidents. Enfin
 n. une salle de théâtre occupe une aile séparée.
 
-Ressources financières. — Elles comprennent: I. Les
+[p. 31] Ressources financières. — Elles comprennent: I. Les
 cotisations des membres actifs (0,50 par mois ou 6 francs par
 ax) encore insuffisantes malheureusement pour permettre à
 la E. U. B. de vivre par elle-même. — II. Les cotisations de
@@ -930,7 +930,7 @@ une simplicité noble et forte le sens de l'action que nous
 ù prétendions exercer à Belleville, la grandeur des leçons
 1 que nous y recueillions, ont applaudi l'allocution de
 
-M. Ernest Lavisse disant, en des paroles que la plupart des
+M. [p. 32] Ernest Lavisse disant, en des paroles que la plupart des
 journaux ont reproduites, la « nécessité d'un progrès vers
 4 un moyen d'y tendre efficacement.
 de C'était là un précieux encouragement: il en est un
@@ -960,7 +960,7 @@ chaque membre a l'obligation morale de s'occuper des intéut « rêts communs, e
 Jusqu'à présent, sauf au début un don (400 francs je
 crois), la Semaille a pu subvenir à ses besoins parsesseules
 
-ressources provenant des cotisations de ses membres à rai- de
+[p. 33] ressources provenant des cotisations de ses membres à rai- de
 son de o france 50 par personne et o franc 75 par famille. 3 008"
 Nous n'avons pu jusqu'à ce jour donner à nos camarades
 que trois conférences par semaine: les mardis, jeudis, ie:
@@ -992,7 +992,7 @@ a été un grand succès pour les idées avancées, succès auquel
 
 il était assez difficile de s'attendre au milieu d'une population cléricale et militariste comme celle de Vincennes.
 
-Depuis nous avons toujours été en augmentant, sauf pendant la période de mauvais temps.
+[p. 34] Depuis nous avons toujours été en augmentant, sauf pendant la période de mauvais temps.
 Nous avons dit que l'Émancipation de Vincennes se
 réunit dans le même local que la Loge maçonnique; elle
 EUR en est cependant indépendante, ainsi que de tout autre
@@ -1026,7 +1026,7 @@ en aurait cerlainement qui s'intéresseraient à notre œuvre
 : et qui viendraient grossir le nombre de nos adhérents. C'est,
 à croyons-nous, une question à étudier.
 
-A nos FAR
+[p. 35] A nos FAR
 
 Ce que nous disions de « Germinal » au mois de juin
 dernier, dans la notice parue dans le bulletin de la
@@ -1056,7 +1056,7 @@ complétaient l'immeuble.
 Un camarade sous-loua le premier étage pour lui et sa famille, et nous pûmes ainsi nous établir d'une façon jusqu'à un certain point coopérative; notre camarade bé- néficiant d'un loyer très modeste pour l'emplacement dont il disposait, et nous, ayant l'avantage d'avoir quelqu'un à
 … demeure qui pût entretenir le local, et dont la femme!
 
-voulüt bien s'occuper du service de la bibliothèque et du prêt à domicile.
+[p. 36] voulüt bien s'occuper du service de la bibliothèque et du prêt à domicile.
 De deux des pièces du rez-de-chaussée nous fimes une
 
 “3 salle de conférences en abattant la cloison: la troisième ù nous sert de bibliothèque. Enfin, nous espérons sous peu
@@ -1096,7 +1096,7 @@ rades de « Germinal ».
 Le côté qui laisse certainement le plus à désirer de notre
 petit groupement, c'est le point de vue budgétaire, car nos
 
-1 frais d'installation et l'augmentation de nos frais de loyer
+1 [p. 37] frais d'installation et l'augmentation de nos frais de loyer
 sont durs à couvrir, mais nous avons bon espoir et bonne
 ? confiance et sommes persuadés qu'avec ces deux facteurs “EN
 on arrive à tout.
@@ -1126,7 +1126,7 @@ bon teint.
 Toutefois, nous sommes convaincus que nous pouvons
 
 Les Universités Populaires 1900-1907 its
-vivre, étant donnée l'agglomération ouvrière à Puteaux, par
+[p. 38] vivre, étant donnée l'agglomération ouvrière à Puteaux, par
 lenombre d'adhérents. Maïs, pour cela, il est indispensable
 « que nous trouvions un local convenable où nous pourrons
 \:4+088 donner des fêtes et matinées le dimanche après-midi, pour
@@ -1157,7 +1157,7 @@ Mar. amis de bonne volonté, et à tour de rôle, pour intéresser
 très écoutée, et motivant même parfois un échange d'idées
 44 général. En automne, après notre belle matinée d'inauguLu ration, à laquelle assistaient plus de sept cents personnes,
 à Que, bon nombre d'adhésions nous furent acquises et, de plus,
-ln], nous étant fait connaître d'un bon publie, nous commen
+ln], [p. 39] nous étant fait connaître d'un bon publie, nous commen
 nes, après annonces faites, la série de nos conférences y CRE
 ne hebdomadaires, étant alors assurés du précieux concours A fat
 . des hommes qui se sont dévoués à la cause de l'enseigne- LENS
@@ -1195,7 +1195,7 @@ coopérative de Levallois-Perret. à
 LE ais nous désirons donner un second jour de conférence
 dans la semaine, quand même nous devrions rester où nous
 
-;. sommes actuellement, mais nous espérons bien d'ici là
+;. [p. 40] sommes actuellement, mais nous espérons bien d'ici là
 trouver un local, ce qui nous permettrait de nous installer
 te chez nous et d'atteindre par cela même le but que nous
 poursuivons tous, qui est, nous croyons, d'offrir à nos amis
@@ -1232,7 +1232,7 @@ du reste, croyons-nous, est une des causes de notre peu de
 TIMES D'autre part nous ne pouvons faire aussi bien que nous
 le voudrions afin d'attirer un plus grand nombre d'au
 
-5 diteurs, nos ressources ne consistant uniquement que dans
+5 [p. 41] diteurs, nos ressources ne consistant uniquement que dans
 . les cotisations de o franc 50 que nous versent, plus ou moins:3°08
 régulièrement, les quelque soixante adhérents que nous
 : sommes parvenus à recruter avec tant de peine que nous
@@ -1264,7 +1264,7 @@ de nos concitoyens, en interprétant quelques-unes de ces
 belles poésies qui prédisposent à comprendre et à aimer la
 vie en la voulant rendre meilleure à tous.
 
-PUR Les principales difficultés que rencontrent les
+[p. 42] PUR Les principales difficultés que rencontrent les
 
 de Paris sont d'ordre budgétaire. Ces mêmes difficultés
 
@@ -1305,7 +1305,7 @@ Ma: lui-même verser sa cotisation. Ce système est EP:
 
 en ce sens qu'il permet l'accumulation des cotisations en retard, et éloigne ainsi de l'U. P. des travailleurs qui à la …
 
-|. rigueur peuvent verser 50 centimes ou 1 frane, Due de
+|. [p. 43] rigueur peuvent verser 50 centimes ou 1 frane, Due de
 peuvent débourser 2 francs 50 ou 3 francs d'un seul coup
 +. La perception de la cotisation peut-elle se faire autrement,
 à domicile par exemple? je ne le crois pas, avec l'orga
@@ -1337,7 +1337,7 @@ fallait faire?
 Il est apparu qu'elle avait à sa disposition un certain
 1 nombre de moyens. Par exemple: le rattachement de
 7 d'une coopérative par les membres de l'U. P.; l'organisation pr: é Les Universités Populaires 1900-1997
-4 de matinées littéraires ou musicales du dimanche, payantes,
+4 [p. 44] de matinées littéraires ou musicales du dimanche, payantes,
 
 NI et dont le produit serait versé dans la caisse de l'U. P.; en
 
@@ -1377,7 +1377,7 @@ temps de s'occuper d'une coopérative de consommation. Un
 A leur, bon comptable, bon épicier. Puis la fondation d'une
 
 Ati coopérative réclame une mise de fonds considérable: 3 à a 13508
-:5484 et 7 loyers d'avance, agencement d'un local, marchandises à
+:5484 et 7 [p. 45] loyers d'avance, agencement d'un local, marchandises à
 “he de emmagasiner. Quelques billets de mille francs sont vite Ne
 CNE absorbés. On a pu voir des coopératives se fonder avec
 y beaucoup moins d'argent en caisse, vivant tout simplement
@@ -1433,7 +1433,7 @@ he. « Néanmoins, afin d'assurer un noyau, recueillir de nouvelles adhésions, 
 
 : 1 ne pensez-vous pas qu'il faudrait créer à côté une œuvre
 A nouvelle, qui en serait le complément, en assurerait la vie?
-« Les membres des U. P. sont en majorité des petits
+[p. 46] « Les membres des U. P. sont en majorité des petits
 employés ou des ouvriers. Lust LANCE
 « Leurs appointements sont modestes, et pour subvenir
 aux différents besoins de la vie de Paris, chacun sait qu'il

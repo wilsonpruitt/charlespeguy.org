@@ -90,7 +90,7 @@ Frankfurter Zeitung, 22 juillet 1902. — Ce Chamberlain n'est
 
 à auteur du livre célèbre, Die Grundlagen des XIXe Jahrhunla vie et les prophéties du comte de Gobineau
 
-volume entier sur la vie et l'œuvre de Gobineau. Je
+[p. 4] volume entier sur la vie et l'œuvre de Gobineau. Je
 lui écrivis, et il voulut bien me faire envoyer son
 livre. (1) L'ayant lu, ma curiosité redoubla: je me
 sentais conquis d'avance à l'originalité créatrice du
@@ -114,7 +114,7 @@ dont le prosélytisme ardent et tendre nous renvoie
 aujourd'hui les échos de sa gloire. De même
 que Henri Heïine fut longtemps regardé dans notre
 
-pays comme une manière de compatriote par la
+[p. 5] pays comme une manière de compatriote par la
 plupart des Français, qui se sentaient ses congénères, de même les Allemands, tenant Gobineau pour
 un grand Germain « déraciné ont adopté sa
 mémoire, et organisé autour d'elle ce culte intransigeant et méticuleux, qui est chez eux l'offrande
@@ -146,7 +146,7 @@ qu'on le devra.
 (2) Reoue des Deux-Mondes, 15 octobre
 
 la vie et les prophéties du comte de Gobineau
-Maïs je sais d'autres connaisseurs en gobinisme
+[p. 6] Maïs je sais d'autres connaisseurs en gobinisme
 
 parmi nos compatriotes. Il y a M. Jacques de Boïsjolin, auteur des Peuples de la France, travail excellent « ethnographie nationale » (1); M. Vacher de
 Lapouge, auteur de l'Aryen (2) et des Sélections
@@ -169,7 +169,7 @@ preuves, — qui, selon toute apparence, ne peuvent
 
 {4) Strasbourg, F. Staat, 1899. Deux volumes — En soustitre: La Démocratie voilà l'Ennemi.
 
-ignorer entièrement ce Gobineau, dont ils sont
+[p. 7] ignorer entièrement ce Gobineau, dont ils sont
 comme imprégnés; ceux qui paraissent avoir accommodé sa pensée à leur usage et contribuent à
 répandre incognito le « gobinisme ou certains
 éléments du gobinisme, en France; ceux qui semblent s'être approprié jusqu'aux tours de style, au
@@ -199,7 +199,7 @@ Le premier, M. André Hallays (2) a consacré sa
 (2) Journal des Débats, 6 octobre 1899 (Cf. 25 avril 1903).
 
 la vie et les prophéties du comte de Gobineau
-nisme historique (x), un volume d'érudition immense
+[p. 8] nisme historique (x), un volume d'érudition immense
 et de jugement fin, spirituel et solide, indispensable
 conté ses souvenirs personnels sur M. de Gobineau
 et tracé son portrait moral. M. Édouard Schuré (3)
@@ -227,7 +227,7 @@ M. Seillière sur La Religion de l'Impérialisme (Revue des DeuxMondes, 1* et 15
 (4) Revue des Idées, 15 juin 1904. — Cette étude est devenue l'introduction aux Pages choisies de Gobineau, publiées par M. Jacques
 Morland (Editions du Mercure de France, 1905).
 
-neau était promptement vouées, dans notre pays, à
+[p. 9] neau était promptement vouées, dans notre pays, à
 un culte, une mode, ou, si vous préférez, un snobisme, assez comparables à ceux dont bénéficièrent tour à tour, parmi nous, Stendhal, Ibsen et
 
 Travaillons-y !
@@ -252,7 +252,7 @@ Comme c'est curieux! »
 
 la vie et les prophéties du comte de Gobineau
 
-Si notre admirable maître Anatole France, qui a
+[p. 10] Si notre admirable maître Anatole France, qui a
 connu Gobineau, ignorait ses livres, nous paraîtrons
 bien excusables d'avoir tant tardé à les lire. Mais
 dépêchons-nous. Le moment est venu.
@@ -279,7 +279,7 @@ bien pourquoi il nous est aisé d'en saisir le prix et
 d'en mesurer la portée, à nous autres gens de 1904,
 mieux que n'ont pu faire les propres compagnons de
 
-vie de M. de Gobineau, entre 1850 et 1580. C'est que
+[p. 11] vie de M. de Gobineau, entre 1850 et 1580. C'est que
 nous retrouvons en elle, non seulement tout ce
 qu'elle enfermaït et ce qu'elle délimitait, mais tout
 ce qu'elle a engendré, suscité ou pressenti. Car Gobineau fut essentiellement un PRÉcURsEUR:ilne fut?
@@ -301,7 +301,7 @@ Un mot de Gœthe m'est souvent revenu à la
 mémoire, tandis que je songeais à Gobineau.
 
 la vie et les prophéties du comte de Gobineau
-C'est un mot recueilli par Eckermann. « Il n'est pas
+[p. 12] C'est un mot recueilli par Eckermann. « Il n'est pas
 de génie, disait Gœthe, sans une puissance de
 productivité posthume et durable. » Tout le génie
 de Gobineau réside dans cette puissance de productivité.
@@ -329,7 +329,7 @@ Chez nous, au contraire, en ces toutes dernières années, d'éminents anthropol
 il les étonnait. (Voir Manouvrier, l'indice céphalique et la pseudo-,
 sociologie, dans la Revue de l'École d'anthropologie de Paris, août
 
-blier la curiosité de Gobineau envers la talismanique
+[p. 13] blier la curiosité de Gobineau envers la talismanique
 orientale et sa sympathie pour ce « bäbisme » persan, qui s'épanouit présentement dans une manière
 de renouveau?
 
@@ -355,7 +355,7 @@ Si je parvenais à communiquer à quelques-uns
 de mes auditeurs le goût d'aborder la lecture de ces
 livres, si je leur en facilitais les approches, et si je
 préparais pour eux les sensations que j'en ai rela vie et les prophéties du comie de Gobineau
-cueillies moi-même, j'estimerais avoir accompli
+[p. 14] cueillies moi-même, j'estimerais avoir accompli
 toute ma tâche.
 
 Le titre de cette causerie vous a annoncé mon
@@ -380,7 +380,7 @@ fut d'instinct le plus passionné, le plus ardent, le
 plus fougueux, le plus impérieux, le plus désintéressé, le plus indépendant, le plus sincère, et aussi
 le plus paradoxal et le plus exceptionnel des aristocrates.
 
-Toute sa vie, l'effort permanent de ses méditations
+[p. 15] Toute sa vie, l'effort permanent de ses méditations
 et de ses travaux s'est concentré sur ce problème:
 constituer scientifiquement et philosophiquement la
 morale de l'élite. Or, cette élite, il fallait bien la
@@ -403,7 +403,7 @@ tenterai de faire correspondre les principales divisions de ce cours.
 J'aurai d'abord à vous conter la vie du comte de
 
 la vie et les prophéties du comte de Gobineau
-En effet, je ne puis m'empêcher de croire que
+[p. 16] En effet, je ne puis m'empêcher de croire que
 les créations de l'esprit, lorsqu'elles sont empreintes d'originalité, comme c'est ici le cas, sont
 bien plutôt l'expression du tempérament secret que
 de la froide raison du créateur. Et ce tempérament
@@ -430,7 +430,7 @@ récit, depuis la naissance du comte de Gobineau, en
 
 Lettre de Carlsbad, 28 septembre 1883.
 
-rais séparément, et comme abstraitement, l'examen
+[p. 17] rais séparément, et comme abstraitement, l'examen
 de sa philosophie. Maïs il me paraît préférable de
 couper cette biographie par des étapes. Cela nous
 permettra de mieux mêler l'œuvre et l'homme, et,
@@ -457,7 +457,7 @@ intrinsèque du type blanc sur le type noir et sur le
 type jaune, et, parmi les blancs, du pur Aryensur le
 
 la vie et les prophéties du comte de Gobineau
-Sémite pur. Mais les regards vastes et profonds qu'il
+[p. 18] Sémite pur. Mais les regards vastes et profonds qu'il
 venait de jeter sur l'histoire universelle lui avaient
 enseigné que la hiérarchie ethnique est sans fixité
 et même sans durée, parce que les races ne cessent
@@ -479,7 +479,7 @@ représenter la France en Suisse, en Allemagne, en
 Perse, à Terre-Neuve, en Grèce, au Brésil, en Suède.
 Les voyages modifièrent sa philosophie, et la rendirent moins livresque, moins rigide, moins exclusive.
 Tant qu'il n'était pas sorti de son cabinet de travail,
-le jeune érudit avait cru qu'un seul principe gouverne l'histoire, absorbe ses contingences, détermine ses vicissitudes, et qu'au fond de tout est la
+le jeune érudit avait cru qu'un seul principe gouverne l'histoire, absorbe ses contingences, [p. 19] détermine ses vicissitudes, et qu'au fond de tout est la
 race. C'est qu'il est toujours tentant pour un cerveau
 jeune, habile aux jeux du raisonnement, exercé au
 sport des idées générales, d'élucider et de régenter
@@ -506,7 +506,7 @@ eu occasion de ressentir et de s'approprier, son in-
 . telligence s'ouvrait: il comprenait peu à peu que,
 
 la vie et les prophéties du comte de Gobineau
-dans le développement de l'histoire du monde,
+[p. 20] dans le développement de l'histoire du monde,
 dans le mécanisme des sociétés, dans les capacités
 de l'être humain, même s'il reste vrai que l'action
 de la race n'est pas un facteur négligeable, il faut
@@ -529,7 +529,7 @@ et donna son Jlistoire des Perses, qui n'est en un
 sens qu'une démonstration ingénieuse et spécialisée
 des thèses de l'Essai. Tant que Gobineau put
 
-croire que les élites se confondaient exclusivement
+[p. 21] croire que les élites se confondaient exclusivement
 avec certaines masses humaines, représentées par
 quelques races privilégiées et supérieures, temporairement pures, il était naturel et nécessaire que
 son culte de l'élite le livrât presque tout entier à son
@@ -556,7 +556,7 @@ intégralement le code de sa hiérarchie ethnique »
 et de le combiner seulement avec le code complémentaire de sa hiérarchie individuelle mais
 
 la vie et les prophélies du comte de Gobineau
-sans abroger l'un par l'autre. C'est ainsi que, dans
+[p. 22] sans abroger l'un par l'autre. C'est ainsi que, dans
 “cette seconde phase, il admit que les supériorités
 atayviques pouvaient renaître et resurgir à l'improviste, sans qu'il fût facile, ni même possible, d'en
 analyser le comment, dans le sang des individus
@@ -579,7 +579,7 @@ sont pas des œuvres d'imagination, — tels que
 
 (1) Voir Meuvième Causerie.
 
-Trois ans en Asie, le Traité des écritures cunéiformes et les Religions et les Philosophies dans
+[p. 23] Trois ans en Asie, le Traité des écritures cunéiformes et les Religions et les Philosophies dans
 l'Asie centrale, — il paraît sacrifier graduellement
 la noblesse de race à la noblesse spirituelle. Il paraît
 prendre son parti de la disparition des noblesses de
@@ -603,7 +603,7 @@ persuadés qu'elle plut fort aux deux grands hommes
 qui surent pénétrer la boutade gobinienne. Les
 « héros » et les « saints » de Wagner, le « Surhomme » de Nietzsche, sont les proches parents des
 « fils de rois » de Gobineau. Les analogies qui conla vie et les prophéties du comte de Gobineau
-fèrent tout leur prix à ces parentés vous apparaîtront sur notre chemin. Aujourd'hui, il convient
+[p. 24] fèrent tout leur prix à ces parentés vous apparaîtront sur notre chemin. Aujourd'hui, il convient
 seulement que je vous signale les indices de l'estime
 attentive que Wagner et Nietzsche ont accordée à la
 personne et à la pensée de Gobineau.
@@ -630,7 +630,7 @@ aimait l'œuvre de Wagner. S'il le cherchait, dirait
 
 (1) Sans doute la comtesse de Schleinitz.
 
-Pascal, c'est qu'il l'avait déjà érouvé. Mais Wagner
+[p. 25] Pascal, c'est qu'il l'avait déjà érouvé. Mais Wagner
 ignorait entièrement la mystérieuse originalité de
 son partenaire. Elle lui fut soudain révélée par une
 étincelle. On était venu à parler de Don Quichotte.
@@ -655,7 +655,7 @@ Wagner. Il médita sur Gobineau, et bénéficia de
 cette méditation. M. de Gobineau fut invité par lui
 
 la vie et les prophéties du comte de Gobineau
-à venir à Bayreuth, et devint à deux reprises l'hôte
+[p. 26] à venir à Bayreuth, et devint à deux reprises l'hôte
 de Wabnfried, aux printemps 1881 et 1882, c'est-
 à-dire dans les deux dernières années de sa
 vie. Wagner éprouvait pour lui de l'admiration et
@@ -677,7 +677,7 @@ d''Eulenburg est devenu un des membres prépondérants de la Gobineau-Vereinigun
 (1) £in Urtheil über die jetzige Weltlage. — Avec un avertissement
 de Richard Wagner. (Bayreuther Blätter, IV, 5; mai-juin 188r).
 
-écrire, dans un louable sentiment de gratitude
+[p. 27] écrire, dans un louable sentiment de gratitude
 
 exaltée :
 
@@ -709,7 +709,7 @@ tome IV de sa traduction allemande de lÆssai sur l'inégalité des
 races humaines.
 
 la vie et les prophéties du comte de Gobineau
-solutions philosophiques. A cet égard, M. Kretzer
+[p. 28] solutions philosophiques. A cet égard, M. Kretzer
 concentre d'abord sa pensée en disant:
 
 Les thèses fondamentales des derniers livres de Nietzsche
@@ -737,7 +737,7 @@ Kretzer…
 
 À vrai dire, Nietzsche, — et c'est au moins singulier, s'il a lu Gobineau et s'il s'en est inspiré, — n'a
 
-nommé Gobineau dans aucun de ses ouvrages. En
+[p. 29] nommé Gobineau dans aucun de ses ouvrages. En
 outre, on ne trouve point les livres de Gobineau
 dans la bibliothèque de Nietzsche, conservée aux
 archives-Nietzsche, à Weimar. Mais d'autres livres,
@@ -763,7 +763,7 @@ De cette parole, il résulte assez clairement, ce
 semble, que Nietzsche n'aurait pas seulement Gobineau: il l'aurait connu en personne. — M. Kretzer
 
 la vie et les prophéties du comte de Gobineau
-a tenu à contrôler encore les souvenirs de madame
+[p. 30] a tenu à contrôler encore les souvenirs de madame
 Fôrster. Il s'est adressé à M. le professeur Overbeck, qui fut jadis l'intime ami de Nietzsche à Bâle.
 M. Overbeck se souvient qu'au temps de ses séjours
 
@@ -782,7 +782,7 @@ prodigieux génie de Nietzsche a renouvelé ou du
 moins métamorphosé et transmué sa propre philosophie, — savoir dans Frühliche Wissenschaft,
 Jenseits, Genealogie der Moral, Gôtzen-Dämmerung, etc. — et que, d'autre part, Nietzsche, au dire
 de sa sœur, avait abordé la lecture de Gobineau
-aux environs de 1876, vous mesurerez toute l'importance de la révélation de madame Fôrster-
+aux environs de 1876, vous mesurerez toute l'importance de la révélation de madame [p. 31] Fôrster-
 
 Nietzsche. (1) Et vous trouverez sans doute souhaitable que de nouveaux témoignages nous apportent
 de la lumière sur la date et la nature précises des
@@ -811,7 +811,7 @@ Comparer du reste ce que madame Fôrster avait précédemment
 du livre de M. Henri Lichtenberger sur Philosophie de
 
 la vie et les prophélies du comte de Gobineau
-en ne considérant plus l'individu dans la race,
+[p. 32] en ne considérant plus l'individu dans la race,
 parce qu'elle est trop fluide, ni en soi-même et hors
 de la race, parce que cette méthode est anarchique
 et sans caractère scientifique, mais dans la famille, à
@@ -836,14 +836,14 @@ Ottar Jarl, 5.— Pour faciliter le contrôle dans les diverses
 citer, non la pagination qui change, mais le livre et le chapitre,
 qui demeurent.
 
-Perses, qui n'ont été faits que pour lui servir de
+[p. 33] Perses, qui n'ont été faits que pour lui servir de
 préface... »
 
 C'est en commentant cet ouvrage que, vers la fin
 de ce cours, nous étudierons à loisir l'achèvement
 et le sens final de l'aristocratisme du comte de Gobineau. C'est là que nous rencontrerons l'expression la plus hardie et la plus complète de sa morale, qui est une morale de l'honneur.
 
-Années de jeunesse (1816-1855)
+[p. 37] Années de jeunesse (1816-1855)
 « Essai sur l'inégalité »
 
 Un savant allemand, à qui M. le professeur Kretzer, de Francfort-sur-le-Meiïn, (1) vantait le génie de
@@ -862,7 +862,7 @@ Ce savant allemand était bien osé de mettre en
 doute la divinité du comte de Gobineau. Lorsqu'on
 
 la vie et les prophéties du comte de Gobineau
-priait ce gentilhomme de nommer son plus vieil
+[p. 38] priait ce gentilhomme de nommer son plus vieil
 ancêtre, paisible, il disait:
 — Je descends d'Odin !
 Atténuait-il d'un sourire la témérité d'une telle
@@ -884,7 +884,7 @@ destinées de sa famille.
 Vers la fin de sa vie, il écrivit à ce sujet un petit
 livre déconcertant, mais fort instructif. C'est son
 
-du pays de Bray, en Normandie, et de sa descendance. (x) On y voitcomment ce pirate, héros aryen,
+[p. 39] du pays de Bray, en Normandie, et de sa descendance. (x) On y voitcomment ce pirate, héros aryen,
 soucieux comme tel de vivre en homme libre et sans
 maître, quitta la Norvège pour fuir la honte d'être
 asservi par Harald aux Longs Cheveux, chef plus
@@ -905,7 +905,7 @@ période antérieure à la conquête normande, nous
 (1) Voir Dixième Causerie.
 
 la pie et les prophéties du comte de Gobineau
-retrouvons et suivons la trace des Gobineau dans le
+[p. 40] retrouvons et suivons la trace des Gobineau dans le
 Bordelais.
 
 Ce fut une famille de gens d'épée, de robe et de
@@ -933,7 +933,7 @@ chasseur, grand ami de tous les contrebandiers des
 
 Voir Dixième Causerie.
 
-Pyrénées, le fit entrer par des sentiers de chèvre ». (1)
+[p. 41] Pyrénées, le fit entrer par des sentiers de chèvre ». (1)
 Mais bientôt, il rentre à Izon, où il attend la fin de la
 Terreur, sans être inquiété gravement. Le Directoire, puis le Consulat, sollicitent en vain les services
 de cet habile homme: il se refuse. Ni le Conseil des
@@ -956,7 +956,7 @@ Son cadet, Louis de Gobineau, émigre pendant
 les Cent-Jours, suit à Gand le comte d'Artois, rentre
 
 la vie et les prophéties du comte de Gobineau
-en France avec Louis XVII, et devient capitaine à
+[p. 42] en France avec Louis XVII, et devient capitaine à
 la gardé royale.
 
 C'est le père de notre écrivain..
@@ -977,7 +977,7 @@ de Jean-Jacques, initièrent le grand voyageur qu'il
 fut plus tard aux beautés fraîches de la nature.
 L'enfant apprenait le latin sous un maître haï, et
 
-tournait déjà ses vrais goûts vers des richesses plus
+[p. 43] tournait déjà ses vrais goûts vers des richesses plus
 mystérieuses, rêvait à l'Orient religieux et guerrier, à l'Allemagne grave et féodale... Sa mère un
 jour vint le rejoindre, et plusieurs mois l'emmena
 vivre dans un vieux château altier du grand-duché
@@ -997,7 +997,7 @@ entend les mathématiques. Déjà, il ne songe qu'aux
 pays d'Orient, n'aspire qu'à l'étude du persan et du
 
 Le jeune homme obtient de son père la permisla vie et les prophéties du comte de Gobineau
-sion de travailler à devenir un savant orientaliste
+[p. 44] sion de travailler à devenir un savant orientaliste
 et vient à Paris, où doit l'héberger son vieil oncle;
 Thibaut-Joseph. Ce vieux garcon riche, irrité par
 la révolution récente, est tout occupé à dévorer les
@@ -1016,7 +1016,7 @@ C'était vers 1833, année brillante dans la chronique des salons du faubourg Sa
 homme pâle et mince, aux manières avantageuses,
 candide, spirituel, et prodigieusement volontaire.
 
-Et nulle part mieux que dans ce grand Paris
+[p. 45] Et nulle part mieux que dans ce grand Paris
 d'alors, où régnaient des maîtres érudits et philosophes, l'apprenti orientaliste n'eût trouvé l'aliment
 et le ressort de la formidable et passionnante tâche
 sur laquelle il entendait asseoir sa vie.
@@ -1043,7 +1043,7 @@ chaque jour, il travaille couramment dix à quinze
 heures. Ce qui ne l'empêche point de vivre gaiment,
 
 . la vie et les prophéties du comte de Gobineau
-d'avoir ses amis, et d'aller dans le monde. Il
+[p. 46] d'avoir ses amis, et d'aller dans le monde. Il
 fréquente surtout les familles de Rémusat et de
 Serre, et chez les peintres Ary et Henry Scheffer, —
 maison où, plus tard, il connut le jeune Ernest
@@ -1078,7 +1078,7 @@ devint mère bénédictine à l'abbaye de Solesmes. Elle survécut à
 son frère, qui entretint avec elle, jusqu'à sa mort, une correspon-:
 dance très détaillée et très intime.
 
-Ces traits de jeunesse ont leur intérêt... Dans
+[p. 47] Ces traits de jeunesse ont leur intérêt... Dans
 l'adolescent studieux qui amasse les pesants matériaux de l'Essai sur l'inégalité des races humaines,
 ils annoncent déjà l'imaginatif des Pléiades, des
 Nouvelles asiatiques, de tant de récits attrayants
@@ -1111,7 +1111,7 @@ des lycéens allemands.
 (3) Revue des Deux-Mondes, 15 avril 1841.
 
 la vie et les prophéties du comte de Gobineau
-des partis déchus; quand l'ironie d'un Bonaparte
+[p. 48] des partis déchus; quand l'ironie d'un Bonaparte
 appelle un Tocqueville au pouvoir: tout naturellement, par un retour imprévu, mais facile, à la vie
 active, le jeune érudit accompagne M. de Tocqueville aux Affaires étrangères et dirige son cabinet,
 dans ce ministère du 2 juin 1849, où l'auteur de la
@@ -1135,7 +1135,7 @@ jour anniversaire de la Saint-Charles et évocateur
 des chers souvenirs du temps passé, le ministre de
 la République offrit au fils de son camarade le poste
 
-de premier secrétaire à la légation de Berne, en
+[p. 49] de premier secrétaire à la légation de Berne, en
 compensation de son départ du ministère. (x)
 
 M. de Gobineau n'eut garde de faire le délicat:
@@ -1161,7 +1161,7 @@ Anecdote contée par M. Jacques Morland.
 
 la vie et les prophéties du comte de Gobineau
 
-Surtout, la diplomatie lui était commode: elle lui
+[p. 50] Surtout, la diplomatie lui était commode: elle lui
 promettait les voyages faciles, les précieux séjours
 en pays d'Orient.
 
@@ -1190,7 +1190,7 @@ ministre et chef bienveillant, lui fait part de ses inquiétudes:
 — Un livre scientifique de cette portée ne vous
 sera pas utile pour votre carrière; il peut, au contraire, vous faire beaucoup d'ennemis. (1)
 
-Mais que lui importait sa carrière? — L'année
+[p. 51] Mais que lui importait sa carrière? — L'année
 suivante, tous ses désirs sont exaucés: il est nommé
 premier secrétaire à la légation de France en Perse.
 
@@ -1215,7 +1215,7 @@ Penser, voilà le propre d'un Gobineau.… C'est son
 audace et son plaisir. Et si, chez tout penseur, la
 
 la vie et les prophéties du comte de Gobineau
-suprême réussite est peut-être de savoir caractériser, par une symbolique d'idées majestueuses et
+[p. 52] suprême réussite est peut-être de savoir caractériser, par une symbolique d'idées majestueuses et
 claires, les tendances cachées et fortes qui, menant
 certaines catégories d'hommes, le possèdent luimême, aucun philosophe, — mieux que ce fils d'émigrés et « petit-fils d'Odin — n'a assimilé la science
 de son siècle, pour en extraire une pensée si docilement obéissante aux appels de sa nature.
@@ -1240,7 +1240,7 @@ arian, (3) faisant circuler ses filets à travers les
 (3) Je note ici que M. de Gobineau, dans tous ses ouvrages,
 orthographie « Arian » ou « Aryan ne non pas « Aryen ». Dans
 
-générations ennoblies, applique à leur surface,
+[p. 53] générations ennoblies, applique à leur surface,
 en éblouissant chef-d'œuvre, ses arabesques d'argent et d'or ».
 
 La portée de ce thème est infinie.
@@ -1269,7 +1269,7 @@ afin d'éviter toute confusion possible avec les sectateurs dArius.
 — On sait que son orthographe n'a pas prévalu.
 
 la vie et les prophéties du comte de Gobinean
-l'alternance des civilisations qui brillent, puis
+[p. 54] l'alternance des civilisations qui brillent, puis
 s'éclipsent, sur toute l'étendue de la planète, le long
 des siècles échelonnés. Dans ces combinaisons ethniques qui gouvernent en secret les oscillations de l'humanité sans cesse en mouvement, les hautes races
 jouent le rôle exclusif d'agents fécondants, civilisa-
@@ -1289,7 +1289,7 @@ Avant Gobineau, — je n'en disconviens pas, —
 d'autres historiens (Boulainvilliers, Augustin Thierry, Henri Martin) avaient accordé la prépondérance
 à l'action des forces ethniques dans la vie des peuples et le développement des sociétés. Maïs le
 
-mélange des races n'avait pas retenu leur attention.
+[p. 55] mélange des races n'avait pas retenu leur attention.
 Pour Gobineau, c'est le tout de l'histoire.
 
 Fièrement, il écrit: « Je ne calcule que par séries
@@ -1322,7 +1322,7 @@ supporter les coups de la fortune adverse, ni se relever après
 les avoir subis, ils donnent le spectacle de leurs illustres
 
 la vie et les prophéties du comte de Gobineau
-agonies; s'ils meurent, c'est qu'ils n'ont plus pour traverser
+[p. 56] agonies; s'ils meurent, c'est qu'ils n'ont plus pour traverser
 les dangers de la vie la même vigueur que possédaient leurs
 ancêtres, c'est, en un mot enfin, qu'ils sont dégénérés.
 L'expression, encore une fois, est fort bonne; mais il faut
@@ -1349,7 +1349,7 @@ dégénère, plus ce quelque chose s'atténue. Les éléments
 hétérogènes qui prédominent désormais en lui composent
 une nationalité toute nouvelle et bien malencontreuse dans
 son originalité; il n'appartient plus à ceux qu'il dit encore
-être ses pères, qu'en ligne très collatérale. Il mourra définitivement, et sa civilisation avec lui, le jour où l'élément ethnique primordial se trouvera tellement subdivisé et noyé
+être ses pères, qu'en ligne très collatérale. Il mourra définitivement, et sa civilisation avec lui, le jour où l'élément [p. 57] ethnique primordial se trouvera tellement subdivisé et noyé
 dans des apports de races étrangères, que la virtualité de
 cet élément n'exercera plus désormais d'action suflisante,
 Elle ne disparaîtra pas, sans doute, d'une manière absolue;
@@ -1380,7 +1380,7 @@ mathématiques, son « théorème » suppose un lemme.
 
 la vie et les prophéties du comte de Gobineau
 
-En effet, si j'entreprends de démontrer que la décadence est le produit du mélange des valeurs ethniques, cela n'implique-t-il pas de toute évidence que
+[p. 58] En effet, si j'entreprends de démontrer que la décadence est le produit du mélange des valeurs ethniques, cela n'implique-t-il pas de toute évidence que
 j'aurai d'abord établi la réalité de ces valeurs, à
 l'état de données distinctes? — Je devrai prouver,
 au préalable, que le limon humain n'est pas fait
@@ -1405,7 +1405,7 @@ Cette difficulté primordiale et terrible a dépassé
 jusqu'ici et dépassera sans doute toujours la compétence de la biologie. Nous devinons bien dans
 quel sens un Gobineau serait tenté de la résoudre.
 
-Nul doute que, dans son sentiment secret, il ne
+[p. 59] Nul doute que, dans son sentiment secret, il ne
 fût porté à admettre la diversité fondamentale
 des types ethniques, aux périodes d'apparition de
 l'espèce humaine sur la planète Terre. Mais, soit
@@ -1430,7 +1430,7 @@ blancs, noirs et jaunes, et de « convenir que la dérivation est sans aucune pr
 (1) Littré, La Science au point de vue philosophique, XV.
 
 la vie et les prophélies du comte de Gobineau
-même de la linguistique. « L'humanité, ajoute Littré,
+[p. 60] même de la linguistique. « L'humanité, ajoute Littré,
 ne fut pas plus la même dans les grands compartiments du globe que n'y furent les mêmes l'animalité
 raison et de la bonté parmi les hommes, non de
 l'identité prétendue de leur type originel, cette
@@ -1453,7 +1453,7 @@ héréditaires, si constants, si permanents, en un mot, malgré
 les climats et les temps, l'humanité n'est pas moins complètement et inébranlablement partagée que si les distinctions
 spécifiques prenaient leur source dans une diversité prèmitive d'origine. (1)
 
-Cette permanence est, selon Gobineau, un fait
+[p. 61] Cette permanence est, selon Gobineau, un fait
 d'expérience, une loi de la nature: elle se constate
 aux seules lumières des investigations historiques
 et physiologiques.
@@ -1479,7 +1479,7 @@ veille, par les rayons du soleil syrien. (1)
 Plus démonsiratif que tout autre, l'exemple des
 juifs permet d'isoler la part irréductible de la race,
 son indépendance à l'égard du climat, des institula pie et les prophéties du comte de Gobineau
-tions, des mœurs, des croyances. La race survivrait
+[p. 62] tions, des mœurs, des croyances. La race survivrait
 indéfiniment, si elle se gardait indéfiniment des
 apports de sang étranger.
 
@@ -1505,7 +1505,7 @@ Cette répulsion contre le croisement est invincible
 chez certaines familles humaines. Telles, les tribus
 nègres, qui dépassent si malaisément « organisaton parcellaire ». D'autres la dominent partiellement. Enfin, divers groupes humains, sans jamais
 
-la secouer toute, parviennent à mieux s'en affranchir:
+[p. 63] la secouer toute, parviennent à mieux s'en affranchir:
 
 Ces derniers,
 
@@ -1536,7 +1536,7 @@ Je le suppose conquérant; je lui fais la plus belle part; il
 
 la vie et les prophéties du comte de Gobineau
 
-domine, gouverne et civilise tout à la fois; il n'ira pas, dans
+[p. 64] domine, gouverne et civilise tout à la fois; il n'ira pas, dans
 
 1 lés provinces qu'il parcourt, semer inutilement le meurtre
 et l'incendie; les monuments, les institutions, les mœurs,
@@ -1568,7 +1568,7 @@ inconnues aux deux familles génératrices. Mais il n'en va
 pas ainsi d'ordinaire, et l'alliage n'est pas longtemps borné
 à la double race nationale seulement... (1)
 
-Et plus loin, par un retour sur la même idée, il
+[p. 65] Et plus loin, par un retour sur la même idée, il
 saura conclure :
 
 A la multitude de toutes ces races métisses si bigarrées
@@ -1595,7 +1595,7 @@ ne peut remédier. (1)
 Je suis loin de méconnaître ce que ces explications brillantes ont d'ingénieux et même de
 fort. Cependant, je ne puis les tenir pour victorieuses. Et je crois permis de penser que l'aventure
 
-la vie et les prophéties du comte de Gobineau;
+[p. 66] la vie et les prophéties du comte de Gobineau;
 intellectuelle de M. de Gobineau fut peut-être ici la
 suivante...
 Sa sincérité d'historien l'avertit d'abord que la;
@@ -1618,7 +1618,7 @@ nous cet aveu:
 Je Lai en quelque sorte commencé dès mon enfance. C'est
 L'expression des instincts apportés par moi en naissant. J'ai
 
-été avide, dès le premier jour où j'ai réfléchi, et j'ai réfléchi
+[p. 67] été avide, dès le premier jour où j'ai réfléchi, et j'ai réfléchi
 de bonne heure, de me rendre compte de ma propre nature, parce que fortement saisi par cette maxime: « Connais-toi toi-même je n'ai pas estimé que je pusse me
 connaître, sans savoir ce qu'était le milieu dans lequel je
 vénais vivre et qui, en partie, mattirait à lui par la sympathie la plus passionnée et la plus tendre, en partie me
@@ -1640,7 +1640,7 @@ préférences humanitaires.
 
 Avant-propos de la deuxième édition de l'Essai (FirminDidot. 1884).
 
-Inefficacité des mœurs, des lois, du climat, des croyances
+[p. 71] Inefficacité des mœurs, des lois, du climat, des croyances
 Efficacité du « mérite relatif des races »
 
 L'Essai sur l'inégalité est dédié à Sa Majesté
@@ -1658,7 +1658,7 @@ Elle contient un Avant-Propos écrit par M. de Gobineau peu de
 temps avant sa mort, et sa Biographie par le comte de Basterot. Le
 texte des deux éditions est identique.
 
-la vie et les prophéties du comte de Gobineau
+[p. 72] la vie et les prophéties du comte de Gobineau
 Il écyit, sans que sa plume tremble:
 
 Je ute avec les premiers peuples qui furent jadis,
@@ -1684,7 +1684,7 @@ aux lectures qu'il en a pu faire. Comme Gobineau,
 
 Æssai, Dédicace. —
 
-si ce n'est pas avec la même indépendance d'esprit,
+[p. 73] si ce n'est pas avec la même indépendance d'esprit,
 ni avec la même immensité de connaissances, —
 la jeune école « réaliste » et « néo-monarchiste
 présentement groupée autour de M. Charles Maurras et de l'Action française, tente la tâche que,
@@ -1712,7 +1712,7 @@ civilisation, ramène l'observateur vers un point unique,
 n'est issu que d'un seul germe, n'a résulté que d'une seule
 
 la vie et les prophéties du comte de Gobineau
-pensée, n'appartient qu'à une seule famille dont les différentes branches ont régné dans toutes les contrées policées
+[p. 74] pensée, n'appartient qu'à une seule famille dont les différentes branches ont régné dans toutes les contrées policées
 de l'Univers.
 
 Cette famille est la race aryenne. Or, de nos
@@ -1733,7 +1733,7 @@ Le Livre Premier est proprement une introduction consacrée à la recherche de l
 cinq livres suivants contiennent la matière de l'histoire universelle. La Conclusion générale est un
 couronnement, une philosophie.
 
-Voici la table de ces six livres:
+[p. 75] Voici la table de ces six livres:
 
 LIVRE PREMIER. — Considérations préliminaires; définitions; recherche et exposition des lois naturelles qui
 régissent le monde social.
@@ -1765,7 +1765,7 @@ de l'Essai: ce pessimisme qui anime, soutient,
 maîtrise et motive toute l'architecture de l'œuvre,
 
 la vie et les prophéties du comte de'Gobineau
-puis qui se ramasse, et jaillit avec une force volcanique de la Conclusion générale.
+[p. 76] puis qui se ramasse, et jaillit avec une force volcanique de la Conclusion générale.
 
 Je m'attacherai donc aux premières et aux dernières pages de l'Æssai, de plus près qu'aux livres
 intermédiaires.
@@ -1796,7 +1796,7 @@ aise. Ils n'ont rien altéré des constatations acquises. Je suis
 satisfait que les témoignages acquis par l'expérience aient
 encore plus démontré la réalité de l'inégalité des Races.
 
-Aïnsi, ce à quoi il tenait, c'était à sa divination:
+[p. 77] Aïnsi, ce à quoi il tenait, c'était à sa divination:
 la « réalité de l'inégalité des Races ». Il tenait
 à la notion de Aiérarchie ethnique, plutôt qu'aux
 applications immédiates et finies de cette idée. Et par
@@ -1822,7 +1822,7 @@ comme le supposaient les anciens, dont « l'esprit
 religieux, ému comme d'une apparition anormale
 
 la vie et les prophéties du comte de Gobineau
-par le spectacle des grandes catastrophes politiques,
+[p. 78] par le spectacle des grandes catastrophes politiques,
 les attribuaït à la colère céleste frappant les péchés
 d'une nation (1) — Si la mort des sociétés avait
 ce caractère accidentel, il serait donc licite
@@ -1844,7 +1844,7 @@ parce qu'elles dégénèrent. — Bon; maïs pourquoi
 dégénèrent-elles?
 Le problème étant ainsi posé, il est clair que la
 tâche de Gobineau sera double.
-En premier lieu, il lui faudra contredire et éliminer les causes erronées au nom desquelles les historiens ont pris coutume d'expliquer la chute des
+En premier lieu, il lui faudra contredire et [p. 79] éliminer les causes erronées au nom desquelles les historiens ont pris coutume d'expliquer la chute des
 sociétés humaines. En second lieu, il substituera à
 ces fausses explications la véritable démonstration
 de la dégénérescence.
@@ -1871,7 +1871,7 @@ soient « semblables ». — La cohésion véritable est
 inscrite dans la communauté d'instincts.
 
 Cette définition admise, Gobineau entame sur-lela vie et les prophélies du comte de Gobineau
-champ sa besogne d'élimination. Il discerne quatre
+[p. 80] champ sa besogne d'élimination. Il discerne quatre
 facteurs, auxquels on assigne d'ordinaire une
 action déterminante sur le sort des groupements
 historiques: savoir, les mœurs, les institutions et les
@@ -1896,7 +1896,7 @@ grave.
 
 Selon Gobineau, les institutions et les lois ne
 
-portent pas en elles-mêmes leur vertu. Là où elles
+[p. 81] portent pas en elles-mêmes leur vertu. Là où elles
 sont une création arbitraire de l'esprit, non modelée
 aux réalités qu'elles prétendent régir, elles sont
 mauvaises et n'agissent point. Là où elles sont
@@ -1926,7 +1926,7 @@ institutions ainsi trouvées et façonnées par les races fassent
 les races ce qu'on les voit être. Ce sont des effets, non des
 causes. Leur influence est grande évidemment: elles conserla vie et les prophéties du comte de Gobineau
 
-vent le génie national, elles lui frayent des chemins, elles
+[p. 82] vent le génie national, elles lui frayent des chemins, elles
 
 lui indiquent son but, et même, jusqu'à un certain point,.
 échauffent ses instincts, et lui mettent à la main les meilleurs instruments d'action; mais elles ne créent pas leur
@@ -1961,7 +1961,7 @@ ou tel point de vue, et même d'une manière absolue, le théoricien et le moral
 raisons contraires.Les Spartiates étaient petits de nombre,
 grands de cœur, ambitieux et violents; de fausses lois n'en
 
-auraient tiré que de pâles coquins; Lycurgue en fit d'hé-
+[p. 83] auraient tiré que de pâles coquins; Lycurgue en fit d'hé-
 brigands.
 
 Qu'on n'en doute pas. Comme la nation est née avant la
@@ -1990,7 +1990,7 @@ temps où, dans son désir d'expliquer pourquoi
 Israël fut amené à la notion d'un Dieu unique, il se
 contentait d'indiquer: « Le désertest monothéiste.… »
 — Et nous savons quel emploi brillant, mais peutla vie et les prophéties du comte de Gobineau
-être assez artificiel, fit, plus tard, M. Taïne de la
+[p. 84] être assez artificiel, fit, plus tard, M. Taïne de la
 « théorie des milieux
 
 Suivant cetie doctrine, une île ne verra point, en fait
@@ -2020,7 +2020,7 @@ Les Juifs se trouvaient entourés de tribus parlant des
 dialectes d'une langue parente de la leur, et dont la plupart
 leur tenait d'assez près par le sang; ils devancèrent pourtant tous ces groupes. On les vit guerriers, agriculteurs,
 
-commerçants; on les vit, sous ce gouvernement singulièrement compliqué, où la monarchie, la théocratie, le pouvoir
+[p. 85] commerçants; on les vit, sous ce gouvernement singulièrement compliqué, où la monarchie, la théocratie, le pouvoir
 patriarcal des chefs de famille et la puissance démocratique
 du peuple, représentée par les assemblées et les prophètes,
 s'équilibraient d'une manière bien. bizarre, traverser de
@@ -2050,7 +2050,7 @@ combien nos antisémites modernes dénaturent, —
 
 lorsqu'ils s'en servent, — les théories d'un Gobineau.
 
-la vie et les prophéties du comie de Gobineau
+[p. 86] la vie et les prophéties du comie de Gobineau
 Revenons à notre sujet, et ne forçons point son
 dogmatisme. M. de Gobineau ne rejette pas
 entièrement de l'histoire l'influence des lieux:
@@ -2079,7 +2079,7 @@ humains qui les adoptent. Mais, elles aussi, il les
 prive de « puissance déterminante ». Et partout,
 
 ,
-comme en Haïti, M. de Gobineau nous montre les
+[p. 87] comme en Haïti, M. de Gobineau nous montre les
 hommes réellement séparés par des incompatibilités,
 non point « de doctrines, mais de peaux ». (1)
 
@@ -2108,7 +2108,7 @@ d'esclaves, principe de dégénérescence de la race
 ,
 
 la vie et les prophéties du comte de Gobineau
-européenne! » — pour vous faire sentir les dispositions méprisantes de son précurseur Gobineau.
+[p. 88] européenne! » — pour vous faire sentir les dispositions méprisantes de son précurseur Gobineau.
 
 Non moins évidente est sa certitude relative à
 l'ineflicacité civilisatrice du prosélytisme chrétien,
@@ -2135,7 +2135,7 @@ de la méthode, la tâche critique est terminée. La
 mieux faire que de vous lire ce court passage où
 M. de Gobineau, se reposant à une fin de chapitre,
 
-fait lui-même un retour sur le chemin parcouru et
+[p. 89] fait lui-même un retour sur le chemin parcouru et
 annonce le chemin à parcourir:
 
 J'ai posé d'abord cette vérité,
@@ -2158,7 +2158,7 @@ du chapitre suivant. (1)
 
 C'est aussi ce qui fera l'objet de notre réunion
 
-Théorie des races
+[p. 93] Théorie des races
 Gobinisme et Antisémitisme
 
 Nous savons en vertu de quels raisonnements
@@ -2175,7 +2175,7 @@ commande. — Cette véritable raison de vie ou de
 mort, c'est le mérite relatif des races ».
 
 la vie et les prophéties du comte de Gobineau
-Or, cette tentative d'interprétation générale des
+[p. 94] Or, cette tentative d'interprétation générale des
 
 phénomènes de l'histoire enferme en elle deux propositions distinctes: il faut les prouver.
 
@@ -2202,7 +2202,7 @@ La prétendue race juive, conférence donnée à la Société des
 membre de l'Institut. — Cette conférence a été publiée par la Revue
 des études juives, dans son fascicule doctobre-décembre 1908.
 
-sultation la plus scrupuleuse et la plus satisfaisante
+[p. 95] sultation la plus scrupuleuse et la plus satisfaisante
 sur l'attitude actuelle des anthropologistes en
 renom, à l'endroit de la « théorie des races ». —
 M. Salomon Reinach, qui est un savant israélite,
@@ -2231,7 +2231,7 @@ nous ne serions tentés de croire.
 paradoxale. M. de Gobineau est un théoricien de
 
 la vie et les prophéties du comte de Gobineau
-la race. Et M. Salomon Reinach nie qu'il y ait des
+[p. 96] la race. Et M. Salomon Reinach nie qu'il y ait des
 races. — Quoi de plus contraire?
 
 Mais regardons-y mieux.
@@ -2262,7 +2262,7 @@ et rigoureusement constatés.
 
 En conséquence, M. Salomon Reinach estime que
 
-le nom de races devrait être réservé à ces quatre
+[p. 97] le nom de races devrait être réservé à ces quatre
 types généraux, que « l'analyse nous fait découvrir mais qu'il y faudrait renoncer « pour tous les
 types de troisième ou de quatrième ordre, que nous
 créons par une vue de l'esprit, sans base et sans
@@ -2286,7 +2286,7 @@ fondamentaux les grands types humains, définis
 par la couleur, à qui M. Reinach voudrait que l'on
 réservât l'appellation de races. Ensuite, il convient que les prétendues races historiques ne sont,
 en réalité, que des types « tertiaires ou quaterla vie et les prophéties du comte de Gobineau
-naires ». (1) Enfin, il ramène à n'être que des métissages plus où moins compliqués, jamais purs, très
+[p. 98] naires ». (1) Enfin, il ramène à n'être que des métissages plus où moins compliqués, jamais purs, très
 rarement fixés par l'endogamie prolongée, — c'est-
 à-dire par l'intermariage, — les races prétendues
 de la langue vulgaire.
@@ -2306,7 +2306,7 @@ pas: il nomme les Aryens, il nomme les Sémites; À
 il en fait les agents permanents, eflicaces, civilisateurs, — les moteurs de l'histoire du monde. Mais
 quelle notion se fait-il au juste de l'Aryen et du
 
-Sémite purs? À quel endroit les fait-il apparaître
+[p. 99] Sémite purs? À quel endroit les fait-il apparaître
 dans sa différenciation ethnologique des familles
 humaines ?
 
@@ -2332,7 +2332,7 @@ des races tertiaires. (3)
 En effet, à peine a-t-il constaté ou affirmé théoriquement leur existence, il nous montre (et c'est tout
 
 la vie et les prophéties du comte de Gobineau
-son livre) les combinaisons ethniques se multipliant
+[p. 100] son livre) les combinaisons ethniques se multipliant
 avec une rapidité si vertigineuse que, s'il fallait
 donner un chiffre, les prétendues races contemporaines, à base aryenne ou sémitique, ne seraient
 point des types de « troisième ou quatrième ordre
@@ -2358,7 +2358,7 @@ garantie de la prudence et du sérieux de la théorie
 gobinienne des races, dans cette concordance entre
 le point de départ de cette théorie construite, en
 
-1853, par un écrivain à tendances légèrement antisémites, et le point d'arrivée d'un savant juif, en
+1853, [p. 101] par un écrivain à tendances légèrement antisémites, et le point d'arrivée d'un savant juif, en
 
 Cependant, il reste vrai que la théorie gobinienne
 des races, dans la mesure où elle est connue, a été
@@ -2380,7 +2380,7 @@ politique bismarckienne propagèrent l'antisémitisme
 (1) Bernard-Lazare, MM. Salomon et Théodore Reinach, M. Anatole Leroy-Beaulieu.
 
 la vie et les prophéties du comte de Gobineau
-ethnologique, vers 1880, dans l'Allemagne impériale
+[p. 102] ethnologique, vers 1880, dans l'Allemagne impériale
 et pangermaniste, où le cosmopolitisme et le libéralisme juifs semblaient une puissance de destruction. (1) C'est la vérité, en ce sens que l'antisémitisme de race s'est constitué en Allemagne, a rayonné
 d'abord en Allemagne, a pris en Allemagne sa force
 d'expansion. Mais je serais bien surpris si, depuis
@@ -2407,7 +2407,7 @@ M. Færster est devenu, comme on sait, le beau-frère de Nietzsche.
 M. de Wolzogen, ami et disciple de Wagner, est membre du
 Comité directeur de la Gobineau-Vereinigung.
 
-le feraitil? Notre temps est pourri, à l'en croire,
+[p. 103] le feraitil? Notre temps est pourri, à l'en croire,
 par la gangrène des mélanges qui se sont propagés
 partout. Et il ne témoigne ni aversion, ni mépris
 au Sémite originaire, — exemplaire de lespèce
@@ -2432,7 +2432,7 @@ de substituer, à la gamme délicate et difficile des
 combinaisons ethniques sans cesse changeantes, des
 
 la pie et les prophéties du comte de Gobineau
-tonalités vigoureuses, colorées, brutales; il a distribué les qualificatifs de Sémite et d'Aryen avec un
+[p. 104] tonalités vigoureuses, colorées, brutales; il a distribué les qualificatifs de Sémite et d'Aryen avec un
 entrain léger et parfaitement arbitraire. Sous sa
 plume paradoxale, les Grecs du temps de Périclès
 sont devenus des métis infâmes. Avant eux, l'Ulysse
@@ -2452,7 +2452,7 @@ un des maîtres de l'ethnologie et de l'anthropologie
 proprement dites. La Société d'ethnologie de Paris
 fut fondée en 1839. Et Broca fonda la Société d'anthropologie de Paris en 1859, c'est-à-dire quelques
 
-années après la publication de l'Æssai. Rien n'indique
+[p. 105] années après la publication de l'Æssai. Rien n'indique
 que M. de Gobineau aït jamais pris une part quelconque aux travaux de cette société. IL n'était pas
 un spécialiste de lethnologie et de l'anthropologie:
 il était un historien. Mais parmi les historiens, je
@@ -2475,7 +2475,7 @@ notamment les systèmes de Camper, de Blumenbach, de Morton, d'Owen, de Carus, d
 et de plusieurs autres. (1) Ces discussions seraient
 
 la pie et les prophéties du comte de Gobineau
-pour nous d'un caractère trop spécial: il me suffira
+[p. 106] pour nous d'un caractère trop spécial: il me suffira
 d'indiquer qu'aucune des acquisitions réalisées où
 des conjectures ébauchées de son temps, dans le
 l'ethnologie, n'a échappé à Gobineau; et je signalerai, après M. Kretzer, (1) l'abondance de sa documentation en fait d'ouvrages étrangers, et surtout
@@ -2495,7 +2495,7 @@ raisonnables qui sont admises de notre temps; et
 
 M. de Gobineau ne reconnaît niles vingt-six variétés de l'espèce humaine discernées par Blumenbach,
 
-ni les sept variétés cataloguées par Prichard.(r)
+[p. 107] ni les sept variétés cataloguées par Prichard.(r)
 Refusani de s'intéresser à l'individu adamite (ou de
 formation originelle), il rencontre les « races bien
 caractérisées » (2) au nombre de trois seulement,
@@ -2521,7 +2521,7 @@ J'appelle noirs, les Chamites, et jaunes, le rameau altaïque,
 mongol, finnois, tatare. Tels sont les trois éléments purs
 et primitifs de l'humanité. (3)
 
-la vie et les prophéties du comie de Gobineau
+[p. 108] la vie et les prophéties du comie de Gobineau
 Ainsi, l'espèce humaine se partage naturellement
 en trois grandes catégories, où variétés principales:
 les blancs, les noirs et les jaunes. Chacune d'elles unifie relativement plusieurs genres. M. de Gobineau
@@ -2544,7 +2544,7 @@ C'est à cette série de métissages qu'il convient
 de rapporter les prétendues races contemporaines. Elles sont simplement les branches « d'une
 ou plusieurs souches primitives perdues, que les
 
-temps historiques n'ont jamais connues, dont nous
+[p. 109] temps historiques n'ont jamais connues, dont nous
 ne sommes nullement en état de nous figurer ies
 caractères même les plus généraux ». (1) Séparées
 et différenciées par les nuances du teint, les proportions des membres, la structure du crâne, la nature
@@ -2571,7 +2571,7 @@ provenant d'éléments semblables, ainsi, lorsque deux races
 productrices sont parvenues à s'amalgamer si complètement
 
 la vie et les prophéties du comte de Gobineau Le
-qu'il »'y à plus dans la nation de groupes ayant plus de
+[p. 110] qu'il »'y à plus dans la nation de groupes ayant plus de
 l'essence de l'une que de l'autre, il s'établit, par équilibre,
 une sorte de pureté fictive, un type artificiel, et tous les
 nouveau-nés en apportent l'empreinte. (1)
@@ -2593,7 +2593,7 @@ approche des conclusions acceptées par les savants
 contemporains les moins suspects de « gobinisme ».
 En faisons-nous, par exemple, application à la®
 
-raison, ce n'est pas une race. Mais M. de Gobineau
+[p. 111] raison, ce n'est pas une race. Mais M. de Gobineau
 n'a pas tort: tant que les juifs n'auront pas réussi à
 se fondre avec les masses ambiantes, par des unions
 multipliées, ils seront un équivalent de race.
@@ -2614,7 +2614,7 @@ jaunes ne valent pas les blancs, que le Sémite origi-
 Idessinée toute l'échelle de la hiérarchie ethnique:
 fil ne reste plus qu'à peindre en couleur la multi-
 [tude de ses échelons. Au resle, je ne vous sollicite
-(point de vous rallier à ces théories, mais seuleiment de les comprendre, et de consentir, en conséla vie et les prophéties du comte de Gobineau
+(point de vous rallier à ces théories, mais seuleiment de les comprendre, et de consentir, en [p. 112] conséla vie et les prophéties du comte de Gobineau
 quence, un crédit provisoire aux assertions de
 Quand l'histoire,
 
@@ -2647,7 +2647,7 @@ dence. Etre bien établi d'une façon certaine. — « Par lesquelle;
 
 lettres il constera qu'il fait rémission. » (Bossuet, Déf)— Vieux.
 
-dépassent, par la force et l'abondance de leurs idées, par la
+[p. 113] dépassent, par la force et l'abondance de leurs idées, par la
 puissance de combinaison de leur esprit, par l'intensité de
 leurs facultés actives, le niveau commun auquel nos paysans, voire même nos bourgeois convenablement instruits
 et doués peuvent atteindre... Laissons done ces puérilités,
@@ -2679,7 +2679,7 @@ dissemblables, très inégales, (1) ou, pour mieux dire, en
 On reconnaît ici les « maîtres » et les « esclaves » de
 
 la vie et les prophéties du comie de Gobineau
-une série de catégories subordonnées les unes aux autres et
+[p. 114] une série de catégories subordonnées les unes aux autres et
 où le degré d'intelligence marque le degré d'élévation.
 
 Dans cette vaste hiérarchie... (1)
@@ -2702,7 +2702,7 @@ de la civilisation.
 Qu'est-ce qu'une « civilisation
 Après une critique spirituelle et sévère des définitions offertes avant lui par M. Guizot pan
 
-W. de Humboldt, M. de Gobineau arrête la formule
+W. [p. 115] de Humboldt, M. de Gobineau arrête la formule
 suivante :
 
 Un état de stabilité relative, où des mullitudes s'efforcent
@@ -2723,7 +2723,7 @@ mordre,
 Dans notre prochaine réunion, nous commenterons sa théorie du devenir de la démocratie parmi
 les hommes.
 
-Les grandes civilisations humaines. — Théorie
+[p. 119] Les grandes civilisations humaines. — Théorie
 de la démocratie. — Pessimisme
 
 - MespaMes ET MESSIEURS,
@@ -2742,7 +2742,7 @@ l'histoire. Cest pourquoi je me décide à parcourir
 aussi brièvement que possible les résultats proprement dits de cette enquête. Mais précisément parce
 
 la vie et les prophéties du comte de Gobineau
-que je les parcourrai si vite, je serai contraint de les
+[p. 120] que je les parcourrai si vite, je serai contraint de les
 simplifier plus qu'il ne faudrait. Et je vous prie, en
 conséquence, de prendre garde à l'erreur d'optique
 où je vous entraînerai malgré moi, de la rectifier de
@@ -2770,7 +2770,7 @@ grossièrement puissantes. Si ses facultés pensantes sont
 médiocres où même nulles, il possède dans le désir, et par
 suite dans la volonté, une intensité souvent terrible... (1)
 
-La source d'où les arts ont jailli est étrangère aux instincts
+[p. 121] La source d'où les arts ont jailli est étrangère aux instincts
 civilisateurs. Elle est cachée dans le sang des noirs.
 Cest, dira-t-on, une bien belle couronne que je pose
 sur la tête difforme du nègre, et un bien grand honneur à
@@ -2799,7 +2799,7 @@ dans cette atmosphère idéale où le ravissement le transporte.
 Les fleurs s'ouvrent, secouent la rosée, répandent discrètement leurs parfums au-dessus du gazon humide parsemé
 
 la vie et les prophélies du comte de Gobineau
-déjà de leurs pétales. La porte du jardin s'ouvre, et sous les
+[p. 122] déjà de leurs pétales. La porte du jardin s'ouvre, et sous les
 clématites et les pampres dont elle est à demi cachée,
 paraissent, appuyés l'un sur l'autre, les deux amants qui;
 vont s'enfuir. Rêve délicieux! les sens y soulèvent doucement l'esprit et le bercent dans les sphères idéales où le
@@ -2833,7 +2833,7 @@ suelle sans laquelle il n'y a pas d'art possible; et, d'autre à
 part, l'absence des aptitudes intellectuelles le rend complètement impropre à la culture de l'art, mème à l'appréciation:
 de ce que cette noble application de lintelligence des
 
-humains peut produire d'élevé. Pour mettre ses facultés en
+[p. 123] humains peut produire d'élevé. Pour mettre ses facultés en
 valeur, il faut qu'il s'allie avec une race différemment
 douée... …
 
@@ -2861,7 +2861,7 @@ n'étonne plus que d'entendre une matrone adipeuse assise
 
 la vie et les prophéties du comte de Gobineau
 
-sur la marche d'un humble seuil, chanter en épluchant des
+[p. 124] sur la marche d'un humble seuil, chanter en épluchant des
 légumes. De cette masse informe couleur de goudron, une
 voix délicieuse, cristalline, s'échappe, enchante. Les chœurs
 de noirs exécutent des symphonies avec un ensemble
@@ -2892,7 +2892,7 @@ civilisée, — je peux dire cette sensibilité méridionale, cuivrée, ardente�
 
 Pour un peu, Nietzsche eût ajouté: cette sensibilité nègre... M. de Gobineau, s'il avait assez vécu
 
-pour lire le Cas Wagner, n'eût pas manqué d'accepter cette interprétation: le génie de Bizet ennoblissant et stylisant l''ardeur du désir africain, de la
+[p. 125] pour lire le Cas Wagner, n'eût pas manqué d'accepter cette interprétation: le génie de Bizet ennoblissant et stylisant l''ardeur du désir africain, de la
 passion noire...
 
 En écrivant sur Carmen ces remarques si particulières, Nietzsche avait-il oublié la lecture que lui
@@ -2923,7 +2923,7 @@ pas douteux qu'il Pait mis à contribution. En effet, après avoir
 déclaré que « toute explosion d'art, et la sculpture en première
 
 la vie et les prophéties du comte de Gobineau
-base de sa société: ce n'est cependant pas de quoi créer
+[p. 126] base de sa société: ce n'est cependant pas de quoi créer
 cette société ni lui donner du nerf, de la beauté et de laction. (1)
 
 Seuls, les peuples blancs engendrent ces facteurs
@@ -2950,7 +2950,7 @@ point que, seul avec M. de Gobineau peut-être, il orthographie
 partout « Aryans? et non pas « Aryens ». — En chemin, cette
 phrase donne à rêver: « La philologie, écrit Viollet-le-Duc, a démontré que les Sémites ne sont pas des Aryans…. »
 
-attribuent plus de prix, ils la ménagent davantage, en
+[p. 127] attribuent plus de prix, ils la ménagent davantage, en
 eux-mêmes et dans les autres. Leur cruauté, quand
 elle s'exerce, a la conscience de ses excès, sentiment très )
 problématique chez les noirs. En même temps, cette vie occupée, qui leur est si précieuse, ils ont découvert des raisons pour la livrer sans murmure. Le premier de ces
@@ -2979,7 +2979,7 @@ avait les yeux « brun doré dit la préface d'Amadis.
 
 la pie et les prophéties du comte de Gobineau
 
-L''Aryen est indépendant, mais sociable. Le sentiment qu'il possède de sa dignité personnelle est
+L''Aryen [p. 128] est indépendant, mais sociable. Le sentiment qu'il possède de sa dignité personnelle est
 incomparable. Mais il lassocie parfaitement au
 sens religieux.
 
@@ -3006,7 +3006,7 @@ aryen. Certes, j'ignore comment nos antisémites
 ? modernes, adaptateurs ignorants de l'Essai sur les
 races, accueilleront cette vérité historique... Mais
 qu'y pouvons-nous? Elle est certifiée par antisémite » Gobineau. Apprenez de lui comment les
-Sémites, en infusant leur sang aux Hellènes, importèrent cette « monstruosité chananéenne — l'idée
+Sémites, en infusant leur sang aux Hellènes, [p. 129] importèrent cette « monstruosité chananéenne — l'idée
 de patrie, — dans la Grèce sémitisée:
 
 Le citoyen se flattait hautement d'être libre, parce qu'il
@@ -3037,7 +3037,7 @@ le monde. Ces deux nobles familles blanches
 Essai,
 
 la vie et les prophéties du comte de Gobineau.
-ont façonné l'immense tourbe des noirs et des
+[p. 130] ont façonné l'immense tourbe des noirs et des
 jaunes.
 
 L'Inde du brahmanisme et des castes fut jadis une
@@ -3060,7 +3060,7 @@ en témoignant, pour le moins, de l'équivalence des
 forces russes et des forces japonaises, seraient de
 nature à embarrasser terriblement M. de Gobineau,
 
-à compromettre sa thèse de la suprématie infaillible
+[p. 131] à compromettre sa thèse de la suprématie infaillible
 et mondiale des blancs sur les jaunes... Mais ne
 triomphez pas si vite! Ce diable d'homme a tout
 prévu. Consultez l'Essai. Puis, vous déciderez si
@@ -3088,7 +3088,7 @@ japonaise.
 
 la vie et les prophélies du comte de Gobineau
 
-pays, c'est qu'on y retrouve exactement, aux débuts de
+[p. 132] pays, c'est qu'on y retrouve exactement, aux débuts de
 l'histoire, les mêmes récits mythiques qu'en Assyrie, en
 Égypte et même à la Chine, quoique d'une manière plus
 marquée encore. Les premiers souverains antérieurs à
@@ -3116,7 +3116,7 @@ véritablement des plus considérables ».(2) Cet emploi
 consiste à maintenir, « entre les métis jaunes des
 différents degrés, cette chaîne ininterrompue d'alliances ethniques qui fait aujourd'hui le tour de
 
-l'hémisphère boréal, et par laquelle circule un courant d'aptitudes et de notions analogues. » (x)
+[p. 133] l'hémisphère boréal, et par laquelle circule un courant d'aptitudes et de notions analogues. » (x)
 
 Les Russes, en un mot, sont déjà des Asiatiques,
 de la même manière que les Japonais sont presque
@@ -3141,7 +3141,7 @@ ne l''embarrasse, aucune perfidie ne lui coûte. Il sait tout.
 EÉloquent, artiste, fourbe et dangereux, c'est un compatriote,
 
 la vie et les prophéties du comte de Gobineau
-un émule du pirate-marchand né à Sidon, du sénateur qui
+[p. 134] un émule du pirate-marchand né à Sidon, du sénateur qui
 gouvernera Carthage, tandis qu'ingénieux à trouver des
 idées, inébranlable dans ses vues, habile à gouverner ses passions autant qu'à tempérer celles des autres, modéré quand
 il le veut, modeste parce que l'orgueil est une enflure maladroite de la raison, ©'est un Arian. (1)
@@ -3164,7 +3164,7 @@ n'en fut pas le moins du monde changé...
 Malgré l'issue inespérée de la guerre persique, la Grèce ce
 était contrainte par la puissance sémitique de son sang de
 
-se rallier tôt ou tard aux destinées de l'Asie, elle qui avait
+[p. 135] se rallier tôt ou tard aux destinées de l'Asie, elle qui avait
 subi si longtemps l'influence de cette contrée. (1)
 
 Les Macédoniens introduisent pourtant leur
@@ -3198,7 +3198,7 @@ suivant lui, tout ce qui était fait en vue de la patrie était
 bien, également rien n'était bien qui n'avait pas obtenu
 
 la vie et les prophéties du comte de Gobineau
-l'approbation, la sanction de ce maître. Toutes les questions
+[p. 136] l'approbation, la sanction de ce maître. Toutes les questions
 de conscience demeuraient irrésolues dans l'esprit aussi
 longtemps qu'on ne savait ce que la patrie ordonnait qu'on
 en pensät. On n'était pas libre de suivre là-dessus une donnée plus sérieuse, plus rigoureuse, moins variable, qu'à
@@ -3226,7 +3226,7 @@ pat.
 Voilà, sur Socrate, un jugement dont l'exacte
 contre-partie est dans Nietzsche. Rappelez-vous le
 
-« problème de Socrate, » dans Gützen-Dämmerung.
+[p. 137] « problème de Socrate, » dans Gützen-Dämmerung.
 Gobineau déclare: — Socrate fut un noble Hellène,
 un aristocrate. — Et Nietzsche de répliquer:
 
@@ -3252,7 +3252,7 @@ romaine, fut une marqueterie de Celtes, d'Ibères,
 d'Arians et de Sémites ». (1) Au contact de Carthage
 et de l'Asie, elle ne cessa de se sémitiser, comme
 s'était sémitisée la Grèce, et par conséquent de déla vie et les prophéties du comte de Gobineau
-choir, jusqu'au jour où l'essence germanique, accumulée au nord et à l'ouest de l'Europe, introduisit
+[p. 138] choir, jusqu'au jour où l'essence germanique, accumulée au nord et à l'ouest de l'Europe, introduisit
 enfin sa valeur dans la dégénération romaine.
 La belle noblesse scandinave du comte de Gobineau, — rejeton d'Odin, — le préserve ici de tomber
 dans les complicités ethniques où il ne s'étonnera
@@ -3274,7 +3274,7 @@ Là où l'élément germanique n'a pas pénétré, il n'y a pas
 de civilisation à notre manière. (2)
 Dans cette Rome sémitisée de l'époque impériale, (
 
-seule, l'armée commande encore l'admiration. Et
+[p. 139] seule, l'armée commande encore l'admiration. Et
 voici pourquoi :
 
 La nécessité unique, pour me servir de l'expression d'un
@@ -3308,7 +3308,7 @@ Soit dit ici sans diminuer les facultés divinatrices
 du comte de Gobineau, en cette page où jamais la
 
 la pie et les prophéties du comte de Gobineau
-pensée n'est trahie par l'expression, il convient de
+[p. 140] pensée n'est trahie par l'expression, il convient de
 la situer. Si elle n'est pas écrite d'hier (comme on
 serait d'abord tenté de le croire), elle fut publiée
 en 1855, et sent le voisinage du coup d'Etat.
@@ -3333,7 +3333,7 @@ ses membres, sa vie. Dans un dévouement absolu consista
 pour lui l'idéal de sa qualité de noble, et, parce qu'il était
 noble, il n'y eut pas d'agression de la part de la royauté qui
 
-pût le relever, en stricte conscience, de cette abnégation
+[p. 141] pût le relever, en stricte conscience, de cette abnégation
 sans borne. Cette doctrine, comme toutes celles qui s'élèvent à l'absolu, ne manquait certainement pas de beauté ni
 de grandeur. Elle était embellie par le plus brillant courage;
 mais ce n'était réellement qu'un placage germanique sur des
@@ -3357,7 +3357,7 @@ a hérité de l'Italie la tâche d'absorber les « hautes
 positions sociales au sein d'une vaste confusion de
 
 la vie et les prophéties du comte de Gobineau
-tous les éléments ethniques que leur incohérence et
+[p. 142] tous les éléments ethniques que leur incohérence et
 leur fractionnement lui livraient sans défense ». (1)
 L'essence aryenne est épuisée. L'Europe déchoit
 ; sans rémission, étant vidée de vestiges purs.
@@ -3386,7 +3386,7 @@ l'empire sera tout à fait aux mains d'une famille mixte, où
 l'élément anglo-saxon ne jouera plus qu'un rôle des plus
 subordonnés.
 
-Et ces émigrants, récents arrivés, qui chaque jour
+[p. 143] Et ces émigrants, récents arrivés, qui chaque jour
 affluent sur le sol de l'Amérique, — quels sont-ils?
 Ils représentent les échantillons les plus variés de ces
 races de la vieille Europe dont il y a le moins à attendre.
@@ -3414,7 +3414,7 @@ ne, « pas une race mélanienne n'apparaît
 
 la vie et les prophéties du comte de Gobineau
 
-au rang des initiateurs. Les métis seuls parviennent
+[p. 144] au rang des initiateurs. Les métis seuls parviennent
 au rang des initiés. De même, point de civilisations
 spontanées chez les nations jaunes, et la stagnation
 lorsque le sang arian s'est trouvé épuisé ». (1)
@@ -3439,7 +3439,7 @@ que, chemin faisant, ilne confesse l'extrême embarras de ce dosage. Si avant qu
 les documents ethnologiques de l'humanité, il n'isole
 guère d'éléments purs. Trop de mélanges réalisés à
 
-l'infini, depuis combien de siècles! opposent leur
+[p. 145] l'infini, depuis combien de siècles! opposent leur
 trame indéchiffrable aux curiosités de la science.
 Notre langage manque des symboles délicats et précis
 qu'il faudrait, pour désigner tant d'alliages changeants, parfois si homogènes d'aspect qu'on estamené
@@ -3464,7 +3464,7 @@ le « cervelet du Huron contient en germe un esprit
 tout à fait semblable à celui de l'Anglais ou du
 
 la vie et les prophéties du comte de Gobineau
-Français ». (x) IL croit « homme en soi » perfectible, à l'infini. Il méconnaît l'existence de plusieurs
+[p. 146] Français ». (x) IL croit « homme en soi » perfectible, à l'infini. Il méconnaît l'existence de plusieurs
 et en puissance. Il ne sait point que le progrès
 des faibles a pour excessive rançon la déchéance
 des forts. Tout son rêve appelle la fusion des races
@@ -3488,7 +3488,7 @@ n'ont pas d'autre origine; et le droit d'aînesse, en supposant la préexcellenc
 chaque nation s'adjuge à l'égard de ses voisines. Ce n'est
 qu'à mesure que les groupes se mêlent et se fusionnent,
 
-que, désormais agrandis, civilisés et se considérant sous un
+[p. 147] que, désormais agrandis, civilisés et se considérant sous un
 jour plus bienveillant par suite de l'utilité dont ils se sont
 les uns aux autres, l'on voit chez eux cette maxime absolue
 de l'inégalité, et d'abord de l'hostilité des races, battue en
@@ -3518,7 +3518,7 @@ produit, — le funeste produit, — des mélanges de
 
 la vie et les prophéties du comte de Gobineau
 
-races. À mesure que son devenir s'achève, la démocratie chasse du monde ces élites raffinées dont « le
+[p. 148] races. À mesure que son devenir s'achève, la démocratie chasse du monde ces élites raffinées dont « le
 nombre et la succession perpétuelle » (x) firent jadis
 « la force et la fécondité » des races de princes.
 
@@ -3539,7 +3539,7 @@ facilité. À Paris, à Londres, à Cadix, à Constantinople, on
 trouvera, sans sortir de l'enceinte des murs, et en se bornant à l'observation de la population qui se dit indigène,
 des caractères appartenant à toutes les branches de lhumanité. Dans les basses classes, depuis la tête prognathe du
 
-nègre jusqu'à la face triangulaire et aux yeux bridés du
+[p. 149] nègre jusqu'à la face triangulaire et aux yeux bridés du
 Chinois, on verra tout; car, depuis la domination des Romains principalement, les races les plus lointaines et les
 plus disparates ont fourni leur contingent au sang des
 habitants de nos grandes villes. Les invasions successives,
@@ -3567,7 +3567,7 @@ pareilles dans les instincts, mesures analogues dans les
 facultés, et ce niveau général, encore une fois, sera de la
 plus révoltante humilité (4).
 
-la vie et les prophéties du comie de Gobineau
+la vie et les prophéties [p. 150] du comie de Gobineau
 
 La vie de l'humanité prend ainsi une signification d'ensemble qui rentre absolument dans l'ordre des manifestations cosmiques.
 
@@ -3597,7 +3597,7 @@ verra déjà l'abaissement complet de notre espèce. Je n'aflirmerai pas non plu
 
 (à) Essai, Conclusion générale.
 
-un reste d'amour aux destinées de quelques poignées d'êtres
+[p. 151] un reste d'amour aux destinées de quelques poignées d'êtres
 dépouillés de force, de beauté, d'intelligence, si l'on ne se
 rappelait qu'il leur restera du moins la foi religieuse, dernier lien, unique souvenir, héritage précieux des jours
 meilleurs.
@@ -3618,7 +3618,7 @@ C'est l'épopée de la Décadence.
 
 a ne Wait
 
-Gobinisme et Nationalisme
+[p. 155] Gobinisme et Nationalisme
 Tableau des valeurs gobiniennes
 
 Aucune philosophie de l'histoire ne pouvait se
@@ -3634,7 +3634,7 @@ Quatrefages eut beau jeu à contester son ethnologie. (1) En Allemagne, l'Essai,
 rates humaines.
 
 la vie et les prophélies du comte de Gobineau.:
-manisme, déplut fort aux philologues Ewald et
+[p. 156] manisme, déplut fort aux philologues Ewald et
 
 Dans le public, l'ouvrage fut peu lu. Mais il fut
 bien lu.
@@ -3664,7 +3664,7 @@ von Gobineau
 Gobineau est empruntée au chapitre de lÆssai (VI, 3) intitulé
 Capacilé des races germaniques natives.
 
-et ne transforme pas l'aptitude civilisatrice ». Par
+[p. 157] et ne transforme pas l'aptitude civilisatrice ». Par
 lettre, il en fit ses compliments à l'auteur:
 
 Permettez-moi,
@@ -3696,7 +3696,7 @@ Lettre non datée, mais qui est sans doute de 1854. — Les
 letires de Mérimée à M. de Gobineau ont été publiées par M. Schemann (Æeoue des Deux-Mondes des 15 octobre et 1* novembre 1902).
 
 la vie et les prophéties du comte de Gobineau
-ments dont l'étrange force a partout rajeuni l'instinct de race à la fin du XIX: siècle.
+[p. 158] ments dont l'étrange force a partout rajeuni l'instinct de race à la fin du XIX: siècle.
 Aujourd'hui seulement, instruits comme nous
 sommes par les revanches des amis de la race sur
 les amis de l'humanité, il nous est aisé de constater
@@ -3711,7 +3711,7 @@ extraire un recueil abondant de « morceaux choisis » politiques, qui constitue
 Or, il est en France un groupe d'écrivains, —
 restreint par le nombre, considérable par la qualité,
 — que l'on aurait crus plus intéressés à répandre
-dans notre pays la renommée du comte de Gobineau. Mais ils n'y ont mis jusqu'ici nul empresse-
+dans notre pays la renommée du comte de [p. 159] Gobineau. Mais ils n'y ont mis jusqu'ici nul empresse-
 - ment...
 
 Les théoriciens lettrés du nationalisme français
@@ -3737,7 +3737,7 @@ dont les autres ont beaucoup de talent. Constam-
 À ment, nous les voyons invoquer, et même nous leur
 
 la vie et les prophéties du comte de Gobineau
-reprochons d'accaparer Auguste Comte. — S'ils ont
+[p. 160] reprochons d'accaparer Auguste Comte. — S'ils ont
 omis jusqu'à présent de nommer M. de Gobineau
 parmi leurs précurseurs intellectuels, ce ne peut
 être, selon moi, que pour l'une des deux causes
@@ -3764,7 +3764,7 @@ une entière clarté que de leur propre témoignage.
 qui irait trouver ces messieurs, et leur dire: (Avezvous Gobineau? Si vous l'avez lu (et même
 si vous ne l'avez pas lu), que pensez-vous de
 
-lui? Acceptez-vous de le classer parmi vos ancêtres? »
+[p. 161] lui? Acceptez-vous de le classer parmi vos ancêtres? »
 
 Pour moi, je me suis contenté de grouper divers
 indices, capables de nous instruire, et je crois permise une conjecture.;
@@ -3790,7 +3790,7 @@ Barrès sait le nom de Gobineau, les données de son
 Je n'en dirai pas autant de M. Paul Bourget. Certains de ses écrits paraissent très imbibés de « gobinisme ». Voici déjà bien des années, dit-on, qu'un
 de ses amis l'initia aux beautés de l'œuvre gobi- -
 nienne. Il est membre de cette Gobineau-Vereinigung, qui, sous la présidence de M. le profesla vie et les prophéties du comte de Gobineau
-seur Schemann, a répandu en Allemagne la
+[p. 162] seur Schemann, a répandu en Allemagne la
 renommée de Gobineau. Mais en France, s'il lui est
 advenu de nommer M. de Gobineau en quelques
 coins de livres, (x) il n'inscrit point l'auteur de
@@ -3826,7 +3826,7 @@ Lettre au comte Aymer de la Chevalerie, président de la
 
 6) Éditions de la Gazette de France.
 
-c'est qu'ils m'auront échappé. Seul, un des plus disüngués collaborateurs de M. Charles Maurras à
+[p. 163] c'est qu'ils m'auront échappé. Seul, un des plus disüngués collaborateurs de M. Charles Maurras à
 l'Action Française, — M. Jacques Baïnville, — fit,
 l'an dernier, cette confidence:
 
@@ -3857,7 +3857,7 @@ auteur tout près de passer pour être de nos alliés (peut-être même
 at-on dit un de nos précurseurs), M. Seillière nous a rendu un
 
 la vie et les prophéties du comte de Gobineau.
-serais-je bien tenté d'invoquer l'autorité d'un Gobineau à l'appui de mon parti et de sa doctrine? »
+[p. 164] serais-je bien tenté d'invoquer l'autorité d'un Gobineau à l'appui de mon parti et de sa doctrine? »
 Tout d'abord, j'étais disposé à répondre: oui. Mais
 je n'ai pas tardé à comprendre pourquoi il convenait
 de répondre: non. Si lesthéoriciens du nationalisme
@@ -3883,7 +3883,7 @@ crois pas que cette opinion eût jamais été soutenue en public.
 M. Jacques Baiïinville, en la rapportant, ne se faisait-il pas l'écho
 de propos échangés dans l'intimité des cénacles nationalistes?
 
-et les races: comme le fond de la doctrine nationaliste, c'est la volonté de maintenir ces antagonismes.
+[p. 165] et les races: comme le fond de la doctrine nationaliste, c'est la volonté de maintenir ces antagonismes.
 Toute la parenté est là. Et cette parenté se traduit,
 dans l'Essai, par des énoncés fragmentaires, qui
 justement servent d'assises à la doctrine du nationalisme contemporain, comme on a pu voir par les
@@ -3911,7 +3911,7 @@ formité ethnique et sociale. L'égalité n'est pas, la
 fraternité n'est pas, la démocratie n'est pas: elles
 
 la vie et les prophélies du comte de Gobineau
-deviennent. (1) La chimère des nationalistes est de
+[p. 166] deviennent. (1) La chimère des nationalistes est de
 croire que leur volonté politique puisse opposer
 avec succès sa résistance aux lois de l'histoire et de
 la nature. S'ils exigent cette fixité du moi national,
@@ -3939,7 +3939,7 @@ gouttes de l'essence ariane au sein des popula-
 
 (1) Voir Cinquième Causerie, pages 146 et suivantes.
 
-tions diverses » (1); de produire les &rapprochements et la confusion des types en les unissant les
+[p. 167] tions diverses » (1); de produire les &rapprochements et la confusion des types en les unissant les
 uns aux autres et de conduire ainsi l'Europe aux
 dernières splendeurs de la civilisation blanche.
 
@@ -3968,7 +3968,7 @@ la médiocrité égalitaire. L'absence d'homogénéité
 sociale est le gage prochain des cataclysmes civils.
 
 la vie et les prophéties du comte de Gobineau
-Prise entre ces deux courants, boueux, mais irrésistibles, notre civilisation européenne, dont nous
+[p. 168] Prise entre ces deux courants, boueux, mais irrésistibles, notre civilisation européenne, dont nous
 sommes si fiers, ne tardera pas à sombrer dans la,
 nuit de la décadence. Elle ne s'en réveillera jamais:
 il y aura chute continue dans le tourbillon populacier, révolutionnaire.
@@ -3990,7 +3990,7 @@ médité comme il convenait sur la doctrine de l'Æssai, comment n'approuverait-
 Certes, Gobineau est leur maître. Maïs quel maître
 déconcertant! Isoler la nation parmi les nations et
 
-la race parmi les races, et, selon la formule que
+[p. 169] la race parmi les races, et, selon la formule que
 emprunte à l'Enquête sur la Monarchie, demeurer
 « fidèle aux bons comme aux mauvais instincts du
 type historique ce serait bien la tâche! Elle seule
@@ -4020,7 +4020,7 @@ il les couvre de noirceurs. Mais il garantit leur
 triomphe final. Or, l'attente du triomphe este seul
 
 la pie et les prophéties du comte de 'Gobineau
-ressort qui stimule les hommes. Là où ce ressort
+[p. 170] ressort qui stimule les hommes. Là où ce ressort
 s'use, il n'y à plus que mélancolie et découragement.
 
 Nous voici parvenus à un tournanÿ de l'aristocratisme gobinien.
@@ -4050,7 +4050,7 @@ qui les emporte à leur insu et au nôtre.
 Nous aurons désormais à le suivre dans cette
 nouvelle phase de son éthique.
 
-Mais il est clair qu'il continuera de s'y inspirer de:
+[p. 171] Mais il est clair qu'il continuera de s'y inspirer de:
 ses préférences antérieures. Son individualisme
 aristocratique sera proprement la transposition et le
 symbole de son aristocratisme historique. Et c'est
@@ -4073,7 +4073,7 @@ choix, le noble privilégié.
 
 Cette noble harmonie des traits et des formes est,
 : selon M. de Gobineau,'une réalité absolue, non soula vie et les prophéties du.comte de Gobineau
-mise à la subjectivité des goûts. Et là-dessus, il s'en
+[p. 172] mise à la subjectivité des goûts. Et là-dessus, il s'en
 rapporte entiérement à l'esthétique de l'abbé Güioberti, patriote italien, dans son Æssai sur le Beau.:
 
 La suprématie de la variété blanche est d'abord
@@ -4108,7 +4108,7 @@ des blancs, comme les femmes russes et hongroises. La
 
 ,
 
-comparaison ne tourne pas à l'avantage de ces dernières.
+[p. 173] comparaison ne tourne pas à l'avantage de ces dernières.
 Il n'est pas moins certain qu'un beau Radjapout est plus
 idéalement beau que le Slave le plus accompli. (1)
 
@@ -4135,7 +4135,7 @@ Aryens. Cette beauté réside dans la puissance du
 membres, la limpidité de la carnation. C'est une
 
 la vie et les prophéties du comte de Gobineau.
-beauté mâle. Elle appelle la force. Elle en est
+[p. 174] beauté mâle. Elle appelle la force. Elle en est
 parente. !
 
 De fait, M. de Gobineau aime et respecte la
@@ -4160,7 +4160,7 @@ Mais ailleurs, comme s'il avait honte de cet hommage consenti à la force brute,
 à l'Aryen magnifique, Gobineau raffine: il spiritualise la force, tend à la confondre avec l'énergie,
 subordonne son goût de la vigueur corporelle, et
 
-même de la beauté plastique, à son culte des puissances de l'âme...
+[p. 175] même de la beauté plastique, à son culte des puissances de l'âme...
 À la force musculaire, qui se déploie, puis s'évanouit, il préfère soudain les prodiges durables de la
 force de résistance, où excellent les plus faibles
 parmi les blancs, — et dénonce l'immoralité de l'édu-
@@ -4185,7 +4185,7 @@ jambes, dans les bras, le désir qui animait l'artiste, de
 peindre le mouvement et la vie, est poussé au-delà de toutes
 mesures. Mais la tête? la tête, que dit-elle? que dit le visage,
 ce champ de la beauté, de la conception idéale, de l'élévala vie et les prophéties du comte de Gobineau
-tion de la pensée, de la divinisation de l'esprit? La tête, le
+[p. 176] tion de la pensée, de la divinisation de l'esprit? La tête, le
 visage, sont nuls, sont glacés. Aucune expression ne se peint
 sur ces traits impassibles. Comme les combattants du temple
 de Minerve, ils ne disent rien; les corps luttent, mais les
@@ -4201,7 +4201,7 @@ Et cette noblesse spirituelle, quelle sera sa consistance? Elle résidera dans l
 La haute culture, qui n'est pas accessible à tous
 les hommes, embrasse l'univers d'un regard indulgent et compréhensif: seule, elle autorise une générosité tolérante, consciente de sa propre supériorité. (2) L'énergie réfléchie, fille de la raison,
 s'exerce aussi naturellement dans les « arts de la
-paix » que dans les « fatigues d'une existence belliqueuse ». (3) Enfin, ce vif sentiment de dignité personnelle, qui a nom honneur, engendre le « goût
+paix » que dans les « fatigues d'une existence belliqueuse ». (3) Enfin, ce vif sentiment de dignité [p. 177] personnelle, qui a nom honneur, engendre le « goût
 d'isolement (1) rehausse le besoin d'indépendance,
 et commande à l'homme qui en est pourvu d'exiger
 le rang qui lui revient de droit dans la hiérarchie de
@@ -4228,7 +4228,7 @@ Mais son commentaire m'a vite détrompé: s'il évo-.
 que ce trait d'atavisme, c'est afin de faire mesurer « quelle distance immense sépare nos doctrines morales de celles des paysans ». L'auteur de
 
 la vie et les prophéties du comte de Gobineau
-l'Essai n'a pas osé rendre hommage à la « fierté » de
+[p. 178] l'Essai n'a pas osé rendre hommage à la « fierté » de
 cette nourrice: il est plus chrétien qu'on n'aurait
 pensé.
 
@@ -4253,7 +4253,7 @@ dans le cynisme démagogique et l'orgie cosmopolite,
 Un des points du globe où le siècle est le plus avancé, et
 présente un plus parfait contraste avec l'âge naïf, c'est bien
 certainement Paris; et cependant grand nombre de personnes religieuses et savantes avouent que dans aucun lieu,
-dans aucun temps, on ne trouverait autant de vertus eftcaces,.de solide piété, de douce régularité, de finesse de
+dans aucun temps, on ne trouverait autant de vertus [p. 179] eftcaces,.de solide piété, de douce régularité, de finesse de
 conscience, qu'il s'en rencontre aujourd'hui dans cette
 grande ville. L'idéal que l'on s'y fait du bien est tout aussi
 élevé qu'il pouvait l'être dans l'âme des plus illustres
@@ -4274,7 +4274,7 @@ s'attacher à découvrir, — ou à créer, — la véritable
 aristocratie contemporaine, caractérisée par son
 aptitude à la noblesse spirituelle.
 
-Gobineau, Renan et Taine
+[p. 183] Gobineau, Renan et Taine
 
 À Voyages et carrière (1855-1877)
 
@@ -4297,7 +4297,7 @@ Angleterre, aux États-Unis, dans le monde entier.
 
 la vie et les prophéties du comte de Gobineau
 
-Notre curiosité critique se porte alors sur cette
+[p. 184] Notre curiosité critique se porte alors sur cette
 œuvre déjà ancienne, mais dont l'influence se vérifie
 brusquement, et dont la fortune semble s'épanouir.
 
@@ -4325,7 +4325,7 @@ le prouver.
 
 C'est qu'ici j'ai contre moi l'opinion de M. de Gobineau en personne. À une époque de sa vie où,
 
-à juste titre, il éprouvait quelque tristesse de l'ignorance où le public cultivé demeurait à l'égard de ses
+à juste titre, il éprouvait quelque tristesse de [p. 185] l'ignorance où le public cultivé demeurait à l'égard de ses
 
 travaux, il a formellement accusé des écrivains qui
 
@@ -4373,7 +4373,7 @@ L'opinion de M. de Boisjolin se trouve reproduite dans la préface
 
 d'Amadis.
 
-la vie et les prophéties du comte de Gobineau-
+la vie et les prophéties du comte de [p. 186] Gobineau-
 
 Cette assertion est assez grave pour qu'il convienne de ne point l'accueillir sans quelque contrôle.
 
@@ -4402,7 +4402,7 @@ adaptation de la race à son ambiance, il y a-au con-
 
 (1) Taine publia cet ouvrage en 1864.
 
-traire action continue de la race et de ses changements sur le milieu sociologique. La théorie du
+[p. 187] traire action continue de la race et de ses changements sur le milieu sociologique. La théorie du
 mélange des races, qui est la doctrine originale de
 Gobineau, paraît tout à fait étrangère à Taine. Et si
 on prétend découvrir entre eux quelque parenté de
@@ -4424,7 +4424,7 @@ part, M. Renan, qui épousa mademoiselle Scheffer au mois de tembre 1856, ne com
 que deux années auparavant.
 
 la vie et les prophéties du comte de Gobineau
-était de sept ans l'aîné. Et dans les premiers entretiens qu'apparemment ils eurent ensemble sur les
+[p. 188] était de sept ans l'aîné. Et dans les premiers entretiens qu'apparemment ils eurent ensemble sur les
 problèmes scientifiques qui étaient leur souci commun, il avait ainsi le privilège de l'âge sur le jeune
 érudit et philologue qu'était alors Ernest Renan.
 
@@ -4456,7 +4456,7 @@ intervalle de plusieurs années entre la publication de lEssai et
 celle des Langues sémitiques. En réalité, les deux publications
 furent presque simultanées.
 
-générale des langues sémitiques, il faudrait done
+[p. 189] générale des langues sémitiques, il faudrait done
 admettre que, de 1853 à 1855, Renan aurait fait
 subir à son manuscrit de 1847 des remaniements
 livre de Gobineau. C'est une conjecture qui paraît
@@ -4490,7 +4490,7 @@ humaines.
 
 la vie et les prophéties du comte de Gobineau
 
-Cela étant dit, je reprends le récit de la carrière
+[p. 190] Cela étant dit, je reprends le récit de la carrière
 de M. de Gobineau.
 
 Le 14 février 1855, M. de Gobineau, premier
@@ -4517,7 +4517,7 @@ M. de Gobineau avait épousé, en 1846, mademoiselle Monnerot, jeune fille d'ori
 
 L'aînée est madame la baronne de Guldencrone. La cadette est
 
-à Mascate. Puis le détroit d'Ormuz franchi, la mission française débarqua à Bouschyr, en Perse.
+[p. 191] à Mascate. Puis le détroit d'Ormuz franchi, la mission française débarqua à Bouschyr, en Perse.
 Elle se forma en caravane, gagna Schyraz par la
 vallée, passa la montagne, et, tournant au nord, se
 dirigea vers Ispahan. Une excursion la retint deux
@@ -4535,7 +4535,7 @@ fièvre. Trois d'entre eux moururent. L'enfant tomba
 soigner sur place, à Tebriz, presque sans espoir.
 Pourtant, elle guérit, contre toute attente, et la pela vie et les prophéties du comte de Gobineau
 
-tte troupe put gagner les bords de la mer Noire.
+[p. 192] tte troupe put gagner les bords de la mer Noire.
 Là, les voyageuses furent confiées à l'humanité d'un
 marin anglais. Bientôt elles parvinrent au Bosphore, où l'amiral lord Lyons s'occupa de les rapatrier.
 
@@ -4561,7 +4561,7 @@ s'était soudain découvert une sensibilité d'Oriental.
 
 Loin de lutter contre elle, il s'abandonna, et connut
 
-par elle les chauds ravissements de la « joie du
+[p. 193] par elle les chauds ravissements de la « joie du
 Sud si immédiate, si enlevante, à son gré si préférable à cette joie pâle et méditée, qui « essaye,
 dit-il, de pousser dans le Nord ». (1) Affranchi de
 l'esprit de système, abjurant pour un temps le préjugé de sa supériorité ethnique, il laissa sommeiller
@@ -4585,7 +4585,7 @@ l''ätmosphère de ce livre unique, — et de vivre une
 . Les tempéraments du nord, lorsqu'ils sont doués
 
 la vie et les prophéties du comte de Gobineau
-pour l'émotion artistique, raffinent volontiers sur
+[p. 194] pour l'émotion artistique, raffinent volontiers sur
 l'amitié tendre que leur inspirent les races müries
 par le soleil. M. de Gobineau, cet aristocrate, assure qu'en Asie la « canaïlle elle-même n'est jamais
 vulgaire ». Ce trait serait du pur Stendhal, si ce
@@ -4608,7 +4608,7 @@ Thibaut-Joseph, le vieux garçon légitimiste, était
 mort trois ans plus tôt, le laissant son héritier.;
 Sur les deniers de la succession, M. de Gobineau
 
-acheta le château de Trye-en-Vexin, non loin de
+[p. 195] acheta le château de Trye-en-Vexin, non loin de
 Gournay-en-Bray, au pays d'Ottar Jarl, et fut tenté
 . d'y reconstituer l'odel de ses ancêtres scandinaves. (1) — Vingt ans plus tard, le malheur des
 temps le contraignit à s'en défaire. (2)
@@ -4642,7 +4642,7 @@ en 1857. (Renseignements inédits)
 (2) Voir la lettre du 24 août 1878 au prince d'Eulenburg. — Bayreuther Blätter, IX,
 
 la vie et les prophéties du comte de Gobineau
-Terre-Neuve, qui eut un vrai succès de public et
+[p. 196] Terre-Neuve, qui eut un vrai succès de public et
 amenait Mérimée, bon juge, à lui écrire::
 
 Vous m'avez appris une chose, c'est que vous étiez très
@@ -4678,7 +4678,7 @@ science asiatique, M. de Gobineau avait les moyens d'ou-
 Birmanie, la Malaisie, le Japon et les Etats-Unis (Plon, 1879). —
 M. de Gobineau est nommé dans le premier de ces ouvrages
 
-vrir le chemin difficile des khanats de l'Asie centrale à
+[p. 197] vrir le chemin difficile des khanats de l'Asie centrale à
 M. de Rochechouart qui s'offrait pour cette intéressante
 mission.
 
@@ -4708,7 +4708,7 @@ souhaita l'offrir à l'empereur, que les événements
 (2) Lettre du 6 juillet 1859.
 
 la vie et les prophéties du comte de Gobineau
-du Mexique ne détournaient pas encore de s'intéresser aux travaux d'érudition. Et Mérimée lui écrit:
+[p. 198] du Mexique ne détournaient pas encore de s'intéresser aux travaux d'érudition. Et Mérimée lui écrit:
 
 À mon avis, il vaut mieux attendre à Fontainebleau pour
 donner vos Cunéiformes à César. Il vous demandera ce que
@@ -4735,7 +4735,7 @@ Rappelé d'Athènes en 1868, M. de Gobineau fut
 
 envoyé à Rio-de-Janeiro, et quitta fort à regret la
 
-Grèce. En voyage, il aimait l'émotion qui surgit du
+[p. 199] Grèce. En voyage, il aimait l'émotion qui surgit du
 passé accumulé dans les paysages. Ce goût de l'histoire, de son mystère, avait fait pour lui, des terres
 d'Orient, « une région qu'on ne saurait, dit-il, comparer à aucune autre ». Au début de Trois ans en
 Asie, il traduit tout l'insaisissable de ce sentiment,
@@ -4768,7 +4768,7 @@ et vides du Nouveau-Monde. (2) Ces paysages sans
 l'aspect de Constantinople à celui de Naples. Quel rapport entre
 
 . le plus charmant des tableaux de genre et la plus vaste page hisla vie et les prophélies du comte de Gobineau
-histoire, il les nommait avec dédain des « paysages
+[p. 200] histoire, il les nommait avec dédain des « paysages
 inédits (x) et ne puisait en eux aucun stimulant au
 travail. Son seul délassement intellectuel lui fut
 donné par l'intimité à laquelle l'admit dom Pedro,
@@ -4793,7 +4793,7 @@ achevé des paysages anonymes et muets en face d'un spectacle si parlant? »
 (1) Biographie de la seconde édition de l'Essai.
 Lettre d'avril 1870.
 
-cher les nations modernes aux races d'autrefois,
+[p. 201] cher les nations modernes aux races d'autrefois,
 peut-être ne voyait-il point de possibilité que le sang
 latin triomphât du sang germanique. Mais surtout,
 il savait la faiblesse du régime et se trouvait renseigné sur la force prussienne. Et il partageait en
@@ -4817,7 +4817,7 @@ il ne se faisait plus d'illusions et voyait clairement l'abime
 vers lequel une politique d'aventures et de caprices conduisait la France.
 
 la vie et les prophéties du comte de Gobineau
-Les chants de la Marseillaise, les eris « à Berlin! » répu-
+[p. 202] Les chants de la Marseillaise, les eris « à Berlin! » répu-
 - gnaïent à sa nature. Il ne donnait pas le nom de patriotisme
 à ces surexcitations maladives trop communes chez les races
 latines. Il y voyait des symptômes funestes.
@@ -4850,7 +4850,7 @@ autant que de Wagner. On sait quelles relations
 
 (1) Biographie de la seconde édition de l'Zssai.
 
-d'amitié unissent le prince à l'empereur d'Allemagne, les longues croisières qu'ils firent ensemble.
+[p. 203] d'amitié unissent le prince à l'empereur d'Allemagne, les longues croisières qu'ils firent ensemble.
 Et il n'est pas impossible que certaines théories
 gobiniennes aient agi sur la pensée de Guillaume IT,
 par l'intermédiaire du prince d'Eulenburg... (1)
@@ -4874,7 +4874,7 @@ autre chose, en somme, qu'une transposition des théories gobiniennes par un lec
 
 la vie et les prophéties du comte de Gobineau
 
-Gobineau travaillait toujours à plusieurs livres à la
+[p. 204] Gobineau travaillait toujours à plusieurs livres à la
 fois, sans direction arrêtée, abandonnaït l'un, se
 remettait à l'autre... — J'en ferai deux groupes:
 dans le premier, je réunirai les ouvrages qui ne
@@ -4899,7 +4899,7 @@ a dû être composé lors du second séjour de M. de Gobineau en
 Perse. Cf. I. 8. (Aspect de l'Elbrouz): « Ecrivant ces pages au
 cœur même de la contrée parthique, je souscris sans peine, etc. »
 
-l'aspect non changé des lieux où s'était déroulée
+[p. 205] l'aspect non changé des lieux où s'était déroulée
 cette antique histoire. Puis, il était polyglotte:
 sa science du persan lui permettait de confronter
 aux récits grecs les chansons de geste orientales,
@@ -4930,7 +4930,7 @@ il est bien aise de conter son entretien avec le « cavalier nomade. »
 exclusif de Zohak pour les femmes de son pays.
 
 la vie et les prophéties du comte de Gobineau
-le contemporain et l'allié du roi Ninus... — Les
+[p. 206] le contemporain et l'allié du roi Ninus... — Les
 légendes persanes semblent l'avoir identifié avec le
 Prométhée des Grecs.)
 
@@ -4958,7 +4958,7 @@ elles ont été en usage depuis un temps immémorial, elles
 présentent une série de témoignages non interrompus et
 tout à fait irréfragables..; et comme le style d'un monu-
 
-; ment grand comme l'ongle est identiquement le même que
+; [p. 207] ment grand comme l'ongle est identiquement le même que
 celui d'un bas-relief de trente pieds de long, on n'a pas
 besoin, au point de vue de la critique, de déplorer la perte
 É de tani d'œuvres plus considérables qui, par cette raison
@@ -4989,7 +4989,7 @@ VI, 3. — (L'Iran sous les Parthes). à
 de: (2) IV, 2. — (Réformation religieuse).
 
 : la vie et les prophéties du comte de Gobineau
-livre des Rois, et que plus tard, retiré en Italie, il
+[p. 208] livre des Rois, et que plus tard, retiré en Italie, il
 avait commencé de traduire en français, lorsqu'il:
 fut surpris par la mort:
 
@@ -5021,7 +5021,7 @@ faisant frontispice, peinte avec l'amour le pius minutieux
 
 (3) IL, 1 — (Naissance et jeunesse de Cyrus).
 
-et le mieux inspiré. Il est impossible de voir plus de goüt,
+[p. 209] et le mieux inspiré. Il est impossible de voir plus de goüt,
 un goût plus grand et plus sévère...
 
 Les propriétaires successifs du manuscrit y ont
@@ -5049,7 +5049,7 @@ ne suis dans l'histoire des peuples d'Orient. Mais je
 puis vous rapporter l'opinion d'un James Darmesteter: il aimait infiniment cette Histoire des
 
 la vie et les prophéties du comte de Gobineau
-Perses, et louait M. de Gobineau d'avoir parfaitement senti et compris l'Iran.
+[p. 210] Perses, et louait M. de Gobineau d'avoir parfaitement senti et compris l'Iran.
 
 Pour moi, je veux me contenter d'attirer ici votre
 attention sur ce quim'apparaît comme sa conception
@@ -5073,7 +5073,7 @@ ils indiquent souvent leurs sources; parfois même,
 ils avouent les scrupules qu'elles leur inspirent sur
 certains points. Puis, si leurs récits enjolivent
 la tradition nationale, ils la reflètent. Et, par là,
-leurs erreurs mêmes ont un prix auquel ne sauraient prétendre les travaux de nos contemporains.
+leurs erreurs mêmes ont un prix auquel ne [p. 211] sauraient prétendre les travaux de nos contemporains.
 
 Quand Mommsen, dans sa magnifique Æistoire,
 décrit la société italique des premiers siècles en négligeant les individus, il transpose en langage abstrait les incertitudes de Tite-Live ou de Denys
@@ -5102,7 +5102,7 @@ qu'il eût été plus crédule et plus superstilieux
 encore qu'on ne lui a reproché, il nous eûl raconté plus de
 
 la pie et les prophélies du comte de Gobineau
-mythes, fait connaître plus de croyances. Il avait la déduction_ courte, défaut commun des anciennes générations;
+[p. 212] mythes, fait connaître plus de croyances. Il avait la déduction_ courte, défaut commun des anciennes générations;
 mais ceci avoué, il a possédé cette qualité suprême, don des
 poètes et des philosophes, si rare chez les historiens, que
 rien de ce qui est humain ne l'a laissé froid. s'est peu occupé
@@ -5131,7 +5131,7 @@ de la présenter telle qu'elle est, aussi grande qu'elle est,
 
 (1) IL, 1. — (L'histoire iranienne et ses sources).
 
-ferait l'histoire à elle seule, et devant son rayonnement il
+[p. 213] ferait l'histoire à elle seule, et devant son rayonnement il
 n'y aurait besoin ni d'art ni de mérite pour captiver l'attention. Mais c'est précisément elle qui ne s'atteint, qui ne
 se saisit, qui ne s'embrasse pas. Je l'ai assez dit. On se voit
 donc obligé de tendre vers elle par bien des moyens difjérents, et sans y songer peut-être, et peut-être uniquement
@@ -5162,7 +5162,7 @@ sorte, ces témoignages, même infidèles, nous docu-
 (1) 1. — (L'histoire iranienne et ses sources).
 
 la vie et les prophéties du comte de Gobineau
-mentent avec exactitude sur cela seul qui nous importe: les penchants des masses humaïnes dont
+[p. 214] mentent avec exactitude sur cela seul qui nous importe: les penchants des masses humaïnes dont
 nous souhaitons reconstituer l'histoire. En ce sens,
 M. de Gobineau ne craint pas de restituer leur
 pleine valeur expressive même aux traditions dont
@@ -5191,7 +5191,7 @@ les chairs.…
 
 Mais si j'agis en admirateur médiocre de ce que les historiens les plus récents se flattent d'avoir élevé jusqu'à
 
-la certitude; si je me maintiens convaincu que cette certitude est par elle-même un leurre et ne saurait jamais
+[p. 215] la certitude; si je me maintiens convaincu que cette certitude est par elle-même un leurre et ne saurait jamais
 être mathématiquement vraie, comme elle le prétend, par
 ce motif que l'homme n'est jamais assuré de bien voir, de
 bien entendre et de bien toucher, alors je prends mon parti;
@@ -5224,7 +5224,7 @@ touchant ce portrait, le pourra juger d'un point de vue que
 la race qui l'a créé n'a pu connaitre, et il résultera de cette.
 nouvelle' conception quelque chose de semblable à une statue de proportions en vérité assez grandes et assez nobles,
 bien que d'attitude peut-être un peu étrange, et qui mérila vie et les prophéties du comte de Gobineau
-tera sans doute d'occuper une place dans un coin quelconque de l'arc triomphal de l'humanité... (1)
+[p. 216] tera sans doute d'occuper une place dans un coin quelconque de l'arc triomphal de l'humanité... (1)
 
 Voilà qui nous explique assez le libéralisme de
 M. de Gobineau, — égal pour le moins au libéralisme du vieil Hérodote, — envers toutes les traditions, persanes ou grecques, quelles qu'elles puissent
@@ -5248,7 +5248,7 @@ qu'une préface de Taine.
 Il, 1. — (L'histoire iranienne et ses sources).
 (2) £ssai, avant-propos de la seconde édition.
 
-Cette nation choisie, — les Perses, — M. de
+[p. 217] Cette nation choisie, — les Perses, — M. de
 Gobineau fera ressortir les métamorphoses de sa
 constitution politique, dans leur parallélisme avec
 les métamorphoses du sang et de la race.
@@ -5275,7 +5275,7 @@ VI, 5. — (Fin de l'histoire des Iraniens).
 ; (2) VI, 5. — (Fin de l'histoire des Iraniens).
 
 la vie et les prophéties du comte de Gobineau
-Du moins, le sang du peuple reste encore aryen.
+[p. 218] Du moins, le sang du peuple reste encore aryen.
 C'est pourquoi ce système déplaît; etil cède le champ
 au régime féodal, à la vérité moins simple et moins
 fort que dans le passé. — « La race n'est plus aussi
@@ -5300,7 +5300,7 @@ par conséquent le moyen âge, ni rien des principes consti-
 (2) VI, 5. — (Fin de l'histoire des Iraniens).
 (3) IL. 6. — (Traditions sur la mort de Cyrus).
 
-tutifs de la civilisation moderne. L'Europe actuelle n'eût
+[p. 219] tutifs de la civilisation moderne. L'Europe actuelle n'eût
 jamais existé. A sa place on n'eût vu qu'une continuation
 prolongée jusqu'à nos jours de la putridité impériale.
 
@@ -5331,7 +5331,7 @@ Auguste, Charlemagne, et même Alexandre. —
 te, (1) IL, 6. — (Traditions sur la mort de Cyrus).
 
 la vie et les prophélies du comte de Gobineau
-« Cyrus domine sur ces conducteurs de nations. Il
+[p. 220] « Cyrus domine sur ces conducteurs de nations. Il
 n'eut jamais son égal ici-bas. » (1) — C'est à son
 insu, dira-t-on? — Oui; mais qu'importe!
 
@@ -5368,7 +5368,7 @@ des grands feudataires).
 
 (4) VI, 5. — (Traditions sur la mort de Cyrus).
 
-unit « d'une manière qui est restée indissoluble le
+[p. 221] unit « d'une manière qui est restée indissoluble le
 monde grec au monde asiatique (1)amène ces deux
 mondes à se pénétrer l'un l'autre, conduit les idées
 helléniques au-delà de l'Indus, en même temps qu'il
@@ -5403,7 +5403,7 @@ Tel est le « schema » de l'Aistoire des Perses. Il
 4 (4) VI, 5. — (Fin de l'histoire des Iraniens).
 
 la vie et les prophéties du comte de Gobineau
-fications regrettables auxquelles m'obligeait un tel
+[p. 222] fications regrettables auxquelles m'obligeait un tel
 
 raccourci. Mon unique dessein était de vous indiquer ici en quoi cette Histoire peut apparaître
 comme une cristallisation particulière des théories
@@ -5414,7 +5414,7 @@ Dans notre prochaine réunion, j'aborderai les
 livres qui nous permettront de démêler peu à peu un
 renouvellement de l'aristocratisme gobinien.
 
-Trois ans en Asie. — Traité des écritures cunéiformes.
+[p. 225] Trois ans en Asie. — Traité des écritures cunéiformes.
 . Les religions et les philosophies dans
 l'Asie centrale.
 Je vous ai dit mon projet de répartir en deux
@@ -5427,7 +5427,7 @@ A dire vrai, cette séparation est assez artificielle.
 chacun d'eux, nous aurions découvert certaines
 
 la pie et les prophéties du comte de Gobineau
-faces nouvelles et pourtant déjà pressenties de sa
+[p. 226] faces nouvelles et pourtant déjà pressenties de sa
 nature. Et quand nous les aurions tous lus, tous
 achevés, — par cette sorte de collaboration intérieure
 à laquelle eux-mêmes nous invitent souvent, — nous
@@ -5448,7 +5448,7 @@ montrer un Gobineau en train de se renouveler et d'apprendre. Grâce à eux, nou
 la verrons lui ouvrir des portes inconnues sur
 l'immensité…
 
-Nous le verrons ainsi devenir un homme, prendre
+[p. 227] Nous le verrons ainsi devenir un homme, prendre
 de la maturité.
 Qu'était-il jadis, au temps de la monarchie de
 Juillet, et lorsque l'ambition lui vint de composer
@@ -5474,7 +5474,7 @@ Ange ces propos susceptibles de se transposer, et
 : énergie disproportionnée à mon tempérament, Je depinais
 
 la vie et les prophéties du comte de Gobineau
-plus que je n'étais en état de voir, et je voyais plus loin que
+[p. 228] plus que je n'étais en état de voir, et je voyais plus loin que
 Je ne pouvais atteindre. Tout ce qui se produisait autour de
 moi m'effrayait; j'avais peur que mes forces trop courtes
 ne fussent encore distraites, je m'astreignais avec colère
@@ -5504,7 +5504,7 @@ naître, avait besoin de l'âge et se trouve jeune dans la
 vieillesse.
 
 Lorsqu'il écrivit sur le tard cette page si sereine
-et si haute, je suis tenté de croire que M. de Gobineau n'était pas sans songer quelque peu à luimême. Lui aussi, dans les tourments d'une vie
+et si haute, je suis tenté de croire que M. de [p. 229] Gobineau n'était pas sans songer quelque peu à luimême. Lui aussi, dans les tourments d'une vie
 moins bien récompensée, il avait constamment
 essayé de se prendre à toutes les anfractuosités de
 la nature. Lui aussi, dans un âge avancé, il sut
@@ -5525,7 +5525,7 @@ ce que je sais, et cependant je n'atteins pas à la centième partie de ce que j
 
 la vie et les prophéties du comte de Gobineau
 
-C'était son cas à lui-même. Dès son premier séjour
+[p. 230] C'était son cas à lui-même. Dès son premier séjour
 en Perse, tout son effort fut pour rompre momentanément avec les savantes théories qu'il avait si
 complaisamment élaborées jusque là. Tant il sentait
 bien quel profit esthétique et intellectuel il avait
@@ -5554,7 +5554,7 @@ regard.
 
 — (La Nation).
 
-Je viens de vous dire ses dispositions à l'égard
+[p. 231] Je viens de vous dire ses dispositions à l'égard
 des peuples qu'il observe. D'autre part, nous savons
 déjà combien les contrées « sans histoire » le laissaient insensible:
 
@@ -5588,7 +5588,7 @@ Hachette, 1861.
 — (La Traversée).
 
 la vie et les prophéties du comte de Gobineau
-révéler le sens et la beauté qui se cachent dans tous
+[p. 232] révéler le sens et la beauté qui se cachent dans tous
 les fragments de l'univers.
 
 Animé de ces dispositions excellentes chez un:
@@ -5612,7 +5612,7 @@ M. de Gobineau sur les mœurs, les croyances, les
 de paraître chez Ernest Leroux, 1905. Elle est précédée d'une
 courte préface de M. Schemann.
 
-: diverses particularités ou manières d'être de ce
+: [p. 233] diverses particularités ou manières d'être de ce
 peuple persan, avec lequel il avait vécu trois années.
 A la vérité, c'est un de ces livres qui se lisent et
 ne se racontent pas. On n'y trouve nulle part de ces
@@ -5640,7 +5640,7 @@ l'équipage du navire anglais qui l'emporte vers le
 doubles en hauteur et en corpulence des lascars
 malais entassés sur ce même bateau, il ne se retien-
 : dra pas d'indiquer qu'en présence de cette « oppola vie et les prophéties du comte de Gobineau
-sition d'aspect il « semble difficile de croire à
+[p. 234] sition d'aspect il « semble difficile de croire à
 l'égalité des races ». (1) Si les naturels de la côte
 d'Aden, enfants et vieillards, lui font voir « un
 seul et même type aux divers âges de son développement il ne résistera pas davantage à faire ressortir
@@ -5671,7 +5671,7 @@ est dissimulée à ce point que le plus souvent elle
 
 — (Aden).
 
-échapperait à un lecteur non prévenu, qui n'aurait
+[p. 235] échapperait à un lecteur non prévenu, qui n'aurait
 pas lu l'Æssai sur l'inégalité.
 
 Ce qui me paraît non moins remarquable, c'est la
@@ -5704,7 +5704,7 @@ physionomie sombre et sérieuse. Au milieu d'eux se glissent, semblables à des 
 
 la vie et les prophéties du comte de Gobineau
 
-ceinture, gesticulant comme des possédés et riant à grands
+[p. 236] ceinture, gesticulant comme des possédés et riant à grands
 éclats; dans leur marche précipitée, ils tombent sur une
 file de mulets chargés de marchandises, qui sont arrêtés à
 leur tour par de longs chameaux venant en sens inverse. La
@@ -5737,7 +5737,7 @@ petites pantoufles à talons avec un balancement qui n'arien
 de gracieux, et viennent s'accroupir au bas de la boutique
 des marchands d'étoffes, faisant déplier des monceaux de
 
-pièces de toile, des soieries, des cotonnades, discutant,
+[p. 237] pièces de toile, des soieries, des cotonnades, discutant,
 comparant, ne se décidant pas et enfin se levant et s'en
 allant maintes fois sans avoir rien acheté, comme cela se
 pratique dans d'autres pays encore, et tout cela sans avoir
@@ -5775,7 +5775,7 @@ bazar, il ne manque en vérité qu'un seul person-
 (1) 5. — (Les caractères. — Les relations sociales).
 
 la pie et les prophéties du comte de Gobineau
-nage: M. de Gobineau lui-même. — Je l'imagine
+[p. 238] nage: M. de Gobineau lui-même. — Je l'imagine
 assez pareil à ce que fut jadis en France, au dixhuitième siècle, le « Persan » de Montesquieu,
 curieux de tout voir et de ne laisser échapper rien,
 inlassable d'interroger les seigneurs et les ministres, les guerriers, les docteurs, les courtisanes, les
@@ -5801,7 +5801,7 @@ tôt, M. de Gobineau avait déjà fait paraître une brochure intitulée
 Lecture des textes cunéiformes (Firmin-Didot, 1858). Le savant
 M. Oppert y était doucement plaisanté. a
 
-Vous n'attendez pas de moi que j'explique le
+[p. 239] Vous n'attendez pas de moi que j'explique le
 système d'interprétation de ces écritures, proposé
 par M. de Gobineau dans ces deux majestueux
 volumes bourrés de textes. de traductions et
@@ -5824,7 +5824,7 @@ Ceci demande une explication brève.
 Grande Encyclopédie. — (Article Cunéiformes).
 
 la vie et les prophéties du comte de Gobineau.
-La thèse de M. de Gobineau, c'est que l'écriture
+[p. 240] La thèse de M. de Gobineau, c'est que l'écriture
 cunéiforme, — l'écriture des inscriptions de Khorsabad, de Persépolis ou de Suse, — n'est assimilable
 en aucune manière à notre écriture occidentale, invention modeste, puisqu'elle est simplement destinée
 à traduire et à fixer les opérations de l'esprit.
@@ -5848,7 +5848,7 @@ l'Orient n'en a jamais douté, et ce sont constamment, dans
 les siècles passés aussi bien qu'aujourd'hui, des talismans
 qu'elles ont vus en contemplant les inscriptions cunéiformes
 de tous les genres. Les premiers explorateurs européens de
-la Perse ont appris des indigènes à en juger de même. Personne, jusque dans ces derniers temps où la science allemande et anglaise est venue émettre une autre hypothèse,
+la Perse ont appris des indigènes à en juger de même. [p. 241] Personne, jusque dans ces derniers temps où la science allemande et anglaise est venue émettre une autre hypothèse,
 n'avait soupçonné qu'il en püt être différemment, soit sur
 ne s'est jamais imaginé que les caractères creusés sur la
 pierre vive, par une main mystérieuse, pussent avoir servi
@@ -5877,7 +5877,7 @@ parce que cette pierre écarte la pauvreté...
 valeurs graphiques).
 
 la vie et les prophéties du comte de Gobineau
-La confiance dans les talismans, dans la protection
+[p. 242] La confiance dans les talismans, dans la protection
 à attendre de certains bijoux, de certaines pierres
 ou de certains êtres, ne peut être regardée comme
 une superstition exclusivement orientale. Mais, sans
@@ -5897,7 +5897,7 @@ science décriée « tout-à-fait propre à effrayer
 IV, 1. — « Il n'est pas jusqu'à Spinoza qui n'en ait médit,
 et Spinoza pourtant en a vécu. »
 
-les esprits accoutumés au mode de raisonnement,
+[p. 243] les esprits accoutumés au mode de raisonnement,
 aux méthodes d'investigation de la science européenne ». Je ne le suivrai pas sur cette pente. Mais
 à ceux qui seraient tentés de l'y rejoindre, je signalerai la beauté parfaite des pages où il a mis toute sa
 force et toute sa compréhensivité à fixer ce que ses
@@ -5921,7 +5921,7 @@ perpétuait très vivante dans certains milieux théosophiques, en
 un temps où son œuvre était entièrement oubliée du grand public.
 
 la vie et les prophéties du comte de Gobineau
-aux prises de la science, et se manifestent, chez certains êtres très nerveux, par d'étranges dons divimnatoires…
+[p. 244] aux prises de la science, et se manifestent, chez certains êtres très nerveux, par d'étranges dons divimnatoires…
 Du reste, il convient de se montrer très prudent
 sur le terraïn où je risque cette conjecture, lorsqu'on
 n'y est en somme autorisé que par certains linéaments et certaines touches à peine accentuées de
@@ -5943,7 +5943,7 @@ allemandes; le second — celui dont je m'occupe présentement —
 est La réimpression des œuvres épuisées et la publication des œuvres
 posthumes du comte de Gobineau. »
 
-comme le livre de Gobineau le mieux fait pour
+[p. 245] comme le livre de Gobineau le mieux fait pour
 conquérir à ses dons d'intelligence ceux que lui
 aliènent, dans ses autres œuvres, l'essor de son
 tempérament et son humeur aventureuse. C'est le
@@ -5974,7 +5974,7 @@ montrer la permanence des besoins religieux, cite M. de Gobineau,
 et le nomme « un narrateur qui a tout d'original ».
 
 la vie et les prophéties du comte de Gobineau
-compte des zélateurs innombrables. En cinq ans, une
+[p. 246] compte des zélateurs innombrables. En cinq ans, une
 nation de dix à douze millions d'hommes, occupant
 un territoire qui en a jadis nourri cinquante millions,
 une nation qui ne possède pas ces moyens de publicité considérés par nous comme si indispensables à la diffusion des idées, je veux dire les journaux et les brochures,
@@ -6005,7 +6005,7 @@ transcendants. Quant au chrétien, le mieux est de n'en pas
 parler. Dans l'abjection complète où il est tombé, lui et son
 clergé, il serait bien à désirer, pour l'honneur du nom qu'il
 
-souille, qu'on le vit disparaître. Il est incapable aujourd'hui d'errer en matière de foi. (x)
+[p. 247] souille, qu'on le vit disparaître. Il est incapable aujourd'hui d'errer en matière de foi. (x)
 
 Ainsi, le bâbysme a pris une action considérable sur
 l'intelligence de la nation persane, et, se répandant même
@@ -6048,7 +6048,7 @@ chrétien, c'est ce qui ne valait pas la peine d'être converti. »
 
 la vie et les prophéties du comte de Gobineau
 
-M. de Gobineau était arrivé à Téhéran en 1855,
+M. [p. 248] de Gobineau était arrivé à Téhéran en 1855,
 c'est-à-dire trois ans à peine après que les martyrs
 du bâäbisme avaient étonné les rues de cette ville
 par leur fanatisme invincible: marchant au dernier
@@ -6075,7 +6075,7 @@ Voir dans Religions et Sociétés, (Alcan, 1905), l'étude intitulée
 Babisme et Béhaisme, par M. Hippolyte Dreyfus. — Consulter aussi
 Louis de Ronchaud, £Ztudes d'histoire politique et religieuse (Paris,
 
-le siège du château où ils s'étaient concentrés;
+[p. 249] le siège du château où ils s'étaient concentrés;
 enfin le drame de la captivité et de la mort du
 Bâb. Mais je m'attacherai plutôt à démêler ici les
 mobiles de la sympathie très marquée que M. de
@@ -6099,7 +6099,7 @@ fondu en Dieu, et possède par là un sens sacré
 et privilégié, auquel il convient que tout se sübardonne et s'adapte dans l'organisation des sociétés
 
 la vie et les prophéties du comte de Gobineau
-pénales, etc., tout se doit régler par dix-neuf.
+[p. 250] pénales, etc., tout se doit régler par dix-neuf.
 L'année aura dix-neuf mois, le mois dix-neuf jours,
 le jour dix-neuf heures, l'heure dix-neuf minutes,
 la minute dix-neuf secondes... Chaque collège
@@ -6127,7 +6127,7 @@ cunéiformes. — Mais d'autres considérations, qui
 
 (n) Chapitre XII. — (Les livres et la doctrine des Bâbys).
 
-nous sont plus accessibles, méritaient aussi d'intéresser son attention.
+[p. 251] nous sont plus accessibles, méritaient aussi d'intéresser son attention.
 
 Dans ses relations avec la science des nombres,
 telles que je viens de les faire entrevoir, le bäbisme
@@ -6152,7 +6152,7 @@ tout cela à l'intervention du Dieu qui vit au fond de la
 par M. Proudhon à ce qu'il appelle Justice, et en analysant
 de près les deux conceptions, peut-être Les trouverait-on
 é plus étroitement parentes qu'il ne semble. De cela je conla vie et les prophéties du comte de Gobineau
-clurai qu'en fait d'idées dissolvantes, le bäbysme peut
+[p. 252] clurai qu'en fait d'idées dissolvantes, le bäbysme peut
 servir de preuve que les Orientaux ne sont pas en arrière
 de nous. Si le bäbysme est une utopie, des utopies semblables existent également chez les sectes philanthropiques …
 d'Angleterre, d'Allemagne et de France; s'il est susceptible
@@ -6190,7 +6190,7 @@ changé sous ce rapport, et on cite principalement à Bagdad
 
 (1) Chapitre XII. — (Les livres et la doctrine des Bâbys).
 
-plusieurs savants qui, par la témérité de leurs objections,
+[p. 253] plusieurs savants qui, par la témérité de leurs objections,
 sont dignes de ce que leur nation a produit de plus hétérodoxe. L'esprit juif est chercheur de sa nature et aime à
 acquérir, dans les richesses de ce monde, aussi bien ce qui
 est science que ce qui est or. (1)
@@ -6212,7 +6212,7 @@ ajoute à notre initiation. L'homme atteindra par
 Chapitre IV. — (Le Soufysme. — La Philosophie).
 
 la vie et les prophéties du comte de Gobineau
-degrés à la vérité divine. Mais la parole de Dieu
+[p. 254] degrés à la vérité divine. Mais la parole de Dieu
 ne se découvre pas tout entière et du premier
 Coup :
 
@@ -6240,7 +6240,7 @@ uniforme, et beaucoup d'entre eux restèrent obéissants aux
 révélations périmées, comme cela était arrivé antérieurement. Enfin le Bäb parut à son tour, et sa révélation, plus
 complète sans doute et, comme diraient chez nous certains
 
-politiques, plus progressive, a d'ailleurs revêtu des caractères assez particuliers, qui sont la démonstration et la
+[p. 255] politiques, plus progressive, a d'ailleurs revêtu des caractères assez particuliers, qui sont la démonstration et la
 preuve de son excellence.
 
 Elle n'abroge aucune des prescriptions essentielles des lois
@@ -6274,7 +6274,7 @@ un homme. Le Bäb, pour grand qu'il puisse être, n'est pas
 actuelle. Elle se compose d'une unité tout entière, et si l'on
 se reporte à ce qui a été dit précédemment, on comprendra
 de suite qu'une unité tout entière, c'est ici dix-neuf manifesla vie et les prophéties du compte de Gobineau
-tations personnelles. Le Bàb en est le Point, il n'est pas à lui
+[p. 256] tations personnelles. Le Bàb en est le Point, il n'est pas à lui
 seul toute la manifestation.
 
 Voilà donc que l'organe révélateur qui se produit de nos
@@ -6301,7 +6301,7 @@ d'idées, — en mème temps qu'il constate leur indé-
 
 (G) Chapitre XII. — (Les livres et La doctrine des Bâbys).
 
-pendance à l'égard des mélanges de races, — ne
+[p. 257] pendance à l'égard des mélanges de races, — ne
 lui paraissent plus moins efficaces sur les destins
 de l'humanité.
 
@@ -6326,7 +6326,7 @@ procurer à ses hôtes asiatiques le « chef-d'œuvre de
 M. de Gobineau aurait pu tout aussi bien leur
 
 la vie et les prophéties du comte de Gobineau
-offrir l'Éthique de Spinoza, ou la Logique de
+[p. 258] offrir l'Éthique de Spinoza, ou la Logique de
 Hegel. Mais il ne le fit point, et nous en dit les
 raisons :
 J'ai donc procuré aux Persans le Discours sur la Mé-
@@ -6351,7 +6351,7 @@ l'existence par excellence, l'existence unique, ilest, en même
 (1) Cette traduction du Discours sur la Méthode figure au petit
 (Imprimés): « DESCARTES, Le livre de la Méthode.— Traduction persane. — In-4°, maroquin rouge. »
 
-temps, l'unique pensée et l'unique parole, ce qui ne va pas
+[p. 259] temps, l'unique pensée et l'unique parole, ce qui ne va pas
 au résultat cherché par Descartes. Aussi, ne fût-ce que pour
 cette raison, cet auteur leur paraît très curieux. Mais, toutefois les deux hommes que les philosophes de ma connaissance ont la plus grande soif de connaître, c'est Spinoza et
 Hegel; on le comprend sans peine. Ces deux esprits sont
@@ -6377,7 +6377,7 @@ n'y appartient pas, ou du moins à ce qui produirait un con-
 (2) Chapitre Is. — (Caractère moral et religieux des Asiatiques).
 
 la vie et les prophéties du comte de Gobineau
-traste trop marqué. Ce n'est pas qu'une telle opération soit
+[p. 260] traste trop marqué. Ce n'est pas qu'une telle opération soit
 chose facile ni simple. Si l'on parvient assez aisément à reconnaître que le noir et le blanc sont incompatibles et que,
 pour conserver l'une ou l'autre de ces couleurs dans un état
 désirable de pureté, il importe de l'isoler et de supprimer
@@ -6409,7 +6409,7 @@ leur sympathie, non pas suivant la mesure de l'élan quon
 
 y remarquera vers l'exactitude, mais suivant la minutie de:
 
-la recherche attachée à quelque point négligé jusqu'alors, et
+[p. 261] la recherche attachée à quelque point négligé jusqu'alors, et
 que sa subtilité permet de faire, sinon même entrevoir, au
 
 Je vous ai montré aujourd'hui M. de Gobineau en
@@ -6419,7 +6419,7 @@ notre réunion prochaine, nous assisterons à son
 effort de création.
 4 (1) Chapitre. Ir, — (Caractère moral et religieux des Asiatiques).
 
-Souvenirs de voyage. — Nouvelles asiatiques
+[p. 265] Souvenirs de voyage. — Nouvelles asiatiques
 
 J'étudierai aujourd'hui les livres de littérature
 et d'art publiés par M. de Gobineau entre son
@@ -6432,7 +6432,7 @@ qu'ils soient dépourvus d'intérêt ni de mérite. Mais
 l'Abbaye de Typhaines, (1) — roman historique
 
 la vie et les prophéties du comte de Gobineau
-sur le mouvement communal en France au temps de
+[p. 266] sur le mouvement communal en France au temps de
 Louis le Gros, — est visiblement une œuvre de jeunesse. (1) Et l'Aphroëssa, (2) petit recueil de poèmes
 symboliques plein de sens et de suggestions gobiniennes, a un grave défaut: il est en vers.
 
@@ -6464,7 +6464,7 @@ le fond et qu'il me semble qu'avec un peu plus de travail vous
 auriez tout accordé. Je crois encore que l'école moderne trouvera
 que vos rimes ne sont pas assez riches... »
 
-dans ces poèmes. Mais des Français ne peuvent
+[p. 267] dans ces poèmes. Mais des Français ne peuvent
 accorder que les vers de M. de Gobineau soient de
 beaux vers.
 
@@ -6489,7 +6489,7 @@ sont assez doués pour être capables d'animer un
 coin d'humanité ou de nature, mais qui pourtant
 
 la vie et les prophéties du comte de Gobineau
-ne portent pas en eux un monde d'accents et de
+[p. 268] ne portent pas en eux un monde d'accents et de
 personnages.
 
 M. de Gobineau était de ceux-là, en littérature:
@@ -6512,7 +6512,7 @@ rouge; Akrivie Phrangopoulo; et la Chasse au
 
 De l'avis unanime des « gobiniens la plus
 
-accomplie de ces trois nouvelles est Akripie
+[p. 269] accomplie de ces trois nouvelles est Akripie
 Phrangopoulo (à).
 Je me suis promis de vous la conter.
 
@@ -6540,7 +6540,7 @@ ce sont toujours de grandes dames, et du passé, il leur
 (1) Cette nouvelle est datée de Pâtissia, août 1867.
 
 la vie et les prophéties du comte de Gobineau
-demeure comme le suprême raffinement interdit aux parvenues, une sérénité charmante et un sourire adorable.
+[p. 270] demeure comme le suprême raffinement interdit aux parvenues, une sérénité charmante et un sourire adorable.
 
 En vue de ces îles désertées, voici venir une corvette anglaise. Elle s'arrête à Naxie, pour une avarie:
 à réparer. Le commandant, Henry Norton, est un
@@ -6569,7 +6569,7 @@ Cette île de l'archipel grec, « dans toute sa grâce
 
 (1) Tout comme M. de Gobineau. à
 
-merveilleuse, représentée par ces deux vieux débris
+[p. 271] merveilleuse, représentée par ces deux vieux débris
 de la noblesse européenne et, malgré sa proximité
 d'Athènes, « plus éloignée de l'univers civilisé que
 les provinces centrales de l'Amérique c'était là,
@@ -6604,7 +6604,7 @@ axiome qu'elles se trompent toujours.
 
 la vie et les prophéties du comie de Gobineau
 
-Les « oscillations » d'Henry Norton ne l'égaraient
+[p. 272] Les « oscillations » d'Henry Norton ne l'égaraient
 point. Étant dans le château, l'apparition d'une
 magnifique personne lui devint l'occasion d'un
 nouveau choc :
@@ -6635,7 +6635,7 @@ Moncade lui disait de l'air d'un homme qui expose une vérité incontestable : �
 Je pense que vous n'avez jamais rien vu d'aussi beau
 que ma filleule Akrivie!
 
-Henry Norton cherche à nouer un entretien avec
+[p. 273] Henry Norton cherche à nouer un entretien avec
 cette belle Akrivie. Mais il n'y peut parvenir:
 
 Elle ne parlait de rien, elle ne savait rien, elle n'avait
@@ -6664,7 +6664,7 @@ officier des gardes pendant son séjour en Chine; Mercédès
 de Silva à Buenos-Ayres, lacinta à Santiago, Marianne
 
 la vie et les prophéties du comte de Gobineau
-Ackerbaum dans un des ports de la Baltique; en vérité, en
+[p. 274] Ackerbaum dans un des ports de la Baltique; en vérité, en
 vérité, il avait aimé tout cela, plus ou moins, mais il avait
 aimé; il avait espéré, il avait cru, il s'était agité, il avait eu
 réelle; tout cela n'était plus que cendres, mais il avait aimé,
@@ -6694,7 +6694,7 @@ la fille de Naxos à ce qu'on avait pu le voir sur les tempéraments d'élite de
 la jeune fille n'avaient pas été supprimées mais concentrées.. elles avaient poussé droit en branches fortes, sans
 nœuds, montant vers le ciel, ayant du charme, mais encore
 
-plus de majesté, de la séduction, mais plus encore de grandeur.. Akrivie était la femme des temps homériques, ne
+[p. 275] plus de majesté, de la séduction, mais plus encore de grandeur.. Akrivie était la femme des temps homériques, ne
 vivant, n'existant, n'ayant de raison d'être que par le milieu
 où elle se mouvait, fille, sœur exclusivement, en attendant
 qu'elle devint, d'une manière non moins absolue, épouse et
@@ -6721,7 +6721,7 @@ d'agir s'était présentée, il ne l'avait jamais laissée échapper.
 En aucun cas il n'avait permis à la rêverie d'intervenir
 entre lui et les faits; le monde ambiant n'avait connu de
 son âme que le côté pratique et l'âpreté judicieuse, honorala pie et les prophéties du comte de Gobineau
-ble, mais enfin l'äpreté au succès. Et c'était à ce moment où,
+[p. 276] ble, mais enfin l'äpreté au succès. Et c'était à ce moment où,
 parvenu jeune à un degré supérieur dans son état, tout lui
 devenant plus facile, promenant sur ce tout un regard
 désenchanté, il se demandait à lui-même quelle était la valeur intrinsèque des biens pour lesquels il avait si obstinément
@@ -6748,7 +6748,7 @@ Quittant Naxie, le navire touche d'abord à Antiparos:
 On résolut d'aller se promener dans l'île et de ne partir
 qu'à la nuit pour Santorin.
 
-Chacun était gai et excité. Il est sans doute agréable de
+[p. 277] Chacun était gai et excité. Il est sans doute agréable de
 naviguer avec une jolie femme, mais il l'est plus encore de
 se promener avec elle sur la terre ferme. L'air de la mer, la
 vivacité inusitée des conversations, l'aspect de tant de
@@ -6781,7 +6781,7 @@ la satisfaire?
 Il démêla sans peine qu'elle aurait cru beaucoup plus volontiers à ses discours s'il lui avait parlé de géants coupables ensevelis sous les eaux afin d'expier leurs crimes, et
 
 la vie et les prophéties du comte de Gobineau
-soufflant leur désespoir, ou de dieux en travail pour étonner l'univers. Probablement, comme bonne chrétienne, elle
+[p. 278] soufflant leur désespoir, ou de dieux en travail pour étonner l'univers. Probablement, comme bonne chrétienne, elle
 eût préféré encore que tout cet appareil fût provenu de la
 puissance de saint Georges ou de celle de saint Dimitri...
 
@@ -6816,7 +6816,7 @@ lui serra la main:
 
 A — Ce n'est pas cela, lui dit-elle en secouant la tête: j'aurais mieux aimé que vous fussiez Hellène.
 
-Le mariage fut fixé à quelques mois de là. Norton
+[p. 279] Le mariage fut fixé à quelques mois de là. Norton
 donna sa démission et vint s'établir à Naxos. Huit
 jours après son mariage, Akrivie disait fièrement
 aux siens: « Je suis Anglaise! »
@@ -6841,7 +6841,7 @@ Au nombre des non-valeurs que l'on doit aux moralistes,
 il n'en est pas de plus complète que cet axiome: « L'homme
 
 la vie et les prophéties du comte de Gobineau
-est partout le même... » C'est parce que les hommes sont
+[p. 280] est partout le même... » C'est parce que les hommes sont
 partout différents que leurs passions, leurs vues, leur
 façon d'envisager eux-mêmes, les autres, les croyances, les
 intérêts, les problèmes dans lesquels ils sont engagés, c'est
@@ -6869,7 +6869,7 @@ fertiles, souvent au milieu des plaines arides et
 poussiéreuses mais en se préoccupant toujours de
 peindre, chez ses personnages asiatiques, un
 
-laisser-aller incomparable et la tyrannie absolue du
+[p. 281] laisser-aller incomparable et la tyrannie absolue du
 premier mouvement, soit qu'il soit bon, soit aussi
 qu'il soit des pires ». (1) — Les Asiatiques de M. de
 Gobineau, (j'ai déjà eu à vous le dire), rappellent
@@ -6891,7 +6891,7 @@ Toutefois, il en est une sur laquelle je veux un
 instant vous retenir, car, loin de nous distraire, elle
 
 la pie et les prophéties du comte de Gobineau
-nous ramènera justement au centre de notre
+[p. 282] nous ramènera justement au centre de notre
 étude.
 
 Cette nouvelle est la dernière du livre. Elle le
@@ -6924,7 +6924,7 @@ le nie pas! mais, soudain, je viens de m'apercevoir que nous
 sommes seuls, absolument seuls, au milieu d'un monde qui
 nous est étranger.
 
-Qu'y a-t-il de commun entre ces gens et nous? Eh bien!
+[p. 283] Qu'y a-t-il de commun entre ces gens et nous? Eh bien!
 oui, j'ai peur! Je voudrais me retrouver dans un autre
 pays, dans le nôtre, dans celui que nous avons contemplé »
 
@@ -6951,7 +6951,7 @@ c'est Gobineau en voyage. Mais le moment vient où
 ( Expressions empruntées à la Vie de voyage.
 
 pie et les prophéties du comte de Gobineau
-ilse reprend, — où reparaît en lui le besoin de préférer
+[p. 284] ilse reprend, — où reparaît en lui le besoin de préférer
 et de choisir; d'ordonner ses notations sur l'homme
 et sur la nature; d'écarter ce qui est trop différent
 de lui et de s'approprier ce qui lui est pareil: d'imposer au monde moral son empreinte après avoir
@@ -6973,7 +6973,7 @@ L'Anglais entame le premier le récit de ses aventures, et déclare::
 — Nous sommes trois calenders, fils de rois.
 (1) Paris, chez Plon; Stockholm, chez Jos. Müller. — 1874.
 
-Surpris, le Français l'arrête, et lui jure que nul
+[p. 285] Surpris, le Français l'arrête, et lui jure que nul
 sang royal ne coule dans ses veines.
 
 Mais l'Anglais poursuit avec flegme:
@@ -7009,7 +7009,7 @@ ne veut donc nullement dire: « Mon père n'est pas négociant, militaire, écri
 chef de gare. » Qui est-ce qui lui demande des nouvelles
 
 la pie et les prophéties du comte de Gobineau
-de son père, dont personne ne se soucie dans l'auditoire,
+[p. 286] de son père, dont personne ne se soucie dans l'auditoire,
 intéressé uniquement par ce qu'il est lui-même? Cela signifie:
 « Je suis d'un tempérament hardi et généreux, étranger aux
 suggestions ordinaires des naturels communs. Mes goûts
@@ -7041,7 +7041,7 @@ discours qu'il doit avoir lu l'Essai sur l'inégalité:
 fils de roi, c'est tout autre chose que d'être un roi. Un roi!
 mon Dieu, un roi, la plupart du temps c'est un souvenir, un
 
-idéal; rarement peut-on reconnaître dans une personne
+[p. 287] idéal; rarement peut-on reconnaître dans une personne
 humaine revêtue de ce titre la réalité du fait, au sens du
 moins que les anciens assumaient sur ce mot suprême;
 mais l'essentiel en est fortement et éternellement attaché à
@@ -7079,7 +7079,7 @@ voire des Amâles et des Mérowings?
 
 la vie et les prophéties du comte de Gobineau
 
-— Évidemment, répondit Nore.. —
+[p. 288] — Évidemment, répondit Nore.. —
 
 Vous m'ouvrez un horizon qui me frappe et m'arrête,
 dit Laudon, et pour me servir du mot qui vous plait, à quel
@@ -7119,7 +7119,7 @@ royaumes du monde et leurs magnificences. Mais regardonsles des yeux de l'esprit
 grouillent et s''amassent, pomponnées, ornées, parées ou en
 guenilles. N'excluons personne. Reconnaissez-vous la barbarie toute pleine, non pas cette barbarie juvénile, brave,
 
-hardie, pittoresque, heureuse, mais une sauvagerie touche,
+[p. 289] hardie, pittoresque, heureuse, mais une sauvagerie touche,
 maussade, hargneuse, laide et qui tuera tout et ne créera
 rien? Admirez, du moins, sa masse! Sa masse, en effet, est
 énorme; admirez la belle ordonnance de sa division en trois
@@ -7157,7 +7157,7 @@ détruire? C'est votre affaire! En ce qui me concerne, prêtez-
 : moi un instant les foudres de Jupiter; je n'anéantirai que
 
 la vie et les prophéties du comte de Gobineau
-ce qu'il faudra de la masse irresponsable des brutes. Elle
+[p. 290] ce qu'il faudra de la masse irresponsable des brutes. Elle
 n'est pas faite pour rien discerner; je ne lui reconnais pas
 d'âme, et ce n'est pas sa faute quand on ne la contient pas.
 Et non plus pas de sévérités outrées contre les drôles! Je ne
@@ -7184,7 +7184,7 @@ premier jour, — voilà la clef de toutes ses investigations et de tous ses tra
 que je tiens pour incontestable, c'est que l'auteur
 de l'Essai accepte désormais de glorifier, non
 
-plus les mérites nécessaires et collectifs de certains
+[p. 291] plus les mérites nécessaires et collectifs de certains
 groupes ethniques privilégiés, — mais les mérites
 spontanés et individuels de certains êtres de choix.
 
@@ -7211,7 +7211,7 @@ Presque toujours, il a dû s'avouer vaincu et déçu
 dans ses entreprises. Les dons grossiers lui font
 
 la vie et les prophéties du comte de Gobineau
-défaut, qui permettent de subjuguer l'humanité contemporaine. Ces dons lui fussent-ils accessibles, il
+[p. 292] défaut, qui permettent de subjuguer l'humanité contemporaine. Ces dons lui fussent-ils accessibles, il
 « drôle ». Sa défaite n'est pas sans faire naître en lui
 de la tristesse. Maïs nulle amertume, nulle jalousie,
 nulle colère. Son sort lui plaît. Comment serait-il
@@ -7238,7 +7238,7 @@ les vois si occupés: constellations, réunions, groupes, soit
 fixés, soit errants, cela seul est digne d'admiration et d'amitié, et je trouve bien naturelle et bien juste cette idée présente, toujours, dans tous les siècles, sous toutes les formes
 de sociétés, sous toutes les conditions d'existence et avec
 
-toutes les lois religieuses, à la pensée des honnêtes gens, des
+[p. 293] toutes les lois religieuses, à la pensée des honnêtes gens, des
 gens de conscience et de puissance, des hommes qui savaient
 penser et exécuter, qui n'ont jamais manqué, en s'isolant
 de la foule de se qualifier de pléiade.…
@@ -7260,7 +7260,7 @@ imbécile, une pure brute, un pur drôle, un pur
 Jils de roi!
 
 la vie et les prophéties du comte de Gobineau
-Bien des combinaisons sont possibles, et le
+[p. 294] Bien des combinaisons sont possibles, et le
 
 dosage des mixtures que nous sommes peut varier
 à l'infini. Je laisse à chacun de vous le soin de se
@@ -7289,7 +7289,7 @@ Si bien que le roman des Pléiades, après avoir
 débuté sur le ton d'un conte des Mille et une Nuits,
 se noue et s'achève à la manière des intrigues du
 
-bon M. Cherbuliez. Le ton en est parfois un peu
+[p. 295] bon M. Cherbuliez. Le ton en est parfois un peu
 démodé, un peu Second Empire. Mais la fantaisie
 attendrie et rêveuse en est fine et originale. Nulle
 part, ce n'est un livre médiocre. Moins encore, un
@@ -7317,7 +7317,7 @@ En effet est-il vraisemblable que l'homme supérieur, l'être d'élite, le héro
 se confiner longtemps dans cette sphère de renoncement dédaigneux et inactif où l'exile le Gobineau
 
 la vie et les prophéties du comte de Gobineau
-des Pléiades? — Bien plutôt, il sera tenté d'aflirmer
+[p. 296] des Pléiades? — Bien plutôt, il sera tenté d'aflirmer
 la valeur de la vie, de la vivre aussi belle et aussi
 forte que possible, de considérer, pour prendre l'expression de Nietzsche, que c'est lui qui honore les
 
@@ -7344,7 +7344,7 @@ les résolutions et de donner les ordres... Vous allez ainsi,
 Lucrèce, diriger mes États, l'Église et le monde. Je vous
 sais digne de comprendre la valeur d'une pareille tàche.
 
-Croyez-moi. Renoncez à des pleurs indignes de vous, par
+[p. 297] Croyez-moi. Renoncez à des pleurs indignes de vous, par
 cela seul qu'ils sont inutiles... Sachez désormais que pour
 ces sortes de personnes que la destinée appelle à dominer
 sur les autres, Les règles ordinaires de la vie se renversent et
@@ -7378,7 +7378,7 @@ l'Académie française. (Prix Bordin, 1878). On lit dans le Rapport
 de M. Camille Doucet, secrétaire perpétuel, sur les concours
 
 la vie et les prophéties du comte de Gobineau
-en Allemagne pour le chef-d'œuvre de Gobineau.
+[p. 298] en Allemagne pour le chef-d'œuvre de Gobineau.
 Naguère, elle valut à M. de Gobineau l'amitié de
 Richard Wagner. Et M. Schemann me faisait récemment l'honneur de n'écrire: « Nous autres Allemands, nous reconnaissons dans la Renaissance
 une des créations éternelles du génie humain... » (1)
@@ -7413,7 +7413,7 @@ die Zeit).
 Le comte de Gobineau et l'Aryanisme historique, page 354, en
 note.
 
-moins une mine d'idées ef, à sa manière, une création de génie. » (1)
+[p. 299] moins une mine d'idées ef, à sa manière, une création de génie. » (1)
 
 Pour moi, je m'étais d'abord senti de fortes
 résistances à l'admiration, lors de mon premier contact avec la Renaissance. Mais j'ai souvent repris
@@ -7436,7 +7436,7 @@ y voit évoluer une infinité vivante d'autres person-
 (1) Le Génie de la Renaissance, d'après Gobineau.
 
 la vie et les prophéties du comte de Gobineau
-nages, — monarques, gens du peuple, prêtres,
+[p. 300] nages, — monarques, gens du peuple, prêtres,
 artistes ou capitaines.
 
 Les figures d'artistes sont surtout traitées de main
@@ -7461,7 +7461,7 @@ mesure.)
 
 Tu te trompes. Je n'ai jamais, par moi seul, reconnu ce
 qu'il fallait trouver. Quelqu'un m'a toujours montré ma
-roule...
+[p. 301] roule...
 
 Que voulez-vous dire?
 Si je n'étais sorti un jour, pour n'y plus rentrer, de l'atelier du Pérugin, de ma vie je n'aurais compris que ce qu'il
@@ -7489,7 +7489,7 @@ larbre à fruit que chacun possède, mais je veux l'arbre et
 je veux les fruits, et voilà pourquoi, ma bien-aimée, je suis
 moi...
 
-la pie et les prophéties du comte de Gobineau
+[p. 302] la pie et les prophéties du comte de Gobineau
 Tu es la grâce, tu es le charme, tu es tout...
 RAPHAËL à
 Non! je te le répète, je ne suis pas tout. Je suis la raison
@@ -7511,7 +7511,7 @@ mon amie, je ne suis peut-être pas autant que lui, le Jéovah
 d'un monde; j'ai pris de toutes parts et de toutes mains;
 ce qui est à moi a été à d'autres. Mais quoi! j'ai tout élargi,
 
-tout élevé, tout éclairé! Je suis un ordonnateur... Tu vois,
+[p. 303] tout élevé, tout éclairé! Je suis un ordonnateur... Tu vois,
 je me loue moi-même pour te rassurer et pour te plaire.
 Mais je te montre mon esprit tel que le ciel l'a fait, et non
 tel qu'une affection extrême l'imagine à tort. Je ne m'exalte
@@ -7540,7 +7540,7 @@ proprement la Saga de la famille Gobineau, composée par M. de Gobineau sur le m
 vieilles « sagas » scandinaves, où il prétendait
 
 la vie et les prophéties du comte de Gobineau
-trouver les premiers documents certains sur ses
+[p. 308] trouver les premiers documents certains sur ses
 augustes origines.
 Dès notre première réunion, je vous ai indiqué
 quelle place il convient d'assigner à cet ouvrage dans
@@ -7558,7 +7558,7 @@ très vieille famille seigneuriale de Normandie et
 d'Angleterre, représentèrent jusqu'à lui la descendance du pirate norvégien Ottar Jarl, lequel fut luimême une émanation d'Odin. Des assertions si positives veulent être accompagnées de preuves. L'au-:
 teur les répand. Depuis les antiques « sagas » de Norvège, jusqu'aux archives du département de la
 Gironde, — en passant par le nobiliaire de Guyenne
-et par la Chronique rimée des anciens ducs de Normandie, — il a fouillé tous les cartons. et puisé à
+et par la Chronique rimée des anciens ducs de [p. 309] Normandie, — il a fouillé tous les cartons. et puisé à
 toutes les sources: il nous ouvre tout son trésor: il
 accumule les indices et les notes au bas des pages.
 dresse par périodes le tableau des alliances et mésalliances de la famille.
@@ -7583,7 +7583,7 @@ Gobineau ne descendent point du pirate Ottar Jarl,
 (1) Ottar Jarl, 8. — (Mathieu de Gournay: suite).
 
 la vie et les prophéties du comte de Gobineau
-il le jure! Et sur cette belle découverte, il jette le
+[p. 310] il le jure! Et sur cette belle découverte, il jette le
 
 livre de colère...
 
@@ -7612,7 +7612,7 @@ semblable toute sa vie au Michel-Ange de La Renaiïssance, il voulut « saisir l
 
 (2) Voir Seconde Causerie, page
 
-anfractuosités à la fois et escalader ses sommets
+[p. 311] anfractuosités à la fois et escalader ses sommets
 en se cramponnant « à ce qu'ils lui présentaient de
 points d'appui ». Et il fut réaliste, au sens scolastique, en ce que, — vaincu comme doit l'être tout
 homme dans cette lutte de l'esprit et de la nature, —
@@ -7646,7 +7646,7 @@ donné de cette étude une excellente analyse. (Graf Gobineau,
 pages 168 et suivantes).
 
 la vie et les prophéties du comte de Gobineau
-passais ma vie entre le travail et l'exaspération des
+[p. 312] passais ma vie entre le travail et l'exaspération des
 efforts. »
 
 L'Histoire d'Ottar Jarl représente un de ces.
@@ -7674,7 +7674,7 @@ Sur ces premiers temps de leur intimité, il nous:
 transmet ce souvenir:
 
 Gobineau venait de terminer la Valkyrie, un de ses plus
-beaux bustes. Les regards enflammés de la Valkyrie plongent autour du Walhalla. Peut-être appelle-t-elle Ottar
+beaux bustes. Les regards enflammés de la Valkyrie [p. 313] plongent autour du Walhalla. Peut-être appelle-t-elle Ottar
 
 L'histoire de ce héros du Nord, qu'il honoraït comme le
 chef de ses ancêtres, absorbait alors Gobineau.
@@ -7707,7 +7707,7 @@ Arthur Gobineau, von Philipp von Hertefeld (signature du prince
 d'Eulenburg, qui est prince d'Eulenburg et Hertefeld).
 
 la vie et les prophéties du comte de Gobineau
-peut-être aussi me permettrez-vous d'écarter cette
+[p. 314] peut-être aussi me permettrez-vous d'écarter cette
 interprétation trop simple: son moindre défaut, à
 mon sens, serait d'impliquer, chez le théoricien des
 « mélanges » de sang, une foi excessive dans la vertu
@@ -7729,7 +7729,7 @@ désigner Ottar Jarl comme « le plus précieux de ses
 précieux ancêtres ». Car, en ce pirate, tel du moins
 qu'il reconstituait sa figure, — il imaginaït découvrir les trois dominantes préférées de sa propre
 
-nature: savoir, l'activité d'esprit, la patience
+[p. 315] nature: savoir, l'activité d'esprit, la patience
 obstinée, et la passion de l'indépendance. (1)
 
 Ainsi, il tenait fortement deux anneaux de la!
@@ -7763,7 +7763,7 @@ trois, dans la plupart de ses descendants, etc. »
 (3) Paroles recueillies au Collège de France.
 
 la vie et les prophéties du comte de Gobineau
-idole, le symbole le plus sacré de la race, et il fut reconnu
+[p. 316] idole, le symbole le plus sacré de la race, et il fut reconnu
 que l'on avait le devoir constant de lui sacrifier la vie des
 autres et la sienne propre.
 Ce dieu exigeant était une ligne rouge, noire, blanche ou
@@ -7798,7 +7798,7 @@ de Ragnar Lodbrog et de ses pareïls; on y sentait Le besoin
 possible. Les populations gallo-romaines et slaves n'ont
 Jamais su ce que c'était, et ne connurent du blason que les
 
-apparences décoratives, sans en comprendre ce que les races
+[p. 317] apparences décoratives, sans en comprendre ce que les races
 nobles imaginèrent seules d'y placer, le signe essentiel de
 leur grande invention: l'Honneur. (1)
 
@@ -7828,7 +7828,7 @@ La haute idée de sa valeur personnelle, le goût d'isolement
 qui en est la suite, dominent absolument sa pensée et inspirentses institutions. L'esprit d'association nesaurait donc
 
 la vie et les prophéties du comte de Gobineau
-lui être familier. Il sait y échapper jusque dans la vie militaire; car chez lui cette organisation n'est que l'effet d'un
+[p. 318] lui être familier. Il sait y échapper jusque dans la vie militaire; car chez lui cette organisation n'est que l'effet d'un
 contrat passé entre soldat et legénéral, abstraction faite des
 autres membres de l'armée. Très avare de ses droits et de
 ses prérogatives, il n'en fait jamais l'abandon, non pas
@@ -7858,7 +7858,7 @@ pas à nommer, en passant, le roi des Français: « cet
 (1) Essai, VI, 3. — (Capacité des races germaniques nalives).
 
 (2) Ottar Jarl, 6. (XZ siècle): « Pour ses terres normandes,
-[Hugues] relevait de l'échiquier de Rouen; pour celles du Beauvoi-
+[Hugues] relevait de l'échiquier de Rouen; pour celles du [p. 319] Beauvoi-
 
 La famille scandinave pousse des branches en
 Normandie et en Angleterre. Mais, en France, les
@@ -7894,7 +7894,7 @@ les vrais traîtres ce furent les rois; üls restèrent les plus forts et
 jetèrent leur vice sur La tombe des vaincus. »
 
 la vie et les prophéties du comte de Gobineau
-resserrés dans un petit canton anglais, contraints à s'accommoder de façon à y vivre ou réduits à aller mourir de
+[p. 320] resserrés dans un petit canton anglais, contraints à s'accommoder de façon à y vivre ou réduits à aller mourir de
 faim dans un exil sans gloire. Ils étaient donc absolument
 soumis à l'action d'un milieu qui leur imposait l'obéissance.
 
@@ -7924,7 +7924,7 @@ En France, la société civile ne suit pas dans ses développements un mouvement
 d'interroger, non le sens littéral, mais le sens symbolique d'Ottar
 Jarl.
 
-diversité du sang y est considérablement plus grande qu'en
+[p. 321] diversité du sang y est considérablement plus grande qu'en
 Angleterre; les conflits sont de tous les genres et de tous
 les jours; les intérêts contendants ne prennent pas de
 repos, et aussitôt que le sang germanique, qui faisait marcher le tout d'un pas à peu près égal dans la grande eivilisation des xr°, xi° et xu° siècles, commence à se perdre,
@@ -7952,7 +7952,7 @@ plus féodalement parmi les possesseurs de la terre et leurs
 (1) Ottar Jarl, 3. — (Ottar Jarl et les siens. — Suite des considérations précédentes).!
 
 la vie et les prophéties du comte de Gobineau
-tenanciers: c'étaient des aventuriers sortis de la plus basse
+[p. 322] tenanciers: c'étaient des aventuriers sortis de la plus basse
 origine qui, dans bien des cas, portant des éperons d'or,
 sintitulant chevaliers et prenant d'assaut ou par surprise
 les châteaux, les manoirs grands et petits, installaient,
@@ -7983,7 +7983,7 @@ et pourquoi la société française, à dater du milieu du
 xiv° siècle, avait commencé à revêtir une physionomie
 tout à fait inconnue jusqu'alors. Cette noblesse ainsi faite
 
-plaisait plus aux rois et à leurs conseillers que l'ancienne,
+[p. 323] plaisait plus aux rois et à leurs conseillers que l'ancienne,
 et à juste titre. Sa vraie patrie, c'était la cour, c'était le
 camp, c'était là où l'on s'amusait. Elle était très propre à
 servir l'ambition des conquérants, car avec des phrases et
@@ -8016,7 +8016,7 @@ jour: « Je soupçonne Saint-Simon d'avoir lu Gobineau, sans l'avoir jamais nomm
 
 la vie et les prophéties du comte de Gobineau
 
-Et à l'appui de sa conjecture, il invoquait cette
+[p. 324] Et à l'appui de sa conjecture, il invoquait cette
 page des Mémoires:
 
 écrit Saint-Simon,
@@ -8044,7 +8044,7 @@ toute leur pureté honorable, cette « valeur cette
 « vertu ces « sentiments abâtardis chez une
 noblesse devenue « un peuple presque de la même
 
-sorte que le peuple même ». Juristes, marchands ou
+[p. 325] sorte que le peuple même ». Juristes, marchands ou
 soldats, ils sont gens d'humeur fort intraitable,
 jaloux de leurs franchises municipales, au point de
 dire à l'occasion: « Quand je comparais en justice
@@ -8073,7 +8073,7 @@ sa noblesse pût paraître suspecte à un rigoriste tel
 (2) L'Action francaise, 17 décembre 1904.
 
 la vie et les prophéties du comte de Gobineau
-que le duc de Saint-Simon, — serait reçu comme
+[p. 326] que le duc de Saint-Simon, — serait reçu comme
 « vrai noble » par l'école « traditionniste » contemporaine. Car il descendait, sans conteste, d'excellents bourgeois de Gascogne, qui, « s'étant élevés
 à une situation considérée surent s'y maintenir.
 Du quinzième au dix-huitième siècle, ces fiers
@@ -8094,7 +8094,7 @@ connue des églises et la plus dégagée du respect des morts.
 
 Le bourg d'Izon est construit à peu près en équerre. Ses
 deux rues principales viennent se toucher à angle droit sur
-le côté de Saint-Martin, et elles sont larges proportionnellement, bordées d'autant de jardins que de maisons, et, pour
+le côté de Saint-Martin, et elles sont larges [p. 327] proportionnellement, bordées d'autant de jardins que de maisons, et, pour
 ce motif, bien en verdure, rustiques et, dans la saison, fleuries. À partir de l'époque où Étienne épousa Françoise de
 Massip, il est peu d'habitations dans cette place qui n'aient
 été acquises, possédées, vendues, échangées, par des Gobineau. Mais la dernière résidence de ceux-ci a été cette
@@ -8125,7 +8125,7 @@ libertés. Le titre de syndic ou grand-syndic d'Ison vint aux
 
 la vie et les prophéties du comte de Gobineau
 
-C'est ainsi que les Gobineau devinrent comtes.
+[p. 328] C'est ainsi que les Gobineau devinrent comtes.
 
 Leur noblesse résultait donc, non d'un parchemin,
 mais, Ce qui vaut mieux, d'une bonne situation
@@ -8148,7 +8148,7 @@ bas tentaient les hôtes. On y trouvait M. de Gobineau fumant son narghileh; mai
 de la causerie, il ne manquait pas de le laisser
 éteindre. Son fidèle Honoré Michon accourait pour
 
-le rallumer. C'était un chrétien de Syrie, ancien
+[p. 329] le rallumer. C'était un chrétien de Syrie, ancien
 drogman de M. de Gobineau à Téhéran. Avec le
 temps, le drogman était devenu cuisinier. Honoré
 Michon n'avait pas son pareil pour préparer le
@@ -8175,7 +8175,7 @@ la comtesse de La Tour). — Dans la société de Stockholm, madame
 la comtesse de la Tour, le comte Zaluski et M. de Gobineau, portaient ce surnom: les trois calenders.
 
 la pie et les prophéties du comte de Gobineau.
-était née Brimont, et Française. Elle peignait. M. de
+[p. 330] était née Brimont, et Française. Elle peignait. M. de
 Gobineau était sculpteur. Ces goûts d'art les rapprochèrent. En janvier 1876, M. de Gobineau lui
 dédia sa Renaissance.
 Dans le même temps, il travaillait à son grand
@@ -8202,7 +8202,7 @@ vivant, que la première partie de son poème. (Librairie des Bibliophiles, 1876
 (2) Stockholm, lettre du 5 septembre 1876. — Le texte de ces
 lettres au prince d'Eulenburg est donné en allemand dans les
 
-Amadis. Peut-être ce jour viendra-t-il? — Réservons l'avenir.
+[p. 331] Amadis. Peut-être ce jour viendra-t-il? — Réservons l'avenir.
 
 Tandis qu'il écrivait ce poème, si riche d'idées et
 de génie épique, selon ses quatre amis, M. de Gobineau sentait redoubler son admiration pour Richard
@@ -8220,7 +8220,7 @@ Lettre au prince d'Eulenburg, en date de Stockholm, 5 septembre 1856.
 (2) Voir Première Causerie, pages 24 et suivantes.
 
 la vie et les prophéties du comte de Gobineau
-semaines à Stockholm, pour y attendre son successeur. (1) Mis à la retraite, M. de Gobineau s'exila
+[p. 332] semaines à Stockholm, pour y attendre son successeur. (1) Mis à la retraite, M. de Gobineau s'exila
 de France, et vint se fixer à Rome.
 
 Le comte de Basterot, son biographe, écrit à ce
@@ -8254,7 +8254,7 @@ patriote ». (3) Dureste, il avait de lugubres prophé-
 
 d'Eulenburg (Bayreuther Blälter, IX, 5): « Vous m'amusez avec
 
-ties sur le sort de toute l'Europe, annonçait sa
+[p. 333] ties sur le sort de toute l'Europe, annonçait sa
 disparition prochaine sous des flots sauvages de
 Russes et de Jaunes, et se plaisait à concentrer son
 pessimisme dans cette formule:
@@ -8298,7 +8298,7 @@ Gobineau écrivit, en 1881, à la demande de Richard Wagner. Après
 ,
 
 la vie et les prophéties du comte de Gobineau
-Passant des journées entières à son atelier de
+[p. 334] Passant des journées entières à son atelier de
 sculpture (1) ou à sa table de travail, M. de Gobineau continuait son Amadis, traduisait le Koushnameh, projetait une autobiographie. IL aimait le
 travail, et pourtant le mettait au second plan dans
 une vie heureuse. — L'amour, dit une de ses lettres,
@@ -8325,7 +8325,7 @@ reine Marguerite d'Italie. M. de Gobineau, sculpteur, eut un instant une joie tr
 de la duchesse Melzi. Sa maquette fut préférée. Mais des intrigues:
 lui firent retirer la commande.
 
-peu craint. Très galant envers les femmes, il ne
+[p. 335] peu craint. Très galant envers les femmes, il ne
 savait pas s'empêcher d'être parfois un peu hautain
 et sarcastique à l'égard des hommes. (1) Puis, ces
 élégants n'étaient pas tous en état de suivre ses discours. C'est sur quoi un jeune diplomate exprimait
@@ -8360,7 +8360,7 @@ me distraire. »
 lallemand par L. de Sampigny. Paris, Dujarric, 1904. — Page
 
 la vie et les prophéties du comte de Gobineau
-Quatre mois plus tard, mademoiselle de Schorn
+[p. 336] Quatre mois plus tard, mademoiselle de Schorn
 
 est elle-même menée, par Liszt, à l'atelier de M. de
 
@@ -8391,7 +8391,7 @@ comment la révélation de la pensée gobinienne inspira Religion et
 Art, Héroisme et Christianisme, les derniers écrits théoriques de
 Wagner. — Voir aussi Ernest Seillière, pages 355 et suivantes,
 
-On écoutait, on aimait beaucoup M. de Gobineau
+[p. 337] On écoutait, on aimait beaucoup M. de Gobineau
 à Wahnfried. Pourtant, on s'y séparait de lui sur
 des problèmes graves. Catholique, mais antichrétien, M. de Gobineau s'éloignait de Wagner,
 pour rejoindre à son insu la pensée de Nietzsche. (x)
@@ -8419,7 +8419,7 @@ dévouer pleinement sans obéir à aucune contrainte. » (Bayreuther
 (2) Das Leben Friedrich Nielzsche's, tome IL, page
 
 la vie et les prophélies du comte de Gobineau
-de lire et d'écrire, et lui ordonnèrent les eaux de
+[p. 338] de lire et d'écrire, et lui ordonnèrent les eaux de
 Gastein, où il se rendit, dans l'été 1882, en quittant Bayreuth.
 
 Au physique et au moral, il souffrait beaucoup.
@@ -8449,7 +8449,7 @@ eu d'elle un regard.
 (1) Lire la belle lettre de Stockholm, 12 juillet 1876, au prince
 d'Eulenburg, et le fragment dune lettre de Pise, 27 septembre 1859.
 
-— Votre excuse ?
+[p. 339] — Votre excuse ?
 
 — J'aime
 
@@ -8478,7 +8478,7 @@ quelques semaines en Auvergne. au château de Chaméane, chez madame la comtesse
 il quitta Chaméane pour se rendre à Pise; son ami
 
 la vie et les prophéties du comte de Gobineau
-le comte Sanvitale l'y attendait. Le 12 octobre
+[p. 340] le comte Sanvitale l'y attendait. Le 12 octobre
 il s'arrêtait à Turin, et descendit à l'hôtel Liguria.
 
 Voici le récit de la journée du 13 octobre, où il
@@ -8507,7 +8507,7 @@ sociales. Racontez cela à Liszt, et dites-lui que cette mort
 soudaine, dans un voyage que le comte Gobineau faisait
 de France à Rome, nr'a mise hors de moi! Je l'attendais déjà
 
-depuis quatre jours, et au lieu de venir ici, il est allé dans
+[p. 341] depuis quatre jours, et au lieu de venir ici, il est allé dans
 un monde meilleur! Je prie et j'ai fait dire des Messes pour
 lui! Vous pouvez vous figurer comme un autre événement
 possible de ce genre est devant mes yeux et m'effraie jusqu'au fond du cœur. La mort est belle, la mort est même

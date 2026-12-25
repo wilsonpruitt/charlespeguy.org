@@ -72,7 +72,7 @@ de la noblesse, et presque uniquement même des jeunes
 gens que l'on se préoccupa. Sauf quelques exceptions,
 c'est pour eux que furent ouverts et entretenus des
 
-voir absolu du clergé dans le choix des maîtres, dans
+[p. 8] voir absolu du clergé dans le choix des maîtres, dans
 la direction et dans la surveillance des écoles, qu'il se
 le soit attribué de lui-même ou que des édits royaux,
 comme l'édit de 1665, le lui aient officiellement reconnu;
@@ -102,7 +102,7 @@ Chanoiïne et Scholastique de l'Église d'Orléans, Chancelier
 de l'Université de ladite ville. Étant informé des bonnes
 vie, mœurs et capacité de la personne de Paul Voisin
 
-originaire de la paroisse de Villorceau.….. et qu'il professe
+[p. 9] originaire de la paroisse de Villorceau.….. et qu'il professe
 la Religion Catholique, Apostolique et Romaine, nous lui
 avons donné et donnons par ces présentes, pouvoir d'ouvrir
 et tenir une École de Garçons dans la Paroisse du dit
@@ -134,7 +134,7 @@ apprendre, avant toutes choses, d'obéir à Dieu, et ensuite
 , à leurs parents; leur enseigner les principes de la Foi,
 l'Oraison dominicale, la Salutation angélique, le Symbole
 
-des Apôtres, et les Commandémens de Dieu et de l'Église;
+[p. 10] des Apôtres, et les Commandémens de Dieu et de l'Église;
 et afin de rendre cette instruction facile, le Maître sera tenu
 d'avoir en son École un Tableau ou une Image représentant notre Seigneur crucifié, ou la Très-Sainte Vierge, #4
 devant laquelle, auparavant de commencer les Leçons,
@@ -171,7 +171,7 @@ l'Église, il les fera marcher deux à deux modestement.
 celui du Diocèse pour l'enseigner à ses Écoliers: il le leur
 féra répéter au moins trois fois la semaine, Il ne sera rien
 
-innové dans les Écoles de charité, dont l'usage est de le
+[p. 11] innové dans les Écoles de charité, dont l'usage est de le
 faire réciter tous les jours.
 7° Le Maître ne fera lire aucun livre, autre que les Usages
 du Diocèse, sans en avoir obtenu la permission par écrit:
@@ -207,7 +207,7 @@ Promoteur, pour y être pourvu.
 
 Jusqu'en 1880
 
-14° Aucun Maître ne logera chez lui des personnes diffa- A
+14° [p. 12] Aucun Maître ne logera chez lui des personnes diffa- A
 mées, ou de mauvaise réputation; il ne logera lui-même
 chez aucune de ces personnes, sous peine de destitution. À
 15° Si un Maître était marié, et que sa femme fût
@@ -242,7 +242,7 @@ notre absence, pour les faire renouveller.
 Ainsi donc, sous l'ancien régime, il existe seulement
 un petit nombre d'écoles destinées aux enfants du
 
-peuple; elles sont établies au hasard des fondations
+[p. 13] peuple; elles sont établies au hasard des fondations
 pieuses et peuvent disparaître sans éveiller aucun scrupule chez les gouvernants qui semblent presque les
 ignorer, et qui s'en remettent uniquement à l'Église du
 soin de les diriger et de les surveiller. Et cela se
@@ -276,7 +276,7 @@ ouvrit à Reims, en 1684, un « Séminaire de maîtres
 d'écoles » où devaient être formés des maîtres pour les
 districts de campagne.
 
-A Quelques années après, en 1691, de La Salle ouvrait
+[p. 14] A Quelques années après, en 1691, de La Salle ouvrait
 à Paris deux écoles et, en 1698, créait rue de Lourcine
 a un « séminaire urbain » pour la préparation des insti- Dre
 tuteurs de la ville. On enseignaït le catéchisme, SA
@@ -309,7 +309,7 @@ presque toutes les provinces « le triste sort{ » des insti+
 tuteurs et la nécessité d'y porter un remède efficace;:
 mais parmi les divers moyens préconisés pour « avoir
 
-de bons maîtres » ne figure jamais la préparation péda
+[p. 15] de bons maîtres » ne figure jamais la préparation péda
 gogique. Les instituteurs eux-mêmes ne semblent pas FER
 encore se rendre compte de la nécessité d'une prépa- nat
 ration spéciale, et proposent l'emploi de mesures
@@ -344,7 +344,7 @@ suivant la place qu'ils devraient occuper, en présence,
 des pasteurs et magistrats, c'est-à-dire officiers municipaux dans les villes et bourgs, échevins et syndices dans
 les villages, à iceux joints (si l'on veut) quatre des prin__ cipaux et notables habitants, et interrogés par experts
 
-connaisseurs. Il conviendrait encore que, parmi plu- de
+[p. 16] connaisseurs. Il conviendrait encore que, parmi plu- de
 sieurs concurrents, on n'eût égard qu'au talent et au
 mérite, sans autre préférence.
 « Qu'un maître une fois admis dans telle ville ou
@@ -368,7 +368,7 @@ jusqu'aux couches les plus profondes de la nation. Les
 nombreux projets de loi qu'ils ont déposés, les discussions animées et d'un caractère si élevé auxquelles
 ils ont pris part, les rapports remarquables à tant de
 
-titres qu'ils ont rédigés, les décrets enfin qu'ils ont
+[p. 17] titres qu'ils ont rédigés, les décrets enfin qu'ils ont
 rendus, sont les témoins irrécusables de leur volonté
 à cet égard. Malgré tous les soucis que leur donnaient
 la réorganisation intérieure du pays et la lutte soutenue
@@ -398,7 +398,7 @@ D'autres écoles normales, appelées dans le Décret
 Durant la période révolutionnaire et la réaction qui
 la suivit, il ne fut plus question des Écoles normales et,
 
-par conséquent, de la préparation des institut eurs. Ce
+[p. 18] par conséquent, de la préparation des institut eurs. Ce
 ne sera que treize ans plus tard, lors de la réorgani
 Le sation de l'Université, que l'idée en sera reprise, mais
 sous une forme très différente.
@@ -427,7 +427,7 @@ nation des rares instituteurs qui exercent. Cependant,
 on peut établir qu'ils sont, ou élus par l'assemblée
 des pères de famille, ou choisis par l'autorité ecclésiastique.
 
-L'élection est la règle jusqu'au Consulat, en 1802; le
+[p. 19] L'élection est la règle jusqu'au Consulat, en 1802; le
 Les instituteurs sont choisis par les pères de Ne
 famille, ou ceux qui en tiennent lieu, sur une liste de
 « 24°.. es » candidats reconnus éligibles par une commission
@@ -446,7 +446,7 @@ Jusqu'en 1808, la loi du 11 floréal an reste en:
 impérial du 17 mars 1808, portant organisation de
 - VUniversité, les instituteurs doivent être munis de
 
-l'autorisation d'exercer délivrée par le Grand-Maître de
+[p. 20] l'autorisation d'exercer délivrée par le Grand-Maître de
 l'Université sur la présentation du recteur de l'Académie. L'autorisation peut toujours leur être retirée.
 — Sous LA RESTAURATION
 
@@ -475,7 +475,7 @@ d'arrondissement sur la présentation du conseil municipal, après avis du comit
 1833). Cependant les instituteurs ne sont installés
 qu'après avoir reçu l'institution du ministre (Ordonnance du 16 juillet 1833).:
 
-RASE INTRODUCTION
+[p. 21] RASE INTRODUCTION
 — Sous LA SECONDE RÉPUBLIQUE
 
 l'ordonnance du 16 juillet 1833 restent en vigueur
@@ -511,7 +511,7 @@ Jusqu'en 1854, les instituteurs sont nommés selon les
 prescriptions combinées de la loi du 15 mars 1850 et du
 décret du 9 mars 1852.
 
-A partir de cette époque, la nomination est faite par
+[p. 22] A partir de cette époque, la nomination est faite par
 le préfet, avec l'autorité du ministre de l'instruction -
 publique et sur le rapport de l'inspecteur d'académie
 À La nomination des instituteurs et des institutrices
@@ -536,7 +536,7 @@ officiels qui exige la production d'un diplôme (article 3);
 mais il ne fait pas mention de la manière dont ce
 : diplôme est obtenu et délivré, et il faut aller jusqu'en
 
-1816 pour trouver une réglementation uniforme et
+1816 [p. 23] pour trouver une réglementation uniforme et
 
 À précise se rapportant à l'examen pour l'obtention du BASES
 
@@ -568,7 +568,7 @@ améliorations que, graduellement, la troisième République a introduites dans 
 primaire; c'est même le titre de gloire, qu'avec infiniment de raison, elle invoque et revendique avec le plus
 d'énergie. Comme les hommes de la Révolution, comme
 
-les hommes de 1848, comme tous les hommes épris de
+[p. 24] les hommes de 1848, comme tous les hommes épris de
 liberté enfin, et parce qu'ils savaient bien tous les dangers
 de l'ignorance dans un pays de suffrage universel,
 vivant sous un régime démocratique, les républicains
@@ -602,7 +602,7 @@ la fois, d'un seul coup, par une même loi d'ensemble,
 politiques ou financières, devant les résistances désespérées des partis réactionnaires et du clergé ligués en
 cette circonstance, devant l'hostilité des uns, devant la
 
-pusillanimité des autres (les coreligionnaires politiques,
+[p. 25] pusillanimité des autres (les coreligionnaires politiques,
 républicains sincères, mais qui trouvaient que l'on allait
 trop vite, et qui, redoutant de ne pas être suivis par
 leurs électeurs, préféraient temporiser), il fallut sérier
@@ -637,7 +637,7 @@ surprenant que, dans l'application, aient apparu des
 
 . difficultés insoupçonnées tout d'abord, causes d'hésita2ù Naudy. — a
 
-tions et de tiraillements dans l'exécution, d'abandons
+[p. 26] tions et de tiraillements dans l'exécution, d'abandons
 regrettables de prescriptions essentielles, de diverRe gences d'interprétation nuisibles à plus d'un titre ‘et
 ne toujours préjudiciables à la marche normale des ser
 vices, et surtout d'omissions étranges, de lacunes, dont
@@ -665,7 +665,7 @@ lui sont personnelles. C'est ainsi qu'il réclame d'abord:
 une amélioration convenable de sa situation matérielle,
 amélioration devenue urgente par suite de l'augmentation ininterrompue des conditions de la vie, et qui lui
 permit de tenir le rang que ses fonctions élargies
-imposent. Plus encore, il souhaite un changement prode sa situation morale, qui ne correspond plus au ni
+imposent. Plus encore, il souhaite un changement [p. 27] prode sa situation morale, qui ne correspond plus au ni
 sentiment qu'il a de sa dignité personnelle, ni du rôle
 considérable qu'il joue dans la société actuelle,
 Pour toutes ces raisons essentielles, et pour d'autres
@@ -692,7 +692,7 @@ d'une loi nouvelle, bien homogène d'esprit et de texte,
 et tenant compte avant tout des besoins présents; d'une
 loi organique, et qui marque; d'une loi qui constitue une
 
-tentative sérieuse vers les progrès entrevus; d'une loi
+[p. 28] tentative sérieuse vers les progrès entrevus; d'une loi
 enfin dont puissent être fiers les Républicains; qui puisse
 recueillir les suffrages de la nation tout entière, parce
 qu'elle sera animée d'un soufle puissant de liberté et
@@ -723,7 +723,7 @@ même malgré eux, de l'importance de l'éducation populaire, n'ont-ils pas fait
 qui, depuis, ont suffi pour caractériser leurs doctrines
 gouvernementales; et pour ne citer que la plus connue,
 la plus néfaste, et qui cependant trouve encore son
-application en quelque article, qui ignore la signification et la répercussion de la loi du 15 mars 1850?
+application en quelque article, qui ignore la [p. 29] signification et la répercussion de la loi du 15 mars 1850?
 Quant aux lois de la troisième République, le caractère
 et la portée en sont trop connus pour qu'il soit besoin
 d'insister. Mais elles datent déjà de trente années, et
@@ -754,7 +754,7 @@ ses formes, lui manque encore en grande partie; que
 l'instruction seule lui fournira les moyens de l'acquérir;
 de prouver qu'il peut être l'égal, souvent aussi le supérieur de ceux qui, jusqu'à ce jour, l'ont tenu éloigné du
 
-banquet, l'ont obligé à se tenir confiné dans srangs
+[p. 30] banquet, l'ont obligé à se tenir confiné dans srangs
 et dans les occupations secondaires. Ilne veutpasêtre
 tout, non, mais il veut être l'égal de tous. Que lony
 prenne garde, aucun obstacle ne le rebutera, aucun
@@ -781,7 +781,7 @@ successivement l'examen des diverses parties dont se
 compose le problème qu'il convient de résoudre, problème dont, nous le répétons encore, l'urgence devient …
 chaque jour plus manifeste et plus pressante,;
 
-Considérons d'abord les grandes lignes de l'organi- A
+[p. 31] Considérons d'abord les grandes lignes de l'organi- A
 sation administrative du service.; LORS
 Actuellement, cette organisation comporte autant
 d'unités générales que de départements; ce sont les HAT
@@ -800,7 +800,7 @@ instituteurs et celui des institutrices; elles sont généralement installées a
 professeurs dont le plus grand nombre proviennent des
 deux écoles normales primaires supérieures de Saint-.
 
-Cloud et de Fontenay-aux-Roses, créations de Jules “2
+[p. 32] Cloud et de Fontenay-aux-Roses, créations de Jules “2
 Ferry.
 Il y a quelques exceptions à ces règles générales;
 ainsi, un certain nombre d'arrondissemenis et de
@@ -825,7 +825,7 @@ l'enseignement secondaire, pour des motifs qui n'ont
 rien de commun avec les exigences du service. Ce n'est
 un mystère pour personne que les raisons de santé et
 les influences politiques (pour ne parler que de ces
-deux ordres d'idées) déterminent les choix de l'Administration supérieure, représentée en l'espèce par le
+deux ordres d'idées) déterminent les choix de [p. 33] l'Administration supérieure, représentée en l'espèce par le
 Directeur de l'enseignement primaire au Ministère de
 . l'Instruction publique.
 
@@ -854,7 +854,7 @@ Administration supérieure) que l'on compterait ceux
 qui, désignés stagiaires, n'ont pas reçu l'investiture
 définitive et ont été replacés dans les cadres des lycées.
 
-Et c'est ce chef, à qui tout est inconnu de l'enseignela solution du problme” à
+Et c'est ce chef, à qui tout est inconnu de l'enseignela solution du problme” [p. 34] à
 ment primaire, qui peut-être ne le comprendra jamais
 à ou ne l'aimera jamais, qui se dégage diflicilement, ainsi
 que la pratique le démontre, des préventions de son
@@ -886,7 +886,7 @@ le bien conduire, la loi impose en outre l'obligation de
 s'occuper de l'enseignement secondaire dans le même
 département.
 
-Bien que singulièrement effacé et limité presque à
+[p. 35] Bien que singulièrement effacé et limité presque à
 transmission de la paperasserie administrative, ce;
 second rôle le distrait néanmoins de ce qui devrait être
 son unique et constante préoccupation. D'aucuns s'imaLe ginèrent longtemps qu'il le grandissait; nous voulons:
@@ -917,7 +917,7 @@ la vraie discipline, la discipline libérale, intelligente et
 féconde, disparaisse! Et pour tout dire, car il faut tout
 dire, que l'anarchie ait envahi cet important service!
 
-N'est-ce pas, en effet, une situation anarchique, que REA
+[p. 36] N'est-ce pas, en effet, une situation anarchique, que REA
 celle résultant de l'application, dans les différentes
 circonscriptions d'un même département, de mesures
 diverses et souvent contradictoires? Alors que, dans
@@ -950,7 +950,7 @@ place le personnel mis sous son autorité de contrôle (je
 dis bien: autorité de contrôle et seulement autorité de
 contrôle) dans cette triste, pénible et préjudiciable
 
-alternative, ou de mal juger de son chef le plus élevé,
+[p. 37] alternative, ou de mal juger de son chef le plus élevé,
 — ou de désobéir à son chef le plus immédiat, d'encourir te
 son ressentiment et d'en avoir à supporter les risques,;
 puisque c'est ce dernier qui est le facteur premier et
@@ -981,7 +981,7 @@ d'application opportune. On ne se grandit jamais, à
 vouloir s'arroger des droits que l'on ne tient ni de la
 loi, ni de la nature de ses fonctions. Chacun à son
 
-rang et à sa place; c'est ainsi que, par l'exemple,
+[p. 38] rang et à sa place; c'est ainsi que, par l'exemple,
 s'indique le devoir commun. et
 Et que penser également des quelques Inspecteurs
 d'Académie qui, de leur propre autorité, contrairement
@@ -1011,7 +1011,7 @@ recrutement, de l'adaptation à ce milieu tout spécial?
 En tout cas, ce ‘sont des exceptions et, pour si honorables qu'elles soient, comme toutes les exceptions,
 elles justifient la règle.
 
-Oui, j'entends bien: peut-on dire qu'un recrutement LE
+[p. 39] Oui, j'entends bien: peut-on dire qu'un recrutement LE
 soit aussi défectueux, qui nous a donné M. Gréard?
 celui que Jules Ferry, aux applaudissements de tout un
 congrès, aux applaudissements de tous les primaires, a
@@ -1048,7 +1048,7 @@ mérites et l'estime en laquelle le plus grand nombre
 
 méritent d'être tenus. — Mais ce qu'il faut, c'est que
 
-les titres, si élevés sgient-ils, ne suffisent pot Rex.
+[p. 40] les titres, si élevés sgient-ils, ne suffisent pot Rex.
 . obtenir cette situation, et qu'avant d'en avoir onneur
 et la charge on en ait montré l'aptitude, ou onenait
 3 au moins la connaissance parfaite, par la
@@ -1075,7 +1075,7 @@ les écoles normales devraient suffire à assurer le recru-
 n'en est pas ainsi, et une bonne partie du personnel est
 ; pris parmi des candidats non préparés directement à
 
-je leurs fonctions et munis simplement du Brevet élémentaire ou du Brevet supérieur de capacité.
+[p. 41] je leurs fonctions et munis simplement du Brevet élémentaire ou du Brevet supérieur de capacité.
 Deux causes expliquent cette situation regrettable.
 La première vient de ce qu'étant dans l'impossibilité
 de prévoir d'une façon certaine le chiffre auquel devra
@@ -1104,7 +1104,7 @@ pourraient faire naître et exploiter en vue de leurs
 intérêts électoraux.
 Et il n'est pas rare de rencontrer dans tous les départements des maîtres et des maîtresses qui ont été
 
-nommés grâce à l'appui de personnages politiques, "3
+[p. 42] nommés grâce à l'appui de personnages politiques, "3
 après avoir échoué dans les concours d'entrée aux à
 écoles normales, bénéficiant ainsi des avantages que #4
 leur donne leur entrée prématurée dans le service.
@@ -1135,7 +1135,7 @@ qui font grand honneur à l'enseignement; maïs tous:
 vous diront la somme de travail et d'énergie qu'ils ont
 dû fournir pour se former ainsi seuls, sans directions
 
-préalables, à l'exercice d'une profession hérissée de
+[p. 43] préalables, à l'exercice d'une profession hérissée de
 
 tant de diflicultés, et pour acquérir l'expérience néces-
 
@@ -1173,7 +1173,7 @@ de douloureuses rancœurs?
 les progrès réalisés, se trouve encore aujourd'hui justifiée cette affirmation de M. Léon Bourgeois: « Le corps
 
 la solution du problème
-des maîtres de l'enfance renferme en soi une force
+[p. 44] des maîtres de l'enfance renferme en soi une force
 immense. Que ne ferait-il pas, si l'on pouvait lui
 donner une âme! Et cette âme, qu'est-ce autre chose
 qu'une doctrine commune?. »
@@ -1208,7 +1208,7 @@ traversé toutes nos révolutions, prouvant, avec sa
 vitalité, la haute valeur de la conception qui l'a fait
 naître, et tellement nécessaire, que ses ennemis les
 
-plus déclarés n'ont pas osé en tenter la suppression,
+[p. 45] plus déclarés n'ont pas osé en tenter la suppression,
 même aux heures où toute liberté semblait compromise.
 ven « Ce sont les écoles normales, dont M. Guizot, leur
 véritable fondateur, a pu dire dans l'exposé des motifs
@@ -1237,7 +1237,7 @@ privées peuvent seuls mesurer la différence profonde
 qui existe entre ces dernières et les écoles publiques;
 
 une incise RÉ.
-savoir à quel point, dans la plupart, l'enseignementest À
+[p. 46] savoir à quel point, dans la plupart, l'enseignementest À
 mécanique, livresque et routinier; comment l'éducation
 est énervée, toùte de compromissions et de surface, en;
 raison des ménagements à garder vis-à-vis de la clientèle payante.
@@ -1270,7 +1270,7 @@ C'est au prêtre, au pasteur, au rabbin ou à l'iman, et
 à lui seul, qu'il appartient d'instruire les enfants dans
 la religion, si tel est le désir de leurs parents; et ce
 
-doit toujours être à l'église, au temple, à la synagogue
+[p. 47] doit toujours être à l'église, au temple, à la synagogue
 ou à la mosquée que cet enseignement doit être donné,
 et jamais à l'école; les croyants devraient apprécier le
 sentiment qui nous fait parler ainsi.
@@ -1305,7 +1305,7 @@ Où donc, dans quel milieu, les grands réformateurs
 de notre enseignement public, de notre pédagogie
 
 une incise
-primaire, ont-ils puisé les éléments de leurs convictions?
+[p. 48] primaire, ont-ils puisé les éléments de leurs convictions?
 Pense-t-on, pour mentionner seulement le plus autorisé,
 aujourd'hui disparu, que M. Gréard, lorsqu'il fut placé
 à la tête de l'enseignement primaire du département de
@@ -1339,7 +1339,7 @@ mérites; que de rendre obligatoires pour tous des
 mesures qui, au fond, peuvent être très sages et de
 grande valeur, mais qui, néanmoins, surprenant tout le
 
-monde, s'adressant à des maîtres souvent persuadés
+[p. 49] monde, s'adressant à des maîtres souvent persuadés
 2 qu'elles concourront à des fins toutes contraires à celles
 Se que l'on promet, hésitent, tâtonnent, parfois se rebutent devant les difficultés de détail, et font finalement
 échouer la réforme, non par hostilité, non par incapacité, mais uniquement parce qu'ils sont des hommes,:
@@ -1375,7 +1375,7 @@ Dans l'enseignement privé, au contraire, les tentatives
 peuvent être plus hardies, parce que leur échec, si échec
 
 une incise
-il y n'a pas la même répercussion, la même extension..
+[p. 50] il y n'a pas la même répercussion, la même extension..
 Il est tout personnel, limité à une seule école, à un
 milieu isolé. Et ces tentatives, quelque imparfaites et
 osées qu'elles soient dans leur conception générale et
@@ -1405,7 +1405,7 @@ de l'avènement de la démocratie? Seul, aux moments
 les plus sombres de notre histoire contemporaine, et
 spécialement sous l'Empire, alors qu'aucune parole
 
-4 librene devait plus se faire entendre, il pouvait élever
+4 [p. 51] librene devait plus se faire entendre, il pouvait élever
 les enfants dans haine de la tyrannie, dans l'amour
 de la liberté; il n'a pas failli à cette noble mission; ce:
 ; n'est pas à nous à l'oublier. RIRES
@@ -1438,7 +1438,7 @@ pour tout dire, lui montrerait le chemin qui conduit à
 la victoire?
 Non, vraiment, le monopole est une arme trop dange5x;
 
-use reuse, une arme à deux tranchants, avec laquelle peut
+[p. 52] use reuse, une arme à deux tranchants, avec laquelle peut
 se blesser et se tuer celui qui veut s'en servir. Ale
 4 réflexion, les vrais hommes de liberté, les vrais répu>
 blicains, les vrais prévoyants ne peuvent-en vouloir.
@@ -1470,7 +1470,7 @@ dire que les jeunes gens et les jeunes filles qui y sont
 admis au concours, sont astreints à revoir, dans tout
 son complet développement, pendant trois ans, le pro-:
 
-gramme des matières d'enseignement sur lesquelles
+[p. 53] gramme des matières d'enseignement sur lesquelles
 porteront, à la fin de leurs études, les épreuves des
 , Lis examens du Brevet supérieur de capacité, et, qu'en
 Dir même temps, ils reçoivent les directions pédagogiques
@@ -1502,7 +1502,7 @@ plus étendue? équivalente au moins à celle que doivent
 posséder les candidats au Brevet supérieur?
 
 la solution du problème
-À Jusqu'à ces dernières années, encore, ce souhait
+[p. 54] À Jusqu'à ces dernières années, encore, ce souhait
 n'aurait pu recevoir satisfaction, puisqu'il n'existait
 pas un nombre suflisant d'écoles où ils pussent acquérir
 cette instruction. Maïs, maintenant, étant donné les
@@ -1528,7 +1528,7 @@ culture, les grandes questions d'ordre littéraire, historique, géographique et
 professeurs spéciaux, mais principalement en vue du
 bénéfice qu'en peut retirer le développement de l'intelligence et la formation du jugement; on apprendrait,
 
-een somme, à étudier, à fouiller une question, ainsi
+[p. 55] een somme, à étudier, à fouiller une question, ainsi
 qu'on le fait dans les différentes Facultés.
 Mais, ce qui constituerait l'originalité propre des
 écoles normales, ce qui en' serait la caractéristique et
@@ -1557,7 +1557,7 @@ de l'enfance.
 
 vie : à - ; :
 
-Les écoles primaires élémentaires d'app ication, dites
+[p. 56] Les écoles primaires élémentaires d'app ication, dites
 me. écoles annexes, qui sont actuellement jointes à chaque;
 école normale, dans les locaux mêmes des écoles nor
 males, disparaîtraient. Elles présentent toujours, en;
@@ -1594,7 +1594,7 @@ prouver qu'ils ont tous reçu et acquis une somme suff- Si
 
 sante de connaissances générales,.
 
-La durée des études serait de deux années. A la fin
+[p. 57] La durée des études serait de deux années. A la fin
 . A de chaque année, tous les élèves, indistinctement, élèves
 boursiers et élèves payants, subiraient un examen
 PES À portant sur toutes les matières, sans exception, et non
@@ -1621,7 +1621,7 @@ normaliennes.
 En outre, dans chaque école normale, seraient organisés des cours spéciaux pour la préparation des futures
 
 la solution du problème
-maîtresses des écoles maternelles. L'organisation toute.
+[p. 58] maîtresses des écoles maternelles. L'organisation toute.
 particulière de ces établissements, la clientèle qui les
 - fréquente, le but qui leur est assigné, tout enfin, exige
 un personnel tout spécial, ayant fait preuve d'aptitudes
@@ -1652,7 +1652,7 @@ bien ce que les écoles maternelles y ont perdu.
 Comme toutes les autres Facultés, les nouvelles
 Facultés primaires, les écoles normales, seraient des
 
-externats. La mesure qui eût été prématurée et dange-
+[p. 59] externats. La mesure qui eût été prématurée et dange-
 ; reuse même pour le recrutement des écoles normales,
 il y a vingt ans, serait aujourd'hui vue sans crainte et
 acceptée des familles qui se sont familiarisées avec
@@ -1691,7 +1691,7 @@ a la lourde charge de former les instituteurs, m'ait plus
 
 à les connaître dès qu'ils sont sortis d'entre ses mains.
 
-Iwa plus à les suivre, ni à savoir le parti qu'ils ontsu
+[p. 60] Iwa plus à les suivre, ni à savoir le parti qu'ils ontsu
 même pas à s'étonner si, après lui, ceux qui guident MA
 contrôlent désormais leurs efforts, le font selon les pri
 cipes les plus contraires à ceux qu'il leur avait exposés.
@@ -1722,7 +1722,7 @@ certains départements importants, dans la Seine entre
 autres, avec le grand nombre nécessaire de normaliens
 et de normaliennes, il pourrait être organisé des cours
 
-spéciaux pour les instituteurs et pour les institutrices.
+[p. 61] spéciaux pour les instituteurs et pour les institutrices.
 Le directeur départemental pourrait être alors assisté
 d'un sous-directeur à qui serait spécialement réservée
 la direction du personnel féminin. Les mêmes règles
@@ -1753,7 +1753,7 @@ enseignant primaire a été la victime. C'est ainsi, c'est
 par suite de cette ingérence, que toutes les influences
 
 la nomination
-politiques ont pénétré dans l'école, que tous les personnages politiques se sont faits les solliciteurs empressés
+[p. 62] politiques ont pénétré dans l'école, que tous les personnages politiques se sont faits les solliciteurs empressés
 des instituteurs, en attendant qu'ils devinssent ensuite
 leurs oppresseurs. On remplirait des volumes du récit
 des aventures étranges, parfois burlesques, mais le plus
@@ -1785,7 +1785,7 @@ convictions, leur commune tout entière pouvait être tenue
 pour un des remparts les plus solides de la République;
 toutes étaient devenues des remparts redoutables.
 
-Cependant, dans un coin, restait encore un maire,
+[p. 63] Cependant, dans un coin, restait encore un maire,
 LAN le maire d'une toute petite commune, à l'allure effacée,
 assez âgé, à demi courbé par les durs travaux des
 ce champs, et que l'habitude de la vie contemplative avait
@@ -1817,7 +1817,7 @@ de ce que M. le Maire venait de dire, il recommanda
 aussi au sous-préfet de lui adresser le plus tôt possible
 un rapport détaillé sur cette affaire.
 
-tes Quinze jours après, car la justice de M. le Préi fet était
+tes [p. 64] Quinze jours après, car la justice de M. le Préi fet était
 toujours expéditive, l'instituteur était déplacé sans,
 naturellement, avoir été averti de la mesure qui le.
 menaçait. Il y avait plus de vingt ans qu'il exerçait. A.
@@ -1849,7 +1849,7 @@ passé, les nécessités de l'heure présente, le souci de
 l'avenir. »
 Qui, en effet, n'a encore présentes à l'esprit, les
 
-paroles LE DéFFONARCS les plus considé- à
+[p. 65] paroles LE DéFFONARCS les plus considé- à
 É è pins du parti SUD à sou les époques, pour
 flétrir avec la plus grande indignation les pratiques de
 PER l'Empire et, parmi toutes, plus que toutes, bien au_ dessus de toutes, l'intervention des Préfets dans le «. domaine de l'instruction publique, dans l'administra-
@@ -1877,7 +1877,7 @@ en en défendant les principes, en élevant les jeunes
 générations dans le culte des idées de progrès, de justice et de liberté, en exposant même souvent pour eux,
 
 la solution du problème ire
-les élus, et pour la République, leur situation et celle
+[p. 66] les élus, et pour la République, leur situation et celle
 de leurs familles?
 Tous, les élus, ne se considéraient-ils pas comme les
 obligés de ces modestes et infatigables pionniers de
@@ -1907,7 +1907,7 @@ disparaître les préventions des habitants des campagnes
 contre les améliorations proposées à leurs habitudes
 surannées de culture, etc, etc... Et la liste pourrait
 
-2 ainsi s'allonger indéfiniment, sans que l'on puisse se
+2 [p. 67] ainsi s'allonger indéfiniment, sans que l'on puisse se
 
 vanter de n'y avoir pas fait d'omissions importantes,
 En un mot, toujours, lorsqu'il y a un progrès à réaliser,
@@ -1941,7 +1941,7 @@ d'enseignement primaire, de Saint-Cloud pour les jeunes
 gens et de Fontenay-aux-Roses pour les jeunes filles. Il
 se recrute, pour une autre part, parmi les instituteurs
 
-TE et les institutrices pourvus du brevet supérieur et
+TE [p. 68] et les institutrices pourvus du brevet supérieur et
 ne comptant un certain nombre d'années d'erere
 l'enseignement primaire; il est d'abord, généralement,
 Te accordé une délégation à ces derniers qui, ensuite, ne
@@ -1981,7 +1981,7 @@ De là, aussi, des tiraillements, des difficultés dans
 le service, des comparaisons parfois pénibles et toujours:
 regrettables pour le bon renom des écoles, parce
 
-qu'elles peuvent parvenir jusqu'aux élèves et même
+[p. 69] qu'elles peuvent parvenir jusqu'aux élèves et même
 au dehors.
 Les deux écoles normales supérieures d'enseignement primaire, sont des créations de la Troisième
 Le LEE République, des créations de Jules Ferry. Elles ont
@@ -2029,7 +2029,7 @@ Pécaut, son premier directeur, grâce à la valeur de son
 
 enseignement pédagogique, grâce, je puis dire, à son
 
-se apostolat, cette école a formé de toutes pièces, non
+se [p. 70] apostolat, cette école a formé de toutes pièces, non
 a seulement le personnel administratif et enseigna des
 écoles normales de filles, mais encore, et surtout,
 : San doit le dire, l'esprit même de ces établissements, qui
@@ -2062,7 +2062,7 @@ des établissements qui feraient double emploi et quiles
 priveraient, et qui les privent déjà, d'une partie de
 leur clientèle, peut-être la plus intéressante.
 
-sa Les professeurs qui enseigneraient dans les futures
+[p. 71] sa Les professeurs qui enseigneraient dans les futures
 
 écoles normales, devenues des Facultés primaires,
 
@@ -2101,7 +2101,7 @@ et d'Algérie ont des programmes d'enseignement iden-
 ; tiques, imposés ne varietur par l'Administration supérieure, après avis du Conseil Supérieur de l'Instruction
 C'est un abus et un réel danger. Un abus, parce
 que c'est, pour l'Administration centrale, s'arroger des
-prérogatives qui sont du ressort immédiat des adminisrations locales; un danger, parce que c'est mécon
+prérogatives qui sont du ressort immédiat des [p. 72] adminisrations locales; un danger, parce que c'est mécon
 
 Le naître de la sorte les besoins particuliers à chaque
 
@@ -2149,7 +2149,7 @@ aux besoins de l'enseignement: une seule Commission,
 
 ; siégeant à Paris, examine les candidats qui sont ensuite
 
-répartis dans les diverses régions de là France et des
+[p. 73] répartis dans les diverses régions de là France et des
 tes Colonies par le Directeur de l'enseignement primaire
 Se au Ministère de l'Instruction publique, agissant par
 délégation et sous l'autorité du Ministre.:
@@ -2181,7 +2181,7 @@ maria.
 
 la solution du problème
 
-Peu de temps après, il était nommé Inspecteur,
+[p. 74] Peu de temps après, il était nommé Inspecteur,
 encore dans la région méridionale, que réclamait toujours sa constitution demeurée délicate.
 
 : Jusque là, l'Administration, on le voit, avait rempli -
@@ -2217,7 +2217,7 @@ que des éloges, et qu'il convenait de lui ténioigner des
 sentiments de bienveillance et d'équité, en lui fixant un
 poste qui constituât, sinon un avancement, tout au
 
-moins une juste équivalence; et il citait un poste qui
+[p. 75] moins une juste équivalence; et il citait un poste qui
 
 aurait parfaitement convenu et qui était libre.
 
@@ -2257,7 +2257,7 @@ On s'est demandé à diverses reprises s'il était bon
 que les Inspecteurs primaires, comme aujourd'hui,
 
 la solution du problème
-comme toujours, aient leur résidence au chef-lieu même
+[p. 76] comme toujours, aient leur résidence au chef-lieu même
 de leur circonscription qui, dans la généralité des cas,
 à. est l'arrondissement, ou, au contraire, s'il ne serait pas te
 LE préférable qu'ils résident tous au chef-lieu du département, près de leur chef immédiat (aujourd'hui l'Inspec-
@@ -2289,7 +2289,7 @@ dans le même poste? à
 C'est encore une question qui s'est souvent posée.
 . Dans certaines circonscriptions, en effet, principale
 
-ment dans celles que l'on est convenu d'appeler les
+[p. 77] ment dans celles que l'on est convenu d'appeler les
 circonscriptions de début, les circonscriptions en pays
 . pauvres et de parcours difficile, il arrive la plupart du
 temps que les Inspecteurs ne font que passer, et que,
@@ -2330,7 +2330,7 @@ agréments de résidence ou des avantages pécuniaires
 
 la solution du problème
 
-les premiers efforts, après les premières années de
+[p. 78] les premiers efforts, après les premières années de
 contact, chacun, administrateur et administrés, sait à
 quoi s'en tenir. L'Inspecteur s'est fait de son personnel
 une opinion qui ne variera plus guère, sauf accident;
@@ -2363,7 +2363,7 @@ rebelle à tout progrès.
 
 CARTE
 
-Le remède à ces deux situations opposées et.égale-
+[p. 79] Le remède à ces deux situations opposées et.égale-
 . ment fâcheuses consisterait à ne pas changer trop vite
 les inspecteurs de résidence, mais aussi à ne pas les
 éterniser dans les mêmes postes. Il semble qu'on pourrait fixer à cinq ou six années le délai minimum et à
@@ -2393,7 +2393,7 @@ celle qui, seule, porte, et qui profite à tous, Instituteurs
 et Inspecteur. D'abord, pour qu'une telle pratique fût
 
 solution du problème
-ns. possible, il faudrait que les Inspecteurs disposassent
+ns. [p. 80] possible, il faudrait que les Inspecteurs disposassent
 d'un temps qui, certainement, ne leur sera jamais
 dévolu. Il y par an, selon que les écoles sont
 urbaines ou rurales, environ de 200 à 220 jours de
@@ -2422,7 +2422,7 @@ avoir l'esprit reposé et tout le loisir nécessaire, pour me
 apprécier la valeur pédagogique d'un maitre, pour
 . s'assurer de la façon dont fonctionnent tous les rouages
 
-É d'une école, pour juger des progrès des élèves. Et je ne
+É [p. 81] d'une école, pour juger des progrès des élèves. Et je ne
 pee parle pas des mille autres petites questions qu'il faut:
 examiner et résoudre au cours d'une inspection sérieuse,
 et qui réclament en plus de longs instants.
@@ -2452,7 +2452,7 @@ un tout autre homme; de plus en plus, il doit être un
 tout autre homme. Il est, il doit toujours être, l'ami sûr
 
 la solution du problème
-et loyal de son personnel; le conseiller éclairé qui lui
+[p. 82] et loyal de son personnel; le conseiller éclairé qui lui
 rend plus facile et plus agréable sa tâche quotidienne;
 qui le fait profiter de son expérience acquise auprès de
 tous, en comparant les efforts de chacun; qui l'aide
@@ -2483,7 +2483,7 @@ Pour être tout cela, pour faire tout cela, pour être
 toujours parfaitement au courant de l'état de sa circonscription, il n'a pas besoin, selon l'expression imagée,
 d'être constamment « sur le dos » de son personnel, de
 
-procéder chaque année à une inspection minutieuse,
+[p. 83] procéder chaque année à une inspection minutieuse,
 
 détaillée et complète de tous, comme s'il les ignorait.
 
@@ -2520,7 +2520,7 @@ Depuis cette époque, quatre postes seulement, dans
 toute la France, ont été réservés à des Inspectrices:
 trois à Paris et le quatrième à Versailles. Aucun esprit
 
-. de méthode n'a présidé à l'attribution des postes ainsi Ne à
+. [p. 84] de méthode n'a présidé à l'attribution des postes ainsi Ne à
 Ne passés à des femmes; aucune raison topique a pu ES:
 être donnée pour justifier cette transformation; auc
 nécessité reconnue ne l'a légitimée. Seul, le hasard des:
@@ -2551,7 +2551,7 @@ Je risque de mal servir le personnel et l'enseignement.
 Mais on peut, on doit formuler le vœu que, dans
 l'intérêt même, dans l'intérêt surtout de la réforme, un:
 
-essai complet et loyal soit tenté, qu'il soit assez étendu
+[p. 85] essai complet et loyal soit tenté, qu'il soit assez étendu
 4 pour qu'il puisse servir de démonstration irréfutable.
 Et, parmi toutes les conditions souhaitables, il en est
 une, essentielle, dont l'importance n'échappera pas:
@@ -2581,7 +2581,7 @@ s'il est difficile d'en demander l'application générale
 à toutes les circonscriptions, on peut souhaiter qu'elle
 soit étendue à tous les grands centres.
 
-le grand État-Major de l'enseignement primaire
+[p. 86] le grand État-Major de l'enseignement primaire
 A titre de simple observation, faisons remarquer à
 combien est inexacte et injurieusement limitative la
 dénomination de Ministère de l'Instruction publique
@@ -2600,7 +2600,7 @@ jours.
 Le décret du 18 janvier 1887, rendu en application de
 la loi du 3 octobre 1886, dit, à l'article 123: « Les
 
-! Inspecteurs généraux sont nommés par le Président de
+! [p. 87] Inspecteurs généraux sont nommés par le Président de
 la République, sur la proposition du Ministre de
 publique. «
 
@@ -2640,7 +2640,7 @@ objet: d'abord et comme moyen essentiel d'informations, la visite des écoles no
 nombre d'écoles primaires; — ensuite l'appréciation
 
 MAN le grand État-Major de l'enseig nement primaire
-de approfondie des services et des mérites de hacun:
+de [p. 88] approfondie des services et des mérites de hacun:
 des fonctionnaires, inspecteurs d'académie, inspecteurs Es
 SURNE primaires, directeurs, directrices et professeurs des - Te
 “écoles normales; — enfin le compte rendu général et
@@ -2669,7 +2669,7 @@ nettes et précises sur la valeur des méthodes, sur la
 marche de l'enseignement, sur les résultats obtenus.
 Voilà le désir exprimé. Qu'est la réalité?
 
-BU. out d'abord, nous nous trouvons en présence
+[p. 89] BU. out d'abord, nous nous trouvons en présence
 d'hommes généralement fatigués, presque arrivés au
 terme de leur carrière, dont plusieurs même ont dépassé,
 et de beaucoup, l'âge fixé pour la retraite du personnel
@@ -2707,7 +2707,7 @@ Ce qui, par contre, est bien certain, c'est que, d'une
 à LES PETER":
 
 le grand État-Major de l'enseignement primaire
-part, ils sont, la plus grande partie de l'année, retenus
+[p. 90] part, ils sont, la plus grande partie de l'année, retenus
 à Paris, au Ministère, où ils fournissent une besogne
 essentiellement bureaucratique, servant d'aides, j'allais
 dire de préparateurs, au directeur de l'enseignement primaire, élaborant la plupart des documents qui paraissent sous sa signature, et lui servant de collaborateurs
@@ -2739,7 +2739,7 @@ d'académie, des inspecteurs primaires, du directeur, de
 la directrice et des professeurs des écoles normales et
 des écoles primaires supérieures.
 
-y Et, ne voilà-t-il pas déjà une bonne et utile besogne?
+[p. 91] y Et, ne voilà-t-il pas déjà une bonne et utile besogne?
 de faite? Voilà comment l'inspecteur général se
 sera fait, ensuite, une opinion raisonnée et person-
 à nelle de ce que j'appellerai l'état-major départemental:
@@ -2772,7 +2772,7 @@ départ du département. Toutes les questions se rapportant au fonctionnement de
 dans le département, y ont leur place; de même tout
 ce qui concerne les œuvres post-scolaires, la marche
 
-“te Si: des écoles normales, le rôle de let perso à
+“te Si: [p. 92] des écoles normales, le rôle de let perso à
 que l'autorité dont jouissent les inspecteurs primaires.
 Sore Donc, de même. que son opinion sur l'ensemble
 service et sur l'énsemble du personnel était faite à sa
@@ -2806,7 +2806,7 @@ l'importance de leurs fonctions, et aussi, à l'importance
 
 res INSPECTEURS GÉNÉRAUX a
 
-toute particulière que M. le Ministre attache à
+[p. 93] toute particulière que M. le Ministre attache à
 telle partie de lenseignement et de léducation.:
 Jamais il n'est fait la moindre allusion à la politique.
 Chacun des Inspecteurs reçoit aussi un très long
@@ -2838,7 +2838,7 @@ tour sur toutes ces paperasseries, seront absolument
 spontanées et qu'elles ne seront bien que l'expression
 
 le grand État-Major de l'enseignement primaire
-de sa pensée intime; aucune influence, ainsi qu'on peut
+[p. 94] de sa pensée intime; aucune influence, ainsi qu'on peut
 en juger, n'aura agi sur son esprit.
 
 Mais, voici le plus joli Un des fonctionnaires
@@ -2874,7 +2874,7 @@ peut-il faire de jugements portés ainsi?
 En plus de ces attributions de nature professionnelle,
 les Inspecteurs généraux peuvent encore être chargés
 
-de procéder à des enquêtes spéciales sur les gens et
+[p. 95] de procéder à des enquêtes spéciales sur les gens et
 
 sur les choses.;
 
@@ -2908,7 +2908,7 @@ surveillance et de contrôle pour laquelle elle a été
 maintenue,
 
 le grand État-Major de l'enseignement primaire
-ES Cependant, le Ministre, en certaines occasions, à des
+ES [p. 96] Cependant, le Ministre, en certaines occasions, à des
 à périodes variables, plutôt qu'à des époques détermier nées à l'avance et toujours les mêmes, a besoin d'être Dre
 ï renseigné autrement que par les rapports ordinaires
 : des chefs de service. Il peut désirer être fixé sur la
@@ -2938,7 +2938,7 @@ Des indemnités spéciales seraient accordées pour ces
 
 missions temporaires; elles pourraient être calculées
 
-sur letaux actuel: vingt-cinq francs par jour d'absence,
+[p. 97] sur letaux actuel: vingt-cinq francs par jour d'absence,
 les frais de transport payés en plus.
 De tels envoyés, choisis parmi les fonctionnaires en
 pleine possession de tous leurs moyens physiques,
@@ -2966,7 +2966,7 @@ rapports qui, de temps en temps, leur parviennent, ou
 par les confidences intéressées de fonctionnaires peu
 
 le grand État-Major de l'enseignement primaire
-scrupuleux, gens d'intrigue et de mince mérite, familiers des antichambres et des bureaux, toujours embusqués dans les couloirs et prêts à profiter de toutes les
+[p. 98] scrupuleux, gens d'intrigue et de mince mérite, familiers des antichambres et des bureaux, toujours embusqués dans les couloirs et prêts à profiter de toutes les
 occasions favorables pour se pousser au détriment des
 laborieux et des modestes.;
 
@@ -2999,7 +2999,7 @@ avant de se rendre dans leur famille.
 
 Personne n'ignore que le travail dans les bureaux est
 
-si considérable, que les employés ne suffisent pas à
+[p. 99] si considérable, que les employés ne suffisent pas à
 
 laccomplir en entier et qu'ils doivent se résoudre, tant
 leur zèle est grand, à emporter chez eux une partie de
@@ -3039,7 +3039,7 @@ Ce nombre, toujours très élevé, parfois excessif des
 employés, loin de hâter l'expédition des affaires, est au
 
 le grand État-Major de l'enseignement primaire
-contraire la cause qui, le plus ordinairement, eve arde.
+[p. 100] contraire la cause qui, le plus ordinairement, eve arde.
 Les mêmes questions, en effet, même les plus insignifiantes, étant examinées successivement par plusieurs,
 chacun tient à y apporter des modifications, jugées par
 lui toujours essentielles, d'où nouvel examen, nouvelle
@@ -3070,7 +3070,7 @@ Ce sont là les cas simples, les cas qui peuvent être
 dits de solution rapide; néanmoins, ainsi qu'on en peut:
 juger, ils nécessitent d'assez longs délais. Mais, souvent,
 
-au contraire, le dossier de l'affaire, à son passage chez À
+[p. 101] au contraire, le dossier de l'affaire, à son passage chez À
 le chef de service ou chez l'un des agents intermédiaires,
 ou même chez plusieurs à la suite, porte sur la chemise
 - la mention: « à conférer ». Alors, ce sont des allées et à
@@ -3101,7 +3101,7 @@ Mais ils ont un vice d'origine dont ils ne peuvent se
 Naudy. .
 
 le grand État-Major de l'enseignement primaire
-débarrasser et qui, pendant toute leur carrière, nuira 2%
+[p. 102] débarrasser et qui, pendant toute leur carrière, nuira 2%
 toujours aux affaires dont ils auront à s'occuper. Fer
 N'ayant jamais professé, étant passés sans transition
 , des bancs de l'école dans un fauteuil de bureau, ne
@@ -3131,7 +3131,7 @@ qui gouvernent,les ministres sont tout à leur discrétion.
 On peut résister à une tempête, à toutes les forces brutales de la nature, on ne résiste pas aux bureaux;;
 comme la goutte d'eau perce le roc le plus dur, leur
 
-; tenacité a raison de tous les obstacles. Et puis, leur
+; [p. 103] tenacité a raison de tous les obstacles. Et puis, leur
 1 grande force est dans leur durée. Eux seuls durent;
 tout le reste, ministres, hommes politiques, administrés
 des divers ordres et des divers grades, passent,
@@ -3159,7 +3159,7 @@ Reste à parler du grand chef de l'État-Major, du
 Directeur de l'enseignement primaire au Ministère de
 lInstruction publique, qui tient certainement entre ses
 
-le grand chef de l'État-Major général
+[p. 104] le grand chef de l'État-Major général
 mains l'avenir même de la patrie, puisque son action
 s'exerce sur la masse de la population. L'éducation du
 peuple dépend donc de sa vigilance, de son dévouement et de la conscience qu'il a de la responsabilité
@@ -3186,7 +3186,7 @@ et spécialement, il serait de la plus grande importance
 qu'il ait exercé les fonctions de Directeur départemental.
 Cette connaissance du milieu où doit s'exercer l'acti-
 
-=. vité du chef suprême, que l'on juge indispensable chez
+=. [p. 105] vité du chef suprême, que l'on juge indispensable chez
 
 les directeurs des deux autres ordres d'enseignement,
 
@@ -3223,7 +3223,7 @@ entendre un bon conseil, ou à imposer un ordre!
 Combien son action serait plus fructueuse! s'il
 
 les conseils de l'enseignement primaire
-avait mis lui-même la main à la pâte; si pouvait
+[p. 106] avait mis lui-même la main à la pâte; si pouvait
 entrer dans les détails les plus techniques; s'ilpouvait
 indiquer de façon précise les rouages qu'il convient de
 “5 surveiller; s'il pouvait se déterminer lui-même dans les MESA
@@ -3246,7 +3246,7 @@ la loi du 30 octobre 1886 pour les Conseils départementaux de l'enseignement pr
 ne répondent plus aux nécessités présentes. À
 Plus peut-être que toutes les autres lois relatives à
 
-l'enseignement, ces deux lois ont vieilli, et, de tous les
+[p. 107] l'enseignement, ces deux lois ont vieilli, et, de tous les
 
 côtés, depuis un certain temps déjà, l'on demande de
 
@@ -3282,7 +3282,7 @@ inspectrices, primaires et maternelles, en feraient
 partie. Il comprendrait, en outre, pour un nombre à
 
 les conseils de l'enseignement primaire
-déterminer, des représentants des treize catégories du
+[p. 108] déterminer, des représentants des treize catégories du
 personnel primaire, ci-après énumérées : professeurs
 rieures de garçons, directrices d'écoles primaires supérieures de jeunes filles, professeurs d'écoles primaires
 supérieures de garçons, professeurs d'écoles primaires
@@ -3307,7 +3307,7 @@ son Recteur lui répondit avec une mauvaise humeur
 à non déguisée: « L'enseignement primaire? Ne m'en
 parlez jamais! »
 
-Je me suis toujours demandé si cette inconvenante et
+[p. 109] Je me suis toujours demandé si cette inconvenante et
 inconcevable sortie n'était pas parvenue jusqu'aux
 oreilles du Ministre et si elle n'avait pas été la cause de
 l'espèce d'ostracisme dont la loi de 1886 a frappé les
@@ -3338,7 +3338,7 @@ supérieur et de l'enseignement secondaire.
 
 C'est pourquoi je voudrais à côté de lui et présidé
 par lui, que soit constitué un Conseil académique priles conseils de l'enseignement primaire
-maire, et qui nat un premier pas les
+[p. 110] maire, et qui nat un premier pas les
 ou de décentralisation universitaire qu'il faudra bien
 à 1 aborder franchement quelque jour. Et ce serait
 RENE aussi, un rapprochement significatif entre les tro ADR)
@@ -3365,7 +3365,7 @@ définitivement de ces deux assemblées les éléments
 hostiles ou simplement étrangers que la loi du 15 mars
 1850 y avait introduits, on sait dans quelles intentions.
 
-La présence dans le nouveau Conseil Supérieur de
+[p. 111] La présence dans le nouveau Conseil Supérieur de
 . membres élus de l'enseignement primaire, fut peut-être
 l'innovation la plus hardie, en tout cas la plus discutée
 de la loi. C'était le Tiers-État enseignant qui, pour la
@@ -3395,7 +3395,7 @@ même de désobligeant à penser qu'un membre de
 l'Institut, füt-il une des gloires de la linguistique ou de
 
 les conseils de l'enseignement primaire
-.de donner un avis motivé sur une réforme pédagogique
+.[p. 112] de donner un avis motivé sur une réforme pédagogique
 applicable aux écoles primaires, pas plus qu'il n'est
 téméraire d'affirmer l'hésitation bien légitime d'un
 instituteur à se prononcer sur une question concernant
@@ -3427,7 +3427,7 @@ compétente. En cas de vote défavorable du Conseil,
 l'affaire serait retournée à la section pour être examinée
 à nouveau et rapportée, s'il y a lieu, à une prochaine
 
-session. Si La section et le Conseil maintenaient leurs
+[p. 113] session. Si La section et le Conseil maintenaient leurs
 1 votes antérieurs, le Ministre décideraiït en Conseil des
 - Directeurs du Ministère et des Recteurs.
 
@@ -3457,7 +3457,7 @@ Parmi ces avantages, de tout premier ordre, si importants qu'ils éclipseront en
 classeront l'unité de doctrine et l'unité de méthode,
 puisque le Directeur départemental devient l'éducateur,
 le pédagogue autorisé qui forme les futurs instituteurs
-et les futures institutrices, qui les initie à la connaissance et à la pratique des meilleures doctr nes d'enseignement, qui guide leur inexpérience, qui contrôle
+et les futures institutrices, qui les initie à la [p. 116] connaissance et à la pratique des meilleures doctr nes d'enseignement, qui guide leur inexpérience, qui contrôle
 leurs efforts; celui qui, enfin, leur donne une âme
 commune, selon l'admirable expression de M. Léon
 Bourgeois, que j'aime à rappeler ici. NE
@@ -3482,7 +3482,7 @@ C'est la vie intense qui se manifestera dans toutes les
 écoles.
 La nouvelle administration départementale de l''enseignement primaire, placée sous la direction d'un chef
 
-à AVANTAGES SOCIAUX
+[p. 117] à AVANTAGES SOCIAUX
 
 unique, aura pour caractéristique essentielle la simplicité.
 La même pensée, en effet, qui aura présidé à la formation du personnel, présidera à sa répartition, selon
@@ -3510,7 +3510,7 @@ importance.
 On les trouvera encore dans le rôle élargi que le
 Directeur départemental et les Inspecteurs primaires À
 rempliront vis-à-vis de l'enseignement privé, rôle qui:
-donnera à la société les garanties que d'aucuns demandent à l'établissement du monopole, mais qui sera
+donnera à la société les garanties que d'aucuns [p. 118] demandent à l'établissement du monopole, mais qui sera
 
 sûrement obtenu tout en demeurant fidèle aux principes
 
@@ -3543,7 +3543,7 @@ souci de bien servir les intérêts de l'éducation, on est
 parvenu à mettre sur pied une administration nouvelle
 dont le fonctionnement donne satisfaction à tous les
 
-desiderata les plus exigeants, pédagogiques, administratifs et sociaux; lorsque, tous, les professionnels en tête,
+[p. 119] desiderata les plus exigeants, pédagogiques, administratifs et sociaux; lorsque, tous, les professionnels en tête,
 ._ peuventse déclarer satisfaits, il est bien permis de faire
 ressortir, qu'en outre, il en résultera des économies, et
 que ces économies, par le chiffre élevé auquel elles
@@ -3552,7 +3552,7 @@ La solution du problème devrait donc donner satisfaction à la fois aux profess
 financiers. Et, si cela est vrai, que peut-on lui demander
 de plus?
 
-Nous avons achevé d'exposer ce que nous jugions
+[p. 121] Nous avons achevé d'exposer ce que nous jugions
 utile.
 
 Avons-nous réussi à convaincre?
@@ -3585,7 +3585,7 @@ ses défauts, à lui prêcher une transformation radicale,
 on est plus réellement de ses amis qu'à la flatter sans
 cesse, et qu'elle n'a pas de pires ennemis que ceux qui
 
-l'encensent perpétuellement dans les intentions que,
+[p. 122] l'encensent perpétuellement dans les intentions que,
 pourtant, elle connaît bien? An de SA
 Ce serait bien l'occasion de revenir à la pratique des
 Congrès, tels qu'ils ont fonctionné, depuis 1878, pendant
@@ -3614,7 +3614,7 @@ que nous ne souhaitons pas que, du jour au lendemain,
 des transformations aussi radicales que celles que nous
 proposons, dont les conséquences seront de portée si
 
-grande, soient opérées par tout le territoire, ensemble,
+[p. 123] grande, soient opérées par tout le territoire, ensemble,
 à la fois, partout, sur un ordre subit venu de la loi.
 BRU Il y aurait là un danger manifeste pour la réalisation
 même de la réforme.

@@ -7,7 +7,7 @@ author: paul-mantoux-charles-guieysse
 isAvertissement: false
 wordCount: 6637
 ---
-Le cahier de Lagardelle a déterminé chez nos abonnés un sérieux mouvement. Nous insérons aujourd'hui
+[p. 14] Le cahier de Lagardelle a déterminé chez nos abonnés un sérieux mouvement. Nous insérons aujourd'hui
 les communications que nous ont envoyées à ce sujet
 M. Paul Mantoux, professeur agrégé d'histoire, et
 M. Charles Guieysse, gérant de Pages libres. Lagardelle répondra sans doute. J'y reviendrai aussi dès que
@@ -57,7 +57,7 @@ pour la science. Le collectivisme repose sur une étude
 du temps présent, de la réalité économique. Sa vue de
 l'avenir est une hypothèse raisonnable, appuyée sur des
 
-éléments scientifiques. Mais c'est tout, c'est tout. De'
+[p. 16] éléments scientifiques. Mais c'est tout, c'est tout. De'
 grâce, ne ressuscitons point l'économie politique orthodoxe.
 Il y a des gens en habit noir et en cravate blanche —
 on les appelle MM. Anatole Leroy-Beaulieu, Paul LeroyBeaulieu, Paul Beauregard — gros comme le bras —
@@ -81,7 +81,7 @@ pour cela que nous serons socialistes, que nous devrons
 non pas scientifique, si on le veut bien, mais humblement
 psychologique. Il n'y a pas d'action sans mobile d'action.
 
-Et tout mobile d'action est essentiellement affectif. Je
+[p. 17] Et tout mobile d'action est essentiellement affectif. Je
 m'explique. On me dit — avec certitude, selon notre
 hypothèse le régime socialiste sera. Fort bien. C'est
 un fait. Et puis après? Nous nous sommes trouvés parfois dans une cohue qui nous entraînait, inéluctablement, dans une direction qui n'était pas la nôtre. Nous
@@ -108,7 +108,7 @@ auquel il a adressé sa conférence. Mais ce sont les
 ennemis du socialisme qui donnent ce sens étroit et faux
 à l'idée de la lutte de classe. Ce sont eux qui nous
 
-représentent le parti comme un syndicat de convoitises
+[p. 18] représentent le parti comme un syndicat de convoitises
 et de haïnes, qui grouperait les ouvriers des villes dans
 leur unique intérêt, envers et contre tous. Lagardelle
 admet que les intellectuels peuvent et doivent collaborer
@@ -138,7 +138,7 @@ l'état de machines fournissant au loisir et aux jouissances d'un maître. Parce
 à l'âpreté animale de la concurrence naturelle, l'émulation fraternelle du travail social commun. Du jour où
 j'ai vu clairement tout cela, j'ai été socialiste. Je ne le
 
-serais pas, si je ne croyais pas que c'est mon devoir de
+[p. 19] serais pas, si je ne croyais pas que c'est mon devoir de
 l'être. Allons-nous reculer devant ce mot-là, le devoir?
 Le laisserons-nous en apanage aux religions et aux
 hasardeuses métaphysiques? Revendiquons-le bien
@@ -168,7 +168,7 @@ clame par avance la légitimité.
 croyons appelé à renouveler en quelque sorte l'humanité,
 si l'idée du juste et de l'injuste en était retirée? J'avoue
 
-que je n'oserais même plus croire à son succès: car.
+[p. 20] que je n'oserais même plus croire à son succès: car.
 l'évolution est. le produit d'un déterminisme, et non
 d'une fatalité, et l'absence d'une cause aussi puissante
 ne manquerait pas de s'y faire sentir. Si nous cherchons
@@ -197,7 +197,7 @@ devoir certain que d'une science hypothétique et incomplète. Et je ne saurais 
 d'un cordonnier décriant l'usage des chaussures, A toi
 cordialement.
 
-M. Charles Guieysse nous écrit:
+M. [p. 21] Charles Guieysse nous écrit:
 
 J'admets bien volontiers les conclusions de la Causerie de Lagardelle, dans leur ensemble: un intellectuel doit mettre son savoir, sa puissance de pensée au
 
@@ -220,7 +220,7 @@ prolétaires: « Fiez-vous à nous pour changer votre
 condition et presque rien n'a été changé. Puis de
 nouveaux intellectuels ont dit: « Chassez les politiciens bourgeois, proclamez la lutte des classes » et
 
-ils se sont mis à la tête de la classe prolétarienne
+[p. 22] ils se sont mis à la tête de la classe prolétarienne
 pour mener la lutte de classes. Et presque rien ez-
 core n'a été changé.
 
@@ -244,7 +244,7 @@ socialiste n'est pas un mouvement nouveau, qu'il est
 simplement une forme nouvelle du mouvement républicain, et que c'est l'histoire, l'étude des événements politiques qui légitiment cette forme nouvelle.
 C'estl'abandon de la conception autoritaire des idéalistes jacobins qui — par la force de la loi ou par la
 
-force brutale, peu importe ici — veulent brusquement passer de la société mauvaise à la société parfaite, et qui jusqu'à présent se sont usés, se sont brisés contre les forces conservatrices. Aujourd'hui,
+[p. 23] force brutale, peu importe ici — veulent brusquement passer de la société mauvaise à la société parfaite, et qui jusqu'à présent se sont usés, se sont brisés contre les forces conservatrices. Aujourd'hui,
 nous, socialistes non-prolétaires ou idéalistes libéraux, qui rêvons d'une société meilleure, nous finissons par reconnaître notre impuissance créatrice,
 et nous disons aux prolétaires: « C'est vous-mêmes
 qui vous émanciperez; nous, nous sommes impuissants. »
@@ -260,7 +260,7 @@ Et cette besogne incessante d'organisation et de
 réorganisation, de hiérarchies établies, brisées et
 rétablies, cette recherche constante d'une discipline
 sans autorité, seront particulièrement éducatives
-quand la classe ouvrière aura su s'organiser, s'unifier, alors elle sera à la veille de remporter la victoire, et cette victoire ne coûtera pas une seule vie
+quand la classe ouvrière aura su s'organiser, s'unifier, alors elle sera à la veille de remporter la [p. 24] victoire, et cette victoire ne coûtera pas une seule vie
 humaine, n'amènera aucune misère, rendra toute
 réaction impossible; c'est la société nouvelle, fondée
 sur le travail créateur et non plus sur la propriété
@@ -281,7 +281,7 @@ exister. Mais avec la liberté apparaîtra la responsabilité; qui s'en occupe a
 fabrication, tel directeur d'entreprise, au lieu de
 rendre compte de ses actes à un groupe d'actionnaires, se trouvera responsable devant la collectivité, et en particulier devant ses employés et ouvriers; ayant la responsabilité, ayant des devoirs
 
-considérables, quels seront ses droits? quels seront
+[p. 25] considérables, quels seront ses droits? quels seront
 Les droits et les devoirs des employés et ouvriers?
 è Comment seront désignés les chefs techniques, les
 directeurs capables? quelles sanctions, morales ou
@@ -300,7 +300,7 @@ de se délivrer, de créer leur liberté et leur discipline.
 Actuellement, les éléments de l'organisation ouvrière sont les suivants: 1° les groupes politiques
 etles groupes d'études sociales; 2° les syndicats prob fessionnels et les coopératives de production; 3° les
 
-coopératives de consommation; 4° les universités
+[p. 26] coopératives de consommation; 4° les universités
 populaires. Et l'on conçoit que ces éléments se fédèrent de deux manières principales: les éléments de
 même espèce existant en des lieux différents (toutes
 les coopératives, tous les groupes politiques, tous
@@ -326,7 +326,7 @@ du mouvement socialiste.
 Il serait même habile et prudent de placer l'élément
 politique (au sens étroit du mot) au-dessous des
 
-autres éléments de la force ouvrière. Devant les
+[p. 27] autres éléments de la force ouvrière. Devant les
 difficultés que rencontre le prolétariat pour s'orgaF niser et s'émanciper, constamment il sera tenté de
 se griser de belles paroles et de faire appel aux lois
 révolutionnaires, pour changer des rêves incon_ scients en réalités maladroites; et ainsi il peut se
@@ -350,7 +350,7 @@ L'action politique électorale — essentiellement
 révolutionnaire, et même brutale aujourd'hui,
 - puisqu'un parti triomphe quand il a une voix
 
-de majorité, — et l'action politique parlementaire — essentiellement révolutionnaire aussi parce
+[p. 28] de majorité, — et l'action politique parlementaire — essentiellement révolutionnaire aussi parce
 qu'une loi détruit en un jour quelque chose qui
 est, et fait naître en un jour quelque chose de
 nouveau — doivent être subordonnées au travail intérieur de la masse ouvrière, n'apparaître que pour
@@ -370,7 +370,7 @@ régime de la propriété capitaliste en régime collectiviste.
 
 Or, les intellectuels, quels qu'ils soient, ne connaissent pas la pie ouvrière, parce qu'ils ne vivent
 pas de la vie ouvrière; ils ne sauraient donc trouver
-normalement leur place dans les organisations ouvrières, ou tout au moins ils ne peuvent normalement prétendre à diriger effectivement le mouvement ouvrier.
+normalement leur place dans les organisations ouvrières, ou tout au moins ils ne peuvent [p. 29] normalement prétendre à diriger effectivement le mouvement ouvrier.
 
 Comme le dit fortbien Lagardelle, les intellectuels
 ne forment pas une classe. De leur ensemble se dégage une force, la force des idées, mais ils ne peuvent réaliser quelque chose qu'en eux-mêmes, ils ne
@@ -392,7 +392,7 @@ aussi déplorable que les tentatives des intellectuels
 ont été déplorables pour prendre la direction du
 - mouvement ouvrier.
 
-Et c'est pourquoi on peut fort bien ne pas adhérer
+[p. 30] Et c'est pourquoi on peut fort bien ne pas adhérer
 au Parti socialiste, tout en adhérant au principe de
 la lutte de classes et de l'organisation internationale
 du prolétariat, et en adoptant les doctrines collectivistes: le Parti socialiste français manifeste trop
@@ -417,7 +417,7 @@ sont nationalistes.
 J'ai reçu il y a quelques jours un petit papier
 portant en tête: Comité d'action socialiste contre -
 
-la guerre de Chine. Que diable le socialisme a-t-il
+[p. 31] la guerre de Chine. Que diable le socialisme a-t-il
 à faire directement et exclusivement là-dedans?
 Faut-il donc adhérer au parti pour protester contre
 les massacres de Chinois et la ruine de la Chine?
@@ -447,7 +447,7 @@ suivant le mouvement ouvrier, et il nuira au mouvement intellectuel.
 
 Je ne veux point dire cependant que le mouvement ouvrier et le mouvement intellectuel doivent
 
-être isolés l'un de l'autre, que l'ensemble des intel- -
+[p. 32] être isolés l'un de l'autre, que l'ensemble des intel- -
 lectuels doit se tenir à l'écart de la classe ouvrière.
 Ce serait absurde, profondément absurde. Le mouvement ouvrier, force réelle, peut seul aujourd'hui
 créer la liberté intellectuelle, assurer le libre développement de la pensée humaine; un intellectuel
@@ -467,7 +467,7 @@ alliés sont des égaux volontaires; alliance ne veut
 pas dire unification.
 Il faut qu''intellectuels et prolétaires se mêlent,
 
-se coudoient, discutent ensemble et sur les idées et
+[p. 33] se coudoient, discutent ensemble et sur les idées et
 
 sur les réalités, que les intellectuels influent sur le
 
@@ -496,7 +496,7 @@ sera véritablement organisé, seraunifié pour l'étude
 des lois morales et économiques du Travail. C'est
 pourquoi je critique un peu l'expression d'employés
 
-de Lagardelle, et que je préfère dire que lesintellectuels ont le devoir de se mettre au service de
+[p. 34] de Lagardelle, et que je préfère dire que lesintellectuels ont le devoir de se mettre au service de
 la classe ouvrière; il me semble qu'ainsi je dis que,
 non seulement ils ne sont plus des aristocrates,
 mais encore que c'est librement, par conscience de
@@ -518,7 +518,7 @@ De la révolution à main armée, nous en sommes
 maintenant arrivés à la révolution par le bulletin
 de vote. C'est encore insuffisant pour fonder-la
 
-paix. Si le bulletin de vote faisait révolutionnairement la transformation de la société capitaliste en
+[p. 35] paix. Si le bulletin de vote faisait révolutionnairement la transformation de la société capitaliste en
 société collectiviste ou communiste, les travailleurs
 détruiraient immédiatement leur œuvre par incapacité morale; si les intellectuels sont capables de
 construire la cité socialiste, la masse ouvrière ne
@@ -561,7 +561,7 @@ y aura doute nous serons forcés d'interrompre l'envoi.
 Dans les nombres que nous donnons ci-dessus comptent plusieurs abonnés éventuels. Nous recensons en
 effet dans l'Aurore les citoyens qui ont naguère encouragé Vaughan et nous leur envoyons éventuellementnos
 Bacchus.
-cahiers. Sans doute iis souhaitent que la véritable propagande ne meure pas d'inanition. Nous prions ces der_ niers abonnés éventuels de vouloir bien nous manifester
+[p. 37] cahiers. Sans doute iis souhaitent que la véritable propagande ne meure pas d'inanition. Nous prions ces der_ niers abonnés éventuels de vouloir bien nous manifester
 sans retard leurs intentions.
 
 Nous avons supprimé rigoureusement l'envoi des cahiers à tous ceux de nos anciens abonnés qui, n'ayant
@@ -590,7 +590,7 @@ mes amis anciens, intime, ayant lu que je demandais
 de l'argent, m'a envoyé des conseils. J'éprouve toujours
 une singulière souffrance quand un ami, au lieu de
 neuvième cahier de la deuxième série
-souscriptions, m'envoié des conseils mensuels réguliers
+[p. 38] souscriptions, m'envoié des conseils mensuels réguliers
 antidreyfusards. Mais cette souffrance devient amère
 inquiétude quand, par exception, cet ami est juif. Si
 donc j'en croyais cet ancien ami, nos cahiers ne diraïent
@@ -624,7 +624,7 @@ d'étudiants ne nous en a demandé. Le Groupe des
 
 ne LIBRAIRIE DES CAHIERS !
 
-pour un citoyen quémandeur, ne nous a pas demandé
+[p. 39] pour un citoyen quémandeur, ne nous a pas demandé
 un seul exemplaire de cette brochure.
 
 Cette indifférence pour le travail imprimé est générale. Qu'il s'agisse d'organiser une représentation, une
@@ -664,7 +664,7 @@ dans les villes de province nos cahiers sont lus en
 
 neuvième cahier de la deuxième série
 
-Outre qu'elle produit beaucoup plus, la souscription
+[p. 40] Outre qu'elle produit beaucoup plus, la souscription
 mensuelle régulière a cet avantage moral incomparable
 qu'elle demande au souscripteur une attention constante,
 une activité maintenue, un effort soutenu. L'ouvrier,
@@ -699,7 +699,7 @@ les repues. Et cette opération nous est fort avantageuse.
 Nous faisons dans nos bureaux les plus fortes réductions usuelles, c'est-à-dire que nous y vendonsles livres
 exactement aux prix de lOdéon.
 
-Nous envoyons franco à domicile à Paris aux mêmes
+[p. 41] Nous envoyons franco à domicile à Paris aux mêmes
 conditions.
 
 Nous envoyons franco à domicile en province et
@@ -738,7 +738,7 @@ Pour leur faciliter certain choix, nous annoncerons
 les nouveautés. Nous ne pouvons pas penser à faire
 
 neuvième cahier de la deuxième série
-lannonce des nouveautés spéciales. Mais sur les milliers de livres qui paraissent dans l'année il y en a une
+[p. 42] lannonce des nouveautés spéciales. Mais sur les milliers de livres qui paraissent dans l'année il y en a une
 cinquantaine au plus que tout honnête homme et toute
 honnête société doit avoir dans sa bibliothèque. Nous
 annoncerons ces honnêtes livres,non pas en les jugeant
@@ -774,7 +774,7 @@ de midi à sept heures.
 Nous serons heureux surtout de fournir aux bibliothèques. Nous ne saurions trop engager nos amis
 perdus des campagnes et des petites villes à fonder sans
 
-formalités des bibliothèques. Autant les groupes à parloirs parlementaires sont vains, autant les sociétés
+[p. 43] formalités des bibliothèques. Autant les groupes à parloirs parlementaires sont vains, autant les sociétés
 
 d'études et de lecture sont efficaces, pourvu qu'on y lise.
 

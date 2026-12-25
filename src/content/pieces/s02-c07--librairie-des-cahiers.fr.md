@@ -7,7 +7,7 @@ author: charles-peguy
 isAvertissement: false
 wordCount: 3343
 ---
-Étant donné qu'à partir du quatrième cahier inclus
+[p. 49] Étant donné qu'à partir du quatrième cahier inclus
 nous avons cessé d'envoyer nos cahiers à tous ceux de
 nos nouveaux abonnés éventuels qui n'avaient pas
 accepté nos reçus, André Bourgeois a fait depuis les
@@ -31,7 +31,7 @@ nous manifester sans retard leurs intentions.
 Danton.
 
 septième cahier de la deuxième série
-Nous supprimons rigoureusement l'envoi des cahiers
+[p. 50] Nous supprimons rigoureusement l'envoi des cahiers
 à tous ceux de nos anciens abonnés qui, n'ayant pas
 accepté nos reçus de réabonnement, ne nous ont pas au il
 moins écrit pour nous manifester leurs intentions.
@@ -77,7 +77,7 @@ présent des institutions et des esprits, nos cahiers ne de
 à deux ou trois cents personnes, à des instituteurs, à
 
 septième cahier de la deuxième série
-écrites soit à nous soit à M. Émile Boivin, secrétaire.
+[p. 52] écrites soit à nous soit à M. Émile Boivin, secrétaire.
 des Journaux pour tous, ont prouvé qu'ils pouvaient lire
 utilement nos cahiers, ou qui nous étaient recommandés
 par de sérieuses références. La plupart de nos abonnés
@@ -104,7 +104,7 @@ prions d'examiner, chacun sous sa responsabilité, s'ils
 peuvent ou s'ils ne peuvent pas devenir pour vingt
 francs abonnés ordinaires.
 
-Cependant nous attirons l'attention de tous nos amis
+[p. 53] Cependant nous attirons l'attention de tous nos amis
 sur l'avantage que nous avons à ce que de nouveaux
 abonnements de propagande soient souscrits.Sans doute
 le prix de l'abonnement de propagande est très sensiblement inférieur au prix de revient, mais, les frais généraux, la composition, la correction, la mise en pages,
@@ -129,7 +129,7 @@ de propagande veut dire abonnement pour la propagande, et nous croyons que la pr
 le plus utilement parmi ceux qui ne sont pas convertis.
 
 septième cahier de la deuxième série
-Nos abonnés ordinaires n'ont pas tous payé leur abonnement à la deuxième série. Nous prions ceux qui sont
+[p. 54] Nos abonnés ordinaires n'ont pas tous payé leur abonnement à la deuxième série. Nous prions ceux qui sont
 en retard de vouloir bien s'acquitter.
 Nous avons eu quelques abonnés de souscription à la
 première série. Nous espérons qu'ils nous continueront
@@ -153,7 +153,7 @@ que cet usage a de parasitaire.
 Mais l'expérience et le calcul ont démontré que la
 principale force de nos cahiers leur viendrait des souscriptions mensuelles. Nous avons tous des budgets
 mensuels. Nous devons constituer aux cahiers un budget mensuel régulier.
-Quand je fondai les cahiers, plusieurs amis anciens
+[p. 55] Quand je fondai les cahiers, plusieurs amis anciens
 me dirent: Mon cher Péguy nous refusons formellement de t'accorder aucuns subsides, car ce serait encourager une institution qui ne peut durer. Ce serait
 mal administrer nos finances, et te servir de mauvaise
 amitié. — Aujourd'hui que nos cahiers non seulement
@@ -183,7 +183,7 @@ d'étudiants, sur des bourses de licence ou d'agrégation,
 sur le produit deleçons particulières, on admettra qu'un
 
 septième cahier de la deuxième série
-dévouement si parfaitement administré donne aux
+[p. 56] dévouement si parfaitement administré donne aux
 cahiers une force unique.
 Malheureusement ces dévouements ne sont pas assez
 nombreux. Nos amis immédiats finiraient par succomber
@@ -212,7 +212,7 @@ que les amis de Guieysse fassent plus pour Pages libres,
 les amis de Lagardelle plus pour le Mouvement Socialiste, et les amis de Vaughan plus pour l'Aurore, et
 ainsi de suite. Il est indispensable que chaque institution libre ait un entourage d'amis consciencieux, et que
 
-ces amis soient assurés qu'une souscription mensuelle
+[p. 57] ces amis soient assurés qu'une souscription mensuelle
 régulière à une publication soignée est d'une action
 plus efficace à beaucoup près qu'une accumulation de
 parlements.
@@ -242,7 +242,7 @@ le nombre des abonnements.
 partir du 10 mars nous ferons présenter des reçus
 par la poste à ceux de nos abonnés qui ne nous auront
 pas manifesté leurs intentions. Nos reçus sont en généseptième cahier de la deuxième série
-ral calculés de manière que nos abonnés de propagande
+[p. 58] ral calculés de manière que nos abonnés de propagande
 paient leur abonnement en trois ou quatre mensualités
 de deux ou trois francs, et que nos abonnés ordinaires
 paient le leur en quatre mensualités de huit, quatre,
@@ -271,7 +271,7 @@ pour les noms propres. Il fallait passer des noms grecs
 aux noms français par des variations voulues. Nous
 avons fait pour le mieux. -
 
-Un des beaux livres du monde est le roman de
+[p. 59] Un des beaux livres du monde est le roman de
 Tristan et Iseut comme l'a reconstitué M. Joseph
 Bédier. L'auteur clôt son travail par cette présentation
 Seigneurs, les bons trouvères d'antan, Béroul,
@@ -290,7 +290,7 @@ Franco à domicile en province ou à l'étranger
 Seul ou dans une commande inférieure
 Dans une commande égale ou supérieure
 
-Vient de paraitre chez Calmann Lévy, éditeur
+[p. 60] Vient de paraitre chez Calmann Lévy, éditeur
 
 Pris dans nos bureaux ou franco
 Franco à domicile en province ou à l'étranger
@@ -304,7 +304,7 @@ III. — L'Anneau d'Améthyste.
 — Monsieur Bergeret à Paris.
 Les quatre volumes, dans nos bureaux ou franco
 
-Vient de paraître chez Fasquelle, éditeur, dans la
+[p. 61] Vient de paraître chez Fasquelle, éditeur, dans la
 La vérité est en marche
 et rien ne l'arrêtera.
 PRÉFACE
@@ -326,7 +326,7 @@ Cependant, je ne me suis pas hâté de publier ce
 volume. D'abord, je voulais que le dossier fût complet,
 qu'une période bien nette de l'affaire se trouvât terminée
 septième cahier de la deuxième série
-et il m'a donc fallu attendre que la loi d'amnistie vint
+[p. 62] et il m'a donc fallu attendre que la loi d'amnistie vint
 clore cette période, en guise de dénouement tout au
 moins temporaire. Ensuite, il me répugnait beaucoup
 qu'on pût me croire avide d'une publicité ou d'un gain
@@ -360,7 +360,7 @@ désintéressée des pièces dont l'immense dossier se
 prépare. Et je voudrais uniquement apporter ma con
 tribution à ce dossier, laisser mon témoignage, dire ce
 
-que j'ai su, ce que j'ai vu et entendu, dans le coin de
+[p. 63] que j'ai su, ce que j'ai vu et entendu, dans le coin de
 
 l'affaire où j'ai agi.
 
@@ -396,7 +396,7 @@ Procès-Verbal, dans le Figaro du 5 décembre 1897;
 Lettre à la jeunesse, brochure publiée le 14 décembre
 
 septième cahier de la deuxième série
-Lettre à la France, brochure publiée le 6 janvier 1898;
+[p. 64] Lettre à la France, brochure publiée le 6 janvier 1898;
 Lettre à M. Félix Faure, président de la République,
 publiée dans l'Aurore du 13 janvier 1898;
 Déclaration au jury, lue le 21 février 1898 devant la

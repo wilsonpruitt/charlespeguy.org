@@ -11,6 +11,12 @@
       "titleFr": "La vie et les prophéties du comte de Gobineau",
       "author": "robert-dreyfus",
       "isAvertissement": false
+    },
+    {
+      "slug": "libres-entretiens",
+      "titleFr": "Libres entretiens",
+      "author": "charles-peguy",
+      "isAvertissement": false
     }
   ],
   "partOfWorks": [],
