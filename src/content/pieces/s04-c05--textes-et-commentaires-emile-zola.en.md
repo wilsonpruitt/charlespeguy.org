@@ -601,7 +601,7 @@ Such then is the simple truth, monsieur le Président, and it is frightful, it w
 
 But this letter is long, monsieur le Président, and it is time to conclude.
 
-I accuse Lieutenant Colonel du Paty de Clam of having been the diabolical workman of the judicial error, unconsciously, I am willing to believe, and of having afterwards defended his baneful work, for three years, by the most preposterous and the most guilty machinations.
+I accuse Lieutenant Colonel du Paty de Clam of having been the diabolical workman of the judicial error, unconsciously, I am willing to believe, and of having afterward defended his baneful work, for three years, by the most preposterous and the most guilty machinations.
 
 I accuse General Mercier of having made himself an accomplice, at the very least through weakness of mind, in one of the greatest iniquities of the century.
 
@@ -1042,7 +1042,7 @@ This volume contains:
 
 *Le Naturalisme au Théâtre,* *les théories et les exemples,* complete edition in one volume, 408 pages;
 
-For four years, I was in charge of dramatic criticism, first at the *Bien public,* afterwards at the *Voltaire.* On this new ground of the theater, I could only continue my campaign, begun formerly in the domain of the book and of the work of art.
+For four years, I was in charge of dramatic criticism, first at the *Bien public,* afterward at the *Voltaire.* On this new ground of the theater, I could only continue my campaign, begun formerly in the domain of the book and of the work of art.
 
 However, my attitude as a man of method and of analysis surprised and scandalized my colleagues. They claimed that I was obeying base grudges, that I was soiling our glories in order to avenge myself for my failures, speaking of everything, of my works particularly, with the exception of the plays performed.
 

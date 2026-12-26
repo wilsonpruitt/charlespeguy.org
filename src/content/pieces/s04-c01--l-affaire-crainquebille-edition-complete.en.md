@@ -162,7 +162,7 @@ On the third day, he received a visit from his lawyer, maître Lemerle, one of t
 
 — Hm! Hm! I see nothing of all that in the file...
 
-Then, with a little weariness, he said, curling his blond moustache:
+Then, with a little weariness, he said, curling his blond mustache:
 
 — In your own interest it would perhaps be preferable to confess. For my part I consider that your system of absolute denials is signally clumsy.
 
@@ -400,7 +400,7 @@ Crouched in his cart, above the poisoned waters, in the company of spiders, rats
 
 He got up and went out into the street. It was scarcely later than eleven o'clock. The weather was raw and black. A drizzle was falling, colder and more penetrating than rain. The few passers-by slipped along close to the walls.
 
-Crainquebille went along beside the church of Saint-Eustache and turned into the rue Montmartre. It was deserted. A guardian of the peace stood planted on the sidewalk, at the apse of the church, under a gas lamp, and one could see, around the flame, a fine russet rain falling. The officer was receiving it on his hood, he looked chilled through, but whether he preferred the light to the dark, or whether he was tired of walking, he stayed under his lamppost, and perhaps he was making of it a companion, a friend. That trembling flame was his only conversation in the solitary night. His immobility did not seem altogether human; the reflection of his boots on the wet sidewalk, which looked like a lake, prolonged him downward and gave him from afar the aspect of an amphibious monster, half out of the waters. From nearer, hooded and armed, he had a monkish and military air. The heavy [p. 61] features of his face, made heavier still by the shadow of the hood, were peaceable and sad. He had a thick moustache, short and gray. He was an old copper, a man of forty or so.
+Crainquebille went along beside the church of Saint-Eustache and turned into the rue Montmartre. It was deserted. A guardian of the peace stood planted on the sidewalk, at the apse of the church, under a gas lamp, and one could see, around the flame, a fine russet rain falling. The officer was receiving it on his hood, he looked chilled through, but whether he preferred the light to the dark, or whether he was tired of walking, he stayed under his lamppost, and perhaps he was making of it a companion, a friend. That trembling flame was his only conversation in the solitary night. His immobility did not seem altogether human; the reflection of his boots on the wet sidewalk, which looked like a lake, prolonged him downward and gave him from afar the aspect of an amphibious monster, half out of the waters. From nearer, hooded and armed, he had a monkish and military air. The heavy [p. 61] features of his face, made heavier still by the shadow of the hood, were peaceable and sad. He had a thick mustache, short and gray. He was an old copper, a man of forty or so.
 
 Crainquebille went up to him softly and, in a hesitant and feeble voice, said to him:
 
