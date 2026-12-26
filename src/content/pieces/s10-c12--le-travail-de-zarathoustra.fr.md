@@ -12,7 +12,7 @@ ocrSource: "Archive.org s10cahiersdelaqui11pg leaves 131-207 (printed p.9-85), v
 
 ## LA CONCEPTION DU RETOUR ÉTERNEL
 
-En juillet 1881, Frédéric Nietzsche venait de publier un recueil d'aphorismes, *Aurore*, où s'annonçaient enfin ses dernières pensées. Libéré des religiosités wagnériennes; libéré de l'ascétisme critique auquel il s'astreignait depuis six ans, il entrevoyait, par delà ces négations qu'il avait essayées, une multitude d'idéalités inconnues, de modes lyriques et moraux.
+[p. 13] En juillet 1881, Frédéric Nietzsche venait de publier un recueil d'aphorismes, *Aurore*, où s'annonçaient enfin ses dernières pensées. Libéré des religiosités wagnériennes; libéré de l'ascétisme critique auquel il s'astreignait depuis six ans, il entrevoyait, par delà ces négations qu'il avait essayées, une multitude d'idéalités inconnues, de modes lyriques et moraux.
 
 Où voulons-nous aller ?
 
@@ -20,7 +20,7 @@ Où voulons-nous aller ?
 
 Voulons-nous franchir la mer ? Où nous entraîne cette passion puissante, qui prime pour nous toute autre passion ? Pourquoi ce vol éperdu dans cette direction, vers le point où jusqu'à présent tous les soleils *déclinèrent* et *s'éteignirent* ? De nous aussi peut-être on dira quelque jour que, gouvernant toujours vers l'ouest, nous espérions atteindre une Inde inconnue, — mais que c'était notre destinée d'échouer devant l'infini ? Ou bien, mes frères, ou bien ? —
 
-Il avait mis cet *ou bien* au terme de son livre et cette interrogation finale lui semblait belle. « Quel autre livre, écrit-il à un ami, s'achève sur un *ou bien* ? » — Il l'aimait, mais n'était pas homme à s'attarder en elle. Il considérait *Aurore* comme l'exercice d'un convalescent qui s'amuse avec les désirs, les idées, et trouve en chacune son plaisir, plaisir de malice ou d'amour. Ç'avait été un jeu qui devait prendre fin. Je dois maintenant choisir parmi ces idées entrevues, pensait-il ; je dois en saisir une, l'exprimer dans sa force et clore mes années de retraite et d'attente.
+Il avait mis cet *ou bien* au terme de son livre et cette interrogation finale lui semblait belle. « Quel autre [p. 14] livre, écrit-il à un ami, s'achève sur un *ou bien* ? » — Il l'aimait, mais n'était pas homme à s'attarder en elle. Il considérait *Aurore* comme l'exercice d'un convalescent qui s'amuse avec les désirs, les idées, et trouve en chacune son plaisir, plaisir de malice ou d'amour. Ç'avait été un jeu qui devait prendre fin. Je dois maintenant choisir parmi ces idées entrevues, pensait-il ; je dois en saisir une, l'exprimer dans sa force et clore mes années de retraite et d'attente.
 
 « En temps de paix, a-t-il écrit, l'homme aux instincts guerriers se tourne contre lui-même. » A peine sorti de ses combats, Nietzsche cherche une occasion nouvelle de combats.
 
@@ -28,7 +28,7 @@ Il était resté, jusqu'à la mi-juillet, à Recoare, en Vénétie, sur les prem
 
 * * *
 
-Il réfléchissait alors sur les problèmes de la philosophie naturaliste. Le système de Spencer était en vogue et nouveauté : Frédéric Nietzsche méprisait cette cosmogonie qui prétend supplanter le christianisme et lui reste soumise. Spencer ignore la providence, mais croit au progrès. Il enseigne la réalité d'un concert entre les mouvements des choses et les aspirations de l'humanité. Il conserve dans un univers sans Dieu les harmonies chrétiennes. Frédéric Nietzsche a suivi des écoles plus viriles : Empédocle, Héraclite, Spinoza, Goethe, sont des penseurs au regard calme qui savent étudier la nature sans chercher en elle quelque assentiment à leurs désirs. Il reste obéissant à ces maîtres et il sent croître, mûrir en lui, une idée grande et neuve.
+Il réfléchissait alors sur les problèmes de la philosophie naturaliste. Le système de Spencer était en vogue [p. 15] et nouveauté : Frédéric Nietzsche méprisait cette cosmogonie qui prétend supplanter le christianisme et lui reste soumise. Spencer ignore la providence, mais croit au progrès. Il enseigne la réalité d'un concert entre les mouvements des choses et les aspirations de l'humanité. Il conserve dans un univers sans Dieu les harmonies chrétiennes. Frédéric Nietzsche a suivi des écoles plus viriles : Empédocle, Héraclite, Spinoza, Goethe, sont des penseurs au regard calme qui savent étudier la nature sans chercher en elle quelque assentiment à leurs désirs. Il reste obéissant à ces maîtres et il sent croître, mûrir en lui, une idée grande et neuve.
 
 Nous devinons à travers ses lettres l'émotion dont il est saisi. Il a besoin d'être seul et défend avec énergie sa solitude. Le docteur Paul Rée, un ami, qui admire *Aurore*, veut le lui dire et l'aller voir. Frédéric Nietzsche l'apprend et se désespère.
 
@@ -40,7 +40,9 @@ je ne puis me résoudre à télégraphier à Rée qu'il ne vienne point. Pourtan
 
 Mademoiselle Nietzsche prévint Paul Rée, qui renonça à son projet.
 
-Il trouve enfin cette idée dont le pressentiment l'agite avec tant de violence. — Un jour qu'il allait à travers bois de Sils-Maria jusqu'à Silvaplana, il s'assit non loin de Surlée au pied d'un rocher pyramidal : à cette minute et à cette place il conçut le Retour Éternel. Il pensa : le temps, dont la durée est infinie, doit ramener, de période en période, une disposition identique des choses. Cela est nécessaire; donc il est nécessaire que toutes choses reviennent. Dans tel nombre de jours, imprévisible, immense mais limité, un homme, en tout semblable à moi, moi-même enfin, assis à l'ombre de ce roc, retrouvera ici-même cette même idée. Et cette même idée sera par cet homme retrouvée non pas seulement une fois mais un nombre de fois infini, car ce mouvement qui ramène les choses est infini. Donc nous devons écarter toute espérance et penser fermement : nul monde céleste ne recevra les hommes, nul avenir meilleur ne les consolera. Nous sommes les ombres d'une nature aveugle et monotone, les prisonniers de chaque instant. Mais nous devons penser aussi : l'instant n'est pas une chose passagère puisqu'il revient éternellement. Le moindre est un monument éternel doué de valeur infinie. « *Que tout revienne sans cesse*, écrit-il, *c'est l'extrême rapprochement d'un monde du devenir avec un monde de l'être : sommet de la méditation.* » (1)
+Il trouve enfin cette idée dont le pressentiment [p. 16] l'agite avec tant de violence. — Un jour qu'il allait à travers bois de Sils-Maria jusqu'à Silvaplana, il s'assit non loin de Surlée au pied d'un rocher pyramidal : à cette minute et à cette place il conçut le Retour Éternel. Il pensa : le temps, dont la durée est infinie, doit ramener, de période en période, une disposition identique des choses. Cela est nécessaire; donc il est nécessaire que toutes choses reviennent. Dans tel nombre de jours, imprévisible, immense mais limité, un homme, en tout semblable à moi, moi-même enfin, assis à l'ombre de ce roc, retrouvera ici-même cette même idée. Et cette même idée sera par cet homme retrouvée non pas seulement une fois mais un nombre de fois infini, car ce mouvement qui ramène les choses est infini. Donc nous devons écarter toute espérance et penser fermement : nul monde céleste ne recevra les hommes, nul avenir meilleur ne les consolera. Nous sommes les ombres d'une nature aveugle et monotone, les prisonniers de chaque instant. Mais nous devons penser aussi : l'instant n'est pas une chose passagère puisqu'il revient éternellement. Le moindre est un monument éternel doué de valeur infinie. « *Que tout revienne sans cesse*, écrit-il, *c'est l'extrême rapprochement d'un monde du devenir avec un monde de l'être : sommet de la méditation.* » (1)
+
+[footnote: (1) Cette formule est donnée dans *Der Wille zur Macht*, paragraphe 286.]
 
 L'émotion de la découverte fut si vive qu'il pleura et resta longtemps abîmé dans ses larmes. Il avait donc réussi son effort. Sans faiblir devant la réalité, sans s'écarter du pessimisme; au contraire, en menant [p. 17] à ses dernières conséquences l'idée pessimiste de la réalité, il avait découvert cette doctrine du Retour qui, conférant aux plus fugitives choses l'éternité, restaure en chacune d'elles la puissance lyrique, la valeur religieuse nécessaire à l'âme. — En quelques lignes, il formula l'idée, et data : « Commencement d'août 1881, à Sils-Maria, à 6.000 pieds au-dessus de la mer et beaucoup plus au-dessus de toutes choses humaines ! »
 
@@ -197,13 +199,13 @@ Mais, Lou, quelles lettres sont les vôtres ! Les petites pensionnaires irritée
 
 Je ne vous reproche que ceci : vous auriez dû plus tôt vous rendre compte de ce que j'attendais de vous. Je vous ai donné à Lucerne mon écrit sur Schopenhauer — je vous ai dit que mes vues essentielles étaient là, et que je croyais qu'elles seraient aussi les vôtres. Alors vous auriez dû lire et dire, non (en telles matières je hais toute *superficialité*), vous m'auriez beaucoup épargné ! Votre poésie, « Douleur », (1) écrite par vous, est une profonde contre-vérité.
 
+[footnote: (1) Cette poésie n'est pas celle que nous avons citée; mais l'inspiration est pareille.]
+
 Je crois que personne ne pense plus de bien de vous que je ne fais, ni plus de mal. Ne vous défendez pas : je vous ai déjà défendue, devant moi et devant les autres, mieux que vous ne pourriez faire. Des créatures de votre sorte ne sont supportables aux autres que lorsqu'elles ont un *but élevé*.
 
 Que vous êtes pauvre en vénération, en reconnaissance, en piété, en courtoisie, en admiration, en délicatesse — je ne parle pas de choses plus hautes. Que répondriez-vous, si je vous disais : Êtes-vous brave ? Êtes-vous incapable de trahison ?
 
 Ne sentez-vous donc point que lorsqu'un homme tel que [p. 34] moi s'approche de vous, il a besoin de beaucoup se contraindre ?... Vous avez eu affaire à l'un des hommes les plus longanimes, les plus bienfaisants qui soient : mais contre les petits égoïsmes et les petites faiblesses, mon argument, sachez-le bien, c'est le *dégoût*. Personne n'est si vite que moi vaincu par le dégoût.
-
-(1) Cette poésie n'est pas celle que nous avons citée; mais l'inspiration est pareille.
 
 Je ne me suis encore illusionné sur qui que ce soit : J'ai vu en vous cet égoïsme sacré qui nous force à servir ce qu'il y a de plus haut en nous. Je ne sais quel maléfice aidant, vous l'avez échangé contre son contraire, l'égoïsme du chat, qui ne veut que la vie...
 
@@ -219,7 +221,7 @@ Frédéric Nietzsche quitta Leipzig.
 
 ## II
 
-## [p. 35] AINSI PARLA ZARATHOUSTRA
+## AINSI PARLA ZARATHOUSTRA
 
 [p. 37] Son départ est prompt comme une fuite. Il passe et s'arrête à Bâle, chez ses amis Overbeck qui écoutent sa plainte. Il est désabusé de son dernier rêve; tous l'ont trahi : ses amis, faibles et perfides; sa sœur, qui a grossièrement agi. De quelle trahison se plaint-il, et de quel acte? Il n'en dit rien et continue sa plainte amère. Les Overbeck voudraient le retenir quelques jours auprès d'eux : il leur échappe, il veut travailler et surmonter seul la tristesse d'avoir été trompé, l'humiliation de s'être trompé. Il les quitte. « Aujourd'hui, leur dit-il, j'entre dans une entière solitude. »
 
@@ -263,6 +265,8 @@ Tandis qu'il achevait de composer cet hymne sur la côte de Gênes, Richard Wagn
 
 Depuis plus de six ans il n'avait donné signe de vie à Cosima Wagner : il lui écrivit. « Vous m'en approuverez, je suis sûr », écrit-il à mademoiselle de Meysenbug. (1)
 
+[footnote: (1) Lettre inédite, communiquée par M. Romain Rolland.]
+
 * * *
 
 Le 14 février, il écrit à l'éditeur Schmeitzner :
@@ -272,8 +276,6 @@ Le 14 février, il écrit à l'éditeur Schmeitzner :
 Il écrit à Peter Gast, à mademoiselle de Meysenbug : Cette année, dit-il, point de société. J'irai tout droit de Gênes à Sils ! — Ainsi fit Zarathoustra qui laissa la grande ville et retourna vers la montagne. Mais Frédéric Nietzsche n'est pas Zarathoustra. Quelques semaines passent. L'éditeur Schmeitzner est lent : Nietzsche s'impatiente et modifie les projets de son été. Il désire entendre une parole humaine. Sa sœur, qui est à Rome auprès de mademoiselle de Meysenbug, le devinant las [p. 44] et détendu, saisit l'instant pour essayer de le rapprocher d'elle. Il ne se défend pas et promet sa venue.
 
 Le voici à Rome : sa vieille amie l'introduit aussitôt dans une société brillante : Lenbach était là, et aussi cette comtesse Dönhof, aujourd'hui princesse de Bülow, femme aimable et grande musicienne. Frédéric Nietzsche sent avec ennui combien il est différent de ces causeurs heureux, combien il est d'un autre monde et par eux méconnu. Comment le considère-t-on ? Il n'est pas aisé de le concevoir. C'est un curieux, un singulier homme, pense-t-on; fort excentrique. — Un grand esprit ? Personne ne hasarde ce jugement hardi. Et Frédéric Nietzsche, si fier quand il est seul, s'étonne, se trouble et s'humilie. Il semble ne pas avoir la force de mépriser ces gens qui ne l'entendent pas. Il s'inquiète et commence à craindre pour son fils bien-aimé, Zarathoustra.
-
-Footnote (1): Lettre inédite, communiquée par M. Romain Rolland.
 
 On parcourra mon livre,
 
@@ -602,6 +604,8 @@ Quel fut l'entretien ? On l'imaginera peut-être. Stein voulut s'acquitter de sa
 
 — Vous admirez Wagner ? Qui ne l'admire ? Autant que vous, plus que vous, je l'ai connu, vénéré, écouté. J'ai appris de lui, non le style de son art, mais le style de sa vie : le courage d'entreprendre. On m'a taxé d'ingratitude, je le sais. C'est un mot qui n'a pas de sens : j'ai continué mon travail. Je suis, au meilleur sens du mot, son disciple. Vous fréquentez Bayreuth : c'est fort agréable, c'est trop agréable. Wagner vous [p. 73] offre en jouissance toutes les légendes, toutes les croyances du passé, germaniques, celtiques, païennes et chrétiennes. Cette jouissance est néfaste pour un esprit qui cherche. Voilà pourquoi je suis parti. Voilà pourquoi vous devez partir. Entendez-moi : je ne médis ni de l'art ni de la religion. Le temps de l'un et de l'autre reviendra, je le crois. Aucune des valeurs anciennes ne sera délaissée. Elles reparaîtront, transfigurées sans doute, plus puissantes, plus intenses, dans un monde éclairé jusqu'au tréfonds par la science. Tout ce que nous avons aimé, enfants, adolescents; tout ce qui a soutenu, exalté nos pères — nous le retrouverons. Un lyrisme, une bonté, les vertus les plus sublimes, les plus humbles aussi, nous les retrouverons toutes, chacune dans sa gloire et dans sa dignité. Mais d'abord il faut consentir à la nuit, il faut renoncer et chercher... Les promesses sont inouïes; mais je suis faible d'être seul. Aidez-moi, restez, ou revenez ici — à 6.000 pieds au-dessus de Bayreuth ! (1)
 
+[footnote: (1) Cette dernière phrase est donnée par un passage d'*Ecce homo*. Cité, *Biographie*, II, 820.]
+
 Stein écoutait Nietzsche. Son journal laisse entrevoir la vivacité croissante de ses impressions : « 24 VIII. 84. Sils Maria. Soirée avec Nietzsche. Spectacle désolant. — 27. Sa liberté d'esprit, sa parole imagée; grande impression. Neige et vent d'hiver. Maux de tête. — Le soir, je le vois souffrir. — 28. Il n'a pas dormi, mais il est ardent comme un jeune homme. Jour ensoleillé, magnifique ! »
 
 Le trop jeune émissaire partit après trois jours, fort ému des heures qu'il venait de passer. Il promit [p. 74] à Nietzsche de l'aller rejoindre à Nice. Nietzsche du moins l'entendit ainsi et eut le sentiment d'une grande victoire par lui remportée. « Une rencontre telle que la nôtre ne peut rester sans longues conséquences », écrit-il à Stein peu de jours après son départ; « ceci est sûr, croyez m'en : dès maintenant vous êtes du petit nombre de ceux dont le sort, dans les choses bonnes comme dans les choses mauvaises, est lié à mon sort. » Stein répondit : « Les jours de Sils sont pour moi un grand souvenir, un grave et solennel instant de ma vie... » Pourtant il n'écrit pas « Oui, je suis votre... » Il parle, non sans prudence, de ses travaux et de sa profession qui l'obligent.
@@ -734,11 +738,11 @@ A un appel tel que le vôtre une seule réponse conviendrait : venir; me vouer t
 
 Quelle sotte lettre Stein m'a écrite ! En réponse à quelle poésie !... Je suis bien péniblement affecté. Me voici de nouveau malade. Je recours au vieux moyen, (1) — et tous les hommes que j'ai jamais connus, je les hais, indiciblement, y compris moi-même. Je dors bien; mais j'éprouve au réveil de la misanthropie, des rancunes. Pourtant il existe peu d'hommes mieux disposés, plus bienveillants que moi !
 
+[footnote: (1) Le chloral.]
+
 Lanzky remarqua, sans en deviner la cause, le trouble de Frédéric Nietzsche. La crise fut très dure : il ne se laissa pourtant pas accabler et travailla avec énergie. Il se promena seul plus souvent qu'aux premiers jours, et Lanzky le voyait aller d'un pas dansant sur la promenade des Anglais ou sur les routes de montagnes : il sautillait, bondissait, il gambadait parfois, puis soudain interrompait ses entrechats pour crayonner quelques mots. Quel travail avait-il entrepris ? Lanzky l'ignorait.
 
 Un matin de mars comme il entrait, suivant son habitude, dans la petite chambre qu'occupait le philosophe, il le trouva couché malgré l'heure avancée.
-
-(1) Le chloral.
 
 [p. 83] — Je suis malade, lui dit Nietzsche. Je viens d'accoucher. La quatrième partie du Zarathoustra est écrite.
 
@@ -771,8 +775,8 @@ Le vent souffle, le vent souffle, la lune resplendit, — oh mes lointains, loin
 
 Frédéric Nietzsche ne maintint pas cette page dans son œuvre : peut-être il eut honte d'un aveu si triste et si clair.
 
-La quatrième partie du Zarathoustra ne trouva pas éditeur. Schmeitzner, qui peu de mois auparavant avait signifié à Nietzsche que « le public ne voulait pas lire ses aphorismes », lui écrivit, sans se gêner davantage, que le public voulait ignorer son Zarathoustra.
+[p. 85] La quatrième partie du Zarathoustra ne trouva pas éditeur. Schmeitzner, qui peu de mois auparavant avait signifié à Nietzsche que « le public ne voulait pas lire ses aphorismes », lui écrivit, sans se gêner davantage, que le public voulait ignorer son Zarathoustra.
 
-Frédéric Nietzsche essaya d'abord quelques démarches qui l'humilièrent et n'aboutirent pas; puis, choisissant un parti plus fier, il paya de son argent l'impression du manuscrit dont il restreignit le tirage à quarante exemplaires. A vrai dire, ses amis n'étaient pas si nombreux. Il trouva sept destinataires — dont aucun n'était vraiment digne. Quels furent-ils ? Présumons, s'il se peut : sa sœur (il ne cessait de se plaindre d'elle); mademoiselle de Meysenbug (elle ne comprenait rien à ses livres); Overbeck (ami exact, lecteur intelligent, mais réservé); Burckhardt, l'historien bâlois (celui-ci répondait toujours aux envois de Nietzsche, mais il était si poli qu'on le pénétrait mal); Peter Gast (le disciple fidèle, que Nietzsche trouvait sans doute trop obéissant et fidèle); Lanzky (bon compagnon de cet hiver); Rohde (qui dissimulait à peine l'ennui de ces lectures imposées).
+Frédéric Nietzsche essaya d'abord quelques démarches qui l'humilièrent et n'aboutirent pas; puis, choisissant un parti plus fier, il paya de son argent l'impression du manuscrit dont il restreignit le tirage à quarante exemplaires. A vrai dire, ses amis n'étaient pas si nombreux. Il trouva sept destinataires — dont aucun n'était vraiment digne. Quels furent-ils ? Présumons, s'il se peut : sa sœur (il ne cessait de se plaindre d'elle); mademoiselle de Meysenbug (elle ne comprenait rien à ses livres); Overbeck (ami exact, lecteur intelligent, mais réservé); Burckhardt, l'historien baslois (celui-ci répondait toujours aux envois de Nietzsche, mais il était si poli qu'on le pénétrait mal); Peter Gast (le disciple fidèle, que Nietzsche trouvait sans doute trop obéissant et fidèle); Lanzky (bon compagnon de cet hiver); Rohde (qui dissimulait à peine l'ennui de ces lectures imposées).
 
 Tels furent, présumons-nous, ceux qui reçurent, mais ne prirent pas tous le soin de lire cette quatrième et dernière partie, cet « intermède » qui termine, mais qui n'achève pas, *Ainsi parla Zarathoustra*.
