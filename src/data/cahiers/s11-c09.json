@@ -8,9 +8,10 @@
   "pieces": [
     {
       "slug": "mes-cahiers-rouges",
-      "titleFr": "Mes cahiers rouges",
+      "titleFr": "Mes cahiers rouges. VII. Dernier cahier",
       "author": "maxime-vuillaume",
-      "isAvertissement": false
+      "isAvertissement": false,
+      "titleEn": "My Red Notebooks. VII. Last Cahier"
     }
   ],
   "partOfWorks": [],

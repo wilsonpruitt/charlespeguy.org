@@ -4,7 +4,7 @@
 
 - **COM_MISSING**: 281
 - **NO_EN**: 16
-- **LOW_PROSE_EN**: 14
+- **LOW_PROSE_EN**: 13
 - **EMPTY_EN**: 7
 - **AUTHOR_MISMATCH**: 4
 - **LOW_PROSE_FR**: 1
@@ -96,7 +96,6 @@
 - s08-c14--polonais-et-prussiens: Polonais et Prussiens  *edmond-bernus*
 - s08-c16--les-preoccupations-metaphysiques-des-physiciens-modernes: Les préoccupations métaphysiques des physiciens modernes  *georges-sorel*
 - s09-c12--mes-cahiers-rouges: Mes cahiers rouges  *maxime-vuillaume*
-- s11-c09--mes-cahiers-rouges: Mes cahiers rouges  *maxime-vuillaume*
 
 ## LOW_PROSE_FR
 
