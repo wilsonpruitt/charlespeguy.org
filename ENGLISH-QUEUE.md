@@ -6,11 +6,10 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 96 texts, 15.5 million characters of French
+## 1. Missing or less than half there: 95 texts, 15.3 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | IV-4 | La médaille | Antonin Lavergne | 157,148 | 16% | raw scan text: proof first |
 | ☐ | IV-6 | Inventaire des Cahiers | Charles Peguy | 80,792 | 13% | raw scan text: proof first |
 | ☐ | IV-9 | Almanach des cahiers pour l'an 1903 | Charles Peguy | 76,098 | 26% | raw scan text: proof first |
 | ☐ | IV-11 | La politique cléricale et le socialisme | Edouard Berth | 93,851 | 13% | raw scan text: proof first |
@@ -236,6 +235,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 70 texts
+## Done: 71 texts
 
 Full length, with page numbers.
