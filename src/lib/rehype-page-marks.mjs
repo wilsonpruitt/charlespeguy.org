@@ -21,7 +21,7 @@ export default function rehypePageMarks() {
         const id = seen.has(m[1]) ? undefined : `p${m[1]}`;
         seen.add(m[1]);
         const properties = { className: ['pg'], id, title: `p. ${m[1]}`, ariaLabel: `page ${m[1]}` };
-        out.push(n === undefined
+        out.push(n == null
           ? { type: 'element', tagName: 'span', properties, children: [{ type: 'text', value: m[1] }] }
           : { type: 'element', tagName: 'a',
               properties: { ...properties, href: `https://archive.org/details/${scan.vol}/page/n${n}`, target: '_blank', rel: ['noopener'] },
