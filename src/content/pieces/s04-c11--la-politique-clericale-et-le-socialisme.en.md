@@ -6,7 +6,7 @@ title: La politique cléricale et le socialisme
 author: edouard-berth
 isAvertissement: false
 translationDate: "2026-12-26"
-translationNotes: "Sections translated by claude-opus-5-6, 2026-12-26; not yet reviewed."
+translationNotes: "Sections translated by claude-opus-5-6, 2026-12-26; checked against the French by structure and by sampled pages, not read in full."
 wordCount: 15747
 ---
 
