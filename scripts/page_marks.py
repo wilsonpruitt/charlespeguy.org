@@ -47,7 +47,7 @@ def spot(b, at):
     return at
 
 # page numbers read by eye on the scans while proofreading: volume -> [(first image, last image, image minus number)]
-SEEN = {'s4cahiersdelaquinz11pg': [(214, 387, 205)], 's1cahiersdelaqui05pg': [(6, 77, 5)], 's2cahiersdelaquinz11pg': [(346, 397, 345)], 's2cahiersdelaquinz05pg': [(366, 419, 365)], 's3cahiersdelaquinz01pg': [(6, 77, 5)], 's3cahiersdelaquinz12pg': [(6, 75, 5)], 's5cahiersdelaquinz16pg': [(10, 242, 9)]}
+SEEN = {'s4cahiersdelaquinz11pg': [(214, 387, 205)], 's1cahiersdelaqui05pg': [(6, 77, 5)], 's2cahiersdelaquinz11pg': [(346, 397, 345)], 's2cahiersdelaquinz05pg': [(366, 419, 365)], 's3cahiersdelaquinz01pg': [(6, 77, 5)], 's3cahiersdelaquinz12pg': [(6, 75, 5)], 's5cahiersdelaquinz16pg': [(10, 242, 9)], 's6cahiersdelaquinz04pg': [(60, 226, 57)]}
 # Pages whose first words the scan's own text garbles: found by eye, (volume, n): (piece, first words).
 SEEN_AT = {('s4cahiersdelaquinz11pg', 226): ('s05-c12--petites-garnisons', 'l’*Hôtel de Paris*'),
            ('s4cahiersdelaquinz11pg', 292): ('s05-c12--petites-garnisons', 'ORLÉANS VU DE MONTARGIS'),
@@ -74,7 +74,53 @@ SEEN_AT = {('s4cahiersdelaquinz11pg', 226): ('s05-c12--petites-garnisons', 'l’
            ('s6cahiersdelaquinz04pg', 46): ('s06-c04--un-essai-de-monopole', '« Le personnel enseignant de'),
            ('s6cahiersdelaquinz04pg', 50): ('s06-c04--un-essai-de-monopole', 'l’étude. Je n’insiste'),
            ('s6cahiersdelaquinz04pg', 51): ('s06-c04--un-essai-de-monopole', 'magasins. Dès qu’un'),
-           ('s6cahiersdelaquinz04pg', 52): ('s06-c04--un-essai-de-monopole', 'inconvénient, fallait-il')}
+           ('s6cahiersdelaquinz04pg', 52): ('s06-c04--un-essai-de-monopole', 'inconvénient, fallait-il'),
+           ('s6cahiersdelaquinz04pg', 60): ('s06-c04--l-enseignement-primaire-a-madagascar', 'M. Étienne, vice-président de la Chambre des députés, écrivait'),
+           ('s6cahiersdelaquinz04pg', 61): ('s06-c04--l-enseignement-primaire-a-madagascar', 'grande île, il n’y avait'),
+           ('s6cahiersdelaquinz04pg', 62): ('s06-c04--l-enseignement-primaire-a-madagascar', 'la trahison méditée'),
+           ('s6cahiersdelaquinz04pg', 68): ('s06-c04--l-enseignement-primaire-a-madagascar', 'témoignent de dispositions'),
+           ('s6cahiersdelaquinz04pg', 70): ('s06-c04--l-enseignement-primaire-a-madagascar', 'On discutait, le 21 mars'),
+           ('s6cahiersdelaquinz04pg', 76): ('s06-c04--l-enseignement-primaire-a-madagascar', 'Je me propose d’étudier'),
+           ('s6cahiersdelaquinz04pg', 79): ('s06-c04--l-enseignement-primaire-a-madagascar', 'Il y a mieux encore. Avant'),
+           ('s6cahiersdelaquinz04pg', 83): ('s06-c04--l-enseignement-primaire-a-madagascar', 'menacée par personne à Madagascar. Il y a'),
+           ('s6cahiersdelaquinz04pg', 88): ('s06-c04--l-enseignement-primaire-a-madagascar', 'sont surtout matériels'),
+           ('s6cahiersdelaquinz04pg', 89): ('s06-c04--l-enseignement-primaire-a-madagascar', 'ne peut, en conséquence'),
+           ('s6cahiersdelaquinz04pg', 93): ('s06-c04--l-enseignement-primaire-a-madagascar', 'appeler à ce principe'),
+           ('s6cahiersdelaquinz04pg', 94): ('s06-c04--l-enseignement-primaire-a-madagascar', 'Je trouve dans le *Journal Officiel de Madagascar*, à la date'),
+           ('s6cahiersdelaquinz04pg', 95): ('s06-c04--l-enseignement-primaire-a-madagascar', 'gouvernement de la colonie et pour les résultats'),
+           ('s6cahiersdelaquinz04pg', 97): ('s06-c04--l-enseignement-primaire-a-madagascar', 'ne peut l’empêcher d’exagérer'),
+           ('s6cahiersdelaquinz04pg', 98): ('s06-c04--l-enseignement-primaire-a-madagascar', 'soient ruineuses pour'),
+           ('s6cahiersdelaquinz04pg', 99): ('s06-c04--l-enseignement-primaire-a-madagascar', 'marquer leur bonne volonté'),
+           ('s6cahiersdelaquinz04pg', 102): ('s06-c04--l-enseignement-primaire-a-madagascar', 'Le 25 janvier 1904, un arrêté du général Gallieni a'),
+           ('s6cahiersdelaquinz04pg', 103): ('s06-c04--l-enseignement-primaire-a-madagascar', 'L’administration de Tananarive a dû'),
+           ('s6cahiersdelaquinz04pg', 108): ('s06-c04--l-enseignement-primaire-a-madagascar', 'Un autre local, moins grand'),
+           ('s6cahiersdelaquinz04pg', 109): ('s06-c04--l-enseignement-primaire-a-madagascar', 'une école pour enfants malgaches. Mais'),
+           ('s6cahiersdelaquinz04pg', 111): ('s06-c04--l-enseignement-primaire-a-madagascar', 'Prenons l’arrêté du 25 janvier'),
+           ('s6cahiersdelaquinz04pg', 113): ('s06-c04--l-enseignement-primaire-a-madagascar', 'pourtant son intérêt'),
+           ('s6cahiersdelaquinz04pg', 114): ('s06-c04--l-enseignement-primaire-a-madagascar', 'achat, ils accourent'),
+           ('s6cahiersdelaquinz04pg', 115): ('s06-c04--l-enseignement-primaire-a-madagascar', 'mal plus grand ?'),
+           ('s6cahiersdelaquinz04pg', 123): ('s06-c04--l-enseignement-primaire-a-madagascar', 'Le général Gallieni n’a jamais favorisé'),
+           ('s6cahiersdelaquinz04pg', 124): ('s06-c04--l-enseignement-primaire-a-madagascar', 'combattues. Dans bien'),
+           ('s6cahiersdelaquinz04pg', 125): ('s06-c04--l-enseignement-primaire-a-madagascar', 'certains personnages. C’est'),
+           ('s6cahiersdelaquinz04pg', 126): ('s06-c04--l-enseignement-primaire-a-madagascar', 'Mais, à force de vivre'),
+           ('s6cahiersdelaquinz04pg', 127): ('s06-c04--l-enseignement-primaire-a-madagascar', 'Qu’il l’ait voulu ou non'),
+           ('s6cahiersdelaquinz04pg', 128): ('s06-c04--l-enseignement-primaire-a-madagascar', 'Dans un bureau de l’administration, à Tananarive, un chef de service fait la philosophie de la race malgache. C’est'),
+           ('s6cahiersdelaquinz04pg', 132): ('s06-c04--l-enseignement-primaire-a-madagascar', 'raison pour élever l’interdiction'),
+           ('s6cahiersdelaquinz04pg', 135): ('s06-c04--l-enseignement-primaire-a-madagascar', 'L’article 45 de l’arrêté du 25 janvier 1904 est'),
+           ('s6cahiersdelaquinz04pg', 140): ('s06-c04--l-enseignement-primaire-a-madagascar', 'J’arrive à une des plus'),
+           ('s6cahiersdelaquinz04pg', 145): ('s06-c04--l-enseignement-primaire-a-madagascar', 'J’ai déjà fait allusion à l’enseignement'),
+           ('s6cahiersdelaquinz04pg', 147): ('s06-c04--l-enseignement-primaire-a-madagascar', 'permets, — encore que'),
+           ('s6cahiersdelaquinz04pg', 148): ('s06-c04--l-enseignement-primaire-a-madagascar', 'concitoyens exerçant dans'),
+           ('s6cahiersdelaquinz04pg', 150): ('s06-c04--l-enseignement-primaire-a-madagascar', 'en quelque sorte administrative'),
+           ('s6cahiersdelaquinz04pg', 153): ('s06-c04--l-enseignement-primaire-a-madagascar', 'Il faut que je revienne sur'),
+           ('s6cahiersdelaquinz04pg', 159): ('s06-c04--l-enseignement-primaire-a-madagascar', 'Revenons à l’arrêté du 25 janvier 1904. L’article 3'),
+           ('s6cahiersdelaquinz04pg', 168): ('s06-c04--l-enseignement-primaire-a-madagascar', 'croirait. Qu’on ne parle'),
+           ('s6cahiersdelaquinz04pg', 182): ('s06-c04--l-enseignement-primaire-a-madagascar', 'prises avec une civilisation'),
+           ('s6cahiersdelaquinz04pg', 184): ('s06-c04--l-enseignement-primaire-a-madagascar', '*[Je rappelle que l’auteur'),
+           ('s6cahiersdelaquinz04pg', 196): ('s06-c04--l-enseignement-primaire-a-madagascar', '2° Le montant des allocations'),
+           ('s6cahiersdelaquinz04pg', 215): ('s06-c04--l-enseignement-primaire-a-madagascar', 'M. le ministre des colonies; ce qui est arrivé'),
+           ('s6cahiersdelaquinz04pg', 178): ('s06-c04--l-enseignement-primaire-a-madagascar', 'ANNEXES'),
+           ('s6cahiersdelaquinz04pg', 226): ('s06-c04--l-enseignement-primaire-a-madagascar', 'III. — *Arrêté organisant')}
 
 def main(apply):
     M = json.load(open(IA + 'page-map.json')); add_roman(M)

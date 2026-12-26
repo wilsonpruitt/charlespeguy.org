@@ -82,7 +82,7 @@ A singular country, this country of Madagascar; and how these very violences of 
 
 Conclusion of chapter IV:
 
-… "Some will no doubt say that the principle of [p. XX] the absolute secularity of the State does not permit the latter to have the least relation with a mission, even when it is invested with no official character, and when it is only a matter of industrial and agricultural education. The thesis is tenable. But, if the regime of the official congregational school was contrary to all the principles of our democracy, the suppression of the regime of conditional subsidies offends none of these principles. Some, of whom I am one, may call into doubt the practical usefulness of this sudden suppression. No one could contest its perfect legality, its complete conformity with the spirit and the letter of our public law."
+… "Some will no doubt say that the principle of [p. XX] the absolute secularity of the State does not permit the latter to have the least relation with a mission, even when it is invested with no official character, and when it is only a matter of industrial and agricultural education. The thesis is tenable. But, if the regime of the official religious-order school was contrary to all the principles of our democracy, the suppression of the regime of conditional subsidies offends none of these principles. Some, of whom I am one, may call into doubt the practical usefulness of this sudden suppression. No one could contest its perfect legality, its complete conformity with the spirit and the letter of our public law."
 
 A man who still speaks of principles, of theses, of regimes, of principles again, of principles always, of *perfect legality*, of *complete conformity with the spirit and the letter of our public law*;
 
