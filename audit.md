@@ -3,7 +3,7 @@
 ## Flag counts
 
 - **COM_MISSING**: 281
-- **NO_EN**: 19
+- **NO_EN**: 18
 - **LOW_PROSE_EN**: 16
 - **EMPTY_EN**: 7
 - **AUTHOR_MISMATCH**: 4
@@ -123,5 +123,4 @@
 - s12-c06--les-milliet-v-jours-heureux: Les Milliet. V. Jours heureux  *paul-milliet*
 - s14-c08--les-chants-de-l-ame-reveillee: Les chants de l'âme réveillée  *rene-salome*
 - s14-c11--mes-cahiers-rouges: Mes cahiers rouges. IX — Lettres et témoignages  *maxime-vuillaume*
-- s15-c03--la-loi-militaire: La loi militaire  *joseph-reinach*
 - s15-c10--nous: Nous  *francois-porche*
