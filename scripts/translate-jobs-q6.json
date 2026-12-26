@@ -1,0 +1,34 @@
+{
+ "run": "q6",
+ "jobs": [
+  {
+   "piece": "s05-c07--moines-de-l-athos",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s05-c19--les-hobereaux",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s06-c07--les-primitifs-francais-contes-de-la-vierge",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s07-c10--les-freres-ennemis",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s07-c19--les-retours-les-haleurs-le-soldat",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s08-c11--bar-cochebas-notre-honneur",
+   "mode": "fresh",
+   "stopAt": "### CAHIERS DE LA QUINZAINE"
+  },
+  {
+   "piece": "s09-c04--le-rouet-d-ivoire",
+   "mode": "fresh"
+  }
+ ]
+}

@@ -28,7 +28,7 @@ const OUT_PER_FR_WORD = 2.2; // planning guess (translation + thinking); usage.j
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const PIECES = path.join(ROOT, "src/content/pieces");
 
-type Job = { piece: string; mode: "fresh" | "extend"; startAt?: string };
+type Job = { piece: string; mode: "fresh" | "extend"; startAt?: string; stopAt?: string };
 type Chunk = { id: string; piece: string; n: number; of: number; fr: string; prompt: string };
 type Result = { id: string; status: string; text: string; usage?: Anthropic.Usage; live?: boolean; model?: string };
 
@@ -137,6 +137,11 @@ function buildChunks(): Chunk[] {
       const hits = [...body.matchAll(re)];
       if (hits.length !== 1) throw new Error(`startAt found ${hits.length} times: ${job.piece}`);
       body = body.slice(hits[0].index);
+    }
+    if (job.stopAt) { // translate only what comes before stopAt; the rest has its own English
+      const at = body.indexOf(job.stopAt);
+      if (at < 0 || body.indexOf(job.stopAt, at + 1) >= 0) throw new Error(`stopAt not found exactly once: ${job.piece}`);
+      body = body.slice(0, at);
     }
     const parts = split(body);
     const name = field(fs.readFileSync(path.join(ROOT, "src/content/authors", `${field(fr.fm, "author")}.md`), "utf8"), "name");
