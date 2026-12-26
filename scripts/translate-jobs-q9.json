@@ -1,0 +1,11 @@
+{
+  "run": "q9",
+  "jobs": [
+    { "piece": "s05-c04--le-theatre-du-peuple", "mode": "fresh" },
+    { "piece": "s05-c17--a-chaque-jour", "mode": "fresh" },
+    { "piece": "s07-c14--les-vaincus-savonarole", "mode": "fresh" },
+    { "piece": "s07-c17--heureux-qui-comme-ulysse", "mode": "fresh" },
+    { "piece": "s08-c16--les-preoccupations-metaphysiques-des-physiciens-modernes", "mode": "fresh" },
+    { "piece": "s12-c05--dialogue-d-eleuthere", "mode": "fresh" }
+  ]
+}
