@@ -2,1248 +2,1261 @@
 cahier: s11-c14
 pieceSlug: the-milliets-ii-farewells
 lang: en
-title: The Milliets. II. Farewells
+title: "Les Milliet. II — Adieux"
 author: paul-milliet
 isAvertissement: false
-wordCount: 22097
+translationDate: "2026-12-25"
+translationNotes: "Translated from the French read against the scan; complete (printed pp. 1-107). Verse translated line for line, unrhymed. The old servant's misspelled letter (pp. 75-76) is given with misspellings."
+wordCount: 23429
 ---
 
 ## The Milliets. II. Farewells
 
-*The Milliet Family*
+*Paul Milliet*
 
-### I
+[p. 1] A FAMILY OF FOURIERIST REPUBLICANS
 
-#### 1852 — 1853
+[p. 3] the Milliets
 
-#### FIRST STAY IN GENEVA
+[p. 5] II. — the farewells
 
-*Homesickness. — A schoolboys' battle. — A prize for good marks. — A pretty debut for a future philosopher. — New songs. — A new exile.*
+[p. 7] 1852-1857
 
-##### 1
+### I. 1852-1853. First Stay at Geneva
 
-Scarcely had he arrived in Switzerland when F. Milliet received from the freemasons the most cordial welcome. Colonel Humbert, in particular, soon became one of his most devoted friends.
+[p. 11] Homesickness. — A battle of schoolboys. — A prize for good marks. — A pretty beginning for a future philosopher. — New songs. — New exile.
 
-The French exiles were numerous in Geneva, and my parents had the pleasure of finding there several of their friends from Le Mans. These fierce republicans, these so-called drinkers of blood, whom the Bonapartists portrayed as eating little children raw, were, I assure you, the gentlest men in the world, most of them learned, and as distinguished by heart as by intellect.
+#### 1
 
-M. Silly, for example, was a true scholar. In the history lessons he gave my sister, he was already trying to put into practice the method that has given so high a value to the works of my friend Doctor Letourneau: he studied the evolution of every great moral, religious, or political idea, in every age and in every country. A program too vast, certainly, but preferable to dry enumerations of dates, battles, and treaties.
+Hardly arrived in Switzerland, F. Milliet received from the freemasons the most cordial welcome. Colonel Humbert, in particular, was not long in becoming one of his most devoted friends.
 
-M. Silly had married a young and charming little peasant girl, whose all too summary instruction he tried to complete. Daughter of a miller, she had never left her village.
+The French exiles were numerous at Geneva and my parents had the pleasure of finding there several of their friends from Le Mans. These ferocious republicans, these pretended drinkers of blood, whom the Bonapartists represented as eating little children quite raw, were, I assure you, the gentlest men in the world, educated for the most part and as distinguished by the heart as by the intelligence.
 
-Condemned at first to internment in some little town I no longer remember, and obliged to present himself every morning at the town hall, M. Silly had been unable to resign himself to living in this sort of prison: even his walks were not to exceed a certain zone. He preferred exile with freedom. He had the idea of disguising himself as a priest, and thus managed to reach the frontier. His ascetic-looking face and the natural gravity of his manner did not belie his costume. He traveled for some time with a gendarmerie officer who, seeing him reading his breviary devoutly, would gladly have asked his blessing.
+M. Silly, for example, was a true scholar. In the history lessons that he gave my sister, he was already trying [p. 12] to put into practice the method that has given so high a value to the works of my friend, doctor Letourneau: he studied the evolution of each great moral, religious or political idea, in all times and in all countries. A program too vast assuredly, but preferable to the dry enumerations of dates, of battles and of treaties.
 
-In Geneva, M. Silly had great trouble finding a few lessons to give, and yet he would have been quite capable of teaching with honor in a university chair.
+M. Silly had married a young and charming little peasant girl, whose somewhat summary education he strove to complete. The daughter of a miller, she had never left her village.
 
-His young wife soon joined him, bringing her twin sons, still at the breast. She could not acclimatize herself to this country where everything was new to her. For hours she would sit motionless, dreaming of her mother, her family, her friends, the willow-bordered brook and the pretty mill where she had spent her happy childhood. These memories became an obsession with her. Homesickness is a grave illness, which medicine is powerless to combat.
+Condemned at first to internment in I no longer know what little market town, and obliged to present himself each morning at the town hall, M. Silly had not been able to resign himself to living in that sort of prison: even his walks were not to go beyond a certain zone. He preferred exile with liberty. He had the idea of disguising himself as a priest and thus succeeded in reaching the frontier. His face with its ascetic expression, and the natural gravity of his manners did not belie his costume. He traveled for some time with an officer of gendarmerie who, seeing him devoutly reading his breviary, would willingly have asked him for his blessing.
 
-Madame Silly was wasting away. Her husband having decided to send her to spend some time with her parents, she took her sons with her; and this poor scholar, so little expert in the practical affairs of life, found himself alone again.
+At Geneva, M. Silly found with great difficulty a few lessons to give, and yet he would have been capable of teaching with honor in a University chair.
 
-Arrived in France, Madame Silly did not stop weeping. She loved her husband with a kind of religious adoration, which his high moral worth well deserved. She reproached herself for having abandoned this good man who had so great a need of her. Thinking herself cured, she returned to Geneva, but after a short time the homesickness came over her worse than ever, and the doctor ordered her to leave again. Heavy expense and still greater sorrow!
+His young wife was not long in rejoining him, bringing her two twin sons, still at the breast. She did not succeed in becoming acclimatized in this country where all was new to her. For hours, she would remain motionless, dreaming of her mother, of her family, of her friends, of the brook bordered with willows and of the pretty mill, where she [p. 13] had passed her happy childhood. These memories became for her an obsession. Homesickness is a grave illness, which medicine is powerless to combat.
 
-Those who have never known exile will have difficulty understanding these unreasonable feelings, whose obsession certain tender souls cannot push away.
+Madame Silly was wasting away. Her husband having decided to send her to spend some time with her parents, she took her sons away; and this poor scholar, so little expert in the things of practical life, found himself alone again.
 
-Who shall say how many unspoken sufferings, how many broken existences must weigh upon the memory of the criminal authors of the coup d'État!
+Arrived in France, madame Silly did not cease weeping. She loved her husband with a sort of religious adoration, which his high moral worth well deserved. She reproached herself for having abandoned this man so good, who had such great need of her. Believing herself cured, she would come back to Geneva, but at the end of a short time, the longing for home would take hold of her worse than ever, and the physician would order her to leave again. Heavy expenses and a grief greater still!
 
-##### 2
+Those who have not known exile will have difficulty in understanding these feelings hardly reasonable, but whose obsession certain tender souls do not succeed in driving away.
 
-For neighbors we had other exiles: M. Plissonnier, a tall, dry, lean figure, a sort of loyal and frank Don Quixote. A clumsy comrade had, while hunting, sent a buckshot into his eye, and he had remained one-eyed, which did not prevent him from being an excellent watchmaker. His young wife, charming of face, with her brown eyes and her wavy chestnut hair, had the most pleasing countenance. Gentle and firm, of a cheerful and ever-even humor, she brought up her two sons very well. The elder, Julien, a great friend of Fernand's, had profited from the drawing lessons my father gave us; he became a talented sculptor and an excellent professor. Time has had no hold on him; he has kept that good infectious gaiety which is the spontaneous and irresistible expression of a natural spirit. At that time the amiable gavroche had an inexhaustible verve; he invented a thousand unforeseen drolleries, such as fishing with hooks, from the top of the Saint-Antoine promenade, for the hats of the peasants come to market.
+Who will say how many unavowed sufferings, how many broken existences must weigh on the memory of the criminal authors of the coup d'État!
 
-There were then at La Servette vast construction yards. Large planks, stacked in enormous piles, formed tall square towers with an empty space in the middle. No one watched us; we climbed like cats and descended into the depths of the tower. For Fernand and Julien it was a matter of smoking a bit of cigar in secret, at the risk of setting fire to the whole neighborhood. For the other children, this refuge had something mysterious about it. Obviously no one would have had the idea of looking for us there; it was our cavern of the Arabian Nights. Our mothers, soon worried, called us from all sides, but we were careful not to answer; motionless, crouched on the ground, speaking low, we looked at one another with marveling eyes. What charmed us was the danger of being surprised. It was there that one day Julien showed Fernand a few passages from a book whose reading had been forbidden him: *Daphnis and Chloe*. The harm was not great, but had the work been more licentious, it would have had the same attraction: that of forbidden fruit.
+#### 2
 
-What inconsistency in young minds! Trust me, says the father, you know I want only your good. The child lets himself be guided. Don't eat this, it is indigestible and would make you ill. The child obeys. Watch out for that stick, it is poorly polished, you'll prick your hands! The child obeys still. Do not read that book, do not look at that picture, they would soil your imagination, they would corrupt your judgment. The child obeys no longer. He watches impatiently for the first chance to read in secret the forbidden book, to glance furtively at the harmful picture. What inconceivable attraction drives him to seek unwholesome nourishment for his mind? Is the cleanliness of the soul, then, less important than that of one's clothes?
+We had for neighbors other exiles: M. Plissonnier, a tall body lean and spare, a sort of loyal and frank Don Quixote. A clumsy comrade had, while hunting, sent into his eye a grain of shot, and he had [p. 14] remained one-eyed, which did not prevent him from being an excellent journeyman watchmaker. His young wife, charming of face, with her brown eyes and her wavy chestnut hair, had the most prepossessing countenance. Gentle and firm, of a sprightly and always even humor, she brought up her two sons very well. The elder, Julien, a great friend of Fernand, knew how to profit by the drawing lessons that my father gave us; he has become a sculptor of talent and an excellent teacher. Time has had no hold on him; he has kept that good communicative gaiety which is the spontaneous and irresistible explosion of natural wit. At that time, the amiable Gavroche had an inexhaustible verve; he invented a thousand unforeseen drolleries, such as to fish with a line and with hooks, from the top of the promenade de Saint-Antoine, for the hats of the peasants come to market.
 
-A few Genevan families, or of French origin — the Bauds, the Dariers, the Reynauds — welcomed our parents with a cordiality of which I keep a grateful memory.
+There were then at the Servette vast building yards. Great planks, heaped in enormous piles, formed high square towers, with an empty space in the middle. No one was observing us, we would climb like cats, and we would go down again into the depths of the tower. For Fernand and for Julien, it was a matter of smoking the end of a cigar in hiding, at the risk of setting fire to the whole quarter. For the other children, this refuge had something mysterious. Evidently no one would have the idea of looking for us there, it was our cave of the thousand and one nights. The mamas, soon anxious, would call us from all sides, but we took good care not to answer; motionless, squatting on the ground, speaking low, we would look at one another with sparkling eyes. What charmed us was the danger of being [p. 15] surprised. It was there that one day Julien showed Fernand a few passages of a book which he had been forbidden to read: *Daphnis and Chloe.* The harm was not great, but had the work been more licentious, it would have had the same attraction: that of the forbidden fruit.
 
-##### 3
+What inconsistency in young minds! Have confidence in me, says the father, you know it, I want only your good. The child lets himself be directed. Do not eat this dish, it is indigestible and would make you ill. The child obeys. Take care of that bench, it is freshly painted, you would stain your clothes! The child obeys again. Do not read this book, do not look at this picture, they would soil your imagination, they would corrupt your judgment. The child obeys no longer. He watches with impatience for the first occasion to read in hiding the forbidden book, to look by stealth at the unclean picture. What inconceivable attraction drives him to seek for his mind an unwholesome food? Is the cleanliness of the soul then less important than that of clothes?
 
-Geneva was still a very small town, enclosed in its old fortifications, which were only beginning to be demolished, and the manners of Calvin's city also kept all their puritan rigidity. We lived outside the town, at La Servette, and four times a day my brother and I had to make a rather long trip to go to the Collège.
+A few families of Geneva or of French origin, the Bauds, the Dariers, the Reynauds, welcomed my parents with a cordiality for which I keep them a grateful remembrance.
 
-In the fourth form Fernand was an undisciplined schoolboy. He trusted in the liveliness of his intelligence and his happy memory to dispense himself from long study. More than once, in the company of his friend Julien, he played truant. With twenty-five or thirty sous in his pocket, the German lesson was agreeably replaced by a boat-ride. The lake was so blue, the air so pure! Our classes, however, were not very long, always interrupted by a quarter-hour of recreation. The bell rings, the doors fly open with a crash all around the great courtyard, and from each of them, with savage cries, a flock of frantic urchins comes pouring out.
+#### 3
 
-On the right are the *lapins*, on the left the *francs-chiens* — that is, those who studied only the French language — and epic battles would begin: a *lapin* would seize the iron handle of a classroom door, and there, bent double, head lowered, he would not let go of this post of honor. Victory belonged to the party that remained master of the door. Proudly grouped around their champion, the young *lapins* defied the opposing camp, barking in a martial rhythm: Down with the *francs-chiens!* down with the *francs-chiens!* These answered on the same tune: Down with the *lapins!* The chiefs gathered their soldiers, stirred up their courage, the clamor rose ever fuller, in a rhythm ever more precipitate, and a compact troop hurled itself to the assault.
+Geneva was still quite a small town, shut in by its old fortifications which people were only beginning to demolish, and the manners of the city of Calvin also kept all their puritan rigidity. We lived outside the town, at the Servette, and four times a day, [p. 16] we had to make, my brother and I, a fairly long journey to get to the *Collège*.
 
-It was then an indescribable scuffle; you would have said an enormous packet of serpents, a swarming of arms and legs intertwined. The boys climbed upon this monstrous mass, hitting, pulling, pushing, howling.
+Fernand was, in the fourth class, an undisciplined schoolboy. He trusted to the liveliness of his intelligence and to his happy memory to excuse himself from studying at length. More than once, in company with his friend Julien, he played truant. If they had four sous in their pockets, the German lesson was pleasantly replaced by an outing in a boat. The lake was so blue, the air so pure! Yet our classes were not very long, always interrupted by a quarter of an hour of recreation. The bell rings, the doors open with a crash all around the great courtyard, and from each of them there escapes, with savages' cries, a flight of bedeviled urchins.
 
-I have always had little taste for brutal games, and ordinarily, with the little ones, we attended as mere spectators these heroic struggles, in which our elder brothers distinguished themselves by admirable feats. One day, however, I had the honor of being chosen to hold the doorknob. I was a *lapin* in my soul. Why? I should have been hard pressed to say, but I would have let myself be hacked to pieces rather than let go. Besides, my brother was there, making a rampart of his body for me. Victory was uncertain; we were about to be crushed by numbers when suddenly, coming out of his lodge, the porter, little father Leuba, advanced, solemn in his long frock coat which came down to his heels. He tried to pronounce the *Quos ego!* But at once, sudden change of front! The two armies turned about and united against the common enemy: hisses, jeers, and taunts were drowned by a formidable chorus in unison: *Pipelet, Pipelet, Pipelet pon pon fill!* (ter). The worthy agent of authority could not make his paternal remonstrances heard. Fortunately the bell recalled all the combatants to class.
+On the right it is the *rabbits,* on the left the *francs-chiens,* that is to say those who studied only the French language, and epic struggles would begin: A rabbit would seize the iron handle of a classroom door and there, his back bent, his head lowered, he did not let go of that post of honor. The victory belonged to the party that remained master of the door. Proudly grouped around their champion, the young *rabbits* would defy the opposing camp, barking to a martial rhythm: Down with the francs-chiens! down with the francs-chiens! These would answer to the same tune: Down with the rabbits! The chiefs would gather their soldiers, would rouse their courage, the clamor would rise more and more sustained, to a rhythm more and more hurried, and a compact troop would rush to the assault.
 
-We come back very heated, panting, and still all atremble from the emotions of the struggle. Soon there were so many bruises, sprains, and black eyes that the police had to intervene. They put an end to these savage games, survival of epic puerilities and apprenticeship in life. Atavism alone can explain the evil feelings that animated these schoolboys — feelings that were, after all, no more absurd than the hatreds between two neighboring nations or between sister races. Some studied Latin, often unwillingly; the others did not study it. Fine motive for hatred! Thus the nationalists detest all those who do not speak French. Must we despair of seeing manners soften, and enemy brothers extend their hands to one another? Shall we always be as foolish and more cruel than schoolboys? Under the First Empire, in ten years, one million seven hundred thousand Frenchmen died on the battlefield. And there are people who put their hopes in the return of so glorious a regime!
+There was then an indescribable scuffle; one would have said an enormous bundle of serpents, a swarming of arms [p. 17] and of legs intertwined. The urchins would climb on this monstrous mass, hitting, pulling, pushing, howling.
 
-The games of schoolboys are sometimes an apprenticeship for life: the noble game of prisoner's base, for instance, gives the child very wholesome emotions. Later, in business, in politics, in religion, everywhere, he will find again this division into two camps, this emulation, this ardent desire to carry off the victory. But here at least the struggle is neither brutal nor hateful, and it remains subject to rules. The child can already learn there to know men a little: he will observe that some submit loyally to the conventions accepted by common accord, while others seek to evade them. Certain schoolboys, against all evidence, will deny having been caught, and this native bad faith is one of those traits of character which are hard to correct. The joy of taking prisoners, the nobler joy of delivering one's comrades, the shame of defeat, the hope of success — all these feelings are taken seriously by young minds. They find in this little drama an exercise as useful to the culture of the moral sense as gymnastics can be to the development of the muscles and the circulation of the blood.
+I have always had little taste for brutal games and, ordinarily, with the little ones, we were present as simple spectators at these heroic struggles, in which our big brothers distinguished themselves by admirable feats of prowess. One day however I had the honor of being chosen to hold the handle of the door. I was a *rabbit* in my soul. Why? I should have been much embarrassed to say, but I would have let myself be hacked in pieces rather than let go. Besides my brother was there, making me a rampart of his body. The victory was uncertain; we were about to be crushed by numbers, when suddenly, coming out of his lodge, the porter, little père Leuba, comes forward, solemn in his long *frock coat,* which came down to his heels. He tries to pronounce the *Quos ego!* But at once, a sudden change of front! The two armies face about and unite against the common enemy: Hootings, whistles, gibes are covered by a formidable chorus in unison: Pipelet, Pipelet, Pipelet pon pon fifi! *(three times).* The worthy agent of authority did not succeed in making his paternal remonstrances heard. Happily the bell called all the combatants back to class.
 
-Study has never bored me. Moreover, the bump of approbativeness continued to grow and to give me wise counsel. To obtain the prize for good marks — such was the goal my ambition set itself. But this high reward was granted only to him whose conduct, during the whole year, had not earned a single bad mark. Now, one of my neighbors in class having committed some impropriety or other, none of us was willing to denounce him; the whole bench was punished with a bad mark. Farewell to my dreams of glory!
+We would come back in very heated, panting, and still all quivering with the emotions of the struggle. There was soon such a number of bruises, of sprains, of blackened eyes, that the police had to intervene. They put an end to these savages' games, a survival of primitive periods and an apprenticeship for life. Atavism can alone explain the bad feelings that animated these schoolboys, feelings [p. 18] that were not, in sum, more absurd than the hatreds between two neighboring nations or between sister peoples. The ones studied Latin, often against the grain, the others did not study it. A fine motive for hatred! In the same way the nationalists detest all those who do not speak French. Must one despair of seeing manners grow gentler, and enemy brothers hold out their hands to one another? Shall we always be as foolish as schoolboys and more cruel? Under the first Empire, in ten years, one million seven hundred thousand Frenchmen died on the fields of battle. And there are people who put their hope in the return of so glorious a regime!
 
-With a very heavy heart I told Fernand this sad news. At once he was indignant. For himself he scorned good marks and prizes, but he took to heart his little brother's reputation for good behavior. He does not hesitate, wipes my eyes, takes me by the hand, and bravely leads me straight to the Principal, M. Bétant, the illustrious Hellenist.
+Schoolboys' games are sometimes an apprenticeship for life: the noble game of prisoners' base, for example, procures for the child very healthy emotions. Later, in business, in politics, in religion, everywhere, he will find again this division into two camps, this emulation, this ardent desire to carry off the victory. But here at least the struggle is not brutal, nor full of hate, and it remains subject to rules. The child can already learn in it to know men a little: he will observe that some submit loyally to the conventions accepted by common accord, while others seek to elude them. Certain schoolboys, against all evidence, will deny having been taken, and this native bad faith is one of those traits of character that are difficult to correct. The joy of making prisoners, that nobler one of delivering one's comrades, the shame of defeat, the hope of success, all these feelings are taken seriously by young minds. They find in this little drama an exercise as useful to the culture of the moral sense, as [p. 19] gymnastics can be to the development of the muscles and to the circulation of the blood.
 
-We are received very paternally; Fernand, very dignified, recounts with ardor; he tells of my long existence of assiduous work, my gentleness, my innocence; he lets it be glimpsed at the glorious prize to which my just ambition aspires; he is indignant that one should have dared to ask of me an act of informing: we are French, we are exiles, but not Jesuits, we have never denounced anyone, is it just to be punished for that? I listened astonished, ravished in admiration, moved with gratitude for my excellent brother. For his part, good M. Bétant smiled, himself touched by the persuasive ardor my eloquent advocate brought to the defense of so fine a cause. He promised that the bad mark should be erased. And it is thus that, thanks to my brother, I still possess a superb red book in which all the games of schoolboys are explained.
+Study has never bored me. Moreover, the bump of *approbativeness* continued to grow and to give me wise counsels. To obtain the prize for good marks, such was the goal that my ambition proposed to itself. But this high reward was granted only to him whose conduct, during the whole year, had not deserved a single bad mark. Now, one of my neighbors in class having committed I know not what incongruity, none among us would denounce him; the whole bench was punished with a bad mark. Farewell my dreams of glory!
 
-##### 4
+With a very heavy heart, I told Fernand this sad news. At once there he is indignant. He disdained for himself good marks and prizes, but he took to heart his little brother's reputation for good conduct. He does not hesitate, wipes my eyes, takes me by the hand, and bravely leads me quite straight to the Principal's, M. Bétant, the illustrious Hellenist.
 
-Of all the friends remaining in France, the one who missed us most was assuredly Madame de Tucé. She had a tender affection — well shared, moreover — for my mother, in whom there seemed to live again that Louis de Tucé she had lost too young, and whom she had never ceased to weep for. It was indeed her charming face, her keen intelligence, her rare kindness. Very active and very thrifty, Madame de Tucé had found in her daughter a devoted collaborator, but she now had to suffice alone for the management of her properties, and the burden was beginning to seem heavy to her. Old age was approaching; help would become necessary, and yet she was too jealous of her authority to consent easily to share it. When her younger daughter should be married, she would find herself in absolute isolation, at the age when one needs to feel surrounded by care and affection. My grandmother's greatest desire would have been to keep her grandchildren near her. She would gladly have taken a tutor to let us continue our studies at her home. When my mother took us to Fleurigny, she spared nothing to make the stay agreeable to us. To Fernand she gave a little carriage with a donkey; to Alix, a pretty black heifer; to Paul, a kid goat and a pigeon. Not wishing to let herself be forgotten, she wrote to us often; here is one of her letters:
+We are received very paternally; Fernand, very dignified, tells it with fire; he tells my long existence of assiduous work, my gentleness, my innocence; he lets the glorious prize be glimpsed to which my just ambition aspires; he is indignant that anyone has dared to ask me to inform: we are French, we are exiles, but not Jesuits, we have never denounced anyone, is it just to be punished for that? I was listening astonished, ravished with admiration, moved with gratitude for my excellent brother. For his part the good M. Bétant was smiling, touched he too by the persuasive ardor that my eloquent advocate brought to the defense of so [p. 20] fine a cause. He promised that the bad mark would be effaced. And that is how, thanks to my brother, I still possess a superb red book, in which all the games of schoolboys are explained.
 
-##### Madame de Tucé to Alix
+#### 4
 
-*Fleurigny, 13 August 1852.*
+Of all the friends who had remained in France, the one who missed us the most was assuredly madame de Tucé. She had a tender affection, well shared moreover, for my mother, in whom there seemed to live again that Louis de Tucé whom she had lost too young and whom she had never ceased to weep for. It was indeed his charming face, his lively intelligence and his rare goodness. Very active and very thrifty, madame de Tucé had found in her daughter a devoted collaborator, but she had now to suffice alone for the management of her properties, and the burden was beginning to seem heavy to her. Old age was approaching; a helper would become necessary, and yet she was too jealous of her authority to consent easily to share it. When her younger daughter was married, she would find herself in an absolute isolation, at the age at which one needs to feel oneself surrounded with care and with affection. My grandmother's greatest desire would have been to keep her grandchildren near her. She would willingly have taken a tutor to have us continue our studies in her house. When my mother took us to Fleurigny, she spared nothing to make our stay there agreeable. To Fernand, she gave a little carriage with a donkey; to Alix, a pretty black heifer; to Paul, a kid and a pigeon. Not [p. 21] wishing to let herself be forgotten, she wrote to us often; here is one of her letters:
 
-I like to think that all the beautiful things you have seen do not make you forget this poor grandmother who, last year at this time, was waiting for you, counting the days that remained before seeing you arrive. Fleurigny was very pretty, very gay, when you were all together.
+*Madame de Tucé to Alix*
 
-Noémi has arrived from Blois; she enjoyed herself and learned to make artificial flowers.
+Fleurigny, this 23 August 1852.
 
-I also want, dear Lilie, to tell you about Jeanne. She is a chubby little dodon who somewhat resembles you, she is in dresses, holds herself straight like her dear grandmother; she has bold eyes, a tight beak, holds herself a little stiff; when she wants she has a very gracious air, but she reserves that for the people of Les Goutils whom she knows better than us. I am making her a beautiful white dress in muslin wool to take her to Montoire, where they are vaccinating.
+I take pleasure in thinking that all the beautiful things you have seen do not make you forget this poor grandmother who, last year, at this time, was waiting for you, counting the days that remained before seeing you arrive. Fleurigny was very pretty, very gay, when you were all gathered here...
 
-The following year Madame Milliet made a new trip to Fleurigny, in order to see her mother again and to take little Jeanne back from her nurse.
+Noémi is just back from Blois, she enjoyed herself there and learned to make artificial flowers.
 
-Madame de Tucé received us with her accustomed tenderness, but with a shade of sadness. She would have wished to keep all four of us, and railed against politics. Her irritation against M. Milliet was extreme. Fernand wrote to his father:
+I want too, dear Lilise, to talk to you of your Jeanne. She is a big fat baby who is a little like you, she is in frocks, holds herself straight like her dear grandmother; she has bold eyes, pinched lips, a slightly pale look; takes on when she wishes a very gracious air, but she reserves that for the people of les Coutils whom she knows better than us. I am making her a fine blue dress of wool muslin to take her to Montoire, where they are vaccinating.
 
-I am very well at Fleurigny. Decidedly, I am only fit to be a peasant; today is the hiring fair, and I am going to hire myself out to my grandmother, who asks for me. I shall have no more themes to do and I shall always be good for loading manure, going to fetch grass, and driving the horses. They say it is better to be the first in a village than the second in Rome, and I hope to be of the first rank in these manual and little spiritual labors. I would much like to have something spiritual to tell you, but I am not strong on the spiritual. That does not prevent that I shall be very happy when I see you again and can embrace you.
+The following year, madame Milliet made a new journey to Fleurigny, in order to see her mother again and to take back little Jeanne from her nurse.
 
-Meanwhile, I am still your respectful son.
+Madame de Tucé received us with her accustomed tenderness, but with a shade of sadness. She would have liked to keep all four of us and cursed politics. Her irritation against M. Milliet was extreme.
+
+Fernand wrote to his father:
+
+I am very comfortable at Fleurigny. Decidedly, I am fit only to make a peasant; today is the *hiring fair* and I am going to hire myself out to my grandmother who is asking for me. I shall have no more Latin proses to do and I shall always be good for [p. 22] loading dung, for going to fetch the grass and for driving the horses. It is better, they say, to be the first in a village than the second at Rome, and I hope to be a first-rate hand at these manual and hardly witty labors. I should like very much to have something witty to say to you, but I am not strong on the witty. That does not prevent my being very happy when I see you again and can kiss you.
+
+Meanwhile, I am always your respectful son.
 
 Fernand-Félix MILLIET
 
-Every year, Madame Milliet helped her mother in the making of a few bottles of orange, blackcurrant, and walnut-husk liqueur, gifts destined for her friends and her farmers. She also gave each of her grandchildren a tiny flask, on which our name was inscribed and which, carefully deposited on the highest shelf of a cupboard, was reserved for next year's little dinner-parties.
+Each year, madame Milliet helped her mother in the making of a few bottles of orange liqueur, of black currant and of walnut-husk, gifts intended for her friends and for her tenant farmers. She gave some also to each of her grandchildren a tiny flask, on which our name was inscribed and which, carefully placed on the highest shelf of a cupboard, was reserved for the dolls' dinners of the coming year.
 
-Fernand and I had found these liqueurs of an exquisite taste. One day when we were not being watched, he climbed up on a chair, I myself climbed onto his back, and I seized the precious flasks. Were they not our personal property? Off we went to the neighboring hamlet, with the abominable idea of letting our little sister taste this delicious beverage. Along the way we each drank a tiny sip, then we exchanged flasks; it was sweet as honey, and it warmed one inside! Another sip! Fernand sang at the top of his voice, but I was no longer laughing. In one draught I had emptied the whole flask. The effect was instantaneous. I rolled dead-drunk into the ditch. — Horrified, Fernand ran to the house: Come quickly! Paul is dead! — What a stir! I was carried to my bed, where I remained for a long time gravely ill.
+Fernand and I had found in these liqueurs an exquisite taste. One day when we were not watched, he climbed on a chair, I climbed myself on his back and I seized the precious flasks. Were they not our personal property? There we are off to the neighboring hamlet, with the abominable idea of making our little sister taste this delicious beverage. On the way, we each drank quite a small mouthful, then we exchanged our flasks; it was sweet as honey, and it warmed one inwardly! One more mouthful! Fernand was singing at the top of his lungs, but as for me, I was already laughing no longer. At one draught, I had emptied the whole entire phial. The effect was like a thunderclap. I rolled dead drunk into the ditch. — Terrified, Fernand runs to the house: [p. 23] Come quickly! Paul is dead! — What a commotion! I am carried into my bed, where I remained for a long time gravely ill.
 
-I was too well punished for them to scold me. I had seen the despair of my family. All my life I have kept an invincible repugnance for alcoholic drinks.
+I was too much punished for anyone to scold me. I had seen the despair of my family. All my life I have kept an invincible repugnance for alcoholic drinks.
 
-##### 5
+#### 5
 
-The songwriter's trade is rarely profitable. My father had had exile for sole reward, but that did not prevent him from continuing. — At Geneva, the hearts of the refugees were still bleeding from the misfortunes and shames of the Fatherland; my father made himself their interpreter in a little collection of songs that he published without the author's name. These songs had a real success; they were sung in the streets of Geneva. Their violent style was well in accord with the feelings that then animated all the exiles. History throws over events a veil that softens their horror, but force reigned alone: Hugo was at Jersey, Quinet at Brussels, Michelet driven from his chair at the Collège de France, the press gagged; the country seemed beheaded. It is easy to imagine the egoistical calm of those who looked on with resignation at such shames. My father was not of those.
+The trade of songwriter is rarely advantageous. My father had had exile for his whole reward, but that did not prevent him from continuing. — At Geneva, the hearts of the refugees were still bleeding from the misfortunes and from the shames of the Fatherland; my father made himself their interpreter in a little collection of songs that he published without the author's name. These songs had a real success; they were sung in the streets of Geneva. Their violent style was well in accord with the feelings that then animated all the exiles. History throws over events a veil that lessens the horror of them, but force reigned alone: Hugo was in Jersey, Quinet in Brussels, Michelet driven from his chair at the Collège de France, the press gagged; the country seemed beheaded. It is little to be envied the selfish calm of those who are present with resignation at such shames. My father was not of that number.
 
-Our friends remaining in France did not forget us; their letters brought us the precious testimony of their faithful affection. — It is in verse that my father answered the young Muse who had sent him some of her new poems.
+Our friends who had remained in France did not forget us; their letters brought us the precious testimony of their faithful affection. — It is in verse that my father answered the young Muse who had sent him some of her new poems.
 
-##### To Madame Clémentine Giedroyck
+[p. 24] *To madame Clémentine Giedroyck*
 
 O my sister, your voice is sweet,  
 To our ear, to our heart;  
 When one hears it, of sorrow  
 The sharpened sting is blunted.
 
-Sing on, charm our days!  
+Sing still, charm our days!  
 To your fraternal lyre,  
-Like a simple and faithful echo  
-Mine will always answer.
+Like an echo simple and faithful  
+Mine will answer always.
 
-With your pure hand  
-You have wiped the exile's brow  
+You have with your pure hand  
+Wiped the brow of the exile  
 And, turning the affront away from him,  
 Covered the perjurer with shame.
 
-Thank you for your touching strains!...  
-But these divine songs of the soul  
-France in mourning claims from you:  
+Thank you for your touching accords!...  
+But these divine transports of the soul  
+France in mourning claims them from you:  
 For her your tears and your songs!
 
-To help me bear my pains,  
-Heaven has set upon my way  
-A companion with a divine heart  
+To help me to bear my pains,  
+Heaven has put on my road  
+A companion with a heart divine  
 All filled with serene virtues.
 
-Beside her I find always  
-Joy at the bottom of sadness,  
+Near her I find always  
+Joy in the depths of sadness,  
 And, with a glance, the enchantress  
-Can gild my darkest days.
+Knows how to gild my darkest days.
 
-From homesickness on the pale brow  
-Her smile effaces the lines,  
-She transforms into a paradise  
-The very land of exile.
+From homesickness with its wan brow  
+Her smile effaces the folds,  
+It transforms into a paradise,  
+The land of exile itself.
 
 But with tears of blood,  
-Weep, weep upon the fatherland,  
-This noble mother withered,  
-Whose flank a bandit tears.
+Weep, weep over the fatherland,  
+That noble mother dishonored,  
+Whose flank a bandit clutches.
 
-Let pity grave and serene  
-Spread, like a white mantle,  
+[p. 25] Let your pity grave and serene  
+Spread itself, like a white mantle,  
 Over the martyr in the tomb,  
 Over the captive bearing his chain.
 
-Of the scourging iamb  
+With the scourging iambus  
 Arm yourself, wrathful muse,  
-And let the lightning of thought  
-Make our oppressor pale.
+And let the lightning of your thought  
+Make our oppressor turn pale.
 
-It must be, you see, that without respite  
-Every song which is not gagged,  
-Every arm which is not chained  
-Should slap him and call him coward.
+It must be, do you see, that without respite  
+Every song that is not gagged,  
+Every arm that is not chained  
+Should slap him and name him coward.
 
 Then at last, weary of punishing,  
-Sing in your prophetic voice  
+Sing with your prophetic voice  
 The return of the Republic,  
 That dawn of the future.
 
-*August 1852.*
+August 1852.
 
-##### THE EMPIRE
+THE EMPIRE
 
-The Empire! it is murderous, barren war,  
-Beneath the hooves of horses crushing the ears of grain;  
-It is the impetuous torrent leaving only wreckage;  
-Lately it overflowed, sterilizing the world.
+The Empire! it is homicidal, barren war,  
+Under the feet of the horses crushing the ears of wheat;  
+It is the raging torrent leaving nothing but wreckage:  
+Not long ago it overflowed, making the world sterile.
+
+. . . . . . . . . .
 
 The Empire! it is the horrible with the ridiculous,  
-It is Mandrin's band plundering the treasury;  
-Generals, magistrates, and prelates, gorged with gold,  
-Wallow in blood, wine, and debauchery.
+It is Mandrin's band pillaging the treasury;  
+Generals, magistrates and prelates, gorged with gold,  
+Wallow in blood, in wine and in debauch.
 
 The Empire! it is France in the power of a scoundrel,  
-It is the scaffold, exile, prison, and tears.  
-Our soldiers turned into jailers, into gendarmes,  
-The lame stick that serves as helper to the ignoble cudgel!
+It is the scaffold, exile, prison and tears,  
+Our soldiers transformed into jailers, into gendarmes,  
+The saber that serves as helper to the ignoble cudgel!
 
-O bandit! the future does not stab itself!  
-Immortal, it advances; upon its magnificent brow  
-One sees these words shining: Liberty! Republic!  
-And the peoples stretch toward it their thousand arms.
+. . . . . . . . . .
 
-##### TO NEMESIS
+[p. 26] O bandit! the future is not to be stabbed!  
+Immortal it comes forward; on its magnificent brow,  
+One sees these words shine: Liberty! Republic!  
+And the peoples toward it stretch out their thousand arms.
+
+TO NEMESIS
 
 Come, Nemesis, avenging goddess,  
-You who punish all perverse beings,  
-Let your bloody scourge rise once more;  
+You who punish all perverse beings  
+Let your bloody whip be raised anew;  
 To work, to work, O daughter of hell!  
-Do you not see those haughty phalanxes  
+Do you not see these haughty phalanxes  
 Of criminals who must be terrified?  
-Come, knot anew the cords of your lash,  
-There are still wicked ones to whip.
+Come, make new knots in your lashes,  
+There are always wicked men to whip.
 
-Was there ever seen, overflowing on France,  
-More infamy and corruption,  
-Ever prelates showing such arrogance,  
-Ever rascals of prouder ambition?  
-Ever, in short, coming forth from the jesuit-warrens,  
-So many owls braving the sun?  
-Come, knot anew the cords of your lash,  
-There are still scoundrels to whip.
+Was there ever seen to overflow on France  
+More of infamy and of corruption,  
+Ever poltroons to show so much arrogance,  
+Ever knaves a prouder ambition?  
+Ever in short, coming out of the Jesuits' dens,  
+So many owls to face the sun?  
+Come, make new knots in your lashes,  
+There are always cheats to whip.
 
-Frightful contrast, worthy of our sorrows,  
-Iniquity, shame of the human race!  
-See those palaces overflowing with wealth  
-Beside the hovels where men die of hunger.  
-For the small the laws are barriers,  
+A frightful contrast, worthy of our sadnesses,  
+Iniquity, shame of the human kind!  
+See these palaces overflowing with riches  
+Near the hovels where people are dying of hunger.  
+For the little the laws are barriers,  
 But over them the great can leap.  
-Come, knot anew the cords of your lash,  
-There are still masters to whip.
+Come, make new knots in your lashes,  
+There are always masters to whip.
 
-But in vain shall traitors and despots  
-League themselves against liberty;  
+But it is in vain that traitors and despots,  
+Will league themselves against liberty;  
 Yes, we shall see their soldiers and their fleets  
-Melt in the sun of Fraternity.
+Melt in the sun of Fraternity.  
+[p. 27] No more tyrants! The peoples will be brothers,  
+Then, then they will be able to say again:  
+Go, Nemesis, throw your lashes far away,  
+For there are no more wicked men to whip.
 
-No more tyrants! The peoples shall be brothers,  
-Then, then they shall be able to repeat:  
-Go, Nemesis, throw your lash far from you,  
-For there are no more wicked ones to whip.
+#### 6
 
-##### 6
+How did the city of Geneva which glories in a long and generous tradition of hospitality, have the sad courage to renounce the right of asylum, and to drive off this family of republicans who were living in its midst so peaceably? Some songs! What a great crime! The freemasons of Geneva had given Félix Milliet a fraternal welcome; the Jesuits of Le Mans denounced him to the imperial government which demanded a new exile; and the Genevan authorities, too weak to resist the emperor of the French, believed they had to obey him. — Early in the morning some policemen came into our house, seized the papers that were in the writing desk, and took my father away to prison. The *Journal de Genève* published a perfidious article in which F. Milliet was represented at once as a dangerous conspirator and as an agent provocateur, "allied to the French nobility." They were seeking to make him suspect to his friends.
 
-How did the city of Geneva, which glories in a long and generous tradition of hospitality, have the sad courage to renounce the right of asylum, and to drive away this family of republicans who lived among them so peacefully? Songs! What a great crime! The freemasons of Geneva had given Félix Milliet a fraternal welcome; the Jesuits of Le Mans denounced him to the imperial government, which demanded a new exile; and the Genevan authorities, too weak to resist the Emperor of the French, thought they had to obey him. — Early in the morning, police agents entered our home, seized the papers found in the secretary, and led my father off to prison. The *Journal de Genève* published a perfidious article in which F. Milliet was represented as both a dangerous conspirator and an *agent provocateur*, "allied with the French nobility." They sought to render him suspect to his friends.
+Colonel Humbert was indignant. He was threatening to deliver the exile and to raise a riot. My father was made to leave in secret.
 
-Colonel Humbert was indignant. He threatened to free the exile and to raise a riot. They smuggled my father away in secret.
+My mother did not hesitate: she entrusted her children to friends, and furnished with a few letters of recommendation, went to Berne to plead her husband's cause with the federal authorities. The delegate for foreign affairs [p. 28] sent her on to the President of the federal Council, the latter to other high functionaries. One of them gave his audiences in a beer hall, where my mother found him smoking his pipe and absorbing a prodigious number of mugs. He listened to the petition with much benevolence, excused himself by the necessities of politics stronger than the duties of hospitality. The Swiss government could not, for a simple songwriter, fall out with its powerful neighbor.
 
-My mother did not hesitate: she entrusted her children to friends, and provided with a few letters of recommendation, went to Bern to plead her husband's cause with the federal authorities. The delegate for foreign affairs sent her back to the President of the Federal Council, who in turn sent her to other high officials. One of them gave his audiences in a brasserie, where my mother found him smoking his pipe and absorbing a prodigious number of tankards. He listened to her petition with much benevolence, excused himself on the necessities of politics, stronger than the duties of hospitality. The Swiss government could not, for a mere songwriter, fall out with its powerful neighbor.
+Under the guard of a single policeman, F. Milliet was dispatched to Antwerp and embarked for England.
 
-Under the guard of a single police agent, F. Milliet was dispatched to Antwerp and embarked for England.
+The poet who had just expressed so energetically his indignation and who felt so keenly the misfortunes of his country, accepted with a saddened resignation his own misfortune. It is to his devoted friend, to colonel Alexandre Humbert, that he dedicated the following verses, of an inspiration so noble and so moved:
 
-The poet, who had just expressed his indignation so energetically and who felt so keenly the misfortunes of his country, accepted his own misfortune with saddened resignation. It is to his devoted friend, Colonel Alexandre Humbert, that he dedicated the following verses, of so noble and so moved an inspiration:
-
-##### THE FAREWELLS
+THE FAREWELLS
 
 When, banished from the sweet land of France,  
-Under other skies I wandered as a fugitive,  
+Beneath other skies I was wandering as a fugitive,  
 Switzerland, I came, my heart full of hope,  
-To set my furtive foot upon your beautiful soil.  
-I cried out: Hail, and be blessed,  
-Land of Tell, I feel myself sheltered.  
-And yet, driven out of Helvetia,  
+To set on your fair soil my furtive foot.  
+I cried out: Hail and be blessed,  
+Land of Tell!... I feel myself sheltered.  
+And nevertheless, driven from Helvetia,  
 I go far away to seek liberty.
 
-For a year, in a modest asylum,  
-Seeking calm and forgetfulness of our ills,  
-I was breathing... In this town of exile  
-For the exile there is no rest.
-
-I wished only, to be born again to life,  
-A little shade and security,  
-And yet, driven out of Helvetia,  
+For a year, in a modest refuge,  
+Seeking calm and the forgetting of our ills,  
+I was breathing... From exile they exile me.  
+For the proscribed man there is no rest.  
+[p. 29] I wanted, in order to be born again to life,  
+Nothing but a little shade and security,  
+And nevertheless, driven from Helvetia,  
 I go far away to seek liberty.
 
-What then have I done?... Thinking of France,  
+What have I done then?... In thinking of France,  
 My lyre, one day, was the echo of my heart;  
-It vibrated the hymn of vengeance,  
+It sounded the hymn of vengeance,  
 It cursed the Empire and the Emperor.  
-But, weeping over France enslaved,  
-Have I transgressed against hospitality?  
-And yet, driven out of Helvetia,  
+But, in weeping over enslaved France,  
+Have I been false to hospitality?  
+And nevertheless, driven from Helvetia,  
 I go far away to seek liberty.
 
 Since it must be so, farewell, fair Geneva,  
 With regret I leave your pure sky.  
-Farewell, Léman... I dreamed many a fair dream,  
-My eyes fixed upon your limpid azure.  
-I glimpsed the divine Harmony  
-Pouring her benefits upon humanity.  
-And yet, driven out of Helvetia,  
+Farewell, Leman... I have dreamed more than one fair dream,  
+My eyes fixed on your limpid azure.  
+I had glimpses of divine Harmony  
+Heaping its benefits on humanity.  
+And nevertheless, driven from Helvetia,  
 I go far away to seek liberty.
 
-And you, friends, who from a fatal destiny  
-Would have wished to ward off the power,  
-In leaving you, hope remains with me;  
+And you, friends, who of a baneful destiny  
+Would have wished to conjure away the power,  
+In leaving you, hope remains to me;  
 Instead of farewell, I say to you: Until we meet again!  
 For the hour is near when democracy  
-Will shine for all, sun of truth;  
+Will shine for all, a sun of truth;  
 Then I shall come into fair Helvetia,  
-To sing once more the hymn of liberty.
+To sing again the hymn of liberty.
 
-*(From Mainz to Cologne, aboard the Gutenberg, 16 May 1853)*
+(From Mainz to Cologne, on board the *Gutenberg,* 16 May 1853)
 
-### II
+### II. 1853-1854. Stay at Samoëns
 
-#### 1853 — 1854
+[p. 33] The Bérouze. — Doctor Pollet. — Amusing magic. — A masked ball. — Children's letters. — First communion.
 
-#### STAY AT SAMOËNS
+#### 1
 
-*LE BÉROUZE. — DOCTOR POLLET. — AMUSING MAGIC. — MASKED BALL. — CHILDREN'S LETTERS. — FIRST COMMUNION.*
+My mother had come back to Geneva in great haste, but she had no desire to take us to England. She dreaded homesickness; the Englishman had remained for her the hereditary enemy. From her childhood she had been made to read, in a street of Le Mans, the inscription engraved on *the stone of Tucé;* the province of Maine had been delivered in former days from the yoke of the foreigner by one of her ancestors.
 
-##### 1
+Doctor Pollet, exiled like us, had settled at Samoëns, a big market town lost in one of the high valleys of the Alps. Savoy then belonged to the king of Piedmont. It is through the doctor's mediation that my mother obtained permission to come with her family into this new refuge. The syndic of Samoëns, M. Orsat, a notary, was a man very distinguished by his intelligence [p. 34] and by his education; he welcomed us with much benevolence. M. Pollet was supposed to have bought our furniture, which was dispatched to his house at the Bérouze, where he prepared our apartment.
 
-My mother had returned to Geneva in great haste, but she had no desire to take us to England. She dreaded homesickness; the Englishman had remained for her the hereditary enemy. From her childhood she had been made to read, in a street of Le Mans, the inscription engraved on the stone of Tucé; the province of Maine had once been delivered from the foreign yoke by one of her ancestors.
+The description that M. Pollet had given us of his residence, as of an old mysterious castle, had keenly excited our curiosity and the journey seemed very long to our impatience. Eight mortal hours of carriage! The road was then rather badly kept up. We had on one side a wall of sheer rocks, on the other an abyss, with the Giffre rumbling at the bottom. Numerous brooks came down in cascades across the road, and a storm rain had been enough to change them into torrents.
 
-Doctor Pollet, exiled like us, had settled at Samoëns, a large village lost in one of the high valleys of the Alps. Savoy then belonged to the King of Piedmont. It was through the doctor that my mother obtained permission to come with her family to this new refuge. The syndic of Samoëns, M. Orsat, a notary, was a man very distinguished by his intelligence and his learning; he received us with great kindness. M. Pollet was supposed to have bought our furniture, which was sent to him at the Bérouze, where he prepared our apartment.
+In bad weather, nothing is more gloomy than these wild gorges, these gray rocks where the rain streams in trails of ink, these forests of firs, here half drowned in the clouds, there detaching their dark verdure against a leaden sky. The noise of the cascades, the muffled rumbling of the stones rolled by the swollen torrents, all that produces an impression at once sad and grandiose. Nature appears no longer as a beneficent mother, but as an enemy full of threats.
 
-The description M. Pollet had given us of his residence, as of an old mysterious château, had keenly excited our curiosity, and the journey seemed very long to our impatience. Eight mortal hours by carriage! The road was then rather badly maintained. We had on one side a wall of abrupt rocks, on the other an abyss, with the Giffre roaring at the bottom. Numerous streams cascaded down across the road, and a thunderstorm's rain had been enough to turn them into torrents.
+At Taninges, the driver seemed anxious and undecided. At last, he swallowed a big glass of wine: Off we go! Several difficult passages were crossed without too much trouble. But now a torrent was rolling onto the road enormous stones; the driver whips his horses and the carriage enters the water with imprudence. Arrived right in the middle of the current, it stops; a rock bars the way; we could no longer go forward nor back. Anxious, [p. 35] we were consulting the driver's face, as the passengers of a ship in distress observe the eyes of the captain. Letting out then a great oath, he went down into the torrent which rose to his waist and, taking the branch of a tree by way of a lever, he succeeded at last in moving the obstacle. Night had come, when we arrived at the Bérouze, where M. and madame Pollet were awaiting us, not without anxiety.
 
-In bad weather, nothing is more lugubrious than these wild gorges, these gray rocks where the rain streams down in inky trails, these forests of firs, here half drowned in the clouds, there detaching their somber green against a leaden sky. The noise of the cascades, the dull rumbling of the stones rolled by the swollen torrents — all this produces an impression at once sad and grandiose. Nature no longer appears as a beneficent mother, but as an enemy full of menace.
+A clear fire was shining in the high seignorial fireplace, illuminating with fantastic gleams the vast hall with its exposed beams. The next day, we visited the whole house; I admired the circular library fitted up in a tower. Unfortunately the dusty folios were for the most part works of theology or of jurisprudence. The garden was still in flower; further on, a big orchard stretched away in meadows as far as the river.
 
-At Taninges, the coachman seemed anxious and undecided. At last he tossed down a great glass of wine: Onward! Several difficult passages were crossed without too much trouble. But here was a torrent rolling enormous stones across the road; the coachman whips the horses and the carriage imprudently plunges into the water. Arrived in the middle of the current, it stops; a rock bars the way; we could go neither forward nor back. Anxious, we consulted the coachman's face, as the passengers of a vessel in distress observe the captain's eyes. Then, with a great oath, he climbed down into the torrent, which came up to his waist, and taking a tree branch as a lever, he managed at last to displace the obstacle. Night had come when we arrived at the Bérouze, where M. and Madame Pollet were waiting for us, not without anxiety.
+In the kitchen, where whole tree trunks were burning, we made the acquaintance of the Liaudaine (Claudine), an old fairy who seemed to be of the same age as the castle. But the pleasure of seeing new things and new people could not make us forget the void left by our father's absence.
 
-A bright fire burned in the high seigneurial chimney, illuminating with fantastic gleams the vast room with its exposed beams. The next day we visited the whole house; I admired the circular library set up in a tower. Unfortunately the dusty folios were for the most part works of theology or jurisprudence. The garden was still in flower; farther on, a large orchard stretched away in meadows to the river.
+He did not make a very long stay in London. The freemasons furnished him with a passport and, under the name of Félix, he began over again in the contrary direction, the journey that he had just made across Germany.
 
-In the kitchen, where whole tree-trunks were burning, we made the acquaintance of the Liandaine (Claudine), an old fairy who seemed to be the same age as the château. But the pleasure of seeing new things and new people could not make us forget the void left by our father's absence.
+Everywhere, even in Switzerland, at the risk of being recognized and arrested, he had the imprudence to put up at the hotels where he had already stayed. Not trusting to the secrecy of letters, he did not dare to give news of himself. My mother was waiting for him with anguish.
 
-He did not make a very long stay in London. The freemasons furnished him with a passport, and under the name of Félix he began again, in the opposite direction, the trip he had just made across Germany.
+[p. 36] One night, we were sleeping deeply, when my mother awakened us by a joyous cry: Get up, my children, and come quickly! — We jump in our nightshirts out of bed and we throw ourselves into the arms of our dear father who covers us with kisses. It was a moment of unutterable joy.
 
-Everywhere, even in Switzerland, at the risk of being recognized and arrested, he had the imprudence to put up at the hotels where he had stayed before. Not trusting the secrecy of letters, he had been unable to send news of himself. My mother awaited him in anguish.
+Then began for my parents a period of calm which seemed very sweet to them. We were living, it is true, in the midst of the mountains, far from every intellectual resource, but among good people, full of benevolence, who lived among themselves in a patriarchal peace.
 
-One night we were sleeping deeply, when my mother awoke us with a joyous cry: Get up, my children, and come quickly! — We leap from our beds in our nightshirts and throw ourselves into the arms of our dear father, who covers us with kisses. It was a moment of unspeakable joy.
+M. Pollet was not a scholar. A modest country doctor, he devoted himself entirely to the curing of his patients and very quickly knew how to make himself loved by all.
 
-Then began for my parents a period of calm which seemed to them very sweet. We lived, it is true, in the midst of the mountains, far from any intellectual resource, but among brave people, full of benevolence, who lived among themselves in patriarchal peace.
+His long red hair was beginning to thin and to turn gray; he had a good and shrewd smile, gold spectacles behind which there shone eyes sparkling with wit, and did not believe himself at all bound to the solemn gravity of doctors of renown.
 
-M. Pollet was not a scholar. A modest country doctor, he devoted himself entirely to the healing of his patients, and very quickly made himself loved by all. His long red hair was beginning to thin and to gray; he had a good and shrewd smile, gold-rimmed spectacles behind which sparkled eyes lively with wit, and he by no means felt obliged to the solemn gravity of renowned doctors.
+His gaiety was, I believe, one of the secrets of his marvelous cures, with that sympathy which comforts and revives men's courage.
 
-His gaiety was, I believe, one of the secrets of his marvelous cures, along with that sympathy which comforts and rekindles courage.
+More than one, among the poor inhabitants of these arid mountains, was ill only from exhaustion, excess of labor and insufficient food. To those a good broth, a piece of meat, a bottle of old wine, graciously offered, did more good than the costly drugs of the pharmacists.
 
-More than one, among the poor inhabitants of these arid mountains, was sick only from exhaustion, overwork, and insufficient food. For these, a good broth, a piece of meat, a bottle of old wine, graciously offered, did more good than the costly drugs of the apothecaries.
+It was a treat for my sister and for me to accompany the doctor sometimes on his visits. His goodness, the care that he gave impartially to the poor as [p. 37] to the rich, taught us the equality of men before pain. On the way back, his conversation was a running fire of droll anecdotes, of comical stories, which he improvised with an inexhaustible imagination, and which he delivered with a burlesque verve.
 
-It was a treat for my sister and me sometimes to accompany the doctor on his visits. His kindness, the care he gave impartially to poor and rich alike, taught us the equality of men before pain. On the way back, his conversation was a rolling fire of droll anecdotes, comical stories, which he improvised with an inexhaustible imagination and delivered with a burlesque verve.
+In spite of the sadnesses and the cares of exile, my parents came, they too, under the influence of this gaiety. My father, gifted with a lively sensibility, put himself almost in unison with the amiable doctor. It is at this time that he composed a joyous song entitled:
 
-Despite the sadnesses and cares of exile, my parents too underwent the influence of this gaiety. My father, endowed with a lively sensibility, almost put himself in unison with the amiable doctor. It is at this time that he composed a joyous song entitled:
+LIFE IN ROSE
 
-##### LIFE IN PINK
-
-Enemy of our repose,  
+An enemy of our rest,  
 More than one tiresome moralist  
-Wastes his time drawing up the list  
-Of our failings and our ills.  
-Away with the morose thinker  
+Wastes his time in drawing up the list  
+Of our failings and of our ills.  
+A fig for the morose thinker  
 Who paints us everything in black!  
-For myself, I'd rather see  
-Life in pink.
+For me I would rather see  
+Life in rose.
 
-An old bachelor on the wane,  
-Set by Venus to penance,  
-Says: Trust my experience,  
-Spare the fires of love!  
-Folly of the morose old man!  
+An old bachelor past his prime,  
+By Venus put on penance,  
+Says: Believe my experience,  
+Husband the fires of love!  
+A fig for the morose old man!  
 Let us love morning and evening!  
 Woman makes us see  
-Life in pink.
+Life in rose.
 
-I enter the salon and notice  
-A portrait, ugly as nature.[^1]
-
-[^1]: The great vogue of Courbet and of Zola was beginning. The Romantics of 1850, bold innovators in their day, were exasperated by the innovations of the young school, which asserted itself as a reaction against idealist fancy.
-
-One goes into excessive ecstasies  
-Over the bourgeois's real nose.  
-Morose realism,  
+I go into the salon and I perceive  
+A portrait, ugly as nature, (1)  
+[p. 38] People go into ecstasies beyond measure  
+Before the true nose of the bourgeois.  
+Morose realism  
 To the devil with your mirror!  
 The ideal makes us see  
-Life in pink.
+Life in rose.
 
-A physician, learned doctor,  
-In the name of famed Aesculapius,  
+[footnote: (1) The great vogue of Courbet and of Zola was beginning. The Romantics of 1830, rash innovators in their time, did not accept the innovations of the young school, which declared itself as a reaction against idealist fantasy.]
+
+A physician, a learned doctor,  
+In the name of the famous Aesculapius,  
 Forbids us the juice of the grape,  
-Which, in secret, he often drinks.  
-Away with the morose doctor,  
-What matter his knowledge!  
+Of which, in hiding, he often drinks.  
+A fig for the morose doctor,  
+What matters his learning!  
 Let us drink, wine makes us see  
-Life in pink.
+Life in rose.
 
-If you want a paradise,  
-Says a priest, to lift up your soul,  
+If you wish that to paradise,  
+Says a curé, your soul should rise,  
 Flee science and woman  
-Who long ago undid man!  
-Away with the morose hypocrite!  
-Let us leave him his snuffer,  
-Which keeps him from seeing  
-Life in pink.
+Who ruined man of old!  
+A fig for the morose canting hypocrite!  
+Let us leave him the candle snuffer,  
+Which prevents him from seeing  
+Life in rose.
 
-##### 2
+#### 2
 
-Winter had come; the appearance of the valley in this season is of a strange and striking character. One might think oneself transported into the neighborhood of the pole. The mantle of snow that covers the earth is often more than two meters thick, and on this immaculate whiteness the sun shines without managing to melt it, because of the night's frosts.
+Winter had come; the aspect of the valley is in this season of a strange and striking character. One would believe oneself transported into the neighborhood of the pole. The mantle of snow that covers the earth is often more than two meters thick and, on this immaculate whiteness, the sun shines, without succeeding in melting it, because of the frosts of the night.
 
-It was by a narrow path of packed snow that Alix and I went each morning to school: she to the sisters, I to the young vicar who tried to inculcate some notions of grammar into a dozen rather dull little peasants. We had had to part with my brother Fernand, sent as a boarder to the Royal Collège of Bonneville.
+It is by a narrow path of packed snow that Alix and I made our way each morning to school; she, [p. 39] to the sisters', I to the young curate's who was trying to inculcate a few notions of grammar in a dozen little peasants not very sharp. We had had to part from my brother Fernand, sent as a boarder to the Royal *Collège* of Bonneville.
 
-A brave mason, who played at Samoëns the role of architect, gave me a few lessons in linear drawing. The inhabitants of the Giffre valley are almost all stonecutters. Each year in spring they set out for Switzerland, Piedmont, or France, and return in winter to their country, which they love passionately. Honest and sober workers, they often amass some savings, buy a field, and build themselves a chalet on it.
+A good mason, who played at Samoëns the part of architect, gave me a few lessons in linear drawing. The inhabitants of the valley of the Giffre are almost all stonecutters. Each year in the spring, they leave for Switzerland, Piedmont or France, and come back in winter to their country, which they love with passion. Honest and sober workers, they often lay up some savings, buy a field and build a chalet on it.
 
-M. Pollet did not manufacture oxygen like Jules Verne's Doctor Ox, but his good humor was contagious. The dreamy shepherds, the silent chamois-hunters, the notary, the judge, the clerk, all seemed to wake from a long sleep. It was no longer a question of lawsuits or of contradictory rulings, but of balls and festivals. M. Pasquier organized a fanfare, a choral society. At the Bérouze, people danced and acted charades.
+M. Pollet did not manufacture oxygen like Jules Verne's Doctor Ox, but his good humor was communicative. The dreamy shepherds, the silent chamois hunters, the notary, the judge, the clerk of the court, all seemed to awaken from a long slumber. There was no longer any question of lawsuits, nor of contradictory judgments, but of balls and of fêtes. M. Pasquier was organizing a brass band, a choral society. At the Bérouze, there was dancing and charades were played.
 
-Turning tables were then in fashion, and the doctor made them say a thousand drolleries. He skillfully performed some tricks of prestidigitation and amusing magic. Thanks to his magnetizer's power, a little harlequin, cut out of cardboard and suspended by a black silk thread invisible to the profane, danced at his command. Then it was the turn of the tax collector's hat — a simple man who hardly knew what to believe of these curious experiments. Little by little lifted by the fluid, the hat, at a great gesture from the magnetizer, suddenly flew out the window. Only a few incorrigible skeptics observed that Alix was at that moment playing in the garden. From then on, whenever the naive tax collector caught sight of M. Pollet from afar, he fastened the enchanted hat firmly on his head.
+Table-turning was then in fashion and the doctor made the tables say a thousand drolleries. He performed with skill a few tricks of conjuring and of amusing magic. Thanks to his power as a magnetizer, a little harlequin, cut out of cardboard and hung by a thread of black silk, invisible to the profane, danced at his command. Then it was the turn of the hat of the tax collector, a simple man, who did not quite know what he should believe of these curious experiments. Raised [p. 40] little by little by the fluid, the hat, at a great gesture of the magnetizer, flew off all of a sudden through the window. Only, a few incorrigible unbelievers pointed out that Alix was playing at that moment in the garden. Since then, each time that the simple tax collector caught sight of M. Pollet from a distance, he would make fast on his head the enchanted hat.
 
-Trained by so skilled a master, I became a medium of astonishing lucidity. I divined the card chosen by some person of the amiable company, then we proceeded to the scientific study of the marvelous phenomena of second sight, so important as a demonstration of spiritualist doctrines.
+Trained by so skillful a master, I became a medium of an astonishing lucidity. I would divine the card chosen by a person of the pleasant company, then we would pass on to the scientific study of the marvelous phenomena of second sight, so important as a demonstration of the spiritualist doctrines.
 
-I was seated, my eyes bandaged, and beforehand plunged into a hypnotic sleep. The doctor would then lead the tax collector into the library and have him choose, "at random," any book — this one, for example, or perhaps that one. "It is a book of theology, will he be able to read these old characters? Too bad! let us try!"
+I was seated, my eyes bandaged, and previously plunged in a hypnotic slumber. The doctor would then lead the tax collector into the library and would have him choose, "at random!", some book or other, this one for example, or else that one. "It is a book of theology, will he be able to read these old characters? So much the worse! let us try!"
 
-The book was presented wide open behind the medium's back and behind the back of the large armchair. But the soul has no need of eyes to see. Painfully at first, I spelled out a few lines; then they brought the lamp closer, and I, a naive nine-year-old child, was reading fluently a difficult text, bristling with forbidding words. I had learned them by heart, and these exploits of my early years have made me somewhat skeptical.
+The book was presented wide open at the medium's back and behind the back of the big armchair. But the soul has no need of eyes in order to see. Painfully at first, I would spell out a few lines, then the lamp was brought near, and I, a simple child of nine, would read fluently a difficult text, all bristling with forbidding words. I had learned them by heart and these exploits of my young days have made me somewhat skeptical.
 
-At carnival time M. Pollet organized a great masked ball. The vast rooms of the Bérouze, brilliantly lit, filled with a joyous and motley crowd. The dances were interrupted by many comic interludes. I will recount only one: A great bell rings and chimes. At this signal, the music stops, the dancers form a circle; a sheet of tin makes heard offstage the rolling of distant thunder. Dressed in a scarlet tights, a great devil makes his entrance: his eyes flame beneath enormous black eyebrows, he stretches out his claws and brandishes a trident, with which he threatens the frightened little girls.
+At carnival time, M. Pollet organized a great masked ball. The vast halls of the Bérouze, brilliantly lit, were filled with a joyous and motley crowd. The dances were interrupted by numerous [p. 41] comic interludes. I will tell of only a single one: A big bell rings and chimes. At this signal, the music stops, the dancers draw up in a circle; a sheet of iron makes heard in the wings the rollings of a distant thunder. Dressed in scarlet tights, a tall devil makes his entrance: his eyes flame beneath enormous black eyebrows, he stretches out his claws and brandishes a trident, with which he threatens the scared little girls.
 
-But here the orchestra begins a mysterious march. A magician with a great white beard advances solemnly. It is the doctor, robed in a long black gown, sown with cabalistic signs in gilt paper. The devil and the magician are rivals and begin by quarreling. But at the height of the quarrel the music becomes lugubrious; a monk brutally brings forward a poor old woman laden with chains, hooded in a great cloak. The magician explains to the devil that this good woman has been bewitched by the wicked monk; he proposes to deliver her. Seized with pity, the good devil is reconciled with the sorcerer; the two of them together shall break the chains of the unfortunate captive. Scenes of magnetism, exorcisms by the monk, etc... At last, while the devil battles the monk, the magician lays his wand upon the old woman's head. The cloak falls with the chains, and fresh Madame Pollet appears in a sprightly Liberty costume of red satin. The music takes on a joyful and triumphal rhythm, Liberty dances with the sorcerer, the good devil with the dazed monk, whom he whirls in a mad waltz and drags down the cellar stair into hell.
+But now the orchestra begins a mysterious march. A magician with a great white beard comes forward with solemnity. It is the doctor, clad in a long black robe, sown with cabalistic signs in gilt paper. The devil and the magician are rivals and begin by quarreling. But at the height of the quarrel the music becomes gloomy, a monk brutally leads in a poor old woman loaded with chains, hooded in a great cloak. The magician explains to the devil that this good woman has been bewitched by the wicked monk; he proposes to him to deliver her. Seized with pity, the good devil becomes reconciled with the sorcerer; between the two of them, they will break the chains of the unfortunate captive. Scenes of magnetism, exorcisms by the monk, etc... At last, while the devil struggles against the monk, the magician lays his wand on the old woman's head. The cloak falls with the chains, and the fresh-faced madame Pollet appears in a smart costume of Liberty, in red satin. The music takes on a joyous and triumphal rhythm, Liberty dances with the sorcerer, the good devil with the scared monk, whom he makes whirl in a mad waltz, and whom he drags off by the cellar stairs all the way to hell.
 
-##### 3
+#### 3
 
-Sturdier than we no doubt, our fathers had not yet recognized the sad consequences of alcoholism. After the example of Béranger and Désaugiers, who celebrated the sweet juice of the vine and enchanting drunkenness, my father had composed some drinking songs, on the occasion of patriotic banquets. That poetry seems to us today very old-fashioned. A little mercy, however, for some couplets written in honor of Doctor Pollet:
+[p. 42] More robust than we no doubt, our fathers had not yet noted the sad consequences of alcoholism. After the example of Béranger and of Désaugiers who celebrated the sweet juice of the vine and enchanting drunkenness, my father had composed a few drinking songs, on the occasion of the patriotic banquets. That poetry seems to us today quite out of fashion. Grace will be granted however to a few verses written in honor of doctor Pollet:
 
-##### TO DOCTOR POLLET
+TO DOCTOR POLLET
 
 Let us sing the sublime science  
-Of a joyous and lively doctor;  
+Of a doctor joyous and hale;  
 By the virtue of his regimen  
-One can be cured of every ill.  
+One can be cured of all ills.  
 With him, no insipid drink:  
 Wine, rum, liqueur!  
-Ah, how good it is to be sick  
-When one has Pollet for one's doctor!
+Ah, how good it is to be ill  
+When one has Pollet for doctor!
 
-Without fear break your head,  
-Your loins, legs, and arms:  
+Without fear break your heads,  
+Your backs, your legs and your arms:  
 Sancho bequeathed him the recipe  
-For his Fierabras balm.  
-Were you in pieces,  
-With a single breath he gives you back your vigor.  
-Ah, how good it is to be sick  
-When one has Pollet for one's doctor!
+For his balm of Fierabras.  
+Were you in a jelly,  
+With a breath, he gives you back your vigor.  
+Ah, how good it is to be ill  
+When one has Pollet for doctor.
 
-Since he cured of rabies  
-A devout woman of the neighborhood,  
-The pious souls of the village  
-Whisper that he is a sorcerer.
-
-But I say: The fellow  
+As he cured of rabies  
+A pious woman of the quarter,  
+The good souls of the village  
+Say quite low that he is a sorcerer.  
+[p. 43] But I say: The comrade  
 Is only a scholar of good humor,  
-Ah, how good it is to be sick,  
-When one has Pollet for one's doctor.
+Ah, how good it is to be ill  
+When one has Pollet for doctor.
 
-##### 4
+#### 4
 
-The joyous festivities of the Bérouze did not make us forget our dear Fernand, the poor boarder, who would have been so happy to share in our pleasures. His mother wrote to him:
+The joyous fêtes of the Bérouze did not make us forget our dear Fernand, the poor boarder, who would have been so happy to take part in our pleasures. His mother wrote to him:
 
-I think, my dear child, that you will have received the little parcel I sent you, which consisted of a pair of slippers, four-finger mittens, two pairs of drawers, and a flask of camphorated brandy.
+I think, my dear child, that you will have received the little parcel that I had sent on to you and that consisted of a pair of slippers, of mittens *with four thumbs,* two pairs of drawers and a phial of camphorated brandy.
 
-I had learned of the Collège fire before your letter, and I was glad to know that you had behaved as one ought to behave in such a circumstance;[^2] for it is very much to be feared that those who lack heart when young will lack it all their lives. Those who avoid occasions to make themselves useful remain egoists, a burden to society and to themselves... Your father has begun some daguerreotype trials, but they are still rather imperfect. The portrait of Paul is barely visible.
+I had learned before your letter of the fire at the *Collège*, and I was pleased to know that you had behaved as you ought to do in that circumstance; (1) for it is much to be feared that those who lack heart when they are young may lack it all their lives. Those who avoid the occasions of making themselves useful remain egoists who are a burden to society and to themselves... Your father has begun some daguerreotype proofs, but they are still rather imperfect. The portrait of Paul is hardly visible.
 
-[^2]: Fernand had done nothing very extraordinary; nevertheless his ardor in lending help and his contempt of danger had been noticed.
+[footnote: (1) Fernand had done nothing very extraordinary, however people had noticed his ardor in bringing help and his contempt for danger.]
 
-*Samoëns, Tuesday (13 November 53).*
+Samoëns, Tuesday (23 November 53).
 
-..... I am sending you Lhomond's Grammar and Fénelon's Fables, accompanied by apples (which you eagerly desired, it seems), nuts, and a pot of butter. I should have liked your father to see you in your beautiful uniform, to know whether it became you.
+... I am sending you Lhomond's Grammar and Fénelon's Fables, accompanied by apples (which you keenly desired, from what it appears), by walnuts and by a pot of butter. I should have liked your father to see you with your uniform *of the utmost beauty* to know whether it suited you well.
 
-Your father has seen all the professors, who were very amiable and well-disposed toward you. Then control, my dear child, your inclination to thoughtlessness. The pleasure that mischief gives is soon past and does not compensate for the unpleasantness of a punishment! Besides, one makes a bad reputation, and the master is then tempted to attribute to you every foolery committed. It is up to you to make a good one from the beginning of the year. Then that is how one learns to become a man, by getting used to governing one's character by one's will.
+[p. 44] Your father has seen all your teachers who were very amiable and well disposed toward you. Master then, my dear child, your leaning toward levity. The pleasure that a prank procures is soon past and does not make up for the vexation of a punishment? Besides that, one gets oneself a bad reputation, and the master is afterward tempted to attribute to you all the silly things that are done. It is for you to make yourself a good one from the beginning of the year. Then it is thus that one learns to become a man, in accustoming oneself to master one's character by one's will.
 
-The snow already covers the Grise and descends as far as Verclan...
+The snow already covers Criou and comes down as far as Verclan... Farewell, my dear child, I kiss you a million times; your father kisses you too very tenderly.
 
-Farewell, my dear child, I embrace you a million times; your father embraces you also very tenderly.
-
-Your mother who loves you.
+Your mother who loves you,
 
 L.
 
-##### Alix to Fernand
+*Alix to Fernand*
 
-..... I go to the sisters; they are not too strict. M. l'abbé Bétrix, who teaches us the catechism, is dumb as an ox. The other day he was asking what bird sings, and the reds were priests and a heap of other foolishness. He takes snuff every five minutes. To blow his nose, he puts a corner of his handkerchief in his mouth, and each time he blows his nose, he says: *Ma conette!*... Farewell, your very sanctimonious sister,
+... I go to the sisters'; they are not too severe. M. l'abbé Bétrix who gives us the catechism, is stupid enough to eat hay. The other day, he was asking who it is that would teach if the *reds* were priests and a host of other stupidities. He takes snuff every five minutes. To blow his nose, he puts a corner of his handkerchief in his mouth, and, each time he blows his nose, he says: Mâ couette!...
+
+Farewell, your most bigoted sister,
 
 ALIX
 
-My first literary attempt had for title: *When I am twenty.* Children are little monkeys, they imitate everything they see their parents do, and dream of surpassing them. I had therefore invented color photography and was asking in marriage a beautiful young girl whose portrait I had made. I told this to my brother and signed: *Paul, scholar-in-the-making.* — I was no good prophet, I have invented nothing at all, and, more regrettable still, I have not married.
+My first literary attempt had for title: *When I am twenty years old.* Children are little monkeys, they imitate all that they see their parents do, and dream of surpassing them. I had therefore invented color photography and I was asking in marriage a beautiful young girl whose portrait I had made. I told that to my brother and I signed: Paul, budding scientist. — I was not a good prophet, I have invented nothing at all, and, a thing more regrettable, I have not married.
 
-We had nicknamed my mother *La Bonti;* her favorite flower was the periwinkle, and, already a symbolist, I sought the cause of this taste in a certain concordance between the sweet perfume, the tender color, the modesty of the flower, and the virtues of my mother.
+[p. 45] We had nicknamed my mother La Bonti; her favorite flower was the periwinkle and, already a symbolist, I would seek the cause of this taste in a certain concordance between the sweet scent, the tender color, the modesty of the flower and my mother's virtues.
 
-My first verses were a sort of mystical prayer in which my child's soul united, in a single personification, the flower I admired and the mother I loved more than anything in the world.
+My first verses were a sort of mystical prayer in which my child's soul united, in a single personification, the flower that I admired and the mother whom I loved more than everything in the world.
 
-##### TO BONTI-PERIWINKLE
+TO LA BONTI-PERIWINKLE
 
-Periwinkle of gentleness,  
-To your flowering stem  
+Periwinkle of sweetness,  
+To your flowered stem  
 To abandon my life  
-Is happiness for me.
+Is for me happiness.
 
-The very next day I was eager to share my new talent with Fernand. I wrote him:
+The very next day, I was in haste to inform Fernand of my new talent, I wrote to him:
 
-..... I have very often thought of you, and I grow impatient hunting my Latin words; it is so long. You must have great difficulty translating Virgil. You said you were going to become a Latin poet; I, I am already a French poet, as is Alix; you will see that my verses equal those of Victor Hugo, and besides, here is the proof.
+... I have very often thought of you and I grow impatient in looking for my Latin words, it is very long. You must have a good deal of trouble in translating Virgil. You were saying that you were going to become a Latin poet; as for me, I am already a French poet, as is Alix; you will see that our verses equal those of Victor Hugo, besides here is the proof of it.
 
 And I quoted the famous quatrain.
 
-In class, I am the most learned, but the others are rather ignorant; there is one who understands nothing. Alix had the cross for her good behavior. We all cried "Miracle!" The curate gave her a beautiful holy picture; she has nevertheless led several little girls astray...
+In class, it is I who am the most learned, but the others are rather ignorant; there is one who understands nothing. Alix has had the cross on account of her good behavior. We all cried out at the miracle. M. le curé gave her a fine picture; she has however led astray several little girls...
 
-Indeed, the abbé having asked her: "What are the three theological virtues?" she took on a naive little air to answer: "Liberty, Equality, and Fraternity." The next day the curate held forth against anger, that ugly sin. Alix, seated beside the mason's daughter, whispered to her this question: Why did God grow angry against the people of Israel? — The curate, a little disconcerted at first, had recourse to my sister: "Alix," he said (he pronounced it *Ali*), "answer!" — "It was not anger," said the sly girl adroitly, "it was indignation." This subtle distinction, so much in the Jesuit taste, had earned her a beautiful holy picture.
+Indeed, the abbé having asked her: "What are the three theological virtues?" she put on an artless little air to [p. 46] answer: "Liberty, Equality and Fraternity." The next day the curé was holding forth against anger, that ugly sin. Alix, seated beside the mason's daughter, whispered to her this question: Why did God get angry, with the people of Israel? — The curé, a little taken aback at first, had recourse to my sister: "Alix, he said, (he pronounced it *âli),* answer!" — "It was not anger, said the crafty child adroitly, it was indignation." This subtle distinction, so much in the Jesuitical taste, had earned her a fine picture.
 
-##### Fernand to his father
+*Fernand to his father*
 
-*Bonneville, 17 December 1853.*
+Bonneville, 17 December 1853.
 
-..... The parcel mamma sent me gave me great pleasure. I rubbed my chilblains with the camphorated brandy and they are disappearing. We are less well fed than at the beginning; the bread is badly made. I was a little ill and stayed in bed 4 days! We are now building a snow fort; we have made ourselves cardboard shields to defend ourselves from the snowballs.
+... The parcel that mama sent me gave me great pleasure. I rubbed my chilblains with the camphorated brandy and they are disappearing. We are less well fed than at the beginning, the bread is badly made... I have been a little ill and I stayed in bed *fasting!* We are now making a fort of snow; we have made ourselves shields of cardboard to defend ourselves from the snowballs...
 
 I want now to answer Paul:
 
-I thought your verses very pretty. The *Bonti-Periwinkle* is very tender. *The Vengeance of Alix* is sublime. I am not so good a poet as you; I still only scan the verses of Ovid. I am very glad to learn that you are the oracle of the class; try to vanquish Teresa, he is not invincible, despite his fine name. I believe that by your muse and your slight tenacity you already surpass him. As for Alix, I was as astonished as could be to learn that she had had the cross for her good behavior. As for having led several little girls astray, that does not surprise me at all, for she is quite capable of leading astray all the little girls and the good sisters as well.
+I found your verses very pretty. La Bonti-Periwinkle is very tender. Alix's *Vengeance* is sublime. I am not so good a poet as you two, I do no more as yet than scan the verses of Ovid. I am very glad to learn that you are the oracle of your class; try to beat Tercis, he is not invincible, in spite of his fine name. I believe that by your muse and your light reed pipe you surpass him already. As for Alix I was as astonished as can be to know that she had had the cross on account of *her good behavior.* As to having led astray several little girls, that does not astonish me at all, for she is quite capable of leading astray all the little girls and the good sisters too.
 
-##### M. Félix Milliet to Fernand
+[p. 47] *M. Félix Milliet to Fernand*
 
-*29 December 1853.*
+29 December 1853.
 
-..... I have learned that you have at last got your uniform; I shall have the pleasure of seeing you in costume. Your mother imagines it must suit you very well; Paul and Alix are of her opinion.
+... I learned that you had your uniform at last, I shall have then the pleasure of seeing you in costume. Your mother imagines that it must suit you very well; Paul and Alix are of her opinion.
 
-We were full of admiration for our elder brother.
+We were in admiration before our big brother.
 
-In your next letter tell us whether you have resumed your German studies; you know that we attach great importance to your continuing to learn that language...
+In your next letter tell us if you have taken up again your German studies; you know that we attach much importance to your continuing to learn that language...
 
-As much as time allows, I am occupied with painting; I have done Madame Pollet's portrait and have begun that of M. Hippolyte Deplane, the chamois-hunter. I have represented him full-length, seated on a rock, with his carbine and all his hunter's gear; I shall paint a dead chamois at his feet... whenever someone has brought me one. I worked yesterday and today on Madame Orsat's portrait; she has agreed to be godmother to André... or to Louise, with M. Pollet as godfather.
+As much as time allows me, I occupy myself with painting; I have done the portrait of madame Pollet and begun that of M. Hippolyte Deplace, the chamois hunter. I have represented him full length, seated on a rock, with his carbine and all his hunter's gear. I shall paint at his feet a dead chamois... as soon as he has brought me one. I worked yesterday and today at the portrait of madame Orsat who has agreed to be the godmother of André... or of Louise, with M. Pollet for fellow godparent.
 
-##### Alix to Fernand
+*Alix to Fernand*
 
-*1st January 1854.*
+1 January 1854.
 
-..... I went to midnight mass on Christmas Eve. Paul slept a good nap there; it was the bass singers who put him to sleep; I was..... We went the other day to a ball given by the masons. M. Pollet made a most beautiful speech. As I had a slight cold, mamma did not want me to stay long at the ball, but I did not miss a single dance. Madame Pollet danced too, with suppleness and elasticity; she enjoyed mulled wine and came back with her "doux-doux" at three in the morning. — The curate asked Paul why I was not coming to class. Paul answered that I had a cold. — "Ah! it was no doubt at the ball that she caught it. It is very wrong of a child of her age to go dancing." I did penance for it by taking herb-tea and licorice.
+... I went on Christmas Eve to the midnight mass. Paul had a good nap there; it was the women singing the bass who had put him to sleep; I was one of them... We went the other day to a ball given by the masons. M. Pollet made a speech of the utmost beauty. As I had a little cold, mama did not want me to stay long at the ball, but I did not miss a dance. Madame Pollet danced too with suppleness and elasticity; she regaled herself with hot wine and came home with her "sweet-sweet" at three o'clock in the morning. — The curé asked Paul why I was not going to class. Paul answered that I had a cold. — "Ah! it is, no doubt, at the ball that she caught that. It is very wrong for a child of her age to go dancing." I did penance for it by taking herb tea and licorice.
 
-##### Paul to Fernand
+[p. 48] *Paul to Fernand*
 
-I wish you a good year, perfect health, and paradise at the end of your days: one must conform to the customs of Savoy! You ask me for new verses, but I have given myself over to the sciences of the *Epitome.* I am going to begin the *De Viris.* I hope to do you honor, and I do not mean that they should say you have a little ass for a brother. I have had to abandon my poetic verve to try to vanquish Teresa; we are both going to compete in his version; I think he will be vanquished, for my courage is heroic. I gave the curate a little chisel I had drawn. He told me that he did not want to attend the magnetism sessions, because there was deviltry in them; he charged me to tell M. Pollet to ask his puppet what it was, because all the tables were the spirit of the demon...
+I wish you a good year, a perfect health and paradise at the end of your days: One must indeed conform to the usages of Savoy! You were asking me for new verses, but I have given myself up to the sciences of the *Epitome.* I am going to begin the *De Viris.* I hope to do you honor and I do not intend that it be said that you have a little donkey of a brother. I have been obliged to abandon my poetic verve in order to try to beat Tercis; we are going to compete, the two of us, in Latin translation, I believe that he will be beaten, for my courage is heroic. I gave the curé a little bird that I had drawn. He told me that he did not wish to be present at the sessions of magnetism, because there was devilry in it; he charged me to tell M. Pollet to ask his puppet what it was, because all the tables were the spirit of the demon.
 
-You must send us the program of the books they translate in the sixth form; are the students of that class very strong? for I should like to be able to enter it at Easter. You will tell us your places, I should very much like to know them, for we take a great interest in them.
+You will have to send us the program of the books that are translated in the sixth class; are the pupils of that class very strong? for I should like to be able to enter it at Easter. You will tell us your places, I should very much like to know them, for we take a great interest in them.
 
-##### Madame Milliet to Fernand
+*Madame Milliet to Fernand*
 
-*Samoëns, 24 March 54.*
+Samoëns, 24 March 54.
 
-I have received your letter, my dear child; it gave us pleasure, without however satisfying us entirely. We were very glad to know you had been received for the examinations; but you should have been the first and not the second in narration and in version; M. Fleury told you so in our presence. If you are negligent, you will see the others pass you, and you will miss the prizes. As for us, you know well we shall not fail of our word. Besides what we have promised, a little of the happiness you will have in making us happy, your father and me. You know, dear child, nothing costs us when it is a question of your advantage or even of your pleasure; we put all our happiness in you, we ask of you only two things: to love us and to work at becoming men. I think the first is easy for you; as to the second, you know what we mean by being men, that is, beings who have developed all their faculties and can be useful to themselves and to their fellows. To reach this goal, one must first instruct oneself, and then one comes to the application of one's instruction and faculties. We shall talk of all this when we meet, which will be soon, I think. We have engaged an apartment at Bonneville, but the conditions are not yet settled; we must go there for that.
+I have received your letter, my dear child, it gave us pleasure, without however satisfying us entirely. We were very glad to know that you had passed your examinations, but you ought to have been the first and not the second in composition and in translation; M. Fleury told you so in front of us. If you grow negligent, you will see the others pass in front of you and you will miss the prizes. As for us, you know well that we shall not break our word to you. Independently of what we have promised you, think a little of the happiness that you will have in making us happy, your father and me. You know it, dear child, nothing is too much for us when it is a matter of your advantage and even of your pleasure, we place in you children [p. 49] all our happiness, we ask of you only two things: to love us and to work at becoming men. I believe that the first is easy for you, as for the second, you know what we mean by being men, that is to say beings who have developed all their faculties and are able to be useful to themselves and to their fellows. To attain this end, one must first educate oneself, then one comes afterward to the application of one's education and of one's faculties. We shall talk of all that when we see one another, which will be soon, I think. We have engaged an apartment at Bonneville, but the terms are not settled, we have to go there for that.
 
-Paul and Alix are received for their first communion; they will make it a week from this Sunday, on 2 April.
+Paul and Alix are accepted for their first communion, they will make it a week from Sunday, 2 April. If I find an occasion, I will send you some honey, but send me back the two empty pots.
 
-If I find an occasion, I will send you some honey, but send me back the two empty pots.
+Farewell, dear child, work and keep well. You know what I promised you if your German master is pleased with you. (1) I warn you that I shall not be put off with any bad reason, give and take, give and take...
 
-Farewell, dear child, work and keep well. You know what I promised you if your German master is content with you.[^3] I warn you that I will pay no bad excuses; one good turn deserves another...
+[footnote: (1) A trip to Annecy.]
 
-[^3]: A trip to Annecy.
+#### 5
 
-##### 5
+I was ten years old, when my sister Louise was born (1854). At that time, in Savoy, there were no special registers for civil status; the declarations of birth were merged with the certificates of baptism. It was necessary therefore to have the child baptized. The organ was played in masterly fashion by M. Pasquier. Louise made her entrance into the church to the sounds of the *Marseillaise.* When the priest poured the holy water on her forehead, she uttered piercing cries, as if to manifest in advance her violently anticlerical opinions.
 
-I was ten years old when my sister Louise was born (1854). At that time, in Savoy, there were no special registers for civil status; declarations of birth were combined with acts of baptism. The child therefore had to be baptized. The organ was played in masterly fashion by M. Pasquier. Louise made her entrance into the church to the sounds of the Marseillaise. When the priest poured the holy water on her forehead, she gave piercing cries, as if to declare in advance her violently anticlerical opinions.
+[p. 50] The religious ideas of my parents were those of Victor Hugo, of Michelet, of George Sand, of Victor Considérant. For them, God was identified with the Ideal. In a book of notes written by my mother, I find this quotation from Lamartine: "A conscience without God, is a tribunal without a judge. The light of conscience is nothing other than the reverberation of the idea of God in the soul of the human kind. Extinguish God, it is night in man."
 
-The religious ideas of my parents were those of Victor Hugo, Michelet, George Sand, Victor Considérant. For them, God was identified with the Ideal. In a notebook written by my mother, I find this quotation from Lamartine: "A conscience without God is a tribunal without a judge. The light of conscience is nothing other than the reverberation of the idea of God in the soul of the human race. Take away God, and night falls within man."
+All that is very well said, but does not take the place of a demonstration. My parents did not have too much trouble in conforming to the usages of the country, and, to avoid a scandal, they decided that we should make, my sister and I, our first and last communion. I therefore studied the catechism.
 
-All this is very well said, but does not replace a demonstration. My parents had not too much trouble conforming to the usages of the country, and, to avoid a scandal, they decided that we should make, my sister and I, our first and last communion. I therefore studied the catechism.
+In the odd doctrines that are found summed up there, I distinguish today three parts of unequal values: the first, mystical, which a sensible man can hardly admit any longer; the second, philosophical, very debatable; the third at last, relative too, like all human things, but yet much more solid. This last formulates rather well the general principles of a morality that will assuredly progress, but that has been for long centuries that of the Egyptians, of the Hindus, of the Persians and of the Greeks, and that will probably last for a long time still.
 
-In the strange doctrines summarized there, I today distinguish three parts of unequal value: the first, mystical, which a sensible man can scarcely admit any longer; the second, philosophical, very debatable; the third, finally, relative also, like all human things, but yet much more solid. This last formulates rather well the general principles of a morality which will certainly progress, but which has been for long centuries that of the Egyptians, the Hindus, the Persians, and the Greeks, and will probably last a long time yet.
+Our parents explained to us the lofty meaning of communion, a symbol of fraternity among men. They made us understand too the beautiful feelings that animated the first Christians, when they came to confess their faults publicly.
 
-Our parents explained to us the high meaning of communion, symbol of fraternity among men. They also made us understand the beautiful sentiments that animated the first Christians, when they came to confess their faults publicly. Most of those who have remained attached to religion confound in one and the same veneration historical errors, cosmological hypotheses, and the very wholesome culture of the moral sense.
+Most of the people who remain attached to religion [p. 51] confound in one same veneration historical errors, cosmological hypotheses and the very wholesome culture of the moral sense.
 
-Brought up in the Catholic religion, my mother had ceased to practice it shortly after her marriage.
+Brought up in the Catholic religion, my mother had ceased to practice it a short time after her marriage.
 
-For myself, when I knelt before the vicar who was also my teacher, I felt a sincere repentance for my childish peccadilloes. I admired Christ as an ideal of moral purity, and my confessor appeared to me as his representative on earth. He spoke so well, with such gravity and conviction, with so true a desire to make us better, that I felt for him a respect mingled with gratitude.
+For my part, when I knelt before the curate who was also my teacher, I felt a sincere repentance for my childish peccadilloes. I admired Christ as an ideal of moral purity, and my confessor appeared to me as his representative on earth. He spoke so well, with so much gravity and conviction, with so true a desire to make us better, that I felt for him a respect mingled with gratitude.
 
-My astonishment was great when, for all reprimand, I saw him burst into tears and cry out as if in spite of himself: "Lord, would that I had nothing more grave to reproach myself with!" By an unforeseen reversal of roles, it was he who seemed to be confessing to my innocence. Little by little, however, he recovered himself and gave me absolution.
+My astonishment was great when, by way of any reprimand, I saw him burst into tears and cry out as if in spite of himself: "Lord, may I have nothing more grave to reproach myself with!" By an unforeseen reversal of the parts, it was he who seemed to be confessing himself to my innocence. Little by little however he recovered himself and gave me absolution.
 
-I had honor enough not to tell anyone, not even my mother, of this strange exclamation, which had however made a vivid impression on me. I have learned since that the unhappy young man had seduced a little peasant girl, or rather had let himself be seduced by her, and that she was going to have a child.
+I had honor enough to tell no one, not even my mother, of this strange exclamation, which had nevertheless made a keen impression on me. I have learned since that the unfortunate young man had seduced a little peasant girl, or rather had let himself be seduced by her, and that she was going to have a child.
 
-The abbé was sent far away in disgrace; his career was broken. Misled by the false precepts of an immoral religion, he believed himself obliged to abandon the mother of his child.
+The abbé was sent far away in disgrace, his career was broken. Deceived by the false precepts of an immoral religion, he believed himself obliged to abandon the mother of his child.
 
-If only some honest man had been there to say to him: Do not weep, friend, your fault is excusable, you have obeyed the eternal laws of nature, stronger than social conventions. Marry the woman you have chosen. Bring up your children in the love of justice, and live in peace.
+Why was there not found there an honest man to [p. 52] say to him: Do not weep, friend, your fault is excusable, you have obeyed the eternal laws of nature, stronger than social conventions. Marry the woman whom you have chosen. Bring up your children in the love of justice, and live in peace.
 
-##### 6
+#### 6
 
-My parents would have gladly prolonged their stay at Samoëns, but this village did not present sufficient resources for our instruction. The Collège of Bonneville had just been reorganized, and the municipal Council had summoned there a whole pleiade of young French professors who became our masters and our friends.
+My parents would willingly have prolonged their stay at Samoëns, but this little town did not offer sufficient resources for our education. The *Collège* of Bonneville had just been reorganized, and the municipal Council had called to it a whole pleiad of young French teachers who became our masters and our friends.
 
-On 4 November 1853 M. Milliet received the following letter:
+On 4 November 1853, M. Milliet received the following letter:
 
-Monsieur, according to what has been said to me by persons very capable of judging, and according to what I have seen for myself of your talents in painting, I would be happy to attach you to the Collège as professor of drawing, with the authorization of the Royal Provost.
+Monsieur, from what has been told me by persons very capable of judging of it, and from what I have seen for myself of your talents for painting, I should be happy to attach you to the *Collège* as teacher of drawing, with the authorization of M. the Royal *Proviseur*.
 
-I pray you, Monsieur, to accept my eager salutations and the assurance of my perfect consideration.
+I beg you, Monsieur, to accept my earnest greetings and the assurance of my perfect consideration.
 
-HÉGUIN DE GUERLE,
-*Rector of the Collège.*
+HÉGUIN DE GUERLE,  
+Rector of the *Collège*.
 
-My father accepted these new functions with great pleasure; but it was not without regret that we left the Bérouze and our excellent friends who knew how to exercise hospitality so cordially.
+My father accepted these new functions with great pleasure; but it was not without regrets that we left the Bérouze and our excellent friends who knew how to practice hospitality in so cordial a fashion.
 
-### III
+### III. 1853-1857. Stay at Bonneville
 
-#### 1853 — 1857
+[p. 55] M. Mazon. — Business journeys. — Death of Jeanne. — A phalansterian experiment in Texas. — The children; their characters; their studies.
 
-#### STAY AT BONNEVILLE
+#### 1
 
-*M. MAZON. — BUSINESS TRIPS. — DEATH OF JEANNE. — A PHALANSTERIAN ATTEMPT IN TEXAS. — THE CHILDREN; THEIR CHARACTERS; THEIR STUDIES.*
+The direction of the *Collège* of Bonneville had been entrusted to M. Héguin de Guerle, a man of fine letters, who had translated for the Nisard collection a few Latin authors. (1) He was a man of the world, a man of taste, a witty talker, but he does not seem to have had the qualities of order, necessary to an administrator.
 
-##### 1
+[footnote: (1) Petronius, among others.]
 
-The direction of the Collège of Bonneville had been entrusted to M. Héguin de Guerle, a man of letters who had translated for the Nisard collection some Latin authors.[^4] He was a man of the world, a man of taste, a witty conversationalist, but he does not seem to have had the qualities of order necessary to an administrator.
+The teachers of mathematics, of rhetoric and of philosophy were young French licentiates, amiable and intelligent.
 
-[^4]: Petronius, among others.
+Our life flowed on peacefully. Our parents had the wisdom never to mix in the petty [p. 56] quarrels that divide the inhabitants of small towns. On Sundays we would take long walks in this beautiful country, in the company of the teachers of the *Collège*. From time to time some friends from Geneva, the Reynauds, the Plissonniers, would come to pay us a visit and to soften our exile.
 
-The professors of mathematics, rhetoric, and philosophy were young French *licenciés*, amiable and intelligent.
+Bonneville, situated near the frontier of France, had also given asylum to a few political refugees. I remember a singular eccentric, doctor Mazon, who no longer practiced medicine, but, a convinced transformist, made experiments on rabbits. He subjected them to a painful gymnastics, having placed their racks at such a height that the poor beasts had to make great efforts to reach their food. M. Mazon hoped to succeed in creating thus in the long run a giant species. He lacked, in order to succeed, only a few centuries of existence.
 
-Our life flowed peacefully. Our parents had the wisdom never to mix in the petty quarrels which divide the inhabitants of small towns. On Sundays we took long walks in this beautiful country, in the company of the Collège professors. From time to time some friends from Geneva, the Reynauds, the Plissonniers, came to visit us and to soften our exile.
+When his wife died, the doctor had the courage to open the corpse in order to take out the heart. This relic sat enthroned in a jar of spirits of wine, on the mantelpiece of the drawing room.
 
-Bonneville, situated near the French frontier, had also given asylum to some political refugees.
+M. Mazon, who laughed at the devil and joked about the idolatrous worship of the Virgin and of the Saints, believed in telepathy and in the occult sciences. I do not know whether he did not try the practices of the casting of spells to rid the world of Napoleon III. Sometimes, he would climb the Môle, an enormous mountain that dominates the whole valley, then at midnight, alone, standing on the highest summit and turned toward France, he would call to his aid all the spirits of heaven and of earth. After the fashion of the ancient prophets of Israel, he would pronounce solemn imprecations, crushing beneath his anathemas [p. 57] the empire and the emperor, who were none the worse for it.
 
-I remember a singular original, Doctor Mazon, who no longer practiced medicine, but, a convinced transformist, conducted experiments on rabbits. He subjected them to a painful gymnastics, having placed their feed-troughs at such a height that the poor beasts had to make great efforts to reach their food. M. Mazon hoped thus, in the long run, to create a giant species. To succeed, all he lacked was a few centuries of existence.
+If he lacked a little good sense, M. Mazon did none the less a great deal of good around him. He was as inoffensive as his rabbits, and one wondered why he had been proscribed.
 
-When his wife died, the doctor had the courage to open the corpse to extract the heart. This relic was enthroned in a jar of spirits of wine, on the salon's mantelpiece.
+As much as M. Mazon was overwrought and eccentric, so much did M. Morizot show calm wisdom and methodical reason. The beauties of art escaped his positive mind, but his manner of teaching the sciences was full of interest and of life.
 
-M. Mazon, who scoffed at the devil and joked about the idolatrous worship of the Virgin and the Saints, believed in telepathy and the occult sciences. I am not sure he did not attempt the practices of bewitchment to rid the world of Napoleon III. Sometimes he climbed the Môle, an enormous mountain that dominates the whole valley, then at midnight, alone, standing on the highest summit and turned toward France, he called to his aid all the spirits of heaven and earth. After the manner of the ancient prophets of Israel, he pronounced solemn imprecations, crushing beneath his anathemas the Empire and the Emperor, who were none the worse for it.
+To extract a square root or even to do a simple division, that became a sort of drama, of which we followed with emotion the vicissitudes, the alternations of doubt and of hope. Truth must always defend itself against manifold errors; it is a matter of passing adroitly between the too great and the too small, like a ship between Charybdis and Scylla. It was with joy that we were present at the triumph of light over darkness, when the root or the quotient shone at last, like the sun of certainty.
 
-If he lacked a little common sense, M. Mazon nevertheless did much good around him. He was as inoffensive as his rabbits, and one wondered why he had been proscribed.
+#### 2
 
-As much as M. Mazon was exalted and eccentric, so much did M. Morizot display calm wisdom and methodical reason. The beauties of art escaped his positive mind, but his way of teaching the sciences was full of interest and life.
+What seemed to us very hard, was the obligation our mother was under of going alternately to be with madame de Tucé, or to Valence for her business. On these numerous journeys, she was accompanied, sometimes by only one of her children, sometimes by the three eldest.
 
-To extract a square root or even to do a simple division became a kind of drama, whose vicissitudes, alternations of doubt and hope, we followed with emotion. Truth must always defend itself against multiple errors; one must pass adroitly between the too great and the too small, like a ship between Charybdis and Scylla. It was with joy that we attended the triumph of light over darkness, when the root or the quotient shone at last like the sun of certainty.
+Wholly occupied with art and with poetry, F. Milliet understood nothing of money matters which bored him profoundly, [p. 58] and he had been happy to give my mother a general power of attorney.
 
-##### 2
+Madame de Tucé had kept her daughter's dowry and paid her irregularly the income from it. The sharecropper of Saint-Flour, a property of my father's, paid his rent only rarely and incompletely. My parents decided to sell their lands, and placed a part of their fortune with M. Reynaud, who paid them handsome interest on it. (1)
 
-What seemed very hard to us was the obligation our mother was under to go alternately to Madame de Tucé's, or to Valence on her business. In these many trips she was accompanied, sometimes by a single one of her children, sometimes by the three eldest.
+[footnote: (1) M. Milliet did not know how to refuse help in money to those of his friends who applied to him. M. C..., among many others, made him lose a rather large sum in the working of anthracite mines.]
 
-Wholly taken up with art and poetry, F. Milliet understood nothing of money affairs, which bored him profoundly, and he had been happy to give my mother a general power of attorney.
+The character of madame de Tucé hardly resembled that of the poet. To farm her lands was for her a pleasure, and it is with a tireless activity, as with a genuine competence, that she watched over and directed the labors of her tenant farmers.
 
-Madame de Tucé had kept her daughter's dowry and paid her the income from it irregularly. The sharecropper at Saint-Flour, my father's property, paid his rent only rarely and incompletely. My parents decided to sell their lands, and placed part of their fortune with M. Reynaud, who paid them handsome interest on it.[^5]
+*Madame de Tucé to her daughter*
 
-[^5]: M. Milliet did not know how to refuse money-help to those of his friends who applied to him. M. G..., among many others, made him lose a rather large sum in the working of anthracite mines.
+Le Mans, this 7 August 1854.
 
-Madame de Tucé's character did not much resemble that of a hen. Working her lands was for her a pleasure, and it was with an indefatigable activity, as with a true competence, that she supervised and directed the labors of her tenants.
+... Tomorrow, I shall go to spend two or three hours at La Mousserie, where I am having a stable built. I shall be back here for dinner, and I shall return quickly to Fleurigny, where I have ten harvesters. I should have great need of Fernand to help me to manage all this bustle, which will not be finished before the first of September.
 
-##### Madame de Tucé to her daughter
+On a journey that we made to Le Mans, a phrenologist, a friend of the Chassevant son, had felt my *bumps,* described my aptitudes and drawn my horoscope. He gave me liberally: "the reflectives, all the faculties that serve to form a sound judgment." He even bestowed on me [p. 59] the memory for words of which I had such great need. — "More depth than brilliance; combativeness little developed. Secretiveness, acquisitiveness almost nil. Approbativeness and curiosity developed, etc..." Such then was the innermost depth of my character! What a marvelous science! Thus the simple examination of the outer forms of the skull was going to reveal to us the natural dispositions of a child, his vocation, to lay bare the leanings, the instincts and the passions of a man, his most hidden virtues and vices! I was filled with enthusiasm!
 
-*Le Mans, 7 August 1854.*
+From Le Mans to Paris and from Paris to Valence I plunged with ardor into the reading of a manual of Phrenology, and I was astonished after that not yet to know men very well. However this effort was not completely useless to me; the classification of the "faculties of the soul" was an introduction to the study of psychology.
 
-..... Tomorrow I shall go and spend two or three hours at La Monnerie, where I am having a stable built. I shall be back here for dinner, and I shall return quickly to Fleurigny, where I have ten reapers. I should much need Fernand to help me manage all these troubles, which will not be finished before the first of September.
+*Paul to his sister*
 
-On a trip we made to Le Mans, a phrenologist, friend of young Chassevant, had felt my bumps, described my aptitudes, and cast my horoscope. He liberally granted me "the reflective faculties, all the faculties that serve to form a sound judgment." He even gratified me with verbal memory, of which I had such great need. — "More depth than brilliance; combativeness little developed. Secretiveness, acquisitiveness almost nil. Approbativeness and curiosity developed, etc..." Such, then, was the deep ground of my character! What a marvelous science! Thus the simple examination of the outer forms of the skull was going to reveal to us the natural dispositions of a child, his vocation, lay bare the inclinations, instincts, and passions of a man, his virtues and his most hidden vices! I was enthusiastic!
+Dear Alix. — I am very lonely at Valence, Laure Montal has gone to join her brother at Cette... I am studying phrenology furiously. The book that mama bought me is very pretty, it is written from a phalansterian point of view. (1) Doctor Marquet has given me a skull on which I study; it is a brigand's skull, as it seems to me. — At Vienne, the Hugerot family gave us a very good welcome; they all have something sympathetic, it seems to me that I knew them in the aromal world.
 
-From Le Mans to Paris and from Paris to Valence, I plunged with ardor into the reading of a manual of Phrenology, and I was astonished after that to know men still no better. Nevertheless this effort was not entirely useless to me; the classification of the "faculties of the soul" was an introduction to the study of psychology.
+[footnote: (1) Fourier's psychology is one of the most remarkable parts of his system.]
 
-##### Paul to his sister
+In the midst of the gravest sorrows and of the cares of business, madame Milliet did not forget her poor [p. 60] abandoned ones; she thought of everything and gave a thousand instructions to her daughter.
 
-Dear Alix. — I am very isolated at Valence; Laure Montal has gone to join her brother at Cette... I am studying phrenology with rage. The book mamma bought me is very pretty; it is done from a phalansterian point of view.[^6] Doctor Marquet gave me a skull on which I study; it is a brigand's skull, it seems to me. — At Vienne, the Huguenot family gave us a very fine welcome; they all have something sympathetic about them, it seems to me I have known them in the animal world.
+*Madame Milliet to Alix*
 
-[^6]: Celle, M. Milliet's sister, had married Doctor de Montlovier.
+Fleurigny, 22 September.
 
-In the midst of the gravest sorrows and the cares of business, Madame Milliet did not forget her poor forsaken ones; she thought of everything and gave a thousand recommendations to her daughter.
+... If it is cold, my child, you must see to having some very dry wood brought; take two cords of *fayard* (beech), one of large, one of small, and you will have it sawed to the size of the fireplace, in three. There were some beans in the garden, they must be ripe, you must get them in. I charge you with that together with Paul. I think, my dear child, that you are taking good care of that good little father and of your Paulo, that you see to it that he does not get his feet wet, and that you play the little mother with your Lili. I see that I am going to find a real imp.
 
-##### Madame Milliet to Alix
+Your father has not spoken to me of the famous white horse (a sign that an innkeeper had asked him for).
 
-*Fleurigny, 22 September.*
+Farewell, my good little girl, kiss your two children well for me. Your little mother who loves you.
 
-..... If it is cold, my child, you must see about getting some very dry wood; take two cords of beech, one of large pieces, one of small, and you will have it sawed to the size of the fireplace, in three. There were beans in the garden, they must be ripe, they must be stored. I charge you with this together with Paul. I think, my dear child, that you are taking good care of that dear little papa and his Paulo, that you are seeing that he doesn't get his feet wet, and that you are playing little mother with your Lili. I see I shall find a true Valle.
+The following year, madame Milliet took her three eldest to Fleurigny and brought back little Jeanne.
 
-Your father has not spoken to me of the famous white horse (a signboard which an innkeeper had asked of him).
+*Madame Milliet to her husband*
 
-Farewell, my good little girl, embrace the two children well for me. Your little mother who loves you.
+Saint-Flour, 15 April 1856.
 
-The following year, Madame Milliet brought her three eldest to Fleurigny and brought back little Jeanne.
+Decidedly, my poor friends, you are exasperating with your letters addressed to Crest. You believe no doubt that we are there lounging about, paying visits to all the Montloviers, (1) to all the Moustiers, and going for drives in a carriage. Undeceive yourselves, we are settled at Saint-Flour, where we have a dog's life of it from morning to night. I have taken Jeannette to serve me; your godson and Louison [p. 61] worked all day with Clavière to carry all the furniture into the courtyard, and tomorrow, if it is fine, the sale will take place outside. The bailiff is a republican, which has reconciled me a little with him, for he has a supremely unpleasing look.
 
-##### Madame Milliet to her husband
+[footnote: (1) Célie, M. Milliet's sister, had married doctor de Montlovier.]
 
-*Saint-Flour, 15 April 1856.*
+I have not thanked you, my good little man, for your amiable letter; when I answered you, I was very sullen; that is why I write to you today on pink paper, in order to give my ideas a little of that color; I wish that it may come off on you too. What exasperates me, is your breed of Dauphinois and of beadles, who are indeed the most crafty, the most false, the most penny-pinching tribe that there is in the world. Saint-Flour is coveted by all the big dealers in land of the country. Happily they detest one another and an alliance is hardly to be feared. They come and offer me derisory prices.
 
-Decidedly, my poor friend, you are annoying with your letters addressed to Crest. You no doubt think we are there lounging about, paying visits to all the Montloviers, to all the Monstiers, and taking carriage drives. Disabuse yourself: we are installed at Saint-Flour, where we have a dog of a time from morning to night. I have taken Jeannette to wait on me; your godson and Louison have worked all day with Clavière to transport into the courtyard all the furniture, and tomorrow, if it is fine, the sale will be held out of doors. The bailiff is a republican, which has reconciled me a little with him, for he looks sovereignly unpleasant.
+Monday:
 
-I did not send you, my little man, your amiable letter; when I answered you I was very surly; that is why I am writing to you today on pink paper, so as to give our ideas a little of that color; I wish it would rub off on you too. What absorbs me is the Dauphisais and beadle race, who are the most cunning, most baneful, most full-drunk breed there is in the world. Saint-Flour is shunned by all the big landed-property dealers of the region. Fortunately they detest one another and an alliance is hardly to be feared. They come offering me derisory prices.
+The sale went rather well.
 
-*Monday:*
+Madame Milliet had to make the same year a second journey to Valence.
 
-The sale has gone fairly well.
+... We arrived at Lyon at eight o'clock in the morning; on getting out of the railway carriage, one gets into an omnibus that takes one to the steamboat, and we arrived at Valence at three o'clock. The Montals were waiting for us on the bridge. Jeanne was very good on the railway, she calls that fine coaches, she enjoys herself there very much and asks to go back, but the journey has tried her... happily I have Alix whom she will no longer leave.
 
-Madame Milliet had to make the same year a second trip to Valence.
+M. and madame Canot, our buyers, dined yesterday at Montal's and we are going to dine on Sunday *at their house* at Saint-Flour. It appears that the house is admirably kept, M. Canot has made 800 francs' worth of repairs there, he works at everything, even at your pictures... — Célie arrived yesterday with Jenny (her daughter).
 
-..... We arrived at Lyon at eight in the morning; on leaving the carriage one gets into an omnibus that takes one to the steamboat, and we reached Valence at three. The Montals were waiting for us on the bridge. Jeanne was very good on the train; she calls them beautiful coaches, she enjoys herself very much there and asks to go back, but the trip tired her... fortunately I have Alix, whom she will no longer leave.
+The children are well. Paul and Fernand are making with doctor Marquet a grand tour. Although they are enjoying themselves, they sigh almost as much as I after the day that will [p. 62] unite us. And I, my darling, I am like a body without a soul. I should like very much to find that soul again, it is at Bonneville, is it not? Until soon.
 
-M. and Madame Canot, our buyers, dined yesterday at the Montals', and we are to dine Sunday at their place at Saint-Hour. The house, it seems, is admirably kept; M. Canot has made 800 francs' worth of repairs in it, he works at everything, even at your paintings. — Celle arrived yesterday with Jenny (her daughter).
+The exile did not neglect an occasion to offer madame Milliet new verses. In 1853 he had written for the anniversary of their marriage:
 
-Madame Milliet had to make the same year a second trip to Valence.
+*To Louise*
 
-..... The children are well. Paul and Fernand are making a great tour with Doctor Marquet. Although enjoying themselves, they think nearly as much as I do of the day that will reunite us. And I, my dear, I am like a body without a soul. I should much like to find that soul again; it is at Bonneville, isn't it? Until soon.
-
-The exile did not neglect an occasion to offer Madame Milliet new verses. In 1853 he had written for their wedding anniversary:
-
-##### To Louise
-
-Angel who hast followed me upon the foreign earth,  
-Who in evil times showest thyself by turns  
+Angel who have followed me on foreign soil,  
+Who in evil times show yourself by turns  
 Firm as Faith, tender as a mother,  
-To thee my fervent vows, to thee all my love.
+To you my fervent prayers, to you all my love.
 
 Another year he composed this rondeau:
 
-The month of April is the month of loves,  
-The old Romans devoted it to Cythera,  
-And, of all those which time in its course  
-Comes to tear from the book of our days,  
-It is still the one I aloud prefer.  
-To the nudities of austere nature  
-Who comes to throw a velvet mantle,  
-And adorn her with verdant attire?  
+The month of April is the month of loves;  
+The old Romans vowed it to Cythera,  
+And, of all those that time in its course  
+Comes to tear out of the book of our days,  
+It is still this one that aloud I prefer.  
+Over the nakedness of austere nature  
+Who comes to throw a mantle of velvet,  
+And to deck it with verdant finery?  
 The month of April.
 
-But is it in itself all that knows how to please me?  
-No, and I will explain without circumlocution;  
-A word often says more than a discourse:  
-Of our union think of the anniversary,  
-And you shall know why I love still  
+But is there in it everything that can please me?  
+No, and I am going to explain myself without detours;  
+One word often says more than a speech:  
+Of our marriage think of the anniversary,  
+And you will know why I love always  
 The month of April.
 
-Meanwhile Fernand was about to be 14; he felt a great repugnance for sedentary life, and the study of Latin bored him profoundly. His parents asked him not only to choose a career, but to give reasons for his choice. The hope of long voyages and a life of adventure drew him then toward the navy. On the occasion of the first of January 1855, the adolescent writes to his mother, and it is with a certain gravity that he tells her of his plans. The young scatterbrain seems to divine the future that awaits him.
+Meanwhile Fernand was going to be 14, he felt a great repugnance for sedentary life, and the study of Latin bored him profoundly. His parents asked him, not only to choose a career, but to give the reasons for his choice. The hope of long voyages and of a [p. 63] life of adventures drove him then toward the navy. On the occasion of the first of January 1855, the adolescent writes to his mother, and it is with a certain gravity that he informs her of his plans. The young scatterbrain seems to divine the future that awaits him.
 
-Dear mother. — In a year perhaps I shall be given up to myself, and abandoned to my own strength. I shall not be slow in entering the career I have chosen. To whom shall I owe being able to occupy a rank in society and not be a man useless to himself and to others? Is it not, above all, to you, my mother? How count the pains, the fatigues, you have given yourself for me? By dint of receiving care, one gets used to it; one even comes to think it is owed us, and one would easily become ungrateful. But now that I begin to reflect, I do not fear falling into this pitfall. When I look back, when I see that it is you who watched over my childhood, who fed me, who took care of my education, of my health, how to show you all my gratitude? Never can it equal what you have done for me. It would be now for me to surround you with care, and yet I must depart. Today I can show you the feelings of my heart only by words; soon, I hope, my conduct will show you that I have profited from your counsel. I should be much happier still to stay beside you, to be occupied only with you and my father, to whom I owe so much. But this separation my career demands. I owe myself not only to my family; I must also make myself useful to society.
+Dear mother. — In a year perhaps, I shall be left to myself, and abandoned to my own strength. I shall not be long in entering on the career that I have chosen for myself. To whom should I owe it that I can occupy a rank in society and not be a man useless to himself and to others? Is it not above all to you, my mother? How enumerate the pains, the fatigues that you have taken for me? By dint of receiving care, one grows used to it; one even ends by thinking that it is due to us, and one would easily become ungrateful. But now that I am beginning to reflect, I do not fear to strike on that reef. When I turn back, when I see that it is you who watched over my childhood, who nourished me, who took care of my education, of my health, how show you all my gratitude? Never will it be able to equal what you have done for me. It would be now for me to surround you with care, and yet I must leave. Today, I can show you the feelings of my heart only by words; soon, I hope that my conduct will show you that I have profited by your counsels. I should yet be much happier to stay at your side, to occupy myself only with you and with my father to whom I owe so much. But this separation, my career demands it. I do not owe myself only to my family, I must also make myself useful to society.
 
-But to whom do I owe most, if not to my parents? It is from you that I have learned all I know: education, duties toward others, broad and generous ideas, what have you not done to cultivate my intelligence and lay the foundations of my future!
+But, to whom do I owe the most, if it is not to my parents? It is from you that I have learned all that I know: education, duties toward others, broad and generous ideas, what have you not done to cultivate my intelligence and to lay the foundations of my future!
 
-This New Year's day, which should be so happy, since I spend it beside you, my mother, an idea comes to sadden it: I think that it will soon be the last I shall celebrate with my family.
+This New Year's Day which ought to be so happy, since I spend it near you, my mother, an idea comes to sadden it, I reflect that it will soon be the last that I shall celebrate with my family. [p. 64] Who knows where I shall be in a few years? How many leagues will separate me from you? Oh, how sad New Year's Day will be then; my brother, my sisters will be able to kiss you, and I shall be able only to write to you. I shall be alone in the midst of strangers who all, with their families, will spend joyously this day of the renewal of the year; I shall have no one to whom to confide my pains or my joys, and to whom to speak of my beloved parents.
 
-Who knows where I shall be in a few years? How many leagues will separate me from you? Oh, how sad New Year's day will be then; my brother, my sisters, can embrace you, and I shall only be able to write to you. I shall be alone among strangers who all, with their families, will spend joyously this day of renewal of the year; I shall have no one to confide my sorrows or my joys to, no one to speak to of my well-beloved parents.
-
-But let us put aside these sad ideas; the moment of separation has not yet come; let us think only of the joy of spending this new year together. I want to think only of the happiness of being near you, my dear mother, of being able to embrace you and to express all the gratitude I feel.
+But let us put aside these sad ideas; the moment of separation has not yet come, let us think only of the joy of spending this new year together. I want to think only of the happiness of being near you, my darling mother; of being able to kiss you and to express to you all the gratitude that I feel.
 
 Your son,
+
 F.-F. MILLIET
 
-##### 3
+#### 3
 
-A very cruel sorrow was about to strike our family. My mother had brought back to Bonneville her daughter Jeanne. She was the most ravishing child I have ever seen. Her blonde hair, her admirable complexion, fresh as a rose, her bright and gentle eyes, of a periwinkle blue, her open and kind little face made us foresee that she would become the living portrait of her mother. I cannot say what exquisite grace our Jeanne had in all her movements, what charm in her smile, what precise intelligence and what kindness in her gaze. She was our admiration and our joy.
+A very cruel sorrow was going to strike our family. My mother had brought back to Bonneville her daughter Jeanne. She was the most ravishing child I have ever seen. Her blond hair, her admirable complexion, fresh as a rose, her lively and gentle eyes, of a periwinkle blue, her little face open and good made us foresee that she would become the living portrait of her mother. I could not say what exquisite grace our Jeanne had in all her movements, what charm in her smile, what precocious intelligence and what goodness in her look. She was our admiration and our joy. The anxiety was great when she fell ill, when we saw her waste away rapidly!
 
-Our anxiety was great when she fell ill, when we saw her waste away rapidly!
+Bonneville then possessed only a single physician, an old fellow who had been intelligent and educated in former days, but whom intemperance had diminished, more even than the years. He understood nothing of Jeanne's [p. 65] illness: a vermifuge would have been enough to save her... And our poor angel died, through the fault of an old drunkard. (November 1854)
 
-Bonneville then had only a single doctor, an old fellow who had once been intelligent and learned, but whom intemperance had diminished even more than the years. He understood nothing of Jeanne's illness: a vermifuge would have been enough to save her... And our poor angel died, through the fault of an old drunkard. (November 1854.)
+Our sorrow was profound. My father wrote nothing on the death of his daughter. I am grateful to him for it.
 
-Our sorrow was profound. My father has written nothing about the death of his daughter. I am grateful to him for it.
+This first vision of death haunted me for a long time. I could not pass near a funeral procession without a pang at the heart. I would see my little sister pale and lifeless in her cradle. It seemed to me that something in me had been broken... Assuredly if Jeanne had lived, she would have loved me as I loved her, we would have protected one another mutually; she would not have abandoned me.
 
-This first vision of death haunted me for a long time. I could not pass a funeral cortège without a heart-pang. I saw my little sister pale and inanimate in her cradle. It seemed to me that something in me had been broken... Surely if Jeanne had lived, she would have loved me as I loved her, we should have protected one another; she would not have abandoned me.
+One consolation remained to us, our little sister Louise one year old. During all her earliest childhood, her face was extraordinary: a great prominent forehead, out of all proportion, in the manner of Victor Hugo, great dark eyes, of a deep blue, a grave and meditative countenance. Her calm never belied itself, but she already manifested a will of iron.
 
-One consolation remained to us — our little sister Louise, a year old. During all her early childhood her face was extraordinary: a great prominent, oversized forehead, à la Victor Hugo, large dark eyes of a deep blue, a grave and meditative mien. Her calm never failed, but she already manifested an iron will.
+#### 4. A Phalansterian Experiment in Texas
 
-##### 4
+Who is the socialist who proposed to our country this admirable program of labor and of peace?
 
-##### A PHALANSTERIAN ATTEMPT IN TEXAS
+We have immense uncultivated territories to clear, roads to open, ports to dig, rivers to render navigable, canals to finish, our network of railways to complete. We have, facing Marseille, a vast kingdom to assimilate to France. We have all our great ports of the Ocean to bring closer to the American [p. 66] continent by the rapidity of those communications which we still lack. We have everywhere in short ruins to raise up, *false gods* to strike down, truths to make triumph.
 
-Which is the socialist who has proposed to our country this admirable program of work and peace?
+Thus spoke Napoleon III in his famous speech at Bordeaux: "The empire is peace." Such were the promises; here are the facts: War of the Crimea, war of Italy, war of Mexico, Metz, Sedan, the invasion, shame, ruin.
 
-We have immense uncultivated territories to clear, roads to open, ports to dig, rivers to render navigable, canals to finish, our railway network to complete. We have, opposite Marseille, a vast kingdom to assimilate to France. We have all our great ports of the Ocean to bring closer to the American continent by the speed of those communications which still are lacking to us. We have everywhere, in short, ruins to raise up, false gods to cast down, truths to make triumph.
+Meanwhile, M. Milliet could no longer have any illusions; the emperor's popularity with the working class was undeniable. Madame de Tucé wrote, for example, to her daughter on the occasion of the opening of a new street:
 
-Thus spoke Napoleon III in his famous Bordeaux discourse: "The empire is peace." Such were the promises; here are the facts: war in the Crimea, war in Italy, war in Mexico, Metz, Sedan, the invasion, the shame, the ruin.
+There are two hundred workmen who are opening the street; it is 36 feet wide; so do you see the omnibuses that cross my garden, the wagons that enter your kitchen garden, the curious who go to the station passing over my beautiful trees. In short, there is good and bad in it: regrets for the pleasantness of a beautiful garden, and added value for our properties so well placed. The town has voted 170 thousand francs to indemnify us.
 
-Meanwhile, M. Milliet could no longer have illusions; the emperor's popularity with the working class was undeniable. Madame de Tucé wrote, for instance, to her daughter on the occasion of the opening of a new street:
+They are working hard, hands are lacking; the workmen earn as much as three francs a day, and so all cry: "Long live the Emperor!" at the top of their voices.
 
-There are two hundred workmen opening the street; it is 36 feet wide; so you see the omnibuses crossing my garden, the carts entering your vegetable garden, the curious going to the railway station passing over my fine trees. After all, there is good and bad in it: regret for the charm of a fine garden, and increased value for our properties so well placed. The city has voted 170 thousand francs to indemnify us.
+The Chassevants are doing very brilliant business, they have at least *three thousand* workmen, being obliged to go and look for them in Mayenne and in Brittany. And in spite of that Julien (their son) is going to Texas as is his friend Montreuil.
 
-They work hard, eat heartily; the workmen earn up to three francs a day, and so all cry "Long live the Emperor!" at the top of their lungs.
+Indeed, our excellent friend Victor Considérant, (1) [p. 67] was then occupied in organizing a phalansterian colony in America. The disciples of Fourier had the hope of realizing on that distant soil the conceptions of their master.
 
-The Chassevants are doing very brilliant business; they have at least three thousand workmen, and have had to send to Mayenne and Brittany for them. And despite that, Julien (their son) is going to Texas as is his friend Montreuil.
+[footnote: (1) Born at Salins in 1805, Victor Considérant was admitted to the École Polytechnique and became a captain of engineers. He resigned his commission to devote himself wholly to spreading the doctrines of Ch. Fourier. It is with this aim that he published the newspapers *le Nouveau Monde,* then *la Démocratie Pacifique,* and finally the review entitled *la Phalange.* In 1837, at his master's death, he was recognized as head of the phalansterian School. Elected deputy in 1848, he sat with the Mountain. His books *Destinée Sociale* and *le Socialisme devant le vieux monde* remain with that of Hubert Bourgin *(Fourier,* Paris 1905) among the best summaries of Fourier's vast system.]
 
-Indeed, our excellent friend Victor Considérant,[^7] was then occupied in organizing a phalansterian colony in America. The disciples of Fourier had the hope of realizing, on this distant land, the conceptions of their master.
+In a pamphlet entitled *Au Texas,* Considérant began by relating the journey that he had made to the United States in 1853, and his visit to the North-American Phalanx, a society that had already existed for ten years.
 
-[^7]: Born at Salins in 1808, Victor Considérant was admitted to the École Polytechnique and became a captain of engineers. He resigned to devote himself wholly to spreading the doctrines of Ch. Fourier. It was with this aim that he published the journals *Le Nouveau Monde,* then *La Démocratie Pacifique,* and finally the review entitled *La Phalange.* In 1849, on his master's death, he was recognized as head of the phalansterian school. Elected deputy in 1848, he sat with the Mountain. His books *Destinée Sociale* and *Le Socialisme devant le vieux monde* remain, with that of Hubert Bourgin (*Fourier,* Paris 1905), among the best summaries of Fourier's vast system.
+The membership, too small in number (120 to 130 members), did not allow of attempting the learned organization by combined series that is called a phalanstery. According to Fourier, every association must be conceived, not only as an agglomeration of individuals set side by side, but as a social being, of which each element cooperates in the life of the whole, in an integral and harmonic manner. Without this serial organism, association tends to drown individuals in the collective substance, zest and attraction are lacking in labor.
 
-In a brochure entitled *Au Texas,* Considérant began by recounting the trip he had made to the United States in 1853, and his visit to the North-American Phalanx, which had already existed for ten years.
+However in the American Phalanx, some of the social problems seemed solved: the suppression of domestic service, for example. "Visitors are charmed to see themselves served, from their first meal, by young girls, young boys and ladies, who are the children and the wives of the masters of the establishment, and who, soon after, have in their turn for servants those under whose orders they were just now."
 
-The too small numbers (120 to 130 members) did not allow the attempting of the learned organization in combined series called a phalanstery. According to Fourier, every association ought to be conceived not merely as an agglomeration of juxtaposed individuals, but as a social being, of which each element cooperates in the life of the whole, in an integral and harmonic manner. Without this serial organism, association tends to drown individuals in the collective substance; drive and attraction are lacking in the work.
+[p. 68] The women take an active part in the deliberations and vote like the men. — No labor is compulsory. Not the shadow of an authority to enjoin, to repress, to punish.
 
-Nevertheless in the American Phalanx, some of the social problems seemed resolved: the suppression of domesticity, for example. "Visitors are charmed to find themselves served, from their first meal, by young girls, young boys, and ladies, who are the children and women of the establishment's masters, and who, shortly after, in their turn have for servants those at whose orders they had been a moment before."
+When people objected to Considérant the insufficiency of the capital he could dispose of for the realization of his enterprise, he would answer that the value of land is a function proportional to the population that betakes itself there. To bring people onto a determinate zone is therefore the equivalent of a creation of value.
 
-The women take an active part in the deliberations and vote like the men. — No work is obligatory. Not the shadow of an authority to enjoin, repress, punish.
+Considérant gave of Texas a fairylike description: Nature has done everything, everything is laid out; there is nothing to do but to raise buildings, which the eye is astonished not to find. The soil is of a superior richness; the prairie offers pastures of the first order: "Considerable spaces are exclusively occupied by wild wheat, by barley or by oats, wild too, but which had none the less all the appearance of cultivated fields.
 
-When it was objected to Considérant that the capital at his disposal was insufficient for the realization of his enterprise, he answered that the value of lands is a function proportional to the population that goes there. To bring people to a given zone is therefore the equivalent of creating value.
+"Peaches, melons, grapes and other fruits of temperate climates grow there in profusion, while figs, oranges, lemons, dates, pineapples, olives and the other fruits of the tropics abound in the southern parts. — The products of large-scale farming are long-staple cottons, corn, wheat, rye, barley and the other grains, sugar cane, potatoes, sweet potatoes, etc. Rice and tobacco grow at several points, and among the native plants one counts indigo, vanilla, sarsaparilla and a number of medicinal products."
 
-Considérant gave of Texas a fairy-tale description: Nature has done everything, all is prepared; one need only erect buildings, which the eye is astonished not to find. The soil is of superior richness; the prairie offers first-rate pastures: "Considerable tracts are exclusively occupied by wild wheat, by wild barley, or by wild oats, but which had no less the whole appearance of cultivated fields.
+[p. 69] Fernand listened with all his ears to the reading of passages such as this:
 
-"Peaches, melons, grapes, and other fruits of temperate climates come there in profusion, while figs, oranges, lemons, dates, pineapples, olives, and the other fruits of the tropics abound in the southern parts. — The products of the great cultivation are long-staple cottons, maize, wheat, rye, barley, and the other grains, sugar-cane, potatoes, sweet potatoes, etc. Rice and tobacco grow in several places, and among indigenous plants one counts indigo, vanilla, sarsaparilla, and a number of medicinal products."
+Considerable quantities of cattle, of horses, of mules, of sheep and of pigs grow fat on the prairies, without calling for any care. Enormous herds of buffaloes and of wild horses roam the prairies, deer, bears and several other kinds of game show themselves there in profusion.
 
-Fernand listened with all his ears to the reading of passages such as this:
+The territory is still infested by hordes of Indians most of whom subsist on raids and depredations, and often show the most destructive and most sanguinary dispositions.
 
-Considerable quantities of cattle, horses, mules, sheep, and pigs fatten on the prairies, requiring no care. Enormous herds of buffalo and wild horses traverse the prairies; deer, bears, and several other species of game feed there in profusion.
+The climate is delightful and of a remarkable healthfulness. The winter is never rigorous. The heat of summer, although intense, is greatly tempered by the regular and refreshing breezes that rise every day with the sun and do not fall before three o'clock in the afternoon.
 
-The territory is still infested with hordes of Indians, most of whom subsist by incursions and depredations, and who often show the most destructive and bloodthirsty dispositions.
+Each year, when the tall grasses have been dried up by the winter, fire leads across it its sheets of flame and of smoke, hurled sometimes over the plain faster than a horse at the gallop.
 
-The climate is delicious and of a remarkable salubrity. Winter is never rigorous. The summer heat, though intense, is greatly tempered by the regular and refreshing breezes that rise every day with the sun and do not fall before three in the afternoon.
+Fire is the ally of the prairie against the forest. The latter gains ground if the farming populations, regulating the fire, govern it in such a way as to favor the extension of the woods.
 
-Every year, when the tall grasses have been dried by winter, fire walks over the prairie with its sheets of flame and smoke, sometimes hurled across the plain faster than a horse at the gallop.
+One conceives what an attraction these primitive methods of cultivation must have exercised on young imaginations:
 
-Fire is the prairie's ally against the forest. The latter gains ground if the agricultural populations, regularizing the burning, govern it so as to favor the extension of the woods.
+"You put the plow to the prairie, you sow some corn, and you give it one pass of the harrow. The corn rises to two meters to three and a half meters in height, and gives a considerable harvest." After this operation, the [p. 70] prairie has become a field where everything that one may wish to sow will come up as one could desire. Wheat yields as much as forty-five grains for one, beets reach as much as eighty-two centimeters in circumference. — Considérant proposed to Brisbane, his companion, to bring one of them back, after the example of the two Hebrew emissaries, who are represented laden with the bunch of grapes cut by them in the promised land.
 
-One can imagine what attraction these primitive procedures of cultivation must have exercised upon young imaginations: "One puts the plow on the prairie, one sows maize, and one gives a stroke of the harrow. The maize grows from two meters to three and a half in height, and gives a considerable harvest." After this operation, the prairie has become a field where everything one wishes to sow will come abundantly. Wheat yields up to forty-five grains for one; beets reach up to eighty-two centimeters in circumference. — Considérant proposed to Brisbane, his companion, to bring one back, after the manner of the two Hebrew emissaries who are represented carrying the cluster of grapes they had cut in the promised land.
+"Such harvests are obtained by a labor of the easiest and without manure. The layer of humus measures sometimes as much as five meters in depth."
 
-"Such harvests are obtained by a most easy labor and without manure. The humus layer measures sometimes up to five meters in depth."
+Victor Considérant proposed to the phalansterians to "associate in mind, in heart and in will, to found a society establishing itself in full consciousness of its aim and of its means; it would be a hearth of liberty, of light, of peaceful power, of sovereign attraction and of radiant and liberating prosperity."
 
-Victor Considérant proposed to the phalansterians to "associate in spirit, in heart, and in will, to found a society establishing itself in full consciousness of its goal and of its means; it would be a hearth of liberty, of light, of peaceful power, of sovereign attraction, and of radiant and liberating prosperity."
+Enthusiasm is contagious. My parents made haste to take shares in this hazardous enterprise.
 
-Enthusiasm is contagious. My parents hastened to take shares in this hazardous enterprise.
+Of all the family, Paul was perhaps the one whom emigration to Texas tempted the least. He caught a vague glimpse of a regrettable absence of museums and of libraries, the only regions toward which he was directed by his attractions and his destinies.
 
-Of the whole family, Paul was perhaps the one whom emigration to Texas tempted least. He vaguely glimpsed a regrettable absence of museums and libraries, the only regions toward which he was directed by his attractions and his destinies.
+M. Milliet, profoundly attached to his native soil, resigned himself only with regret to leaving Europe. Forced to recognize that the imperial regime was growing consolidated in France, and very saddened to see exile prolonged, he was seized with discouragement. At the moment of leaving, he composed the following verses; "the most despairing are the most beautiful songs":
 
-M. Milliet, deeply attached to his native soil, resigned himself only with regret to leaving Europe. Forced to recognize that the imperial regime was consolidating in France, and very saddened to see exile prolonged, he was seized with discouragement. At the moment of departing he composed the following verses; "the most despairing are the most beautiful songs":
-
-##### FAREWELLS TO THE OLD WORLD
+[p. 71] THE FAREWELLS TO THE OLD WORLD
 
 The vessel is about to leave the land;  
-The passengers are on deck,  
+The passengers are on the deck,  
 And in their eyes and on their brow  
-Passes a flash of bitter joy.  
-Why do they flee under other skies?  
-They go to seek a fatherland...  
-From the bosom of the moved crowd  
-Come to them these words of farewell:
+There passes a flash of bitter joy.  
+Why do they flee beneath other skies?  
+They are going to seek a fatherland...  
+From the midst of the moved crowd,  
+There reach them these words of farewell:
 
-##### THE CHORUS
+THE CHORUS
 
-Pioneers of the future, full of a profound faith,  
-You who keep watch when Paris sleeps,  
-Depart! and may the sea cradle you on its waves,  
+Pioneers of the future, full of a deep faith,  
+You who keep watch, when Paris sleeps,  
+Leave! and may the sea rock you on its wave,  
 May a good wind lead you to port.
 
 But they, seekers of the great problem,  
 Unshakable in their faith,  
-Mastering the emotion of their hearts,  
-Send forth a supreme farewell:
+Of their hearts mastering the emotion,  
+Make heard a last farewell:
 
-##### A WIDOW
+A WIDOW
 
 I leave you, O native land,  
 And without remorse I can depart:  
-Keep the gravestone  
-Of my husband, valiant martyr...
+Keep the sepulchral stone  
+Of my husband, a valiant martyr...
 
-If I stayed in these regions,  
-One day my sons, grown up,  
-By force would go to swell the ranks  
-Of soldiers, hired assassins.
+If I stayed in these parts,  
+One day my sons, grown tall,  
+Of the soldiers, hired assassins,  
+By force would go to swell the ranks.
 
 No, I hold them, I take them away  
-Toward shores where Liberty,  
-With the pure breath of her breath,  
-Makes Humanity green again!
+Toward shores, where Liberty,  
+At the pure breath of her mouth,  
+Makes Humanity grow green again!
 
-The lioness, from the voracious tiger  
-Knows how to snatch her cubs:  
-Napoleon, I set space  
+[p. 72] The lioness from the voracious tiger  
+Knows how to tear away her cubs:  
+Napoleon, I put space  
 Between my sons and your executioners.
 
-##### THE CHORUS
+THE CHORUS
 
 Ravishing metamorphoses  
 That the new times accomplish!  
-Cypresses are changed into roses,  
-The dead tree puts forth branches.  
-Love alone is master of the world;  
-One feels the earth tremble;  
-From the bosom of the fertile tomb  
-See life gushing forth in floods...  
+The cypresses change into roses,  
+The dead tree puts forth boughs.  
+Love is sole master of the world;  
+One feels the earth quiver,  
+From the bosom of the fruitful tomb  
+See life gush out in floods...  
 The goddess of ancient times,  
 Divine Hospitality,  
 Has altars in America,  
 Where Liberty triumphs!
 
-##### THE EXILE
-*(it is my father who speaks)*
+A PROSCRIBED MAN (it is my father who speaks)
 
 For four years, banished from France,  
-I drag my sad days afar,  
+I have dragged my sad days far away,  
 Seeking to seize Hope...  
-The phantom always escapes.  
+The phantom escapes always...  
 But a noise comes to my ear!  
 Is it Paris awakening?  
-No, it is only a royal sabbath:  
+No, it is only a royal witches' sabbath:  
 The people of the great city  
-Cuts capers like a servile dog  
+Sits up and begs like a servile dog  
 And licks the hand that beats it.  
-Worshipping the god of force,  
+Adoring the god of force,  
 The vile Caesar of the false oath,  
-It leaves in peace this Corsican tiger  
-To grind France beneath his tooth.  
+It leaves in peace that Corsican tiger  
+To crush France beneath his teeth.  
 What am I saying? In its strange drunkenness,  
 It finds itself happy in its mire,  
-Provided the master has smiled.  
-Hugo, lay aside your iambs!  
-Paris sings the dithyrambs  
+[p. 73] Provided that the master has smiled.  
+Hugo, leave there your iambics!  
+Paris is singing the dithyrambs  
 Of Belmontet and of Méry.  
-Why come to trouble its feasts?  
-Remain in forgetfulness, vanquished!  
-Be silent, exiles and poets,  
+Why do you come to trouble its feasts?  
+Remain in oblivion, you vanquished!  
+Be silent, proscribed men and poets,  
 Hide your sword, O Spartacus!  
-All is finished. France entire  
-Bends her head, once so proud,  
-Before the triumphant crimes.  
-Stepmother forgetful and frivolous,  
-She dances like a madwoman  
-On the tomb of her children.[^8]  
+All is finished. The whole of France  
+Bows her head, once proud,  
+Before triumphant crimes,  
+A forgetful and frivolous stepmother,  
+She dances, like a madwoman,  
+On the tomb of her children. (1)  
 And I say: Woe, anathema,  
-To him who does not hear the tocsin!  
-O France, pale courtesan,  
-Stay on the arm of the assassin.  
-Lavish on this hideous vampire  
-Both the pearls of your smile  
+To whoever does not hear the tocsin!  
+O France, wan courtesan,  
+Remain on the arm of the assassin.  
+Lavish on that hideous vampire  
+Both the pearls of your smile,  
 And the braided gold of your hair;  
-Go, you are nothing but a body without a soul,  
-I leave you with your infamous one,  
+Go, you are no more than a body without a soul,  
+I leave you with your infamous one  
 And I curse you both!
 
-[^8]: When my father read us these verses, his voice altered, tears came to his eyes, and we all wept to see this man, so brave and so good, weep.
+[footnote: (1) When my father read us these verses, his voice would change, tears would rise to his eyes and we would all weep to see this man so brave and so good weeping.]
 
-##### THE CHORUS
-*(it is my mother's voice)*
+THE CHORUS (it is my mother's voice)
 
 Let your bitter lament  
-Die without echo,  
+Die without echoes,  
 For him who despairs  
-Repose flies away.  
+Rest takes flight.  
 Let divine faith  
-Kindle in your heart;  
-Despise the thorn,  
+Be kindled in your heart!  
+Scorn the thorn,  
 See only the flower.
 
-##### A YOUNG GIRL
+[p. 74] A YOUNG GIRL
 
-France may treat me as a stepmother,  
-She is my mother, and before her sorrow  
-I feel still more how I idolize her,  
+France may well treat me as a stepmother,  
+She is my mother, and before her sorrow,  
+I feel better how much I idolize her,  
 And I have fervent wishes for her happiness.  
-Oh, soon let your long martyrdom cease,  
-Beloved land... When to my future  
+Oh, may your long martyrdom soon cease,  
+Beloved country... When on my future  
 Happiness smiles with its sweetest smile,  
-Hope comes to me that ills will end.
+The hope comes to me that your ills are going to end.
 
-She was still singing when, upon the wet plain,  
+. . . . . . . . . .
+
+She was still singing when, over the watery plain,  
 The ship suddenly took a rapid flight.  
 The land disappears, and, in the noise of the waves,  
-Are extinguished the farewells, the songs... and the sobs.
+There die away the farewells, the songs... and the sobs.
 
-Fernand wrote for his father's name-day:
+Fernand wrote for his father's name day:
 
-*24 June 1855.*
+22 June 1855.
 
-Dear Father. You have already amply paid your debt to society in sacrificing your repose, your personal happiness, for the realization of your idea, social regeneration. You have spent all your vigils on it; that is why you have been banished. If you had been an egoist, you would basely have bent your head and all would have been said. But you had children and you wanted to give them the example of courage. Your sacrifice will not have been useless. Be sure of it, dear father, after the example you have given us, it is impossible that we should not follow in your tracks. Yes, we shall follow the noble motto: "Do what you must, come what may." Oh no! we shall not bend our heads, we shall not follow the example of the civilized[^9] who make themselves the valets of the first rascal who comes along. We shall do as you, dear father, we shall march straight to the goal and we shall never bend. It is to you, free men, that we owe glimpsing the dawn of happiness. It is your children who will reap the fruits of your labor. Glory be rendered to you! you will be blessed by future generations for having dared and undertaken universal happiness. And for whom have you so labored? For this world which has had Socrates, and which poisoned him, which had Jesus Christ, and which crucified him, which had Galileo, and which imprisoned him, which had Fourier at last, and which mocked and misunderstood him. It is to regenerate this vile and contemptible world, this world that despises everything that is holy, everything that is pure, everything that is great. But the destinies must be accomplished, progress must march on, and science must enlighten.
+Dear Father. You have already amply paid your debt to society in sacrificing your rest, your personal happiness for the realization of your idea, social regeneration. You have employed in it all your waking nights, it is for that that you were banished. If you had been selfish, you would have bowed your head like a coward and all would have been said. But you had children and you wanted to give them the example of courage. Your sacrifice will not have been useless. Be sure of it, dear father, after the example that you have given us, it is impossible that we should not follow in your footsteps. Yes, we shall follow your noble motto: "Do what you ought, come what may." Oh no! we shall not bow our heads, we shall not follow the example of the civilized (1) who make themselves the lackeys of the first scoundrel to come along. We shall do like you, dear father, we shall march straight to the goal and we shall never flinch. It is to you, free men, that we owe it that we catch a glimpse of the dawn of happiness. It is your children who will harvest the fruits of [p. 75] your labor. Glory be rendered to you! you will be blessed by future generations for having conceived and undertaken universal happiness. And for whom have you labored so much? For this world which had Socrates, and which poisoned him, which had Jesus Christ, and which crucified him, which had Galileo, and which imprisoned him, which had Fourier at last, and which scoffed at him and failed to know him. It is to regenerate this vile and contemptible world, this world which scorns all that is holy, all that is pure, all that is great. But the destinies must be accomplished, progress must march and science must give light.
 
-[^9]: A term to which Fourier and his disciples give a sense of contempt.
+[footnote: (1) A term to which Fourier and his disciples give a meaning of contempt.]
 
-Dear father, you have always been ahead in ideas; you wish also to be ahead in execution. In Texas, friends who share your convictions are laying the foundations of a new society; let us go and find them. There, delivered from all the miseries the sight of which afflicts you in Europe, you will find friends whose ideas will be sympathetic to you; there you will find happiness, repose, but not inaction, which would not suit you. It is for youth to work and to continue what you have so well begun.
+Dear father, you have always been in the van for ideas, you wish too to be in the van for carrying them out. In Texas friends sharing your convictions are laying the foundations of a new society, let us go and join them. Over there, delivered from all the miseries the sight of which afflicts you in Europe, you will find friends whose ideas will be sympathetic to you, you will find there happiness, rest, but not inaction which could not suit you. It is for youth to labor and to continue what you have so well begun.
 
-It was a great sorrow for Madame de Tucé to think that her daughter and grandchildren were going to leave Europe. Seeing her so sad, an old devoted servant, father of Jeanne's nurse, wrote to my mother. His letter is short of spelling, but full of sincere affection and of that positive, somewhat down-to-earth spirit that characterizes the French peasant:
+It was a great sorrow for madame de Tucé to think that her daughter and her grandchildren were going to leave Europe. Seeing her so sad, a devoted old servant, the father of Jeanne's nurse, wrote to my mother. His letter lacks spelling, but it is full of sincere affection and of that positive mind, a little down to earth, which characterizes the French peasant: (1)
 
-*Saint-Rimay, 26 July 1855.*
+[footnote: (1) The peasants of this region pronounce *moué* for *moi*, *vouér* for *voir*, etc.]
 
-My deer Madam Millet,
+Saint-Rimay, this 26 July 1854.
 
-You musnt be uneezy about your little Jeane; she is doing very well, she is very strong for her age. We see her at leest once or twice a week; I embrace her with all my hart for you, my deer Madam, telling her she'll soon see her mama, her brothers and sister. Your mama is not well, on account of her age and the worry. What makes a great part of your mama's sufferin is that she finds it hard to see us, and also to be far from you. Which is why she doesnt answer your letters, my deer Madam; the rumor is going round that you want to go even further away.
+My deer lady Millet,
 
-Since you say you trust me, I will tell you what I think. I would be hapy if I could turn you away from going far from your family, becos I think it is not to your advantage and your children's. It would be much better, my deer Madam, for your mama, for you to come near her, near your brother, near your sister, and also come back to France near your goods and your friends; come, my deer Madam, I hope your mama will hold out her arms to receeve you with friendship, and her children whom she has long wished to see, and I have a desir to see you that is endless. As for Monsieur Milliet, my desir would be to see him too, but if that is impossible I embrace him with all my Heart, saying to him goodbye and a thousand times goodbye.
+You must not be ankshus about your little Janne, she is keeping verry well, she is quite strong for her age. We see her the least once or twice a week; I kiss her with all my heart for you my deer lady, [p. 76] telling her that she will be seing soon her mama, her bruthers and her sister. Your mama is not in good health, from the age that she is and from the ankshusness. What makes a great part of your mama's suffering is that she finds herself vexed to see you so farr from her. What makes that she does not answer you to your letters, my deer lady, the rumor is running that you want to go away still further.
 
-Receeve the letter of your very dear and obediant servant.
+Since you say that you have confidence in me, I am going to tell you what I think of it. I should find myself happy if I could turn you from going away from your family, becaus I find that this is not at all advantageous for you and your children. It would be much better, my deer lady, for your mama, to see you by her, by your brother, and by your sister, and also to come back to france by your property, and your friends; come, my deer lady, I hope that your mama will hold out her arms to you to receive you with friendship and your children whom she has wished to see for a long time, and me I have a wish to see you that is without end. As too Monsieur Milliet, my wish would be to see him also, but if that is impossible I imbrace him with all my Heart saying to him good bye and a thousand time good bye.
 
-CHEVET LEGRET
+Receive the letter of your verry dear and obedient servant.
 
-Plainly this brave man could not understand that one should risk one's fortune for the triumph of a generous idea. His short-sighted wisdom did not perceive what was egoistically cruel in the counsel he gave a young mother — to abandon to the sad solitude of exile the husband she loved deeply and whose great heart she admired.
+CHEVET LEGRET.
 
-Madame de Tucé sought by every means to retain her son-in-law and to save her daughter's dowry. M. Milliet wrote to her:
+Evidently this good man could not understand that one should risk one's fortune for the triumph of a generous idea. His shortsighted wisdom did not perceive what there was of the selfishly cruel in the advice he was giving a young mother to abandon to the sad solitude of exile the husband whom she loved profoundly and whose great heart she admired.
 
-I find it hard to understand how the conditions of the contract that endow you in ready money will be fulfilled. I shall await your explanations, after which one must wish what one cannot prevent. My greatest fear in all this is the delay that may result for the execution of our projects. I believe we shall be able to leave in twelve or fifteen months. The information of those gentlemen about the horses pleased me; it gives me an idea of what can be done over there for the breeding of horses. So I am beginning to build studs... in Texas.
+Madame de Tucé sought by all means to hold back her son-in-law and to save her daughter's dowry. M. Milliet wrote to the latter:
 
-Fernand was already practicing throwing the lasso to capture wild horses, after the method taught by Fenimore Cooper in his novels.
+I have difficulty in understanding how they will fulfill the conditions of the contract which endow you in ready money. I am going [p. 77] to await your explanations, after which, one will have to be willing to accept what one cannot prevent. My greatest fear in all that, is the delay that may result from it for the carrying out of our plans. I believe that we shall be able to leave in twelve or fifteen months. These Gentlemen's information about the horses gave me pleasure, it gives me an outline of what can be done over there for the breeding of horses. And so I am beginning to build stud farms... in Texas.
 
-Then, supposing our fine dreams already realized, he wrote, as a style exercise:
+Fernand was already practicing throwing the lasso to capture wild horses, according to the method taught by Fenimore Cooper in his novels.
 
-##### A VISIT TO TEXAS
-*(I abbreviate the account a little)*
+Then, supposing our fine dreams already realized, he wrote, as an exercise in style:
 
-Émile Reynaud and Léon Blanc, two of his friends from Europe, had come to visit the Colony, and Fernand was doing the honors: "Here is the cow stable; in this compartment you see the calves, in that one the heifers; over there are the cows with calf; here are the milking cows; here, separated by a partition, are the bulls. This building contains eight hundred head of horned cattle. — But to care for all this livestock, you need an enormous staff; that must cost you a great deal. — Not at all. Here we have no servants. Each one occupies himself according to his tastes. The people you see are paid, but they have in the profits only a share proportional to their work." — The visitors admired in turn the sheep park, the domain reserved for goats, and finally the stud: "We have magnificent stallions, and they are cared for in a very particular way; their upkeep costs us dear, but they produce magnificent offspring. This is the covered riding-school; farther on is the racecourse; you will see tomorrow at a carousel that we have bold horsemen and skilled riders."
+A VISIT TO TEXAS
 
-From the top of a hill, the view extends over the countryside: "All that you see in the distance belongs to us. See what movement in those fields, how all those scattered herds in the prairie enliven the landscape, and what a proud air those young guardians have, who, accompanied by their dogs, are mounted on little horses with floating manes. These places of guardian are much sought after by the young boys, and as they are given by election, there is as much electioneering to obtain them as there would be in Europe to be named senator or deputy. Down there flows the river; here come the fishermen returning; their nets are full; we shall have fish for dinner. — Listen to those gunshots; they come from that wood, on the right on the hill. The hunters are filling their game-bags. I should like to take you to a very curious hunt, that of buffalo, but they are only met rather far from here, on the prairie; one must assemble in a caravan to make such a hunt.
+(I abridge the narrative a little)
 
-"— Where," said Léon, "is that troop of young girls and young boys going? They have an air of festival, and what do those beribboned carriages following them mean? — They are going to gather hay," I answered, "to take it into that immense barn you see behind the stables. Here all painful labors are done by machines; the other labors are done as you see: a troop of every age and sex assembles, and the work is finished in an instant, without fatigue or trouble. But I believe the dinner hour is approaching.
+Émile Reynaud and Léon Blanc, two of his friends from Europe, were coming to visit the Colony and Fernand was doing them the honors of it: "Here is the cow stable; in this compartment you see the calves, in this one the heifers; over there, are the cows in calf; here are the milch cows; here, separated by a partition, are the bulls. This building contains eight hundred horned beasts. — But to tend all this cattle, an enormous staff is needed, that must cost you a great deal. — Not at all. With us, there are no servants. Each one occupies himself according to his tastes. The persons that you see are paid, but they have in the profits only a share proportional to their labor." — The visitors admire in turn the sheepfold, the domain reserved for the goats, and at last the stud farm: "We have [p. 78] magnificent stallions and they are tended in a quite particular fashion, their upkeep costs us dear, but they give magnificent progeny. This is the covered riding school, further on the racecourse, you will see tomorrow in a tournament on horseback that we have bold horsemen and skillful riders."
 
-"— The air is so pure, so brisk, that I feel well disposed to appreciate your cooking," said Émile on entering the restaurant. "— Well then, at what table do you wish to go? Here is the table of the refined, the table of the anchorites, that of the carnivores, and over there is the section of the vegetarians. Choose according to your appetite. — I am astonished to see how everyone expresses himself correctly, even that man in coarse clothes. — I should think so," I replied, laughing, "that is Eugène Nus, famous poet and dramatic author. But he also loves field labor. You will see this evening if he is a man of wit. When he converses with de Pompéry and Toussenel, it is a pleasure to hear them. — And you," resumed Léon, "what do you do here? — My dear friend, I am a merchant; I am in charge of the export of a part of the products of the Colony. In my moments of leisure I do a little carpentry, or I ride."
+From the top of a hill, the view stretches over the countryside: "All that you perceive in the distance, belongs to us. See what movement in these fields, how all these herds scattered over the prairie animate the landscape, and what a proud air they have, these young keepers who, accompanied by their dogs, are mounted on little horses with floating manes. These posts of keeper are much sought after by the young boys, and as they are given by election, there is as much intriguing to obtain them as there would be in Europe to be named senator or deputy. Over there flows the river; here are the fishermen coming back; their nets are full; we shall have fish for dinner. — Listen to those gunshots, they come from that wood, on the right on the hill. The hunters are in the course of filling their game bags. I should like to have you present at a very curious hunt, that of the buffaloes, but one meets with them only rather far from here, in the prairie, one must gather in a caravan to hold that hunt.
 
-The three friends visit the workshops of horology, jewelry, and goldsmithery: "It is one of the most important branches of our commerce. M. Plissonnier and M. Reynaud send watches, clocks, and jewels into almost all the States of America. Then here are the factories. There is a sugar refinery, the factories for cloths and linens of M. Boucicaut,[^10] the blast-furnaces for smelting metals are directed by M. Godin."[^11]
+— Where is it going, said Léon, that troop of young girls and of young boys? They have a festive air, and what is the meaning of those carriages decked with ribbons by which they are followed? — They are going to fetch the hay, I answered, to take it into that immense barn that you see behind the stables. Here all the painful labors are carried out by machines, the other labors are done as [p. 79] you see: a troop of every age and of every sex gathers, and the work is finished in an instant, without fatigue and without trouble. But I believe that the dinner hour is approaching.
 
-[^10]: Founder of the Magasins du Bon Marché.
+— The air is so pure, so keen that I feel myself well disposed to appreciate your cooking, said Émile on entering the restaurant. — Well, at which table do you wish to go? Here is the table of the refined, that of the anchorites, that of the carnivores, and over there is the vegetarians' square. Choose according to your appetite. — I am astonished to see how everyone expresses himself correctly, even to that man dressed in coarse clothes. — I should think so, I went on laughing, that is Eugène Nus, a celebrated poet and playwright. But he also likes the labors of the fields. You will see this evening whether he is a man of wit. When he talks with de Pompéry and Toussenel, it is a pleasure to hear them. — And you, went on Léon, what do you do here? — My dear friend, I am a merchant, I take charge of the exporting of a part of the products of the Colony. In my moments of leisure, I do a little carpentry, or else I go riding."
 
-[^11]: Founder of the Familistère at Guise. The organization of these two fine establishments proves that not everything is utopia in Fourier's system. The Colony of Condé-sur-Vesgre and all the cooperative societies, founded on the principle of participation in profits, are partial applications of the doctrine.
+The three friends visit the workshops of clockmaking, of jewelry and of goldsmith's work: "It is one of the most important branches of our commerce. M. Plissonnier and M. Reynaud send watches, clocks and jewels into almost all the States of America. Then here are the factories. There is a sugar refinery, the cloth and linen mills of M. Boucicaut, (1) the [p. 80] blast furnaces for the smelting of metals are directed by M. Godin." (1)
 
-After an evening spent in the salons in the company of artists, the two travelers were very satisfied with this organization. — "Upon my word," said Léon, "I would gladly stay here. All that I see here enchants and attaches me. Nowhere have I seen people so happy. What if we ended our trip here? — I was about to propose it to you," said Émile.
+[footnote: (1) Founder of the Bon Marché stores.]
 
-And it is thus that my guests became members of the Colony.[^12]
+[footnote: (1) Founder of the Familistère of Guise. The organization of these two fine establishments proves that not everything is utopia in Fourier's system. The Colony of Condé-sur-Vègre and all the cooperative societies, founded on the principle of profit sharing, are partial applications of his doctrine.]
 
-[^12]: See the appendix to chapter III.
+After an evening spent in the drawing rooms in the company of the artists, the two travelers were very satisfied with this organization. — "Faith, said Léon, I would willingly stay here. Everything that I see here enchants me and attaches me. In no place, have I seen people so happy. What if we ended our journey here? — I was going to propose it to you, said Émile."
 
-The first emigrants to Texas, men full of illusions, were not farmers. The colony's beginnings were difficult. In 1857, V. Considérant wrote to his friends:
+And that is how my guests became members of the Colony. (2)
 
-A great part of the funds of the Colonization Society, of which I was the founder and head, have been engulfed under my eyes, in operations not conformable but forcibly contradictory to the plan proposed by me and adopted by you all.
+[footnote: (2) See the appendix to chapter III.]
 
-Premature emigration, in precipitate and confused mode, certain ruin of all colonization enterprise; these two ideas were but one in my mind.
+The first emigrants to Texas, men full of illusions, were not farmers. The beginnings of the colony were difficult. In 1857, V. Considérant wrote to his friends:
 
-What made the weight of the evil crushing for my strength was the intimate nature of its causes: your hopes, your interests, our common goal, all that I had thought to serve and that was crumbling under me!
+A great part of the funds of the Colonization Society, of which I was the founder and the head, have been swallowed up beneath my eyes, in operations not merely little in conformity, but formally contradictory to the plan proposed by me, adopted by you all.
 
-After some alternations of discouragement and hope, the affair ended by definitively foundering. It was for my parents and their children a great disappointment.
+Premature emigration, in a hurried and confused manner, the certain ruin of every enterprise of colonization; these two ideas made but one in my mind...
+
+What made the weight of the evil crushing for my strength, was the very nature of its causes: your hopes, your interests, our common aim, all that I had believed I was serving and that was collapsing under me!
+
+[p. 81] After a few alternations of discouragement and of hope, the affair ended by foundering for good. It was for my parents and for their children a great disappointment.
 
 Yet M. Milliet never abandoned himself altogether to sadness.
 
-##### HOPE
+HOPE
 
 Our life is a mixture  
-Of bitterness and sweetness,  
+Of bitterness and of sweetness,  
 It is a strange assemblage  
-Of misery and happiness.
+Of misery and of happiness.
 
-One sees in it gold and mire;  
-The worm soils the flower;  
-The demon is next to the angel;  
-From pleasure is born sorrow.
+In it one sees gold and mire;  
+The worm soils the flower there;  
+The demon is close to the angel;  
+From pleasure sorrow is born.
 
-To endure existence,  
-One must have faith, hope  
-And Love, divine torch.
+To bear existence,  
+There must be faith, hope  
+And Love, a divine torch.
 
-Woe to him who doubts,
-He gropes along the road
+Woe to him who doubts,  
+He follows groping the road  
 That leads us to the tomb.
 
-##### 5
+#### 5
 
-My sister Alix, two years older than I, received the same lessons as her brothers. Gay, witty, and mocking, she found a way to introduce into her style-exercises a few descriptions of things and people sketched from nature, with a caricatural verve which amused us by the malice of the observation. To give an idea of her turn of mind, I copy a few fragments of her compositions; they will amuse children of her age, if any are to be found who read these lines:
+My sister Alix, two years older than I, received the same lessons as her brothers. Gay, witty and mocking, she found a way of introducing into her exercises in style a few descriptions of things and of people drawn from nature, with a caricaturist's verve that amused us by the malicious justness of the observation. To give an idea of her turn of mind, I copy a few fragments of her [p. 82] compositions; they will amuse the children of her age, if there are any who read these lines:
 
-I have to write a narration on the infinite variety of the aspects of nature. Let us begin by an invocation: Divine inspiration, come second my vain efforts; you know the devoted heart that implores you; alas, do not let the severe remonstrances of my worthy professor fall upon my pensive brow! My ardent eyes look through the window to see whether you are coming... But I see only old Prospère, who wags her head as she knits. Inspiration is deaf, she does not come. In return, transpiration hurries up; for, always sweet and compassionate, seeing my gestures and my efforts, she pours balm and sweat upon my weary limbs.
+I have to do a narration on the infinite variety of the aspects of nature. Let us begin with an invocation:
 
-When M. Fleury read these tomfooleries, he had a hard time keeping his professorial gravity; besides, old Mademoiselle Prospère was at her window, on the other side of the street, as if to demonstrate the truth of the description.
+Divine inspiration, come and second my vain efforts, you know the devoted heart that implores you; alas, do not let the severe remonstrances of my worthy teacher fall upon my pensive brow! My ardent eyes look through the window to see whether you are not coming... But I see only old Prospère who wags her head as she knits. Inspiration is deaf, she does not come. On the other hand, perspiration hastens up, for, always gentle and compassionate, seeing my gestures and my efforts, she spreads balm and sweat over my weary limbs.
 
-##### PORTRAIT OF SUZANNE
+When M. Fleury read this nonsense, he had a good deal of trouble in keeping his professorial gravity; besides old mademoiselle Prospère was at her window, on the other side of the street, as if to demonstrate the truth of the description.
 
-... You ask me to make for you the portrait of my friend Suzanne; here it is: Picture to yourself a long, thin body, surmounted by a head which appears very large, surmounted itself by a forest of frizzy, chestnut, and unruly hair. One would say a mossy rose about to bloom. She has blue eyes, to which she knows how to give an amiable air, although their habitual expression is malice. Her mouth has a very sweet smile, sometimes mocking, that lets one see teeth which are not precisely of ivory; well, they might have been! She loves music passionately, and so she has been endowed with great spider's legs which play very well. I even believe she sings a little (Suzanne, not the legs). You cannot imagine a more charming character; she is a child with children and reasonable with reasonable people. As she is an artist to her finger-tips, she plays the great masters on every piano, harpsichord, or fiddle within her reach. As for capricious, she is a little so, and as for fantastic, she is so very much. It is impossible to find a better friend, more attached, more loving; as for me I find her perfect as she is.
+PORTRAIT OF SUZANNE
 
-##### OLD MAZON'S GEESE[^13]
+... You ask me to make you the portrait of my friend Suzanne, here it is: Imagine a tall thin body, surmounted by a head that appears very large, surmounted as it is itself by a forest of frizzy hair, chestnut and unruly. One would say a moss rose on the point of opening. She has blue eyes, to which she knows how to give an amiable air, although their habitual expression is mischief. Her mouth has a very sweet smile, sometimes mocking, which lets one see teeth that are not precisely of ivory; well they might have been! She loves music with passion, and so nature has endowed her with great spider's legs that play very well. I believe even that she sings a little (Suzanne, not the legs). You cannot imagine a more charming character; she is a child with [p. 83] children and reasonable with reasonable people. As she is an artist to the tips of her nails, she lays her great hands on all the pianos, harpsichords or scraping fiddles that are found within her reach. As for capricious, she is so a little, and as for whimsical, she is so very much. It is impossible to find a better friend, more attached, more loving; for my part I find her perfect as she is.
 
-Old Mazon is a queer fellow, both physically and morally. Imagine a long body, of a thinness that is frightening, a bony face, little gray eyes almost imperceptible, which shine like phosphorus; his rough mustaches are graying. He tells fabulous things, gets excited in delivering them, and ends by believing them himself. He is at once doctor, gardener, animal-breeder, magnetizer, lover of turning tables, etc... Recently old Mazon had a chalet built that is at least as baroque as its owner. Rabbits and chickens were transplanted into huts ranged around the courtyard; then two geese came to enlarge his menagerie. But, one night, one of the workmen, who knew the desires of this maniac, did not stop short; he seized a goose and squeezed her neck to keep her from crying out. Fortunately her companion threw herself upon the thief and, with blows of beak and wings, did so well that the infamous ravisher had to let go and fled, abandoning his prey. Old Mazon did not fail to compare his geese to those of the Capitol, to award them the palm of heroism.
+THE GEESE OF PÈRE MAZON (1)
 
-[^13]: The quality Alix admired most was gaiety, and she was right, for it is a strength.
+[footnote: (1) This little childish story has no other merit than that of being absolutely true even to the smallest details.]
 
-These two animals attached themselves to their masters and became more faithful guardians than dogs. None approached the chalet without their piercing cries giving notice of his entry; they bit the heels of intruders, pursuing by preference those who seemed to fear them.
+Père Mazon is an odd man, in the physical as in the moral. Imagine a body long and of a thinness that frightens, a bony face, little gray eyes almost imperceptible, which shine like phosphorus; his rough mustaches are grizzled. He tells fabulous things, grows animated in reeling them off, and ends by believing them himself. He is all at once a doctor, a gardener, a breeder of animals, a magnetizer, an amateur of table-turning, etc... Lately père Mazon had a chalet built for himself at the very least as outlandish as its owner. Rabbits and chickens were transplanted into huts ranged around the courtyard; then two geese came to increase his menagerie. But, at night, one of the workmen, who knew the ins and outs of this manor, gets in, seizes a goose, and squeezes its neck to prevent it from crying out. Happily its companion throws herself on the thief and, making use of beak and wings, does so well that the infamous ravisher has to let go his hold, and runs away abandoning his prey. Père Mazon did not fail to compare his geese to those of the Capitol, to give them the palm of heroism.
 
-Among these was the postman, a little dwarf, always dressed in goose-dropping yellow, ageless, waddling walk, voice of a hoarse weasel — there is the portrait of the individual.
+These two animals attached themselves to their masters and became keepers more faithful than dogs. No one approached the chalet without their piercing cries giving warning of his entrance; they would bite the heels of intruders, pursuing by preference those who seemed to fear them.
 
-Assailed more than once by the two terrible geese, he no longer dared enter the garden and shouted from afar: "Monsieur Mazon! a letter!"
+Among these was the postman, a little dwarf, always dressed [p. 84] in goose-dropping yellow, ageless, waddling in his walk, with the voice of a weasel with a cold, there is the portrait of the individual.
 
-M. Mazon turned a deaf ear. The gnome, fearing for his little tricks and for his yellow trousers, waved his cap to frighten his adversaries, but in combat the geese almost always had the upper hand. M. Mazon would then come up like a guardian angel to save the unfortunate postman.
+Assailed more than once by the two terrible geese, he no longer dared to enter the garden and would shout from a distance: "Monsieur Mazon! a letter!"
 
-Madame Mazon was obliged to leave for France and abandon her poultry-yard. Her husband had great difficulty getting the geese back into obedience. Sometimes he took them by gentleness, called them his little friends, his dear children! sometimes by threat, treating them as ingrates and scoundrels!
+M. Mazon would turn a deaf ear. The gnome, fearing for his little drumsticks and for his yellow trousers, would wave his cap to frighten his adversaries, but in the combat the geese almost always had the upper hand. M. Mazon would arrive then like a guardian angel to save the unfortunate postman.
 
-Madame Mazon returned, but the geese held it against her for having abandoned them. One was killed, which put the other into a great fury. She turned on her mistress, bruised her with blows of her wings and stung her with her beak. M. Mazon was persuaded that it was the soul of one of his enemies that was pursuing his wife, and he asked us to slaughter the fierce beast. The bargain concluded, he was moved, took pity on the fate of his goose, asked us not to make her suffer and to eat her with olives. My mother also wanted to fatten her, but as she refused to eat, her doom was decided. The cook was afraid of her; the maid was no braver; so they went to look for help, and the three of them cut off her head. Thus ended these two poor beasts who, after having valiantly guarded the house, were eaten by carnivorous masters, little grateful.
+Madame Mazon was obliged to leave for France and to abandon her poultry yard. Her husband had great trouble in making the geese come back to obedience. Sometimes he would take them by gentleness, would call them my little friends, my dear children! sometimes by threats, treating them as ingrates and scoundrels!
+
+Madame Mazon came back, but the geese bore her a grudge for their abandonment. One of them was killed, which put the other in a great fury. She set herself fiercely upon her mistress, bruised her with blows of her wings and stung her with her beak. M. Mazon was persuaded that it was the soul of one of his enemies that was pursuing his wife, and he begged us to buy the ferocious beast. The bargain concluded, he is moved, takes pity on the fate of his goose, he begs us not to make her suffer and to eat her with olives. My mother would have liked to fatten her, but as she refused to eat, her doom was resolved upon. The cook was afraid of her; the maid was no braver, they went then to fetch a helper, and between the three of them, they cut off her head. Thus ended these two poor beasts who, after having valiantly guarded the house, were eaten by carnivorous masters, little grateful.
 
 Pray for their souls! So be it!!
 
-##### 6
+#### 6
 
-M. Fleury, our young rhetoric professor, painfully composed correct verses, which does not mean that he was a poet. His colleagues mocked a little at his Delille-style. In a description of trees in winter, I find, for example:
+M. Fleury, our young teacher of rhetoric, painfully composed correct verses, which does not mean that he was a poet. His colleagues made fun a [p. 85] little of his style in the manner of Delille. In a description of the trees in winter, I find for example:
 
-The white frosts, slipping over their yellow foliage,  
+The white hoarfrosts, gliding over their yellow foliage,  
 Were for our children an attractive image  
-Of those fruits hung with a generous sugar  
-On which the first warbler sees us as greedy as they.
+Of those fruits powdered with a generous sugar  
+Of which the first of January sees us as fond as they.
 
-One may be an excellent professor and a mediocre writer.
+One can be an excellent teacher, and a mediocre writer.
 
-Following in this matter outdated precepts, he wanted everywhere and always to simplify, classify, find formulas. Thus he claimed to sum up in one word the character of each of his three pupils: "In Fernand, it is the heart; in Alix, the mind; in Paul, the imagination."
+Following in that some antiquated precepts, he wished everywhere and always to simplify, to classify, to find formulas. It is thus that he claimed to sum up in a word the character of each of his three pupils: "Fernand, is the heart, Alix, the mind, Paul, the imagination."
 
-However flattering it might be for us, this way of summing up a human being in a "master faculty" has always seemed to me false and superficial, because it is far too simple.
+Wholly flattering as it was for us, this fashion of summing up a human being in a "master faculty" has always seemed to me false and superficial, because it is much too simple.
 
-Fernand and Paul always remained fraternally united. Never the slightest quarrel between them. And yet it is hard to imagine two more opposed temperaments: At the age of fifteen, Fernand was a handsome boy of slender proportions, with somewhat protruding blue eyes, a sign of myopia. He had his mother's beautiful hands and her complexion of a dazzling freshness. His character recalled, but only in certain respects, that of M. Milliet. A light and inattentive schoolboy, although endowed with a keen intelligence, he did not continue his Greek and Latin studies, but his happy memory afterward enabled him to speak rather fluently German, English, Italian, Spanish, and Arabic.
+Fernand and Paul remained always fraternally united. Never between them the least quarrel. And yet it is difficult to imagine two temperaments more opposed: At the age of fifteen, Fernand was a handsome boy of slender proportions, with blue eyes a little prominent, a sign of shortsightedness. He had his mother's beautiful hands and her complexion of a dazzling freshness. His character recalled, but by certain points only, that of M. Milliet. A light and inattentive schoolboy, although gifted with a lively intelligence, he did not continue his studies of Greek and of Latin, but his happy memory allowed him later on to speak fairly fluently German, English, Italian, Spanish and Arabic.
 
-He sang out of tune and hardly profited from the drawing lessons his father gave him; but he excelled in all physical exercises: swimming, gymnastics, fencing, riding. He became a bold and elegant horseman. He could also have made an eloquent orator, words flowed so easily from his mouth. His gaiety, his audacity pushed even to temerity, his loyalty, his frankness, the visible pleasure he took in rendering service, made him sympathetic to all his comrades. His person summed up rather well the qualities and the faults customarily attributed to the French character. His seductive charm won him with women precocious and too numerous successes.
+[p. 86] He sang out of tune and hardly profited by the drawing lessons that his father gave him; but he excelled in all physical exercises: swimming, gymnastics, fencing, riding. He became a bold and elegant horseman. He could also have made an eloquent orator, so easily did the words flow from his mouth. His gaiety, his audacity pushed to the point of rashness, his loyalty, his frankness, the visible pleasure that he found in doing a service, made him likable to all his comrades. His person summed up rather well the qualities and the faults that it is customary to attribute to the French character. His seductive charm earned him with women precocious and too numerous successes.
 
-Paul was thin and not very robust. — Doctor Pollet had nicknamed him *Secco.* Awkward, timid, lacking quickness in retort, but hard-working and reflective, given to reverie and already melancholy, he preferred reading to childish games, solitude to noisy gatherings. Pacific, he calmed quarrels among schoolboys, but stubborn, when a cause seemed to him just, he defended it with obstinacy, pushing logic to its extreme consequences. Made rather for defense than for attack, he never sought combat, but danger never made him lose his coolness.
+Paul was thin and not very robust. — Doctor Pollet had nicknamed him *Secco.* Awkward, timid, without liveliness in repartee, but hardworking and thoughtful, inclined to reverie and already melancholy, he preferred reading to children's games, solitude to noisy gatherings. Peaceable, he would appease the quarrels between schoolboys, but obstinate, when a cause seemed to him just, he would defend it with stubbornness, pushing logic to its extreme consequences. Made rather for defense than for attack, he never sought a fight, but danger never made him lose his coolness.
 
-Always a little pedantically, M. Fleury compared the two brothers to two Homeric heroes: Fernand was the boiling Achilles, Paul the prudent Ulysses. He remarked that swift-footed Achilles has long legs the better to run; he is the man of action; he is vivid and impetuous; Ulysses, with his long torso and short legs, appeared taller when seated; he was the man of counsel.
+Always a little pedantically, M. Fleury would compare the two brothers to two Homeric heroes: Fernand, was the fiery Achilles, Paul, the prudent Ulysses. He would remark that Achilles the light of foot has long legs so as to run better, he is the man of action; he is quick and hot-tempered; Ulysses, with his long torso and his short legs, appeared taller when he was seated, he was the man of counsel.
 
-I protest, however, against this comparison; not for my brother, who was very brave, but for myself, who was never crafty, nor artful, nor a liar. We were besides neither of us heroes.
+[p. 87] I protest however against this comparison; not for my brother who was very brave, but for myself, who was never either wily, or crafty, or a liar. We were moreover neither the one nor the other of us heroes.
 
-A docile and conscientious schoolboy, I was well thought of by all my professors; I had good comrades who have remained faithful friends. Old ladies had for me a predilection that was rarely shared by young ones. Little amiable, I was little loved.
+A docile and conscientious schoolboy, I was well looked upon by all my teachers; I had good comrades who have remained faithful friends. Old ladies had for me a predilection that was rarely shared by the young ones. Little lovable, I was little loved.
 
-We had nevertheless, my brother and I, a passion that was common to us — that of reading. We devoured numerous volumes taken from the fine library of our friend and fellow-pupil Michel Rey. My father had transmitted to us his somewhat fanatical admiration for Victor Hugo, whose complete works he possessed. We subscribed to Lamartine's *Entretiens,* a monthly publication, in which the ruined and aged poet wove brilliant variations on the principal masterpieces of the literature of every age. I let myself be seduced by these long, harmoniously cadenced sentences, where the majestic amplitude of form ill conceals what is superficial in the judgments.
+We had yet my brother and I a passion that was common to us, that of reading. We devoured numerous volumes taken from the fine library of our friend and fellow pupil Michel Rey. My father had transmitted to us his somewhat fanatical admiration for Victor Hugo whose complete works he possessed. We were subscribers to the *Entretiens* of Lamartine, a monthly publication, in which the poet ruined and grown old embroidered brilliant variations on the principal masterpieces of the literature of all times. I would let myself be seduced by those long phrases harmoniously cadenced, in which the majestic amplitude of the form ill conceals what there is of the superficial in the judgments.
 
-I read at this time all the works of Shakespeare, nourishment far too strong for my age. I was absolutely incapable of appreciating the profound truth of the characters, but I yet divined that I had to do with a powerful genius, and I understood enough to be deeply moved.
+I read at that time all the works of Shakespeare, a food much too strong for my age. I was absolutely incapable of appreciating the deep truth of the characters, but I yet divined that I had to do with a powerful genius, and I understood him enough to be strongly moved.
 
-At the Collège, the level of studies was so low that at the age of twelve I was placed in rhetoric. I learned by heart Bossuet's funeral orations. There again what charmed me was the sonorous amplitude of the beautiful periods: like the great waves of the sea, they rise one after another with order and symmetry, make their plume of foam shine in the sun, then fall back majestically in a cadenced movement.
+At the *collège*, the level of the studies was so little raised that at the age of twelve, I was made to enter the rhetoric class. I learned by heart the funeral orations of Bossuet. There [p. 88] again what charmed me, was the sonorous amplitude of the fine periods: like the great waves of the sea, they rise one after another with order and symmetry, make their plume of foam shine in the sun, then fall back majestically in a cadenced movement.
 
-I also learned passages from *Télémaque,* and I admired greatly the noble and ornate simplicity of Fénelon, the gentleness and harmony of his poetic style, so richly sown with images that make one see what he paints, his generous and somewhat chimerical turn of mind.
+I also learned passages of *Télémaque,* and I greatly admired the noble and ornate simplicity of Fénelon, the sweetness and the harmony of his poetic style, so richly sown with images that make one see what he paints, his turn of mind generous and a little chimerical.
 
-Add to that a few pages of Chateaubriand, and you know perhaps the defect of which I have never quite cured myself, a tendency to bombast. Like a child who wants to hoist himself to the role of a great personage and gets entangled in clothes too large for his size, in my style-exercises, on the most familiar subjects, I took a solemn tone. The order and vigor of thoughts seemed to me secondary, if I succeeded in distantly recalling the music of the long oratorical periods.[^14]
+Add to that a few pages of Chateaubriand, and you will perhaps excuse the fault of which I have never quite cured myself, a tendency to bombast. Like a child who wants to hoist himself up to the part of a great personage and who gets entangled in garments too ample for his size, in my exercises in style, on the subject of the most familiar things, I would take a solemn tone. The order and the vigor of the thoughts seemed to me secondary things, if I succeeded in recalling from afar the music of the long oratorical periods. (1)
 
-[^14]: Here is a specimen of this lyrical tone:
+[footnote: (1) Here is a specimen of that lyrical tone:]
 
-    **THE FOUR AGES OF LIFE**
+[footnote: THE FOUR AGES OF LIFE]
 
-    Before dawn, it is night; before spring, winter; before birth, an unknown state which is, so to speak, the night and winter of the soul.
+[footnote: Before the dawn, it is night; before the spring, winter; before birth, an unknown state which is, so to speak, the night and the winter of the soul.]
 
-    The sun rises, nature awakes, the child is born.
+[footnote: The sun rises, nature awakens, the child is born.]
 
-    Begone darkness, frosts, sadness! Here is the light, here is the verdure, here is the child!...
+[footnote: Flee darkness, hoarfrost, sadness! Here is the light, here is the verdure, here is the child!...]
 
-    The young man has for his sun hope and confidence; the future opens before him, etc...
+[footnote: . . . . . . . . . .]
 
-    Why, cold reason, do you come to chill the ardor of this generous soul?
+[footnote: The young man has for sun hope and confidence, the future opens before him, etc...]
 
-    The old man likes to share with his children the experience that the years have given him, and, surrounded by care, he ends by being extinguished amid the tears of those he had cherished. But why weep? After night will come dawn, after winter spring, after death a new life.
+[footnote: Why, cold reason, do you come to chill the ardor of this generous soul?]
 
-Oscar Orsat, the eldest of the nine children of the syndic of Samoëns, had written on my album a piece of verse. Schoolboys easily take themselves seriously. I therefore seized my lyre at once and thanked him by an acrostic. Excuse me if the bump of approbativeness leads me to copy here the flattering reply made by my friend:
+[footnote: . . . . . . . . . .]
 
-"**P**lein de parfums, de douceur et de vie,  
-"**A**u milieu d'un jardin que sa fleur vient orner,  
-"**U**n lys candide et pur croît, beau de poésie;  
-"**L**is, et tu me diras qu'il a voulu rossonner.
+[footnote: The old man likes to impart to his children, the experience that the years have given him, and surrounded with care, he ends by passing away amid the tears of those whom he had cherished. But why weep? After the night will come the dawn, after the winter, the spring, after death, a new life.]
 
-Oscar would have become, no doubt, like his brothers, a distinguished man. He was killed in the war of 1870.
+[p. 89] Oscar Orsat, the eldest of the nine children of the syndic of Samoëns, had written in my album a piece of verse. Schoolboys easily take themselves seriously. I seized therefore at once my lyre and I thanked him by an acrostic. Excuse me if the *bump of approbativeness* carries me into copying here the flattering answer made by my friend:
+
+Plenteous in perfumes, in sweetness and in life,  
+At the heart of a garden that its flower comes to adorn,  
+Unsullied and pure a lily grows, fair with poetry;  
+Look, and you will tell me whom I have wished to name.
+
+Oscar would have become, without any doubt, like his brothers, a distinguished man. He was killed during the war of 1870.
 
 If M. Fleury idealized his pupils a little too much, Alix was there to paint them in a more realistic fashion.
 
-##### ON BONNEVILLE AND ITS ENVIRONS,
-##### BUT IN WHICH ONE SPEAKS OF QUITE OTHER THINGS
+ON BONNEVILLE AND ITS SURROUNDINGS, BUT IN WHICH ONE SPEAKS OF SOMETHING ELSE ALTOGETHER
 
-Among the charming valleys of Savoy, that of the Arve is one of the most gracious. On one side, the mountains are covered with verdure, dotted with little chalets of a gay and smiling aspect; on the other side, on the contrary, there are only great rocks almost always covered with snow. It is on the right bank of the Arve that Bonneville is found, a very small town, although it is the chief town of the province and the residence of the Intendant. The establishments one meets there most often are cafés, almost always full. The inhabitants are usually very thirsty; the least emotion dries up their throats. Do they lose a lawsuit, does one of their relatives pass from life to death? At once their throat becomes burning. Does any good news come to them, do they receive an inheritance? The same effect is produced. In short, there is no public rejoicing that is not amply moistened.
+Among the charming valleys of Savoy, that of the Arve is one of the most graceful. On one side, the mountains are covered with verdure, strewn with little chalets of a gay and smiling aspect; on the other side, on the contrary, there are only great rocks almost always covered with snow. It is on the right bank of the Arve that Bonneville is found, quite a small town, although it is the chief town of the province and the residence of the Intendant. The establishments that one meets with there most often are cafés, almost always full. The inhabitants are ordinarily very thirsty, the [p. 90] least emotion parches their gullets. Do they lose a lawsuit, does one of their relations pass from life to death? At once their gullets become burning. Does some good news come to them, do they come into an inheritance? The same effect is produced. In short, there is no public rejoicing that is not amply watered.
 
-In so small a place, one would think people would know how to get on together and form pleasant gatherings, but no; people are divided into parties; they look at one another over the shoulder when they meet, and tear one another with sharp teeth on every occasion. In general, people are esteemed there only in proportion to the number of their crowns...
+In so small a place, it seems that people ought to know how to get on together and to form agreeable gatherings, but no; the people are divided into parties; they look at one another over their shoulders, when they meet, and tear one another to pieces on every occasion. In general people are esteemed there only by reason of the number of their crowns...
 
-A family of French exiles came one day to settle in the midst of this clannish and cliquish population. The gossips eyed it and soon made it their prey. It was composed of the head, who passed for a fierce republican, and who yet had only very innocent habits, such as painting, the pipe, poetry, and vermouth; besides, the best husband and the most tender father one could find. His wife was an amiable and gay person[^15] whom the ladies of Bonneville called philosopher because she never went to mass. From time to time she had to leave her family to go to France where her business called her, and despite her philosophy, the poor mother never set out with dry eyes; on her return there were always vows never to part again. Then came the children: the eldest was a tall boy who was beginning rather late to become reasonable; he did not know what to do with his legs, and, having shot up suddenly, they bothered him enormously. Then a little girl a bit too mocking, not very respectful toward her professors, willingly playing tricks on them, but otherwise not in the least wicked and with no pretension at all. After that came a little dirty poet-mathematician, who willingly rolled on the ground and had a horror of the hairbrush; the said urchin was always hanging on his mother's skirts. Then a very little girl, spoiled and petted by everybody, especially by her father, the aforesaid enemy of the family.
+A family of French exiles came one day to settle in the midst of this stay-at-home and quarrelsome population. The gossips gossiped and soon made it their prey. It was composed of the head who passed for a fierce republican, and who yet had only very innocent habits, such as painting, his pipe, poetry and vermouth; for the rest, the best husband and the most tender father that one could find. His wife was an amiable and gay person (1) whom the ladies of Bonneville called a *philosopher* because she never went to mass. From time to time she had to leave her family to go to France where her business called her, and in spite of her philosophy, the poor mother never left with dry eyes; on her return there were always oaths never to leave one another again. Then came the children: The eldest was a tall boy who was beginning a little late to become reasonable; he did not know what to do with his legs which, having grown all of a sudden, embarrassed him enormously. Next a little girl a little too mocking, not very respectful toward her teachers, willingly playing them tricks, but for the rest not wicked at all and without any pretension. After, was a grubby little poet-mathematician, willingly rolling on the ground, and having a horror of the brush; the aforesaid urchin was [p. 91] always hanging on his mother's skirts. Then quite a tiny girl, spoiled and handled by everyone, above all by her father, the aforementioned enemy of the family.
 
-[^15]: It is necessary to know how not to say everything, especially when one has a natural disposition to observe by preference the defects or oddities of others. Rare are people of wit who dared sacrifice a biting joke to the fear of giving pain to their friends.
+[footnote: (1) The quality that Alix admired the most, is gaiety, and she was right, for it is a strength.]
 
-There follows a series of caricature portraits of the Collège professors.
+There follows a series of caricature portraits of the teachers of the *collège*.
 
-The pleasantries of the little mocker wounded M. Fleury all the more in that they struck home.[^16]
+The jests of the little mocker wounded M. Fleury all the more because they struck home. (1)
 
-[^16]: It is necessary to know how not to say everything, especially when one has a natural disposition to observe by preference the defects or oddities of others. Rare are people of wit who dared sacrifice a biting joke to the fear of giving pain to their friends.
+[footnote: (1) One must know how not to say everything, above all when one has a natural disposition to observe by preference the faults or the oddities of others. They are rare the people of wit who know how to sacrifice a biting jest to the fear of giving pain to their friends.]
 
-But I fear that the undersigned will end by putting you to sleep with her biographies; then she must occupy herself with finding a moral, an important thing, for without that she would pass for an immoral girl!
+But I fear that the undersigned may end by putting you to sleep with her biographies, then she must see to finding a moral, an important thing, for without that she would pass for an immoral girl!
 
-Why, too, did the former professor not marry? Never could one ask anything more apt, and then I should have added by way of moral that he who seeks always ends by finding. Well, let us think no more of it.
+Why too did the ci-devant teacher not get married? I should have had first to relate his wedding, then I should have added by way of moral that he who seeks always ends by finding. Well, let us think no more of it.
 
-The winter was long and cold; even so, the exiles did not know boredom. It was because they admired nature, the mountains covered with snow seemed to them as imposing as they had been bare and smiling in summer. It was above all because all the members of this family were united, that they never remained idle — drawing, making verses, and busying themselves, the children with instructing themselves, the parents with watching over their studies.
+The winter was long and cold, in spite of that the exiles did not know boredom. It is because they admired nature, the mountains covered with snow seemed to them as imposing as they had been smiling in summer. It is above all because all the members of this family were united, because they never remained idle, drawing, making verses, and occupying themselves, the children with educating themselves, the parents with watching over their studies.
 
-Happiness can as well be found in a small town of Savoy as in a capital with balls and theaters; one only has to know how to make it spring up, and where could one better like to lodge than amid a well-united family, with good friends around it?
+Happiness can be found as well in a small town of Savoy as in a capital with balls and theaters, it is enough to know how to bring it to birth, and where can it better like to lodge than in the midst of a very united family, with good friends around it?
 
-*Alix, 1st January 1857.*
+Alix, 1 January 1857.
 
-##### APPENDIX TO CHAPTER III
+### Appendix to Chapter III
 
-##### PHALANSTERIAN DREAMS
+#### Phalansterian Dreams
 
-The childish description of the Texas Colony written by Fernand giving only a very incomplete idea of what the phalansterians dreamed, I shall add a few traits to this imaginary picture, helping myself with the texts of Fourier and his disciples. It will be seen that the organization of a phalanstery is as far from communist constraint as from anarchic disorder; it is a learnedly combined system of hierarchized series.
+[p. 93] The childish description of the Colony of Texas written by Fernand giving only a very incomplete idea of what the phalansterians were dreaming of, I will add a few strokes to this imaginary picture, helping myself with the texts of Fourier and of his disciples. It will be seen that the organization of a phalanstery is as far removed from communist constraint as from anarchic disorder; it is a learnedly combined system of hierarchical series.
 
-Human passions are forces which it suffices to direct in order to make them useful. "Immortal Desire is the unique Energy that lifts up worlds, the inner hearth of will and power which gives each being the power to act. Deprived of a passion, man would be mutilated, as if deprived of a sense. His instincts, repressed and crushed until now like evil beasts, will be no more, once liberated at last, than the needs of universal attraction tending toward unity, working amid obstacles to melt into the final harmony, definitive expression of universal happiness." Work, restored to honor, freely accepted by all, distributed according to tastes and natures, ceaselessly varied at the workers' choice, will become health, gaiety, the very law of life.
+The human passions are forces that it is enough to direct in order to make them useful. "Immortal Desire is the single Energy that raises up the worlds, the inner hearth of will and of power that gives to each being the ability to act. Deprived of a passion, man would be mutilated, as if he were deprived of a sense. His instincts driven back, crushed until now like evil beasts, will no longer be, liberated at last, anything but the needs of the universal attraction tending toward unity, laboring among obstacles to melt into the final harmony, the definitive expression of universal happiness." Labor [p. 94] restored to honor, freely accepted by all, distributed according to tastes and to natures, ceaselessly varied at the choice of the voluntary workers, will become health, gaiety, the very law of life.
 
-When social organization shall be perfect enough to give free vent to all individual passions, when egoism shall thus have obtained all legitimate satisfactions, then will blossom forth a new passion, the noblest of all, that of Unitéism and of Harmony: each being will feel an ardent desire to reconcile his individual happiness with that of Humanity.
+When the social organization is perfect enough to give free scope to all the individual passions, when egoism has thus obtained all legitimate satisfactions, then there will blossom a new passion, the noblest of all, that of Unityism and of Harmony: each being will feel an ardent desire to reconcile his individual happiness with that of Humanity.
 
-Man cannot live without the cooperation of his fellows, and the services he has received from them create for him duties. Beside the instincts that teach him his personal preservation, he has others, superior, which command him the perpetuation and perfecting of the species. Let us listen to this voice: It is she who commands our choice in love; it is she who inspires in us pity, sympathy, international benevolence, universal solidarity; it is she who can lead us to the finest acts of mutual aid and devotion.
+Man could not live without the help of his fellows, and the services that he has received from them create for him duties. Beside the instincts that teach him his personal preservation, he has others, superior ones, that command him the perpetuation and the perfecting of the species. Let us listen to that voice: It is that voice that commands our choice in love; it is that voice that inspires in us pity, sympathy, international benevolence, universal solidarity; it is that voice that can lead us to the finest acts of mutual aid and of devotion.
 
-Fourier observed children's taste for brilliant spectacles, and also the spirit of imitation that leads them to reproduce every military evolution, whether it be military men on parade, levites in a procession, or shepherds in a theater ballet. "Gather a hundred toddlers at random, show them these different maneuvers, and they will hasten to imitate them. — And if you furnish them with little guns, little censers, little crooks, you will see them transported with joy, listening with respectful docility to the lessons you may wish to give them on the evolutions."
+Fourier observed the taste of children for brilliant spectacles, and also the spirit of imitation that leads them to reproduce every measured evolution, whether it be a matter of soldiers at drill, of levites in a procession, of shepherds in a ballet at the theater. "Gather a hundred little children taken at random, make them see these different maneuvers, and they will hasten to imitate them. — And if they are supplied with little guns, little censers, little crooks, you will see them [p. 95] carried away with joy, listening with a respectful docility to the lessons that one may be so good as to give them on the evolutions."
 
-For the Phalange, the Opera will no longer be a simple amusement, it will become a true theater of the people, the natural and attractive school of the Fine Arts.
+For the Phalanx, the Opera will no longer be a simple amusement, it is going to become a true theater of the people, the natural and attractive school of the Fine Arts.
 
-"It is in the choruses of the Opera that the child will acquire the justness of voice and ear, the precision of movement, the passionate obedience in collective maneuvers, and above all the love of Unity, of which the harmonian Opera will always present him the image."
+"It is in the choruses of the Opera that the child will acquire accuracy of voice and of ear, precision of movements, impassioned obedience in the maneuvers of the whole, and above all the love of Unity, of which the harmonian Opera will always present to him the image."
 
-In these festivals, where each is by turns actor and spectator, everything teaches order and measure: Song and instruments measure sounds; poetry is measured speech; gymnastics and dance are only measured movements; painting is the measure of forms and colors.
+In these fêtes in which each one is by turns actor and spectator, everything teaches order and measure: Song and instruments measure sounds; poetry, is measured speech; gymnastics and dance are only measured movements; painting, is the measure of forms and of colors.
 
-Thus the Opera can become at once the representation and the model of a social life of which all the manifestations would be harmoniously combined. It will be the school of hatching for artistic instincts, which all converge toward an ideal of beauty and fraternal union: painters, musicians, singers, choreographers, machinists, architects, and poets would all in fact act in concert. And there, employed for good, is that power of great spectacles over the masses — a power reproved, not without reason, in current society, by severe moralists, because it too often leads to mad expenditure and to debauchery.
+Thus the Opera can become at once the representation and the model of a social life of which all the manifestations would be harmoniously combined. It will be the school in which the artistic instincts are hatched, which all converge toward an ideal of beauty and of fraternal union: painters, musicians, singers, choreographers, stage machinists, architects and poets, all will act indeed in concert. And there, employed for good, is that power of great spectacles over the masses, a power reproved, not without reason, in present society, by severe moralists, because it draws people too often into mad expenses and into debauchery.
 
-##### THE FEAST OF UNITÉISM
+#### The Fête of Unityism
 
-Fernand had announced to his guests for the next day a great festival that was to celebrate the harmonious accord of men on the planet at last conscious of its unity. Up early in the morning, Émile and Léon saw the joyous band of children scatter over the meadows, like a swarm of bees, to gather there in emulation white daisies, wild roses, poppies, cornflowers, corncockles, and forget-me-nots.
+[p. 96] Fernand had announced to his guests for the next day a great fête that was to celebrate the harmonious accord of men on the planet at last conscious of its unity. Up very early in the morning, Émile and Léon saw the joyous band of the children spread over the meadows, like a swarm of bees, to gather there in rivalry white daisies, wild roses, poppies, cornflowers, corn cockles and forget-me-nots.
 
-Soon the crowd made its way toward a vast natural circus, surrounded with tiers and covered with immense awnings to protect the spectators from sun or rain. — In the center, on a high rock, stands the circular temple of Harmony, an edifice of white marble, masterpiece of new architecture. — On the steps of the temple are grouped the numerous ambassadors sent from the most distant countries to take part in this solemnity. They have donned their rich national costumes and go to sit before the altar, at the places of honor.
+Soon the crowd made its way toward a vast natural circus, surrounded by tiers of seats and covered with immense awnings that shelter the spectators from the sun or from the rain. — In the center, on a raised rock, stands the circular temple of Harmony, an edifice in white marble, a masterpiece of the new architecture. — On the steps of the temple are grouped the numerous ambassadors sent from the most distant countries to take part in this solemnity. They have put on their rich national costumes and go to sit before the altar, in the places of honor.
 
-The procession begins with the third sex, the naive troop of the Cherubs and Cherubines, followed by the Seraphs and Seraphines, true little angels with blond hair. Their cheeks and lips are as fresh as the new flowers that they draw by handfuls from little baskets suspended at their necks by a sky-blue ribbon. Clumsy and grave, they search with their eyes for the approval of their mother who, from afar, smiles upon them in rapture.
+The procession begins with the third sex, the artless troop of the boy Cherubs and girl Cherubs, followed by the boy Seraphs and girl Seraphs, true little angels with blond hair. Their cheeks and their lips are as fresh [p. 97] as the new flowers that they draw by the little handful from small baskets hung at their necks by a sky-blue ribbon. Awkward and grave, they seek with their eyes the approval of their mother who, from a distance, smiles at them with rapture.
 
-Then come the little shepherds and shepherdesses, dressed in simple kidskin. They lead the flock of the year's lambs, which already wore at the neck a bell or jingle. At the given signal, several dogs, each shaking his collar of bells, rally around them the young sheep, trained to their voice. The bells succeed one another by thirds, so that the signal proper to each platoon harmonizes with the note of the platoon that precedes and that which follows. Children and animals have been trained from their first days to execute maneuvers at the sound of an instrument and at the command of a few brief words. The children from five to nine years old are thus obeyed by the animals they love passionately. The flocks in motion form a moving symphony, and the plain fills with harmonious quiverings.
+Then come the little shepherds and shepherdesses, clothed in a simple kidskin. They lead the flock of the year's lambs, which already wear at their necks a small bell or a jingle. At the given signal, several dogs, each shaking his collar of bells, rally around them the young sheep trained to their note. The bells follow one another by thirds, so that the signal proper to each platoon may accord with the note of the platoon that precedes and of that which follows. Children and animals have been trained from their first days to carry out maneuvers to the sound of an instrument and at the command of a few brief words. The children of five to nine years thus make themselves obeyed by the animals which they love with passion. The flocks on the march form a moving symphony and the plain is filled with harmonious quiverings.
 
-Allegro! The graceful Gymnasiennes make their entry, dressed in short skirts of pink muslin, in the manner of our Opera dancers. Light as dragonflies, they pass and repass beneath garlands of roses, held up in arbors by twelve Gymnasiens, chosen from among the most handsome young boys. Proudly standing, they have for all costume, as at the new Olympic games, only a flesh-colored belt.
+Allegro! The graceful girl Gymnasians make their entrance, dressed in short skirts of pink muslin, in the fashion of our Opera dancers. Light as dragonflies, they pass and pass again beneath garlands of roses, raised into arbors by twelve boy Gymnasians, chosen from among the handsomest young boys. Proudly planted, they have for their whole costume, as at the new Olympic games, only a flesh-colored girdle.
 
-The violins resound, and beneath these flowered alleys file in their turn the Damoiseaux and Damoiselles sumptuously arrayed in the richest stuffs — silk, satin, and velvet, set off with gold, jewels, and precious stones. These are the young fiancés and the young spouses. They dance in couples, tenderly entwined, to the sound of flageolets and flutes; a kind of voluptuous waltz draws them along in its rhythmic whirls and ends with a kiss from the dancer on the brow of his partner.
+The violins sound and, beneath these flowered walks, there file past in their turn the Young Lords and Young Ladies [p. 98] sumptuously adorned with the richest stuffs, silk, satin and velvet, set off with gold, with jewels and with precious stones. They are the young betrothed and the young married couples. They dance in couples, tenderly entwined, to the sound of flageolets and of flutes; a sort of voluptuous waltz carries them along in its rhythmic whirls, and ends with a kiss of the dancer on the forehead of his partner.
 
-This corporation of precocious loves forms a contrast with the following, the tribe of the Jouvenceaux and Jouvencelles, of 18 to 20 years.
+This corporation of precocious loves forms a contrast with the following one, the tribe of the Youths and Maidens, from 18 to 20 years.
 
-All falls silent. It is in the midst of a solemn silence that there rises toward the skies a sacred hymn. The harps and all the stringed instruments accompany this grave and enthusiastic song, music truly celestial. A murmur of admiration and sympathy salutes the entry of the Vestals, chaste virgins with long peploi of linen of an immaculate whiteness. Lily flowers crown their brow, and it is a great lily that they carry religiously in their hand. Their gentle faces with frank and pure gaze reflect the simple modesty of true chastity. They advance with slow steps and seem to glide upon the ground.
+All falls silent... It is in the midst of a solemn silence that there rises toward the heavens a sacred hymn. The harps and all the stringed instruments accompany this grave and enthusiastic song, a music truly celestial. A murmur of admiration and of sympathy greets the entrance of the Vestals, chaste virgins in long peploses of linen of an immaculate whiteness. Lilies crown their brows, and it is a great lily that they carry religiously in their hands. Their gentle faces with their frank and pure look reflect the simple modesty of true chastity. They come forward with slow steps and seem to glide over the ground.
 
-Beside them, a few Vestals — young savants and young ascetic thurifers — clothed in white sackcloth, carry a green palm and swing censers. These are the saints and the saintesses of the Phalange; masters of their senses enough to keep celibacy until the age of twenty. Their chastity is to assure their race a greater vigor, but prolonged later, it would be considered a fault against social hygiene and as a kind of sin.
+Near them, some *Vestels,* young scholars and young ascetics bearing incense, clad in white homespun, carry a green palm and make censers swing. They are the saints of the Phalanx, men and women; sufficiently masters of their senses to keep celibacy until the age of twenty. Their chastity is to assure to their stock a greater vigor, but prolonged later, it would be considered as a fault against social hygiene and as a sort of sin.
 
-Suddenly bursts forth an infernal racket: tocsin, drums, trumpets, cymbals, and all the brass unleashed. Hair streaming, wheeling their arms, and uttering sharp howls, the wild boys of the little hordes rush forth like a hurricane. With voice and spur, they urge on their little neighing black horses. A few young amazons, like Valkyries, have mixed with the bad boys. Fernand has been chosen by them to be their Khan; he passes by at full gallop, standing on his shaggy pony with ebony-colored mane, and rides round the altar waving triumphantly at the end of a pike the skin of the rattlesnake he killed that very morning. Then the young savages of the little horde line up in a half-moon, after the Tartar maneuver, to the acclamations of the crowd. Their costumes in dazzling colors are half yellow and half red; one would say a flower-bed of richly variegated tulips.
+[p. 99] All of a sudden there bursts out an infernal din: tocsin, drums, trumpets, cymbals and all the brasses let loose. Hair in the wind, whirling their arms, and uttering shrill howls, the bedeviled boys of the little hordes dash forward like a hurricane. With voice and with spur, they urge on their little neighing black horses. A few young amazons resembling Valkyries, have mingled with the bad lads. Fernand has been chosen by them to be their Khan; he passes at full gallop, standing on his tousled pony, with its ebony-colored mane, and makes the round of the altar waving triumphantly at the end of a stake the skin of the rattlesnake that he killed that very morning. Then the young savages of the little horde draw up in a half-moon, according to the Tartar maneuver, to the acclamations of the crowd. Their costumes of dazzling colors are half yellow and half red; one would say a bed of richly variegated tulips.
 
-One of the druids, the venerable M. Chassevant, whose long white beard resembles that of Michelangelo's Moses, explains to Fernand's guests that the little hordes are assigned the repugnant and dangerous labors. So are usefully employed instincts which the old morality sought in vain to repress — the taste for filth, pride, impudence, insubordination. Many boys love to destroy, to break, even to kill; they doubtless obey instincts bequeathed by distant ancestors. Only a third has the taste for peaceful functions, while a third of tomboyish girls joins the little hordes for the service of manures, tripe-shops, the cleaning of sewers, the pursuit of reptiles and harmful beasts.
+One of the druids, the venerable M. Chassevant, whose long white beard resembles that of Michelangelo's Moses, explains to Fernand's guests that the little hordes are assigned to repugnant and dangerous labors. Thus there are found usefully employed some instincts that the old morality sought in vain to repress, the taste for dirt, pride, impudence, insubordination. Many boys like to destroy, to break, even to kill; they obey no doubt the instincts bequeathed by distant ancestors. A third only has a taste for peaceable functions, while a third of the girls, the tomboys, joins the little hordes for the service of the manure heaps, of the tripe works, the cleaning of the [p. 100] sewers, the pursuit of reptiles and of harmful beasts.
 
-To these destructive tastes, the little hordes join besides the highest civic virtues: self-denial, contempt for riches, devotion. They make it a duty to brave the inclemencies and dangers for the happiness of society. Thus the highest rewards and the greatest honors are reserved for these young savages.
+To these tastes for destruction, the little hordes join moreover the highest civic virtues: abnegation, contempt for riches, devotion. They make it a duty for themselves to brave bad weather and dangers for the happiness of society. And so the highest rewards and the greatest honors are reserved for these young savages.
 
-After them, as formerly at Sparta, advanced a chorus of venerable old men. Their slightly quavering voices began in a minor key a song of regrets that began thus:
+After them, as formerly at Sparta, there came forward a chorus of venerable old men. Their voices a little quavering struck up in the minor a song of regrets that began thus:
 
-When youth in flower rolled our gay springtimes,  
-We flew to the aid of the weak, of slaves;  
+When youth in flower was rolling out our gay springtimes,  
+We flew to the aid of the weak, of the slaves;  
 If you could have seen how brave we were,  
-Loving, generous!... Ah, those were the fine times,  
-Our joyous springtime! (bis)
+Loving, generous!... Ah, those were the good times,  
+Our joyous springtime! *(twice)*
 
-And the vibrant voices of the young men replied in a major key, with a manly pride:
+And the vibrant voices of the young men answered in a major tone, with a manly pride:
 
-What you then were, today we are,  
+What then you were, today we are,  
 We too love, we brave danger.  
-We bear worthily the proud name of men:  
+We bear worthily the superb name of men:  
 Nothing human, nothing great is foreign to us,  
-What matters danger! (bis)
+What matters danger! *(twice)*
 
-Then, like young roosters, the children drew themselves up to cry out in their shrill voices:
+Then, like young cocks, the children drew themselves up to cry out with their shrill voices:
 
-Soon you shall see us walking in your tracks;  
-We too know the path of honor.  
-You are not so great that we may not surpass you,  
-Better than you shall be the men of tomorrow,  
-We, men of tomorrow! (bis)
+Soon you will see us walk in your tracks;  
+We too know the road of honor.  
+You are not so great that you may not be surpassed,  
+Better than you will be the men of tomorrow.  
+We, men of tomorrow! *(twice)*
 
-We shall not describe the thirty-two choruses of the Phalange that filed past in turn, deploying all the luxury of their costumes and their decorations, all the magnificence of their oriflammes, of their banners adorned with embroideries and devices.
+[p. 101] We shall not describe the thirty-two choruses of the Phalanx that filed past in turn, displaying all the luxury of their costumes and of their decorations, all the magnificence of their oriflammes, of their banners adorned with embroideries and with mottoes.
 
-When all the corporations had taken their place, a general chorus resounded, celebrating the unity of the human race and universal fraternity.
+When all the corporations had taken their places, a general chorus rang out, celebrating the unity of the human kind and universal fraternity.
 
-The voices harmoniously mingled were powerfully sustained by all the orchestras united.
+The voices harmoniously mingled were sustained with power by all the orchestras together.
 
-"Picture to yourselves," said Considérant, "the festival thus celebrated on the same day over the whole earth, the incense, the flowers, the hymns and the canticles rising up to heaven from all the points of the Globe: the entire Globe, from pole to pole, bedecked with its great humanity, marrying all its voices, rallying its peoples and its races in an immense accord, in a single hymn sung in the same language, the language of love and happiness... Ah! it is to ravish the soul to heaven! You would believe that the Phalanges and the celestial Jerusalems had come down from on high upon this blessed and radiant Earth! Paradisiac Earth, that now communes in the measured harmony of the spheres, Radiant Earth, that rolls in the Heaven like a diamond sparkling beneath the fires of the sun, Earth, you are in heaven; what have you now to envy heaven?"
+"Picture to yourselves, says Considérant, the fête thus celebrated the same day over all the earth, incense, flowers, hymns and canticles rising to heaven from all points of the Globe: the whole Globe, from one pole to the other, decked with its great humanity, wedding all its voices, rallying its peoples and its stocks in one immense accord, in one single hymn sung in the same tongue, the tongue of love and of happiness... Ah! it is enough to ravish the soul to heaven! You would believe that the Phalanxes and the heavenly Jerusalems have come down from on high upon this blessed and radiant Earth! Paradisal Earth, who commune now in the measured harmony of the spheres, radiant Earth, who roll in Heaven like a diamond sparkling beneath the fires of the sun; Earth, you are in heaven; what have you now to envy heaven?"
 
-Utopias! someone will say. To this reproach I have answered thus:
+Utopias! people will say. To this reproach I have answered thus:
 
-##### To Charles Fourier
+*To Charles Fourier*
 
 Fruitful illusion, I admire your power:  
-Too happy in not knowing its sad destinies,  
-Columbus sets out, seeking the Fortunate Isles,  
-Marvelous paradise he thinks to perceive;
+Too happy not to know his sad destinies,  
+Columbus goes off, seeking the Fortunate Isles,  
+Marvelous paradise that he believes he perceives;
 
-And his dream, dazzling hippogriff to behold,  
-Spreading in the azure its unbridled wings,  
-With a powerful flight bears him to mistaken shores...  
-Genius astray is worth more than a cold knowledge.
+[p. 102] And his dream, a hippogriff dazzling to see,  
+Spreading in the azure its frantic wings,  
+With a powerful flight carries him to mistaken shores...  
+Genius gone astray is worth more than a cold knowledge.
 
-Valiantly accept ephemeral sorrows,  
-Bold navigators, borne toward glory,  
-Sail, sail gaily upon the bitter waves!
+Accept valiantly the ephemeral sorrows,  
+Bold navigators, carried away toward glory,  
+Sail, sail gaily over the bitter waves!
 
-Yes, your illusions were often mothers,
-Yes, in their divine flanks truths germinate;
+Yes, your illusions were often mothers,  
+Yes, in their divine flanks there sprout the truths;  
 Men of little faith, respect our chimeras!
+
+[p. 107] *We gave the bon à tirer after corrections for sixteen hundred copies of this fourteenth cahier and for thirteen copies on whatman on Tuesday 16 August 1910.*
+
+*The manager:* CHARLES PÉGUY
+
+This cahier was composed and printed by union workmen
+
+JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5031
