@@ -274,7 +274,7 @@ colonne
 Les cuirassiers blancs passent silencieux, impassibles, avec un bruissement de fer. Au milieu d'eux
 une voiture qu'ils escortent. Assis sur les coussins,
 enveloppés dans leurs grands manteaux gris, deux
-ofliciers. Qui?
+officiers. Qui?
 
 mein nicht
 
@@ -693,7 +693,7 @@ les cordages fixés au sommet.
 Quant à la colonne elle-même, j'ai grimpé la veille
 encore sur son piédestal. Le projet des entrepreneurs de
 la démolition est fort simple. La colonne coupée « en
-sifllet » au ras du fût, du côté de la rue de la Paix, a
+sifflet » au ras du fût, du côté de la rue de la Paix, a
 été sciée du côté opposé. L'entaille et la partie sciée
 représentent chacune un tiers de l'épaisseur du tube de
 pierre — et non de bronze, le bronze ne formant qu'un
@@ -779,7 +779,7 @@ un tricolore.
 Un frisson court dans mes veines. Il me semble que
 la colonne bouge.
 
-L'oflicier a disparu. Il descend l'escalier.
+L'officier a disparu. Il descend l'escalier.
 
 Si, à cette minute, elle tombait avec lui!
 
@@ -951,7 +951,7 @@ Paris ne reverra jamais l'extraordinaire spectacle de
 la nuit du 2 au 3 avril 1871, la veillée d'armes de la première bataille. Ceux qui n'avaient point alors l'âge
 d'homme se le représenteront difficilement. Ceux qui
 ont pu le contempler en garderont jusqu'au dernier
-souflle l'indestructible souvenir.
+souffle l'indestructible souvenir.
 
 Tout l'après-midi, les bataillons avaient défilé, descendant des faubourgs. Les bataillons de Belleville, par
 la place de la Bastille ou par celle du Château-d'Eau
@@ -2402,7 +2402,7 @@ Mercredi 24 mai. — Dix heures. On se bat à la Croix-
 Rouge et rue Vavin. Le Luxembourg va être pris. Je
 descends, par la rue de Médicis, vers l'Odéon. Je m'arrête quelques instants sous la galerie où s'ouvre l'entrée
 des artistes. Là, de temps immémorial, qu'il fasse beau
-ou que la bise souflle, des habitués, professeurs, étudiants, simples voisins, toujours les mêmes, viennent à
+ou que la bise souffle, des habitués, professeurs, étudiants, simples voisins, toujours les mêmes, viennent à
 heure fixe, lire leurs journaux.
 
 Des chaises de paille leur sont réservées. Ils paraissent, l'un après l'autre, choisissent une chaise, l'appuient
@@ -2471,7 +2471,7 @@ Allons, citoyen, un pavé.
 clair.
 à Celui qui parle, je le reconnais. Bouton d'Or, un
 vieux bohème, dont je revois, dans le souvenir, la face
-bouflie, couturée de rouge... Bouton d'Or! L'ami de,
+bouffie, couturée de rouge... Bouton d'Or! L'ami de,
 Paragot, l'auteur de la fameuse complainte sur la
 mort de lArchevêque de Paris. Celui qui fut tué en
 juin,

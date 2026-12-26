@@ -315,7 +315,7 @@ Envoyez-moi le plus vite possible les pièces indiquées.:
 Faites en sorte que cette canaille de Dreyfus se dépêche.
 Et la Vérité du 17 octobre 1899 la confirme d'une manière absolue.
 A quel moment cette pièce, dont toute la grande presse
-nationaliste et catholique aflirme l'existence et donne
+nationaliste et catholique affirme l'existence et donne
 le texte, est-elle apparue? Est-ce dès 1894?
 Il y a eu dans la presse antisémite, dès le mois de
 décembre 1894, des notes obscures et ambiguës. La.
@@ -586,7 +586,7 @@ en 1896. Quand elle arrive au ministère, le lieutenantcolonel Henry peut dire �
 au général de Boisdeffre: « Voilà un document qui a
 été apporté par le service des renseignements », et le”:
 général de Boisdeffre peut, à la rigueur, logiquement, 1100
-être trompé lui-même le premier par l'aflirmation du
+être trompé lui-même le premier par l'affirmation du
 Mais, pour la fausse lettre de Guillaume il ne peut. CAS
 
 pas en être ainsi. Cette fausse lettre n'a pas servi au procès
@@ -636,7 +636,7 @@ est du 3 novembre, l'article de La Libre Parole est du
 
 Vous allez voir, messieurs, que nous avons été tous
 bien imprudents et bien étourdis de ne pas attacher
-une suflisante importance aux articles de votre presse.
+une suffisante importance aux articles de votre presse.
 On s'est contenté beaucoup trop de hausser les épaules
 devant la violence et l''énormité de certaines affirmations; mais cette campagne n'est que le prolongement,
 à travers ce pays, du mensonge et du faux organisés
@@ -763,7 +763,7 @@ est prodigieux que vous ayez songé à menacer la presse
 qui ne faisait que reproduire les affirmations de l'étatmajor et que votre ministre de la guerre n'ait pas songé
 à porter la question au cœur même de l'état-major.
 (Applaudissements à l'extrême gauche et à gauche)
-Et puis, voilà un oflicier dont la qualité est assez importante, un officier qui venait d'être attaché à la personne du Président de la République pendant le voyage
+Et puis, voilà un officier dont la qualité est assez importante, un officier qui venait d'être attaché à la personne du Président de la République pendant le voyage
 ne “en Russie, un officier qui est le chef de cabinet de votre
 chef d'état-major: il va porter dans les journaux la
 légende qui, peu à peu, se répand, se communique,
@@ -771,7 +771,7 @@ légende qui, peu à peu, se répand, se communique,
 - le pays.
 
 Vous demandez compte à la presse irresponsable et
-dispersée que vous ne pouvez pas saisir, mais cet oflicier que vous avez là, sous vos ordres, que vous pourriez sommer de vous dire quelle communication il est
+dispersée que vous ne pouvez pas saisir, mais cet officier que vous avez là, sous vos ordres, que vous pourriez sommer de vous dire quelle communication il est
 allé porter chez M. Rochefort, vous ne l'interrogez pas,
 vous ne le questionnez pas, et pourquoi? parce que
 Ês: ‘vous avez besoin de son silence pour continuer votre
@@ -904,7 +904,7 @@ parjure de l'empereur d'Allemagne et ce serait la guerre.
 C'est toujours l'application du même système, la production de faux monstrueux abrités par la menace
 de la guerre. (Applaudissements à l'extrême gauche:
 En sorte que, par cette jurisprudence prodigieuse
-qu'on prétend instituer, il suflirait maintenant de produire des pièces fausses accablantes pour des adversaires, sous la signature de souverains étrangers d'Italie,
+qu'on prétend instituer, il suffirait maintenant de produire des pièces fausses accablantes pour des adversaires, sous la signature de souverains étrangers d'Italie,
 d'Angleterre, d'Allemagne, pour échapper à toute
 explication et à toute responsabilité. (Applaudissements sur les mêmes bancs)
 Eh bien! messieurs, quelles que puissent être les
@@ -2252,7 +2252,7 @@ du général de Galliffet sur la culpabilité de Dreyfus.
 M. Jaurès. — Maintenant vous comprenez bien que
 si le système que je viens d'esquisser tout à l'heure,
 d'après les journaux de l'opposition, vous comprenez
-bien que si ce système a été aflirmé et propagé par
+bien que si ce système a été affirmé et propagé par
 
 toute la presse de l'opposition, après le faux Henry et
 avant l'arrêt de la cour de cassation, ce système est
@@ -2536,7 +2536,7 @@ de produire toute la vérité devant le pays. » Ou bien,
 il voulait se réserver un moyen d'agir d'une façon plus
 discrète et plus occulte en créant autour des juges un
 état d'opinion qui déterminât leur verdict sans l'exposer à la discussion directe et contradictoire du
-système qui, depuis des années, s'aflirmait sans qu'il le
+système qui, depuis des années, s'affirmait sans qu'il le
 
 [p. 92] démentit. (Applaudissements à gauche et à l'extrême
 gauche. — Rumeurs à droite)
@@ -2735,7 +2735,7 @@ la guerre, justicier de 1894, le défenseur de la justice et
 le défenseur de l'honneur de l'armée.:
 ; Ses amis, les journaux qui le soutenaient et le glorifiaient lui disaient par lettre ouverte: « Vous avez sur
 vous une photographie du bordereau annoté. » Et il ne
-démentait pas, il gardait le silence! Les ofliciers juges
+démentait pas, il gardait le silence! Les officiers juges
 se disaient:
 S'il ne parle pas, c'est parce qu'il ne veut pas compromettre la patrie,
 (Vifs applaudissements à l'extréme gauche et à gauche)
@@ -2930,7 +2930,7 @@ M. LE comte DE LA ROCHETHULON, ironiquement. …
 À bas la calotte! (On rit.)
 M. JauRÈs. — … Un des juges du procès de Rennes
 semblait incliner vers l'acquittement de l'accusé, un
-autre oflicier..
+autre officier..
 M. Gabriel Syveton. — C'était son cousin!
 
 M. [p. 104] Jaurès. — Un autre officier, son cousin — je ne.
@@ -4582,7 +4582,7 @@ milieu de toutes ces interruptions.
 M. Came KRANTz. — Un mot seulement.
 
 M. Lasres. — La discussion est tellement délicate et!
-diflicile qu'il m'est impossible de la suivre au milieu de
+difficile qu'il m'est impossible de la suivre au milieu de
 toutes ces interruptions. Je prie mes amis de vouloir
 bien me la laisser achever sans m'interrompre, j'ai fini
 dans quelques instants.
@@ -5056,7 +5056,7 @@ Voici, en effet, comment la question est traitée dans
 mon rapport:
 Nous inspirant du motif de déférence qui avait guidé le neuvième bureau, nous éviterons d'entrer dans un examen com.
 paratif, fatalement irritant, des affiches apposées par les deux
-candidats. Il nous suflira de constater que, si des violences
+candidats. Il nous suffira de constater que, si des violences
 et des accusations réciproques ont été échangées, aucune
 affiche de M. Syveton n'offre le caractère d'une manœuvre
 déloyale et qu'il a été loisible à son adversaire de répondre

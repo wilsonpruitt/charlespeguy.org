@@ -36,7 +36,7 @@ appelle avec une politesse obséquieuse notre ancien
 collaborateur, l'éminent et distingué curé-archiprétre
 de Sens, M. l'abbé Olivier..
 Chacun sait que les prêtres et les cléricaux catholiques ont d'ordinaire des trésors d'humilité, de résignation et de charité chrétienne qui leur permettent d'endurer les avanies avec une parfaite sérénité: M. l'abbé
-Olivier et ses ouailles, par une anomalie diflicile à expliquer, sont au contraire irascibles et vindicatifs
+Olivier et ses ouailles, par une anomalie difficile à expliquer, sont au contraire irascibles et vindicatifs
 
 quinzième cahier ‘de la deuxième
 [p. 62] leur cœur déborde, non de mansuétude pour leurs
@@ -535,7 +535,7 @@ Congrès des organisations socialistes de décembre 1899.
 C'est donc au Comité général qu'incombe le devoir de vous
 faire connaître que le prochain Congrès socialiste international aura lieu du 23 au 28 septembre inclus.;
 Ce Congrès, le cinquième en date depuis que le prolétariat des deux mondes a décidé de tenir à nouveau ses
-grandes assises périodiques, succédera au grand Congrès de Paris (1889), de Bruxelles (1891), de Zurich (1893), de Londres (1896), où chaque fois s'est aflirmée plus unie, plus
+grandes assises périodiques, succédera au grand Congrès de Paris (1889), de Bruxelles (1891), de Zurich (1893), de Londres (1896), où chaque fois s'est affirmée plus unie, plus
 cohérente et plus redoutable la puissance des travailleurs
 organisés sur le terrain de la lutte des classes.
 Avant de se séparer, le Congrès de Londres avait remis
@@ -826,7 +826,7 @@ de jeter les peuples les uns sur les autres. C'est une
 
 grande et nécessaire manifestation que le prolétariat
 
-aflirme aujourd'hui sa volonté de maintenir l'universelle
+affirme aujourd'hui sa volonté de maintenir l'universelle
 ne à paix.
 Citoyennes et citoyens, notre ordre du jour, l'ordre du
 à jour du Congrès socialiste international, comprend, en
@@ -1077,7 +1077,7 @@ Moloch capitaliste et à la fondation de la nouvelle société
 de liberté, d'égalité et de fraternité. (Applaudissements
 répétés)
 Le citoyen Daszynski, secrétaire de la section polonaise. — J'apporte le salut de la Pologne écrasée et
-meurtrie, où commence enfin de s'aflirmer la conscience
+meurtrie, où commence enfin de s'affirmer la conscience
 de classe du prolétariat. Nous voulons la paix internationale. Et nous la voulons au moment même où
 les capitalistes illustrent leurs phrases en faveur des
 
@@ -2041,7 +2041,7 @@ la question financière, nous avons beaucoup discuté.
 En ce qui concerne les frais, il a été décidé qu'ils seraient acquittés par les différentes nations d'une
 manière dont le détail sera donné plus loin.
 
-Quelques arguments sufliront pour vous convaincre
+Quelques arguments suffiront pour vous convaincre
 de l'urgence absolue de créer cet organe central. Nous
 n'avons pas à craindre que le comité permanent ait le
 sort du Comité général de l'ancienne Internationale;
@@ -2093,7 +2093,7 @@ déjà combattu et sont tombés! (Vifs applaudissements)
 En bon socialiste et en mauvais financier, j'allais oublier la chose principale; j'ai parlé de la question théorique, mais je n'ai pas traité la question pratique
 la question d'argent. A cet égard, nous avons eu de
 longues discussions. Finalement, nous avons pensé que
-pour créer ce comité permanent, il nous suflirait, pour
+pour créer ce comité permanent, il nous suffirait, pour
 commencer, d'une somme de dix mille francs pour avoir
 un secrétaire salarié et faire face aux autres frais: frais
 de local, de correspondance, de traduction, etc. Nous
@@ -2111,7 +2111,7 @@ soit les deux mille francs restant à couvrir.
 
 Le citoyen Smith (Angleterre). (1) — J'estime que les
 dix mille francs ne serviront qu'à démontrer qu'ils sont
-absolument insuflisants; car les frais de publications, de
+absolument insuffisants; car les frais de publications, de
 
 (1) De la Social-democratic Federation. Rappelons qu'il était
 
@@ -2155,7 +2155,7 @@ tous les membres adhérents aux organisations économiques et politiques. Je cro
 n'obtiendra rien. Nous avons amplement discuté la question financière; nous avons admis une somme raisonnable qui peut suffire pour la rémunération du secrétaire, pour les frais de locaux qui seront très petits, de
 traduction et de correspondance, ainsi que pour les
 imprimés, qui pourront être payés aussi par les organisations. Je crois donc pouvoir soutenir que dix ou douze
-mille francs seront suflisants pour le début de cette
+mille francs seront suffisants pour le début de cette
 organisation.
 Le citoyen QueLcx (Angleterre). (1) — Il faut nous
 mettre d'accord sur le principe de la création du comité
@@ -2205,7 +2205,7 @@ que nous avons tous acclamée. J'appuie très chaleureusement la proposition du 
 le moyen pratique de la réaliser, je viens de vous l'indi- de
 
 [p. 61] DéLéGuÉ. — Je trouve la proposition de dix mille
-francs insuflisante; et je suis partisan de fixer dès
+francs insuffisante; et je suis partisan de fixer dès
 aujourd'hui la cotisation annuelle de dix centimes.
 
 J'estime qu'il y a un moyen bien simple de recueillir
@@ -2289,7 +2289,7 @@ réalisations pratiques. Nous sortirons de ce Congrès
 avec la conviction profonde que les liens de sympathie
 qui existaient déjà entre nous sont devenus maintenant
 des liens d'organisation; et, puisque le secrétariat de
-la nouvelle Internationale est fondé, j'aflirme, au nom
+la nouvelle Internationale est fondé, j'affirme, au nom
 du Parti Ouvrier Belge tout entier, qu'heureux et fier
 d'avoir à constituer cette organisation, il apportera
 devant le Congrès prochain des résultats considérables
@@ -3188,7 +3188,7 @@ camarades français un manque de fraternité, mais bien
 un manque d'organisation, qui trouve son excuse dans
 la difficulté d'organiser presque simultanément deux
 Congrès importants. (Applaudissements) Enfin, il a été arrêté hier que la manifestation qui a
-été décidée pour aflirmer la communion de nos sentiments révolutionnaires, devant le mur des Fédérés,
+été décidée pour affirmer la communion de nos sentiments révolutionnaires, devant le mur des Fédérés,
 aurait lieu vendredi prochain, à huit heures et demie;
 ce rendez-vous groupera certainement les militants de
 toutes les fractions et de toutes les nationalités. (Vifs applaudissements)
@@ -4248,7 +4248,7 @@ questions déterminées. Or, si nous donnons un tel [p. 126] développement à c
 Je propose donc que les orateurs n'auront que dix minutes et les rapporteurs vingt minutes.
 La proposition mise aux voix est adoptée.
 Le citoyen Jaurès. (F. S. R.) —Camarades, quelques
-minutes me suflisent pour caractériser ma position
+minutes me suffisent pour caractériser ma position
 à l'égard des diverses motions qui vous sont soumises.
 Les observations que je vais produire n'engagent que
 moi, c'est-à-dire les groupes que je représente directement au Congrès.
@@ -4448,7 +4448,7 @@ lunanimité du groupe socialiste pour apporter en son
 Il en a été de même lors de la discussion des crédits
 pour la flotte; et je tiens d'autant plus à le dire, qu'on
 a souligné assez fréquemment ici nos dissensions et nos
-divisions pour que nous tenions à aflirmer devant les
+divisions pour que nous tenions à affirmer devant les
 camarades de tous les pays qu'il est un point sur lequel
 nous n'avons jamais été désunis c'est dans la lutte
 contre le chauvinisme, et dans l'affirmation de nos
@@ -5245,7 +5245,7 @@ conclure.
 Le citoyen ANsEELE. — Au point de vue de la théorie,
 je suis aussi rigoureux que Guesde, dont je suis l'élève;
 mais il faut songer à la manière pratique de la faire
-pénétrer dans le cerveau du prolétariat. Il ne suflit pas
+pénétrer dans le cerveau du prolétariat. Il ne suffit pas
 d'écrire une belle brochure; il faut, pour qu'elle soit
 utile, que l'ouvrier puisse la lire; et pour qu'il la lise, il
 lui faut de l'argent et du temps, en même temps que la
@@ -5551,7 +5551,7 @@ d'entendre encore quelques minutes le citoyen Costa,
 en raison de sa vive insistance et de sa situation particulière.
 Le citoyen Andrea Costa. — Le Congrès de Rome a
 donc affirmé l'autonomie des organisations régionales,
-comme nous aflirmons ici l'autonomie des organisations
+comme nous affirmons ici l'autonomie des organisations
 nationales en matière de tactique. Nous acceptons par
 conséquent la résolution Kautsky comme celle qui se
 rapproche le plus de celle que nous avons prise au Congrès de Rome.
@@ -6021,7 +6021,7 @@ prend un nouvel élan dans son développement; mais il
 fatal de sa débâcle!
 Cette politique coloniale commençant à dominer toute
 la politique intérieure et extérieure du monde capitaliste, il est nécessaire que la défense s'organise, dans la
-politique socialiste. Il est temps que par ses représentants, le parti socialiste prenne ofliciellement acte de la
+politique socialiste. Il est temps que par ses représentants, le parti socialiste prenne officiellement acte de la
 politique mondiale; et c'est justement ce que nous
 avons voulu marquer par notre résolution.
 J'aborde le côté pratique de notre résolution; il
@@ -6262,7 +6262,7 @@ sous du rég sola, à se réunir pour la lutte
 a ntr nemi commun de la démocratie et
 IL — Le Congrès condamne les atrocités du gouvernement
 anglais envers les Boers de l'Afrique du Sud
-— ngrès liste international de Paris, aflir- à
+— ngrès liste international de Paris, affir- à
 mant un plus les sentiments de sympathie fratercommis en Arménie, dénonce aux travailleurs des deux
 ments capitalistes, engage les groupes parlementaires socialistes à intervenir à chaque occasion en faveur du peuple
 arménien, odieusement opprimé, auqu 1 le Congrès adress

@@ -499,7 +499,7 @@ nous. Alors il faisait aboyer Médor, en lui serrant les;
 coins de la gueule, il lui mettait la langue contre les
 dents, la langue sur le voile du palais, la langue en bas,
 la langue en haut; et Médor, là-dessus, prononçait des
-mots très difficiles, comme « apocalypse », « dictionnaire » et « caramel ». C'était très curieux, mais insuflisant pour monsieur Pierre, qui espérait toujours que,,
+mots très difficiles, comme « apocalypse », « dictionnaire » et « caramel ». C'était très curieux, mais insuffisant pour monsieur Pierre, qui espérait toujours que,,
 sachant parler, ce chien en profiterait pour raconter
 des histoires de chien. Une autre fois il a fallu, sans
 répit, courir avec lui au château de Versailles, « où il y
@@ -766,7 +766,7 @@ crédits pour la marine; et qu'à parler franchement,
 c'était pour cela qu'il avait pris la liberté de troubler
 mon repos.
 Il voulut bien préciser aussi, à mon grand soulagement, qu'on ne me demanderait pas de discours: ma
-présence suflirait.
+présence suffirait.
 
 Tous ces points ayant été réglés à notre commune
 satisfaction, je ne m'occupai plus que de passer agréablement le temps qui me séparait de mon départ pour;
@@ -864,7 +864,7 @@ un air presque hollandais à ce paysage, et parfois des: TE
 … brune, ouvrent une bouche toute ronde et nous regardent (MRÉUU
 leurs yeux bêtes.
 Étant simples de mœurs, la décence de ces entours et
-la petite vie de ces petites choses suflisent à nous
+la petite vie de ces petites choses suffisent à nous
 garder dans un état de félicité toujours égale. Ce que
 je viens de dire prouve que le pays est assez humide;
 mais notre santé est loin d'en souffrir. Car nos plus
@@ -1255,7 +1255,7 @@ qui serait bien pénible, monsieur! Car vous remarquerez
 que nous avons déjà la Minerve-au-Robinet. Cela
 devrait — suffire.
 
-Mais enfin, continuai-je, vous n'avez pas été ofliciellement prévenus?
+Mais enfin, continuai-je, vous n'avez pas été officiellement prévenus?
 
 [p. 78] — Officieusement, me répondit M. Pingard avec discrétion, officieusement peut-être avons-nous été pres-! à
 sentis. Maïs nous ne sommes pas les seuls. Ignorez-vous
@@ -2103,7 +2103,7 @@ Ajoutons, que les vivants les plus agréables aux
 « dable, quand on a confisqué une boîte de cigares de
 « la Havane, ou des bouteilles de liqueurs fines, de s'en
 « adjuger le contenu et de le remplacer par des cigares
-« de la régie, ou des trois-six vulgaires, qui suflisent à
+« de la régie, ou des trois-six vulgaires, qui suffisent à
 « la comptabilité de l'administration.
 « Quant à la période de son existence que le doua-
 « nier doit passer avec lui-même, il est évident qu'il y
@@ -3131,7 +3131,7 @@ ancienne.
 Personne ne le sait plus.
 (1) « Le Temps distille son noir venin contre la splendeur de la
 
-[p. 146] tot fous m'épouvantez! ige. Qui en eflet sait
+[p. 146] tot fous m'épouvantez! ige. Qui en effet sait
 le grec! — Le concierge de l'École normale, peut-être, suggéra le greffier. On manda ce fonctionnaire. Il accourut.
 A la vue du prisonnier, il fit un geste de surprise; mais se contenant
 par un effort de volonté, il se pencha vers le juge d'instruction et lui dit à voix basse: - LEE
@@ -3427,7 +3427,7 @@ compte pas s'arrêter à cette unique innovation: bientôt
 il demandera au budget les sommes indispensables
 pour aménager le domaine de nos connaissances, et
 même élargir le terrain de la discussion. Toutes dépenses dont le besoin se faisait sentir.
-Quoi qu'il en soit, nous pouvons dès maintenant aflir-:
+Quoi qu'il en soit, nous pouvons dès maintenant affir-:
 LES me :
 
 [p. 158] mer que toutes les mesures ont été prises pour que
@@ -3800,7 +3800,7 @@ pas la mode à Paris, en ce moment, de croire, sans
 hésiter, les choses les plus invraisemblables; paru
 exemple, que les Crawford vont arriver? Pourquoi ne
 croirions-nous pas que Pierre Mille est empereur du
-Touât. Ce n'est pas plus diflicile!
+Touât. Ce n'est pas plus difficile!
 — Avez-vous songé, demandâmes-nous à Sa Majesté,
 à organiser l'instruction publique dans vos États.
 

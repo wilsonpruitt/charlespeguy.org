@@ -1530,7 +1530,7 @@ sont des sujets de la théocratie, en désaccord de principe avec les citoyens d
 [p. 45] offrons le droit commun, le droit civil français, la liberté
 commune, la même liberté qu'à tous les Français. Que
 peuvent-ils demander de plus?
-La liberté qui me suflit doit leur suffire. J'en suis
+La liberté qui me suffit doit leur suffire. J'en suis
 fâché pour eux, mais je ne suis pas prêt à leur accorder
 un privilège. Ils prêchent des doctrines antisociales qui
 sont la négation de la société issue de la Révolution:
@@ -1708,7 +1708,7 @@ que m'impose l'indépendance de ma pensée.
 
 Tout en désirant très sincèrement le vote du projet
 de M. Chaumié, je rechercherai, dans la mesure de mes
-moyens, à obtenir le maximum de garanties eflicaces
+moyens, à obtenir le maximum de garanties efficaces
 que le Sénat voudra bien consentir.
 
 Messieurs, il y a en cette affaire une question de
@@ -2036,7 +2036,7 @@ variation, tous ceux qui ont reçu le même mandat,
 diront les mêmes paroles, accompliront les mêmes rites,
 et, après avoir expliqué l'univers sans le secours d'aucune science, donneront sans difficultés la formule éternelle, absolue, de l'humanité sur la terre,
 Et le merveilleux, c'est qu'ici il n'est plus besoin de
-se casser la tête pour comprendre. Il suflit de répéter
+se casser la tête pour comprendre. Il suffit de répéter
 les mots qu'on vous présente. On vous demande simplement de croire, phénomène que la suggestion d'autrui suffît à produire chez les âmes faibles, tandis que
 chez les autres, l'effort de savoir exige, avec l'initiative,
 une persévérance obstinée dans les voies ardues de la
@@ -2671,7 +2671,7 @@ en France songeait à la guerre trois semaines avant le
 coup de folie de Napoléon III? Peut-on croire que les;
 socialistes allemands pourraient tenir tête à Guillaume II, si la fantaisie lui venait quelque jour de
 recommencer son « inoubliable grand-père
-Il ne suflit pas de bêler la paix. Ceux qui veulent
+Il ne suffit pas de bêler la paix. Ceux qui veulent
 fonder la paix sociale sur la pleine reconnaissance du
 droit humain, comment peuvent-ils nous recommander
 une paix entre nations qui aurait pour fondement la
@@ -2769,7 +2769,7 @@ des batailles qu'elle demande, avec la restauration
 pure et simple du droit de l'Alsace-Lorraine sur elle-même, [p. 89] la solution d'un douloureux conflit. — Quant à
 la revanche, ce n'est pas seulement l'idée impie et
 sacrilège que seule une guerre peut réparer ce qu'une
-guerre a fait (et cela seul suflirait à nous enfermer
+guerre a fait (et cela seul suffirait à nous enfermer
 éternellement dans un cycle de guerres sans fin, engendrées les unes des autres); c'est la notion brutale et
 stupide de la loi du talion appliquée aux relations des
 peuples: Œil pour œil, dent pour dent: tu as répondu
@@ -3244,7 +3244,7 @@ contre Jaurès quand il était bourgeois parce que nous
 n'étions pas alors, ce qu'il n'était pas plus que nous:
 révolutionnaires. L'aventure est plaisante, mais elle le
 paraît bien davantage si Jaurès prend sérieusement
-pour une aflirmation politique la proclamation d'une
+pour une affirmation politique la proclamation d'une
 espérance. L'induction marxiste, quoi qu'on puisse dire,
 n'est encore qu'à l'état de prophétie, et si Jaurès cède
 à l'innocente manie de tous les prophètes qui se croient
@@ -4260,7 +4260,7 @@ francs l'un.
 
 Numéro 35. — dimanche 22 septembre 1901.
 
-Le divorce et l'annulation. — L'Église contre le divorce: l'adultère lui suflit. Les consultations canoniques des
+Le divorce et l'annulation. — L'Église contre le divorce: l'adultère lui suffit. Les consultations canoniques des
 Pères Farelli-Pourcel; les moyens de faire rentrer les
 divorces laïques dans le cadre des annulations religieuses. Il ne s'agit que de passer à la caisse.
 en dehors des collections, dix exemplaires, deux
@@ -4738,6 +4738,6 @@ Il ne s'agit nullement d'en avoir à M. Clemenceau ; il est parfaitement vrai, c
 
 Il ne s'agit ici que d'une évaluation d'histoire ; mais il s'agit d'une évaluation d'histoire à laquelle nous tenons absolument.
 
-Commençant par la fin, au moins par la lin provisoire, par la dernière fln que jusqu'ici nous connaissions, les dreyfusistes qui, de concert avec le gouvernement et avec certains antidreyfusistes, ont fait ou, ce qui moralement et pragmatiquement revient au même, ont laissé faire, ont accepté l'amnistie, et non seulement cette amnistie particulière de l'affaire Dreyfus, mais toute l'amnistie de tout le dreyfusisme même, forment un ordre tel que tous ceux qui ont fait, laissé faire ou accepté l'anmistie ou quelque amnistie sont dans cet ordre et que tous ceux qui n'ont ni fait, ni laissé faire, ni accepté aucune anmistie ne sont pas dans cet ordre, et que tous ceux qui ne sont pas dans cet ordre ont raison sur et contre tous ceux qui sont dans cet ordre; et à l'égard de l'affaire, et généralement à l'égard de toute l'action ; ainsi tous ceux qui sont dans cet ordre sont assurés d'avoir tort; mais tous ceux qui sont hors de cet ordre ne sont pas assurés d'avoir raison; avoir été de quelque manière pour l'amnistie est une condition sufTisaiite pour avoir tort; avoir été de quelque manière contre l'amnistie est une condition nécessaire mais non pas suflisante pour avoir raison. De ce que Zola fut vigoureusement, obstinément contre l'amnistie particulière de l'affaire Dreyfus, il ne suit nullement que Zola ait été l'initiateur, le [p. 160] fabricateur et le premier auteur de l'afFaire Dreyfus ; avoir été pour l'amnistie a malheureusement conféré un très grand nombre de vices ; avoir été contre l'amnistie n'a pu suffire à conférer toutes les vertus ; la profonde amitié que Clemenceau a pu vouer, que nous avons pu vouer à Zola pour sa résistance opiniâtre à l'amnistie, amitié sans cesse rehaussée par le spectacle de tant de défections et de tant de lâchetés, la profonde reconnaissance que nous avons tous pu vouer à la mémoire de Zola ne peut justement retentir sur les commencements de l'affaire. Zola et Bernard- Lazare appartiennent l'un et l'autre, parmi les dreyfusistes, à l'ordre de ceux qui ont résolument combattu l'amnistie; Clemenceau appartient éminemment à cet ordre; nous en sommes nous-mêmes, à notre rang; tous ensemble nous avons raison, à cet égard, sur et contre tous ceux qui ont préconisé l'amnistie; mais entre nous, si d'autres débats s'émeuvent, qui nous départagera? dans cet ordre que nous avons reconnu, et qui se définit l'ordre de tous ceux qui ont résolument repoussé, résolument combattu l'amnistie particulière de l'affaire Dreyfus, de nouveaux débats ne vont-ils pas tailler de nouveaux ordres différents?
+Commençant par la fin, au moins par la lin provisoire, par la dernière fln que jusqu'ici nous connaissions, les dreyfusistes qui, de concert avec le gouvernement et avec certains antidreyfusistes, ont fait ou, ce qui moralement et pragmatiquement revient au même, ont laissé faire, ont accepté l'amnistie, et non seulement cette amnistie particulière de l'affaire Dreyfus, mais toute l'amnistie de tout le dreyfusisme même, forment un ordre tel que tous ceux qui ont fait, laissé faire ou accepté l'anmistie ou quelque amnistie sont dans cet ordre et que tous ceux qui n'ont ni fait, ni laissé faire, ni accepté aucune anmistie ne sont pas dans cet ordre, et que tous ceux qui ne sont pas dans cet ordre ont raison sur et contre tous ceux qui sont dans cet ordre; et à l'égard de l'affaire, et généralement à l'égard de toute l'action ; ainsi tous ceux qui sont dans cet ordre sont assurés d'avoir tort; mais tous ceux qui sont hors de cet ordre ne sont pas assurés d'avoir raison; avoir été de quelque manière pour l'amnistie est une condition sufTisaiite pour avoir tort; avoir été de quelque manière contre l'amnistie est une condition nécessaire mais non pas suffisante pour avoir raison. De ce que Zola fut vigoureusement, obstinément contre l'amnistie particulière de l'affaire Dreyfus, il ne suit nullement que Zola ait été l'initiateur, le [p. 160] fabricateur et le premier auteur de l'afFaire Dreyfus ; avoir été pour l'amnistie a malheureusement conféré un très grand nombre de vices ; avoir été contre l'amnistie n'a pu suffire à conférer toutes les vertus ; la profonde amitié que Clemenceau a pu vouer, que nous avons pu vouer à Zola pour sa résistance opiniâtre à l'amnistie, amitié sans cesse rehaussée par le spectacle de tant de défections et de tant de lâchetés, la profonde reconnaissance que nous avons tous pu vouer à la mémoire de Zola ne peut justement retentir sur les commencements de l'affaire. Zola et Bernard- Lazare appartiennent l'un et l'autre, parmi les dreyfusistes, à l'ordre de ceux qui ont résolument combattu l'amnistie; Clemenceau appartient éminemment à cet ordre; nous en sommes nous-mêmes, à notre rang; tous ensemble nous avons raison, à cet égard, sur et contre tous ceux qui ont préconisé l'amnistie; mais entre nous, si d'autres débats s'émeuvent, qui nous départagera? dans cet ordre que nous avons reconnu, et qui se définit l'ordre de tous ceux qui ont résolument repoussé, résolument combattu l'amnistie particulière de l'affaire Dreyfus, de nouveaux débats ne vont-ils pas tailler de nouveaux ordres différents?
 
 Je continuerai cette communication, si Je le puis, dans un prochain cahier. J'y joindrai les quelques notes que je coulais m.ettre en commentaires au cahier m.ême de M. Clemenceau, et, s'il y a lieu, quelques notes sur le recommencement de Vaffaire.

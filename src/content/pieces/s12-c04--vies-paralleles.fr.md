@@ -537,7 +537,7 @@ eux étaient Italiens et tout contents d'être prisonniers. J'ai
 causé en allemand avec plusieurs; ils m'ont raconté qu'ils
 n'avaient pas combattu dix minutes, ayant été coupés et
 pris immédiatement. Ils se plaignent tous de la manière
-dont ils sont traités en Autriche. Il y avait deux ofliciers,
+dont ils sont traités en Autriche. Il y avait deux officiers,
 - pris aussi. C'étaient de grands beaux hommes. Eux seuls
 presque, de tous les prisonniers, avaient l'air triste. Leurs
 costumes sont atroces et d'une saleté horrible. Toute l'armée Pa.
@@ -732,7 +732,7 @@ avait couru que nous restions en garnison à Plaisance. Après l'appel, tous se 
 guerre! Nous voulons partir! Les officiers arrivent et l'un;
 dit: Vous partirez quand vous aurez reçu des ordres de vos
 supérieurs. — Un soldat répond: Nous partirons sans vous.
-— Les ofliciers s'avancent pour savoir qui a dit cela. Les
+— Les officiers s'avancent pour savoir qui a dit cela. Les
 soldats les entourent en criant: Tous! tous! nous voulons
 partir! — Les officiers tirent leurs sabres. — Aux fusils!:
 crient les soldats. La garde arrive. Enfin le tumulte s'apaise.
@@ -2227,7 +2227,7 @@ dépôt. Nous sommes très bien installés; Gamé et le brigadier Sabrut sont re
 magnifique avec des roseaux. Là, nous sommes à l'abri du
 soleil et de la pluie. Nous avons fait une batterie de cuisine,'
 un râtelier d'armes; chacun a son poteau pour pendre ses
-effets. Nous avons suflisamment de place pour coucher tous.
+effets. Nous avons suffisamment de place pour coucher tous.
 Le soir, pour nous éclairer, nous allumons une chandelle:
 fichée dans une vieille croûte de pain en guise de chan- « delier. Tout le monde vient voir et admirer notre gourbi,
 jusqu'à des officiers. A l'entrée il y a un écriteau avec cette
@@ -2735,7 +2735,7 @@ les Druses révoltés venir rançonner les villages de la
 y vallée:
 à Le pacha nous a reçus avec le cérémonial habituel en
 
-[p. 98] Orient. Il était entouré des ofliciers supérieurs de son commandement; ils ont tous l'air de vraies brutes.
+[p. 98] Orient. Il était entouré des officiers supérieurs de son commandement; ils ont tous l'air de vraies brutes.
 De là nous sommes allés à Hasbeya en deux jours. La
 ville a encore plus souffert que Racheya; le sérail où les —
 chrétiens s'étaient réfugiés pour obtenir protection du
@@ -2849,7 +2849,7 @@ autre route qui nous a fait parcourir un pays charmant.
 Nos ordonnances, sachant que nous étions allés chez Abdel-Kader, s'y sont fait conduire. Il les a fort bien accueillis.
 
 Fernand y est retourné avec eux et l''émir l'a reconnu pour
-être venu la veille avec les ofliciers. (1)
+être venu la veille avec les officiers. (1)
 
 Nous n'avons pas encore d'ordre de départ. J'ai bien
 ‘entendu parler du projet de laisser du monde ici. S'il se

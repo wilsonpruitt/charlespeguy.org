@@ -496,7 +496,7 @@ capital, chose indispensable pour eux.
 Je dis du capital, c'est-à-dire de tout ce qui produit de
 2 — soit naturellement, soit industriellement, soit par
 l'union des forces naturelles et industrielles. “LTCRE
-ile prolétariat doit donc travailler à cette conquête; il peut la faire, il lui suflira pour cela de s'unir dans un long et vaillant effort.
+ile prolétariat doit donc travailler à cette conquête; il peut la faire, il lui suffira pour cela de s'unir dans un long et vaillant effort.
 Tout moyen révolutionnaire échouera et se terminera en réaction, cela est certain.
 Le vrai progrès, c'est le progrès scientifique, c'est le
 seul qui reste, mais il ne s'acquiert que par de lentes
@@ -799,7 +799,7 @@ tôt. Nous ferons une excursion plus longue. J'ai fabriqué
 un parcours sérieux: quatorze kilomètres sans boire. —
 Ce mot de M. Thomas, car c'est un mot de M. Thomas,
 eut son succès habituel.
-Ancien vieux sous-oflicier comme il y en avait avant
+Ancien vieux sous-officier comme il y en avait avant
 l'avènement des blancs-becs, M. Thomas prétendait que
 rien ne vaut d'étouffer un perroquet pour donner du cœur
 au fantassin. Depuis que nous l'avons anti-alcoolisé, il a

@@ -579,7 +579,7 @@ choses, une explication mécanique. Mais quand il arrive
 au monde civil, cette explication défaille, impuissante.
 Il invoque un miracle, un Deus machina. Quinet ne
 pense pas que l'intervention du miracle soit nécessaire.
-L'homme porte en lui la personnalité: elle suflit à expliquer le monde civil.
+L'homme porte en lui la personnalité: elle suffit à expliquer le monde civil.
 De même, l'idée de personnalité morale conduit Qui- À
 Lettres à sa mère, tome pages 353 et suivantes.
 
@@ -804,7 +804,7 @@ mais je le crois utile comme transition et je souhaite
 que la transition soit lente. » Professeur à l'École normale, conservateur aux archives, précepteur des filles
 du roi, il s'était ménagé une installation commode dans
 ce régime transitoire, et s'employait de toutes ses forces
-à y installer son ardent ami. La tâche était diflicile. si
+à y installer son ardent ami. La tâche était difficile. si
 Edgar Quinet eut une entrevue avec Guizot et les lèvres
 pincées du grand doctrinaire lui signifièrent qu'il perdait
 ses peines.
@@ -1000,7 +1000,7 @@ Il revint séjourner à Veytaux en juillet 1865. Il fut
 
 affectueux et charmant. Il s'amusait à faire rire la candide madame Quinet avec des bouffonneries, puis il la
 
-faisait frémir en aflirmant d'une voix grave que rien
+faisait frémir en affirmant d'une voix grave que rien
 
 n'était si pareil à une fleur de camélia que le cerveau
 
@@ -1590,7 +1590,7 @@ irréconciliables? Évidemment un principe supérieur et DU.
 plus universel. Ce principe, qui n'est celui d'aucune 2 À
 église, voilà la pierre de fondation de l'enseignement
 Voulez-vous affranchir l'enseignement laïque? Osez ni
-aflirmer ce que trois siècles ont aflirmé avant vous,
+affirmer ce que trois siècles ont affirmé avant vous,
 qu'il se suffit à lui-même, qu'il existe par lui-même, qu'il
 est lui-même croyance et science. Nulle mesure fiscale,
 matérielle, administrative, ne peut le dispenser de cet

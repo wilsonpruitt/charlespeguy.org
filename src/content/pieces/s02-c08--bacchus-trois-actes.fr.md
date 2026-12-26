@@ -359,7 +359,7 @@ GLAUCOS
 Il glorifia son père, l'illustre Zeus, et raconta
 comment lui-même était né d'une jeune fille issue
 de la race royale pour régénérer le culte des dieux.
-Il nous aflirma que son destin était de mourir et de
+Il nous affirma que son destin était de mourir et de
 ressusciter, et qu'il prenait pour cette raison le
 surnom de dithyrambe; il nous prédit quil descendrait aux enfers »
 
@@ -657,7 +657,7 @@ TIRÉSIAS
 J'approuve tes intentions, Penthée. Mais ne réfléchis-tu pas que si tu convaincs Bacchus d'imposture,
 tu flétris le sang de ton aïeul Cadmus? Lors même
 que ce jeune homme ne serait pas dieu, tu devrais
-encore aflirmer qu'il l'est et, par un honnête mensonge, assurer à Sémélé la gloire d'avoir enfanté un
+encore affirmer qu'il l'est et, par un honnête mensonge, assurer à Sémélé la gloire d'avoir enfanté un
 dieu et sauver l'honneur de ta maison.
 [p. 33] PENTHÉE
 Certes le respect dû à la famille royale est chose
@@ -2128,7 +2128,7 @@ AUTONOÉ
 Ton amour est chose profane!
 ANDROMÈDE
 Depuis un instant je suis là, à genoux devant toi,
-et cet instant a sufli à me donner plus de pensées
+et cet instant a suffi à me donner plus de pensées
 mauvaises que vingt ans de vie!
 Parle! dis ces pensées! Confesse tes péchés: ils
 te seront remis ici-bas et là-haut.

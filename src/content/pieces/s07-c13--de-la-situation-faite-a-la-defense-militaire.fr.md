@@ -235,7 +235,7 @@ du nombre d'hommes. Sa population de plus de 56 millions d'habitants laisse loin
 Cependant, jusqu'ici, cette différence n'a pas conduit à
 donner aux effectifs de l'armée allemande une supériorité aussi considérable qu'on pourrait se l'imaginer.
 Sur le pied de paix, l'Allemagne entretient en chiffres
-ronds (non compris les médecins et autres non-combattants) 24.000 officiers et 600.000 sous-ofliciers et soldats,
+ronds (non compris les médecins et autres non-combattants) 24.000 officiers et 600.000 sous-officiers et soldats,
 tandis que la France a sous les drapeaux 24.000 officiers
 et environ 550.000 sous-officiers et soldats (y compris
 les troupes coloniales stationnées dans la métropole).
@@ -497,7 +497,7 @@ l'empire, afin qu'elles présentent à tout moment une
 force offensive et défensive suffisante.
 
 C'est ainsi que les compagnies d'infanterie de la plupart des régiments stationnés en Alsace-Lorraine comptent, non pas 175 à 180 hommes, comme on l'a affirmé,
-mais 160 sous-ofliciers et soldats (exactement 159). Cet
+mais 160 sous-officiers et soldats (exactement 159). Cet
 effectif est propre aux troupes de couverture d'Alsace-Lorraine, et, conformément à d'anciennes traditions,
 aux neuf plus anciens régiments de la garde. Tous les
 autres régiments d'infanterie allemande ont un effectif
@@ -1604,7 +1604,7 @@ ces chiffres avec ceux des effectifs de couverture allemands: la batterie monté
 121 hommes. Je ne vois pas où réside notre infériorité.
 M. de Lanessan dit qu'avec le service de trois ans
 nous avions les 2/3 des hommes de chaque compagnie
-pourvus d'une instruction suflisante à un moment [p. 51] quel-
+pourvus d'une instruction suffisante à un moment [p. 51] quel-
 
 conque de l'année. Avec le service de deux ans, nous nu
 4 n'en aurons plus que la moitié. Si la France, ajoute-t-il,
@@ -1760,7 +1760,7 @@ Dans ces conditions, loin de trouver que « nos
 moyens de résistance sont inférieurs », j'estime qu'avec
 l'appui de nos places fortes, les 52.000 fusils, les 8.000
 sabres et les 356 pièces de canon attribués par M. de
-Lanessan à nos troupes de couverture suflisent largement pour protéger la frontière au début d'un conflit.
+Lanessan à nos troupes de couverture suffisent largement pour protéger la frontière au début d'un conflit.
 
 Une petite remarque en passant. Si M. de Lanessan
 
@@ -2044,7 +2044,7 @@ Notre artillerie de campagne
 
 Mercredi 20 décembre igo5
 
-Je crois avoir démontré suflisamment, dans de récents
+Je crois avoir démontré suffisamment, dans de récents
 
 articles, combien sont fragiles les motifs invoqués par
 M. de Lanessan pour dénoncer notre infériorité militaire
@@ -2240,7 +2240,7 @@ général les tableaux des corps d'armée pour les propositions jusqu'au grade d
 les tableaux des inspecteurs de corps d'armée, pour les
 propositions relatives aux grades plus élevés.
 Comme ce classement est fondé, — en théorie, — sur
-les notes des officiers, et que tout oflicier a connaissance, maintenant, de ses notes, il s'ensuit que tout
+les notes des officiers, et que tout officier a connaissance, maintenant, de ses notes, il s'ensuit que tout
 doit se passer, — toujours théoriquement, — de la façon
 
 la plus loyale et la plus propre à assurer un excellent
@@ -2271,7 +2271,7 @@ militaire des officiers qui les ont secondés, ne fût-ce que
 pendant quelques mois, — sans préjudice des faveurs
 exceptionnelles prodiguées antérieurement? De pareils errements sont contagieux. Aussi,
 M. Étienne ne devra-t-il pas s'étonner si les états de
-proposition qu'on lui soumet sont encombrés d'ofliciers
+proposition qu'on lui soumet sont encombrés d'officiers
 d'ordonnance, de membres des « grandes familles [p. 73] militaires et de « postards », transformés pour la circonstance en loyaux républicains.
 
 Mais quelle que soit sa bonne volonté, il restera
@@ -2309,7 +2309,7 @@ prétexte à récriminations et à commentaires, sinon à
 réclamations. Mais si un chef dépourvu de jugement ou
 de scrupules y regardera désormais à deux fois avant
 de faire passer indûment sur le dos de ses camarades
-un oflicier qui sert dans un régiment, il éprouve naturellement moins de gêne pour favoriser son officier
+un officier qui sert dans un régiment, il éprouve naturellement moins de gêne pour favoriser son officier
 d'ordonnance ou d'autres individualités isolées telles
 que des gens attachés à des services spéciaux ou à des
 états-majors.
@@ -2407,7 +2407,7 @@ influent que M. Étienne connaît bien: « Le charger
 d'une nouvelle mission? Mais je n'en vois pas d'autre à
 lui donner que de l'envoyer dans un régiment. C'est la
 seule qu'il n'ait encore jamais remplie. »
-Je m'empresse d'ajouter que ce ministre pince-sansrire n'a point mis sa menace à exécution. L'oflicier
+Je m'empresse d'ajouter que ce ministre pince-sansrire n'a point mis sa menace à exécution. L'officier
 ; a continué à éviter le régiment; il vient d'en être
 récompensé par un choix qui lui fait gagner des centaines de rangs sur les plus favorisés de ses camarades. Il n'est, d'ailleurs, pas breveté, et c'est cette absence du diplôme d'instruction militaire supérieure qui
 lui permettra, sans doute, par une anomalie singulière,

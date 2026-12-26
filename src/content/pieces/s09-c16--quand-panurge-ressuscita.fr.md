@@ -2562,7 +2562,7 @@ demeure mortuaire est d'une laideur plate et froide. Le
 paysage est resté poignant. Un propriétaire, dans
 l'espoir de quelque mince revenu, a tenté de planter
 quelques arbres, éparpillés sur la prairie, et qui remplacent ceux qu'avait plantés le grand homme, tranchés plus tard au pied, toujours pour gagner un peu
-d'argent. Mais le grand souflle des alizés, la brise perpétuelle qui vient du bout de la mer a courbé leurs
+d'argent. Mais le grand souffle des alizés, la brise perpétuelle qui vient du bout de la mer a courbé leurs
 branches et leurs troncs vers le sol; ils sont là, figés
 
 dans une attitude immuablement désespérée, battus

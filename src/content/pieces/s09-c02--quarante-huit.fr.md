@@ -174,7 +174,7 @@ Au commencement de mars, un homme se présente à
 
 [p. 35] Marie, ministre des Travaux publics. C'est un jeune ingénieur : il se nomme Emile Thomas ; il a un plan. Ce plan consiste à enrégimenter les ouvriers des Ateliers nationaux dans des cadres créés à l'imitation de la hiérarchie militaire : escouades, brigades, compagnies, etc. Emile Thomas entretient M. Marie de son projet; (i) et sans doute il plaît, car il est nommé directeur des Ateliers nationaux, Avec son système, il se flatte que les sans-travail admis dans les Ateliers nationaux, payés et soldés régulièrement, donc satisfaits, et solidement encadrés par des brigadiers et des lieutenants dont on sera sûr, formeront une armée gigantesque au service de l'ordre; on utilisera au besoin cette armée les jours d'émeute...
 
-A cet eflet, l'antagonisme est soigneusement attisé entre la Commission du Luxembourg et les Ateliers nationaux. Mais tous ces calculs sont déjoués. Au 1.5 mai, nombre d'ouvriers des Ateliers nationaux envahissent et violentent l'Assemblée, au lieu de la défendre. Puis la réconciliation s'opère entre la Commission du Luxembourg et les Ateliers nationaux.
+A cet effet, l'antagonisme est soigneusement attisé entre la Commission du Luxembourg et les Ateliers nationaux. Mais tous ces calculs sont déjoués. Au 1.5 mai, nombre d'ouvriers des Ateliers nationaux envahissent et violentent l'Assemblée, au lieu de la défendre. Puis la réconciliation s'opère entre la Commission du Luxembourg et les Ateliers nationaux.
 
 Dès lors, leur perte est résolue.
 
@@ -1934,7 +1934,7 @@ Le général Oudinot avait reçu l'ordre de ne marcher
 sur Rome que s'il avait la certitude d'y être bien accueilli; toutefois, il était autorisé à encourager « l'expression des vœux de la partie honnête de la population ».
 A Civita-Vecchia, le peuple du port fit fête aux soldats
 français. Le général conjectura que l'accueil serait le
-même, s'il allait occuper Rome. Il y envoya trois ofliciers.
+même, s'il allait occuper Rome. Il y envoya trois officiers.
 Ces officiers annoncèrent à Mazzini que la France
 venait pour réconcilier le peuple romain avec le Saint-
 Père. Mazzini, Saffi et Armellini, triumvirs, rendirent
@@ -3617,7 +3617,7 @@ cautionnement... et je suis obligé de renfermer là tous mes élans
 
 1 [p. 180] risques, — ou de rentrer sous le joug exclusif de l'ancienne presse à gros capital, — lourde machine qui
 pressure, mais que sa puissance même attache à l'ordre
-social où elle s'épanouit, — les intérêts eflrayés crient
+social où elle s'épanouit, — les intérêts effrayés crient
 enfin leurs préférences, et ces préférences sont des
 ordres. Le cautionnement décapitera la presse de
 révolution. Saisies, procès, condamnations élimineront en patience les quelques organes où se sera réfugié

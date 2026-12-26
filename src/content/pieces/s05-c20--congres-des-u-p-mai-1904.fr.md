@@ -29,7 +29,7 @@ des cahiers, 8, rue de la Sorbonne, rez-de-chaussée, À
 ; Paris, cinquième arrondissement; on recevra en
 octobre notre catalogue analytique sommaire; pour
 faire savoir à quelqu'un ce qui aura paru dans les cinq
-4 premières séries des cahiers, il suflit d'envoyer dès À
+4 premières séries des cahiers, il suffit d'envoyer dès À
 ! aujourd'hui à M. André Bourgeois le nom et l'adresse
 de la personne à qui on s'intéresse; avertir en même
 temps cette personne; elle recevra en octobre notre
@@ -2323,7 +2323,7 @@ populaires et non celles-ci pour exercer à l'apprentissage de la parole. Elles 
 encore à servir de tremplin à qui est impatient de se
 lancer dans la notoriété. Les arrivistes n'y sont pas à
 leur place; elles ont besoin de gens désintéressés, à qui
-il suflise, pour donner leur temps et leur peine, d'avoir
+il suffise, pour donner leur temps et leur peine, d'avoir
 conscience de leur devoir et de leur solidarité sociale.
 
 Les collaborations étant bénévoles, les conférenciers
@@ -3003,7 +3003,7 @@ et même facile, dans les Universités populaires, par des
 explications données avec chaque morceau ou pièce, de les
 rendre plus compréhensibles pour le public que ne le ferait
 une représentation réelle. La lecture de pièces à plusieurs
-voix peut donner de meilleurs résultats que des représentations de pièces organisées avec des moyens insuflisants.
+voix peut donner de meilleurs résultats que des représentations de pièces organisées avec des moyens insuffisants.
 Quant à la musique, on trouve, en s'en donnant la peine, des
 morceaux simples et intelligibles à tous, même dans les
 œuvres des musiciens passant pour les plus difficiles à

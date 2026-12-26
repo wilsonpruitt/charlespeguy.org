@@ -879,7 +879,7 @@ mon inexpérience à la rigueur scientifique de vos enseignements, devant d'autr
 de vos jugements si j'affronte les examens de la Faculté,
 j'ai le droit de vous demander quelques explications sur la
 façon dont le professeur compte interpréter, dans la pratique courante de son métier de professeur, les principes de
-sélection confessionnelle qu'il a aflirmés dans son programme électoral.
+sélection confessionnelle qu'il a affirmés dans son programme électoral.
 
 Le professeur d'économie politique nous dira--il sur
 quelles bases statistiques et scientifiques il compte établir
@@ -2162,8 +2162,8 @@ du soir, comme je passais place Saint-Jean, je vis soudain s'élancer l'un contr
 l'un tenait pour le S. U., à la grande fureur de l'autre.
 
 La foule s'émut, s'ébroua; un agent tira son sabre. Un
-oflicier de gardes civiques rétablit l'ordre en faisant
-empoigner les deux hommes. Mais ce fut un empoignement plein de civilité. Un seul agent suflit à cette tâche
+officier de gardes civiques rétablit l'ordre en faisant
+empoigner les deux hommes. Mais ce fut un empoignement plein de civilité. Un seul agent suffit à cette tâche
 il emmena par une rue obscure les deux champions qui
 “continuaient à se disputer péniblement comme deux
 acteurs qui improvisent tant bien que mal parce qu'on

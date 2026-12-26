@@ -2172,7 +2172,7 @@ trente où quarante pauvres diables en uniforme, pendant trois heures, qu'il y a
 Jibéraït ainsi, avait une après-midi par mois pour faire
 de son temps ce qui lui plaisait. À quatre heures il rentrait, et retrouvait là un répétiteur qui, frais et dispos,
 gardait les élèves en cour de récréation, tandis qu'Yves
-Le retournait vivement chez lui pour soufller un peu,;
+Le retournait vivement chez lui pour souffler un peu,;
 en prenant une tasse de thé; puis il revenait au collège
 à cinq heures pour la rentrée des élèves en étude. Tous
 les jeudis, qu'il fit ou non la promenade, il donnait deux
@@ -3494,7 +3494,7 @@ pourrions nous réunir qu'à deux régulièrement chaque
 semaine, la porte serait ouverte à tel autre membre de
 la Section qui serait libre. Il trouverait avec nous une
 question de vie qui l'intéresse.. Et cela ne nous empêcherait pas de nous préoccuper d'une grande séance
-générale par mois. Mais cette séance ne suflira pas à
+générale par mois. Mais cette séance ne suffira pas à
 elle seule. Il faut préférer au nombre des adhérents
 qu'elle pourra offrir, au bruit que ce nombre ne manquera pas de faire, le modeste et laborieux groupement
 hebdomadaire, où chacun pourra parler à des amis
@@ -3828,7 +3828,7 @@ avec une éducation inepte! Peut-être celle-là veut-elle
 de tout son cœur quelque vie plus vraie et est-elle lasse
 des jours bourgeois? — Voyez ce que vous pouvez faire.
 Puisqu'elle a lu les deux ou trois pages que j'ai envoyées:
-à l'Idée Nouvelle, vous pouvez lui aflirmer que ce n'est
+à l'Idée Nouvelle, vous pouvez lui affirmer que ce n'est
 pas là de la littérature, maïs bien de la vie; que si elle;
 trouve cette vie désirable, je suis tout prêt, sans l'avoir
 vue, à l'appeler pour la vivre avec moi...
@@ -5669,7 +5669,7 @@ le moins possible de ses secrets désirs, tandis qu'elle
 assoupirait dans la mélopée des prières et des cantiques
 ses aspirations les plus élevées.
 Celle-là aussi ne songera qu'à « tenir son rang » dans
-le monde! Et ma vie s'évanouirait à son souflle comme
+le monde! Et ma vie s'évanouirait à son souffle comme
 un duvet de pissenlit! À d'autres! — Madec haussa les
 épaules et descendit vers la ville.;
 
@@ -7583,7 +7583,7 @@ de renseignements sur les sentiments politiques d'une certaine catégorie de fon
 qu'elle se serait fort bien passée.
 Je ne considère pas non plus, et ici c'est plus grave, qu'il
 “convienne à la dignité humaine et à la nature des relations
-qui doivent exister entre frères d'armes, que des ofliciers -
+qui doivent exister entre frères d'armes, que des officiers -
 soient encouragés à enquêter sur leurs camarades et, à plus
 forte raison, sur leurs supérieurs hiérarchiques, soit dans
 leur personne, soit dans celle de leur femme ou de leurs

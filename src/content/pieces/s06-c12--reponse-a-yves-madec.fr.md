@@ -39,7 +39,7 @@ Je pense, avec vous, qu'une fois mai'ié, votre vie sera plus belle et plus plei
 
 inventions, et de travailler avec lui, s'il le veut, à quelque découverte nouvelle. Un homme en vaut un autre, ou, pour mieux dire, un homme utile en vaut un autre. Mais comme Arverne avait raison de vous le dire : vous voyez trop de crimes, et vous voulez trop de vertus.
 
-L'Université populaire, que vous deviez ouvrir dans le mois de votre arrivée, la fonderez-vous jamais ? C'est un nom bien pompeux, pour un gros bourg comme Villetaupier (4.885 habitants) et je me suis laissé dire qu'en des villes plus importantes il avait fallu fermer, parce que les auditem'S manquaient, encore plus que les professeurs. Il est si diflicile de faire un peu de bien !
+L'Université populaire, que vous deviez ouvrir dans le mois de votre arrivée, la fonderez-vous jamais ? C'est un nom bien pompeux, pour un gros bourg comme Villetaupier (4.885 habitants) et je me suis laissé dire qu'en des villes plus importantes il avait fallu fermer, parce que les auditem'S manquaient, encore plus que les professeurs. Il est si difficile de faire un peu de bien !
 
 Voyez la Ligue des Droits de l'Homme. Elle est comme toutes les institutions humaines : il s'y fait beaucoup de bruit pour un j)eu de besogne. De quoi vous plaignez-vous poui'tant, si la besogne reste, lorsque le bruit s'est tu? Quand le moulin a bien agité ses ailes, c'est quelque chose que le sac de farine qu'il a produit.
 

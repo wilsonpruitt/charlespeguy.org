@@ -5570,7 +5570,7 @@ D'autant plus filiale, d'autant plus comme personnelle,
 n. d'autant plus jalousement gardée. Je me sentais dans
 son affection un peu frère en pensée de Dreyfus, frère
 en affection, et cela me gênait beaucoup. Nous étions
-là. Nous étions des hommes. Le même souflle nous
+là. Nous étions des hommes. Le même souffle nous
 courbait, qui courba les peuples antiques. Le même
 problème nous soulevait, qui souleva les peuples
 antiques. Ce problème, cet anxieux problème de la

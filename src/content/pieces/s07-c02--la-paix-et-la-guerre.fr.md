@@ -326,7 +326,7 @@ tempérer la sévérité des règlements par des conseils
 [p. 11] paternels, d'exercer sur la conduite morale de ses
 hommes une surveillance incessante, de leur enseigner
 l'amour de la patrie, de la justice et de la vérité, par
-des exemples, mis à la portée des plus simples, cet oflicier mérite l'estime et le respect de tous; et ce n'est pas;
+des exemples, mis à la portée des plus simples, cet officier mérite l'estime et le respect de tous; et ce n'est pas;
 là un métier banal et méprisable.
 
 Quant au soldat, il devient un élève, et rien de plus.
@@ -543,7 +543,7 @@ ceux de l'esprit pacifique.
 VII
 
 Pourtant être pacifique ne veut pas dire manquer
-de courage. Voilà une vérité qu'il suflit d'énoncer,
+de courage. Voilà une vérité qu'il suffit d'énoncer,
 sans qu'il soit nécessaire d'en faire la preuve. Une
 
 [p. 18] nation agressive et belliqueuse, toute armée pour la
@@ -1531,7 +1531,7 @@ régime du droit entre les nations, comme il existe déjà
 entre les individus.
 Je ne peux faire ici l'histoire diplomatique de ce grand
 mouvement pacifique dont la conférence de la paix, à la
-Haye, a été le point de départ. Il me suflira d'indiquer
+Haye, a été le point de départ. Il me suffira d'indiquer
 ici qu'il a été tellement rapide, tellement inespéré, que
 nous avons le droit de concevoir pour un avenir très
 approché de plus grands progrès encore.

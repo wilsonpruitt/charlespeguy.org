@@ -308,7 +308,7 @@ posées. L''objection de l'homme au sens droit n'atteint
 [p. 11] pas ce Théophraste: « Nous ne disons pas que l'absolu
 de la raison sera atteint par l'humanité; nous disons
 qu'il sera atteint par quelque chose d'analogue à lhumanité. Des milliers d'essais se sont déjà produits, des
-milliers se produiront; il suflit qu'il y en ait un qui réussisse. Les forces de la Terre, comme vous l'avez très
+milliers se produiront; il suffit qu'il y en ait un qui réussisse. Les forces de la Terre, comme vous l'avez très
 bien dit, sont finies. » Et il recommence. Et encore: « Du
 reste, peu importe. Il est très possible que la Terre
 manque à son devoir ou sorte des conditions viables
@@ -436,7 +436,7 @@ universités populaires. Il avait encore dit: « Qu'importe
 que les millions d'êtres bornés qui couvrent la planète
 ignorent la vérité ou la nient, pourvu que les intelligents la voient et l'adorent? » Nous avons connu, depuis, combien il importe que quarante millions de simples citoyens n'ignorent pas et ne nient pas la vérité,
 non seulement la vérité scientifique, mais aussi la vérité historique — pour Théoctiste surtout la vérité historique est partie inséparable de la vérité scientifique —
-nous avons connu qu'il ne suflit pas que quelques intelligents la voient; nous avons renoncé à toute adoration, même à l'adoration de la vérité. Tout se tient ici.
+nous avons connu qu'il ne suffit pas que quelques intelligents la voient; nous avons renoncé à toute adoration, même à l'adoration de la vérité. Tout se tient ici.
 Parce que Théophraste et parce que Théoctiste n'ont
 [p. 16] pas imaginé l'affaire Dreyfus, ils prononcent des paroles défavorables à ce grand mouvement salubre des
 universités populaires. Comme leurs propos sont éloignés de cette heureuse, de cette saine allocution

@@ -764,7 +764,7 @@ autant de socialismes que de races, et M. G.Le Bon (1)
 
 - s'est efforcé de mettre en lumière les grandes différences
 qui existent, à ce point de vue, entre les Latins et les
-Anglo-Saxons; son étude est insuflisante, parce qu'elle
+Anglo-Saxons; son étude est insuffisante, parce qu'elle
 
 (1) G. Le Bon. — Psychologie du socialisme.
 
@@ -1185,7 +1185,7 @@ pareil nombre de terrassiers parisiens ont provoqué
 deux grandes grèves qui ont compris, la première, huit
 mille ouvriers et la seconde, quinze mille. Ce n'est pas
 sans raison que de pareils phénomènes sont rapprochés
-(par l'Oflice du travail lui-même) de ceux qu'on observe
+(par l'Office du travail lui-même) de ceux qu'on observe
 en matière électorale; les masses suivent des groupes
 peu nombreux unis autour de comités. D'après la doctrine officielle, Le syndicat est une coalition permanente,
 (1) Office du travail. — Les associations professionnèlles; tome
@@ -1884,7 +1884,7 @@ des bateaux de guerre russes, des bateaux de commerce
 russes, allemands et japonais.
 
 Même animation à terre: des fonctionnaires en uniforme,
-d'une tenue très soignée, des ofliciers, des soldats, des
+d'une tenue très soignée, des officiers, des soldats, des
 moujiks en chemise rouge, très sales, des femmes russes
 aux yeux clairs, des Chinois, des Japonais, des Japonaises,
 des Coréens. C'est un étrange grouillement cosmopolite, un
@@ -2003,7 +2003,7 @@ série. Justement parce que nous marchons, et que nous
 
 grandissons, il nous faut un fonds de roulement, et
 même un fonds de croissance. Les mois où nous
-sommes entrés sont particulièrement difliciles. Tout
+sommes entrés sont particulièrement difficiles. Tout
 l'argent de la propagande file au cabotinage électoral.
 Cette ruée de tout un peuple dans le mensonge et dans
 l'outrance nous fait plus de tort que je ne m'y attendais. Puis viendra la gueule de bois nationale, triste

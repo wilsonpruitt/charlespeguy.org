@@ -468,7 +468,7 @@ un citoyen conférencier. Par un malheureux hasard la
 plupart des citoyens conférenciers sont des citoyens
 intellectuels. Par un non moins malheureux hasard la
 plupart des citoyens intellectuels ne sont pas des citoyens guesdistes. Ils sont contaminés. Il fallait imaginer un conférencier qui ne fût pas intellectuel, inventer un intellectuel qui ne fût pas non guesdiste. Il
-n'y en avait qu'un, celui qui est ofliciellement l'intellectuel du Parti, chargé de penser pour tous les [p. 16] camarades, celui qui est intellectuel et qui ne l'est pas, celui
+n'y en avait qu'un, celui qui est officiellement l'intellectuel du Parti, chargé de penser pour tous les [p. 16] camarades, celui qui est intellectuel et qui ne l'est pas, celui
 dont on dit fièrement: C'est un intellectuel, celui-là, mais
 ce n'est pas un intellectuel comme vous: j'ai nommé
 le citoyen Lafargue. Et naturellement on choisit pour
@@ -1077,7 +1077,7 @@ de ce qu'on peut nommer des forces-tampons, qui sont en
 même temps destinées à atténuer les effets de la démocratie.
 
 Ces forces-tampons, systématiquement développées et cajolées, sont, en premier lieu, le cléricalisme, le militarisme
-et le chauvinisme, cette caricature du patriotisme, une Trinité réactionnaire qui suflirait à étrangler ou tout au moins
+et le chauvinisme, cette caricature du patriotisme, une Trinité réactionnaire qui suffirait à étrangler ou tout au moins
 à fausser la démocratie et à faire déchoir la nation, si la
 domination bourgeoise n'était condamnée par sa nature
 même à faire grandir malgré elle la force la plus sûre et la
@@ -1157,7 +1157,7 @@ cléricale et la démocratie, et d'avoir ainsi fait pencher la
 balance du côté de la démocratie.
 En ce qui concerne la portée générale ou internationale
 
-de votre première question, il suflit de rappeler que Marx
+de votre première question, il suffit de rappeler que Marx
 
 et Engels, les premiers théoriciens de la lutte de classe du
 prolétariat, ont recommandé dans le Manifeste du Parti

@@ -335,7 +335,7 @@ de monde, mon pauv' cher monsieur, et j'ai tant d'ouvrage!
 
 Il gémissait, trouvant au fond de son gosier des
 inflexions hypocritement pleurardes pour déplorer son
-insuflisance à faire toute cette besogne.
+insuffisance à faire toute cette besogne.
 
 Alors le maire le prit subitement de très haut, et
 d'une voix que gagnait la colère, parla de procès-verbal,
@@ -996,7 +996,7 @@ vieux portaient des paniers d'osier, serrant contre leur
 
 poitrine des riflards de cotonnade verte d'une grosseur
 démesurée. Des vieilles au profil anguleux traînaient
-des marmots qui soufllaient à tue-tête dans des trompettes.
+des marmots qui soufflaient à tue-tête dans des trompettes.
 
 Le vieux Matouillot grattait le sol du bout de son|},
 
@@ -1748,7 +1748,7 @@ succédaient aux jours radieux; le soleil se levant à la
 
 [p. 65] même place incendiait le ciel: il faisait bon marcher
 pieds nus dans la poussière tiède des routes. Les soirs
-des souflles frais pénétraient dans la roulotte, apportant
+des souffles frais pénétraient dans la roulotte, apportant
 l'odeur confondue des myrtilles et des brins de bruyère
 chauffés de soleil, et, par les trous de la toile, on voyait
 dans le ciel noir l'immense braisillement des étoiles.
@@ -1829,7 +1829,7 @@ et décharnés haletaient comme un soufflet de forge, et
 chaque respiration profonde faisait saillir le cercle de
 ses côtes. L'air était si froid qu'une vapeur tiède sortait de ses naseaux, comme une fumée.
 
-Soudain, de grands souflles de rafale passèrent, violents et déchaînés. Les dernières feuilles des grands
+Soudain, de grands souffles de rafale passèrent, violents et déchaînés. Les dernières feuilles des grands
 peupliers s'abattirent, en tourbillonnant, dans un champ
 
 voisin, comme un vol d'oiseaux blessés; et l'averse
@@ -2045,7 +2045,7 @@ martelait ses osiers à tour de bras.
 Anxieuse, la femme, de temps à autre, allait passer
 sa tête sous le rideau fermant l'avant de la roulotte.
 Rien ne bougeait dans la maison de toile dont la blancheur grelottante palpitait vaguement dans la nuit: on
-n'entendait que le souflle paisible de l'enfant endormi.
+n'entendait que le souffle paisible de l'enfant endormi.
 
 Délivrée de ses harnais, la haridelle s'était mise à
 paître l'herbe rare qui poussait le long des talus. Ses
@@ -2127,7 +2127,7 @@ le livre de la misère.
 [p. 76] la marque hideuse de son étreinte. Le visage rouge et
 brûlant de fièvre, il haletait parfois faiblement, comme
 si la vie allait lui manquer soudainement, avec le
-souflle. On sentait très bien qu'elle ne tenait plus qu'à
+souffle. On sentait très bien qu'elle ne tenait plus qu'à
 un fil; et il semblait à tout moment que ce fil allait se
 casser. Et toujours ces accès de toux rauque, déchirante et convulsive qui lui reprenaient: alors sa face
 devenait toute bleue et ses yeux pleins d'eau, noyés
@@ -2177,7 +2177,7 @@ chose innommable qui broie les êtres, suce leur sang,
 inflige à leur corps des déformations savantes et grotesques, et choisit les plus jeunes pour ses festins de
 chair, pour ses horribles hécatombes. Ils sentaient
 vaguement son allure de bête sournoise et traîtresse,
-rôdant autour de la roulotte, guettant sa proie et attendant son heure. Elle venait jusqu'à eux avec la palpitation de ces souflles glacés, qui s'insinuaient sous la
+rôdant autour de la roulotte, guettant sa proie et attendant son heure. Elle venait jusqu'à eux avec la palpitation de ces souffles glacés, qui s'insinuaient sous la
 toile flottante. On eût dit qu'elle collait son museau
 aux fentes des planches vermoulues, et qu'elle flairait
 et reniflait d'aise, appâtée par l'odeur de la chair jeune
@@ -2332,7 +2332,7 @@ moins abandonné dans la détresse sans nom qui l'affolait
 tout à l'heure.
 
 Quand ils furent arrivés à la roulotte, l'enfant n'avait
-plus que le souffle: un souflle frêle, hésitant, qui sortait avec peine de ses lèvres violettes.
+plus que le souffle: un souffle frêle, hésitant, qui sortait avec peine de ses lèvres violettes.
 
 Alors le vieux paysan conseilla d'aller chercher un docteur, dont il donna le nom, dans un bourg voisin à peine
 distant de deux kilomètres: il fallait gravir la pente
@@ -2423,7 +2423,7 @@ la mère poussait un hurlement de bête.
 Une vague blancheur s'étendait dans le ciel vers
 l'Orient.
 
-Le soleil se leva, montrant à l'horizon une face rutilante et bouflie, qui s'éborgnait aux arbres lointains sur
+Le soleil se leva, montrant à l'horizon une face rutilante et bouffie, qui s'éborgnait aux arbres lointains sur
 la côte. En un instant la nuit s'évanouit, dissipée sur
 l'étendue des terres en lambeaux d'ombre frissonnante,
 se repliant mollement au fond des vallons, emportant
@@ -2746,7 +2746,7 @@ devait s'abîmer le monde.
 
 L'air retombait moite, immobile, pâmé et la chaleur
 était suffocante. Le soir venait: pourtant on ne sentait
-passer aucun de ces souflles frais, qu'on boit longuement, et qui sont la respiration de la terre heureuse
+passer aucun de ces souffles frais, qu'on boit longuement, et qui sont la respiration de la terre heureuse
 après l'accablement des jours.
 
 On se hâtait dans l'incertitude du temps et dans la
@@ -2827,7 +2827,7 @@ Aux angles des rues, il y avait aussi des fétus de paille
 
 et des brins de papier qui tourbillonnaient dans les.
 
-souflles courts qui passaient au ras du sol.
+souffles courts qui passaient au ras du sol.
 
 Elle maugréa lentement, en secouant la tête:
 
@@ -3119,7 +3119,7 @@ Elle s'était refait une autre vie, courageusement.
 Alors elle se dit à part elle que l'homme peut-être
 mentait, qu'il avait appris cette chose et qu'il en profitait
 pour leur tirer de l'argent. Elle l'épia pendant un
-instant, les yeux tendus, retenant son souflle, pareille
+instant, les yeux tendus, retenant son souffle, pareille
 à une bête aux aguets. Tout son être concentré dans
 son regard aigu fouillait désespérément la face pensive de ce visiteur, pour surprendre son secret.:
 , Assis sur sa chaise, les mains croisées sur ses genoux,
@@ -3703,7 +3703,7 @@ rossignolement des pinsons et des fauvettes. Des vieillards venaient déplorer t
 leurs cheveux blancs par des sentinelles allemandes
 qui brisaient leur violon, parce qu'ils avaient fait
 chanter la Marseillaise aux échos des vallons. Des
-souflles ardents passaient, qui faisaient onduler les blés
+souffles ardents passaient, qui faisaient onduler les blés
 d'or et déployaient tout grands aux soleils de la
 revanche les plis soyeux des drapeaux. Les titres à eux
 seuls formaient une pittoresque litanie: je lui demandais souvent de les répéter, pris d'une sorte d'attendrissement et de vertige devant la profondeur béante
@@ -3741,7 +3741,7 @@ Tous les jours on relevait des sentinelles gelées, raidies, la moustache blanch
 leurs mains crispées le mousqueton, dont les garnitures
 de cuivre leur avaient brûlé les doigts.
 
-Nous n'osions pas sortir à cause des sous-ofliciers
+Nous n'osions pas sortir à cause des sous-officiers
 qui trouvaient drôle de nous arrêter au poste, et de nous
 commander des demi-tours successifs, en blaguant
 ingénieusement des détails de notre équipement. Ils
@@ -4403,7 +4403,7 @@ dont les flammes tremblantes jetaient un éclat faux et
 cru sous le grand jour.
 
 [p. 149] Mais l'aumônier était arrivé: un vieux tout blanc
-qui se mit à oflicier avec lenteur.
+qui se mit à officier avec lenteur.
 
 Tout au fond de la chapelle, dans une tribune, au-dessus de nos têtes, un harmonium geignait: une
 musique pleurarde et essoufflée sortait péniblement
@@ -5047,7 +5047,7 @@ moellons. L'herbe, déjà haute et mouillée de rosée,
 trempait leurs pieds, à travers leurs chaussures percées
 de trous. Des peupliers se dressaient au loin, comme
 des formes menaçantes. Ils longeaient parfois des herbages, où des bœufs couchés ruminaient paisiblement
-et soufllaient bruyamment de peur à leur approche.
+et soufflaient bruyamment de peur à leur approche.
 
 Ouf! cette fois, ils étaient arrivés à la bonne place.
 C'était un coin d'eaux vives sous un petit pertuis fermé
@@ -5554,7 +5554,7 @@ casse.
 Alors l'homme de garde qui flânait dans le poste,
 
 [p. 191] occupé à déchiffrer les pancartes qui ornent les murs,
-aflirma :
+affirma :
 
 — Y a pas de pétard. J'ai vu Cri-Cri repasser depuis plus d'une demi-heure. Y s'tirait des flûtes, rapport à
 sa bourgeoise qui doit l'attendre.
@@ -5570,7 +5570,7 @@ Yagde alla s'asseoir dans la cour.
 Il y avait dans un coin un amoncellement de couvertures et de couvre-pieds de laine brune, qu'on distribuait aux hommes punis, pour s'envelopper pendant les
 nuits d'hiver. Yagde s'y installa paresseusement, son
 grand corps recroquevillé, ses mains nouées autour de
-ses genoux. Il soufllait d'aise et de contentement,
+ses genoux. Il soufflait d'aise et de contentement,
 savourant dans la vie de misère le charme d'un moment
 d'oubli, si doux après les journées d'emprisonnement et
 de solitude. Ses paupières flétries, éblouies par le grand
@@ -5928,7 +5928,7 @@ vague s'étendait dans l'ombre, il poussa un juron:
 
 Soudain ses regards tombèrent sur un objet étrange,
 insolite, qui se pavanait sur une chaise au pied du
-lit. C'était un képi d'oflicier, un képi tout neuf, de drap
+lit. C'était un képi d'officier, un képi tout neuf, de drap
 brillant, aux galons d'or fin, qui arrondissait sa coiffe
 brillante et jetait dans un -rai de lumière filtrant
 entre les rideaux le miroitement de sa visière vernie.

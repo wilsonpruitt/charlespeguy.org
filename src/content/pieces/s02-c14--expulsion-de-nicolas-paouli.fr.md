@@ -172,7 +172,7 @@ son dévouement, devient l'agent du tsarisme dans sa lutte
 contre notre parti.
 
 Pour vous, n'est-ce pas, citoyen Jaurès, ce sont des bagatelles dont il ne faut même pas s'occuper. Et, en effet, la
-Petite République ne souflle jamais mot sur les décorations
+Petite République ne souffle jamais mot sur les décorations
 que le « citoyen ministre » accepte des mains de tous les
 tyrans. M. Millerand remplit une haute mission historique,
 

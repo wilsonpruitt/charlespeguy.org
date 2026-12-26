@@ -189,7 +189,7 @@ plupart des métiers seront sans cesse ouverts à tous,
 parce qu'il y aura beaucoup moins de fausses vocations, parce qu'il n'y aura point de vocations forcées, parce que les vies mal engagées ne le seront
 point sans retour possible. Enfin si, dans une cité
 où trois ou quatre heures au plus d'un travail facile
-sufliront pour assurer la vie quotidienne, si, dans
+suffiront pour assurer la vie quotidienne, si, dans
 une telle cité, il se trouve encore des paresseux
 qui refusent toute espèce de travail, ces malades ne
 mourront pas de faim dans une cité qui sera aussi
@@ -287,7 +287,7 @@ plan qui manque le moins.
 
 Pour le réaliser il fallait un personnel et un matériel,
 un personnel qui fournît le matériel. Cinq cents personnes et cinq cent mille francs suffisaient, d'autant
-que les cinq cents personnes seraient des collaborateurs eflicaces, d'autant que les cinq cent mille francs
+que les cinq cents personnes seraient des collaborateurs efficaces, d'autant que les cinq cent mille francs
 seraient rafraîchis par des souscriptions régulièrement
 affluentes. Et dix ans suffisaient pour la préparation.
 
@@ -356,7 +356,7 @@ ans.
 
 Le remède vint. Pour donner à l'institution commune
 la surface de base qui lui manquait, il fallait un comité.
-Seul je ne présentais pas une suflisante garantie. Mais
+Seul je ne présentais pas une suffisante garantie. Mais
 un comité garantirait l'institution auprès des personnes
 éloignées. Ce comité ferait la mutation de confiance, la
 mutation de la confiance, la transmission de confiance
@@ -529,7 +529,7 @@ de la justice et la manifestation de la vérité, mais la
 plupart commencèrent à préférer l'action, la puissance,
 la réalisation même et la manifestation. Les premiers,
 Picquart, Zola continuèrent comme ils pouvaient leurs
-véritables métiers. Picquart est encore un oflicier qui
+véritables métiers. Picquart est encore un officier qui
 demande à passer en conseil de guerre. Zola est encore
 
 [p. 30] ce qu'il était, un romancier, et un citoyen libre. Mais la

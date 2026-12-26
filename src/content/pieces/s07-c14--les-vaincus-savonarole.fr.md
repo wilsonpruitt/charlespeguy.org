@@ -1068,7 +1068,7 @@ FRANÇOISE
 Vous excellez dans l'art des songes... D'où vous viennent-ils?
 
 SANDRO  
-Que sais-je?... J'ai fait des voyages... Il suflit de savoir ouvrir les yeux... Si les hommes n'étaient pas aveugles, ils se promèneraient les mains jointes!... une simple rue de Florence est pleine de vivants tableaux... Je ne suis pas le seul en Italie qui voie la beauté, qui la cherche... Depuis que les [p. 52] marbres antiques sont découverts, de ville en ville c'est une fièvre qui se gagne... Les Anciens, quoi qu'en disent les cuistres, n'ont pas tout épuisé... ils sont très grands, mais il reste d'autres merveilles... Si vous saviez combien de jeunes hommes, à Mantoue, à Rome, à Ferrare!... — Vous ne m'entendez plus... A quoi songez-vous?
+Que sais-je?... J'ai fait des voyages... Il suffit de savoir ouvrir les yeux... Si les hommes n'étaient pas aveugles, ils se promèneraient les mains jointes!... une simple rue de Florence est pleine de vivants tableaux... Je ne suis pas le seul en Italie qui voie la beauté, qui la cherche... Depuis que les [p. 52] marbres antiques sont découverts, de ville en ville c'est une fièvre qui se gagne... Les Anciens, quoi qu'en disent les cuistres, n'ont pas tout épuisé... ils sont très grands, mais il reste d'autres merveilles... Si vous saviez combien de jeunes hommes, à Mantoue, à Rome, à Ferrare!... — Vous ne m'entendez plus... A quoi songez-vous?
 
 FRANÇOISE  
 C'est étrange... Quand vous me parlez, cela me rappelle autre chose... Oh! tout autre chose, et pourtant... Cela me rappelle mes premières surprises en écoutant le frère Savonarole... Il m'ouvrait aussi un vaste monde, mais loin, bien loin de moi... un ciel...

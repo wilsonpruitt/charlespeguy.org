@@ -1442,7 +1442,7 @@ Mais, malgré qu'elle en eût, les jours suivants elle
 fut reprise de languitude, tourmentée par le mal du
 pays. Cela lui venait surtout le matin, dans son lit, où,
 leur installation terminée, elle s'oubliait à paresser,
-fatiguée par sa grossesse diflicile, pendant que Jean
+fatiguée par sa grossesse difficile, pendant que Jean
 s'occupait de ses élèves et surveillait Rose et Paul,
 jouant dans le jardin.
 Son état souffrant la prédisposait à ces accès de
@@ -1509,7 +1509,7 @@ Mais, malgré qu'elle en eût, les jours suivants elle
 fut reprise de languitude, tourmentée par le mal du
 pays. Cela lui venait surtout le matin, dans son lit, où,
 leur installation terminée, elle s'oubliait à paresser,
-fatiguée par sa grossesse diflicile, pendant que Jean
+fatiguée par sa grossesse difficile, pendant que Jean
 s'occupait de ses élèves et surveillait Rose et Paul,
 jouant dans le jardin.
 
@@ -1727,7 +1727,7 @@ Le médecin prescrivit un régime réconfortant, partant
 
 [p. 48] très coûteux, et un repos complet. Aussi, à la fin du mois,
 Jean s'aperçut-il que son traitement de cent francs
-ne lui suflirait pas à se liquider. Un monceau de notes
+ne lui suffirait pas à se liquider. Un monceau de notes
 s'étaient entassées chez lui. Pour ne pas rester entièrement sans le sou, il paya les dettes criardes et attendit
 pour les autres, forcément. Son bon cœur l'empêcha de
 récriminer contre le sort. Il se mit à aimer et à bercer
@@ -2294,7 +2294,7 @@ avoir une grosse somme... Seule, la vente de la terre
 nous tirerait d'affaire et elle ne veut pas, elle ne voudra
 jamais.
 — Alors, que ferons-nous? — sanglota Louise. Jean
-eut un geste vague de désespérance et souflla la
+eut un geste vague de désespérance et souffla la
 lumière.
 Dans la chambre voisine, l'aveugle couchée continuait
 à se lamenter; mais sa voix était couverte par les mille
@@ -2344,7 +2344,7 @@ pourtant, dissimulant tout par crainte d'attirer l'attention, d'être remarqué 
 Puis, à Maleval, c'étaient des calculs infinis pour parvenir à satisfaire les créanciers. Il s'ingéniait à cela,
 consultait ses carnets, additionnait, soustrayait, noircissant des bouts de papier pour en arriver toujours
 à celte constatation désespérante, que les ressources dont
-il disposait ne lui sufliraient pas. Alors il se décidait
+il disposait ne lui suffiraient pas. Alors il se décidait
 à payer là une note trop en retard, à donner ici un
 acompte, après quoi il restait comme auparavant les
 mains vides et était obligé de se rendetter, de rouvrir les
@@ -2361,7 +2361,7 @@ volonté, en dépit de son travail acharné dans la maison,
 ses charges étaient trop nombreuses, trop lourdes, et
 ses dépenses, hélas! ne diminuaient point.
 
-[p. 68] A cause de Louise éternellement souflrante, de sa
+[p. 68] A cause de Louise éternellement souffrante, de sa
 mère aveugle et encombrante, des deux bessonnes surtout, il était forcé de recourir, au moins deux ou trois
 fois par semaine, aux services d'une femme de ménage,
 qui, ces jours-là, lui prenait la moitié des trois francs
@@ -2612,7 +2612,7 @@ Aprement et non sans haine, il se mit à envier le
 sort des plus heureux que lui, de ces riches qui, dans”
 la douceur de cette après-midi, avant-courrière du
 printemps, se pavanaient dans leurs voitures et frôlaient sa misère, de ces riches, indifférents à la pau-« vreté de tant de milliers d'êtres, leurs semblables, de“
-ces favorisés, dont une seule prodigalité aurait sufli
+ces favorisés, dont une seule prodigalité aurait suffi
 pour lui assurer la tranquillité, qu'il avait perdue.
 
 XI
@@ -2690,7 +2690,7 @@ Deux jours passent. Le cœur dilaté d'espoir, il attend
 patiemment une réponse. Assis auprès de Louise, que
 son assurance gagne, ils se concertent, font des plans;
 règlent d'avance l'emploi de la somme. Quatre cents
-francs sufliront largement pour éteindre toutes les dettes
+francs suffiront largement pour éteindre toutes les dettes
 et renouveler vêtements et chaussures. Le reliquat
 constituera une réserve précieuse de cent francs pour
 l'achat du vin de quinquina, des ferrugineux, et
@@ -3151,7 +3151,7 @@ avoir gaspillé, après nous avoir promis le Pactole. Pas
 [p. 93] de crédits, le budget est en déficit; plus de retraites, et
 partant de rares promotions... Les Chambres ne veulent
 
-rien voter, faute de recettes suflisantes, voilà ce qu'on
+rien voter, faute de recettes suffisantes, voilà ce qu'on
 nous corne aux oreilles quand nous réclamons... Oui
 
 trop d'inégalité.. L'administration n'a plus le sou et
@@ -3497,7 +3497,7 @@ presque tous en avaient le cœur serré.
 Chacun respira librement, comme soulagé, quand le
 pauvre hère, ayant achevé sa leçon vaille que vaille en?
 un quart d'heure, regagna sa place, où il s'écroula,
-cachant sa tête dans ses mains, écrasé par son insuflisance et par la honte publique qui rejaillissait sur lui
+cachant sa tête dans ses mains, écrasé par son insuffisance et par la honte publique qui rejaillissait sur lui
 et obscurcissait davantage son avenir déjà si sombre.
 Son doigt essuya une larme rebelle; dans un découragement affreux, il n''éprouvait plus que le besoin d'être
 loin, très loin, le besoin de pleurer, de pleurer sans
@@ -3589,7 +3589,7 @@ choses sortirait-il encore de cette matinée néfaste?
 Toute espérance lui ferait-elle faillite dans l'avenir? Et
 il se voyait mal noté, confiné sa vie entière dans de
 petits postes, sans avancement et, à cause de ses dettes
-criardes et de son traitement insuflisant, toujours en
+criardes et de son traitement insuffisant, toujours en
 proie à cette éternelle misère dont pâtissaient les siens.
 Pauvre loque humaine, il ruminait ces décourageantes
 pensées et suivait machinalement ses collègues, sans
@@ -3802,9 +3802,9 @@ N'était-il pas un paysan comme les autres? Aujourd'hui,
 non. Il doit vivre autrement; on lui demande de la
 tenue; il est devenu une sorte de petit bourgeois, en
 apparence, n'ayant qu'un traitement fixe de plus en
-plus insuflisant, car tout renchérit même dans les villages les plus reculés, car, à part le secrétariat de la
+plus insuffisant, car tout renchérit même dans les villages les plus reculés, car, à part le secrétariat de la
 mairie parfois, il n'a point d'autres ressources que ses,
-mille francs, car, ofliciellement, il ne peut accepter
+mille francs, car, officiellement, il ne peut accepter
 aucun cadeau. S'il est sans ressources du côté de ses
 parents, si sa femme n'a point eu de dot, si des charges
 [p. 114] de famille l'écrasent, que fera-t-il? Et pourtant,
@@ -3883,7 +3883,7 @@ plaintes s'éternisèrent; plus acariâtre de jour en jour,
 elle bougonnait sans cesse contre le temps et contre les
 enfants. Louise, très irritable de son côté, se fâcha à la.
 longue; la mésintelligence des deux femmes s'accrut,
-S'aflirma. Coup sur coup, des scènes violentes éclatèrent
+S'affirma. Coup sur coup, des scènes violentes éclatèrent
 entre elles. Réciproquement, elles se jetaient à la tête
 les plus grossières insultes, se menaçant presque de la
 voix et du geste. A leurs cris Jean, abandonnant ses
@@ -4032,7 +4032,7 @@ débarras pour mon pauvre enfant qui se tue pour toi!
 
 Ces mots exaspèrent Louise; elle s'avance vers
 l''aveugle qui semble la défier. Pâle comme une morte,
-la voix sifllante, elle lui crie, à mots entrecoupés
+la voix sifflante, elle lui crie, à mots entrecoupés
 
 — Non, je ne m'en irai pas... je suis ici chez moi...
 Ah! vous m'accusez de vouloir vous voler. Eh bien!
@@ -4346,7 +4346,7 @@ deux ils étaient là... Ils veulent me voler mes derniers
 sous. Sortez, sortez!.… Allez-vous-en!.…..allez-vous-en!.…
 mauvais, mauvais, mauvais. !
 Caussette écume; heureusement sa voix s'affaiblit, À
-s'étrangle et ne peut s'entendre du logement de l'institutrice. À bout de souflle, la vieille femme se tait enfin
+s'étrangle et ne peut s'entendre du logement de l'institutrice. À bout de souffle, la vieille femme se tait enfin
 et s'étale de tout son long, dans une syncope. Vite, Jean
 la recouche: elle est glacée et un tremblement convulsif l'agite des pieds à la tête.
 
@@ -4359,7 +4359,7 @@ avec tant de peine depuis qu'avant la mort de son mari
 on l'avait dépouillée de son bien.
 
 Le lendemain, elle mourut. Elle n'avait pas repris
-connaissance. Jusqu'à son dernier souflle, toujours
+connaissance. Jusqu'à son dernier souffle, toujours
 délirante, elle vomit des blasphèmes et des malédictions sur tous les siens, poursuivie même dans son
 agonie par la torturante vision de son fils lui arrachant son argent. Enfin le mouvement de ses lèvres
 convulsées et frangées d'écume sanguinolente s'arrêta
@@ -4683,7 +4683,7 @@ par amour-propre, nouer aucune relation suivie avec
 qui que ce fût. Il se bornait, comme tout le monde d'ailleurs sans exception, à saluer poliment l'abbé Clozel,
 lorsque le hasard le plaçait sur sa route. De son côté,
 le vieux prêtre respectait le quant-à-soi et l'isolement
-volontaire de Coste, dont il connaissait, par mademoiselle Bonniol, familière de la cure, le dévouement silencieux et la vie humble et diflicile, tous mérites qui
+volontaire de Coste, dont il connaissait, par mademoiselle Bonniol, familière de la cure, le dévouement silencieux et la vie humble et difficile, tous mérites qui
 n'étaient pas faits pour aliéner à l'instituteur la sympathie secrète du simple et charitable curé.
 C'est pourquoi l'entrevue des deux hommes fut, dès
 l'abord, très cordiale. Dès en entrant, Coste exposa le
@@ -4737,7 +4737,7 @@ partagions l'estime qu'elle a pour vous et pour madame Coste...
 
 Jean rougit et détourna la conversation. Ils causèrent
 alors de leur situation, de leurs maigres ressources, de
-leur vie humble et diflicile, ainsi que de Maleval et de
+leur vie humble et difficile, ainsi que de Maleval et de
 ses habitants. Peu à peu, ils devenaient plus confiants,
 plus amis et jouissaient de lintimité qu'avait pris leur
 entretien.
@@ -4838,7 +4838,7 @@ d'envoyer chaque jour les enfants ou la femme de
 ménage et de passer à la fin du mois pour régler. Nous
 garderons donc cette réserve. Toi, tu vas te soigner,
 tu guériras et nous pourrons ainsi congédier la femme
-de ménage. Alors mon traitement suflira, sois sans
+de ménage. Alors mon traitement suffira, sois sans
 crainte.
 Que répondre à cela? Louise d'ailleurs s'était peu à
 peu désintéressée du ménage: elle laissait, par suite
@@ -4978,7 +4978,7 @@ voulait lui faire peur pour échauffer son zèle, il objecta
 — Mais, je croyais que nous avions près de vingt
 voix de majorité.
 — Nous les avons eues, c'est vrai... mais on s'est
-aidé, que diable! je l'avoue... suflit!.. Alors, vous
+aidé, que diable! je l'avoue... suffit!.. Alors, vous
 savez, il est temps de veiller au grain, de se secouer,
 
 bref!.…..

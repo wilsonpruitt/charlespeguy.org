@@ -1538,7 +1538,7 @@ grec ou du slave. Par contre, le professeur qui ne saurait que la grammaire sans
 
 de la civilisation de l'Inde (littérature, religion, art,
 
-histoire), serait un « indianiste » manifestement insuflisant. Au reste, dans la plupart des Universités allemandes, la séparation est en train de se faire ou même
+histoire), serait un « indianiste » manifestement insuffisant. Au reste, dans la plupart des Universités allemandes, la séparation est en train de se faire ou même
 
 s'est accomplie. A l'heure actuelle on compte plus
 
@@ -1667,7 +1667,7 @@ science est aussi représentée à Leipzig, Munich, Bonn,
 Strasbourg.
 
 Il est évident que notre école du Caire n'a point de
-débouchés suflisants et qu'il y aurait lieu de répandre
+débouchés suffisants et qu'il y aurait lieu de répandre
 un peu plus cette science en France. Deux ou trois conférences en province pourraient, d'ailleurs, suffire.
 1 d).— Une étude encore inconnue chez nous c'est la Phi-
 À.« lologie finno-ougrienne qui traite des langues encore si
@@ -2459,7 +2459,7 @@ Lorraine, c'est-à-dire 1.800.000 habitants. Autour de
 Nancy il y a le département de Meurthe-et-Moselle,
 c'est-à-dire 400.000 habitants. Le Grand-Duché de Bade
 peut entretenir deux Universités, le Wurtemberg une
-autre. La Côte-d'Or ou l'Isère ne peuvent suflire à soutenir des Universités, même modestes, comme Dijon et;
+autre. La Côte-d'Or ou l'Isère ne peuvent suffire à soutenir des Universités, même modestes, comme Dijon et;
 Grenoble. Il est donc nécessaire que le pouvoir central
 se charge chez nous du rôle dévolu en grande partie
 chez nos voisins aux « provinces », qui ne sont plus: A
@@ -2517,7 +2517,7 @@ intelligent. »
 avec les villes, on pourrait installer à peu de frais l'enseignement de l'art moderne et de l'art musical. Il ne
 s'agira donc pas de créer 12 chaires d'histoire de l'art
 et 14 chaires d'art musical à 8 ou 10.000 francs chacune.
-De simples conférences à 4.000 ou 4.500 francs sufliront
+De simples conférences à 4.000 ou 4.500 francs suffiront
 si leurs titulaires trouvent dans des postes municipaux
 (aux Musées, dans les Écoles de Beaux-Arts) un complément de traitement.
 
@@ -2626,7 +2626,7 @@ d'une armée suffisamment nombreuse.
 deux Facultés de théologie protestante de Paris et de Montauban
 laisserait en chiffres ronds 100.000 francs disponibles. Une partie
 de cette somme pourrait être appliquée à l'Ecole des Hautes Etudes #8
-44 5 section. Le reste suflirait parfaitement pour amorcer +6
+44 5 section. Le reste suffirait parfaitement pour amorcer +6
 +4 province les études de Philologie orientale et de Sociologie
 religieuse. La création des quatre ou cinq conférences de sociologie
 religieuse, des huit ou dix conférences d'Indianisme, de Langues

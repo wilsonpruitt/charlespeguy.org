@@ -34,7 +34,7 @@ naire, et nous avons déclaré dans un manifeste qu'il fallait
 rester fidèles au socialisme pour le faire triompher.
 Eh bien, citoyens, douze ans après, les mêmes circonstances se sont produites, et nous retrouvons le Parti Ouvrier Français, prenant avec® lui le drapeau socialiste en
 mains, ne voulant nous mêler à aucun des partis bourgeois,
-et prétendant aflirmer qu'il faut rester fidèles aux principes
+et prétendant affirmer qu'il faut rester fidèles aux principes
 de la Révolution, si nous voulons que cette Révolution
 triomphe, que la classe ouvrière s'émancipe.
 C'est dans ces conditions que nous nous sommes rencontrés de nouveau et, de même que douze ans auparavant nous
@@ -233,7 +233,7 @@ Et tous les savant EN ROME
 et ceux qui ne voulaient
 res ceux qui voulaient rester en Ales
 à étendait sur eux sa mai!
-était très eflicace. Non seulement elle des a
+était très efficace. Non seulement elle des a
 elle leur laissait absolu titierté, à cette
 dant, c'est-à-dire de développer leur science comme islen.
 mais en gardant toujours les dehors religieux.
@@ -480,7 +480,7 @@ rue et partout, son corps est dur, il peut supporter cela;
 tandis que l'intellectuel a été élevé en serre chaude; il a 7".
 été obligé de passer des années dans les écoles; son système «
 nerveux s'est affiné; mais il souffre dix fois plus que l'ouvrier; ses souffrances sont exagérées, et à côté de l'ouvrier À
-qui, lui, met son bourgeron et c'est suflisant, il faut qu'il ait, de
+qui, lui, met son bourgeron et c'est suffisant, il faut qu'il ait, de
 » quan ce serait seulement le blanchissage..
 Ainsi, aujourd'hui, la situation de l'intellectuel est infé- à
 rieure à celle de l'ouvrier, et c'est ainsi que la bourgeoisie

@@ -580,7 +580,7 @@ incapables de la grandir dans la réalité, ils font profession de l'agrandir da
 
 Je prends argument de ce sentiment qu'ils ont de
 
-cette insuflisance; et dans le temps même que l'on veut
+cette insuffisance; et dans le temps même que l'on veut
 
 nous faire de la Société moderne un Dieu nouveau,
 comment ne pas reconnaître en cette idole nouvelle des
@@ -915,7 +915,7 @@ bifurcation Fortoul, rien n'était moins rare que de voir
 un élève passer des lettres aux-sciences ou des
 sciences aux lettres. Il y avait un fossé à sauter, mais
 non pas un abîme à franchir. Désormais il n'en est plus
-ainsi: pour réparer l'insuflisance des études soit littéraires, soit scientifiques, il faudrait presque recommencer ses études. Et vous sentirez toute la portée de
+ainsi: pour réparer l'insuffisance des études soit littéraires, soit scientifiques, il faudrait presque recommencer ses études. Et vous sentirez toute la portée de
 cette critique, pratiquement la plus grave qu'on puisse
 faire au nouveau régime, si vous vous rappelez que
 c'est à douze ou treize ans que le jeune élève, par une
@@ -2036,7 +2036,7 @@ que j'examine, si elle était valable autant que spécieuse,
 à prendre des fauteuils d'orchestre; les Compagnies de
 chemins de fer devraient supprimer les troisièmes pour
 augmenter leurs recettes en obligeant tous les voyageurs à monter en première ou en seconde. Les répercussions dont on nous menacerait sont d'autant moins à
-redouter que le snobisme suflirait à lui seul pour nous
+redouter que le snobisme suffirait à lui seul pour nous
 en préserver. Ne craignez pas qu'il y ait un exode menaçant des écoles payantes vers les écoles gratuites: les
 familles redouteront un voisinage qu'elles qualifieront
 de promiscuité; et j'ose dire qu'un budget assuré contre
@@ -2091,7 +2091,7 @@ des écoles gratuites, et du certificat d'études secondaires
 premier cycle du collège ou du lycée, alors que les
 matières d'examen comprises dans le premier dépassent
 et débordent le second;
-2° Que le parallélisme et l'équivalence des deux enseignements soient désormais aflirmés et complétés; que,
+2° Que le parallélisme et l'équivalence des deux enseignements soient désormais affirmés et complétés; que,
 pour obtenir ce résultat, sans porter atteinte aux sec -
 tions professionnelles et au cours triennal d'études des
 écoles primaires supérieures, il soit créé, dans le plus
@@ -3377,7 +3377,7 @@ mathématico-astronomiques, physico-chimiques, biologico-sociologiques) s'adapte
 à la classification positiviste, mais j'ai consulté avant
 tout ma vieille expérience de professeur de lycées
 et de collèges. Quatre années n'ont paru nécessaires
-et suflisantes. Je me rallie d'autant plus volontiers à
+et suffisantes. Je me rallie d'autant plus volontiers à
 cette dénomination, que celle que j'employais, le Lycée
 de demain, pourrait bien, — la lecture de l'enquête me
 donne cette impression, — être entachée d'optimisme

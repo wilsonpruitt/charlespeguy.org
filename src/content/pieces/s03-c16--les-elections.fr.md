@@ -46,7 +46,7 @@ récents de la Petite République.
 
 Nous publierons en un cahier avant la fin de la
 troisième série ou tout au commencement de la quatrième le recensement officiel des élections législatives.
-Nous y joindrons un recensement oflicieux des qualifications électorales. Nos anciens abonnés savent et nous
+Nous y joindrons un recensement officieux des qualifications électorales. Nos anciens abonnés savent et nous
 prions nos nouveaux abonnés de vouloir bien noter que
 nos cahiers sont avant tout des cahiers d'enregistrement. Il sera utile pendant les quatre ou les six ans qui
 viennent de consulter, en un format commode, les
@@ -277,7 +277,7 @@ qui s'en vante, il ne parle que de ça l'animal.
 En devons-nous conclure, ainsi que le feraient beaucoup de bons socialistes, que Jaurès avait une politique
 double? Non, la contrariété si importante que nous
 avons notée dans la conduite et dans la pensée de
-Jaurès peut se résoudre assez facilement. Il suflit de
+Jaurès peut se résoudre assez facilement. Il suffit de
 supposer que Jaurès n'eût pas été partisan de l'amnistie en politique générale s'il avait pensé que toutes
 
 les circonscriptions de France étaient aussi solides que
@@ -516,7 +516,7 @@ qui élut Goblet, s'est peu à peu excentrée; aujourd'hui
 elle a débordé les boulevards intérieurs; aujourd'hui
 elle déborde les boulevards extérieurs; elle emplira
 demain la banlieue, la Seine et la Seine-et-Oise. Il
-suflit de jeter un regard sur les résultats comparés des
+suffit de jeter un regard sur les résultats comparés des
 scrutins depuis vingt ans pour suivre ce dégorgement
 de Paris. L'agent le plus considérable du changement
 électoral est constitué par les voies et moyens de communication. Une étude attentive des omnibus, des À
@@ -960,7 +960,7 @@ retour, sans réserve. Et j'ai la joie de penser que je vais
 pouvoir le servir, non plus comme un simple soldat, mais
 dans la bataille même du Parlement, au Parlement. C'est
 pour moi une joie très grande, parce que je pense qu'à
-l'heure actuelle la situation n'est pas sans certaines diflicultés au point de vue spécialement socialiste.
+l'heure actuelle la situation n'est pas sans certaines difficultés au point de vue spécialement socialiste.
 
 [p. 34] Nous qui beaucoup plus jeunes et depuis plus longtemps nous sommes donnés au socialisme sans retour,
 sans réserve, mais qui avons la joie de penser que nous
@@ -1454,7 +1454,7 @@ importante que l'entrée d'un homme au ministère.
 Généralité. Si la Ligue française pour la défense des
 Droits de l'Homme et du Citoyen. veut avoir un organe
 outre son bulletin bi-mensuel, si elle veut avoir un quotidien, mieux vaut qu'elle ait un organe officiel que d'avoir
-un organe officieux; un organe oflicieux a tous les inconvénients d'un officiel; mais il n'a aucun des avantages; Eh
+un organe officieux; un organe officieux a tous les inconvénients d'un officiel; mais il n'a aucun des avantages; Eh
 les responsabilités s'y diffusent; la suspicion du publie
 est la même, au moins; et l'action manque de vigueur,
 d'exactitude, de loyauté.
@@ -1479,7 +1479,7 @@ morale et même socialiste. Non seulement ils ne peuvent ensemble faire de la po
 ne peuvent ensemble faire aucune politique.
 Le dreyfusisme ayant été la libération de l'action
 publique, son affranchissement des partis politiques,
-fonder un parti dreyfusiste, avec un organe oflicieux,
+fonder un parti dreyfusiste, avec un organe officieux,
 un parti politique dreyfusiste, par définition c'est justement cesser d'être dreyfusiste.
 En ce sens, et en beaucoup de sens, le banquet Pressensé aura été une importante contribution à la décomposition du dreyfusisme en France.
 Les dreyfusistes, officiels au moins, la Ligue des
@@ -1780,7 +1780,7 @@ bien que mal pendant la deuxième série.
 Je voulais constituer ce capital au commencement de
 
 la troisième série; je pensais dès lors que les élections
-nous feraient la vie diflicile; mais je savais aussi que
+nous feraient la vie difficile; mais je savais aussi que
 Lagardelle et Besnard cherchaient des fonds pour constituer un capital au Mouvement Socialiste hebdomadaire;
 que cela n'allait pas tout seul; je savais qu'il est toujours difficile de trouver des fonds; je savais qu'au
 moins pour une certaine somme les réservoirs où nous

@@ -810,7 +810,7 @@ de la correspondance et faire restituer à plusieurs de ses adversaires politiqu
 Note du traducteur.
 
 [p. 33] fit au pouvoir législatif d'être assuré des faits officiellement; au surplus, les lettres envoyées au comité des
-rapports sont suflisantes, puisqu'elles sont émanées de
+rapports sont suffisantes, puisqu'elles sont émanées de
 personnes en place, des corps de magistrature, etc.
 Maïs toute arrestation arbitraire constituait à ses yeux
 un attentat contre la nation et c'est lui qui fit introduire dans la Déclaration des Droits un article qui
@@ -1110,7 +1110,7 @@ une pénétration plus grande, une conviction plus profonde, un désintéresseme
 sur ce dernier point, que les comptes rendus ne
 donnent même pas toujours son nom; et il n'y a
 souvent en tête de ses discours que: Un membre,
-ou M. N., ou parce qu'il n'était pas encore suflisamment connu. (1)
+ou M. N., ou parce qu'il n'était pas encore suffisamment connu. (1)
 
 Après le transfert à Paris de l'Assemblée constituante,
 qui tint séance à l'Évêché dès le 19 octobre, Robespierre
@@ -1500,7 +1500,7 @@ parties distinctes de notre procédure? Dans l'une, il
 
 s'agit de l'honneur et de la vie; dans l'autre, de l'honneur et de la fortune. Si l'ordre judiciaire au criminel
 
-sans jurés est insuflisant pour garantir ma vie et mon
+sans jurés est insuffisant pour garantir ma vie et mon
 honneur, il l'est également au civil, et je réclame les
 
 jurés pour mon honneur et ma fortune. On dit que cette
@@ -3420,7 +3420,7 @@ des débats de toutes les juridictions; établissement de
 règles fixes pour la nomination des fonctionnaires;
 … répression de l'agiotage sur les vivres, sur les papiers
 publics et l'exportation de l'or; élévation de la solde
-— des simples soldats et des sous-ofliciers et possibilité
+— des simples soldats et des sous-officiers et possibilité
 pour les soldats d'atteindre aux grades supérieurs,
 tous efforts devant gagner l'armée à la cause de la
 Révolution; protection de la liberté personnelle; loi
@@ -3728,7 +3728,7 @@ sentiment de mon cœur, qui m'est nécessaire. Et
 comment ne me serait-il pas nécessaire, à moi qui,
 livré dans l'Assemblée constituante à toutes les passions et à toutes les viles intrigues, et environné de
 ) nombreux ennemis, me suis toujours soutenu seul avec
-mon âme; comment aurais-je pu suflire à des luttes qui
+mon âme; comment aurais-je pu suffire à des luttes qui
 sont au-dessus de la force humaine, si je n'avais point
 élevé mon âme à Dieu? Sans trop approfondir cette
 idée encourageante, ce sentiment divin n'a bien dédommagé de tous les avantages offerts à ceux qui voulaient
@@ -4758,7 +4758,7 @@ elle établit un comité militaire permanent de huit membres. Elle délégua aus
 de l'Assemblée législative, qui approuva les mesures
 prises et décréta la peine de mort pour ceux qui s'y
 déroberaient. Pendant ce temps, Robespierre (1) présida de neuf heures du soir à une heure du matin l'assemblée des électeurs, qui s'étaient réunis aux Jacobins
-parce qu'ils n'avaient pas trouvé suflisamment de place
+parce qu'ils n'avaient pas trouvé suffisamment de place
 (1) Quelques dates encore pour fixer les occupations de Robespierre avant les journées de septembre. Le 27 août, la section de
 la place Vendôme, à laquelle il appartenait, se réunit en assemblée
 électorale afin de nommer seize électeurs; elle choisit à l'unanimité )

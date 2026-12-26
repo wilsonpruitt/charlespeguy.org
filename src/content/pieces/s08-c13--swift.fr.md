@@ -997,7 +997,7 @@ que vous me donnez, à quoi je ne me sois attendu
 depuis quelque temps avec la plus horrible angoisse. Je
 ‘considère ceci comme le plus grand événement qui
 puisse jamais m'arriver; mais tous mes efforts pour m'y
-préparer ne sufliront pas à me le faire supporter comme
+préparer ne suffiront pas à me le faire supporter comme
 un philosophe, ni même tout à fait comme un chrétien.
 Jugez dans quelle disposition d'esprit j'écris. En ce moment même, je me dis que la plus belle âme qui fut au
 monde a quitté son corps. Je suis depuis longtemps las

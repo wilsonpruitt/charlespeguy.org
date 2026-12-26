@@ -1695,7 +1695,7 @@ outrageant de la publicité de l'attaque contre un homme,
 et du huis clos de la défense. » (1) Parmi ces hommes
 Jaurès, professeur de philosophie, non seulement renouvela des amitiés anciennes qu'il avait forcément, pendant la législature précédente, un peu moins cultivées,!
 mais il noua des amitiés nouvelles et se trouva pour
-ainsi dire en famille. On a quelquefois aflirmé que
+ainsi dire en famille. On a quelquefois affirmé que
 Jaurès, universitaire, avait rendu, pendant l'affaire
 Dreyfus, le socialisme acceptable et même sympathique
 à un grand nombre d'universitaires. Ainsi présentée,
@@ -3061,7 +3061,7 @@ sur le même document accusateur.
 Les électeurs, envers qui vous avez contracté des obligations que, pour l'honneur du parti, vous devez tenir, sont
 des républicains avancés et des socialistes sans épithète. Ils
 se sont peu inquiétés de savoir à quelle parlotte parisienne, étrangère au Parlement, vous vous feriez inscrire.
-Ils ont voulu aflirmer la République et le socialisme, et
+Ils ont voulu affirmer la République et le socialisme, et
 c'est tout.
 
 Les socialistes vous ont envoyé au groupe d'Union pour
@@ -3155,7 +3155,7 @@ Déclaration de Maxence Roldes
 Montceau-les-Mines, 18 juillet, 3 h. 55, soir,
 Au citoyen Jean Jaurès,
 
-Oui, merci pour l'avoir aflirmé: Je suis, comme aux premiers jours de la glorieuse « déviation », avec vous en communauté absolue de conscience et de pensée.
+Oui, merci pour l'avoir affirmé: Je suis, comme aux premiers jours de la glorieuse « déviation », avec vous en communauté absolue de conscience et de pensée.
 
 Puisque le débat est ouvert, je sors de l'impasse, je demande la parole, et j'adresse au journal une déclaration
 qui me libère de la torture morale qui m'était infligée par
@@ -3858,7 +3858,7 @@ Dans ces conditions, je vous demande, puisque vous avez
 
 voté cette disjonction, d'en atténuer les effets nuisibles en
 décidant que le vote ultérieur que vous émettrez ne s'appliquera pas aux enfants de douze et treize ans, comme le voulait jusqu'ici la loi du 2 novembre 1892, mais seulement aux
-enfants qui seraient arrivés à un âge suflisant pour pouvoir
+enfants qui seraient arrivés à un âge suffisant pour pouvoir
 résister aux effets du surmenage industriel.
 En outre de cela, à propos de l'examen physique qu'exige
 la loi de 1892, je vous demanderai d'accroître les garanties
@@ -3918,7 +3918,7 @@ soit moindre que la durée du travail de la femme et de l'ouvrier adultes; et po
 
 Eh bien, faites au contraire que la journée de travail de
 l'enfant soit la moitié de la journée de l'adulte, et vous arriverez au même résultat industriel. Pour atteindre ce but il
-vous suflira, le travail de l'adulte étant séparé par le repos
+vous suffira, le travail de l'adulte étant séparé par le repos
 et le repas de midi, de décider que les enfants de la première
 équipe travailleront le matin, et ceux de la seconde le soir.
 Il y aura ainsi, si vous adoptez la journée de huit heures,
@@ -4042,7 +4042,7 @@ de la guerre, en un mot dans tous les ateliers qui sont
 sous la dépendance de l'État, la journée de huit heures est
 établie depuis quatre ans déjà, sans réduction des salaires.
 Les effets en ont été tels, que le Gouvernement, dans tous
-ses rapports annuels, n'a pas cessé d'aflirmer qu'il y avait
+ses rapports annuels, n'a pas cessé d'affirmer qu'il y avait
 lieu de se féliciter de l'établissement de la journée de huit
 heures, tant au point de vue du rendement qu'au point de
 vue de la satisfaction grandissante des ouvriers, en voyant
@@ -4141,7 +4141,7 @@ la loi, cet effet n'est que partiel. Il en aurait été bien autrement si la ré
 et appliquée par le fait de la volonté gouvernementale. Non
 seulement les salaires auraient été maintenus, mais ils
 auraient été relevés par les effets directs et indirects de
-cette loi, pourtant insuflisante.
+cette loi, pourtant insuffisante.
 
 C'est pourquoi nous demandons, non pas que l'expérience
 privée, non pas seulement que telle ou telle industrie établisse la journée réduite de travail, mais que la loi l'établisse dans toutes les industries. Le relèvement individuel

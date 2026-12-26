@@ -283,7 +283,7 @@ mesurer, à armes égales, avec l'autorité, qui représente l'intérêt génér
 
 mesures propres à faire prospérer l'Eglise, à assurer
 une exacte discipline et à éviter des scandales.
-Toutes les personnes qui ont pu étudier le fonctionnement des oflicialités à la fin de l'Ancien Régime
+Toutes les personnes qui ont pu étudier le fonctionnement des officialités à la fin de l'Ancien Régime
 (550) ont pu se rendre compte des raisons pratiques qui
 avaient fait donner tant d'extension à l'appel comme
 d'abus, au moyen duquel on finit par enlever
@@ -706,7 +706,7 @@ définis les dogmes de l'Immaculée-Conception et de
 l'Infaillibilité papale, quelques personnes se demandèrent si ces nouveautés n'allaient pas amener des
 scissions dans l'Église: les faits ont montré que
 peu de gens s'occupèrent de se former une opinion
-sur ces dogmes, qui furent acceptés sans diflicultés.
+sur ces dogmes, qui furent acceptés sans difficultés.
 LA Le catholicisme donna ainsi la preuve qu'en
 devenant beaucoup plus ardent, il était devenu
 beaucoup plus étranger à la philosophie qu'autrefois; la philosophie ne comporte pas de division de

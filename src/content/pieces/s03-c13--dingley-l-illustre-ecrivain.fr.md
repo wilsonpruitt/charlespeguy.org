@@ -642,7 +642,7 @@ dans le salon réservé aux officiers supérieurs.
 Dingley, peu soucieux du punch et des toasts imminents, demanda à visiter le bateau. Le capitaine,
 un petit homme, propre, très propre, extrêmement
 propre, lui expliqua la répartition du chargement.
-L'arrière était réservé aux officiers. Les sous-ofliciers campaient au gaillard d'avant, les soldats
+L'arrière était réservé aux officiers. Les sous-officiers campaient au gaillard d'avant, les soldats
 dans la cale et l'entrepont.
 
 [p. 33] — Hätons-nous, commandant. Il faudra bientôt
@@ -1564,7 +1564,7 @@ intérêt passionné qu'il avait à voir, à entendre. Le
 pittoresque des choses et des êtres ne l'intéressait
 plus. Il devinait qu'il y avait des réalités profondes
 qu'il n'avait jamais soupçonnées; il entrevit le
-monde de la douleur... Ces ofliciers qui étaient là [p. 68] et dont quelques-uns étaient ses amis lui parurent
+monde de la douleur... Ces officiers qui étaient là [p. 68] et dont quelques-uns étaient ses amis lui parurent
 d'une puérilité ridicule. La plupart, en somme,
 étaient de ces professionnels abêtis, comme il en
 existe dans toutes les armées du monde... Pour la première fois de sa vie Dingley jugeait impartialement des hommes de son pays. Il s'était toujours contenté

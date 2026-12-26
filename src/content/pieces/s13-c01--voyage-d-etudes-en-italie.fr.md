@@ -1191,7 +1191,7 @@ plan incliné. L'art qui prétend se passer de la réalité tombe
 bien vite au dernier degré de l'abaissement.
 
 Les notions les plus élémentaires de la perspective, celles
-qu'une simple observation attentive aurait sufli à leur
+qu'une simple observation attentive aurait suffi à leur
 révéler, sont inconnues à ces habitants de la lune.
 
 Considère, par exemple, dans une mosaïque byzantine, un
@@ -2356,7 +2356,7 @@ je veux dire ceux qui comprennent ce qu'un sculpteur
 grec a exprimé dans une de ces têtes, aujourd'hui sans nez,
 dans un de ces torses, aujourd'hui sans tête et sans bras.
 
-Et pourtant ces fragments mutilés suflisent pour nous
+Et pourtant ces fragments mutilés suffisent pour nous
 révéler clairement, outre la perfection de la forme humaine,
 la noblesse simple et naturelle, la sérénité d'une âme
 bien équilibrée, la vie grecque avec sa liberté, son calme,
@@ -2434,7 +2434,7 @@ merveilles.
 
 Paul à sa mère
 
-Rome, nov. 68. M. Perrin aura beau dire, il me sera toujours diflicile À
+Rome, nov. 68. M. Perrin aura beau dire, il me sera toujours difficile À
 d'admettre que l'art du divin Raphaël soit le commencement de la décadence. M. Lugardon n'était pas de cet
 avis.
 Ce qui est unique au monde, ce dont les copies des;
@@ -2516,7 +2516,7 @@ Raphaël a confié à son élève Jean d'Udine, l'exécution
 des stucs et des charmantes arabesques qui décorent les
 pilastres des Loges. Si l'on avait besoin de démontrer à
 quel point les mœurs étaient relâchées à cette époque, il
-suflirait de présenter quelques-unes des compositions
+suffirait de présenter quelques-unes des compositions
 licencieuses qui ont trouvé place dans la demeure de Léon X, Ces images risquées n'étaient pas pour choquer des prélats,;
 
 - que n'effarouchaient guère les réalités les plus scandaleuses.
@@ -2849,8 +2849,8 @@ L'imagination est comme une source, elle a besoin de calme
 pour déposer et devenir pure.;
 J'ai mille beaux projets, il vaudrait mieux une seule idée, à
 fixe, immuable, nettement gravée dans la cervelle; l'exécution ne serait qu'un jeu. Mais rien de plus délicat, de plus
-fragile que ces idées changeantes; un souflle, un mot, même
-bienveillant, suflit pour les modifier, et parfois pour les
+fragile que ces idées changeantes; un souffle, un mot, même
+bienveillant, suffit pour les modifier, et parfois pour les
 faire évanouir. Qu''y faire? Peut-être les maîtres eux-mêmes À
 ont-ils un peu tâtonné.
 
@@ -2871,7 +2871,7 @@ d'eux, et c'est l'autre qui m'a conduit, c'étaient le père et le
 fils. Commedianti!
 Me voilà en route au milieu de montagnes désertes, par
 un froid de Sibérie, dans un petit cabriolet découvert. La
-Tramontane qui soufllait ne le cède en rien à la bise de
+Tramontane qui soufflait ne le cède en rien à la bise de
 Genève; j'en suis encore tout gelé. Il était dix heures du
 soir quand nous sommes arrivés à Orvieto; les portes sont
 fermées à huit heures; nous voilà donc en panne devant

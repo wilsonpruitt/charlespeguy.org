@@ -180,7 +180,7 @@ sur certains points les catholiques indigènes qui
 vont piller leurs compatriotes. Ceux-ci d'ailleurs ne
 les avaient pas épargnés.
 
-Les sous-ofliciers à qui l'on confie des postes en
+Les sous-officiers à qui l'on confie des postes en
 profitent pour aller piller à la tête de quelques brigands en uniforme. Quand on les reçoit mal, ils font
 brûler le village.
 
@@ -189,7 +189,7 @@ qui les envient et les imitent, frappent les Chinois
 avec une brutalité inouïe. Un soldat martelait la
 figure d'un Chinois à coups de botte et lui crevait
 un œil, parce que le Chinois lui avait mal coupé les
-cheveux. L''oflicier qui a vu le fait a d'ailleurs fait
+cheveux. L''officier qui a vu le fait a d'ailleurs fait
 
 saisir cette brute et aura soin de son avenir. Des
 soldats volent les guenilles des coolies pour les

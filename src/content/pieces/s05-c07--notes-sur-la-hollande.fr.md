@@ -408,7 +408,7 @@ arbres prolongent vers le cœur de la ville la fraîcheur
 et l'ombre de ses deux bois, il faudrait, avec les loisirs
 d'une lente assiduité, se mêler à la vie du peuple, s'arrêter aux bancs des promenades, suivre, le soir, dans
 les calmes eaux, les images fuyantes du ciel, les jeux
-de l'ombre et de la lumière. Il ne suflirait pas surtout,
+de l'ombre et de la lumière. Il ne suffirait pas surtout,
 promeneur, de quelques heures ou de quelques jours,
 d'y avoir passé sans lien, sans attaches ni relations de
 société. L'extérieur, ici, nous intéresse surtout par ce
@@ -752,7 +752,7 @@ vrai bonheur, nous paraît-il, que celui où rien n'es!
 ; transmis du dehors, mais où tout croît de l'intérieur
 lentement et spontanément.
 
-Mais séparer ne suflit pas, et si l'on sépare, c'es
+Mais séparer ne suffit pas, et si l'on sépare, c'es
 d'abord afin de posséder mieux. Cet instinct de l'ap
 propriation est, assurément, l'un des plus irréductibles
 qui soient dans le cœur de l'homme. N'est-il pas une
@@ -902,7 +902,7 @@ que le drame banal des petites existences. C'est un
 beau spectacle qu'une batterie de cuisine étincelante
 ou que des livres dans un bahut de chêne quand un
 rayon du couchant s'attarde au parchemin des reliures.
-Cela pourtant ne suflit pas. Dans la maison de la Marthe
+Cela pourtant ne suffit pas. Dans la maison de la Marthe
 hollandaise, toutes les fleurs coutumières, les jacinthes
 et les tulipes qu'elle cultive avec tant de soin, nous lasseront vite après nous avoir charmés quelque temps, si
 
@@ -2037,7 +2037,7 @@ dirons-nous de ceux qui font profession d'exercer un
 entraînement; le monde est plein d'hommes qui d'un
 cœur léger exercent les ravages des entraînements
 politiques, parlementaires, démagogiques, démocratiques, populaires; quand je vois des orateurs, des tribuns, des conférenciers, des députés, des sénateurs, le
-grand tribun, des congressistes, des conseillers, municipaux, généraux, des commissaires, des ofliciers de
+grand tribun, des congressistes, des conseillers, municipaux, généraux, des commissaires, des officiers de
 
 gouvernement ou de révolution, révolutionnaires ou
 non d'étiquette, presque tous bourgeois de vie, quand

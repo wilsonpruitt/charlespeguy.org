@@ -1494,7 +1494,7 @@ février.
 
 L'assiduité à ces cours sera encouragée et récompensée
 d'une façon plus large encore que la première année et un
-cours spécial de comptabilité sera créé, si un nombre suflisant d'inscriptions est réuni.
+cours spécial de comptabilité sera créé, si un nombre suffisant d'inscriptions est réuni.
 
 L'Université Populaire du Cateau a des tendances marquées à se transformer en Association philotechnique, avec
 cours suivis par chacun des maîtres.
@@ -2995,7 +2995,7 @@ ont été approuvés et publiés, on les trouve en tête du carnet qui est déli
 M. André, professeur au lycée; le conseil est complété par
 des délégués de la Bourse du Travail et par des professeurs de l'enseignement secondaire et primaire.
 La Bourse du Travail a mis à la disposition de VU.
-son local malheureusement défectueux et insuflisant.
+son local malheureusement défectueux et insuffisant.
 L'U. P. a pour ressources normales les cotisations de
 ses adhérents (minimum un franc par an), une allocation de
 soixante francs par la Bourse du Travail. — L'U. P. compte
@@ -3085,7 +3085,7 @@ que celles de l'année écoulée. Avec, en plus, des études de
 critique et d'analyse littéraire et peut-être des causeries sur
 l'hygiène privée et publique que nous espérons d'un docteur, mais elles se font vraiment trop attendre. Il est possible qu'il y ait d'autres choses encore.
 Bref nous sommes en voie de formation et en puissance
-de développement. Le milieu ofliciel ne nous est pas favorable et, naturellement, le personnel des écoles non plus.
+de développement. Le milieu officiel ne nous est pas favorable et, naturellement, le personnel des écoles non plus.
 
 Ceci s'explique par des raisons qui ne sont pas à notre
 désavantage. Beaucoup de gens ont contre nous des préventions qui se dissiperont avec le temps, surtout si nous
@@ -3214,7 +3214,7 @@ Mais il convient aussi de déclarer qu'une certaine quantité de ces meubles et 
 l'association; celle-ci ne les détient qu'à titre de prêt.
 Les ressources normales dont elle dispose (cotisations
 de ses membres — un peu moins de quatre cents francs)
-n'auraient pas sufli pour autant d'acquisitions et d'aménagements; et de telles dépenses n'auraient pu se faire,
+n'auraient pas suffi pour autant d'acquisitions et d'aménagements; et de telles dépenses n'auraient pu se faire,
 bien que les quatre cents francs provenant des cotisations
 aient été augmentés de somme à peu près égale, par suite
 de dons.
@@ -3374,7 +3374,7 @@ des frais d'éclairage et d'installation, songea au mois de
 novembre 1899 à fonder une Université Populaire. Cette
 société n'est pas encore définitivement organisée, car les
 statuts ne sont pas votés et les ressources dont elle dispose
-sont insuflisantes. Elle a organisé cependant dans le courant de l'hiver 1899-1900, sept conférences suivies par une
+sont insuffisantes. Elle a organisé cependant dans le courant de l'hiver 1899-1900, sept conférences suivies par une
 moyenne de 250 auditeurs. Voici le nom des conférenciers
 et le titre des sujets traités par chacun d'eux
 1° M. Paul Mercier, avocat à Niort: de l'Éducation patriotique.
@@ -3854,7 +3854,7 @@ l'Université, il est facile de le déduire des principes qui
 animent ses premiers membres.
 
 Tout d'abord, ils sont français: tous leurs noms le disent
-et il n'est pas inutile de l'aflirmer, sans viser à la grandiloquence ni à la vérité de La Palisse; ils sont français de
+et il n'est pas inutile de l'affirmer, sans viser à la grandiloquence ni à la vérité de La Palisse; ils sont français de
 sentiments, de traditions et d'esprit. S'ils se gardent du
 chauvinisme, leur amour de la culture intellectuelle n'a pas
 fait d'eux des sceptiques du patriotisme, ni de vagues humanitaires, leur dévouement aux problèmes sociaux des
@@ -4066,7 +4066,7 @@ MM. Édouard Naudon, le docteur Fringuet, Théophile
 Junin; à Chef-Boutonne, MM. Auguste Gaud, Sillion, Rillaud; à Melle, MM. le docteur Édouard Gaud, Dejoux, Aimé
 Métivier; à Lezay, MM. Boursier, Brault, Canon; à Exoudun, M. de Parny, tous membres de l'Université poitevine.
 
-Ofliciellement, l'Université poitevine ne peut porter le
+Officiellement, l'Université poitevine ne peut porter le
 nom qui lui est ici donné et qui reste son appellation
 usuelle; elle en a profité pour mettre dans le titre qu'elle
 envoyait à l'administration tout son programme: Cercle

@@ -904,7 +904,7 @@ Quand vous avez lu votre journal, NE LE DÉTRUISEZ
 JAMAIS, mais envoyez-le à un camarade de province
 qui le lira avec joie et le fera lire avec fruit.
 
-Pour cela, il suflit d'envoyer une carte postale avec
+Pour cela, il suffit d'envoyer une carte postale avec
 votre nom, votre adresse, et le titre de votre journal ou
 de vos journaux au Secrétaire des ‘JOURNAUX POUR
 
@@ -1077,7 +1077,7 @@ l'espérons, en même temps anéantir l'action de nos adversaires et frayer la r
 
 Assurée de l'appui de l'œuvre « les Journaux pour tous
 », qui lui fournira des adresses et lui procurera des correspondants, « la Propagande socialiste » est certaine du succès, si les camarades viennent à elle assez nombreux pour
-rendre son action eflicace. « La Propagande socialiste » fait
+rendre son action efficace. « La Propagande socialiste » fait
 appel à toutes les bonnes volontés socialistes, sans exception, sans distinction d'école.
 
 La cotisation a été fixée à 25 centimes par mois.
@@ -1395,7 +1395,7 @@ de pouvoir dépenser leur sensibilité dans une œuvre
 républicaine.
 Mais elle fait mieux que de les conserver à la République. Beaucoup en arrivant à la Société des Visiteurs
 croient à la souveraine efficacité de la philantropie. Ils
-s'imaginent qu'il suflit, pour sauver un monde, de disperser pour autrui un peu de son superflu, un peu de ses.
+s'imaginent qu'il suffit, pour sauver un monde, de disperser pour autrui un peu de son superflu, un peu de ses.
 loisirs. Mais quand ils ont fréquenté dans les tristes
 logis des ouvriers, quand ils ont comparé ces douloureuses existences avec leur vie trop facile, et sans
 insécurité; quand ils ont assisté aux séances de nos
@@ -1441,7 +1441,7 @@ de Coopératives, de Bourses de Travail, des enquêtes
 sur l'action des Municipalités socialistes, la situation
 de l'agriculture, etc.; 9° une revue critique des œuvres
 d'économie, d'histoire, de philosophie, etc., qui paraissent; 10° un index bibliographique donnant un
-compte rendu, succinct mais suflisamment complet, des
+compte rendu, succinct mais suffisamment complet, des
 livres et des revues de France et de l'étranger.
 Le prix minime du Mouvement le rend accessible
 à toutes les bourses, et il se recommande aussi par son

@@ -958,7 +958,7 @@ de le faire. »
 QUELQUES voix. — Entendu, compte sur nous.
 Le père Mautard. — Bien, vous êtes de bons
 fieux. Faudra pas flancher. Vous êtes là une équipe
-qui avez l'air à la hauteur, ça suflit, on compte sur
+qui avez l'air à la hauteur, ça suffit, on compte sur
 vous. Si des fois, vous en voyez qui deviennent
 pâles, qui ne sont pas bon teint, vous me les secouerez pour leur donner des couleurs. Dans une bataille — et c'est une bataille, qu'on livre, pas vrai?
 — quelques bons gars un peu chauds suffisent pour
@@ -1019,7 +1019,7 @@ ceux d'ici. Ils vont suivre pendant deux jours, puis
 après, bernique.. Ils vont rappliquer à l'abattoir » comme des moutons.
 L'orATEur. — Savoir. Je les connais aussi les
 ouvriers, et depuis longtemps. Malgré cela, ilm'est
-: toujours diflicile de prévoir l'issue d'une grève.
+: toujours difficile de prévoir l'issue d'une grève.
 C'est une affaire si compliquée. question d'argent.
 : question de femmes... question d'éducation...
 
@@ -1438,7 +1438,7 @@ Un autre. (3) — Comme il y a un soleil... Bontemps. — Qu'est-ce que ça nous
 prince ou général? IL nous estampera tout autant.
 
 Un ouvrier. — Plus.
-À Gros-JEAN. — C'est pourtant diflicile. On rit.
+À Gros-JEAN. — C'est pourtant difficile. On rit.
 Bontemps. — En un mot, pour en finir, Parisol
 est un patron. Eh bien, il est notre ennemi. Quant
 à cette grève, elle n'a pas réussi, c'est entendu, mais
@@ -1702,7 +1702,7 @@ complaisance pour ce grand surfait. Il y a, dans le
 répertoire tragique, cent auteurs qui le valent: Crébillon,
 Rotrou, Pradon, Lafosse, Raynouard, M.-J. Chénier. Ce
 n'est pas une raison pour exhumer ceux-ci. Mais c'en est une
-pleinement suflisante pour que l'on songe enfin à remiser
+pleinement suffisante pour que l'on songe enfin à remiser
 sérieusement cet encombrant et superflu guignol qui porte
 ombre au monument du grand Corneille.
 
@@ -1729,7 +1729,7 @@ présidence et avec le concours d'hommes politiques.
 Ces jeunes gens feraient bien de festoyer un peu
 moins et de produire un peu. Ils parlent bien, mais ils
 parlent trop. Ils mangent et boivent bien, et portent
-bien les santés. Cela ne suflit pas pour que celui de
+bien les santés. Cela ne suffit pas pour que celui de
 leurs aînés qui est généralement considéré comme
 sérieux traite aussi grossièrement Racine à l'usage du
 peuple. C'est de la démagogie que de bafouer, pour
@@ -1747,7 +1747,7 @@ Dans quelques mois les amateurs de déjeuners,
 dîners, soupers et banquets, les amateurs de défilés,
 revues, tambours et marches militaires, les amateurs
 de décorations vont précipiter leurs platitudes aux
-pieds du radicalisme ofliciel, héritier politique de Victor
+pieds du radicalisme officiel, héritier politique de Victor
 Hugo. Qu'il nous soit donc permis de dire aujourd'hui
 que nous aimons, que nous respectons un grand poète
 mort, non

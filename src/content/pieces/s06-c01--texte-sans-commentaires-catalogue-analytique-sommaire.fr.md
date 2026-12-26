@@ -57,7 +57,7 @@ rien ne remplacera une honnête et simple lecture d'un
 
 texte honnête et simple; nul commentaire, nulle explication, disons le mot, nul boniment ne vaut près d'un
 
-texte. Non pas que ce catalogue analytique sommaire suflise
+texte. Non pas que ce catalogue analytique sommaire suffise
 à donner de nos cinq premières séries une idée totale;
 : il en est une image, en raccourci, et il n'en est évidemment pas la reproduction; nos cinq premières séries
 peuvent seules donner une idée totale de nos cinq premières séries; j'ai moi-même établi de tous textes ce
@@ -1789,7 +1789,7 @@ organisation plus puissante que tâcherons créer; résolution
 formulée à l'unanimité des membres de la première commission; texte; autre comparaison; littérature; la question
 d'argent; longues discussions; dix mille francs; dix pays;
 dix pays à huit cents francs; dix pays à deux cents francs;
-Smith; absolument insuflisant; il faudrait cent mille ou
+Smith; absolument insuffisant; il faudrait cent mille ou
 même cinq cent mille; on peut facilement arriver à réunir
 cette somme; toutes les personnes qui sont socialistes se
 disent internationalistes; eh bien, il suffirait de demander
@@ -1856,7 +1856,7 @@ de lutte de Belgique; l'Internationale existait depuis longtemps déjà dans nos
 le Congrès de Paris de 1889, nous entrons résolument dans
 la voie des réalisations pratiques; nous sortirons de ce Congrès avec la conviction profonde que les liens de sympathie
 qui existaient déjà entre nous sont devenus maintenant des
-liens d'organisation; et, puisque le secrétariat de la nouvelle Internationale est fondé, j'aflirme, au nom du Parti
+liens d'organisation; et, puisque le secrétariat de la nouvelle Internationale est fondé, j'affirme, au nom du Parti
 Ouvrier Belge tout entier, qu'heureux et fier d'avoir à constituer cette organisation, il apportera devant le Congrès
 prochain des résultats considérables et qui seront dignes
 de la grandeur de votre résolution; applaudissements prolongés; on l'a dit tout à l'heure: la décision qui a été
@@ -2476,7 +2476,7 @@ droite. Tumulte prolongé à gauche)
 Je termine, je ne voulais pas passionner l'assemblée.
 La présence d'un révolutionnaire était nécessaire pour
 affirmer, d'une façon nette, les raisons pour lesquelles
-nous nous rallions à la résolution Xautsky. J'aflirme
+nous nous rallions à la résolution Xautsky. J'affirme
 le prolétariat était avec nous;
 4 ni:! difficulté grande à question purement doctrinale; situations
 incomparables; formules absolues, rigides; cordons en caoutchouc; chaque fois que le sentiment humain est
@@ -2929,7 +2929,7 @@ savoir si les représentants du prolétariat sont pour ou
 droit de considérer que je représentais le prolétariat syndiqué de ce pays tout entier; dans tous ses Congrès, nationaux et internationaux, organisation de la grève générale
 votée à la quasi unanimité; en 1892, au Congrès national
 des corporations ouvrières françaises, la plupart des guesdistes votèrent la grève générale; depuis, ils ont eu politiquement l'occasion de changer de tactique; mais en tant « que syndiqués, ils avaient formulé sur cette question leur
-sentiment d'une manière aflirmative; camarades, comment
+sentiment d'une manière affirmative; camarades, comment
 pourriez-vous rejeter le principe de la grève générale, sans
 rejeter en même temps l'organisation syndicale tout entière!
 eh quoi! vous admettez la grève partielle à la base de
@@ -3075,7 +3075,7 @@ Cercle jugé nécessaire, soit parce que l'influence raisonnable des intellectue
 importance médiocre ici pour nous; examinant la formation d'une institution nouvelle dont on commence seulement à entrevoir le but et les destinées, nous ne pouvons
 nous étonner qu'il y ait eu des erreurs commises dans les
 organisations locales, et nous arrêter à les déplorer.
-Car nous sommes en droit d'aflirmer que l'institution
+Car nous sommes en droit d'affirmer que l'institution
 même durera, parce qu'elle ne vient point du simple
 caprice de quelques hommes, parce qu'elle répond à un
 mouvement historique réel, celui de la classe ouvrière
@@ -3110,7 +3110,7 @@ hommes de la classe ouvrière s'enfermeraient avec des intellectuels. Qu'au mome
 intérieure, c'est nécessaire; mais, quand elles sont grandissantes, elles doivent témoigner de leur force en intervenant partout où il faut maintenir les principes de justice
 et de liberté, elles doivent avoir une vie extérieure; sans
 quoi, elles ne mériteraient aucun intérêt.
-Dans les départements, il semble bien qu'elles commencent à jouer ce rôle; à Paris, elles ont su aflirmer en
+Dans les départements, il semble bien qu'elles commencent à jouer ce rôle; à Paris, elles ont su affirmer en
 
 [p. 90] sieurs occasions leur force extérieure (campagne contre
 
@@ -3169,7 +3169,7 @@ autour d'elle, étroitement, organiquement, les U. P. institutions ouvrières.
 Quant aux liens qui pourront et devront exister entre
 une U. P. et les autres institutions ouvrières de la même
 localité, il est prématuré d'en parler, car nous ne possédons
-que peu de données expérimentales; il ne nous suflit pas
+que peu de données expérimentales; il ne nous suffit pas
 de savoir que plusieurs Bourses du Travail ont fondé des
 U. P., et qu'une Coopérative loge une U. P.
 
@@ -3455,7 +3455,7 @@ vaste, plus dogmatique et plus documentée, où je voudrais
 définir exactement ce qu'est, au début du vingtième siècle,
 le socialisme, sa conception, sa méthode et son programme.
 Mais, déjà, les études ici rassemblées touchent, avec une
-. 4 suflisante précision et une suflisante étendue, à des problèmes de la plus haute importance et qui pressent notre
+. 4 suffisante précision et une suffisante étendue, à des problèmes de la plus haute importance et qui pressent notre
 parti. Il est très divisé à l'heure présente, et vous m'accuseriez, sans doute, d'avoir la folie « de l'unité mystique
 », si je disais que ces divisions sont superficielles. Je ne les
 crois pas irréductibles, mais elles tiennent à de graves dissentiments, ou au moins à de graves malentendus sur les
@@ -4356,7 +4356,7 @@ Il ne me déplairait pas, je l'avoue, qu'on pût obliger les
 artistes à rentrer dans la condition commune, qu'on parvint à répartir entre tous les hommes sans exception la
 somme de travail manuel, nécessaire à soutenir et à entretenir l'édifice social. Partagée entre tous, elle ne serait pas
 assez écrasante pour empêcher les vrais artistes de faire
-leur art par surcroît; mais elle suflirait à enlever aux faux
+leur art par surcroît; mais elle suffirait à enlever aux faux
 
 [p. 126] artistes tout désir de prendre sur leurs heures de loisir
 pour se livrer à une occupation intellectuelle, — Et combien l'art y gagnerait en santé!
@@ -4602,7 +4602,7 @@ L'esprit des U. P. répond à ce qu'attendent d'elles ceux
 [p. 133] qui les fréquentent, c'est un esprit positif et laïque. La
 curiosité ne se porte pas d'abord sur l'inconnaissable. On
 se refuse aux dogmes qui ne reposent que sur l'autorité de
-ceux qui les aflirment, on entend ne se soumettre qu'à la
+ceux qui les affirment, on entend ne se soumettre qu'à la
 
 raison; on exige des faits ou des preuves. Le peuple
 découvre ce que Bacon proclama dès le seizième siècle,
@@ -4720,7 +4720,7 @@ La Vérité, Levallois-Perret;
 
 L'Avenir, Colombes, avril 1901 ;
 
-Les principales diflicultés que rencontrent les U. P. de Paris sont d'ordre budgétaire. Ces mêmes diflicultés sont moindres dans la banlieue, et beaucoup moindres dans les départements.
+Les principales difficultés que rencontrent les U. P. de Paris sont d'ordre budgétaire. Ces mêmes difficultés sont moindres dans la banlieue, et beaucoup moindres dans les départements.
 
 Il est utile de les signaler en publiant la note ci-après d'Edouard Dujardin, qui a rempli les fonctions de secrétaire adjoint delà Société des Universités populaires depuis sa fondation, et qui connaît bien la question;
 

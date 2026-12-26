@@ -349,7 +349,7 @@ inouie et les communiquêt au lecteur, cela est incontestable, mais n'est pas la
 c'est justement parce que pas un mot du texte ne
 tendait sinon à la réalisation de la justice' et à là
 démonstration de la vérité que tout en nous, la raison
-eflicace et la passion nourricière, accompagnait l'opé-.. À
+efficace et la passion nourricière, accompagnait l'opé-.. À
 ration. même était, en un sens, la vertu de l'opéra.
 tion. La fat la cause et la condition de sonincomparable
 TA réussite. Non qu'il n'y ait dans les Preuves, une fois
@@ -631,7 +631,7 @@ pensées; au lieu que le métier, n'exigeant aucune 4 il
 réflexion, aucune attention, laisse celui qui l'exerce à 4: {1
 vivre dans le monde des purs esprits. Pour ma part,.
 j'ai souvent songé que, si l'on m'offrait un métier "#4
-manuel qui, au moyen de quatre ou cinq heures d'occupauon par jour, pût me suflire, je renoncerais pour ce
+manuel qui, au moyen de quatre ou cinq heures d'occupauon par jour, pût me suffire, je renoncerais pour ce
 métier à mon titre d'agrégé de philosophie;:
 — Heureux homme: il pouvait renoncer à ce titre.
 Je vous préviens que vos interruptions me dé- È à +7

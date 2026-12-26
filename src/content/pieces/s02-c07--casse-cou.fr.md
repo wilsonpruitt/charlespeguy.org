@@ -119,7 +119,7 @@ Il est certainement condamné à périr, mais il serait téméraire d'assigner l
 étapes arriverons-nous à notre but? dit le citoyen Vaillant.
 Nul de nous ne peut le déterminer. »
 
-Nous ne pouvons même dire avec assurance que les progrès prochains des sciences de la mécanique, de l'électricité, de la chimie, créeront automatiquement, par l'accroissement prodigieux de la production, les conditions suflisantes
+Nous ne pouvons même dire avec assurance que les progrès prochains des sciences de la mécanique, de l'électricité, de la chimie, créeront automatiquement, par l'accroissement prodigieux de la production, les conditions suffisantes
 du communisme.
 
 Il faut que le prolétariat connaisse bien le milieu où il
@@ -516,7 +516,7 @@ en général. Cet empiétement n'est pas plus justifié que
 au monisme en général.
 Pareillement l'athéisme est une métaphysique et
 une théologie. Or autant nous entendons ce que nous
-disons quand nous aflirmons que nous ne croyons pas
+disons quand nous affirmons que nous ne croyons pas
 au Dieu des chrétiens, en particulier au Dieu des catholiques, ou que nous ne croyons pas aux dieux des païens,
 autant nous serions embarrassés de nous prononcer sur
 l'athéisme absolument, c'est-à-dire indifféremment parlant. Un athéisme suppose un Dieu que l'on nie, ou des
@@ -858,7 +858,7 @@ héroïsmes les plus rares, les dévouements les plus
 généreux ont abouti à peu près à une immense faillite,
 il est permis de penser que cette révolution non seulement fut poursuivie suivant de mauvaises méthodes
 révolutionnaires, mais surtout avait commencé après
-une insuflisante ou mauvaise préparation révolutionnaire. Cela me diminue considérablement la valeur de
+une insuffisante ou mauvaise préparation révolutionnaire. Cela me diminue considérablement la valeur de
 la grande Encyclopédie. Non pas que je ne reconnaisse
 
 [p. 29] et n'admire la grandeur de cet effort. Plus que personne
@@ -1335,7 +1335,7 @@ passe, — pour les divers crimes, faux témoignages, faux et
 complicité de faux, falsification de dossiers judiciaires, collusion, etc., dont ils peuvent être accusés, sont justiciables
 de conseils de guerre. C'est assez dire. Faut-il ajouter qu'en
 lespèce ces « tribunaux » seraient d'autant plus suspects
-qu'ils se composeraient d'ofliciers plus élevés en grade?
+qu'ils se composeraient d'officiers plus élevés en grade?
 D'autre part, il nous répugnerait (car nous avons eu et nous
 aurons de ces délicatesses), de faire abolir la compétence
 des conseils de guerre-en matière de droit commun, par une

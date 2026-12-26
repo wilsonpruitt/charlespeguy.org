@@ -670,7 +670,7 @@ Jean le Clerc, — introduction à courrier de France,
 grève générale des mineurs, du Bulletin de l'Office du tra:
 — — du même Bulletin, présentation de: grèves d'Ar-
 la lettre de convocation, — par Antonin Lavergne (IV-4,
-jeudi 20 novembre igo-2 un franc 180 Louise Lévi, — Congrès de Lyon, — compte-rendu analytique non ofliciel (-14, samedi 6 juillet 1901, un france
+jeudi 20 novembre igo-2 un franc 180 Louise Lévi, — Congrès de Lyon, — compte-rendu analytique non officiel (-14, samedi 6 juillet 1901, un france
 — — 35
 
 Maximilien Robespierre, — un livre du Dr. Karl: y
@@ -691,7 +691,7 @@ Desjardins, — catholicisme et critique (VI-17, mardi 23 mai
 …. la Lumière, — de Jérôme et Jean Tharaud, — le navire, le
 me cien, Timor, les ténèbres, juin 1900..... un franc 2
 
-Congrès de Lyon, — compte rendu analytique non ofliciel,. à
+Congrès de Lyon, — compte rendu analytique non officiel,. à
 . —par Louise Lévi(I-14, samedi 6 juillet 1907,un franc
 … courriers de Macédoine, — par Maurice Kahn, — cahiers
 de courriers (IV-22, mardi 20 aoiit igo3, deux francs 256 Madagascar, — Raoul Allier, — l'enseignement primaire

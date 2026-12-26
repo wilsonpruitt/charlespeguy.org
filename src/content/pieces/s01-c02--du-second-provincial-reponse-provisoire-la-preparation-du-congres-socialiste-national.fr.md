@@ -205,7 +205,7 @@ selon toute la vérité; je fais donc l'appoint, le complément; je fais alors c
 je t'ai plus haut donné à peu près la définition; ainsi
 les guesdistes ont dans mes cahiers une place plus
 grande que celle qu'ils ont dans la réalité; la seconde
-raison est du réel même; il suflit d'avoir assisté au
+raison est du réel même; il suffit d'avoir assisté au
 Congrès, à sa préparation, à l'affaire Dreyfus, pour
 avoir partout constaté le guesdisme et heurté le guesdiste; je tâche donc de donner aux guesdistes dans mes
 cahiers une place telle que la place qu'ils occupent
@@ -271,7 +271,7 @@ le doit, mais par une considération de parti. Mon compte
 
 [p. 9] rendu n'aurait donc pas été sincère, mais favorable
 à quelques-uns. Et alors de quel droit, par quel privilège
-aurais-je été sincèrement sévère pour ce prêtre qui gesticulait, pour ce sous-oflicier qui posait? — Je pouvais,
+aurais-je été sincèrement sévère pour ce prêtre qui gesticulait, pour ce sous-officier qui posait? — Je pouvais,
 diras-tu, ne parler pas de cette affiche. — Mon compte
 rendu aurait donc été favorablement incomplet, c'est-à-dire inexact, c'est-à-dire faux. Et de quel droit, par quel
 privilège aurais-je vu pour la critiquer l'affiche des nationalistes, et n'aurais-je pas vu, pour la critiquer, l'affiche des guesdistes? Nous devons même aux nationalistes l'égalité de la justice et de la critique.
@@ -338,7 +338,7 @@ et des antithèses, en quoi les bombes sont-elles plus
 des éléments, et les cartouches plus des hommes? »
 Que saurons-nous répondre à ces bonnes gens? Irons-nous enseigner plus savant que nous?
 
-Il ne suflit pas de propager, propager. Nous devons
+Il ne suffit pas de propager, propager. Nous devons
 faire attention à ce que nous propageons. Toute propagande qui n'est pas de vérité entière est mauvaise.
 L'étiquette ne suffit pas. Pendant les massacres d'Arménie un député socialiste allemand disait à un étudiant français: « Nous ne nous sommes pas emballés
 dans toute cette affaire comme les députés français;
@@ -366,7 +366,7 @@ unifié.
 
 Quand tous les groupes socialistes de France auront délibéré dans des congrès périodiques, quand ils auront fixé
 les questions de tactique, quand ils auront élu pour un an
-une commission permanente chargée de parer aux diflicultés soudaines et tenue de rendre ses comptes au congrès,
+une commission permanente chargée de parer aux difficultés soudaines et tenue de rendre ses comptes au congrès,
 tous les journaux socialistes seront nécessairement les
 interprètes, les défenseurs de la pensée commune du
 parti.
@@ -375,7 +375,7 @@ parti.
 nous cherchions, aux heures redoutables, conseil et point
 d'appui? Nous n'avons pas peur des responsabilités et nous
 sommes heureux, dans cette tourmente obscure où tous
-nous étions troublés, d'avoir aflirmé sans détour notre
+nous étions troublés, d'avoir affirmé sans détour notre
 pensée. Mais qui ne voit que les militants sont exposés aux
 erreurs les plus redoutables s'ils ne peuvent être en contact permanent avec tout le parti?
 
@@ -1003,7 +1003,7 @@ membre du Parti ouvrier, qui allait attendre de Pressensé à la gare. C'est un 
 socialiste, Debierre, qui présidait la réunion. Siauve-
 Évausy, rédacteur en chef du Réveil du Nord, organe du
 Parti ouvrier, était au bureau. Assurément, dans l'immense salle de l''Hippodrome, où tant de fois avec
-Guesde, avec Lafargue nous avons aflirmé la grande
+Guesde, avec Lafargue nous avons affirmé la grande
 idée socialiste devant des milliers de prolétaires, les
 ouvriers formaient la plus grande partie du public. L'assemblée me donnait la plus haute marque d'estime
 
@@ -1055,7 +1055,7 @@ payer le troisième four, à moitié fait déjà et qui sera
 
 fini en septembre. Si la Bourse du Travail estime
 
-que nous sommes en eflet des « socialistes prétendus » ayant détourné le prolétariat de ses devoirs et
+que nous sommes en effet des « socialistes prétendus » ayant détourné le prolétariat de ses devoirs et
 
 intérêts de classe, il est indigne d'elle d'accepter notre
 concours.
@@ -2234,7 +2234,7 @@ M. Le MINISTRE... réclamé depuis très longtemps par tous
 ceux qui veulent que les lois sur le travail soient appliquées
 {Interruptions à droite), attendu qu'avec quatre ou cinq catégories de travailleurs ayant des durées d'heures différentes,
 il est impossible aux inspecteurs d'inspecter d'une façon
-suflisamment efficace et par conséquent impossible d'assurer
+suffisamment efficace et par conséquent impossible d'assurer
 le respect de la loi. /Très bien! très bien! à gauche et sur divers bancs au centre)
 Mais il y a dans les résolutions de la commission un
 second point qui n'est pas d'une moindre importance. La
@@ -2379,7 +2379,7 @@ vous demande et que vous reculerez devant les responsabilités qu'il entraînera
 Il faut bien se persuader que la question qui vous est
 soumise est celle-ci: la loi du 2 novembre 1892 a apporté
 de nouvelles garanties pour le travail des enfants, une
-nouvelle défense, insuflisante, il est vrai, mais enfin bien
+nouvelle défense, insuffisante, il est vrai, mais enfin bien
 supérieure à ce qu'elle était dans la loi de 1874 pour le
 travail des enfants, des filles mineures et des femmes. Il
 s'agit de savoir si cette loi sera appliquée le 1° janvier 1900
@@ -2390,7 +2390,7 @@ d'avis et s'est rangé aux arguments patronaux par lesquels
 on demande que la loi de 1892, jusqu'ici très mal observée,
 ne soit plus appliquée du tout. J'ai pensé que vous ne
 voudrez pas suivre le Gouvernement et la commission
-dans cette voie de réaction; vous voudrez aflirmer que la
+dans cette voie de réaction; vous voudrez affirmer que la
 loi de 1892 a été faite par vos prédécesseurs sérieusement,
 en vue de son application, qu'il n'est pas possible, après en
 avoir promis l'observation, que la Chambre décide qu'elle
@@ -2620,7 +2620,7 @@ les efforts magnifiques et efficaces qui ont été faits à Brünn
 et à Zwickau et qui ont abouti à l'établissement de la
 journée de dix heures pour les tisseurs? Est-ce que vous
 n'avez pas vu la classe ouvrière combattre avec une admirable énergie pour arriver au but principal qu'elle poursuivait: la réduction à dix heures de la journée de travail?
-[p. 87] Croyez-vous qu'elle aurait pu faire cet effort aussi eflicacement, s'il n'y avait pas eu des lois protectrices de l'enfance? et l'appui économique qui en résulte?
+[p. 87] Croyez-vous qu'elle aurait pu faire cet effort aussi efficacement, s'il n'y avait pas eu des lois protectrices de l'enfance? et l'appui économique qui en résulte?
 
 Par conséquent, messieurs, vous le voyez, le progrès
 marche partout; on n'a jamais commencé par limiter les
@@ -2699,7 +2699,7 @@ d'édicter par ces règlements l'observation de la loi, il a créé
 exceptions sur exceptions pour rendre son application plus
 difficile. Quand on veut qu'une loi soit appliquée, il faut
 qu'elle soit simple et claire et que son mode d'application
-soit cherché de bonne foi. C'est ce qu'on n'a pas fait dans l'espèce. On avait déjà des inspections insuflisantes, et on crée
+soit cherché de bonne foi. C'est ce qu'on n'a pas fait dans l'espèce. On avait déjà des inspections insuffisantes, et on crée
 des embarras aux inspecteurs non seulement en tournant
 contre eux les obscurités de la loi, mais en leur opposant
 des règlements d'administration publique compliqués, pleins
@@ -3723,7 +3723,7 @@ amendement, monsieur le président.
 M. LE président. — La parole est à M. Cadenat.
 
 M. CADENAT, — Messieurs, j'avais demandé la parole pour
-[p. 119] la discussion générale de la loi, mais il suflira que je développe mes observations à propos de l'article 3.
+[p. 119] la discussion générale de la loi, mais il suffira que je développe mes observations à propos de l'article 3.
 
 Le deuxième paragraphe de cet article porte qu'au bout
 d'une période de trois années, la durée du travail ne sera plus
@@ -3948,7 +3948,7 @@ des bancs républicains que sont parties ces paroles? (Vifs applaudissements)
 Nous voulons, tenant l'armée en dehors des partis et
 de la politique, faire ce qui est nécessaire à sa discipline et ce qui peut seul faire sa force et sa grandeur.
 C'est parce que nous y sommes tranquillement résolus
-qu'il suflira de le dire, pour dissiper ce fantôme, chasser
+qu'il suffira de le dire, pour dissiper ce fantôme, chasser
 ce nuage et faire apparaître aux yeux des électeurs, —
 qui en sont aussi, de l'armée, tous en sont — que tout
 cela, ce sont paroles vaines, manœuvres de parti. Le
@@ -4101,7 +4101,7 @@ le développement ou en empêcher les excès.
 
 Il faut aller droit à cette question, et je dirais volontiers que c'est celle qu'aux élections prochaines je voudrais voir traiter avant toutes les autres. Il faut engager
 la lutte contre les congrégations, non pas par des mesures simplement administratives, comme au temps des
-décrets, vous avez vu qu'elles n'ont pas sufli, parce que
+décrets, vous avez vu qu'elles n'ont pas suffi, parce que
 la sanction définitive de la loi leur manquait, mais par
 le vote aussi rapide que possible de lois énergiques.
 S'il est terrain sur lequel il soit de notre devoir de
@@ -4181,7 +4181,7 @@ toutes les autres. (Très bien! très bien
 
 !) Impôt progressif, retraites ouvrières, revision constitutionnelle Mais je m'aperçois qu'après vous avoir promis d'être
 bref, je me laisse entraîner à parler plus longtemps que
-je n'aurais voulu. Aussi bien quelques minutes me sufliront pour achever d'exposer ce que j'avais l'intention de
+je n'aurais voulu. Aussi bien quelques minutes me suffiront pour achever d'exposer ce que j'avais l'intention de
 dire.
 
 Le reste de notre programme, ai-je grand besoin de le
@@ -4282,7 +4282,7 @@ une majorité hostile à la République; et pourtant, dès
 [p. 139] le mois de juillet 1871, c'est-à-dire trois mois après
 l'installation et les débuts de cette assemblée, la
 France envoyait à Versailles un nombre de républicains
-suflisant pour combattre les réactionnaires dans l'Assemblée nationale et parvenir à imposer la République.
+suffisant pour combattre les réactionnaires dans l'Assemblée nationale et parvenir à imposer la République.
 
 Vous le voyez, le bon sens du peuple français est
 toujours le même. Il saura répondre de très haut, avec

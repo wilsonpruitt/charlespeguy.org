@@ -202,7 +202,7 @@ parents; je vous en prie donc, faites ces choses.
 Cela servira à deux fins: il sera possible d'apprendre moins, puisque la journée sera remplie de la
 façon la plus utile et la plus naturelle, et les enfants
 s'habitueront ainsi à la simplicité, au travail, à se
-suflire à eux-mêmes.
+suffire à eux-mêmes.
 S'il vous plaît, faites-le. Vous en serez satisfaite
 dès le premier mois, et les enfants encore plus.
 
@@ -520,7 +520,7 @@ Le pèlerin après des mois arriva joyeux en la
 cité de Jérusalem. Quand il eut visité le Saint
 Sépulcre, adoré et baisé toutes les reliques, il
 connut que la contemplation des lieux saints ne
-suflirait pas à remplir son cœur. L'ennui le prit, et
+suffirait pas à remplir son cœur. L'ennui le prit, et
 le regret de son pays.
 
 Au bout d'une semaine il songeait déjà au retour.
@@ -1492,7 +1492,7 @@ Les nobles de Rome se décidèrent à se réunir.
 L'un d'eux se leva et dit:
 
 — Notre Seigneur le Pape Léon, nous ne voulons
-pas l'accuser; mais nous nous étonnons grandement que tu ne daignes oflicier. Et nous te demandons humblement pourquoi.
+pas l'accuser; mais nous nous étonnons grandement que tu ne daignes officier. Et nous te demandons humblement pourquoi.
 
 Le pape ne sait que répondre; il est triste en son
 cœur. À voix basse il implore l'aide de la douce
@@ -1551,7 +1551,7 @@ page 284), et le petit travail qu'il a consacré au Barzaz-Breiz (Bouillon, édi
 Je ne saurais toutefois déterminer dans quelle mesure
 mon original breton est un faux, et jusqu'à quel point
 la Villemarqué a remanié ou fabriqué de toutes pièces
-son document. Mais tout ceci suflit pour la conscience
+son document. Mais tout ceci suffit pour la conscience
 scientifique: car le poème ne laisse pas d'être beau, et
 le plus diligent des bretonnants d'aujourd'hui, M. Anatole Le Braz, m'a dit toute l'estime qu'il en fait.
 
@@ -1655,7 +1655,7 @@ Hohé! souffleurs, ho! de l'haleine!
 Hohé! soufflons, ho! des poumons. Soufflez, bons gars, à bouche pleine.  
 Soufflions ce feu comme démons.  
 J'ai beau souffler, j'y perds ma peine.  
-Soufllez, soufflez. Qu'a-t-il ce feu?  
+Soufflez, soufflez. Qu'a-t-il ce feu?  
 C'est du bois sec, monsieur, du frêne,  
 Qu'est-ce qu'il a ce bois, bon Dieu?
 

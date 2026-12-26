@@ -603,7 +603,7 @@ Quand viendra le temps,
 En moins d'un instant,  
 Je connais pour tant  
 De savoir constant Qui vous y tiendra;  
-— J'aflirme, dit le roi,  
+— J'affirme, dit le roi,  
 Que nul ne me tiendra sans bois.
 
 h. Dit le roi Dagobert:  
@@ -612,7 +612,7 @@ Ni prince ni roi
 Le chaud ni le froid  
 L'audace ou l'effroi  
 Pris ne m'y tiendra;  
-J'aflirme, dit le roi,  
+J'affirme, dit le roi,  
 Que nul ne me tiendra sans bois.
 
 [p. 48] Dit le roi Dagobert  

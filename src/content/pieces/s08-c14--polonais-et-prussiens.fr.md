@@ -2311,7 +2311,7 @@ En attendant, le gouvernement montre par des actes
 la crainte que lui inspirent les sociétés de gymnastique.
 polonaises. Dernièrement encore (janvier 1907), il intentait un procès contre vingt-deux Polonais, parmi lesquels M. de Koscielsky, accusé d'avoir mis le parc de
 sa propriété de Miloslaw à la disposition d'une réunion
-sokoliste secrète. Il est vrai que, faute de preuves suflisantes, le tribunal de Gnesen a été forcé d'acquitter les
+sokoliste secrète. Il est vrai que, faute de preuves suffisantes, le tribunal de Gnesen a été forcé d'acquitter les
 prévenus.
 Le 24 novembre 1906, la cause slave faisait une
 grande perte par la mort de l'archevêque de Posen,

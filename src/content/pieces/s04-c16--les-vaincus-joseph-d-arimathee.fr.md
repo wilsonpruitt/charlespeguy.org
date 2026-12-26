@@ -223,7 +223,7 @@ C'est chez Hanan qu'ils l'ont conduit, au sortir du
 val de Cédron. Je n'y étais point, prévenu parmi les
 derniers, et non par hasard, je suppose, mais ils
 s'y trouvaient réunis vingt-trois ensemble, et tu
-sais que cela suflit.… Ils l'ont condamné pour blasphème... Ce matin, dans la salle de pierre, à la
+sais que cela suffit.… Ils l'ont condamné pour blasphème... Ce matin, dans la salle de pierre, à la
 douzième heure, plus des trois quarts du Sanhédrin
 ont ratifié.
 NICODÈME
@@ -481,7 +481,7 @@ sommes, que voulons-nous? Nous voulons délivrer
 et le règne de Dieu dans nos villes et dans nos
 champs! Que faut-il? Réveiller la foi morte, faire
 que des tisons épars se lève l'immense incendie,
-qu'Israël soit un corps, un cœur, un souflle ardent!
+qu'Israël soit un corps, un cœur, un souffle ardent!
 Sommes-nous trop d'ouvriers pour la tâche?
 Repousserez-vous l'homme du peuple parce qu'il
 parle un autre langage ou qu'il porte un autre manteau? Donnerez-vous aux pèlerins de Pâques qui
@@ -1749,7 +1749,7 @@ en parlant.) Je leur ai permis de venir une dernière
 fois. il le fallait. Il vaut mieux, pour eux et pour
 nous, qu'ils parlent ici, porte close, que de faire
 sonner les places... C'est assez d'une croix... et
-moi-même, peut-être?.… Il suflit. — Ensuite qu'ils
+moi-même, peut-être?.… Il suffit. — Ensuite qu'ils
 partent!.… ils partiront... c'est Pierre qui va les
 conduire... Demain ils seront loin, dispersés...
 

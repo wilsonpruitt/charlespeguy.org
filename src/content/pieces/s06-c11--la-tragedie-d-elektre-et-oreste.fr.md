@@ -1922,7 +1922,7 @@ C'est toi qui oses maintenant sourire?
 
 Oui, de bonheur.  
 Sur ta méchanceté, sur ta haine envieuse  
-Je souflle: elles ne me pèsent pas plus que le fardeau  
+Je souffle: elles ne me pèsent pas plus que le fardeau  
 Que la poitrine chasse d'une haleine, — ainsi!  
 La haine ni l'amour ne ressuscite pas les morts.  
 Il n'est que la vengeance, je le sais.
@@ -2180,7 +2180,7 @@ KLYTEMNESTRE
 Vaillante pour toi, pour toi vivante: mais aime-moi.  
 Plus guerrière pour toi que l'armée pour Hélène;  
 Plus guerrière que la mer à l'assaut des îles,  
-Quand l'ardente tempête souflle du ciel qui fume;  
+Quand l'ardente tempête souffle du ciel qui fume;  
 Pour te garder, plus brave que vous tous dans vos guerres...  
 Ægisthe, maintenant, ne rentres-tu pas au palais?  
 Le bain est préparé, n'iras-tu pas? l'eau parfumée,  
@@ -3244,7 +3244,7 @@ La vie, et qui, depuis, a si longtemps dormi dans l'ombre:
 La hache du bourreau, l'outil sacré du châtiment.  
 Frère, sept ans je l'ai gardé l'arme des assassins  
 Pour venger l'assassiné. Prends cette hache, prends-la.  
-Vois aussi ce couteau, c'est le lâche voleur de souflle,  
+Vois aussi ce couteau, c'est le lâche voleur de souffle,  
 ; Le renard qu'ils lancèrent à la gorge d'Agamemnon.  
 Je le garde pour moi. Il est fait à ma main.  
 À Rouge et d'or. Et le fil coupe l'obscurité qui crie,  
@@ -4648,7 +4648,7 @@ ORESTE
 
 Va-en. Écoute, mère: ne me répète pas  
 Toujours ainsi que tu es ma mère, ma mère;  
-Et pourquoi, d'un souflle méchant, murmures-tu toujours:
+Et pourquoi, d'un souffle méchant, murmures-tu toujours:
 
 Parricide! — fils parricide! — parricide!  
 Finis, ma mère. — Tu as tué ta mère. — Oui.
@@ -5582,7 +5582,7 @@ En prenant en mains la cause d'un adversaire, en soi fort
 peu sympathique, la Ligue eût prouvé sans conteste qu'elle
 a uniquement en vue la défense des principes et qu'elle [p. 225] poursuit l'arbitraire partout où il se manifeste. Je sais bien
 qu'un vœu, provoqué sans doute par cet incident, a été formulé au congrès de 1904; mais cette protestation tardive
-sous cette forme générale est peut-être insuflisante pour
+sous cette forme générale est peut-être insuffisante pour
 rappeler aux pouvoirs publics l'existence d'une association
 destinée à signaler et réprouver tout attentat à la liberté
 individuelle.
@@ -5613,7 +5613,7 @@ justice répressive de pièces non communiquées à la défense.
 Il semble qu'après l'affaire Dreyfus, celle du professeur:
 : Hervé et quelques autres, pour ne parler que de celles qui
 ont fait scandale, la nécessité d'un acte législatif se faisait
-suflisamment sentir. L'initiative d'une section provoqua
+suffisamment sentir. L'initiative d'une section provoqua
 l'étude et la discussion de la question par un comité de
 juristes. Un remarquable rapport fut rédigé sous forme de
 

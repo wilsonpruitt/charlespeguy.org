@@ -293,7 +293,7 @@ qu'une fédération où entraient, pour tout ou partie de
 d'ordres très divers: rois et comtes, évêques et abbés,
 villes. Et que d'être pour ainsi dire collègues dans;
 l'Empire ne signifiait pas qu'on dût se développer suivant une même loi et vivre une histoire commune,
-l'exemple de l'Alsace et de la Lorraine suflirait à le
+l'exemple de l'Alsace et de la Lorraine suffirait à le
 prouver.
 ï Si l'on veut se guider avec quelque clarté dans l'histoire touffue et mouvementée de ce pays, il convient
 de ne pas perdre de vue deux points importants: — d'abord, que l'unité de l'Alsace est fort récente, et
@@ -710,7 +710,7 @@ ou seigneurs du pays, sous lesquels, pacifiquement, il se
 
 [p. 34] la maison de Lorraine, firent progresser d'un grand
 pas et l'unité des pays lorrains et leur indépendance à
-tendance française: René II, qui avait aflirmé énergiquement la personnalité de la Lorraine en brisant la
+tendance française: René II, qui avait affirmé énergiquement la personnalité de la Lorraine en brisant la
 fortune de Charles le Téméraire sous les murs de
 Nancy (1475), sut réunir sous son pouvoir ou celui des
 siens, non seulement le comté de Bar, mais encore les
@@ -738,7 +738,7 @@ ban et justice; maïs il les délègue à l'évêque et il ne les
 
 à Metz. (1) Et l'on ne tenait pas à sa présence. A mesure
 qu'augmentait la méfiance à son égard, la tendance
-vers la France s'aflirmait. On aurait souhaité surtout
+vers la France s'affirmait. On aurait souhaité surtout
 la neutralité. Un moment vint où elle ne fut plus possible. Dans la grande lutte du seizième siècle entre les
 maisons de France et d'Autriche, les armées des deux
 adversaires parcouraient sans cesse et se disputaient
@@ -2130,7 +2130,7 @@ ce bois, et d'où dépendait aussi du minerai, avait été
 
 [p. 87] oubliée sur la carte-base, mais, indubitablement, de par
 sa situation, elle devait rester en territoire français.
-Pourtant, hameau d'Aumetz, aflirmait le commissaire
+Pourtant, hameau d'Aumetz, affirmait le commissaire
 allemand, elle doit suivre le sort d'Aumetz. Assertion
 inexacte, réplique le commissaire français: Crusnes est
 commune indépendante depuis cinquante ans. Opposition énergique du Français, qui finit par obtenir gain de
@@ -2258,7 +2258,7 @@ ce qui se produisit finalement, — et ce qui explique
 la formule souvent employée: l'Alsace et la Lorraine
 furent la rançon de la France: être la rançon, c'est-à-
 dire payer de son existence ou de son bonheur l'existence et le bonheur d'autrui. Aussi, une fois la paix
-faite, quelque eflrayants désastres que la France ait
+faite, quelque effrayants désastres que la France ait
 subis, matériels et moraux, collectifs et individuels, elle
 reprit peu à peu sa vie normale, elle persévéra dans
 son être d'avant la guerre. Les Français restaient
@@ -3105,7 +3105,7 @@ aussitôt voix prépondérante: ne pas voir ses fils
 devenir soldats allemands. « Il avait des fils, il est
 parti expression simple, syllogisme elliptique, qui
 fut courant à cette époque, et qui, quarante ans après,
-est encore à lui seul une explication suflisante,
+est encore à lui seul une explication suffisante,
 lorsqu'on parle, entre gens de là-bas, des départs au
 temps de l'option. Alors, dans un élan où se confondaient, également surexcités par la crise, la fidélité au
 moi national et l'aversion pour le non-moi étranger, (1)
@@ -4715,7 +4715,7 @@ jeunes Allemands fonctionnaires, nés dans le pays,
 cessent d'entasser des pots de bière, le soir, autour des
 tables de brasserie, sourient de la raideur des [p. 179] lieutenants, et disent déjà: « Nous autres Alsaciens-Lorrains ».
 « Au lieu de germaniser, nous nous francisons
-», confiait un juge à un oflicier. (1) La Grèce captive
+», confiait un juge à un officier. (1) La Grèce captive
 séduisit son farouche vainqueur: joli souvenir classique,
 auquel il ne faudrait pas faire trop confiance, mais qui,
 dans certains cas, ne s'impose pas sans raison à
@@ -5225,7 +5225,7 @@ milliards restants, et où le nombre des troupes allemandes
 ne dépassera pas cinquante mille hommes. S. M. l'Empereur
 sera disposée à substituer à la garantie territoriale consistant dans l'occupation partielle du territoire français une
 garantie financière, si elle est offerte par le Gouvernement
-français dans des conditions reconnues suflisantes par
+français dans des conditions reconnues suffisantes par
 S. M. l'Empereur et Roi pour les intérêts de l'Allemagne.
 Les trois milliards dont l'acquittement aura été différé
 porteront intérêts à cinq pour cent à partir de la ratification de la présente Convention.
@@ -5882,7 +5882,7 @@ le chemin de fer de Paris à Avricourt, et le chemin de fer
 d'Avricourt à Cirey.
 Le Gouvernement français prendra à sa charge les frais
 d'une station de chemin de fer à construire sur le terrain
-choisi par le Gouvernement allemand, et qui suflira aux
+choisi par le Gouvernement allemand, et qui suffira aux
 intérêts militaires et commerciaux autant que celle d'Avricourt.
 Les devis de cette construction seront faits d'un commun
 accord; le Gouvernement allemand aura soin de la faire

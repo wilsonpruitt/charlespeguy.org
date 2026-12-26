@@ -653,7 +653,7 @@ qu'on voie nettement de quelle manière ils doivent être pliés
 et fermés, et ne doivent porter rien d'autre que ce qui est RU:
 Le stipulé ci-dessus.
 ‘ER En même temps que les bulletins de vote, il est envoyé
-aux commissions électorales un nombre suflisant d'exemplaires de la feuille rectifiée comprenant les listes de
+aux commissions électorales un nombre suffisant d'exemplaires de la feuille rectifiée comprenant les listes de
 candidats et un timbre électoral avec accessoires. La feuille
 rectifiée est en outre distribuée comme il est dit à l'article
 Le timbre électoral doit être identique pour tous les districts de vote dans le cercle électoral.
@@ -1260,7 +1260,7 @@ peuvent former chacune un groupe.
 pourtant intéressantes, plus intéressantes que bien
 d'autres. Les personnes qui, dans un pays de civilisation comme la France, s'intéressent spécialement à des
 questions d'ordre idéal, et les font passer avant les intérêts de parti, ne sont pas très nombreuses; et cependant
-leurs voix réunies formeraient peut-être un total suflisant pour assurer l'élection d'un député représentant
+leurs voix réunies formeraient peut-être un total suffisant pour assurer l'élection d'un député représentant
 leurs intérêts. C'est le cas pour les artistes, les gens
 préoccupés de l'avenir des travaux scientifiques. Nous
 en dirons autant du groupe des « techniciens » forcément disséminés sur le territoire. Pourquoi les beaux-arts n'auraient-ils pas leurs représentants aussi bien que
@@ -1486,7 +1486,7 @@ ne peut le discuter sans avoir exposé les principes de
 
 la scrutation. Mais une fois ces principes exposés et:
 
-À démontrés sur un exemple, un peu de réflexion suflira
+À démontrés sur un exemple, un peu de réflexion suffira
 
 : pour que chaque lecteur se rende compte de la tactique
 
@@ -1922,7 +1922,7 @@ la somme de leurs chiffres de voix. Ce chiffre de voix
 est une bonne expression de la confiance qu'ont les ne.
 écteurs dans le candidat. D'autre part nous avons
 _que les candidats communs, en général, n'occupent pas
-es premières places; et les thiflres de voix de ces candidats, dans la pratique, seront toujours assez voisins EE:
+es premières places; et les chiffres de voix de ces candidats, dans la pratique, seront toujours assez voisins EE:
 des chiffres de comparaison. » Une seule exception doit être faite à la règle. Dans le Pal
 cas de candidatures communes, il y a toujours un parti
 qui doit être considéré comme celui auquel le candidat “1

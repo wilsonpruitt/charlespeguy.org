@@ -544,7 +544,7 @@ le premier jour de l'an, aussi je ne le vois pas venir sans
 un certain serrement de cœur. Ah, si je pouvais avoir mes
 cinq enfants autour de moi, ce serait un bien beau jour!
 C'est égal, je suis moins triste que tu ne le penses peut-être, chère enfant; je te sais, je te sens heureuse et aimée,
-cela ne doit-il pas me suflire, ou du moins compenser un
+cela ne doit-il pas me suffire, ou du moins compenser un
 peu ma privation? Puis enfin nous avons l'avenir devant
 nous, et j'espère un jour réunir autour de nous tous nos
 
@@ -1515,7 +1515,7 @@ paresseux à plus de 100 degrés. Mais le sentiment chrétien
 qui veut que l'on fasse aux autres ce que, etc.., puis le
 plaisir de blaguer un peu avec toi, l'espoir de te distraire
 un moment, les instances de Nicole, le manque d'excuse,
-voilà je pense suflisamment de raisons pour réagir contre
+voilà je pense suffisamment de raisons pour réagir contre
 la réaction.
 
 Tu sauras donc que c'est un Maître ès-arts qui t'écrit.
@@ -1795,7 +1795,7 @@ Fernand à sa mère
 
 Constantine, 14 juin 1862. D'un côté, j'aurais de grands avantages en allant à
 Saumur: d'abord la promesse du colonel de me nommer:
-sous-oflicier dans le courant de l'année, ensuite l'instruction
+sous-officier dans le courant de l'année, ensuite l'instruction
 que j'acquerrais là, me servirait pendant tout le reste de ma
 Carrière militaire.
 

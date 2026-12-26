@@ -637,7 +637,7 @@ Cher monsieur,
 
 Je viens d'être assez gravement malade, ce qui m'a empêché de vous écrire plus tôt pour vous prier, si possible, de m'adresser quatre ou cinq numéros de l'*Aurore* du 5 mars, où se trouve votre article: *Comment je me suis souvenu.*
 
-C'est par erreur que vous nommez mon frère Antoine, qui ne connaissait même pas mon vieux camarade et bon ami Razoua, qu'il vit une seule fois dans notre appartement du boulevard Malesherbes, le jour où je partais pour Genève avec le dit Razoua, très bien grimé et méconnaissable, mon secrétaire particulier, sous le nom d'Esteban Martinez, ancien sous-oflicier à la Légion étrangère.
+C'est par erreur que vous nommez mon frère Antoine, qui ne connaissait même pas mon vieux camarade et bon ami Razoua, qu'il vit une seule fois dans notre appartement du boulevard Malesherbes, le jour où je partais pour Genève avec le dit Razoua, très bien grimé et méconnaissable, mon secrétaire particulier, sous le nom d'Esteban Martinez, ancien sous-officier à la Légion étrangère.
 
 Déjà, au 31 octobre, l'ami Razoua était venu, dans la nuit, se réfugier chez moi, rue Caumartin, où j'occupais seul l'ancien appartement de la veuve du sculpteur Pradier.
 
@@ -1527,7 +1527,7 @@ On désarme municipaux et sergents de ville... Quelques bourrades... Ils se disp
 
 Victoire!... C'est fini... Il n'y aura pas eu de sang versé.
 
-*Neuf heures.* — On élève à la hâte des barricades à l'entrée des rues qui conduisent aux Buttes... Les soldats du 88e sont toujours là. Il faut s'occuper d'eux... Ils n'ont ni vivres, ni ordres, ni rien... On les emmène pour les restaurer... Les officiers les regardent s'éloigner... Ils ne font rien pour les retenir. Beaucoup sont d'anciens sous-ofliciers qui ont gagné leurs galons pendant la campagne...
+*Neuf heures.* — On élève à la hâte des barricades à l'entrée des rues qui conduisent aux Buttes... Les soldats du 88e sont toujours là. Il faut s'occuper d'eux... Ils n'ont ni vivres, ni ordres, ni rien... On les emmène pour les restaurer... Les officiers les regardent s'éloigner... Ils ne font rien pour les retenir. Beaucoup sont d'anciens sous-officiers qui ont gagné leurs galons pendant la campagne...
 
 [p. 95] — La guerre est finie, dit l'un d'eux. Nous ne demandons qu'à retourner chez nous...
 

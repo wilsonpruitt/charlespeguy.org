@@ -92,7 +92,7 @@ grande de leur savoir.
 Il apparaît qu'on n'ait eu quelque exigence qu'en
 matière de religion, et que la principale cause du renvoi.
 d'un maître ait toujours été un manque de soumission
-absolue envers l'autorité ecclésiastique ou une insuflisance en matière d'enseignement religieux.
+absolue envers l'autorité ecclésiastique ou une insuffisance en matière d'enseignement religieux.
 
 A titre de document, nous donnons la copie textuelle
 d'un « Brévet d'instituteur laïque », en date du 7 avril
@@ -948,7 +948,7 @@ puisque c'est ce dernier qui est le facteur premier et
 essentiel de la constitution du dossier qui servira à
 lapprécier et qui le suivra dans toute sa carrière.
 Il serait aisé de fournir de nombreux exemples à
-l'appui de ces dires; trois sufliront: N'a-t-on pas
+l'appui de ces dires; trois suffiront: N'a-t-on pas
 imposé dans certaines circonscriptions l'écriture droite? Le
 … Or, la question est si loin d'être résolue que, récemment encore, au Sénat, le Ministre de l'Instruction
 publique était averti qu'une discussion approfondie:
@@ -1433,9 +1433,9 @@ formes que la liste des ouvrages autorisés à circuler « dans les écoles publ
 Pour terminer, demandons que l'essai préconisé ci-dessus, d'une organisation nouvelle de l'enseignement
 primaire privé, soit tenté. Quitte, ensuite, si la mesure
 
-était jugée insuflisante ou inefficace, à y apporter les
+était jugée insuffisante ou inefficace, à y apporter les
 modifications que l'expérience suggérerait. Mais nous
-avons confiance en la suflisance et l'efficacité de cette
+avons confiance en la suffisance et l'efficacité de cette
 mesure.
 Retour à la question. — Pour faire suite
 Selon la vieille définition donnée en 1833, les écoles; à
@@ -1478,7 +1478,7 @@ posséder les candidats au Brevet supérieur?
 
 [p. 54] À Jusqu'à ces dernières années, encore, ce souhait
 n'aurait pu recevoir satisfaction, puisqu'il n'existait
-pas un nombre suflisant d'écoles où ils pussent acquérir
+pas un nombre suffisant d'écoles où ils pussent acquérir
 cette instruction. Maïs, maintenant, étant donné les
 créations multiples d'écoles primaires supérieures et
 de cours complémentaires, étant donné le relèvement
@@ -2895,7 +2895,7 @@ lorsque les écoles nationales professionnelles, les écoles
 d'enseignement technique et les écoles primaires supérieures d'apprentissage ont passé sous l'autorité du
 Ministère du Commerce. Il est probable que, précisément à ce moment, on a dû arguer de très lourdes
 besognes à accomplir, et que le cadre ordinaire n'y
-pourrait suflire, puisque les employés qui devenaient
+pourrait suffire, puisque les employés qui devenaient
 disponibles ont été répartis dans les divers bureaux,
 sans qu'aucune réduction ait été opérée.
 
@@ -3111,7 +3111,7 @@ même en des points très importants, leur œuvre a prêté
 
 La plupart des défauts reconnus et reprochés à
 l'Administration centrale proviennent de ce que le
-Directeur ne connaît pas ou ne connaît qu'insuflisamment le service. N'entrant pas dans le détail et n'y
+Directeur ne connaît pas ou ne connaît qu'insuffisamment le service. N'entrant pas dans le détail et n'y
 attachant pas l'importance voulue parce qu'il l'ignore,
 il pense juger de haut, tandis qu'en réalité il ne juge
 pas. Il se laisse diriger inconsciemment par son entourage des bureaux, qui a tôt fait de le circonvenir et

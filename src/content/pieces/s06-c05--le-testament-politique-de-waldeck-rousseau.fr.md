@@ -781,7 +781,7 @@ pas chercher ailleurs la cause d'une agitation, inconnue
 jusqu'ici, disait avant-hier M. le président du Conseil,
 tout à fait hors de proportion avec ce qu'on pouvait
 attendre d'une exécution rationnelle, espacée sur un laps
-de temps suflisant, de la loi de 1901, et qui ne saurait
+de temps suffisant, de la loi de 1901, et qui ne saurait
 se prolonger sans les plus graves inconvénients.
 L'œuvre de défense et de reprise des droits nécessaires
 de l'État est également chère à tous les républicains;
@@ -1757,7 +1757,7 @@ que, par une modification de la procédure, et en transformant peu à peu, peut-
 l'ont faite, une loi de contrôle en une loi d'exclusion, on
 a créé une situation lourde, complexe, à laquelle les
 ressorts ordinaires du Gouvernement, de même que ses
-ressources, ne pouvaient pas suflire. (Marques d'assentiment au centre)
+ressources, ne pouvaient pas suffire. (Marques d'assentiment au centre)
 
 Je ne pense pas que qui que ce soit ait envisagé la
 possibilité de réaliser, soit en quelques semaines, soit
@@ -1978,7 +1978,7 @@ que, en effet, c'était un bouleversement profond apporté
 dans son économie.
 Sur ce point, me voici affranchi de l'embarras qui
 pesait sur mes premières paroles, car pour justifier
-l'aflirmation que je viens de formuler, je ne suis plus
+l'affirmation que je viens de formuler, je ne suis plus
 exposé à me trouver en contradiction avec l'opinion
 qui, à la première heure du moins, fut exprimée par le
 ministère actuel.
@@ -2371,7 +2371,7 @@ tirées de ces prémisses? Ai-je pensé que, partant de là,
 on devait édicter une incapacité absolue contre toutes
 les congrégations? Mais le fait même de la loi de 1901,
 les dispositions qu'elle contient, et qu'on rappelait tout
-à l'heure, seraient un démenti suflisant. J'ajoute que les
+à l'heure, seraient un démenti suffisant. J'ajoute que les
 mêmes conclusions ayant été tirées des mêmes paroles
 et par l'honorable M. Viviani et par l'honorable
 
@@ -2884,7 +2884,7 @@ créé du jour au lendemain (1) une de ces situa-
 (1) Rayé: des obligations des charges.;
 
 [p. 119] tions auxquelles ni les ressorts ordinaires du
-pouvernt gouvernement ni ses ressources ne suflisent —
+pouvernt gouvernement ni ses ressources ne suffisent —
 Aussi n'ai-je jamais pensé. —
 LE Nous n'avons donc pas considéré que le
 poids d'une pareille entreprise fût trop léger
@@ -2913,7 +2913,7 @@ M. le P. a entreprise. Elle n'a jamais eu pour but de
 permettre par voie indirecte d'établir au profit de l'enseign laïque un monopole. Je l'ai dit en répond à l'hon
 M. Brisson; j'ai déclaré que l'enseignt libre devait être
 assujeti à de nouvelles garanties, mais que nous n'entrerions pas dans la voie du monopole —
-La loi de 1907 suflirait-elle à réduire le nombre excessif des congréganistes?
+La loi de 1907 suffirait-elle à réduire le nombre excessif des congréganistes?
 oui — puisqu'elle permet de
 limiter le personnel —
 — de réduire la main-morte?
@@ -3557,7 +3557,7 @@ entendu que les mêmes établiss compris dans la
 [p. 160] demande dont le rejet était proposé, pourraient faire
 l'objet de demandes nouvelles.
 
-Mais j'abrège, et il suflit de dire en résumé que peu
+Mais j'abrège, et il suffit de dire en résumé que peu
 à peu sous l'effort des partis, l'application de la loi,
 l'acte de juridiction dont les caractères ont été si bien
 définis par MM. T. et C — ont fait place à une question
@@ -4121,7 +4121,7 @@ débat de cette nature.
 Cette éventualité lui paraissait peu probable s'il
 s'agissait d'autoriser, elle lui paraissait plus redoutable
 s'il s'agissait de refuser l'autorisation.-Le refus par la
-Chambre suflirait-il 2... sur les bancs de cette assemblée on répondait non puisqu'il faut une loi! le gouvt
+Chambre suffirait-il 2... sur les bancs de cette assemblée on répondait non puisqu'il faut une loi! le gouvt
 s'associait à cette protestation — et dans le règlement
 du 16 août fidèle à sa parole il faisait inscrire cette
 disposition

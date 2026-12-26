@@ -230,7 +230,7 @@ venait dans la conversation.
 
 C'est qu'il envisageait les destins de son Église en
 chef politique plutôt qu'en pasteur des âmes. Les âmes
-n'ont rien à craindre des anticatholiques de gouvernement. Il suflit de causer avec un ou deux clercs
+n'ont rien à craindre des anticatholiques de gouvernement. Il suffit de causer avec un ou deux clercs
 pieux dans quelque presbytère de province; visiblement
 ils ne sont inquiets de M. Combes, de M. Bienvenu-Martin
 ou de M. Buisson que dans leur chair, comme des promeneurs le sont d'un attelage emballé, — nullement
@@ -333,7 +333,7 @@ libres esprits et par là, peut-être, lui frayent une voie.
 
 IL importe donc de les étudier de près, en déterminant
 leur position dans l'histoire intellectuelle de l'orthodoxie
-romaine depuis cent ans. Cinq ou six pages y sufliront,
+romaine depuis cent ans. Cinq ou six pages y suffiront,
 où je me contenterai souvent de résumer le livre de
 l'abbé Houtin: La Question Biblique chez les catholiques de France au dix-neuvième siècle; bonne introduction à l'exposé des idées de M. Loisy, lecture divertissante et fort utile (que, par malheur, la congrégation de
 l'Index ne permet plus aux fidèles, quoiqu'on n'y ait
@@ -857,14 +857,14 @@ c'est-à-dire de poser d'abord comme fait d'histoire tout
 le bloc anonyme, composite, sans cesse grossissant, de
 la tradition, quitte à en retrancher véridiquement ce
 qui sera démontré faux, de sorte que la preuve soit
-toujours à la charge de celui qui s'écarte de la tradition, — c'est ce qu'aflirme l'illustre communauté de Solesmes en ces termes: « Lorsque certains écrivains catholiques paraissent si fort préoccupés de la crainte de
+toujours à la charge de celui qui s'écarte de la tradition, — c'est ce qu'affirme l'illustre communauté de Solesmes en ces termes: « Lorsque certains écrivains catholiques paraissent si fort préoccupés de la crainte de
 croire trop, ils s'exposent au danger bien autrement
 sérieux de ne pas croire assez. » Les catholiques doivent
 donc disputer pied à pied à la critique les positions
 traditionnelles et, comme le dit dom Guéranger lui-même, « ne céder qu'après avoir épuisé tous les moyens
 de défense, car c'est ici une question d'honneur ». Pour
 recueillir de bons échantillons de ce conservatisme par
-provision, il suflit d'ouvrir n'importe quel livre d'histoire sacrée muni de l'imprimatur. Prenez par exemple
+provision, il suffit d'ouvrir n'importe quel livre d'histoire sacrée muni de l'imprimatur. Prenez par exemple
 « Essai historique » du P. Ollivier sur la Passion,
 publié en 1891; lisez le chapitre Il du livre intitulé:
 « Véronique et les Filles de Jérusalem ». Essayez de savoir s'il faut admettre comme fait d'histoire la légende
@@ -898,7 +898,7 @@ d'argumentation orthodoxe.
 [p. 37] L'abbé Loisy procède de façon exactement contraire.
 
 Pour lui, la critique n'est pas, comme pour dom Guéranger, « la loi odieuse il lui paraît, non qu'elle
-mette obstacle malignement à la joie d'aflirmer, mais
+mette obstacle malignement à la joie d'affirmer, mais
 que seule elle l'autorise et la fonde. L'office de la critique n'est pas, quoi qu'on prétende, restrictif et négatif;, elle ne retranche de la croyance que Fillusoire,
 c'est-à-dire ce qui affaiblit la croyance dès lors qu'on
 l'y sent mêlé, en quelque proportion que ce soit. Seule
@@ -1366,7 +1366,7 @@ poissons qui se multiplient selon le nombre des affamés
 signifient l'agape sanctifiante où les fidèles participeront
 sans nombre. L'eau réservée aux ablutions juives qui se
 change en vin dans les jarres de Cana, c'est l'ancienne
-Loi, affadie, ineflicace, qu'un miracle transmue en un
+Loi, affadie, inefficace, qu'un miracle transmue en un
 spiritualisme jeune et enivrant; et maintenant va couler,
 inépuisable pour la communauté chrétienne, le vin
 eucharistique, l'élixir de vie. N'est-il pas vrai que le
@@ -1509,14 +1509,14 @@ mais ils impliquent ou développent des mentalités si
 irréductiblement diverses que chacun, pour être suivi
 
 [p. 59] correctement, requiert un personnel distinct. Quant à
-M. Loisy lui-même, qui ne peut suflire à tout, il
+M. Loisy lui-même, qui ne peut suffire à tout, il
 demande qu'on lui permette de se cantonner dans lhistoire critique des idées religieuses, d'après les textes.
 Fixer ce que tels et tels ont cru, — non ce qu'il est
 actuellement juste de croire, — leur idée de Dieu et
 leur vie en Dieu, — non ce qu'est Dieu et comment il
 faut vivre, — voilà la tâche que ce petit abbé dans sa
 
-chambrette s'est assignée, sans plus, comme suflisante
+chambrette s'est assignée, sans plus, comme suffisante
 à occuper quelques années d'une activité moyenne.
 
 [p. 61] On voit que le critique, tout doucement, change de
@@ -1578,7 +1578,7 @@ continue de la mouvoir. Or c'est bien ce que professe
 M. Loiïisy, après le cardinal Newman.:
 Le livre de Newman: An Essay on the Development
 ï Christian Doctrine, avait paru en 1845. On sait
-quelle en fut l'eflicacité probante sur l'auteur même,
+quelle en fut l'efficacité probante sur l'auteur même,
 qui se rangea au catholicisme. M. Loisy s'est plu à résumer ce livre fameux et incompris dans un article de
 la Revue du Clergé français (décembre 1899). Visiblement, il en prend à son compte, au moins, l'intention
 
@@ -1640,7 +1640,7 @@ ont tracés des premiers chrétiens; voyez si l'Église se
 comporte, à l'égard des dissidents, autrement qu'elle le
 
 fit, du quatrième au sixième siècle, à l'égard des barbares et des hérétiques. Regardez aussi la « continuité
-des principes » s'aflirmer, nonobstant le renouvellement
+des principes » s'affirmer, nonobstant le renouvellement
 des doctrines: par exemple, le principe de l'importance
 suprême des opinions en matière religieuse, le principe
 de l'interprétation de l'Écriture au sens spirituel, le
@@ -2277,7 +2277,7 @@ votre service est de vous rendre sourds, si vous voulez. » Et ils ont essayé e
 de lire, et les oreilles de leurs séminaristes, en leur
 prescrivant de remettre à leurs supérieurs les exemplaires de ces mauvais livres qu'ils pourraient cacher
 dans leurs pupitres. Ce système de préservation a paru
-suranné et d'eflicacité faible.
+suranné et d'efficacité faible.
 
 On pouvait prendre un deuxième parti: laisser
 tomber la conversation, laisser le critique monologuer;

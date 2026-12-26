@@ -3637,7 +3637,7 @@ fut accueilli par des cris de fureur.
 On lui répond par une explosion de murmures: « A
 l'ordre! vous insultez l'Assemblée! assez! descendez de
 la tribune.
-— Ce que j'aflirme, continue Louis Blanc, c'est que
+— Ce que j'affirme, continue Louis Blanc, c'est que
 j'ignorais de la manière la plus absolue ce qui devait se
 passer ici aujourd'hui; je l'affirme sur l'honneur.
 — Vous n'en avez pas, lui crie-t-on.
@@ -3960,7 +3960,7 @@ qui en rendait la stricte application impossible. Ainsi,
 elle condamnait à douze ans de prison et à la privation
 des droits civiques tout citoyen ayant fait partie d'un
 attroupement armé qui ne s'est pas dissipé à la première sommation. Or, elle considérait comme armé
-tout attroupement dans lequel se trouvait un seul individu armé. Cette loi draconienne ne suflit pas à la
+tout attroupement dans lequel se trouvait un seul individu armé. Cette loi draconienne ne suffit pas à la
 réaction. Il fallut que la Commission exécutive promît
 de présenter des lois contre la presse.
 C'est ainsi que la Commission exécutive ne parvenait
@@ -4708,7 +4708,7 @@ national, rue du Perche, etc. Souvent ils les reconduisaient eux-mêmes à trave
 Tout cela n'empêchait pas les journaux royalistes et
 les agents du pouvoir de répandre partout les plus
 odieuses calomnies sur la conduite des ouvriers. On
-disait qu'ils avaient pendu des ofliciers par les pieds
+disait qu'ils avaient pendu des officiers par les pieds
 dans le Panthéon, scié la tête à des gardes mobiles,
 coupé les pieds à des dragons. Toutes ces atroces et
 niaises imputations se sont évanouies depuis devant
@@ -5915,7 +5915,7 @@ la garde des Tuileries. Il y avait environ un millier de
 prisonniers dans le souterrain étroit de la terrasse du
 bord de l'eau. De tous les prisonniers, ce furent ceux-là
 qui souffrirent le plus. On leur donna du pain et de
-l'eau, mais en quantité si insuflisante, que quelques-uns burent leur urine. L'air méphytique et irrespirable
+l'eau, mais en quantité si insuffisante, que quelques-uns burent leur urine. L'air méphytique et irrespirable
 de ce caveau forçait les prisonniers à s'approcher des
 soupiraux pour chercher un peu d'air. Alors les sentinelles tiraient par les lucarnes. IL y en avait un qui
 racontait qu'il avait été pris au moment où il allait
@@ -7162,7 +7162,7 @@ subsiste porte aujourd'hui le nom de rue Malebranche. — Note des
 
 [p. 249] Raguinard avant M. Mathé, dont la déposition démontre
 l'exactitude de mon récit. Le maître de pension chez qui
-cet homme fut pris s'appelle Amiel, et demeure rue Saint-Jacques à deux pas de la rue Soufllot. On peut le consulter.
+cet homme fut pris s'appelle Amiel, et demeure rue Saint-Jacques à deux pas de la rue Soufflot. On peut le consulter.
 
 M. Mathé avait été conduit sur le lieu de l'exécution par
 le capitaine qui la commanda. Indigné de cet assassinat, il
@@ -7573,7 +7573,7 @@ des éditeurs.
 Perche; il cite aussi comme témoins le charbonnier et sa
 femme.
 M. Oysil, ex-caporal à la 1 compagnie du 7° bataillon
-mobile, rue Thibautodé, 7, (1) vit fusiller derrière les abattoirs Popincourt, un homme sans armes. Un oflicier
+mobile, rue Thibautodé, 7, (1) vit fusiller derrière les abattoirs Popincourt, un homme sans armes. Un officier
 déchargea son fusil sur la tête de cet homme qui avait déjà
 reçu trois ou quatre blessures: c'était le 27. M. Rolland,
 faubourg du Temple, 123, m'a écrit sur la mort d'un prisonnier qui fut fusillé devant cette maison; une balle alla
@@ -7626,7 +7626,7 @@ Mme M. W. sur les fusillades du Luxembourg. Cette dame,
 après avoir donné à la personne à laquelle elle écrit (qui
 n'est pas celle qui m'a transmis la lettre, bien entendu) des
 qu'elle appelle ses amis — de hautes relations comme on
-voit, aflirme que 400 forçats ont été fusillés au Luxembourg. Ce chiffre me semble très exagéré, mais il paraît
+voit, affirme que 400 forçats ont été fusillés au Luxembourg. Ce chiffre me semble très exagéré, mais il paraît
 tout simple à cette dame, qui ajoute qu'il y en a encore
 pour plusieurs nuits.
 
@@ -7780,7 +7780,7 @@ enfans, l'un de dix ans, l'autre de quatorze, parce que l'un
 avait un pistolet.
 
 Enfin M. Couderc raconte des détails sur son séjour au
-fort d''Ivry, dans une citerne de dix-sept mètres de profondeur, et nomme l'oflicier (je ne cite pas son nom), qui, lorsqu'on demanda de la paille, répondit qu'il allait faire feu
+fort d''Ivry, dans une citerne de dix-sept mètres de profondeur, et nomme l'officier (je ne cite pas son nom), qui, lorsqu'on demanda de la paille, répondit qu'il allait faire feu
 par les ouvertures; le lendemain sept hommes étaient fous;
 l'un d'eux fut fusillé.
 

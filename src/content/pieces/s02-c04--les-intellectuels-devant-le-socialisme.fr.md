@@ -831,7 +831,7 @@ de légitime défiance à l'égard d'arrivistes sans scrupules ou de chefs autor
 exclusion des intellectuels de toute représentation
 du parti, n'est en rien défendable, sans nul doute.
 Mais il faut avouer que, se produisant à un moment
-d'organisation insuflisante où l'on ne peut sérieusement contrôler et conduire les intellectuels, il a un
+d'organisation insuffisante où l'on ne peut sérieusement contrôler et conduire les intellectuels, il a un
 fond de vérité incontestable.
 
 L'antiparlementarisme des syndicalistes a la
@@ -882,7 +882,7 @@ qui émergent au-dessus de leur classe ont des mentalités de parvenus, et qu'eu
 des chefs despotiques et autoritaires. Mais je veux
 dire simplement que le fait seul de leur apparition
 prouve un degré de maturité et d'organisation de
-la classe ouvrière suflisant pour qu'aucune sorte de
+la classe ouvrière suffisant pour qu'aucune sorte de
 
 chefs, pris hors du prolétariat ou dans le prolétariat, ne puissent s'imposer à elle.
 
@@ -1204,7 +1204,7 @@ l'action spécifiquement prolétarienne.
 rôle qui leur convient, il est un point sur lequel
 action des groupes d'étudiants socialistes — comme
 le Groupe des Étudiants collectivistes de Paris —
-peut se porter eflicacement. Il faut que la propagande menée dans les milieux universitaires revête
+peut se porter efficacement. Il faut que la propagande menée dans les milieux universitaires revête
 le moins possible la forme d'un appel aux intérêts
 des étudiants.
 

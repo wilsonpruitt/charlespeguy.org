@@ -214,7 +214,7 @@ ministre, l'attacher à son cabinet.
 L'Administration? — Il y a dix ans, trois ou
 quatre préfets étaient juifs. Aujourd'hui, un.
 Les Administrations? — Parmi les officiers généraux en activité de service, je crois qu'il n'y a qu'un seul israélite; parmi les colonels, un seul également.
-— Il ne suflit sans doute pas, au Conseil d'État, de
+— Il ne suffit sans doute pas, au Conseil d'État, de
 deux conseillers israélites sur quarante-cinq et de
 deux maîtres des requêtes sur trente-deux, — à la
 Cour de Cassation, d'un conseiller sur quaranteLe.
@@ -407,7 +407,7 @@ places soient prises par des Savoyards? — J'ajoute
 enfin que, quand même tous les Juifs de France
 seraient rentiers dodus et puissants financiers,
 quand il n'y aurait parmi eux ni ces petits employés qui ont tout simplement besoin de gagner
-[p. 16] leur vie, ni « ces ofliciers de fortune » qui n'ont
+[p. 16] leur vie, ni « ces officiers de fortune » qui n'ont
 d'autre fortune que leur solde, ni ces tristes ménages qui croupissent dans les ruelles du Marais
 avec quatre francs par jour et un nouveau-né tous
 « les ans, la raison se refuse obstinément à comprendre de quel droit on établirait une différence
@@ -499,7 +499,7 @@ Juifs, voulaient paraître d'autant plus soldats
 ê M. Jourdain premier ministre serait plus royaliste
 que le roi.
 À côté de cette erreur, qui provient d'une obser-
-*vation psychologique insuflisante, il y en a une
+*vation psychologique insuffisante, il y en a une
 autre qui repose sur une connaissance trop superficielle des faits. On se représente la société juive
 comme formant un tout dont l'étroite cohésion
 

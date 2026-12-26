@@ -363,7 +363,7 @@ Nous sommes heureux surtout de fournir aux bibliothèques. Nous ne saurions trop
 perdus des campagnes et des petites villes à fonder
 sans formalités des bibliothèques. Autant les groupes
 à parloirs parlementaires sont vains, autant les sociétés
-de lecture sont eflicaces, pourvu qu'on y lise.
+de lecture sont efficaces, pourvu qu'on y lise.
 Nous fournissons toutes espèces de livres, non seuletreizième cahier de la deuxième série
 [p. 14] ment de littérature, mais de sciences, droit, médecine,
 et ainsi de suite.
@@ -514,7 +514,7 @@ M. Charles Péguy donne libre cours à sa méchanceté en
 critiquant d'une manière stupide les militants, déclarent
 n'attacher aucune importance à ces cancans, félicitent le
 Parti Ouvrier français d'avoir été, en ces derniers temps, le
-gardien fidèle du véritable socialisme et aflirment que le
+gardien fidèle du véritable socialisme et affirment que le
 citoyen Roland a toujours rempli fidèlement les différents
 mandats qui lui ont été confiés dans les Congrès.
 Le groupe décide, en outre, de soutenir aux prochaines

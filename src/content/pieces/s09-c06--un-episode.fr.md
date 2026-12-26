@@ -171,7 +171,7 @@ et se laissa plus d'une fois mener aux réunions privées ou publiques de la sec
 un autre groupe, et voulut s'occuper uniquement
 de poésie, de littérature audacieuse. Qu'il fût anarchiste ou qu'il fût décadent,' Adeline l''admirait,
 l'approuvait toujours, et son attention toujours
-prête, sa docilité féminine suflisaient à procurer un
+prête, sa docilité féminine suffisaient à procurer un
 peu d'apaisement et de joie à l'âme tendue de Julien.
 Elle lui‘avait voué ses premières tendresses: la vie
 ne les désunit pas. La boutique de bijouterie où elle

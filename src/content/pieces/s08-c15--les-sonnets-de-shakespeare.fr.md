@@ -561,7 +561,7 @@ A ton silence? Non, chanté par tes accords,
 Il survivrait à des tombeaux d'or pur, ô Muse,  
 Glorieux en des jours qui sont à naître encor!
 
-Viens faire ton oflice, et laisse-moi t'apprendre  
+Viens faire ton office, et laisse-moi t'apprendre  
 A le dresser en pied dessus sa propre cendre.
 
 ### CII

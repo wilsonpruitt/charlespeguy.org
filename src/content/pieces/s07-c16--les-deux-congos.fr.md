@@ -208,7 +208,7 @@ insiste.
 Pour M. Gentil, ce n'est pas à lui que je fais la
 guerre. Je serai moins dur pour lui que n'a été M. Challaye. Ce serait une question de savoir s'il pouvait administrer le Congo autrement qu'il ne fit; une autre question, que je ne me chargerai pas de résoudre, de savoir
 si même M. de Brazza sans argent, avec des troupes
-insuflisantes et un corps d'administrateurs réduit à l'état
+insuffisantes et un corps d'administrateurs réduit à l'état
 de squelette, aurait mieux fait; et enfin, pour les circulaires et les arrêtés qu'on lui reproche, jusqu'à quel
 point n'était-il pas couvert par ses instructions, ou troublé par des suggestions venues de Paris? M. Étienne a
 
@@ -219,7 +219,7 @@ Il y a, j'en suis convaincu, pour acquitter M. Gentil,
 beaucoup de raisons que nous connaissons, et beaucoup
 d'autres encore que nous ne connaissons pas. Mais
 enfin, malade et probablement mal renseigné, M. Gentil:
-n'a pas su repousser, avec une netteté suflisante,
+n'a pas su repousser, avec une netteté suffisante,
 08 durant la campagne menée contre lui avec vigueur par
 M:Rouanet, l'appui compromettant des sociétés concessionnaires. Aura-t-il, revenu au Congo, l'autorité nécessaire pour les surveiller et les faire obéir? Enfin si
 quelques faits répréhensibles se commettent encore dans
@@ -737,7 +737,7 @@ perçu de préférence en numéraire, et demande que ‘ah
 paye en argent les salaires de ses employés noirs. Par
 une initiative très heureuse, le Ministre décide que les
 indigènes apportant du caoutchouc pour l'impôt à l'administration, recevront d'elle, en récompense, une petite "4
-11. somme d'argent; les prix, tout à fait insuflisants, payés
+11. somme d'argent; les prix, tout à fait insuffisants, payés
 jusqu'ici à l'Etat par les Compagnies concessionnaires
 pour le caoutchouc rétrocédé, seront majorés d'une
 somme de 50 centimes à i franc partout où le prix de
@@ -914,7 +914,7 @@ les rappelle à l'exécution du Cahier des charges en ce
 qui concerne la replantation du caoutchouc. (G) —
 —.… Rouanet a fait sentir à la Chambre la vanité de cette;
 
-réforme, l'insuflisance de cette solution:
+réforme, l'insuffisance de cette solution:
 de Lorsque M. Lebon, Ministre des colonies, qui avait pour
 chef de cabinet M. du Vivier de Streel, aujourd'hui administrateur de six compagnies concessionnaires.
 
@@ -1098,7 +1098,7 @@ pas une Société concessionnaire.
 Brazza; vous n'avez pas attendu une demande de M. Gentil.
 
 Il a suffi qu'un établissement concessionnaire, dont le chef
-est délégué au ministère des colonies, il a sufli, en tout cas,
+est délégué au ministère des colonies, il a suffi, en tout cas,
 
 qu'un homme résidant à Paris vous demandât de révoquer
 
@@ -1408,7 +1408,7 @@ En réalité, les deux premiers y représentent les intérêts de
 la Société du Kasaï et de l'ABIR, le troisième, à ce qu'on nous assure, n'y représente que le vif désir de devenir baron.
 
 J'ignore si M. Davignon a de ces ambitions nobiliaires.
-Mais il y a un fait que je puis aflirmer: c'est que, dans
+Mais il y a un fait que je puis affirmer: c'est que, dans
 une conversation que j'eus avec lui, M. Mois reconnut
 que les agents de la Compagnie l'ABIR, dans laquelle
 il est intéressé, avaient commis des excès effroyables.
@@ -2180,7 +2180,7 @@ Me croyez-vous donc animé d'une haine personnelle
 contre le Roi? Je me suis toujours borné à apporter ici des
 faits vrais. Le seul reproche qu'on puisse nous faire, c'est
 
-que nous n'ayons pas suflisamment parlé du Congo. Cette
+que nous n'ayons pas suffisamment parlé du Congo. Cette
 affaire du Congo a été pour nous à un moment donné ce
 qu'a été en France l'affaire Dreyfus, et tous ceux qui ont
 attaqué le Congo ont été, eux aussi, accusés de trahison et
@@ -2320,7 +2320,7 @@ pas obligé d'aller jusqu'au bout avant d'être obéi.
 exterminerai tous jusqu'au dernier. » /Mouvement)
 , Voilà les procédés!
 Quel souci voulez-vous qu'aient encore les agents subalternes des proclamations humanitaires publiées dans les
-bulletins ofliciels, alors qu'ils reçoivent de telles instructions
+bulletins officiels, alors qu'ils reçoivent de telles instructions
 pratiques ?
 M. LorAnp conclut ainsi: à
 Ces abus doivent trouver ici une sanction publique.
@@ -2339,14 +2339,14 @@ jusque sur les tables des wagons-lits. /On rit) “3
 Nos diplomates à l'étranger emboîtent, paraît-il, le pas
 à nos ministres et proclament que tout est calomnie. Quant au gouvernement, il prête au Congo ses magistrats, ses
 fonctionnaires qu'on emploie au Bureau de la Presse, à
-l'administration, et aussi nos ofliciers, détournés ainsi (du
+l'administration, et aussi nos officiers, détournés ainsi (du
 noble métier des armes pour faire celui de récolteurs de es.
 A caoutchouc. Mais cette fois la coupe est pleine; elle
 déborde. Vous avez tort de refuser d'écouter l'indignation
 publique. Je ne comprends pas que le gouvernement ne dise pas
 au Congo: « Voilà assez d'abus! Ils crient vengeance; ils
 doivent disparaître sur l'heure, sinon vous n'aurez plus la
-collaboration de nos ofliciers, de nos magistrats et de nos
+collaboration de nos officiers, de nos magistrats et de nos
 fonctionnaires belges.
 Si c'est cette déclaration-là que vous avez à nous faire,
 vous aurez rempli tardivement votre devoir; mais, si vous
@@ -2392,7 +2392,7 @@ A l'honorable membre:
 pour m'y acheter des esclaves. /Nouvelles exclamations)
 ; Prière à MM. les agents de l'A. B. I. R. de bien vouloir me signaler les méfaits que celui-ci pourrait commettre en
 route. »
-Je le demande. Pouvons-nous prêter des ofliciers belges
+Je le demande. Pouvons-nous prêter des officiers belges
 au Congo pour acheter des esclaves et lancer des menaces
 tendant à exterminer les nègres jusqu'au dernier? Prêter
 ainsi des officiers au Congo ce n'est pas développer l'esprit

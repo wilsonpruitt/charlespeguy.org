@@ -18,7 +18,7 @@ remplie de sacs à distribution bourrés de pains; derrière, glissant, butant d
 dans les pans de la capote relevée, six hommes de
 corvée, six hommes d'escorte armés, le fusil à la
 bretelle, trois fourriers et un caporal d'ordinaire, en
-tenue de campagne. Un sous-oflicier de dragons, à
+tenue de campagne. Un sous-officier de dragons, à
 cheval, l'étui de revolver jaune à la ceinture, remonte
 la rue, au trot, allant communiquer des ordres. Plus
 bas, sur le quai du canal, en silhouettes dans la
@@ -86,7 +86,7 @@ et les écoles aux seuls auxiliaires qu'il eût facilement
 à sa disposition et auxquels il pût penser, aux Sœurs et
 aux Frères. Sœurs et Frères soignèrent les malades, instruisirent les enfants, mais, subventionnés par Chagot
 et par conséquent dans sa dépendance, ils devinrent vite
-des agents de renseignement et de domination. Le manquement aux oflices, l'absence de pratiques religieuses
+des agents de renseignement et de domination. Le manquement aux offices, l'absence de pratiques religieuses
 furent de mauvaises notes. Les femmes et les hommes
 qui ont actuellement de vingt à trente ans, la [p. 47] génération élevée dans les écoles religieuses, déclarent avoir
 soupé — mais soupe Jusque-là — des curés. Le désir d'affranchissement de la surveillance cléricale naquit ainsi
@@ -487,7 +487,7 @@ sur les puits; certains ont pu faire venir leurs femmes,
 mais il en est qui n'ont pas vu les leurs depuis le commencement de la grève, satisfaits seulement de se faire
 de bonnes journées; car, surveillants à des degrés
 divers en temps habituel, ils font maintenant toutes les
-besognes, suflisant même à peine à conserver la mine
+besognes, suffisant même à peine à conserver la mine
 en état. On prétend d'ailleurs que la Compagnie les paie
 double; dans tous les cas, ils reçoivent de fortes allocations, et l'on cite tel et tel, employés aux écuries, qui
 sont payés sur le pied de cinq cents francs par mois.
@@ -662,7 +662,7 @@ ni d'emballement ni d'exaspération. Aujourd'hui est
 pour nous un jour de deuil, puisque nous allons tout
 à l'heure conduire au cimetière nos camarades victimes
 d'un triste accident. Suivons donc si vous le voulez le drapeau noir, celui qui n'a pas d'inscription; nous n'avons
-pas à aflirmer une doctrine, mais simplement à nous
+pas à affirmer une doctrine, mais simplement à nous
 occuper du triomphe de nos légitimes revendications.
 Camarades, vous vous honorerez en accompagnant
 paisiblement nos morts à leur dernière demeure.

@@ -1465,7 +1465,7 @@ Que crains-tu? Si nous associons nos efforts aux
 tiens, nous devons connaître ton apport. Si nous ne
 
 pouvons nous entendre, notre intérêt te garantit
-notre discrétion. La seule révélation de nos délibérations communes suflirait à nous perdre: car le
+notre discrétion. La seule révélation de nos délibérations communes suffirait à nous perdre: car le
 
 Sénat serait trop heureux de nous traiter comme tes
 
@@ -1949,7 +1949,7 @@ pour toi, Sylla décide pour toi. Délibérer: quelle
 l''épargnent. Ils ont envoyé l'un d'eux parmi nous
 pour nous ôter les soucis de la vie et pour nous en
 dispenser les joies. Vivons donc, aimons, rêvons:
-un dieu veille pour nous. Tandis que Sylla suflit à
+un dieu veille pour nous. Tandis que Sylla suffit à
 la tâche surhumaine de savoir, de comprendre et
 d'ordonner, jouissons ardemment, jouissons pieusement des loisirs qu'il nous fait!
 SYLLA
@@ -2521,7 +2521,7 @@ pour ta vie, pour ta noble cause!
 
 ARTORIX
 
-Son bras et ses amis suflisent à protéger sa vie,
+Son bras et ses amis suffisent à protéger sa vie,
 sans les dieux.
 
 [p. 124] S'il y avait des dieux, il n'y aurait pas de révolte.
@@ -3123,7 +3123,7 @@ d'abord?
 CRASSUS
 Menti? SPARTACUS Oui; je te connais. Tu n'es pas chevalier; tu n'es pas Rufus Ralla: tu es le consul lui-même; tu es
 Licinius Crassus... Tu n'as pas eu assez d'impudence pour charger d'une telle démarche le plus vil
-de tes ofliciers.. Toi seul pouvais assumer cette
+de tes officiers.. Toi seul pouvais assumer cette
 honte... Ah! vous affectez le mépris des esclaves
 révoltés! Mais c'est eux qui, vous ayant battus, ont
 encore le droit de vous mépriser. Il n'y en a pas un,
@@ -3472,7 +3472,7 @@ campagnes, plein les cirques.. Un immense charnier pour domaine... et sur les mi
 des millions d'esclaves qui sont morts aussi à la vie
 
 [p. 174] humaine, morts au bonheur... Mais le châtiment
-vient. Le souflle de cet homme-ci a passé sur la
+vient. Le souffle de cet homme-ci a passé sur la
 terre. Et la liberté renaîtra, la douleur sera
 vengée... Romains, ces Barbares que vous opprimez, que vous torturez, que vous dépouillez, ils ont
 des frères! Au delà des limites de l'empire, s'agitent

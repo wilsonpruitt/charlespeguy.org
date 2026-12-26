@@ -1134,7 +1134,7 @@ je fais des vœux pour l'accomplissement des nobles
 désirs de son fondateur. » Il est vrai aussi que malgré
 ce servage universel, il se vend encore beaucoup d'esclaves au Congo: mais ce sont les agents de l'État qui
 les achètent, je dirai tout à l'heure comment. Ce ne sont
-plus des Arabes. Cela ne suflit-il pas à notre souci
+plus des Arabes. Cela ne suffit-il pas à notre souci
 d'humanité ?
 Aujourd'hui, enfin, on tue chaque année, en pleine
 paix, non pas en état de guerre, plusieurs milliers de
@@ -2213,7 +2213,7 @@ Bien qu'il fût très exigeant, et qu'il voulût que les indigènes travaillasse
 
 l'objet d'aucune plainte. Cependant j'ai entendu les indigènes se plaindre de ce que le travail qui leur était imposé;
 
-… était excessif et la rémunération insuflisante.
+… était excessif et la rémunération insuffisante.
 
 Je n'ai pas à prononcer sur le point de savoir si ces
 
@@ -2825,7 +2825,7 @@ chez moi. Je demandai chaque fois aux indigènes quelle en
 était la cause, et la réponse fut: le caoutchouc.
 C'est l'État qui a donné à l'A.B.LR. le pouvoir qui rend
 possible cet état de choses.
-Je parlai des rares visites d'un oflicier judiciaire au [p. 93] territoire de l'A.B.LR. Les seules dont je puisse me souvenir
+Je parlai des rares visites d'un officier judiciaire au [p. 93] territoire de l'A.B.LR. Les seules dont je puisse me souvenir
 furent celles du juge Rossi, vers le commencement de 1902,
 et les visites récentes du juge Bosco. (1)
 Quand un officier de police vient à la Concession, c'est.:
@@ -2996,7 +2996,7 @@ furent battus avec la chicotte, étendus sur le sol. Lui-même
 :a été chicotte.
 
 Je pourrais ajouter bien des faits, mais il me semble que
-les cas que j'ai cités sufliront à démontrer la nature des
+les cas que j'ai cités suffiront à démontrer la nature des
 témoignages des indigènes et les souffrances indescriptibles
 qu'ils ont subies, depuis la fondation de l'A.B.LR.
 
@@ -3012,7 +3012,7 @@ cette période j'ai été témoin des faits suivants: à
 1 1895-1901 et commencement de 1902. — Surtout en mars;
 1899, j'ai vu des hommes traverser la station, le sang leur
 coulant de la tête, après avoir reçu la chicotte pour avoir
-apporté une quantité insuflisante de caoutchouc.;
+apporté une quantité insuffisante de caoutchouc.;
 1895-1901. — Expédition de gardes-forestiers et sentinelles
 armés de fusils Albini, suivis des habitants de la ville
 armés de lances et de boucliers, ceux-ci suivis, à leur tour,
@@ -3575,7 +3575,7 @@ une sentinelle au village de Nkoli chercher le caoutchouc.
 Comme plusieurs hommes robustes étaient morts, certaines gens du village allèrent trouver l'agent européen pour
 le prier de réduire le nombre de corbeilles de quarante à
 trente. (3) Il refusa, et envoya la sentinelle Ekolelo punir le
-peuple, si la quantité de caoutchouc récolté était insuflisante. Les indigènes ne purent apporter la quantité voulue,
+peuple, si la quantité de caoutchouc récolté était insuffisante. Les indigènes ne purent apporter la quantité voulue,
 et là-dessus, la sentinelle tua le chef Bombambo, la balle
 pénétrant dans l'abdomen du côté droit et ressortant par le
 dos.
@@ -3774,7 +3774,7 @@ la Commission d'enquête, il serait désirable de reproduire
 ici les lettres adressées par M. Weeks à M. Morel et aux
 autorités du Congo en 1903 et 1904, lettres qui ont paru dans
 la West African Mail; malheureusement, l'espace nous
-manque. Il suflit de dire qu'un des résultats de la longue
+manque. Il suffit de dire qu'un des résultats de la longue
 série des révélations de M. Weeks a été de démontrer l'impossibilité de s'attendre, au Congo, à une punition suffisante,;
 mA voire à une punition quelconque, des crimes dans lesquels les blancs sont impliqués, surtout si ce sont des
 employés du Gouvernement.
@@ -3983,7 +3983,7 @@ grande partie dépensées à payer les rameurs pour les
 [p. 131] dommager du temps perdu, car eux aussi doivent payer
 leur part de la taxe de la quinzaine suivante, quoiqu''ils
 aient peut-être mis huit jours à transporter la précédente.
-Une fois tous les deux ou trois mois devrait suflire, dans
+Une fois tous les deux ou trois mois devrait suffire, dans
 la majorité des cas; et quoiqu'il soit peut-être difficile de
 transporter en un voyage les quatre ou six impôts bi-mensuels, calculés au taux actuel, il y aurait amélioration
 si les femmes des soldats faisaient des plantations de
@@ -4481,7 +4481,7 @@ du 4 avril, décrivant une entrevue avec M. Delvaux, Directeur en Afrique de l'A
 IL parla avec mépris de la Commission d'enquête, et se
 montra fort contrarié de ce que nous avions dit à la Commission. Il déclara que l'A. B. I.R. avait l'autorité et le pouvoir d'envoyer des sentinelles armées, de forcer le peuple à
 fournir du caoutchouc et de mettre en prison les récalcitrants. Il y a quelque temps, les indigènes d'une ville apportèrent du caoutchouc ici à l'agent, qui Le refusa parce que la.
-quantité était insuflisante, et les hommes furent fustigés par les employés de l'A. B. I. R. et chassés. Le Directeur donna raison à l'agent d'avoir refusé le caoutchouc pour
+quantité était insuffisante, et les hommes furent fustigés par les employés de l'A. B. I. R. et chassés. Le Directeur donna raison à l'agent d'avoir refusé le caoutchouc pour
 quantité insuffisante. Les Commissaires avaient déclaré que
 . VA. B. I. R. n'avait pas le pouvoir d'envoyer des hommes
 armés dans les villes pour y fouetter les gens et les chasser
@@ -4902,7 +4902,7 @@ révélations, on invoquerait ces documents afin de mettre
 éviter les abus: S'il s'en produit, cela s'explique par la brutalité d'agents individuels. » Or » ces malheureux agents subalternes, victimes eux aussi d'un système sans pitié pour les
 noirs ou pour les blancs de rang inférieur, on les aiguille
 dans un sens tout contraire. D'une part, tracasseries interminables, gros mots, blâmes, si le caoutchouc ne vient pas
-en quantités suflisantes; d'autre part, pourcentages proportionnels au rendement, paroles flatteuses, et, glissés à
+en quantités suffisantes; d'autre part, pourcentages proportionnels au rendement, paroles flatteuses, et, glissés à
 l'oreille, ces mots: « Faites ce que vous voudrez, mais.
 du caoutchouc, encore du caoutchouc, toujours du caoutchouc. »
 

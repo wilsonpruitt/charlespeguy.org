@@ -909,7 +909,7 @@ et invisible des intentions et des volontés n'est pas
 moins réelle que celle des doctrines et des formules, autour desquelles se groupent les intelligences ou les imaginations.
 
 Rapprochés par la communauté d'esprit scientifique, les professeurs de l'École des Hautes Études
-sociales le sont, en outre, par la croyance à la nécessité et à l'eflicacité d'une étude scientifique des problèmes sociaux.
+sociales le sont, en outre, par la croyance à la nécessité et à l'efficacité d'une étude scientifique des problèmes sociaux.
 
 Quelle est aujourd'hui l'autorité qui peut s'imposer
 
@@ -1024,7 +1024,7 @@ M. Marillier, — contre la tradition dans ceux de M. Guieysse;
 militaire, de l'officier, ce qui l'empêche quelquefois d'exercer
 sur ses hommes l'influence morale qu'il pourrait exercer,
 ce qui empêche ces hommes de la recevoir, ce qui même
-empêche l'oflicier dans certaines circonstances d'être maître
+empêche l'officier dans certaines circonstances d'être maître
 de sa conscience morale et de distinguer chez lui où commence l'obéissance et où finit la soumission: question évi-!
 demment des plus importantes, des plus graves, question
 d'un intérêt actuel et que M. Guieysse étudiera avec sa
@@ -1529,8 +1529,8 @@ but très noble, très louable, auquel nous nous associons.
 Nous avons aussi l'appui de la Bibliothèque des sciences
 sociales; de sorte que notre action à l'extérieur est déjà un
 peu commencée.
-En somme, il n'est pas nécessaire de commencer grandement pour aboutir à de grandes conséquences; il suflit
-d'avoir du courage; il suflit aussi — et c'est peut-être le
+En somme, il n'est pas nécessaire de commencer grandement pour aboutir à de grandes conséquences; il suffit
+d'avoir du courage; il suffit aussi — et c'est peut-être le
 secret de ma présence ici — de songer que ce qu'on veut produire, c'est une fermentation. {Rires et applaudissements).
 Que faut-il pour une fermentation? C'est ici que ma compétence me reprend, et il est un peu tard. Pour une fermentation, il faut deux choses: une bonne semence et un
 bon milieu de culture. De la semence, je viens de vous en
@@ -1550,7 +1550,7 @@ demander votre plein consentement dans toutes les opinions
 que vous entendrez émettre devant vous. Nous vous demanderons même d'interpeller sans pudeur le conférencier à la
 fin de sa conférence, d'entrer en communion d'idée intime
 avec lui; je suis convaincu que cette communion d'idées
-s'établira sans aucune difliculté et pour l'intérêt de tous.
+s'établira sans aucune difficulté et pour l'intérêt de tous.
 Voilà, messieurs, ce que nous attendons de vous. Mais
 comme le premier devoir du semeur dans un bouillon de
 culture consiste à ne pas fatiguer son milieu, je m'arrête,

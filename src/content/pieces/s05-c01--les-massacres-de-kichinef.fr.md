@@ -58,7 +58,7 @@ aggrava la politique de réaction qu'il avait entreprise
 sous Alexandre II, lequel inclinait à concéder quelques
 réformes. Sans doute, il serait inexact de dire que ce
 parti fut l'auteur exclusif des persécutions qui marquèrent la fin de l'année 1881 et le commencement de
-1882. Mais on peut aflirmer qu'il les encourageait,
+1882. Mais on peut affirmer qu'il les encourageait,
 directement, par son attitude et son système législatif.
 
 Un grand nombre de juifs furent égorgés, plusieurs
@@ -1314,7 +1314,7 @@ menuisier on coupa les mains à l'aide de sa propre scie. A
 un autre israélite on ouvrit le ventre et, après en avoir
 enlevé les entrailles, on le remplit du duvet des matelas.
 Dans la tête d'une juive on enfonça des clous.
-Il suflit d'entrer dans les cimetières et d'y examiner les
+Il suffit d'entrer dans les cimetières et d'y examiner les
 cadavres mutilés pour en frémir d'épouvante.
 
 Voici trois femmes: l'une a le ventre coupé en forme de
@@ -1982,7 +1982,7 @@ de pillage. Sept cents maisons et six cents boutiques
 appartenant à des juifs ont été saccagées. L'enquête ordonnée à ce sujet a établi que ces émeutes avaient eu pour
 cause la tension des rapports entre les chrétiens et les juifs
 de Bessarabie. La moindre calomnie répandue contre les
-juifs devait suflire à provoquer une explosion des passions
+juifs devait suffire à provoquer une explosion des passions
 de la populace. On avait faussement accusé des juifs
 d'avoir tué, pour des besoins rituels, des chrétiens à Doubossary (village voisin du gouvernement de Kherson), à
 Kief et à Kichinef même. A la suite de ces bruits mensongers, les ouvriers et la populace avaient commencé à
@@ -2325,7 +2325,7 @@ voie de stigmate du sang ».
 
 L'accusation d'user du sang chrétien se renouvelle
 fréquemment au quatorzième siècle. Quelle en est l'origine? La réponse n'est pas facile. A-t-elle toujours été
-sans fondement? Nous n'osons l'aflirmer, mais ce qui
+sans fondement? Nous n'osons l'affirmer, mais ce qui
 est certain, c'est que rien absolument, dans une immense quantité de textes et de témoignages, n'apporte
 
 (1) Le sang et la fausse accusation de meurtre rituel, par H.-L.
@@ -3207,7 +3207,7 @@ Les colons russes sont bien mieux outillés que les paysans chrétiens, qui ne p
 charrue... En comparant les colonies juives avec les villages chrétiens les plus prospères de la région, les preuves
 sont décisives en faveur de la bonne exploitation rurale
 par les colons juifs... Si nous considérons, continuent les
-enquêteurs, toutes les difficultés et les misères qui ont accablé les premiers colons, nous pouvons aflirmer qu'ils ont
+enquêteurs, toutes les difficultés et les misères qui ont accablé les premiers colons, nous pouvons affirmer qu'ils ont
 résolu d'une manière plus que satisfaisante le problème des
 aptitudes des juifs pour l'agriculture. Sur une population
 juive de plus de cinq mille âmes dans les colonies d'Ekaterinoslaf on ne trouve pas d'éléments étrangers, le travail est
@@ -3296,7 +3296,7 @@ aux juifs à se passer presque de tout, plutôt que de
 mourir. »
 
 (1) Nous n'avons pas la prétention d'avoir épuisé tout le
-sujet. Mais ce qui précède peut suflire pour éclairer les
+sujet. Mais ce qui précède peut suffire pour éclairer les
 gens de bonne foi, dissiper des préventions et renseigner sur la cause des événements tragiques auxquels
 nous assistons et qui ne semblent pas devoir finir de
 sitôt.

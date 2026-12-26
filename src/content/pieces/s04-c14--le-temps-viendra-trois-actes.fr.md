@@ -1616,7 +1616,7 @@ CLODDS, montrant le camp, en bas
 CLODDS
 Ils prient, ils dorment, ils meurent.
 
-Hum! — La nourriture est insuflisante, l'hygiène
+Hum! — La nourriture est insuffisante, l'hygiène
 déplorable, les abris rudimentaires; la pluie glacée
 ruisselle, et s'amasse dans ce creux. Comment ne
 serait-ce pas un nid d'épidémies?
@@ -1653,7 +1653,7 @@ Quel silence! que font-ils?
 CLODDS
 Ils prient, ils dorment, ils meurent.
 
-Hum! — La nourriture est insuflisante, l'hygiène
+Hum! — La nourriture est insuffisante, l'hygiène
 déplorable, les abris rudimentaires; la pluie glacée
 ruisselle, et s'amasse dans ce creux. Comment ne
 serait-ce pas un nid d'épidémies?
@@ -1859,7 +1859,7 @@ souffrir.
 CLIFFORD
 En ce cas, vous prendrez une équipe de soldats.
 Vous entendez. Signes de mécontentement parmi les soldats.
-Quant aux rations, elles sont insuflisantes; je vous
+Quant aux rations, elles sont insuffisantes; je vous
 ai déjà dit d'acheter de mon argent tout ce que
 vous pourrez trouver.
 
@@ -2511,7 +2511,7 @@ Il frissonne.
 MILES
 
 Vous claquez des dents. Prenez un manteau
-La pluie est glacée. Ce maudit pays souflle la
+La pluie est glacée. Ce maudit pays souffle la
 à Vous semblez souffrant. Ne craignez-vous pas d'aggraver votre mal? 1 ni
 
 [p. 98] Je vais bien, monsieur, je vais bien. — Allons!

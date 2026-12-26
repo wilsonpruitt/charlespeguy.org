@@ -289,7 +289,7 @@ son fait;
 
 le local objet de la donation;
 
-3) Si la solidité de l'édifice est compromise par insuflisance de son entretien;
+3) Si la solidité de l'édifice est compromise par insuffisance de son entretien;
 
 « 4) Si l'édifice concédé est employé à un objet quelconque
 
@@ -362,7 +362,7 @@ conditions la commune ou l'État seraient en droit de
 faire prononcer la désaffectation d'un édifice? On peut
 
 y arriver aujourd'hui par des voiés légales. Mais la
-législation actuelle ne serait peut-être pas suflisante
+législation actuelle ne serait peut-être pas suffisante
 
 ‘pour le régime qu'il s'agit d'inaugurer. Elle est un peu
 vague et présenterait, par suite, des dangers. Il faudrait
@@ -2245,7 +2245,7 @@ paroissiales.
 de la Commission, très souffrant depuis quelques jours,
 avait dû faire un effort douloureux pour se transporter
 au Palais-Bourbon. Il n'a sans doute pas été, à la tribune, en possession de tous ses moyens. J'ai constaté
-moi-même qu'il n'avait pas mis en une suflisante
+moi-même qu'il n'avait pas mis en une suffisante
 lumière des arguments intéressants dont il m'avait parlé
 peu de temps auparavant. Quoi qu'il en soit, la Chambre
 n'a pas vu ou n'a pas voulu voir que tout le débat portait sur les associations cultuelles qui seraient admises
@@ -2431,7 +2431,7 @@ commission. Quand celui-ci dit: « Au service de l'État
 public ou reconnu d'utilité publique ». (2)
 
 Ce n'est pas tout. Il faut songer à des situations auxquelles le régime des pensions, tel qu'il est actuellement
-prévu, n'apporte qu'un remède insuflisant. Il y a des
+prévu, n'apporte qu'un remède insuffisant. Il y a des
 clergés dont les membres ne sont pas condamnés au
 célibat et tiennent à fonder une famille. Aujourd'hui, le
 ministère des cultes possède un crédit sur lequel il
@@ -3024,7 +3024,7 @@ pour les consciences qui s'en effarouchent le plus.
 (3) Cette adjonction a été décidée par la Chambre.
 
 [p. 106] Encore quelques séances, et la loi de séparation sera
-sûrement votée. Quelques heures y sufliront peut-être,
+sûrement votée. Quelques heures y suffiront peut-être,
 si les auteurs d'amendements n''insistent pas sur leurs
 propositions ou si la Chambre accorde sans difficultés
 quelques corrections nécessaires aux derniers articles.
@@ -3624,7 +3624,7 @@ J'ai la conviction absolue que personne, — ni le gouvernement, ni la commissio
 voulu réaliser ce paradoxe violent. Le vrai problème
 n'a pas été vu, et il n'y a eu personne pour le montrer.
 C'est une obscurité à dissiper. Maïs, ici, je me demande
-si une simple déclaration du gouvernement suflit. Je
+si une simple déclaration du gouvernement suffit. Je
 doute qu'un règlement d'administration publique puisse
 établir une liberté qui n'est pas inscrite dans le texte
 de la loi et que ce texte semble nier. On ne saurait
@@ -5627,7 +5627,7 @@ mentionnés à l'article 13, qui n'auraient pas encore été inscrits sur la lis
 ladite liste. Il sera procédé par le Ministre de l'Instruction
 publique et des Beaux-Arts, dans le délai de trois ans, au De
 classement définitif de ceux de ces objets dont la conservation présenterait, au point de vue de l'histoire ou de l'art,
-un intérêt suflisant. À l'expiration de ce délai, les autres À
+un intérêt suffisant. À l'expiration de ce délai, les autres À
 objets seront déclassés de plein droit.
 En outre, les immeubles et objets mobiliers, attribués en;
 vertu de la présente loi aux associations, pourront être
@@ -6404,7 +6404,7 @@ bien incomplètes.
 Avons-nous l'idée du souffle d'activité, de lesprit d'initiative que l'association pourra soulever, un jour, dans la
 masse catholique d'une paroisse, masse aujourd'hui passive?
 
-Il nous suflit de voir combien nous avons mis de temps à
+Il nous suffit de voir combien nous avons mis de temps à
 nous approprier les avantages de l'association, en comparaison des sociétés qui ne poursuivent pas un but religieux.
 
 Celles-ci, non plus, ne semblaient pas faites pour les
@@ -6582,7 +6582,7 @@ ront, l'association sera déjà constituée avec son caractère
 particulier et avec un état-major capable de le lui garder.
 Dans la suite, le conseil se renouvellera lui-même périodiquement et par cooptation. Dès lors, afin de perpétuer, au
 sein de l'association, l'esprit dans lequel elle a été fondée,
-il suflira d'apporter la plus grande attention au choix des
+il suffira d'apporter la plus grande attention au choix des
 nouveaux conseillers et de s'assurer que ceux-ci seront en
 pleine conformité de vues avec les autres membres du conseil central.
 Ces deux dispositions si importantes, concernant la formation et le renouvellement du conseil, furent donc nécessairement adoptées et inscrites dans les statuts d'association paroissiale.
@@ -7186,7 +7186,7 @@ ni acquérir, mais dans un temps où, par prudence, toutes
 nos œuvres devraient être location, ce n'est peut-être pas
 un très gros inconvénient.
 
-3) D'autant que l'association non déclarée peut suflire à
+3) D'autant que l'association non déclarée peut suffire à
 assurer la vie de la paroisse, car il sera toujours permis à
 un particulier de louer, en nom personnel, tel ou tel
 immeuble et d'y installer chez lui, sinon chez elle, l'association paroissiale. — L'association non déclarée, au surplus, « peut recevoir et administrer 16 cotisations de ses membres
@@ -7200,7 +7200,7 @@ En fait, tout au moins, et avant le vote du projet de séparation, l'association
 
 des paroisses catholiques: or l'association non déclarée
 
-suflit pour ce travail..
+suffit pour ce travail..
 
 2) La forme d'association non déclarée nous permet de
 donner plus d'élasticité à nos statuts, de choisir mieux, à
@@ -7294,7 +7294,7 @@ d'abord, sans exclure les besoins généraux et les besogneux
 particuliers.
 
 De ce chef, plusieurs paroisses seraient réunies, si les
-ressources étaient insuflisantes. Si une seule ne pouvait
+ressources étaient insuffisantes. Si une seule ne pouvait
 entretenir son curé ou si elle n'en avait pas un besoin
 exclusif elle serait attachée à une ou plusieurs autres.
 
@@ -7959,7 +7959,7 @@ générale.
 
 [p. 265] noms, prénoms, professions et adresses de tous les administrateurs ou directeurs.
 
-La signature d'un seul membre du Conseil d'administration, du Président par exemple, suflit pour rendre cette déclaration valable.
+La signature d'un seul membre du Conseil d'administration, du Président par exemple, suffit pour rendre cette déclaration valable.
 
 2° Deux exemplaires des statuts, également établis sur
 papier timbré à o franc 60, et certifiés conformes soit par le
@@ -8037,14 +8037,14 @@ du Synode général ofjicieux,
 
 Ordre du jour sur la Séparation des Églises et de l'État.
 
-Le Synode général oflicieux des Églises réformées de
+Le Synode général officieux des Églises réformées de
 France,
 
 Assuré que le Parlement respectera l'organisation presbytérienne et synodale qui a fait, par son principe démocratique et parlementaire, la force et l'honneur de l'Église
 réformée de France;
 Convaineu qu'il laissera aux Associations cultuelles à
 l'usage permanent des édifices consacrés au culte, leur
-permettra de constituer un fonds de réserve suflisant, \4
+permettra de constituer un fonds de réserve suffisant, \4
 et saura prendre d'équitables mesures à l'égard des ministres
 du culte en exercice au moment de l'institution du nouveau
 régime;

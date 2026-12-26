@@ -152,7 +152,7 @@ polémiste, d'oublier qu'il s'adresse à des rhétoriciens et
 de leur offrir, sous une étiquette scolaire, un discours
 de combat.
 En second lieu, pour justifier ma méthode de citation,
-il m'aurait sufli de noter que dans la Petite République
+il m'aurait suffi de noter que dans la Petite République
 la place m'est strictement mesurée. Quand mes articles
 ont plus de deux cents lignes, notre très aimable secrétaire de la rédaction, le citoyen Lejeune, ne cherche
 plus à dissimuler son désespoir. Si je m'étais permis
@@ -324,7 +324,7 @@ Gustave Téry mon témoignage à la cour d'assises et de multiples
 démarches, dont je te donnerai quelque jour le détail.
 Sache seulement que ce n'est pas uniquement contre
 nos adversaires qu'il n'a fallu défendre Gustave Hervé.
-Je m'en tiens à cette remarque, qui, je l'espère, suflira
+Je m'en tiens à cette remarque, qui, je l'espère, suffira
 pour t'éclairer. Si j'avais dit: C'est ce que nous voulions. il faudrait traduire: C'est Hervé lui-même
 qui le voulait.
 
@@ -572,7 +572,7 @@ le sens de ma comparaison. Il ne faut pas que l'on puisse
 nous accuser de faire à l'école et au lycée ce que nous
 reprochons très justement à nos adversaires. Nous ne
 devons pas enseigner un catéchisme socialiste; notre devoir
-est d'enseigner la raison. Et cela suflit bien, si vous êtes
+est d'enseigner la raison. Et cela suffit bien, si vous êtes
 convaincu comme moi, j'en suis sûr, que la raison doit
 nous conduire nécessairement au socialisme. Et comme je
 l'écrivais l'autre jour, s'il en est autrement, ce n'est pas la
@@ -955,7 +955,7 @@ $. — Je n'exige pas que Téry se rappelle exactement
 son texte. Je demande qu'il ne fasse pas valoir sa
 mémoire inexacte contre ma mémoire exacte.
 — Je n'ai pas dit, je n'ai pas pu dire ce que l'on me
-fait dire. J'aimerais mieux qu'il aflirmât simplement ne
+fait dire. J'aimerais mieux qu'il affirmât simplement ne
 pas l'avoir dit. Pu dire apporte un renforcement de
 justification qui nuit au contraire à la simple justification, en la démontrant incomplète, incertaine.
 Il a si bien pu dire mon texte que ses versions à lui
@@ -1430,7 +1430,7 @@ chamarrés; ils n'auraient rien balayé du tout, ils
 seraient venus se soûler avec leurs petits-fils et ils
 auraient trouvé que l'armée française depuis leur temps
 n'avait pas dégénéré.
-Je trouve même que des pitreries suivies d'une [p. 45] soûlerie ne sont pas suflisantes pour commémorer le
+Je trouve même que des pitreries suivies d'une [p. 45] soûlerie ne sont pas suffisantes pour commémorer le
 souvenir d'ignominies comme celles de Wagram. Je ne
 vois qu'une façon vraiment digne et symbolique de
 célébrer un pareil anniversaire.
@@ -1691,7 +1691,7 @@ il me parla à cœur ouvert. J'exprimai devant lui, naïvement, les opinions cou
 plus intelligent que l'Anglais, s'intéressant plus que lui
 à l'indigène, le protégeant, l'aimant; l'indigène heureux
 de vivre sous la loi française, etc. Le juge me regarda
-avec stupéfaction: il m'aflirma que les Français d'Indo54
+avec stupéfaction: il m'affirma que les Français d'Indo54
 
 [p. 55] Chine traitent comme des sauvages ces Annamites qui
 appartiennent à une des races les plus intelligentes, les
@@ -1794,7 +1794,7 @@ la torture tout son personnel domestique. J'ai entendu,
 au cercle de Hué, un garde de la milice raconter
 comment il avait, par ordre, torturé des accusés, pour
 les faire avouer, en les suspendant par les pouces. Un
-juge, en qui j'ai pleine confiance, m'a aflirmé ce fait
+juge, en qui j'ai pleine confiance, m'a affirmé ce fait
 monstrueux: un résident, pour punir ses serviteurs,
 leur piquait des épingles sous les ongles, les enfonçait
 lentement.
@@ -1858,7 +1858,7 @@ France. » Inutile de dire que ces provinces-là, que ces.
 maisons-là sont aussi bien et mieux conduites que les
 autres; que la douceur ferme réussit mieux, ici comme
 partout, que. la brutalité maniaque. — Les juges, surtout, se montrent en général justes et bienveillants
-envers les indigènes: aussi aflirme-t-on couramment
+envers les indigènes: aussi affirme-t-on couramment
 qu'ils « perdent la colonie » en condamnant l'Européen
 qui vole ostensiblement ou tue un indigène; ne nuisentils pas au prestige du Blanc, à l'honneur de la France?
 Pour avoir dit au tribunal que le Français qui frappe
@@ -1889,7 +1889,7 @@ chose pour les Annamites opprimés. Il faut créer en
 France une opinion publique bien informée des choses
 
 coloniales. Une condamnation générale et, pour ainsi
-dire, verbale de la colonisation ne suflit pas: la colonisation est un fait, peut-être (c'est mon sentiment) un
+dire, verbale de la colonisation ne suffit pas: la colonisation est un fait, peut-être (c'est mon sentiment) un
 fait inévitable; il faut tenir compte de tous les faits.
 Pour agir sur le réel, il faut tenir compte de tout le
 réel. Ceux qui acceptent le système colonial avec toute
@@ -1956,7 +1956,7 @@ race pour pouvoir être sensibles à des arguments
 métaphysiques ou moraux, c'est uniquement pour des raisons matérielles et basses qu'ils se convertissent
 pour recevoir certains secours, surtout pour avoir, en
 
-[p. 64] cas de diflicultés, de démêlés avec la justice, un avocat
+[p. 64] cas de difficultés, de démêlés avec la justice, un avocat
 français auprès des autorités françaises. Tous les
 individus tarés, tous les êtres assez vils pour renoncer
 aux traditions séculaires de la race, au culte de la
@@ -1984,7 +1984,7 @@ faire arrêter en plein tribunal pour faux témoignage
 le missionnaire avoua le mensonge.
 
 Dans leur ardeur à défendre les scélérats groupés
-autour d'eux, les Pères créent des diflicultés partout,
+autour d'eux, les Pères créent des difficultés partout,
 Je connais une école pour indigènes dans une grande
 ville, où, pour cette raison, on fait tout le possible pour
 ne pas avoir d'élèves chrétiens. Mèmes embarras dans
@@ -2024,7 +2024,7 @@ font travailler de force les Annamites ainsi achetés, les
 gardant à la Mission soi-disant pour les convertir
 ensuite ils les renvoient, vieux ou incapables de travail, dans leur famille, moyennant une forte rançon. Je ne
 
-sais s'il est exact, comme on l'aflirme, dans les régions
+sais s'il est exact, comme on l'affirme, dans les régions
 
 de l'Annam limitrophes des territoires Mois, que les
 
@@ -2102,7 +2102,7 @@ espagnol, à un résident de ma connaissance; nos Pères
 ne sont pas toujours convenables. » — Pour maintenir
 leur domination dans leurs villages, les Pères, paraît-il,
 ne méconnaissent pas les avantages du fouet ni de la
-« cadouille ». On m'a aflirmé l'authenticité d'un mot de
+« cadouille ». On m'a affirmé l'authenticité d'un mot de
 Mgr Puginier, célèbre là-bas: « Dieu fait bien ce qu'il
 fait: il a fait pousser le rotin à côté de l'Annamite
 c'est pour s'en servir. »
@@ -2207,7 +2207,7 @@ résultats les plus extraordinaires; et si le correcteur ne
 touchait pas aux épreuves, il resterait les fautes les
 plus invraisemblables.
 La copie n'est jamais absolument propre, la copie ne
-se suflit jamais absolument à elle-même. Si bien établie
+se suffit jamais absolument à elle-même. Si bien établie
 qu'elle soit, il reste toujours des fautes, souvent les
 fautes d'orthographe les plus grossières. Non pas que
 les auteurs ne sachent pas l'orthographe. Ils la savent

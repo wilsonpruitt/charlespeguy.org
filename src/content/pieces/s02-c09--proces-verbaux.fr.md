@@ -354,7 +354,7 @@ Question préalable: Je prie nos abonnés, devant qui
 je suis responsable et comptable, je prie le public de
 vouloir bien noter que cette résolution est scrupuleusement anonyme. La signature de M. Mario Roques au
 
-bas de la convocation officielle n'implique pas ofliciellement que M. Roques a voté l'approbation du rapport.
+bas de la convocation officielle n'implique pas officiellement que M. Roques a voté l'approbation du rapport.
 La signature de M. Paul Fauconnet au bas de la communication officielle et courtoise n'implique pas non
 plus officiellement que M. Fauconnet a voté l'approbation du rapport. Ni le secrétaire du conseil d'administration ni le président de séance de l'assemblée
 générale ne sont tenus de voter comme la majorité du

@@ -666,7 +666,7 @@ brigands locaux est si parfaite qu'elle s'étend même
 
 1901, Ibrahim pacha, l'un des bourreaux de Diarbékir,
 
-oflicier hamidié, chef de tribu kurde, après avoir razzié
+officier hamidié, chef de tribu kurde, après avoir razzié
 
 plus de deux cents villages, entra en lutte avec les
 
@@ -706,7 +706,7 @@ vident; des villages entiers sont abandonnés et les
 habitants s'en vont au hasard des routes, mendiant ou
 cherchant en vain des pays meilleurs. A Achouchen,
 pour quatre-vingt-dix maisons, quelques familles à
-peine peuvent se suflire à elles-mêmes; à Karagounis,
+peine peuvent se suffire à elles-mêmes; à Karagounis,
 près de Van, sur deux cents maisons, il en reste cent et la
 plupart sont vides. Dans un diocèse voisin l'arachnort, délégué patriarcal pour l'administration civile et religieuse, écrivait à la date du 13 mai 1899:
 J'ai visité, j'ai vu de mes propres yeux et j'ai pleuré sur
@@ -2762,7 +2762,7 @@ légitimes: ils n'en ont pas moins été accomplis, sans
 qu'il s'en soit suivi une guerre européenne.
 Pour obliger le Sultan à exécuter enfin les clauses du.
 traité de Berlin, il n'est donc même pas nécessaire de
-s'assurer l'assentiment unanime des Puissances européennes; il suflit d'une entente entre quelques-unes
+s'assurer l'assentiment unanime des Puissances européennes; il suffit d'une entente entre quelques-unes
 d'entre elles pour sauver le peuple arménien d'une
 extermination totale: ce serait là une tâche aussi
 aisée et aussi honorable que de recouvrer des dettes
@@ -3136,7 +3136,7 @@ Article 11. — Les membres du conseil du nahié devront
 n'ont pas subi de condamnation.
 Article 12. — Dès que les membres du conseil auront
 choisi parmi eux le mudir, son nom sera communiqué au
-vali, qui le confirmera ofliciellement, après avoir constaté
+vali, qui le confirmera officiellement, après avoir constaté
 que les conditions légales ont été remplies.
 Article 13. — Les imans, les prêtres, les professeurs
 d'école et tous ceux qui se trouvent au service du gouvernement ne pourront exercer les fonctions de mudir.
@@ -3163,7 +3163,7 @@ sa position et le nombre de ses habitants.
 CHAPITRE
 
 Article 18.— Les agents de police seront recrutés, sans distinction de religion, dans la population du nahié, par le
-conseil du cercle communal, en nombre suflisant pour les
+conseil du cercle communal, en nombre suffisant pour les
 besoins locaux et pour la participation au service de la gendarmerie du vilayet.
 
 Article 19. — Les agents de police du nahié seront placés
@@ -3196,7 +3196,7 @@ CHAPITRE VI
 GENDARMERIE
 
 Article 21. — Il sera organisé dans chaque province en
-vertu d'un règlement spécial un corps de gendarmerie provinciale, dont les ofliciers et soldats seront choisis parmi
+vertu d'un règlement spécial un corps de gendarmerie provinciale, dont les officiers et soldats seront choisis parmi
 toutes les classes des sujets de l'Empire.
 Le recrutement de la gendarmerie est fait dans le vilayet
 parmi tous les habitants en état de servir et sans distinction de race ni de religion; elle est recrutée pour les deux
@@ -3240,7 +3240,7 @@ le vali aura sous ses ordres, dans chaque vilayet, un
 « achviet mémouri » (délégué de la tribu). Ce fonctionnaire
 aura le droit d'arrêter les brigands et autres malfaiteurs et
 de requérir leur comparution devant les tribunaux ordinaires.
-Il devra avoir sous ses ordres une escorte suflisante et
+Il devra avoir sous ses ordres une escorte suffisante et
 pourra en outre requérir l'assistance de la police locale.
 Un certain nombre de fonctionnaires placés sous son
 autorité accompagneront chaque tribu dans ses migrations,
@@ -3393,7 +3393,7 @@ et, en matière criminelle, comme cour d'assises. Elle est
 régulièrement constituée dès qu'elle réunit deux membres
 et un président.
 Elle comprend, en outre, un procureur général et un
-nombre suflisant de substituts.
+nombre suffisant de substituts.
 Article 40. — Les décisions des juges de paix et les jugeR ments des tribunaux de tout ordre seront libellés en langue
 turque. Le texte turc sera, suivant les localités et les parties en cause, accompagné d'une traduction en langue arménienne.
 
@@ -3660,7 +3660,7 @@ d'Aleppo, où les Arméniens forment une partie importante
 de la population.
 
 Nous réclamons des réformes dans l'organisation de la
-police et de la gendarmerie; des mesures suflisantes pour
+police et de la gendarmerie; des mesures suffisantes pour
 rendre impossible le retour d'événements pareils à celui de
 Sassoun.
 
@@ -4107,7 +4107,7 @@ les heures inévitables, n'aura pas son tour:
 [p. 141] Lettre circulaire du comité droschakiste
 aux ambassadeurs européens Constantinople, le août 1896 Excellences
 
-Il ne suflit plus au Gouvernement Turc de faire massacrer
+Il ne suffit plus au Gouvernement Turc de faire massacrer
 nos frères en Arménie. Il vient encore en pleine capitale de
 porter brutalement atteinte à nos droits politiques.
 L'élection de nos Patriarches en vertu de la Constitution

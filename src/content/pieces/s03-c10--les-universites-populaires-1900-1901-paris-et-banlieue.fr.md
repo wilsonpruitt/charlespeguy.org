@@ -466,7 +466,7 @@ cinquième arrondissement y sont venues s'organiser;
 l'École socialiste, qui exerce en ce moment une action si
 puissante, est venue s'installer dans notre maison. C'est
 assez indiquer les tendances de l'Université Populaire.
-L'assemblée générale du 16 décembre 1900 a voulu aflirmer
+L'assemblée générale du 16 décembre 1900 a voulu affirmer
 le caractère rigoureusement laïque de l'œuvre en émettant
 le vœu suivant: « Dans aucun cas, le conseil d'administration ne pourra admettre à prendre la parole comme conférencier un homme qui, professionnellement, est revêtu
 d'un caractère confessionnel. » Elle a inscrit dans les
@@ -777,7 +777,7 @@ déterminé, » Ce qui constitue la fonction de « résident
 , ce n'est pas le fait d'avoir sa chambre, « de coucher » à
 la Fondation: cela, c'est une facilité donnée à l'étudiant
 qui habite, comme il arrive le plus souvent, le centre de
-Paris; qu'il en profite ou non, peu importe; il suflit qu'il
+Paris; qu'il en profite ou non, peu importe; il suffit qu'il
 soit, — pendant le laps de temps qu'il s'est fixé, — présent
 tous les soirs. Le résident est d'abord au point de vue
 matériel, administratif, une sorte de gérant chargé de veiller au fonctionnement de l'association et à la bonne tenue
@@ -1093,7 +1093,7 @@ nous étions en droit d'espérer, nous recueillîmes néanmoins une trentaine d'
 que suffisant, et l'U. P. était fondée avec cette nuance, toutefois, que nous étions, comme les vagabonds, sans domicile connu, les lois fondamentales de la propriété ne nous
 permettant pas de considérer comme tel la salle à manger
 qu'un de nos camarades voulait bien nous prêter et qui,
-d'ailleurs, était notoirement insuflisante. Enfin, après
+d'ailleurs, était notoirement insuffisante. Enfin, après
 avoir fouillé dans tout Puteaux, nous finîmes par découvrir un hangar à charbon qui nous parut faire merveilleusement notre affaire, vu la modicité du prix de location.
 Après lui avoir fait subir de nombreux lavages et passé
 . quatre couches de chaux sur les murs, nous nous y installâmes et nous y sommes encore, avec l'espérance d'en
@@ -1370,7 +1370,7 @@ toujours trouver des artistes bénévoles? On aura la ressource de créer au sei
 
 mais il est à craindre qu'on ne se lasse bien vite d'écouter des camarades, pleins de bonne volonté, dont le répertoire
 
-est limité et insuflisant.
+est limité et insuffisant.
 Dent Il reste à examiner la possibilité d'une augmentation
 
 de la cotisation. J'ai déjà dit que cette augmentation me

@@ -306,7 +306,7 @@ d'un seul coup d'œil la majesté du grand fleuve. J'ai vu
 aussi ce célèbre pont de Kehl où les chemins de fer français correspondent avec ceux d'Allemagne, il est très
 curieux, et une demi-heure de travail, 5 minutes même,
 
-sufliraient pour détruire la communication.
+suffiraient pour détruire la communication.
 L'autre curiosité c'est la cathédrale. Quel imposant édifice!
 ; L'extérieur et surtout la façade sont d'une richesse, d'un
 fini d'exécution, d'une beauté saisissante. A l'intérieur tout
@@ -411,7 +411,7 @@ dire, sauf qu'il abuse quelquefois du droit qu'ont les
 orchestres de se faire entendre. 2° des constructions genre
 vieux-allemand, dont quelques-unes ne manquent pas de
 cachet, surtout grâce au grès rouge dont elles sont construites, et qui leur donne très facilement un aspect monumental. Mais que l'Allemand est pédant! Là où une tourelle
-suflirait et formerait le plus joli décor, il accumule les
+suffirait et formerait le plus joli décor, il accumule les
 pignons et les pointes et les poivrières et les créneaux,
 tout doit figurer: d'où des coins et des recoins, des parties
 qui avancent sur toutes les faces, d'où un manque de grâce
@@ -1159,7 +1159,7 @@ joie vraiment poétique, de grand bonheur que j'aie passé
 en Espagne.
 Mes deux enfants aussi me donnent toute la joie qu'ils
 peuvent; je n'ai jamais vu d'enfants aussi arriérés, ni conçu
-tâche aussi diflicile que leur éducation, mais je n'ai jamais
+tâche aussi difficile que leur éducation, mais je n'ai jamais
 eu non plus d'élèves aussi bons, aussi aimants.
 .… L'espagnol que j'étudie me sera utile dans ma carrière
 philologique. Je lis Don Quichotte et l'Histoire de Toreno (1)
@@ -2130,7 +2130,7 @@ ne m'empéchaient pas d'admirer la pureté des proportions et la beauté de la r
 
 facile de deviner ce qu'ils ont voulu dire, et un peu de
 
-complaisance suflit, pour qu'on en vienne à confondre
+complaisance suffit, pour qu'on en vienne à confondre
 
 [p. 76] leurs copies émues avec la nature elle-même qu'elles
 reproduisent si fidèlement. Le réalisme des grands
@@ -3252,7 +3252,7 @@ de la mort la hantait: Dans sa fièvre, elle croit voir de
 .… lugubres fantômes
 
 couverts d'un long suaire,
-Que soulève à regret Le souflle de la nuit.
+Que soulève à regret Le souffle de la nuit.
 Je crois entendre au loin leur voix mystérieuse
 Gémir en m'appelant au pied d'un noir cyprès,
 Et malgré moi revient cette pensée affreuse:

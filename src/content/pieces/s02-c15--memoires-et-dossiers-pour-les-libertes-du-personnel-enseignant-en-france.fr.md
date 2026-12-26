@@ -123,7 +123,7 @@ Il chercha à corser son acte d'accusation, et c'est alors
 qu'il commit un acte particulièrement grave pour un préfet.
 Il fit appeler dans son cabinet M. Gourdon, inspecteur
 primaire; il commença par lui dire qu'il n'était pas content
-de lui, lui reprochant de ne pas insuffler suflisamment l'esprit laïque à ses instituteurs; il l'invita à demander son
+de lui, lui reprochant de ne pas insuffler suffisamment l'esprit laïque à ses instituteurs; il l'invita à demander son
 changement. M. Gourdon, qui depuis longtemps est
 à Limoges où il est estimé de tout le monde, fut un peu abasourdi de la sortie que lui faisait le préfet. Il se réclama
 des appréciations infiniment flatteuses des prédécesseurs de
@@ -305,7 +305,7 @@ M. le Ministre. — On a déplacé les institutrices qui
 s'étaient le plus compromises, je veux dire qui avaient
 paru le plus souvent dans les réunions organisées par le
 P. Dublanchy. Ces institutrices, je le sais, ont protesté de
-leurs bonnes intentions et aflirmé qu'elles n'avaient eu
+leurs bonnes intentions et affirmé qu'elles n'avaient eu
 nullement le dessein de seconder les visées politiques des
 organisateurs du Cénacle. Elles s'étaient montrées dans
 
@@ -1488,7 +1488,7 @@ Emile Olivier
 
 Archiprêtre de Sens
 [p. 49] Cette fois, ce n'est plus une retraite, c'est une
-déroute: M. l'Archiprêtre, qui déjà esquissait un prudent mouvement en arrière et ne soufllait plus un mot
+déroute: M. l'Archiprêtre, qui déjà esquissait un prudent mouvement en arrière et ne soufflait plus un mot
 du texte évarigélique que Sans-Patrie lui mettait sous le
 nez, aujourd'hui se sauve à toutes jambes, en lançant
 à la tête de notre ami des épithètes malsonnantes que

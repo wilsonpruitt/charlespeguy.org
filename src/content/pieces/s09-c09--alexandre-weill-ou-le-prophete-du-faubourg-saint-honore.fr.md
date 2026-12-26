@@ -1408,7 +1408,7 @@ Dieu dont l'esprit a jadis parlé à Moïse sur le Sinaï?
 Du moins, c'est le Dieu qui anime Alexandre Weill.
 
 Son nom véritable est Justice. Toute sa vie et tant
-que sa vieillesse eut un souflle, Alexandre Weill a
+que sa vieillesse eut un souffle, Alexandre Weill a
 vainement servi ce dieu si ingrat, par l'offrande de ses
 ouvrages. C'est pourquoi nous nous interdirons de sourire de son mauvais style philosophique et nous consolerons sa mémoire en l'unissant, comme il souhaitait,
 

@@ -61,7 +61,7 @@ donne pas la lune. O perfectibilité des
 masses !
 
 (1) Ainsi vit-on jadis un beau général à barbe
-blonde et à cheval noir dont il suflit qu'il
+blonde et à cheval noir dont il suffit qu'il
 parût pour que s'anéantit le fruit de longues
 années d' « éducation républicaine »... Si nous
 n'avions la crainte de froisser l'une ou l'autre
@@ -229,7 +229,7 @@ qui ne vit et n'entend vivre que du cœur et des
 
 sens, n'était-il pas certain que le jour où la
 
-science, en s'aflirmant, préciserait son caractère de passion de l'esprit, elle deviendrait
+science, en s'affirmant, préciserait son caractère de passion de l'esprit, elle deviendrait
 
 pour ce monde l'objet indiqué de sa colère et
 
@@ -596,9 +596,9 @@ qu'elle n'a pas à être sérieuse. Au reste, c'est
 proprement cette conception qui semble
 inspirer certain genre philosophique moderne
 (il fleurit en Toscane) qu'on pourrait assez justement nommer le figarisme philosophique:
-espèce de bouillonnement d'aflirmations stridentes, aussi gratuites que péremptoires, aussi
+espèce de bouillonnement d'affirmations stridentes, aussi gratuites que péremptoires, aussi
 fausses qu'amusantes, sur les sujets les plus
-complexes, battues d'aflirmations rigoureusement contraires mais non moins amusantes, le
+complexes, battues d'affirmations rigoureusement contraires mais non moins amusantes, le
 tout sillonné comme il convient d'exécutions
 en trois temps des hommes les plus considérables; (22) ouvrages tout littéraires, souvent
 (22) Voici quelques échantillons de ces exécutions: « Ce
@@ -627,7 +627,7 @@ comme tout ce qui est arrangement — implique
 un élément subjectif, mais bien qu'une philosophie ne vaut que par cet élément, que tout
 ce qu'elle énonce objectivement n'a aucune
 
-espèce d'importance. — Toutefois cette aflir-
+espèce d'importance. — Toutefois cette affir-
 (23) Lange (op. cit., t. II, p. 87), à propos de Feuerbach.
 
 [p. 36] mation que la philosophie doit être un art
@@ -746,7 +746,7 @@ philosophie; 2° que ceux qui articulent la
 deuxième raison ont peut-être trop de confiance dans leur pouvoir sophistique et dans
 la faiblesse de leur controversiste, et que,
 étant posé certaines prémisses bien définies,
-on peut leur aflirmer qu'il y a des conséquences qu'ils ne pourront pas démontrer;
+on peut leur affirmer qu'il y a des conséquences qu'ils ne pourront pas démontrer;
 3° qu'il existe des conceptions philosophiques
 — fort importantes — que les Grecs n'ont pas
 eues (par exemple et au hasard, la conception
@@ -1244,7 +1244,7 @@ vivantes: (chez M. Wahl, un « personnage de roman
  », Revue du Mois, août 1912, p. 174; chez M. Le Roy, un auteur
 littéraire, op. cit., p. 33; chez William James, un crabe,
 
-[p. 59] science) suflit à les atteindre... Tout le monde
+[p. 59] science) suffit à les atteindre... Tout le monde
 reconnaît la thèse même de l'Évolution créatrice. Ces extraordinaires assertions, elles
 encore, font fortune; c'est qu'elles viennent,
 elles encore, satisfaire de violentes volontés
@@ -1269,9 +1269,9 @@ qui lui ont servi pour le monde matériel (par exemple, la
 méthode de comparaison; Cours de philosophie positive,
 
 [p. 60] qu'une forme générale de l'esprit(par exemple,
-l'idée de raison suflisante) prétend s'appliquer
+l'idée de raison suffisante) prétend s'appliquer
 à la vie. Au surplus, le sentiment de la dignité
-du vivant suflit à expliquer ces volontés.
+du vivant suffit à expliquer ces volontés.
 Ces formes générales de l'esprit, disent-ils
 en leur irritation, ne sont pas « adéquates à
 l'essence de la vie »... Comme si elles prétendaient l'être! Comme si, encore, elles étaient
@@ -1664,11 +1664,11 @@ ne soit point la conscience « pi-o profonde mais
 principe), — le désir de cette croyance semble
 
 [p. 75] avoir, lui aussi, atteint chez les mondains
-modernes un point d'aflirmation qu'on ne lui
+modernes un point d'affirmation qu'on ne lui
 avait encore pas vu: c'est lui qui, notamment,?
 inspire tout leur lyrisme, qu'on a pour cette
 raison, si étrangement d'ailleurs, dénommé «
-panthéisme ». (62) On peut aflirmer qu'ici
+panthéisme ». (62) On peut affirmer qu'ici
 encore le Bergsonisme est venu dire à son
 temps exactement ce qu'il voulait entendre:
 on pense si elle aima d'apprendre — d'un philosophe — qu'en ses états profonds le moi
@@ -2182,7 +2182,7 @@ ceux du monde en sa réalité profonde,
 laquelle n'est que « durée ». Ici encore le:
 Bergsonisme est venu réjouir une passion de
 nos mondains: la religion du contradictoire. (85) Religion bien congrue à toute leur
-volonté si l'on songe, d'une part, quel soufllet
+volonté si l'on songe, d'une part, quel soufflet
 
 le contradictoire est pour l'Intelligence et,
 
@@ -2393,7 +2393,7 @@ effort de chercher? (04)
 
 Au fond de tels mouvements gît une grande
 impiété: c'est la croyance que le sentiment ne
-suflit pas à sa propre valeur et qu'on le hausse
+suffit pas à sa propre valeur et qu'on le hausse
 en lui donnant un air de science. (C'est là l'effet
 d'une sorte de respect scolaire que les mondains modernes ont tout bas pour la science,
 sans aucun préjudice d'ailleurs de la haine
@@ -2900,7 +2900,7 @@ LU Pur LES à.
 
 [p. 121] preuves que pour lui. Vous croyez d'ailleurs que
 pour avoir l'esprit juste et ne pas faire un faux
-raisonnement, il vous suflit de suivre vos figures
+raisonnement, il vous suffit de suivre vos figures
 sans vous en éloigner, art de raisonner par les règles,;
 dont les petits esprits et les demi-savans font tant de
 cas. Le plus difficile et le plus nécessaire pour cela
@@ -3045,7 +3045,7 @@ mouvant, mais non pas la connaissance intuitive
 qui s'installe dans le mouvant et adopte la vie
 même des choses. Cette intuition atteint l'absolu. »
 Bon, pensons-nous: le « mouvant », la « vie
-», sont là de pures métaphores pour désigner l'absolu: les choses n'ont pas de vie. Or il suflit de
+», sont là de pures métaphores pour désigner l'absolu: les choses n'ont pas de vie. Or il suffit de
 songer à l'ensemble du morceau, au mouvement
 de la flèche, au mouvement de la conscience que
 la « connaissance symbolique par concepts préexistants » ne peut saisir, et aux faits vitaux qu'elle

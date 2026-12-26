@@ -324,7 +324,7 @@ pour lui de mettre sous les yeux du public l'ensemble
 de son rôle, les documents authentiques, sur lesquels il
 sera permis seulement de le juger. Et, si justice ne lui
 est pas rendue aujourd'hui, il pourra dès lors attendre
-en paix, demain aura tout le dossier qui devra suflire à faire la vérité un jour.
+en paix, demain aura tout le dossier qui devra suffire à faire la vérité un jour.
 
 Cependant, je ne me suis pas hâté de publier ce
 volume. D'abord, je voulais que le dossier fût complet,

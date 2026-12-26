@@ -274,7 +274,7 @@ du Comité lorsque s'étant transporté au nouveau siège
 de l'œuvre, 8, rue de la Sorbonne, le jour même de
 l'emménagement, il put constater qu'on nous offrait,
 moyennant 250 francs par an, un couloir étroit, tout à
-fait insuflisant, ayant à peine deux mètres de largeur
+fait insuffisant, ayant à peine deux mètres de largeur
 et que nous devions, en outre, partager avec l'administration de Jean Pierre. De plus, la porte commune de
 la boutique, divisée pour la circonstance en trois portions très inégales, s'ouvrait dans notre couloir. De
 sorte que toutes les personnes qui avaient affaire soit
@@ -683,7 +683,7 @@ là une formalité que vous avez négligée dans votre réponse.
 Vous savez que les délais expirent le 30, à midi.
 
 Ensuite, vous seriez bien aimable de me dire pourquoi,
-sous quel prétexte ou de quel droit vous faites des diflicultés pour nous laisser partir du 8 de la rue de la Sorbonne, où nous ne voulons plus rester. Je veux croire que
+sous quel prétexte ou de quel droit vous faites des difficultés pour nous laisser partir du 8 de la rue de la Sorbonne, où nous ne voulons plus rester. Je veux croire que
 ces difficultés ne sont pas insurmontables et peuvent se
 régler
 
@@ -1576,7 +1576,7 @@ En conséquence, la reprise du travail a été votée le
 La grève est terminée.
 
 Je-prie notre correspondant de vouloir bien continuer
-à dépouiller pour nous le Bulletin de l'Oflice du travail.
+à dépouiller pour nous le Bulletin de l'Office du travail.
 
 [p. 69] Aux Français de bonne volonté il faut rappeler de
 temps à autre les souffrances lointaines de nos sujets

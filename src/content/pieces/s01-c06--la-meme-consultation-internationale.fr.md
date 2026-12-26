@@ -651,7 +651,7 @@ deviendrait complice.
 
 Voilà les motifs qui m'obligent à donner à la première
 question, que vous avez bien voulu me poser, une réponse
-aflirmative.
+affirmative.
 
 II Dans quelle mesure le prolétariat socialiste peut-il participer au pouvoir bourgeois; et le principe de la lutte des
 classes s'oppose-t-il absolument, et dans tous les cas, à la

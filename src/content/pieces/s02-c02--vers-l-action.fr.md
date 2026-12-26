@@ -236,7 +236,7 @@ du crapaud Autant sa tierce mineure. Mais on en
 vient vite à ne plus distinguer ces murmures de la
 nuit du tintement de nos oreilles.
 
-Alors j'ai senti le besoin de me roidir, de m'aflirmer solitaire, de me distinguer, à l'image des choses.
+Alors j'ai senti le besoin de me roidir, de m'affirmer solitaire, de me distinguer, à l'image des choses.
 Ce fut un moment d'orgueil exaltant: cesmoments-là
 viennent sans qu'on les ait sollicités: mais je m'étais
 dit parfois qu'il y en a nécessairement pour une
@@ -516,7 +516,7 @@ Mais je sais votre âme sincère, peu flexible et'qui
 ne renonce jamais.
 Prenez garde qu'une intuition faite de secousses
 nerveuses, de rêve, d'éblouissement, n'est pas une
-raison suflisante pour se contraindre à vivre suivant
+raison suffisante pour se contraindre à vivre suivant
 des règles incommodes. Un soir, votre vision du
 monde s'est accusée plus tranchante, comme pour
 vous isoler. Ce ne fut là qu'un incident: y suspendrez-vous toute voire existence?
@@ -621,7 +621,7 @@ des gestes doctes. Comme il osait l'élégance d'un
 rapprochement entre l'organisme cellulaire et la
 trame des faits moraux, M. Suréda, ancien juge
 d'instruction, blâma cette méthode qui tend à confondre le physique avec le moral: Le monde des
-corps, aflirma-t-il, est soumis à une fatalité aveugle:
+corps, affirma-t-il, est soumis à une fatalité aveugle:
 celui des esprits est l'empire de la liberté. C'est en
 s'écartant de ces croyances salutaires qu'on autorise les actes criminels. Je ne m'étonne plus, monsieur, de voir la besogne de mes jeunes collègues
 
@@ -1257,7 +1257,7 @@ elle souriait, la pauvre Laurence, elle souriait du
 sourire d'un enfant qu'égaye un rayon de lumière.
 
 Si elle avait pu voir les pensées d'Aurélia, elle
-n'aurait point souri. Ce n'était plus la fillette convaincue, obstinément aflirmative et joyeusement [p. 64] paisible que j'avais connue jadis; c'était une Aurélia
+n'aurait point souri. Ce n'était plus la fillette convaincue, obstinément affirmative et joyeusement [p. 64] paisible que j'avais connue jadis; c'était une Aurélia
 souvent fébrile et peu sûre de soi, l'esprit stérilisé
 par les contradictions, ayant des heures de désolation logique et sentimentale.
 
@@ -1300,7 +1300,7 @@ dans son délire, les cellules de pourriture. Les
 heures décisives pour le bonheur humain sont les
 plus chargées de mystère: idées et sensations s'y
 mêlent dans un tourbillon de vertige. — Et puis,
-rien, après tout, ne me garantit l'eflicacité de vos
+rien, après tout, ne me garantit l'efficacité de vos
 remèdes rationnels, à les supposer applicables. La
 raison en mal de philanthropie est terriblement
 
@@ -1690,7 +1690,7 @@ de cette intimité commençante. Par hasard, je tournai les yeux vers mon portra
 j'ai fixé à un petit chevalet, sur la table en forme de
 trèfle. Mais à cette vue, un frisson m'effleura l'épiderme. Vraiment, j'étais là d'une énergie mauvaise
 et vaine: aucune autre pensée n'y hantait mes yeux
-que celle de m'aflirmer dominatrice implacable.
+que celle de m'affirmer dominatrice implacable.
 Instinctivement, je pris la lampe et m'en fus devant
 une glace. Là, mon image m'apparut blanchâtre,
 avec une figure de fatigue et d'effarement. J'ai eu

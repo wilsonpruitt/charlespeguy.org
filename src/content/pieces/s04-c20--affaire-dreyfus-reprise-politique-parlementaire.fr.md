@@ -2736,7 +2736,7 @@ du droit ne peuvent être violées pour personne, et qu'il n'y à pas
 d'intérêt supérieur à la Justice.
 « Mais Monseigneur, tout en reconnaissant le bien fondé de vos:
 regrets, juge qu'il est trop tard aujourd'hui pour prendre attitude
-en cette aflaire
+en cette affaire
 « Notre attitude générale a été l'abstention. Ce n'était peut-être
 pas assez, mais le mieux est aujourd'hui d'y rester fidèle.
 « Il est plus aisé, après les événements, d'en distinguer le vrai

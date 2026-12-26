@@ -399,7 +399,7 @@ une nouvelle réserve de vaillants défenseurs de la patrie.(r)
 Et l'article finit par ces paroles
 Avec ton esprit, ton cœur et ta pensée, élève-toi, troupe
 de Sokols, semblable au faucon, bien au-dessus de la vie
-fade et terne de tous les jours. Mais de ton bras fort soutiens le poids de l'immense travail qui t'attend: la résurrection de la patrie. Le zèle seul ne suflit plus aujourd'hui;
+fade et terne de tous les jours. Mais de ton bras fort soutiens le poids de l'immense travail qui t'attend: la résurrection de la patrie. Le zèle seul ne suffit plus aujourd'hui;
 la pensée doit devenir parole, et la parole action. ‘te
 (1) Cité par Wagner: Der Polenring, page
 

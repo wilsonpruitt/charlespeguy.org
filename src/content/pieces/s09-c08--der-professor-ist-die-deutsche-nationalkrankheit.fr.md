@@ -624,7 +624,7 @@ il est menacé, sans que personne ait besoin de les
 Schultze. Deutsche Erziehung, passim et d'autres.
 
 [p. 35] appliquer. L'épée plane au-dessus des têtes. L'atmosphère est pesante. Il en va un peu de l'école comme
-d'une maison où la crainte suflit souvent à prévenir
+d'une maison où la crainte suffit souvent à prévenir
 des infractions qu'on ne manquerait pas de lourde-
 Et les maîtres usent-ils bien de cette arme redoutable
 dont ils disposent? Pas toujours, a-t-on répondu. Il se
@@ -748,7 +748,7 @@ Lorsque les Allemands se prirent à réfléchir sur leurs
 campagnes victorieuses contre l'Autriche et la France,
 ils décowvrirent que l'enthousiasme populaire n'avait
 pas été moins efficace que la science de la guerre et la
-précision des armes. Ils aflirmèrent bientôt que les
+précision des armes. Ils affirmèrent bientôt que les
 instituteurs allemands et peut-être un peu tous les professeurs avaient gagné les batailles de Sadowa et de
 Sedan. Ils le dirent si souvent et si fort qu'on les crut.
 On se représentait l'école comme aimée, le professeur
@@ -1148,7 +1148,7 @@ supérieures, qui n'enseigne ni le grec ni le latin. Mais
 de beaucoup le gymnase est la plus ancienne forme
 d'établissement. Les autres sont apparues tard, après
 de longues luttes. C'est depuis 1900 seulement qu'on
-leur a reconnu ofliciellement'des droits à donner une
+leur a reconnu officiellement'des droits à donner une
 culture générale et que leurs élèves ont été admis à
 suivre les cours de certaines facultés dans les Universités. Le gymnase est l'école allemande par excellence.
 Rien de surprenant dès lors qu'il fût particulièrement
@@ -1180,7 +1180,7 @@ A son origine première le gymnase du moyen-âge était
 une école monacale: il servait à former de doctes
 clercs es langues et littératures anciennes. Y réussir
 était une tâche non point si aisée, et bien capable de
-suflire aux efforts d'un élève, voire d'un homme. D'autres
+suffire aux efforts d'un élève, voire d'un homme. D'autres
 matières ne figuraient pas aux programmes de ces premiers gymnases. École et programmes étaient adéquats
 à leur but. Mais les siècles apportèrent des exigences
 nouvelles. Pour ne point mourir le gymnase dut faire
@@ -1259,7 +1259,7 @@ Troublante antinomie. Est-elle insoluble? Non, car la
 
 [p. 57] réalité complexe offre des solutions d'apparence incompatibles dans la théorie abstraite. Par bonheur il est possible pratiquer de larges coupes dans ces programmes
 encombrés par la suite des siècles, et de faire place
-ainsi à de nouveaux enseignements. Il suflirait de se
+ainsi à de nouveaux enseignements. Il suffirait de se
 décider à porter des coups hardis. Il suffirait aussi de
 laisser plus de liberté aux élèves dans leur choix. Pourquoi les obliger tous à apprendre les mêmes quantités
 des mêmes matières? Les natures sont heureusement
@@ -1297,7 +1297,7 @@ ou prou la vie des sens, tandis qu'elle cultive à l'excès
 la vie interne. » (2) Inutile d'ajouter qu'en agissant ainsi
 on se facilitera sans doute sa tâche — car il est infiniment plus aisé de cultiver et surtout de contrôler l'intelligence que toute autre faculté — mais que l'on commet
 une grave erreur. « Savoir n'est pas sagesse » prophétisait déjà Lichtenberg. Le développement de l'intellect
-seul ne suflit pas. Car: « le savoir en soi a un effet à
+seul ne suffit pas. Car: « le savoir en soi a un effet à
 peu près nul sur la formation du caractère, et à peu:
 près insignifiant sur l'activité qu'on déploiera dans la vie ». (3)
 
@@ -1326,7 +1326,7 @@ pare à ( Cet égarement s'explique en partie par les origines moyenâgeuses du 
 ; tirées. Pour Herbart l'intelligence est la faculté fondamentale. Le
 sentiment n'est autre chose qu'un certain rapport de représentations et le vouloir, rien de plus qu'un certain mouvement de la
 représentation. Dès lors l'action de l'intelligence sur le sentiment
-et le vouloir est incontestable. Il suflit de cultiver l'intelligence qui
+et le vouloir est incontestable. Il suffit de cultiver l'intelligence qui
 commande tout, pour développer en même temps le cœur, la
 volonté, en un mot toute la personnalité. Pour la discussion et la
 « réfutation de cette thèse, voir: W. Münch. Zukunftspädagogik,
@@ -1988,7 +1988,7 @@ D'autre part toute tendance est hostile par définition
 ONCE) L. Gurlitt: Der Deutsche und seine Schule, Page 130. À
 
 [p. 84] ballon s'oppose à l'attraction terrestre. Le bon hait le
-méchant. Il est bien diflicile, pour ne pas dire impossible, de glorifier comme on le fait, la nationalité allemande sans dauber sur les voisines. Qui dit tendance
+méchant. Il est bien difficile, pour ne pas dire impossible, de glorifier comme on le fait, la nationalité allemande sans dauber sur les voisines. Qui dit tendance
 dit partialité. Les enfants sont entraînés à s'estimer
 trop en même temps qu'ils sont injustes envers les
 autres pays. « Je combats les rodomontades patriotiques

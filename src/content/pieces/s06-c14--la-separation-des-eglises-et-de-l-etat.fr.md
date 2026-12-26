@@ -512,7 +512,7 @@ accessoires de la séparation de l'Eglise et de l'Etat ne
 sont pas encore assez clairement posés dans les intelligences; (Oui, c'est vrai!) ils pensent enfin voir là de graves
 embarras au-devant desquels ce n'est pas le moment de
 courir. Ils disent par surcroît, — et c'est là ce qu'il y a de
-plus vrai, — que la propagande n'est pas encore suflisamment faite sur cette question. fOui! oui! — C'est cela!)
+plus vrai, — que la propagande n'est pas encore suffisamment faite sur cette question. fOui! oui! — C'est cela!)
 
 Ce sont là, messieurs, de grosses, de sérieuses objections; la plus grosse, en fait, c'est que la majorité des Français, à l'heure où je vous parle, paraît ne pas vouloir de la
 séparation de l'Église et de l'État. Cette objection elle-même
@@ -1091,7 +1091,7 @@ profit!
 (1) Les faits paraissent peut-être plus criants encore
 lorsqu'on relève certains chiffres. Le dernier recensement qui contienne des renseignements ecclésiastiques
 est celui de 1872. Il attribue 118.483 protestants au département du Gard et 47.048 à celui de la Seine. Ce
-dernier chiffre est sans doute très inférieur à la réalité. (2) En tout cas, voilà des agglomérations qui pourraient se suflire à elles-mêmes. Mais sait-on qu'au
+dernier chiffre est sans doute très inférieur à la réalité. (2) En tout cas, voilà des agglomérations qui pourraient se suffire à elles-mêmes. Mais sait-on qu'au
 dessous de ces deux départements il n'y en a que cinq
 qui aient plus de 20.000 protestants? Et si l'on classe les
 départements d'après la décroissance de cette population, on constate que, dès le quatorzième, il y a moins
@@ -1492,7 +1492,7 @@ besoins électoraux. Nous quêtons pour les paroisses:
 misérables et qu'on s'est promis de vaincre par la
 famine. Nous procurerons quelques secours aux prêtres
 qui, dans certaines régions, n'ont même pas leur pain
-quotidien. C'est par notre intermédiaire oflicieux et
+quotidien. C'est par notre intermédiaire officieux et
 secret que la solidarité catholique, interdite par les
 persécuteurs, sera possible malgré eux et par dessus
 les limites des départements. » Cette supplique déliera
@@ -1637,7 +1637,7 @@ cet adverbe) dans un lieu public (c'est-à-dire que d'autres pièces démontraie
 et pendant les années 1596 et 1597 (les deux années, pas
 lune ou l'autre) jusqu'à la fin d'août. Et l'on n'a pas
 oublié le résultat de ces exigences, que l'on compliquait
-d'autres quand elles ne suflisaient pas pour ordonner la
+d'autres quand elles ne suffisaient pas pour ordonner la
 démolition des temples.
 On doit éviter, dans la loi nouvelle, tous les termes
 ambigus qui pourraient fournir aux casuistes d'une
@@ -2007,7 +2007,7 @@ seulement à subvenir aux dépenses de la vie courante.
 D'autres nécessités surgiront de temps en temps. Ce
 sera une église à réparer, un temple à construire. Pour
 les travaux de ce genre, le budget ordinaire n'aura pas
-de ressources; la réserve elle-même sera insuflisante.
+de ressources; la réserve elle-même sera insuffisante.
 La commission et M. Combes admettent, l'un et l'autre, que les associations pourront verser à la Caisse des
 dépôts et consignations des sommes exclusivement destinées à l'achat, à la construction ou à la réparation
 des immeubles indispensables. Seulement, ils sont en
@@ -2060,7 +2060,7 @@ des vexations.
 [p. 55] fonctionnaires à poste fixe et qui ne doivent pas s'éloigner. Ce seront des commerçants, des industriels, qui
 ont leurs affaires, qui font des voyages. S'amusera-ton à tomber sur leur dos dans les moments où on les
 dérangera le plus? Ce n'est pas dans l'intention du
-gouvernement, je le sais bien. Mais il suflit que ce soit
+gouvernement, je le sais bien. Mais il suffit que ce soit
 dans l'intention de quelques sectaires à l'affût et qui,
 sous un prétexte quelconque, interviendront à la préfecture. La loi a pour but de garantir l'État. Elle sort:
 de sa mission, si elle tend à transformer un pays en
@@ -2161,7 +2161,7 @@ ecclésiastique seront possédés à perpétuité par ledit
 établissement, et seront inaliénables, à moins que l'aliénation n'en soit autorisée par le gouvernement, »
 
 Les mots: donnés, acquérir, appartenant, possédés
-sont suflisamment clairs. Aussi, pour désigner les biens
+sont suffisamment clairs. Aussi, pour désigner les biens
 sur lesquels l'État doit mettre la main, M. Combes lui-même a-t-il dû s'exprimer ainsi: « Les biens appartenant. aux établissements publics préposés aux cultes ». La confiscation est criante.
 
 Une chinoiserie juridique est sous-entendue, si l'on y
@@ -2570,7 +2570,7 @@ Une distinction est ainsi faite entre les édifices antérieurs au Concordat et 
 
 [p. 75] courant du siècle dernier. Il me paraît difficile de contester que les premiers appartiennent à la nation.
 Celle-ci les a mis à la disposition des Églises. Le contrat conclu arrive à son terme. La nation reprend ses
-biens. C'est à elle de voir à quelles conditions il convient d'accorder la jouissance de ces biens aux associations cultuelles. Pourvu que ces conditions soient suflisamment libérales, pourvu qu'elles tiennent compte de
+biens. C'est à elle de voir à quelles conditions il convient d'accorder la jouissance de ces biens aux associations cultuelles. Pourvu que ces conditions soient suffisamment libérales, pourvu qu'elles tiennent compte de
 sentiments très naturels et ne contrarient pas comme à
 plaisir les habitudes générales des populations, on n'est
 pas en droit de protester contre cette exigence légitime:
@@ -2860,9 +2860,9 @@ comme au point de vue du passé, il est incontestable. »
 Il est impossible de rêver une antinomie plus radicale
 que celle qui oppose cette thèse catholique et la thèse
 gouvernementale.
-Au point de vue de la législation actuelle, contrairement à ce qu'aflirme la Vérité française, le gouvernement paraît bien armé. Il y a des avis du Conseil
+Au point de vue de la législation actuelle, contrairement à ce qu'affirme la Vérité française, le gouvernement paraît bien armé. Il y a des avis du Conseil
 d'État des 3 nivôse, 2 et 6 pluviôse, 9 messidor
-an XIII, qui ont absolument aflirmé le droit de propriété des communes sur les églises et presbytères rendus au culte par la loi de germinal an X. (1) Il ne fau-
+an XIII, qui ont absolument affirmé le droit de propriété des communes sur les églises et presbytères rendus au culte par la loi de germinal an X. (1) Il ne fau-
 (1) L'avis du 3 nivôse dispose que « les bâtiments, maisons et
 emplacements destinés au service public de la commune, comme
 les hôtels de ville, les prisons, les presbytères, les églises rendues
@@ -3542,7 +3542,7 @@ garantit pas que, si nous contractons un emprunt pour
 réparer cet édifice, nous aurons le droit d'y abriter définitivement notre culte. » Dans ce cas, la location sera
 refusée justement; et la commune se trouvera en possession d'un local inutilisé et inutilisable; et que de
 passions seront déchaînées!
-La grande préoccupation de ceux qui aflirment avec
+La grande préoccupation de ceux qui affirment avec
 le plus d'intransigeance le droit de l'État sur les édifices
 antérieurs au Concordat est de toujours maintenir ce
 droit. Je comprends leur théorie. Je l'ai défendue. Mais
@@ -3581,7 +3581,7 @@ réglées pour toujours dans la plupart des communes.
 Je reviens à ce que j'ai déjà écrit. Des conditions bienveillantes ôteront aux catholiques tout prétexte pour
 refuser la location des églises. Un archevêque l'a formellement proclamé dans l'enquête de l'Univers: « Ce
 
-que j'aflirme, c'est qu'on consentira la location: r°à un
+que j'affirme, c'est qu'on consentira la location: r°à un
 
 franc; 2° sans conditions; 3° sans charges. Et on aura
 raison, parce que le peuple nous saurait mauvais gré
@@ -4719,8 +4719,8 @@ même prédicateur entraînera, ipso facto, la responsabilité de l'association.
 Le projet dit encore: « Si l'immeuble (dans lequel
 l'infraction a été commise) a été loué à l'association par
 l'État ou la commune, la résiliation du bail pourra être
-demandée. Le texte ne paraît pas suflisamment clair.
-Pour que cette résiliation puisse être demandée, suflitil que des poursuites soient intentées, ou est-il nécessaire qu'une condamnation soit portée? La première
+demandée. Le texte ne paraît pas suffisamment clair.
+Pour que cette résiliation puisse être demandée, suffitil que des poursuites soient intentées, ou est-il nécessaire qu'une condamnation soit portée? La première
 hypothèse est inacceptable. Une cabale bien montée
 serait capable de provoquer des poursuites, lesquelles,
 finalement, pourraient aboutir à un non-lieu. Il est
@@ -5115,7 +5115,7 @@ caractère, de son éloquence. C'est à merveille. Il lutte,
 à armes égales, contre des hommes qui sont libres de
 lui résister. C'est de la démocratie, et de la meilleure.
 
-Si ces manières de manifester ne lui suflisent pas, s'il
+Si ces manières de manifester ne lui suffisent pas, s'il
 veut punir ceux qui ne pensent pas comme lui, il peut
 rogner sur sa souscription pour la caisse centrale. C'est
 son affaire. Son intolérance, si elle s'étale, sera jugée
@@ -5324,7 +5324,7 @@ ou par la plume de certains ecclésiastiques. Elle répond
 à l'état d'âme d'un plus grand nombre de prêtres,
 jeunes ou anciens, inquiets, remuants, épris de réforme
 et de renouveau, qui en sont venus à croire que la
-vieille orthodoxie et la vieille tradition ne suflisent plus
+vieille orthodoxie et la vieille tradition ne suffisent plus
 au monde de l'avenir. » Ce n'est pas notre faute si ce
 mouvement, à force d'être dénoncé, finit par attirer
 attention générale.
@@ -5502,7 +5502,7 @@ projet gouvernemental qui heurtent l'une et l'autre. Je me
 borne à signaler l'article 8, fine, dont il semble bien que
 le gouvernement n'ait pas prévu toute la portée. Sinon,
 M. Combes aurait-il pu prononcer les paroles que lui
-prêtent les notes oflicieuses et d'après lesquelles il a voulu
+prêtent les notes officieuses et d'après lesquelles il a voulu
 écarter tout ce qui aurait été de nature à inquiéter l'opinion
 publique ?
 
@@ -5581,7 +5581,7 @@ plus, beaucoup de ces tronçons seraient condamnés à périr.
 En effet, les protestants, au nombre de sept à huit cent mille
 seulement, disséminés sur tout le territoire, sont sans doute
 assez nombreux et assez riches dans certains départements
-pour se suflire. Mais dans d'autres ils sont si clairsemés et si
+pour se suffire. Mais dans d'autres ils sont si clairsemés et si
 pauvres qu'ils ne pourront vivre que reliés à une fédération
 nationale, et grâce au secours d'une caisse centrale. Ainsi
 
@@ -5622,7 +5622,7 @@ Un Pasteur
 a 4 novembre 1904
 
 M. Benjamin Couve, pasteur de l'Église réformée,
-président du Consistoire de Paris, membre de la [p. 191] commission permanente du Synode oflicieux des Églises
+président du Consistoire de Paris, membre de la [p. 191] commission permanente du Synode officieux des Églises
 réformées :
 
 Monsieur, Vous voulez bien me demander ce que je pense du projet
@@ -5680,7 +5680,7 @@ de mettre les grosses réparations et les primes d'assurance
 à la charge du locataire (article 14).
 
 Les associations déclarées pour le culte ne pourront pas
-réunir de capitaux suflisants, si la loi ne leur confère pas
+réunir de capitaux suffisants, si la loi ne leur confère pas
 le droit de recevoir des dons et legs.
 
 Il est injuste de faire peser sur ces associations l'impôt
@@ -5733,7 +5733,7 @@ disperse en tronçons séparés.
 XII. — En limitant les fonds de réserve (article 9) au tiers
 des recettes annuelles, on entrave le libre fonctionnement
 des associations cultuelles; on les empêche de réunir des
-sommes suflisantes pour assurer les frais du culte et le traitement des pasteurs.
+sommes suffisantes pour assurer les frais du culte et le traitement des pasteurs.
 
 Veuillez agréer, etc.
 
@@ -5902,7 +5902,7 @@ pas d'un pouvoir étranger. À cause de cela, nos Églises
 n'auraient plus d'unité, plus de représentation commune,
 plus de lien entre elles! cela n'est pas possible. L'amendement de M. Georges Berger, qui admet une organisation
 régionale des Églises protestantes, serait un palliatif très
-insuflisant.
+insuffisant.
 
 Nous sommes et nous resterons la famille réformée. On ne
 peut pas condamner une famille à laisser mourir de faim un
@@ -6008,7 +6008,7 @@ projet de la commission? Quelles sont les dispositions de ce
 projet que vous voudriez voir maintenues ou modifiées?
 
 Ce projet répond à quelques-uns des vœux que nous venons de formuler. Il laisse aux Églises l'essentiel: le droit
-commun d'association. Il leur permet en particulier de [p. 201] former une fédération générale et de constituer un fonds de réserve suflisant. Il respecte les propriétés des fabriques et
+commun d'association. Il leur permet en particulier de [p. 201] former une fédération générale et de constituer un fonds de réserve suffisant. Il respecte les propriétés des fabriques et
 consistoires. Il édicte des lois de police dont ne sauraient se
 plaindre ceux qui ne veulent pas faire descendre l'Église
 dans l'arène politique.
@@ -6025,7 +6025,7 @@ suivra la promulgation de la loi seront supprimées toutes dépenses publiques p
 pareillement l'usage gratuit des édifices religieux. Si la loi
 est votée au commencement de l'année, les Églises auront
 encore quelques mois de répit; mais si elle est promulguée
-fin décembre, sera-t-il bien libéral de briser dès le lendemain les liens concordataires? N'y aurait-il pas lieu de spécilier un intervalle suflisant entre le vote et l'exécution de la
+fin décembre, sera-t-il bien libéral de briser dès le lendemain les liens concordataires? N'y aurait-il pas lieu de spécilier un intervalle suffisant entre le vote et l'exécution de la
 loi ?
 
 L'article 7 bis permet d'attribuer aux établissements de
@@ -6123,7 +6123,7 @@ Veuillez agréer, monsieur, l'assurance de ma considération distinguée.
 
 M. Donnedieu de Vabre, avocat à la Cour d'appel de
 Nîmes, secrétaire de la commission permanente du
-Synode oflicieux des Eglises réformées:
+Synode officieux des Eglises réformées:
 
 Nîmes, 15 novembre Monsieur,
 
@@ -6177,10 +6177,10 @@ en France, constituer une seule union. Toutefois la disposition de l'article 19 
 par cela même qu'elle est plus large. Au point de vue ecclésiastique, elle permet la reconstitution de notre régime
 presbytérien synodal; au point de vue financier, elle rend
 possible une organisation qui, s'étendant sur toute la France,
-donne aux Églises dont les ressources sont insuflisantes
+donne aux Églises dont les ressources sont insuffisantes
 pour vivre la possibilité d'être aidées par celles dont la
 situation est meilleure; il admet le principe de solidarité
-chrétienne qui a toujours été aflirmé et mis en pratique par
+chrétienne qui a toujours été affirmé et mis en pratique par
 le protestantisme.
 
 Le législateur, en retirant aux Églises le concours finanl'enquête du Siècle
@@ -6246,7 +6246,7 @@ mobilières, dont le revenu pourrait atteindre la moyenne
 des sommes dépensées pendant les cinq dernières années
 pour les frais et l'entretien du culte. Cette limitation, qui
 peut être modifiée constamment par la vie même et les
-besoins de l'association, était suflisante; nous la voyons
+besoins de l'association, était suffisante; nous la voyons
 remplacée, dans le projet du gouvernement, par une disposition qui n'autorise que la constitution d'un fonds de réserve
 dont le total ne devra pas être supérieur au tiers de l'ensemble des recettes annuelles de l'association. Quel contraste
 avec le projet de la commission!
@@ -6282,7 +6282,7 @@ propriété des biens ecclésiastiques?
 Pour être vraiment profitable à notre pays, la séparation
 doit être une séparation complète, faite une fois pour
 toutes, mettant chacun chez soi, s'inspirant autant qu'il est
-possible du droit commun, et suflisamment libérale pour
+possible du droit commun, et suffisamment libérale pour
 permettre aux Eglises de vivre entièrement au grand jour,
 
 [p. 209] comme les Églises protestantes voudraient déjà pouvoir le
@@ -6593,7 +6593,7 @@ au moins nominalement, presque tous les Français.
 
 M. [p. 217] CHARLES GIDE
 
-Or cette liberté de propagande ne me paraît pas suflisamment garantie par les projets de loi, et je crois que
+Or cette liberté de propagande ne me paraît pas suffisamment garantie par les projets de loi, et je crois que
 c'est là une erreur, même en me plaçant au point de vue de
 ceux qui les ont présentés.
 
@@ -6673,7 +6673,7 @@ Enfin, en ce qui concerne les indemnités aux ministres
 des cultes, l'État devra penser qu'à raison de la modicité de
 leurs traitements ils n'ont pu faire des économies et qu'un
 certain nombre d'entre eux se trouveront sans situation
-parce que leurs Eglises n'auront pas les ressources suflisantes
+parce que leurs Eglises n'auront pas les ressources suffisantes
 pour les garder à leur service. La meilleure solution, je
 veux dire celle qui réduirait au minimum les souffrances
 et la gêne des dépossédés, serait que l'État alloue aux Eglises
@@ -6804,7 +6804,7 @@ contre cette disposition.
 
 — Le fonds de réserve, « dont le montant ne devra pas
 être supérieur au tiers de l'ensemble des recettes annuelles
-», serait absolument insuflisant.
+», serait absolument insuffisant.
 
 Enfin, comme dans le projet de la commission, les peines
 édictées par l'article 10 contre les directeurs ou administrateurs d'une association cultuelle qui auraient contrevenu
@@ -6859,7 +6859,7 @@ les autres associations libres de citoyens. »
 
 Il me semblait que l'État aurait dû approuver ce langage
 et cette attitude, et même en remercier nos Églises. Mais
-on à bien voulu m'aflirmer de plusieurs côtés, que mon
+on à bien voulu m'affirmer de plusieurs côtés, que mon
 idée, — elle avait été exprimée, il y a plusieurs années,
 dans le journal l'Église libre et dans la Critique philosophique de M. Renouvier, — n'avait aucune valeur pratique,
 aucune chance d'aboutir et qu'en définitive je n'avais rêvé
@@ -7050,7 +7050,7 @@ Agréez, Monsieur, l'expression de mes sentiments distingués de considération.
 
 l'enquête du Siècle
 
-de la commission permanente du Synode oflicieux des
+de la commission permanente du Synode officieux des
 
 Tout projet sur la séparation des Églises et de l'État comporte rationnellement deux sortes de dispositions, les unes
 consistant en réparations équitables, pendant une période
@@ -7067,7 +7067,7 @@ germinal an l'usufruit légal.
 
 Le projet de la commission, ni celui du gouvernement ne
 donnent à cet égard satisfaction aux intérêts lésés. Les
-chiffres des pensions de retraite allouées par eux aux ecclésiastiques âgés sont insuflisants. La maigre allocation de
+chiffres des pensions de retraite allouées par eux aux ecclésiastiques âgés sont insuffisants. La maigre allocation de
 Goo francs pendant quatre ans seulement à ceux qui ont
 moins de 40 ans est dérisoire. (Article 4 du projet du gouvernement)
 
@@ -7256,7 +7256,7 @@ l'enquête du Siècle
 sommes se régleraient conformément au droit commun. Le projet de la commission devrait être amendé conformément à ces règles.
 
 De même, en cas de location par l'État ou les communes
-aux associations cultuelles, suflirait-il de laisser les droits
+aux associations cultuelles, suffirait-il de laisser les droits
 et obligations des propriétaires et locataires sous l'empire
 du droit commun, ce qui exonérerait ces associations des
 frais de grosses réparations et du paiement des primes
@@ -7612,7 +7612,7 @@ zèle des fidèles et que fortifier, par ces dénis de justice, les
 organismes religieux qu'elle prétend détruire. Elle va à
 l'encontre même du but qu'elle poursuit. Pour appliquer de
 telles lois, pour leur faire produire tout leur effet, il ne
-suflit pas d'ailleurs de nos commissaires de police et de nos
+suffit pas d'ailleurs de nos commissaires de police et de nos
 
 [p. 246] gendarmes. Il faudrait établir une nouvelle inquisition, une
 inquisition d'Etat, et l'on peut croire que celle-ci, ne disposant plus de la torture, du bûcher et de la roue, échouerait
@@ -7640,7 +7640,7 @@ Louis Lafon
 
 2 7 décembre 1904
 
-M. E. de Védrines, membre de la commission permanente du Synode oflicieux des Eglises réformées:
+M. E. de Védrines, membre de la commission permanente du Synode officieux des Eglises réformées:
 Francescas (Lot-et-Garonne), 14 décembre 1904
 
 Monsieur, Me voici bien en retard pour répondre aux questions que
@@ -7701,7 +7701,7 @@ dessèche aujourd'hui bien des cœurs, se conservent, à travers les siècles, l
 persécutions passées: l'âme des ancêtres revivrait encore
 dans les enfants, s'il le fallait; et, sans aller jusqu'à prévoir
 le retour d'horreurs désormais impossibles, je n'hésite pas
-à aflirmer que nous n'accepterions pas d'un cœur léger certaines vexations, certaines restrictions à l'exercice de nos
+à affirmer que nous n'accepterions pas d'un cœur léger certaines vexations, certaines restrictions à l'exercice de nos
 droits imprescriptibles et de notre liberté nécessaire:
 braver l'amende et même la prison, paraîtrait facile aux
 descendants de ceux qui, pour la liberté de leur religion,
@@ -7787,7 +7787,7 @@ prennent généralement le contre-pied des Églises? Y en at-il à l'égard des 
 ne sont souvent guère moins mystérieux que ceux des
 Églises? Y en a-til à l'égard des loges maçonniques?
 Pourquoi donc en édicter à l'égard des Églises 2 Les lois
-communes ne sufliront-elles pas à réprimer les délits commis par des prêtres? Et si on fait à leur égard des lois spéciales, plus rigoureuses que les lois ordinaires, n'est-il pas
+communes ne suffiront-elles pas à réprimer les délits commis par des prêtres? Et si on fait à leur égard des lois spéciales, plus rigoureuses que les lois ordinaires, n'est-il pas
 probable qu'on les laissera inappliquées? Alors à quoi bon
 en encombrer le code?
 
@@ -7949,7 +7949,7 @@ ressemble plutôt à une simple manifestation haineuse d'une
 fraction du pays contre l'autre.
 
 M. E. Lacheret, pasteur de l'Église réformée de Paris,
-président de la commission permanente du Synode oflicieux des Églises réformées, l'un des présidents de la
+président de la commission permanente du Synode officieux des Églises réformées, l'un des présidents de la
 Commission fraternelle de ces Eglises:
 
 À Paris, le 8 mars 1905
@@ -8004,7 +8004,7 @@ nous attend.
 Je suis heureux de me trouver d'accord sur ce point avec:
 la très grande majorité de mes coreligionnaires. Je parle
 spécialement des protestants réformés. L'Eglise de la Confession d'Augsbourg, qui a une histoire et une situation à
-part, a pu se prononcer ofliciellement pour le statu quo.
+part, a pu se prononcer officiellement pour le statu quo.
 Dans l'Église réformée elle-même, il peut y avoir certains
 hommes, quelques-uns considérables, qui préféreraient,
 pour des raisons d'ordre pratique avant tout, le maintien
@@ -8174,7 +8174,7 @@ pas leur culte. Une loi de liberté ne doit pas être une loi
 d'oppression.
 Il est permis toutefois et il est très facile de faire une critique du projet du gouvernement. Sans même entrer dans le
 détail, il apparaît que ce projet n'est pas le produit d'une!
-documentation suflisante et d'une réflexion sérieuse.
+documentation suffisante et d'une réflexion sérieuse.
 Il légalise la spoliation.
 Exemple :
 La communauté israélite de Paris a construit de compte à
@@ -8410,7 +8410,7 @@ courir à la chose publique, respecter, leur vie durant, la
 situation de ceux qui, sous la foi des lois, sont entrés au
 service de l'État pour remplir une fonction sociale, à l'exception de ceux qui, quel que soit leur rang dans la hiérarchie, s'ingèrent dans la politique, laisser aux associations
 religieuses le moyen de réunir les ressources nécessaires pour
-se suflire à elles-mêmes et... laisser le temps accomplir
+se suffire à elles-mêmes et... laisser le temps accomplir
 son œuvre. Le gouvernement de la République aura ainsi
 accompli loyalement ses engagements et ceux des gouvernements dont il est le légitime héritier.
 
@@ -8489,7 +8489,7 @@ seulement à un établissement déjà reconnu d'utilité publique,
 mais à une association qui se formerait, en vertu de la loi
 de 1907, pour gérer ces biens conformément à la volonté des
 fondateurs. Il faudrait élargir l'article 11 et laisser aux Églises la propriété des édifices construits sur des terrains
-leur appartenant. Une faible somme, donnée par un département ou une commune, ne suflira pas pour empêcher les
+leur appartenant. Une faible somme, donnée par un département ou une commune, ne suffira pas pour empêcher les
 gens de se sentir et d'être effectivement lésés par lÉtat
 revendiquant l'édifice qu'ils auront construit de leurs deniers en majeure partie.
 
@@ -8561,7 +8561,7 @@ P.-S. — Pendant que je vous envoyais ces réflexions,
 M. Bienvenu-Martin a déposé un projet nouveau. Je ne
 reviens pas sur les vérités juridiques et politiques que j'ai
 rappelées. Je trouve la proposition de loi du ministère actuel
-beaucoup plus conforme aux principes du droit. Il suflirait
+beaucoup plus conforme aux principes du droit. Il suffirait
 de quelques amendements faciles pour la rendre irréprochable. — PrLLox.
 
 [p. 276] Les interviews que l'on va lire ont été prises pour le
@@ -9082,7 +9082,7 @@ celles de Paris, et cela grâce à MM. de Rothschild.
 
 Quand la séparation sera votée, si elle l'est dans les
 conditions que l'on prévoit, nous nous adresserons aux
-riches israélites, et je vous aflirme qu'ils exerceront pour
+riches israélites, et je vous affirme qu'ils exerceront pour
 les chrétiens dépouillés et persécutés le droit d'asile. Tout
 homme bien pensant, qu'il soit de notre confrérie ou d'une
 autre, ne peut que désapprouver la guerre faite à la religion, et tous seront prêts à nous plaindre et à nous aider.
@@ -9248,7 +9248,7 @@ dans la vie.
 IX. — A l'évêché de Bayeux (1)
 Bayeux, le 17 janvier 1905
 Je ne suis pas partisan (utiliser les services d'un journal pour faire dire ce que j'ai le besoin de dire; cependant,
-je n'hésite pas à vous aflirmer que nous devons lutter
+je n'hésite pas à vous affirmer que nous devons lutter
 autant contre le projet Combes que contre le projet Briand; tous deux sont oppresseurs et spoliateurs; le projet Briand
 voudrait l'être un peu moins; il ne serait pas plus avantageux; voilà pourquoi j'estime que nous devons combattre de
 toutes nos forces le vote de la séparation de l'Église et de
@@ -10498,7 +10498,7 @@ ce qui n'est pas démontré, la paix religieuse ne pourra être
 
 M'autorisant de mes relations, me souvenant de ce que
 j'ai vu et me rappelant ce que j'ai entendu à Rome même,
-ce mois de janvier passé, je crois pouvoir aflirmer que le
+ce mois de janvier passé, je crois pouvoir affirmer que le
 pape Pie X, sincèrement partisan de la liberté, très ami de
 la France dont il veut passionnément le bien, résolu aussi
 à soutenir le gouvernement qui est l'autorité et l'ordre, est
@@ -10639,7 +10639,7 @@ une violation de votre parole. Au cas où, par peur, par intérêt ou par désir
 faute de ce genre, le comité directeur de l'association, en
 vertu des droits qui lui seront conférés par les statuts, vous
 inviterait à fournir des explications, et si elles n'étaient pas
-jugées suflisantes, votre nom serait rayé de la liste des
+jugées suffisantes, votre nom serait rayé de la liste des
 catholiques et vous seriez de tout point assimilés aux hérétiques et aux libres-penseurs, c'est-à-dire à ceux que l'Église
 ne connaît pas. Du même coup, vous seriez privés de tous
 les avantages spirituels et temporels qu'impliquent la profession et la qualité de chrétien, et que vous devinez, sans
@@ -10739,7 +10739,7 @@ désire pas ce divorce. Dans ce temps où les majorités
 tendent de plus en plus à devenir la loi, on peut chercher
 une majorité en faveur de la dénonciation du Concordat, on
 ne la trouvera pas. Les programmes électoraux en font foi.
-Ils sont une petite minorité, les représentants qui l'ont ofliciellement demandée devant leurs électeurs.
+Ils sont une petite minorité, les représentants qui l'ont officiellement demandée devant leurs électeurs.
 
 [p. 340] Nous déclinons toute responsabilité pour l'avenir.
 Sans doute, nous subirons les coups de la force; nous serons
@@ -11624,7 +11624,7 @@ n'ai pas la prétention d'être cru sur parole.
 Voici des textes:
 
 Le 11 novembre dernier, la commission permanente du
-Synode général oflicieux des Églises réformées de France,
+Synode général officieux des Églises réformées de France,
 dont j'ai l'honneur d'être le président, adressait aux pasteurs
 et aux fidèles une lettre sur la séparation. Elle y disait ce
 qui suit:
@@ -11709,7 +11709,7 @@ c'est toujours le régime de l'autorisation préalable. Lors de
 la discussion de la loi sur les associations, un sénateur protestant, M. Gustave Denis, en a demandé la suppression,
 mais M. Waldeck-Rousseau a fait écarter son amendement
 en disant qu'il était en contradiction avec un des articles
-organiques /XLIVJ. Cette raison a sufli.
+organiques /XLIVJ. Cette raison a suffi.
 
 Il novembre 1904
 
@@ -11786,7 +11786,7 @@ que la séparation se fasse selon les principes du droit commun, et en particuli
 1° Que les situations acquises soient maintenues aux pasteurs et aux professeurs de théologie en exercice, l'Etat, en
 les nommant à titre inamovible, ayant pris vis-à-vis d'eux
 un engagement qu'il ne peut rompre; ou que, tout au
-moins, il leur soit accordé à tous une pension viagère suflisante, au prorata de leurs années de service et de leurs
+moins, il leur soit accordé à tous une pension viagère suffisante, au prorata de leurs années de service et de leurs
 charges de famille;
 
 2° Que les Eglises aient le droit de se constituer en Associations paroissiales, et celles-ci en Consistoires et en
@@ -11822,7 +11822,7 @@ au profit des établissements publics d'assistance, des biens
 donnés aux établissements du culte pour en distribuer les
 revenus aux pauvres ;
 
-Considérant que l'article 4 accorde aux pasteurs des pensions insuflisantes, sans tenir compte, dans une assez large
+Considérant que l'article 4 accorde aux pasteurs des pensions insuffisantes, sans tenir compte, dans une assez large
 mesure, de leurs années de service et de leurs charges de
 famille ;
 
@@ -11842,7 +11842,7 @@ Considérant que l'article 8 est rédigé en termes peu précis
 et ne garantit pas d'une manière formelle à notre Église le
 droit de convoquer un synode général et de créer une
 caisse centrale destinée à subvenir aux frais du culte dans
-les paroisses dont les ressources sont insuflisantes;
+les paroisses dont les ressources sont insuffisantes;
 
 Considérant que l'article 9 limite à une somme trop minime le fonds de réserve des associations cultuelles;
 
@@ -12002,7 +12002,7 @@ subsister, au lendemain de la suppression du budget des
 cultes, qu'unies et solidaires.
 
 Un coup d'œil jeté sur le tableau ci-joint, qui donne la
-population protestante de la France répartie par départements, suflira pour montrer avec évidence l'impossibilité
+population protestante de la France répartie par départements, suffira pour montrer avec évidence l'impossibilité
 d'appliquer équitablement aux cultes non catholiques le
 système proposé.
 
@@ -12545,7 +12545,7 @@ Encouragés par les succès que la loi Falloux leur avait
 assurés et par les marques exagérées de respect que le
 nouvel Empire prodiguait à l'Église romaine, les ultramontains avaient ouvert une violente campagne contre
 le mariage civil. La polémique était vive entre l''Univers et le Siècle; une note du Moniteur Officiel ayant
-aflirmé que rien ne serait changé à la législation sortie
+affirmé que rien ne serait changé à la législation sortie
 de la Révolution, le Siècle prenait acte de cet engagement dans des termes où se trouvait rappelé son
 programme de séparation:
 
@@ -12594,7 +12594,7 @@ principe de la souveraineté populaire, réclamait l'interdiction de toute discu
 M. Jourdan disait, restant fidèle aux principes de
 liberté du Siècle:
 
-Quant à nous, nous persévérons à aflirmer la liberté de
+Quant à nous, nous persévérons à affirmer la liberté de
 conscience, l'indépendance de la raison.
 
 Comme, à cette époque, les processions sur la voie
@@ -13099,7 +13099,7 @@ pour objet « la suppression de l'enseignement congréganiste ». Notre éminent
 projet de la manière suivante:
 
 Une loi sur les congrégations, si dure qu'on l'imagine, ne
-sera jamais suflisante, grâce aux détours qu'elles sauront
+sera jamais suffisante, grâce aux détours qu'elles sauront
 prendre; c'est par une législation directe sur l'enseignement qu'il faut agir, en proclamant que l'enseignement est
 un service public et que l'Etat ne doit le déléguer qu'à bon
 escient. Autrement l'abrogation de la loi Falloux ne sera
@@ -13465,14 +13465,14 @@ Il écrit à Millerand: « L'anticléricalisme est une manière
 [p. 419] d'être constante, persévérante et nécessaire aux États; il
 doit s'exprimer dans une série indéfinie d'actes. » Il venait
 de faire un de ces actes, le premier qui fût vraiment décisif
-depuis la neutralisation de l'École; et il aflirmait que
+depuis la neutralisation de l'École; et il affirmait que
 celui-là devrait être suivi d'une « série indéfinie » d'autres
 actes. Ce qu'il voulait, ce qui faisait le fond de sa politique,
 comme de celle de Gambetta et de Jules Ferry, c'était sérier
 les actes, c'était qu'on n'épuisât pas toutes les forces du
 parti républicain sur un seul problème et sur un problème
 dont la solution est fort délicate, car le seul fait d'en ouvrir
-la discussion suflit pour troubler le pays jusque dans la
+la discussion suffit pour troubler le pays jusque dans la
 profondeur de ses moelles.
 
 Parmi les documents que l'on a publiés, il en est un qui
@@ -14217,7 +14217,7 @@ L'évêque de Beauvais fait preuve d'un singulier oubli
 
 de l'histoire, lorsqu'il présente le Concordat comme un
 contrat synallagmatique qui lierait le peuple de France
-à perpétuité. C'est exactement comme s'il aflirmait
+à perpétuité. C'est exactement comme s'il affirmait
 qu'en prêtant serment à Napoléon III les représentants
 du pays avaient lié la France pour toujours au second
 Empire. Le Concordat n'a été, comme ce serment, qu'un
@@ -14323,7 +14323,7 @@ domaine de la conscience privée et du foyer domestique, il
 est resté, au moins jusqu'à nos jours, la première des à
 institutions publiques. Et les faits prouvent la vérité de
 ces paroles. La Constitution de presque tous les États
-s'ouvre par une aflirmation de foi chrétienne, le repos du
+s'ouvre par une affirmation de foi chrétienne, le repos du
 dimanche est imposé, le blasphème est puni par la loi. Le
 mariage religieux y produit des effets civils; les fêtes
 nationales, les expositions, les sessions de congrès s'ouvrent
@@ -14476,7 +14476,7 @@ tolérance et de liberté. Les Églises n'auraient le droit
 de se plaindre que si, après la Séparation, les protestants troublaient le culte des catholiques, les juifs ou
 les catholiques celui des protestants, et les librespenseurs celui des diverses religions. Or, sans parler des
 dispositions spéciales contenues dans la loi de Séparation, il y a, dans notre Code pénal, des articles plus
-que suflisants pour punir de pareils attentats contre
+que suffisants pour punir de pareils attentats contre
 la liberté de conscience et la libre pratique des religions.
 
 L'évêque de Séez tente encore de justifier la prétendue nécessité de l'union de l'État et de l'Église, en affirmant qu'il ne saurait exister de justice en dehors de la
@@ -14665,7 +14665,7 @@ alors aux mains d'un ambitieux et d'un pouvoir pontifical dont le détenteur se 
 
 Le préambule du Concordat porte la marque éclatante des ambitions rivales d'où il naquit:
 
-Le gouvernement de la République, y est-il aflirmé, reconnaît que la religion catholique, apostolique et romaine
+Le gouvernement de la République, y est-il affirmé, reconnaît que la religion catholique, apostolique et romaine
 est la religion de la grande majorité des citoyens français.
 Sa Sainteté reconnaît également que cette même religion a
 retiré, et attend encore en ce moment, le plus grand bien et
@@ -16164,7 +16164,7 @@ cette loi sont en opposition avec les principes de la véritable
 
 Non contents de bannir la religion de la société, ils
 veulent l'exclure de la famille. Enseignant et professant la
-funeste erreur du communisme et du socialisme, ils aflirment
+funeste erreur du communisme et du socialisme, ils affirment
 que « la société domestique ou la famille emprunte toute sa
 raison d'être du droit purement civil, et, en conséquence,
 que de la loi civile découlent et dépendent tous les droits
@@ -16282,7 +16282,7 @@ que toute vraie félicité découle pour les hommes de notre
 auguste religion, de sa doctrine et de sa pratique, et qu'heureux est le peuple dont Dieu est le Seigneur, Enseignez « que
 les royaumes reposent sur le fondement de la foi, et qu'il
 n'y a rien de si mortel, rien qui nous expose autant à la
-chute et à tous les dangers, que de croire qu'il nous suflit
+chute et à tous les dangers, que de croire qu'il nous suffit
 du libre arbitre que nous avons reçu en naissant, sans plus (
 avoir autre chose à demander à Dieu; c'est-à-dire qu'oubliant notre Auteur nous osions renier sa puissance pour
 nous montrer libres ».
@@ -16592,7 +16592,7 @@ culte sont assimilées aux réunions publiques. Elles sont
 dispensées des formalités de l'article 8, mais restent à la
 surveillance des autorités dans l'intérêt de l'ordre public.
 La déclaration en sera faite dans les formes de l'article 2 de
-la loi du 30 juin 1881. Une seule déclaration suflira pour
+la loi du 30 juin 1881. Une seule déclaration suffira pour
 l'ensemble des cérémonies ou assemblées cultuelles permanentes ou périodiques. Toute réunion non comprise dans
 la déclaration, toute modification dans le choix du local
 devront être précédées d'une déclaration nouvelle.

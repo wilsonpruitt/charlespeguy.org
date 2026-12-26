@@ -956,7 +956,7 @@ Le jour humide semble un regard d'autrefois.
 
 Pas une aile d'oiseau sur les lignes des bois,  
 Pas une ombre de cerf sur les rocs; aux éteules,  
-Pas un cri; pas un souflle aux guérets fauves... seule!  
+Pas un cri; pas un souffle aux guérets fauves... seule!  
 Te voici seule enfin, et grave, — devant Toi!
 
 O mon Âme farouche et toujours incertaine,  

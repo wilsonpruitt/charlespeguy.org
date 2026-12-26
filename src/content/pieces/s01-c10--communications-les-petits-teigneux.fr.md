@@ -961,7 +961,7 @@ Faculté de théologie protestante, que je n'ai je MA Le
 n'a jamais fait partie de la Coopération des Idées, en est'un pu
 des fondateurs. à
 Il écrira: « Un aven, surpris à son fondateur, nous laissait
-entrevoir la cause efliciente de ce mouvement: « L'Affaire À
+entrevoir la cause efficiente de ce mouvement: « L'Affaire À
 » Dreyfus a montré à beaucoup de personnes la nécessité À à » urgente d'entreprendre l'éducation populaire. »
 Cette phrase est bien de moi; mais j'ajoutais ceci que M. À
 Delorme omet de citer et qui complète le sens que j'enten- à

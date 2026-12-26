@@ -2665,7 +2665,7 @@ le général de Pont, avait donné sa démission, déclarant
 qu'il né voulait pas appliquer ces décrets illégaux. Il
 fut remplacé par le colonel von Minckwitz, chef de la
 chancellerie du gouverneur-général. Le poste vacant
-fut attribué à un oflicier de l'état-major russe en Finlande, le colonel Seyn, qui s'était fait connaître par des
+fut attribué à un officier de l'état-major russe en Finlande, le colonel Seyn, qui s'était fait connaître par des
 brochures et des conférences antifinlandaises. Puis vinrent les fonctionnaires russes chargés de missions
 spéciales. On s'ingénia à faire des choix blessants pour
 les Finlandais, en particulier celui du fils de Jeléneff. Et
@@ -2701,7 +2701,7 @@ de missions spéciales ».
 Tavastehus, donnait sa démission. Il fut remplacé par
 un officier russe agréable au gouverneur-général, le
 général Swertchkoff. Entre autres mesures prises par
-le nouveau gouverneur, il suflira de signaler la révocation du bailli de Hattula, Gustave Simola (6 novembre 1901). Celui-ci, chargé de faire une enquête
+le nouveau gouverneur, il suffira de signaler la révocation du bailli de Hattula, Gustave Simola (6 novembre 1901). Celui-ci, chargé de faire une enquête
 sur une bagarre entre soldats russes et soldats et civils
 finlandais, avait relevé la facilité avec laquelle on vendait
 des alcools à la cantine des soldats russes, et l'indiscipline de ces derniers (16 février 1901). Le bailli fut
@@ -2953,7 +2953,7 @@ qu'elle veut introduire, la seule concession faite à la
 Finlande est le maintien à trois ans de la durée du service. Pour le reste, elle reproduit essentiellement, par-!
 fois même textuellement, la proposition de 1899 rejetée
 par la diète. La traduction des trois premiers articles
-suflira à le montrer: « Chapitre I. 1. La défense du
+suffira à le montrer: « Chapitre I. 1. La défense du
 trône et de la patrie est un devoir sacré pour tout sujet
 russe; par suite la population mâle en Finlande,
 sans distinction de classe, est soumise au service militaire, — 2. Il n'est pas permis de se racheter du service militaire à prix d'argent ou de fournir à sa place
@@ -3253,7 +3253,7 @@ qu'aucun des fonctionnaires qui l'auraient signée ne
 
 pourrait à l'avenir recevoir d'avancement. — On ne s'en
 tint du reste pas à cette mesure; le gouverneur-général
-en obtint de plus eflicaces. A la Noël 1901, le directeur
+en obtint de plus efficaces. A la Noël 1901, le directeur
 général des douanes Winter et le directeur général du.
 service pénitentiaire Gripenberg étaient révoqués sans autre forme de procès. En mars 1902 ce fut le tour des
 membres de la direction médicale, du directeur de l'enseignement Lindelöf et d'un inspecteur général, du chef
@@ -3318,7 +3318,7 @@ offrait du reste des indemnités très élevées. Néanmoins,
 presque tous préférèrent rester en retraite et se contenter de leur faible pension de licenciement. Il paraît
 que le ministre fut très affecté de cette grève imprévue, de
 ; et fort sensible pour le moment en Russie, où l'on
-manque d'ofliciers; tout porte à croire qu'il fit savoir
+manque d'officiers; tout porte à croire qu'il fit savoir
 son mécontentement au gouverneur: car il l'a exprimé
 devant d'autres. — Bobrikoff chercha une vengeance;
 il ne tarda point à la trouver. Aiïidé, prétend-il, du
@@ -3825,7 +3825,7 @@ voudrais orienter le lecteur dès à présent. à
 La question scolaire.
 Dans un mémoire signalé ci-dessus (page 99), le
 sénat disait que l'introduction du russe dans les administrations ne présenterait à l'avenir aucune difficulté.
-Il suflirait de renforcer l'étude de cette langue dans les;
+Il suffirait de renforcer l'étude de cette langue dans les;
 écoles. Et le sénat proposait de généraliser le plan
 d'études adopté pour le lycée de Viborg, qui compte
 trente heures de russe pour l'ensemble des classes.
@@ -5225,7 +5225,7 @@ ministère présent. À ne lire que les textes des lois,
 décrets, avis et arrêtés, tous les établissements créés
 avant juillet 1901 pouvaient et devaient se considérer
 
-comme régulièrement établis. Si le parti radical maintenant au pouvoir, après l'avoir soutenue et votée pendant la dernière législature, estimait la loi insuflisante
+comme régulièrement établis. Si le parti radical maintenant au pouvoir, après l'avoir soutenue et votée pendant la dernière législature, estimait la loi insuffisante
 s'il croyait avoir intérêt à résoudre d'une façon
 
 déterminée la question de l'enseignement, il devait
@@ -5272,7 +5272,7 @@ la valeur comme propre, indépendamment des faits, des
 appliquées? Comment doivent-ils se comporter vis-à-vis
 de ceux qui aujourd'hui manifestent en sens divers?
 Précisons d'abord le sens et la portée de ces manifestations. Prenons d'abord ceux qui ont été et qui
-restent des antidreyfusards, seul qualificatif suflisamment précis pour désigner un amalgame dont les éléments sont si disparates.
+restent des antidreyfusards, seul qualificatif suffisamment précis pour désigner un amalgame dont les éléments sont si disparates.
 Selon leur tactique récente — elle ne remonte guère
 qu'à l'exécution des décrets par Jules Ferry, et prouve la
 promptitude de l'Église à modifier ses traditions et à se

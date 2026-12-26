@@ -299,7 +299,7 @@ dont l'institution Galois avait profité; elle avait dû
 aussi une part de son succès aux sentiments ardents
 avec lesquels la famille Galois s'était ralliée d'abord
 à la Révolution, puis à l'ordre de choses qui en était
-issu, Pendant que son fils aîné, oflicier dans la garde
+issu, Pendant que son fils aîné, officier dans la garde
 
 [p. 14] impériale, se battait un peu partout en Europe,
 M. Galois avait cédé sa pension à son cadet, Nicolas-
@@ -1389,7 +1389,7 @@ normale, qu'il appartient de repousser les attaques parties
 de dehors contre notre directeur. Nous ne voulons donc
 pas engager ici une longue polémique avec la Gazette des
 Ecoles, ni chercher à réfuter ses injures. Mais nous avons
-été vivement indignés que l'un de nous prétendit se constituer le représentant de toute l'École et aflirmer en notre
+été vivement indignés que l'un de nous prétendit se constituer le représentant de toute l'École et affirmer en notre
 
 [p. 50] nom des faits que nous attestons être faux ou dénaturés
 par la manière odieuse dont ils sont présentés. Nous désavouons entièrement l'esprit aussi bien que la forme de la
@@ -1634,7 +1634,7 @@ eu un uniforme le 14 juillet 1831 et se serait-il cru le
 droit de le porter, s'il n'avait pas été enrôlé régulièrement entre le 9 et le 31 décembre? Le ministère public
 ne contesta pas du reste qu'il eût appartenu à la garde
 nationale. Or, sur les quatre bataillons de l'artillerie,
-il y en avait deux qui étaient presque entièrement composés d'Amis du peuple, dont les ofliciers étaient tous
+il y en avait deux qui étaient presque entièrement composés d'Amis du peuple, dont les officiers étaient tous
 
 [p. 58] les principaux chefs de cette Société républicaine, (1)
 
@@ -1719,7 +1719,7 @@ morale, car les fumées du vin m'avaient ôté la raison... » (3) Il cherchait 
 de l'instruction, il se laissa persuader par son avocat
 et par ses amis de dire qu'il avait ajouté à son toast:
 « s'il trahit », que cette restriction s'était perdue dans
-le tumulte des sifllets, mais que ses voisins de table
+le tumulte des sifflets, mais que ses voisins de table
 l'avaient bien entendue; ceux-ci témoignèrent dans le
 même sens. Mais ce mensonge pesait à Galois et, le
 15 juin, à l'audience de la cour d'assises, il finit par se
@@ -1814,7 +1814,7 @@ les débats et finit, comme celui du procès des Dix-neuf,
 en faisant appel aux sentiments des jurés comme pères
 de famille. Comme le juge d'instruction, il était touché
 par la jeunesse de l'accusé. C'était sans doute aussi le
-sentiment des jurés, car il leur suflit de dix minutes de
+sentiment des jurés, car il leur suffit de dix minutes de
 délibération pour apporter un verdict négatif. Galois
 se leva tranquillement, descendit dans le prétoire, prit
 son couteau sur la table des pièces à conviction, le
@@ -1872,7 +1872,7 @@ avait pensé d'abord à un complot contre la sûreté de
 l'État: on y renonça, moins à cause du ridicule d'une
 pareille accusation que parce qu'elle entraînait un
 procès en cour d'assises, où l'acquittement était probable; trois mois de prévention ne paraissaient pas
-suflisants pour réparer l'acquittement du 16 juin; il
+suffisants pour réparer l'acquittement du 16 juin; il
 fallait une bonne condamnation, et l'on n'avait chance
 de l'obtenir que des juges correctionnels. Malheureusement pour lui, Galois n'en avait pas assez fait: le 23 octobre, il comparut en police correctionnelle avec Duchâtelet, sous l'inculpation de port illégal d'un costume militaire.
 
@@ -2053,7 +2053,7 @@ Galois en était. Avec le flegme méprisant qu'il affectait
 souvent lorsqu'il était ému ou quand il parlait à des
 gens entre les mains desquels il se sentait, il accusa du
 coup de feu un porte-clefs de la prison, qui demeurait
-en eflet en face. Peut-être ajouta-t-il quelque froide
+en effet en face. Peut-être ajouta-t-il quelque froide
 insulte à l'adresse du directeur, comme il en avait eu à
 l'adresse de ses juges dans son premier procès; toujours
 est-il qu'il fut immédiatement mis au cachot. Lorsque
@@ -2692,7 +2692,7 @@ qui m'en ont parlé, compromettre trop gravement l'honneur même de l'École pou
 donner suite. D'ailleurs les élèves avaient, du premier
 
 moment, pris l'initiative, par un désaveu unanime, qui
-pouvait suflire à leurs consciences, mais qui ne suffisait ni
+pouvait suffire à leurs consciences, mais qui ne suffisait ni
 à la justice, ni à ma dignité.
 
 L'auteur de la Gazette ayant, dans son numéro d'aujour-

@@ -63,7 +63,7 @@ Tu donnes des leçons?
 — Parlons proprement.
 Ce mot que tu as dit — et.par mamiére de plaisanterie je faisais le dégoûté en souriant — me paraît
 peu compatible avec la dignité des professions libérales. » —
-Mettons que je suis fort obligeant, fort oflicieux; et
+Mettons que je suis fort obligeant, fort officieux; et
 sans que je me connaisse fort bien en lettres françaises,
 en lettres latines et en lettres grecques, je laisse les
 parents de mes élèves apporter chez moi de tous côtés

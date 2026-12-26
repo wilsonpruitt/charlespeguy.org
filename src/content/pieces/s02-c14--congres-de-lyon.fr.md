@@ -191,7 +191,7 @@ aucune différence irréductible entre les moyens que nous
 employons et alors nous sommes en droit de donner à un
 parti qui a unité de but, unité d'organisation. Je ne suis pas
 de ceux qui veulent imposer l'unité autoritaire; mais il
-suflit que certains de nos camarades le redoutent pour
+suffit que certains de nos camarades le redoutent pour
 qu'il soit nécessaire de rechercher dans une organisation
 transitoire les moyens de concilier avec le maximum d'unité
 l'autonomie des organisations. Par quels moyens le pourrons-nous? La commission le décidera. Mais cela ne nous
@@ -642,7 +642,7 @@ Vous voulez avoir une motion qui vous permette d'affirmer
 que le Congrès a refusé de se prononcer. Mais nous vous
 demandons pourquoi vous refusez d'adopter la formule
 que vous-mêmes êtes obligés de reprendre dans vos discussions. Nous voulons que vous proclamiez vous-mêmes
-ce que vous reconnaissez être la vérité, et cela sans équivoque. C'est faire un singulier abus des mots que d'aflirmer que l'entrée de Millerand au ministère n'a pas soulevé
+ce que vous reconnaissez être la vérité, et cela sans équivoque. C'est faire un singulier abus des mots que d'affirmer que l'entrée de Millerand au ministère n'a pas soulevé
 de protestations, alors que le groupe parlementaire s'est
 disloqué par l'entrée de Millerand au ministère. Vous prétendez que les élus ont refusé de se prononcer contre le
 ministère. Lassalle qui, quoique n'appartenant pas au

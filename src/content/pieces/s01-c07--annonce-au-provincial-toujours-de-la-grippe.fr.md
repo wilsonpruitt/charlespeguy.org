@@ -320,7 +320,7 @@ mort, que nous redoutons, devint le suprême retour.
 Mais de quel droit retourner dans la cité céleste avant
 que le Maître de la cité vous eût rendu vos droits de
 citoyen, ou vous eût conféré les droits du citoyen.
-Sinon, quelle intrusion. Suflira-t-il que le misérable
+Sinon, quelle intrusion. Suffira-t-il que le misérable
 
 [p. 12] intrus embrasse les autels des dieux ou qu'il invoque
 Zeus hospitalier. En vérité, je vous le répète: Si votre
@@ -630,7 +630,7 @@ car il connaît tout cela, et soi; et les corps, rien. »
 — « L'homme n'est qu'un roseau, le plus faible de la
 nature, mais c'est un roseau pensant. Il ne faut pas
 que l'univers entier s'arme pour l'écraser. Une vapeur,
-une goutte d'eau, suflit pour le tuer. Mais quand lunivers l'écraserait, l'homme serait encore plus noble que
+une goutte d'eau, suffit pour le tuer. Mais quand lunivers l'écraserait, l'homme serait encore plus noble que
 ce qui le tue, parce qu'il sait qu'il meurt, et l'avantage
 que l'univers a sur lui univers n'en sait rien.
 
@@ -861,8 +861,8 @@ ainsi les excès qui donnent réponse aux excès contraires, et il enveloppe aus
 donnent réponse à tous les excès, et il embrassait les
 excès, qui donnent réponse même à l'excès du tempérament. Il paraît à première vue aussi compliqué, aussi
 riche que la vie. Et c'est pour cela qu'il paraît souvent
-se suflire à lui-même. Il ne paraît se suffire à lui-même,
-citoyen, que par l'insuflisance de son exigence. Beaucoup d'hommes se sont imaginé qu'il était toute une «
+se suffire à lui-même. Il ne paraît se suffire à lui-même,
+citoyen, que par l'insuffisance de son exigence. Beaucoup d'hommes se sont imaginé qu'il était toute une «
 vie. Mais à peine est-il tout un monde. Et il n'est qu'un
 semblant de la vie, une image grossière, une étrange
 combinaison d'infini déraisonnable et de vie assez malade. J'irai jusqu'à dire qu'il est une contrefaçon, une
@@ -873,7 +873,7 @@ qui est vivant, nous sommes en général beaucoup trop
 portés à nous imaginer que la complexité — ou même
 que la contradiction intérieure — garantit la vie. Non:
 elle y est nécessaire, au moins à la vie ainsi que nous.
-la connaissons. Maïs elle n'y est pas suflisante.
+la connaissons. Maïs elle n'y est pas suffisante.
 — Remarquez, mon ami, que ces chrétiens à qui vous
 reprochez d'avoir aimé la maladie et la mort n'aimaient
 la maladie humaine et la mort, n'aimaient le martyre
@@ -1488,7 +1488,7 @@ Mais, précisément parce qu'on le désire, on doit tenir
 qui, depuis de longues années, travaillent avec persévérance
 et méthode à constituer le prolétariat français en un parti
 de classe conscient de sa mission historique. Il faut éviter
-de les précipiter dans une unité insuflisamment préparée,
+de les précipiter dans une unité insuffisamment préparée,
 incertaine et artificielle, qui se briserait à la faveur des
 moindres incidents.
 

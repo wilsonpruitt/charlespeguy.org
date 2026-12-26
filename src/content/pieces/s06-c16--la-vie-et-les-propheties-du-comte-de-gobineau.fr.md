@@ -390,7 +390,7 @@ dans la famille. Je doute qu'il l'ait nulle part découverte. Je croirais plutô
 anticiper sur l'ordre de ces causeries que d'ébaucher
 à présent la critique des systèmes d'idées, simultanés
 ou successifs, mais toujours fort compliqués, qui
-composent ce que j'appelle la « morale » de Gobineau. Il me suflira de justifier très provisoirement
+composent ce que j'appelle la « morale » de Gobineau. Il me suffira de justifier très provisoirement
 l'épithète d' « aristocratique » que je viens d'attribuer à cette morale, et de vous faire entrevoir
 l'harmonie et les phases du développement spirituel
 de Gobineau, — harmonie et phases auxquelles je
@@ -532,7 +532,7 @@ de l'élite à la banqueroute de tant de races à travers
 l'histoire; du jour où il espéra que des individus
 choisis, même s'ils se trouvaient appartenir à des
 filiations variées et à des mixtures composites, sauraient constituer la noblesse nouvelle, — ce jour-là,
-l'histoire ne pouvait plus lui suflire, ni le satisfaire:
+l'histoire ne pouvait plus lui suffire, ni le satisfaire:
 il lui fallait s'annexer la littérature.
 
 Et de ce jour, en effet, Gobineau, sans abdiquer
@@ -1333,7 +1333,7 @@ une nationalité toute nouvelle et bien malencontreuse dans
 son originalité; il n'appartient plus à ceux qu'il dit encore
 être ses pères, qu'en ligne très collatérale. Il mourra définitivement, et sa civilisation avec lui, le jour où l'élément [p. 57] ethnique primordial se trouvera tellement subdivisé et noyé
 dans des apports de races étrangères, que la virtualité de
-cet élément n'exercera plus désormais d'action suflisante,
+cet élément n'exercera plus désormais d'action suffisante,
 Elle ne disparaîtra pas, sans doute, d'une manière absolue;
 mais, dans la pratique, elle sera tellement combattue, tellement affaiblie, que sa force deviendra de moins en moins
 sensible, et c'est à ce moment que la dégénération pourra
@@ -2104,7 +2104,7 @@ la vie et les prophéties du comte de Gobineau
 [p. 88] européenne! » — pour vous faire sentir les dispositions méprisantes de son précurseur Gobineau.
 
 Non moins évidente est sa certitude relative à
-l'ineflicacité civilisatrice du prosélytisme chrétien,
+l'inefficacité civilisatrice du prosélytisme chrétien,
 Le royaume du Christ n'étant pas de ce monde, ce
 
 qui s'y passe ne saurait intéresser l'historien de la
@@ -3904,7 +3904,7 @@ Certes, pour Gobineau, comme pour nos nationalistes, l'agent essentiel en histoi
 sociologie, c'est la race. Les institutions et les lois,
 les mœurs, les croyances, les aspirations, la culture
 expriment constamment l'action de la race, la secondent parfois, mais ne la contre-balancent jamais.
-Le fond de la doctrine gobinienne, c'est l'aflirmation
+Le fond de la doctrine gobinienne, c'est l'affirmation
 de certains antagonismes naturels entre les nations
 précieux service. Il ne s'en doute probablement pas: il importe
 pourtant que je l'en remercie. »
@@ -4903,7 +4903,7 @@ par l'intermédiaire du prince d'Eulenburg... (1)
 J'interromps ici mon récit de la vie du comte de
 Gobineau, et nous reviendrons un peu plus tard sur
 ce séjour à Stockholm. Les détails biographiques
-que je vous ai donnés aujourd'hui suflisent à situer
+que je vous ai donnés aujourd'hui suffisent à situer
 psychologiquement les livres variés, publiés par lui
 de 1855 à 1877, et parmi lesquels je me propose de
 démêler et de reconstituer la genèse de son individualisme aristocratique.
@@ -5042,7 +5042,7 @@ Je le découvris à Tabryz entre les mains d'un juif, et
 lorsqu'on sut que je le possédais, on me demanda de toutes
 parts de le céder, et, sur mon refus, de le laisser copier.
 J'avoue que je commis la mauvaise action de ne pas me préter à cette demande, qui, en multipliant les exemplaires
-d'un manuscrit si rare, aurait sufli à assurer sa conservation, en même temps qu'elle en eût répandu la connaissance.
+d'un manuscrit si rare, aurait suffi à assurer sa conservation, en même temps qu'elle en eût répandu la connaissance.
 Mon excuse doit se trouver en ceci, qu'en laissant sortir
 l'ouvrage de mes mains je ne me trouvais pas assez convaincu de l'y voir jamais rentrer.
 
@@ -5995,7 +5995,7 @@ rencontrai le comte de Gobineau, je n'avais lu de lui
 que son Essai sur les religions et philosophies dans
 l'Asie centrale, qui est demeuré, pour moi, son
 ouvrage le plus original, le plus accompli, et qui
-aurait dû suflire à sa réputation. » (2).
+aurait dû suffire à sa réputation. » (2).
 
 La philosophie, la religion, le théâtre en Perse,
 tel est le triple intérêt du livre. Mais sa haute nouveauté, lorsqu'il parut, fut d'importer en Occident
@@ -6830,7 +6830,7 @@ Il la demanda à ses parents.
 
 Or, même aux Cyclades, pour épouser, il importe
 de justifier d'un rang décent dans la société et d'une
-fortune suflisante. Henry Norton put éclairer ces
+fortune suffisante. Henry Norton put éclairer ces
 points, et fut agréé cérémonieusement.
 
 En retrouvant Akrivie, il vit des larmes sur ses joues, il
@@ -7326,7 +7326,7 @@ troupeau.
 
 Toute l'opposition nietzschéenne des « deux morales », — morale des Esclaves et morale des
 Maîtres, — est là en germe. Pour la faire surgir, il
-suflira d'imaginer un retournement d'attitude chez
+suffira d'imaginer un retournement d'attitude chez
 les « fils de rois », — une métamorphose dans leur
 appréciation de la vie et des choses.
 
@@ -7335,7 +7335,7 @@ Et rien ne semble si naturel.
 En effet est-il vraisemblable que l'homme supérieur, l'être d'élite, le héros parfait, consente à
 se confiner longtemps dans cette sphère de renoncement dédaigneux et inactif où l'exile le Gobineau
 
-[p. 296] des Pléiades? — Bien plutôt, il sera tenté d'aflirmer
+[p. 296] des Pléiades? — Bien plutôt, il sera tenté d'affirmer
 la valeur de la vie, de la vivre aussi belle et aussi
 forte que possible, de considérer, pour prendre l'expression de Nietzsche, que c'est « lui qui honore les
 
@@ -7508,7 +7508,7 @@ peut-être comme plus heureux que mes devanciers? C'est
 en ceci: chacun d'eux restait enfermé dans un cercle. Il
 connaissait les artistes de sa ville, et n'en fréquentait pas
 d'autres. Il croyait, comme toi, que le talent naturel n'a pas
-de limites et suflit à atteindre à tous les résultats. Rien
+de limites et suffit à atteindre à tous les résultats. Rien
 n'est plus faux. Je serai grand, parce que j'apprends partout
 et de tous; je ne m'arrête jamais dans ma recherche. IL
 m'importe médiocrement de fouiller sous les racines de
@@ -7742,7 +7742,7 @@ Quel était le sens de cette conviction « absolue et
 grave », que sut discerner le prince d'Eulenburg?
 
 Rien de plus simple! direz-vous peut-être, — M. de
-Gobineau prétendait aflirmer ainsi que, par une
+Gobineau prétendait affirmer ainsi que, par une
 série de filiations continues le reliant au pirate
 scandinave, il était, dans le sens le plus clair et le
 plus direct, le dernier des rejetons d'Ottar. Mais

@@ -99,7 +99,7 @@ s'en douterait guère en lisant le résumé substantiel.
 Quel a été le rôle historique de Proudhon? M. Bourgin
 s'est donné beaucoup de mal (pages 52-73) pour trouver des analogies verbales entre les formules de Proudhon et des formules antérieures; je pense bien que
 on avait parlé de banques avant lui et même avant
-Saint-Simon; je crois pouvoir aflirmer qu'il est complètement inexact que Proudhon soit « très redevable
+Saint-Simon; je crois pouvoir affirmer qu'il est complètement inexact que Proudhon soit « très redevable
 à Fourier ». Je suis très étonné que l'auteur n'ait pas
 signalé ce que tant d'autres avaient signalé avant lui,
 le caractère juridique de l'œuvre de Proudhon, caractère

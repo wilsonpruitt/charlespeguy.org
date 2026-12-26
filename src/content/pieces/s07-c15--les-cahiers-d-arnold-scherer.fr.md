@@ -1871,7 +1871,7 @@ a entendu le canon aujourd'hui mercredi & surtout dans
 la nuit dernière une assez forte canonnade —
 On a fait des perquisitions dans presque toutes les (24
 maisons du quartier Saint-Louis & dans beaucoup de maisons des autres quartiers de la ville. On est venu chez
-nous entre autres: 1 oflicier, 1 gendarme & plusieurs
+nous entre autres: 1 officier, 1 gendarme & plusieurs
 soldats: on a placé des soldats à la porte & sur le palier, à
 j'ai fait le tour des chambres avec l'officier & le gendarme — L'officier était poli & même assez aimable, il
 - fait sa tournée d'une manière pr. ainsi dire dérisoire: A

@@ -434,7 +434,7 @@ Chaque matin la fosse où l'on doit déposer
 Le corps si torturé du cilice de l'âme.
 
 Ame, on renfermera comme un germe ce corps  
-Dans le sol préparé par l'oflice des morts,  
+Dans le sol préparé par l'office des morts,  
 Et tu partiras seule à l'astre qui t'acclame! lac. — a
 
 [p. 26] ourQUoOI semer des fleurs sur un parvis profane?  
@@ -733,7 +733,7 @@ Et ma chanson nocturne attestera ma foi.
 Qu'importe ce qui fut, les jours morts, les momies?  
 Sous la lune, au jardin, les fleurs sont endormies; 7.154  
 Dans chaque radicelle et dans chaque rameau  
-Démon souflle la vie avec un chalumeau,  
+Démon souffle la vie avec un chalumeau,  
 RUE Et d'un bras diligent que sa tâche surmène: à  
 Répand autour de nous des outres d'oxygène;  
 La terre est en puissance et les réveils sont prêts.  

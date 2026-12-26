@@ -840,7 +840,7 @@ penser au personnage de Freytag—dans Doit et Avoir
 qui, lui aussi, est colon dans ces contrées et qui dit
 fièrement: « Je suis ici comme l'un des conquérants, qui par leur libre travail et leur civilisation ont su enlever à une race plus faible la domination sur ce sol. » Et
 je songeais aussi à nos conquêtes coloniales. La civilisation doit être une bien belle chose, pour que ce mot
-suflise à reléguer dans l'ombre ceux de droit et de liberté.
+suffise à reléguer dans l'ombre ceux de droit et de liberté.
 
 Après avoir flâné quelques jours, j'arrivai un soir
 dans la petite ville de Kruswicze, dont les Allemands
@@ -1117,7 +1117,7 @@ ROUE à.
 [p. 43] coucher en long pour la nuit, et plusieurs sont forcés
 de dormir accroupis sur le plancher rempli de crachats et de saletés. L'air ne se renouvelle pas assez,
 car les fenêtres sont garnies de boîtes en métal qui
-empêchent l'air et la lumière de pénétrer suflisamment.
+empêchent l'air et la lumière de pénétrer suffisamment.
 La cuve aux immondices contribue à rendre l'atmosphère absolument fétide.
 Notre cellule était au contraire assez grande, et nous
 avions des paillasses pour dormir; nous avions même
@@ -1157,7 +1157,7 @@ devais remonter et consoler mon compagnon, qui se
 désolait loin de sa famille.
 
 Nous recevions quinze kopeks par jour, qui devaient
-suflire à notre nourriture. Il fallait, pour cela, s'arranger avec la femme d'un des geôliers. Notre ordinaire
+suffire à notre nourriture. Il fallait, pour cela, s'arranger avec la femme d'un des geôliers. Notre ordinaire
 consistait, le matin et le soir, en une tasse de thé et du
 pain, à midi en une assiette de soupe ou des pommes
 de terre. Tout cela était assez bien préparé, mais à
@@ -1510,7 +1510,7 @@ ministères et de notre Cour de Cassation.
 pied au centre, les agents à cheval sur les flancs, prit
 la tête et exécuta une marche de parade pour
 « balayer » la place. Les gamins, en sûreté sur les
-escaliers, redoublèrent leurs sifllets, et jetèrent des
+escaliers, redoublèrent leurs sifflets, et jetèrent des
 boules de neige sur la police à cheval. Le public sur la
 place applaudissait, riait aux éclats, amusé de cette
 opérette, et se moquait de Carlstedt tout à sa barbe,
@@ -1560,7 +1560,7 @@ les en chasser. De loin, je les vois parlementer, les
 cosaques gesticulent. Le détachement qui marchait en
 fourrageurs approche de l'église. Un autre s'est porté
 vers les escaliers du Sénat, qui sont noirs de monde.
-Les sifllets redoublent sur les marches de l'église. Sur
+Les sifflets redoublent sur les marches de l'église. Sur
 un des coins de la place, le public augmente. Mais son
 attitude est toute pacifique.
 

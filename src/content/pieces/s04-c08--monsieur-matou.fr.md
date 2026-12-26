@@ -659,7 +659,7 @@ n'a pas encore su déchiffrer.
 Et la causerie, pleine de gentillesse et d'érudition,
 va continuer entre le Dictionnaire grec et la Grammaire comparée de l'anglais et de l'allemand,
 lorsque apparaît soudain monsieur Matou, dont il
-est superflu d'aflirmer l'indifférence en matière de
+est superflu d'affirmer l'indifférence en matière de
 
 [p. 38] civilisation mycénienne, qu'il s'agisse du costume
 féminin ou des archives en terre cuite.
@@ -696,7 +696,7 @@ agréablement le petit nez couleur d'anémone.
 Monsieur Matou n'est pas comme mon ami le
 poète qui jadis accablait l'araucaria d'épigrammes
 et de remarques pointues. Mon ami le poète accusait l'araucaria d'être un arbuste étriqué, d'aspect
-artificiel et d'épaisseur insuflisante. Monsieur
+artificiel et d'épaisseur insuffisante. Monsieur
 Matou n'est point de cet avis. Au contraire, il s'entretient dans la bizarre illusion que l'araucaria est
 un arbre géant qui projette au loin des membres
 somptueux. Ce qui prouve bien cette illusion, c'est
@@ -1539,7 +1539,7 @@ jours et plus d'un voyage mystérieux, revit sa
 famille, sa cuisine, sa cour et ses géraniums.
 
 Un sauveur se présenta.— Était-ce un garçon [p. 73] boulanger ou un garçon marchand de vins? A quelle
-corporation appartenait ce personnage oflicieux et
+corporation appartenait ce personnage officieux et
 sympathique? Hélas! beaucoup de circonstances
 remarquables tombent dans l'oubli, — et l'histoire
 est pleine de héros obscurs.
@@ -2024,7 +2024,7 @@ Il vous semblera peut-être bizarre qu'en ce petit
 livre la Grammaire comparée, le gros Dictionnaire
 grec et autres objets aient des opinions et tiennent
 des discours. C'est qu'il n'y eut entre vous et eux ni
-commerce réfléchi ni échange de bons oflices. Moi
+commerce réfléchi ni échange de bons offices. Moi
 qui les connais depuis longtemps, qui les ai maniés,
 palpés, consultés, examinés, ou qui les ai vu
 manier, palper, consulter et examiner, je sais ce

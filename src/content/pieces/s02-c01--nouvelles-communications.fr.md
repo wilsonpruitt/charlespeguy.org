@@ -80,7 +80,7 @@ regrettons la hâte de certains de nos confrères à chercher parmi les membres 
 Lemaître les auteurs de la panique de l'Exposition.
 Nous attendrons des faits pour porter contre des
 adversaires — si stupides ou si canailles soient-ils —
-une accusation aussi grave. Il nous semble insuflisant
+une accusation aussi grave. Il nous semble insuffisant
 de dire: « Les nationalistes ont tout fait et tentent tout
 encore pour transformer en une défaite gouvernemenpremier cahier de la deuxième série
 tale le succès national de l'Exposition. C'est à leur parti
@@ -545,7 +545,7 @@ relire madame Bovary. Comme l'œuvre de Flaubert est
 sévèrement saine. Il n'y a pas dans tout Maupassant
 ce que je nomme une cochonnerie. Et quand même il y
 aurait dans les bons auteurs des ordures authentiques,
-cela ne prouverait pas qu'il faille être ou qu'il suflise
+cela ne prouverait pas qu'il faille être ou qu'il suffise
 d'être orde pour devenir un des bons auteurs.
 
 Notre ami Bertrand Lesourd m'a envoyé de Semoy,

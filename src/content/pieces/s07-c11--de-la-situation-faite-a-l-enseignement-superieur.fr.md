@@ -971,7 +971,7 @@ Ce qu'on peut demander, c'est l'assurance que si un
 projet bien conçu est présenté, l'initiateur soit assuré
 de l'appui, d'abord moral, plus tard pécuniaire, du
 
-Parlement. Ne pas oublier, en effet, qu'il s'agit d'un organisme officiel ou semi-ofliciel. Il serait désolant de
+Parlement. Ne pas oublier, en effet, qu'il s'agit d'un organisme officiel ou semi-officiel. Il serait désolant de
 
 voir cette idée captée par le parti catholique et faussée
 par lui de la manière que l'on devine.:
@@ -2466,7 +2466,7 @@ riches établissements de haute Science. D'autres villes suivront.
 Avant dix ans l'Allemagne comptera trente Universités.
 
 [p. 181] d'entretenir deux coûteuses Universités, Heidelberg et
-Freiburg-im-Brisgau. Une seule pourrait suflire. On
+Freiburg-im-Brisgau. Une seule pourrait suffire. On
 supprimerait la première que les Badois iraient tous à
 
 Freiburg. Pourquoi? parce qu'ils sont solidaires l'un de 2) »
@@ -2601,7 +2601,7 @@ Bordeaux, Toulouse, Montpellier, répondent aux besoins
 de la région du Sud-Ouest. Marseille ferait de même
 pour l'ancienne Provence, si on lui amenait d'Aix le
 Droit et les Lettres. Lyon est notre première Université
-provinciale. Grenoble suflit au Dauphiné et à la Savoie.
+provinciale. Grenoble suffit au Dauphiné et à la Savoie.
 
 Mais dans le Centre, — demeuré très rustique et quasi
 barbare, — il est bien évident que Clermont, avec deux
@@ -3306,7 +3306,7 @@ trouvera donc les chiffres totaux sans soustraction
 du traitement du personnel. Mais il suffira au lecteur de
 diminuer de 30 o/o en moyenne les chiffres de cette
 Université en ce qui touche les « Sciences » pour arriver
-à une approximation très suflisante pour le but que
+à une approximation très suffisante pour le but que
 nous nous proposons, Lee:
 Enfin on a éliminé les Instituts de Pharmacie, de
 Landwirthschaft, de Science forestière, et rattaché la
@@ -3467,7 +3467,7 @@ de la Faculté et de l'École des Hautes Études n'ont pas
 sous la main les livres nécessaires à leurs conférences
 de séminaire.
 Pour l'histoire moderne, sans le legs Flammermont il
-n'y aurait absolument rien. Mais il est insuflisant et l'on
+n'y aurait absolument rien. Mais il est insuffisant et l'on
 aurait besoin d'un spacieux Institut. Pour la géographie
 
 les services dispersés entre la Faculté des Lettres et la

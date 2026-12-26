@@ -144,7 +144,7 @@ Cette bibliographie de la littérature boecklinienne en
 France est-elle complète ou non? — Je ne sais. Je
 souhaite qu'elle ne le soit pas. Je la compose avec des
 souvenirs, — dûment contrôlés il est vrai. Telle qu'elle
-est, elle suflit à prouver que Boecklin n'est pas si ignoré
+est, elle suffit à prouver que Boecklin n'est pas si ignoré
 des Français que le croit Bjoernson. Je connais pour ma
 
 part bien des admirateurs de ses Sirènes, de ses Centaures, de ses Paysages idéaux, et Romain Rolland

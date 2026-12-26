@@ -588,7 +588,7 @@ Les Juifs, dit-on encore, ont accaparé l'activité commerciale. Ceci est vrai, 
 Juifs, mais encore des étrangers; toutefois ils n'ont point
 accaparé au sens du mot, ils ont occupé une place
 sociale que les autochtones ne pouvaient pas remplir,
-au grand préjudice de la Roumanie même. Ils intoxiquent le paysan, aflirmait-on jadis; la loi sur les boissons a réduit à néant cette accusation; elle a prouvé que
+au grand préjudice de la Roumanie même. Ils intoxiquent le paysan, affirmait-on jadis; la loi sur les boissons a réduit à néant cette accusation; elle a prouvé que
 le paysan était intoxiqué par l'alcool, indépendamment
 du cabaretier qui le lui vendait. En Valachie d'ailleurs,
 où jamais les Juifs n'avaient été débitants, l'alcoolisme
@@ -623,7 +623,7 @@ Crédit agricole, où les conditions ne peuvent être que
 dures, étant donné que, en 1899, la Banque nationale
 élevait à 10 le taux de son escompte. Au surplus,
 ces usuriers juifs, quelle que soit leur action, ne sont
-qu'une infime fraction; il suflit d'examiner la réelle
+qu'une infime fraction; il suffit d'examiner la réelle
 situation économique des Israélites roumains pour
 s'en convaincre.
 Les Juifs forment avec les étrangers la majorité des
@@ -1173,7 +1173,7 @@ pour les écoles rurales, de trente francs pour les écoles
 urbaines, et prescrivait qu'ils ne pourraient y être reçus
 que dans la mesure des places disponibles. La loi de
 1896 corrobora celle de 1893. Comme on estimait, sans
-doute, qu'elle ne frappait pas suflisamment la masse des
+doute, qu'elle ne frappait pas suffisamment la masse des
 artisans et des infimes commerçants juifs, déjà incapables de payer sur leurs maigres salaires et leurs
 médiocres bénéfices les redevances scolaires pour leurs
 nombreux enfants, des circulaires vinrent l'aggraver.
@@ -1258,7 +1258,7 @@ d'enseigner la religion plus d'une heure tous les deux
 jours et de laisser les enfants se couvrir la tête pendant
 l'instruction religieuse et la lecture de l'hébreu. De cette …
 . façon on espérait éloigner les orthodoxes, pour qui se
-couvrir la tête pendant les oflices ou l'étude de la loi
+couvrir la tête pendant les offices ou l'étude de la loi
 est une obligation rituelle. (1) Comme les écoles privées
 en Roumanie sont de deux sortes, celles avec programme de l'État, tout à fait soumises aux autorités
 scolaires, et celles avec programme propre, plus indé
@@ -2112,7 +2112,7 @@ est antisémite et, dans les polémiques, fait triompher le
 ton brutal qui est celui des jingoes et des antijuifs, dont
 je n'ai pas besoin de donner des exemples. Organe des
 politiciens, elle pousse aux lois restrictives, et si elle ne
-suflit pas à cette tâche, les organisations antisémites
+suffit pas à cette tâche, les organisations antisémites
 viennent l'aider. La plus puissante est l'Alliance antisémite, dont faisait partie M. Istrati, qui a été ministre
 de l'instruction publique. Fondée en 1895 à Bucarest,
 elle comprend un nombre considérable de politiciens
@@ -2296,7 +2296,7 @@ acceptables pour eux: elles ne l'étaient désormais plus,
 car ils ne possédaient plus les moyens de résister.
 Depuis cette année de la grande exode (1900), la situation n'a pas changé, une émigration lente a continué,
 elle continue encore, mais elle ne peut être une solution,
-la masse de ceux qui émigrent n'étant pas suflisante
+la masse de ceux qui émigrent n'étant pas suffisante
 pour remédier à l'engorgement produit par une quantité
 de sans-travail aussi considérable. Momentanément, il
 y a eu un soulagement. Dans quelques villes, les
@@ -2619,7 +2619,7 @@ un jour est proche où ces intérêts se coaliseront, d'autant qu'ils seront de 
 
 Le protectionnisme de la petite bourgeoisie moldave,
 ne correspond pas en effet à la réalité; c'est un protectionnisme boutiquier de petite ville, convaincu qu'une
-minorité infime suflit à satisfaire les besoins de la consommation, et qu'elle peut imposer aux consommateurs
+minorité infime suffit à satisfaire les besoins de la consommation, et qu'elle peut imposer aux consommateurs
 
 [p. 99] des tarifs maximum. La vérité est qu'il n'existe pas
 de classes roumaines pour se substituer aux Juifs,
@@ -2636,7 +2636,7 @@ dans certaines communes, il ne se présentait même pas
 d'autochtones, car ils dédaignaient d'aussi infimes
 situations. (3) J'ai montré qu'il en était de même pour
 l'exercice de la médecine, et que le nombre des ouvriers
-agricoles nationaux était insuflisant. Si demain la loi
+agricoles nationaux était insuffisant. Si demain la loi
 Aurélian et la loi de protection du travail sont votées,
 le paysan roumain n'aura plus d'épiciers, de boulangers, de menuisiers, de charrons, de couvreurs, de
 maçons, etc., et le propriétaire foncier verra baisser
@@ -2735,7 +2735,7 @@ ce point arriérée que ce sol fertile et riche donne un
 rendement à peine égal au quart du rendement obtenu
 en France. Quand le paysan a payé l'impôt, les intérêts
 de son hypothèque ou de l'argent emprunté, il lui reste
-à peine de quoi suflire à sa nourriture ou à celle des
+à peine de quoi suffire à sa nourriture ou à celle des
 siens. Tel le Juif, son frère de douleur, il meurt de faim
 sur son champ, dans sa maison sordide où l'air lui est
 mesuré. J'ai dit comment on lui avait attribué son
