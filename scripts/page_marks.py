@@ -63,7 +63,18 @@ SEEN_AT = {('s4cahiersdelaquinz11pg', 226): ('s05-c12--petites-garnisons', 'l’
            ('s5cahiersdelaquinz16pg', 14): ('s05-c16--le-congres-de-dresde-edition-gaston-raphael', 'préparons pour être'),
            ('s5cahiersdelaquinz16pg', 15): ('s05-c16--le-congres-de-dresde-edition-gaston-raphael', 'allemand ; il a traduit'),
            ('s5cahiersdelaquinz16pg', 18): ('s05-c16--le-congres-de-dresde-edition-gaston-raphael', '« Depuis Halle (1)'),
-           ('s5cahiersdelaquinz16pg', 26): ('s05-c16--le-congres-de-dresde-edition-gaston-raphael', "Je vais compléter le dossier de l'affaire")}
+           ('s5cahiersdelaquinz16pg', 26): ('s05-c16--le-congres-de-dresde-edition-gaston-raphael', "Je vais compléter le dossier de l'affaire"),
+           ('s6cahiersdelaquinz04pg', 22): ('s06-c04--un-essai-de-monopole', 'Plus loin :\n\n« Il ne s’agit'),
+           ('s6cahiersdelaquinz04pg', 25): ('s06-c04--un-essai-de-monopole', 'la laïcité absolue de l’État ne permet'),
+           ('s6cahiersdelaquinz04pg', 29): ('s06-c04--un-essai-de-monopole', 'spécialise ainsi'),
+           ('s6cahiersdelaquinz04pg', 32): ('s06-c04--un-essai-de-monopole', 'événements de France, —'),
+           ('s6cahiersdelaquinz04pg', 33): ('s06-c04--un-essai-de-monopole', '« L’administration de Tananarive a'),
+           ('s6cahiersdelaquinz04pg', 43): ('s06-c04--un-essai-de-monopole', '« Une des écoles qui ont'),
+           ('s6cahiersdelaquinz04pg', 45): ('s06-c04--un-essai-de-monopole', 'instituteurs indigènes, fut'),
+           ('s6cahiersdelaquinz04pg', 46): ('s06-c04--un-essai-de-monopole', '« Le personnel enseignant de'),
+           ('s6cahiersdelaquinz04pg', 50): ('s06-c04--un-essai-de-monopole', 'l’étude. Je n’insiste'),
+           ('s6cahiersdelaquinz04pg', 51): ('s06-c04--un-essai-de-monopole', 'magasins. Dès qu’un'),
+           ('s6cahiersdelaquinz04pg', 52): ('s06-c04--un-essai-de-monopole', 'inconvénient, fallait-il')}
 
 def main(apply):
     M = json.load(open(IA + 'page-map.json')); add_roman(M)

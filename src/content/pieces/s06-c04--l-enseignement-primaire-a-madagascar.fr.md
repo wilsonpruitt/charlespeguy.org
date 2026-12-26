@@ -5,7 +5,7 @@ lang: fr
 title: L'enseignement primaire des indigènes à Madagascar
 author: raoul-allier
 isAvertissement: false
-wordCount: 40584
+wordCount: 40626
 ocrSource: "Archive.org s6cahiersdelaquinz04pg leaves 60-226 (printed p. 3-169), proofread against the scans 2026-12-25"
 translationNotes: "Cahier de Raoul Allier signé en partie ANDRÉ CHAZEL; comprend les annexes (lettre Groult, observations Chazel) et l'arrêté gouvernemental du 25 janvier 1904 en back-matter, suivi de la table des matières du cahier."
 ---
@@ -288,7 +288,7 @@ En 1903, le général estime que l’enseignement professionnel n’a pas fait a
 
 « L’offre du concours de tels éléments ne peut que recevoir le meilleur accueil et, comme il est indiqué plus loin, c’est pour cette raison que je suis disposé à faciliter par des subventions plus importantes encore la collaboration des écoles privées à l’œuvre de l’enseignement à Madagascar, à la condition qu’elles adoptent sans arrière-pensée le programme qui leur a été indiqué par le gouvernement et qu’elles l’appliquent dans un sens large et libéral, conforme à l’esprit et aux idées modernes. »
 
-(1) Je fais allusion à la critique qu’on vient de lire dans la note précédente. Le général n’admet pas que, dans l’atelier d’une école, on puisse construire des bancs pour l’école même. S’il faut des bancs et des tables, on les achètera. Il est inutile, pour former un bon menuisier, de fabriquer un meuble réel. Les longues heures passées à l’atelier (27 par semaine les deux premières années) sont employées à de fastidieux assemblages variés. Le bois, — coûteux à Madagascar, — est gâché, les outils abîmés, en pure perte, par la main novice des apprentis. Tout cela est ruineux. Or, il paraît que l’administration ne se prive pas d’admettre pour elle-même ce qu’elle interdit aux autres. *L’Écho de Madagascar,* qui se soucie fort peu des missions, dit dans son numéro du 10 mai 1904 : « Il faut remarquer que là où les écoles officielles ont, à côté des ateliers importants, c’est dans les chefs-lieux de district ou de province. Ces ateliers servent à l’administration. On y confectionne des meubles ; c’est en quelque sorte l’atelier de l’administrateur et du chef de district. »
+(1) Je fais allusion à la critique qu’on vient de lire dans la note précédente. Le général n’admet pas que, dans l’atelier d’une école, on puisse construire des bancs pour l’école même. S’il faut des bancs et des tables, on les achètera. Il est inutile, pour former un bon menuisier, de fabriquer un meuble réel. Les longues heures passées à l’atelier (27 par semaine les deux premières années) sont employées à de fastidieux assemblages variés. Le bois, — coûteux à Madagascar, — est gâché, les outils abîmés, en pure perte, par la main novice des apprentis. Tout cela est ruineux. Or, il paraît que l’administration ne se prive pas d’admettre pour elle-même ce qu’elle interdit aux autres. *L’Écho de Madagascar,* qui se soucie fort peu des missions, dit dans son numéro du 10 mai 1904 : « Il faut remarquer que là où les écoles officielles ont, à côté, des ateliers importants, c’est dans les chefs-lieux de district ou de province. Ces ateliers servent à l’administration. On y confectionne des meubles ; c’est en quelque sorte l’atelier de l’administrateur et du chef de district. »
 
 Cet arrêté du 15 juin 1903 maintient donc, en le réorganisant, le régime des subventions conditionnelles. Celui du 25 janvier 1904 y met fin radicalement. Que [p. 43] s’est-il donc passé dans l’intervalle ? Un article officieux paru dans *la Nouvelle Revue* du premier juin dit que, justement, il ne s’est rien passé et que les œuvres, auxquelles le gouverneur général adressait cet appel, n’ont pas manifesté l’intention d’y répondre favorablement. Et le général Gallieni a l’air d’insinuer la même chose dans un rapport dont un fragment a été lu, à la Chambre des députés, le 21 mars dernier, par M. le ministre des colonies.
 
@@ -1382,3 +1382,5 @@ Annonce, *le Siècle* . . . . . 173
 *Nous avons donné le bon à tirer après corrections pour trois mille exemplaires de ce quatrième cahier le mardi 8 novembre 1904.*
 
 *Le Gérant :* CHARLES PÉGUY
+
+Le Siècle *a bien voulu nous autoriser à emprunter les articles de M. Allier pour en faire le texte premier de ce cahier ; nous publions ci-après l’annonce ordinaire du* Siècle, *établie par ce journal, mise à jour par M. Allier :*

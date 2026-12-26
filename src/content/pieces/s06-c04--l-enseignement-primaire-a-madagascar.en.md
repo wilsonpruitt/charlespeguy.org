@@ -5,7 +5,7 @@ lang: en
 title: L'enseignement primaire à Madagascar
 author: raoul-allier
 isAvertissement: false
-wordCount: 487
+wordCount: 532
 ---
 
 ## Primary Education of the Natives in Madagascar
@@ -59,3 +59,5 @@ Secretary General,
 VERGNES.
 
 (*Journal Officiel de Madagascar et dependances*, January 27, 1904)
+
+Le Siècle *has been kind enough to authorize us to borrow M. Allier's articles to make of them the first text of this cahier; we publish below the ordinary announcement of* le Siècle, *drawn up by that newspaper, brought up to date by M. Allier:*
