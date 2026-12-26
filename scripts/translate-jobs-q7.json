@@ -1,0 +1,10 @@
+{
+ "run": "q7",
+ "jobs": [
+  { "piece": "s04-c11--la-politique-clericale-et-le-socialisme", "mode": "fresh" },
+  { "piece": "s04-c13--impressions-sur-java", "mode": "fresh" },
+  { "piece": "s04-c19--le-rhin-allemand", "mode": "fresh" },
+  { "piece": "s04-c22--courriers-de-macedoine", "mode": "fresh" },
+  { "piece": "s05-c03--le-monument-de-renan", "mode": "fresh" }
+ ]
+}
