@@ -2,1576 +2,1600 @@
 cahier: s13-c09
 pieceSlug: un-cas-de-conscience
 lang: en
-title: Un cas de conscience
+title: "Un cas de conscience"
 author: paul-milliet
 isAvertissement: false
-wordCount: 42287
+translationDate: "2026-12-25"
+translationNotes: "Translated from the French read against the scan; complete (printed pp. 11-140)."
+wordCount: 42938
 ---
 
-## A Family of Fourierist Republicans, XI: A Case of Conscience
+## The Milliets. XI. A Case of Conscience
 
-*The Milliet Family*
+*Paul Milliet*
 
-### 1871-1873
+### I. A Stay in Rome
 
-## I — A Stay in Rome
-
-The Villa Medici. — M. Ernest Hébert. — Joseph Blanc. — Jules Machard. — A. Mercié. — L.-O. Merson. — Maréchal. — At Pius IX's. — Dom Marcello's gallery. — The baths of the Tiber. — The clandestine amusements of Saint Agnes and Saint Polycarp. — A celebration at J. Blanc's. — The "trattoria" of "the Hippopotamus." — Saint-Gaudens. — Doctor Schiff. — Heil. — Father Navlet.
+[p. 11] The Villa Medici. — M. Ernest Hébert. — Joseph Blanc. — Jules Machard. — A. Mercié. — L.-O. Merson. — Maréchal. — At Pius IX's. — Dom Marcello's gallery. — The baths of the Tiber. — The clandestine amusements of Saint Agnes and of Saint Polycarp. — A party at J. Blanc's. — The "trattoria" of "the Hippopotamus." — Saint-Gaudens. — Doctor Schiff. — Heil. — Old Navlet.
 
 #### 1
 
-J. Nicole to Paul M.
+*J. Nicole to Paul M.*
 
-*Geneva, 20 October 71.*
+Geneva, October 20, 71.
 
-… I have seen Doret and Balavoine, who eagerly asked after you.
+... I have seen Doret and Balavoine who inquired eagerly after you.
 
-… At this very hour, I am preparing to go and settle definitively in Paris. There is my famous plan in the course of execution; it is unbelievable, after so many disappointments. I am bringing my mother along; she will come to set me up in my household and keep it going during the first months, until it runs by itself; as for me, I should never have had the heart, nor the means, to take on all of Paris. Inform Madame Milliet that I am definitely taking her advice, that we shall presume upon her kindness and so forth. She is so good and so well versed in those dreadful matters of practical life that she will indeed come to the aid of two poor provincials…
+... At the present hour, I am preparing to go and settle definitively in Paris. There is my famous plan in course of execution; it is past believing after so many disappointments. I am taking my mother with me; she will come and settle me in my household and set it going for the first months, until it goes all by itself; I, for my part, would never have known how to manage it. My mother does not know Paris at all. Warn madame Milliet that we shall ask her for advice, that we shall abuse her obligingness and right away. She is so good and so capable in those terrible things of practical life that she will surely come to the aid of two poor provincials...
 
-Paul M. to J. Nicole
+[p. 12] *Paul M. to J. Nicole*
 
-*La Colonie, 25 October 71.*
+The Colony, October 24, 71.
 
-… Tell Doret and Balavoine how much their kind remembrance has touched me. Those dear friends, I have neither forgotten them nor replaced them. Perhaps we should not agree in politics; yet, since I know of nothing more precious than the esteem of honest people, I hope that they may at least know that, in the terrible events in which I was involved, I always acted according to my conscience, and that I firmly believe I did my duty.
+... Tell Doret and Balavoine how much I am touched by their kind remembrance. Those dear friends, I have neither forgotten them, nor replaced them. Perhaps we would not be in agreement in politics; and so I who know of no good more precious than the esteem of decent people, I wish that they may know at least that, in the terrible events in which I was involved, I always acted according to my conscience, and that I firmly believe I did my duty.
 
-I am very happy to learn that you are coming at last to Paris; I only fear that we may not be there on the day of your arrival, for I was going to spend All Saints' at La Colonie. Be that as it may, I fully intend not to delay in joining you; I ought to have been back long ago; my mother did not wish it, and you know what a well-behaved child is. I am, moreover, working a great deal here. Just think, it had been nearly a year since I had touched the brush. Family and art are two great consolations for one and for the other. I had been deprived of good friendship.
+I am very happy to learn that you are coming at last to Paris; I only fear that we may not be there on the day of your arrival, my mother coming to spend All Saints' at the Colony. However that may be, I fully count on not being long in rejoining you, I ought to have been back long ago; my mother did not wish it, and you know what a very good child is. Besides I am working a great deal here. Just think, it was nearly a year since I had touched a brush. Family and art are two great consolations for one who has no others. I was deprived of your good friendship.
 
-M. Charles Blanc, director of Fine Arts, having had the excellent idea of founding in Paris a special museum for copies of the masterpieces of painting scattered throughout the entire world, I at once submitted a request: to copy a fresco in Italy would for me almost replace the advantages of the Prix de Rome. M. Guillaume, director of the École des Beaux-Arts, had followed my studies; he was good enough to recall that I had obtained a few medals; thanks to his endorsement, my request was favorably received. I was charged with reproducing on canvas a fresco by Melozzo da Forli, preserved in the Vatican Museum, and representing the scholar Platina presenting to Pope Sixtus IV the plan of a new library.
+M. Charles Blanc, director of Fine Arts, having had the excellent idea of founding in Paris a special museum for copies of the masterpieces of painting dispersed throughout the entire world, I at once addressed an application: To copy a fresco in Italy, that would almost replace for me the advantages of the Prix de Rome.
 
-Provided with official letters of recommendation for the two French plenipotentiaries, M. de Bourgoin, ambassador to the pope, and M. Fournier, ambassador to King Victor Emmanuel II, I set out for Rome.
+M. Guillaume, director of the École des Beaux-Arts, had followed me in my studies; he was kind enough to remember that I had obtained some medals; thanks to his endorsement, my application was favorably received. I was charged with reproducing on canvas a fresco of Melozzo da Forlì, preserved in the Museum of the Vatican, and [p. 13] representing the scholar Platina who is offering to pope Sixtus IV the plan of a new library.
 
-M. Ernest Hébert was then director of the Académie de France.
+Furnished with official recommendations for the two French plenipotentiaries, M. de Bourgoin, ambassador to the pope, and M. Fournier, ambassador to king Victor Emmanuel II, I left for Rome.
 
-Paul to his mother
+M. Ernest Hébert was then director of the Academy of France.
 
-*Rome, 29 May 1872.*
+*Paul to his mother*
 
-I came directly to Rome and, scarcely arrived, I had nothing more pressing to do than to go to the Vatican to see my Melozzo. I did not know that one does not enter the residence of His Holiness without a permit; I had to go and ask our ambassador for it. — One works only four hours a day in the Museums, that is little; not to mention feast days.
+Rome, May 29, 1872.
 
-In the cheap eating-house where I take my meals, the oil-shadowed cooking does not fight me too valiantly, but there I meet a merry band of French artists. Joseph Blanc, who has finished his term at the Villa Medici, comes to dine with his dear comrade Andrea, nicknamed the Hippopotamus, an enormous cook, a sort of pot-bellied Silenus. I meet there Machard, M. Charming Narcissus, whom you must have seen at the Salon; (1) M. Sain, the author of the *Excavations of Pompeii* (a picture which my father copied at the Luxembourg) and other artists who are agreeable companions.
+I came directly to Rome and, hardly arrived, I had nothing more urgent to do than to betake myself to the Vatican to see my Melozzo. I did not know that one does not enter His Holiness's without a permit; I am going to ask our ambassador for one. — One works only four hours a day in the Museum, it is little; not to speak of the feast days.
 
-Paul to his mother
+In the cookshop where I take my meals, the cooking in oil does not seem to me excellent, but there I meet a merry band of French artists. Joseph Blanc, who has finished his time at the Villa Medici, comes to dine with us at old Andrea's, nicknamed the Hippopotamus, an enormous cook, a sort of potbellied Silenus. I meet there Machard, the author of the charming *Narcissus* that you saw at the Salon; (1) M. Sain, the author of the *Excavations of Pompeii,* (a painting that my father copied at the Luxembourg) and some other artists who are pleasant companions.
 
-*Rome, 1 June 72.*
+[footnote: (1) Today in the Museum of Chartres; its place would be in the Louvre.]
 
-De Pury, who is spending the summer at Florence, has sublet me his studio; he leaves me his servant. He is a very intelligent model and one who looks like a decent fellow; he has already done me service in getting me settled.
+*Paul to his mother*
 
-(1) Now at the Museum of Chartres; its place would be at the Louvre.
+Rome, June 1, 72.
 
-Joseph Blanc has introduced me to M. Ernest Hébert. Very busy, the Director of the Académie de France said barely a few words to me; he invited me for Sunday to one of his evening parties, which are said to be of a rare dreariness. I shall go nonetheless, in order to renew acquaintance with those of the Prix de Rome whom I saw at the École des Beaux-Arts.
+De Pury, who is spending the summer in Florence, has sublet his studio to me; he leaves me his servant. He is a model, very [p. 14] intelligent and who has the look of a good fellow; he has already been of service to me for my moving in.
 
-Paul M. to his sister Alix
+Joseph Blanc introduced me to M. Ernest Hébert. Very busy, the Director of the Academy of France said hardly a few words to me; he invited me for Sunday to one of his evening parties which are, they say, of a deadly boredom. I shall go nevertheless, in order to renew acquaintance with those of the Prix de Rome whom I saw at the École des Beaux-Arts.
 
-*Rome, 5 June 72.*
+*Paul M. to his sister Alix*
 
-I have already paid my tribute to the dreadful climate of Rome. I had to spend two days in bed, but an instinct told me there was nothing serious in it. Antonio, the model who sweeps my studio, has nursed me very well; he brought along his wife, who resembles a Virgin by Raphael and who is nursing a superb *bambino*. The *bambino* wanted to play with my watch, he made water everywhere, but no matter, I was very glad not to be completely abandoned.
+Rome, June 5, 72.
 
-My permit to enter the Vatican has not yet all the herbs of Saint John's Eve; I am lacking, it seems, the signature of some Signor Direttore or other, so that I have not yet seen my Melozzo. What patience it requires!
+I have already paid my tribute to the dreadful climate of Rome. I had to stay two days in bed, but an instinct was telling me that there was nothing grave in it. Antonio, the model who sweeps my studio, took very good care of me; he had brought his wife who resembles a Virgin of Raphael and who is nursing a superb *bambino.* The bambino wanted to play with my watch, he was making peepee everywhere, but all the same, I was very glad not to be completely abandoned.
 
-On Sunday, M. Hébert's evening party was as cold and as tiresome as I had been told. The pensioners are so bored there that they no longer come. However, M. Serpette, Prix de Rome in music, played a few fine passages from the *Huguenots*. The massacre of Saint Bartholomew awoke in me the memory of other massacres.
+My permit to enter the Vatican has not yet got all the herbs of Saint John's Eve; it lacks, it seems, the signature of some Signor Direttore or other, so that I have not yet seen my Melozzo. One needs patience for it!
 
-I have been disappointed in seeing the life that is led at the Villa Medici. Certainly, one cannot dream of anything finer than this palace, with its gardens, its statues, its magnificent walks. There are there all the elements of a charming society; well, a thousand petty regulations, interpreted in a narrow way, then the absolute lack of mutual goodwill and cordiality, the rivalries and the jealousies spoil everything.
+Sunday, M. Hébert's evening party was as cold and as deadly dull as I had been told. The pensioners are so bored there that they no longer come. However M. Serpette, Prix de Rome in music, played some fine passages of the *Huguenots.* The massacre of Saint Bartholomew awakened in me the memory of other massacres.
 
-I am assured that I am going to have at the Museum a ferocious guard who will have to be won over with gold. A photographer, who possesses a negative of the Melozzo fresco, asks me twenty francs to let me make a print from it; one must indeed submit to that. It is not on that score that I shall make economies, and as I wish to make none either on my canvas, nor on my colors, nor on my food, in order not to fall ill, nor on Antonio's wages, who will nurse me well for that, I believe that my money is going to fly away. I write; decidedly I was wrong to say that my copy was being paid for too dearly.
+I was disappointed on seeing the life that is led at the Villa Medici. Certainly one can dream of nothing finer than that palace, with its gardens, its statues, its magnificent studios... There are there all the elements of a charming society; well, a thousand little regulations, interpreted in a narrow fashion, then the absolute want of mutual [p. 15] benevolence and of cordiality, the rivalries and the jealousies spoil everything.
 
-Madame Milliet to Paul
+I am assured that I am going to have at the Museum a ferocious keeper whom I shall have to win over at a price in gold. A photographer, who possesses a negative after Melozzo's fresco, asks me twenty francs to pull me a print from it; one must needs go through with it. It is not on that that I shall make economies, and as I want to make none either on my canvas, or on my colors, or on my food, so as not to fall ill, or on the wages of Antonio, who has cared for me too well for that, I believe that my money is going to run off rather quickly; decidedly I was wrong to say that my copy was being paid too dear.
 
-*Paris, 5 June 72.*
+*Madame Milliet to Paul*
 
-… It is now two days that we have been going to the Louvre; we stay there from ten o'clock until four o'clock. M. Bourdon is very flattered by the cordiality of your welcome toward him, and he will make good use of it with the minister. Louise (1) is taking a true interest in her work. I believe he is an excellent teacher, but very despotic. He is a fanatic for gray; he claims that all the old masters prepared their pictures in grisaille.
+Paris, June 2, 72.
 
-*6 June.*
+... It is now two days that we have been going to the Louvre; we stay there from ten o'clock until four o'clock. M. Bourdon is very flattered by the confidence that we show him and takes a genuine interest in Louise. I believe that he is an excellent teacher, but very despotic. He is a fanatic for gray; he claims that all the old masters prepared their paintings in grisaille.
 
-It is on Saturday that Nicole is to marry; we shall go to the temple of the rue Saint-Honoré, to attend the ceremony. I do not know whether they will go to settle at Geneva. Nicole already has here a rather fine position, secure, but not very lucrative. (1)
+June 6.
 
-Paul to his mother
+It is on Saturday that Nicole is getting married; we shall go to the temple of the rue Saint-Honoré, to attend the ceremony. I do not know whether they will go and settle in Geneva. Nicole already has here a rather fine position, secure, but not very lucrative. (1)
 
-*Rome, 8 June 1872.*
+[footnote: (1) Professor at the École des Hautes Études.]
 
-Vexations follow upon vexations, and I do not foresee the moment when I shall be able to begin the Melozzo. I have only just learned that I have obtained my entry card for the Vatican Museum. At last, I have seen my Melozzo; it is a very fine painting, but in a deplorable state of preservation; the painting has been removed from a wall and badly re-glued onto canvas, it is falling to pieces. I must not think of making a tracing; were I offered permission for it, I would not risk it. The picture is placed between two windows, in such a way that it is very difficult to see. Formerly, one could make it turn on pulleys, in order to bring it into good light, but this dangerous moving is no longer permitted. I am going to write to M. de Bourgoin. I hope he will obtain for me from Cardinal Antonelli this permission. The guard of the Museum has given me the measurements of the fresco, but in Roman palms.
+*Paul to his mother*
 
-(1) Professor at the École des Hautes Études.
+Rome, June 8, 1872.
 
-Louise Milliet to Paul
+Troubles succeed troubles, and I do not foresee the moment when I shall be able to begin my copy. It was only yesterday that I obtained my entry card for the Museum of the Vatican. At last, I have seen my Melozzo; it is a very fine fresco, but in a deplorable state of preservation: the [p. 16] painting was lifted from a wall and badly glued again on canvas, it is falling to pieces. One must not think of making a tracing; if the permission for it were offered me I would not risk it. The picture is placed between two windows, in such a way that it is very difficult to see it. Formerly, one could make it turn on hinges, in order to bring it into good light, but this dangerous shifting is no longer allowed. I am going to write to M. de Bourgoin. I hope that he will obtain this permission for me from Cardinal Antonelli. The keeper of the Museum gave me the measurements of the fresco, but in Roman palms.
 
-*Paris, 10 June 72.*
+*Louise Milliet to Paul*
 
-We went on Saturday to Nicole's wedding. How a Protestant wedding is finer than a Catholic wedding, where one must always have one's hand in one's pocket for the offering, and where they make all sorts of ridiculous antics! The pastor, without being very eloquent, spoke in a truly touching manner. No paltry prayers in Latin, but an improvisation, in which he said things sensible and just; it had something familiar and fraternal about it; everyone was moved. He told them to love each other, that there is nothing finer than two young people who unite, and so on, and so on. It is not at all like J. B.'s wedding. Then he gave both of them a handshake and made them a gift of a Bible.
+Paris, June 10, 72.
 
-Paul M. to his father
+We went on Saturday to Nicole's wedding. How much finer a Protestant wedding is than a Catholic wedding, where one must always have one's hand in one's pocket for collections, and where they make all sorts of ridiculous grimaces! The pastor, without being very eloquent, spoke in a truly touching manner. No prayers gabbled in Latin, but an improvisation, in which he said sensible and just things; it had something familiar and fraternal about it; everybody was moved. He told them to love one another, that there is nothing finer than two young people who are united, etc., etc. It is not a priest who would say such things. Then he gave them both a handshake and made them a present of a Bible.
 
-*Rome, 12 June 72.*
+*Paul M. to his father*
 
-The troubles continue. I have not yet obtained permission to make my copy the size of the original. I have written for that to the Ambassador of France, I have written to Monseigneur Antonelli, I shall write if need be to M. Charles Blanc, to M. Jules Simon, to M. Thiers, I shall write to the pope, and to the devil, but I shall indeed have to bring it off. What is painful to me is to be forced to call myself the "very obedient servant" of all these most illustrious Excellencies, whom I do not, however, respect much. I know well that these consecrated formulas no longer mean anything; no matter, it is vexing.
+Rome, June 12, 72.
 
-Paul M. to his mother
+The difficulties continue. I have not yet obtained the permission to make my copy of the size of the original. I wrote for it to the Ambassador of France, I wrote to Monseigneur Antonelli, I shall write if need be to M. Charles Blanc, to M. Jules Simon, to M. Thiers, I shall write to the pope and to the devil, but I must needs get to the end of it. What is painful to me, is to be forced to call myself the "very obedient servant" of all these most illustrious Excellencies, [p. 17] whom I nevertheless do not respect very much. I know well that these consecrated formulas no longer mean anything; all the same, it is vexing.
 
-*14 June 72.*
+*Paul M. to his mother*
 
-A monthly dinner brings together the French artists with a few of the Prix de Rome. I found there young men whom I had known at the École des Beaux-Arts: Merson, Mercié, Tony Noël, Joseph Blanc, Jules Machard, etc.
+June 14, 72.
 
-The two newspapers that I am sending you are going to be devoured with thirst in the lair of the Hippopotamus. I am perhaps the only person in Rome who receives papers of every advanced opinion. The artists I meet here imagine that most of them are republicans, and they no doubt have dispositions to become so, but they care precious little about politics. Some of them remained in Rome during the war, that says it all.
+A monthly dinner brings together the French artists with some Prix de Rome. I have found again there young men whom I had known at the École des Beaux-Arts: Merson, Mercié, Tony Noël, Joseph Blanc, Jules Machard, etc...
 
-I believe that the new military law will have good effects, as a transition, and while we wait for something better, but I hope that M. Thiers will not collapse everything for us; when he says that he wants peace for as long as possible, he ought to have but one aim, to put us rapidly in a state to retake Alsace and Lorraine. I care little about the billions, but France has sold Frenchmen, I cannot resign myself to this infamy; it does no honor to one who would deliver his daughter to brigands to save his own life. I know well that it was difficult to continue the struggle; it is none the less a great cowardice, and our country must be quite unconscious not to prefer death. I believe, moreover, that the Germans would not have resisted a supreme effort of the entire nation. I do not at all share M. Thiers's view, I do not believe that the armed nation is an empty word, it is for me a great and fine idea, the only means of avoiding civil wars and coups d'état. The suppression of standing armies is for the Republic a question of principle, a question of social morality. Does Switzerland not give us the example to follow?
+The two newspapers that you sent me are going to be devoured this evening in the den of the Hippopotamus. I am perhaps the only person in Rome who receives a newspaper of advanced opinions. The artists whom I meet here imagine for the most part that they are republicans, and they have no doubt dispositions to become so, but they hardly concern themselves with politics. Some of them stayed in Rome during the war, that is saying everything.
 
-I thank my uncle for the revolver he made me a gift of. I hope I shall have no occasion to use it, but in certain cases an arm may not be useless, were it only to scoff at intimidation. A few days ago, Lematte, Prix de Rome, was going toward ten o'clock in the morning to Saint-John-Lateran — the church and the palace are within the fortifications, but at the end of a long deserted avenue. — He was stopped by four or five men, who took from him his watch and his purse. The police recovered only the watch. For the rest, such occurrences are becoming rarer and rarer; Rome is making progress in every respect.
+I believe that the new military law will have good effects, as a transition and while waiting for better, but I hope that M. Thiers is lying brazenly, when he says that he wants peace "as long as possible," he ought to have only one aim, to put us rapidly in a condition to take back Alsace and Lorraine. I hardly care about the milliards, but France sold some Frenchmen; I cannot resign myself to that infamy; it has on me the effect of a mother who would hand over her daughter to brigands to have her own life spared. I know well that it was difficult to continue the struggle; it is nonetheless a great cowardice, and our country must indeed be very low not to have preferred death. I believe besides that the Germans would not have resisted a supreme effort of the whole nation. I in no way share the opinion of M. Thiers, I do not believe that *the nation in arms* is an empty word, it is for me a great and fine idea, the only means of avoiding civil wars and coups d'état. The suppression of standing armies is for the Republic a question of principles, a question of social morality. Does not Switzerland give us the example to follow?
 
-In the morning, from six o'clock on, I draw at the Academy from the living model. In the evening, one does not dine at regular hours, but only after sunset; it is rather late in this season.
+I thank my uncle for the revolver of which he made me [p. 18] a present. I hope not to have occasion to use it, but in certain cases, a weapon may be not useless, were it only as a means of intimidation. A few days ago, Lematte, Prix de Rome, was going off toward ten o'clock in the morning to Saint John Lateran — the church and the palace are within the fortifications, but at the end of a long deserted avenue. — He was stopped by four or five men, who took his watch and his purse. The police recovered only the watch. For the rest such occurrences are becoming rarer and rarer; Rome is in progress in all respects.
 
-One forms a fine idea of the press here. The most advanced newspapers and those that are devoted to the pope agree in insulting the ministers and the government. They are going to let it be said, and they are quite right. What is more serious is that the workers are beginning to organize. A great association has just been founded at Ancona. It is an irresistible movement which no people will escape, because it is legitimate and because it will succeed; it will be a great good, provided that the aim is not overshot and that the stupid resistance of the employers does not bring about ruins.
+In the morning, from six o'clock, I draw at the Academy from the living model. In the evening, one does not dine at regular hours, but only after sunset; it is a little late in this season.
 
-Paul to his mother
+There is here a great liberty of the press. The most advanced newspapers and those that are devoted to the pope agree in insulting the ministers and the government. They are allowed to talk, and quite rightly. What is more serious is that the workmen are beginning to organize. A great association has just been founded at Ancona. It is an irresistible movement from which no people will escape, because it is legitimate and ripe. If it succeeds, it will be a great good, provided that the aim is not overshot and that the stupid resistance of the employers does not bring about excesses.
 
-*19 June 72.*
+*Paul to his mother*
 
-The articles of Louis Blanc in the *Rappel* pleased me greatly. I find that the radicals are truly very reasonable and very moderate people; that is what makes their strength. The result of the elections is certainly good, and the votes of the army are of good augury.
+June 19, 72.
 
-I have at last obtained permission to make my copy the size of the original and to turn the frame on its hinges. These are exceptional favors. If Monsignor Antonelli knew to what unbeliever he is granting them, I should not come out of the Vatican alive and the poison of the Borgias would season my macaroni.
+The articles of Louis Blanc in the *Rappel* pleased me very much. I find that the radicals are truly very reasonable and very moderate people; that is what makes their strength. The result of the elections and above all the votes of the army are of good augury.
 
-It is a very curious thing to see, this residence of the pope. Here are well-preserved antiquities! Imagine a palace which is a city, a whole world separated from the world, and which remains such as it was several centuries ago. The costumes are magnificent: lansquenets in harness, graceful little pages, purple-clad cardinals, violet bishops, everywhere silk, moiré, and velvet, the grooms themselves are clothed in crimson satin. I saw all that the other day from the top of a gallery; the ceremony was superb: Pius IX was crossing the Loggias of Raphael in the midst of an enormous crowd of fervent devotees, hastened thither to pay him homage. His Holiness walked very briskly, blessing to the right, blessing to the left with the greatest activity, it was a veritable shower of blessings. People knelt as he passed, they kissed the trace of his steps, the old dowagers waved their handkerchiefs with frenzied cries: *Viva il Papa-Re!*
+I have at last obtained the permission to make my copy of the size of the original and to have the frame turned on its hinges. Those are exceptional favors. If Mgr. Antonelli knew to what a miscreant he is granting them, I would not get out of the Vatican alive and the poison of the Borgias would season my macaroni.
 
-Sincere feelings have such resonance that this ridiculous spectacle seemed to me almost touching. Poor Pius IX looks like a decent fellow; he really believes himself a prisoner in the Vatican and never goes out of it. In fact, if he were to walk about in the city, there would perhaps be demonstrations for and against him, which would bring about disturbances.
+[p. 19] It is a very curious thing to see that residence of the pope. There are antiquities well preserved! Picture to yourself a palace that is a city, a whole world separated from the world, and that has remained such as it was several centuries ago. The costumes are magnificent: motley lansquenets, graceful little pages, cardinals in crimson, bishops in violet, everywhere silk, moiré and velvet, the grooms themselves are clad in crimson satin. I saw all that the other day from the top of a gallery; the ceremony was superb: Pius IX was crossing the Loggias of Raphael in the midst of an enormous crowd of fervent devotees, who had hastened to pay him homage. His Holiness was walking very jauntily, blessing on the right, blessing on the left with the greatest activity, it was a veritable rain of benedictions. They knelt on his passage, they kissed the trace of his steps, the old dowagers waved their handkerchiefs with frenzied cries: *Viva il Papa-Re!*
 
-Alix Payen to Paul
+Sincere feelings have such a reverberation that this ridiculous spectacle appeared to me almost touching. Poor Pius IX has the look of a good man; he really believes himself a prisoner in the Vatican and never comes out of it. In fact, if he walked about in the city, there would perhaps be demonstrations for and against him, which would bring on disturbances.
 
-*Paris, 19 June 72.*
+*Alix Payen to Paul*
 
-Truly you are very kind to write to us so regularly, your letters give us great pleasure…
+Paris, June 19, 72.
 
-Imagine that a few days ago I was coloring at the Luxembourg a photograph after Amaury Duval; an English lady, followed by a family such as the English alone have, jabbered to me a few unintelligible words in French; I answered her in English, and there she was asking me the price of my watercolor. At first I said I did not know and then I answered 70 francs, without thinking what I was saying, exactly as I would have said 100 sous. At once a gentleman ordered from me a second copy at the same price. But, as soon as they had left, it was a real comedy: the painters, men and women, came running to ask me first to serve them as interpreter, then they wanted to know how much I had sold my watercolor for. When I had satisfied their curiosity, there was a hurrah of disapproval. An old gentleman went so far as to say that it was stupid thus to spoil the trade. Madame Lemée said that they ought to be sold for 50 francs. — This morning I delivered my first watercolor to the Englishwoman and she ordered two others from me, but at 60 francs. You see that this is enough to give me hope. If you knew what my joy was, in the evening when I came home, to tell my mother of my success. I laughed all by myself; they could tell me as much as they liked that I had made a poor bargain, I was content all the same.
+In truth you are very nice to write to us so regularly, your letters give us great pleasure...
 
-— I go every other day to Nadar's, but since I entered there I have received only 5 francs so far. I am beginning to lose patience. — I speak only of myself, but I know that you take an interest in what I do; your advice is often lacking.
+Just imagine that a few days ago I was coloring at the Luxembourg a photograph after Amaury Duval; an English lady, followed by a family such as the English alone have, jabbers to me in French some unintelligible words; I answer her in English, and there she is asking me the price of my watercolor. I was so dumbfounded that I answered 10 francs, without thinking of what I was saying, absolutely as I would have said ten sous. At once a gentleman orders from me a second copy of it at the same price. But, as soon as they were gone, it was a real comedy: [p. 20] the painters men and women ran up to ask me first to serve them as interpreter, then they wanted to know for how much I had sold my watercolor. When I had satisfied their curiosity, there was a hurrah of reprobation. An old gentleman went so far as to say that it was stupid to spoil the trade like that. Madame Lemée says that they ought to have been sold at 50 francs. — I delivered my watercolor this morning; the Englishwoman has ordered two others from me, but at 20 francs. You see that it is enough to give me hope. If you knew what my joy was, in the evening on coming home, to tell my mother of my success. I laughed over it all by myself; in vain did they tell me that I had made a rotten bargain, I was pleased all the same. — I go every other day to Nadar's, but since I entered there I have as yet received only 5 francs. I am beginning to lose patience. — I am speaking to you only of myself, but I know that you take an interest in what I do; I often miss your advice.
 
-I have still to tell you a story which could have unfortunate consequences for that good M. Aubry: He left on the 11th, as a Cabinet courier, for Vienna. Now, the newspapers write that on that date a Cabinet courier, coming from Paris and going to Vienna, was stopped at the station of Strasbourg by a band of customs officers who had opted for German nationality. The Frenchman could not contain his indignation, and as a cry escaped his lips a German officer dealt him a blow with his fist; the others joined in and the poor man rolled on the pavement, all bruised. During this time the train departed, carrying off his dispatches, but not the man who was charged with them. At last they allow him to take the following train, but on condition that he will return in three days to constitute himself a prisoner.
+I have also to tell you a story that might have for that good M. Aubry unfortunate consequences: He left on the 11th, as a Cabinet courier, for Vienna. Now, the newspapers write that on that date a Cabinet courier, coming from Paris and going to Vienna, met at the station of Strasbourg a band of zouaves who had opted for German nationality. The Frenchman cannot contain his indignation and insults them. At once a German officer sends him a blow of the fist; the others join in and the unfortunate man rolls on the sidewalk, all bruised. Meanwhile the train leaves again, carrying off the dispatches, but not the man who was in charge of them. At last he is allowed to take the next train, but on condition that he will come back in three days to give himself up as a prisoner.
 
-Madame Aubry has received from her husband neither letter nor telegram, but the dates and destinations are indeed those of his journey. Perhaps, to give satisfaction to the Prussians, they will be forced to dismiss him. It is a very serious matter to have abandoned one's dispatches. I should truly be very sorry if this turned out badly; they are such excellent people! they have shown me so much affection that I love them with all my heart.
+Madame Aubry has received from her husband neither letter nor telegram, but the dates and destinations are indeed those of his journey. Perhaps, to give satisfaction to the Prussians, they will be forced to dismiss him. It is very grave to have abandoned his dispatches. I would be truly distressed that it should turn out badly; they are such excellent people! they have shown me so much affection, that I love them with all my heart.
 
-Take good care of yourself and, if you felt yourself becoming a little ill, write to me, I would come very quickly to nurse you. — Mama is anxious to know whether the canvas she is sending you will please you. Farewell, my darling, I embrace you. Your sister who loves you.
+[p. 21] Take good care of yourself and, if you felt yourself becoming a little ill, write to me, I would go very quickly to nurse you. — Mama is anxious to know whether the canvas that she is sending you will please you.
 
-ALIX.
+Farewell, my darling, I embrace you. Your sister who loves you.
 
-Félix Milliet to his son Paul
+Alix
 
-*La Colonie, 20 June 72.*
+*Félix Milliet to his son Paul*
 
-… I read in a newspaper that the administration's purchases at the Salon are about finished. There is talk of 500,000 francs, of which one portion goes for sculpture and the three others for painting. (1)
+The Colony, June 20, 72.
 
-The *Rappel* announces three republican elections; this proves that the democratic spirit is gaining ground. I understand that, alongside art, political preoccupations find their place in your mind. It could not be otherwise in our epoch of struggle, of transition, and of renewal. It is, moreover, a necessity and a duty. There would be a misunderstood egoism in losing interest in the general life, and it is an impossible thing, when one has generous ideas and when one understands the great law of solidarity.
+... I read in a newspaper that the purchases of the administration at the Salon are nearly finished. They speak of 400,000 francs, of which a quarter for sculpture and the three others for painting. (1)
 
-As for me, I lead here a rather useless life, it is true, but at least an occupied one; some little literature, some gardening, to which must be joined painting, with which I occupy myself every day for a few hours, there is my existence.
+[footnote: (1) *Le duc d'Enghien* by Jean-Paul Laurens bought for 3,000 francs. — *Le Sommeil* by de Gironde, 3,500 francs. — *L'Enlèvement du Palladium* by Joseph Blanc, 6,000 francs. — *Le Porteur de mauvaises nouvelles* by Leconte du Nouy, 3,000 francs. — *Daphnis et Chloé* by Français, 10,000 francs. — *Le Spectacle de la folie humaine* by Glaise, 7,000 francs. — *La Veuve du martyr* by Becker, 6,000 francs. — *L'heure de la marée* by Pierre Billet, 4,500 francs. — *Le Soir d'hiver* by Emile Breton, 4,000 francs.]
 
-(1) *The Duc d'Enghien* by Jean-Paul Laurens, bought for 8,000 francs. — *The Sleep of the Wallflower*, 3,500 francs. — *The Abduction of the Palladium* by Joseph Blanc, 6,000 francs. — *The Bearer of Bad News* by Locanto de Nozy, 3,000 francs. — *Daphnis and Chloe* by François Laurenz, 10,000 francs. — *The Spectacle of Human Folly* by Glaize, 7,000 francs. — *The Death of the Virgin* by Becker, 6,000 francs. — *The Hour of the Tide* by Pierre Billet, 3,500 francs. — *Winter Evening* by Émile Breton, 4,000 francs.
+The *Rappel* announces three republican elections; that proves that the democratic spirit is gaining ground. I understand that beside art political preoccupations find their place in your mind. It could not be otherwise in our epoch of struggle, of transition and of renovation. It is moreover a necessity and a duty. There would be an ill-understood selfishness in taking no interest in the general life, and it is an impossible thing, when one has generous ideas and when one understands the great law of solidarity.
 
-Paul M. to his mother
+As for me, I lead here a rather useless life, it is true, but after all an occupied one: some little literature, some gardening, to which must be added painting, with which I occupy myself every day for a few hours, there is my existence.
 
-*25 June 72.*
+*Paul M. to his mother*
 
-The new masters of Rome have carried out useful reforms; there is progress in activity and cleanliness, but they will have great difficulty in conquering the traditional apathy and in resurrecting the city of the emperors. Bad taste unfortunately plays a large part in the changes. In cleaning all the ruins, they have dusted them, washed them, scraped them, scoured them; not a blade of grass nor of moss left. It is better for their preservation, but the majesty of the ages is going away. What seems here of a deplorable taste is the invasion of the English garden; little cast-iron railings well polished, little artificial rocks very neat. Built at very diverse epochs, the monuments of Rome are not all of the best style; but the most baroque among them have such an amplitude that the modern constructions appear beside them cramped and mean. In their rage for cleanliness, the Romans will end, I believe, by whitewashing the antique marbles and the frescoes of the old masters. That would still be better than to repaint them, under the pretext of retouching them.
+June 24, 72.
 
-Where cleanliness would be quite in its place is in the restaurants; until now, no one complains of any, in this respect. The culinary art has remained very primitive; sauces are unknown and fried potatoes have been presented to me here as a great luxury, reserved for foreigners of distinction; in compensation we eat newborn kid, pigeons with flowers, and ewe's milk cheese.
+The new masters of Rome have made useful reforms; there is progress in activity and cleanliness, but they will have great trouble in overcoming the traditional apathy and in raising up the city of the dead. Bad taste enters [p. 22] unhappily for a large part into the changes. All the ruins have been cleaned, they have been dusted, washed, scraped, furbished; no longer a blade of grass or of moss. That is better for their preservation, but the majesty of times is going away. What seems here of a deplorable taste, is the invasion of the English garden: little cast-iron railings very shiny, little artificial rocks very neat. Built at very diverse epochs, the monuments of Rome are not all of the best style; but the most baroque themselves preserve such an amplitude that modern constructions appear beside them skimped and mean. In their rage for cleanliness, the Romans will end, I believe, by whitewashing the antique marbles and the frescoes of the old masters. That would be still better than repainting them, under pretext of retouching them.
 
-In spite of the Piedmontese, Rome will for a long time still remain picturesque. We were a thousand right at the top of the Colosseum in the moonlight; it was of a poetry full of severe gravity, of an imposing grandeur truly worthy of the Roman people.
+Where cleanliness would be quite in its place, is in the restaurants; so far, no one complains of any excess in that respect. The culinary art has remained very primitive; jams are unknown and potatoes fried in butter pass here for a great luxury, reserved for foreigners of distinction; in return we eat newborn kid, fried octopus and buffalo cheese.
 
-Lying on the high stairs of the Capitol and of the Ara Coeli, nobly draped in their cloaks, slept groups of peasants who come to spend the night there to flee the malaria. It put me in mind of the time of the siege.
+In spite of the Piedmontese, Rome will remain picturesque for a long time yet. We went up to the very top of the Colosseum by moonlight; it was of a poetry full of severe gravity, of an imposing grandeur truly worthy of the Roman people.
+
+Lying on the high stairways of the Capitol and of the Ara Cœli, nobly draped in their cloaks, slept groups of peasants who come there to spend the night to flee the malaria. That reminded me of the time of the siege.
 
 #### 2
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Rome, 3 July 72.*
+Rome, July 3, 72.
 
-At last, all is ready and I begin tomorrow. My great stretched canvas is superb and frightening. I have a brand-new carpet — an old one would have sufficed me — and an enormous step-stool, a heavy rickety contraption, hardly convenient to move about. They have turned my Melozzo toward the light and, now that it is well lit, I find it admirable; it is the finest piece in the whole gallery — note that one sees there Raphael's Transfiguration. — Unfortunately the canvas onto which the fresco has been transferred is worthless; they are trying to restore it by gluing behind it several other canvases, then boards to prevent oscillations. Provided they do not risk making the painting fall!
+At last, all is ready and I begin tomorrow. My big stretched canvas is superb and frightening. I have a carpet quite [p. 23] new, — an old one would have been enough for me, — and an enormous stepladder, a heavy rickety machine, not very convenient to move. They have turned my Melozzo toward the light and, now that it is well lit, I find it admirable; it is the finest piece of the whole gallery, — note that one sees there the *Transfiguration* of Raphael. — Unhappily the canvas onto which the fresco was transferred is worth nothing, they are trying to restore it by gluing behind it several other canvases, then boards to prevent the oscillations. Provided that they do not take it into their heads to retouch the painting!
 
-Mercié has just been decorated with the Legion of Honor for his *David*. He is, I believe, the first pensioner to have received this distinction. He is only 26 years old and it is the first time he has exhibited.
+Mercié has just been decorated with the Legion of Honor for his *David.* He is, I believe, the first pensioner who has received this distinction. He is only 26 and it is the first time that he exhibits.
 
-Enjoy yourselves well at La Colonie and do not entirely forget your poor Melozzo the Second.
+Enjoy yourselves well at the Colony and do not altogether forget your poor Melozzo the second.
 
-Paul M. to his sister Alix
+*Paul M. to his sister Alix*
 
-*Rome, 10 July 72.*
+Rome, July 10, 72.
 
-… Almost all the pensioners of the Villa Medici are behind this year with their submissions. Mercié is working on an admirable group: Glory carrying off a dying young man.
+... Almost all the pensioners of the Villa Medici are late this year with their *envois.* Mercié is working on an admirable group: Glory carrying off a dying young man.
 
-I have made the acquaintance of a very distinguished artist, an American sculptor named Saint-Gaudens, and I am happy to find someone with whom I agree in politics, that is rare. He leaves unfortunately in a few days, but will return next winter.
+I have made the acquaintance of a very distinguished artist, an American sculptor named Saint-Gaudens, and I am happy to find someone with whom I am in agreement in politics, it is rare. He is leaving unhappily in a few days, but will come back next winter.
 
-I saw at Blanc's a very well-made book that I am going to try to procure for myself; it is a true history of the Commune. The author, whose name I forget, is one who borrowed all his documents from reactionary newspapers. By thus assembling what they admit, he has formed the most overwhelming bill of indictment.
+I saw at Blanc's a very well made book that I am going to try to procure, it is a true history of the Commune. The author, whose name I do not know, had the happy idea of borrowing all his documents from reactionary newspapers. By bringing together thus what they admit, he has formed the most crushing indictment.
 
-The monarchists are stirring a great deal; they are powerless, but what harm they do nonetheless to France, and how culpable they are at such a moment!
+The monarchists are bestirring themselves a great deal; they are powerless, but yet what harm they do to France, and how guilty they are at such a moment!
 
-Here the clerical party is bestirring itself and is deciding to abandon its system of abstention. It is going to take part in the next elections and will get a few of its candidates through, by using the petty honest means of which the clericals are accustomed.
+[p. 24] Here the clerical party is stirring and is deciding to come out of its system of abstention. It is going to take part in the coming elections and will get some of its candidates in, by using the little honest means that those people are accustomed to.
 
-I have an idea that you are all this evening at La Colonie; think there of me as I have thought of you.
+I have an idea that you are all this evening at the Colony, think of me as I think of you.
 
-J. Nicole to Paul M.
+*J. Nicole to Paul M.*
 
-*Vernou-sur-Brenne, Tuesday 2 July 1872.*
+Vernou-sur-Brenne, Tuesday July 2, 1872.
 
-The moment to leave for the country came immediately after my marriage. Scarcely moved in, I had to move out fifty leagues from Paris and install myself in a grotto, the most romantic, the most charming, but not the most accessible nor the most practical of dwellings.
+The moment to leave for the country came immediately after my wedding. Hardly moved in, I had to move out to fifty leagues from Paris and settle in a *grotto,* the most romantic, the most charming, but not the most accessible nor the most practical of habitations.
 
-… I inhabit, or rather we inhabit, one of the best grottoes of Touraine, a primitive country of which
+... I live, or rather we live in one of the best *grottoes* of Touraine, a primitive country where
 
-The inhabitant knows neither lime nor plaster,
-But in the rock that he hews for his bed
-Each one knows how to carve his lodging with his own hand.
+The inhabitant knows neither lime nor plaster,  
+But in the rock which yields and is easily cut  
+Each knows how to carve his dwelling with his hand.
 
-As for me, thank God, I found my lodging already carved, a discovery to which, I confess, I was not insensible. It is a magnificent cavern crowned on the outside with a thick garland of ivy, wild cherry trees, and acacias; something quite perfectly set down so as to make an enchanted spot; one would say the beginning of a fairy tale. Within, vaulted rooms, a bedroom and a kitchen joined by a long mysterious gallery. The whole very comfortable, moreover, and sufficiently clean; we have a piano. In short it is a dream, and when I see myself in the rock, surrounded by my books, with my little fairy who comes and goes in her picturesque domain, I ask myself whether it is indeed I who am there.
+As for me, thank God, I found my dwelling already carved, a discovery to which I confess that I was not insensible. It is a magnificent cavern crowned on the outside with a thick garland of ivy, of wild cherry trees and of acacias; something perfectly successful in the way of an enchanted door; one would say the beginning of a fairy tale. Inside, vaulted rooms, a bedroom and a kitchen joined by a long mysterious gallery. The whole very comfortable moreover and sufficiently civilized: we have a piano. In short it is a dream, and when I see myself under this rock, surrounded by my books, with my pretty fairy who comes and goes in her picturesque domain, I ask myself whether it is really I who am there. And that pretty country of Touraine, so graceful, so full of finesse! Certainly had anyone foretold me six months ago what I have before my eyes, I would have believed in it as much as in the infallibility of the pope!
 
-… I hope that you are entirely recovered and that this impression of sadness and of quasi-abandonment which afflicts one so strongly far from one's family has somewhat dissipated for you…
+[p. 25] ... I hope that you are entirely recovered and that that impression of sadness and of quasi-abandonment which tries you so hard far from the family, has in part been dispelled for you...
 
-Allow me to stop there. I must go and draw water from our well: a water of a delicious freshness, but with an abundance of spiders less charming. Be that as it may, it is I who draw it. Farewell, dear friend.
+Allow me to stop there. I must go and draw water from our well: a water of a delicious coolness, but with an abundance of spiders less charming. However that may be, it is I who draw it.
 
-Louise Milliet to Paul
+Farewell, dear friend.
 
-*Paris, 10 July 1872.*
+*Louise Milliet to Paul*
 
-Alix dined yesterday at Madame Aubry's, whose husband, released from prison, has come back to us fat and plump. The restaurateur to whom he had applied had real feasts prepared for him; he might protest as much as he liked, they brought him heaps of good things; and all that was very cheap. The population, excited by M. Aubry's words, fell upon the zouaves. Two of them were obliged to enter the hospital. M. Aubry has not lost his place and his comrades have just given him an ovation.
+Paris, July 10, 1872.
 
-At the Louvre I have resumed M. Bourdon's lessons. M. Gleyre proposes to him to make a journey to Italy with him; he is very flattered by it. I have begun to lay in the planes on my painting, but it is more difficult than I thought. My grisaille was not dry enough. — While M. Bourdon was correcting me, a priest came to talk painting with him and to speak to him of the role of the artist; he too admires his method greatly. Between them the two of them ran down Courbet, first as a painter, then as a political man. They said a thousand horrors against the Commune, the Republic, the republicans, against Thiers and against Gambetta, of whom they made me atrociously afraid: Today, they said, it is war that runs in their heads. Honest people do not let themselves be led by scoundrels. Universal suffrage has caused all the harm; we would need a true government, a good king, anyone at all. And the good priest added with a honeyed air: We must sweep out all that rabble. It is quite charitable, quite Christian!
+Alix was dining yesterday at madame Aubry's, whose husband, out of prison, has come back to us big and fat. The restaurant keeper to whom he had applied had real feasts made for him; in vain did he protest, they brought him a heap of good things; and all that was very cheap. The population excited by M. Aubry's words fell upon the zouaves. Two of them were obliged to go into the hospital. M. Aubry has not lost his place and his comrades have just given him an ovation.
 
-Paul to J. Nicole
+At the Louvre I have resumed M. Bourdon's lessons. M. Gleyre proposes to him to make a journey with him in Italy; he is very flattered by it. I have begun the glazes on my painting, but it is more difficult than I thought. My grisaille was not dry enough. — While M. Bourdon was correcting me, a priest came to pay him compliments on his fine copy of the *Antiope;* he also admires his method very much. Between the two of them they tore Courbet to pieces, first as a painter then as a political man. They said a thousand horrors against the Commune, the Republic, the republicans, against Thiers and against Gambetta of whom they have an atrocious fear: Today, they were saying, it is the tail that leads the head. Decent people let themselves be directed by the rabble. Universal suffrage has caused all the harm; we should need a real government, a good king, no matter who. And the good priest added with a honeyed air: "All that rabble must be swept away." It is altogether charitable, altogether Christian!
 
-*Rome, 14 July 72.*
+[p. 26] *Paul to J. Nicole*
 
-I thank you for your kind letter. You know it, when one finds oneself far from one's own, one is more sensible still of a testimony of sympathy and of affection. I have had trouble acclimatizing myself here morally and physically. The soft heat that overwhelms us often makes me envy the freshness of your enchanted grotto.
+Rome, July 14, 72.
 
-Tired the first days and almost ill, I have not found again, before the masterpieces, the vivacity of impression of my first journey, that admiration without a reservation, that almost mystical enthusiasm, that sort of ecstasy, with a complete forgetting of space and of time. — The terrible things that I have seen have not stirred anything in me, but on the contrary they have so strongly seized me that they have left in me a deep trace. I cannot forget them. I do not wish to, moreover, for all these events have their consequences which break forth; how could it be permitted to give oneself wholly to the things of art, so long as France is not delivered, how not to feel oneself full of sadness and bitterness when cowards still pile up their assassinations. I am surrounded by people who adorn themselves with the fine name of moderates, because they love only very moderately justice and liberty; I am often astonished to find myself so isolated, in agreement with them in theory and so little so in practice. It is that, instead of conforming their acts to their principles, it is their ideas that they bend according to their conveniences or their interest. What they truly love above all is rest, tranquility; they would like to enjoy themselves in peace, and leave to others the care of public affairs; numerous is this party of indifference and of egoism; it does as much harm to the country as the maneuvers, though indeed very culpable, of the monarchists. — I have lost many of my old beliefs, but I am happy to feel that there remains to me still the idea of duty and the ardent love of humanity. It is a whole religion, and that suffices to fill a life. After many vexations of every sort, I have at last set myself to work. It is an excellent thing, a regularly occupied life; I find in it a great repose, a great calm of mind. Yet I already understand the difficulty, the impossibility even, of making a good copy. It is easy to imitate the exterior aspect of a picture; but every work of art is like a living being, it has a soul, a hidden, ungraspable side. — I have to copy a very fine work by Melozzo da Forli. He is a master still primitive, naïve, of the second period, that of the naturalists. His picture is not a poem of religion nor of philosophy like the frescoes of Giotto; no emotion, no expression of the passions, no action, no reverie; but a striking truthfulness. In this simple gathering of portraits, each personage has been studied separately and seems taken from life. It is a young art, still a little stiff and dry, but quite full of that sincerity of conscience. It is simple and strong. Drawing firm, broad already; the individual characters are accented with a vigor full of emotion. One believes one lives with those people, one knows them, one is going to speak to them; it is the revelation of an epoch. An excellent study, above all for me who live too much in dream.
+I thank you for your good letter. You know it, when one finds oneself far from one's own, one is still more sensible of a testimony of sympathy and of affection. I have had trouble in acclimatizing myself here morally and physically. The soft heat that weighs us down often makes me envy the coolness of your enchanted grotto.
 
-I speak to you of what surrounds me, but you know it, dear friend, I am happy in your happiness; you are worthy of it. I regard marriage as the accomplishment of the natural life, from which one has not the right to withdraw oneself, as a duty toward oneself and toward the normal social order of the world, toward the fatherland and toward immortal humanity. Yet I have not married. It is that on the other hand I have always considered love as a grave thing, and reciprocal union as a necessary condition for the union of the family. It is the most serious guarantee of the future. You have all that is needed to be happy, dear friend; receive for yourself and for Madame Nicole my congratulations and my wishes. Let me hope that your happiness will not make you entirely forget our old friendship.
+Tired the first days and almost ill, I did not find again either before the masterpieces the vivacity of impression of my first journey, that admiration without reservation, that almost mystical enthusiasm, that sort of ecstasy, with a complete forgetfulness of space and of time. — The terrible things that I have seen moved me so strongly that they have left in me a deep trace. I cannot forget them. I do not wish to besides, for all those events have their consequences which wait... How would it be permitted to give oneself wholly to the things of art, as long as France shall not be delivered, and how not feel oneself full of sadness and of bitterness when cowards still continue their murders. I am surrounded by people who adorn themselves with the fine name of moderates, because they love justice and liberty only very moderately; I am often astonished to find myself so much in agreement with them in theory and to be so little so in practice. It is that instead of conforming their acts to their principles, it is their ideas that they modify according to their convenience or their interest. What they seek above all, is repose, tranquillity; they would like to enjoy themselves in peace, and to leave to others the care of public affairs. It is numerous that party of indifference and of selfishness; it does as much harm to the country as the intrigues, however guilty, of the monarchists. — I have lost many of my old beliefs, but I am happy to feel that there still remains to me the idea of duty and the ardent love of humanity. It is a whole religion, and that suffices to fill a life.
 
-Paul M. to his mother
+After many troubles of every sort, I have at last set to work. It is an excellent thing a life [p. 27] regularly occupied; I find in it a great repose, a great calm of mind. Yet I understand well already the difficulty, the impossibility even of making a good copy. It is easy to imitate the outward aspect of a painting; but every work of art is like a living being, it has a soul, a hidden, ungraspable side. — I have to copy a very fine work of Melozzo da Forlì. He is a master still primitive, but of the second period, that of the naturalists. His painting is not a poem of religion nor of philosophy like the frescoes of Giotto; no emotion, no expression of the passions, no action, no reverie; but an arresting truth. In this simple gathering of portraits, each personage has been studied separately and seems little preoccupied with the others. It is a young art, still a little stiff and dry, but quite full of that sincerity which is conscience. It is simple and strong. Firm drawing, broad already; the individual characters are accentuated with a vigor full of elevation. One believes one is living with those people, one knows them, one is going to speak to them; it is the revelation of an epoch. An excellent study, above all for me who live too much in dreams.
 
-*Rome, 28 July 72.*
+I speak to you of what surrounds me, but you know it, dear friend, I am happy in your happiness; you are worthy of it. I consider marriage as the fulfillment of natural laws, from which one has not the right to withdraw oneself, as a duty toward oneself and above all as a social duty, toward the fatherland and immortal humanity. However I have not married. It is that on the other hand I have always considered love as a grave thing, and reciprocal love as a condition necessary to the union of the family. It is the most serious guarantee of the future. You have all that is needed to be happy, dear friend, receive for yourself and for madame Nicole my congratulations and my wishes. Let me hope that your happiness will not make you altogether forget our old friendship.
 
-You must absolutely all come to Rome. This journey would not only be a matter of pleasure; for Alix and for Louise, it would have a great usefulness. And then, you are not going to abandon me thus all alone for so long.
+*Paul M. to his mother*
 
-The heat is overwhelming, and I have my mind even more torpid than my body; whereas you, in that delicious Colonie, where it freezes in full summer, you enjoy a freshness that I envy; I spend my time watering my studio, and the water evaporates as fast, and I melt in torrents.
+Rome, July 28, 72.
 
-Every other day, with Mercié, Merson, Blanc, and a few other comrades, we take baths in the Tiber. The establishment, built of bamboo matting, is of a very oriental character. Merson is making a drawing of it for *Le Monde Illustré*, I believe.
+You must absolutely all come to Rome. This journey would not be only a matter of pleasure; [p. 28] for Alix and for Louise, it would have a great usefulness. And then, you are not going to abandon me like that all alone for so long.
 
-These baths are very agreeable, and they are claimed to have healthful virtues. The water of the Tiber is muddy and not very inviting, but this mud is mineral, charged with the juices of medicinal plants and, what is more, blessed. The urchins who play all naked on the sand resemble little animated bronzes; almost all of them would make superb models. The stock has kept itself finer here than among us. What a difference with our poor little Parisian water-rats! Write to me often, your letters do me even more good than the waters of the Tiber.
+The heat is overwhelming, and I have my mind still more benumbed than my body; while you, in that delicious Colony, where it freezes in the middle of summer, you enjoy a coolness that I envy; I spend my time in watering my studio, and the water evaporates as fast as I pour it.
 
-After the bath, we go to some *osteria* in the country, to eat macaroni and figs with ham. These little evenings are very gay, above all when we have Merson and the musician Maréchal. The other day, they mimed for us a little scene the funniest in the world: You believe perhaps that the saints, male and female, painted or sculpted in the churches, are grave and keep perfectly their grave and devout bearing. Not at all! It is only before the world. As soon as they find themselves at night without anyone watching them, they hasten to come out of that tiresome immobility, they jest, they gambol, they perform a thousand follies. But a noise is heard! Quick, to your places! They at once resume their hieratic pose and their beatific expression. Our saints must be hungry and they eat greedily, they sing rather risqué refrains; if the service makes itself awaited, if they take too long to fill the *fiaschi*, one of them gets angry and hurls the most abominable oaths. But the other saint very quickly takes the plate which serves as a halo and sticks it behind the head of his friend. The latter, recalled to propriety, at once resumes his devout grimace and raises his fingers to bless. Sometimes, in their clandestine amusements, the saints get confused; Saint Agnes takes the halo of Saint Polycarp and, if they have drunk a little too much, they wear their halos askew. All that followed by risky jests, but said with such verve that one laughs until one's sides ache. Only two grave professors from Constantinople, strayed into such mad company, remained dumbfounded and somewhat scandalized.
+Every other day, with Mercié, Merson, Blanc and some other comrades, we take baths in the Tiber. The establishment, built of bamboo matting, is of a very oriental character. Merson is making a drawing of it for the *Monde Illustré,* I believe.
 
-Madame Milliet to Paul
+These baths are very agreeable and it is claimed that they have marvelous virtues. The water of the Tiber is muddy and not very inviting, but that mud is mineral, laden with juices of medicinal plants and moreover blessed. The street boys who play quite naked on the sand resemble little living bronzes, almost all of them would make superb models. The stock has been preserved here finer than with us. What a difference from our poor Parisian frog ponds! Write to me often, your letters do me still more good than the waters of the Tiber.
 
-*La Colonie, 9 August 72.*
+After the bath, we go into some *osteria* in the country, to eat macaroni and figs with ham. These little evenings are very gay, above all when we have Merson and the musician Maréchal. The other day, they mimed for us a little scene the drollest in the world: You believe perhaps that the saints men and women painted or sculpted in the churches keep imperturbably their grave and devout bearing. Not at all! It is only before people. As soon as they find themselves alone and quite sure that no one is looking at them, they hasten to come out of that tiresome immobility, they jest, gambol, commit a thousand follies, play quoits with their halos, etc... But a noise is heard! Quick to your places! They at once take up again their hieratic pose and their beatific expression. Our saints drink hard and eat gluttonously, they sing [p. 29] rather free refrains; if the service is slow in coming, if they are too long in filling the *fiaschi,* one of them gets angry and hurls the most abominable oaths. But the other saint very quickly takes the plate that serves as a halo and claps it behind his friend's head. The latter, recalled to the proprieties, at once takes up again his devout grimace and raises his fingers to bless. Sometimes, in their clandestine amusements, the saints get mixed up; Saint Agnes takes the halo of Saint Polycarp and, if they have drunk a little too much, they wear their halo awry. All that mingled with risky jokes, but told with so much verve that one splits one's sides laughing. Alone two grave professors from Constantinople, gone astray in such mad company, remained astounded and somewhat scandalized.
 
-… We have this year an exceptional harvest, it is estimated at three billion more than an average year. We are in full harvest, and what a harvest! It is magnificent to see. — I read of the success of the imperial loan, it is prodigious! The enthusiasm was very great in Paris. There is France, the well-off and the timorous, rallied to the Republic. You know Thiers's saying: "We were in England, here we are passed over into America; let us try to maintain ourselves there."
+*Madame Milliet to Paul*
 
-I have just received your letter, dear child, give us your news quickly. You will do well to leave that dreadful city which I detest, since you are always ill there. Go and spend the end of the great heats at Bologna, at Florence, no matter where, the copy will last a little longer; never mind! Health before everything.
+The Colony, August 9, 72.
 
-Alix is taking to Goupil's photographs painted on albumen paper; it is much longer and uglier than on salted paper, but it is the fashion. I do not know whether she will manage to work for that firm; if she succeeds, she will be exploited, I see it in advance.
+... We have this year an exceptional harvest; it is valued at three milliards more than an average year. We are in full harvesttime, and what a harvest! It is magnificent to see. — You know the unhoped-for success of the loan; it is prodigious! The enthusiasm was very great in Paris. There are finance, the undecided and the timorous rallied to the Republic. You know Thiers's saying: "We were in England, here we are passed into America; let us try to stay there."
 
-Louise Milliet to Paul
+I have just received your letter, dear child, give us news of yourself quickly. You would do well to leave that dreadful city that I detest, since you are always ill there. Go and spend the end of the great heats at Bologna, at Florence, no matter where; your copy will last a little longer; so much the worse! Health before all.
 
-*La Colonie, 14 August 72.*
+Alix takes to Goupil's photographs painted on albumen paper; it is much longer and uglier than on salted paper, but it is the fashion. I do not know whether she will manage to work for that house; if she succeeds in it, she will be exploited, I see it in advance.
 
-I have just received your photographs after the portraits by Holbein; I thank you for them; it is so lifelike, so well drawn, then one sees that they must have been striking in their resemblance; I intend to copy them, that will teach me to do portraits in a broader and bolder way.
+[p. 30] *Louise Milliet to Paul*
 
-Madame Pape, her daughters, and Mademoiselle Gleyre are enjoying themselves greatly at La Colonie; they play bowls and even billiards. We go on walks and we gather mushrooms. Everything is fresh and green; this morning there was white frost! — Mama has us do French exercises, Ades, Auguste, and me. She dictates difficult words to us and gives us definitions of them. I am stronger than they are, except for the terms of physics and chemistry. We often give funny explanations.
+The Colony, August 14, 72.
 
-I read a little: mythology, *L'Année terrible*, *The Organization of Labor*, by Mathieu Briancourt, etc. In the afternoon I paint. I have begun the portrait of Jules; my grisaille is done, it is drying, but M. Bourdon wants, for the glazes, only Pozzuoli red and bitumen; that went well for a bronzed head, but my model is pale and fair.
+I have just received your photographs after the portraits of Holbein; I thank you for them; it is so living, so well drawn, then one sees that it must have been a striking likeness; I count on copying them, that will teach me to do portraits in a broader and bolder fashion.
 
-While Jules poses, I sometimes lecture him on morals; he has great need of it. He says that he is also weary of life, that he wants to enlist, and that he will seek the first occasion to get himself killed. I believe that it is very bad to be a boarder in a school. In Switzerland they are quite right; family life is necessary. In those schools they are like prisoners and work against their hearts; they are taught a great many things, but no one occupies himself with raising their souls; they are indifferent to politics, know nothing of it, do not read the newspapers; they are not accustomed to think. They do not say to themselves: I find this just and this bad, for such and such a reason; they set themselves to deciding a question without ever having reflected on it. When they have false ideas, it is very difficult to dissuade them, because they do not know how to reason; they have neither faith, nor principles, nor convictions, so that one does not know from where to begin, nor by what end to take them.
+Madame Pape, her daughters and mademoiselle Gleyre like it very much at the Colony; they play at bowls and even at billiards. We take walks and we gather mushrooms. Everything is fresh and green; this morning there was white frost! — Mama has us do exercises in French, Jules, Auguste and me. She dictates to us difficult words and we give definitions of them. I am stronger than they are, except for the terms of physics and of chemistry. We often give droll explanations.
 
-I have read the *Discourse on Method*, but I am not enchanted with it. Descartes always has the air of having discovered marvels and wants to prove everything mathematically, even the absurdities. I have copied a few passages that are good. I have read the introduction by Jules Simon to help myself understand, but there are many words I do not know, such as anthropomorphism, materiality, adventitious idea, adequate, etc. He compares things I do not understand with others I do not know, such as the doctrine of Spinoza. — However, Jules Simon makes quite a few criticisms of his dear Descartes, when, for example, he refuses to affirm the immortality of the soul. Descartes believed that the soul could direct the movements of the body, "more or less as a horseman directs his horse." He presents God "as acting according to laws." And there are things for which I do not know whether he is right, but there are others where I see perfectly well that he is wrong; for example when he says that animals are machines. In Plato, the discourses of Socrates to his disciples are otherwise logical, sensible, and simple than those of Descartes.
+I read a little: some mythology, *l'Année terrible, l'Organisation du Travail,* by Mathieu Briancourt, etc. In the afternoon I paint. I have begun Jules's portrait; my grisaille is done, it is drying, but M. Bourdon wants, for the glazes, only Pozzuoli red and bitumen; that did well for a bronzed head, but my model is pale and fair.
 
-We continue to play charades, but the actors are not in agreement. Madame Charlot and Madame Aubry love coarse farces; Mademoiselle Gleyre finds that there is nothing laughable in that. When Léon C… is here, the two bands can each do a charade, and we shall see who carries it off.
+While Jules is posing, I sometimes preach him a little morality, he has great need of it. He says that he has had enough of life, that he wants to enlist, and that he will seek the first occasion to get himself killed. I believe that it is very bad to be a boarder in a *collège.* In Switzerland they are quite right; family life is necessary. In these *collèges* they are like prisoners and work reluctantly; they are taught many things, but no one concerns himself with elevating their soul; they are indifferent to politics, know nothing of it, do not read newspapers; they are not accustomed to think. They read only their lesson, but do not meditate, do not say to themselves: I find this just and this bad, for such and such a reason; then at other times they [p. 31] start settling a question without ever having reflected on it. When they have false ideas, it is very difficult to dissuade them, because they do not know how to reason; they have neither faith, nor principles, nor convictions, so that one does not know where to start from, nor by which end to take them.
 
-Paul M. to his mother
+I have read the *Discourse on Method,* but I am not enchanted with it. Descartes always has the air of having discovered marvels and wants to prove everything mathematically, even absurdities. I have copied some passages that are good. I read the introduction of Jules Simon to help me to understand, but there are many words that I do not know, like anthropomorphism, entelechy, adventitious idea, Eleaticism, adequate, etc. He compares things that I do not understand with others that I do not know, like the doctrine of Spinoza. — However, Jules Simon makes a good many criticisms of your dear Descartes, when, for example, he refuses to affirm the immortality of the soul. Descartes believed that the soul could change the direction of the movements of the body, "nearly as a horseman directs his horse." He presents God "as acting according to laws," etc. There are things for which I do not know whether he is right, but there are others where I see perfectly that he is in the wrong; for example when he says that animals are machines. In Plato, the discourses of Socrates to his disciples are far more logical, sensible and simple than those of Descartes.
 
-*Rome, 18 August 72.*
+We continue to play charades, but the actors are not in agreement. Madame Charlot and madame Aubry like broad farces; mademoiselle Gleyre finds that there is nothing laughable in that. When Léon C... is here, the two bands will each play a charade, we shall see which will carry the day.
 
-The exhibition of the submissions from Rome will take place in a few days; after that, I shall leave with Joseph Blanc to make studies at Pompeii. The excursion trains for Naples are very cheap and the month of September is still dangerous at Rome because of the fevers. Everyone is ill this year and the Vatican is, they say, a veritable hospital. I received yesterday a kind and long letter from Louise with which I am enchanted. It contains, it is true, a few absurdities, and still more spelling mistakes, but I have pleasure in seeing in her this activity of mind. Humility is her least defect, if it is one, which I doubt moreover. She carries in all things the trenchant tone which is of her age, but that is a defect of which any intelligent person promptly corrects herself, and it does not frighten me at all.
+*Paul M. to his mother*
 
-I see that the charades have resumed their course at La Colonie and that, this year, they are complicated by rivalries of actresses. Two troupes at once! That promises you brilliant evenings. Louise ought no longer to content herself with mute roles; I hope she will accustom herself to speaking in public. As for her readings, she tells me that she is reading Plato!!! I suppose it is a matter of the fragments cited in the *Écho de la Sorbonne*; she is not of an age to read the complete Dialogues. Yet, if she insists greatly on it, she may begin with the *Apology of Socrates*, the *Crito*, and the *Phaedo*. As for Homer, the *Odyssey* is easier to understand than the *Iliad*; let her begin with that; and you may also give her to read a few lives of Plutarch, that of Pericles, for example.
+Rome, August 18, 72.
 
-I have paid my doctor at the rate of two francs a visit, and I am assured that I have been very generous. Consultations are here very cheap, but the doctors are in a frightful ignorance of all their science, and I have, moreover, no desire to be ill. — Instead of sending me money, you ought indeed to bring it to me yourselves. One gains at 7 fr. 50 per cent, that is worth the trouble. One would make the journey expressly.
+The exhibition of the *envois* of Rome will take place in a few days; after that, I shall leave with Joseph Blanc to make studies at Pompeii. The excursion trains for Naples are very cheap and the month of September is still dangerous [p. 32] in Rome because of the fevers. Everybody is ill this year and the Vatican is, they say, a veritable hospital.
+
+I received yesterday evening a good and long letter from Louise with which I am enchanted. It contains, it is true, some absurdities, and still more mistakes in spelling, but I take pleasure in seeing in her this activity of mind. Humility is her least fault, if it is one, which I believe besides. She brings to all things the cutting tone that belongs to her age, but that is a fault of which every intelligent person corrects himself promptly, and it does not frighten me.
+
+I see that the charades have resumed their course at the Colony and that, this year, they are complicated with rivalries of actresses. Two troupes at once! That promises you brilliant evenings. Louise ought no longer to content herself with silent parts, I hope that she will get accustomed to speaking in public. As for her readings, she tells me that she is reading Plato!!! I suppose that it is a question of the fragments quoted in the *Echo de la Sorbonne;* she is not of an age to read the complete dialogues. Yet, if she is very set on it, she can begin with *the Apology of Socrates, the Crito* and *the Phaedo.* As for Homer, *the Odyssey* is easier to understand than *the Iliad;* let her begin with that and let her approach this reading with respect. Choosing well, you can also give her to read some lives of Plutarch, that of Pericles, for example.
+
+I paid my doctor at the rate of two francs a visit, and I am assured that I was very generous. Consultations are very cheap here, but the doctors are asses; their ignorance surpasses all idea and I have besides no wish to be ill. — Instead of sending me money, you really ought to bring it to me yourselves. Gold gains 7 fr. 50 per cent, it is worth the trouble. One would make the journey on purpose.
 
 #### 3
 
-Paul M. to his sister Alix
+*Paul M. to his sister Alix*
 
-*Rome, 1 Sept. 72.*
+Rome, Sept. 1, 72.
 
-I thank Mama for the promise she made me to come to Rome, but the date of your journey seems to me quite far off; I hope that you will not make me languish so long.
+I thank mama for the promise that she has made me to come to Rome, but the date of your journey seems to me [p. 33] very distant; I hope that you will not make me languish so long.
 
 You ask me to speak to you of the artists with whom I am in relations.
 
-Among the painters, one of those who have the most talent is Joseph Blanc, an excellent comrade, Greek in cast, vigorous, stocky; he has eyes sparkling with mischief and intelligence. His vast studio is situated in the orchards of the Villa Medici, in the midst of the houses where swarm the numerous families of the servants and the gardeners. All this brood is artist from the cradle, the *ragazzini* know how to mold in plaster, each one how to carve blocks of marble, to cast bronzes, etc. There is also a band of little girls with whom Blanc fights battles with tomatoes and pieces of *cocomero*. He is very gay, and amuses himself like a child playing the drum. It is one of the means he employs to rid himself of importunate visitors.
+Among the painters, one of those who have the most talent, is Joseph Blanc, an excellent comrade, big, vigorous, thickset, he has eyes sparkling with mischief and with intelligence. His vast studio is situated in the orchards of the Villa Medici, in the midst of the houses where swarm the numerous families of the servants and of the gardeners. All that brood is artist from the cradle, the *ragazini* know how to mold in plaster, rough out marble statues, cast bronzes, etc... There is also a band of little girls with whom Blanc fights with volleys of tomatoes and of pieces of *cocomeri.* He is very gay, and amuses himself like a child with playing the drum. It is one of the means that he employs to rid himself of bores.
 
-Yesterday a great ball in the immense studio decorated with green garlands and Venetian lanterns, with blinds and old tapestries on the walls. The Prix de Rome in music turned the crank of a barrel organ, a drum accompanied it with its sonorous rolls. Later there made their entrance some mandolin players, then a few old women took up the tambourines, while the young people danced the tarantella and the saltarello. All that has much character, it was very picturesque and very gay.
+Yesterday grand ball in the immense studio adorned with green garlands, and with Venetian lanterns, with old tapestries on the walls. The Prix de Rome in music were turning the crank of a barrel organ, which the drum sometimes accompanied with its sonorous rolls. Later some mandolin players made their entrance, then some old women took the tambourines, while the young ones danced the tarantella and the saltarello. All that has much character, it was very picturesque and very gay.
 
-Paul to Alix
+*Paul to Alix*
 
-*Rome, 8 Sept. 72.*
+Rome, Sept. 8, 72.
 
-Among the habitués of our eating-house, one of the most original is Doctor Schiff, an American half French and first cousin of the celebrated neurologist. He has for Rome a veritable passion; he finds everything there admirable, the Romans, the Roman women, their types, their filth, and their manners. It is certain that the Hippopotamus is becoming almost clean; the doctor prefers the old *osterie* where they throw the bones on the beaten earth and where the hostess turns the salad with her hands. — Materialist, skeptic, socialist, and philanthropist, the doctor does much good around him, he is very learned and is an excellent republican. (1)
+Among the regulars of our cookshop, one of the most original is doctor Schiff, an American half French and first cousin of the celebrated neurologist. He has for Rome a veritable passion; he finds everything there admirable, Roman men, Roman women, their types, their filth and their manners. He regrets that the Hippopotamus is becoming an almost clean establishment; he prefers the old *osterie* where they throw the bones on the beaten earth and where the hostess tosses the salad with her hands. — A materialist, a skeptic, a socialist and [p. 34] a philanthropist, the doctor does a great deal of good around him, he is very well educated and he is an excellent republican. (1)
 
-(1) It is he who saved me afterward from a continual fever, called a larvated fever, of which the Academy's physician had understood nothing.
+[footnote: (1) It is he who saved me since from a continuous fever, called larval fever, of which the physician of the Academy had understood nothing.]
 
-Heil is quite French, that is to say, light, amiable, talkative, mocking, and very amusing. He has wit, verve, learning even, but his convictions, like his science, lack a little solidity. His painting too is more brilliant than serious, but he has the qualities of a colorist, and his strange compositions recall — from afar — the fine descriptions of *Salammbô*, the Carthaginian style!
+Heil is very French, that is to say light, amiable, talkative, bantering and very amusing. He has wit, verve, education even, but his convictions, like his knowledge, lack a little solidity. His painting too is more brilliant than serious, but he has qualities as a colorist, and his strange compositions recall — from afar — the fine descriptions of *Salammbô;* Carthaginian style!
 
-Jules Machard, some charming pictures by whom you have seen at the Salon, is endowed with a prodigious facility. He long ago finished his four years of pension, but he cannot decide to leave the Villa Medici, where he has the most delicious studio one could dream of, a little silent house hidden in the greenery. Everything succeeds for him, and yet he does not cease to lament. Has he a wish to leave his trinket? He has only to dash off a watercolor; he is paid seven or eight hundred francs for it. The sculptor d'Épinay flatters and exploits him; he is a fine connoisseur, on the lookout for all the young masters who will not be long in becoming celebrated. Machard thus squanders his great talent; he is offered important works of decoration and he loses his time doing little portraits of society women. He seeks too much to please and himself deplores turning into a Bouguereau.
+Jules Machard, some of whose charming paintings you have seen at the Salon, is gifted with a prodigious facility. Long ago he finished his four years of pension, but he cannot decide to leave the Villa Medici, where he has the most delicious studio one can dream of, a little silent house hidden in the greenery. Everything succeeds with him, and yet he does not cease to lament. Has he a longing for some fine knickknack? he has only to dash off a watercolor as if in play; he is paid seven or eight hundred francs for it. The sculptor d'Épinay flatters him and exploits him, he is a shrewd connoisseur, on the watch for all the young masters who will not be long in becoming celebrated. Machard squanders thus his great talent; he is offered important works of decoration and he wastes his time in making little portraits of society women. He seeks too much to please and himself deplores that he is turning into a Bouguereau.
 
-I greatly esteem Father Navlet, an old painter of interiors, an excellent man, very obliging, very frank, very upright, and very disinterested, but full of pride and always furious. He has gray hair in disorder, accentuated, energetic features, and lightning glances, if one has the misfortune to speak of arts that do not please him; they are all idiots and thieves. But one must see his enthusiasm when it is a question of perspective! In his childhood, a simple little basket-maker, he was exploited first by his father, then by his employers; he still is now, he says, by Goupil (the celebrated picture dealer). By dint of perseverance and energy, he managed to learn drawing and painting, without a master; he has worked for celebrated artists, whose pictures he put into perspective; Gérôme and Cabanel have had recourse more than once to his talents. As he had exhibited a great bird's-eye view of Paris, Delacroix, passing before this considerable work, exclaimed: "My word, I could not do as much!" Since then, M. Navlet is very sincerely convinced that he has at least as much talent as Delacroix; it is Delacroix who said so!
+I esteem very much old Navlet, an old painter of interiors, an excellent man, very obliging, very frank, very upright and very disinterested, but filled with pride and always in a fury. He has gray hair like brushwood, accentuated, energetic features, and hurls withering glances, if one has the misfortune to speak of artists who do not please him; they are all cretins and thieves. But you should see his enthusiasm when it is a question of *ppperspective!* In his childhood, a simple little basket maker, he was exploited first by his father, then by his employers, he [p. 35] is so now, he says, by Goupil (the celebrated picture dealer). By dint of perseverance and of energy, he succeeded in learning drawing and painting, without a master; he worked for celebrated artists, whose pictures he put in perspective; Gérôme and Cabanel more than once had recourse to his talents. As he had exhibited a big bird's-eye view of Paris, Delacroix, passing before this considerable work, exclaimed: "My word, I could not do as much!" Since then, M. Navlet is very sincerely convinced that he has at least as much talent as Delacroix, it is Delacroix who said so.
 
-A serious affair at the Salon finished swelling him with pride; but the poor man has none the less great trouble in earning his living. He understands nothing of business, and his fine gold medal is at this moment at the pawnshop. He is fortunately sustained by ever-reborn illusions. He has just undertaken a great drawing of the interior of Saint Peter's, a complicated and very difficult work; he explains to us with conviction that his drawing will be a masterpiece; he will make photographs of it; each print will be worth at least five hundred francs, the printing will be limited to two hundred prints: A hundred thousand francs! His fortune is made.
+A medal obtained at the Salon finished puffing him up with pride; but the poor man has nonetheless a great deal of trouble in earning his living. He understands nothing of business, and his fine gold medal is at this moment in the pawnshop. He is happily sustained by illusions always reborn. He has just undertaken a big drawing of the interior of Saint Peter's, a complicated and very difficult work; he explains to us with conviction that his drawing will be a masterpiece; he will have photographs made of it; each print will be worth at least five hundred francs, the printing will be limited to two hundred prints: A hundred thousand francs! His fortune is made!
 
-The other day, at the café, M. Navlet was telling us, a little at length, an anecdote of his childhood; our young painters, hardly polite, left, without waiting for the end of the story, and there is the narrator furious: "I augur nothing good of the future of those people," he exclaimed, "they have no talent!" As if talent and politeness were not two distinct things. — Well, I have great fear that, on the Salon Jury, more than one artist judges a little after the fashion of Father Navlet.
+The other day, at the café, M. Navlet was telling us, a little lengthily, an anecdote of his childhood; our young painters, not very politely, went out, without waiting for the end of the story, and there was the narrator furious: "I augur nothing good of the future of those people, he exclaimed, they have no talent!" As if talent and politeness were not two distinct things. — Well, I am much afraid that on the Jury of the Salon more than one artist judges a little in the fashion of old Navlet.
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Pompeii, 15 Sept. 72.*
+Pompeii, Sept. 15, 72.
 
-… I was forced to leave Rome, where I was not well, but I shall not be long in returning there. I am assured that, from the month of October, the climate changes completely and becomes very healthy. — I shall have some trouble in tearing myself from Pompeii, so much do the antique paintings interest me. The heat is crushing, but the sea baths permit one to bear it. I am lodged with Joseph Blanc in a little inn, at the very gate of the ruins of Pompeii; we live there rather well and very economically. Several pensioners of the Académie de France are at this moment at Naples. Mercié does not part from his darling, a great black greyhound which belonged to Regnault and of which you may have seen the portrait in the pictures of his former master. The animal is superb, but it is received neither in the omnibuses nor in the Museums; it is awkward for Mercié, who has made himself its slave.
+... I was forced to leave Rome, where I was not well, but I shall not be long in going back there. I am assured that from the month of October the climate changes completely [p. 36] and becomes very healthy. — I shall have some trouble in tearing myself away from Pompeii, so much do the antique paintings interest me. The heat is crushing, but the sea baths make it possible to bear it. I am lodged with Joseph Blanc in a little inn, at the very gate of the ruins of Pompeii; we live there rather well and very economically. Several pensioners of the Academy of France are at this moment in Naples. Mercié does not part from his dog, a big black greyhound that belonged to Regnault and whose portrait you may have seen in the paintings of his former master. The animal is superb, but it is not admitted either into the omnibuses, or into the Museums, it is awkward for Mercié who makes himself its slave.
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Naples, 24 Sept. 72.*
+Naples, Sept. 24, 72.
 
-The letters that I wrote you from Pompeii must have arrived late. There is in the village only one single box, where the letters are collected from time to time, when one thinks of it. It is yet two steps from the railway, but you have no idea how the people of that country have remained antique in matters of civilization. I do not, however, wish to speak ill of Pompeii: I spent there a fortnight in the most agreeable fashion in the company of Blanc, who is a charming comrade, very learned and very artistic. We made at Pompeii studies of serious archaeology and, what is more… economies! We were lodged and fed for 4 francs a day; impossible to do it at less expense, there is nothing to buy.
+The letters that I wrote to you from Pompeii must have reached you late. There is in the village only a single box, to which they come to fetch the letters from time to time, when they think of it. It is yet two steps from the railroad, but you have no idea how antique the people of this country have remained in the way of civilization. I do not however want to speak ill of them; I spent with them some fifteen days in the most agreeable fashion, in the company of Blanc who is a charming comrade, very well educated and very artistic. We made at Pompeii studies in archaeology and moreover... economies! We were lodged and fed for 4 francs a day; impossible to make the least expense, there is nothing to buy.
 
-We found a few curious inscriptions, but I should have needed the help of Nicole to understand them well, because there are many abbreviations.
+We found some curious inscriptions, but I would have needed the help of Nicole to understand them well, because there are many abbreviations.
 
-At Naples, I have a vast room with a balcony giving onto the sea. The sun wakes us early in the morning; Vesuvius is before us with its light plume of smoke; at our feet a port, very busy, with vessels that come and go, those quays so animated, so gay, where there teems a noisy population, dirty but picturesque, half naked, for the heat is still as strong as in full summer.
+In Naples, I have a vast room with a balcony giving on the sea. The sun wakes us early; Vesuvius is before us with its light plume of smoke; at our feet that fine harbor, those boats that come and go, those quays so animated, so gay, where swarms a happy population, dirty but picturesque, half naked, for the heat is still as strong as at the height of summer.
 
-Madame Alix Payen to Paul
+[p. 37] *Madame Alix Payen to Paul*
 
-*Paris, 6 October 72.*
+Paris, October 6, 72.
 
-… The Peace Congress at Lugano does not make much noise, however Garibaldi has just written to M. Gregg a letter in which he arranges little Thiers quite drolly.
+... The Congress of Peace at Lugano is not making a great noise, however Garibaldi has just written to M. Gœgg a letter in which he deals very drolly with little Thiers.
 
-These days the deputies of the right were patronizing a pilgrimage to Lourdes. It is a new good Virgin who has appeared to two children. There are hundreds of people who set out in great pomp to go and see a place where a supposed miracle is alleged to have taken place. The good newspapers speak of nothing but that. I had never believed that in France there were still so many imbeciles.
+These days the deputies of the right were sponsoring a pilgrimage to Lourdes. It is a new holy virgin who appeared to two children. There are hundreds of people who set off in great pomp to go and see a place where a pretended miracle is supposed to have happened. The good newspapers speak of nothing but that. I would never have believed that in France there were still so many imbeciles.
 
-Jules Miot, in default, is condemned to the penalty of death, and has been posted up.
+Jules Miot, contumacious, is condemned to the penalty of death, it is posted up.
 
-Paul M. to his sister Alix
+*Paul M. to his sister Alix*
 
-*Rome, 11 October 72.*
+Rome, October 11, 72.
 
-During our stay at Pompeii, I helped Blanc to trace a fine mosaic and we said that it would be superb to reproduce in tapestry or in appliqué of fabrics. I believe there would be very artistic things to do in that genre, and then ladies who knew how to draw could make a good living.
+During our stay at Pompeii, I helped Blanc to trace a fine mosaic and we were saying that it would be superb to reproduce in tapestry or in appliqués of cloth. I believe that there would be very artistic things to do in that genre, for ladies who knew how to draw.
 
-What you tell me of the Barbier family increases my desire to renew acquaintance with it. Thank the doctor heartily for my prescription; but I am marvelously well now and have found myself the better for it. I cannot describe these patients to you immediately, but they have an appearance!
+What you tell me of the Barbier family increases my desire to renew acquaintance with them. Thank the doctor well for his prescription; I made use of it immediately and was much the better for it. I am in splendid health now.
 
-I have a few fragments of Gambetta's speeches; I have noticed the reactionary newspapers that sought to turn him into ridicule, but their wit, which pierced through at every line, was very amusing. I fear, however, that Gambetta, if he comes to power, will quickly become a moderate and a politician, instead of remaining the soldier of his principles. What gives me pleasure is to see that the republican idea gains more and more and takes root in the country.
+I have read some fragments of Gambetta's speeches, in reactionary newspapers that were seeking to turn him to ridicule, but their vexation, which pierced through at every line, was very amusing. I fear nevertheless that Gambetta, if he comes to power, may quickly become a moderate and a politician, instead of remaining firmly astride his principles. What gives me pleasure is to see that the republican idea is gaining more and more and is taking root in the country.
 
-Louise M. to her brother Paul
+*Louise M. to her brother Paul*
 
-*Paris, 13 October 72.*
+Paris, October 12, 72.
 
-We went the other day to M. Gleyre's; he was working on his picture and we, I believe, disturbed him a little; so he did not pay me as many compliments as usual. What a discouraged and discouraging man! Were he condemned to hard labor, he would not work with less enthusiasm. But this time he was rather far advanced; it is a very pale grisaille, which he is in the process of coloring; there is one pink leg and the other half violet, but it is very tight in drawing and modeling.
+We went the other day to M. Gleyre's; he was working at his picture and we, I believe, disturbed him [p. 38] a little; and so he did not pay me as many compliments as usual. What a discouraged and discouraging man! Were he condemned to forced labor he would not work with less enthusiasm. His picture is rather advanced; it is a very light grisaille, which he is in the course of coloring; there is one leg pink and the other remained violet, but it is very close in drawing and in modeling.
 
-He showed us a little painted sketch of which he intends to make a picture, when he has finished his *Prodigal Son*; it is Adam and Eve. They have just been driven out, they are happy, and they hold each other entwined; it is the springtime of life. The man is pretty, he is entirely in the half-tone, except for a little thread of light on the contours. Around them, there are gentle animals, does, birds. It is curious that M. Gleyre always paints graceful subjects, he who has such a bearish air.
+He showed us a little painted sketch of which he counts on making a picture, when he has finished his *Prodigal Son,* it is *Adam and Eve.* They have just been created, they are happy and stand entwined, it is the springtime of life. The sun is rising, they are entirely in half-tint, save a little thread of light on the contours. Around them, there are gentle animals, does, birds. It is curious that M. Gleyre always paints graceful subjects, he who looks such a bear.
 
-I showed him my two portraits: the expression of Jules pleases him; he finds in him a naïve air, but both are in tones too violent, it hurt his eyes, for beside his picture, which is like a cream cheese, my paintings appeared quite garish. He says that a preparation must be monochrome. I cannot, however, do gray hair, when the model has it black as ink! — When I showed him my copy after a head by Pontormo, he said: "Ah! what a saucepan color! it is not a thing to copy, the color goes away as it ages."
+I showed him my two portraits; Jules's expression pleases him; he finds in him an artless air, but both are in too violent tones, that hurt his eyes, for beside his picture, which is like a cream cheese, my paintings appear very garish. He says that a preparation ought to be monochrome. I cannot however make gray hair, when the model has it black as ink. — When I showed him my copy after a head of Pontormo, he said: "Ah! what a saucepan color! it is not a thing to copy, the color has changed in aging."
 
-M. Gleyre asked after you with great interest; he envies your good fortune in being in Italy. — "Nothing prevents you from going there," answered my mother. — "Yes, but I would like to be there at his age."
+M. Gleyre asked for news of you with much interest; he envied your happiness at being in Italy. — "Nothing prevents you from going there," answered my mother. — "Yes, but I should like to be there at his age."
 
-Paul M. to his sister Alix
+*Paul M. to his sister Alix*
 
-*Rome, Nov. 72.*
+Rome, Nov. 72.
 
-You have a brother quite busy. With my copy at which I work the whole day and the Academy from 8 to 10 o'clock in the evening, I no longer even find the time to sew a button back on for myself, I forget to buy candles and I go to bed without light. Impossible to pay a visit, to read a newspaper. I am going to give up the reading room to which I had subscribed. I read no more. What is most painful to me is no longer to compose. When an idea passes through my head and I cannot at once make a sketch of it, it vanishes, and it always seems to me that it would have been superb. And if I have the misfortune to show a sketch to comrades, I listen to all the advice, and I end by demolishing what I had begun well.
+You have a very busy brother. With my copy at which I work all day long and the Academy from 8 to 10 in the evening, I no longer even find the time to sew on a button again, I forget to buy myself candles and I go to bed [p. 39] without a light. Impossible to pay a visit, to read a newspaper. I am going to give up the reading room to which I had subscribed, I no longer read. What is most painful to me is no longer to compose. When an idea passes through my head and I cannot make a sketch of it at once, it vanishes, and it always seems to me that it would have been superb. If I have the misfortune to show a sketch to comrades, I listen to all the pieces of advice, and I end by demolishing what I had begun well.
 
-Fortunately, for my copy, I proceed with an imperturbable method which astonishes myself. My canvas is excellent, the ornaments are tedious, but not so difficult as I would have thought; then it is a repose of mind. When one has discovered the recipe, one could almost execute that work while thinking of something else, as one would knit stockings. Yet there are the threads which annoy me and which I hardly succeed at. I have never had the least virtuosity. In a month my copy will appear finished to people who do not know about such things, but I shall still have much to do.
+Happily, for my copy, I proceed with an imperturbable method that astonishes myself. My canvas is excellent, the ornaments are deadly dull, but not so difficult as I would have believed; then it is a rest for the mind. When one has discovered the recipe, one could almost execute that work while thinking of something else, as one would knit stockings. Yet there are the fillets which bore me and in which I hardly succeed. I have never had the least virtuosity. In a month my copy will appear finished to people who know nothing of it, but I shall still have a great deal to do.
 
-Imagine that I am on the best of terms with Dom Marcello, the secretary of Monsignor de Mérode, an old amateur of painting, very happy when he finds someone to whom to show his collection. He has Raphaels, Michelangelos, Leonardo da Vincis, Correggios, Titians, Andrea del Sartos… all of a problematic authenticity. I have noticed that his pictures change appearance from one visit to the next. If someone says: "the coloring of this head seems to me a little pale for a Titian," a week later, the head has taken on golden tones quite Venetian. It is that Dom Marcello has up his sleeve "the most illustrious Gregorio," the foremost picture restorer in Rome, at least! It is he, he assures, who painted one of the Titians in the Louvre. I allow myself to doubt it. — Each time that Dom Marcello has bought as contraband from a convent some old picture or other, he calls me and I must tell him whether it is by Raphael or by Leonardo da Vinci. Most often it is a simple van Croutten, and I may add that, at the auction house of the rue Drouot, the whole gallery would not sell for much.
+Just imagine that I am on the best of terms with dom Marcello, the secretary of Mgr. de Mérode. He is an old lover of painting, very happy when he finds someone to whom to show his collection. He has Raphaels, Michelangelos, Leonardo da Vincis, Correggios, Titians, Andrea del Sartos... all of a problematic authenticity. I have noticed that these pictures change in aspect from one visit to the other. If someone says: "the coloring of that head seems to me a little pale for a Titian," eight days later, the head has taken on golden tones quite Venetian. It is that dom Marcello has up his sleeve "the most illustrious Gregorio, the first restorer of pictures in the world"! It is he, he assures me, who painted one of the Titians of the Louvre. I permit myself to doubt it. — Each time that dom Marcello has just bought as contraband in a convent some old picture or other, he calls me, and one must tell him whether it is by Raphael or by Leonardo da Vinci. Most often it is a simple van Crouton, and I believe that at the Hôtel of the rue Drouot, the whole gallery would not sell dear.
 
-You will see only at the next Salon the fine group by Mercié. I should be quite astonished if he did not obtain the medal of honor.
+[p. 40] You will see only at the next Salon Mercié's fine group. I would be much astonished if he did not obtain the medal of honor.
+
 Farewell, dear sister, study your Italian well and come quickly.
 
-Louise to her brother
+*Louise to her brother*
 
-*Paris, November 72.*
+Paris, November 72.
 
-… Jules Simon is not so stupid as he looks; he has just reformed instruction in the Colleges and Lycées. The old professors accustomed to their routine are not pleased. Are all these reforms good? I know nothing of it. He reduces greatly the study of Latin and Greek, in order to give time to more practical things.
+... Jules Simon is not so stupid as he looks; he has just reformed instruction in the *Collèges* and *Lycées.* The old teachers accustomed to their routine are not pleased. Are all these reforms good? I know nothing of it. He reduces greatly the study of Latin and of Greek, to give time to more practical things.
 
-Paul to his sister Louise
+*Paul to his sister Louise*
 
-*Rome, November 72.*
+Rome, November 72.
 
-Of Jules Simon's circular, I know only what you have written me of it, and I would not wish to judge it on that, but I fear that teaching will become too practical and purely utilitarian. What there is of most beautiful in science, what elevates the mind, is the disinterested side which one seems disposed to neglect today. They will end by reducing natural history to the knowledge of useful or harmful animals; chemistry and physics to their industrial applications. That belittles science. In the same way great art tends to disappear before the applied arts. It is, alas, an inevitable movement.
+Of Jules Simon's circular, I know only what you have written me of it, and I should not like to judge it on that, but I fear that teaching may become too practical and purely utilitarian. What is finest in science, what elevates the mind, is the disinterested side that people seem to me inclined to neglect today. They will end by reducing natural history to the knowledge of useful or harmful animals; chemistry and physics to their industrial applications. That is belittling science. In the same way great art tends to disappear before the applied arts. It is alas an inevitable movement.
 
-## II — A Case of Conscience
+### II. A Case of Conscience
 
 #### 1
 
-Madame Milliet to her son Paul
+[p. 43] *Madame Milliet to her son Paul*
 
-*Paris, 1 Oct. 72.*
+Paris, Oct. 1, 72.
 
-I have to announce to you a thing which is going to surprise and afflict you greatly: you are condemned, by default, to deportation within a fortified enclosure and to the loss of civic rights. It is quite badly done in these times that I learned this; I have received for you neither summons to appear nor notification of judgment. Marie Chassevant had gone to the town hall and, while waiting for someone, she set herself to reading the marriage announcements, then the condemnations. When your name struck her eyes, she could not believe it, but there was no mistaking it, your age and your address were there. She came to warn me; your uncle was present. He went the next day to speak to the rapporteur of the judgment; the latter told him that, if you had presented yourself, you would have been either acquitted, or condemned to a light penalty, that it would have depended on your bearing before the council.
+I have to announce to you a thing that is going to surprise and to grieve you very much: you are condemned in your absence to deportation to a fortified place and to the loss of civic rights. It was quite by chance that I learned this; I received for you neither a summons to appear, nor notification of judgment. Marie Chassevant had gone to the town hall and, while waiting for someone, she began to read the announcements of marriages, then the condemnations. When your name struck her eyes, she could not believe it, but there was no mistaking it, your age and your address were there. She came to warn me; your uncle was present. He went the next day to speak to the *rapporteur* of the judgment; the latter told him that, if you had presented yourself, you would have been either acquitted, or condemned to a light penalty, that that would have depended on your attitude before the court.
 
-You are condemned for three things; for having: 1° exercised a command; 2° worn a uniform; 3° carried visible arms. You are not accused of having made use of these arms, which makes the case less grave. To your dossier are joined depositions of police agents saying that you are unknown and disappeared. My first impression was the fear of feeling you out of reach, but, on reflection, I am quite sad in thinking of the consequences of this condemnation for your future. One has five years to purge a judgment by default, failing which it becomes definitive. Let us hope that there will be an amnesty by then. Your uncle would not be far from urging you to come and purge your default, but not before the path of amnesties has been entered upon. If we had known there was a warrant against you, we should perhaps have succeeded in having an order of dismissal handed down; now, it is too late. What I fear is that this may do you harm in your work, and so I could not too strongly recommend you to speak of this to no one.
+You are condemned for three things; for having: 1. exercised a command; 2. worn a uniform; 3. carried arms openly. You are not accused of having made use of those arms, which makes the case less grave. To your dossier are joined depositions of police agents saying that you are unknown and have disappeared. My first impression was joy at feeling you out of reach, but, on reflection, I am [p. 44] very sad when I think of the consequences of this condemnation for your future. One has five years to purge a judgment by default, failing which it becomes definitive. Let us hope that there will be an amnesty between now and then. Your uncle would not be far from urging you to come and purge your default, but not before they have entered upon the path of amnesties. If we had known that there was a warrant against you, we would perhaps have succeeded in having a decree of nonsuit rendered; now, it is too late. What I fear, is that this may do you harm in your work, and so I could not recommend to you too much to speak of this to no one.
 
-Tell me in your next letter, my dear child, first whether you returned in good health to Rome, then whether you have set yourself again with relish to your Melozzo. I urge you to advance it as much as possible while your head is calm. Plunge yourself into your work, that is the best thing there is.
+Tell me in your next letter, my dear child, first whether you have come back in good health to Rome, then whether you have set to again with relish at your Melozzo. I urge you to advance it as much as possible while the days are long. Plunge into your work, it is the best thing there is.
 
 Good courage and good health, dear child, it seems to me that, since you have been far away, I love you still more.
 
 Your mother,
 
-LOUISE.
+Louise
 
-My copy of the Melozzo fresco was already very far advanced, but my situation was becoming altogether false, and I thought that the place of a political convict was not at the Vatican.
+My copy of Melozzo's fresco was already very advanced, but my situation was becoming altogether false, and I thought that the place of a man condemned for politics was not in the Vatican.
 
-Paul to his sister Louise
+*Paul to his sister Louise*
 
-*Rome, 11 October 72.*
+Rome, October 11, 72.
 
-What my mother writes me on the subject of Melozzo (a nickname they had given me) did not astonish me beyond measure. It is a long time since I have known that individual, but I did not, however, think him dangerous to that point. You are quite wrong, moreover, to complain of our Holy Father. The prison regime, one notes, has singularly softened in Italy; the straw of his dungeon is not too damp and his fortified enclosure does not seem to hamper him much so far; he has even taken a liking to his forced labor. He is truly a quite unworthy criminal, he has neither scruple, nor remorse, and he mocks at the rest. In short, it is past all understanding, he claims that in condemning him unjustly, the Government has just founded a new sort of Legion of Honor, of which he is very flattered. My uncle is very good to occupy himself with him. Melozzo charges me to thank him for it, but he is astonished that there should be people to take an interest in such a malefactor. He greatly fears that his employers, whom he supposed informed of all his crimes, may have been ignorant of them until now, and he would make it a scruple to abuse this ignorance.
+What my mother writes me on the subject of Melozzo (the nickname that I had been given) did not astonish me beyond measure. I have known that individual for a long time, but I did not however believe him dangerous to that point. You are very wrong besides to take pity on his lot; in sum, he is no more to be pitied than our Holy Father. He observes every day that the prison regime has been [p. 45] singularly softened in Italy; the straw of his dungeon is not too damp and his fortified place does not seem to incommode him very much so far; he has even acquired a taste for his forced labors. He is veritably a very hardened criminal: he says that he has a tranquil conscience and that he does not care about the rest. In short, it is past all understanding, he claims that in condemning him unjustly, the Government has just enrolled him in a new sort of Legion of Honor, by which he is very flattered. My uncle is very good to concern himself with him. Melozzo charges me to thank him for it, but he is astonished that there are people to be found to take an interest in such a malefactor. He fears very much that his patrons, whom he supposed informed of all his crimes, may have been ignorant of them until now, and he would have a scruple about abusing that ignorance.
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Rome, 20 October 72.*
+Rome, October 20, 72.
 
-Reassure yourself, dear mother, I have written nothing and shall write nothing against the law. Your letter has only redoubled my anxiety. If I were as Don Quixote as you say, I would not have taken anyone's counsel before warning M. Charles Blanc. You remember, I hesitated to make my request. Today everything is changed, and here is what I propose to you: to go to M. Charles Blanc and hand him on my behalf a letter in which I would say more or less this: "A council of war has just condemned me for the part I have had the honor of taking in the defense of Paris and of the Republic. If I am not mistaken, when you charged me with the task of reproducing a fresco, you had also for object to encourage the study of great art. I saw in your choice a testimony of esteem for which I am grateful to you; thus I make it a duty to myself not to let you remain ignorant of my new situation and to leave it to you to appreciate it. If you consider your administration as independent of politics and as foreign to the decisions of councils of war, I shall be happy to continue a work which interests me more than any other. If on the contrary you think that I no longer deserve the confidence which the recommendations of M. Gleyre and of M. Guillaume had earned me, you may at your pleasure break your engagements; for my part, I shall promptly restore the advances that have been made to me." There is what I ought to say. As for purging my default, I shall not do it, so long as I shall have to deal, not with judges, but with enemies who are quite forced to find us guilty in order not to admit to themselves that they are so. I run great risk of losing my commission, and that would not be agreeable to me, but it does not stop me either. One single thing touches me: the sacrifice I would wish to make, since you would all suffer from it.
+Be reassured, dear mother, I have written nothing and shall write nothing without your advice. Your letter has only redoubled my uncertainty. If I were so much of a Don Quixote as you say, I would have taken counsel of no one before warning M. Charles Blanc. You remember it, I hesitated to make my application. Today everything is changed. Here is what I propose to you: to go to M. Charles Blanc's and to hand him on my behalf a letter in which I would say nearly this: "A court-martial has just condemned me for the part that I am proud to have taken in the defense of Paris and of the Republic. If I am not mistaken, when you entrusted to me the reproduction of a fresco, you had also for aim to encourage the study of great art. I saw in your choice a testimony of esteem for which I am grateful to you; and so it is a duty for me not to leave you ignorant of my new situation and to leave it to you to judge of it. If you consider your administration as independent of politics and as foreign to the decisions of the courts-martial, I shall be happy to continue a work that interests me keenly. But if you think that I no longer deserve the confidence that had been won for me by the recommendations of [p. 46] M. Gleyre and of M. Guillaume, you can at your pleasure break your engagements; for my part, I would promptly restore the advances that have been made to me."
 
-If I could finish my copy, I should then be in a much better position. I shall await events, that is perhaps the wisest course. Decidedly, the climate of Rome is quite debilitating; I should not have thought thus before.
+There is what I ought to say. As for purging my default, I shall not do it, as long as I have to deal, not with judges, but with enemies who are quite forced to find us guilty in order not to confess that they are so. I run a great risk of losing my commission, and that does not amuse me, but it does not stop me either. One thing alone touches me: the sacrifice that I should like to make, it is you who will suffer from it.
 
-I beg you to ask counsel of Nicole and of M. Gleyre. Here I keep the most complete silence. No one asks me anything, moreover, and it is useless to tell my affairs to people whom they interest very little.
+If I could finish my copy, I would then be in a much better position. I shall await events, it is perhaps the wisest thing. Decidedly, the climate of Rome is very debilitating; I would not have thought like that in Paris.
 
-Paul M. to his mother
+I beg you to ask advice of Nicole and of M. Gleyre. Here I keep the most complete silence. No one asks me anything besides, and it is useless to tell my affairs to people whom they interest very little.
 
-*Rome, 17 November 72.*
+*Paul M to his mother*
 
-… If M. Charles Blanc is ignorant of my condemnation, my duty is to forewarn him of it. If he knows it and pretends to be ignorant of it, it will perhaps be a clumsiness to tell him that I know. In any case he will be very quickly informed, and I prefer to take the initiative of a confidence, rather than to undergo the affront of a refusal.
+Rome, November 17, 72.
 
-I am quite sad at the idea of remaining so long separated from you, for I shall have to renounce my fine projects. I was not insensible either to the honor of having a place at the European Museum; then those eight thousand francs would have permitted me to undertake a great picture. It costs me, I assure you, to renounce all that, but I believe it must be done.
+... If M. Charles Blanc is ignorant of my condemnation, my duty is to warn him of it. If he knows it and makes a show of being ignorant of it, it will perhaps be a clumsiness to speak to him of it, but I like better a clumsiness than an indelicacy. In any case he will very quickly be informed, and I prefer to take the initiative of a confidence, rather than to undergo the insult of a refusal.
 
-Nicole did not well understand my intention, or I shall have expressed myself badly; I hold not at all to the terms of my letter, I hold greatly to the substance.
+I am very sad at the idea of remaining so long separated from you, for it will be necessary to renounce our fine plans. Neither was I insensible to the honor of figuring in the European Museum; then those eight thousand francs would have permitted me to undertake a big picture. It costs me something, I assure you, to renounce all that, but I believe that it must be.
 
-The enemies of M. Charles Blanc could make of this story a weapon against him. It is permitted to give a commission to an artist without occupying oneself with his opinions, but he cannot give one to a convict; that would be to disavow the Government of which he forms part.
+Nicole did not well understand my intention, or I must have [p. 47] expressed myself badly; I in no way insist on the terms of my letter, but I insist very much on the substance.
 
-It will always be painful to me to accept money from those who condemn me. I blushed the other day, when Monsignor de Mérode, showing my copy to someone, said that I had been "sent by M. Thiers."
+The enemies of M. Charles Blanc could make of this story a weapon against him. It is permitted to him to give a commission to an artist without concerning himself with his opinions, but he cannot give one to a condemned man; that would be disavowing the Government of which he is a part.
 
-I desire, if that is possible, that you procure the two thousand francs of advance already paid and that, if M. Charles Blanc receives it badly, you return them to him immediately. I think often of M. Delbrouck, and I tell myself that he, at least, would approve me. One must not abuse: a few scoundrels have slipped into our party, it is one reason the more to show that there are also honest people in it.
+It will always be painful to me to accept money from those who condemn me. I blushed the other day, when Mgr. de Mérode, showing someone my copy, said that I was "sent by M. Thiers."
 
-Before long my copy will be finished and will represent a certain value; I shall keep it in reserve in case circumstances should come to change. I hope, moreover, to arrive promptly at earning my living by doing little pictures.
+I desire, if that is possible, that you should procure for yourself the two thousand francs on account already paid and that, if M. Charles Blanc receives you badly, you should pay them back to him immediately. I often think of M. Delbrouck, and I tell myself that he would approve me. One must not forget that some scoundrels slipped into our party, it is one more reason for showing that decent people are also to be found in it.
 
-Ch…, the brother-in-law of M. B…, is here in a position analogous to mine. His confidences naturally provoked mine, and now my secret is quite compromised.
+Before long my copy will be finished and will represent a certain value; I shall keep it in reserve for the case in which circumstances should come to change. I hope besides to arrive promptly at earning my living by making little pictures.
 
-Take care of yourself, dear mother, I am vexed with myself for giving you so many worries. Your son who loves you well.
+Ch....., the brother-in-law of M. B....., is here in a position analogous to mine. His confidences naturally provoked mine, and now my secret is much compromised.
+
+Take care of yourself, darling mother, I am vexed with myself for giving you so many cares. Your son who loves you well.
 
 #### 2
 
-Madame Milliet to Paul
+*Madame Milliet to Paul*
 
-*Paris, 23 October 72.*
+Paris, October 23, 72.
 
 Dear child,
-I have just come from M. Gleyre's; he was good, amiable, affectionate. I happened on a good day. I see first, on entering, that I give him pleasure; he says to me: "You have news of your son? — Yes, and I come on his behalf to ask you for a consultation. — Is it a political consultation? — Ah, you know what is happening to him? — My niece told me of it at Madame Pape's. Well, we are going to occupy ourselves with that; I know M. Picard and a few other personages; you will bring me the judgment; when all is arranged, your son will return, there will be no more than a formality to fulfill, etc., etc." I let him speak and, when he had finished: "You are a thousand times good to take an interest in him thus, but that is not what preoccupies me, it is his position with regard to the Government and to M. Charles Blanc. — M. Charles Blanc! M. Charles Blanc! but he has nothing to do with that. — The position is, however, quite false…" M. Gleyre interrupted: "But not at all! M. Charles Blanc has a copy made; he chooses for that the most capable person; he has no right to require anything other than good work." I asked him then permission to read him a few fragments of your letters, where you speak to me of this affair. "I recognize him well there, chivalrous! But you will do nothing of the kind, today you will not go to M. Charles Blanc's, it would be a bad action. Artists must keep their liberty of conscience. But where should we be going? We would soon need confession certificates and professions of faith. Art is independent of politics and above all that. — But, if his commission is withdrawn from him? — One has no right to it, and that has never been seen, even were he a criminal. A political commission is in no way a stain, and your son has the purest conscience that I know. What he did, he did for the good. He is a saint, your son, he is a hero, he would deserve to be decorated for having remained with all those scoundrels and prevented them from doing evil. (1) And it is a pity that there were not a greater number of people who devoted themselves like him. And he would go and offer to return his commission, to confess himself guilty? Guilty of what? And to people whom that does not concern? Let him make his copy very well; let there not be the slightest pretext for refusing it." Tell him well on my behalf that he should not trouble his mind with chimeras; that is not good for work. If, by misfortune, his commission were withdrawn, well, we should see. He would come and purge his default; he must get out of that with his head high… Above all let him know it well, on account of the place where he finds himself, and let him work hard. In any case, nothing is known, nothing has been notified to him and, all reflection made, it is better that he finish his picture before returning; we shall see at that moment."
 
-(1) The reader has been able to see, in the account, that these excessive praises were quite little merited. If I have cited them here nonetheless, it is solely to show with what facility legends were formed. Others have been made since, ardently calumnious, those, and they have just as easily found credence.
+I have just come from M. Gleyre's; he was good, amiable, affectionate. I came upon a good day. I see first on entering that I am giving him pleasure, he says to me: "You have [p. 48] news of your son? — Yes, and I come on his behalf to ask you for a consultation. — Is it a political consultation? — Ah, you know what is happening to him? — My niece told me of it at madame Pape's. Well, we are going to busy ourselves with that; I know M. Picard and some other personages; you will bring me the judgment; when all is arranged, your son will come back, there will be only a formality to fulfill, etc., etc..." I let him talk and, when he had finished: "You are a thousand times good to take such an interest in him, but it is not that which preoccupies him, it is his position toward the Government and toward M. Charles Blanc. — M. Charles Blanc! M. Charles Blanc! but he has nothing to do with it. — The position is nevertheless very false..." M. Gleyre interrupted me: "But not at all! M. Charles Blanc has a copy made; he chooses for that the most capable person; he has not the right to require anything else than a good piece of work." I then asked him permission to read him some fragments of your letters, in which you speak to me of this affair. "I recognize him well there, chivalrous! But you will do nothing of the kind, he added, you will not go to M. Charles Blanc's, it would be a bad action. Artists must preserve their liberty of conscience. But where should we be going? We should soon need certificates of confession and professions of faith. Art is independent of politics and above all that. — But, if they withdraw his commission from him? — They have not the right to, and that has never been seen, even if he were a criminal. A political condemnation is not a stain, and your son has the purest conscience that I have ever known. What he did, he did for the good. He is a saint your son is, he is a hero, he would deserve to be decorated for having remained with all those scoundrels and having prevented them from doing harm. (1) It is unfortunate that there was not [p. 49] a greater number of people who devoted themselves as he did. And he would go and offer to give back his commission, confess himself guilty? Guilty of what? And to people whom it does not concern? Let him make his copy very well; let them not have the slightest pretext for refusing it. Tell him well on my behalf not to trouble his mind with chimeras; that is not good for work. If, to suppose the impossible, they withdrew his commission from him, well we shall see. He would come and purge his default; he must come out of it, with his head high... Above all let him say nothing, because of the place where he is, and let him work steadily. For the rest, he knows nothing, nothing has been notified to him and, all things considered, it is better that he finish his picture before coming back; we shall see at that moment."
 
-I cannot tell you the satisfaction I felt in seeing this man, habitually hesitant, manifest his opinion with so much fervor, dictate his orders, with the lucidity of an upright conscience and with an affection altogether paternal. He kept me afterward to speak to me of his family, then of politics. He regards the situation as very bad. The Chamber represents less and less the opinion of the country. He would like Thiers to remain all the same. Thiers will not wish to step outside legality. — They attack, they accuse, they will rather withdraw him himself. They will then appoint someone impossible who will bring us a revolution. He fears that the order of things will not pass without that.
+[footnote: (1) The reader has been able to judge of it, these excessive praises were very little deserved. If I do not suppress them, it is solely to show with what facility legends are formed. Others have been made of it since, odiously calumnious, they have only gained credit the more easily.]
 
-I withdrew, happy in thinking of the relief I was going to bring you. He said to me as he was leaving me: "Tell your son on my behalf that his public or private life belongs to him; he owes account only for his work. I rejoice to see his copy, and above all let him do it very well." — I came home to take down his words in shorthand and write them to you.
+I cannot tell you the satisfaction that I felt on seeing this man, habitually hesitating, manifest his opinion and, so to speak, dictate his orders, with the lucidity of an upright conscience and a wholly paternal affection. He then kept me to speak to me of his family, then politics. He regards the situation as very grave. The Chamber represents less and less the ideas of the country; it wants to stay in spite of all. Thiers will not want to step outside legality and to put the deputies out of doors; he will rather withdraw himself. They will then name someone impossible who will bring us a revolution. He fears that the winter may not pass without that.
 
-What a fine soul this man has, when he is willing to give of himself! He is painful to see in his old knitted waistcoat. He said to me: "I work without relish. — How so," I said to him, "when one produces such fine things? — It is the fault of old age; I am bored. I go sometimes to the market of Saint-Germain, into the crowd, to try to catch a little life, at the contact of those people who have so much of it." — I urged him to go to Italy; I know that he has had the desire for a long time. — "It is too much trouble," he said to me, "then one must set out. And again: I believe that politics now interests me as much as art, and I have no need to disturb myself."
+I withdrew, happy in thinking of the relief that I was going to bring you. He said to me on leaving me: "Tell your son on my behalf that his public or private life belongs to him; he owes an account only of his work. I look forward to seeing his copy, and above all let him make it very well." — I went home quickly to take down his words in shorthand and send them to you.
 
-If you have a moment of leisure, do put a word for him in one of your letters, for to write to him directly, he would believe himself obliged to answer you, and it would be for him a remorse, or a mortal annoyance.
+What a fine soul is that of this man, when he is willing to rouse himself! It is painful to see him in his old knitted waistcoat. He said to me: "I work without relish. — How, I said to him, when one produces such fine things! — It is the fault of old age; I am dying out. I go sometimes to the Saint-Germain market, into the crowd, to try to catch [p. 50] a little life, at the contact of those people who have so much of it." — I urged him to go to Italy; I know that he has long had the desire for it. — "It is too much trouble, he says to me, then one must set out. Then again: I believe that politics interests me now as much as art, and I have no need to put myself out."
+
+If you have a moment of leisure, do put a word for him in one of your letters, for as to writing to him directly, he would believe himself obliged to answer you, and it would be for him a remorse, or a deadly nuisance.
 
 I embrace you a thousand times.
 
-LOUISE.
+Louise
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Rome, 27 November 72.*
+Rome, November 27, 72.
 
-I cannot tell you how much your letter comforted me, how much I was touched by the goodness of M. Gleyre and embarrassed at the same time by the so exaggerated opinion he has of me. He heard speak of M. Delbrouck; tell him not to confound what I am with what I would put of my ideas; that has only too well shown my indecision and my weakness. I would have wished to leave it entirely to you to disengage me, but I see that affection blinds you on a question which is, however, very clear. It is a question of a political convict who accepts a commission from the Government. This false situation, I do not want it, and know that, if I have been long indecisive, since my mind is made up, I shall change it no more.
+I cannot tell you how much your letter has comforted me, how touched I was by the goodness of M. Gleyre and embarrassed at the same time by the so exaggerated opinion that he has of me. He believed he was speaking of M. Delbrouck; tell him not to confound what I am with what I should like to be. I have only too much shown you my indecision and my weakness. I would have liked to let myself be directed entirely by you, but I see that affection blinds you on a question nevertheless very clear. It is a matter of a man condemned for politics who accepts a commission from the Government. This false situation, I will have none of it, and you know that, if I am a long time undecided, at least, when my mind is made up, I no longer change it.
 
-I hope that you will have gone to M. Charles Blanc's, he must know where things stand. I have had carried to him immediately the enclosed letter which is definitive this time.
+I hope that you will have gone to M. Charles Blanc's. He must have in his hands my official refusal. I beg you to take to him immediately the enclosed letter which is definitive this time.
 
-Do not be anxious, dear mother, I am very happy since I have seen clearly into my situation. You love me enough to make me yet one more sacrifice.
+Do not be anxious, dear mother, I am very happy since I have seen clearly in my situation. You love me enough to make yet one more sacrifice for me.
 
-For an instant I had a wish to constitute myself a prisoner and to purge my default, but that would be to recognize the competence of the councils of war, and I do not admit that they should give us for judges the people who bombarded Paris, the authors of the summary executions.
+For an instant I had a longing to give myself up as a prisoner and to purge my default, but that would be recognizing the competence of the courts-martial, and I do not admit that we should be [p. 51] given for judges the people who bombarded Paris, the authors of the summary executions.
 
 Farewell, dear mother, good courage, and above all wait no longer. I embrace you all a thousand times.
 
 To Monsieur Charles Blanc, Director of Fine Arts.
 
-Monsieur,
-When you charged me with copying a fresco by Melozzo da Forli, I saw in your choice a testimony of esteem for which I am very grateful to you. Thus I should believe myself to be failing in my duty, if I did not forewarn you that a council of war has just condemned me for the part I have taken in the defense of Paris and of the Republic. In the position you occupy, it would be difficult for you to maintain to a convict the commission you have given me, and for my part, it would no longer suit me to accept it.
+*Monsieur,*
 
-Please therefore consider our contract as broken and come to an understanding with my mother for the restitution of the two thousand francs that I have received as advances.
+*When you charged me with copying a fresco of Melozzo da Forlì, I saw in your choice a testimony of esteem for which I am very grateful to you. And so I would believe I was failing in my duty, if I did not warn you that a court-martial has just condemned me for the part that I took in the defense of Paris and of the Republic. — In the position that you occupy, it would be difficult for you to maintain to a condemned man the commission that you gave me, and for my part, it would no longer suit me to accept it.*
 
-I am anxious to tell you that, when I addressed my request to you, to you whose opinions I know, and whose administration is moreover foreign to politics, I was completely ignorant of my being placed under accusation. I remained eight months in Paris without suspecting that I had been struck off; I followed the courses and the competitions of the École des Beaux-Arts, I even voted last 7 January, and I was able to assure myself that I had not been crossed off the list of electors. I had therefore every reason to believe in an appeasement.
+*Be so good then as to consider our contract as broken and to come to an understanding with my mother for the restitution of the two thousand francs that I received as advances.*
 
-I have the desire, if I can, to finish on my own account the copy at which I have been working for six months; after which I have the intention of purging my default. Perhaps then, the state of siege being lifted, I shall have to deal with justice.
+*I am anxious to tell you that, when I addressed my application to you, to you whose opinions I know, and whose administration is besides foreign to politics, I was completely ignorant of my indictment. I stayed eight months in Paris without hiding; I followed the courses and the competitions of the École des Beaux-Arts, I even voted on last January 7, and I was able to assure myself that I was not struck off the list of electors. I had therefore every reason to believe in an appeasement.*
 
-Believe, Monsieur, that I none the less remain your obliged servant, and accept the assurance of my respectful sentiments.
+*I have the desire, if I can, to finish on my own account the copy on which I have been working for six months;* [p. 52] *after which I have the intention of purging my default. Perhaps then, the state of siege being lifted, shall I have to deal with justice.*
 
-P. MILLIET.
+*Believe, Monsieur, that I remain nonetheless your obliged servant, and accept the assurance of my respectful sentiments.*
+
+*P. Milliet*
 
 #### 3
 
-J. Nicole to Paul M.
+*J. Nicole to Paul M.*
 
-*Paris, 1 December 72.*
+Paris, December 1, 72.
 
-Dear friend, the work with which I am charged and overcharged, since my appointment to the École des Hautes Études, nor the traces of my moving in ought to have prevented me from writing to you much sooner…
+Dear friend, neither the work with which I am charged and overcharged, since my nomination to the École des Hautes Études, nor the worries of my moving in ought to have prevented me from writing to you much sooner...
 
-You are tormented by a sort of strong scruple, and I wish at all costs to bring you out of this state of anguish which leaves you no rest. On the other hand your mother, your uncle, and your friends, who in any other case would have been an authority for you in matters of conscience and of honor, completely disapprove the step you would wish to take, not regarding your scruples as well founded, and ask you at the very least not to precipitate anything. You answer to that that no one can substitute his conscience for yours,… that you alone are responsible for the decision.
+You are tormented by a sort of fixed scruple and you want at all costs to come out of that state of anguish which leaves you no rest. On another side your mother, your uncle and your friends, who in any other case would have been an authority for you in a matter of conscience and of honor, disapprove completely of the step that you would like to take, not regarding your scruples as founded, and ask you at the very least to precipitate nothing. You answer to that that no one can substitute his conscience for yours... you are alone responsible for your decision.
 
-I too recall to myself that a year ago, I experienced scruples analogous to yours, following a fever ill cured.
+My friend tells me that a year ago, he experienced scruples analogous to mine, in consequence of an ill-cured fever.
 
-My mother, who saw rightly, asked me to wait a few months before taking my decision.
+My mother who saw rightly asked me to wait a few months before making a decision.
 
-—————————————————————————————————————
+. . . . . . . . . .
 
-Well, now that I am about out of the difficulty, I must indeed recognize that there are moments where conscience and imagination mingle so much one with the other that one can no longer be a good judge of one's own conduct. It is a frightening mystery, but it is a fact.
+[p. 53] Well, now that I am very nearly out of the woods, I must needs acknowledge that there are moments when the conscience and the imagination mingle so much with one another that one can no longer be a good judge of one's conduct. It is a frightening mystery, but it is a fact.
 
-—————————————————————————————————————
+. . . . . . . . . .
 
-I have told you this long story because it seems to me that the situation has much analogy with the one in which I found myself. You have passed during these last two years through a succession of emotions too strong; you went to Italy in an unfavorable season, you have been ill, and you are alone. Your mother has therefore some reason to think that you are not in your normal state and that you owe it to yourself, to your family, and to your friends not to act precipitately. Consider that no one is asking you to abdicate: you will do what you wish, but what you wish in cold blood. Continue to work, finish your copy; to what does that engage you? If your scruples persist, you will always be able, I think, to make to the State the restitution of which you speak…
+I have told you this long story because it seems to me that your situation has much analogy with that in which I found myself. You have passed during these last two years through a succession of too strong emotions; you went to Italy in an unfavorable season, you were ill and you are alone. Your mother has therefore some reason to think that you are not in your normal state and that you owe it to yourself, to your family and to your friends not to act precipitately. Consider that you are not asked to abdicate: you will do what you will, but what you will in cold blood. Continue to work, finish your copy; to what does that bind you? If your scruples persist, you can always, I think, make to the State the restitution of which you speak...
 
-And then, calm yourself. I know well that that is precisely the great difficulty, but at least try. Write a great deal to your parents, do not shut yourself up in your ideas; go out, see someone, take walks, take exercise, and take care of yourself physically.
+And then, calm yourself. I know well that it is precisely there that the great difficulty lies, but at least try. Write a great deal to your parents, do not shut yourself up in your ideas; go out, see a few people, take exercise and look after yourself physically.
 
-You have brave hearts who think of you, an admirable mother whose sole desire is that you be happy, good friends, myself among others, who love you and esteem you profoundly.
+You have kind hearts who think of you, your admirable mother whose only desire is that you should be happy, good friends, I among others, who love you and who esteem you profoundly.
 
-I should still have a remedy; it is prayer; it has relieved me on the worst days. You do not perhaps believe in its efficacy, but go on, try it all the same, it is the hand of a friend that pours you out this potion, I assure you it is good.
+I would have indeed one more remedy; it is prayer: it relieved me in the worst days. You do not perhaps believe in its efficacy, but come, try some of it all the same, it is the hand of a friend that pours you this potion, I assure you that it is good.
 
 Come, courage.
 
-Your friend who clasps your hand affectionately.
+Your friend who shakes your hand affectionately.
 
-J. NICOLE.
+J. Nicole
 
-In any case, do not write yourself to M. Charles Blanc. I have seen the letter that you charged your mother with sending him; it is truly hardly reasonable. Why take this tone? Your step itself does not call for it. Do nothing except through the intermediary of Madame Milliet.
+In any case, do not write yourself to M. Charles Blanc. I saw the letter that you were charging your mother with sending him; it [p. 54] is truly not very reasonable. Why take that tone? Your step itself does not call for it. Do nothing except through the intermediary of madame Milliet.
 
 My dear little wife sends you a kind remembrance.
 
 #### 4
 
-Paul M. to his sister Alix
+*Paul M. to his sister Alix*
 
-*Rome, 1 December 72.*
+Rome, December 1, 72.
 
-Your letter confirms me in the impression I had, when I went to Saint-Germain to fetch our friend Fernand (he was defending one of our friends before a council of war). There is nothing so undesirable as the habit of passive obedience and the respect of hierarchy; they make one lose the notion of that justice which is above the written law. I have no wish to present myself before those judges, who have remained enemies. We cannot come to an understanding. For them, the sovereign is the Assembly; for us, it is the people. For them, we were in revolt against the Assembly; for us, the Assembly was in revolt against the people. What would you have! Instead of praying. I have no pretension of converting them. So, from their point of view, I am guilty and their duty is to condemn me. Then, even supposing that I were acquitted, how long would the trial last? What would become of my picture? What harm for the copy, what anxieties for you! No, all that seems to me perfectly useless. Although I suffer greatly from my isolation, although I have great need to see you again and to live once more in your midst, I am not unhappy enough to be unable to take patience.
+Your letter confirms me in the impression that I had, when I went to Saint-Germain to hear Fernand plead (He was defending one of our friends before a court-martial). There is nothing so demoralizing as the habit of passive obedience and the respect for hierarchy; they make one lose the notion of that justice which is above the written law. I have no wish to present myself before those judges, who have remained enemies. We could not understand one another. For them, the sovereign is the Assembly; for us, it is the people. For them, we were in revolt against the Assembly; for us, the Assembly was in revolt against the country. What do you want me to say to them? I have not the pretension of converting them. Then, from their point of view, I am guilty and their duty is to condemn me. Then, even supposing that I should be acquitted, how much time would the trial last? What would become of my picture? What a nuisance to be in prison, what anxieties for you! No, all that seems to me perfectly useless. Although I suffer very much from my isolation, although I have great need to see you again and to live again in the midst of you, I am not unhappy enough not to be able to take patience.
 
-Madame Milliet to Paul
+*Madame Milliet to Paul*
 
-*Paris, 2 December 72.*
+Paris, December 2, 72.
 
-Your last letter has painfully surprised me, my dear child. I thought that you would attach more importance to the opinions of M. Gleyre. No matter, I am so accustomed to doing all that you wish that I mechanically took the road to M. Charles Blanc's. I did not find him and no one could tell me when I might see him. (1) He has not come to the offices these days. Seeing that, I went to M. Gleyre's to tell him my troubles. I found him very wrought up, very preoccupied with political events. On which side is Thiers going to cut the cable? They will demand that it be on the side of the right that constrains him in his attacks. — On your subject, M. Gleyre said to me: "Your son must be patient; within a month we may know of an amnesty, or of a civil war; M. Charles Blanc will perhaps no longer be in his post." Then, looking me in the face, he said to me, as if speaking to himself: "But I am, however, an honest man, and your son may believe me when I tell him that the most timorous conscience has nothing to find fault with in his situation. None of my friends has ever shown himself scrupulous in matters of money, so it is not at all that which touches me for your son, it is a question of justice. This task that he has accepted, he has no right to renounce it. You must at all costs prevent your son from doing this folly, it is your duty, yours. — But how? — I do not know, but you must impose your authority. — Oh," I said to him, "I have no other than that of affection and, if my son regarded it as his duty to cut me in four, he would do it. — Then there is no help for it," he said. Then I read him the letter to M. Charles Blanc. "Your son," he said to me, "is under a morbid impression. He will soon be reproaching them for not having had him sent for. He greatly exaggerates the importance of this condemnation. He found himself on a list, and he was thrown into the bag." I rise to leave. "Tell him well," he adds, "that the circumstances are too grave for him not to be patient. Obtain that he not write to M. Charles Blanc, that would be a bad action."
+Your last letter painfully surprised me, my dear child. I thought that you would attach more importance [p. 55] to the opinions of M. Gleyre. All the same, I am so accustomed to doing all that you want that I mechanically took the road to M. Charles Blanc's. I did not find him and they could not tell me when I might see him. He has not come to the offices these last days. Seeing that, I went to M. Gleyre's to tell him my troubles. I found him very worked up, very preoccupied with political events. On which side is Thiers going to cut the cable? It is hoped that it will be on the side of the right which is continuing its attacks. — On your subject, M. Gleyre said to me: "Your son must be patient; within a month from now we may have an amnesty, or a civil war; M. Charles Blanc will perhaps no longer be in place." Then, looking me in the face, he said to me, as if speaking to himself: "But I am after all an honest man, and your son can believe me when I tell him that the most timorous conscience has nothing to find fault with in his situation. I have never shown myself rapacious in money matters, and so it is not that which touches me for your son, it is a question of justice. This task that he accepted, he has not the right to renounce it. You must at all costs prevent your son from committing this folly, it is your duty for your part. — But how is one to do it? — I do not know, myself, you must impose your authority. — Oh, I said to him, I have no other than that of affection and, if my son regarded it as his duty to cut me into quarters, he would do it." He began to laugh, then I read him your letter to M. Charles Blanc. "Your son, he said to me, is under an unhealthy impression. He is soon going to reproach them with not having had him arrested. He much exaggerates the importance of this condemnation. He found himself on a list, and he went through in the heap." I rose to leave. "Tell him well, he added, that the circumstances are too grave for him not to be patient. Obtain of him that he not write to M. Charles Blanc, it would be a bad action."
 
-(1) Former Prix de Rome in engraving, charged by M. Thiers with making in watercolor copies today preserved at the Museum of the Louvre.
+On coming back here, I meet Nicole and I go up to his place to see his little apartment. He disapproves completely of your letter. "I understand, he said to me, the state in which Paul finds himself, I have been through it. It is the isolation that [p. 56] causes this nervous overexcitement. The only remedy, is that you should go and join him. Obtain a delay, believe me, failing which, later, he will regret the step that he wants to make you take."
 
-Coming back here, I meet Nicole and I go up to his place to see his little apartment. He completely disapproves your letter. "I understand," he said to me, "the state in which Paul finds himself, I have passed through it. It is isolation that causes this nervous overexcitement. The sole remedy is for you to go and join him. Obtain a delay, believe me, otherwise, later, he will regret the step he wishes to make you take."
+And do you believe, dear child, that it is not enough to make one lose one's head! I am of Nicole's opinion, I believe that the isolation causes all the harm. I reproach myself bitterly for not having left, as I wished to, right after Fernand's wedding. I wanted to reconcile too many things and I spoiled everything; but I am quite disposed to repair my wrongs and to put forward our journey. You are not made to live alone, that makes you too unhappy. I think nevertheless, my dear child, that you can rely, for a question of honor and of delicacy, on what is thought by men like M. Gleyre, your uncle and your father. Without resolving the question definitively, let us leave it in suspense. Promise me, my dear child, to take no personal step, you indeed owe me that for all the cares that you have caused me these last times. I have been so unhappy at having my conscience in contradiction with yours! If we had been together, that would certainly not have happened.
 
-And do you believe, dear child, that this is not the thought of my heart? I am of Nicole's opinion, I believe that isolation causes all the harm. I bitterly reproach myself for not having left, as I wished to, just after Fernand's marriage. I wished to reconcile too many things and I have spoiled everything; but I am quite disposed to repair my wrongs and to advance our journey. You owe us so much for living alone, it makes you too unhappy. I think, however, my dear child, that you can rely, for a question of honor and of delicacy, on what men like M. Gleyre, your uncle, and your father think. They cannot definitively settle the question, let us leave it in suspense. Promise me, my dear child, to do nothing. Forgive me well for the worry I have caused you these times. I have been so unhappy to have my conscience in contradiction with yours! If we had been together, that certainly would not have happened.
+I shall send you the day after tomorrow a registered letter. Your father wanted to write to you too. I embrace you very tenderly, my dear child, and until soon. Your mother,
 
-I shall send you the day after tomorrow a registered letter. Your father has wished to write to you too. I embrace you very tenderly, my dear child, and till soon. Your mother,
+Louise
 
-LOUISE.
+*Paul M. to his mother*
 
-Paul M. to his mother
+Rome, December 3, 72.
 
-*Rome, 3 December 72.*
+The newspapers that you sent me gave me great pleasure. The crisis seems calmed momentarily. The right feels its impotence and the left shows a skill that astonishes me. But what exaggeration in the general enthusiasm that is excited by the crafty little Thiers, playing his role of republican in spite of himself. At last, the movement is launched this time and I believe it irresistible. The duty of decent people is, not to follow it, but to put themselves at its head to direct it. Will Thiers understand that? I doubt it; I believe at least that one can say: he will march or he will not be.
 
-The newspapers that you sent me gave me great pleasure. The crisis seems calmed for the moment. The right feels its impotence and the left shows a skill which astonishes me. But what exaggeration in the general enthusiasm which the cunning little Thiers excites, playing his role of republican in spite of himself. In short, the movement is launched this time and I believe it irresistible. The duty of honest people is, not to follow it, but to put themselves at its head to direct it. Will Thiers understand that? I doubt it; I believe at least one can say: he will march or he will not be.
+[p. 57] My copy is advancing. I follow M. Hébert's advice. He is to come back in a few days to see the copy of M. Bellay (1) and mine. I was last Sunday at his evening party; he spoke to me in the most amiable fashion; I believe decidedly that he knows nothing and I tell myself that I am abusing his confidence. If he knew what I am, he would perhaps turn his back on me. Perhaps too, if he knew me still better, would he give me back his benevolence.
 
-My copy advances. I follow M. Hébert's advice. He is to come back in a few days to see M. Bellay's copy (1) and mine. I was last Sunday at his evening party; he spoke to me in the most amiable fashion; I decidedly believe that he knows nothing and I tell myself that I abuse his confidence. If he knew what I am, he would perhaps turn his back on me. Perhaps too, if he knew me better, he would restore me his goodwill.
+[footnote: (1) A former Prix de Rome in engraving, charged by M. Thiers with making in watercolor copies today preserved in the Museum of the Louvre.]
 
-(1) Former Prix de Rome in engraving, charged by M. Thiers with making in watercolor copies today preserved at the Museum of the Louvre.
+My resolution is not changed; I took it after ripe reflection and in perfect health of mind, I assure you, although you have the air of believing me a little cracked (Nicole advises me to take exercise). You will acknowledge later that the course that I have taken is the frankest and the wisest. Seeing that I was making you unhappy, I delayed the sending of my letter to M. Charles Blanc; but I find that I am acting badly toward him. Warn him then as soon as you judge it suitable.
 
-My resolution is not changed; I took it after mature reflection and in perfect health of mind; I am going to review it, although you have the air of believing me a little cracked (Nicole advises me to take exercise). You will recognize later that the course I have taken is the most frank and the most wise. Seeing that you remain unhappy, I have delayed the sending of my letter to M. Charles Blanc; but I find that I act badly toward him. I shall not forget you. I embrace you.
+The departure of Joseph Blanc has disorganized our little gathering of artists; I am more alone than ever. Do not forget me. I embrace you.
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 4 December 72.*
+Paris, December 4, 72.
 
-A relative calm has succeeded the agitation of these last days, but the right has not attained its aim, to halt affairs, to sow uneasiness, and to rally the timorous against the Republic. The Parisians are not the dupes of these maneuvers and the irritation is extreme against the right. It seems established that Ducrot was preparing a coup d'état; he had given his soldiers provisions for two days and cartridges; he counted on carrying off the little Thiers; Bazaine would have been delivered, etc. Do you see the Parisians fighting to get back their little Thiers? It hung only by a hair. Even now there are crowds at the stations on the arrival of the deputies; they cry: "Long live the Republic! Long live Thiers! Long live Gambetta!" Almost all the communes of France send addresses to M. Thiers to congratulate him on his resolution to maintain the Republic. There is talk of having monster petitions signed to demand the dissolution. They will indeed have to clear out. The aspect of the Chamber is sad to see; it is nothing but interpellations and insults: "Brittany wants its God and its King!" cries M. Dahirel. In short it is the putting into practice of that government of combat which the right was demanding. The present situation reminds me of that of 1851 before the coup d'état. Only we had not a little Thiers at that moment for President, and I believe that France would perceive more quickly a coup d'état made by the right. Bonaparte had passed himself off as a liberal; with the right there are no illusions to entertain, it is frankly reactionary.
+A relative calm has succeeded the agitation of these last days, but the right has attained its aim, to stop business, to sow anxiety and to put all that to the account of the Republic. The Parisians are not the dupes of these maneuvers and the irritation is extreme against the right. It seems established that Ducrot was preparing a coup d'état; he had given his soldiers victuals for two days and cartridges; he was counting on carrying off little Thiers; Bazaine would have been set free, etc... Can you see the Parisians fighting to get back [p. 58] their little Thiers? It hung only by a hair. Now still there is a crowd in the stations at the arrival of the deputies; they shout: "Long live the Republic! Long live Thiers! Long live Gambetta!" Almost all the communes of France are sending addresses to M. Thiers to congratulate him on his resolution to maintain the Republic. There is question of having monster petitions signed to demand the dissolution. They will indeed have to clear out. The aspect of the Chamber is sad to see; there are nothing but interpellations and insults: "Brittany wants its God and its King!" cries M. Dahirel. In short it is the putting into practice of that government of combat that Batbie was demanding. The present situation reminds me of that of 1851 before the coup d'état. Only we did not have a little Thiers at that moment for President, and I believe that France would no longer accept a coup d'état made by the right. Bonaparte had passed himself off as a liberal; with the right there are no illusions to have, it is frankly reactionary.
 
-I am keeping your letters, dear child, and if circumstances required it, I could show them. M. Gleyre and I assume the whole responsibility for the silence.
+I am keeping your letters, dear child, and if circumstances required it, I could show them. M. Gleyre and I take upon ourselves all the responsibility of silence.
 
-Nicole had said to me: "Have you asked counsel of Mademoiselle Marie Chassevant? She has a very sure feeling of the just and the unjust; her judgment is never warped by considerations of persons or of the usages of the world; she has often enlightened me." Yesterday evening I was at Madame Pape's; I knock at the door of Marie's room and read her the last letters. "I answer on the spur of the moment, without saying to myself: is the judgment that strikes him just or unjust? If it is just, if the young man feels guilty, if he has remorse, let him come to expiate his fault. If the judgment is unjust, if Paul's conscience reproaches him with nothing, why occupy himself with it? Why aggravate it by giving it bad consequences of which the judges did not think? — But," I said to her, "what worries Paul is that he would not have been charged with this work, if the judgment had been handed down before his commission. — What did that matter to him? Not responsible. Here is a judgment which strikes an innocent man whom they did not even have summoned nor heard, it would be an injustice added to another." I tell you this kind of judgment of Solomon, to make you see that all the persons to whom we have spoken of it are unanimous.
+Nicole had said to me: "Have you asked advice of mademoiselle Marie Chassevant? She has a very sure sense of the just and of the unjust; her judgment is never warped by considerations of persons or of worldly usages; she has often enlightened me." Yesterday evening I was at madame Pape's, I went into Marie's room and read her your last letters. "This lad is in the wrong, she said to me. The judgment that strikes him is it just or unjust? If it is just, if the young man feels himself guilty, if he has remorse, let him come and expiate his fault. If the judgment is unjust, if Paul's conscience reproaches him with nothing, why does he concern himself with it? Why aggravate it by giving it consequences of which the judges did not think? — But, I said to her, what troubles Paul is that he would not have been charged with this work, if the judgment had been rendered before the commission. — What is he meddling with? she answered me. Here is a judgment that strikes an innocent man whom they did not even have summoned nor heard, it would be one injustice added to [p. 59] another." I relate to you this sort of judgment of Solomon, to make you see that all the persons to whom it has been spoken of are unanimous.
 
-—————————————————————————————————————
-
-For more than a month and a half we have had continual rains, which have produced a flood of the Seine such as there had not been for nearly a hundred years. It is frightening to see. In Paris the river is held in by the quays, but, at the two extremities, it overflows and causes great ravages; on the side of the Point-du-Jour above all, then at the junction of the Marne. This great humidity causes much illness.
+We have been having for more than a month and a half continual rains, which have produced a flood of the Seine such as there had not been for nearly a hundred years. It is frightening to see. In Paris the river is held in by the quays, but, at the two ends, it overflows and causes great ravages; toward the Point-du-Jour above all, then at the junction of the Marne. This great dampness causes many illnesses.
 
 I urge you to burn our letters, or at least to put them well away. Farewell, my darling, we all embrace you very tenderly.
 
-(Reply to a lost letter)
+*(Answer to a lost letter)*
 
-Paul M. to his sister Alix
+*Paul M. to his sister Alix*
 
-*Rome, 6 December 72.*
+Rome, December 6, 72.
 
-I am astonished and distressed to see you thus take my affair tragically. There is yet nothing in it so terrible, and we would be quite unjust to complain. Reflect upon what a series of dangers we miraculously escaped. Do you no longer remember that day when we were, together, within a hair's breadth of a fire, and we wished to remain and die? It is indeed our dear mother who saved us that day by forcing us to leave Paris. Then we found a sure asylum; I was able to resume my works without being troubled; then fortune came to me beyond all hope, and certainly I had not run after it; I made a charming journey, studies which interest me keenly; I have formed agreeable relations… and I should complain! I ought to count myself very happy. — Come, a little courage and resignation, I beg you. Suppose I had not made my request or that it had been refused, what would have happened? Everything is for the best so far. We must only renounce a few fine dreams; let us do it with good grace and delay no longer.
+I am astonished and distressed to see you take my affair so tragically. There is after all nothing so terrible in it, and we would be very unjust to complain. Reflect to what a series of dangers we have miraculously escaped. Do you no longer remember then that day when both of us, like horses in a fire, wanted to stay and die? It was indeed our dear mother who saved us that day by forcing us to leave Paris. Then we found a sure refuge; I was able to take up my works again without being troubled; then fortune came to me beyond all hope, and certainly I had not run after it; I made a charming journey, studies that interest me keenly; I formed agreeable relations... and I should complain! I must esteem myself very happy. — Come, a little courage and resignation, I beg you. Suppose that I had not made my application or that it had been refused, what would have happened? All is for the best so far. It is only necessary to renounce a few fine dreams; let us do it with a good grace and delay no longer.
 
-Would my exiled father have accepted a commission from the Empire? Do you think a condemnation posted at the town hall can long remain secret? Understand then that there are cases where excessive prudence becomes clumsiness. My refusal would put under cover the responsibility of M. Charles Blanc; he would esteem me the more and would perhaps keep my secret; I would finish my copy and could hope that it would one day find again at the European Museum the place that was destined for it.
+[p. 60] Would my exiled father have accepted a commission from the Empire? Do you think that a condemnation posted at the town hall can long remain secret? Understand then that there are cases in which excessive prudence becomes clumsiness. My refusal would put under cover the responsibility of M. Charles Blanc; he would esteem me the more for it and would perhaps keep my secret; I would finish my copy and I could hope that it might find again one day in the European Museum the place that was destined for it.
 
-Madame Pape put it very well: it is when I accepted, when I made my request, that I should have had these scruples; but it is never too late to recognize one's wrongs, above all when it is so easy to repair them, and I had then, in my ignorance of what was happening, an extenuating circumstance which I no longer have today.
+Madame Pape was saying it very well: it is when I addressed my application that I ought to have had these scruples; but it is never too late to acknowledge one's wrongs, above all when it is so easy to repair them, and I had then in my ignorance of what was happening an extenuating circumstance that I no longer have today.
 
-What makes us not agree is that you love me too much. You find it improbable that I should be treated like a malefactor; you cannot take that seriously. I myself began by jesting about it; but it is none the less an insult that I receive; I use the only manner I have of answering it; and if I can, for my feeble part, contribute to rendering odious the decisions of councils of war, I shall be content.
+What makes us not be in agreement, is that you love me too much... You find it unbelievable that I should be treated as a malefactor; you cannot take that seriously. I myself began by joking about it; but it is nonetheless an insult that I receive; I use the only way that I have of answering it; and if I can, for my feeble part, contribute to making odious the decisions of the courts-martial, I shall be content with it.
 
-Why do you absolutely wish to see in me two distinct persons? I am not an artist and a Jack-of-all-trades. The artist is not separated from the citizen; one cannot strike the one while sparing the other. It is an outrage in truth; you wish to persuade me that it is not my painting that has been condemned. That does not prevent that, were the painter to return to Paris, the citizen would be arrested.
+Why do you want absolutely to see in me two distinct persons? I am not a maître Jacques. The artist is not separate from the citizen; one cannot strike the one and protect the other. It is a slap that I receive, and you want to persuade me that it was not to the painter that it was given. That does not prevent that if the painter returned to Paris, they would arrest the citizen.
 
-I speak to you at great length of my affairs, but they preoccupy me less, however, than those of the country. How I understand thus the so ardent love of the unhappy old Europe that I love so much. It is so fine to feel oneself carried above oneself by the great common soul! I have good hope. I believe the right impotent to cast the country into the adventure of a coup d'état in order to have done with the definitive advent of the Republic. They admit it themselves, we are the rising tide that will engulf them; they can still condemn us: in spite of the prison hulks, in spite of the juridical assassinations, succeeding the summary executions, they will not prevent us from singing victory. These men have been vanquished, but the idea they defended triumphs.
+I speak to you at great length of my affairs, but they preoccupy me nevertheless less than those of the country. How I should like to be in Paris, in the midst of that admirable people that I love so much. It is so fine to feel oneself lifted above oneself by the great common soul! I have good hope. I believe the right powerless to found anything. If it dares to stir the country, it will only hasten the definitive advent of the Republic. They confess it themselves, we are the rising flood that is going to swallow them up; they can then [p. 61] condemn us: in spite of the prison hulks, in spite of the juridical murders, succeeding the summary executions, they will not prevent us from singing victory. Some men have been vanquished, but the idea that they defended triumphs.
 
-Why must M. Thiers not have seen sooner this truth which he is quite forced to recognize today? The Republic alone could save the country. If, as early as 1871, he had pronounced the speeches he holds today, there would have been no civil war. If he had only said aloud what he was promising in a whisper to the ministers of the great cities, one would have arrived at a conciliation. He has been very culpable, but he seems disposed to redeem his faults and to keep at last his promises. Perhaps it is better, from many points of view, that the Republic should be founded by a man of wavering opinions, who would then cease to be frightened of the Republic.
+Why must it be that M. Thiers did not see sooner this truth that he is quite forced to acknowledge today? The Republic alone can save the country. If, from March 18, he had delivered the speeches that he makes today, there would have been no civil war. If he had only said quite aloud what he promised in a whisper to the delegates of the great cities, a conciliation would have been reached. He was very guilty, but he seems disposed to redeem his faults and to keep at last his promises. Perhaps he is going to rally to our ideas the immense herd of floating opinions, which then would cease to take fright at the Republic.
 
-You can imagine with what anxiety I await the dispatches. They arrive quite late, quite cooled, quite truncated. I know that many Frenchmen do not even suspect what is happening in Paris, so much has Rome a soporific power.
+You can imagine with what anxiety I await the dispatches. They reach us very late, very much cooled down, very mutilated. Here many Frenchmen do not even suspect what is happening in Paris, so much does Rome have a lulling power.
 
-Tell my Bonti not to torment herself. Let her know well that I have not the least superfluous regret. I have the good fortune not to have taken any superfluous regret. I love study for itself and I continue my work without preoccupying myself too much with the future. If I can finish my copy, so much the better! If not, what would you have? it will be a misfortune; there are greater ones; a few thousand francs less.
+Tell my Bonti not to torment herself. Let her know well that I am very philosophical and that I have no superfluous regrets. I have the good luck not to be a practical man; I love study for itself and I continue my work without preoccupying myself too much with the future. If I can finish my copy, so much the better! If not, what would you have? it will be a misfortune; there are greater ones; a few thousand francs lost, a fine affair! As Pierrot says: "We've seen plenty of others!"
 
 I embrace you. — Your brother and friend.
 
-Louise M. to her brother
+*Louise M. to her brother*
 
-*Paris, 11 December 72.*
+Paris, December 11, 72.
 
-Mama went on Monday to M. Charles Blanc's and did not find him; she went back there today with a letter in her pocket to ask for an audience, in case she does not meet him. It is a great sacrifice she is making for you there.
+Mama went on Monday to M. Charles Blanc's and did not find him; she is going back there today with a letter in her pocket to ask for an audience, if she does not meet him. It is a great sacrifice that she is making for you there.
 
-The newspapers that we sent you have informed you of the political agitations. Petitions are being signed everywhere for the dissolution of the Chamber; I believe it will not last much longer. A newspaper compared Thiers to Don Juan between the two peasant girls; he courts now the right, now the left; he is a monarchist at heart and has not hidden it in his last speech, but in his quality of President, he is indeed obliged to defend the Republic; it is a false position.
+[p. 62] The newspapers that we sent you have put you abreast of the political agitations. Petitions are being signed everywhere for the dissolution of the Chamber; I believe that it is not going to last much longer. A newspaper was comparing Thiers to Don Juan between the two peasant girls; he pays court now to the right, now to the left; he is a monarchist at bottom and did not hide it in his last speech, but in his capacity as President, he is quite obliged to defend the Republic; it is a false position.
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*(same date)*
+(same date)
 
-I come once again from M. Charles Blanc's without having found him. I left a request for an audience with my address, so that, if there were something new for you, my friend, they would write to me and he would have me sent for. (1)
+I come away once more from M. Charles Blanc's without having found him. I left a request for an audience with my address, so that, if there were something new for you, my name would strike him and he would have me sent for. (1)
 
-(1) It is probable that M. Charles Blanc, informed of my situation, preferred to pretend to be ignorant of it.
+[footnote: (1) It is probable that M. Charles Blanc, informed of my situation, preferred to make a show of being ignorant of it.]
 
-Fernand to Paul
+*Fernand to Paul*
 
-*Le Mans, 11 December 1872.*
+Le Mans, December 11, 1872.
 
-My mother writes me that you persist in wanting to make your position known to M. Charles Blanc. Here is what Doctor Barbier told me to write to you on his behalf: "He is wrong, very wrong, to wreck his career by such a folly. He compromises in this way both his own person and that of his family. Let him believe my old experience."
+My mother writes me that you persist in wanting to make your position known to M. Charles Blanc. Here is what doctor Barbier told me to write you on his behalf: "He is wrong, very wrong, to break his career by such a folly. He will in no way serve his party by acting thus and, let him be well persuaded of it, no one will be grateful to him for it. I am as good a judge as he in the matter of delicate feelings, I hold him wrong to persist thus without motive. Let him believe my old experience in it."
 
-Now in my turn, I am not going to spare you, but be certain that it is my friendship that forces me to say it to you. If I anger you, no matter, we shall make it up later. Well, for me, this persistence on your part is quite simply a pose. You imagine that brothers and friends will be grateful to you for it, that you are going to pass to posterity; undeceive yourself, my dear fellow, you are young! In the family they have always set you on a pedestal; try then to come down from it a little, that will be better for you. You do not live in the real world, but in an imaginary world; you have your mind completely warped by all your German philosophy; come down a little onto this earth. You think you alone had the monopoly of uprightness of conduct? There are men like M. Gleyre, the Doctor, who tell you that you are wrong, bow then! Listen to them! Come down from your clouds…
+Now in my turn, I am not going to spare you, but be certain that it is my friendship alone that dictates to me. If you get angry, so much the worse, we shall make it up later. Well, for me, this persistence on your part, is quite [p. 63] simply *pose.* You imagine that the brothers and friends will be grateful to you for it, that you are going to pass to posterity; undeceive yourself, my dear fellow, you are young! In the family you have been stuck on a pedestal; try then to come down from it a little bit, that will be better for you. You do not live in the real world, but in an imaginary world; you have your mind completely warped by all your German philosophy; do come down a little to this earth. Do you imagine that you alone have the monopoly of uprightness of conduct? When men like M. Gleyre, the Doctor, hold you wrong, bow then! Listen to them! Come down from your clouds...
 
-So long as your crackbrained ideas did harm to no one, I said nothing; but today I want to try to stop you by crying to you: Think of your mother! Our poor mother has already suffered much in this life. It will be for her a cruel grief the more, if she sees you thus wreck your career. For, you must not conceal it from yourself, that is what it is. Spare her this suffering. I know that you are inclined to mysticism; I would not warn you that you are wrong, because you understand it very well yourself. Renounce for this time posing as a martyr; you will thus spare our mother a great grief.
+As long as your cranky ideas did no harm to anyone, I said nothing; but today I want to try to stop you by crying to you: Think of your mother! Our poor mother has already suffered much in this life. It will be for her one more cruel sorrow, if she sees you break your career thus. For, you must not dissemble it from yourself, it is that. Spare her that suffering. I know that you are stubborn as anyone; I do not try to persuade you that you are wrong, because you understand it very well yourself. Give up for this time posing as a martyr; you will thus avoid a great sorrow to our mother.
 
-Take in good part all that I have written you; it is a fraternal friendship that obliges me to write to you thus.
+Take all that I have written you in good part; it is my brotherly friendship that obliges me to write to you thus.
 
 Your brother who loves you.
 
-FERNAND.
+Fernand
 
-Doctor Barbier to Madame Milliet
+*Doctor Barbier to madame Milliet*
 
-*15 December 1872.*
+December 15, 1872.
 
-Dear Madame and friend,
-I learn that your Paul, in spite of your observations and the counsels of M. Gleyre, maintains himself in the will to make known to M. Charles Blanc the new position which is made for him by a political measure taken against him. This determination is truly distressing for all. He is going to break a career so well begun, and which promised him so glorious a future. What does he claim by acting thus? To satisfy a duty of conscience? — The commission which has been entrusted to him was not given to the political man, but to the artist whose merit is extolled, and who felt himself equal to the task he was going to undertake. They did not inquire into the opinions of Paul Milliet, but indeed into his artistic talent. He does a work for which they pay him the remuneration, that is all. It is not a grace nor a favor that has been done him, it is an act of administration; were the measures taken against him to be learned of, they could at most withdraw this commission from him, but he would have no reproach to address to himself. All the odium of this penalty would fall back upon the Government, but it would in no way diminish the personage of your son, neither artistically nor politically… By persevering in the conduct so exemplary that he has always maintained until now, and by making grow through work the faculties with which he has been so happily endowed, he does nothing but honor his party.
+Dear madame and friend,
 
-Let us admit, however, that, by a sentiment of duty, ill understood in my opinion, he persists in his determination. Oh then, there must be no subterfuge, one must act squarely. One must in no way hide the motive which makes him abandon his work.
+I learn that your Paul, in spite of your observations, and the advice of M. Gleyre, maintains himself in the will to make known to M. Charles Blanc the new position that is made for him by a political measure taken against him. This determination is truly saddening for all. He is going to break off a career so well begun, and which promised him so glorious a future. What does he claim to do by acting thus? To satisfy a duty of conscience? — The commission [p. 64] that was entrusted to him was not given to the political man, but to the artist whose merit had been recognized, and who felt himself equal to the task that he was going to undertake. No one inquired into the opinions of Paul Milliet, but rather into his artistic talent. He is doing a work for which he is owed the remuneration, that is all. It is not a grace nor a favor that was granted him. In case, at the ministry, they should learn of the measures taken against him, they could at the very most withdraw this commission from him, but they would have no reproach to address to him. All the odium of this brutality would fall back on the Government, but would lessen in nothing the personality of your son, neither artistically, nor politically... By persevering in the so exemplary conduct that he has always kept to until now, and by making grow through work faculties with which he has been so happily gifted, he only honors his party.
 
-But, in truth, allow me to say it to you in all frankness, from every point of view, in letting himself be led to such scruples, when prudence counseled the contrary, he commits the greatest of follies, and moreover he completely forgets the regard he owes to his family. You have already suffered much, dear lady, your son Paul was for you a great motive of consolation; you were with good reason proud of him, and he is going to overturn the future that he had made shine so brilliantly before your eyes; all that, I repeat it, in pure loss for himself and for his party.
+Let us admit however that, through a sentiment of duty, ill understood in my opinion, he persists in his determination. Oh then, there must be no subterfuge, one must act squarely. One must in no way hide the motive that made him abandon his work.
 
-I go further now. The noise that such an affair may determine, can it not have an unfortunate repercussion and harm his sister Alix and his brother Fernand? I know well that both of them, and you also, will make light of your individualities; but is it thus that one must understand the salvation of the idea? Paul wants the crown of martyrdom, when, I do not cease to say it again, neither he, nor his party have anything to gain from it.
+But, in truth, permit me to say it in all frankness, from all points of view, Paul in letting himself go to such scruples, commits the greatest of follies, and moreover he forgets completely the regard that he owes to his family.
 
-I stop, for already I have by much exceeded the rights given me by my old friendship and my position as a former proscribed man who, I may say it and pride myself on it, did everything during my twenty years of exile to bear gloriously the burden of it.
+You have already suffered much, dear lady, your son Paul was for you a great motive of consolation; you were rightly proud of him, and he is going to hamper the future that he had made shine so brilliant before your eyes; all that, I repeat it, to no purpose for himself and for his party.
 
-Farewell, dear madame, quite all yours.
+I go further now. The noise that such an affair may bring about may it not have an unfortunate repercussion both for his sister Alix and for his brother Fernand? I know well that both of them, that you too, you will hold your own persons cheap; but is it useful? Is there any advantage in setting thus on Paul's head the crown of martyrdom, when, I do not cease to say it again, neither he, nor his party has any profit to draw from it?
 
-BARBIER, doctor.
+I stop, for already I have by much gone beyond the rights [p. 65] that are given me by my old friendship and my position as an ex-*proscrit* who, I can pride myself on it, did during my twenty years of exile everything to bear its burden gloriously.
 
-Madame Milliet to Paul
+Farewell, dear madame, wholly yours.
 
-*16 Dec. 72.*
+Barbier, doctor.
 
-Yesterday, dear child, I spent the evening at Madame Pape's. Mademoiselle Gleyre told me that her uncle, who takes his meals at her house now, spoke to her almost every day of you. He said to her: "He has a rubber obstinacy, that boy; one thinks one has made him yield, then, not at all, it comes back little by little to the starting point." He said to her again: "I believe, however, that I have a delicate conscience; well, I may dig as much as I like into this question, I do not see in his affair of conscience anything but a hare-brained judgment. What makes the great superiority of the Republic is that the monarchy employs only its creatures, whereas the government of all has the duty to develop the faculties of all the citizens and to employ their capacities, without distinction of opinion, for the benefit of all. Under the Republic, one may say that one works for France and not for such-and-such a minister. And this boy persists! but it is very bad. — And if he were rendering a service to Ch. Blanc! A wavering, indecisive character, who will indeed feel that this does not concern him, but then, since they come and tell him of it? — What is to be done? — He is going to write to Jules Simon, still more wavering and more indecisive than himself. They will have to say that they are refusing this picture because it is badly done. For, if there is a wrong, it is to have given the commission and not to have received it. We must not give to this scandalous sanctions, without histories. Why? For whose benefit? Let him not come and sing to us that his conscience orders him to do this! Is this not a great examination! He thus condemns himself for what he has done? No, decidedly that boy has a mental aberration." And he added: "I should like to be able to say to him: Does one inquire into the opinions of all the workmen who work at the Louvre, or at the public monuments? But he is nothing else, he is not a functionary."
+*Madame Milliet to Paul*
 
-It seems to me, my dear child, that when one sees a man of the worth of M. Gleyre have an idea so settled, on a subject which he has studied and dug into, putting into it all his conscience, one may tell oneself that in following his advice one does not do a useless thing.
+Dec. 16, 72.
 
-I wished to write you all this this morning when I received your letter from the doctor. I send it to you, it will make you see the sentiment of an honest man and of a republican. It will make you see also, dear child, how much we all love you. Do you believe then that we would wish, at the price of anything whatsoever, to touch your honorability? — Come, do you remember that one day when it was very hot at La Colonie, you got up at four o'clock in the morning and that, all the while walking, you went to bathe in the ornamental pool, all the while telling yourself: "How unhealthy this is, what I am doing here!" I had not seen you that day, but I see you today; let me turn you back, my darling, you will soon thank me for my solicitude.
+Yesterday, dear child, I spent the evening at madame Pape's. Mademoiselle Gleyre told me that her uncle, who takes his meals with her now, was speaking to her almost every day of you. He said to her: "He has an india-rubber stubbornness, that lad; one believes one has made him give way, then not at all, it comes back little by little to the starting point." He said to her further: "I believe nevertheless that I have a delicate conscience, well, in vain do I dig into this question, I do not see even an affair of conscience in it, I see in it only a judgment gone astray. What makes the great superiority of the Republic, is that the monarchy employs only its creatures, whereas the government of all has the duty of developing the faculties of all the citizens, and of employing capacities, without distinction of opinion, for the benefit of all. Under the Republic, one can say that one is working for France and not for such or such a minister. And this lad persists! but it is very bad. — And if he believes he is rendering a service to Ch. Blanc! A fluctuating, undecided character, who will feel well that it does not concern him, but after all, since someone comes and tells him! — What is to be done? — He will speak of it to Jules Simon, still more fluctuating and more undecided than he. They will have to say that the picture is refused because it is badly done. For, if there is a wrong, it is in having given the commission and not in having received it. And all that will not come to pass without scandal, without stories. Why? For whose benefit? Let him not come and sing to us that his conscience orders him to do that! There's a great criminal for you! He himself condemns then what he did? No, decidedly this lad has a mental aberration." He added: "I should like to be able to say to him: Does anyone trouble himself [p. 66] about the opinions of all the workmen who work at the Louvre, or on the public monuments? But he is nothing else; he is not an official."
 
-I have not yet received a letter of audience from M. Ch. Blanc. I hope he has something else more interesting to do than to receive an old good woman whom he does not know, and who has, moreover, disagreeable things to teach him. I would indeed wish that he leave me in peace this week and give me time to receive a letter from you such as we desire it. I think that for his part he has nothing interesting to tell me, since he has not had me called.
+It seems to me, my dear child, that when one sees a man of the worth of M. Gleyre have so fixed an idea, on a subject that he has studied and dug into, putting into it his whole conscience, one can tell oneself that in following his advice one is not doing an indelicate thing.
+
+I wanted to write you all that this morning when I received the doctor's letter. I send it to you, it will make you see the feeling of an honest man and of a republican. It will make you see too, dear child, how much we all love you. Do you believe then that we would wish, at the price of whatever it might be, to touch your honorableness? — Look, do you remember that one day when it was very hot at the Colony, you got up at four o'clock in the morning and that, all in a sweat, you went and bathed in the pond, while saying to yourself: "How unhealthy it is what I am doing there!" I had not seen you that day, but I see you today; let me tuck you back into bed, my darling, you will soon thank me for my solicitude.
+
+I have not yet received a letter of audience from M. Ch. Blanc. I hope that he has something more interesting to do than to receive an old good woman whom he does not know, and who has only disagreeable things to tell him. I should very much like him to leave me in peace this week and to give me time to receive a letter from you such as we desire. I think that for his part he has nothing interesting to tell me, since he has not had me sent for.
 
 We embrace you a thousand times. — Your mother,
 
-LOUISE.
-I shall send you newspapers tomorrow.
+Louise
 
-Paul M. to his mother
+I shall send you some newspapers tomorrow.
 
-*Rome, 19 December 1872.*
+*Paul M. to his mother*
 
-I keenly regret not to be in agreement with you. You write me letters so good, so affectionate, that they would make me love you still more, were it possible. I weep in reading them; but why do you treat me like a sick man, like an overwrought person who must be calmed? I am very calm, I assure you, and far less overwrought than you. The cause that you defend with so much passion and eloquence, I cannot find it good. Yet if you ask me to wait a few days for the political crisis to be untied, I am quite willing. You will only deprive me of the merit of having taken the initiative of a refusal. Thank M. Gleyre and Nicole a thousand times; tell them how happy I am to feel myself surrounded by so much sympathy and friendship.
+Rome, December 19, 1872.
 
-Fernand is mistaken when he believes that I occupy myself with what people will say or with posterity. The "brothers and friends" have nothing to do with that. Besides, those whom I loved most are dead; I care for posterity as for the year 50, but I do not wish to profit from an error and compromise people to whom I am obliged.
+I keenly regret not being in agreement with you. You write me letters so good, so affectionate [p. 67] that they would make me love you still more, if that were possible. I weep as I read them; but why do you treat me as an ill man, as an overexcited one who must be calmed? I am very calm, I assure you, and much less overexcited than you. The cause that you defend with so much passion and eloquence, I cannot find it good. Yet if you ask me to wait a few days until the political crisis is ended, I am quite willing. You will only take from me the merit of having taken the initiative of a refusal. Thank M. Gleyre and Nicole a thousand times; tell them how happy I am to feel myself surrounded with so much sympathy and friendship.
 
-I am neither sad nor discouraged. I work a great deal, and then I am so happy to receive your letters, to feel myself loved by you as I am! Alas, dear mother, we are as obstinate one as the other. I thank you for having asked for an audience; I believe only that you did not do it in very pressing terms. For your part you will not be grateful to me, I hope, for not having written directly. It is not the wish that has been lacking to me, but I have too great need of your affection to do anything that could wound you.
+Fernand is mistaken when he believes that I concern myself with what people will say or with posterity. The "brothers and friends" have nothing to do with it. Besides, those whom I loved the most are dead; I care about posterity as about the year 40, but I do not want to profit by an error and compromise people to whom I am obliged.
 
-Paul to his mother
+I am neither sad nor discouraged. I work a great deal, and then I am so happy to receive your letters, to feel myself loved by you as I am! Alas, dear mother, we are as obstinate the one as the other. I thank you for having asked for an audience, I believe only that you did not do it in very pressing terms. For your part you will be grateful to me, I hope, for not having written directly. It is not the wish that was wanting to me, but I have too great a need of your affection to do anything that might hurt you.
 
-*Rome (no date).*
+*Paul to his mother*
 
-I let myself be dazzled for an instant by the literary qualities of the Message and by that singular skill which M. Thiers deploys in parliamentary struggles. But I do not, however, share the general infatuation of which he is at this moment the object. M. Thiers plays, I believe, in the great questions, a game I do not see to be skillful. He is a tortuous mind who delights in shady situations; he will found the Republic only by falsifying it. He has not known how to create a single durable institution; his death would put everything back into question. Is this not the condemnation of the regime under which we live?
+Rome (undated).
 
-After having filched away the Republic in 1830, after having contributed to preparing the 2nd of December, M. Thiers, during the war, paralyzed the defense; he made the shameful peace, and, since then, he paralyzes or stifles every movement which could have made all the sacrifices be accepted; he amuses the country with his feats of dexterity and he lulls it to sleep.
+I let myself be dazzled for an instant by the literary qualities of the Message and by that singular skill that M. Thiers displays in parliamentary struggles. But I do not however share the general infatuation of which he is at this moment the object. A matter of fashion, I believe. In the great questions, I do not see that he has shown himself so skillful. He is a tortuous mind that delights in equivocal situations; he will found the Republic only by falsifying it. He [p. 68] has not known how to create one single durable institution; his death would put everything in question again. Is that not the condemnation of the regime under which we live?
 
-After our disasters, the course to follow seemed all traced: it was necessary to arm the nation and to drill it promptly. Who then would have dared to refuse? — He disarmed the national guard. We needed to find ourselves allies. — Where are they? It was necessary to reclaim universal suffrage by spreading instruction everywhere. — Nothing has yet been done. — It was necessary to prevent the social war by granting to the workers what there is of just in their claims. — He found nothing better than to proscribe the International and to oppose the tax on income. M. Thiers is a baneful man. What did he do with his diplomacy when the mayors of Paris were attempting a supreme effort to prevent the civil war? What did he do with his moderation in that frightful repression? He has not even permitted us to forget his massacred friends, nor the prison hulks, nor New Caledonia, nor the knife of the Commission of Pardons. I see nothing in this that obliges me toward this Government and above all I do not see the duty of gratitude.
+After having conjured away the Republic in 1830, after having contributed to preparing the 2nd of December, M. Thiers, during the war, paralyzed the defense; he made the shameful peace, and, since, he has been paralyzing that magnificent surge of devotion that could have made all sacrifices accepted; he amuses the country with his feats of dexterity and he puts it to sleep.
 
-This commission had been for me a great artistic happiness. In accepting it, I conformed to that spirit of conciliation and of appeasement which was then in the desire of all. This conciliation, they do not want it; nothing makes one foresee a near amnesty. For my part, I have already done too much, I stop.
+After our disasters, the course to follow seemed quite marked out: it was necessary to arm the nation and to drill it promptly. Who then would have dared to refuse? — He disarmed the national guard. It was necessary to find us allies. — Where are they? It was necessary to enlighten universal suffrage by spreading instruction everywhere. — Nothing has yet been done. — It was necessary to forestall the social war by granting the workers what there is that is just in their demands. — He found nothing better than to proscribe the International and to oppose the income tax. M. Thiers is a baleful man. What did he do with his diplomacy when the mayors of Paris were attempting a supreme effort to prevent the civil war? What did he do with his moderation in that dreadful repression? It is not permitted me to forget my massacred friends, nor the prison hulks, nor New Caledonia, nor the chopper of the Commission of Pardons. I want to owe nothing to this Government and above all I do not want to owe it any gratitude.
 
-Thank M. Barbier for his letter so kind to me. I would like to answer him a few words: The commission of a work of art is a personal encouragement and touches closely on protection. "They could at most," he says, "withdraw this commission from me." It is precisely what would happen to me and what I wish to avoid. — There is one point on which I am altogether in agreement with M. Barbier: "There must be no subterfuge, one must act squarely." I beg you, dear mother, go no longer to solicit the intervention of M. Charles Blanc; he has nothing to do with my political affair. Tell him the determination I have taken and present him my letter of refusal. Once again, I pose neither as a martyr in that; I assure you even that the sacrifice is not so great as you think. I have taken a liking to the trade of copyist. Even in a regular city which does not offer, it is true, the same pleasures as composition, but which has none the less neither the fever, nor the worries, nor the discouragements of it.
+This commission had been for me a great artistic happiness. In accepting it, I was conforming to that spirit of conciliation and of appeasement that was then in the desire of all. That conciliation, they will have none of it; nothing gives reason to foresee an early amnesty. As for me, I have already done too much, I stop.
 
-Madame Milliet to Paul
+Thank M. Barbier for his letter so good to me. I should like to answer him a few words: The commission of a work of art is a personal encouragement and comes close to protection. "They could at the very most, he says, withdraw this commission from me." That is precisely what would happen to me and what I want to avoid. — There is a point on which [p. 69] I am quite in agreement with M. Barbier: "There must be no subterfuge, one must act *squarely.*" I beg you, dear mother, do not go and solicit the intervention of M. Charles Blanc; he has nothing to do with my political affair. Tell him the determination that I have made and present him my letter of refusal. Once again, there is no martyrdom in it; I assure you even that the sacrifice is not so great as you think. I have acquired a taste for the trade of copyist. It is a regular life that does not offer, it is true, the same pleasures as composition, but that has not either its fever, its cares nor its discouragements.
 
-*Paris, 21 December 72.*
+*Madame Milliet to Paul*
 
-I have not yet received a letter of audience from M. Charles Blanc; when I receive one, I shall go; but I make every wish that he delay still and leave you time to make salutary reflections. I should then tell him quite simply that your picture is finished. — Do not occupy yourself then with what people will say, nor with what a few little servile minds may think. If they will not see the truth, they will think of it all they wish. Do you believe you can undeceive those who put bad faith into their way of seeing? As for being moved over the fate of that poor M. Jules Simon, frankly I have something better to do.
+Paris, December 21, 72.
 
-It must be a real nightmare for you when you receive our letters; fortunately you will find in them the expression of our tenderness, and that must help you to bear all that they contain of the disagreeable. How painful it is for me not to be able to be in agreement with you, dear child!
+I have not yet received a letter of audience from M. Charles Blanc; when I receive one, I shall go; but I make vows that he may delay still and leave you the time to make salutary reflections. I would go then and tell him quite simply that your picture is finished. — Do not concern yourself then with what people will say, nor with what may be thought by a few envious little goslings. If they do not want to believe the truth, they will think all that they like about it. Do you believe you can undeceive those who put bad faith into their way of seeing? As for softening over the lot of that poor M. Jules Simon, frankly I have something better to do.
 
-M. de Tucé to Paul
+It must be a real nightmare for you when you receive our letters; happily you find in them the expression of our tenderness, and that must help you to swallow all that they contain that is disagreeable. How painful it is to me not to be able to be in agreement with you, dear child!
 
-*Paris, 26 Dec. 1872.*
+*M. de Tucé to Paul*
 
-… Your mother reported to me her conversation with M. Gleyre, and I found in his opinion a sense so upright and so practical that I thought it might have some action upon you. Before knowing you, I was rather of the opinion that your mother should go and see M. Ch. Blanc and tell him your scruples, but I recognize that he is right, and I do not see that one could do M. Ch. Blanc a worse service nor anything more disagreeable. It is a thing that he must wish not to know, and which does not concern him. In spite of that, your mother went to his house; she was not received and did not receive either an answer to her request for an audience; he is very busy at this time of year.
+Paris, Dec. 26, 1872.
 
-You must none the less finish the work that he has given you, for there is nothing changed for him in the conditions of the bargain, nor for you either… You therefore deceive no one.
+... Your mother reported to me her conversation with M. Gleyre, and I found in his opinion a sense so upright and so practical that I thought that it might have some action on you. [p. 70] Before knowing it, I was rather of the opinion that your mother should go and see M. Ch. Blanc and tell him your scruples, but I acknowledge that he is right, and I do not see that one could render M. Ch. Blanc a worse service nor do anything more disagreeable to him. It is a thing that he must desire not to know, and which moreover does not concern him. In spite of that, your mother went to his place; she was not received and did not either receive an answer to her request for an audience; he is very busy at this time of the year.
 
-You wish, you say, to keep your copy, while awaiting better days; you are quite sure of doing it one day or another. You have not the right. It is precisely those who sent you who could make you reproaches, for you would not be keeping the bargain made with them: you asked to make this copy, you accepted earnest money, they facilitated your means of execution, they had your work supervised by M. Hébert; you have not the right to break the contract without having done all for the best of their interests. The procedures of bookkeeping do not admit either of these complications.
+You ought nonetheless to finish the work that he gave you, for there is nothing changed for him in the conditions of the bargain, nor for you either... You are therefore deceiving no one.
 
-I have seen almost all your letters; you do not appear decided to purge your default, then you speak of the competition in which you desire to take part; that goes together with difficulty. There is still information needed concerning the requests to be made to purge defaults, in case you should change your mind.
+You want, you say, to keep your copy, while waiting for better days; you are quite sure of placing it one day or another. You have not the right to. It is on this point only that those who sent you could make reproaches to you, for you would not be keeping the bargain made with them: you asked to make this copy, you accepted earnest money, they facilitated for you the means of execution, they had your work supervised by M. Hébert, you have not the right to break your agreement, to make use of your picture in the best of your interests. The procedures of the accounts department do not admit these complications either.
 
-In that case, I advise you to finish your copy, to have M. Hébert see it, and if he recommends to you that it is in a condition to be delivered, to send it to Paris.
+I have seen almost all your letters; you do not appear decided to purge your default, then you speak of the competition in which you desire to take part; those go with difficulty together. I am going to get information on the subject of the applications to be made to purge defaults, in the case in which you should change your mind.
 
-With the political ideas that direct your conduct, in your personal sense, I have nothing to do, but you must think it over carefully, if you wish to return to France. — Neither I nor your mother would touch on this subject.
+In sum, I advise you to finish your copy, to have it seen by M. Hébert, and if he acknowledges that it is in a condition to be delivered, to send it to Paris.
 
-Farewell, I clasp your hand.
+As for the judgment, I do not discuss that with you. You have political ideas that direct your conduct, in a sense in which no one has anything to say, but one must go through that, if you want to come back to France. — I or your mother shall write to you on this subject.
 
-DE TUCÉ.
+Farewell, I shake your hand.
+
+de Tucé
 
 #### 5
 
-Louise Milliet to Paul
+[p. 71] *Louise Milliet to Paul*
 
-*Paris, 28 December 72.*
+Paris, December 28, 72.
 
-We paid yesterday a visit to Mademoiselle Gleyre; her uncle was at her place, he dines there every evening, he takes a great interest in you. — Mama said to him: "Perhaps you will be blamed for having recommended this young man." — "Let them say what they like; I shall reply that I knew perfectly well what he was, that I recommended him and that I would do it again. I appreciate the painter, I am not a professor of politics."
+We paid a visit yesterday to mademoiselle Gleyre; her uncle was at her place, he dines there every evening; he takes a great interest in you. — Mama said to him: "Perhaps you will be blamed for having recommended this young man."
 
-There is at the Sorbonne a course of drawing where I go. The professor, M. Gobert, pleases me well enough; he is a serious man and one who knows his business. He has good models. We are not many drawing from the cast, and the other pupils make such horrors that my drawing appears very good; it is perhaps the contrary which produces that effect. I hope indeed to have a medal.
+— "Let them say what they like; I shall answer that I knew perfectly who he was, that I recommended him and that I would do it again. I appreciate the painter, I am not a professor of politics."
 
-I also follow the course of zoology which interests me greatly at the Sorbonne; we learn our lessons well; I do illustrations: heart, lungs, circulation, organs. In my last exercise I did the portrait of the professor blowing into a rubber larynx; I do not know whether he will be vexed with me; it is very lifelike. I also did a breast under a glass cover, but that goes as a counterpart; my uncle takes a great interest in my drawing and my zoology; every Sunday he sees me come and I ask his advice on the things that embarrass me. In the evening, with Alix, we go to Madame Pape's or to the children of the Communards; there are great miseries there, women who are left with six or seven children on their hands.
+There is at the Sorbonne a drawing course to which I go. The teacher, M. Gobert, pleases me well enough; he is a serious man and one who knows what he is about. He has good models. We are not many drawing from the round, and the other pupils make such horrors that my drawing appears very good; it is perhaps the contrast that makes that effect. I quite hope to have a medal.
 
-It seems that the Jesuits are stirring a great deal. Those of Paris are jealous of the miracles of La Salette and of Lourdes; they have promised that Saint Geneviève is also going to work miracles at the Pantheon.
+I am also following the course in zoology which interests me very much. The professor always puts on my papers: "very good copy." I make illustrations: heart, lungs, circulations, organs. In my last paper I made the portrait of the professor blowing into a rubber tube; I do not know whether he will put: "very good likeness." I also made a canary under a bell glass, not as a companion piece! My uncle takes a great interest in my zoology papers; every Sunday he wants to see them and I ask him for advice on the things that embarrass me. In the evening, with Alix, we make clothes for the children of the communeux; there are great miseries, women who are left with as many as seven children on their hands.
 
-Farewell, my dear old stubborn darling, I embrace you with all my heart.
-Your sister and friend.
+It appears that the Jesuits are bestirring themselves a great deal. Those of Paris are jealous of the miracles of la Salette and of Lourdes; they have promised that Saint Genevieve was also going to perform miracles at the Panthéon.
 
-Madame Milliet to Paul
+Farewell, my dear old mule, I embrace you with all my heart. Your sister and friend.
 
-*Paris, 30 December 72.*
+[p. 72] *Madame Milliet to Paul*
+
+Paris, December 30, 72.
 
 Dear child,
 
-How sad it is to be thus separated! But I am sure that you will feel well that we think of you all day, that we speak of it, but not without joining to the expression of our affection a good number of vexing epithets, which I leave you to guess. — We shall not have half of our children with us on New Year's Day. Fernand will be detained at Roquencourt by the regimental visits, and your uncle will go to Versailles to present his homage to M. Thiers. This evening, he dines at the Élysée with the President, and tomorrow he will come and tell us of that interesting repast.
+How sad it is to be thus separated! But I am sure that you will feel well that we think of you all day, that we speak of you, but not without mingling with the expression of our affection a good number of ill-sounding epithets, which I leave you to guess. — We shall have only half of our children with us, on New Year's Day. Fernand will be kept at Roquencourt by the regimental visits, and your uncle will go to Versailles to present his respects to M. Thiers. This evening, he is dining at the Élysée with the President, and tomorrow he will come and tell us of that interesting meal.
 
-We have received your letter, dear child; I thank you and am grateful to you for not having written directly. I know that it is for me that you did it. For my part I went three times to M. Ch. Blanc's. I asked him for an audience that he has not yet granted me. You tell me that I must not have asked it in very pressing terms; it is certain that I did not put any insistence into it. You write to me: "He has nothing to do with my political affair." You are perfectly right. It is to the artist that he gave the commission, but the artist accepted it, he must deliver it. There is in that neither obliged party nor obliging party; it is a contract which must be kept on both sides. Has it ever come into anyone's mind that the painter was obliged to the one who orders a picture from him? There is reciprocity, and if the picture is a success, it is the purchaser who is the obliged party of the painter.
+We have received your letter, dear child; I thank you and am grateful to you for not having written directly. I know that it is for me that you did it. For my part I went three times to M. Ch. Blanc's. I asked him for an audience that he has not yet granted me. You tell me that I must not have done it in very pressing terms; it is certain that I did not threaten him to throw myself into the water if he did not receive me at once. I wrote him a very polite request, putting my address; but this delay has nothing extraordinary about it, because of the installation of the Museum of Copies which absorbs all his time. You can be quite easy, my dear child, I shall make no bowing and scraping before M. Ch. Blanc. I have as much care for your dignity as you can have yourself. The sentence of your letter to which I allude gave me great pleasure; you say to me: "I beg you, do not go and solicit the intervention of M. Ch. Blanc. He has nothing to do with my political affair." You are perfectly right. It is to the artist that he gave the commission, but the artist accepted it, he must deliver it. There is in it neither obliged nor obliging; it is a contract that must be kept on both sides. Has it ever come into anyone's mind that the painter was obliged to the man who commissions a picture from him? There is reciprocity, and if the picture is successful, it is the purchaser who is obliged to the painter.
 
-The price that has been promised you for your copy is inferior to that which is given to most analogous works. You will have spent three thousand francs to do it; the remuneration is only just… You may be grateful to M. Ch. Blanc for his confidence, but it is recognizing it very badly to wish to fasten on him a part of the responsibility. Now he can say: "I was ignorant of it." When I have made him your confidence, he will no longer be able to.
+The price that you were promised for your copy is lower than [p. 73] that which is given for the greater part of analogous works. You will have spent three thousand francs to make it; certainly the remuneration is only just... You may be grateful to M. Ch. Blanc for his confidence, but it is acknowledging it very badly to want to foist on him a part of the responsibility. Now he can say: "I did not know." When I have made him your confidence, he will no longer be able to.
 
-I went to consult M. Juif; you know his affection for you, in memory of his son (a friend of Paul's, dead during the first siege of Paris); you know also his discretion; I was therefore able to make him our confidences. He is a stubborn radical, that one; he is no center-left. Well, I have the chagrin to tell you that he finds you even more radically in the wrong than we do. I read him your letter. He finds that you are partly right in what you say of the exploit, but that Thiers is the necessary man at this moment. Without him, we should perhaps no longer have the Republic. "But what relation has M. Thiers's manner of persevering with your son's picture? What! because there are vexations, crimes even, committed under this government, your son will refuse to deliver to it a work! But in what way does he serve it?"
+I went to consult M. Juif; you know his affection for you, in memory of his son (Paul's friend, dead during the first siege of Paris); you know too his discretion; I therefore believed I could make our confidences to him. He is a radical that one; he is not left-center. Well, I have the sorrow of telling you that he holds you wrong still more radically than we do. I read him your letter. He finds that you are in part right about what you say of Thiers, that nevertheless he is the necessary man at this moment. Without him, we would perhaps no longer have the republic. "But what relation has M. Thiers's manner of governing with your son's picture? What! because there are errors, crimes even, committed under this government, your son would refuse to deliver a piece of work to it! But that has never been seen."
 
-With Alix we said: M. Thiers leans too much to the right, Paul cannot deliver his picture; oh, if he leaned to the left, it would be quite different, but he remains in equilibrium, so he keeps it.
+With Alix we were saying: M. Thiers leans too much to the right, Paul cannot deliver his picture; oh, if he leaned to the left, it would be very different, but he stays in equilibrium, so he keeps it.
 
-M. Juif (1) wrote to Paul M.
+*M. Juif* (1) *wrote to Paul M.*
 
-*Paris, 31 December 1872.*
+[footnote: (1) Who since became the father-in-law of M. Guieysse, minister of the Colonies and deputy.]
 
-My dear Monsieur Paul,
-… I was in no way surprised at the prosecution of which you have been the object; I considered it as a recommendation; you will one day glory in it, but for the moment scruples torment you. Struck in the defense of a cause that you do not hesitate to serve, you wish to ask yourself whether you would not incur reproaches for having solicited favors from your political enemies. These apprehensions are not at all founded, in my opinion. The administration of Fine Arts has nothing political about it.
+Paris, December 31, 1872.
 
-(1) Who became afterward the father-in-law of M. Guieysse, minister of the Colonies and deputy.
+My dear monsieur Paul,
 
-(M. Juif develops the same arguments as Doctor Barbier.)
+... I was not surprised at the prosecution of which you have been the object, I foresaw it. As for your condemnation, you will glory in it one day, but for the moment scruples torment you. Struck for the defense of a cause that you do not mean to desert, you ask yourself whether you will not incur reproaches for having [p. 74] solicited favors from your political enemies. These apprehensions are not at all founded in my opinion. The administration of Fine Arts has nothing political about it.
 
-In every respect, it is therefore fitting that you abstain. You will second thus the arrangements of madame your mother, whom I have seen quite sad. Her energy and her calm do not fail her in these circumstances. The actual situation must afflict her much more painfully than you, who must see in an assured future, distant at most by a few years, the recompense and the triumph of the great and generous aspirations of our century.
+(M. Juif develops the same arguments as doctor Barbier.)
 
-All yours, my dear Monsieur Paul, your affectionate,
+In all respects, it is therefore fitting that you should abstain. You will thus second the arrangements of madame your mother whom I saw very sad. Her energy and her calm do not belie themselves, but the trials of the day must reach her much more painfully than you, who must see in an assured future, distant at the very most by a few years, the advent and the triumph of the great and generous aspirations of our century.
 
-JUIF.
+Wholly yours, my dear monsieur Paul, your affectionate,
 
-Madame Milliet to Paul
+Juif
 
-*1 January 73.*
+*Madame Milliet to Paul*
 
-What a sad New Year's Day! Of the two children who remain near us, Louise is suffering from a wisdom tooth that is coming through, and Alix, going yesterday to draw her fortnight's pay at Goupil's, learned a very bad piece of news: they are no longer going to make colored photographs. America, to which they were sent, no longer wants them. While waiting for something better, Alix paints in watercolor photographs on salted paper. Everyone finds them charming, but no one buys any. If she knew how to retouch portraits, she would be well paid, but it is a new apprenticeship. She is much saddened by it, I try to raise her spirits… I received the visit of J. Nicole, who came to ask for your news. He is a little more content with your situation; he urges us greatly to go and join you. Alas, I should much wish it, and that depends only on you. If you would renounce your unhappy ideas, we should leave as soon as you had your copy sent off. You tell us that when you have finished you will be able to have your picture photographed at the Museum of Copies, but it is M. Ch. Blanc who had the idea of this museum, and it is very probable that those who succeed him will not continue it. — Is it loyal to sell to another country than France, which facilitated the means of executing it? Is it right to put your parents into difficulty to satisfy a caprice, for I cannot otherwise qualify a scruple condemned by the most delicate persons? Is it right to wreck one's career oneself? If you were logical, you ought not to desire to take part in the Rome competition…
+January 1, 73.
 
-P.-S. — It is M. Lenepveu who is appointed director of the Académie de France at Rome.
+What a sad New Year's Day! Of the two children who remain near us, Louise is suffering from a wisdom tooth that is coming through, and Alix on going yesterday to draw her fortnight's pay at Goupil's learned a very bad piece of news: they are no longer going to make colored photographs. America, where they were sent, no longer wants any. While waiting for better, Alix paints in watercolor photographs on salted paper. Everybody finds them charming, but no one buys them. If she knew how to retouch big portraits, that pays well, but it is a new apprenticeship. She is much saddened by it, I try to cheer her up... I received the visit of J. Nicole who was coming to ask for news of you. He is a little more pleased with his situation; he presses us very much to go and join you. Alas, I should very much like to, and that depends only on you. If you were willing to renounce your unfortunate ideas, we would leave as soon as your copy was sent. You tell us that later you will be able to have your picture received at the Museum of Copies, but it is M. Ch. Blanc who had the idea of that museum, and it is very probable that those who will succeed him will not continue it. — Is it loyal to sell to a country other than [p. 75] France which facilitated for you the means of executing it? Is it right to put your parents in straits to satisfy a caprice, for I cannot otherwise qualify a scruple condemned by the most delicate persons. Is it right to break one's career oneself? If you were logical, you ought not to desire to enter the competition for Rome...
 
-Paul M. to his mother
+*P.S.* — It is M. Lenepveu who is named director of the Academy of France in Rome.
 
-*Rome, 5 January 73.*
+*Paul M. to his mother*
 
-Decidedly you wish to overwhelm me by numbers: father, mother, brother, sisters, uncle, friends, Nicole, M. Gleyre, M. Barbier, M. Juif, Madame Pape, Marie Chassevant; I must hold my own all alone against these dear enemies. But how could they put themselves quite in my place and see things from the same point of view as I? — I beg you to thank M. Juif for the interest he shows me. I assure you, dear mother, that I make great efforts to range myself to your opinion. From the moment that there are engagements, the administration of Fine Arts ought to keep its own; but, if the Government has not the right to withdraw the commission from me, it cannot withdraw it without inflicting this affront. Liberty, that is what is just; let M. Charles Blanc recognize it, he must be made the judge of it.
+Rome, January 5, 73.
 
-Now, dear mother, in your ardor to support my interests, you say to me very hard things. I do not admit that you should treat as a caprice a resolution which M. Juif calls a respectable satisfaction, and as scruples which are far from being as exaggerated as you are good enough to claim. Do not speak either of a "career wrecked," nor of wishing to put you into difficulty; I tell you again, whatever happens, I shall promptly get myself out of difficulty. I learn that M. Bin has requested for Joseph Blanc the commission of a copy after the great frescoes of Signorelli at Orvieto. If they obtained this enormous work, they could perhaps associate me with it.
+Decidedly you want to overwhelm me with numbers: father, mother, brother, sisters, uncle, friends, Nicole, M. Gleyre, M. Barbier, M. Juif, madame Pape, Marie Chassevant; I must hold my own all alone against these dear enemies. But how could they put themselves altogether in my place to see things from the same point of view as I? — I beg you to thank M. Juif for the interest that he shows me. I assure you, dear mother, that I am making great efforts to come round to your opinion. From the moment when I keep my engagements, the administration of Fine Arts ought to keep its own; but, if the Government has not the right to withdraw the commission from me, it has the power to, and I prefer to avoid that affront. If the thesis that you maintain is just, M. Charles Blanc will acknowledge it; he must be made the judge of it.
 
-I see you, dear mother, so anxious about my future that I do not wish to struggle against your desire otherwise than by persuasion. Weigh well my reasons; I wish that they may seem good to you; I leave it to you; what you will do will be well done.
+Now, dear mother, in your ardor to maintain my interests, you say to me some very hard things. I do not admit that you should treat as a caprice a resolution that M. Juif calls a respectable satisfaction, and scruples that are far from being so exaggerated as you say. Do not speak either of a "broken career," nor of putting you in straits; I quite hope, whatever happens, to get myself promptly out of difficulty. I learn that M. Bin has asked with Joseph Blanc for the commission of a copy after the great frescoes of Signorelli at Orvieto. If they obtain this enormous work, they could perhaps employ me on it.
 
-Your loving son, accustomed to obey you.
+I see you, dear mother, so anxious about my future that I do not want to struggle against your desire otherwise than by [p. 76] persuasion. Weigh my reasons well; I wish that they may appear good to you; I leave it to you; what you do will be well done.
 
-Madame Milliet to her son
+Your loving son accustomed to obey you.
 
-*Paris, 13 January 73.*
+*Madame Milliet to her son*
 
-You are indeed the best boy on earth, my darling, and your Bonti was quite hard for you, when she treated as a caprice a scruple exaggerated but very honorable. Her tenderness made impatient by your obstinacy is the cause of that fit of pique which you have already forgiven her, I am sure.
+Paris, January 13, 73.
 
-I have sent you a letter from M. Juif, another from your uncle, one from Louise, and one from me. You respect us and preoccupy us constantly; we are not, I believe, one hour without thinking of you; we should be so happy to bring back calm into your mind. Believe well then that we love you too much to urge you to do a thing that would not be of the most scrupulous delicacy. Come, a little courage, my dear child, and tell me that I may go to M. Charles Blanc's to announce to him that your copy is finished and that you are ready to deliver it. As for reimbursing the advances that have been made to you, we regard this measure as both as extravagant and as out of place. May our conviction enter into your mind, my dear child, and soften the sacrifice that you are making us. We embrace you very tenderly and we all have a great desire to join you.
+You are indeed the best lad on earth, my darling, and your Bonti was very hard on you, when she treated as a caprice a scruple exaggerated but very honorable. Her tenderness made impatient by your obstinacy is the cause of that sally that you have already forgiven her, I am sure of it.
 
-I was too weak to resist so many friendly objurgations. My parents had just lost a great part of their fortune. The sums I should have had to restore, I did not have. I told myself that, after all, it was for those who had given me the commission to take information about me. I took the course of the indecisive: to wait.
+I sent you a letter from M. Juif, another from your uncle, one from Louise and one from me. You occupy us and preoccupy us constantly; we are not an hour, I believe, without thinking of you; we would be so happy to bring back calm into your mind. Believe then well that we love you too much to urge you to do a thing that would not be of the most scrupulous delicacy. Come, a little courage, my dear child, and tell me that I can go to M. Charles Blanc's to announce to him that your copy is finished and that you are ready to deliver it. As for paying back the advances that have been made to you, we regard that measure as as extravagant as it is out of place. May our conviction enter into your mind, my dear child, and soften the sacrifice that you are going to make for us. We embrace you very tenderly and we have all of us a great desire to go and join you.
 
-## III — A Communard at the Vatican
+I was too weak to resist so many friendly objurgations. My parents had just lost a great part of their fortune. The sums that I ought to have restored, I did not have them. I told myself that after all it was for those who had given me the commission to get information on my account. I took the course of undecided people: to wait.
 
-Completion and dispatch of the copy after Melozzo da Forli. — M. de Courcelles. — Dom Marcello. — Letter of M. Charles Blanc.
+### III. A Communard at the Vatican
+
+[p. 79] Completion and sending of the copy after Melozzo da Forlì. — M. de Courcelles. — Dom Marcello. — Letter of M. Charles Blanc.
 
 #### 1
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 6 January 73.*
+Paris, January 6, 73.
 
-Yesterday we visited the Museum of Copies; there are already very fine things there and it is very considerable. We shall go back there, and Louise will give you an account of what we have seen.
+Yesterday we visited the Museum of Copies; there are already some very fine things and it is very considerable. We shall go back there, and Louise will give you an account of what we saw.
 
-Alix is without work at this moment; she is going to do a few watercolors after the *Spring* by Ingres at the Luxembourg.
+Alix is without work at this moment, she is going to make some watercolors after the *Source* of Ingres, at the Luxembourg.
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Rome, 10 January 73.*
+Rome, January 10, 73.
 
-I have just finished the gilding of my picture; I must now patinate it to attenuate its brilliance. M. Hébert has not come to see me as he had promised; it will be for next week; he is posing for Tony Noël, who is doing his bust. I rather dread his visit, for he is not going to spare me his observations, and I shall have to follow all his advice.
+I have just finished the gildings of my picture; I must now give them a patina to soften their brightness. M. Hébert has not come to see me as he had promised me, it will be for next week; he is sitting for Tony Noël who is making his bust. I rather dread his visit, for he is not going to spare me his observations, and I shall have to follow *all* his advice.
 
-I have to tell you of a curious conversation that I had yesterday with M. de Courcelles, our new ambassador. Dom Marcello, secretary of Monsignor de Mérode, was serving him as guide in the Gallery of painting, and presented me to him, making my eulogy with his Italian exaggeration. M. de Courcelles complimented me greatly. "We discussed at length," he said to me, "with M. Jules Simon, on the subject of the Museum of Copies. They fear to see there many mediocre works, but if all the copies are made like yours, that will present a real interest. When you have finished this copy, you must do others." He then set himself to speak to me of art with an erudition that astonished me. He knows the best works of Melozzo da Forli. He spoke to me of the frescoes of Masaccio and of Fra Angelico, explaining to me, as M. Perrin might have done, the moral ideas and the allegories contained in those paintings. Saint Stephen, for example, distributes alms to all equally, like a sacrament. The first person who presents herself to the saint is Madame Poverty. He did not tire of admiring the idea of having given her a pink robe, and that naïve detail: a little child trying to steal from another the alms he has just received. "It is a little Victor Emmanuel," he said, "but not very wicked, that one, rather mischievous." — As I asked whether he was going to present his homage to the pope, M. de Courcelles answered that his appointment was not yet official, but that it is known here that it is a settled matter: "We prefer," the pope is said to have remarked, "to accept from France good conditions with a good ambassador, rather than good conditions with a bad ambassador."
+I have to tell you of a curious conversation that I had yesterday with M. de Courcelles, our new ambassador. Dom Marcello, secretary of Mgr. de Mérode, was serving him as guide in the Gallery of Painting, and presented me while singing my praises with his Italian exaggeration. M. de Courcelles complimented me a great deal. "We have discussed at length, [p. 80] he said to me, with M. Jules Simon, on the subject of the Museum of Copies. It is feared that many mediocre works may be seen there, but if all the copies are made like yours, that will offer a genuine interest. When you have finished this copy, you must make some others." He then set himself to speak to me of art with an erudition that astonished me. He knows the least works of Melozzo da Forlì. He spoke to me of the frescoes of Masaccio and of Fra Angelico, explaining to me, as M. Perrin might have done, the moral ideas and the allegories contained in those paintings. Saint Stephen, for example, distributes alms to all equally, like a sacrament. The first person who presents herself to the saint, is Madame Poverty. He did not weary of admiring the idea of having put a pink dress on her, and also this artless detail: a little child is trying to steal from another the alms that he has just received. "He is a little Victor Emmanuel, he said, but not very wicked that one, rather mischievous." — To the chief keeper who was coming to present him his respects, M. de Courcelles answered that his nomination was not yet official, but it is known here that it is a settled thing: "We prefer, the pope is supposed to have said, to accept from France hard conditions with a good ambassador, rather than good conditions with a bad ambassador."
 
-I should be very content to have another commission, but this time you will not deprive me of the satisfaction of refusing it. — Is it not a very singular position, mine? Here I am on the best of terms with all those people without knowing why nor how. While keeping myself on the greatest reserve, I have it in my power to be polite.
+I should be very pleased to have another commission, but this time you would not take from me the satisfaction of refusing it. — Is mine not a very singular position? Here I am on the best of terms with all those people without knowing why or how. While keeping myself in the greatest reserve, I believed I could be polite.
 
-May your next letter announce to me the day of your arrival. All yours.
+May your next letter announce to me the day of your arrival. Wholly yours.
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 13 January 73.*
+Paris, January 13, 73.
 
-Among the copies of the new Museum, there are some very mediocre ones. With Mademoiselle Gleyre we were saying that, for the glory of M. Charles Blanc, a few well-made copies would be worth more than heaps of mediocrities or worse still. There are, however, a few that are good; yours is found very good. If a copy is a success, is it not the artist alone to whom one will be grateful for it? Will one occupy oneself with his opinions? — Evidently not. Do me then the pleasure of telling the political man who is in you to go and sleep in peace, and leave the artist alone; his work in no way concerns him.
+Among the copies of the new Museum, there are some very mediocre ones. With mademoiselle Gleyre we were saying that, for the glory of M. Charles Blanc, a few copies well [p. 81] made would be worth more than heaps of mediocrities or worse still. There are however a few that M. Gleyre himself finds very good. If a copy is successful, is it not to the artist alone that one will be grateful for it? Will anyone concern himself with his opinions? — Evidently not. Do me the pleasure then of telling the political man who is in you to go and sleep in peace, and leave the artist alone; his work does not concern him.
 
-I carried your thanks to M. Juif. He said to me: "It is casuistry, all these scruples. An administration ought not to enter into questions of personalities; when it does so, pushed by political passion, it is wrong. You must not force people to commit an injustice, even when this injustice would be prejudicial to you." He added: "Political justice is never just. One has full right to subtract oneself from the consequences of an iniquitous judgment. Has anyone ever reproached a man condemned by default for not coming to bring his head?" We have reread the passage of the letter where you urge me to go and submit the question to M. Charles Blanc; we have made together an examination of conscience more scrupulous than ever a priest had a penitent make; I made myself the advocate of your ideas, we examined all that a reasonable and inflexible man could give: "I shall pass quite easily over the money question," I said to M. Juif, "if you believe his honor engaged. Do you think that I must make M. Charles Blanc the judge of this question? — No, a thousand times no," he answered me. "As an administrator he must not enter into questions of persons, and as a man he is not your friend, for you to go and ask him advice. You would take from him the irresponsibility that he has until now through his ignorance, whether real or feigned. If something disagreeable happens, well, your son will bear it. There," he added, "is what I said to my son and what I say to yours; let him hasten to finish his picture and to send it."
+I took your thanks to M. Juif. He said to me: "It is casuistry all these scruples. An administration must not enter into questions of personalities; when it does so, driven by political passion, it is wrong." You must not force people to commit an injustice, even when that injustice would be prejudicial to you. He added: "Political justice is never just. One has fully the right to withdraw oneself from the consequences of an iniquitous judgment. Has anyone ever reproached a man condemned by default with not coming to bring his head?" We read again the passage of your letter where you urge me to go and submit the question to M. Charles Blanc; we made together an examination of conscience more scrupulous than ever a curé had a penitent make; I made myself the advocate of your ideas, with a persistence that would have astonished you if you had heard me: "I shall pass very easily over the question of money, I said to M. Juif, if you believe his honor engaged. Do you think that I ought to make M. Charles Blanc judge of this question? — No, a thousand times no, he answered me. As an administrator he must not enter into questions of persons, and as a man he is not your friend, for you to go and ask him for advice. You would take from him the irresponsibility that he has until now by his ignorance whether real, or feigned. If some unpleasantness happens, well, your son will bear it. There, he added, is what I would say to my son and what I say to yours; let him make haste to finish his picture and to send it."
 
-As this way of seeing is completely ours, I could do nothing but yield to these good reasons.
+As this way of seeing is completely ours, I could not do otherwise than surrender to these good reasons.
 
-Paul M. to his mother
+[p. 82] *Paul M. to his mother*
 
-*Rome, 16 January 73.*
+Rome, January 16, 73.
 
-I regret not to have succeeded in convincing you, but you will hear nothing, and I let myself be led like a child. — I am still waiting for M. Hébert, who does not come. I counted on going to dine here last Sunday, but he had closed his salon; guess why. — Because of the death of Napoleon III. He is in personal relations with the whole imperial family. The pensioners are furious, because the Italian newspapers claim that there is mourning at the pontifical court; in any case, next Sunday the mourning will be over.
+I regret not having succeeded in convincing you, but you will hear nothing, and I let myself be led like a child. — I am still waiting for M. Hébert who does not come. I counted on going to his place last Sunday, but he had closed his salon; guess why. — Because of the death of Napoleon III. He is in personal relations with the whole imperial family. The pensioners are furious, because the Italian newspapers claim that they have gone into mourning. I think that next Sunday the mourning will be over.
 
-M. de Courcelles, who has come back to see me, is more amiable than ever. If I am to believe Dom Marcello, he would like to have me copy those angels of Melozzo of which he is enamored, or else the Saint Stephen of Fra Angelico. They are certainly very fine things, but I would not wish to come and copy primitives all my life; I would rather study Raphael and Michelangelo. Besides, I shall probably have no commission at all and, as I would refuse, it is all the same to me.
+M. de Courcelles, who has come back to see me, is more amiable than ever. If I believe dom Marcello, he would like to have me copy those angels of Melozzo about which he is wild, or else the Saint Stephen of Fra Angelico. They are very fine things assuredly, but I should not like to be vowed all my life to the primitives; I would rather study Raphael and Michelangelo. Besides I shall probably have no commission at all and, as I would refuse, it is quite the same to me.
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 18 January 73.*
+Paris, January 18, 73.
 
-The visit of M. de Courcelles gave me great pleasure. I met M. Gleyre and told him of it. He told me that M. de Courcelles is indeed a very distinguished scholar. He asks me whether your copy will be sent to Paris as soon as it is finished; they are in great haste to furnish their Museum with it. If it is so, I should rather wait to leave until this affair were finished. If on the contrary M. Hébert is not to send your picture until later, well, we shall leave at once.
+M. de Courcelles's visit and his compliments gave us great pleasure. I met M. Gleyre and told him that. He told me that M. de Courcelles is in fact a very distinguished scholar. He thinks that your copy will be sent to Paris as soon as it is finished; they are in great haste to furnish their Museum. If it is so, I would rather wait to leave until this affair was finished. If on the contrary M. Hébert is to send your picture only later, well, we shall leave at once.
 
-By the way, we have not yet rejoiced together over the death of Badinguet! I know well that he was a finished man, but no matter, one feels a relief in feeling the earth rid of that maleficent being. The only funeral oration that one wants to repeat everywhere on his account is this one: "What a pity that he did not die a few years sooner!"
+By the way, but we have not yet rejoiced together over the death of Badinguet! I know well that he was a finished man, but all the same, one feels a relief at sensing the earth rid of that malevolent being. The only funeral oration that one hears repeated everywhere on his account is this: "What a pity that he did not die a few years sooner!"
 
-Paul M. to his mother
+[p. 83] *Paul M. to his mother*
 
-*21 January 73.*
+January 21, 73.
 
-At last here I am content! M. Charles Blanc is informed of everything. How? I know nothing of it, but I know, I am sure that he has received my telegrams, a telegram asking him for news of my copy. M. Hébert has given me a few good counsels; I shall work the whole week to follow them; after which he will come back once more, and I think that another week will not be too much to finish. He has an idea that hardly pleases me: he wants me to imitate in my copy an effect of light produced on the original by the window which lights it, by darkening in my painting the whole upper part. That is well done, it is true, but I shall indicate it as lightly as possible, because that becomes interpretation. The masters of that epoch did not know those researches of chiaroscuro. — M. Hébert was very content and is to write of it to M. Charles Blanc.
+At last here I am content! M. Charles Blanc is informed of everything. How? I know nothing of it, but I guess it. — I went yesterday Sunday to M. Hébert's evening party. He had received a *telegram* asking him for news of my copy. He answered that it was very good and would be finished next week. He is puzzled; he would like to know why they send him a telegram instead of a simple letter. I kept a prudent silence on my suppositions.
 
-*4:30.*
+M. Hébert probably suspects something; my position is known to too many people and I hide it too little for the secret to be well kept. M. Hébert promised me to come to the Vatican one day this week. My word, so much the worse if I disturb him for a work that no longer has anything official about it. I have too great a wish to do well not to profit by this occasion of having some good advice. I thought that you had made up your mind at last to warn M. Charles Blanc, and I thank you for it. Perhaps Nicole will have helped me to persuade you. It will astonish you, but I felt a genuine pleasure, when M. Hébert took me aside with a mysterious air. I said to myself: Good, it is arranging itself, I am at last going to come out of this false position that weighs on me so much. — You understand whether I am curious to have details on your diplomatic interview. Remember M. Barbier's saying: "One must act squarely."
 
-I come from Madame Bin's. Her husband has never been arrested, but he was called to Versailles before a council of war to render account of his conduct, and since then the government has given him commissions. I shall write to you tomorrow; I beseech you do no follies until then. I embrace you.
+M. Charles Blanc's telegram proves to me a hesitation for which I am grateful to him, but I have no illusion; your hope has always appeared to me chimerical. In order that my affair should make the least noise possible, I wanted to take the initiative of the refusal; but following your advice comes to almost the same thing. I am in the situation of an official who, strong in his right, waits to be dismissed rather than give his resignation.
 
-Paul M. to his mother
+There then is your journey once more put in question; I truly regret it. But above all do not torment yourselves, and do not be too moved to pity over the lot of poor Melozzo innocent and persecuted.
 
-*Rome, 26 January 73.*
+[p. 84] Yesterday, I stayed at M. Hébert's until one o'clock in the morning; some excellent music was made there. Edmond About was there, always sparkling with wit. This evening the new pensioners arrive; great festivity at the Academy.
 
-My last letter had just gone, when I received M. Hébert's card giving me a rendezvous for the next day. I went to thank him, and his carriage took us on Monday morning to the Vatican. He received there two telegrams from M. Charles Blanc, who seems very pressed. — M. Hébert has given me a few good counsels; I shall work the whole week to follow them; after which he will come back once more, and I think that another week will not be too much to finish. He has an idea that hardly pleases me: he wants me to imitate in my copy an effect of light produced on the original by the window which lights it, by darkening in the painting the whole upper part. That is well done, it is true, but I shall indicate it as lightly as possible, because that becomes interpretation. The masters of that epoch did not know those researches of chiaroscuro. — M. Hébert was very content and is to write of it to M. Charles Blanc.
+*P.S.* — I receive your letter of the 18th. I was mistaken then. You do not speak to me of a visit to M. Charles Blanc; it is therefore by another way that he was informed. Make haste to go and see him; insist if he is not to be seen. Take my letter and excuse me for not having presented it sooner. Wholly yours.
 
-The account that you give me of your visit to M. Bin and to Joseph Blanc gave me great pleasure. It sustains one to feel oneself in community of artistic and political ideas with people whom one loves and esteems. Blanc has not only much intelligence, learning, and talent, he has also an excellent heart; he has known how to make himself loved by all who know him; we speak of him very often, and I am not the only one to miss him.
+*Madame Milliet to her son*
 
-As for the reproaches that may have been made me about my situation, I shall confess to you that they are rather in my imagination than in reality. Here is what it comes down to. Before knowing the details I have given him, de Pury is said to have said: "These radicals are all alike. Milliet gives himself many airs, but when it is a question of earning money, they bow and scrape." Evidently he was mistaken; I have neither cried out, nor bowed and scraped, but it is already too much to be suspected.
+Paris, January 25, 73.
 
-Madame Milliet to her son
+My poor darling, but you truly have the air of a criminal who imagines that everybody is concerning himself with him. I am convinced that this telegram has no importance; do consider that it costs the administration nothing.
 
-*Paris, 25 January 73.*
+There is question of revising certain judgments, your uncle was telling me; yours would probably be of the number and annulled; but until then, for the love of heaven, keep quiet! Send your picture as soon as possible, I shall await its arrival and I shall know well how to stir up M. Buon. You ought to go and wait for us in Florence, that would rest you.
 
-My poor darling, but you really have the air of a criminal who imagines that everyone is occupied with him. I am convinced that this telegram has no importance; consider then that it costs the administration nothing.
+Your father spoke of your affair to M. Belin, councilor of the prefecture. The latter said to him: "Let your son then accept commissions as long as he is given any. The future is ours; what he does, he does indeed for the Republic."
 
-There is talk of revising certain judgments, I have been told; yours would probably be among those annulled; but until then, for the love of heaven, keep quiet! Send your picture as soon as possible, I shall await its arrival, and I shall know well how to bring the journey to its end. You will have to go afterward to wait at Florence, that will rest you.
+4:30.
 
-Your father has spoken of your affair to M. Belin, councilor of the prefecture. The latter said to him: "Let your son accept commissions then as long as he is given any. The future is ours; what he does, he does well for the Republic."
+I have just come from madame Bin's. Her husband was never arrested, but he was called to Versailles before a court-martial to give an account of his conduct, and *since,* the government has given him commissions. I shall write to you tomorrow; I beseech you do not do anything foolish until then. I embrace you.
 
-*4:30.*
+*Paul M. to his mother*
 
-I come from Madame Bin's. Her husband has never been arrested, but he was called to Versailles before a council of war to render account of his conduct, and since then the government has given him commissions. I shall write to you tomorrow; I beseech you do no follies until then. I embrace you.
+Rome, January 28, 73.
 
-Paul M. to his mother
+My last letter had just gone, when I received M. Hébert's card giving me an appointment for the next day. [p. 85] I went to thank him, and his carriage took us Monday morning to the Vatican. He has received two telegrams from M. Charles Blanc who seems very pressed. — M. Hébert gave me some good advice; I shall work all week to follow it; after which he will come back once more, and I think that another week will not be too much to finish. He has an idea that hardly pleases me; he wants me to imitate in my copy an effect of light produced on the original by the window that lights it, leaving in half-shadow the whole upper part. That does very well, it is true, but I shall indicate it as lightly as possible, because that is becoming interpretation. The masters of that epoch did not know those refinements of chiaroscuro. — In sum M. Hébert was very pleased and is to write it to M. Charles Blanc.
 
-*Rome, 28 January 73.*
+The account that you give me of your visit to M. Bin and to Joseph Blanc gave me great pleasure. It sustains one to feel oneself in community of artistic and political ideas with men of that worth. Blanc has not only a great deal of intelligence, of education and of talent, he has also an excellent heart; he has known how to make himself loved by all those who know him; we speak very often of him, and I am not alone in missing him.
 
-My last letter had just gone, when I received M. Hébert's card giving me a rendezvous for the next day. I went to thank him, and his carriage took us on Monday morning to the Vatican. He received there two telegrams from M. Charles Blanc, who seems very pressed. — M. Hébert has given me a few good counsels; I shall work the whole week to follow them; after which he will come back once more, and I think that another week will not be too much to finish. He has an idea that hardly pleases me: he wants me to imitate in my copy an effect of light produced on the original by the window which lights it, by darkening in the painting the whole upper part. That is well done, it is true, but I shall indicate it as lightly as possible, because that becomes interpretation. The masters of that epoch did not know those researches of chiaroscuro. — M. Hébert was very content and is to write of it to M. Charles Blanc.
+As for the reproaches that are supposed to have been made to me on my situation, I shall confess to you that they are rather in my imagination than in reality. Here is what it comes down to. Before knowing the details that I gave him, de Pury is supposed to have said: "Those radicals are indeed all the same, they shout a great deal, but when it is a question of earning money, they bow and scrape." Evidently he was mistaken; I have neither shouted, nor bowed and scraped, but it is already too much to be suspected.
 
-The account that you give me of your visit to M. Bin and to Joseph Blanc gave me great pleasure. It sustains one to feel oneself in community of artistic and political ideas with people whom one loves and esteems. Blanc has not only much intelligence, learning, and talent, he has also an excellent heart; he has known how to make himself loved by all who know him; we speak of him very often, and I am not the only one to miss him.
+*Madame Milliet to her son*
 
-As for the reproaches that may have been made me about my situation, I shall confess to you that they are rather in my imagination than in reality. Here is what it comes down to. Before knowing the details I have given him, de Pury is said to have said: "These radicals are all alike. Milliet gives himself many airs, but when it is a question of earning money, they bow and scrape." Evidently he was mistaken; I have neither cried out, nor bowed and scraped, but it is already too much to be suspected.
+Paris, January 29, 73.
 
-Madame Milliet to her son
+We are not at all of the opinion that you should come and do the Rome competitions here, you might come off badly and be arrested in the middle. As for undertaking a big picture, it would have to be begun with spirit; if you are discouraged [p. 86] in advance, that is not the way to succeed. M. Bin and Joseph Blanc are of the opinion that you should accept a second copy. If it were offered you, I would go to M. Charles Blanc's, so that he might know well to whom he gives the commission. He will indeed have to listen to me this time, willingly or by force. In this connection, he has still not answered my request for an audience.
 
-*Paris, 29 January 73.*
+You must understand how desirous I should be, for the solution of all these questions, to see your copy gone, handed over, delivered, paid for. — How disagreeable your Hébert is! There are fifteen days lost. Louise's courses end on February 15 and the competitions (1) will be held only at the end of May; we would have had the time to make the journey during that interval. I do not know why your letters no longer reach us until the fourth day instead of the third. (2)
 
-We are not of the opinion that you come here to take the Rome competitions; you would arrive at it in a state of disturbance and have arrived in the middle of it. As for undertaking a great picture, one would have to begin it with enthusiasm; if you are discouraged in advance, that is not the way to succeed. M. Bin and Joseph Blanc are of the opinion that you accept a second copy. If it were offered to you, I would go to M. Charles Blanc's, so that he should know well to whom he gives the commission. He will indeed have to listen to me this time, willingly or by force. By the way, he has still not answered my request for an audience.
+[footnote: (1) For the teaching certificate in drawing.]
 
-You must understand how, for the solution of all these questions, I should be desirous of seeing your copy gone, delivered, paid for. — How disagreeable that Hébert of yours is! There is a fortnight lost. Louise's courses end on 15 February and the competitions (1) will not take place until the end of May; we should have had the time to make the journey during this interval. I do not know why your letters no longer reach us until the fourth day instead of the third. (2)
+[footnote: (2) They were perhaps passing through the *cabinet noir.*]
 
-(1) For the teaching of drawing.
-(2) They perhaps passed through the black cabinet.
+How your whole wardrobe must need a maternal review! We all embrace you very tenderly.
 
-How the whole wardrobe must have need of a maternal review! We all embrace you very tenderly.
+*Paul M. to his mother*
 
-Paul M. to his mother
+Rome, February 5, 73.
 
-*Rome, 5 February 73.*
+M. Hébert came to see my copy; he is very pleased with it and regards it as finished. He was as charming as can be and invited me to dinner for Sunday.
 
-M. Hébert has come to see my copy; he found it very good and regards it as finished. He was as charming as could be and invited me to dinner for Sunday.
+I do not intend to stay here next summer, I should like to go with you to Milan, to Venice or to Florence, but it is here that one sees the frescoes of Raphael and of Michelangelo, and there is nothing in the world that comes near that.
 
-I do not have the intention of attempting the competition next summer; I should like to go with you to Milan, to Venice, or to Florence, but it is here that one sees the frescoes of Raphael and of Michelangelo, and there is nothing in the world that approaches that.
+Mercié is back and is working with ardor at his fine group. The Academy is a very agreeable artistic center. I go now every Sunday to M. Hébert's evening parties and I am less bored there, since I have known the pensioners better. What hardly pleases me, is that one cannot go away before two o'clock in the morning.
 
-Mercié is back and works with ardor on his fine group; the Academy is a very agreeable artistic center. I go now every Sunday to M. Hébert's evening parties and I am less bored there, since I know the pensioners better. What hardly pleases me is that one cannot laugh at one's ease there until morning.
+I have not seen M. de Courcelles again, but I learned through dom Marcello that he had come back to see my copy last Sunday, [p. 87] in company with Mgr. de Mérode, with Mgr. Pacca, with Mlle de Montalembert and with Gregorio, the famous and too skillful restorer of old pictures. Dom Marcello paid me the most Italian praises.
 
-I have not seen M. de Courcelles again, but I had Dom Marcello, who told me that the former came to see my copy last Sunday, in the company of Monsignor de Mérode, of Monsignor Pacca, of Madame de Montalembert, and of Gregorio, the famous and too-skilled restorer of old pictures. Dom Marcello made me the most Italian of eulogies.
+M. de Courcelles has, it seems, asked M. Thiers to exhibit at the Louvre four pictures from dom Marcello's collection; they are the portraits by themselves (?) of Perugino, of Raphael, of Michelangelo and of Andrea del Sarto. No less than that! I believe that they would cut a sorry figure in the Salon Carré.
 
-M. de Courcelles has, it appears, asked M. Thiers to exhibit at the Louvre four pictures from the collection of Dom Marcello; they are the supposed works (?) of Perugino, of Raphael, of Michelangelo, and of Andrea del Sarto. Nothing less than that! I believe they would cut a sorry figure in the Salon Carré.
+*Paul M. to his mother*
 
-Paul M. to his mother
+Rome, February 13, 73.
 
-*Rome, 13 February 73.*
+Dom Marcello has come back to see me several times. He assures me that M. de Courcelles would easily have me obtain the commission for the frescoes of Melozzo that are in the sacristy of Saint Peter's... I would have only a word to say. That word, I shall not say it. I want to owe nothing to those people. They are evidently ignorant of my position, but I do not think that they will be ignorant of it long. Not being able to give the true reason that makes me refuse, I said, what is true besides, that I desire to make a picture. Dom Marcello has a flat and obsequious amiability. By dint of fine words, of offers of services and even of real services, these Jesuits have the art of winding themselves round you. He would like to have me copy a portrait of Raphael in the School of Athens, to compare it with the famous portrait that he possesses, and that I believe a Raphael painted by the most illustrious Gregorio himself.
 
-Dom Marcello has come back to see me several times. He assures me that M. de Courcelles would easily have me obtain the commission of the frescoes of Melozzo which are in the sacristy of Saint Peter's… I should have only a word to say. That word, I shall not say it. I do not wish to owe anything to those people. They are evidently ignorant of my position, but I do not think they will be ignorant of it for long. Not being able to give the true reason that makes me refuse, I have said, what is true moreover, that I desire to do a picture. Dom Marcello has an unctuous and obsequious amiability. By dint of fine words, of offers of services and even of real services, those Jesuits get one entangled. He would like to have a portrait of Raphael in the *School of Athens* copied, in order to compare it with the famous portrait he possesses, and which I believe to be a Raphael painted by the most illustrious Gregorio himself.
+*Louise M. to her brother*
 
-Louise M. to her brother
+Paris, February 15, 73.
 
-*Paris, 15 February 73.*
+I long to see your picture; I am sure that it will be one of the best copies in the Museum; you have already received many praises and, for you yourself to be pleased with it, it must be jolly good.
 
-I greatly long to see your picture; I am sure that it will be one of the best copies in the Museum; you have already received much praise and, for you yourself to be content with it, it must be quite remarkably good.
+In the way of politics, you must know the good news: [p. 88] the abdication of Amadeo and the proclamation of the Republic in Spain. The right is furious.
 
-In the matter of politics, you must know the good news: the abdication of Amadeo and the proclamation of the Republic in Spain. The right is bristling.
+I go and paint at the Louvre on Thursdays and Fridays; my grisaille has been finished for a long time, but M. Bourdon (1) will not let me put on the glazes; he is becoming a driveler and a bore. He claims that there are hardnesses in my rough and has me put on scumbles of white and of vermilion; he sticks them everywhere, that destroys the drawing, and it has to be done again. Then he has me put on again glazes that he butters with his fingers, going beyond all the contours.
 
-I go to paint at the Louvre on Thursday and Friday; my grisaille has been done for a long time, but M. Bourdon (1) does not come to let me put on the glazes; he becomes a driveler and a bore. He claims that there are hardnesses in my flesh-tints and makes me put on scumblings of white and vermilion; he stuffs it in everywhere, it destroys the drawing, and it must be done over. Then he makes me put on glazes again which he butters with his fingers, going beyond all the contours.
+[footnote: (1) A friend of M. Gleyre and a skillful copyist; he was a man of systems.]
 
-(1) Friend of M. Gleyre and a skilled copyist; he was a man of systems.
+I have not spoken to you of the *Erinnyes,* a new play by Leconte de Lisle, performed at the Odéon. Madame Marie Laurent is superbly atrocious in the role of Klytaimnestra; Kassandra and Elektra are also very good; there is only Orestes who is bad. Taillade is nevertheless a celebrated actor, but he has a drawling accent and he is not handsome. The costumes were rather good, except those of the secondary women's roles. They had peplums of several colors, a sort of little blue pelerine coming down to the waist, and a yellow skirt, or else green and violet; and with that too many petticoats underneath for it to be able to make pretty folds. The old men had superb white beards that had the look of being real.
 
-I do drawings of the *Erinyes*, a new piece by Leconte de Lisle, performed at the Odéon. Madame Marie Laurent is superbly stirring in the role of Klytaimnestra; Kassandra and Elektra are also very good; only Orestes is bad. Taillade is, however, a celebrated actor, but he has nothing that approaches that. The costumes were quite good, except those of the secondary women's roles. They had peplums of several colors, a sort of little white pelerine that descended to the waist, and a yellow skirt, or else green and violet; and with that too many petticoats underneath for it to make pretty falling folds. The old men had superb white beards which had the air of being real.
-
-Mama promised me that she would take me a second time to hear Madame Marie Laurent, to replace the ball of Rose's wedding. I had no wish to go to it; it is not worth the trouble of spending money to dance with heaps of reactionaries or theologians of the *Figaro*; I shall amuse myself much more at the theater.
+Mama promised me that she would take me a second time to hear madame Marie Laurent, to take the place of the ball for Rose's wedding. I did not insist on going to it, it is not worth while spending money to dance with heaps of reactionaries or of writers for the *Figaro;* I shall enjoy myself much more at the theater.
 
 #### 2
 
-Paul to his mother
+*Paul to his mother*
 
-*Rome, 19 February 73.*
+Rome, February 19, 73.
 
-At last I have finished! I dispatch tomorrow my copy of Melozzo. I fear that you will be disappointed in seeing it. The style of this fresco is still primitive and the personages are not very sympathetic; all those people there are false and cruel, true scoundrels, beginning with Sixtus IV who sought to have the Medici assassinated. All of them already Jesuits; not one who looks frankly in the face. Behind the pope stands his nephew Sixtus, a young man in black; he is the only one in whom one takes an interest, because he was later Julius II. The big fellow in red is Cardinal Riario Sforza; the two others, behind Platina, are, I have been told, other nephews of the pope, and I quite believe that the little dark one had the great abbé assassinated.
+At last I have finished! I send off tomorrow my copy of Melozzo. I fear that you may be disappointed on seeing it. [p. 89] The style of this fresco is still primitive and the personages are not very likable; all those people are false and cruel, real scoundrels, beginning with Sixtus IV who sought to have the Medici assassinated. All of them Jesuits already; not one who looks you frankly in the face. Behind the pope his nephew is standing, a young man in black; he is the only one in whom one takes an interest, because he was later Julius II. The tall fellow in red, is cardinal Riario Sforza; the two others, behind Platina, are, I have been told, two nephews of the pope, and I quite believe that the little dark one had the tall bewildered one assassinated.
 
-I copied as faithfully as I could, without seeking to correct my model, which I find quite ugly. Would you believe that this art so sincere and so powerful is still very little appreciated? Many people, and even artists, pitied me for having to copy "such a monstrosity," — that was the word. Evidently they do not look at it.
+I copied as faithfully as I could, without seeking to correct my model which I find very fine. Would you believe that this art so sincere and so powerful is still very little appreciated? Many people, and even some artists, pitied me for having to copy "such a monstrosity," it is their word. Evidently they understand nothing about it.
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 20 February 73.*
+Paris, February 20, 73.
 
-The proclamation of the republic in Spain continues to fill the whole right with rage; there is good hope in its viability, and, until now everything seems to go well. Here it is thought that the Prussians will have completely evacuated the territory at the latest by the first of September, and the right-wingers most clinging to their mandate will then find it impossible to prolong it beyond that; we have therefore the hope of being rid of them.
+The proclamation of the republic in Spain continues to fill the whole right with rage; there is good hope of its viability, and until now everything seems to be going well. Here it is thought that the Prussians will have completely evacuated the territory at the latest by the first of September, and the men of the right who cling the most to their mandate confess that it will be impossible for them to prolong it beyond that; we have therefore the hope of being rid of them.
 
-They agree too that the Chamber which succeeds them will be completely republican.
+They agree also that the Chamber that will succeed them will be completely republican.
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Rome, 26 February 73.*
+Rome, February 26, 73.
 
-We went to visit the Villa Madama, one of the purest masterpieces of the Renaissance. Imagine that the vandal who today possesses this marvel has taken a fine hall, painted by Giulio Romano, to make of it a henhouse. One must be at Rome to encounter a negligence so revolting, such a contempt of art. (1)
+We went to visit the Villa Madama, one of the purest masterpieces of the Renaissance. Just imagine that the vandal who possesses this marvel today has taken a fine hall, painted by Giulio Romano, to make of it a [p. 90] henhouse. One must be in Rome to meet with so revolting a carelessness, such a contempt for art. (1)
 
-(1) I was naïve; it is not only at Rome that one encounters vandals.
+[footnote: (1) I was artless; it is not only in Rome that one meets with vandals.]
 
-The carnival has been going on for a fortnight. The city, so calm ordinarily, and the inhabitants so grave, seem transformed. It is an animation, a gaiety, an exuberant folly. Much spirit and not the least disorder; much noise and no discordant cries; the carriages circulate in the midst of a thick crowd, without accident. In the Corso, horses at liberty run a race between two hedges formed by the spectators. Not the least jostling, each one stays in his place. In the evening not one drunken man! Our northern stocks are assuredly more brutal, our gaiety is disordered, and our ancestors barbarians.
+The carnival has been lasting here for 15 days. The city, so calm ordinarily and the inhabitants so grave seem transformed. It is an animation, a gaiety, a madness exuberant. A great deal of spirit and not the least disorder; a great deal of noise and no discordant cries; the carriages move about in the midst of a thick crowd, without accident. In the *Corso* the horses at liberty run a race between two hedges formed by the spectators. Not the least jostling, each stays in his place. In the evening not a drunken man! Our peoples of the North are assuredly more brutal, our gaiety is disorderly, and our gangling dances have remained those of our barbarian ancestors.
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Rome, 3 March 73.*
+Rome, March 3, 73.
 
-I can at last feed myself on Michelangelo, and I gorge myself on him! I have already made a sketch of the *Creation of the Sun* and I now copy the *Original Sin*. I shall be very happy to come and see them again at Paris. Michelangelo grips me so much that, if I go this summer to Venice, it will be only out of reason; I am becoming like M. Perrin, and I disdain at this moment the colorists.
+I can at last feed on Michelangelo and I take my fill! I have already made a sketch of the *Creation of the Sun* and I am now copying the *Original Sin.* I shall be very happy to see that again in Paris. Michelangelo grips me so much that, if I go this summer to Venice, it will be only out of reason; I am becoming like M. Perrin, and I disdain at this moment the colorists.
 
-That intriguer Dom Marcello will not let me go; at the Sistine Chapel, he comes to have me translate into French a letter from the celebrated engraver Mercuri, a letter of accommodation, attesting that the famous portrait is indeed that of Raphael painted by himself. He will have this letter printed at the end of the catalogue of his gallery. While I was doing this bad copy, he invited me to come to his house; not having found me, he had his picture restorer make the copy of the portrait of Raphael which is in the *Disputation of the Holy Sacrament*. M. de Courcelles is going to make a gift of this copy to M. Thiers. I prefer that it has been arranged thus; I shall not find myself mixed up in the more or less shady affairs of those Jesuits.
+That schemer of a dom Marcello came to pester me at the Sistine Chapel, to have me translate into French a letter from the celebrated engraver Mercuri, a letter of complaisance, attesting that the famous portrait is indeed that of Raphael painted by himself. He will have this letter printed at the end of the catalogue of his gallery. While I was having my copy packed, dom Marcello had come to my studio and, not having found me, he had his restorer of pictures make the copy of the portrait of Raphael that is in the *Disputation of the Holy Sacrament.* M. de Courcelles is going [p. 91] to make a present of this copy to M. Thiers. I would rather that it had been arranged thus; I shall not find myself mixed up in the more or less shady affairs of these Jesuits.
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 5 March 73.*
+Paris, March 3, 73.
 
-I think that your picture will arrive today in Paris; I shall therefore go tomorrow in search of M. Buon or to the Ministry of Fine Arts.
+I think that your picture will arrive today in Paris; I shall go tomorrow then in quest of M. Buon or to the Ministry of Fine Arts.
 
-*Paris, 9 March 73.*
+Paris, March 9, 73.
 
-Here is indeed another affair; your picture is mislaid, lost, who knows! It does not arrive. Saturday I went back to M. Buon's, who had not written to me: "But, my poor lady, we have no picture! What is to be done and what has become of it? The time limit is well past, I have written to the railway, no answer." He added: "Go, I beg you, yourself to see at the railway, inquire." I went there, I went to the customs, to Bercy where pictures often lie in arrears; I found nothing. I went this morning to the Messageries, there was nothing. I was told to have a receipt sent to me at once from the ticket office at Rome. You will make your application immediately, so that I can take the necessary steps. Provided the crate is not broken and the picture has not had some jolt on the way!
+Here is quite another affair; your picture is mislaid, lost, no one knows! It does not arrive. On Saturday I went back to M. Buon's who on seeing me exclaimed: "But, my poor lady, we have no picture! What can have become of it? the time allowed is well past, I have written to the railroad and I have no answer." He added: "Go, I beg you, yourself and see at the railroad, make inquiries." I went there, I went to the customs, to Bercy where parcels often lie unclaimed; I found nothing. I went this morning to the Messageries, there was nothing. I was told to have sent to me at once a receipt from the office that received the parcel in Rome. You are therefore going to send me this paper immediately, so that I may take the necessary steps. Provided that the case is not broken and that the picture has not had some accident!
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 12 March 73.*
+Paris, March 12, 73.
 
-How does it happen, dear child, that a picture which must have left after yours, the copy made by M. Chartran, has been since the 9th at the Palace of Industry, while yours has not arrived? I am going to go back to see M. Buon, who is much annoyed. Send me the railway receipt, so that I may take the necessary steps. It is only to you that such things happen. There must certainly be a fault somewhere. M. Buon, who is very surly, has been charming to me.
+How does it come about, dear child, that a picture that must have left after yours, the copy made by M. Chartran, has been since the 9th at the Palais de l'Industrie, whereas yours has not arrived? I went back yesterday to see M. Buon who is much annoyed. Send me the receipt from the railroad, so that I may take the necessary steps. It is only to you that such things happen. There must certainly be some fault of yours in it. M. Buon, who is said to be very crabbed, was charming to me.
 
-Farewell, I send you a handful of vexations.
+Farewell, I send you a fistful of insults.
 
-Madame Alix Payen to her brother
+[p. 92] *Madame Alix Payen to her brother*
 
-*14 March 73.*
+March 14, 73.
 
-In her last letter, mama must have shown you her anger; we have sent you to the devil, we have given you the most frightful names, but the most deserved. We no longer called you anything but "the dear idiot." I hope that the Museum of Copies will soon be open and that we shall be able to see your work there.
+In her last letter, mama must have manifested her anger to you; we sent you to the devil, we gave you the most frightful names, but the most deserved. We no longer called you anything but "the dear idiot." I hope that the Museum of Copies will soon be open and that we shall be able to see your work there.
 
 #### 3
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Saturday 15 March 73.*
+Saturday March 15, 73.
 
-At last it is found! M. Charles Blanc has seen it and accepted it. There was on the crate "consignment of M. Benner." You gave me the occasion to see M. Buon as he often is, it appears, that is to say, hardly amiable. You ought to have put on the address: "Copy after Melozzo da Forli, consignment of M. Milliet." I asked him whether M. Charles Blanc was content with your copy; he answered me: "Yes, M. Charles Blanc finds the copy well made, and he is satisfied with it, but he would be still more so if your son had not taken it into his head to imitate the spots of dust which are on the original and to dirty his picture." (1) "I believe," I said to him, "that it is on the advice of M. Hébert that my son did that." Perhaps it was only a light glaze that could be removed, but I did not speak of it, not knowing your opinion. Now that your picture has arrived safe and sound, we should be very desirous to see this copy, while waiting to see the copyist.
+At last it is found! M. Charles Blanc has seen it and accepted it. There was on the case "sent by M. Benner." You gave me the occasion to see M. Buon such as he often is, it appears, that is to say not very amiable. You ought to have put on the address: "Copy after Melozzo da Forlì, sent by M. Milliet," it is the *a b c.* I asked him whether M. Charles Blanc was pleased with your copy; he answered me: "Yes, M. Charles Blanc finds the copy well done, and he is satisfied with it, but he would be still more so if your son had not taken it into his head to imitate the spots of dust that are on the original and to dirty his picture." (1) "I believe, I said to him, that it is on M. Hébert's advice that my son did that." Perhaps it is only a light glaze that could be taken off, but I did not speak of it, not knowing your opinion. Now that your picture has arrived safe and sound, we should be very desirous of seeing this copy, while waiting to see the copyist.
 
-(1) It was no doubt the impression of M. Buon rather than that of M. Charles Blanc.
+[footnote: (1) It was no doubt the impression of M. Buon rather than that of M. Charles Blanc.]
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Rome, 19 March 73.*
+Rome, March 19, 73.
 
-… If in my copy I have imitated the spots and the effect of time, it is in no way from a puerile search for trompe-l'œil, it was a necessity for the harmony of the picture; there are destroyed parts, a hand for example, that I did not wish to restore. Forced to imitate the deteriorations on one side, I was led to imitate them everywhere, but I did it as soberly as possible, conforming in that to the instructions of M. Hébert and of all the artists I have consulted. I followed their advice all the more willingly because I am convinced that literal translations are good and not free interpretations. I therefore copied the defects of the model, the little faults of perspective, the heads which are not of a piece; Platina, for example, squints a little, he has a sort of nervous tic of the head; one will not fail to hold me guilty of those defects of my model, I expect it. I know very well what is lacking in my copy, but I think, however, that it brings the original close to those who shall have taken the trouble to study it.
+... If in my copy I imitated the spots and the effect of time, it is not through a puerile seeking after trompe-l'œil, [p. 93] it was a necessity for the harmony of the picture; there are destroyed parts, a hand for example, that I did not want to restore. Forced to imitate the deteriorations on one side, I was led on to imitate them everywhere, but I did it as soberly as possible, conforming in that to the instructions of M. Hébert and of all the artists whom I consulted. I followed their opinion all the more willingly as I am a partisan of literal translations and not of free interpretations. I therefore copied the faults of the model, the little mistakes of perspective, the heads that are not in keeping. Platina, for example, squints a little; he has a sort of harelip; they will not fail to put all that on the back of the poor copyist, I expect it. I know very well what is wanting to my copy, but I believe nevertheless that it will recall the original to those who have given themselves the trouble of studying it.
 
-We made last Sunday a charming excursion to Tivoli. We were nine in two carriages, our day was very agreeable and I often said to myself: it is truly gayer than New Caledonia. In the evening, although passably tired, I went to M. Hébert's, who is to leave shortly. I did not wish to have the air of visiting him only when I had need of him. He had received a letter from M. Charles Blanc, who thanked him for the advice he had given me and who made him a eulogy of me, among other things. I saw that that gave him pleasure. Naturally M. Charles Blanc spoke of it only after my letter.
+We made last Sunday a charming excursion to Tivoli. We were nine in two carriages; our day was very agreeable and I often said to myself: it is truly gayer than New Caledonia. In the evening, although passably tired, I went to M. Hébert's, who is to leave shortly. I did not want to have the air of paying him a visit only when I had need of him. He had received a letter from M. Charles Blanc, who thanked him for the advice that he gave me and that was in fact very useful to me. I saw that it gave him pleasure. Naturally M. Charles Blanc spoke of it only according to my letter.
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 30 March 73.*
+Paris, March 30, 73.
 
-We shall not be able to see your copy until 15 April. I think that the delay in the payment proceeds only from the formalities. I went to M. Gleyre's to tell him that your copy had arrived. He approves your having reproduced faithfully the little incorrectnesses of the model. I told him that M. de Courcelles was proposing to you to do frescoes in the sacristy of Saint Peter's, that you had only a word to say, and that you had not wished to. He took a distressed air: "Ah! an artist, to refuse that! a picture that no one can see? is there no means of making him come back on his decision?" — With these means we have made each other too unhappy all winter, and I had vowed to myself not to torment you any more. If you knew, my dear child, how it grieves me to grieve you, and for six months I have done nothing else; but I can do nothing about it.
+We shall not be able to see your copy until April 15. I think that the delay brought to the payment comes only from the emptiness of the cashbox. I went to M. Gleyre's to tell him that your copy had arrived. He approves of your having faithfully reproduced the little incorrectnesses of the model. I told him that M. de Courcelles was proposing to you to copy some frescoes in the sacristy of Saint Peter's, that you had only [p. 94] a word to say, and that you had been unwilling. He took on a distressed air: "Ah! an artist, to refuse that! a picture that no one can see! is there no way to make him go back on his decision?" — I answered that we had made one another too unhappy all winter long, and that I had indeed sworn to myself not to torment you any more. If you knew, my dear child, how it pains me to give you pain, and for six months I have been doing nothing but that; but I can do nothing about it.
 
-Louise M. to her brother
+*Louise M. to her brother*
 
-*Paris, 17 April 73.*
+Paris, April 17, 73.
 
-We have just seen your picture, which pleased us greatly. The personages are far from being pretty fellows, but one sees that they are portraits striking in their resemblance and that you copied conscientiously.
+We have just seen your picture which pleased us very much. The personages are far from being pretty fellows, but one sees that they are portraits of a striking likeness and that you copied them conscientiously.
 
-The power of attorney was found well done at the Fine Arts, but at the Treasury they told mama that it had to be legalized at the Ministry of Foreign Affairs.
+Your power of attorney was found well drawn up at the Fine Arts, but at the Treasury mama was told that it had to be legalized at the Ministry of Foreign Affairs.
 
-Madame Milliet to her son *(same letter)*
+*Madame Milliet to her son* (same letter)
 
-I went to the Ministry of Foreign Affairs to fetch your power of attorney, from there to the Treasury; there they told me: "Now it must be registered and stamped." I went into two dens where two moldy old notaries stagnate; they scrawled yet something more which cost me 6 francs, then I went back to the Treasury. They told me: "These papers must be examined anew and notice given of the payment, come back in six days." I got angry and they told me: "Well, come back in three days." I am afraid they will yet find some obstacle. It is mightily hard to wrest from them the fruit of the operation.
+I went to the Ministry of Foreign Affairs to fetch your power of attorney, from there to the Treasury; there I was told: "Now it has to be registered and stamped." I went into two dens where two old moldy notaries are stagnating; they scrawled something more that cost me 6 francs, then I went back to the Treasury. I was told: "These papers must be examined again and notice given of the payment, come back in six days." I got angry and I was told: "Well, come back in three days." I do not know whether they are going to find some obstacle yet. It is jolly hard to tear it from them. I shall give you an account of the operation.
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 19 April 73.*
+Paris, April 19, 73.
 
-At last, dear child, I have just received your money. So here is this affair finished. You have no idea of all the formalities that must be fulfilled. Today I had to present your papers in six offices, among others to the office of oppositions; that was the difficult Rubicon to cross. No obstacle arose, I drew your 6,000 francs intact.
+At last, dear child, I have just received your money. There then is that affair ended. You have no idea of all the formalities that must be fulfilled. Today I had to present [p. 95] your papers in *six* offices, among others at the office of attachments; that was the Rubicon difficult to cross. No obstacle arose, I drew your 6,000 francs intact.
 
-Tomorrow I shall again go to M. Gleyre's to ask him how he finds your copy.
+Tomorrow I shall try to go to M. Gleyre's to ask him how he finds your copy.
 
-The moral of all this, my dear boy, is that the judgment which so upset us is completely ignored, or if it is not, no more importance has been attached to it than it deserved, that is to say, none. Which does not, however, mean that you were not very culpable and extremely imprudent. — Continuation of the moral: your copy being found very good, you are no one's obliged party; moreover, you can have others when you wish, which makes me not understand why you deprived yourself of it, if that suited you. In a word, it would be better to do a picture for the next exhibition.
+The moral of all this, my dear lad, is that the judgment that upset us so much is completely unknown, or, if it is not, they have attached to it only the importance that it deserved, that is to say none. Which does not mean however that one should trust to it completely and come back to Paris; that would be imprudent. — Continuation of the moral: your copy being found very good, you are obliged to no one; moreover, you will have others when you wish, and I do not see why you should deprive yourself of them, if it suits you. I believe nevertheless that it would be better to make a picture for the next exhibition.
 
-We shall go on Monday to the wedding of Louise Juif; she marries M. Guieysse.
+We shall go on Monday to the wedding of Louise Juif; she is marrying M. Guieysse.
 
-The rumor runs that the pope is very ill, if he is not already dead. The Museums are going to be closed.
+The rumor is running that the pope is very ill, if he is not already dead. The Museums are going to be closed.
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Rome, 20 April.*
+Rome, April 20.
 
-… I am very glad that my copy pleases you, but what prevents me from attaching too much importance to your judgment is the knowledge that, if I had a daub, you would probably have found it superb all the same.
+... I am very glad that my copy pleases you, but what prevents me from attaching too much importance to your judgment, is knowing that, if I had made a daub, you would probably have found it superb all the same.
 
 #### 4
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 22 April 73.*
+Paris, April 21, 73.
 
-You made me very happy yesterday, dear child; we went, Louise and I, to see M. Gleyre. He held out his hand to me and said to me: "I come from the Museum of Copies, I am very content with that of your son, it is very good; and how rare good copies are; most of them, you see, are calumnies against the painters; all the Flemings are frightfully bad, the Velázquezes are painful to see. When one sees a fine original picture, one tries to divine how the artist could have arrived at this result; but the copyists do not seem to have preoccupied themselves with that for a single instant, they have contented themselves with an approximation which renders neither the impression nor the handling, whereas your son has put into his copy the conscientiousness that he puts into everything he does. In seeing his copy, I believed I saw the original again, I found myself back at the Vatican, it is a true enjoyment."
+You made me very happy yesterday, dear child; we went, Louise and I, to see M. Gleyre. He held out his hand to me and said to me: "I have just come from the Museum of Copies, I am very pleased with your son's, it is very good; and the fact is they are rare good copies! the greater part, you see, are calumnies toward the painters; all the Flemings [p. 96] are frightfully bad, the Velázquezes are painful to see. When one sees a fine original picture, one seeks to guess how the artist was able to arrive at that result; but the copyists do not seem to have preoccupied themselves with that a single instant, they contented themselves with an approximation that renders neither the impression, nor the handling, whereas your son put into his copy the conscience that he puts into all that he does. On seeing his copy, I believed I was seeing the original again, I found myself back in the Vatican, it is a real enjoyment."
 
-Not a copy, and those of Baudry are the only ones that he found very interesting. M. Gleyre is extremely difficult, it is only the more flattering for you to have satisfied him. "Thus," I said to him, "Paul's copy will not be a blot at the Museum. — But yes," he answered me, "it will be a blot, but in the inverse sense of what one usually understands by that. Eh," he added, smiling at me, "how well you did to force him to send this copy; it is excellent and that sets him very honorably. — Oh," I said to him, "it is indeed thanks to you; for if you had not supported me, I would not have struggled against him as I have done." — Well, everything is for the best. Now, he must do a picture, and if he has the courage to do it at Rome, one is there in the best conditions to do good painting. Only, if he has not had the fevers last year, he is going to have them this summer, he must avoid the great heats.
+In sum your copy and those of Baudry are the only ones that he found very interesting. M. Gleyre is extremely hard to please, it is only the more flattering for you to have satisfied him. "So, I said to him, Paul's copy will not be a blot on the Museum. — But yes, he answered me, it will stand out, but in the opposite sense from what is habitually meant by that. Ha, he added with a smile, how well you did to force him to send that copy; it is excellent and it sets him up very honorably. — Oh, I said to him, it is indeed thanks to you; for if you had not supported me, I would not have struggled against him as I did. — Well, all is for the best. Now, he must make a picture, and if he has the courage to make it in Rome, one is there in the best conditions for doing good painting. Only, if he did not have the fevers last year, he will have them this summer, he must leave before the great heats."
 
-He was so good, so paternal, that I should have wished to be able to tell him the motive which prevents us from going to join you. (1) — "We must go and see him, that child," he said to me. You are certainly, my dear, one of the persons whom he loves. His picture of the *Return of the Prodigal Son* is well advanced and, as I told him that I was going to announce to you that it was almost finished: — "Tell him well that it is a picture I have failed at, I have rendered nothing of what I wished to do; if I were younger, if I were at Rome, but I no longer do anything good." It is sad to see a man so discouraged. I want to note for you yet another idea of his that struck me: We were speaking of I no longer know what copy after Giotto, and I said: "One must have faith to do those pictures. — Not at all," he said to me, "Perugino was an atheist; one must have faith in what one does, and that suffices."
+He was so good, so paternal that I should have liked to be able to tell him the motive that prevents us from going to join you. (1) — "You will have to go and see him, that child," he was saying to me. You are certainly one of the rare persons whom he loves. His picture of the *Return of the Prodigal Son* is well advanced and, as I was telling him that I was going to announce to you that it was almost finished: — "Tell him well, that it is a failed picture, I have rendered nothing of what I wanted to do. Ah, if I were younger, if I were in Rome, but I no longer do anything good." It is sad to see a man so discouraged. I want to note down for you one more idea of his that struck me: We were speaking of I [p. 97] no longer know what copy after Giotto, and I was saying: "One must have faith to make those pictures. — Not at all, he said to me, Perugino was an atheist; one must have faith in what one does, and that suffices."
 
-(1) See chapter V.
+[footnote: (1) See chapter V.]
 
-I copy from the *Rappel* the subject set for the Prix de Rome, the competition called of the 36 hours; this subject was drawn from M. Cabanel. It is a passage from the poem (?): *Super flumina Babylonis*: "We have hung up our lyres on the willows of the bank, saying: One does not sing on the land of exile."
+I copy from the *Rappel* the subject given for the Prix de Rome, the so-called 36-hour competition, this subject was given by M. Cabanel. It is a passage from psalm 137: *Super flumina Babylonis:* "We hanged our lyres upon the willows of the bank, saying: One does not sing in the land of exile."
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Rome, 20 April 73.*
+Rome, April 20, 73.
 
-Your two letters cheered me greatly, above all the one where you speak to me of M. Gleyre and of his judgment on my copy. I feared that it would not be to his taste.
+Your two letters cheered me up very much, above all the one in which you speak to me of M. Gleyre and of his judgment on my copy. I was afraid that it might not be to his taste.
 
-I have just seen *Rabagas* performed in Italian by excellent actors. The piece does not lack wit in the first acts; it has a great success with the Italians, very positive people; the piece seems made for them. It is the work of a malevolent and egoistic observer, who seeks to flatter the lowest instincts of the bourgeoisie, by making fall back upon a whole party the defects or the absurdities of a few ambitious men. To have the piece accepted in Paris, that was a veritable cowardice. When one shoots people, one might dispense with mocking them and insulting them. There would be a fine piece to be made for a man who had a little heart and who sincerely loved the people. Beside the ambitious man without convictions, one would have to show a man like Delbrouck, devoted unto death, and not make of good sense and of honesty the privilege of a single class and of a single party.
+I have just seen *Rabagas* played in Italian by excellent actors. The play does not lack wit in the first acts; it has a great success with the Italians, very positive people; the play seems made for them. It is the work of a malevolent and selfish observer, who seeks to flatter the lowest instincts of the bourgeoisie, by making fall back on a whole party the faults or the absurdities of a few ambitious men. At the moment when the play was performed in Paris, it was a veritable act of cowardice. When people are being shot, one might dispense with mocking them and insulting them. There would be a fine play to make for a man who had a little heart and who sincerely loved the people. Beside the ambitious man without convictions, one would have to show a man like Delbrouck, devoted even unto death, and not make of good sense and of honesty the privilege of a single class and of a single party.
 
-Louise M. to her brother
+*Louise M. to her brother*
 
-*Paris, 28 April 73.*
+Paris, April 28, 73.
 
-Mama has just received a letter which gave us great pleasure; it is entirely in the hand of M. Charles Blanc. I send you a copy of it, for fear that the original letter might be lost on the way. You will see that it is not because it is yours that we find your copy very good; M. Gleyre, who is so difficult, says that it is the best of all. — As for your picture of the *Prodigal Son*, it is well drawn, well modeled, but the movements and the expressions lack a little life; there are too many little details, then one sees too much that he makes use of the mannequin, which gives something cold and immobile. For the rest, he is more discouraged than ever; he tells you frankly that, were it not already nearly finished, he would not finish it. He says that one is very happy to have your age, because one admires the great masters and one has the hope of approaching them, whereas he, he knows just enough to see that he does not approach them, and he is too old to make progress. We were very content to see all the interest he takes in you.
+Mama has just received a letter that gave us great pleasure, it is entirely in the hand of M. Charles Blanc. I send you the copy of it, for fear that the original letter may be lost on the way. You will see that it is not because it is by [p. 98] you that we find your copy very good; M. Gleyre, who is so hard to please, says that it is the best of all. — As for his picture of the *Prodigal Son,* it is well drawn, well modeled, but the movements and the expressions lack life a little; there are too many little details, then one sees too much that he uses the lay figure, which gives something cold and motionless. For the rest he is sadder and more discouraged than ever. If this picture were not already bought, he would not finish it. He says that one is very happy to be your age, because one admires the great masters and one has the hope of coming near them, whereas he, he knows just enough of it to see that he knows nothing, and he is too old to make progress. — We were very pleased to see all the interest that he takes in you.
 
-MINISTRY OF PUBLIC INSTRUCTION,
-OF RELIGIONS AND OF FINE ARTS
+*MINISTRY OF PUBLIC INSTRUCTION, OF WORSHIP AND OF FINE ARTS*
 
-Monsieur Charles Blanc to Madame Milliet
+Monsieur Charles Blanc to madame Milliet
 
-*24 April 1873.*
+*April 24, 1873.*
 
-Madame,
-The copy after Melozzo executed by M. Milliet, your son, is very well made and conscientiously. Everyone is very satisfied with it, and I address to you, Madame, all my compliments. If you have nothing else to ask me, I shall dispense with sending you a letter of audience, to spare your time and mine.
+*Madame,*
 
-Please accept, Madame, the expression of my most distinguished sentiments.
+*The copy after Melozzo executed by M. Milliet, your son, is very well done and conscientiously. Everybody is very satisfied with it, and I address to you, Madame, all my compliments. If you have nothing else to ask of me, I shall dispense with sending you a letter of audience to spare your time and mine.*
 
-Charles Blanc.
+*Be so good as to accept, Madame, the expression of my most distinguished sentiments.*
 
-## IV — The Sixteenth of May
+*Charles Blanc*
 
-A marriage project. — Fall of Thiers. — An examination for the teaching of drawing.
+### IV. The Sixteenth of May
+
+[p. 101] A plan of marriage. — Fall of Thiers. — An examination for the teaching of drawing.
 
 #### 1
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 3 March 73.*
+Paris, March 3, 73.
 
-I have to tell you of an adventure which intrigues us greatly. Last Wednesday, I received the visit of Aunt Lise (sister of Madame Payen, the mother); she came on behalf of M. Bouillette to ask me for Alix in marriage for a writer whom she would not name. He is, she says only, a very well-known journalist, who has been a deputy. This gentleman knows that Alix has no dowry; he earns enough, he says, to do without it; he seeks only a pearl and he believes he has found her. Alix wanted to answer no, before knowing of whom it was a question; I thought that she might have regrets later. In the matter of well-known journalists, having been deputies, we hardly see any but Lockroy. There is indeed Glais-Bizoin, but he is 66 years old; your uncle claims jokingly that it must be Gambetta, and he calls Alix Madame the President; we are all intrigued.
+I have to tell you of an adventure that puzzles us very much. Last Wednesday, I received the visit of aunt Lise (sister of madame Payen the mother), she was coming on behalf of M. Bouillette to ask me for Alix in marriage for a writer whom she would not name. He is, she said only, a very well-known journalist, who has been a deputy. This Gentleman knows that Alix has no dowry; he earns enough, he says, to do without one; he is seeking only "a pearl" and he believes he has found it. — Alix wanted to answer no, before knowing who is in question; I thought that she might have regrets later. In the way of well-known journalists, who have been deputies, we see hardly anyone but Lockroy. There is indeed Glais-Bizoin, but he is 66; your uncle claims in jest that it must be Gambetta, and he calls Alix madame la Présidente; we are all very puzzled.
 
-I assure you that I have no desire to see Alix remarry; I believe her happy in our midst; all work is not, it is true, very assured, it is little paid, but she will never lack for anything with us; her absence would make for us an immense void, and we all desire to keep her. One is more difficult at her age than at 18, and it is probable that she will say no.
+I assure you that I have no desire to see Alix remarry; I believe her happy in the midst of us; her work is not, it is true, very secure, it is little paid, but she will never want for anything with us; her absence would make an immense void for us, and we all desire to keep her. One is harder to please at her age than at 18, and it is probable that she will say no.
 
-Nicole is soon going to be a father. This moment frightens him, and he beseeches his wife in good faith to delay it as much as she can.
+[p. 102] Nicole is soon going to be a father. This moment frightens him, and he begs his wife in good faith to delay it as much as she can.
 
-Louise M. to her brother
+*Louise M. to her brother*
 
-*Paris, 6 March 73.*
+Paris, March 6, 73.
 
-Here we are back from that dear Colonie; we saw it again with pleasure, one is not bored there at all. We made tables turn with Madame Charlot, but as we are not mediums, only inferior spirits came. The Prussian who was killed and buried near La Colonie had to tell his story in a little wooden pedestal table, he never comes out of it, he answers only yes or no, not knowing how to speak French: he was a rascal, he is in the shadows. As he loves music greatly, M. Pouliquen played him a waltz, and at once he set himself to dance; he waltzed to perfection; all the while turning, he marks the three beats. Then we made an iron pedestal table turn; there came the wife of Clément, the carter, but as she knows neither how to read nor to write, she had trouble making herself understood. She told us that she had not died of a cancer, as was believed; she took the remedies that had been given to her for external use and swallowed them. Her husband was accused of having been the murderer; she told the story and said that her husband had been an accomplice in the crime, but that it was the miller's wife herself who had killed her husband; he was in the stable, she dealt him a blow with a pitchfork to the head and said that it was a kick from a horse; then she married the gendarme who guarded her in prison.
+Here we are back from that dear Colony; we saw it again with pleasure, one is not bored there at all. We made tables turn with madame Charlot, but as we are not mediums, only inferior spirits came. The Prussian who was killed and buried near the Colony has taken up his abode in a little wooden pedestal table, he never comes out of it, he answers only by yes and by no, not knowing how to speak French: he was a rascal, he is in darkness. As he is very fond of music, M. Pouliquen played him a waltz, and at once he began to dance; he waltzes to perfection; while turning, he marks the three beats. Then we made an iron pedestal table turn, into which came the wife of Clément, the carter, but as she can neither read, nor write, she had trouble in making herself understood. She told us that she had not died of a cancer, as was believed; she took the remedies that she had been given for external use and swallowed them. Her husband was accused of having killed a miller whose wife he loved; she said that her husband had been an accomplice in the crime, but that it was the miller's wife herself who had killed her husband; he was in the stable, she gave him a blow of a pitchfork on the head and said that it was the kick of a horse; then she married the gendarme who was guarding her in prison.
 
-The miller's wife came again; she is a Russian lady, of whom Madame Jasikof had spoken to us; she gave us information about our first existences. I was asparagus, then fish, oriole, wood, an old shoe, and an eater. Madame Charlot was a medicinal plant, a cedar of Lebanon, then a woman; she is a new soul. All that amused us greatly.
+Another spirit came besides; it is a Russian lady, of whom madame Jasikof had spoken to us; she gave us some information on our first existences. I was an asparagus, then a fish, a trout, a rabbit, and always eaten. Madame Charlot was a medicinal plant, a cedar of Lebanon, then a woman, she is a new soul. All that amused us very much.
 
-We go to lectures by M. Chavée on man. He considers the whole man as a triangle, composed of electricity (yellow), of light (blue), and of caloric (red). Our nervous fluid can be concentrated in a table, it is that which has given birth to this mad belief in spiritism. The sensitive faculties are not in the brain, but in the medulla oblongata. Man is a coordination of spinal souls, subordinated to a cerebral soul, etc.
+We go to lectures by M. Chavée on man. He considers every man as a triangle, composed [p. 103] of electricity (yellow), of light (blue) and of caloric (red). Our nervous fluid can be concentrated in a table, that is what has given birth to that mad belief in spiritualism. The sensitive faculties are not in the brain, but in the medulla oblongata. Man is a coordination of spinal souls, subordinated to a cerebral soul, etc...
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Rome, 6 March 73.*
+Rome, March 6, 73.
 
-The story of the illustrious unknown who asks for Alix in marriage, without ever having seen her, seems to me quite romantic. I think he has not the pretension that she marry him without knowing his name. It seems to me that Lockroy would answer rather well to the description given. But is it not M. Bouillette who pushes for this marriage, and is it quite sure that the future husband thinks seriously of it? In general I do not much like journalists; I confess that there is one here who has told me so many ugly things about his colleagues that it has made me distrustful. Keep me informed of this mystery. I should like to see Alix come out of the precarious position in which she finds herself, and I claim at the very least a wedding journey to Italy.
+The story of the illustrious unknown who asks for Alix in marriage, without ever having seen her, seems to me very romantic. I think that he does not have the pretension that he should be married without his name being known. It seems to me that Lockroy would answer well enough to the description given. But is it not M. Bouillette who is pushing for this marriage, and is he quite sure that the future husband is thinking of it seriously? In general I do not much like journalists; I know one here who has told me so many ugly things about his colleagues that it has made me distrustful. Keep me informed of this mystery. I should like to see Alix come out of the precarious position in which she finds herself, and I claim at the very least a honeymoon in Italy.
 
-I hear much spoken at this moment of the lectures of the Académie de France. A young scholar from the École Normale gives a course of Roman History which is said to be very interesting. A few Frenchmen, who regret like me the privation of all intelligent distraction, would have had great pleasure in attending it; we did not neglect to have ourselves invited, but in vain. It is, with these gentlemen the pensioners, a certain narrowness of mind that one encounters only too often among the privileged. Truly superior minds would avoid thus making others feel their superiority. Art and science are things that one can share liberally without losing anything of them.
+There is much talk at this moment of the lectures of the Academy of France. A young scholar from the École normale is giving a course in Roman History that is said to be very interesting. A few Frenchmen, who regret as I do the privation of all intelligent distraction, would have had great pleasure in attending it; we neglected nothing to have ourselves invited, but in vain. It is, with messieurs the pensioners, a certain narrowness of mind that one meets with only too often among the privileged. Truly superior minds would avoid making others feel their superiority thus. Art and science are things that one can share liberally without losing anything of them.
 
-I often regret the books that I left in Paris. If I had them here, I would have tried to organize, not lectures, but little talks. There are here a few young people whom that would interest, but it is always difficult to find an hour that disturbs no one.
+I often miss the books that I left in Paris. If I had them here, I would have tried to organize, not lectures, but readings and talks. There are here [p. 104] a few young people whom that would interest, but it is always difficult to find an hour that disturbs no one.
 
-Alix to her brother Paul
+*Alix to her brother Paul*
 
-*Paris, 21 March 73.*
+Paris, March 21, 73.
 
-Here once again the journey to Italy is delayed, and this time (you are going to be vexed with me about it), it is I who am the cause of it. You already know that M. Bouillette was proposing a marriage for me to mama. As I had divined at once, it is indeed Édouard Lockroy who is in question. You know that I have no desire to remarry, and it is solely because it is Lockroy, whose ideas are so conformable to ours, that I decide to give a sequel to this project. All that we know of him so far is in his favor. You see already that he holds in no way to fortune, and yet his position is fine enough to allow him to make a rich marriage. He wants, he has told M. Bouillette, a wife who is reasonable enough to accept his position with all the disagreeable consequences that may flow from it, that is to say, prison, duels, exile perhaps; he wants a soul who understands and shares his opinions. He heard me spoken of at M. Bouillette's and desired to know me. Before our seeing each other, I wished him to be informed of what had happened to Henri, and now, within a few days, there will probably be a solemn interview. You think how worried I should be. Is there anything more difficult than such a position? I laugh at it, for I imagine that it is not I who am in question. He is 35 years old, but appears 30. According to M. Bouillette, he is an only son: his father, formerly director of the Théâtre-Français, has a rather fine fortune; the son is received as the child of the house at Victor Hugo's; you see that I should be there in full radicalness.
+Here once more is the journey to Italy delayed, and this time (you are going to be cross with me), it is I who am the cause of it. You know already that M. Bouillette was proposing to mama a marriage for me. As I had guessed at once, it is indeed Édouard Lockroy who is in question. You know that I have no wish to remarry, and it is solely because it is Lockroy, whose ideas are so conformable to ours, that I am deciding to follow up this plan. All that we know of him so far is in his favor. You see already that he in no way cares about fortune, and yet his position is fine enough for him to be able to make a rich marriage. He wants, he said to M. Bouillette, a wife who is reasonable enough to accept his position with all the disagreeable things that may flow from it, that is to say prison, duels, exile perhaps; he wants a friend who understands and shares his opinions. He has heard of me at M. Bouillette's and desired to know me. Before our seeing each other, I wanted him to be informed of what had happened to Henri, and now, within a few days, there will probably be a solemn interview. You think how much that moment troubles me. Is there anything more embarrassing than such a position? I laugh at it, for I imagine that it is not I who am in question. He is 35, but looks 40, according to M. Bouillette; he is an only son: his father, formerly director of the Théâtre-Français, has a rather fine fortune; the son is received as the child of the house at Victor Hugo's; you see that I should be there in the thick of the *radicaille.* He busies himself a great deal with helping the families of the political prisoners; I see in this position many means of making myself useful, and I assure you that I have a veritable need of it. I feel myself so null, so good for nothing, that I am humiliated by it. The wife of a municipal councilor must be able to do good. Looks have hardly any importance for me, and then, he too, has the right not to find me to his taste. Louise is very [p. 105] interested by this romance, and poor Bonti always has some care for one of her children.
 
-I should be, good for nothing as I am, in great difficulty, for I have no worldly experience. The wife of a municipal councilor must be able to do the honors; now, as fashion has it that I would be a poor figure for this office… and then, he too has the right not to find me to his taste. Louise is greatly interested in this romance, and poor Bonti always has a worry for one of her children.
+When I succeed in persuading myself that it is serious, I am tempted to find that it is too much so. However, I feel myself stronger than I have ever been, and if I accepted, it is that I would believe myself sure of being the wife that this good fellow so disinterested is seeking.
 
-When I manage to persuade myself that it is serious, I am tempted to find that it is too much so. However, I feel myself stronger than I have ever been, and if I accepted, it would be because I should believe myself sure of being the wife that this brave fellow so disinterested is seeking.
+Mama is well; doctor Barbier claims that agitations are good for her. In that case, we can boast, we three the elder ones, of helping her strongly to be well. Louise until now has not given her any torment; she works a great deal. As for me I continue to daub photographs for Goupil.
 
-Mama is in good health; Doctor Barbier claims that agitations are good for her. In that case, we can pride ourselves, we three eldest, on helping her strongly to be in good health. Louise so far has not given her any torment; she works a great deal. As for me, I continue to daub photographs for Goupil.
+*Paul M. to his sister Alix*
 
-Paul M. to his sister Alix
+Rome, March 26, 73.
 
-*Rome, 26 March 73.*
+So decidedly you are abandoning me. It is a very hard disappointment for me. I would have been so happy to see you again after so long a separation; I was already counting the days, I was looking for apartments to rent... And then all of a sudden it is necessary to give all that up. Believe well besides that I am not selfish enough to see only that side of the question. This proposal of marriage astonished me at first, but it must not be repulsed in advance, if it is serious. Lockroy is very likable to me, not only for his wit and his talent, but above all for his political conduct. He is one of those who have the right to say that they did everything to prevent the civil war. I understand too the attraction that an active and intelligent life would have for you; I am certain that you would know how to make yourself useful in your new position. One thing alone frightens me: celebrated men are sometimes not very amiable at home and, seen from near, they do not always answer to the idea that one forms of them from their works. I saw recently Hamon, for example, whose talent is so delicate, so poetic; well, he is a coarse being, brutalized by drunkenness. Try then to know each other well both of you before making a decision. If my memories do not deceive me, it [p. 106] seems to me I have heard it said that Lockroy formerly busied himself with painting and that he was a pupil of Gleyre.
 
-So decidedly you abandon me. It is a very hard disappointment for me. I should have been so happy to see you again after so long a separation; I was already counting the days, I was looking for apartments to rent… And then all of a sudden I must renounce all that. Believe well, moreover, that I am not egoist enough to see only this side of the question. This request for marriage at first astonished me, but one must not reject it in advance, if it is serious. Lockroy is not very sympathetic to me, not only for his wit and his talent, but above all for his political conduct. He is one of those who have the right to say that they did everything to prevent the civil war. I understand too the attraction that an active and intelligent life would have for you. One single thing frightens me: famous men are sometimes hardly amiable in their own homes and do not always answer to the idea one forms of them from their works. I have recently seen Hamon, for example, whose talent is so delicate, so poetic; he was in a coarse dressing gown, stupefied by drunkenness. Try then to know each other well, the two of you, before taking a decision. If my memories do not deceive me, it seems to me I have heard it said that Lockroy formerly occupied himself with painting and that he was a pupil of Gleyre. Has my father finished his copy of a picture very high up? What would he say if he were working in the Sistine Chapel? It is high as the towers of Notre-Dame and, at the least cloud that passes, one sees nothing more.
+Has my father finished his copy of a picture perched very high? What would he say if he were working in the Sistine Chapel? It is as high as the towers of Notre-Dame and, at the least cloud that passes, one no longer sees anything.
 
-Speak to me of my friends and keep me informed of the political, literary, or artistic news, that interests us so much here! We are like marmots here in winter, we live on the old ideas that we have amassed in Paris and we drivel them over again.
+Speak to me of my friends and keep me informed of political, literary or artistic news, it interests us so much here! We are like the marmots in winter, we live on the old ideas that we have hoarded up in Paris and we keep chewing them over.
 
-Farewell, dear sister, good courage, I wish that you may meet someone worthy of you.
+Farewell, dear sister, good courage, I wish that you may meet someone who is worth as much as you.
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 30 March 73.*
+Paris, March 30, 73.
 
-Nothing new for Alix. M. Bouillette has not come. The interview, owing to various circumstances, has been put off to next Saturday. I desire that they know each other well before engaging themselves. Lockroy has just been condemned for an article in the *Rappel* to a month of prison and 500 francs of fine. I believe that the marriage project is going to fall into the water, and I am very glad of it. What is certain is that, if it fails, 5 hours later we shall be on the way to Italy; if it comes off, we shall go to find you again as soon as it is finished.
+Nothing new for Alix. M. Bouillette has not come. The interview, in consequence of different circumstances, has been put off to next Saturday. I desire that they should know each other well before engaging themselves. Lockroy has just been condemned for an article in the *Rappel* to a month of prison and a 500-franc fine. I believe that the plan of marriage is going to fall through, and I am very glad of it. What is certain is that, if it fails, 48 hours after we shall be with you, and if it comes off, we shall go and find you as soon as it is over.
 
-M. Gleyre comes often to the Louvre to supervise his son and M. Bourdon, who claims to use only three colors (like the ancient Greek painters). He has already made him patient by using a fourth, then a yellow for which he professed a boundless horror. I told him the inconvenience that Louise finds in this method, one constantly loses one's drawing: "That is precisely what exasperated me, when I tried it," he answered me. "It has its good points, but one must constantly redraw."
+M. Gleyre often comes to the Louvre to keep watch over his friend M. Bourdon, who claims to employ only three colors (like the ancient Greek painters). He has already caught him employing a fourth, then a yellow for which he professed a boundless horror. I told him of the drawback that Louise finds in this method, one is constantly losing one's drawing: "That is precisely what happened to me, when I tried it, he answered me. There is good in it, but one must constantly redraw."
 
-Alix is delighted, she has sold a watercolor after the *Nymphs* of Boucher; she asked thirty francs for it, it is for nothing.
+Alix is quite delighted, she has sold a watercolor after the *Nymphs* of Boucher; she asked thirty francs for it, it is dirt cheap.
 
-Farewell, my darling, we all embrace you and we love you well, go on.
+Farewell, my darling, we all embrace you and we love you well, you know.
 
-Madame Milliet to her son
+[p. 107] *Madame Milliet to her son*
 
-*Paris, 8 April 73.*
+Paris, April 8, 73.
 
-We are still at the same point with Lockroy; he is ill and rather seriously. I am assured that it is excess of work and that his health is not deeply impaired; this question is to be examined. I had the same scruples as you, and I explained myself rather sharply with M. Bouillette; he assured me that it is upon the reiterated insistence of Lockroy that he had decided to speak to me of it, that Lockroy greatly desires to marry. I believe that Alix has been represented to him as a heroine (1) and that he forms an exaggerated idea of her. Paris is going to have to elect a deputy; the mandate has been offered to him, but he has declared himself in favor of Barodet, the mayor of Lyon. They have just taken away from Lyon the right to elect its mayor; that has raised a great indignation. I hear good said of Lockroy on all sides and he is esteemed by his friends and his enemies; he was one of the Thousand who, in the Italian campaign, seized Naples with Garibaldi. It appears that he has a very fine and good character. What will you see of him, my poor darling, to help us to know him? We are certainly keeping ourselves on a great reserve.
+We are still at the same point with Lockroy, he is ill and rather seriously. I am assured that it is an excess of work and that his health is not deeply impaired; this question is to be examined. I had the same scruples as you, and I had it out rather sharply with M. Bouillette; he assured me that it is on the repeated entreaties of Lockroy that he had made up his mind to speak to me of it, that Lockroy greatly desires this marriage. I believe that Alix has been represented to him as a heroine (1) and that he forms an exaggerated idea of her. Paris is going to have a deputy to elect, he was offered that mandate, but he withdrew in favor of Barodet, the mayor of Lyons. They have just taken from Lyons the right to elect its mayor; moreover, that city having to name a deputy, it would have sent Barodet, as a protest; but the electors were not convoked. A riot was hoped for to justify the measures of violence taken by M. de Goulard against the city. We hope that Lyons will remain quiet, and the city of Paris adopts M. Barodet for deputy.
+
+[footnote: (1) See the *annex* to this chapter IV.]
+
+I hear nothing but good said of Lockroy on all sides; he is esteemed by his friends and by his enemies; he was one of the Thousand who, in the campaign of Italy, seized Naples with Garibaldi. It appears that he has a very fine and good character. Why are you not here, my poor darling, to help us to know him? We are keeping naturally in a great reserve.
 
 #### 2
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Rome, April 73.*
+Rome, April 73.
 
-I have just visited the studio of Hamon, who is exhibiting a bizarre picture entitled: *Sad Shore, Love consoles Ophelia*. In a grotto near Capri, one sees rocks which resemble fantastic figures and make one think of Michelangelo. Hamon has been inspired by them, but he does not aim so high. He shows us a Styx for the use of fashionable people, not terrible at all; it is in sum a masquerade, and Ophelia is in the manner of Ingres, her brow girt with a crown of gold and holding her obol in her hand. Beside her a Breton nurse; a little girl who holds an orange; then, in the foreground, a little Love badly drawn who consoles a big doll; that is Ophelia! A few accessories are executed in a charming fashion, but the heads do not exist, so soft and effaced are they. The agreeable and fine color is broadly spread. What a pity to waste so great a talent thus on such a subject. In this picture there is truly neither simplicity, nor seriousness, nor sincere and strong impression.
+I have just visited the studio of Hamon who is exhibiting a bizarre picture entitled: *Sad Shore, Love consoles Ophelia.* In a grotto near Capri, one sees rocks [p. 108] that resemble shades; these fantastic figures make one think of Michelangelo. Hamon took inspiration from him, but he does not aim so high. He shows us a Styx for the use of society people, not terrible at all; it is in sum a masquerade, where one sees pell-mell old Ingres, his brow girt with a crown of gold and holding his obol in his hand; Dante and Virgil beside a Breton wet nurse; a little girl who is holding an orange; then, in the foreground, a little badly drawn cupid who is consoling a big doll; it is insane! A few accessories are executed in a charming fashion, but the heads do not exist, so soft and effaced are they. The color agreeable and fine is much too gay for such a subject. It will probably have some success in Paris: "It's funny!" What a pity to squander thus a great talent. In this picture there is truly neither simplicity, nor seriousness, nor a sincere and strong impression.
 
-(1) See the Annexe.
+*Paul to his parents*
 
-Paul to his parents
+Rome, April 73.
 
-*Rome, April 73.*
+At the Villa Medici they are preparing the next envois. Blanchard will show you *Hylas* drawn by the nymphs; he has placed the scene on the shore of Lake Nemi. It is a good picture and probably a medal at the next Salon.
 
-At the Villa Medici they are preparing the next submissions. Blanchard will show you *Hylas drawn by the nymphs*; he has placed the scene at the edge of the Nemi. It is a good picture and probably a medal at the next Salon.
+Lematte is painting a *Nessus* carrying off Deianira. The composition has dash, but the execution is a little cold and certain pretty scarves seem to me of a very worldly elegance for a subject that ought to carry us back to the epochs of primitive savagery.
 
-Lematte is painting a *Nessus carrying off Dejanira*. The composition is full of dash, but the execution is a little cold and certain pretty scarves seem to me of an elegance quite worldly for a subject which ought to carry us back to the epochs of primitive savagery.
+Toudouze will have a woman lying in a shell, with a cupid who drives a team of butterflies. Much good is said of this decorative panel that I have not yet seen.
 
-Toudouze will have a woman lying in a shell, with a Love who drives a team of butterflies. Much good is spoken of this decorative panel which I have not yet seen.
+Merson will send a very fine copy of a fragment of the *Disputation of the Holy Sacrament,* and a ravishing little sketch, *Saint Francis of Assisi with the Wolf.* The composition is of a very penetrating mystical poetry; a delicious impression of calm is given off by that gentle landscape of Umbria.
 
-Merson will send a very fine copy of a fragment of the *Disputation of the Holy Sacrament*, and a ravishing little sketch, *Saint Francis of Assisi with the wolf*. The composition is of a very penetrating mystic poetry; a delicious impression of calm emanates from this gentle landscape of Umbria.
+[p. 109] The bust of M. Hébert by Tony Noël is very living and very full of color.
 
-The bust of M. Hébert by Tony Noël is very lifelike and very colored.
+But the capital work that effaces all the rest and will certainly have the medal of honor, is the *Gloria victis* of Mercié. A real marvel, one of the finest things that I have seen, a complete work! The arrangement and the execution are worthy of the idea and of the patriotic breath that animates it. That poor Mercié has a fever; he is being pressed for the exhibition; he has set up lamps and works until midnight; the next day, his model poses at six o'clock in the morning; he hopes to be able to begin the casting next Thursday. It is a great pleasure to see a masterpiece being born.
 
-But the capital work which effaces all the rest and will certainly have the medal of honor, is the *Gloria victis* of Mercié. A true marvel, one of the finest things I have seen, a complete work! The arrangement and the execution are worthy of the idea and of the patriotic breath which animates it. That poor Mercié has the fever; they have hurried him for the exhibition; he has set up lamps and works until midnight; the next day, his model poses at six o'clock in the morning; he hopes to be able to begin the molding next Thursday. It is a great pleasure to see a masterpiece come into being.
+*Madame Milliet to her son*
 
-Madame Milliet to her son
+Paris, April 21, 73.
 
-*Paris, 21 April 73.*
+I have seen M. Bouillette again, he is astonishing! He speaks of this marriage as of a settled affair. I do not know whether Lockroy imagines that someone is going to marry him without having seen him, he is mistaken. The interview alarms him; he claims that he will be stupid, that he is ugly, what do I know? affectations! His month of prison expires on May 15; he is put up as a candidate for deputy at Marseilles and, if Marseilles does not name him, he will be elected at Lyons. All that goes to Alix's head a little. We were obliged to tell Euphémie Barbier that it was a thing that had failed; she was going to speak of it to everybody. I do not see the end of all this. However, dear child, if you were seized by the fevers or by boredom, by homesickness, come at once to Geneva; Louise and I would go and find you, I need you to promise me that to reassure me and to make me take patience.
 
-I have seen M. Bouillette again; he speaks of this marriage as of a settled affair. I do not know whether Lockroy imagines that he is going to be married without having been seen; he is mistaken. The interview frightens him; he claims that he will be stupid, that he is ugly, that, who knows what? affectations! His month of prison expires on 15 May; he is put up as candidate for the deputyship at Marseille and, if Marseille does not appoint him, he will be elected at Lyon. All that turns Alix's head a little. We have been obliged to tell Euphémie Barbier that it was a thing fallen through; she was going to speak of it to everyone. I do not see the end of all this. However, dear child, if you felt yourself near to weariness or homesickness, quick, give the sequel at Geneva. Louise and I shall go to find you; I have need that you promise me that to reassure me and make me take patience.
+*Madame Alix Payen to her brother*
 
-Madame Alix Payen to her brother
+Paris, April 23, 73.
 
-*Paris, 23 April 73.*
+I am quite distressed at being the cause of the delay brought to our journey. You know how desirous all three of us are to see you, to embrace you after so long a separation. But I know you to be so much the contrary of selfish, [p. 110] that you will appreciate the reasons that hold us back. I do not know whether the plan of marriage will be realized, but I should not like to make it fail by my fault before knowing M. L. — I do not believe I am forming illusions, and I do not expect to find in this union a perfect happiness of which I do not feel the need; my desire is to be useful, occupied, to have the occasion of devoting myself to someone whose ideas and character will inspire me with esteem. M. L. has very bad health, he is extremely busy; the active part that he takes in political affairs may make one foresee almost for certain many torments, many anxieties, all that does not frighten me too much. I believe myself now serious enough to know how to fulfill the duties of that position. — A big question on which I should like to have your opinion: It appears that M. L. is a Jew; that is all one to me as it is to Louise, to my father and to mama, but my uncle and Fernand have a prejudice against that *race.* It seems to me nevertheless fine and intelligent. It has, it is true, the reputation of knowing how to earn money, but when it is honestly, I do not see where the harm would be. — I am persuaded besides that L. does not practice and that he is a freethinker. He is put up for deputy at Marseilles. Here the Barodet candidacy is violently attacked and defended. The city of Lyons has decided to name a Parisian. This understanding and this fraternity between the three great cities is going to give much anxiety to our Versaillais. Whatever may be the result of the votes of Paris, it cannot be bad, since M. de Rémusat himself styles himself a republican candidate, but all my wishes are for Barodet.
 
-I am quite distressed to be the cause of the delay brought to our journey. You know how desirous we are to see each other again, to see you, to embrace you after so long a separation. But I know you to be so much the contrary of an egoist that you will appreciate the reasons which detain us. I do not know whether the marriage project will be realized, but I would not wish to make it fail by my fault before knowing M. L. — I do not believe I am making illusions for myself, and I do not expect to find in this union a perfect happiness of which I do not feel the need; my desire is to be useful, occupied, to have the occasion to devote myself to someone whose ideas and character inspire me with esteem. M. L. has a very bad state of health, he is extremely busy; the active part he takes in political affairs allows one to foresee almost with certainty many torments, many anxieties; all that does not frighten me too much. I believe myself now serious enough to know how to fulfill the duties of this position. — A big question on which I should like to have your opinion: It appears that M. L. is a Jew; that is all the same to me as to Louise, to my father, and to mama, but my uncle and Fernand have a prejudice against that lineage. It seems to me, however, fine and intelligent. It has, it is true, the reputation of knowing how to earn money, but when it is honestly, I do not see where the harm would be. — I am persuaded, moreover, that L. does not practice and that he is a freethinker. He is put up for the deputyship at Marseille. Here the Barodet candidacy is keenly attacked and defended. The city of Lyon has decided to appoint a Parisian. This understanding and this fraternity among the three great cities is going to give much uneasiness to our Versaillais. Whatever the result of the Paris votes, it cannot be bad, since M. de Rémusat himself styles himself a republican candidate, but all my wishes are for Barodet.
+Yesterday evening we went to madame Bin's; her husband was at Reims, as was Blanc, where they are finishing the paintings of the theater which is said to be very fine. They will go afterward to Austria, to decorate an Egyptian museum, ceiling and numerous panels; then to Orvieto. I believe that M. Bin would be very glad to have you to help him in these great works. Madame Bin was very amiable. Some time ago, she told us, a police commissioner, disguised as a gentleman, warned her that two [p. 111] of her husband's pupils were going to be arrested; she answered that they were traveling, which was not true, and they turned the warning to their profit. M. Bin will employ these young people abroad. — You know M. Bin's big studio; well, yesterday evening his wife had lent it for a *Barodetist* electoral meeting! There were MM. Clemenceau, Tony Révillon, Cantagrel, etc..., etc... I should have liked to attend that session.
 
-Yesterday evening we were at Madame Bin's; her husband was at Reims, as well as Blanc, where they are finishing the paintings of the theater which is said to be very fine. They will go afterward to Austria, to decorate an Egyptian museum, ceiling and numerous panels; then to Orvieto. I believe that M. Bin would be very glad to have them share his great works. Madame Bin was very amiable. Some time ago, she told us, a police commissioner, disguised as a proper gentleman, (1) came to tell her that two of her husband's pupils were going to be arrested; she answered that they were traveling, which was not true, and they made their profit of the warning. M. Bin will employ these young people abroad. — You know the great studio of M. Bin; well, yesterday evening his wife had lent it for a Barodetist electoral meeting! There were MM. Clemenceau, Tony Révillon, Gambetta, etc., etc. I should have liked to attend that session.
+My uncle was very pleased at the success of your copy; you know how undemonstrative he is, but his joy was very great; he truly loves us all well.
 
-(1) See the Annexe.
+*Paul to his mother*
 
-My uncle was very content with the success of your copy; you know how little demonstrative he is, but his joy was very great; he really loves us all well.
+Rome, April 26, 73.
 
-Paul to his mother
+So there is Lockroy in prison and the marriage question necessarily suspended. In this connection, I am anxious to tell you that I have not the least prejudice against the Jews. One must never make a man responsible for faults that may be frequent among the people of his *race.* Nothing more absurd than to say: The French are frivolous, the English are selfish, the Italians are treacherous and vindictive. Were Poussin, Corneille, Descartes or Pascal frivolous? Is Garibaldi a traitor; have there not been among the English admirable examples of devotion? One must always reckon with the exceptions and they are happily numerous.
 
-*Rome, 26 April 73.*
+*Louise M. to her brother*
 
-So here is Lockroy in prison and the marriage question necessarily suspended. In this connection, I am anxious to tell you that I have not the least prejudice against the Jews. One must never make a man responsible for defects which may be frequent among the people of his lineage. Nothing more absurd than to say: The French are frivolous, the English are egoistic, the Italians are treacherous and vindictive. Were Poussin, Corneille, Descartes, or Pascal frivolous? Is Garibaldi a traitor; have there not been among the English admirable examples of devotion? One must always reckon with the exceptions and they are fortunately numerous.
+Paris, April 28, 73.
 
-Louise M. to her brother
+Paris is flooded with posters of candidates for deputy. Barodet and Rémusat are those who will have the most votes: people are growing very passionate, and I am sure that there will be very few abstentions. In naming Barodet, the former central mayor of Lyons, Paris protests against the unworthy measure that took from Lyons its municipal franchises, and it affirms its fraternity for that great republican city. Citizen Barodet represents four principal things: dissolution of the Assembly; general amnesty; lifting of the state of siege; integrity of universal suffrage. Everybody knows what he [p. 112] wants, there is no equivocation in his words. In his capacity as a former schoolmaster, one can be sure that he will demand instruction free, compulsory and secular. He is reproached with being unknown, but how many known men have not shown themselves equal to their functions. For two years, the republicans have made enough concessions to the Government; the more that are made, the more exacting the right will show itself, it would take us back to the times of feudalism, it is strong by number, let us oppose to it the strength of intelligence and of progress! Thiers does not dread the right; with his cunning and his skill, he does with it what he wants, he leads it like a herd, and it knows its nullity well enough to feel that left to itself, it would be capable of nothing. As for the left, it thinks that Thiers is still necessary; progress must be made little by little to be durable, and although the seesaw system is deplorable, let us be patient still! The comte de Rémusat is the candidate of the cowards and of the reactionaries, he is spending 300,000 francs for his election. In the popular quarters, he posts himself: Rémusat, republican candidate, but in the aristocratic quarters, it is M. de Rémusat and no more. In short, he is the creature of M. Thiers; to all that the President says, he will answer *amen.* What is the good of adding a nullity to all the nullities that already form the majority of the Chamber?
 
-*Paris, 26 April 73.*
+Papa came back from the Colony to give his vote to Barodet, and you are not struck off the electoral list. This proves that little account is taken of the judgments of the courts-martial. M. de Rémusat has even sent you, as he has papa, a ballot and a letter that urges you to vote for him. — In literature, M. Albert gave us a paper on *Athalie,* I did not do it; I had a longing to give him in its place a parallel between Barodet and Rémusat; only it would have to be said wittily and that is not my strong point.
 
-Paris is flooded with posters of candidates for the deputyship. Barodet and Rémusat are those who have the most votes; people get very passionate, and I am sure that there will be very few abstentions. In appointing Barodet, the former central mayor of Lyon, Paris protests against the unworthy measure which took away from Lyon its municipal franchises, and it affirms its fraternity for that great republican city. The citizen Barodet represents four principal things: dissolution of the Assembly; general amnesty; raising of the state of siege; integrity of universal suffrage. Everyone knows what he wants, there is no equivocation in his words. In his quality of former schoolteacher, one may be sure that he will demand free, obligatory, and secular instruction. He is reproached with being unknown, but how many known men have not shown themselves equal to their functions. For two years, the republicans have made enough concessions to the Government; the more one makes, the more the right will show itself demanding, it would bring us back to the times of feudalism; it is strong by number, oppose to it the strength of intelligence and of progress! Thiers does not fear the right; with his cunning and his skill, he does what he wants with it, he leads it like a flock, and it is amused to believe in its nullity, only to feel that, abandoned to itself, it would be capable of nothing. As for the left, it proves that Thiers is still necessary, that progress must be made little by little to be durable, and although the system of the see-saw is deplorable, let us still take patience! He wishes it thus. Rémusat is the candidate of the employers and of the reactionaries, he spends 50,000 francs for his election. In the popular quarters, they post: M. Rémusat, republican candidate, but in the aristocratic quarters, it is M. de Rémusat plain and simple. In short, he is the creature of M. Thiers; why add a nullity to all the nullities which already form the majority of the Chamber?
-
-Papa has come back from La Colonie to give his vote to Barodet, and you are not crossed off the electoral list. This proves that little account is taken of the judgments of councils of war. M. de Rémusat has even sent you, as well as papa, a voting ballot and a letter which urges you to vote for him. — In literature, M. Albert has given us an exercise on La Salle; I did not do it; I had a wish to give him in place of it a parallel between Barodet and Rémusat; only it would have to be done wittily and I am not capable enough of it.
-
-… Victory! Barodet is elected by a great majority! Here is what the newspapers have just announced: Barodet 180,156 votes; Rémusat 135,407. Lockroy is appointed at Marseille!
+... Victory! Barodet is elected by a great majority! Here is what the newspapers have just announced: Barodet 180,146 votes; Rémusat 135,407. Lockroy is named at Marseilles!
 
 #### 3
 
-Madame Milliet to her son
+[p. 113] *Madame Milliet to her son*
 
-*Paris, 4 May 73.*
+Paris, May 4, 73.
 
-It must be granted that you are very silly to wait until the last moment to ask me for money, and I beg you to note that I sent you some by instinct, thinking that you must no longer have any; you would have found yourself entirely without a sou, had I waited for your letter. — As for your desire to come back to make a tour to Paris, you must indeed think that I should be as desirous of it as you, but I do not believe it prudent. About every three months, a police commissioner has come to inquire of your health from the concierge; he has never gone up to my place and has even forbidden that I be informed of his visit, but you know the concierge and her amiable tone: "Quite sure that I shall tell his mother," she answered him, "quite sure that I shall tell her, why then should I not tell her? it is abominable!" She is, I believe, completely ignorant of the judgment handed down against you. You have too many enemies in this Assembly, there would be no security. So you see with what unanimity the Parisians appointed Barodet, not at all for the man, for one does not know him, but for the principles he represents. Tell me whether you received the newspapers of diverse opinions that I sent you, so that you may see a little the state of Paris. Now we have fallen back into a flat calm, until the meeting of the Chamber. Lockroy is appointed at Marseille; as for the marriage, I could not say why, I am convinced that it will not take place. Alix will easily resign herself to it, since she does not know him. Lockroy is to come out of prison on 16 May and the Chamber meets on the 19th.
+It must be admitted that you are very silly to wait until the last moment to ask me for money, and I beg you to notice that I sent you some by instinct, thinking that you could not have any left; you would have found yourself altogether penniless, if I had waited for your letter. — As for your desire to come back and take a turn in Paris, you must indeed think that I am as desirous of it as you, but I do not believe it prudent. Every three months or so, a police commissioner has come to inquire after your health at the concierge's; he has never come up to my place and has even forbidden that his visit be made known to me, but you know the concierge and her amiable tone: "Of course I will, she answered, of course I'll tell his mother, and why ever wouldn't I tell her? it's abominable!" She is completely ignorant, I believe, of the judgment given against you. As long as this Assembly lasts, there will be no security. And so you see with what unanimity the Parisians named Barodet, not for the man, whom no one knows, but for the principles that he represents. Tell me whether you have received the newspapers of diverse opinions that I sent you, so that you may see a little of your Paris. Now we have fallen back into a dead calm, until the meeting of the Chamber. Lockroy is named at Marseilles; as for the marriage, I could not say why, I am convinced that it will not come off. Alix will easily resign herself to it, since she does not know him. Lockroy is to come out of prison on May 16 and the Chamber meets on the 19th.
 
-I saw yesterday Nicole, who sends you his friendly remembrances. The poor fellow leads a painful life, his wife is ill and suffers cruelly; he gives lessons all day long — one must live — and finds in the evening a wife unable to do anything, and a child who cries all night. His health resists rather well these trials; he no longer has the time to make imaginary griefs for himself, reality suffices.
+I saw yesterday Nicole who sends you his regards. The poor lad leads a painful life, his wife is ill and suffers a great deal; you can see him from here running about all day after lessons, — one must live, — and finding in the evening an ailing wife and a child that cries all night. His health resists these trials rather well; he no longer has the time to make himself imaginary sorrows, the reality suffices.
 
-It is Ranc who is put up as candidate at Lyon; you see that democracy is marching well. Thiers, vexed at first by the election of Barodet, was not long in resigning himself to it, but it is the deputies of the right who do not wish to go away; I do not know how they will set about making them decamp!
+It is Ranc who is put up as candidate at Lyons, you see [p. 114] that the democracy is marching well. Thiers, vexed at first by the election of Barodet, was not long in resigning himself to it, but it is the deputies of the right who do not want to go away, I do not know how they will set about making them clear out!
 
-Paul M. to his sister Alix
+*Paul M. to his sister Alix*
 
-*Rome, 4 May 73.*
+Rome, May 4, 73.
 
-… I have received all that you sent me, letters, newspapers, drawings, not counting a superb political tirade from the citizeness Zon (Louison) (1) drawn up in the style of a toast or of a last-hour proclamation; your manner of appreciating Rémusat is as cavalier as can be: "Why add a nullity to all the nullities which already form the majority of the Chamber?" She is priceless with that little important air of hers. A party chief would not speak otherwise, and M. Thiers had best watch out. Fortunately for him, she ends by saying: "Let us still take patience!" You see, if she came to lose her patience, what a cataclysm! In short, if the style is a little high-flown, the ideas seem to me just, and that is the essential thing.
+... I have received all that you sent me, letters, newspapers, drawings, not to count a superb political tirade by the citizeness Zon (Louison) (1) drawn up in the style of a toast or of an eleventh-hour proclamation. Her manner of appraising Rémusat is a little cavalier: "What is the good of adding a nullity to all the nullities that already form the majority of the Chamber?" She is priceless with her little air of importance. A party leader would not speak otherwise and M. Thiers has only to look out for himself. Happily for him, she ends by saying: "Let us be patient still!" You see, if she came to lose patience, what a cataclysm! In short, if the style is a little high-sounding, the ideas seem to me just and that is the essential thing.
 
-(1) She signed in Greek letters Ζον.
+[footnote: (1) She signed in Greek letters ζων.]
 
-Here the appointment of Barodet has produced a veritable consternation, even among good folk who imagine themselves republicans. For them, Barodet and Petroleum are all one. I was naturally very happy at the result of the elections. The figures are there, irrefutable proof of the progress of the republican idea in the country.
+Here the nomination of Barodet produced a veritable consternation, even among good people who imagine that they are republicans. For them, Barodet and Petroleum, it is all one. I was naturally very happy at the result of the elections. The figures are there, irrefutable proof of the progress of the republican idea in the country.
 
-At the Académie de France, it is the moment of departures. Noël and Blanchard have already left Rome; Mercié, Machard, and a few others will not be long in following them.
+At the Academy of France, it is the moment of departures. Noël and Blanchard have already left Rome; Mercié, Machard and a few others will not be long in following them.
 
-Paul M. to his mother
+*Paul M. to his mother*
 
-*Rome, 11 May 73.*
+Rome, May 11, 73.
 
-The newspapers that you sent me give us great pleasure; all the young people I know pass them around and read them avidly. The Salon articles principally excite a keen interest. At the Académie de France they already have the catalogue and snatch it from one another. I beseech Louise to make me from memory a few sketches of the pictures that please her most and in particular of the great composition of Puvis de Chavannes. — The more I see the fine Italian frescoes, the more I feel myself drawn toward decorative painting.
+The newspapers that you sent me give us great pleasure; all the young people whom I know pass them to one another and [p. 115] read them with avidity. The Salon articles principally excite a keen interest. At the Academy of France they already have the catalogue and they snatch it from one another. I beg Louise to make me from memory a few sketches of the pictures that please her the most and in particular of the great composition of Puvis de Chavannes. — The more I see the fine Italian frescoes, the more I feel myself drawn toward decorative painting.
 
-I have led for a few days a disordered life; I do not go to bed until one o'clock in the morning, which hardly suits me. It is that I wished to hear twice the famous Rossi, in the roles of Hamlet and of Othello. He played Hamlet in an admirable manner; it was the first time I saw this masterpiece at the theater. Rossi seemed to me to understand the role of Othello less well. He had some movements of a superb dramatic power. He sought too much to take on the airs of a tiger and made of Othello an ugly coarse Negro.
+I have been leading for some days a disordered life; I go to bed only at one o'clock in the morning, which nevertheless hardly suits me. It is that I wanted to hear twice the famous Rossi, in the roles of Hamlet and of Othello. He plays Hamlet in an admirable manner; it was the first time that I saw that masterpiece at the theater. Rossi appeared to me to understand less well the role of Othello, apart from a few movements of a superb dramatic power. He sought too much to take on the ways of a tiger and he makes of Othello an ugly coarse Negro.
 
-Last Sunday, at the Académie de France, I heard M. Massenet, who played us on the piano and sang us some of his music. He is a quite young man, very simple in manners, without pretension and very sympathetic. Although he has little voice, he was much more interesting to hear than a virtuoso. As he felt his music, he made us understand it, and it pleases me greatly. Certain pieces seemed to me of a great beauty. I noticed, for example, in an oratorio, a chorus of common people who insult Jesus carrying his cross; it is of a striking character.
+Last Sunday, at the Academy of France, I heard M. Massenet who played us on the piano and sang some of his music. He is quite a young man very simple in his manners, without pretension and very likable. Although he does not have much voice, he was much more interesting to hear than a virtuoso. As he felt his music, he made us understand it, and it pleases me very much. Certain pieces appeared to me of a great beauty. I noticed, for example, in an oratorio, a chorus of the common people who insult Jesus carrying his cross, it is of an arresting character.
 
-Madame Alix Payen to her brother
+*Madame Alix Payen to her brother*
 
-*Paris, 15 May 73.*
+Paris, May 13, 73.
 
-Do not fail to send us the sequel of the portraits of your companions of exile, that interests us greatly. After a year of separation you will find Louison exactly such as you left her, always absent-minded, forgetting her handkerchief, and sometimes saying the contrary of what she wishes to say. Each time that she has some absent-mindedness, I threaten to write of it to you, so that you may mock her.
+Do not fail to send us the continuation of the portraits of your companions in exile, it interests us very much.
 
-The elections of Sunday have been as radical as the preceding ones; people await with impatience the reassembling of the Assembly. The rumor runs that, faithful to his system of the see-saw, M. Thiers is going to lean toward the right. The country shows clearly that it is republican, so the Government sees nothing better to do than to unite itself with the monarchists! It is stupid. The election of M. Ranc, who was a member of the Commune, is, you may well think, the last degree of abomination. The fact is significant enough. So one will have seen thousands of individuals deported, shot, and today the idea they defended is stronger, more widespread than ever; it arrives legally at meddling in public affairs. I rejoice to see the sessions of Versailles; if something interesting happens there, we shall send you that. How I should love to attend one of those sessions! If ever I know Lockroy, I shall ask it of him. Two illustrated newspapers have published his caricature; in the one, he is propped against the bars of his prison and a swallow brings him the mandate of the Cannebière. In the other, it is the Prodigal Son returning to the Chamber. Each time that I see the sun shine, I tell myself that it must be very tiresome to be in prison; but the moment of his deliverance is near now, and of ours too. Do not grow too impatient, a few days more, and we shall know whether we can go to join you; I am eager that it be yes. — There are still six vacant seats in the Assembly; it is frightful how politics invades us, when one learns with pleasure of the death of a right-winger; it is a relief to see them leave in detail, since one cannot send them away in a block.
+After a year of separation you will find Louison again exactly such as you left her, always absentminded, forgetting her handkerchief, and saying sometimes the contrary of what she [p. 116] means. Each time that she has some fit of absentmindedness, I threaten her with writing it to you, so that you may make fun of her.
 
-Farewell, darling, I embrace you very hard. Your contribution for the condemned has been made. Till soon I hope. Your affectionate sister,
+Sunday's elections were as radical as the preceding ones! The return of the Assembly is awaited with impatience. The rumor is running that, faithful to his seesaw system, M. Thiers is going to lean toward the right. The country shows clearly that it is republican, so the Government sees nothing better to do than to unite with the monarchists! It is stupid. The election of M. Ranc, who was a member of the Commune, is, as you may well think, the last degree of abomination. The fact is that it is rather significant. So they will have killed, deported, shot thousands of individuals, and today the idea that they defended is stronger, more widespread than ever, it is managing legally to take a hand in public affairs. I look forward to seeing the sessions of Versailles; if something interesting happens there, we shall send it to you. How I should love to attend one of those sessions! If ever I know Lockroy, I shall ask him for it. Two illustrated newspapers have published his caricature. In the one, he is clinging to the bars of his prison and a swallow brings him the mandate of the Cannebière. In the other, he is the Prodigal Son returning to the Chamber. Each time that I see the sun shine, I tell myself that it must be very tiresome to be in prison; but the moment of his deliverance is near now, and of ours too. Do not be too impatient, a few days more, and we shall know whether we can go and join you, I have an idea that we shall. — There are still six seats vacant in the Assembly; it is frightening how politics makes one ferocious; we learn with pleasure of the death of a man of the right; it is a relief to see them leave singly, since they cannot be sent away in a body.
 
-ALIX
+Farewell, darling, I embrace you very hard. Your payment for the prisoners has been made. Until soon I hope. Your affectionate sister.
 
-At the end of the month, it will be two years since the sad events took place.
+Alix
+
+At the end of the month, it will be *two years* since some sad events came to pass.
 
 #### 4
 
-Paul M. to his sister Alix
+[p. 117] *Paul M to his sister Alix*
 
-*Rome, 18 May 73.*
+Rome, May 18, 73.
 
-You asked me for a few silhouettes of the habitués of the Hippopotamus, I continue then:
+You asked me for some silhouettes of the regulars of the Hippopotamus, I continue then:
 
-Rousset has been here for six years and has no wish to go away. He is a disciple of Courbet, a virtuoso of the palette knife. Personages, terrains, rocks, and the clouds themselves, everything is masoned solidly in blocks of colored matter laid on with the trowel. An excellent comrade, Rousset is a colorist and a very skilled landscape painter; little lettered, he experiences some difficulty in the arrangement of a composition, but triumphs in the execution of a "piece" of painting. He has undertaken a picture representing *Washerwomen at the edge of the Nile*.
+Rousset has been here for six years and has no wish to go away. He is a disciple of Courbet, a virtuoso of painting with the knife. Personages, grounds, rocks, and the clouds themselves, everything is solidly laid like masonry in blocks of color handled with the trowel. An excellent comrade, Rousset is a colorist and a very skillful landscape painter; little lettered, he finds some difficulty in the arrangement of a composition, but triumphs in the execution of a "piece of painting." He has undertaken a picture representing some *Washerwomen* on the shore of Lake Nemi.
 
-Urbain Basset (1) is a charming fellow, timid, modest, a philosopher and an enthusiast. By dint of work and energy, he found the means to make enough economies to pay himself a fine journey. In Paris, as he is an excellent musician, after having carved marble all day, he would still go to play his violin part in the orchestra of a theater. Little concerned with what people will say, he travels most often on foot, knapsack on his back; his baggage is surmounted by a mandolin; he holds his light bundle in one hand and in the other the violin case.
+Urbain Basset (1) is a charming lad, timid, modest, philosophical and enthusiastic. By dint of work and of energy, he found the means of saving enough to treat himself to a fine journey. In Paris, as he is an excellent musician, after having cut marble all day long, he went besides to play his violin part in the orchestra of a theater. Caring little for what people will say, he travels most often on foot, a knapsack on his back; his baggage is surmounted by a mandolin; he holds his light bundle in one hand and in the other his violin case.
 
-(1) Today Director of the School of Decorative Arts at Grenoble.
+[footnote: (1) Today Director of the School of Decorative Arts at Grenoble.]
 
-De Pury of Neuchâtel, our former studio-master, is a tall and very handsome fellow, who would make a superb model (he has posed at the Gleyre studio), a very strong gymnast, an excellent horseman, rich, elegant; he is a sort of Don Juan over whom all the women rave, because he beats them (I speak of the models). He is very witty, although his wit consists sometimes in saying coarse filth with the most complete placidity; very gay at bottom, phlegmatic in the English manner, a disillusioned skeptic, jaded and a braggart of vices. He often relates with a great seriousness frightful horrors that he is supposed to have committed, and he never fails to add: "It is Milliet who taught me that." M. Sain and other persons who did not know me swallowed at first this bad joke, and I pass for being profoundly corrupt. Pury has always been, moreover, an excellent comrade for me.
+De Pury of Neuchâtel, our former massier, is a tall and very handsome fellow, who would make a superb model (he has posed at the Gleyre studio), a very strong gymnast, an excellent horseman, rich, elegant, he is a sort of Don Juan about whom all the women are wild, because he beats them (I speak of the models). He is very witty, although his wit consists sometimes in saying gross stupidities and in taking everything as a joke; not very gay at bottom, playing the disillusioned skeptic, blasé and a braggart of vices. Often he tells with [p. 118] a great seriousness dreadful horrors that he is supposed to have committed, and he never fails to add: "It was Milliet who taught me that." M. Sain and other persons who did not know me swallowed at first this bad joke, and I pass for being profoundly corrupt. Pury has always been moreover for me an excellent comrade.
 
-Today begins the exhibition of the submissions from Rome. I have not yet seen again Mercié's group finished and molded in plaster, I know only that it can have done nothing but gain. Mercié had tried to put into the hand of his dying young man a bayonet; the effect was not happy, he decided on the hilt of a cuirassier's saber. I should have liked to see at his feet a chassepot, the national arm during the last war, it would have been a date, but the harmony of the lines of a sculptural composition has requirements which come before everything.
+Today begins the exhibition of the *envois* of Rome. I have not yet seen again Mercié's group finished and cast in plaster, I am sure that it will only have gained. Mercié had tried to put into the hand of his dying young man a bayonet; the effect was not happy; he decided on the hilt of a cuirassier's saber. I should have liked to see at his feet a chassepot, the national weapon during the last war, it would have been a date, but the harmony of the lines of a sculptural composition has demands that come before everything.
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 21 May 73.*
+Paris, May 21, 73.
 
-Lockroy did not come out of prison until the 18th, I do not know why, and the meeting of the Chamber took place on the 19th. If the right and the left have not yet devoured each other, that will not be long in coming. The left had an outburst yesterday; Buffet has been reappointed President.
+Lockroy came out of prison only on the 18th, I do not know why, and the meeting of the Chamber took place on the 19th. If the right and the left have not yet devoured one another, that will not be long in coming. The left had a setback yesterday, Buffet was named President again.
 
-I send you a number of *L'Illustration* where Blanc's picture is rather maltreated, but I believe that artists still like criticisms better than silence. — I went to the Exhibition with M. Barbier and Euphémie; they are hardly artists; they like only literary painting. The Museum of Copies pleased the doctor greatly; he found a chromatic effect to be had in seeing it on coming out of the Salon; the memory of all the nude women and all the heels-over-head poses which are of every color makes one find much pleasure in looking at the women of Raphael. The doctor asked me very seriously: why do the students who do the nude not study nature and the masters? Your copy pleased him greatly; he has seen the Museums of Madrid, of Lisbon, and of London; he appreciates the pictures of the old masters much better than modern painting, in which he seeks only what is pretty or amusing.
+I send you an issue of the *Illustration* in which Blanc's picture is rather ill-treated, but I believe that artists like criticisms still better than silence. — I went to the Exhibition with M. Barbier and Euphémie; they are not very artistic; they like only literary painting. The Museum of Copies pleased the doctor very much, it gains in fact enormously by being seen on coming out of the Salon; the memory of all the naked women who have their four hooves in the air and who are of all the colors makes one find a great deal of pleasure in looking at the women of Raphael. The doctor asked me very seriously: why do the painters who do nudes not study nature and the masters? Your copy pleased him very much; he has seen the Museums of Madrid, of [p. 119] Lisbon and of London, he appreciates the pictures of the old masters, much better than modern painting, in which he seeks only what is pretty or amusing.
 
-Paul to his mother
+*Paul to his mother*
 
-*Rome, 25 May 73.*
+Rome, May 25, 73.
 
-What a series of sad news! Fernand's accident, (1) the illness of my father which is getting worse, it is dreadful to think of; your letter has dismayed me.
+What a series of sad news! Fernand's accident, (1) my father's illness which is growing worse, it is frightful to think of; your letter dismayed me.
 
-(1) A fracture of the fibula following a fall from a horse.
+[footnote: (1) A fracture of the fibula following a fall from a horse.]
 
-After the private misfortunes, the public misfortunes. The telegraph has just informed us of the crisis the Government is undergoing. Is it the prelude of a new civil war? I have trouble in understanding so culpable a folly on the part of the Assembly. What is it going to do? Where does it want to come out? Is Paris going to accept tranquilly these new masters? Will the army support these raving madmen? Are the Prussians not going to profit from the occasion? In spite of the newspapers, I understand the situation only by halves. What suffering to be far from Paris in such moments! I am ready to come back, not for long, I assure you, if things grow worse. — Yet another thing that saddens me, it is to read in the newspapers that it is my uncle's cuirassiers who will have to maintain tranquillity on the boulevards.
+After private misfortunes, public misfortunes. The telegraph has just informed us of the crisis that the Government is undergoing. Is it the prelude to a new civil war? I have trouble in understanding so guilty a folly on the part of the Assembly. What is it going to do? What is it driving at? Is Paris going to accept these new masters quietly? Will the army support these raving madmen? Are the Prussians not going to profit by the occasion? In vain do I devour the newspapers, I only half understand the situation. What suffering to be far from Paris in such moments! I shall not stay here long, I assure you, if things grow worse. — One more thing that saddens me, is to read in the newspapers that it is my uncle's cuirassiers who will have to maintain tranquillity on the boulevards.
 
-Naturally here is the marriage put off and probably failed. — You understand that I leave it to you to decide whether your heart leads you to speak to me of painting or of journeys. Send me, I beg you, money at once; I may have need of it from one moment to the next, and in any case, I should not wish to find myself short as last time. — I embrace you, my poor dear mother. All yours.
+Naturally there is the marriage put off and probably come to nothing. — You understand that I hardly have the heart to speak to you of painting or of travels. Send me, I beg you, some money at once; I may have need of it from one moment to the next, and in any case, I should not like to find myself short like the last time. — I embrace you, my poor dear mother. Wholly yours.
 
-Louise M. to her brother
+*Louise M. to her brother*
 
-*Paris, 26 May 73.*
+Paris, May 26, 73.
 
-M. Charles Clément has made in the *Journal des Débats* an article on the Museum of Copies, and says a few benevolent words of yours.
+M. Charles Clément wrote in the *Journal des Débats* an article on the Museum of Copies, and says a few benevolent words of yours.
 
-I continue my account of the Salon and send you a few sketches. A piece of stupidity to begin with: it is a picture representing a table with an inkwell, a pen, paper, and a bunch of pansies; it is entitled: "What is needed in order to write." What an idea, to make a picture of a riddle! — I pass to the portraits. Carolus Duran has painted his son, a baby all dressed in blue velvet and blue satin on a blue ground and a blue carpet; the child holds a red camellia. It is a tour de force very skillfully executed and agreeable to see. — Mademoiselle Jacquemart has a portrait of Dufaure; it is well painted, but the model cannot have inspired her; he has a stupid air, little eyes covered by big bushy eyebrows, a big pendulous lip, and a big belly. — This time, I am going to make compliments to Monchablon, his portrait of M. Buffet is very well painted; a dry fellow, with a cunning and bad physiognomy; his white hair stands up in a tuft on his head; he has the air of an angry rooster. With one hand, he holds the *Journal des Débats*, with the other a pinch of snuff. Monchablon has also the portrait of Mme Dumas, a fine pastel. — Darier has two portraits of young ladies very well drawn and painted; to tell the truth it is the grayest thing there can be, gray dresses, gray ground, hardly amiable expression, very Genevan physiognomies. We met Darier at the Salon and he came to our house. One sees that he loves you well, but it is always the same nonchalant character.
+[p. 120] I continue my account of the Salon and send you a few sketches. A bit of silliness to begin with, it is a picture representing a table with an inkstand, a pen, some paper and a bunch of pansies; it is entitled: "What one needs to write." What an idea to make a picture out of a riddle, out of a rebus! — I pass to the portraits. Carolus Duran has painted his son, a baby all dressed in blue velvet and in blue satin on a blue ground and a blue carpet; the child is holding a red camellia. It is a feat very skillfully executed and agreeable to see. — Mademoiselle Jacquemart has a portrait of Dufaure; it is well painted, but the model cannot have inspired her; he has an idiotic air, little eyes covered by big bushy eyebrows, a big hanging lip and a big belly. — This time, I am going to pay compliments to Monchablon, his portrait of M. Buffet is very good; he is a dry fellow, with a crafty and ill-natured countenance; his white hair stands up in a crest on his head; he looks like an angry cock. In one hand, he holds the *Journal des Débats,* in the other a pinch of snuff. Monchablon has besides the portrait of his brother as a mobile. He is a big chubby-cheeked fellow with a bored and sleepy air, in a slumped pose that has nothing military about it. — Darier has two portraits of young ladies very well drawn and of a very fine tone, but as gray as gray can be, gray dresses, gray ground, not very amiable expression, countenances thoroughly Genevan. We met Darier at the Salon and he came to our place. One sees that he is fond of you, but it is always the same nonchalant character.
 
-By Barrias, a *Helen taking refuge under the protection of Vesta*. It is only an academy passably contorted; she would hardly be worth burning Troy for her fine eyes.
+By Barrias, a *Helen* who takes refuge under the protection of Vesta. It is only an academy figure passably twisted, she would not be worth the trouble of burning Troy for her fine eyes.
 
-The *Delilah* of Humbert is remarkable and rather striking. One feels that he wishes to train this great talent, but it lacks ideal; his Delilah is a beautiful undressed Parisian, she is stiff; her face is expressive, her pinched lips give her a wicked air. The Samson is also too modern; he is not strong enough, they are bony and puny people. The poses are rather original, but of lines hardly harmonious. He did it on purpose probably, but the subject deserved better than that realism.
+The *Delilah* of Humbert is remarkable in spite of its faults. One feels someone of great talent, but it lacks the ideal; his Delilah is a little undressed Parisienne, she is stiff; her face is expressive, her pinched lips give her a wicked air. The Samson too is too modern; he is not strong enough, they are bony and puny people. The poses are rather original, but of not very harmonious lines. [p. 121] He probably did it on purpose, but the subject deserved better than that realism.
 
-*Scherzo* by Bonnat. An Italian woman who holds her daughter overturned on her knees; it is ravishing in expression. The background would be appreciated in seeing the sketch I send you, but there were so many people looking at this picture that I had trouble tracing in secret a few strokes of the pencil.
+*Scherzo* by Bonnat. An Italian woman who holds her daughter thrown back on her knees; it is ravishing in expression. One would hardly suspect it on seeing the sketch that I send you, but there were so many people looking at that picture that I had trouble in tracing on the sly a few strokes of the pencil.
 
-Madame Milliet to her son
+*Madame Milliet to her son*
 
-*Paris, 28 May 73.*
+Paris, May 28, 73.
 
-What unforeseen events! (1) I have sent you a mass of newspapers which must have reassured you. Paris is as tranquil as if nothing extraordinary had happened. It was truly curious that the Parisians should take up arms to support their former enemy! — The Republic is not put back into question, for the moment. The republicans say that France is with them and that they will triumph legally. That is very well, but one has just seen universal suffrage falsified and mutilated. Who knows what will come out of the new elections?
+What unforeseen events! (1) I sent you a mass of newspapers that must have reassured you. Paris is as quiet as if nothing extraordinary had happened. It would have been truly curious for the Parisians to take up arms to support their old enemy! — The Republic is not put in question again, *for the moment.* The republicans say that France is with them and that they will triumph legally. That is very well, but universal suffrage is going to be falsified and mutilated. Who knows what will come out of the new elections?
 
-(1) The triumph of the right, Thiers overthrown.
+[footnote: (1) The triumph of the right, Thiers overthrown.]
 
-For my part, I find what is happening very unfortunate. Fortunately the three monarchist parties, which came to an understanding to overthrow Thiers, will not be in agreement for long. Already they are making Mac-Mahon feel that he has taken a mannequin, and they have not allowed him to take a minister suspected of being center-left. You can have no idea to what point the right detests Thiers. *La Patrie* calls him "a baneful man, a petroleur; it is impossible to bear him in France, he must be expelled." Let them arrange it among themselves!
+As for me, I find what is happening very unfortunate. Happily the three monarchical parties, which came to an understanding to overthrow Thiers, will not agree for long. Already they are making Mac-Mahon feel that he is only a dummy, and he was not permitted to take a minister suspected of being left-center. You could not imagine to what point the right detests Thiers. The *Patrie* calls him "a baleful man, a petroleum burner; it is impossible to bear him in France, he must be expelled." Let them settle it among themselves!
 
-The money is ready to pay the Prussians; on that side all will go well; if we could once for all be rid of them, it would be a great relief and we should have a freer hand. The troops are confined to barracks, there are only a few patrols by precaution.
+The money is ready to pay the Prussians; on that side all will go well; if we could once for all be rid of them, it would be a great relief and we would have freer elbowroom. The troops are confined to barracks, there have been only a few patrols as a precaution.
 
-As I foresaw, the marriage projects are suspended indefinitely. The newly appointed radical deputies have been very ill received at the Chamber; Lockroy exchanged some very sharp words with a few members of the right; he has therefore a duel in prospect; it is not the moment to think of marrying. Ranc has been personally attacked by M. de Broglie; one does not know how that is going to turn out. It is a pity that, were it ever the moment to come back to France, you would not go far.
+As you foresaw, the plans of marriage are suspended indefinitely. [p. 122] The newly named radical deputies were very badly received in the Chamber; Lockroy exchanged some very sharp words with a few members of the right; he has two or three duels in prospect, it is not the moment to think of marrying. Ranc was personally attacked by M. de Broglie; no one knows how that is going to turn out. It is less than ever the moment to come back to France, you would not go far.
 
-I saw Blanc, who sends you a thousand friendly remembrances; he charged me to tell you that he has nostalgia for Rome and that he is to go there in a month. He sends you all his compliments for your copy.
+I saw Blanc who sends you a thousand regards; he charged me with telling you that he is homesick for Rome and that he is to go there in a month. He sends you all his compliments for your copy.
 
 #### 5
 
-Paul M. to his sister Louise
+*Paul M. to his sister Louise*
 
-*Rome, 1 June 73.*
+Rome, June 1, 73.
 
-Your idea of going to Geneva to prepare yourselves for the next competition hardly seems to me reasonable. (1) Why choose a city, charming it is true by its situation, by the friends we have there and by the memories it recalls to us, but which offers no great resources for the special studies you have need of? I could give you only theoretical advice which does not advance things much, and you seem to believe that it will suffice for you to look at me to find yourselves prepared for the competition. The essential thing would be to see many fine works of art, for imagination is hardly anything but transformed memory. Frankly the Rath Museum is not worth the Cluny Museum or the Sauvageot collection; then, at Geneva, how many visits to make, how many days agreeably employed, but quite lost for a useful tour in Italy. Florence is a small city, but quite full of the masterpieces of the Renaissance, of an elegant, firm, and nervous style, of a pure and charming taste.
+Your idea of going to Geneva to prepare yourselves for the next competition seems to me hardly reasonable. (1) Why choose a city, charming it is true by its situation, by the friends that we have there and by the memories that it recalls to us, but which does not offer great resources for the special studies of which you have need? I shall be able to give you only theoretical advice which does not help one along very much and you seem to believe that it will be enough to look at me to find yourselves prepared for the competition. The essential thing would be to see many fine works of art, for imagination is hardly anything but memory transformed. Frankly the Musée Rath is not worth the Cluny Museum or the Sauvageot collection; then, in Geneva, how many visits to pay, how many days agreeably employed, but less profitable than an excursion in Italy. Florence is a little city, but quite full of the masterpieces of the Renaissance, of a style elegant, firm and sinewy, of a pure and charming taste.
 
-(1) Alix and Louise had decided a little tardily to present themselves at the examinations for drawing teacher.
+[footnote: (1) Alix and Louise had made up their minds a little belatedly to present themselves for the examinations for teacher of drawing.]
 
-I see that Paris accepts with calm that puppet Mac-Mahon, and this resignation astonishes me. The last governmental crisis seems to me a misfortune. It is going to harm a situation from which it will be difficult to come out without a shock. The right is going to profit from its passage to power to do the most harm it can to the republic; it is going to protect the Carlists in Spain, to threaten Italy with an intervention to reestablish the pope, and to awaken all the hatreds that France has already drawn upon itself so many times. What are they going to do with Bazaine? The Bonapartists will doubtless not let him be condemned. I fear that it will not be long before new revolutions, and yet I cannot believe that Henri V is possible.
+[p. 123] I see that Paris accepts with calm that puppet of a Mac-Mahon, and this resignation astonishes me. The last governmental crisis seems to me a misfortune. It leads us to a situation from which it will be difficult to come out without a shock. The right is going to profit by its passage in power to do the most harm that it can to the republic; it is going to protect the Carlists in Spain, to threaten Italy with an intervention to reestablish the pope, and to awaken all the hatreds that France has already drawn upon herself so many times.
 
-Farewell, dear Louise, I have here photographs which would be very useful for you to study for your competition; you must come and fetch them, and as quickly as possible; otherwise I shall believe that you abandon me altogether.
+What are they going to do with Bazaine? The Bonapartists will no doubt not let him be condemned. I fear that it may not be long before there are new revolutions, and yet I cannot believe that Henri V is possible.
 
-Louise M. to her brother
+Farewell, dear Louise, I have here some photographs that would be very useful for you to study for your competition, you must come and get them, and as quickly as possible; without that I shall believe that you are abandoning me altogether.
 
-*La Colonie, 11 July 73.*
+*Louise M. to her brother*
 
-You must have divined, in not receiving a dispatch, that there was no good news to announce to you. Alas yes, we are both refused. I cannot explain that to myself, it is judged in defiance of good sense. My academy figure was certainly the best (drawn), it had a fine carriage and several persons had made me compliments on it; it must be the fault of the professor who did not see it; yet never in my life have I drawn so many lines and plumb-lines. Alix's was very well shaded. — There will not be a new competition until a year or two from now; we shall have time to study. We prepared ourselves only twenty days before the examination, we could hardly hope to be accepted. (1)
+The Colony, July 11, 73.
 
-(1) Louise M. obtained the following year the diploma of drawing teacher.
+You must have guessed on receiving no dispatch that there was no good news to announce to you. Alas yes, we are refused both of us. I cannot explain it to myself, it was judged in defiance of common sense. My academy figure was certainly the best (drawn), it had a fine bearing and several persons had paid me compliments on it; it must have a mistake of proportions that I did not see; yet never in my life have I drawn so many lines and plumb lines. Alix's was very well shaded. — There will be a new competition only in a year or two, we shall have the time to study. We prepared ourselves only twenty days before the examination, we could hardly hope to be received. (1)
 
-We were very content with the subject of composition: a cover for a herbarium book; but the paper they gave us was detestable, dirty and stained; impossible to erase the charcoal which remained encrusted in it. Into this composition were to enter geometrical ornaments and ornaments drawn from the vegetable kingdom; the personages were not excluded. I believe that my project would have been very pretty if I had executed it better, it is my weak point. But I did, as so many times before, thirty-six stupid things: I drew the rough draft entire, instead of doing only a quarter of it; while tracing onto my stained paper, I got into a muddle, and I had to ask again for a second sheet and begin over. You understand that all this fumbling was long, and I made bad blood for myself! There was no longer enough time for me to finish. — My border was made of a Greek fret with Pompeian foliage scrolls, on each side a vase of flowers; in the center a medallion with a head of Flora and my two little Loves. — There is only one side done, the other is only indicated, and even what is done is hardly done. At the top a little crouching Love that I plagiarized from you; he is nude in the midst of vine leaves.
+[footnote: (1) Louise M. obtained the following year the diploma of teacher of drawing.]
 
-Alix had copied the day before a book cover from her *Journal of Fashions*; it is indeed a bazaar. Her geometry was composed of angles and half-rounds; in the four corners she put flowers and bindweed leaves, in the center a medal with a young girl plucking a daisy; it was very pretty.
+We were very pleased with the subject of composition: a book cover for a herbarium; but the paper that we were [p. 124] given was detestable, dirty and stained; impossible to rub out the charcoal which stayed encrusted in it. Into this composition were to enter geometrical ornaments and ornaments drawn from the vegetable kingdom; personages were not excluded. I believe that my design would have been very pretty if I had executed it better, it is my famous diploma, transformed. But I did any number of stupid things: I drew the rough in its entirety, instead of making only a quarter of it; in tracing onto my stamped paper, I got muddled, I had to ask again for a second sheet and begin over. You understand that all that messing about was long, and I was working myself into a state! I no longer had enough time left to finish. — My border was made of a Greek key with Pompeian foliage; on each side a vase of flowers; in the center a medallion with a head of Flora and my two little cupids. — There is only one side done, the other is only indicated, and even what is done is hardly so. At the top a little crouching cupid that I pilfered from you; he is in a nest of vine leaves.
 
-The oral test gave us a terrible fright; we had only one ornament to correct. I would have much preferred an academy figure; I would have dazzled the examiners by speaking to them of the olecranon process and of the great sternocleidomastoid. — There were three groups of examiners and among them M. Jobbé Duval, who is the finest fellow in the world. He is a tall thin man with all-curly white hair. He told us that we must not let ourselves be troubled, that account would be taken of our timidity. Those who had him as examiner were very content. Our examiners, without being pikes, were already rather disagreeable. We were made to draw our numbers by lot from the hat of an examiner. Everyone rushed forward, as if the first numbers were to be the best. We should indeed have liked to have Jobbé Duval, but we had a sculptor, M. Piat, who has hardly a very distinguished air; he is small, dark, fat, and marked with smallpox.
+Alix had copied the day before a book cover from her fashion paper; it is quite a coincidence. Her geometrical form was composed of angles and of half-rounds; in the four corners she put flowers and leaves of bindweed; in the middle a young man and a girl plucking the petals of a daisy; it was very nice.
 
-I had a very great fear before I was called, but once on the hot seat, I spoke without letting myself be troubled. They asked me how I would have set about doing the drawing we had to correct. I said: "I would begin by comparing the width of the capital with the total height, which makes me perceive that, in this drawing, the width is too great. I would draw the height in a vertical line in the middle of the sheet to serve as the basis for the symmetrical construction of the ornament. The beauty of the model has not been understood; the lines lack purity; the half-tones too dark give the drawing a dirtied aspect; one should have kept the impression of dazzling whiteness that a plaster cast gives." I said that in the model the lines were simple, but without stiffness, that their contour lacked shapeliness. Fortunately I did not speak of the beauty of the Greek style; it appears that it is a Renaissance capital, of which I know nothing. They asked me the names of all sorts of parts of architecture; I said the shaft instead of the pilaster. The examiner told me, however, that it was very good.
+The oral test gave us a terrible fright; we had only an ornament to correct. I would much rather have had an academy figure; I would have dazzled the examiners by speaking to them of the olecranon process and of the great sternocleidomastoid. — There were three groups of examiners and among them M. Jobbé Duval, who is the best man in the world. He is a tall thin man with white hair all bristling. He told us that we must not get flustered, that account would be taken of our timidity. Those who had him for examiner were very pleased. Our examiners, without being the most crabbed, were already disagreeable enough. We were made to draw our numbers by lot from the hat of an examiner. Everybody was rushing, as if the first numbers were bound to be the [p. 125] best. We would very much have liked to have Jobbé Duval, but we had a sculptor, M. Piat, who does not look very distinguished; he is small, dark, stout and pitted with the smallpox.
 
-It is only Jobbé Duval who gave 10's; in the two other groups they gave no more than 8. If I had been with Jobbé, I would have had 10. They gave 5 to the copies that had passed, but those did not count for the others. As I had number 15 and Alix number 28, I told her by signs (according to the Grosselin method) the principal names, so that she knew them.
+I was very much afraid before I was called, but once in the hot seat, I spoke without getting flustered. I was asked how I would have set about making the drawing that we had to correct. I said: "I would begin by comparing the width of the capital with the total height, which makes me perceive that, in this drawing, the width is too great. I would draw a vertical line in the middle of the sheet to serve as base for the symmetrical construction of the ornament. The beauty of the model has not been understood; the lines lack purity; the half-tints too dark give the drawing a soiled aspect; it was necessary to keep the impression of dazzling whiteness that a plaster gives." I said that in the model the lines were simple, but without stiffness, that here the contour lacked curve. Happily I did not speak of the beauty of the Greek style; it appears that it is a Renaissance capital, I had no suspicion of it. I was asked the names of all sorts of parts of architecture; I said the shaft instead of the pilaster. The examiner told me nevertheless that it was very good.
 
-My dear Paul, it only remains for me to make you a thousand thanks for all that you have done for us. We have remorse in seeing how much we made you work; you gave yourself as much trouble as we did; if at least we had known how to profit from it! It is a little vexing to have been sent away so near the finish, after so little time of running. Yet there are some less able than we who succeeded. I had for a neighbor a lady who did a horror of an academy figure. Her Melpomene had a big cold-in-the-head nose, atrocious feet and hands; her whole face was tinted and her half-tones were as dark as the shadows; everything was retouched, and she was accepted! If that is how one must do it, it is truly not encouraging!
+It was only Jobbé Duval who was giving 10s; in the two other groups they did not give more than 8. If I had been with Jobbé, I would have had 10. Those who had been through were put apart, so that they should not communicate with the others. As I had no. 15 and Alix no. 28, I told her by signs (according to the Grosselin method) the principal names, so that she knew them.
 
-We are going to spend a few days at La Colonie, to breathe a good air perfumed by the roses, while waiting for you to tell us where to go and join you. We are going to find you very thin and burnt by the sun like a true Italian.
+My dear Paul, it remains to me to give you a thousand thanks for all that you have done for us. I had some remorse on seeing how much we were making you work; you gave yourself as much trouble as we did; if at least we had known how to profit by it! It is a little vexing to be refused, but our preparation was too short. Yet there are some less strong than we who succeeded. I had for neighbor a lady who made a horror of an academy figure. Her Melpomene had a big nose with a cold in it, atrocious feet and [p. 126] hands; her whole figure was tinted and her half-tints were as dark as the shadows; everything was gray, soft and blurred; and she was received! If it is like that that one must do it, it is truly not encouraging!
 
-Till soon, my dear Paul, your sister and friend.
+We are going to spend a few days at the Colony, to breathe a good air perfumed by the roses, while waiting for you to tell us where to go and join you. We are going to find you very thin and burned by the sun like a veritable Italian.
 
-Paul M. to his mother
+Until soon, my dear Paul, your sister and friend.
 
-*Milan, 14 July 73.*
+*Paul M. to his mother*
 
-I am quite surprised and quite anxious not to have found here a letter from you. You write me that Louise is ill, then you leave me without news. At Florence, I went several times a day to the post office. Did you not receive the letter that I sent you at La Colonie?...
+Milan, July 14, 73.
 
-*8 o'clock in the evening.*
+I am quite surprised and quite anxious at not having found here a letter from you. You write me that Louise is ill, then you leave me without news. In Florence, I went several times a day to the post office. Did you not receive the letter that I sent you at the Colony?...
 
-I receive them at last, your good, long, and charming letters; how I had need of them! Louise relates with great verve her examination; I am certain that she will succeed next time. At last I begin to tell myself that you are perhaps going to come. So it is indeed true that I am going to see you again, after more than a year of separation!
+8 o'clock in the evening.
 
-The project of going to wait for you at the top of the Simplon is perhaps hardly reasonable, but the journey is bearable and here is the passage from Louise's guidebook which tempted me: "Simplon (Hôtel de la Poste), a village surrounded by high mountains which deprive it for several months of the year of the rays of the sun during winter; and the cold there is often excessive." And further on: "The val d'Isella surpasses that of Gondo in desolate aspect." Is that not seductive? I fear, however, that the mountain gorges, despite their altitude, are at this moment veritable furnaces.
+I receive them at last your good, long and charming letters; how I needed them! Louise tells of her examination with a great deal of verve, I am certain that she will succeed the next time. At last I am beginning to tell myself that you are perhaps going to come. It is then quite true that I am going to see you again, after more than a year of separation!
 
-### Annexe to Chapter IV
+The plan of going to wait for you at the top of the Simplon is perhaps hardly reasonable, but the heat is overwhelming and here is the passage of my guidebook that tempted me: "Simplon, (Hôtel de la Poste), a village surrounded by high mountains that deprive it for several months of the year of the rays of the sun; winter lasts eight months there, and the cold there is often excessive." And further on: "The val d'Isella surpasses that of Gondo in desolate aspect." Is it not alluring? I fear nevertheless that these mountain gorges, in spite of their altitude, may be at this moment real furnaces.
 
-The ninth cahier — (XIII-3) — was already printed when I found the following letter. It shows well to what degree of patriotic exaltation had risen, from the time of the first siege, the indomitable souls of our Parisian women.
+### Annex to Chapter IV
 
-Alix Payen to her husband
+[p. 127] The ninth cahier — (XIII-3) — was already printed when I found again the following letter. It shows well to what degree of patriotic exaltation had risen, from the first siege, the indomitable souls of our Parisian women.
 
-*Paris, 24 January 1871.*
+*Alix Payen to her husband*
+
+Paris, January 24, 1871.
 
 Dear Henri,
 
-I write to you without courage, although my letters do not reach you. I have a great longing to see you, and I am sad as a nightcap. On Sunday rifle shots were fired at the Hôtel de Ville. The replacement of Trochu by Vinoy contents no one. It is not a change, since they always combined their operations together. One hears it said aloud that the generals, who had no cannons at Montretout, found enough of them to train around the Hôtel de Ville. Indeed, there was there an apparatus of mitrailleuses, which one would have preferred to see turned against the Prussians. I see that I must lower my confidence in the Government. The generals have but one desire: to capitulate. They will not see that the models and the ladies have not yet given any true soldiers. Vinoy's proclamation makes only too evident his slight hope of saving us. Ah! if Gambetta were here! I believe he would shake up all those people and would give a little of his energy to the most flabby.
+I write to you without courage, since my letters do not reach you. I have a great longing to see you, and I am as sad as a nightcap. On Sunday shots were exchanged at the Hôtel de Ville. The replacement of Trochu by Vinoy pleases no one. It is not a change, since they always combined their operations together. One hears it said quite aloud that the generals, who had no cannons at Montretout, knew well how to find some to train them around the Hôtel de Ville. In fact, there was there a display of mitrailleuses, that one would rather have seen turned against the Prussians. I see that I must abate my confidence in the Government. The generals have only one desire: to capitulate. They do not want to see that the mobiles and the national guards have become real soldiers. Vinoy's proclamation makes too evident his little hope of saving us. Ah! if Gambetta were here! I believe that he would shake up all those people and would give a little of his energy to the softest.
 
-I am full of black ideas: if Paris capitulates, the national guards will be led off as prisoners of war. Dear Henri, I count on you: even if your whole battalion surrendered, do not surrender! Defend yourself to the end, even at the cost of being killed. For my part, I promise you, I shall kill the first of those assassins that I meet in Paris, quite sure of giving you a pleasure in acting thus.
+[p. 128] I am full of black ideas: if Paris capitulates, the national guards will be led away prisoners of war. Dear Henri, I count on you: even if your whole battalion were to surrender, do not surrender! Defend yourself to the end, even at the cost of being killed. For my part, I promise it to you, I shall kill the first of these assassins that I meet in Paris, quite sure of the death that awaits me.
 
-Farewell, my beloved darling, till soon, I hope; try to obtain a one-day leave. I embrace you very tenderly.
+Goodbye, my beloved darling, until soon, I hope, try to have a day's leave. I embrace you very tenderly.
 
 Your poor forsaken one.
 
-ALIX
+Alix
 
-In another letter, written to her father, Alix Payen relates, with new details, her visit to the mother of Chanoine. (1) The reader will excuse a few repetitions.
+In another letter, written to her father, Alix Payen tells, with new details, of her visit to Chanoine's mother. (1) The reader will excuse some repetitions.
 
-(1) Cf. Tenth Milliet — XIII-7 — page 86.
+[footnote: (1) Cf. Tenth Milliet — XIII-7 — page 86.]
 
-Chanoine had just obtained permission to go and see his parents, who live at Clichy. This bad scamp so brusque, so coarse, is no longer the same when he speaks of his mother; one sees that he has for her a veritable adoration. As he has taken a liking to me, he wants to make me know her, and takes me to Clichy. On the way he tells me that he has spent a little too much of his mother's money, and that he is going to be scolded, but that the good woman will be very content to see him. A few projectiles fall on the road before us, then, once in the village, Chanoine meets friends at every step. One must necessarily drink a glass of wine, and here we are entering the tavern and clinking glasses. In the end I get angry so that he decides to take up his road again. I do not wish to come home late, Henri would be too anxious. So here we are at the mother Chanoine's. She is a tall good woman in a kerchief, with a wine-flushed face. She receives her son by abusing him and refuses to embrace him; and he, a quarrelsome and heedless fellow, sets himself to weep like a child. At last everything is arranged and they end by embracing each other. Both of them weep with tenderness.
+Chanoine has just obtained leave to go and see his parents who live in Clichy. This bad lot so abrupt, so coarse, is no longer the same when he speaks of his mother; one sees that he has for her a veritable adoration. As he has taken a liking to me, he wants to have me know her, and takes me along to Clichy. On the way he tells me that he has spent a little too much of his mother's money, and that he is going to be scolded, but that the good woman will be very pleased to see him. A few projectiles fall on the road in front of us, then, once in the village, Chanoine meets friends at every step. One must necessarily drink a glass of wine, and there I am going into the tavern and clinking glasses. In the end I get angry to make him decide to take up his road again. I do not want to go back late, Henri would be too anxious. Here we are at last at mother Chanoine's. She is a tall good woman in a headkerchief, with a severe face. She greets her son by saying *vous* to him and refuses to embrace him; and he, that quarrelsome and careless lad, begins to weep like a child. At last everything is arranged and they end by embracing. Both of them were dying to.
 
-You would have laughed if you had heard Chanoine make of me a pompous eulogy: "There is a plucky little citizeness for you, and one who is not afraid. She tosses off a glass of wine like me." — On the way back, as he had not the air disposed to make as many halts as in going, I told him that I would recognize my road well to come back alone. Night fell quickly and was soon very dark. A few bombs pass over my head, it is sinister in the midst of this obscurity, on a bare, arid plain, without a stretch of wall, without a tree to shelter oneself. I no longer recognize my road; I am alone, completely alone in this black plain; I hear no noise but that of the cannon which thunders at intervals; I may well confess it to you, dear father, well, the plucky little citizeness felt an emotion which might have some kinship with fear. I set myself to running until I lost my breath… At last here are the houses, here are national guards! But I was not at the end of my troubles. For all indication I could only give the number of our battalion. Where was it quartered? I knew nothing of it. A brave guard takes pity on my embarrassment; he has the kindness to follow me all along our four quarterings, without success. At last I perceive the artillery park which is a few steps from our house, here we are saved! I would have embraced my guide with all my heart. I run to the barrack room, where I find my poor big fellow quite anxious; then I go back down to sleep with the canteen-woman.
+[p. 129] You would have laughed if you had heard Chanoine sing my praises pompously: "There's a plucky little citizeness for you, and one who isn't afraid. She handles you a dead man like I do this glass of wine." — On the way back, as he seemed to me disposed to make as many halts as in going, I told him that I would easily recognize my road to come back alone. The night which was falling rapidly was soon very black. A few shells pass over my head, it is sinister in the midst of that darkness, in a bare, arid plain, without a stretch of wall, without a tree for shelter. I no longer recognize my road; I am alone, completely alone in that black plain; I hear no noise but that of the cannon that thunders at intervals, I can well confess it to you, dear father, well, the plucky little citizeness felt an emotion that might have some kinship with fear. I set myself to run until I was out of breath... At last here are houses, here are national guards! But I was not at the end of my troubles. For all indication I could give only the number of our battalion. Where was it quartered? I knew nothing of it. A good guard takes pity on my embarrassment, he has the kindness to have me visit I do not know how many quarters, without success. At last I perceive the artillery park which is a few steps from our post. There I am saved! I would gladly have kissed my guide. I run to the barrack room, where I find my poor big fellow very anxious; then I go back down to sleep with the canteen woman.
 
-## V — 1872 — Marriage
+### V. 1872. Marriage
 
 #### 1
 
-I must now go back a little to relate the marriage of my brother.
+[p. 133] I must now go back a little to tell of my brother's marriage.
 
-Louise to Paul
+*Louise to Paul*
 
-*Paris, 10 July 72.*
+Paris, July 10, 72.
 
-We have just spent an agreeable Sunday at La Colonie. Euphémie and M. Barbier had come with us, and La Colonie pleased them greatly.
+We have just spent an agreeable Sunday at the Colony. Euphémie and M. Barbier had come with us, and the Colony pleased them very much.
 
-Early in the morning Fernand arrives on his Arab horse; he had brought along his orderly, a fat jolly fellow who calls Fernand "my lieutenant" and who slept in the hayloft, without wishing to accept the sheet that was offered him.
+Early in the morning Fernand arrives on his Arab horse; he had brought along his orderly, a big jolly fellow who calls Fernand "*mon tenant*" and who slept in the hayloft, without being willing to accept the sheet that he was offered.
 
-We were numerous, 30 persons at table. In the evening, Brigitte, always obliging, set herself at the piano to accompany Euphémie, who sang without making herself entreated. She has a very extended and very sympathetic voice. Everyone found her charming. There was a ball; Fernand danced with Euphémie, they are very good comrades.
+We were numerous, 40 persons at table. In the evening, Brigitte, always obliging, sat down at the piano to accompany Euphémie who sang without making us beg her. She has a voice of great range and very appealing. Everybody found her charming. There was a ball, Fernand danced with Euphémie, they are very good comrades.
 
-We had had a wish to dine on the grass, but a threatening storm prevented us…
+[p. 134] We had had a longing to dine on the grass, but a storm that was threatening prevented us from it...
 
-P.-S. — Good! here is Fernand who is in love with Euphémie; he wants to marry her in the same style. How will it turn out? I know nothing of it.
+*P.S.* — Well! here is Fernand in love with Euphémie; he wants to marry her at once. How will it turn out? I know nothing of it.
 
-Madame Milliet to her son Paul
+*Madame Milliet to her son Paul*
 
-*Paris, 15 July 1872.*
+Paris, July 15, 1872.
 
 Dear child,
 
-Louise's letter must have prepared you for the event that I announce to you today: Fernand is marrying Euphémie Barbier. It has been as unforeseen as improvised, and at the hour at which I write to you, Madame Barbier and your father are still ignorant of this big news. They saw each other twice in Paris, then Fernand came on horseback to La Colonie; it is there that their reciprocal passion developed in less than 24 hours. Arrived in the morning at eight o'clock, Fernand set off again the next day at four o'clock in the morning. Back at Saint-Germain, he writes me a most pressing letter — he must have Euphémie. I seek to know the opinion of the doctor and, without making a request, I let him glimpse that Fernand is in love with his daughter, in order to know whether this nascent liaison must be broken off at once, or whether they may be left to love each other. The doctor had perceived the reciprocal liking the young people had for each other, and he was delighted with it. It appears that on Sunday they had already spoken of marriage between them; Fernand was on duty for the week, Euphémie found pretexts to remain in Paris; at last, on Friday she throws herself on my neck and asks me whether I would indeed have her for my daughter. We made them observe that it was not a reason, because they had a ball in Paris at the end of the month, that they should know each other well now, and that they ought to take the time for reflection. They answered us that they knew each other perfectly and that they found themselves very well as they were. The doctor did not cease to repeat: "And his mother! What is she going to say?" — Upon this, your uncle arrives and Fernand presents his new niece to him. Your uncle believes at first in a joke; I had to affirm to him that it was indeed for real. He appeared very satisfied with it.
+Louise's letter must have prepared you for the event that I announce to you today: Fernand is marrying Euphémie Barbier. It was as unforeseen as it was improvised; and at the hour when I write to you, madame Barbier and your father are still ignorant of this great news. They saw each other twice in Paris, then Fernand came on horseback to the Colony; it is there that their reciprocal passion developed in less than 24 hours. Arrived in the morning at eight o'clock, Fernand left again the next day at four o'clock in the morning. Back at Saint-Germain, he writes me a most pressing letter — he must have Euphémie. I seek to know the doctor's opinion and, without making a proposal, I let him glimpse that Fernand is in love with his daughter, in order to know whether this budding attachment must be broken off at once, or else whether they can be left to go on. The doctor had perceived the reciprocal liking that the young people had for one another, and he was delighted with it. It appears that on the Sunday they had already spoken of marriage between them. Fernand was on duty for the week, Euphémie found pretexts for staying in Paris; at last, on the Friday, she throws herself on my neck and asks me whether I would have her for my daughter. — I was telling myself that this was going a little fast, but what was one to do? — Fernand comes on the Sunday, he is told nothing of Euphémie's inclinations and we leave them together for ten minutes. That suffices them to come to an understanding. The doctor comes in, Euphémie presents to him a son-in-law. We point out to them that it was not a reason, because they had been very close at the age of five, for them to know each other well now, and that they ought to take the time for reflection. They [p. 135] answered us that they knew each other perfectly and that they found themselves very well like that. The doctor did not cease to repeat: "And your mother! What is she going to say?" — Thereupon, your uncle arrives and Fernand presents to him his new niece. Your uncle believes at first in a joke, I had to assure him that it was quite for real. He appeared very satisfied with it.
 
-The fact is that Euphémie is charming, simple, natural, and moreover completely smitten with Fernand, even more than he with her… Fernand writes this morning to Madame Barbier. How is she going to take this hussar-style marriage? — It is Euphémie who decided her parents to live in the country, which neither one nor the other likes, then, scarcely settled in, she plants them there.
+The fact is that Euphémie is charming, simple, natural, and moreover completely cracked about Fernand, still more than he about her... Fernand is writing this morning to madame Barbier. How is she going to take this hussar-style marriage? — It is Euphémie who made her parents decide to live in the country, which neither of them likes, then hardly settled there, she leaves them in the lurch.
 
-You must understand that, while seeing this marriage with great pleasure, I am not without a certain apprehension. I do not know Euphémie well enough. She was betrothed to a peer of Portugal, an immensely rich man, then she would have no more of him. The doctor told me this story, Euphémie too. I have every confidence in the loyalty of the doctor, but is Euphémie not a little coquettish? — I do not think the marriage can take place before two months. You will not be there, you, my poor boy, and I shall tell you in passing that I am very content that you are not in Paris. You all claimed that I was frightening myself wrongly; well, persons of your temperament have fallen quite ill there and have been obliged to leave for long journeys. God knows whether they will return!
+You must understand that, while seeing this marriage with great pleasure, I am not without a certain apprehension. I do not know Euphémie enough. She was betrothed to a peer of Portugal, an immensely rich man, then she would no longer have him. The doctor told me that story, Euphémie too. I have every confidence in the loyalty of the doctor, but is Euphémie not a little of a coquette? — I do not think that the marriage can take place before two months. You will not be there, you, my poor lad, and I shall tell you in passing that I am very glad that you are not in Paris. You claimed that I took fright wrongly, well, some persons of your temperament have fallen quite ill here and have been obliged to leave for long journeys. God knows whether they will come back!
 
-Fernand to his brother
+*Fernand to his brother*
 
-*21 July 1872.*
+July 21, 1872.
 
 My dear Paul,
 
-I ask your pardon for not having written to you sooner to announce to you the news that you must already know. I am marrying, I marry Euphémie. I am quite mad with joy. My word, I may well tell you this, to you, you know that I have already had quite a few women, but never, I can swear it, have I felt for any of them what I feel for Euphémie; it is a sentiment quite other, and which, I am convinced, is indeed true love. It took us like a thunderbolt, for she loves me on her side, I am sure of it. So I shall try to make her very happy. I say an eternal farewell to the mad life I have led until now and I shall have no trouble in remaining quiet, for I love her well… You will not be able to be a witness of my happiness, my dear brother, I miss you, I assure you; I should indeed have wished to have you beside me at that moment. You see, I had a sort of presentiment in sending away recently that hussy of whom I spoke to you.
+I ask your pardon for not having written to you sooner to announce to you the news that you must already know. I am getting married, I am marrying Euphémie. I have my heart flooded with joy. My word, I can well tell you that, you know that I have already had a good many women, but never, I can swear it, have I felt for any of them what I feel for Euphémie; it is quite another feeling and one that, I am convinced of it, [p. 136] is indeed true love. It took us like a thunderbolt, for she loves me on her side, I am sure of it. And so I shall try to make her very happy. I say an eternal farewell to the wild life that I have led until now and I shall have no trouble in staying quiet, for I love her well... You will not be able to be a witness of my happiness, my dear brother, I regret it, I assure you; I would very much have liked to have you beside me at that moment. You see, I had as it were a presentiment in sending away lately that woman of whom I spoke to you.
 
-I see by your letter that you are growing passionate for your Melozzo; so much the better, you will do something good. Do not let yourself be hoodwinked by the friars, and do not hesitate to make use of your revolver if you are attacked.
+I see by your letter that you are growing passionate about your Melozzo, so much the better, you will do something good. Do not let yourself be gripped by the fevers, and do not hesitate to make use of your revolver if you are attacked.
 
 Your brother who loves you and embraces you.
 
-FERNAND
+Fernand
 
-Paul to his mother
+*Paul to his mother*
 
-*Rome, 28 July 72.*
+Rome, July 28, 72.
 
-… I await your letters with impatience to have news of the marriage of Fernand and Euphémie. Their reciprocal passion gives me good hope for their happiness.
+... I await with impatience your letters to have news of the marriage of Fernand and of Euphémie. Their reciprocal passion gives me good hope for their happiness.
 
-Madame Milliet to Paul
+*Madame Milliet to Paul*
 
-*La Colonie, 9 August 72.*
+The Colony, August 9, 72.
 
-… You must understand, dear child, that we should be very happy, all three of us, to go and find you again, but the marriage of Fernand will probably not take place before the end of October. The request to the minister will have to pass through six offices, to go, and as many to come back; then the publication of the banns lasts three weeks. Then, young man, you think it costs nothing to marry. I shall not be able to take the expenses from our income, and it would be unreasonable to go afterward and make the journey to Italy.
+... You must understand, dear child, that we should be very happy all three of us to go and find you, but Fernand's marriage will probably not take place before the end of October. The application to the minister will have to pass through six offices to go and as many to come back; then the publication of the banns lasts three weeks. Then, young man, you believe that it costs nothing to get married. I shall not be able to take the expenses out of our income, and it would be unreasonable to go afterward and make the journey to Italy.
 
-Paul to his mother
+*Paul to his mother*
 
-*Rome, 18 August 72.*
+Rome, August 18, 72.
 
-What embarrassments for a marriage! There are necessary formalities, but one could without inconvenience suppress half of them. Fernand is doubtless going to be forced to marry at the church, that would repel me terribly, and I should have to be quite smitten to resign myself to it.
+What a lot of fuss for a marriage! There are necessary formalities, but one could without inconvenience [p. 137] suppress half of them. Fernand is no doubt going to be forced to be married in church, that would be terribly repugnant to me, and I should have to be much in love to resign myself to it.
 
-Why should Fernand not make his wedding journey in Switzerland? Alix and Louise could accompany him and push on as far as Rome; when you had three of your children here, my father and you, you would decide to come too. Once for all you imagine that I am going to spend my winter all alone, and first of all, if you do not come, I warn you that I shall fall ill. For the moment I am marvelously well.
+Why should Fernand not make his honeymoon in Switzerland? Alix and Louise could accompany him and continue as far as Rome; when you had three of your children here, my father and you, you would make up your minds to come too. You must not imagine that I am going to spend my winter all alone, and first of all, if you do not come, I warn you that I shall fall ill. For the moment I am wonderfully well.
 
-Paul M. to his sister Alix
+*Paul M. to his sister Alix*
 
-*Rome, 11 Oct. 72.*
+Rome, Oct. 11, 72.
 
-The day of the marriage is not far off; I charge you to embrace for me the married couple and the wedding folk. I have brought back from Naples a few pretty popular songs in the Neapolitan dialect; I rejoice to hear them sung by my sister-in-law.
+The day of the marriage is not far off, I charge you with embracing for me the bride and groom and the people of the wedding. I brought back from Naples some pretty popular songs in Neapolitan dialect, I look forward to hearing them sung by my sister-in-law.
 
-Louise M. to her brother Paul
+*Louise M. to her brother Paul*
 
-*Paris, 19 Oct. 72.*
+Paris, Oct. 12, 72.
 
-The marriage finds itself yet again put back; there is always some hitch. They have, however, the air of being in a great hurry, both of them. They had to have the permission of the minister before publishing the banns. Fernand is still in search of his contract. The notary claims that he made it; but it has not arrived. Is it negligence or malevolence? After many fruitless steps, he has decided to have it made over a third time, that will be the shortest.
+The marriage finds itself put back again; there is always some hitch. Yet they look very pressed both of them. It was necessary to have the minister's permission before publishing the banns. Fernand is still in search of his contract. The notary claims that he sent it off and it has not arrived. Is it negligence or ill will? After many steps without result, he has decided to have it done over a *third* time, that will be the shortest way.
 
-Louise M. to her brother Paul
+*Louise M. to her brother Paul*
 
-*Milon, 25 October 72.*
+Milon, October 25, 72.
 
-I write to you from Milon (residence of M. Barbier). The marriage is fixed for tomorrow the 26th; the permission has at last arrived, Fernand is very happy; everyone is occupied with him, they admire all that he does and says, they nurse him, they coddle him, they spoil him! He lets it be done and accustoms himself very well to it. He is, moreover, so good a fellow that he has always known how to make himself loved.
+I write to you from Milon (M. Barbier's residence). The marriage is fixed for tomorrow the 26th; the permission has at last arrived. Fernand is very happy; everybody is busy with him, [p. 138] they admire all that he does and says, they look after him, they coddle him, they spoil him! He lets it be done and gets used to it very well. He is besides so good a fellow that he has always known how to make himself loved.
 
-Euphémie too has a good character, she is gay and always of an even humor, instructed, but not very serious; worldly life is the cause of that. She does not occupy herself with painting, but in music she is altogether an artist; she has not only a fine voice, she feels what she sings, one is moved on hearing her.
+Euphémie too has a good character, she is gay and always of an even temper, educated, but not very serious; worldly life is the cause of it. She does not busy herself with painting, but in music she is altogether an artist, she has not only a fine voice, she feels what she sings, one is moved on hearing her.
 
-The doctor renders great services in the country; he has many peasants to care for, but he does not like those patients who never do what he orders them. His library is magnificent; when you come, you will find there a thousand things that will interest you; it is absolutely necessary that this leave Fernand indifferent. M. Barbier showed us a big packet of autographs of celebrated personages; they are for the most part letters very laudatory of him. He has many from Victor Hugo; he possesses also the pen with which *Les Châtiments* was written, it is in a paper sealed with the seal of Victor Hugo, a griffin engraved on his ring. M. Barbier gets along very well with Fernand; he will have a happy influence on him, for he is a man of great merit.
+The doctor renders great services in the district; he has many peasants to look after, but he does not like those patients who never do what he orders them. His library is magnificent; when you come, you will find there a thousand things that will interest you; unhappily it leaves Fernand indifferent. M. Barbier showed us a big packet of autographs of celebrated personages; they are for the most part letters full of praise for him. He has many from Victor Hugo; he possesses also the pen that wrote *Les Châtiments,* it is in a paper sealed with the seal of Victor Hugo, a griffin engraved on his ring. M. Barbier gets on very well with Fernand; he will have a happy influence on him, for he is a man of great merit.
 
-Mama went yesterday to Le Mans with Madame Barbier for the preparations of the great day. During this time, M. Barbier and I took Euphémie and Fernand to confession. The priest is a fat bon vivant, all filthy and who smells bad; it is said that he is rather fond of drinking. One day when he was tipsy, he met a peasant who was so too and made him remonstrances. The other answered with insults; then the priest threw himself on this man and gave him such a thrashing that in falling he broke an arm. The poor priest contented himself with giving the betrothed couple a few little counsels of morality; the chore was not too painful.
+Mama went yesterday to Le Mans with madame Barbier for the preparations for the great day. During that time, M. Barbier and I took Euphémie and Fernand to confession. The curé is a big bon vivant, all filthy and who smells bad; it is said that he is rather fond of drinking. One day when he was tipsy, he met a peasant who was so too and remonstrated with him. The other answered with insults; then the curé threw himself on that man and gave him such a thrashing that in falling he broke his arm. This good curé contented himself with giving the betrothed a few little pieces of moral advice; the chore was not too painful.
 
-Fernand and his horse make a fine effect on the people, the peasants like them; the "little one" never makes the horse of honor… and one says in seeing it: "It is a fine beast!" The dog and the horse of Fernand are well cared for here, they are given great bowls of milk to drink. Euphémie has made for the horse little cockades of pink satin. It is indeed a fine beast. I have drawn it.
+Fernand and his horse are the admiration of all the peasants round about, and they say on seeing him: "What a fine lad and what a fine beast!" Fernand's dog and horse are well looked after here, they are given big bowls of milk [p. 139] to drink. Euphémie has made for the horse some little cockades of pink satin. It is in fact a fine beast. I have drawn it.
 
-I shall write to you immediately after the ceremony. Here is our family increased; we shall have one sister more. But we are sad in thinking that you will not be there. You are loved well and we speak very often of you here. I embrace you.
+I shall write to you right after the ceremony. There is our family increased; we shall have one sister more. But we are sad in thinking that you will not be there. We love you well and we speak very often of you here. I embrace you.
 
-Fernand to Paul
+*Fernand to Paul*
 
-*Paris, October 72.*
+Paris, October 72.
 
-… We all greatly regretted your absence on the day of my marriage, I above all, for, you see, on those days one cannot have too many friendly faces around oneself. — I left the next day, taking my wife to Paris. You know that we are at the camp of Roquencourt. It will be for Euphémie a little apprenticeship in the life of a trooper; but she takes it very bravely. You cannot believe how her love for me has changed her, transformed her; her parents no longer recognize her. The doctor and Madame Barbier love me much; so it is a true family for me. I see happiness laid up in store for a long time.
+... We all much regretted your absence on the day of my marriage, I above all, for you see, on those days one could not have too many friendly faces around one. — I left the next day, taking my wife to Paris. You know that we are at the camp of Roquencourt. It will be for Euphémie a little apprenticeship in the trooper's life; but she makes the best of it very bravely. You could not believe how her love for me has changed her, has transformed her; her parents no longer recognize her. The doctor and madame Barbier love me very much, and so it is a real family for me. There I am with happiness laid by for a long time.
 
-Paul to Fernand
+*Paul to Fernand*
 
-*Rome, October 72.*
+Rome, October 72.
 
-… I remember having formerly made sketches for two pictures which would have had this title: *Marriage as it is. Marriage as it should be*. — In the first, a man and a woman turned their backs on each other with anger, they are sadly chained to the same post, like two condemned men. In the second, a young man and his young wife are seated, contemplating each other with ravishment. She passes her arms tenderly around the neck of her beloved.
+... I remember having made formerly some sketches for two pictures that would have had this title: *Marriage Such As It Is. Marriage Such As It Ought to Be.* — In the first, a man and a woman turn their backs on each other in anger, they are sadly chained to the same post, like two people being put to death. In the second, a young man is on his knees before a young woman seated, whom he contemplates with rapture. The latter tenderly passes her arms around the neck of her beloved.
 
-I am persuaded that your union with Euphémie resembles my second sketch more than the first. You have for each other that esteem and that affection which are the indispensable conditions of happiness. I am of those who do not believe in the inferiority of woman and who find it hardly equitable to ask of her a submission without reserve. Long centuries of servitude have perhaps made her lose the habit of initiative, and I grant that her functions are not the same as those of man, but they have an equivalent importance. Woman ought therefore to be treated by her husband and by the law on the footing of a perfect equality. (1)
+I am persuaded that your union with Euphémie resembles my second sketch more than the first. You have for one another that esteem and that affection which are the indispensable conditions of happiness. I am of those who do not believe in the inferiority of woman and who [p. 140] find it hardly equitable to ask of her a submission without reserves. Long centuries of servitude have perhaps made her lose the habit of initiative, and I agree that her functions are not the same as those of man, but they have an equivalent importance. Woman ought therefore to be treated by her husband and by the law on the footing of a perfect equality. (1)
 
-(1) Fourier wrote: "In present society, woman is the victim of man." This inequality is an injustice. "The best nations were always those which accorded to women the most liberty. Social progress is accomplished in proportion to the progress of women toward liberty." Fourier demands that women may enjoy all the rights actually held by man. An eminent role seems to him reserved for woman in the constitution of social morality. Saint-Simon and Auguste Comte support with their authority the doctrine of Fourier on the emancipation of woman. Is it not interesting to note the agreement of these three great minds on this point so controverted? The chief of positivism considers women as "the spontaneous organs of the sentiment which alone presides over human unity. They are charged, with the assistance of the priest, as wives, with the moral education of humanity." Whence an imperious necessity: that of not leaving women under the direction of people who teach an outdated morality, and of making known to them the conclusions of modern science.
+[footnote: (1) Fourier wrote: "In present society, woman is the victim of man." This inequality is an injustice. "The best nations were always those that grant women the most liberty. Social progress comes about by reason of the progress of women toward liberty." Fourier asks that women enjoy all the rights at present held by man. An eminent role seems to him reserved to woman in the *constitution of social morality.* Saint-Simon and Auguste Comte support with their authority the doctrine of Fourier on the emancipation of woman. Is it not interesting to note the agreement of these three great minds on this point so controverted? The head of positivism considers women as "the spontaneous organs of the feeling which alone presides over human unity. They are charged, first as mothers, then as wives, with the *moral education of humanity.*" Hence an imperious necessity; that of not leaving women under the direction of people who teach an outworn morality, and of making known to them the conclusions of modern science.]
 
-Fernand to Paul
+*Fernand to Paul*
 
-*October 72.*
+October 72.
 
-… I have laughed well with my wife at your idea of treating her on the footing of equality. She knows well that she would not have the same duties nor consequently the same rights as a man. She understands perfectly that the husband must be the head of the community, that woman is a feeble being who has need of help and protection, and who, in return, must love well the man who gives her this necessary help and protection.
+... I had a good laugh with my wife over your idea of treating her on a footing of equality. She knows well that a woman has not the same duties nor consequently the same rights as a man. She understands perfectly that the husband must be the head of the community, that woman is a weak being who has need of help and of protection, and who, in return, must love well the man who gives her that necessary help and that necessary protection.
 
-While waiting for the pleasure I shall have in seeing you again and in clasping your hand, I shall not forget the order for nephews and nieces. Only I do not ask for as many as you; two or three will suffice for my happiness.
+While waiting for the pleasure that I shall have in seeing you again and in shaking your hand, I shall not forget your order for nephews and nieces. Only I do not ask for so many as you; two or three will suffice for my happiness.
 
-*[Closing note: The cahier's table of contents follows in the original, with the printer's colophon: the proofs of this ninth cahier of the thirteenth series were passed for press, after corrections, for two thousand copies and fourteen copies on Whatman paper, on Tuesday 19 December 1911; manager: Charles Péguy; composed and printed by unionized workers, Julien Crémieu, printer, Suresnes.]*
+[p. 144] *We gave the bon à tirer after corrections for two thousand copies of this ninth cahier and for fourteen copies on whatman on Tuesday, December 19, 1911.*
+
+*The manager:* CHARLES PÉGUY
+
+This cahier was composed and printed by union workmen
+
+JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 6245
