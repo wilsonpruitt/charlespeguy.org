@@ -137,7 +137,9 @@ Encore un prodige pourtant avant le dernier sommeil. Sandro Botticelli et France
 
 Restons-en là. Sur cette parole d'espérance, je veux fermer le beau livre de M. Trarieux. C'est une grande pensée de ce jeune homme de nous avoir offert, à l'heure [p. 35] précise où nous sommes, de hautes méditations sur les grands vaincus de l'Histoire. D'autres s'offraient en foule. J'aurais voulu montrer le lien profond des âmes dans les trois drames qu'il a choisis. Le lecteur se lasserait de tant d'articles sur le même sujet. Je saurai me borner. Il me suffit d'avoir fait entrevoir que toutes ces accumulations de défaites sont des victoires en devenir et qu'il n'y a jamais de vaincus historiquement que ceux qui ont tort. Que M. Trarieux, surtout, soit remercié de nous avoir donné la forte joie de sa poésie, de sa pensée. Il y a encore une jeunesse en France. Espérons.
 
-GEORGES CLEMENCEAU ## HYPATIE
+GEORGES CLEMENCEAU
+
+## HYPATIE
 
 [p. 37] Je suis née, non pour une haine mutuelle, mais pour un mutuel amour.
 
@@ -2020,7 +2022,7 @@ CYRILLE
 [p. 142] LA FOULE  
 Ainsi soit-il!...
 
-*Elle s'écarte sur le passage de Cyrille, qui rentre en sa demeure suivi de Pierre et des autres diacres. Tous s'écoulent ensuite en silence, avec ordre et recueillement. La place demeure entièrement vide. — Krysès paraît alors sur la colline du fond, et descend à grands pas le sentier, les vêtements poudreux, en désordre, et le visage convulsé. Il traverse la place à tâtons et heurte douce- ment, par deux fois, à la porte de Mohammed.*
+*Elle s'écarte sur le passage de Cyrille, qui rentre en sa demeure suivi de Pierre et des autres diacres. Tous s'écoulent ensuite en silence, avec ordre et recueillement. La place demeure entièrement vide. — Krysès paraît alors sur la colline du fond, et descend à grands pas le sentier, les vêtements poudreux, en désordre, et le visage convulsé. Il traverse la place à tâtons et heurte doucement, par deux fois, à la porte de Mohammed.*
 
 LA VOIX DE MOHAMMED, *de l'intérieur*  
 Qui vive?...

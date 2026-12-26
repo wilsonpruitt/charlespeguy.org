@@ -6,7 +6,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 100 texts, 15.9 million characters of French
+## 1. Missing or less than half there: 96 texts, 15.5 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
@@ -64,7 +64,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | V-7 | Moines de l'Athos | Jerome Et Jean Tharaud | 85,997 | 3%, ends in a summary | raw scan text: proof first |
 | ☐ | V-8 | Maximilien Robespierre | Karl Brunnemann | 303,465 | 7%, ends in a summary | raw scan text: proof first |
 | ☐ | V-11 | Le monde sans Dieu | Mangasarian | 236,766 | 6% | raw scan text: proof first |
-| ☐ | V-13 | Les Vaincus. Hypathie | Gabriel Trarieux | 128,753 | 4% | set in paragraphs |
 | ☐ | V-14 | Gaston Paris | Joseph Bedier | 150,582 | 4% | set in paragraphs |
 | ☐ | V-15 | Jean des Brebis | Emile Moselly | 277,216 | 7%, ends in a summary | raw scan text: proof first |
 | ☐ | V-18 | Prologue d'une Révolution | Louis Menard | 422,611 | 7% | raw scan text: proof first |
@@ -76,7 +75,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VI-12 | Spartacus | Urbain Gohier | 115,949 | 5% | raw scan text: proof first |
 | ☐ | VI-12 | Réponse de M. Chamain à Yves Madec | Anonymous | 10,339 | none | set in paragraphs |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
-| ☐ | VI-15 | La tragédie de Tristan et Iseut | Eddy Marix | 124,555 | none | set in paragraphs |
 | ☐ | VI-16 | La vie et les prophéties du comte de Gobineau | Robert Dreyfus | 430,424 | 0% | raw scan text: proof first |
 | ☐ | VI-17 | Catholicisme et critique | Paul Desjardins | 174,267 | 2% | raw scan text: proof first |
 | ☐ | VII-2 | La paix et la guerre | Charles Richet | 104,250 | 6% | raw scan text: proof first |
@@ -99,14 +97,12 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | IX-2 | Quarante-Huit | Robert Dreyfus | 264,702 | 1% | raw scan text: proof first |
 | ☐ | IX-4 | Le rouet d'ivoire | Emile Moselly | 184,703 | 2% | raw scan text: proof first |
 | ☐ | IX-5 | La représentation proportionnelle | Von Wendt | 112,658 | 2% | raw scan text: proof first |
-| ☐ | IX-7 | Par le chemin des souvenances | Rene Salome | 64,371 | 39% | set in paragraphs |
 | ☐ | IX-8 | Der Professor ist die deutsche Nationalkrankheit | Gaston Raphael | 138,386 | 3% | raw scan text: proof first |
 | ☐ | IX-16 | Quand Panurge ressuscita | Pierre Mille | 246,072 | 14% | raw scan text: proof first |
 | ☐ | X-1 | L'enfant et la reine morte | Pierre Mille | 224,356 | 26% | raw scan text: proof first |
 | ☐ | X-2 | Dix contes écrits dans le Nord | Pierre Hamp | 106,952 | 7% | raw scan text: proof first |
 | ☐ | X-3 | La peine des hommes. I. Marée fraîche | Pierre Hamp | 99,449 | 2% | raw scan text: proof first |
 | ☐ | X-4 | Vin de Champagne | Pierre Hamp | 188,537 | none | raw scan text: proof first |
-| ☐ | X-6 | Plus près des choses | Rene Salome | 91,769 | 2% | set in paragraphs |
 | ☐ | XII-5 | Dialogue d'Eleuthère | Julien Benda | 122,160 | 24% | raw scan text: proof first |
 | ☐ | XII-6 | Les Milliet. V. Jours heureux | Paul Milliet | 186,406 | none | raw scan text: proof first |
 | ☐ | XIV-7 | Depuis 1880, l'enseignement primaire | Naudy | 182,577 | 9% | raw scan text: proof first |
@@ -240,6 +236,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 66 texts
+## Done: 70 texts
 
 Full length, with page numbers.
