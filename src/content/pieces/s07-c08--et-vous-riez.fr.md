@@ -5,17 +5,16 @@ lang: fr
 title: Et vous riez
 author: andre-spire
 isAvertissement: false
-wordCount: 7191
-ocrSource: "Archive.org s7cahiersdelaquinz08pg leaves 45-133 (printed p.3-89), vision re-OCR (Opus 4.8) 2026-06-23 — replaces noisy prior OCR"
-translationNotes: "Le fichier s07-c08--louis-de-gonzague.fr.md contenait par erreur la poésie de Spire (lignes 10–657) et de la matière éditoriale de Péguy (lignes 660–1042), toute attribuée à Péguy. La portion Spire a été extraite ici. La vraie essai *Louis de Gonzague* (le saint) commençant au feuillet 19 du cahier n'est pas dans la source OCR existante et reste à récupérer."
+wordCount: 7268
+ocrSource: "Archive.org s7cahiersdelaquinz08pg leaves 45-133 (printed p.3-89), vision re-OCR (Opus 4.8) 2026-06-23 — replaces noisy prior OCR; every page read against its image 2026-12-25"
 ---
-1903-1905
+[p. 3] 1903-1905
 
-> Le monde est plein de contradictions. Ne faut-il pas qu’il s’en trouve ici ?  
+> [p. 5] Le monde est plein de contradictions. Ne faut-il pas qu’il s’en trouve ici ?  
 >  
 > *Gœthe*
 
-## ET VOUS RIEZ !…
+## [p. 7] ET VOUS RIEZ !…
 
 > PROSPÉRO  
 >  
@@ -36,7 +35,7 @@ Et des chesnaies, et des aunaies,
 Et des pâturages et des haies,  
 Et des villages et des villes.
 
-Le Peuple vient, le peuple va.  
+Le Peuple vient, le peuple va,  
 Achète, vend, et puis s’en va.
 
 [p. 8] Le peuple grouille dans les rues  
@@ -443,7 +442,7 @@ J’ai vu des corps d’enfants guettés par des vieillards,
 J’ai vu le ventre las des prostituées lentes,  
 J’ai vu des conquérants, des nains et des joueurs,  
 Des avares, des fous, des pauvres, des esclaves…  
-Et j’ai pleuré.….
+Et j’ai pleuré.....
 
 ## [p. 28] BATAILLES
 
@@ -967,7 +966,9 @@ Dans des marbres géants, nos muscles monstrueux.
 
 ## [p. 62] LES FANATIQUES
 
-> Je connais tes œuvres, c’est que tu n’es ni froid ni bouillant : oh si tu étais ou froid, ou bouillant ! Parce donc que tu es tiède, et que tu n’es ni froid, ni bouillant, je te vomirai de ma bouche.
+> Je connais tes œuvres, c’est que tu n’es ni froid ni bouillant : oh si tu étais ou froid, ou bouillant !
+>
+> Parce donc que tu es tiède, et que tu n’es ni froid, ni bouillant, je te vomirai de ma bouche.
 >
 > *Apocalypse*
 
@@ -1094,6 +1095,19 @@ Et vous, vous frémirez de sublimes frissons
 En sentant se glisser le long de votre tige  
 Et s’élever plus haut que vos cimes sereines  
 La montée de leurs doutes et de leurs certitudes.
+
+[p. 71] Comme vous, ils se sont formés patiemment,  
+Et, quand le soleil bis du printemps qui hésite  
+A crevé les bourgeons des marronniers pressés,  
+Ils ont su comprimer la hâte de leur cœur.
+
+Ils attendent le jour de vos feuilles tardives.  
+Ils vont, rêvant d’étés riches comme vos étés,  
+Et d’automnes, comme vos automnes,  
+Dont les vents  
+Ne peuvent qu’emporter vos semences ailées,  
+Et laissent triomphants, quand tout meurt près de vous,  
+Vos solides rameaux qui jaunissent à peine.
 
 ## [p. 72] LE MÉLÈZE
 
@@ -1351,8 +1365,7 @@ Rideaux de peupliers balancés par le vent,
 Aulnes qui coquetez sur le miroir du fleuve,  
 Nature reposante où les autres s’apaisent,  
 Moi, je voudrais te prendre toute, par mes yeux,  
-Je voudrais t’emporter toute, dans mon âme.  
-AN à. SCOR)
+Je voudrais t’emporter toute, dans mon âme.
 
 [p. 89] Ah ! ta sérénité, que peut-elle sur moi ?  
 Quand tu veux te créer l’ombre d’une forêt,  

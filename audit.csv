@@ -143,7 +143,7 @@ s06-c12,reponse-a-yves-madec,Réponse de M. Chamain à Yves Madec,anonymous,20,0
 s06-c13,l-eglise-et-l-etat,L'Eglise et l'Etat,leon-tolstoi,50,0.94,1,0.50,COM_MISSING
 s06-c13,les-evenements-actuels-en-russie,les événements actuels en Russie,leon-tolstoi,52,0.88,7,0.70,COM_MISSING
 s06-c14,la-separation-des-eglises-et-de-l-etat,La séparation des Eglises et de l'Etat,raoul-allier,13661,0.92,5,0.45,COM_MISSING|LOW_PROSE_EN
-s06-c14,la-delation-aux-droits-de-l-homme,La délation aux Droits de l'Homme,charles-peguy,17,0.81,0,,COM_MISSING|NO_EN
+s06-c14,la-delation-aux-droits-de-l-homme,La délation aux Droits de l'Homme,charles-peguy,18,0.86,18,0.78,COM_MISSING
 s06-c15,la-tragedie-de-tristan-et-iseut,La tragédie de Tristan et Iseut,eddy-marix,2403,0.76,1,0.33,COM_MISSING|LOW_PROSE_EN
 s06-c16,la-vie-et-les-propheties-du-comte-de-gobineau,La vie et les prophéties du comte de Gobineau,robert-dreyfus,6497,0.92,6,0.60,COM_MISSING
 s06-c16,libres-entretiens,Libres entretiens,charles-peguy,21,0.88,0,,COM_MISSING|NO_EN
@@ -160,9 +160,9 @@ s07-c05,cahiers-de-la-quinzaine,Cahiers de la Quinzaine,charles-peguy,7,0.78,0,,
 s07-c06,le-congo-leopoldien,Le Congo léopoldien,morel-et-pierre-mille,4117,0.91,29,0.97,COM_MISSING
 s07-c07,les-suppliants-paralleles,Les suppliants parallèles,charles-peguy,263,0.70,263,0.72,COM_MISSING
 s07-c07,les-suppliants,Les suppliants,francois-porche,174,0.91,0,0.00,COM_MISSING|EMPTY_EN
-s07-c08,louis-de-gonzague,Louis de Gonzague,charles-peguy,45,0.96,19,0.83,COM_MISSING
-s07-c08,et-vous-riez,Et vous riez,andre-spire,860,0.77,1,0.50,COM_MISSING
-s07-c08,cahiers-de-la-quinzaine,Cahiers de la Quinzaine,charles-peguy,54,0.84,0,,COM_MISSING|NO_EN
+s07-c08,louis-de-gonzague,Louis de Gonzague,charles-peguy,45,0.98,19,0.83,COM_MISSING
+s07-c08,et-vous-riez,Et vous riez,andre-spire,871,0.77,1,0.50,COM_MISSING
+s07-c08,cahiers-de-la-quinzaine,Cahiers de la Quinzaine,charles-peguy,53,0.85,0,,COM_MISSING|NO_EN
 s07-c09,de-la-situation-faite-a-l-enseignement-superieur-i,De la situation faite à l'enseignement supérieur. I,ferdinand-lot,2172,0.88,33,0.61,COM_MISSING
 s07-c10,les-freres-ennemis,Les frères ennemis,jerome-et-jean-tharaud,1846,0.91,38,0.88,COM_MISSING
 s07-c11,de-la-situation-faite-a-l-enseignement-superieur,De la situation faite à l'enseignement supérieur,ferdinand-lot,2845,0.91,109,0.87,COM_MISSING
