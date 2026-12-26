@@ -1,0 +1,8 @@
+{
+ "run": "q8",
+ "jobs": [
+  { "piece": "s10-c02--dix-contes-ecrits-dans-le-nord", "mode": "fresh" },
+  { "piece": "s10-c03--la-peine-des-hommes-i-maree-fraiche", "mode": "fresh" },
+  { "piece": "s10-c04--vin-de-champagne", "mode": "fresh" }
+ ]
+}

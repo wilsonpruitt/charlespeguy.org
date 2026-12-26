@@ -6,18 +6,14 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 88 texts, 14.6 million characters of French
+## 1. Missing or less than half there: 83 texts, 14.0 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
 | ☐ | IV-6 | Inventaire des Cahiers | Charles Peguy | 80,792 | 13% | raw scan text: proof first |
 | ☐ | IV-9 | Almanach des cahiers pour l'an 1903 | Charles Peguy | 76,098 | 26% | raw scan text: proof first |
-| ☐ | IV-11 | La politique cléricale et le socialisme | Edouard Berth | 95,279 | 13% | set in paragraphs |
-| ☐ | IV-13 | Impressions sur Java | Felicien Challaye | 120,357 | 11% | set in paragraphs |
-| ☐ | IV-19 | Le Rhin allemand | Gaston Raphael | 113,007 | 20%, ends in a summary | set in paragraphs |
 | ☐ | IV-20 | Affaire Dreyfus. Reprise politique parlementaire | Charles Peguy | 196,483 | 10% | raw scan text: proof first |
 | ☐ | IV-21 | Edgar Quinet | Henry Michel | 123,378 | 17% | raw scan text: proof first |
-| ☐ | IV-22 | Courriers de Macédoine | Maurice Kahn | 162,567 | 12%, ends in a summary | set in paragraphs |
 | ☐ | I-2 | Du second Provincial. Réponse provisoire. La préparation du congrès socialiste national | Charles Peguy | 243,820 | 18% | raw scan text: proof first |
 | ☐ | I-3 | Pour ou contre le socialisme. La préparation du congrès socialiste national | Charles Peguy | 240,014 | 33% | raw scan text: proof first |
 | ☐ | I-6 | La même consultation internationale | Charles Peguy | 57,033 | none | raw scan text: proof first |
@@ -33,7 +29,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | III-16 | Les élections | Charles Peguy | 114,303 | 12% | raw scan text: proof first |
 | ☐ | III-16 | Lundi 26 mai 1902 | Charles Peguy | 2,831 | none | set in paragraphs |
 | ☐ | III-18 | Personnalités. Monographies | Charles Peguy | 110,247 | 14% | raw scan text: proof first |
-| ☐ | V-3 | Le monument de Renan | Charles Peguy | 153,590 | 7% | set in paragraphs |
 | ☐ | V-20 | Congrès des U.P. mai 1904 | Charles Peguy | 199,472 | 11% | raw scan text: proof first |
 | ☐ | VI-1 | Texte sans commentaires. Catalogue analytique sommaire | Charles Peguy | 769,297 | 2% | set in paragraphs |
 | ☐ | VI-5 | Le testament politique de Waldeck-Rousseau | Charles Peguy | 210,522 | 1% | raw scan text: proof first |
@@ -92,9 +87,9 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | IX-8 | Der Professor ist die deutsche Nationalkrankheit | Gaston Raphael | 138,386 | 3% | raw scan text: proof first |
 | ☐ | IX-16 | Quand Panurge ressuscita | Pierre Mille | 246,072 | 14% | raw scan text: proof first |
 | ☐ | X-1 | L'enfant et la reine morte | Pierre Mille | 224,356 | 26% | raw scan text: proof first |
-| ☐ | X-2 | Dix contes écrits dans le Nord | Pierre Hamp | 106,952 | 7% | raw scan text: proof first |
-| ☐ | X-3 | La peine des hommes. I. Marée fraîche | Pierre Hamp | 99,449 | 2% | raw scan text: proof first |
-| ☐ | X-4 | Vin de Champagne | Pierre Hamp | 188,537 | none | raw scan text: proof first |
+| ☐ | X-2 | Dix contes écrits dans le Nord | Pierre Hamp | 99,351 | 8% | set in paragraphs |
+| ☐ | X-3 | La peine des hommes. I. Marée fraîche | Pierre Hamp | 92,619 | 2% | set in paragraphs |
+| ☐ | X-4 | Vin de Champagne | Pierre Hamp | 181,829 | none | set in paragraphs |
 | ☐ | XII-5 | Dialogue d'Eleuthère | Julien Benda | 122,160 | 24% | raw scan text: proof first |
 | ☐ | XII-6 | Les Milliet. V. Jours heureux | Paul Milliet | 186,406 | none | raw scan text: proof first |
 | ☐ | XIV-7 | Depuis 1880, l'enseignement primaire | Naudy | 182,577 | 9% | raw scan text: proof first |
@@ -228,6 +223,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 78 texts
+## Done: 83 texts
 
 Full length, with page numbers.
