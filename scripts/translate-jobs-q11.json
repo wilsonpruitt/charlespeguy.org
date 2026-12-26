@@ -21,5 +21,10 @@
    "piece": "s10-c01--l-enfant-et-la-reine-morte",
    "mode": "fresh"
   }
+ ],
+ "accept": [
+  "s09-c16-j3-001",
+  "s10-c01-j4-001",
+  "s10-c01-j4-009"
  ]
 }
