@@ -1,0 +1,21 @@
+{
+ "run": "q4",
+ "jobs": [
+  {
+   "piece": "s09-c07--par-le-chemin-des-souvenances",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s10-c06--plus-pres-des-choses",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s06-c15--la-tragedie-de-tristan-et-iseut",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s05-c13--les-vaincus-hypathie",
+   "mode": "fresh"
+  }
+ ]
+}
