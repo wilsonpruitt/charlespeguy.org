@@ -8,9 +8,11 @@
   "pieces": [
     {
       "slug": "mes-cahiers-rouges",
-      "titleFr": "Mes cahiers rouges. IX — Lettres et témoignages",
+      "titleFr": "Mes cahiers rouges. IX. Lettres et témoignages",
+      "titleEn": "My Red Notebooks. IX. Letters and Testimonies",
       "author": "maxime-vuillaume",
-      "isAvertissement": false
+      "isAvertissement": false,
+      "titleEn": "My Red Notebooks. IX. Letters and Testimonies"
     }
   ],
   "partOfWorks": [],

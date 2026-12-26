@@ -56,7 +56,7 @@ a:hover {
   border-bottom-color: var(--rouge-soft);
 }
 
-h1, h2, h3, h4 {
+h1, h2, h3, h4, h5, h6 {
   font-weight: 400;
   letter-spacing: -0.005em;
   line-height: 1.2;
@@ -67,6 +67,8 @@ h1 { font-size: 2.2rem; }
 h2 { font-size: 1.6rem; }
 h3 { font-size: 1.25rem; }
 h4 { font-size: 1.05rem; }
+h5 { font-size: 1rem; font-style: italic; }
+h6 { font-size: 0.95rem; font-variant: small-caps; }
 
 p { margin: 0 0 1.1em; }
 
