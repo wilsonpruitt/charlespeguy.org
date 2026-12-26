@@ -88,7 +88,7 @@ D=collections.Counter()
 for g in glob.glob('src/content/pieces/*.fr.md'):
     if g!=f: D.update(set(re.findall(r'\w+',open(g).read().split('---',2)[2].lower())))
 bare=lambda w:''.join(c for c in unicodedata.normalize('NFD',w.lower()) if not unicodedata.combining(c))
-b=re.sub(r"\b([ldnscjmtLDNSCJMT])(?=[A-ZÉÊÎ][a-zé])",r"\1'",b); b=b.replace('ě','é').replace('å','a').replace('ż','z')
+b=re.sub(r"\b([ldnscjmtLDNSCJMT])(?=[A-ZÉÊÎ][a-zé])",r"\1'",b); b=re.sub(r'\bavee\b','avec',b); b=re.sub(r'\bAvee\b','Avec',b); b=b.replace('ě','é').replace('å','a').replace('ż','z')
 b=re.sub(r'(?<=\d)[Iıl](?=\W)|(?<![\w])[Iıl](?=\d)','1',b)
 TK=lambda s:[m for m in re.finditer(r'\w+',s) if m[0]!='_']
 hide=lambda s:re.sub(r'\[p\. \d+\]',lambda m:' '*len(m[0]),s)
