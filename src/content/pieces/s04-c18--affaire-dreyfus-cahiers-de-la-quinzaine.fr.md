@@ -64,8 +64,6 @@ Ainsi, et beaucoup plus encore, dans l'altercation Cavaignac, née de l'interven
 *J'ai trois choses à répondre à M. Henri Brisson…* (Interruptions)
 
 *Il n'a pas craint de dire que sur la question du faux Henry ma conviction était faite le 14 août, cela n'est pas vrai.*
-— était fait avant. (Bruit au :
-centre)
 
 *Ma conviction n'a été faite sur le faux Henry que le jour où, après être sorti volontairement des procédures régulières, j'ai fait venir devant moi l'homme qui avait commis cet acte et où, par la force de ma résolution et de ma volonté, j'ai obtenu de lui un aveu que personne autre que moi ne lui aurait arraché.*
 
@@ -75,7 +73,7 @@ centre)
 
 *… à quelqu'une, monsieur Henri Brisson, soit de ces instructions judiciaires où vous avez su accumuler les garanties pour l'accusé à tel point qu'il n'en reste plus pour la recherche de la vérité.* (Applaudissements sur divers bancs au centre et à droite. — Exclamations à l'extrême-gauche)
 
-[Il [p. 19] ne s'agit ici, bien entendu, que de la tenue, du ton, du maintien; nous n'endossons nullement les affirmations de M. Cavaignac; dans sa rage antidreyfusiste, l'ancien ministre de la guerre attribue à l'honorable M. Brisson des vertus que celui-ci n'a jamais eues; il fait l'honorable M. Brisson beaucoup plus dreyfusiste que celui-ci ne l'a jamais été, — ou plutôt il fait l'honorable M. Brisson dreyfusiste et celui-ci ne l'a jamais été. L'ancien président du Conseil ressemble beaucoup plus à l'ancien ministre de la guerre que celui-ci ne le croit. Rien ne ressemble à un homme de gouvernement, comme un homme de gouvernement. Ils sont tous deux hommes de pouvoir, hommes d'État, hommes d'autorité, hommes de raison d'État. Quand M. Brisson fait ou fait faire des instructions judiciaires, il n'est malheureusement pas vrai qu'il ait su y accumuler les garanties pour l'accusé à tel point qu'il n'en reste plus pour la recherche de la vérité. *(Applaudissements sur divers bancs…)*
+[p. 19] [Il ne s'agit ici, bien entendu, que de la tenue, du ton, du maintien; nous n'endossons nullement les affirmations de M. Cavaignac; dans sa rage antidreyfusiste, l'ancien ministre de la guerre attribue à l'honorable M. Brisson des vertus que celui-ci n'a jamais eues; il fait l'honorable M. Brisson beaucoup plus dreyfusiste que celui-ci ne l'a jamais été, — ou plutôt il fait l'honorable M. Brisson dreyfusiste et celui-ci ne l'a jamais été. L'ancien président du Conseil ressemble beaucoup plus à l'ancien ministre de la guerre que celui-ci ne le croit. Rien ne ressemble à un homme de gouvernement, comme un homme de gouvernement. Ils sont tous deux hommes de pouvoir, hommes d'État, hommes d'autorité, hommes de raison d'État. Quand M. Brisson fait ou fait faire des instructions judiciaires, il n'est malheureusement pas vrai qu'il ait su y accumuler les garanties pour l'accusé à tel point qu'il n'en reste plus pour la recherche de la vérité. *(Applaudissements sur divers bancs…)*
 
 Accumuler pour des accusés politiques puissants les faveurs d'impunité d'État, ce n'est nullement accumuler pour l'accusé les garanties juridiques; c'est même le contraire, s'il est vrai que les faibles paient toujours pour les forts, et que les accusés faibles ne sont nulle part autant exposés que dans les sociétés où les accusés forts sont le plus outrageusement favorisés.
 
@@ -89,7 +87,7 @@ Ceci pour montrer que M. Brisson n'a pas autant droit que M. Brisson et que M. C
 
 Non, il n'y a pas de danger que l'honorable M. Brisson accumule jamais les garanties juridiques pour les accusés honnêtes, pour les accusés ordinaires, pour les accusés pauvres, pour les accusés faibles.
 
-M. [p. 22] GODEFROY CAVAIGNAC. — *Peut-être aussi, monsieur Henri Brisson, à quelqu'une de ces enquêtes parlementaires dont on nous parle aujourd'hui, dont vous avez dirigé l'une et où vous savez si bien combien la vérité échappe facilement à ceux qui la cherchent.* (Applaudissements et rires sur les mêmes bancs au centre et à droite)
+[p. 22] M. GODEFROY CAVAIGNAC. — *Peut-être aussi, monsieur Henri Brisson, à quelqu'une de ces enquêtes parlementaires dont on nous parle aujourd'hui, dont vous avez dirigé l'une et où vous savez si bien combien la vérité échappe facilement à ceux qui la cherchent.* (Applaudissements et rires sur les mêmes bancs au centre et à droite)
 
 Je dois avouer que pour tous ceux qui n'ont eu de l'altercation que la connaissance textuelle, venant après le bronze et les gesticulations du bronze, la réplique de M. Cavaignac est autrement nette, autrement ferme, autrement posée, autrement sèche, autrement raide.
 
@@ -104,12 +102,6 @@ De l'aveu de tous ceux qui ont lu le texte, le coup droit porté aux anciens pan
 *Quant à cette autre affirmation, que vous avez été sin-*
 
 [p. 23] *gulièrement imprudent de porter ici, monsieur Henri Brisson, d'après laquelle je vous aurais dissimulé la pièce dont a parlé M. Jaurès, je n'ai jamais, quant à moi, connu cette pièce; aucune des personnes avec qui j'ai été en rapport au ministère de la guerre, ne m'en a jamais soufflé un seul mot.*
-dit tout à l'heure le contraire ?
-n'en aviez pas tenu compte !
-Brisson faisait allusion à la prétendue lettre de
-
-argumentation.
-général de Pellieux ? Non! C'est entendu !
 
 *Mais s'il s'agit de la lettre du général de Pellieux, en quoi cette lettre était-elle une pièce du dossier?* (Exclamations à gauche et à l'extrême gauche)
 
@@ -134,14 +126,10 @@ M. Godefroy Cavaignac répond :
 *Vous n'êtes pas des juges; vous êtes des adversaires politiques, et des adversaires politiques que nous combattrons sans relâche.*
 
 *M. Henri Brisson évoquait ici le souvenir des républicains d'autrefois, des républicains dont nous nous honorons de revendiquer les traditions, et faisait appel à leurs témoignages. Oui, je voudrais bien qu'on les appelât ici, les hommes qui ont fondé autrefois la République contre les régimes de corruption de jadis; je voudrais bien qu'on les appelât ici…*
-l'échafaud, ceux-là!
 
 [p. 25] *J'ai peut-être plus de droits que M. Henri Brisson de parler au nom de ceux qu'il a eu l'audace d'évoquer tout à l'heure. Oui, je voudrais qu'on rappelât ici les hommes qui ont fondé la République autrefois en face des monarchies et qui ont créé ce parti d'honnêteté politique et de fierté nationale qu'était le parti républicain. Je voudrais bien qu'on rappelât ici…* (Interruptions et bruit à l'extrême gauche et à gauche)
-Juces-Louis Breton. — Si nous étions la Conven-
-tion, il y à longtemps que vous seriez guillotiné !
-à l'ordre. ; SHOT *…
 
-ceux qui ont fondé le parti républicain en face de la monarchie parlementaire de Juillet, je voudrais qu'on pût leur demander si le régime d'aujourd'hui ressemble plus à celui qu'ils avaient rêvé qu'à ceux qu'ils ont combattus et renversés.* (Applaudissements au centre)
+*… ceux qui ont fondé le parti républicain en face de la monarchie parlementaire de Juillet, je voudrais qu'on pût leur demander si le régime d'aujourd'hui ressemble plus à celui qu'ils avaient rêvé qu'à ceux qu'ils ont combattus et renversés.* (Applaudissements au centre)
 
 Ceux qui n'avaient de l'altercation que la connaissance textuelle étaient unanimes à juger que l'avantage du ton demeurait entier à M. Godefroy Cavaignac. Ceux qui avaient assisté à la séance en rapportaient au contraire que ç'avait été l'effondrement de Cavaignac, un effondrement total, brutal : il n'en reste rien, disaient-ils communément, il n'en reviendra pas. Vous ne pouvez pas vous représenter, me disait un dreyfusiste ancien, vous n'étiez pas à la séance, vous ne pouvez pas vous représenter cette voix misérable, cet aspect minable, cette tournure gauche, hâve, ces épaules voûtées, cette face creuse, laide, jaune, cette tête d'oiseau et surtout ce crâne allongé; il a un crâne en bonnet de coton; il faut avoir vu ce bonnet de coton en os, un microcrâne pointu; son effondrement, continuait ce dreyfusiste ancien, juste, son effondrement, sous la vague de ses ennemis, devant la face muette et lâche de ses amis, son effondrement était si total que le [p. 26] malheureux faisait pitié. Vous savez si nous avons réprouvé cet homme hagard. Mais son effondrement était pitoyable. Et comme je demandais à cet ancien dreyfusiste s'il était vraiment juste, et ainsi dreyfusiste, de huer un homme sur le vu de son crâne et sur le témoignage de la couleur de sa face terreuse, doux, triste et souriant cet ancien dreyfusiste me répondit :
 
@@ -311,11 +299,7 @@ Un article du journal *la Fronde*, paru le 20 décembre 1900, sous la signature 
 
 Un autre article publié par le journal *l'Intransigeant* du 25 décembre 1900 sous la signature de M. Rochefort, non explicite il est vrai, sur la question de communication, indiquait aussi comme la raison déterminante de ma condamnation le prétendu bordereau annoté, sur lequel il fournit des explications circonstanciées.
 
-Enfin, un juge titulaire du conseil de guerre de Rennes, le commandant Merle, a fait une déclaration plus explicite encore. Au docteur Dumas qui se déclarait stupéfait d'une condamnation après de tels débats, le commandant Merle répondit : « Ne vous occupez pas des dépositions. On ne peut pas se faire une conviction [p. 59] avec elles. *Nous avons eu des éléments que vous ne pouvez pas connaître et qui nous ont fixés.* » Le docteur Dumas, lui demandant alors si cet élément n'était pas le bordereau sur papier épais annoté par l'empereur d'Allemagne, dont certains journaux avaient affirmé la communication aux juges, le commandant Merle s'écria : « de ne point parler de cela ». Enfin, le docteur Dumas ayant essayé de faire comprendre au commandant Merle que pareille pièce ne pouvait être qu'un abominable faux, celui-ci lui déclara quelques jours après : « Tout le monde peut être trompé.
-de lui démontrer nettement la fausseté de la pièce en
-question.)
-— Certes, et je ne doute pas de votre sincérité.
-Si l'on m'a trompé, je ne demande pas mieux, en cas d'enquête, que de le reconnaître. »
+Enfin, un juge titulaire du conseil de guerre de Rennes, le commandant Merle, a fait une déclaration plus explicite encore. Au docteur Dumas qui se déclarait stupéfait d'une condamnation après de tels débats, le commandant Merle répondit : « Ne vous occupez pas des dépositions. On ne peut pas se faire une conviction [p. 59] avec elles. *Nous avons eu des éléments que vous ne pouvez pas connaître et qui nous ont fixés.* » Le docteur Dumas, lui demandant alors si cet élément n'était pas le bordereau sur papier épais annoté par l'empereur d'Allemagne, dont certains journaux avaient affirmé la communication aux juges, le commandant Merle s'écria : « de ne point parler de cela ». Enfin, le docteur Dumas ayant essayé de faire comprendre au commandant Merle que pareille pièce ne pouvait être qu'un abominable faux, celui-ci lui déclara quelques jours après : « Tout le monde peut être trompé. Si l'on m'a trompé, je ne demande pas mieux, en cas d'enquête, que de le reconnaître. »
 
 L'aveu de la communication de pièces secrètes à certains juges, soit collectivement, soit individuellement, à titre privé, pendant leurs délibérations ou en dehors de leurs délibérations, ou de l'affirmation, par une voie quelconque, de l'existence et de l'authenticité de documents secrets non versés aux débats et non communiqués à la défense, quoique implicite, ne peut être plus formel, et cet aveu sera forcément renouvelé dans une enquête officielle.
 
@@ -463,7 +447,7 @@ Page 54. — Sur la question de l'usure algérienne. D'abord l'usurier juif prê
 
 1° Que les usuriers juifs étaient bien moins nombreux que les usuriers maltais, italiens, espagnols, mozabites ou français;
 
-2° Que c'étaient ceux qui prenaient l'intérêt le plus bas;
+[p. 72] 2° Que c'étaient ceux qui prenaient l'intérêt le plus bas;
 
 3° Qu'ils n'expropriaient pas et ne ruinaient pas l'arabe, parce qu'ils restent dans le pays tandis que les autres usuriers fuient après avoir épuisé un village et rempli leurs poches.
 
@@ -471,12 +455,12 @@ Pages 76 et 77. — En envisageant l'hypothèse de l'expulsion des juifs et des 
 
 Amitiés.
 
-Be rn ard-L az are
+BERNARD-LAZARE
 
-Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce dix-huitième cahier le mardi 12 mai igo3.
+Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce dix-huitième cahier le mardi 12 mai 1903.
 
 Le Gérant: Charles Péguy
 
-Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Imprimerie de Soresnes (E. Payen, administrateur), 9, rue du Pont. — 7510
+Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 
-BERNARD-LAZARE
+Imprimerie de Suresnes (E. Payen, administrateur), 9, rue du Pont. — 7510

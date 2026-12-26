@@ -1,0 +1,17 @@
+{
+  "run": "iv-a",
+  "jobs": [
+    {
+      "piece": "s04-c10--vie-des-hommes-illustres-beethoven",
+      "mode": "fresh"
+    },
+    {
+      "piece": "s04-c13--lettre-a-anatole-leroy-beaulieu",
+      "mode": "fresh"
+    },
+    {
+      "piece": "s04-c18--affaire-dreyfus-cahiers-de-la-quinzaine",
+      "mode": "fresh"
+    }
+  ]
+}

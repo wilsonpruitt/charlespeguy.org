@@ -78,6 +78,21 @@ The source was read by machine from printed pages, so it carries damage that is 
 - Where words are missing or the reading is not certain, translate what is legible and put [illegible in source] at the gap. Do not guess at what stood there.
 - A printed footnote usually lands at the foot of its page, in the middle of the running text. Move it to its reference, in the form the conventions give.
 
+Some pieces have since been proofread: there the blank lines are the author's paragraphs, so keep them all, one English paragraph to each French one.
+
+# House practice (settled on the finished translations)
+
+- One English sentence for each French sentence, with the same semicolons, colons, dashes and suspension points. Comma-spliced sentences stay comma-spliced; do not repair them.
+- Keep the author's word order where English allows it, and keep a word the same each time it comes back.
+- "one" for *on* in general statements; "we" or "they" only where the French plainly means those people.
+- Italics in the French are italics in the English. Titles of books, reviews and musical works stay in French when the French gives them in French, and in the original language when it gives them so; translate a title only when the author is discussing its words. Words quoted as words (slang, a disputed term) stay in French italics.
+- Close and reopen italics around a page mark: *…relativity* [p. 8] *of our…*.
+- Quoted verse and songs: one English line to each French line, each line but the last ending in two spaces; plain and close, no added rhyme.
+- Small capitals are capitals (CHARLES PÉGUY). Prices, addresses, printers' notices and colophons are translated like the rest; street names, publishers and firms stay French.
+- Square brackets printed by the author are his: keep them.
+- Footnotes: the number in the text is the number in the French, even where it starts again at (1) on each page. Each note goes on its own line directly after the paragraph that calls it, as [footnote: (1) …]. Every printed note must appear once.
+- American spelling: color, center, gray, toward, traveled, program, defense, somber.
+
 # Conventions
 
 These are frozen. "Piece" means the whole text; "section" is the part you are given. Remarks about JSON, YAML, the build or earlier files concern the editors, not you.
@@ -218,6 +233,8 @@ function check(c: Chunk, r: Result | undefined): { hard: string[]; soft: string[
   if (/[«»“”]/.test(r.text)) soft.push("non-straight quotes");
   const odd = (r.text.match(/\[[^\]\n]{1,80}/g) ?? []).filter((b) => !/^\[(footnote:|illegible in source|image:|p\. (?:\d+|[IVXLC]+)\])/.test(b));
   if (odd.length) soft.push(`other brackets: ${odd.slice(0, 3).join(" ")}`);
+  const frNotes = c.fr.match(/^\(\d+\) /gm)?.length ?? 0, enNotes = r.text.match(/^\[footnote: \(\d+\)/gm)?.length ?? 0;
+  if (frNotes !== enNotes) soft.push(`notes ${frNotes} -> ${enNotes}`);
   const h2 = r.text.match(/^## /gm)?.length ?? 0;
   if (h2 !== (c.prompt.includes('Open with the English title') ? 1 : 0)) soft.push(`${h2} H2`);
   return { hard, soft };

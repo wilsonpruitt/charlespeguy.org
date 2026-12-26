@@ -6,18 +6,15 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 121 texts, 17.2 million characters of French
+## 1. Missing or less than half there: 118 texts, 17.0 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
 | ☐ | IV-4 | La médaille | Antonin Lavergne | 157,148 | 16% | raw scan text: proof first |
 | ☐ | IV-6 | Inventaire des Cahiers | Charles Peguy | 80,792 | 13% | raw scan text: proof first |
 | ☐ | IV-9 | Almanach des cahiers pour l'an 1903 | Charles Peguy | 76,098 | 26% | raw scan text: proof first |
-| ☐ | IV-10 | Vie des hommes illustres, Beethoven | Romain Rolland | 125,286 | 16%, ends in a summary | set in paragraphs |
 | ☐ | IV-11 | La politique cléricale et le socialisme | Edouard Berth | 93,851 | 13% | raw scan text: proof first |
 | ☐ | IV-13 | Impressions sur Java | Felicien Challaye | 119,666 | 11% | raw scan text: proof first |
-| ☐ | IV-13 | Lettre à Anatole Leroy-Beaulieu | Bernard Lazare | 9,886 | none | set in paragraphs |
-| ☐ | IV-18 | Affaire Dreyfus. Cahiers de la Quinzaine | Charles Peguy | 113,261 | 24% | set in paragraphs |
 | ☐ | IV-19 | Le Rhin allemand | Gaston Raphael | 105,623 | 21%, ends in a summary | raw scan text: proof first |
 | ☐ | IV-20 | Affaire Dreyfus. Reprise politique parlementaire | Charles Peguy | 196,483 | 10% | raw scan text: proof first |
 | ☐ | IV-21 | Edgar Quinet | Henry Michel | 123,378 | 17% | raw scan text: proof first |
@@ -261,6 +258,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 45 texts
+## Done: 48 texts
 
 Full length, with page numbers.
