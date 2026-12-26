@@ -3,7 +3,7 @@
 ## Flag counts
 
 - **COM_MISSING**: 281
-- **NO_EN**: 24
+- **NO_EN**: 23
 - **LOW_PROSE_EN**: 16
 - **EMPTY_EN**: 7
 - **AUTHOR_MISMATCH**: 4
@@ -111,7 +111,6 @@
 - s04-c13--lettre-a-anatole-leroy-beaulieu: Lettre à Anatole Leroy-Beaulieu  *bernard-lazare*
 - s05-c19--les-hobereaux: Les hobereaux  *jerome-et-jean-tharaud*
 - s06-c08--librairie-des-cahiers: Librairie des cahiers  *charles-peguy*
-- s06-c09--textes-formant-dossier: Textes formant dossier  *charles-peguy*
 - s06-c12--reponse-a-yves-madec: Réponse de M. Chamain à Yves Madec  *anonymous*
 - s06-c14--la-delation-aux-droits-de-l-homme: La délation aux Droits de l'Homme  *charles-peguy*
 - s06-c16--libres-entretiens: Libres entretiens  *charles-peguy*
