@@ -6,7 +6,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 95 texts, 15.3 million characters of French
+## 1. Missing or less than half there: 88 texts, 14.6 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
@@ -60,15 +60,12 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | V-4 | Le Théâtre du Peuple | Romain Rolland | 318,716 | 4% | set in paragraphs |
 | ☐ | V-5 | Discours pour la liberté | Georges Clemenceau | 235,306 | 9% | raw scan text: proof first |
 | ☐ | V-7 | Notes sur la Hollande | Henri Michel | 120,102 | 35% | raw scan text: proof first |
-| ☐ | V-7 | Moines de l'Athos | Jerome Et Jean Tharaud | 85,997 | 3%, ends in a summary | raw scan text: proof first |
 | ☐ | V-8 | Maximilien Robespierre | Karl Brunnemann | 303,465 | 7%, ends in a summary | raw scan text: proof first |
 | ☐ | V-11 | Le monde sans Dieu | Mangasarian | 236,766 | 6% | raw scan text: proof first |
 | ☐ | V-14 | Gaston Paris | Joseph Bedier | 150,582 | 4% | set in paragraphs |
 | ☐ | V-15 | Jean des Brebis | Emile Moselly | 277,216 | 7%, ends in a summary | raw scan text: proof first |
 | ☐ | V-18 | Prologue d'une Révolution | Louis Menard | 422,611 | 7% | raw scan text: proof first |
-| ☐ | V-19 | Les hobereaux | Jerome Et Jean Tharaud | 68,904 | none | raw scan text: proof first |
 | ☐ | VI-2 | L'égalité devant l'instruction | Alexis Bertrand | 245,384 | 5% | raw scan text: proof first |
-| ☐ | VI-7 | Les primitifs français, contes de la Vierge | Jerome Et Jean Tharaud | 108,389 | 3% | raw scan text: proof first |
 | ☐ | VI-10 | Yves Madec professeur de collège | Brenn | 402,363 | 1% | raw scan text: proof first |
 | ☐ | VI-11 | La tragédie d'Elektre et Oreste | Andre Suares | 179,737 | 3% | set in paragraphs |
 | ☐ | VI-12 | Spartacus | Urbain Gohier | 115,949 | 5% | raw scan text: proof first |
@@ -80,21 +77,17 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VII-4 | La séparation au Sénat | Raoul Allier | 488,460 | 2% | raw scan text: proof first |
 | ☐ | VII-6 | Le Congo léopoldien | Morel Et Pierre Mille | 281,145 | 1% | raw scan text: proof first |
 | ☐ | VII-9 | De la situation faite à l'enseignement supérieur. I | Ferdinand Lot | 150,861 | 3% | raw scan text: proof first |
-| ☐ | VII-10 | Les frères ennemis | Jerome Et Jean Tharaud | 118,620 | 7% | raw scan text: proof first |
 | ☐ | VII-11 | De la situation faite à l'enseignement supérieur | Ferdinand Lot | 198,077 | 23% | raw scan text: proof first |
 | ☐ | VII-13 | De la situation faite à la défense militaire | Georges Picquart | 143,573 | 7% | raw scan text: proof first |
 | ☐ | VII-14 | Les Vaincus. Savonarole | Gabriel Trarieux | 145,866 | 2%, ends in a summary | raw scan text: proof first |
 | ☐ | VII-16 | Les deux Congos | Pierre Mille | 135,533 | 2%, ends in a summary | raw scan text: proof first |
 | ☐ | VII-17 | Heureux qui comme Ulysse | Jean Schlumberger | 84,190 | 5%, ends in a summary | raw scan text: proof first |
-| ☐ | VII-19 | Les retours. Les haleurs, le soldat | Emile Moselly | 70,972 | 12%, ends in a summary | raw scan text: proof first |
 | ☐ | VIII-10 | Polonais et Prussiens. I | Edmond Bernus | 138,824 | 4% | raw scan text: proof first |
-| ☐ | VIII-11 | Bar-Cochebas, notre honneur | Jerome Et Jean Tharaud | 95,080 | 14% | raw scan text: proof first |
 | ☐ | VIII-12 | Polonais et Prussiens | Edmond Bernus | 136,823 | 0% | raw scan text: proof first |
 | ☐ | VIII-13 | Swift | Henriette Cordelet | 146,008 | 17% | raw scan text: proof first |
 | ☐ | VIII-14 | Polonais et Prussiens | Edmond Bernus | 130,406 | 0% | raw scan text: proof first |
 | ☐ | VIII-16 | Les préoccupations métaphysiques des physiciens modernes | Georges Sorel | 117,178 | 0% | raw scan text: proof first |
 | ☐ | IX-2 | Quarante-Huit | Robert Dreyfus | 264,702 | 1% | raw scan text: proof first |
-| ☐ | IX-4 | Le rouet d'ivoire | Emile Moselly | 184,703 | 2% | raw scan text: proof first |
 | ☐ | IX-5 | La représentation proportionnelle | Von Wendt | 112,658 | 2% | raw scan text: proof first |
 | ☐ | IX-8 | Der Professor ist die deutsche Nationalkrankheit | Gaston Raphael | 138,386 | 3% | raw scan text: proof first |
 | ☐ | IX-16 | Quand Panurge ressuscita | Pierre Mille | 246,072 | 14% | raw scan text: proof first |
@@ -235,6 +228,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 71 texts
+## Done: 78 texts
 
 Full length, with page numbers.
