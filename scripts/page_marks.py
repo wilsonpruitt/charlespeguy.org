@@ -47,7 +47,7 @@ def spot(b, at):
     return at
 
 # page numbers read by eye on the scans while proofreading: volume -> [(first image, last image, image minus number)]
-SEEN = {'s4cahiersdelaquinz11pg': [(214, 387, 205)], 's1cahiersdelaqui05pg': [(6, 77, 5)], 's2cahiersdelaquinz11pg': [(346, 397, 345)], 's2cahiersdelaquinz05pg': [(366, 419, 365)], 's3cahiersdelaquinz01pg': [(6, 77, 5)], 's3cahiersdelaquinz12pg': [(6, 75, 5)], 's5cahiersdelaquinz16pg': [(10, 242, 9)], 's6cahiersdelaquinz04pg': [(60, 226, 57)]}
+SEEN = {'s4cahiersdelaquinz11pg': [(214, 387, 205)], 's1cahiersdelaqui05pg': [(6, 77, 5)], 's2cahiersdelaquinz11pg': [(346, 397, 345)], 's2cahiersdelaquinz05pg': [(366, 419, 365)], 's3cahiersdelaquinz01pg': [(6, 77, 5)], 's3cahiersdelaquinz12pg': [(6, 75, 5)], 's5cahiersdelaquinz16pg': [(10, 242, 9)], 's6cahiersdelaquinz04pg': [(60, 226, 57)], 's6cahiersdelaquinz09pg': [(12, 48, 5), (52, 161, 49)]}
 # Pages whose first words the scan's own text garbles: found by eye, (volume, n): (piece, first words).
 SEEN_AT = {('s4cahiersdelaquinz11pg', 226): ('s05-c12--petites-garnisons', 'l’*Hôtel de Paris*'),
            ('s4cahiersdelaquinz11pg', 292): ('s05-c12--petites-garnisons', 'ORLÉANS VU DE MONTARGIS'),
@@ -120,7 +120,22 @@ SEEN_AT = {('s4cahiersdelaquinz11pg', 226): ('s05-c12--petites-garnisons', 'l’
            ('s6cahiersdelaquinz04pg', 196): ('s06-c04--l-enseignement-primaire-a-madagascar', '2° Le montant des allocations'),
            ('s6cahiersdelaquinz04pg', 215): ('s06-c04--l-enseignement-primaire-a-madagascar', 'M. le ministre des colonies; ce qui est arrivé'),
            ('s6cahiersdelaquinz04pg', 178): ('s06-c04--l-enseignement-primaire-a-madagascar', 'ANNEXES'),
-           ('s6cahiersdelaquinz04pg', 226): ('s06-c04--l-enseignement-primaire-a-madagascar', 'III. — *Arrêté organisant')}
+           ('s6cahiersdelaquinz04pg', 226): ('s06-c04--l-enseignement-primaire-a-madagascar', 'III. — *Arrêté organisant'),
+           ('s6cahiersdelaquinz09pg', 48): ('s06-c09--textes-formant-dossier', 'parlementaire, me mettre'),
+           ('s6cahiersdelaquinz09pg', 52): ('s06-c09--la-delation-aux-droits-de-l-homme', 'Après un échange de'),
+           ('s6cahiersdelaquinz09pg', 70): ('s06-c09--la-delation-aux-droits-de-l-homme', 'que ce soit à l’État, on a le droit de dire : « Je veux vous connaître, savoir ce que vous pensez.'),
+           ('s6cahiersdelaquinz09pg', 71): ('s06-c09--la-delation-aux-droits-de-l-homme', 'notre collègue. Je considère, en effet, que la femme, et en particulier la Française, exerce une très grande influence sur son mari.\n\n« Cette'),
+           ('s6cahiersdelaquinz09pg', 74): ('s06-c09--la-delation-aux-droits-de-l-homme', '**M. Lavertujon.** — « ... renseignements'),
+           ('s6cahiersdelaquinz09pg', 85): ('s06-c09--la-delation-aux-droits-de-l-homme', '**M. le président du conseil.** — « … Je veux'),
+           ('s6cahiersdelaquinz09pg', 86): ('s06-c09--la-delation-aux-droits-de-l-homme', '**M. le président du conseil.** — Il est vrai'),
+           ('s6cahiersdelaquinz09pg', 87): ('s06-c09--la-delation-aux-droits-de-l-homme', '**M. le président du conseil.** — A vrai dire'),
+           ('s6cahiersdelaquinz09pg', 89): ('s06-c09--la-delation-aux-droits-de-l-homme', '**M. le président du conseil.** — Nous allons'),
+           ('s6cahiersdelaquinz09pg', 93): ('s06-c09--la-delation-aux-droits-de-l-homme', 'qu’une personne appartenant à une certaine religion fût envoyée dans un département plutôt que dans un autre.\n\nMais'),
+           ('s6cahiersdelaquinz09pg', 95): ('s06-c09--la-delation-aux-droits-de-l-homme', '**M. Lavertujon.** — La question'),
+           ('s6cahiersdelaquinz09pg', 132): ('s06-c09--la-delation-aux-droits-de-l-homme', '3° Dans quels cas ce'),
+           ('s6cahiersdelaquinz09pg', 139): ('s06-c09--la-delation-aux-droits-de-l-homme', 'G. DE ROUVILLE, professeur'),
+           ('s6cahiersdelaquinz09pg', 150): ('s06-c09--la-delation-aux-droits-de-l-homme', 'E. BATAILLON, professeur'),
+           ('s6cahiersdelaquinz09pg', 157): ('s06-c09--la-delation-aux-droits-de-l-homme', 'L. MAURY, Professeur')}
 
 def main(apply):
     M = json.load(open(IA + 'page-map.json')); add_roman(M)
