@@ -1,5 +1,7 @@
 # charlespeguy.org — Completion plan v3 (all 229 cahiers, FR + EN online)
 
+> **English queue (2026-12-26, Wilson asked for it):** `ENGLISH-QUEUE.md` lists every text whose English is missing, shortened or unchecked; re-made by `python3 scripts/english-queue.py`. Work it after the bookshop rebuild.
+
 ## v3 amendment, 2026-12-24 — READ FIRST; overrides v2 below where they differ
 
 **State, recounted from the piece bodies.** 267 pieces. FR 6.33M words, EN 3.21M.
