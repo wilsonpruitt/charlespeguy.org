@@ -5,7 +5,7 @@ lang: fr
 title: Le portrait d'Ibsen
 author: andre-suares
 isAvertissement: false
-wordCount: 35766
+wordCount: 35497
 sourceProvenance: "Text first taken from Wikisource (Ibsen_(RDDM), the earlier magazine printing); brought into line with the printed cahier, page by page, 2026-12-26"
 ---
 
@@ -567,9 +567,9 @@ Non. Je vois dans Ibsen, à l’hôtel, une image taciturne et séduisante du vo
 
 Étranger parmi des étrangers, dans une vie étrangère à toute espérance, voilà ce que le solitaire rumine d’être, et l’image qu’il se forme de la destinée humaine, quand il s’assied dans l’auberge de la plus noire solitude, qui est le désert des hommes.
 
-[p. 118] LA MORT FROIDE
+### VIII. LA MORT FROIDE
 
-L’orgueil de l’intelligence est le plus stérile de tous ; c’est aussi le plus tenace. Il est sans joie, et désolé en ce qu’il console d’être sans joie. Il reste à ceux qui n’ont plus rien, et à qui il a fait tout perdre. Toute autre domination donne le contact de la vie ; celle-ci en écarte, au contraire.
+[p. 118] L’orgueil de l’intelligence est le plus stérile de tous ; c’est aussi le plus tenace. Il est sans joie, et désolé en ce qu’il console d’être sans joie. Il reste à ceux qui n’ont plus rien, et à qui il a fait tout perdre. Toute autre domination donne le contact de la vie ; celle-ci en écarte, au contraire.
 
 Les passions du cœur sont pareilles à la mer, dont la jeunesse est éternelle, et le charme, et la folie : même les tempêtes, quand elles tuent, emportent la pensée dans un tourbillon magnifique. Mais l’intelligence est un glacier solitaire ; et il faut finir la nuit, couché sur le morne océan de la neige.
 
@@ -629,7 +629,7 @@ L’esprit l’ignore. Le grand désir d’amour, c’est la pitié : plaindre, 
 
 Je vois dans Ibsen une douleur bien rare : il n’a pu s’oublier. La merveille n’est pas de garder la mémoire, c’est d’en souffrir. Son désespoir lui rappelle que riche du grand amour, il n’a pas su en être prodigue. Il faut plaindre les pauvres de cœur ; mais combien plus ceux qui sont les plus riches, et nés pour donner : à la fin, ils se déplorent eux-mêmes, et leur richesse qu’on envie. Car ce n’est encore rien d’avoir tant à donner : considérez la misère de n’avoir pas trouvé à qui l’on donne. On demeure en soi, malgré soi. On tue l’amour, sans le vouloir, à force de le chercher. Et sans plaisir : on n’a même pas eu la joie du meurtre, cette basse passion du moi, qui fait les âmes meurtrières.
 
-### VIII. LE MOI EST LE HÉROS QUI DÉSESPÈRE
+### IX. LE MOI EST LE HÉROS QUI DÉSESPÈRE
 
 [p. 127] Ô la dure passion, celle d’être ! Chaque heure du jour la renouvelle. Tout est beau ; tout est sans prix ; et tout fuit. L’amour n’est-il pas beaucoup plus impitoyable que la haine ? — L’amour me fait sentir à tout instant la valeur et l’étendue de ma perte. Le bonheur des saints est celui-ci : ils possèdent davantage à mesure qu’ils perdent. Tout ce qui leur est pris d’instant en instant, leur fait un étrange avancement d’hoirie. J’entends la gaieté des saints. Pour tel que va le commun des hommes, les optimistes jouissent le moins de la vie, il me semble ; ils ignorent les délices tremblantes de la possession très précaire, qui la font goûter cent fois dans le cœur et dans la pensée comme par le fait de la chair même.
 

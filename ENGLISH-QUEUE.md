@@ -6,7 +6,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 118 texts, 17.0 million characters of French
+## 1. Missing or less than half there: 110 texts, 16.5 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
@@ -19,7 +19,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | IV-20 | Affaire Dreyfus. Reprise politique parlementaire | Charles Peguy | 196,483 | 10% | raw scan text: proof first |
 | ☐ | IV-21 | Edgar Quinet | Henry Michel | 123,378 | 17% | raw scan text: proof first |
 | ☐ | IV-22 | Courriers de Macédoine | Maurice Kahn | 156,142 | 13%, ends in a summary | raw scan text: proof first |
-| ☐ | I-1 | L'affaire Liebknecht | Charles Peguy | 180,423 | 19% | set in paragraphs |
+| ☐ | I-1 | L'affaire Liebknecht | Charles Peguy | 180,536 | 19% | set in paragraphs |
 | ☐ | I-2 | Du second Provincial. Réponse provisoire. La préparation du congrès socialiste national | Charles Peguy | 243,820 | 18% | raw scan text: proof first |
 | ☐ | I-3 | Pour ou contre le socialisme. La préparation du congrès socialiste national | Charles Peguy | 240,014 | 33% | raw scan text: proof first |
 | ☐ | I-6 | La même consultation internationale | Charles Peguy | 57,033 | none | raw scan text: proof first |
@@ -77,8 +77,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VI-11 | La tragédie d'Elektre et Oreste | Andre Suares | 179,737 | 3% | set in paragraphs |
 | ☐ | VI-12 | Spartacus | Urbain Gohier | 115,949 | 5% | raw scan text: proof first |
 | ☐ | VI-12 | Réponse de M. Chamain à Yves Madec | Anonymous | 10,339 | none | set in paragraphs |
-| ☐ | VI-13 | L'Eglise et l'Etat | Leon Tolstoi | 25,707 | 0% | set in paragraphs |
-| ☐ | VI-13 | les événements actuels en Russie | Leon Tolstoi | 24,729 | 10% | set in paragraphs |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
 | ☐ | VI-15 | La tragédie de Tristan et Iseut | Eddy Marix | 131,580 | none | set in paragraphs |
 | ☐ | VI-16 | La vie et les prophéties du comte de Gobineau | Robert Dreyfus | 430,424 | 0% | raw scan text: proof first |
@@ -86,7 +84,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VII-2 | La paix et la guerre | Charles Richet | 104,250 | 6% | raw scan text: proof first |
 | ☐ | VII-4 | La séparation au Sénat | Raoul Allier | 488,460 | 2% | raw scan text: proof first |
 | ☐ | VII-6 | Le Congo léopoldien | Morel Et Pierre Mille | 281,145 | 1% | raw scan text: proof first |
-| ☐ | VII-7 | Les suppliants | Francois Porche | 9,403 | none | set in paragraphs |
 | ☐ | VII-8 | Et vous riez | Andre Spire | 43,549 | none | set in paragraphs |
 | ☐ | VII-9 | De la situation faite à l'enseignement supérieur. I | Ferdinand Lot | 150,861 | 3% | raw scan text: proof first |
 | ☐ | VII-10 | Les frères ennemis | Jerome Et Jean Tharaud | 118,620 | 7% | raw scan text: proof first |
@@ -115,19 +112,14 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | X-2 | Dix contes écrits dans le Nord | Pierre Hamp | 106,952 | 7% | raw scan text: proof first |
 | ☐ | X-3 | La peine des hommes. I. Marée fraîche | Pierre Hamp | 99,449 | 2% | raw scan text: proof first |
 | ☐ | X-4 | Vin de Champagne | Pierre Hamp | 188,537 | none | raw scan text: proof first |
-| ☐ | X-5 | Le portrait d'Ibsen | Andre Suares | 192,700 | 1% | set in paragraphs |
 | ☐ | X-6 | Plus près des choses | Rene Salome | 97,981 | 2% | set in paragraphs |
 | ☐ | X-9 | La Voce | Romain Rolland | 14,471 | none | set in paragraphs |
 | ☐ | X-9 | Théâtre de la Révolution | Romain Rolland | 5,036 | none | set in paragraphs |
 | ☐ | X-12 | Le travail de Zarathoustra | Daniel Halevy | 107,903 | 0% | set in paragraphs |
 | ☐ | XI-2 | Le portique | Gabriel Trarieux | 69,575 | 0%, ends in a summary | set in paragraphs |
-| ☐ | XII-4 | Lettre de Georges Guy-Grand | Georges Guy Grand | 6,413 | none | set in paragraphs |
 | ☐ | XII-5 | Dialogue d'Eleuthère | Julien Benda | 122,160 | 24% | raw scan text: proof first |
 | ☐ | XII-6 | Les Milliet. V. Jours heureux | Paul Milliet | 186,406 | none | raw scan text: proof first |
-| ☐ | XII-9 | L'ordination | Julien Benda | 78,861 | 4% | set in paragraphs |
 | ☐ | XIV-7 | Depuis 1880, l'enseignement primaire | Naudy | 182,577 | 9% | raw scan text: proof first |
-| ☐ | XIV-8 | Les chants de l'âme réveillée | Rene Salome | 65,219 | none | set in paragraphs |
-| ☐ | XV-10 | Nous | Francois Porche | 83,231 | none | set in paragraphs |
 
 ## 2. Between half and 85 %: 15 texts, 1.2 million characters of French
 
@@ -258,6 +250,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 48 texts
+## Done: 56 texts
 
 Full length, with page numbers.

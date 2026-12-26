@@ -5,7 +5,7 @@ lang: fr
 title: "Les chants de l'âme réveillée"
 author: rene-salome
 isAvertissement: false
-wordCount: 10946
+wordCount: 10931
 ocrSource: "Existing charlespeguy.com vision OCR (raw/s14-c08-ocr.txt); ingested 2026-05-25"
 ---
 
@@ -96,9 +96,7 @@ Ta pensée ressaisit dans un regret soudain
 Les élévations des âmes innocentes  
 Qui méditaient les oraisons le long des sentes
 
-[p. 21] De L AME REVEILLEE
-
-Du parc, où elles oubliaient le commerce du monde.  
+[p. 21] Du parc, où elles oubliaient le commerce du monde.  
 Peut-être on y laissait danser et chanter des rondes  
 Quelques élèves, demoiselles de qualité,  
 Dont tu trouves en toi le fantôme gîté  
@@ -212,9 +210,7 @@ J'ai retrouvé les bonnes âmes d'autrefois:
 Elles m'ont conté la patience éternelle  
 De ceux qui pourvoient aux nourritures charnelles;
 
-[p. 35] De L AME REVEILLEE
-
-Dans la cité de démence et de désarroi,  
+[p. 35] Dans la cité de démence et de désarroi,  
 En de vieillots quartiers perdus sous des cieux cois,  
 J'ai rencontré de fortes âmes d'artisans  
 Qui m'ont conté leur vie pieusement étroite  
@@ -845,9 +841,7 @@ O vous, étoile du matin, reine du ciel,
 Je vous implore pour ces passants du matin,  
 Pour ces êtres qui vont sans joie gagner leur pain,
 
-[p. 101] De L AME REVEILLEE
-
-Leur gîte et les vêtements dont ils s'enveloppent,  
+[p. 101] Leur gîte et les vêtements dont ils s'enveloppent,  
 Afin que dans la crypte aux lumières falotes  
 Ils se sentent un jour attirés doucement  
 Et qu'ils vous offrent leur journée d'un cœur aimant  
@@ -857,9 +851,7 @@ Et presque tous sauront vous prier mieux que moi.
 
 ### Vous que j'aime...
 
-[p. 105] Vous
-
-que j'aime, chers incroyants, chers infidèles,  
+[p. 105] Vous que j'aime, chers incroyants, chers infidèles,  
 Le soir et le matin je supplie l'Éternel  
 D'éclairer votre nuit d'une clarté nouvelle...
 
@@ -910,9 +902,7 @@ Et trouvent de bons mots contre la cléricaille.
 Les petites églises de chez nous s'écaillent,  
 Se lézardent, s'en vont en piteuses guenilles,  
 Pendant que les deux ivrognes font leur manille  
-En vantant la science et la libre
-
-pensée.
+En vantant la science et la libre pensée.
 
 [p. 110] Les petites églises dans les nuits glacées  
 Sentent la bise aiguë et l'eau noire qui entrent  
@@ -1572,8 +1562,6 @@ De sainte Catherine et du beau saint Michel
 Parlant à Jeanne au bord des forêts et des chaumes,  
 De la grande pitié qui est en ce royaume,  
 Et du saint qui cueillait les petits corps glacés
-
-DE L AME REVEILLEE
 
 [p. 155] Des enfants qu'on abandonne au bord des fossés,  
 Dans les ruisseaux ou sous le porche des églises...

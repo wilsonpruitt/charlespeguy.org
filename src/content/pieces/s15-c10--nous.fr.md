@@ -5,12 +5,13 @@ lang: fr
 title: "Nous"
 author: francois-porche
 isAvertissement: false
-wordCount: 14116
+wordCount: 14123
 ocrSource: "Existing charlespeguy.com vision OCR (raw/s15-c10-ocr.txt); ingested 2026-05-25"
 ---
 [p. 9] Les poèmes que l'on va lire ont été publiés pour la première fois dans des revues et dans les différents volumes de Porché. Je les ai rassemblés ici et pour [p. 10] nous, parce qu'ils partaient de la même veine et qu'il était aisé de voir cette veine courir au travers de toute une œuvre.
 
 Je remercie grandement nos confrères et amis du Mercure de France et de la Nouvelle Revue Française qui nous ont permis avec une parfaite bonne grâce de nous saisir de ces textes et de les publier.
+
 Charles Péguy
 
 [p. 17] J'ai songé bien des fois à mon lointain ancêtre,  
@@ -187,8 +188,6 @@ C'est tout. Ne l'oubliez jamais.
 ### III
 
 #### LA PETITE VILLE
-
-### III
 
 [p. 29] La ville où je naquis, un fleuve étroit l'arrose;  
 L'eau coule sous le pont comme une claire prose,  
@@ -574,8 +573,6 @@ Dans un feuillage noir quelque échappée où l'air
 Frissonne tout lointain, mystérieux et clair,  
 Et nos cœurs, dupes heureuses, s'ouvrent au songe.
 
-O
-
 ### IX
 
 [p. 49] mes amis, je vous reconnais: vous passez  
@@ -612,6 +609,7 @@ N'est-ce pas que voilà, mes amis, ressurgie
 Pour les souffrances du désir votre énergie?
 
 ### X
+
 Ami, le pavé sec vibrait, la fièvre allègre  
 D'un bel avril courait les boulevards...  
 O maigre,  
@@ -619,8 +617,7 @@ Vieille terre de la cité, durcie, aride,
 Des tunnels, des égouts t'ont murée, et voilà  
 Qu'une sève en ta nuit vint à sourdre, coula  
 Du caillou dans les veines de l'arbre et, viride,  
-Gluante encore, unit à la  
-pierre étonnée  
+Gluante encore, unit à la pierre étonnée  
 Le frisson de la tendre feuille à peine née.  
 Rue en fête! l'azur y miroite si clair  
 Que cette heure au vernis des attelages donne,  
@@ -1105,6 +1102,7 @@ Fait tout pâlir quand il a lui:
 La vérité nue.
 
 ### IX
+
 J'ai retrouvé mon vieux père un peu plus voûté,  
 Et ma mère et ma sœur toutes de noir vêtues,  
 Et lorsque, sur le seuil, leurs trois voix se sont tues,  
@@ -1917,8 +1915,9 @@ Est d'un bel effet. C'est assez.
 [p. 106] Paris, au jardin, prend aussi le masque  
 D'un vieil épicurien:  
 L'eau s'écoule dans la vasque,  
-Tout dans rien.  
-je m'assieds, là j'écoute  
+Tout dans rien.
+
+Là je m'assieds, là j'écoute  
 Les conseils de Paris double:  
 Joueuse de flûte et vieillard.  
 O sons légers! mon cœur se trouble.  
@@ -2116,7 +2115,7 @@ Toujours dédaignant l'eau calme du port,
 Comme tu bondis, comme tu fais tête  
 Aux trahisons du sort!
 
-O sublime navire.  
+O sublime navire,  
 Laisse-moi m'accrocher  
 A ton haut bord qui vire  
 En frisant le rocher!
@@ -2131,6 +2130,10 @@ Malgré la nuit sans lune,
 J'attache à ta fortune  
 Tout ce que j'ai d'espoir.
 
+## RÊVERIE DERRIÈRE LES FAISCEAUX
+
+### I
+
 [p. 117] Nous étions sortis de nos baraquements... On s'équipe avec lenteur, avec une maladresse incroyable; on rattache à tâtons, sous le sac, une courroie qui pendait; d'une bouche qui bâille tombe une grosse plaisanterie, une de ces bourdes militaires qui reviennent toujours les mêmes, comme un hoquet d'ivrogne.
 
 [p. 118] Les pieds traînent, les corps titubent: un troupeau de somnambules.
@@ -2144,6 +2147,8 @@ Enfin, on s'était mis en marche, et cette stupeur et cette stupidité particuli
 Cette enveloppe flasque, cette peau d'éléphant, on l'avait dépouillée.
 
 Et maintenant, les faisceaux formés, nous restions derrière eux, au repos, comme des chevaux qui soufflent au sommet d'une côte.
+
+### II
 
 [p. 119] C'est une chose étrange comme une troupe en armes communique à ce qui l'entoure un caractère de gravité: la nature elle-même en semble impressionnée.
 

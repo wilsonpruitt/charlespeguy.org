@@ -5,7 +5,7 @@ lang: fr
 title: L'Eglise et l'Etat
 author: leon-tolstoi
 isAvertissement: false
-wordCount: 4315
+wordCount: 4302
 ocrSource: "Archive.org s6cahiersdelaquinz13pg leaves 15-39 (printed p.1, 13-33), vision re-OCR (Opus 4.8) 2026-06-23 — replaces noisy prior OCR"
 ---
 Au cours d’une de mes visites à L. N. Tolstoï, à Jasnaia Poliana, en 1885 ou 1886, je remarquai dans son cabinet, sur le rayon d’une bibliothèque ouverte, une liasse de papiers jetés négligemment. J’avais déjà le respect de chaque ligne de Tolstoï, et j’exprimai le désir de compulser cette liasse, pensant y trouver quelque page précieuse que je demanderais à l’auteur, en souvenir. Parmi des papiers sans importance, j’avisai un petit cahier sur lequel était inscrit : *l’Église et l’État*. L’ayant parcouru, je demandai à en prendre une copie. Tolstoï acquiesça ajoutant que ce manuscrit n’était pas destiné à la publicité, que c’était un fragment de son grand ouvrage : *La Critique de la Théologie dogmatique*, qu’il en avait retranché en en faisant la revision au cours des années 1879-1881.

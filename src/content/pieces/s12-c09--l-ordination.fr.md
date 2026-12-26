@@ -6,8 +6,10 @@ title: "L'ordination"
 author: julien-benda
 isAvertissement: false
 ocrSource: Archive.org vision OCR 2026-05-24 (see PROGRESS.md)
-wordCount: 12978
+wordCount: 12986
 ---
+### I
+
 [p. 9] Le petit Pierre monta se coucher. Ils restèrent seuls, comme déjà plusieurs soirs, au fond du jardin. Ils dirent quelques mots de l'excursion de l'après-midi, de la beauté de la nuit. Ils se turent.
 
 Ils se taisaient depuis longtemps... Ils sentaient la gravité de leur consentement au silence & qu'elle s'accumulait de moment en moment... Les lumières de l'hôtel s'éteignirent. Chacun remarqua que l'autre les avait vues s'éteindre & ne parlait pas de rentrer. Ils se sentaient sombrer dans la complicité... Leurs mains se rencontrèrent & leurs regards s'unirent dans une sévérité faite d'amour & de reproche, comme si chaque aimé reprochait à l'aimé l'éternité passée à ne pas se reconnaître.
@@ -126,6 +128,8 @@ Il se serrait près d'elle contre l'avenir, contre lui-même... Quelque chose lu
 Il fallut qu'il partît. Lente, elle ouvrit la fenêtre. Il sortit. S'éloigna. Il se retournait souvent, envoyant des baisers... Puis il marcha longtemps sans se retourner... Au moment de changer de route il se retourna encore. Elle était encore là, derrière le volet. Alors éperdument il s'encourut vers elle, l'embrassa follement, & partit en courant, étouffant ses sanglots, sans se retourner.
 
 [p. 25] Ils rentrèrent à la ville. Il reprit son régime de l'hiver précédent: éloignement du monde, séjour seul ou à deux dans leur appartement, visites chez elle... Il sentait la monotonie de sa vie. Il l'aimait. Elle lui semblait un trait des grandes œuvres d'art. Et il était heureux du bonheur de Madeleine. Et il était fier de l'amour qu'il avait. Fier de sa gravité. De sa fidélité. Fier d'être nécessaire...
+
+### II
 
 [p. 29] Un matin, vers six heures, Félix s'éveilla. C'était Juin. Il songea au rendez-vous qu'il avait avec Madeleine dans la journée... Il songea que dans quelques jours elle allait partir pour la campagne, qu'il irait s'installer non loin d'elle, que le régime de l'été passé allait recommencer: la vie avec elle seule, plusieurs mois, loin du monde... Or, voilà que ces pensers ne lui apportaient point la joie qu'il en attendait. Mais un sentiment étrange. Un vague malaise. Qu'il ne comprenait pas. Qui persistait. Qui l'inquiétait... Tout à coup, foudroyante, l'idée de sa liaison
 [p. 30] l'étrangla d'une véritable angoisse, comme l'idée d'un emprisonnement total & éternel. Il se dressa sur son lit, épouvanté. Aimait-il moins Madeleine? Cette vie lui pesait-elle?... Comme dans un éclair, il entrevit l'immensité d'un tel malheur & il en repoussa l'idée, non sans percevoir que sa principale raison de la repousser c'est qu'elle était trop horrible... C'était fou! Est-ce qu'on cesse d'aimer comme ça? Brusquement? Sans raison? Allons! Il était toujours le même. Il était heureux... Maintenant il était calme... Tout à fait calme... Il allait sourire à l'image de son amie. Qui dormait encore. Qui allait s'éveiller. Qui allait, en s'éveillant, penser à leur rendez-vous... Et tout de suite il fut repris de son angoisse. Il venait de sentir une atroce dissonance entre l'élan de Madeleine vers ce rendez-vous & la répugnance qu'il en avait.
@@ -390,7 +394,7 @@ Et il songeait encore à ceux qui disent: « Qu'est-ce que je pouvais y faire si
 
 Un soir, il passa son bras sous celui de Madeleine. « Tu vois, tout est bien maintenant. Tu n'es plus inquiète. Tu es sûre de moi... Laisse-moi m'en aller une quinzaine. Moins peut-être. Pas loin. J'ai besoin d'être un peu seul, de penser à tout ce qui nous a secoués depuis trois mois... » Elle comprenait... Il partirait le surlendemain. Elle vint à la gare... Le train s'ébranla... Il resta longtemps à la portière du wagon. Elle lui souriait...
 
-III
+### III
 
 [p. 83] Il s'installa au Grand-Hôtel de F***, vide à ce moment de l'année... Il renaissait. Il se plaisait à voir, à respirer, à être... Tout lui était liberté... Certes il avait encore des liens. Mais bien supportables. Et qui se dénoueraient peu à peu, doucement.
 

@@ -9,12 +9,14 @@
     {
       "slug": "l-eglise-et-l-etat",
       "titleFr": "L'Eglise et l'Etat",
+      "titleEn": "The Church and the State",
       "author": "leon-tolstoi",
       "isAvertissement": false
     },
     {
       "slug": "les-evenements-actuels-en-russie",
       "titleFr": "les événements actuels en Russie",
+      "titleEn": "The Present Events in Russia",
       "author": "leon-tolstoi",
       "isAvertissement": false
     }
