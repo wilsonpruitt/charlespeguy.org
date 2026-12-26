@@ -199,7 +199,7 @@ Ils se turent. Non qu'ils fussent émus, mais ils avaient peur d'une punition. J
 
 « Je sortis de la ville, et je me mis à marcher dans les champs.
 
-« Au bout de quelque temps, je me retournai et je vis une grande foule qui venait derrière moi. Je reconnus tous les hommes que j'avais vus dans la ville. Ils avaient des têtes étranges. Ils ne semblaient pas se hâter, et cependant ils marchaient plus vite que moi. Ils ne faisaient aucun bruit en marchant. En un instant, celte foule me rejoignit et m'entoura. Les visages de ces hommes étaient couleur de terre.
+« Au bout de quelque temps, je me retournai et je vis une grande foule qui venait derrière moi. Je reconnus tous les hommes que j'avais vus dans la ville. Ils avaient des têtes étranges. Ils ne semblaient pas se hâter, et cependant ils marchaient plus vite que moi. Ils ne faisaient aucun bruit en marchant. En un instant, cette foule me rejoignit et m'entoura. Les visages de ces hommes étaient couleur de terre.
 
 « Alors le premier que j'avais vu et questionné en entrant dans la ville me dit: — Où allez-vous? Est-ce que vous ne savez pas que vous êtes mort depuis longtemps?
 
@@ -263,7 +263,7 @@ Il y avait alors deux « années », il n'y en eut trois que plus tard. Quatre p
 
 Car la préférence est une injustice; et doublement dès qu'elle a été aperçue. Mais j'étais ravi d'une joie à laquelle je m'abandonnais tout en la sachant puérile. J'espérais encore pouvoir être heureux sans l'acquiescement d'une conscience clairvoyante et rogue. Et je me disais avec une naïveté entière:
 
-— Enlin, ils commencent à m'aimer: nous allons donc vivre!
+— Enfin, ils commencent à m'aimer: nous allons donc vivre!
 
 ... Aimer, Vivre: est-ce René qui parle? En style plus nu, ç'eût été remplacer par *un échange de sentiments* entre eux et moi *la distribution de notions* qu'on m'ordonnait de faire à ces enfants.
 
@@ -493,7 +493,7 @@ Le principal du collège, directeur de l'école primaire supérieure y annexée,
 
 Dans la cour soufflait le vent de l'automne. Je m'attristais à voir tomber les feuilles dorées de l'érable.
 
-Mon collègue M, Fernand me serra d'abord la main [p. 46] maçonniquement. Plus expérimenté que je ne le serai jamais, il me pilota avec cordialité:
+Mon collègue M. Fernand me serra d'abord la main [p. 46] maçonniquement. Plus expérimenté que je ne le serai jamais, il me pilota avec cordialité:
 
 — Vous savez, il y a des loupiaux là-dedans qui ne valent pas cher. S'ils vous embêtent, allez-y, serrez-leur la vis.
 
@@ -517,7 +517,7 @@ Pourtant, au bout d'une quinzaine, on chuchota que je m'y étais mal pris. Le su
 
 Pour des raisons purement administratives, il désirait me défendre. Il me reçut avec une bienveillance qui me fut douce. Il m'encouragea contre les autres et contre moi-même; mais cependant il me dit à l'heure où nous nous séparâmes:
 
-— Gela ne m'étonne pas, Monsieur, que ces garnements aient voulu vous tâter. Ils ont pensé entre [p. 47] eux: voilà un jeune maître, essayons-le donc un peu; s'il se laisse faire, nous nous amuserons bien.
+— Cela ne m'étonne pas, Monsieur, que ces garnements aient voulu vous tâter. Ils ont pensé entre [p. 47] eux: voilà un jeune maître, essayons-le donc un peu; s'il se laisse faire, nous nous amuserons bien.
 
 « Il faut être juste, mais il faut être ferme. Ne perdez pas de vue ceux que vous soupçonnez de vouloir vous jouer de mauvais tours. Tenez-les à l'œil. Si vous n'avez pas votre classe dans l'œil, vous ne pourrez pas l'avoir dans la main.
 
