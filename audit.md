@@ -4,7 +4,7 @@
 
 - **COM_MISSING**: 281
 - **NO_EN**: 18
-- **LOW_PROSE_EN**: 16
+- **LOW_PROSE_EN**: 15
 - **EMPTY_EN**: 7
 - **AUTHOR_MISMATCH**: 4
 - **LOW_PROSE_FR**: 1
@@ -98,7 +98,6 @@
 - s09-c12--mes-cahiers-rouges: Mes cahiers rouges  *maxime-vuillaume*
 - s11-c09--mes-cahiers-rouges: Mes cahiers rouges  *maxime-vuillaume*
 - s15-c07--notre-pays: Notre pays  *rene-salome*
-- s15-c09--mes-cahiers-rouges-x-proscrits: Mes cahiers rouges. X. Proscrits  *maxime-vuillaume*
 
 ## LOW_PROSE_FR
 
