@@ -27,11 +27,13 @@ Une violente clameur se produit alors. La plus grande partie des délégués s�
 
 Le citoyen Président (1). — Au nom du bureau tout entier, et je puis dire au nom de l’unanimité du congrès, nous protestons contre l’odieuse interruption que nous avons entendue tout à l’heure. (*Vifs applaudissements sur un grand nombre de bancs*)
 
+[footnote: (1) Groussier.]
+
 Au nom du bureau, nous vous proposons de voter une adresse de félicitations et de sympathie à la démocratie allemande et en particulier à son vénéré doyen Liebknecht. (*Vifs et unanimes applaudissements. — Nouveaux cris :* Vive Liebknecht !)
 
-J’ai reçu la proposition suivante du citoyen Delory et de plusieurs de ses collègues : « Nous demandons l’expulsion [p. 54] de l’insulteur de Liebknecht. » (*Applaudissements prolongés*)
+J’ai reçu la proposition suivante du citoyen Delory et de plusieurs de ses collègues : « Nous demandons l’expulsion
 
-(1) Groussier.
+[p. 54] de l’insulteur de Liebknecht. » (*Applaudissements prolongés*)
 
 — Je pense qu’avant de voter cette proposition, comme vous allez être des juges, vous voudrez entendre celui que vous voulez expulser. (*Mouvements divers. — Cris :* Oui ! Oui !)
 
@@ -65,9 +67,9 @@ SUPPLÉMENT A L’ « AFFAIRE »
 
 *Lettre adressée par Liebknecht au directeur de la revue* die Fackel. (1)
 
-(1) Trois articles parus dans *die Fackel* (la Torche) (Vienne) éditée par Karl Kraus. Nᵒˢ 18, 19 et 21, fin septembre, commencement octobre, fin octobre 1899. Ces trois articles ont été ensuite réunis en une brochure spéciale, de 20 pfennigs, intitulée : *Nachtraegliches zur « Affaire »*. La traduction est faite d’après cette brochure.
+[footnote: (1) Trois articles parus dans *die Fackel* (la Torche) (Vienne) éditée par Karl Kraus. Nᵒˢ 18, 19 et 21, fin septembre, commencement octobre, fin octobre 1899. Ces trois articles ont été ensuite réunis en une brochure spéciale, de 20 pfennigs, intitulée : *Nachtraegliches zur « Affaire »*. La traduction est faite d’après cette brochure.]
 
-I
+### I
 
 Charlottenbourg près Berlin, 25 septembre 1899.
 
@@ -95,9 +97,9 @@ Cette pratique, comme je l’ai déjà dit, est internationale. Mais il y a dans
 
 Or, dans le cas du capitaine Dreyfus, cette déclaration officieuse n’a point été faite, sans quoi on ne l’aurait pas envoyé passer cinq ans à l’île du Diable. Et ainsi je me suis trouvé amené à cette conclusion que Dreyfus n’était pas innocent. Néanmoins, cette conclusion ne me suffisait pas encore, et je me mis assidûment à l’étude de l’*Affaire*. La justice allemande vint à mon aide ; en novembre 1897 j’eus à subir une condamnation de quatre mois de prison, et je trouvai ainsi le loisir nécessaire. Le procès Zola eut lieu précisément pendant ma détention : comme j’avais la permission de lire *le Temps*, qui rassemblait avec un soin méticuleux tous les documents en faveur de Dreyfus, et donnait le compte rendu sténographique du procès Zola, j’avais à ma disposition tous les matériaux de l’*Affaire* et je pus asseoir mon jugement sur une base assez solide. En prison, on lit de près. Outre *le Temps*, je pouvais lire la *Kreuzzeitung* (1) et la *Vossische Zeitung* (2). De la sorte je pouvais observer l’état de l’*Affaire* en France, et ce que l’on en disait en Allemagne, ou, d’une façon générale, à l’étranger. Je m’aperçus alors en premier lieu que *la presse allemande recevait de Paris des renseignements absolument faux.* Par [p. 61] exemple ce que les journaux allemands écrivaient au sujet du procès Zola, où le héros principal a joué un rôle purement ridicule, était en contradiction grotesque avec les faits. Et quant à la prétendue partialité du gouvernement français contre Dreyfus, ce ne pouvait pas être quelque chose de bien méchant, puisque la feuille gouvernementale *le Temps* s’était prononcée en faveur de Dreyfus. Ce qui, ensuite, m’impressionna désagréablement, ce furent toutes les injures ineptes dirigées contre la France, les Français, et tout ce qui était français. Pourquoi cet appel au plus bas chauvinisme ? Et en quoi ces injures de poissardes pouvaient-elles servir la cause de Dreyfus ? Est-ce que d’ailleurs il n’était pas essentiellement absurde de mener une campagne, en faveur d’un homme condamné pour haute trahison, dans le pays même à qui il avait vraisemblablement livré sa patrie ? C’était pure déraison. J’en vins à cette conviction que la cause de Dreyfus était en mauvaises mains. Et mes doutes sur son innocence se trouvèrent singulièrement fortifiés. Les explications de l’ambassadeur allemand présent à Paris en 1894 et les nouvelles explications du secrétaire d’État Bülow, qui intervinrent entre temps, n’étaient pas faites pour les diminuer. C’étaient là les formules conventionnelles, exprimant simplement ce mensonge conventionnel qu’un gouvernement n’a pas de relations, *soit directes, soit indirectes*, avec un espion.
 
-(1) Gazette de la Croix.
+[footnote: (1) Gazette de la Croix.]
 
-(2) Gazette de Voss.
+[footnote: (2) Gazette de Voss.]
 
 Quelque peu bienveillant que je fusse pour la façon dont l’on menait la *campagne de revision*, j’étais pourtant partisan de la revision, car je me suis fait un devoir de prendre fait et cause pour la revision dans tous les cas où il s’élève un doute sur la culpabilité de l’accusé.
 
@@ -107,10 +109,11 @@ La revision a été obtenue ; et ce résultat, on le doit moins à la *campagne*
 
 Naturellement on entend dire à présent qu’un nouveau crime judiciaire a été commis. Cela est-il bien sûr ? Je ne veux pas m’occuper des détails du procès. Je veux seulement établir que l’attitude de l’accusé a produit, même sur ses défenseurs, une *impression extrêmement défavorable*; je renvoie aux comptes rendus de la *Frankfurter Zeitung* (1), qui certainement ne peut pas être accusée de partialité contre Dreyfus. Je constate en outre que les présomptions contre Dreyfus étaient bien plus fortes, et de beaucoup plus de poids, qu’on ne l’avait généralement admis. Je constate encore que la défense dans les derniers jours du procès a eu si pleinement conscience de sa faiblesse, qu’à la dernière heure elle a subitement changé tout son système de défense, ce qui, naturellement, eut des effets aussi désastreux qu’un changement subit du plan de bataille au milieu même du combat.
 
-Sans doute je dois remarquer que la *culpabilité* de Dreyfus n’a pas été démontrée ; mais son *innocence* ne l’a pas été non plus. Avec cela, il faut se rappeler que dans les .
-[p. 63] procès d’espionnage les cas sont très rares où l’on trouve des preuves directes, positives, parce que ces preuves sont généralement aux mains de l’ennemi.
+[footnote: (1) Gazette de Francfort.]
 
-(1) Gazette de Francfort.
+Sans doute je dois remarquer que la *culpabilité* de Dreyfus n’a pas été démontrée ; mais son *innocence* ne l’a pas été non plus. Avec cela, il faut se rappeler que dans les .
+
+[p. 63] procès d’espionnage les cas sont très rares où l’on trouve des preuves directes, positives, parce que ces preuves sont généralement aux mains de l’ennemi.
 
 — Mais l’ennemi — dans le cas actuel, le gouvernement allemand — a proclamé officiellement l’innocence de Dreyfus.
 
@@ -122,6 +125,8 @@ Et Dreyfus fut en effet condamné. Un mot du gouvernement allemand l’aurait sa
 
 Et ici un petit souvenir personnel. Un voyageur monte à Paris avec sa femme et une amie de celle-ci dans un *coupé* — Pardon — Pardon ! *Verzeihung* — dans un *Abtheil* (1) de première classe de l’express de nuit à destination de la Belgique et de l’Allemagne. C’était il y a *x* années — il n’y a pas de cela très longtemps. Au moment où le train se met en marche, un monsieur de haute stature bondit dans [p. 64] le coupé, et, après un salut rapide, se jette dans le quatrième coin. Il est visiblement très agité, ce qui s’explique par sa hâte et son arrivée précipitée.
 
+[footnote: (1) En Allemagne, où l’on mène maintenant une campagne patriotique contre les mots étrangers, d’ailleurs avec peu de goût et de connaissance de la langue, le mot de *coupé* est proscrit et il faut dire *Abtheil*. — W. L.]
+
 L’étranger ne dit mot, et tint sa casquette à demi baissée sur son visage, de telle sorte qu’on eût pu le croire endormi, si des mouvements nerveux n’avaient démenti cette supposition.
 
 Quand on annonça la première station belge, l’étranger se dressa d’un bond comme une balle élastique, ouvrit la fenêtre, et demanda d’une voix étouffée, oppressée : « Sommes-nous en Belgique ? » — « Oui ! » Ce *oui* fit l’effet d’une décharge électrique. L’étranger rejeta sa casquette, sauta en l’air, s’écriant : « Dieu merci ! Je suis maintenant hors de leurs atteintes », eut un air embarrassé et s’excusa auprès de nous : « Je suis avec des compatriotes, n’est-ce pas ? Des espions français étaient à mes trousses, et je ne pensais pas pouvoir leur échapper. Mais maintenant je suis en sûreté. »
@@ -130,11 +135,9 @@ Et il me conta alors ce qui lui arrivait, avec une ouverture de cœur qui s’ex
 
 Or, maintenant, le gouvernement français a gracié Dreyfus. Ce n’était pas logique, mais c’était raisonnable. Et si quelqu’un de ceux de la grande *campagne* a encore en réserve un peu de pitié et d’indignation, qu’il l’emploie à obtenir la revision du *procès pour faux serment d’Essen*, où Schroeder a été condamné pour un faux serment qu’il n’a pas pu prononcer, ou bien qu’il songe au malheureux Ziethen, [p. 65] sans aucun doute possible innocent, et qui depuis quinze ans — je dis : *quinze* — est enfermé dans la maison de force (*Zuchthaus*), où le séjour est encore beaucoup, beaucoup moins agréable qu’à l’île du Diable.
 
-(1) En Allemagne, où l’on mène maintenant une campagne patriotique contre les mots étrangers, d’ailleurs avec peu de goût et de connaissance de la langue, le mot de *coupé* est proscrit et il faut dire *Abtheil*. — W. L.
-
 4 octobre 1899.
 
-II
+### II
 
 Et d’abord, pour commencer, un mot sur la fin du procès. On a voulu considérer le verdict du conseil de guerre « coupable avec circonstances atténuantes » comme la preuve d’un doute qui se serait élevé sur la culpabilité du condamné. C’est une supposition tout à fait arbitraire. Il est vrai que les circonstances atténuantes sont accordées dans bien des cas où l’on veut tenir compte d’un doute ainsi émis sur la culpabilité. Mais plus souvent encore c’est par des considérations d’humanité qu’on les accorde, et parce que la peine prescrite par la loi paraît trop dure. Je rappellerai les circonstances atténuantes qui interviennent presque régulièrement dans le cas d’infanticide. Pourquoi les cinq membres du conseil de guerre qui ont déclaré l’accusé « coupable avec circonstances atténuantes » n’auraient-ils pas été déterminés par des considérations d’humanité ? Pourquoi n’auraient-ils pas pu se dire : « Les cinq années d’île du Diable et les tortures morales et physiques, par là-dessus la guillotine sèche d’une seconde condamnation, — cela est assez et plus qu’assez ; si nous confirmons et si nous prolongeons encore la peine déjà prononcée, notre jugement apparaîtra comme une cruauté superflue, et ne provoquera qu’un sentiment de compassion en faveur du condamné, de répulsion contre nous. Or, avec des circonstances atténuantes, le gouvernement peut gracier, et le scandale cesse. » Je peux très bien imaginer un pareil raisonnement, et je le tiens même, dans l’état de choses présent, pour *naturel*.
 
@@ -194,7 +197,7 @@ Bref, le *coup d’État* n’était qu’un fantôme, destiné à entraîner le
 
 26 octobre 1899.
 
-III
+### III
 
 Que l’on prenne l’*Affaire* comme l’on voudra, il n’en reste pas moins que la *campagne* devait de toutes façons avoir pour but de provoquer la reprise de la procédure. Pour obtenir cette reprise il y a un moyen prescrit et nettement déterminé par la loi, et les choses se passent en France exactement comme en Allemagne. C’est cette voie qu’il faut suivre. Aussi bien, tout au début, dans l’hiver de 1897-98, les grands *tacticiens* de la *campagne* se donnèrent des airs [p. 75] de la suivre. Ils s’adressèrent au Président de la République, qui les renvoya très correctement au ministre de la justice, et c’est à une question de ce dernier : « Apportez-vous un fait nouveau ? » que M. Scheurer-Kestner fit la réponse désormais classique, que j’ai déjà citée : « Je n’ai pas de fait nouveau, mais j’ai ma *conviction*. » Le ministre de la justice haussa naturellement les épaules. Quelle valeur juridique pouvait avoir pour la justice et pour le ministre de la justice la *conviction* d’un brave homme comme Scheurer-Kestner ? Car il était incontestablement un brave homme. J’aurais bien voulu voir la tête du ministre de la justice prussien, M. de Schoenstedt, si au cours d’un entretien sur l’*affaire Ziethen* je lui avais dit : « Je n’ai pas de fait nouveau, mais j’ai ma conviction. » Votre conviction ! Bah ! que voulez-vous que ça me fasse ?...
 
@@ -214,9 +217,9 @@ Bref, il n’y a peut-être jamais eu de campagne menée plus maladroitement que
 
 Il faut que j’aille ici au-devant d’une objection. Les de Moltke du mouvement revisionniste, les Südfeld (1) et Cⁱᵉ prétendent que si l’on n’avait pas mené la *campagne* avec cette violence, on n’aurait jamais obtenu la revision. Cela est faux, je pense au contraire que sans toute cette *violence* et même sans toute cette *campagne,* la revision *aurait été obtenue beaucoup plus tôt.* Et personne ne voudra prétendre sérieusement qu’après le renvoi de l’affaire devant la Cour de cassation, la *campagne* ait eu quelque raison d’être.
 
-En fin de compte, la *campagne* a été menée exactement comme les *adversaires* de la revision devaient le désirer. Représentons-nous bien la chose. Quelqu’un a découvert, ou croit avoir découvert qu’une injustice a été commise contre un de ses semblables. Il va trouver la personne qui, selon son idée, est l’auteur de l’injustice ; mais au lieu de lui demander des explications et d’admettre la possibilité d’une erreur, il tombe tout de suite sur son homme et l’accable d’outrages. La conséquence naturelle, c’est que l’insulté flanque l’autre à la porte, tandis qu’il eût été forcé de lui fournir des explications, s’il s’était présenté d’une manière convenable. C’est ce qui s’est passé dans le cas de Dreyfus. Dieu et le monde, à l’exception du séraphin Dreyfus, des sous-séraphins Picquart, Zola et de leur compagnie d’« intellectuels », étaient des imbéciles ou d’infâmes scélérats, — les membres du conseil de guerre, tous les ministres de la guerre, tout l’état-major, tout le gouvernement, — tous des imbéciles ou d’infâmes scélérats. Il aurait fallu avoir du sang de poisson pour se laisser traiter de la sorte, sans laisser éclater sa colère et son dégoût.
+[footnote: (1) Il est fait allusion ici à M. Nordau, qui en qualité de sioniste, craignant de se voir assimilé à certains chefs de parti réprouvés à ses yeux, a renié son nom héréditaire, et par manière de plaisanterie a choisi un nom de sens à peu près contraire. Le courageux sire a été correspondant de la *Gazette de Voss* à Rennes. (*Note de l’éditeur de la* Fackel)]
 
-(1) Il est fait allusion ici à M. Nordau, qui en qualité de sioniste, craignant de se voir assimilé à certains chefs de parti réprouvés à ses yeux, a renié son nom héréditaire, et par manière de plaisanterie a choisi un nom de sens à peu près contraire. Le courageux sire a été correspondant de la *Gazette de Voss* à Rennes. (*Note de l’éditeur de la* Fackel)
+En fin de compte, la *campagne* a été menée exactement comme les *adversaires* de la revision devaient le désirer. Représentons-nous bien la chose. Quelqu’un a découvert, ou croit avoir découvert qu’une injustice a été commise contre un de ses semblables. Il va trouver la personne qui, selon son idée, est l’auteur de l’injustice ; mais au lieu de lui demander des explications et d’admettre la possibilité d’une erreur, il tombe tout de suite sur son homme et l’accable d’outrages. La conséquence naturelle, c’est que l’insulté flanque l’autre à la porte, tandis qu’il eût été forcé de lui fournir des explications, s’il s’était présenté d’une manière convenable. C’est ce qui s’est passé dans le cas de Dreyfus. Dieu et le monde, à l’exception du séraphin Dreyfus, des sous-séraphins Picquart, Zola et de leur compagnie d’« intellectuels », étaient des imbéciles ou d’infâmes scélérats, — les membres du conseil de guerre, tous les ministres de la guerre, tout l’état-major, tout le gouvernement, — tous des imbéciles ou d’infâmes scélérats. Il aurait [p. 79] fallu avoir du sang de poisson pour se laisser traiter de la sorte, sans laisser éclater sa colère et son dégoût.
 
 La seule chose qui, dans la *folie hystérique* de cette *tactique* demeure une énigme pour moi, c’est qu’en dehors des maisons d’aliénés il y ait eu des gens pour prendre part à une pareille ineptie, pour l’approuver et même pour l’admirer.
 
@@ -251,7 +254,11 @@ W. Liebknecht
 
 **W. LIEBKNECHT ET L’AFFAIRE DREYFUS (1)**
 
-On va lire ci-dessous la traduction de trois lettres de W. Liebknecht, parues dans un pamphlet socialiste édité [p. 85] à à Vienne, LA TORCHE (*Die Fackel,* chez Karl Kraus) et relatives à l’affaire Dreyfus.
+[footnote: (1) Malgré notre volonté bien arrêtée de ne pas faire appel à l’opinion des étrangers touchant nos affaires, la campagne dreyfusarde a été menée avec tant de mauvaise foi, que nous avons considéré comme *nécessaire* — ne voulant pas être accusés d’avoir choisi les citations — la traduction *in extenso* des trois lettres de Liebknecht parues dans les nᵒˢ 18, 19 et 21 de *Die Fackel,* et datées du 25 septembre, 4 et 26 octobre 1899. M. Liebknecht est trop franc pour ne pas nous comprendre. *(Note du Gérant)*]
+
+On va lire ci-dessous la traduction de trois lettres de W. Liebknecht, parues dans un pamphlet socialiste édité
+
+[p. 85] à à Vienne, LA TORCHE (*Die Fackel,* chez Karl Kraus) et relatives à l’affaire Dreyfus.
 
 Le chef du socialisme allemand y explique avec une verve et une bonhomie éloquentes pourquoi, bien qu’en aient dit ses coreligionnaires en socialisme, il n’a jamais été *dreyfusard.*
 
@@ -261,14 +268,11 @@ H. V. (Henri Vaugeois)
 
 La traduction de *l’Action française* est fidèle. Souvent le traducteur, pour imiter sans doute la vivacité, la brusquerie du texte, a simplifié la phrase, mais les modifications et les suppressions qu’il a faites ne sont nullement tendancieuses. Par exception il a supprimé le passage suivant :
 
-Les deux pitres Drumont et Déroulède, le crétin chasseur de filles — un Alphonse à peu de choses près — Louis-Philippe (à moins qu’on ne veuille l’appeler Henri) d’Orléans, qui semble incarner en sa triste personne toute la décadence monarchique, —
+Les deux pitres Drumont et Déroulède, le crétin chasseur de filles — un Alphonse à peu de choses près — Louis-Philippe (à moins qu’on ne veuille l’appeler Henri) [p. 86] d’Orléans, qui semble incarner en sa triste personne toute la décadence monarchique, —
 
 et l’a remplacé par cette déclaration :
 
 > *(Ici des injures à l’adresse de M. Déroulède, de M. Drumont et de M. le duc d’Orléans. Bien qu’il n’y ait là que des épithètes,* l’Action française *ne salit pas son papier d’expressions outrageantes pour de bons et loyaux Français. Nous retranchons donc quatre lignes et demie ; mais le public en est averti).*
-
-(1) Malgré notre volonté bien arrêtée de ne pas faire appel à l’opinion des étrangers touchant nos affaires, la campagne dreyfusarde a été menée avec tant de mauvaise foi, que nous avons considéré comme *nécessaire* — ne voulant pas être accusés d’avoir choisi les citations — la traduction *in extenso* des trois lettres de Liebknecht parues dans les nᵒˢ 18, 19 et 21 de *Die Fackel,* et datées du 25 septembre, 4 et 26 octobre 1899. M. Liebknecht est trop franc pour ne pas nous comprendre.
-*(Note du Gérant)*
 
 La traduction de *l’Action française* a été utilisée pour la campagne antisémitique. *La Libre Parole* — numéro du mardi 5 décembre — qui fut affichée au Congrès après l’incident Joindy, le mercredi soir, portait l’article suivant :
 
@@ -398,7 +402,7 @@ J’emprunte à *la Petite République* du mardi 12 décembre le compte rendu su
 
 Le punch socialiste organisé à l’issue du Congrès au salon des Familles, 40, avenue de Saint-Mandé (1), a rassemblé de nombreux militants parisiens et tous ceux des délégués de province qui étaient encore à Paris.
 
-(1) Le dimanche 10.
+[footnote: (1) Le dimanche 10.]
 
 Jaurès avait adressé au bureau la dépêche suivante :
 
@@ -414,7 +418,9 @@ La présidence a été offerte à Émile Joindy par de nombreux citoyens qui cro
 
 Mais un certain nombre de militants ont cru que c’était une provocation et se sont retirés.
 
-Tour à tour, les citoyens Labusquière, conseiller municipal [p. 94] de Paris, Martinet, de la Fédération des travailleurs socialistes de France, Faberot, du Parti ouvrier socialiste révolutionnaire, Lauche, secrétaire du syndicat des mécaniciens, Kosciusko, Andrieu et la citoyenne Chevalier se sont fait applaudir en préconisant l’union socialiste.
+Tour à tour, les citoyens Labusquière, conseiller municipal
+
+[p. 94] de Paris, Martinet, de la Fédération des travailleurs socialistes de France, Faberot, du Parti ouvrier socialiste révolutionnaire, Lauche, secrétaire du syndicat des mécaniciens, Kosciusko, Andrieu et la citoyenne Chevalier se sont fait applaudir en préconisant l’union socialiste.
 
 A l’issue du punch, un ordre du jour acclamant l’unité du parti socialiste a été voté. Après quoi, le citoyen Roche, du 13ᵉ, a chanté *l’Internationale* et la citoyenne Chevalier *la Carmagnole,* également reprises en chœur par toute l’assemblée.
 
@@ -961,7 +967,7 @@ URBAIN GOHIER
 
 *Mercredi, le procès que M. Ernest Judet m’a intenté en dénonciation calomnieuse, doit être plaidé à la neuvième chambre. Et, à la veille de ce procès, je crois nécessaire de publier la lettre que j’ai écrite au général de Galliffet, les deux lettres de lui que j’ai reçues en réponse, et enfin la lettre que je viens d’adresser à M. Waldeck-Rousseau.*
 
-\* \* \*
+* * *
 
 *A Monsieur le général de Galliffet, Ministre de la guerre.*
 
@@ -987,7 +993,7 @@ Paris, 9 décembre 1899.
 
 EMILE ZOLA
 
-\* \* \*
+* * *
 
 RÉPUBLIQUE FRANÇAISE
 
@@ -1011,7 +1017,7 @@ Recevez, monsieur, l’assurance de ma considération la plus distinguée.
 
 GALLIFFET
 
-\* \* \*
+* * *
 
 RÉPUBLIQUE FRANÇAISE
 
@@ -1035,7 +1041,7 @@ Recevez, monsieur, l’assurance de mes sentiments les plus distingués.
 
 GALLIFFET
 
-\* \* \*
+* * *
 
 *A Monsieur Waldeck-Rousseau, ministre de l’intérieur, président du conseil des ministres.*
 
@@ -1061,7 +1067,7 @@ Paris, 16 décembre 1899.
 
 ÉMILE ZOLA
 
-\* \* \*
+* * *
 
 *J’attends la réponse de M. Waldeck-Rousseau, président du conseil des ministres.*
 
@@ -1107,7 +1113,7 @@ C’est la vérité seule que j’ai toujours voulue, et je suis convaincu que t
 
 La section clermontoise de la Ligue, après avoir pris connaissance de l’article de M. Henry Leyret (*Aurore*, 26 novembre 1899), sollicite respectueusement de M. le président de la République l’acte d’humanité et d’apaisement que serait la grâce des huit malheureux condamnés : Meunier, Chevry, Bury, Liard-Courtois, Bouysset, Lardaux, Grangé et Philippe.
 
-Elle invite le comité central à prendre l’initiative d’une propagande pour obtenir l’abrogation des lois d’exception de 1894 sur les menées anarchistes ; demande, dans ce but, au Comité central, de provoquer sur ce sujet l’avis des sections de la Ligue.
+Elle invite le comité central à prendre l’initiative d’une propagande pour obtenir l’abrogation des lois d’exception [p. 143] de 1894 sur les menées anarchistes ; demande, dans ce but, au Comité central, de provoquer sur ce sujet l’avis des sections de la Ligue.
 
 La section clermontoise de la Ligue a décidé également de protester contre le projet d’amnistie et d’envoyer au chef de l’État et au gouvernement une adresse ainsi conçue :
 
@@ -1129,7 +1135,7 @@ Le comité central de la Ligue française pour la défense des droits de l’hom
 
 ## DE L’AFFAIRE DREYFUS
 
-### « *L’Aurore* » du samedi 16 décembre
+### [p. 144] « *L’Aurore* » du samedi 16 décembre
 
 Le colonel Picquart vient d’assigner le greffier de la Cour d’appel de Paris pour se faire restituer les papiers saisis chez lui, il y a bientôt dix-huit mois, lors de l’ouverture de l’instruction Fabre.
 

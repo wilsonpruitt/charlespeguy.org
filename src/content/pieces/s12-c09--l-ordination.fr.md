@@ -6,13 +6,13 @@ title: "L'ordination"
 author: julien-benda
 isAvertissement: false
 ocrSource: Archive.org vision OCR 2026-05-24 (see PROGRESS.md)
-wordCount: 15862
+wordCount: 12978
 ---
-Le petit Pierre monta se coucher. Ils restèrent seuls, comme déjà plusieurs soirs, au fond du jardin. Ils dirent quelques mots de l'excursion de l'après-midi, de la beauté de la nuit. Ils se turent.
+[p. 9] Le petit Pierre monta se coucher. Ils restèrent seuls, comme déjà plusieurs soirs, au fond du jardin. Ils dirent quelques mots de l'excursion de l'après-midi, de la beauté de la nuit. Ils se turent.
 
 Ils se taisaient depuis longtemps... Ils sentaient la gravité de leur consentement au silence & qu'elle s'accumulait de moment en moment... Les lumières de l'hôtel s'éteignirent. Chacun remarqua que l'autre les avait vues s'éteindre & ne parlait pas de rentrer. Ils se sentaient sombrer dans la complicité... Leurs mains se rencontrèrent & leurs regards s'unirent dans une sévérité faite d'amour & de reproche, comme si chaque aimé reprochait à l'aimé l'éternité passée à ne pas se reconnaître.
 
-Il la conduisit jusqu'au seuil de l'hôtel, respectant le désir qu'il sentait qu'elle avait de préparer leur âme par quelques jours d'attente à leur entière union. Il aimait ce désir & le respect qu'il en avait, car il aimait l'élégance de l'amour plus que l'amour même.
+[p. 10] Il la conduisit jusqu'au seuil de l'hôtel, respectant le désir qu'il sentait qu'elle avait de préparer leur âme par quelques jours d'attente à leur entière union. Il aimait ce désir & le respect qu'il en avait, car il aimait l'élégance de l'amour plus que l'amour même.
 
 Le lendemain, ils allaient l'un près de l'autre, dans la montagne, imprégnés du baiser qu'ils ne rappelèrent pas, buvant leur communion profonde dans leurs accords les plus frivoles, heureux de se sentir promis à l'amour, heureux & point joyeux.
 
@@ -20,10 +20,9 @@ Ils descendaient la pente qui ramène au jardin. Ils s'assirent à mi-côte. Ell
 
 — J'ai peur, Félix... J'ai peur de ne pas vous plaire... Vous êtes d'un monde brillant... Votre mère, vos sœurs, sont des femmes élégantes... Celles qui vous ont aimé étaient des femmes comme elles... Je suis, moi, une très petite bourgeoise...
 
-—
+Il dit:
 
-Il dit Je hais ce monde, & mon cœur n'en est pas. Je n'y ai vu que mensonge, mensonge
-sur le talent, mensonge sur la beauté, mensonge sur l'amour... Je ne sais de vérité que depuis un mois, Madeleine, depuis que je vous connais. J'aime l'habillement modeste qui me signifie cette vérité...
+— Je hais ce monde, & mon cœur n'en est pas. Je n'y ai vu que mensonge, mensonge [p. 11] sur le talent, mensonge sur la beauté, mensonge sur l'amour... Je ne sais de vérité que depuis un mois, Madeleine, depuis que je vous connais. J'aime l'habillement modeste qui me signifie cette vérité...
 
 Ainsi sa volonté croyait vaincre ses mœurs, & il venait, fervent, à la religion de l'humble.
 
@@ -63,20 +62,20 @@ Il commença par rompre autant qu'il le pouvait avec tout ce qui n'était pas Ma
 
 Il s'écarta des siens plus encore qu'il ne faisait, délaissant leurs dîners, leurs thés « & leurs bons mots, leurs discours sur les comédiens & sur les couturiers... Il détestait ses [p. 15] sœurs, leur frénésie à jouir, à paraître... Il voulait détester leur luxe. Il voulait ignorer comme la simplicité de Madeleine le déconcertait plus à la ville qu'aux montagnes.
 
-Une femme l'attendait, qu'il avait laissée sans nouvelles tout l'été. Il rompit avec elle, brutalement, hors de toute tradition, sans l'assurer qu'il restait son ami. Comme elle était riche fêtée, il décida qu'elle ne pouvait pas souffrir.
+Une femme l'attendait, qu'il avait laissée sans nouvelles tout l'été. Il rompit avec elle, brutalement, hors de toute tradition, sans l'assurer qu'il restait son ami. Comme elle était riche & fêtée, il décida qu'elle ne pouvait pas souffrir.
 
 Il quitta ses amis. Leurs ambitions l'importunaient. Leur pratique de l'amour l'écœurait. Il laissa ses papiers, ses livres dits sérieux, l'intérêt qu'il portait à la vie publique, aux choses sociales. Tout cela lui paraissait des larcins à l'amour. Il voulait penser que l'amour n'est rien s'il n'est pas tout... Quel mépris il avait pour ces amours mondaines, qui occupent, qui n'absorbent pas!...
 
 Il se défit d'un appartement qu'il avait au dehors; où d'autres étaient venues. Il voulut la recevoir dans un cadre nouveau... Les rares jours où elle n'y pouvait venir, il allait y vivre, y écrire, y rêver, la retrouver dans [p. 16] le choix d'une étoffe, dans l'arrangement des fleurs... Et les jours où elle était venue, parfois le soir il y revenait seul, respirer encore au désordre des choses la confusion de leurs deux êtres, s'endormir dans les plis où elle s'était sentie, mêler encore à elle sa sensation de lui-même. Tant il avait la crainte de retrouver trop tôt l'indépendance de sa conscience.
 
-Il la liait par les joies qu'elle trouvait dans ses bras, qu'il voulait qu'elle trouvât; par le besoin qu'elle en avait maintenant, qu'il voulait qu'elle en eût. Elle se liait par la suprême défaite qu'elle consentait par la trahison qu'elle faisait à son sexe en avouant ses désirs. Elle se liait par ses impudeurs, par la conscience qu'elle en voulait avoir... Le pouvoir attachant des audaces de l'amour, ils le multipliaient par les significations qu'il savait leur trouver... Ils travaillaient aussi l'éternité de l'Amour; n'oubliaient pas de sentir sa ressemblance à la Mort...
+Il la liait par les joies qu'elle trouvait dans ses bras, qu'il voulait qu'elle trouvât; par le besoin qu'elle en avait maintenant, qu'il voulait qu'elle en eût. Elle se liait par la suprême défaite qu'elle consentait & par la trahison qu'elle faisait à son sexe en avouant ses désirs. Elle se liait par ses impudeurs, par la conscience qu'elle en voulait avoir... Le pouvoir attachant des audaces de l'amour, ils le multipliaient par les significations qu'il savait leur trouver... Ils travaillaient aussi l'éternité de l'Amour; n'oubliaient pas de sentir sa ressemblance à la Mort...
 
 Elle le présenta chez elle... Il voulut ignorer [p. 17] le malaise de sa première visite: il voulut aimer ce petit appartement sombre, bas de plafond, ces petites gens, cette vie étroite... Pour elle, sa prison devenait du soleil. Elle ne pouvait souffrir qu'il n'y vînt pas souvent... Il acceptait, tranquille, ce besoin qu'elle avait de lui; savait comme il se liait par cette tranquillité.
 
-Elle gardait quelque coquetterie, quelque goût à sentir son pouvoir sur des hommes... aussi quelque secret, quelques fleurettes passées qu'elle ne lui disait pas... Doucement, sans rien demander, il obtenait qu'elle livrât toutes ces choses... Ainsi il lui enlevait son orgueil, la chose qui permettrait qu'elle se tînt encore droite s'il cessait de l'aimer; ainsi il ne lui laissait pas un coin d'âme à elle seule, s'insérait à toute sa conscience... « Songe, disait-elle tremblante, si tu venais me dire un jour qu'il faut que je me reprenne... » Il savait sa responsabilité. Il l'aimait.
+Elle gardait quelque coquetterie, quelque goût à sentir son pouvoir sur des hommes... & aussi quelque secret, quelques fleurettes passées qu'elle ne lui disait pas... Doucement, sans rien demander, il obtenait qu'elle livrât toutes ces choses... Ainsi il lui enlevait son orgueil, la chose qui permettrait qu'elle se tînt encore droite s'il cessait de l'aimer; ainsi il ne lui laissait pas un coin d'âme à elle seule, s'insérait à toute sa conscience... « Songe, disait-elle tremblante, si tu venais me dire un jour qu'il faut que je me reprenne... » Il savait sa responsabilité. Il l'aimait.
 
 Quelle virtuosité dans la fidélité! Quel art à se dénoncer ses moindres défections, ces
-[p. 18] petits vols faits à l'aimée, desquels on sait lâchement qu'elle ne pourra rien dire — faute d'analyse, faute de vocabulaire — dont on sait qu'elle souffre! Quel art à s'interdire le moindre plaisir de plaire!... Tous les hommes, toutes les femmes lui semblaient infidèles.
+[p. 18] petits vols faits à l'aimée, desquels on sait lâchement qu'elle ne pourra rien dire — faute d'analyse, faute de vocabulaire — & dont on sait qu'elle souffre! Quel art à s'interdire le moindre plaisir de plaire!... Tous les hommes, toutes les femmes lui semblaient infidèles.
 
 Il goûtait de devenir entièrement insensible à toutes les autres femmes. Il cultivait la mortelle absorption dans l'Unique.
 
@@ -88,28 +87,30 @@ Souvent elle déplorait qu'il fût si jeune — à peine deux ans de plus qu'ell
 
 Ainsi il s'abîmait dans la fidélité, dans la dépendance, dans l'indissoluble.
 
-L'été vint. Elle alla s'installer avec son petit garçon dans un village de la forêt de ***. Lui, à deux kilomètres, dépistant tous les siens... Le soir, au couvre-feu, il sortait sans bruit, traversait la forêt, venait s'asseoir sous bois; à un signal convenu, elle ouvrait sa fenêtre... Il retournait chez lui à la pointe du jour, dormait jusqu'au midi, dans un engourdissement qui était encore elle.
+L'été vint. Elle alla s'installer avec son petit garçon dans un village de la forêt de ***. Lui, à deux kilomètres, dépistant tous les siens... Le soir, au couvre-feu, il sortait sans bruit, traversait la forêt, venait s'asseoir sous bois; à un signal convenu, il s'approchait, elle ouvrait sa fenêtre... Il retournait chez lui à la pointe du jour, dormait jusqu'au midi, dans un engourdissement qui était encore elle.
 
-Ah! la première fois qu'il s'en vint la rejoindre! Comme il était joyeux — marchant par les grands chemins, sauvé des casinos des hôtels-palaces — de sentir que par elle il découvrait l'espace, le grand air, le grand ciel, sa force, sa jeunesse, sa volonté d'élan!
+Ah! la première fois qu'il s'en vint la rejoindre! Comme il était joyeux — marchant par les grands chemins, sauvé des casinos & des hôtels-palaces — de sentir que par elle il découvrait l'espace, le grand air, le grand ciel, sa force, sa jeunesse, sa volonté d'élan!
 
-[p. 20] Comme il était joyeux — s'encourant vers la femme dans la forêt puissante, grandie par le silence par l'obscurité — de sentir que par elle il découvrait en lui comme une conscience nouvelle, inconnue des salons, la conscience d'un amour lié à l'ordre du monde!... Et, une fois dans sa chambre, parcourant tout charmé cette petite chambre nue qu'elle avait transformée, qu'elle avait rendue vive avec des riens, — une étoffe sur une table, un éventail au mur, — comme il était joyeux de sentir que par elle il découvrait la femme, son art, son invention... Que pouvait-il savoir du génie de la femme, avec celles de son monde qui trouvaient tout fait?... — Combien dans cette seule nuit ils accrurent leur liaison! Ils se liaient par l'audace, par l'exception de leur acte, par son défi au monde. Ils se liaient par le silence par la solitude, moins toutefois que par la religion de ces choses; ils se liaient par le mystère, par la religion du mystère... Ils se liaient surtout par la religion du Lien.
+[p. 20] Comme il était joyeux — s'encourant vers la femme dans la forêt puissante, grandie par le silence & par l'obscurité — de sentir que par elle il découvrait en lui comme une conscience nouvelle, inconnue des salons, la conscience d'un amour lié à l'ordre du monde!... Et, une fois dans sa chambre, parcourant tout charmé cette petite chambre nue qu'elle avait transformée, qu'elle avait rendue vive avec des riens, — une étoffe sur une table, un éventail au mur, — comme il était joyeux de sentir que par elle il découvrait la femme, son art, son invention... Que pouvait-il savoir du génie de la femme, avec celles de son monde qui trouvaient tout tout fait?... — Combien dans cette seule nuit ils accrurent leur liaison! Ils se liaient par l'audace, par l'exception de leur acte, par son défi au monde. Ils se liaient par le silence & par la solitude, moins toutefois que par la religion de ces choses; ils se liaient par le mystère; par la religion du mystère... Ils se liaient surtout par la religion du Lien.
 
 Inquiète, elle le voyait s'éloigner au matin
 [p. 21] par le froid, par la pluie... Un soir, il vint deux heures en retard. Il s'était perdu. Un tas de bois qu'on avait déplacé au tournant d'un chemin. Il la trouva en transes... Il s'attachait à elle par l'inquiétude qu'il lui causait.
 
-Comme il savait sentir, vouloir sentir, cet attachement spécial qui conjoint les amants en face de la nature: sentir l'abolition de leur personne sociale, cet éternel rappel de leur dualité; sentir la vérité de leur mutuel attrait, libéré maintenant des stimulants de la ville; sentir à la fois la triste contingence de leur embrassement son éternité..., simple éclair de conscience de l'infini désir écrit tout autour d'eux.
+Comme il savait sentir, & vouloir le sentir, cet attachement spécial qui conjoint les amants en face de la nature: sentir l'abolition de leur personne sociale, cet éternel rappel de leur dualité; sentir la vérité de leur mutuel attrait, libéré maintenant des stimulants de la ville; & sentir à la fois la triste contingence de leur embrassement & son éternité..., simple éclair de conscience de l'infini désir écrit tout autour d'eux.
 
 Un jour — c'était peu de temps après leur arrivée — elle put s'échapper. Elle vint le rejoindre au bois... Ils s'assirent l'un près de l'autre sur un grand arbre mort, couché le long d'une route. Elle passa son bras au cou de son ami:
 
 — Chéri, dit-elle très douce, cette vie ne [p. 22] t'ennuie pas? Tout seul toute la journée!... Et cette petite chambre que tu as prise, là-bas, tu ne t'y déplais pas trop? Tout ça te change tellement... Tu passais tes étés dans des endroits mondains...
 
-— Je suis heureux... Le jour je ne suis pas seul. Je vis dans le souvenir dans l'attente... J'aime ma petite chambre ma vie simple... Et puis l'amour n'est fort que dans l'austérité.
+Il dit:
+
+— Je suis heureux... Le jour je ne suis pas seul. Je vis dans le souvenir & dans l'attente... J'aime ma petite chambre & ma vie simple... Et puis l'amour n'est fort que dans l'austérité.
 
 Elle adorait la date de leurs moindres bonheurs, gardait religieusement un bout d'enveloppe, une fleur cueillie ensemble. « Tu comprends ça, toi, disait-elle... Les autres hommes se moquent de nos enfantillages! » Il flétrissait ces hommes.
 
 Elle fut malade. De longs jours sans sortir. Obligée à mille soins, aux plus grands ménagements.
 
-Il venait le soir, quand tous l'avaient laissée, s'asseyait près de son lit, la consolait, la soignait, se regardait s'élever de l'amour [p. 23] au dévouement, goûtait une joie subtile fière d'oublier l'attraction de ce corps féminin pour lui porter secours, de poser par-dessus l'hostilité des sexes la communion de leurs misères. Souvent elle voulait qu'il s'étendît près d'elle, dormait dans ses bras... Et plus fort que jamais il s'attachait à elle par la vénération qu'il se regardait avoir pour sa fragilité, pour sa dormition; par l'âpre volupté qu'il savait éprouver à se priver d'elle pour elle.
+Il venait le soir, quand tous l'avaient laissée, s'asseyait près de son lit, la consolait, la soignait, se regardait s'élever de l'amour [p. 23] au dévouement, goûtait une joie subtile & fière d'oublier l'attraction de ce corps féminin pour lui porter secours, de poser par-dessus l'hostilité des sexes la communion de leurs misères. Souvent elle voulait qu'il s'étendît près d'elle, & dormait dans ses bras... Et plus fort que jamais il s'attachait à elle par la vénération qu'il se regardait avoir pour sa fragilité, pour sa dormition; par l'âpre volupté qu'il savait éprouver à se priver d'elle pour elle.
 
 Novembre. Ils étaient encore là. Il venait maintenant par le fleuve des feuilles mortes... Ils se serraient plus fort contre la mort de leur forêt.
 
@@ -122,32 +123,32 @@ Il se serrait près d'elle contre le doute... Quelle preuve resterait-il que cel
 
 Il se serrait près d'elle contre l'avenir, contre lui-même... Quelque chose lui disait que cela ne reviendrait pas. Qu'il ne le voudrait pas.
 
-Il fallut qu'il partît. Lente, elle ouvrit la fenêtre. Il sortit. S'éloigna. Il se retournait souvent, envoyant des baisers... Puis il marcha longtemps sans se retourner... Au moment de changer de route il se retourna encore. Elle était encore là, derrière le volet. Alors éperdument il s'encourut vers elle, l'embrassa follement, partit en courant, étouffant ses sanglots, sans se retourner.
+Il fallut qu'il partît. Lente, elle ouvrit la fenêtre. Il sortit. S'éloigna. Il se retournait souvent, envoyant des baisers... Puis il marcha longtemps sans se retourner... Au moment de changer de route il se retourna encore. Elle était encore là, derrière le volet. Alors éperdument il s'encourut vers elle, l'embrassa follement, & partit en courant, étouffant ses sanglots, sans se retourner.
 
 [p. 25] Ils rentrèrent à la ville. Il reprit son régime de l'hiver précédent: éloignement du monde, séjour seul ou à deux dans leur appartement, visites chez elle... Il sentait la monotonie de sa vie. Il l'aimait. Elle lui semblait un trait des grandes œuvres d'art. Et il était heureux du bonheur de Madeleine. Et il était fier de l'amour qu'il avait. Fier de sa gravité. De sa fidélité. Fier d'être nécessaire...
 
 [p. 29] Un matin, vers six heures, Félix s'éveilla. C'était Juin. Il songea au rendez-vous qu'il avait avec Madeleine dans la journée... Il songea que dans quelques jours elle allait partir pour la campagne, qu'il irait s'installer non loin d'elle, que le régime de l'été passé allait recommencer: la vie avec elle seule, plusieurs mois, loin du monde... Or, voilà que ces pensers ne lui apportaient point la joie qu'il en attendait. Mais un sentiment étrange. Un vague malaise. Qu'il ne comprenait pas. Qui persistait. Qui l'inquiétait... Tout à coup, foudroyante, l'idée de sa liaison
-[p. 30] l'étrangla d'une véritable angoisse, comme l'idée d'un emprisonnement total éternel. Il se dressa sur son lit, épouvanté. Aimait-il moins Madeleine? Cette vie lui pesait-elle?... Comme dans un éclair, il entrevit l'immensité d'un tel malheur il en repoussa l'idée, non sans percevoir que sa principale raison de la repousser c'est qu'elle était trop horrible... C'était fou! Est-ce qu'on cesse d'aimer comme ça? Brusquement? Sans raison? Allons! Il était toujours le même. Il était heureux... Maintenant il était calme... Tout à fait calme... Il allait sourire à l'image de son amie. Qui dormait encore. Qui allait s'éveiller. Qui allait, en s'éveillant, penser à leur rendez-vous... Et tout de suite il fut repris de son angoisse. Il venait de sentir une atroce dissonance entre l'élan de Madeleine vers ce rendez-vous la répugnance qu'il en avait.
+[p. 30] l'étrangla d'une véritable angoisse, comme l'idée d'un emprisonnement total & éternel. Il se dressa sur son lit, épouvanté. Aimait-il moins Madeleine? Cette vie lui pesait-elle?... Comme dans un éclair, il entrevit l'immensité d'un tel malheur & il en repoussa l'idée, non sans percevoir que sa principale raison de la repousser c'est qu'elle était trop horrible... C'était fou! Est-ce qu'on cesse d'aimer comme ça? Brusquement? Sans raison? Allons! Il était toujours le même. Il était heureux... Maintenant il était calme... Tout à fait calme... Il allait sourire à l'image de son amie. Qui dormait encore. Qui allait s'éveiller. Qui allait, en s'éveillant, penser à leur rendez-vous... Et tout de suite il fut repris de son angoisse. Il venait de sentir une atroce dissonance entre l'élan de Madeleine vers ce rendez-vous & la répugnance qu'il en avait.
 
-Alors il se leva, extrêmement agité, passa des vêtements qui lui tombaient sous la main, dans une semi-conscience qui lui faisait peur, sortit... Il allait droit devant lui, rapide, automatique, hagard, comme un homme qui sait qu'il vient de lui arriver un immense malheur, dont il n'a pas encore fait le décompte, qu'il [p. 31] faudra bien qu'il fasse... Oui, cette vie lui pesait, lui pesait depuis longtemps. Il ne réussissait plus à se le cacher. Ce qui venait de lui arriver c'était l'éclair d'un mal dont depuis plusieurs mois il souffrait sourdement sans vouloir se l'avouer... Mais ce qu'il sentait maintenant — avec quelle angoisse! — c'était l'impossibilité d'y rien changer, à cette vie, c'était l'immense réseau d'attaches savantes sûres dont il s'était lié, dont il s'était coupé tout pouvoir de se reprendre, tout droit de se reprendre, c'était l'entier besoin de lui qu'il s'était follement à créer chez cette femme, l'entière confiance, l'entière dépendance, la ruine de l'orgueil, le dégoût du monde, l'amour Éternel qu'il lui avait appris, qui ne prévoit plus le changement, cette atroce union des âmes qu'il lui versait depuis deux ans, dont elle ne pouvait plus se passer, qu'elle n'espérerait pas d'un autre homme... Et c'était le devoir de sourire dans cette geôle, d'y paraître heureux comme au premier jour... Et c'était cela pour toute la vie. Car jamais, jamais il n'oserait parler... Et il reprenait sa course folle, soit qu'il cherchât dans le mouvement une diversion à sa pensée, soit [p. 32] qu'il y trouvât un soulagement à l'incarcération qu'il sentait.
+Alors il se leva, extrêmement agité, passa des vêtements qui lui tombaient sous la main, dans une semi-conscience qui lui faisait peur, & sortit... Il allait droit devant lui, rapide, automatique, hagard, comme un homme qui sait qu'il vient de lui arriver un immense malheur, dont il n'a pas encore fait le décompte, qu'il [p. 31] faudra bien qu'il fasse... Oui, cette vie lui pesait, lui pesait depuis longtemps. Il ne réussissait plus à se le cacher. Ce qui venait de lui arriver c'était l'éclair d'un mal dont depuis plusieurs mois il souffrait sourdement sans vouloir se l'avouer... Mais ce qu'il sentait maintenant — & avec quelle angoisse! — c'était l'impossibilité d'y rien changer, à cette vie, c'était l'immense réseau d'attaches savantes & sûres dont il s'était lié, dont il s'était coupé tout pouvoir de se reprendre, tout droit de se reprendre, c'était l'entier besoin de lui qu'il s'était plu follement à créer chez cette femme, & l'entière confiance, & l'entière dépendance, & la ruine de l'orgueil, & le dégoût du monde, & l'amour Éternel qu'il lui avait appris, qui ne prévoit plus le changement, & cette atroce union des âmes qu'il lui versait depuis deux ans, dont elle ne pouvait plus se passer, qu'elle n'espérerait pas d'un autre homme... Et c'était le devoir de sourire dans cette geôle, d'y paraître heureux comme au premier jour... Et c'était cela pour toute la vie. Car jamais, jamais il n'oserait parler... Et il reprenait sa course folle, soit qu'il cherchât dans le mouvement une diversion à sa pensée, soit [p. 32] qu'il y trouvât un soulagement à l'incarcération qu'il sentait.
 
-Il allait droit devant lui... Et l'idée de prison grandissait, grandissait, se fécondait elle-même, devenait totale, unique. C'était ce rendez-vous tout à l'heure, c'était le dîner le lendemain chez elle, autre chose encore dans deux jours... Le recommencement la semaine d'après... Puis l'été. Près d'elle seule. Pour elle seule. Hypnotisé sur elle. Pour des mois... Et la nature qui solennise tout!... Et les soirs dans sa chambre! Le silence la nuit! L'amour déjà si lourd de la femme qu'on n'aime plus rendu mille fois plus lourd, rendu tout à fait lourd, tout à fait éternel, par le silence par la nuit! La liaison absolue! C'était trop. Il trouverait quelque chose. Il n'irait pas. Puis il songeait aux robes qu'elle s'était faites. Pour l'été. Pour lui. Qu'elle lui avait montrées. Si contente... Il irait! Il savait bien qu'il irait!... Et plus intensément il marchait, il marchait, comme s'il espérait d'user par le mouvement sa puissance d'inquiétude...
+Il allait droit devant lui... Et l'idée de prison grandissait, grandissait, se fécondait elle-même, devenait totale, unique. C'était ce rendez-vous tout à l'heure, c'était le dîner le lendemain chez elle, autre chose dans deux jours... Le recommencement la semaine d'après... Puis l'été. Près d'elle seule. Pour elle seule. Hypnotisé sur elle. Pour des mois... Et la nature qui solennise tout!... Et les soirs dans sa chambre! Le silence & la nuit! L'amour déjà si lourd de la femme qu'on n'aime plus rendu mille fois plus lourd, rendu tout à fait lourd, tout à fait éternel, par le silence & par la nuit! La liaison absolue! C'était trop. Il trouverait quelque chose. Il n'irait pas. Puis il songeait aux robes qu'elle s'était faites. Pour l'été. Pour lui. Qu'elle lui avait montrées. Si contente... Il irait! Il savait bien qu'il irait!... Et plus intensément il marchait, il marchait, comme s'il espérait d'user par le mouvement sa puissance d'inquiétude...
 
 Il allait droit devant lui... Un moment, épuisé, il tomba sur un banc. Comme il avait [p. 33] moins de force pour souffrir, les choses lui parurent supportables. Il se ferait à cette vie!... Puis, soudain, il évoquait Madeleine qui s'habillait, qui se coiffait, heureuse, légère, confiante... Et l'immobilité lui redevenait intolérable.
 
-Il allait droit devant lui... De temps en temps le reprenaient des accès de rassurement... Tout cela était fou! Il l'aimait comme avant!... Est-ce qu'il n'y avait pas mille raisons qu'on l'aimât?... Mais il savait bien la vanité de sa croyance. Et son cramponnement à son amour lui disait assez qu'il lui échappait. Et il semblait qu'il lui échappait davantage, de minute en minute... Ah! l'atroce, l'atroce chose, disait-il plus tard (car jamais il n'oublia cette matinée), de sentir que votre cœur se vide, là, devant vous, que vous n'y pouvez rien.
+Il allait droit devant lui... De temps en temps le reprenaient des accès de rassurement... Tout cela était fou! Il l'aimait comme avant!... Est-ce qu'il n'y avait pas mille raisons qu'on l'aimât?... Mais il savait bien la vanité de sa croyance. Et son cramponnement à son amour lui disait assez qu'il lui échappait. Et il semblait qu'il lui échappait davantage, de minute en minute... Ah! l'atroce, l'atroce chose, disait-il plus tard (car jamais il n'oublia cette matinée), de sentir que votre cœur se vide, là, devant vous, & que vous n'y pouvez rien.
 
-Il allait droit devant lui. Dix heures. Dans quatre heures il reverrait Madeleine. Jamais il n'avait été aussi impatient, aussi avide de la revoir. C'était, se disait-il, parce qu'il pensait que dès qu'il la reverrait il sentirait qu'il l'aimait comme avant, que son cauchemar serait fini... Sa vraie raison — il ne devait [p. 34] le reconnaître que plus tard — c'est qu'il sentait vaguement que malgré lui la diminution de son amour transparaîtrait un peu aux yeux de son amie, qu'il éprouverait tout de suite un certain soulagement de déjà mentir moins.
+Il allait droit devant lui. Dix heures. Dans quatre heures il reverrait Madeleine. Jamais il n'avait été aussi impatient, aussi avide de la revoir. C'était, se disait-il, parce qu'il pensait que dès qu'il la reverrait il sentirait qu'il l'aimait comme avant, que son cauchemar serait fini... Sa vraie raison — il ne devait [p. 34] le reconnaître que plus tard — c'est qu'il sentait vaguement que malgré lui la diminution de son amour transparaîtrait un peu aux yeux de son amie, & qu'il éprouverait tout de suite un certain soulagement de déjà mentir moins.
 
 Il arriva dans une affreuse campagne, s'échoua au bord d'une route... Il souhaitait de mourir. Il éviterait ainsi ce qu'il y avait pour lui de plus horrible dans la mort: c'est qu'elle pouvait venir un jour qu'il serait heureux... Un jour qu'il serait heureux!... Il croyait donc encore qu'un jour il serait heureux?... Il frémissait de sentir comme il était habitué à l'idée de bonheur.
 
-Il songeait aux hommes qu'il connaissait... Il les entendait dire, avec les hommes de tous les temps: « En voilà des histoires! Vous ne l'aimez plus? Lâchez-la. »... Et de nouvelles détresses lui venaient: la certitude qu'il serait solitaire dans sa misère, qu'il n'en pourrait parler à personne; l'idée qu'il était comme une curiosité dans la douleur.
+Il songeait aux hommes qu'il connaissait... Il les entendait dire, avec les hommes de tous les temps: « En voilà des histoires! Vous ne l'aimez plus? Lâchez-la. »... Et de nouvelles détresses lui venaient: la certitude qu'il serait solitaire dans sa misère, qu'il n'en pourrait parler à personne; & l'idée qu'il était comme une curiosité dans la douleur.
 
 Et il se répétait: « Pourquoi ne l'aimé-je [p. 35] plus? Pourquoi ne l'aimé-je plus?... » Mais il sentait bien la puérilité de sa stupeur, de sa croyance à un « mystère qu'il y avait des raisons pour qu'il ne l'aimât plus: pas très subtiles; qu'il les trouverait bien s'il osait les chercher.
 
 Il rentra. À table, il ne touchait à rien. Il vit l'étonnement des siens, des serviteurs. Il comprit qu'un supplice de plus l'attendait, l'effort de leur masquer sa peine... Il les haïssait de leur sollicitude: elle lui était un miroir de son malheur.
 
-Deux heures. Effondré sur son divan, las comme s'il veillait depuis dix jours, gêné par cet ameublement, il attendait Madeleine. Elle entra, joyeuse. Il la prit dans ses bras, d'une étreinte éperdue, faite de la conscience obscure du mal qu'il devait lui faire. Elle en eut un vague étonnement, d'une seconde... Elle le trouvait pâle, l'air si fatigué!... Il trouva des raisons. Elle s'assit près de lui, lui conta sa vie depuis deux jours, ses ennuis, [p. 36] ses joies, ses moindres pensées. Il l'écoutait, la main à sa taille, les yeux dans ses yeux, ivre de tendresse pour les confidences de cette femme, résolu à tout souffrir plutôt que de lui manquer... Aimante & douce, elle voulut se donner plus. Il l'aidait à se défaire, l'enveloppant de caresses ardentes & pieuses... Puis il la prit, rageusement, gloutonnement, dans la volonté sombre de se prouver qu'il avait besoin d'elle.
+Deux heures. Effondré sur leur divan, las comme s'il veillait depuis dix jours, gêné par cet ameublement, il attendait Madeleine. Elle entra, joyeuse. Il la prit dans ses bras, d'une étreinte éperdue, faite de la conscience obscure du mal qu'il devait lui faire. Elle en eut un vague étonnement, d'une seconde... Elle le trouvait pâle, l'air si fatigué!... Il trouva des raisons. Elle s'assit près de lui, lui conta sa vie depuis deux jours, ses ennuis, [p. 36] ses joies, ses moindres pensées. Il l'écoutait, la main à sa taille, les yeux dans ses yeux, ivre de tendresse pour les confidences de cette femme, résolu à tout souffrir plutôt que de lui manquer... Aimante & douce, elle voulut se donner plus. Il l'aidait à se défaire, l'enveloppant de caresses ardentes & pieuses... Puis il la prit, rageusement, gloutonnement, dans la volonté sombre de se prouver qu'il avait besoin d'elle.
 
 Jamais il ne l'avait prise aussi passionnément. Cependant, elle le regardait gravement, &. pour la première fois depuis qu'elle le connaissait, elle lui dit:
 
@@ -227,7 +228,7 @@ Il la voyait rivée à sa table de famille, obligée à se tenir, à dire des ch
 
 Et il voyait l'amaigrissement de Madeleine, sa pâleur grandissante, sa pauvre face creusée, diminuée, exténuée. Et ces images, qui eussent détaché un cœur fort, jaloux de rester fort, attachaient celui-là par l'horrible besoin qu'il avait de s'affaiblir. Il venait s'y dissoudre aux larmes les plus chères. Et la seule image de
 
-Nietzsche.
+[footnote: (1) Nietzsche.]
 
 [p. 48] Madeleine, — hors même de son chagrin, — de son regard d'enfant, de sa douce figure, de sa douce faillure, le faisait défaillir: ce pauvre cœur béant ne pouvait même plus supporter sans s'épandre l'idée de la douceur & de l'ingénuité.
 
@@ -237,7 +238,7 @@ Et c'était sa douceur, sa discrétion dans son supplice... Si seulement elle av
 
 Et il l'évoquait le soir, après dîner, seule dans son petit salon avec son petit garçon, retenant ses larmes devant cet enfant... Et [p. 49] l'enfant la regardait, étonné qu'elle pût avoir de la peine; comme lui; & l'en respectant moins... Oh! l'impiété de forcer à pleurer ceux qui doivent rester grands... Honte, disait-il, à ceux qui ont humilié les mères!...
 
-Et il la voyait dans la nuit, assise dans son lit, mortellement pensive... Ah! cette misère spéciale, la misère de la femme qui se sent moins aimée, de l'être emprisonné qui se dit: « Où est-il? Que fait-il? Que pense-t-il? Que sera-t-il demain? qui sait son impuissance & qui songe: « ce Qu'y puis-je, s'il veut me quitter? » — le cauchemar de la femme: la liberté de l'amant —. Et la nuit qui lui dit, dans sa solennité, l'éternel agrippement des femmes de tous les temps au même rêve qu'elles-mêmes & leur éternel naufrage; & la naissance du jour qui ramène avec elle l'idée de la vie plate, éternellement plate, & que n'éclairera plus aucun rayon d'amour... avec quelle précision il sentait tout cela! Et tant d'autres douleurs spécialement féminines: la dévastation qu'est la ruine de l'amour; la nausée du retour à la raison, à l'indépendance, à la propriété du cœur; & l'image de l'amant qui apparaît [p. 50] charmant, unique, irremplaçable, à mesure qu'il s'éloigne; & la condamnation à vivre dans ces lieux où tout parle de lui, auprès de gens qui prononceront son nom... avec quelle précision il sentait tout cela!
+Et il la voyait dans la nuit, assise dans son lit, mortellement pensive... Ah! cette misère spéciale, la misère de la femme qui se sent moins aimée, de l'être emprisonné qui se dit: « Où est-il? Que fait-il? Que pense-t-il? Que sera-t-il demain? qui sait son impuissance & qui songe: « ce Qu'y puis-je, s'il veut me quitter? » — le cauchemar de la femme: la liberté de l'amant —. Et la nuit qui lui dit, dans sa solennité, l'éternel agrippement des femmes de tous les temps au même rêve qu'elle-même & leur éternel naufrage; & la naissance du jour qui ramène avec elle l'idée de la vie plate, éternellement plate, & que n'éclairera plus aucun rayon d'amour... avec quelle précision il sentait tout cela! Et tant d'autres douleurs spécialement féminines: la dévastation qu'est la ruine de l'amour; la nausée du retour à la raison, à l'indépendance, à la propriété du cœur; & l'image de l'amant qui apparaît [p. 50] charmant, unique, irremplaçable, à mesure qu'il s'éloigne; & la condamnation à vivre dans ces lieux où tout parle de lui, auprès de gens qui prononceront son nom... avec quelle précision il sentait tout cela!
 
 Et il allait haletant, dément de compassion, ne pensant qu'à cette femme, ne sentant que par elle, se substituant à elle, dans un vrai état d'altruisme, d'altération du moi, d'altérité du moi. D'aliénation sentimentale... Et il songeait à ceux qui ont raillé ces choses: « On a toujours assez de force pour supporter les maux d'autrui. » L'imbécile! comme si la compassion n'était pas justement que les maux d'autrui deviennent les vôtres. Et à ce « psychologue » — dramaturge d'« amour » — qui détient & qui peint les souffrances de l'homme trop aimé. Infatué stupide! qui n'a vu que l'irritation, qui n'a pas vu la compassion... Parfois il s'asseyait, les deux mains sur son cœur comme pour en arrêter la désaffectation. Et il soupirait: « Est-ce que je n'échapperai pas à cette pitié? Est-ce que je ne retrouverai pas la conscience de moi, de moi seul, de moi tout seul? Est-ce que toujours elle s'empoisonnera de la conscience d'une [p. 51] autre? » Et il songeait à ceux qui ont prêché la pitié... Les maudits! Les maudits! Ils ne l'ont pas sentie!
 
@@ -275,7 +276,7 @@ Il s'appliquait maintenant à ne plus remarquer nombre de menus désirs qu'elle 
 
 En sortant de chez eux, s'il faisait déjà nuit, il la reconduisait. Ils arrêtaient la voiture à distance de chez elle... Autrefois elle quittait tout de suite, emportant du bonheur à caresser dans sa prison. Maintenant elle hésitait à regagner cette maison, où avec le désert l'attendait sa pensée. Elle s'attardait, la
 
-(I) Dante, /« /. XX, 30.
+[footnote: (1) Dante, *Inf.* XX, 30.]
 
  [p. 59] main dans sa main... Et il la sentait là, dans l'ombre, silencieuse & rétive, dans cette rétivité tragique de la femme devant son intérieur, pareille à celle du chien devant le fourgon ou de l'agneau devant l'abattoir; il la sentait qui se serrait près de lui, certaine qu'elle l'accablait, qu'elle l'obsédait, qu'il la rejetterait, bientôt, qu'elle souffrirait d'autant qu'elle se serrait plus fort, & se serrant tout de même... Cependant il pensait: « Dans cinq minutes je serai libre, je lirai des journaux... Je peux bien supporter... » Et elle le devinait, sa patience raisonnée; elle la pressentait, sa délivrance dans un instant. Elle voulait la retarder... Cependant l'heure venait. Elle soupirait: « Allons! il faut rentrer. »... Et, tout le soir, il l'évoquait regagnant son triste logis, se retournant vers lui, & lui qui lui souriait, d'un sourire emprunté, à la vitre de cette voiture qui enfin l'emportait...
 
@@ -401,13 +402,11 @@ Il lui semblait qu'un temps, qu'une distance hors du nombre venaient s'allonger 
 
 Il grelottait d'indépendance.
 
-[p. 84] Le sixième jour commençait.
-Il finissait.
+[p. 84] Le sixième jour commençait. Il finissait.
 
 Elle n'écrivait pas.
 
-Son silence était formidable; plus bouleversant que toutes ses plaintes. C'était clair: une fois seule, elle avait osé regarder les choses en face, elle avait fini par s'avouer qu'elle n'était plus aimée, elle avait résolu de se reprendre... Il voyait le rictus de la résolution... Il voyait la femme sombrement appliquée à rentrer son élan, à réduire son amour, à l'étouffer lentement...; sa sourde indignation d'avoir à ne plus aimer; son ricanement funèbre à l'adresse de l'amour, des serments de l'amour; & l'affreux engagement de ne plus croire à rien; et la haine taciturne... Il voyait tout cela. En même temps il était comme souffleté par ce silence: il lui semblait qu'elle lui jetait sa liberté à la figure.
-Il attendit encore un jour. Puis il partit. Il voulait la revoir. Il voulait savoir... Il voulait d'abord savoir ce qu'elle était toute seule,
+Son silence était formidable; plus bouleversant que toutes ses plaintes. C'était clair: une fois seule, elle avait osé regarder les choses en face, elle avait fini par s'avouer qu'elle n'était plus aimée, elle avait résolu de se reprendre... Il voyait le rictus de la résolution... Il voyait la femme sombrement appliquée à rentrer son élan, à réduire son amour, à l'étouffer lentement...; sa sourde indignation d'avoir à ne plus aimer; son ricanement funèbre à l'adresse de l'amour, des serments de l'amour; & l'affreux engagement de ne plus croire à rien; et la haine taciturne... Il voyait tout cela. En même temps il était comme souffleté par ce silence: il lui semblait qu'elle lui jetait sa liberté à la figure. Il attendit encore un jour. Puis il partit. Il voulait la revoir. Il voulait savoir... Il voulait d'abord savoir ce qu'elle était toute seule,
 
 [p. 85] quand il n'était pas: là la voir sans qu'elle le sût.
 
@@ -441,89 +440,14 @@ Et il s'hypnotisait sur cette vérité: « La pitié c'est la mort. La pitié c'
 
 Il se cabra longtemps devant la réponse, qui était là, devant lui, logique, fulgurante, implacable... Il se cabra longtemps... Puis il y vint, lentement, comme un enfant qui monte à la condition d'homme, dans la gravité simple d'une ordination...
 
-Alors... il serait dur... Ces drames, ces détresses, ces êtres murés vifs à la vie d'intérieur, ces femmes crucifiées sur le lit conjugal, qui détournent leurs lèvres du maître qui les prend,... il passerait près de tout cela, sans un mot, sans un regard... Et elles l'appelleraient, elles lui tendraient les mains, devinant qu'il comprend, que sa dureté est feinte...; & le monde lui ferait honte — qu'il est sec! [p. 92] qu'il est dur! quelle vilaine nature! — Il laisserait dire & croire. Il passerait sans un mot, il
-passerait sans un regard... Et il irait vers les
-forts, vers les hommes, vers ceux qui pensent,
-vers ceux qui créent, vers ceux qui ne vous
-attendent jamais... Et peut-être qu'un jour il
-serait assez fort pour oser regarder ces
-malheureux en face & leur porter secours...
-Mais son cœur se brisait de ne pas s'attendrir.
-Car il était né tendre; &, pleurant dans la
-nuit, il répétait: « Ils ont dit les larmes de la
-pitié. Mais qui dira les larmes de ceux-là qui
-étouffèrent leur pitié pour devenir durs... »
+Alors... il serait dur... Ces drames, ces détresses, ces êtres murés vifs à la vie d'intérieur, ces femmes crucifiées sur le lit conjugal, qui détournent leurs lèvres du maître qui les prend,... il passerait près de tout cela, sans un mot, sans un regard... Et elles l'appelleraient, elles lui tendraient les mains, devinant qu'il comprend, que sa dureté est feinte...; & le monde lui ferait honte — qu'il est sec! [p. 92] qu'il est dur! quelle vilaine nature! — Il laisserait dire & croire. Il passerait sans un mot, il passerait sans un regard... Et il irait vers les forts, vers les hommes, vers ceux qui pensent, vers ceux qui créent, vers ceux qui ne vous attendent jamais... Et peut-être qu'un jour il serait assez fort pour oser regarder ces malheureux en face & leur porter secours... Mais son cœur se brisait de ne pas s'attendrir. Car il était né tendre; &, pleurant dans la nuit, il répétait: « Ils ont dit les larmes de la pitié. Mais qui dira les larmes de ceux-là qui étouffèrent leur pitié pour devenir durs... »
 
-Mais du moins sa dureté était une chose
-achetée, payée de la douleur d'une pitié
-malheureuse... C'était une dureté triste,
-silencieuse, résignée... Il voulait en souffrir,
-comme par respect pour ceux qu'il ne secourrait pas. Et de son calvaire il criait aux
-apôtres de la dureté heureuse: « Honte,
-mille fois honte à ceux qui sont durs joyeusement. »
+Mais du moins sa dureté était une chose achetée, payée de la douleur d'une pitié malheureuse... C'était une dureté triste, silencieuse, résignée... Il voulait en souffrir, comme par respect pour ceux qu'il ne secourrait pas. Et de son calvaire il criait aux apôtres de la dureté heureuse: « Honte, mille fois honte à ceux qui sont durs joyeusement. »
 
-Il resta là longtemps, dans une muette prière au pied de ce dieu dur; qui avait fait
-les forts; les maîtres; les vrais maîtres; qui
-surent dompter leurs larmes pour comprendre
-leurs larmes... Il resta là longtemps... Le jour
-parut. Il éclairait la rue où habitait Madeleine,
-la petite maison où elle dormait... Et la rue
-lui parut presque semblable aux autres... Et
-la petite maison lui parut moins distincte...
-Alors il comprit que pendant cette nuit le
-contour de son amour s'était évanoui en des
-lignes éternelles. Alors il défaillit, &, désespérément, il étendit les bras comme s'il
-voulait retenir entre ses mains tremblantes
-ces contingences chéries qui avaient été sa
-vie, ses larmes, sa jeunesse... Et ses bras
-retombèrent... Et ce fut la dernière convulsion d'un amour expirant... Il quitta son
-banc. Il descendit.
+Il resta là longtemps, dans une muette [p. 93] prière au pied de ce dieu dur; qui avait fait les forts; les maîtres; les vrais maîtres; qui surent dompter leurs larmes pour comprendre leurs larmes... Il resta là longtemps... Le jour parut. Il éclairait la rue où habitait Madeleine, la petite maison où elle dormait... Et la rue lui parut presque semblable aux autres... Et la petite maison lui parut moins distincte... Alors il comprit que pendant cette nuit le contour de son amour s'était évanoui en des lignes éternelles. Alors il défaillit, &, désespérément, il étendit les bras comme s'il voulait retenir entre ses mains tremblantes ces contingences chéries qui avaient été sa vie, ses larmes, sa jeunesse... Et ses bras retombèrent... Et ce fut la dernière convulsion d'un amour expirant... Il quitta son banc. Il descendit.
 
-*Nous avons donné le bon à tirer après corrections*
-*pour deux mille exemplaires de ce neuvième cahier*
-*et pour quatorze exemplaires sur whatman le mardi*
-avril 1911.
+*Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce neuvième cahier et pour quatorze exemplaires sur whatman le mardi 25 avril 1911.*
 
-Le gérant : CHARLES PÉGUY
+Le gérant: Charles Péguy
 
-Ce cahier a été composé et tiré par des ouvriers syndiqués
-JULIEN CRÉMIEU, imprimeur, 13 et 15, rue Pierre-Dupont, Suresnes. — 5688
-
-Dans les dix-neuf cahiers de leur septième série,
-année scolaire 1905-1906, nos cahiers ont publié:
-
-— CHARLES PÉGUY, — petit index alphabé-
-
-tique du catalogue analytique sommaire et table
-analytique très sommaire de la sixième série
-— CHARLES PÉGUY, — de la grippe et la guerre
-VII-3. — CHARLES PÉGUY, — notre patrie
-— RAOUL ALLIER, — courrier de Russie
-ÉTIENNE AVENARD, — 22 juillet, un nouveau style. 4 »
-VII-8. — CHARLES PÉGUY, — les suppliants.
-FRANÇOIS PORCHÉ, — louis de Gonzague
-VII-9. — ANDRÉ SUARÈS, — vous riez...
-l'enseignement supérieur en France. 3
-— JÉRÔME et JEAN THARAUD, — les frères
-— FERDINAND LOT, — courrier de Russie
-— FERDINAND LOT, — de la situation faite »
-à l'enseignement supérieur en France. 2
-— FÉLICIEN CHALLAYE, — Le Congo français
-— GEORGES PICQUART, — courrier de Russie »
-CHARLES PÉGUY, — de la situation faite à la défense mili-
-VII-17. — les cahiers d'Arnold Scherer
-— PIERRE MILLE, FÉLICIEN CHALLAYE, — les
-VII-19. — JEAN SCHLUMBERGER, — Heureux qui
-comme Ulysse...
-VII-20. — ROMAIN ROLLAND, — *vies des hommes*
-*illustres*, la vie de Michel-Ange, — la suite. SPUSCH
-VII-21. — EMILE MOSELLY, — les retours, — les
-haleurs, le soldat
-
-*Voir en fin des autres cahiers les conditions et le*
-*prix de l'abonnement.*
-
-Nous mettons le présent cahier dans le commerce;
-neuvième cahier de la douzième série; cahier de
-96 pages; grand jésus; nous le vendons
-deux francs.
+Ce cahier a été composé et tiré par des ouvriers syndiqués. Julien Crémieu, imprimeur, 13 et 15, rue Pierre-Dupont, Suresnes. — 5688
