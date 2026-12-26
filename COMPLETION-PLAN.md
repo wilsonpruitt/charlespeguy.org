@@ -307,5 +307,5 @@ The Boutique des Cahiers, 8 rue de la Sorbonne, as the front door: the green sho
 - [x] s07-c05 *Courrier de Russie*: French proofread against scans 18-37, complete English (37 paragraphs each). Nothing blocked.
 - [x] s04-c01 *L'affaire Crainquebille*: French proofread against scans 10-85 (chapter openings and lost lines restored), complete English (215 paragraphs each). Nothing blocked.
 - [x] s04-c05 *Textes et commentaires: Émile Zola*
-- [ ] s09-c01 *De la situation faite au parti intellectuel... gloire temporelle*
+- [x] s09-c01 *De la situation faite au parti intellectuel... gloire temporelle*: French rebuilt from Wikisource and read against scans 14-150, English corrected throughout (260 paragraphs each). Nothing blocked.
 - [ ] s07-c05 *Le 22 janvier* (Avenard)
