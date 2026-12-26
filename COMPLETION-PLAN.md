@@ -289,3 +289,9 @@ zero · build passes · deployed · memory updated.
 Realistic: **FR+EN complete online in 4–6 weeks of calendar** at ~1–2
 sessions/week, dominated by QA and Wilson's read-throughs, not by
 translation throughput. API spend ≈ $100–150 total.
+
+## Redesign idea (Wilson, 2026-12-26): AFTER the Vuillaume cahiers; not started, not approved to build
+The Boutique des Cahiers, 8 rue de la Sorbonne, as the front door: the green shopfront (Wilson's own 2022 photo is the reference), then the shelves inside with the cahiers as volumes; click one, pull it down, open it and page through the scan like a book. Wilson saw a hyper-realistic version of this on Twitter (link wanted).
+- The photo shows two children: use it as reference only, do not put it in the repo or on the site.
+- Every cahier page keeps its plain address and text (search, phones, screen readers); the shop is a way in, not a replacement.
+- The social-preview image waits for this.
