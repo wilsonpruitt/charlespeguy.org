@@ -6,7 +6,7 @@ title: La médaille
 author: antonin-lavergne
 isAvertissement: false
 translationDate: "2026-12-26"
-translationNotes: "Sections translated by claude-opus-5-6, 2026-12-26; not yet reviewed."
+translationNotes: "Sections translated by claude-opus-5-6, 2026-12-26; structure checked page by page against the French, and a sample of pages read side by side."
 wordCount: 27899
 ---
 
@@ -372,19 +372,19 @@ He dares not tear the bands, seized with fear and trembling like, around him, th
 
 It is the first time that such a thing has happened to him. Never, in his long career, has he received any missive from the academy inspectorate. All the administrative letters reach him through the primary inspector of Lodève, his immediate chief. For them to write to him thus directly, it must then be a matter of something very grave?
 
-Full of apprehension, M. Bastoul remains planted in the very middle of his garden so tranquil, so fresh, so fragrant. He turns and turns again the untoward paper. On a corner of the gray band, which he cannot bring himself to break, blaze these words: the Academy Inspector, then, beneath, an illegible signature.
+Full of apprehension, M. Bastoul remains planted in the very middle of his garden so tranquil, so fresh, so fragrant. He turns and turns again the untoward paper. On a corner of the gray band, which he cannot bring himself to break, blaze these words: the *Inspecteur d'Académie*, then, beneath, an illegible signature.
 
 [p. 45] Finally, with a nervous hand, he breaks the band, unfolds the paper and reads, more and more agitated:
 
 Monsieur l'Instituteur,
 
-You are requested to present yourself on Thursday morning, between nine and eleven o'clock, in the office of the Academy Inspector, for a very urgent communication.
+You are requested to present yourself on Thursday morning, between nine and eleven o'clock, in the office of the *Inspecteur d'Académie*, for a very urgent communication.
 
 And, beneath the same illegible signature, flanked by a stamp in blue ink, this address:
 
 To M. Bastoul, schoolmaster at Sallèles.
 
-That is all. No mistake. It is indeed he who is being summoned for the next day. And this question suddenly arises: what do they want of him? what then has the academy inspector to communicate to him?
+That is all. No mistake. It is indeed he who is being summoned for the next day. And this question suddenly arises: what do they want of him? what then has the *inspecteur d'académie* to communicate to him?
 
 He rereads these cold, enigmatic lines. What do they hide? Motionless, his heart tight, his gaze clouded, he forgets his breakfast over it, he forgets his class over it, where his pupils are noisily fidgeting and squalling, he forgets over it his flowers, his shrubs, his bees, everything in short... His hypnotized eyes see only this scrap of paper whose scrawl conceals a secret, this paper which rustles faintly in the ruffling breeze.
 
@@ -410,11 +410,11 @@ She is now shaking her husband by the arm:
 
 — Just listen to that!... what a racket they are making, those devils of children!... What is this paper that you are looking at with a flabbergasted air?...
 
-— It is the academy inspector who sends me word to go tomorrow without fail to Montpellier.
+— It is the *inspecteur d'académie* who sends me word to go tomorrow without fail to Montpellier.
 
 — But he is at Lodève, your inspector!...
 
-— Not the primary inspector, I tell you: the academy inspector!
+— Not the primary inspector, I tell you: the *inspecteur d'académie*!
 
 — Ah! do I know anything about it, about all those people!... And so, what does he want of you, that one?...
 
@@ -422,7 +422,7 @@ She is now shaking her husband by the arm:
 
 [p. 48] — Is it allowed, Jesus! to disturb people without telling them why!... A fine bird, that inspector!
 
-— Oh! oh! you know, he is the great chief, that one, and it is rare for an academy inspector to call in like this a little village schoolmaster like me... It must be something very grave... someone who wants to do me harm... it is perhaps to move me...
+— Oh! oh! you know, he is the great chief, that one, and it is rare for an *inspecteur d'académie* to call in like this a little village schoolmaster like me... It must be something very grave... someone who wants to do me harm... it is perhaps to move me...
 
 — Leave Sallèles!... Ah! that, no, never! — cried little Madame Bastoul in protest, raising her arms and taking fright, in her turn, before the dejected look of her husband.
 
@@ -466,7 +466,7 @@ M. Bastoul, disconcerted and fuming, all at once plants his eyes in the mayor's 
 
 — Nor do I, monsieur Bastoul... In any case, I shall give you [p. 52] an errand to a furniture dealer...
 
-This is said without any embarrassment. As the conversation goes on, the schoolmaster perceives that Froucandou does not know very well what the inspecteur d'académie is: — like madame Bastoul, he almost confuses him with the primary inspector...
+This is said without any embarrassment. As the conversation goes on, the schoolmaster perceives that Froucandou does not know very well what the *inspecteur d'académie* is: — like madame Bastoul, he almost confuses him with the primary inspector...
 
 * * *
 
@@ -496,7 +496,7 @@ After having given himself up to this severe examination, exaggerating his wrong
 
 — It is my fault, my most grievous fault...
 
-No more doubt: he had too often laid himself open to criticism. Nothing surprising if captious and malevolent people had called, in an underhand way, by an anonymous letter, the attention of the inspecteur d'académie to this schoolmaster who was taking things altogether too easily.
+No more doubt: he had too often laid himself open to criticism. Nothing surprising if captious and malevolent people had called, in an underhand way, by an anonymous letter, the attention of the *inspecteur d'académie* to this schoolmaster who was taking things altogether too easily.
 
 M. Bastoul felt very unhappy. What would he say? What crushing charges against him and what shame! His eyes grew moist. Yes, he was guilty, very guilty...
 
@@ -504,7 +504,7 @@ M. Bastoul felt very unhappy. What would he say? What crushing charges against h
 
 That is why, in the evening, after the setting of the sun, — a delicious evening nonetheless, and delicate, and transparent, and ambered by the dying gleams and the reflections of a golden twilight, — M. Bastoul dawdled about in his garden, a watering can in his hand. The body acted alone, without relish and without pleasure; the soul was absent: it was rolling through the most crackbrained hypotheses, riding astride the most outlandish imaginings, sinking into the shifting mire of suspicions and returning for an instant from these frantic courses only to seek beneath the commonplace handwriting of the letter of summons a certainty that slipped away without end...
 
-It was the same all through the night. The idea that, in a few hours, he would appear before the inspecteur d'académie, a sovereign and implacable judge, that at [p. 57] his age he was going to receive a reprimand, be sharply scolded, "soaped down" hard, threw poor M. Bastoul into a fever. Among the humble, great is the fear of the chief whom they see but rarely and of whom, because of the mirage of distance, they make a sort of inexorable god, revealing himself only to brandish his thunder and strike without pity.
+It was the same all through the night. The idea that, in a few hours, he would appear before the *inspecteur d'académie*, a sovereign and implacable judge, that at [p. 57] his age he was going to receive a reprimand, be sharply scolded, "soaped down" hard, threw poor M. Bastoul into a fever. Among the humble, great is the fear of the chief whom they see but rarely and of whom, because of the mirage of distance, they make a sort of inexorable god, revealing himself only to brandish his thunder and strike without pity.
 
 M. Bastoul tossed and turned so well in his bed that his wife, irritated, for she, for her part, had resigned herself to the thing, set about snubbing him in fine fashion.
 
@@ -532,11 +532,11 @@ On leaving the Montpellier station, neither the fine avenues and squares that he
 
 What do they want with him?...
 
-A few seconds more and, the street climbed, he will be before the mansion of the prefecture. He wants to gain time; he pretends to take an interest in the engravings, in the fabrics, in the jewels that adorn the shop windows. Do what he may, his mind goes up there, his eyes turn toward that monument of which one corner appears at the end of the street, beyond the market hall, swarming with buyers at this moment; soon, severe and cold, the inspecteur d'académie will fix hard eyes upon him, will reproach him sharply and will perhaps impose a transfer on him.
+A few seconds more and, the street climbed, he will be before the mansion of the prefecture. He wants to gain time; he pretends to take an interest in the engravings, in the fabrics, in the jewels that adorn the shop windows. Do what he may, his mind goes up there, his eyes turn toward that monument of which one corner appears at the end of the street, beyond the market hall, swarming with buyers at this moment; soon, severe and cold, the *inspecteur d'académie* will fix hard eyes upon him, will reproach him sharply and will perhaps impose a transfer on him.
 
 Nine o'clock... half past nine... He must make up his mind.
 
-Here he is in the corridor that serves as an antechamber. Some [p. 60] schoolmasters, some teachers are there, chatting, arguing and laughing. The inspecteur d'académie has not arrived. Very ill at ease, M. Bastoul slips into a corner; his eyes blurred, his heart beating fit to burst, he affects to read the notices whose letters are dancing a frantic saraband. What is going to happen. This sharp question stabs his brain, without respite. At last he casts a discreet, fearful glance around him. Most of those who surround him are young; they are calm, come to solicit a promotion, a desired post, converse, on familiar terms, with the clerks of the *académie* who come in or go out.
+Here he is in the corridor that serves as an antechamber. Some [p. 60] schoolmasters, some teachers are there, chatting, arguing and laughing. The *inspecteur d'académie* has not arrived. Very ill at ease, M. Bastoul slips into a corner; his eyes blurred, his heart beating fit to burst, he affects to read the notices whose letters are dancing a frantic saraband. What is going to happen. This sharp question stabs his brain, without respite. At last he casts a discreet, fearful glance around him. Most of those who surround him are young; they are calm, come to solicit a promotion, a desired post, converse, on familiar terms, with the clerks of the *académie* who come in or go out.
 
 Meanwhile he notices that some keep to themselves, have a worried look. Beside him, two of them, in low voices, speak of troubles, of transfers... All these faces are unknown to M. Bastoul. His heart tightens further, his fears become anguish.
 
@@ -726,7 +726,7 @@ It goes without saying that I do not accept one syllable of this rectification.
 
 M. Terquem is the only one of our 1,395 firm subscribers who did not know how to read the commentary which I added to the circular of the Livre pour tous that we published in the twenty-first cahier of the third series. M. Terquem is the only one of our subscribers who thought, when I said and published of a man, over my signature, that he had conducted himself like a swindler of the common sort, (1) that by this word I meant that I am not of the same opinion as this man on the meaning of the latest parliamentary votes.
 
-[footnote: (1) M. Maillard claims that I called M. Colomb a "common swindler". Now firstly I did not name M. Colomb; I know why; it is M. Maillard who named him; secondly I did not write common swindler, but swindler of the common sort. M. Simiand, who is a laborious writer and a learned sociologist, ought to have made the distinction and to have had my text quoted exactly.]
+[footnote: (1) M. Maillard claims that I called M. Colomb a "common swindler." Now firstly I did not name M. Colomb; I know why; it is M. Maillard who named him; secondly I did not write common swindler, but swindler of the common sort. M. Simiand, who is a laborious writer and a learned sociologist, ought to have made the distinction and to have had my text quoted exactly.]
 
 I cannot begin the cahiers over again indefinitely for a subscriber who does not follow. I can only urge [p. 82] M. Terquem to reread patiently the cahiers previously published.
 
@@ -858,19 +858,19 @@ They are, I am told, scientific articles. — No, they are not scientific articl
 
 M. Colomb cannot be without having heard of a conflict called the conflict of science and faith. In a newspaper I shall not say of faith, but of religion-mongering, M. Colomb has deliberately assumed the regular charge and the responsibility of representing science. What figure does it cut at his hands?
 
-There is a conflict of science and faith; whatever one may think of this conflict, whether it be or be not irreducible when one goes down to the bottom of science and when one goes down to the bottom of faith, it is evident that numerous clashes have occurred and occur every day between the discoveries, the serious elaborations of science and the silly manifestations of faith, I mean those of the manifestations of faith which are stupid. We respect the sincere expressions of religious faith; we do not respect its stupid manifestations. Now it is precisely these stupid manifestations that we found in the Soleil [p. 100] du Dimanche. M. Colomb has resolutely assumed the charge and the responsibility of representing science in the face of these stupid manifestations; he holds the scientific or so-called scientific column: *à travers la science*. What figure has he given to science? I ask him this publicly. When he prepares his article for the Soleil du Dimanche, does he or does he not take care to avoid his article's entering into conflict with the foolish manifestations of a superstitious faith. Does he bring to the readers of the Soleil the whole of great science, the great science of liberations and of culture, the great dangerous science, mother of revolts and of liberties, the science of methods, the science of free inquiry, laborious, human, untiringly patient science?
+There is a conflict of science and faith; whatever one may think of this conflict, whether it be or be not irreducible when one goes down to the bottom of science and when one goes down to the bottom of faith, it is evident that numerous clashes have occurred and occur every day between the discoveries, the serious elaborations of science and the silly manifestations of faith, I mean those of the manifestations of faith which are stupid. We respect the sincere expressions of religious faith; we do not respect its stupid manifestations. Now it is precisely these stupid manifestations that we found in the *Soleil* [p. 100] *du Dimanche*. M. Colomb has resolutely assumed the charge and the responsibility of representing science in the face of these stupid manifestations; he holds the scientific or so-called scientific column: *à travers la science*. What figure has he given to science? I ask him this publicly. When he prepares his article for the *Soleil du Dimanche*, does he or does he not take care to avoid his article's entering into conflict with the foolish manifestations of a superstitious faith. Does he bring to the readers of the *Soleil* the whole of great science, the great science of liberations and of culture, the great dangerous science, mother of revolts and of liberties, the science of methods, the science of free inquiry, laborious, human, untiringly patient science?
 
-No. M. Colomb has found the dodge, as he would say. So as not to enter into conflict, so as to put himself on good terms with his readers, with his employers, with his collaborators, with the latest-model battleships, with the second lieutenant who pinched the general's pennant, with the good sergeant who explains the drill-book well to the good soldiers, with the good and thoroughly stupid Breton story, he brings to the readers of the Soleil a science no less stupid, a science as stupid as the manifestations of what serves them in place of faith, a science of foolish puns, of jokes gone sour. When a country priest has read his Colomb in the Soleil du Dimanche, he must say to himself: All the same, they are not very clever, these scientists; and it is not they who will yet demolish Our Most Holy Father the Pope, His Holiness Leo XIII, as M. Colomb's collaborators call him.
+No. M. Colomb has found the dodge, as he would say. So as not to enter into conflict, so as to put himself on good terms with his readers, with his employers, with his collaborators, with the latest-model battleships, with the second lieutenant who pinched the general's pennant, with the good sergeant who explains the drill-book well to the good soldiers, with the good and thoroughly stupid Breton story, he brings to the readers of the *Soleil* a science no less stupid, a science as stupid as the manifestations of what serves them in place of faith, a science of foolish puns, of jokes gone sour. When a country priest has read his Colomb in the *Soleil du Dimanche*, he must say to himself: All the same, they are not very clever, these scientists; and it is not they who will yet demolish Our Most Holy Father the Pope, His Holiness Leo XIII, as M. Colomb's collaborators call him.
 
 It is exactly here, in this debasement of science at the feet of a stupefied public, that the crime lies.
 
-[p. 101] Whom is he fooling? Is he fooling his employers, his public, his collaborators, the most recent of our destroyers and the pilgrimage of the Children of Mary in order to play among us the game of anticatholic demagogy; or else is he fooling us, us republicans, socialists, freethinkers, in order to play among our enemies the game of reactionary demagogy; or else is he fooling both his friends of the Soleil and his friends of the Journaux. I ask him this publicly. When he frequents the offices of the Soleil, does he hold forth there on the sisters, on the monks, on the Catholics, with that filthy talk which, in the old Journaux pour tous, took up almost all the time, which sickened, at the meetings of the committee, the thickest of the anticlericals. Is his conversation, in the offices of the Soleil, the same as it was at the committee of the Journaux? A man who holds in one gathering talk that he cannot hold in another which he frequents is not an honest man. A man is a dishonest man if he holds somewhere talk that he cannot repeat anywhere at all.
+[p. 101] Whom is he fooling? Is he fooling his employers, his public, his collaborators, the most recent of our destroyers and the pilgrimage of the Children of Mary in order to play among us the game of anticatholic demagogy; or else is he fooling us, us republicans, socialists, freethinkers, in order to play among our enemies the game of reactionary demagogy; or else is he fooling both his friends of the *Soleil* and his friends of the Journaux. I ask him this publicly. When he frequents the offices of the *Soleil*, does he hold forth there on the sisters, on the monks, on the Catholics, with that filthy talk which, in the old Journaux pour tous, took up almost all the time, which sickened, at the meetings of the committee, the thickest of the anticlericals. Is his conversation, in the offices of the *Soleil*, the same as it was at the committee of the Journaux? A man who holds in one gathering talk that he cannot hold in another which he frequents is not an honest man. A man is a dishonest man if he holds somewhere talk that he cannot repeat anywhere at all.
 
 At the moment of our going to press, we are informed that several persons, belonging to the work of the old Journaux pour tous since its origin or for a very long time as subscribers and as senders of newspapers, having learned with stupefaction that at the moment of the break between the employers and the workers of this work the employers had kept for themselves all the money patiently earned by the workers, that they had left the workers without a tool and without a sou, are going to summon M. Georges Colomb for recovery of funds.
 
 [p. 102] At the moment of our going to press, we are informed that M. Colomb, president of the committee of the new Journaux pour tous, having, in the bulletin of the new work, — counterfeited, moreover, from the quarterly bulletin of the Œuvre du Livre pour tous, — improperly called into question M. Émile Boivin and in his person the Œuvre du Livre pour tous, M. Bernard Lazare, administrative auditor of the Œuvre du Livre pour tous, has just proposed, by registered letter addressed to M. Georges Colomb, at the headquarters of the new Journaux pour tous, 17, rue Cujas, Paris, that arbitrators be appointed. I ask to appear as a witness before these arbitrators on all the parts of the debate.
 
-At the last moment, I am brought the nine numbers of the Soleil to which M. Colomb has contributed this year. I beg people to buy them. One will not be bored. There is a pope in color beside whom the second lieutenant pales.
+At the last moment, I am brought the nine numbers of the *Soleil* to which M. Colomb has contributed this year. I beg people to buy them. One will not be bored. There is a pope in color beside whom the second lieutenant pales.
 
 ### CANCELLED SUBSCRIPTIONS
 
@@ -878,7 +878,7 @@ At the last moment, I am brought the nine numbers of the Soleil to which M. Colo
 
 M. Abel Rey, *agrégé* professor of philosophy at the *lycée* of Beauvais, writes to us that he is cancelling his subscription because he finds my attacks against the Journaux unjustified and out of place. This professor of philosophy seems to me poorly versed in methods. To know whether my attacks were attacks, or whether on the contrary they were defenses, to know whether they were or were not justified, in place or out of place, one ought at least to have waited until I had begun to bring the beginning of the first of my proofs.
 
-These people of Beauvais know everything without ever having learned anything. I shall have to go and get my information in that prefecture. In Paris there are only two of us who know the truth of this story, M. Colomb and I. Boivin himself does not know everything. So there are only M. Colomb and I who can tell this tale. M. Colomb would very much like to tell it, in the Soleil du [p. 104] Dimanche. But his employers do not want it. It is again I who shall be forced to tell it, in these cahiers.
+These people of Beauvais know everything without ever having learned anything. I shall have to go and get my information in that prefecture. In Paris there are only two of us who know the truth of this story, M. Colomb and I. Boivin himself does not know everything. So there are only M. Colomb and I who can tell this tale. M. Colomb would very much like to tell it, in the *Soleil du* [p. 104] *Dimanche*. But his employers do not want it. It is again I who shall be forced to tell it, in these cahiers.
 
 M. Rey believes that I am attacking the Journaux. I am trying on the contrary to save them. M. Rey confuses the Journaux with the government of the Journaux, the work with the employers. It is as if one confused France with the government of France, Catholicism with the government of the Church, socialism with the interfederal committee, and all Anzin, mines and miners, with M. Casimir Perier. Poor socialist nationally and regionally organized in formulary and in empty phrase.
 
@@ -952,7 +952,7 @@ I ask it only of the common friends, who intervened. Did they make two years ago
 
 I shall not abuse it. I do not forget that my first duty is my duty as manager. The care of my defense, which is a duty also, for one ought not to abandon oneself any more than one abandons the other innocents, comes only afterward. I do not forget that my first duty is to ensure the good functioning of the cahiers; my first duty is to publish contributions, documents, information and works. I shall not fail in it. These thankless polemics will never come except as a supplement. That is all they are worth.
 
-[p. 113] A certain number of our subscribers have asked us to whom to apply to have the Jean Coste run as a serial in the newspapers. To simplify the procedure, Lavergne has joined the Société des Gens de Lettres. It suffices then to apply to that Society, in the customary form.
+[p. 113] A certain number of our subscribers have asked us to whom to apply to have *Jean Coste* run as a serial in the newspapers. To simplify the procedure, Lavergne has joined the Société des Gens de Lettres. It suffices then to apply to that Society, in the customary form.
 
 Likewise for the Médaille and the letter of Convocation, which will succeed as a short serial or as miscellany pieces to be continued.
 
