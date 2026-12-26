@@ -254,7 +254,7 @@ Wilson reads the rendered pages, then the slice runs.
 ### D — EN QA (Sonnet/Haiku)
 - [ ] Extend `audit-pieces.py` with EN length-ratio + noise flags so "quality English" is measurable (the EN side currently has no noise ledger).
 - **DECIDED 2026-08-24: no stanza/paragraph correspondence check.** The Ève ingest showed length ratio cannot detect interior omissions (Ève reads 111% of the FR by words while missing 35 quatrains), and a corpus-wide alignment pass was offered and **declined**. Do not re-propose it. Completeness stays measured by ratio, with the known limitation recorded here.
-- [ ] Mechanical checks per wave: the *race*→lineage false friend (grep EN for `\brace\b`, every hit is a defect unless FR says *course*), unrendered `[^n]` footnotes, `notebook[cahier]` artifacts, duplicate H2s.
+- [ ] Mechanical checks per wave: *race* read in context (grep EN for `\brace\b`; right where the author means peoples or races as such, wrong where he means lineage, stock or kind; Wilson, 2026-12-26), unrendered `[^n]` footnotes, `notebook[cahier]` artifacts, duplicate H2s.
 - [ ] Work the §10 normalization backlog: `[^n]` footnotes (11 files, reader-facing loss — first), `titleEn` backfill 0/267, `translationDate` backfill, register sample of pre-C0 "full" translations (1 per series; "full" = long enough, not yet vetted).
 - [ ] Rendered-page spot read: 1 piece per wave, Wilson's eye on the Péguy ones.
 

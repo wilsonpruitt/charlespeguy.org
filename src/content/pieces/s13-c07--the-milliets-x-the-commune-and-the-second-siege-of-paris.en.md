@@ -98,7 +98,7 @@ The demonstrations began on February 24 on the [p. 19] place de la Bastille. In 
 
 This cry was premature, but it will have its hour. Inflamed speeches, all full of generous illusions, were delivered. Who would not have been moved to see this indomitable people forget its long sufferings and the distresses of the odious present, in a prophetic vision of the future?
 
-"At that very instant when Germany was making a war of *race* on it, when William and his agents did not hide the desire and the hope of annihilating France, what were these Frenchmen thinking, what were these Parisians saying? — They were proclaiming the Federation of the peoples! In answer to the shells of Bismarck, they were offering Germany Liberty, Fraternity! Under the fire of the Krupp cannon, trained against the great revolutionary city, they were confessing human Solidarity!" (1)
+"At that very instant when Germany was making a race war on it, when William and his agents did not hide the desire and the hope of annihilating France, what were these Frenchmen thinking, what were these Parisians saying? — They were proclaiming the Federation of the peoples! In answer to the shells of Bismarck, they were offering Germany Liberty, Fraternity! Under the fire of the Krupp cannon, trained against the great revolutionary city, they were confessing human Solidarity!" (1)
 
 [footnote: (1) Arthur Arnould, I, 95.]
 
@@ -815,7 +815,7 @@ The artists and the historians did not approve this decision. Victor Considéran
 
 "Citizens, the preambles of your decree are admirable. The conclusion, the demolition is, in my opinion, radically bad. A great enlightened people no more effaces its history than it destroys its [p. 91] monuments: it leaves those proceedings to the barbarians. It judges its history and it judges its monuments.
 
-"In fact, the column is a national monument. The Commune has not, alone and without the assent of France, the right to destroy it. But Paris has the right to write its judgment on a monument whose signification it finds dishonors it. — Leave the column then in place; leave it even that statue, in which Napoleonic art had wished to blend, by accoutrement, Caesar, Charlemagne and Louis XIV, in the figure of the chief of that baleful *race*. Only, of the crowned head, with the face of a living man, make the head of Death wearing the diadem, and let the hand, skeletal, hold either the scepter, or the scythe, the same emblem. It will be macabre, imperial, hideous and superb. (1)
+"In fact, the column is a national monument. The Commune has not, alone and without the assent of France, the right to destroy it. But Paris has the right to write its judgment on a monument whose signification it finds dishonors it. — Leave the column then in place; leave it even that statue, in which Napoleonic art had wished to blend, by accoutrement, Caesar, Charlemagne and Louis XIV, in the figure of the chief of that baleful line. Only, of the crowned head, with the face of a living man, make the head of Death wearing the diadem, and let the hand, skeletal, hold either the scepter, or the scythe, the same emblem. It will be macabre, imperial, hideous and superb. (1)
 
 [footnote: (1) That would have been only an attenuated vandalism.]
 

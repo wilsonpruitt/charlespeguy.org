@@ -942,7 +942,7 @@ The law of 1905 is therefore condemned; it is not the Government that is on thes
 
 The male births should not have been allowed to fall from 500,000 in 1872 to 385,000 in 1912 when, in the same time, their number was rising in Germany from 770,000 to 1 million.
 
-A voluntary fall; a fall due to the selfishness of the family that has preferred well-being, its own well-being and the well-being of the children to the good of the nation and of the *race;* a fall that neither science, nor philosophy, nor religion has been able to prevent by leaguing together in time to make salutary warnings heard. But the fact is there, the irrefutable fact with all its consequences. *(Very good! very good!)*
+A voluntary fall; a fall due to the selfishness of the family that has preferred well-being, its own well-being and the well-being of the children to the good of the nation and of the race; a fall that neither science, nor philosophy, nor religion has been able to prevent by leaguing together in time to make salutary warnings heard. But the fact is there, the irrefutable fact with all its consequences. *(Very good! very good!)*
 
 There is therefore no other means of giving to our effectives number and, by number, stronger instruction, a stronger covering force, more rapid mobilization, there is no other means of restoring, in the measure of the possible, the military equilibrium, there is no other solution to the problem of life and of death that is posed before us than the prolongation of the length of service in the active army. *(Applause in the center and on various benches)*
 
@@ -972,7 +972,7 @@ Drawing his inspiration from the lessons of the Russo-Japanese campaign and of t
 
 The Chamber remembers, no doubt, what I told it previously of the constant, methodical, formally willed evolution of the German laws toward an organization that is characterized by mobilization with a use, scientifically measured out, of the reserves.
 
-"Very frankly, answers M. Messimy, whatever faith one may have in the genius and the courage of our *race,* it is impossible to maintain it."
+"Very frankly, answers M. Messimy, whatever faith one may have in the genius and the courage of our race, it is impossible to maintain it."
 
 Examining the two hypotheses of a general offensive executed, from the ninth or the tenth day, by twenty or twenty-one German army corps, or of a sudden attack, M. Messimy says, what is for me evident, that we shall have, on that day, to break the German offensive by a counter-offensive, as rapid and more violent still than the attack.
 
@@ -1726,7 +1726,7 @@ The promoters of incorporation at twenty did not stop before this vote; they red
 
 [footnote: (1) Senate, sitting of August 6, 1913, speech of M. Léon Labbé, member of the Academy of Sciences and of the Academy of Medicine.]
 
-However strong were these considerations, the persistent opposition of a great number of doctors, civil and military, and of many officers was troubling. In their objections, all was not prejudice and routine. Certainly, there was in their fears a part of truth. Youth is a quality; it is fitting that the army be young; but will too young an army withstand the fatigues of war? For some years, physical exercises had been coming back into honor; but had not the *race* been weakened by alcohol, by tuberculosis, by the abandonment of the countryside?
+However strong were these considerations, the persistent opposition of a great number of doctors, civil and military, and of many officers was troubling. In their objections, all was not prejudice and routine. Certainly, there was in their fears a part of truth. Youth is a quality; it is fitting that the army be young; but will too young an army withstand the fatigues of war? For some years, physical exercises had been coming back into honor; but had not the race been weakened by alcohol, by tuberculosis, by the abandonment of the countryside?
 
 There was therefore no question that it was necessary to examine more objectively. One could adopt, or reject, incorporation at twenty by virtue of a military conception. One could adopt it, or reject it, by virtue of a social conception. In any case, one ought [p. 180] not to decide by political considerations. Now political considerations were not slow to weigh on the problem that had just been brought before opinion; and it could not be otherwise, since on the adoption or on the rejection of the measure, such as it was proposed by the amendment of M. Escudier, there was going to depend the definitive retention or the sending back of the class of 1910. Indeed, if the law lowered to twenty the age of incorporation, there would necessarily be two classes, the one of twenty-one, the other of twenty, to be incorporated in the autumn of 1913; it would be materially impossible to keep four classes with the colors; it would therefore be necessary to send back to its homes the class of 1910 whose retention the Government and the Chambers had just decided.
 

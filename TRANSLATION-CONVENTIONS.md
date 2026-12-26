@@ -66,13 +66,17 @@ Rules:
 - **Untranslatable French terms stay French, italicized on first use
   in the piece, roman thereafter** (*collège*, *lycée*, *arrondissement*,
   *mystique*, *politique* in Péguy's technical sense).
-- **`race`** — Péguy's period French, meaning **lineage / stock / kind**,
-  never the modern racial sense. Translate as "lineage", "stock",
-  "breed", or "kind" as the sentence requires. Do **not** render it
-  "race" in English; the false friend is the single most damaging
-  possible error in this corpus. Same care for *sang* (blood → descent)
-  and *peuple* (people → the common people, where the sense is social
-  class rather than nation).
+- **`race`** — **translate it contextually** (amended 2026-12-26, Wilson's
+  ruling; it replaces the old ban on "race" in English). Where it means a
+  family, a line of descent or a sort of person, use "lineage", "stock",
+  "line", "breed" or "kind". Where the author is speaking of peoples or of
+  races as such (the Malagasy, the Latins, the Jews, the French), write
+  "race", in roman. No longer left in French italics, except inside a French
+  title. Same care for *sang* (blood → descent) and *peuple* (people → the
+  common people, where the sense is social class rather than nation).
+- **`nègre` / `négresse`** and other racial terms keep their period weight:
+  "Negro", "Negro woman" (Wilson confirmed, 2026-12-26). Do not soften or
+  sharpen them.
 - **Latin stays Latin, italicized**, untranslated in the body
   (*Solvuntur objecta*, *Opus cuique suum*).
 

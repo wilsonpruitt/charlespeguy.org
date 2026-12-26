@@ -86,11 +86,11 @@ II. — philosophy and method;
 
 18\. — That there is a point of discernment from which the philosopher goes up again and from which all the others together, notably the historian, go down;
 
-19\. — That there is in the very event of the *race* a mysterious responsibility that goes back up;
+19\. — That there is in the very event of the race a mysterious responsibility that goes back up;
 
 20\. — That there is not a surpassing of the ancient philosophies which would be a progress, but, on the contrary, an irrevocable obliteration, the cahier called that of the burial of Hypatia;
 
-21\. — That there is not a linear succession of metaphysics and of philosophies, but that there is, on the contrary, in every great philosophy an irreducible *race;* and that metaphysics alone makes a direct knowledge;
+21\. — That there is not a linear succession of metaphysics and of philosophies, but that there is, on the contrary, in every great philosophy an irreducible race; and that metaphysics alone makes a direct knowledge;
 
 22\. — That the modern method in matters of history is a metaphysical method which is bent above all on not seizing either a work or any other reality in its text; that it ought to be named properly the method of the great belt line;
 
