@@ -8,9 +8,10 @@
   "pieces": [
     {
       "slug": "mes-cahiers-rouges",
-      "titleFr": "Mes cahiers rouges",
+      "titleFr": "Mes cahiers rouges. VI. Au large",
       "author": "maxime-vuillaume",
-      "isAvertissement": false
+      "isAvertissement": false,
+      "titleEn": "My Red Notebooks. VI. At Large"
     }
   ],
   "partOfWorks": [],

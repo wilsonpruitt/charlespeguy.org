@@ -3,7 +3,7 @@
 ## Flag counts
 
 - **COM_MISSING**: 281
-- **NO_EN**: 18
+- **NO_EN**: 17
 - **LOW_PROSE_EN**: 14
 - **EMPTY_EN**: 7
 - **AUTHOR_MISMATCH**: 4
@@ -116,7 +116,6 @@
 - s07-c05--cahiers-de-la-quinzaine: Cahiers de la Quinzaine  *charles-peguy*
 - s10-c09--la-voce: La Voce  *romain-rolland*
 - s10-c09--theatre-de-la-revolution: Théâtre de la Révolution  *romain-rolland*
-- s10-c11--mes-cahiers-rouges: Mes cahiers rouges  *maxime-vuillaume*
 - s12-c04--lettre-de-georges-guy-grand: Lettre de Georges Guy-Grand  *georges-guy-grand*
 - s12-c06--les-milliet-v-jours-heureux: Les Milliet. V. Jours heureux  *paul-milliet*
 - s14-c08--les-chants-de-l-ame-reveillee: Les chants de l'âme réveillée  *rene-salome*
