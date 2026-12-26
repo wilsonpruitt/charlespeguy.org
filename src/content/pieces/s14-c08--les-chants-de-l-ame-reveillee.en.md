@@ -151,7 +151,7 @@ For their deftness is in your soul and in your fingers.
 
 In these winter hours, child, I think of you.
 
-### Your voice awakens me...
+### Your voice has awakened me...
 
 [p. 29] Your voice has awakened me from the thick torpor;
 

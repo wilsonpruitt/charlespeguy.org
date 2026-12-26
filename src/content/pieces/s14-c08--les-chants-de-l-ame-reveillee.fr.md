@@ -149,7 +149,7 @@ Car leur adresse est dans ton âme et dans tes doigts.
 
 Par ces heures d'hiver, enfant, je pense à toi.
 
-### Ta voix me réveille...
+### Ta voix m'a réveillé...
 
 [p. 29] Ta voix m'a réveillé de l'épaisse torpeur;
 
