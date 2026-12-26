@@ -1514,7 +1514,7 @@ Five employers traveled on business and succeeded at it better, by the force of 
 
 The firm imported and exported, in bottles and in casks, Ports, Sherries, Clarets, Hocks, Brandies, Whiskies, Champagnes and all the things good to drink in the whole world.
 
-The office in Saint-Edward's lane saw to the large cargoes come by way of Antwerp, the charterings for the British colonies and the warehousing at the docks. The [p. 111] cellars, opening their wrought grating level with the pavement, contained only samples cleared through customs, serving as a standard for the office's transactions.
+The office in Saint-Edward's lane saw to the large cargoes come by way of Antwerp, the charterings for the British colonies and the warehousing at the docks. The [p. 111] cellars, opening their wrought grating level with the sidewalk, contained only samples cleared through customs, serving as a standard for the office's transactions.
 
 The luxurious advertisements of celebrated drinks adorned the walls in the office of the "clerk" receiving Tom Sheperd's load: the Maraschinos of Zara, the Schiedams, the Ports, the cognacs with starred labels, the patriotic old whiskies: "God save the queen!"
 
