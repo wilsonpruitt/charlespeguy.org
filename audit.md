@@ -3,7 +3,7 @@
 ## Flag counts
 
 - **COM_MISSING**: 281
-- **NO_EN**: 22
+- **NO_EN**: 21
 - **LOW_PROSE_EN**: 16
 - **EMPTY_EN**: 7
 - **AUTHOR_MISMATCH**: 4
@@ -116,7 +116,6 @@
 - s06-c17--bibliotheques-publiques: Bibliothèques publiques  *charles-peguy*
 - s07-c04--cahiers-de-la-quinzaine: Cahiers de la Quinzaine  *charles-peguy*
 - s07-c05--cahiers-de-la-quinzaine: Cahiers de la Quinzaine  *charles-peguy*
-- s07-c08--cahiers-de-la-quinzaine: Cahiers de la Quinzaine  *charles-peguy*
 - s10-c09--la-voce: La Voce  *romain-rolland*
 - s10-c09--theatre-de-la-revolution: Théâtre de la Révolution  *romain-rolland*
 - s10-c11--mes-cahiers-rouges: Mes cahiers rouges  *maxime-vuillaume*

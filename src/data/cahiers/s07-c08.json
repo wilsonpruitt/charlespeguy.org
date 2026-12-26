@@ -9,6 +9,7 @@
     {
       "slug": "louis-de-gonzague",
       "titleFr": "Louis de Gonzague",
+      "titleEn": "Louis de Gonzague",
       "author": "charles-peguy",
       "isAvertissement": false
     },
@@ -21,6 +22,7 @@
     {
       "slug": "cahiers-de-la-quinzaine",
       "titleFr": "Cahiers de la Quinzaine",
+      "titleEn": "Cahiers de la Quinzaine",
       "author": "charles-peguy",
       "isAvertissement": false
     }
