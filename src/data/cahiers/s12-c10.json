@@ -10,14 +10,16 @@
       "slug": "les-milliet",
       "titleFr": "Les Milliet (VII — Adrien de Tucé, Cinq ans au Mexique)",
       "author": "paul-milliet",
-      "isAvertissement": false
+      "isAvertissement": false,
+      "titleEn": "The Milliets. VII. Adrien de Tucé: Five Years in Mexico"
     },
     {
       "slug": "oeuvres-choisies-postface",
       "titleFr": "Œuvres choisies (postface)",
       "author": "charles-peguy",
       "isAvertissement": false,
-      "pages": "153-172"
+      "pages": "149-174",
+      "titleEn": "Selected Works (Afterword)"
     }
   ],
   "partOfWorks": [],
