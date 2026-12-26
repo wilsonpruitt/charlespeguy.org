@@ -3,7 +3,7 @@ Lines, stanzas, paragraphs, titles and page marks come from the page itself. The
 the reading stands alone against it (or against the archive's print text) is listed. Writes raw/proof/fix/PIECE.new.md; then hand_fix.py."""
 import json,re,sys,glob,os,collections,difflib,statistics as st,argparse,unicodedata
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ap=argparse.ArgumentParser(); ap.add_argument('piece'); ap.add_argument('--prose',default=''); ap.add_argument('--head',default=''); ap.add_argument('--start',type=int); ap.add_argument('--end',type=int); ap.add_argument('--skip',default=''); o=ap.parse_args()
+ap=argparse.ArgumentParser(); ap.add_argument('piece'); ap.add_argument('--prose',default=''); ap.add_argument('--head',default=''); ap.add_argument('--start',type=int); ap.add_argument('--end',type=int); ap.add_argument('--skip',default=''); ap.add_argument('--names',default='',help='speakers in a play: never a running head'); o=ap.parse_args()
 f=[x for x in glob.glob('src/content/pieces/*.fr.md') if '/'+o.piece in x]; assert len(f)==1,f; f=f[0]; k=os.path.basename(f)[:-6]
 S=json.load(open('src/data/page-scans.json'))[k]; V=S['vol']; _,fm,old=open(f).read().split('---',2)
 nk=lambda t:''.join(c for c in unicodedata.normalize('NFC',t.lower().replace('œ','oe').replace('æ','ae')) if c.isalnum())
@@ -20,12 +20,12 @@ def rows(n):
     for r in R: r['p'].sort(); r['x']=r['p'][0][0]; r['r']=r['p'][-1][0]+r['p'][-1][1]; r['t']=' '.join(q[3] for q in r['p']).strip(); r['h']=max(q[2] for q in r['p'])
     return [r for r in R if nk(r['t']) or r['t'].strip(' *.')=='' and '*' in r['t']]
 P={n:rows(n) for n in range(lo,hi+1) if n not in skip}
-tops=collections.Counter(nk(R[0]['t']) for R in P.values() if len(R)>1); H={h for h,c in tops.items() if c>=3 and h}|{nk(h) for h in o.head.split('|') if h}
+tops=collections.Counter(nk(R[0]['t']) for R in P.values() if len(R)>1); H={h for h,c in tops.items() if c>=3 and h}|{nk(h) for h in o.head.split('|') if h}; NM={nk(h) for h in o.names.split('|') if h}; H-=NM
 log=collections.defaultdict(list)
 def clean(n):
     R=P[n]
     for _ in range(2):
-        if len(R)>1 and R[0]['c']<.2 and (difflib.get_close_matches(nk(R[0]['t']),H,1,.8) or re.fullmatch(r'[\W\d]+',R[0]['t'])): R=R[1:]
+        if len(R)>1 and R[0]['c']<.2 and nk(R[0]['t'].split(',')[0]) not in NM and (difflib.get_close_matches(nk(R[0]['t']),H,1,.8) or re.fullmatch(r'[\W\d]+',R[0]['t'])): R=R[1:]
     while R and R[-1]['c']>.5 and (re.fullmatch(r"\W*[\dIlOoSsgıбоІ]{1,3}\W*",R[-1]['t']) or re.search(r'^(\d{1,3}\s+)?[\w\' ]{3,30}\W{0,2}\s*[—–-]\s*[\dIa]{1,2}\W*(\d{1,3})?\W*$',R[-1]['t']) and R[-1]['c']>.85): log['foot'].append((n-off,R[-1]['t'])); R=R[:-1]
     return R
 def fixt(t):
