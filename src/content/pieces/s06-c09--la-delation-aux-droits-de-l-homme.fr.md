@@ -592,7 +592,7 @@ Cette influence est souvent excellente ; elle peut au contraire n’être pas to
 
 Mais si la femme est réactionnaire, pour que je sois parfaitement rassuré sur les opinions du mari, il faudra qu’il soit au moins trois fois républicain. *(Très bien ! et rires approbatifs sur les mêmes bancs)*
 
-Quant à demander où les fonctionnaires font instruire leurs enfants, le Sénat n’attend de moi que je refasse ici le discours de Toulouse.
+Quant à demander où les fonctionnaires font instruire leurs enfants, le Sénat n’attend pas de moi que je refasse ici le discours de Toulouse.
 
 On m’a violemment reproché d’avoir dit alors que le devoir du Gouvernement était de demander à ses fonctionnaires s’ils ont pour l’enseignement de l’État du respect ou du dédain. *(Très bien ! très bien ! à gauche)*
 
