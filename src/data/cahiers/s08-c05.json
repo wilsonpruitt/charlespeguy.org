@@ -8,9 +8,10 @@
   "pieces": [
     {
       "slug": "de-la-situation-faite-au-parti-intellectuel",
-      "titleFr": "De la situation faite au parti intellectuel",
+      "titleFr": "De la situation faite au parti intellectuel dans le monde moderne",
       "author": "charles-peguy",
-      "isAvertissement": false
+      "isAvertissement": false,
+      "titleEn": "On the Situation Made for the Intellectual Party in the Modern World"
     }
   ],
   "partOfWorks": [],
