@@ -1,0 +1,25 @@
+{
+ "run": "q13",
+ "jobs": [
+  {
+   "piece": "s02-c13--quelques-mots-sur-proudhon",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c14--socialismes-nationaux",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s08-c13--swift",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s07-c02--la-paix-et-la-guerre",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s12-c06--les-milliet-v-jours-heureux",
+   "mode": "fresh"
+  }
+ ]
+}

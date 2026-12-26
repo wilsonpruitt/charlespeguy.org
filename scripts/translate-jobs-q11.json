@@ -1,0 +1,25 @@
+{
+ "run": "q11",
+ "jobs": [
+  {
+   "piece": "s05-c14--gaston-paris",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s05-c15--jean-des-brebis",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s06-c11--la-tragedie-d-elektre-et-oreste",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s09-c16--quand-panurge-ressuscita",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s10-c01--l-enfant-et-la-reine-morte",
+   "mode": "fresh"
+  }
+ ]
+}

@@ -52,7 +52,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | III-21 | Pour la Finlande | Jean Deck | 339,780 | 12% | raw scan text: proof first |
 | ☐ | V-1 | Les massacres de Kichinef | Henri Dagan | 177,590 | 9% | raw scan text: proof first |
 | ☐ | V-2 | La vie d'Evariste Galois | Paul Dupuy | 158,001 | 12% | raw scan text: proof first |
-| ☐ | V-4 | Le Théâtre du Peuple | Romain Rolland | 318,716 | 4% | set in paragraphs |
+| ☐ | V-4 | Le Théâtre du Peuple | Romain Rolland | 315,332 | 4% | set in paragraphs |
 | ☐ | V-5 | Discours pour la liberté | Georges Clemenceau | 235,306 | 9% | raw scan text: proof first |
 | ☐ | V-7 | Notes sur la Hollande | Henri Michel | 120,102 | 35% | raw scan text: proof first |
 | ☐ | V-8 | Maximilien Robespierre | Karl Brunnemann | 303,465 | 7%, ends in a summary | raw scan text: proof first |
@@ -74,20 +74,20 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VII-9 | De la situation faite à l'enseignement supérieur. I | Ferdinand Lot | 150,861 | 3% | raw scan text: proof first |
 | ☐ | VII-11 | De la situation faite à l'enseignement supérieur | Ferdinand Lot | 198,077 | 23% | raw scan text: proof first |
 | ☐ | VII-13 | De la situation faite à la défense militaire | Georges Picquart | 143,573 | 7% | raw scan text: proof first |
-| ☐ | VII-14 | Les Vaincus. Savonarole | Gabriel Trarieux | 145,866 | 2%, ends in a summary | raw scan text: proof first |
+| ☐ | VII-14 | Les Vaincus. Savonarole | Gabriel Trarieux | 148,399 | 2%, ends in a summary | set in paragraphs |
 | ☐ | VII-16 | Les deux Congos | Pierre Mille | 135,533 | 2%, ends in a summary | raw scan text: proof first |
-| ☐ | VII-17 | Heureux qui comme Ulysse | Jean Schlumberger | 84,190 | 5%, ends in a summary | raw scan text: proof first |
+| ☐ | VII-17 | Heureux qui comme Ulysse | Jean Schlumberger | 80,452 | 5%, ends in a summary | set in paragraphs |
 | ☐ | VIII-10 | Polonais et Prussiens. I | Edmond Bernus | 138,824 | 4% | raw scan text: proof first |
 | ☐ | VIII-12 | Polonais et Prussiens | Edmond Bernus | 136,823 | 0% | raw scan text: proof first |
 | ☐ | VIII-13 | Swift | Henriette Cordelet | 146,008 | 17% | raw scan text: proof first |
 | ☐ | VIII-14 | Polonais et Prussiens | Edmond Bernus | 130,406 | 0% | raw scan text: proof first |
-| ☐ | VIII-16 | Les préoccupations métaphysiques des physiciens modernes | Georges Sorel | 117,178 | 0% | raw scan text: proof first |
+| ☐ | VIII-16 | Les préoccupations métaphysiques des physiciens modernes | Georges Sorel | 116,633 | 0% | set in paragraphs |
 | ☐ | IX-2 | Quarante-Huit | Robert Dreyfus | 264,702 | 1% | raw scan text: proof first |
 | ☐ | IX-5 | La représentation proportionnelle | Von Wendt | 112,658 | 2% | raw scan text: proof first |
 | ☐ | IX-8 | Der Professor ist die deutsche Nationalkrankheit | Gaston Raphael | 138,386 | 3% | raw scan text: proof first |
 | ☐ | IX-16 | Quand Panurge ressuscita | Pierre Mille | 246,072 | 14% | raw scan text: proof first |
 | ☐ | X-1 | L'enfant et la reine morte | Pierre Mille | 224,356 | 26% | raw scan text: proof first |
-| ☐ | XII-5 | Dialogue d'Eleuthère | Julien Benda | 122,160 | 24% | raw scan text: proof first |
+| ☐ | XII-5 | Dialogue d'Eleuthère | Julien Benda | 122,201 | 24% | set in paragraphs |
 | ☐ | XII-6 | Les Milliet. V. Jours heureux | Paul Milliet | 186,406 | none | raw scan text: proof first |
 | ☐ | XIV-7 | Depuis 1880, l'enseignement primaire | Naudy | 182,577 | 9% | raw scan text: proof first |
 
@@ -107,7 +107,7 @@ Some may be complete but terse; look before replacing.
 | ☐ | III-8 | Les Juifs en Roumanie | Bernard Lazare | 174,571 | 84% | raw scan text: proof first |
 | ☐ | III-11 | Le 14 Juillet, action populaire, trois actes | Romain Rolland | 220,681 | 77% | set in paragraphs |
 | ☐ | V-6 | Histoire de quatre ans, 1997-2001 | Daniel Halevy | 158,828 | 67% | set in paragraphs |
-| ☐ | V-17 | A chaque jour | Francois Porche | 53,194 | 58% | set in paragraphs |
+| ☐ | V-17 | A chaque jour | Francois Porche | 53,359 | 58% | set in paragraphs |
 | ☐ | VIII-2 | La vie de Michel-Ange | Romain Rolland | 164,876 | 81% | set in paragraphs |
 | ☐ | IX-6 | Un épisode | Daniel Halevy | 77,228 | 68% | raw scan text: proof first |
 | ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 89,207 | 76% | raw scan text: proof first |

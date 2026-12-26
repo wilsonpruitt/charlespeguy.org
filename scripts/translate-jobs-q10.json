@@ -1,0 +1,21 @@
+{
+ "run": "q10",
+ "jobs": [
+  {
+   "piece": "s04-c06--inventaire-des-cahiers",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s04-c09--almanach-des-cahiers-pour-l-an-1903",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s04-c20--affaire-dreyfus-reprise-politique-parlementaire",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s04-c21--edgar-quinet",
+   "mode": "fresh"
+  }
+ ]
+}

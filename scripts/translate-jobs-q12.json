@@ -1,0 +1,25 @@
+{
+ "run": "q12",
+ "jobs": [
+  {
+   "piece": "s01-c02--du-second-provincial-reponse-provisoire-la-preparation-du-congres-socialiste-national",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s01-c03--pour-ou-contre-le-socialisme-la-preparation-du-congres-socialiste-national",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s01-c06--la-meme-consultation-internationale",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s01-c07--la-lumiere",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s01-c08--premiere-annonce-deuxieme-annonce-la-meme-consultation-internationale",
+   "mode": "fresh"
+  }
+ ]
+}
