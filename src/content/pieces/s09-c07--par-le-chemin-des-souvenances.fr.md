@@ -169,7 +169,7 @@ Un ciron comme celui dont raisonna Pascal.
 
 Il y voit un concert de roues et de machines.
 
-Vu que son àme est pleine de figures, dont les lignes
+Vu que son âme est pleine de figures, dont les lignes
 
 Complaisantes sont partout et toujours applicables.
 
@@ -338,7 +338,7 @@ Si fines et nerveuses, sous les maillons orange,
 
 Alors tu t'en iras, toi aussi, par le monde.
 
-Aux appels de ton àme curieuse et vagabonde,
+Aux appels de ton âme curieuse et vagabonde,
 
 Que d'autres âmes du temps jadis frôlent et hantent,
 
@@ -1003,7 +1003,7 @@ Où tout un grand passé fait d'œuvres et d'ouvrages,
 
 [p. 56] De labeurs ingénieux et de stricte vertu,  
 De jours, de mois ouvrés par le vouloir têtu  
-D'àmes qui savaient ouvrer le temps en artisanes,  
+D'âmes qui savaient ouvrer le temps en artisanes,  
 Fait de vœux innocents qui fleuraient la tisane  
 De sauge ou de tilleul, fumante au coin du feu;  
 Fait de sourires discrets et de regards heureux  

@@ -355,7 +355,7 @@ Nos neveux se diraient: « Il nous ment, ce chanteur,
 Dieu jamais à nos fronts perle pareille enchâsse! »
 
 Alors, mes chers feuillets, par l'âge tout jaunis,  
-On les mépriserait comme une bonne vieille.  
+On les mépriserait comme une bonne vieille  
 Qui dit long mais peu vrai; ton juste éclat terni  
 Serait d'un vieux conteur la trompeuse merveille.
 
@@ -501,7 +501,7 @@ Les miens ont peint tes traits, les tiens sont les fenêtres
 Du palais de mon cœur par qui, du haut des cieux,  
 Le soleil amoureux descend pour se repaître.
 
-Ah! si l'œil possédait ce pouvoir scrutateur! -  
+Ah! si l'œil possédait ce pouvoir scrutateur! —  
 Mais il peint ce qu'il voit sans connaître les cœurs.
 
 ### XXV
@@ -832,7 +832,7 @@ Vont bien à ton printemps, à ta beauté complice,
 Car la tentation suit tes pas en tous lieux.
 
 Être si tendre, c'est vouloir qu'on vous séduise;  
-Être si beau, c'est inviter aux doux assauts; -  
+Être si beau, c'est inviter aux doux assauts; —  
 Quel fils de femme fuit femme qui le courtise  
 Et, par dédain, la force à brûler ses vaisseaux?
 
@@ -1247,7 +1247,7 @@ Loin, loin de ton ami, mais d'autres cœurs trop près!
 ### LXII
 
 [p. 74] L'amour de ma personne envahit et possède  
-Mes yeux, mon corps, mon àme: il tient tout en vainqueur;  
+Mes yeux, mon corps, mon âme: il tient tout en vainqueur;  
 Contre ce mal rongeur il n'est point de remède  
 Tant il pénètre avant dans le sol de mon cœur.
 

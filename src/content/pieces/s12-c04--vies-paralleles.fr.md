@@ -1691,7 +1691,7 @@ Ridicule petit Alceste, je m'écriais avec amertume:;
 A Plaisantins, laissez-moi! De votre esprit frivole
 Ne me poursuivez pas!;
 Vous arrêtez à chaque pas
-Par un rire moqueur mon àme qui s'envole.
+Par un rire moqueur mon âme qui s'envole.
 J'ai besoin de la paix des bois silencieux,
 J'ai besoin d'être seul. Votre gaîté me pèse.
 Laissez-moi pleurer à mon aise

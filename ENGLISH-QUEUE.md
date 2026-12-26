@@ -6,7 +6,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 110 texts, 16.5 million characters of French
+## 1. Missing or less than half there: 100 texts, 15.9 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
@@ -19,7 +19,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | IV-20 | Affaire Dreyfus. Reprise politique parlementaire | Charles Peguy | 196,483 | 10% | raw scan text: proof first |
 | ☐ | IV-21 | Edgar Quinet | Henry Michel | 123,378 | 17% | raw scan text: proof first |
 | ☐ | IV-22 | Courriers de Macédoine | Maurice Kahn | 156,142 | 13%, ends in a summary | raw scan text: proof first |
-| ☐ | I-1 | L'affaire Liebknecht | Charles Peguy | 180,536 | 19% | set in paragraphs |
 | ☐ | I-2 | Du second Provincial. Réponse provisoire. La préparation du congrès socialiste national | Charles Peguy | 243,820 | 18% | raw scan text: proof first |
 | ☐ | I-3 | Pour ou contre le socialisme. La préparation du congrès socialiste national | Charles Peguy | 240,014 | 33% | raw scan text: proof first |
 | ☐ | I-6 | La même consultation internationale | Charles Peguy | 57,033 | none | raw scan text: proof first |
@@ -40,7 +39,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VI-1 | Texte sans commentaires. Catalogue analytique sommaire | Charles Peguy | 769,297 | 2% | set in paragraphs |
 | ☐ | VI-5 | Le testament politique de Waldeck-Rousseau | Charles Peguy | 210,522 | 1% | raw scan text: proof first |
 | ☐ | VI-8 | Librairie des cahiers | Charles Peguy | 39,656 | none | set in paragraphs |
-| ☐ | VI-16 | Libres entretiens | Charles Peguy | 8,080 | none | set in paragraphs |
 | ☐ | VI-17 | Bibliothèques publiques | Charles Peguy | 3,326 | none | set in paragraphs |
 | ☐ | VII-1 | Petit index alphabétique | Charles Peguy | 78,336 | 17% | raw scan text: proof first |
 | ☐ | VII-4 | Cahiers de la Quinzaine | Charles Peguy | 24,644 | none | set in paragraphs |
@@ -84,7 +82,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VII-2 | La paix et la guerre | Charles Richet | 104,250 | 6% | raw scan text: proof first |
 | ☐ | VII-4 | La séparation au Sénat | Raoul Allier | 488,460 | 2% | raw scan text: proof first |
 | ☐ | VII-6 | Le Congo léopoldien | Morel Et Pierre Mille | 281,145 | 1% | raw scan text: proof first |
-| ☐ | VII-8 | Et vous riez | Andre Spire | 43,549 | none | set in paragraphs |
 | ☐ | VII-9 | De la situation faite à l'enseignement supérieur. I | Ferdinand Lot | 150,861 | 3% | raw scan text: proof first |
 | ☐ | VII-10 | Les frères ennemis | Jerome Et Jean Tharaud | 118,620 | 7% | raw scan text: proof first |
 | ☐ | VII-11 | De la situation faite à l'enseignement supérieur | Ferdinand Lot | 198,077 | 23% | raw scan text: proof first |
@@ -93,14 +90,11 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VII-16 | Les deux Congos | Pierre Mille | 135,533 | 2%, ends in a summary | raw scan text: proof first |
 | ☐ | VII-17 | Heureux qui comme Ulysse | Jean Schlumberger | 84,190 | 5%, ends in a summary | raw scan text: proof first |
 | ☐ | VII-19 | Les retours. Les haleurs, le soldat | Emile Moselly | 70,972 | 12%, ends in a summary | raw scan text: proof first |
-| ☐ | VIII-7 | Les sonnets de Shakespeare. I | Marie Garnier | 54,478 | 9% | set in paragraphs |
-| ☐ | VIII-8 | Le livre des livres | Jean Bonnerot | 37,846 | 8%, ends in a summary | set in paragraphs |
 | ☐ | VIII-10 | Polonais et Prussiens. I | Edmond Bernus | 138,824 | 4% | raw scan text: proof first |
 | ☐ | VIII-11 | Bar-Cochebas, notre honneur | Jerome Et Jean Tharaud | 95,080 | 14% | raw scan text: proof first |
 | ☐ | VIII-12 | Polonais et Prussiens | Edmond Bernus | 136,823 | 0% | raw scan text: proof first |
 | ☐ | VIII-13 | Swift | Henriette Cordelet | 146,008 | 17% | raw scan text: proof first |
 | ☐ | VIII-14 | Polonais et Prussiens | Edmond Bernus | 130,406 | 0% | raw scan text: proof first |
-| ☐ | VIII-15 | Les sonnets de Shakespeare | Marie Garnier | 64,385 | 2% | set in paragraphs |
 | ☐ | VIII-16 | Les préoccupations métaphysiques des physiciens modernes | Georges Sorel | 117,178 | 0% | raw scan text: proof first |
 | ☐ | IX-2 | Quarante-Huit | Robert Dreyfus | 264,702 | 1% | raw scan text: proof first |
 | ☐ | IX-4 | Le rouet d'ivoire | Emile Moselly | 184,703 | 2% | raw scan text: proof first |
@@ -113,10 +107,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | X-3 | La peine des hommes. I. Marée fraîche | Pierre Hamp | 99,449 | 2% | raw scan text: proof first |
 | ☐ | X-4 | Vin de Champagne | Pierre Hamp | 188,537 | none | raw scan text: proof first |
 | ☐ | X-6 | Plus près des choses | Rene Salome | 97,981 | 2% | set in paragraphs |
-| ☐ | X-9 | La Voce | Romain Rolland | 14,471 | none | set in paragraphs |
-| ☐ | X-9 | Théâtre de la Révolution | Romain Rolland | 5,036 | none | set in paragraphs |
-| ☐ | X-12 | Le travail de Zarathoustra | Daniel Halevy | 107,903 | 0% | set in paragraphs |
-| ☐ | XI-2 | Le portique | Gabriel Trarieux | 69,575 | 0%, ends in a summary | set in paragraphs |
 | ☐ | XII-5 | Dialogue d'Eleuthère | Julien Benda | 122,160 | 24% | raw scan text: proof first |
 | ☐ | XII-6 | Les Milliet. V. Jours heureux | Paul Milliet | 186,406 | none | raw scan text: proof first |
 | ☐ | XIV-7 | Depuis 1880, l'enseignement primaire | Naudy | 182,577 | 9% | raw scan text: proof first |
@@ -250,6 +240,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 56 texts
+## Done: 66 texts
 
 Full length, with page numbers.

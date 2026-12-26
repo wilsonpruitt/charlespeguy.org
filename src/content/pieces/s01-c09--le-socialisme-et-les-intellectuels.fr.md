@@ -253,7 +253,7 @@ hommes comme par exemple Mersenne, qui était de l'ordre » des moines, et fut g
 seau, Jean-Baptiste Rousseau. » Le citoyen sténographe a corrigé.
 
 et précurseur de Descartes; cet homme religieux correspon- à
-dait librement avec Hobbes, le père du catholicisme (1) moderne, ainsi qu'on le voit dans la correspondance avee de
+dait librement avec Hobbes, le père du catholicisme (1) moderne, ainsi qu'on le voit dans la correspondance avec de
 Sorbières (9), et le traité de Give.
 est vrai que l'Église avait ses raisons pour montrer
 libéralisme; elle a voulu monopoliser la science, elle a

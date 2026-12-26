@@ -2837,7 +2837,7 @@ LA a énormément d'inconnu dans la situation. Versailles peut
 9 sortie de Paris, et l'on s'est battu vers La Celle. Puis, si le Ne
 siège se prolonge, si on le prend par la famine, il y aura des
 1 à mauvais moments à passer; le pays s'épuisera, et au jour de je
-la paix il y aura ces 2 millions d'hommes à nourrir avee SA
+la paix il y aura ces 2 millions d'hommes à nourrir avec SA
 rien. C'est si vrai que je prévois pour ce cas là, la nécessité pour nous-mêmes de quitter la place. Mais tout cela est ae:
 encore éloigné, et Paris, j'espère bien, ne pense pas à se
 Las rendre. Tout le monde est animé et très patriote ici, quoique

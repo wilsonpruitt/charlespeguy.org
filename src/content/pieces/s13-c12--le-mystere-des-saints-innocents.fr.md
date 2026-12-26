@@ -5114,7 +5114,7 @@ Mais tout le monde est enlevé de la terre trop tard, quand déjà la terre a pr
 
 Tout le monde est enlevé de la terre quand il est déjà terreux.
 
-Quand sa mémoire est terreuse et quand son àme est terreuse.
+Quand sa mémoire est terreuse et quand son âme est terreuse.
 
 Quand la terre s’est collée à lui et quand elle a laissé sur lui
 

@@ -976,7 +976,7 @@ Prométhée accroupi qui songeait dans la brume,
 
 Éclabousse le fer, le granit, le bitume,  
 Des arabesques d'or farouches que décrit  
-Sa torche, et l'on entend dans l'ombre, avee des cris,  
+Sa torche, et l'on entend dans l'ombre, avec des cris,  
 Le Titan colérique attiser son enclume.
 
 Que forge-t-il, de ses poings noueux, dans le soir?  
@@ -1019,7 +1019,7 @@ Je vois passer au loin les vaisseaux. J'imagine
 Leurs voyages charmants vers l'Inde ou vers la Chine,  
 En songeant qu'il faudra mourir, comme ceux-là.
 
-Les jeux de mon esprit sont les seuls où j'excelle; -  
+Les jeux de mon esprit sont les seuls où j'excelle; —  
 J'aurais été martyr si j'avais eu la foi,  
 Si le tragique flux de l'ombre universelle
 

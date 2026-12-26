@@ -15,12 +15,14 @@
     {
       "slug": "la-voce",
       "titleFr": "La Voce",
+      "titleEn": "La Voce",
       "author": "romain-rolland",
       "isAvertissement": false
     },
     {
       "slug": "theatre-de-la-revolution",
       "titleFr": "Théâtre de la Révolution",
+      "titleEn": "Theater of the Revolution",
       "author": "romain-rolland",
       "isAvertissement": false
     }

@@ -330,7 +330,7 @@ des tableaux pour l'enchère, ou t'en tiens-tu à l'art pour
 l'art? Lis-tu les poètes? cultives-tu les philosophes? Suis-tu
 la mode parisienne et deviens-tu flâneur? Ce serait bien
 possible et peut-être heureux pour toi, car la flânerie,
-cultivée dans de certaines limites, est un délassement nécessaire pour conserver à l'esprit toute sa verve, à l'imagination toute sa fraîcheur, à l'àme toute sa puissance, et
+cultivée dans de certaines limites, est un délassement nécessaire pour conserver à l'esprit toute sa verve, à l'imagination toute sa fraîcheur, à l'âme toute sa puissance, et
 
 j'en fais l'expérience. À force d'être tendu, inquiet, travaillé,
 je perds tout ce que j'avais et je ne trouve pas ce que je

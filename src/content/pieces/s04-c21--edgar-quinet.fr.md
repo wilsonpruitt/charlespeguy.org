@@ -257,7 +257,7 @@ viennent de paraître. Il est obligé de renoncer à cette
 lecture, faute d'entendre la langue de la Révolution, la
 langue de la liberté. (2) Le moment approche pourtant
 où Quinet va comprendre madame de Staël.
-(1) « Mon àme naissait dans ces courtes heures d'entretien. »
+(1) « Mon âme naissait dans ces courtes heures d'entretien. »
 Histoire de mes idées, page 74.: ti:
 (2) Histoire de mes idées, page 75. [p. 16] En 1820, — il est alors âgé de dix-sept ans, — il traverse une crise intellectuelle, la crise que beaucoup de
 jeunes gens ont connue vers cette date. La France, si

@@ -404,7 +404,7 @@ broie dans l'usine les chairs et les âmes. Elle est
 devenue domestique, intime et familière. Mais ce
 n'est rien, non ce n'est rien que les poulies, les engrenages, les bielles, les manivelles, les glissières,
 les volants s'humanisent, si les hommes gardent une
-àme de fer. » Nous attendons, nous appelons un changement
+âme de fer. » Nous attendons, nous appelons un changement
 plus merveilleux encore. Un jour viendra où le patron, s'élevant en beauté morale, deviendra un ouvrier parmi les ouvriers affranchis, où il n'y aura
 plus de salaire, mais échange de biens. La haute
 industrie, comme la vieille noblesse qu'elle remplace

@@ -743,7 +743,7 @@ Où musent des rayons attardés à l'encontre
 es faïences, du chêne et des ferronneries.  
 Indifférente et close aux rumeurs de Paris  
 Qui tinte et carillonne et siffle et ronfle et grince,  
-Votre àme est comme un mail dans un bourg de province,  
+Votre âme est comme un mail dans un bourg de province,  
 Un mail planté d'ormeaux où s'étouffe la brise.  
 Et vous êtes là-haut taillant une chemise
 

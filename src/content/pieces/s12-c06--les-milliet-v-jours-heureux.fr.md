@@ -3400,7 +3400,7 @@ d'une jolie femme. La paysanne ingénue qui, devenue
 nourrice à la ville, y retrouve son amoureux, sous le riche,
 … harnois d'un dragon, tombe en extase, hypnotisée par DATE
 l'éclat de ce superbe animal fantastique. N'a-t-il pas une
-tête en cuivre, qui brille au soleil comme de l'or, avee
+tête en cuivre, qui brille au soleil comme de l'or, avec
 - une longue crinière rouge; un torse d'acier reluisant,
 solide carapace d'où pendent des engins terribles, qui font
 un menaçant cliquetis de ferraille à chacun de ses pas? —

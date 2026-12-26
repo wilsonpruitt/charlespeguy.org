@@ -10,7 +10,7 @@ wordCount: 9189
 
 ## An Episode
 
-*Daniel Halevy*
+*Daniel Halévy*
 
 TO THE MEMBERS OF THE MUTUAL EDUCATION SOCIETY OF THE EIGHTEENTH ARRONDISSEMENT
 
@@ -20,7 +20,7 @@ Allow me to dedicate to you this tale in which you will recognize the traces of 
 
 Yours,
 
-Daniel Halevy
+Daniel Halévy
 
 November 1907.
 

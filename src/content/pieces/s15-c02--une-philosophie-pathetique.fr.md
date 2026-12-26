@@ -1160,7 +1160,7 @@ dans le mouvement, ce n'est pas seulement de
 
 goûter l'épandement d'âme que verse l'idée de mouvement, c'est de fuir la fermeté d'âme qu''impose l'idée;
 d'arrêt. La volonté de musique est une profonde signature
-de l'àme moderne.
+de l'âme moderne.
 
 (43) Cest cette sensation, au fond, qu'ils espèrent de
 cet art pictural qui veut peindre à la fois tous les aspects

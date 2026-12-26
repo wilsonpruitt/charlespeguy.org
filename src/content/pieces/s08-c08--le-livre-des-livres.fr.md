@@ -563,7 +563,7 @@ L'inscription d'un deuil ou d'un amour propice.
 
 Mais au bas du feuillet qui forme couverture,  
 En anglaise élégante et penchée à demi,  
-J'ai reconnu — baiser des siècles endormi -  
+J'ai reconnu — baiser des siècles endormi —  
 Le paraphe effacé de votre signature.
 
 Et vous revivez toute en ces pages vieillottes,  
@@ -681,7 +681,7 @@ Tandis qu'à deux genoux sur les pages vaincues
 Et poussant de longs cris de triomphe énervé,  
 Un enfant déchirait mes rêves éphémères.
 
-Et voici qu'en mon àme où le passé s'éplore,  
+Et voici qu'en mon âme où le passé s'éplore,  
 Évoquant en secret l'estampe d'autrefois  
 Où Rachel amoureuse au bord de la fontaine  
 Offrait au clair passant l'eau fraîche de l'amphore,  

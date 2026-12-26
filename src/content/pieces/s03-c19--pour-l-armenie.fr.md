@@ -1292,7 +1292,7 @@ récit d'un habitant échappé au massacre
 Mon cher fils, tu m'écris que mes lettres sont émouvantes
 et qu'elles t'attristent trop. Mais, mon bien-aimé, que faire,
 avec qui pleurer les souffrances de notre pays? Puis-je
-donc me taire et ne point partager mes chagrins avee mon
+donc me taire et ne point partager mes chagrins avec mon
 fils. Je te raconte tout, jour par jour, pour que mon cœur
 se rafraichisse. Il y a à peine un mois que Moush a nagé
 dans le sang.

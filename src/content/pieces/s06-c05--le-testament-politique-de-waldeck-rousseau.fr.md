@@ -1044,7 +1044,7 @@ Chiffres instructifs: le nombre des suffrages moindre
 avec les ministères radicaux — pourquoi? sinon parce
 que la séparation ne recueille pas seulement les voix
 des partisans de la séparation, mais des suffrages d'opposition.
-Avee ce maximum, elle a sept voix de moins qu'en 1890!
+Avec ce maximum, elle a sept voix de moins qu'en 1890!
 
 De ces constatations conclure:
 Qu'un État, une République surtout, qui a le libre

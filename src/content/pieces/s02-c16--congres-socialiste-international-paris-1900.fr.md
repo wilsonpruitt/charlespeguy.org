@@ -4232,7 +4232,7 @@ international sera que les Français socialistes des deux
 côtés s'entendront, à cause du besoin d'unité dont ils
 sont pénétrés, pour marcher ensemble à la conquête de
 l'avenir, avec cette fierté joyeuse qui est le propre de
-l'àme socialiste.
+l'âme socialiste.
 
 C'est dans cet espoir que le prolétariat italien,
 sanglant et douloureux, sous le joug de la tyrannie

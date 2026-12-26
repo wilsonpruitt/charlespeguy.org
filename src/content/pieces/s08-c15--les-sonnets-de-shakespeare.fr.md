@@ -711,7 +711,7 @@ L'absence peut pâlir mais non glacer la flamme.
 Je ne puis renoncer à l'être que j'aimais;  
 Je vis en toi: le corps peut-il bannir son âme?
 
-Cette àme habite en toi, en toi, logis d'amour,  
+Cette âme habite en toi, en toi, logis d'amour,  
 Qui, la route achevée, a retrouvé son hôte  
 Au jour fixé jadis, inchangé par les jours,  
 Et mouillé de ces pleurs qui laveront ma faute.
@@ -798,7 +798,7 @@ L'esprit reste étranger à ses objets confus.
 
 Trouve-t-il une vue ou très douce ou très rude,  
 Des visages exquis, les êtres les plus laids,  
-"L'ombre ou le jour, la mer, les monts, la solitude,  
+L'ombre ou le jour, la mer, les monts, la solitude,  
 La corneille ou le cygne: il leur donne tes traits!
 
 Mon vrai cœur, débordant de ta vive lumière,  
@@ -841,7 +841,7 @@ Que n'ai-je alors chanté: « Tu vois en moi fleurir
 Un immuable amour sauvé des agonies, »  
 Couronnant le présent et voilant l'avenir!
 
-Je ne pouvais, Ami, — car l'amour c'est l'aurore -  
+Je ne pouvais, Ami, — car l'amour c'est l'aurore —  
 Donner pleine croissance à ce qui croît encore!
 
 ### CXVI
@@ -1168,8 +1168,8 @@ Et c'est de là, je crains, que sort la calomnie.
 
 ### CXXXII
 
-[p. 172] J'aime tes yeux et tes chers yeux, comme en pitié.  
-Des tourments que m'inflige une àme dédaigneuse,  
+[p. 172] J'aime tes yeux et tes chers yeux, comme en pitié  
+Des tourments que m'inflige une âme dédaigneuse,  
 Jetant sur ma douleur leur sanglante amitié,  
 Se sont vêtus de noir ainsi que des pleureuses.
 
@@ -1294,7 +1294,7 @@ Pour qu'elle croie encore à ma naïveté
 Neuve aux détours subtils de ce monde frivole.
 
 Croyant en vain qu'elle me croit adolescent  
-— Au fond elle sait trop que mes jours se déflorent! -  
+— Au fond elle sait trop que mes jours se déflorent! —  
 J'accorde ma créance à sa langue qui ment:  
 Sur nos lèvres le vrai se sèche et s'évapore!
 
@@ -1401,7 +1401,7 @@ Sans donner un regard au bambin qui se fâche.
 Ainsi cours-tu, ma belle, après ce qui te fuit,  
 Tandis que moi, ton nourrisson, après toi vole;  
 Si tu saisis ton rêve, ah! pense à qui te suit,  
-Joue avee moi la mère au baiser qui cajole!
+Joue avec moi la mère au baiser qui cajole!
 
 Puisses-tu donc posséder Will, fuyant désir,  
 Si tu veux bien alors apaiser mes soupirs!
@@ -1474,7 +1474,7 @@ Il se repaît de cette flamme empoisonnée
 Qui flatte les accès d'un appétit brutal.
 
 Au mépris affiché pour sa docte ordonnance,  
-Ma raison, — médecin de mon amour trop fort -  
+Ma raison, — médecin de mon amour trop fort —  
 M'abandonne, et je trouve, en ma désespérance,  
 Que, rebelle à tous soins, le désir c'est la mort!
 
@@ -1561,7 +1561,7 @@ Un triomphe d'amour: que veut de plus la chair?
 Elle se dresse à ton nom cher et te désigne  
 Comme son seul trophée, et jouis d'obéir,  
 Fière, en l'âpre fierté d'être ton serf indigne,  
-Avec toi d'être droite, avee toi de fléchir!
+Avec toi d'être droite, avec toi de fléchir!
 
 Toujours j'appelle « Amour », ô conscience en lutte,  
 La femme à qui je dois ma grandeur et ma chute.

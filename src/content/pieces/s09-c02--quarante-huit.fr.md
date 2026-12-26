@@ -1759,7 +1759,7 @@ qui tendent à me rendre complice de la conduite que tient à
 
 Rome le prince de Canino.
 
-Depuis longtemps, je n'ai aucune espèce de relations avee A
+Depuis longtemps, je n'ai aucune espèce de relations avec A
 
 le fils aîné de Lucien Bonaparte et je déplore de toute mon
 

@@ -4898,7 +4898,7 @@ Qui parle de payer? Nie la dette.
 ORESTE
 
 O vieillard,  
-Force sourde et sinistre, je n'ai pas ton àme d'airain:  
+Force sourde et sinistre, je n'ai pas ton âme d'airain:  
 Je suis de chair. Je suis celui que les dieux ont choisi,;  
 Celui à qui ils ont pensé, — perdu, depuis!  
 justice horrible des dieux!  

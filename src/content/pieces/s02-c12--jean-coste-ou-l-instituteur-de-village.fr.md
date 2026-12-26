@@ -280,7 +280,7 @@ Puis, après avoir fait quelques pas pour s'éloigner, il
 se retourna et, aimable et prévenant
 — Mais faites mieux, monsieur Coste, dit-il. Passez
 chez monsieur l'inspecteur primaire — il prononça ces
-mots en s'inclinant avee déférence et en faisant rouler
+mots en s'inclinant avec déférence et en faisant rouler
 les — et demandez-lui de vous laisser préparer votre
 déménagement. Vos élèves sont encore peu nombreux.
 En attendant l'arrivée de votre remplaçant, chacun de

@@ -2428,7 +2428,7 @@ L'intelligence, l'esprit peuvent suppléer au travail, mais
 ne peuvent remplacer le jugement qui ne mûrit qu'avec
 
 [p. 84] l'âge. Telle est, n'en doutez pas, l'unique cause de la défaite
-qu'a éprouvée monsieur votre fils cette année. M.Roger,avee à
+qu'a éprouvée monsieur votre fils cette année. M.Roger,avec à
 lequel je me suis longtemps entretenu sur son compte, ma ta
 témoigné le désir de le voir redoubler. Quoique je vous en
 ai fait plusieurs fois en vain la proposition, je me détermine

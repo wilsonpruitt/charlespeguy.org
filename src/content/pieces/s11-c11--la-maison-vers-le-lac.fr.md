@@ -168,7 +168,7 @@ Le mystère d'aimer lui fit verser des pleurs;
 LE Il sort et voit s'ouvrir la porte des douleurs,  
 La porte de la vie, au porche de l'église. À  
 Il se retourne encor: au fond, l'encens, des fleurs,  
-L'atmosphère factice où son àme s'est prise,  
+L'atmosphère factice où son âme s'est prise,  
 Devant lui, le soleil brutal, flamme précise,  
 Le Éclaire le réel, le monde des ardeurs.  
 Pourquoi ne pas rester dans la fraîcheur de l'ombre  
@@ -835,7 +835,7 @@ Pardon! — des pleurs de feu me brûlent en glissant,
 Le remords m'a tressé sa poignante guirlande!  
 Pardon! le jour décroît; mes yeux sont fatigués  
 D'avoir cherché là-haut le geste qui pardonne;  
-: Je vois bien la Patrie où votre àme moissonne,  
+: Je vois bien la Patrie où votre âme moissonne,  
 Mais pour franchir la rive, où donc seront les gués
 
 [p. 49] A A tour est blanche au bord des flots indéfinis,  

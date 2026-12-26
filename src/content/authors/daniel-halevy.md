@@ -1,7 +1,7 @@
 ---
 slug: daniel-halevy
-name: Daniel Halevy
-nameSort: Halevy, Daniel
+name: Daniel Halévy
+nameSort: Halévy, Daniel
 born: "1872"
 died: "1962"
 nationality: "French"

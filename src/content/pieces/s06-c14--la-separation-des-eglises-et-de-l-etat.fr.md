@@ -7844,7 +7844,7 @@ nous étions loin de prévoir celui qui nous menace. Défenseurs-nés de la libe
 demandée et pour laquelle beaucoup d'entre eux sont morts,
 nous étions en droit d'espérer qu'on nous la mesurerait
 moins chichement, surtout en présence de la licence accordée par ce pays à ceux qui, par la plume ou par l'image,
-empoisonnent son àme.
+empoisonnent son âme.
 
 Beaucoup d'entre nous étaient partisans décidés et convaincus de la séparation des Églises et de l'État; mais ils
 donnaient au mot « séparation » son sens réel et ancien.

@@ -1360,7 +1360,7 @@ exemplaire de mon nouveau recueil de poèmes intitulé:
 les Flammes du Métamoron. N'est-ce pas un beau titre?
 Quand Enoch fut enlevé tout vif au ciel, il fut changé en
 feu et devint Métamoron, le Grand Esprit de la Cabale.
-Ainsi mon àme s'élève dans le Ciel de la poésie lyrique et
+Ainsi mon âme s'élève dans le Ciel de la poésie lyrique et
 se transforme en feu, en flamme, en lumière.
 [La face du poète] était taillée à coups de hache, et non
 sans ressemblance avec celle d'un Aztèque.. Il tenait dans

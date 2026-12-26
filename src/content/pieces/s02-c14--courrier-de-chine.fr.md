@@ -104,7 +104,7 @@ beaucoup plus tolérant et moins profond que les
 nationalismes français, allemand et anglais.
 
 Quant aux Japonais, je n*en parlerai pas. J'aurais
-aimé approfondir l'état d'àme des vieux commandants à cheveux blancs, qui Samouraïs autrefois
+aimé approfondir l'état d'âme des vieux commandants à cheveux blancs, qui Samouraïs autrefois
 avaient porté le double sabre et s'étaient plus ou
 moins ouvert le ventre; mais je n'ai causer
 qu'avec de jeunes officiers sortis de Polytechnique
