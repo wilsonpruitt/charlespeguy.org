@@ -154,7 +154,7 @@ And it is no less evident that unless one renounces the principle of equality, a
 
 For a year, I had, on three occasions, called the attention of the Chamber to the weakness of our covering force, notably during the winter period, after the departure of the class, and to the disastrous consequences of two-year service for the horsed arms. Two-year service was to be maintained for the infantry; but it was necessary to institute for the cavalry and the horse artillery a service of three years or of thirty months. *(Chamber of Deputies, sittings of June 18, November 29 and December 20, 1912)* Now that I was supporting three-year service for all the arms, the socialist press, M. Jaurès and M. Augagneur in the Commission, reminded me of these declarations, thinking to embarrass me. Later on, in the course of the discussion before the Chamber, they were [p. 35] objected to me a good score of times. I answered regularly that the German armaments constituted *a new fact* considerable enough to justify many other changes of opinion. But my answer appeared to the point, as always happens, only to those who shared my opinion. — I concluded in these terms:
 
-*M. Jaurès cited yesterday, with the greatest praise, the book, indeed admirable, of M. le général Maîtrot on the* Frontières de*l'Est; he believed he found in it, in favor of his thesis, certain arguments; I shall not enter into a debate on that subject; it will be enough for me to give you the conclusion of the book of M. le général Maîtrot, which dates from 1912:*
+*M. Jaurès cited yesterday, with the greatest praise, the book, indeed admirable, of M. le général Maîtrot on the* Frontières de l'Est; *he believed he found in it, in favor of his thesis, certain arguments; I shall not enter into a debate on that subject; it will be enough for me to give you the conclusion of the book of M. le général Maîtrot, which dates from 1912:*
 
 The French and German armies have, on various counts, good tools of war on the use of which each of the two nations can found hopes.
 
@@ -188,7 +188,7 @@ When the German armies are on the Meuse?...
 
 *M. Augagneur, M. Jaurès succeed in persuading us, in convincing us; and a majority is formed in the Army Commission first, then in the Chamber to reject the Government's bill, to maintain two-year service, to bring to it, I concede it, some modifications.*
 
-*And then, tomorrow, the day after tomorrow — I place myself on the very ground of the semi-official article of the* North German*Gazette — although Germany wants peace, although France, Russia want peace, all the same, following a Moroccan or Balkan incident, war breaks out; — and fortune that betrayed Napoleon, that has betrayed the most just causes, fortune betrays us once more, for this cause, this sole cause that, on the battlefields of the East and of the North-East, all the valor of our troops, all the military science of their chiefs were powerless against the numerical superiority of the German army, of a more numerous infantry, of a cavalry more numerous and better trained, of a more abundant artillery.*
+*And then, tomorrow, the day after tomorrow — I place myself on the very ground of the semi-official article of the* North German Gazette *— although Germany wants peace, although France, Russia want peace, all the same, following a Moroccan or Balkan incident, war breaks out; — and fortune that betrayed Napoleon, that has betrayed the most just causes, fortune betrays us once more, for this cause, this sole cause that, on the battlefields of the East and of the North-East, all the valor of our troops, all the military science of their chiefs were powerless against the numerical superiority of the German army, of a more numerous infantry, of a cavalry more numerous and better trained, of a more abundant artillery.*
 
 [p. 37] *Well then, I do not say that the struggle would be ended that day: the war, in 1870, was ended neither by the first defeats nor by Sedan; but I say that, that day, if I had on my conscience having set aside the formal, unanimous conclusions of the Superior Council of War, where there sit men like general Galliéni, general Pau, general Joffre, general Marion, in order to follow in their political conceptions or in their strategic conceptions M. Augagneur and M. Jaurès, I should never forgive myself for it.*
 
@@ -200,7 +200,7 @@ When the German armies are on the Meuse?...
 
 *I have thus told the Chamber, on various occasions, my particular conception of the military reform, but I refuse to put in the balance my ideas and the reasoned conclusions of the men who will tomorrow have the responsibility before the enemy.*
 
-*This admirable movement of opinion that has been produced for some weeks, of which the *Times* said that never has a free democracy given a more splendid example, this movement is, for the country, a moral victory. The rejection of the bill by the Chamber, that would be a defeat, and what a defeat! I beg the Commission not to let doubt hover any longer over its resolutions. We shall examine in detail the Government's bill, a bill that, in my view, ought to have been contained in two articles. But let us not delay in ratifying its principle. Let us have the courage to pay by the only sacrifice that can remedy it for the diminution of our birth rate. The law that is proposed to us increases, in considerable proportions, the fighting force of the army. It increases it by the more considerable number of effectives. It increases it by a more effective instruction of the units. And all that increases the force of the army, increases the force of the country and consolidates the peace.*
+*This admirable movement of opinion that has been produced for some weeks, of which the* Times *said that never has a free democracy given a more splendid example, this movement is, for the country, a moral victory. The rejection of the bill by the Chamber, that would be a defeat, and what a defeat! I beg the Commission not to let doubt hover any longer over its resolutions. We shall examine in detail the Government's bill, a bill that, in my view, ought to have been contained in two articles. But let us not delay in ratifying its principle. Let us have the courage to pay by the only sacrifice that can remedy it for the diminution of our birth rate. The law that is proposed to us increases, in considerable proportions, the fighting force of the army. It increases it by the more considerable number of effectives. It increases it by a more effective instruction of the units. And all that increases the force of the army, increases the force of the country and consolidates the peace.*
 
 The general discussion continued in the sitting of March 18 over which I presided. At the beginning of the sitting, the minister of War, accompanied by general Joffre and by general Legrand, brought the answers to the questions that had been put to him by the Commission.
 
@@ -2098,13 +2098,13 @@ M. Joseph Reinach. — *I ask for the floor.*
 
 M. le président. — *M. Joseph Reinach has the floor.*
 
-M. Joseph Reinach. — *I feel no difficulty in voting the amendment of our honorable colleague M. Daniel Vincent* (Very good! very good! in the center and [p. 221] on various benches on the*left), but I ask the Chamber to perceive clearly the question that is put to it.*
+M. Joseph Reinach. — *I feel no difficulty in voting the amendment of our honorable colleague M. Daniel Vincent* (Very good! very good! in the center and [p. 221] on various benches on the left), *but I ask the Chamber to perceive clearly the question that is put to it.*
 
 *Article 18 of the bill of the Government and of the Commission establishes the length of service in the active army. Article 19 provides for a series of anticipated releases. Why these releases?*
 
 *From the beginning of this discussion, from the first days when the problem of the prolongation of military service was posed before the country, what did we say? The new German law commands us to an effort corresponding to its threat.*
 
-*What effort? The necessary, all the necessary, nothing but the necessary.* (Applause in the center and on various benches on the*left)*
+*What effort? The necessary, all the necessary, nothing but the necessary.* (Applause in the center and on various benches on the left)
 
 M. Brizon. — *Audacity, again audacity, always audacity!*
 
@@ -2116,7 +2116,7 @@ M. Joseph Reinach. — *We turned toward the Government, and we invited it to as
 
 [p. 222] *On the extreme left.* — *And the others?*
 
-M. Joseph Reinach. — *... beginning with the soldiers belonging to large families and the breadwinners of families, after two years or thirty months of service.* (Interruptions on the extreme left and on various benches on the*left)*
+M. Joseph Reinach. — *... beginning with the soldiers belonging to large families and the breadwinners of families, after two years or thirty months of service.* (Interruptions on the extreme left and on various benches on the left)
 
 M. Betoulle. — *Is that equality?*
 
@@ -2124,15 +2124,15 @@ M. Joseph Reinach. — *The amendment of M. Daniel Vincent voted, what will beco
 
 *This amendment, we can consider it from two points of view: from the military point of view; from the economic and social point of view.*
 
-*From the military point of view, it will increase our effectives in a very strong proportion; we accept it.* (Applause in the center and on various benches on the*left)*
+*From the military point of view, it will increase our effectives in a very strong proportion; we accept it.* (Applause in the center and on various benches on the left)
 
 *From the economic and social point of view, it will suppress the advantages that we wanted to assure by the text of article 19 to categories, interesting among all, of citizens, and we shall thus have done something useless.*
 
-*But, as M. le président du Conseil has said, in a military law, it is the military interest that dominates everything. Your amendment gives us a stronger army, more numerous effectives. We leave you the responsibility of the superfluous effort that it is going to command; we do not resist, we cannot resist its adoption.* (Applause in the center, on the right and on various benches on the*left)*
+*But, as M. le président du Conseil has said, in a military law, it is the military interest that dominates everything. Your amendment gives us a stronger army, more numerous effectives. We leave you the responsibility of the superfluous effort that it is going to command; we do not resist, we cannot resist its adoption.* (Applause in the center, on the right and on various benches on the left)
 
-*We shall maintain, and I am certain that the Government will maintain with the same energy as we, [p. 223] the articles of the bill concerning the fixity and the permanence of effectives. They are the one and the other the vital conditions of the law and of the military progress of our country, and you will leave them intact, whether you maintain or whether you reject the anticipated releases.* (Applause on the same*benches)*
+*We shall maintain, and I am certain that the Government will maintain with the same energy as we, [p. 223] the articles of the bill concerning the fixity and the permanence of effectives. They are the one and the other the vital conditions of the law and of the military progress of our country, and you will leave them intact, whether you maintain or whether you reject the anticipated releases.* (Applause on the same benches)
 
-*There remains to me now but one word to say: after the vote of the amendment of M. Daniel Vincent, will M. Daniel Vincent and his friends vote, like us, with us, for three-year service?* (Lively applause in the center, on the right and on various benches on the left. — Exclamations on the extreme*left)*
+*There remains to me now but one word to say: after the vote of the amendment of M. Daniel Vincent, will M. Daniel Vincent and his friends vote, like us, with us, for three-year service?* (Lively applause in the center, on the right and on various benches on the left. — Exclamations on the extreme left)
 
 The "straight thrust" remained without riposte. Is it necessary to say that M. Vincent and his friends continued to vote against the law?
 
@@ -2485,7 +2485,7 @@ M. Lefas understood raising the limit by one year, but not lowering it.
 
 I asked for the floor:
 
-M. Joseph Reinach. — *I answer the question put by M. Lefas that if you did not lower the age limit of admission to the competitions employments of the State for the young men who have not accomplished their military service, you would create in their favor a veritable privilege, which would not be justified. Those who had been discharged could, indeed, enter before the others into the different functions, into the various employments to which one is admitted after competition. It would be, I repeat it, to create in their favor a veritable privilege. This privilege, the Army Commission did not want to create it. It re-establishes therefore, by this article, equality between those who have done their military service and those who, for reasons very legitimate moreover of physical infirmity, will not have done it.* (Very good! Very*good!)*
+M. Joseph Reinach. — *I answer the question put by M. Lefas that if you did not lower the age limit of admission to the competitions employments of the State for the young men who have not accomplished their military service, you would create in their favor a veritable privilege, which would not be justified. Those who had been discharged could, indeed, enter before the others into the different functions, into the various employments to which one is admitted after competition. It would be, I repeat it, to create in their favor a veritable privilege. This privilege, the Army Commission did not want to create it. It re-establishes therefore, by this article, equality between those who have done their military service and those who, for reasons very legitimate moreover of physical infirmity, will not have done it.* (Very good! Very good!)
 
 And as M. Lefas insisted:
 

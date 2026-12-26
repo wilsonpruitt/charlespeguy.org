@@ -149,7 +149,7 @@ Et il n'est pas moins évident qu'à moins de renoncer au principe de l'égalit�
 
 Depuis un an, j'avais, à trois reprises, appelé l'attention de la Chambre sur la faiblesse de notre couverture, notamment pendant la période d'hiver, après le départ de la classe, et sur les conséquences désastreuses du service de deux ans pour les armes à cheval. Le service de deux ans devait être maintenu pour l'infanterie; mais il fallait instituer pour la cavalerie et l'artillerie à cheval le service de trois ans ou de trente mois. *(Chambre des Députés, séances des 18 juin, 29 novembre et 20 décembre 1912)* Maintenant que j'appuyais le service de trois ans pour toutes les armes, la presse socialiste, M. Jaurès et M. Augagneur à la Commission, me rappelaient ces déclarations, pensant m'embarrasser. Par la suite, au cours de la discussion devant la Chambre, elles m'ont bien [p. 35] été objectées une vingtaine de fois. Je répondais régulièrement que les armements allemands constituaient *un fait nouveau* assez considérable pour légitimer bien d'autres changements d'opinion. Mais ma réponse ne paraissait topique, comme il arrive toujours, qu'à ceux qui partageaient mon opinion. — Je conclus en ces termes:
 
-*M. Jaurès a cité hier, avec les plus grands éloges, le livre, en effet, admirable de M. le général Maîtrot sur les* Frontières de*l'Est; il y a cru trouver, en faveur de sa thèse, certains arguments; je n'entrerai pas dans un débat à ce sujet; il me suffira de vous donner la conclusion du livre de M. le général Maîtrot, qui date de 1912:*
+*M. Jaurès a cité hier, avec les plus grands éloges, le livre, en effet, admirable de M. le général Maîtrot sur les* Frontières de l'Est; *il y a cru trouver, en faveur de sa thèse, certains arguments; je n'entrerai pas dans un débat à ce sujet; il me suffira de vous donner la conclusion du livre de M. le général Maîtrot, qui date de 1912:*
 
 Les armées française et allemande ont, à des titres divers, de bons outils de guerre sur l'emploi desquels chacune des deux nations peut fonder des espérances.
 
@@ -183,7 +183,7 @@ Quand les armées allemandes seront sur la Meuse?...
 
 *M. Augagneur, M. Jaurès réussissent à nous persuader, à nous convaincre; et il se forme une majorité dans la Commission de l'Armée d'abord, puis dans la Chambre pour repousser le projet du Gouvernement, pour maintenir le service de deux ans, pour y apporter, je le concède, quelques modifications.*
 
-*Et puis, demain, après demain — je me place sur le terrain même de l'article officieux de la* Gazette de l'Allemagne du*Nord — bien que l'Allemagne veuille la paix, bien que la France, la Russie veuillent la paix, tout de même, à la suite d'un incident marocain ou balkanique, la guerre éclate; — et la fortune qui a trahi Napoléon, qui a trahi les plus justes causes, la fortune nous trahit une fois de plus, pour cette cause, cette seule cause que, sur les champs de bataille de l'Est et du Nord-Est, toute la valeur de nos troupes, toute la science militaire de leurs chefs ont été impuissantes contre la supériorité numérique de l'armée allemande, d'une infanterie plus nombreuse, d'une cavalerie plus nombreuse et plus entraînée, d'une artillerie plus abondante.*
+*Et puis, demain, après demain — je me place sur le terrain même de l'article officieux de la* Gazette de l'Allemagne du Nord *— bien que l'Allemagne veuille la paix, bien que la France, la Russie veuillent la paix, tout de même, à la suite d'un incident marocain ou balkanique, la guerre éclate; — et la fortune qui a trahi Napoléon, qui a trahi les plus justes causes, la fortune nous trahit une fois de plus, pour cette cause, cette seule cause que, sur les champs de bataille de l'Est et du Nord-Est, toute la valeur de nos troupes, toute la science militaire de leurs chefs ont été impuissantes contre la supériorité numérique de l'armée allemande, d'une infanterie plus nombreuse, d'une cavalerie plus nombreuse et plus entraînée, d'une artillerie plus abondante.*
 
 [p. 37] *Eh bien, je ne dis pas que la lutte serait terminée ce jour-là: la guerre, en 1870, n'a été terminée ni par les premières défaites ni par Sedan; mais je dis que, ce jour-là, si j'avais sur la conscience d'avoir écarté les conclusions formelles, unanimes, du Conseil supérieur de la Guerre, où siègent des hommes comme le général Galliéni, le général Pau, le général Joffre, le général Marion, pour suivre dans leurs conceptions politiques ou dans leurs conceptions stratégiques M. Augagneur et M. Jaurès, je ne me le pardonnerais jamais.*
 
@@ -195,7 +195,7 @@ Quand les armées allemandes seront sur la Meuse?...
 
 *J'ai dit ainsi à la Chambre, à diverses reprises, ma conception particulière de la réforme militaire, mais je me refuse à mettre en balance mes idées et les conclusions motivées des hommes qui auront demain la responsabilité devant l'ennemi.*
 
-*Ce mouvement admirable d'opinion qui s'est produit depuis quelques semaines, dont le *Times* a dit que jamais libre démocratie n'a donné plus splendide exemple, ce mouvement, c'est, pour le pays, une victoire morale. Le rejet du projet par la Chambre, ce serait une défaite, et quelle défaite! Je supplie la Commission de ne pas laisser plus longtemps planer le doute sur ses résolutions. Nous examinerons dans le détail le projet du Gouvernement, projet qui, à mon sens, aurait dû tenir en deux articles. Mais ne tardons pas à en ratifier le principe. Ayons le courage de payer par le seul sacrifice qui puisse y remédier la diminution de notre natalité. La loi qui nous est proposée accroît, dans des proportions considérables, la force combative de l'armée. Elle l'accroît par le nombre plus considérable des effectifs. Elle l'accroît par une instruction plus efficace des unités. Et tout ce qui accroît la force de l'armée, accroît la force du pays et consolide la paix.*
+*Ce mouvement admirable d'opinion qui s'est produit depuis quelques semaines, dont le* Times *a dit que jamais libre démocratie n'a donné plus splendide exemple, ce mouvement, c'est, pour le pays, une victoire morale. Le rejet du projet par la Chambre, ce serait une défaite, et quelle défaite! Je supplie la Commission de ne pas laisser plus longtemps planer le doute sur ses résolutions. Nous examinerons dans le détail le projet du Gouvernement, projet qui, à mon sens, aurait dû tenir en deux articles. Mais ne tardons pas à en ratifier le principe. Ayons le courage de payer par le seul sacrifice qui puisse y remédier la diminution de notre natalité. La loi qui nous est proposée accroît, dans des proportions considérables, la force combative de l'armée. Elle l'accroît par le nombre plus considérable des effectifs. Elle l'accroît par une instruction plus efficace des unités. Et tout ce qui accroît la force de l'armée, accroît la force du pays et consolide la paix.*
 
 La discussion générale continua dans la séance du 18 mars que je présidais. Au début de la séance, le ministre de la Guerre, accompagné du général Joffre et du général Legrand, apporta les réponses aux questions qui lui avaient été posées par la Commission.
 
@@ -2093,13 +2093,13 @@ M. Joseph Reinach. — *Je demande la parole.*
 
 M. le président. — *La parole est à M. Joseph Reinach.*
 
-M. Joseph Reinach. — *Je n'éprouve aucune difficulté à voter l'amendement de notre honorable collègue M. Daniel Vincent* (Très bien! très bien! au centre et [p. 221] sur divers bancs à*gauche), mais je demande à la Chambre d'apercevoir avec netteté la question qui lui est posée.*
+M. Joseph Reinach. — *Je n'éprouve aucune difficulté à voter l'amendement de notre honorable collègue M. Daniel Vincent* (Très bien! très bien! au centre et [p. 221] sur divers bancs à gauche), *mais je demande à la Chambre d'apercevoir avec netteté la question qui lui est posée.*
 
 *L'article 18 du projet du Gouvernement et de la Commission établit la durée du service dans l'armée active. L'article 19 prévoit une série de libérations anticipées. Pourquoi ces libérations?*
 
 *Dès le début de cette discussion, dès les premiers jours où le problème de la prolongation du service militaire s'est posé devant le pays, qu'avons-nous dit? La loi allemande nouvelle nous ordonne un effort correspondant à sa menace.*
 
-*Quel effort? Le nécessaire, tout le nécessaire, rien que le nécessaire.* (Applaudissements au centre et sur divers bancs à*gauche)*
+*Quel effort? Le nécessaire, tout le nécessaire, rien que le nécessaire.* (Applaudissements au centre et sur divers bancs à gauche)
 
 M. Brizon. — *De l'audace, encore de l'audace, toujours de l'audace!*
 
@@ -2111,7 +2111,7 @@ M. Joseph Reinach. — *Nous nous sommes tournés vers le Gouvernement, et nous 
 
 [p. 222] *A l'extrême gauche.* — *Et les autres?*
 
-M. Joseph Reinach. — *... en commençant par les militaires appartenant à des familles nombreuses et les soutiens de famille, après deux ans ou trente mois de service.* (Interruptions à l'extrême gauche et sur divers bancs à*gauche)*
+M. Joseph Reinach. — *... en commençant par les militaires appartenant à des familles nombreuses et les soutiens de famille, après deux ans ou trente mois de service.* (Interruptions à l'extrême gauche et sur divers bancs à gauche)
 
 M. Betoulle. — *C'est cela l'égalité?*
 
@@ -2119,15 +2119,15 @@ M. Joseph Reinach. — *L'amendement de M. Daniel Vincent voté, que deviendront
 
 *Cet amendement, nous pouvons le considérer à deux points de vue: au point de vue militaire; au point de vue économique et social.*
 
-*Au point de vue militaire, il augmentera nos effectifs dans une proportion très forte; nous l'acceptons.* (Applaudissements au centre et sur divers bancs à*gauche)*
+*Au point de vue militaire, il augmentera nos effectifs dans une proportion très forte; nous l'acceptons.* (Applaudissements au centre et sur divers bancs à gauche)
 
 *Au point de vue économique et social, il supprimera les avantages que nous voulions assurer par le texte de l'article 19 à des catégories, intéressantes entre toutes, de citoyens, et nous aurons fait ainsi de l'inutile.*
 
-*Mais, comme l'a dit M. le président du Conseil, dans une loi militaire, c'est l'intérêt militaire qui domine tout. Votre amendement nous donne une armée plus forte, des effectifs plus nombreux. Nous vous laissons la responsabilité de l'effort superflu qu'il va commander; nous ne résistons pas, nous ne pouvons pas résister à son adoption.* (Applaudissements au centre, à droite et sur divers bancs à*gauche)*
+*Mais, comme l'a dit M. le président du Conseil, dans une loi militaire, c'est l'intérêt militaire qui domine tout. Votre amendement nous donne une armée plus forte, des effectifs plus nombreux. Nous vous laissons la responsabilité de l'effort superflu qu'il va commander; nous ne résistons pas, nous ne pouvons pas résister à son adoption.* (Applaudissements au centre, à droite et sur divers bancs à gauche)
 
-*Nous maintiendrons, et je suis certain que le Gouvernement maintiendra avec la même énergie que nous, [p. 223] les articles du projet concernant la fixité et la permanence des effectifs. Elles sont l'une et l'autre les conditions vitales de la loi et du progrès militaire de notre pays, et vous les laisserez intactes, que vous mainteniez ou que vous repoussiez les libérations anticipées.* (Applaudissements sur les mêmes*bancs)*
+*Nous maintiendrons, et je suis certain que le Gouvernement maintiendra avec la même énergie que nous, [p. 223] les articles du projet concernant la fixité et la permanence des effectifs. Elles sont l'une et l'autre les conditions vitales de la loi et du progrès militaire de notre pays, et vous les laisserez intactes, que vous mainteniez ou que vous repoussiez les libérations anticipées.* (Applaudissements sur les mêmes bancs)
 
-*Il ne me reste maintenant qu'un mot à dire: après le vote de l'amendement de M. Daniel Vincent, M. Daniel Vincent et ses amis voteront-ils, comme nous, avec nous, le service de trois ans?* (Vifs applaudissements au centre, à droite et sur divers bancs à gauche. — Exclamations à l'extrême*gauche)*
+*Il ne me reste maintenant qu'un mot à dire: après le vote de l'amendement de M. Daniel Vincent, M. Daniel Vincent et ses amis voteront-ils, comme nous, avec nous, le service de trois ans?* (Vifs applaudissements au centre, à droite et sur divers bancs à gauche. — Exclamations à l'extrême gauche)
 
 Le « coup droit » resta sans riposte. Est-il nécessaire de dire que M. Vincent et ses amis continuèrent à voter contre la loi?
 
@@ -2480,7 +2480,7 @@ M. Lefas comprenait qu'on élevât d'un an la limite, mais non qu'on l'abaissât
 
 Je demandai la parole:
 
-M. Joseph Reinach. — *Je réponds à la question posée par M. Lefas que si vous n'abaissiez pas la limite d'âge d'admission aux concours emplois de l'État pour les jeunes gens qui n'ont pas accompli leur service militaire, vous créeriez en leur faveur un véritable privilège, qui ne se justifierait pas. Ceux qui auraient été réformés pourraient, en effet, entrer avant les autres dans les différentes fonctions, dans les divers emplois où l'on est admis après concours. Ce serait, je le répète, créer en leur faveur un véritable privilège. Ce privilège, la Commission de l'Armée n'a pas voulu le créer. Elle rétablit donc, par cet article, l'égalité entre ceux qui ont fait leur service militaire et ceux qui, pour des raisons fort légitimes d'ailleurs d'infirmité physique, ne l'auront pas fait.* (Très bien! Très*bien!)*
+M. Joseph Reinach. — *Je réponds à la question posée par M. Lefas que si vous n'abaissiez pas la limite d'âge d'admission aux concours emplois de l'État pour les jeunes gens qui n'ont pas accompli leur service militaire, vous créeriez en leur faveur un véritable privilège, qui ne se justifierait pas. Ceux qui auraient été réformés pourraient, en effet, entrer avant les autres dans les différentes fonctions, dans les divers emplois où l'on est admis après concours. Ce serait, je le répète, créer en leur faveur un véritable privilège. Ce privilège, la Commission de l'Armée n'a pas voulu le créer. Elle rétablit donc, par cet article, l'égalité entre ceux qui ont fait leur service militaire et ceux qui, pour des raisons fort légitimes d'ailleurs d'infirmité physique, ne l'auront pas fait.* (Très bien! Très bien!)
 
 Et comme M. Lefas insistait:
 
