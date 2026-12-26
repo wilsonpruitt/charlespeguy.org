@@ -31,17 +31,17 @@ DED.
 ID. MART.  
 MCMII
 
-[p. VII] In its real form, the Tragedy of ELEKTRA and ORESTES is not divided into acts; for the needs of the Theater, however, the IX scenes may be distributed into 3 acts
+[p. VII] In its real form, the Tragedy of ELEKTRE and ORESTE is not divided into acts; for the needs of the Theater, however, the IX scenes may be distributed into 3 acts
 
 ### ROLES
 
 [p. XI] JUPITER, in the form of THESEUS, king of Athens.  
-TANTALUS, a centenarian.  
+TANTALE, a centenarian.  
 A SHADE.  
-ORESTES.  
-ELEKTRA.  
-KLYTEMNESTRA.  
-ÆGISTHUS.  
+ORESTE.  
+ELEKTRE.  
+KLYTEMNESTRE.  
+ÆGISTHE.  
 GLAIA, the nurse.  
 ŒNOPS, the leader of the chorus.  
 *THE CHORUS* Veterans of AGAMEMNON, guardians of the tombs in the sacred precinct.
@@ -62,13 +62,13 @@ In the background, the sacred wood, and the road that goes down into the city.
 
 In the distance, the torrent and the scorched plain.
 
-The whole right side occupied by a pine wood. In the middle distance, a small temple in the clearing. A spring; further forward, facing the palace, the tomb of Agamemnon. Behind the tomb, an olive tree. At the foot of the tree, a man lying down: it is ORESTES. He is asleep. Near him, between the great olive tree and the tomb, Œnops, who watches over him.
+The whole right side occupied by a pine wood. In the middle distance, a small temple in the clearing. A spring; further forward, facing the palace, the tomb of Agamemnon. Behind the tomb, an olive tree. At the foot of the tree, a man lying down: it is ORESTE. He is asleep. Near him, between the great olive tree and the tomb, Œnops, who watches over him.
 
 On the other edge of the stage, in the angle of the palace and the sheer rocks, JUPITER will appear, invisible to all those who are not in this recess lodged upon the precipice.
 
 The curtain does not open, and the Chorus does not come on stage, until after the first two cries.
 
-VOICE OF TANTALUS  
+VOICE OF TANTALE  
 Jupiter! Jupiter!...  
 *(The curtain opens. The Chorus enters behind the Choryphaeus. One by one. They are searching.)*
 
@@ -78,7 +78,7 @@ CHORUS
 *A cry funereal and clear...*  
 *From this side! Halt, you: make no noise.*
 
-[p. 4] VOICE OF TANTALUS  
+[p. 4] VOICE OF TANTALE  
 Jupiter! Jupiter!
 
 CHORUS  
@@ -94,7 +94,7 @@ CHORUS
 *— From there.*  
 *— No, from everywhere, from the stones.*
 
-VOICE OF TANTALUS, *nearer and nearer*  
+VOICE OF TANTALE, *nearer and nearer*  
 Jupiter! Jupiter!...
 
 CHORUS  
@@ -114,7 +114,7 @@ CHORYPHAEUS I
 I  
 *Blood is the father.*
 
-VOICE OF TANTALUS  
+VOICE OF TANTALE  
 Jupiter! Jupiter!...
 
 II  
@@ -169,7 +169,7 @@ II
 *Apollo strikes the stones with his sharp arrows,*  
 *And the stones complain.*
 
-[p. 7] VOICE OF TANTALUS  
+[p. 7] VOICE OF TANTALE  
 Jupiter! Jupiter!...
 
 I  
@@ -183,7 +183,7 @@ II
 
 I  
 *Do not call him. He guards a man who sleeps:*  
-*The royal Elektra, a while ago, charged him to watch*  
+*The royal Elektre, a while ago, charged him to watch*  
 *Over this sad stranger, a pale fugitive who trembles*  
 *And who hides.*
 
@@ -200,12 +200,12 @@ II
 *Everything, here,*  
 *Is henceforth mystery.*
 
-[p. 8] VOICE OF TANTALUS  
+[p. 8] VOICE OF TANTALE  
 Jupiter! Jupiter!...
 
 I  
 *Come. Terror drives me away. I recognize the voice.*  
-*Know it: it is Tantalus who hails;*  
+*Know it: it is Tantale who hails;*  
 *Already last night, the ancient king cursed*  
 *The earth and the sky, from the height of his tower.*
 
@@ -222,7 +222,7 @@ I
 *Of the waves runs over the plain of the sea, the course*  
 *Is open to every evil, provided only that it be strong.*
 
-VOICE OF TANTALUS  
+VOICE OF TANTALE  
 Jupiter! Jupiter!...
 
 II  
@@ -247,31 +247,31 @@ IV
 *There we shall be able to sleep.*  
 *(Exit the Chorus.)*
 
-VOICE OF TANTALUS  
+VOICE OF TANTALE  
 Jupiter! Jupiter!...  
 *(Enter Jupiter. — He is dressed entirely in white shot with gold. — He wears the petasus, and holds in his hand an olive staff.)*
 
 JUPITER  
-I am here, Tantalus. I arrive and you do not know it.  
+I am here, Tantale. I arrive and you do not know it.  
 You, in the black palace, and you, in the blue shade of the wood,  
 You sleep. At the height of the day, for a terrible night  
 Gather strength, unhappy ones. I have heard you,  
 Burning stones of Mycenae: here I am.
 
-VOICE OF TANTALUS, *it moves away*  
+VOICE OF TANTALE, *it moves away*  
 Jupiter!
 
 JUPITER  
 I come to deliver your line, but not you.
 
-[p. 10] VOICE OF TANTALUS  
+[p. 10] VOICE OF TANTALE  
 Jupiter!
 
 JUPITER  
 Call no more. You will find me again. Fall asleep  
 For a moment, panting voices. Not a stone, here,  
 But has steeped in some crime whose remorse haunts it.  
-As Tantalus is weary of all that he has done, wearied  
+As Tantale is weary of all that he has done, wearied  
 Of all that he has seen the rock leans over the abyss.  
 I come neither to punish nor to absolve. I have come  
 To finish everything. When the cup of horror is full  
@@ -282,7 +282,7 @@ Face to face, the tombs and the beds, the criminals
 And the victims: all criminals in truth, and all  
 Victims.
 
-VOICE OF TANTALUS, *from very far off*  
+VOICE OF TANTALE, *from very far off*  
 Jupiter!
 
 JUPITER  
@@ -290,7 +290,7 @@ Here, as everywhere,
 The pride of man has done it all, and the blind passion  
 Of woman for blood and love, — love,  
 Laughter of the blood... No longer, over this land, must there hover  
-Unappeasably the shade of the frightful Tantalus,  
+Unappeasably the shade of the frightful Tantale,  
 He whom I had to condemn to live, until now,  
 In chastisement of a strength without laws, and of the pride  
 That he put into crime, that drunkenness of energy.  
@@ -305,7 +305,7 @@ The implacable player who plays the game of death
 Has so weighed down his fingers on the brow of the Atreidae,  
 That the blood spurts from it and with the same spurt delivers it.
 
-VOICE OF TANTALUS, *very far off*  
+VOICE OF TANTALE, *very far off*  
 Jupiter!
 
 JUPITER  
@@ -338,21 +338,21 @@ One day too life will be equal in hearts.
 
 ### SCENE II
 
-[p. 13] ELEKTRA comes out of the palace with GLAIA, the nurse. They speak low. At every moment, ELEKTRA restrains the good woman.
+[p. 13] ELEKTRE comes out of the palace with GLAIA, the nurse. They speak low. At every moment, ELEKTRE restrains the good woman.
 
 GLAIA  
-Is it possible? Orestes?
+Is it possible? Oreste?
 
-ELEKTRA  
+ELEKTRE  
 Come, you shall see him: there. It is he.
 
 GLAIA  
 Blessed be the day that gives him back to me.  
 *(She rushes forward and calls:)*  
-Orestes!  
-*(Elektra holds her back in anger and puts her hand over her mouth.)*
+Oreste!  
+*(Elektre holds her back in anger and puts her hand over her mouth.)*
 
-ELEKTRA  
+ELEKTRE  
 Madwoman! Do you want to destroy him, wretch? and give him up?  
 Is he not already dead for those who are here?  
 If they knew, the tyrants, that the son sleeps there, at the foot  
@@ -361,18 +361,18 @@ Of his father's tomb, before our eyes they would kill him.
 GLAIA  
 Do not ill-treat me. Joy leads my old heart astray.
 
-[p. 14] ELEKTRA, *ardent, smiling*  
+[p. 14] ELEKTRE, *ardent, smiling*  
 Weep then, if you will; look at him with joined hands;  
 But take care: do not forget the vultures, masters of the air.
 
 GLAIA  
-Orestes, my Orestes!  
+Oreste, my Oreste!  
 *(She weeps. Œnops approaches with caution.)*
 
 ŒNOPS  
 Shall I let him sleep still?
 
-ELEKTRA  
+ELEKTRE  
 Yes, we are here. We shall watch over him in your place.  
 Go, Œnops, go and keep a lookout. Go and forewarn our people.  
 Alert them; bind them by an oath; and all,  
@@ -381,50 +381,50 @@ All of you be on the listen.
 ŒNOPS  
 They will all want to see him.
 
-ELEKTRA  
+ELEKTRE  
 Here, lead them by and by to their master: let them come  
 To do him homage, to defend him, to save him, if need be.  
 But not a word: fear even the sound of your voice.  
 *(Exit Œnops.)*
 
 GLAIA  
-Do not be angry... Orestes, my nursling, my son...  
-Why do you grip my hand, Elektra, fit to break it?
+Do not be angry... Oreste, my nursling, my son...  
+Why do you grip my hand, Elektre, fit to break it?
 
-[p. 15] ELEKTRA  
-Nurse, dear nurse, he is here! He! Orestes...
+[p. 15] ELEKTRE  
+Nurse, dear nurse, he is here! He! Oreste...
 
 GLAIA  
 You are weeping too, my daughter...
 
-ELEKTRA, *somber*  
+ELEKTRE, *somber*  
 Joy, O gods, joy...
 
 GLAIA  
 It is he! I should have known him among a thousand. It is he!
 
-ELEKTRA, *with pride*  
+ELEKTRE, *with pride*  
 He alone could have that air.
 
 GLAIA  
 He is beautiful as gold.
 
-ELEKTRA  
+ELEKTRE  
 Beautiful as his father, nurse, — beautiful as the King  
 That he is, — *(she half laughs)*  
 Beautiful as vengeance. O day, you have come!
 
 GLAIA  
-Never have I seen you thus: You are laughing, Elektra.
+Never have I seen you thus: You are laughing, Elektre.
 
-ELEKTRA  
+ELEKTRE  
 Joy! and pride, and hope. I seem to be born again;  
 My heart revives. Ha, to avenge oneself, — and to avenge you, my father!
 
 [p. 16] GLAIA  
 Do not wake him: he looks spent with fatigue.
 
-ELEKTRA  
+ELEKTRE  
 He is weary of the road; he is weary of having waited;  
 But sleep will give him back his strength, to act.
 
@@ -433,7 +433,7 @@ Ha, he is only a child! He sleeps, and he shudders: he dreams;
 A painful dream oppresses him; and who knows if he will want  
 To do what you expect of him? First, let him live.
 
-ELEKTRA, *with fury*  
+ELEKTRE, *with fury*  
 Unworthy slave that you are! in marrow and bone!  
 If he will want it? But why then do you think he has come?  
 All will be done this evening, — this evening, this very evening, do you hear?
@@ -441,7 +441,7 @@ All will be done this evening, — this evening, this very evening, do you hear?
 GLAIA  
 How, my daughter?
 
-ELEKTRA, *imperious*  
+ELEKTRE, *imperious*  
 Do not shake your head... I say,  
 All will be done this evening, or can never be done.  
 The storm is ripe, ripe to bursting. How? I do not know.  
@@ -449,9 +449,9 @@ It must be: action will bring aid to action.
 
 GLAIA, *plaintive*  
 Lost, then, as soon as found again! My poor child!  
-Alas, will Orestes have to take in his turn...
+Alas, will Oreste have to take in his turn...
 
-[p. 17] ELEKTRA  
+[p. 17] ELEKTRE  
 The axe?  
 He will take it, and the knife in the other hand; I myself  
 Will put the weapons in his fist.
@@ -459,39 +459,39 @@ Will put the weapons in his fist.
 GLAIA  
 Unhappy man!...
 
-ELEKTRA, *with contempt*  
+ELEKTRE, *with contempt*  
 Happy rather to be a man, and to claim his right.
 
 GLAIA  
 What are you going to do, meanwhile? A thousand deaths threaten us...
 
-ELEKTRA, *embraces her*  
+ELEKTRE, *embraces her*  
 You will die with us, if need be?
 
 GLAIA  
-With my Orestes?  
+With my Oreste?  
 With my son? Ah! you do not doubt it: I have some of my blood  
 In his veins; he has some of mine, he was nourished on me.  
 But where do you mean to hide him? If his mother sees him,  
 He is lost.
 
-ELEKTRA  
+ELEKTRE  
 Yes, she is a mother deadly to her children. Listen,  
 Overwhelmed with heat, they are all asleep in the palace.  
 The guardians of the tombs, they too, are asleep in the wood;  
 But all of them are ours. Œnops, you saw him just now,  
 [p. 18] Is forewarned; to go and fetch you, I left him  
-Orestes in his keeping; he wept for joy, like yourself;  
+Oreste in his keeping; he wept for joy, like yourself;  
 And he awaits only the master's waking to kiss  
 His knees, to serve him and to have him recognized.
 
 GLAIA  
 Certainly, they are all faithful, all brave men, old soldiers  
-Of the great war... But how to hide you from Ægisthus  
+Of the great war... But how to hide you from Ægisthe  
 And from the Queen? They are suspicious, you know it; no one enters  
 This palace any more, once the day declines...
 
-ELEKTRA  
+ELEKTRE  
 And yet,  
 This evening all will be done. It is not a matter of fleeing them,  
 But of...
@@ -499,14 +499,14 @@ But of...
 GLAIA, *frightened*  
 What? this evening?
 
-ELEKTRA  
+ELEKTRE  
 Both of them! It is for the gods  
 To provide.
 
 GLAIA  
 Both... of them? You say: both of them?
 
-ELEKTRA  
+ELEKTRE  
 Yes.  
 Both of them.
 
@@ -515,8 +515,8 @@ This evening? No doubt, there will be a feast
 In honor of Theseus, the guest of Agamemnon, the king  
 Of Athens; he is to come; his arrival is awaited.
 
-ELEKTRA, *calm*  
-That is what I have counted on: Orestes unnoticed will be able  
+ELEKTRE, *calm*  
+That is what I have counted on: Oreste unnoticed will be able  
 To slip behind the door; I shall be there,  
 Or you, to hide him, to defend him, to help him.  
 Then... It is for Destiny to do.
@@ -524,20 +524,20 @@ Then... It is for Destiny to do.
 GLAIA  
 Yes... Alas, my daughter.
 
-ELEKTRA  
+ELEKTRE  
 Cease moaning.  
 *(Both go little by little near the tomb.)*
 
 GLAIA  
 Good gods, what is going to happen?
 
-ELEKTRA  
+ELEKTRE  
 If you are afraid, go away!
 
 GLAIA  
 You send me away?
 
-ELEKTRA  
+ELEKTRE  
 No; but then  
 Cease moaning.
 
@@ -545,10 +545,10 @@ Cease moaning.
 Ha, provided he be saved, what does it matter?  
 O may he be so, may the gods at last permit it!
 
-ELEKTRA, *violent*  
+ELEKTRE, *violent*  
 Speak to me of my gods! do not speak of the gods:  
 I have too many enemies among them; they have betrayed us too much.  
-But if Orestes lives, if he is saved, if he is here,  
+But if Oreste lives, if he is saved, if he is here,  
 It is Destiny that willed it: let Destiny finish  
 What it has undertaken.
 
@@ -556,7 +556,7 @@ GLAIA
 Take care, O violent girl,  
 Not to rouse the celestial powers to revolt.
 
-ELEKTRA, *calm*  
+ELEKTRE, *calm*  
 I adore  
 Destiny that reigns over the gods; and I adore  
 The gods who accomplish it.
@@ -565,14 +565,14 @@ GLAIA
 You know more of it than I.  
 I shall obey, command: one must always obey you.  
 My daughter, have pity, though, have pity on your brother.  
-*(She kneels near Orestes who sleeps.)*  
+*(She kneels near Oreste who sleeps.)*  
 How he sleeps!... He is so young... His face is so grave  
 And yet!... To find him again thus... I should not have believed it...  
 He is tall, he is strong, — but alas, how pale he is!  
-Elektra, listen: he murmurs... he dreams strangely:  
+Elektre, listen: he murmurs... he dreams strangely:  
 He suffers... Ha! how ravaged he is...
 
-[p. 21] ELEKTRA, *looks at him, calm*  
+[p. 21] ELEKTRE, *looks at him, calm*  
 You cannot know;  
 It is his duty that works in him, and holy anger.
 
@@ -580,7 +580,7 @@ GLAIA, *on her knees*
 Exhausted, exhausted, in truth. A child's brow,  
 And the sadness of an old man: — What suffering!...
 
-ELEKTRA  
+ELEKTRE  
 Think of mine too, Glaïa: it is the common treasure  
 Of the family. How wicked the gods are! What account  
 Did they take of the great Agamemnon's piety?  
@@ -598,19 +598,19 @@ GLAIA, *in tears*
 He is all bathed in sweat; his hair sticks  
 To his brow; see: certainly, he dreams like a sick man.
 
-ELEKTRA, *bitter care*  
-Unjust gods! Struck by one of you no doubt, Orestes  
+ELEKTRE, *bitter care*  
+Unjust gods! Struck by one of you no doubt, Oreste  
 Sleeps without joy on the threshold of his work: he will not accomplish  
 [p. 22] Joyously the plowing of joyous vengeance;  
 He will finish his furrow only when stung by the gadflies,  
 And under the harsh goad of bitter sadness.  
 Thus, the act for him will not have the happiness  
 That it should have had! But so be it! Let us first do what must be done!  
-*(Glaïa kisses Orestes.)*
+*(Glaïa kisses Oreste.)*
 
 GLAIA  
 I sponge away with kisses the cruel sweat...  
-Orestes, Orestes! Dear head...
+Oreste, Oreste! Dear head...
 
 ELEKTRE, *calm*  
 You are waking him.
@@ -5850,40 +5850,40 @@ Come, let me weep.
 [p. 203] ELEKTRE  
 I can bear it no longer; my heart is breaking.
 
-TANTALUS  
-Hesitate no more, Orestes; come take possession  
+TANTALE  
+Hesitate no more, Oreste; come take possession  
 Of your domain: I contemplate it from here.  
 The rock is straight as the cutting edge of hatred,  
 Come, I tell you, come hurl yourself down.
 
-ORESTES, *walks*  
+ORESTE, *walks*  
 I shall go.  
-Let me be. Farewell, Elektra. Come, let me be.
+Let me be. Farewell, Elektre. Come, let me be.
 
-ELEKTRA, *throws herself upon him and holds him back*  
+ELEKTRE, *throws herself upon him and holds him back*  
 No, no, you shall not do it. He has not his reason,  
 Help!
 
-GLAIA, *joins Elektra*  
-Orestes, child... Listen to us!
+GLAIA, *joins Elektre*  
+Oreste, child... Listen to us!
 
-ORESTES  
-I shall go. Do not weep, nurse. Elektra, farewell.
+ORESTE  
+I shall go. Do not weep, nurse. Elektre, farewell.
 
-ELEKTRA, *to the chorus*  
+ELEKTRE, *to the chorus*  
 Help, you! Œnops! And all of you! Can it be  
 That you abandon him to his delirium?
 
-TANTALUS  
-Orestes!
+TANTALE  
+Oreste!
 
 [p. 204] CHORUS  
 *I can no longer lend my hands to the catastrophes*  
-*Of the fatal house: Elektra, like me*  
+*Of the fatal house: Elektre, like me*  
 *Let destiny do its work: you can change nothing in it.*
 
-TANTALUS  
-Orestes, the deep precipice calls you.  
+TANTALE  
+Oreste, the deep precipice calls you.  
 Black, it has its eye on you; wide, it opens its arms to you.  
 They sleep there, all the ancestors: listen, they are  
 Awakened at your voice; they want to answer you;  
@@ -5893,34 +5893,34 @@ Of the age-old night. One leap, and lie down.
 Make haste! make haste! You shall have sleep;  
 It is the hour of rest.
 
-ELEKTRA and GLAIA, *cries*  
+ELEKTRE and GLAIA, *cries*  
 Ha, he is running!  
 Ha, lost!  
-Stay, listen to me, dear brother! Orestes!
+Stay, listen to me, dear brother! Oreste!
 
-ORESTES, *struggles*  
+ORESTE, *struggles*  
 I am going. I am there. I want to sleep with you all, accursed ones,  
 This night, black guests, gnawers of the somber abyss.  
-Live, you, if you will, Elektra, sister of stone.
+Live, you, if you will, Elektre, sister of stone.
 
-ELEKTRA, *great cry*  
+ELEKTRE, *great cry*  
 Stop, stop, I am at your knees, I weep!  
 Have pity, O my dear brother, have pity on your sister,  
 Who has only you.
 
-[p. 205] ORESTES  
-Farewell, Elektra, farewell, dearest!
+[p. 205] ORESTE  
+Farewell, Elektre, farewell, dearest!
 
-ELEKTRA  
+ELEKTRE  
 A little time yet, and it will be day, hope!  
 Soon the innocent light will appear,  
 Which gives life back to the heart. Soon, O unhappy one,  
 Soon the dawn! Soon!
 
-TANTALUS  
+TANTALE  
 Death, death!
 
-ORESTES  
+ORESTE  
 I shall go.  
 *(He rushes forward. Enter Jupiter.)*
 
@@ -5928,7 +5928,7 @@ I shall go.
 
 [p. 206] JUPITER appears.
 
-He bears a staff of gold that ends in a hand. He passes between TANTALUS and ORESTES. He makes ORESTES draw back before him.
+He bears a staff of gold that ends in a hand. He passes between TANTALE and ORESTE. He makes ORESTE draw back before him.
 
 Moonlight. The moon visible above the tomb.
 
@@ -5946,16 +5946,16 @@ And the victim, at last, who wants to strike himself again.
 JUPITER  
 Come to me, son of Agamemnon: your guest-friend claims you.
 
-TANTALUS, *frenzied laugh*  
+TANTALE, *frenzied laugh*  
 Ha, dupe! Ah, wretch! Before this one, you owe yourself  
 To the ravine: it claimed you first, you know it:  
 The line is lost; the line cannot be saved.  
 Let it perish, O Jupiter, to your face let it perish!
 
 [p. 207] JUPITER  
-It shall live, Orestes.
+It shall live, Oreste.
 
-TANTALUS  
+TANTALE  
 And since I must remain,  
 May I live to see it perish totally.
 
@@ -5966,7 +5966,7 @@ The dreadful old man?
 JUPITER  
 One must leave him to them.
 
-TANTALUS, *to the Chorus*  
+TANTALE, *to the Chorus*  
 I defy you, slaves; bark, in the kennel.  
 Black ear of the night, hear them: you know them  
 From long ago: here, below, everywhere and in spite of themselves,  
@@ -5975,14 +5975,14 @@ Circle in the ravine, sniffing the prey.
 Howl, mastiffs of the pit, give voice for her!  
 Do not play the dainty ones, kennel of virtue.
 
-ORESTES  
+ORESTE  
 Theseus, O king, — guest-friend of my father, — the old man beckons to me...
 
 JUPITER  
 Stay. Do not take one step.
 
-[p. 208] TANTALUS, *somber laugh*  
-Orestes, do you forget it?  
+[p. 208] TANTALE, *somber laugh*  
+Oreste, do you forget it?  
 All must be ended, and in death. Go down the slope!  
 Already, you are well past the half of the way.  
 Power, love, glory and the mountains of gold,  
@@ -5991,30 +5991,30 @@ Into the dismal and calm tunnel, in the lap of the night,
 There where death has its relays, there where to kill them  
 The inn of crime receives the sons of kings.  
 Perish, perish the city! Let all perish!  
-Enter the house, Orestes, or die. I, I remain.
+Enter the house, Oreste, or die. I, I remain.
 
-ORESTES, *beside himself*  
+ORESTE, *beside himself*  
 No, never! I shall not enter the bloody house.  
 Far from me, savage walls, jaws of murder.  
 To sleep and to forget!...
 
-TANTALUS  
+TANTALE  
 Let the line perish!  
 Run, lion cub; upon the good that my two arms show you!  
 Leap! Ravish what I cannot embrace. Go.
 
-ORESTES  
+ORESTE  
 I shall go.
 
 JUPITER  
 Stop, I have told you: You shall not go.  
 Obey me. I come in the name of Jupiter.  
-[p. 209] Orestes, I was the ally and the friend of your father;  
+[p. 209] Oreste, I was the ally and the friend of your father;  
 You have avenged him, like a son; he wished to be avenged: it is well.  
 The crime is destiny's, which for itself has every excuse.  
 Virtue is yours, and pardon is the gods'.
 
-ORESTES  
+ORESTE  
 If it were possible!...
 
 JUPITER  
@@ -6035,7 +6035,7 @@ For destiny, there is never any weariness:
 Nothing can reduce it, — save the calm will  
 To submit to it, O man, and to look it in the face.
 
-ORESTES  
+ORESTE  
 And yet, I have killed. Over there, they are lying: the fist  
 Of my mother is still raised against me...
 
@@ -6050,19 +6050,19 @@ CHORUS
 *In a bush, — shines beneath the mighty brows,*  
 *Has pronounced the decree: the seal of evil is clemency.*
 
-ELEKTRA  
+ELEKTRE  
 Ha, you will be saved! The terror, at last, is lifting.  
 Listen no more to the baying of remorse: the pack is far off.  
 Your father's bed awaits you: you will sleep, my brother.
 
-TANTALUS, *savage*  
+TANTALE, *savage*  
 Redemption? Justice? The new law and pardon?  
 O lying god, in truth, the king of the gods!  
-Push the door, Orestes, if you can: death  
+Push the door, Oreste, if you can: death  
 Is on the threshold, and forbids you to enter, — death — your work.  
 Try to live.
 
-ORESTES  
+ORESTE  
 That is what cannot be effaced.
 
 [p. 211] JUPITER  
@@ -6073,22 +6073,22 @@ Take what is given you: life like a beautiful day,
 And like an evening more beautiful still, — death.  
 *(Short silence.)*
 
-ORESTES, *holds back a sob*  
+ORESTE, *holds back a sob*  
 O King.
 
 JUPITER  
 Life pardons: you shall be pardoned.  
-Orestes, goodness is the interpreter of Destiny;  
+Oreste, goodness is the interpreter of Destiny;  
 At its right hand, she is seated; she holds its hand  
 And warms it between her own. What other physician  
 Has fatality, than human pity?  
 You have killed: purify yourself; you must be purified.
 
-ELEKTRA  
+ELEKTRE  
 You shall be, my beloved, you will be able to live.  
 Believe the most wise King.
 
-TANTALUS, *savage laugh*  
+TANTALE, *savage laugh*  
 As the goat crops the grass,  
 So the lion feeds on the goat and on the kid;  
 Thus, devoured by the gods, man devours man.  
@@ -6107,7 +6107,7 @@ Keep for the future the innocence of your ills.
 Death had chosen you to bear its arms: take those  
 Of life. Reign in peace. Punish and do not avenge yourself.
 
-ORESTES  
+ORESTE  
 Who are you, O you who scatter the serpents,  
 And give calm back to the heart?
 
@@ -6115,25 +6115,25 @@ JUPITER, *smiles*
 I have told you: the king of Athens,  
 Theseus, your guest-friend, who knows how to purify men.
 
-TANTALUS  
+TANTALE  
 Who speaks of Theseus? I know you, O Jupiter,  
-Father of the immutable brow: but I, Tantalus, I brave you.  
+Father of the immutable brow: but I, Tantale, I brave you.  
 You are the king of the gods and not the king of Athens:  
 It is Jupiter himself who is tricking you, my lion cub.
 
 [p. 213] JUPITER  
 If you know me, you must disappear: you cannot  
-Bear the sight of me. Orestes, repent of having  
+Bear the sight of me. Oreste, repent of having  
 Wished to die. Accept yourself. Expiate your fault  
 By resigning yourself to it: It had to be. Destiny reigns.
 
-TANTALUS, *goes off*  
+TANTALE, *goes off*  
 Ha,  
 I put out the torch, and I trample it underfoot. Let it go to the abyss!  
 Perish, perish all the gods! O night!  
 *(He flings the torch into the ravine. And goes out staggering.)*
 
-ORESTES  
+ORESTE  
 Purified? Oh, if I could be...
 
 JUPITER  
@@ -6141,24 +6141,24 @@ You are so already,
 If your soul consents to it. Give thanks to fortune,  
 Even here, in the capital place of misfortune.
 
-ORESTES  
+ORESTE  
 O King, — *(he weeps)*
 
 JUPITER  
 Do not stifle that great sob, but speak,  
 And raise your head.
 
-ORESTES  
+ORESTE  
 O King, you speak as a god,  
 And not as a man: I have killed my mother...
 
-[p. 214] ELEKTRA  
+[p. 214] ELEKTRE  
 You have punished: it is I who willed it, you have saved me;  
 And you could fail to be saved, my beloved?
 
 JUPITER  
 Life bears purification within itself.  
-Orestes, you must suffer: it is you who must thus  
+Oreste, you must suffer: it is you who must thus  
 Know at last the price of justice: you shall know  
 In sorrow, what your fathers did not know.  
 Knowledge is the most pure son of suffering.  
@@ -6170,7 +6170,7 @@ If remorse tears you, let yourself be torn by it:
 It is so that later your very thought may redeem itself,  
 Later, much later. Be patient.
 
-ORESTES  
+ORESTE  
 Shall I have rest? Shall I have sleep, great King?
 
 JUPITER  
