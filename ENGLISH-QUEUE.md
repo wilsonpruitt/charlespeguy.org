@@ -6,7 +6,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 83 texts, 14.0 million characters of French
+## 1. Missing or less than half there: 80 texts, 13.6 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
@@ -87,9 +87,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | IX-8 | Der Professor ist die deutsche Nationalkrankheit | Gaston Raphael | 138,386 | 3% | raw scan text: proof first |
 | ☐ | IX-16 | Quand Panurge ressuscita | Pierre Mille | 246,072 | 14% | raw scan text: proof first |
 | ☐ | X-1 | L'enfant et la reine morte | Pierre Mille | 224,356 | 26% | raw scan text: proof first |
-| ☐ | X-2 | Dix contes écrits dans le Nord | Pierre Hamp | 99,351 | 8% | set in paragraphs |
-| ☐ | X-3 | La peine des hommes. I. Marée fraîche | Pierre Hamp | 92,619 | 2% | set in paragraphs |
-| ☐ | X-4 | Vin de Champagne | Pierre Hamp | 181,829 | none | set in paragraphs |
 | ☐ | XII-5 | Dialogue d'Eleuthère | Julien Benda | 122,160 | 24% | raw scan text: proof first |
 | ☐ | XII-6 | Les Milliet. V. Jours heureux | Paul Milliet | 186,406 | none | raw scan text: proof first |
 | ☐ | XIV-7 | Depuis 1880, l'enseignement primaire | Naudy | 182,577 | 9% | raw scan text: proof first |
@@ -223,6 +220,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 83 texts
+## Done: 86 texts
 
 Full length, with page numbers.
