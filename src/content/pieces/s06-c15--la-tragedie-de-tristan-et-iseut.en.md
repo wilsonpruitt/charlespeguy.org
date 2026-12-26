@@ -7,14 +7,14 @@ author: eddy-marix
 isAvertissement: false
 translationDate: "2026-12-26"
 translationNotes: "Sections translated by claude-opus-5-6, 2026-12-26; not yet reviewed."
-wordCount: 22589
+wordCount: 22243
 ---
 
 ## The Tragedy of Tristan and Iseut
 
 *Eddy Marix*
 
-*For Palm Sunday  
+[p. V] *For Palm Sunday  
 with its palms growing green in pious hands,  
 which is also the feast  
 of the young shoots that are going to bind the plants together  
@@ -31,7 +31,7 @@ inexhaustibly
 on the rock of dream  
 where never boat lands nor foot is set;*
 
-*And for Easter Sunday  
+[p. VII] *And for Easter Sunday  
 when the God rises again for the Christians  
 at each return of the years,  
 when divine love is celebrated,  
@@ -50,7 +50,7 @@ of simple human souls;*
 
 ### PALMS
 
-With the two of them it was just so  
+[p. XI] With the two of them it was just so  
 As it was with the honeysuckle  
 That took hold of the hazel:  
 When it is so laced and caught  
@@ -77,7 +77,7 @@ Heinrich von Freiberg
 
 ### CHARACTERS
 
-ISEUT, daughter of the royal couple of Ireland.  
+[p. XV] ISEUT, daughter of the royal couple of Ireland.  
 TRISTAN, king of Loonois.  
 MARC, king of Cornwall.  
 BRANGIEN, handmaid of Iseut.  

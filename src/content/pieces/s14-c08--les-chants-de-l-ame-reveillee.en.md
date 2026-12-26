@@ -7,14 +7,14 @@ author: rene-salome
 isAvertissement: false
 translationDate: "2026-12-26"
 translationNotes: "Sections translated by claude-opus-5-6, 2026-12-26; French corrected against the page images, English checked page by page for completeness, not yet read by an editor."
-wordCount: 11785
+wordCount: 11755
 ---
 
 ## The Songs of the Awakened Soul
 
 *René Salomé*
 
-To the memory of  
+[p. 11] To the memory of  
 Charles Bourgault-Ducoudray  
 and  
 Henri Strohëker

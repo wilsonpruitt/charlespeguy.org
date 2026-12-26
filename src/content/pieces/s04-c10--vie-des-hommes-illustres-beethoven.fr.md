@@ -5,10 +5,10 @@ lang: fr
 title: Vie des hommes illustres, Beethoven
 author: romain-rolland
 isAvertissement: false
-wordCount: 21702
+wordCount: 22041
 ocrSource: "Archive.org s4cahiersdelaquinz10pg leaves 13-102 (printed p.5-90), vision re-OCR (Opus 4.8) 2026-06-23 — replaces noisy prior OCR"
 ---
-*L’air est lourd autour de nous. La vieille Europe s’engourdit dans une atmosphère pesante et viciée. Un matérialisme sans grandeur pèse sur la pensée, et entrave l’action des gouvernements et des individus. Le monde meurt d’asphyxie dans son égoïsme prudent et vil. Le monde étouffe. — Rouvrons les fenêtres. Faisons rentrer l’air libre. Respirons le souffle des héros.*
+[p. 5] *L’air est lourd autour de nous. La vieille Europe s’engourdit dans une atmosphère pesante et viciée. Un matérialisme sans grandeur pèse sur la pensée, et entrave l’action des gouvernements et des individus. Le monde meurt d’asphyxie dans son égoïsme prudent et vil. Le monde étouffe. — Rouvrons les fenêtres. Faisons rentrer l’air libre. Respirons le souffle des héros.*
 
 *La vie est dure. Elle est un combat de chaque jour pour ceux qui ne se résignent pas à la médiocrité de l’âme, et un triste combat le plus souvent, sans grandeur, sans bonheur, livré dans la solitude et le silence. Oppressés par la pauvreté, par les âpres soucis domestiques, par les tâches écrasantes et stupides, où les forces se perdent inutilement, sans espoir, sans un rayon de joie, la plupart sont séparés les uns des autres, et n’ont même pas la consolation de pouvoir donner la main à leurs frères dans le malheur, qui les ignorent, et qu’ils ignorent. Ils ne doivent compter que sur eux-mêmes ; et il y a des moments où les plus forts fléchissent sous leur peine. Ils appellent un secours, un ami.*
 
@@ -667,3 +667,7 @@ Richard Wagner. — *Beethoven.* 1870, Leipzig. (1)
 1827. — *Esquisse de Beethoven sur son lit de mort,* par Jos. Danhauser. [Appartient à A. Artaria, Vienne ; reproduit dans l'*Allgemeine Musik-Zeitung,* du 19 avril 1901]
 
 1827. — *Masque de Beethoven mort,* moulé par Danhauser. [Maison de Beethoven, à Bonn]
+
+[p. 91] De nombreux portraits de Beethoven ont été faits depuis sa mort. L’œuvre la plus remarquable qui lui ait été consacrée est le beau monument que Max Klinger vient d’exposer à la *Kunst Ausstellung* de Vienne. (*Oesterreich’s Secession,* 1902)
+
+M. Jean Chantavoine prépare, en ce moment, une thèse de doctorat sur *Beethoven,* qui renouvellera sur plusieurs points la biographie de Beethoven, d’après des documents nouveaux, recueillis dans les bibliothèques d’Allemagne. — M. Chantavoine doit publier aussi, prochainement, une traduction des *Lettres,* et un recueil de quelques morceaux inédits de Beethoven.

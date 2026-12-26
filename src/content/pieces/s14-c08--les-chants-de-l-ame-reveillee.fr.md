@@ -5,11 +5,11 @@ lang: fr
 title: "Les chants de l'âme réveillée"
 author: rene-salome
 isAvertissement: false
-wordCount: 10931
+wordCount: 10902
 ocrSource: "Existing charlespeguy.com vision OCR (raw/s14-c08-ocr.txt); ingested 2026-05-25"
 ---
 
-A la mémoire de  
+[p. 11] A la mémoire de  
 Charles Bourgault-Ducoudray  
 et  
 Henri Strohëker

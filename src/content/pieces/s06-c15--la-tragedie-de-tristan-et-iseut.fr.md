@@ -9,7 +9,7 @@ wordCount: 20121
 translationNotes: "Read again from the page images (Vision) and corrected by hand, 2026-12-26; pp. 3-153 and the author's note pp. 161-163 complete, with the dedication, epigraphs and list of characters; the publisher's notices pp. 157-159 left out."
 ---
 
-*Pour le dimanche des Rameaux  
+[p. V] *Pour le dimanche des Rameaux  
 qui verdoient aux mains pieuses,  
 lequel est aussi la fête  
 des jeunes pousses qui vont relier les plantes  
@@ -26,7 +26,7 @@ intarissablement
 sur le rocher de rêve  
 où jamais barque n'atterrit ni pied ne se pose;*
 
-*Et pour le dimanche de Pâques  
+[p. VII] *Et pour le dimanche de Pâques  
 où le Dieu ressuscite pour les chrétiens  
 à chaque retour des ans,  
 où l'amour divin se célèbre,  
@@ -45,7 +45,7 @@ des simples âmes humaines;*
 
 ### RAMEAUX
 
-D'els dous fu il tut altresi  
+[p. XI] D'els dous fu il tut altresi  
 Cume del chievrefoil esteit  
 Ki a la coldre se perneit:  
 Quant il est si laciez e pris  
@@ -72,7 +72,7 @@ Heinrich von Freiberg
 
 ### PERSONNAGES
 
-ISEUT, fille du couple royal d'Irlande.  
+[p. XV] ISEUT, fille du couple royal d'Irlande.  
 TRISTAN, roi de Loonois.  
 MARC, roi de Cornouailles.  
 BRANGIEN, servante d'Iseut.  

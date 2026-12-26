@@ -7,12 +7,28 @@ author: andre-suares
 isAvertissement: false
 translationDate: "2026-12-26"
 translationNotes: "Sections translated by claude-opus-5-6, 2026-12-26; French corrected against the page images, English checked page by page for completeness, not yet read by an editor."
-wordCount: 36198
+wordCount: 36655
 ---
 
 ## The Portrait of Ibsen
 
 *André Suarès*
+
+### TO FERDINAND BRUNETIÈRE
+
+[p. 11] *I will not take from you, in death, the share of respect and affection that you won from my rebellious heart; but on the contrary, I will make it greater, now that you have more need of it, and that in the regret of your loss, measuring the worth of your presence, I feel the sense of what I owed you grow greater.*
+
+*I see again your wasted face, where the thumb of the pitiless modeler was seeking the place for the last stroke of the nail. In your ravaged body, I find again your eyes, which did not lie, but which commanded hope and the will to hold firm against anguish, like a double fire upon ruins.*
+
+*You had, at the end, the features of a holy monk,* [p. 12] *broken by austerities. Now, you were made gaunt by the fasts of fever and the sleepless nights of the eternal combat. There is no ascetic more laborious than the sick man who, without tiring, resists. But you were born for the struggle, as so many others are born to flee.*
+
+*Your military fever made one think of a warrior, in a place besieged by the enemy who does not forgive. Everything in you spoke of a sadness that keeps silent and of a will that nothing is to beat down. And you had also the resigned veil, the ash of the old priest, who has received the watchword for the night and who submits.*
+
+*I offer you these pages which you alone, at first, understood and which you alone had the courage to publish. At the time when, among the powerful of the City, there was not one who did not make me feel the immense difference that separates me from them, you alone held out your hand to me. You were freer, truer and surer than the others. You did not boast of thinking freely, like those who take from it the liberty of never thinking; yet, as to all of us who first saw the light in this glorious corner of the universe where it reigns, thought was sacred to you. With so many ties to past centuries, you had no hatred for the age to come. And you could have audacity, because* [p. 13] *you had virtue. The word in you was the witness of the deed. You were solid and you had the respect of the just man, which is not to lie by design and never to quibble over the right of good strength.*
+
+*That is what you were; and I knew it when you helped me. You saw in me a man who infinitely disdains victory, but who does not accept being vanquished by what he does not honor. And now, in the great defeat of death, I come to you and I take up your cause. You who were loyal and brave, you will not be vanquished, so long as I am here.*
+
+December 1906.
 
 ### MORALITY OF ANARCHY
 

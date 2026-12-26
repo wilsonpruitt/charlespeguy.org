@@ -7,14 +7,14 @@ author: romain-rolland
 isAvertissement: false
 translationDate: "2026-12-26"
 translationNotes: "Translated by claude-opus-5-6 (batch), 2026-12-26; notes, page marks and omissions checked against the French, passages sampled; not yet read through."
-wordCount: 22246
+wordCount: 22153
 ---
 
 ## Lives of Illustrious Men: Beethoven
 
 *Romain Rolland*
 
-*The air is heavy about us. Old Europe grows numb in a weighty and tainted atmosphere. A materialism without grandeur weighs upon thought, and hampers the action of governments and of individuals. The world is dying of asphyxia in its prudent and vile egoism. The world is stifling. — Let us open the windows again. Let us bring back the free air. Let us breathe the breath of heroes.*
+[p. 5] *The air is heavy about us. Old Europe grows numb in a weighty and tainted atmosphere. A materialism without grandeur weighs upon thought, and hampers the action of governments and of individuals. The world is dying of asphyxia in its prudent and vile egoism. The world is stifling. — Let us open the windows again. Let us bring back the free air. Let us breathe the breath of heroes.*
 
 *Life is hard. It is a combat of every day for those who do not resign themselves to mediocrity of soul, and a sad combat most often, without grandeur, without happiness, fought in solitude and silence. Oppressed by poverty, by bitter domestic cares, by crushing and stupid tasks, in which their strength is uselessly lost, without hope, without a ray of joy, most are separated from one another, and have not even the consolation of being able to give their hand to their brothers in misfortune, who do not know them, and whom they do not know. They must count only on themselves; and there are moments when the strongest bend beneath their pain. They call for a help, a friend.*
 
@@ -606,3 +606,7 @@ Richard Wagner. — *Beethoven.* 1870, Leipzig. (1)
 1827. — *Sketch of Beethoven on his deathbed,* by Jos. Danhauser. [Belongs to A. Artaria, Vienna; reproduced in the *Allgemeine Musik-Zeitung,* of 19 April 1901]
 
 1827. — *Mask of Beethoven dead,* molded by Danhauser. [Beethoven's house, in Bonn]
+
+[p. 91] Numerous portraits of Beethoven have been made since his death. The most remarkable work that has been devoted to him is the fine monument that Max Klinger has just exhibited at the *Kunst Ausstellung* in Vienna. (*Oesterreich's Secession,* 1902)
+
+M. Jean Chantavoine is preparing, at this moment, a doctoral thesis on *Beethoven,* which will renew on several points the biography of Beethoven, from new documents gathered in the libraries of Germany. — M. Chantavoine is also to publish, shortly, a translation of the *Letters,* and a collection of a few unpublished pieces by Beethoven.
