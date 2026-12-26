@@ -10,7 +10,7 @@ translationNotes: "Sections translated by claude-opus-5-6, 2026-12-26; checked a
 wordCount: 33162
 ---
 
-## The Tragedy of Elektra and Orestes
+## The Tragedy of Elektre and Oreste
 
 *André Suarès*
 
