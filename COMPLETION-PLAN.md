@@ -314,3 +314,6 @@ The Boutique des Cahiers, 8 rue de la Sorbonne, as the front door: the green sho
 - [x] s04-c05 *Textes et commentaires: Émile Zola*
 - [x] s09-c01 *De la situation faite au parti intellectuel... gloire temporelle*: French rebuilt from Wikisource and read against scans 14-150, English corrected throughout (260 paragraphs each). Nothing blocked.
 - [x] s07-c05 *Le 22 janvier* (Avenard): French rebuilt and read against scans 44-292 (pp. 3-247), complete English (1,013 paragraphs each). Nothing blocked. **All five pieces done.**
+
+**English queue, worked in session, no API (each batch its own OK from Wilson):**
+- [x] IV-12 *Introduction à la métaphysique* (2026-12-26): French read against scans 85-167 (pp. 2-80 and the cover notices; the last lines of the Ostrogorski table, p. 60, were missing and are back), complete new English (222 blocks and 78 page numbers in each). Method note: both OCR readings turn some semicolons into colons; `raw/proof/rb/colons.py VOL FIRST LAST OUT.png` makes a contact sheet of every colon to settle them by eye.
