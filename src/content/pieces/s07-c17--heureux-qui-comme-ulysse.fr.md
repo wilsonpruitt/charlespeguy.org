@@ -207,9 +207,7 @@ Le bassin s'élargit. Cyrille, penché, regardait la ville émerger des mâtures
 
 — Jamais, dit l'autre. Les tiens sont là, sur le quai, qui t'attendent.
 
-— Non, dit Cyrille. Le voilà déjà qui se méfie!
-
-[p. 18] C'est pourtant simple: on ne compte sur moi que dans huit jours. Je ne croyais pas attraper ce courrier. — Nous déjeunerons tête-à-tête, puis tu m'accompagneras chez moi.
+— Non, dit Cyrille. Le voilà déjà qui se méfie! [p. 18] C'est pourtant simple: on ne compte sur moi que dans huit jours. Je ne croyais pas attraper ce courrier. — Nous déjeunerons tête-à-tête, puis tu m'accompagneras chez moi.
 
 Il ajouta:
 
@@ -321,9 +319,7 @@ Cyrille eut un mauvais sourire:
 
 Il continua:
 
-— Rentrer chez moi? Des choses de cette force, je suis encore à même de les trouver tout seul. Et pourquoi donc sortir de doute? Laisse-moi, par miséricorde, me leurrer du peu qu'il m'en reste. Mais tu me prends pour imbécile!... Je ne l'ai que trop reconnu! Rien qu'à voir ses mains tachées d'encre... Mes propres mains! Un duvet trop précoce, un dos voûté!... Et ce regard, ce port de tête! Je te dis: tout l'enfant vicieux et menteur que j'étais alors!... Dommage que tu ne m'aies pas connu!...
-
-[p. 23] Tu n'aurais pas oublié, certes!... Pour un sou je faisais tout nu le pitre, — et tout ce qu'on pouvait vouloir. Et je trichais, je mouchardais... Ah, la misère! Et comme s'il ne suffisait pas d'avoir dû me tirer moi-même hors de ce dégoûtant marmot, voilà que j'en refais un tout pareil!...
+— Rentrer chez moi? Des choses de cette force, je suis encore à même de les trouver tout seul. Et pourquoi donc sortir de doute? Laisse-moi, par miséricorde, me leurrer du peu qu'il m'en reste. Mais tu me prends pour imbécile!... Je ne l'ai que trop reconnu! Rien qu'à voir ses mains tachées d'encre... Mes propres mains! Un duvet trop précoce, un dos voûté!... Et ce regard, ce port de tête! Je te dis: tout l'enfant vicieux et menteur que j'étais alors!... Dommage que tu ne m'aies pas connu!... [p. 23] Tu n'aurais pas oublié, certes!... Pour un sou je faisais tout nu le pitre, — et tout ce qu'on pouvait vouloir. Et je trichais, je mouchardais... Ah, la misère! Et comme s'il ne suffisait pas d'avoir dû me tirer moi-même hors de ce dégoûtant marmot, voilà que j'en refais un tout pareil!...
 
 L'émotion de Cyrille était trop manifeste pour que Renaud s'en pût complètement défendre:
 
@@ -341,9 +337,7 @@ Cyrille répondit à contre-cœur:
 
 — Ma parole, tu es naïf pour ton âge! N'as-tu jamais ouvert les yeux? Chacun le sait: un père n'a qu'à diriger en un sens pour que l'enfant se jette de l'autre. — Mon père, n'en parlons pas; j'avais horreur de lui. Mais celle qui prit soin de moi et qui m'aimait, tante Lucrèce: elle a pu me forcer d'aller à l'école, jamais de travailler. J'ai eu besoin d'une affection jeune, imprévue, que je pouvais croire inventée par moi-même.
 
-— Ton cas, dit vivement Renaud, peut se répéter.
-
-[p. 24] Tel vaurien s'est épris d'une fillette ou d'une femme...
+— Ton cas, dit vivement Renaud, peut se répéter. [p. 24] Tel vaurien s'est épris d'une fillette ou d'une femme...
 
 — Tu es stupide!
 
@@ -666,8 +660,6 @@ Rémy demanda:
 Il s'arrêta, n'osant plus. Les yeux de Rémy interrogeaient passionnément.
 
 — Plus tard, mon petit, tu sauras cette histoire... et bien d'autres. Je ne m'habitue pas encore à te parler. Si je m'attendais à un gars aussi dégourdi!... Allons, mets ta culotte.
-
-
 
 [p. 38] Rémy le retint par la manche.
 

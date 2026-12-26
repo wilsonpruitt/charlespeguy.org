@@ -1,5 +1,6 @@
 {
   "run": "q9",
+  "accept": ["s05-c04-j0-006", "s05-c04-j0-013", "s08-c16-j4-006"],
   "jobs": [
     { "piece": "s05-c04--le-theatre-du-peuple", "mode": "fresh" },
     { "piece": "s05-c17--a-chaque-jour", "mode": "fresh" },

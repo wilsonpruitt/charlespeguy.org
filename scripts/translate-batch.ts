@@ -36,7 +36,8 @@ const [cmd, jobsFile] = process.argv.slice(2);
 if (!cmd || !jobsFile) throw new Error("usage: translate-batch.ts plan|submit|collect|retry|assemble <jobs.json> [--max-cost N]");
 const maxCostArg = process.argv.indexOf("--max-cost");
 const maxCost = maxCostArg > 0 ? Number(process.argv[maxCostArg + 1]) : NaN;
-const spec: { run: string; jobs: Job[] } = JSON.parse(fs.readFileSync(jobsFile, "utf8"));
+// "accept": section ids looked at by hand whose only failure is "left in French" (lists of French titles).
+const spec: { run: string; accept?: string[]; jobs: Job[] } = JSON.parse(fs.readFileSync(jobsFile, "utf8"));
 const DIR = path.join(ROOT, "raw/translate", spec.run);
 fs.mkdirSync(DIR, { recursive: true });
 const at = (f: string) => path.join(DIR, f);
@@ -227,7 +228,7 @@ function check(c: Chunk, r: Result | undefined): { hard: string[]; soft: string[
   if (ratio < 0.8) hard.push(`length ${ratio.toFixed(2)}`);
   if (ratio > 1.35) soft.push(`length ${ratio.toFixed(2)}`);
   const inFrench = r.text.split("\n").filter((l) => words(l) > 25 && (l.match(FRENCH)?.length ?? 0) / words(l) > 0.2);
-  if (inFrench.length) hard.push(`${inFrench.length} paragraph(s) left in French`);
+  if (inFrench.length) (spec.accept?.includes(c.id) ? soft : hard).push(`${inFrench.length} paragraph(s) left in French`);
   const marks = (s: string) => (s.match(/\[p\. (?:\d+|[IVXLC]+)\]/g) ?? []).join(" ");
   if (marks(r.text) !== marks(c.fr)) hard.push("page marks lost, added or out of order");
   const years = new Set(c.fr.match(/\b1[5-9]\d\d\b/g) ?? []);
