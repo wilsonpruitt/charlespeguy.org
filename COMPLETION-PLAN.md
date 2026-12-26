@@ -302,3 +302,10 @@ The Boutique des Cahiers, 8 rue de la Sorbonne, as the front door: the green sho
 - What they show: the cahiers lay FLAT IN STACKS on floor-to-ceiling open shelves, not spine-out. Same X-shaped transom over the door as today; no lettering on the front then.
 - Every cahier page keeps its plain address and text (search, phones, screen readers); the shop is a way in, not a replacement.
 - The social-preview image waits for this.
+
+**Closing pass on the filter-blocked pieces (Wilson, 2026-12-26: "Go through all these before the push and deploy"; in session, no API, on Opus 5.6; local commits only, ask for ONE push + deploy when all are done):**
+- [x] s07-c05 *Courrier de Russie*: French proofread against scans 18-37, complete English (37 paragraphs each). Nothing blocked.
+- [x] s04-c01 *L'affaire Crainquebille*: French proofread against scans 10-85 (chapter openings and lost lines restored), complete English (215 paragraphs each). Nothing blocked.
+- [ ] s04-c05 *Textes et commentaires: Émile Zola*
+- [ ] s09-c01 *De la situation faite au parti intellectuel... gloire temporelle*
+- [ ] s07-c05 *Le 22 janvier* (Avenard)
