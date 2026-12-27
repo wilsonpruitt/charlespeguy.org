@@ -60,7 +60,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | IX-8 | Der Professor ist die deutsche Nationalkrankheit | Gaston Raphael | 138,386 | 3% | raw scan text: proof first |
 | ☐ | XIV-7 | Depuis 1880, l'enseignement primaire | Naudy | 182,577 | 9% | raw scan text: proof first |
 
-## 2. Between half and 85 %: 13 texts, 1.1 million characters of French
+## 2. Between half and 85 %: 12 texts, 1.1 million characters of French
 
 Some may be complete but terse; look before replacing.
 
@@ -68,7 +68,6 @@ Some may be complete but terse; look before replacing.
 |---|---|---|---|---:|---|---|
 | ☐ | I-7 | Annonce au Provincial, Toujours de la grippe | Charles Peguy | 84,226 | 78% | raw scan text: proof first |
 | ☐ | I-12 | Administration | Charles Peguy | 4,367 | 62% | raw scan text: proof first |
-| ☐ | II-7 | Pour et contre Diderot | Charles Peguy | 14,531 | 79% | raw scan text: proof first |
 | ☐ | III-2 | Vraiment vrai | Charles Peguy | 4,564 | 81% | raw scan text: proof first |
 | ☐ | II-5 | Courrier de Chine | Lionel Landry | 18,769 | 80% | raw scan text: proof first |
 | ☐ | II-14 | Congrès de Lyon | Louise Levi | 83,900 | 78% | raw scan text: proof first |
@@ -80,7 +79,7 @@ Some may be complete but terse; look before replacing.
 | ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 89,207 | 76% | raw scan text: proof first |
 | ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,261 | 81% | set in paragraphs |
 
-## 3. Full length, but never checked page by page: 99 texts, 14.2 million characters of French
+## 3. Full length, but never checked page by page: 100 texts, 14.2 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
@@ -101,11 +100,12 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | I-11 | Réponse brève à Jaurès | Charles Peguy | 88,409 | 98% | raw scan text: proof first |
 | ☐ | I-12 | Deuxième série au Provincial | Charles Peguy | 24,630 | 86% | set in paragraphs |
 | ☐ | I-12 | Nouvelles communications | Charles Peguy | 90,302 | 94% | raw scan text: proof first |
-| ☐ | II-1 | Ajournement | Charles Peguy | 7,083 | 101% | raw scan text: proof first |
-| ☐ | II-1 | Nouvelles communications | Charles Peguy | 37,926 | 101% | raw scan text: proof first |
+| ☐ | II-1 | Ajournement | Charles Peguy | 7,123 | 100% | set in paragraphs |
+| ☐ | II-1 | Nouvelles communications | Charles Peguy | 38,673 | 99% | set in paragraphs |
 | ☐ | II-5 | Contribution aux Preuves | Charles Peguy | 20,717 | 101% | set in paragraphs |
 | ☐ | II-7 | Administration | Charles Peguy | 2,512 | 101% | set in paragraphs |
-| ☐ | II-7 | Casse-cou | Charles Peguy | 86,733 | 96% | raw scan text: proof first |
+| ☐ | II-7 | Casse-cou | Charles Peguy | 86,640 | 96% | set in paragraphs |
+| ☐ | II-7 | Pour et contre Diderot | Charles Peguy | 12,118 | 94% | set in paragraphs |
 | ☐ | II-9 | Procès-verbaux | Charles Peguy | 19,605 | 98% | raw scan text: proof first |
 | ☐ | II-14 | Expulsion de Nicolas Paouli | Charles Peguy | 15,555 | 106% | raw scan text: proof first |
 | ☐ | II-15 | Mémoires et dossiers pour les libertés du personnel enseignant en France | Charles Peguy | 100,574 | 123% | raw scan text: proof first |
@@ -130,7 +130,7 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-4 | Eve | Charles Peguy | 368,213 | 103% | set in paragraphs |
 | ☐ | XV-8 | Note sur M. Bergson et la philosophie bergsonienne | Charles Peguy | 71,563 | 96% | set in paragraphs |
 | ☐ | II-2 | Vers l'action | Rene Salome | 124,396 | 100% | raw scan text: proof first |
-| ☐ | II-3 | Le théâtre social | Jean Jaures | 31,290 | 105% | raw scan text: proof first |
+| ☐ | II-3 | Le théâtre social | Jean Jaures | 29,577 | 111% | set in paragraphs |
 | ☐ | II-4 | Les Intellectuels devant le socialisme | Hubert Lagardelle | 75,190 | 86% | raw scan text: proof first |
 | ☐ | II-4 | L'amnistie et les socialistes | Hubert Lagardelle | 13,420 | 87% | raw scan text: proof first |
 | ☐ | II-6 | Danton, trois actes | Romain Rolland | 154,190 | 98% | set in paragraphs |
