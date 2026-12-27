@@ -9,12 +9,14 @@
     {
       "slug": "librairie-des-cahiers",
       "titleFr": "Librairie des cahiers",
+      "titleEn": "The Bookshop of the Cahiers",
       "author": "charles-peguy",
       "isAvertissement": false
     },
     {
       "slug": "quelques-mots-sur-proudhon",
       "titleFr": "Quelques mots sur Proudhon",
+      "titleEn": "A Few Words on Proudhon",
       "author": "georges-sorel",
       "isAvertissement": false
     }

@@ -6,7 +6,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 61 texts, 10.6 million characters of French
+## 1. Missing or less than half there: 56 texts, 10.0 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
@@ -32,9 +32,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VIII-1 | Petit index alphabétique | Charles Peguy | 87,612 | 10% | raw scan text: proof first |
 | ☐ | I-9 | Le Socialisme et les intellectuels | Paul Lafargue | 106,687 | 24% | raw scan text: proof first |
 | ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 45,358 | 24% | raw scan text: proof first |
-| ☐ | II-13 | Quelques mots sur Proudhon | Georges Sorel | 83,658 | 22% | raw scan text: proof first |
 | ☐ | II-14 | Courrier de Chine | Lionel Landry | 13,125 | none | raw scan text: proof first |
-| ☐ | III-14 | Socialismes nationaux | Georges Sorel | 111,059 | 22% | raw scan text: proof first |
 | ☐ | III-15 | Cahiers de la Quinzaine | Anatole France | 51,879 | 40% | raw scan text: proof first |
 | ☐ | III-17 | Cahier de courriers | Felicien Challaye | 106,809 | 14% | raw scan text: proof first |
 | ☐ | III-19 | Pour l'Arménie | Pierre Quillard | 235,100 | 16% | raw scan text: proof first |
@@ -55,7 +53,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
 | ☐ | VI-16 | La vie et les prophéties du comte de Gobineau | Robert Dreyfus | 430,424 | 0% | raw scan text: proof first |
 | ☐ | VI-17 | Catholicisme et critique | Paul Desjardins | 174,267 | 2% | raw scan text: proof first |
-| ☐ | VII-2 | La paix et la guerre | Charles Richet | 104,250 | 6% | raw scan text: proof first |
 | ☐ | VII-4 | La séparation au Sénat | Raoul Allier | 488,460 | 2% | raw scan text: proof first |
 | ☐ | VII-6 | Le Congo léopoldien | Morel Et Pierre Mille | 281,145 | 1% | raw scan text: proof first |
 | ☐ | VII-9 | De la situation faite à l'enseignement supérieur. I | Ferdinand Lot | 150,861 | 3% | raw scan text: proof first |
@@ -64,15 +61,13 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VII-16 | Les deux Congos | Pierre Mille | 135,533 | 2%, ends in a summary | raw scan text: proof first |
 | ☐ | VIII-10 | Polonais et Prussiens. I | Edmond Bernus | 138,824 | 4% | raw scan text: proof first |
 | ☐ | VIII-12 | Polonais et Prussiens | Edmond Bernus | 136,823 | 0% | raw scan text: proof first |
-| ☐ | VIII-13 | Swift | Henriette Cordelet | 146,008 | 17% | raw scan text: proof first |
 | ☐ | VIII-14 | Polonais et Prussiens | Edmond Bernus | 130,406 | 0% | raw scan text: proof first |
 | ☐ | IX-2 | Quarante-Huit | Robert Dreyfus | 264,702 | 1% | raw scan text: proof first |
 | ☐ | IX-5 | La représentation proportionnelle | Von Wendt | 112,658 | 2% | raw scan text: proof first |
 | ☐ | IX-8 | Der Professor ist die deutsche Nationalkrankheit | Gaston Raphael | 138,386 | 3% | raw scan text: proof first |
-| ☐ | XII-6 | Les Milliet. V. Jours heureux | Paul Milliet | 186,406 | none | raw scan text: proof first |
 | ☐ | XIV-7 | Depuis 1880, l'enseignement primaire | Naudy | 182,577 | 9% | raw scan text: proof first |
 
-## 2. Between half and 85 %: 14 texts, 1.2 million characters of French
+## 2. Between half and 85 %: 13 texts, 1.1 million characters of French
 
 Some may be complete but terse; look before replacing.
 
@@ -81,7 +76,6 @@ Some may be complete but terse; look before replacing.
 | ☐ | I-7 | Annonce au Provincial, Toujours de la grippe | Charles Peguy | 84,226 | 78% | raw scan text: proof first |
 | ☐ | I-12 | Administration | Charles Peguy | 4,367 | 62% | raw scan text: proof first |
 | ☐ | II-7 | Pour et contre Diderot | Charles Peguy | 14,531 | 79% | raw scan text: proof first |
-| ☐ | II-13 | Librairie des cahiers | Charles Peguy | 25,873 | 74% | raw scan text: proof first |
 | ☐ | III-2 | Vraiment vrai | Charles Peguy | 4,564 | 81% | raw scan text: proof first |
 | ☐ | II-5 | Courrier de Chine | Lionel Landry | 18,769 | 80% | raw scan text: proof first |
 | ☐ | II-14 | Congrès de Lyon | Louise Levi | 83,900 | 78% | raw scan text: proof first |
@@ -199,6 +193,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 107 texts
+## Done: 113 texts
 
 Full length, with page numbers.

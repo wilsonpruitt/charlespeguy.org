@@ -966,9 +966,7 @@ Voici quelques-unes de mes maximes: (1)
 
 — Sans être Hercule, tout homme rencontre dans la vie un carrefour. Deux chemins s'ouvrent devant lui: l'un est verdoyant et fleuri à l'entrée, il offre de frais ombrages, mais descend rapidement vers les fondrières. La foule s'y précipite, malgré la boue: Voici l'ignoble bande des ivrognes en goguette, les vils débauchés, les égoïstes sans pitié, qui bousculent ou piétinent parents et amis, et l'innombrable cohorte des ingrats. — L'autre chemin, âpre et solitaire, exposé aux ardeurs du soleil, mène vers les hauteurs sereines. C'est le sentier de l'étude désintéressée; il est peu fréquenté, les faibles refuseront de t'y suivre. — Choisis-le pourtant.
 
-*Indulgence.* — Ceux qui n'ont pas bon estomac se conforment docilement à l'ordonnance du médecin qui leur défend le vinaigre. Mais ils n'en veulent pas au vinaigre.
-
-[p. 89] Est-ce sa faute s'il leur fait mal? Ils sont prévenus, c'est à eux d'éviter les acides. Faisons de même pour les méchants. Puisqu'ils nous blessent, évitons-les, éloignons-nous d'eux, ne les haïssons point.
+*Indulgence.* — Ceux qui n'ont pas bon estomac se conforment docilement à l'ordonnance du médecin qui leur défend le vinaigre. Mais ils n'en veulent pas au vinaigre. [p. 89] Est-ce sa faute s'il leur fait mal? Ils sont prévenus, c'est à eux d'éviter les acides. Faisons de même pour les méchants. Puisqu'ils nous blessent, évitons-les, éloignons-nous d'eux, ne les haïssons point.
 
 — Il est regrettable que nous n'ayons qu'un seul mot: l'envie, pour exprimer des sentiments très divers: d'une part la basse jalousie, injuste, souillée de haine, et d'autre part, le sentiment très légitime que nous éprouvons en présence de ce qui est beau et bien. Cette envie-là, toute mêlée d'admiration enthousiaste, de respect et de sympathie, est une envie joyeuse qui rend meilleur. Tout au plus laisse-t-elle au fond du cœur un vague regret de ne pas posséder soi-même des qualités si précieuses.
 

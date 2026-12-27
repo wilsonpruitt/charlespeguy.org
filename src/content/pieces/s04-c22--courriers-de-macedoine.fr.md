@@ -27,9 +27,11 @@ Je ne me risquerais point à faire un livre, après deux mois de séjour dans un
 
 Je sais toute mon ignorance. Je l'ai souvent bénie. Elle m'a rendu le plus grand service. Elle m'a permis de voir sans être influencé.
 
-[footnote: (1) Ils ont paru dans *le Temps,* de mars à mai, sous le titre peu adéquat, et que je n'avais pas choisi, de *à travers la Macédoine.*] [p. 6] En débarquant à Salonique, je ne connaissais rien de la Macédoine, rien de la Turquie, rien de la question d'Orient. J'exagère un peu, mais pas beaucoup. J'avais lu, naturellement, l'excellent exposé de la question macédonienne, fait d'une façon si claire, si complète et si impartiale par M. Georges Gaulis dans *Pages Libres.* (1) J'avais lu du même auteur un article intitulé *Bulgarie et Macédoine.* (2) Je connaissais le *Livre jaune* (3) publié par M. Delcassé. Enfin j'avais entendu à Athènes, pendant près d'un mois, la critique ardente de ce même *Livre jaune,* auquel les Grecs ne reprochaient rien moins que mauvaise foi, mensonges, faux...
+[footnote: (1) Ils ont paru dans *le Temps,* de mars à mai, sous le titre peu adéquat, et que je n'avais pas choisi, de *à travers la Macédoine.*]
 
 [footnote: (2) La Turquie est un pays où « deux et deux font *environ* quatre. » MORAVITZ, *les Finances de la Turquie.* — Définition admirable de justesse.]
+
+[p. 6] En débarquant à Salonique, je ne connaissais rien de la Macédoine, rien de la Turquie, rien de la question d'Orient. J'exagère un peu, mais pas beaucoup. J'avais lu, naturellement, l'excellent exposé de la question macédonienne, fait d'une façon si claire, si complète et si impartiale par M. Georges Gaulis dans *Pages Libres.* (1) J'avais lu du même auteur un article intitulé *Bulgarie et Macédoine.* (2) Je connaissais le *Livre jaune* (3) publié par M. Delcassé. Enfin j'avais entendu à Athènes, pendant près d'un mois, la critique ardente de ce même *Livre jaune,* auquel les Grecs ne reprochaient rien moins que mauvaise foi, mensonges, faux...
 
 Donc je ne savais rien. Mais j'étais averti. Le *Livre jaune* et les politiciens grecs m'avaient présenté deux thèses contradictoires. Je me méfiais, et des uns et de l'autre. Ignorant et méfiant, j'étais, je crois, en excellente posture pour apercevoir la vérité. En outre je la recherchais passionnément, et sans autre intérêt que celui de la découvrir.
 
