@@ -2,6 +2,10 @@
  "run": "q13",
  "jobs": [
   {
+   "piece": "s02-c13--librairie-des-cahiers",
+   "mode": "fresh"
+  },
+  {
    "piece": "s02-c13--quelques-mots-sur-proudhon",
    "mode": "fresh"
   },
