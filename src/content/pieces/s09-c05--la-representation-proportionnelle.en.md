@@ -3,7 +3,7 @@ cahier: s09-c05
 pieceSlug: la-representation-proportionnelle
 lang: en
 title: La représentation proportionnelle
-author: von-wendt
+author: jean-deck
 isAvertissement: false
 wordCount: 375
 ---

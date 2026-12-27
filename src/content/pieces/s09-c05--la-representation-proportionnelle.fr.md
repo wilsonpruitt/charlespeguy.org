@@ -3,7 +3,7 @@ cahier: s09-c05
 pieceSlug: la-representation-proportionnelle
 lang: fr
 title: La représentation proportionnelle
-author: von-wendt
+author: jean-deck
 isAvertissement: false
 wordCount: 18708
 translationNotes: "French corrected in full against the page images; pp. 77, 95-96 and the opening and closing notices restored, which were missing here; the numbers of fourteen articles and the tables of figures restored"
