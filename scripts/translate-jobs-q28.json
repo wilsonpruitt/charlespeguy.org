@@ -1,1 +1,1 @@
-{"run": "q28", "accept": [], "jobs": [{"piece": "s09-c06--un-episode", "mode": "fresh"}, {"piece": "s09-c09--alexandre-weill-ou-le-prophete-du-faubourg-saint-honore", "mode": "fresh"}, {"piece": "s11-c11--la-maison-vers-le-lac", "mode": "fresh"}]}
+{"run": "q28", "accept": ["s09-c09-j1-004"], "jobs": [{"piece": "s09-c06--un-episode", "mode": "fresh"}, {"piece": "s09-c09--alexandre-weill-ou-le-prophete-du-faubourg-saint-honore", "mode": "fresh"}, {"piece": "s11-c11--la-maison-vers-le-lac", "mode": "fresh"}]}

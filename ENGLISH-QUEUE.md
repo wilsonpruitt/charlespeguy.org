@@ -15,15 +15,12 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VIII-1 | Petit index alphabétique | Charles Peguy | 87,612 | 10% | raw scan text: proof first |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
 
-## 2. Between half and 85 %: 3 texts, 0.2 million characters of French
+## 2. Between half and 85 %: 0 texts, 0.0 million characters of French
 
 Some may be complete but terse; look before replacing.
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | IX-6 | Un épisode | Daniel Halevy | 76,406 | 69% | set in paragraphs |
-| ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 86,923 | 78% | set in paragraphs |
-| ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,250 | 81% | set in paragraphs |
 
 ## 3. Full length, but never checked page by page: 65 texts, 11.4 million characters of French
 
@@ -97,6 +94,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 215 texts
+## Done: 218 texts
 
 Full length, with page numbers.
