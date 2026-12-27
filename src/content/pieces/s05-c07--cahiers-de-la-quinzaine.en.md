@@ -109,3 +109,17 @@ HENRI LEBEAU, JÉROME AND JEAN THARAUD. — *Moines de l'Athos* . . . 39
 This cahier was composed and printed at the rate for unionized workers.
 
 IMPRIMERIE DE SURESNES (E. PAYEN, administrator), 9, rue du Pont. — 8372
+
+* * *
+
+*[Back cover.]*
+
+Since the third cahier of this series inclusive, *cahier of the inauguration of the monument to Renan at Tréguier on Sunday, September thirteenth, 1903,* we have been having ten thousand copies printed, for each of the cahiers that admit of it, on two, four, or eight pages, of a *just published;* in view of the first results obtained by the reasoned mailing of these *just published* notices, we have in fact resolved to extend this service as much as we can, and we ask our subscribers to help us in it; to know what is appearing in the cahiers, it is enough to send one's name and address to M. André Bourgeois, administrator of the cahiers, 8, rue de la Sorbonne, ground floor, Paris, fifth arrondissement; one will regularly receive our *just published* notices; to let someone know what is appearing in the cahiers, it is enough to send to M. André Bourgeois the name and address of the person in whom one takes an interest; notify that person at the same time; that person will regularly receive our *just published* notices.
+
+* * *
+
+I am down to give at the École des Hautes Études Sociales, 16, rue de la Sorbonne, on Tuesday, January 19, at half past five, a lesson on *political anarchism;* school of ethics, *the moral problems of the present time,* a series of lectures followed by open discussions, under the chairmanship of M. A. Darlu, inspector general of public instruction; my lesson will be discussed on Tuesday, January 26, at half past five.
+
+I have no need to say that I shall give this lesson as seriously as I can, inelegant, in no way oratorical.
+
+In order to attend the lessons of this School, one must either be regularly enrolled there, or else present a special invitation card. The administration of the School is kindly willing to consider the subscribers to the cahiers as invited to this lesson and to this discussion; ask M. André Bourgeois for the invitation cards.

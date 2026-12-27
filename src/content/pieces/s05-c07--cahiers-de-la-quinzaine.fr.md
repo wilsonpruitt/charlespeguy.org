@@ -106,3 +106,17 @@ HENRI LEBEAU, JÉROME ET JEAN THARAUD. — *Moines de l'Athos* . . . 39
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués.
 
 IMPRIMERIE DE SURESNES (E. PAYEN, administrateur), 9, rue du Pont. — 8372
+
+* * *
+
+*[Quatrième page de la couverture.]*
+
+Depuis le troisième cahier de cette série inclus, *cahier de l'inauguration du monument de Renan à Tréguier le dimanche treize septembre 1903,* nous faisons tirer à dix mille exemplaires, pour chacun des cahiers qui le comportent, sur deux, quatre ou huit pages, un *vient de paraître;* devant les premiers résultats obtenus par l'envoi raisonné de ces *vient de paraître,* nous avons en effet résolu d'étendre ce service autant que nous le pourrons, et nous demandons à nos abonnés de nous y aider; pour savoir ce qui paraît dans les cahiers, il suffit d'envoyer son nom et son adresse à M. André Bourgeois, administrateur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement; on recevra régulièrement nos *vient de paraître;* pour faire savoir à quelqu'un ce qui paraît dans les cahiers, il suffit d'envoyer à M. André Bourgeois le nom et l'adresse de la personne à qui on s'intéresse; avertir en même temps cette personne; elle recevra régulièrement nos *vient de paraître.*
+
+* * *
+
+Je suis inscrit pour faire à l'École des Hautes Études Sociales, 16, rue de la Sorbonne, le mardi 19 janvier, à cinq heures et demie, une leçon de *l'anarchisme politique;* école de morale, *les problèmes moraux du temps présent,* série de conférences suivies de discussions ouvertes, sous la présidence de M. A. Darlu, inspecteur général de l'instruction publique; ma leçon sera discutée le mardi 26 janvier, à cinq heures et demie.
+
+Je n'ai pas besoin de dire que je ferai cette leçon le plus sérieusement que je pourrai, inélégante, nullement oratoire.
+
+Il faut, pour assister aux leçons de cette École, ou bien y être inscrit régulièrement, ou bien présenter une carte d'invitation particulière. L'administration de l'École veut bien considérer comme invités à cette leçon et à cette discussion les abonnés des cahiers; demander les cartes d'invitation à M. André Bourgeois.

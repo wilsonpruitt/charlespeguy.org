@@ -409,9 +409,9 @@ Ce livre est un modeste effort dans cette direction.
 41\. *Demande.* — Une telle crainte est-elle justifiée?  
 *Réponse.* — Non. Au nom de la Révélation ou de « la parole de Dieu » bien des crimes les plus affreux ont été perpétrés, (2) tandis que d'autre part plusieurs [p. 20] des plus nobles esprits du monde n'ont jamais rien su d'aucune Révélation. (1)
 
-[footnote: (1) Socrate, Phocion, Epaminondas, Épictète, Marc-Aurèle et bien d'autres sages du monde païen. De Chilon, un des sept sages de la Grèce, on raconte qu'il réunit ses amis auprès de son lit de mort et leur déclara que dans sa longue vie il ne pouvait se rappeler qu'une seule action qui attristât son heure dernière. C'était d'avoir, par un défaut momentané de vigilance, permis à l'amitié d'obscurcir sa notion de la justice.]
-
 [footnote: (2) Théodore de Bèze, le successeur de Jean Calvin comme chef de l'église réformée de Genève, fit publiquement l'éloge de Poltrot de Méré, l'assassin de François de Guise, prince catholique, et lui promit une croix lumineuse dans le ciel. Jean Calvin lui-même, au nom de « la parole de Dieu », condamna Michel Servet aux flammes. — L'assassin d'Henri III de France reçut presque des honneurs divins des mains des catholiques. Son nom fut introduit dans les litanies de l'Église, son portrait fut exhibé sur les saints autels, et son lâche forfait fut assimilé aux sacrés mystères de la religion. La mère de Jacques Clément, l'assassin, vint à Paris demander une récompense pour le crime de son fils, et les prêtres organisèrent une souscription en sa faveur, et la portèrent en procession comme la femme bénie qui avait donné le jour à l'assassin d'un roi qui favorisait les hérétiques. — Cf. *Esprit de la ligue,* Estoile, volume III, page 94; aussi Jules Simon, *la liberté de conscience,* pages 86, 87. — On pourrait aisément fournir bien des exemples similaires, pour montrer que la Révélation, au lieu de dominer les passions, les a souvent rendues plus violentes. Tous les massacres que raconte l'ancien Testament ont été commis avec la formule: « Et le Seigneur parla à Moïse, disant, etc... »]
+
+[footnote: (1) Socrate, Phocion, Epaminondas, Épictète, Marc-Aurèle et bien d'autres sages du monde païen. De Chilon, un des sept sages de la Grèce, on raconte qu'il réunit ses amis auprès de son lit de mort et leur déclara que dans sa longue vie il ne pouvait se rappeler qu'une seule action qui attristât son heure dernière. C'était d'avoir, par un défaut momentané de vigilance, permis à l'amitié d'obscurcir sa notion de la justice.]
 
 42\. *Demande.* — Y eut-il toujours une Révélation dans le monde?  
 *Réponse.* — Non. On croit que la première fut donnée il y a quelque cinq mille ans.
@@ -1475,9 +1475,9 @@ Ce livre est un modeste effort dans cette direction.
 33\. *Demande.* — Arriva-t-il jamais à Jésus de dire ou de faire des choses que nous aurions tort d'imiter?  
 *Réponse.* — Oui. Dans un moment de colère et d'impatience, il a « maudit » ses ennemis et les a invectivés. (1) Il employa la force matérielle (2) contre les changeurs; il méprisait les lois de l'hygiène et de la propreté, et il détruisait la propriété du prochain.
 
-[footnote: (2) Voir l'histoire de son recours au fouet contre les marchands du Temple.]
-
 [footnote: (1) Luther excusait souvent sa véhémence en citant l'exemple de Jésus: « Que pensez-vous du Christ... quand il appelait les Juifs une génération adultère et perverse, une race de vipères, d'hypocrites et des enfants du démon? Que pensez-vous de Paul, qui appelle les ennemis de l'Évangile des chiens et des séducteurs? » — Luther. *Propos de table.*]
+
+[footnote: (2) Voir l'histoire de son recours au fouet contre les marchands du Temple.]
 
 [p. 78] 34\. *Demande.* — Donnez des détails.  
 *Réponse.* — Dans ce temps-là, en Orient, les gens mangeaient avec leurs doigts, car on ne se servait ni de couteaux ni de fourchettes, et quand on demanda à Jésus pourquoi ses disciples ne se lavaient pas les mains avant de manger, il défendit cette habitude malpropre en disant que rien de ce qui entrait dans le corps venant du dehors ne pouvait causer de mal à personne. (1) C'est aussi la doctrine des Derviches, qui ne se lavent jamais.
@@ -1510,11 +1510,11 @@ Ce livre est un modeste effort dans cette direction.
 42\. *Demande.* — Que fut l'enseignement de Jésus touchant le mariage?  
 [p. 80] *Réponse.* — Il préférait le célibat (1) et recommandait l'exemple de ceux qui deviennent eunuques (2) pour l'amour du Royaume des cieux. (3)
 
-[footnote: (3) Il est curieux que les catholiques, qui croient au célibat des prêtres, font de saint Pierre, — un homme marié, — leur apôtre préféré, tandis que les protestants, qui croient au mariage, montrent une préférence marquée pour saint Paul, le célibataire.]
+[footnote: (1) On peut voir par le passage suivant de quelle manière l'Église a interprété cet enseignement de Jésus: « Si quelqu'un dit que l'état de mariage doit être préféré à l'état de virginité ou de célibat, qu'il soit anathème... » (Canon du concile de Trente.)]
 
 [footnote: (2) Dans l'un des évangiles apocryphes une femme demande à Jésus pendant combien de temps ce monde de péché durera. A quoi Jésus répond: « Aussi longtemps que vous, femmes, vous vous marierez et porterez des enfants. »]
 
-[footnote: (1) On peut voir par le passage suivant de quelle manière l'Église a interprété cet enseignement de Jésus: « Si quelqu'un dit que l'état de mariage doit être préféré à l'état de virginité ou de célibat, qu'il soit anathème... » (Canon du concile de Trente.)]
+[footnote: (3) Il est curieux que les catholiques, qui croient au célibat des prêtres, font de saint Pierre, — un homme marié, — leur apôtre préféré, tandis que les protestants, qui croient au mariage, montrent une préférence marquée pour saint Paul, le célibataire.]
 
 43\. *Demande.* — Quel était l'enseignement de Jésus touchant l'avenir ou le « Royaume des cieux »?  
 *Réponse.* — Il enseignait que l'autre monde était plus important que celui-ci et, au lieu de s'efforcer de substituer le bien à l'injustice dès lors et ici-bas, il conseillait la non-résistance au mal. (4)
@@ -1798,9 +1798,9 @@ Ce livre est un modeste effort dans cette direction.
 29\. *Demande.* — Existe-t-il dans ce pays (1) des mouvements religieux dont l'élément surnaturel soit complètement banni?  
 *Réponse.* — Il existe des organisations Éthiques, (2) Positivistes et d'autres associations rationalistes qui font de la science leur autorité la plus haute dans les matières de croyance et de conduite.
 
-[footnote: (2) [Pour la culture de la morale.]]
-
 [footnote: (1) [Aux États-Unis.]]
+
+[footnote: (2) [Pour la culture de la morale.]]
 
 30\. *Demande.* — Quelle est la nature de leur enseignement?  
 *Réponse.* — Il est purement pratique. Faire de notre vie ici-bas l'usage le plus élevé que nous pouvons, sans établir aucun rapport entre cette vie et une vie avant, ou une vie après, et sans aucun rapport, non plus, avec des dieux, des démons, un ciel ou un enfer.
@@ -1927,9 +1927,9 @@ Ce livre est un modeste effort dans cette direction.
 29\. *Demande.* — Comment ce symbole recommande-t-il la force matérielle contre l'hérésie?  
 *Réponse.* — Il dit: « Le pouvoir séculier a le droit et le devoir de prendre des mesures pour que l'unité et la paix soient maintenues dans les Églises, *pour que toutes les hérésies soient supprimées* et pour que les abus du culte soient empêchés; et l'article 4 du chapitre XX (3) porte: « Ils (les hérétiques) peuvent être valablement cités à comparaître et poursuivis par *le pouvoir séculier.* » Et le verset 109 du catéchisme porte que les [p. 104] « Dix commandements défendent de tolérer une fausse religion ». (1)
 
-[footnote: (1) « Non seulement il est permis de punir par la mort ceux qui travaillent à renverser la vraie religion, mais les magistrats et le peuple ont le *devoir* de le faire sous peine d'attirer la colère de Dieu sur eux-mêmes. » — John Knox, *History of Mary I., queen of England;* E. P. Dutton and Co.]
-
 [footnote: (3) Les Églises américaines ont modifié cet article.]
+
+[footnote: (1) « Non seulement il est permis de punir par la mort ceux qui travaillent à renverser la vraie religion, mais les magistrats et le peuple ont le *devoir* de le faire sous peine d'attirer la colère de Dieu sur eux-mêmes. » — John Knox, *History of Mary I., queen of England;* E. P. Dutton and Co.]
 
 30\. *Demande.* — Peut-il exister une Église sans aucun *credo?*  
 *Réponse.* — Non. Une organisation, quel que soit son but, doit avoir un programme, une déclaration de principes qui serve de lien d'union, et ceci, dans le sens le plus large, est un *credo.*
