@@ -173,7 +173,9 @@ Comme cet âge est mort, et comme les amis de Lagardelle, que je ne confonds pas
 
 ## SOCIALISMES NATIONAUX
 
-GEORGES SOREL [p. 33] Il y a dans le monde beaucoup de thèses qui se maintiennent par la force de la routine et qui ne sont plus fondées sur les faits: c'est ainsi qu'il n'est pas exact de dire aujourd'hui que les partis socialistes nationaux ne sont que des fractions d'une grande armée prolétarienne, répandue dans le monde entier, animée d'un même esprit, poursuivant un but identique pour tous. Lorsque l'on veut faire ressortir les ressemblances qui existent entre les divers socialismes, on est obligé de se contenter de formules dénuées de portée pratique ou d'en revenir aux déclarations purement démocratiques.
+GEORGES SOREL
+
+[p. 33] Il y a dans le monde beaucoup de thèses qui se maintiennent par la force de la routine et qui ne sont plus fondées sur les faits: c'est ainsi qu'il n'est pas exact de dire aujourd'hui que les partis socialistes nationaux ne sont que des fractions d'une grande armée prolétarienne, répandue dans le monde entier, animée d'un même esprit, poursuivant un but identique pour tous. Lorsque l'on veut faire ressortir les ressemblances qui existent entre les divers socialismes, on est obligé de se contenter de formules dénuées de portée pratique ou d'en revenir aux déclarations purement démocratiques.
 
 En réalité, il y a au moins autant de socialismes qu'il y a de grandes nations; pour les étudier, il ne faut pas seulement connaître le développement industriel de chaque pays, il faut savoir aussi quelles sont les vues politiques dominantes et les diverses manières de comprendre les rapports sociaux, c'est-à-dire les sentiments juridiques du peuple. On a pu dire qu'il y a autant de socialismes que de races, et M. G. Le Bon (1) s'est efforcé de mettre en lumière les grandes différences qui existent, à ce point de vue, entre les Latins et les Anglo-Saxons; son étude est insuffisante, parce qu'elle [p. 34] est fondée sur les qualifications de la psychologie classique; et nous savons que celle-ci a été conçue pour décrire la vie des classes supérieures; les explications de l'histoire par la psychologie sont toujours superficielles parce qu'elles supposent que presque tout, dans l'histoire, dépend des sentiments des gens du monde.
 
@@ -399,7 +401,7 @@ Novembre 1901
 
 ### JOURNAL D'UN EXPULSÉ
 
-FÉLICIEN CHALLAYE [p. 64] *Vendredi 21 juin 1901*
+[p. 64] *Vendredi 21 juin 1901*
 
 J'arrive devant Vladivostock, venant du Japon, et voulant traverser la Sibérie et la Russie pour rentrer en France. Envoyé en mission d'études par l'Université de Paris, muni de lettres d'introduction officielles du Recteur de l'Université de Paris et du Ministre des Affaires étrangères de la République française, je suis bien sûr de pouvoir voyager sans difficulté dans l'empire ami et allié. Cependant, pour être tout à fait correct, je me suis muni au consulat de France à Yokohama d'un passeport en règle que j'ai fait viser au consulat russe de cette ville; et j'ai accepté volontiers des lettres d'introduction offertes par l'ambassadeur de Russie à Tokio pour les plus hauts fonctionnaires de la Sibérie.
 
