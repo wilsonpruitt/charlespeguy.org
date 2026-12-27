@@ -9,6 +9,7 @@
     {
       "slug": "lettre-du-provincial",
       "titleFr": "Lettre du Provincial",
+      "titleEn": "Letter from the Provincial",
       "author": "charles-peguy",
       "isAvertissement": false
     },
@@ -22,6 +23,7 @@
     {
       "slug": "le-triomphe-de-la-republique",
       "titleFr": "le \"triomphe de la République\"",
+      "titleEn": "The \"Triumph of the Republic\"",
       "author": "charles-peguy",
       "isAvertissement": false
     },

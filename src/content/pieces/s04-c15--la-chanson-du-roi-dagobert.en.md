@@ -5,1088 +5,1441 @@ lang: en
 title: La chanson du roi Dagobert
 author: pierre-baudouin
 isAvertissement: false
-wordCount: 4039
+translationDate: "2026-12-27"
+translationNotes: "Sections translated by claude-opus-5-6, 2026-12-27; checked against the French by structure and read in full."
+wordCount: 5223
 ---
 
-FOR THE FIRST OF APRIL OF THE FOURTH SERIES
+## The Song of King Dagobert
 
-PIERRE BAUDOUIN
+*Pierre Baudouin*
 
-THE SONG OF KING DAGOBERT
+*[Second page of the cover.]*
 
-FIRST CHANSONNEE
+*We are putting this cahier on sale to the trade; we sell it at one franc*
 
-EDITIONS OF THE CAHIERS
+* * *
 
-PARIS
+[p. 4] *On the works and the sayings of Pierre Baudouin published in the editions of the cahiers prior to the founding of the cahiers and in the first three series of the cahiers, refer to the*
 
-8, rue de la Sorbonne, ground floor
+*Sixth cahier of the fourth series, dispatch cahier, Dispatch from Paris,* inventory of the cahiers, *in the form of a catalogue, one cahier of 72 pages, one franc*
 
-To the memory of my grandmother,
-a peasant,
-who could not read,
-and who first taught me
-the French language.
+* * *
 
-Pierre Baudouin
+[p. 5] Orsay en Hurepoix, Ile de France, included today in the department of Seine-et-Oise, for elections in the second or in the third constituency of Versailles, unless it be in the fourth, if there is a fourth,
 
-Orsay in Hurepoix, Ile-de-France, included today in the department of Seine-et-Oise, for elections in the second or third constituency of Versailles, unless it be the fourth, if there is a fourth,
+the tenth day before the calends of April of the year one thousand nine hundred and three,
 
-the tenth day before the calends of April in the year one thousand nine hundred and three,
+My dear Péguy,
 
-My dear Peguy,
+Here is the first treatise in which I put my system of the world. The first twenty stanzas are the traditional stanzas, which we sing in the evening to put our children to sleep. I have taken the liberty of making the stanzas that follow. I am not one who lectures our old authors. I am just like him who made or those who made the traditional stanzas.
 
-Here is the first treatise in which I set forth my system of the world. The first twenty couplets are the traditional couplets, which we sing in the evening to put our children to sleep. I have taken the liberty of composing the following couplets. I am not one to lecture our old authors. I am just like the one who made, or those who made, the traditional couplets.
+These new stanzas move between the rhythm of the traditional stanzas and two bases which are [p. 6] prose and the alexandrine; the traditional stanzas and the new stanzas built on the traditional rhythm shall be sung to the traditional air; of the two bases, the prose is to be spoken, and the alexandrine is declaimed; the airs of the other new stanzas move between this axis and the two bases.
 
-These new couplets move between the rhythm of the traditional couplets and two bases which are prose and the alexandrine; the traditional couplets and the new couplets built on the traditional rhythm are to be sung to the traditional air; of the two bases, prose is to be spoken, and the alexandrine is to be declaimed; the airs of the other new couplets move between this axis and the two bases.
-
-The new airs derived from the old air, the secondary airs derived from the primary air, needed to be fixed. In this sense, the music of this song needed to be written. I asked Romain Rolland to be so kind as to write it. He did me the friendship of accepting.
+It was necessary to settle the new airs derived from the old air, the second airs derived from the first air. In this sense, it was necessary to write the music of this song. I asked Romain Rolland to be so kind as to write it. He did me the friendship of accepting.
 
 Pierre Baudouin
 
-THE SONG OF KING DAGOBERT
+* * *
 
-First Chansonnee
+[p. 11] *To the memory of my grandmother,*  
+*a peasant woman,*  
+*who did not know how to read,*  
+*and who first taught me*  
+*the French language,*
 
-1
+Pierre Baudouin
 
-Good King Dagobert  
-Had put his breeches on backward;  
-The great Saint Eloi  
-Said to him: O my king,  
+* * *
+
+[p. 15] The king was making verses  
+But he was making them awry;
+
+The great Saint Éloi  
+Said to him O my king,  
+Leave it to the goslings  
+To make songs;
+
+— That's true, said the king to him,  
+It is you who shall make them for me.
+
+## THE SONG OF KING DAGOBERT
+
+### FIRST *CHANSONNÉE*
+
+#### 1
+
+[p. 17] Good King Dagobert  
+Has put his breeches on inside out;
+
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty  
-Is badly breeched;  
---- 'Tis true, said the king,  
-I'll put them back the right way.
+Is ill breeched;
 
-2
+— That's true, said the king to him,  
+I am going to put them right side out again.
 
-As he was putting them back,  
-A bit too much he bared himself;  
-The great Saint Eloi  
-Said to him: O my king,  
-Your skin is showing,  
-Blacker than a crow;  
---- 'Tis true, said the king,  
-The queen's is even blacker than mine.
+#### 2
 
-3
+[p. 18] As he was putting them on again,  
+He uncovered himself a little too much;
+
+The great Saint Éloi  
+Said to him O my king,  
+You have a skin  
+Blacker than a crow;
+
+— That's true, said the king to him,  
+The queen has a much blacker one than I.
+
+#### 3
 
 Good King Dagobert,  
-His stockings were moth-eaten;  
-The great Saint Eloi  
-Said to him: O my king,  
-Your two worn stockings  
-Show off your calves;  
---- 'Tis true, said the king,  
-Yours are fine, give them to me.
+His stockings were eaten by worms;
 
-4
+The great Saint Éloi  
+Said to him O my king,  
+Your two younger stockings  
+Let your calves be seen;
 
-Good King Dagobert  
-Wore a short coat in winter;  
-The great Saint Eloi  
-Said to him: O my king,  
+— That's true, said the king to him,  
+Yours are good, give them to me.
+
+#### 4
+
+[p. 19] Good King Dagobert  
+Wore a short cloak in winter;
+
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty  
-Is all cut short;  
---- 'Tis true, said the king,  
-Have it lengthened by two fingers.
+Is all cut short;
 
-5
+— That's true, said the king to him,  
+Have me lengthened by two fingers.
 
-Good King Dagobert  
-Had a fine green waistcoat;  
-The great Saint Eloi  
-Said to him: O my king,  
-Your fancy coat  
-Is torn at the elbow;  
---- 'Tis true, said the king,  
-Yours is fine, lend it to me.
-
-6
+#### 5
 
 Good King Dagobert  
-Rarely shaved in winter;  
-The great Saint Eloi  
-Said to him: O my king,  
-You need some soap  
-For your chin;  
---- 'Tis true, said the king,  
-Have you two sous? Lend them to me.
+Had a fine green jerkin;
 
-7
+The great Saint Éloi  
+Said to him O my king,  
+Your dress coat  
+Is out at the elbow;
+
+— That's true, said the king to him,  
+Yours is good, lend it to me.
+
+#### 6
+
+[p. 20] Good King Dagobert  
+Seldom shaved his beard in winter;
+
+The great Saint Éloi  
+Said to him O my king,  
+Soap is needed  
+For your chin;
+
+— That's true, said the king to him,  
+Have you two sous? lend them to me.
+
+#### 7
 
 Good King Dagobert,  
-His wig was all askew;  
-The great Saint Eloi  
-Said to him: O my king,  
+His wig was awry;
+
+The great Saint Éloi  
+Said to him O my king,  
 Your wigmaker  
-Has badly coiffed you;  
---- 'Tis true, said the king,  
-I'll take your mop for myself.
+Has dressed your hair badly;
 
-8
+— That's true, said the king to him,  
+I am taking your mop for myself.
+
+#### 8
+
+[p. 21] Good King Dagobert,  
+His hat sat on his head like a stag's horns;
+
+The great Saint Éloi  
+Said to him O my king,  
+The horn in the middle  
+Would become you much better;
+
+— That's true, said the king to him,  
+I had taken you for my model.
+
+#### 9
+
+Good King Dagobert  
+Wanted to set sail upon the sea;
+
+The great Saint Éloi  
+Said to him O my king,  
+Your Majesty  
+Will get himself drowned;
+
+— That's true, said the king to him,  
+They will be able to cry: *the king drinks.*
+
+#### 10
+
+[p. 22] Good King Dagobert  
+Was hunting in the plain of Antwerp;
+
+The great Saint Éloi  
+Said to him O my king,  
+Your Majesty  
+Is all out of breath;
+
+— That's true, said the king to him,  
+A rabbit was running after me.
+
+#### 11
+
+The king was making verses  
+But he was making them awry;
+
+The great Saint Éloi  
+Said to him O my king,  
+Leave it to the goslings  
+To make songs;
+
+— That's true, said the king to him,  
+It is you who shall make them for me.
+
+#### 12
+
+[p. 23] Good King Dagobert  
+Was going hunting for the green woodpecker;
+
+The great Saint Éloi  
+Said to him O my king,  
+Hunting for cuckoos  
+Would be better for you;
+
+— That's true, said the king to him,  
+I am going to shoot, look out for yourself.
+
+#### 13
+
+Good King Dagobert  
+Wanted to conquer the universe;
+
+The great Saint Éloi  
+Said to him O my king,  
+To travel so far  
+Gives a deal of trouble;
+
+— That's true, said the king to him,  
+It is better to stay at home.
+
+#### 14
+
+[p. 24] Good King Dagobert  
+Was fighting at random and awry;
+
+The great Saint Éloi  
+Said to him O my king,  
+Your Majesty  
+Will get himself killed;
+
+— That's true, said the king to him,  
+Put yourself quickly in front of me.
+
+#### 15
+
+Good King Dagobert  
+Had a great saber of iron;
+
+The great Saint Éloi  
+Said to him O my king,  
+Your Majesty  
+Might hurt himself;
+
+— That's true, said the king to him,  
+Let me be given a saber of wood.
+
+#### 16
+
+[p. 25] The king was making war  
+But he was making it in winter;
+
+The great Saint Éloi  
+Said to him O my king,  
+Your Majesty  
+Will get himself frozen;
+
+— That's true, said the king to him,  
+I am off back home.
+
+#### 17
+
+Good King Dagobert  
+Was eating dessert like a glutton;
+
+The great Saint Éloi  
+Said to him O my king,  
+You are greedy,  
+Do not eat so much;
+
+— That's true, said the king to him,  
+I am not so much so as you.
+
+#### 18
+
+[p. 26] Good King Dagobert  
+Had an old armchair of iron;
+
+The great Saint Éloi  
+Said to him O my king,  
+Your old armchair  
+Has caught my eye;
+
+— That's true, said the king to him,  
+Have it quickly carried off to your house.
+
+#### 19
 
 Good King Dagobert,  
-His hat made him look like a stag;  
-The great Saint Eloi  
-Said to him: O my king,  
-The horn in the middle  
-Would suit you better;  
---- 'Tis true, said the king,  
-I had modeled mine on yours.
+Having drunk, was walking awry;
 
-9
-
-Good King Dagobert  
-Wanted to set sail on the sea;  
-The great Saint Eloi  
-Said to him: O my king,  
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty  
-Will get drowned;  
---- 'Tis true, said the king,  
-They'll cry: the king is drinking!
+Is going all to one side;
 
-10
+— That's true, said the king to him,  
+When you're tipsy, do you walk any straighter.
+
+#### 20
+
+[p. 27] When Dagobert died,  
+The devil at once came running;
+
+The great Saint Éloi  
+Said to him O my king,  
+Satan is going to pass by,  
+You must confess yourself;
+
+— Alas, said the good king,  
+Could you not die for me.
+
+#### 21
 
 Good King Dagobert  
-Hunted on the plain of Antwerp;  
-The great Saint Eloi  
-Said to him: O my king,  
+Had put on his fine green coat;
+
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty  
-Is all out of breath;  
---- 'Tis true, said the king,  
-A rabbit was chasing me.
+Looks like a parrot;
 
-11
+— We look like, said the king,  
+The parrots at the corner of the quay.
 
-The king used to write verse  
-But he wrote it all wrong;  
-The great Saint Eloi  
-Said to him: O my king,  
-Leave to the goslings  
-The making of songs;  
---- 'Tis true, said the king,  
-You shall make them for me.
+#### 22
 
-12
+[p. 28] Good King Dagobert  
+Looked like a fine green parrot;
 
-Good King Dagobert  
-Went hunting for woodpeckers;  
-The great Saint Eloi  
-Said to him: O my king,  
-Hunting cuckoos  
-Would suit you better;  
---- 'Tis true, said the king,  
-I'm going to shoot --- mind yourself.
-
-13
-
-Good King Dagobert  
-Wanted to conquer the universe;  
-The great Saint Eloi  
-Said to him: O my king,  
-To travel so far  
-Is such a bother;  
---- 'Tis true, said the king,  
-Better to stay home.
-
-14
-
-Good King Dagobert  
-Fought right and left;  
-The great Saint Eloi  
-Said to him: O my king,  
-Your Majesty  
-Will get killed;  
---- 'Tis true, said the king,  
-Quick, get yourself in front of me.
-
-15
-
-Good King Dagobert  
-Had a great iron saber;  
-The great Saint Eloi  
-Said to him: O my king,  
-Your Majesty  
-Could cut himself;  
---- 'Tis true, said the king,  
-Give me a wooden saber.
-
-16
-
-The king waged war  
-But he waged it in winter;  
-The great Saint Eloi  
-Said to him: O my king,  
-Your Majesty  
-Will freeze;  
---- 'Tis true, said the king,  
-I'm going back home.
-
-17
-
-Good King Dagobert  
-Ate dessert like a glutton;  
-The great Saint Eloi  
-Said to him: O my king,  
-You are greedy,  
-Don't eat so much;  
---- 'Tis true, said the king,  
-I'm not as greedy as you.
-
-18
-
-Good King Dagobert  
-Had an old iron armchair;  
-The great Saint Eloi  
-Said to him: O my king,  
-Your old armchair  
-Has caught my eye;  
---- 'Tis true, said the king,  
-Have it taken to your place at once.
-
-19
-
-Good King Dagobert  
-Having drunk, walked all askew;  
-The great Saint Eloi  
-Said to him: O my king,  
-Your Majesty  
-Is going all sideways;  
---- 'Tis true, said the king,  
-When you're tipsy, do you walk straighter?
-
-20
-
-When Dagobert died,  
-The devil came running;  
-The great Saint Eloi  
-Said to him: O my king,  
-Satan is coming,  
-You must confess;  
---- Alas, said the good king,  
-Could you not die for me?
-
-21
-
-Good King Dagobert  
-Had put on his fine green suit;  
-The great Saint Eloi  
-Said to him: O my king,  
-Your Majesty  
-Looks like a parrot;  
---- We look, said the king,  
-Like the parrots on the corner of the quay.
-
-22
-
-Good King Dagobert  
-Looked like a fine green parrot;  
-The great Saint Eloi  
-Said to him: O my king,  
+The great Saint Éloi  
+Said to him O my king,  
 You mean to speak  
-Of the bird market,  
-Facing the city,  
-By the great waters;  
---- We look, said the king,  
-Like the parrots on the corner of the quay.
+Of the quay of the birds,  
+Facing the Cité  
+Hard by the great waters;
 
-23
+— We look like, said the king,  
+The parrots at the corner of the quay.
 
-Good King Dagobert  
-Hopped about like a green parrot;  
-The great Saint Eloi  
-Said to him: O my king,  
-Your Majesty  
-Walks like a parrot;  
---- We shall perch, said the king:  
-A cage-perch on the corner of the quay.
-
-24
+#### 23
 
 Good King Dagobert  
-Jabbered like a green parrot;  
-The great Saint Eloi  
-Said to him: O my king,  
-Your Majesty  
-Jabbers like a parrot;  
---- We shall chatter, said the king:  
-A cage-parlor on the corner of the quay.
+Was hopping like a green parrot;
 
-25
+The great Saint Éloi  
+Said to him O my king,  
+Your Majesty  
+Walks like a parrot;
+
+— Shall sit, said the king:  
+Perch in a cage at the corner of the quay.
+
+#### 24
+
+[p. 29] Good King Dagobert  
+Was chattering like a green parrot;
+
+The great Saint Éloi  
+Said to him O my king,  
+Your Majesty  
+Prattles like a parrot;
+
+— Shall speak, said the king:  
+Parlor in a cage at the corner of the quay.
+
+#### 25
 
 Good King Dagobert  
-Looks like a green academician;  
-The great Saint Eloi  
-Said to him: O my king,  
+Looks like a green academician;
+
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty  
-Wants to stand for election?  
---- I shall be, said the king,  
-Elected by forty votes.
+Wishes to stand?
 
-26
+— I shall be, said the king,  
+Named by the forty votes.
 
-In advance Dagobert  
-Donned an embroidered green suit;  
-The great Saint Eloi  
-Said to him: O my king,  
+#### 26
+
+[p. 30] In advance Dagobert  
+Donned a coat embroidered with green;
+
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty  
-Is badly breeched;  
---- 'Tis true, said the king,  
-I'll put myself back to rights.
+Is ill breeched;
 
-27
+— That's true, said the king to him,  
+I am going to put myself right side out again.
+
+#### 27
 
 Good King Dagobert  
-Has taken off his fine green suit;  
-The great Saint Eloi  
-Said to him: O my king,  
+Has put off his fine green coat;
+
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty  
-Wants to withdraw  
-His candidacy?  
---- They are too green for me,  
-They are too green, he said, and good for boors. (1)
+Wishes to withdraw?  
+From his candidacy.
 
-(1) Was he not wiser than to complain?
+— They are too green for me,  
+*They are too green, said he, and good for churls.* (1)
 
-28
+[footnote: (1) Did he not do better than complain?]
 
-Good King Dagobert  
-Had sown winter wheat;  
-The great Saint Eloi  
-Said to him: O my king,  
-The wheat you've sown  
-You shall not harvest;  
-Our granaries  
-Shall not be filled;  
---- 'Tis true, said the king,  
-Frozen, they died of cold.
+#### 28
 
-Frozen, drenched, trembling, they died of cold.
+[p. 31] Good King Dagobert  
+Had sown winter wheat;
 
-29
+The great Saint Éloi  
+Said to him O my king,  
+Wheat that you have sown  
+You shall not reap,  
+Shall not be filled  
+Our granaries of wheat;
+
+— That's true, said the king to him,  
+Frozen they died numb with cold.  
+Numb drenched trembling frozen they died of cold.
+
+#### 29
 
 Dagobert did not have  
-A velvet glove and iron hand;  
-The great Saint Eloi  
-Said to him: O my king,  
+Glove of velvet and hand of iron;
+
+The great Saint Éloi  
+Said to him O my king,  
 Just firmness,  
-Supreme goodness;  
---- I know, said Dagobert,  
-An iron hand and a velvet glove.
+Supreme goodness;
 
-30
+— I know, said Dagobert,  
+Hand of velvet and glove of iron.
 
-Let us have, said Dagobert,  
-A velvet glove and iron hand;  
-The great Saint Eloi  
-Said to him: O my king,  
-You err always,  
+#### 30
+
+[p. 32] Let us have, said Dagobert,  
+Hand of velvet and glove of iron;
+
+The great Saint Éloi  
+Said to him O my king,  
+You err always,
+
 Tomorrow as yesterday,  
-And as today:  
+And as today;
+
 Your wits are heavy  
-At any altitude,  
-At any level of air:  
+At every altitude,  
+At every level of air;
+
 Understandings deaf  
-With decrepitude,  
-And your senses clumsy,  
-And your thoughts sluggish  
-With beatitude,  
-Summer as winter;  
+With decrepitude,
+
+And your senses oafish,  
+And your thoughts numb  
+With beatitude  
+Summer as winter;
+
 You babble always,  
 By day and by night,  
-You bore me stiff;  
---- 'Tis true, said the king,  
-Saving the respect you owe me.
+You give me vexation;
 
-31
+— That's true, said the king to him,  
+Saving the respect that you owe me.
 
-Indeed, said Dagobert,  
-Velvet gloves will cost dear;  
-The great Saint Eloi  
-Said to him: O my king,  
+#### 31
+
+[p. 33] Indeed, said Dagobert,  
+Gloves of velvet will cost dear;
+
+The great Saint Éloi  
+Said to him O my king,  
 Velvets  
 Are heavy  
-For making gloves,  
+For making gloves of,  
 Iron  
 Is not dear  
-For tin-plated hands;  
---- I shall have then, said the king,  
-An iron hand beneath a silken glove.
+For hands of tinned iron;
 
-32
+— I shall have then, said the king,  
+Hand of iron beneath glove of silk.
+
+#### 32
 
 Good King Dagobert  
-Had a wood of evergreen oak;  
-The great bald Eloi  
-Said to him: O my king,  
-The hairs of those forests  
-Never fall;  
---- We shall not be, said the king,  
+Had a wood of evergreen oak;
+
+The great bald Éloi  
+Said to him O my king,  
+The hairs of these forests  
+Never fall;
+
+— We shall not be, said the king,  
 Green as long as our woods.
 
-33
+#### 33
 
-Dagobert was rereading  
-The voyages of Gulliver;  
-The great Saint Eloi  
-Said to him: O my king,  
-He could not have seen men  
-Tall as three apples;  
---- Three apples? said the king,  
-He saw some tall as three walnuts.
+[p. 34] Dagobert was rereading  
+The travels of Gulliver;
 
-Spoken:  
+The great Saint Éloi  
+Said to him O my king,  
+He cannot have seen men  
+As high as three apples;
+
+— Three apples? said the king,  
+He saw some as high as three walnuts.
+
+Spoken  
 Three apples and a cap, my grandmother used to say.
 
-34
+#### 34
 
 Good King Dagobert  
-Said: I do not know Abner;  
-The great Saint Eloi  
-Said to him: O my king,  
-He was a general,  
-A government man;  
---- 'Tis true, said the king,  
-We shall have him made a grand cross.
+Said: I do not know Abner;
 
-35
+The great Saint Éloi  
+Said to him O my king,  
+He is a general  
+Of the government's;
 
-Old King Dagobert  
-Had a thicket of evergreen oak;  
-The great Saint Eloi  
-Said to him: O my king,  
-The wood you have planted  
-You shall not fashion;  
---- We shall be, said the king,  
-Fashioned before our woods.
+— That's true, said the king to him,  
+We shall have him named Grand Cross.
 
-36
+#### 35
+
+[p. 35] Old King Dagobert  
+Had a copse of evergreen oak;
+
+The great Saint Éloi  
+Said to him O my king,  
+Wood that you have planted  
+You shall not carpenter;
+
+— We shall be, said the king to him,  
+Carpentered before our woods.
+
+#### 36
 
 Good King Dagobert  
-Worshipped the winter sun;  
-The great Saint Eloi  
-Said to him: O my king,  
-Kindly worship  
+Adored the winter sun;
+
+The great Saint Éloi  
+Said to him O my king,  
+Be pleased to adore  
 Only the Creator,  
-And refer everything  
-To the first Author;  
-If God had wanted it cold,  
+And to refer everything  
+To the first author;
+
+Had God willed it cold,  
 The sun would freeze you with dread.
 
-37
+#### 37
+
+[p. 36] Good King Dagobert  
+Had money struck: on the obverse
+
+The great Saint Éloi  
+Said to him O my king,  
+We shall put an emblem - - -  
+— Beneath a diadem
+
+They shall make my portrait,  
+Nothing is so handsome as a well-made king.
+
+#### 38
 
 Good King Dagobert  
-Had coins struck: on the obverse  
-The great Saint Eloi  
-Said to him: O my king,  
-We shall put an emblem;  
---- Beneath a diadem  
-My portrait shall be made,  
-Nothing is finer than a well-made king.
+Had money struck; on the reverse
 
-38
-
-Good King Dagobert  
-Had coins struck: on the reverse  
-The great Saint Eloi  
-Said to him: O my king,  
+The great Saint Éloi  
+Said to him O my king,  
 We shall put a motto  
-And not a blunder;  
---- We shall put, said the king,  
-That it is worth two pounds tournois.
+And not a blunder;
 
-39
+— We shall put, said the king,  
+That it is worth two *livres tournois*.
 
-Good King Dagobert  
-Knows Fabert very well;  
-The great Saint Eloi  
-Said to him: O my king,  
-He was a loyal man  
+#### 39
+
+[p. 37] Good King Dagobert  
+Knows Fabert perfectly;
+
+The great Saint Éloi  
+Said to him O my king,  
+He was a liegeman  
 Of the great Cardinal,  
 And under the great king  
-Became a marshal;  
---- Faber? said the king,  
+Became a marshal;
+
+— Faber? said the king to him,  
 That is a number three pencil.
 
-40
+#### 40
 
 Good King Dagobert  
-Had no knowledge of Martin Luther;  
-The great Saint Eloi  
-Said to him: O my king,  
-He was an Augustinian monk...  
+Was mistaken about Martin Luther;
+
+The great Saint Éloi  
+Said to him O my king,  
+Was an Augustinian monk - - -  
 The king, humming:  
-Who went to bed late  
-And rose early;  
-Don't tell me so much:  
+*Who went to bed late*  
+*And got up early;*
+
+Do not tell me so many tales:  
 He was a Protestant pastor.
 
-41
+#### 41
+
+[p. 38] Good King Dagobert  
+Wanted to fight at Champaubert;
+
+The great Saint Éloi  
+Said to him O my king,  
+Battle fought  
+Ninety years ago already;
+
+— A pity, said the king,  
+I should have been brave this time.
+
+#### 42
 
 Good King Dagobert  
-Wanted to fight at Champaubert;  
-The great Saint Eloi  
-Said to him: O my king,  
-That battle was fought  
-Ninety years ago;  
---- A pity, said the king,  
-I would have been brave this time.
+Was going hunting at Ouzouer;
 
-42
-
-Good King Dagobert  
-Went hunting at Ouzouer;  
-The great Saint Eloi  
-Said to him: O my king,  
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty  
-Is not invited;  
---- 'Tis true, said the king,  
-They have robbed us of our great forests.
+Is not invited;
 
-43
+— That's true, said the king to him,  
+They have robbed us of our great woods.
 
-Good King Dagobert  
-Asked what is liber;  
-The great Saint Eloi  
-Said to him: O my king,  
-Look in the trunk:  
-Between bark and wood;  
---- I know, said the king,  
-That is where, in a dispute,  
+#### 43
+
+[p. 39] Good King Dagobert  
+Asked what is this thing *liber;*
+
+The great Saint Éloi  
+Said to him O my king,  
+Look in the stem  
+Between bark and wood - - -  
+— I know, said the king to him,
+
+It is where, in a dispute,  
 One must not put one's finger.
 
-44
+#### 44
 
 Good King Dagobert  
-Had billiard cloth cut from green;  
-The great Saint Eloi  
-Said to him: O my king,  
-That is for an embassy  
-And for surly talk;  
---- Can you, said the king,  
-Play billiards with me?
+Had a cloth cut of green baize;
 
-45
+The great Saint Éloi  
+Said to him O my king,  
+It is for embassies  
+And sullen talk;
 
-Dagobert was humming  
-The song of the gallant green king;  
-Long live Henri the Fourth;  
-Long live this valiant king;  
-This devil of a fellow  
-Has the triple talent  
-Of drinking and fighting,  
-And being a gallant;  
-The great Saint Eloi  
-Said to him: O my king,  
+— Will you know how, said the king,  
+To play billiards with me?
+
+#### 45
+
+[p. 40] Dagobert was humming  
+The song of the *gallant green* king;
+
+*Long live Henri the Fourth;*  
+*Long live this valiant king;*
+
+*This devil four times over*  
+*Has the triple talent*
+
+*Of drinking and of fighting,*  
+*And of being a green gallant;*
+
+The great Saint Éloi  
+Said to him O my king,  
 He was a Bourbon,  
-A Gascon squire;  
---- 'Tis true, said the king,  
+A Gascon squireen;
+
+— That's true, said the king to him,  
 He was not even a Valois.
 
-Spoken:  
-I, at least, am a Merovingian.
+Spoken  
+As for me, at least, I am a Merovingian.
 
-46
+#### 46
 
-Marlborough goes off to war,  
-Came to King Dagobert's court;  
-The great Saint Eloi  
-Said to him: O my king,  
+[p. 41] *Malbrough s'en va-t-en guerre*  
+Went to the house of King Dagobert;
+
+The great Saint Éloi  
+Said to him O my king,  
 He is a conqueror,  
-Do not tremble so;  
---- I tremble, said the king,  
-With my whole body, but it's from cold.
+Do not tremble so;
 
-47
+— I tremble, said the king,  
+In all my body, but it is from cold.
+
+#### 47
 
 Good King Dagobert  
-Was acquainted with Old Man Winter;  
-The great Saint Eloi  
-Said to him: O my king,  
+Knew the old fellow Winter;
+
+The great Saint Éloi  
+Said to him O my king,  
 He is a character  
-Painted in pictures;  
---- I have seen him, said the king,  
-White-bearded and in a cloak of cold.
+Feigned by image;
 
-48
+— I have seen him, said the king,  
+White beard and mantle of cold.
 
-Dagobert was reciting  
-The fable of the iron pot;  
-The great Saint Eloi  
-Said to him: O my king,  
+#### 48
+
+[p. 42] Dagobert was reciting  
+The apologue of the iron pot;
+
+The great Saint Éloi  
+Said to him O my king,  
 Shall we always be  
 Breakers or broken;  
-With no recourse  
-Thieves or robbed;  
-With no relief  
+Without any recourse  
+Robbers or robbed;  
+Without any succor  
 Killers or killed;  
 Is there not a third  
-Path forward;  
---- I shall make, said the king,  
-The fable of the wooden pot.
+Way to go;
 
-49
+— I shall make, said the king,  
+The apologue of the wooden pot.
+
+#### 49
 
 Good King Dagobert  
-Floated a bond, no one subscribed;  
-The great Saint Eloi  
-Said to him: O my king,  
+Issued a loan, was not covered;
+
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty  
-Is not well-silvered;  
---- I was going to, said the king,  
-Build a bourgeois monument.
+Is not in funds;
 
-50
+— I was, said the king,  
+To build a bourgeois monument.
 
-Good King Dagobert  
-Never gambled at the green table;  
-The great Saint Eloi  
-Said to him: O my king,  
-These little horses  
+#### 50
+
+[p. 43] Good King Dagobert  
+Never staked on the green cloth;
+
+The great Saint Éloi  
+Said to him O my king,  
+Those little horses  
 Have in their hooves  
-More than one fortune;  
---- Let us never wager, said the king,  
+More than one inheritance;
+
+— Let us never stake, said the king,  
 Except on wooden horses.
 
-51
+#### 51
 
 Good King Dagobert  
 Wanted to preach in the desert  
-Like the Baptist;  
-The great Saint Eloi  
-Said to him: O my king,  
-Speak in Paris,  
-Near Saint-Denis;  
+Like the Baptist;
+
+The great Saint Éloi  
+Said to him O my king,  
+Speak in Paris  
+Hard by Saint-Denis;
+
 It is the greatest desert  
 That we have in the kingdom of France.
 
-52
+#### 52
 
-Good King Dagobert  
-Had an open account at the Cahiers;  
+[p. 44] Good King Dagobert  
+Had an open account at the *cahiers;*
+
 The wise Bourgeois  
-Said to him: O my king,  
+Said to him O my king,  
 Let us not confuse  
-The credit and the debit;  
---- The credit is what comes in,  
-And what goes up is the debit.
+The *credit* and the *debit;*
 
-53
+— The *credit,* that is what falls,  
+And what rises, that is the *debit.*
+
+#### 53
 
 I saw, said Dagobert,  
-The funeral of Canrobert;  
-The great Saint Eloi  
-Said to him: O my king,  
+The burial of Canrobert;
+
+The great Saint Éloi  
+Said to him O my king,  
 He was a general  
-Of siege warfare;  
---- All is well, said the king,  
-It is a marshal who signs.
+Obsidional;
 
-54
+— All is well, said the king,  
+He is a marshal who signed.
 
-Said King Dagobert:  
-One must not eat one's wheat while green;  
-The great Saint Eloi  
-Said to him: O my king,  
+#### 54
+
+[p. 45] Said King Dagobert:  
+One must not eat one's wheat in the green;
+
+The great Saint Éloi  
+Said to him O my king,  
 So many Mazarins  
-Have made us pay,  
+Have made us sing,  
 So many mandarins  
-Have had themselves gloved,  
-That the great king of the people  
-Will sleep on a wooden plank.
+Have had themselves gloved,
 
-55
+That the great sovereign people  
+Will sleep on a plank of wood.
+
+#### 55
 
 Said King Dagobert:  
-We need a new Colbert;  
-The great Saint Eloi  
-Said to him: O my king,  
-The finances  
+We should need a new Colbert;
+
+The great Saint Éloi  
+Said to him O my king,  
+Finance  
 Of France  
-Are badly balanced;  
---- Buffoon of the king of the people,  
+Is ill in balance;
+
+— Jester of the sovereign people,  
 Colbert would not last six months.
 
-56
+#### 56
 
-Dagobert was pulling up  
-A shoot of green quince;  
-The great Saint Eloi  
-Said to him: O my king,  
+[p. 46] Dagobert was pulling up  
+A sucker of green quince tree;
+
+The great Saint Éloi  
+Said to him O my king,  
 I have no need  
-Of that quince tree,  
-I myself have carved  
-My crozier;  
---- A golden crozier, said the king:  
-A golden bishop, a wooden crozier.
+Of this quince-bearing tree,  
+I have myself in relief  
+Wrought my crozier;
 
-57
+— Crozier of gold, said the king:  
+Bishop of gold, crozier of wood.
+
+#### 57
 
 Said King Dagobert:  
-I am never caught unawares;  
-The great Saint Eloi  
-Said to him: O my king,  
+I am never caught without green;
+
+The great Saint Éloi  
+Said to him O my king,  
 When the time comes,  
 In less than an instant,  
-I know one, though,  
-Who will catch you out;  
---- I declare, said the king,  
+I know nevertheless  
+Who will catch you at it;
+
+— I affirm, said the king,  
 That I am never caught without wood.
 
-58
+#### 58
 
-Said King Dagobert:  
-Who do you know who catches me unawares?  
-The great Saint Eloi  
-Said to him: O my king,  
+[p. 47] Said King Dagobert:  
+Whom do you know who catches me without green?
+
+The great Saint Éloi  
+Said to him O my king,  
 When the time comes,  
 In less than an instant,  
-I know of one  
-Of constant knowledge  
-Who will hold you there;  
---- I declare, said the king,  
-That none shall hold me without wood.
+I know for all that  
+With constant knowledge  
+Who will hold you to it;
 
-59
+— I affirm, said the king,  
+That no one will hold me without wood.
 
-Said King Dagobert:  
-You know who holds me unawares;  
-O great Saint Eloi,  
-Neither prince nor king,  
-Neither heat nor cold,  
-Neither daring nor fear,  
-Caught, will hold me there;  
-I declare, said the king,  
-That none shall hold me without wood.
-
-60
+#### 59
 
 Said King Dagobert:  
-You know who will hold me unawares;  
-The great Saint Eloi  
-Said to him: O my king,  
-Capital death,  
-Fatal to every body,  
-Vital to the living,  
-One day will take you;  
-Provost death,  
-Experiential,  
-Fundamental,  
-Every day will hold you;  
+You know who holds me without green;
+
+O great Saint Éloi  
+Neither prince nor king  
+Heat nor cold  
+Daring or dread  
+Will hold me caught at it;
+
+I affirm, said the king,  
+That no one will hold me without wood.
+
+#### 60
+
+[p. 48] Said King Dagobert:  
+You know who will hold me without green;
+
+The great Saint Éloi  
+Said to him O my king,  
+Death capital,  
+To every body fatal,  
+To the living vital,
+
+One day will catch you;
+
+Death provostal,  
+Experimental,  
+Fundamental,
+
+Always will hold you;
+
 The monumental  
-Death will have you;  
-Our dotal death  
-Will hold the wedding;  
-Sacerdotal death  
-Will say the mass;  
+Death will have you;
+
+Our death dotal  
+Wedding will make;
+
+[p. 49] Death sacerdotal  
+Mass will say;
+
 On the finger, digital,  
-Will pass the ring;  
-This frontal death  
-Will touch the forehead;  
-Parietal death  
-Will gleam on the skull;  
-This dental death  
-Will set the teeth chattering;  
-Palatal death  
-Will be bitter;  
-Congenital death  
-Will be born with us;  
-Truly natal death  
-Will cause birth;  
-Not total death,  
-It will tear out the soul;  
-Not mental death,  
-It will save the spirit;  
-Not sentimental,  
-Love will be perfected;  
+Ring will slip;
+
+This death frontal  
+The forehead will touch;
+
+Death parietal  
+On the skull will gleam;
+
+This death dental  
+In the teeth will chatter;
+
+Death palatal  
+Bitter will be;
+
+Death congenital  
+With us will be born;
+
+Death truly natal  
+Will bring to birth;
+
+Not death total  
+Soul will tear away;
+
+Not death mental  
+Spirit will save;
+
+[p. 50] Not sentimental  
+Love will perfect;
+
 When the horizontal  
-Lays you down;  
-Decretal death  
-Will impose discipline;  
-Transcontinental,  
-It goes everywhere;  
-East-to-west,  
-It will pass here;  
-West-to-east,  
-It will return;  
-This brutal death  
-Will therefore take you;  
-Will take you unawares,  
-Without wood or green;  
---- No death, said the king,  
+Lays you down;
+
+Death decretal  
+Will discipline;
+
+Transcontinental  
+Everywhere goes;
+
+East-occidental  
+Here will pass;
+
+West-orien  
+tal here will return;
+
+This death brutal  
+Then will catch you;
+
+Will catch you without green  
+Without green and without wood;
+
+— No death, said the king,  
 Comes to us but God sends it.
 
-61
+#### 61
 
-Good King Dagobert  
-Loved dry wood in winter;  
-The great Saint Eloi  
-Said to him: O my king,  
-A cheerful blaze  
+[p. 51] Good King Dagobert  
+Liked dry wood in winter;
+
+The great Saint Éloi  
+Said to him O my king,
+
+Joyous blaze  
 Is the joy  
-Of the eyes;  
-A wordy assembly  
+Of the eyes;
+
+Wordy assembly  
 Is the joy  
-Of the old;  
---- Nothing is worth a wood fire,  
+Of the old;
+
+— Nothing is worth a wood fire,  
 O my fine wood fire,  
-Fire dearer than Greek fire,  
+Fire dearer than Greek fire,
+
 Nothing is worth a wood fire  
-To warm my old royal bones.
+To warm my old king's body.
 
-62
+#### 62
 
-Good King Dagobert  
-Loved dry wine in winter;  
-The great Saint Eloi  
-Said to him: O my king,  
-A pretty bottle  
+[p. 52] Good King Dagobert  
+Liked dry wine in winter;
+
+The great Saint Éloi  
+Said to him O my king,
+
+Pretty bottle  
 Is the joy  
-Of the eyes;  
-A bottle, my dear,  
+Of the eyes,
+
+Bottle my sweetheart  
 Is the joy  
-Of the old;  
-A lusty draught  
+Of the old;
+
+Thick-lipped draught  
 Is the joy  
-Of the gods;  
---- Nothing is worth the Blesois,  
+Of the gods;
+
+— Nothing is worth the Blésois,  
 The little wine of Blois,  
-Wine of sand and of wood,  
-Nothing is worth the Blesois  
-To warm my old royal heart.
+Wine of sand and of wood,
 
-63
+Nothing is worth the Blésois  
+To warm my old king's heart.
 
-Good King Dagobert  
-Wanted to go coursing the stag;  
-The great Saint Eloi  
-Said to him: O my king,  
-An hereditary  
-Ferocity  
-Rises to your heart;  
+#### 63
+
+[p. 53] Good King Dagobert  
+Wanted to go hunting the stag;
+
+The great Saint Éloi  
+Said to him O my king,
+
+A heredity  
+Of ferocity  
+Rises again to your heart;
+
 You will go in chorus  
-After a lone beast;  
-You will be the tracker  
-Of a frantic beast;  
-You will be the clapper  
-And master of the hounds  
-In a baying pack;  
-You will end the victor  
-Of an exhausted beast,  
-Of a doe at bay;  
-Basely mocking  
-A cornered beast;  
-An easy stabber,  
-Bloody carver  
-Of a swooning doe;  
---- What can I say, said the king,  
-I love the sound of the horn at dusk deep in the woods.
+Upon a beast left alone;
 
-64
+You will be tracker  
+Of a beast driven mad;
+
+You will be whip-cracker  
+And master huntsman  
+Of a pack in full cry;
+
+Will end as vanquisher  
+Of a beast out of breath,  
+Of a hind at bay;
+
+[p. 54] Vilely mocker  
+Of a beast brought to a stand;
+
+Facile stabber,  
+Bloody dissector  
+Of a swooning hind;
+
+— What would you have, said the king,  
+I love the sound of the horn, at evening, deep in the woods.
+
+#### 64
 
 Every year Dagobert  
-Bought himself a Mathieu Laensberg;  
-The great Saint Eloi  
-Said each time:  
-Books that you buy  
-Are held in ill repute;  
-Trust no authors  
-But peddlers';  
-Books that you buy  
-Will be ill-noted;  
---- 'Tis true, said the king;  
-But he read it on the sly.
+Treated himself to a *Mathieu Laensberg;*
 
-65
+The great Saint Éloi  
+Would say every time:  
+Books that you buy  
+Are very bad form;  
+Get your authors  
+Only from hawkers;  
+Books that you buy  
+Will be ill marked;
 
-Good King Dagobert  
-Saw a balloon rise in the air;  
-The great Saint Eloi  
-Said to him: O my king,  
-It is some scholar  
-Who goes rising;  
---- No, it is a number,  
+— That's true, the king would say;  
+But he would read it on the sly.
+
+#### 65
+
+[p. 55] Good King Dagobert  
+Saw a balloon rise in the air;
+
+The great Saint Éloi  
+Said to him O my king,  
+It is some man of science  
+Who goes rising up;
+
+— No, it is a *numéro;*  
 Pointing to the poster:  
-Annual fete at Palaiseau.
+Annual fête at Palaiseau.
 
-66
+#### 66
 
 Every day Dagobert  
-Consulted his Mathieu Laensberg;  
-The great Saint Eloi  
+Consulted his *Mathieu Laensberg;*
+
+The great Saint Éloi  
 Said to him this time:  
 Read our learned  
 Meteorologists  
 And not deceiving  
-Astrological swindlers;  
---- Nothing beats, said the king,  
-A genuine triple Liegeois.
+Thieving astrologers;
 
-67
+— Nothing is worth, said the king,  
+A genuine triple Liégeois.
 
-Good King Dagobert  
-Had to ride in a railway car;  
-The great Saint Eloi  
-Said to him: O my king,  
+#### 67
+
+[p. 56] Good King Dagobert  
+Had to go by railway;
+
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty  
-Will be carted about;  
---- I preferred the style  
-Of my old wooden carriage.
+Will be carted in a barrow;
 
-68
+— Better did I like the array  
+Of my old wooden coach.
 
-Good King Dagobert  
-Had a winter overcoat;  
-The great Saint Eloi  
-Said to him: O my king,  
-The prosperous bourgeois  
-Have overcoats;  
---- When the bourgeois are kings,  
-It's just as well that kings be bourgeois.
-
-69
+#### 68
 
 Good King Dagobert  
-Wanted to climb into the tender;  
-The great Saint Eloi  
-Said to him: O my king,  
+Had a winter overcoat;
+
+The great Saint Éloi  
+Said to him O my king,  
+The well-off bourgeois  
+Have overcoats;
+
+— When the bourgeois are kings,  
+As well that kings be bourgeois.
+
+#### 69
+
+[p. 57] Good King Dagobert  
+Wanted to climb into the tender;
+
+The great Saint Éloi  
+Said to him O my king,  
 The tender is good  
-Only for coal;  
---- I am worth, said the king,  
+Only for coal;
+
+— I am well worth, said the king,  
 Two hundred kilos of Charleroi.
 
-70
+#### 70
 
 Good King Dagobert  
-Wept for old Scheurer-Kestner;  
-The great Saint Eloi  
-Said to him: O my king,  
+Wept for old Scheurer-Kestner;
+
+The great Saint Éloi  
+Said to him O my king,  
 He died in time,  
-Do not weep so;  
-He did not live to see  
+Do not weep so:
+
+He did not see, at all events,  
 His friends forswear their faith.
 
-71
+#### 71
 
-Good King Dagobert  
-Voted for Monsieur Paul Doumer;  
-The great Saint Eloi  
-Said to him: O my king,  
+[p. 58] Good King Dagobert  
+Voted for Monsieur Paul Doumer;
+
+The great Saint Éloi  
+Said to him O my king,  
 He is a deputy  
-Full of activity;  
---- He is the great viceroy,  
+Full of activity;
+
+— He is the great viceroy,  
 Rising sun of the Tonkinese.
 
-72
+#### 72
 
 Said King Dagobert:  
-I knew the Humberts well;  
-The great Saint Eloi  
-Said to him: O my king,  
+I knew the Humberts very well;
+
+The great Saint Éloi  
+Said to him O my king,  
 Were you a minister  
-Or a sinister bandit?  
---- Why no, said the king,  
+Or a sinister bandit?
+
+— Why no, said the king to him,  
 I speak of those who are kings.
 
-Spoken:
-Umberto, king of Italy: have you never had a forty-sou coin refused at the windows of my tax-collectors?
+Spoken  
+*Umberto, re d'Italia:* so you have never had a forty-sou piece refused at the counters of my farmers-general.
 
-73
+#### 73
+
+[p. 59] Good King Dagobert  
+Was appointed prefect of Quimper;
+
+The great Saint Éloi  
+Said to him O my king,  
+Those you administer  
+Are not lettered;
+
+— A valiant soldier of the king  
+Must sign only with his cross.
+
+#### 74
 
 Good King Dagobert  
-Was appointed prefect of Quimper;  
-The great Saint Eloi  
-Said to him: O my king,  
-Your constituents  
-Are not well-lettered;  
---- A valiant soldier of the king  
-Should sign only with his cross.
+Was babbling at random;
 
-74
-
-Good King Dagobert  
-Babbled right and left;  
-The great Saint Eloi  
-Said to him: O my king,  
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty  
-Will be elected to parliament;  
---- I shall remain king then;  
+Will be a deputy;
+
+— I shall remain king, then;  
 The king is dead: long live the king!
 
-75
+#### 75
 
-Good King Dagobert  
-Said to all comers: my dear;  
-The great Saint Eloi  
-Said to him: O my king,  
+[p. 60] Good King Dagobert  
+To all comers said *mon cher;*
+
+The great Saint Éloi  
+Said to him O my king,  
 You shake the hands  
-Of all these villains;  
---- They vote, said the king,  
-Nine thousand three hundred twenty-seven votes.
+Of all these villeins?
 
-76
+— They vote, said the king,  
+Nine thousand three hundred and twenty-seven votes.
+
+#### 76
 
 Good King Dagobert  
-Said to all comers: good day, dear;  
-The great Saint Eloi  
-Said to him: O my king,  
-To court so many friends  
-You seem like ants;  
---- A friend I am, said the king,  
+To all comers says: *Bonjour, cher;*
+
+The great Saint Éloi  
+Said to him O my king,  
+You run after so many friends  
+That they seem ants;
+
+— Friend I am, said the king,  
 Not of their hearts, but of their votes.
 
-77
+#### 77
 
-Good King Dagobert  
-Became a parliamentarian;  
-The great Saint Eloi  
-Said to him: O my king,  
+[p. 61] Good King Dagobert  
+Thus became parliamentary;
+
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty,  
-Deign to listen;  
---- I am deaf, said the king;  
+Deign to listen to me;
+
+— I am deaf, said the king;  
 It is raining on my profession of faith.
 
-78
+#### 78
 
 Good King Dagobert  
-Then became authoritarian;  
-The great Saint Eloi  
-Said to him: O my king,  
+Then became authoritarian;
+
+The great Saint Éloi  
+Said to him O my king,  
 Your Majesty,  
-Kindly look;  
---- Blind, said the king,  
-I make, unmake, and remake the law.
+Be pleased to look;
+
+— Blind, said the king,  
+I make, unmake, remake the law.
 
 Imitating a blind man:  
 Have pity on a poor blind man!
 
-Imitating a street hawker, then a workman:
-Step right up for the mender, the patcher, the re-paperer, the fixer, the tinker of laws; have you scissors, knives to sharpen? Here is the grinder, here is the sharpener.
+Imitating a street hawker, then a workman:  
+Ask for the grinder, the patcher, the botcher-up, [p. 62] the shrinker, the curler-up, the mender, the tinker of laws; have you any scissors, any knives to grind? here is the grinder, here is the knife-grinder.
 
-79
+#### 79
 
 Good King Dagobert  
-Was coming down the Place Walhubert;  
-The great Saint Eloi  
-Said to him: O my king,  
-You can ride  
-Down to the Quai d'Orsay;  
---- I'm afraid, said the king,  
-Of suffocating beneath all those quays.
+Was getting down at the place Walhubert;
 
-80
+The great Saint Éloi  
+Said to him O my king,  
+You can roll on  
+As far as the quai d'Orsay;
 
-For a while Dagobert  
-Here broke the rhyme in -ert;  
-The great Saint Eloi  
-Said to him: O my king,  
-We have sung so much  
-That we must sing off-key;  
---- We cannot, said the king,  
-Chime as long as a belfry.
+— I am afraid, said the king to him,  
+Of stifling underneath all these quays.
 
-Finished printing two thousand copies of this fifteenth cahier on Tuesday, March 24, 1903.
+#### 80
 
-Manager: CHARLES PEGUY
+For a time Dagobert  
+Here broke off the rhyme in *ert;*
+
+The great Saint Éloi  
+Said to him O my king,  
+So much have we sung  
+That we must sing another tune;
+
+— We cannot, said the king,  
+Beat as long as a belfry.
+
+* * *
+
+### ART EDITIONS
+
+[p. 64] ÉDOUARD PELLETAN, 125, boulevard Saint-Germain, Paris
+
+*Just published*
+
+ANATOLE FRANCE  
+Of the Académie Française
+
+**FUNÉRAILLES D'ÉMILE ZOLA**
+
+SPEECH DELIVERED AT THE MONTMARTRE CEMETERY ON THE FIFTH OF OCTOBER 1902
+
+With 7 compositions including a portrait of Émile Zola by STEINLEN
+
+Engraved by FROMENT and PERRICHON
+
+A small quarto booklet, *printed in black and red, limited to 100 copies*
+
+100 copies on mold-made wove paper from the Marais paper mills, at the *net* price of . . . 30 francs
+
+*There have been printed in addition:*
+
+12 sets of signed artist's proofs, on China paper, at the *net* price of . . . 15 francs  
+6 sets of signed artist's proofs, on old Japan paper, at the *net* price of . . . 20 francs  
+Plus 25 signed artist's proofs of the portrait of Émile Zola:  
+5 on old Japan paper, at the *net* price of . . . 10 francs  
+20 on China paper, at the *net* price of . . . 6 francs
+
+[p. 65] ART EDITIONS
+
+ÉDOUARD PELLETAN, 125, boulevard Saint-Germain, Paris
+
+*Just published*
+
+ANATOLE FRANCE  
+Of the Académie Française
+
+**LE PROCURATEUR DE JUDÉE**
+
+14 compositions by EUGÈNE GRASSET
+
+Engraved by ERNEST FLORIAN
+
+Large and small quarto, *printed in four colors by the Imprimerie Nationale, printing limited to 400 numbered copies.*
+
+LARGE QUARTO, TEXT REIMPOSED
+
+One copy — number 1 — on Whatman paper, containing all the original drawings, plus a double set of artist's proofs, on thin Japan paper and on China paper;
+
+One copy — number 2 — on Whatman paper, containing a double set of artist's proofs, on thin Japan paper and on China paper;
+
+20 copies — numbers 3 to 22 — on old Japan paper or on large wove paper, containing a set of artist's proofs on China paper, at the *net* price of . . . 350 francs
+
+SMALL QUARTO
+
+10 copies — numbers 23 to 32 — on China paper, at the *net* price of . . . 175 francs
+
+368 copies — numbers 33 to 400 — on mold-made wove paper from the Marais paper mills, watermarked ΚΤΗΜΑ ΕΣ ΑΕΙ, at the price of . . . 50 francs
+
+*There have been printed in addition:*
+
+20 sets of monochrome and polychrome proofs, on China paper, of all the engravings, at the *net* price of . . . 100 francs
+
+[p. 66] ART EDITIONS
+
+ÉDOUARD PELLETAN, 125, boulevard Saint-Germain, Paris
+
+*In preparation*
+
+ANATOLE FRANCE  
+Of the Académie Française
+
+**SUR LA TOMBE DE PIERRE LAFFITTE**
+
+SPEECH DELIVERED AT PÈRE LA CHAISE ON THE ELEVENTH OF JANUARY 1903
+
+Compositions in color by EUGÈNE GRASSET
+
+A small quarto booklet  
+*printed in color, limited to 50 copies*
+
+50 copies on mold-made wove paper from the Marais paper mills, at the *net* price of . . . 30 francs
+
+*There have been printed in addition:*
+
+10 sets of signed artist's proofs, on China paper, at the *net* price of . . . 15 francs  
+5 sets of signed artist's proofs, on old Japan paper, at the *net* price of . . . 20 francs  
+Plus 12 signed artist's proofs of the portrait of Pierre Laffitte, on China paper, at the *net* price of . . . 6 francs
+
+[p. 67] ART EDITIONS
+
+ÉDOUARD PELLETAN, 125, boulevard Saint-Germain, Paris
+
+*In preparation*
+
+ANATOLE FRANCE  
+Of the Académie Française
+
+**LA ROTISSERIE DE LA REINE PÉDAUQUE**
+
+*In preparation*
+
+ANATOLE FRANCE  
+Of the Académie Française
+
+**A LA LUMIÈRE**
+
+ODE
+
+* * *
+
+[p. 69] *Finished printing two thousand copies of this fifteenth cahier on Thursday, March 26, 1903*
+
+at the Imprimerie de Suresnes (E. PAYEN, administrator) 9, rue du Pont
+
+* * *
+
+*[Third page of the cover.]*
+
+**L'affaire Crainquebille,** *by Anatole France, was published for the first time in full in the art editions of M. Édouard Pelletan; it was published for the second and for the last time in full, — in its form as a tale, — in the* Cahiers de la Quinzaine, *where it makes up the first cahier of the fourth series.*
+
+*This cahier, marked one franc, has been withdrawn from sale and reserved by the* cahiers *for the service of their subscriptions. One must therefore, to have a full text of* **l'affaire Crainquebille,** *subscribe to the fourth series of the cahiers. — Apply to M. André Bourgeois, administrator of the cahiers, 8, rue de la Sorbonne, ground floor, Paris, fifth arrondissement.*
+
+*We gave the final approval for printing after corrections for two thousand copies of this fifteenth cahier on Tuesday, March 24, 1903.*
+
+*The Manager:* CHARLES PÉGUY
+
+This cahier was composed and printed at the rates of unionized workers
+
+IMPRIMERIE DE SURESNES (E. PAYEN, administrator), 9, rue du Pont. — 7312
