@@ -1,0 +1,10 @@
+{
+ "run": "q30",
+ "accept": [],
+ "jobs": [
+  {
+   "piece": "s02-c15--memoires-et-dossiers-pour-les-libertes-du-personnel-enseignant-en-france",
+   "mode": "fresh"
+  }
+ ]
+}
