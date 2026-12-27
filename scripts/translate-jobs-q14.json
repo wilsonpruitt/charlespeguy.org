@@ -1,0 +1,37 @@
+{
+ "run": "q14",
+ "jobs": [
+  {
+   "piece": "s02-c01--nos-annonces",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s02-c03--pour-ma-maison",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s02-c03--administration",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s02-c07--administration",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s02-c07--librairie-des-cahiers",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s02-c10--cahier-d-annonces",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c18--personnalites-monographies",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s05-c20--congres-des-u-p-mai-1904",
+   "mode": "fresh"
+  }
+ ]
+}
