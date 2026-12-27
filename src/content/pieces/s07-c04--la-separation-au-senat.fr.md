@@ -1172,7 +1172,9 @@ Quand il s'agit d'un pays plus vaste, les nécessités pratiques l'emportent sur
 
 [footnote: (1) *Le Temps* du 3 octobre 1905 a publié la note suivante:<br>« On écrit de Rome à la *Correspondance politique:*<br>« On assure au Vatican qu'après le vote définitif de la loi sur la séparation de l'Eglise et de l'Etat par la Chambre et le Sénat français, le pape serait favorable à la convocation d'un concile national auquel participeraient tous les évêques de France. La réunion de ce concile aurait pour but d'étudier les différents problèmes que soulève la nouvelle organisation de l'Eglise. Les évêques devraient, notamment, soumettre au pape un projet touchant le meilleur mode de nomination des évêques. Après la rupture du Concordat, la nomination des évêques appartiendra exclusivement au Saint-Siège; mais Pie X comprend parfaitement l'opportunité et la convenance de donner au clergé et à l'épiscopat français une part dans cette nomination, comme c'est le cas en Angleterre et aux Etats-Unis, où le pape choisit l'évêque sur une liste de trois candidats qui lui est présentée par les autres évêques de la province ecclésiastique. »]
 
-Il est donc vraisemblable que les prédictions très sobres de M. Hemmer se réaliseront... Mais si elles ne se réalisent pas? Si le Vatican profite de la séparation pour exécuter contre les évêques dits « libéraux » une série de coups d'États? Alors Rome ne tardera pas à voir les fruits de ce fanatisme. ## ANNEXES
+Il est donc vraisemblable que les prédictions très sobres de M. Hemmer se réaliseront... Mais si elles ne se réalisent pas? Si le Vatican profite de la séparation pour exécuter contre les évêques dits « libéraux » une série de coups d'États? Alors Rome ne tardera pas à voir les fruits de ce fanatisme.
+
+## ANNEXES
 
 ### PROJET DE LOI CONCERNANT LA SÉPARATION DES ÉGLISES ET DE L'ÉTAT
 
