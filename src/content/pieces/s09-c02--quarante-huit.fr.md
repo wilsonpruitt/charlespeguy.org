@@ -695,7 +695,7 @@ Encadré par Cousin, — mais que pouvait Cousin? — inquiété vivement par Mo
 
 M. L'ABBÉ DUPANLOUP. — L'insistance de l'Église en faveur des Jésuites n'est pas affaire d'amour-propre. L'Église peut assurément ne pas tenir les Jésuites pour la perfection absolue. Mais elle les considère comme parfaitement innocents de toutes les accusations portées contre eux. C'est sa conviction profonde. Elle n'a, ni ne peut en avoir d'autre. Et comme l'Église est la Justice, elle ne peut, comme Pilate, condamner ce qui est juste et se croire quitte ensuite en se lavant les mains, parce qu'elle aura, non pas fait, mais laissé faire... (1)
 
-[footnote: (1) H. de Lacombe, pages 290-291.<br>### V. — Les « catholiques avant tout »]
+[footnote: (1) H. de Lacombe, pages 290-291.]
 
 Après ce discours, en présence de MM. de Falloux et de Montalembert, M. Thiers saisit le bras de M. Cousin:
 
@@ -706,6 +706,8 @@ Ce jour-là, M. Thiers retourna à la place Saint-Georges en compagnie de M. de 
 — Oui, décidément, l'abbé Dupanloup a raison!
 
 « Une vive lumière avait lui dans l'esprit de M. Thiers et une grande réconciliation allait se faire dans la vérité par la liberté », observent les *Mémoires* de M. de Falloux.
+
+#### V. — Les « catholiques avant tout »
 
 [p. 82] Le secret fut assez bien gardé sur les débats de la Commission. C'est à peine si des bruits de salons, — dont la trace se trouve par exemple dans le *Journal* du maréchal de Castellane, — en purent faire connaître au dehors les incidents, les résultats. Le *menu* de la politique, son agrément, son incertitude quotidienne occupaient l'opinion davantage que ce labeur de haute portée.
 
