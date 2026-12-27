@@ -13,16 +13,16 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | I-9 | Entre deux trains | Charles Peguy | 64,534 | 29% | raw scan text: proof first |
 | ☐ | I-10 | Communications. Les Petits Teigneux | Charles Peguy | 68,444 | 21% | raw scan text: proof first |
 | ☐ | I-11 | Le Socialisme et les intellectuels | Charles Peguy | 51,855 | none | raw scan text: proof first |
-| ☐ | III-16 | Les élections | Charles Peguy | 114,303 | 12% | raw scan text: proof first |
-| ☐ | III-16 | Lundi 26 mai 1902 | Charles Peguy | 2,831 | none | set in paragraphs |
+| ☐ | III-16 | Les élections | Charles Peguy | 115,195 | 12% | set in paragraphs |
+| ☐ | III-16 | Lundi 26 mai 1902 | Charles Peguy | 2,957 | none | set in paragraphs |
 | ☐ | VI-1 | Texte sans commentaires. Catalogue analytique sommaire | Charles Peguy | 769,297 | 2% | set in paragraphs |
 | ☐ | VII-1 | Petit index alphabétique | Charles Peguy | 78,336 | 17% | raw scan text: proof first |
 | ☐ | VIII-1 | Petit index alphabétique | Charles Peguy | 87,612 | 10% | raw scan text: proof first |
 | ☐ | I-9 | Le Socialisme et les intellectuels | Paul Lafargue | 106,687 | 24% | raw scan text: proof first |
 | ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 45,358 | 24% | raw scan text: proof first |
-| ☐ | II-14 | Courrier de Chine | Lionel Landry | 13,125 | none | raw scan text: proof first |
+| ☐ | II-14 | Courrier de Chine | Lionel Landry | 11,838 | none | set in paragraphs |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
-| ☐ | VI-17 | Catholicisme et critique | Paul Desjardins | 174,267 | 2% | raw scan text: proof first |
+| ☐ | VI-17 | Catholicisme et critique | Paul Desjardins | 169,766 | 2% | set in paragraphs |
 | ☐ | VII-4 | La séparation au Sénat | Raoul Allier | 488,460 | 2% | raw scan text: proof first |
 
 ## 2. Between half and 85 %: 5 texts, 0.3 million characters of French

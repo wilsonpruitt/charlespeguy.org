@@ -1,0 +1,21 @@
+{
+ "run": "q20",
+ "jobs": [
+  {
+   "piece": "s02-c14--courrier-de-chine",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c16--les-elections",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c16--lundi-26-mai-1902",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s06-c17--catholicisme-et-critique",
+   "mode": "fresh"
+  }
+ ]
+}
