@@ -20,19 +20,20 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 45,358 | 24% | raw scan text: proof first |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
 
-## 2. Between half and 85 %: 5 texts, 0.3 million characters of French
+## 2. Between half and 85 %: 6 texts, 0.3 million characters of French
 
 Some may be complete but terse; look before replacing.
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
+| ☐ | IV-15 | La chanson du roi Dagobert | Pierre Baudouin | 26,938 | 84% | set in paragraphs |
 | ☐ | II-5 | Courrier de Chine | Lionel Landry | 18,769 | 80% | raw scan text: proof first |
 | ☐ | II-14 | Congrès de Lyon | Louise Levi | 83,900 | 78% | raw scan text: proof first |
 | ☐ | IX-6 | Un épisode | Daniel Halevy | 77,228 | 68% | raw scan text: proof first |
 | ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 89,207 | 76% | raw scan text: proof first |
 | ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,261 | 81% | set in paragraphs |
 
-## 3. Full length, but never checked page by page: 97 texts, 14.0 million characters of French
+## 3. Full length, but never checked page by page: 92 texts, 14.0 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
@@ -42,27 +43,23 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | IV-7 | Villon, Tolstoi, Tharaud, Gillet. Cahier de Noël | Charles Peguy | 69,487 | 98% | raw scan text: proof first |
 | ☐ | IV-8 | Monsieur Matou | Rene Salome | 92,848 | 97% | raw scan text: proof first |
 | ☐ | IV-14 | Le temps viendra, trois actes | Romain Rolland | 128,297 | 92% | raw scan text: proof first |
-| ☐ | IV-15 | La chanson du roi Dagobert | Pierre Baudouin | 25,231 | 90% | set in paragraphs |
 | ☐ | IV-16 | Les Vaincus. Joseph d'Arimathée | Gabriel Trarieux | 91,836 | 92% | raw scan text: proof first |
 | ☐ | IV-17 | Affaire Dreyfus. Débats parlementaires | Charles Peguy | 356,349 | 109% | raw scan text: proof first |
-| ☐ | I-1 | Lettre du Provincial | Charles Peguy | 28,463 | 92% | set in paragraphs |
-| ☐ | I-1 | le "triomphe de la République" | Charles Peguy | 43,448 | 93% | set in paragraphs |
+| ☐ | I-1 | Lettre du Provincial | Charles Peguy | 28,448 | 92% | set in paragraphs |
+| ☐ | I-1 | le "triomphe de la République" | Charles Peguy | 43,468 | 93% | set in paragraphs |
 | ☐ | I-4 | De la grippe | Charles Peguy | 30,006 | 97% | set in paragraphs |
 | ☐ | I-5 | La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand | Charles Peguy | 142,789 | 97% | set in paragraphs |
 | ☐ | I-6 | De la grippe | Charles Peguy | 70,511 | 110% | raw scan text: proof first |
 | ☐ | I-11 | Réponse brève à Jaurès | Charles Peguy | 88,409 | 98% | raw scan text: proof first |
-| ☐ | I-12 | Deuxième série au Provincial | Charles Peguy | 24,630 | 86% | set in paragraphs |
-| ☐ | I-12 | Administration | Charles Peguy | 4,988 | 101% | set in paragraphs |
+| ☐ | I-12 | Deuxième série au Provincial | Charles Peguy | 24,675 | 85% | set in paragraphs |
 | ☐ | I-12 | Nouvelles communications | Charles Peguy | 90,302 | 94% | raw scan text: proof first |
-| ☐ | II-5 | Contribution aux Preuves | Charles Peguy | 20,717 | 101% | set in paragraphs |
-| ☐ | II-7 | Administration | Charles Peguy | 2,512 | 101% | set in paragraphs |
+| ☐ | II-5 | Contribution aux Preuves | Charles Peguy | 20,604 | 101% | set in paragraphs |
 | ☐ | II-9 | Procès-verbaux | Charles Peguy | 19,605 | 98% | raw scan text: proof first |
 | ☐ | II-14 | Expulsion de Nicolas Paouli | Charles Peguy | 15,555 | 106% | raw scan text: proof first |
 | ☐ | II-15 | Mémoires et dossiers pour les libertés du personnel enseignant en France | Charles Peguy | 100,574 | 123% | raw scan text: proof first |
 | ☐ | II-16 | Congrès socialiste international Paris 1900 | Charles Peguy | 383,468 | 91% | raw scan text: proof first |
-| ☐ | III-4 | De la raison | Charles Peguy | 44,946 | 95% | set in paragraphs |
+| ☐ | III-4 | De la raison | Charles Peguy | 44,951 | 95% | set in paragraphs |
 | ☐ | III-7 | M. Gustave Téry | Charles Peguy | 112,497 | 97% | raw scan text: proof first |
-| ☐ | III-16 | Lundi 26 mai 1902 | Charles Peguy | 2,957 | 103% | set in paragraphs |
 | ☐ | VI-3 | Zangwill | Charles Peguy | 137,808 | 97% | set in paragraphs |
 | ☐ | VII-3 | Notre patrie | Charles Peguy | 113,866 | 97% | set in paragraphs |
 | ☐ | VII-7 | Les suppliants parallèles | Charles Peguy | 148,763 | 97% | set in paragraphs |
@@ -77,7 +74,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XIV-5 | La tapisserie de sainte Geneviève et de Jeanne d'Arc | Charles Peguy | 59,078 | 100% | set in paragraphs |
 | ☐ | XIV-6 | L'argent | Charles Peguy | 140,159 | 96% | set in paragraphs |
 | ☐ | XIV-9 | L'argent suite | Charles Peguy | 321,204 | 97% | set in paragraphs |
-| ☐ | XIV-10 | La tapisserie de Notre Dame | Charles Peguy | 41,641 | 98% | set in paragraphs |
 | ☐ | XV-4 | Eve | Charles Peguy | 368,213 | 103% | set in paragraphs |
 | ☐ | XV-8 | Note sur M. Bergson et la philosophie bergsonienne | Charles Peguy | 71,563 | 96% | set in paragraphs |
 | ☐ | II-2 | Vers l'action | Rene Salome | 124,396 | 100% | raw scan text: proof first |
@@ -136,6 +132,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 172 texts
+## Done: 176 texts
 
 Full length, with page numbers.

@@ -11,7 +11,7 @@ for f in sorted(glob.glob('src/data/cahiers/*.json')):
         F=b(open(k+'.fr.md').read()); E=open(k+'.en.md').read() if os.path.exists(k+'.en.md') else ''; e=b(E)
         par=[x for x in re.split(r'\n\s*\n',F) if len(x)>200]; raw=sum(bool(re.search(r'[^\s]\n[^\s]',x)) for x in par)/max(1,len(par))
         summ=bool(re.search(r'\[[^\]]{150,}\]\s*$',e)) and '[footnote' not in e[-900:]
-        R.append(dict(c=d['label'],s=d['series'],i=d['issue'],t=p['titleFr'],a=p.get('author') or '',n=len(F),r=len(e)/max(1,len(F)),pm='[p. ' in E,raw=raw>.3,summ=summ,slug=d['slug']+'--'+p['slug']))
+        R.append(dict(c=d['label'],s=d['series'],i=d['issue'],t=p['titleFr'],a=p.get('author') or '',n=len(F),r=len(e)/max(1,len(F)),pm='[p. ' in E or ('[p. ' not in F and 'translationDate:' in E and 'checked against the French' in E),raw=raw>.3,summ=summ,slug=d['slug']+'--'+p['slug']))
 def pri(x):
     if x['slug'].startswith('s04-c12'): return 0
     if x['s']==4: return 1
