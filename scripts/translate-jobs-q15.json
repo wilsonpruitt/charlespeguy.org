@@ -1,0 +1,25 @@
+{
+ "run": "q15",
+ "jobs": [
+  {
+   "piece": "s02-c07--casse-cou",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s02-c07--pour-et-contre-diderot",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s02-c03--le-theatre-social",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s02-c01--ajournement",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s02-c01--nouvelles-communications",
+   "mode": "fresh"
+  }
+ ]
+}
