@@ -6,23 +6,19 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 14 texts, 3.1 million characters of French
+## 1. Missing or less than half there: 10 texts, 2.8 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
 | ☐ | I-9 | Entre deux trains | Charles Peguy | 64,534 | 29% | raw scan text: proof first |
 | ☐ | I-10 | Communications. Les Petits Teigneux | Charles Peguy | 68,444 | 21% | raw scan text: proof first |
 | ☐ | I-11 | Le Socialisme et les intellectuels | Charles Peguy | 51,855 | none | raw scan text: proof first |
-| ☐ | III-16 | Les élections | Charles Peguy | 115,195 | 12% | set in paragraphs |
-| ☐ | III-16 | Lundi 26 mai 1902 | Charles Peguy | 2,957 | none | set in paragraphs |
 | ☐ | VI-1 | Texte sans commentaires. Catalogue analytique sommaire | Charles Peguy | 769,297 | 2% | set in paragraphs |
 | ☐ | VII-1 | Petit index alphabétique | Charles Peguy | 78,336 | 17% | raw scan text: proof first |
 | ☐ | VIII-1 | Petit index alphabétique | Charles Peguy | 87,612 | 10% | raw scan text: proof first |
 | ☐ | I-9 | Le Socialisme et les intellectuels | Paul Lafargue | 106,687 | 24% | raw scan text: proof first |
 | ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 45,358 | 24% | raw scan text: proof first |
-| ☐ | II-14 | Courrier de Chine | Lionel Landry | 11,838 | none | set in paragraphs |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
-| ☐ | VI-17 | Catholicisme et critique | Paul Desjardins | 169,766 | 2% | set in paragraphs |
 | ☐ | VII-4 | La séparation au Sénat | Raoul Allier | 488,460 | 2% | raw scan text: proof first |
 
 ## 2. Between half and 85 %: 5 texts, 0.3 million characters of French
@@ -37,7 +33,7 @@ Some may be complete but terse; look before replacing.
 | ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 89,207 | 76% | raw scan text: proof first |
 | ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,261 | 81% | set in paragraphs |
 
-## 3. Full length, but never checked page by page: 96 texts, 14.0 million characters of French
+## 3. Full length, but never checked page by page: 97 texts, 14.0 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
@@ -67,6 +63,7 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | II-16 | Congrès socialiste international Paris 1900 | Charles Peguy | 383,468 | 91% | raw scan text: proof first |
 | ☐ | III-4 | De la raison | Charles Peguy | 44,946 | 95% | set in paragraphs |
 | ☐ | III-7 | M. Gustave Téry | Charles Peguy | 112,497 | 97% | raw scan text: proof first |
+| ☐ | III-16 | Lundi 26 mai 1902 | Charles Peguy | 2,957 | 103% | set in paragraphs |
 | ☐ | VI-3 | Zangwill | Charles Peguy | 137,808 | 97% | set in paragraphs |
 | ☐ | VII-3 | Notre patrie | Charles Peguy | 113,866 | 97% | set in paragraphs |
 | ☐ | VII-7 | Les suppliants parallèles | Charles Peguy | 148,763 | 97% | set in paragraphs |
@@ -140,6 +137,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 168 texts
+## Done: 171 texts
 
 Full length, with page numbers.
