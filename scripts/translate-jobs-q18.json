@@ -45,5 +45,9 @@
    "piece": "s03-c20--rectification",
    "mode": "fresh"
   }
+ ],
+ "accept": [
+  "s09-c02-j3-013",
+  "s06-c16-j8-015"
  ]
 }

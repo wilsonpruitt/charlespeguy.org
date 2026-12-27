@@ -405,7 +405,7 @@ D'autres mesures suivirent. Le « comité pour les affaires finlandaises » qui 
 
 Mais il y eut encore des faits de plus de portée. L'ordonnance du 18 juin 1891 aggrava les dispositions de l'ordonnance sur la presse, et donna au gouverneur-général le pouvoir de suspendre ou de supprimer les journaux. (2) Le comte Heiden en usa; car la série [p. 34] de mesures plus ou moins illégales qui se suivaient en 1890 et 1891 avait provoqué de l'opposition dans la presse.
 
-[footnote: (2) J'ai entendu affirmer que, dès 1869, un projet analogue avait été élaboré; mais il m'est impossible de contrôler la véracité de ce dire. 33]
+[footnote: (2) J'ai entendu affirmer que, dès 1869, un projet analogue avait été élaboré; mais il m'est impossible de contrôler la véracité de ce dire.]
 
 En même temps, des comités nouveaux étaient institués pour traiter une question particulièrement importante, celle de la codification des lois constitutionnelles. On a vu plus haut que le projet datait d'Alexandre II; mais jamais il n'avait abouti. Il fut repris en 1885: un comité se réunit à Helsingfors. Après que le ministre de la justice russe et le président de la section de législation au conseil de l'empire se furent prononcés (1889) sur les travaux de ce comité, on en institua en 1891 un autre à Helsingfors, sous la présidence du comte Heiden. Selon le précédent établi en 1890 sans que le ministre de Finlande eût protesté, ce comité fut composé en partie de Finlandais, en partie de Russes. Les membres russes, appuyés par Heiden, dressèrent un projet de « Règlement pour l'administration des gouvernements du Grand-Duché de Finlande », dont le titre seul était une négation de l'autonomie finlandaise. Les membres finlandais refusèrent de s'y associer, et firent un projet à part. — L'avis du sénat de Finlande fut demandé, et dans l'hiver de 1892 un comité mixte se réunit à Saint-Pétersbourg, présidé par le ministre *russe* des finances, Bunge. Il se composait de *six* membres russes (dont quatre ministres et le comte Heiden) et *quatre* Finlandais.
 
@@ -814,7 +814,7 @@ Les deux langues nationales ne subsisteraient que dans les tribunaux; les partic
 
 Il est à peine besoin de montrer l'illégalité de ce décret. La situation des langues officielles est réglée par la constitution, ou plutôt elle en découle. Les Finlandais ayant seuls accès aux fonctions, les langues administratives doivent être celles du pays. Le décret était donc contraire à l'esprit de la constitution.
 
-L'ordonnance sur la liberté de réunion a son origine dans les faits que nous avons relatés. A la suite de ces faits, l'empereur avait enjoint au sénat, pendant l'automne, de préparer un projet de loi restreignant la liberté de réunion. Le sénat, lié par les instructions impériales, 85 [p. 86] indiqua que sa préférence serait pour un projet d'ordonnance réglant la question des déclarations à faire à la police avant de tenir une réunion. — Il avait dressé pourtant un projet de loi, en spécifiant bien que ce projet devrait être soumis à la diète: le projet subordonnait la réunion à une autorisation administrative. Un projet d'ordonnance suivait, qui réglait les dispositions de détail. — A Pétersbourg on trouva plus simple de prendre le projet de loi et de le promulguer par voie administrative, ce qui constituait par soi-même une violation de la constitution. L'économie du décret est la suivante:
+L'ordonnance sur la liberté de réunion a son origine dans les faits que nous avons relatés. A la suite de ces faits, l'empereur avait enjoint au sénat, pendant l'automne, de préparer un projet de loi restreignant la liberté de réunion. Le sénat, lié par les instructions impériales, [p. 86] indiqua que sa préférence serait pour un projet d'ordonnance réglant la question des déclarations à faire à la police avant de tenir une réunion. — Il avait dressé pourtant un projet de loi, en spécifiant bien que ce projet devrait être soumis à la diète: le projet subordonnait la réunion à une autorisation administrative. Un projet d'ordonnance suivait, qui réglait les dispositions de détail. — A Pétersbourg on trouva plus simple de prendre le projet de loi et de le promulguer par voie administrative, ce qui constituait par soi-même une violation de la constitution. L'économie du décret est la suivante:
 
 1° Une réunion ne peut être organisée sans l'autorisation du gouverneur-général, celui-ci pouvant déléguer ses pouvoirs aux autorités locales. — Le gouverneur-général ne s'est réservé que l'autorisation des réunions à tenir dans la capitale et dans un rayon de 25 kilomètres autour de Helsingfors;
 
@@ -1957,7 +1957,9 @@ Compte rendu sténographique non officiel de la version française du cinquième
 
 trois francs cinquante
 
-Félicien Challaye. — *Courrier d'Indo-Chine,* septième cahier de la troisième série, un franc [p. 180] Bernard Lazare. — L'Oppression des Juifs dans l'Europe orientale, *les Juifs en Roumanie,* huitième cahier de la troisième série, deux francs
+Félicien Challaye. — *Courrier d'Indo-Chine,* septième cahier de la troisième série, un franc
+
+[p. 180] Bernard Lazare. — L'Oppression des Juifs dans l'Europe orientale, *les Juifs en Roumanie,* huitième cahier de la troisième série, deux francs
 
 Tolstoi. — Une *lettre* inédite, adressée à Romain Rolland, neuvième cahier de la troisième série, un franc
 

@@ -234,7 +234,7 @@ By a sad phenomenon, more frequent than one thinks, the moral grandeur of his un
 
 [footnote: (1) Schindler, who saw him then, says that he became, suddenly, like an old man of seventy, broken, without strength, without will. He would have died, if Charles had died. — He died a few months after.]
 
-\* \* \*
+* * *
 
 It was from the depths of this abyss of sadness that Beethoven undertook to celebrate Joy.
 
@@ -264,7 +264,7 @@ Beethoven was profoundly moved by these words. He stayed. On May 7, 1824, there 
 
 [footnote: (1) The *Neuvième Symphonie* was performed for the first time, in Germany, at Frankfurt, on April 1, 1825; in London, as early as March 25, 1825; in Paris, at the Conservatoire, on March 27, 1831. Mendelssohn, aged seventeen, gave a hearing of it on the piano, at the Jaegerhalle in Berlin, on November 13, 1826. Wagner, a student in Leipzig, copied it out entire in his own hand; and, in a letter of October 6, 1830 to the publisher Schott, he offers him a reduction of the symphony, for piano two hands. One may say that the *Neuvième Symphonie* decided Wagner's life.]
 
-\* \* \*
+* * *
 
 He has then taken possession of the object of his whole life. He has seized Joy. — Will he be able to remain on this summit of the soul, which dominates the tempests? — Certainly, he must have fallen back on many a day into the old anguish. Certainly, his last quartets are full of strange shadows. Yet it seems that the victory of the *Neuvième Symphonie* left in him its glorious mark. The projects that he [p. 49] has for the future: the *Dixième Symphonie*, (1) the *Ouverture sur le nom de Bach*, the music for Grillparzer's *Mélusine* (2) and Goethe's *Faust*, (3) the biblical oratorio on *Saül et David*, show his mind drawn toward the powerful serenity of the great old German masters: of Bach and of Haendel, — and, still more, toward the light of the Midi, toward the South of France, or toward that Italy which he dreamed of traveling through. (4)
 

@@ -291,9 +291,9 @@ De ces constatations conclure:
 
 Qu'un État, une République surtout, qui a le libre examen pour affirmation, le Droit divin, c'est-à-dire l'ingérence du spirituel, comme négation nécessaire, ne peut pas ignorer l'Église, — lui laisser la liberté de sa hiérarchie et de son fonctionnement, permettre que Rome nomme ses évêques, ces évêques leurs curés... Alors, il faudrait conclure avec P. Bert, page 49 (1):
 
-« Or, la conséquence, nous n'hésitons pas à le dire, ce serait avant trente ans la mainmise sur la France [p. 41] par l'Église catholique, à moins que quelque réaction violente ne vienne soulever ce pays. Oui, l'Église rayée du budget de l'État, chassée de ses presbytères et de ses temples, mais laissée absolument libre, retrouverait bientôt une richesse personnelle qui lui fait aujourd'hui absolument défaut, une influence politique qui chaque jour s'en va diminuant, et reconquerrait tous ces édifices dont on l'aurait chassée, toutes ces situations privilégiées dont on l'aurait violemment dépouillée. »
-
 [footnote: (1) Paul Bert, *eod. loc.,* page 49.]
+
+« Or, la conséquence, nous n'hésitons pas à le dire, ce serait avant trente ans la mainmise sur la France [p. 41] par l'Église catholique, à moins que quelque réaction violente ne vienne soulever ce pays. Oui, l'Église rayée du budget de l'État, chassée de ses presbytères et de ses temples, mais laissée absolument libre, retrouverait bientôt une richesse personnelle qui lui fait aujourd'hui absolument défaut, une influence politique qui chaque jour s'en va diminuant, et reconquerrait tous ces édifices dont on l'aurait chassée, toutes ces situations privilégiées dont on l'aurait violemment dépouillée. »
 
 Il faut donc qu'il y ait des rapports...
 

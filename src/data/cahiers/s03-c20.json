@@ -9,12 +9,14 @@
     {
       "slug": "les-universites-populaires-1900-1901-departements",
       "titleFr": "Les Universités Populaires 1900-1901, Départements",
+      "titleEn": "The Popular Universities 1900-1901, Departments",
       "author": "charles-guieysse",
       "isAvertissement": false
     },
     {
       "slug": "rectification",
       "titleFr": "Rectification",
+      "titleEn": "Rectification",
       "author": "louise-levi",
       "isAvertissement": false
     }

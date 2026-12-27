@@ -1085,7 +1085,9 @@ M. Eugène Veuillot écrit à ce sujet: « L'explication était habile et même 
 
 [p. 117] Pourtant, elle pouvait encore sembler un peu bien obscure. Mais le prince mit plus de clarté dans cette seconde lettre, qu'il communiqua à *l'Univers,* en même temps qu'il l'adressait au Nonce:
 
-] décembre 1848 Monseigneur,
+7 décembre 1848
+
+Monseigneur,
 
 Je ne veux pas laisser accréditer auprès de vous les bruits qui tendent à me rendre complice de la conduite que tient à Rome le prince de Canino.
 
@@ -1440,7 +1442,7 @@ Et de même que Lucien de Rubempré débutera dans la vie par être Lucien Chard
 
 Quatre ans plus tard, Émile Delamothe, ainsi transformé en Émile de Girardin, épouse Delphine Gay, fille de Sophie Gay, belle compagne et intelligente conseillère. Entre temps, les journaux qu'il fonde affermissent sa notoriété, continuent son apprentissage, mais sans lui donner la richesse. Or, il ambitionne la richesse: il a du talent, comme publiciste; de l'invention, comme homme d'affaires. Que faut-il de plus pour lancer et faire réussir un grand quotidien? C'est pour lui, vers cette époque, une chasse sans relâche, souvent périlleuse, à l'argent. Le jeune homme est à l'affût: il cherche, il trouve, il se décide...
 
-Un jour, Girardin va trouver Dutacq, financier de l'époque, et ne lui apporte pas moins que le moyen de renouveler le journalisme, en réalisant toutes les ressources, encore cachées ou mal explorées, de la presse. *
+Un jour, Girardin va trouver Dutacq, financier de l'époque, et ne lui apporte pas moins que le moyen de renouveler le journalisme, en réalisant toutes les ressources, encore cachées ou mal explorées, de la presse.
 
 * * *
 

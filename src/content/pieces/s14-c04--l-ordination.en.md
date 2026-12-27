@@ -82,7 +82,7 @@ She lay down two hours after lunch. Then toward the end of the day. Very good, v
 
 Félix came toward five o'clock to take tea with them. Then he went back into his study, not without relishing that less noise was being made in the corridors.
 
-\* \* \*
+* * *
 
 ... Félix had at last rendered clearly distinct those two ideas of movement which he saw everywhere confounded. Now he applied himself to the history of this confusion, to showing the various forms it had taken in the principal thinkers...
 
@@ -116,7 +116,7 @@ And he remained there, awaiting the day, trying to think that it was a bad dream
 
 And he remained there, his head bowed, trembling in his powerlessness to understand who he was... He understood those who, on such nights, fall to their knees at the feet of Him who knows...
 
-\* \* \*
+* * *
 
 The day broke. He ran to the doctors... Coxalgia! He was mad to believe that... It is a very simple diagnosis... They would have told him at once... But no, it was the fatigue of a child who grows fast...
 
@@ -132,7 +132,7 @@ The next day, after the meal, he went back into his study. He was going to take 
 
 ... That day, little friends had come to play and everyone was running. Then it had been the hour for Suzanne to lie down. They had stopped her at the most joyous moment of her run; and they went on running, the others, the little cruel ones. And she watched them, sad and good... Oh! what love penetrated him, what fury of communion, what immense increase of being torn away from himself, of powerlessness of the mind!...
 
-\* \* \*
+* * *
 
 The illness increased. The doctors assembled... Men came with bandages, cords, and plaster, who imprisoned the child's limbs in a dreadful casing, while, torn apart, horribly light, her parents amused her, deceived her — "it is only for a few days, on Sunday Suzanne will run" — and she raised toward them great astonished and trustful eyes... And the men departed. And she remained there, crucified, resigned, dreadfully human...
 
@@ -184,7 +184,7 @@ But he knew well that he had deserved it, that abandonment. That he had committe
 
 And before this Eden which he was losing through his heart, he sighed: "Who will redeem us from charity!"
 
-\* \* \*
+* * *
 
 ... He mused on her whom he had made to suffer in his youth, who had loved him so much... He dared to write to her. Several evenings he wandered around her house...:
 
@@ -208,7 +208,7 @@ And now, in this redoubling of love, in these new exactions of his heart, all gr
 
 And he ran toward his house, drunk with love, with hatred, with degradation...
 
-\* \* \*
+* * *
 
 And surcharges of love awaited him which he had not foreseen, which were only to grow: the child from day to day became more human, more properly a soul, escaping from simple feeling, rising to moral suffering; and the more this little thing became a human thing, the more deeply she touched his heart, the more powerfully she drew him to herself... while he wept over this precocious humanity...
 
@@ -216,7 +216,7 @@ And surcharges of love awaited him which he had not foreseen, which were only to
 
 That evening, Clémence had sat down at the piano. They had drawn the stretcher near and the child listened, in her father's arm... Clémence ran through a few romantic pieces, then she opened a copybook of Beethoven and began the largo of the Fourth Sonata... Félix watched the child. How gravely she listened! How indifferent she was to the movements of the fingers, to the shifting of the hands, to the things that are seen, and to the sudden bursts, and to the notes of ornament. How indifferent she was to the sounds, wholly given to the soul that they express! And those great periods, whose amplitude exceeds the attention of so many adults — how her heart followed them, how it desired their entire accomplishment, their deep development, their calm subsiding... Now Clémence reached a kind of elevation; she played from memory, in full expression... The child no longer looked at anything, did not hear those dissonances, dreadfully inward, as if poured out into the soul that had found those sounds, that had told the pain of mutilations... Then he saw her, through those ruptures of rhythm, those pantings, those interrogations, those changes of register that ought to have distracted her — he saw her follow the soul of those pages, and unite herself in a tear with the supreme feeling: consolation by the inner life... Then, bent over her, he melted into that soul, so tragically human, in a thirst to negate himself which he had not yet known...
 
-\* \* \*
+* * *
 
 It had been nearly a year that the child lay in that fetter... That day the doctors were to come, to see if they could deliver her... They unbound her, they set her on her feet, they made her walk. Very close to one another, the two parents fastened their eyes on the eyes of the doctors. The servants did not withdraw... The doctors examined, very serious, and everyone trembled that they had not already said yes... They exchanged a few words in a low voice... Félix understood: the cause was lost... "A little more patience"... Dreadful encouragements... They put the child back in place... Everyone was silent...
 
@@ -274,7 +274,7 @@ He listened to her, melted into her... What she said was the ruin of all that he
 
 She drew him toward her room. He followed her like a drunken man, feeling confusedly the immensity of his fall, that he was foundering into the real..., into the narrowness of the familial... She took from a box a great teddy bear of plush... They went along the corridor now..., drew near the bed... She held him by the hand, as if to support him in this confrontation with simple love, unprotected by pride... They remained there, bent over... The child opened her eyes, perceived the toy, and the two of them before her, pressed one against the other, who looked at her, suppliant, imploring... She smiled at them, she forgave them...
 
-\* \* \*
+* * *
 
 From that day on, he ceased to struggle. He became all love, abandoned all thinking, all action of the mind...
 

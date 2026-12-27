@@ -6,7 +6,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 28 texts, 6.3 million characters of French
+## 1. Missing or less than half there: 17 texts, 3.1 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
@@ -16,7 +16,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | III-16 | Les élections | Charles Peguy | 114,303 | 12% | raw scan text: proof first |
 | ☐ | III-16 | Lundi 26 mai 1902 | Charles Peguy | 2,831 | none | set in paragraphs |
 | ☐ | VI-1 | Texte sans commentaires. Catalogue analytique sommaire | Charles Peguy | 769,297 | 2% | set in paragraphs |
-| ☐ | VI-5 | Le testament politique de Waldeck-Rousseau | Charles Peguy | 210,522 | 1% | raw scan text: proof first |
 | ☐ | VI-8 | Librairie des cahiers | Charles Peguy | 39,656 | none | set in paragraphs |
 | ☐ | VI-17 | Bibliothèques publiques | Charles Peguy | 3,326 | none | set in paragraphs |
 | ☐ | VII-1 | Petit index alphabétique | Charles Peguy | 78,336 | 17% | raw scan text: proof first |
@@ -25,19 +24,9 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | I-9 | Le Socialisme et les intellectuels | Paul Lafargue | 106,687 | 24% | raw scan text: proof first |
 | ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 45,358 | 24% | raw scan text: proof first |
 | ☐ | II-14 | Courrier de Chine | Lionel Landry | 13,125 | none | raw scan text: proof first |
-| ☐ | III-20 | Les Universités Populaires 1900-1901, Départements | Charles Guieysse | 256,511 | 10% | raw scan text: proof first |
-| ☐ | III-20 | Rectification | Louise Levi | 13,412 | none | set in paragraphs |
-| ☐ | III-21 | Pour la Finlande | Jean Deck | 339,780 | 12% | raw scan text: proof first |
-| ☐ | V-8 | Maximilien Robespierre | Karl Brunnemann | 303,465 | 7%, ends in a summary | raw scan text: proof first |
-| ☐ | V-11 | Le monde sans Dieu | Mangasarian | 236,766 | 6% | raw scan text: proof first |
-| ☐ | V-18 | Prologue d'une Révolution | Louis Menard | 422,611 | 7% | raw scan text: proof first |
-| ☐ | VI-10 | Yves Madec professeur de collège | Brenn | 402,363 | 1% | raw scan text: proof first |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
-| ☐ | VI-16 | La vie et les prophéties du comte de Gobineau | Robert Dreyfus | 430,424 | 0% | raw scan text: proof first |
 | ☐ | VI-17 | Catholicisme et critique | Paul Desjardins | 174,267 | 2% | raw scan text: proof first |
 | ☐ | VII-4 | La séparation au Sénat | Raoul Allier | 488,460 | 2% | raw scan text: proof first |
-| ☐ | VII-6 | Le Congo léopoldien | Morel Et Pierre Mille | 281,145 | 1% | raw scan text: proof first |
-| ☐ | IX-2 | Quarante-Huit | Robert Dreyfus | 264,702 | 1% | raw scan text: proof first |
 
 ## 2. Between half and 85 %: 12 texts, 1.1 million characters of French
 
@@ -160,6 +149,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 148 texts
+## Done: 159 texts
 
 Full length, with page numbers.

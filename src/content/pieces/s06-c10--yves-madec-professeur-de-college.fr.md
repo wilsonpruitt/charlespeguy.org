@@ -2338,8 +2338,6 @@ Cher monsieur,
 
 Bravo pour le dernier *Cahier* — et pour tous les autres. Je vous envoie ci-inclus, — pour grossir votre dossier inédit sur « la Délation aux Droits de l'Homme », — copie de ma lettre de démission de la Ligue, adressée à M. de Pressensé après l'apparition du *Bulletin* du 15 décembre, c'est-à-dire vers le 20 décembre. Que cette protestation s'ajoute aux autres dans votre dossier, pour y subir le même sort: inédite sans que mon amour-propre en souffre! — ou publiée avec signature et adresse.
 
-A. 22-9
-
 vers le 20 décembre 1904
 
 *à monsieur de Pressensé*

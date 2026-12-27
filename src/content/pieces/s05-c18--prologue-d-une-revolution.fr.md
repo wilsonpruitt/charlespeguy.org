@@ -2497,7 +2497,7 @@ Et je lui ai parlant comme dessus laissé cette copie sous enveloppe fermée ne 
 
 Coût: dix francs sauf dus.
 
-Timbre spécial copie deux feuilles à 1.20, soit 2.40 ces
+Timbre spécial copie deux feuilles à 1.20, soit 2.40 c<sup>es</sup>
 
 Sept mots nuls.
 
