@@ -158,9 +158,7 @@ qui l'emporte sur la seconde, je le crains parce qu'alors
 les U. P., dont nous avons tant attendu, nous les verrons
 mourir les unes après les autres; dans beaucoup d'U.P. -
 de province l'on se plaint que les ouvriers ne viennent
-point, ou ne viennent plus beaucoup; ils fuiront définini
-
-[p. 4] tivement les U. P., si l'on y parle paix, union, amour,
+point, ou ne viennent plus beaucoup; ils fuiront définitivement [p. 4] les U. P., si l'on y parle paix, union, amour,
 au lieu d'y parler émancipation et justice.
 
 J'ai bien peur que la plupart des fondateurs d'U.

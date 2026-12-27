@@ -408,9 +408,7 @@ Then, to struggle against the drowsiness that is coming over us, he tells me a f
 
 "The fire was roaring, the brandy was dripping from the coil, and la Babette, on a winter's night like this one, huddled against the warm stones, threw a log into the furnace from time to time.
 
-"She fell asleep in the long run, not being used to it.
-
-[p. 41] "Then the flame sank, the brandy no longer wept at the end of the pipe. A little more, and the whole batch was lost...
+"She fell asleep in the long run, not being used to it. [p. 41] "Then the flame sank, the brandy no longer wept at the end of the pipe. A little more, and the whole batch was lost...
 
 "A small noise half woke her, she opened one eye, and what she saw threw her back, ready to cry out, into the hollow of the stones.
 

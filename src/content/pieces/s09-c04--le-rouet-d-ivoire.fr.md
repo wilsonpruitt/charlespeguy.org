@@ -403,9 +403,7 @@ Alors, pour lutter contre la somnolence qui nous envahit, il me raconte une hist
 
 « Le feu ronflait, la goutte tombait du serpentin, et la Babette, par une nuit d'hiver comme celle-ci, blottie contre les pierres chaudes, jetait de temps en temps une bûche dans le fourneau.
 
-« Elle s'endormit à la longue, n'ayant pas l'habitude.
-
-[p. 41] Alors, la flamme baissa, la goutte ne pleura plus au bout du chalumeau. Encore un peu, et toute la cuite était perdue...
+« Elle s'endormit à la longue, n'ayant pas l'habitude. [p. 41] Alors, la flamme baissa, la goutte ne pleura plus au bout du chalumeau. Encore un peu, et toute la cuite était perdue...
 
 « Un petit bruit la réveilla à demi, elle ouvrit un œil, et ce qu'elle vit la rejeta, prête à crier, au creux des pierres.
 

@@ -29,8 +29,7 @@ Of your long harping fingers that call forth the song
 Of the blue maidens hidden beneath the sea plants;
 
 Leafy isle where the nostrils are quickened  
-By the resinous balms of the cedars and the pines,
-
+By the resinous balms of the cedars and the pines,  
 [p. 12] And in the same waft of air, by the wholesome breath  
 Of the salt waters that on every side half open,
 
@@ -52,8 +51,7 @@ Suddenly among the fleecy bushes as a spring
 Fugitive, and defies their call and their running  
 And the grasp of their clawed and hairy hands.
 
-And toward evening boys and girls dissolve
-
+And toward evening boys and girls dissolve  
 [p. 13] Into mauve or amber powder that one sees spreading  
 Level with the ground, or disappear into the caves  
 Concealed by the ivy and the wild vines.
@@ -105,8 +103,7 @@ Made its flight of a beast of prey swerve aside.
 They passed on, fearing the visions that deceive:  
 The sirens; the man-eating giants; the wave  
 Raised up as a herd of steaming heifers;  
-The mist without light and without voice where one glides
-
+The mist without light and without voice where one glides  
 [p. 15] Among the shades of the dead; the waters changed  
 Into viscous blood; the ship slow to free itself  
 From the liquid plain matted with thick weeds;  
@@ -145,8 +142,7 @@ In the night where the gods, spread abroad, were murmuring
 Among the branches and the slender streams that engrave  
 Their wavy designs in the porphyry and the sandstone;
 
-On the nocturnal flanks of the rustic hill,
-
+On the nocturnal flanks of the rustic hill,  
 [p. 18] Sprung from the mountains, and which with a slow and noble gesture  
 Goes to plunge into the waves its tunic of purple;
 
@@ -169,8 +165,7 @@ The lamps of the heroes who journey toward the shadow.
 
 Now there, beneath the climbing roses and the wisterias,  
 This little close where the grazing moon stretches  
-Her light veil woven by women of Tyre,
-
+Her light veil woven by women of Tyre,  
 [p. 19] Is the house of a craftsman who came from the isles  
 That are said to float on waves of mead or of oil  
 In the country that knows the art of fashioning clay  
@@ -223,8 +218,7 @@ Virgin skilled in filling the domestic hours,
 O diligent one, it is the hour to rest,  
 For the god alone amid the moon and the dew  
 Can without peril spread himself in fleeing glimmers.  
-You, you are weary, and the oil has run dry in the lamp
-
+You, you are weary, and the oil has run dry in the lamp  
 [p. 21] Of earth that your father fashioned long ago;  
 Your eyes would no longer follow your fingers in their office,  
 For an acrid haze weighs them down and subdues them;  
@@ -248,8 +242,7 @@ Ships that the song of the rowers sets resounding,
 Far from the temple with shining columns, where with flowers  
 New and with fruits one offers doves,  
 Far from the crowd of the market rolling its waves  
-Rustling like a field of maize in the Zephyr
-
+Rustling like a field of maize in the Zephyr  
 [p. 22] And preserving amid its murmur and its laughter  
 The modulation of the speech of Ionia,  
 Far from the white and humming colony  
@@ -275,8 +268,7 @@ Is wintry and shadowy, and makes
 The soul lean toward the marshes of the underground ferryman.  
 She thinks of it nonetheless; for one day, at the market,  
 Sellers of bearskins, of green pebbles and of amber,  
-Massive, clothed in pelts won among the caves,
-
+Massive, clothed in pelts won among the caves,  
 [p. 23] Sharp-eyed and their arms ringed with gold and copper,  
 Brushed against her and made her a sign to follow them,  
 Smiling and disclosing pointed teeth,  
@@ -300,8 +292,7 @@ These sighs of a winter that freezes in its embrace
 The forests stretched out beneath the Sign of the Bear.  
 But leave to the Luminous Ones whose nocturnal course  
 Already inclines to the West, leave to those gods  
-The vision of the wild beings and of the places
-
+The vision of the wild beings and of the places  
 [p. 24] Bristling, whose mist the mountains conceal from you.
 
 They see, those gods, all that fortune has woven,  
@@ -332,8 +323,7 @@ The other on the circle of lilacs with gentle voices
 Which in summers hums like a hive, and which extends  
 As far as the wall where the henhouse cackles and clucks.
 
-In the library it is close and tranquil,
-
+In the library it is close and tranquil,  
 [p. 26] There reigns there an odor of leather, of India ink,  
 Of old wood that was formerly called wood of the Isles  
 And also the scent of the books that drowse  
@@ -387,8 +377,7 @@ Behind an oak with the long arms of a monk at prayer,
 And charcoal burners at work, and clearings  
 Where surging marshes are brushed by the branches  
 Of the chestnut trees that lean toward the velvet water  
-To surprise and touch what strange things are done there;
-
+To surprise and touch what strange things are done there;  
 [p. 28] He sees in it the autumn mists over the stubble  
 With the fires of Saint John's Eve smoking level  
 With the hillsides; he sees in it rows of phantoms  
@@ -416,8 +405,7 @@ In the blinking and bewitched eyes
 Of the schoolboy who is a thing among things.
 
 And that is why the old books are irritated,  
-They for whom nothing is good but the rigidity
-
+They for whom nothing is good but the rigidity  
 [p. 29] Of well-established judgments and ideas  
 Geometrically united and attuned  
 In the manner of the ornaments of the clock.  
@@ -445,8 +433,7 @@ Discreetly, like a zephyr, by the window
 Of the library and come to the desk  
 And there, leafy, laden with flowers, swarming with birds,  
 Lean over the cahier where the child brings to bloom  
-This blackish universe whose fauna and flora
-
+This blackish universe whose fauna and flora  
 [p. 30] Seem the escapees of some prehistory.  
 And all look into the cahier as into the mirror  
 Magical where they will see their dim origins.  
@@ -474,8 +461,7 @@ Of the magpies and the crows, swayed in cadence,
 And pigeons, one of which makes one think of Constance,  
 The wife of Pierrot, our village constable;  
 And beneath the rocking of the aspens and the beeches,  
-Here comes a stag escorted by three does;
-
+Here comes a stag escorted by three does;  
 [p. 31] And here all along the stubble and the fallows  
 And all along the black hedges of the sunken lanes,  
 There draw near old peasants who are gnarled,  
@@ -503,8 +489,7 @@ And the reflux of the vegetal multitudes
 And of the beasts spread out in Bacchanalia  
 And in the form of a swell and in races through the woods  
 And in songs of pipes, of horn and of oboe  
-And in light or in shivers of gilded flesh
-
+And in light or in shivers of gilded flesh  
 [p. 32] And in beautiful unfurlings of hair adorned  
 With ruddy fruits, with blackish berries, with chestnuts.  
 And all of this undulates without the schoolboy's fearing  
@@ -523,8 +508,7 @@ Like a foliage of October — this parchment
 Where whisper the voices of the Roman iambs  
 Whose measures the pious copyist did not know,  
 While I was scrutinizing its heavy writing  
-One evening, it spoke to me softly of the nun
-
+One evening, it spoke to me softly of the nun  
 [p. 34] Far away who, in the depths of a Saxon abbey,  
 Unrolled it and annotated it in her cell.  
 And here she is, before my thought, incredulous  
@@ -552,8 +536,7 @@ The brightness pours out and undulates in tresses
 Of gilded amber which makes the walls dissolve;  
 The brightness rises in diffuse jets like a hop garden.  
 And on the capital of a dwarf pillar the ivy  
-And the vine among the spindles of light
-
+And the vine among the spindles of light  
 [p. 35] Stretch out their arms laden with leaves and clusters  
 Which whisper strangely and from which escape  
 The vegetal breaths of the fields — And the cell  
@@ -580,8 +563,7 @@ O daughter of a barbarian with a rough name that rings
 With the sound of waves dashed upon the Frisian dunes —
 
 The holy monks have baptized, absolved, blessed  
-The chalky seas, the pools, the forests, nests
-
+The chalky seas, the pools, the forests, nests  
 [p. 36] Of gods, glaucous and green, who crawl and who climb,  
 The caverns haunted by dwarfs rich in ruses  
 And in crafts, the idols carved in the elm,  
@@ -608,8 +590,7 @@ Mingled with twisted vine stocks, with laurels and with blackberries
 Whose black blood drips on the down of their cheeks;  
 And not far off, blue seas are cooing, which prows  
 Of cedar and dolphins and prancing mares  
-And girls clad in seashells cleave
-
+And girls clad in seashells cleave  
 [p. 37] Nimbly among the laughter and the wrinkles  
 Half opened on the water — And on the liquid plane  
 Is mirrored a white city which is no doubt  
@@ -702,8 +683,7 @@ Which tinkles and chimes and whistles and snores and grates,
 Your soul is like a mall in a provincial town,  
 A mall planted with young elms where the breeze is stifled.
 
-And you are up there cutting out a shirt
-
+And you are up there cutting out a shirt  
 [p. 42] From the Flanders linen woven at the fireside  
 And which was sold to you at the fair last year,  
 At Saint-Denis, before going, O Javotte,  
@@ -730,8 +710,7 @@ And your father has let fly some maxim
 Drawn from Horace, in whom he delights at leisure;  
 For your father is an advocate at the Châtelet  
 And quotes the authors of Italy or of the Gauls  
-Very properly, when he has scribbled his rolls
-
+Very properly, when he has scribbled his rolls  
 [p. 43] Or slyly duped some meager woman at law.
 
 We chat. I am informed that you will take up the collection  
@@ -768,8 +747,7 @@ As in the bosom of a State Administration.
 
 Its case is truly so modern and so banal!
 
-Let us not envy its sleeping life of a canal,
-
+Let us not envy its sleeping life of a canal,  
 [p. 46] Let us not envy the bureaucrat crocodile,  
 For its history without events or dates,  
 Its history without gods, or heroes, or martyrs,  
@@ -826,8 +804,7 @@ Of our soul was blurring forms out of date.
 
 You said to me: "In the far depths of my earliest years,  
 When as a child I lived in an old and very sober dwelling  
-And when through the compartments of the workboxes
-
+And when through the compartments of the workboxes  
 [p. 49] My disorder-making fingers went wandering  
 Feeling the supple skeins, the twist,  
 The ribbon, the buttons of bone and of porcelain,  
@@ -854,8 +831,7 @@ And with sensitive hummers of romances...
 Ah! these pins, I see again their brow that thinks  
 And knows; I see again their round and strong waist!  
 For me each one was made and marked in such a way  
-That she was a real person, different
-
+That she was a real person, different  
 [p. 50] In features, manners and tastes from Mesdames her relatives  
 Or companions lodged in the same nook.  
 Each in her own fashion beguiled the days of tedium  
@@ -881,8 +857,7 @@ Neither good nor ill, of which one thinks nothing or hardly anything,
 Because those would be down-to-earth thoughts,  
 The tools which you could not do without  
 For your undulating works of the gynaeceum,  
-Nothing of them remains in things nor in memories
-
+Nothing of them remains in things nor in memories  
 [p. 52] When they have disappeared from the caskets, the drawers,  
 The cases, the old linen in lint and the rags —
 
@@ -907,8 +882,7 @@ Fingers of the little ones neither play nor alight —
 And these things, enclosed in the misty unknown,  
 Are no longer there to tell you of the old years,  
 The spinning women, the embroideresses, the craftsmen  
-Minutely careful who with chisels and with the file
-
+Minutely careful who with chisels and with the file  
 [p. 53] Shaped the fine limbs of the tiny tools  
 Whose handling is accompanied by legends,  
 By songs, by tales of another age, and is scanned  
@@ -926,8 +900,7 @@ And when your fingers handle tumbled bits of cloth.
 And you say to me, letting your soft voice flow  
 In fresh water that presses down and combs its bed of grasses
 
-"Your serious and meditative books grow fretful
-
+"Your serious and meditative books grow fretful  
 [p. 55] In the long run at their schoolboys' good behavior;  
 They dream of thin leaves scattered  
 In the breeze and of capitals that whirl  
@@ -964,8 +937,7 @@ Toward the summits of limestone steeped in blood.
 Do not laugh; these phantoms of flowers grimacing  
 Today with their delicate little faces in tatters,  
 These were, in the desert of the firs and the rocks,  
-The heroines, warlike and resolute,
-
+The heroines, warlike and resolute,  
 [p. 57] Who struggled and toiled beneath the wind, the downpours,  
 The hoarfrosts, the sliding of the cutting stones,  
 The sky clear but poor and miserly, the fleecy  
@@ -1015,8 +987,7 @@ And of the mists, smoky giants who besiege them;
 They seem to trot gaily over the lichens  
 Toward the stars, filing past, laughing dwarfs,  
 Between the gables and the scarlet spires.  
-But, see these other flowers, black brushes with grayish
-
+But, see these other flowers, black brushes with grayish  
 [p. 59] Stigmata, who tragically raise their heads  
 As if to listen for the coming of the tempests  
 Or the approach of destiny with its heavy steps.  
@@ -1064,8 +1035,7 @@ It is in the room adorned with plates and with jugs
 Of stoneware where the smile of the logs comes to dance,  
 While the fingers darn and knit  
 And while discreetly there hums the chatter  
-In which one bemoans that morals are degenerating
-
+In which one bemoans that morals are degenerating  
 [p. 62] And the white cat, homely and bloodthirsty,  
 Purrs near me before the wood that sings  
 And the fairy of domestic labors, the lamp  
@@ -1092,8 +1062,7 @@ Of the room where the fresh faces were lighting up;
 And the rum and the sugared eggs, with their unctuous  
 Aroma caressed the throat and the nostrils;  
 You frolicked in a marine phosphorescence  
-And you climbed toward the shoulders, toward the eyes,
-
+And you climbed toward the shoulders, toward the eyes,  
 [p. 63] Toward the astonished noses of the curious children,  
 Toward the ashen and curly hair of a grandmother.  
 And the partitions clothed in boughs and in leaves,  
@@ -1118,8 +1087,7 @@ And who evoke in souls and in things
 During the race of the needles under the lamp,  
 Many things and many murmuring souls,
 
-Agni the beneficent, the eternal, fire of this place,
-
+Agni the beneficent, the eternal, fire of this place,  
 [p. 64] Fire of our home, singer of mythical tales,  
 Confidant of the days once enclosed between our walls,  
 Soul of the acts and of the works which endure  
@@ -1140,8 +1108,7 @@ And your joyous and fruitful soul pours forth.
 
 Near the fireplace, my suspended reading  
 Begins again in the cadence that persists.  
-I have closed the little Jansenist book
-
+I have closed the little Jansenist book  
 [p. 66] Clothed in olive-hued and parchment-like sowskin,  
 Where a few names of the great century are scrawled  
 In a pale ink with two Latin mottoes  
@@ -1165,8 +1132,7 @@ Tells him the simples of which medicines are made,
 The joy of going on a peaceable and well-behaved little donkey  
 From dawn to visit the poor of the villages,  
 Smiles at the beauty of the little titmice  
-And takes from his wallet a loaf of dog's bread, which he eats
-
+And takes from his wallet a loaf of dog's bread, which he eats  
 [p. 67] With a humble and joyous heart, admiring the grace  
 He has received of restoring his weary strength.  
 And both of them in this autumnal solitude,  
@@ -1216,8 +1182,7 @@ The chestnut tree in the peaceful courtyard spreads
 Its fabric of shadow toward the work of the girls.
 
 The things of the courtyard are grouped as a family:  
-On one side the garden, opposite the kitchen
-
+On one side the garden, opposite the kitchen  
 [p. 70] Where whistles the constant voice of the kettles;  
 Then a wall where the ivy obscurely makes its way,  
 Gripping the cracked plaster with its little hands;  
@@ -1239,8 +1204,7 @@ And the tree puts mauve tones into this picture,
 And the work streams and spurts, and floods  
 Of gaiety by fits rise from the women's breasts.
 
-The grave chestnut tree seems to spread palms
-
+The grave chestnut tree seems to spread palms  
 [p. 71] Ritually over the heads of sultanas,  
 For its wood is haunted by an oriental soul,  
 And some Hindu god continues there his slow  
@@ -1264,8 +1228,7 @@ The chestnut tree is an artist and the toils
 That it softens do not lie in the vain shade;  
 But its thick foliage is traversed by veins  
 Through which, an iridescent blood, there circulate streaks of gold  
-That it lets fall drop by drop on the hair of the washerwomen,
-
+That it lets fall drop by drop on the hair of the washerwomen,  
 [p. 72] On their browned and heavy napes, on the foamy water  
 Which bubbles, on the fine softened linen which comes out of it  
 In rounded flanks, on the measured and strong gestures  
@@ -1376,8 +1339,7 @@ Of a workshop and makes well up in the depths of the dwelling
 Marching music and sounds of metal.
 
 O blue room dreaming a vegetal dream  
-And adorning yourself with pearls of fire which spread out
-
+And adorning yourself with pearls of fire which spread out  
 [p. 77] In eclipses on your carpet and on your walls,  
 You love more than all to drowse to the murmur  
 Of a lute or of crumpled satin that the hours make  
@@ -1402,8 +1364,7 @@ The characters of our grandmothers' tales,
 In confused fogs of times which cluster together  
 With shades of giants and of old myths,  
 I dreamed that the chestnut tree, peaceable hermit  
-Who pursues within our walls his first ecstasies,
-
+Who pursues within our walls his first ecstasies,  
 [p. 79] Was beginning a very slow voyage whose phases  
 Lasted each much more than a hundred years.
 
@@ -1428,8 +1389,7 @@ And over all things and over all men your shadow pours
 With the same peace and the same goodness.
 
 I see you somnolent beside a city  
-That mirrors the fine tissue of its white stones
-
+That mirrors the fine tissue of its white stones  
 [p. 80] In chiseled and rounded waves from which spills  
 The light choir of the voices of goddesses chattering.  
 It is there that you pursue your first ecstasies  
@@ -1481,8 +1441,7 @@ Know you from what their ancestors have said;
 And sometimes the chaplains or the archpriest  
 Exorcises you to see whether you are not haunted —
 
-And you wander, you sojourn in the cities;
-
+And you wander, you sojourn in the cities;  
 [p. 82] You charm the surroundings of the houses and the huts;  
 Into the closes, into the courtyards where the jets of water flute,  
 Gently and without thinking of it you steal your way.  
@@ -1508,8 +1467,7 @@ Offering her caramels, sugared almonds and quince pastes
 And glances gleaming with fervor that are leveled  
 At the rounded tissue of her Flemish wimple —  
 The fingers, grazers of silk and velvet, beg.  
-They name her Calypso, Venus, Armida;
-
+They name her Calypso, Venus, Armida;  
 [p. 83] They fall into gallant and empty mythology;  
 They jargon in Latin, they Italianize;  
 They drink; they make the glasses of Venice ring.  
@@ -1547,8 +1505,7 @@ It knows who I am, my stock, my lineage,
 But is not informed about modern times,  
 Does not even know whether modern times exist.  
 Its thought has the horizons of an old druggist  
-Enclosed in a provincial dispensary
-
+Enclosed in a provincial dispensary  
 [p. 86] Where the same instants, with an even gliding,  
 Where the same instants as in the rusted ages  
 Stroll about among stuffed beasts  
@@ -1574,8 +1531,7 @@ As a wood composed of beeches and holm oaks
 Under the summer that drowses and scarcely breathes:  
 One is together, lips closed, the breaths  
 Discreetly sing a vague song of breeze;  
-One is together; there is a silence as of a church,
-
+One is together; there is a silence as of a church,  
 [p. 87] Seeing that the souls seek and listen to one another.  
 One gathers up one's life, one drinks it drop by drop,  
 And one feels indeed that it is a very human life.  
@@ -1630,8 +1586,7 @@ At the foot of the vine stocks ranged in cohort order,
 Whether a jealous and famished neighbor brings  
 Violence to the goods that the ancestors founded,  
 Whether the father, dispenser, judge and priest,  
-Divides the quarters of ewe and of pork,
-
+Divides the quarters of ewe and of pork,  
 [p. 89] Whether at the tips of the poplars that fade into vapor  
 Vesper gleams, announcing the procession of the shades.
 
@@ -1682,8 +1637,7 @@ Who align themselves according to the laws of etiquette
 Before the walls emblazoned with rhubarb, and watch for  
 The coming of him from whom favors proceed.
 
-The tall sunflowers of the dreamy little garden
-
+The tall sunflowers of the dreamy little garden  
 [p. 92] Where the noises of the town arrive muffled  
 Following the play of the winds that pass in gusts,  
 Stand up proud, or, very humble, bow.
@@ -1707,8 +1661,7 @@ Tightens around the garden and the suns.
 You read no longer, it seems to you that you awaken  
 Within an archaic twilight of a book.
 
-The tall sunflowers of the wall and the copper suns
-
+The tall sunflowers of the wall and the copper suns  
 [p. 93] Greet you as a princess and make sweet eyes at you;  
 The boughs of a laurel draw near to your neck  
 And whisper compliments in madrigal;  
@@ -1774,8 +1727,7 @@ It lies blissfully, for it has no nerves,
 Contrary to our little scraps of social climbers.
 
 The dog, the cat, the child sniff out with their noses the trail  
-Of the souls that roamed in the forest of the ages
-
+Of the souls that roamed in the forest of the ages  
 [p. 97] Amid the album open for them alone and content  
 To be questioned by four creatures.  
 It feels indeed, this quaint old album, that the nature  
@@ -1800,8 +1752,7 @@ In some gallery of forefathers where the secrets
 Of the family are seen in the physiognomies.  
 The album obscurely holds him for its friend  
 The most intimate and the best fitted to conceive  
-That to group the ivory-tinted images
-
+That to group the ivory-tinted images  
 [p. 98] Of the ancestors, parents, cousins and familiars  
 Is in the household a singular ministry  
 Requiring care, discretion and diligence.  
@@ -1854,8 +1805,7 @@ Wander also in the garden when Autumn comes
 And when the thinned veil of the leaves chatters;  
 He has seen them in summer when he is on the threshold,  
 Curled up, scarcely letting the light  
-Slip through the incision of his eyelids,
-
+Slip through the incision of his eyelids,  
 [p. 100] He has seen them prowl in the lilac grove;  
 He has, when he hunted, measuring his steps,  
 In the abandoned bedrooms and the garrets,  
@@ -1882,8 +1832,7 @@ To purr and to gather himself into a ball
 Instead of making precise the dreams that flow  
 In his refined soul of a visionary cat.
 
-In the drawing room peopled with things that one venerates,
-
+In the drawing room peopled with things that one venerates,  
 [p. 101] The black Spaniel, the white Cat and the Newfoundland  
 With the child, those are the only folk who can  
 Be admitted to the peaceful secrets of the album.  
@@ -1907,8 +1856,7 @@ The black spaniel, a society dog, condemns himself
 To grave immobility on an armchair;  
 The Newfoundland, watched from the corner of his eye  
 By the child who does not permit one to be inattentive,  
-Caresses with his muzzle the ivory of the portraits;
-
+Caresses with his muzzle the ivory of the portraits;  
 [p. 102] The white cat who has rolled himself into a ball and who purrs  
 Tells himself that he knows better than anyone here below  
 All the lulling past diffused in the house.
@@ -1928,8 +1876,7 @@ Their house, their armchairs, their smile.
 But the inattentive living no longer pay visits  
 To those who in the album have taken up their abode.
 
-The images no longer talk with any but the simple,
-
+The images no longer talk with any but the simple,  
 [p. 104] The furniture of former days, the cat who sees the thin  
 Gleams of the ghosts and who hears their plaints  
 Hummed in the silk of the faded hangings,  
@@ -1956,8 +1903,7 @@ And to play with their bracelets and their rings;
 See, they look as if they were going back into the cards.  
 As for Uncle Antoine, he is truly like a horse  
 We should not have wanted to prick ourselves on his beard.  
-I have been told that he was very fond of salad
-
+I have been told that he was very fond of salad  
 [p. 105] One likes what is very strong when one is brave.  
 What are Monsieur Thiers and the pope doing here  
 Who are nothing to these Gentlemen and to these Ladies? —  
@@ -1990,8 +1936,7 @@ As soon as we come back from the fields or from the village
 Show themselves mindful of the customary washing  
 For they love the luster and the beauty of the threshold.
 
-They themselves are jealous of the brilliance of their leaves
-
+They themselves are jealous of the brilliance of their leaves  
 [p. 107] Whose varnish shimmers at the touches of the breeze.  
 Servants, imitate the two cherry laurels  
 When you scrub the threshold and the steps of stone  
@@ -2052,8 +1997,7 @@ Lies veiled, but guessed at, beneath your boughs?
 Whence comes it that he stammers, toward sunset, words  
 Which impose dream and silence on the hens?
 
-O fig tree, if the child approaches you, you drive back
-
+O fig tree, if the child approaches you, you drive back  
 [p. 111] His thought toward woods, hills, springs,  
 Nymphs crowned with hyacinth, races  
 Of Fauns and of deer along a rival river,  
@@ -2077,8 +2021,7 @@ Without more harmony reigning in their city,
 Without being visited by the Fauns and the Muses.  
 The women doing the wash, the doves that idle  
 In our old friend the pensive chestnut tree,  
-The ivy, which digs in and grips with its claws,
-
+The ivy, which digs in and grips with its claws,  
 [p. 112] The hens who with beak and with spurs punctuate  
 A few old cabbages and a few leaves of lettuce,  
 The kitchen, the yard and the honest house  
@@ -2117,8 +2060,7 @@ Even if it does not follow the example of the holm oak
 Whose subterranean arms go plunging and dig themselves  
 Tortuous paths toward the caverns of the soil.
 
-The vineyard that enchants us and consoles us,
-
+The vineyard that enchants us and consoles us,  
 [p. 116] In the dreams where our two agile souls go,  
 Does not thrust its gnarled feet down to the clay,  
 But it finds the succulent and nourishing water  
@@ -2178,8 +2120,7 @@ When we feel our feet slip toward the closed night,
 Then, friend, from the fingers of the stiffening pines  
 Go and hang the delicate figurines  
 Of the god through whom universal joy bursts forth.  
-We have carved them in bone and in sapwood
-
+We have carved them in bone and in sapwood  
 [p. 120] Or fashioned them with the potter's clay  
 Along the laughing days and the singing hours.  
 Go and hang them from the taciturn pines that are haunted  
@@ -2210,8 +2151,7 @@ Of the grape made of our joy, of our flame:
 The winter has not frozen the flora of our soul;  
 The warmth of the houses has not broken our strength.
 
-Now our sap, friend, boils in the bark
-
+Now our sap, friend, boils in the bark  
 [p. 122] Of the divine plant that multiplies young plants;  
 And it is the time to go, pruning or weeding,  
 And contend for our vine with the flowering season.  

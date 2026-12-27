@@ -1286,9 +1286,7 @@ But, to tell the truth, I do not see that the new creations are destined to lack
 
 To *general and comparative linguistics* belong the students in Greek and Latin, in German and English, that is to say two thirds of the audience of a Faculty of Letters. *Romance philology* interests not only the students who devote themselves to Italian and to Spanish, but those who wish to know the history of the French language.
 
-Three chairs, finally, those of *experimental psychology,* of *history of art,* of *sociology of religion,* go far beyond the bounds of the Faculty. The one interests both the future physician and the future magistrate and the future teacher in secondary and primary education.
-
-[p. 77] The other addresses itself besides to the pupils of the École des Beaux-Arts of the region, not to speak of the upper classes of the girls' *lycées* and of the general public.
+Three chairs, finally, those of *experimental psychology,* of *history of art,* of *sociology of religion,* go far beyond the bounds of the Faculty. The one interests both the future physician and the future magistrate and the future teacher in secondary and primary education. [p. 77] The other addresses itself besides to the pupils of the École des Beaux-Arts of the region, not to speak of the upper classes of the girls' *lycées* and of the general public.
 
 Likewise for the *Sociology of religion.*
 

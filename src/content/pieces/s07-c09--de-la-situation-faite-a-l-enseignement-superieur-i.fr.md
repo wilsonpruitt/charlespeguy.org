@@ -1282,9 +1282,7 @@ Mais, à vrai dire, je ne vois pas que les nouvelles créations soient destinée
 
 De la *linguistique générale et comparée* relèvent les étudiants en grec et latin, en allemand et anglais, c'est-à-dire les deux tiers de l'auditoire d'une Faculté des Lettres. La *philologie romane* intéresse non seulement les étudiants qui s'adonnent à l'italien et à l'espagnol, mais ceux qui veulent connaître l'histoire de la langue française.
 
-Trois chaires enfin, celles de *psychologie expérimentale,* d'*histoire de l'art,* de *sociologie religieuse,* dépassent de beaucoup le cadre de la Faculté. L'une intéresse et le futur médecin et le futur magistrat et le futur professeur d'enseignement secondaire et primaire.
-
-[p. 77] L'autre s'adresse en outre aux élèves de l'École des Beaux-Arts de la région, sans parler des classes supérieures des lycées de jeunes filles et du grand public.
+Trois chaires enfin, celles de *psychologie expérimentale,* d'*histoire de l'art,* de *sociologie religieuse,* dépassent de beaucoup le cadre de la Faculté. L'une intéresse et le futur médecin et le futur magistrat et le futur professeur d'enseignement secondaire et primaire. [p. 77] L'autre s'adresse en outre aux élèves de l'École des Beaux-Arts de la région, sans parler des classes supérieures des lycées de jeunes filles et du grand public.
 
 De même pour la *Sociologie religieuse.*
 

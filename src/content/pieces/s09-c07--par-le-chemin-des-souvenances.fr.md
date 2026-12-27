@@ -18,8 +18,7 @@ Et les recettes qu'il faut pour mettre les anciens
 En un français correct sans trahir leur pensée,  
 En respectant les demi-teintes, les mots nuancés  
 Par un habile emploi de justes épithètes,  
-Les formes du discours, ses reliefs, ses arêtes,
-
+Les formes du discours, ses reliefs, ses arêtes,  
 [p. 16] Les symétries qui s'y marquent ou s'y dérobent,  
 Et le circuit nombreux et certain des périodes.
 
@@ -69,8 +68,7 @@ Que le clergé d'antan était mieux qu'aujourd'hui,
 Bien que trop éloigné des œuvres politiques.
 
 Il vivait seul parmi des souvenirs antiques  
-Avec la foi dont il était illuminé,
-
+Avec la foi dont il était illuminé,  
 [p. 18] Et l'ombre fraîche et toute en parfum des années  
 Qui gîtaient avec lui parmi les livres rares  
 Et les vieux manuscrits qu'il gardait en avare  
@@ -95,8 +93,7 @@ Devant mon livre à vieille reliure blasonnée
 Dont les feuillets sont jaunis comme des dieux d'ivoire.
 
 Je songe au philosophe qui mit là ses pensées.  
-Il m'apparaît dans un jardin où tombe le soir,
-
+Il m'apparaît dans un jardin où tombe le soir,  
 [p. 20] Un jardin taciturne et moussu d'ancien cloître  
 Qu'un angélus emplit de rumeurs cadencées.  
 Des buis, des ifs taillés d'un art géométrique,  
@@ -165,8 +162,7 @@ Blottis, vous écoutaient rire et chanter des mots
 Plus câlins que chanson d'eau fraîche sur la mousse.
 
 Reine au luxe païen des légendes dorées;  
-Reine aux yeux de nuit molle éparse sur des fleurs;
-
+Reine aux yeux de nuit molle éparse sur des fleurs;  
 [p. 24] Reine au sillage de turquoise et d'iris en deuil,  
 Aux ondulations de noble galère parée  
 Pour quelque joûte sur la mer câline et galante —
@@ -239,8 +235,7 @@ Pour feuilleter mes bouquins et palper mes images;
 O petite fille qui te mettais même à plat ventre,  
 Sur le tapis, afin, sans doute, de mieux entendre  
 Ce que disaient les gens de mon Histoire de France;  
-Et qui t'exclamais en un langage de moineau
-
+Et qui t'exclamais en un langage de moineau  
 [p. 28] Devant les vieux messieurs à perruque des tableaux  
 Et la dame qui joue de la guitare sous un saule;
 
@@ -320,8 +315,7 @@ Et le nuage irisé de l'encens vers l'abside.
 Ainsi le cher petit portrait, de sa retraite  
 Où les regards ne pénètrent ni ne s'arrêtent,  
 Voit sans être aperçu bien des choses familières:  
-Le bureau d'acajou que surmonte le jeune Faune,
-
+Le bureau d'acajou que surmonte le jeune Faune,  
 [p. 33] Les livres qui attendent et pensent, côte à côte,  
 Les estampes où rêvent des arbres gris et mauves,  
 Et les falbalas blancs des robes sur les gravures,  
@@ -344,8 +338,7 @@ Qui dansent, faisant planer leur voile et leur tunique,
 Des danses qui ne sont pas des valses de toupies;
 
 Laissez-la méditer avec le baromètre  
-Qui lui enseigne les temps jadis et les vieux êtres,
-
+Qui lui enseigne les temps jadis et les vieux êtres,  
 [p. 34] Et les scrupules rituels et forts des anciens maîtres  
 Qui sculptaient ou doraient le cœur bruni des chênes —  
 Et elle, de son sourire qui oscille et qui flotte,  
@@ -365,8 +358,7 @@ Par le petit sentier qu'étouffent les aubépines
 Et les mûriers dont les bras minces touchaient les nôtres.
 
 Nous étions venus là dans un soir de printemps,  
-Après le quotidien labeur, et lentement,
-
+Après le quotidien labeur, et lentement,  
 [p. 38] Tout d'abord, à peine arrivés dans les choses vertes,  
 Nous avions vers les fleurs tendu nos mains ouvertes,  
 Nous avions cheminé à travers les prairies,  
@@ -393,8 +385,7 @@ Semblaient surgis du fond reculé d'un autre âge.
 
 Puis nous avions dîné parmi l'air taciturne  
 Et voilé où les moindres bruits sont isolés,  
-Au bord du petit bras du fleuve, bariolé
-
+Au bord du petit bras du fleuve, bariolé  
 [p. 39] Çà et là comme un coin de vitrail qui s'allume,  
 En plein air, à côté de l'auberge déserte,  
 A l'abri des tilleuls qui sur nous frémissaient.  
@@ -447,8 +438,7 @@ Car le silence des nuits hait les voix oratoires:
 
 « Nous sommes ici des tard-venus: pourquoi ce soir  
 N'est-il pas un vieux soir des temps d'ombre et de lutte  
-Où l'homme près de la berge avait bâti sa hutte
-
+Où l'homme près de la berge avait bâti sa hutte  
 [p. 41] Sous le toit merveilleux des branches enlacées;  
 Où les forêts fumeuses descendaient des collines  
 Pour venir s'abreuver au fleuve, toujours bercées  
@@ -474,8 +464,7 @@ N'est-elle pas la solide et la sûre artisane
 Qui fait jaillir le feu ami des cailloux fauves? »
 
 Je parlais. Et voilà que par dessus les saules,  
-Dans le brouillard mauve et léger de la saison,
-
+Dans le brouillard mauve et léger de la saison,  
 [p. 42] S'estompèrent des massifs de paisibles maisons,  
 Et, dessus elles, deux longs clochers de fine allure.  
 Puis un frisson de feu courut par la verdure —  
@@ -521,8 +510,7 @@ Dans la voiture — te souviens-tu? — qui nous secoue
 Et nous ballotte sur les pavés des vilaines rues,  
 Tu m'as pris en tes bras, et tu m'es apparue,  
 Penchée sur moi, si riante et si jeune et si gaie  
-Que je ne sentais plus mes membres fatigués
-
+Que je ne sentais plus mes membres fatigués  
 [p. 45] Ni ma tête, ni mon corps, ni rien de ce retour  
 Cahoté tout le long des petits logis sourds  
 Qui ont l'air faux et dur sous leur toit qui déborde —
@@ -575,8 +563,7 @@ Et frôlaient joliment votre robe de soie rousse
 Ou feuille-morte, qui bruissait comme une eau sur la mousse.
 
 O grand-mère, vous lisiez des romans, des romans,  
-De longs romans de cape et d'épée, patiemment,
-
+De longs romans de cape et d'épée, patiemment,  
 [p. 49] Faisant la généalogie des personnages,  
 Et vous m'en commentiez quelquefois les images  
 Lorsque j'avais été tranquille en déjeunant.  
@@ -602,8 +589,7 @@ Et que, sur la bergère aux lisérés vieil or,
 Vous gardiez le cœur ferme et prompt comme autrefois,  
 Au temps où vous alliez voir les chevaux du roi  
 Et où l'on s'abordait avec des révérences;  
-Temps des boutons d'acier et des gilets garance,
-
+Temps des boutons d'acier et des gilets garance,  
 [p. 50] Temps familial des longs dîners sentimentaux,  
 Temps de labeur paisible où l'on se couchait tôt,  
 Où l'on se complaisait aux soucis du ménage —
@@ -628,8 +614,7 @@ Et qui vous faisait vous verser des cuillerées
 De sirop de tolu ou bien de chicorée.
 
 Or ce soir, en rêvant, je vous revois encore  
-Dedans votre bergère aux fins lisérés d'or,
-
+Dedans votre bergère aux fins lisérés d'or,  
 [p. 51] Ayant cessé de lire et serré vos lunettes,  
 Examiné mes mains de vos yeux droits et nets  
 Et lissé mes cheveux du bout de vos doigts pâles.  
@@ -654,8 +639,7 @@ Dont j'ai parfois pour vous réveillé les fantômes;
 Sur le jardin hanté de murmures et d'arômes;  
 Sur le joli village enfoui dans les noyers;  
 Sur l'église où les cœurs simples avaient prié  
-Six cents ans dans le clair-obscur des nobles voûtes
-
+Six cents ans dans le clair-obscur des nobles voûtes  
 [p. 54] Où le repos console, où le silence écoute;  
 Sur la maison d'enfance embellie de jasmins,  
 De lierres patients qui vont, étreignant leur chemin,  
@@ -679,8 +663,7 @@ Et votre songe inquiet s'exprime avec douceur:
 Nous qui nous en allons, d'un mouvement glisseur,  
 Le long des jours comme aujourd'hui le long du fleuve;  
 Nous qui voyons les gens, les actes et les œuvres  
-Se faire et se défaire en un tourbillon vague
-
+Se faire et se défaire en un tourbillon vague  
 [p. 55] D'où n'émerge nul bien, nul appui ferme et stable,  
 Ni conseil, ni appel, ni joie large et profonde;  
 Nous qui vivons parmi du passé qui s'effondre  
@@ -705,8 +688,7 @@ Et vous renouvelez ainsi, ma douce aimée,
 Les heures lointaines, de foi et d'espoir embaumées.
 
 Oui, rien n'est plus de ce qui fut le foyer grave  
-Où tout un grand passé fait d'œuvres et d'ouvrages,
-
+Où tout un grand passé fait d'œuvres et d'ouvrages,  
 [p. 56] De labeurs ingénieux et de stricte vertu,  
 De jours, de mois ouvrés par le vouloir têtu  
 D'âmes qui savaient ouvrer le temps en artisanes,  
@@ -733,8 +715,7 @@ Comme il se pratiquait jadis aux Feuillantines
 Pour faire un bon accueil aux nobles visiteurs;  
 C'est le mail entouré d'ormeaux et de tilleuls;  
 C'est le rocher conique et propret d'où l'eau suinte,  
-Le fouillis de buissons dénommé labyrinthe,
-
+Le fouillis de buissons dénommé labyrinthe,  
 [p. 57] Et les alignements militaires des cassis  
 Qui ont l'air d'exercer le solennel office  
 De gardes du palais rangés le long des murs,  
@@ -778,8 +759,7 @@ Qui pointe en moi comme une épée fine et glissante.
 Vous restez là, toujours ailleurs, toujours absente,  
 Toujours pareille à l'énigme que j'ai connue  
 Depuis le soir brumeux où vous êtes venue  
-D'un pays, d'un passé qui sont pour moi mystère
-
+D'un pays, d'un passé qui sont pour moi mystère  
 [p. 60] Et le resteront quand, au logis solitaire,  
 Je ne vous verrai plus écrire et méditer,  
 Car vous serez partie soudain pour les cités  
@@ -801,8 +781,7 @@ Aujourd'hui vous m'avez conduit dans la grand ville
 Issue du lent Escaut favorable aux négoces,  
 Où, parmi les clochers, les tours poussées en force,  
 On voit de sveltes mâts attendre les départs.  
-Vous m'avez promené tout le long des remparts
-
+Vous m'avez promené tout le long des remparts  
 [p. 61] Parmi les docks et les bassins et les cordages.  
 Vous alliez, ruminant de fabuleux voyages  
 Comme en ont fait les gens de Tyr ou de Venise;  
@@ -854,8 +833,7 @@ De tout ce qui, vivant, continue ce qui meurt,
 De tout ce qui n'est pas subit et volontaire —
 
 Mais vous prenez ma main de votre main légère.  
-Là-bas, un beuglement de trompe ou de taureau,
-
+Là-bas, un beuglement de trompe ou de taureau,  
 [p. 63] Puissant et soutenu, se répand sur les eaux,  
 Perçant la brume et s'en allant vers les tourelles.
 
@@ -877,8 +855,7 @@ Il a purgé de colimaçons les feuillages
 Des arbustes fruitiers qui sont rangés, bien sages,  
 Près des chemins bordés de cerfeuil et d'oseille.  
 Ses petits yeux perçants ont inspecté les treilles  
-Qui le long du mur bas crispent leurs doigts menus;
-
+Qui le long du mur bas crispent leurs doigts menus;  
 [p. 68] Il a rogné les rameaux fous et tard venus  
 Qui pompent aux rosiers les trésors de leur sève,  
 Égalisé le sol gras et mou que soulèvent  
@@ -904,8 +881,7 @@ Quand les vendeurs de bœufs et les gros maraîchers
 Parlent avec circonspection devant l'église.  
 Il a pris un panier, n'ayant pas de valise,  
 Chaussé de gros souliers carrés, munis de clous,  
-Puis il a décroché son lourd bâton de houx
-
+Puis il a décroché son lourd bâton de houx  
 [p. 69] Qu'il façonna lui-même et troua de manière  
 A pouvoir le brider d'une étroite lanière.  
 Et comme il voit la tante enfouie dans un roman,  
@@ -931,8 +907,7 @@ Dès que je le voyais, je déchaînais ma course.
 Il marchait d'un bon pas alerte, étant piéton  
 Depuis des temps immémoriaux, et son bâton  
 Posé sur son épaule était coiffé — ô joie  
-Renouvelée toujours! — du grand chapeau de soie
-
+Renouvelée toujours! — du grand chapeau de soie  
 [p. 70] Qu'il avait mis là pour le ménager, sans doute,  
 Et pour avoir le front plus léger sur la route.
 
@@ -980,8 +955,7 @@ car elle était spirite —
 Poudrées, busquées, vous évasant toutes les trois  
 De la taille aux talons grâce aux paniers qui grincent,  
 Dans ce cloître discret et désert de province,  
-Vos ombres m'ont accompagné au promenoir,
-
+Vos ombres m'ont accompagné au promenoir,  
 [p. 74] Et dans le vieux jardin où vous veniez le soir  
 Entendre le jet d'eau qui gloussait en sourdine.
 
@@ -1033,8 +1007,7 @@ Et la cloche a cessé de mêler ses complaintes,
 Qui marquaient les moments de folie ou de crainte,  
 Au doux grésillement du feuillage et des eaux.  
 Plus de joie; la volière a perdu les oiseaux  
-Qu'un oncle voyageur vous rapporta des Iles,
-
+Qu'un oncle voyageur vous rapporta des Iles,  
 [p. 76] L'oncle qui avait vu nager des crocodiles  
 Et qui portait des anneaux d'or sous les oreilles,  
 Et dont la peau tannée par l'air et le soleil  
@@ -1060,8 +1033,7 @@ Et vous jugiez décent de rougir quelque peu.
 
 Sylvie, Monique, Agnès, le moment des adieux  
 Vint par un noir matin de boue et de bruine.  
-On chargea vos coffrets légers sur la berline,
-
+On chargea vos coffrets légers sur la berline,  
 [p. 77] Et vos cartons bourrés de chapeaux et d'écharpes,  
 Et vos cahiers de style et votre grande harpe  
 Et les dessins tracés aux crayons de couleur  
@@ -1087,8 +1059,7 @@ D'estampes, sur les dessins de Tony Johannot.
 Ils s'appelaient Gaspard, Ildefonse ou Renaud;  
 Ils savaient imiter les gestes de Werther.
 
-Leur père avait guillotiné, volé des terres,
-
+Leur père avait guillotiné, volé des terres,  
 [p. 80] Détroussé lestement ses maîtres abattus  
 En prononçant de grands discours sur la Vertu.
 
@@ -1117,8 +1088,7 @@ Ou les crochets dont d'autres lieux sont coutumiers;
 Leurs beaux flancs sont piqués de bouquets de pommiers  
 Dont les ombres bleuies s'arrondissent en dômes  
 Sur les labours cuivrés, les prairies et les chaumes.  
-Et la plaine, à leurs pieds s'étend, puis se redresse
-
+Et la plaine, à leurs pieds s'étend, puis se redresse  
 [p. 84] Avec des ondoîments de Nymphe ou de Faunesse  
 Qui se réveille après un long sommeil égal.
 
@@ -1169,8 +1139,7 @@ Que je vois s'épanouir aux parfums de la messe,
 Dans la pénombre bleue, le monde et ses promesses —  
 Les fleurs des chapiteaux, leurs pampres et leurs grappes,  
 Les œillets délicats brodés sur l'or des chapes  
-Et les rinceaux qui sont des lauriers et des lierres
-
+Et les rinceaux qui sont des lauriers et des lierres  
 [p. 86] Et les rosiers miraculeux sur les verrières  
 Me montrent le secret des courbes végétales.  
 Partout, des animaux de pierre ou de métal  
@@ -1197,8 +1166,7 @@ Le vieux curé qui tend ses bras au firmament,
 Le vieux curé noueux, ridé, solide et torse  
 Semble un tronc revêtu de rameaux et d'écorce —
 
-Et tout ainsi végète et fleurit et verdoie
-
+Et tout ainsi végète et fleurit et verdoie  
 [p. 87] Et s'enracine au sol vénérable où il doit  
 Rejoindre les aïeux qui ont fait cette église.
 
@@ -1280,8 +1248,7 @@ Tout en prenant des airs brutaux de gens d'affaires,
 Me font fuir au passé toujours viril et vert  
 Qui retourne vers nous ses petits yeux narquois.
 
-Le vieux Monsieur vivait aux champs pour être coi
-
+Le vieux Monsieur vivait aux champs pour être coi  
 [p. 94] Et grignoter en paix sa pension de retraite.
 
 Il revient — Ce sont bien sa canne et ses lunettes,  
@@ -1304,8 +1271,7 @@ Et chacun prend plaisir à son charmant parler.
 On étudie. On s'édifie. On se régale.
 
 Sur la pendule on voit parader Annibal,  
-Un Annibal ressemblant à lord Palmerston
-
+Un Annibal ressemblant à lord Palmerston  
 [p. 95] Qui surmonte un coffret que des lauriers festonnent,  
 Et ce guerrier semble priser le visiteur,  
 Car lui-même est mondain, courtois, complimenteur,  
@@ -1354,8 +1320,7 @@ Mais on se moucha fort dans les grands mouchoirs bleus.
 
 Il n'est plus. Le chat blanc, le chien couleur de feu  
 Dont il ne manquait guère à prendre des nouvelles,  
-Bien qu'il n'ait point tenté de les rendre immortels
-
+Bien qu'il n'ait point tenté de les rendre immortels  
 [p. 97] Dans quelque fin poème imité de Parny,  
 Ont aussi glissé hors de mon rêve infini;  
 Et mes pieds les cherchaient vainement sous la table,  
@@ -1374,8 +1339,7 @@ Et qui connaît la théorie et la pratique
 De son métier qu'elle exerce en être moral,  
 Sachant bien qu'elle a des responsabilités.
 
-Ici le temps se laisse avec docilité
-
+Ici le temps se laisse avec docilité  
 [p. 100] Mettre en petits carrés d'émail par les aiguilles;  
 C'est un temps de jardin clos de murs et de grilles,  
 Et ces temps là sont rarement des révoltés.
@@ -1399,8 +1363,7 @@ Tricoter, ravauder, causer, lire un journal,
 Tous les actes des gens qui se tiennent dans la salle,  
 Observent les avis constants de la pendule.  
 On a toujours de la mesure et des scrupules.  
-Quand on s'échauffe un peu en parlant du présent,
-
+Quand on s'échauffe un peu en parlant du présent,  
 [p. 101] On fait scandale. On se rattrape en devisant  
 Avec lenteur de ce qui s'est passé naguère,  
 Et des uhlans qui sont venus pendant la guerre  
@@ -1424,8 +1387,7 @@ Joignant les mains paume à paume afin de prier
 Pour leur salut au ciel ou leur négoce aux Halles,  
 Sont des seigneurs de vie opulente et béate.
 
-Le père, un peu ventru dans sa robe écarlate,
-
+Le père, un peu ventru dans sa robe écarlate,  
 [p. 104] Le teint fleuri, l'œil satisfait, le menton double,  
 Vieux marchand patricien dont les gros vaisseaux roulent  
 Aux flots lointains et qui, autour de son comptoir,  
@@ -1450,8 +1412,7 @@ Des marchands qui sourit dans le ciel et pardonne
 Il la porte bien haut quand luit Noël ou Pâques.
 
 Le soir il lit quelque légende au coin de l'âtre  
-Où siffle et crie le tronc résineux d'un sapin;
-
+Où siffle et crie le tronc résineux d'un sapin;  
 [p. 105] Et Monseigneur le duc lui envierait le vin  
 Qu'il boit dans un gobelet d'or, travail châtié  
 D'orfèvre inimitable et maître en son métier,  
@@ -1477,8 +1438,7 @@ Que l'aîné, pour apprendre à compter, visita.
 Leur mère, comme il lui sied de tenir grand état,  
 Porte un manteau bordé de martre zibeline,  
 Et sa coiffe ajourée est en points de Malines.  
-Elle a de fortes joues et des lèvres charnues,
-
+Elle a de fortes joues et des lèvres charnues,  
 [p. 106] Des yeux bovins, couleur d'étang, jamais émus,  
 Et le teint reposé que l'on trouve aux béguines.  
 On dirait qu'elle est là pour couver des gélines  
@@ -1504,8 +1464,7 @@ S'étouffant presque et levant au ciel, pour mieux voir,
 Leur bec inquisiteur et leurs yeux qui clignotent.  
 Or la plus jeune, au lieu de joindre ses menottes,  
 Tend vers le haut du cadre un rose œillet gantois,  
-Pour attirer les yeux du petit Enfant-Roi,
-
+Pour attirer les yeux du petit Enfant-Roi,  
 [p. 107] Tout nu, blondin, frisé, joufflu, le nez en l'air,  
 Assis sur un genou de la Vierge sa mère,  
 Montrant d'un doigt le ciel à ces humains fragiles  

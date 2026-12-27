@@ -81,9 +81,7 @@ Les affirmations du vieux maréchal sont encore exactes aujourd'hui.
 
 Nous possédons un excellent matériel d'artillerie. L'arme de notre infanterie est comparable aux meilleurs fusils des armées étrangères. Nos approvisionnements de guerre ont été calculés avec une prodigalité qui peut faire négliger les manquements partiels et momentanés signalés parfois sur tel ou tel point du territoire. Notre industrie est outillée pour aider puissamment l'administration militaire en cas de mobilisation. Notre réseau de chemins de fer est organisé de façon à permettre une concentration rapide des troupes. Nos places fortes sont redoutables; elles sont dotées de tout ce qu'il faut pour assurer une défense énergique.
 
-Sans doute l'Allemagne nous distance au point de vue du nombre d'hommes. Sa population de plus de 56 millions d'habitants laisse loin derrière elle nos 39 millions.
-
-[p. 5] Cependant, jusqu'ici, cette différence n'a pas conduit à donner aux effectifs de l'armée allemande une supériorité aussi considérable qu'on pourrait se l'imaginer.
+Sans doute l'Allemagne nous distance au point de vue du nombre d'hommes. Sa population de plus de 56 millions d'habitants laisse loin derrière elle nos 39 millions. [p. 5] Cependant, jusqu'ici, cette différence n'a pas conduit à donner aux effectifs de l'armée allemande une supériorité aussi considérable qu'on pourrait se l'imaginer.
 
 Sur le pied de paix, l'Allemagne entretient en chiffres ronds (non compris les médecins et autres non-combattants) 24.000 officiers et 600.000 sous-officiers et soldats, tandis que la France a sous les drapeaux 24.000 officiers et environ 550.000 sous-officiers et soldats (y compris les troupes coloniales stationnées dans la métropole).
 
@@ -475,9 +473,7 @@ Cependant un de nos professeurs tenait un langage différent. Il n'avait pas l'h
 
 D'ailleurs, on l'écoutait peu; on le tournait généralement en ridicule; on le traitait de prêcheur. C'était lui pourtant qui disait vrai et ceux d'entre nous dans l'esprit desquels il a déposé la graine qui germa plus tard devraient lui en garder un souvenir reconnaissant.
 
-Les forces morales! Elles sont tout à la guerre. Sans elles les plus habiles combinaisons échouent misérablement. Grâce à elles les manœuvres les plus simples comme les plus osées permettent d'aboutir au succès.
-
-[p. 44] Car le soldat n'est pas un automate, bien qu'on ait cherché à le réduire à cet état, dans certaines armées de métier. C'est un être fait de chair et de sang, qui, dans le cours d'une campagne, est appelé à souffrir journellement de la faim, de la soif, de la fatigue, de la maladie, et que la crise de la bataille met en lutte avec l'un des instincts les plus puissants de l'espèce humaine: l'instinct de la conservation.
+Les forces morales! Elles sont tout à la guerre. Sans elles les plus habiles combinaisons échouent misérablement. Grâce à elles les manœuvres les plus simples comme les plus osées permettent d'aboutir au succès. [p. 44] Car le soldat n'est pas un automate, bien qu'on ait cherché à le réduire à cet état, dans certaines armées de métier. C'est un être fait de chair et de sang, qui, dans le cours d'une campagne, est appelé à souffrir journellement de la faim, de la soif, de la fatigue, de la maladie, et que la crise de la bataille met en lutte avec l'un des instincts les plus puissants de l'espèce humaine: l'instinct de la conservation.
 
 Des mobiles vulgaires tels que la crainte du chef, la peur des coups, ne suffisent pas pour l'élever au-dessus de ces misères, pour lui permettre de les traverser sans défaillance. Il n'y a de salut que dans un sentiment profond du devoir, dans un esprit de solidarité, de dévouement et d'abnégation poussé jusqu'à ses dernières limites.
 

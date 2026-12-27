@@ -810,9 +810,7 @@ d'un vaste sourire. La foule rit enchantée. Maxence met
 son chapeau. Et il parle. « Citoyennes, citoyens. Ce n'est
 pas en cassant des vitres, en brisant des grilles, en saccageant quelques ateliers, que nous ferons la Révolution. Non. C'est au contraire par le calme, la maîtrise
 de nous-mêmes que nous arriverons à triompher, parce
-qu'alors nous sommes imprenables et que l'on ne peut
-
-[p. 71] rien nous faire. Voyez ce qui s'est passé à Chalon. Dès
+qu'alors nous sommes imprenables et que l'on ne peut [p. 71] rien nous faire. Voyez ce qui s'est passé à Chalon. Dès
 le lendemain de la grève, on fit l''émeute. Cinquante de
 nos meilleurs camarades sont maintenant en prison.
 Dès le lendemain de l'émeute, on reprit le travail. Vous

@@ -716,9 +716,7 @@ June 11, 1902
 
 My dear president,
 
-For my part I shall be ready, from tomorrow on, to dispose of a little time for whatever is wanted.
-
-[p. 31] I am waiting, then, for you to be so good as to tell me from what date, everything being settled, I shall be able to undertake the transport of the equipment.
+For my part I shall be ready, from tomorrow on, to dispose of a little time for whatever is wanted. [p. 31] I am waiting, then, for you to be so good as to tell me from what date, everything being settled, I shall be able to undertake the transport of the equipment.
 
 Believe me your wholly devoted.
 
@@ -841,9 +839,7 @@ GEORGES COLOMB
 
 No reply!
 
-Notice, I beg you, gentlemen, that we are at June 25 and that the first steps date from May 9, and you will grant me that I was giving proof of a pretty patience, crushed as I was between a committee that wanted to go too fast and the *Cahiers de la Quinzaine,* or rather our landlords, who were not marching at all.
-
-[p. 36] Finally on June 30, still having no news from our landlords, I write, a little irritated:
+Notice, I beg you, gentlemen, that we are at June 25 and that the first steps date from May 9, and you will grant me that I was giving proof of a pretty patience, crushed as I was between a committee that wanted to go too fast and the *Cahiers de la Quinzaine,* or rather our landlords, who were not marching at all. [p. 36] Finally on June 30, still having no news from our landlords, I write, a little irritated:
 
 Paris, June 30, 1902
 
@@ -928,9 +924,7 @@ Let us have done with it! My letter does not bind me, every contract of the kind
 
 Did you take one of these three steps? No! For Boivin himself has only just learned, quite lately, the conditions that bind you to the landlord. Are these little secrecies quite loyal? So that if it had pleased M. Bourgeois to make *without informing us of it* a lease of twenty-five years, my letter bound us to you for that space of time? The absurdity of this consequence destroys the premise of your reasoning.
 
-But let us leave that. What does the interesting passage say of the letter that I wrote to Boivin on the "I don't know the how-manieth"
-
-[p. 41] August 1901? "Péguy is looking for premises. He will find them if the *Journaux pour Tous* consent to pay 150 francs a year. Now if the *Journaux pour Tous* are incapable of finding this sum, the said *Journaux pour Tous* must be put into liquidation."
+But let us leave that. What does the interesting passage say of the letter that I wrote to Boivin on the "I don't know the how-manieth" [p. 41] August 1901? "Péguy is looking for premises. He will find them if the *Journaux pour Tous* consent to pay 150 francs a year. Now if the *Journaux pour Tous* are incapable of finding this sum, the said *Journaux pour Tous* must be put into liquidation."
 
 I shall first observe to you that my letter speaking of 150 francs, it would have been at least polite to ask me whether I consented to pay 250 of them. Now I knew of this unforeseen increase of expense only through Boivin... after the provisional moving-in of the *Journaux pour Tous* into your corridor. This way of acting and this rent higher than the rent consented to, could only confirm us in our intention, already formally expressed, of clearing out as quickly as possible.
 

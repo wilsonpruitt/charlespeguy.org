@@ -216,9 +216,7 @@ Thales, dazzled by the expanse of the sea, imagined that water was the principle
 
 — Pythagoras! the most singular of these Sages, in truth: did he not believe that Number was the supreme reality of the Universe — 4 was just — 7 was sacred — the octave was the perfect chord.
 
-— The heavenly bodies, in turning, gave out a note.
-
-[p. 59] But if no one hears the harmony of the Spheres, it is because their music is continuous.
+— The heavenly bodies, in turning, gave out a note. [p. 59] But if no one hears the harmony of the Spheres, it is because their music is continuous.
 
 — It was he who created, under an austere discipline, that college of scholars which an ignorant brutality dispersed.
 

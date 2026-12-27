@@ -1442,9 +1442,7 @@ soient et quelles que soient les divergences politiques, philosophiques ou autre
 peut arriver des cas où les conséquences de certains conflits
 particuliers entre des fractions bourgeoises ne soient pas
 indifférentes au prolétariat et au parti socialiste au point de
-vue de l'existence et du maintien de certaines conditions
-
-[p. 51] politiques ou sociales utiles à leur développement, telles que
+vue de l'existence et du maintien de certaines conditions [p. 51] politiques ou sociales utiles à leur développement, telles que
 la forme républicaine du gouvernement, la laïcité de l'enseignement et des fonctions publiques, la subordination du
 pouvoir militaire au pouvoir civil, l'égalité légale descitoyens
 sans distinction de races, le droit d'association et de réunion,
@@ -1482,9 +1480,7 @@ invincible, est dans les vœux de tous les socialistes sans
 distinction d'école. Et tout doit être franchement fait pour y
 aboutir.
 
-Mais, précisément parce qu'on le désire, on doit tenir
-
-[p. 52] compte avec prudence des circonstances et conditions particulières à chacune des grandes organisations nationales
+Mais, précisément parce qu'on le désire, on doit tenir [p. 52] compte avec prudence des circonstances et conditions particulières à chacune des grandes organisations nationales
 qui, depuis de longues années, travaillent avec persévérance
 et méthode à constituer le prolétariat français en un parti
 de classe conscient de sa mission historique. Il faut éviter
@@ -1521,9 +1517,7 @@ parti de classe pour la conquête du pouvoir et la socialisation des moyens de p
 
 société collectiviste ou communiste.
 
-Nul journal ne devrait pouvoir être considéré comme organe du parti socialiste qu'à la condition de demeurer sous
-
-[p. 53] le contrôle du Comité Directeur, quant à la marche théorique et politique.
+Nul journal ne devrait pouvoir être considéré comme organe du parti socialiste qu'à la condition de demeurer sous [p. 53] le contrôle du Comité Directeur, quant à la marche théorique et politique.
 Le Comité Directeur devrait avoir pour fonction principale et permanente de préparer méthodiquement la propagande et l'organisation socialiste dans toutes les circonscriptions de France sans aucune exception, avec le concours
 de tous les conférenciers et élus socialistes mis à sa disposition dans leur ensemble.
 Pour copie conforme
@@ -1539,12 +1533,12 @@ votes nominatifs des commissaires; les votes du congrès, indiquant les votes no
 index des matières et un index des orateurs. (1)
 Après le compte rendu de la deuxième séance de la
 troisième journée, mardi 5 décembre, page 210, on doit,
-si l'on veut bien saisir la continuation du débat, inter-
-(1) Société nouvelle de librairie et d'édition, 17, rue Cujas, Paris.
-— Un fort volume in-18 de 502 pages, broché, 4 francs.
+si l'on veut bien saisir la continuation du débat, intercaler [p. 54] quelques documents, qui ne pouvaient figurer au
+*Compte rendu officiel*:
 
-[p. 54] caler quelques documents, qui ne pouvaient figurer au
-Compte rendu officiel: La Petite République datée du jeudi 7 décembre,
+[footnote: (1) Société nouvelle de librairie et d'édition, 17, rue Cujas, Paris. — Un fort volume in-18 de 502 pages, broché, 4 francs.]
+
+*La Petite République* datée du jeudi 7 décembre,
 paraissant la veille mercredi 6, publiait les notes suivantes, rédigées sans doute au dernier moment
 Après l'article de Jaurès:
 
@@ -1572,16 +1566,11 @@ Elle a d'ailleurs soulevé les protestations non seulement
 des Socialistes indépendants, de la Fédération des travailleurs socialistes et du Parti ouvrier socialiste révolutionnaire, mais aussi celle de très nombreux délégués du parti
 ouvrier.
 
-Le citoyen Delory, maire de Lille, le citoyen Delesalle,
-
-adjoint de Lille, et le citoyen Constans, maire de Montluçon,
-
-) M. Alexandre Zévaës avait en fin de séance conduit toute
-
-une expédition à l'assaut de la tribune.
-
-[p. 55] ont demandé que la commission soit saisie de tous les projets: et les nombreux élus du Parti ouvrier dont les noms
+Le citoyen Delory, maire de Lille, le citoyen Delesalle, adjoint de Lille, et le citoyen Constans, maire de Montluçon, [p. 55] ont demandé que la commission soit saisie de tous les projets: et les nombreux élus du Parti ouvrier dont les noms
 suivent se sont associés à cette demande par la protestation ci-après.
+
+[footnote: (1) M. Alexandre Zévaës avait en fin de séance conduit toute une expédition à l'assaut de la tribune.]
+
 Comme on le voit, ceux qui veulent ôter au Congrès le
 sang-froid nécessaire et le précipiter dans les pires aventures jouent un jeu aussi dangereux pour eux-mêmes que
 pour le socialisme.

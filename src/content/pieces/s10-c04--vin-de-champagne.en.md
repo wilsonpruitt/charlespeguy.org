@@ -399,9 +399,7 @@ The sleeves of his shirt rolled up on his brown arms, he sprayed over the ailing
 
 Under the lowered brim of his big straw hat, his blue eyes were aimed higher up the slope at Posier, who was also sulfating his four arpents with his wife and two workers: four white dots in the green tuft. The work done could be seen behind them by the verdigris color of the foliage over the sulfated space. They walked in the fresh green of the plants without copper, before them. Spots of rust speckled the places where the mildew would no longer let go. Minouflet clicked his tongue and winked, for fewer scorched leaves marked his own property and he did not like Posier, a republican.
 
-Minouflet, his tank empty, made for the road where, on his two-wheeled cart, there was heating in the sun the cask of mixture made with three pounds of sulfate, a pound and a half of fat lime and a hundred liters of water.
-
-[p. 42] But he put down the sprayer harnessed to his shoulders and sat. His wife was bringing the four o'clock crust. She set out bread, salt pork, a small keg of pink wine and held out her jute apron to Minouflet, who wiped his hands green with copper, then sliced with his pointed knife the two-pound loaf baked in a crescent.
+Minouflet, his tank empty, made for the road where, on his two-wheeled cart, there was heating in the sun the cask of mixture made with three pounds of sulfate, a pound and a half of fat lime and a hundred liters of water. [p. 42] But he put down the sprayer harnessed to his shoulders and sat. His wife was bringing the four o'clock crust. She set out bread, salt pork, a small keg of pink wine and held out her jute apron to Minouflet, who wiped his hands green with copper, then sliced with his pointed knife the two-pound loaf baked in a crescent.
 
 Seated at the edge of the vineyard, they ate slowly, their backs against the grass of the bank. Her legs folded under the skirt stretched by the raising of her knees, she bent her little round head with its sunburned cheeks; he stretched out his own in the chalk road hollowed by two white ruts. He widened the gape of his shirt, open like a valley upon a forest of black hair.
 
@@ -1349,9 +1347,7 @@ This craftiness confounded his judgment. It was not mathematical, homologated, b
 
 M. Alphonse Sirop lisped commonplaces:
 
-"The big forwarding agents are based at Boulogne and attract the traffic there. The port of Calais has no future.
-
-[p. 100] It is silting up. When Boulogne has finished its deep-water basin, it will compete with Antwerp by loading for America. The Hamburg liners already take on passengers there by transshipment.
+"The big forwarding agents are based at Boulogne and attract the traffic there. The port of Calais has no future. [p. 100] It is silting up. When Boulogne has finished its deep-water basin, it will compete with Antwerp by loading for America. The Hamburg liners already take on passengers there by transshipment.
 
 "We can relieve Boulogne only by stepping over the forwarding agents for the transport of champagnes and fruit in direct traffic.
 
@@ -1467,9 +1463,7 @@ The conductor, who had a share in the takings, yelped out the route and touted f
 
 The newspaper sellers cried "Papers!" The orderly traffic rolled with a dull sound on the wooden paving. Along the sidewalks, the crowd of people expected on the hour went quickly, past the rows of shops already decked out: in the windows of the "tobacconists" rose architectures of cigars and blond tobacco; in the windows full of "cakes" of the "Tea-Rooms," the black currants fly-specked the whiteness of the heavy doughs.
 
-The varnished bars, nickel and mirrors, made one cold.
-
-[p. 108] On the top-deck benches of the omnibuses, placed facing forward, the clerks on their way to the city marked, by the collar and the pipe, the regularity of their social position.
+The varnished bars, nickel and mirrors, made one cold. [p. 108] On the top-deck benches of the omnibuses, placed facing forward, the clerks on their way to the city marked, by the collar and the pipe, the regularity of their social position.
 
 To wear linen and not to lack tobacco distinguished one from the needy man in frock coat and bowler hat, but a scarf at his neck and nothing at his lips.
 

@@ -213,9 +213,7 @@ Thalès, ébloui par l'étendue de la mer, s'imagina que l'eau était le princip
 
 — Pythagore! le plus singulier de ces Sages, en vérité: ne croyait-il pas que le Nombre était la réalité suprême de l'Univers — 4 fut juste — 7 fut sacré — l'octave fut l'accord parfait.
 
-— Les astres, en tournant, donnaient une note.
-
-[p. 59] Mais si personne n'entend l'harmonie des Sphères, c'est que leur musique est continue.
+— Les astres, en tournant, donnaient une note. [p. 59] Mais si personne n'entend l'harmonie des Sphères, c'est que leur musique est continue.
 
 — Ce fut lui qui créa, sous une discipline austère, ce collège de savants qu'une brutalité ignorante dispersa.
 

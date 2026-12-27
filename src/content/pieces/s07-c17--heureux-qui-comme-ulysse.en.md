@@ -1774,9 +1774,7 @@ Then in the fury of his embarrassment and his pity, he cried:
 
 She nodded her head, stunned by the blow, drew breath several times, then, in a distant, gliding, veiled voice:
 
-— If I have done you harm... now we are quits...
-
-[p. 87] I who was trembling... at being driven out... That was less hard...
+— If I have done you harm... now we are quits... [p. 87] I who was trembling... at being driven out... That was less hard...
 
 The voice grew weaker still:
 

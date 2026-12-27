@@ -394,9 +394,7 @@ Les manches de sa chemise retroussées sur ses bras bruns, il vaporisait sur les
 
 Sous le bord baissé de son grand chapeau de paille, ses yeux bleus visaient plus haut sur la côte Posier, qui sulfatait aussi ses quatre arpents avec sa femme et deux ouvriers: quatre points blancs dans la touffe verte. L'ouvrage fait se voyait derrière eux à la couleur du feuillage vert-de-gris sur l'espace sulfaté. Ils marchaient dans le vert frais des plants sans cuivre, devant eux. Des taches de rouille plumetaient les endroits où le mildiou ne lâchait plus. Minouflet claquait sa langue en clignant de l'œil, car moins de feuilles grillées marquaient son bien et il n'aimait pas Posier, un républicain.
 
-Minouflet, son réservoir vide, gagnait le chemin où, sur sa charrette à deux roues, chauffait au soleil le tonneau de bouillie fabriquée avec trois livres de sulfate, une livre et demie de chaux grasse et cent litres d'eau.
-
-[p. 42] Mais il mit bas le vaporisateur harnaché à ses épaules et s'assit. Sa femme apportait la croûte de quatre heures. Elle posa du pain, du salé, un barillet de vin rose et tendit son tablier de jute à Minouflet qui torcha ses mains verdies de cuivre, puis trancha de son couteau pointu le pain de deux livres cuit en croissant.
+Minouflet, son réservoir vide, gagnait le chemin où, sur sa charrette à deux roues, chauffait au soleil le tonneau de bouillie fabriquée avec trois livres de sulfate, une livre et demie de chaux grasse et cent litres d'eau. [p. 42] Mais il mit bas le vaporisateur harnaché à ses épaules et s'assit. Sa femme apportait la croûte de quatre heures. Elle posa du pain, du salé, un barillet de vin rose et tendit son tablier de jute à Minouflet qui torcha ses mains verdies de cuivre, puis trancha de son couteau pointu le pain de deux livres cuit en croissant.
 
 Assis au bord du vignoble, ils mangeaient lentement, le dos contre l'herbe du talus. Les jambes repliées sous la jupe tendue par le haussement des genoux, elle penchait sa petite tête ronde aux joues hâlées; lui allongeait les siennes dans le chemin de craie creusé de deux ornières blanches. Il élargissait le bâillement de sa chemise ouverte comme une vallée sur une forêt de poils noirs.
 
@@ -1344,9 +1342,7 @@ Cette roublardise confondait son jugement. Elle n'était point mathématique, ho
 
 M. Alphonse Sirop zézaya des lieux communs:
 
-« Les gros transitaires se tiennent à Boulogne et y attirent le trafic. Le port de Calais n'a pas d'avenir.
-
-[p. 100] Il s'ensable. Quand Boulogne aura achevé son bassin en eau profonde, elle fera concurrence à Anvers en chargeant pour l'Amérique. Les paquebots de Hambourg y prennent déjà les passagers par transbordement.
+« Les gros transitaires se tiennent à Boulogne et y attirent le trafic. Le port de Calais n'a pas d'avenir. [p. 100] Il s'ensable. Quand Boulogne aura achevé son bassin en eau profonde, elle fera concurrence à Anvers en chargeant pour l'Amérique. Les paquebots de Hambourg y prennent déjà les passagers par transbordement.
 
 « Nous ne pouvons soulager Boulogne qu'en enjambant les transitaires pour le transport des champagnes et des fruits en trafic direct.
 
@@ -1462,9 +1458,7 @@ Le conducteur, intéressé à la recette, glapissait l'itinéraire et racolait l
 
 Les porteurs de journaux criaient « Papers! » Le trafic ordonné roulait sourdement sur le pavé de bois. Au long des trottoirs, la foule des gens attendus à l'heure allait vite, devant les rangées de boutiques déjà parées: dans les vitrines des « tobacconists » montaient des architectures de cigares et de tabac blond; aux devantures pleines de « cakes » des « Tea-Rooms », les raisins de Corinthe noirs piquaient de mouches la blancheur des pâtes lourdes.
 
-Les bars vernis, nickels et glaces, donnaient froid.
-
-[p. 108] Sur les bancs d'impériale des omnibus placés face à la marche, les employés en route vers la cité marquaient, par le faux-col et la pipe, la régularité de leur position sociale.
+Les bars vernis, nickels et glaces, donnaient froid. [p. 108] Sur les bancs d'impériale des omnibus placés face à la marche, les employés en route vers la cité marquaient, par le faux-col et la pipe, la régularité de leur position sociale.
 
 Porter du linge et ne pas manquer de tabac distinguait du besogneux en redingote et chapeau melon, mais un foulard au cou et rien aux lèvres.
 

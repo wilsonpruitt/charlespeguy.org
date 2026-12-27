@@ -28,7 +28,9 @@ Our subscribers will be happy to find here the new preface that Romain Rolland h
 
 On 20 Ventôse, Year II (March 10, 1794), the Committee of Public Safety decided:
 
-"1° That the Théâtre Français would be devoted solely to the performances given by and for the people, at certain times of each month; [p. XVI] "2° That the building would be adorned, on the outside, with the following inscription: Theater of the People, and that the societies of artists established in the various theaters of Paris would be put in requisition by turns for the performances, which were to be given three times per décade."
+"1° That the Théâtre Français would be devoted solely to the performances given by and for the people, at certain times of each month;
+
+[p. XVI] "2° That the building would be adorned, on the outside, with the following inscription: Theater of the People, and that the societies of artists established in the various theaters of Paris would be put in requisition by turns for the performances, which were to be given three times per décade."
 
 On the following 27 Floréal (May 16, 1794), the Committee of Public Safety called upon the poets "to celebrate the principal events of the French Revolution, to compose republican dramatic pieces, to transmit to posterity the great epochs of the regeneration of the French, to give to history the firm character that befits the annals of a great people conquering its liberty, attacked by all the tyrants of Europe."
 

@@ -299,7 +299,7 @@ The desire comes to him to leave this city: the beauty of Aquila is praised to h
 >
 > Alas, why am I not shadow and darkness! How I would drink at the breasts of light!
 >
-> ... [p. 46] But I live in my own light, I drink the flames that escape from me!
+> [p. 46] ... But I live in my own light, I drink the flames that escape from me!
 
 *Thus Spoke Zarathustra, a book for all and for none*, appeared at last, in the first days of June.
 

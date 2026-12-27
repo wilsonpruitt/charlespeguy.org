@@ -17,9 +17,7 @@ Robert Dreyfus. — La vie et les prophéties da comte de Gobineau. — Je suis 
 
 Vient donc de paraître, chez Galmann Lévy, éditeurs, et en vente, seul en vente, à la librairie des cahiers :
 
-Robert Dreyfus. — La vie et les prophéties du
-
-[p. 304] comte de Gobineau, — un volume in-i8 de VIII + 344
+Robert Dreyfus. — La vie et les prophéties du [p. 304] comte de Gobineau, — un volume in-i8 de VIII + 344
 
 pages, avec le portrait du comte de Gobineau
 

@@ -584,9 +584,7 @@ Vivans, dégrisé, entraîna Montcharmin hors de la salle.
 
 — C'est vrai? Nous avons été battus?
 
-— Écrasés! tu veux dire... On ne s'attendait pas
-
-[p. 46] à la bataille... Une reconnaissance venait de rentrer, n'avait rien vu... L'ennemi est sorti des bois. On dit qu'un bataillon de turcos a résisté pendant cinq heures contre une armée...
+— Écrasés! tu veux dire... On ne s'attendait pas [p. 46] à la bataille... Une reconnaissance venait de rentrer, n'avait rien vu... L'ennemi est sorti des bois. On dit qu'un bataillon de turcos a résisté pendant cinq heures contre une armée...
 
 — Est-ce possible... Est-ce possible... répétait tout haut Vivans, planté dans la cour au milieu des poules qui caquetaient. Il alla chercher sa jument à l'écurie.
 

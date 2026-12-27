@@ -164,8 +164,7 @@ De maudire en lui-même, en toute son engeance,
 Devant le deuil présent dont il est un auteur  
 Celui qui nous priva de notre protecteur!  
 Tristan de Loonois, baron de Cornouailles!  
-Toi qui par ton triomphe insolent nous fouailles
-
+Toi qui par ton triomphe insolent nous fouailles  
 [p. 6] De honte et de douleur dans le jour et la nuit,  
 Reçois aux bords lointains la parole qui nuit!  
 Je ne te connais point; mais tes traits, ta stature,  
@@ -532,8 +531,7 @@ Tu brandis ton triomphe au ciel comme un rameau!
 
 LE CHEVALIER  
 Voici bien le palais où vit Iseut la belle,  
-Où s'inclinant jadis, très douce au mal rebelle,
-
+Où s'inclinant jadis, très douce au mal rebelle,  
 [p. 20] Elle versa le baume et guérit promptement  
 Le harpeur apporté par le souple élément!  
 Voici le vieux décor, les grimaces des pierres,  
@@ -586,8 +584,7 @@ Quel serait-il sinon un manieur de l'acier?
 Quand ma harpe sur mer berçait ma songerie  
 Je sortais d'un combat, non d'une jonglerie,  
 Vainqueur, blessé pourtant! J'avais dû sur les flots  
-Me hasarder en un esquif sans matelots,
-
+Me hasarder en un esquif sans matelots,  
 [p. 22] Sans rames et sans voile en sa courte carène;  
 Car telle de mon corps était l'âpre gangrène  
 Que tous, en approchant de moi dans le manoir,  
@@ -670,8 +667,7 @@ De tes succès sur nous serve et pâle témoin!
 
 TRISTAN  
 Non pas, fille de roi! Mais l'alerte hirondelle,  
-De paix et d'amitié messagère fidèle,
-
+De paix et d'amitié messagère fidèle,  
 [p. 25] Dans la haute demeure, au bourg de Tintagel,  
 A porté dans son bec, lors du dernier dégel,  
 Un cheveu tout pareil à ceux de votre tresse;  
@@ -727,8 +723,7 @@ Les Irlandais mandés par le son de la trompe,
 Dont les éclats joyeux, selon l'antique loi,  
 Vont à tous nos sujets annoncer votre exploit.  
 Dans la salle où le trône ouvre son blanc calice  
-Le haillon miséreux se mêle à la pelisse,
-
+Le haillon miséreux se mêle à la pelisse,  
 [p. 27] Et le maître, siégeant sur l'hermine du lit,  
 Pour que tous soient témoins du serment accompli,  
 Exige que sa fille au milieu d'eux paraisse  
@@ -1459,8 +1454,7 @@ Et voici qu'avec elle est entré dans ma tour
 Des grands bonheurs humains l'habituel retour:  
 Quelque désir obscur de plus qui se lamente,  
 Et l'appréhension que la volupté mente.  
-Déjà je sens trop bien que son front soucieux
-
+Déjà je sens trop bien que son front soucieux  
 [p. 60] N'a pas d'amour pour moi sous ses cheveux soyeux  
 Et qu'à des volontés paternelles soumise,  
 Dans sa vertu plus sombre encor que la Tamise,  
@@ -1543,8 +1537,7 @@ Et l'amour pur, l'amour tout seul, point d'amertume.
 Mais chaque chose peut tenir en soi le mal:  
 L'herbe cache un poison souvent à l'animal,  
 Le beau miel des ferments aigres, l'eau de la boue;  
-Dans la corolle la pourriture se joue
-
+Dans la corolle la pourriture se joue  
 [p. 63] Sous les gouttes d'argent dont la nuit la lavait  
 Et pique de gros points jaunes sur son duvet.  
 Enfin poison, ferment, fange, place moisie,  
@@ -1572,8 +1565,7 @@ De votre intimité trop farouche le porche
 Et porter, pour vous-même, en vous, quelques rayons  
 Dont vous avez besoin, très grand besoin. Voyons:  
 Vous êtes furieux. Et pourquoi? L'insolence  
-Est forte (n'est-ce pas?) d'étaler sa vaillance
-
+Est forte (n'est-ce pas?) d'étaler sa vaillance  
 [p. 64] Trop ostensiblement et tapageusement  
 Devant l'objet promis au royal sacrement.  
 Eh, sans doute, à travers plus d'une rude phase  
@@ -1601,8 +1593,7 @@ Les a bercés longtemps sous la tente aux cent plis,
 Presque seuls au milieu d'une foule asservie,  
 Et pouvant par instants se croire seuls en vie!  
 Bien des jours sont nés pour eux seuls à l'horizon,  
-Pour eux seuls bien des soirs de la blonde saison;
-
+Pour eux seuls bien des soirs de la blonde saison;  
 [p. 65] Et, sans être moins purs, l'un vers l'autre ils pouvaient  
 Incliner longuement leurs âmes qui rêvaient!  
 Mais non! Cela n'est point! Aucun n'a murmuré  
@@ -1658,8 +1649,7 @@ MARC, seul
 Démon!  
 Quoi! disparu déjà sans que pour son sermon  
 Accusateur, ma main le châtie et l'abatte!  
-Car il accusait! Et si ma crédule hâte
-
+Car il accusait! Et si ma crédule hâte  
 [p. 67] L'écoutait, je devrais, caché sur ces gradins,  
 De mon noble manoir surveiller les jardins;  
 Épier, qui? Le plus proche d'entre mes proches:  
@@ -2084,8 +2074,7 @@ Est bien rompu, qui nous enchaînait, et votre acte
 Impitoyable, ô roi! Terre! Terre où mon pié  
 Aimait à se poser, à qui je m'étais fié;  
 Château qui vis longtemps, sans qu'un chagrin me naisse,  
-Dans sa gloire et sa paix s'écouler ma jeunesse,
-
+Dans sa gloire et sa paix s'écouler ma jeunesse,  
 [p. 83] Est-il vrai que, banni de vos sites chéris,  
 Je doive... Ah! pas encore! Et vous, ô vieux troncs gris,  
 Pins nobles, arbres lourds de fruits, jeunes arbustes,  
@@ -2168,8 +2157,7 @@ La terre éclate et luit comme un casque gemmé!
 Tristan, des moissonneurs la lointaine famille,  
 Autour des épis roux, promis à la faucille,  
 Fête en ce même jour le plein des renouveaux;  
-Mais nous, si seuls et loin de tous par monts et vaux
-
+Mais nous, si seuls et loin de tous par monts et vaux  
 [p. 90] Nous célébrons tout bas les choses maternelles  
 De resplendir ainsi que nous pour nos prunelles.
 
@@ -2381,8 +2369,7 @@ Loin de mes chères nuits s'exerçât leur babil
 Car du savoir complet voulant gagner la palme  
 J'exigeais près de moi non l'honneur mais du calme.  
 Vous me demanderez dans quel but, à présent,  
-Sans réclamer de vous ni bienfait ni présent,
-
+Sans réclamer de vous ni bienfait ni présent,  
 [p. 98] Vers leur pur nid d'amour qu'enclôt la forêt vierge,  
 De mon œil conducteur je vous prête le cierge?  
 Regardez cette grotte: elle est, loin des cités,  
@@ -2638,8 +2625,7 @@ Leurs cœurs s'ouvrent au bien comme le ciel des fables!
 
 TRISTAN  
 Le magicien puissant qui fit pour nous si beaux  
-L'humble lit forestier sur la mousse en lambeaux,
-
+L'humble lit forestier sur la mousse en lambeaux,  
 [p. 107] A travers l'inconnu la fuite périlleuse,  
 La halte peu certaine au creux de quelque yeuse,  
 Un long hiver chargé de glace et de frimas,  
@@ -2720,8 +2706,7 @@ Couler le sang du corps qu'avec bonheur je presse!
 La mort! La mort! Oui, oui! Notre premier baiser  
 Sous son aile, déjà qui venait nous toiser,  
 S'entrecoupa du cri dont l'homme la défie;  
-Mais, certe, c'est moi seul que ce cri sacrifie,
-
+Mais, certe, c'est moi seul que ce cri sacrifie,  
 [p. 110] Et je demeure prêt à la laisser férir  
 Sur moi tout seul mais non à te laisser périr!  
 Quitte-moi s'il le veut! Quitte-moi. Je fus lâche  
@@ -2776,8 +2761,7 @@ TRISTAN
 Je n'opposerai point, pour que son poids s'allège,  
 A ma douleur sacrée un oubli sacrilège;  
 Mais je veux pour moi seul, toujours sombre et blessé,  
-Le chagrin qui s'éveille en songeant au passé,
-
+Le chagrin qui s'éveille en songeant au passé,  
 [p. 112] Je veux pleurer moi seul sur la douceur ravie,  
 Trop heureux de pouvoir t'emporter par la vie,  
 Où toute chose, hélas! se disperse et se fond,  
@@ -3468,8 +3452,7 @@ Iseut, vous rayonnez dans l'orgueil de l'empire,
 Et me voici tout seul, hélas! tel que j'étais  
 Au temps de votre quête et lorsque je doutais  
 D'être jamais aimé! Chère, l'amour se prouve  
-Par l'impossible et certe! un homme se retrouve,
-
+Par l'impossible et certe! un homme se retrouve,  
 [p. 143] Surtout quand il a nom Tristan. Or il fallait  
 Me chercher en tous lieux! Partout où l'on allait  
 On savait que j'avais passé; toute la terre  
@@ -3736,8 +3719,7 @@ D'abord le grand saphir liquide qui rougeoie;
 Puis le verger fécond, tous les soirs enchanté,  
 Où s'évanouissait le château redouté;  
 Enfin, la forêt vierge, où l'étroite fossure  
-S'enchantait des chansons que l'été plein susurre;
-
+S'enchantait des chansons que l'été plein susurre;  
 [p. 153] Et toujours nous sentions des choses approuvé  
 Le principe jadis en elles conservé  
 Et dont le sort, meilleur que les hommes ne croient,  

@@ -169,8 +169,7 @@ Of cursing in himself, in all his brood,
 Before the present mourning of which he is an author,  
 The man who deprived us of our protector!  
 Tristan of Loonois, baron of Cornwall!  
-You who by your insolent triumph lash us
-
+You who by your insolent triumph lash us  
 [p. 6] With shame and with sorrow in the day and the night,  
 Receive on far-off shores the word that harms!  
 I do not know you; but your features, your stature,  
@@ -537,8 +536,7 @@ You brandish your triumph to heaven like a branch!
 
 THE KNIGHT  
 Here indeed is the palace where Iseut the fair lives,  
-Where bending down of old, most gentle to the stubborn ill,
-
+Where bending down of old, most gentle to the stubborn ill,  
 [p. 20] She poured the balm and promptly healed  
 The harper brought by the supple element!  
 Here is the old setting, the grimaces of the stones,  
@@ -591,8 +589,7 @@ What would he be if not a wielder of steel?
 When my harp upon the sea lulled my dreaming  
 I was coming from a combat, not from a minstrel's show,  
 Victor, yet wounded! I had had to venture  
-Upon the waves in a skiff without sailors,
-
+Upon the waves in a skiff without sailors,  
 [p. 22] Without oars and without sail in its short hull;  
 For such was the harsh gangrene of my body  
 That all, in coming near me in the manor,  
@@ -675,8 +672,7 @@ Serf and pale witness of your successes over us!
 
 TRISTAN  
 Not so, king's daughter! But the nimble swallow,  
-Faithful messenger of peace and friendship,
-
+Faithful messenger of peace and friendship,  
 [p. 25] Into the high dwelling, in the town of Tintagel,  
 Carried in its beak, at the time of the last thaw,  
 A hair quite like those of your tress;  
@@ -732,8 +728,7 @@ The Irish summoned by the sound of the trumpet,
 Whose joyous peals, according to the ancient law,  
 Go to announce your exploit to all our subjects.  
 In the hall where the throne opens its white calyx  
-The rag of poverty mingles with the pelisse,
-
+The rag of poverty mingles with the pelisse,  
 [p. 27] And the master, seated upon the ermine of the couch,  
 That all may be witnesses of the oath fulfilled,  
 Requires that his daughter appear in their midst  
@@ -1464,8 +1459,7 @@ And behold, with her there entered into my tower
 The habitual return of great human happinesses:  
 Some obscure desire the more that laments,  
 And the apprehension that voluptuousness may lie.  
-Already I feel too well that her careworn brow
-
+Already I feel too well that her careworn brow  
 [p. 60] Has no love for me beneath its silken hair  
 And that, submissive to a father's will,  
 In her virtue more somber still than the Thames,  
@@ -1548,8 +1542,7 @@ And pure love, love all alone, no bitterness.
 But each thing can hold the evil within itself:  
 The grass often hides a poison from the animal,  
 The fine honey sour ferments, the water mud;  
-In the corolla rottenness disports itself
-
+In the corolla rottenness disports itself  
 [p. 63] Beneath the silver drops with which the night was washing it  
 And pricks with great yellow spots its down.  
 In short poison, ferment, mire, moldered place,  
@@ -1577,8 +1570,7 @@ The porch of your too fierce intimacy
 And carry, for yourself, into you, a few rays  
 Of which you have need, very great need. Let us see:  
 You are furious. And why? The insolence  
-Is strong (is it not?) of displaying one's valor
-
+Is strong (is it not?) of displaying one's valor  
 [p. 64] Too ostentatiously and boisterously  
 Before the object promised to the royal sacrament.  
 Eh, no doubt, through more than one rough phase  
@@ -1606,8 +1598,7 @@ Rocked them long beneath the tent of a hundred folds,
 Almost alone in the midst of a subject throng,  
 And able at moments to believe themselves alone alive!  
 Many days were born for them alone on the horizon,  
-For them alone many evenings of the golden season;
-
+For them alone many evenings of the golden season;  
 [p. 65] And, without being less pure, one toward the other they could  
 Lengthily incline their souls that dreamed!  
 But no! It is not so! Neither one murmured  
@@ -1663,8 +1654,7 @@ MARC, alone
 Demon!  
 What! vanished already without my hand, for his accusing  
 Sermon, chastising him and striking him down!  
-For he was accusing! And if my credulous haste
-
+For he was accusing! And if my credulous haste  
 [p. 67] Listened to him, I should have to, hidden upon these steps,  
 Keep watch over the gardens of my noble manor;  
 Spy upon, whom? The nearest among my near ones:  
@@ -2089,8 +2079,7 @@ Is broken indeed, that bound us, and your act
 Pitiless, O king! Land! Land where my foot  
 Loved to rest, in whom I had trusted;  
 Castle that for a long time saw, without a sorrow being born to me,  
-In its glory and its peace my youth flow by,
-
+In its glory and its peace my youth flow by,  
 [p. 83] Is it true that, banished from your cherished places,  
 I must... Ah! not yet! And you, O old gray trunks,  
 Noble pines, trees heavy with fruit, young shrubs,  
@@ -2173,8 +2162,7 @@ The earth bursts forth and gleams like a jeweled helmet!
 Tristan, the distant family of the harvesters,  
 Around the russet ears, promised to the sickle,  
 Celebrates on this same day the fullness of the year's renewals;  
-But we, so alone and far from all, over hill and dale,
-
+But we, so alone and far from all, over hill and dale,  
 [p. 90] We celebrate in a whisper the maternal things  
 For being resplendent, as we are, for our eyes.
 
@@ -2386,8 +2374,7 @@ Far from my dear nights, their prattle was exercised
 For, wishing to win the palm of complete knowledge,  
 I required near me not honor but calm.  
 You will ask me to what end, at present,  
-Without claiming from you either favor or gift,
-
+Without claiming from you either favor or gift,  
 [p. 98] Toward their pure nest of love enclosed by the virgin forest,  
 I lend you the taper of my guiding eye?  
 Look at this grotto: it is, far from the cities,  
@@ -2643,8 +2630,7 @@ Their hearts open to the good like the sky of the fables!
 
 TRISTAN  
 The mighty magician who made so beautiful for us  
-The humble forest bed upon the tattered moss,
-
+The humble forest bed upon the tattered moss,  
 [p. 107] The perilous flight across the unknown,  
 The uncertain halt in the hollow of some holm oak,  
 A long winter laden with ice and hoarfrost,  
@@ -2725,8 +2711,7 @@ The blood of the body that I press with happiness!
 Death! Death! Yes, yes! Our first kiss  
 Beneath its wing, which already came to eye us,  
 Was broken by the cry with which man defies it;  
-But, surely, it is I alone whom that cry sacrifices,
-
+But, surely, it is I alone whom that cry sacrifices,  
 [p. 110] And I remain ready to let it strike  
 On me all alone but not to let you perish!  
 Leave me if he wills it! Leave me. I was cowardly  
@@ -2781,8 +2766,7 @@ TRISTAN
 I will not oppose, that its weight may be lightened,  
 To my sacred sorrow a sacrilegious forgetting;  
 But I want for myself alone, always somber and wounded,  
-The grief that wakes in thinking of the past,
-
+The grief that wakes in thinking of the past,  
 [p. 112] I want to weep, I alone, over the sweetness ravished,  
 Too happy to be able to carry you away through life,  
 Where every thing, alas! scatters and melts,  
@@ -3473,8 +3457,7 @@ Iseut, you are radiant in the pride of empire,
 And here am I all alone, alas! such as I was  
 In the time of your quest and when I doubted  
 Of ever being loved! Dear one, love is proved  
-By the impossible and certainly! a man can be found again,
-
+By the impossible and certainly! a man can be found again,  
 [p. 143] Above all when his name is Tristan. Now you ought  
 To have sought me in all places! Wherever one went  
 One knew that I had passed; all the earth  
@@ -3741,8 +3724,7 @@ First the great liquid sapphire that glows red;
 Then the fertile orchard, every evening enchanted,  
 Where the dreaded castle would vanish;  
 Finally, the virgin forest, where the narrow fossure  
-Took enchantment from the songs that full summer murmurs;
-
+Took enchantment from the songs that full summer murmurs;  
 [p. 153] And always we felt to be approved by things  
 The principle once preserved in them  
 And whose lot, better than men believe,  

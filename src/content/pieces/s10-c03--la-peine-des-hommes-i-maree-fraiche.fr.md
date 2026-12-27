@@ -124,9 +124,7 @@ Plus heureux, les chauffeurs ont des repos de six heures et ne montent sur le po
 
 L'équipage y reparaît, à la fantaisie du maître, aussitôt le filet lourd, et souvent y mange à la fureur du temps. La rude vie de ces hommes assure la richesse de la ville marchande de marée; ils déchargent des fortunes.
 
-D'un bout à l'autre du quai assiégé de bateaux, la marée touchait terre. Au bord, les hommes halaient à la corde, comme du fond d'un puits, les paniers pleins.
-
-[p. 23] Sur les planchers gluants, les matelots marchaient à pleines bottes parmi le poisson mêlé de glace souillée. Les mousses abrités par un tablier de toile raidi en cuirasse, s'enduisaient d'écailles jusqu'aux yeux en barbotant dans la marchandise.
+D'un bout à l'autre du quai assiégé de bateaux, la marée touchait terre. Au bord, les hommes halaient à la corde, comme du fond d'un puits, les paniers pleins. [p. 23] Sur les planchers gluants, les matelots marchaient à pleines bottes parmi le poisson mêlé de glace souillée. Les mousses abrités par un tablier de toile raidi en cuirasse, s'enduisaient d'écailles jusqu'aux yeux en barbotant dans la marchandise.
 
 Ils triaient, à la volée, les espèces par tas: les soles mi-parties, collées par deux, blanc sur blanc; les luxueux turbots d'une largeur d'éventail; les raies visqueuses aux piqûres sournoises; les barbues en fer de lance; les grands congres à peau fine; puis la racaille des chiens de mer: du poisson de pauvre; et toutes les mystérieuses bêtes de l'eau profonde, raflées par la course du chalut.
 

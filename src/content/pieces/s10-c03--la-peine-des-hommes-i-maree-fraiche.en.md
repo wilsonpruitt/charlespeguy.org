@@ -129,9 +129,7 @@ More fortunate, the stokers have rests of six hours and come up on deck only to 
 
 The crew reappears there, at the master's fancy, as soon as the net is heavy, and often eats there in the fury of the weather. The rough life of these men assures the wealth of the town that trades in fish; they unload fortunes.
 
-From one end to the other of the quay besieged by boats, the catch was touching land. At the edge, the men were hauling up by rope, as from the bottom of a well, the full baskets.
-
-[p. 23] On the slimy planks, the sailors walked in their boots right through the fish mixed with dirtied ice. The ship's boys, sheltered by a canvas apron stiffened into a breastplate, coated themselves with scales up to the eyes as they dabbled in the merchandise.
+From one end to the other of the quay besieged by boats, the catch was touching land. At the edge, the men were hauling up by rope, as from the bottom of a well, the full baskets. [p. 23] On the slimy planks, the sailors walked in their boots right through the fish mixed with dirtied ice. The ship's boys, sheltered by a canvas apron stiffened into a breastplate, coated themselves with scales up to the eyes as they dabbled in the merchandise.
 
 They sorted, on the fly, the species into heaps: the two-colored soles, stuck together in pairs, white on white; the luxurious turbots, broad as a fan; the viscous skates with their treacherous stings; the brills shaped like lance heads; the big congers with their fine skin; then the riffraff of the dogfish: poor man's fish; and all the mysterious beasts of the deep water, swept up by the course of the trawl.
 

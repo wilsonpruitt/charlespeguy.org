@@ -40,8 +40,7 @@ Is joined to the wholesome, frank smell of the family
 Cupboard, scents of fruit, of fresh linen,  
 Scents nourished with sober and unaffected virtue.  
 Simple hearts, they kept in their affable wisdom  
-A sweet outmoded air of proverb and of fable,
-
+A sweet outmoded air of proverb and of fable,  
 [p. 12] And, speaking gladly of their young seasons,  
 They blessed the vanished autumn evening  
 When, the lord of the place putting his wine in cask,  
@@ -66,8 +65,7 @@ I hear the creak of the bending osier of the baskets...
 O charm of the past that escapes in the evening,  
 And prowls, and makes the leaves of the garden walks crackle!  
 A pebble under footsteps has rolled; the watering can  
-Resounds invisible in the flagstoned cisterns;
-
+Resounds invisible in the flagstoned cisterns;  
 [p. 13] The fountain wakes; a voice, that one would say  
 Had come from the depths of time, strikes up an arietta,  
 And in the old basin all a-shiver there crumbles  
@@ -109,8 +107,7 @@ The incense smokes, and here live again, in a scent
 Of high mass and of warm wax dripping,  
 The credulous midnights and my ecstasy, entire.  
 Mother, I hear your voice singing, and it is sweet to me,  
-Nestled against your skirt, and good, my knees
-
+Nestled against your skirt, and good, my knees  
 [p. 18] Numbed, to listen to that murmur of cool water.  
 I would like to kiss you, but do not dare, the crib  
 Is there, quite near, fascinating me with its golds,  
@@ -204,8 +201,7 @@ Were changeable, according to the sky: sometimes blue
 Like the sea, in sunlight, when one swims beneath the wave  
 And the depths have gleams of blond tortoiseshell.  
 And in those eyes, of pure water then, what have I not,  
-Until I doubted whether their treachery was a dream,
-
+Until I doubted whether their treachery was a dream,  
 [p. 30] Glimpsed of childlike innocence, down there,  
 In that marine depth where the soul plunges!  
 But no. The storm broods, crouched upon the waves,  
@@ -230,8 +226,7 @@ Hollows green paths in passing! And its sweetness
 Was that of a folded rose where the dawn  
 At the hour of twilight shivers still...  
 Fear of daring, blushes and shivering voice,  
-Dear prelude! and to feel for the first time,
-
+Dear prelude! and to feel for the first time,  
 [p. 32] To feel there, beneath one's hand, manly pride in the soul,  
 To breathe that rich flower, a woman's breast!  
 And so virgin and so young is the flesh, so deep  
@@ -258,8 +253,7 @@ Having pillaged black grapes in the vineyards,
 Lies between two furrows, at the hour when the shadow stirs  
 And swells in the east and bursts, sick for the day,  
 Her plumage ruffled and still red with lees,  
-Dead drunk. O the sweet mornings gorged with love,
-
+Dead drunk. O the sweet mornings gorged with love,  
 [p. 34] And the only good memory perhaps, when, her head  
 Rolling like a wreck at sea, abandoned,  
 Her mown arms seemed lilies beneath the tempest.  
@@ -397,8 +391,7 @@ Her pale arms, the dawn shivered in the bitter wind...
 And meanwhile, already, the calèche was moving away  
 That bore you off along the dunes that the water licks,  
 Pulling to the left, to the right, from jolt to jolt,  
-Now rearing its body and its nags at the top
-
+Now rearing its body and its nags at the top  
 [p. 54] Of a hillock, now hidden in a fold,  
 Here almost falling to the right and there leaning  
 To the left, reeling and crying from its axle  
@@ -449,8 +442,7 @@ Was fraying into wads of gold, was melting into drizzle,
 Far, so far, beyond the very echo of the wood,  
 With its old coachman urging on with his voice  
 His pair of raw-boned horses whose ribs  
-Jutted under the yellow hair and who stumbled on the hills,
-
+Jutted under the yellow hair and who stumbled on the hills,  
 [p. 56] Far, so far, in the puddles of mud and the rays  
 Of light and the smell of resin and of gum  
 Of the streaming copses, the phantom coach  
@@ -477,8 +469,7 @@ And that in its turn, naked, the dawn weds and kisses,
 The blistered wracks crackled, the green crabs  
 Scratching the mud went to earth at my approach,  
 Or, more often, surprised in love, sideways  
-Slipped away, carrying off into clefts of rock
-
+Slipped away, carrying off into clefts of rock  
 [p. 60] Their female hanging from their belly. Suddenly,  
 My foot slipping, I had water up to my ankles,  
 That harsh water which pinches the flesh of girls,  
@@ -614,8 +605,7 @@ The express has burned up the rails, from league to league...
 O nightmare! to roll, to run, always farther!  
 Frenzy of the trains surprised by the ill hour,  
 And you, nodding your dreams, in your corner,  
-Your brow seeking coolness on the weeping pane,
-
+Your brow seeking coolness on the weeping pane,  
 [p. 70] Whence this fever that stirs you? is it from seeing,  
 At its post, over there, punctual and daily,  
 And patient and resigned to its duty,  
@@ -723,8 +713,7 @@ And takes flame, heated by all the sweats.
 It is a patience at its end, like a storm  
 Which, brooded all day long, bursts! a cry of rage  
 Stifled, since dawn, between the walls, at the bottom  
-Of the courtyards, in the offices where the ceiling weighs
-
+Of the courtyards, in the offices where the ceiling weighs  
 [p. 78] On the heads, and under the vibrating roof of glass  
 Of the factories, amid that rustling of wing cases  
 That the lamps make as they are lit...
@@ -755,8 +744,7 @@ With what harsh frenzy, what tenacious
 Faith, electrifying the night that envelops her,  
 She wears herself out with living, old Europe.  
 It is the hour when the figures swarm, black, small,  
-Innumerable, clenched with haste and with appetites,
-
+Innumerable, clenched with haste and with appetites,  
 [p. 80] When the crowd, at the ticket windows, crushes itself, haggard, drunk,  
 So that one would believe it is happiness that is issued there,  
 When, in the parliaments, the air thickens, the voices  
@@ -788,8 +776,7 @@ The gas, in the sour green of the trees of spring.
 Raucous, broken with ardor, where do they run? what dream,  
 Which hovered over the city this April day, bursts,  
 And flaps in black flags of showers in the wind?  
-Where do they run, along the sidewalks, to meet
-
+Where do they run, along the sidewalks, to meet  
 [p. 82] What happiness, toward what bright interval that has appeared,  
 Of pale azure, in the perspective of the street?  
 Hope!
@@ -902,8 +889,7 @@ Tender mischief of a soul that follows my road...
 At the crossroads, skirts are prowling. O sorrow  
 Of these swayings under the moon! And you, hard  
 Hecate, your old evil spell endures still!  
-White face of rage! you must have the pallor
-
+White face of rage! you must have the pallor  
 [p. 90] Of vice and of spoiled flesh, and, smiling  
 At the passer-by, a skin painted and withered,  
 Knives in the corners, and the blow  
@@ -975,8 +961,7 @@ Brand of fire, sad echo of the shames of former days.
 And still more I fear those times of silence  
 When there hums in my ears my blood that wells up,  
 When the city, far off, growls and heaves a muffled groan,  
-When, always, like an afflicted heart that springs forth,
-
+When, always, like an afflicted heart that springs forth,  
 [p. 98] Through the fog and the coal smoke of the evening,  
 A whistle rises and goes to die in the black sky...  
 Yes, I am afraid, for I know, and my soul recoils,  
@@ -1001,8 +986,7 @@ To model in it your immaterial smile?
 My songs would need the bearing of the breeze,  
 The gentleness of the shower where the rainbow turns iridescent,  
 The unreal weft of the hoarfrost... They would need  
-What trembles of azure, of scents, of secret hymen
-
+What trembles of azure, of scents, of secret hymen  
 [p. 99] In an April garden sparkling with dew,  
 The swoonings of the stamens, the sorrows  
 Of the roses and the moist joy laid down  
@@ -1034,8 +1018,7 @@ Stifling, they were turning about, their eyes mad, their skin moist
 With fever. They were alone. But no, in each corner,  
 They found again old sorrows and, in the mirror,  
 Their whole life with its wrinkles, face to face.  
-Groping, by the dark staircase, they fled far
-
+Groping, by the dark staircase, they fled far  
 [p. 104] From themselves. In the street one walks, one has the crowd,  
 The lights, the jostling shoulders among which one rolls  
 Unknown, the cafés, the smell, on the sidewalks,  
@@ -1160,8 +1143,7 @@ All pale, strangely stained with fire,
 When I find again within me this poor child who plays,  
 How he troubles me by his ardor at the game!  
 Bareheaded, his body supple in its gray rags,  
-In the walk, at the edge of the pond, where the families
-
+In the walk, at the edge of the pond, where the families  
 [p. 117] Move their motley groups, he frolics,  
 Throws, on the water, some bread, and when he sees his prey,  
 The swan, beautifully draw near, his heart beats  
@@ -1250,8 +1232,7 @@ In the sunset, so much hope crumbles in the flames!
 The air undulates, as in a dream of alcohol;  
 I see double. Staircases, level with the ground,  
 Fan me with a muffled din, with smells of stations.  
-The crossroads, I plunge into them and swim, in the scuffle
-
+The crossroads, I plunge into them and swim, in the scuffle  
 [p. 126] Of cabs. The sidewalks, I dream there, in the halos  
 Of the shops, my eyes dazzled and half closed.  
 An omnibus shakes a bridge. The red reflection  

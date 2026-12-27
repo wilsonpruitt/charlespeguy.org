@@ -318,9 +318,7 @@ Henri is out for the whole afternoon, and I am all alone in this big office whic
 
 Paris, February 16, 62.
 
-... I await with impatience the moment of my arrival in Geneva. In a month and a half! That is still very long. When I say in six weeks, it seems nearer to me.
-
-[p. 31] Henri is as nice as can be. I speak to him only of that moment, and the poor boy listens to me with patience, he who is going to be left all alone. What happiness when, in my turn, I shall go to wait for him at the station!
+... I await with impatience the moment of my arrival in Geneva. In a month and a half! That is still very long. When I say in six weeks, it seems nearer to me. [p. 31] Henri is as nice as can be. I speak to him only of that moment, and the poor boy listens to me with patience, he who is going to be left all alone. What happiness when, in my turn, I shall go to wait for him at the station!
 
 Do you know, dear mother, that I am soon going to be twenty, and that it will soon be a year that I have known my Henri! How time passes! During our walk yesterday, we recalled a host of memories of Chamonix, in that distant time when we were only engaged. How right I was to be decided in that circumstance! For I have certainly chosen the best, the most affectionate husband that could be found. And so, dear mother, if you want to see a truly happy couple, come to a pretty little blue room in Paris, and you will find what you are looking for. I am so happy too that Henri loves you so much; for he truly regards you as his parents; but there is nothing surprising in that; does not everyone love you? — If only I could give him a son.
 

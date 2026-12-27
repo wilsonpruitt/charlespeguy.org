@@ -1056,9 +1056,7 @@ excite l'appétit, quoiqu'il aimât naturellement toutes ces
 choses. Et, pour se tenir dans des bornes réglées, il avait
 pris garde, dès le commencement de sa retraite, à ce
 qu'il fallait pour son estomac; et, depuis cela, il avait
-réglé tout ce qu'il devait manger; en sorte que, quelque
-
-[p. 37] appétit qu'il eût, il ne passait jamais cela; et, quelque
+réglé tout ce qu'il devait manger; en sorte que, quelque [p. 37] appétit qu'il eût, il ne passait jamais cela; et, quelque
 dégoût qu'il eût, il fallait qu'il le mangeât: et lorsqu'on
 lui demandait la raison pourquoi il se contraignait
 ainsi, il disait que c'était le besoin de l'estomac qu'il
@@ -1081,6 +1079,7 @@ de la charité, le service du roi, la simplicité.
 « Je tâche tant que je puis d'abréger; sans cela j'aurais bien des particularités à dire sur chacune des
 choses que j'ai remarquées: mais comme je ne veux
 pas m'étendre, je viens à sa dernière maladie.
+
 [p. 38] Elle commença par un dégoût étrange qui lui prit
 deux mois avant sa mort: son médecin lui conseilla de
 s'abstenir de manger du solide, et de se purger; pendant qu'il était en cet état, il fit une action de charité
@@ -1107,9 +1106,7 @@ n'y rentra jamais; car, trois jours après, il commença d'être
 attaqué d'une colique très violente qui lui ôtait absolument le sommeil. Mais comme il avait une grande
 force d'esprit et un grand courage, il endurait ses douleurs avec une patience admirable. Il ne laissait pas
 de se lever tous les jours et de prendre lui-même ses
-remèdes, sans vouloir souffrir qu'on lui rendit le moindre service. Les médecins qui le traitaient voyaient que
-
-[p. 39] ses douleurs étaient considérables; mais parce qu'il
+remèdes, sans vouloir souffrir qu'on lui rendit le moindre service. Les médecins qui le traitaient voyaient que [p. 39] ses douleurs étaient considérables; mais parce qu'il
 avait le pouls fort bon, sans aucune altération ni apparence de fièvre, ils assuraient qu'il n'y avait aucun péril,
 se servant même de ces mots: Il n'y a pas la moindre
 ombre de danger. Nonobstant ce discours, voyant que
@@ -1164,9 +1161,7 @@ prier Dieu qu'il me fasse cette grâce. Voilà dans quel
 esprit il endurait tous ses maux. » Il souhaitait beaucoup de communier; mais les médecins s'y opposaient, disant qu'il ne le pouvait faire
 à jeun, à moins que de le faire la nuit, ce qu'il ne trouvait
 pas à propos de faire sans nécessité, et que pour communier en viatique il fallait être en danger de mort; ce
-qui ne se trouvant pas en lui, ils ne pouvaient pas lui
-
-[p. 41] donner ce conseil. Cette résistance le fâchait, mais il
+qui ne se trouvant pas en lui, ils ne pouvaient pas lui [p. 41] donner ce conseil. Cette résistance le fâchait, mais il
 était contraint d'y céder. Cependant sa colique continuant toujours, on lui ordonna de boire des eaux, qui
 en effet le soulagèrent beaucoup: maïs au sixième jour
 de la boisson, qui était le quatorzième d'août, il sentit
@@ -1192,9 +1187,7 @@ Puisqu'on ne me veut pas accorder cette grâce, j'y
 voudrais bien suppléer par quelque bonne œuvre, et ne
 pouvant pas communier dans le chef, je voudrais bien
 communier dans ses membres. »
-J'aurais à ne pas lire, mon ami, la fin de ce paraA
-
-[p. 42] graphe, où le témoignage est de la pauvreté surtout et
+J'aurais à ne pas lire, mon ami, la fin de ce paragraphe, [p. 42] où le témoignage est de la pauvreté surtout et
 de la charité; je le passerais, comme j'ai passé le
 témoignage où madame Perier nous indiquait pourquoi
 Pascal n'est pas devenu socialiste, je le passerais si la
@@ -1247,9 +1240,7 @@ jugement entier, comme dans sa parfaite santé; en
 sorte que M. le curé, entrant dans sa chambre avec le
 saint sacrement, lui cria: Voici celui que vous avez
 tant désiré. Ces paroles achevèrent de le réveiller; et
-comme M. le curé approcha pour lui donner la
-
-[p. 44] munion, il fit un effort, et il se leva seul à moitié,
+comme M. le curé approcha pour lui donner la communion, [p. 44] il fit un effort, et il se leva seul à moitié,
 pour le recevoir avec plus de respect; et M. le curé
 
 l'ayant interrogé, suivant la coutume, sur les principaux

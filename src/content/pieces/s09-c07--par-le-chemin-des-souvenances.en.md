@@ -23,8 +23,7 @@ And the recipes one needs for putting the ancients
 Into a correct French without betraying their thought,  
 Respecting the half-tints, the words given their shade  
 By a skillful use of just epithets,  
-The forms of discourse, its reliefs, its ridges,
-
+The forms of discourse, its reliefs, its ridges,  
 [p. 16] The symmetries that are marked there or that steal away,  
 And the harmonious and certain circuit of the periods.
 
@@ -74,8 +73,7 @@ That the clergy of yesteryear was better than today's,
 Although too far removed from political works.
 
 He lived alone among antique memories  
-With the faith by which he was illumined,
-
+With the faith by which he was illumined,  
 [p. 18] And the shade, cool and all perfume, of the years  
 That lay with him among the rare books  
 And the old manuscripts that he guarded like a miser  
@@ -100,8 +98,7 @@ Before my book with its old emblazoned binding
 Whose leaves are yellowed like gods of ivory.
 
 I am thinking of the philosopher who put his thoughts there.  
-He appears to me in a garden where evening falls,
-
+He appears to me in a garden where evening falls,  
 [p. 20] A garden, taciturn and mossy, of an ancient cloister  
 Which an angelus fills with cadenced murmurs.  
 Box trees, yews trimmed with a geometric art,  
@@ -170,8 +167,7 @@ Nestled, listened to you laughing and singing words
 More coaxing than a song of cool water on the moss.
 
 Queen with the pagan luxury of golden legends;  
-Queen with eyes of soft night scattered over flowers;
-
+Queen with eyes of soft night scattered over flowers;  
 [p. 24] Queen with a wake of turquoise and of iris in mourning,  
 With the undulations of a noble galley adorned  
 For some joust on the coaxing and gallant sea —
@@ -244,8 +240,7 @@ To leaf through my old books and finger my pictures;
 O little girl who even lay flat on your stomach,  
 On the carpet, in order, no doubt, to hear better  
 What the people in my History of France were saying;  
-And who exclaimed in a sparrow's language
-
+And who exclaimed in a sparrow's language  
 [p. 28] Before the old bewigged gentlemen of the pictures  
 And the lady who plays the guitar under a willow;
 
@@ -325,8 +320,7 @@ And the iridescent cloud of the incense toward the apse.
 Thus the dear little portrait, from its retreat  
 Where glances neither penetrate nor linger,  
 Sees without being perceived many familiar things:  
-The mahogany desk surmounted by the young Faun,
-
+The mahogany desk surmounted by the young Faun,  
 [p. 33] The books that wait and think, side by side,  
 The prints where gray and mauve trees dream,  
 And the white furbelows of the dresses in the engravings,  
@@ -349,8 +343,7 @@ Who dance, making their veil and their tunic float,
 Dances that are not the waltzes of spinning tops;
 
 Let her meditate with the barometer  
-Which teaches her the times gone by and the old beings,
-
+Which teaches her the times gone by and the old beings,  
 [p. 34] And the scruples, ritual and strong, of the ancient masters  
 Who carved or gilded the browned heart of the oaks —  
 And she, with her smile that wavers and that floats,  
@@ -370,8 +363,7 @@ By the little path stifled by the hawthorns
 And the brambles whose thin arms touched our own.
 
 We had come there on an evening in spring,  
-After the daily labor, and slowly,
-
+After the daily labor, and slowly,  
 [p. 38] At the very first, scarcely arrived among the green things,  
 We had toward the flowers stretched out our open hands,  
 We had made our way across the meadows,  
@@ -398,8 +390,7 @@ Seemed risen from the remote depths of another age.
 
 Then we had dined amid the taciturn  
 And veiled air where the least sounds are isolated,  
-At the edge of the little arm of the river, mottled
-
+At the edge of the little arm of the river, mottled  
 [p. 39] Here and there like a corner of stained glass lighting up,  
 In the open air, beside the deserted inn,  
 In the shelter of the lindens that quivered above us.  
@@ -452,8 +443,7 @@ For the silence of the nights hates oratorical voices:
 
 "We are latecomers here: why is this evening  
 Not an old evening of the times of shadow and struggle  
-When man near the bank had built his hut
-
+When man near the bank had built his hut  
 [p. 41] Under the marvelous roof of the interlaced branches;  
 When the smoking forests came down from the hills  
 To come and drink at the river, always lulled  
@@ -479,8 +469,7 @@ Is it not the solid and the sure artisan
 Who makes the friendly fire spring from the tawny stones?"
 
 I was speaking. And lo, above the willows,  
-In the mauve and light mist of the season,
-
+In the mauve and light mist of the season,  
 [p. 42] There loomed dimly clusters of peaceful houses,  
 And, above them, two long steeples of fine bearing.  
 Then a shiver of fire ran through the greenery —  
@@ -526,8 +515,7 @@ In the carriage — do you remember? — that shakes us
 And tosses us over the cobbles of the ugly streets,  
 You took me in your arms, and you appeared to me,  
 Bent over me, so laughing and so young and so gay  
-That I no longer felt my tired limbs
-
+That I no longer felt my tired limbs  
 [p. 45] Nor my head, nor my body, nor anything of that return  
 Jolted all along the little deaf dwellings  
 That look false and hard under their overhanging roofs —
@@ -580,8 +568,7 @@ And prettily brushed your dress of silk, russet
 Or dead-leaf, which rustled like water over moss.
 
 O grandmother, you read novels, novels,  
-Long novels of cloak and sword, patiently,
-
+Long novels of cloak and sword, patiently,  
 [p. 49] Working out the genealogy of the characters,  
 And you sometimes commented on the pictures in them for me  
 When I had been quiet at luncheon.  
@@ -607,8 +594,7 @@ And that, in the bergère with its old-gold piping,
 You kept your heart firm and quick as in former times,  
 In the time when you went to see the king's horses  
 And when people greeted each other with bows;  
-Time of steel buttons and madder-red waistcoats,
-
+Time of steel buttons and madder-red waistcoats,  
 [p. 50] Familial time of long sentimental dinners,  
 Time of peaceful labor when one went to bed early,  
 When one took pleasure in the cares of the household —
@@ -633,8 +619,7 @@ And which made you pour yourself spoonfuls
 Of syrup of Tolu or else of chicory.
 
 Now this evening, dreaming, I see you once again  
-In your bergère with its fine gold piping,
-
+In your bergère with its fine gold piping,  
 [p. 51] Having stopped reading and put away your spectacles,  
 Examined my hands with your straight, clear eyes  
 And smoothed my hair with the tips of your pale fingers.  
@@ -659,8 +644,7 @@ Whose phantoms I have sometimes awakened for you;
 About the garden haunted with murmurs and aromas;  
 About the pretty village buried in the walnut trees;  
 About the church where simple hearts had prayed  
-Six hundred years in the half-light of the noble vaults
-
+Six hundred years in the half-light of the noble vaults  
 [p. 54] Where repose consoles, where silence listens;  
 About the childhood house adorned with jasmine,  
 With patient ivies that go, hugging their way,  
@@ -684,8 +668,7 @@ And your anxious dream expresses itself with gentleness:
 We who go our way, with a gliding movement,  
 Along the days as today along the river;  
 We who see people, acts and works  
-Made and unmade in a vague whirl
-
+Made and unmade in a vague whirl  
 [p. 55] From which emerges no good, no firm and stable support,  
 Nor counsel, nor call, nor broad and deep joy;  
 We who live amid a past that is crumbling  
@@ -710,8 +693,7 @@ And thus you renew, my sweet beloved,
 The distant hours, embalmed with faith and hope.
 
 Yes, nothing remains of what was the grave hearth  
-Where a whole great past made of works and handiworks,
-
+Where a whole great past made of works and handiworks,  
 [p. 56] Of ingenious labors and of strict virtue,  
 Of days, of months wrought by the stubborn will  
 Of souls who knew how to work time as artisans,  
@@ -738,8 +720,7 @@ As was the practice long ago at the Feuillantines
 To give a good welcome to noble visitors;  
 It is the mall surrounded by elms and lindens;  
 It is the conical and tidy rock from which the water seeps,  
-The tangle of bushes named labyrinth,
-
+The tangle of bushes named labyrinth,  
 [p. 57] And the military alignments of the black currant bushes  
 That look as if they exercised the solemn office  
 Of palace guards drawn up along the walls,  
@@ -783,8 +764,7 @@ Which pricks into me like a fine and gliding sword.
 You stay there, always elsewhere, always absent,  
 Always like the enigma I have known  
 Since the misty evening when you came  
-From a country, from a past that are mystery to me
-
+From a country, from a past that are mystery to me  
 [p. 60] And will remain so when, in the solitary dwelling,  
 I shall no longer see you write and meditate,  
 For you will have left suddenly for the cities  
@@ -806,8 +786,7 @@ Today you led me into the great city
 Born of the slow Scheldt favorable to trade,  
 Where, among the steeples, the towers thrust up in force,  
 One sees slender masts await the departures.  
-You walked me all along the ramparts
-
+You walked me all along the ramparts  
 [p. 61] Among the docks and the basins and the rigging.  
 You went along, ruminating fabulous voyages  
 Such as the people of Tyre or of Venice made;  
@@ -859,8 +838,7 @@ From all that, living, continues what is dying,
 From all that is not sudden and willed —
 
 But you take my hand with your light hand.  
-Over there, a bellowing of horn or of bull,
-
+Over there, a bellowing of horn or of bull,  
 [p. 63] Powerful and sustained, spreads over the waters,  
 Piercing the mist and going off toward the turrets.
 
@@ -882,8 +860,7 @@ He has purged of snails the foliage
 Of the fruit bushes that are lined up, very well-behaved,  
 Near the paths bordered with chervil and sorrel.  
 His piercing little eyes have inspected the vine arbors  
-Which along the low wall clench their slender fingers;
-
+Which along the low wall clench their slender fingers;  
 [p. 68] He has clipped the wild and late-come branches  
 That pump from the rosebushes the treasures of their sap,  
 Leveled the rich, soft soil raised  
@@ -909,8 +886,7 @@ When the sellers of oxen and the big market gardeners
 Talk with circumspection in front of the church.  
 He has taken a basket, having no valise,  
 Shod in big square shoes, fitted with nails,  
-Then he has taken down his heavy holly stick
-
+Then he has taken down his heavy holly stick  
 [p. 69] Which he shaped himself and pierced in such a way  
 As to be able to bridle it with a narrow thong.  
 And as he sees the aunt buried in a novel,  
@@ -936,8 +912,7 @@ As soon as I saw him, I would let loose my running.
 He walked with a good brisk step, having been a walker  
 Since time immemorial, and his stick  
 Laid on his shoulder was capped — O joy  
-Ever renewed! — with the tall silk hat
-
+Ever renewed! — with the tall silk hat  
 [p. 70] Which he had put there to spare it, no doubt,  
 And to have his brow lighter on the road.
 
@@ -985,8 +960,7 @@ for she was a spiritualist —
 Powdered, corseted, flaring out all three  
 From waist to heels thanks to the panniers that creak,  
 In this discreet and deserted provincial cloister,  
-Your shades have accompanied me in the covered walk,
-
+Your shades have accompanied me in the covered walk,  
 [p. 74] And in the old garden where you came in the evening  
 To hear the fountain that chuckled under its breath.
 
@@ -1038,8 +1012,7 @@ And the bell has ceased to mingle its laments,
 Which marked the moments of folly or of fear,  
 With the gentle sizzling of the foliage and the waters.  
 No more joy; the aviary has lost the birds  
-That a traveling uncle brought back to you from the Islands,
-
+That a traveling uncle brought back to you from the Islands,  
 [p. 76] The uncle who had seen crocodiles swimming  
 And who wore gold rings beneath his ears,  
 And whose skin tanned by the air and the sun  
@@ -1065,8 +1038,7 @@ And you judged it decent to blush a little.
 
 Sylvie, Monique, Agnès, the moment of farewells  
 Came on a black morning of mud and drizzle.  
-Your light coffers were loaded onto the berline,
-
+Your light coffers were loaded onto the berline,  
 [p. 77] And your boxes crammed with hats and scarves,  
 And your composition books and your great harp  
 And the drawings traced in colored pencils  
@@ -1092,8 +1064,7 @@ Of print sellers, in the drawings of Tony Johannot.
 They were called Gaspard, Ildefonse or Renaud;  
 They knew how to imitate the gestures of Werther.
 
-Their fathers had guillotined, stolen lands,
-
+Their fathers had guillotined, stolen lands,  
 [p. 80] Nimbly robbed their masters once struck down  
 While delivering great speeches on Virtue.
 
@@ -1122,8 +1093,7 @@ Or the sharp turns to which other places are accustomed;
 Their lovely flanks are dotted with clusters of apple trees  
 Whose blue-tinged shadows round themselves into domes  
 Over the coppery plowlands, the meadows and the stubble.  
-And the plain, at their feet stretches out, then rises again
-
+And the plain, at their feet stretches out, then rises again  
 [p. 84] With the undulations of a Nymph or a Fauness  
 Who wakes after a long and even sleep.
 
@@ -1174,8 +1144,7 @@ That I see opening out in the fragrances of the mass,
 In the blue half-light, the world and its promises —  
 The flowers of the capitals, their vine branches and their grapes,  
 The delicate carnations embroidered on the gold of the copes  
-And the foliated scrolls that are laurels and ivies
-
+And the foliated scrolls that are laurels and ivies  
 [p. 86] And the miraculous rose trees on the stained-glass windows  
 Show me the secret of the curves of plants.  
 Everywhere, animals of stone or of metal  
@@ -1202,8 +1171,7 @@ The old curé who stretches his arms to the firmament,
 The old curé, gnarled, wrinkled, solid and twisted,  
 Seems a trunk clothed in boughs and in bark —
 
-And everything likewise grows and flowers and turns green
-
+And everything likewise grows and flowers and turns green  
 [p. 87] And takes root in the venerable soil where it must  
 Rejoin the forefathers who made this church.
 
@@ -1285,8 +1253,7 @@ While putting on the brutal airs of men of business,
 Make me flee to the past, ever virile and green,  
 Which turns back toward us its little mocking eyes.
 
-The old Gentleman lived in the country so as to be quiet
-
+The old Gentleman lived in the country so as to be quiet  
 [p. 94] And to nibble in peace at his retirement pension.
 
 He returns — These are indeed his cane and his spectacles,  
@@ -1309,8 +1276,7 @@ And everyone takes pleasure in his charming speech.
 One studies. One is edified. One feasts.
 
 On the clock one sees Hannibal parading,  
-A Hannibal resembling Lord Palmerston
-
+A Hannibal resembling Lord Palmerston  
 [p. 95] Who surmounts a casket festooned with laurels,  
 And this warrior seems to prize the visitor,  
 For he is himself worldly, courteous, given to compliments,  
@@ -1359,8 +1325,7 @@ But there was much blowing of noses in the big blue handkerchiefs.
 
 He is no more. The white cat, the flame-colored dog  
 Of whom he hardly ever failed to ask for news,  
-Although he never attempted to make them immortal
-
+Although he never attempted to make them immortal  
 [p. 97] In some subtle poem imitated from Parny,  
 Have also slipped out of my infinite dream;  
 And my feet sought them in vain under the table,  
@@ -1379,8 +1344,7 @@ And that knows the theory and the practice
 Of its trade, which it plies as a moral being,  
 Knowing well that it has responsibilities.
 
-Here time lets itself with docility
-
+Here time lets itself with docility  
 [p. 100] Be put into little squares of enamel by the hands;  
 It is a time of a garden closed in by walls and railings,  
 And those times are rarely rebels.
@@ -1404,8 +1368,7 @@ Knitting, mending, conversing, reading a newspaper,
 All the acts of the people who sit in the room  
 Observe the constant counsels of the clock.  
 One always has moderation and scruples.  
-When one gets a little heated in speaking of the present,
-
+When one gets a little heated in speaking of the present,  
 [p. 101] One causes a scandal. One makes up for it by chatting  
 Slowly of what happened not long ago,  
 And of the uhlans who came during the war  
@@ -1429,8 +1392,7 @@ Joining their hands palm to palm in order to pray
 For their salvation in heaven or their trade at the Market Halls,  
 Are lords of an opulent and blissful life.
 
-The father, a little paunchy in his scarlet robe,
-
+The father, a little paunchy in his scarlet robe,  
 [p. 104] His complexion florid, his eye satisfied, his chin double,  
 An old patrician merchant whose big vessels roll  
 On distant waves and who, around his counter,  
@@ -1455,8 +1417,7 @@ Of merchants who smiles in heaven and forgives
 He carries it very high when Christmas or Easter shines.
 
 In the evening he reads some legend at the corner of the hearth  
-Where the resinous trunk of a fir hisses and cries;
-
+Where the resinous trunk of a fir hisses and cries;  
 [p. 105] And Monseigneur the duke would envy him the wine  
 That he drinks from a goblet of gold, the chastened work  
 Of a goldsmith inimitable and a master in his trade,  
@@ -1482,8 +1443,7 @@ Which the eldest, to learn to reckon, visited.
 Their mother, as it befits her to keep great state,  
 Wears a mantle bordered with sable,  
 And her openwork headdress is of Mechlin lace.  
-She has strong cheeks and fleshy lips,
-
+She has strong cheeks and fleshy lips,  
 [p. 106] Bovine eyes, the color of a pond, never moved,  
 And the restful complexion that one finds in beguines.  
 One would say that she is there to brood over hens  
@@ -1509,8 +1469,7 @@ Almost smothering one another and raising to heaven, to see better,
 Their inquisitive beaks and their blinking eyes.  
 Now the youngest, instead of joining her little hands,  
 Holds out toward the top of the frame a pink carnation of Ghent,  
-To draw the eyes of the little Child-King,
-
+To draw the eyes of the little Child-King,  
 [p. 107] Quite naked, fair-haired, curly, chubby-cheeked, his nose in the air,  
 Seated on one knee of the Virgin his mother,  
 Showing with one finger heaven to these fragile humans  

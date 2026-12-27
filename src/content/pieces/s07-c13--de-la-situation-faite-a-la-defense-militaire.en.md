@@ -86,9 +86,7 @@ The old marshal's affirmations are still exact today.
 
 We possess excellent artillery matériel. The weapon of our infantry is comparable to the best rifles of the foreign armies. Our war supplies have been calculated with a prodigality that may allow one to disregard the partial and momentary shortages sometimes reported at this or that point of the territory. Our industry is equipped to give powerful aid to the military administration in case of mobilization. Our railway network is organized in such a way as to permit a rapid concentration of the troops. Our fortresses are formidable; they are endowed with all that is needed to ensure an energetic defense.
 
-No doubt Germany outdistances us from the point of view of the number of men. Its population of more than 56 million inhabitants leaves far behind it our 39 million.
-
-[p. 5] However, up to now, this difference has not led to giving the effectives of the German army a superiority as considerable as one might imagine.
+No doubt Germany outdistances us from the point of view of the number of men. Its population of more than 56 million inhabitants leaves far behind it our 39 million. [p. 5] However, up to now, this difference has not led to giving the effectives of the German army a superiority as considerable as one might imagine.
 
 On a peace footing, Germany maintains in round figures (not including doctors and other noncombatants) 24,000 officers and 600,000 noncommissioned officers and soldiers, while France has under the colors 24,000 officers and about 550,000 noncommissioned officers and soldiers (including the colonial troops stationed in the metropole).
 
@@ -480,9 +478,7 @@ However one of our professors held a different language. He did not have the env
 
 Moreover, he was little listened to; he was generally turned to ridicule; he was called a preacher. It was he nevertheless who spoke true and those among us in whose minds he deposited the seed that sprouted later ought to keep a grateful remembrance of him for it.
 
-Moral forces! They are everything in war. Without them the most skillful combinations fail miserably. Thanks to them the simplest maneuvers as well as the most daring make it possible to arrive at success.
-
-[p. 44] For the soldier is not an automaton, although one has sought to reduce him to that state, in certain professional armies. He is a being made of flesh and blood, who, in the course of a campaign, is called upon to suffer daily from hunger, from thirst, from fatigue, from sickness, and whom the crisis of battle sets in struggle with one of the most powerful instincts of the human species: the instinct of self-preservation.
+Moral forces! They are everything in war. Without them the most skillful combinations fail miserably. Thanks to them the simplest maneuvers as well as the most daring make it possible to arrive at success. [p. 44] For the soldier is not an automaton, although one has sought to reduce him to that state, in certain professional armies. He is a being made of flesh and blood, who, in the course of a campaign, is called upon to suffer daily from hunger, from thirst, from fatigue, from sickness, and whom the crisis of battle sets in struggle with one of the most powerful instincts of the human species: the instinct of self-preservation.
 
 Vulgar motives such as the fear of the chief, the dread of blows, do not suffice to raise him above these miseries, to allow him to pass through them without faltering. There is no salvation but in a profound sentiment of duty, in a spirit of solidarity, of devotion and of abnegation pushed to its last limits.
 

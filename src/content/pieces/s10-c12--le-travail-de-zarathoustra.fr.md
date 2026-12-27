@@ -293,7 +293,7 @@ Le désir lui vient de quitter cette ville : on lui vante la beauté d'Aquila. F
 >
 > Hélas, que ne suis-je ombre et ténèbres! Comme je boirais aux mamelles de la lumière!
 >
-> ... [p. 46] Mais je vis dans ma propre lumière, je bois les flammes qui s'échappent de moi !
+> [p. 46] ... Mais je vis dans ma propre lumière, je bois les flammes qui s'échappent de moi !
 
 *Ainsi parla Zarathoustra, un livre pour tous et pour personne*, parut enfin, aux premiers jours de juin.
 

@@ -313,9 +313,7 @@ Henri est sorti pour tout l'après-midi, et je suis toute seule dans ce grand bu
 
 Paris, le 16 février 62.
 
-... J'attends avec impatience le moment de mon arrivée à Genève. Dans un mois et demi! C'est encore bien long. Quand je dis dans six semaines, cela m'a l'air plus près.
-
-[p. 31] Henri est gentil au possible. Je ne lui parle que de ce moment-là, et le pauvre garçon m'écoute avec patience, lui qui va rester tout seul. Quel bonheur quand, à mon tour, j'irai l'attendre à la gare!
+... J'attends avec impatience le moment de mon arrivée à Genève. Dans un mois et demi! C'est encore bien long. Quand je dis dans six semaines, cela m'a l'air plus près. [p. 31] Henri est gentil au possible. Je ne lui parle que de ce moment-là, et le pauvre garçon m'écoute avec patience, lui qui va rester tout seul. Quel bonheur quand, à mon tour, j'irai l'attendre à la gare!
 
 Sais-tu, chère mère, que je vais bientôt avoir vingt ans, et qu'il y aura bientôt un an que je connais mon Henri! Comme le temps passe! Pendant notre promenade d'hier, nous nous sommes rappelé une foule de souvenirs de Chamonix, dans ce temps éloigné où nous n'étions que fiancés. Comme j'ai bien fait d'avoir de la décision en cette circonstance! Car j'ai certainement choisi le mari le meilleur, le plus affectueux qui se puisse trouver. Aussi, chère mère, si tu veux voir un ménage vraiment heureux, viens dans une jolie petite chambre bleue à Paris, et tu trouveras ce que tu cherches. Je suis si heureuse aussi qu'Henri vous aime tant; car il vous considère vraiment comme ses parents; mais cela n'a rien d'étonnant; est-ce que tout le monde ne vous aime pas? — Si je pouvais donc lui donner un fils.
 

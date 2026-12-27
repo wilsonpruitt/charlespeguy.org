@@ -643,7 +643,9 @@ Mon cher Colomb,
 
 Je ne puis convoquer nos amis — *selon l'ordre que vous avez reçu de Mascart* (1) — sans savoir exactement le motif de cette réunion. Ils ont tous, vous le savez, un temps trop précieux; ..... etc.
 
-Signé: BOIVIN [p. 27] Si l'on ne tient pas compte de ce qu'avait d'incorrect et même de blessant pour moi le début de cette lettre, je reconnais que M. Boivin avait raison, au fond, sinon dans la forme.
+Signé: BOIVIN
+
+[p. 27] Si l'on ne tient pas compte de ce qu'avait d'incorrect et même de blessant pour moi le début de cette lettre, je reconnais que M. Boivin avait raison, au fond, sinon dans la forme.
 
 [footnote: (1) Ces mots ne sont pas soulignés dans la lettre de Boivin. (Georges Colomb)]
 
@@ -709,9 +711,7 @@ M. Charles Péguy persistait à être furieux sans raison. M. Boivin était rent
 
 Mon cher président,
 
-Pour ma part je serai prêt, à partir de demain, à disposer d'un peu de temps pour ce qu'on voudra.
-
-[p. 31] J'attends donc que vous vouliez bien me dire à partir de quand, tout étant réglé, je pourrai entreprendre le transport du matériel.
+Pour ma part je serai prêt, à partir de demain, à disposer d'un peu de temps pour ce qu'on voudra. [p. 31] J'attends donc que vous vouliez bien me dire à partir de quand, tout étant réglé, je pourrai entreprendre le transport du matériel.
 
 Croyez-moi votre tout dévoué.
 
@@ -834,9 +834,7 @@ GEORGES COLOMB
 
 Pas de réponse!
 
-Remarquez je vous prie, messieurs, que nous sommes au 25 juin et que les premières démarches datent du 9 mai et vous m'accorderez que je faisais preuve d'une jolie patience, écrasé que j'étais entre un comité qui voulait aller trop vite et les *Cahiers de la Quinzaine,* ou plutôt nos propriétaires, qui ne marchaient pas du tout.
-
-[p. 36] Enfin le 30 juin, n'ayant toujours pas de nouvelle de nos propriétaires, j'écris, un peu énervé:
+Remarquez je vous prie, messieurs, que nous sommes au 25 juin et que les premières démarches datent du 9 mai et vous m'accorderez que je faisais preuve d'une jolie patience, écrasé que j'étais entre un comité qui voulait aller trop vite et les *Cahiers de la Quinzaine,* ou plutôt nos propriétaires, qui ne marchaient pas du tout. [p. 36] Enfin le 30 juin, n'ayant toujours pas de nouvelle de nos propriétaires, j'écris, un peu énervé:
 
 Paris, le 30 juin 1902
 
@@ -921,9 +919,7 @@ Finissons-en! Ma lettre ne m'engage pas, tout contrat dans le genre du nôtre es
 
 Avez-vous fait l'une de ces trois démarches? Non! Car Boivin lui-même vient d'apprendre tout dernièrement les conditions qui vous lient au propriétaire. Ces cachotteries sont-elles bien loyales? De sorte que s'il avait plu à M. Bourgeois de faire *sans nous en prévenir* un bail de vingt-cinq ans, ma lettre nous liait à vous pour ce laps de temps? L'absurdité de cette conséquence détruit la prémisse de votre raisonnement.
 
-Mais laissons cela. Que dit le passage intéressant de la lettre que j'ai écrite à Boivin le « je ne sais pas combien »
-
-[p. 41] août 1901? « Péguy cherche un local. Il le trouvera si les *Journaux pour Tous* consentent à payer 150 francs par an. Or si les *Journaux pour Tous* sont incapables de trouver cette somme, il faut mettre les dits *Journaux pour Tous* en liquidation. »
+Mais laissons cela. Que dit le passage intéressant de la lettre que j'ai écrite à Boivin le « je ne sais pas combien » [p. 41] août 1901? « Péguy cherche un local. Il le trouvera si les *Journaux pour Tous* consentent à payer 150 francs par an. Or si les *Journaux pour Tous* sont incapables de trouver cette somme, il faut mettre les dits *Journaux pour Tous* en liquidation. »
 
 Je vous ferai d'abord observer que ma lettre parlant de 150 francs, il eût été au moins poli de me demander si je consentais à en payer 250. Or je n'ai connu ce surcroît imprévu de dépenses que par Boivin... après l'emménagement provisoire des *Journaux pour Tous* dans votre couloir. Cette façon d'agir et ce loyer plus élevé que le loyer consenti, n'ont pu que nous confirmer dans notre intention formellement exprimée déjà de filer le plus vite possible.
 

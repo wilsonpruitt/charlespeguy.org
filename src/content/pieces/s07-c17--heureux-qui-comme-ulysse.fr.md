@@ -1769,9 +1769,7 @@ Alors dans la fureur de sa gêne et de sa pitié, il cria:
 
 Elle hocha la tête, abrutie par le coup, aspira plusieurs fois, puis, d'une voix lointaine, glissante, dissimulée:
 
-— Si je t'ai fait du mal... nous voilà quittes...
-
-[p. 87] Moi qui tremblais... d'être chassée... C'était moins dur...
+— Si je t'ai fait du mal... nous voilà quittes... [p. 87] Moi qui tremblais... d'être chassée... C'était moins dur...
 
 La voix faiblit encore:
 
