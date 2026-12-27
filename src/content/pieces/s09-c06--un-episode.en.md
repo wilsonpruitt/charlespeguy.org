@@ -360,7 +360,7 @@ He questioned himself suddenly: "When shall I kill myself? In a week: I want to 
 
 The day was drawing in. Julien Guinou went back up toward Ménilmontant and waited for Adeline on her way home.
 
-\* \* \*
+* * *
 
 Adeline was walking a little fast, preoccupied on account of Guinou and his astonishing silence. The date of his return must be quite near: what was becoming of him? She heard:
 
@@ -440,7 +440,7 @@ Dorsel took pity on her.
 
 — I will have lunch and set off, he said.
 
-\* \* \*
+* * *
 
 Adeline's visit had overwhelmed Julien. She was the only figure in his past whom he had never detested. He had had the imprudence to seek her out: [p. 46] having seen her again, and taken up again in her arms the weak habit of living, he found himself without strength. If she herself had come back that morning, Julien would no doubt have confided to her the secret he had with great difficulty held back the day before. He would have wept and confessed everything, promised everything, like a cowardly child who is afraid.
 
@@ -508,7 +508,7 @@ His hand touched the shoulder of Guinou, who drove it off with a slight movement
 
 He was still looking at that nape and that back motionless under the sheets. He left and did not know that Guinou was weeping in the space between the bed and the wall.
 
-\* \* \*
+* * *
 
 Guinou, soon up, left the hotel, carrying off his light baggage of linen and books. He hurried, fearing a return of his father, Mégy, Adeline or some other. He made his way toward La Villette and once more shut himself up in a hotel room. — There is nothing left for me but to die, — he mused with a bitterness which the day before he had not felt: there would have been only blackness in his soul had it not been for that keen pleasure he felt in recalling Dorsel's sheepish air.
 
@@ -536,7 +536,7 @@ He repeated these words with a singular elation, as if he had felt revived in hi
 
 He went out after noon, then imagined that people were staring at him, that people were following him, and went back quickly. He feared that his friends might be seeking to track him down. Adeline, indeed, as soon as she had discovered his flight, had run to inform his father and Dorsel, who asked for an inquiry at the Prefecture of Police: but it might be a long search.
 
-\* \* \*
+* * *
 
 When night fell — his last night — Guinou recognized that nowhere more easily than at the hotel would they [p. 54] lay hands on him: he went out again, wandered in the dark streets, slept on a wooden bench in the Gare d'Orsay, awoke chilled through by the cool air, walked, followed the quays, drank *café au lait* in the middle of the Pont-Neuf. An intense brightness was rising from the East over the pure sky: Guinou considered this last dawn while absorbing the hot drink, and felt that he was disposed in a calm and solemn manner. He drank slowly, savored the good mouthfuls. Workmen, workwomen, were drinking at his side. He considered without pity these slaves of a universe in which their cowardice alone kept them enslaved. These workmen, these workwomen, were chatting and laughing with simplicity. The wretches! thought Guinou.
 
