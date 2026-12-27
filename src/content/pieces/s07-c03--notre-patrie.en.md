@@ -2,733 +2,766 @@
 cahier: s07-c03
 pieceSlug: notre-patrie
 lang: en
-title: Our Fatherland
+title: Notre patrie
 author: charles-peguy
 isAvertissement: false
-translationDate: "2026-05-27"
-wordCount: 18784
-sourceProvenance: "Translated from Wikisource FR (Œuvres complètes Tome 2, validated); 2026-05-27"
+translationDate: "2026-12-27"
+translationNotes: "Sections translated by claude-opus-5-6, 2026-12-27; checked against the French by structure and by sampled pages, not read in full."
+wordCount: 19297
 ---
 
 ## Our Fatherland
 
-*cahier for the journey* *of visitation* *of the president of the French Republic* *to Spain* *(and to Portugal)*
+*Charles Péguy*
 
-Then in Besançon, old Spanish town…
+*cahier for the journey*  
+*the visit*  
+*of the president of the French*  
+*Republic to Spain*  
+*(and to Portugal)*
 
-It was a revelation, and I shall not make this time the cahier that I had reserved for myself, that I had promised myself to write of the four years of this legislature; that will be for another time, and, as usual, that other time will doubtless never come; a cahier of summary and of looking back, a cahier of recapitulation, a little summary of contemporary history for the use of patient dauphins, in which I proposed to assemble, to organize, to call back to mind, in a certain order, several studies that it seemed to me indispensable to pursue, or to begin, for the beginning of this seventh series, studies bearing themselves, as they must, upon the political and social movement since the beginning of this Chamber, and particularly, as one would expect, since the beginning of Combism.
+Then in Besançon, old Spanish town...
 
-I expected it, myself like everyone. One must expect one's trade, and the obligations of one's trade, the periodic obligations. No trades imply periodic obligations, the word itself says it, as does the manufacture of periodicals. One must expect it. One gets used to it. One gets through it by rotations, and one comes very well, like modern lands, to do without fallows.
+* * *
 
-In spite of myself, through the ministry of these cahiers, I have nevertheless become a little bit of a journalist; that is to say a man who follows events; I do not defend myself from it; I must have neither shame nor remorse of it; fortnightly journalist, if one may say so, I shall not deny the trade I do; journalist by the month or by the semester, journalist in the end, my misery is the common misery: I must follow the events, an excellent exercise for completing the conviction that truly events do not follow us.
+[p. 9] It was a revelation, and I shall not for this time do the cahier that I was reserving for myself, that I had promised myself to write on the four years of this legislature; that will be for another time, and, as usual, that other time will doubtless never come; a cahier of the whole and of return, a cahier of summary, a little summary of contemporary history for the use of patient dauphins, in which I proposed to assemble, to organize, to recall to myself, in a certain order, several studies which it seemed to me indispensable to pursue, or to begin, for the beginning of this seventh series, studies bearing themselves, as is proper, on the political and social movement since the beginning of this Chamber, and particularly, as one expected, since the beginning of Combism.
 
-They have doubtless something else to do; better or worse; journalist, fortnightlyman or semesterman, I could not let this legislature fall and the next elections prepare without trying to cast back a historian's glance over the events of these last four years; a fairly great number of these events appeared to me important, serious; as they were produced they had seemed important to me; I was not very sure they would appear so to me as much today; but, in our miserable trade, we must make a show of believing it; of themselves they arranged themselves, ranged themselves in stages, sketched the plan of the cahier I had to make; truly that cahier was already made, like those cahiers that certain authors bring to me; there was no longer anything to do but to write it; that is to say there was no longer anything to do but to make it; the resignation of Waldeckism and the beginning of Combism; how Combism claimed to be the direct filiation of Waldeckism; sincerely perhaps, at least for certain men, and for certain circumstances, and for a certain part, and for certain ideas; falsely indeed, for almost all the persons, in almost all the circumstances, for the greatest part, and for almost all the ideas; to measure, to dose the legitimacy of this claim; how yes, Combism was in a certain sense the filiation of Waldeckism; how it was not the direct filiation, but a bastard filiation; how it was to become, how it became rather rapidly its very negation; how, in fact and in possession, it became master of the heritage, legitimate heir in a certain sense, supposed heir for the greatest part, usurper, unworthy from day to day more and more; how this filiation, real, pretended, slipped away from day to day as Combism made its way toward the domination of the Republic; the Combist domination; whether the establishment of the Combist domination was not essentially an establishment of the Jaurèsist domination; the Combist domination; whether the exercise and the maintenance of the Combist domination was not essentially the exercise and the maintenance of the Jaurèsist domination; entirely during almost all the time; barely lightened toward the end, with unforeseen returns all the more frenetic, all the more senseless, in that everyone, and the interested parties almost as much as anyone, felt imminent the ruin of the system; and that this ruin, once obtained, once acquired, would remain definitive; that one would not return to it again; how and by how much this form of Caesarism was more dangerous than all the previous forms; how and by how much this form not yet tried, precisely, in part, because it had not yet been tried, was deeply more dangerous than all the forms hitherto known and classified; how it manifested itself; how it was organized; how it acted; by what procedures; or even by what methods; how it culminated and came down again radiating; in what it resembled the known forms; in what it was new; that the government of the Republic and the true, ancient, traditional and religious republicans, I mean the men who had this true religion of the Republic, by dint of having their eyes fixed on the old realities, on the recent menaces, on the present intentions, on the new appearances of military Caesarism, by dint of being frightened, terrified, fascinated by it, were inevitably to fall, and quite innocently, into the realities of civil Caesarism; which is the more dangerous, military Caesarism or civil Caesarism; that it is perhaps civil Caesarism; precisely because hitherto one has mistrusted it much less; of the moral innocence of the old republicans; and also of their mental innocence, which we commonly call ignorance; that by fear and by fascination with military Caesarism this ignorance was infallibly to fall into civil Caesarism; that by fear and by fascination with Caesarism in epaulettes, it was infallibly to fall into Caesarism in a frock-coat; that it is today demonstrated that a man can with impunity exercise a pitiless Caesarism in the Republic, provided he is not a handsome man, that he is not a military man, that he bears badly even civil dress, especially that he does not know how to ride a horse; finally, that one may name him *the little father So-and-so*; that if need be his being popularly ugly, that would only be the better; of the capital importance of the designation of *little father* in our contemporary history; and in the organization of demagogy; that the popularity of the kind called *little father* is the most essential of all for an ambitious man; that it is therefore also the most dangerous for the reality of the Republic; thus, that the very characteristics that were so to speak of rigor and constitutional for the old classical Caesarian ambitions, on the contrary have become, for modern contemporary Caesarist ambitions, the most automatic causes of impediment; that M. Berteaux has done the greatest harm to his candidacy for the presidency of the Republic by mounting a horse, with boots, even civil ones, at the last great military maneuvers of this September; that one of his friends ought to tell him so; that one must not know how to ride a horse, to dress, even in a frock-coat, to have spurs, to bear oneself handsomely; above all, that one must absolutely not recall Félix-Faure; that everything on the contrary is permitted, and that everything is promised to every little fellow little father little populist; suitably backed by a whole network of arrondissement political committees; how the law of congregations was applied, heritage of the government that had preceded; how it was applied disloyally, despite the great protest, smothered in an agreed-upon silence, of the great Bernard-Lazare; that it was applied quite otherwise than it had been voted, by a forcing of the text; that consequently its application was an operation of public disloyalty; not only that this application was an act of public disloyalty, but that it was a new application of the principle of *raison d'État*; that *raison d'État*, which had triumphed in the corruption of Dreyfusism, was never so powerful as in the triumph of Combism; the abdication, the great abdication of M. Waldeck-Rousseau; the grandeur and the unique sadness of this departure, which appeared from the start an eternal departure; how, in his retreat itself, and in the preparation of his death, he tried, a second, and a last time, to save the Republic; of the resistance which little by little recognized itself among the true republicans; of this resistance which was organizing itself; what admirable efforts, quickly repressed by illness and by the advances of death, M. Waldeck-Rousseau imposed upon himself to give, with a last turn of the helm, the right line; and the shameful reception he received; from men who owed him everything; who without him would have been nothing, condemned to or condemned by reactionary nationalist demagogy; in what spirit the separation of the Churches and of the State was prepared; but in what spirit it was to be carried out; conceived in a Combist spirit; but carried out in a much more republican spirit; that the law in the course of being voted on the Separation of the Churches and of the State appears to be the continuation of the law on Congregations; but that what happens to the law on Separation is the contrary of what came to pass with the law on Congregations; that the law on Congregations, prepared, made, and voted Waldeckist, was executed, applied Combist; and that the law bearing separation of the Churches and of the State on the contrary, prepared Combist, was amended juridically, will be voted rather juridically, that is to say, in a certain sense a little Waldeckist; what was the policy of the Government toward the Holy See; and what had been the policy of the Holy See toward the French government; how the anticlericals conducted themselves; how the anti-Catholics conducted themselves; how the clericals conducted themselves; how the Catholics did not conduct themselves; how the liberals, the libertarians, the men and the citizens of liberty, began to take hold of themselves again, and how at last they conducted themselves; how at last the great death of Waldeck-Rousseau was known; how this death, this slow death, was at once judged a misfortune absolutely irreparable; how the law of workers' pensions was adjourned, how the law establishing an income tax was further adjourned; why; whether it is true that General André, minister of war, today forgotten, disorganized the army, which was still rather organized; in what sense and how; whether it is true that M. Camille Pelletan, today a journalist, then minister of the navy, finished disorganizing a naval force which was scarcely any longer an organized force; in what sense and how; whether there was not, in the same sense, a disorganization of France itself; that there was assuredly a disorganization, a decomposition, and a corruption of the old Dreyfusism; assuredly a disorganization, a decomposition, and a corruption of the old socialism; that Dreyfusism, becoming governmental, political, parliamentary, ceased to be a true Dreyfusism; that socialism, becoming governmental, political, parliamentary, became statism and ceased to be a true socialism; how the revolutionary spirit was wounded in its deepest sources; how the French revolutionary tradition was injured in its most ancient resources; how a universal Jaurèsism for nearly four years held sway; for it is not enough to say that it reigned; that is to say, a political and social opportunism without the grandeur and without the competence of the old opportunists; how anarchism itself did not remain unharmed; having received many blows, having admitted many political and literary contaminations; how a little popular and jesting fellow can become a great tyrant without one's perceiving it; how the popularity of Caesarism makes the most dangerous outcome of democracies; how easy it is to establish an autocracy in France, provided one respects certain forms, at the cost of respecting no reality, no liberty; how the Republic, by dint of guarding itself against the invasions of external Caesarisms, in a manner so to speak professional, was condemned not to see the *intra*-vasions of the much more dangerous interior Caesarism rising; but how there still remained a few free citizens; how delation, which had always been in the practice of governments and parties, was organized into an official theory, governmental, political, parliamentary, and ostensibly republican; thus how Freemasonry, which in heroic times had rendered so many and so true services to the Republic, to liberty, to free thought, all at once, having betrayed liberty, free-thought, came near making the Republic lose all the advantage it had once helped her to obtain; and free-thought all the advantages it had once helped to obtain for free thought; how from the beginning of this ministry favor, the privilege of favor, political favor, governmental favor, which had always been in the practice of governments and parties, in political mores, was scandalously erected into an official theory, governmental, political, parliamentary, and ostensibly republican; how a League instituted for the defense of the Rights of Man and of the Citizen itself became, despite courageous resistances, fairly numerous, a parliamentary political organism; how it somewhat neglected the old rights of the old men, and the old rights of the old citizens; how all these old rights became the least of its cares, far from remaining the eldest of its principles; how this great League, instituted by serious authors, by just men, by Fathers of the Republic for nobler destinies, despite courageous resistances came to miss no occasion of demagogy; how it did political work in the accomplishment of an officious Combism, a second Combism doubling, redoubling official Combism; an annex of official Combism; how it intervened in the execution of the anti-congregationist law; how it did not intervene as it should have in the separation of the Churches and of the State; how it made itself, despite courageous resistances, the fomenter of delation; how at last Combism collapsed suddenly; at least in appearance, for, after all, the collapse was not sudden; under what apparent and real thrusts; under what real, non-apparent pressures; that there were in the foundering of Combism, besides a growing general disgust, besides a sort of impossibility of continuing almost officially noted in due parliamentary language, political causes, perhaps singular, and a little mysterious; good ones and bad ones, as always; perhaps, this time, and by exception, as many good ones as bad ones; that there had always been during the Combist domination antagonism between the presidency of the council and the presidency of the Republic; but that this antagonism, begun in muffled struggles, continued in political campaign, finally pursued in almost open and sentimental battle, does not explain everything; that these sorts of external campaigns doubtless never explain everything in a foundering, in such a foundering; how the foundering of the Combist domination was perhaps above all an interior foundering, in which the principal complicity was doubtless the complicity of the government which was disappearing; of certain members at least of this government; not so much perhaps of that very important and united group of members of the government which inside the ministry had formed from the beginning a permanent counter-government, perfectly constituted, in opposition to the president of the council, but on the contrary of the president of the council himself and of the few members of his cabinet who accompanied his fortune; thin company, despite certain appearances of force and domination; how perhaps, at bottom, the cunning fellow was not displeased to disappear at that moment; how his departure was singular, precipitate, apparently voluntary, doubtless voluntary in another sense and more automatic, more willed than one has generally thought; than he showed it himself; or let it be seen; that the cunning little populist felt difficulties approaching, impossibilities coming on; that being all the same head of the government he had reasons, which we did not know, to feel rising that storm which we have known since; and that he must indeed have ended by perceiving that questions were rising, which would be more difficult to resolve than simply to bother the priests; here, for the path must not be too direct either, here I would have made a return upon the theory of governmental favors; I would have shown how the practice of governmental favors belonged to all governments and to all parties; but how, in the order of public or private scandal, there is an abyss between practice and theory; how the putting into official theory of an old governmental procedure had unhinged consciences not accustomed; not accustomed to resolve cases of conscience anywhere but in manuals of morals or of literature; here one had a case admirably real; with all the exigencies of the real, all the inconveniences, all the malversations, that perpetual refusal to enter into our preliminary frameworks; how, M. Combes having fallen, M. Rouvier remained the only possible president of the council; whether M. Rouvier had not already been the only possible minister of finance designated for the constitution of the preceding cabinet; whether in the constitution of that preceding cabinet the unanimous designation of M. Rouvier for the ministry of finance had not really had a capital, primordial importance; whether in that constitution the unanimous attribution of the portfolio of finance to M. Rouvier had not had much more importance, and especially much more real importance, than the attribution, half spontaneous, half calculated, half neglected, of the portfolio of the interior and of the presidency of the council to a senator former minister of public instruction, vague, of poor memory, M. Justin-Louis-Émile Combes; I would have examined, more generally, and more durably, whether the financial policy of M. Rouvier has not commanded the whole government of the Republic since the very constitution of the Combes ministry, whether it has not been, for a long time, the only brake, whether, for a long time, it alone has not made the lower limitation of Combism; whether, still more generally, and more durably, all our policy has not been commanded, for several years already, by the greatest financial difficulties, by the gravest budgetary menaces; aggravated still by so many promises of so many onerous reforms; democratic virtues overloading financial vices, and democratic vices overloading financial virtues, in such a way that in the last analysis virtues and vices, democracy and finance, everything falls back as a burden on the back of the taxpayer; from which I would have returned to the internal dissensions of the cabinet so singularly constituted by M. Combes, and so singularly commanded; so rebellious, so badly obedient, so badly in hand, so disobedient, and, at the same time, so obedient; I would have examined particularly M. Rouvier's systematic opposition to Combism; finally passing to the ministry of M. Rouvier, a little tired, I would have marked the relaxation, the easing, perhaps a little deceptive, that followed the departure of M. Combes; I would have rested there like everyone, wrongly, perhaps; doubtless wrongly, for a storm was rising, which none of us saw coming; and during the year which remained to us before the end of the legislature I would have like everyone made my separation of the Churches and of the State; I would have like everyone noted that this separation had been made, at least in the Chamber, more or less honestly; that is to say that it had been made in no way as M. Combes had imagined it, and as he had taken care to announce it himself, that it had not been an exercise of persecution, an attempt at persecution, at suppression of the Church by the State, an attempt at oppression, at anti-Catholic domination, pretendedly anticlerical, but that it had revealed a sincere effort of mutual liberation, that one had seen there what the parliamentarians had almost weaned us from seeing: work, parliamentary; that it had resulted in a first serious program of organized mutual liberty; in a word that it had not been Combist, but much more republican.
+I expected it, myself like everyone else. One must expect one's trade, and the obligations of one's trade, the periodical obligations. No trades imply periodical obligations, the word says so, like the making of periodicals. One ought to expect it. One gets used to it. One gets through it by rotations of crops, and [p. 10] one comes very well, like modern lands, to do without fallows.
 
-After the separation what to do, except, like all the parliamentary political world, to go on vacation; thus in the torpor which never fails to be provoked by officially important events, and during what we pleasantly call the leisures of vacations, patiently I should have written my cahier of recapitulation; I should have enumerated the events; I should have counted, measured in all tranquillity the events present; I should have invoked the events absent; in an imperious voice, which is the proper voice of the historian; and when I should not have found myself in agreement with the events, I should have declared, in that voice, that it was the events that were wrong; the docile events, present, absent, all equally serious, all equally important, all equally organized, all equally explained, would have formed one or several single-file lines that I would have unrolled, wound up skillfully; out of all these lay events, I should have made rosaries; beforehand I would have aligned them; at length, as one used to do in the old military army; *event number three, step out; event number twenty-five, step back, you are stepping out too much*; I should have fattened the lean events, slimmed down the over-fat facts; by such individual *observations* one used to obtain the fine alignments; by such corrections I should have regularized the facts; and my facts being all put back on the same plane, as is just, none surpassing the other, none surpassing his neighbor on the left or his neighbor on the right, enumerated in this perfectly democratic equality, we too should have formed chains, and the rosaries of events formed the linking of my discourse, and I was at peace, and I was becoming a serious historian, and my old comrade Ischarioth, — I put two *h*'s so that his name may be more a savant's name, — my old comrade Ischarioth no longer said to me amiably that I, at least, had the habit of speaking of subjects of which I did not know the first word.
+In spite of myself, through the ministry of these cahiers, I have become all the same a little bit of a journalist; that is to say a man who follows events; I do not defend myself against it; I ought to have neither shame nor remorse for it; a journalist by the fortnight, if one may say so, I shall not disown the trade that I ply; a journalist by the month or by the half-year, a journalist in short, my misery is the common misery: I must follow events, an excellent exercise for finally convincing oneself that events truly do not follow us.
 
-It was a shock; I should have made my cahier quite quietly at the corner of my fire, at least on the side of work; we should all have plied our trades quite quietly; especially those who have none, and who are the most serene of men; and indeed there would have been nothing left but to write it, this cahier; writing is nothing, all our young people know it; it was made in advance; there was nothing left but to draft it; a vacation exercise, in short; naturally, and like every good Frenchman, I should have known nothing of foreign policy; but I should have spoken of it a little, out of international politeness; and because a good historian must leave untreated no part of the subject which his schoolmasters or his masters the events have given him to treat; to mistreat is worth a hundred times better than not to treat at all: such is the great modern principle of international work.
+They doubtless have something else to do; better or worse; a journalist, fortnightly or half-yearly, I could not let this legislature fall and the next elections prepare themselves without trying to cast back a historian's look upon the events of these last four years; a fairly large number of these events appeared to me important, serious; as they came about they had seemed to me important; I was not quite sure that they appeared so to me as much today; but, in our miserable trade, we must pretend to believe it; of themselves they organized themselves, spaced themselves out, drew the plan of the cahier that I had to do; truly this cahier was all done, like those cahiers that certain authors bring me; there was nothing left but to write it; that is to say that there was nothing left but to do it; the resignation of Waldeckism and the beginning of Combism; how Combism claimed to be the direct filiation of Waldeckism; sincerely perhaps, at least for certain men, and for certain circumstances, and for [p. 11] a certain part, and for certain ideas; mendaciously to be sure, for almost all persons, in almost all circumstances, for the greatest part, and for almost all ideas; to measure, to dose the legitimacy of this claim; how yes Combism was in a certain sense the filiation of Waldeckism; how it was not its direct filiation, but a bastard filiation; how it was to become, how it became rather rapidly its very negation; how, in fact and in possession, it became the master of the inheritance, legitimate heir in a certain sense, supposititious heir for the greatest part, usurper, unworthy more and more from day to day; how this filiation, real, claimed, slipped away from day to day as Combism made its way toward the domination of the Republic; the Combist domination; whether the establishment of the Combist domination was not essentially an establishment of the Jauressist domination; the Combist domination; whether the exercise and the maintenance of the Combist domination was not essentially the exercise and the maintenance of the Jauressist domination; entirely during almost all the time; scarcely lightened toward the end, with unforeseen returns all the more frenzied, all the more senseless, in that everyone, and the interested parties almost as much as anyone, felt the ruin of the system to be imminent; and that this ruin, once acquired, once obtained, would remain definitive; that one would not come back to it again; how and by how much this form of Caesarism was more dangerous than all the earlier forms; how and by how much this form not yet tried, precisely, in part, because it had not been tried [p. 12] yet, was profoundly more dangerous than all the forms hitherto known and classified; how it manifested itself; how it was organized; how it acted; by what procedures; or even by what methods; how it culminated and came down again in radiating; in what it resembled the known forms; in what it was new; that the government of the Republic and the true, old, traditional and religious republicans, I mean the men who had that true religion of the Republic, by dint of having their eyes fixed on the old realities, on the recent threats, on the present intentions, on the new appearances of military Caesarism, by dint of being frightened, terrified, fascinated by it, were inevitably to fall, and quite innocently, into the realities of civil Caesarism; which is the more dangerous, military Caesarism or civil Caesarism; that it is perhaps civil Caesarism; precisely because hitherto one has been much less wary of it; of the moral innocence of the old republicans; and also of their mental innocence, which we commonly name ignorance; that through fear and through fascination of military Caesarism this ignorance was infallibly to fall into civil Caesarism; that through fear and through fascination of Caesarism in epaulettes, it was infallibly to fall into Caesarism in a jacket; that it is today demonstrated that a man can with impunity exercise a pitiless Caesarism in the Republic, provided that he is not a handsome man, that he is not a military man, that he wears even civilian dress badly, above all that he does not know how to ride a horse; finally, that one can name him *petit père* So-and-so; that if [p. 13] need be were he ugly in a popular way, it would only be the better for it; of the capital importance of the designation of *petit père* in our contemporary history; and in the organization of demagogy; that the popularity of the kind called *petit père* is the most essential of all for an ambitious man; that it is therefore also the most dangerous for the reality of the Republic; thus, that the very characteristics which were so to speak obligatory and constitutional for the old classical Caesarian ambitions, have on the contrary become, for the modern contemporary Caesarist ambitions, the most automatic causes of impediments; that M. Berteaux did the greatest harm to his candidacy for the presidency of the Republic by riding a horse, with boots, even civilian ones, at the last great military maneuvers of this September; that one of his friends ought to tell him so; that one must not know how to ride a horse, how to dress, even in a frock coat, have spurs, carry oneself handsomely; above all, that one must absolutely not recall Félix-Faure; that everything is permitted on the contrary, and that everything is promised to every little fellow little *petit père* little man of the people; suitably supported by a whole network of political committees of the *arrondissement*; how the law on the congregations was applied, an inheritance from the government that had preceded; how it was applied disloyally, despite the great protest, stifled in an agreed silence, of the great Bernard-Lazare; that it was applied quite otherwise than it had been voted, by a forcing of the text; that consequently its application was an operation of public disloyalty; not only that this application was an act of public disloyalty, but that it was a [p. 14] new application of the principle of reason of State; that reason of State, which had triumphed in the corruption of Dreyfusism, was never so powerful as in the triumph of Combism; the abdication, the great abdication of M. Waldeck-Rousseau; the grandeur and the unique sadness of that departure, which appeared from the first an eternal departure; how, in his very retirement, and in the preparation of his death, he tried, a second, and a last time, to save the Republic; of the resistance which little by little was recognizing itself among the true republicans; of this resistance which was organizing itself; what admirable efforts, quickly checked by illness and by the advances of death, M. Waldeck-Rousseau imposed upon himself to give, with a last turn of the helm, the straight line; and the shameful reception that he received; on the part of men who owed him everything; who without him would have been nothing, condemned to or condemned by the reactionary nationalist demagogy; in what spirit the separation of the Churches and the State was prepared; but in what spirit it was to be carried out; conceived in a Combist spirit; but carried out in a much more republican spirit; that the law now being voted on the Separation of the Churches and the State appears to be the continuation of the law on the Congregations; but that what is happening to the law on the Separation is the contrary of what befell the law on the Congregations; that the law on the Congregations, prepared, made, and voted Waldeckist, was executed, applied Combist; and that the law bearing separation of the Churches and the State on the contrary, prepared Combist, was amended juridical, will be voted fairly juridical, that is to say, in a certain sense, a little Waldeckist; what was the policy of the Government [p. 15] toward the Holy See; and what had been the policy of the Holy See toward the French government; how the anticlericals conducted themselves; how the anti-Catholics conducted themselves; how the clericals conducted themselves; how the Catholics did not conduct themselves; how the liberals, the libertarians, the men and the citizens of liberty, began to recover themselves, and how they conducted themselves at last; how the great death of Waldeck-Rousseau was known at last; how this death, this slow death, was at once judged an absolutely irreparable misfortune; how the law on workers' pensions was adjourned; how the law bearing establishment of an income tax was over-adjourned; why; whether it is true that General André, minister of war, forgotten today, disorganized the army, which was still fairly organized; in what sense and how; whether it is true that M. Camille Pelletan, today a journalist, then minister of the navy, finished disorganizing a naval army which was hardly any longer an organized force; in what sense and how; whether there was not, in the same sense, a disorganization of France itself; that there was assuredly a disorganization, a decomposition, and a corruption of the old Dreyfusism; assuredly a disorganization, a decomposition, and a corruption of the old socialism; that Dreyfusism, in becoming governmental, political, parliamentary, ceased to be a true Dreyfusism; that socialism, in becoming governmental, political, parliamentary, became statism and ceased to be a true socialism; how the revolutionary spirit was stricken in its deepest sources; how the French revolutionary [p. 16] tradition was injured in its oldest resources; how a universal Jauressism raged for nearly four years; for it is not enough to say that it reigned; that is to say a political and social opportunism without the grandeur and without the competence of the old opportunists; how anarchism itself did not remain unscathed; having received many blows, having admitted many political and literary contaminations; how a little popular and joking fellow can become a great tyrant without one's noticing it; how the popularity of Caesarism makes the most dangerous outcome of democracies; how easy it is to establish an autocracy in France, provided that one respects certain forms, even if one respects no reality, no liberty; how the Republic, by dint of guarding itself against the invasions of external Caesarisms, in a manner so to speak professional, was condemned not to see rising the intravasions of the much more dangerous internal Caesarism; but how there still remained a few free citizens; how delation, which had always been in the practice of governments and parties, was organized into official, governmental, political, parliamentary, and supposedly republican theory; thus how freemasonry, which in heroic times had rendered so many and such true services to the Republic, to liberty, to free thought, at a single stroke, having betrayed liberty, free-thought, nearly made the Republic lose all the advantage which it had formerly contributed to making it obtain; and free-thought all the advantages which it had formerly contributed to making thought that is free obtain; how from the [p. 17] beginning of this ministry favor, the privilege of favor, political favor, governmental favor, which had always been in the practice of governments and parties, in political mores, was scandalously erected into official, governmental, political, parliamentary, and supposedly republican theory; how a League instituted for the defense of the Rights of Man and of the Citizen itself became, despite courageous resistances, fairly numerous, a parliamentary political organ; how it neglected somewhat the old rights of the old men, and the old rights of the old citizens; how all these old rights became the youngest of its cares, far from having remained the eldest of its principles; how this great League, instituted by serious authors, by just men, by Fathers of the Republic for nobler destinies, despite courageous resistances came to miss no longer any occasion for demagogy; how it did political work in the accomplishment of an unofficial Combism, a second Combism doubling, redoubling the official Combism; an annex of the official Combism; how it intervened in the execution of the anticongregationist law; how it did not intervene as it should have in the separation of the Churches and the State; how it made itself, despite courageous resistances, the abettor of delation; how at last Combism collapsed suddenly; at least in appearance, for, after all, the collapse was not sudden; under what thrusts apparent and real; under what pressures real and not apparent; that there were for the downfall of Combism, besides a growing general disgust, besides a sort [p. 18] of impossibility of continuing almost officially certified in due parliamentary language, political causes, perhaps singular, and a little mysterious; good ones and bad ones, as always; perhaps, this time, and by exception, as many good as bad; that there had always been during the Combist domination antagonism between the presidency of the council and the presidency of the Republic; but that this antagonism, begun as a muffled struggle, continued as a political campaign, finally pursued as an almost open and sentimental battle, does not explain everything; that these sorts of external campaigns doubtless never explain everything in a downfall, in such a downfall; how the downfall of the Combist domination was perhaps above all an internal downfall, in which the principal complicity was doubtless the complicity of the government that was disappearing; of certain members at least of that government; not so much perhaps of that very important and united group of members of the government who inside the ministry had formed from the origin a permanent counter-government, perfectly constituted, in opposition to the president of the council, but on the contrary of the president of the council himself and of the few members of his cabinet who accompanied his fortune; a slender company, despite certain appearances of force and of domination; how perhaps, at bottom, the wily fellow was not sorry to disappear at that moment; how his departure was singular, precipitate, apparently voluntary, doubtless voluntary in another sense and more automatic, more willed than one has generally thought; than he himself showed it; or let it be seen; that the wily little [p. 19] man of the people felt the difficulties approaching, the impossibilities coming; that being all the same head of the government he had reasons, of which we were ignorant, for feeling the rise of that storm which we have known since; and that he was bound in the end to perceive that questions were rising, which would be more difficult to resolve than simply pestering the curés; here, for the road must not be too direct either, here I would have made a return upon the theory of governmental favors; I would have shown how the practice of governmental favors was of all governments and of all parties; but how, in the order of public or private scandal, there is an abyss between practice and theory; how the putting into official theory of an old governmental procedure had unhinged consciences not accustomed; not accustomed to resolving cases of conscience elsewhere than in manuals of morals or of literature; here one had an admirably real case; with all the exigencies of the real, all the inconveniences, all the malversations, that perpetual refusal to enter into our preliminary frames; how, M. Combes fallen, M. Rouvier remained the only possible president of the council; whether already M. Rouvier had not been the only possible minister of finance indicated for the constitution of the preceding cabinet; whether in the constitution of that preceding cabinet the unanimous designation of M. Rouvier for the ministry of finance had not truly had a capital, primordial importance; whether in that constitution the unanimous attribution of the portfolio of finance to M. Rouvier had not had much more importance, and above all much more real importance, than the attribution, [p. 20] half spontaneous, half calculated, half careless, of the portfolio of the interior and of the presidency of the council to a senator, former minister of public instruction, vague, of paltry memory, M. Justin-Louis-Émile Combes; I would have examined, more generally, and more durably, whether the financial policy of M. Rouvier has not commanded the whole government of the Republic since the very constitution of the Combes ministry, whether it was not, for a long time, the only brake, whether, for a long time, it alone did not make the lower limitation of Combism; whether, more generally still, and more durably, all our politics was not commanded, for several years already, by the greatest financial difficulties, by the gravest budgetary threats; aggravated further by so many promises of so many onerous reforms; the democratic virtues overloading the financial vices, and the democratic vices overloading the financial virtues, in such a way that in the last analysis virtues and vices, democracy and finance, everything falls back as added weight on the taxpayer's back; whence I would have come back to the internal dissensions of the cabinet so singularly constituted by M. Combes, and so singularly commanded; so rebellious, so ill obeying, so ill in hand, so disobedient, and, at the same time, so obedient; I would have examined particularly the systematic opposition of M. Rouvier to Combism; finally passing to the ministry of M. Rouvier, a little tired, I would have marked the easing, the relaxation, perhaps a little deceptive, which followed the departure of M. Combes; I would have rested in it like everyone else, wrongly, perhaps; wrongly no doubt, for a storm was rising, which none of us saw coming; and [p. 21] during the year which remained to us before the end of the legislature I would like everyone else have done my separation of the Churches and the State; I would like everyone else have noted that this separation had been done, at least in the Chamber, more or less honestly; that is to say that it had in no way been done as M. Combes had imagined it, and as he had taken care to announce it himself, that it had not been an exercise in persecution, an attempt at persecution, at suppression of the Church by the State, an attempt at oppression, at anti-Catholic domination, claimed to be anticlerical, but that it had revealed a sincere effort of mutual liberation, that one had seen in it what the parliamentarians had almost disaccustomed us to seeing: work, parliamentary work; that it had ended in a first serious program of organized mutual liberty; in a word that it had not been Combist, but much more republican.
 
-It was a start; for a whole week, or nearly so, in short for a certain number of days that seemed to make more than a week, but which made a whole, an ensemble like a week, Paris, capital of the world, had received the king of Spain; an event at once glorious, solemn, and unnoticed; a king: under the Republic, we have seen so many of them, kings; singular week, customary event, half rejoicing, half festival, half fine weather, half work; without interrupting anything, because the year was not finished, because there had been much work, and there was still much in progress, all the same one was going to watch the king pass a little, *just to call upon him*, as one of our good collaborators had said; half fine weather, half gray weather, half sunny weather; year half elapsed; work half lapsed; half time of rest, half time of work, half time of leisure, half time of sleep; time of puns and of rhymes, which are puns risen in the world; not time of serious prose, of honest and serious prose, of seriated prose; not the end of a year, finished end, completed end, noted, correct, official, but a finishing, slow secret finishing of a year which still was not entirely finished and which nevertheless was hollowing itself from within; of a year which still could bring us what surprises, what griefs; work, sleep, and leisure, the *three eights* together and no longer end to end; no longer juxtaposed, jointed, but melted, functioning simultaneously, for the greatest confusion of the mind itself and of images, for the greatest rest and the maximum unwinding; melted like that melted weather of vapor and sun; of half sun together; or finally one arranged, as if by chance, to find oneself on the path of certain itineraries that one knew vaguely to be the itineraries of the cortèges, and that some pretended not to know, but they found themselves there all the same, and that the newspapers gave every morning; one never read the newspapers; but one knew the itineraries all the same, one knows not how; and then the king seemed to do it on purpose, that morning, not to leave the quarter; it was his fault; his; and not ours, who are neither royalists nor lazy; he never went away; the Panthéon, Notre-Dame, the Hôtel-de-Ville, circuits to hold for a whole morning, slownesses, stops, attentions, restraints, stages which certainly would not finish at the stroke of noon, all the houses of ceremonies; the squares, the parvises, the bridges; worn out by an enormous series, which was the sixth, scarcely out of the *Gobineau*, which was considerable among all, the head heavy with cares, racked with worries, it was amusing to take the arm of a true friend, — we know one another, — and to go for a quarter of an hour to mingle as idlers with the old good people of Paris; the quarter of an hour became half an hour, three quarters of an hour; infallibly one met some friend, who, sly, was doing the same, and who without more ado reproached you with being a frightful militarist.
+After the separation what was there to do, if not, like the whole parliamentary political world, to go on vacation; thus in the torpor that officially important events never fail to induce, and during what we agreeably call the leisure of the vacation, patiently I would have written my cahier of recapitulation; I would have enumerated the events; I would have counted, measured in all quietude the events present; I would have invoked the events absent; in an imperious voice, which is the proper voice of the historian; and when I had not found myself in agreement with the events, I would have declared, in that voice, that it was the events that were wrong; the docile events, present, absent, all equally serious, [p. 22] all equally important, all equally organized, all equally explained, would have made one or several Indian files which I would have unrolled, rolled up learnedly; of all these lay events, I would have made rosaries; beforehand I would have aligned them; at length, as was done in the old military army; *event number three, step out; event number twenty-five, step back, you are out too far*; I would have fattened the lean events, thinned the facts that were too fat; by such individual *observations* one used to obtain the fine alignments of old; by such dressings of the line I would have regularized the facts; and my facts being all put back on the same plane, as is just, none going beyond the other, none going beyond his neighbor on the left or his neighbor on the right, enumerated in this perfectly democratic equality, we too would have formed chains, and the rosaries of events formed the concatenation of my discourse, and I was at peace, and I was becoming a serious historian, and my old comrade Ischarioth, — I put in two *h*'s so that his name may be more of a learned name, — my old comrade Ischarioth no longer told me amiably that I, at least, was in the habit of speaking of subjects of which I did not know the first word.
 
-Houses, old houses of ceremonies; houses of ancient ceremonies and likewise perpetually the same houses of young ceremonies; houses of the elders; houses of the glorious dead; imperishable monuments, which fatally shall perish; the four cardinal points of the glory of Paris; and through this perpetual capital representation of Paris, through this representation eternally eminent, at the same time and inseparably the four cardinal points of all the glory of all France; memory of cut stone; memory living nevertheless, perfectly living, more living than so many men who today walk along the modern paths; French monumental memory; monarchical monuments and inseparably profoundly popular monuments; monuments ancient and perpetually new; monarchical monuments and perpetually democratic, and today properly republican, and tomorrow whatever one will, provided they exist, and on all the days to come whatever it will be necessary that they be, because they exist, monuments which shall be on all days, until the day of their death, and which shall not perish, like so many precarious modern monuments, long before the day of their natural death; monuments eternally monuments; always full of an eternal interior meaning, eternally manifested by the worth of the stone, eternally drawn by the exterior eternity of the line; monarchical monuments, royal monuments, religious monuments, monuments of the old regime and of every new regime, imperial monument, everywhere and always not only popular monuments, but monument-people; the four great god-Termini of the glory of Paris; the Arc de Triomphe, — a little more familiarly the Étoile for the drivers of the Thomson buses, French company, — the most considerable monument that has been built in this kind, says the little Larousse, the Arc de Triomphe de l'Étoile, that perfect monument of French imperial glory; built under Louis-Philippe, approximately, or under the Restoration, older nevertheless than the Roman world; the Invalides, that pure masterpiece, that perfect monument of the old royal France; the Panthéon, much more republican, having been built under Louis XV, the dynastic republican Panthéon, the deconsecrated Panthéon, which had never, by its very plans, been seriously consecrated, the Panthéon, which it is very elegant to mock, but which it would be better to learn to know how to look at a little as this monument demands. Notre-Dame, finally, whose name says everything. New monuments.
+It was a shock; I would have done my cahier quite peacefully by my fireside, at least as regards the work; we would all have plied our trades quite peacefully; especially those who have none, and who are the most serene of men; and indeed there would have been nothing to do but write it, this cahier; writing is nothing, all our young people know it; it was done in advance; there was nothing to do but [p. 23] draft it; a vacation exercise, in short; naturally, and like every good Frenchman, I would have been ignorant of everything in foreign policy; but I would have spoken of it a little, out of international politeness; and because a good historian must leave untreated no part of the subject that his schoolmasters or his masters the events have given him to treat; to maltreat is worth a hundred times more than not to treat at all: such is the great modern principle of international work.
 
-\[To know to what degree the Invalides is a perfect monument perfectly, one must look at it, for example, from the windows of the drawing-room of the apartment situated on the fifth floor of number 2 of the avenue de Villars.\]
+It was a start; during a whole week, or almost, in short during a certain number of days which seemed to make more than a week, but which made a whole, an ensemble like a week, Paris, capital of the world, had received the king of Spain; an event at once glorious, solemn, and unnoticed; a king: under the Republic, we have seen so many of them, of kings; singular week, habitual event, half rejoicing, half holiday, half fine weather, half work; without interrupting anything, because the year was not finished, because there had been much work, and there was still much of it in hand, all the same one went to see the king pass a little, *histoire de le visiter,* as one of our good collaborators had said; half fine weather, half gray weather, half sunny weather; year half run out; work half fallen off; half a time of rest, half a time of work, half a time of leisure, half a time of sleep; a time of puns and of rhymes, which are puns that have risen in the world; not at all a time of serious prose, of honest and serious prose, of prose in series; not the end of a year, an end completed, an end ended, certified, correct, official, but an ending, the slow secret ending of a [p. 24] year which still was not quite finished and which yet was hollowing itself from within; of a year which still could bring us what surprises, still, and what sorrows; work, sleep, and leisure, the *three eights* together and no longer end to end; no longer juxtaposed, jointed, but melted, functioning simultaneously, for the greatest confusion of the mind itself and of images, for the greatest rest and the maximum relaxation; melted like that melted weather of vapor and sun; of half sun together; or in short one arranged, as if by chance, to find oneself on the path of certain itineraries which one vaguely knew to be the itineraries of the processions, and which some pretended not to know, but they found themselves there all the same, and which the newspapers gave every morning; one never read the newspapers; but one knew the itineraries all the same, one does not know how; and then the king seemed to be doing it on purpose, that morning, not leaving the neighborhood; it was his fault; his; and not ours, who are neither royalists nor idlers; he never went away; the Panthéon, Notre-Dame, the Hôtel-de-Ville, circuits to last a whole morning, delays, stops, attentions, detentions, halts which would certainly not be over at the stroke of noon, all the houses of ceremonies; the squares, the parvis, the bridges; worn out by an enormous series, which was the sixth, barely emerged from the *Gobineau,* which was considerable among them all, one's head heavy with cares, unhinged with worries, it was amusing to take the arm of a true friend, — we know that we have some, — and to go for a quarter of an hour to mingle as a gaper with the old and good people of Paris; [p. 25] the quarter of an hour became half an hour, three quarters of an hour; infallibly one met some friend, who slyly was doing as much, and who without more ado reproached you with being a frightful militarist.
 
-It is true that one watched the soldiers pass by; ever since the Dreyfusist parliamentary political General Staff has done everything to reconcile us with the military General Staff, we have refused to reconcile ourselves with the military General Staff, but time has passed, we have become cowardly, and we no longer think ourselves bound to look at the simple soldiers of the second class with a tragic gaze; half consenting we had gone to watch the soldiers pass; the Republic excels at organizing for the pleasure of our eyes and for the satisfaction of our loyalism these great sunlit parades; we went therefore arm in arm, the head heavy, the eyes occupied, the spirit amused, the heart half participating; his comrade was doing the same as he; and it could last a long time.
+Houses, old houses of ceremonies; houses of the ancient ceremonies and together the same perpetual houses of the young ceremonies; houses of the ancients; houses of the glorious dead; imperishable monuments, which fatally will perish; the four cardinal points of the glory of Paris; and by this perpetual capital representation of Paris, by this eternally eminent representation, at the same time and inseparably the four cardinal points of all the glory of all France; memory of hewn stone; living memory nevertheless, perfectly living, more living than so many men who today make their way along the modern ways; French monumental memory; monarchical monuments and inseparably monuments profoundly of the people; monuments ancient and perpetually new; monuments monarchical and perpetually democratic, and today properly republican, and tomorrow whatever one likes, provided that they are, and in all the later days whatever is needed, because they are, monuments which will be always, until the day of their death, and which will not perish, like so many precarious modern monuments, long before the day of their natural death; monuments eternally monuments; always full of an eternal inner meaning, eternally manifested by the worth of the stone, eternally drawn by the outward eternity of the line; monarchical [p. 26] monuments, royal monuments, religious monuments, monuments of the old regime and of every new regime, imperial monument, everywhere and always not only monuments of the people, but people monuments; the four great gods Terminus of the glory of Paris; the Arc de Triomphe, — a little more familiarly the Étoile for the drivers of the Thomsons, a French company, — the most considerable monument that has been built of this kind, says the little Larousse, the Arc de Triomphe de l'Étoile, that perfect monument of French imperial glory; built under Louis-Philippe, approximately, or under the Restoration, older nevertheless than the Roman world; the Invalides, that pure masterpiece, that perfect monument of the old royal France; the Panthéon, much more republican, having been constructed under Louis XV, the dynastic republican Panthéon, the deconsecrated Panthéon, which had never, by its very plans, been seriously consecrated, the Panthéon, which it is very elegant to make fun of, but which it would be better to learn to know how to look at a little as this monument demands. Notre-Dame, finally, whose name says all. New monuments.
 
-Singular people of Paris, a people of kings, a king people; the only people of whom one can say that it is the king people without making a shameful literary figure; profoundly and truly people, just as profoundly, just as truly king; in the same sense, in the same attitude and the same gesture people and king; of the same spirit people and king; a people which receives kings between two times, between two labors, between two pleasures, without ado, without awkwardness, without unseemliness and without any coarseness; a people familiar and at once respectful, as true intimates are; truly the only people which without preparation knows how to give kings an ancient and royal reception; truly the only one which has made revolutions and which has remained not only traditional, but traditionalist to this point; the only one which is traditionalist in full consent of its good will; the only one which is at ease and which knows how to bear itself and to present itself in history, having a long habit of it, having an inveterate habit of this form and of this level of existence, and which is not insolent there, unseemly, coarse, parvenu; the only people that does not slip on the waxed floors of glory; the only people which is revolutionary, and when events present themselves, which introduce kings to it, not only does it know how to receive them, but it finds itself having at hand, to receive them, royal monuments such as no king in the world in any country of the world could bring forth in the same time, could ever bring forth in any time of his country.
+[To know to what point the Invalides are a perfect monument perfectly, one must look at them, for example, from the windows of the drawing room of the apartment situated on the fifth floor of number 2, avenue de Villars.]
 
-Nothing is so good for rest as these apparently tiring strolls in the midst of the people of Paris; the mind is occupied just enough for rest to penetrate it and reign there, sovereign itself, without any contestation; full vacancy would tire, at such moments; but this half-full half-empty is what there is most restful; and there is in this people, all spoiled though it be by half a century of demagogy, so much courage, so much good humor, so much endurance, so much joy; gone out to see the king, one watched the people, the old and already named king people; it was above all he, the people, who was passing and parading, whom one watched pass and parade, who himself watched himself pass and parade; in this time of mutuality to excess, the mutual parade in the simple street, the mutual spectacle make of it an application, of mutuality, the oldest and most durable of applications; and it is a popular theater that beats all the laborious *Popular Theaters* of our bookish folk; at bottom it was all one; the people, the king; the king, the people; it was all one because it was all one same spectacle, and, together, in a sense, all one same spectator; and even this old king people was more royal, more king, more accustomed to its trade than this young heir of a relatively young dynasty; the year had been heavy, painful, unhappy for everyone; I myself bore on the nape of my neck the whole heaviness of this enormous sixth series; of which I have not finished telling you it was enormous; I had eyes drowned from having read so many proofs; the enormous cahier of the *Separation*, whatever enormous labor, and whatever devotion the author himself had brought to it, I mean fabrication-work, not counting the other, naturally, had left me stupefied, as it seemed to me, for the rest of my days; but what fatigue would resist the frequenting of all this people amused, valiant, courageous of that courage which consists in perpetually beginning again every morning. The old *three eights* at last realized.
+It is true that one was watching the military pass; since the parliamentary political Dreyfusist General Staff has done everything to reconcile us with the military General Staff, we have refused to be reconciled with [p. 27] the military General Staff, but time has passed, we have become cowardly, and we no longer believe ourselves bound to look upon the simple privates second class with a tragic gaze; half consenting we had gone to see the military pass; the Republic excels at organizing for the pleasure of our eyes and for the satisfaction of our loyalism these great sunlit parades; we went along then arm in arm, heads heavy, eyes occupied, minds amused, hearts half participating; one's comrade was doing the same thing as oneself; and that could last a long time.
 
-The only people which appears worthily as a king in the old monuments of its great ceremonies.
+Singular people of Paris, people of kings, king people; the only people of whom one can say that it is the king people without making a shameful literary figure; profoundly and truly people, as profoundly, as truly king; in the same sense, in the same attitude and the same gesture people and king; of the same spirit people and king; a people that receives kings between two beats, between two labors, between two pleasures, without affectation, without embarrassment, without impropriety and without any coarseness; a people familiar and together respectful, as true familiars are; a people truly the only one that without preparation knows how to give kings an ancient and royal reception; truly the only one that has made revolutions and that has remained not only traditional, but traditionalist to this point; the only one that is traditionalist in full consent of its good will; the only one that is at ease and that knows how to hold itself and present itself in history, having a long habit of it, having an inveterate habit of that form and of that level of existence, and [p. 28] that is not insolent there, improper, coarse, upstart; the only people that does not slip on the waxed floors of glory; the only people that is revolutionary, and when events present themselves, which bring kings in to it, not only does it know how to receive them, but it finds that it has at hand, to receive them in, royal monuments such as no king in the world in any country in the world could bring out at the same time, will ever be able to bring out at any time from his country.
 
-We too shall perpetually begin again every morning; every morning of all the rapid days; and all the returns from vacation, which are the darkened mornings of the longest years; singular play of climates, antithetical distribution of dates, which makes the mornings of brief days rise upon the growing day, upon the dawns and upon the growing daybreaks, and the returns from vacation, on the contrary, which are nevertheless the mornings of years, false mornings, false matinees of false days, on the contrary rise upon the diminutions, upon the rains, upon the darkenings of autumns.
+Nothing is good for rest like these apparently tiring walks in the midst of the people of Paris; the mind is occupied just enough for rest to penetrate it and reign there, sovereign itself, without any contestation; full vacuity would be tiring, at such moments; but this half-full half-empty is what is most restful; and there is in this people, spoiled as it may be by a half-century of demagogy, so much courage, so much good humor, so much endurance, so much joy; having gone out to see the king, one looked at the people, the old and already named king people; it was above all they, the people, who were passing and filing by, whom one watched pass and file by, who themselves watched themselves pass and file by; in this time of mutuality to the utmost, the mutual filing by in the simple street, the mutual spectacle make an application of it, of mutuality, the most ancient and the most lasting of applications; and it is a popular theater that beats hollow all the laborious *Théâtres du Peuple* of our bookish men; at bottom it was all one; the people, the king; the king, the people; it was all one because it was all one same spectacle, and, together, in a sense, all one same spectator; [p. 29] and indeed this old king people was more royal, more king, more made to its trade than this young heir of a relatively young dynasty; the year had been heavy, laborious, unhappy for everyone; I myself bore on the nape of my neck all the heaviness of that enormous sixth series; of which people have not finished hearing me say that it was enormous; my eyes were swimming from having read so many proofs; the enormous cahier of the *Séparation,* whatever enormous work, and whatever devotion the author had himself brought to it, I mean the work of manufacture, without counting the other, naturally, had left me stupefied, as it seemed to me, for the remainder of my days; but what fatigue would resist the frequentation of all this people amused, valiant, courageous with that courage which consists in beginning again perpetually every morning. The old *three eights* at last realized.
 
-How not to imitate this people, of whom we are, which we are; that is to say how not to imitate ourselves, how not to be of our own race; how not to prepare ourselves to begin again perpetually tomorrow morning; let us begin therefore by mingling with the amusements of our people, since indeed these amusements are the secret of its strength, giving it the times of halt and the points of resurgence; indispensable; let us watch pass the people who watches the king pass; let us ourselves watch the king pass; here comes the cortège; brouhaha, rumors, and almost immediately the impression that the whole cortège has this in common, that it marches at one same lengthened trot, perfectly cadenced, like a very great mechanical toy; carriages which one guesses at; as much and more than one sees them; at the heart of the cortège, one no longer sees anything: it is the king, and the president of the Republic; here two moving hedges, on either side, like two great herds almost merging into one moving enormous herd; enormous croupes of horses; it is now nothing but these croupes of horses that file past and pass; one does not see the cuirassiers mounted on these horses, because they are higher than one's gaze; they were giant men on colossal horses; one was in the first rank; it is over; but the general and dominant impression that alone remains is of an immense automatic rhythm, of a lengthened trot, easy, well articulated, lifted nonetheless, common to all the cortège, which carried the whole cortège along the ground and made it that it had already passed; this common movement, this primary rhythm commanded the whole spectacle; all these people who paraded for our amusement and who formed a cortège left in memory only the recollection of the common rhythm of all this cortège; in memory carriages, president, king, whom one had not seen, prefect of police, whom one had seen at the head, horses, soldiers were soon no more than apparatuses, half-phantoms rolling and marching at the same pace, with that singular trot, flowing, lifting, solemn and pressed.
+The only people that appears worthily as a king in the ancient monuments of its great ceremonies.
 
-Must I confess that there were many people in the streets? I must. Our democratic hearts will bleed at it, but I must. There were many people who passed in the streets, came and went, looked, allowed themselves to be looked at and got themselves looked at. I must say it: there were many more people pressing in the streets that day than we see hastening to the evening sessions of our useful Popular Universities. Singular people, which does not hasten to the learned lessons of our learned Popular Universities, and which presses itself to ceremonies more or less popular, truly, rather less than more, of a contestable popularity, to royal festivals, to presidential cortèges; which nevertheless are not officially named popular. Ungrateful people. Singular people. Antithetical people. When one gives it these fine little Popular Universities very well-behaved, very prim, sagely scientific, sagely tedious, sagely anarchist if need be, and, if necessary, revolutionary, in the home-cooking style, and, at the outer limit, doctorally undoctrinated, one cannot say, between us, that it hastens there. There are no accidents because of people being crushed at the doors. And on the contrary, let only three horses pass in the street, and immediately there it is, already out, on the threshold of its door. As if three wretched horses, who pass, stamping their feet, the fools, formed a more interesting spectacle than that which so many honorable professors give us gratis, who speak, seated, behind a little desk with green cloth, some standing, some even walking and gesticulating on the platform with their great thin arms, their cuffs, and their false collars. A spirit a little refined, like ours, refuses to conceive even the thought of establishing, between three horses, who pass, and so many learned doctors, who teach, so coarse a comparison.
+We too shall begin again perpetually every morning; every morning of all the rapid days; and all the autumn returns, which are the darkened mornings of the longer years; singular play of climates, antithetical distribution of dates, which brings it about that the mornings of the brief days rise upon the growing day, upon the dawns and upon the growing auroras, and that the autumn returns, on the contrary, which are nevertheless the mornings of the years, false mornings, false forenoons of false days, on the contrary rise upon the diminutions, upon the rains, upon the darkenings of the autumns.
 
-Antithetical people, already ready for Hugo.
+[p. 30] How not imitate this people, of which we are, which we are; that is to say how not imitate ourselves, how not be of our own stock; how not prepare ourselves to begin again perpetually tomorrow morning; let us begin then by mingling in the amusements of our people, since after all these amusements are the secret of its strength, giving it the times of halt and the points of springing up again; indispensable; let us watch the people pass who are watching the king pass; ourselves let us watch the king pass; here is the procession; hubbub, murmurs, and almost immediately the impression that the whole procession has this in common, that it moves at one same extended trot, perfectly cadenced, like a very large mechanical toy; carriages that one divines; as much as and more than one sees them; at the heart of the procession, one no longer sees anything: it is the king, and the president of the Republic; here two moving hedges, on both sides, like two big herds almost merging into one enormous moving herd; enormous cruppers of horses; there is no longer anything but these cruppers of horses filing by and passing; one does not see the cuirassiers who are mounted on these horses, because they are higher than the gaze; they were giant men on colossal horses; one was in the front row; it is over; but the general and dominant impression which alone remains is of an immense automatic rhythm, of an extended trot, easy, well articulated, lifted nevertheless, common to the whole procession, which lifted the whole procession along the ground and made it already past; this common movement, this primary rhythm commanded the whole spectacle; all these people who were filing by for our amusements and who formed [p. 31] a procession left in the memory only the recollection of the common rhythm of this whole procession; in the memory carriages, president, king, whom one had not seen, prefect of police, whom one had seen at the head, horses, soldiers were soon no longer anything but apparatuses, half-phantoms rolling and moving at the same pace, at that singular trot, flowing, lifting, solemn and hurried.
 
-Nothing is so propitious to work as these apparently frivolous amusements; at least now and then; nothing chases away as rapidly, at least for a time, the cares, the worries, the laborious fatigues, all those troubles, all those pains, all those miseries with which the threads of our ordinary lives are woven; truly the memory of that rhythm alone remained in memory; known humanity was divided in two; and in each of the two parts there reigned a perfect equality; one humanity, standing, watched pass, perfectly equal among itself, being entirely immobile in conformity with the same vertical; a passing humanity allowed itself to be watched pass, perfectly equal too, equal among itself, entirely equalized among itself, being entirely mobile in conformity with the same horizontal rhythm, entirely rolling and passing in one same sacred rhythm; the king was no longer a king, nor the soldiers soldiers, but together they were *mobiles*, as our mechanicians say, *mobiles* in movement, together they formed an indivisible cortège, just as the people formed an indivisible people of spectators; and the cortège paraded for the pleasure and for the honor of the people, just as the people watched for the accompaniment and for the honor of the cortège; and just as the most severe vertical equality reigned in the standing people, so the most exact and most commodious equality of movement reigned in the passing cortège; the king was worth a soldier, a soldier was worth the king, since they were magnitudes that passed at the same trot.
+Must I confess that there were many people in the streets? I must. Our democrats' hearts will bleed for it, but I must. There were many people who were passing in the streets, coming and going, looking, letting themselves and making themselves be looked at. I must say it: There were many more people crowding in the streets that day than we see rushing to the evening sessions of our useful Universités Populaires. Singular people, which does not rush to the learned lessons of our erudite Universités Populaires, and which crowds to ceremonies more or less popular, truly, rather less than more, of a contestable popularity, to royal festivities, to presidential processions; which nevertheless do not officially name themselves popular. Ungrateful people. Singular people. Antithetical people. When one makes for it nice little Universités Populaires, very well behaved, very neat and clean, soberly scientific, soberly boring, soberly anarchist at need, and, if necessary, revolutionary, in the homely stewpot style, and, at the extreme limit, doctorally unlearned, one cannot say, between ourselves, that it rushes there. There are no accidents from people being crushed at the doors. And on the contrary, let only three horses pass in the street, and incontinently there it is, already out, [p. 32] on its doorstep. As if three miserable horses, passing, stamping their feet, the fools, formed a spectacle more interesting than the one given to us free of charge by so many honorable professors, who speak, seated, behind a little desk with a green cloth, some standing, some even walking and gesticulating on the platform with their long thin arms, their cuffs, and their detachable collars. A mind somewhat refined, as ours is, refuses to conceive even the thought of establishing, between three horses, which pass, and so many learned doctors, who teach, so coarse a comparison.
 
-Ungrateful people, as Racine says. And truly singular people. Which, having such spectacles, hastens to them. And which in the evening does not hasten to lessons which are nevertheless made expressly for it. When one thinks that this people, every evening, from nine to eleven or from ten to twelve, after an exhausting day of work, could go into halls often well lit to be bored on benches like *normaliens* at lectures; to listen to the latest verses of our little poets, the extreme hypotheses of our latest savants; and it prefers to play hooky during the day to go in fine sunshine to watch military horses parade.
+Antithetical people, already ripe for Hugo.
 
-Truly. Nothing is so propitious to work as these apparently idle strolls; decidedly I saw very well how I would do my cahier; the great abdication of Waldeck-Rousseau, announcement and presage and anticipated imitation of his great death, political death before the natural death, death of the situation before the death of the body, death of the statesman before the death of the man, made for me an excellent starting-point; to which I saw the means of giving an equally excellent sequel; I had found how I should obtain an excellent continuity; without breaking at all the regular linking, without making any part stick out unequally, I should nevertheless insist a little upon this: — and this would furnish me the unity of my cahier; for our masters require of us at once to have no idea, but to have a master-idea, which makes the unity; — I should examine whether for several years the political politics has not been covering, masking a whole financial politics, and I should ask myself whether this financial politics did not present the most serious difficulties, the most serious dangers; Paris truly is unique for ceremonies of this kind; and how all these royal pomps of republican manifestations curiously recalled Hugo; through them as one obtained the true resonance and the true depth and the true unity of Hugo, his true inspiration; an inspiration, a taste, a sense, an idea of pomp, exterior, and of traditional ceremony; thereby were joined and are still joined in him, as they are joined in the programs of the festivities, Notre-Dame and that Panthéon, of which he never said ill except by coquetry, because from that time he had the back-certainty that, dead, he would be buried there; a ceremonial and ceremonious Hugo, the true Hugo at last; forgotten today, because he was a democrat in the last of his days; but, even in democracy, a senator and processional; a manifester of manifestations and a manifester of ceremonies; like the people, with the people, in the people, a Hugo putting himself out to go and see horses pass by, even if they be military, preferably, military, and, upon those military horses, military men, with boots, and red trousers, and white gloves going up to the shoulders, and dark tunics with bright red facings, and helmets of metal; like that immense helmet of bronze and of gold which that Dôme des Invalides makes; a Hugo pacifist no doubt, like the people, in the people, but, like the people, pacifist of grand army; an old Hugo popular military; a Hugo of parades and of march-pasts…
+Nothing is propitious to work like these apparently frivolous amusements; at least from time to time; nothing drives away so rapidly, at least for a time, the cares, the worries, the laborious fatigues, all these vexations, all these sorrows, all these miseries of which the threads of our ordinary lives are woven; truly the recollection of that rhythm remained alone in the memory; known humanity was divided in two; and in each of the two parts there reigned a perfect equality; a standing humanity watched the passing, perfectly equal within itself, being all immobile in conformity with the same vertical; a passing humanity let itself be watched passing, perfectly equal too, equal within itself, all equalized within itself, being all mobile in conformity with the same horizontal rhythm, all rolling and passing with one same sacred rhythm; the king was no longer a king, nor the soldiers soldiers, but [p. 33] together they were mobiles, as our mechanicians say, mobiles in motion, together they formed an indivisible procession, as the people formed an indivisible people of spectators; and the procession filed by for the pleasure and for the honor of the people, as the people watched for the accompaniment and for the honor of the procession; and as the most severe vertical equality reigned in the standing people, so the most exact and the most convenient equality of movement reigned in the passing procession; the king was worth a soldier, a soldier was worth the king, since they were magnitudes passing at the same trot.
 
-When the regiment of halberdiers passes,…
+Ungrateful people, as Racine says. And truly a singular people. Which, having such spectacles, rushes to them. And which in the evening does not rush at all to lessons that are nevertheless made expressly for it. When one thinks that this people, every evening, from nine to eleven or from ten to midnight, after a backbreaking day's work, could go into halls that are often well lighted and be bored stiff on benches like *normaliens* at lectures; listen to the latest verses of our little poets, the extreme hypotheses of our latest scientists; and it prefers to wangle its way out of the day's work to go in fine sunshine and see military horses parade by.
 
-another Hugo than the one our good masters have busied themselves to represent to us, a new and an ancient Hugo, eminently and anciently Parisian, the very unity of the history of Paris, a whole quite other Hugo; a whole Hugo of cortèges, of pomps and of pageantry, of ceremonies at Notre-Dame, were it with those gentlemen of the clergy, commanded if need be, commanded preferably by His Eminence Monsignor the Cardinal-Archbishop of Paris, parades passing over the bridge of the Seine, ecclesiastical, lay, military, civil, on the bridges of the Seine themselves framed quadrilaterally by the straight and perfect lines of the empty quays, empty today and reserved as they were empty and reserved for the festivities, for the parades of the last century, the Hugo of old memories and of ancient ceremonies, who asked only to become the God of the new ceremonies, half royalist, half imperialist, half legitimist, half Orleanist, half popular, half chamberlain, altogether poet, a Hugo Louis-Philippe and English alliance, in short the Hugo of the return of the ashes; what does it matter, provided there be alignments and that there be masses; and that he might always remain faithful to his God, to his king, I mean to Hugo himself; and how easily Paris, on the parvis and on the quays, on the bridges, found itself again the old Paris; how it found itself again, faithful to memories; same crowd, same ceremonies, same monuments; being the same people; same old Panthéon, same antique Notre-Dame; same Seine, especially, and same quays, even though they should not be the same; and even though there should not have been any once; same bridges, even though they have been redone since; and even though once they should not have existed at all; same parvis, even though it should have been opened, created, raised, even though one should have one day buried the feet of Notre-Dame under that horizontal equality of plane earth; and what joy, suddenly, joy of feeling and of intelligence, of memory and of history, together and inseparably of spirit and of senses, and ravishment of surprise of the historian soul, to understand suddenly, to seize, to seize again, to see, to know, to know again, abruptly, with a single glance, — and is it not rather with an inner glance, — to find suddenly within oneself and to understand at last a whole forgotten poet, a whole period one believed abolished, a whole city, a whole past of a whole city; and what a city, Paris, city of stone, people of monuments, people of memories, people of ancient actions, Paris, capital of the world, capital city, a whole age that one believed elapsed.
+Truly. Nothing is so propitious to work as these apparently idle walks; decidedly I saw very well how I would make my cahier; the great abdication of Waldeck-Rousseau, announcement and presage and anticipated imitation of his great death, political death before natural death, death of the situation [p. 34] before the death of the body, death of the statesman before the death of the man, made me an excellent beginning; to which I saw the means of making myself an equally excellent continuation; I had found how I would obtain an excellent continuity; without at all breaking the regular sequence, without making any part stand out unequally, I would all the same insist a little on this, however: — and this would furnish me the unity of my cahier; for our masters ask of us at once to have no idea, but to have a master idea, which makes the unity; — I would examine whether for several years political politics had not been covering, had not been masking a whole financial politics, and I would ask myself whether this financial politics did not present the gravest difficulties, the gravest dangers; Paris truly is unique for ceremonies of this kind; and how curiously all these royal pomps of republican manifestations recalled Hugo; how through them one obtained the true resonance and the true depth and the true unity of Hugo, his true inspiration; an inspiration, a taste, a sense, an idea of pomp, exterior, and of traditional ceremony; through that were joined and are still joined in him, as they are joined in the programs of the festivals, Notre-Dame and that Panthéon, of which he never spoke ill except out of coquetry, because from that time on he had the certainty at the back of his mind that, dead, he would be buried there; a ceremonial and ceremonious Hugo, the true Hugo at last; forgotten today, because he was a democrat toward the end of his days; but, in democracy itself, a senator and processional; a manifester of manifestations and a manifester of ceremonies; like the people, with the people, [p. 35] in the people, a Hugo putting himself out to go and see horses pass, were they even military, preferably military, and, on top of these military horses, military men, with boots, and red trousers, and white gloves coming up to the shoulders, and dark tunics with brilliant red facings, and helmets of metal; like that immense helmet of bronze and gold that is made by that Dome of the Invalides; a pacifist Hugo no doubt, like the people, in the people, but, like the people, a pacifist of the Grande Armée; an old Hugo, popular, military; a Hugo of parades and of march-pasts...
 
-*To Paris, capital of the peoples*, as that Hugo says in his dedication of *l'Année terrible*.
+When the regiment of the halberdiers goes by,...
 
-Himself a singular Hugo, king of royal popular festivities, prince of cortèges, duke of grand burials, introducer of ambassadors, and grand organizer of national funerals, beginning with his own, friend of pomps, even funereal, friend of pomps, even republican, friend of orations, even funeral, which he excelled at making in great sad verses, ordainer of sumptuous funerals; you would have seen him, weak folk who exhaust yourselves to institute among us a new cult, you would have seen him, if he lived: it is he who would have buried Zola magnificently for you; much less well than himself; but still very well, very far below; it was not he who would have confused for you national funerals with official obsequies (Pierre Savorgnan de Brazza); dreaming thus, walking thus, strolling on the left foot, and looking as one could, what other verses than his, what other verses than verses of Hugo could come back into memory: I defy you indeed to see in passing forty Republican Guards on horseback ranged before the Panthéon on the place du Panthéon, rue Soufflot, in a half-circle, in a platoon, in a line, and were it to ensure there the most banal of order-services, without immediately verses of Hugo imperiously coming up from the depths to the surface of your memory; at such moments, public, in those public solemnities, when man is no longer himself, a man, a citizen, a conscience, a heart, but himself, he too a public man, at such moments what becomes of the greater poets, more loved, a Lamartine, a Vigny even, so great and perhaps unique in the world, even a Racine; only Corneille, perhaps, the greatest of all, only Corneille could have sustained the comparison, perhaps, if he had wished; but when he had *Polyeucte* in his belly, he would have had time to spare to amuse himself making military musics; and when he had no more *Polyeucte* in his belly, he had become quite incapable of making even military musics.
+another Hugo than the one our good masters have exercised their ingenuity in representing to us, a new and an ancient Hugo, eminently and anciently Parisian, the very unity of the history of Paris, a whole, a wholly other Hugo; a whole Hugo of corteges, of pomps and of state, of ceremonies at Notre-Dame, were it even with those gentlemen of the clergy, commanded if need be, commanded by preference by His Eminence Mgr. the Cardinal Archbishop of Paris, of processions passing over the bridges of the Seine, ecclesiastical, lay, military, civil, over the bridges of the Seine themselves framed quadrilaterally by the straight and perfect lines of the empty quays, empty today and reserved as they were empty and reserved for the festivals, for the processions of the last century, the Hugo of old memories and of ancient ceremonies, who asked nothing better than to become the God of new ceremonies, half royalist, half imperialist, half legitimist half Orleanist, half popular half chamberlain, [p. 36] altogether a poet, a Hugo of Louis-Philippe and the English alliance, in short the Hugo of the return of the ashes; what does it matter, provided there be alignments and provided there be masses; and provided he could always remain faithful to his God, to his king, I mean to Hugo himself; and how easily Paris, on the parvis and on the quays, on the bridges, found itself again the old Paris; how it found itself again, faithful to its memories; same crowd, same ceremonies, same monuments; being the same people; same old Panthéon, same antique Notre-Dame; same Seine, above all, and same quays, even if they should not be the same; and even if there had been none in former times; same bridges, even if they had been rebuilt since; and even if in former times they had not existed at all; same parvis, even if it had been opened, created, raised, even if one had one day buried the feet of Notre-Dame under this horizontal equality of level ground; and what joy, all at once, joy of feeling and of intelligence, of memory and of history, together and inseparably of the mind and of the senses, and ravishment of surprise of the historian soul, to understand all at once, to grasp, to grasp again, to see, to know, to know again, abruptly, in a single look, — and is it not rather in an inward look, — to find again suddenly in oneself and to understand at last a whole forgotten poet, a whole period that one believed abolished, a whole city, a whole past of a whole city; and what a city, Paris, city of stone, people of monuments, people of memories, people of ancient actions, Paris, capital of the world, capital city, a whole age that one believed to be over and done.
 
-Imperious Hugo; not verses that sing in memory, but verses that imperiously, imperially sound, beat, resound, hammered, scanned, with such a rhythm and such a drum that they command the step at which one marches, that they enter into the hams, and that once they have entered into the memory, read once, heard once, not only will they no longer leave the memory, never, but that when the moment comes, they shall chase, imperial brutes, unbearable regiments, all the other verses of all the other poets, and will force you to march in step, with the same step, with their step.
+[p. 37] *To Paris, capital of the peoples,* as this Hugo says in his dedication of *l'Année terrible.*
 
-Not verses that sing in memory, but verses that in memory sound and resound like a fanfare, vibrant, throbbing, sounding like a fanfare, sounding like a charge, eternal drum, and which shall beat in French memories long after the regulation drums shall have ceased to beat at the head of regiments.
+Himself a singular Hugo, king of popular royal festivals, prince of corteges, duke of great burials, introducer of ambassadors, and great organizer of national funerals, beginning with his own, friend of pomps, even funereal, friend of pomps, even republican, friend of orations, even funeral ones, which he excelled at making in great sad verses, director of sumptuous funerals; you should have seen him, feeble folk who shout yourselves breathless to institute among us a new cult, you should have seen him, if he were living: he is the one who would have buried Zola for you magnificently; much less well than himself; but very well still, very far below; he is not the one who would have confused for you a national funeral with official obsequies (Pierre Savorgnan de Brazza); dreaming thus, walking thus, strolling with the left foot, and looking as one could, what other verses than his own, what other verses than verses of Hugo could rise again in the memory; I defy you indeed to see in passing forty mounted Republican Guards ranged before the Panthéon, place du Panthéon, rue Soufflot, in a half circle, in a platoon, in line, and were it only to ensure there the most commonplace of services of order, without its being at once verses of Hugo that from the depths imperiously rise again in you to the surface of the memory; at such moments, public ones, in these public solemnities, when man is no longer himself, a man, a citizen, a conscience, a heart, but himself, he too a public man, at such moments what becomes of poets [p. 38] greater, more loved, a Lamartine, a Vigny even, so great and perhaps unique in the world, even a Racine; Corneille alone, perhaps, the greatest of all, Corneille alone could have sustained the comparison, perhaps, if he had wished; but when he had *Polyeucte* in his belly, he would have had time to spare indeed, to amuse himself making military music; and when he no longer had *Polyeucte* in his belly, he had become quite incapable of making even military music.
 
-Verses that sing, if you will, but like a marching song, brutal and rhythmed, not like a melody, verses that bawl, verses that declaim, verses that shout, like a road-song, like a soldiers' song; I will say more: like a song for soldiers, which is good, for a full-fledged pacifist; like a song of foot-artillerymen, who in the first third of the stage, make the hard ground of the road sound, scanning with their heavy boots a luckless refrain.
+Imperious Hugo; not verses that sing in the memory, but verses that imperiously, imperially sound, beat, resound, hammered, scanned, with such a rhythm and with such a drum that they command the step at which one marches, that they enter into the hams, and that once they have entered into the memory, read once, heard once, not only will they no longer go out of the memory, ever, but that when the moment comes, they will drive out, imperial brutes, unbearable regiments, all the other verses of all the other poets, and will force you to march in step, at the same step, at their step.
 
-Singular Hugo. Singular like this people, in this people, which he eminently represents. Peer of France. Old sly one. The glory of Notre-Dame, in his work, is not only, is not so much that poem and that novel, that prose-poem in the form of a novel of his half-youth, as the perpetual persistence, as the eternal presence, in all this work, of those two raised towers, of the standing monument. In all his work, in his imagination, in his perpetual vision, in his creation itself. In his perpetual vision of Paris, of his Paris always present. In all his work, until the end, until the last works, until those *Châtiments*, the most ardent of his works, the greatest perhaps and the strongest, perhaps the only sincere one, absolutely. For me the glory of Notre-Dame and the glory of Hugo is much less in that novel of half-youth in prose than in the eternal presence, apparent or implied, suddenly reappearing, in the abrupt reapparition, in the unexpected profiling, in the sudden apparition of the two twin towers in poems like the following, in works where they would not have been indicated, had they not been eternally present; *les Châtiments*, book III, x, *the Emperor amuses himself*, a *song*; the refrain of this song:
+Not verses that sing in the memory, but verses that in the memory sound and resound like a fanfare, vibrating, throbbing, sounding like a fanfare, sounding like a charge, eternal drum, and which will beat in French memories long after the regulation drums have ceased to beat at the head of the regiments.
 
-Sound today the knell, great bell of Notre-Dame,  
-And tomorrow the tocsin!  
-  
-O mourning! by a ferocious bandit  
-The future is dead, stabbed!  
-Today is the great wedding,  
-The bridegroom mounts his coach;  
-It is he! Caesar the well-guarded!  
-Peoples, sing the epithalamium!  
-France weds the assassin. —  
-  
+Verses that sing, if you like, but like a marching song, brutal and rhythmic, not like [p. 39] a melody, verses that bawl, verses that declaim, verses that howl, like a song of the road, like a song of soldiers; I will say more: like a song for soldiers, which is a good one, for a full-fledged pacifist; like a song of foot artillerymen, who in the first third of the day's march, make the hard ground of the road ring, scanning with their heavy boots an untoward refrain.
+
+Singular Hugo. Singular like this people, in this people, which he eminently represents. Peer of France. Sly old fox. The glory of Notre-Dame, in his work, is not only, is not so much that poem and that novel, that prose poem in the form of a novel from his half-youth, as the perpetual persistence, as the eternal presence, in all his work, of those two towers raised up, of the monument standing. In all his work, in his imagination, in his perpetual vision, in his very creation. In his perpetual vision of Paris, of his Paris always present. In all his work, to the end, to the last works, to those *Châtiments,* the most ardent of his works, the greatest perhaps and the strongest, perhaps the only sincere one, absolutely. For me the glory of Notre-Dame and the glory of Hugo is much less in that prose novel of half-youth than in the eternal presence, apparent or understood, reappearing abruptly, in the abrupt reappearance, in the unexpected profiling, in the sudden apparition of the two twin towers in poems like these, in works where they were not indicated at all, if they had not been present eternally; [p. 40] *les Châtiments,* book III, x, *l'Empereur s'amuse,* a *song*; the refrain of this song:
+
 Sound today the knell, great bell of Notre-Dame,  
 And tomorrow the tocsin!
 
-*Jersey, December 1853*. — What an admirable invention of rhythm; what a refrain of bell; and again that apparition of the bell-towers in *that night*, same *Châtiments*, book I, v; and that sense and that vision of Paris, of all the ancient and new Paris, gathered up, of all the history of Paris:
+O mourning! by a ferocious bandit  
+The future is dead, stabbed!  
+Today is the great wedding,  
+The bridegroom steps into his carriage;  
+It is he! Caesar the well guarded!  
+Peoples, sing the epithalamium!  
+France is wedding the assassin. —
 
-As all three came out of the Bancal house,  
+Sound today the knell, great bell of Notre-Dame,  
+And tomorrow the tocsin!
+
+*Jersey, December 1853.* — What an admirable invention of rhythm; what a great bell's refrain; and again this apparition of the steeples in *cette nuit-là,* same *Châtiments,* book I, V; and this sense and this vision of Paris, of all Paris ancient and new, gathered up, of all the history of Paris:
+
+As they were coming out all three from the Bancal house,  
 Morny, Maupas the Greek, Saint-Arnaud the jackal,  
-Seeing that oblique and taciturn group pass,  
-The bell-towers of Paris, ringing the nocturnal hour,  
-Strove in vain to imitate the tocsin;  
-The paving-stones of July cried: To the assassin!  
-All the bloody specters of the ancient carnages,  
-Awakened, pointed out those personages;  
-The Marseillaise, archangel of aerial chants,  
+Seeing this oblique and taciturn group pass,  
+The steeples of Paris, sounding the nocturnal hour,  
+Strove vainly to imitate the tocsin;  
+The paving stones of July cried: Stop the assassin!  
+All the bloody specters of the antique carnages,  
+Awakened, pointed out these personages to one another;  
+The Marseillaise, archangel with aerial songs,  
 Murmured in the heavens: To arms, citizens!
 
-Paris was sleeping, alas! and soon, on the squares,  
-On the quays, the soldiers, docile populace,  
+[p. 41] Paris was sleeping, alas! and soon, on the squares,  
+On the quays, the soldiers, docile rabbles,  
 Janissaries led by Reybell and Sauboul,  
-Paid as at Byzantium, drunk as at Stamboul,  
+Paid as in Byzantium, drunk as in Stamboul,  
 Those of Dulac, and those of Korte and of Espinasse,  
-Cartridge-pouch at the flank and in the eye the menace,  
+Cartridge pouch at the side and menace in the eye,  
 Came, regiment after regiment,  
 And along the houses they passed slowly,  
 With muffled steps, as one sees the tigers in the jungles  
-Crawling on their bellies stretching out their claws;  
-And the night was dismal, and Paris was sleeping  
-Like an eagle asleep caught under a black net.  
-  
-The chiefs awaited the dawn smoking their cigars.  
-  
-O cossacks! thieves! firemen! highwaymen! Bulgars!  
-O brigand generals! prison, I give them back to you!  
-The judges of old for lesser crimes  
-Burned La Voisin and broke Desrues alive on the wheel!  
-Lighting their infamous poster at the street-corner  
-And the cowardly armament of those bold pickpockets,  
+That crawl on their bellies, stretching out their claws;  
+And the night was dismal, and Paris was slumbering  
+Like a sleeping eagle caught under a black net.
+
+The chiefs awaited the dawn, smoking their cigars.
+
+O Cossacks! robbers! *chauffeurs*! highwaymen! Bulgars!  
+O brigand generals! prison hulks, I give them back to you!  
+The judges of former times for lesser crimes  
+Burned la Voisin and broke Desrues alive on the wheel!  
+Lighting up their infamous poster at the corner of the streets  
+And the cowardly arming of these bold swindlers,  
 The day appeared. The night, accomplice of the bandits,  
-Took flight, and, hastily dragging her veils,  
+Took flight, and, dragging her veils in haste,  
 In the folds of her robe carried off the stars  
-And the thousand suns in the shadow sparkling,  
-Like the gold sequins that a girl carries off as she goes,  
-Used to the kisses of crime,  
-Who dresses herself again after having prostituted herself!
+And the thousand suns sparkling in the shadow,  
+Like the gold sequins carried off as she goes  
+By a whore, accustomed to the kisses of crime,  
+Who dresses again after having prostituted herself!
 
-*Brussels, January 1852*. — When M. Fernand Gregh, *Paris 1905*, brings us verses like those that came back to our memory in this beginning of June, I shall proclaim that he is, as we are made to say, the Hugo of this generation.
+*Brussels, January 1852.* — When M. Fernand Gregh, *Paris 1905,* brings us verses like those that were rising again in our memory in that beginning of [p. 42] June, I shall proclaim that he is, as they have us say, the Hugo of this generation.
 
-More present still the bell, and more resounding in the poems where it is not named, in the poems of rhythm, when it is the rhythm itself and the rhythm alone that sounds today the knell, and tomorrow the tocsin; powerful and singular inventions of rhythms; houses of resonances, buildings of musics, monuments of sounds, powerful and singular structures, constructions which he loved above all; same *Châtiments*; book II, ii; *to the people*:
+More present still the great bell, and more resounding in the poems where it is not named, in the poems of rhythm, when it is the rhythm itself and the rhythm alone that sounds today the knell, and tomorrow the tocsin; powerful and singular inventions of rhythms; houses of resonances, buildings of music, monuments of sounds, powerful and singular edifices, constructions that he loved among all others; same *Châtiments*; book II, II; *au peuple*:
 
 Everywhere tears, sobs, funereal cries.  
-Why dost thou sleep in the darkness?  
-I do not wish thee to be dead.  
-Why dost thou sleep in the darkness?  
-This is not the moment to sleep.  
-Pale Liberty lies bleeding at thy door.  
-Thou knowest it, thou, dead, she is dead.  
-Here is the jackal on thy threshold,  
+Why do you sleep in the darkness?  
+I do not want you to be dead.  
+Why do you sleep in the darkness?  
+This is not the moment when one sleeps.  
+Pale Liberty lies bleeding at your door.  
+You know it, you dead, she is dead.  
+Here is the jackal on your threshold,  
 Here are the rats and the weasels,  
-Why hast thou let thyself be bound with cere-cloths?  
-They are biting thee in thy coffin!  
+Why did you let yourself be bound in wrappings?  
+They are biting you in your coffin!  
 Of all the peoples they are preparing  
-The funeral train… —  
+The funeral train... —  
 Lazarus! Lazarus! Lazarus!  
-Rise up!
+Arise!
 
-What exact reconstitution of bells, of the great bell, by the rhythm, by the rhyme, by the assonances and by the consonances, by all the movement, by all the strophe and by all the couplet; by the architecture, by the drawing of those very lines that are the verses. He himself knew it well, he the first, the great poet, the able man. And when he succeeded, that one, one can be sure that he himself, he the first, was not ignorant of the how or of the why of his success. Let us pass over all these strophes or all these couplets, all equally strong, all equally made, all equally beautiful. Let us finish on the last, whose last words enclose the confession:
+What an exact reconstitution of bells, of the great bell, by the rhythm, by the rhyme, by the assonances and by the consonances, by the whole movement, by the whole strophe and by the whole stanza; by the architecture, by the [p. 43] design of those very lines that verses are. He himself knew it well, he the first, the great poet, the skillful man. And when he succeeded, that one, one can be assured that he himself, he the first, was ignorant of nothing of the how nor of the why of his success. Let us pass over all these strophes or all these stanzas, all equally strong, all equally made, all equally beautiful. Let us finish on the last, whose last words contain the avowal:
 
-But it seems one is awakening!  
-Is it thou whom I have in my ear,  
+But it seems that someone is awakening!  
+Is it you that I have in my ear,  
 Humming of the somber swarm?  
-In the hive the bee shivers;  
+In the hive the bee quivers;  
 I hear a vague tocsin welling up.  
-The Caesars, forgetting that there are gibbets,  
-Fall asleep in the symphonies,  
+The Caesars, forgetting that there are *gemoniae*,  
+Fall asleep amid the symphonies,  
 From the Baltic lake to Mount Etna;  
 The peoples are in the black night;  
-Sleep, kings; the clarion says to the tyrants: Victory!  
-And the organ chants to them: Hosanna!  
+Sleep, kings; the bugle says to the tyrants: Victory!  
+And the organ sings to them: Hosanna!  
 Who answers this fanfare?  
-The belfry… —  
+The belfry... —  
 Lazarus! Lazarus! Lazarus!  
-Rise up!
+Arise!
 
-*Jersey, May 1853*. — These last verses, these words *tocsin, fanfare, belfry*, that is what I call the confession of the guilty man, a precious confession of the man of the trade; the mark and the confession of the maker. That is indeed where he meant to come to, to the tocsin, to the great bell. That is indeed what he was making, a fanfare. There what he was edifying, towers and belfry-peals. They are always towers, and, if you will, the bell-tower of Notre-Dame. That is indeed what he was representing to us, what he gave us to hear, what he forced us to listen to, what his rhythm represented to us. We did not need that explicit confession to know what his rhythm wanted of us, and what was his image behind the head.
+*Jersey, May 1853.* — These last verses, these words *tocsin, fanfare, belfry,* this is what I call the avowal of the guilty man, a precious avowal of the man of the craft; the mark and the avowal of the fabricator. That is indeed what he wanted to come to, the tocsin, the great bell. That is indeed what he was making, a fanfare. That what he was building, towers and belfry chimes. It is always the towers, [p. 44] and, if you like, the steeple of Notre-Dame. It is indeed that which he represented to us, which he gave us to hear, which he forced us to listen to, which his rhythm represented to us. We had no need of this explicit avowal to know what his rhythm wanted of us, and what was his image at the back of his head.
 
-Together, inseparably, not analyzed, because he was a great poet, not unsoldered, visual image and auditory image. Together images of belfries of Town Halls and of cathedral towers.
+Together, inseparably, not analyzed, because he was a great poet, not unsoldered, visual image and auditory image. Together images of belfries of Hôtels-de-Ville and of cathedral towers.
 
-He knew his trade, that one; and nothing of his trade remained foreign to him. He knew how to make a tocsin with nothing but words, a fanfare, with rhymes, a great bell, with nothing but rhythms. He was not ignorant. One could reproach him with many things, well founded: one will not reproach him with having been ignorant. Spoken and declaimed sounds, poetic words gave him as much as sung sounds and as instrumental words ever gave to anyone. He was not ignorant of the effect of immense lengthening, of disproportionate, absolute grandeur, that an isolated alexandrine gives, cast into a strophe of simple verses. And since it is a question of hearing great bells, of listening to tocsins, he was not ignorant of the enormous swing that this alexandrine all alone yields when sounded in a battery of lesser verses. And he knew, reciprocally he knew the effect that there is given, at the end of the strophe, at the end of the same strophes, by a quite little expiring verse; and the doubling of this little verse, the doubling of this expiration; and the immediate succession of this little verse to major verses, or to a major verse.
+He knew his craft, that one; and nothing of his craft remained foreign to him. He knew how to make a tocsin with nothing but words, a fanfare, with rhymes, a great bell, with nothing but rhythms. He was not ignorant. One has been able to make him many reproaches, well founded: one will not reproach him with having been ignorant. Spoken and declaimed sounds, poetic words gave him as much as sung sounds and as instrumental words ever gave to anyone. He was not ignorant of the effect of immense lengthening, of measureless, absolute grandeur, that is given by an isolated alexandrine, launched into a strophe of simple verses. And since it is a matter of hearing great bells, of listening to tocsins, he was not ignorant of the enormous swing that is rendered by that alexandrine sounded all alone in a battery of lesser verses. And he knew, reciprocally he knew the effect that is given, at the end of a strophe, at the end of the same strophes, by a tiny little expiring verse; and the redoubling of that little verse, the redoubling of that expiration; and the immediate succession of that little verse to major verses, or to a major verse.
 
-He was right to know his trade. So many others do not know it, who have not his genius. *Sound today the knell, great bell of Notre-Dame*,
-
-*and tomorrow the tocsin,* when such verses, so imperious, so commanding, so powerful, come up to the surface, invade the memory, the way is all made for them to rise as far as the lips; one must therefore obey the interior, mechanical military thrust of memory; one must recite these verses which rise, these couplets which come, these strophes which return, all this military, sumptuary, ceremonial and triumphal Hugo who comes back up.
-
-Good verses, bad verses, platitudes or abundances, marquetries and pegs, at least he knew how to draw out his rhythm, that one knew how to make his strophes and to construct his periods; he knew his couplets.
-
-One must therefore recite these verses which come back to you, one must therefore go arm in arm, reciting Hugo, and when one stops, the other, who knows further on, being a librarian and so a conservator of poems, the other continues. And it is the same poet in two memories, in two friendships, in two friendly memories.
-
-*Sound today the knell, great bell of Notre-Dame,*  
+[p. 45] He was right to know his craft. So many others do not know it, who do not have his genius at all. *Sound today the knell, great bell of Notre-Dame,*  
 *and tomorrow the tocsin,*
 
-It is this same great bell which today sounds in the ears of this same people for the coming of this king. Today bell of joy, of amusement and of festival. Tomorrow, bell of what? Bell which yields the same sound to successive ears, for what knell shall it ever sound? Shall it ever sound, ever again, some tocsin.
+when such verses, so imperious, so commanding, so powerful, rise again to the surface, invade the memory, the way is all made for them to rise again to the lips; one must therefore obey the inner thrust, military mechanical, of the memory; one must recite these verses that rise, these stanzas that come, these strophes that come back, all this military, sumptuary, ceremonial and triumphal Hugo that rises again.
 
-What tocsin of civil war or of foreign war; what tocsin of social or religious war; as in ancient times; what tocsin of more than civil war; what tocsin of invasion; shall it ever sound the knell of all this people?
+Good lines, bad lines, platitudes or abundances, marquetry and padding, at least he knew how to draw his rhythm, that one, he knew how to make his stanzas and construct his periods; he knew how to make his couplets.
 
-What tocsin of riot and of social uprising; what tocsin of *levée en masse* and of national uprising?
+One must therefore recite these lines that come back to you, one must therefore go off arm in arm, reciting Hugo, and when the one stops, the other, who knows further on, being a librarian and thus a keeper of poems, the other continues. And it is the same poet in two memories, in two friendships, in two friendly memories.
 
-Peer of the kingdom. Peer of France. Old sly one. Like this people, in this people, of which in this sense he is one of the most eminent representatives, he plays tricks, he uses ruses with war. When, old, he sees that decidedly it is pacifism that will succeed, at least officially and in verbal declarations, when he sees that it is pacifism that will make glories and universal popularities, international circulations, when he sees that in the war between peace and war it is in the end peace which, formally at least and officially, has made on war a victorious war, when the victory of peace is officially assured, he no longer hesitates: he makes himself the king, he becomes the god of pacifism; at least in congresses, in ceremonies, in discourses, in everything one can name the origins and the beginnings of our modern and our contemporary meetings; he seats, he consolidates thus that formidable popularity in which he died, that uncontested glory in which he triumphed, he prepares that unheard-of apotheosis in which he survived himself several weeks. The soldiers paid for it. They are good people, all the same, these soldiers, and very useful for these sorts of ceremonies. The soldiers, who made him such fine funerals, by order, it is true, but in the end there had to be some so that one might give them that order, so that the government of the Republic might make them march, — and besides, they asked nothing better than to march, because they ask only to parade, — the cuirassiers, who had watched over him so theatrically beneath that same Arc-de-Triomphe, with torches, served him to two ends. As simple soldiers, as soldiers, commanded on service, in full service-dress, they served to make for him, for his obsequies, military parades such as had never been seen in any monarchical country; and on the contrary, as scapegoats, they had served him no less, having served him to cut out for himself one of those popularities such as only pacifists can hope for, now that war, which was the national industry of Prussia, has become the national industry of almost all peoples.
+*Sound today the knell, great bell of Notre-Dame,*  
+*And tomorrow the tocsin,*
 
-Admirable double utilization of war by a pacifist. I mean by a professional pacifist, and as such glorious. These same cannons, which make so much noise when they roll on the pavement of our streets, these same batteries, these same regiments, these same horses, which directly served him to make him cortèges, to organize for him sumptuous parades, contrariwise, as the objects of his eloquent maledictions, had already served him an incalculable number of times.
+It is this same great bell which today sounds in the ears of this same people for the coming of this king. Today a great bell of joy, of amusement and of festival. Tomorrow, a great bell of what? Great bell that gives the same [p. 46] sound to successive ears, for what knell will it ever sound. Will it sound, ever again, some tocsin.
 
-On the one hand they had served to make him antitheses; on the other hand they served to make him parades.
+What tocsin of civil war or of foreign war; what tocsin of social or religious war; as in ancient times; what tocsin of war more than civil; what tocsin of invasion; will it ever sound the knell of all this people?
 
-And all these objects of malediction had served him above all to make beautiful verses. Old sly one, cunning like the people, in the people, and double like it, like that people which he represented so eminently, when he wanted to make bad poems or when he did not want to make poems at all, he took care to make them pacifist; and when on the contrary he wanted to make beautiful poems, the sly one, as if by chance, ran to ask for more of them from his enemy friends gentlemen the soldiers.
+What tocsin of riot and of social uprising; what tocsin of levy in mass and of national uprising?
 
-One may take absolutely at random. The same *Châtiments*, book VI, *stability is assured*, i, *Napoléon III*. And at random among the verses:
+Peer of the realm. Peer of France. Sly old fox. Like this people, within this people, of whom he is in this sense one of the most eminent representatives, he cheats, he plays tricks with war. When in old age he sees that decidedly it is pacifism that will succeed, at least officially and in verbal declarations, when he sees that it is pacifism that will make the glories and the universal popularities, the international circulations, when he sees that in the war of peace and war it is in the end peace which, formally at least and officially, has made upon war a victorious war, when the victory of peace is officially assured, he hesitates no longer: he makes himself the king, he becomes the god of pacifism; at least in the congresses, in the ceremonies, in the speeches, in all that one may name the origins and the beginnings of our modern and of our contemporary meetings; he thus establishes, he consolidates that formidable popularity in which he died, that undisputed glory in which he triumphed, he prepares that unheard-of apotheosis in which he outlived himself by several weeks. The military men bore the cost of it. They are good fellows, all the same, these [p. 47] military men, and very useful for these sorts of ceremonies. The military men, who gave him such a beautiful funeral, by order, it is true, but after all there had to be some of them for that order to be given them, for the government of the Republic to make them march, — and besides, they asked nothing better than to march, because they ask only to go on parade, — the cuirassiers, who had kept vigil over him so theatrically under that same Arc de Triomphe, with torches, served him to two ends. As simple military men, as soldiers, detailed for duty, in full dress uniform, they served to give him, for his burials, military parades such as had never been seen in any monarchical country; and on the contrary, as Aunt Sallies, they had served him no less, having served him to carve out for himself one of those popularities such as pacifists alone can hope for, now that war, which was the national industry of Prussia, has become the national industry of almost all peoples.
 
-It is for thee that the whole of this Iliad was made!  
-It is for thee that those unheard-of combats were waged!  
-It is for thee that Murat, to the dazzled Russians,  
-Terrible, appeared, lashing their army!  
-It is for thee that through the flame and the smoke  
+Admirable double utilization of war by a pacifist. I mean by a professional pacifist, and as such a glorious one. These same cannon, which make so much noise when they roll over the paving of our streets, these same batteries, these same regiments, these same horses, which directly served him to make him processions, to organize for him sumptuous march-pasts, contrariwise, as the objects of his eloquent maledictions, had already served him an incalculable number of times.
+
+On the one hand they had served to make him antitheses; on the other hand they served to make him march-pasts.
+
+[p. 48] And all these objects of malediction had above all served him to make beautiful lines. Sly old fox, crafty like the people, within the people, and double like it, like this people that he represented so eminently, when he wanted to make bad poems, or when he did not want to make poems at all, he took care to make them pacifist; and when on the contrary he wanted to make beautiful poems, the sly one, as if by chance he ran to ask for more from his friends the enemy, messieurs the military men.
+
+One can take absolutely at random. The same *Châtiments,* book VI, *la stabilité est assurée,* I, *Napoléon III.* And at random among the lines:
+
+It is for you that all this Iliad was made!  
+It is for you that these unheard-of combats were fought!  
+It is for you that Murat, to the dazzled Russians,  
+Terrible, appeared, horsewhipping their army!  
+It is for you that through the flame and the smoke  
 The pensive grenadiers advanced with slow steps!
 
-We have here only a sketch, or, if you will, a first lesson. And again, same poem, a little further on; still at random:
+We have here only a sketch, or, if one will, a first version. And again, same poem, a little further on; still at random:
 
 It is for Monsieur Fialin and for Monsieur Mocquart,  
-That Lannes had his thigh cut off by a cannon-ball,  
-That the brow of the soldiers, half-opened by the sword,  
+That Lannes by a cannonball had his thigh cut off,  
+That the brow of the soldiers, laid open by the sword,  
 Bled under the shako, the helmet and the colback,  
 That Lasalle at Wagram, Duroc at Reichenbach,  
-Expired struck down in the midst of their road,  
+Expired, struck down in the middle of their road,  
 That Caulaincourt fell in the great redoubt,  
-And that the old guard is dead at Waterloo!
+And that the Old Guard died at Waterloo!
 
-Here again we have only a first lesson; and already one cannot say that these verses are precisely pacific verses; still less are they pacifist verses. But the definitive lesson:
+[p. 49] Here again we have only a first version; and already one cannot say that these lines are precisely pacific lines; still less are they pacifist lines. But the definitive version:
 
 The anxious man  
-Felt that the battle was bending in his hands.  
-Behind a knoll the guard was massed,  
-The guard, supreme hope and supreme thought!  
-— Come now! Let the guard be brought in, he cried, —  
-And lancers, grenadiers in drill-cloth gaiters,  
+Felt that the battle was giving way between his hands.  
+Behind a knoll the Guard was massed,  
+The Guard, supreme hope and supreme thought!  
+— Come! send in the Guard, he cried, —  
+And lancers, grenadiers with gaiters of drill,  
 Dragoons whom Rome would have taken for legionaries,  
 Cuirassiers, gunners who dragged thunders,  
-Bearing the black colback or the polished helmet,  
+Wearing the black colback or the polished helmet,  
 All, those of Friedland and those of Rivoli,  
 Understanding that they were going to die in this festival,  
-Saluted their god, standing upright in the storm.  
-Their mouth, in a single cry, said: long live the Emperor!  
-Then, with slow steps, music at the head, without fury,  
+Saluted their god, standing in the tempest.  
+Their mouth, with a single cry, said: long live the emperor!  
+Then, with slow steps, band at the head, without fury,  
 Tranquil, smiling at the English grapeshot,  
-The imperial guard entered into the furnace.
+The Imperial Guard entered into the furnace.
 
-I ask, these unforgettable verses, these military verses, culmination of war and of glory, these verses which are successful, are these pacifist verses?
+I ask it, these unforgettable lines, these military lines, culmination of war and of glory, these lines which are successful, are these pacifist lines?
 
-Alas! Napoleon, bent over his guard,  
-Was looking on; and, as soon as they had emerged  
-Under the dark cannons spitting jets of sulfur,  
-Saw, one after another, in that horrible gulf,  
-Melting those regiments of granite and of steel.  
-As wax melts at the breath of a furnace.
+Alas! Napoleon, bent over his Guard,  
+Watched; and, as soon as they had come out  
+Under the somber cannon spitting jets of sulfur,  
+Saw, one after the other, in that horrible gulf,  
+Melt those regiments of granite and of steel,  
+As a wax melts at the breath of a brazier.
 
-They went, arm at the rest, head high, grave, stoical,  
+[p. 50] They went, arms shouldered, heads high, grave, stoic,  
 Not one drew back. Sleep, heroic dead!  
-The rest of the army hesitated upon their bodies  
-And watched the guard die. — It was then…  
-  
+The rest of the army hesitated over their bodies  
+And watched the Guard die. — It is then...
+
 O Waterloo! I weep and I stop, alas!  
 For these last soldiers of the last war  
-Were great; they had conquered all the earth,  
+Were great; they had vanquished all the earth,  
 Driven out twenty kings, crossed the Alps and the Rhine,  
-And their soul sang in the bronze clarions!
+And their soul sang in the bugles of bronze!
 
-These verses are so well-made, are printed in memory so sovereignly, that afterward they present themselves all together, on a single and vast plane of representation, and that it no longer matters from what end one begins to recite the poem to oneself:
+These lines are so well made, imprint themselves in the memory so sovereignly, that afterward they present themselves again all together, on a single and vast plane of representation, and that it no longer matters by which end one sets about saying the poem over to oneself:
 
 In the twinkling of an eye,  
-As a burning straw flies in the wind,  
-Vanished that noise which was the *grande armée*,  
+As a burning straw flies off on the wind,  
+Vanished that noise which was the Grande Armée,  
 And that plain, alas! where one dreams today,  
-Saw fleeing those before whom the universe had fled!  
+Saw flee those before whom the universe had fled!  
 Forty years have passed, and that corner of the earth,  
 Waterloo, that funereal and solitary plateau,  
 That sinister field where God mingled so many nothingnesses,  
-Trembles still at having seen the flight of giants!  
-  
-Napoleon saw them flowing away like a river;
+Trembles still at having seen the flight of the giants!
 
-\[Singular effects of optics in our singular memories: *forty years have passed*, less than forty years, thirty-seven years and a few months, from Waterloo to those *Châtiments*, *Jersey, 25-30 November 1852*; and in our memories, it seems to us there is an enormous space, a century, between Waterloo and *les Châtiments*, and, on the contrary, that we touch upon *les Châtiments*. And nevertheless it is more than fifty years, today almost fifty-three years, from those *Châtiments* to us. The ninety years, almost the century, that there is between Waterloo and us, we see them between Waterloo and *les Châtiments*, as much, so to speak, truly as much as between Waterloo and us; and between *les Châtiments* and us, we see nothing; this perhaps holds in part to the astonishing longevity of Hugo: we have seen his death; we see so to speak on the same plane, I mean on the same plane of date, on the plane of the date of that death, all his work, at least since the beginning of his duel against Napoléon III; since the beginning of his republican representation; this perhaps holds also in part to the fact that *les Châtiments* have made or strongly contributed to make our primary republican education, and that we have a tendency to consider all the recent past on the plane of the date of our first childhood, when we began to know.\]
+Napoleon saw them flow away like a river;
 
-There is not a successful peace-poem in all the work of Victor Hugo; I mean a poem of peace military, social, national or international; of pacific peace; and still less of pacifist peace; the only successful peace-poem there is in all the work of Victor Hugo, but one may say it is successful, that one, is a poem of biblical, patriarchal, nocturnal peace, since it is *Booz endormi*.
+[Singular effects of optics in our singular memories: *forty years have passed,* less than forty years, thirty-seven years and a few months, from Waterloo to these *Châtiments, Jersey, 25-November 30, 1852*; and in our memories, it seems to us that there is an enormous space, a [p. 51] century, between Waterloo and *les Châtiments,* and, on the contrary, that we touch *les Châtiments.* And yet there are more than fifty years, today almost fifty-three years, from these *Châtiments* to us. The ninety years, almost the century, that there are between Waterloo and us, we see them between Waterloo and *les Châtiments,* as much, so to speak, truly as much as between Waterloo and us; and between *les Châtiments* and us, we see nothing; this is due perhaps in part to the astonishing longevity of Hugo: we saw his death; we see so to speak on the same plane, I mean on the same plane of date, on the plane of the date of that death, all his work, at least since the beginning of his duel against Napoleon III; since the beginning of his republican representation; this is due perhaps also in part to the fact that *les Châtiments* made or strongly contributed to making our primary republican education, and that we have a tendency to consider all the recent past on the plane of the date of our first childhood, when we began to know.]
 
-To ask of war, of soldiers, firstly cortèges such as they alone can give, secondly objects of malediction such as they alone can furnish, thirdly and above all subjects of inspiration such as he could not ask of peace: there is in that an undeniable, an unbearable duplicity, a particular triplicity. It is truly making them serve three ends, all too contradictory. These soldiers make the escort; they make the reprobation; and they make the inspiration. Truly it is too much, at once.
+There is not one successful poem of peace in all the work of Victor Hugo; I mean a poem of military, social, national or international peace; of pacific peace; and still less of pacifist peace; the only successful poem of peace that there is in all the work of Victor Hugo, but one can say that it is successful, that one, is a poem of biblical, patriarchal, nocturnal peace, since it is *Booz endormi.*
 
-One may be for or against war, for or against soldiers; Hugo, like the people, in the people, is together and at once for and against war, for and against soldiers; he draws from it thus a triple utilization, a *maximum* utilization.
+To ask of war, of the military men, first, processions such as they alone can give, second, [p. 52] objects of malediction such as they alone can furnish, third and above all subjects of inspiration such as he could not ask of peace: there is there an undeniable, an unbearable duplicity, a particular triplicity. It is truly making them serve to three ends, all too contradictory. These soldiers make the escort; they make the reprobation; and they make the inspiration. Truly it is too much, at one time.
 
-It is exactly what the people also does, of which Hugo is in this, as in many other respects, the eminent representative; like Hugo, his master and his God, the people, like the popular Hugo the popular people utilizes war and the soldiers to three ends at least, contradictory; it asks of the soldiers parades such as they alone can furnish, reviews of the 14th of July and all other pageantries, all other demonstrations; it asks of war and of soldiers an exercise of malediction, of moral, sentimental, public, oratorical, official, philanthropic, scientific, eloquent, learned, socialist, historical materialist, revolutionary syndicalist reprobation; thirdly it asks of war and of soldiers a subject of inspiration, an exercise of imagination when, going back into the past, when, interpreting the present, when, anticipating the future, it wants to make itself believe that it has not lost the taste for adventures; when, finally, it is weary of getting bored in images of peace.
+One can be for or against war, for or against the military men; Hugo, like the people, within the people, is together and at one time for and against war, for and against the military men; he thus draws from it a triple utilization, a *maxima* utilization.
 
-There is there, toward war and the soldiers, an unbearable duplicity, almost universally spread. It is so convenient. These soldiers serve as amusement, as foil, as inspiration. Through them one can procure for oneself: sumptuous festivals; good reputation by making a show of zeal, of virtue pacifist, antimilitarist; ostensibly adventurous imaginations, almost ventured.
+It is exactly what the people does also, of whom Hugo is in this, as in many other respects, the eminent representative; like Hugo, its master and its God, the people, like the popular Hugo the popular people utilizes war and the military men to three ends at least, contradictory ones; it asks of the military men parades such as they alone can furnish, reviews of the 14th of July and all other pageantry, all other demonstrations; it asks of war and of the military men an exercise in malediction, in reprobation moral, sentimental, public, oratorical, official, philanthropic, scientific, eloquent, learned, socialist, historical materialist, revolutionary syndicalist; third it asks of war and of the military men a subject of inspiration, an exercise of imagination when, going back into the past, when, interpreting the present, when, anticipating the future, it wants to make itself believe that it has not lost the taste for adventures; when, finally, it is weary of being bored among images of peace,
 
-There is commonly today, in this consummation of the modern world, an unbearable duplicity toward war and the soldiers. One must be for or against war. Loyally. Every double situation is a false situation. Every double situation is a disloyal situation.
+[p. 53] There is there, toward war and the soldiers, an unbearable duplicity, almost universally widespread. It is so convenient. These military men serve as amusement, as foil, as inspiration. Through them one can procure for oneself: sumptuous festivals; good renown by displaying pacifist, antimilitarist zeal and virtue; imaginings supposedly adventurous, almost venturesome.
 
-One must be for or against war, for or against the soldiers. Our collaborator M. Charles Richet is against war, against the soldiers. At least, with him, one knows where one stands.
+There is commonly today, in this consummation of the modern world, an unbearable duplicity toward war and the military men. One must be for or against war. Loyally. Every double situation is a false situation. Every double situation is a disloyal situation.
 
-Our collaborator M. Charles Richet is against. It shows from the first word of his cahier. Likewise he has no tenderness, no weakness, no affection, secret, for the military pomps or grandeurs. His situation is perfectly loyal, being perfectly simple. For myself, foreseeing that we too should have to speak this year of war and of peace, of the fatherland and of humanity, and of the relation of the fatherland to humanity, I expressly wished that the thesis of the purest pacifism should be presented in these cahiers at the beginning of this series; that it should form so to speak the overture, or, to speak a nobler language, being more contemporary, the introduction; without abusing a word that has been hopelessly hackneyed for thirty years, I expressly wished that the thesis of integral pacifism should be integrally also the thesis that would appear here at the beginning of this new year of work. I have therefore been particularly happy to find, to present here the thesis of pure pacifism, a pure pacifist, to present the thesis of integral pacifism, an integral pacifist.
+One must be for or against war, for or against the military men. Our collaborator M. Charles Richet is against war, against the military men. At least, with him, one knows where one stands.
 
-Quite different is the situation of the people, a false situation, double, triple, like most of the modern popular situations; the people wants: to amuse itself with the army; to insult, to revile the army, which is still indeed, if you will, a way of amusing itself with it; to dream of wars.
+Our collaborator M. Charles Richet is against. That is seen from the first word of his cahier. And so he has no tenderness, no weakness, no affection, secret, for military pomps or for military grandeurs. His situation is perfectly loyal, being perfectly simple. For my part, foreseeing that we too would have to speak this year of war and of peace, of the fatherland and of humanity, and of the relation of the fatherland to humanity, I was expressly anxious that the thesis of the purest pacifism should be presented in these cahiers at the beginning of this series; that it should make so to speak the overture of it, or, to speak a nobler language, being more contemporary, the introduction; without abusing a word that has been irremediably cheapened over the past thirty years, I was expressly anxious [p. 54] that the thesis of integral pacifism should integrally also be the thesis that would appear here at the beginning of this new year of work. I was therefore particularly happy to find, to present here the thesis of pure pacifism, a pure pacifist, to present the thesis of integral pacifism, an integral pacifist.
 
-The people wants to insult, to revile the army, because today that is very well taken; that goes down extremely well in meetings and all other glorious public orations. That has become indispensable in all political manifestations and operations. Otherwise, you do not appear advanced enough.
+Quite other is the situation of the people, a situation false, double, triple, like most modern popular situations; the people wants: to amuse itself with the army; to insult, to abuse the army, which is indeed again, if one will, a means of amusing itself with it; to dream of wars.
 
-One will never know all that the fear of not appearing advanced enough will have caused our Frenchmen to commit in cowardice.
+The people wants to insult, to abuse the army, because that is very much worn today; it makes an extremely good effect in meetings and all other glorious public orations. It has become indispensable in all political demonstrations and operations. Otherwise, you do not look advanced enough.
 
-There is a popular coquetry, a worldliness of the people, as imperious as the worldliness of the world, as undisputed; moreover made in the image and likeness of the worldliness of the world; for the moment and for a long time, this worldliness of the people requires that one be *advanced*.
+One will never know all the acts of cowardice that the fear of not appearing advanced enough will have made our Frenchmen commit.
 
-Peer of the kingdom. Peer of France. Old sly one. Senator of the Republic. Senator of the department of the Seine. Senator of Paris. The people too is a senator of Paris, because not everyone can be a deputy.
+There is a popular coquetry, a fashionableness of the people, as imperious as the fashionableness of fashionable society, as undisputed; made moreover in the image and likeness of the fashionableness of fashionable society; for the moment and for a long time, this fashionableness of the people demands that one be advanced.
 
-At the same time the people wants to dream of wars; it takes delight as much as ever in the narrations of past wars; it loves as much as ever wars, provided they are made by others, by other peoples; remember only how, only a few weeks ago, the people devoured in the newspapers the accounts of the Asian war. The people is much more cowardly than formerly, for making war. But it is always as violent, as formerly. It always loves war as much. All it asks is that its precious epidermis remain outside the debate. It asks only that it should be others who make it, who make it for its every-day amusement. And all that it has retained from the class struggle, tirelessly taught it by the intellectuals of socialism, is that it was, or that it would be a war, more precisely a military war.
+Peer of the realm. Peer of France. Sly old fox. Senator of the Republic. Senator of the department of the Seine. Senator of Paris. The people too is senator of Paris, because everybody cannot be deputies.
 
-For whoever wants to represent to himself the recent adventures of socialism truly, without illusion, it is evident that all that the people has retained of the old struggle of the intellectual class is that it would be a war, military.
+[p. 55] At the same time the people wants to dream of wars; it delights as much as ever in the narrations of past wars; it loves wars as much as ever, provided that they are made by others, by other peoples; only remember how, only a few weeks ago, the people devoured in the newspapers the accounts of the Asiatic war. The people is much more cowardly than in former times, about making war. But it is still as violent, as in former times. It still loves war as much. All that it asks is that its precious epidermis remain outside the debate. It asks only that it be others who make it, who make it for it for its amusement of each day. And all that it has retained of the class struggle, indefatigably taught to it by the intellectuals of socialism, is that it was, or that it would be a war, more precisely a military war.
 
-From the fact that they do not love, or do not love any more, to make war, from the fact that they no longer wish to make war, one must not hasten to conclude that they no longer love war. It would be temerity. They love nothing so much as war, today as much as ever, provided it be others who make it. And formerly, when one loved war, one made it oneself.
+For whoever wants to represent to himself the recent adventures of socialism really, without illusion, it is evident that all that the people has retained of the old intellectual class struggle is that it would be a war, a military one.
 
-There is in this a perfectly unbearable pacifist hypocrisy. One curses war openly, formally, officially, to give oneself merit and virtue, to acquire pacifist renown, leading to humanitarian glory. And secretly, slyly, let us say the shameful word, clandestinely, one asks of war, of the soldiers, firstly the pageantries of external pomps, secondly the enjoyments, the excitations of internal imaginations. Triple benefit. Occult diversion.
+From the fact that they do not love, or from the fact that they no longer love, to make war, from the fact that they no longer want to make war, one must not hasten to conclude that they no longer love war. That would be temerity. They love nothing so much as war, today as much as ever, provided that it be others who make it. And in former times, when one loved war, one made it oneself.
 
-All this pacifist hypocrisy, so eminently represented in Hugo, for reasons and for causes of which we could only indicate too briefly a few, was bound to culminate upon the name of Napoleon, whom one considers, doubtless with much reason, as the very genius of modern war, perhaps even as the genius of war of all time. Nothing therefore is so interesting, nothing is so representative, significant, as the attitude taken by modern peoples, in particular by the French people, toward the memory of Napoleon. No memory, officially, was ever so proscribed, so cursed, so solemnly, as has been the memory of Napoleon since the beginning of pacifist domination. And the French have cursed him more than anyone, by a sort of national exaggeration, by a vauntery, and, at bottom, a national pride, because he was ours, one might almost say by a sort of nationalist pacifist coquetry. But in the depths of hearts, and perhaps especially of imaginations, he received cults. Occult admirations, which easily became adorations. And during those five long weeks of the month of June last past, today we know, by later infiltrations, that a certain number of Frenchmen said to themselves that if at last the imminent fact had to come about, it would all the same have been more agreeable to have for general-in-chief a certain general Napoléon Bonaparte, and to be commanded by him, than to have for general-in-chief an excellent general of republican defense, the honorable Monsieur le général Brugère. There are moments, in the life of a people, when instinct so impudently regains the upper hand, that one would be capable of preferring a general-in-chief of military defense to a general-in-chief of republican defense.
+There is there a pacifist hypocrisy that is perfectly unbearable. One curses war openly, formally, officially, to give oneself merit and [p. 56] virtue, to acquire pacifist renown, leading to humanitarian glory. And secretly, slyly, let us say the shameful word, clandestinely, one asks of war, of the military men, first the pageantry of outward pomps, second the enjoyments, the excitements of inward imaginings. Triple profit. Occult embezzlement.
 
-All this popular pacifist hypocrisy, so eminently represented in Hugo, and moreover culminating upon the name of Napoleon, was bound to culminate eminently in the personal situation of Hugo toward Napoleon. And indeed nothing is, in this order, so eminently and uniquely representative as that situation. Nothing is so curious. Nothing is so striking. Let us say the word, for old Hugo did not bore himself every day like a burgrave, nothing is so amusing. There is not a man in the world, there has never been a man in all the history of the world, who has rendered as many services to Victor Hugo as Napoléon Bonaparte, except for Napoléon the First, no man, not even God, of whom however he made much use, not even Hugo himself. Admirable, unique purveyor of inspirations. And were it only that admirable antithesis between the grandeurs of Napoléon the Great and the pettinesses of Napoléon the Little.
+All this pacifist hypocrisy, so eminently represented in Hugo, for reasons and for causes of which we have been able only to indicate much too briefly a few, was bound to culminate upon the name of Napoleon, whom one considers, no doubt with much reason, as the very genius of modern war, perhaps even as the genius of the war of all times. Nothing therefore is as interesting, nothing is as representative, significant, as the attitude taken by the modern peoples, in particular by the French people, toward the memory of Napoleon. No memory, officially, was ever as proscribed, as cursed, as solemnly, as the memory of Napoleon has been since the beginning of the pacifist domination. And the French have cursed him more than anyone, by a sort of national exaggeration, by a boastfulness, and, at bottom, a national pride, because he was ours, one could almost say by a sort of pacifist nationalist coquetry. But in the depths of hearts, and perhaps above all of imaginations, he was receiving worship. Occult admirations, which easily became adorations. And during those five long weeks of the month of June last past, today we know, by subsequent infiltrations, that a certain number [p. 57] of Frenchmen said to themselves that if at last the imminent deed was to be done, it would all the same have been more agreeable to have as general in chief a certain General Napoleon Bonaparte, and to be commanded by him, than to have as general in chief an excellent general of republican defense, the honorable monsieur le général Brugère. There are moments, in the life of a people, when instinct so impudently regains the upper hand, that one would be capable of preferring a general in chief of military defense to a general in chief of republican defense.
 
-Re-read with a little critical attention *les Châtiments*; that is to say, reading them in the book or in your memory, on the text, struggle a little, if you can, against the formidable carrying-away of the image and the rhythm: and then, beneath the furious apparent and real, sincere wrath, against Napoléon III and against the second or the Second Empire, as official arithmetic names it simultaneously, easily you will sense a secret plenitude, the intimate satisfaction of the maker, the contentment of the poet, that this old Napoléon the First permitted this unique Victor Hugo to bring forth such verses.
+All this popular pacifist hypocrisy, so eminently represented in Hugo, and moreover culminating on the name of Napoleon, was bound to culminate eminently in the personal situation of Hugo toward Napoleon. And indeed nothing is, in this order, so eminently and uniquely representative as this situation. Nothing is so curious. Nothing is so striking. Let us say the word, for old Hugo was not bored every day like a burgrave, nothing is so amusing. There is not a man in the world, there has never been a man in the whole history of the world, who has rendered as many services to Victor Hugo as Napoleon Bonaparte, unless it be Napoleon the First, no man, not even God, of whom however he made great use, not even Hugo himself. Admirable, unique purveyor of inspirations. And were it only for that admirable antithesis between the grandeurs of Napoleon the Great and the pettinesses of Napoleon the Little.
 
-Officially therefore it was necessary, like every good populist, to proscribe, to exterminate, to curse Napoleon. But within the poet, one took advantage of it to make verses like no one. In reality Victor Hugo poet, — and what is Victor Hugo apart from Victor Hugo poet, — Victor Hugo poet never came out of the Napoleonic cult. The true Napoleon, it is the Napoleon in whom one finds rhythm. And in *les Châtiments* itself, in *les Châtiments* as much as and more than nowhere else, one feels running a vein of interior contentment, of having made such good use of Napoléon the First.
+Reread with a little critical attention *les Châtiments*; that is to say, reading them in the book or in your memory, on the text, struggle a little, if you can, [p. 58] against the formidable sweep of the image and the rhythm: and then, beneath the furious anger, apparent and real, sincere, against Napoleon III and against the second or the Second Empire, as official arithmetic simultaneously names them, you will easily feel a secret plenitude, the intimate satisfaction of the maker, the contentment of the poet, that this old Napoleon the First should have allowed this unique Victor Hugo to bring forth such verses.
 
-That Napoléon the First who doubtless in himself boasted of never serving. And who had spent his life serving himself so much of others.
+Officially then it was necessary, like every good man of the people, to proscribe, exterminate, curse Napoleon. But inside the poet, one took advantage of it to make verses like nobody else. In reality Victor Hugo the poet, — and what is Victor Hugo outside of Victor Hugo the poet, — Victor Hugo the poet never left the Napoleonic cult. The true Napoleon is the Napoleon where one makes rhythms. And in *les Châtiments* themselves, in *les Châtiments* as much as and more than anywhere, one feels running a vein of inner contentment, at having made Napoleon the First serve so much and so well.
 
-Not only, like his people, naively nationalist and pretentiously internationalist, but more particularly pretentiously militarist and equally pretentiously pacifist: but those go together very well.
+That Napoleon the First who no doubt within himself boasted of never serving. And who had spent his life making others serve him so much.
 
-Not only in the works where it was so to speak his trade to make use of him, in the works public, political, social, military, historical, polemical, but in the private works, in the works where one did not expect him, in the works where he was not indicated, — implied in the second *Contemplations*, *Aujourd'hui*, which were contemporary with *les Châtiments*, — but clearly stated in *les Voix intérieures*, in *les Rayons et les Ombres*. He is indeed of this people so deeply traditionalist, not traditionalist by heaviness and by impotence to make revolution, but traditionalist on the contrary by a certain taste for tradition itself and for good bearing, he is of this people that easily receives kings between two trains, which conquered is never flat, and above all which conqueror is never insolent. He does not leave the figured monuments of the commemoration of this people. He does not come out of the Arc-de-Triomphe. He comes down from the column only to parade beneath the said Arc-de-Triomphe. This is in the *Chants du Crépuscule*; II, *to the column*. Several petitioners had asked *that the Chamber* intervene *to have the ashes of Napoleon transported beneath the column of the place Vendôme*.
+Not only, like his people, naïvely nationalist and pretentiously internationalist, but more particularly a pretentious militarist and an equally pretentious pacifist: but these go very well together.
+
+Not only in the works where it was so to speak his trade to make use of him, in the public, political, social, military, historical, polemical works, [p. 59] but in the private works, in the works where one did not expect him, in the works where he was not called for, — tacitly understood in the second *Contemplations*, *Aujourd'hui,* which were contemporary with *les Châtiments,* — but clearly understood in *les Voix intérieures,* in *les Rayons et les Ombres.* He is indeed of this people so profoundly traditionalist, not traditionalist out of heaviness and out of powerlessness to make revolution, but traditionalist on the contrary out of a certain taste for tradition itself and for good bearing, he is of this people which easily receives kings between two trains, which vanquished is never abject, and above all which victorious is never insolent. He does not leave the figured monuments of this people's commemoration. He does not go out from the Arc de Triomphe. He comes down from the column only to march past under the said Arc de Triomphe. This is in the *Chants du Crépuscule*; II, *à la colonne. Several petitioners* had asked *that the Chamber* should intervene *to have the ashes of Napoleon transported beneath the column of the place Vendôme.*
 
 *After a short deliberation, the Chamber* had passed *to the order of the day.*
 
-*(Chamber of Deputies, session of October 7, 1830)*
+*(Chamber of Deputies, sitting of October 7, 1830)*
 
-I pass over the odes and the lyrical rhythms of the six first parts of this poem. Here too, we must come to the *Alexandrins* (it is too bad that the competition of the ancient Alexandrines forbids us to write the *alexandrins* of Victor Hugo as *Alexandrins*; those of others, one could with impunity continue to call them *alexandrins*; but for those of Hugo, it is not great enough; reverence, honor would demand that one be officially authorized to entitle them *Alexandrins*); VII:
+I pass over the odes and lyric rhythms of the first six parts of this poem. Here too, one must come to the *Alexandrins* (it is a great pity that the competition of the ancient Alexandrians forbids us to write the *alexandrins* of Victor Hugo as *Alexandrins*; those of the others, one could with impunity go on [p. 60] naming them *alexandrins*; but for those of Hugo, it is not grand enough; reverence, honor would demand that one be officially authorized to entitle them *Alexandrins*; VII:
 
-Sleep, we shall come to seek thee! that day will come perhaps!  
-For we have thee for god without having had thee for master!  
-For our eye has been moistened by thy fatal destiny,  
+Sleep, we shall go to fetch you! that day will come perhaps!  
+For we have you for god without having had you for master!  
+For our eye has grown moist at your fatal destiny,  
 And, beneath the three colors as beneath the oriflamme,  
-We do not hang ourselves upon that infamous rope  
-Which tears thee from thy pedestal!  
-  
-Oh! go, we shall make thee fine funerals!  
-*We too shall perhaps have our battles*;  
-We shall shadow thy respected coffin with them!  
+We do not hang upon that infamous rope  
+Which tears you from your pedestal!
+
+Oh! come, we shall make you a fine funeral!  
+*We too shall perhaps indeed have our battles*;  
+With them we shall shade your respected coffin!  
 We shall invite all to it, Europe, Africa, Asia!  
-And we shall bring thee young Poetry  
+And we shall bring you young Poetry  
 Singing young Liberty!
 
-Whatever repugnance I have to underline words in a text, as the barbaric Germans do, who from their awful typographical spacing end by underlining so many words in their texts that there end up being more underlined words than non-underlined words, which naturally draws attention to the non-underlined words, which would only be very witty if it were done on purpose, I could not refrain from underlining this verse which I did not make him say:
+Whatever repugnance I may have to underlining words in a text, as do the barbarous Germans, who with their frightful typographical spacing end by underlining so many words in their texts that there end by being more words underlined than words not underlined, which naturally draws attention to the words not underlined, which would be very witty only if it were done on purpose, I could not keep myself from underlining this verse which I did not make him say:
 
-Oh! go, we shall make thee fine funerals!  
-*We too shall perhaps have our battles;*
+Oh! come, we shall make you a fine funeral!  
+*We too shall perhaps indeed have our battles;*
 
-*October 9, 1830*. — If one wished to refer oneself to the poems of legend and of history, to the poems of war and of peace properly speaking, to the polemical poems, to the professional poems of war and of peace, I should triumph too easily myself; *Eviradnus, le petit roi de Galice*, which are successful, so many others, are those peace-poems? But let us leave *la Légende des Siècles*; in that nebula of old poems, private, more or less intimate, ignored today, forgotten, lost, some wrongly, one has only to leaf through his work; *les Rayons et les Ombres*; IV; *glance cast into a garret*; i; ii; iii:
+[p. 61] *October 9, 1830.* — If one wished to refer to the poems of legend and history, to the poems of war and peace properly so called, to the polemical poems, to the professional poems of war and peace, I should myself triumph too easily; *Eviradnus, le petit roi de Galice,* which are successful, so many others, are those poems of peace? But let us leave *la Légende des Siècles*; in that cloud of old poems, private, more or less intimate, unknown today, forgotten, lost, some of them wrongly, one has only to leaf through his work; *les Rayons et les Ombres*; IV; *regard jeté dans une mansarde*; I; II; III:
 
 The corner of the cell shelters a peaceful bed.  
-Upon the table is that book in which God makes himself visible,  
+On the table is that book where God makes himself visible,  
 The legend of the saints, sole and true pantheon.  
-And in an obscure corner, near the fireplace,  
-Between the good Virgin and the boxwood of the year,  
-Four pins on the wall fix Napoleon.  
-  
-That eagle in that cage! — and why not? in the shadow  
-Of this narrow and calm chamber, where nothing is dark,  
-Where the beautiful child sleeps, gentle as her lily,  
-Where so much peace, of grace and of joy is poured out,  
-I do not hate to hear at the depth of my thought  
-The noise of the heavy cannons rolling toward Austerlitz.  
-  
-And beside the emperor before whom all bows,  
+And in a dark corner, near the fireplace,  
+Between the good Virgin and the year's sprig of box,  
+Four pins fix Napoleon to the wall.
+
+This eagle in this cage! — and why not? in the shade  
+Of this narrow and calm room, where nothing is somber,  
+Where sleeps the beautiful child, gentle as her lily,  
+Where so much peace, grace and joy is poured out,  
+I do not hate to hear in the depths of my thought  
+The noise of the heavy cannon rolling toward Austerlitz.
+
+And near the emperor before whom all things bow,  
 — O legitimate pride of the poor orphan girl! —  
-Shines a cross of honor, sign humble and triumphant,  
+Shines a cross of honor, humble and triumphant sign,  
 Cross of a soldier fallen as every hero falls,  
-And who, sleeping father, makes from the depth of his tomb  
-A little glory keep watch beside his child.
+And who, a sleeping father, from the depths of his tomb  
+Makes a little glory keep watch beside his child.
 
-IV
+#### IV
 
-Cross of Napoleon! warrior jewel! thought!  
-Crown of laurel traversed by rays!  
-When he led his brave men to fierce combats,  
-He left it, in order to conquer the earth,  
-To hang upon every brow throughout the war,  
-Then, the great work done, he said to them: Come!  
-  
-Then he gave his cross to those stoical men,  
+[p. 62] Cross of Napoleon! warrior jewel! thought!  
+Crown of laurel with rays shot through!  
+When he led his valiant men to the relentless combats,  
+He let it, in order to conquer the earth,  
+Hang over every brow throughout the war,  
+Then, the great work done, he said to them: Come!
+
+Then he gave his cross to those stoic men,  
 And tears flowed from their heroic eyes,  
-Mute, they adored their conquering demi-god.  
-One would have said that lighting their soul with his soul,  
+Mute, they adored their conquering demigod.  
+One would have said that, kindling their soul with his soul,  
 And touching their breast with his finger of flame,  
-He made spring forth in them this star of the heart!
+He made that star spring forth from their heart!
 
 And again:
 
-IX
+#### IX
 
-Oh! thy father's cross is there which looks upon thee!  
-The cross of the old soldier dead in the old guard.  
-Let thyself be counseled by it, tempted angel.  
-Let thyself be counseled…  
-  
-\[It is a question of defending oneself from Voltaire;\]  
-  
-Voltaire, the serpent, the doubt, the irony,  
-Voltaire is in a corner of thy blessed chamber  
-With his eye of flame he spies upon thee and laughs.
+Oh! your father's cross is there and looks at you!  
+The cross of the old soldier who died in the old guard!  
+Let yourself be counseled by it, tempted angel,  
+Let yourself be counseled...
 
-Oh! tremble! that sophist has sounded many a mire!  
-Oh! tremble! that false wise man has lost many an angel!  
-That demon, black kite, swoops down on pious hearts,  
+\[It is a matter of defending her from Voltaire;\]
+
+Voltaire, the serpent, doubt, irony,  
+Voltaire is in a corner of your blessed room!  
+With his eye of flame he spies on you and laughs.
+
+[p. 63] Oh! tremble! this sophist has sounded many a mire!  
+Oh! tremble! this false sage has ruined many an angel!  
+This demon, black kite, swoops upon pious hearts,  
 And breaks them, and often, beneath his cruel claws,  
-Feather by feather I have seen those white wings fall  
-Which make a soul fly off and flee into the heavens!  
-  
-He counts the numberless beatings of thy bosom.  
-The least movement of thy spirit in the shadow,  
-If it leans a little toward him, makes his eye flash.  
-And, like a prowling wolf, like a tiger that watches,  
-At moments, of Satan, visible only to the poet,  
-The monstrous head appears at thy threshold!
+Feather by feather I have seen fall those white wings  
+Which make a soul fly and flee away into the heavens!
 
-VIII
+He counts the numberless beatings of your breast.  
+The least movement of your mind in the shadow,  
+If it leans a little toward him, makes his eye gleam.  
+And, like a prowling wolf, like a tiger lying in wait,  
+At moments, Satan's, visible to the poet alone,  
+The monstrous head appears upon your threshold!
 
-Alas! if thy chaste hand opened that infamous book,  
-Thou shouldst feel suddenly God dying in thy soul.  
-This evening thou wouldst lean…
+#### VIII
 
-*Et cætera*. One would never believe, today, one no longer recalls that Hugo could ever have made verses so bad. They are there, nevertheless. They are in his work, in the same right as the rest. In the same right as the rest, they entered into our childhood memories. Thus in the same right as the rest they shall remain eternally in our memories as men.
+Alas! if your chaste hand opened that infamous book,  
+You would suddenly feel God die in your soul.  
+This evening you would lean...
 
-There was the Victor Hugo of the consecration.
+*Et caetera.* One would never believe, today, one no longer remembers that Hugo could ever have made verses so bad. They are there, however. They are in his work, by the same title as the rest. By the same title as the rest, they entered into our memories as children. Thus by the same title as the rest they will remain eternally in our memories as men.
 
-It is one of Hugo's forces, perhaps his principal force, one can say that it was Hugo's force, this tranquil shamelessness. More than this shamelessness of serenity, this shamelessness. To make bad verses was perfectly indifferent to him, provided that every morning he should make, he should have his quota of verses. He thought it was better to make bad verses than to make none at all. He was like a great river. He thought that above all, one must assure, maintain the current. He was like a great river, which does not refuse, which does not refuse itself, to roll dirty and yellow waters, on certain days, because above all one must roll waters, and one must roll dirty and yellow waters, on certain days, in order that there come, on certain other days, the lucid waters, the transparent waters, the clear and blue waters. All weaknesses appeared to him better than odious sterility. And who knows besides whether these waters that we from the shore judge yellowish, brackish, dirty, he himself, the father river, did not love them as much.
+There was the Victor Hugo of the coronation.
 
-And in these flowings of weakness, what unforeseen awakenings. What beautiful verse, suddenly, what announcement, what promise, what anticipation,
+It is one of Hugo's strengths, perhaps his principal strength, one may say that it was the strength of Hugo, this tranquil impudence. More than this impudence [p. 64] of serenity, this shamelessness. To make bad verses was perfectly indifferent to him, provided that every morning he made, he had his count of verses. He thought that it was better to make bad verses than not to make any at all. He was like a great river. He thought that before all, one must assure, maintain the current. He was like a great river, which does not refuse, which does not refuse itself to roll dirty and yellow waters, on certain days, because before all one must roll waters, and because one must roll dirty and yellow waters, certain days, so that there may come, certain other days, the lucid waters, the transparent waters, the clear and blue waters. All weaknesses seemed to him better than odious sterility. And who knows moreover whether these waters which from the bank we judge yellowish, brackish, dirty, he himself, the father river, did not love them as much.
 
-The noise of the heavy cannons rolling toward Austerlitz,
+And in these outpourings of weaknesses, what unforeseen awakenings. What a beautiful verse, suddenly, what an annunciation, what a promise, what an anticipation,
 
-or what recollection of the beautiful poems to come; what coming-up, of the future; workman above all, in this sense, workman of writing in verse, he has had his reward at last, and this reward was literally a wage; workman of every morning, one too easily forgets today how many times he had tried, made the poems which he definitively succeeded in. The imperious memory we have kept of these definitive poems, and which imposed itself, which imposes itself on us today, which commands us today, which will always command, have much effaced, sometimes totally, have violently chased from our memories so many previous attempts. One has easily recognized here the sketches, the first executions of so many poems which alone have remained famous. Afterward. One will never know how many times he had made certain poems, before making them, before that time was the good time. One will always forget by what ascents he ascended daily, up to the day, alone today known, alone commemorated, when at last that ascent, officially, became an ascension.
+The noise of the heavy cannon rolling toward Austerlitz,
 
-All along this ascent, the thought of Napoleon pursued him; and it did not leave him during his ascension itself. For me this perpetual presence of Napoleon, manifested in the very poems in which he has nothing to do, is for me the index of an incontestable obsession.
+or what a recollection of the beautiful poems to come; what a climbing back, from the future; a workman before all, in this sense, a workman of writing in verse, he had his reward at last, and this reward was literally a wage; a workman of every morning, one forgets too much today how many times he had tried, made the poems in which he definitively succeeded. The imperious memory that we have kept of these definitive poems, and which has imposed itself, which imposes itself on us today, which [p. 65] commands us today, which will command us always, has greatly effaced, sometimes totally, has violently driven from our memories so many earlier attempts. One has easily recognized here the sketches, the first executions of so many poems that have remained alone famous. Afterward. One will never know how many times he made certain poems, before making them, before that time was the time for good. One will always forget by what climbs he climbed daily, until the day, alone known today, alone commemorated, when at last this climb, officially, became an ascension.
 
-*June 1839*. — There was already an ode *à la colonne de la place Vendôme, parva magnis*, book III, ode the seventh, in the *Odes et Ballades*; February 1827:
+All along this climb, the thought of Napoleon pursued him; and it did not leave him during his ascension itself. For me this perpetual presence of Napoleon, manifested in the very poems where he has no business, is for me the sign of an incontestable obsession.
 
-Beware, foreigners: — we know not what to do!  
-Peace cradles us in vain in its idle sphere,  
-*The arena of war has for us so much attraction!*  
+*June 1839.* — There was already an ode *à la colonne de la place Vendôme, parva magnis,* book III, seventh ode, in the *Odes et Ballades*; February 1827:
+
+Take care, foreigners: — we know not what to do!  
+Peace rocks us in vain in its idle sphere,  
+*The arena of war has for us such attraction!*  
 We crumple in our hands, alas! unoccupied,  
-Lyres in default of swords!  
+Lyres for want of swords!  
 We sing as one would fight!
 
-Same *Odes et Ballades, mon enfance, Behold all that has passed… my childhood is no more; it is dead, so to speak, although I still live*. Saint Augustine, *Confessions*. Book V. Ode the ninth; i; 1823:
+Same *Odes et Ballades, mon enfance, Behold, all that is past... my childhood is no more; it is* [p. 66] *dead, so to speak, although I am still living.* SAINT AUGUSTINE, *Confessions.* Book V. Ninth ode; I; 1823:
 
-I have dreams of war in my anxious soul;  
+I have dreams of war in my restless soul;  
 I should have been a soldier, if I were not a poet.  
-Be not astonished that I love the warriors!  
-Often, weeping over them, in my mute grief,  
-I have found their cypress more beautiful than our laurels.  
-  
-A child, on a drum was my cradle laid.  
-In a helmet the holy water was drawn for me.  
-A soldier, shading me with a warlike sheaf,  
-From some old shred of a worn banner  
-Made the swaddling-clothes of my cradle.  
-  
-Among the dusty chariots, the gleaming arms,  
+Do not be astonished that I love warriors!  
+Often, weeping over them, in my mute sorrow,  
+I have found their cypress more beautiful than our laurels.
+
+As a child, upon a drum my crib was set.  
+In a helmet for me the holy water was drawn.  
+A soldier, shading me with a warlike stack of arms,  
+Out of some old shred of a worn banner  
+Made the swaddling clothes of my cradle.
+
+Among the dusty chariots, the dazzling arms,  
 A muse of the camps carried me off beneath the tents;  
-I slept upon the gun-carriage of the murderous cannons;  
+I slept on the carriage of the murderous cannon;  
 I loved the proud steeds, with floating manes,  
-And the spur scraping the raucous stirrups.  
-  
+And the spur grating on the raucous stirrups.
+
 I loved the thundering forts, of difficult approach;  
-The naked sword of the chiefs guiding the docile ranks,  
-The picket lost in an isolated wood,  
-And the old battalions that passed through the cities,  
-With a mutilated flag.  
-  
+The naked blade of the chiefs guiding the docile ranks,  
+The sentinel lost in a lonely wood,  
+And the old battalions that passed through the towns,  
+With a mutilated flag.
+
 My envy admired both the swift hussar,  
-Adorning with golden sheaves his intrepid breast,  
+Adorning with sheaves of gold his intrepid breast,  
 And the white plume of the agile lancers,  
 And the dragoons, mingling on their Gepid helmet  
-The spotted fur of the tiger with the black manes of the steeds.
+The spotted hide of the tiger with the black horsehair of the steeds.
 
-And I accused my age: — "Ah! in an obscure shadow,  
-"To grow up, to live! to let cool without murmuring  
-"All this blood young and pure, boiling in my fellows,  
-"Which in a black combat, on the steel of an armor,  
-"Would flow in floods so vermilion!"  
-  
+[p. 67] And I accused my age: — "Ah! in an obscure shade,  
+"To grow up, to live! to let cool without a murmur  
+"All this young and pure blood, boiling in my peers,  
+"Which in a black combat, upon the steel of an armor,  
+"Would flow in such crimson streams!"
+
 And I invoked war, with its frightful scenes;  
-I saw, *in hope*, in the noisy plains,  
-With a thousand rumors of men and of horses,  
+I saw, *in hope,* on the noisy plains,  
+With a thousand clamors of men and horses,  
 Shaking at once their thundering wings,  
-One upon the other with great cries falling two rival camps.  
-  
+One upon the other with great cries two rival camps swoop down.
+
 I heard the clear sound of the trembling cymbals,  
 The rolling of the chariots, the whistling of the bullets,  
-And, from heaps of dead sowing their bloody steps,  
-I saw clashing, in the distance, at intervals,  
-The sparkling squadrons!
+And, with heaps of dead strewing their bloody steps,  
+I saw clash together, far off, at intervals,  
+The glittering squadrons!
 
-II
+#### II
 
-With our victorious camps, in enslaved Europe  
-I wandered, I traversed the earth before life;  
-And, still quite a child,…  
-  
+With our conquering camps, in subjugated Europe  
+I wandered, I traveled over the earth before life;  
+And, still quite a child,...
+
 There, I saw the fires of the military halts  
-Blackening the crumbling walls of the solitary cities;  
+Blacken the crumbling walls of the solitary towns;  
 The tent invaded the threshold of the church;  
 The laughter of the soldiers, in the holy monasteries,  
-Repeated by the echo, seemed like cries of mourning.
+Repeated by the echo, seemed cries of mourning.
 
-What pains, eh; what labors; what work; what gratings of the file; what searching for words, which do not come, for all the words, the epithets, which are missing, which infallibly miss the mark. Sacristy and metaphor. How all that was moldy, rotten with literature. *1823*, he was twenty-one years old. He has gained, since. He did not steal his glory, that one.
+What toil, eh; what labors; what labor; what gratings of the file; what a search for words, which do not [p. 68] come, for all the words, for the epithets, which are missing, which misfire unfailingly. Sacristy and metaphor. How moldy all that was, rotten with literature. *1823,* he was twenty-one years old. He has improved, since. He did not steal his glory, that one.
 
-But let us wash our faces. Everything has an end. Before going back up, among this people that is dispersing, before going back up by the bridges, boulevard Saint-Michel, and as far as the rue de la Sorbonne, where the neglected work awaits us, let us wash off all these attempts, let us wash from our memory all these bad verses. Before parting, let us recite to ourselves some of these definitive verses, definitively successful. Let us take them from among the corresponding successful poems. I mean corresponding to the trial poems which we have wiped clean.
+But let us wash our faces. Everything has an end. Before going back up, among this people which is dispersing, before going back up by the bridges boulevard Saint-Michel and as far as the rue de la Sorbonne, where the neglected work awaits us, let us wash our faces of all these attempts, let us cleanse our memory of all these bad verses. Before breaking off, let us recite to ourselves some of those definitive verses, definitively successful. Let us take them from among the corresponding successful poems. I mean corresponding to the trial poems that we have endured.
 
-Napoleon held him so well. He was so haunted by that name and that image of Napoleon that Napoleon serves him as a calendar. And what a calendar. For what a date. For the most important date of universal history, which is the date of the birth of Victor Hugo: *les Feuilles d'automne*, I *Data fata secutus, motto of the Saint-Johns*, \[what are the Saint-Johns?\]
+Napoleon had such a hold on him. He was so haunted by this name and by this image of Napoleon that Napoleon serves him as a calendar. And what a calendar. For what a date. For the most important date in universal history, which is the date of the birth of Victor Hugo: *les Feuilles d'automne,* I, *Data fata secutus, motto of the Saint-Johns,* \[what are the Saint-Johns?\]
 
 This century was two years old! Rome was replacing Sparta,  
-Already Napoleon pierced through under Bonaparte,  
-And of the First Consul already, in many a place,  
-The brow of the Emperor broke the narrow mask.  
-Then in Besançon,…
+Already Napoleon was showing through beneath Bonaparte,  
+And already, in many a place, the first consul's  
+Narrow mask was being broken by the brow of the emperor.  
+Then in Besançon,...
 
-*June 1830*. And *Chants du Crépuscule*, V, *Napoléon II*, i:
+*June 1830.* And *Chants du Crépuscule,* V, *Napoléon II,* I:
 
-Eighteen-hundred-eleven! — O time when peoples without number…
+Eighteen hundred and eleven! — O time when peoples without number
 
-What his eye sought in the profound past,…  
-  
+[p. 69] IV,
+
+What his eye was seeking in the deep past,...
+
 It was not Madrid, the Kremlin and the Pharos,  
-The reveille at morning humming its fanfare,  
-The bivouac dozing in the starry fires,  
-The hairy dragoons, the epic grenadiers,  
-And the red lancers swarming amid the pikes,  
-Like flowers of crimson in the thickness of the wheats;
+The morning reveille humming its fanfare,  
+The bivouac slumbering amid the starry fires,  
+The long-haired dragoons, the epic grenadiers,  
+And the red lancers swarming among the pikes,  
+Like flowers of crimson in the thickness of the wheat;
 
-*August 1832*. — That successful poem, that gay poem, in this strophe, and beneath a covering of sadness, are those pacific verses? And that poem in which he himself has gathered up, as early as *les Orientales*, as early as 1828, his whole Napoleonic ensemble; *Lui*.
+*August 1832.* — This successful poem, this gay poem, in this stanza, and beneath a covering of sadness, are those pacific verses. And that poem in which he himself gathered up, as early as *les Orientales,* as early as 1828, his whole ensemble of Napoleon; *Lui.*
 
-In epigraph:
+As epigraph:
 
-I was a giant then, and a hundred cubits tall. buonaparte I
+I was a giant then, and a hundred cubits high.
 
-Always him! him everywhere! — Either burning or icy,  
-His image without cease shakes my thought.  
+BUONAPARTE
+
+#### I
+
+Always he! he everywhere! — Whether burning or icy,  
+His image ceaselessly shakes my thought.  
 He pours into my mind the creative breath.  
 I tremble, and in my mouth the words abound  
-When his gigantic name, surrounded by haloes,  
-Stands up in my verse in all its height.  
-  
-There, I see him, guiding the shell to swift bounds;  
-There, massacring the people in the name of the regicides;
+When his gigantic name, surrounded with halos,  
+Rises up in my verse to its full height.
 
-There, soldier, snatching their powers from the tribunes;  
-There, young and proud consul, made thin by vigils  
+There, I see him, guiding the shell with its rapid bounds;  
+There, massacring the people in the name of the regicides;  
+[p. 70] There, a soldier, tearing from the tribunes their powers;  
+There, a consul young and proud, made thin by vigils  
 Which dreams of empire filled with marvels,  
-Pale beneath his long black hair.  
-  
-Then, mighty emperor whose head inclines,  
+Pale beneath his long black hair.
+
+Then, mighty emperor whose head is bowed,  
 Governing a combat from the height of the hill,  
-Promising a star to his joyful soldiers,  
-Making sign to the cannons that vomit forth flames,  
-Arming with his soul for the war six hundred thousand souls,  
-Grave and serene, with a lightning in the eyes.  
-  
-Then, poor prisoner, jeered at and tormented,  
-Crossing his idle arms upon his fermenting breast,  
-Prey to vile jailers like a vile criminal,  
+Promising a star to his joyous soldiers,  
+Making sign to the cannon that vomit flames,  
+With his own soul arming for war six hundred thousand souls,  
+Grave and serene, with a lightning flash in his eyes.
+
+Then, poor prisoner, whom they mock and whom they torment,  
+Crossing his idle arms upon his seething breast,  
+A prey to vile jailers like a vile criminal,  
 Vanquished, bald, bending his brow black with clouds,  
 Walking over a rock where the storms pass  
-His thought, eternal storm.  
-  
-How great he is, there especially! when, broken power,  
-Wretched mockery of the English jailers,  
-At the consecration of misfortune he tempers his rights anew,  
-Holds at the sound of his steps two worlds in breath,  
+His thought, eternal storm.
+
+How great he is, there above all! when, a broken power,  
+Wretched laughing-stock of English turnkeys,  
+In the anointing of misfortune he tempers his rights anew,  
+Holds two worlds breathless at the sound of his steps,  
 And dying of exile, cramped in Saint Helena,  
-Lacks air in the cage in which the kings expose him!  
-  
+Lacks air in the cage where the kings expose him!
+
 How great he is at that hour when, ready to see God himself,  
-His eye that goes out rolls a supreme tear!  
+His eye, going out, rolls a supreme tear!  
 He calls up at his death his old army in mourning,  
-Complains to his warriors of expiring solitary,  
-And, taking for shroud his military coat,  
-From the camp-bed passes to the coffin!
+Complains to his warriors of expiring alone,  
+And, taking for shroud his military cloak,  
+From the camp bed passes to the coffin!
 
-II
+#### II
 
-At Rome, where the conclave inherits from the senate,  
-At Elba, at the mountains whitened with snow or black with lava,  
-At the menacing Kremlin, at the laughing Alhambra,  
-He is everywhere! — At the Nile I find him again.  
-Egypt resplends with the fires of his dawn;  
-His imperial star rises in the orient.  
-  
-Victor, enthusiastic, dazzling with prestige,  
-Prodigy, he astonished the land of prodigies.  
-The old sheikhs venerated the young and prudent emir;  
+[p. 71] At Rome, where the conclave is heir to the senate,  
+At Elba, with its mountains white with snow or black with lava,  
+At the threatening Kremlin, at the laughing Alhambra,  
+He is everywhere! — On the Nile I find him yet again.  
+Egypt is resplendent with the fires of his dawn;  
+His imperial star rises in the orient.
+
+Conqueror, enthusiast, dazzling with prestige,  
+A prodigy, he astonished the land of prodigies.  
+The old sheiks venerated the emir young and prudent;  
 The people dreaded his unheard-of arms;  
 Sublime, he appeared to the dazzled tribes  
-Like a Mahomet of the West.  
-  
-Their fairy-tale has already claimed his history.  
-The Arab's tent is full of his glory.  
+Like a Mahomet of the Occident.
+
+Their faerie has already claimed his history.  
+The tent of the Arab is full of his glory.  
 Every free Bedouin was his bold companion;  
 The little children, their eyes turned toward our shores,  
-On a French drum regulate their savage steps,  
+To a French drum set their savage steps,  
 And the ardent horses neigh at his name.
 
-It is difficult to verify these pieces of geographical and historical information. And of natural history. But there is here, this time, his entire Napoleon.
+It is difficult to verify this information of geography and of history. And of natural history. But there is there, this time, his whole Napoleon.
 
-Sometimes he comes, borne upon the Numidian hurricane,  
+At times he comes, borne upon the Numidian hurricane,  
 Taking for pedestal the great pyramid,  
 To contemplate the deserts, sandy oceans;  
-There, his shadow, awakening the sonorous sepulcher,  
-As for the battle resurrects there once more  
+There, his shade, awakening the sonorous sepulcher,  
+As if for battle resuscitates there again  
 The forty giant centuries.
 
-He says: "Up!" Suddenly each century rises,  
-These bearing the scepter and those girded with the sword,  
-Satraps, pharaohs, magi, frozen people.  
-Immobile, dusty, mute, his voice counts them;  
+[p. 72] He says: "Arise!" Suddenly each century rises,  
+These bearing the scepter and those girt with the sword,  
+Satraps, pharaohs, magi, a frozen people.  
+Motionless, dusty, mute, his voice counts them;  
 All seem, adoring his brow which surmounts them,  
-To make for this king of the times a court of the past.  
-  
+To make for this king of the times a court of the past.
+
 Thus all, beneath the steps of the ineffaceable man,  
-All becomes monument; he passes upon the sand;  
-But what does it matter that Assur should be covered by its waves,  
-That Aquilon should weary its wing there without cease?  
+All becomes monument; he passes over the sand;  
+But what matter that Assur be covered with its waves,  
+That the north wind without cease there weary its wing?  
 His colossal foot leaves an eternal trace  
 Upon the moving brow of the desert.
 
-III
+#### III
 
 History, poetry, he joins with his foot your summits.  
-Distraught, I cannot in those sublime worlds  
-Stir anything great without touching upon his name;  
-Yes, when thou appearest to me, for the cult or the blame,  
-The chants fly in haste upon my lips of flame,  
-Napoleon! sun of which I am the Memnon!  
-  
-Thou dominatest our age; angel or demon, what matter?  
-Thy eagle, in its flight, panting, carries us away.  
-The very eye which flees thee finds thee again everywhere.  
-Always in our pictures thou castest thy great shadow;  
-Always Napoleon, dazzling and dark,  
-On the threshold of the century stands upright.  
-  
-Thus when of Vesuvius exploring the domain,  
-From Naples to Portici the foreigner walks,
+Distraught, I cannot in these sublime worlds  
+Stir anything great without touching on his name;  
+Yes, when you appear to me, for worship or for blame,  
+The songs fly thronging upon my lips of flame,  
+Napoleon! sun of which I am the Memnon!
 
-When he troubles, dreaming, with his importunate steps,  
+You dominate our age; angel or demon, what matter?  
+Your eagle, in its flight, carries us off, panting.  
+The very eye that flees you finds you again everywhere.  
+Always in our pictures you cast your great shadow;  
+Always Napoleon, dazzling and somber,  
+Upon the threshold of the century is standing.
+
+Thus when, exploring the domain of Vesuvius,  
+From Naples to Portici the stranger walks,  
+[p. 73] When he troubles, dreaming, with his importunate steps,  
 Ischia, with its flowers perfuming the happy wave,  
-Whose noise, like the song of an amorous sultana,  
-Seems a voice flying in the midst of the perfumes;  
-  
-Whether he haunts Paestum's august colonnade,  
-Whether he listens at Pozzuoli to the lively serenade  
+Whose sound, like a song of an amorous sultana,  
+Seems a voice that flies amid the perfumes;
+
+Whether he haunt the august colonnade of Paestum,  
+Whether he listen at Pozzuoli to the lively serenade  
 Singing the tarantella at the foot of a Tuscan wall;  
-Whether he wakens in passing this mummy city,  
-Pompeii, lying body of a sleeping town,  
-Seized one day by the volcano;  
-  
-Whether he wanders by Posilipo with the nimble boat  
+Whether he awaken in passing that mummy city,  
+Pompeii, recumbent body of a sleeping town,  
+Seized one day by the volcano;
+
+Whether he wander at Posillipo with the agile bark  
 From which the brown mariner sings Tasso to Virgil;  
-Always, beneath the green tree, on beds of grass,  
+Always, beneath the green tree, upon the beds of turf,  
 Always he sees, from the bosom of the seas and of the meadows,  
-From the tops of capes, from the edge of flowery peninsulas,  
-Always the black giant who smokes on the horizon!
+From the height of the capes, from the edge of the flowering peninsulas,  
+Always the black giant that smokes on the horizon!
 
-*December 1828*. — *Les Orientales, XL*, for the scientists. And finally, before going back into our houses, since it is a question of a God, let us listen to the prayer. Let us listen to the prayer of the young Arab Hugo. This *Lui, Orientales* XL, follows naturally an Orientale XXXIX, and this Orientale XXXIX is none other than *Bounaberdi*.
+*December 1828.* — *Les Orientales, XL,* for the scientific. And finally, before going back into our houses, since it is a matter of a God, let us listen to the prayer. Let us listen to the prayer of the young Arab Hugo. This *Lui, Orientales* XL, naturally succeeds an Orientale XXXIX, and this Orientale XXXIX is none other than *Bounaberdi.*
 
-This *Bounaberdi* says nothing to you. But a clever sociologist would easily discover in this word an alteration of the word *Bonaparte*, especially if you write it *Buonaparte* and if you pronounce it *Bouonaparté*. A Filolog would certainly discover the laws of this alteration. Before sitting down again to go through the day's mail, let us listen to the prayer to *Bounaberdi*; *great as the world*:
+This *Bounaberdi* says nothing to you. But a shrewd sociologist would easily discover in this word an alteration of the word *Bonaparte,* above all if you write it *Buonaparte* and if you pronounce it *Bouonaparté.* A Filolog would certainly discover the laws of this alteration. Before sitting down again to go through the mail of [p. 74] this day, let us listen to the prayer to *Bounaberdi; great as the world*:
 
 Often Bounaberdi, sultan of the Franks of Europe,  
-Whom, like a black mantle, the simoom enwraps,  
-Mounts, a giant himself, to the brow of a giant mountain,  
+Whom, like a black cloak, the simoom envelops,  
+Climbs, a giant himself, to the brow of a giant mountain,  
 Whence his gaze, wandering over the sand and over the wave,  
-Embraces with one glance the two halves of the world  
-Lying at his feet in the yawning abyss.  
-  
-He is alone and standing on his sublime summit.  
-On his right side lying down, the desert which celebrates him  
+Embraces at a glance the two halves of the world  
+Lying at his feet in the gaping abyss.
+
+He is alone and standing upon his sublime summit.  
+Lying at his right, the desert that fetes him  
 With a cloud of dust importunes his eyes:  
-On his left the sea, of which once he was the guest,  
-Lifts up to him its profound and lofty voice,  
-As at the feet of its master a joyous dog barks.  
-  
-And the old Emperor, whom by turns awaken  
-This cloud to his eyes, this noise to his ear,  
-Dreams, and, as one sees the lover muse over the beloved,  
-Believes that it is an army, invisible and without number,  
-Which makes that dust and that noise for his shade,  
-And beneath the gray horizon eternally passes!
+At his left the sea, whose guest he once was,  
+Raises up to him its voice deep and high,  
+As at the feet of his master barks a joyous dog.
 
-prayer
+And the old Emperor, whom by turns awakens  
+That cloud in his eyes, that sound in his ear,  
+Dreams, and, as one sees the lover muse upon his beloved,  
+Believes that it is an army, invisible and numberless,  
+Which makes this dust and this sound for his shade,  
+And beneath the gray horizon passes eternally!
 
-Oh! when thou shalt come again to dream upon the mountain,  
-Bounaberdi! look a little into the countryside  
-At my tent which whitens in the rumbling sands;  
+#### PRAYER
+
+Oh! when you come back to dream upon the mountain,  
+Bounaberdi! look a little in the plain  
+At my tent which shows white in the rumbling sands;  
 For I am free and poor, an Arab of Cairo,  
-And when I have said: Allah! my good warhorse  
+And when I have said: Allah! my good war horse  
 Flies, and beneath his eyelid has two burning coals!
 
-*November 1828*. — Decidedly my cahier would be a very well-behaved cahier, that would please everyone, even my friends, and that would earn me the compliments of my comrades; a good cahier of recapitulation; without any master-idea: facts, nothing but facts; events well equalized, carefully passed under the roller; enumeration; gradation; nothing more; historical idealism would receive there a discreet adoration, because we must revere the old gods; historical materialism would receive there a more marked homage, because we must husband the new gods; the one and the other adoration would nevertheless be skillfully combined, dosed, because one never knows who will be the god of tomorrow; and neither the one nor the other homage would make me fail in the sacred rule of pure fact; for this idealism and this materialism resemble each other in this at least, that they are in no way ideas, since they are systems.
+[p. 75] *November 1828.* — Decidedly my cahier would be a very well-behaved cahier, which would give pleasure to everyone, even to my friends, and which would earn me the compliments of my comrades; a good cahier of recapitulation; without any master idea: facts, nothing but facts; events well evened out, carefully gone over with the roller; enumeration; spacing out; nothing more; historical idealism would receive in it a discreet adoration, because we must revere the ancient gods; historical materialism would receive in it a more marked homage, because we must keep on good terms with the new gods; both adorations however would be skillfully combined, dosed, because one never knows who will be the god of tomorrow; and neither the one homage nor the other would make me fail in the sacred rule of the pure fact; for this idealism and this materialism resemble each other in this at least, that they are in no way ideas, since they are systems.
 
-Become wise in this time of wisdom, much of our past misdeeds would be forgiven me; the historians would no longer reject me; the philosophers would no longer reject me…
+Become well-behaved in this time of good behavior, I would be forgiven many of our past misdeeds; the historians would no longer reject me; the philosophers would no longer reject me...
 
-This seizure took place one morning; perhaps a Monday; perhaps a Tuesday morning; in any case one had the impression that it made a beginning of a week, and a serious beginning of a week; by an effect of looking back, one had immediately the impression that the journey of the king of Spain had also lasted exactly a week, that it had made a week, settled, that this week had been the week of the king of Spain, that it was finished, that there was no longer occasion to speak of it, that one had something else to do; this week itself had ended badly; an attentat, the most stupid and most criminal of attentats, breaking universal security, had broken the joy, having broken the charm; even before the arrival of the sovereign, well-informed people had indeed said that the police were extremely uneasy, that one knew there was a plot being prepared; that one feared an attentat; no one wished to believe anything of it; first because these prognostications came from the perpetual well-informed people; then because these sinister pieces of information disturbed the idea that one had formed, the idea that one wished to have; one morning, one learned from the newspapers that the attentat had been carried out; it was as a first darkening, and a first derangement; an irruption of rebel reality; but someone troubled the festivity; one had the impression that people who had not been invited were entering into the course of events; the arrangements so well taken were collapsing; not only was this attentat criminal and odious, but and above all it was not according to the rules of the game; it broke a contractual security commonly consented to; with it and through it returned for everyone the common cares, the worries, the embarrassments, the bothers of our ordinary lives.
+This seizure took place one morning; perhaps a Monday; perhaps a Tuesday morning; in any case one had the impression that it made a beginning of a week, and a serious beginning of a week; by an effect of turning back, one had immediately the impression that the voyage of the king of Spain had itself also lasted one week exactly, that it had made one week, fixed, that that week had been the week of the king of Spain, that it was finished, that there was no longer any question of [p. 76] speaking of it, that one had something else to do; that week itself had finished badly; an attempt on his life, the most stupid and the most criminal of attempts, breaking the universal security, had broken the joy, having broken the charm; from before the arrival of the sovereign, well-informed people had indeed said that the police were extremely uneasy, that it was known that there was a plot being prepared; that an attempt was dreaded; no one wished to believe any of it; first because these prognostications came from the perpetual well-informed people; then because this sinister information disturbed the idea that one had formed, the idea that one wished to have; one morning, one learned from the newspapers that the attempt had occurred; it was like a first darkening, and a first breaking down; an irruption of rebellious reality; but someone troubled the feast; one had the impression that people who were not invited were entering into the course of events; the arrangements so well made were falling; not only was this attempt criminal and odious, but also and above all it was not in the game; it broke a contractual security commonly consented to; with it and through it there came back for everyone the common cares, the worries, the difficulties, the annoyances of our ordinary lives.
 
-There is something singularly ferocious in the immutability of official programs; one evening death, which had not been foreseen, appearing inscribes itself in the program; and everyone is officially forced to do as if it had not inscribed itself there; these first two bombs could introduce others; one knew that there were others one knew not where; and nevertheless one had to continue the festivities, to follow the program exactly as if nothing of the sort had happened; under penalty of hesitation, of panic, of distraction, of official cowardice; thus the two sovereigns had to continue to play the two personages of the settled festivities and ceremonies; they had to immutably continue to be popular and smiling personages of national and popular festivities; under the menace of death, for the protections of the police, as had been well seen, never procure a hermetic security. Thus understood, the trade of king becomes the most difficult of trades, the most dangerous, and the one that requires the most of the most exact courage; no trade perhaps requires to this degree that the threatened man do exactly as if the menace did not exist; neither the worker in dangerous trades, nor the wretch in his wretchedness, nor the sailor nor the officer on his ship, nor the soldier nor the officer under fire are bound to do exactly as though there were no menace of any danger; without being afraid, they have the right to show, or to let it be seen, that they know; generally they apply themselves to letting nothing be seen, or by a natural or acquired courage in effect they let nothing be seen; but it is much already not to be bound to it; on the contrary the king is bound to conduct himself exactly as though there had never been anything done.
+There is I know not what that is singularly ferocious in the immutability of official programs; one evening death, which was not foreseen, appearing in person inscribes itself on the program; and everyone is officially forced to act as if it had not inscribed itself there; these two first bombs could introduce others; it was known that there were others one knew not where; and yet it was necessary to continue the festivities, to follow the program [p. 77] exactly as if nothing had happened; under pain of hesitation, of panic, of frenzy, of official cowardice; thus the two sovereigns had to continue to play the two personages of the festivities and of the ceremonies arranged; they had immutably to continue to be popular and smiling personages of national and popular festivities; under the threat of death, for the protections of the police, one had seen it well, never procure a hermetic security. Thus understood, the trade of king becomes the most difficult of trades, the most dangerous, and the one that requires the most of the most exact courage; no trade perhaps demands to this point that the threatened man act exactly as if the threat did not exist; neither the workman in the dangerous trades, nor the wretched man in his wretchedness, nor the sailor nor the officer on his vessel, nor the soldier nor the officer under fire are bound to act exactly as if there were no threat of any danger; without being afraid, they have the right to show, or to let be seen, that they know; generally they apply themselves to letting nothing be seen, or by a courage natural or acquired they do in fact let nothing be seen; but it is much already not to be bound to it; on the contrary the king is bound to conduct himself exactly as if there had never been anything in fact.
 
-This odious, this criminal attentat had not only darkened the end of these festivities, it had not only revealed a permanent danger, but, what was more serious, it had broken the truce; one must repeat the word, it had broken the charm; one had immediately the impression that this abrupt intervention had broken a whole enchantment, that it was it, the attentat, that was real, and that it was the festivities that were imaginary, feigned, that the linking-up of this painful year had not been broken, that the week which was about to recommence would resemble the previous weeks of the same life, that one would have to take up the collar again, that nothing new had come, that these strolls had had no meaning, that these dissipations had been vain, that life was always the same; this attentat was not only an attentat; it was the reappearance of the daily bothers which one had neglected to invite.
+This odious, this criminal attempt had not only darkened the end of these festivities, it had not only revealed a permanent danger, but, what was graver, it had broken the truce; the word must be said again, it had broken the charm; one had immediately the impression that this abrupt intervention had broken a whole enchantment, that it was it, the attempt, that was real, and [p. 78] that it was the festivities that were imaginary, feigned, that the chain of this painful year had not been broken, that the week which was about to begin again would resemble the preceding weeks of the same life, that one would have to take up the collar again, that nothing new had come, that these promenades had had no meaning, that these dissipations had been vain, that life was always the same; this attempt was not an attempt only; it was the reappearance of the daily troubles that one had omitted to invite.
 
-It was above all the abrupt reappearance of reality itself; the joys and the relaxations had been imaginary; the attentat alone was real, not factitious, not benevolent and gracious; how one waited anxiously, with bated breath, that all those festivities should be over, oppressed, that the king should have departed, releasing us at last from the care of his guarding and from the honor of his security; how one waited that he should have departed at last, and that he should have arrived somewhere that was not in our domain; that was not of our domain, for at once, immediately, everyone had felt that we had a domain, where we were responsible; how one waited that everything should be removed, the king, the menace, the misfortune, the perpetual bother.
+It was above all the abrupt reappearance of reality itself; the joys and the relaxations had been imaginary; the attempt alone was real, not factitious, not benevolent and voluntary; how one waited, anxious, with bated breath, for all these festivities to be finished, oppressed, for the king to be gone, discharging us at last of the care of guarding him and of the honor of his security; how one waited for him to be gone at last, and for him to have arrived somewhere that was not our home; that was not of our domain, for at once, immediately, everyone had felt that we had a domain, where we were responsible; how one waited for everything to be far away, the king, the threat, the misfortune, the perpetual annoyance.
 
-One had to return to Paris in order to recommence the week; an old French song, which no one today knows any more, which would be the despair of our modern anti-alcoholists, itself begins with the following teachings:
+It was necessary to come back to Paris in order to begin the week again; an old French song, which no one today knows any longer, which would be the despair of our modern antialcoholists, itself begins with the following teachings:
 
 Let us begin the week  
 By drinking good wine;
 
-These old teachings are lost forever; we generally begin our weeks by drenching ourselves in bothers, in work, in presence; and we continue them, and we finish them as we began them; we were therefore coming back to Paris that morning at the beginning of the week, — was it a Monday, was it a Tuesday, was it another day, no one today knows, — but what each knows, and what no one henceforth shall forget, is the beginning-of-the-week that this unforgettable day made of itself.
+[p. 79] These old teachings are forever lost; we generally begin our weeks by drinking our fill of troubles, of work, of attendance; and we continue them, and we finish them as we have begun them; we were coming back then to Paris that morning of a beginning of a week, — was it a Monday, was it a Tuesday, was it another day, no one today knows, — but what each one knows, and what no one henceforth will forget, is the beginning of a week that this unforgettable day made of itself.
 
-Like everyone I had returned to Paris at nine in the morning; like everyone, that is to say like about eight or nine hundred persons, I knew at eleven-thirty that in the space of these two hours a new period had begun in the history of my own life, in the history of this country, and assuredly in the history of the world.
+Like everyone I had come back to Paris in the morning at nine o'clock; like everyone, that is to say like about eight or nine hundred persons, I knew at half past eleven that in the space of those two hours a new period had begun in the history of my own life, in the history of this country, and assuredly in the history of the world.
 
-If these cahiers were not the cahiers, that is to say if they were a review like all the reviews, and if I were proposing to write an article such as one writes for all the reviews, drawing near to the end of this first cahier that I have been able to make, this would be the beginning of lying; having to speak of an event so capital, I should borrow the noble language, the grand style, I should excite myself; but we have precisely instituted ourselves to give, as much as we should be able, exact, scrupulous, patient notations.
+If these cahiers were not the cahiers, that is to say if they were a review like all the reviews, and if I proposed to write an article as one writes them for all the reviews, coming to the end of this first cahier that I have been able to do, here would be the beginning of lying; having to speak of so capital an event, I would borrow the noble language, the grand style, I would excite myself; but we instituted ourselves precisely in order to give, as far as we could, exact, scrupulous, patient notations.
 
-We had therefore come to Paris a little relieved all the same of our previous cares; the king had left, in good condition; that was one big care the less; there remained only a known world, the explored world of daily cares, the world enemy and kin of the familiar cares.
+We had come then to Paris relieved all the same a little of the earlier cares; the king was gone, in good condition; it was one big care the less; there remained only a known world, the explored world of daily [p. 80] cares, the world, hostile and kindred, of familiar cares.
 
-How in the space of one morning everyone, I mean everyone thus enumerated, knew that France was under the blow of an imminent German invasion, that is what I wish to note first of all.
+How in the space of a morning everyone, I mean everyone thus numbered, knew that France was under the stroke of an imminent German invasion, that is what I wish first to note.
 
-We had arrived thinking of quite other things; one has so much to do at a beginning of a week, especially after a slight interruption; life is so loaded; we are not of those great geniuses who always had one eye on the tsar and the other on the mikado; the destinies of empires interest us enormously; but we are bound to earn our poor living; we work from morning to evening; we make days of much more than eight hours; we have, like all honest people and simple citizens, many personal cares; one cannot think always of the revolutions of Babylon; one must honestly live the life of every day; it is gray and woven with common threads.
+We had arrived thinking of something else entirely; one has so much to do at a beginning of a week, above all after a slight interruption; life is so loaded; we are not of those great geniuses who always had one eye on the tsar and the other on the mikado; the destinies of empires interest us enormously; but we are bound to earn our poor living; we work from morning to evening; we do days of many more than eight hours; we have, like all decent people and simple citizens, many personal cares; one cannot think always of the revolutions of Babylon; one must live decently the life of every day; it is gray and woven of common threads.
 
-The life of him who does not wish to dominate is generally of unbleached canvas.
+The life of him who does not wish to dominate is generally of unbleached linen.
 
-Everyone, thus counted, everyone at the same time learned that the threat of a German invasion is present, that it was there, that the imminence was real.
+Everyone, thus counted, everyone at the same time knew that the threat of a German invasion is present, that it was there, that the imminence was real.
 
-It was not a piece of news that was communicated from mouth to mouth, that one communicated, laterally, like ordinary news; what people who met communicated to each other, it was not the news, it was only the confirmation, for each one of them, of news coming from within; the knowledge of this reality was indeed spreading from neighbor to neighbor; but it was spreading from one to another like a contagion of interior life, of interior knowledge, of recognition, almost of Platonic reminiscence, of anterior certainty, not like an ordinary verbal communication; in reality it was within himself that each of us found, received, found again the total, immediate, ready, muffled, immobile and entirely made knowledge of the menace that was present.
+It was not a piece of news that was communicated from mouth to mouth, that people communicated to one another, laterally, like ordinary news; what the people who met communicated to one another was not the news, it was only the confirmation, for each of them, of a piece of news come from within; the knowledge [p. 81] of this reality did indeed spread from neighbor to neighbor; but it spread from one to the other like a contagion of inner life, of inner knowledge, of recognition, almost of Platonic reminiscence, of anterior certainty, not like an ordinary verbal communication; in reality it was in himself that each of us found, received, found again the knowledge total, immediate, ready, muffled, motionless and ready-made of the threat that was present.
 
-The enlargement, the unfolding of this knowledge which gained from neighbor to neighbor was not the discontinuous dusty disseminating of ordinary news by verbal communications; it was rather a common interior recognition, a muffled, profound knowledge, a common resounding of one same sound; at the first release, at the first intonation, every man heard in himself, found again, listened to, as familiar and known, this profound resonance, this voice which was not a voice from outside, this voice of memory engulfed there and as it were heaped up one knew not since when nor why.
+The widening, the blossoming of this knowledge which gained from neighbor to neighbor was not the dusty discontinuous scattering of ordinary news by verbal communications; it was rather a common inner recognition, a knowledge muffled, deep, a common reverberation of one same sound; at the first release, at the first intonation, every man heard in himself, found again, listened to, as familiar and known, that deep resonance, that voice which was not a voice from without, that voice of memory engulfed there and as if heaped up one knew not since when nor for what.
+
+CHARLES PÉGUY
+
+### TABLE OF THIS CAHIER
+
+| | PAGES |
+|---|---|
+| [p. 83] Our *summary analytical catalogue,* our provisional *little alphabetical index* of the *summary analytical catalogue;* our provisional *very summary* little *analytical table* of our sixth series | 2 |
+| *cahier for the voyage* | 5 |
+| CHARLES PÉGUY. — ***Notre patrie*** | 7 |
+| Table of this cahier | 83 |
+| *Our Cahiers are published* | 85 |
+
+*We gave the final approval for printing, after corrections, for two thousand copies of this third cahier on Tuesday, October 17, 1905.*
+
+*The manager:* CHARLES PÉGUY
+
+This cahier was composed and printed at the rate for unionized workers
+
+Suresnes. — Imprimerie ERNEST PAYEN, 13, rue Pierre-Dupont. — 463

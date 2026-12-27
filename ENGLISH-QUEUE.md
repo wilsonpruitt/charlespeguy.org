@@ -32,7 +32,7 @@ Some may be complete but terse; look before replacing.
 | ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 89,207 | 76% | raw scan text: proof first |
 | ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,261 | 81% | set in paragraphs |
 
-## 3. Full length, but never checked page by page: 78 texts, 12.6 million characters of French
+## 3. Full length, but never checked page by page: 74 texts, 11.9 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
@@ -45,19 +45,15 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | II-15 | Mémoires et dossiers pour les libertés du personnel enseignant en France | Charles Peguy | 100,574 | 123% | raw scan text: proof first |
 | ☐ | II-16 | Congrès socialiste international Paris 1900 | Charles Peguy | 383,468 | 91% | raw scan text: proof first |
 | ☐ | III-7 | M. Gustave Téry | Charles Peguy | 112,497 | 97% | raw scan text: proof first |
-| ☐ | VI-3 | Zangwill | Charles Peguy | 137,808 | 97% | set in paragraphs |
-| ☐ | VII-3 | Notre patrie | Charles Peguy | 113,866 | 97% | set in paragraphs |
 | ☐ | VII-7 | Les suppliants parallèles | Charles Peguy | 148,763 | 97% | set in paragraphs |
 | ☐ | VIII-3 | De la situation faite à l'histoire et à la sociologie | Charles Peguy | 93,925 | 88% | raw scan text: proof first |
 | ☐ | X-13 | A nos amis, à nos abonnés | Charles Peguy | 110,182 | 97% | raw scan text: proof first |
 | ☐ | XI-6 | Le mystère de la charité de Jeanne d'Arc | Charles Peguy | 265,406 | 97% | set in paragraphs |
-| ☐ | XI-12 | Notre jeunesse. Les Milliet | Charles Peguy | 345,449 | 97%, ends in a summary | raw scan text: proof first |
 | ☐ | XII-1 | Victor-Marie, comte Hugo | Charles Peguy | 397,703 | 99% | set in paragraphs |
 | ☐ | XIII-2 | Un nouveau théologien, M. Fernand Laudet | Charles Peguy | 443,580 | 97% | set in paragraphs |
 | ☐ | XIII-4 | Le porche du mystère de la deuxième vertu | Charles Peguy | 218,032 | 96% | set in paragraphs |
 | ☐ | XIII-12 | Le mystère des saints Innocents | Charles Peguy | 231,179 | 97% | set in paragraphs |
 | ☐ | XIV-5 | La tapisserie de sainte Geneviève et de Jeanne d'Arc | Charles Peguy | 59,078 | 100% | set in paragraphs |
-| ☐ | XIV-6 | L'argent | Charles Peguy | 140,159 | 96% | set in paragraphs |
 | ☐ | XIV-9 | L'argent suite | Charles Peguy | 321,204 | 97% | set in paragraphs |
 | ☐ | XV-4 | Eve | Charles Peguy | 368,213 | 103% | set in paragraphs |
 | ☐ | XV-8 | Note sur M. Bergson et la philosophie bergsonienne | Charles Peguy | 71,563 | 96% | set in paragraphs |
@@ -117,6 +113,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 191 texts
+## Done: 195 texts
 
 Full length, with page numbers.
