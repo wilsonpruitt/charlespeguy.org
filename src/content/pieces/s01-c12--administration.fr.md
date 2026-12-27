@@ -5,97 +5,70 @@ lang: fr
 title: Administration
 author: charles-peguy
 isAvertissement: false
-wordCount: 701
+wordCount: 779
+translationNotes: "French read against the page images of the first printing (archive.org), 2026-12-27: the inside covers of the cahier. A stretch of the next text, printed here by mistake, was removed."
 ---
-Nous publions sur ceaverdure tous les renseignements que l'on peut demänder sur le détail de
-l'administration.
 
-Ces cahiers sont édités ‘ar des souscriptions mensuelles régulières et par souscriptions extraordinaires; la souscriplion ne co! ère aucune autorité sur
-la rédaction ni sur l'admin. ‘ration: ces fonctions
-demeurent libres.
-Nous servons :
-des abonnements de souscriptior: à cent franess
-des abonnements orainaires à vin, francs; te
-des abonnements de propagande à huit francs,
-et des abonnements gratuits. EN
-Nous faisons des services.
+## ADMINISTRATION
 
-Il va-sans dire qu'il n'y a pas une seute différence
-de service entre ces différents abonnements.
+*[Deuxième page de la couverture.]*
 
-Le prix de nos abonnements ordinaires est à peu près
-égal au prix de revient; le prix de nos abonnements de
-propagande est donc très sensiblement inférieur au prix
-de revient.
+*Nous publions à l'intérieur de ces cahiers tous les renseignements que l'on peut nous demander sur leur institution et sur l'ensemble de leur administration.*
 
-Nous servons dès à présent plus de huit cents abonnements gratuits à plus de huit cents destinataires, pour
-la plupart instituteurs, destinataires dont les noms et
-adresses nous ont été donnés soit par nos correspondants,
-soit par les « Journaux pour tous œuvre à laquelle
-collaborent déjà la plupart de nos abonnés.
+*Nous publions sur la couverture tous les renseignements que l'on peut nous demander sur le détail de l'administration.*
 
-Nos abonnés peuvent nous aider
-en souscrivant des souscriptions mensuelles régulières
-et des souscriptions extraordinaires
-en abonnant leurs amis et toutes personnes à qui ces « cahiers conviendraient:
+*Ces cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur la rédaction ni sur l'administration: ces fonctions demeurent libres.*
 
-Si je voulais comme ‘mn le fait communément/lancer
-la deuxième série de cés cahiers, je commencerais par
-annonter que j'ai pr.s l'interview la plus considérable
-du monde, — et cela serait vrai, puisque j'ai en mains
-la sténographie congrès socialiste international
-récemment tenu à Paris, puisque je suis le seul éditeur,
+*Nous servons:  
+des abonnements de souscription à cent francs;  
+des abonnements ordinaires à vingt francs;  
+des abonnements de propagande à huit francs,  
+et des abonnements gratuits.*
 
-- officiel ou nor, qui ait en mains et puisse et veuille
-donner cette sténographie. Mais pas plus que l'année -
-dernière nois ne parlerons cette année un langage
-nouveau.
+*Nous faisons des services.*
 
-La seuxième série de ces cahiers comportera vingt
-cahiers sans doute, espacés à peu près de quinzaine en
-quinzaine au long de cette année scolaire. De plus en
-plus, et très opportunément, l'année scolaire devient
-l'année ouvrière, au moins pour le travail intellectuel.
-Comme convient nous travaillerons à nos cahiers
-pendant que la plupart de nos abonnés travailleront de
-leurs métiers. Puis dans le temps que nos abonnés se
-reposeront de leur travail nous nous reposerons de ce
-travail aussi. Le premier cahier de la deuxième série
-passera sans doute une quinzaine après ce douzième et
-dernier cahier de la première série. Le vingtième et
-dernier cahier de la deuxième série passera sans doute
-en fin juin, non seulement avant le commencement des
-vacances, mais avant le commencement des examens
-et des concours, parce que les examens et les concours
+*Il va sans dire qu'il n'y a pas une seule différence de service entre ces différents abonnements.*
 
-douzième dernier cahier de la première série ee:
-sont aussi, en un sens, une vacance du travail sérieux.
-Pour situer vingt cahiers en huit mois, de novembre à
-juin, nous aurons même à les serrer un peu. — Ces
-cahiers auront de quatre-vingts à cent vingt pages.
-Dans ces cahiers nous continuerons à dire entièrement
-la vérité.
-Nous dirons entièrement vrai. Nous continuerons à En
-donner des documents et des renseignements impartialement choisis de ce que nous aurons vu et de ce que Re:
-nous saurons qui intéresse la révolution sociale au sens a
-où nous la préparons quand nous préparons la naïs- 2108
-sance et la vie de la cité harmonieuse. Les hommes.
-et surtout les événements ont d'eux-mêmes à peu près
-déterminé une période écoulée de l'action socialiste en
-France, — incluse du premier congrès national au
-deuxième. La Société nouvelle de librairie et d'édition,: """h
-rue Cujas, Paris, nous a donné le compte rendu
-sténographique officiel de ce premier congrès. La même.
-Société nous prépare et va nous donner le compte
-rendu sténographique officiel de ce deuxième congrès.
-Mais les congrès ne sont que les manifestations céré- ÉNe
-à monielles de mouvements profonds et durables. Et s'il
-est indispensable de garder les traces des manifestations, il n'est pas moins indispensable que les mou- a.
-vements profonds et durables soient conservés pour
-l'historien. Sous ce titre courant: du premier congrès
+*Le prix de nos abonnements ordinaires est à peu près égal au prix de revient; le prix de nos abonnements de propagande est donc très sensiblement inférieur au prix de revient.*
 
-ù deuxième ces cahiers publieront, les documents et
-renseignements que nous pensons que l'historien doit
-avoir de l'action socialiste incluse entre les deux pren i'Hr
-miers congrès nationaux. Nous ferons en particulier
-tout ce que nous pourrons pour publier en ce
+*Nous servons dès à présent plus de huit cents abonnements gratuits à plus de huit cents destinataires, pour la plupart instituteurs, destinataires dont les noms et adresses nous ont été donnés soit par nos correspondants, soit par les « Journaux pour tous », œuvre à laquelle collaborent déjà la plupart de nos abonnés.*
+
+*Nos abonnés peuvent nous aider:*
+
+*en souscrivant des souscriptions mensuelles régulières et des souscriptions extraordinaires;*
+
+*en abonnant leurs amis et toutes personnes à qui ces cahiers conviendraient;*
+
+*[Troisième page de la couverture.]*
+
+*en nous donnant les noms et adresses des personnes à qui nous servirions utilement des abonnements éventuels ou des abonnements gratuits;*
+
+*en nous envoyant des documents et renseignements.*
+
+*Nous prions ceux de nos abonnés qui nous envoient des noms et adresses de vouloir bien prévenir eux-mêmes les personnes à qui, sur leur indication, nous envoyons les cahiers. Rien ne vaut la propagande et la présentation personnelle.*
+
+*Nous prions ceux de nos abonnés qui nous envoient des documents et des renseignements de vouloir bien écrire très lisiblement et d'un seul côté de la page. Quand leurs études sont d'ensemble et un peu longues, ils peuvent les rédiger. Mais toutes les fois qu'ils nous envoient des renseignements pour ainsi dire instantanés, mieux vaut nous écrire privément et laisser au citoyen rédacteur le soin d'exercer son métier.*
+
+*La rédaction et l'administration des cahiers sont transférés 16, rue de la Sorbonne, au second.*
+
+*M. André Bourgeois, administrateur des cahiers, recevra pour l'administration tous les jours de la semaine, le dimanche excepté, — le matin de dix à onze heures.*
+
+*M. Charles Péguy, gérant des cahiers, recevra pour la rédaction  
+le jeudi soir de deux heures à sept heures et de huit heures à dix heures,  
+le vendredi matin de huit heures à onze heures.*
+
+*Adresser à M. André Bourgeois, administrateur des cahiers, 16, rue de la Sorbonne, Paris, la correspondance d'administration: abonnements et réabonnements, rectifications et changements d'adresse, cahiers manquants, mandats, indication de nouveaux abonnés.*
+
+*Adresser à M. Charles Péguy, gérant des cahiers, 16, rue de la Sorbonne, Paris, la correspondance de rédaction et d'institution. Toute correspondance d'administration adressée à M. Péguy pourrait entraîner pour la réponse un retard considérable.*
+
+*Nous prions instamment ceux de nos abonnés qui demeurent à Paris de vouloir bien venir nous voir, quand ils ont affaire à nous. La correspondance écrite est beaucoup plus onéreuse, moins commode et moins exacte que l'entretien le plus bref.*
+
+*Nos collections de la première série sont à peu près épuisées. Il ne nous en reste guère que dix ou douze exemplaires complets. Nous les vendons au prix d'un abonnement. Nous prions ceux de nos anciens abonnés qui n'ont pas tous les cahiers de la première série de vouloir bien nous demander sans aucun retard les cahiers qui leur manquent.*
+
+*Nos anciens abonnés n'ont pas oublié que « la lumière » de Jérôme et Jean Tharaud fut publiée dans les septième, huitième et neuvième cahiers de la première série. Nous en avons fait pendant les vacances un très beau tirage à part en un volume. Ce tirage à part n'est pas mis dans le commerce. Nous le tenons à la disposition de nos abonnés pour un franc.*
+
+*Nous tenons gratuitement à la disposition de nos abonnés la « Jeanne d'Arc » de Marcel et Pierre Baudouin. Ajouter un franc pour les frais d'envoi. Nous devons faire cet envoi à plusieurs de nos anciens abonnés. Nous le ferons aussitôt que notre nouvelle administration aura installé nos nouveaux envois.*
+
+*Nous prions nos souscripteurs et nos abonnés de vouloir bien nous envoyer des mandats de poste plutôt que des bons: le mandat est une pièce d'administration plus complète.*
+
+*Nous avons donné le bon à tirer après correction de ce douzième cahier le vendredi 16 novembre.*
