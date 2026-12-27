@@ -2,7 +2,7 @@
 cahier: s01-c03
 pieceSlug: pour-ou-contre-le-socialisme-la-preparation-du-congres-socialiste-national
 lang: en
-title: Pour ou contre le socialisme. La préparation du congrès socialiste national
+title: Pour et contre le socialisme. La préparation du congrès socialiste national
 author: charles-peguy
 isAvertissement: false
 wordCount: 13631
