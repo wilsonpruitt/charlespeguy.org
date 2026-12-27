@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "astro",
-  "buildCommand": "NODE_OPTIONS='--max-old-space-size=2048' astro build",
+  "buildCommand": "NODE_OPTIONS='--max-old-space-size=2048' astro build && npm run index",
   "outputDirectory": "dist",
   "installCommand": "npm install",
   "trailingSlash": false

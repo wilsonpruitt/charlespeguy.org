@@ -10,7 +10,7 @@ Started 2026-12-26 from Wilson's note that day. **A proposal: nothing here is ap
 
 ## What exists today (checked 2026-12-26)
 - 229 cahiers, 283 texts, about 6.5 million French words. 95 texts, about 1.87 million words (29 %), carry Péguy's name as author; the other 188 are his editing.
-- Ways in: by cahier, by author, and five works gathered across cahiers. **No search. No index of people, places or subjects.**
+- Ways in: by cahier, by author, and five works gathered across cahiers. No search on the live site. **No index of people, places or subjects.**
 - The editor hardly shows: only 1 of 283 texts is marked as an editorial notice, though his notes, prefaces and announcements run all through other people's cahiers.
 - 228 of 229 cahiers have their *bon à tirer* date, so a day-by-day timeline is possible.
 - Nearly every text has page numbers tied to its page images, so search results and citations can point to a page.
@@ -27,7 +27,7 @@ Started 2026-12-26 from Wilson's note that day. **A proposal: nothing here is ap
 7. **Reading paths.** Short guided routes: the Dreyfus Affair; oppressed peoples (Armenia, Poland, Finland, the Jews of Eastern Europe); the schools; Joan of Arc; where to begin with Péguy.
 
 ## Order
-1. Search, on the present site. It carries over to any design.
+1. Search, on the present site. It carries over to any design. **Built 2026-12-26 (Wilson's Yes: on his computer only, NOT pushed or deployed).** Pages `/search` and `/fr/recherche`; index made after every build by `scripts/search-index.mjs` (Pagefind, 54 MB in `dist/pagefind`, loaded in small pieces); French elisions are opened before indexing, without which half the hits for *Arménie* were lost. Not yet possible: page numbers in results for texts whose English has no page marks.
 2. Mark every passage by Péguy inside other people's cahiers. This feeds both 2 and 3.
 3. The writer's page and the timeline.
 4. The early pieces, *Clio* and *Véronique*, once the questions below are settled.

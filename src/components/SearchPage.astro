@@ -1,0 +1,116 @@
+---
+// Search across every text, in French or English. Used by /search and /fr/recherche.
+import { getCollection } from 'astro:content';
+
+const { lang } = Astro.props as { lang: 'en' | 'fr' };
+const fr = lang === 'fr';
+
+const names = new Map((await getCollection('authors')).map((a) => [a.id, a.data.name]));
+const used = new Set((await getCollection('pieces')).map((p) => p.data.author.id));
+const last = (n: string) => n.split(' ').pop()!;
+const authors = [...used].map((id) => names.get(id) ?? id)
+  .sort((a, b) => Number(b === 'Charles Péguy') - Number(a === 'Charles Péguy') || last(a).localeCompare(last(b), 'fr') || a.localeCompare(b, 'fr'));
+
+const roman = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
+const years = new Map<number, string[]>();
+for (const c of await getCollection('cahiers')) {
+  if (c.data.bonATirer) years.set(c.data.series, [...(years.get(c.data.series) ?? []), c.data.bonATirer.slice(0, 4)]);
+}
+const series = [...years.keys()].sort((a, b) => a - b).map((n) => {
+  const y = years.get(n)!.sort(); const [a, b] = [y[0], y[y.length - 1]];
+  return { value: String(n).padStart(2, '0'), label: `${roman[n]} (${a === b ? a : `${a}–${b}`})` };
+});
+
+const text = fr ? {
+  searching: 'Recherche…', none: 'Aucun texte trouvé. Essayez moins de mots, ou l\'autre langue.',
+  one: '1 texte', many: '{n} textes', moreTexts: 'Afficher {n} textes de plus',
+  morePassage: '1 autre passage', morePassages: '{n} autres passages',
+  alsoFr: 'Voir aussi {n} dans les textes français →', alsoEn: 'Voir aussi {n} dans les textes anglais →',
+  broken: 'La recherche n\'a pas pu se charger. Vérifiez votre connexion et réessayez.',
+} : {
+  searching: 'Searching…', none: 'No texts found. Try fewer words, or the other language.',
+  one: '1 text', many: '{n} texts', moreTexts: 'Show {n} more texts',
+  morePassage: '1 more passage', morePassages: '{n} more passages',
+  alsoFr: 'Also {n} in the French texts →', alsoEn: 'Also {n} in the English texts →',
+  broken: 'The search could not load. Check your connection and try again.',
+};
+---
+
+<section class="search" data-search data-chrome={lang} data-text={JSON.stringify(text)}>
+  <h1>{fr ? 'Recherche' : 'Search'}</h1>
+  <form role="search">
+    <div class="s-row">
+      <input type="search" name="q" autocomplete="off" spellcheck="false" enterkeyhint="search"
+        aria-label={fr ? 'Mots à chercher' : 'Words to search for'} placeholder={fr ? 'Dreyfus, mystique, Jeanne d\'Arc…' : 'Dreyfus, mystique, Joan of Arc…'} />
+      <button type="submit">{fr ? 'Chercher' : 'Search'}</button>
+    </div>
+    <fieldset class="s-lang">
+      <legend>{fr ? 'Chercher dans' : 'Search in'}</legend>
+      <label><input type="radio" name="in" value="en" checked={!fr} /> {fr ? 'les textes anglais' : 'the English texts'}</label>
+      <label><input type="radio" name="in" value="fr" checked={fr} /> {fr ? 'les textes français' : 'the French texts'}</label>
+    </fieldset>
+    <details>
+      <summary>{fr ? 'Préciser' : 'Narrow the search'}</summary>
+      <div class="s-narrow">
+        <label>{fr ? 'Auteur' : 'Author'}
+          <select name="author"><option value="">{fr ? 'Tous' : 'Everyone'}</option>{authors.map((a) => <option value={a}>{a}</option>)}</select>
+        </label>
+        <label>{fr ? 'Série' : 'Series'}
+          <select name="series"><option value="">{fr ? 'Toutes' : 'All fifteen'}</option>{series.map((s) => <option value={s.value}>{s.label}</option>)}</select>
+        </label>
+        <label>{fr ? 'Ordre' : 'Order'}
+          <select name="sort"><option value="">{fr ? 'Pertinence' : 'Best match'}</option><option value="asc">{fr ? 'Date' : 'Earliest first'}</option><option value="desc">{fr ? 'Date (récent d\'abord)' : 'Latest first'}</option></select>
+        </label>
+      </div>
+    </details>
+    <p class="s-hint">{fr
+      ? 'Mettez une expression entre guillemets pour trouver ses mots ensemble, dans cet ordre. Les accents ne sont pas nécessaires.'
+      : 'Put a phrase in quotation marks to find its words together, in that order. Accents are optional.'}</p>
+  </form>
+  <noscript><p>{fr ? 'La recherche demande JavaScript.' : 'Search needs JavaScript.'}</p></noscript>
+  <p class="s-status" role="status"></p>
+  <button type="button" class="s-other" hidden></button>
+  <ol class="s-list" role="list"></ol>
+  <button type="button" class="s-more" hidden></button>
+</section>
+
+<script>
+  import { start } from '../lib/search-client';
+  document.querySelectorAll<HTMLElement>('[data-search]').forEach(start);
+</script>
+
+<style is:global>
+  .search { max-width: 42rem; margin: 0 auto; }
+  .search h1 { margin: 0.5rem 0 1.25rem; }
+  .search input[type='search'], .search select, .search button { font: inherit; color: var(--ink); }
+  .s-row { display: flex; gap: 0.5rem; }
+  .s-row input { flex: 1; min-width: 0; padding: 0.5rem 0.75rem; background: #fffdf8; border: 1px solid var(--ink-muted); border-radius: 2px; font-size: 1.15rem; }
+  .s-row button { padding: 0.5rem 1.1rem; background: var(--rouge); color: var(--paper); border: 1px solid var(--rouge); border-radius: 2px; cursor: pointer; }
+  .search :is(input, select, button, a, summary):focus-visible { outline: 2px solid var(--rouge); outline-offset: 2px; }
+  .s-lang { border: 0; padding: 0; margin: 0.9rem 0 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+  .s-lang legend { float: left; padding: 0; margin-right: 1.25rem; color: var(--ink-soft); }
+  .s-lang label { cursor: pointer; }
+  .s-lang input { accent-color: var(--rouge); }
+  .search details { margin-top: 0.6rem; }
+  .search summary { cursor: pointer; color: var(--rouge); width: fit-content; }
+  .s-narrow { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; margin-top: 0.6rem; }
+  .s-narrow label { display: grid; color: var(--ink-soft); font-size: 0.9rem; }
+  .s-narrow select { padding: 0.35rem 0.5rem; max-width: 16rem; background: #fffdf8; border: 1px solid var(--ink-muted); border-radius: 2px; font-size: 1rem; }
+  .s-hint { margin: 0.8rem 0 0; font-size: 0.9rem; color: var(--ink-soft); }
+  .s-status { margin: 2rem 0 0.25rem; min-height: 1.6em; color: var(--ink-soft); }
+  .s-other, .s-all { background: none; border: 0; padding: 0.35rem 0; color: var(--rouge) !important; cursor: pointer; text-align: left; }
+  .s-other:hover, .s-all:hover { text-decoration: underline; }
+  .s-list, .s-passages { list-style: none; margin: 0; padding: 0; }
+  .s-text { padding: 1.4rem 0; border-top: 1px solid var(--rule); margin-top: 0.75rem; }
+  .s-title { margin: 0; font-size: 1.3rem; }
+  .s-by { margin: 0.1rem 0 0.6rem; color: var(--ink-soft); font-size: 0.95rem; }
+  .s-label { font-feature-settings: 'lnum'; }
+  .s-passages li { margin: 0 0 0.6rem; }
+  .s-passages a { color: var(--ink); display: block; border: 0; overflow-wrap: anywhere; }
+  .s-passages a:hover { color: var(--rouge); }
+  .s-page { color: var(--rouge); font-size: 0.9rem; margin-right: 0.35rem; white-space: nowrap; }
+  .s-passages mark { background: #f1d9a8; color: inherit; padding: 0 0.1em; border-radius: 2px; }
+  .s-more { display: block; margin: 1rem 0; padding: 0.5rem 1.1rem; background: none; border: 1px solid var(--rouge); border-radius: 2px; color: var(--rouge) !important; cursor: pointer; }
+  .search [hidden] { display: none; }
+  @media (max-width: 34rem) { .s-lang legend { float: none; width: 100%; } .s-lang label, .s-other, .s-all { min-height: 2rem; } .s-narrow label, .s-narrow select { width: 100%; max-width: none; } }
+</style>

@@ -21,11 +21,13 @@ export default function rehypePageMarks() {
         const id = seen.has(m[1]) ? undefined : `p${m[1]}`;
         seen.add(m[1]);
         const properties = { className: ['pg'], id, title: `p. ${m[1]}`, ariaLabel: `page ${m[1]}` };
+        // The number itself is kept out of the search index; the address on the outer tag stays.
+        const number = [{ type: 'element', tagName: 'span', properties: { 'data-pagefind-ignore': '' }, children: [{ type: 'text', value: m[1] }] }];
         out.push(n == null
-          ? { type: 'element', tagName: 'span', properties, children: [{ type: 'text', value: m[1] }] }
+          ? { type: 'element', tagName: 'span', properties, children: number }
           : { type: 'element', tagName: 'a',
               properties: { ...properties, href: `https://archive.org/details/${scan.vol}/page/n${n}`, target: '_blank', rel: ['noopener'] },
-              children: [{ type: 'text', value: m[1] }] });
+              children: number });
         last = m.index + m[0].length;
       }
       if (last < node.value.length) out.push({ type: 'text', value: node.value.slice(last) });

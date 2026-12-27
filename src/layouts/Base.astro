@@ -33,15 +33,25 @@ const { title, description, lang = 'en' } = Astro.props;
         try {
           var path = window.location.pathname;
           var isFr = path === '/fr' || path === '/fr/' || path.indexOf('/fr/') === 0;
+          // Same page in the other language, keeping the page number and any search words in the address.
+          var names = { about: 'a-propos', authors: 'auteurs', works: 'oeuvres', search: 'recherche' };
+          var other = function (p, toFr) {
+            var parts = (toFr ? p : p.replace(/^\/fr/, '')).split('/');
+            for (var en in names) {
+              if (toFr && parts[1] === en) { parts[1] = names[en]; break; }
+              if (!toFr && parts[1] === names[en]) { parts[1] = en; break; }
+            }
+            return (toFr ? '/fr' : '') + (parts.join('/') || '/') + window.location.search + window.location.hash;
+          };
           var saved = localStorage.getItem('peguy-lang');
           if (saved) {
             // Honor user's saved choice
             if (saved === 'fr' && !isFr) {
-              window.location.replace('/fr' + (path === '/' ? '/' : path));
+              window.location.replace(other(path, true));
               return;
             }
             if (saved === 'en' && isFr) {
-              window.location.replace(path.replace(/^\/fr/, '') || '/');
+              window.location.replace(other(path, false));
               return;
             }
           } else {
@@ -49,7 +59,7 @@ const { title, description, lang = 'en' } = Astro.props;
             var browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
             var wantsFr = browserLang.indexOf('fr') === 0;
             if (wantsFr && !isFr) {
-              window.location.replace('/fr' + (path === '/' ? '/' : path));
+              window.location.replace(other(path, true));
               return;
             }
           }

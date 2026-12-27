@@ -41,6 +41,14 @@ const otherLangLabel = isFr ? 'Read in English' : 'Lire en français';
 
 <Base title={d.title} lang={d.lang}>
   <article class="piece">
+    {/* Read by the search index only (scripts: npm run index). */}
+    <div hidden data-pagefind-ignore="index">
+      <span data-pagefind-meta="author" data-pagefind-filter="author">{author?.data.name ?? d.author.id}</span>
+      <span data-pagefind-meta="label">{cahier?.data.label}</span>
+      <span data-pagefind-meta="date" data-pagefind-sort="date">{cahier?.data.bonATirer ?? ''}</span>
+      <span data-pagefind-filter="series">{String(cahier?.data.series ?? '').padStart(2, '0')}</span>
+      {cahier?.data.bonATirer && <span data-pagefind-filter="year">{cahier.data.bonATirer.slice(0, 4)}</span>}
+    </div>
     <header class="piece-head">
       <p class="piece-breadcrumb">
         <a href={`/cahiers/${d.cahier.id}`}>
@@ -54,7 +62,7 @@ const otherLangLabel = isFr ? 'Read in English' : 'Lire en français';
         <p class="piece-kind">Avertissement</p>
       )}
 
-      <h1 class="piece-title">{d.title}</h1>
+      <h1 class="piece-title" data-pagefind-meta="title">{d.title}</h1>
       <p class="piece-author">
         <a href={`/authors/${d.author.id}`}>{author?.data.name ?? d.author.id}</a>
       </p>
@@ -67,7 +75,7 @@ const otherLangLabel = isFr ? 'Read in English' : 'Lire en français';
       {d.readerNote && <p class="piece-reader-note">{d.readerNote}</p>}
     </header>
 
-    <div class="piece-body">
+    <div class="piece-body" data-pagefind-body>
       <Content />
     </div>
 
