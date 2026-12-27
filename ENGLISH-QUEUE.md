@@ -32,23 +32,14 @@ Some may be complete but terse; look before replacing.
 | ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 89,207 | 76% | raw scan text: proof first |
 | ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,261 | 81% | set in paragraphs |
 
-## 3. Full length, but never checked page by page: 87 texts, 13.8 million characters of French
+## 3. Full length, but never checked page by page: 78 texts, 12.6 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | IV-3 | De Jean Coste | Charles Peguy | 117,052 | 93% | set in paragraphs |
-| ☐ | IV-7 | Villon, Tolstoi, Tharaud, Gillet. Cahier de Noël | Charles Peguy | 70,744 | 96% | set in paragraphs |
-| ☐ | IV-8 | Monsieur Matou | Rene Salome | 94,251 | 96% | set in paragraphs |
-| ☐ | IV-14 | Le temps viendra, trois actes | Romain Rolland | 127,048 | 93% | set in paragraphs |
-| ☐ | IV-16 | Les Vaincus. Joseph d'Arimathée | Gabriel Trarieux | 94,584 | 89% | set in paragraphs |
-| ☐ | IV-17 | Affaire Dreyfus. Débats parlementaires | Charles Peguy | 395,723 | 98% | set in paragraphs |
 | ☐ | I-4 | De la grippe | Charles Peguy | 30,006 | 97% | set in paragraphs |
-| ☐ | I-5 | La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand | Charles Peguy | 142,724 | 97% | set in paragraphs |
-| ☐ | I-6 | De la grippe | Charles Peguy | 70,822 | 109% | set in paragraphs |
 | ☐ | I-11 | Réponse brève à Jaurès | Charles Peguy | 88,409 | 98% | raw scan text: proof first |
-| ☐ | I-12 | Nouvelles communications | Charles Peguy | 87,407 | 97% | set in paragraphs |
 | ☐ | II-9 | Procès-verbaux | Charles Peguy | 19,605 | 98% | raw scan text: proof first |
 | ☐ | II-14 | Expulsion de Nicolas Paouli | Charles Peguy | 15,555 | 106% | raw scan text: proof first |
 | ☐ | II-15 | Mémoires et dossiers pour les libertés du personnel enseignant en France | Charles Peguy | 100,574 | 123% | raw scan text: proof first |
@@ -126,6 +117,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 182 texts
+## Done: 191 texts
 
 Full length, with page numbers.

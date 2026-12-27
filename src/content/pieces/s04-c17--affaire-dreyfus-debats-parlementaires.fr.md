@@ -271,7 +271,7 @@ Autrement, il eût été trop facile au général de Boisdeffre de dire comme ch
 
 Il eût été trop facile au général Mercier, qui a dirigé le procès, qui avoue lui-même devant le conseil de guerre de Rennes avoir adressé aux juges les pièces secrètes, il lui eût été trop facile de dire: Mais non, cette pièce-là qui était la pièce capitale, la pièce décisive, je ne l'ai pas connue en 1894; je n'aurais pas tâtonné en 1894 si j'avais connu cette pièce.
 
-Donc, invinciblement, dès que le lieutenant-colonel Henry affirmait en 189) l'existence d'une lettre de Guillaume II remontant à 1894, le premier cri du général de Boisdeffre, le premier cri du général Mercier devait être: C'est une pièce fausse; à moins que Henry n'ait obtenu d'eux le silence complaisant qui a tout couvert. *(Applaudissements à gauche et à l'extrême gauche)*
+Donc, invinciblement, dès que le lieutenant-colonel Henry affirmait en 1897 l'existence d'une lettre de Guillaume II remontant à 1894, le premier cri du général de Boisdeffre, le premier cri du général Mercier devait être: C'est une pièce fausse; à moins que Henry n'ait obtenu d'eux le silence complaisant qui a tout couvert. *(Applaudissements à gauche et à l'extrême gauche)*
 
 Et ainsi, bien assuré qu'il avait affermi le terrain sous ses pas, bien assuré qu'il ne serait pas désavoué par [p. 24] des chefs auxquels, depuis 1894, le liait je ne sais quel pacte mystérieux de l'erreur commune, ayant ainsi assuré le terrain, le lieutenant-colonel Henry pouvait entreprendre la formidable campagne de publicité du faux à laquelle vous allez assister.
 

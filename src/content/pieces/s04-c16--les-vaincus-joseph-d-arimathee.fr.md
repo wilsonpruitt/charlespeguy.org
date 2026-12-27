@@ -1508,6 +1508,7 @@ Amen!
 
 PIERRE  
 Nous croyons que tu es le Messie... tu sais que nous voulons accomplir ta loi... Qui sommes-nous pour redire ta parole? Nous ne sommes encore que des enfants. Mais comme les étoiles se lèvent en foule, après que le jour a disparu, ainsi, dans l'ombre où tu nous laisses, brilleront en nous tes vérités... — Nous voulons nous vaincre nous-mêmes, jusqu'à ce que nos cœurs soient splendides comme le ciel à l'orient... Nous voulons aimer tous les hommes, même le visage de l'ennemi... Nous ne maudirons pas qui nous frappe, nous souvenant qu'ils t'ont frappé... Nous souvenant que tu es mort dans la peine, nous serons toujours prêts à la mort!... — Ainsi nous attendrons ton règne... Nous savons bien que tu reviendras... l'Éden refleurira pour les Justes... la terre et la mer seront un sourire... toutes les larmes seront essuyées... O Seigneur, par le pain et le vin, soutiens-nous dans les crépuscules!...
+
 [p. 96] TOUS  
 Amen!
 

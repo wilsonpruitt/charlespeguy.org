@@ -5,798 +5,824 @@ lang: en
 title: Villon, Tolstoi, Tharaud, Gillet. Cahier de Noël
 author: charles-peguy
 isAvertissement: false
-wordCount: 12686
+translationDate: "2026-12-27"
+translationNotes: "Sections translated by claude-opus-5-6, 2026-12-27; checked against the French by structure and by sampled pages, not read in full."
+wordCount: 13334
 ---
 
-SEVENTH CAHIER OF THE FOURTH SERIES
+## Villon, Tolstoi, Tharaud, Gillet. Christmas Cahier
 
-Christmas Cahier
+*Charles Péguy*
 
-CAHIERS DE LA QUINZAINE
+*We are putting this cahier on sale to the trade; we sell it for one franc*
 
-appearing twenty times per year
+## BALLADE THAT VILLON MADE AT THE REQUEST OF HIS MOTHER TO PRAY TO OUR LADY
 
-PARIS
-
-8, rue de la Sorbonne, ground floor
-
-## Ballade that Villon Made at the Request of His Mother to Pray to Our Lady
-
-BALLADE THAT VILLON MADE AT THE REQUEST OF HIS MOTHER TO PRAY TO OUR LADY
-
-Lady of the heavens, regent of the earth,  
+[p. 7] Lady of the heavens, regent of the earth,  
 Empress of the infernal marshes,  
-Receive me, your humble Christian woman,  
-That I may be counted among your elect,  
+Receive me, your humble Christian,  
+That I may be included among your elect,  
 Notwithstanding that I was never worth anything.  
 Your goods, my lady and my mistress,  
 Are far greater than I am a sinner,  
 Without which goods no soul can merit  
-Nor have the heavens; I am no juggler.  
+Or have the heavens, I am no false teller in this.  
 In this faith I wish to live and die.
 
-Tell your Son that I am his;  
-May my sins be abolished by him:  
-Forgive me as he did the Egyptian woman,  
-Or as he did for the clerk Theophilus,  
+To your Son say that I am his;  
+By him may my sins be absolved:  
+May he pardon me as he did the Egyptian woman,  
+Or as he did the clerk Théophilus,  
 Who through you was acquitted and absolved,  
-Although he had made a promise to the devil.  
-Preserve me, that I never do such a thing,  
-Virgin who bore, without rupture incurring,  
+Although he had made promise to the devil.  
+[p. 8] Preserve me, that I may never do this,  
+Virgin bearing, without incurring breach,  
 The sacrament that is celebrated at mass.  
 In this faith I wish to live and die.
 
-I am a poor old woman,  
-Who knows nothing; never did I read a letter;  
-At the parish church I see  
+A woman I am, poor and aged,  
+Who know nothing; never a letter did I read;  
+In the church whose parishioner I am I see  
 Paradise painted, where there are harps and lutes,  
 And a hell where the damned are boiled:  
-The one frightens me, the other gives me joy and gladness.  
-Grant me the joy, high Goddess,  
-To whom all sinners must have recourse,  
-Filled with faith, without pretense or sloth.  
+The one gives me fear, the other joy and gladness.  
+Make me have the joy, high Goddess,  
+To whom sinners must all have recourse,  
+Filled with faith, without feigning or sloth.  
 In this faith I wish to live and die.
 
-ENVOI
+#### ENVOI
 
 You bore, worthy Virgin, princess,  
-Jesus reigning, who has neither end nor cease.  
+JESUS reigning, who has neither end nor ceasing.  
 The Almighty, taking on our weakness,  
 Left the heavens and came to succor us,  
 Offered to death his most dear youth.  
-Our Lord he is, such I confess him,  
+Our Lord such he is, such I confess him,  
 In this faith I wish to live and die.
 
-## Three Letters of Tolstoi
+## THREE LETTERS OF TOLSTOI
 
-These letters were published in the Athenaeum of October 1902, with the permission of Mr. Aylmer Maude.
+[p. 10] These letters were published in the *Athenaeum* of October 4, 1902, with the permission of M. Aylmer Maude.
 
-The first, written in English, is addressed to John Bellows, president of the Committee of Friends of the Doukhobors, who had refused, on behalf of this committee, the money offered by Mr. Aylmer Maude and coming from his translation of Resurrection. He had written to Tolstoi to reproach him for the immorality of his book, complaining especially about chapter seventeen of Book I. The other two letters are in Russian.
+The first, written in English, is addressed to John Bellows, president of the *Committee of the Friends of the Doukhobors,* who had refused, in the name of that committee, the money offered by M. Aylmer Maude and coming from his translation of *Résurrection.* He had written to Tolstoi to reproach him with the immorality of his book, complaining above all of chapter XVII of book I. The two other letters are in Russian.
 
-Translation prepared for the cahiers by the care of Romain Rolland.
+*Translation established for the cahiers through the good offices of Romain Rolland.*
 
-FIRST LETTER
-December 7, 1901
-To John Bellows
+### FIRST LETTER
 
-Dear friend, I received your letter and I wished to answer it, but I have been so weak for the past two months that I could not do so. Thus, you must excuse my long silence.
+[p. 11] December 7, 1901
 
-I have read your letter twice and I have considered the matter as well as I could but I have not managed to resolve the question in a definitive manner. It is possible that you are right, but not for all those who will read the book. It is possible that I have a bad influence on people who will not read the whole book and will not grasp its meaning. But it can also, as was my intention, have the entirely opposite influence.
+*To John Bellows*
 
-All I can say in my defense is that, when I read a book, what interests me above all is the Weltanschauung of the author: what he loves and what he hates. And I hope that whoever reads my book with this idea will see what the author loves and what he detests, and that he will be influenced by the feelings of the author. And I can say that when I wrote this book, I abhorred lust with all my heart, and one of the principal objects of the book was to express this horror. If I failed in this, I am very sorry, and I confess myself guilty, if I was inconsiderate enough, in the scene to which you allude, to produce on your mind so bad an impression.
+Dear friend, I received your letter and I wanted to answer it, but I have been so weak for two months that I have not been able to do so. And so you must excuse my long silence.
+
+I have read your letter twice and I have considered the matter as well as I could but I have not succeeded in resolving the question in a definitive manner. It is possible that you are right, but not for all those who will read the book. It is possible that I may have a bad influence on the people who will not read the whole book and will not grasp its meaning. But it may also, as was my intention, have the entirely opposite influence.
+
+All that I can say in my defense is that, when I read a book, what interests me above all is the *Weltausschauung des Autors:* what he loves and what he hates. And I hope that whoever [p. 12] reads my book with this idea will see what the author loves and what he detests, and that he will be influenced by the feelings of the author. And I can say that when I wrote this book, I abhorred lust with all my heart, and one of the principal objects of the book was to express that horror. If I have failed in this, I am very sorry for it, and I confess myself guilty, if I was inconsiderate enough, in the scene to which you allude, to produce so bad an impression on your mind.
 
 I think that we shall be judged by our conscience and by God, not according to the result of our acts, but according to our intentions. And I hope that my intentions were not bad.
 
 Yours truly
 
-Leo Tolstoi
+Léon Tolstoi
 
-SECOND LETTER
-August 26, 1902
+### SECOND LETTER
+
+[p. 13] August 26, 1902
+
 Dear Aylmer Maude
 
-The Revue Blanche of last March contained a brief statement of views attributed to me on the question of the sexes, followed by the opinions of a certain number of French authors concerning these same views.
+*La Revue Blanche* of last March contained a brief statement of views that were attributed to me on the question of the sexes, followed by the opinions of a certain number of French authors concerning these same views.
 
-The opinions attributed to me there are of a grotesque absurdity and are merely an incorrect, inexact, and second-hand summary of a collection of articles and undated extracts, gathered and published by my friend Vladimir Chertkov. The curious thing is that not one of all the authors who expressed themselves on this subject suspected that he was the plaything of a mystification. All took the summary placed before them for the statement of my true opinions. I am therefore happy to see in your preface to the revised and corrected edition of Resurrection a new statement of my views on the question of the sexes, as reasonable as the summary in the Revue Blanche was absurd.
+The opinions attributed to me there are of a grotesque absurdity and are only an incorrect, inexact, and second-hand summary of a collection of undated articles and extracts, brought together and published by my friend Vladimir Tchertkoff. The curious thing is that not one of all the authors who expressed themselves on this subject suspected that he was the plaything of a mystification. All took the summary placed before them for the statement of my true opinions. And so I am happy to see in your preface to the revised and corrected edition of *Résurrection* a new statement of my views on the question of the sexes, as reasonable as the summary in *la Revue Blanche* was absurd.
 
-Leo Tolstoi
+Léon Tolstoi
 
-THIRD LETTER
-(Very recently written to a close relative)
-Dear S....
+### THIRD LETTER
 
-I was very happy to have a serious conversation with I... on the education of children. He and I found ourselves in complete agreement on one point which is only negative, namely that children should learn as little as possible. It is not nearly as bad for children to grow up without having learned certain things as to have an indigestion of education and to come to detest it: which happens to almost all, especially those whose education is directed by mothers who do not know the subjects learned by their children. A child or a man can learn when he has an appetite for what he studies. Without appetite, instruction is an evil, a terrible evil that makes people mentally infirm. For the love of heaven, dear S..., if you are not entirely of my opinion, be sure that I would not write to you on this subject if it were not a matter of such enormous importance. Above all, believe your husband who sees things quite reasonably.
+[p. 14] *(Written quite recently to a near kinswoman)*
 
-But then comes the habitual objection. If one teaches nothing to children, how will they be occupied? Must they play knucklebones with the village children and learn all sorts of foolish and nasty things? With our kind of landowner's life, this reply has some reason. But is it really necessary to accustom children to this kind of life and to make them feel that all their demands will always be satisfied by someone, without their having to take any part in the work? I think that the first condition of a good education is that the child should know that everything he uses does not fall ready-made from the sky, but is produced by the labor of other people. To understand that everything that keeps him alive comes from the work of other people who neither know him nor love him is too much for a child -- God grant that he may understand it when he is grown up! -- but to understand that the chamber pot he uses is emptied and wiped by a nurse or a maid, that the shoes and galoshes he always puts on clean are cleaned not out of love for him but for some other quite unintelligible reason, is something he can and must understand, and of which he ought to be ashamed. If he is not ashamed and continues to use them, that is the worst possible beginning of education and one that will leave the deepest traces for his whole life. Yet it is very simple to avoid this; and it is precisely what I, who am -- to use poetic language -- on the threshold of death, beg you to do for your children. Let them do for themselves everything they can; let them carry their dirty water, fill their pitchers, wash and tidy their room, clean their shoes and clothes, set the table, etc.
+Dear S...
 
-Believe me, these things, although they may seem unimportant, are a hundred times more important for the happiness of your children than knowledge of French or history, etc. It is true that here the principal difficulty presents itself: children only do willingly what their parents do; I therefore beg you, do these things. It will serve two ends: it will be possible to learn less, since the day will be filled in the most useful and natural way, and the children will thus become accustomed to simplicity, work, and self-sufficiency.
+I was very happy to have a serious conversation with I... on the education of children. He and I found ourselves entirely in agreement on one point which is only negative, it is that children ought to learn *as little as possible.* It is not nearly so bad for children to grow up without having learned certain things, as to have an *indigestion* of education and to come to detest it: — which happens to almost all, above all to those whose education is directed by mothers who do not know the subjects learned by their children. A child or a man can learn when he has an appetite for what he studies. Without appetite, instruction is an evil, a terrible evil which makes people mentally infirm. For the love of heaven, dear S..., if you are not entirely of my opinion, be sure that I would not write to you on this subject, if it were not a [p. 15] matter of such enormous importance. Above all, believe your husband, who sees things quite reasonably.
 
-Please do this. You will be satisfied from the first month, and the children even more.
+But then comes the habitual objection. If one teaches children nothing, how will one occupy them? Must they play at knucklebones with the children of the village and learn all sorts of foolish and ugly things? With our landowner's kind of life, this retort has some reason for being. But is it truly necessary to accustom children to this kind of life and to make them feel that all their demands will always be satisfied by someone, without their having to take any part in the work? I think that the first condition of a good education is that the child should know that everything he makes use of does not fall from heaven ready-made, but is produced by the labor of other people. To understand that everything that keeps him alive comes from the work of other people who neither know him nor love him, that is too much for a child, — God grant that he may understand it when he is grown! — but to understand that the chamber pot he makes use of is emptied and wiped by a nurse or by a maid, that the shoes and the galoshes that he always puts on clean are cleaned not out of love for him, but for some other reason entirely unintelligible, that is something that he can and [p. 16] must understand, and of which he must be ashamed. If he is not ashamed and if he continues to make use of them, that is the worst beginning of an education possible and one which will leave the deepest traces for his entire life. Yet it is very simple to avoid this; and it is precisely what I who am, — to use poetic language, — on the threshold of death, beg you to do for your children. Let them do for themselves everything that they can; let them carry their slops, fill their jugs, wash and tidy their room, clean their shoes and their clothes, lay the table, etc.
 
-If you can add to this the work of the land, even if only a vegetable garden, that will be good, though that often becomes a mere pastime. The necessity of waiting on oneself and carrying one's own dirty water is admitted by all the best schools such as Bedales, where the headmaster takes his share of the work.
+Believe me, these things, although they may appear without importance, are a hundred times more important for the happiness of your children than the knowledge of French or of history, etc. It is true that here the principal difficulty presents itself: children do willingly only what their parents do; I beg you then, do these things. This will serve two ends: it will be possible to learn less, since the day will be filled in the most useful and the most natural way, and the children will thus accustom themselves to simplicity, to work, to being sufficient unto themselves.
 
-Believe that without this condition, it is not possible to give children a moral education, a Christian education, and the consciousness of the brotherhood and equality of all men. A child can still understand that a grown man, his father, whether a banker or a turner, an artist or a foreman, who by his work feeds his whole family, can free himself from occupations that prevent him from devoting all his time to profitable work. But how can a child, not yet tested and still incapable of doing anything, explain to himself that others do for him what he ought naturally to do for himself?
+Please, do it. You will be satisfied with it from the first month, and the children still more.
 
-For him, the only explanation is that people are divided into two classes: masters and slaves; and whatever you may tell him about the equality and brotherhood of men, his whole way of life, from rising until supper, proves the contrary. Not only does he cease to believe what his elders tell him about morality, but deep down in his soul, he sees that all these teachings are lies, and he ceases to believe his parents, his teachers; he even ceases to believe in the necessity of any kind of morality.
+[p. 17] If you can add to this work on the land, were it only a kitchen garden, it will be well, although this often becomes no more than a simple pastime. The necessity of serving oneself and of carrying one's own slops is admitted by all the best schools such as Bedales, where the director of the school takes his share of the work.
 
-One more consideration. If it is not possible to do all that I have indicated, at least one must accustom the children to do the things whose lack they would feel if they were not done. For example, if clothes and shoes for going out have not been cleaned, one must not go out; if one has not fetched water and has not washed the dishes, one will have nothing to drink. Above all in this matter, do not fear ridicule. Nine-tenths of all the bad things in the world are done because not doing them would be considered ridiculous.
+Believe that without this condition, it is not possible to give children a moral education, a Christian education and the consciousness of the fraternity and of the equality of all men. A child can still understand that a grown man, that his father, banker or turner, artist or foreman, who, by his work, feeds his whole family, may free himself from occupations that prevent him from devoting all his time to profitable work. But how can a child, not yet put to the test, and still incapable of doing anything, explain to himself that others should do for him what he ought naturally to do for himself?
 
-Leo Tolstoi
+For him, the only explanation is that people are divided into two classes: the masters and the slaves; and whatever you may say to him about the equality and the fraternity of men, his whole way of living, from his rising to the evening meal, proves the contrary to him. Not only does he cease to believe what his elders tell him about [p. 18] morality, but in the depths of his soul, he sees that all these teachings are mendacious, and he ceases to believe his parents, his masters, he ceases even to believe in the necessity of any kind of morality.
 
-## The Legend of the Virgin
+Yet another consideration. If it is not possible to do everything that I have indicated, at least one must accustom children to do the things whose lack they would feel if they were not done. For example if the clothes and the shoes for going out have not been cleaned, one must not go out; if one has not gone to fetch water and if one has not washed the dishes, one will have nothing to drink. Above all in this matter, do not fear ridicule. Nine tenths of all the bad things in the world are done because not to do them would be held ridiculous.
 
-*Jérôme and Jean Tharaud*
+Léon Tolstoi
 
-Mr. Joseph Bedier had pointed out to the Tharauds these tales of the Virgin. The Tharauds read them and give them to us today.
+## THE LEGEND OF THE VIRGIN
 
-Faced with these ancient and authentic tales, two approaches present themselves. One can, as a scholar, as a historian, try to restore as exactly as possible, to reconstruct in its most personally exact form, the tale. One can, as an artist, as a historian, tell the tale in one's turn, freely, under one's responsibility as an artist.
+[p. 20] *M. Joseph Bédier had pointed out to Tharaud these tales of the Virgin. Tharaud has read them, and gives them to us today.*
 
-There would indeed be a third method, which would be to achieve the perfect coincidence of the method of science and the method of art; it is this third method that Mr. Bedier was able to maintain in his restoration of Tristan and Iseult. Failing this third method, the Tharauds opted for the second. They have not altered the ancient legend. But they reserved the right to tell it freely in their turn, as the ancient storytellers themselves freely told it, without altering the common text. The legend, held in common, belongs to everyone. Those who bequeathed the legend to us had made it, were making and remaking it ceaselessly. The Tharauds are merely two more storytellers, after and among so many storytellers.
+*In the face of these ancient, and authentic, tales, two attitudes present themselves. One can, as a scholar, as a historian, try to restitute the tale as exactly as possible, to restore it in its most personally exact form. One can as an artist, as a historian, tell the tale in one's turn, freely, on one's responsibility as an artist.*
 
-The five tales that follow are the first of a series that will be titled The Legend of the Virgin.
+*There would indeed be a third method, which would be to obtain the perfect coincidence of the method of science and the method of art; it is this third method that M. Bédier was able to hold to in his restitution of* Tristan et Iseut. *For want of this third method, the Tharauds have opted for the second. They have not altered the ancient legend. But they have reserved to themselves the right to tell it freely in their turn, as the ancient tellers themselves told it freely, without altering the common text. The legend, being common, belongs to everyone. Those who bequeathed the legend to us had made it, were making it and remaking it unceasingly. The Tharauds are only two tellers more, after and among so many tellers.*
 
-### Of the Monk Who Wished to See Our Lady
+*The five tales that are about to be read are the first of a series that will be entitled* la légende de la Vierge.
 
-A young monk was singing:
+### OF THE MONK WHO WISHED TO SEE OUR LADY
 
-Mary is a sweet word in the mouth;
-Mary is a sweet song in the ear;
-Mary is a song of the heart;
+[p. 23] A young monk was singing:
 
-Mary is the sole marvel;
+Mary is a sweet word in the mouth;  
+Mary is a sweet song in the ear;  
+Mary is a song of the heart;  
+Mary is the only marvel;  
+Mary is sweetness of Harp;
 
-Mary is the sweetness of the harp;
+while he painted on the vellum of a book of hours the name of Our Lady in letters of gold, of azure and of white, of vermilion and of saffron.
 
-while he painted on the vellum of a book of hours the name of Our Lady in letters of gold, azure and white, vermilion and saffron.
+No monk, in the monastery, was more chaste of body and of heart. None had a more candid soul, spun from the flax of whiter virtues.
 
-No monk in the convent was more chaste of body and heart. None had a more candid soul, spun from the flax of the whitest virtues.
+But his soul was consumed with a great desire.
 
-But his soul was consumed by a great desire.
+Would he see only after his death her whom he loved, the sweet lady precious above all things, among all women chosen, among all blessed, the glory of the world, the joy of heaven, the treasure of all mercy, [p. 24] the hope of all salvation, the gem, the flower of lily and of eglantine, Our Lady Saint Mary. He would have wished to see her, were it only once, with the eyes of his body.
 
-Would he see only after his death the one he loved, the sweet lady precious above all things, among all women chosen, among all blessed, the glory of the world, the joy of heaven, the treasure of all mercy, the hope of all salvation, the gem, the lily and the wild rose, Our Lady Holy Mary? He would have wished to see her, if only once, with the eyes of his body.
+Exact in singing his Hours each day, he prayed her very humbly, at the end of each office, to do him, most unworthy as he was, the grace accorded to some holy men of old, to appear to him alone or in the Company of the Angels.
 
-Exact in singing each day his Hours, he prayed most humbly, at the end of each office, that she grant him, most unworthy as he was, the grace accorded to some holy men of old, to appear to him alone or in the Company of Angels.
+To beguile a desire that the days, the weeks, the years exalted without satisfying it, he painted on the most precious parchments images of her whom he had never seen and who filled his heart.
 
-To deceive a desire that the days, the weeks, the years exalted without satisfying, he painted on the most precious parchments images of her whom he had never seen and who filled his heart.
+None of these paintings was like another: for his visions of the Queen of love were changing as the sky. He had even tried his hand at not representing Our Lady under a form and an appearance of woman: pearls, springs, flowers became under his brush the figures of Her who lights all the beautiful things of the world with a reflection of her beauty.
 
-None of these paintings was alike: for his visions of the Queen of love were changing like the sky. He had even tried not to represent Our Lady in the form and appearance of a woman: pearls, springs, flowers became under his brush the figures of She who illuminates all the beautiful things of the world with a reflection of her beauty.
+Yet an image that he painted of the mother of God, in a flowering bush of roses, her infant son between her arms, plunged him into such a rapture that he stopped painting, exhausted with a delicious fatigue. His brush fell from his fingers and his [p. 25] body grew languid in the arms of his chair. Through the open window the last rays of the day were entering the cell. The Virgin whom he had just painted on the vellum opened her lips and said to him:
 
-Yet an image he painted of the mother of God, in a flowering rose bush, her infant son in her arms, plunged him into such a rapture that he stopped painting, exhausted by a delicious fatigue. His brush fell from his fingers and his body languished in the arms of his chair. Through the open window the last rays of day entered the cell. The Virgin he had just painted on the vellum opened her lips and said to him:
-
--- Dear sweet friend, live without worry. Your soul will be gathered into the company of the blessed. Because you have painted my image and written my name as beautifully as you could, your name shall be written in the book of life.
+— Fair dear friend, live without disquiet. Your soul will be gathered into the company of the blessed. Because you have painted my image and written my name as beautifully as you could, your name will be written in the book of life.
 
 The monk fell to his knees:
 
--- Sweet lady of Paradise, marvelous is this promise and with all my heart I cry: thank you! But, tell me, take me at once to the kingdom of your son; let me die this very hour and see you no longer under the features of this imperfect image, but as you truly are.
+— Sweet lady of Paradise, marvelous is this promise and with all my heart I cry to you for it: thanks! But, say, carry me off at once to the kingdom of your son; let me die within the hour and see you no longer under the features of this imperfect image, but such as you are in truth.
 
--- Fair son, replied the image, your days are not mine: they belong to my son. I announce the hour of death to no one. But if you are so eager to see me, you shall see me. Only know that no living man has seen me without becoming blind.
+— Fair son, answered the image, your days are not mine: they belong to my son. I announce the hour of dying to no one. But if you are so set on seeing me, you shall see me. Learn only that no living man has seen me without becoming blind.
 
-The monk began to tremble with his whole body, with joy and hope:
+The monk began to tremble in his whole body, with joy and with hope:
 
--- Who would not consent, to see you, Empress of Angels, to lose the light of his eyes?
+— Who would not consent, in order to see you, Empress of the Angels, to lose the light of his eyes?
 
-But quickly the monk covered one eye with his hand, and with only one he looked. It was a dazzling vision of gold, azure and white, vermilion and saffron, in which he made out, amid flaming archangels, angels and virgin musicians, the queen of glory dressed in a robe the color of a May night, sown with all the planets and stars of heaven. So bright was her face that beside her splendor a summer's day would seem black.
+But quickly the monk covered with his hand his other eye, and with one alone looked. It was a dazzling [p. 26] vision of gold, of azure and of white, of vermilion and of saffron, in which he distinguished, in the midst of flaming archangels, of angels and of virgins making music, the queen of glory clothed in a robe the color of a night in May, strewn with all the planets and the stars of heaven. So bright was her face that beside its splendor a summer's day would appear black.
 
-The Virgin and her retinue passed before the dazzled monk's eye like a silent tempest, leaving in his soul such regret that he dissolved in tears and cried:
+The Virgin and her cortege passed before the eye of the dazzled monk like a silent tempest, leaving in his soul such a regret that he burst into tears and cried out:
 
--- Queen of beauty, have pity on your servant. Can he who has seen you once not desire to see you always? In the name of your son, allow me to see you a second time.
+— Queen of beauty, have pity on your servant. He who has seen you once, can he not desire to see you always? In the name of your son, permit that a second time I may see you.
 
--- You shall see me, replied the Image set upon the lectern, if you consent to lose the second of your eyes.
+— You shall see me, answered the Image set upon the desk, if you consent to lose the second of your eyes.
 
--- It is yours, Queen of Angels, replied the monk, and all that I possess and my life.
+— It is yours, queen of the Angels, answered the monk, and all that I possess and my life.
 
--- Look at me then once more if my sight is so delightful to you.
+— Look at me then once more if the sight of me is so delectable to you.
 
-And the monk saw, in an immense bare plain, on a narrow path where some trees twisted in a furious wind, coming toward him, a humble woman, whose face, hands, and feet he could not make out, lost in the folds of a somber robe. When the poor woman passed near him she gently raised her head, and the monk beheld a face that was neither that of a young woman nor that of an old woman, nor that of a child, a face of eternity on which all the sorrow of the world was imprinted.
+And the monk saw, in an immense bare plain, on a narrow path where a few trees writhed, tormented by a furious wind, coming toward him, a humble woman, of whom he could distinguish neither the face, nor the hands, nor the feet lost in the [p. 27] folds of a somber robe. When the poor woman passed near him she gently raised her head, and the monk contemplated a face that was neither that of a young nor that of an old woman, nor that of a child, a face of eternity on which all the sorrow of the world was imprinted.
 
--- Queen of pity, cried the monk stretching out his arms to hold for a second before him on the path this desolate apparition, -- queen of pity, you are more beautiful still in your sadness than in your glory and your joy.
+— Queen of pity, cried the monk, stretching out his arms to hold back for a second, before him, on the path this desolate apparition, — queen of pity, you are more beautiful still in your sadness than in your glory and your joy.
 
-Our Lady was about to disappear in the distance of the road; she turned to say to the monk in ecstasy:
+Our Lady was about to disappear in the distance of the road, she turned back to say to the monk in ecstasy:
 
--- Continue, fair sweet friend, to enjoy the sweet light of God.
+— Continue, fair sweet friend, to enjoy the sweet brightness of God.
 
-Long after the plain, the path, the trees, and the divine passer-by had vanished, a fragrance sweeter than incense, myrrh, or cinnamon floated through the cell, where the pious painter made out in the deepening twilight with the fall of evening, all things remaining in their place, the lectern, the Image, the colors, with the light of his eyes.
+Long after the plain, the road, the trees and the divine passer-by had vanished, a fragrance sweeter than incense, myrrh, cinnamon, floated through the cell, where the pious painter made out in the half-light growing with the fall of evening, all things remaining in their place, the desk, the Image, the colors, with the light of his eyes.
 
--- Queen of goodness, he cried, you did not wish to make me blind. You took one of my eyes and then returned it to me. Thank you. But willingly I would have consented to see nothing more for the rest of my life and to keep in the darkness the memory of your blessed passing.
+— Queen of goodness, he cried, you did not wish to make me blind. You took from me one of my eyes and then gave it back to me. Thank you. But [p. 28] gladly would I have consented to see nothing more all my life and to keep in the night the memory of your blessed passing.
 
-To no cleric of his monastery did the monk say that he had seen Our Lady, and from that day he never touched a brush again.
+To no clerk of his minster did the monk say that he had seen Our Lady, and from that day never again touched a brush.
 
-To the prior who wondered at this, he answered:
+To the prior who wondered at it he answered:
 
--- Poor are the lines, poor the colors, poor our art, to express sorrow and glory.
+— Poor are the lines, poor the colors, poor our art, to express sorrow and glory.
 
-### The Image
+### THE IMAGE
 
-To honor and serve the emerald, the gem, the lily and the wild rose so pure, so precious that God made her his mother, Our Lady, a princess, abandoning her palace and her court, retired far from the city to a hermitage she had built.
+[p. 31] To honor and serve the emerald, the gem, the flower of lily and of eglantine so pure, so precious that God made of her his mother, Our Lady, a princess, abandoning her palace and her court, withdrew far from the town, into a hermitage that she had built.
 
-She forgot the world, gave to God her body and her heart. She became a nun. From her open fingers alms flowed like rainwater dripping from branches: the paths leading to her retreat were strewn with begging folk who came to implore bread for the body, no doubt -- but above all the grace of seeing her face of goodness. Merchants, clerks, rich men and men of high rank drawn by the renown of her virtue walked with the beggars: beggars themselves for counsel for their sinful, weary souls. One winter evening, the pious lady opened her door to a poor half-frozen cleric. When he had dried before the flame his robe heavy with snow and when from a deep bowl of soup he had warmed his heart:
+She forgot the world, gave to God her body and her heart. A nun became. From her open fingers alms flowed as the water of the rains drips from the branches: the roads that led to her retreat were strewn with folk with beggar's wallets who came to implore of her the bread of the body no doubt, — but above all the grace of seeing her face of goodness. Merchants, clerks, rich men and men of high degree drawn by the renown of her virtue journeyed with the beggars: beggars themselves for counsels for their sinful, weary souls. One winter evening, the pious lady opened the door to a poor clerk chilled to the bone. When he had dried before the flame his robe heavy with [p. 32] snow and when with a deep bowl of soup, he had warmed his heart again:
 
--- Is it indiscreet, fair sir, to ask where you are going? said the nun. Your staff, your shells, and your gourd announce a pilgrim.
+— Is it an indiscretion, fair sir, to ask you where you are going? said the nun. Your staff, your shells and your gourd announce a pilgrim.
 
--- And pilgrim I am in truth, humbly replied the cleric.
+— And pilgrim am I in truth, answered the clerk humbly.
 
--- Pilgrim of which saint, of which tomb?
+— Pilgrim of what saint, of what tomb?
 
--- I am a pilgrim of the king of glory, of the Holy Sepulcher in the city of Jerusalem.
+— Pilgrim am I of the king of glory, of the Holy Sepulcher in the city of Jerusalem.
 
--- Mercy! cried the lady, who had never yet in her life seen a traveler bound for the holy tomb. Long is the road.
+— Mercy! cried the lady, who had never yet in her life seen a traveler on his way to the holy tomb. Long is the road.
 
--- Longer still shall be the grace, said the wayfarer. Whoever has seen the Holy Sepulcher may die: his soul goes straight to Paradise.
+— Longer still will be the grace, said the passer-by. He who has seen the Holy Sepulcher can die: his soul goes straight up to Paradise.
 
--- I would follow you -- ah! what desire and what regret! -- if I were not already old, weak, and nearly blind. But for God's sake, for God's sake, fair sir, when you are in the city where the mother of the judge of truth saw her son nailed to the cross, think of the sinner who opened her door to you this evening, and if you ever pass this way again, bring her in your cloak an image of Our Lady of Jerusalem. My weary soul, my weary body would have great joy if in my oratory were the face of the sweet mother of God.
+— I would follow you — ah! what desire and what regret! — if I were not already old, weak and almost blind. But for God's sake, for God's sake, fair sir, when you are in the city where the mother of the judge of truth saw her son nailed on the cross, think of the sinner who this evening opened her door to you and if you pass this way again one day, bring back to her in your cloak an image of Our Lady of Jerusalem. My weary soul, my weary body would have great joy, if in my oratory were the face of the sweet mother of God.
 
--- My lady, replied the cleric, only death could prevent me from passing this way again and remembering the prayer you so beautifully make of me.
+[p. 33] — My lady, answered the clerk, death alone will be able to prevent me from passing this way again and from remembering the prayer that you make me so beautifully.
 
-The next morning, when he departed, his hostess reminded him of his promise:
+The next day, when he set out, his hostess reminded him of his promise:
 
--- Do not forget my image, fair most gentle sir, and may Saint James keep you!
+— Forget not my image, fair most sweet sir, and may Saint James keep you!
 
-The pilgrim after months arrived joyously in the city of Jerusalem. When he had visited the Holy Sepulcher, adored and kissed all the relics, he knew that the contemplation of the holy places would not suffice to fill his heart. Boredom seized him, and longing for his country.
+The pilgrim after months arrived joyful in the city of Jerusalem. When he had visited the Holy Sepulcher, adored and kissed all the relics, he knew that the contemplation of the holy places would not suffice to fill his heart. Weariness took him, and longing for his own country.
 
-After a week he was already thinking of returning. Of the nun or the image he did not remember... He took up his walking staff again and set out, happy to have come, happier still to leave: he stopped under a tree at the point where the road turns and from where for the last time the departing pilgrim can see the walls of the city of Jerusalem. The cleric gazed at the city he thought he would never see again, to retain a clear memory of it and be able to say, in his country, to those who would ask him:
+At the end of a week he was already thinking of the return... Neither the nun nor the image did he remember... He took up again in his hand the traveling staff and set out once more, happy to have come, happier still to leave: he stopped, under a tree, at the point where the road turns and from which for the last time the pilgrim who is going away can see the walls of the city of Jerusalem. The clerk was looking at the city that he thought never to see again, so as to retain a clear memory of it and to be able to say, in his own country, to those who should ask him:
 
--- Tell us, what is the city of Jerusalem like?
+— Tell us how is the city of Jerusalem? [p. 34] — It is thus and thus. There is the house of Pilate, there the holy tomb, there...
 
--- It is thus and thus. There is Pilate's house, there the holy tomb.
+At that moment, quite close to him, he heard a voice at once very imperious and very sweet that said:
 
-At that moment, very close to him, he heard a voice at once very imperious and very sweet, saying:
+— Quick, retrace your steps, forgetful clerk...
 
--- Quick, retrace your steps, forgetful cleric...
+The pilgrim looks around him: no one. Desolate fields whose pebbles shine under the sun like so many precious stones. Impossible to divine whence comes this voice.
 
-The pilgrim looked around: no one. Desolate fields whose pebbles gleamed in the sun like so many precious stones. Impossible to guess where this voice came from.
+— Forgetful clerk, what will you say to the good lady who received you in her hermitage, when you pass before her door? She will ask you for that image which you promised... Ah! what have you done with your promise?
 
--- Forgetful cleric, what will you say to the good lady who received you in her hermitage, when you pass before her door? She will ask you for that image you promised... Ah! what have you done with your promise?
+The clerk, on his knees, listens, his forehead on the pebbles, to this voice of an invisible angel; he strikes his breast many a time, crosses himself, marvels and weeps then rises, his soul very sad, comes back into the city of Jerusalem, where having entered, straight to the street of images he goes, a street lined with stalls sparkling with gold, with silver, with sinople and with azure.
 
-The cleric, on his knees, listened, his forehead on the pebbles, to this voice of an invisible angel; he struck his chest many times, crossed himself, marveled and wept, then rose, his soul most sad, returned to the city of Jerusalem, where having entered, straight to the street of images he went, a street lined with stalls glittering with gold, silver, sinople, and azure.
+The clerk is dazzled by the profusion of the images; there are painted ones and carved ones; some large as a church porch, others small as the hollow of the hand; all of them patient and loyal works of good artists.
 
-The cleric was dazzled by the profusion of images; there were painted ones and sculpted ones; some as large as a church porch, others as small as the palm of the hand; all patient and loyal works of good artists.
+It is night: carvers and painters have lit [p. 35] lanterns in their shops. The clerk comes and goes in the narrow street, under the eye of the Saints, women and men, of the Virgin and of her son.
 
-It was night: sculptors and painters had lit lanterns in their shops. The cleric went back and forth in the narrow street, under the eye of the Saints and the Virgin and her son.
+The images make signs to him and speak to him in a low voice:
 
-The images made signs to him and spoke to him in low voices:
+— Take me, whispers a Saint Theodore who thrusts his lance into the open maw of a monster...
 
--- Take me, whispered a Saint Theodore leaning his lance into the open maw of a monster...
+— Buy me, murmurs a Saint Catherine who carries her wheel in her arms.
 
--- Buy me, murmured a Saint Catherine carrying her wheel in her arms.
+— Carry me away, says in an undertone Saint Tryphon who holds on a leash a strange beast half tiger half serpent.
 
--- Carry me away, said in a half-voice Saint Tryphon holding on a leash a strange beast, half tiger, half serpent.
+But the clerk lets himself be coaxed neither by the men saints the color of dawn nor by the women saints the color of sky. He has eyes only for the portraits of Our Lady. He would like to buy them all: but he has few crowns in his pocket and so many images would be heavy on his shoulders. Between a statuette and a little image painted on a wooden panel he hesitated a long time: the statuette was of stone all white with a little gold on the fleurons of the crown; the virgin held in her arms her divine son. The little image represented on a red ground of sun setting in a glory, the sweet mother of God, her eyes closed, at the foot of a gibbet. The clerk contemplated the two images in turn: he ended by deciding for the little image, smaller, and less fragile.
 
-But the cleric would not let himself be cajoled by the saints in the color of dawn or the female saints in the color of sky. He had eyes only for the portraits of Our Lady. He would have liked to buy them all: but he had few crowns in his pocket and so many images would be heavy on his shoulders. Between a statuette and a small image painted on a wooden panel he hesitated a long time: the statuette was of stone all white with a little gold on the crown's fleurons; the Virgin held her divine son in her arms. The little image depicted on a red background of setting sun in a glory, the sweet mother of God, eyes closed, at the foot of a gibbet. The cleric contemplated the two images in turn: he finally decided on the little image, smaller and less fragile.
+[p. 36] — Your choice is good, said the image-maker. None is better for carrying far away.
 
--- Your choice is good, said the image-maker. None is better for carrying far away.
+Without long bargaining, without long discourse, the clerk buys the image, pays for it and goes off. The masters were already closing their shops.
 
-Without lengthy haggling, without lengthy discussion, the cleric bought the image, paid for it, and left. The masters were already closing their shops.
+The road is long from Jerusalem to the hermitage of the nun. Many adventures befell the pilgrim, from which he would not have come out alive without the help of the image that he carried under his homespun. A furious lion was rushing upon him: the monk put his hand on the image. The lion drew near crawling, kissed his feet, so docile, so tame that it followed him for leagues like a lamb. Brigands assailed him in a gorge: the pilgrim made an orison to the image: men-at-arms suddenly appeared, clad in dazzling cuirasses, who drew him from the hands of the bandits.
 
-The road is long from Jerusalem to the nun's hermitage. Many adventures befell the pilgrim, from which he would not have come out alive without the help of the image he carried under his rough robe. A furious lion sprang at him: the monk put his hand on the image. The lion approached crawling, kissed his feet, so docile, so tame that it followed him for leagues like a lamb. Brigands attacked him in a gorge: the pilgrim said a prayer to the image: men at arms suddenly appeared, dressed in gleaming cuirasses, who rescued him from the hands of the bandits.
+Gratitude and interest attached the monk to so precious an image.
 
-Gratitude and self-interest attached the monk to so precious an image.
+When he passed before the door, the nun was on the threshold. The pilgrim continued on his way, his eyes lowered as if he had not seen.
 
-When he passed before the door, the nun was on the threshold. The pilgrim continued on his way, his eyes lowered as if he had not seen her.
+— Are you not coming in to rest in my house, fair most sweet sir?
 
--- Will you not come in to rest in my house, fair most gentle sir?
+The clerk raised his head, made a show of being astonished, approached the lady and entered the hermitage. As before, the lady served him a deep bowl [p. 37] of soup. She did not dare ask him whether he had kept his promise. They remained a long time silent. The clerk was disputing with his soul to know whether he would abandon the image hidden under his homespun robe to the hands of the nun. The lady came and went around him, throwing logs into the fire, setting white bread and wine on the table. The clerk drinks and eats his fill. The nun has him recount his journey; she does not weary of hearing him: how is the Holy Tomb, how the house of Pilate, how the fair Mount of Olives? How the nails, how the crown of thorns, driven down upon the head of the king of glory? but still she does not dare ask him for her image. And while he answers her questions, the monk thinks that he will not give her the beautiful image.
 
-The cleric raised his head, feigned surprise, approached the lady, and entered the hermitage. As before, the lady served him a deep bowl of soup. She dared not ask him whether he had kept his promise. They remained silent for a long time. The cleric argued with his soul over whether he would surrender the image hidden under his rough robe into the hands of the nun. The lady went back and forth around him, throwing logs on the fire, placing white bread and wine on the table. The cleric ate and drank his fill. The nun had him tell of his journey; she never tired of hearing him: what was the Holy Tomb like, what was Pilate's house like, what was the beautiful Mount of Olives like? What were the nails like, what was the crown of thorns like, pressed upon the head of the king of glory? But she still dared not ask him for her image. And while he answered her questions, the monk was thinking that he would not give her the beautiful image.
+— Fair most sweet sir, the nun at last decides to say, have you not in some pocket of your robe a Figure of the mother of God? Give it to me if you have it. In my oratory shall I put it: it seems to me that a good star would shine upon my life if I could kneel before the portrait of the beautiful Queen of heaven.
 
--- Fair most gentle sir, the nun finally decided to say, do you not have in a pocket of your robe a picture of the mother of God? Give it to me if you have one. In my oratory I will place it: it seems to me that a good star would shine upon my life if I could kneel before the portrait of the beautiful Queen of the heavens.
+— Ah! good lady, says the clerk striking his breast, only at this minute do I remember the promise that I made you. Alas! would that I had [p. 38] had remembrance of it sooner! Forgive me, good lady, the heart is sure but the memory is weak.
 
--- Ah! good lady, said the cleric striking his chest, only at this very moment do I remember the promise I made to you. Alas! that I did not recall it sooner! Forgive me, good lady, the heart is sure but the memory is weak.
+The nun grows sad in her soul; she comes near to weeping. She let nothing of her grief appear.
 
-The nun grew sad in her soul; she very nearly wept. She showed nothing of her grief.
+The next day, at daybreak, the clerk dresses: the image is well hidden under his robe. He is impatient to be on the road. He goes down the stairs, without a sound. In the passage he sees the door of the oratory ajar. Gently, with his finger he pushes it: No one. He goes forward as far as the altar, kneels and prays and accuses himself of having lied to the nun. He asks pardon for his sin, strikes his breast with great blows, crosses himself many and many a time, but he has not the courage to repair his fault by an honest frankness. Within himself a voice cries to him: Go, leave on this altar the image of the mother of God. On her awakening the nun will find it. She will be very joyful at it and very amazed.
 
-The next morning, at first light, the cleric dressed: the image was well hidden under his robe. He was eager to be on the road. He went down the stairs without a sound. In the corridor he saw the door of the oratory ajar. Gently, with his finger, he pushed it: No one. He went forward to the altar, knelt and prayed and accused himself of having lied to the nun. He asked forgiveness for his sin, struck his chest with great blows, crossed himself again and again, but he had not the courage to repair his fault by honest frankness. Within him a voice cried: Go, leave on this altar the image of the mother of God. When she awakes, the nun will find it. She will be most joyful and most astonished.
+The clerk does not want to hear this voice: No, never. He hastens toward the door: he looks for it, it has disappeared. He goes round the oratory sliding his fingers along the wall: the wall is smooth, like the side of a tomb. A cold sweat beads on the pilgrim's temples: he begins again once, twice, three times his walk around the chapel. [p. 39] Under his nails the stone grates. He strikes hard with his fist the wall which does not answer. If he were buried alive! he leaps forward, backward, to the right, to the left. Everywhere he runs against stone. His mind wanders, he utters a great cry.
 
-The cleric would not hear this voice: No, never. He hurried to the door: he sought it, it had disappeared. He went around the oratory sliding his fingers on the wall: the wall was smooth, like the wall of a tomb. Cold sweat beaded at the pilgrim's temples: he began once, twice, three times his walk around the chapel. Under his nails the stone scraped. He struck the wall hard with his fist; it did not answer. Was he buried alive? He jumped forward, backward, right, left. Everywhere he collided with stone. His head was spinning; he gave a great cry.
+A great light suddenly springs from the open door; the nun appears on the threshold frightened:
 
-A great light burst from the suddenly opened door; the nun appeared on the threshold, frightened:
+— Fair sir, what ails you? Your face is streaming with sweat and with blood?
 
--- Fair sir, what is the matter? Your face is streaming with sweat and blood!
+With effort, with regret, from beneath his robe, without a word, the clerk holds out to her the image of the mother of God.
 
-With effort, with regret, from beneath his robe, without a word, the cleric held out to her the image of the mother of God.
+The nun between her fingers, quickly, takes it and contemplates enraptured the sorrowful face of the queen of pity.
 
-The nun quickly took it between her fingers and contemplated, enraptured, the sorrowful face of the queen of pity.
+— Thank you, fair sir, for your present, I knew well that you had not forgotten your promise. So moved is my heart that I find nothing to say: may the mother of God bless you for the joy that you bring me, fair sweet friend...
 
--- Thank you, fair sir, for your gift. I knew well that you had not forgotten your promise. My heart is so moved that I find nothing to say: may the mother of God bless you for the joy you bring me, fair sweet friend.
+### THE THREE ROSES OF OUR LADY SAINT MARY
 
-### The Three Roses of Our Lady Holy Mary
+[p. 43] Love willed that in the great wood that surrounds the castle of his lord, Beowulfe, a young knight who had lost his way during the hunt, met a nun, of the order of the Poor Clares, who was going off to beg bread for her convent. The nun, — Apollonie was her name, — was going along, in the narrow path, her head bent, a double wallet thrown over her shoulder. Beowulfe stopped his horse and asked her his way. Apollonie raised her head and the knight knew that the nun was beautiful.
 
-Love willed that in the great wood surrounding the castle of his lord, Beowulfe, a young knight who had lost his way during the hunt, met a nun of the Order of the Poor Clares who was going to beg bread for her convent. The nun -- Apollonie was her name -- was going along the narrow path, her head bowed, a sack thrown over her shoulder. Beowulfe stopped his horse and asked her the way. Apollonie raised her head and the knight knew that the nun was beautiful.
+— You are mocking a poor girl, noble sir, to seek of her your way. Do you not know your way better than she in this wood?
 
--- You are mocking a poor girl, noble sir, to ask her the way. Do you not know this wood better than she?
+But the knight answered that he had recently arrived in the country and that this was, in this forest, the first hunt that he had followed.
 
-But the knight replied that he had recently arrived in the country and that this was, in this forest, the first hunt he had followed.
+— If it is so, noble sir, I am going to the castle.
 
--- If that is so, noble sir, I am going to the castle.
+Beowulfe got down from his horse, and the bridle passed carelessly under his arm, he followed the nun.
 
-Beowulfe dismounted, and with the bridle negligently passed under his arm, he followed the nun.
+[p. 44] The road was long, to the castle. Yet it seemed brief to the knight; he thought he was waking from a dream when the nun said to him:
 
-The road was long to the castle. Yet it seemed brief to the knight; he thought he was waking from a dream when the nun said to him:
+— Here, noble sir, is the castle. You enter by the court of honor. I must go to the kitchens.
 
--- Here, noble sir, is the castle. You enter by the court of honor. I must go to the kitchens.
+They had walked silently three hours in the enchanted forest of spring; the nun walked beside the knight, her face veiled by a fold of her coif. Beowulfe could not take his eyes from the white and delicate nape where played the shadow of the wayward hair that rebelled against the imprisonment of the cap. With an even and supple step she trod the grass; drops of dew beaded on her bare feet shod in wooden sandals.
 
-They had walked silently for three hours through the forest enchanted with spring; the nun walked beside the knight, her face veiled by a fold of her wimple. Beowulfe could not take his eyes from the white and delicate nape where the shadow of wild hairs played, rebellious to the imprisonment of the coif. With an even and supple step she trod the grass; drops of dew pearled on her bare feet shod in wooden sandals.
+Beowulfe would have accompanied the nun to Jerusalem! And already they had to part! Before he had recovered from his agitation, the nun had made him a deep curtsy, and already she was going off with her quick and tiny step, under the trees, in the avenue that led to the kitchen, where a few beggars were making their way, maimed, hunchbacked, bandy-legged and misshapen. He followed her with his eyes as long as he could see her. Beside a young aspen the avenue turned. The nun disappeared. Beowulfe remained a long time at the crossing of the two ways, plunged in a delicious reverie; he was drawn from it by the sounds of horns, a noise of laughter and of voices still distant. Beowulfe threw himself into the [p. 45] thicket; it was his lord's hunt returning; he let the horsemen pass. When the last man had passed through the postern, night had already almost come; the knight was astonished that the nun was not yet on her way back. He was beginning to suspect that she had returned to the convent by another way, and he was already despairing of seeing her again that day, when he saw her appear behind the aspen, half bowed under her double wallet, whose well-filled pouches rounded out upon her back and upon her breast.
 
-Beowulfe would have accompanied the nun to Jerusalem! And already they had to part! Before he had recovered from his confusion, the nun had made him a deep curtsey, and already she was going with her quick and small step, beneath the trees, in the lane that led to the kitchen, where a few beggars walked, crippled, hunchbacked, bandy-legged and twisted. He followed her with his eyes as long as he could see her. Near a young aspen the lane turned. The nun disappeared.
+When Apollonie passed close to him, she cast a glance that was astonished to find him still there.
 
-Beowulfe remained a long time at the crossroads, plunged in a delicious reverie; he was drawn from it by the sounds of horns, a noise of laughter and voices still distant. Beowulfe threw himself into the thicket; it was his lord's hunt returning; he let the riders pass. When the last man had crossed the postern, night was already nearly come; the knight was surprised that the nun had not yet returned. He was beginning to doubt whether she had gone back to the convent by another path, and he was already despairing of seeing her again that day, when he saw her appear behind the aspen, half bent under her sack, whose well-filled pouches rounded out on her back and her chest.
+He offered to accompany her, — the night was dark, — and to take the load on his shoulders, — the sack was heavy. The nun said to him smiling:
 
-When Apollonie passed near him, she cast a glance that was surprised to find him still there.
+— Thank you.
 
-He offered to accompany her -- the night was dark -- and to take the load on his shoulders -- the sack was heavy. The nun said to him smiling:
+She was accustomed to going about the roads, by night as by day, and to carrying burdens.
 
--- Thank you.
+But the knight could not resign himself to not following her in the silent forest. He tied his horse to a tree and from afar he followed that nimble dark form which glided over the damp grass. After the forest of firs, a forest of beeches, after the beeches the oaks, after the oaks a meadow that went down in a gentle slope to the edge of a lake in the depths of which slumbered the immense shadow of the high walls [p. 46] of a convent built on the cliff of an island of granite. Beowulfe stopped at the limit of the trees on the edge of the meadow: he heard the light voice of the nun who was calling the ferryman:
 
-She was accustomed to going on the roads, night as well as day, and to carrying burdens.
+— Ohé... ho...
 
-But the knight could not resign himself to not following her through the silent forest. He tied his horse to a tree and from afar he followed that alert dark form gliding over the wet grass. After the forest of firs, a forest of beeches, after the beeches the oaks, after the oaks a meadow that sloped gently down to the edge of a lake at the bottom of which slept the immense shadow of the high walls of a convent built on the cliff of an island of granite.
+The echo repeated: Ohé... ho...
 
-Beowulfe stopped at the edge of the trees on the border of the meadow: he heard the light voice of the nun calling the ferryman:
+Three times she made the same cry: no one on the island answered it. The ferryman was no doubt asleep.
 
--- Ahoy... ho.
+The nun sat down on a stone and she would have spent the whole night there, near the heavy boat that served to ferry the oxen of the convent and whose pole her too weak arms could not work, if the knight had not come down toward her, across the meadow.
 
-The echo repeated: Ahoy... ho...
+She was surprised to see him and appeared displeased that he had followed her. It was ill in truth for a knight to run about at night after nuns. When she said this, the moon between two clouds lit the slight smile of her lips. She was so sure of herself, that she could tease the gentle lord! Beowulfe, embarrassed, sought reasons for having thus escorted her. The nun was amused at his confusion and at the blush spread over his face; she said:
 
-Three times she made the same cry: no one on the island answered. The ferryman was no doubt asleep.
+— Our ferryman, old Jacob, has fallen asleep over there near the well...
 
-The nun sat down on a stone and she would have spent the whole night there, near the heavy barge that was used to ferry the convent's oxen and whose pole her arms were too weak to maneuver, had the knight not come down toward her, across the meadow.
+[p. 47] The knight leaped into the ferryboat moored near the bank, undid the chain.
 
-She was surprised to see him and seemed displeased that he had followed her. It was ill-befitting indeed for a knight to run at night after nuns. When she said this, the moon between two clouds lit the slight smile on her lips. She was so sure of herself that she could mock the gentle lord! Beowulfe, embarrassed, searched for reasons for having thus escorted her. The nun was amused by his confusion and by the blush spread across his face; she said:
+The nun sat down in the bow, her sack set before her. The lake was very deep. Beowulfe pushed the boat, at the stern, with the boat pole made of a long, of a smooth trunk of fir. The water streamed under the boat with a joyous sound of metal:
 
--- Our ferryman, old Jacob, has fallen asleep over there by the well.
+— Would one not think one heard, said the nun laughing, a miser letting gold pieces drip between his fingers?
 
-The knight jumped into the barge moored near the bank and untied the chain.
+The night had become luminous; a feeling of unknown gladness penetrated the soul of the knight and of the nun. They shivered when the boat entered the shadow of the convent.
 
-The nun sat at the bow, her sack set before her. The lake was very deep. Beowulfe pushed the boat, at the stern, with the gaff made of a long, smooth fir trunk. The water streamed under the boat with a joyous noise of metal:
+They looked at each other with a pensive sadness when the boat touched the narrow bank from which a stairway cut in the granite climbed toward the door of the monastery.
 
--- Would you not think you heard, said the nun laughing, a miser letting gold coins drip between his fingers?
+Beowulfe helped the nun to put her sack back on her shoulder. Chance, or driven by desire? — his fingers brushed the nape of Apollonie's neck: he felt under his hand the caress of the light hair. The nun blushed and hastened to leap out of the boat. The knight watched her climb among junipers that drew from the ungrateful rock their wretched life. A bell tolled. A rusty door creaks up there... Beowulfe pushed off from the bank with his foot: he absently brought the boat back to the other bank, his eyes [p. 48] fixed on the convent. One of the many windows that pierced the high wall lit up: Beowulfe saw a form moving in the brightness; he did not doubt that the lighted cell was that of Apollonie, and that the woman one saw coming and going there was the nun. The light went out. Beowulfe, pensive, returned to the castle of his lord.
 
-The night had become luminous; a feeling of unknown gladness penetrated the soul of the knight and the nun. They shivered when the boat entered the shadow of the convent.
+The following night he crossed the forest of firs, the forest of beeches, the forest of pines, with all the speed of his horse; in the shadow of the trees that surrounded the lake, he heard the bells of a night office toll; the cells lit up for a few minutes. Then slowly, one after another, they went dark. Only one cell, — the fifth counting from the right angle of the monastery, — remained lighted, the last.
 
-They looked at each other with a pensive sadness when the boat reached the narrow shore from which rose toward the door of the monastery a stairway carved in the granite.
+Beowulfe recognized it: it was that of Apollonie. The nun had leaned on the edge of the narrow window and she was lingering there, looking toward the meadow, in spite of the coolness of the evening. That was a fault against the rule. But she hardly thought of it: she was held there before her window by a hope that she had not the audacity to confess to herself.
 
-Beowulfe helped the nun put her sack back on her shoulder. Was it chance or driven by desire? -- his fingers brushed the nape of Apollonie's neck: he felt under his hand the caress of the light hair. The nun blushed and hurried to jump out of the boat. The knight watched her climb among the junipers that drew their miserable life from the ungrateful rock. A bell tinkled. A rusty door creaked above... Beowulfe pushed off from the shore with his foot: he was distractedly bringing the boat back to the other side, his eyes fixed on the convent. One of the many windows piercing the high wall lit up: Beowulfe saw a form moving in the light; he did not doubt that the lit cell was Apollonie's, and that the woman one saw going and coming in it was the nun. The light went out. Beowulfe, pensive, returned to the castle of his lord.
+Beowulfe, driven by passion and drawn by that light, stripped himself of his clothes, entered the water and began to swim toward the high wall of the convent.
 
-The following night he crossed the forest of firs, the forest of beeches, the forest of pines, at the full speed of his horse; in the shadow of the trees surrounding the lake, he heard the bells of a night office tinkle; the cells lit up for a few minutes. Then slowly, one after another, they went out. Only one cell -- the fifth counting from the right angle of the monastery -- remained lit last.
+[p. 49] When he was in the middle of the lake, the nun caught sight of him swimming without a sound, one shoulder half out of the water, letting a silver wake trail behind him. She had a great joy and a great terror when she saw that what she hoped for in the secret of her heart had come to pass. All the night and all the day her mind had been beset by the memory of the knight. She desired to see him again: and now that he was there quite near her, seized with dread, she would have wished never to have met him.
 
-Beowulfe recognized it: it was Apollonie's. The nun had leaned against the edge of the narrow window and she lingered there, looking toward the meadow, despite the coolness of the evening. This was a fault against the rule. But she hardly thought of it: she was held there before her window by a hope she did not dare confess to herself.
+Beowulfe, helping himself by the roughnesses of the rock, was climbing toward the nun's cell, all streaming. Apollonie wanted to close the shutters of her cell: she had not the strength for it. She stayed leaning at the edge of her window, trembling, watching the knight climb. The face of the cliff was almost smooth: the ascent was perilous. If the knight lost his hold, his body would be broken below, on the rocks. A moment came when in the wall the knight no longer found either a hole in which to set the tips of his feet, or a stone on which to clench his fingers: he held himself against the wall, his face raised toward his beloved, all the veins of his face swollen in a terrible effort. Apollonie said to him in a low voice:
 
-Beowulfe, driven by passion and drawn by that light, stripped off his clothes, entered the water, and began to swim toward the high wall of the convent.
+— For the love of God, go back down. You are lost.
 
-When he was in the middle of the lake, the nun saw him swimming without a sound, one shoulder half out of the water, leaving behind him a silver wake. She felt great joy and great terror when she saw that what she had hoped for in the secret of her heart had come to pass. All night and all day her mind had been obsessed by the memory of the knight. She desired to see him again: and now that he was there, so close to her, seized with fright, she would have wished never to have met him.
+[p. 50] But he shook his head and answered:
 
-Beowulfe, using the roughness of the rock, climbed toward the nun's cell, dripping wet. Apollonie wanted to close the shutters of her cell: she did not have the strength. She stood leaning at the edge of her window, trembling, watching the knight climb. The face of the cliff was almost smooth: the climb was perilous. If the knight let go, his body would be dashed below, on the rocks. A moment came when in the wall the knight could find neither hole to engage the tip of his feet, nor stone on which to grip his fingers: he clung to the wall, his face raised toward his beloved, all the veins of his face swollen in a terrible effort. Apollonie said to him in a half-voice:
+— I would rather die than lose you.
 
--- For the love of God, go back down. You are lost.
+Feeling that the knight's resolve was invincible and that he could not hold himself thus any longer against the wall without falling on the rocks and being broken there, untying the hempen cord that girded her robe at her waist and fastening it firmly by one end to a hinge, she threw it to the knight, who took it. The nun hardly defended herself, for she was in love.
 
-But he shook his head and answered:
+Thus for a long time, each evening, the knight came to find his beloved again. When the night was black, Apollonie would place a lighted candle on the sill of her window: the knight guided himself by the trembling light.
 
--- I would rather die than lose you.
+Now, one night when he was swimming thus in the peaceful water, all of a sudden a furious wind arose which put out the nun's taper. The night became so black that the knight could not even make out the cliff of the island and the walls of the convent. The waves made sport of his wretched body as of a straw.
 
-Feeling that the knight's resolve was invincible and that he could not hold himself thus against the wall any longer without falling on the rocks and being dashed to pieces, untying the hemp cord that girdled her robe at her waist and fastening it firmly by one end to a hinge, she threw it to the knight who seized it. The nun hardly defended herself, for she was in love.
+In vain he cast desperate looks around him: no gleam, no rock, no semblance of a bank. He felt that he was lost and commended his sinful soul to the Virgin. Certainly he regretted at that moment his guilty love and he had [p. 51] great contrition for it. If he escaped from this peril, he would go for the rest of his life into a cloister to do penance.
 
-Thus for a long time, each evening, the knight came to find his beloved. When the night was dark, Apollonie placed a lit candle on the ledge of her window: the knight guided himself by the trembling light.
+But his remorse will not save him. The storm becomes wilder, the night blacker, the waves more furious.
 
-Now one night as he was thus swimming in the calm water, suddenly a furious wind arose that extinguished the nun's candle. The night became so dark that the knight could not even make out the cliff of the island and the walls of the convent. The waves played with his wretched body like a straw.
+Apollonie in her cell desperately lights the candle: the wind each time blows on it and puts it out. Even if the nun should succeed in keeping the light burning on her window, in this darkness her beloved would not see it. She feels that her hour has come, that he is going to perish, she throws herself on her knees before an image of Our Lady and entreats the queen of mercy to have pity on her and on him. And the knight, weary of struggling against the tireless waves, puts his soul back into the hands of Our Lady Saint Mary, says three times *Ave Maria* and lets himself sink into the black water.
 
-In vain he cast desperate glances around him: no light, no rock, no appearance of shore. He felt that he was lost and commended his sinful soul to the Virgin. Indeed he regretted at that moment his guilty love and felt great contrition for it. If he escaped this peril, he would spend the rest of his life in a cloister doing penance.
+The storm at once, as if by enchantment, is stilled: the stars shine in the sky, the lake becomes smooth again as a mirror. Apollonie, leaning at her window, looks... and sees the beautiful body of her beloved which the water pushes gently against the rocks, beneath her cell. She was tempted to fling herself out of the window onto the body of her beloved. But held back by the fear of damnation, she went to tell her fault to the abbess.
 
-But his remorse would not save him. The storm became wilder, the night blacker, the waves more furious.
+[p. 52] The ferryman drew the knight from the water and brought him in his boat to the other bank.
 
-Apollonie in her cell desperately lit the candle: the wind each time blew it out. Even if the nun succeeded in holding the light lit at her window, in this darkness her beloved would not see it. She felt that his hour had come, that he was going to perish; she threw herself on her knees before an image of Our Lady and begged the queen of mercy to take pity on her and on him.
+The abbot who had the direction of the convent refused to bury in holy ground a man who had died in a state of mortal sin. Apollonie vainly entreated the abbess to bend so hard a resolve. The abbot was inflexible. Beowulfe was buried, without mass, without blessing, without prayers, like a pagan, outside the blessed ground, at dusk.
 
-And the knight, weary of fighting against the tireless waves, commended his soul into the hands of Our Lady Holy Mary, said three times Ave Maria, and let himself sink into the black water.
-
-The storm at once, as if by enchantment, subsided: the stars shone in the sky, the lake became smooth as a mirror. Apollonie, leaning from her window, looked and saw the beautiful body of her beloved that the current gently pushed against the rocks, beneath her cell. She was tempted to fling herself from the window onto the body of her beloved. But held back by the fear of damnation, she went to confess her fault to the abbess.
-
-The ferryman pulled the knight from the water and brought him in his barge to the other shore.
-
-The abbot who had the direction of the convent refused to bury in holy ground a man who had died in a state of mortal sin. Apollonie begged in vain for the abbess to soften so harsh a decision. The abbot was inflexible. Beowulfe was buried, without mass, without benediction, without prayers, like a pagan, outside the blessed ground, at dusk.
-
-But that night on his tomb there grew a flowering wild rose that spread as far as the road a quarter of a league away a divine fragrance. A peasant passing by saw from afar this marvelous tree. He ran to tell the abbess, who told the abbot. The latter came at once to verify the miracle and gave the order, on the spot, to exhume the knight. The body was smooth and colored as if it were alive: such peace was on the dead man's face that he seemed merely asleep; from his mouth came three roses, and each petal was marked with the seal of Mary: A. M.
+But in the night on his grave there sprang up a wild rose in flower which spread as far as the road, a quarter of a league away, a divine fragrance. A peasant who was passing saw from afar this marvelous tree. He ran to tell the abbess, who told the abbot. The latter came at once to verify the miracle and gave the order, on the spot, to exhume the knight. The body was smooth and colored as if it had been alive: such a peace was on the face of the dead man that he seemed only asleep; from his mouth came forth three roses and each petal was marked with the seal of Mary: A. M.
 
 The knight was buried in blessed ground.
 
-### Of the Candle that Came to Rest on the Viol of Pierre de Syglar
+### OF THE TAPER THAT CAME TO REST ON THE VIOL OF PIERRE DE SYGLAR
 
-Roc Amadour is a very ancient pilgrimage: it is said that Saint Amadour was none other than that little man named Zacchaeus who climbed a fig tree to see Our Lord when he entered Jerusalem.
+[p. 55] Roc Amadour is a very ancient pilgrimage: it is said that Saint Amadour was none other than that little man named Zacchaeus who climbed up a fig tree to see Our Lord when he was entering Jerusalem.
 
-Yet it was not toward his tomb that there walked, one June day a very long time ago, his viol hanging from his shoulder in a brown leather case, the famous minstrel Pierre de Syglar, but toward the Virgin of black stone who holds the infant Jesus in her arms, in the depths of a subterranean chapel of the church.
+Yet it was not toward his tomb that there was making his way, one day in June a very long time ago, his viol hung from his shoulder in a sheath of brown leather, the celebrated jongleur Pierre de Syglar, but toward the Virgin of black stone who holds the child Jesus in her arms, at the far end of an underground chapel of the church.
 
-When the minstrel had passed the two fortified gates defending the entrance to the town's single street, he was stopped by a hay cart that peasants were unloading into a barn. The street was so narrow that the laughing minstrel had to pass between the wheels. The heat was very heavy; he was covered in dust, he was hungry, he was thirsty. The many inns hung above his head their enticing signs: there was The Drinking Stag, The Aching Heart, The Silver Shield, The Golden Harp. Pierre de Syglar passed before them, eyes lowered, to avoid temptation: he had come to pay his devotion to Our Lady, the true Hostess of the town; ill-mannered he would be who would not first go and kneel before Her Ladyship.
+When the minstrel had passed the two fortified gates that defend the entrance of the only street of the town, he was stopped by a cart of hay that some peasants were unloading into a barn. The street was so narrow that the jongleur, laughing, had to pass between the wheels. The heat was very heavy; he was covered with dust, he was hungry, he was [p. 56] thirsty. The numerous inns hung above his head their enticing signs: there were *the Drinking Stag, the Heart in Sorrow, the Silver Crown, the Golden Harp.* Pierre de Syglar passes before them, his eyes lowered, to avoid temptation: He has come to make his devotion to Our Lady, the true Hostess of the town; ill-bred he who would not go, first, to kneel before Her Lordship.
 
-When the minstrel entered the church, he had difficulty making his way through the multitude of pilgrims who had come from distant lands. They prayed with eyes raised toward the high statue of the Virgin, who, her divine son in her arms, in her robe brocaded with gold, sparkled at the back of the nave, on the altar, amid a luminous forest of candles. Pierre de Syglar, humbly, like the others, knelt and prayed. When he had finished his prayer, the church was beginning to be deserted. The great crowd had flowed away and the sun at its decline sent through the narrow door its oblique rays onto the image of Our Lady, making the light of the candles pale and her lips of goodness smile.
+When the jongleur entered the church, he had difficulty in clearing himself a passage through the multitude of pilgrims come from distant lands. They were praying with their eyes raised toward the tall statue of the Virgin, who, her divine son in her arms, in her robe brocaded with gold, sparkles at the far end of the nave, on the altar, in the midst of a luminous forest of tapers. Pierre de Syglar, humbly, like the others, went down on his knees and made his orison. When he had finished his prayer, the church was beginning to be deserted. The great crowd had flowed away and the sun in its decline was sending through the narrow door its slanting rays onto the image of Our Lady, was making the light of the tapers grow pale and her lips smile with kindness.
 
-The minstrel took his viol from its leather case, he began to play it softly, while he sang in a half-voice a song in honor of Our Lady. So pure was the voice, so beautiful the song, so delightful the sound of the viol, that pilgrims who were already passing through the door came back toward the altar discreetly, on tiptoe, so as not to disturb the singer. And from all the dark corners of the underground church, men, women lost in prayer, hearing the minstrel's music, came running around him. And Pierre de Syglar, feeling thus his soul in communion with that of this crowd intoxicated with love for Our Lady, played with marvelous tenderness.
+The minstrel took his viol out of the leather sheath, he began to play softly, while he sang in a low voice a song in honor of Our Lady. So pure was the voice, so beautiful the song, so delightful the sound of the viol, that pilgrims who were already [p. 57] passing through the door came back toward the altar discreetly, on tiptoe, so as not to disturb the singer. And from all the shadowy corners of the underground church, men, women sunk in prayer, hearing the jongleur's music, came hastening around him. And Pierre de Syglar, at feeling his soul thus in communion with that of this crowd drunk with love for Our Lady, played with a marvelous tenderness.
 
-Seated, one leg folded under him, on the steps of the altar, his ear pressed against the shaft of his viol, he listened to the strings resonate under the light caress of the bow that he moved with the tips of his slender fingers. His voice seemed to awaken in the church dormant prayers: one would have said that all the prayers breathed from the souls of the pilgrims that day were joining together to rise toward Our Lady in his music and his song.
+Seated, one leg folded under him, on the steps of the altar, his ear pressed against the neck of his viol, he listened to the strings resound under the light caress of the bow that he moved with the tips of his slender fingers. His voice seemed to awaken in the church sleeping prayers: one would have said that all the prayers breathed out from the soul of the pilgrims on that day were uniting to rise toward Our Lady in his music and in his song.
 
-The pilgrims wept, in silence, with joy and love. A child who had come close to Pierre de Syglar let his head fall on the minstrel's shoulder, in the exquisite gesture of a child who wants to sleep. A woman kissed a fold of his cloak; clerics, lost in the crowd, marveled that a bow drawn across three strings and the simplest of songs had more power over souls than the most eloquent word of a churchman. The minstrel was intoxicating himself with his own music and song: he could barely see the crowd of pilgrims who strained their ears and closed their eyes to hear him better; he was beyond this earthly world, transported; and when he raised his eyes to the altar, the Virgin he saw was not of marble, her diadem was not of gold, her eyes were not two sapphires, her robe was not of vair, ermine, and silk -- it was the true mother of God who created all things, the lady of all courtesy, the lady without peer and without equal, Our Lady Holy Mary in person who smiled at him with her bright eyes, under her diadem of stars set with rays of sunlight, in her robe wrought of the sweet light of nights, up there, amid the trembling harvest of candles.
+The pilgrims wept, in silence, with joy and with love. A child who had come close to Pierre de Syglar let his head fall on the minstrel's shoulder, in the exquisite movement of a child who wants to sleep. A woman kissed a fold of his cloak; some clerks, mingled with the crowd, marveled that a bow drawn over three strings and the simplest of songs should have more power over souls than the most eloquent word [p. 58] of a churchman. The minstrel grows drunk himself on his music and his singing: he scarcely sees the crowd of pilgrims who strain their ears and close their eyes the better to hear him; he has flown away out of this earthly world; and when he raises his eyes toward the altar, the Virgin whom he sees is not of marble, her diadem is not of gold, her eyes are not two sapphires, her robe is not of vair, of ermine and of silk, — it is the true mother of God who created all, the lady of all courtesy, the lady without peer and without equal, Our Lady Saint Mary in person who smiles at him with her clear eyes, beneath her diadem of stars set with rays of sun, in her robe wrought in the soft brightness of the nights, up there, amid the trembling harvest of the tapers.
 
-Imperceptibly, light as the breathing of the child who had fallen asleep on his shoulder, the minstrel's song came to an end. The pilgrims opened their eyes, surprised to be in this crypt, all having had, for a few minutes, the dazzle of Paradise. Pierre de Syglar, having risen to his feet, went up the steps of the altar, and bowing humbly three times before Our Lady, he said aloud:
+Imperceptibly, light as the breathing of the child who had fallen asleep on his shoulder, the jongleur's song came to its end. The pilgrims opened their eyes, astonished to be in this crypt, all having had, for a few minutes, the dazzlement of Paradise. Pierre de Syglar, having risen to his feet, climbed the steps of the altar, and bowing humbly three times before Our Lady, he said in a loud voice:
 
--- Ho! Mother of the king who created all, if you deigned to take pleasure in my song, I ask you, as a token of your grace, to light my way in my inn and to make the feast of my supper, one of the candles that surround your gracious and blessed body, and nothing more.
+— Ah! mother of the king who created all, if thou hast deigned to take pleasure in my song, I ask thee, in token of thy grace, to give me light in my [p. 59] inn and make the feast of my supper, one of the tapers that surround thy gracious and blessed body, and nothing more.
 
-The minstrel had not finished these words when the most beautiful, the whitest, the most brilliant of the candles left, by itself, the silver candlestick where it was planted and came to rest upright on the strings of the viol of Pierre de Syglar, who had knelt. A murmur of admiration ran through the crowd of pilgrims; they cried with one voice:
+The minstrel had not finished these words when the most beautiful, the whitest, the most brilliant of the tapers came out, of itself, from the silver candlestick in which it was planted and came to rest quite upright on the strings of the viol of Pierre de Syglar, who had gone down on his knees. A murmur of admiration ran through the crowd of pilgrims; they cried with a single voice:
 
--- Praise, praise to the king of singers!
+— Praise, praise to the king of singers!
 
-But an ugly little black man, sacristan of the church, who drew his profit from the stubs of candles that he sold, came out of the ranks of the pilgrims, gesticulating wildly and crying:
+But an ugly little black man, sacristan of the church and who drew his profit from the scraps of tapers that he sold, came out from the ranks of the pilgrims, flinging himself about greatly and crying:
 
--- Out the door! Out the door! Let us throw him out! This wretch is a sorcerer, a magician, an enchanter!
+— Out the door! Out the door! Let us throw him out the door. This beggar is a sorcerer, a magician, an enchanter!...
 
-At the same time he took the candle from the minstrel's viol, hoisted his crooked legs onto a stool and planted the candle in its candlestick. The crowd, turned by the words of the dwarf, began to doubt: what if the sacristan was right, if this minstrel was nothing but a treacherous magician?
+At the same time he takes the taper from the minstrel's viol, hoists his crooked legs onto a stool and plants the taper in its candlestick. The crowd, turned about by the dwarf's words, begins to doubt: what if the sacristan were telling the truth, what if this jongleur were only a traitor of a magician?
 
-Hostile murmurs now circulated through the ranks of the pilgrims who drew away from Pierre de Syglar with movements of fearful hostility. Pierre de Syglar smiled an enigmatic smile. What did the words of this dwarf matter to him? What did the murmurs matter? He cared nothing for their admiration or their hatred: a superhuman joy filled his heart: Our Lady had heard him, Our Lady had smiled at him, Our Lady had given him the gift he had asked for. Tears of tenderness flowed slowly down his cheeks. In his soul he prayed to Our Lady and devoutly thanked her for her courtesy. Then once more he took up his viol, raised his head toward Our Lady, and began to sing, no longer a song of gaiety, tenderness, and love, but a humble song of a simple and old woman, soft and low in tone, the song of the answered soul giving thanks. And under the influence of the song, a religious emotion seized the throats of the pilgrims who said among themselves: This man who plays so well, can it be that he is an enchanter? Never have we heard a sequence or a litany that was so beautiful.
+Hostile murmurs now circulate in the ranks of the pilgrims, who draw away from Pierre [p. 60] de Syglar with movements of fearful hostility.
 
-The candle answered their unease. Straight as a sword whose point was a flame, the candle rose above the harvest of candles and descended again to rest on the still trembling strings of the viol of Pierre de Syglar.
+Pierre de Syglar smiles an enigmatic smile. What are the words of this dwarf to him? What do the murmurs matter to him? He has no care for their admiration nor for their hatred: a superhuman joy fills his heart: Our Lady has heard him, Our Lady has smiled at him, Our Lady has given him the present that he asked for. Tears of tenderness flow slowly down his cheeks. In his soul he prays to Our Lady and for her courtesy devoutly thanks her. Then once more he takes his viol, raises his head toward Our Lady and begins to sing, no longer a song of gaiety, of tenderness and of love, but a humble song of a simple old woman, soft and low in tone, the song of the soul whose prayer is granted and who gives thanks. And, under the influence of the song, a religious emotion grips the throat of the pilgrims, who say among themselves: This man who plays the viol so well, can it be that he is an enchanter? Never have we heard sequence or litany that was so beautiful.
 
-The furious sacristan sprang forward and seized the candle:
+The taper answers their disquiet. Quite upright, quite brilliant like a sword whose point would be a flame, the taper rises above the harvest of the tapers and comes down again to rest on the still quivering strings of the viol of Pierre de Syglar.
 
--- No, never, he cried in his shrill voice, has such sorcery been seen. Death! Death to the enchanter!
+[p. 61] The frenzied sacristan leaps and seizes the taper:
 
-The crowd was indignant and grumbled against this ugly little man who had climbed back on his stool and was firmly grafting the candle, with both hands, onto the point of the candlestick; and to better secure it he tied it with an iron string. Then he turned and, addressing Pierre, still on his knees, he cried:
+— No, never, he cries in his shrill voice, has such sorcery been seen. Death! Death to the enchanter!
 
--- Know well that Simon Magus, the prince of enchanters, was nothing compared to you if you make this candle come down again!
+The crowd grows indignant and growls against this ugly little man who has climbed back up on his stool and who grafts the taper solidly, with his two hands, onto the point of the candlestick; and the better to secure it he binds it with a string of iron. Then he turns around and, addressing Pierre, still on his knees, he cries to him:
 
-By trade the minstrel was a wise man and friend of laughter. And Pierre de Syglar, in his life, had had so many adventures that such a story could not move him. He began to laugh calmly at the fury of the little man, whose anger redoubled:
+— Know well that Symon Magus, the prince of enchanters, was nothing beside thee if thou makest this taper come down again!
 
--- You may laugh, magician of the devil! We shall see if your master will listen to you once more.
+By trade the jongleur is a wise man and a friend of laughter. And Pierre de Syglar, in his life, had had so many and so many adventures, that such a story could not move him. He began to laugh quietly at the fury of the little man, whose anger redoubled:
 
-Pierre de Syglar began again to play and to sing -- for the third time, a gay song of dawn and spring: and the pilgrims, in the church that had become all dark, thought they were in the countryside, an April morning, when the swallows rise singing toward the sun. The minstrel said in his young and resonant voice:
+— Thou canst laugh, magician of the devil! we shall see if thy master will listen to thee once again.
 
--- Mary, star of the sea, joy of the heavens, hope of the world, light of the dawn, vessel of salvation, dove of the ark, mystical rose, light of life.
+Pierre de Syglar began again to play and to sing — for the third time, a gay song of dawn and of springtime: and the pilgrims, in the church now become quite black, thought they were in the countryside, on an April morning, when the swallows climb [p. 62] singing toward the sun. The minstrel said in his young and sonorous voice:
 
-With his head, with his arms, with his body the minstrel accompanied the rhythm of his song. A joyful confidence in Our Lady shone in his eyes. The people, moved and lifted by a youthful enthusiasm, sang with him. The vaults of the old church resounded with the thousand pilgrims singing at full voice the glory of Our Lady; the whole crowd begged the Virgin to renew the miracle. Pierre de Syglar stopped singing; he continued only to draw his bow across the strings of his viol that wept, that laughed, and that prayed. Never, never had the pilgrims heard such music.
+— Mary, star of the sea, joy of the heavens, hope of the world, brightness of the dawn, ship of salvation, dove of the ark, mystic rose, light of life.
 
-It was no longer a viol they heard, it was the heart of the minstrel singing and playing so high, so strong, that his music rose to God. And for the third time, blazing like the sword of the angel Gabriel, the candle descended and rested on the viol of Pierre de Syglar.
+With his head, with his arms, with his body the minstrel accompanies the rhythm of his song. A joyous trust in Our Lady shines in his eyes. The people, moved and lifted up by a youthful enthusiasm, sing with him. The vaults of the old church resound with the thousand pilgrims who sing at the top of their voices the glory of Our Lady; the whole crowd entreats the Virgin to renew the miracle. Pierre de Syglar ceases to sing; he only continues to pass his bow over the strings of his viol which weeps, which laughs, and which prays. Never, never, have the pilgrims heard such music.
 
--- Alleluia!
+It is no longer a viol that they hear, it is the heart of the jongleur which sings and plays so high, so loud, that its music rises to God. And for the third time, flaming like the sword of the angel Gabriel, the taper descends and comes to rest on the viol of Pierre de Syglar.
 
-### Of the Cleric Who Prayed to Our Lady for His Lust
+— Alleluia!
 
-There was in Rome a young patrician cleric, of a senatorial family, named Caesarius, whose most pious soul was grappling with a very carnal temperament: a hard struggle in which the evil one always ended up triumphing.
+### OF THE CLERK WHO PRAYED TO OUR LADY FOR HIS LUST
 
-There was scarcely an elegant or beautiful Roman woman he had not loved. And now he had undertaken to seduce his brother's wife: the austere Domitilla.
+[p. 65] Florence
 
-Long she resisted: but he used on her the wiles that his amorous experience suggested to him, until she went mad for him and the two of them began to live, in secret, a criminal life: she, abandoned without remorse, without regret to her passion; he, powerless to stifle the voice of his soul. Often he was tempted to flee, to put between his mistress and himself rivers and mountains: never had he the strength to pass even the gate of the city. All the women he had possessed, he had loved for a very short time, and then gaily left for others. But he felt bound to his brother's wife by a new sentiment, which made no other woman attract his eyes and which made him sad as death when he was not beside her.
+There was in Rome a young patrician clerk, of senatorial family, named Césaire, whose most pious soul was at grips with a very carnal temperament: a hard struggle in which the evil one always ended by triumphing.
 
-Yet he was weary of so much lust and of this burning ardor of love.
+There was hardly an elegant or beautiful Roman woman whom he had not loved. And now he had undertaken to seduce his brother's wife: the austere Domitilla.
 
-Night and day he prayed to the Virgin to send him aid and protection against himself. The Virgin, for a long time, seemed deaf to his voice.
+For a long time she resisted: but he used with her the wiles that his experiences of love suggested to him: so much so that she became mad for him and that the two of them began to live, in secret, a criminal life: she, abandoned without remorse, without regret to her passion, he powerless to stifle the voice of his soul. Often he was tempted to flee, to put between his mistress and himself rivers and mountains: never had he the strength even to pass the gate of the city. All the women [p. 66] he had possessed, he had loved for a very short time, and then left gaily for others. Now he felt himself bound to his brother's wife by a new feeling, which made it that no other woman drew his eyes and that he was sad unto death when he was not beside her.
+
+Yet he was weary of so much lust and of that ardor of love which burned him.
+
+Night and day he prayed the Virgin to send him aid and protection against himself. The Virgin, for a long time, seemed deaf to his voice.
 
 His mistress, in whom love had extinguished all piety, mocked him for his prayers:
 
--- Love me, let us love each other, she said to him. Why always lament? What has happened, was it not you who willed it?
+— Love me, let us love each other, she would say to him. Why always lament? What has happened, was it not you who willed it?
 
-Caesarius answered nothing: his mistress spoke truly. He had persuaded her, and now he felt bound to her by bonds that no human force could break.
+Césaire answered nothing: his mistress spoke true. He had brought her to it, and now he felt himself bound to her by bonds that no human strength could break.
 
-One morning when he had fallen asleep on a stone bench in the atrium, tortured by jealousy, remorse, desire, and hatred, after a night of vigil before the nuptial chamber of Domitilla and his brother, he saw in a nimbus of ultramarine the celestial form of Our Lady who said to him:
+One morning when he had fallen asleep on a stone bench, in the atrium, tortured by jealousy, remorse, desire and hatred, after a night of watching before the nuptial chamber of Domitilla and his brother, he saw in a nimbus the color of ultramarine, the heavenly form of Our Lady who said to him:
 
--- Many times you have honored me and many times you have prayed to me to deliver you from the dominion of your flesh. It shall be done as you wish, for you have honesty. You shall be chaste. From this day you shall no longer know the sadness of sensual pleasure. I even wish to raise you to a marvelous rank: I shall make of you an apostle.
+— Many times you have honored me and many a time you [p. 67] have prayed me to deliver you from the domination of your flesh. It shall be done as you wish, for you have candor. You shall be chaste. From this day forth you shall no longer know the sadness of sensual pleasure. I will even raise you to a marvelous rank: I will make of you an apostle.
 
-Then the sweet mother of Our Lord left Caesarius. At that moment, Domitilla opened her door; she appeared on the threshold. Caesarius was surprised to see her without desiring her; he no longer felt love for her, but only a brotherly tenderness and much pity. Tears flowed from his cheeks. She approached him and asked:
+Then the gentle mother of Our Lord left Césaire. At that moment, Domitilla opened her door; she appeared on the threshold. Césaire was astonished to see her without desiring her; he no longer felt love for her, but only a brotherly tenderness and much pity. Tears ran down his cheeks. She drew near to him and asked him:
 
--- Why are you weeping?
+— Why do you weep?
 
--- I weep for you and for me, he answered, because we have lived in sin.
+— I weep over you and over myself, he answered, because we have lived in sin.
 
 She said with a bitter smile:
 
--- It is not yet the time to weep. We shall have eternity for that.
+— It is not yet the time to weep. We shall have eternity for that.
 
-She tried to put her arms around her lover's neck: but he gently pushed her away, rose, said goodbye to her, and made for the door. She followed him all trembling and tried to hold him back. Leaning over him, she said to him in a low, desperate voice:
+She wished to pass her arms around her lover's neck: but he pushed her gently away, rose, bade her farewell, and made his way toward the door. She followed him all trembling and tried to hold him back. Leaning over him, she said to him in a low, despairing voice:
 
--- Where are you going? I was not seeking you. It was you who bewitched me!
+— Where are you going? I did not seek you. It is you who bewitched me!
 
-Caesarius's brother appeared in the atrium. Domitilla quickly wiped her eyes. When his brother was near him, Caesarius fell to his knees and kissed his feet. Domitilla's husband, astonished, asked him:
+[p. 68] Césaire's brother appeared in the atrium. Domitilla quickly wiped her eyes. When his brother was near him, Césaire went down on his knees before him and kissed his feet. Domitilla's husband, astonished, asked him:
 
--- What are you doing there?
+— What are you doing there?
 
-Domitilla answered hatefully:
+Domitilla answered with hatred:
 
--- Can you not see that he is mad?
+— Do you not see that he is mad.
 
-A beggar was at the door of the house: Caesarius exchanged his clothes for the rags.
+A beggar was at the door of the house: Césaire exchanged his clothes for the rags. He went out of Rome and walked straight before him, three days and three nights in the deserted countryside.
 
-He left Rome and walked straight ahead, three days and three nights through the deserted countryside.
+One night, dying of hunger and cold, he was drawn to the summit of a mountain, toward a monastery, by the tolling of a bell.
 
-One night, dying of hunger and cold, he was drawn to the top of a mountain, toward a monastery, by the ringing of a bell.
+The prior received the pilgrim with kindness, who made confession to him of his sins. Césaire remained in the monastery and became a monk.
 
-The prior kindly welcomed the pilgrim, who made confession of his sins. Caesarius stayed in the convent and became a monk.
+The renown of his learning and of his piety having spread afar, several popes, in difficult affairs, had sent him messengers to ask his counsel. In a time when ecclesiastical discipline was growing lax, he was designated by Pope Pius II as being the most worthy to be his successor in the chair of Saint Peter.
 
-The fame of his learning and piety having spread far, several popes, in difficult affairs, had sent him messengers to ask his counsel. At a time when ecclesiastical discipline was slackening, he was designated by Pope Pius II as being the most worthy to be his successor in the chair of Saint Peter.
+Césaire learned with sadness the news that the conclave had ratified the wishes of the late pope. [p. 69] When he had to leave his monastery, his heart failed him; he had been so happy in that high and solitary house. Now he had to go back into Rome, into that city which he had scandalized by his life.
 
-Caesarius learned with sadness the news that the conclave had ratified the wishes of the departed pope. When he had to leave his convent, his heart failed him; he had been so happy in that high and solitary house. Now he had to return to Rome, to that city he had scandalized by his life.
+What had become of Domitilla and his brother: he did not know. Never had he inquired after them. They had never inquired after him. As he drew nearer to the eternal city, the memory of his old sin came back clearer to his mind. What would have become of him without the help of the Virgin? No doubt he would have sunk ever deeper into sin! Perhaps he would have lost even the feeling of his ignominy.
 
-What had become of Domitilla and his brother: he did not know. Never had he inquired about them. They had never inquired about him. As he approached the eternal city, the memory of his old sin returned more clearly to his mind. What would he have become without the help of the Virgin? No doubt he would have sunk ever deeper into sin! Perhaps he would have lost even the feeling of his ignominy.
+Had Domitilla done penance? He had prayed so much for her! Unless perhaps... The thought that Domitilla might be dead presented itself to his mind: he did not notice that he quickly thrust this thought away from him.
 
-Had Domitilla done penance? He had prayed so much for her! Unless perhaps... The thought that Domitilla might be dead presented itself to his mind: he did not notice that he was briskly pushing this thought away from him.
+The road followed by his mule was the same as the one he had followed, twenty years before, when he had gone out of Rome.
 
-The road followed by his mule was the same as the one he had followed twenty years ago, when he had left Rome.
+How many changes since that time had been made in his soul.
 
-How many changes since that time had taken place in his soul.
+Then passion still ill extinguished burned his heart. He had at once the disgust and the regret of lust, the love and the terror of penance. [p. 70] Now peace was in him: without regrets, without desire, without sadness, without joy. He abandoned himself to God like a staff in the traveler's hand.
 
-Then the still poorly extinguished passion burned his heart. He had at once the disgust and the regret of lust, the love and the terror of penance.
+The desolate plain that surrounds Rome, with its grasses withered and scorched by the sun, glittered like a gilded pool. The air vibrated silently around the caravan that escorted Césaire. In the distance oxen, by an effect of mirage, seemed apocalyptic beasts that threatened with their enormous horns the high walls of the Lateran.
 
-Now peace was in him: without regrets, without desire, without sadness, without joy. He abandoned himself to God like a staff in the traveler's hand.
+Césaire was received in Rome with the accustomed ceremonial. Having become Pope Leo VII, he continued on the seat of Saint Peter his life of austerity and prayers, putting his whole heart into loving and serving the queen of Paradise. But the devil, who is so very subtle, who by woman led into sin Adam, David and Solomon, had not given up damning his soul.
 
-The desolate plain surrounding Rome, with its grasses dried and scorched by the sun, sparkled like a golden pond. The air vibrated silently around the caravan escorting Caesarius. In the distance, through a mirage effect, oxen seemed apocalyptic beasts threatening with their immense horns the high walls of the Lateran.
+On the holy day of the Assumption, our Lord Pope Leo was celebrating the divine office; he was giving communion to the faithful who, bowed over the Holy Table, raised their heads only to receive the host. Suddenly Pope Leo was troubled: in the face that was lifted toward him, he recognized Domitille, whose eyes burned with a sinful flame. At the moment when the pope was placing the host in her mouth, she kissed with her lips, once so loved, the tips of his fingers. This kiss rekindled the ardor of [p. 71] the old love, the pope felt fire run in his veins, the memory of all the pleasures of former days passed through his mind!
 
-Caesarius was received in Rome with the customary ceremony. Having become Pope Leo VII, he continued on the chair of Saint Peter his life of austerity and prayers, putting all his heart into loving and serving the queen of Paradise. But the devil, who is so subtle, who through woman led to sin Adam, David, and Solomon, had not given up damning his soul.
+All dazed, he went back up toward the altar leaning on his cardinals.
 
-On the holy day of the Assumption, our Lord the Pope Leo was celebrating the divine office; he was giving communion to the faithful who, bowing over the Holy Table, raised their heads only to receive the host. Suddenly Pope Leo was troubled: in the face that was raised toward him, he recognized Domitilla, whose eyes burned with a sinful flame. At the moment when the pope placed the host in her mouth, she kissed with her lips, once so loved, the tips of his fingers. This kiss rekindled the ardor of the old love; the pope felt fire running through his veins, the memory of all the pleasures of former times passed through his mind!
+Domitille had not aged. She had kept, by miracle, her beauty and a marvelous youth: she was even more beautiful, now that so many years had glided over her. Her features had become more sinewy and finer; her eyes deeper; her lips more ardent; her hair in which he had drowned his head rolled down her nape its black waves, into which age had not filtered one white ray. His eyes closed, motionless before the altar, Césaire saw Domitille again, such as he had left her, such as he found her again: he had neither the strength, nor the desire to thrust aside the obsession of her beauty. The perfume of her body enveloped him like a smoke of incense; he felt on his nape, on his forehead, in his hair, the caress of her slender fingers; on his hand the burning of her kiss. A longing to turn round, to go to Domitille, to take her in his arms, was invading him, irresistible as sleep... He slowly opened his eyes: above the altar, before the candles, a queen was passing clad in white; a diadem of sapphires set upon her hair of fine gold. She was passing so diaphanous, [p. 72] — no one but Pope Leo saw her, — and so beautiful that her beauty eclipsed all human beauty. The rays of her halo penetrated to the depths of Césaire's pupils, driving away the perverse visions as the sun does the clouds. And the pope began to think that this queen was the queen of heaven: he had great sorrow for his sin and he began to weep.
 
-Quite dazed, he went back up toward the altar, leaning on his cardinals.
+When the Virgin saw that he was weeping, she passed slowly before him again; resting on him her clear eyes; her gaze said to the pope: courage! have trust in my mercy.
 
-Domitilla had not aged. She had kept, as if by miracle, her beauty and a marvelous youth: she was even more beautiful, now that so many years had passed over her. Her features had become more sinewy and finer; her eyes deeper; her lips more ardent; her hair, in which he had once buried his head, rolled their black waves down her neck, where age had not filtered a single white ray. His eyes closed, motionless before the altar, Caesarius was seeing Domitilla again, as he had left her, as he found her again: he had neither the strength nor the desire to push away the obsession of her beauty. The perfume of her body enveloped him like a cloud of incense; he felt on his neck, on his forehead, in his hair, the caress of her slender fingers; on his hand the burning of her kiss. A desire to turn around, to go to Domitilla, to take her in his arms, invaded him, irresistible as sleep... He slowly opened his eyes: above the altar, before the candles, a queen was passing, dressed in white; a diadem of sapphires placed on her hair of fine gold. She was passing so diaphanous -- no one but Pope Leo could see her -- and so beautiful that her beauty eclipsed all human beauty. The rays of her halo penetrated to the depths of Caesarius's eyes, chasing away the perverse visions as the sun chases clouds. And the pope began to think that this queen was the queen of the heavens: he felt great sorrow for his sin and began to weep.
+Our Lord Pope Leo finished the divine office as he could. Then he went back to his palace, commanded his cardinals to leave him alone and sent for one of his most devoted guards. When the soldier had entered, the pope laid his hand on the corner of a wooden table and said:
 
-When the Virgin saw that he was weeping, she slowly passed before him again; fixing her bright eyes on him; her gaze said to the pope: courage! have confidence in my mercy.
-
-Our Lord the Pope Leo finished the divine office as best he could. Then he returned to his palace, commanded his cardinals to leave him alone, and sent for one of his most devoted guards. When the soldier had entered, the pope placed his hand on the corner of a wooden table and said:
-
--- Draw your sword and cut off my hand.
+— Draw your sword and cut off my hand at the wrist.
 
 The soldier recoiled in terror:
 
--- Lord, he said, what are you ordering me?
+— Lord, he said, what do you order me?
 
--- Cut off my hand, the pope repeated imperiously.
+— Cut off my hand at the wrist, the pope repeated imperiously.
 
-Then the guard drew his sword and with one blow he cut off the hand. The hand fell.
+Then the guard drew his sword and with a single stroke, he severed the wrist. The hand fell.
 
-If your hand scandalizes you, cut it off.
+*If thy hand offend thee, cut it off.*
 
-Pope Leo, having had his arm anointed with balm and myrrh, let it be known throughout the city that he could not get up, being ill. The Roman nobles came often to visit him and bring him comfort. The wound had healed; the pope regained his good appearance. But he remained lying in bed. The Romans begged him to get up to celebrate the divine office. But the pope would not hear of it. When it became known in Rome that the pope would no longer sing mass, a threatening murmur ran through the city. They had to ask Pope Leo why he refused to celebrate the divine office.
+Pope Leo, having had his arm anointed with [p. 73] balm and myrrh, let it be known through the city that he could not rise, being ill. The Roman nobles came often to visit him and bring him comfort. The wound had healed over; the pope regained a healthy look. But he remained lying in bed. The Romans begged him to rise to celebrate the divine office. But the pope would hear nothing of it. When it was known in Rome that the pope no longer wished to sing mass, a threatening rumor ran through the city... Pope Leo must be asked why he refused to celebrate the divine office.
 
-Since Our Lord had chosen Peter to be the head of his Church, never had such scandal been seen. In whispers, the word was murmured: "heresy."
+Since our Lord had chosen Peter to be the head of his Church, never had such a scandal been seen. In a whisper the word was murmured: "heresy."
 
-The nobles of Rome decided to assemble. One of them rose and said:
+The nobles of Rome resolved to assemble. One of them rose and said:
 
--- Our Lord Pope Leo, we do not wish to accuse you; but we are greatly astonished that you do not deign to officiate. And we humbly ask you why.
+— Our Lord Pope Leo, we do not wish to accuse you; but we are greatly astonished that you do not deign to officiate. And we ask you humbly why.
 
-The pope did not know what to answer; he was sad in his heart. In a low voice he implored the aid of the sweet Virgin Mary. In heaven, the queen of mercy heard his prayer; she descended to his bed on a sunbeam. She passed above the assembled Romans.
+The pope knows not what to answer; he is sad in his heart. In a low voice he implores the aid of the gentle virgin Mary. In heaven, the queen of mercy hears his prayer; she descends to the bed in a ray of sunlight. She passes above the assembled Romans.
 
-The trembling Pope saw her coming to him. She drew close to his ear and said to him:
+[p. 74] The Pope trembling sees her coming to him. She draws near to his ear and says to him:
 
--- Because you have never ceased to serve me and to honor me; because you have well kept your chastity; because you had your right hand cut off, thus carrying out the order of my son with simplicity; because you have lost your carnal hand, I shall give you the hand of your celestial body.
+— Because you have not ceased to serve me and to honor me; because you have kept your chastity well; because you had your right hand cut off at the wrist thus carrying out my son's command with simplicity; because you have lost your hand of flesh I will give you the hand of your heavenly body.
 
-The pope then brought out from his cloak his arm that he had been hiding there, saw that a hand had grown again at his mutilated wrist, and he knew that this hand was incorruptible.
+The pope then drew out of his mantle his arm which he kept hidden there, saw that a hand had grown again at his mutilated wrist, and he knew that this hand was incorruptible.
 
-He rose, extended from both fingers over the Council a peaceful gesture of blessing; and without a word went to the church of the Lateran to celebrate the divine office.
+He rose, extended with two fingers over the Council a peaceful gesture of blessing; and without a word went to the church of the Lateran to celebrate the divine office.
 
-## The Tower of Armor
+## THE TOWER OF ARMOR
 
-*Louis Gillet*
+### NOTE
 
-NOTE
+[p. 76] NOTE
 
-The following poem is merely the translation of a gwerz in Breton from Cornwall; or rather, since I do not know Breton, it is a prose translation that I have turned into verse. I have made it as exact as I could: I have observed the rhythm and the number of strophes of my text, to the point that I have preserved the last two, which I would no doubt have cut if I had been writing from invention; I have rendered as best I could its rough and savage movement, and preserved, of its idioms, all that I could distinguish in the French version. I have allowed myself only one change in the order of the verses, in the fifth section, whose first strophe is as follows:
+The following poem is only the translation of a *gwerz* in the Breton of Cornouaille; or rather, as I do not know Breton, it is a prose translation of it that I have turned into verse. I have done it as exactly as I could: I have observed the rhythm and the number of the stanzas of my text, to the point that I have respected the last two, which I should no doubt have cut if I had been writing from invention; I have rendered as best I could its rough and wild movement, and preserved, of its idioms, all that I could make out of them in the French version. I have allowed myself only a single change in the order of the lines, in the fifth piece, of which here is the first stanza:
 
-"What did you see, sailor, on the sea? -- A boat without oars and without sails; and at the stern, for pilot, an angel standing with wings spread."
+"What hast thou seen, sailor, upon the sea?
+
+"— A boat without oars and without sails; and at the stern, for pilot, an angel standing with wings outspread."
 
 I thought it better to reserve lines 3 and 4 for the final stroke.
 
-When I wrote this piece, in the first month of a long stay in Brittany, I thought I was dealing with a popular work. I found it following the legend of Saint Budoc, published by Albert Le Grand, of Morlaix, in 1640, in the new edition that the canons of Quimper issued of his great work (The Lives of the Saints of Armorican Brittany, quarto, fifth edition, 1901, page 645). They give it as the "work of an anonymous poet," and extracted it from the Barzaz-Breiz, where it may indeed be read (ninth edition, page 490). I was then ignorant of all the critical work done over the past thirty years on the "macphersonism" of Hersart de la Villemarque: one may read on the composition of these pastiches what Mr. Luzel writes about it (Gwerziou Breiz-Izeil, volume I, page 284), and the little study he devoted to the Barzaz-Breiz (Bouillon, publisher).
+When I wrote this piece, in the first month of a long stay in Brittany, I believed I was dealing with a popular work. I found it following the legend of Saint Budoc, published by Albert Le Grand, of Morlaix, in 1640, in the new edition that the canons of Quimper have given of his great work (*La vie des Saints de la Bretagne Armorique, in* [p. 77] *quarto,* fifth edition, 1901, page 645). They give it there as the "work of an anonymous poet," and have extracted it from the *Barzaz-Breiz,* where it is indeed to be read (ninth edition, page 490). I was then unaware of all the critical work that has been done over the past thirty years on the "macphersonism" of Hersart de la Villemarqué: one may read on the composition of these pastiches what M. Luzel writes of it (*Gwerziou Breiz-Izeil,* volume I, page 284), and the little work he has devoted to the *Barzaz-Breiz* (Bouillon, publisher).
 
-I could not however determine to what extent my Breton original is a forgery, and to what point la Villemarque reworked or fabricated his document from whole cloth. But all this suffices for scientific conscience: for the poem is nonetheless beautiful, and the most diligent of today's Breton scholars, Mr. Anatole Le Braz, told me of all the esteem in which he holds it.
+I could not however determine in what measure my Breton original is a forgery, and to what point la Villemarqué reworked or fabricated his document out of whole cloth. But all this suffices for the scientific conscience: for the poem is beautiful nonetheless, and the most diligent of the Breton scholars of today, M. Anatole Le Braz, has told me all the esteem in which he holds it.
 
-I can only apologize for the liberties I have taken in my verse with prosody: they amount to the neglect of the famous rule "that the singular must not rhyme with the plural." It is an absurd, outdated rule, whose very statement is false, since "matois" rhymes perfectly well with "toits" which is plural, and not with "foi" which is singular, "Brutus" with "vertus" but not with "fetu," etc. None of this prevents me from reproaching myself for these liberties, and without finding my verses less good for departing from this rule, I work with all my heart to conform to it in the verses I write today.
+It remains for me only to excuse myself for the liberties I have taken in my verses with prosody: they come down to the neglect of the famous rule "that the singular must not rhyme with the plural." It is an absurd, outdated rule, and one whose very statement is false, since *matois* rhymes very well with *toits* which is plural, and not with *toi* which is singular, *Brutus* with *vertus* but not with *têtu,* etc. All this does not prevent me from reproaching myself for these licenses, and, without finding verses less good for failing in this rule, from working with all my heart to make the verses I write today conform to it.
 
 December 15, 1902
 
-### Gwerz of Cornwall
+### GWERZ OF CORNOUAILLE
 
-I
+#### I
 
--- Fishermen, if these vague ruins  
+[p. 79] — Fishermen, if these dim ruins  
 Were indeed Armor, has none of you  
 Seen, toward the hour of shadows,  
-Lady Azenor on her knees?
+My lady Azénor on her knees?
 
--- Sir, we have seen her: where leans  
-This black wall lashed by the squall.  
-Black robe, white coif,  
-Pale brow, yet serene air.
+— Sir, we have seen her: where leans  
+That black wall lashed by the squall.  
+Black gown, white *catiole*,  
+Pale brow, and yet a serene air.
 
-II
+#### II
 
-One August day arrives a troop  
-Of envoys of the blood of Tregor.  
-One sees caparisons on the croup  
-Of gray horses harnessed with gold.
+One day in August there arrives a troop  
+Of envoys of the blood of Trégor.  
+One sees housings on the croups  
+Of the gray horses harnessed in gold.
 
-Down comes the man from the watchtower:  
--- Sir, they are there in blue cloaks,  
-A dozen of them, says the lookout;  
-Shall I open? -- Open, by God!
+[p. 80] Down comes the man from the watchtower:  
+— Sire, they are there, of blue mantles  
+A dozen, says the watchman;  
+Must I open? — Open, by heaven!
 
-Have a table set in my great hall  
-For them and for me.  
+Have set up in my high hall  
+A table for them and me.  
 It is from God that guests come:  
-Whoever is king, receive like a king!
+Whoever is king, let him receive as king!
 
--- Lord, our king sends us  
+* * *
+
+— Lord, our king sends us  
 To ask of you a dear treasure:  
-For his son to ravish your joy,  
-Your daughter Lady Azenor.
+For his son to steal away your joy,  
+Your daughter, lady Azénor.
 
--- Ah! Gentlemen, with all my heart. She  
-Is the sight of my eyes.  
-They say he is handsome; my daughter is beautiful;  
-A true couple of kings, gentlemen!
+— Ah! Gentlemen, with all my heart. She,  
+She is the sight of my eyes.  
+They say he is handsome, my daughter is beautiful;  
+A true royal couple, gentlemen!
+
+* * *
 
 The wedding lasted two weeks,  
 The bishop of Ys officiated;  
-Fifteen days the dancing goes on:  
+Fifteen days the dance goes on:  
 Harps, as in Paradise.
 
--- Now will you, my darling,  
-Will you come away with us?  
--- Lord, let my lord command:  
-Where my king lives, to live is sweet.
+[p. 81] — Now will you, my darling,  
+Will you come away to our home?  
+— Lord, let my lord command:  
+Where my king lives, to live is sweet to me.
+
+* * *
 
 When she saw the beautiful girl,  
-The mother-in-law was strangled with rage.  
--- It is finished! The whole family  
-Will coddle that simpleton.
+The mother-in-law choked on it.  
+— It is over! The whole family  
+Will be coddling that fledgling there.
 
-All new, all fair. Well, what of it?  
-These young ones... Woe to the old!  
-New keys are preferred.  
+All that's new is fine. Bah, what can one do?  
+These young things... Woe to the old!  
+New keys, people prefer them.  
 Yet the old ones open better.
 
-Before eight months -- at sea! at mountain!  
-Eight months of love! Oh jealous time! --  
-The old woman said: Is it well, Brittany,  
-To keep the wolf's moon?
+* * *
 
-Fool, will you have no ears  
-If you have no eyes? Daredevil,  
-Dolt! The fox raids your vines,  
+Before eight months — O sea! mountain!  
+Eight months of love! O jealous time! —  
+The old woman says: Is it good, Brittany,  
+To guard the moon from the wolf?
+
+Booby, will you not have ears  
+If you have no eyes? Reckless fool,  
+Dolt! The fox plunders your vines,  
 And your nest lodges the cuckoo.
 
--- Thank you, madam. Ah! done with her.  
-The traitor! The hussy to prison!  
+[p. 82] — Thank you, madam. Ah! done with her.  
+The faithless one! The trollop to prison!  
 Only mothers are faithful.  
-In three days, to the fire with this poison!
+In three days to the fire with this poison!
 
-III
+#### III
 
 When the old king learned the news,  
-He wept -- wept! Poor king:  
--- Old fool! Brainless madman!  
-Woe to me! Woe to me!
+He wept, — wept! poor king:  
+— Rash old man! brainless fool!  
+Woe is me! woe is me!
 
-At the hour when the fishing fleet  
-Returns on serene evenings:  
--- Has my daughter been burned,  
+At the hour when the little fleet comes in  
+Of the fishermen on serene evenings:  
+— Have they burned my daughter,  
 Or does she still live, sailors?
 
--- She is not yet burned,  
+— She is not burned yet,  
 Lord, they burn her tomorrow.  
-In her tower, a resonant captive,  
+In her tower, a resounding captive,  
 We heard her on our way.
 
 She was singing on the peninsula,  
 In the shadow, a melodious bird.  
 She was singing a tranquil air:  
--- Pity on them! Pity, my God!
+— Pity for them! pity, my God!
 
-IV
+#### IV
 
-Azenor goes toward the pyre  
-In a long shift and bare feet.  
-The golden swarm hums around the hives:  
-Such is her beautiful ingenuous hair.
+[p. 83] Azénor goes toward the logs  
+In a long shift and barefoot.  
+The golden swarm vibrates around the hives:  
+Such is her beautiful artless hair.
 
-The crowd rises on tiptoe to see her,  
-One hears them whisper low:  
--- It is a crime, a pregnant woman!  
+The crowd to see her stands on tiptoe,  
+One hears them speaking low to each other:  
+— It is a crime, a woman with child!  
 A great crime to burn her.
 
-The people weep: Ah! Poor father!  
-But the vicious woman, hot on their heels:  
--- It is a pious work, a viper!  
-To crush it with its eggs.
+The people weep: Ah! poor father!  
+But the bitch, hot after them:  
+— It is a pious work, a viper!  
+To crush her with her eggs.
 
-Heave ho! Blowers, ho! Give it your breath!  
-Heave ho! Let us blow, ho! Give us your lungs.  
-Blow, good lads, with full cheeks.  
+* * *
+
+Ho-hey! blowers, ho! some breath!  
+Ho-hey! let us blow, ho! some lungs.  
+Blow, good lads, with full mouths.  
 Let us blow this fire like demons.
 
-I blow in vain, I waste my effort.  
+Blow as I may, I waste my pains.  
 Blow, blow. What ails this fire?  
-It is dry wood, sir, ash wood.  
-What ails this wood, good Lord?
+It is dry wood, sir, it is ash,  
+What ails this wood, good God?
 
--- It is true, not even a spark,  
+[p. 84] — It is true, not even a spark,  
 Says the judge of Goello;  
 This wood, demon, you bewitch it:  
-Ah! You will not burn: to the water!
+Ah! you do not burn: into the water!
 
-V
+#### V
 
--- A canoe on the sea, look:  
-Without mast, without oar, unfortunate!  
-It carries on the wild sea  
+— A boat upon the sea, look:  
+Without mast, without oar, ill-fated!  
+It bears upon the haggard sea  
 A woman and her newborn.
 
-And the mother on this tomb  
+And the mother upon this tomb  
 Suckles him, poor little worm,  
-Hanging, like a dove  
-At the edge of a seashell.
+Suspended, like a dove  
+At the edge of a sea conch.
 
-Listen! She sings. Strange,  
-On the sea her voice resounds:  
--- Sleep, my love! Go, sleep, poor angel!  
-Hush-a-bye, my poor little one.
+Listen! she sings. Strange  
+Upon the sea her voice resounds:  
+— Sleep, my love! go, sleep, poor angel!  
+Go bye-bye, my poor little one.
 
-If only your father could see you so frail!...  
-But your father is lost, poor child.  
-Now her angel, right behind her,  
+Would that your father saw you so frail!...  
+But your father is lost, puny one.  
+Now her angel, upright behind her,  
 Was piloting the skiff with his wings.
 
-VI
+#### VI
 
-Over Armor hovers a terror.  
-At the foot of the walls full of murmur,  
+[p. 85] Over Armor hovers a terror.  
+At the foot of the walls full of clamor  
 The beeches that the harsh shadow fans  
-Are speaking! The old queen is dying.
+Speak! The old queen is dying.
 
--- My son! Hell opens. Ah, torture.  
-God! The dreadful secret was choking me.  
+— My son! hell opens. Ah torture.  
+God! the dreadful secret was stifling me.  
 Idiot, your wife was pure.  
-What have I done, alas! What have I done?
+What have I done, alas! what have I done?
 
 Then like a hideous reptile,  
-Her face, a rough and earthy orb,  
-Spits a double-pointed tongue,  
+Her face, an earthy and brutish orb,  
+Spits out a tongue with double stylet,  
 Which stinging her, she died.
+
+* * *
 
 At once the credulous man runs off.  
 Seven years the sea, from south to north,  
 Wave upon wave, green or blue, undulates  
-Under the ship seeking Azenor.
+Under the ship in quest of Azénor.
 
-In every port, Cyprus, Surat,  
+In all the ports, Cyprus, Surat,  
 Rome, desire of the pilgrim,  
-Sousse, the pirate's lair,  
+Sousse, lair of the pirate,  
 Appeared the sorrowful pilot.
 
-Until he reaches the great island.  
-A child was rigging, sweet face,  
-At the edge of an idyllic shore,  
-With a thread, the shell of a nut.
+[p. 86] Until he lands at the great island.  
+A child was rigging, a sweet little face,  
+At the edge of an idyllic strand,  
+With a thread the shell of a nut.
 
-Blond, blue-eyed -- the eyes of the waves --  
-The eyes of Azenor, one would say:  
-And there, vague tears  
-Spring up in the Breton's soul.
+Fair, with blue eyes, — the eyes of the waves, —  
+The eyes of Azénor, one would say:  
+And lo, vague tears  
+Spring up in the soul of the Breton.
 
--- Your mama, dear child, what does she do?  
--- She is a washerwoman, sir.  
-There is her paddle beating  
-The laundry at the water's edge.
+— Your mama, darling, what does she do?  
+— A washerwoman, sir, is what she is.  
+There is her beetle hammering  
+The wash at the edge of the shingle.
 
--- And your father, child? -- Hush! My father  
+— And your father, child? — Hush! my father  
 Is God. There, it is a secret:  
-The other is dead. But one must be silent,  
-You see: Mama would cry.
+The other is dead. But one must keep quiet,  
+You see: mama would weep.
 
-And the man whose throat was heaving  
-Ran: and the caressing child  
+* * *
+
+And the man whose throat was panting  
+Was running: and the caressing child  
 Had taken the paternal hand,  
-And in their hands their blood boiled.
+And in their hands their blood was boiling.
 
-Mama! Mama! It is he! Look,  
-Papa that we had lost!
+[p. 87] Mama! mama! it is he! look,  
+Papa whom we had lost!  
+— Seafaring folk, glory to God! God keep  
+The father restored to his child!
 
--- People of the sea, glory to God! God keeps  
-The father for his child returned!
+All the way to Armor there escorted them  
+A band of singing angels.  
+— Thus does the Trinity protect  
+The sail of the navigators!
 
-All the way to Armor they were escorted  
-By a band of singing angels.  
--- Thus does the Trinity protect  
-The sail of navigators!
+LOUIS GILLET
 
-Louis Gillet  
 Lesneven, October 1901
+
+*We gave the final approval for printing after corrections for two thousand copies of this seventh cahier on Saturday, December 20, 1902.*
+
+*The Manager:* CHARLES PÉGUY
+
+This cahier was composed and printed at the rate of unionized workers
+
+IMPRIMERIE DE SURESNES (E. PAYEN, director), 9, rue du Pont. — 6888
+
+[p. 89] *Finished printing two thousand copies of this seventh cahier on Tuesday, December 23, 1902*
+
+at the Imprimerie de Suresnes  
+(E. PAYEN, director)  
+9, rue du Pont
+
+*[Fourth page of the cover.]*
+
+*The most beautiful Christmas cahier would be*
+
+**LE ROMAN DE TRISTAN ET ISEUT**
+
+recently restored by M. Joseph Bédier.

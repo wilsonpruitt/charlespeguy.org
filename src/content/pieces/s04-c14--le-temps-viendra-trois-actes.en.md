@@ -5,32 +5,34 @@ lang: en
 title: Le temps viendra, trois actes
 author: romain-rolland
 isAvertissement: false
-wordCount: 21173
+translationDate: "2026-12-27"
+translationNotes: "Sections translated by claude-opus-5-6, 2026-12-27; checked against the French by structure and by sampled pages, not read in full."
+wordCount: 22516
 ---
 
-FOURTEENTH CAHIER OF THE FOURTH SERIES
+## The Time Will Come
 
-THE TIME WILL COME
-THREE ACTS BY
-ROMAIN ROLLAND
+*Romain Rolland*
 
-EDITIONS OF THE CAHIERS
+*We are putting this cahier on sale to the trade; we sell it at three francs*
 
-PARIS
-
-8, rue de la Sorbonne, ground floor
-
-This drama implicates not one European people, but Europe. I dedicate it --- to civilization.
+[p. 3] This drama arraigns, not one European people, but Europe. I dedicate it — *to civilization.*
 
 Romain Rolland
 
 February 1902
 
-The drama that follows was written at the same time as the Dingley of Jerome and Jean Tharaud, thirteenth cahier of the third series. Romain Rolland and the Tharauds worked separately.
+[p. 4] *On the works and labors of Romain Rolland published in the editions of the cahiers prior to the founding of the cahiers and in the first three series of the cahiers, refer to the*
 
-CHARACTERS
+*Sixth cahier of the fourth series, cahier of correspondence, Paris letter,* inventaire des cahiers, *in the form of a catalogue, a cahier of 72 pages, one franc*
 
-LORD CLIFFORD, field marshal, 60 years old.  
+*The drama about to be read was written at the same time as the* Dingley *of Jérôme and Jean Tharaud, thirteenth cahier of the third series. Romain Rolland and the Tharauds worked separately.*
+
+## THE TIME WILL COME
+
+### CHARACTERS
+
+[p. 6] LORD CLIFFORD, field marshal, 60 years old.  
 SIR THOMAS MILES, surgeon-major, 65 years old.  
 GRAHAM, general, 55 years old.  
 SIMPSON, colonel, 55 years old.  
@@ -42,3810 +44,3053 @@ CLODDS, aide-de-camp to Lord Clifford, 25 to 30 years old.
 OWEN, soldier, 20 years old.  
 ALAN, soldier, 20 years old.  
 DEBORA ERASMUS DE WITT, 35 years old.  
-NOEMI DE WITT, 65 years old.  
-MRS. ISABEL SIMPSON, 45 years old.  
-DAVID, son of Debora, 6 years old.  
-ENGLISH SOLDIERS, PRISONERS, WOMEN, BOER CHILDREN
+NOËMI DE WITT, 65 years old.  
+Mrs. ISABEL SIMPSON, 45 years old.  
+DAVID, son of Debora, 6 years old.
 
-The scene, in 1902, at Christburg, in Africa.
+ENGLISH SOLDIERS, PRISONERS, BOER WOMEN AND CHILDREN
 
-ACT I
+*The scene, in 1902, at Christburg, in Africa*
 
-A large room with broad windows. Stout furniture: a massive table and chairs, a walnut bed. The walls, bare. The window-panes, veiled with thick curtains, through which a dozen women peer anxiously, pressed against one another. Debora Erasmus de Witt is surrounded by her servants. One of them carries little David. Old Noemi, seated with her back to the window, holds the open Bible on her knees. They speak in low voices, with sudden outbursts in which one senses terror, hatred, religious exaltation. --- Outside, fifes and drums play a military march.
+## ACT ONE
 
-THE WOMEN, looking out the window
+[p. 7] *A large room with wide windows. Sturdy furniture: massive table and chairs, walnut bed. The walls, bare. The windowpanes, veiled by thick curtains, through which some ten women are anxiously looking, pressed one against another. Debora Erasmus de Witt is surrounded by her servants. One of them carries little David. Old Noëmi, seated, her back turned to the window, holds the Bible open on her knees. They speak in low voices, with sudden outbursts, in which one feels terror, hatred, religious exaltation. — Outside, fifes and drums are playing a military march.*
 
+THE WOMEN, *looking out of the window*  
 There is Sennacherib!
 
---- There are the pagans, the Babylonians!
+— There are the heathen, the Babylonians!
 
---- Listen to their diabolical music!
+— Listen to their diabolical music!
 
---- God has abandoned us! God has withdrawn from us!
+— God has abandoned us! God has withdrawn from us!
 
-DEBORA
+DEBORA  
+No, no! It is a trial. The Lord of hosts visits our city amid thunderbolts and earthquakes. But the multitude of the enemy shall vanish like a vision of the night.
 
-No, no! It is a trial. The Lord of hosts visits our city amidst thunderbolts and earthquakes. But the enemy multitude shall vanish like a vision of the night.
+[p. 8] ONE OF THE WOMEN  
+God has set us up as a mark for his arrows. I am afraid of his anger.
 
-ONE OF THE WOMEN
-
-God has made us the target of his arrows. I fear his wrath.
-
-OLD NOEMI
-
+OLD NOËMI  
 "Fear not, O Jacob my servant, be not afraid, O Israel. For I am with you." The miracle will come.
 
-A moment of silence.
+*A moment of silence.*
 
-THE WOMEN, looking
+THE WOMEN, *looking*  
+Look at these conquerors! They look like beggars, gaunt and ragged. They can scarcely stand upright.
 
-Look at these conquerors! They look like beggars, gaunt and ragged. They can barely stand.
+— And that one, who is yellow, fat and trembling, like Agag, king of Amalek! He is leaning on his rifle. He is shivering with fever.
 
---- And that one, yellow, fat, and trembling, like Agag, king of Amalek! He leans on his rifle. He shivers with fever.
+— Another who will not see his country again.
 
---- Another who will never see his country again.
+— Die, dog, may the plague devour you!
 
---- Die, dog, may the plague devour you!
-
-LITTLE DAVID
-
+LITTLE DAVID  
 I want to see.
 
-DEBORA, seizing her son from the servant's arms and pressing his face against the window-pane
-
+DEBORA, *seizing her son from the servant's arms, and pressing his face against the windowpane*  
 Look at those who killed your father!
 
-THE SERVANT
-
+THE SERVANT  
 Say: may they die!
 
-DAVID
-
+DAVID  
 Die!
 
-OLD NOEMI
+[p. 9] OLD NOËMI  
+"They shall be eaten by worms like a garment: they shall be consumed by rot, like wool."
 
-"They shall be eaten by worms like a garment; they shall be consumed by rot, like wool."
+A WOMAN  
+Death has hold of them already.
 
-A WOMAN
+DEBORA  
+And it is before this hospital, these corpses dragging themselves along, that our people fled! Why did they abandon the city, without defending it?
 
-Death already holds them.
+NOËMI  
+They did not flee. They are letting them heap themselves up in the pit. Afterward, they will surround them. They will light the fire at the four corners of the city, and everything will be burned!
 
-DEBORA
-
-And it is before this hospital, these dragging corpses, that our people have fled! Why did they abandon the city without defending it?
-
-NOEMI
-
-They have not fled. They are letting them pile into the ditch. Afterward, they will surround them. They will light fires at the four corners of the city, and everything will be burned!
-
-DAVID
-
+DAVID  
 And us?
 
-DEBORA
+DEBORA  
+Us too, if it must be. Are you afraid?
 
-Us too, if need be. Are you afraid?
+DAVID, *striking the windowpane with his fist*  
+No! *He is taken away from the window. He struggles.* I want to be burned!
 
-DAVID, striking the window with his fist
-
-No! They pull him from the window. He struggles. I want to be burned!
-
-DEBORA
-
+DEBORA  
 Let me die like Samson with the Philistines!
 
-THE WOMEN
-
+THE WOMEN  
 Let me die too!
 
-Roll of drums.
+*Roll of drums.*
 
-THE WOMEN
-
+[p. 10] THE WOMEN  
 What are they doing?
 
---- They are forming a circle around the square.
+— They are forming a circle around the square.
 
---- They are lowering our flag! They are going to hoist theirs.
+— They are lowering our flag! They are going to hoist theirs.
 
-DEBORA
+DEBORA  
+That shall not be. God, grant that it may not be!
 
-That shall not be. God, let it not be!
+NOËMI, *rising*  
+The miracle! I feel it...
 
-NOEMI, standing
+DEBORA  
+Let us pray. *They all kneel.* We wait for you, Lord! My soul calls to you in the night!...
 
-The miracle! I feel it.
+A WOMAN  
+The poor man shall not be deceived in his hope!
 
-DEBORA
-
-Let us pray. They all kneel. We await you, Lord! My soul calls to you in the night!
-
-A WOMAN
-
-The poor man shall not be cheated of his hope!
-
-ANOTHER WOMAN
-
+ANOTHER WOMAN  
 It is the Lord who wounds, and it is he who heals!
 
-DEBORA
+DEBORA  
+Crush your enemies! Wipe them from the earth! Strike!...
 
-Crush your enemies! Wipe them from the earth! Strike!
+*They fall silent, quivering, some with their hands joined and raised, the others lying full length upon the ground. — Debora, her arms crossed tight upon her breast, quite upright, her eyes straight before her, staring at God.*
 
-They fall silent, trembling --- some with hands clasped and raised, others prostrate with their whole bodies on the ground. Debora, arms crossed tight against her chest, standing straight, eyes fixed straight ahead, gazing at God. In the middle of the silence, God Save the King rises from outside. They look at one another --- some with despair, others with dejection, the child with stupefaction. Old Noemi's face trembles. Debora has closed her eyes; tears run down her cheeks.
+*Amid the silence, there rises outside the* God save the king. *— They look at one another, some with despair, the others with dejection, the child with stupefaction. Old Noëmi's face trembles. Debora has closed her eyes; tears run down her cheeks.*
 
-ONE OF THE WOMEN approaches the window timidly and looks
-
+[p. 11] A WOMAN *timidly approaches the window and looks*  
 The flag is flying!
 
-OLD NOEMI, whom her servants help to rise
-
+OLD NOËMI, *whom her servants help to rise*  
 It will be for later.
 
-They rise with discouragement.
+*They rise, disheartened.*
 
-What are you waiting for, O God?
+A WOMAN  
+What are you waiting for, then, O God?
 
-DEBORA
-
+DEBORA  
 For us to act for him!
 
-She rises, indomitable.
+*She rises, indomitable.*
 
-A SERVANT, entering, frightened
-
+A SERVANT, *entering, frightened*  
 Their general! He is coming into the courtyard.
 
-DEBORA
-
+DEBORA  
 Let me not see him!
 
-NOEMI
-
+NOËMI  
 Take me away!
 
-They disappear in silence. Lord Clifford enters, followed by Doctor Sir Thomas Miles and the soldier Owen.
+*They disappear in silence.*
 
-MILES, casting a glance around the room from the threshold
+*Lord Clifford enters, followed by Doctor Sir Thomas Miles and the soldier Owen.*
 
-No one.
+MILES, *casting, from the threshold, a glance around the room*  
+Nobody.
 
-CLIFFORD
+CLIFFORD  
+The door is closing again. They have just disappeared.
 
-The door closes. They have just disappeared.
+[p. 12] MILES  
+As I crossed the courtyard, I saw their silhouettes at that window. They were spying on us.
 
-MILES
+CLIFFORD  
+They are always spying on us. At this very moment, behind the walls, the doors... *He sits down. To Owen:* Ask for Madame Erasmus de Witt. Say that Lord Clifford desires to have the honor of speaking to her.
 
-Crossing the courtyard, I saw their silhouettes at this window. They were spying on us.
+*Owen goes out.*
 
-CLIFFORD
-
-They are always spying on us. Even now, behind the walls, the doors... He sits. To Owen: Ask Madam Erasmus de Witt to come. Tell her that Lord Clifford wishes the honor of speaking with her.
-
-Owen exits.
-
-MILES, sitting
-
+MILES, *sitting down*  
 Well, here we are at last in this famous capital!
 
-CLIFFORD
+CLIFFORD  
+A fine capital! Farms, sheds. Nobody in the streets, but surly dogs, scrawny hens, a few rogues, Jews who shout: "Long live England!" to have the right to rob us; and behind the windowpanes, those wan faces of women, and those looks full of hatred. Nobody resists. Not a hint of defense. An elusive enemy who is always drawing farther away...
 
-Fine capital! Farms, sheds. No one in the streets but snarling dogs, scrawny chickens, a few rogues, Jews who cry "Long live England!" in order to have the right to rob us; and behind the windows, those pale women's faces, and those hateful stares. No one resists. Not a suspicion of defense. An elusive enemy who always withdraws.
+MILES  
+Fighter that you are! You dream of nothing but wounds and bruises. For want of enemies, we have enough to do with this murderous nature, and these spaces, which seem to recede as one advances.
 
-MILES
-
-Quarrelsome! You dream only of bruises and blows. Lacking enemies, we have enough to deal with in this murderous nature, and these spaces that seem to recede as fast as one advances.
-
-CLIFFORD
-
+[p. 13] CLIFFORD  
 Fortunately! If there were not the pleasure of difficulty overcome!...
 
-MILES
+MILES  
+You do not seem enthusiastic about your victory.
 
-You do not look enthusiastic about your conquest.
+CLIFFORD  
+I am ashamed, my dear fellow. All this gigantic force, to dispossess a few farmers of their fields! There is no honor in being the strongest. The pleasure is in vanquishing an adversary of one's own rank and one's own mettle. When will it be finished?
 
-CLIFFORD
+MILES  
+Bah! it is always so. If the strong did not eat the weak, there would be no civilization.
 
-I am ashamed, my dear fellow. All this gigantic force, to dispossess a few farmers of their fields! There is no honor in being the strongest. The pleasure is in conquering an adversary of one's own rank and temper. When will this be over?
-
-MILES
-
-Bah! It is always thus. If the strong did not eat the weak, there would be no civilization.
-
-CLIFFORD
-
+CLIFFORD  
 That is quite possible.
 
-He yawns.
+*He yawns.*
 
-MILES
+MILES  
+This big empty house is dismal. Let us invite our comrades to come and have a housewarming. Would you like me to go and tell them so?
 
-This great empty house is dreary. Let us invite our comrades to come and warm the hearth. Shall I go tell them?
+[p. 14] CLIFFORD  
+That's it, Miles, do so. It will be more fitting.
 
-CLIFFORD
+*Miles goes out.*
 
-Do so, Miles, do so. It will be more proper.
+OWEN, *coming back in*  
+Marshal, Madame de Witt is coming.
 
-Miles exits.
-
-OWEN, returning
-
-Marshal, Madam de Witt will come.
-
-CLIFFORD
-
+CLIFFORD  
 What a face you have, Owen!
 
-OWEN
+OWEN  
+Ah! Marshal, they were, all the women, standing in the kitchen, leaning against the walls all around, and in the middle Madame de Witt, with the old lady, seated in the fireplace without a fire. They did not move, they did not speak, and they looked at me.
 
-Ah, marshal, they were there, all the women, standing in the kitchen, pressed against the walls all around, and in the middle Madam de Witt, with the old lady, sitting in the hearth without a fire. They did not move, they did not speak, and they stared at me.
-
-CLIFFORD
-
+CLIFFORD  
 Well, Owen, do women frighten you now?
 
-OWEN
+OWEN  
+It is not fright; but it hurts to see how one is hated.
 
-It is not fear; but it hurts to see how much one is hated.
-
-CLIFFORD
-
+CLIFFORD  
 You are not used to that yet?
 
-OWEN
+OWEN  
+No, Marshal, I cannot get used to it.
 
-No, marshal, I cannot get used to it.
+[p. 15] CLIFFORD  
+You will get used to it, my boy. You will see a good deal worse.
 
-CLIFFORD
+OWEN  
+When people do not agree, I understand their boxing; but why bear a grudge afterward? — If they think we are here for our pleasure!...
 
-You will get used to it, my boy. You will see much worse.
+*The door opens. Debora appears, with her child. She stops, motionless.*
 
-OWEN
+CLIFFORD, *introducing himself gravely*  
+Lord Clifford, commander-in-chief of H. B. M. *He bows. — Debora does not move.* I was anxious, madame, to apologize for the necessity I am under of taking up lodging in your house. However painful the sight of me must be to you, I wished to assure you myself of my respect for the widow of the gentleman who was my chivalrous adversary. It is out of consideration for him that I have chosen your house, in order to show you that I hold it an honor to be received here, and also the better to preserve it from the risks always to be feared in war. But I desire to lessen, as much as may be, the inconvenience of my presence. This large room and the adjoining antechamber will serve for my personal use and for that of the offices of my staff. All the rest is reserved for you.
 
-When people disagree, I understand them boxing; but why bear grudges afterward? --- If they think we are here for our pleasure!
+DEBORA  
+You dispose of what does not belong to you. [p. 16] This house is mine; force makes you master of it, but it gives you no right. I accept nothing from it.
 
-The door opens. Debora appears, with her child. She stops, motionless.
+CLIFFORD  
+You are mistaken. I do not ask you to accept from me what is your own property; I ask you to grant me hospitality in it.
 
-CLIFFORD, presenting himself gravely
+DEBORA  
+You know very well that I cannot refuse. Do without my permission, then.
 
-Lord Clifford, commander-in-chief of His Britannic Majesty. He bows. Debora does not move. I wished, madam, to excuse myself for the necessity I am under of taking lodging in your house. Painful as my presence must be to you, I wanted to assure you myself of my respect for the widow of the gentleman who was my chivalrous adversary. It is in consideration of him that I chose your house, to show that I hold it an honor to be received here, and also to better preserve it from the risks that war always threatens. But I wish to diminish, as much as possible, the inconvenience of my presence. This large room and the adjoining antechamber will serve for my personal use and that of my staff's offices. All the rest is reserved for you.
+CLIFFORD  
+Madame, though I had at my disposal all the force in the world, it could not dispense me from courtesy. Your city belongs to me; but here I shall never regard myself as anything but your guest.
 
-DEBORA
+DEBORA  
+I despise words. I judge acts. I hate you.
 
-You dispose of what does not belong to you. This house is mine; force makes you its master, but it gives you no right. I accept nothing from it.
+CLIFFORD  
+I do not ask you to distinguish, in me, the man from the task he is accomplishing. My dignity forbids me to cast off the responsibility for my acts. I accept your hatred. The mourning that covers you gives you only too many reasons to detest me. I bow before your grief, with [p. 17] a deep compassion for the misfortunes that I have, in spite of myself, brought.
 
-CLIFFORD
+DEBORA  
+What is your compassion to me? If it were to be done again, you would do it again.
 
-You are mistaken. I do not ask you to accept from me what is your own property; I ask you to grant me hospitality here.
+CLIFFORD  
+Yes. *Since the beginning of the scene he has been looking attentively at little David.* Your child? *Debora nods yes. — Clifford bends toward the child, who hides.* Stay, little one, do not run away.
 
-DEBORA
-
-You know very well that I cannot refuse. Do without my permission.
-
-CLIFFORD
-
-Madam, even if I had all the force in the world at my disposal, it would not dispense me from courtesy. Your city belongs to me; but here I shall never regard myself as anything but your guest.
-
-DEBORA
-
-I despise words. I judge actions. I hate you.
-
-CLIFFORD
-
-I do not ask you to distinguish, in me, the man from the task he performs. My dignity forbids me to disclaim responsibility for my actions. I accept your hatred. The mourning you wear gives you only too many reasons to detest me. I bow before your grief, with a profound compassion for the misfortunes I have brought despite myself.
-
-DEBORA
-
-What do I care for your compassion? If it were to be done again, you would do it again.
-
-CLIFFORD
-
-Yes. Since the beginning of the scene he has been watching little David attentively. Your child? Debora nods. Clifford leans toward the child, who hides. Stay, little one, do not run away.
-
-DAVID, showing his face from his mother's skirts
-
+DAVID, *bringing his face out of his mother's skirts*  
 I am not running away.
 
-CLIFFORD looks at him attentively
+CLIFFORD *looks at him attentively*  
+He is like... my little boy.
 
-He looks like my little boy.
+*He passes his hand over his forehead.*
 
-He passes his hand over his forehead.
-
-DEBORA
-
+DEBORA  
 You have a child? May God take him from you!
 
-CLIFFORD
+CLIFFORD  
+Madame!... *After a short silence.* He has listened to you only too well.
 
-Madam!... After a brief silence. He has listened to you only too well.
+DEBORA  
+Forgive me. — How old was he?
 
-DEBORA
+CLIFFORD  
+Eight years old. — And this one?
 
-Forgive me. --- How old was he?
+[p. 18] DEBORA  
+Six years old.
 
-CLIFFORD
+CLIFFORD  
+He is stronger than mine.
 
-Eight. --- And this one?
-
-DEBORA
-
-Six.
-
-CLIFFORD
-
-He is sturdier than mine was.
-
-DEBORA
-
+DEBORA  
 When did you lose him?
 
-CLIFFORD
-
+CLIFFORD  
 Three weeks ago.
 
-DEBORA
+DEBORA  
+Here? *Clifford nods yes.* Is his mother still living?
 
-Here? Clifford nods. Does his mother still live?
-
-CLIFFORD
-
+CLIFFORD  
 She died with him.
 
-DEBORA moves her lips, seems full of pity and ready to express it; then she catches herself
-
+DEBORA *moves her lips, seems full of pity, and ready to express it; then she checks herself*  
 God is just. God is just.
 
-CLIFFORD
+CLIFFORD  
+You are more cruel than we are, madame. *She is silent.* Have you other sons?
 
-You are more cruel than we are, madam.
+DEBORA  
+Two others, older, twelve and fourteen years old.
 
-She is silent. Have you other sons?
-
-DEBORA
-
-Two others, older, twelve and fourteen.
-
-CLIFFORD
-
+CLIFFORD  
 Where are they?
 
-DEBORA
-
+[p. 19] DEBORA  
 They are fighting against you.
 
-DAVID
+DAVID  
+I shall fight too!
 
-I will fight too!
-
-CLIFFORD
-
+CLIFFORD  
 You still have some happiness.
 
-DEBORA
+DEBORA  
+Or some mourning for the future. — I do not complain. I have made the sacrifice of their lives and of mine. But we shall have yours.
 
-Or mourning for the future. --- I do not complain. I have made the sacrifice of their lives and my own. But we will have yours.
+CLIFFORD  
+Since you hate us so much, why did you stay? why did you not follow the men?
 
-CLIFFORD
+DEBORA  
+We should have hampered them. We should have had to eat their bread. Here, it is yours that we eat. It is for you that we are a hindrance.
 
-Since you hate us so, why did you stay? Why did you not follow the men?
+CLIFFORD  
+And if we ill-treated you?
 
-DEBORA
+DEBORA  
+So much the better! We shall make you act against humanity. [p. 20] We shall dishonor you. Persecute us!
 
-We would have hindered them. We would have had to eat their bread. Here, it is yours we eat. It is for you that we are a burden.
+*She goes out.*
 
-CLIFFORD
+*Clifford remains with his eyes fixed on the door that has just closed, shrugs his shoulders, and sighs.*
 
-And if we mistreated you?
+*Miles comes back in.*
 
-DEBORA
+MILES  
+It is settled; they are following me. — Well, have you seen the lady? Is she beautiful, as they say? Did she play you a tragedy? — What is the matter with you?
 
-So much the better! We shall make you act against humanity. We shall dishonor you. Persecute us!
-
-She exits.
-
-Clifford remains with his eyes fixed on the door that has just closed, shrugs his shoulders, and sighs. Miles returns.
-
-MILES
-
-It is agreed; they are following me. --- Well, have you seen the lady? Is she beautiful, as they say? Did she play the tragedy for you? --- What is the matter?
-
-CLIFFORD
-
+CLIFFORD  
 Nothing.
 
-MILES
+MILES  
+Cheer up, my friend, put on a less careworn face. Our friends are about to come. You know what influence a leader's features have on all those around him.
 
-Cheer up, my friend, put on a less worried face. Our friends are coming. You know what influence a chief's features have on all those around him.
+CLIFFORD, *curtly*  
+I know my duty, I thank you.
 
-CLIFFORD, curtly
+MILES  
+What has happened, then, since I left you?
 
-I know my duty, thank you.
+CLIFFORD  
+You see, doctor, I have never deluded myself about the lie of this civilization, which arrogates to itself the right to despoil of their homelands the so-called [p. 21] inferior races. But never has this lie been more grossly displayed than in this campaign, where the adversary is an old European race, equal or superior to its conqueror.
 
-MILES
+MILES  
+Oh! superior, you are fond of a joke?
 
-What has happened since I left you?
+CLIFFORD  
+I am not joking. What moral grandeur in that woman whom I have just seen! And what sadness to think that we are reducing to despair beings whom we, better than anyone, are made to appreciate! Owen was saying it just now: there are moments when the hatred of others is unbearable.
 
-CLIFFORD
+MILES  
+Others! If one had to concern oneself with what others think! You hardly cared about it in the old days; you followed your idea, and you were right.
 
-You see, doctor, I have never deceived myself about the lie of this civilization, which arrogates the right to strip so-called inferior races of their homelands. But never has this lie been displayed more grossly than in this campaign, where the adversary is an old European race, equal or superior to its conqueror.
+CLIFFORD  
+I have loved war, yes, I have loved it greatly; it was a great happiness for me, when I was younger. But in our time, Miles, and at our age, a man who reflects cannot but feel what there is of the archaic in war; and one is a little ashamed to have a hand in it.
 
-MILES
+[p. 22] MILES, *who, while he is speaking, has taken his hand and is feeling his pulse*  
+Yes, all that, I know it: it is the sentimentalism of the time. Of course, it would be better for all to live as brothers. — You know very well what one must think of it. So many men, so many enemies. The law of nature is extermination. I am no more the dupe than you are of the word progress, and I do not like the lies of these Bible readers, who try to delude themselves about the work we are accomplishing. But so it is: what is the good of arguing? — You know it as I do, my old friend. In ordinary times, you are no more sentimental than I am. The individual or the people in which these tendencies to mawkishness appear is simply an individual or a people showing symptoms of physical and moral weakening: fever, phthisis, senility, diminution of life. — And to speak frankly, at bottom, would you like me to tell you what is the matter with you: you are tired, that is all.
 
-Oh! Superior --- you like to joke?
-
-CLIFFORD
-
-I am not joking. What moral grandeur in this woman I have just seen! And what sadness to think that we are driving to despair beings whom, better than anyone, we are made to appreciate! Owen said it just now: there are moments when the hatred of others is unbearable.
-
-MILES
-
-The others! If one had to concern oneself with what others think! You never used to care; you followed your own idea, and you were right.
-
-CLIFFORD
-
-I loved war, yes, I loved it greatly; it was a great happiness for me, when I was younger. But in our time, Miles, and at our age, a thinking man cannot help feeling how archaic war is; and one is a little ashamed to take part in it.
-
-MILES, who, while he speaks, has taken his hand and feels his pulse
-
-Yes, all that, I know: it is the sentimentalism of the age. Of course, it would be better to live as brothers. --- You know well what to think of it. As many men, as many enemies. The law of nature is extermination. I am no more taken in than you by the word progress, and I do not like the lies of those Bible-readers who try to delude themselves about the work we are accomplishing. But that is how it is: what is the use of arguing? --- You know it as well as I do, my old friend. In ordinary times, you are no more sentimental than I am. The individual or the people that manifests these tendencies toward sentimentality is simply an individual or a people showing symptoms of physical and moral weakening: fever, consumption, senility, diminished vitality. --- And to speak frankly, at bottom, shall I tell you what is the matter with you: you are tired, that is all.
-
-CLIFFORD
-
+CLIFFORD  
 That is true, I am exhausted in body and soul.
 
-MILES
+MILES  
+That enteritis of last month gnawed you to the marrow. You still have a little fever at this moment.
 
-That enteritis last month gnawed you to the marrow. You still have a bit of fever right now.
+[p. 23] CLIFFORD  
+I have had the fever constantly since... since those events...
 
-CLIFFORD
+MILES  
+Yes, yes, do not think of them. — Ah! it is a terrible climate, and you were badly stricken. A less robust constitution would not have withstood it. But we have got the better of it; it is no longer anything but a matter of days.
 
-I have always had fever since... since those events...
+CLIFFORD  
+I am quite worn out. I no longer take an interest in what I do. I sometimes have a longing to leave.
 
-MILES
+MILES  
+Leave? For where?
 
-Yes, yes, do not think about it. --- Ah, it is a terrible climate, and you were badly hit. A less robust constitution would not have withstood it. But we have pulled through; it is now only a matter of days.
-
-CLIFFORD
-
-I am quite worn out. I no longer take interest in what I am doing. Sometimes I feel like leaving.
-
-MILES
-
-Leaving? Where?
-
-CLIFFORD
-
+CLIFFORD  
 For England.
 
-MILES
+MILES  
+You are not thinking of it.
 
-You cannot be serious.
+CLIFFORD  
+I am thinking of it a great deal, on the contrary.
 
-CLIFFORD
+MILES  
+What madness! — Reflect...
 
-On the contrary, I think of it a great deal.
+CLIFFORD  
+Let us not argue. I do not tell you that I [p. 24] shall do it; but if I wished to do it, your arguments would be useless. I decide alone, by myself.
 
-MILES
+MILES  
+Good. — You would hand in your resignation?
 
-What folly! --- Think...
-
-CLIFFORD
-
-Let us not argue. I am not telling you I will do it; but if I wanted to, your arguments would be useless. I decide alone, by myself.
-
-MILES
-
-Very well. --- You would resign?
-
-CLIFFORD
-
+CLIFFORD  
 Perhaps.
 
-MILES
+MILES  
+Who would replace you? — Ah! Graham, naturally.
 
-Who would replace you? --- Ah! Graham, naturally.
+CLIFFORD  
+Graham? He is incapable of directing an army.
 
-CLIFFORD
+MILES  
+He has just won a rather pretty battle at Bethlehem.
 
-Graham? He is incapable of leading an army.
+CLIFFORD  
+A cavalry charge. He is a swashbuckler; he is not a commander of an army.
 
-MILES
-
-He has just won a rather handsome battle at Bethlehem.
-
-CLIFFORD
-
-A cavalry charge. He is a slasher; he is not an army commander.
-
-MILES
-
+MILES  
 He has a strong party behind him.
 
-CLIFFORD
+CLIFFORD  
+I know. He would be very glad to supplant me. But that, never, never, Miles! — He never stops criticizing the moderation that I try to bring to the necessities of war. With him, it would be an [p. 25] implacable policy. I shall not yield the place to him. I cannot, I ought not.
 
-I know. He would be very glad to supplant me. But that, never, never, Miles! --- He never stops criticizing the moderation I try to bring to the necessities of war. With him, it would be an implacable policy. I will not yield my place to him. I cannot, I must not.
+MILES  
+Bravo! One ought never to leave one's post, even if one believes it a bad one. One can always do some good in it, and in any case one prevents another from doing more harm in it.
 
-MILES
+CLIFFORD  
+Graham! I should have worked for Graham! And it is you, Miles, my best friend, it is you who come and speak to me of that! *There is a knock at the door.* Come in! *Enter two young officers.* Clodds, Lawrence, good day. Well, have you been through the city?
 
-Bravo! One must never leave one's post, even if one thinks it a bad one. One can always do some good there, and one prevents in any case another from doing more harm.
+LAWRENCE  
+Marshal, we have seen the principal districts. One meets nobody. Everything is closed; the doors are bolted; the shutters are shut. One would say that everything is dead. When one breaks down a door, one finds inside women, old men, children, seated in the darkness, without speaking.
 
-CLIFFORD
+CLODDS  
+This silence is crushing. One feels like making them cry out.
 
-Graham! I would have worked for Graham! And it is you, Miles, my best friend, it is you who come to speak to me of this! There is a knock at the door. Come in!
+CLIFFORD  
+You did not expect them to give us a warm welcome?
 
-Two young officers enter. Clodds, Lawrence, good day. Well, have you toured the city?
+[p. 26] LAWRENCE  
+No, marshal; but they might understand that we are not their enemies, that we come for their good.
 
-LAWRENCE
+CLIFFORD *looks at them, shrugs his shoulders, and says with cold irony*  
+What would you have? One must get used to good intentions never being understood. — Let us go on in spite of everything doing what we want to do, and let us try to reassure them. — Clodds, have you drawn up that proclamation I dictated to you?
 
-Marshal, we have seen the main quarters. One meets no one. Everything is closed; the doors are bolted; the shutters are shut. It is as if everything were dead. When one breaks down a door, one finds inside women, old men, children, sitting in the dark, without speaking.
-
-CLODDS
-
-This silence is crushing. One wants to make them cry out.
-
-CLIFFORD
-
-You did not expect them to celebrate us?
-
-LAWRENCE
-
-No, marshal; but they could understand that we are not their enemies, that we come for their good.
-
-CLIFFORD looks at them, shrugs his shoulders, and says with cold irony
-
-What can you expect? One must accept that good intentions are never understood. --- Let us continue despite everything to do what we mean to do, and let us try to reassure them. --- Clodds, have you drafted that proclamation I dictated to you?
-
-CLODDS
-
+CLODDS  
 Yes, marshal.
 
-CLIFFORD
+CLIFFORD  
+Let us see.
 
-Let me see.
+CLODDS, *reading*  
+"*Proclamation to the inhabitants of the S. A. Republic. — Whereas the forces of H. M. the King which are under my command have entered the territory of the S. A. Republic, and whereas false and malicious rumors are being spread abroad as to the treatment which the inhabitants may expect from H. M., I, George Lindsey, Baron Clifford of Herat, K. P., G. C. B., G. C. S., I. G. C., L. E., V. C., commander-in-chief of the forces of H. M.* [p. 27] *in the S. A. Republic, do hereby make known the following:*
 
-CLODDS, reading
+"*I. — Personal safety and immunity from all vexation are guaranteed to the non-combatant population...*"
 
-"Proclamation to the inhabitants of the Republic of S. A. --- Whereas the forces of His Majesty the King under my command have entered the territory of the Republic of S. A., and whereas false and malicious rumors are being spread abroad concerning the treatment the inhabitants may expect from His Majesty, I, George Lindsey, Baron Clifford of Heraet, K.P., G.C.B., G.S.I., G.N.O.P.E.R., V.C., commander-in-chief of His Majesty's forces in the Republic of S. A., hereby make known the following:
+*General Graham enters without knocking.*
 
-"I. --- Personal safety and immunity from all vexation are guaranteed to the non-combatant population..."
+MILES, *turning round*  
+Graham...
 
-General Graham enters without knocking.
+GRAHAM  
+Pardon me if I interrupt you. Grave news. I hear the last words of your reading. Indulgence is out of place. — Communications with the coast are interrupted; the telegraph wires are cut, the railways stopped. If we do not look to it, it is not we who shall have taken the town, it is the town that will have taken us. We shall be blockaded here. The enemy is in the vicinity, and informed of all our movements. — That is not all: the 5th company of the Irish Fusiliers, quartered in the Town Hall, has found in the cellars barrels of powder which had been placed there with the evident intention of blowing up the building. — That is not all...
 
-MILES, turning
+CLIFFORD  
+I do not know how you do it, Graham: bad news springs up beneath your feet.
 
-Graham.
+[p. 28] GRAHAM  
+It is no doubt that I reap what others have sown. — I continue: A ruffian has just insulted the flag and attempted to murder a soldier. I have every reason to believe that it is he whom the enemy had charged with blowing up the Town Hall. See him, judge him. If the town is not bowed down under terror, revolt will break out on all sides.
 
-GRAHAM
+CLIFFORD  
+So you are very eager, sir, to make martyrs? — *He shrugs his shoulder.* Have the man brought in.
 
-Forgive me for interrupting. Grave news. I hear the last words of your reading. Indulgence is not in order. --- Communications are interrupted with the coast; the telegraph wires are cut, the railways stopped. If we do not take care, it will not be we who have taken the city, but the city that has taken us. We shall be blockaded here. The enemy is in the vicinity and informed of all our movements. --- That is not all: the 5th company of Irish Fusiliers, installed at the Town Hall, has found in the cellars barrels of powder placed there with the obvious intention of blowing up the building. --- That is not all.
+*Enter Sir Lewis-Brown.*
 
-CLIFFORD
+LEWIS-BROWN  
+Hurrah, marshal! Hurrah! gentlemen!...
 
-I do not know how you do it, Graham: bad news springs up wherever you tread.
+MILES  
+What is it, Sir Lewis? So you have no bad news to bring us, you?
 
-GRAHAM
+LEWIS-BROWN  
+Bad news? Excellent news, on the contrary. — Allow me to sit down. I am exhausted! — Everything is going as well as can be.
 
-No doubt because I reap what others have sown. --- I continue: A scoundrel has just insulted the flag and attempted to assassinate a soldier. I have every reason to believe it was he whom the enemy had charged with blowing up the Town Hall. See him, judge him. If the city is not bowed under terror, revolt will break out on all sides.
+MILES  
+The general was telling us this very moment that a conspiracy...
 
-CLIFFORD
+[p. 29] LEWIS-BROWN  
+They can do what they like now. We arrived in time.
 
-You are very eager, sir, to make martyrs? He shrugs his shoulder. Have the man brought in.
-
-Enter Sir Lewis-Brown.
-
-LEWIS-BROWN
-
-Hurrah, marshal! Hurrah, gentlemen!...
-
-MILES
-
-What is it, Sir Lewis? Have you no bad news to bring us, you?
-
-LEWIS-BROWN
-
-Bad news? Excellent, on the contrary. --- Allow me to sit down. I am exhausted! --- Everything is going splendidly.
-
-MILES
-
-The general was just telling us of a conspiracy...
-
-LEWIS-BROWN
-
-They can do whatever they like now. We arrived just in time.
-
-CLODDS
-
+CLODDS  
 Where?
 
-LEWIS-BROWN
+LEWIS-BROWN  
+At the mines. Ah! it was a near thing. When I arrived at the Guld-Fontein shafts with the detachment you had entrusted to me, we found everything, everything ready for the destruction of the mine. But thank God, the bandits had not dared. They were still hesitating. Everything is intact; not one machine is damaged. It is an unhoped-for result of the army's magnificent march. I did not dare to dream of it. I have placed a cordon of sentries all round the entrance, and I have come in haste to telegraph the news to our shareholders. What joy for the nation! What pride for us! — Where is the telegraph?
 
-At the mines. Ah, it was a close thing! When I arrived at the Guld-Fontein shafts with the detachment you had entrusted to me, we found everything ready for the mine's destruction. But thank God, the bandits had not dared. They were still hesitating. Everything is intact; not a machine is damaged. It is an unhoped-for result of the army's magnificent march. I did not dare dream of it. I have placed a cordon of sentries all around the entrance, and I rush to telegraph the news to our shareholders. What joy for the nation! What pride for us! --- Where is the telegraph?
-
-CLODDS
-
+CLODDS  
 The telegraph is cut.
 
-LEWIS-BROWN
+LEWIS-BROWN  
+By God! — We must send an express messenger. — Marshal....
 
-By God! --- An express must be sent. --- Marshal!...
-
-CLIFFORD, turning his back to Lewis-Brown
-
+CLIFFORD, *turning his back on Lewis-Brown*  
 See to that, Clodds.
 
-LEWIS-BROWN, distributing effusive handshakes right and left, which the others accept without warmth
-
+[p. 30] LEWIS-BROWN, *effusively distributing, to right and left, handshakes, which the others accept without cordiality*  
 Thank you, gentlemen, thank you!
 
-He exits with Clodds, who returns at once. They fall silent and avoid looking at each other. Clifford chews his mustache; Miles gives a little ironic laugh; and Graham suppresses a violent gesture, looking at the door through which Lewis has left. They remain for a moment thus, humiliated and ashamed.
+*He goes out with Clodds, who returns at once. — They are silent, and avoid looking at one another. Clifford chews his mustache; Miles gives a little ironic laugh; and Graham represses a violent gesture, looking at the door by which Lewis went out. — They remain thus a moment, humiliated and ashamed.*
 
-CLIFFORD, irritated
-
+CLIFFORD, *irritated*  
 Well, this prisoner?
 
-LAWRENCE
-
+LAWRENCE  
 Here he is.
 
-Soldiers bring in a peasant, dirty and ragged, with torn clothes and an idiotic look. Lord Clifford considers him for a few moments. Richard Carnby enters, after knocking.
+*Soldiers bring in a peasant, dirty and ragged, his clothes torn, with an idiot's look. Lord Clifford considers him for a few moments.*
 
-RICHARD CARNBY
+*Richard Carnby enters, after knocking.*
 
-It seems you are going to have this fellow shot? I ask permission to attend the interrogation and take some notes.
+RICHARD CARNBY  
+It seems you are going to have this rascal shot? I ask your permission to be present at the interrogation, and to take a few notes.
 
-CLIFFORD
+CLIFFORD  
+Write, sir, write, if your heart is in it. *He goes toward the prisoner.* It is you who tried to kill one of my soldiers? *The man sways his head heavily, looking at him, sniggers and trembles.* What is the matter with him? — Who are you? Your name? *Same action.* Does he not understand? *The man says some unintelligible words.* What language is he speaking? It is not Dutch.
 
-Write, sir, write, if your heart is in it. He goes toward the prisoner. Is it you who tried to kill one of my soldiers? The man sways his head heavily, looking at him, snickers and trembles. What is wrong with him? --- Who are you? Your name? Same response. Does he not understand? The man says unintelligible words. What language does he speak? It is not Dutch.
+[p. 31] MILES  
+It is a patois, mixed with Kaffir and Hottentot; I cannot manage to make anything out of it.
 
-MILES
+GRAHAM  
+He is not answering on purpose. What need have we of what he says? He was caught in the act.
 
-It is a patois, mixed with Kaffir and Hottentot; I cannot make anything out of it.
-
-GRAHAM
-
-He is pretending not to answer. What need have we of what he says? He was caught in the act.
-
-CLIFFORD, to the soldiers
-
+CLIFFORD, *to the soldiers*  
 Tell what you saw.
 
-A SERGEANT
+A SERGEANT  
+We were arriving at the Town Hall; he was lying in front of the door, on the steps. When he saw us, he got up and came to us; he was waving a stick, and he was singing a psalm. He went straight to Fusilier Ralph and grabbed hold of the flag. Then Ralph gave him a furious blow in the belly with the staff, and all of us threw ourselves on him. The coward persisted: we had to beat him senseless with our rifle butts to tear the flag from him; but he tore it to pieces.
 
-We were arriving at the Town Hall; he was lying in front of the door, on the steps. Seeing us, he got up and came toward us; he waved a stick and was chanting a psalm. He went straight to Fusilier Ralph and grabbed the flag. Then Ralph struck him a furious blow with the flagpole in the belly, and we all threw ourselves on him. The wretch clung on: we had to beat him down with rifle butts to tear the flag from him; but he tore it to pieces.
-
-GRAHAM
-
+GRAHAM  
 It is clear.
 
-CLIFFORD, shrugging his shoulders
-
+CLIFFORD, *shrugging his shoulders*  
 A stupid fanatic.
 
-GRAHAM
-
+GRAHAM  
 What more do you need?
 
-CLIFFORD
+[p. 32] CLIFFORD  
+They have left here only the infirm and the idiots.
 
-They left here only the infirm and the idiots.
+GRAHAM  
+That one stayed to blow up the Town Hall: there is no doubt about it. *The peasant continues to sway, following with his eyes the officers who are speaking; he seems to approve of Graham.* You see, he admits it, the bandit.
 
-GRAHAM
-
-This one stayed to blow up the Town Hall: there is no doubt about it. The peasant continues to sway, following the officers' gestures and lip movements with his eyes; he seems to approve Graham. See, he agrees, the bandit.
-
-CLIFFORD
-
+CLIFFORD  
 He does not understand. He is mad.
 
-GRAHAM
-
+GRAHAM  
 It would be too easy to get off with that excuse.
 
-CLIFFORD, questioning Miles with a glance
+CLIFFORD, *questioning Miles with a look*  
+Doctor...
 
-Doctor.
+MILES, *carelessly examining the man*  
+Pooh! he is as well as you or I. He is a zealot. At that rate, we should all be mad. And we know well, to tell the truth, that everyone is mad more or less. That one is normal. Fit for what you want to do with him.
 
-MILES, examining the man carelessly
+CLIFFORD  
+It is ridiculous. It is condemnations of this kind that feed fanaticism.
 
-Pah! He is as fit as you or I. He is an enthusiast. At that rate, we would all be mad. And we know well, to be sure, that everyone is more or less mad. This one is normal. Good for whatever you want to do with him.
+[p. 33] GRAHAM  
+So much the better! I prefer an open blaze to a smoldering fire.
 
-CLIFFORD
+CLIFFORD  
+A fine policy, and a humane one!
 
-It is ridiculous. Sentences of this kind feed fanaticism.
+GRAHAM  
+The best policy, and the most humane way of making war is to make it pitiless: one is done with it sooner.
 
-GRAHAM
-
-So much the better! I prefer an open fire to one that smolders.
-
-CLIFFORD
-
-Fine policy, and humane!
-
-GRAHAM
-
-The best policy, and the most humane way to wage war, is to wage it pitilessly: one finishes sooner.
-
-CLIFFORD, to the other officers
-
+CLIFFORD, *to the other officers*  
 Is that your opinion?
 
-MILES
+MILES  
+It is my opinion.
 
-That is my opinion.
+*The others approve.*
 
-The others approve.
+CLIFFORD  
+So be it. — Shoot him.
 
-CLIFFORD
+*The soldiers lead the prisoner away. The latter, who has not ceased to follow with his eyes the gestures and the movements of the lips of those who are speaking, trying to guess their words, sniggering nervously, and trembling, looks at the soldiers who take him by the arm to make him go out. He then seems to understand; he thrusts toward Clifford his face, its features suddenly distorted. He is led away backward. He does not resist, he does not speak, he utters a few inarticulate sounds; he trembles and does not take his eyes off Clifford until the door closes on him.*
 
-So be it. --- Shoot him.
+RICHARD CARNBY  
+Damned brute! Nothing to be got out of him. — Have you noticed that sheep too, when one is about to [p. 34] cut their throats, tremble, as if they suspected the thing?
 
-The soldiers take the prisoner away. He, who has not stopped following with his eyes the gestures and lip movements of those speaking, trying to guess their words, snickering nervously and trembling, looks at the soldiers who take his arm to make him leave. He then seems to understand; he thrusts his face, its features suddenly decomposed, toward Clifford. They drag him away backward. He does not resist, he does not speak, he utters a few inarticulate sounds; he trembles and does not take his eyes off Clifford until the door closes on him.
+LEWIS-BROWN, *coming back in*  
+There, that is done. They will have the news tomorrow for the opening of the Stock Exchange. There will be illuminations in the City. — And you have condemned a man, from what they say? Is it that individual I passed on my way?
 
-RICHARD CARNBY
+CLODDS, *to Clifford*  
+Marshal, am I to continue the reading of the proclamation?
 
-Damned brute! Nothing to be gotten out of him. --- Did you notice that sheep too, when their throats are about to be cut, tremble as if they suspected the thing?
+CLIFFORD  
+It no longer has any meaning. It spoke of amnesty. The facts already belie it.
 
-LEWIS-BROWN, returning
+LEWIS-BROWN  
+All the more reason to publish it! — You will forgive me, marshal, for putting in my humble word in passing? — One must palliate by speeches the impression produced by the acts of rigor to which we are obliged. *To Graham.* Do you not think so, general?
 
-That is done. They will have the news tomorrow for the opening of the Exchange. There will be illuminations in the City. --- And you have sentenced a man, I hear? Is it that fellow I passed?
+GRAHAM  
+We still show too much consideration for these rebels. One can get the better of them only by breaking them. But I do not deny the usefulness of persuasion, when force goes before it; and I see no [p. 35] objection to our speaking of indulgence, provided that we do not apply it.
 
-CLODDS, to Clifford
+CLIFFORD  
+Are you jesting, sir? Do you believe that I would pledge my name to promises that I was resolved not to keep?
 
-Marshal, shall I continue reading the proclamation?
+GRAHAM  
+You make promises to the enemy only under certain conditions. If he violates those conditions, — and we are sure in advance that those conditions will be violated, — you are released from your promises.
 
-CLIFFORD
+LEWIS-BROWN  
+It is evident. One has only to introduce into the text a few simple formulas, which leave us the liberty to act as we please. — Let us see the proclamation. You permit me, marshal? *He takes it from Clodds's hands, and reads.* Very good. It has the best effect. "*... guarantee personal safety,... immunity from all vexation...*" That is worthy of His Majesty's army and of its illustrious chief. — It only seems to me... (It is perfect... I offer you my modest observations... You will make what use of them you please.) ... It seems to me that the nobility of our attitude ought to be brought out more into the light. For we are victors; we should be at liberty to use our victory without [p. 36] any consideration. We do not do so; at least it must be known. If we do not boast of ourselves, no one will do it for us. They are all there in Europe jealously slandering our acts, when our acts are a model for all. "I do not believe that in the history of the world a war has been conducted with so much humanity." (1) Is there anything finer than the sacrifices we are making, to open to civilization these lands which were closed to it by the stupidity of their possessors, to bring into them by force commerce, industry and religion, to turn to account at last the inestimable riches which God had placed there in trust, and which it is a sort of impiety not to make bear fruit!
 
-It no longer has any meaning. It spoke of amnesty. Events already belie it.
+[footnote: (1) Speech of Mr. Balfour, June 20, 1901.]
 
-LEWIS-BROWN
+RICHARD CARNBY  
+There is a fine conception, Lewis! England, God's banker!
 
-All the more reason to publish it! --- You will pardon me, marshal, for putting in my humble word in passing? --- We must palliate through speeches the impression produced by the acts of severity to which we are obliged. To Graham. Do you not think so, general?
+LEWIS-BROWN  
+She is indeed his soldier. Iron and money go together. — For the rest, I do not insist on my expressions. But do you not agree that there is reason to underline, at the beginning of this taking of possession, our humanitarian intentions?
 
-GRAHAM
+[p. 37] CLODDS  
+That seems to me legitimate.
 
-We always show too much consideration for these rebels. One can only deal with them by breaking them. But I do not deny the usefulness of persuasion, when force precedes it; and I see no objection to speaking of indulgence, provided it is not applied.
-
-CLIFFORD
-
-Are you mocking me, sir? Do you think I would pledge my name to promises I was resolved not to keep?
-
-GRAHAM
-
-You make promises to the enemy only under certain conditions. If he violates those conditions --- and we are sure in advance that those conditions will be violated --- you are released from your promises.
-
-LEWIS-BROWN
-
-It is obvious. One need only introduce into the text a few simple formulas that leave us free to act as we see fit. --- Let us see the proclamation. You permit, marshal? He takes it from Clodds's hands and reads. Very good. It makes the best impression. "... guarantee personal safety, immunity from all vexation." That is worthy of His Majesty's army and its illustrious chief. --- It only seems to me... (It is perfect. I present my modest observations... You will make whatever use of them you please.)... It seems to me that we should bring out more clearly the nobility of our conduct. For we are victorious; it would be open to us to use our victory without any consideration. We do not do so; at least it must be known. If we do not boast of ourselves, no one will do it for us. They are all there in Europe slandering our deeds jealously, when our deeds are a model for all. "I do not believe that in the history of the world a war has been conducted with as much humanity." (1) Is there anything finer than the sacrifices we make to open to civilization these lands that were closed to it by the stupidity of their possessors, to force upon them commerce, industry, and religion, to put to good use at last the inestimable riches that God had placed there in trust, and which it is a kind of impiety not to make fruitful!
-
-RICHARD CARNBY
-
-That is a fine conception, Lewis! England, God's banker!
-
-LEWIS-BROWN
-
-She is indeed his soldier. Iron and gold go together. --- Moreover, I do not insist on my expressions. But do you not agree that there is reason to emphasize, at the outset of this taking of possession, our humanitarian intentions?
-
-(1) Speech of Mr. Balfour, June 20, 1901.
-
-MILES
-
-That seems legitimate to me.
-
-GRAHAM
-
+GRAHAM  
 It is politic.
 
-LAWRENCE
+LAWRENCE  
+And it is the very truth.
 
-And it is the truth itself.
+RICHARD CARNBY, *making a face*  
+For my part, I am not in on it.
 
-RICHARD CARNBY, making a face
+LEWIS-BROWN  
+Marshal, what do you think of it?
 
-For my part, I will have none of it.
+CLIFFORD  
+Go on, gentlemen, go on. I shall be curious to see your draft. I will answer you afterward.
 
-LEWIS-BROWN
+LEWIS-BROWN  
+Write then, Clodds: "*Considering that... civilization... humanity...*" in short, the most eloquent you can. You will arrange that as best you can.
 
-Marshal, what do you think?
+CLODDS, *writing*  
+I know, I have already written that twenty times. — "*... that we have come to defend the violated rights of humanity and justice.*"
 
-CLIFFORD
+[p. 38] LEWIS-BROWN  
+Perfect. *He runs through the proclamation.* What follows is excellent... "*... guarantee safety and immunity from all vexation... respect all private property...*"
 
-Go ahead, gentlemen, go ahead. I shall be curious to see your draft. I shall answer you then.
+GRAHAM  
+Careful! "*In so far as that is compatible with the operations of the war.*"
 
-LEWIS-BROWN
-
-Write then, Clodds: "Whereas... civilization... humanity..." in short, the most eloquent you can manage. You will arrange that in your own way.
-
-CLODDS, writing
-
-I know, I have already written that twenty times. --- "... that we have come to defend the rights of humanity and violated justice."
-
-LEWIS-BROWN
-
-Perfect. He scans the proclamation. The rest is excellent. "... guarantee safety and immunity from all vexation... respect all private property..."
-
-GRAHAM
-
-Careful! "Insofar as this is compatible with the operations of war."
-
-LEWIS-BROWN
-
+LEWIS-BROWN  
 Naturally. Write, Clodds.
 
-GRAHAM
+GRAHAM  
+"*And provided that the inhabitants, on their side, abstain from all malicious damage to property.*"
 
-"And provided that the inhabitants, for their part, refrain from all malicious damage to property."
-
-MILES, ironic
-
+MILES, *ironic*  
 What property? Theirs?
 
-LEWIS-BROWN
+LEWIS-BROWN  
+Ours. That is, the State's. You understand well enough.
 
-Ours. That is, the State's. You understand.
+GRAHAM  
+This article is aimed at the destruction of railways, of telegraphs, everything that is of a nature to hinder the public service, and the march of the troops.
 
-GRAHAM
+[p. 39] MILES, *in the same tone*  
+It is only a matter of understanding one another. In short, we forbid them to defend themselves.
 
-This article targets the destruction of railways, telegraphs, anything of a nature to impede public service and the movement of troops.
+LEWIS-BROWN  
+No doubt. And it is here that it is a matter of inspiring in them a salutary fear.
 
-MILES, similarly
+GRAHAM, *dictating*  
+"*If however malicious damage is caused to property, the immediate culprits of these acts, and any individual implicated therein...*"
 
-It is only a matter of understanding. In short, we forbid them to defend themselves.
+LEWIS-BROWN  
+"*... directly or indirectly...*"
 
-LEWIS-BROWN
+GRAHAM  
+"*... directly or indirectly, shall be liable to the most severe penalties, in their persons and in their goods.*"
 
-Of course. And this is where we must inspire a salutary fear in them.
+LEWIS-BROWN  
+This touches only those who can be convicted of more or less direct complicity in these acts of vandalism. It is sometimes difficult to establish that complicity. In reality, the entire populations are accomplices; they know, and let it be done. They must be given an interest in the repression of these crimes.
 
-GRAHAM, dictating
+[p. 40] GRAHAM  
+That was my intention. Put down, Clodds: "*Not only the immediate culprits of these acts, etc., etc., but also all persons, vested with authority or not, who shall have permitted...*"
 
-"If, however, malicious damage is caused to property, the immediate perpetrators of these acts, and every individual implicated therein..."
+LEWIS-BROWN  
+"*...or who shall not have done their utmost to prevent such malicious damage...*"
 
-LEWIS-BROWN
+GRAHAM  
+"*...shall be liable to the confiscation or the destruction of all their goods.*"
 
-"... directly or indirectly..."
+CLODDS  
+We ought to be armed also against this population of women, which stays in the towns to do us harm. There is in that a whole system of organized espionage, of which we have the proofs.
 
-GRAHAM
+LEWIS-BROWN  
+Careful, gentlemen, careful! Here delicacy is needed; delicacy, I beg of you! As soon as it is a matter of women, one risks setting the whole of public opinion against oneself.
 
-"... directly or indirectly, shall be liable to the severest penalties, in their persons and in their property."
-
-LEWIS-BROWN
-
-This only applies to those who can be convicted of more or less direct complicity in these acts of vandalism. It is sometimes difficult to establish this complicity. In reality, the entire population is complicit; they know, and they let it happen. They must be given an interest in the suppression of crimes.
-
-GRAHAM
-
-That was my intention. Put down, Clodds: "Not only the immediate perpetrators of these acts, etc., etc., but also all persons, whether possessing authority or not, who shall have permitted..."
-
-LEWIS-BROWN
-
-"... or who shall not have done their utmost to prevent these malicious damages..."
-
-GRAHAM
-
-"... shall be liable to the confiscation or destruction of all their property."
-
-CLODDS
-
-We should also be armed against this population of women who stay in the towns to harm us. There is a whole system of organized espionage, of which we have proof.
-
-LEWIS-BROWN
-
-Careful, gentlemen, careful! Here we need delicacy; delicacy, I beg you! As soon as women are involved, one risks turning all public opinion against oneself.
-
-RICHARD CARNBY
-
+RICHARD CARNBY  
 Women, come now! Females.
 
-LEWIS-BROWN, with dignity
+[p. 41] LEWIS-BROWN, *with dignity*  
+A woman is always a woman. King Louis XIV took off his hat, they say, even to a serving-maid. — For the rest, gentlemen, understand me: it is not a matter of being dupes of our gallantry; one must never be a dupe. It is a question of tact. With tact, one can do anything.
 
-A woman is always a woman. King Louis XIV, it is said, removed his hat even before a servant girl. --- Moreover, gentlemen, understand me: it is not a question of being duped by our gallantry; one must never be duped. It is a question of tact. With tact, one can do anything.
+CLODDS  
+We are not bent on doing them harm. We are bent on their doing no harm.
 
-CLODDS
+GRAHAM  
+It is enough to pen them in such places where surveillance may be easy. We have already spoken of it often. The marshal was loath to do it. After the new proofs we have of information incessantly transmitted to the enemy by female espionage, it is impossible not to adopt these necessary measures. The interest of the army demands it.
 
-We do not want to do them harm. We want them to do no harm.
+LEWIS-BROWN  
+The very interest of these women and of their children. Will they not be much better off in our camps than in their houses? Come, doctor.
 
-GRAHAM
+MILES  
+Much better off? one must not exaggerate. Not much worse off, perhaps. Left in their [p. 42] houses, they will die of hunger in less than a month. In these towns two steps from the enemy, and which, from one moment to the next, may be attacked, provisions are constantly stopped. It is very difficult to feed them.
 
-It suffices to confine them in such places where surveillance is easy. We have already discussed this often. The marshal was reluctant. After the further proofs we have of the information incessantly transmitted to the enemy by female espionage, it is impossible not to adopt these necessary measures. The interest of the army demands it.
-
-LEWIS-BROWN
-
-The very interest of these women and their children. Will they not be much better off in our camps than in their houses? Come, doctor.
-
-MILES
-
-Much better off? One must not exaggerate. Not much worse off, perhaps. Left in their houses, they will die of hunger in less than a month. In these towns so close to the enemy, which may at any moment be attacked, provisions are constantly intercepted. It is very difficult to feed them.
-
-GRAHAM
-
+GRAHAM  
 Absolutely impossible.
 
-MILES
+MILES  
+It is true that these agglomerations in the camps cannot fail to produce severe epidemics.
 
-It is true that these concentrations in camps cannot fail to produce severe epidemics.
+LEWIS-BROWN  
+That depends on God; that does not depend on us. And we can at least give them more effective relief, having them near us, than scattered far off, in the countryside. Is it not so, doctor? *Miles shakes his head with an air of doubt.* In short, everything commands us, does it not, our interest, like theirs, to put them in a safe place?
 
-LEWIS-BROWN
-
-That depends on God: that does not depend on us. And we can at least give them more effective aid, having them near us, than scattered far away in the countryside. Is that not so, doctor? Miles shakes his head doubtfully. In any case, everything commands us, does it not, our interest as well as theirs, to put them in a safe place?
-
-MILES, indifferent
-
+MILES, *indifferent*  
 If you like.
 
-LEWIS-BROWN
+LEWIS-BROWN  
+That is precisely what must be said: "*In view of the irregular manner, contrary to the laws of war, in which the enemy conducts hostilities by stopping the provisions* [p. 43] *intended for the peaceable inhabitants, we have no other recourse and we are obliged to take reluctantly the measure of sending the women and children into protected camps, far from the field of war. We have the most sincere sympathy for the sufferings of these poor people, the responsibility for which falls upon the rebels and their unspeakable conduct, and we shall try our best to alleviate these misfortunes.*" (1)
 
-That is precisely what must be said: "In view of the irregular manner, contrary to the laws of war, in which the enemy is conducting hostilities by intercepting provisions destined for peaceful inhabitants, we have no other recourse and are obliged to take, reluctantly, the measure of sending women and children to protected camps, far from the theater of war. We have the most sincere sympathy for the sufferings of these poor people, the responsibility for which falls upon the rebels and their unspeakable conduct, and we shall do our best to alleviate these misfortunes." (1)
+[footnote: (1) Lord Kitchener to Botha, April 16, 1901.]
 
-LAWRENCE
+LAWRENCE  
+Bravo, Sir Lewis! It is just, energetic and full of heart.
 
-Bravo, Sir Lewis! That is just, vigorous, and full of heart.
+MILES  
+One would say that you had made war all your life. You have the style of these proclamations.
 
-MILES
+LEWIS-BROWN  
+Nothing easier to pick up. I learned that in the strikes, which we have to combat. — The first thing in such a case is to turn public opinion against the strikers, in the name of the interest of the strikers themselves and of humanity. That is child's play.
 
-One would think you had waged war all your life. You have the style of these proclamations.
+GRAHAM  
+With that, I believe they will understand.
 
-LEWIS-BROWN
+[p. 44] LEWIS-BROWN  
+Thus, the whole humane import of our work is brought into full light, without our being victims, however, of an exaggerated sentimentalism.
 
-Nothing easier to pick up. I learned it in the strikes we have to fight. --- The first thing in such cases is to turn public opinion against the strikers, in the name of the interest of the strikers themselves and of humanity. It is child's play.
+MILES, *slightly ironic*  
+Assuredly. The first part of the proclamation is made to win us their sympathies, and the second so as not to allow them to take them back.
 
-GRAHAM
+LEWIS-BROWN  
+You see, one can say everything by hints; it is a question of shading. In everything, one needs a light touch. — And now, what do you think of it, marshal?
 
-With that, I think they will understand.
+CLIFFORD, *rising and going toward Clodds*  
+What I think of it? — You permit, gentlemen? *He takes the proclamation from Clodds's hands and tears it up. — To Clodds:* Write:
 
-(1) Lord Kitchener to Botha, April 16, 1901.
+"*1. All those who shall cause any damage to the telegraphs and railways, all those who by any means whatsoever, direct or indirect, shall attempt to oppose the communications, the supplies, the march of the army, shall be shot, and their property confiscated.*
 
-LEWIS-BROWN
+"*2. The villages and farms situated within five leagues around the place where the aforesaid outrages shall have been committed, shall be held responsible;* [p. 45] *the notables taken away as prisoners, their houses burned, their property confiscated.*
 
-Thus the whole human import of our work is brought into full light, without our being victims, however, of an exaggerated sentimentalism.
+"*3. The families, women and children, remaining in the towns, villages and farms of the rebels who shall not have made their submission, within a period of ten days, shall be interned in camps, under military surveillance, until the end of hostilities.*
 
-MILES, slightly ironic
+"*God save the King.*
 
-Certainly. The first part of the proclamation is designed to win us sympathy, and the second to not allow them to take it back.
+"*Under my signature and my seal, at Christburg in Africa, this 31st of May.*
 
-LEWIS-BROWN
+"*CLIFFORD,*
 
-You see, one can say anything in a half-word; it is a matter of nuance. In everything, one needs finesse. --- And now, what do you think, marshal?
+"*Field marshal, commander in chief.*"
 
-CLIFFORD, rising and going to Clodds
+*Lewis-Brown and the officers look at one another and look at Lord Clifford with stupefaction, but they do not reply.*
 
-What I think? --- You permit, gentlemen? He takes the proclamation from Clodds's hands and tears it up. To Clodds: Write:
-
-"1. All those who cause any damage to telegraphs and railways, all those who by any means whatsoever, direct or indirect, attempt to interfere with communications, with supplies, with the march of the army, shall be shot, and their property confiscated.
-
-"2. Villages and farms within a radius of five leagues of the place where the aforesaid attacks shall have been committed shall be held responsible; the notables shall be taken prisoner, their houses burned, their property confiscated.
-
-"3. The families, women, and children remaining in the towns, villages, and farms of rebels who shall not have made their submission within a period of ten days, shall be interned in camps under military surveillance until the end of hostilities.
-
-"God save the King.
-
-"Under my signature and seal, at Christburg in Africa, this 31st day of May.
-
-"CLIFFORD,
-
-"Field Marshal, Commander-in-Chief."
-
-Lewis-Brown and the officers look at each other and at Lord Clifford with stupefaction, but they do not reply.
-
-LEWIS-BROWN, quietly to Miles
-
+LEWIS-BROWN, *low, to Miles*  
 He is terrible.
 
-MILES
+MILES  
+He passes from one extreme to the other.
 
-He goes from one extreme to the other.
+LEWIS-BROWN, *low, to Lawrence*  
+And it is he who ordinarily upholds the measures of leniency!
 
-LEWIS-BROWN, quietly to Lawrence
+LAWRENCE, *low, to Lewis-Brown*  
+At bottom, he is more pitiless than anyone whatsoever.
 
-And he is the one who usually supports measures of leniency!
+[p. 46] GRAHAM, *aside*  
+He exaggerates, but I like that better.
 
-LAWRENCE, quietly to Lewis-Brown
+RICHARD CARNBY, *going to Clifford and shaking his hand*  
+There is a virile language. Well and good! It seems that today one is ashamed of being strong and of bending the weak beneath one's strength. Why not blush then at being more beautiful and better? No false modesty. War is good, and victory better. (1) It is the law of progress, and the adornment of the world. All the sounds of nature, from the humming of the insect to the crash of the thunder, celebrate victories or defeats in the superb combat of life. Your words, marshal, ring like a fanfare in this heroic concert. I congratulate you. That is beautiful.
 
-At bottom, he is more pitiless than anyone.
+[footnote: (1) "War is the lightning of God," preaches a military chaplain, in Toronto, in 1899. "It is God saying: Sit thou at my right hand, until I make thine enemies thy footstool." — "War is necessary to the spirit of God," says Carmichael, a Protestant of Ireland, and he proves it thus: "Jesus never says a word against war. John the Baptist gives advice to the soldiers, Saint Paul often uses military phrases with enjoyment." — The archbishop of Armagh sings of war in verses: "Nations are nobly formed under the red rain of war. He who made the earthquake and the hurricane made the battles too. Just as the blazing of the setting sun is colored dust, the dust of battles is the halo of God." — Charles Kingsley had said with more precision: "Jesus is the prince of war." (For the study of this bloodthirsty Christianity, see the courageous book by J.-A. Hobson: *The Psychology of Jingoism,* 1901.)]
 
-GRAHAM, aside
+*The officers shrug their shoulders slightly.*
 
-He goes too far, but I like it better.
+[p. 47] CLIFFORD, *disdainful*  
+You find that beautiful, sir? You are no doubt a judge of such things. For my part, I am not enough of an artist to find beauty in what I do. I find it ignoble on the contrary. I am forced to it: I do it. Duty obliges us at times to repugnant tasks. One must accomplish them, it is useless to admire them. As for those who, without doing them, admire them, and, without being forced to it, meddle in them for pleasure, they talk a great deal of beauty: but it is what they know the least.
 
-RICHARD CARNBY, going to Clifford and shaking his hand
+LAWRENCE, *looking out of the window*  
+Here are the major and Mrs. Simpson.
 
-Now that is virile language. It is high time! It seems that today one is ashamed to be strong and to bend the weak under one's strength. Why not blush then at being more handsome and better? No false modesty. War is good, and victory better. (1) It is the law of progress, and the ornament of the world. All the sounds of nature, from the buzzing of the insect to the crash of thunder, celebrate victories or defeats in the superb combat of life. Your words, marshal, ring like a fanfare in this heroic concert. I congratulate you. That is beautiful.
+CLIFFORD  
+Good. Let us leave business. That is enough of it for today. I am tired.
 
-The officers shrug their shoulders slightly.
+*Enter Simpson and Mrs. Simpson.*
 
-(1) "War is the lightning of God," preaches a military chaplain in Toronto in 1899. "It is God saying: Sit thou at my right hand, until I have made thine enemies thy footstool." --- "War is necessary to the spirit of God," says Carmichael, an Irish Protestant, and he proves it thus: "Jesus never said a word against war. John the Baptist gives advice to soldiers; Saint Paul often employs military phrases with enjoyment." --- The Archbishop of Armagh sings of war in verse: "Nations are nobly formed under the red rain of war. He who made the earthquake and the hurricane also made battles. Just as the blaze of the setting sun is colored dust, the dust of battles is the halo of God." --- Charles Kingsley had said more precisely: "Jesus is the prince of war." (For a study of this sanguinary Christianity, see the courageous book by J. A. Hobson: The Psychology of Jingoism, 1901.)
+MRS. SIMPSON  
+Ah! marshal, we are covered with confusion at our lateness. It was so long since we had found comfortable quarters. — Ah! how delightful it is here!
 
-CLIFFORD, disdainful
+CLIFFORD, *to Owen*  
+Make the tea.
 
-You find that beautiful, sir? No doubt you are a connoisseur. For my part, I am not artist enough to find beauty in what I am doing. I find it ignoble, on the contrary. I am forced to do it: I do it. Duty sometimes obliges us to repugnant tasks. They must be carried out; it is useless to admire them. As for those who, without performing them, admire them, and who, without being forced, take part in them for pleasure, they talk a great deal about beauty: but that is what they know least.
+[p. 48] MRS. SIMPSON  
+Leave it, I beg you, I shall prepare it myself.
 
-LAWRENCE, looking out the window
-
-Here come the colonel and Mrs. Simpson.
-
-CLIFFORD
-
-Good. Let us leave business. Enough for today. I am tired.
-
-Enter Simpson and Mrs. Simpson.
-
-MRS. SIMPSON
-
-Ah, marshal, we are mortified at our lateness. It had been so long since one had found a comfortable installation. --- Ah, how delightful it is here!
-
-CLIFFORD, to Owen
-
-Make tea.
-
-MRS. SIMPSON
-
-Leave it, please, I will prepare it myself.
-
-LAWRENCE
-
+LAWRENCE  
 Well, Mrs. Simpson, how do you find the country?
 
-MRS. SIMPSON
+MRS. SIMPSON  
+Delicious, oh! truly delicious! We are delighted, Georgie and I. These little houses, these gardens, these flowers, these hens!... But how pretty it is at your house, marshal! I have a passion for these big windows. At our house, we have wisteria climbing around the casements, and, in the garden, a love of a well garlanded with bellflowers. Georgie, do you know, tomorrow, I want to make a picture of it.
 
-Delightful, oh! truly delightful! We are charmed, Georgie and I. These little houses, these gardens, these flowers, these chickens!... But how pretty it is at your place, marshal! I have a passion for these great windows. At home, we have wisteria climbing around the windows, and in the garden, a darling little well wreathed in bellflowers. Georgie, you know, tomorrow I want to paint a picture of it.
-
-SIMPSON
-
+SIMPSON  
 Do that, my dear, it is a magnificent idea.
 
-CLODDS
+CLODDS  
+And the people of the country, how do you find them?
 
-And the local people, how do you find them?
+MRS. SIMPSON  
+Oh! they are so nice!
 
-MRS. SIMPSON
-
-Oh, they are so nice!
-
-LEWIS-BROWN
-
+LEWIS-BROWN  
 Your hosts received you well?
 
-MRS. SIMPSON
-
+[p. 49] MRS. SIMPSON  
 Admirably.
 
-LEWIS-BROWN
-
+MILES  
 What did they say to you?
 
-MRS. SIMPSON
+MRS. SIMPSON  
+Oh! they said nothing; they are not very talkative. But they withdrew as soon as we arrived, so as not to be in our way. They are very proper.
 
-Oh, they said nothing; they are not very talkative. But they withdrew as soon as we arrived, so as not to inconvenience us. They are very proper.
-
-MILES
-
+MILES  
 And in the street, did you meet anyone?
 
-MRS. SIMPSON
+MRS. SIMPSON  
+Yes. They look, all of them, like such good people; they seem pleased to see us.
 
-Yes. They all seem such good people; they seem pleased to see us.
-
-MILES
-
+MILES  
 Really?
 
-LEWIS-BROWN
-
+LEWIS-BROWN  
 You spoke to them?
 
-MRS. SIMPSON
+MRS. SIMPSON  
+No. — That is to say, I tried to speak to a young woman, who was on her doorstep. She had eyes like flowers. I asked her if she would allow me to do her portrait. But she did not understand me. She went back in, and she shut the door. They are a little shy and wild. I like them very much.
 
-No. --- That is to say, I tried to speak to a young woman who was at her door. She had eyes like flowers. I asked her if she would allow me to paint her portrait. But she did not understand me. She went in and closed the door. They are a little wild. I like them very much.
-
-LAWRENCE
-
+[p. 50] LAWRENCE  
 And Miss Simpson, shall we not have the pleasure of seeing her?
 
-MRS. SIMPSON
+MRS. SIMPSON  
+Oh! scarcely arrived, she went off to the hospital. She so loves nursing those poor people! It is her passion. I believe she would like us all to be ill, so as to nurse us.
 
-Oh, she went to the hospital as soon as she arrived. She loves so much to tend to these poor people! It is her passion. I believe she would wish us all ill, so she could nurse us.
+*While speaking, she serves the tea, helped by Lawrence.*
 
-As she speaks, she serves the tea, helped by Lawrence.
+RICHARD CARNBY  
+Pooh! what an idea, to nurse the wounded!
 
-RICHARD CARNBY
+MRS. SIMPSON  
+Fie, what a horrid thing you are saying!
 
-Ugh! What an idea, tending the wounded!
+GRAHAM  
+Upon my word, if you are speaking of the enemy wounded, you are not far wrong. That is one of those kindnesses which make war eternal. Scarcely is the enemy on the ground, than one has but one care: to cure him, so that he may begin again. I understand that one should spare a wounded adversary; but it is ridiculous to treat him like a brother. The best of the army's resources is absorbed by them. They have the best milk, good beds, comfortable shelters, and the caresses of the ladies into the bargain. It is making fools of everyone.
 
-MRS. SIMPSON
+[p. 51] RICHARD CARNBY  
+In former times, one was logical: one exterminated everything. You protest? Are you making war, or not? I accept the Doukhobors, the Quakers, the enemies of all war. They are mad, but logical. But when one believes in war, why shrink from its consequences? Do you imagine that you are going to beat a people, take its homeland from it, and that it will afterward be your friend? It will no longer think of anything but avenging itself. The only lasting conquest is that in which one race substitutes itself entirely for another, wipes it from the earth. No wounded! — And let us be frank: we lose too much time and money nursing our own sick. We encumber ourselves with hospitals and ambulances. One breaks the impetus of the war; and it is not even a service that you render these unfortunates: a crippled man is no longer a man; it would be better for him to be dead.
 
-Fie, what a horrible thing to say!
+MRS. SIMPSON  
+Ah! what a naughty paradox-monger you always are! Here, drink, to keep you from talking.
 
-GRAHAM
+*The door has come ajar. Little David has appeared on the threshold, his finger in his mouth, looking at the company. Only Clifford, seated apart from the others, and indifferent to the conversation, has noticed him; he beckons to him, calls him, draws him in by showing him a lump of sugar. The little boy, hesitating, comes slowly, without losing his wild look, or taking his finger out of his mouth. Clifford takes him between his knees, gives him sugar, caresses him, looks at him.*
 
-Well, if you are speaking of enemy wounded, you are not far wrong. That is one of those niceties that perpetuate war. As soon as the enemy is down, the only concern is to heal him, so he can start again. I understand sparing a wounded adversary; but it is ridiculous to treat him like a brother. The best of the army's resources is absorbed by them. They get the best milk, good beds, comfortable shelters, and the ladies' caresses to boot. It is making fools of us.
+[p. 52] LEWIS-BROWN  
+Eh! do look, Mrs. Simpson.
 
-RICHARD CARNBY
+MRS. SIMPSON  
+Ah! the love, how pretty he is! what beautiful hair! Give him to me.
 
-In the old days, people were logical: they exterminated everything. You protest? Are you waging war, or not? I accept the Doukhobors, the Quakers, the enemies of all war. They are mad, but logical. But when one believes in war, why shrink from its consequences? Do you imagine that you will beat a people, take their country, and that they will then be your friends? They will think only of revenge. The only lasting conquest is one where one race entirely replaces another, erases it from the earth. No wounded! --- And let us be frank: we waste too much time and money caring for our own sick. We encumber ourselves with hospitals and ambulances. The momentum of war is broken; and it is not even a service you render these wretches: a maimed man is no longer a man; it would be better for him to be dead.
+*All press around the child, who struggles.*
 
-MRS. SIMPSON
+DAVID  
+No! — not you!
 
-Ah, what a horrid contrarian you always are! Here, drink, to keep you from talking.
-
-The door has opened a crack. Little David has appeared on the threshold, finger in mouth, looking at the company. Only Clifford, sitting apart from the others and indifferent to the conversation, has noticed him; he beckons to him, calls him, lures him by showing him a lump of sugar. The child, hesitant, comes slowly, without losing his wild air or taking his finger from his mouth. Clifford takes him between his knees, gives him sugar, caresses him, looks at him.
-
-LEWIS-BROWN
-
-Well, look at that, Mrs. Simpson.
-
-MRS. SIMPSON
-
-Ah, the darling, how pretty he is! What beautiful hair! Give him to me.
-
-They all crowd around the child, who struggles.
-
-DAVID
-
-No! --- not you!
-
-SIMPSON, to Clifford
-
+SIMPSON, *to Clifford*  
 You are his favorite.
 
-MILES
+MILES  
+Of course! he gives him sweets.
 
-Of course! He gives him sweets.
+LEWIS-BROWN  
+Ah! the schemer!
 
-LEWIS-BROWN
-
-Ah, the little schemer!
-
-MRS. SIMPSON
-
+MRS. SIMPSON  
 Here, my little angel.
 
-They stuff the child with cakes.
+*They stuff the child with cakes.*
 
-SIMPSON
-
+SIMPSON  
 What is your name?
 
-DAVID
-
+DAVID  
 David.
 
-MRS. SIMPSON
+[p. 53] MRS. SIMPSON  
+Ah! that is a fine name, a fine name. Do you know who David was? *The child nods yes.* Yes? — That is good, you are a pretty child. — Just tell us who David was. No? you don't want to? — I think that you do not know who David was.
 
-Ah, that is a fine name, a fine name. Do you know who David was? The child nods yes. Yes? --- That is good, you are a fine child. --- Tell us who David was. No? You will not? --- I think you do not know who David was.
+DAVID  
+Yes, I know.
 
-DAVID
+MRS. SIMPSON  
+Recite then.
 
-Yes, I do.
+DAVID  
+"... David said to the Philistine: Thou comest to me with the sword, the spear and the shield; but I, I come to thee in the name of the Lord of hosts, of the God of the armies of Israel, whom thou hast insulted today. The Lord will deliver thee into my hands, I shall kill thee, and I shall cut off thy head, and I shall give today the dead bodies of the Philistines to the birds of the air and to the beasts of the earth; that all the earth may know that there is a God in Israel."
 
-MRS. SIMPSON
+*The child recites in a droning and earnest tone, with wicked eyes; and at the end, he strikes with his fist. Silence has fallen. Clifford has loosened his knees, and has let him go. The others frown, Only Mrs. Simpson, still blissful, cries: "Bravo!" and applauds; but she notices the silence of the others, falls silent, vaguely understands, but does not want to understand.*
 
-Then recite.
-
-DAVID
-
-"... David said to the Philistine: Thou comest to me with a sword, and with a spear, and with a shield: but I come to thee in the name of the Lord of hosts, the God of the armies of Israel, which thou hast defied this day. The Lord shall deliver thee into mine hand, and I will smite thee, and take thy head from thee; and I will give the carcasses of the host of the Philistines this day unto the fowls of the air, and to the wild beasts of the earth; that all the earth may know that there is a God in Israel."
-
-The child recites in a droning, convinced tone, with malicious eyes; and at the end, he strikes with his fist. Silence has fallen. Clifford has loosened his knees and let the child go. The others frown. Only Mrs. Simpson, still beatific, cries: "Bravo!" and applauds; but she notices the others' silence, falls quiet, vaguely understands, but does not want to understand.
-
-CLIFFORD
-
+[p. 54] CLIFFORD  
 Go away!
 
-The child backs away, then runs off.
+*The child goes off backward, then runs away.*
 
-GRAHAM
-
+GRAHAM  
 Vermin!
 
-MRS. SIMPSON
+MRS. SIMPSON  
+He is charming, that little one. *She finds no echo. Turning the conversation.* Oh! I rejoice at having come here. We are going to do so much good!
 
-He is charming, that little one. She finds no echo. Changing the subject. Oh, I am so glad to have come here. We are going to do so much good!
+SIMPSON  
+We are doing some already.
 
-SIMPSON
-
-We are doing good already.
-
-MRS. SIMPSON
-
+MRS. SIMPSON  
 We have so many things to teach them!
 
-LAWRENCE
+LAWRENCE  
+It is not the choice that is lacking. They are devilishly ignorant.
 
-It is not choice that is lacking. They are devilishly ignorant.
+MRS. SIMPSON  
+So much the better. It is delicious to bring to poor backward peoples culture, morality, the word of God.
 
-MRS. SIMPSON
+MILES  
+Oh! I believe that as for the Bible, they know it well enough.
 
-So much the better. It is delightful to bring culture, morality, the word of God to poor backward peoples.
-
-MILES
-
-Oh, I think as for the Bible, they know it well enough.
-
-MRS. SIMPSON
-
+[p. 55] MRS. SIMPSON  
 Yes, but they do not understand it.
 
-LEWIS-BROWN
-
+LEWIS-BROWN  
 We shall explain it to them.
 
-MRS. SIMPSON
+MRS. SIMPSON  
+We shall teach them to look upon all men as brothers. Is it not shameful to see how they treat the poor Negroes? *The officers seem to have reservations about the justness of this criticism.* Are you not of my opinion? Sir Lewis...
 
-We shall teach them to regard all men as brothers. Is it not disgraceful to see how they treat the poor Negroes? The officers seem to have reservations about the accuracy of this criticism. Do you not share my view? Sir Lewis?
+LEWIS-BROWN  
+No doubt, no doubt. It is for that that we have come.
 
-LEWIS-BROWN
+CARNBY  
+Teach them cleanliness first; they have great need of it.
 
-Of course, of course. That is what we have come for.
+MILES  
+We above all.
 
-CARNBY
-
-Teach them cleanliness first; they need it badly.
-
-MILES
-
-We even more.
-
-SIMPSON
-
+SIMPSON  
 And comfort.
 
-MRS. SIMPSON
+MRS. SIMPSON  
+And beauty! — We shall make schools. We shall spread light everywhere in floods. Oh! I am intoxicated with all the good that we are going to do. — [p. 56] How happy one is to feel oneself in the service of a great cause! Is it not so? how one feels that "England is the modern Israel, charged with a special mission by the Lord!" (1)
 
-And beauty! --- We shall open schools. We shall spread light everywhere in floods. Oh, I am intoxicated with all the good we are going to do. --- How happy one is to feel oneself in the service of a great cause! Is it not so? How one feels that "England is the modern Israel, charged with a special mission by the Lord!" (1)
+[footnote: (1) Speech by Doctor Watson, of the Scottish evangelical church.]
 
-LEWIS-BROWN
+LEWIS-BROWN  
+It is true that "no nation has so many opportunities of teaching the truth to the other countries." (2)
 
-It is true that "no nation has as many occasions to teach the truth to other countries." (2)
+[footnote: (2) Speech by the archbishop of Canterbury.]
 
-SIMPSON
-
+SIMPSON  
 They are often very ungrateful to us.
 
-CLODDS
-
+CLODDS  
 One runs up against their stupid fanaticism.
 
-MRS. SIMPSON
-
+MRS. SIMPSON  
 No matter. One must do one's duty. We have with us the conscience of Christ.
 
-LEWIS-BROWN, rising, his liqueur glass in hand
-
+LEWIS-BROWN, *rising, his glass of liqueur in his hand*  
 To his victory!
 
-CARNBY
-
+CARNBY  
 To ours!
 
-They raise their glasses.
+*They raise their glasses.*
 
-MRS. SIMPSON
+MRS. SIMPSON  
+Oh! look! a piano! — Lawrence, you who [p. 57] play in such a delightful manner, let us hear something, will you, to celebrate this great day?
 
-Oh, look! A piano! --- Lawrence, you who play so ravishingly, play us something, will you, to celebrate this great day?
+LAWRENCE  
+With pleasure. But you shall sing.
 
-LAWRENCE
+MRS. SIMPSON  
+Oh! no, not today. I am frightfully hoarse.
 
-With pleasure. But you will sing.
+*Lawrence sits down at the piano, and begins.*
 
-MRS. SIMPSON
+MRS. SIMPSON, *clapping her hands*  
+Handel! — Oh! it is so moving! — Handel here! it is like... like the pillar of fire, which marched before the people of Israel, and lighted its way in the desert.
 
-Oh, no, not today. I am dreadfully hoarse.
-
-Lawrence sits at the piano and begins.
-
-MRS. SIMPSON, clapping her hands
-
-Handel! --- Oh, it is so moving! --- Handel here! It is like... like the pillar of fire that marched before the people of Israel and lit their way through the desert.
-
-SIMPSON
-
+SIMPSON  
 To the triumph of light!
 
-LEWIS-BROWN
-
+LEWIS-BROWN  
 To civilization!
 
-In the distance, a platoon fires. The condemned man is being shot.
+*In the distance, a platoon volley. The condemned man is being shot.*
 
-MRS. SIMPSON
-
+MRS. SIMPSON  
 What is that noise?
 
-CLIFFORD
-
+CLIFFORD  
 It is the echo.
 
-(1) Speech by Doctor Watson, of the Scottish Evangelical Church.
-(2) Speech by the Archbishop of Canterbury.
+[p. 58] LEWIS-BROWN, *to Carnby*  
+Ah! it is that...
 
-ACT II
+MRS. SIMPSON  
+What is it?
 
-At the outposts. --- In the distance, the immense sandy plain, dotted with stunted bushes, which swells and hollows in great waves of earth and tall grass, like the Roman Campagna. The scene is set on the crest of one of these waves, a kopje, formed by piled-up blocks of iron ore among which grow scattered ferns and silver thistles. From there, sentries overlook, in the background, a depression invisible to the audience, where the camp for the women and prisoners is located. --- On the horizon, hills undulating like dunes. --- A soldiers' post at right. Owen and the young soldier Alan, downstage, talk while eating their bread. Officers and reporters come to the top of the kopje to look through their field glasses. Soldiers push a group of prisoners down the path leading from the kopje to the camp.
+MILES  
+Nothing.
 
-SOLDIERS, pushing the prisoners
+MRS. SIMPSON, *offering the tea*  
+Another cup, marshal?
 
-Come on, hurry up! Nothing can make these stupid beasts walk faster.
+CLIFFORD  
+No, thank you.
 
-OWEN
+*He rises, and goes to the window.*
 
+GRAHAM  
+To the homeland!
+
+LEWIS-BROWN  
+To the Empire!
+
+RICHARD CARNBY  
+To the conquest of the earth!
+
+CLIFFORD, *aside*  
+The earth — six feet of earth.
+
+## ACT II
+
+[p. 59] *At the outposts. — In the distance, the immense sandy plain, strewn with stunted shrubs, which swells and hollows in great waves of earth and tall grasses, like the Roman Campagna. The place of the scene is the crest of one of these waves, of a* kopje<em>, formed by the heaping up of blocks of iron ore between which grow sparse ferns, and silvery thistles. From there, sentries overlook, at the back, a small valley invisible to the audience, where the camp of the women and the prisoners is. — On the horizon, hills that undulate, like dunes. — A post of soldiers on the right. Owen and the young soldier Alan, in the foreground, chat while eating their bread. Officers and reporters come, to the top of the </em>kopje<em>, to look through their field glasses. Soldiers push a troop of prisoners along the path that goes down from the</em> kopje *to the camp.*
+
+SOLDIERS, *pushing the prisoners*  
+Come on, let's hurry! Nothing can make them walk faster, these stupid cattle.
+
+OWEN  
 More prisoners. Where are you taking them, comrades?
 
-SOLDIERS
+SOLDIERS  
+To the famine camp, naturally.
 
-To the camp of famine, naturally.
-
-OWEN
-
+[p. 60] OWEN  
 It is more than full.
 
-SOLDIERS
+SOLDIERS  
+There are as many gaps made each day as there are entries.
 
-As many vacancies occur each day as entries.
+ALAN  
+Where do they come from, those ones?
 
-ALAN
+SOLDIERS  
+From the farms to the north of the town. We've cleared the vermin out of the surroundings. Those hussies kept the enemy informed of everything; they supplied him with food. Not to mention that one always found the rails of the railway unbolted in the neighborhood. Down to this toad, whom I caught, perched up a telegraph pole, busy sawing through a wire. We burned the farms. They'll keep quiet now.
 
-Where do these come from?
+ALAN  
+Is that what one sees blazing over there?
 
-SOLDIERS
+A SOLDIER OF THE POST  
+Why aren't they shot? It would be sooner done.
 
-From the farms north of the town. The neighborhood has been cleaned out. These harpies kept the enemy informed of everything; they provisioned him. Not to mention that one always found the railway tracks unbolted nearby. Down to this brat, whom I caught up on a telegraph pole, sawing a wire. The farms were burned. They will keep quiet now.
+SOLDIERS, *pushing the women prisoners*  
+Get on!
 
-ALAN
-
-Is that what we see burning over there?
-
-A POST SOLDIER
-
-Why doesn't one shoot them? It would be quicker.
-
-SOLDIERS, pushing the women prisoners
-
-Move!
-
-A WOMAN, holding a child and showing it the soldiers
-
+[p. 61] A WOMAN, *holding a child, and showing him the soldiers*  
 Remember!
 
-A CHILD OF TEN
+A CHILD OF TEN  
+A rifle, and I'll shoot you down!
 
-A rifle, and I will shoot you down!
+ALAN, *seized with a sudden start of compassion, goes up to a woman, and puts into her hand the bread he was eating.*  
+Please, will you take it, madam.
 
-ALAN, seized by a sudden surge of compassion, goes to a woman and puts into her hand the bread he was eating
+THE WOMAN, *throwing the piece of bread on the ground with hatred*  
+I don't want your bread!
 
-If you please, will you take this, madam?
+A SOLDIER, *to Alan*  
+Are you mad? Giving your bread to those sluts!
 
-THE WOMAN, throwing the piece of bread hatefully to the ground
+OWEN  
+It isn't forbidden. If he isn't hungry?
 
-I do not want your bread!
+THE SOLDIER  
+If he has no appetite, let him give it to me, I'll eat it. You've got to be an imbecile to give your bread to the enemy, instead of thinking of your comrades. We tighten our belts enough already. Half the grub goes to the prisoners. Good God! if it were me, I'd see to feeding them!
 
-A SOLDIER, to Alan
+ALAN, *to Owen*  
+I thought, when I saw her, of my poor old [p. 62] mother. Perhaps she hasn't anything to eat either, today.
 
-Are you mad? Giving your bread to those wretches!
-
-OWEN
-
-It is not forbidden. What if he is not hungry?
-
-THE SOLDIER
-
-If he has no appetite, let him give it to me, I will eat it. You have to be an imbecile to give your bread to the enemy, instead of thinking of your comrades. We tighten our belts enough already. Half the food goes to the prisoners. Good Lord, if it were up to me, I would take care of feeding them!
-
-ALAN, to Owen
-
-I thought, seeing her, of my poor old mum. Maybe she does not have anything to eat either, today.
-
-OWEN
-
+OWEN  
 How furious they are against us!
 
-ALAN
+ALAN  
+Yet I was doing her no harm.
 
-I was not even doing her any harm.
-
-THE SOLDIER, who has picked up the bread
-
+THE SOLDIER, *who has picked up the bread*  
 You're not eating it?
 
-ALAN
-
+ALAN  
 No.
 
-THE SOLDIER
-
+THE SOLDIER  
 Thanks.
 
-He wipes it and eats it ravenously.
+*He wipes it and eats it voraciously.*
 
-Lawrence and Clodds have come to look from the top of the kopje.
+*Lawrence and Clodds have come to look, from the top of the* kopje.
 
-LAWRENCE
+LAWRENCE  
+They are beside themselves. The whole country is in revolt, since the proclamations.
 
-They are beside themselves. The whole country has risen since the proclamations.
-
-CLODDS, pointing down to the camp
-
+CLODDS, *pointing to the camp, below*  
 They will calm down in there.
 
-LAWRENCE
+LAWRENCE  
+What silence! what are they doing?
 
-What silence! What are they doing?
-
-CLODDS
-
+CLODDS  
 They pray, they sleep, they die.
 
-LAWRENCE
+[p. 63] LAWRENCE  
+Do they die much?
 
-They die in great numbers?
-
-CLODDS
-
+CLODDS  
 Ask the doctor.
 
-MILES, arriving
+MILES, *arriving*  
+Hum! — The food is insufficient, the hygiene deplorable, the shelters rudimentary; the icy rain streams down, and gathers in this hollow. How should it not be a nest of epidemics?
 
-Hmm! --- The food is insufficient, the sanitation deplorable, the shelters rudimentary; the icy rain streams in and collects in this hollow. How could it not be a breeding ground for epidemics?
-
-LAWRENCE
-
+LAWRENCE  
 Had no one thought of all that?
 
-MILES
+MILES  
+It was to be temporary. The prisoners were to remain here only a day or two, before being transported to a town farther from the center of operations. But we have been informed that the prisons and that the hospitals are overflowing. Then, the roads are not safe; they are scoured by the enemy cavalry. We must wait.
 
-It was supposed to be temporary. The prisoners were to stay here only a day or two before being transported to a town further from the center of operations. But we have been informed that the prisons and hospitals are overflowing. Then, the roads are not safe; they are swept by the enemy cavalry. We must wait.
+LAWRENCE  
+They could have been left a few days longer in their houses.
 
-LAWRENCE
+[p. 64] CLODDS  
+As soon as one's back is turned, they communicate with the enemy.
 
-They could have been left a few more days in their homes.
+LAWRENCE  
+I know; but if they were watched?
 
-CLODDS
+CLODDS  
+One would have to watch the whole country. With the distances that separate their farms, the army would be dispersed over a sector of several leagues. The enemy would have an easy time surprising us.
 
-As soon as one turns one's back, they communicate with the enemy.
-
-LAWRENCE
-
-I know; but by watching them?
-
-CLODDS
-
-One would have to watch the entire country. With the distances between their farms, the army would be dispersed over a sector of several leagues. The enemy would have an easy time surprising us.
-
-LAWRENCE
-
+LAWRENCE  
 That is true.
 
-MILES
+MILES  
+I do my best. I have just spent my afternoon there. We feed them as we can, and we nurse them, as if they were our own. — Only we are short of everything.
 
-I do my best. I have just spent my afternoon there. They are fed as best one can, and tended as if they were our own. --- Only, we lack everything.
+SIMPSON, *arriving*  
+Nonsense. They are much better off than at home. (1) Do you know, Lawrence, that each of these rascals costs us 10 shillings a week? In six months, we have spent 480,000 pounds for [p. 65] 40,000 women and children, distributed among the various camps, provided with everything: food, lodging, clothing, blankets, doctors. Even schools! Mrs. Simpson already began, this morning, to give them an English class. — And they complain! — They are wretched liars. We wear ourselves out coming to their aid. We spend more on the women and children of our enemies than on the good English loyalists. These rascals live off the fat of the land at our expense.
 
-SIMPSON, arriving
+[footnote: (1) Miss Phelpes, nurse. Reply to Miss Hobhouse (*Times,* September 27, 1901.)]
 
-Come now. They are much better off than at home. (1) Do you realize, Lawrence, that each of these rogues costs us 10 shillings a week? In six months, we have spent 480,000 pounds for 40,000 women and children, distributed among the various camps, provided with everything: food, lodging, clothing, blankets, doctors. Even schools! Mrs. Simpson has already begun, this morning, giving them an English lesson. --- And they complain! --- They are miserable liars. We exhaust ourselves helping them. We spend more for the women and children of our enemies than for the good loyal English. These rogues live at our expense.
+CLODDS  
+The fact is that England is the first people to have fed the women and children of its enemies. That has never been seen in history.
 
-CLODDS
-
-The fact is that England is the first people ever to have fed the women and children of its enemies. That has never been seen in history.
-
-SIMPSON
-
+SIMPSON  
 "We are too moderate. Everyone finds us too moderate. Our kindness makes us ridiculous." (1)
 
-LAWRENCE
+[footnote: (1) Chamberlain. Speech of August 24, 1899.]
 
-You are right. And yet, they die by the hundreds.
+LAWRENCE  
+You are right. Yet they are dying by the hundreds.
 
-SIMPSON
+SIMPSON  
+Oh! you exaggerate!... — Besides, mortality has always been very high among them. They are so dirty! [p. 66] The beggars of our European slums are gentlemen beside them. The children rot in filth. They ought to be bathed by force, like dogs.
 
-Oh, you exaggerate!... --- Besides, the mortality has always been very high among them. They are so dirty! The beggars of our European slums are gentlemen compared to them. The children rot in filth. One would have to bathe them by force like dogs.
+MILES  
+Hygiene by cannon fire.
 
-MILES
+CLODDS  
+It is war, after all. If they are not satisfied, they have only to make peace: we ask nothing better. That is the way to be done with it.
 
-Hygiene at cannon-point.
+MILES, *seeing Carnby coming*  
+Unless one resorts to the principle of our friend Carnby: extermination en masse.
 
-CLODDS
+RICHARD CARNBY, *arriving with another reporter*  
+Assuredly; it is very biblical: kill the men, rape the women.
 
-It is war after all. If they are not happy, they have only to make peace: we ask nothing better. It is the way to end it.
+MILES  
+Upon my word, for some coming war, one will be able to organize a regiment of poets. There is no one but them today to renew the exploits of Attila.
 
-(1) Chamberlain. Speech of August 24, 1899.
-(1) Miss Phelps, nurse. Reply to Miss Hobhouse (Times, September 27, 1901).
+RICHARD CARNBY  
+I have just spent two hours in the camp. One would think it Dante's Inferno. Do look. With Flag, we took a few snapshots.
 
-MILES, seeing Carnby coming
-
-Unless we resort to the principle of our friend Carnby: mass extermination.
-
-RICHARD CARNBY, arriving with another reporter
-
-Certainly; it is very biblical: kill the men, violate the women.
-
-MILES
-
-Well, for the next war, we might organize a regiment of poets. There are only they left today to renew the exploits of Attila.
-
-RICHARD CARNBY
-
-I have just spent two hours in the camp. It is like Dante's Inferno. Have a look. With Flag, we have taken some snapshots.
-
-FLAG
-
+[p. 67] MILES  
 You are sending that to your newspaper?
 
-FLAG
+FLAG  
+I should think so! it's a fortune. *Looking at the negatives and comparing them.* That one is superb.
 
-I should say so! It is a fortune. Looking and comparing the plates. That one is superb.
+LAWRENCE, *disgusted*  
+Let us go, Clodds. I do not know how they manage to find pleasure in this filth. They put me in mind of crows settling on carrion.
 
-LAWRENCE, disgusted
+CLODDS  
+That little bald, rickety, stooped, nearsighted, neurotic fellow, who talks of rapes and massacres!
 
-Let us go, Clodds. I do not know how they manage to find pleasure in this filth. They give me the impression of crows landing on carrion.
-
-CLODDS
-
-That little bald, rickety, stooped, myopic, neurotic fellow, who talks of rapes and massacres!
-
-LAWRENCE
-
+LAWRENCE  
 It would be monstrous, if it were not ridiculous.
 
-CLODDS
+CLODDS  
+Say, Lawrence, to shake ourselves up, what if we had a bit of a gallop across the veld?
 
-I say, Lawrence, to shake ourselves up, what about a gallop across the veld?
-
-LAWRENCE
-
+LAWRENCE  
 Forbidden.
 
-CLODDS
+CLODDS  
+I know. No matter. Do you know, we must organize a *rallie-paper.*
 
-I know. No matter. You know, we should organize a paper chase.
-
-LAWRENCE
-
+[p. 68] LAWRENCE  
 Our horses can no longer stand on their legs.
 
-CLODDS
-
+CLODDS  
 Bah! Will you bet...?
 
-LAWRENCE
+LAWRENCE  
+Good. Let us arrange it with the ladies.
 
-All right. Let us arrange it with the ladies.
+CLODDS  
+By the way. You know that poor Parker will not recover from his wound.
 
-CLODDS
-
-By the way. You know poor Parker will not recover from his wound.
-
-LAWRENCE
-
+LAWRENCE  
 You have seen him?
 
-CLODDS
+CLODDS  
+No, I haven't the time. But Miles told me that he was done for.
 
-No, I have not had time. But Miles told me he is done for.
-
-LAWRENCE
-
+LAWRENCE  
 Who will be appointed in his place?
 
-CLODDS
+CLODDS  
+I do not know. — Ah! if only we could fight at last!
 
-I do not know. --- Ah, if only we could fight at last!
-
-SIMPSON, mysteriously
-
+SIMPSON, *mysteriously*  
 Patience, young men. You will soon be satisfied.
 
-CLODDS
-
+[p. 69] CLODDS  
 Something new, colonel?
 
-SIMPSON, in the same manner
+SIMPSON, *in the same manner*  
+The marshal is preparing them a dish of his own, a nice little trap.
 
-The marshal is preparing a dish of his own for them, a nice little trap.
-
-LAWRENCE
-
+LAWRENCE  
 May one know?
 
-SIMPSON
-
+SIMPSON  
 You will see, you will see.
 
-CLODDS
+CLODDS  
+There is a good piece of news!
 
-Now that is good news!
+*All three shake hands.*
 
-They shake hands, all three of them. Cries outside.
+*Cries outside.*
 
-LAWRENCE, looking at the camp
+LAWRENCE, *looking at the camp*  
+Do look, Clodds. All these dead who come back to life, these phantoms who rise up. What are they looking at?
 
-Look, Clodds. All those dead come back to life, those ghosts rising. What are they looking at?
+CLODDS, *having come up beside Lawrence, and looking*  
+It is the marshal coming. He is crossing the camp.
 
-CLODDS, coming near Lawrence and looking
+*A storm of voices outside.*
 
-It is the marshal who is coming. He is crossing the camp.
-
-Storm of voices outside.
-
-VOICES FROM THE CAMP
-
+VOICES FROM THE CAMP  
 Herod! Herod!...
 
-LAWRENCE
+LAWRENCE  
+They are hurling abuse at him.
 
-They are abusing him.
+[p. 70] SIMPSON, *displeased*  
+He ought not to have shown himself there.
 
-SIMPSON, displeased
+CLODDS  
+He is walking with slow steps amid the threatening hands, and the howls.
 
-He should not have shown himself there.
+LAWRENCE  
+He is inaccessible to pity.
 
-CLODDS
-
-He walks with small steps amid the threatening hands and the howling.
-
-LAWRENCE
-
-He is impervious to pity.
-
-SIMPSON, displeased
-
+SIMPSON, *displeased*  
 It is not proper. That was not his place.
 
-MILES
+MILES  
+They are going to tear him to pieces.
 
-They will tear him apart.
+RICHARD CARNBY  
+Ah! the slut! did you see? She threw mud at him!
 
-RICHARD CARNBY
-
-Ah, the wretch! Did you see? She threw mud at him!
-
-SOLDIERS
-
+SOLDIERS  
 Hussy!
 
-One of the soldiers takes aim.
+*One of the soldiers takes aim with his rifle.*
 
-RICHARD CARNBY
+RICHARD CARNBY  
+Shoot, then!
 
-Shoot!
+<em>Amid the vociferations, Clifford appears at the back of the stage, climbing the slope of the </em>kopje<em>. With his cane he lifts the muzzle of the leveled rifle. Impassive, he wipes his face and his arms, spattered with mud. The soldiers present arms. He salutes.</em>
 
-Amid the shouting, Clifford appears at the back of the stage, climbing the slope of the kopje. He raises the barrel of the aimed rifle with his cane. Impassive, he wipes his face and arms smeared with mud. The soldiers present arms. He salutes.
+[p. 71] CLIFFORD, *going to Miles*  
+You have visited the camp, doctor. What is there to be done?
 
-CLIFFORD, going to Miles
+MILES  
+There would be too much to be done.
 
-You have visited the camp, doctor. What is to be done?
+CLIFFORD  
+The most pressing.
 
-MILES
+MILES  
+Everything is pressing.
 
-There would be too much to do.
+CLIFFORD, *to Lawrence*  
+Have ditches dug to channel the water that is getting in under the tents. You will requisition all the able-bodied hands among the prisoners.
 
-CLIFFORD
+SIMPSON  
+Never will they consent to work, even for their own good. They make it their point of honor to suffer.
 
-The most urgent.
+CLIFFORD  
+In that case, you will take a detail of soldiers. You hear. *Signs of discontent among the soldiers.* As for the rations, they are insufficient; I have already told you to buy with my own money everything you can find.
 
-MILES
-
-Everything is urgent.
-
-CLIFFORD, to Lawrence
-
-Have ditches dug to channel the water that enters under the tents. You will requisition all able-bodied prisoners.
-
-SIMPSON
-
-They will never consent to work, even for their own good. They make it a point of honor to suffer.
-
-CLIFFORD
-
-In that case, you will take a squad of soldiers. Do you hear? Signs of discontent among the soldiers. As for rations, they are insufficient; I have already told you to buy with my own money whatever you can find.
-
-SOLDIERS, discontented
-
+[p. 72] SOLDIERS, *discontented*  
 Everything for them.
 
-MILES
+MILES  
+The worst is the crowding together of this multitude.
 
-The worst thing is the crowding of this multitude.
+CLIFFORD  
+Always the absurdly excessive application of the orders I give. — Who had this new convoy of women and children brought in?
 
-CLIFFORD
-
-Always the absurdly excessive application of the orders I give. --- Who had this new convoy of women and children brought in?
-
-SIMPSON
-
+SIMPSON  
 General Graham.
 
-CLIFFORD makes a gesture of anger, which he represses
+CLIFFORD, *makes a gesture of anger, which he represses*  
+I said to lock up only those who have openly acted against us.
 
-I said to confine only those who have openly acted against us.
+SIMPSON  
+All are hostile to us. They no longer even hide it. They do their utmost to provoke us, since the proclamation.
 
-SIMPSON
+CLIFFORD  
+Yes, they are all sacrificing themselves to make me odious. The wretches! I had foreseen it. — So be it. What does it matter to me? *A new troop of prisoners crosses the stage.* Still more. *He shrugs his shoulders, and looks at the prisoners, who stare at him insolently.* These are [p. 73] not from this country. *To a young man, very dark, with a fine, beardless face, with intelligent and ardent eyes.* Who are you?
 
-All are hostile to us. They do not even try to hide it anymore. They go out of their way to provoke us, since the proclamation.
+THE PRISONER  
+Italian. Of Ricciotti's legion.
 
-CLIFFORD
+CLIFFORD  
+What have you come here to do? Why do you not stay at home?
 
-Yes, they all sacrifice themselves to make me odious. The wretches! I foresaw it. --- So be it. What do I care? A new group of prisoners passes across the stage. More still. He shrugs his shoulders and watches the prisoners who stare at him insolently. These are not from this region. To a young man, very dark, with fine, beardless features, and intelligent, ardent eyes. Who are you?
-
-THE PRISONER
-
-Italian. From Ricciotti's legion.
-
-CLIFFORD
-
-What are you doing here? Why do you not stay home?
-
-THE PRISONER, impertinent
-
+THE PRISONER, *impertinently*  
 And you?
 
-CLIFFORD
+CLIFFORD  
+What business is it of yours? Italy is not an enemy of England.
 
-What business is it of yours? Italy is not at war with England.
-
-THE PRISONER
-
+THE PRISONER  
 Everything that is unjust is my enemy.
 
-CLIFFORD
-
+CLIFFORD  
 You have enough to do at home.
 
-THE PRISONER
+THE PRISONER  
+I have fought at home too. Proscribed by my country, I serve it by defending the oppressed on its behalf. My fatherland is wherever liberty is violated.
 
-I have fought at home too. Exiled by my country, I serve it by defending the oppressed on its behalf. My homeland is wherever liberty is violated.
-
-CLIFFORD
-
+CLIFFORD  
 Where are you from?
 
-THE PRISONER
-
+[p. 74] THE PRISONER  
 Sicilian. From Caltanisetta.
 
-CLIFFORD
+CLIFFORD  
+I know your country. — I was there, a good many years ago, with your Garibaldi.
 
-I know your country. --- I was there, many years ago, with your Garibaldi.
+THE PRISONER  
+You? — You were one of ours? — And now!...
 
-THE PRISONER
+CLIFFORD  
+Those times are past. It was a madness of hope in the regeneration of the world. The world does not change and will never change. You are half a century behind. Now the nations are contending for the universe. Woe to him who disarms, and who yields for an instant to sentimentalism!
 
-You? --- You were one of us? --- And now!
+THE PRISONER  
+What are your nations to me! I am a citizen of the world. War on your bloody and decrepit Europe! And death to civilization, rather than endure its crimes!
 
-CLIFFORD
+CLIFFORD  
+One does not stop so heavy a machine by throwing oneself under the wheels.
 
-Those times have passed. It was a mad hope in the regeneration of the world. The world does not change and never will. You are half a century behind. Now nations fight over the universe. Woe to whoever disarms and yields for an instant to sentimentalism!
+[p. 75] THE PRISONER  
+Let it crush me! But I shall not be seen, a renegade like you, one day bearing arms against my faith.
 
-THE PRISONER
+CLIFFORD  
+Speak more calmly. You are a child. The task is easy for you. You have no tie, you recognize no law. You do not trouble yourself to know the consequences of your acts, nor whether your escapades are of any use to the cause you serve. I was like you once. You will be like me one day.
 
-What do I care about your nations! I am a citizen of the world. War on your bloody, decrepit Europe! And death to civilization, rather than endure its crimes!
-
-CLIFFORD
-
-One does not stop so heavy a machine by throwing oneself under its wheels.
-
-THE PRISONER
-
-Let it crush me! But I shall not be seen, a renegade like you, to one day bear arms against my faith.
-
-CLIFFORD
-
-Speak more calmly. You are a child. Your task is easy. You have no bonds, you recognize no law. You do not trouble yourself to know the consequences of your acts, nor whether your adventures are of any use to the cause you serve. I was like you once. One day you will be like me.
-
-THE PRISONER
-
+THE PRISONER  
 Never!
 
-CLIFFORD
+CLIFFORD  
+Time levels everything. Time bends, wears down, effaces everything. — Give me your word that you will not escape. You are free.
 
-Time levels all. Time bends, wears down, erases all. --- Give me your word that you will not escape. You are free.
+THE PRISONER  
+I give you my word that I shall seek every means of escaping.
 
-THE PRISONER
+CLIFFORD  
+You will therefore be taken to the Cape, where you will be disposed of. *He salutes him.*
 
-I give you my word that I will seek every means to escape.
+*The prisoner is led away.*
 
-CLIFFORD
+[p. 76] SIMPSON  
+What do these foreigners come to Africa to do? It is incredible, this mania for meddling in other people's affairs!
 
-Then you will be taken to the Cape, where they will dispose of you. He salutes him.
+CLIFFORD, *to Miles*  
+He is happy. I was like that, Miles. It mattered little to me whether I was in accord with the interest of the country, or with reason. I listened only to my instinct. It is very easy to obey one's heart. But the difficult thing is to act without any passion. How is one to hate without youth? And how is one to fight without hatred?
 
-The prisoner is led away.
-
-SIMPSON
-
-What are these foreigners doing in Africa? It is incredible, this mania for meddling in other people's business!
-
-CLIFFORD, to Miles
-
-He is happy. I was like that, Miles. It mattered little to me whether I agreed with the interest of the country or with reason. I listened only to my instinct. It is very easy to obey one's heart. But the difficult thing is to act without any passion. How to hate without youth? And how to fight without hatred?
-
-MILES
-
+MILES  
 It is a trade.
 
-CLIFFORD
-
+CLIFFORD  
 One must be born a bureaucrat.
 
-Debora and her child appear before the marshal.
+*Debora and her child present themselves before the marshal.*
 
-CLIFFORD
+CLIFFORD  
+What have you come here to do, madam?
 
-What are you doing here, madam?
+DEBORA  
+I come to ask for my place among my people; I ask to be shut up in the camp, with the others.
 
-DEBORA
+CLIFFORD  
+I have no reason to accede to your wish.
 
-I come to take my place among my people; I ask to be confined in the camp, with the others.
-
-CLIFFORD
-
-I have no reason to grant your wish.
-
-DEBORA
-
+[p. 77] DEBORA  
 I have a right to be treated like the others.
 
-CLIFFORD
+CLIFFORD  
+God forbid! I am your guest. I shall protect you, as far as it is possible for me, from the injuries of war.
 
-God forbid! I am your guest. I will protect you, as far as possible, from the injuries of war.
+DEBORA  
+I do not want any privilege. It is a dishonor to be sheltered, when the others are suffering.
 
-DEBORA
+CLIFFORD  
+It would be a dishonor for me to consent to your request. You do not know what you are asking. Are you desirous of exposing your child's life?
 
-I do not want any privilege. It is a dishonor to be sheltered while others suffer.
+DEBORA  
+You admit, then, that you have sent these innocents to a certain death?
 
-CLIFFORD
+CLIFFORD  
+I do not have to explain my conduct to you. Favor or disfavor, I will it, that is enough. The will of the victor is the law of the vanquished.
 
-It would be a dishonor for me to consent to your request. You do not know what you are asking. Are you eager to expose the life of your child?
+DEBORA  
+May that law of bronze turn one day against you!
 
-DEBORA
+[p. 78] CLIFFORD  
+We are always ready to undergo the vicissitudes of fortune. Since you cannot change destiny, resign yourself.
 
-Then you admit that you have sent these innocents to certain death?
+DEBORA  
+Never shall we endure the odious force that destroys our rights.
 
-CLIFFORD
+CLIFFORD  
+Have you never abused force yourselves? Is this land yours? When you came to it, did it not belong to others? Were you more respectful of the rights of its possessors?
 
-I do not have to explain my conduct to you. Favor or disfavor, I will it; that suffices. The will of the conqueror is the law of the conquered.
-
-DEBORA
-
-May this iron law one day be turned against you!
-
-CLIFFORD
-
-We are always prepared to endure the vicissitudes of fortune. Since you cannot change destiny, resign yourself.
-
-DEBORA
-
-We shall never endure the odious force that destroys our rights.
-
-CLIFFORD
-
-Have you never yourselves abused force? Is this land yours? When you came here, did it not belong to others? Were you more respectful of the rights of its possessors?
-
-DEBORA
-
+DEBORA  
 What possessors?
 
-CLIFFORD
+CLIFFORD  
+Those Negroes, whom you have enslaved or crushed.
 
-Those Negroes whom you have enslaved or crushed.
+DEBORA  
+And what are those slaves to me? What connection between them and us?
 
-DEBORA
+CLIFFORD  
+They too are men.
 
-And what do I care about those slaves? What connection is there between them and us?
+DEBORA, *shrugging her shoulders*  
+What foolishness!
 
-CLIFFORD
+[p. 79] CLIFFORD  
+They have suffered too.
 
-They too are human beings.
+DEBORA  
+It is not a question of what others suffer. It is a question of what we suffer.
 
-DEBORA, shrugging her shoulders
+CLIFFORD  
+Everything comes from God. Bow down.
 
-What nonsense!
+DEBORA  
+It is in God that I hope, it is he who will avenge us.
 
-CLIFFORD
-
-They too have suffered.
-
-DEBORA
-
-It is not about what others suffer. It is about what we suffer.
-
-CLIFFORD
-
-Everything comes from God. Bow your head.
-
-DEBORA
-
-It is in God that I hope; it is he who will avenge us.
-
-CLIFFORD
-
+CLIFFORD  
 It is he who has struck you.
 
-DEBORA
-
+DEBORA  
 Never! God is with us.
 
-CLIFFORD
+CLIFFORD  
+He is with us too. His name is inscribed on our flags.
 
-He is with us too. His name is inscribed on our banners.
+DEBORA  
+That is not our God. Yours is not God. God is persecuted by you. But he will be the stronger, he will crush you beneath him, like straws under the wheel of a wagon.
 
-DEBORA
+[p. 80] CLIFFORD  
+And if your faith is mistaken? If God has abandoned you?
 
-He is not our God. Yours is not God. God is persecuted by you. But he will be the strongest; he will crush you beneath him, like straw beneath a cart wheel.
-
-CLIFFORD
-
-And if your faith is wrong? If God has abandoned you?
-
-DEBORA
-
+DEBORA  
 That cannot be. There would be no God.
 
-CLIFFORD
-
+CLIFFORD  
 Who knows?
 
-DEBORA
+DEBORA  
+Then, there would remain ourselves. Bombard our towns, ravage our land, exterminate, if you can, all the males of our race, rape the women and the girls. Their children, your children will carry out the vengeance against you. (1)
 
-Then there would still be us. Bombard our cities, ravage our land, exterminate, if you can, all the males of our race, violate the women and girls. Their children, your children, will execute vengeance against you. (1)
+[footnote: (1) "You may bombard our towns and destroy our villages, massacre the young men, the old men and the children. You will pacify Africa as three centuries ago Cromwell pacified Ireland. It will be silence, but it will not be peace. Exterminate, if you can, the entire male population. Provided there remain five thousand pregnant African women, they will reconstitute a people like the one you will believe you have destroyed." — OLIVE SCHREINER.]
 
-CLIFFORD
+CLIFFORD  
+Madam, do not, I beg you, mix these innocent beings in our hatred. Keep their hearts sheltered from our ills: they will know them only too soon.
 
-Madam, please do not mix into our hatred these innocent beings. Keep their hearts sheltered from our ills: they will know them only too soon.
+*He bends down toward the child, who, grown familiar with him, looks at him, and plays with the sword knot of his saber.*
 
-He bends toward the child, who, having grown familiar with him, looks at him and plays with the sword-knot of his saber.
-
-(1) "You may bombard our cities and destroy our villages, massacre the young, the old, and the children. You will pacify Africa as three centuries ago Cromwell pacified Ireland. It will be silence, but it will not be peace. Exterminate, if you can, the entire male population. Provided there remain five thousand pregnant African women, they will reconstitute a people like the one you think you have destroyed." --- OLIVE SCHREINER.
-
-DEBORA
-
+[p. 81] DEBORA  
 Do not touch him. You killed his father.
 
-CLIFFORD
+CLIFFORD  
+Do not be so hard: it is one unfortunate embracing another unfortunate.
 
-Do not be so harsh: it is one unhappy soul embracing another.
+*He has sat down on a bank, and takes the child on his knees. The conversation takes place apart from the others.*
 
-He has sat on a bank of earth and takes the child on his knees. The conversation takes place apart from the others.
-
-DEBORA, after a silence, in a lower voice
-
+DEBORA, *after a silence, in a lower voice*  
 What did your child die of?
 
-CLIFFORD
+CLIFFORD  
+Of diphtheria.
 
-Diphtheria.
+DEBORA  
+Your wife too? *Clifford nods yes.* She died before him?
 
-DEBORA
+CLIFFORD  
+She lived on after.
 
-Your wife too? Clifford nods. She died before him?
+DEBORA  
+Poor woman! *Clifford kisses the child.* Sir, you have known suffering; how can you have the cruelty to cause it around you?
 
-CLIFFORD
+CLIFFORD  
+We do not do what we will. Our actions are attributed to us, because we are [p. 82] the leaders. The higher we are in command, the more we must serve.
 
-She lived after.
+DEBORA  
+I do not admit these sorry excuses. Each is responsible for what he does. You said it yourself. I would rather hate you than despise you.
 
-DEBORA
+CLIFFORD  
+I accept the responsibility for my acts; but the order does not come from me, it comes from the fatherland. I am a soldier, I obey.
 
-Poor woman! Clifford kisses the child. Sir, you have known suffering; how can you have the cruelty to cause it around you?
+DEBORA  
+Did you renounce your rights as a man, in becoming a soldier? I had been told so: such are your armies. The will of the leader, that is their only law. Should it please him to have their brothers massacred, the soldiers of Europe do not hesitate, they say. And it is you who claim to bring us civilization? We are freer than you. We recognize only one master: our conscience.
 
-CLIFFORD
+CLIFFORD  
+The world is less simple than you believe. Your view is bounded by these empty spaces, where the individual reigns, with nothing to check his action but God. You do not know those human [p. 83] anthills, those great States of Europe, where man disappears in the midst of men. Above the laws of the individual, there are the laws of the nation; and it is in vain that he would attempt to resist. He would be ground to pieces, and others would assume his task. If I were not here, another would have my place, and would perhaps use it more pitilessly than I.
 
-We do not do what we wish. Our actions are attributed to us because we are the chiefs. The higher we are in command, the more we must serve.
+DEBORA  
+One authorizes every cowardice, under this pretext that one is preventing a little evil, that one is doing a little good. This mediocre kindness is the worst of vices; for it corrupts the weak. All or nothing! Enemies or friends! There are degrees in crime; but the least is crime.
 
-DEBORA
+CLIFFORD  
+Farewell, madam.
 
-I do not accept these sorry excuses. Each person is responsible for what he does. You said so yourself. I prefer to hate you than to despise you.
+*He dismisses her coldly.*
 
-CLIFFORD
+DEBORA  
+No, it is not possible. You are better than your acts. You are forcing yourself to be hard. In the name of God! you will not accomplish this abominable task, you will not destroy a just people. Consider that it depends on you to reduce to silence the last voices that cry out for justice, to kill the last free army.
 
-I accept responsibility for my actions; but the order does not come from me, it comes from the fatherland. I am a soldier, I obey.
+[p. 84] CLIFFORD  
+Do you think that it is I who animate these masses in motion? I direct them, but they carry me along. Were I to have the unreason to think as you do, there would be only one soldier changed in my army.
 
-DEBORA
+DEBORA  
+At least, if you cannot prevent this crime, do not carry it out, not you!
 
-Have you renounced your human rights in becoming a soldier? I was told: such are your armies. The will of the chief is their only law. Should it please him to have their brothers massacred, the soldiers of Europe do not hesitate, it is said. And you claim to bring us civilization? We are freer than you. We recognize only one master: our conscience.
-
-CLIFFORD
-
-The world is less simple than you think. Your view is bounded by these desert spaces, where the individual reigns without anything controlling his action but God. You do not know those human anthills, those great states of Europe, where man disappears among men. Above the laws of the individual, there are the laws of the nation; and it is in vain that he would try to resist. He would be crushed, and others would assume his task. If I were not here, another would have my place, and might use it perhaps more pitilessly than I.
-
-DEBORA
-
-One excuses all cowardice under the pretext that one prevents a little evil, does a little good. This mediocre goodness is the worst of vices; for it corrupts the weak. All or nothing! Enemies or friends! There are degrees in crime; but the least is still crime.
-
-CLIFFORD
-
-Good-bye, madam.
-
-He dismisses her coldly.
-
-DEBORA
-
-No, it cannot be. You are better than your actions. You force yourself to be harsh. In God's name! You will not carry out this abominable task, you will not destroy a just people. Think that it depends on you to silence the last voices crying for justice, to kill the last free army.
-
-CLIFFORD
-
-Do you think it is I who animate these masses in motion? I direct them, but they carry me along. Even if I had the madness to think as you do, there would only be one soldier changed in my army.
-
-DEBORA
-
-At least, if you cannot prevent this crime, do not execute it, you!
-
-CLIFFORD
-
+CLIFFORD  
 Enough, madam, we cannot understand each other.
 
-DEBORA
+DEBORA  
+Yes, you do understand, you understand... *She takes his hand. They look at each other in silence.* In the name of your dead!
 
-Yes, you understand, you understand... She takes his hand. They look at each other in silence. In the name of your dead!
+*Clifford turns away without speaking.*
 
-Clifford turns away without speaking.
+DEBORA, *seizing her child, and bringing his face close to Clifford's*  
+Look at him, look at the murderer of your kin! Look at him well, so as to remember him, when you are dead, and to cry out against him and against his child before the Lord, with the thousands of innocents exterminated like you!
 
-DEBORA, seizing her child and pressing his face close to Clifford's
-
-Look at him, look at the murderer of your people! Look at him well, so you will remember him when you are dead, and cry out against him and against his child before the Lord, with the thousands of innocents exterminated like you!
-
-CLIFFORD, to Clodds
-
+[p. 85] CLIFFORD, *to Clodds*  
 Take them back.
 
-DEBORA
+DEBORA  
+Let me go with my brothers.
 
-Let me go with my brethren.
+*Clifford, seated, mute, makes a sign to Clodds.*
 
-Clifford, seated, silent, signals to Clodds.
+DEBORA  
+Take care: it would be better for you that I were a prisoner in this camp. Lock me up!
 
-DEBORA
+*Clifford looks the other way. Soldiers approach Debora.*
 
-Beware: it would be better for you if I were a prisoner in that camp. Lock me up!
-
-Clifford looks away. Soldiers approach Debora.
-
-DEBORA
-
+DEBORA  
 God's will be done!
 
-She is led away with the child. A silence.
+*She is led away with the child.*
 
-LEWIS-BROWN, arriving in a hurry
+*A silence.*
 
-Where is the marshal? I must speak to him. --- Ah! He sees Clifford and goes to him. Marshal...
+LEWIS-BROWN, *arriving in a great bustle*  
+Where is the marshal? I must speak to him. — Ah!... *He sees Clifford and goes to him.* Marshal...
 
-CLIFFORD, rising abruptly and looking at Lewis-Brown with cold anger
+CLIFFORD, *rising abruptly and looking at Lewis-Brown with cold anger*  
+Ah! there you are, you! What do you want?
 
-Ah, there you are! What do you want?
+LEWIS-BROWN, *without heeding Clifford's tone*  
+Marshal, it is urgent. Water is invading the shafts. Guld-Fontein is threatened. I must have a hundred or so men to combat the flooding. Kindly give orders.
 
-LEWIS-BROWN, paying no attention to Clifford's tone
+[p. 86] CLIFFORD, *his lips tight*  
+I shall give no order.
 
-Marshal, it is urgent. Water is flooding the shafts. Guld-Fontein is threatened. I need a hundred men to fight the flooding. Please give the orders.
+LEWIS-BROWN, *stupefied*  
+I think that you have not quite understood me...
 
-CLIFFORD, lips tight
+CLIFFORD  
+I think that you, you have understood me. I shall give no order.
 
-I will give no orders.
-
-LEWIS-BROWN, stupefied
-
-I think you have not understood me.
-
-CLIFFORD
-
-I think you have understood me. I will give no orders.
-
-LEWIS-BROWN, dismayed
-
+LEWIS-BROWN, *dismayed*  
 But why?
 
-CLIFFORD
+CLIFFORD  
+Because my soldiers are exhausted, and because I am reserving their strength for other tasks.
 
-Because my soldiers are exhausted, and I am reserving their strength for other tasks.
+LEWIS-BROWN, *irritated*  
+Marshal!... I see that I have explained myself badly. I do not ask, I demand.
 
-LEWIS-BROWN, irritated
+CLIFFORD, *bursting out*  
+You demand!... Are you the master? Is it you that the army obeys? Come now, do you believe that it is for love of you and of your gold that my soldiers get themselves killed, that I compromise my honor, — I do not speak of my life. It is quite enough that the world believes it. It is quite enough that you have drawn the country into this disastrous war, by deceiving it [p. 87] with your lies, that you have deliberately confused the fatherland with your speculations, that you have knowingly sent thousands of beings to their death, by ordering victories for a fixed date. It is quite enough that you are to exploit the land fattened with our blood. Let the land and the gold belong to you: our blood does not belong to you. We are dying to efface the stain stamped upon the honor of the nation by the clique of Stock Exchange speculators.
 
-Marshal! I see I have expressed myself badly. I am not asking, I am demanding.
+LEWIS-BROWN  
+Marshal... these words... I shall not tolerate...
 
-CLIFFORD, exploding
+CLIFFORD  
+You shall tolerate them. What is said, is said.
 
-You are demanding!... Are you the master? Is it you the army obeys? Do you think it is for love of you and your gold that my soldiers get killed, that I compromise my honor --- I do not speak of my life? It is quite enough that the world believes it. It is quite enough that you have engaged the country in this disastrous war by deceiving it with your lies, that you have deliberately confused the fatherland with your speculations, that you have knowingly sent thousands of beings to their death by ordering victories on fixed dates. It is quite enough that you are to exploit the earth fertilized by our blood. Let the earth and the gold belong to you: our blood does not belong to you. We die to efface the stain stamped on the nation's honor by the clique of stock-market speculators.
+LEWIS-BROWN  
+But it is ruin!... Consider, I beg you,... coolly,... do not be angry... The mines flooded... If one does not act at once, it will take a year before the works can be resumed... What do you expect me to do?
 
-LEWIS-BROWN
+CLIFFORD  
+What does it matter to me?
 
-Marshal... these words... I will not tolerate...
+LEWIS-BROWN  
+That is not admissible! You forget that the interests of the Company I represent are [p. 88] not distinct from those of the government... Gold too is a part of the country's greatness... This is acting as a seditionist... Take care. I shall complain...
 
-CLIFFORD
+CLIFFORD  
+The telegraph is there. Write to the government. Repeat my words. Say that as long as I command here, I shall command here alone, and that the first time a general of the Stock Exchange takes it into his head to give me orders, I shall have him taken back under escort to the coast; — and if they are not satisfied, here is my resignation!
 
-You will tolerate. What is said is said.
-
-LEWIS-BROWN
-
-But it is ruin!... Consider, I beg you... calmly... do not be angry. The mines flooded... If one does not act at once, it will take a year before work can be resumed... How do you expect me to manage?
-
-CLIFFORD
-
-What do I care?
-
-LEWIS-BROWN
-
-This is inadmissible! You forget that the interests of the Company I represent are not separate from those of the government... Gold too is a part of the country's greatness... This is acting seditiously... Beware. I shall complain...
-
-CLIFFORD
-
-The telegraph is there. Write to the government. Repeat my words. Say that as long as I command here, I shall command alone, and that the first time a general of the Exchange presumes to give me orders, I shall have him escorted to the coast; --- and if they are not satisfied, here is my resignation!
-
-LEWIS-BROWN, crushed
-
+LEWIS-BROWN, *aghast*  
 Marshal...
 
-The bystanders listen, stupefied. The doctor signals to Lewis-Brown to be silent, and to the others to stand back. --- Crushing silence. --- Lewis-Brown, to whom the doctor speaks in a low voice, moves away, furious and troubled.
+*Those present listen, stupefied. The doctor signs to Lewis-Brown to be silent, and to the others to draw aside. — Crushing silence. — Lewis-Brown, to whom the doctor speaks in a low voice, moves off, furious and shaken.*
 
-MILES, approaching Clifford, whose excitement drops at once after Lewis-Brown's departure
+MILES, *goes up to Clifford, whose overexcitement drops all at once, after Lewis-Brown's departure*  
+I see well enough that the illness is growing worse, my poor friend. What has happened, then? I have never seen you like this. You, so much master of yourself! We have been living together for a good many years; and we have passed through difficult moments. In India, in Afghanistan, in Egypt, we had bad days. Yet nothing touched your impassivity. And it is this wretched Lewis who has the privilege of [p. 89] putting you beside yourself! What has that imbecile done to you? Take care, my friend.
 
-I can see that the trouble is worsening, my poor friend. What has happened? I have never seen you like this. You, so self-controlled! We have lived together for many years, and we have been through difficult moments. In India, in Afghanistan, in Egypt, we had bad days. Yet nothing touched your impassibility. And it is this poor Lewis who has the privilege of putting you beside yourself! What has this imbecile done to you? Be careful, my friend.
+CLIFFORD  
+Yes, I feel it, it is ridiculous. One ought not to do that rabble the honor of being moved by their words. But I was stifling; I can no longer constrain myself. Enough of this, Miles, enough of this.
 
-CLIFFORD
+MILES  
+What is there that is new? Nothing is changed. Everything is today what it was yesterday.
 
-Yes, I feel it, it is ridiculous. One should not do these scoundrels the honor of being moved by their words. But I was choking; I cannot restrain myself any longer. Enough, Miles, enough.
+CLIFFORD  
+Yes, that is just it.
 
-MILES
+MILES  
+You see, Clifford, the trouble comes, in good part, from the mania you have had for some time of wanting to analyze yourself, to analyze everything you do, to understand people and things. I was observing you just now. You go and question a prisoner, a woman, you argue with them. It is bad for action, bad for the health of the mind. One must never seek to enter into the thought of others. All very well for a man of letters, who is always talking and who does nothing, like that poor Carnby. But we who have work to do, what use is it to us? We waste [p. 90] our time; and when one's head is already none too steady, like yours at this moment, — you forgive me, Clifford? — it is dangerous. Is there any good sense in seeking out one's adversary's reasons for acting? Of course! one knows very well that everything has reasons. If one wanted to take account of them, one would end by no longer being able to stir the tip of one's finger. I know only one remedy for you: not to think.
 
-What is new? Nothing has changed. Everything today is as it was yesterday.
+CLIFFORD  
+Not to think, that is easy for you to say! — But no, my dear fellow, you are mistaken; it is not their reasons that trouble me. All reasons are worth the same, ours and theirs: they are not worth much. It is *something else* that I cannot bear. The rest, you have seen it, I can pass over, — however unpleasant it may be to wage a war in which one does not believe. But *that*, that is too much.
 
-CLIFFORD
+MILES  
+What is it then, my friend?
 
-Yes, that is precisely it.
-
-MILES
-
-You see, Clifford, the trouble comes in good part from your habit lately of wanting to analyze yourself, analyze everything you do, understand people and things. I was watching you just now. You go and interrogate a prisoner, a woman, you discuss with them. It is bad for action, bad for the health of the mind. One should never try to enter the thoughts of others. Good for a literary man, who talks forever and does nothing, like poor Carnby. But we who have work to do, what good is it to us? We waste our time; and when one's head is not very steady, as yours is not at present --- you will forgive me, Clifford? --- it is dangerous. Is there any sense in seeking the reasons for one's adversary's actions? Of course! One knows well that everything has reasons. If one tried to take them all into account, one would end by not being able to move a finger. I know only one remedy for you: do not think.
-
-CLIFFORD
-
-Not think --- that is easy for you to say! --- But no, my dear fellow, you are mistaken; it is not their reasons that trouble me. All reasons are equal, ours and theirs: they are not worth much. It is something else I cannot bear. The rest, as you have seen, I can pass over --- unpleasant as it is to wage a war one does not believe in. But that is too much.
-
-MILES
-
-What is it, then, my friend?
-
-CLIFFORD
-
+CLIFFORD  
 Nothing. It is something that happened just now.
 
-MILES
+MILES  
+Just now? — Could it be?... — Come, — I had had a suspicion of it the other day; yet I [p. 91] did not think... Can it be that this woman has turned your head?
 
-Just now? --- Could it be?... --- Let me see, --- I had a suspicion the other day; I did not think, however... Is it possible that this woman has turned your head?
-
-CLIFFORD
-
+CLIFFORD  
 What woman?
 
-MILES
+MILES  
+A fine question. The one who was there.
 
-A fine question. The one who was here.
+CLIFFORD, *after searching his mind for a moment*  
+You are stupid, Miles. — No, no, all that is over. God forbid that I should forget my poor Maud, asleep in this earth! Fie, how could you believe it?
 
-CLIFFORD, after reflecting a moment
+MILES  
+Pooh! neither death, nor piety, nor any reason has ever stood in the way of that kind of madness. What is there impossible in it? She certainly has a feeling for you, she does.
 
-You are stupid, Miles. --- No, no, all that is over. God forbid that I should forget my poor Maud, sleeping in this earth! Shame, how could you think it?
+CLIFFORD  
+You are mad. She whose husband I put to death, she who assails me with her threats full of hatred!
 
-MILES
+MILES  
+Yes, yes, that is their way. A woman's words mean nothing. Believe me, I know about such things. I looked at her well. She puts too much passion into her hatred.
 
-Pah! Neither death, nor piety, nor any reason has ever been an obstacle to that kind of folly. What is impossible about it? She has feelings for you, she does.
+[p. 92] CLIFFORD, *curtly*  
+So much the worse for her. And what does it matter to me? — No, I pity her, that is all, I pity her; and it is not even for her.
 
-CLIFFORD
-
-You are mad. She whose husband I killed, she who assails me with her hateful threats!
-
-MILES
-
-Yes, yes, those are their ways. A woman's words mean nothing. Believe me, I know about these things. I watched her closely. She puts too much passion into her hatred.
-
-CLIFFORD, curtly
-
-So much the worse for her. And what do I care? --- No, I pity her, that is all, I pity her; and it is not even for her.
-
-MILES
-
+MILES  
 For whom, then?
 
-CLIFFORD
+CLIFFORD  
+You saw that child?
 
-You have seen this child?
+MILES  
+That little one she drags about everywhere with her?
 
-MILES
-
-That little one she drags everywhere with her?
-
-CLIFFORD
-
+CLIFFORD  
 Did you notice?...
 
-MILES
-
+MILES  
 Notice what?
 
-CLIFFORD
-
+CLIFFORD  
 Enough of this! I cannot bear it.
 
-MILES
+MILES  
+What? that child? I do not understand.
 
-What? This child? I do not understand.
+CLIFFORD  
+All the rest, you see, all the rest, but not that! — Enough on that subject. I have struggled too much against myself. I am stopping at last.
 
-CLIFFORD
+[p. 93] MILES  
+That is to say that you want?...
 
-All the rest, you see, all the rest, but not that! --- Enough on the subject. I have struggled too long against myself. I stop at last.
+CLIFFORD  
+To resign the command, yes.
 
-MILES
+MILES  
+Wait a little longer.
 
-That is to say, you want to...?
+CLIFFORD  
+Wait, always wait. From day to day, I am drawn along by that word. I have spent my life putting off until the morrow, in order to live.
 
-CLIFFORD
-
-Resign my command, yes.
-
-MILES
-
-Wait a while longer.
-
-CLIFFORD
-
-Wait, always wait. Day by day, I am carried along by that word. I have spent my life putting off until tomorrow, in order to live.
-
-MILES
-
+MILES  
 We are on the eve of the outcome.
 
-CLIFFORD
+CLIFFORD  
+No, I see better than you how much suffering and blood this war will still demand. And even if it were the end, I yield the honor of it to others.
 
-No, I see better than you how much suffering and blood this war will still demand. And even if this were the end, I yield the honor to others.
+MILES  
+You must be very far from your normal state, not to go to the end of the road which you agreed to enter upon.
 
-MILES
+CLIFFORD  
+Well, yes, I am ill, Miles, in truth. You know it very well. Let another take my place. [p. 94] Am I indispensable to the army? Can I not be replaced?
 
-You must be very much out of your normal state, not to go to the end of the road where you agreed to enter.
+MILES  
+Assuredly. The successor is already marked out: Graham.
 
-CLIFFORD
+CLIFFORD  
+He or another. England has no lack of good officers.
 
-Well, yes, I am ill, Miles, truly. You know it well. Let another take my place. Am I indispensable to the army? Can I not be replaced?
+MILES  
+Until she makes her choice, it is he who will complete your work.
 
-MILES
+CLIFFORD  
+Let him have, then, the sad glory of attaching his name to it!
 
-Certainly. The successor is all but designated: Graham.
+AN AIDE-DE-CAMP, *bringing a message*  
+Marshal...
 
-CLIFFORD
+CLIFFORD *reads. — Triumphant*  
+I have them! — Simpson! Lawrence! — Well, I had wagered it. They are running themselves through on their own swords.
 
-He or another. England does not lack good officers.
+MILES  
+What have you invented now?
 
-MILES
+CLIFFORD, *in the same manner*  
+You see, it is of no use, when one wants to conquer, to seek to impose one's plans on the enemy. One must pretend to enter into his, serve him [p. 95] the bait he uses with you, and turn his own weapons against him. Eh! doctor, it is good sometimes, whatever you may say of it, to have the mania of seeking to read in the mind of others.
 
-Pending the choice, it is he who will finish your work.
+*He writes orders on his knee, which he gives to Lawrence.*
 
-CLIFFORD
-
-Then let him have the sad glory of attaching his name to it!
-
-AN AIDE-DE-CAMP, bringing a message
-
-Marshal.
-
-CLIFFORD reads. Triumphant
-
-I have them! --- Simpson! Lawrence! --- Well, I had wagered it. They are running onto the blade themselves.
-
-MILES
-
-What have you concocted now?
-
-CLIFFORD, exultant
-
-You see, it is no use, when one wants to win, trying to impose one's plans on the enemy. One must pretend to enter into his, serve him the bait he uses on you, and turn his own weapons against him. Well, doctor, it is sometimes good, whatever you say, to have the habit of trying to read the minds of others.
-
-He writes orders on his knee and gives them to Lawrence.
-
-GRAHAM, arriving
-
+GRAHAM, *arriving*  
 The enemy is coming.
 
-CLIFFORD, very cold
-
+CLIFFORD, *very cold*  
 I know.
 
-GRAHAM
+GRAHAM  
+He has suddenly turned about, and is marching on Harcourt's division. I thought indeed that that was the weak point, and that it was dangerous to strip it, by launching the cavalry in pursuit of the fugitives.
 
-He has suddenly turned about and is marching on Harcourt's division. I well thought that was the weak point, and that it was dangerous to strip it by launching the cavalry in pursuit of the fugitives.
+CLIFFORD  
+Very good. Let them be.
 
-CLIFFORD
+GRAHAM  
+Harcourt is asking for reinforcements.
 
-Very well. Let them come.
-
-GRAHAM
-
-Harcourt asks for reinforcements.
-
-CLIFFORD
-
+CLIFFORD  
 Let him fall back.
 
-GRAHAM
-
+GRAHAM  
 They will be masters of the pass.
 
-CLIFFORD
-
+CLIFFORD  
 Let them pass.
 
-GRAHAM
+[p. 96] GRAHAM  
+They must have spies everywhere. Who can have informed them so quickly that the road was free?
 
-They must have spies everywhere. Who could have alerted them so quickly that the route was clear?
+CLIFFORD  
+I.
 
-CLIFFORD
+GRAHAM  
+You? — Ah! that is different.
 
-I did.
+CLIFFORD  
+They want to force the pass. As they please. I want it too. — Let them enter it. But they shall stay there.
 
-GRAHAM
+GRAHAM  
+Their retreat...
 
-You? --- Ah, that is different.
+CLIFFORD  
+...is cut off. I knew that they would be here tonight. Harcourt's cavalry, after a feigned pursuit, has orders to fall back behind them by forced marches. You yourself, Graham, are to go this instant, by Utrecht and Nazareth, and close in on the pass, which you will enter in their wake. The crests of the hills are occupied. As for us, we have only to wait, in ambush. The game comes of itself.
 
-CLIFFORD
+THE OFFICERS  
+Hurrah! — They will not come out of it alive this time.
 
-They want to force the pass. As they please. I want it too. --- Let them enter. But they will stay there.
+[p. 97] SIMPSON  
+The president, they say, is with them.
 
-GRAHAM
+LAWRENCE  
+It is the *coup de grâce* for this wretched little people.
 
-Their retreat?
-
-CLIFFORD
-
-Is cut off. I knew they would be here tonight. Harcourt's cavalry, after a feigned pursuit, has orders to fall back behind them in forced marches. You yourself, Graham, you will now, via Utrecht and Nazareth, wheel back onto the pass, where you will enter on their heels. The crests of the hills are occupied. As for us, we have only to wait, in ambush. The game comes of its own accord.
-
-THE OFFICERS
-
-Hurrah! --- They will not escape this time.
-
---- The president, they say, is with them.
-
-LAWRENCE
-
-It is the death blow for this wretched little people.
-
-CLODDS
-
+CLODDS  
 They will never surrender.
 
-SIMPSON
-
+SIMPSON  
 It is extermination.
 
-GRAHAM, vexed
+GRAHAM, *vexed*  
+I see with pleasure that you know how, when need be, to use drastic means. — My compliments.
 
-I am pleased to see that you know, when necessary, how to use extreme measures. --- My compliments.
-
-CLIFFORD
-
+CLIFFORD  
 To work!
 
-He shivers.
+*He shivers.*
 
-MILES
+MILES  
+Your teeth are chattering. Take a cloak. The rain is icy. This accursed country breathes fever.
 
-Your teeth are chattering. Put on a coat. The rain is freezing. This accursed country blows death.
+GRAHAM  
+You seem unwell. Are you not afraid of aggravating your illness?
 
-GRAHAM
+[p. 98] CLIFFORD  
+I am well, sir, I am well. — Come!
 
-You seem unwell. Do you not fear aggravating your illness?
+*They go out.*
 
-CLIFFORD
+MILES, *following them*  
+Hand in his resignation? — A drunkard's oath, or a hunter's. He who has drunk will drink. He who has killed will kill. One pities the game; but it is none the better for it.
 
-I am fine, sir, I am fine. --- Come!
+*He goes out.*
 
-They exit.
+*The soldiers of the post remain alone. Night is coming. Owen and Alan are seated near a fire. — A silence.*
 
-MILES, following them
+ALAN  
+When will it be finished?
 
-Resign? --- Drunkard's oath or hunter's oath. He who has drunk will drink. He who has killed will kill. One pities the quarry; but it fares no better.
+OWEN  
+I can see they're going to play them some other ugly trick, tonight, those poor devils.
 
-He exits.
+ALAN  
+If only it's finished quickly! Since they must be killed, let them hurry up.
 
-The soldiers of the post remain alone. Night falls. Owen and Alan are sitting near a fire. A silence.
+OWEN  
+To be sure. When you kill an animal, you mustn't make it suffer.
 
-ALAN
+*A silence.*
 
-When will this be over?
-
-OWEN
-
-I can see they are going to play another dirty trick tonight on those poor devils.
-
-ALAN
-
-If only it could be over quickly! Since they must be killed, let us get on with it.
-
-OWEN
-
-Of course. When one kills an animal, one should not make it suffer.
-
-A silence.
-
-ALAN
-
+ALAN  
 How angry the marshal was!
 
-OWEN
+[p. 99] OWEN  
+Since we lost madam and the little boy, he is quite changed. Even so, in the daytime, one doesn't notice it too much; he keeps busy, he doesn't think. But in the evening, alone, in his quarters, he stays absorbed for hours, without moving; or he talks all to himself. He doesn't sleep. He who is so polite and so gentle as a rule, he gets angry with me, for the least thing. I listened to him the other night. He was talking about his little one.
 
-Since we lost the mistress and the little boy, he is quite changed. In the daytime, one does not notice too much; he keeps busy, he does not think. But in the evening, alone at home, he sits absorbed for hours, without moving; or he talks to himself. He does not sleep. He who is usually so polite and gentle, he loses his temper with me over the slightest thing. I listened to him the other night. He was talking about his little one.
+ALAN  
+Poor man! Why does the good Lord allow us to have children, if it is to take them back straight away?
 
-ALAN
+OWEN  
+Ah! it is always good to have had them for your own, a few years, those little creatures.
 
-Poor man! Why does the good Lord allow us to have children, if it is only to take them back at once?
+ALAN  
+It gives too much pain afterward, when they go.
 
-OWEN
+OWEN  
+We know well enough that everything ends in pain. You must take the world as it is.
 
-Ah, it is always good to have had them to oneself for a few years, those little beings.
+ALAN  
+If there were only one's own pain! but they are made to suffer, they too.
 
-ALAN
+[p. 100] OWEN  
+It is better to suffer and to have been, — isn't that so?
 
-It causes too much grief afterward, when they go.
+ALAN  
+Maybe so. But I don't know why.
 
-OWEN
+OWEN  
+Nor I. But I feel it.
 
-One knows well that everything ends in grief. One must take the world as it is.
+ALAN  
+How hard everything is to understand, everything!
 
-ALAN
+*He points mechanically to the sky and the plain.*
 
-If it were only one's own grief! But one makes them suffer, too.
+*A silence.*
 
-OWEN
+OWEN  
+We mustn't let the fire go out. *He stirs the embers.* You're soaked by the rain, all day long. And when the sun has just set, a sheet of ice falls on your shoulders.
 
-It is better to have suffered and been, is it not?
-
-ALAN
-
-Perhaps so. But I do not know why.
-
-OWEN
-
-Nor do I. But I feel it.
-
-ALAN
-
-How difficult everything is to understand, everything!
-
-He vaguely gestures toward the sky and the plain. A silence.
-
-OWEN
-
-We must not let the fire go out. He stirs the embers. One is drenched by the rain, all day long. And when the sun has just set, an icy chill falls on your shoulders.
-
-ALAN
-
+ALAN  
 Look over there, Owen.
 
-OWEN
+OWEN  
+Fires on the hills. It's the enemy.
 
-Fires on the hills. That is the enemy.
+ALAN  
+Fires like at home. They used to signal to each other, from mountain to mountain.
 
-ALAN
+[p. 101] OWEN  
+And the bagpipes used to answer each other in the night.
 
-Fires like ours. They used to signal to each other, from mountain to mountain. And the bagpipes answered in the night.
+ALAN  
+And the cowbells, you remember, Owen?
 
-ALAN
+OWEN  
+You would think you heard them passing all around you. They came out of the lakes and the grasses of the meadow.
 
-And the cowbells, do you remember, Owen?
+ALAN  
+The lakes! The stars swarmed in them. It was like fishes.
 
-OWEN
+OWEN  
+How far away we are, Alan! — And why did we come?
 
-One thought one heard them passing around one. They came out of the lakes and the grass of the meadow.
-
-ALAN
-
-The lakes! The stars swarmed in them. It was like fish.
-
-OWEN
-
-How far away we are, Alan! --- And why did we come?
-
-ALAN
-
+ALAN  
 Why?
 
-A NON-COMMISSIONED OFFICER, calling
+A NON-COMMISSIONED OFFICER, *calling*  
+Alan! *Alan gets up without answering.*
 
-Alan! Alan rises without answering.
+OWEN  
+You're going?
 
-OWEN
+ALAN  
+It's my turn on sentry duty.
 
-You are leaving?
+[p. 102] OWEN  
+Well, then! — Luckily, the rain has stopped now.
 
-ALAN
+ALAN  
+I don't know what's the matter with me. I am sad.
 
-It is my turn on watch.
+OWEN  
+So am I. It isn't cheerful.
 
-OWEN
+ALAN  
+Ah, well!...
 
-Come! --- Fortunately, the rain has stopped.
+*He moves off.*
 
-ALAN
+OWEN  
+Keep your eyes open. The enemy is far off. But you're never sure.
 
-I do not know what is the matter with me. I am sad.
+*Alan joins a patrol which is moving off. Other soldiers come back from sentry duty, and approach the fire. They warm themselves, eat and smoke.*
 
-OWEN
+SOLDIERS  
+I'm frozen to the bone. — Beastly weather!
 
-So am I. It is not cheerful.
+— Just look at that. *He shows his shoes.* Soles full of holes. Nothing holds together any more.
 
-ALAN
+— And in the evening, to set yourself up again, that's what we get to eat! Just enough not to croak!
 
-Well then!
+— And afterward, we'll go and lie down in the mud and the water!
 
-He moves away.
+— Curse it! we'd be better off dead.
 
-OWEN
+[p. 103] — You're very delicate. You've been spoiled. If you had got into the habit, like me, from your childhood, of making your bed in the mud of London, you'd find that the mud here smells good. We don't have enough to eat? We have something all the same. We can warm ourselves; and we have nothing to worry about. We have nothing to think about. I don't find that so wretched. Whether it's fine or foul, whether we do this or that, I don't give a damn. When all's said and done, we're still heroes.
 
-Keep your eyes open. The enemy is far. But one is never sure.
+— Pretty heroes! If only we did some fighting! But there's no way. As soon as we arrive, they clear out. We go in front, they pass behind. We go behind, they pass in front. We never see them, even when they are there; you're strolling along quietly, you get a bullet; impossible to say where it comes from. They slip off through the grass like snakes. They're not men. They're ghosts.
 
-Alan joins a patrol that moves off. Other soldiers return from watch and approach the fire. They warm themselves, eat, and smoke.
+— It seems we have them, this time.
 
-SOLDIERS
+— Yes, yes, I know that song. That makes the twentieth time.
 
---- I am frozen to the bone. --- Damned weather!
+— Maybe it's the right one.
 
---- Look at this. He shows his shoes. Soles with holes. Nothing holds together.
+EBENEZZER. — Ah! if it were!... Ah! the swine! haven't they made us suffer enough! Good God! If we have them this time, it will do us good to take revenge, to break their backs, to pound their brains out. Brutes!
 
---- And in the evening, to recover, here is what we have to eat! Just enough not to drop dead!
+— Pooh! I don't hate them as much as all that, myself.
 
---- And afterward, we will go lie down in the mud and water!
+[p. 104] — Yes, I know you, you won't spare a single one.
 
---- Misery! It would be better to be dead.
+— Of course not. But it's without any grudge.
 
---- You are very dainty. You have been spoiled. If you had gotten used, as I have, since childhood, to making your bed in the mud of London, you would find that this mud here smells good. Not enough to eat? We have something all the same. We can keep warm; and we have nothing to worry about. We have nothing to think about. I do not find it so bad. Whether it is fine or foul, whether we do this or that, I do not care. At the end of the day, we are always heroes.
+— Yes, like the cook who doesn't hate the chicken, but who wrings its neck.
 
---- Fine heroes! If only we were fighting! But there is no way. As soon as we arrive, they decamp. One goes forward, they pass behind. One goes behind, they pass in front. One never sees them, even when they are there; one walks along peacefully, one gets a bullet; impossible to tell where it came from. They slide through the grass like serpents. They are not men. They are ghosts.
+EBENEZZER. — Well, with me, it's with a grudge, and I don't hide it, good God! — Don't let the fire go out, will you! — If I could roast them alive, shove the spit up their arses!... Scum, who dare to drag the war out for ever, with their diabolical stubbornness! — They must be mad, raving mad, worse than rabid dogs! To resist, to resist England! Scoundrels!
 
---- It seems they have them this time.
+— I say, it's natural enough, though, what they're doing there.
 
---- Yes, yes, I know the tune. That makes the twentieth time.
+EBENEZZER. — What! what! it's natural?
 
---- This might be the right one.
+— Well! a people that's being attacked!
 
-EBENEZZER. --- Ah, if only! Ah, the swine! Haven't they made us suffer enough! Good Lord! If we have them this time, it will feel good to get revenge, to break their backs, to pound their brains. Camels!
+EBENEZZER. — It isn't a people. They're rebels. To be a people, you have to be numerous. But a handful, bands in rags!
 
---- Pah! I do not hate them that much, myself.
+— They don't even have a uniform. It isn't an army.
 
---- Yes, I know you, you will not spare a single one.
+— They're savages, cannibals. Don't you know that one day that old monster Paul Krüger had a young lady put stark naked between two pieces of wood, and had her sawn up alive, because she wouldn't give up a secret to him?
 
---- Of course. But without malice.
+— Get along with you!
 
---- Yes, like the cook who does not hate the chicken but wrings its neck.
+[p. 105] — It was the Reverend Alsopp who said it. (1)
 
-EBENEZZER. --- Well, for me, it is with malice, and I do not hide it, God help me! --- Do not let the fire go out! --- If I could roast them alive, drive the spit through their arse! Scoundrels, who dare to drag out the war with their diabolical stubbornness! --- You have to be mad, stark raving mad, worse than rabid dogs! To resist, resist England! Villains!
+[footnote: (1) Rev. John Alsopp. (J.-A. Hobson: *The Psychology of Jingoism*)]
 
---- I say, it is rather natural, what they are doing there.
+— Ah! the villain! if I had hold of him!
 
-EBENEZZER. --- What! What! It is natural?
+— Bah! He's made off, the rascal, with all his hoard.
 
---- Well! A people that is attacked!
+— Me, what revolts me the most, is the hypocrisy of all those canting humbugs, who hold their Bible in one hand, and their mauser in the other.
 
-EBENEZZER. --- They are not a people. They are rebels. To be a people, you have to be numerous. But a handful, bands in rags! --- They do not even have uniforms. They are not an army.
+— Good Lord!
 
---- They are savage cannibals. Do you not know that one day that old monster Paul Kruger had a young lady stripped naked and placed between two planks, and sawed alive, because she would not reveal a secret?
+— What are you looking for?
 
---- Come off it!
+— I've lost my New Testament!
 
---- It is the Reverend Alsopp who said it. (1)
+— I'll lend you mine.
 
---- Ah, the scoundrel! If I had him!
+— No, it's mine that I want.
 
---- Bah! He has fled, the rogue, with all his loot.
+— You only have to ask Mrs. Simpson for another. They have bundles of them.
 
---- What revolts me most is the hypocrisy of all those sanctimonious prigs, who hold their Bible in one hand and their Mauser in the other.
+— I'll go tomorrow.
 
---- Blast!
+— They're jolly fine, those stories.
 
---- What are you looking for?
+— As for that, it's well written.
 
---- I have lost my New Testament!
+— Me, what I like best, is Lord Wolseley's preface.
 
---- I will lend you mine.
+— And the Union Jack that's engraved on it. (2)
 
---- No, it is mine that I want.
+[footnote: (2) The English soldiers, leaving for Africa, each received a copy of the *New Testament*, decorated with the *Union Jack*, and preceded by a preface by Lord Wolseley (*Hobson: ibidem*)]
 
---- You only have to ask Mrs. Simpson for another. They have stacks of them.
+EBENEZZER, *stubbornly fixed on his idea.* — By what right do they defend themselves? It's shameful. They must be killed with as little pity as plague-ridden rats!
 
---- I will go tomorrow.
+[p. 106] OWEN  
+Listen a bit, though, if somebody came to our home too...
 
---- It is jolly fine reading, those stories.
+EBENEZZER. — I'm not listening to anything. A man must be a damned rogue to resist the soldiers of the King. When England asks a country to submit, it ought to be only too honored that it has been chosen to form part of the most glorious Empire in the world.
 
---- Indeed, it is well written.
+— All the same, it may not quite understand. It ought to be explained to it...
 
---- For my part, what I like best is the preface by Lord Wolseley.
+EBENEZZER. — We wear ourselves to death explaining to them. They fail to understand on purpose. They're as stubborn as donkeys. — And besides, there's no need of so many explanations. England has a right to the empire of the earth. If she allows a few other nations to exist, it is out of pure moderation. But I see well enough that we shall have to come to taking everything, for the glory of God, and because the stronger must command the weaker: that's morality.
 
---- And the Union Jack engraved on it. (2)
+*A great silence.*
 
-(1) Rev. John Alsopp. (J. A. Hobson: The Psychology of Jingoism.)
-(2) The English soldiers, leaving for Africa, each received a copy of the New Testament, decorated with the Union Jack, and preceded by a preface by Lord Wolseley (Hobson: ibidem).
+A SOLDIER, *in an undertone, pointing to the space around them.* — How big it is, all that!... We're lost...
 
-EBENEZZER, stuck on his idea. --- By what right do they defend themselves? It is outrageous. They must be killed with as little pity as plague-infected rats!
+*Silence.*
 
-OWEN
+OWEN, *gravely*  
+The stronger, comrade?... Who is the stronger?... [p. 107] You mustn't say that. One is always weaker in something...
 
-Listen a moment though, if someone came to our place too...
+*Silence. They all fall silent, gazing at the fire.*
 
-EBENEZZER. --- I will not listen. You have to be a damned scoundrel to resist the soldiers of the King. When England asks a country to submit, it should be only too honored to have been chosen to be part of the most glorious empire in the world.
+*In the distance, the sentry cries: "Who goes there?" twice. A chase is heard. Then a double shot. A voice calls for help. At the first cry, the men have thrown themselves on their rifles, and run, without speaking, with oaths. Outside, a voice cries: "This way, comrades!" — They come back, carrying Alan, wounded.*
 
---- All the same, it may not quite understand. One should explain.
+SOLDIERS  
+Ah! in God's name!
 
-EBENEZZER. --- We kill ourselves explaining. They pretend not to understand. They are stubborn as donkeys. --- And besides, one does not need so many explanations. England has the right to the empire of the earth. If she allows a few other nations to exist, it is out of pure moderation. But I can see it will be necessary to take everything, for the glory of God, and because the strongest must command the weakest: that is morality.
-
-A great silence.
-
-A SOLDIER, in a low voice, indicating the space around them. --- How vast it all is! One is lost.
-
-Silence.
-
-OWEN, gravely
-
-The strongest, comrade? Who is the strongest? One must not say that. One is always weaker in something.
-
-Silence. They all fall silent, staring at the fire. In the distance, the sentry cries "Who goes there?" twice. A pursuit is heard. Then a double gunshot. A voice calls for help. At the first cry, the men have seized their rifles and run, without speaking, with oaths. Outside, a voice cries: "This way, comrades!" They return, carrying Alan, wounded.
-
-SOLDIERS
-
-Ah, God damn!
-
-ALAN, faintly
-
+ALAN, *faintly*  
 He is wounded too. I saw him fall.
 
-Some soldiers retrace their steps and return with the young Italian prisoner, wounded.
+*A few soldiers retrace their steps, and come back with the young Italian prisoner, wounded.*
 
---- He is still alive.
+— He is still alive.
 
-EBENEZZER
+EBENEZZER  
+Swine!
 
-Bastard!
+*He tries to brain him with the butt of his rifle.*
 
-He tries to bash him with a rifle butt.
-
-ALAN
-
+ALAN  
 No!
 
-OWEN
-
+OWEN  
 Leave him!...
 
-He stops Ebenezzer's arm. They place the two wounded men near the fire.
+*He stops Ebenezzer's arm. — The two wounded men are laid near the fire.*
 
-THE YOUNG ITALIAN, insolent
+THE YOUNG ITALIAN, *insolent*  
+A little patience, now. I am going. Just time to take my leave. I don't slip off English fashion, not I.
 
-A little patience, now. I am going. Just time to take my leave. I am not taking French leave.
+[p. 108] — It's that little Italian who was talking with the marshal.
 
---- It is that little Italian who was talking with the marshal.
+— He was trying to escape.
 
---- He was trying to escape.
+*The soldiers attend only to Alan.*
 
-The soldiers tend only to Alan.
+ALAN, *to Owen*  
+You see, you see, I felt it coming! Ah! my God!
 
-ALAN, to Owen
-
-You see, you see, I had a premonition! Ah, my God!
-
-SOLDIERS
-
+SOLDIERS  
 Where is he wounded?
 
---- Let us carry him to the field hospital.
+— Let's carry him to the ambulance.
 
-ALAN
+ALAN  
+Ah! don't move me, in Christ's name!
 
-Ah, do not move me, in the name of Christ!
+A SOLDIER  
+We can't. He would die on the way.
 
-A SOLDIER
+OWEN, *to the soldier who has just spoken*  
+Be quiet, will you! not so loud!
 
-We cannot. He would die on the way.
+ALAN  
+No, not to the hospital! don't abandon me!
 
-OWEN, to the soldier who has just spoken
+OWEN  
+Yes, you shall stay. Don't fret. It's nothing.
 
-Be quiet! Not so loud!
+ALAN  
+No, I can feel that it's finished.
 
-ALAN
+[p. 109] OWEN  
+No, no.
 
-No, not to the hospital! Do not abandon me!
+ALAN, *weeps. — After a moment*  
+And he?
 
-OWEN
+THE ITALIAN  
+I too. Wait for me, we'll travel together.
 
-Yes, you will stay. Do not worry. It is nothing.
-
-ALAN
-
-No, I can feel it is over.
-
-OWEN
-
-Nonsense.
-
-ALAN weeps. After a moment
-
-And him?
-
-THE ITALIAN
-
-Me too. Wait for me, we will travel together.
-
-ALAN
-
+ALAN  
 Where is he wounded?
 
-THE ITALIAN
+THE ITALIAN  
+Ah! that's the worst of all. In the back. It's a fatality. This ill luck is bent on playing me tricks. But this one is the dirtiest of all. No luck! Well, it's finished. — I don't care a rap. When destiny persecutes us, we must laugh at it; that vexes it. One may well be vanquished, one is superior to it. *Alan groans.* Are you in pain?
 
-Ah, it is the worst of all. In the back. It is fate. This bad luck insists on playing tricks on me. But this is the dirtiest of all. No luck! Oh well, it is over. --- I do not care. When destiny persecutes us, one must laugh at it; that vexes it. One may be defeated, but one is still superior to it. Alan groans. Are you in pain?
+ALAN  
+Yes. — And you?
 
-ALAN
-
-Yes. --- And you?
-
-THE ITALIAN
-
+THE ITALIAN  
 Naturally.
 
-ALAN
-
+ALAN  
 Why did you kill me?
 
-THE ITALIAN
+[p. 110] THE ITALIAN  
+You're a good one, you are. Why did you fire first? I only defended myself. I wanted to get away. Couldn't you let me live?
 
-That is a good one. Why did you fire first? I only defended myself. I was trying to escape. Could you not have let me live?
+ALAN  
+I don't know why I did it. They forced me! — I'm cold! — Owen, where is home? Turn my face to the side where it is. — Ah! this sky, these stars, I recognize nothing. Nothing. It is not my sky. I am lost. You are going to leave, you are going to leave me alone, in this earth.
 
-ALAN
+THE ITALIAN  
+We shall keep each other company. I too am from old Europe. Come, we shall not be the only ones. Thousands of comrades will stay with us. Perhaps you others too, eh? For years yet, we shall hear ringing on this earth the tread of our European brothers.
 
-I do not know why I did it. They forced me! --- I am cold! --- Owen, where is the country? Turn my face toward where it is. --- Ah, this sky, these stars, I recognize nothing. Nothing. It is not my sky. I am lost. You are going to leave, you are going to leave me alone, in this earth.
+ALAN  
+How did you live over there? have you parents waiting for you?
 
-THE ITALIAN
+THE ITALIAN  
+I have an old mamma, at Caltanisetta; but she is not waiting for me. I have also a whole string of brothers and sisters, little ones and big ones; they're running about, God [p. 111] knows where. It was not easy to live. Mamma told us: "My little ones, get along as best you can; live as long as you are able: life is a good thing, in spite of everything. When you can no longer live, try to choose your death; death is not bad either, when one can no longer do otherwise." I did as she said. I could not live happy, I chose to die in the best way: I am not dissatisfied. It does one good to die being in the right.
 
-We will keep each other company. I too am from the old Europe. Come, we will not be the only ones. Thousands of comrades will stay with us. Maybe you too, eh? For years more, we will hear the footsteps of our European brothers on this earth.
+ALAN  
+Ah! why did I come? what for? what for?
 
-ALAN
+THE ITALIAN  
+That's true, that is; it's not pretty, what you have done, comrades, coming to take other people's country.
 
-How did you live back there? Do you have parents who are waiting for you?
+THE SOLDIERS, *joining little by little in the conversation*  
+It's not our fault. It's fatality.
 
-THE ITALIAN
+THE ITALIAN  
+Nonsense. There is no fatality. There is only us. You are children. You believe in a master? There is no master. There is nothing, there is nothing but us. Let us do what we ought, and all will go well.
 
-I have an old mama in Caltanisetta; but she is not waiting for me. I also have a swarm of brothers and sisters, little ones and big ones; they run about, God knows where. It was not easy to live. Mama told us: "My children, fend for yourselves if you can; live as long as you can: life is a good thing, despite everything. When you can no longer live, try to choose your death; death is not bad either, when you can no longer do otherwise." I did as she said. I could not live happily; I chose to die in the best way: I am not displeased. It feels good to die when you are in the right.
+[p. 112] OWEN  
+No, the world is bad, everything is bad.
 
-ALAN
+THE ITALIAN  
+If the world is bad, it is because we make it bad.
 
-Ah, why did I come? What for? What for?
+OWEN  
+Ah! everything is too difficult to understand!
 
-THE ITALIAN
+THE ITALIAN  
+What is there that's difficult? — If you had seen us in our camp, how simple everything was among us! There are hundreds there who are like me, come from everywhere: there are some from France, from Germany, from Austria, from America; there are some who have fought against one another; we have neither the same race, nor the same religion; there are rich and poor, beggars and swells; to tell the truth, we hardly get on together, and those we have come to defend have nothing very attractive about them; they treat us rather as enemies than as friends. But they are wrong, and that's all: and that does not prove that we are not right to defend them, when they suffer for justice. — It does one so much good! One feels that we are all brothers, and that there are no races, no religions, [p. 113] no color of skin or of thought, that there are only men who help one another and who love one another: and it is paradise on earth.
 
-That is true; it is not fine, what you did, comrades, coming to take other people's country.
+OWEN  
+But, brother, you do harm too: you kill us.
 
-THE SOLDIERS, joining the conversation little by little
+THE ITALIAN  
+One does not manage to reform the world at the first stroke. Our little Europe is forced to defend itself. Patience. Everything will come right.
 
-It is not our fault. It is fate.
+ALAN  
+Ah! I have done evil, I have done evil!
 
-THE ITALIAN
+EBENEZZER, *bursting out*  
+Ah! the pigs, the pigs of bankers, of ministers, of generals, of swine, who get poor folk killed and damned for their ambition and for their gold!
 
-Nonsense. There is no such thing as fate. There is only us. You are children. You believe in a master? There is no master. There is nothing, nothing but us. Let us do what we must, and all will be well.
+ALAN  
+Ah! my God! Will God forgive me?
 
-OWEN
+THE ITALIAN  
+Leave God in peace, then, and forgive yourself. It's not your fault, come. Poor devil, you [p. 114] acted for the best, to be sure, in doing the worst evil.
 
-No, the world is evil, everything is evil.
+*Alan weeps silently.*
 
-THE ITALIAN
+OWEN  
+Are you in pain? *Alan does not answer.*
 
-If the world is evil, it is because we make it evil.
+ALAN, *in an almost inaudible voice*  
+Craigie, would you play one last time: "*Auld lang syne.*"
 
-OWEN
+*Without saying a word, one of the Scottish soldiers takes his bagpipes, and begins to play a plaintive song. All begin little by little to sing in a muffled voice the slow and melancholy air, which spreads from one to the next. They are seated around the fires, and smoke, motionless, their eyes fixed on the flame. Alan makes an effort to raise himself.*
 
-Ah, everything is too hard to understand!
-
-THE ITALIAN
-
-What is hard about it? --- If you had seen us in our camp, how simple everything was! There are hundreds there like me, from everywhere: some from France, Germany, Austria, America; some who have fought against each other; we do not share the same race or the same religion; there are rich and poor, beggars and aristocrats; to tell the truth, we do not get along very well, and those we have come to defend have nothing very attractive about them; they treat us more as enemies than as friends. But they are wrong, that is all: and that does not prove that we are not right to defend them, when they suffer for justice. --- It feels so good! One feels that we are all brothers, and that there are no races, no religions, no color of skin or thought, that there are only people who help and love each other: and that is paradise on earth.
-
-OWEN
-
-But, brother, you too do harm: you kill us.
-
-THE ITALIAN
-
-One does not manage to reform the world on the first try. Our little Europe is forced to defend itself. Patience. Everything will work out.
-
-ALAN
-
-Ah, I have done evil, I have done evil!
-
-EBENEZZER, exploding
-
-Ah, the swine, the swine of bankers, ministers, generals, bastards, who get poor folk killed and damned for their ambition and their gold!
-
-ALAN
-
-Ah, my God! Will God forgive me?
-
-THE ITALIAN
-
-Leave God alone, and forgive yourself. It is not your fault, old fellow. Poor devil, you did your best, of course, while doing the worst.
-
-Alan weeps silently.
-
-OWEN
-
-Are you in pain? Alan does not answer.
-
-ALAN, in a near whisper
-
-Craigie, would you play one last time: "Auld Lang Syne"?
-
-Without a word, one of the Scottish soldiers takes his bagpipe and begins to play a plaintive tune. All begin to sing, little by little, the slow, melancholic air in subdued voices, the sound spreading from one to the next. They sit around the fires and smoke, motionless, their eyes fixed on the flame. Alan struggles to raise himself.
-
-OWEN, bending toward him and supporting him
-
+OWEN, *leaning toward him, and supporting him*  
 What do you want?
 
-Alan, without answering, painfully reaches out his hand toward the Italian. The Italian, moved, rises without speaking, in a sudden effort, leans toward him, and embraces him. They die.
+*Alan, without answering, painfully stretches out his hand toward the Italian.*
 
-A drum roll beats the retreat in the distance. The voices stop abruptly in the middle of the song; the bagpipe moans on a note, without finishing its phrase.
+*The Italian, moved, raises himself, without speaking, with a sudden effort, leans toward him, and kisses him. — They die.*
 
-EBENEZZER, looking at the two dead
+*A roll of the drum beats the retreat in the distance. The voices stop abruptly in the middle of the song; the bagpipes moan on one note, without finishing their phrase.*
 
-Done.
+EBENEZZER, *looking at the two dead men*  
+Finished.
 
-He tries to separate them.
+*He tries to separate them.*
 
-OWEN
-
+OWEN  
 Leave them together.
 
-The soldiers remain seated in silence, pensive, with their lit pipes. The moon shines on the plain. A non-commissioned officer arrives.
+*The soldiers still remain seated in silence, pensive, with their pipes lit. — The moon shines on the plain.*
 
-THE NON-COMMISSIONED OFFICER
+*A non-commissioned officer arrives.*
 
+[p. 115] THE NON-COMMISSIONED OFFICER  
 Fall in!
 
-They all rise passively, except Owen.
+*They all rise passively, except Owen.*
 
-A SOLDIER
+A SOLDIER  
+Anything new, sergeant?
 
-Something new, sergeant?
+THE NON-COMMISSIONED OFFICER  
+*He* is coming.
 
-THE NON-COMMISSIONED OFFICER
+*The soldiers make ready without haste, without a word. Owen remains seated, reflects. A comrade touches him on the shoulder.*
 
-The enemy is coming.
-
-The soldiers prepare without haste, without a word. Owen remains seated, reflecting. A comrade touches his shoulder.
-
-OWEN
-
+OWEN  
 Where are we going?
 
-A SOLDIER
-
+A SOLDIER  
 Who knows where? Where they want, those devils. To fight, probably.
 
-OWEN
-
+OWEN  
 Again?
 
-THE SOLDIER
+THE SOLDIER  
+What can we do? We must obey.
 
-What can be done? We must obey.
+*Owen rises.*
 
-Owen rises.
+*The soldiers take their places in the ranks. At the moment of leaving, in the general silence, Ebenezzer furiously shakes his fist at no one knows whom, and cries:*
 
-The soldiers take their places in the ranks. At the moment of departure, in the general silence, Ebenezzer furiously shakes his fist at no one knows whom and cries:
+EBENEZZER  
+Scoundrels! scoundrels!
 
-EBENEZZER
+[p. 116] THE NON-COMMISSIONED OFFICER, *sternly*  
+Whom is that meant for? — *Silence.* March!
 
-Scoundrels! Scoundrels!
+*They set off. Owen stops abruptly, detaches himself from the ranks, retraces his steps, calmly lays down his rifle, and sits down again near the two dead men, before the fire.*
 
-A VOICE
+THE NON-COMMISSIONED OFFICER  
+Well, you there, are you ill?
 
-Who are you shouting at? --- Silence. March!
+*Owen shakes his head in denial.*
 
-They begin to march. Owen stops abruptly, leaves the ranks, retraces his steps, calmly sets down his rifle, and sits again near the two dead men, by the fire.
-
-THE NON-COMMISSIONED OFFICER
-
-Well, you, are you sick?
-
-Owen shakes his head negatively.
-
-THE NON-COMMISSIONED OFFICER
-
+THE NON-COMMISSIONED OFFICER  
 Then, on your feet!
 
-OWEN
+OWEN  
+I murder no more.
 
-I will kill no more.
+## ACT III
 
-ACT III
+[p. 117] *Night. Bright moonlight. — In the courtyard of a farm, before Debora's house. A cistern in the middle. Tall eucalyptus trees form a curtain, at the back, above the high walls. To the right, a carriage gate; officers come in and go out at every moment. To the left, the house; one goes up, by a few steps, to a wide veranda, where Lord Clifford is standing near a small table, lit by a lantern, and laden with papers, maps, glasses and decanters of liqueur. Lawrence and Clodds, seated on camp stools, are writing. In the courtyard, below the veranda, another small table, and garden chairs. Soldiers are on guard at the entrance of the great gate. — A few young aides-de-camp are talking among themselves, standing, in the courtyard, at the foot of the staircase, waiting for the marshal to have orders given to them.*
 
-Night. Bright moonlight. --- In the courtyard of a farm, before Debora's house. A cistern in the middle. Tall eucalyptus trees form a screen at the back, above the high walls. To the right, a carriage gate; officers enter and exit constantly. To the left, the house; one climbs several steps to a broad veranda, where Lord Clifford stands near a small table, lit by a lantern, and laden with papers, maps, glasses, and liqueur bottles. Lawrence and Clodds, seated on folding chairs, write. In the courtyard, below the veranda, another small table and garden chairs. Soldiers are on guard at the entrance of the great gate. A few young aides-de-camp talk among themselves, standing in the courtyard at the foot of the stairs, waiting for the marshal to send them orders.
+THE YOUNG OFFICERS  
+They're in it for good, this time. They have swallowed the hook.
 
-THE YOUNG OFFICERS
+— They have walked into the bag.
 
-They are in for it this time. They have taken the bait.
+— Graham holds one way out, we the other. Simpson and the artillery occupy the heights. With one cast of the net, we gather them all up.
 
---- They have entered the trap.
+*Pointing to Clifford.* — What is he waiting for to finish it?
 
---- Graham holds one exit, we the other. Simpson and the artillery hold the heights. With one sweep of the net, we scoop them all up.
+[p. 118] — I don't know. Rest easy. He will act at the right moment.
 
---- Pointing to Clifford. What is he waiting for to finish them off?
+*An officer comes down the staircase, and gives a written order to one of the young aides-de-camp, who leaves at once.*
 
---- I do not know. Rest easy. He will act at the right moment.
+— Is it the order at last?
 
-An officer descends the stairs and gives a written order to one of the young aides-de-camp, who departs at once.
+*Clifford comes down into the courtyard. Two or three senior officers surround him and congratulate him noisily. He has a hard and closed expression; but his gestures are jerky and violent; — now he laughs loudly, now he abruptly cuts short the conversation with curt orders, — by turns familiar and cutting.*
 
---- Is it the order at last?
+THE OFFICERS, *among themselves*  
+It is a master stroke. The marshal is crowning his career.
 
-Clifford descends into the courtyard. Two or three senior officers surround him and congratulate him noisily. He has a hard, closed expression; but his gestures are jerky and violent --- now he laughs loudly, now he abruptly cuts the conversation short with curt orders --- by turns familiar and brusque.
+CLIFFORD  
+Eh! gentlemen, do not bury me so quickly! It is not my last word.
 
-THE OFFICERS, among themselves
+THE OFFICER, *who has just spoken*  
+Oh! I never meant to say... But if it is not your last word, it is in any case theirs, those brigands. There's the war finished.
 
-It is a masterstroke. The marshal is crowning his career.
+CLIFFORD  
+"And the combat ends for want of combatants."... Is that what worries you? Rest easy. War never ends. When it ceases on one side, it begins again on the other. One is never out of work in our trade. *He has come up to the small table, at the foot of the veranda, and, without sitting down, has liqueurs brought to him, pours drinks for the others, and drinks.* — A trade that speculates on hatred, [p. 119] on bestiality, on all the evil passions, is quite sure of lasting as long as humanity! *They began by laughing, then continue in a forced manner, and fall silent, a little embarrassed.*
 
-CLIFFORD
+AN OFFICER  
+When do we finish with them?
 
-Come, gentlemen, do not bury me so quickly! This is not my last word.
-
-THE OFFICER who has just spoken
-
-Oh, I never meant to say... But if it is not your last word, it is at any rate theirs, those brigands. The war is over.
-
-CLIFFORD
-
-"And the combat ceased for want of combatants..."? Is that what troubles you? Rest easy. War never ends. When it stops on one side, it begins again on another. There is no shortage of work in our trade. He has come near the small table at the foot of the veranda, and, without sitting, has liqueurs brought, pours drinks for the others, and drinks himself. A trade that speculates on hatred, on bestiality, on all the evil passions, is sure to last as long as humanity! They began by laughing, then continue in a forced way, and fall silent, somewhat ill at ease.
-
-AN OFFICER
-
-When do we finish them off?
-
-CLIFFORD
-
+CLIFFORD  
 Patience.
 
-ANOTHER
-
+ANOTHER  
 Everything is ready?
 
-CLIFFORD
-
+CLIFFORD  
 Everything is ready.
 
-ANOTHER
-
+ANOTHER  
 What are we waiting for?
 
-CLIFFORD, curtly
+CLIFFORD, *curtly*  
+My good pleasure.
 
-For it to please me.
+AN OFFICER  
+The curious thing is that the enemy too knows that he is caught, and that he is waiting. If one listened well, one would hear the hearts of the two armies beating.
 
-AN OFFICER
-
-The curious thing is that the enemy also knows it is trapped, and waits. If one listened carefully, one could hear the heartbeat of both armies.
-
-CLIFFORD laughs, then curtly
-
+CLIFFORD *laughs, — then curtly*  
 To your posts, gentlemen.
 
-THE OFFICERS, among themselves
+[p. 120] THE OFFICERS, *among themselves*  
+He is like a cat, playing with a mouse.
 
-He is like a cat playing with a mouse.
+— What silence! who would believe that we are so near a battle?
 
---- What silence! Who would think we were so close to a battle?
+*They go out.*
 
-They exit.
+CLIFFORD, *to himself*  
+Silence. Silence. Beauty of the night, the rain abated, the birds in the trees... And in a few minutes, war is going to bark!...
 
-CLIFFORD, to himself
+AN OFFICER, *approaching*  
+Marshal, Fusilier Owen refuses to obey. He was making speeches against the war. He has been arrested.
 
-Silence. Silence. Beauty of the night, the rain subsided, the birds in the trees... And in a few minutes, war will be barking!...
+CLIFFORD, *strikes the table, in anger*  
+The wretch! — As if it were not enough to have to fight these madmen! One must have to shoot one's own soldiers! — He takes it upon himself to discuss the orders of the fatherland! The chiefs are quite enough for that! If the soldiers take a hand in it! — Bring him here!
 
-AN OFFICER, approaching
+*The officer goes out.*
 
-Marshal, Fusilier Owen refuses to obey. He has been making speeches against the war. He has been arrested.
+*Clifford drinks.*
 
-CLIFFORD, striking the table angrily
+*Troops are heard passing behind the wall of the house.*
 
-The wretch! --- As if it were not enough to have to fight these fanatics! One must also shoot one's own soldiers! --- He permits himself to question the orders of the fatherland! It is quite enough that the chiefs do! If the soldiers start as well! --- Bring him to me!
+*The doctor arrives.*
 
-The officer exits. Clifford drinks. The sound of passing troops is heard behind the wall of the house. The doctor arrives.
+CLIFFORD, *a little excited*  
+Ah! there you are, doctor! You are waiting for your hour, to finish off what we shall have begun?
 
-CLIFFORD, somewhat excited
-
-Ah, there you are, doctor! You are waiting for your hour, to finish what we will have begun?
-
-MILES
-
+[p. 121] MILES  
 When do you begin?
 
-CLIFFORD
+CLIFFORD  
+You are in a great hurry, all of you.
 
-You are all in a great hurry.
+MILES  
+One would say that you take pleasure in prolonging the wait.
 
-MILES
+CLIFFORD  
+I admit it, there is an enjoyment in feeling destruction suspended in the air, in thinking that a sign is enough to unleash it.
 
-One would think you take pleasure in prolonging the wait.
+MILES  
+The old man of war is waking.
 
-CLIFFORD
+CLIFFORD  
+It is the best moment of the battle, when the battle is won, before being fought.
 
-I confess, there is a pleasure in feeling destruction suspended in the air, in thinking that a single gesture suffices to unleash it.
+MILES  
+Then they are well caught, this time?
 
-MILES
+CLIFFORD  
+They are in my hand. I have only to will it. — *He laughs.* It is curious, I say, Miles, that I could not will it... Drink, won't you.
 
-The old man of war awakens.
+*He pours him a drink and pours one for himself.*
 
-CLIFFORD
+[p. 122] MILES, *gently laying his hand on his arm*  
+No, my friend, enough. Leave that. You are already a little more nervous than you should be.
 
-It is the best moment of battle, when the battle is won before it is fought.
-
-MILES
-
-So, they are truly caught this time?
-
-CLIFFORD
-
-They are in my hand. I need only will it. --- He laughs. It is curious, you know, Miles, that I could choose not to will it... Have a drink.
-
-He pours for Miles and for himself.
-
-MILES, gently placing his hand on Clifford's arm
-
-No, my friend, enough. Leave it. You are already a bit more nervous than need be.
-
-CLIFFORD, putting down his glass and continuing his train of thought
-
+CLIFFORD, *leaves his glass and continues his reasoning*  
 I could... No, I can do nothing. They are caught. But so am I. I am no longer free.
 
-MILES
+MILES  
+So much the better. It is a great good not to be too free.
 
-So much the better. It is a great blessing not to be too free.
+*An aide-de-camp brings a message. Clifford reads it. Miles makes to withdraw.*
 
-An aide-de-camp brings a message. Clifford reads it. Miles makes to leave.
+CLIFFORD  
+Wait, Miles, I should like to tell you...
 
-CLIFFORD
+*He finishes reading, writes a few words on the back of the paper, and gives it back to the aide-de-camp, who leaves again.*
 
-Wait, Miles, I want to tell you something.
+CLIFFORD  
+Listen, Miles. You are my friend, my old and faithful friend. You were reminding me today that we had come together through many difficult moments. You remember? In a fight against the Afghans, we had to get through at all costs, without picking up our wounded; we knew the tortures that awaited them. We had promised each other, if one of us two fell, that the other would finish him off. You remember?
 
-He finishes reading, writes a few words on the back of the paper, and returns it to the aide-de-camp, who leaves.
-
-CLIFFORD
-
-Listen, Miles. You are my friend, my old and faithful friend. You reminded me today that we had been through many difficult moments together. You remember? In a fight against the Afghans, we had to push through at all costs without picking up our wounded; we knew what tortures awaited them. We had promised each other, if one of us fell, the other would finish him off. You remember?
-
-MILES
-
+[p. 123] MILES  
 And by God, I would have done it.
 
-CLIFFORD
+CLIFFORD  
+I should think so. I too. We had promised. — Well, Miles, it is very nearly the same thing today. That is to say, it is not the enemy that I fear; it is much worse; — well, — in a word,... take this.
 
-I am sure of it. I too. We had promised. --- Well, Miles, it is roughly the same thing today. That is, it is not the enemy I fear; it is much worse; --- well, --- in a word... take this.
+*He holds out a revolver to him.*
 
-He hands him a revolver.
-
-MILES
-
+MILES  
 What?
 
-CLIFFORD
+CLIFFORD  
+You care for my honor, do you not?
 
-You care about my honor, do you not?
+MILES  
+As for my own.
 
-MILES
+CLIFFORD  
+Well, if it were necessary in order to keep it, use this, and do not miss me.
 
-As about my own.
+MILES  
+My poor friend, has it truly come to that?
 
-CLIFFORD
+CLIFFORD, *in a state of abnormal overexcitement which increases as he speaks, with abrupt alternations of passion and dejection.*  
+Fear nothing. I shall accomplish my duty, my duty as a soldier. But it is a shameful thing, [p. 124] shameful, Miles. You know it well. We dare not say it to each other. — You will ask me then why I do it? That is the most terrible part. Beside my conscience, I hear another voice which cries to me: "March! what does it matter what you think?" I am a battlefield between two enemy wills. In my normal state, I should have made and carried out my choice, whatever it was, without permitting my thought to discuss it. But I am weakened in a ridiculous fashion; I am ashamed of myself. You were wrong to prevent me from retiring, Miles. A month ago, I could have done it. Now, it is too late. To retrace one's steps, or simply to stop, would be not only the loss of this country, but of English supremacy, of the whole Empire. — Kill myself? — That resolves nothing. I have no need to tell you that I did not dwell for an instant on that cowardice. — Obey my conscience? I cannot without betraying. — Obey my country? I must indeed. But my being rears up. — I shall do what I have said, and I shall go to the end. Am I wrong? I do not want to think of it. But I think of it in spite of myself, and my head is so strangely sick, that I never quite know what will become of me, the minute after. That is why, Miles, I asked for you; you must promise me. Watch over me; and if my will should give way for a minute, do me this service, blow my brains out. You have understood me?
 
-Well, if it were necessary to preserve it, use this, and do not miss me.
-
-MILES
-
-My poor friend, has it really come to that?
-
-CLIFFORD, in a state of abnormal excitement that grows as he speaks, with abrupt alternations of agitation and collapse
-
-Fear nothing. I will perform my duty, my duty as a soldier. But it is a shameful thing, shameful, Miles. You know it well. We dare not say it to each other. --- Then you will ask me why I do it? That is the most terrible part. Beside my conscience, I hear another voice that cries: "March! What does it matter what you think?" I am a battlefield between two enemy wills. In my normal state, I would have made and executed my choice, whatever it was, without permitting my thought to question it. But I am weakened in a ridiculous way; I am ashamed of myself. You were wrong to prevent me from retiring, Miles. A month ago, I could have. Now it is too late. To turn back, or simply to stop, would be not only the loss of this country, but of English supremacy, of the entire Empire. --- Kill myself? --- That resolves nothing. I need not tell you I have not paused for an instant at that cowardice. --- Obey my conscience? I cannot without betraying. --- Obey my country? I must. But my being rebels. --- I will do what I said, and I will go to the end. Am I wrong? I do not want to think about it. But I think about it in spite of myself, and my head is so strangely ill that I never quite know what will happen to me the next minute. That is why, Miles, I have asked you; you must promise. Watch over me; and if my will should waver for an instant, do me that service, blow my brains out. You understand?
-
-MILES
-
+[p. 125] MILES  
 Yes.
 
-CLIFFORD
-
+CLIFFORD  
 You promise?
 
-MILES, after a brief silence
+MILES, *after a short silence*  
+Perfectly.
 
-Absolutely.
-
-They shake hands.
+*They shake hands.*
 
 We shall not come to that.
 
-CLIFFORD
+CLIFFORD  
+I hope not indeed. But I want to show this trollop of a thought that it shall not dominate me, that I shall crush it. Ah! it is a grotesque thing, this reason, when once one has let it control duty... It must be kept in check... — I feel so weary, Miles. You cannot know what fatigue. I do not sleep. And I have disturbances. I think,... you know,... of my little one. Last night, I dreamed that he was reproaching me with making him die once again.
 
-I certainly hope not. But I want to show this hussy of a thought that she will not dominate me, that I will crush her. Ah, what a grotesque thing reason is, once one has let it oversee duty. One must keep it bridled... --- I feel so weary, Miles. You cannot know what fatigue. I do not sleep. And I have disturbances. I think, you know, of my little one. Last night, I dreamed he reproached me for making him die again.
+MILES  
+Let us speak no more of that, Clifford.
 
-MILES
+CLIFFORD  
+Yes. — What a ridiculous brute I am! What an absurd machine is ours! it hangs by a thread. — Tell me, Miles, I fully expect not to give you that trouble. But still, in case this foolishness [p. 126] should happen, I want to write you a paper, so that you may be able to attest that it is by my will that you will have acted.
 
-Let us not speak of that any more, Clifford.
+MILES  
+Yes, I think that will be more correct.
 
-CLIFFORD
+CLIFFORD  
+Thank you, old comrade. — *They shake hands.* — I feel calmer already.
 
-Yes. --- What a ridiculous brute I am! What an absurd machine is ours! It hangs by a thread. --- Tell me, Miles, I fully expect not to give you that trouble. But in any case, should this foolishness occur, I want to write you a paper, so that you may attest it was by my will that you acted.
+MILES  
+You will be altogether so, when the battle is engaged, and you no longer have time to go back on your decisions.
 
-MILES
+CLIFFORD  
+Yes, it is good to have no more willing to do. Let things will for us. I envy those who never think, like that rabble. *He points to the soldiers on sentry duty at the entrance of the gate. — Two soldiers bring in Owen. Miles moves away. — Clifford mechanically pours himself a drink.* There you are, imbecile! What has come over you? You are playing the rebel? Do you think I have the leisure to busy myself with you? Are you drunk, mad, ill, or what? *He drinks.*
 
-Yes, I think that would be more proper.
+OWEN  
+No, marshal, I beg your pardon. I am in my right mind, and I do not want to fight any more.
 
-CLIFFORD
+[p. 127] CLIFFORD  
+You do not want to any more? You are afraid?
 
-Thank you, old comrade. --- Handshake. --- I already feel calmer.
+OWEN  
+If I were afraid, I should be risking less by fighting than by doing what I am doing.
 
-MILES
+CLIFFORD  
+Then, what?
 
-You will be entirely so when the battle is joined and you no longer have time to reconsider your decisions.
+OWEN  
+One suffers too much, one causes too much suffering. I cannot go on any more.
 
-CLIFFORD
-
-Yes, it is good to no longer have to will. Let things will for us. I envy those who never think, like that rascal. He points to the soldiers on guard at the gate. Two soldiers bring Owen. Miles withdraws. Clifford pours himself a drink mechanically. There you are, imbecile! What has gotten into you? Playing the rebel? Do you think I have the leisure to concern myself with you? Are you drunk, mad, sick, or what? He drinks.
-
-OWEN
-
-No, marshal, I beg your pardon. I am in my right mind, and I no longer want to fight.
-
-CLIFFORD
-
-You no longer want to? You are afraid?
-
-OWEN
-
-If I were afraid, I would risk less by fighting than by doing what I am doing.
-
-CLIFFORD
-
-Then what?
-
-OWEN
-
-One suffers too much, one causes too much suffering. I cannot go on.
-
-CLIFFORD
-
+CLIFFORD  
 What do you want to do about it? Kill, or be killed.
 
-OWEN
+OWEN  
+I would rather be killed. If I am killed, I shall not suffer any more. If I kill, I cause suffering, and I suffer.
 
-I would rather be killed. If I am killed, I will suffer no more. If I kill, I cause suffering, and I suffer.
+CLIFFORD  
+Where did you go fishing for that? For three months now you have been fighting without protest. Have you received an inspiration from heaven?
 
-CLIFFORD
+OWEN  
+One has only to reflect. It is to understand what is being done now that one would need another [p. 128] intelligence than mine. As for me, I cannot manage it.
 
-Where did you fish that up? You have been fighting for three months without protesting. Did you receive an inspiration from heaven?
+CLIFFORD  
+You have no need to understand. Obey. Your chiefs are there to think in your place.
 
-OWEN
+OWEN  
+I know well that you think much better than I do. If you said what you think!...
 
-One need only think. It would take a different intelligence than mine to understand what we are doing now. I cannot manage it.
+CLIFFORD  
+What! scoundrel! what I think... I try to save you, and you play the insolent!
 
-CLIFFORD
+OWEN  
+No, I did not mean... but I have seen well enough, at times, that you are not very happy either... Pardon.
 
-You do not need to understand. Obey. Your officers are there to think in your place.
+CLIFFORD, *suddenly appeased*  
+What would you have, my poor lad? Life is not gay. It is no use rebelling. It is not we who made the world. It is not worth much.
 
-OWEN
+OWEN  
+You are good; my comrades are decent fellows; I am not wicked either. And yet, we do so much harm.
 
-I know well that you think much better than I do. If only you said what you think!
+[p. 129] CLIFFORD  
+If the best withdrew as you do, the world would belong to the worst.
 
-CLIFFORD
-
-What! Scoundrel! What I think! I am trying to save you, and you are being insolent!
-
-OWEN
-
-No, I did not mean to say... but I have seen, at times, that you are not very happy either... Forgive me.
-
-CLIFFORD, abruptly calmed
-
-What do you want, my poor boy? Life is not cheerful. It is useless to rebel. It is not we who made the world. It is not worth much.
-
-OWEN
-
-You are good; my comrades are decent men; I am not a bad fellow either. And yet we do so much harm.
-
-CLIFFORD
-
-If the best withdrew like you, the world would belong to the worst.
-
-OWEN
-
+OWEN  
 If the best do evil, they are worse than the wicked; for they know what they do.
 
-CLIFFORD
+CLIFFORD  
+Are you going to argue for long? I do not debate with you. — You refuse to obey: it is death. — My lad, you are not thinking. You are from my county, from my house. We are bound together. You are not going to dishonor us? They will say that you are a coward.
 
-Are you going to argue much longer? I do not argue with you. --- You refuse to obey: it is death. --- My boy, you cannot mean it. You are from my county, from my household. We are bound together. You are not going to disgrace us? They will say you are a coward.
-
-OWEN
-
+OWEN  
 You will not say it, marshal.
 
-CLIFFORD
-
+CLIFFORD  
 Yes, by God.
 
-OWEN
-
+OWEN  
 No.
 
-CLIFFORD
+CLIFFORD  
+I tell you that I hold you for a wretch, if you...
 
-I tell you I consider you a wretch, if you...
+OWEN  
+You do not think it.
 
-OWEN
+CLIFFORD  
+Mule's head! — Still, you are not going [p. 130] to oblige me to have you shot, come now, Owen, my godson!
 
-You do not think so.
-
-CLIFFORD
-
-Stubborn mule! --- You are not going to force me to have you shot, come now, Owen, my godson!
-
-OWEN
-
+OWEN  
 Do not hold it against me, my lord. I cannot do otherwise.
 
-Clifford stamps his foot, turns his back, hesitates. Gunfire breaks out outside.
+*Clifford stamps his foot, turns his back, hesitates. — Rifle fire breaks out outside.*
 
-AN OFFICER, running in
+AN OFFICER, *running up*  
+Marshal... they are making up their minds at last... they are attacking. They want to force the passage.
 
-Marshal, they are attacking at last. They are trying to force the pass.
+CLIFFORD, *mounts his horse. — To Owen*  
+You shall be shot.
 
-CLIFFORD mounts his horse. To Owen:
+*He leaves at a gallop, with his officers.*
 
-You will be shot.
+*Owen remains with the two soldiers who are guarding him.*
 
-He gallops off with his officers. Owen remains with the two soldiers guarding him.
+ONE OF THE SOLDIERS, *after they have spoken to each other in a whisper, approaches Owen, and says to him in an undertone*  
+Owen... Nobody is paying attention to you... Clear off.
 
-ONE OF THE SOLDIERS, after they have whispered together, approaches Owen and says in a low voice
+OWEN, *shaken*  
+You think that I can?
 
-Owen... No one is paying attention to you. Run.
+THE SOLDIER, *without looking at him, without seeming to speak to him*  
+We are shutting our eyes. Hurry.
 
-OWEN, shaken
+*Owen makes a movement to reach the garden fence. Then he comes back.*
 
-You think I can?
-
-THE SOLDIER, without looking at him, without seeming to speak to him
-
-We are closing our eyes. Hurry.
-
-Owen makes a move toward the garden fence. Then he comes back.
-
-OWEN
-
+OWEN  
 No. It is better that I stay.
 
-THE SOLDIER
+[p. 131] THE SOLDIER  
+But, you poor devil, you won't get out of it.
 
-But, you wretch, you will not escape it.
+OWEN  
+I know well. But if I fled, they would say that I did this out of cowardice, as the marshal was saying.
 
-OWEN
+THE SOLDIER  
+What the hell is that to you? Don't you care about living, then?
 
-I know. But if I fled, they would say I did it out of cowardice, as the marshal said.
-
-THE SOLDIER
-
-What do you care? Do you not want to live?
-
-OWEN
-
+OWEN  
 Yes, very much, especially now.
 
-THE SOLDIER
+THE SOLDIER  
+What would it cost you to let off a shot or two at those savages?
 
-What would it cost you to fire a shot or two at those savages?
+THE OTHER SOLDIER  
+No need even to aim. You fire in the air.
 
-THE OTHER SOLDIER
+*Owen shakes his head.*
 
-You do not even need to aim. Fire in the air.
+THE FIRST SOLDIER  
+Damned donkey! — so we shall have to shoot you! aren't you ashamed?
 
-Owen shakes his head.
+*The noise of the battle redoubles.*
 
-THE FIRST SOLDIER
-
-Damned donkey! --- So we will have to shoot you! Have you no shame?
-
-The noise of battle grows louder.
-
-THE OTHER SOLDIER
-
+THE OTHER SOLDIER  
 Do you hear?
 
-THE FIRST SOLDIER
+[p. 132] THE FIRST SOLDIER  
+Good God! to be nailed here, just at the moment when the dance is beginning!
 
-Good God! To be stuck here, just when the dance begins!
+THE OTHER SOLDIER  
+They have got them. They are going to go under to the last man. — To have been there for all the pains, and not to be there for the pleasure: that is just my rotten luck.
 
-THE OTHER SOLDIER
+THE FIRST SOLDIER  
+I can't stand it any more. I'm going.
 
-They have them. They will go down to the last man. --- To have been through all the hardship and not be there for the pleasure: that is just my luck.
+OWEN  
+William, what are you going to do? You are going to go and kill, you too?
 
-THE FIRST SOLDIER
+THE FIRST SOLDIER  
+And why should I deprive myself of it? — The only chance one has in one's life of having this fun! And it's glorious, into the bargain!
 
-I cannot stand it. I am going.
+*He goes out running.*
 
-OWEN
+OWEN, *to the other soldier*  
+Jamie, you are the father of a family, you will not go, come now?
 
-William, what are you going to do? You are going to go kill, you too?
+THE OTHER SOLDIER  
+It's only to see.
 
-THE FIRST SOLDIER
+*He runs off.*
 
-And why should I deprive myself? --- The only chance one has in one's life to enjoy this sport! And it is glorious, to boot!
+[p. 133] OWEN, *alone*  
+The smell of blood: it makes one drunk. Two good fellows all the same. There is no holding them any more. They are like hounds at the quarry.
 
-He runs off.
+*He sits down in a dark corner, on a step of the staircase.*
 
-OWEN, to the other soldier
+*At the noise of the fighting, the windows of the house open. Faces of women appear. Debora, Noëmi, the child, the servant women, crowd onto the veranda, listen anxiously, go down the staircase, come into the courtyard. Mrs. Simpson shows herself next. She stands on the veranda, when the other women have gone down into the garden.*
 
-Jamie, you are a family man, you will not go, come now?
+THE WOMEN  
+My God! — It is close by here! they are fighting at the Utrecht gate.
 
-THE OTHER SOLDIER
+ONE OF THEM, *looking at Owen, whom she has bumped against in coming down the steps*  
+Who is that one?
 
-Just to have a look.
+ANOTHER  
+It is a coward, who refuses to fight.
 
-He runs off.
+MRS. SIMPSON, *chatting with an officer*  
+Ah! how moving it is, those cries in the distance, this moonlight! It is so poetic!
 
-OWEN, alone
+DEBORA  
+Each of those shots kills one of ours. God! why did you let them be surrounded by the enemy?
 
-The smell of blood: it makes you drunk. Two good fellows, though. There is no way to hold them anymore. They are like dogs at the kill.
+[p. 134] NOËMI  
+Do not doubt! He knows what he wills. Let us pray to him, let us oblige him by our prayers to save us! If you doubt for an instant, all is lost. One must will.
 
-He sits in a dark corner, on one of the steps of the staircase. At the noise of combat, the windows of the house open. Women's faces appear. Debora, Noemi, the child, the servants, crowd onto the veranda, listen anxiously, come down the stairs, enter the courtyard. Mrs. Simpson then appears. She remains on the veranda while the other women have descended into the garden.
+DEBORA, *and the women*  
+Yes, yes, I will it! I will that you make us conquer, that you crush these bandits!
 
-THE WOMEN
+MRS. SIMPSON, *from the top of the veranda, addressing herself in irritation to Debora and Noëmi, in the courtyard*  
+Be silent, if you please, madam. Do not weary God with your blasphemous prayers. It is he who strikes you. Try to be humble and to profit by the lesson.
 
-My God! --- It is near here! They are fighting at the Utrecht gate!
-
-ONE OF THEM, looking at Owen, whom she has bumped into coming down the steps
-
-What is that one doing there?
-
-ANOTHER
-
-He is a coward who refuses to fight.
-
-MRS. SIMPSON, chatting with an officer
-
-Ah, how thrilling, these cries in the distance, this moonlight! It is so poetic!
-
-DEBORA
-
-Each of those shots kills one of ours. God! Why did you let them be surrounded by the enemy?
-
-NOEMI
-
-Do not doubt! He knows what he wills. Let us pray, let us oblige him by our prayers to save us! If you doubt for an instant, all is lost. You must will it.
-
-DEBORA and the women
-
-Yes, yes, I will it! I will that you make us victorious, that you crush these bandits!
-
-MRS. SIMPSON, from the top of the veranda, addressing Debora and Noemi irritably in the courtyard
-
-Be quiet, if you please, madam. Do not weary God with your blasphemous prayers. It is he who strikes you. Try to be humble and profit from the lesson.
-
-DEBORA
-
+DEBORA  
 It is not God who strikes, it is the demon who is with you!
 
-MRS. SIMPSON, outraged
+MRS. SIMPSON, *choking with indignation*  
+How dare you speak so, miserable sinners? It is a falsehood. Remember what is written: "Why do you say: we are wise, and we are the depositaries of the law of the Lord? The pen of the doctors of the law is truly a pen of error, and it has written nothing but falsehood."
 
-How dare you speak thus, wretched sinners? It is a falsehood. Remember what is written: "Why do you say: we are wise, and we are the depositories of the law of the Lord? The pen of the doctors of the law is truly a pen of error, and it has written nothing but lies."
+[p. 135] NOËMI  
+It is you who lie, bitch! Do not speak of God, you have no right to.
 
-NOEMI
-
-It is you who lie, bitch! Do not speak of God, you have no right.
-
-MRS. SIMPSON
-
+MRS. SIMPSON  
 God is with strength and with virtue.
 
-DEBORA
-
+DEBORA  
 God is with those who suffer for justice.
 
-MRS. SIMPSON
-
+MRS. SIMPSON  
 God is with us.
 
-NOEMI
-
+NOËMI  
 God is ours!
 
-MRS. SIMPSON
+MRS. SIMPSON  
+*My* God! — *mine*, *mine!*
 
-My God! --- to me, to me!
+DEBORA AND THE WOMEN  
+*Mine*, *mine*, — *my* God!
 
-DEBORA AND THE WOMEN
+MRS. SIMPSON  
+Grind them! grind their pride!
 
-To me, to me --- my God!
+DEBORA  
+Avenge us! Burn them in your eternal flame.
 
-MRS. SIMPSON
+NOËMI, *inspired*  
+"Let them be as strong and as numerous as they will, they shall fall like hair [p. 136] under the razor, and they shall disappear! — Already I hear the whips resounding in the distance, the wheels rushing on, the horses neighing!... The sword shall exterminate you, the fire shall consume you, like a cloud of cockchafers!..."
 
-Crush them! Crush their pride!
+MRS. SIMPSON, *inspired, — beside herself*  
+God has said, God has said: "March against Amalek, destroy all that is his, do not pardon him. Kill all, from man to woman, even to the little children, even to those who are still at the breast, even to the oxen, the ewes, the camels and the asses!"
 
-DEBORA
-
-Avenge us! Burn them in your eternal flame!
-
-NOEMI, inspired
-
-"Let them be as strong and as many as they will, they shall fall like hair before the razor, and they shall disappear! --- I already hear the whips cracking in the distance, the wheels rushing, the horses neighing!... The sword shall exterminate you, the fire shall consume you, like a swarm of beetles!..."
-
-MRS. SIMPSON, inspired, beside herself
-
-God has said, God has said: "Go against Amalek, destroy all that belongs to him, do not spare him. Kill everyone, from man to woman, to the little children, to those still at the breast, to the oxen, to the sheep, to the camels, and to the donkeys!"
-
-DEBORA
-
+DEBORA  
 Work the miracle!
 
-MRS. SIMPSON
-
+MRS. SIMPSON  
 The miracle!
 
-DEBORA
+DEBORA  
+You can do all things. Were it needful, can you not overturn the universe, to make your elect triumph?
 
-You can do all things. Even if you had to overturn the universe, can you not make your chosen ones triumph?
-
-THE WOMEN, Debora, Noemi, Mrs. Simpson, stretching their hands toward the sky
-
+THE WOMEN, *Debora, Noëmi, Mrs. Simpson, stretching out their hands to heaven*  
 To us! To us!
 
-Lawrence rushes in, surrounded by other officers.
+*Lawrence runs up, surrounded by other officers.*
 
-LAWRENCE
+[p. 137] LAWRENCE  
+They are taken! The president is taken! all their chiefs! They are taken!
 
-They are caught! The president is caught! All their leaders! They are caught!
+*The women sink down, uttering cries, and wringing their hands. Mrs. Simpson exults and declaims a "Te Deum."*
 
-The women collapse, crying out and wringing their hands. Mrs. Simpson exults and declaims a "Te Deum."
+THE OFFICERS, *in joyful confusion*  
+They tried to force the passage. The president's horse went down. The old man rolled in the mud. He was picked up quite dazed, with a shoulder out of joint. His people wanted to take him back. We fought around him, like warriors out of Homer. At last, we tore the morsel away. We have him, himself, and a few of his band.
 
-THE OFFICERS, in joyful confusion
+— And the others?
 
-They tried to force the pass. The president's horse fell. The old man rolled in the mud. He was picked up stunned, with a dislocated shoulder. His men wanted to take him back. They fought around him, like warriors of Homer. At last, we snatched the prize. We have him, and some of his band.
+— They are still defending themselves. But the grapeshot is sweeping them away. They are falling like flies. — Where is the marshal? — Here they are being brought in.
 
---- And the others?
+*There are pushed in, all bloody and covered with mud, torn, soiled, the president, a tall bearded old man, with a simian face, in a frock coat, bareheaded, — and several other prisoners, from sixteen to sixty years old, — in frock coats, in ill-buttoned jackets, in shirt sleeves, — bareheaded or with soft hats, or battered bowler hats. — The officers burst out laughing.*
 
---- They are still fighting. But the grapeshot sweeps them. They fall like flies. --- Where is the marshal? --- Here they are, being brought in.
+THE OFFICERS  
+Ah! good God! let us see! — ha! ha! what a sight they are! — There's a turnout for you! — And that is what was standing up to us! Is it not humiliating to force [p. 138] gentlemen to fight with this species! How dirty they are! — And the old one, he's a monkey! — Ah! you old rascal, you wanted to resist England! — He must be put in a cage!
 
-All bloody and covered with mud, torn, filthy, the president --- a great, bearded old man with an ape-like face, in a frock coat, bareheaded --- and several other prisoners, from sixteen to sixty years old --- in frock coats, in unbuttoned jackets, in shirtsleeves --- bareheaded or with soft hats or battered bowler hats --- are pushed forward. The officers burst out laughing.
+*The women, who had been prostrate, have risen again, with cries of despair, on seeing the prisoners. They stretch out their arms toward them: "Father, father! — my man! — my poor little lad!" — The English soldiers push them back. The prisoners, very cold, are silent, with an air of indifference.*
 
-THE OFFICERS
-
-Ah, good Lord! Let us see! --- Ha, ha! What a sight they are! --- That is some uniform! --- And that is what held us at bay! Is it not humiliating to force gentlemen to fight this lot! How filthy they are! --- And the old man, he is a monkey! --- Ah, old rogue, you wanted to resist England! --- He should be put in a cage!
-
-The women, prostrate, have risen with cries of despair on seeing the prisoners. They stretch their arms toward them: "Father, father! --- my man! --- my poor boy!" The English soldiers push them back. The prisoners, very cold, are silent, with an indifferent air.
-
-MRS. SIMPSON, exulting, showing the prisoners to the women
-
+MRS. SIMPSON, *exulting, shows the prisoners to the women*  
 Well, there it is, the miracle! Are you satisfied?
 
-NOEMI, striking her head against the ground
+NOËMI, *striking her head against the ground*  
+"I looked upon the earth, and I found only nothingness. I considered the heavens, and they were without light."
 
-"I looked upon the earth, and found only nothingness. I beheld the heavens, and they were without light."
+DEBORA, *rising, and shaking her fist at heaven*  
+Ah! it is too much, in the end! it is too much! are you deaf, then? you betray us! you do not exist! you do nothing! you can do nothing! Imbecile! Brigand! We pray to you like fools! There is only ourselves, only ourselves to count on. This miracle, it is from us alone that it can come! David! David! when will you arise? When will you strike Goliath?
 
-DEBORA, rising and shaking her fist at the sky
+*Little David, standing beside his mother, starts, looks around him, with a somber and stubborn air.*
 
-Ah, it is too much at last! It is too much! You are deaf then? You betray us! You do not exist! You do nothing! You can do nothing! Fool! Brigand! We pray to you stupidly! There is only us, only us to count on. This miracle, it can come only from ourselves! David! David! When will you rise? When will you strike Goliath?
+*Amid the jeers of the English officers, who are laughing in the prisoners' faces, the marshal appears. A great silence falls. The marshal uncovers, goes to the president, and holds out his hand to him.*
 
-Little David, standing beside his mother, starts, looks around him with a dark, stubborn air.
+[p. 139] CLIFFORD  
+Sir, your heroism has delayed, as long as it was possible, an outcome which the inequality of forces rendered inevitable. I bid you welcome, and I rejoice to receive so noble an adversary.
 
-Amid the jeers of the English officers, who laugh in the prisoners' faces, the marshal appears. A great silence falls. The marshal uncovers his head, goes to the president, and offers him his hand.
+*The president looks with his big dull eyes at the marshal, and at the hand he is offering him; he thrusts his hands into his pockets and turns his back on him.*
 
-CLIFFORD
+CLIFFORD, *wounded, frowns, — then after a moment, with a haughty and somewhat vexed air, he addresses himself to Clodds*  
+Clodds, ask him, I beg you, whether it would not please him to make a momentary truce with his resentments, and to converse with me.
 
-Sir, your heroism has delayed, as far as was possible, an outcome that the inequality of forces made inevitable. I wish you welcome and I am glad to receive so noble an adversary.
+*Clodds approaches the president, who continues to turn his back.*
 
-The president looks with his dull, large eyes at the marshal and the hand he offers him; he shoves his hands into his pockets and turns his back.
-
-CLIFFORD, stung, frowns, then after a moment, with a haughty and somewhat vexed air, addresses Clodds
-
-Clodds, ask him, if you please, whether he would not care to set aside his resentments for a moment and converse with me.
-
-Clodds approaches the president, who continues to turn his back.
-
-THE PRESIDENT, between his teeth, as if speaking to someone else
-
+THE PRESIDENT, *between his teeth, as if he were speaking to another*  
 I do not know him.
 
-CLIFFORD
+CLIFFORD  
+I am Lord George Lindsey, Baron Clifford, commander in chief of the army of H. B. M.
 
-I am Lord George Lindsey, Baron Clifford, commander-in-chief of His Britannic Majesty's army.
-
-THE PRESIDENT, speaking sideways, barely turning his head
-
+THE PRESIDENT, *speaking sideways, scarcely turning his head*  
 Well, what are you doing here? Go away.
 
-CLIFFORD
+CLIFFORD  
+Sir, it serves no purpose to deny the facts. You are our prisoners. Your cause is vanquished. Your [p. 140] defeat honors you, but it would be vain not to acknowledge it. For my part, I have only one desire, it is to lessen the sadness of it for you. I am sorry to prolong a combat which can only widen the grave into which your people is falling. Put an end to this unequal struggle. Order them to surrender: I am ready to grant you a capitulation as honorable as the instructions of my government permit.
 
-Sir, it is useless to deny the facts. You are our prisoners. Your cause is defeated. Your defeat honors you, but it would be vain not to acknowledge it. For my part, I have but one wish, and that is to diminish its sadness for you. I am sorry to prolong a fight that can only widen the grave into which your people is falling. Put an end to this unequal struggle. Order them to surrender: I am prepared to grant you a capitulation as honorable as the instructions of my government permit.
+THE PRESIDENT  
+Who then do you believe I am, to give that order to those boys? Do you think that they are fighting for me, like your domesticated troops of Europe? They are fighting for their conscience, and they will fight as long as it pleases them, as long as it pleases God, until they die, or until they have beaten you.
 
-THE PRESIDENT
-
-Who do you think I am, to give that order to these boys? Do you think they fight for me, like your domesticated troops of Europe? They fight for their conscience, and they will fight as long as they please, as long as it pleases God, until they die or have beaten you.
-
-CLIFFORD
-
+CLIFFORD  
 Will you let them be massacred?
 
-THE PRESIDENT
+THE PRESIDENT  
+I have no more part in the action. I am waiting.
 
-I no longer have any part in the action. I wait.
-
-CLIFFORD
-
+CLIFFORD  
 For what?
 
-THE PRESIDENT
-
+THE PRESIDENT  
 The victory of God.
 
-CLIFFORD
+[p. 141] CLIFFORD  
+You no longer have two thousand men.
 
-You have not two thousand men left.
+THE PRESIDENT  
+"The Lord said to Gideon: This people is still too great in number. It is by the three hundred men who shall have taken the water with the tongue, without putting their knees to the ground, that I will deliver you."
 
-THE PRESIDENT
+CLIFFORD, *shrugging his shoulder*  
+Your generals are taken. Your people has no more chiefs.
 
-"The Lord said unto Gideon: The people are yet too many. By the three hundred men that lapped the water with their tongue, without kneeling, will I deliver you."
+THE PRESIDENT  
+The chief cannot be taken. The chief is God.
 
-CLIFFORD, shrugging his shoulder
-
-Your generals are captured. Your people has no more leaders.
-
-THE PRESIDENT
-
-The leader cannot be captured. The leader is God.
-
-CLIFFORD
-
+CLIFFORD  
 God has spoken.
 
-THE PRESIDENT
+THE PRESIDENT  
+"After having afflicted us six times, evil shall not touch us a seventh."
 
-"After he has afflicted us six times, the evil shall not touch us a seventh."
+CLIFFORD  
+The seventh time, your people will be no more.
 
-CLIFFORD
+THE PRESIDENT  
+One does not kill a people that does not want to die.
 
-The seventh time, your people will exist no more.
+CLIFFORD  
+You know well that England never yields.
 
-THE PRESIDENT
-
-One cannot kill a people that does not want to die.
-
-CLIFFORD
-
-You know very well that England never yields.
-
-THE PRESIDENT
-
+[p. 142] THE PRESIDENT  
 You can do nothing.
 
-CLIFFORD
+CLIFFORD  
+You want to drive me to extremes?
 
-You want to push me to the limit?
+THE PRESIDENT  
+You can do nothing. If it pleases God, you will kill us. If it does not please him, you are struggling in vain. We are in his hand. Perhaps he has disposed of you already. I am waiting.
 
-THE PRESIDENT
+CLIFFORD, *beside himself, to his officers*  
+Let us have done with it! This is too much patience at last. Sound the charge! Crush these madmen! let their blood fall back upon them! I am the victor. I am... *A shot. Clifford, surprised, puts his hand to his breast.* I am dead... *He falls.*
 
-You can do nothing. If it pleases God, you will kill us. If it does not please him, you struggle in vain. We are in his hand. Perhaps he has already disposed of you. I wait.
+*During the marshal's conversation with the president, little David, unnoticed by all, has approached the table, where the doctor has left the revolver that Clifford gave him. He has taken it furtively; he fumbles with it, as if without aim, — then, suddenly, without anyone's having been able to expect it, he fires on the marshal. — He remains, the weapon fallen at his feet, stupefied and aghast at what he has done. — General stupor, followed by confused clamors. All eyes turn toward the marshal. Debora alone looks at the child, frozen with dread, unable to speak or to move.*
 
-CLIFFORD, beside himself, to his officers
+THE OFFICERS AND THE SOLDIERS  
+Someone fired.
 
-Let us be done with it! Enough patience! Sound the charge! Crush these madmen! Let their blood fall on their own heads! I am victorious. I am... A gunshot. Clifford, surprised, puts his hand to his chest. I am dead... He falls.
+— The marshal is wounded!
 
-During the conversation between the marshal and the president, little David, unnoticed by all, has approached the table where the doctor left the revolver that Clifford gave him. He has taken it furtively; he handles it as if aimlessly --- then, abruptly, before anyone could expect it, he fires at the marshal. He remains, the weapon fallen at his feet, stupefied and terrified at what he has done. General stupor, followed by confused clamor. All eyes turn to the marshal. Only Debora looks at the child, frozen with terror, unable to speak or move.
-
-THE OFFICERS AND SOLDIERS
-
-Someone fired!
-
---- The marshal is wounded!
-
-THE PRESIDENT, crying out
-
+[p. 143] THE PRESIDENT, *crying out*  
 "The sword of the Lord and of Gideon!"
 
-THE PRISONERS, uncovering their heads and repeating
-
+THE PRISONERS, *uncovering, and repeating*  
 The sword of the Lord!
 
-THE OFFICERS
+THE OFFICERS  
+Damnation! who fired?
 
-Damnation! Who fired?
+— Look at that little one!
 
---- Look at that child!
+— Viper!
 
---- Viper!
+*The officers turn against the child, vociferating. A great brute, his saber raised, throws himself upon him. A comrade stops his arm.*
 
-The officers turn on the child, shouting. A great brute, saber raised, throws himself at the boy. A comrade stops his arm.
+— No, Dick, not that!
 
---- No, Dick, not that!
+— Let me go! thunder! let me smash his head!
 
---- Let me! By thunder! Let me smash his skull!
+— Ah! I said so all along, that we had to grind it under our boot, this vermin!
 
---- Ah, I said we should crush this brood under our boot!
-
-DEBORA, throwing herself before the child, who has remained as if petrified
-
+DEBORA, *throwing herself in front of the child, who has remained as if petrified*  
 You shall not touch him!
 
-THE OFFICERS, beside themselves
+THE OFFICERS, *beside themselves*  
+There he is, the assassin! It is she who drove him to the murder! Let me go! There are no more women, nor children. We must kill the beast and her young.
 
-There is the murderer! It is she who drove him to kill! Let me go! There are no more women, no children. The beast and its young must be killed.
+CLIFFORD, *raising himself, with effort*  
+I forbid... *They stop. He continues in a weaker voice.* [p. 144] I forbid anyone to touch this woman and this child.
 
-CLIFFORD, raising himself with effort
+*The officers draw back, quivering. The tumult changes into a violent murmur. — Debora, stiffened and clenched like a beast defending her young, suddenly relaxes, and looks at the child with dread.*
 
-I forbid... They stop. He continues in a weaker voice. I forbid anyone to touch this woman and this child.
-
-The officers fall back, trembling. The tumult changes to a violent murmur. Debora, stiffened and clenched like an animal defending its young, suddenly relaxes, and looks at the child with horror.
-
-DEBORA
-
+DEBORA  
 What have you done!
 
-DAVID, terrified, looking at his hands
-
+DAVID, *terrified, looking at his hands*  
 I do not know.
 
-MRS. SIMPSON
+MRS. SIMPSON  
+Ah! infamous woman, it is you, with your provocations, it is you who have made of this innocent an assassin!
 
-Ah, infamous woman, it is you, with your provocations, it is you who have made an assassin of this innocent!
-
-DEBORA
-
+DEBORA  
 An assassin! O my little David!
 
-She embraces him, weeping.
+*She embraces him, weeping.*
 
-THE PRESIDENT AND THE PRISONERS
-
+THE PRESIDENT AND THE PRISONERS  
 "Bel has been broken. Nebo has been shattered."
 
-CLODDS
+CLODDS  
+Wretches, be silent! Do you dare to boast of this cowardly assassination?
 
-Wretches, be silent! Do you dare boast of this cowardly assassination?
+THE PRESIDENT  
+Murder is contemptible, when murder comes from men. But this one comes from God. This being without reason was only his instrument.
 
-THE PRESIDENT
+*The doctor, Mrs. Simpson, and a few others, press attentively around Clifford.*
 
-Murder is contemptible when murder comes from men. But this one comes from God. This creature without reason was merely his instrument.
+[p. 145] DEBORA  
+I have killed! My child has killed. Crime has entered, through me, into the heart of my child!...
 
-The doctor, Mrs. Simpson, and several others tend to Clifford.
+THE OFFICERS  
+How was he allowed to come near?
 
-DEBORA
+— The marshal had given the order to let him come at any hour.
 
-I have killed! My child has killed. Crime has entered, through me, into the heart of my child!
+*Debora rises suddenly, and tries to approach the wounded Clifford.*
 
-THE OFFICERS
+MRS. SIMPSON, *pushing her back*  
+Go away! Are you without shame?
 
-How was he allowed to approach? --- The marshal had given orders to let him come at any hour.
+DEBORA, *joining her hands*  
+Oh! I beg you, I wanted, ... I would like to tend him...
 
-Debora rises abruptly and wants to approach the wounded Clifford.
+MILES  
+It is a fine time for that!
 
-MRS. SIMPSON, pushing her back
+CLIFFORD  
+Let her be.
 
-Go away! Have you no shame?
+MILES  
+Some linen.
 
-DEBORA, clasping her hands
+DEBORA  
+I will go and fetch some.
 
-Oh, I beg you, I wanted to... I would like to tend him.
+*She runs into the house.*
 
-MILES
-
-It is a fine time!
-
-CLIFFORD
-
-Let her.
-
-MILES
-
-Bandages.
-
-DEBORA
-
-I will fetch some.
-
-She runs into the house.
-
-CLIFFORD
-
+CLIFFORD  
 Bring me the child.
 
-They bring little David, who is frightened, struggles, and cries.
+*They bring little David, who is afraid, struggles, and weeps.*
 
-DAVID
-
+[p. 146] DAVID  
 No!
 
-CLIFFORD
+CLIFFORD  
+Do not weep: it is not your fault. — Doctor, I commend him to you. You will watch over him. I will it, you hear. — My little boy!... Look at me... You have avenged yourself. I made you die. Poor martyr of our ambitions and of our hatreds, you came here to suffer and to die...
 
-Do not cry: it is not your fault. --- Doctor, I commend him to you. You will watch over him. I insist, do you hear. --- My little boy! Look at me... You have avenged yourself. I have killed you. Poor martyr of our ambitions and our hatreds, you came here to suffer and die.
-
-THE OFFICERS, among themselves
-
+THE OFFICERS, *among themselves*  
 He is delirious...
 
-CLIFFORD
+CLIFFORD  
+I made you suffer in all the little children of this people, which I have persecuted. I wanted to prevent it. I did not have the strength for it. Pardon, innocent victims! We are all victims. One had to be greater than ourselves to resist. I was not a hero. *Debora has come back, and dresses Clifford's wound.* Thank you. You do not hate me any more, then? *Debora fiercely makes a sign that she does.* Hate no more. Those who do evil are unhappy enough.
 
-I have made you suffer in all the little children of this people, whom I have persecuted. I wanted to prevent it. I did not have the strength. Forgive me, innocent victims! We are all victims. One had to be greater than we to resist. I was not a hero. Debora has returned and dresses Clifford's wound. Thank you. You no longer hate me, then? Debora fiercely indicates that she does. Do not hate anymore. Those who do evil are wretched enough.
+DEBORA  
+What would be left to us, if we no longer had the strength to hate our oppressors?
 
-DEBORA
+[p. 147] MILES, *to Debora*  
+Imbecile! — You have struck the one who was protecting you.
 
-What would remain to us, if we no longer had the strength to hate our oppressors?
-
-MILES, to Debora
-
-Fool! --- You have struck the one who protected you.
-
-CLIFFORD
-
+CLIFFORD  
 She did well. The guiltiest of all is he who does evil out of weakness, knowing that he does it, and regretting it.
 
-Owen has knelt before Clifford and kisses his hand. Clifford gives him a friendly pat on the head.
+*Owen has knelt before Clifford, and kisses his hand. Clifford gives him a friendly little tap on the head.*
 
-AN OFFICER, running in
+AN OFFICER, *running up*  
+They are surrendering! — Victors!
 
-They surrender! --- Victory!
+CLIFFORD  
+There are no victors, there are only vanquished.
 
-CLIFFORD
+*He dies. — They crowd around him. — Debora rises, looks around her, with an expression of desperate madness, then runs toward the cistern, pushing back those who are in her way.*
 
-There are no victors, there are only the vanquished.
+THE OFFICERS  
+What is the matter with her?
 
-He dies. They crowd around him. Debora rises, looks about her with an expression of desperate madness, then runs toward the cistern, pushing aside those in her path.
+DEBORA, *with despair*  
+I can no longer,... I can no longer hate!
 
-THE OFFICERS
+*She throws herself into the cistern.*
 
-What is wrong with her?
+THE PRESIDENT AND THE PRISONERS, *impassive amid the tumult*  
+"Cry out and howl, ships of the sea!... She shall be destroyed, Tyre, queen of cities, whose merchants [p. 148] were princes, whose sellers were the resplendent masters of the earth!... Cry out and howl, ships of the sea, for all your strength shall be destroyed!"
 
-DEBORA, with despair
+GRAHAM *arrives with a group of officers, covered with dust and blood. He goes straight to the dead Clifford, uncovers, looks at him, for a very brief instant, turns back toward the other officers, and points to the prisoners.*  
+In one rank. *The prisoners are lined up, — with the exception of the president. — Graham counts them, designates one in five. — To the officers.* Shoot them.
 
-I can no longer... I can no longer hate!
+ONE OF THE DESIGNATED PRISONERS, *throws himself to the ground, and kisses it*  
+My land! they shall not part me from you!
 
-She throws herself into the cistern.
+GRAHAM  
+Arrest these women, these children. All are accomplices. Burn the farms. This rabble will leave tomorrow under escort for the coast. This people wants to be exterminated. It shall be.
 
-THE PRESIDENT AND THE PRISONERS, impassive amid the tumult
+*The crowd of prisoners is led away.*
 
-"Cry and howl, ye ships of the sea! She shall be destroyed, Tyre, queen of cities, whose merchants were princes, whose traders were the shining lords of the earth! Cry and howl, ye ships of the sea, for all your strength shall be destroyed!"
+THE PRESIDENT, *tranquil*  
+"All will end well." (1)
 
-GRAHAM arrives with a group of officers, covered with dust and blood. He goes straight to the dead Clifford, uncovers his head, looks at him for a very brief instant, turns to the other officers, and points to the prisoners.
+[footnote: (1) *Alles zal rech kom!* (President Krüger)]
 
-In a line. The prisoners are lined up --- except the president. Graham counts them, designates one in five. To the officers: Shoot them.
-
-ONE OF THE DESIGNATED PRISONERS throws himself on the ground and kisses it
-
-My land! I will not be separated from you!
-
-GRAHAM
-
-Arrest these women, these children. All are accomplices. Burn the farms. This rabble will depart tomorrow under escort for the coast. This people wants to be exterminated. It shall be.
-
-The crowd of prisoners is led away.
-
-THE PRESIDENT, calm
-
-"All will come right." (1)
-
-GRAHAM, looking at Owen
-
+GRAHAM, *looking at Owen*  
 And that one, who is he?
 
-(1) Alles zal rech kom! (President Kruger)
-
-CLODDS
-
+[p. 149] CLODDS  
 He refuses to fight.
 
-GRAHAM, indicating the group of condemned men
-
+GRAHAM, *indicating the group of the condemned*  
 With the others!
 
-He climbs the stairs of the house, followed by his officers. Clifford's body is carried away. The prisoners move off, singing a psalm. Owen follows them, pushed by two soldiers. He is calm and serene.
+*He goes up the staircase of the house, followed by his officers. — Clifford's body is carried away. — The prisoners move off, singing a psalm. — Owen makes his way after them, pushed by two soldiers. — He is calm and serene.*
 
-OWEN
+OWEN  
+"The time will come, when all men shall know the truth, when they shall melt down pikes for scythes, sabers for harrows, and when the lion shall lie down beside the lamb. — The time will come."
 
-"The time will come, when all men shall know the truth, when they shall beat their spears into scythes, their swords into harrows, and the lion shall lie down beside the lamb. --- The time will come."
+*Paris, 1902*
 
-Paris, 1902
+*ROMAIN ROLLAND*
 
-Romain ROLLAND
+* * *
 
-Finished printing two thousand copies of this fourteenth cahier on Thursday, March 12, 1903, at the Printing Works of Suresnes (E. PAYEN, manager), 9, rue du Pont.
+[p. 151] Finished printing two thousand copies of this fourteenth cahier on Thursday, March 12, 1903 at the Imprimerie de Suresnes (E. PAYEN, manager), 9, rue du Pont
 
-We gave the press approval after corrections for two thousand copies of this fourteenth cahier on Tuesday, March 10, 1903.
+[p. 152] *I have several times urged our subscribers to complete their collections as far as they can, that is to say as far as the prices of the cahiers they lack have remained within their reach. I permit myself to insist in particular that they ask us for the works of Rolland which they do not have. Most of these works are rapidly going out of print. As of today, Tuesday, March 10, we have left only*
 
-Manager: CHARLES PEGUY
+*28 copies of* Aërt;  
+*17 — of the* Triomphe de la Raison;  
+*73 — of* Danton, *sixth cahier of the second series;*  
+*279 — of the* 14 Juillet, *eleventh cahier of the third series;*  
+*355 — of* Beethoven, *tenth cahier of the fourth series.*
 
-This cahier was set and printed at the rates of unionized workers.
+*We passed for press after corrections two thousand copies of this fourteenth cahier on Tuesday, March 10, 1903.*
+
+*The Manager:* CHARLES PÉGUY
+
+This cahier was composed and printed at the rates of unionized workers
+
+IMPRIMERIE DE SURESNES (E. PAYEN, manager), 9, rue du Pont. — 7262
+
+* * *
+
+*[Third page of the cover.]*
+
+*The works of Romain Rolland appear regularly in cahiers*

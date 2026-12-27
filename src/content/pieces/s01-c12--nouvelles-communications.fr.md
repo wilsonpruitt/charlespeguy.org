@@ -60,7 +60,7 @@ Matron, inculpé d'injures à la gendarmerie, dix jours de prison et cinq francs
 
 L'exagération de ces peines produit ici un effet déplorable (1).
 
-[footnote: (1) *La Petite République a oublié* d'enregistrer ces condamnations. — *Note des Temps Nouveaux.*]
+[footnote: (1) *La Petite République* a oublié d'enregistrer ces condamnations. — *Note des Temps Nouveaux.*]
 
 Ayant oublié ainsi les condamnations, elle s'est abstenue de faire campagne en faveur de la grâce.
 
@@ -213,7 +213,9 @@ Je lis dans *la Petite République* du lendemain lundi 9 juillet:
 
 Le diorama de la Mission Marchand dit Fachoda ne se trouve pas dans l'intérieur de l'Exposition, mais au 16 de l'avenue de Suffren, tout à côté de la gare du Champ de Mars.
 
-Ce qui explique l'immense succès qu'il remporte, c'est l'exactitude [p. 28] absolue avec laquelle sont reproduites les scènes sauvages et les paysages des rives de l'Oubanghi et du Haut-Nil. Je lis dans *la Petite République* du lendemain mardi 10:
+Ce qui explique l'immense succès qu'il remporte, c'est l'exactitude [p. 28] absolue avec laquelle sont reproduites les scènes sauvages et les paysages des rives de l'Oubanghi et du Haut-Nil.
+
+Je lis dans *la Petite République* du lendemain mardi 10:
 
 **A Madagascar**
 
@@ -426,6 +428,8 @@ PAUL ELEBAIL
 
 Thermes les Bourgues, jeudi 28 juin 1900 (1)
 
+[footnote: (1) Ce billet portait en haut à gauche un admirable cachet bleu ovale: *Cercle Edgar Quinet.* — *Université populaire de Bourgues.* — *Secrétariat.*]
+
 Mon cher Péguy
 
 J'ai le plaisir de t'annoncer la fondation d'une U. P. à Bourgues sous le nom de *Cercle Edgar Quinet* — Quinet était Bourguessan. Tu enverras les cahiers au *Cercle Edgar Quinet*, 14, rue de la République, Bourgues.
@@ -433,8 +437,6 @@ J'ai le plaisir de t'annoncer la fondation d'une U. P. à Bourgues sous le nom d
 Très cordialement à toi
 
 PAUL ELEBAIL
-
-[footnote: (1) Ce billet portait en haut à gauche un admirable cachet bleu ovale: *Cercle Edgar Quinet.* — *Université populaire de Bourgues.* — *Secrétariat.*]
 
 * * *
 
