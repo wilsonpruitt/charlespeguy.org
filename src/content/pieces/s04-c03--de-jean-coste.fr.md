@@ -63,7 +63,7 @@ Par hasard, et par intermédiaire, je pus mettre cette famille en relation avec 
 
 *Personnalités*. Jean Coste est un personnage. Il n'est pas imaginaire. Il n'est pas littéraire. Il est vrai. On en parle comme de quelqu'un. Nous savons qui c'est. On a commencé par le vouloir ignorer. Mais il s'est fait connaître par sa force propre. Aujourd'hui les députés, les journalistes, les chroniqueurs de l'enseignement, Téry, parlent de lui souvent, comme de quelqu'un de bien connu.
 
-Je n'ai pas reproché à Téry d'avoir étouffé totalement le *Jean Coste*. Il ne le pouvait pas. Il ne le voulait pas. Je lui ai reproché de n'avoir pas accueilli, soutenu le *Jean Coste* à l'origine avec toute la justice, avec toute la force que cette œuvre méritait. Je persiste à croire que Jean Coste, sous son nom, valait un article de tête, en première page de *la Petite République*. *La Petite[p. 9] * *République* se sert beaucoup des instituteurs. Elle pouvait lancer le *Jean Coste*.
+Je n'ai pas reproché à Téry d'avoir étouffé totalement le *Jean Coste*. Il ne le pouvait pas. Il ne le voulait pas. Je lui ai reproché de n'avoir pas accueilli, soutenu le *Jean Coste* à l'origine avec toute la justice, avec toute la force que cette œuvre méritait. Je persiste à croire que Jean Coste, sous son nom, valait un article de tête, en première page de *la Petite République*. *La Petite* [p. 9] *République* se sert beaucoup des instituteurs. Elle pouvait lancer le *Jean Coste*.
 
 On a dit: Je ne puis m'intéresser à Jean Coste; il est prétentieux, poseur, mièvre.
 
