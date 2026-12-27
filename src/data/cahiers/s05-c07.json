@@ -8,7 +8,7 @@
   "pieces": [
     {
       "slug": "notes-sur-la-hollande",
-      "titleFr": "Notes sur la Hollande",
+      "titleFr": "Notes sur la Hollande et sur l'intimité",
       "author": "henri-michel",
       "isAvertissement": false
     },
@@ -17,6 +17,18 @@
       "titleFr": "Moines de l'Athos",
       "titleEn": "Monks of Athos",
       "author": "jerome-et-jean-tharaud",
+      "isAvertissement": false
+    },
+    {
+      "slug": "la-greve-d-armentieres",
+      "titleFr": "La grève d'Armentières",
+      "author": "anonymous",
+      "isAvertissement": false
+    },
+    {
+      "slug": "cahiers-de-la-quinzaine",
+      "titleFr": "Cahiers de la Quinzaine",
+      "author": "charles-peguy",
       "isAvertissement": false
     }
   ],
