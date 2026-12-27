@@ -9,12 +9,14 @@
     {
       "slug": "ajournement",
       "titleFr": "Ajournement",
+      "titleEn": "Postponement",
       "author": "charles-peguy",
       "isAvertissement": false
     },
     {
       "slug": "nouvelles-communications",
       "titleFr": "Nouvelles communications",
+      "titleEn": "New Communications",
       "author": "charles-peguy",
       "isAvertissement": false
     },

@@ -16,6 +16,7 @@
     {
       "slug": "casse-cou",
       "titleFr": "Casse-cou",
+      "titleEn": "Look Out!",
       "author": "charles-peguy",
       "isAvertissement": false
     },
@@ -29,6 +30,7 @@
     {
       "slug": "pour-et-contre-diderot",
       "titleFr": "Pour et contre Diderot",
+      "titleEn": "For and Against Diderot",
       "author": "charles-peguy",
       "isAvertissement": false
     }
