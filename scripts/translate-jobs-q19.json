@@ -1,0 +1,45 @@
+{
+ "run": "q19",
+ "jobs": [
+  {
+   "piece": "s05-c06--histoire-de-quatre-ans-1997-2001",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c11--le-14-juillet-action-populaire-trois-actes",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s08-c02--la-vie-de-michel-ange",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c08--les-juifs-en-roumanie",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s01-c07--annonce-au-provincial-toujours-de-la-grippe",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s01-c12--administration",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c02--vraiment-vrai",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s06-c08--librairie-des-cahiers",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s06-c17--bibliotheques-publiques",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s07-c04--cahiers-de-la-quinzaine",
+   "mode": "fresh"
+  }
+ ]
+}
