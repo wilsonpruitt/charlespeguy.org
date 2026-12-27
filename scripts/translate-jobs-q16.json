@@ -1,0 +1,45 @@
+{
+ "run": "q16",
+ "jobs": [
+  {
+   "piece": "s05-c07--notes-sur-la-hollande",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s05-c02--la-vie-d-evariste-galois",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s05-c01--les-massacres-de-kichinef",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c17--cahier-de-courriers",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c15--cahiers-de-la-quinzaine",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s07-c09--de-la-situation-faite-a-l-enseignement-superieur-i",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s07-c13--de-la-situation-faite-a-la-defense-militaire",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s07-c16--les-deux-congos",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s09-c05--la-representation-proportionnelle",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s09-c08--der-professor-ist-die-deutsche-nationalkrankheit",
+   "mode": "fresh"
+  }
+ ]
+}
