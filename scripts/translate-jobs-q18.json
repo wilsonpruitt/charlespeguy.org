@@ -1,0 +1,49 @@
+{
+ "run": "q18",
+ "jobs": [
+  {
+   "piece": "s06-c05--le-testament-politique-de-waldeck-rousseau",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s07-c06--le-congo-leopoldien",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s05-c11--le-monde-sans-dieu",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s09-c02--quarante-huit",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s05-c08--maximilien-robespierre",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c21--pour-la-finlande",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s05-c18--prologue-d-une-revolution",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s06-c10--yves-madec-professeur-de-college",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s06-c16--la-vie-et-les-propheties-du-comte-de-gobineau",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c20--les-universites-populaires-1900-1901-departements",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c20--rectification",
+   "mode": "fresh"
+  }
+ ]
+}
