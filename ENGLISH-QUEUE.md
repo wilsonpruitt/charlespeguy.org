@@ -6,10 +6,12 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 10 texts, 2.3 million characters of French
+## 1. Missing or less than half there: 12 texts, 2.4 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
+| ☐ | I-4 | La préparation du Congrès socialiste national | Charles Peguy | 48,037 | none | set in paragraphs |
+| ☐ | I-4 | Travail des enfants | Charles Peguy | 41,489 | none | set in paragraphs |
 | ☐ | I-9 | Entre deux trains | Charles Peguy | 74,259 | 25% | set in paragraphs |
 | ☐ | I-10 | Communications. Les Petits Teigneux | Charles Peguy | 78,050 | 18% | set in paragraphs |
 | ☐ | I-11 | Le Socialisme et les intellectuels | Charles Peguy | 59,588 | none | set in paragraphs |
@@ -39,7 +41,7 @@ These need page numbers put into the English and a read against the French, not 
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | I-4 | De la grippe | Charles Peguy | 30,006 | 97% | set in paragraphs |
+| ☐ | I-4 | De la grippe | Charles Peguy | 32,142 | 91% | set in paragraphs |
 | ☐ | I-11 | Réponse brève à Jaurès | Charles Peguy | 96,401 | 89% | set in paragraphs |
 | ☐ | II-9 | Procès-verbaux | Charles Peguy | 19,605 | 98% | raw scan text: proof first |
 | ☐ | II-14 | Expulsion de Nicolas Paouli | Charles Peguy | 15,555 | 106% | raw scan text: proof first |
@@ -84,8 +86,8 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | VIII-4 | Jean-Christophe. IV. La révolte. 1. Sables mouvants | Romain Rolland | 193,659 | 90% | set in paragraphs |
 | ☐ | VIII-6 | Jean-Christophe. IV. La révolte. 2. L'enlisement | Romain Rolland | 177,936 | 98% | set in paragraphs |
 | ☐ | VIII-9 | Jean-Christophe. IV. La révolte. 3. La délivrance | Romain Rolland | 210,440 | 97% | set in paragraphs |
-| ☐ | IX-13 | Jean-Christophe à Paris. I. La foire sur la Place. 1 | Romain Rolland | 204,255 | 92% | set in paragraphs |
-| ☐ | IX-14 | Jean-Christophe in Paris. I. The Fair on the Square. 2 | Romain Rolland | 211,588 | 97% | set in paragraphs |
+| ☐ | IX-13 | Jean-Christophe à Paris. I. La foire sur la Place. 1 | Romain Rolland | 189,085 | 92% | set in paragraphs |
+| ☐ | IX-14 | Jean-Christophe à Paris. I. La foire sur la Place. 2 | Romain Rolland | 232,297 | 94% | set in paragraphs |
 | ☐ | IX-15 | Jean-Christophe à Paris. Antoinette | Romain Rolland | 217,801 | 97% | set in paragraphs |
 | ☐ | X-8 | Mes cahiers rouges. V | Maxime Vuillaume | 136,469 | 87% | raw scan text: proof first |
 | ☐ | X-9 | Dans la maison. 1 | Romain Rolland | 138,998 | 93% | set in paragraphs |

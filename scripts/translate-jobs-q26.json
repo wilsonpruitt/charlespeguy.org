@@ -1,0 +1,9 @@
+{
+  "run": "q26",
+  "jobs": [
+    { "piece": "s01-c04--de-la-grippe", "mode": "fresh" },
+    { "piece": "s01-c04--la-preparation-du-congres-socialiste-national", "mode": "fresh" },
+    { "piece": "s01-c04--travail-des-enfants", "mode": "fresh" },
+    { "piece": "s09-c14--jean-christophe-in-paris-i-the-fair-on-the-square-2", "mode": "fresh" }
+  ]
+}

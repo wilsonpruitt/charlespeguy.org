@@ -10,6 +10,21 @@
       "slug": "de-la-grippe",
       "titleFr": "De la grippe",
       "author": "charles-peguy",
+      "isAvertissement": false,
+      "titleEn": "On the Flu"
+    },
+    {
+      "slug": "la-preparation-du-congres-socialiste-national",
+      "titleFr": "La préparation du Congrès socialiste national",
+      "titleEn": "The Preparation of the Socialist National Congress",
+      "author": "charles-peguy",
+      "isAvertissement": false
+    },
+    {
+      "slug": "travail-des-enfants",
+      "titleFr": "Travail des enfants",
+      "titleEn": "Child Labor",
+      "author": "charles-peguy",
       "isAvertissement": false
     }
   ],
