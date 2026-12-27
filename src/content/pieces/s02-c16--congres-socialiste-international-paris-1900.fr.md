@@ -392,7 +392,7 @@ Militants socialistes Carmaux adressent aux représentants du prolétariat inter
 
 Je propose que le Congrès admette en bloc l'ordre du jour provisoire et que les questions soient discutées et mises aux voix au fur et à mesure que les différentes commissions auront fini leurs travaux.
 
-Le citoyen FRIBOURG. (P. O. S. R.) — Je proteste contre la méthode de travail proposée par le bureau: il est inadmissible qu'une commission nous apporte ici une opinion de quelques hommes, que nous aurons à [p. 29] discuter ensuite, alors que le Congrès doit, lors de la discussion générale, indiquer aux commissions dans quel sens les résolutions devront être présentées. 11 n'est pas acceptable que le Congrès nous dise qu'il n'a pas le temps de procéder ainsi; la méthode que je propose n'est pas plus longue: lorsqu'une question sera discutée, on nommera la commission qui aura à vous présenter son rapport sous forme de résolution, et on pourra ensuite discuter les autres questions. Alors, nous aurons bien l'opinion du Congrès, et pas seulement l'opinion d'une commission. *(Applaudissements)*
+Le citoyen FRIBOURG. (P. O. S. R.) — Je proteste contre la méthode de travail proposée par le bureau: il est inadmissible qu'une commission nous apporte ici une opinion de quelques hommes, que nous aurons à [p. 29] discuter ensuite, alors que le Congrès doit, lors de la discussion générale, indiquer aux commissions dans quel sens les résolutions devront être présentées. Il n'est pas acceptable que le Congrès nous dise qu'il n'a pas le temps de procéder ainsi; la méthode que je propose n'est pas plus longue: lorsqu'une question sera discutée, on nommera la commission qui aura à vous présenter son rapport sous forme de résolution, et on pourra ensuite discuter les autres questions. Alors, nous aurons bien l'opinion du Congrès, et pas seulement l'opinion d'une commission. *(Applaudissements)*
 
 Le citoyen PRÉSIDENT. — Je propose de rejeter la proposition *Fribourg,* bien qu'en principe elle soit excellente; mais il faudrait, pour qu'elle soit applicable, que le Congrès siégeât pendant trois mois. *(Rires)* Je mets aux voix la proposition du bureau. — Adoptée à l'unanimité.
 
@@ -434,9 +434,9 @@ Si vous voulez que la lutte reprenne, vous n'avez qu'à repousser cette proposit
 
 [p. 33] Le citoyen GÉRAULT-RICHARD. (F. S. R.) — Nous sommes aussi pénétrés que nos camarades de l'autre côté de la salle de notre devoir d'hospitalité à l'égard de la social-démocratie internationale; nous l'avons même seuls prouvé hier. *(Vives interruptions du côté du P. O. F.)* Je propose que, si la proposition Delory est acceptée, chacune des deux fractions en présence désigne de son côté ses délégués au bureau et aux commissions; et nous éviterons ainsi toute sorte de conflit et toute sorte de confusion. *(Nombreuses approbations)*
 
-Le citoyen DELORY. — Pour ma part, je ne vois pas d'inconvénient à procéder comme le demande GÉRAULT-RICHARD; si j'avais proposé une autre procédure, c'était pour qu'il ne parût rien au dehors de nos divisions; nous admettons les deux manières de procéder, pourvu que nous ne fassions pas perdre de temps à nos camarades étrangers. *(Applaudissements)* Une fois qu'on aura accepté le principe, que les camarades qui constituaient le bureau provisoire d'hier organisent le scrutin, afin de montrer que nous n'élevons à leur égard aucune suspicion.
+Le citoyen DELORY. — Pour ma part, je ne vois pas d'inconvénient à procéder comme le demande *Gérault-Richard;* si j'avais proposé une autre procédure, c'était pour qu'il ne parût rien au dehors de nos divisions; nous admettons les deux manières de procéder, pourvu que nous ne fassions pas perdre de temps à nos camarades étrangers. *(Applaudissements)* Une fois qu'on aura accepté le principe, que les camarades qui constituaient le bureau provisoire d'hier organisent le scrutin, afin de montrer que nous n'élevons à leur égard aucune suspicion.
 
-Le citoyen JAURÈS. — Il n'est pas étonnant qu'une proposition relative à un mécanisme de vote, qui se produit sans avoir pu être examinée par les diverses organisations ici présentes, soulève quelque confusion et quelque hésitation. Pour moi, je tiens à répéter que j'adhère à la proposition *Delory,* parce qu'elle permet à chacune des deux tendances ici représentées d'avoir la garantie certaine d'être, en effet, représentée dans les commissions et au bureau. Mais il me semble qu'il serait très dangereux de donner à ce vote la forme d'un classement, d'une déchirure du Congrès. *(Applaudissements sur certains bancs)* Je trouve, en ce sens, qu'il est [p. 34] très dangereux, comme paraît le proposer GÉRAULT-RICHARD, comme paraissent le proposer les considérants de *Guesde,* d'attribuer à ce qu'on appelle chacune des deux fractions le choix direct et explicite de ses représentants. Je préfère le système *Delory,* qui permet à chacune des tendances d'avoir des garanties, sans qu'il y ait une cassure officielle. *(Applaudissements)* C'est pour cela que je me rallie à cette dernière proposition.
+Le citoyen JAURÈS. — Il n'est pas étonnant qu'une proposition relative à un mécanisme de vote, qui se produit sans avoir pu être examinée par les diverses organisations ici présentes, soulève quelque confusion et quelque hésitation. Pour moi, je tiens à répéter que j'adhère à la proposition *Delory,* parce qu'elle permet à chacune des deux tendances ici représentées d'avoir la garantie certaine d'être, en effet, représentée dans les commissions et au bureau. Mais il me semble qu'il serait très dangereux de donner à ce vote la forme d'un classement, d'une déchirure du Congrès. *(Applaudissements sur certains bancs)* Je trouve, en ce sens, qu'il est [p. 34] très dangereux, comme paraît le proposer *Gérault-Richard,* comme paraissent le proposer les considérants de *Guesde,* d'attribuer à ce qu'on appelle chacune des deux fractions le choix direct et explicite de ses représentants. Je préfère le système *Delory,* qui permet à chacune des tendances d'avoir des garanties, sans qu'il y ait une cassure officielle. *(Applaudissements)* C'est pour cela que je me rallie à cette dernière proposition.
 
 Le citoyen GÉRAULT-RICHARD. — Je suis d'avis que nous acceptions tous la motion *Delory;* mais c'est sur le mode de votation que je diffère avec *Jaurès* et qu'on ne semble pas avoir compris ma proposition: je demande que chacune des deux fractions nomme son délégué pour la présidence, et ses délégués pour les commissions. Je demanderai aussi, afin d'effacer toute trace de dissension, que la liste générale soit soumise à la ratification de toute l'assemblée.
 
@@ -444,7 +444,7 @@ Le citoyen GÉRAULT-RICHARD. — Je suis d'avis que nous acceptions tous la moti
 
 Le citoyen PRÉSIDENT. — Je mets aux voix la proposition *Delory,* sans modification.
 
-Le citoyen DELORY. — Nous nous rallions très volontiers, pour en finir, à la proposition GÉRAULT-RICHARD. — Adoptée.
+Le citoyen DELORY. — Nous nous rallions très volontiers, pour en finir, à la proposition *Gérault-Richard.* — Adoptée.
 
 Le citoyen CAMÉLINAT. (F. S. R.) — Nous voulons tous aller rapidement. Je suis partisan de la proposition *Delory,* mais j'estime que, pour aller rapidement, il faut, non pas voter comme l'indiquait le citoyen *Delory,* mais voter à mains levées. Nous n'avons qu'à désigner des deux côtés nos candidats. — Adopté à l'unanimité.
 
@@ -466,19 +466,19 @@ Les citoyens DELORY et JEAN LONGUET (F. S. R.) lisent successivement les noms de
 
 *Cinquième commission.* — La politique coloniale. — ROLDES et LAGROSILLIÈRE.
 
-*Sixième commission.* — Organisation des travailleurs maritimes, — LAVIGNE et BRUNELLIÈRE.
+*Sixième commission.* — Organisation des travailleurs maritimes. — LAVIGNE et BRUNELLIÈRE.
 
 *Septième commission.* — La lutte pour le suffrage universel et la législation directe par le peuple. — LEPAGE et DALLE.
 
 *Huitième commission.* — Socialisme communal. — DELORY et FLAISSIÈRES.
 
-*Neuvième commission.* — La conquête des pouvoirs publics et les alliances avec les partis bourgeois. — GUESDE et *Jaurès.*
+*Neuvième commission.* — La conquête des pouvoirs publics et les alliances avec les partis bourgeois. — GUESDE et JAURÈS.
 
 *Dixième commission.* — Le Premier Mai. — JOURNOUD et CADENAT.
 
 [p. 36] *Onzième commission.* — Les Trusts. — ARGYRIADÈS et WILLM.
 
-*Douzième commission.* — La grève générale. — *Zévaès* et BRIAND.
+*Douzième commission.* — La grève générale. — ZÉVAÈS et BRIAND.
 
 Les résultats sont adoptés à l'unanimité, à mains levées, et salués par des acclamations.
 
@@ -734,7 +734,9 @@ Le citoyen VAN KOL. — Toutes les objections indiquées ici, nous les avons tra
 
 Le citoyen PRÉSIDENT. — Je mets aux voix la proposition de la commission, qui a fixé à l'unanimité la somme de dix mille francs. — Adopté à l'unanimité.
 
-Le citoyen PRÉSIDENT. — Nous passons à la troisième question: Où siégera le Comité international? Le citoyen HYNDMAN. — J'ai l'honneur de proposer la Maison du Peuple de Bruxelles; la Belgique est un pays neutre et facilement accessible à tous; et la Maison du Peuple, avec son excellente organisation, son imprimerie [p. 63] notamment, qui permettra d'éviter certains frais, présente de grands avantages. Je serais heureux que l'on donnât ce témoignage de sympathie aux vaillants camarades belges.
+Le citoyen PRÉSIDENT. — Nous passons à la troisième question: Où siégera le Comité international?
+
+Le citoyen HYNDMAN. — J'ai l'honneur de proposer la Maison du Peuple de Bruxelles; la Belgique est un pays neutre et facilement accessible à tous; et la Maison du Peuple, avec son excellente organisation, son imprimerie [p. 63] notamment, qui permettra d'éviter certains frais, présente de grands avantages. Je serais heureux que l'on donnât ce témoignage de sympathie aux vaillants camarades belges.
 
 Le citoyen PRÉSIDENT. — Bien que quelques orateurs soient inscrits sur cette question, je demande à l'assemblée de voter cette proposition par acclamation. — Adopté par acclamation.
 
@@ -798,7 +800,7 @@ Nous espérons cependant vaincre toutes ces difficultés; mais nous faisons appe
 
 Le citoyen PRÉSIDENT. — En conformité des décisions prises ce matin, les Américains ont nommé leurs délégués au bureau permanent: ce sont les citoyens *Sanial,* pour le Parti Ouvrier Socialiste, et *Jacob Rombro,* pour la Social-démocratie.
 
-Le citoyen SECRÉTAIRE. — Nous avons reçu la lettre suivante, adressée au citoyen GÉRAULT-RICHARD:
+Le citoyen SECRÉTAIRE. — Nous avons reçu la lettre suivante, adressée au citoyen *Gérault-Richard*:
 
 Le club internationaliste de Sydney (1), dans la colonie de la Nouvelle-Galles du Sud, envoie ses vœux au Congrès [p. 69] international réuni à Paris. Nous espérons que ce Congrès servira à l'unité et aux intérêts du prolétariat de tous les pays.
 
@@ -1594,7 +1596,7 @@ On a beaucoup discuté, mais malgré l'admiration que j'ai éprouvée pour les b
 
 On a discuté le cas particulier *Millerand.* Mais ce cas ne peut préoccuper les Allemands, car il n'y a pas à craindre qu'il se produise chez nous, pour le moment! Nous n'en sommes pas encore là! Mais j'espère pourtant que bientôt la même nécessité s'imposera à nous aussi! On s'est étonné que cette question n'ait revêtu en Allemagne qu'un caractère de discussion académique et doctrinale: mais c'est parce que, chez nous, la situation est telle que ceux qui peut-être auraient à décider s'ils peuvent ou non entrer dans un cabinet bourgeois, sont tous, pour le moment, beaucoup plus près de la prison que d'un fauteuil ministériel... *(Rires)*
 
-Je me suis vu, pendant toute cette discussion, à la place du journalier de Reuter, devant qui l'on discutait pour savoir quel plat il fallait préférer. Et le simple paysan de la ALLEMANE se disait: Pruneaux cuits, viandes rôties, voilà de fameux plats; mais l'on n'en voit jamais! *(Rires prolongés)* C'est la situation où nous nous trouvons. Mais la question se présente encore à nous par un autre côté. Quelles circonstances ont fait, en France, [p. 163] qu'un socialiste a pu devenir ministre? Il s'agissait de savoir qui allait triompher de la République ou de la réaction, et si cet immense mouvement de libération humaine, pour lequel vous avez, vous autres Français, versé tant de sang, allait reculer de plusieurs années. Ce sont les traditions de notre parti que je suis simplement, lorsque je vous dis: Dans de tels moments, où il fallait repousser la réaction menaçante, prête à attenter à la liberté, où il fallait empêcher tout recul économique ou politique, nous n'avons pas une minute hésité à faire notre devoir. Et si jamais une pareille question venait à se poser pour nous, nous dirions aux partis qui viendraient à nous: Soyez rassurés. C'est notre tradition, c'est notre existence qui exigent que nous menions avec vous le même combat pour la Liberté, le Droit et le Progrès. Peut-être, par égard pour nos chefs, que nous aimons, aurions-nous ajouté: Nous ne voulons pas de fauteuil ministériel, mais vous pouvez compter sur nous.
+Je me suis vu, pendant toute cette discussion, à la place du journalier de Reuter, devant qui l'on discutait pour savoir quel plat il fallait préférer. Et le simple paysan de la Basse-Allemagne se disait: Pruneaux cuits, viandes rôties, voilà de fameux plats; mais l'on n'en voit jamais! *(Rires prolongés)* C'est la situation où nous nous trouvons. Mais la question se présente encore à nous par un autre côté. Quelles circonstances ont fait, en France, [p. 163] qu'un socialiste a pu devenir ministre? Il s'agissait de savoir qui allait triompher de la République ou de la réaction, et si cet immense mouvement de libération humaine, pour lequel vous avez, vous autres Français, versé tant de sang, allait reculer de plusieurs années. Ce sont les traditions de notre parti que je suis simplement, lorsque je vous dis: Dans de tels moments, où il fallait repousser la réaction menaçante, prête à attenter à la liberté, où il fallait empêcher tout recul économique ou politique, nous n'avons pas une minute hésité à faire notre devoir. Et si jamais une pareille question venait à se poser pour nous, nous dirions aux partis qui viendraient à nous: Soyez rassurés. C'est notre tradition, c'est notre existence qui exigent que nous menions avec vous le même combat pour la Liberté, le Droit et le Progrès. Peut-être, par égard pour nos chefs, que nous aimons, aurions-nous ajouté: Nous ne voulons pas de fauteuil ministériel, mais vous pouvez compter sur nous.
 
 Mais, d'un autre côté, s'il s'était présenté en Allemagne une affaire *Dreyfus,* je crois pouvoir affirmer qu'on n'aurait pas dit: C'est une querelle de bourgeoisie qui ne nous regarde pas! *(Applaudissements)* Et si on avait eu à se demander si on devait être pour ou contre *Loubet,* après un moment de réflexion on aurait répondu: Nous sommes pour *Loubet!*
 
