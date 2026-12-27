@@ -5,6 +5,12 @@ import fs from 'node:fs';
 const scans = JSON.parse(fs.readFileSync(new URL('../data/page-scans.json', import.meta.url), 'utf8'));
 const MARK = /\[p\. (\d+|[IVXLC]+)\] ?/g;
 
+// Volumes named `gal-…` are Gallica's: their numbers are pages of the downloaded PDF, which puts two pages in front.
+const GALLICA = 'https://gallica.bnf.fr/ark:/12148/bpt6k';
+const scanUrl = (vol, n) => vol.startsWith('gal-')
+  ? `${GALLICA}${vol.slice(4)}/f${n - 2}.item`
+  : `https://archive.org/details/${vol}/page/n${n}`;
+
 export default function rehypePageMarks() {
   return (tree, file) => {
     const name = String(file.path ?? '').split('/').pop().replace(/\.(fr|en)\.md$/, '');
@@ -26,7 +32,7 @@ export default function rehypePageMarks() {
         out.push(n == null
           ? { type: 'element', tagName: 'span', properties, children: number }
           : { type: 'element', tagName: 'a',
-              properties: { ...properties, href: `https://archive.org/details/${scan.vol}/page/n${n}`, target: '_blank', rel: ['noopener'] },
+              properties: { ...properties, href: scanUrl(scan.vol, n), target: '_blank', rel: ['noopener'] },
               children: number });
         last = m.index + m[0].length;
       }
