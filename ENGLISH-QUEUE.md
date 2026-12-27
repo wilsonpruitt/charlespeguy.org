@@ -6,7 +6,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 39 texts, 8.1 million characters of French
+## 1. Missing or less than half there: 28 texts, 6.3 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
@@ -20,35 +20,24 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VI-8 | Librairie des cahiers | Charles Peguy | 39,656 | none | set in paragraphs |
 | ☐ | VI-17 | Bibliothèques publiques | Charles Peguy | 3,326 | none | set in paragraphs |
 | ☐ | VII-1 | Petit index alphabétique | Charles Peguy | 78,336 | 17% | raw scan text: proof first |
-| ☐ | VII-4 | Cahiers de la Quinzaine | Charles Peguy | 24,644 | none | set in paragraphs |
-| ☐ | VII-15 | Les cahiers d'Arnold Scherer | Charles Peguy | 174,781 | 4%, ends in a summary | raw scan text: proof first |
+| ☐ | VII-4 | Cahiers de la Quinzaine | Charles Peguy | 24,643 | none | set in paragraphs |
 | ☐ | VIII-1 | Petit index alphabétique | Charles Peguy | 87,612 | 10% | raw scan text: proof first |
 | ☐ | I-9 | Le Socialisme et les intellectuels | Paul Lafargue | 106,687 | 24% | raw scan text: proof first |
 | ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 45,358 | 24% | raw scan text: proof first |
 | ☐ | II-14 | Courrier de Chine | Lionel Landry | 13,125 | none | raw scan text: proof first |
-| ☐ | III-19 | Pour l'Arménie | Pierre Quillard | 235,100 | 16% | raw scan text: proof first |
-| ☐ | III-20 | Les Universités Populaires 1900-1901, Départements | Charles Guieysse | 256,515 | 10% | raw scan text: proof first |
+| ☐ | III-20 | Les Universités Populaires 1900-1901, Départements | Charles Guieysse | 256,511 | 10% | raw scan text: proof first |
 | ☐ | III-20 | Rectification | Louise Levi | 13,412 | none | set in paragraphs |
 | ☐ | III-21 | Pour la Finlande | Jean Deck | 339,780 | 12% | raw scan text: proof first |
-| ☐ | V-5 | Discours pour la liberté | Georges Clemenceau | 235,306 | 9% | raw scan text: proof first |
 | ☐ | V-8 | Maximilien Robespierre | Karl Brunnemann | 303,465 | 7%, ends in a summary | raw scan text: proof first |
 | ☐ | V-11 | Le monde sans Dieu | Mangasarian | 236,766 | 6% | raw scan text: proof first |
 | ☐ | V-18 | Prologue d'une Révolution | Louis Menard | 422,611 | 7% | raw scan text: proof first |
-| ☐ | VI-2 | L'égalité devant l'instruction | Alexis Bertrand | 245,384 | 5% | raw scan text: proof first |
 | ☐ | VI-10 | Yves Madec professeur de collège | Brenn | 402,363 | 1% | raw scan text: proof first |
-| ☐ | VI-12 | Spartacus | Urbain Gohier | 115,949 | 5% | raw scan text: proof first |
-| ☐ | VI-12 | Réponse de M. Chamain à Yves Madec | Anonymous | 10,339 | none | set in paragraphs |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
 | ☐ | VI-16 | La vie et les prophéties du comte de Gobineau | Robert Dreyfus | 430,424 | 0% | raw scan text: proof first |
 | ☐ | VI-17 | Catholicisme et critique | Paul Desjardins | 174,267 | 2% | raw scan text: proof first |
 | ☐ | VII-4 | La séparation au Sénat | Raoul Allier | 488,460 | 2% | raw scan text: proof first |
 | ☐ | VII-6 | Le Congo léopoldien | Morel Et Pierre Mille | 281,145 | 1% | raw scan text: proof first |
-| ☐ | VII-11 | De la situation faite à l'enseignement supérieur | Ferdinand Lot | 198,077 | 23% | raw scan text: proof first |
-| ☐ | VIII-10 | Polonais et Prussiens. I | Edmond Bernus | 138,824 | 4% | raw scan text: proof first |
-| ☐ | VIII-12 | Polonais et Prussiens | Edmond Bernus | 136,823 | 0% | raw scan text: proof first |
-| ☐ | VIII-14 | Polonais et Prussiens | Edmond Bernus | 130,406 | 0% | raw scan text: proof first |
 | ☐ | IX-2 | Quarante-Huit | Robert Dreyfus | 264,702 | 1% | raw scan text: proof first |
-| ☐ | XIV-7 | Depuis 1880, l'enseignement primaire | Naudy | 182,577 | 9% | raw scan text: proof first |
 
 ## 2. Between half and 85 %: 12 texts, 1.1 million characters of French
 
@@ -56,7 +45,7 @@ Some may be complete but terse; look before replacing.
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | I-7 | Annonce au Provincial, Toujours de la grippe | Charles Peguy | 84,226 | 78% | raw scan text: proof first |
+| ☐ | I-7 | Annonce au Provincial, Toujours de la grippe | Charles Peguy | 84,250 | 78% | raw scan text: proof first |
 | ☐ | I-12 | Administration | Charles Peguy | 4,367 | 62% | raw scan text: proof first |
 | ☐ | III-2 | Vraiment vrai | Charles Peguy | 4,564 | 81% | raw scan text: proof first |
 | ☐ | II-5 | Courrier de Chine | Lionel Landry | 18,769 | 80% | raw scan text: proof first |
@@ -86,7 +75,7 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | I-1 | le "triomphe de la République" | Charles Peguy | 43,448 | 93% | set in paragraphs |
 | ☐ | I-4 | De la grippe | Charles Peguy | 30,006 | 97% | set in paragraphs |
 | ☐ | I-5 | La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand | Charles Peguy | 142,789 | 97% | set in paragraphs |
-| ☐ | I-6 | De la grippe | Charles Peguy | 70,514 | 110% | raw scan text: proof first |
+| ☐ | I-6 | De la grippe | Charles Peguy | 70,511 | 110% | raw scan text: proof first |
 | ☐ | I-11 | Réponse brève à Jaurès | Charles Peguy | 88,409 | 98% | raw scan text: proof first |
 | ☐ | I-12 | Deuxième série au Provincial | Charles Peguy | 24,630 | 86% | set in paragraphs |
 | ☐ | I-12 | Nouvelles communications | Charles Peguy | 90,302 | 94% | raw scan text: proof first |
@@ -109,9 +98,9 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XIII-2 | Un nouveau théologien, M. Fernand Laudet | Charles Peguy | 443,580 | 97% | set in paragraphs |
 | ☐ | XIII-4 | Le porche du mystère de la deuxième vertu | Charles Peguy | 218,032 | 96% | set in paragraphs |
 | ☐ | XIII-12 | Le mystère des saints Innocents | Charles Peguy | 231,179 | 97% | set in paragraphs |
-| ☐ | XIV-5 | La tapisserie de sainte Geneviève et de Jeanne d'Arc | Charles Peguy | 59,207 | 100% | set in paragraphs |
+| ☐ | XIV-5 | La tapisserie de sainte Geneviève et de Jeanne d'Arc | Charles Peguy | 59,078 | 100% | set in paragraphs |
 | ☐ | XIV-6 | L'argent | Charles Peguy | 140,159 | 96% | set in paragraphs |
-| ☐ | XIV-9 | L'argent suite | Charles Peguy | 321,197 | 97% | set in paragraphs |
+| ☐ | XIV-9 | L'argent suite | Charles Peguy | 321,204 | 97% | set in paragraphs |
 | ☐ | XIV-10 | La tapisserie de Notre Dame | Charles Peguy | 41,641 | 98% | set in paragraphs |
 | ☐ | XV-4 | Eve | Charles Peguy | 368,213 | 103% | set in paragraphs |
 | ☐ | XV-8 | Note sur M. Bergson et la philosophie bergsonienne | Charles Peguy | 71,563 | 96% | set in paragraphs |
@@ -121,7 +110,7 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | II-6 | Danton, trois actes | Romain Rolland | 154,190 | 98% | set in paragraphs |
 | ☐ | II-8 | Bacchus, trois actes | Lionel Landry | 80,491 | 100% | raw scan text: proof first |
 | ☐ | II-9 | Intellectuels et socialisme | Paul Mantoux Charles Guieysse | 42,697 | 95% | raw scan text: proof first |
-| ☐ | II-9 | Quatre jours à Montceau | Andre Bourgeois | 49,963 | 96% | raw scan text: proof first |
+| ☐ | II-9 | Quatre jours à Montceau | Andre Bourgeois | 49,962 | 96% | raw scan text: proof first |
 | ☐ | II-12 | Jean Coste ou l'instituteur de village | Antonin Lavergne | 347,585 | 95% | raw scan text: proof first |
 | ☐ | II-14 | Boecklin chez les Français | Leon Deshairs | 12,810 | 94% | raw scan text: proof first |
 | ☐ | III-2 | Les Universités Populaires | Charles Guieysse | 74,168 | 105% | set in paragraphs |
@@ -132,13 +121,13 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | III-9 | Une lettre inédite à Romain Rolland | Leon Tolstoi | 35,191 | 102% | raw scan text: proof first |
 | ☐ | III-10 | Les Universités Populaires 1900-1901, Paris et banlieue | Charles Guieysse | 85,040 | 97% | raw scan text: proof first |
 | ☐ | III-13 | Dingley, l'illustre écrivain | Jerome Et Jean Tharaud | 84,634 | 95% | raw scan text: proof first |
-| ☐ | V-9 | Jean-Christophe. I. L'aube | Romain Rolland | 231,392 | 97% | set in paragraphs |
+| ☐ | V-9 | Jean-Christophe. I. L'aube | Romain Rolland | 231,399 | 97% | set in paragraphs |
 | ☐ | V-10 | Jean-Christophe. II. Le matin | Romain Rolland | 237,247 | 97% | set in paragraphs |
 | ☐ | VI-3 | Chad Gadya! | Israel Zangwill | 41,528 | 96% | set in paragraphs |
 | ☐ | VI-6 | Juifs russes | Georges Delahache | 291,888 | 100% | set in paragraphs |
-| ☐ | VI-8 | Jean-Christophe. III. L'adolescent | Romain Rolland | 311,265 | 97% | set in paragraphs |
+| ☐ | VI-8 | Jean-Christophe. III. L'adolescent | Romain Rolland | 311,272 | 97% | set in paragraphs |
 | ☐ | VII-18 | La vie de Michel-Ange. I. La lutte | Romain Rolland | 147,048 | 97% | set in paragraphs |
-| ☐ | VIII-4 | Jean-Christophe. IV. La révolte. 1. Sables mouvants | Romain Rolland | 193,655 | 90% | set in paragraphs |
+| ☐ | VIII-4 | Jean-Christophe. IV. La révolte. 1. Sables mouvants | Romain Rolland | 193,659 | 90% | set in paragraphs |
 | ☐ | VIII-6 | Jean-Christophe. IV. La révolte. 2. L'enlisement | Romain Rolland | 177,936 | 98% | set in paragraphs |
 | ☐ | VIII-9 | Jean-Christophe. IV. La révolte. 3. La délivrance | Romain Rolland | 210,440 | 97% | set in paragraphs |
 | ☐ | IX-13 | Jean-Christophe à Paris. I. La foire sur la Place. 1 | Romain Rolland | 204,255 | 92% | set in paragraphs |
@@ -171,6 +160,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 137 texts
+## Done: 148 texts
 
 Full length, with page numbers.
