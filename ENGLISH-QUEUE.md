@@ -6,35 +6,31 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 5 texts, 1.9 million characters of French
+## 1. Missing or less than half there: 4 texts, 1.9 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | II-9 | Librairie des cahiers | Charles Peguy | 12,124 | none | set in paragraphs |
 | ☐ | VI-1 | Texte sans commentaires. Catalogue analytique sommaire | Charles Peguy | 769,297 | 2% | set in paragraphs |
 | ☐ | VII-1 | Petit index alphabétique | Charles Peguy | 78,336 | 17% | raw scan text: proof first |
 | ☐ | VIII-1 | Petit index alphabétique | Charles Peguy | 87,612 | 10% | raw scan text: proof first |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
 
-## 2. Between half and 85 %: 4 texts, 0.3 million characters of French
+## 2. Between half and 85 %: 3 texts, 0.2 million characters of French
 
 Some may be complete but terse; look before replacing.
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | II-14 | Congrès de Lyon | Louise Levi | 86,542 | 75% | set in paragraphs |
 | ☐ | IX-6 | Un épisode | Daniel Halevy | 77,228 | 68% | raw scan text: proof first |
 | ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 89,207 | 76% | raw scan text: proof first |
 | ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,261 | 81% | set in paragraphs |
 
-## 3. Full length, but never checked page by page: 72 texts, 11.6 million characters of French
+## 3. Full length, but never checked page by page: 65 texts, 11.4 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | II-9 | Procès-verbaux | Charles Peguy | 19,798 | 97% | set in paragraphs |
-| ☐ | II-14 | Expulsion de Nicolas Paouli | Charles Peguy | 17,148 | 96% | set in paragraphs |
 | ☐ | II-15 | Mémoires et dossiers pour les libertés du personnel enseignant en France | Charles Peguy | 100,574 | 123% | raw scan text: proof first |
 | ☐ | II-16 | Congrès socialiste international Paris 1900 | Charles Peguy | 383,468 | 91% | raw scan text: proof first |
 | ☐ | III-7 | M. Gustave Téry | Charles Peguy | 112,497 | 97% | raw scan text: proof first |
@@ -53,13 +49,9 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | II-2 | Vers l'action | Rene Salome | 124,396 | 100% | raw scan text: proof first |
 | ☐ | II-4 | Les Intellectuels devant le socialisme | Hubert Lagardelle | 75,190 | 86% | raw scan text: proof first |
 | ☐ | II-4 | L'amnistie et les socialistes | Hubert Lagardelle | 13,420 | 87% | raw scan text: proof first |
-| ☐ | II-5 | Courrier de Chine | Lionel Landry | 16,755 | 89% | set in paragraphs |
 | ☐ | II-6 | Danton, trois actes | Romain Rolland | 154,190 | 98% | set in paragraphs |
 | ☐ | II-8 | Bacchus, trois actes | Lionel Landry | 80,491 | 100% | raw scan text: proof first |
-| ☐ | II-9 | Intellectuels et socialisme | Paul Mantoux Charles Guieysse | 30,985 | 130% | set in paragraphs |
-| ☐ | II-9 | Quatre jours à Montceau | Andre Bourgeois | 48,849 | 98% | set in paragraphs |
 | ☐ | II-12 | Jean Coste ou l'instituteur de village | Antonin Lavergne | 347,585 | 95% | raw scan text: proof first |
-| ☐ | II-14 | Boecklin chez les Français | Leon Deshairs | 13,010 | 92% | set in paragraphs |
 | ☐ | III-2 | Les Universités Populaires | Charles Guieysse | 74,168 | 105% | set in paragraphs |
 | ☐ | III-3 | De l'Église et de l'État, fragments | Georges Sorel | 104,065 | 93% | raw scan text: proof first |
 | ☐ | III-4 | Études Socialistes | Jean Jaures | 443,693 | 97% | raw scan text: proof first |
@@ -70,7 +62,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | III-13 | Dingley, l'illustre écrivain | Jerome Et Jean Tharaud | 84,634 | 95% | raw scan text: proof first |
 | ☐ | V-9 | Jean-Christophe. I. L'aube | Romain Rolland | 231,399 | 97% | set in paragraphs |
 | ☐ | V-10 | Jean-Christophe. II. Le matin | Romain Rolland | 237,247 | 97% | set in paragraphs |
-| ☐ | VI-3 | Chad Gadya! | Israel Zangwill | 42,410 | 94% | set in paragraphs |
 | ☐ | VI-6 | Juifs russes | Georges Delahache | 291,888 | 100% | set in paragraphs |
 | ☐ | VI-8 | Jean-Christophe. III. L'adolescent | Romain Rolland | 311,272 | 97% | set in paragraphs |
 | ☐ | VII-18 | La vie de Michel-Ange. I. La lutte | Romain Rolland | 147,048 | 97% | set in paragraphs |
@@ -106,6 +97,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 206 texts
+## Done: 215 texts
 
 Full length, with page numbers.

@@ -45,7 +45,7 @@ Des différents puits que possède la Compagnie, tous ne donnent pas du charbon 
 
 Dans quelles conditions allait pouvoir se faire la grève?
 
-La paie a lieu par quinzaine; il faut de quatre à cinq jours pour établir les listes de paie. Les ouvriers avaient touché du 15 au 20 la paie de la première quinzaine de janvier. Le 8 février ils touchèrent le prix des quatre journées de travail du 15 au Ig, qui avaient précédé la grève; depuis le 8, ils n'ont donc plus rien reçu de la Compagnie, et ils savent que, lorsqu'ils reprendront le travail, il leur faudra encore travailler pendant une vingtaine de jours avant de rien toucher. Un comité de grève fut nommé qui s'occupa immédiatement de trouver des ressources.
+La paie a lieu par quinzaine; il faut de quatre à cinq jours pour établir les listes de paie. Les ouvriers avaient touché du 15 au 20 la paie de la première quinzaine de janvier. Le 8 février ils touchèrent le prix des quatre journées de travail du 15 au 19, qui avaient précédé la grève; depuis le 8, ils n'ont donc plus rien reçu de la Compagnie, et ils savent que, lorsqu'ils reprendront le travail, il leur faudra encore travailler pendant une vingtaine de jours avant de rien toucher. Un comité de grève fut nommé qui s'occupa immédiatement de trouver des ressources.
 
 Des mineurs, un bon tiers, avons-nous déjà dit, jouissent de quelque aisance; ils ont à eux leur maison, leur jardin d'où ils tirent légumes et fruits, des lapins, une douzaine de poules, sept ou huit canards, quatre ou cinq oies. Les journées de huit heures qu'ils font à la mine leur rapportent de dix à douze francs. Ceux-là disent eux-mêmes pouvoir tenir six mois. Mais les autres, qui, gagnant quelques fois à peine trois francs par jour, n'ont jamais pu faire la plus petite épargne, allaient se trouver, leur quinzaine épuisée, [p. 52] dans la misère la plus absolue. C'est alors que l'on eut l'idée des soupes populaires.
 
@@ -77,7 +77,7 @@ qui aura lieu le lundi 24 décembre (veille de Noël), salle Pézerat, à huit h
 
 PROGRAMME
 
-I° Conférence par un élu du parti;
+1° Conférence par un élu du parti;
 
 2° Punch monstre offert à tous les possesseurs d'une carte (des cantiques socialistes seront chantés par plusieurs membres de la Jeunesse Socialiste pendant que brûlera le punch dans l'obscurité);
 
@@ -85,7 +85,7 @@ I° Conférence par un élu du parti;
 
 *N. B.* — On peut mener les enfants à cette fête.
 
-Des cartes sont en vente au prix de o fr. 50, chez tous les collecteurs du groupe de la Jeunesse socialiste, chez les citoyens.....
+Des cartes sont en vente au prix de 0 fr. 50, chez tous les collecteurs du groupe de la Jeunesse socialiste, chez les citoyens.....
 
 *Le groupe de la Jeunesse Socialiste*  
 *de Montceau-les-Mines*

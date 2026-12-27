@@ -5,135 +5,152 @@ lang: en
 title: Expulsion de Nicolas Paouli
 author: charles-peguy
 isAvertissement: false
-wordCount: 2795
+translationDate: "2026-12-27"
+translationNotes: "Sections translated by claude-opus-5-6, 2026-12-27; checked against the French by structure and by sampled pages, not read in full."
+wordCount: 2914
 ---
 
-## The Expulsion of Nicolas Paouli
+## Expulsion of Nicolas Paouli
 
 *Charles Péguy*
 
-We had announced that this fourteenth cahier would be a dossier on the recent movement for liberty in Russia. But the government of the French Republic having carried out an unjust persecution against a Russian refugee, Nicolas Paouli, the Russian colony in Paris is in turmoil. The Russian comrade who was preparing the cahier was unable to finish it in time. He writes to us:
+[p. 1] We announced that this fourteenth cahier would be a dossier of the recent movement for liberty in Russia. But the government of the French Republic having exercised an unjust persecution upon a Russian refugee, Nicolas Paouli, the Russian colony in Paris is in turmoil. The Russian comrade who was preparing the cahier was unable to finish it in time. He writes to us:
 
-Saturday
+*Saturday*
 
-Dear comrade,
+*Dear comrade*
 
-I decidedly cannot find an hour for the article. I am sending you all the documents on the Paouli affair. Do with them what you will.
+*Decidedly I cannot find an hour for the article. I am sending you all the documents on the Paouli affair. Do with them what you will.*
 
-This affair is taking a very bad turn. Waldeck will say nothing. He told Allemane that if the socialist group addresses an interpellation to him, he will declare from the tribune that Paouli was an agent provocateur who received money from both the Russian government (1,000 roubles per year!) and from us.
+*This affair is taking a very bad turn. Waldeck will say nothing. He declared to Allemane that if the socialist group addresses an interpellation to him, he will declare from the tribune that Paouli was an* agent provocateur *who was drawing money at once from the Russian government (1,000 rubles a year!!) and from us.*
 
-To address the interpellation under these conditions is impossible, for Waldeck's bald declaration will cast suspicion on Paouli, and since the interpellator does not know what forgeries the dossier was composed of, he will be unable to reply. It is therefore essential at all costs to find out what is in the dossier. Will we succeed? I do not know.
+*To address the interpellation under these conditions is impossible, for Waldeck's bare declaration will cast suspicion on Paouli, and since the interpellator does not know of what forgeries the dossier has been composed, he will be able to answer nothing. We must therefore at all costs manage to learn what there is in the dossier. Shall we succeed in this, I have no idea.*
 
-You need only add a few sentences to the documents I am sending you to make a preliminary article on Paouli.
+*You have only to add a few sentences to the documents I am sending you to make a preliminary article on Paouli.*
 
-I have been very careful not to add anything to the documents in the dossier.
+I have taken good care to add nothing to the documents of the dossier.
 
----
+*DOSSIER*
 
-DOSSIER
+## EXPULSION OF NICOLAS PAOULI
 
-On the evening of June 16, the mail brought a number of Russian political refugees the same letter, which I transcribe verbatim, preserving the spelling of the original:
+[p. 2] On June 16 last, the evening post brought to a number of Russian political refugees the same following letter, which I transcribe word for word, respecting the spelling of the original:
 
 Paris, June 15, 1901
 
 Sir,
 
-In the month of April of last year, we the undersigned were charged with the surveillance of Paouly, residing on rue Gassendi, reputed to be a "very dangerous" Russian revolutionary. To our great astonishment, two months later we brought our client to the Durand restaurant on the Place de la Madeleine, where in a private dining room he had a fine lunch, tete-a-tete, with one of our chiefs named Alexandre, Muller, Haase, etc., etc. Since then, we have fully realized that Paouly was a black sheep in the Russian revolutionary party. This did not prevent our chief, to our great astonishment, from having us continue the surveillance; among other things, we were charged with surveilling him abroad in January and in March and April of this year. In Germany we were supposed to find out by what means and at what point on the border he was able to smuggle pamphlets into Russia; unfortunately for us, with all his detours we lost him, and the Russian agents who were at the border waited for him in vain for a month.
+In the month of April of last year, we the undersigned, were charged with the surveillance of Paouly, residing at 15 rue Gassendi, reputed to be a "very dangerous" Russian revolutionary. To our great stupefaction, we conducted our client two months later, to the restaurant Durand place de la Madeleine, where in a private room, he lunched well tête-à-tête, with one of our Chiefs named Alexandre, Muller, Haase, etc., etc.. Since then, we have fully realized that Paouly was a black sheep in the Russian revolutionary party. That did not prevent our chief, to our great astonishment from having us continue the surveillance, among other things, we were charged with watching him abroad in the month of January and in the months of March and April last. In Germany we were to find out, by what means and at what place on the frontier, he was able to get pamphlets through into Russia, unfortunately for us, with all these detours, we lost him, and the Russian agents who were at the frontier, waited for him in vain for a month.
 
-We learned that despite this surveillance, Paouly was able to enter Russia and went to Saint Petersburg, where he had several meetings with a chief of the political police, by whose orders he returned to Paris via Berlin and Zurich, remaining in the latter city for several days before returning to Paris.
+We have learned that despite this surveillance, Paouly was able to get into Russia, and went to Saint Petersburg, where he had several interviews, with a Chief of the political Police, by whose order he returned to Paris passing [p. 3] through Berlin and Zurich, in this last city he stayed a few days before returning to Paris.
 
-Some time before his return to Paris, we were dismissed from our posts, on the pretext that through our fault we had lost him, and this without taking into account ten or more years of loyal service; worse still, they did not even pay us our last month's salary.
+Some time before his return to Paris, we were driven from our employment, on the claim that through our fault, we had lost him, and this without taking account of 10 and 12 years of loyal services, better still we were not even paid our last month's salary.
 
-This ingratitude releases us from professional secrecy and gives us the right to take our revenge by informing you that among you there is a dangerous traitor who, it seems, has sold out not only his coreligionists in Russia but also those here; he seeks to take everything in hand so as to better deceive you. It is to this end that he seeks to gather you around him, the better to take advantage of your naivety and your ignorance. Upon leaving our service, we were able to obtain from our former colleagues the letter addressed to our chief by Paouly, of which enclosed is a traced copy, which will prove to you the treachery of your Dear Friend.
+This ingratitude releases us from professional secrecy, gives us the right to avenge ourselves, by pointing out to you, that among you, you have a dangerous traitor, who it appears has sold not only his co-religionists in Russia, but also those here, he seeks to take everything in hand so as to be better able to swindle you. It is to this end that he seeks to group you around him, the better to profit by your naïveté and your ignorance. On leaving our service, we were able to obtain from our former colleagues, the letter addressed to our Chief by Paouly and of which a traced copy is enclosed, which will prove to you the treachery of your Dear Friend.
 
-If we could see one of your people, we would certainly have much to say on this subject; however, we would fear seeing this affair hushed up, and for the moment we content ourselves with getting this to you.
+If we could see one of your people, we should certainly, have a great deal to say on this subject, only we should fear to see this affair hushed up, and for the moment we content ourselves with sending you this.
 
-E. Boisselier Guillaume
+E. Boisselier
 
-P.S. -- At the last moment we learned that it was upon Paouly's complaint that we were dismissed.
+Guillaume
+
+P. S. — At the last moment we have learned that it is on the complaint of Paouly, that we were dismissed.
+
+* * *
 
 Here is the exact translation of the traced letter mentioned in the missive:
 
-Sir,
+*Sir,*
 
-Yesterday I addressed you in an anonymous letter; today I write to you under my own signature. Certainly I seek some advantage, but I believe that the benefits I am in a position to offer in exchange will be very considerable. It is for this reason that I hope you will deign to reply to this letter. My address: 15, rue Gassendi.
+*Yesterday I addressed myself to you by an anonymous letter, today I write to you under my signature. Certainly, I am seeking some profit, but I think that the advantages which I am in a position to offer in exchange* [p. 4] *will be very considerable. That is why I hope that you will deign to reply to the present letter. My address: 15, rue Gassendi.*
 
-Your servant,
+*Your servant,*
 
-N. Paouli
+N. PAOULI
 
-The "denunciation" was too grotesque. Paouli has been in the revolutionary movement for more than twenty years. He was a member of the glorious Narodnaïa Volia party, whose titanic struggle against tsarism attracted the attention and admiration of the entire world. Even alongside the militants of that party, Paouli was no weakling. Sent to Siberia for the first time, he escaped -- not to seek rest abroad, but to continue the struggle to which he had devoted his life. Arrested again, he was again sent, after two years of preventive detention, to Siberia. He managed once more to escape the surveillance of his jailers, and it was again in order to fight the executioners of the Russian people. Arrested for the third time and sent once more to Siberia, he escaped and came to Paris. This is the man they wanted to present to us as a black sheep.
+*4/IV.*
 
-The author of this dossier published in the Petit Sou of Saturday, June 29, this
+* * *
 
-OPEN LETTER TO CITIZEN JEAN JAURES
+The "denunciation" was too grotesque. Paouli has been in the revolutionary movement for more than twenty years. He was a member of the glorious party "Narodnaïa Volia" whose titanic struggle with tsarism drew the attention and the admiration of the whole world. Even beside the militants of that party, Paouli was no weakling. Sent the first time to Siberia, he escaped, not to go and seek rest abroad, but to continue the struggle to which he has consecrated his life. Arrested again, he was again sent, after two years of preventive detention, to Siberia. He succeeded once more in escaping the surveillance of his jailers, and it was once more to combat the executioners of the Russian people. Arrested for the third time and sent again to Siberia, he escaped and came to Paris. It is this man whom they wanted to present to us as a *black sheep.*
+
+* * *
+
+*The author of this dossier published in the Petit Sou of Saturday June 29 this*
+
+### OPEN LETTER TO CITIZEN JEAN JAURÈS
 
 Most honored citizen Jaurès,
 
-I address you through the press because you must explain publicly, before the socialists of the entire world, your conduct and that of your Party toward the Russian Socialist Party.
+I address myself to you by way of the press because you must explain publicly before the socialists [p. 5] of the whole world, your conduct and that of your Party with regard to the Russian socialist Party.
 
-The government of which M. Millerand is a member, a member "on leave" from your party, has just committed a new infamy: at the instigation of the Russian police, they have just arrested and expelled our excellent friend, Nicolas Paouli.
+The government of which M. Millerand, a member "on leave" from your party, forms part, has just committed a new infamy: at the instigation of the Russian police, our excellent friend, Nicolas Paouli, has just been arrested and expelled.
 
-Paouli is a revolutionary. Now forty-two years old, he has already devoted more than twenty years -- of which fifteen were spent in Siberia -- to the struggle against tsarism and for the socialist ideal. Two years ago he managed to escape and came to Paris. He has not ceased to be a revolutionary. But here, in France, he has done nothing that could serve as a pretext for the measure taken against him by the government of which M. Millerand is a member. Paouli asked the minister, by telegram, to give him a day or two to settle his affairs. The minister categorically refused, and Paouli was escorted to the border and abandoned there without money to continue his journey, without belongings, and without having been able to notify his friends.
+Paouli is a revolutionary. Aged forty-two today, he has already consecrated more than twenty years — fifteen of them spent in Siberia — to the struggle against tsarism and for the socialist ideal. Two years ago, he succeeded in escaping and came to Paris. He has not ceased to be a revolutionary. *But here, in France, he has done nothing that could serve as a pretext for the measure taken against him* by the government of which M. Millerand forms part. Paouli asked the minister, by telegram, to give him one or two days to arrange his affairs. The minister met this with a categorical refusal, and Paouli was taken to the frontier and abandoned there without money to be able to continue his journey, without belongings, and without having been able to notify his friends.
 
-Why this measure? To give the Russian government the satisfaction of avenging itself for the enormous progress that the cause of revolution is making in Russia; to satisfy the police agent of the tsarist government in Paris, the man named Ratchkovsky, whom M. Millerand so often receives at his table -- a sad necessity of the application of the theory of class collaboration.
+Why this measure? To give the Russian government the satisfaction of avenging itself for the enormous progress that the cause of the revolution is making in Russia; to give satisfaction to the police agent of the tsarist government in Paris, the man named Ratchkovsky, whom M. Millerand so often receives at table, — a sad necessity of the application of the theory of the collaboration of classes...
 
-What is more, a search was carried out at Paouli's home and all his papers and letters were seized, which will certainly be handed over to the Russian police. There will therefore be victims in Russia who will be imprisoned, thrown into the fortresses of Peter and Paul, of Schlisselburg, sent to Siberia.
+Far more, a search was carried out at Paouli's home and all his papers and all his letters were seized, which, certainly, will be delivered to the Russian police. There will therefore be victims in Russia who will be imprisoned, thrown into the fortresses of Peter and Paul, of Schliesselburg, sent to Siberia.
 
-This is only a first attempt. If it succeeds, they will continue. But you can warn your friend, the "on leave" socialist, that his agents will find nothing at our homes: we all spent last evening burning our papers and the letters of our friends and our parents, not wishing that filthy police hands should defile what is dear to us.
+This is only a first trial. If it succeeds, they will continue. But you can warn your friend, the socialist "on leave," that his agents will find nothing in our homes: we all spent yesterday evening burning our papers and the letters of our friends and of our relatives, not wishing that dirty police hands should be able to soil what is dear to us. [p. 6] This is not the first infamy that M. Millerand commits with regard to our party. When the tsar came to Paris, Pierre Lavroff sent an article to *la Petite République,* in which he told in moderate terms the French proletariat, so blinded by chauvinism, what the tsars are for the Russian people. M. Millerand, then editor-in-chief of *la Petite République,* refused to insert the article and went, with a few other French socialists, to salute our tyrant at the place de la Concorde. Then came the moment when M. Millerand sacrificed himself for socialism, by accepting the post of minister in the Waldeck-Rousseau cabinet. A few comrades, momentarily led astray, extolled, in enthusiastic articles, before the Russian proletariat, the immense importance of this historic event. Then there occurred a series of blows that are terrible coming from a socialist, even in a state of leave. Witte, the principal artisan of the reaction in Russia, the author responsible for so many massacres of Russian proletarians, is received with great show by M. Millerand who proposes toasts to the "great sovereign and to his august family" — the executioners of our people.
 
-This is not the first infamy that M. Millerand has committed against our party. When the tsar came to Paris, Pierre Lavroff sent an article to La Petite République in which he told the French proletariat, so blinded by chauvinism, in moderate terms what the tsars mean for the Russian people. M. Millerand, then editor-in-chief of La Petite République, refused to publish the article and went, with several other French socialists, to salute our tyrant at the Place de la Concorde. Then came the moment when M. Millerand sacrificed himself for socialism by accepting the post of minister in the Waldeck-Rousseau cabinet. A few comrades, momentarily led astray, praised in enthusiastic articles before the Russian proletariat the immense importance of this historic event. Then there occurred a series of blows that are terrible coming from a socialist, even one on leave. Witte, the principal architect of reaction in Russia, responsible for so many massacres of Russian proletarians, is received with great ceremony by M. Millerand, who toasts "the great sovereign and his august family" -- the executioners of our people.
+Not one member of this "august family" can come to Paris without M. Millerand's hastening to bow before him as a consummate courtier. Then, at the moment of the recent massacres of Petersburg, of Moscow and of Kharkoff, when all in Europe, I do not say socialists and revolutionaries, but quite simply decent people and progressives, were quivering with indignation against the barbarous proceedings of the barbarous government, when thousands and thousands of our comrades lay in prison, when our reviews and our newspapers were being suppressed, when we were concentrating all our efforts in the supreme struggle, it is at that moment that M. Millerand accepted from our executioners a decoration, some Saint Anne or Saint Stanislas. And the blow was all the more terrible in that the reactionary newspapers underlined this fact. Ah! citizen Jaurès, what disgust was inspired by this cowardice of your friend and comrade, a member of your party, not only in us revolutionaries, but even in our most timid liberals!
 
-Not one member of this "august family" can come to Paris without M. Millerand rushing to bow before him like a consummate courtier. Then, at the time of the recent massacres of Petersburg, Moscow, and Kharkov, when everyone in Europe -- I do not say socialists and revolutionaries, but simply honest and progressive people -- was trembling with indignation against the barbarous methods of the barbarous government, when thousands upon thousands of our comrades lay in prison, when our journals and reviews were being suppressed, when we were concentrating all our efforts in the supreme struggle -- it was at that moment that M. Millerand accepted a decoration from our executioners, some Saint Anne or Saint Stanislaus. And the blow was all the more terrible because the reactionary newspapers underlined the fact. Ah, citizen Jaurès, what disgust this cowardice of your friend and comrade, a member of your party, inspired not only in us revolutionaries but even in our most timid liberals!
+But until now M. Millerand made common cause only morally [p. 7] with tsarism. Now, by arresting Paouli, by expelling him, by seizing his papers to deliver them to the Russian police, the ministry of which he forms part and with which he is jointly answerable gives the Russian government material proofs of its devotion, becomes the agent of tsarism in its struggle against our party.
 
-But until now M. Millerand had only shown moral solidarity with tsarism. By arresting Paouli, by expelling him, by seizing his papers to hand them over to the Russian police, the ministry of which he is a member and with which he is in solidarity is giving the Russian government material proof of its devotion, becoming the agent of tsarism in its struggle against our party.
+For you, is it not so, citizen Jaurès, these are trifles with which one must not even concern oneself. And, indeed, *la Petite République* never breathes a word about the decorations that the "citizen minister" accepts from the hands of all the tyrants. M. Millerand is fulfilling a high historic mission, "is making socialism take a great step forward," — is there any call to dwell on these facts, sad it is true, painful even, but, all in all, so harmless?
 
-For you, is it not so, citizen Jaurès, these are trifles not even worth concerning yourself with. And indeed, La Petite République never breathes a word about the decorations that the "citizen minister" accepts from the hands of every tyrant. M. Millerand is fulfilling a lofty historic mission, "has taken a great step forward for socialism" -- is there any reason to dwell on these facts, sad it is true, painful even, but, all in all, so harmless?
+But be so good, I beg you, citizen Jaurès, as to consider more closely, with me, this side of the new method. What must be our own attitude, as Russian socialists, in the presence of such facts? For us, for the working class in Russia, tsarism is the mortal enemy, the hideous executioner that must be annihilated, the canker that must be extirpated, the enemy with whom there can be no compromises. Until now we always said to the Russian workers that tsarism is also an obstacle for international socialism, that, consequently, the socialists of the whole world are with them in their struggle against tsarism, that in struggling against it they struggle not only for the liberty of the Russian people, but for international socialism, that they are therefore fulfilling a mission that is, so to speak, international. On the other hand they were told that in France the socialist party was so strong that one of its members has become a minister.
 
-But please, I beg you, citizen Jaurès, consider more closely with me this aspect of the new method. What must our attitude be, we Russian socialists, in the face of such facts? For us, for the working class in Russia, tsarism is the mortal enemy, the hideous executioner that must be annihilated, the canker that must be cut out, the enemy with whom there can be no compromise.
+But now this minister receives at table their enemy, Witte, now he bows basely before their executioners, now he accepts decorations from their hands, now the ministry of which he forms part arrests and expels their comrades, delivers to the Russian police papers found at their homes. What must we tell them? That the French socialists, to obtain a few reforms, oh! how problematic! must participate in a government that becomes [p. 8] an agent of tsarism in its struggle against our party? That internationalism is an empty word?
 
-Until now we always told the Russian workers that tsarism is also an obstacle to international socialism, that consequently the socialists of the entire world stand with them in their struggle against tsarism, that in fighting against it they fight not only for the liberty of the Russian people but for international socialism, that they are therefore fulfilling, so to speak, an international mission. On the other hand, they were told that in France the socialist party was so strong that one of its members had become a minister.
+We are therefore obliged to reject all solidarity with the socialist minister and, since his party does not want to break with him, since it does not want to separate itself from him, with his party itself. *Yes, citizen Jaurès, you oblige us, by your tactics, to reject all solidarity with your party.* Those who remain with Millerand, who does not leave the ministry even when it commits such infamies with regard to our party, cannot be our friends.
 
-But now this minister receives their enemy Witte at his table, bows cravenly before their executioners, accepts decorations from their hands, and the ministry of which he is a member arrests and expels their comrades and hands over to the Russian police papers found at their homes. What should we tell them? That French socialists, in order to obtain a few reforms -- oh, how problematic! -- must participate in a government that has become an agent of tsarism in its struggle against our party? That internationalism is an empty word?
+Do you remember, citizen Jaurès, the speech that Guesde delivered at the congress of Paris, against the new method? "Can you picture to yourselves," he said, "an English Millerand, an Italian Millerand, a German Millerand being added to the French Millerand and engaging the proletarians, the ones against the others?... What would remain, I ask you, comrades, of international working-class solidarity? The day when the Millerand case had become a general fact, one would have to say farewell to all internationalism, and become the nationalists that neither you, nor I, would ever consent to be."
 
-We are therefore obliged to reject all solidarity with the socialist minister and, since his party does not wish to break with him, since it does not wish to separate itself from him, with his party itself. Yes, citizen Jaurès, your tactics oblige us to reject all solidarity with your party. Those who remain with Millerand without leaving the ministry, even when it commits such infamies against our party, cannot be our friends.
+Today, after all the facts that I have just recounted, you must admit that Guesde saw rightly. You know that Millerand acts in this way not only toward us, but also with regard to other foreign parties.
 
-Do you remember, citizen Jaurès, the speech that Guesde delivered at the Paris congress against the new method? "Can you imagine," he said, "a Millerand in England, a Millerand in Italy, a Millerand in Germany added to the French Millerand and setting the proletarians against one another? What would remain, I ask you, comrades, of international working-class solidarity? The day the Millerand case became a general fact, we would have to say goodbye to all internationalism and become the nationalists that neither you nor I would ever consent to be."
+Five years ago, only the French Workers' Party and the Revolutionary Socialist Party were known abroad. Then your brilliant and revolutionary attitude in the Dreyfus affair, and the mistaken tactics of the old organizations produced a change of opinion. You were admired and esteemed profoundly. But your persistence in supporting Millerand, despite all his faults and all his betrayals, is little by little opening the eyes of the socialists of the whole world to the true meaning of your new method. Soon there will no longer be a single socialist to support your policy.
 
-Today, after all the facts I have just recounted, you must admit that Guesde saw clearly. You know that Millerand acts in this manner not only toward us but also toward other foreign parties.
+*A member of the Democratic Socialist Workers' Party*  
+*of Russia*
 
-Five years ago, only the French Workers' Party and the Revolutionary Socialist Party were known abroad. Then your brilliant and revolutionary stance in the Dreyfus affair, and the mistaken tactics of the old organizations, produced a change of opinion. You were admired and deeply respected. But your persistence in supporting Millerand, despite all his faults and all his betrayals, is gradually opening the eyes of socialists the world over to the true meaning of your new method. Soon there will not be a single socialist left to support your policies.
+* * *
 
-A member of the Russian Social-Democratic Workers' Party
+[p. 9] *Finally the newspapers of Monday July first published this*
 
-Finally, the newspapers of Monday, July 1, published this
+### PROTEST
 
-PROTEST
+The Russian refugees residing in Paris, assembled yesterday, voted the following protest:
 
-The Russian refugees residing in Paris, meeting yesterday, voted the following protest:
+The Russian political refugees residing in Paris, assembled on June 30, protest with the utmost energy against the expulsion of their friend, Nicolas Paouli, and the seizure of his papers;
 
-The Russian political refugees residing in Paris, meeting on June 30, protest with the utmost energy against the expulsion of their friend, Nicolas Paouli, and the seizure of his papers;
+Denounce with indignation to the contempt of all decent people the political maneuvers and the base calumnies by which it is attempted to justify the odious act committed against their comrade;
 
-Denounce with indignation, to the contempt of all honest people, the political maneuvers and base calumnies by which the attempt is being made to justify the odious act committed against their comrade;
+Declare that they have long known Paouli as a man of an honorability above all suspicion and as a revolutionary socialist always devoted to his ideas, for which he has suffered twenty years of prison and of deportation in Siberia;
 
-Declare that they have known Paouli for a long time as a man of honorability above all suspicion and as a revolutionary socialist always devoted to his ideas, for which he suffered twenty years of prison and deportation to Siberia;
+Hope that all socialists, as well as the decent people of all parties, will join in their indignant protest and will demand with them complete justice for Paouli.
 
-Hope that all socialists, as well as honest people of all parties, will join their indignant protest and demand with them complete justice for Paouli.
+*For the meeting, and by order:*
 
-For the meeting, and by order:
+BORIS KRITCHEVSKY, E. RUBANOVITCH, L. CHICHKO.
 
-Boris Kritchevsky, E. Rubanovitch, L. Chichako.
+* * *
 
-We published in the tenth cahier of this series the first elements of a dossier on the recent movement for liberty in Russia.
+*We published in the tenth cahier of this series the first elements of a dossier of the recent movement for liberty in Russia.*
 
-BOOKSHOP OF THE CAHIERS
+### BOOKSHOP OF THE CAHIERS
 
-We refer readers to the thirteenth cahier of this series for all information regarding the bookshop of the cahiers.
+[p. 10] We refer to the thirteenth cahier of this series for all information on the bookshop of the cahiers.
 
-Free subscriptions. -- It is thirty and not fifty francs per month that the Journaux pour tous gave us for our free subscriptions.
+*Free subscriptions.* — It is *thirty* and not *fifty* francs a month that the *Journaux pour tous* gave us for our free subscriptions.
 
-Holidays. -- It is now definite that from approximately Saturday, August 3 to Monday, September 16 we ask to be granted a holiday that has become indispensable. However, even then I shall be at the cahiers, regularly, on Thursdays from two o'clock to five o'clock; and we ask our monthly subscribers to kindly continue their subscriptions during the holidays. We ask our new monthly subscribers to kindly begin their subscriptions during the holidays. In this way our cahiers may recover somewhat. And the holiday months are those when, for our budgets, subscriptions are easiest.
+*Vacation.* — Definitively it is from about Saturday August 3 to Monday September 16 that we ask to be allowed a vacation that has become indispensable.
 
-I had, like everyone else, begun my reply to M. Bjornstjerne Bjornson. Greater lords -- M. Gustave Larroumet, M. Georges Clemenceau, M. Pierre Mille -- preceded me. M. Bjornstjerne Bjornson replied to the replies. The conversation became general. I had asked our friend Léon Deshairs to kindly enlighten us on the part of the debate concerning Böcklin. His contribution may be read below.
+*However* even then I shall be at the cahiers, regularly, on Thursdays from two o'clock to five o'clock;
 
----
+and we beg our monthly subscribers to be so good as to continue their contributions to us during the vacation. We beg our new monthly subscribers to be so good as to begin their contributions during the vacation. Thus our cahiers will be able to recover a little. And the vacation months are for our budgets those in which contributing is easiest.
+
+* * *
+
+*I had like everyone else begun my reply to M. Bjoernstjerne Bjoernson. Greater lords, M. Gustave Larroumet, M. Georges Clemenceau, M. Pierre Mille have forestalled me. M. Bjoernstjerne Bjoernson has replied to the replies. The conversation has become general. I had asked our friend Léon Deshairs to be so good as to enlighten us on the part of the debate that concerns Boecklin. His contribution will be read hereafter.*

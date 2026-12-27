@@ -57,7 +57,7 @@ J'ai peur que pendant longtemps rien ne soit toujours changé, si ce sont des in
 
 Le problème ne me paraît pouvoir se résoudre qu'en résolvant séparément les deux problèmes suivants:
 
-I° Comment la classe prolétarienne s'organisera-t-elle pour s'émanciper elle-même?
+1° Comment la classe prolétarienne s'organisera-t-elle pour s'émanciper elle-même?
 
 2° De quelle manière les intellectuels pourront-ils l'aider à s'émanciper?
 
@@ -79,7 +79,7 @@ Et voyez que si les intellectuels, simplement soutenus par les masses ouvrières
 
 A la classe ouvrière appartient donc une tâche formidable, et c'est seule qu'elle doit et peut la mener à bien; c'est aux ouvriers seuls qu'il appartient de se délivrer, de créer leur liberté et leur discipline.
 
-Actuellement, les éléments de l'organisation ouvrière sont les suivants: I° les groupes politiques et les groupes d'études sociales; 2° les syndicats professionnels et les coopératives de production; 3° les [p. 26] coopératives de consommation; 4° les universités populaires. Et l'on conçoit que ces éléments se fédèrent de deux manières principales: les éléments de même espèce existant en des lieux différents (toutes les coopératives, tous les groupes politiques, tous les syndicats, etc.), ou bien les éléments différents existant en un même lieu (coopératives, groupes politiques, syndicats, universités populaires d'une même ville). Toutes les combinaisons sont possibles, et je ne discute point leur valeur, je dis seulement la possibilité d'une organisation générale de la classe *ouvrière,* régularisant le mouvement *ouvrier,* concentrant les forces *ouvrières*.
+Actuellement, les éléments de l'organisation ouvrière sont les suivants: 1° les groupes politiques et les groupes d'études sociales; 2° les syndicats professionnels et les coopératives de production; 3° les [p. 26] coopératives de consommation; 4° les universités populaires. Et l'on conçoit que ces éléments se fédèrent de deux manières principales: les éléments de même espèce existant en des lieux différents (toutes les coopératives, tous les groupes politiques, tous les syndicats, etc.), ou bien les éléments différents existant en un même lieu (coopératives, groupes politiques, syndicats, universités populaires d'une même ville). Toutes les combinaisons sont possibles, et je ne discute point leur valeur, je dis seulement la possibilité d'une organisation générale de la classe *ouvrière,* régularisant le mouvement *ouvrier,* concentrant les forces *ouvrières*.
 
 Dans cette organisation qui est en train de se faire, quel est le rôle de l'élément politique? Il domine tout, si l'on veut entendre le mot *politique* dans son sens large; mais si on l'entend dans son sens étroit d'action électorale et parlementaire, il ne doit pas à mon sens dominer les autres éléments, sous peine que les mêmes duperies recommencent éternellement, sous peine de maintenir les politiciens au pouvoir, ou mieux, si l'on veut, sous peine de voir toujours des idéalistes généreux, mais autoritaires et impuissants, garder la direction du mouvement socialiste.
 

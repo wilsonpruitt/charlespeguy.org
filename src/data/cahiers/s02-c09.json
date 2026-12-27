@@ -9,24 +9,28 @@
     {
       "slug": "proces-verbaux",
       "titleFr": "Procès-verbaux",
+      "titleEn": "Minutes",
       "author": "charles-peguy",
       "isAvertissement": false
     },
     {
       "slug": "intellectuels-et-socialisme",
       "titleFr": "Intellectuels et socialisme",
+      "titleEn": "Intellectuals and Socialism",
       "author": "paul-mantoux-charles-guieysse",
       "isAvertissement": false
     },
     {
       "slug": "librairie-des-cahiers",
       "titleFr": "Librairie des cahiers",
+      "titleEn": "The Bookshop of the Cahiers",
       "author": "charles-peguy",
       "isAvertissement": false
     },
     {
       "slug": "quatre-jours-a-montceau",
       "titleFr": "Quatre jours à Montceau",
+      "titleEn": "Four Days at Montceau",
       "author": "andre-bourgeois",
       "isAvertissement": false
     }

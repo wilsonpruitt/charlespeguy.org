@@ -309,7 +309,7 @@ ARTICLE 17. — « Les délégués au Congrès national sont élus par les Congr
 
 ARTICLE 18. — « Chaque fédération aura:
 
-« I° Un délégué de droit, et si elle comprend plusieurs départements, un délégué de droit par département;
+« 1° Un délégué de droit, et si elle comprend plusieurs départements, un délégué de droit par département;
 
 « 2° Un délégué par deux cents membres inscrits et cotisants des groupes socialistes ou par fraction de deux cents membres inscrits égale ou supérieure à cent;
 
@@ -583,7 +583,7 @@ Il pourra être changé par décision du Comité d'administration (1).
 
 [footnote: (1) Ce siège a été transféré 16, rue de la Sorbonne, au second.]
 
-ARTICLE 6. — Pour faire partie de l'Association, il faut: I° être présenté par deux membres au moins de l'Association; 2° être admis par le Comité d'administration, ce comité prononçant l'admission au scrutin secret à la majorité des deux tiers des membres présents; 3° verser une cotisation.
+ARTICLE 6. — Pour faire partie de l'Association, il faut: 1° être présenté par deux membres au moins de l'Association; 2° être admis par le Comité d'administration, ce comité prononçant l'admission au scrutin secret à la majorité des deux tiers des membres présents; 3° verser une cotisation.
 
 Les mineurs ne peuvent faire partie de l'Association qu'avec le consentement de leurs parents ou tuteurs.
 
@@ -623,7 +623,7 @@ Ses réunions sont ouvertes à tous les sociétaires et aux personnes présenté
 
 ARTICLE 17. — Les recettes de l'Association sont les suivantes:
 
-I° Les cotisations annuelles;
+1° Les cotisations annuelles;
 
 2° Le produit des fêtes, conférences, représentations, etc., données au profit de la Société;
 

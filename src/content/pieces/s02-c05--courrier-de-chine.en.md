@@ -5,167 +5,183 @@ lang: en
 title: Courrier de Chine
 author: lionel-landry
 isAvertissement: false
-wordCount: 2564
+translationDate: "2026-12-27"
+translationNotes: "Sections translated by claude-opus-5-6, 2026-12-27; checked against the French by structure and by sampled pages, not read in full."
+wordCount: 2890
 ---
 
-## Dispatches from China
+## Dispatch from China
 
 *Lionel Landry*
 
-When our friend Lionel Landry set off as a volunteer to serve in a non-combatant capacity with the expeditionary force, he came to bid us a quick farewell. One might have believed at the time that the expedition would not become what it has become.
+[p. 67] When our friend Lionel Landry left as a volunteer to hold a non-combatant post in the expeditionary corps, he came quickly to bid us farewell. One could believe then that the expedition would not be what it has become.
 
 — I appoint you, I said to him, inspector general of men and events for the cahiers.
 
-— I accept. Loti will do the literature and I shall do what I can of the history.
+— I accept, Loti will do the literature and I shall do what I can of history.
 
-We publish today the first two dispatches.
+We publish today the first two mails:
 
-My dear Péguy,
+My dear Péguy
 
-Here are some notes; do with them what you will. They are accurate insofar as I was able to make them so. I have removed the personal accusations that we perhaps cannot allow ourselves. People will understand, and others will speak.
+Here are some notes, do with them what you will. They are as exact as I could make them. I have suppressed the personal accusations that we perhaps cannot permit ourselves. People will understand, and others will tell.
 
-Renew my subscription for my brother. Give me credit, for I have not yet grown rich. Announce everywhere that, to avoid all confusion, and given the absence of any shop where one might buy more or less honestly, I shall bring nothing back from China.
+Renew my subscription for my brother. Give me credit, for I have not yet grown rich. Announce everywhere that, to avoid all confusion, and given the absence of any shop where one can buy more or less honestly, I shall bring nothing back from China.
 
-I shall try to write to you with every post.
-
-*Lionel Landry*
-
-*To Lionel Landry*
-
-Tientsin, 13 November 1900
-
-My dear Péguy,
-
-Brought back to Tientsin by the onset of winter, I can at last send you these long-promised notes.
-
-Not precisely the information I had announced regarding the transport of troops: there is far less to say about that than I had supposed, and it is a subject that can wait. From the moment of my arrival I saw things more interesting to record, and sadder too — things that have led old colonial hands to say that, up to now, they had never seen anything like it.
-
-I crossed the country between Tientsin and Peking twice. It is deserted and devastated. Over an area of perhaps ten thousand square kilometers, all the inhabitants have fled and the villages are half destroyed.
-
-Tongku, the port of Tientsin, opposite Taku, is in ruins. Only the Europeans and their coolies remain.
-
-From Tongku to Tientsin the country is deserted.
-
-Half the Chinese city of Tientsin is ruined. There is less reason to be astonished by this, for it was there that the most serious fighting of the war took place. In the French concession, one house in two was destroyed by the Chinese. Many were looted by troops from whom resourceful Europeans then bought back enough to stock their shops. The other concessions were spared.
-
-Ruins are piled high in the suburbs of Tientsin, where Colonel de Pélacot fought the fierce engagements of 11 and 12 July.
-
-Yangtsun, which had between 40,000 and 60,000 inhabitants, is now populated by 3,000 or 4,000 famished and thieving Chinese. The houses have neither doors nor windows.
-
-On both sides of the road, on both banks of the river, the houses, the farms, the villages are looted and abandoned — except for a few old people who could not flee and are dying where they stand.
-
-Tongzhou, a considerable city, center of the porcelain industry, to which 200,000 or 300,000 inhabitants were attributed, now shelters perhaps 10,000. It is, in everyone's estimation, the most tragic sight to be found in China, and in the estimation of certain officers returned from the Sudan or Tonkin, it surpasses the ordinary horrors of colonial wars.
-
-This unhappy city had welcomed the allied troops in a friendly manner; they left it intact on their way to Peking. The detachments that followed, the stragglers, the marauders and latecomers of all nations then massacred and looted it to the point of annihilation. There, without question, women and children were killed — elsewhere too, probably. The Russians burned and sacked immense
-
-*Lionel Landry*
-
-warehouses of tea and porcelain. The city is deserted, but the dogs have returned to the hearths they used to guard, and now die of hunger there, resigned.
-
-Peking is half deserted: the only commerce conducted there is in looted or stolen objects.
-
-The foreigners did as much and worse than we did.
-
-Here is a summary account of the devastation committed by the French.
-
-The 16th Regiment of Marine Infantry, having come from Tonkin, exasperated by the losses suffered at Tientsin, by the spectacle of Chinese massacres and looting, was not restrained by its officers, and the thirst for pillage spread to the corps that followed.
-
-There was not to be found in the high command, once it was assumed by General Frey, that preaching by example that is necessary for leaders to keep their subordinates in the path of duty.
-
-After Tientsin there was no more fighting; an army of looters can no longer fight. These were Dupont's soldiers between Cordoba and Baylen. There was no resistance along the road; Peking, if defended, would have been impregnable.
-
-The looting of Peking was thorough, and the example came from on high. What I bring here are not accusations, for I have no absolute proof, but facts true in their broad outlines, generally verified by me as to their results, and which characterize the work being accomplished here.
-
-The imperial palace was completely emptied; yet a few cups were seen there last week; they will not remain.
-
-Many military and civilian visitors girded themselves with binocular cases or camera pouches that gradually filled with bric-a-brac.
-
-It seems that M. Pichon reconstituted and then some the furnishings destroyed in the French legation while he was safe in the British legation. It is said that Madame Pichon had furniture earmarked for barracks and field hospitals added to the collection.
-
-M. Favier had remained at his post at the Peitang. He had the misfortune, if not of having the palace of Prince Li doused with petroleum and partially set ablaze — as he is accused of doing — at least of buying from looters, in exchange for checks payable in France, the most precious objects, which he has put up for sale, at rather high prices moreover, for he is a connoisseur. He will be able to explain himself on this matter in Rome, where it is said he is going.
-
-The nuns had themselves assigned fatigue parties of orderlies, whom they led to the good spots; they unearthed from beneath the ruins objects of great value — furs, furniture, and the like. For that matter, they do not keep shop with them and generously pass them on to the sick; needless to say, the orderlies did not forget themselves.
-
-There is debate over the number of crates carried off by a very high-ranking officer. Some say two hundred, others two thousand. An officer saw crate Series H, number 47; the number is surely considerable. Duplicate items from the collection were sent to the Ministry of the Navy, the Louvre, and the President of the Republic. This last crate caused much talk along the route, on account of the particular care with which it was surrounded. I do not know whether the recipient gave it the welcome it deserves. Another crate, labeled "porcelain" and more discreetly transported, contained, it is said, gold ingots. I do not wish, I repeat, to formulate accusations here, but to note a state of mind and certain tendencies. A naval surgeon, more clever, dispatches his crates one by one on various convoys. On departure, he will go, like Hippocrates, with regulation trunks only. And then there are strange and murky stories of prize shares: I saw — this is certain — officers protesting loudly against fate because their share was only 1,500 francs.
-
-Ferocity has equaled greed.
-
-At the beginning the massacre was general; the Chinese were killed for sport, or because their hands could not be seen. Later, they only fired on those who did not carry the flag of one of the powers.
-
-At present villages are being burned; missionaries, notably Father D., at Tongzhou, guide the columns, point out the places to loot, the houses to burn, the people to shoot. In certain areas the indigenous Catholics are armed and go off to loot their compatriots. These, for that matter, had not spared them.
-
-The non-commissioned officers entrusted with outposts use them as a base from which to go looting at the head of a few brigands in uniform. When they meet with resistance, they have the village burned.
-
-The marine infantry soldiers, and the others who envy and imitate them, strike the Chinese with unheard-of brutality. One soldier was hammering a Chinese man's face with his boot and gouging out his eye, because the Chinese man had given him a bad haircut. The officer who witnessed the incident had this brute seized and will see to his future. Soldiers steal the rags off coolies to resell them to other coolies.
-
-I heard a naval surgeon say to soldiers boarding junks: "Don't
-
-*Lionel Landry*
-
-take any firewood; you'll take the coolies' firewood. There's no point setting up a stove; you'll take the Chinese stove — those people don't need to eat."
-
-Generally speaking the officers are outraged and distressed by the very excess and futility of these devastations. I saw, I repeat, old colonial hands, returned from the Sudan and Madagascar. This is the Voulet-Chanoine mission over ten thousand square kilometers, with a million victims. Energetic officers are trying to restore order; there are deplorable elements — half the marine infantry, all the reservists, who came to loot summer palaces. The brigands of the 16th Marine Infantry are coming down from Peking loaded with booty, which they hawk from door to door. One is driven to dream of courts-martial.
-
-The general indignation of all thinking people, the honest leadership of General Voyron, have now more or less put a stop to the looting. But the damage is irreparable.
-
-The Russians everywhere set the example in looting and massacre. It was they above all who destroyed Tongzhou. Their brutality, their political duplicity, excite universal disgust; people are glad to see them leave for Manchuria.
-
-Well-informed people have told me that the articles published by the *Dépêche de Toulouse* on the attitude of Russia were the exact truth. I have not yet been able to read them; they foretold what we are seeing here.
-
-There is much to say about what we are seeing here. I shall try to write to you with every post.
-
-Generally speaking the role of the English has been inconspicuous and even ridiculous from the start. They affect the air of having done everything; your readers should correct for themselves the English exploits performed by the newspapers.
-
-Regards to our comrades and to you.
-
-*Lionel Landry*
-
-Tientsin, 27 November 1900
-
-My dear Péguy,
-
-I return a little to the subject I wrote to you about last time.
-
-Since the arrival of General Voyron, great progress has been made. In the columns of Lieutenant-Colonel Drude, Lieutenant-Colonel Chirlonchon, and General Bailloud, there was no looting, except in villages that had resisted. General Bailloud managed to ensure complete respect — at least serious and honest witnesses have told
-
-*Lionel Landry*
-
-me so — for the part of the city occupied by French troops. He refused a rather considerable gift brought to him by notable Chinese, and he requested sheepskins for his troops, which will doubtless not go unused.
-
-But disorder resumes as soon as the soldiers are no longer under the eye of their commanders.
-
-For some, it is a habit that has taken hold. For others, it is the effect of the brigand stories with which their heads were filled, and of the marvelous tales circulating about the riches of the country.
-
-Our troops are those that loot the least and are least ferocious.
-
-It is said that the Japanese looted, for the benefit of the State and to cover the costs of the war, approximately one hundred and ten million. Naturally, the fact being certain, the figure is known only by hearsay.
-
-The Russians looted and massacred savagely.
-
-I have already spoken of the general disgust they inspired.
-
-I interviewed an officer who gave me his impressions. I present them in a general way, linking together observations and remarks that he made to me in various conversations after his return from Peking:
-
-"I am disgusted to have come here, for I have seen revolting things. I would be devastated not to have come, for the impression I have had is unforgettable."
-
-"In Madagascar, I had seen villainy. I had the humiliation of hearing an interpreter translate for me that the Malagasy no longer had confidence in the good faith of the French. I have never seen such devastation anywhere. The Gérard column was an isolated incident. General Galliéni had forbidden the burning of villages except in cases of absolute necessity: and even then, a market and a school were to be rebuilt immediately."
-
-"Here, it is those swine the Russians who set the example, and the others followed them. These are people who are, it seems, pious; that did not prevent them from looting these poor bonzeries, these little village temples, which are like our own, and from splitting open gods made of painted plaster, tow, and clay to search for treasure! This spectacle broke my heart; upon reflection one finds that the Chinese did as much and are not sympathetic — but that is no reason to become brutes like them. What breaks my heart is the collapse of morality in everyone who arrives here."
-
-"In fact, with the exception of a few brigands in the marine infantry (and they have officers who have reflected, who understand things and who keep them in check, for example Captain D**** at T******), our troops are still those that have looted the least. I have met those so elegant German officers who come back down from Peking parading furs that did not cost them much. In fact, a given German lieutenant has six thousand francs in savings; we have none yet."
-
-"General Bailloud brought honor to himself and to us at Paotingfu."
-
-"Militarily speaking, the only serious forces here are the French, German, and Japanese forces. The Americans are a fine band of adventurers, very handsome men and well equipped. The Indians are handsome opera brigands. The Russians are vile. They have done nothing for us, opposed difficulties to everything we asked of them, and have yielded to the Germans everything of value. They have the advantage of being somewhat in their own country and of having the equipment and organization that the situation requires, etc., etc."
-
-Here I break off my interlocutor. I shall not return, I think, to the subject of looting. You have had the first impression, which was one of grief and outrage; I have since seen that there has been improvement, and that the very excess had struck ordinary minds and brought about a salutary reaction.
-
-Besides, people will talk about all this in France, and there will be those who bell the cat. You have here sincere impressions, as accurate as possible, and stripped of partisanship.
-
-There is much to say about the question of the missionaries. I have gathered a great many unfavorable impressions about them, but I owe it to myself to discuss and verify them.
-
-These notes were written in haste and I have not had time to reread them. Correct them if need be; you know that I leave you complete freedom.
-
-Yours faithfully,
+I shall try to write to you by every mail.
 
 Lionel Landry
+
+* * *
+
+[p. 68] Tien-Tsin, November 13, 1900
+
+My dear Péguy
+
+Brought back to Tien-Tsin by the wintering, I can at last send you these notes so long promised.
+
+Not precisely the information announced as to the transport of the troops: there is much less to say there than I believed and it is a subject that can wait. I have seen, from the moment of my arrival, things more interesting to note, sadder too; things that have made old colonials say that, until now, they had seen nothing.
+
+I have twice crossed the country from Tien-Tsin to Peking. It is deserted and devastated. Over an expanse of perhaps ten thousand square kilometers, all the inhabitants have fled, the villages are half destroyed.
+
+Tong-Kou, the port of Tien-Tsin, opposite Ta-Kou, is in ruins. No one remains there but the Europeans and their coolies.
+
+From Tong-Kou to Tien-Tsin, the country is deserted.
+
+Half of the Chinese city of Tien-Tsin is ruined. There is less cause to be astonished at it, for there the most serious combats of the war were fought. In the French concession, one house out of two was destroyed by the Chinese. Many were pillaged by the troops, from whom clever Europeans bought back enough to stock their shops. The other concessions were spared.
+
+[p. 69] The ruins are heaped up in the outskirts of Tien-Tsin, where Colonel de Pélacot fought the severe engagements of the 11th and 12th of July.
+
+Yang-Tsoun, which had between 40 and 60,000 inhabitants, is now peopled by 3 or 4,000 famished and pillaging Chinese. The houses no longer have either doors or windows.
+
+On both sides of the road, on both banks of the river, the houses, the farms, the villages are pillaged and abandoned — except for a few old men who could not flee and are dying where they are.
+
+Toung-Tchéou, a considerable city, center of the porcelain industry, which was credited with 2 or 300,000 inhabitants, now shelters perhaps 10,000. It is, by the account of all, the most tragic sight that one can meet with in China and, by the account of some officers back from the Sudan or from Tonkin, it surpasses the ordinary horrors of colonial wars.
+
+This unhappy city welcomed the allied troops amicably; they left it intact when they set out for Peking. The detachments that followed, the stragglers, the brigands and latecomers of all the nations then massacred it and pillaged it to the point of annihilation. There, beyond dispute, women and children were killed — elsewhere too, probably. The Russians burned and sacked immense [p. 70] stores of tea and porcelain. The city is deserted, but the dogs have come back to the hearths they guarded, and now are dying there of hunger, resigned.
+
+Peking is half deserted: there is no longer any trade there but in pillaged or stolen objects.
+
+The foreigners have done as much and worse than we. Here is the summary history of the devastations committed by the French:
+
+The 16th marine infantry, come from Tonkin, exasperated by the losses suffered at Tien-Tsin, by the spectacle of the Chinese massacres and pillages, was not held back by its officers, and the thirst for pillage communicated itself to the corps that followed.
+
+There was not to be found in the high command, when it was assumed by General Frey, that preaching by example which is necessary to chiefs in order to keep their subordinates to their duty.
+
+After Tien-Tsin there was no more fighting; an army of pillagers can no longer fight. These are the soldiers of Dupont between Cordova and Baylen. There was no resistance on the road; Peking, defended, would have been impregnable.
+
+The pillage of Peking was complete and the example came from on high. These are not accusations that I bring here: for I have no absolute proof, but [p. 71] facts true in their ensemble, verified generally by me as to their results, and which characterize the work that is being accomplished here.
+
+The imperial palace has been completely emptied; yet a few cups were seen there last week; they will not remain there.
+
+Many visitors, military and civil, girded themselves with cases for field glasses or for cameras which little by little filled up with curios.
+
+It seems that M. Pichon has reconstituted, and more than reconstituted, the furniture destroyed in the French legation while he was in safety at the English legation. It is claimed that madame Pichon had added to it some furniture assigned to barracks and to field hospitals.
+
+M. Favier had remained at his post at the Peh-Tang. He was at fault, if not in having the palace of Prince Li sprinkled with petroleum and in part burned down, of which he is accused, at least in buying from the pillagers, against checks payable in France, the most precious objects, which he has put on sale, rather dear moreover, for he is a connoisseur. He will be able to explain himself on that score in Rome, where it is said he is going.
+
+The nuns had fatigue parties of hospital orderlies given to them, which they led to the good places; they recovered from under the ruins objects of high [p. 72] value, furs, furniture, etc. Moreover they do not keep shop with them and liberally let the sick benefit from them; needless to say that the orderlies did not forget themselves.
+
+There is discussion about the number of crates carried off by a very highly placed officer. Some say two hundred, others two thousand. One officer saw the crate series H, number 47; the number is surely considerable. The items of the collection that were found in duplicate were dispatched, to the ministry of the navy, to the Louvre museum, to the president of the Republic. This last crate made a great deal of noise along the road, because of the particular care with which it was surrounded. I do not know whether the addressee gave it the welcome it deserves. Another crate, christened porcelain, and more discreetly transported, contained, it is said, gold ingots. I do not wish, I repeat, to formulate accusations here, but to record a state of mind and tendencies. A navy doctor, more clever, dispatches crates one by one by various convoys. At his departure, he will go off, like Hippocrates, with the regulation trunks. There are finally strange and shady stories of shares of prize money: I have seen, this is certain, officers protest loudly against destiny because their share was only 1,500 francs.
+
+The ferocity equaled the avidity.
+
+[p. 73] At the beginning the massacre was general; Chinese were killed for the pleasure of it, or else because their hands could not be seen. Later, only those were fired on who did not have the flag of one of the powers.
+
+At present the villages are being burned; missionaries, notably Father D., at Toung-Tchéou, guide the columns, point out the places to pillage, the houses to burn, the people to shoot. At certain points the native Catholics are armed, who go and pillage their compatriots. The latter, moreover, had not spared them.
+
+The non-commissioned officers to whom posts are entrusted take advantage of it to go pillaging at the head of a few brigands in uniform. When they are badly received, they have the village burned.
+
+The soldiers of the marine infantry, and the others who envy them and imitate them, strike the Chinese with an unheard-of brutality. One soldier was hammering the face of a Chinese with his boot and putting out one of his eyes, because the Chinese had cut his hair badly. The officer who saw the deed has moreover had this brute seized and will take care of his future. Soldiers steal the rags of the coolies to resell them to other coolies.
+
+I heard a navy doctor say to soldiers who were embarking on junks: "Do not [p. 74] take any wood, you will take the coolies'; it is not worth the trouble of setting up a stove; you will take the stove of the Chinese, those people have no need to eat."
+
+In a general way the officers are indignant and heartbroken at the very excess and the uselessness of these devastations. I have seen, I repeat, old colonials, back from the Sudan and from Madagascar. It is the Voulet-Chanoine mission over ten thousand square kilometers, with a million victims. Energetic officers are trying to reestablish order; there are deplorable elements; half of the marine infantry, all the reservists, come to pillage summer palaces. The brigands of the 16th marine infantry come down from Peking laden with booty that they go offering from door to door. One comes to dream of courts-martial.
+
+The general indignation of all who reflect, the honest direction of General Voyron have now more or less stopped the pillage. But the harm is irreparable.
+
+The Russians have everywhere given the example of pillage and massacre. It is they above all who destroyed Toung-Tchéou. Their brutality, their political duplicity excite general disgust; one is very glad to see them leave for Manchuria.
+
+Well-informed people have told me that the articles [p. 75] published by *la Dépêche* of Toulouse on the attitude of Russia were the exact truth. I have not yet been able to read them; they announced what we are seeing here.
+
+There is much to say about what we are seeing here. I am going to try to write to you by every mail.
+
+In a general way the role of the English has been unobtrusive and even ridiculous since the beginning. They give themselves the air of having done everything; let your readers rectify for themselves the English exploits accomplished by the newspapers.
+
+Friendly greetings to our comrades and to you.
+
+Lionel Landry
+
+* * *
+
+Tien-Tsin, November 27, 1900
+
+My dear Péguy
+
+I come back a little to the subject of which I spoke to you last time.
+
+Since the arrival of General Voyron, great progress has been made. In the columns of Lieutenant-Colonel Drude, of Lieutenant-Colonel Chirlonchon, of General Bailloud, there has been no pillage, except of villages that had resisted. General Bailloud was able to make completely respected, at least serious and honest witnesses have told me [p. 76] so, the part of the city occupied by the French troops. He refused a rather considerable present that some Chinese notables brought him, and he asked for sheepskins for his troops, which will doubtless not be useless.
+
+But the disorders begin again as soon as the soldiers are no longer under the eye of their chiefs.
+
+For some, it is a habit that has been formed. For the others, it is an effect of the stories of brigands with which their heads have been turned, and of the marvelous tales that circulate about the riches of the country.
+
+Our troops are those that pillage the least and that are less ferocious.
+
+It is said that the Japanese have pillaged, for the profit of the State, and to cover themselves for the costs of the war, about a hundred and ten millions. Naturally, the fact being certain, the figure is known only by hearsay.
+
+The Russians have pillaged and massacred savagely. I have already told of the general disgust that they inspired.
+
+I interviewed an officer who gave me some impressions. I give them in a general way, linking together some observations, some sentences, that he said to me in various conversations, after his return from Peking:
+
+"I am disgusted at having come here, for I have seen sickening things. I should be sorry not to have [p. 77] come, for the impression I have had is unforgettable."
+
+"In Madagascar, I had seen some blackguardly acts. I had the humiliation of hearing translated to me by an interpreter that the Malagasy no longer had confidence in the good faith of the French. I have nowhere seen such a devastation. The Gérard column was an isolated fact. General Galliéni had forbidden the burning of villages without absolute necessity: and even then, in that case, one had to rebuild immediately a market and a school.
+
+"Here, it is those swine of Russians who gave the example, and the others followed them. There are people who are, it appears, pious; that did not prevent them from pillaging those poor bonzeries, those little village churches, which are like ours, and from disemboweling gods of painted plaster, of tow and of clay to look for treasures in them! This spectacle broke my heart; on reasoning one finds that the Chinese have done as much and are not interesting; but that is not a reason to become brutes like them. What breaks my heart is the fall of morality in all those who arrive here."
+
+"In fact, excepting a few brigands in the marine infantry (and they have officers who have reflected, who realize how things are and who [p. 78] keep them in hand, for example Captain D\*\*\*\* at T\*\*\*\*\*\*\*), our troops are still those that have pillaged the least. I have met those German officers, so smart, who come back down from Peking displaying furs *that did not cost them dear.* In fact, a certain German lieutenant has six thousand francs of savings; we do not have any yet."
+
+"General Bailloud did himself honor and did us honor at Pao-Ting-Fou."
+
+"Militarily speaking, the only serious forces here are the French, German and Japanese forces. The Americans are a pretty band of adventurers, very handsome men and well equipped. The Hindus are handsome comic-opera brigands. The Russians are ignoble. They have done nothing for us, have opposed difficulties to everything we asked of them, and have ceded to the Germans everything that had any value. They have the advantage of being a little in their own country and of having the equipment and the organization that are needed, etc., etc."
+
+I interrupt my interlocutor here. I shall not come back again, I think, to the chapter of pillage. You have had the first impression, which was heartbroken and indignant; I have seen since that there was improvement, [p. 79] and that the very excess had struck average minds and had brought about a salutary reaction.
+
+Moreover all this will be talked of in France, and there will be people to bell the cat. You have here sincere impressions, as exact as possible, and stripped of party spirit.
+
+There is much to say on the question of the missionaries. I have gathered on their account an enormous number of unfavorable impressions, but I owe it to myself to discuss them and to check them.
+
+These notes were written in haste and I have not the time to reread them. Correct them if there is cause, you know that I leave you every liberty.
+
+Your devoted,
+
+Lionel Landry
+
+* * *
+
+*Irrevocably the eighth cahier will be the* Bacchus*, a drama in three acts, of which our friend Landry handed us the copy before leaving for China.*
+
+[p. 80] *I have subscribed with alacrity and I permit myself to recommend that one subscribe with alacrity to the Bibliothèque Socialiste recently inaugurated by the Société Nouvelle de librairie et d'édition, 17, rue Cujas, Paris. One ought always to subscribe to everything, at least as much as one can. One ought never to boycott anyone. Never ought one to boycott a serious work. When a review or newspaper article, when a book seems bad, one ought to write in a review, in a newspaper or in a book that it seems bad.*
+
+*The Bibliothèque Socialiste, which we shall soon announce in more detail, has already published*
+
+*by Maurice Lauzel: Manuel du Coopérateur socialiste;*  
+*Émile Vandervelde: le Collectivisme et l'évolution industrielle;*  
+*Hubert Bourgin: Proudhon.*
+
+*It promises:*
+
+*by Léon Blum: les Congrès ouvriers et socialistes français;*  
+*Lucien Herr: la Révolution sociale;*  
+*Charles Andler: new translation of the Manifeste communiste, preface and notes.*
+
+*Lagardelle begins on Monday, January 28, at half past five, at the Collège libre des Sciences sociales, 28, rue Serpente, the course that he had long since promised to give there on the workers' movement in France.*
+
+*The Manager:* CHARLES PÉGUY
+
+This cahier was composed by unionized workers
+
+IMPRIMERIE DE SURESNES (G. RICHARD, director), 9, rue du Pont. — 3850
+
+*We gave the final approval for printing, after correction, of this fifth cahier on Monday, January 28, 1901.*

@@ -9,18 +9,21 @@
     {
       "slug": "expulsion-de-nicolas-paouli",
       "titleFr": "Expulsion de Nicolas Paouli",
+      "titleEn": "Expulsion of Nicolas Paouli",
       "author": "charles-peguy",
       "isAvertissement": false
     },
     {
       "slug": "boecklin-chez-les-francais",
       "titleFr": "Boecklin chez les Français",
+      "titleEn": "Boecklin among the French",
       "author": "leon-deshairs",
       "isAvertissement": false
     },
     {
       "slug": "congres-de-lyon",
       "titleFr": "Congrès de Lyon",
+      "titleEn": "Congress of Lyon",
       "author": "louise-levi",
       "isAvertissement": false
     },
