@@ -1,0 +1,49 @@
+{
+ "run": "q17",
+ "jobs": [
+  {
+   "piece": "s07-c11--de-la-situation-faite-a-l-enseignement-superieur",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s08-c10--polonais-et-prussiens-i",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s08-c12--polonais-et-prussiens",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s08-c14--polonais-et-prussiens",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s07-c15--les-cahiers-d-arnold-scherer",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c19--pour-l-armenie",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s05-c05--discours-pour-la-liberte",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s06-c02--l-egalite-devant-l-instruction",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s06-c12--spartacus",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s06-c12--reponse-a-yves-madec",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s14-c07--depuis-1880-l-enseignement-primaire",
+   "mode": "fresh"
+  }
+ ]
+}

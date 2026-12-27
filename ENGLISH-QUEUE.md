@@ -6,7 +6,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 49 texts, 9.4 million characters of French
+## 1. Missing or less than half there: 39 texts, 8.1 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
@@ -26,16 +26,11 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | I-9 | Le Socialisme et les intellectuels | Paul Lafargue | 106,687 | 24% | raw scan text: proof first |
 | ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 45,358 | 24% | raw scan text: proof first |
 | ☐ | II-14 | Courrier de Chine | Lionel Landry | 13,125 | none | raw scan text: proof first |
-| ☐ | III-15 | Cahiers de la Quinzaine | Anatole France | 51,879 | 40% | raw scan text: proof first |
-| ☐ | III-17 | Cahier de courriers | Felicien Challaye | 106,809 | 14% | raw scan text: proof first |
 | ☐ | III-19 | Pour l'Arménie | Pierre Quillard | 235,100 | 16% | raw scan text: proof first |
 | ☐ | III-20 | Les Universités Populaires 1900-1901, Départements | Charles Guieysse | 256,515 | 10% | raw scan text: proof first |
 | ☐ | III-20 | Rectification | Louise Levi | 13,412 | none | set in paragraphs |
 | ☐ | III-21 | Pour la Finlande | Jean Deck | 339,780 | 12% | raw scan text: proof first |
-| ☐ | V-1 | Les massacres de Kichinef | Henri Dagan | 177,590 | 9% | raw scan text: proof first |
-| ☐ | V-2 | La vie d'Evariste Galois | Paul Dupuy | 158,001 | 12% | raw scan text: proof first |
 | ☐ | V-5 | Discours pour la liberté | Georges Clemenceau | 235,306 | 9% | raw scan text: proof first |
-| ☐ | V-7 | Notes sur la Hollande | Henri Michel | 120,102 | 35% | raw scan text: proof first |
 | ☐ | V-8 | Maximilien Robespierre | Karl Brunnemann | 303,465 | 7%, ends in a summary | raw scan text: proof first |
 | ☐ | V-11 | Le monde sans Dieu | Mangasarian | 236,766 | 6% | raw scan text: proof first |
 | ☐ | V-18 | Prologue d'une Révolution | Louis Menard | 422,611 | 7% | raw scan text: proof first |
@@ -48,16 +43,11 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VI-17 | Catholicisme et critique | Paul Desjardins | 174,267 | 2% | raw scan text: proof first |
 | ☐ | VII-4 | La séparation au Sénat | Raoul Allier | 488,460 | 2% | raw scan text: proof first |
 | ☐ | VII-6 | Le Congo léopoldien | Morel Et Pierre Mille | 281,145 | 1% | raw scan text: proof first |
-| ☐ | VII-9 | De la situation faite à l'enseignement supérieur. I | Ferdinand Lot | 150,861 | 3% | raw scan text: proof first |
 | ☐ | VII-11 | De la situation faite à l'enseignement supérieur | Ferdinand Lot | 198,077 | 23% | raw scan text: proof first |
-| ☐ | VII-13 | De la situation faite à la défense militaire | Georges Picquart | 143,573 | 7% | raw scan text: proof first |
-| ☐ | VII-16 | Les deux Congos | Pierre Mille | 135,533 | 2%, ends in a summary | raw scan text: proof first |
 | ☐ | VIII-10 | Polonais et Prussiens. I | Edmond Bernus | 138,824 | 4% | raw scan text: proof first |
 | ☐ | VIII-12 | Polonais et Prussiens | Edmond Bernus | 136,823 | 0% | raw scan text: proof first |
 | ☐ | VIII-14 | Polonais et Prussiens | Edmond Bernus | 130,406 | 0% | raw scan text: proof first |
 | ☐ | IX-2 | Quarante-Huit | Robert Dreyfus | 264,702 | 1% | raw scan text: proof first |
-| ☐ | IX-5 | La représentation proportionnelle | Von Wendt | 112,658 | 2% | raw scan text: proof first |
-| ☐ | IX-8 | Der Professor ist die deutsche Nationalkrankheit | Gaston Raphael | 138,386 | 3% | raw scan text: proof first |
 | ☐ | XIV-7 | Depuis 1880, l'enseignement primaire | Naudy | 182,577 | 9% | raw scan text: proof first |
 
 ## 2. Between half and 85 %: 12 texts, 1.1 million characters of French
@@ -79,7 +69,7 @@ Some may be complete but terse; look before replacing.
 | ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 89,207 | 76% | raw scan text: proof first |
 | ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,261 | 81% | set in paragraphs |
 
-## 3. Full length, but never checked page by page: 100 texts, 14.2 million characters of French
+## 3. Full length, but never checked page by page: 95 texts, 14.0 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
@@ -100,12 +90,8 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | I-11 | Réponse brève à Jaurès | Charles Peguy | 88,409 | 98% | raw scan text: proof first |
 | ☐ | I-12 | Deuxième série au Provincial | Charles Peguy | 24,630 | 86% | set in paragraphs |
 | ☐ | I-12 | Nouvelles communications | Charles Peguy | 90,302 | 94% | raw scan text: proof first |
-| ☐ | II-1 | Ajournement | Charles Peguy | 7,123 | 100% | set in paragraphs |
-| ☐ | II-1 | Nouvelles communications | Charles Peguy | 38,673 | 99% | set in paragraphs |
 | ☐ | II-5 | Contribution aux Preuves | Charles Peguy | 20,717 | 101% | set in paragraphs |
 | ☐ | II-7 | Administration | Charles Peguy | 2,512 | 101% | set in paragraphs |
-| ☐ | II-7 | Casse-cou | Charles Peguy | 86,640 | 96% | set in paragraphs |
-| ☐ | II-7 | Pour et contre Diderot | Charles Peguy | 12,118 | 94% | set in paragraphs |
 | ☐ | II-9 | Procès-verbaux | Charles Peguy | 19,605 | 98% | raw scan text: proof first |
 | ☐ | II-14 | Expulsion de Nicolas Paouli | Charles Peguy | 15,555 | 106% | raw scan text: proof first |
 | ☐ | II-15 | Mémoires et dossiers pour les libertés du personnel enseignant en France | Charles Peguy | 100,574 | 123% | raw scan text: proof first |
@@ -130,7 +116,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-4 | Eve | Charles Peguy | 368,213 | 103% | set in paragraphs |
 | ☐ | XV-8 | Note sur M. Bergson et la philosophie bergsonienne | Charles Peguy | 71,563 | 96% | set in paragraphs |
 | ☐ | II-2 | Vers l'action | Rene Salome | 124,396 | 100% | raw scan text: proof first |
-| ☐ | II-3 | Le théâtre social | Jean Jaures | 29,577 | 111% | set in paragraphs |
 | ☐ | II-4 | Les Intellectuels devant le socialisme | Hubert Lagardelle | 75,190 | 86% | raw scan text: proof first |
 | ☐ | II-4 | L'amnistie et les socialistes | Hubert Lagardelle | 13,420 | 87% | raw scan text: proof first |
 | ☐ | II-6 | Danton, trois actes | Romain Rolland | 154,190 | 98% | set in paragraphs |
@@ -186,6 +171,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 120 texts
+## Done: 137 texts
 
 Full length, with page numbers.
