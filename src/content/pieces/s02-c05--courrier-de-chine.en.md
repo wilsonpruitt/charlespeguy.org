@@ -160,7 +160,7 @@ Lionel Landry
 
 * * *
 
-*Irrevocably the eighth cahier will be the* Bacchus*, a drama in three acts, of which our friend Landry handed us the copy before leaving for China.*
+*Irrevocably the eighth cahier will be the Bacchus, a drama in three acts, of which our friend Landry handed us the copy before leaving for China.*
 
 [p. 80] *I have subscribed with alacrity and I permit myself to recommend that one subscribe with alacrity to the Bibliothèque Socialiste recently inaugurated by the Société Nouvelle de librairie et d'édition, 17, rue Cujas, Paris. One ought always to subscribe to everything, at least as much as one can. One ought never to boycott anyone. Never ought one to boycott a serious work. When a review or newspaper article, when a book seems bad, one ought to write in a review, in a newspaper or in a book that it seems bad.*
 
