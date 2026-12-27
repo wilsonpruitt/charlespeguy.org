@@ -84,7 +84,7 @@ Qu'elle était grandiose et triste, pourtant, cette campagne qu'ils parcouraient
 
 Comment avait pu s'accomplir une telle transformation? Il faut dire cette curieuse histoire où la chimie tient plus de place que la politique.
 
-[p. 14] En 1925, l'allemand Ziegler avait réussi à fabriquer de l'albumine, matière organique admirable pour l'alimentation des hommes; les procédés qu'il avait découverts étaient fort coûteux et sans applications industrielles possibles. Mais les chercheurs des deux mondes, animés par l'espoir d'une invention extraordinaire et prodigieusement lucrative, s'appliquèrent au problème, et, très vite, ils trouvèrent non pas une, mais trois ou quatre solutions pratiques. En 1929, le kilo d'albumine fut vendu 1 franc; en 1951, o franc 75; en 1952, o franc 45.
+[p. 14] En 1925, l'allemand Ziegler avait réussi à fabriquer de l'albumine, matière organique admirable pour l'alimentation des hommes; les procédés qu'il avait découverts étaient fort coûteux et sans applications industrielles possibles. Mais les chercheurs des deux mondes, animés par l'espoir d'une invention extraordinaire et prodigieusement lucrative, s'appliquèrent au problème, et, très vite, ils trouvèrent non pas une, mais trois ou quatre solutions pratiques. En 1929, le kilo d'albumine fut vendu 1 franc; en 1951, 0 franc 75; en 1952, 0 franc 45.
 
 Ç'avait d'abord été une clameur enthousiaste. L'humanité avait donc vaincu les servitudes de la terre et de l'usine, elle avait réussi son émancipation. Un ouvrier pourrait gagner sa vie en travaillant quatre, trois ou deux heures au lieu de huit, dix ou onze. Mais ce fut bientôt un cri de désarroi: la plus soudaine des révolutions ruinait la société.
 

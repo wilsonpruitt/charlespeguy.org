@@ -6,21 +6,17 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 18 texts, 3.2 million characters of French
+## 1. Missing or less than half there: 14 texts, 3.1 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
 | ☐ | I-9 | Entre deux trains | Charles Peguy | 64,534 | 29% | raw scan text: proof first |
 | ☐ | I-10 | Communications. Les Petits Teigneux | Charles Peguy | 68,444 | 21% | raw scan text: proof first |
 | ☐ | I-11 | Le Socialisme et les intellectuels | Charles Peguy | 51,855 | none | raw scan text: proof first |
-| ☐ | III-2 | Vraiment vrai | Charles Peguy | 19,617 | 19% | set in paragraphs |
 | ☐ | III-16 | Les élections | Charles Peguy | 114,303 | 12% | raw scan text: proof first |
 | ☐ | III-16 | Lundi 26 mai 1902 | Charles Peguy | 2,831 | none | set in paragraphs |
 | ☐ | VI-1 | Texte sans commentaires. Catalogue analytique sommaire | Charles Peguy | 769,297 | 2% | set in paragraphs |
-| ☐ | VI-8 | Librairie des cahiers | Charles Peguy | 40,246 | none | set in paragraphs |
-| ☐ | VI-17 | Bibliothèques publiques | Charles Peguy | 3,897 | none | set in paragraphs |
 | ☐ | VII-1 | Petit index alphabétique | Charles Peguy | 78,336 | 17% | raw scan text: proof first |
-| ☐ | VII-4 | Cahiers de la Quinzaine | Charles Peguy | 24,789 | none | set in paragraphs |
 | ☐ | VIII-1 | Petit index alphabétique | Charles Peguy | 87,612 | 10% | raw scan text: proof first |
 | ☐ | I-9 | Le Socialisme et les intellectuels | Paul Lafargue | 106,687 | 24% | raw scan text: proof first |
 | ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 45,358 | 24% | raw scan text: proof first |
@@ -29,25 +25,19 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VI-17 | Catholicisme et critique | Paul Desjardins | 174,267 | 2% | raw scan text: proof first |
 | ☐ | VII-4 | La séparation au Sénat | Raoul Allier | 488,460 | 2% | raw scan text: proof first |
 
-## 2. Between half and 85 %: 11 texts, 1.1 million characters of French
+## 2. Between half and 85 %: 5 texts, 0.3 million characters of French
 
 Some may be complete but terse; look before replacing.
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | I-7 | Annonce au Provincial, Toujours de la grippe | Charles Peguy | 86,466 | 76% | set in paragraphs |
-| ☐ | I-12 | Administration | Charles Peguy | 4,988 | 54% | set in paragraphs |
 | ☐ | II-5 | Courrier de Chine | Lionel Landry | 18,769 | 80% | raw scan text: proof first |
 | ☐ | II-14 | Congrès de Lyon | Louise Levi | 83,900 | 78% | raw scan text: proof first |
-| ☐ | III-8 | Les Juifs en Roumanie | Bernard Lazare | 174,418 | 85% | set in paragraphs |
-| ☐ | III-11 | Le 14 Juillet, action populaire, trois actes | Romain Rolland | 220,551 | 77% | set in paragraphs |
-| ☐ | V-6 | Histoire de quatre ans, 1997-2001 | Daniel Halevy | 158,566 | 67% | set in paragraphs |
-| ☐ | VIII-2 | La vie de Michel-Ange | Romain Rolland | 170,072 | 79% | set in paragraphs |
 | ☐ | IX-6 | Un épisode | Daniel Halevy | 77,228 | 68% | raw scan text: proof first |
 | ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 89,207 | 76% | raw scan text: proof first |
 | ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,261 | 81% | set in paragraphs |
 
-## 3. Full length, but never checked page by page: 95 texts, 14.0 million characters of French
+## 3. Full length, but never checked page by page: 96 texts, 14.0 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
@@ -67,6 +57,7 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | I-6 | De la grippe | Charles Peguy | 70,511 | 110% | raw scan text: proof first |
 | ☐ | I-11 | Réponse brève à Jaurès | Charles Peguy | 88,409 | 98% | raw scan text: proof first |
 | ☐ | I-12 | Deuxième série au Provincial | Charles Peguy | 24,630 | 86% | set in paragraphs |
+| ☐ | I-12 | Administration | Charles Peguy | 4,988 | 101% | set in paragraphs |
 | ☐ | I-12 | Nouvelles communications | Charles Peguy | 90,302 | 94% | raw scan text: proof first |
 | ☐ | II-5 | Contribution aux Preuves | Charles Peguy | 20,717 | 101% | set in paragraphs |
 | ☐ | II-7 | Administration | Charles Peguy | 2,512 | 101% | set in paragraphs |
@@ -149,6 +140,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 159 texts
+## Done: 168 texts
 
 Full length, with page numbers.

@@ -5,2683 +5,4773 @@ lang: en
 title: Le 14 Juillet, action populaire, trois actes
 author: romain-rolland
 isAvertissement: false
-wordCount: 29392
+translationDate: "2026-12-27"
+translationNotes: "Sections translated by claude-opus-5-6, 2026-12-27; checked against the French by structure and by sampled pages, not read in full."
+wordCount: 39862
 ---
 
-ELEVENTH CAHIER OF THE THIRD SERIES
+## The 14th of July, Popular Action, Three Acts
 
-THE FOURTEENTH OF JULY
+*Romain Rolland*
 
-A POPULAR ACTION
-THREE ACTS
+[p. 3] *The author has sought here moral truth more than anecdotal truth. He has thought it his duty, in this action enveloped in a legendary poetry, to take more liberties with history than he had allowed himself in writing* Danton. *In that last work, he had bound himself to keep as close as possible to the psychology of a few characters: for the whole drama was concentrated in the soul of three or four great men. — Here, nothing of the kind: individuals disappear in the ocean of the people. To represent a tempest, it is not a matter of painting each wave, one must paint the sea in upheaval. Minute exactness of detail matters less than the passionate truth of the whole. There is something false and wounding to the intelligence in the disproportionate place taken today by the anecdote, the news item, the petty dust of history, at the expense of the living soul. — To resuscitate the forces of the past, to revive its powers of action, — and not to offer to the curiosity of a few amateurs a cold miniature, more mindful of fashion and costume than of the being of the heroes; — to rekindle the heroism and the faith of the nation at the flames of the republican epic, so that the work interrupted in 1794 may be taken up again and completed by a people more mature and more conscious of its destinies: such is our ideal. If we are not strong enough to realize it, we are always strong enough to work at it as best we can. — The end of art is not dream, but life. Action must spring from the spectacle of action.*
 
-by
+[p. 4] This play was performed for the first time at the Théâtre de la Renaissance-Gémier, on March 21, 1902, with the following cast:
 
-Romain Rolland
+| | |
+|---|---|
+| LA CONTAT | Mmes Andrée Mégard |
+| LUCILE DUPLESSIS | Jane Heller |
+| MARIE BOUJU | Renée Bussy |
+| FIRST WOMAN OF THE PEOPLE | Marcelle Jullien |
+| SECOND WOMAN OF THE PEOPLE | Jeanne Lion |
+| FIRST STREETWALKER | Dinard |
+| SECOND STREETWALKER | Hélène Milton |
+| THIRD STREETWALKER | Delage |
+| A YOUNG GIRL | Renée Leduc |
+| LITTLE JULIE | Little Marcelle |
+| HOCHE | MM. Gémier |
+| HULIN | Arvel |
+| MARAT | Beaulieu |
+| CAMILLE DESMOULINS | Capellani |
+| VINTIMILLE | Lenormant |
+| DE LAUNEY | Frédal |
+| THE MAN ON SENTRY DUTY | Maxence |
+| GONCHON | Baudoin |
+| DE FLUE | Mosnier |
+| BÉQUART | Berthier |
+| ROBESPIERRE | Godeau |
+| A MANIAC | Jehan Adès |
+| A PORTER | Jarrier |
+| A NOTARY | Courcelles |
+| A FRENCH GUARD | Cailloux |
+| A STUDENT | Laforêt |
+| A BEGGAR | Edmond Bauer |
+| A SHOPKEEPER | Gorieux |
+| FIRST NEWSPAPER CRIER | Bertin |
+| SECOND NEWSPAPER CRIER | Mallet |
+| AN ABBÉ | Keller |
+| FIRST BOURGEOIS | Thoulouze |
+| SECOND BOURGEOIS | Ludwig |
+| THIRD BOURGEOIS | Schells |
+| FOURTH BOURGEOIS | Regnier |
 
-EDITIONS OF THE CAHIERS
-PARIS
-8, rue de la Sorbonne, ground floor
+*Incidental music by M. Julien Tiersot*
 
----
+[p. 5] TO THE PEOPLE OF PARIS
 
-We are placing this cahier in commerce; we sell it for three francs fifty.
+**The 14th of July**
 
-For performances we sell
-five copies for fourteen francs
-eight copies for twenty-one francs
-ten copies for twenty-four francs.
+For a nation to be free, it is enough that it will it.
 
----
+LA FAYETTE
 
-By the same author, available at the cahiers bookshop:
-*Saint Louis*, dramatic poem in five acts, *Revue de Paris*, 1897.
-*Aert*, drama in three acts, performed at the Théâtre de l'Oeuvre, May 3, 1898, editions of the *Revue d'Art dramatique*, 3 francs.
-*Les Loups* — *Morituri*, drama in three acts, performed at the Théâtre de l'Oeuvre, May 18, 1898, editions of Georges Bellais, 3 francs.
-*Le Triomphe de la Raison*, drama in three acts, performed at the Théâtre de l'Oeuvre, June 21, 1899, editions of the *Revue d'Art dramatique*, 3 francs.
-*Danton*, drama in three acts, sold out in the editions of the *Revue d'Art dramatique*, performed at the Nouveau Théâtre, December 29, 1900, by the Cercle des Escholiers, and December 30, 1900, by the Théâtre Civique, sixth cahier of the second series, editions of the cahiers, 3 francs.
-
----
-
-The author has here sought moral truth more than anecdotal truth. He believed it necessary, in this action enveloped by legendary poetry, to take more liberties with history than he had permitted himself in writing *Danton*. In that earlier work, he had constrained himself to follow as closely as possible the psychology of a few characters: for the entire drama was concentrated in the souls of three or four great men. Here, nothing of the sort: individuals disappear in the popular ocean. To represent a tempest, one need not paint each wave; one must paint the sea in upheaval. The minute accuracy of details matters less than the passionate truth of the whole. There is something false and offensive to the intelligence in the disproportionate place that anecdote, miscellaneous news, and the petty dust of history have taken today, at the expense of the living soul. To resurrect the forces of the past, to rekindle its powers of action — and not to offer to the curiosity of a few amateurs a cold miniature, more concerned with fashion and costume than with the being of heroes; to relight the heroism and faith of the nation at the flames of the republican epic, so that the work interrupted in 1794 may be taken up again and completed by a more mature people, more conscious of its destinies: such is our ideal. If we are not strong enough to realize it, we are always strong enough to work at it as best we can. The end of art is not the dream, but life. Action must spring from the spectacle of action.
-
----
-
-This play was first performed at the Théâtre de la Renaissance-Gémier, March 21, 1902, with the following cast:
-
-LA CONTAT — Mme Andrée Mégard  
-LUCILE DUPLESSIS — Jane Heller  
-MAMAN BOUJU — Renée Bussy  
-FIRST WOMAN OF THE PEOPLE — Marcelle Jullien  
-SECOND WOMAN OF THE PEOPLE — Jeanne Lion  
-FIRST GIRL — Dinard  
-SECOND GIRL — Hélène Milton  
-THIRD GIRL — Delage  
-A YOUNG GIRL — Renée Leduc  
-LITTLE JULIE — la petite Marcelle  
-HOCHE — MM. Gémier  
-HULIN — Arvel  
-MARAT — Beaulieu  
-CAMILLE DESMOULINS — Capellani  
-VINTIMILLE — Lenormant  
-DE LAUNEY — Frédal  
-THE MAN ON GUARD — Maxence  
-GONCHON — Baudoin  
-DE FLUE — Mosnier  
-BÉQUART — Berthier  
-ROBESPIERRE — Godeau  
-A MANIAC — Jehan Adès  
-A PORTER — Jarrier  
-A NOTARY — Courcelles  
-A FRENCH GUARD — Cailloux  
-A STUDENT — Laforêt  
-A BEGGAR — Edmond Bauer  
-A MERCHANT — Gorieux  
-FIRST NEWSPAPER CRIER — Bertin  
-SECOND NEWSPAPER CRIER — Mallet  
-AN ABBÉ — Keller  
-FIRST BOURGEOIS — Thoulouze  
-SECOND BOURGEOIS — Ludwig  
-THIRD BOURGEOIS — Schells  
-FOURTH BOURGEOIS — Regnier  
-Incidental music by M. Julien Tiersot
-
----
-
-## The Fourteenth of July
-
-> *For a nation to be free, it suffices that it wills it.*
-> — La Fayette
-
----
+July 11, 1789
 
 ## CHARACTERS
 
-LAZARE HOCHE, corporal of the French Guards, 21 years old.
-PIERRE-AUGUSTIN HULIN, huntsman of the Marquis de Vintimille, 31 years old.
-JEAN-PAUL MARAT, physician and journalist, 46 years old.
-CAMILLE DESMOULINS, advocate before the Parlement, 29 years old.
-MAXIMILIEN DE ROBESPIERRE, deputy to the Assembly, 31 years old.
-JEAN-BAPTISTE DE CLOOTS, German baron, (1) 34 years old.
-CLAUDE FAUCHET, priest, 45 years old.
-GONCHON THE PATRIOT, keeper of gambling dens, 40 years old.
-FÉLIX-HUBERT DE VINTIMILLE, commandant of the Invalides, 60 years old.
-BERNARD-RENÉ JOURDAN, Marquis DE LAUNEY, governor of the Bastille, 49 years old.
-DE FLUE, Commander of the Swiss, 50 years old.
-BÉQUART, invalid, 50 years old.
-LOUISE-FRANÇOISE CONTAT, of the Théâtre Français, 29 years old.
-LUCILE DUPLESSIS (LUCILE DESMOULINS), 18 years old.
-MARIE-LOUISE BOUJU, vegetable seller, 65 years old.
+[p. 8] LAZARE HOCHE, corporal in the French Guards, aged 21.  
+PIERRE-AUGUSTIN HULIN, chasseur to the Marquis de Vintimille, aged 31.  
+JEAN-PAUL MARA[T], physician and journalist, aged 46.  
+CAMILLE DESMOULINS, advocate at the Parlement, aged 29.  
+MAXIMILIEN DE ROBESPIERRE, deputy to the Assembly, aged 31.  
+JEAN-BAPTISTE DE CLOOTS, German baron, (1) aged 34.  
+CLAUDE FAUCHET, priest, aged 45.  
+GONCHON THE PATRIOT, keeper of gambling dens, aged 40.  
+FÉLIX-HUBERT DE VINTIMILLE, commander of the Invalides, aged 60.  
+BERNARD-RENÉ JOURDAN, MARQUIS DE LAUNEY, governor of the Bastille, aged 49.  
+DE FLUE, Commander of the Swiss, aged 50.  
+BÉQUART, pensioner of the Invalides, aged 70.  
+LOUISE-FRANÇOISE CONTAT, of the Théâtre Français, aged 29.  
+LUCILE DUPLESSIS (LUCILE DESMOULINS), aged 18.  
+LITTLE JULIE, aged 10.  
+MARIE-LOUISE BOUJU, vegetable seller, aged 65.
 
-(1) The roles of Cloots and Fauchet are cut in performance.
+[footnote: (1) The roles of Cloots and Fauchet are omitted in performance.]
 
-A WOMAN OF THE PEOPLE, Julie's mother;  
+### THE PEOPLE
+
+[p. 9] A WOMAN OF THE PEOPLE, mother of Julie;  
 A LITTLE BOY OF SEVEN;  
 A PORTER;  
 A MANIAC;  
 A STUDENT;  
+A MASTER JOINER;  
 A NOTARY;  
 NEWSPAPER SELLERS;  
-MERCHANTS OF THE PALAIS-ROYAL;  
-GIRLS OF THE PALAIS-ROYAL;  
+SHOPKEEPERS OF THE PALAIS-ROYAL;  
+STREETWALKERS OF THE PALAIS-ROYAL;  
 FRENCH GUARDS;  
-INVALIDES;  
+PENSIONERS OF THE INVALIDES;  
 SWISS;  
-Idlers, strollers, dandies;  
-Workers, beggars, women of the people, children:  
+Idlers, Strollers, People of Fashion;  
+Workmen, Beggars, Women of the people, children:  
 all classes; all ages.
 
----
-
-The scene is in Paris, from July 12 to 14, 1789.
+[p. 10] *The scene is in Paris, from the 12th to the 14th of July 1789*
 
 The first act. — At the Palais-Royal, Sunday morning, July 12.
+
 The second act. — In the Faubourg Saint-Antoine, night of Monday, July 13.
-The third act. — At the Bastille, and the Place de l'Hôtel-de-Ville, Tuesday, July 14, from four o'clock to seven o'clock in the evening.
 
----
+The third act. — At the Bastille, and Place de l'Hôtel-de-Ville, Tuesday, July 14, from four o'clock to seven o'clock in the evening.
 
-## CHARACTER DESCRIPTIONS
+## CHARACTERS
 
-LAZARE HOCHE, 21 years old. — Tall ("five feet seven inches," says Rousselin), thin; hair, eyebrows, and eyes black; a slight scar from the middle of the nose to the top of the forehead, on the right; the mouth not large, and fine teeth. Somewhat the type, already, of the neo-Greek ephebes of the painting of the Consulate and the Empire. The desire to be lovable and loved; but gravity is the foundation of his thoughtful, kind, slightly melancholy physiognomy, which bears, like his whole being, the mark of willpower. A hidden, distant sadness. (The man who will die young, worn out by fatigue, sorrows, failures, suspicions, the illness that silently undermines his athletic chest.) But a heroic joviality takes the upper hand, and, in moments of crisis, laughs with a youthful laugh that astonishes.
+[p. 11] LAZARE HOCHE, aged 21. — Tall ("five feet, seven inches," says Rousselin), thin; hair, eyebrows and eyes black; a slight scar, from the middle of the nose to the top of the forehead, on the right; the mouth not large, and fine teeth. Something of the type, already, of the neo-Greek ephebes in the painting of the Consulate and the Empire. The desire to be amiable and loved; but gravity is the ground of his countenance, thoughtful, kind, a little melancholy, which bears, like his whole being, the imprint of the will. A hidden, distant sadness. *(The man who will die young, worn out by fatigues, sorrows, failures, suspicions, the disease that secretly undermines his athletic chest.)* But a heroic joviality gains the upper hand, and, in moments of crisis, laughs with a youthful laugh that astonishes.
 
-PIERRE-AUGUSTIN HULIN, 31 years old. Swiss, from Geneva. — Very tall, very broad, blond, phlegmatic, speaking little, without violence, laughing silently, indifferent to arguments and mockery, quietly obstinate, with sudden fits of fury that shatter everything. A hero who would not act, without the example of his friend Hoche, without his instinct as a decent man, and without the need to expend a herculean strength. (The man who, without personal initiative, shrinks from nothing, dares everything, and, risen from nothing, will rise to everything without surprise — later Count of the Empire, general of division, commander of the Legion of Honor, governor of Milan, of Vienna, of conquered Berlin, commandant of Paris, president of the military commission that will have the Duke of Enghien shot.)
+PIERRE-AUGUSTIN HULIN, aged 31. Swiss, from Geneva. — Very tall, very broad, blond, phlegmatic, speaking little, without violence, laughing silently, indifferent to reasons and to railleries, calmly obstinate, with sudden fits of fury that shatter everything. A hero who would not act, without the example of his friend Hoche, without his instinct as a good man, and without the need to expend a herculean strength. *(The man who, without personal initiative, recoils before nothing, dares everything, and, risen from nothing, will rise to everything, without being astonished, — later count of the Empire, general of division, commander of the Legion of Honor, governor of Milan, of Vienna, of conquered Berlin, commandant of Paris, president of the military commission that will have the Duc d'Enghien shot.)*
 
-JEAN-PAUL MARAT, 46 years old. Of Spanish origin, born in Switzerland. — Very short (under five feet). Robust, not corpulent. — Fabre d'Églantine drew an admirable portrait of him: "The neck strong, the face broad and bony, the nose aquiline, flat and even crushed, with the underside protruding and thrust forward; the mouth average, often twisted at one corner by a frequent contraction; the lips thin; the forehead large, the eyes gray-yellow, bright, piercing, naturally gentle, and with a steady gaze; the eyebrows sparse; the complexion leaden and withered; the hair on his body black, the hair on his head brown and unkempt. He walked with his head held high, straight and back, with a cadenced rapidity, that swayed with a rolling of the hips. His most habitual bearing was to cross his two arms tightly over his chest. He agitated himself vehemently while speaking, and nearly always finished his expression with a movement of his foot which he turned forward, and with which he struck the ground, suddenly rising on tiptoe, as if to raise his short stature to the height of his opinion. The sound of his voice was manly, sonorous, a little thick, and of a ringing timbre; a speech defect made it difficult for him to pronounce clearly the c and the s, whose pronunciation he blended with the consonance of the g, without any disagreeable effect other than making his delivery somewhat heavy, a maxillary heaviness, which was effaced by the energy of his conviction. Dressed in a negligent fashion, completely ignorant of the conventions of fashion and taste, and even with an air of uncleanliness." — Morally, beneath the exaltation of a quivering and irritable sensibility, which sometimes throws him into convulsive fits, a great common sense, a good nature that will not admit itself, and above all a profound moral sense, an ardent love of truth and purity — which makes him acknowledge with candor his own errors, when reason has demonstrated them to him.
+[p. 12] JEAN-PAUL MARA[T], aged 46. Of Spanish origin, born in Switzerland. — Very short (less than five feet). Robust, not corpulent. — Fabre d'Églantine has drawn an admirable portrait of him: "The neck strong, the face broad and bony, the nose aquiline, flattened and even crushed, with the underside prominent and jutting; the mouth middling, often clenched at one of the corners by a frequent contraction; the lips thin; the forehead large, the eyes gray-yellow, lively, piercing, naturally gentle, and with an assured gaze; the eyebrows sparse; the complexion leaden and withered; the beard black, the hair brown and neglected. — He walked with his head high, erect and thrown back, with a cadenced rapidity, which undulated with a swaying of the hips. His most usual bearing was to cross his two arms tightly upon his chest. He moved about vehemently in speaking, and almost always ended his expression with a movement of the foot which he turned forward, and with which he struck the ground, rising suddenly on tiptoe, as if to raise his small stature to the height of his opinion. The sound of his voice was manly, sonorous, a little thick, and of a ringing timbre; a defect of speech made it difficult for him to pronounce clearly the *c* and the *s*, whose pronunciation he mingled with the consonance of the *g*, with no other perceptible unpleasantness than that of having a somewhat heavy delivery, a maxillary heaviness, which was effaced by the energy of his conviction. — Dressed in a neglected manner, completely ignorant of the proprieties of fashion and taste, and even with an air of uncleanliness." — Morally, beneath the exaltation of a quivering and irritable sensibility, which throws him at times into convulsive fits, a great good sense, a good-heartedness that will not admit itself, and above all a profound moral sense, an ardent love of truth and of purity, — which makes him acknowledge with candor his own errors, when reason has demonstrated them to him.
 
-CAMILLE DESMOULINS, 29 years old. Advocate before the Parlement. — See his portrait in *Danton*. Though younger than in *Danton*, less young in appearance: happiness has not yet passed over him. A thin greyhound. A Paris street urchin, bold and impudent; the face bilious, hollow, withered by poverty, late nights, the dissipated life; laughing despite everything, but the mouth a little grimacing, and the features irregular.
+CAMILLE DESMOULINS, aged 29. Advocate at the Parlement. — See his portrait in *Danton*. — Although less old than in *Danton*, less young in appearance: happiness has not yet passed over him. — A lean greyhound. A [p. 13] street urchin of Paris, audacious and brazen; the face bilious, hollowed, withered by poverty, late nights, dissipated living; laughing in spite of everything, but the mouth a little grimacing, and the features irregular.
 
-MAXIMILIEN DE ROBESPIERRE, 31 years old. Deputy to the Constituent Assembly. — See his portrait in *Danton*. But his face is fuller, softer; it has not yet been kneaded by a bitter thought — hollowed by fatigue and responsibility. A white flame that lights in silence. The soul has not fully taken consciousness of its inner strength; but that strength is there, mute, immobile, manifesting itself only by the absolute renunciation one feels he has already made of his life, without believing in success, by a haughty, pessimistic, and icy stoicism.
+MAXIMILIEN DE ROBESPIERRE, aged 31. Deputy to the Constituent Assembly. — See his portrait in *Danton*. — But his face is fuller, softer; it has not yet been molded by a harsh thought, — hollowed by fatigue and responsibility. — A white flame, being kindled in silence. The soul has not become fully conscious of its inner strength; but that strength is there, mute, motionless, manifesting itself only by the absolute renunciation which one feels he has already made of his life, without believing in success, by a haughty, pessimistic, and icy stoicism.
 
-JEAN-BAPTISTE DE CLOOTS, BARON DE GNADENTHAL, 34 years old. German from Cleves, of Dutch origin. — Tall: everything is large in him: the eye, the nose, the mouth, the speech, the boasting, and the good heart. A Gascon from the banks of the Rhine. The voice clear, the gestures exuberant and somewhat eccentric; an overflowing joy, a communicative good humor; the need for movement and eloquence.
+JEAN-BAPTISTE DE CLOOTS, BARON DE GNADENTHAL, aged 34. German from Cleves, of Dutch origin. — Big: everything is big in him: the eye, the nose, the mouth, the talk, the bragging, and the kind heart. A Gascon from the banks of the Rhine. The voice clear, the gestures exuberant and a little eccentric; an overflowing joy, a communicative good humor; the need for movement and for eloquence.
 
-CLAUDE FAUCHET, 45 years old. — "Tall, emaciated, of a sickly pallor, a furtive look, a strange character, listening without appearing to, with a vague smile on his lips, seeming to slumber, arms crossed, head bent on his chest." (Reichardt) A Nivernais mystic (somewhat like Adam Lux in *Le Triomphe de la Raison*) who, after having been preacher to the king, and abbé of a Breton parish, will become a member of the Legislative Assembly, and constitutional bishop of Calvados, will take part in the most energetic measures of public safety, then undergo a new crisis, be implicated in the attack of Charlotte Corday, and condemned. His portrait, in the Musée Carnavalet, shows a face still of the ancien régime, fine, aristocratic, "the Fénelon of the Revolution."
+CLAUDE FAUCHET, aged 45. — "Tall, emaciated, of a sickly pallor, with a furtive air, — an odd fellow, listening without seeming to, with a vague smile on his lips, appearing to doze, his arms crossed, his head bent upon his chest." (Reichardt) — A mystical man of the Nivernais (a little like the Adam Lux of *Le Triomphe de la Raison*) who, after having been preacher to the king, and abbé of a Breton parish, will become a member of the Legislative Assembly, and constitutional bishop of Calvados, will take part in the most energetic measures of public safety, then will undergo a new crisis, will be implicated in Charlotte Corday's crime, and condemned. — His portrait, in the Musée Carnavalet, shows a face still of the old regime, fine, aristocratic, "the Fénelon of the Revolution."
 
-GONCHON THE PATRIOT, 40 years old. Keeper of gambling dens at the Palais-Royal. Short, enormous of face and stature, bloated, pockmarked. A vain ham actor, a braggart and liar, who wants to be terrible, and plays a grotesque Mirabeau.
+[p. 14] GONCHON THE PATRIOT, aged 40. Keeper of gambling dens at the Palais-Royal. — Short, enormous in face and in build, bloated, marked by smallpox. A vain play-actor, a blusterer and a liar, who wants to be terrible, and plays the grotesque Mirabeau.
 
-FÉLIX-HUBERT DE VINTIMILLE, MARQUIS DE CASTELNAU, 60 years old.
+FÉLIX-HUBERT DE VINTIMILLE, MARQUIS DE CASTELNAU, aged 60.
 
-BERNARD-RENÉ JOURDAN, MARQUIS DE LAUNEY, governor of the Bastille, 49 years old.
+BERNARD-RENÉ JOURDAN, MARQUIS DE LAUNEY, governor of the Bastille, aged 49.
 
-DE FLUE, commander of the Swiss, 50 years old.
+DE FLUE, commander of the Swiss, aged 50.
 
-BÉQUART, invalid, 70 years old.
+BÉQUART, pensioner of the Invalides, aged 70.
 
-LOUISE-FRANÇOISE CONTAT, of the Théâtre Français, 29 years old. The type of Boucher's paintings. Blonde, plump, laughing, the mouth mocking, the eye somewhat large, the forehead and chin receding, the manner bold and sensual. "An eye that speaks, a look that bites" (Goncourt). Elmire of *Tartuffe*, and above all Suzanne of *Figaro*. "The Thalia of the Théâtre Français."
-(N.B. — Should the portrait not seem rigorously exact to the erudition of the gentlemen of the house of Molière, one need only substitute for Louise-Françoise her sister Marie-Émilie, the soubrette, eight years her junior.)
+LOUISE-FRANÇOISE CONTAT, of the Théâtre Français, aged 29. — The type of Boucher's paintings. Blonde, plump, given to laughter, the mouth mocking, the eye a little large, the forehead and the chin receding, the air bold and sensual. "Eye that speaks, look that bites" (Goncourt). Elmire in *Tartufe*, and above all Suzanne in *Figaro*. "The Thalia of the Théâtre Français."
 
-ANNE-LUCILE-PHILIPPE LARIDON DUPLESSIS (LUCILE DESMOULINS), 18 years old. — See her portrait in *Danton* — and above all in the Musée Carnavalet, the charming portrait by Boilly. Tender, sensual, childlike, romantic, and mocking.
+(*N.B.* — In case the portrait should not seem rigorously exact to the erudition of the Gentlemen of the house of Molière, one has only to substitute for Louise-Françoise her sister Marie-Émilie, the soubrette, eight years younger than she.)
 
-LITTLE JULIE, 9 to 10 years old. A little girl of the people, thin, slight, pale, with blue eyes.
+ANNE-LUCILE-PHILIPPE LARIDON DUPLESSIS (LUCILE DESMOULINS), aged 18. — See her portrait in *Danton*, — and above all, in the Musée Carnavalet, the charming portrait by Boilly. — Tender, sensual, childlike, romantic and mocking.
+
+LITTLE JULIE, aged 9 to 10. — Little girl of the people, frail, slight, rather pale, with blue eyes.
 
 MARIE-LOUISE BOUJU, vegetable seller. Past sixty.
 
----
+## FIRST ACT
 
-# ACT ONE
+[p. 15] *Sunday, July 12, 1789, toward ten o'clock in the morning. — The garden of the Palais-Royal, seen from the Café de Foy. — In the background, the "Circus."* (1) *On the right, a basin with spouting waters. Between the Circus and the galleries of the Palace, an avenue of trees. — The shopkeepers are lying in wait at the doors of their shops, decorated with patriotic signs:* At the Great Necker; At the National Assembly. *— Streetwalkers, bosoms bare, shoulders bare, and arms bare, plumed with enormous bouquets of flowers, stroll in the midst of the crowd with a provocative air. — Hawkers cry newspapers. — Keepers of gambling dens (and, among them,* Gonchon) *go about in dressing gowns, escorted by men armed with cudgels. — Open-air "bankers" slip among the groups, with folding stools under their arms, settle for a moment, spread out a game that folds up like a map, take out bags of money, slip away abruptly, and pass on. — A restless and anxious crowd, uncertain in its movements, which sits down in front of the cafés, gets up, runs at the slightest noise, climbs on the chairs and on the tables, goes, retraces its steps, increases little by little, until the end of the act, when the galleries and the garden are so overflowing that many climb the trees, hang from the branches. All classes mingled: — famished and ragged beggars, laborers, bourgeois, aristocrats, soldiers, priests, women, children, some of whom continue their games between the legs of the strollers.*
 
-*Sunday, July 12, 1789, toward ten o'clock in the morning. The garden of the Palais-Royal, seen from the Café de Foy. At the back, the "Circus." (1) To the right, a basin with fountains. Between the Circus and the galleries of the Palais, an avenue of trees. The merchants are posted at the doors of their shops, decorated with patriotic signs: "Au Grand Necker"; "A l'Assemblée Nationale." Girls, breasts bare, shoulders bare, arms bare, plumed with enormous bouquets of flowers, stroll through the crowd with a provocative air. Hawkers cry out newspapers. Keepers of gambling dens (among them, Gonchon) circulate in dressing gowns, escorted by men armed with cudgels. Open-air "bankers" slip among the groups with folding stools under their arms, settle for a moment, unfold a game that folds like a map, produce sacks of money, slip away abruptly, and move on. A restless and anxious crowd, uncertain of its movements, which sits down before the cafés, rises, runs at the slightest noise, climbs on chairs and tables, goes, turns back on its steps, increases little by little until the end of the act, when the galleries and the garden are so overflowing that many climb the trees, hanging from the branches.*
+[footnote: (1) This was an enclosure crowned with a terrace, and covered with trelliswork, which at that time rose like a flowering grove, in the middle of the garden.]
 
-*All classes mingled: starving and ragged beggars, workers, bourgeois, aristocrats, soldiers, priests, women, children, some of whom continue their games between the legs of the strollers.*
+[p. 16] NEWSPAPER SELLERS  
+Great plot discovered!... Famine! Here comes famine! Arrival of the cutthroats!
 
-*(1) It was an enclosure topped by a terrace, covered with trellises, which rose like a flowering bower in the middle of the garden.*
+THE CROWD, *calling them*  
+Psst!... Over here!
 
-NEWSPAPER SELLERS. Great conspiracy discovered! Famine! Here's the famine! The arrival of the cutthroats!
+A MAN OF THE PEOPLE, *anxiously, to a bourgeois who is reading*  
+Well?
 
-THE CROWD *(calling them)*. Psst! Over here!
+THE BOURGEOIS  
+Ah! my friend! they are coming! The Germans, the Swiss... Paris is surrounded! In a moment, they will be here!
 
-A MAN OF THE PEOPLE *(anxiously, to a bourgeois who is reading)*. Well?
+THE MAN OF THE PEOPLE  
+The King will not allow it.
 
-THE BOURGEOIS. Ah! my friend! They're coming! The Germans, the Swiss. Paris is surrounded! In a moment, they'll be here!
+A BEGGAR  
+The King? He is with them in the camp of Les Sablons, in the midst of the Germans.
 
-THE MAN OF THE PEOPLE. The King won't allow it.
+THE MAN OF THE PEOPLE  
+The King is a Frenchman.
 
-A BEGGAR. The King? He's with them in the camp at Sablons, in the midst of the Germans.
+THE BOURGEOIS  
+The King, yes, The Queen, no. The Austrian woman hates us. Her marshal of brigands, old de Broglie, has sworn to crush Paris. Between the cannon of the Bastille and the troops of the Champ de Mars, we are caught in a vise.
 
-THE MAN OF THE PEOPLE. The King is a Frenchman.
+[p. 17] A STUDENT  
+They will not stir. Monsieur Necker is at Versailles, and he is watching over us.
 
-THE BOURGEOIS. The King, yes. The Queen, no. The Austrian woman hates us. Her marshal of brigands, old de Broglie, has sworn to crush Paris. Between the cannons of the Bastille and the troops of the Champ de Mars, we are caught in a vise.
+THE BOURGEOIS  
+Yes, as long as Monsieur Necker remains minister, one must not despair altogether.
 
-A STUDENT. They won't move. Monsieur Necker is at Versailles, and he's watching over us.
+THE BEGGAR  
+Who tells you that he still is?... They have got rid of him.
 
-THE BOURGEOIS. Yes, as long as Monsieur Necker remains minister, we must not despair entirely.
+ALL, *protesting*  
+No, no, he is staying!... The newspaper says that he is staying... He must stay!... Ah! well, if Monsieur Necker were no longer there, all would be lost.
 
-THE BEGGAR. Who says he still is? They've gotten rid of him.
+THE STREETWALKERS, *strolling*  
+There's nothing to be done with them today. They are mad. They think only of Versailles.
 
-ALL *(protesting)*. No, no, he's still there! The paper says he's still there. He must stay! If Monsieur Necker were no longer there, all would be lost.
+— I had a little fellow, just now, who talked to me of nothing but Necker.
 
-THE GIRLS *(strolling)*. There's nothing to be done with them today. They're mad. They think of nothing but Versailles.
+— Say now! is it true that that Austrian bitch has gone and clapped our deputies in prison?
 
-— I had, just now, a young fellow who talked to me of nothing but Necker.
+THE BANKERS, *mysteriously jingling their bags of money under people's noses*  
+Craps, passe-dix, thirty-one, biribi. — Fortune, gentlemen, let us caress fortune!
 
-— Is it really true that that bitch of an Austrian has thrown our deputies in prison?
+[p. 18] THE SHOPKEEPERS  
+Fine Sunday morning. Ten o'clock. And the garden is full! What will it be by and by?
 
-THE BANKERS *(mysteriously jingling their sacks of money under people's noses)*. Craps; pass ten, thirty-one, biribi. Fortune, gentlemen, let us court fortune!
+— Fine show, and little profit. They only come looking for news.
 
-THE MERCHANTS. Fine Sunday morning. Ten o'clock. And the garden is full! What will it be later?
+— Bah! when one knows how to go about it!
 
-— Fine show, and little profit. They only come to look for news.
+GONCHON, *to the shopkeepers*  
+Come, my children, let us bestir ourselves, let us bestir ourselves! It is not everything to do good business. One must do it, that is understood. But one must also be good patriots. Eyes on the watch, zounds! I warn you that something is brewing.
 
-— Bah! when you know how to handle them!
+A SHOPKEEPER  
+Do you know something, Monsieur Gonchon?
 
-GONCHON *(to the merchants)*. Come, my children, let's bestir ourselves, bestir ourselves! It's not enough to do good business. One must do it, that goes without saying. But one must also be good patriots. Eyes open, by God! I warn you, something is brewing.
+GONCHON  
+Attention! The squall is approaching. Everyone to his post! And when the moment has come, warm up these idiots for me, and bawl all together...
 
-A MERCHANT. Do you know something, Monsieur Gonchon?
+A SHOPKEEPER  
+Long live the Nation!
 
-GONCHON. Attention! The storm is approaching. Everyone to his post! And when the moment comes, warm up these idiots for me, and bellow in unison.
+GONCHON, *giving him a shove*  
+Will you be quiet, imbecile!... Long live the Duc d'Orléans! — After that, you can shout both. The one will help the other go down.
 
-A MERCHANT. Long live the Nation!
+[p. 19] CAMILLE DESMOULINS, *coming out of a gambling den, excited, laughing and sputtering*  
+Plucked! they have taken everything from me! — I told you so, Camille, you are going to get yourself robbed. Now you are content! It is done. — Well, then, it is no longer to be done. — I always foresee the follies I am going to commit. But, thank God, I do not miss a single one. — I have killed two hours, all the same. Has the courier from Versailles arrived at last? Ah! the rascal! They are all as thick as thieves at a fair. One dies of impatience waiting for him to come. The gambling dens beckon to you: one goes in to pass the time. One must keep one's hands busy, and the rest. Cards and girls were made for that. They know how to relieve you of useless money. My pockets hardly weigh anything now. Who wants to see a brand-new purse? Look there! not a coin in it!
 
-GONCHON *(giving him a shove)*. Shut up, you fool! Long live the Duke of Orléans! — After that, you can shout both. One will cover the other.
+THE STREETWALKERS, *making fun of him*  
+"They rake you, rake you clean, they'll rake you clean away."
 
-CAMILLE DESMOULINS *(coming out of a gambling den, excited, laughing and stammering)*. Plucked! They took everything I had! — I told you so, Camille, you're going to get robbed. There you are, happy? It's done. — Well then, it no longer needs doing. — I always foresee the foolish things I'm going to do. But, thank God, I never miss one. — I've at least killed two hours. Has the Versailles courier finally arrived? The scoundrel! They're all in league together. You die of impatience waiting for him. The gambling dens beckon: you go in to pass the time. One must keep one's hands and the rest occupied. Cards and girls were made for that. They know how to relieve you of useless money. My pockets are hardly heavy now. Who wants to see a brand new purse? Look! Not a single coin!
+CAMILLE DESMOULINS  
+Bats of Venus, how proud you are of having gobbled up the money of a poor little devil! — Zounds! he bears you no grudge for it.
 
-THE GIRLS *(mocking him)*. "They'll fleece you, fleece you, they'll fleece you good!"
+"I would lose it again if I had it to lose."
 
-CAMILLE DESMOULINS. Bats of Venus, you're quite proud of having gobbled up a poor little devil's money! By God! He doesn't hold it against you. "I'd lose it again if I had it left to lose."
+AN OLD BOURGEOIS  
+On a gambler's purse there is no latch.
 
-AN OLD BOURGEOIS. A gambler's purse has no lock.
+[p. 20] GONCHON  
+Young man, I see that you are in straits. To oblige you, I will lend you three écus on that chain.
 
-GONCHON. Young man, I see you're in difficulties. To oblige you, I'll lend you against that chain three — nine.
+DESMOULINS  
+Generous Gonchon, so you want to strip me quite naked like a Saint John? Leave it to these young ladies. They will see to it well enough without you.
 
-DESMOULINS. Generous Gonchon, you want to strip me naked as Saint John? Leave that to these young ladies. They manage quite well without you.
+GONCHON  
+You good-for-nothing little beggar, do you know to whom you are speaking?
 
-GONCHON. You worthless little beggar, do you know who you're talking to?
+DESMOULINS  
+You are Gonchon: that says it all. You are jeweler, usurer, clockmaker, banker, lemonade seller, brothel-keeper. You are everything, you are Gonchon, king of the gambling dens.
 
-DESMOULINS. You're Gonchon: that says it all. You're a jeweler, usurer, watchmaker, banker, lemonade seller, brothel keeper. You are everything, you are Gonchon, king of the gambling dens.
+GONCHON  
+What is this talk of gambling dens? I have founded a few clubs, where under pretext of decent and natural diversions, people meet to study the means of reforming the State; — assemblies of free citizens, of patriots...
 
-GONCHON. What's this talk of gambling dens? I have founded a few clubs, where under the pretext of honest and natural amusements, people gather to study means of reforming the State; assemblies of free citizens, of patriots...
+DESMOULINS  
+Where will the fatherland go and nest next?
 
-DESMOULINS. Where does patriotism hide itself!
+GONCHON  
+... The Society of the Men of Nature...
 
-GONCHON. ...The Society of Men of Nature.
+[p. 21] DESMOULINS  
+Of the women of nature.
 
-DESMOULINS. Women of Nature.
+GONCHON  
+Sorry jester! — If you have not enough decency to respect a respectable man, respect at least the sign under the aegis of which my house is placed.
 
-GONCHON. Bad joker! If you haven't enough decency to respect a respectable man, at least respect the sign under whose protection my establishment is placed.
+DESMOULINS, *without looking*  
+What sign? At the Forty Thieves?
 
-DESMOULINS *(without looking)*. What sign? The Forty Thieves?
+GONCHON, *furious*  
+*At the Great Necker!*
 
-GONCHON *(furious)*. The Grand Necker!
+DESMOULINS  
+You are hard on him, Gonchon. — *He looks...* And what is there on the other side?
 
-DESMOULINS. You're hard on him, Gonchon. *(He looks.)* And what's on the other side?
+GONCHON  
+It is nothing.
 
-GONCHON. It's nothing.
+DESMOULINS  
+I see another portrait.
 
-DESMOULINS. I see another portrait.
+GONCHON  
+It is the Duke of Orléans. Two faces of one same figure.
 
-GONCHON. It's the Duke of Orléans. Two faces of the same coin.
+[p. 22] DESMOULINS  
+The front and the behind! — *Those who are listening laugh. Gonchon advances, threatening, with his merchants.* All right, all right, do not have me clubbed down by your praetorian guard. You want a certificate of civism? O Janus Gonchon, I grant it to you. You give bread to all the rogues of Paris, and you take that of the honest folk, so that they have only one desire left: to go and fight. *Audax et edax.* Long live the Revolution!
 
-DESMOULINS. The front and the back! *(Those listening laugh. Gonchon advances, threatening, with his merchants.)* All right, all right, don't have me beaten up by your praetorian guard. You want a certificate of civic virtue? O Janus Gonchon, I grant it to you. You give bread to every scoundrel in Paris, and you take it from honest people, so that they have nothing left but a desire: to go fight. *Audax et edax.* Long live the Revolution!
+GONCHON  
+I forgive you, because one does not fight in the presence of the enemy... and because you are a customer. But I give you a rendezvous by and by in front of the Versailles men.
 
-GONCHON. I forgive you, because one doesn't fight in the presence of the enemy... and because you're a customer. But I'll see you again shortly before the Versaillais.
+DESMOULINS  
+Are they really coming?
 
-DESMOULINS. Are they really coming?
+GONCHON  
+Ah! you turn pale already? — The combat is preparing. The mercenaries of Lorraine and Flanders are in the plain of Grenelle; the artillery at Saint-Denis; the German cavalry at the École militaire. At Versailles, the marshal, surrounded by aides-de-camp, is issuing orders of war. They will attack, tonight.
 
-GONCHON. You're already turning pale? — The battle is being prepared. The mercenaries of Lorraine and Flanders are on the plain of Grenelle; the artillery at Saint-Denis; the German cavalry at the Military School. At Versailles, the marshal, surrounded by aides-de-camp, issues war orders. They will attack tonight.
+A WOMAN  
+Mercy! What is to become of us?
 
-A WOMAN. Mercy! What will become of us?
+[p. 23] A BOURGEOIS  
+The brigands! They treat us as if we were the enemy.
 
-A BOURGEOIS. The brigands! They treat us as if we were the enemy.
+A WORKMAN, *to Gonchon*  
+How do you know that? The Versailles road is cut. They have put cannon at the bridge of Sèvres. They are preventing people from passing.
 
-A WORKER *(to Gonchon)*. How do you know this? The road to Versailles is cut. They've put cannons at the Pont de Sèvres. They won't let anyone pass.
+GONCHON  
+Suspicions? I will make the first man who doubts my civism eat my fist. Does no one know Gonchon, here?
 
-GONCHON. Suspicions? I'll put my fist in the face of the first person who doubts my patriotism. Don't they know Gonchon here?
+THE WORKMAN  
+No one suspects you. Calm yourself. We have too much to do to quarrel among ourselves. You are being asked where you got this information.
 
-THE WORKER. No one suspects you. Calm down. We have too much to do to quarrel among ourselves. We're asking where you got this information.
+GONCHON  
+I do not allow anyone to question me. I know what I know. I have my information.
 
-GONCHON. I will not be questioned. I know what I know. I have my sources.
+ANOTHER WORKMAN, *to the first*  
+Let him be, he is a good one, a fire-eater.
 
-ANOTHER WORKER *(to the first)*. Leave him, he's a good one, a deep drinker.
+A BOURGEOIS  
+What are we going to do, my God?
 
-A BOURGEOIS. What shall we do, my God?
+[p. 24] A STUDENT  
+To the gates! Everyone to the gates! Let us prevent them from entering.
 
-A STUDENT. To the gates! Everyone to the gates! Let's keep them from entering!
+A BOURGEOIS  
+As if one could prevent from entering — poor folk like us, without arms, without experience of war — the best troops in the kingdom!
 
-A BOURGEOIS. As if we could keep out — poor folks like us, without arms, without experience of war — the finest troops of the kingdom!
+ANOTHER  
+Eh! they have entered already! We have there that Bastille, that canker lodged in our body, which gnaws at us tranquilly, without anyone being able to root it out.
 
-ANOTHER. But they've already entered! We have that Bastille right here, that canker installed in our body, gnawing at us quietly, impossible to cut out.
+A WORKMAN  
+Ah! the vile slut! Who will deliver us from her?
 
-A WORKER. The vile thing! Who will deliver us from it?
+A STUDENT  
+They have brought yet another company of Swiss into it, today.
 
-A STUDENT. They've just brought in another company of Swiss today.
+ANOTHER  
+Its cannon are trained on the faubourg Saint-Antoine.
 
-ANOTHER. Its cannons are trained on the Faubourg Saint-Antoine.
+A WORKMAN  
+Nothing, one will be able to do nothing, so long as one has that bit in one's teeth. One would have to begin there, tear it out.
 
-A WORKER. Nothing, nothing can be done as long as we have this bit in our teeth. We'd have to start by tearing it out.
+[p. 25] A BOURGEOIS  
+And the means?
 
-A BOURGEOIS. And how?
+A WORKMAN  
+The means, I don't know, myself. One would have to take it.
 
-A WORKER. How, I don't know. We'd have to take it.
+ALL, *with a somber and incredulous air*  
+Take the Bastille!
 
-ALL *(with a dark and incredulous air)*. Take the Bastille!
+*They turn away from one another.*
 
-*They turn away from each other.*
+THE NEWSPAPER CRIERS, *in the distance*  
+Here's the latest! — Combat to the death!
 
-Here's something new! — Fight to the death!
+A MAN, *gaunt and threadbare, with the look of a maniac*  
+It is not the soldiers that must be feared. They will not attack.
 
-A MAN *(gaunt and threadbare, with a maniacal air)*. It's not the soldiers you should fear. They won't attack.
+ALL  
+What?
 
-ALL. What?
+THE MANIAC  
+They will not attack. Their plan is much simpler, they are blockading us. They are waiting for us to die of hunger.
 
-THE MANIAC. They won't attack. Their plan is much simpler: they're blockading us. They're waiting for us to starve to death.
+A WORKMAN  
+Faith, if they go on, we are well on the way to it. One loses one's day's work waiting for bread at the bakeries.
 
-A WORKER. Well, if they keep at it, we're heading that way. We lose a whole day's work waiting for bread at the bakeries.
+[p. 26] A WOMAN  
+Flour is growing scarce.
 
-A WOMAN. Flour is becoming scarce.
+THE MANIAC  
+It will stop coming tomorrow.
 
-THE MANIAC. It won't arrive at all tomorrow.
+A BOURGEOIS  
+But what are they doing with the wheat?
 
-A BOURGEOIS. But what are they doing with the wheat?
+THE MANIAC  
+I know, I do. They have buried it in the quarries of Senlis and Chantilly, so that it may rot, and that we may not eat it.
 
-THE MANIAC. I know. They've buried it in the quarries of Senlis and Chantilly, so it rots, and we can't eat it.
+THE BOURGEOIS, *incredulous*  
+Come now!
 
-THE BOURGEOIS *(incredulous)*. Come now!
+THE MANIAC  
+It is so.
 
-THE MANIAC. It is so.
+A WOMAN  
+It is true. In Champagne, the cavalry destroyed the wheat in the blade in order to starve us.
 
-A WOMAN. It's true. In Champagne, the cavalry destroyed the wheat in the blade to starve us.
+THE MANIAC  
+Much better than that. They are poisoning the bread they give us. It burns the throat and the entrails. Twenty persons have died of it in my quarter. It is the order from Versailles. They want to make us die like rats.
 
-THE MANIAC. Better than that. They're poisoning the bread they give us. It burns the throat and the bowels. Twenty people have died from it in my neighborhood. It's the order from Versailles. They want to make us die like rats.
+[p. 27] DESMOULINS  
+This is mad. No king can want to murder his people. One must be Nero. We have not yet come to that.
 
-DESMOULINS. That's mad. No king can want to murder his people. One would have to be Nero. We're not there yet.
+THE MANIAC, *mysteriously*  
+I know the secret of the thing. The nation is too numerous. There are orders to depopulate France.
 
-THE MANIAC *(mysteriously)*. I know the key to the matter. The nation is too numerous. There are orders to depopulate France.
+DESMOULINS  
+You are ill, friend, you must get yourself looked after.
 
-DESMOULINS. You're ill, my friend, you need medical attention.
+A WORKMAN  
+There is some truth in it. The Queen would like us all to be dead.
 
-A WORKER. There's some truth in all that. The Queen would like us all dead.
+DESMOULINS  
+What interest has she in that?
 
-DESMOULINS. What interest has she in that?
+THE WORKMAN  
+She is Austrian, by God. Austria has always been the enemy of France. If that one consented to marry our king, it was to do us harm. We shall have no peace, so long as she is in our country.
 
-THE WORKER. She's Austrian, of course. Austria has always been the enemy of France. If that one consented to marry our king, it was to do us harm. We won't be at peace as long as she's in our midst.
+THE OTHERS  
+He is right. Out of France, the Austrian woman!
 
-THE OTHERS. He's right. Out of France with the Austrian!
+[p. 28] LA CONTAT, *in the middle of the crowd*  
+Why, pray?
 
-LA CONTAT *(in the middle of the crowd)*. Why, then?
+THE CROWD  
+What? Why, pray?
 
-THE CROWD. What? Why?
+LA CONTAT, *showing herself*  
+Well, yes, why? Are you mad to lay the blame on the most charming, on the best of women?
 
-LA CONTAT *(showing herself)*. Well, yes, why? Are you mad, attacking the most charming, the best of women?
+THE CROWD  
+Now then! who dares speak well of the Austrian woman, here?
 
-THE CROWD. Who dares speak well of the Austrian here?
+— Sacrebleu! That is a bit strong! We are being insulted to our faces!
 
-— Good God! This is too much! We're being insulted to our face!
+DESMOULINS, *to La Contat*  
+Be quiet, leave without answering them.
 
-DESMOULINS *(to la Contat)*. Be quiet, leave without answering them.
+LA CONTAT  
+Why?
 
-LA CONTAT. Why?
+DESMOULINS  
+A crowd is gathering. They are coming from all sides.
 
-DESMOULINS. They're crowding around. They're coming from all sides.
+LA CONTAT  
+So much the better.
 
-LA CONTAT. So much the better.
+A BEGGAR  
+What did you say, aristocrat? What did you say?
 
-A BEGGAR. What did you say, you aristocrat? What did you say?
+[p. 29] LA CONTAT, *pushing him aside*  
+Don't breathe in my face. I said: Long live the Queen!
 
-LA CONTAT. Don't blow in my face. I said: Long live the Queen!
+THE CROWD, *exasperated*  
+God Almighty!
 
-THE CROWD *(exasperated)*. Good God!
+A CLERK  
+There is a fine girl who needs a spanking.
 
-A CLERK. There's a pretty girl who needs a spanking.
+LA CONTAT  
+There is a foolish face that will not have to wait for its own.
 
-LA CONTAT. There's a silly face who won't wait long for his own. *(She slaps him.)*
+*She slaps him.*
 
-THE CLERK. Help!
+THE CLERK  
+Help!
 
-*Some laugh, others shout.*
+*Some laugh, the others shout.*
 
-THE CROWD *(rushing in)*. Ho there! — Come see! — What is it? — It's an aristocrat woman beating up a patriot! — Into the water!
+THE CROWD, *running up*  
+Hullo! — Come and see! — What is the matter? — It is an aristocrat who is clubbing down a patriot! — Into the water!
 
-DESMOULINS. Citizens, it's a joke.
+DESMOULINS  
+Citizens, it is a joke...
 
-THE CROWD *(furious)*. Into the water!
+THE CROWD, *furious*  
+Into the water!
 
-HULIN *(cleaving through the crowd, which he towers over with his herculean height)*. Ho there! — *(He places himself before la Contat.)* You know me well, comrades. I am Hulin. You saw me at work the other day. I broke down the door of the Abbaye to free our friends, the imprisoned French Guards. I'll break the head of the first one who steps forward in the same way. Respect for women, by God! If you want to fight, the enemy is not lacking. Go find him!
+HULIN, *cleaving the crowd, which he dominates with his herculean stature*  
+Hullo! — *He places himself in front of La Contat.* You know me well, comrades. I am Hulin. You saw me at work, the other day. I broke in the door of [p. 30] the Abbaye, to deliver our friends, the imprisoned gardes françaises. I will break in likewise the head of the first man who comes forward. Respect for women, what the devil! If you want to fight, there is no lack of enemies. Go and look for them!
 
-THE CROWD. He's right. — Bravo! — Not at all! She insulted us! She must beg pardon! — On your knees, aristocrat! — Let her cry: Down with the Queen!
+THE CROWD  
+He is right. — Bravo! — Not at all! She insulted us! She must ask pardon! — On your knees, aristocrat! — Let her shout: Down with the Queen!
 
-LA CONTAT. I'll cry nothing at all. *(To Desmoulins.)* Help me up. *(She climbs on a table.)* If you annoy me, I'll cry: Down with Necker! *(Howls.)* You don't intimidate me. Do you think you can frighten me, because you're a crowd, and you have a hundred mouths that howl? I have only one; but it knows how to make itself heard. I'm used to speaking to the people. I see you all every evening face to face. I am Mademoiselle Contat.
+LA CONTAT  
+I will shout nothing at all. — *To Desmoulins.* Help me to climb up. — *She climbs onto a table.* If you annoy me, I will shout: Down with Necker! *Howls.* You do not intimidate me. Do you think you frighten me, because you are a crowd, and because you have a hundred mouths that howl. I have only one; but it knows how to make itself heard. I am used to speaking to the people. I see you every evening face to face. I am Mademoiselle Contat.
 
-THE CROWD. Contat of the Théâtre Français! — Of the Théâtre Français! — Ah! Let's see! — Silence!
+THE CROWD  
+Contat of the Théâtre Français! — of the Théâtre Français! — Ah! ah! let us see! — Silence!
 
-LA CONTAT. You don't love the Queen? You give her notice? Are you going to chase all the pretty women out of France now? You have only to say so: we'll pack our bags. We'll see what happens without us. — You amuse me by calling me an aristocrat. I'm the daughter of a herring fryer who had her stall under the Châtelet. I work like you. I love Necker as much as you do. I'm for the Assembly. But I cannot stand being ordered about; and I believe, by heaven, that if you took it into your heads to make me cry "Long live the Comedy!" I'd cry "Down with Molière!" Think what you like. There are no laws against foolishness. But there are no laws either to force those who keep their good sense into it. I love the Queen, and I say so.
+LA CONTAT  
+You do not like the queen? you are giving her notice? Are you now going to drive out of France [p. 31] all the pretty women? You have only to say so: we will pack our bags. We shall see what happens without us. — You amuse me by calling me an aristocrat. I am the daughter of a herring-fryer, who had her stall under the Châtelet. I work as you do. I like Necker as much as you do. I am for the Assembly. But I cannot bear to be ordered about; and I believe, 'sdeath! that if you took it into your heads to try to make me shout: Long live the Comédie! I would shout: down with Molière! Think what you like. There are no laws against foolishness. But neither are there any laws to compel to it those who keep their good sense. I like the queen, I say so.
 
-A STUDENT. I should think so: they're in it together. They both have the Count of Artois for a lover.
+A STUDENT  
+I should think so: they go halves together. They both have the Count of Artois for a lover.
 
-TWO WORKERS. What a tongue! It runs all by itself!
+TWO WORKMEN  
+What a tongue! it talks all by itself!
 
-— She has a mouth like nobody's business.
+— She has a mouth on her like nobody else.
 
-DESMOULINS. Citizens, one cannot ask a queen to speak against royalty. The true queen, here she is: the others are queens of rubbish, idle monarchs. Their only use is to produce a dauphin. Once the little one is hatched, there's nothing more to be done with them. They live at our expense and cost us dearly. The wisest course would be to send that Austrian poultry back to its henhouse, whence it was fetched at great expense, as if there were not girls enough in France to make children. — Give me the queens of the theater. Those are made for the people's happiness. Not one hour of their life is not at our service. Not one inch of their person is not for our pleasure. It is our thing, our property, our national possession. By Venus of the fair cheeks, let us defend her, and let us cry all together: Long live the Queen, the real one, long live la Contat!
+DESMOULINS  
+Citizens, one cannot ask a queen to speak against royalty. The true queen, here she is: The others are trumpery queens, do-nothing monarchs. Their sole use is to lay a dauphin. Once the little one is hatched, there is nothing more to be [p. 32] done with them. They live at our expense, and cost us very dear. The wisest thing would be to send that Austrian fowl back to her henhouse, from which she was brought at great cost, as if there were a lack of girls in France to make children. — Talk to me of the queens of the theater. Those are made for the happiness of the people. Not an hour of their life that is not at our service. Not an inch of their person that is not for our pleasure. She is our thing, our goods, our national property. By Venus of the fair cheeks, let us defend her, and let us shout all with one voice: Long live the queen, the true one, this one, long live La Contat!
 
 *Applause and laughter.*
 
-THE CROWD. Long live Queen Contat!
+THE CROWD  
+Long live Queen Contat!
 
-LA CONTAT. Thank you. — *(To Desmoulins.)* Give me your arm, you; you're nicer than the others. — Have you looked at me enough? Good. Let me pass. If you want to see me again, you know the way to the theater. — What is your name?
+LA CONTAT  
+Thank you. — *To Desmoulins.* Give me your arm, you; you are nicer than the others. — Have you looked at me enough? Good, let me pass. If you want to see me again, you know the way to the theater. — What is your name?
 
-DESMOULINS. Camille Desmoulins. — Reckless woman! I told you so. Weren't you afraid?
+DESMOULINS  
+Camille Desmoulins. — Imprudent woman! I had told you so. Were you not afraid?
 
-DESMOULINS. They nearly killed you.
+[p. 33] LA CONTAT  
+Afraid of what?
 
-LA CONTAT. Nonsense! They always shout, they never do any harm.
+DESMOULINS  
+They nearly killed you.
 
-DESMOULINS. O blind one! It is well said that contempt of danger is merely ignorance of danger.
+LA CONTAT  
+Come now! They are always shouting, they never do any harm.
 
-THE CROWD. A little woman who hasn't cold feet.
+DESMOULINS  
+O blind woman! They are quite right to say that contempt for danger is only ignorance of danger.
 
-— No, by God, nor elsewhere.
+THE CROWD  
+A little woman who hasn't got cold eyes.
 
-A WORKER. All the same, mademoiselle, it's not right for you to take the side of the exploiters against poor folk like us.
+— No, by Christ, nor cold anywhere else.
 
-THE MANIAC. Of course! A hoarder!
+A WORKMAN  
+All the same, mademoiselle, it is not right to set yourself against poor folk like us, with the exploiters.
 
-LA CONTAT. What! A hoarder!
+THE MANIAC  
+By God! A hoarder!
 
-THE MANIAC. Look at that wig!
+LA CONTAT  
+What! A hoarder!
 
-LA CONTAT. Well?
+THE MANIAC  
+Just look at that wig.
 
-THE MANIAC. That amount of powder! With the flour that passes over the nape of these idle women, there would be enough to feed all the poor of Paris.
+[p. 34] LA CONTAT  
+Well?
 
-LA CONTAT. If I were He who drew from seven small dried fish a meal for four thousand men, I would take pleasure in feeding the people with the dust of my hair. Lacking that power, I try to deceive their hunger by delighting their eyes.
+THE MANIAC  
+That quantity of powder! With the flour that passes over the napes of these idle women, one would have enough to feed all the poor of Paris.
 
-SECOND WORKER. Leave that maniac alone. But if you have a good heart, mademoiselle — and one can see it in your eyes — how can you defend the brigands who want us dead?
+LA CONTAT  
+If I were He who drew from seven little dried fishes the meal of four thousand men, I should take pleasure in feeding the people with the dust of my hair. For want of better, I try to beguile its hunger by gladdening its eyes.
 
-LA CONTAT. Your death, my poor friend! Who's talking about that?
+SECOND WORKMAN  
+Leave that maniac alone. But if you have a good heart, mademoiselle, — and that can be seen in your eyes, — how can you defend the brigands who want our death?
 
-A STUDENT. You don't know anything, then? Look, here's another letter from the Austrian's man, the marshal of the Jesuits, the old assassin, the donkey loaded with amulets, relics, and medals — de Broglie! Do you know what he writes?
+LA CONTAT  
+Your death, my poor friend! Who speaks of that?
 
-THE CROWD. Read! Read!
+A STUDENT  
+But do you know nothing, then? Here, this is a new letter from the Austrian woman's man, the marshal of the Jesuits, the old murderer, the ass laden with amulets, with relics, with medals, that de Broglie! Do you know what he writes?
 
-THE STUDENT. They've hatched a conspiracy. They want to break our Estates General, seize our deputies, throw them in prison, expel our Necker, sell Lorraine to the Emperor to get money and pay their troops, bombard Paris, crush the people. The plot is for tonight.
+[p. 35] THE CROWD  
+Read! Read!
 
-GONCHON. Have you heard? Have you had enough, or do you need still more to shake you? By my life! Are we going to let ourselves be slaughtered like pigs? Ah! In the name of God! — To arms! — Fortunately we have a protector ready, and he watches over us. Long live Orléans!
+THE STUDENT  
+They have made a conspiracy. They want to break our States General, carry off our deputies, throw them into prison, expel our Necker, sell Lorraine to the Emperor to have money and to pay their troops, bombard Paris, crush the people. The plot is for tonight.
 
-GONCHON'S MEN. Long live Orléans!
+GONCHON  
+Did you hear? Have you had enough, or do you need still more to rouse you? Mercy on my life! Are we going to let ourselves be slaughtered like pigs? Ah! in the name of God! Ah! in the name of God! — To arms! — Fortunately we have a protector all ready, and he is watching over us. Long live Orléans!
 
-THE CROWD. To arms! Let us march against them!
+GONCHON'S MEN  
+Long live Orléans!
 
-MARAT *(springing onto a chair; small, nervous, agitated, rising on tiptoe when he raises his voice)*. Stop! — Wretches, where are you running? Don't you see that the cutthroats are only waiting for an uprising of Paris to unleash their rage upon it? Don't listen to these treacherous counsels. They are wicked tricks to consummate your ruin. — Yes, you, who incite this people, who call yourself a patriot — who tells me you are not an agent of despotism, charged with provoking good citizens and delivering them to the hordes of Versailles? Who are you? Where do you come from? Who answers for you? I don't know you.
+THE CROWD  
+To arms! Let us march on them!
 
-GONCHON. I don't know you either.
+MARAT, *rising up suddenly on a chair; small, nervous, agitated, drawing himself up on the tips of his toes, when he swells his voice.*  
+Stop! — Wretches, where are you running? Do you not see that the slaughterers are waiting only for an [p. 36] uprising of Paris, to unleash their rage upon it? Do not listen to these perfidious counsels. They are villainous ruses to consummate your ruin. — Yes, you, you, who are stirring up this people, who claim to be a patriot, who tells me that you are not an agent of despotism, charged with provoking the good citizens, and with delivering them to the hordes of Versailles? Who are you? Where do you come from? Who answers for you? I do not know you, myself.
 
-MARAT. If you don't know me, it's because you're a scoundrel. I am known wherever there is misery and virtue. I spend my nights caring for the sick, my days watching over the people. My name is Marat.
+GONCHON  
+I do not know you either.
 
-GONCHON. I don't know you.
+MARAT  
+If you do not know me, it is because you are a villain. I am known everywhere where there is misery and virtue. I spend my nights tending the sick, my days watching over the people. My name is Marat.
 
-MARAT. If you don't know me, you will know me soon, traitor! — O credulous people, absurd people, open your eyes! Do you even know where you are? What! This is where you meet to dream and accomplish your liberty? But look, look! This is the lair of all the exploiters, all the idlers, swindling bankers, thieves, prostitutes, disguised informers, agents of the aristocracy!
+GONCHON  
+I do not know you.
 
-*Protests and howls from a part of the crowd, which cries: "Down with him!" shaking their fists.*
+MARAT  
+If you do not know me, you will know me soon, traitor! — O credulous people, absurd people, open your eyes, then! Do you so much as know where you are? What! It is here that you gather to dream of your freedom and accomplish it? But look, look! Here is the lair of all the exploiters, of all the idlers, of [p. 37] swindling bankers, of thieves, of prostitutes, of police spies in disguise, of the henchmen of the aristocracy!
 
-DESMOULINS. Bravo, Marat! Well struck!
+*Protests and howls from a part of the crowd, which shouts: Down with him! shaking its fists.*
 
-LA CONTAT. Who is this dirty little man with such beautiful eyes?
+DESMOULINS  
+Bravo, Marat! Well struck!
 
-DESMOULINS. A journalist-physician. Continue! *(She applauds.)*
+LA CONTAT  
+Who is that dirty little man who has such beautiful eyes?
 
-MARAT. What do I care for the clamor of these traitors, these accomplices of famine and servitude? They rob you of your remaining money with gambling, of your vigor with girls, of your good sense with brandy. — Fools! And you come put yourselves in their hands, bring them your secrets, deliver yourselves entirely! But behind every pillar, at every café corner, at your side, at your table, a spy listens to you, watches you, notes what you say, prepares your ruin. Flee this cesspool, you who wish to be free! Before engaging in the supreme combat, begin by taking stock of your forces. Where are your weapons? You have none. Forge pikes, manufacture muskets. — Where are your friends? You have none. Your neighbor deceives you. The one who shakes your hand may be betraying you. Yourselves — are you even sure of yourselves? You are at war with corruption, and you are corrupt. *(Jeers from the people.)* You protest? If the aristocracy offered you gold and feasting, dare you swear to me you would not all become aristocrats! You will not silence me. You will hear the truth. You are too accustomed to flatterers who court and betray you. You are vain, conceited, frivolous; you have neither strength, nor character, nor virtue. All your vigor is spent in speeches. You are soft, uncertain, without will; you tremble before the tip of a musket...
+DESMOULINS  
+A physician journalist.
 
-THE CROWD. Enough! Enough!
+ANOTHER PART OF THE CROWD  
+Go on! *It applauds.*
 
-MARAT. You cry "Enough!" And I cry it with you, I cry it louder than you. Enough of vices, enough of follies, enough of cowardice! Collect yourselves, watch yourselves, purify yourselves, re-temper your souls, gird your loins! — O my fellow citizens, I tell you your truths a bit harshly; but it is because I love you!
+MARAT  
+What do I care for the clamors of these traitors, these accomplices of famine and servitude? They rob you of what you have left of money with gaming, of vigor with whores, of good sense with brandy. — Idiots! and you come and put yourselves in their hands, bring them your secrets, deliver yourselves up entire! But behind every pillar, at every café corner, at your sides, at your table, a spy listens to you, observes you, notes what you say, prepares your ruin. Flee this sink, you who want to be free! Before engaging the supreme combat, begin by taking the count of your forces. Where [p. 38] are your arms? You have none. Forge pikes, make muskets. — Where are your friends? You have none. Your neighbor deceives you. He who gives you his hand is perhaps betraying you. You yourselves, are you sure of yourselves? You are at war with corruption, and you are corrupt. — *Hoots from the people.* You protest? If the aristocracy offered you gold and feasting, dare to swear to me that you would not all become aristocrats! You will not impose silence on me. You shall hear the truth. You are too much accustomed to the flatterers who court you and betray you. You are vain, conceited, frivolous; you have neither strength, nor character, nor virtue. All your vigor is spent in speeches. You are soft, uncertain, without will; you tremble before the end of a musket...
 
-LA CONTAT. Look! He's crying now.
+THE CROWD  
+Enough! Enough!
 
-MARAT. You are given opium. I pour acid into your wounds, and I shall pour it until you are fully restored to your rights and your duties, until you are free, until you are happy. Yes, in spite of your fickleness, you will be happy, you will be happy, or I shall be no more!
+MARAT  
+You shout: Enough! And I shout it with you, I shout it louder than you. Enough vices, enough follies, enough cowardice! Collect yourselves, watch yourselves, purify yourselves, temper your souls anew, gird up your loins! — O my fellow citizens, I tell you your truths a little harshly; but it is because I love you!
 
-*He finishes, his cheeks covered with tears, his voice broken by sobs.*
+[p. 39] LA CONTAT  
+Look! He is weeping now.
 
-LA CONTAT. His cheeks are streaming with tears. Oh, how droll he is!
+MARAT  
+They give you opium. As for me, I pour aqua fortis into your wounds, and I will pour it until you have fully entered again into your rights and into your duties, until you are free, until you are happy. Yes, in spite of your levity, you shall be happy, you shall be happy, or I shall be no more!
 
-THE PEOPLE *(half laughing, half cheering)*. There's a friend of the people! Long live Marat!
+*He finishes, his cheeks covered with tears, his voice broken by his sobs.*
 
-*They surround him, lift him up despite himself, place him on their shoulders, though he struggles, shaken with convulsive tremors, great tears running down his cheeks.*
+LA CONTAT  
+His cheeks are streaming with tears. Ah! how funny he is!
 
-HULIN *(noticing a little girl watching Marat with eyes full of tears)*. Hey, little one, what's the matter? You're crying too?
+THE PEOPLE, *half laughing, half acclaiming*  
+There is a friend of the people! Long live Marat!
 
-*The little girl pulls away abruptly without answering, and does not take her eyes from Marat, whom his carriers set down on the ground. She runs to him.*
+*They surround him, lift him up in spite of himself, put him on their shoulders, although he struggles, and they carry him about for a few steps, shaken by convulsive tremors, great tears running down his cheeks.*
 
-LITTLE JULIE *(to Marat, clasping her hands)*. Don't cry, don't cry!
+HULIN, *noticing a little girl who is looking at Marat with eyes full of tears*  
+Eh! little one, what is the matter? You are weeping too?
 
-MARAT *(looking at the little girl)*. What's the matter, little girl?
+*The little girl draws away abruptly, without answering, and does not turn her eyes from Marat, whom his bearers set down on the ground. She runs to him.*
 
-JULIE. Don't be unhappy, I beg you, I beg you! We'll be better, yes, I promise you, we won't be cowards anymore, we won't lie anymore, we'll be virtuous, I swear!
+[p. 40] LITTLE JULIE, *to Marat, clasping her hands*  
+Do not weep, do not weep!
 
-*The crowd laughs and watches. Hulin signals his neighbors to be silent, so as not to disturb the little one. Marat, who has sat down, abruptly changes expression as he listens. His face lights up. He looks at the child with great gentleness, takes her hands.*
+MARAT, *looking at the little girl*  
+What is the matter, little girl?
 
-MARAT. Why are you crying?
+JULIE  
+Do not be unhappy, I beg you, I beg you!... We will be better, yes, I promise you, we will not be cowardly any more, we will not lie any more, we will be virtuous, I swear to you!...
 
-JULIE. Because you are crying.
+*The crowd laughs and looks on. Hulin signs to his neighbors to keep silent, so as not to disturb the little girl. Marat, who has sat down, abruptly changes expression as he listens to her. His face lights up. He looks at the child with great gentleness, takes her hands.*
 
-MARAT. Do you know me?
+MARAT  
+Why are you weeping?
 
-JULIE. When I was ill, you took care of me.
+JULIE  
+Because you are weeping.
 
-MARAT *(gently draws her toward him, looks her in the eyes, pushes back her hair)*. Your name is Julie. Your mother is a laundress. You had the measles this winter. You were afraid. You cried in your bed that you didn't want to die. *(She turns her head away; he presses her to his chest, smiling.)* Don't be ashamed. — You understand me then? You're with me? Do you even know what I want?
+MARAT  
+Do you know me?
 
-JULIE. Yes, I want it too...
+JULIE  
+When I was ill, you took care of me.
 
-*The rest of her sentence is lost in a murmur.*
+[p. 41] MARAT, *draws her gently toward him, looks into her eyes, parts her hair*  
+Your name is Julie. Your mother is a laundress. You had the measles, this winter. You were afraid. You cried out in your bed that you did not want to die. *She turns her head away, he presses her against his breast, smiling.* Do not be ashamed. — You understand me, then, do you? You are with me? Do you so much as know what I want?
 
-MARAT. What do you want?
+JULIE  
+Yes, I want it too...
 
-JULIE *(raising her head and speaking with a conviction that brings smiles)*. Liberty.
+*The rest of her sentence is lost in a stammer.*
 
-MARAT. What for?
+MARAT  
+What do you want?
 
-JULIE. To give it away.
+JULIE, *raising her head and speaking with a conviction that makes people smile*  
+Liberty.
 
-MARAT. To whom?
+MARAT  
+To do what with it?
 
-JULIE. To the unhappy ones who are locked up.
+JULIE  
+To give it.
 
-MARAT. Where?
+MARAT  
+To whom?
 
-JULIE. Over there, in the great prison. The ones who are alone all their lives, who see no one anymore, whom everyone forgets.
+JULIE  
+To the unhappy people who are shut up.
 
-*The crowd has changed attitude. It listens, suddenly grown serious; some frown; they do not look at each other; their eyes are fixed on the ground, and they seem to talk to themselves.*
+MARAT  
+Where?
 
-MARAT *(surprised)*. How do you know that, little one?
+[p. 42] JULIE  
+Over there, in the big prison. The ones who are alone all their lives, who never see anyone any more, whom everybody forgets.
 
-JULIE. I know. I was told... I think about it often, at night.
+*The crowd has changed its attitude. — It listens, suddenly grown serious; some of them frown; they do not look at one another; they have their eyes fixed on the ground, and seem to be talking to themselves.*
 
-MARAT *(gently, stroking her head)*. You should sleep at night.
+MARAT, *surprised*  
+How do you know that, little one?
 
-JULIE *(after a silence of a few moments, seizing Marat's hand with vivacity)*. We will free them, won't we?
+JULIE  
+I know... Somebody told me... I often think of it, at night.
 
-MARAT. How?
+MARAT, *gently, stroking her head*  
+One must sleep, at night.
 
-JULIE. We just all have to go together.
+JULIE, *after a silence of a few moments, eagerly taking Marat's hand*  
+We shall set them free, shan't we?
 
-THE CROWD *(laughing)*. There you are! It's no more difficult than that!
+MARAT  
+How?
 
-*The little girl raises her eyes, suddenly sees the circle of curious faces surrounding and watching her. She is intimidated, and hides her face in one arm, leaning on Hulin's table.*
+JULIE  
+We have only to go there all together.
 
-LA CONTAT. Isn't she sweet!
+THE CROWD, *laughing*  
+There you are! It's no harder than that!
 
-MARAT *(looking at her)*. O holy virtue of childhood, pure spark of goodness, how your light soothes, how one's gaze relaxes in your innocent eyes! Ah! how dark the world would be without the eyes of children!
+*The little girl raises her eyes, suddenly sees the circle of curious heads that surround her and look at her. She is intimidated, and hides her face in one of her arms, leaning on Hulin's table.*
 
-*He goes solemnly to the child, takes the hand that hangs at her side, and kisses it.*
+[p. 43] LA CONTAT  
+Isn't she sweet!
 
-A WOMAN OF THE PEOPLE *(arriving)*. Julie! — What! You're here? What is she doing in the middle of all these people?
+MARAT, *looks at her*  
+O holy virtue of childhood, pure spark of goodness, how restful is your light, how our gaze is eased in your innocent gaze! Ah! how somber the world would be without the eyes of children!
 
-DESMOULINS. She was haranguing the crowd. *(Laughter.)*
+*He goes gravely toward the child, takes her hand, which hangs at her side, and kisses it.*
 
-THE MOTHER. My God! She, so timid! What came over her?
+A WOMAN OF THE PEOPLE, *arriving*  
+Julie! — What! you are here? — What is she doing in the midst of all these people?
 
-*She goes toward Julie; but as soon as she tries to touch the little girl, the child runs away without speaking, with a childlike wildness.*
+DESMOULINS  
+She was haranguing the crowd.
 
-THE CROWD *(laughing and clapping)*. Run, little worm!
+*Laughter.*
 
-*Great cries are heard from the back of the garden.*
+THE MOTHER  
+Good Lord! She, who is so timid! Whatever came over her?
 
-THE CROWD. Come! Come!
+*She goes toward Julie; but as soon as she tries to touch the little girl, the child runs away without speaking, with a childish shyness.*
 
-— What do you see?
+THE CROWD, *laughing and clapping their hands*  
+Run away, little worm!
+
+*Loud shouts are heard from the far end of the garden.*
+
+THE CROWD  
+Come along! Come along!
+
+— What is there to see?
 
 — They're bathing a countess!
 
-LA CONTAT. They're bathing a countess?
+[p. 44] LA CONTAT  
+They're bathing a countess?
 
-THE CROWD. She insulted the people; they're dipping her in the basin.
+THE CROWD  
+She insulted the people; they're dipping her in the basin.
 
-LA CONTAT *(on Desmoulins's arm, laughing)*. Let's run and see! God! How amusing!
+LA CONTAT, *on Desmoulins's arm, laughing*  
+Let us run, quick! Lord! how amusing it is!
 
-DESMOULINS. The finest show in Europe!
+DESMOULINS  
+The finest show in Europe!
 
-LA CONTAT. Impudent! — And the Comédie!
+LA CONTAT  
+Insolent man! — And what about the Comédie!
 
-*They go out laughing. The people run outside, shouting and laughing. Marat and Hulin remain alone in the foreground, one standing, the other seated at a café table. A dense crowd fills the entire back of the stage, some standing on chairs, all watching what is happening in the garden. Strollers continue to circulate beneath the galleries, at the second level.*
+*They go out laughing. The people run off, shouting and laughing. Marat and Hulin remain alone in the foreground, the one standing, the other seated at a café table. — A dense crowd fills the whole back of the stage, some standing on chairs, all watching what is happening in the garden. Strollers continue to pass to and fro under the galleries, in the middle distance.*
 
-MARAT *(shaking his fist at the crowd)*. Actors! It's not liberty they're after, it's comedy! On a day when all their lives are at stake, they think only of making a spectacle of one another. I've had enough of these people. Their uprisings are nothing but a tissue of buffooneries. I don't want to see them anymore. Ah! to live locked in a cellar, walled off from the noises outside, so that the baseness of the world no longer reaches me!
+MARAT, *shaking his fist at the crowd*  
+Play-actors! — It is not liberty they are seeking, it is comedy! On a day when the lives of them all are at stake, they think only of making a show of themselves for one another. I have had enough of this people. Its uprisings are nothing but a tissue of buffooneries. I do not want to see them any more. Ah! to live shut up [p. 45] in a cellar, walled off from the noises outside, so that the baseness of the world might no longer reach me!
 
 *He sits down, his head in his hands.*
 
-HULIN *(quietly seated, smoking, looking at Marat with a somewhat ironic composure)*. Come now, Monsieur Marat, don't be discouraged. Is it worth the trouble? They're big children playing. You know them as well as I. There's nothing serious in all this. Why take it so tragically?
+HULIN, *quietly seated, and smoking, looks at Marat with a somewhat ironic phlegm*  
+Come, Monsieur Marat, do not lose heart. Is it worth the trouble? They are big children playing. You know them as I do. There is nothing serious in all that. Why take it tragically?
 
-MARAT *(raising his head and fixing him with a hard look)*. Who are you?
+MARAT, *raising his head and staring at him harshly*  
+Who are you?
 
-HULIN. I'm from your country, from Neuchâtel in Switzerland. Don't you remember me? I know you well. I saw you as a child, in Boudry.
+HULIN  
+I am from your country, from Neuchâtel in Switzerland. You do not place me. But I know you well. I saw you when you were quite a child, at Boudry.
 
-MARAT. You're Hulin, Augustin Hulin?
+MARAT  
+You are Hulin, Augustin Hulin?
 
-HULIN. That's right.
+HULIN  
+You have it.
 
-MARAT. What are you doing here? You were a watchmaker in Geneva.
+MARAT  
+What are you doing here? You were a watchmaker in Geneva.
 
-HULIN. I was living quietly there. But I hadn't reckoned with my brother, a fellow who got mixed up in speculations, shady enterprises, where he pledged his name. Naturally, he saw fit to die afterward, leaving his wife and a three-year-old child without resources. I sold my shop to get them out of trouble; and I came to Paris, where I entered the service of the Marquis de Vintimille.
+HULIN  
+I had a quiet life, there. But I reckoned without my brother, a rascal, who threw himself into [p. 46] speculations, shady enterprises, to which he pledged his signature. Naturally, he then took it into his head to die, leaving his wife and a child of three without resources. I sold my shop to get them out of difficulty; and I came to Paris, where I entered the service of the Marquis de Vintimille.
 
-MARAT. I'm no longer surprised at your cowardly words. You're a servant.
+MARAT  
+I am no longer surprised at your cowardly words. You are a servant.
 
-HULIN. And what harm is there in that?
+HULIN  
+And what harm is there in that?
 
-MARAT. Aren't you ashamed to serve a man like yourself?
+MARAT  
+Are you not ashamed to serve a man like yourself?
 
-HULIN. There's no shame in that. We all serve, each in our own way. Are you not a physician, Monsieur Marat? You spend your days examining wounds, dressing them as best you can. You go to bed very late, you get up in the night at your patients' call. Is that not serving?
+HULIN  
+There is no shame in it. We all serve, each in our own way. Are you not a doctor, Monsieur Marat? You spend your days examining sores, dressing them as best you can. You go to bed very late, you get up in the night at the call of your patients. Is that not serving?
 
-MARAT. I don't serve a master; I serve humanity. But you, you've made yourself the valet of a corrupt man, a wretched aristocrat.
+MARAT  
+I do not serve a master, I serve humanity. But you, you have made yourself the valet of a corrupt man, a wretched aristocrat.
 
-HULIN. It's not because he's corrupt that he doesn't need service. You don't ask those you treat whether they're good or bad. They're men, that is to say poor devils like us. When they need a hand, you must give it to them without haggling. My master, like so many others, is atrophied by wealth. He can't manage for himself; he needs fifty arms to serve him. I have three times more strength than I need for myself; I don't know what to do with it. From time to time, I feel like smashing something to relieve myself. Since this fool needs my strength, I sell it to him. We're even. I do him good, and myself too.
+[p. 47] HULIN  
+It is not because he is corrupt that he has no need of service. You do not ask those you tend whether they are good or bad. They are men, that is to say poor devils like ourselves. When they need a helping hand, one must give it to them without haggling. My master, like so many others, is atrophied by wealth. He cannot suffice for himself; he must have fifty arms to serve him. I have three times more strength than I need for myself; I do not know what to use it for. From time to time, I feel like breaking something to relieve myself. Since this imbecile needs my strength, I sell it to him. We are quits. I do him good, and myself too.
 
-MARAT. You also sell your free soul, your conscience.
+MARAT  
+You also sell your free soul, your conscience.
 
-HULIN. Who's talking about that? I defy anyone whatsoever to take it from me.
+HULIN  
+Who speaks of that? I defy anyone at all to take it from me.
 
-MARAT. Yet you submit. You don't speak your mind.
+MARAT  
+Yet you submit. You do not say what you think.
 
-HULIN. What need have I to speak it? I know it. It's only for those who aren't sure of it that they need to shout it to the winds. I don't think for others; I think for myself.
+HULIN  
+What need have I to say it? I know it. Let those who are not sure of theirs shout it to the [p. 48] winds. It is not for others that I think, it is for myself.
 
-MARAT. Nothing in you is yours alone. You don't belong to yourself. You are bound to the world. You owe it your strength, your will, your intelligence — such as it is.
+MARAT  
+Nothing that is in you is yours. You do not belong to yourself. You are bound up with the world. You owe it your strength, your will, your intelligence, — however little of it you may have.
 
-HULIN. Will and intelligence are not a currency one gives. Work done for others is work badly done. I have made myself free. Let them do the same.
+HULIN  
+Will and intelligence are not a coin to be given away. The work one does for others is work badly done. I have made myself free. Let them do as I have done.
 
-MARAT. I recognize my odious compatriots. Because Nature gave them a six-foot frame and the muscles of a brute, they think they have the right to despise those who are weak and sick. And when, after working their fields and bringing in their harvests, they sit at their door, sucking for hours at a pipe whose disgusting smoke finishes lulling their dull conscience, they think their duty done, and say to the wretches who hold out their hand: "You have only to do as I do."
+MARAT  
+There indeed I recognize my odious compatriots. Because Nature has given them a stature of six feet and the muscles of a brute, they believe they have the right to despise those who are weak and sick. And when, after working their fields and bringing in their harvests, they sit down at their door, sucking for hours at a pipe whose disgusting smoke finishes lulling their dull conscience to sleep, they believe their duty done, and say to the unfortunates who hold out their hands to them: "You have only to do as I do."
 
-HULIN *(calmly)*. You know me perfectly. That is how I am. *(He laughs under his breath.)*
+HULIN, *quietly*  
+You know me wonderfully well. That is just how I am. — *He laughs in his beard.*
 
-HOCHE *(arriving. He is in the uniform of a corporal of the French Guards. He carries clothing on his arm. To Marat)*. Don't believe him, citizen. He slanders himself. He never sees a misfortune without lending a hand. Last week, he put himself at our head to free my comrades, the French Guards imprisoned at the Abbaye by the aristocrats.
+[p. 49] HOCHE, *arriving. He is in the uniform of a corporal of the French Guards. He is carrying clothes on his arm. — To Marat*  
+Do not believe him, citizen. He slanders himself. He never sees a misfortune without holding out his hand to it. The other week, he put himself at our head, to set free my comrades, the French Guards, imprisoned in the Abbaye by the aristocrats.
 
-HULIN *(without turning around, extends his hand over his shoulder)*. Is that you, Hoche? Who asked your opinion? That's rubbish. I was saying just now: my strength bothers me sometimes; so I break down a door, or demolish a wall. Of course! When I see a man drowning, I lend him my hand too: that's nothing one reasons about. But I don't go hunting for people who are drowning; nor especially do I throw them into the water first, like these revolutionaries, in order to save them afterward.
+HULIN, *without turning round, holds out his hand to him over his shoulder*  
+Is that you, Hoche? Who is asking your opinion? — That is all twaddle. I was saying so just now: my strength bothers me sometimes; then I break in a door, or I knock down a wall. Of course! when I see a man drowning, I hold out my hand to him too: one does not reason about that. But I do not lie in wait for people who are drowning; nor, above all, do I go and throw them into the water first, like these makers of revolutions, in order to save them afterward.
 
-MARAT. You're ashamed of the good you do. I hate braggarts of vice. *(He turns his back on him. To Hoche.)* And you, what are you carrying there, on your arm?
+MARAT  
+You are ashamed of the good you do. I hate those who boast of vice. — *He turns his back on him. — To Hoche.* And you, what are you carrying there, on your arm?
 
-HOCHE. Waistcoats I've embroidered, that I'm trying to sell.
+HOCHE  
+Waistcoats that I have embroidered, and that I am trying to sell.
 
-MARAT. Fine task for a soldier! You sew clothes?
+[p. 50] MARAT  
+A fine task for a soldier! You stitch clothes?
 
-HOCHE. That's always worth as much as ripping them apart.
+HOCHE  
+It is still worth as much as ripping men open.
 
-MARAT. You're not ashamed of stealing women's trade? — And that's what you busy yourself with! You think about your business, you count your profits, you pile up coins, when Paris is about to collapse in blood!
+MARAT  
+Do you not blush to steal their trade from women? — And that is what you busy yourself with! You think of your commerce, you reckon up your gains, you pile up your *écus*, when Paris is about to founder in blood!
 
-HOCHE *(calm and slightly disdainful)*. All right, we have time. Everything in its place.
+HOCHE, *calm and a little disdainful*  
+All right, we have time. Everything in its place.
 
-MARAT. Your heart is cold. Your pulse beats slowly. You're not a patriot. *(To Hulin.)* As for you, you're more guilty than a bad man. Your nature was sound, your instinct led you toward good, and it is willfully that you pervert them. — O Liberty! Here are your defenders. Indifferent to your dangers, they will do nothing to combat them. — Well, I, even if I stood alone, I will not abandon you. I will watch over this people. I will save it despite itself. *(He goes out.)*
+MARAT  
+Your heart is cold. Your pulse beats slowly. You are not a patriot. — *To Hulin.* As for you, you are guiltier than a bad man. Your nature was sound, your instinct inclined you to good, and it is deliberately that you pervert them. — O Liberty! these are your defenders. Indifferent to your dangers, they will do nothing to combat them. — Well then, I, I, though I should be left alone, I shall not abandon you. I shall watch over this people. I shall save it in spite of itself. — *He goes out.*
 
-HULIN *(without leaving his seat or his pipe, watches him go, laughing under his breath)*. A jolly fellow! He sees the world through rose-colored glasses. He's a doctor from my country. You can tell he's used to finishing people off. His trade wasn't enough for him anymore. To speed things up, he's taken it into his head to treat all of humanity.
+[p. 51] HULIN, *without leaving his place, or his pipe, watches him go, laughing up his sleeve*  
+A merry fellow! He sees the world through rose-colored glasses. — He is a doctor from my country. One can tell he is in the habit of dispatching people. His trade was no longer enough for him. In order to get through the work faster, he has taken it into his head to doctor humanity.
 
-HOCHE *(watching Marat go, with a mixture of pity and interest)*. An honest man. The sufferings of the world resound too loudly in him; they disturb his judgment. He is sick with virtue.
+HOCHE, *following Marat with his eyes, with a mixture of pity and interest*  
+An honest man. The sufferings of the world resound too loudly in him; they trouble his judgment. He is sick with virtue.
 
-HULIN. How do you know him?
+HULIN  
+How do you know him?
 
-HOCHE. I've read his books.
+HOCHE  
+I have read his books.
 
-HULIN. You have time to waste. Where did you find them?
+HULIN  
+You have time to waste. Where did you find them?
 
-HOCHE. I bought them with the proceeds from these waistcoats, which he reproached me for so bitterly.
+HOCHE  
+I bought them with the proceeds of these waistcoats, for which he reproached me so bitterly.
 
-HULIN *(looking at him)*. Let me see. What have you got there? You've been in a fight again?
+HULIN, *looking at him*  
+Let me see. What have you got there? you have been fighting again?
 
-HOCHE. Well, yes.
+[p. 52] HOCHE  
+Faith, yes.
 
-HULIN. Savage! Where did you get that?
+HULIN  
+Savage! — Where did you get that?
 
-HOCHE. Place Louis XV. I was passing through. The arrogance of those Germans, camped in my Paris, got on my nerves. I couldn't help going to laugh in their faces. They fell on me, a whole gang. The people rescued me. But I always managed to rough up one or two, for my part.
+HOCHE  
+Place Louis XV. I was passing. The arrogance of those Germans, encamped in my Paris, got on my nerves. I could not help going and laughing in their faces. They fell upon me, a whole band of them. The people got me clear. But I did salt one or two of them, all the same, for my share.
 
-HULIN. That's a fine escapade! It'll cost you dear.
+HULIN  
+There's a fine escapade! That will cost you dear.
 
-HOCHE. Bah! — Do me a favor, Hulin. Read me this letter.
+HOCHE  
+Bah! — Do me a service, Hulin. Read this letter for me.
 
-HULIN. A letter to whom?
+HULIN  
+A letter to whom?
 
-HOCHE. To the King.
+HOCHE  
+To the King.
 
-HULIN. To the King? You're writing to the King?
+HULIN  
+To the King? You are writing to the King, you?
 
-HOCHE. Why shouldn't I write to the King? He has eyes to read, I imagine, and a reason to understand. If I have good advice, why should I be forbidden from giving it, and he from following it?
+HOCHE  
+Why should I not write to the King? He has eyes to read with, I imagine, and a reason to understand with. [p. 53] He is a son of Adam like me. If I can give him a piece of good advice, why should I be forbidden to give it to him, and he to follow it?
 
-HULIN *(mocking)*. And what are you telling the King?
+HULIN, *bantering*  
+And what do you say to him, to the King?
 
-HOCHE. Here it is: I'm telling him to send away his troops, to come to Paris alone, and to make the Revolution himself.
+HOCHE  
+This: I tell him to send away his troops, to come to Paris, alone, and to make the Revolution himself.
 
-*Hulin laughs loudly.*
+*Hulin laughs noisily.*
 
-HOCHE *(smiling)*. I thank you for your opinion; your reasons are excellent, even contagious; but it isn't your opinion I'm asking for.
+HOCHE, *smiling*  
+I thank you for your opinion; your reasons are excellent, and even infectious; but it is not your opinion that I am asking you for.
 
-HULIN. What do you want, then?
+HULIN  
+What do you want, then?
 
-HOCHE *(embarrassed)*. It's the style, you see. The spelling... I'm not very sure of it. So...
+HOCHE, *embarrassed*  
+It is for the style, you see. The spelling... I am not very sure of it. So...
 
-HULIN. If you think he's going to read it!
+HULIN  
+If you think he is going to read you!
 
-HOCHE. No matter.
+HOCHE  
+No matter.
 
-HULIN. All right, I'll fix it up for you.
+HULIN  
+All right, I will put it in order for you.
 
-HOCHE. Ah, Hulin, how lucky you are to have had an education! As for me, no matter how hard I work now, I'll never make up the lost years.
+[p. 54] HOCHE  
+Ah! Hulin, how lucky you are to have had some schooling! As for me, however hard I work now, I shall never win back the lost years.
 
-HULIN. Naive! — And you're counting on this letter?
+HULIN  
+Simpleton! — And you are counting on this letter?
 
-HOCHE *(good-humoredly)*. To tell the truth, I'm not counting on it much. — And yet, it would be so easy for all these animals who govern Europe to be great cheaply, simply by applying to their government ordinary reason, common sense, and morality! Too bad for them! If they don't do it, it will be done without them.
+HOCHE, *good-humoredly*  
+To tell the truth, I am not counting on it much. — And yet, it would be so easy, for all these animals who govern Europe, to be great at small cost, simply by applying to their government ordinary reason, common sense, morality! So much the worse for them! If they do not do it, it will be done without them.
 
-HULIN. Instead of dreaming about reforming the world, you'd do better to find a way to get yourself out of trouble. You're going to be reported; you doubtless already have been. Do you know what awaits you, when you return to barracks?
+HULIN  
+Instead of dreaming of reforming the world, you would do better to look for some way of getting yourself out of trouble. You are going to be denounced, you no doubt are already. Do you know what awaits you, on your return to the barracks?
 
-HOCHE. Yes; but do you know what awaits the barracks when I return?
+HOCHE  
+Yes; but do you know what awaits the barracks, on my return?
 
-HULIN. What?
+HULIN  
+What?
 
-HOCHE. You'll see.
+HOCHE  
+You will see.
 
-HULIN. What are you planning now? Keep still for a bit. Don't you think there's enough disorder already?
+[p. 55] HULIN  
+What are you plotting now? Keep quiet for a while. You think there is not enough disorder already?
 
-HOCHE. When order is injustice, disorder is already the beginning of justice.
+HOCHE  
+When order is injustice, disorder is already a beginning of justice.
 
-HULIN. Justice! Justice is not asking things for what they cannot give. You can't remake the world, so you can only accept it. Why seek the impossible?
+HULIN  
+Justice! Justice is not asking of things what they cannot give. One does not remake the world, so there is nothing to do but accept it. Why want the impossible?
 
-HOCHE. My poor Hulin, do you even know all that is possible?
+HOCHE  
+My poor Hulin, do you even know all that is possible?
 
-HULIN. What do you mean?
+HULIN  
+What do you mean?
 
-HOCHE. Let this people merely do what it can do, and you'll see whether one can't remake the world.
+HOCHE  
+Let this people only do what it can do, and you will see whether one does not remake the world.
 
-HULIN. If you enjoy deluding yourself, I've nothing to say; keep your illusions.
+HULIN  
+If you like to dupe yourself, I have nothing to say, keep your illusions.
 
-HOCHE. Tear them away without fear; don't try to spare me. I detest self-deception, the cowardly idealism that puts a blindfold over its eyes so as not to see evil. I look at it, and it doesn't trouble me. I know as well as you this poor uncertain crowd that believes what it's told, that is the prey of its passions, that takes fright at a shadow, that forgets its own cause, and betrays its friends.
+[p. 56] HOCHE  
+Tear them away without fear, do not try to spare me. I detest lying to oneself, the cowardly idealism that puts a blindfold over its eyes so as not to see evil. I look at it, and it does not trouble me. I know as well as you do this poor crowd, so little to be relied on, which believes what it is told, which is the prey of its passions, which takes fright at a shadow, which forgets its own cause, and betrays its friends.
 
-HULIN. Well?
+HULIN  
+Well then?
 
-HOCHE. The flame too is capricious and trembles; a breath twists it, smoke envelops it. Yet it burns, and rises toward the sky.
+HOCHE  
+The flame too is capricious, and trembles; a breath twists it, the smoke envelops it. It burns nevertheless, and rises toward heaven.
 
-HULIN. Comparison is not proof. Look at this rabble of idlers, of chatterers, this meddlesome little lawyer, this big girl who loves nothing but to shout, these old boastful and timid children! Believe in the people — what a fine delusion! — Don't count on others: that is my rule in life. Do them service whenever you can, but expect nothing from them. — I have a good head and good fists. That is what I believe in: myself.
+HULIN  
+Comparison is not reason. Just look at this rabble of idlers, of chatterers, that muddle-headed little lawyer, that big girl who likes nothing but shouting, those old children, boastful and timorous!... Believe in the people! a fine dupery! — Do not count on others: that is my rule in life. Do them a service every time you can, but expect nothing from them. — I have a good head and good fists. That is what I believe in: in myself.
 
-HOCHE. You're a solid companion: but there is more strength, more good sense, even more moral sense in that obscure mass than in any one of us. We are nothing without the people. Haven't you ever felt its ferment in you? Where does this need for justice come from, these aspirations to the world's happiness, this emotion that gripped me as a child, that I didn't understand, when the news reached us of America rising against English barbarism, the intoxication that went to my head, a fortnight ago, when our deputies took the heroic oath never to part until they had made the world free?
+[p. 57] HOCHE  
+You are a stout companion; but there is more strength, more good sense, even more moral sense in this obscure mass than in any one of us. We are nothing without the people. Have you never felt its seething in you? Whence comes to me this need of justice, these aspirations to the happiness of the world, this emotion that gripped me, as a child, and that I did not understand, when there reached us the news of America risen against English barbarity, the intoxication that went to my head, a fortnight ago, when our deputies took the heroic oath not to separate until they had made the world free?
 
-HULIN. From you, of course.
+HULIN  
+From yourself, of course.
 
-HOCHE. You don't understand. It was a force a thousand times greater than mine, which burst my chest. It didn't come from me. It blew through me. And I've felt it too in other humble people, workers, soldiers like me. You're not of this people; you can't read in it. It doesn't know itself well. Poverty, ignorance, hunger, the worries it struggles against, leave it neither the time nor the strength to know itself. It sees; but it thinks it's dreaming, and its weary eyes cannot fix what it sees. It feels its strength rumbling; but it doubts it, the strength frightens it. What could it not do, if it knew? What will it not do, when it knows?
+HOCHE  
+You do not understand. It was a force that exceeded mine a thousand times, that made my breast burst. It did not come from me. It blew within me. And I have felt it too in other humble folk, workmen, soldiers like me. You are not of this people, you do not know how to read in it. It does not well know how itself. Poverty, ignorance, hunger, the cares against which it struggles, leave it neither the time nor the strength to know itself. [p. 58] It sees; but it believes that it is dreaming, and its weary eyes cannot fix what it sees. It feels its strength rumbling; but it doubts it, it is frightened by it. What could it not do, if it knew? What will it not do, when it knows?
 
-HULIN. And what common thought can drive this chaos?
+HULIN  
+And what common thought can lead this chaos?
 
-HOCHE. Necessity. A moment comes when all the taut forces converge on action. A single gesture suffices then to set worlds in motion.
+HOCHE  
+Necessity. A moment comes when all the straining forces issue in action. A gesture is then enough to hurl worlds headlong.
 
-HULIN *(clapping him on the shoulder)*. You're an ambitious man. You dream of ruling the people.
+HULIN, *claps him on the shoulder*  
+You are an ambitious man. You dream of dominating the people.
 
-HOCHE. Stupid colossus! That's a fine ambition! You think I have the soul of a corporal? *(He looks at his uniform.)*
+HOCHE  
+Stupid colossus! There's a fine ambition! Do you think I have the soul of a corporal? *He looks at his uniform.*
 
-HULIN. You turn up your nose? What's got into you? You look quite joyful today. Have you been promoted to sergeant?
+HULIN  
+You turn up your nose at it? What is the matter with you? You seem quite joyful today. Have you been promoted sergeant?
 
-HOCHE *(shrugs his shoulders)*. There's joy in the air.
+HOCHE, *shrugs his shoulders*  
+There is joy in the air.
 
-HULIN. You're not hard to please. Famine. Imminent massacre. Your people on the point of being crushed by brute force... You yourself, what will you do? You're the slave of your officers. You'll have to march against what you love, or be killed with it.
+HULIN  
+You are not hard to please. Famine. Massacre imminent. Your people on the point of being crushed [p. 59] by brute force... You yourself, what are you going to do? You are the slave of your superiors. You will have to march against what you love, or get yourself killed with it.
 
-HOCHE *(smiles)*. Good.
+HOCHE, *smiles*  
+It is well.
 
-HULIN. You find that good? Thunder hanging ready to crash down?
+HULIN  
+You think that is well? The thunder hanging; all ready to come crashing down?...
 
-HOCHE *(laughs, then)*. Yes.
+HOCHE, *laughs, then:*  
+Yes.
 
-HULIN *(looks at him)*. You believe in your star?
+HULIN, *looks at him*  
+You believe in your star?
 
-HOCHE *(shakes his head, laughing)*. My star? No, Hulin, I don't believe in it. Stars are made for the idle, for aristocrats. (1) Poor lads like me don't have one. — Don't you know how I've lived till now? I had suffering for my godmother. An orphan at birth, I never saw my mother. Without my old aunt, the vegetable seller, I'd have been raised in some hypocritical almshouse, or abandoned to my worst instincts. Thanks to her, I knew laborious poverty that tempers the soul. Thanks to her, I knew the steely energies and the silent virtues of this people you despise from a café table. Brave old woman, crushed with fatigue, not having, after a whole life of work, her bread assured for more than half a week, condemned until the last day to push her little cart, through wind or snow, with her gouty fingers, and the wheezing of her asthmatic chest, which forced her to stop constantly to catch her breath — and her good red laughing face — for with all that she was cheerful, Hulin. You can imagine how eager I was to find employment that would relieve her of me! I began my career as a stable boy. Were I to become a general, I would not have as much joy as the day I first earned my bread. Bah! It wasn't the worst time of my life. Even today, I don't think of my old stable without gratitude. I lived there some famous hours. It was there I read Rousseau. I had picked up in the gutter a stray volume, torn pages pulled from a book, dirty and ripped (I'll never part with them). One Sunday — my comrades had gone out — alone, lying on the straw, at the horses' feet, I read — no, it wasn't reading — I heard the voice of a demigod. Everything vanished. Over Versailles, the breath of Nature struck my face. Beyond those masters, Man appeared to me. And within myself, in my poverty and solitude, I saw my divine conscience, my eternal grandeur. I stopped, I could no longer read; I heard the pounding of my blood, rushing from my whole being and storming my heart at the call of that heroic music. A river flowed through my body. I rose, laughing and weeping at once. I cried out, I clasped the air with my arms, I embraced my horses; I would have embraced the world. — When I think, Hulin, that this man who brought us so much joy lived unhappy, poor, wandering, persecuted, betrayed by his friends, mocked by foolish irony, embittered by grief, and believing himself hated and rejected by all men... I feel almost ashamed, as if I were responsible for that shame... Ah! had I been there, to defend him against that rabble! — You see, it's in memory of him that I feel sympathy for poor Marat, despite his violence and aberrations. He suffers as Rousseau did, as all those suffer who love the ungrateful human race too much. — I myself am not always as calm as I appear; and when I laugh, it's sometimes at the moment I'm strangling the anger and doubts that growl within me. Locked for five years in the dreary trade into which I was thrown by the infamous trickery of recruiting sergeants, I make the best of it, because wherever one is, there is good to be done, and the means to make oneself great. But you can believe that it is not with an impassive heart that I endure the shame of this life, and the odious arbitrariness to which I am subject. — What can you do? After all I've seen, one ends by armoring oneself against evil. Just now, I've barely left the dungeon where a slanderer had me thrown. I stayed there three months, forgotten in the most horrible misery, rotting in filth. I would have died there, if I were capable of dying; for provident Nature has cemented my body so as to resist the cannonballs of Destiny. — It's been five years that I toil; I'm still a corporal, and I have no hope of escaping this dead end; for we're forbidden even the thought of rising one day. — There is my star, Hulin. No, life is hard on me; and it always will be, I feel it well. I am not one of those born with luck. No matter. I don't place my confidence in shooting stars. All my recourse is in myself. That suffices. Evil may rage upon me and around me; the victories of injustice, the crimes of force and wealth, the follies with which superstition stupefies the human mind, will not trouble me, for the light is here — *(he touches his chest)* — and in the hearts of my brothers, unhappy like me. Nothing will extinguish it; it ferments through formless matter, it organizes chaos. It conquers the world, and does not hurry, having eternity. I am not impatient. Victory is coming. — Look at the clouds. You're afraid of the storm? It is in the midst of tempests that heaven's fire bursts forth. Then thunder, roar! Burn the night, Truth!
+HOCHE, *shakes his head, laughing*  
+My star? no, Hulin, I do not believe in it. Stars, those are made for idlers, for aristocrats. (1) Poor lads like me do not have one. — Do you not know how I have lived up to now? I had suffering for a godmother. An orphan at birth, I never saw my mother. Without my old aunt, the vegetable seller, I should have been brought up in some hypocritical asylum, or given over to my bad instincts. Thanks to her, I knew the laborious poverty that tempers the soul. Thanks to her, I knew [p. 60] the energies of steel, and the silent virtues of this people, which you disdain from a café table. — Good old woman, crushed with fatigue, and not having, after a whole life of work, her bread assured for more than half a week, condemned to her last day to push her little barrow, through wind or snow, with her gouty fingers, and the whistling of her asthmatic chest, which obliged her to stop constantly to get her breath, — and her good face, red and laughing, — for with all that she was cheerful, Hulin. You may imagine whether I was in haste to find some employment that would relieve her of me! I began my career as a groom. If I were to become a general, I should not have as much joy as on the day when I was able to earn my bread for the first time. Bah! It was not the worst period of my life. Even today, I do not think of my old stable without gratitude. I lived some glorious hours there. It was there that I read Rousseau. I had picked up in the gutter an odd volume, some leaves torn from a volume, dirty and tattered (I shall never part with them). — One Sunday, — my comrades had gone out, — alone, lying on the straw, at the horses' feet, I read, — no, that is not reading, — I heard that voice of a demigod. Everything disappeared. Over Versailles, the breath of Nature struck me in the face. Beyond these masters, man appeared to me. And within [p. 61] myself, in my poverty and my solitude, I saw my divine conscience, my eternal greatness. I stopped, I could read no more; I heard the pounding of my blood, rushing from my whole being and assailing my heart, at the call of that heroic music. A river flowed through my body. I got up, laughing and weeping at once. I shouted, I clasped the air in my arms, I embraced my horses; I would have embraced the world. — When I think, Hulin, that this man who brought us so much joy lived unhappy, poor, wandering, persecuted, betrayed by his friends, scoffed at by foolish irony, embittered by grief, and believing himself hated and rejected by all men... I feel almost ashamed, as if I were responsible for that shame... Ah! why was I not there, to defend him against that rabble! — You see, it is in memory of him that I have some sympathy for that poor Marat, in spite of his violence and his aberrations. He suffers like him, like all those who love too much the ungrateful human species. — I myself am not always as calm as I look; and when I laugh, it is sometimes at the moment when I am strangling the anger and the doubts that growl within me. Shut up for five years in the dreary trade into which I was dropped by the infamous trickery of the recruiting sergeants, I do it as best I can, because, wherever one may be, there is good to be done, and the means of making oneself great. But you may believe [p. 62] that it is not with an impassive heart that I undergo the shames of this life, and the odious arbitrary power to which I am given over. — What would you have? After all that I have seen, one ends by armoring oneself against evil. At this moment, I am barely out of the dungeon into which I was thrown by the calumny of an informer. I stayed there three months, forgotten in the most horrible misery, rotting on filth. I should have died there, if I were capable of dying; for provident Nature cemented my body in such a way as to withstand the cannonballs of Destiny. — For five years now I have been toiling; I am still a corporal, and I have no hope of getting out of this blind alley; for we are forbidden even the thought of rising one day. — That is my star, Hulin. No, life is hard on me; and it will always be so, I feel it well. I am not one of those who are born with luck. No matter. I do not put my trust in shooting stars. My whole recourse is in myself. That is enough. Evil may be let loose upon me and around me; the victories of injustice, the crimes of force and of wealth, the follies with which superstition stupefies the human mind, will not trouble me, for the light is there, — *He points to his breast,* and in the hearts of my brothers, unhappy like me. Nothing will put it out; it ferments through formless matter, it organizes chaos. It conquers the world, and does not hurry, having eternity. I am not impatient. Victory is coming. — [p. 63] Look at the clouds. Are you afraid of the storm? It is in the midst of tempests that the fire of heaven bursts forth. Rumble then, thunder! Burn the night, Truth!
 
-*(1) The narrative that follows is almost entirely cut in performance.*
+[footnote: (1) *The narrative which follows is almost entirely cut for performance.*]
 
-HULIN. I don't fear the storm. Everything I've told you, comrade, doesn't make me more timid. I don't care about success, and I'm not afraid for my skin. But I can't see a thing. If you have better eyes, show me the way. Wherever there are punches to be given, you can be sure I'll give them fairly and well. Lead me. What must we do?
+HULIN  
+I do not fear the storm. All that I have told you, comrade, does not make me any more timid. I do not care about success, and I am not afraid for my skin. But I can't see a thing. If you have better eyes, show me the way. Wherever there are blows to be struck, you can be sure that I shall strike them straight and well. Lead me. What must be done?
 
-HOCHE. No plan in advance. Watch the event; and when it comes, seize its mane, and mount its back. — In the meantime, do what we're doing. Let's sell our waistcoats.
+HOCHE  
+No plan in advance. Watch for the event; and when it is there, seize its mane, and climb on its back. — In the meantime, do what one is doing. — Let us sell our waistcoats.
 
-*The crowd floods back onto the stage, announcing itself with laughter and cries. A boy of five or six is carried on the shoulders of a tall devil of a porter. La Contat, Desmoulins, and the crowd follow them, laughing.*
+*The crowd bursts onto the stage again, announcing itself with laughter and shouts. A little boy of five or six is carried on the shoulders of a great strapping porter. La Contat, Desmoulins, and the crowd, follow them laughing.*
 
-THE CHILD *(crying out in a shrill voice)*. Down with the aristos, aristocrocs, aristocranks, aristojugs, the aristocrossed!
+THE CHILD, *crying in a shrill voice*  
+Down with the aristos, aristocrooks, aristocraniums, aristocrocks, the aristocrushed!
 
-HULIN. What are they playing at now? — Ah! it's their great pastime. They're trying the aristocrats.
+HULIN  
+What are they playing at now? — Ah! it is their great pastime. They are judging the aristocrats.
 
-THE PORTER. Attention, the voice of the People! To what do we condemn — hey there! monsieur! don't you hear me, Leonidas? — To what do we condemn d'Artois?
+[p. 64] THE PORTER  
+Attention, the voice of the People! To what do we condemn... Hey there! monsieur! don't you hear me, Léonidas?... To what do we condemn d'Artois?
 
-THE CHILD *(in his piping voice)*. To the pillory!
+THE CHILD, *in his piping voice*  
+To the pillory!
 
-THE PORTER. And the Polignac?
+THE PORTER  
+And la Polignac?
 
-THE CHILD. To a spanking!
+THE CHILD  
+To a spanking!
 
-THE PORTER. And Condé?
+THE PORTER  
+And Condé?
 
-THE CHILD. To the gallows!
+THE CHILD  
+To the gallows!
 
-THE PORTER. And the Queen?
+THE PORTER  
+And the Queen?
 
-THE CHILD. To the brothel!
+THE CHILD  
+To the brothel!
 
-*The crowd bursts out laughing and cheers the child, who repeats louder still, in his piercing voice — quite puffed up with his success. The porter continues on his way with him.*
+*The crowd bursts out laughing and cheers the little one, who repeats it louder, in his piercing voice, — all puffed up with his success. The porter continues on his way with him.*
 
-LA CONTAT. Oh, the darling! He's good enough to eat!
+LA CONTAT  
+Ah! the darling! He is good enough to eat!
 
-DESMOULINS. Let's nibble the brat! Bravo, terror of the aristos! — Gentlemen, young Leonidas has forgotten one of our friends, M. de Vintimille, Marquis de Castelnau.
+[p. 65] DESMOULINS  
+Let us eat the brat! Bravo, the terror of the aristos! — Gentlemen, young Léonidas has forgotten one of our friends, M. de Vintimille, marquis de Castelnau.
 
-HULIN *(to Hoche)*. Listen, that's my employer they're talking about.
+HULIN, *to Hoche*  
+Listen, it is my master they are talking about.
 
-DESMOULINS. We owe him something. The marshal has just named him to the guard of the Bastille, with M. de Launey; and he's pledged that within two days, we'll come begging for mercy, barefoot and with ropes around our necks. I propose that one of us make a gift of his rope to this friend of the people.
+DESMOULINS  
+We certainly owe him something. The marshal has just appointed him to the guard of the Bastille, with M. de Launey; and he has pledged that in less than two days, we should come to beg for mercy, barefoot and with the rope around our necks. I propose that one of us make a gift of his rope to this friend of the people.
 
-THE CROWD. Burn him! — He lives near here. — Burn his house, his furniture, his wife, his children!
+THE CROWD  
+Let him be burned! — He lives near here. — Let us burn his house, his furniture, his wife, his children!
 
-VINTIMILLE *(appearing in the middle of the crowd, cold and ironic)*. Gentlemen.
+VINTIMILLE, *appearing in the midst of the crowd, cold and ironic*  
+Gentlemen...
 
-LA CONTAT. Oh my God!
+LA CONTAT  
+Ah! my God!
 
-HULIN. Hoche! — *(He seizes Hoche by the arm.)*
+HULIN  
+Hoche! — *He seizes Hoche by the arm.*
 
-HOCHE. What's the matter?
+HOCHE  
+What is the matter with you?
 
-HULIN. It's him.
+[p. 66] HULIN  
+It is he.
 
-HOCHE. Who?
+HOCHE  
+Who?
 
-HULIN. Vintimille.
+HULIN  
+Vintimille.
 
-HOCHE. Vintimille?
+HOCHE  
+Vintimille?
 
 *Hulin nods yes.*
 
-VINTIMILLE. Gentlemen, M. de Vintimille's upholsterer requests the floor.
+VINTIMILLE  
+Gentlemen, M. de Vintimille's upholsterer asks for the floor.
 
-THE CROWD. The floor to the upholsterer!
+THE CROWD  
+The floor to the upholsterer!
 
-VINTIMILLE. Gentlemen, you are quite right to want to burn this wicked aristocrat, who laughs at you, who despises the people, and who goes about saying that dogs must be whipped when they show their teeth. Burn, gentlemen, burn, spare him nothing. But, if you please, may the outbursts of so just a fury not turn against yourselves, and take care not to confound in one destruction your property and his. And first of all, gentlemen, is it just to ruin at once M. de Vintimille and those who ruin him — I mean his creditors? Allow me to beg mercy, at least for the furniture that belongs to me, and for which this miser has never paid me a thing.
+VINTIMILLE  
+Gentlemen, you are quite right to want to burn this wicked aristocrat, who laughs at you, who despises the people, and who goes about repeating that dogs must be whipped, when they show their teeth. Burn, gentlemen, burn, spare him nothing. But, if you please, let not the sparks of so just a fury turn back against yourselves, and take care not to confound in one same destruction your property and his. And first of all, gentlemen, is it just to ruin at once M. de Vintimille and those who are ruining him, I mean [p. 67] his creditors. Allow me to ask for mercy, at least for the furniture which is mine, and for which that skinflint has never paid me anything.
 
-THE CROWD. Yes, yes, take back your furniture!
+THE CROWD  
+Yes, yes, take back your furniture!
 
-VINTIMILLE. The success of my petition emboldens me, gentlemen, to present a second one for the architect of the mansion. No more than I has he managed to see the color of M. de Vintimille's money; and he begs you to consider that you would do him a very serious injury by burning a building that is the guarantee of his debt.
+VINTIMILLE  
+The success of my request encourages me, gentlemen, to present to you a second one on behalf of the architect of the house. No more than I has he succeeded in seeing the color of M. de Vintimille's money; and he begs you to consider that you would do him a very sensible injury, by burning a building which is the security for his debt.
 
-THE CROWD. All right then, pass on the mansion.
+THE CROWD  
+We'll let the house pass too.
 
-VINTIMILLE. As for his wife, gentlemen — why burn what belongs to you? His wife is public property. The king, the court, the city, the clergy, the commoners, have often appreciated her great qualities. A liberal and truly philosophical spirit, she recognizes no privileges; the three orders are equal before her; she realizes in herself the union of the nation. Let us honor so rare a virtue. Gentlemen, mercy for Madame.
+VINTIMILLE  
+As for his wife, gentlemen, — why burn what belongs to you? His wife is the public's. The king, the court, the city, the clergy, the commoners, have often appreciated her great qualities. A liberal and truly philosophical mind, she recognizes no privileges; the three orders are equal before her; she achieves in herself the union of the nation. Let us honor so rare a virtue. Gentlemen, mercy for Madame.
 
-DESMOULINS. Mercy for Our Lady!
+[p. 68] DESMOULINS  
+Mercy for Our Lady!
 
-THE CROWD *(laughing)*. Yes, yes, mercy for the wife!
+THE CROWD, *laughing*  
+Yes, yes, mercy for the wife!
 
-VINTIMILLE. Lastly, gentlemen. I abuse your patience.
+VINTIMILLE  
+Finally... Gentlemen, I am imposing on you...
 
-THE CROWD. No! No!
+THE CROWD  
+No! no!...
 
-VINTIMILLE. Lastly, would you not shudder, gentlemen, in consigning M. de Vintimille's children to the pyre, to compete with our ordinary tragedians, and to be infanticides without knowing it?
+VINTIMILLE  
+Finally, would you not shudder, gentlemen, in delivering to the stake the children of M. de Vintimille, at competing with our ordinary tragedians, and at being infanticides without knowing it?
 
-THE CROWD *(convulsed with laughter)*. Ha! Ha! Long live the bastards!
+THE CROWD, *doubled up with laughter*  
+Ha! Ha! Long live the bastards!
 
-VINTIMILLE *(changing tone at the end of his speech)*. As for him, gentlemen, hang him, carve him, burn him; and I even encourage you to do so; for if you don't burn him, it is he who will burn you.
+VINTIMILLE, *changing his tone at the end of his speech*  
+As for him, gentlemen, hang him, hack him, burn him; — and I even urge you to it; for if you do not burn him, it is he who will burn you.
 
-*He steps down from his chair and disappears into the crowd, which laughs, shouts, and cheers him.*
+*He gets down from his chair, and disappears into the crowd, which laughs, shouts, and cheers him.*
 
-LA CONTAT *(goes quickly to Vintimille)*. Leave at once! They might recognize you.
+LA CONTAT, *goes quickly to Vintimille*  
+Leave quickly! They may recognize you.
 
-VINTIMILLE. Contat, you were there? What are you doing in such company?
+[p. 69] VINTIMILLE  
+Why, Contat, you were there? What are you doing in such dirty company?
 
-LA CONTAT. One should not mock the dogs until one is out of the village.
+LA CONTAT  
+One must not mock the dogs, until one is out of the village.
 
-VINTIMILLE. Pah! Every dog that barks doesn't bite... Come.
+VINTIMILLE  
+Pooh! not every dog that barks bites... Come.
 
-LA CONTAT. Not now, later.
+LA CONTAT  
+Not now, later.
 
-VINTIMILLE. Rendezvous at the Bastille.
+VINTIMILLE  
+Meet me at the Bastille.
 
-LA CONTAT. At the Bastille, agreed.
+LA CONTAT  
+At the Bastille, so be it.
 
 *He goes out.*
 
-HOCHE. And that was really him? You're sure?
+HOCHE  
+And it is really he, truly? You are sure?
 
-HULIN. Of course!
+HULIN  
+Of course!
 
-HOCHE. The scoundrel! What effrontery!
+HOCHE  
+The scoundrel! what effrontery!
 
-HULIN. A mixture of courage and ignominy.
+[p. 70] HULIN  
+A mixture of courage and ignominy.
 
-HOCHE. That's often seen among our leaders.
+HOCHE  
+That is often seen in our chiefs.
 
-HULIN. That one made his fortune by marrying one of the old king's mistresses; and the same man did wonders at Krefeld and Rossbach.
+HULIN  
+That one made his fortune by marrying one of the old king's whores; and the same man performed feats of prowess at Crefeld and at Rosbach.
 
-HOCHE. We'll meet him again soon.
+HOCHE  
+We shall meet him again soon.
 
-AN OLD MARKET WOMAN. My children, why do you always talk of burning and hanging and sacking everything? What good will that do you? I know perfectly well you won't do any of it. But then, why say it? Do you think your soup will be any better for cooking a few aristocrats in it? They'll go away with their money, and we'll be still more wretched than before. — You see, you have to accept things as they are, and not believe the liars who claim you can change them with shouts. Shall I tell you? We're wasting our time here. Nothing will happen. Nothing can happen. They threaten you with famine, with war, with the whole Apocalypse. All that is newspaper inventions, provocateurs' tricks. There's a misunderstanding with the King. But it will be straightened out, if we each go quietly about our business. We have a good King; he has promised to keep our good Monsieur Necker for us, who will give us a good Constitution. Why not believe it? Isn't that just plain good sense? Why do you want good sense not to be right? I believe in it; I was as much a gawker as you; I've wasted four hours here; I'm off to sell my turnips.
+AN OLD MARKET WOMAN  
+My children, why is it that you are always talking of burning, and of hanging, and of wrecking everything? How far will that get you? I know very well that you will do nothing of the sort. But then, why say it? Do you believe it will make your soup any better, to cook a few aristocrats in it? They will go off with their money, and we shall be still more wretched than before. — You see, one must accept things as they are, and not believe the liars who claim that one can change them with shouting. Do you want me to tell you? We are wasting our time here. Nothing will happen. Nothing can happen. They [p. 71] threaten you with famine, with war, with the whole Apocalypse. All that, it is the invention of newspapers that have nothing to say, of agents provocateurs. There is a misunderstanding with the king. But that will be settled, if we each go quietly about our work. We have a good king; he has promised us to keep for us our good Monsieur Necker, who will give us a good Constitution. Why not believe in it? Is it not good sense itself? Why do you want it not to be good sense that is right? As for me, I believe in it; I have been as much of a gawker as you; I have lost four hours here; I'm off to sell my turnips.
 
-THE CROWD *(murmur of approval)*. She's right. — You're right, mother. Let's go home.
+THE CROWD, *approving murmur*  
+She is right. — You are right, mother. Let us go off home.
 
-HULIN. What do you say to that?
+HULIN  
+What do you say to that?
 
-HOCHE *(smiling)*. She reminds me of my old aunt. She always talked of patience, just when she was about to box my ears.
+HOCHE, *smiling*  
+She reminds me of my old aunt. She always talked of patience, at the moment when she was about to box my ears.
 
-HULIN. What she says seems very reasonable to me.
+HULIN  
+What she says seems to me most reasonable.
 
-HOCHE. I'd like nothing better than to believe it; I find it so natural that reason should prevail that, if I listened to myself, I'd leave it to my enemies themselves to make it triumph. But I've been disillusioned too often by experience; I open my eyes, and I see Gonchon and his agents, hurrying to close their shops. They do nothing without a motive. I greatly fear that this sudden calm is only the lull before the storm, and the crisis of the ill. No one really believes it. They've all stayed, even the old woman. They try to delude themselves; but they can't. They have the fever. Listen to the noise of the crowd. It's no longer shouting; it's whispering. A tree's shiver. The little wind before the rain... *(He seizes Hulin's hand.)* And listen!... Attention! Hulin... Here it is! Here it is!...
+[p. 72] HOCHE  
+I should ask nothing better than to believe in it; I find it so natural that reason should prevail, that, if I listened to myself, I should rely on my very enemies to make it triumph. But I have been too many times disabused by experience; I open my eyes, and I see Gonchon and his clerks, who are hastening to close their shops. They do nothing without a motive. I greatly fear that this sudden calming is only the lull which precedes storms, and the crises of the sick. Nobody believes in it at bottom. They have all stayed, even the old woman. They try to delude themselves; but they cannot. They have the fever. Listen to that sound of the crowd. It no longer shouts, it whispers... A quivering of a tree... The little wind before the rain... — *He seizes Hulin's hand.* And look!... Attention! Hulin... Here it is! Here it is!...
 
-*A great confused clamor rises from the back of the garden, and approaches with the speed and brilliance of thunder. All rise and look.*
+*A great confused clamor rises from the far end of the garden, and comes rushing with the speed and the crash of thunder. All rise and look.*
 
-A MAN *(out of breath, hatless, his clothes in disorder, rushes onto the stage, crying out in a terrified voice)*. Necker is exiled!
+A MAN, *out of breath, hatless, his clothes in disorder, rushes onto the stage, crying in a terrified voice*  
+Necker is exiled!
 
-THE CROWD *(seizing him, rushing at the man)*. What? What? Necker! It can't be true!
+THE CROWD, *struck, rushing upon the man*  
+What? what?... Necker!... It is not true!
 
-THE MAN *(crying out)*. Necker is banished! — He's gone, gone!
+THE MAN, *shouting*  
+Necker is banished! — He is gone, gone!
 
-THE CROWD *(howling)*. Kill him! — He's an agent of Versailles!
+[p. 73] THE CROWD, *howls*  
+Death to him! — He is an agent of Versailles! Death to him!
 
-THE MAN *(terrified, struggling)*. What are you doing? — But you haven't understood! — I'm telling you that Necker—
+THE MAN, *terror-stricken, struggling*  
+What are you doing? — But you have not understood! — I tell you that Necker...
 
-THE CROWD. Into the basin with the spy! Drown him!
+THE CROWD  
+Into the basin with the informer! Drown him!
 
-THE MAN *(screaming)*. Help!
+THE MAN, *howling*  
+Help!
 
-HOCHE. Let's save him, Hulin!
+HOCHE  
+Let us save him, Hulin!
 
-HULIN. You'd have to knock out twenty to save one.
+HULIN  
+One would have to knock down twenty of them, to save one.
 
-*They try in vain to force a passage through the crowd, which shouts and carries the wretch away. Robespierre appears on a table and signals that he wishes to speak. Hoche, Hulin, Desmoulins, and a few others notice him.*
+*They try in vain to clear a way through the crowd, which shouts, and carries off the unfortunate man. — Robespierre rises up on a table, and signals that he wishes to speak. — Hoche, Hulin, Desmoulins and a few others notice him.*
 
-HOCHE. That small, thin man trying to speak.
+HOCHE  
+That little cramped man, who is trying to speak...
 
-DESMOULINS. It's Robespierre, the deputy from Arras.
+DESMOULINS  
+It is Robespierre, the deputy from Arras.
 
-HOCHE. Shout, Hulin! Make them be quiet!
+HOCHE  
+Shout, Hulin! make them be quiet!
 
-HULIN. Listen! Listen to citizen Robespierre!
+[p. 74] HULIN  
+Listen! Listen to citizen Robespierre!
 
-*Robespierre trembles at first; he cannot be heard amid the noise; people cry: "Louder!"*
+*Robespierre trembles at first; he is not heard in the midst of the noise; there are cries of: louder!*
 
-DESMOULINS. Speak, Robespierre.
+DESMOULINS  
+Speak, Robespierre.
 
-HULIN. Don't be afraid.
+HULIN  
+Don't be afraid.
 
-*Robespierre looks at him with a timid and contemptuous smile.*
+*Robespierre looks at him with a timid and scornful smile.*
 
-DESMOULINS. He's not used to speaking.
+DESMOULINS  
+He is not used to speaking.
 
-HOCHE. Silence, comrades!
+HOCHE  
+Be silent, comrades!
 
-ROBESPIERRE *(constraining himself to calm)*. Citizens, I am a deputy of the Third Estate. I come from Versailles. This man speaks true. Necker is dismissed. Power is in the hands of the nation's enemies. De Broglie, Breteuil, Foulon: Carnage, Theft, and Famine are ministers today. It is war. I have come to shut myself in with you, to share your fate.
+ROBESPIERRE, *forces himself to be calm*  
+Citizens, I am a deputy of the Third Estate. I come from Versailles. This man speaks the truth. Necker is dismissed. Power is in the hands of the enemies of the nation. De Broglie, Breteuil, Foulon: Carnage, Theft, Famine, are ministers today. It is war. I come to shut myself in with you, to share your fate.
 
-THE PEOPLE *(terrified)*. We are lost!
+THE PEOPLE, *terror-stricken*  
+We are lost!
 
-DESMOULINS. What must we do?
+[p. 75] DESMOULINS  
+What must be done?
 
-ROBESPIERRE. Let us know how to die.
+ROBESPIERRE  
+Let us know how to die.
 
-HOCHE *(shrugging his shoulders)*. Lawyer!
+HOCHE, *shrugging his shoulders*  
+Lawyer!
 
-HULIN. Speak to them, citizen deputy.
+HULIN  
+Speak to them, citizen deputy.
 
-ROBESPIERRE. What use are speeches? Let each one question his conscience.
+ROBESPIERRE  
+What is the use of speeches? Let each man question his conscience.
 
-HOCHE. They're panicking. If we don't make them act on the spot, they're lost.
+HOCHE  
+They are panicking. If they are not made to act at once, they are lost.
 
-*Robespierre takes from his pocket handwritten sheets and printer's proofs.*
+*Robespierre takes from his pocket some handwritten sheets, and some printer's proofs.*
 
-HULIN. What's he going to read? — Leave your papers alone! — As if the least generous word didn't have a thousand times more power than all your paperwork!
+HULIN  
+What is he going to read? — Leave your writings alone! — As if the least generous word had not a thousand times more power than all your old papers!
 
-ROBESPIERRE *(indifferent to what Hulin says, unfolds the papers and reads in his cold, weak, incisive voice)*. "Declaration of Rights."
+ROBESPIERRE, *indifferent to what Hulin says, unfolds the papers, and reads in his cold, weak, and cutting voice:*  
+"Declaration of Rights."
 
-HOCHE. Listen!
+[p. 76] HOCHE  
+Listen!
 
-ROBESPIERRE. "Declaration of Rights, proposed in yesterday's session, Saturday, July eleventh, to the National Assembly.
+ROBESPIERRE  
+"Declaration of Rights, proposed in the session of yesterday, Saturday, July eleventh, at the National Assembly:
 
 "The National Assembly proclaims in the face of the Universe, and under the eyes of the Supreme Being, the following rights of man and of the citizen:
 
-"Nature has made men free and equal..."
+"Nature has made men free and equal...
 
-*A thunder of applause covers the end of the sentence.*
+*Thunder of applause which covers the end of the sentence.*
 
-"Every man is born with inalienable and imprescriptible rights: the liberty of his thoughts, the care of his honor and his life, the entire ownership of his person, the pursuit of happiness, and resistance to oppression."
+"Every man is born with inalienable and imprescriptible rights: the liberty of his thoughts, the care of his honor and of his life, the entire ownership of his person, the pursuit of happiness, and resistance to oppression."
 
-*The cheers redouble.*
+*The acclamations redouble.*
 
-HOCHE *(drawing his saber)*. Resistance to oppression!
+HOCHE, *drawing his saber*  
+Resistance to oppression!
 
 *He is imitated; in an instant, the crowd bristles with weapons.*
 
-ROBESPIERRE. "There is oppression against the social body when a single one of its members is oppressed. There is oppression against each member when the social body is oppressed."
+ROBESPIERRE  
+"There is oppression against the social body, when a single one of its members is oppressed. — There is oppression against each member, when the social body is oppressed."
 
-GONCHON *(to his men)*. Are they going to go on like this much longer? We have to get these people away from here. If the army comes, let them go get themselves killed elsewhere. *(He speaks in a low voice to his men.)*
+[p. 77] GONCHON  
+Are they going to go on for long? — They must be got away from here. If the army comes, let them go and get themselves killed elsewhere. — *He speaks low to his men.*
 
-ROBESPIERRE. "The nation is sovereign."
+ROBESPIERRE  
+"The nation is sovereign..."
 
-*A voice is heard crying. The crowd trembles and listens distractedly.*
+*A voice is heard crying out. — The crowd shudders and listens distractedly.*
 
-HOCHE. The stroke of the helm, Hulin! Here is the tempest!
+HOCHE  
+Hard on the helm, Hulin! Here is the tempest!
 
-A VOICE *(terrified, crying)*. They're coming! They're coming! The cavalry!
+A VOICE, *terrified, crying*  
+They are coming! they are coming! the cavalry!
 
-ONE OF GONCHON'S MEN *(in a shrill voice)*. Every man for himself!
+ONE OF GONCHON'S MEN, *in a shrill voice*  
+Every man for himself!
 
-*A moment of jostling and cries.*
+*A moment of jostling and shouting.*
 
-HULIN *(leaping on the man who is shouting, and dealing him a blow to the head that silences him, suffocated)*. A thousand Gods! — Continue!
+HULIN, *leaping on the man who is shouting, and dealing him a blow of the fist on the head which silences him, choking*  
+By a thousand Gods! — Go on!
 
-*Robespierre tries to continue; but his voice chokes and is lost amid the tumult of the crowd. Hoche leaps onto the table next to Robespierre, whom he towers over with his great height, snatches the paper from him, and reads in an ardent and triumphant voice whose accents immediately stir the crowd.*
+*Robespierre tries to go on; but his voice is strangled, and is lost, in the midst of the tumult of the crowd.*
 
-HOCHE. "The nation is sovereign; the government is its work.
+*Hoche springs onto the table beside Robespierre, over whom he towers with his great height, snatches the paper from him, and reads, in an ardent and triumphant voice, whose accents at once stir the crowd.*
 
-"When the government violates the rights of the nation, the insurrection of the nation is the most sacred of duties.
+[p. 78] HOCHE  
+"The nation is sovereign, the government is its work...
 
-"Those who make war upon a people to halt the progress of liberty must be pursued by all, not as ordinary enemies, but as slaves in revolt against the Sovereign of the earth, which is the Human Race."
+"When the government violates the rights of the nation, the insurrection of the nation is the most sacred of duties...
 
-*Amid the cheers, Desmoulins, his hair in the wind, his eyes exalted, mounts the table from which Hoche descends.*
+"Those who make war on a people to arrest the progress of liberty, must be pursued by all, not as ordinary enemies, but as slaves in revolt against the Sovereign of the earth, which is the Human Race."
 
-DESMOULINS. Liberty! Liberty! She soars above our heads. She bears me away in her sacred tempest. To victory! Let us march in the wind of her wings! The time of servitude passes — it has passed. On your feet! Let us turn the thunderbolt against the wretches who armed it! — To the King! *(The crowd cries: "To the King!")* — Look at me, spies hiding here! It is I, Camille Desmoulins, who calls Paris to revolt! I fear nothing: come what may, they shall not take me alive. *(He shows a pistol he has drawn from his breast.)* The only misfortune would be to see France become enslaved again. We shall not see it. She will be free with us, or die with us. Yes, like Virginius, we will stab her with our own hands rather than let her be violated by tyrants. — Brothers, we shall be free! We are already free! Against Bastilles of stone let us oppose the rampart of our breasts, impregnable fortress of Liberty! — Look! The sky opens, the gods are with us. The sun tears the clouds. A shiver of joy stirs the leaves of the chestnut trees. O leaves, that tremble with the fever of a people awakening to life, be our colors, our rallying sign, our promise of victory — leaves the color of hope, color of the sea, color of Nature: young and free! — *(He tears off a small branch.)* *In hoc signo vinces!* Liberty! Liberty!
+*In the midst of the acclamations, Desmoulins, his hair in the wind, his eyes exalted, climbs onto the table from which Hoche is descending.*
 
-THE PEOPLE. Liberty!
+DESMOULINS  
+Liberty! Liberty! — She soars above our heads. She carries me off in her sacred tempest. To victory! Let us march in the wind of her wings! The time of servitude is passing, — it is past. Arise! Let us turn back the thunderbolt against the wretches who armed it! — To the King! *The crowd shouts: To the King!* — Look at me, spies, who are hidden here! It is I, Camille Desmoulins, who call Paris to revolt! I fear nothing: whatever happens I shall not be taken alive. *He shows a pistol which he has drawn from his breast.* The only misfortune would be to see France become a slave again. We shall not see it. She will be free with us, or will die with us. Yes, like [p. 79] Virginius, we shall stab her with our own hands, rather than let her be violated by the tyrants. — Brothers, we shall be free! We are free already! To the Bastilles of stone let us oppose the wall of our breasts, impregnable fortress of Liberty! — Look! The sky is opening, the gods are for us. The sun is tearing the clouds. A shiver of joy stirs the leaves of the chestnut trees. O leaves, who quiver with the fever of a people that is awakening to life, be our colors, our rallying sign, our promise of victory, leaves, color of hope, color of the sea, color of Nature young and free! — *He tears off a small branch.* *In hoc signo vinces!* Liberty! Liberty!
 
-*They press around Desmoulins, clasp and embrace him.*
+THE PEOPLE  
+Liberty!
 
-LA CONTAT *(adorning her hair with the tree leaves)*. O young Liberty! Flourish in my hair and blossom in my heart! *(She throws handfuls of leaves around her.)* Friends, deck yourselves with the cockade of summer!
+*They press around Desmoulins, clasp him and embrace him*
 
-*The people tear the leaves and branches and strip the trees.*
+LA CONTAT, *adorning her hair with the leaves of the trees*  
+O young Liberty! grow green in my hair and flower in my heart! — *She throws the leaves about her by handfuls.* Friends, deck yourselves with the cockade of summer!
 
-THE OLD MARKET WOMAN. To the King! He said it well! We must go to the King! — To Versailles, my children!
+*The people tear off the leaves and the branches and strip the trees.*
 
-HULIN *(pointing to the old woman and la Contat)*. There they are, more furious than the rest!
+THE OLD MARKET WOMAN  
+To the king! he said it well! We must go to the king! — To Versailles, my children!
 
-HOCHE. We'll have trouble stopping them now.
+[p. 80] HULIN, *pointing to the old woman and La Contat*  
+There they are, more rabid than the others!
 
-THE PEOPLE. To the Champ de Mars! — Let's face the Versaillais! We'll show them what stuff we're made of!
+HOCHE  
+We shall have trouble stopping them now.
 
-— The wretches! They thought to stifle the people of Paris in silence!
+THE PEOPLE  
+To the Champ de Mars! — Out to meet the Versailles men! We are going to show them what stuff we are made of! — Wretches! they thought to smother in silence the people of Paris!
 
-THE OLD WOMAN. I'll have their hide. I'll trim their whiskers, those brigand Germans!
+THE OLD WOMAN  
+I'll have their hair. I'll give them a shave, those brigands of Germans!
 
-DESMOULINS. They've banished our Necker. — And we banish them! We want Necker to stay. And we are going to show the world our will.
+DESMOULINS  
+They have banished our Necker. — And we, we banish them! We will that Necker stay. And we are going to show the world our will.
 
-THE PEOPLE. A procession in honor of Necker! — His portrait is here, at Curtius's, in the wax figure cabinet. — Let's carry it in triumph! — The shop is closed! — Break down the door!
+THE PEOPLE  
+A procession in honor of Necker! — His portrait is here, at Curtius's, in the cabinet of wax figures. — Let us carry it in triumph! — The shop is closed! — Let us break into the place!
 
-GONCHON *(to his men)*. Attention! Let's take advantage of the opportunity!
+GONCHON, *to his men*  
+Attention! Let us profit by the occasion!
 
-A MERCHANT. Gonchon! They're ransacking everything!
+[p. 81] ONE OF GONCHON'S MEN  
+Monsieur Gonchon! They are plundering everything!
 
-GONCHON. Let them, do as they do.
+GONCHON  
+Let them do it, do as they do.
 
-THE MERCHANT. But they'll come into our shops!
+THE MERCHANT  
+But they are going to get into our place!
 
-GONCHON. Don't fart against the thunder!
+GONCHON  
+Don't fart against the thunder!
 
-*He enters the shop following the people, and shouts like the others. The rest of the crowd runs in all directions; and in a few moments, sticks, swords, pistols, and axes appear everywhere.*
+*He goes into the shop behind the people, and shouts like the others. The rest of the crowd runs in all directions; and in a few moments, one sees appearing everywhere sticks, swords, pistols, axes.*
 
-THE PEOPLE. Solemnity, comrades! No disorder!
+THE PEOPLE  
+Reverence, comrades! no disorder!
 
-— Hey, boy! Off to school! We're not here to laugh!
+— Hey there, youngster! off to school! We are not here for fun!
 
-— It must be solemn, mournful! We must teach the tyrants the sacred terror of the nation.
+— It must be solemn, mournful! The tyrants must be taught the sacred terror of the nation.
 
-*The bust of Necker emerges from the shop, carried triumphantly by the athletic porter, who clasps it with both arms against his chest. The crowd presses around him.*
+*The bust of Necker comes out of the shop, borne triumphantly by the athletic porter, who clasps it with both arms against his chest. The crowd presses around him.*
 
-THE PEOPLE. Hats off! Here is our defender, our father!
+THE PEOPLE  
+Hats off! Here is our defender, our father!
 
 — Cover him with crape! The Fatherland is in mourning!
 
-*Gonchon and his men emerge from the shop, carrying behind the others the bust of the Duke of Orléans, and hypocritically affecting the solemn and exalted attitudes of the others. The people take no notice.*
+*Gonchon and his men come out of the shop, carrying behind the others the bust of the duc d'Orléans, and hypocritically affecting the reverent and exalted attitudes of the others. The people pay no heed to it.*
 
-HULIN. What's that?
+[p. 82] HULIN  
+What is that?
 
-HOCHE. It's the patron of our friend Gonchon, citizen Orléans.
+HOCHE  
+It is the patron of our friend Gonchon, citizen d'Orléans.
 
-HULIN. I'll smash his head, and those who carry him.
+HULIN  
+I am going to break his head for him, and the heads of those who are carrying him.
 
-HOCHE *(smiling)*. No, no, leave it. One must always let people compromise themselves.
+HOCHE, *smiling*  
+No, no, leave him. One must always let people compromise themselves.
 
-HULIN. Don't you know who he is?
+HULIN  
+Don't you know him, then?
 
-HOCHE. An Orléans? If you know one, you know them all. A vicious brat who clings to Liberty's skirts and tries to slip his hand underneath. He wants to get slapped. He will be. Let him be.
+HOCHE  
+An Orléans? Whoever knows one of them, knows them all. A vicious brat, who clings to the skirts of Liberty, and tries to stick his hand underneath. He wants to get himself slapped. He will be. Let him do it.
 
-HULIN. But what if he wants to steal Liberty?
+HULIN  
+But if he wants to spirit Liberty away?
 
-HOCHE. That runt? Let him just be careful she doesn't steal his head!
+[p. 83] HOCHE  
+That runt? Let him only take care that she does not spirit his head away!
 
-*Gonchon and his men cover the bust of d'Orléans with crape, imitating the bearers of Necker. A procession forms with a strange and solemn order. Imposing silence. Suddenly, the old market woman arrives, beating a drum. A tremendous clamor rises.*
+*Gonchon and his people cover the bust of d'Orléans with crêpe, in imitation of the bearers of Necker. A procession forms in a bizarre and solemn order. Imposing silence. — All at once, the old market woman arrives beating the drum. A tremendous clamor goes up.*
 
-THE PEOPLE. Forward!
+THE PEOPLE  
+Forward!
 
-*The procession moves. First, the old woman at the drum. Then the bust of Necker, which the porter has placed on his head. He is surrounded by men of the people with sticks and axes — by young dandies dressed in striped silk, with watches and jewelry, armed with cudgels or swords — by French Guards, saber drawn — by women, in the front rank of whom comes la Contat, on Desmoulins's arm. Then Gonchon, solemnly carrying the bust of the Duke of Orléans, surrounded by the merchants of the Palais-Royal. Then the crowd. Grand buzzing and solemn silence, from which rise, at intervals, cheers that travel the entire length of the procession like shivers, and fall silent at the same time.*
+*The procession moves off. First, the old woman with the drum. Then the bust of Necker, which the porter has set upon his head. It is surrounded by men of the people with sticks and axes, — by young men of fashion dressed in striped silk, with watches and jewels, and armed with cudgels or swords, — by French Guards, sabers bared, — by women, in the first rank of whom comes la Contat, on the arm of Desmoulins. — Then, Gonchon, solemnly carrying the bust of the duc d'Orléans, surrounded by the merchants of the Palais-Royal. — Then the Crowd. — A great silence, humming and solemn, from which there rise, at intervals, acclamations that run through the whole procession at the same time, like shudders, and fall silent at the same time.*
 
-HOCHE *(showing the people to Hulin)*. Well, Hulin, are you convinced now?
+HOCHE, *pointing out the people to Hulin*  
+Well, Hulin, are you convinced now?
 
-HULIN. It's absurd... This disorderly crowd, going to attack an army... They'll get themselves massacred. It makes no sense. *(He follows the crowd.)*
+HULIN  
+It is absurd... This disorderly crowd, going to attack an army... They are going to get themselves massacred. There is no rhyme or reason to it. — *He follows the crowd.*
 
-HOCHE. Where are you going?
+HOCHE  
+Where are you going?
 
-HULIN. With them, naturally.
+[p. 84] HULIN  
+With them, naturally.
 
-HOCHE. Old comrade, your instinct is better than your head.
+HOCHE  
+Old comrade, your instinct is better than your head.
 
-HULIN. You understand this, do you? You know where this blind people is going?
+HULIN  
+Come, do you understand this, you? Do you know where it is going, this people of blind men?
 
-HOCHE. Don't worry about understanding. It knows; it sees for you.
+HOCHE  
+Do not trouble yourself to understand. He knows, he sees for you.
 
-HULIN. I, the blind one?
+HULIN  
+Who?
 
-HOCHE. The blind one, yes.
+HOCHE  
+The Blind Man.
 
----
+## ACT II
 
-# ACT TWO
+[p. 85] *The night of Monday the 13th to Tuesday the 14th of July. — Two to three o'clock in the morning.*
 
-*The night of Monday the 13th to Tuesday the 14th of July. Two to three o'clock in the morning.*
+*A street in Paris, in the faubourg Saint-Antoine. — At the back there rises, above the houses, the enormous black mass of the Bastille, whose towers, wrapped in night, emerge little by little against the sky, as dawn approaches. — On the left, in the foreground, one sees the interior of a low-ceilinged, ill-lit room, a sort of poor café, where the patriots gather.* (1) *— At the back, and at a bend in the street, Lucile's house. A morning glory twines about the rail of the balcony, and climbs along the wall. — No street lamps. The street is lit by candles, placed on the window ledges. — In the distance one hears the ringing of the anvils of the forges and the hammers, at times the tocsin of the church bells, or shots very far off. — Men of the people and bourgeois are working at a barricade of barrels, wood and stones, at the turn of the street, under Lucile's window.*
 
-*A street in Paris, in the Faubourg Saint-Antoine. In the background rises, above the houses, the enormous black mass of the Bastille, whose towers, wrapped in night, emerge gradually against the sky as dawn approaches. To the left, in the foreground, one sees the interior of a low-ceilinged, dimly lit room, a sort of poor café where the patriots gather. (1) At the back, and at a turning of the street, Lucile's house. A morning glory twines around the balcony rail and climbs the wall. No streetlamps. The street is lit by candles placed at the edge of the windows. In the distance one hears the ring of anvils in the forges and hammers, sometimes the tocsin of church bells, or very distant gunshots. People of the common sort and bourgeois work at a barricade of barrels, wood, and stones, at the bend in the street, below Lucile's window.*
+[footnote: (1) This arrangement is done away with in performance, where the scene of the deputies and the bourgeois (Robespierre, Desmoulins, Cloots, Fauchet, Hulin) is replaced by the scene of the man of the people on sentry duty. — *See the* Variants, *at the end of the play.*]
 
-*(1) This arrangement is eliminated in performance, where the scene of the deputies and bourgeois (Robespierre, Desmoulins, Cloots, Fauchet, Hulin) is replaced by the scene of the man of the people on guard. — See the Variants at the end of the play.*
+A MASON  
+A few more stones.
 
-A MASON. A few more stones.
+A WORKMAN, *loaded with his bed*  
+Here, put this on. It's my bed.
 
-A WORKER *(loaded with his bed)*. Here, put this in. It's my bed.
+[p. 86] THE MASON  
+You are going to sleep here?
 
-THE MASON. You're going to sleep here?
+THE WORKMAN  
+By and by, with a bullet in my body.
 
-THE WORKER. In a little while, with a bullet in my body.
+THE MASON  
+You are cheerful.
 
-THE MASON. You're cheerful.
+THE WORKMAN  
+If the brigands get through, we no longer need anything. Our beds are made elsewhere.
 
-THE WORKER. If the brigands get through, we won't need anything anymore. Our beds are made elsewhere.
+A JOINER  
+Help me stretch this rope.
 
-A CARPENTER. Help me stretch this rope.
+AN APPRENTICE  
+What for?
 
-AN APPRENTICE. What for?
+THE JOINER  
+To bring down the horses.
 
-THE CARPENTER. To trip the horses.
+A JOURNEYMAN PRINTER  
+Camuset, hey!
 
-A TYPOGRAPHER. Camuset, hey!
+ANOTHER  
+What?
 
-ANOTHER. What?
+THE PRINTER  
+Listen.
 
-THE TYPOGRAPHER. Listen.
+[p. 87] THE OTHER  
+What?
 
-THE OTHER. What?
+THE PRINTER  
+Don't you hear?
 
-THE TYPOGRAPHER. Don't you hear?
+THE OTHER  
+I hear the anvils ringing. In all the forges, they are making pikes.
 
-THE OTHER. I hear the anvils ringing. In all the forges, they're making pikes.
+THE PRINTER  
+No, it isn't that. — Over there... — *He points to the ground.*
 
-THE TYPOGRAPHER. No, that's not it. — Over there... *(He points to the ground.)*
+THE OTHER  
+Over there?
 
-THE OTHER. Down there?
+THE PRINTER  
+Yes. Underground. — *He lies down, his ear against the ground.*
 
-THE TYPOGRAPHER. Yes. Underground. *(He lies down, his ear against the ground.)*
+THE OTHER  
+You are dreaming.
 
-THE OTHER. You're dreaming.
+THE WORKMAN, *lying on the ground*  
+It sounds like mining.
 
-THE WORKER *(lying on the ground)*. It sounds like mining.
+THE OTHER  
+*Sacrebleu!* they are going to blow us up!
 
-THE OTHER. Good God! They're going to blow us up!
+THE JOINER, *incredulous*  
+Get along with you!
 
-THE CARPENTER *(incredulous)*. Come now!
+[p. 88] THE WORKMAN, *lying down*  
+They have hidden thousands of barrels of powder down there.
 
-THE WORKER *(lying down)*. They've hidden thousands of barrels of powder down there.
+THE OTHER WORKMAN  
+That is why there is none to be found anywhere now.
 
-THE OTHER WORKER. That's why none can be found anywhere.
+THE JOINER  
+Do you think an army strolls about underground as easily as a pack of rats?
 
-THE CARPENTER. Do you think an army walks underground as easily as a band of rats?
+THE WORKMAN, *lying down*  
+Why, of course! they have tunnels that go from the Bastille to Vincennes.
 
-THE WORKER *(lying down)*. Come on! They have tunnels running from the Bastille to Vincennes.
+THE JOINER  
+All that is nothing but old wives' tales.
 
-THE CARPENTER. All that is fairy tales.
+THE OTHER WORKMAN, *has also got down on all fours to listen*  
+The noise is moving away.
 
-THE OTHER WORKER *(who has also gotten on all fours to listen)*. The noise is moving away.
+THE FIRST WORKMAN, *getting up*  
+I'm going to have a look in the cellar all the same. Are you coming with me, Camuset?
 
-THE FIRST WORKER *(getting up)*. I'll go have a look in the cellar all the same. Are you coming, Camuset?
+*They both go into a house.*
 
-*They both enter a house.*
+THE JOINER, *laughing*  
+In the cellar? Ah! la, la! — They are looking for a pretext to oil their gullets. As for us, let us finish our work.
 
-THE CARPENTER *(laughing)*. In the cellar? Well, well! They're looking for an excuse to oil their throats. Let us finish our work.
+[p. 89] THE MASON, *casting a glance behind him, as he works*  
+Ah! good God!
 
-THE MASON *(casting a glance behind him as he works)*. Dear God!
+THE JOINER  
+What's the matter with you?
 
-THE CARPENTER. What's the matter?
+THE MASON, *pointing to the Bastille*  
+It's that, that, weighing on my back. Every time I turn round and see it, that Bastille, it takes me by the throat.
 
-THE MASON *(pointing to the Bastille)*. That, that, weighing on my back. Every time I turn around and see that Bastille, it grips my throat.
+THE JOINER  
+Good. One looks under the ground, the other looks up in the air. Don't turn round, and work.
 
-THE CARPENTER. Right. One looks underground, another looks up. Don't turn around, and work.
+THE MASON  
+It's no use. I feel it there. It is as if someone were standing behind me, his fist raised over my head, ready to fell me. — Good God!
 
-THE MASON. No use. I can feel it there. It's as if someone were standing behind me with fist raised over my head, ready to strike me down. — Dear God!
+AN OLD BOURGEOIS  
+He is right: we are watched by its cannon. What is the use of what we are doing? With a backhand stroke, it would knock all this down like a house of cards.
 
-AN OLD BOURGEOIS. He's right: we're being watched by its cannons. What use is what we're doing? With a flick of the wrist, it could knock all this down like a house of cards.
+THE JOINER  
+No, no, not at all.
 
-THE CARPENTER. No, no, come now.
+[p. 90] THE MASON, *shaking his fist at the Bastille*  
+Hussy! — Ah! when shall we be rid of it!
 
-THE MASON *(shaking his fist at the Bastille)*. Villain! When will we be rid of you!
+THE JOINER  
+Soon.
 
-THE CARPENTER. Soon.
+SEVERAL  
+You think so? — How?
 
-SEVERAL. You think? — How?
+THE JOINER  
+I don't know, myself. But it will be. Courage! Come! There is no night so long but it ends in day. — *They work.*
 
-THE CARPENTER. I don't know. But it will be. Courage! Come! There is no night so long that it doesn't end in day. *(They work.)*
+THE APPRENTICE  
+Meanwhile, one can hardly see.
 
-THE APPRENTICE. In the meantime, we can barely see.
+THE JOINER, *shouting to the windows*  
+Hey! up there! — Hey! you women! Look after your lights! We need to see, tonight.
 
-THE CARPENTER *(calling up to the windows)*. Hey! Up there! Hey! Women! Tend your lights! We need to see tonight.
+A WOMAN, *at a window, relighting candles*  
+Well, is it getting on?
 
-A WOMAN *(at a window, relighting candles)*. Well, is it coming along?
+THE JOINER  
+There's more than one will leave his carcass here, before they get through.
 
-THE CARPENTER. More than one will leave his carcass here, before they get through.
+THE WOMAN  
+Are they coming soon?
 
-THE WOMAN. Are they coming soon?
+[p. 91] THE JOINER  
+They say Grenelle is running with blood. One can hear firing from the direction of Vaugirard.
 
-THE CARPENTER. They say Grenelle is in blood. You can hear firing from Vaugirard.
+THE OLD BOURGEOIS  
+They are waiting for daylight to enter.
 
-THE OLD BOURGEOIS. They're waiting for daylight to enter.
+THE MASON  
+What time is it?
 
-THE MASON. What time is it?
+THE WOMAN  
+Three o'clock. Listen: the cock is crowing.
 
-THE WOMAN. Three o'clock. Listen: the cock is crowing.
+THE MASON, *wiping himself with his sleeve*  
+Let us hurry, let us hurry! Good God! how hot it is!
 
-THE MASON *(wiping himself with his sleeve)*. Let's hurry, let's hurry! Good God, it's hot!
+THE JOINER  
+So much the better! Summer plowing is as good as dung.
 
-THE CARPENTER. So much the better! Summer plowing is worth manure.
+THE OLD BOURGEOIS  
+I am worn out.
 
-THE OLD BOURGEOIS. I can't go on.
+THE JOINER  
+Rest a little, monsieur le notaire. Each man is bound to do only what he can.
 
-THE CARPENTER. Rest a bit, Monsieur Notary. No one is bound to do more than he can.
+THE OLD BOURGEOIS, *bringing a paving stone*  
+I want to put this one on too.
 
-THE OLD BOURGEOIS *(bringing a paving stone)*. I want to put this one more.
+[p. 92] THE JOINER  
+Go more steadily. Who cannot gallop, let him trot.
 
-THE CARPENTER. Go more slowly. He who can't gallop, let him trot.
+THE WOMAN  
+Have we got muskets at last?
 
-THE WOMAN. Have we finally got muskets?
+THE JOINER  
+Bah! at the Hôtel de Ville, they keep fooling us with promises. There are a few hundred bourgeois there who grab everything.
 
-THE CARPENTER. Bah! At the Hôtel de Ville, they keep putting us off with promises. There are a few hundred bourgeois who hoard everything.
+THE MASON  
+No matter! We have knives, sticks, stones. For killing, anything is good.
 
-THE MASON. No matter! We have knives, sticks, stones. Everything is good for killing.
+THE WOMAN  
+I have carried up to my room tiles, potsherds, bottle ends; I have brought everything up near the window, everything, the crockery, the furniture, the books. If they pass, I'll smash their mugs.
 
-THE WOMAN. I've carried up to my room tiles, crockery, bottle ends; I've brought everything near the window — everything, the dishes, the furniture, the books. If they pass, I'll smash their faces.
+ANOTHER WOMAN, *at her window*  
+As for me, my cauldron is on the fire, and has been boiling since dinner. I am cooking paving stones in it. Let them come: I'll roast them.
 
-ANOTHER WOMAN *(at her window)*. My kettle has been on the fire and boiling since dinner. I'm cooking paving stones in it. Let them come; I'll grill them.
+A BEGGAR, *with a musket, addressing a bourgeois*  
+Give me some money.
 
-A BEGGAR *(with a musket, addressing a bourgeois)*. Give me money.
+[p. 93] THE BOURGEOIS  
+There is no begging here.
 
-THE BOURGEOIS. We don't beg here.
+THE BEGGAR  
+I am not asking you for bread, though my guts are empty. But I have a musket, and nothing to buy powder with. Give me some money.
 
-THE BEGGAR. I'm not asking you for bread, though my guts are empty. But I've got a musket, and nothing to buy powder with. Give me money.
+ANOTHER BEGGAR, *a little tipsy*  
+Money, I have some, I have, as much as you want.
 
-ANOTHER BEGGAR *(a bit tipsy)*. Money, I've got, as much as you want. *(He pulls out a handful of money.)*
+*He pulls out a handful of money.*
 
-FIRST BEGGAR. Where did you get that?
+FIRST BEGGAR  
+Where did you get that?
 
-SECOND BEGGAR. I took it from the Lazarists today, when the convent was looted.
+SECOND BEGGAR  
+I took it from the Lazarists today, when they pillaged the convent.
 
-FIRST BEGGAR *(grabbing him by the throat)*. So you want to dishonor the people, you swine?
+FIRST BEGGAR, *takes him by the throat*  
+So you want to dishonor the people, you swine?
 
-SECOND BEGGAR *(trying to break free)*. Well, what? Are you mad?
+SECOND BEGGAR, *trying to free himself*  
+Well, what? Are you mad?
 
-FIRST BEGGAR *(shaking him)*. Empty your pockets!
+FIRST BEGGAR, *shaking him*  
+Empty your pockets!
 
-SECOND BEGGAR. But—
+SECOND BEGGAR  
+But...
 
-FIRST BEGGAR *(emptying the other's pockets himself)*. Empty your pockets, thief!
+[p. 94] FIRST BEGGAR, *emptying the other's pockets himself*  
+Empty your pockets, thief!
 
-SECOND BEGGAR. Are we no longer allowed to rob aristos?
+SECOND BEGGAR  
+Haven't we the right to rob the aristos any more?
 
-THE CROWD. Hang him! — String him up on the sign! — No, a beating will do. Beg the people's pardon. — Good. — Now clear out!
+THE CROWD  
+Hang him! — String him up to the shop sign! — No, a thrashing is enough. Ask pardon of the people. — Good. — Now, clear out!
 
-*The man runs away at top speed.*
+*The man runs off as fast as his legs will carry him.*
 
-FIRST BEGGAR *(going back to work)*. We should have hanged him, as an example. More will come. We're liable to get dirty in the company of these thieves. It's disagreeable.
+FIRST BEGGAR, *going back to work*  
+We would have done better to hang him, for the example. There will be others coming. One is liable to get dirty, in the company of those thieves. It is unpleasant.
 
-CAMILLE DESMOULINS *(entering as usual, nose in the air, idling and distracted)*. You'll get off with a brushing.
+CAMILLE DESMOULINS, *entering as always, his nose in the air, strolling and absent-minded*  
+You will get off with a stroke of the brush.
 
 *They laugh and go back to work.*
 
-THE PEOPLE. Come, let's finish this.
+THE PEOPLE  
+Come, let's get it finished.
 
-DESMOULINS *(looking at the house and the workers)*. My Lucile is here. I've just come from her house. The house was empty. They told me the whole family had gone to dinner with relatives in the Faubourg Saint-Antoine. They couldn't get back, no doubt. They've been blocked. — Well, of course! I should think so! What a fortification! Scarp and counterscarp, lunette and half-moon, nothing is missing. They're laying siege to the house. — But my friends, the point is to demolish the Bastille; the point is not to build another one. — I don't know what your enemies will think. In any case, it's exceedingly dangerous for your friends. I've just caught my legs in your strings; a bit more and I'd have stayed there. — This barrel doesn't hold. It needs more paving stones.
+DESMOULINS, *looking at the house and the workers*  
+My Lucile is here. I have just come from her house. The house was empty. I was told that the whole family had [p. 95] gone to dine with relatives, in the faubourg Saint-Antoine. They were not able to get back, no doubt. They were blockaded. — Eh! *parbleu!* I should think so! What a fortification! Scarp and counterscarp, lunette and demilune, nothing is lacking. They are laying siege to the house. — But, my children, the thing is to demolish the Bastille; the thing is not to build another. — I do not know what your enemies will think of it. In any case, it is exceedingly dangerous for your friends. I have just caught my legs in your strings; a little more, and I was done for. — This barrel is not holding. You must put in some more paving stones.
 
-THE CARPENTER. Do you work as well as you talk?
+THE JOINER  
+Do you work as well as you talk?
 
-DESMOULINS *(gaily, taking a pickaxe)*. I can work too.
+DESMOULINS, *gaily, taking a pickax*  
+I know how to work too.
 
-*From the top of the barricade, where he climbs, he can touch the window of the house. Inside the room, one sees a light pass. Desmoulins looks.*
+*From the top of the barricade, which he climbs, he can touch the window of the house. Inside the room, a light is seen passing. Desmoulins looks.*
 
-She's there.
+She is there.
 
-THE OLD BOURGEOIS. The provost Flesselles is betraying us. He pretends to be with us. He's in correspondence with Versailles.
+THE OLD BOURGEOIS  
+The provost Flesselles is a traitor. He pretends to be with us. He is in correspondence with Versailles.
 
-THE MASON. He's the one who invented this bourgeois militia, which, under the pretext of defending us, seeks only to prevent us from acting. They're all Judases in there, sold, and ready to sell us.
+THE MASON  
+It is he who invented this bourgeois militia, which, under pretext of defending us, seeks [p. 96] only to prevent us from acting. They are all Judases, in there, sold, and ready to sell us.
 
-THE CARPENTER. All this teaches us, my friends, that we must count only on ourselves. I've known that for a long time.
+THE JOINER  
+All this teaches us, my friends, that we must count only on ourselves. I have known that for a long time.
 
-*Meanwhile, Camille softly taps the windowpane, murmuring: "Lucile." The light goes out. The window opens. Lucile's little face appears, with her smiling teeth. They both put a finger on their lips, to warn each other to be silent and take care. They speak through amorous and amused signs. Each time the barricade workers raise their heads in their direction, Lucile quickly closes the half-open window. Two workers notice her nevertheless.*
+*Meanwhile, Camille taps softly on the pane with his finger, murmuring: "Lucile." — The light goes out. The window opens. Lucile's pretty little face appears, with her smiling teeth. — They both put a finger to their lips, to warn each other to be silent and to take good care. They speak to each other by signs, amorous and amused. Each time the workers on the barricade raise their heads in their direction, Lucile quickly closes the half-open window again. Two workmen notice her, however.*
 
-A WORKER *(pointing to Desmoulins)*. Well, what's he doing?
+A WORKMAN, *pointing to Desmoulins*  
+Well, what is he up to?
 
-SECOND WORKER. The lad's in love. Well, let's not disturb them!
+SECOND WORKMAN  
+The little fellow is in love. Bah! let's not disturb them!
 
-FIRST WORKER. He'll only fight the better for it. The rooster defends his hen.
+FIRST WORKMAN  
+He will only fight the better for it. The cock defends his hen.
 
-*They continue working, while casting from time to time a curious and good-natured glance at the young couple's little game; but with touching precautions, so as not to disturb them.*
+*They go on working, while casting from time to time a curious and good-natured glance at the little game of the two lovers; but it is with touching precautions, so as not to disturb them.*
 
-LUCILE *(in a low voice)*. What are you doing there?
+LUCILE, *in a low voice*  
+What are you doing there?
 
-DESMOULINS. A fort to defend you.
+[p. 97] DESMOULINS  
+A fort to defend you.
 
-LUCILE. I can't stay. My parents are next door.
+*They look at each other with laughing and loving eyes, without speaking.*
 
-DESMOULINS. A little longer.
+LUCILE  
+I cannot stay. My parents are in the next room.
 
-LUCILE. Later. When everyone is in bed and they've gone. *(Same game.)*
+DESMOULINS  
+A little longer.
 
-LUCILE *(listening to noises in the house)*. They're calling me. Wait for me.
+LUCILE  
+Later. When everyone is in bed, and they are gone. *Same business.*
 
-*She blows him a kiss and disappears. In this little dialogue, the words matter only for the value given them by the lovers' looks and smiles.*
+LUCILE, *listening to the sounds of the house*  
+They are calling me. Wait for me.
 
-THE MASON *(looking at the barricade)*. There! That's done — and well done, I dare say. All that's missing is a bouquet on top.
+*She blows him a kiss and disappears. — In this little dialogue, the words have no value but that which the looks and the smiles of the lovers give them.*
 
-THE CARPENTER *(clapping Desmoulins on the shoulder)*. Don't work too hard; you'll catch pleurisy.
+THE MASON, *looking at the barricade*  
+There! That's done, — and well done, I dare say it.
 
-DESMOULINS. Each to his own work, comrade. After all, if this barricade is standing, it was my voice that raised it.
+— Nothing is wanting now but a bouquet on the ridge.
 
-THE MASON. What's that you're singing?
+THE JOINER, *clapping Desmoulins on the shoulder*  
+Don't work too hard; you will catch pleurisy.
 
-THE CARPENTER. You do your work with your voice?
+DESMOULINS  
+Each to his own work, comrade. After all, if this barricade is standing, it is my voice that made it rise.
 
-DESMOULINS. Were none of you at the Palais-Royal yesterday?
+[p. 98] THE MASON  
+What's that you're singing?
 
-THE CROWD. The Palais-Royal? — Wait a moment! — Are you the lad who called us to arms, who gave us the cockade? You're Monsieur Desmoulins? — Good God! How fine it was! How well you spoke! I wept like a calf. — The brave little man! — Monsieur Desmoulins, Monsieur Desmoulins, will you permit me! I must shake your hand! — Long live Monsieur Desmoulins! Long live our little Camille!
+THE JOINER  
+Is it with your voice that you work?
 
-GONCHON *(captain of the bourgeois militia, entering, followed by a patrol of his company)*. What the devil are you doing here? What are you bellowing about? You're disturbing the peace, you're waking the neighborhood. Clear off! Go home!
+DESMOULINS  
+Were none of you at the Palais-Royal, yesterday?
 
-THE PEOPLE. It's that damned bourgeois guard again! Fiddlesticks for the watch! To hell with the sergeants! — Disturbing the peace? That's too much! We're defending Paris.
+THE CROWD  
+At the Palais-Royal? — Wait a moment! — Would you be the little fellow who called us to arms, who gave the cockade? You are Monsieur Desmoulins? — *Sacrebleu!* how fine it was! how well you spoke! I cried like a calf. — Ah! the good little man! — Monsieur Desmoulins, Monsieur Desmoulins, will you allow me! I must shake your hand! — Long live Monsieur Desmoulins! Long live our little Camille!
 
-GONCHON. That's not your concern.
+GONCHON, *captain of the bourgeois militia, entering, followed by a patrol of his company*  
+What the hell are you doing there? What are you bawling about? You are disturbing order, you are waking the neighborhood. Move off! Go home!
 
-THE PEOPLE *(stunned and indignant)*. That's not our concern?
+THE PEOPLE  
+It's that damned bourgeois guard again! A fig for the watch! Dung for the sergeants! — Disturbing order? That's too much! — We are defending Paris.
 
-GONCHON *(louder)*. That's not your concern! It only concerns us. We're the ones the Standing Committee has charged with defense. Clear off!
+[p. 99] GONCHON  
+That is no concern of yours.
 
-DESMOULINS *(looking more closely)*. But it's Gonchon!
+THE PEOPLE, *stupefied and indignant*  
+That is no concern of ours?
 
-GONCHON *(stopping short before the barricade)*. In the name of all that's unholy! Who are the sons of bitches who took it upon themselves to raise this contraption, to tear up the street, to block traffic? Knock it down!
+GONCHON, *louder*  
+That is no concern of yours! That concerns only us. It is we whom the Permanent Committee has charged with the defense. Bugger off!
 
-THE PEOPLE *(beside themselves)*. Tear down our barricade! Let them try!
+DESMOULINS, *looking more closely*  
+Why, it's Gonchon!
 
-THE CARPENTER. Listen, captain, listen well, and weigh what's about to be said. We agree to leave, and not to dispute the Committee's orders, though they're idiotic. There must be discipline in war; and one submits. But if anyone touches a single stone of our fortification, we'll smash your face, yours and your monkeys'.
+GONCHON, *stopping dead before the barricade*  
+Name of a name of a name of a name of a thousand damned thunders! Who are the sons of bitches who have taken it upon themselves to put up this contraption, to demolish the street, to interrupt the traffic? Knock that down for me!
 
-THE PEOPLE. Tear down our barricade!
+THE PEOPLE, *beside themselves*  
+Overturn our barricade! Just let them try!
 
-GONCHON. Who's talking about tearing it down? Are we masons? We have other things to do. Clear off!
+THE JOINER  
+Listen, captain, listen well, and weigh what you are going to be told. We consent to go away, and not to dispute the orders of the Committee, though they are imbecilic. There must be discipline, when one is at war; and [p. 100] we submit. But, if anyone touches one stone of our fortification, we'll smash your face, yours, and your monkeys'.
 
-THE MASON *(threatening)*. We're going, but you heard?
+THE PEOPLE  
+Demolish our barricade!
 
-GONCHON *(boldly)*. I said it won't be touched; and no one will touch it. No back talk!
+GONCHON  
+Who is talking of demolishing it? Are we masons? We have other things to do. Move off!
 
-*The barricade workers disperse. Desmoulins lingers.*
+THE MASON, *threatening*  
+We're going, but you have understood?
 
-GONCHON. Didn't you hear, you?
+GONCHON, *with aplomb*  
+I said that it would not be touched; and no one shall touch it. No back talk!
 
-DESMOULINS. Are there no privileges for friends, Gonchon?
+*The workers of the barricade disperse, Desmoulins lingers.*
 
-GONCHON. Is that you, you damned chatterbox? — Arrest this fellow!
+GONCHON  
+Didn't you hear, you there?
 
-ROBESPIERRE *(entering)*. Sacrilege, who dares lay a hand on a founder of Liberty!
+DESMOULINS  
+Are there no privileges for friends, Gonchon?
 
-DESMOULINS. Ah! Robespierre! — Thank you.
+GONCHON  
+It's you, you damned chatterer? — Arrest this rascal!
 
-GONCHON *(releasing Desmoulins. Aside)*. A deputy! The devil! *(Aloud.)* All right. I'm charged with maintaining order. I will maintain order in spite of everything. — Clear off!
+[p. 101] ROBESPIERRE, *entering* (1)  
+Sacrilege, who dares to lay a hand on a founder of Liberty!
 
-ROBESPIERRE. Come with me, Camille. Our friends are meeting tonight, in this house.
+[footnote: (1) See, at the end of the play, the variant for performance.]
+
+DESMOULINS  
+Ah! Robespierre! — Thank you.
+
+GONCHON, *letting go of Desmoulins*  
+*Aside.* A deputy! The devil! — *Aloud.* Very well. I am charged with defending order. I shall maintain order in spite of everything. — Move off!
+
+ROBESPIERRE  
+Come with me, Camille. Our friends are meeting tonight, in this house.
 
 *He points to the house on the left, in the foreground.*
 
-DESMOULINS *(aside)*. From here, I'll see Lucile's window.
+DESMOULINS, *aside*  
+From here, I shall see Lucile's window.
 
-GONCHON *(to his men)*. And we, let's continue our rounds. — Ah! the wretches! There's no end to them! No matter how wide you keep your eyes open: the barricades spring out of the ground like mushrooms; and all the streets are full of these good-for-nothings who think only of fighting. If we let them, by God, there'd be no king left tomorrow! — Come on! *(To one of the bourgeois guards.)* Hey! Blast it! Watch out, you! What are you doing with that pistol? Regulations prohibit firearms. It's exceedingly dangerous. Put that away, you animal! *(He goes out with his men.)*
+GONCHON, *to his men*  
+And we, let us continue our round. — Ah! the beggars! We shall never get the better of them! It's no use keeping one's eyes open: the barricades come up out of the ground, like mushrooms; and all the streets are full of these idlers, who think only of fighting. If they were left to do as they liked, *morbleu*, there would be no king tomorrow! — Come! — *To one of the bourgeois* [p. 102] *guards.* Hey! damn it! Take care, you! What are you doing with that pistol? The regulations forbid firearms. It is exceedingly dangerous. Put that away, you animal! *He goes out with his men.*
 
-*Robespierre and Desmoulins approach the house on the left, at whose door, in a dark recess, a man in his shirt, bare-legged, a musket on his shoulder, smoking his pipe, stands guard.*
+*Robespierre and Desmoulins approach the house on the left, at the door of which, in a dark recess, a man in his shirt, bare-legged, a musket on his shoulder, smoking his pipe, is standing guard.*
 
-THE MAN ON GUARD. Who are you?
+THE MAN, *on sentry duty*  
+Who are you?
 
-ROBESPIERRE. Robespierre.
+ROBESPIERRE  
+Robespierre.
 
-THE MAN. Don't know you.
+THE MAN  
+Don't know him.
 
-ROBESPIERRE. Deputy from Arras.
+ROBESPIERRE  
+Deputy for Arras.
 
-THE MAN. Show your papers.
+THE MAN  
+Show your card.
 
-DESMOULINS. Desmoulins.
+DESMOULINS  
+Desmoulins.
 
-THE MAN. The little one with the cockade? Pass, comrade.
+THE MAN  
+The little fellow with the cockade? Pass, comrade.
 
-DESMOULINS *(pointing to Robespierre)*. He's with me.
+DESMOULINS, *pointing to Robespierre*  
+He is with me.
 
-THE MAN. All right, pass too, citizen Robert Pierre.
+THE MAN  
+All right, pass too, citizen Robert Pierre.
 
-DESMOULINS *(smugly)*. Admire, my friend, the power of eloquence.
+[p. 103] DESMOULINS, *smugly*  
+Admire, my friend, the power of eloquence.
 
-*Robespierre looks at him, smiles bitterly, sighs, and follows without speaking.*
+*Robespierre looks at him, smiles bitterly, sighs, and follows him without speaking.*
 
-*They enter the house. (1) One sees Hulin, the Abbé Fauchet, Cloots, and a few others, bourgeois and petty bourgeois, seated around a table or standing, drinking, smoking, and arguing.*
+*They enter the house.* (1) *One sees Hulin, the abbé Fauchet, Cloots, and a few others, bourgeois and petty bourgeois, seated at table or standing, drinking, smoking and arguing.*
 
-*(1) Through a system of decoration, used at the People's Theatre of Bussang, the interior of the house should only be visible during the following scene, until the arrival of Hoche. The rest of the time, it is hidden, either by a moving set representing the house's street façade, or by a metal curtain, which lights up to reveal the café interior.*
+[footnote: (1) By a system of scenery used at the Théâtre du Peuple of Bussang, the interior of the house is to be visible only during the scene that follows, until the arrival of Hoche. The rest of the time, it is hidden, either by a movable set, representing the front of the house on the street, or by a metal curtain, which lights up to let the interior of the café be seen.]
 
-THE ABBÉ FAUCHET *(going to meet Robespierre)*. Well?
+THE ABBÉ FAUCHET, *going to meet Robespierre*  
+Well?
 
-ROBESPIERRE. Well, the battle is engaged now. There is nothing to do but wait.
+ROBESPIERRE  
+Well, the battle is joined now. There is nothing left but to wait.
 
-FAUCHET. Wait, wait... If only it were over!
+FAUCHET  
+Wait, wait... Ah! if only it were over!
 
-ROBESPIERRE. Let us not wish it too much. We are still free tonight; we can dream of liberty together.
+ROBESPIERRE  
+Let us not desire it too much. We are still free, tonight, we can dream of liberty together.
 
-FAUCHET. No, I'd rather anything, even the worst, than this uncertainty!
+FAUCHET  
+No, I would rather have anything, even the worst, than this uncertainty!
 
-HULIN *(looking out the window)*. What trouble they go to! And for what? A few volleys of cannon will soon clear all that away.
+[p. 104] HULIN, *looking out of the window*  
+What trouble they are taking! And why? A few cannon shots will soon have cleared all that away.
 
-THE BOURGEOIS. We don't even have weapons.
+THE BOURGEOIS  
+We have not even any weapons.
 
-— And that Bastille, getting ready to crush us!
+— And that Bastille, which is preparing to crush us!
 
-HULIN *(looking)*. They're not sleeping up there any more than we are. Look. Lights are moving on the left tower.
+HULIN, *looking*  
+They are not sleeping any more than we are, up there. Look. There are lights moving about on the left tower.
 
-— They've groomed their cannons. They've trained them on the faubourg.
+— They have groomed their cannon. They have trained them on the faubourg.
 
-HULIN. We're like an anthill that lumberjacks are smoking out, and that agitates itself in vain.
+HULIN  
+We are like an anthill that woodcutters are smoking out, and that bustles about in vain.
 
-FAUCHET. And the Assembly?
+FAUCHET  
+And the Assembly?
 
-ROBESPIERRE. No news. It's still blockaded. Perhaps it's already over on that side.
+ROBESPIERRE  
+No news. It is still blockaded. Perhaps it is over, on that side, already.
 
-FAUCHET. No, no, God cannot permit that!
+FAUCHET  
+No, no, God cannot permit that!
 
-CLOOTS *(cheerful face, open, clear voice, somewhat eccentric manners)*. Let's hear about your God! He's a fine fellow. I wonder how anyone can be naive enough to expect anything from an individual who has more crimes on his conscience than Cartouche, or the King of Prussia, since he's the father of them all.
+[p. 105] CLOOTS, *joyous, open countenance, clear voice, somewhat eccentric manners*  
+Ah! let us talk about your God! He is a pretty fellow. I wonder how one can have the naïveté to expect anything from an individual who has more crimes on his conscience than Cartouche, or the king of Prussia, since he is the father of them all.
 
-FAUCHET. He made evil so that we might combat it.
+FAUCHET  
+He made evil so that we should combat it.
 
-CLOOTS. Yes, yes, I know the refrain: "This God who kills God to appease God." "God the Father deems men worthy of His vengeance; God the Son deems them worthy of His mercy; and God the Holy Spirit remains neutral." Let all three be silent, instead of quarreling. They have nothing better to do than not exist. — And they don't deprive themselves of it.
+CLOOTS  
+Yes, yes, I know the refrain: "This God who makes God die to appease God." "God the father judges men worthy of his vengeance; God the son judges them worthy of his mercy; and God the Spirit remains neutral." Let them hold their tongues then, all three, instead of quarreling. They have nothing better to do than not to exist. — They do not deny themselves that, moreover.
 
-DESMOULINS *(laughing)*. Is that you, Monsieur de Cloots! Since when have you been back?
+DESMOULINS, *laughing*  
+It is you, Monsieur de Cloots! Since when have you been back?
 
-CLOOTS. I was traveling in Spain, wandering from town to town, following my habit, hunted by every police force, enemy of every State. The news of events in France reached me in Madrid. I foresaw what would follow, and I came at full gallop to take part in the fight for our dear Paris.
+CLOOTS  
+I was traveling in Spain, wandering from town to town, according to my habit, hounded by all the police forces, enemy of all States. The news of the events in France reached me in Madrid. I [p. 106] foresaw what was going to follow, and I came at full gallop, to take part in the combat for our dear Paris.
 
-DESMOULINS. It's very good of you — rich, independent, and a foreigner — to come of your own free will to share our dangers.
+DESMOULINS  
+It is good of you, rich, independent, and a foreigner, to come with a light heart to share our dangers.
 
-CLOOTS. I'm not the only one. I passed on the road English and Americans. It was a race to see who would be the first to come to Paris's rescue. We owe it to Paris: it is for us that it fights. Don't call me a foreigner. My fatherland is yours — that of Humanity!
+CLOOTS  
+I am not the only one. I passed Englishmen and Americans on the road. They were vying to be the first to arrive to the aid of Paris. We owe it that much: it is for us that it is fighting. Do not call me a foreigner. My homeland is yours, that of Humanity!
 
-DESMOULINS *(laughing)*. But that isn't God's fatherland, from what I hear?
+DESMOULINS, *laughing*  
+But it is not that of God, from what I hear?
 
-CLOOTS. Excuse me, I can't stand that rogue; and that is what I was saying, perhaps a bit too vehemently, to the Abbé, who is an honest man, and whom I respect. It outrages me that there are still people — and there are some in your Assembly — who think of prefacing your Constitution with this gothic absurdity: "In the presence of the Supreme Being," or "Having invoked the assistance of the Supreme Legislator of the Universe." A fine exordium to the emancipation of man! Then call your declaration of liberty a declaration of slavery straightaway!
+CLOOTS  
+Excuse me, I cannot abide that rascal; and that is what I was saying, a little sharply perhaps, to the abbé, who is an honest man, and whom I esteem. I am indignant that there should still be people, — and there are some in your Assembly, — who think of having the preamble of your Constitution preceded by this Gothic silliness: "In the presence of the Supreme Being," or: "After having invoked the assistance of the Supreme Legislator of the Universe." A fine exordium [p. 107] to the emancipation of man! In that case, call your declaration of liberty, straight away, a declaration of slavery!
 
-DESMOULINS *(slyly, pointing Robespierre out to Cloots)*. Address yourself to him.
+DESMOULINS, *slyly, pointing out Robespierre to Cloots*  
+Address yourself to him.
 
-CLOOTS *(accosting Robespierre)*. You believe in that? You swallow such nonsense?
+CLOOTS, *calling out to Robespierre*  
+You believe in that, do you? You fall for such nonsense?
 
 *Robespierre turns his back on him.*
 
-CLOOTS *(to Fauchet)*. Who is he?
+CLOOTS, *to Fauchet*  
+Who is that?
 
-FAUCHET *(in a low voice)*. A provincial deputy, who gives somewhat ridiculous speeches to the Assembly, but well-intentioned.
+FAUCHET, *in an undertone*  
+A deputy from the provinces, who makes speeches in the Assembly that are a little ridiculous, but well-meant.
 
-CLOOTS. He's quite eloquent when he keeps quiet. — I'll convert him.
+CLOOTS  
+He is eloquent enough when he is silent. — I shall convert him.
 
-DESMOULINS. Leave God alone. It's a word like any other.
+DESMOULINS  
+Do leave God in peace. It is a word like any other.
 
-CLOOTS. Words are more murderous than men. It's on that one, for centuries, that tyrants and their armies have leaned.
+CLOOTS  
+Words are more murderous than men. It is on that one, for centuries, that tyrants and their armies have leaned.
 
-DESMOULINS. All the more reason to put God in our Constitution. We seduce Him secretly; we make Him cross over to the camp of Liberty. Hush! Don't tell! Isn't that right, Monsieur Abbé?
+[p. 108] DESMOULINS  
+All the more reason to put God in our Constitution. We are debauching him in secret; we are bringing him over to the camp of Liberty. Hush! it must not be said! Is that not so, Monsieur l'abbé?
 
-FAUCHET. My poor friends, do believe that the good Lord is no more foolish than anyone, and there's no reason He shouldn't prefer justice and liberty to their enemies.
+FAUCHET  
+My poor friends, do believe that the good God is no stupider than anyone else, and that there is no reason why he should not prefer justice and liberty to their enemies.
 
-CLOOTS. If He existed, He would be a sovereign, therefore unjust and despotic. No sovereign of the world, but the Lord Human Race!
+CLOOTS  
+If he existed, he would be a sovereign, therefore unjust and a despot. No sovereign of the world, but the Lord Human Race!
 
-HULIN. Ah! the blessed chatterboxes! They make war on God as if He were the point. Gentlemen, if you please, let us come back to the matter at hand. The king attacks us any moment now. Let us deal with the king. As for God, we have time to manage.
+HULIN  
+Ah! the damned chatterers! they make war on God, as if it were he who was in question... Gentlemen, if you please, let us come back to the point. The king is going to attack us presently. Let us attend to the king. As for God, we have time to turn around.
 
-THE BOURGEOIS *(shaking their heads)*. Ah, as to that, what can be done? The revolution was started too early. Why was the people aroused? We weren't ready.
+THE BOURGEOIS, *shaking their heads*  
+Ah! as for that, what is to be done? The revolution was begun too soon. Why did they stir up the people? We were not ready.
 
-DESMOULINS *(stung)*. It wasn't we who started it. The declaration of war came from Versailles. And besides, even if one had wished it, one couldn't have waited. We had to speak, we had to act.
+[p. 109] DESMOULINS, *nettled*  
+It is not we who began. The declaration of war came from Versailles. And besides, even had one wished it, one could not wait. It was necessary to speak, it was necessary to act.
 
-THE BOURGEOIS. True. Fate willed it.
+THE BOURGEOIS  
+That is true. Fate willed it.
 
-HULIN. But in the end, is there no hope?
+HULIN  
+But after all, is there no hope?
 
-THE BOURGEOIS. — Perhaps, if the provinces imitated Paris.
+THE BOURGEOIS  
+— Perhaps, if the provinces imitated Paris.
 
-— Alone, it won't dare anything.
+— Alone, they will dare nothing.
 
-— Besides, it knows nothing.
+— Besides, they know nothing.
 
-HULIN. But what should we do?
+HULIN  
+But we, what ought we to do?
 
-THE BOURGEOIS. — Negotiate with the court?
+THE BOURGEOIS  
+— Negotiate with the court?
 
-— It won't even agree to discuss with us.
+— It will not even consent to discuss with us.
 
-— Its first condition would be the surrender of the movement's leaders.
+— Its first condition would be that the leaders of the movement be delivered up to it.
 
-FAUCHET. If it sufficed for a few men to surrender themselves to buy the freedom of the rest!
+FAUCHET  
+If only it were enough for a few men to deliver themselves up to redeem the liberty of the others!
 
-CLOOTS. There's my priest again, with his old ideas of sacrifice!
+[p. 110] CLOOTS  
+There is my curé all over, with his old ideas of sacrifice!
 
-DESMOULINS. To surrender the people's leaders would be to surrender the people!
+DESMOULINS  
+To deliver up the leaders of the people would be to deliver up the people!
 
-CLOOTS. Why are you throwing in the towel? Patience! If it's tomorrow, in ten years, in a century, we are sure of victory.
+CLOOTS  
+Why must you throw the helve after the hatchet? Patience, now! Be it tomorrow, be it in ten years, be it in a century, we are sure of victory.
 
-HULIN. If it's not tomorrow, it's a bit late for us.
+HULIN  
+If it is not tomorrow, it is a little late for us.
 
-CLOOTS. It will be tomorrow. The hour has struck. Man has come of age; he takes possession of the earth. The harvest of revolt rises on the fields. Leave it to us: we shall appeal to all the free men of the universe.
+CLOOTS  
+It will be tomorrow. The hour has struck. Man has come of age; he is taking possession of the earth. The harvest of revolt is rising over the fields. Leave it to us: we are going to appeal to all the free men of the universe.
 
-HULIN. A thin army. We haven't time to wait.
+HULIN  
+A meager army. We have not the time to wait.
 
-DESMOULINS. Robespierre, you're silent. Do you doubt our cause?
+DESMOULINS  
+Robespierre, you are silent. Do you doubt our cause?
 
-ROBESPIERRE. I do not doubt justice: it is with us. But I know that the justice of a cause is, in this world, a reason for it to be crushed. No matter. It is our inflexible duty to defend it to the end. Woe to whoever quibbles with his duty and tries to evade it. Our goal is not victory, but virtue.
+[p. 111] ROBESPIERRE  
+I do not doubt justice: it is with us. But I know that the justice of a cause is, in the world, a reason for its being crushed. No matter. It is our inflexible duty to defend it to the end. Woe to him who haggles over his duty, and tries to evade it. Our aim is not victory, but virtue.
 
-DESMOULINS. I recognize my Roman, with his eternal maxim: the worst is always certain. Your encouragements have an infallible effect on me: they strip me of all courage. Your stoicism is a sheet of ice. Your words are a perpetual knell.
+DESMOULINS  
+There I recognize my Roman, with his eternal maxim: the worst is always certain. Your encouragements have an infallible effect on me; they take away all my courage. It is ice, that stoicism of yours. Your words are a perpetual knell.
 
-HULIN. Well, I see that in the way of advice, you have no other than to do as one does in Paris when it rains: let it rain. Yet we must decide! I ask only to march; but tell me where to go! If only Hoche were here! — Well, let us do our best. I hope no more than you; but at least we can hold out long enough to make it cost those who try to flush us from our den. Let each arm himself for the fight. There is no other alternative.
+HULIN  
+Come, I see very well that in the matter of advice, you have none other than to do as they do in Paris, when it rains: let it rain. And yet we ought to make up our minds! — I ask nothing better than to march; but let someone tell me where to go! — Ah! why is Hoche not here! — Well, let us do our best. I have no more hope than you; but at least we can hold out long enough to make those who try to force us in our lair smart for it. Let each man arm himself then for the struggle. There is no other alternative left.
 
-ROBESPIERRE. If Paris cannot be defended, let Paris be burned, let Paris be wiped from the earth rather than be returned to slavery. One day, Liberty will rise from our ashes.
+[p. 112] ROBESPIERRE  
+If Paris cannot be defended, let Paris be burned, let Paris be wiped from the earth rather than be given back to slavery. One day, Liberty will be reborn from our ashes.
 
-DESMOULINS *(looking out the window)*. Who wanders haggard and staggering, with furious gestures, bumping into walls?
+DESMOULINS, *looking out of the window*  
+Who is that wandering, haggard and staggering, with furious gestures, and knocking against the walls?
 
-HULIN *(looking)*. It's that madman Marat.
+HULIN, *looking*  
+It is the madman Marat.
 
-*Marat, hatless, clothing open and disheveled, eyes starting from his head, hair in the wind, walks with great strides in the street, staggering at times as if drunk, shaking his fist at the sky and striking the walls of the houses.*
+*Marat, hatless, his clothes open and disordered, his eyes starting from his head, his hair in the wind, strides along the street, tottering at moments, as if drunk, shaking his fist at the sky, and striking the walls of the houses.*
 
-MARAT *(in the street)*. O night! What crushing mass you weigh upon this city! — Inert and empty nothingness, death is in you. The death of this people, the death of my thoughts, the death of my Liberty! O God! And they sleep! Are they already dead? They always have been. — I wander through the streets, like a dog howling at death, in this funeral vigil, beneath these lights that illuminate Liberty's funeral. — Supreme Being, were we not worthy of this Good, whose presentiment you had placed in the hearts of a few chosen ones? — Then burn these men, scourge them — so that from the excess of suffering, their souls may rise more quickly to the truth! Strike! Hasten by your blows the advent of justice! — O God! To be vanquished, vanquished again, all one's life vanquished! To feel within oneself this force, these tempests, all the powers of the Revolution, ready to overturn the idols of the past — and to be vanquished! Liberty! Liberty! Shall I not tear you from the prison of this breast, of this sky, of this world, where you hide, like the spark in the stone! — Rise from the earth! Rise from this city! I want you! I want you, Liberty!
+MARAT, *in the street*  
+O night! With what a crushing mass you weigh upon this city! — Inert and empty nothingness, death is in you. The death of this people, the death of my thoughts, the death of my Liberty!... O God! and they are asleep! Are they dead already? They have always been so. — I wander through the streets, like a dog that howls at death, in this funeral vigil, beneath these lights that illumine the obsequies of Liberty. — Supreme Being, were we not worthy of that Good, whose presentiment you had placed in the hearts of [p. 113] a chosen few? — Then, burn these men, scourge them, — that, from the excess of sufferings, their soul may rise more quickly to the truth! Strike! hasten by your blows the advent of justice! — O God! to be vanquished, vanquished again, all one's life vanquished! To feel within oneself this force, these tempests, all the powers of the Revolution, ready to overthrow the idols of the past, — and to be vanquished! Liberty! Liberty! shall I not tear you from the prison of this breast, of this sky, of this world, where you hide, like the spark in the stone! — Come forth from the earth! Come forth from this city! I want you! I want you, Liberty!
 
-*He bloodies his fists, striking the walls.*
+*He bloodies his fists, striking them against the walls.*
 
-ROBESPIERRE *(inside the house. He has risen and joined his hands with emotion. The others have risen instinctively around him, watching him, and listen reverently. The two voices of Robespierre and Marat answer each other like a prayer)*. O Liberty! So many centuries you have struggled against a hostile universe! After so many sufferings, you had broken through the chaos. The light of your eyes appeared to us at last. So near to us, so patiently, so dearly awaited, will you forsake us? Will your gaze be extinguished — for how many centuries more? The globe lies buried in darkness. Light, will you not rise at last?
+ROBESPIERRE, *inside the house. He has risen and has clasped his hands with emotion. The others have risen instinctively around him, looking at him, and listen to him religiously. The two voices of Robespierre and of Marat answer each other like a prayer.*  
+O Liberty! for so many centuries, you have struggled against the hostile universe! After so many sufferings, you had made your way to the light through the chaos. The light of your eyes was appearing to us at last. So near to us, so patiently, so dearly awaited, will you abandon us? Will your gaze be extinguished, — for how many centuries more? The globe is buried in darkness. Light, will you not rise at last?
 
-*Outside, the joyful and clear voice of Hoche is heard, amid the cheers and laughter of the crowd. The windows of the houses open. People appear and lean out to see.*
+*From outside is heard the joyous, clear voice of Hoche, amid the acclamations and laughter of the crowd. The windows of the houses open. People appear, and lean out to see.*
 
-HULIN *(at the window)*. It's Hoche! I hear his laugh! — Ah! That does one good!
+[p. 114] HULIN, *at the window*  
+It is Hoche! I hear his laugh! — Ah! that does one good!
 
-*Hoche enters, amid a troop of French Guards armed like him, and a crowd that laughs and shouts. La Contat stands out above all by her high spirits. Marat, slumped on the steps of a house, straightens up, suspicious and uneasy.*
+*Hoche enters, in the midst of a troop of gardes françaises armed like himself, and of a crowd that laughs and shouts. La Contat stands out among them all by her high spirits. Marat, who had sunk down on the steps of a house, draws himself up again, uneasy and suspicious.*
 
-HOCHE *(laughing, showing his comrades the popular fortifications)*. Look at this work. Who is the Vauban who built this? Ah, the brave people! I could kiss you all. — What trouble they've taken! And for what, good God? — Friends, against whom is all this? Against your friends? The enemy won't come, trust me!
+HOCHE, *laughing, showing his comrades the people's fortifications*  
+Just look at that work. Who is the Vauban who built that? Ah! the good people! I could embrace you all. — What trouble they have gone to! — And what for, good God? — Eh! my friends, against whom is all this? Is it against your friends? The enemies will not come, come now, be easy!
 
-THE PEOPLE *(joined by Hulin, Desmoulins, and some from the windows)*. Long live the French Guards!
+THE PEOPLE, *with whom mingle Hulin, Desmoulins, and some of those who are at the window*  
+Long live the gardes françaises!
 
-*Marat springs before Hoche and bars his way, arms outstretched.*
+*Marat rushes in front of Hoche and bars his way, his arms outstretched.*
 
-MARAT. Halt, soldier! Not one step farther!
+MARAT  
+Halt, soldier! Not one step more!
 
-*The astonished crowd speaks confusedly and presses forward to see.*
+*The astonished crowd talks confusedly, and presses forward to see.*
 
-CLOOTS. What's wrong with him? Has he lost his mind?
+CLOOTS  
+What is the matter with him? Is he losing his head?
 
-HULIN. That happened long ago.
+HULIN  
+That was done long ago.
 
-MARAT. Surrender your saber! Surrender your weapons, all of you!
+[p. 115] MARAT  
+Surrender your saber! Surrender your weapons, all of you!
 
-DESMOULINS. He's going to get himself hacked to pieces.
+DESMOULINS  
+He is going to get himself cut to pieces.
 
-THE FRENCH GUARDS. What, you rogue! — Surrender my saber? — I'll return it in your belly!
+THE GARDES FRANÇAISES  
+What, rascal! — Surrender my saber? — I'll surrender it to you in the belly.
 
-THE PEOPLE. Beat him up!
+THE PEOPLE  
+Beat his brains out!
 
-HOCHE. Peace. Let me explain myself with him. I know him. — Let go, friend!
+HOCHE  
+Peace. Let me have it out with him. I know him. — Let go of me, friend!
 
-MARAT *(rising on tiptoe to take Hoche by the collar)*. Surrender your saber!
+MARAT, *rising on tiptoe to seize Hoche by the collar*  
+Surrender your saber!
 
-HOCHE *(calmly freeing himself and, with his hand placed on Marat, holding him still despite his contortions)*. And what will you do with it, my boy?
+HOCHE, *freeing himself calmly and, with his hand laid upon him, holding him in place despite his contortions*  
+And what will you do with it, my lad?
 
-MARAT. I'll prevent you from stabbing liberty.
+MARAT  
+I shall prevent you from stabbing liberty.
 
-HOCHE. You suspect those who come to give their blood to the people?
+HOCHE  
+You suspect those who come to give their blood to the people?
 
-MARAT. Who proves your loyalty? Why should I trust unknown soldiers?
+[p. 116] MARAT  
+What proves your loyalty to me? Why should I have confidence in unknown soldiers?
 
-THE FRENCH GUARDS. Smash his head, Hoche!
+THE GARDES FRANÇAISES  
+Break his head, Hoche!
 
 *Hoche calms them with a gesture, looks at Marat with a smile, and lets him go.*
 
-HOCHE. He's right. Why should he trust us? He hasn't seen us at work.
+HOCHE  
+He is right. Why should he have confidence in us? He has not seen us at work.
 
-*Marat, taken aback, suddenly becomes silent and motionless, staring at Hoche, listening to his words.*
+*Marat, taken aback, becomes abruptly silent and motionless, looking at Hoche, listening to his words.*
 
-THE FRENCH GUARDS. Blast! It's a bit much to let ourselves be accused, when we're risking death for these birds!
+THE GARDES FRANÇAISES  
+Good Lord! It is a bit much to let oneself be accused, when one is risking death for those fellows!
 
-HOCHE. Bah! He doesn't know us; it doesn't matter. *(Kindly.)* You're wrong, Marat; but you do well to watch over the people. *(To the people.)* We understand each other in half a word, comrades; it took us only a moment to feel that we were decent men, and to have faith in one another. Yet he's not wrong to give you a lesson in prudence; we are in wartime, and you have the right to demand an account from everyone; no one can escape it.
+HOCHE  
+Bah! he does not know us, it does not matter. *Kindly.* You are mistaken, Marat; but you do well to watch over the people. *To the people.* We understand one another at half a word, comrades; it took us only an instant to feel that we were good people, and to have faith in one another. And yet he is not wrong to give you a lesson in prudence, we are in time of war; [p. 117] you have the right to demand an accounting of everyone, no one can evade it.
 
-THE PEOPLE. We know you, Hoche, you're a friend.
+THE PEOPLE  
+We know you, Hoche, you are a friend.
 
-HOCHE. Be wary of your friends. *(Smiling.)* I don't say that for myself. Besides, you're still in too poor a position to have many friends; they're not very dangerous. But you'll see them come when you are powerful, and that's when you must keep your eyes open.
+HOCHE  
+Beware of your friends. *Smiling.* I do not say that for myself. For the rest, you are still in too bad a situation to have many friends; they are not very dangerous. But you will see them come when you are powerful, and it is then that you will have to keep your eyes open.
 
-THE FRENCH GUARDS. He's good with his advice. He wants us to be prudent, and he doesn't distrust anyone.
+THE GARDES FRANÇAISES  
+He is a fine one with his advice. He wants us to be prudent, and he distrusts no one.
 
-HOCHE *(laughing)*. Oh! As for me, when two eyes please me, I always let myself be taken in. But if I'm a fool, that's only my affair. You have the world to save. Don't imitate me. We are a few hundred French Guards. Our officers, who knew our sympathies for the people, tried to send us to Saint-Denis to keep us away from you. We left the barracks, and we offer you our sabers. To reassure Marat, divide us into groups of ten or twenty, and let each group be embedded in a popular battalion. Thus you will be masters of us, and we can guide you and give you training. As for me, Marat, will you come with me? There will be profit for both of us. You'll see that there are still decent men, and perhaps you'll teach me to beware of traitors, though I fear you'll waste your effort.
+HOCHE, *laughing*  
+Oh! as for me, when two eyes please me, I always let myself be caught by them. But if I am a fool, that concerns only me. You, you have the world to save. Do not imitate me. We are a few hundred gardes françaises. Our officers, who knew our sympathies for the people, wanted to send us to Saint-Denis to remove us from you. We have left the barracks, and we offer you our sabers. To reassure Marat, divide us into groups of ten or of twenty, and let each [p. 118] of these groups be enclosed in a battalion of the people. Thus, you will be masters of us, and we shall be able to direct you and see to your apprenticeship. As for me, Marat, will you accompany me? There will be profit in it for us both. You will see that there are good people still, and perhaps you will teach me to distrust traitors, though I fear you may be wasting your pains.
 
-*Marat, who has not ceased devouring Hoche with his eyes and following his words with violent attention, steps forward.*
+*Marat, who has not ceased to devour Hoche with his eyes, and to follow his words, with violent attention, comes toward him.*
 
-MARAT. I was wrong.
+MARAT  
+I was mistaken.
 
-HOCHE *(extending his hand with a smile)*. How tiring it must be to always suspect! I'd rather die.
+HOCHE, *holds out his hand to him with a smile*  
+How tiring it must be always to suspect! I would rather die.
 
-MARAT *(sighing)*. So would I. — But as you said just now: it's not about us; it's about the Nation.
+MARAT, *sighing*  
+So would I. — But you said it just now; it is not we who are in question, it is the Nation.
 
-HOCHE. Then continue to be the vigilant eye of the people. But I don't envy you; my task is easier.
+HOCHE  
+Continue then to be the vigilant eye of the people. But I do not envy you, my task is easier.
 
-MARAT *(looking at Hoche)*. O Nature, if the eyes and voice of this man are false, there is no more honesty. Soldier, I offended you before all. Before all, I ask your pardon.
+MARAT, *looking at Hoche*  
+O Nature, if the eyes and the voice of this man are liars, there is no honesty left. Soldier, I [p. 119] offended you before all. Before all, I ask your pardon.
 
-HOCHE. You haven't offended me. No one knows better than I what a military chief is, and the dangers he poses to Liberty. "Military government is that of slaves; it cannot suit men. We abhor it" as you do. (1) We come of our own will to break the blind force we hold in our hands. We bow the army at the feet of reason. Open your arms to us, make room for us at the family table, give us back our lost liberty, our chained conscience, our right to be men like you, your equals and your brothers. Soldiers, let us become People again. And you, People, all of you, become the Army! Defend yourself, defend us, defend our threatened soul! Let us join hands, embrace, be but one single heart! — Friends! Each for all! All for all!
+HOCHE  
+You did not offend me. No one knows better than I what a military leader is, and the dangers he brings upon Liberty. "Military government is that of slaves, it cannot be fitting for men. We abhor it" as you do. (1) We have just, of our own accord, broken the blind force that we have in our hands. We bend the army at the feet of reason. Open your arms to us, make room for us at the family table, give us back our lost liberty, our fettered conscience, our right to be men like you, your equals and your brothers. Soldiers, let us become People again. And you, People, the whole of you, become an Army; defend yourself, defend us, defend our soul under attack! Let us join hands, let us embrace, let us be but a single heart! — Friends! — Each for all! All for all!
 
-*(1) Words of Hoche.*
+[footnote: (1) Hoche's words.]
 
-THE PEOPLE AND THE SOLDIERS *(in the grip of a transport of love and fraternal enthusiasm, weeping, embracing, and laughing, crying)*. Yes! For you! For you! For our brothers of the people! For our brothers the soldiers! For all who suffer! For all the oppressed! For all men!
+THE PEOPLE AND THE SOLDIERS, *in the grip of an intoxication of love and fraternal enthusiasm, weep, embrace, and laugh, crying out*  
+Yes! for you! for you! for our brothers of the people! for our soldier brothers! for all those who [p. 120] suffer! for all the oppressed! for all men!
 
-*These exclamations cross in disorder, from all sides at once, from the people, the soldiers, the street, the windows, the balconies laden with women and children, from the house on the left, at whose window press Desmoulins, Hulin, Fauchet, Cloots, Robespierre.*
+*These exclamations cross one another in disorder, from all sides at once, from the people, from the soldiers, from the street, from the windows, from the balconies, laden with women and children, from the house on the left, at the window of which crowd Desmoulins, Hulin, Fauchet, Cloots, Robespierre.*
 
-HULIN *(at the window)*. Hurrah! Hoche! — At last! There's the one who dispels the sadness!
+HULIN, *at the window*  
+Hurrah! Hoche! — At last! here is the one who dispels sadness!
 
-HOCHE *(warmly)*. Is that you, Hulin? What are you doing in there? What are you all doing there in the night? You're brooding, naturally. What folly to shut yourselves in like this on this fine July night! A man is sad when he isolates himself from others. It's this cellar air that breeds suspicion and doubt. Get out of your houses! Long enough we've been forced to stay walled up at home. Now it's in the street, in the open air that we must live! Come feel the morning rising! The captive City breathes deeply; the breath of the meadows comes over our walls, and the armies that blockade them, to bring us the greeting of the fraternal countryside. The wheat is ripe: we shall reap it.
+HOCHE, *in a friendly tone*  
+Is that you, Hulin? What are you doing there? What are you doing there, all of you, in the night? You are brooding on black thoughts, naturally. What madness to shut oneself up like this on this beautiful July night! Man is sad, when he isolates himself from others. It is that cellar air which inspires suspicions and doubts. Come out of your houses! We have been forced long enough to stay walled up in our homes. Now, it is in the street, it is in the open air that one must live! Come and feel the morning that is rising! The prisoner City breathes with full lungs; the breath of the meadows comes over our walls, and the armies that blockade them, to bring us the greeting of the brotherly countryside. The wheat is ripe: we are going to reap it.
 
-LA CONTAT. What a handsome lad! He spreads joy all around him. *(She goes toward Hoche.)*
+LA CONTAT  
+Ah! the handsome lad! he spreads joy around him. — *She goes toward Hoche.*
 
-HOCHE. Here you are, bouquet-seller of Liberty, Madame the Royalist, who ravaged the trees of the Palais-Royal with your lovely hands, to throw the people the cockades of liberation! I knew you'd come too. So you've come to believe in our cause?
+[p. 121] HOCHE  
+There you are, flower girl of Liberty, madame the royalist, who with your fair hands so heartily ravaged the trees of the Palais-Royal, to throw to the people the cockades of emancipation! I knew very well that you would come to it too. So you have ended by believing in our cause?
 
-LA CONTAT. I'll believe in anything you like. With a face like that — *(she points to him)* — I'll always be converted. *(The people laugh.)*
+LA CONTAT  
+I shall believe in anything you like. With a face like that one, — *she points to him* — I shall always be converted. — *The people laugh.*
 
-HOCHE *(laughing)*. That doesn't surprise me: I have the temperament of an apostle. — Well, come along; we don't refuse anyone. And take a pike: a girl like you ought to know how to defend herself.
+HOCHE, *laughing*  
+That does not surprise me: I have the temperament of an apostle. — Well then, take your place there; no one is refused. And take a pike: a girl like you must know how to defend herself.
 
-LA CONTAT. Not so fast! Don't enlist me so quickly! I'm watching, I'm applauding, I find the show amusing; but I'm not playing tonight.
+LA CONTAT  
+Gently now! do not enlist me so fast! I watch, I applaud, I find the spectacle amusing; but I am not playing tonight.
 
-HOCHE. You find this amusing? You find this a game? — Look at this poor wretch, whose bones stick out beneath his blouse, this woman holding out her milkless breast to this glassy-eyed child — does that amuse you, these creatures dying of hunger? And you call this a good comedy, this people which, having neither bread nor life assured for tomorrow, thinks only of the Constitution the Assembly is elaborating, of the rights of humanity, of eternal justice? — Don't you see that this is something as serious as a tragedy by Corneille?
+HOCHE  
+You find that amusing? you find that a game? — Look at this poor devil, whose bones jut out under his smock, this woman who holds out to that little one with glassy eyes her milkless breast, — that [p. 122] amuses you, these beings dying of hunger? and you judge it a good comedy, this people who, having neither bread, nor life assured for tomorrow, think only of the Constitution which the Assembly is drafting, of the rights of humanity, of eternal justice? — Do you not see that it is something as serious as a tragedy by Corneille?
 
-LA CONTAT. Why, that's a game too.
+LA CONTAT  
+Well! that too is a game.
 
-HOCHE. Nothing is a game. Everything is serious. Cinna and Nicomède exist as I do.
+HOCHE  
+Nothing is a game. Everything is serious. Cinna and Nicomède exist as I do.
 
-LA CONTAT. Strange fellow. The authors and actors do these things in pretense, and you take them for real: isn't that curious?
+LA CONTAT  
+Strange boy. The authors and the actors do these things in pretense, and you take them for true: is it not curious?
 
-HOCHE. You're wrong; you don't know yourself. I know you better than you know yourself.
+HOCHE  
+You are mistaken, you do not know yourself. I know you better than you do yourself.
 
-LA CONTAT. You amuse me. And how do you know me?
+LA CONTAT  
+You amuse me. And how do you know me?
 
-HOCHE. I've heard you at the theater; I've seen your passion in your roles.
+HOCHE  
+I have heard you at the theater; I have seen your passion in your roles.
 
-LA CONTAT. If you think I feel them!
+[p. 123] LA CONTAT  
+If you think I feel them!
 
-HOCHE. You may deny it all you like; your instinct feels them for you. A force is never an illusion. You are perhaps only the instrument of that force within you. No matter; it drives you. I know better than you what destiny will make of you.
+HOCHE  
+Deny it as you may, your instinct feels them for you. A force is never an illusion. You are perhaps only the instrument of the one that is in you. No matter, it leads you. I know better than you what destiny will make of you.
 
-LA CONTAT. What, then?
+LA CONTAT  
+What, then?
 
-HOCHE. What is strong must go with what is strong. You will be on our side.
+HOCHE  
+What is strong must go with what is strong. You will be of our party.
 
-LA CONTAT. But if I don't believe in it!
+LA CONTAT  
+But come, if I do not believe in it!
 
-HOCHE. Pah! What does that matter? Everything is a matter of temperament. There are only two parties in the world: the healthy and the sick. What is healthy goes toward life. Life is with us. Come.
+HOCHE  
+Pooh! What does that matter? Everything is an affair of temperaments. There are only two parties in the world: the healthy and the sick. What is healthy goes toward life. Life is with us. Come.
 
-LA CONTAT. With you, gladly.
+LA CONTAT  
+With you, gladly.
 
-HOCHE. Decidedly, you don't mince words! — Well! We'll see about that later, if we have time to think about it.
+[p. 124] HOCHE  
+Decidedly, you do not mince your words! — Well! we shall see about that later, if we have time to think of it.
 
-LA CONTAT. There's always time for love.
+LA CONTAT  
+There is always time for love.
 
-HOCHE. You've been told that too often. You imagine our Revolution is going to dissolve into a love affair? Little females! For fifty years you've been accustomed to governing everything in France, to having everything brought back to you, to your whims, to your affectations — it doesn't enter your heads that anything else might take precedence over you? The games are over, Madame. This is a serious match, and the stake is the world. Make way for men! — And if you dare, follow us into battle, support us, share our faith; but by God, don't go troubling it! You don't weigh much beside it. — No hard feelings, Contat! A fling, I haven't the time. A love, my heart is taken.
+HOCHE  
+You have been made to believe it too much. You imagine that our Revolution is going to tumble into a love story? Ah! little females! for the fifty years that you have been accustomed to govern everything in France, that everything has been brought back to you, to your caprices, to your dainty airs, does it not enter your heads that one might put any other object before you? The games are over, madame. This is a serious match, whose stake is the world. Make way for the men! — And if you dare, follow us into the battle, sustain us, share our faith; but, by God! do not go and trouble it! You do not weigh much beside it. — No hard feelings, Contat! A passing fancy, I have not the time. A love, my heart is taken.
 
-LA CONTAT. By whom?
+LA CONTAT  
+By whom?
 
-HOCHE. By Liberty.
+HOCHE  
+By Liberty.
 
-LA CONTAT. I'd like to know what this girl looks like.
+[p. 125] LA CONTAT  
+I should very much like to know what this girl looks like.
 
-HOCHE. A bit like you, I imagine. Good and healthy, well built, blonde, ardent, bold, but scrubbed of your paint, your beauty patches, your affectations, your ironies, acting instead of mocking those who act, breathing into men — instead of your provocative sweetness and equivocal innuendos — words of action, devotion, and fraternity. I am the lover of that woman. When you are she, you'll have me. There's my declaration!
+HOCHE  
+A little like you, I fancy. Quite healthy, well built, blonde, ardent, audacious, but washed clean of your paint, of your beauty spots, of your affectations, of your ironies, acting instead of mocking those who act, breathing to men, instead of your provoking insipidities and your equivocal innuendoes, words of action, of devotion and of fraternity. Of that one, I am the lover. When you are that one, you shall have me. There is my declaration!
 
-LA CONTAT. I like it. I'll have you. — Let's go fight!
+LA CONTAT  
+It pleases me. I shall have you. — Let us go and fight!
 
-*She snatches a musket from her neighbor, and declaims to the people, with joyful enthusiasm, a few lines from* Cinna.
+*— She snatches a musket from her neighbor, and declaims to the people, with joyous enthusiasm, a few lines from* Cinna.
 
-*Fear not success that stains thy memory!*  
-*The good and ill alike augment thy glory;*  
-*And in such a design, failure's mere cost*  
-*Risks but thy life, and not thine honor lost.*  
-*Look on the fate of Brutus and of Cassius:*  
-*Is the splendor of their name thereby obscured?*  
-*Did they die wholly with their great designs?*  
-*Are they not counted still among the last of Romans?*  
-*Go march in their steps where honor calls thee!*
+Fear no outcome that might sully your memory!  
+The good and the bad are equal for your glory;  
+And in such a design the want of good fortune  
+Puts in peril your life, and not your honor;  
+Look at the misfortune of Brutus and of Cassius:  
+Is the splendor of their name obscured by it?  
+Did they die entire with their great designs?  
+Are they no longer counted as the last of the Romans?  
+. . . . . . . . . .  
+Go, walk in their steps where honor invites you!
 
-*She throws herself into the ranks of the people, who burst into applause.*
+*She throws herself into the midst of the ranks of the people, who burst into applause.*
 
-HOCHE. That's the spirit! Let Corneille guide us! Shake before us the torch of heroism!
+[p. 126] HOCHE  
+Well done! Let Corneille guide us! Shake before our steps the torch of heroism!
 
-HULIN *(at the window)*. Where are you going?
+HULIN, *at the window*  
+Where are you going?
 
-HOCHE. Where are we going? *(He raises his eyes and sees, at the house across the way, little Julie, half undressed, leaning out the window, animated and joyful.)* — Ask this little one, whose eyes are as bright as a nest of mice! I want her to speak the answer that is in all our hearts. Be our voice, innocent one! Where are we going? Where must we go?
+HOCHE  
+Where are we going? — *He raises his eyes, and looks, at the house opposite, at little Julie, half undressed, who is leaning out of the window, animated and joyous.* — Ask this little one, with eyes as lively as a potful of mice! I want her to speak the answer that is in the hearts of us all. Be our voice, innocent one! Where are we going? Where must we go?
 
-JULIE *(leaning her whole body out the window — held back by her mother — stretching out her arms and crying with all her might)*. To the Bastille!
+JULIE, *leaning with her whole body out of the window, — held back by her mother, — stretching out her arms and crying with all her might*  
+To the Bastille!
 
 *Explosion of cries from the people.*
 
-THE PEOPLE. To the Bastille!
+THE PEOPLE  
+To the Bastille!
 
-*A furious outcry from which burst forth clashing and frenzied apostrophes that erupt from every quarter, at once or in succession, shared among groups or isolated individuals — workers, bourgeois, students, and women.*
+*Furious vociferation, from which stand out abrupt and frenzied apostrophes that burst forth from all sides, at once, or in succession, divided among groups or isolated individuals, workmen, bourgeois, students and women.*
 
-THE PEOPLE *(in the grip of a wild exaltation)*. The Bastille! The Bastille! — At last! — Smash this yoke! — Tear off this collar! — Overthrow this crushing, stupid mass! — This eternal monument of our defeat and degradation! — The tomb of those who dared speak the truth! — Those wretches, walled up alive by the execrable despotism! — Voltaire's dungeon! — Mirabeau's dungeon! — Liberty's dungeon! — To breathe! To breathe! — We want the Bastille! — Monster, you shall fall! — We'll raze you from summit to base, devourer of men, assassin, coward, coward, bandit!
+THE PEOPLE, *in the grip of a mad exaltation*  
+The Bastille! the Bastille! — At last! — To break this yoke! — To tear off this collar! — To overthrow this crushing and stupid mass! — This eternal [p. 127] monument of our defeat and of our abasement! — The tomb of those who dared to tell the truth! — Those wretches, walled up alive by execrable despotism! — The dungeon of Voltaire! — The dungeon of Mirabeau! — The dungeon of Liberty! — To breathe! to breathe! — We want the Bastille! — Monster, you shall fall! — We shall raze you from the summit to the base, devourer of men, murderer, coward, coward, bandit!
 
-*They shake their fists at it, urge each other on, their faces congested, hoarse from shouting. Desmoulins and Cloots have been caught by the contagion. Cloots has come out of the house through the door; Desmoulins has jumped through the window. Hulin, Robespierre, and Marat wave their arms, trying to make themselves heard; one understands they disapprove of the people, but their voices are lost in the tumult.*
+*They shake their fists at it, excite one another, their faces congested, hoarse from shouting. Desmoulins and Cloots have let themselves be won over by the contagion. Cloots has come out of the house by the door, Desmoulins has jumped out of the window. Hulin, Robespierre, Marat, wave their arms, try to make themselves heard; one understands that they disapprove of the people, but their voices are lost in the tumult.*
 
-HULIN *(when he can finally make himself heard, shouting)*. You're mad, mad! We'll smash our faces against that mountain!
+HULIN, *when he can at last make himself heard, shouting*  
+You are mad, mad! We are going to break our heads against that mountain!
 
-MARAT *(crossing his arms)*. I admire how much trouble you take to free a few aristocrats. Don't you know there are only rich people in there? It's a luxury prison, made only for them. Let them settle their affairs among themselves: it's none of your business.
+MARAT, *folding his arms*  
+I admire you for giving yourselves so much trouble to deliver a few aristocrats. But do you not know, then, that there are only rich men in there? It is a prison of luxury, which is made only for them. Let them settle their affairs among themselves: that does not concern you.
 
-HOCHE. Every injustice is our business. Our Revolution is not a family affair. If we're not rich enough to have relatives in the Bastille, we're rich enough to adopt the rich, unhappy like us. Every man who suffers unjustly is our brother.
+HOCHE  
+Every injustice concerns us. Our Revolution is not a family affair. If we are not [p. 128] rich enough to have relatives in the Bastille, we are rich enough to adopt the rich, unhappy like ourselves. Every man who suffers unjustly is our brother.
 
-MARAT. You're right.
+MARAT  
+You are right.
 
-THE PEOPLE. We want the Bastille!
+THE PEOPLE  
+We want the Bastille!
 
-HULIN. But in the end, you madmen, with what will you take it? We have no weapons, and they do!
+HULIN  
+But after all, you madmen, with what will you take it? We have no arms, and they have them!
 
-HOCHE. Precisely. Let's go take them.
+HOCHE  
+Precisely. Let us go and take them.
 
-CLOOTS *(rolling up his sleeves)*. *Gaudeamus!* I've been acting by syllogism long enough. I'm going to limber up my fists.
+CLOOTS, *rolling up his sleeves*  
+*Gaudeamus!* I have been acting by dint of syllogisms long enough. I am going to stretch my fists.
 
-FAUCHET. You are my parishioners, you promised to follow me; I will show you the way.
+FAUCHET  
+You are my parishioners, you have promised to follow me; I shall show you the way.
 
-CLOOTS. The parish of the Bastille! That one, I'm in! Abbé, for once, I'll serve you the mass.
+CLOOTS  
+The parish of the Bastille! To that one, I belong! Abbé, for once, I shall serve your mass.
 
-*A murmur rises from the back.*
+*A murmur rises in the background.*
 
-A WORKER *(running in)*. I've come from the Left Bank. They're all on their feet — the Place Maubert, the Basoche, the Montagne Sainte-Geneviève; they're marching on the Invalides to take the weapons stored there, thousands of muskets. There are French Guards, monks, women, students, a whole army. The king's attorney and the curate of Saint-Étienne-du-Mont march at their head.
+[p. 129] A WORKMAN, *running up*  
+I come from the Left Bank. They are all up: the Place Maubert, the Basoche, the Montagne Sainte-Geneviève; they are marching on the Invalides, to take the arms in store there, thousands of muskets. There are gardes françaises, monks, women, students, a whole army. The king's prosecutor and the curé of Saint-Étienne-du-Mont are marching at their head.
 
-HOCHE. You asked for weapons, Hulin. Here they are.
+HOCHE  
+You were asking for arms, Hulin. Here are some.
 
-HULIN. It's not with a few hundred old arquebuses, rusted helmets, or even a few good cannons found at the Invalides, that one can take the Bastille. You might as well open a rock with a knife.
+HULIN  
+It is not with a few hundred old arquebuses, rusty helmets, or even with a few good cannon found at the Invalides, that one can take the Bastille. As well open a rock with a knife.
 
-HOCHE. It's not with cannons indeed that the Bastille will be taken. But it will be taken.
+HOCHE  
+It is not with cannon, indeed, that the Bastille will be taken. But it will be taken.
 
-HULIN. How?
+HULIN  
+How?
 
-HOCHE. The Bastille must fall. It will fall. The gods are with us.
+HOCHE  
+The Bastille must fall. It will fall. The gods are with us.
 
-HULIN *(shrugging)*. Which gods?
+[p. 130] HULIN, *shrugging his shoulders*  
+What gods?
 
-HOCHE. Justice, reason. You shall fall, Bastille!
+HOCHE  
+Justice, reason. You shall fall, Bastille!
 
-THE PEOPLE. You shall fall!
+THE PEOPLE  
+You shall fall!
 
-HULIN. I'd prefer more tangible allies. I don't believe much in any of this. No matter; it shall not be said that I let myself be outdone. I even intend to march first. You perhaps know better than I what must be done. But I will do it. — You want to go to the Bastille, you fools? Let's go.
+HULIN  
+I should prefer more palpable allies. I hardly believe in all that. No matter, it shall not be said that I let myself be outstripped. I even mean to march first. You know better than I, perhaps, what must be done. But I, I shall do it. — You want to go to the Bastille, imbeciles? — Let us go.
 
-HOCHE. Of course! You'll do everything, while always repeating that nothing can be done.
+HOCHE  
+Of course! You will do everything, while always repeating that it is impossible to do anything.
 
 *Gonchon returns with his patrol.*
 
-GONCHON. Here they are again! — Blast! — The vermin! Chase them from one side, they come out the other. — Is this how you obey me? Didn't I order you home? — *(Grabbing a man by the collar.)* You heard me, you; I recognize you, you were here before. Damn it! I've had enough! I'm going to have you arrested. I'm going to have you all arrested. We're charged with maintaining order. Any citizen who moves about the streets at night without a pass is suspect.
+GONCHON  
+There they are, back again! — Good God! — Ah! the vermin! One drives them out on one side, they come out again on the other. — Is this how I am obeyed? Did I not order you to go back into your houses? — *Seizing a man by the collar.* You heard me, you there, I recognize you, you were here just now. Damn it! I have had enough! I am going to have you arrested. I am going [p. 131] to have you all arrested. We are charged with order. Every citizen who goes about the streets at night without a pass is suspect.
 
-HOCHE *(laughing)*. The animal would like to make the people disappear!
+HOCHE, *laughing*  
+The brute would like to conjure away the people!
 
-MARAT. Who is this traitor who has decreed that he is the People? By what right does this odious voice give orders to the Nation? I know this big man, this Silenus face, bloated with vice, sweating debauchery and shamelessness. Does this monopolist claim to have the monopoly on the Revolution, as he had that of the orgies of his Palais-Royal? — Out of here! Or I'll have you arrested yourself by the sovereign People!
+MARAT  
+Who is this traitor who has taken it into his head to decree that he was the People? By what right does this odious voice give orders to the Nation? I know this fat man, this face of Silenus, bloated with vices, sweating debauchery and shamelessness. Does this monopolizer claim to have the monopoly of the Revolution, as he had that of the orgies of his Palais-Royal? — Out of here! or I shall have you arrested yourself by the sovereign People!
 
-GONCHON *(stammering)*. I am the representative of power, the elect of the central Committee.
+GONCHON, *stammering*  
+I am the representative of authority, the elect of the Central Committee.
 
-THE PEOPLE. The power is us! — The central Committee is our creature. You have only to obey.
+THE PEOPLE  
+Authority is ourselves! — The Central Committee is our elect. You have only to obey.
 
-MARAT *(with a fierce air that is at bottom only a sinister piece of clowning to amuse himself with Gonchon's terrors)*. We must beware of these traitors who rally to the people in order to destroy it. Hoche said it well: if we're not careful, we'll soon be overrun. I'm of the opinion that, to distinguish all those who have made themselves lackeys of the aristocrats, we should cut off their ears, or better yet the thumbs of their hands: it's an indispensable measure of prudence. *(The people laugh.)*
+MARAT, *with a fierce air which is at bottom only a sinister buffoonery to amuse himself with Gonchon's terrors*  
+One must beware of these traitors who rally to the people in order to ruin them. Hoche said it well: If we [p. 132] do not take care, we shall soon be invaded. I am of the opinion that, to distinguish all those who have made themselves the lackeys of the aristocrats, their ears should be cut off, or rather their thumbs: it is an indispensable measure of prudence. — *The people laugh.*
 
-GONCHON *(frightened, to Hoche)*. Soldier, you're here to lend force to the law.
+GONCHON, *frightened, to Hoche*  
+Soldier, you are here to lend a strong hand to the law...
 
-HOCHE. Get in line: no one will harm you. — And now, go ahead; we follow you.
+HOCHE  
+Stand there: no one will do you any harm. — And now, go in front, we are following you.
 
-GONCHON. You follow me? Where?
+GONCHON  
+You are following me? Where to?
 
-THE PEOPLE. To the Bastille!
+THE PEOPLE  
+To the Bastille!
 
-GONCHON. What?
+GONCHON  
+What?
 
-HOCHE. Naturally. To take the Bastille. You defend the people, gentlemen of the bourgeois militia? Then the front rank is yours. Lead the way, and no fuss. — You don't look pleased? — *(Leaning close to Gonchon's ear.)* I know your tricks, my good man; you're in correspondence with the Duke of Orléans. Come, peace, and walk straight: I've my eye on you, and I have only a word to say to Marat. It's not yet daylight; you could light our way, hung from one of these lanterns.
+HOCHE  
+Certainly. To take the Bastille. — You defend the people, gentlemen of the bourgeois militia? The first rank belongs to you, then. Go in front, and no ceremony. — You do not look delighted? — *Leaning to Gonchon's ear.* I know your tricks, my good fellow, you are in correspondence with the Duc d'Orléans... Come, quiet, and march straight: I have my eye on you, and I have only a word to say to Marat. It is not [p. 133] yet day; you could give us light, hung from one of these lanterns.
 
-GONCHON. Let me go home.
+GONCHON  
+Let me go home.
 
-HOCHE. No other alternative: be hanged, or take the Bastille.
+HOCHE  
+No other alternative: To be hanged, or to take the Bastille.
 
-GONCHON *(eagerly)*. Take the Bastille!
+GONCHON, *eagerly*  
+To take the Bastille!
 
 *The people laugh.*
 
-HOCHE. You're a brave one! — And we, people of the faubourg, let's not be outdone by the Montagne Sainte-Geneviève. Let Saint-Antoine not play the idler while Saint-Jacques battles with fists and sticks! Ring the bells, beat the drum, call the citizens to the districts! — *(To the electors and deputies.)* You, citizens, watch over the Hôtel de Ville; make sure no treachery is prepared behind our backs; take charge of the bourgeois! We're going to muzzle the beast. *(He points to the Bastille.)*
+HOCHE  
+You are a brave man! — And we, people of the faubourg, let us not be outdone by the Montagne Sainte-Geneviève. Let not Saint-Antoine play the idler, while Saint-Jacques lays about with fists and stick! Ring the bells, beat the drum, call the citizens to the districts. — *To the electors and the deputies.* You, citizens, watch over the Hôtel de Ville, prevent anyone from preparing some treachery behind our backs! take charge of the bourgeois! We, we are going to muzzle the beast.
 
-*Little Julie has come down with her mother, to the doorstep of her house; she has climbed on a post to see better, and watches Hoche with a mute and passionate insistence. Hoche looks at her and smiles.*
+*He points to the Bastille.*
 
-Hey, little one! You want to come too? You're dying to? *(She holds out her trembling hands, nodding yes, without speaking.)* Well, come! *(He lifts her and puts her on his shoulder.)*
+*Little Julie has come down with her mother, onto her doorstep; she has climbed onto a boundary stone to see better, and looks at Hoche with a mute and passionate insistence. Hoche looks at her, and smiles.*
 
-THE MOTHER. You're mad! Leave her! Taking her where people are fighting!
+Well! little one! you want to come too? you are burning [p. 134] to? — *She stretches out to him her quivering hands, nodding yes, without speaking.* Well then, come! — *He lifts her up and sets her on his shoulder.*
 
-HOCHE. Isn't she the one who sends us there? Here is our standard-bearer!
+THE MOTHER  
+You are mad! Leave her! To take her where there is fighting!
 
-THE MOTHER. Don't take her from me!
+HOCHE  
+Is it not she who is sending us there? Here is our standard-bearer!
 
-HOCHE. Come too, mother! No one should stay indoors today. Let the snail leave its shell. The whole city is leaving its prison. Let's leave nothing behind. This is not an army at war; it's an invasion.
+THE MOTHER  
+Do not take her from me!
 
-THE MOTHER. Well, yes. If we must die, better to be all together.
+HOCHE  
+Well! come too, mother! No one must stay in the houses today. Let the snail leave its shell. The whole city is coming out of its prison. Let us leave nothing behind. This is not an army at war, it is an invasion.
 
-HOCHE. Die? Come now! You only die when you want to die.
+THE MOTHER  
+Faith, yes. If one must die, better to be all together.
 
-*The sky brightens behind the houses and the dark mass of the Bastille.*
+HOCHE  
+Die? Come now! One dies only when one wants to die.
+
+*The sky grows light behind the houses and the dark mass of the Bastille.*
 
 Hurrah! See the day, the new day, the dawn of Liberty!
 
-JULIE *(who has held herself on Hoche's shoulder till now, quite smiling, excited, and mute, a finger in her mouth, begins to sing in a thin voice a national round of the time)*. Liberty, on this fine day / Come fill our souls.
+[p. 135] JULIE, *who until then has stayed on Hoche's shoulder, all laughing, excited, and mute, a finger in her mouth, begins to sing in a piping voice a national round of the time.*  
+Liberty, on this fine day  
+Come and fill our soul...
 
-HOCHE *(laughing)*. Do you hear this little sparrow?
+HOCHE, *laughing*  
+Do you hear this little sparrow?
 
 *The people laugh.*
 
-Come, cheerfully! Forward, toward the sun!
+Come, gaily! gaily! to meet the sun!
 
-*He takes up little Julie's tune as he sets off marching, and the entire mass of the people moves, joining their voices to the song of Hoche and the little girl. Immediately a small flute is heard accompanying the popular round in a brisk and piping way. To the music are mingled great enthusiastic clamors, the bells awakening from near and far, and confused noises that persist during the following scene. Gonchon and the trembling militiamen are pushed by a mocking and laughing crowd, among them la Contat and Hulin. Men and women come out of the houses, join the people, run after them. — A joyful tempest.*
+*He takes up little Julie's tune as he sets off; and the entire mass of the people moves forward, joining its voices to the song of Hoche and the little girl. There is at once a little flute to be found, which accompanies the popular round in a brisk and shrill fashion. With the music mingle great enthusiastic clamors, the bells that awaken one after another, and confused noises that persist during the following scene. Gonchon and the trembling militiamen are pushed along by a mocking and laughing crowd, among whom are la Contat and Hulin. Men and women come out of the houses, join the people, run after them. — A joyous tempest.*
 
-*While the people noisily flow out of the theater, Desmoulins, who accompanies them to the edge of the stage, retraces his steps, climbs hastily onto the barricade, goes to Lucile's window, and presses his face against the glass. During the end of the act, the noise of the people, the bells, the drums, continues to buzz outside; and a few stragglers still come out of the houses, but pay no attention to the lovers.*
+*While the people stream noisily out of the theater, Desmoulins, who accompanies them as far as the exit from the stage, retraces his steps, climbs hurriedly onto the barricade, goes to Lucile's window, and presses his face against the panes. During the end of the act, the noise of the people, of the bells, of the drums, continues to hum outside; and a few latecomers still come out of the houses, but pay no heed to the lovers.*
 
-CAMILLE *(in a low voice)*. Lucile.
+CAMILLE, *in a low voice*  
+Lucile...
 
-*The window opens softly. Lucile slips her arms around his neck.*
+*The window opens softly. Lucile puts her arms around his neck.*
 
-LUCILE. Camille.
+LUCILE  
+Camille...
 
 *They kiss.*
 
-CAMILLE. You were there?
+[p. 136] CAMILLE  
+You were there?
 
-LUCILE. Hush! They're asleep next door. I was there, hidden. I stayed the whole time. I listened and I saw everything.
+LUCILE  
+Hush!... They are asleep next door. I was there, hidden. I stayed the whole time. I was listening and I saw everything.
 
-CAMILLE. You didn't go to bed?
+CAMILLE  
+You did not go to bed?
 
-LUCILE. How could one sleep with all that racket? — Oh! Camille, how they cheered you!
+LUCILE  
+How could one sleep with all this din? — Oh! Camille, how they acclaimed you!
 
-CAMILLE *(pleased)*. You heard how they shouted?
+CAMILLE, *pleased*  
+You heard how they shouted?
 
-LUCILE. The windowpanes shook. I was laughing in my corner. I wanted to shout too. Since I couldn't, I did crazy things, I climbed on a chair, I... guess what I did...
+LUCILE  
+The windowpanes shook with it. I was laughing in my corner. I should have liked to shout too. As I could not, I did extravagant things, I climbed onto a chair, I... guess what I did...
 
-CAMILLE. How can I guess?
+CAMILLE  
+How can I guess?
 
-LUCILE. Guess, if you love me. If you felt nothing, then you don't love me. What did I send you?
+LUCILE  
+Guess, if you love me. If you felt nothing, it is because you do not love me. What did I send you?
 
-CAMILLE. Kisses.
+[p. 137] CAMILLE  
+Kisses.
 
-LUCILE. You love me. That's it. Basketfuls of kisses. A few strayed onto those who were applauding you. — Oh, the darlings, how they shouted! How glorious you've become, my Camille, in one day, a single day! — Last week, only your Lucile knew you, knew what you were worth. Today, a whole people.
+LUCILE  
+You love me. That is it. Baskets of kisses. A few of them went astray onto those who were applauding you. — Oh the loves, how they shouted! How glorious you have become, my Camille, in one day, a single day! — The other week, there was only your Lucile who knew you, who knew what you were worth. Today, a whole people...
 
-CAMILLE. Listen.
+CAMILLE  
+Listen.
 
-*Joyful and tumultuous noise of Paris.*
+*Joyous and tumultuous noise of Paris.*
 
-LUCILE. All that. You made all that... that beautiful uproar!
+LUCILE  
+All that... It is you who did all that... this fine charivari!
 
-CAMILLE. I can't believe it myself!
+CAMILLE  
+I do not believe it myself!...
 
-LUCILE. And all that with a speech! How did you do it? They told me everyone was beside themselves listening to you. How I wished I'd been there!
+LUCILE  
+And all that with a speech! How did you do it? I was told that everyone was beside himself, listening to you. How I should have liked to be there!
 
-CAMILLE. I don't know what I said. I felt myself lifted from the ground. I heard my voice and saw my gestures as if it were someone else speaking. Everyone was weeping, and I wept like the rest. At the end, they carried me on their shoulders. Nothing like it has ever been seen.
+CAMILLE  
+I do not know what I said. I felt myself lifted from the earth. I heard my voice and I saw my [p. 138] gestures, as if it were another who was speaking. Everyone was weeping, and I was weeping like the others. At the end, they carried me on their shoulders. Nothing like it has ever been seen.
 
-LUCILE. My great man, my Patru, my Demosthenes! — And you were able to speak before a whole crowd watching you? And you didn't get flustered? You didn't lose your memory? You didn't do as you sometimes do?
+LUCILE  
+My great man, my Patru, my Demosthenes! — And you were able to speak to a whole crowd that was looking at you? And you were not flustered? You did not lose your memory? You did not do, as you do sometimes?...
 
-CAMILLE. What?
+CAMILLE  
+What, then?
 
-LUCILE. You know... like a bottle too full, from which the water can't flow out... *(She laughs.)*
+LUCILE  
+You know very well... like a flask too full, from which the water cannot come out... *She laughs.*
 
-CAMILLE. Wicked girl! There you are, pleased with your mischief! You're showing your little teeth, like a cat.
+CAMILLE  
+Wicked girl! There you are, pleased with your naughtiness! You show your little teeth, like a cat.
 
-LUCILE *(laughing)*. No, I tell you, I love you; I love you as you are. I look for your faults, I find them, and I love them. Don't be angry. There, I love your stammer, I assure you; I'm practicing talking that way now.
+LUCILE, *laughing*  
+But no, I tell you, I love you; I love you as you are. I look for faults in you, I find them, and I love them. Do not be cross, Hon-hon, I love your stammer, I assure you, I am trying to speak like that now.
 
 *They both laugh.*
 
-CAMILLE. Listen to what one day has made of this people. What shall we not see! — O Lucile, what fine things we shall do together! The thunderbolt is launched. What superb claps of thunder! What joy to strike on all sides, into the heap, to destroy these tyrants, these injustices, these prejudices, these laws! At last! — We're going to break the noses of those ridiculous and odious idols whose grotesque smile stood in the way of everything, forbade everything, prevented thinking, breathing, living! We'll clean house, burn the old rags! No more masters. No more fetters. What fun!
+[p. 139] CAMILLE  
+Listen to what one day has made of this people. What shall we not see! — O Lucile, what beautiful things we are going to do together! There is the thunderbolt launched. What superb claps of thunder! What joy to strike on all sides, into the thick of it, to destroy these tyrants, these injustices, these prejudices, these laws! At last! — So we are going to break the noses of these ridiculous and odious grotesques, whose grinning smile opposed everything, forbade everything, prevented one from thinking, from breathing, from living! We are going to make a clean sweep of the house, burn the old rags! No more masters. No more shackles. How amusing it is!
 
-LUCILE. Who will run Paris now?
+LUCILE  
+Who will direct Paris now?
 
-CAMILLE. We will, of course. Reason.
+CAMILLE  
+We will, of course. Reason.
 
-LUCILE. They're shouting very loud. It frightens me.
+LUCILE  
+They shout very loud. It frightens me.
 
-CAMILLE. That's the effect of some of my words.
+CAMILLE  
+That is the effect of a few of my words.
 
-LUCILE. Do you think they'll always listen to you?
+LUCILE  
+Do you think they will always listen to you?
 
-CAMILLE. They listened to me when I was unknown. What shall I not be able to do, now that they adore me! — Good people! When they're delivered from the miseries that crush them, everything will become easy, pleasant, cheerful. — Ah, Lucile, it's too much happiness, all at once! No. Not too much! Never too much! But it makes me a little giddy, after so much misery!
+[p. 140] CAMILLE  
+They listened to me when I was unknown. What shall I not be able to do, now that they adore me! — Good people! when they are delivered from the miseries that crush them, everything will become easy, amiable, smiling. — Ah! Lucile, it is too much happiness, at once, all of a sudden! — No. Not too much! Never too much! — But it intoxicates me a little, after so much misery!
 
-LUCILE. Poor Camille! Were you so unhappy?
+LUCILE  
+Poor Camille! were you so unhappy?
 
-CAMILLE. Yes, it was very hard, and very long! Six years! No money, no friends, no hope. Abandoned by my own. Reduced to humiliating trades. Running after a few sous, and not finding them, often. There's more than one day I went to bed without supper. — I don't want to tell you about it. — Later, later I'll tell you... It was wrong of me.
+CAMILLE  
+Yes, it was very hard, and very long!... Six years!... No money, no friends, no hope... Abandoned by my own. Reduced to humiliating trades. Running after a few sous, and not finding them, often. There is more than one day when I went to bed without dinner. — I do not want to tell you about that. — Later, later I will tell you... I was wrong.
 
-LUCILE. Is it possible? Oh! My God! Why didn't you come?
+LUCILE  
+Is it possible? oh! my God! why did you not come?...
 
-CAMILLE. You would have shared your little roll with me? That wasn't the hardest, Lucile. One can do without supper. But to doubt oneself, to see the future closed before one; and then, that little girl, that dear little girl, whose blond curls and brown eyes smiled at the window across from my window — whose steps I followed, from afar, in the paths of the Luxembourg, savoring the artless grace of her movements, and the fine thinness of her childlike body... Ah, little Lucile, if you sometimes made me forget my misery, how much heavier you often made it too! You were so far from me! How could I have believed that one day...! And that day, I hold it, oh! I hold it tight! It will not escape me. I have you! I kiss your hands with their little dimples. All the happiness in the world, they have brought me. The world freed by me! Ah! How happy I am!
+CAMILLE  
+You would have shared your little roll with me?... That was not yet the hardest, Lucile. One does without [p. 141] supper. But to doubt oneself, to see the future closed before one; — and then, that little girl, that dear little girl, whose blond curls and brown eyes smiled at the window across from my window, — whose steps I followed, from afar, in the walks of the Luxembourg, savoring the artless grace of her gestures, and the delicate thinness of her childlike body... Ah! little Lucile, if you sometimes made me forget my misery, how much heavier you made it for me too, often! You were so far from me! How could I have believed that one day...! And that day, I hold it, oh! I hold it fast! it will not escape me any more. I have you! I kiss your hands with their little dimples. All the happiness in the world, they have brought it to me. The world free through me! Ah! how happy I am!
 
-*They embrace and remain a moment without speaking.*
+*They embrace, and remain a moment without speaking.*
 
-CAMILLE *(looking at Lucile)*. You're crying?
+CAMILLE, *looking at Lucile*  
+You are crying?
 
-LUCILE *(smiling)*. You too.
+LUCILE, *smiling*  
+So are you.
 
-*The candles in the neighboring windows go out.*
+*The candle-ends in the neighboring windows go out.*
 
-LUCILE. The lights are going out. Dawn is coming.
+LUCILE  
+The lights are going out. The dawn is coming.
 
 *Noise of the crowd outside.*
 
-CAMILLE *(after a moment)*. Do you remember that old English story we read together: those two children of Verona who loved each other in the midst of a city in upheaval?
+[p. 142] CAMILLE, *after a moment*  
+Do you remember that old English story we read together: those two children of Verona who loved each other in the midst of a city in revolt?
 
-LUCILE *(nods yes)*. Why do you ask me that?
+LUCILE, *nods yes*  
+Why do you ask me that?
 
-CAMILLE. I don't know. — Who knows what the future holds for us?
+CAMILLE  
+I do not know. — Ah! who knows what the future holds in store for us?
 
-LUCILE *(covering his mouth)*. Camille!
+LUCILE, *closing his mouth*  
+Camille!
 
-CAMILLE. Poor Lucile, would you have the strength, if misfortune were to...
+CAMILLE  
+Poor Lucile, would you really have the strength, if misfortune willed...?
 
-LUCILE. Who knows? Perhaps I'll find it then. But you, I'm afraid, will suffer cruelly.
+LUCILE  
+Who knows? Perhaps I shall find it then. But you, I am afraid, you will suffer cruelly.
 
-CAMILLE *(displeased and worried)*. But you say that as if you really believed it would happen!
+CAMILLE, *displeased and uneasy*  
+But you say that as if you really believed that it will happen!
 
-LUCILE *(smiling)*. You're weaker than I am, my hero.
+LUCILE, *smiling*  
+You are weaker than I, my hero.
 
-CAMILLE. Perhaps. I need to be loved. I don't know how to be alone.
+[p. 143] CAMILLE, *smiling*  
+Perhaps. I need to be loved. I do not know how to be alone.
 
-LUCILE. I will never leave you.
+LUCILE  
+Never shall I leave you.
 
-CAMILLE. Never. Whatever happens, may everything be shared between us, may nothing separate us, may nothing loosen the clasp of our arms...
+CAMILLE  
+Never. Whatever happens, let everything be common to us, let nothing separate us, let nothing come to loosen the clasp of our arms...
 
 *A moment of silence. Lucile remains motionless, her head resting on Camille's shoulder.*
 
-CAMILLE *(looking at her)*. Are you sleeping?
+CAMILLE, *looks at her*  
+Are you asleep?
 
-LUCILE *(raising her head)*. No. *(Sighing.)* God spare us those trials!
+LUCILE, *raising her head*  
+No. — *Sighing.* God spare us these trials!
 
-CAMILLE *(skeptical)*. God?
+CAMILLE, *skeptical*  
+God?
 
-LUCILE *(rests her cheek on the windowsill and remains still, one arm around Camille's neck)*. Don't you believe He exists?
+LUCILE, *lays her cheek on the window ledge and remains motionless, one arm around Camille's neck.*  
+Do you not believe that he exists?
 
-CAMILLE. Not yet.
+CAMILLE  
+Not yet.
 
-LUCILE. What do you mean?
+LUCILE  
+What do you mean?
 
-CAMILLE. We are creating Him at this moment. Tomorrow, if I trust this heart, tomorrow there will be a God: Man.
+[p. 144] CAMILLE  
+We are creating him at this moment. Tomorrow, if I believe this heart, tomorrow, there will be a God: Man.
 
 *Lucile closes her eyes and falls asleep.*
 
-CAMILLE *(softly)*. Lucile. She's fallen asleep.
+CAMILLE, *softly*  
+Lucile... She has fallen asleep...
 
-ROBESPIERRE *(crossing the street, sees Camille)*. You're still here, Camille?
+ROBESPIERRE, *crossing the street, catches sight of Camille*  
+You are still there, Camille?
 
-CAMILLE. Hush!
+CAMILLE  
+Hush!
 
-ROBESPIERRE. You're forgetting your duty.
+ROBESPIERRE  
+You are forgetting your duty.
 
 *Camille points to Lucile.*
 
-ROBESPIERRE *(lowering his voice and looking at Lucile)*. Poor child.
+ROBESPIERRE, *lowering his voice and looking at Lucile*  
+Poor little one.
 
-*He stands a moment motionless, gazing at them both. A sound of nearer drums wakes Lucile.*
+*He remains a moment motionless, contemplating them both. A noise of drums, closer now, wakes Lucile.*
 
-LUCILE *(sees Robespierre and starts with fright)*.
+LUCILE, *catches sight of Robespierre and gives a start of fright*  
+Ah!
 
-CAMILLE. What is it, what is it, Lucile? It's our friend; it's Maximilien.
+CAMILLE  
+What is it, what is it, Lucile? It is our friend, it is Maximilien.
 
-ROBESPIERRE *(bows to her, smiling)*. Don't you recognize me?
+ROBESPIERRE, *bows to her, smiling*  
+You do not recognize me?
 
-LUCILE *(still trembling)*. Oh! You frightened me!
+[p. 145] LUCILE, *still trembling*  
+Ah! you frightened me!
 
-ROBESPIERRE. Forgive me.
+ROBESPIERRE  
+Pardon me.
 
-CAMILLE. How you're trembling!
+CAMILLE  
+How you are trembling!
 
-LUCILE. I'm cold. Farewell, Camille. I'm going to sleep. I can't go on.
+LUCILE  
+I am cold. Good-bye, Camille. I am going to sleep. I am worn out.
 
-*Camille smiles at her and blows her a kiss. Robespierre bows. But she withdraws, not yet recovered from her emotion, saluting them only with a nod, mute and troubled.*
+*Camille smiles at her and blows her a kiss. Robespierre bows. But she withdraws without having yet recovered from her emotion, and taking leave of them only with a nod of the head, mute and troubled.*
 
-*Dawn has come; the sky has colored behind the houses and the Bastille. Amid the distant cries, the crackle of the first fusillades rises.*
+*Daybreak has come, the sky has taken on color behind the houses and the Bastille. — Amid the distant cries rises the crackle of the first volleys of musketry.*
 
-ROBESPIERRE *(turning toward the sound)*. Come! There is no question of love today.
+ROBESPIERRE, *turning toward the side from which the noise comes*  
+Come! It is no longer a matter of love today.
 
 *He goes out.*
 
-CAMILLE *(descending from the barricade)*. No question of love? And of what is there a question? Is it not love that ferments in this city, that swells these breasts, that offers these great human harvests to sacrifice?... O my love, you are not selfish and narrow; you bind me to these men with bonds stronger yet; you see all, you can do all, you are all. You embrace the world. It is not only my Lucile I love. It is the universe. Through her dear eyes, I love all who love, who suffer, who are happy, all that lives and dies. I love. I feel that the flame within me makes this people seethe, reddens this eastern sky behind that Bastille. All shadows are fading. That one will fall too, that shadow of nightmare!
+CAMILLE *comes down from the barricade*  
+It is no longer a matter of love? And of what is it a matter? Is it not love that ferments in this city, that swells these breasts, that offers to sacrifice these broad human harvests?... O my love, you are not selfish and narrow, you attach me to these [p. 146] men by stronger bonds; you see all, you can do all, you are all. You embrace the world. It is not only my Lucile that I love. It is the universe. Through her dear eyes, I love all those who love, who suffer, who are happy, all that lives and dies. I love. I feel that the flame which is in me makes this people seethe, reddens this eastern sky behind that Bastille. All the shadows are fading away. That one too will fall, that nightmare shadow!...
 
-*The Bastille, monstrous and black, rises against the bright red sky. The voice of the cannon suddenly bursts out amid the musket fire, the cries, the bells, and the drums.*
+*The Bastille, monstrous and black, rises in the background against the light red sky. The voice of the cannon suddenly bursts out, amid the musketry, the cries, the bells and the drums.*
 
-CAMILLE *(laughs and thumbs his nose at the Bastille)*. The wolf howls. Growl, bare your teeth! The pack has you cornered! Since the King loves hunting, we'll go hunting for the King!
+CAMILLE *laughs, and thumbs his nose at the Bastille*  
+The wolf is howling. Growl, show your teeth! The pack has ringed you round! Since the King loves the hunt, we are going to hunt the King!
 
----
+## ACT III
 
-# ACT THREE
+[p. 147] *Tuesday, July 14, the afternoon.*
 
-*Tuesday, July 14, the afternoon.*
+*The inner court of the Bastille. (1) On the left, the base of two enormous towers, whose summit is invisible, and which are joined to each other by thick, massive walls, rising like a mountain of stone. Facing, the gate and the drawbridge giving access to the Court of the Government. On the right, a one-story building set against the walls of the other towers.*
 
-*The inner courtyard of the Bastille. (1) To the left, the base of two enormous towers, whose summits are invisible, connected by thick massive walls that rise like a mountain of stone. Facing, the gate and drawbridge giving access to the Governor's courtyard. To the right, a one-story building backed against the walls of the other towers.*
+[footnote: (1) The Bastille had two principal courts: the Court of the Government, outside the great moat, separated from the city by a drawbridge and two guardhouses; — and the inner court, at the foot of the walls, between the towers; a moat, a second drawbridge, and a third guardhouse separated it from the Court of the Government.]
 
-*At the rise of the curtain, the invalid Béquart and his comrades stand in the courtyard, with three cannons. Vintimille, commandant of the Invalides, is seated, looking indifferent and bored. At every moment, Swiss soldiers come and go across the drawbridge, bringing news of the fighting that is taking place at the other gate of the Governor's courtyard. Outside, musket fire, drums, and cries of the crowd. Smoke rises from time to time above the walls.*
+*At the rise of the curtain, the pensioner Béquart and his comrades are standing in the court, with three cannon. Vintimille, commander of the Invalides, is seated, with an indifferent and bored air. — At every moment, Swiss come and go by the drawbridge, bringing news of the combat, which is being fought at this moment at the other gate of the Court of the Government. — Outside, musketry, drums, and cries of the crowd. Smoke rises from time to time above the walls.*
 
-*(1) The Bastille had two principal courts: the Governor's court, outside the great moat, separated from the city by a drawbridge and two guard houses; and the inner court, at the foot of the walls, between the towers; a moat, a second drawbridge, and a third guard house separated it from the Governor's court.*
+DE LAUNEY, *governor of the Bastille, arriving from the other court, agitated, nervous*  
+Well, Monsieur de Vintimille, you see it, they are attacking, they are attacking!
 
-DE LAUNEY *(governor of the Bastille, arriving from the other courtyard, agitated, nervous)*. Well, Monsieur de Vintimille, you see, they're attacking, they're attacking!
+[p. 148] DE VINTIMILLE, *seated, in a weary and slightly ironic tone*  
+Well, Monsieur de Launey, let them attack. What does it matter to us? Unless they have wings, like Messieurs Montgolfier, I defy them to get in.
 
-VINTIMILLE *(seated, in a weary and somewhat ironic tone)*. Well, Monsieur de Launey, let them attack. What does it matter to us? Unless they have wings, like Messieurs Montgolfier, I defy them to get in.
+THE INVALIDES, *among themselves*  
+Of course!
 
-THE INVALIDES *(among themselves)*. Indeed!
+BÉQUART  
+Ah! the poor devils! they are going to be crushed. They will all be left there. Those swine of Swiss are firing on them as hard as they can. It's mighty clever to shoot down defenseless people, when you're under cover yourself behind good walls!
 
-BÉQUART. Poor devils! They're going to be crushed. They'll all die. Those damned Swiss are shooting at them as hard as they can. Fine thing, shooting defenseless people when you're safe behind good walls!
+AN INVALIDE  
+Still, what an idea of theirs to come and attack us!
 
-AN INVALID. Well, what idea do they have, coming to attack us?
+BÉQUART  
+There's no knowing any more what goes on in the brains of the lot of them. One can't make anything of it: it's no longer of our time. They are all cracked, especially this past month. — All the same, it's a pity to ill-treat them: they're not bad folk. And they're our own.
 
-BÉQUART. Nobody knows what's going on in any of their heads anymore. They've all gone daft, especially this last month. — All the same, it's a shame to mistreat them: they're not bad folk. And they're our own.
+AN INVALIDE  
+Well, it's orders. So much the worse. They didn't ought to have gone there.
 
-AN INVALID. Well, orders are orders. Tough luck. They shouldn't have come.
+[p. 149] BÉQUART  
+Obviously. — And then it's a pleasure all the same to hear that music. I did not think I would see another battle.
 
-BÉQUART. Obviously. — And besides, it's quite pleasant to hear that music. I didn't think I'd see another battle.
+DE FLUE, *commander of the Swiss, arriving from the other court*  
+Monsieur le gouverneur, if you please, have the neighboring houses burned. From the roofs, their fire can plunge into the court of the castle.
 
-DE FLUE *(commander of the Swiss, arriving from the other courtyard)*. Governor, if you please, have the neighboring houses burned. From the rooftops, their fire can reach down into the castle courtyard.
+DE LAUNEY  
+No, no, I cannot burn private property; I have not the right.
 
-DE LAUNEY. No, no, I can't burn private property; I haven't the right.
+DE FLUE  
+War without fire, chitterlings without mustard. You are very good to have these scruples. When one makes war, one must stop at nothing, or meddle with nothing.
 
-DE FLUE. War without fire, sausage without mustard. You're very good to have such scruples. When one wages war, one must stop at nothing, or meddle in nothing.
+DE LAUNEY  
+What is your opinion, Monsieur de Vintimille?
 
-DE LAUNEY. What is your opinion, Monsieur de Vintimille?
+VINTIMILLE, *shrugging his shoulders*  
+Oh! it is all one. Do as you like. No fear of their getting in. But if you have a mind to profit by the occasion, to clear the quarter that hems in the Bastille, and to sweep away [p. 150] the bawlers who have arranged to meet around it, do not stand on ceremony. Of that species, the seed is not rare. Act as you please: it has no importance.
 
-VINTIMILLE *(shrugging)*. Oh, it doesn't matter. Do as you please. No fear they'll get in. But if you feel like taking the opportunity to clear the quarter that hems in the Bastille, and to sweep away the brawlers who've gathered round it, don't restrain yourself. Of that sort, the seed is not rare. Act as you will: it is of no importance.
+DE LAUNEY  
+Let us wait then, since nothing presses. We are in good number. We have an abundance of munitions. We have no need to come to these desperate resolutions, have we, Père Béquart?
 
-DE LAUNEY. Let's wait then, since nothing presses. We are in force. We have abundant munitions. We don't need to resort to those desperate measures, do we, Father Béquart?
+BÉQUART  
+We could hold out here until the Last Judgment, Monsieur le Gouverneur. I was under M. de Chevert, at Prague, forty-seven years ago. Marshal de Belle-Isle had left us in the lurch there. We were a handful in the middle of enemy country. We lacked everything. The very city was against us. Never could they dislodge us from it, except by our own consent. Here, we have to do only with rabble, women and shopkeepers; we are under cover of solid walls, two steps from the troops of the Champ de Mars and of Sèvres. There is nothing to do but smoke one's pipe and fold one's arms.
 
-BÉQUART. We could hold out here until the Last Judgment, Governor. I was under M. de Chevert, at Prague, forty-seven years ago. The Marshal de Belle-Isle had left us stranded. We were a handful in the heart of enemy country. We lacked everything. Even the city was against us. They never managed to dislodge us, except by our own consent. Here, we're dealing only with rabble, women and shopkeepers; we're sheltered by solid walls, a stone's throw from the troops of the Champ de Mars and Sèvres. All we have to do is smoke our pipes and cross our arms.
+DE FLUE  
+As soon as one keeps quiet, these frogs of Parisians jump onto your knees. Just throw them [p. 151] a few stones, you will see them take a dive into their marsh.
 
-DE FLUE. The moment you sit still, those Parisian frogs jump on your knees. Just toss them a few stones; you'll see them dive back into their pond.
+DE LAUNEY  
+Let us not exasperate them.
 
-DE LAUNEY. Let us not exasperate them.
+DE FLUE  
+Anoint the villein, he will prick you. Cut down the gallows bird, he will hang you.
 
-DE FLUE. Grease the villain, he'll prick you. Spare the rogue, he'll hang you.
+BÉQUART  
+They are poor beggars, Monsieur de Flue. One must not be too hard. They do not rightly know what they are doing.
 
-BÉQUART. They're poor wretches, Monsieur de Flue. One mustn't be too hard. They don't really know what they're doing.
+DE FLUE  
+Thunder! If they do not know it, I know it, I do. That is enough.
 
-DE FLUE. By thunder! If they don't know, I do. That's enough.
+DE LAUNEY  
+You think only of the success of the battle, Monsieur de Flue. But for me, it is another matter. I must think of the consequences. The whole responsibility rests on me. Do I know what pleases or displeases the Court, what it wants me to do?
 
-DE LAUNEY. You think only of winning the battle, Monsieur de Flue. But for me, it's another matter. I must think of the consequences. All the responsibility rests on me. Do I know what pleases or displeases the Court, what they want me to do?
+DE FLUE  
+What! You do not know where the King's enemies are? If we are here, is it not by His Majesty's order, and if we are attacked, is it not His Majesty who is attacked?
 
-DE FLUE. What! You don't know where the King's enemies are? If we're here, isn't it by order of His Majesty, and if we're attacked, isn't it He who is being attacked?
+[p. 152] DE LAUNEY  
+No one is ever sure, with His Majesty's indecision. His enemies of the day before are his friends of the day after. I have no orders, or they contradict each other. Some command: "Resist to the end." Others: "Do not fire." The provost Flesselles sends me word in secret that he is with me, and that he is keeping the people amused. To the people, he says that he is keeping me amused, and that he is with them. Whom is he betraying? How can one be certain that one is not displeasing the Court, while believing that one serves it, and that it will not disavow you? If it wished to act, has it not a thousand means of doing so? Why does M. de Breteuil, with the troops of the Champ de Mars, not come and take these rebels in the rear?
 
-DE LAUNEY. No one is ever sure, with the indecision of His Majesty. His enemies of yesterday are His friends of tomorrow. I have no orders, or they contradict each other. Some command: "Resist to the end." Others: "Don't fire." The provost Flesselles sends me word in secret that he's on my side, and that he's keeping the people busy. To the people he says he's keeping me busy, and that he's on their side. Whom is he betraying? How can one be sure one isn't displeasing the Court by believing one is serving it, and that it won't disavow one? If it wanted to act, doesn't it have a thousand means? Why doesn't M. de Breteuil, with the troops of the Champ de Mars, come take these rebels from behind?
+DE FLUE  
+Oh! that would be truly admirable. What a stew!
 
-DE FLUE. Oh, that would be truly admirable! What a stew!
+VINTIMILLE, *to de Launey*  
+My dear fellow, be the victor, and you will always be right.
 
-VINTIMILLE *(to de Launey)*. My dear fellow, be the victor, and you'll always be right.
+*He goes and sits down in a corner of the court in the shade.*
 
-*He goes to sit in a corner of the courtyard in the shade.*
+BÉQUART, *who has carried his armchair for him*  
+Monseigneur, you have not your usual spirit of battle days.
 
-BÉQUART *(who has brought him his armchair)*. My lord, you don't have your usual spirit on battle days.
+[p. 153] VINTIMILLE  
+They bore me with their discussions. — *Pointing to de Launey.* He never knows what he wants, he has to consult everybody; he makes a fuss about everything. What am I doing between this waverer and that potbelly? A foolish task they have given me there. There is neither pleasure nor honor to be drawn from such combats. Lecturing the people! that is a matter for the police.
 
-VINTIMILLE. They bore me with their discussions. *(Pointing to de Launey.)* He never knows what he wants; he has to consult everyone; he makes a fuss about everything. What am I doing between this ditherer and that sausage-stuffer? Stupid task they've given me. There's neither pleasure nor honor in such combats. Disciplining the people! — that's a police matter.
+BÉQUART  
+It is not cheerful to be forced to fire on these poor devils.
 
-BÉQUART. It's no fun being forced to fire on these poor devils.
+VINTIMILLE  
+You are growing sentimental? It is the fashion of the day. — It is not a matter of that. Little do I care for this riffraff. — Listen to them howl. It is repugnant. — What do they want?
 
-VINTIMILLE. Getting sentimental? It's the fashion of the day. — That's not the point. I care little for that rabble. — Listen to them howl. It's repulsive. — What do they want?
+BÉQUART  
+Bread.
 
-BÉQUART. Bread.
+VINTIMILLE  
+Do they imagine that the Bastille is a bakery? — Again! — What fierceness they put into it! So they are really set on living? I wonder what interest they can find in their beggarly existence, with, for their only pleasure, their sour wines and their ill-washed women.
 
-VINTIMILLE. Do they think the Bastille is a bakery? — Again! How persistent they are! Do they cling so hard to life? I wonder what interest they can find in their wretched existence, with for all pleasure their sour wine and their unwashed women.
+[p. 154] BÉQUART  
+You know, Monseigneur, however little it may be, one always holds to what one has.
 
-BÉQUART. You know, my lord, however little one has, one always clings to what one's got.
+VINTIMILLE  
+Really? Speak for yourself.
 
-VINTIMILLE. Really? Speak for yourself.
+BÉQUART  
+Oh! you, you have had everything one can desire.
 
-BÉQUART. Oh, you've had everything one could desire.
+VINTIMILLE  
+You envy me? There is no reason to, my lad.
 
-VINTIMILLE. You envy me? There's nothing to envy, my boy.
+BÉQUART  
+No reason to!
 
-BÉQUART. Nothing to envy!
+VINTIMILLE  
+That astonishes you? — Pooh! you cannot understand. It is nothing. It is this July sun that makes me hypochondriac.
 
-VINTIMILLE. You're surprised? — Bah! You can't understand. It's nothing. It's this July sun that makes me hypochondriac.
+A SWISS, *coming from the other court, to de Launey*  
+Monseigneur, they are firing from the neighboring houses. There are some of them there who have perched on the roofs.
 
-A SWISS *(coming from the other courtyard, to de Launey)*. My lord, they're firing from the neighboring houses. A few have climbed up on the rooftops.
+DE FLUE  
+Well, bring them down! It is only a game for marksmen like you.
 
-DE FLUE. Well, pick them off! It's child's play for marksmen like you.
+*Outside, the voice of Hoche sings the refrain of the round from the second act: "Liberty on this fair day."*
 
-*Outside, the voice of Hoche sings the refrain of the second act's round: "Liberty, on this fine day."*
+[p. 155] SWISS, *outside*  
+Come on, forward! before the governor!
 
-SWISS *(outside)*. Come on, forward! Before the Governor!
+DE FLUE  
+What is it?
 
-DE FLUE. What is it?
+SWISS, *coming from the outer court, and pushing before them Hoche, who carries Julie on his back*  
+Commander, we picked this one up, at the moment when he was jumping over the outer wall.
 
-SWISS *(coming from the outer courtyard and pushing Hoche before them; Hoche carries Julie on his back)*. Commander, we caught this one as he was jumping over the outer wall.
+HOCHE, *setting Julie on the ground*  
+Hup! here we are! I told you so, that you would be the first to go in!
 
-HOCHE *(setting Julie down)*. Houp-la! Here we are! I told you you'd get in first!
+JULIE, *in ecstasy, clasping her hands*  
+The Bastille!
 
-JULIE *(in ecstasy, clasping her hands)*. The Bastille!
+VINTIMILLE  
+What is this joke?
 
-VINTIMILLE. What is this joke?
+*A circle has formed around Hoche and the child, looking at them curiously.*
 
-*A circle has formed around Hoche and the child, watching them curiously.*
-
-HOCHE *(calmly)*. Commander, we are emissaries.
+HOCHE, *calmly*  
+Commander, we are envoys under a flag of truce.
 
 *The soldiers laugh.*
 
-DE LAUNEY. Strange emissaries!
+DE LAUNEY  
+Strange envoys!
 
-HOCHE. We didn't have a choice. We signal to you; you refuse to see. We jumped the wall, since it was the only way to reach you.
+[p. 156] HOCHE  
+We have no choice. Signals are made to you; you will not see them. We jumped the wall, since it was the only means of getting to you.
 
-JULIE *(going toward the Swiss)*. Oh! It's them!
+JULIE, *going toward the Swiss*  
+Ah! it is they!
 
-SWISS. What do you want, brat?
+SWISS  
+What do you want, you little brat?
 
-JULIE. Are you the prisoners?
+JULIE  
+Is it you, the prisoners?
 
-SWISS *(laughing)*. The prisoners? No! We're the ones who guard them.
+SWISS, *laughing*  
+The prisoners? — Why, no! we are the ones who guard them.
 
-HOCHE. Go on, you're not far wrong. They too are prisoners, and the most to be pitied of all; for they have been robbed even of the desire for freedom.
+HOCHE  
+Come, you are not much mistaken. They too are prisoners, and the most to be pitied of all; for they have had even the desire for liberty taken from them.
 
-DE LAUNEY. Who is this little girl?
+DE LAUNEY  
+Who is this little girl?
 
-HOCHE. Our good angel. She begged me to bring her. I carried her on my back.
+HOCHE  
+Our good genius. She begged me to let her come with me. I took her on my back.
 
-VINTIMILLE. Have you lost your wits, exposing this child to death?
+[p. 157] VINTIMILLE  
+Have you lost your senses, that you expose this child to death?
 
-HOCHE. Why shouldn't she share our risks? She'll certainly die if we die. — Don't play at pity. Your cannons aren't so scrupulous.
+HOCHE  
+Why should she not share our risks? She is quite sure to die, if we die. — Do not play at pity. Your cannon have not so many scruples.
 
-VINTIMILLE *(with his hard and mocking coldness)*. A soldier, a deserting non-commissioned officer! That's the emissary this rabble sends us! Very well. Shoot him: that will complete his mission.
+VINTIMILLE, *with his hard and mocking coldness*  
+A soldier, a deserting non-commissioned officer! that is the envoy this riffraff sends us! — It is perfect. — Well, shoot him: there is his mission accomplished.
 
-DE LAUNEY. One moment. It would be useful to know what they want.
+DE LAUNEY  
+One moment. It would be well to know what they want.
 
-VINTIMILLE. They have nothing to want.
+VINTIMILLE  
+They have no business wanting anything.
 
-DE FLUE. One doesn't parley with rebels.
+DE FLUE  
+One does not parley with rebels.
 
-DE LAUNEY. Let's hear them out all the same; it costs nothing.
+DE LAUNEY  
+Let us see all the same, it costs nothing.
 
-VINTIMILLE. It's indecent: by tolerating a discussion with these rebels, we seem to treat them as equals.
+[p. 158] VINTIMILLE  
+It is indecent; by tolerating a discussion with these rebels, we seem to treat them on a footing of equality.
 
-DE LAUNEY. What lack of modesty, or what aberration, drove you to accept this mission?
+DE LAUNEY  
+What lack of shame, or what aberration drove you to accept this mission?
 
-HOCHE. The thought of serving both my friends and you.
+HOCHE  
+The thought of serving my friends and you.
 
-VINTIMILLE. Are you unaware of your acts? Don't you know what a traitor is?
+VINTIMILLE  
+Have you no consciousness of your acts? No doubt you do not know what a traitor is?
 
-HOCHE. Yes, my lord. It's one who bears arms against his own people.
+HOCHE  
+Yes, I do, Monseigneur. He is the one who bears arms against his people.
 
-VINTIMILLE *(shrugs and turns his back)*. Imbecile!
+VINTIMILLE, *shrugs his shoulder and turns his back on him*  
+Imbecile!
 
-HOCHE. I beg your pardon. I didn't mean to insult you. I came as a friend, on the contrary. I've been told I'll be shot. It's possible. To tell the truth, I'd be surprised; I've come to try to help you and settle things. But if it must be, well, you know the proverb: A fine death graces a whole life.
+HOCHE  
+I beg your pardon. I did not mean to insult you. I came as a friend, on the contrary. I was told that I would be shot. It is possible. To tell the truth, it would astonish me; I come to try to help you and to arrange things. But if I were to be, well, [p. 159] you know the proverb: A fine death embellishes the whole life.
 
-DE LAUNEY. Your message!
+DE LAUNEY  
+Your message!
 
-HOCHE *(presenting a letter)*. From the Standing Committee of the Hôtel de Ville.
+HOCHE, *presenting a letter*  
+From the Permanent Committee of the Hôtel de Ville.
 
-*De Launey takes the letter and reads it apart, with the two other commanders. The Invalides have taken Julie on their knees.*
+*De Launey takes the letter and reads it apart, with the two other commanders. — The Invalides have taken Julie on their knees.*
 
-BÉQUART. Why did you want to come, little one? Do you know someone here?
+BÉQUART  
+Why did you want to come, youngster? Do you know someone here?
 
-JULIE. Several.
+JULIE  
+Several.
 
-BÉQUART. Where?
+BÉQUART  
+Where, then?
 
-JULIE. In the prison.
+JULIE  
+In the prison.
 
-BÉQUART. You have fine acquaintances. Who are they? Relatives?
+BÉQUART  
+You have fine acquaintances. Who is it? Relatives?
 
-JULIE. No.
+JULIE  
+No.
 
-BÉQUART. What are their names?
+BÉQUART  
+What are their names?
 
-JULIE. I don't know.
+[p. 160] JULIE  
+I do not know.
 
-BÉQUART. What! You don't know? — What are they like, then?
+BÉQUART  
+What! You do not know? — What are they like, then?
 
-JULIE. I couldn't say exactly.
+JULIE  
+I could not rightly say.
 
-BÉQUART. Well now! You're making fun of us, you rascal?
+BÉQUART  
+Come now! are you making fun of us, you little rascal?
 
-JULIE. No, no, I know them well, I've seen them. Only, it's hard to put into words.
+JULIE  
+No, no, I know them well, I have seen them. Only, it is difficult to say...
 
-BÉQUART. Tell us.
+BÉQUART  
+Tell us.
 
-JULIE. Mama lives on the rue Saint-Antoine, near here. The carriages going to the prison pass at night in front of our house. I often get up to watch. Oh, I see almost all of them. Sometimes, though, I couldn't, because I was asleep, and when I woke up, the carriage had passed.
+JULIE  
+Mama lives in the Rue Saint-Antoine, near here. The carriages that go to the prison pass, at night, in front of our house. I often get up to see. Oh! I see nearly all of them. Sometimes, though, I could not, because I was asleep, and when I woke up, the carriage had gone by.
 
-BÉQUART. What can that have that's interesting for you?
+BÉQUART  
+What can there be in that to make you curious?
 
-JULIE. They're in pain.
+[p. 161] JULIE  
+It's that they are in pain.
 
-BÉQUART. A sad sight, a wretch's misfortune. Why do you want to see them?
+BÉQUART  
+It's a sad sight, that of an unhappy man. Why do you want to see them?
 
-JULIE *(very naturally)*. Because it pains me.
+JULIE, *very naturally*  
+Because it gives me pain.
 
-AN INVALID *(laughing)*. Ha! Ha! There's a reason!
+AN INVALIDE, *laughing*  
+Ha! Ha! There's a reason for you!
 
-BÉQUART. Shut up, you fool!
+BÉQUART  
+Be quiet, will you, imbecile!
 
-THE INVALID *(at first annoyed)*. Fool? — *(After reflecting, scratching his head.)* That's true.
+THE INVALIDE, *at first irritated*  
+Imbecile? — *After reflecting, scratching his head.* — It's true.
 
-JULIE *(who has sat down, playing, on a cannon)*. You won't fire on us, will you? *(They don't answer.)* Say you won't fire. I beg you. I'm very fond of you. Be fond of me too.
+JULIE, *who has sat down, playing, on a cannon*  
+You won't fire on us, will you? — *They do not answer. —* Say that you won't fire. I beg you. I'm very fond of you. Be fond of me too.
 
-BÉQUART *(kissing her)*. Little ragamuffin!
+BÉQUART, *kissing her*  
+Good little ragamuffin, you!
 
-DE LAUNEY *(who has read the letter delivered by Hoche, shrugs his shoulders)*. This is beyond everything! — Gentlemen, the strange message delivered to me from I don't know what bourgeois calling themselves the Standing Committee, makes the preposterous demand that we share the guard of the Bastille between our troops and the popular bands.
+[p. 162] DE LAUNEY, *who has read the letter delivered by Hoche, shrugs his shoulders*  
+This surpasses everything! — Gentlemen, the strange message which is delivered to me on behalf of I know not what bourgeois, who style themselves the Permanent Committee, makes us the preposterous request to share the guard of the Bastille between our troops and the popular bands.
 
-*The soldiers guffaw; the officers are indignant.*
+*The soldiers guffaw, the officers are indignant.*
 
-VINTIMILLE. A fine proposition!
+VINTIMILLE  
+A fine proposal!
 
-HOCHE *(to de Launey)*. Hear me, my lord. Prevent the carnage. It is not you we're against; it's this heap of stones, this malicious force that has weighed upon Paris for centuries. Blind force is no less shameful for those who impose it than for those who endure it. It revolts reason. You who are more intelligent than we are must feel this and suffer from it more than we do. Help us instead of fighting us! The reason for which we struggle is your good as well as ours. — Surrender the place of your own accord; don't wait until it is taken from you.
+HOCHE, *to de Launey*  
+Listen to me, monseigneur. Prevent the carnage. It is not with you that we have a quarrel, it is with this heap of stones, with this maleficent force, which has weighed for centuries upon Paris. Blind force is no less shameful for those who impose it than for those who suffer it. It revolts reason. You who are more intelligent than we, you must feel it and suffer from it more than we. Help us then instead of fighting us! Reason, for which we struggle, is your good as well as ours. — Surrender the place of yourselves; do not wait for it to be taken from you.
 
-VINTIMILLE. Reason, conscience — his mouth is full of it. These apes of Rousseau! — *(To de Flue.)* My compliments, you've given us a fine gift.
+VINTIMILLE  
+Reason, conscience, he has his mouth full of them. [p. 163] — These apes of Rousseau! — *to de Flue.* My compliments, you made us a pretty present there.
 
-DE FLUE. What gift?
+DE FLUE  
+What present?
 
-VINTIMILLE. Your Jean-Jacques. You could have kept him in Switzerland.
+VINTIMILLE  
+Your Jean-Jacques. You might have kept him in Switzerland.
 
-DE FLUE. We'd gladly have done without him ourselves.
+DE FLUE  
+We should gladly have done without him ourselves.
 
-DE LAUNEY *(to Hoche)*. You're mad. When have the strongest ever willingly surrendered their weapons to the weakest?
+DE LAUNEY, *to Hoche*  
+You are mad. Where has one ever seen the stronger go, with a light heart, and hand over their arms to the weaker?
 
-HOCHE. You are not the strongest.
+HOCHE  
+You are not the stronger.
 
-DE LAUNEY. You count for nothing these brave men, twenty cannons, twenty chests of cannonballs, thousands of cartridges?
+DE LAUNEY  
+You count for nothing these brave men, twenty pieces of cannon, twenty chests of cannonballs, thousands of cartridges?
 
-HOCHE. You may kill a few hundred men. What good will it do? Thousands more will come.
+HOCHE  
+You may kill a few hundred men. What good will it do? Thousands will come back.
 
-DE LAUNEY. We'll be relieved.
+DE LAUNEY  
+We shall be relieved.
 
-HOCHE. You won't be relieved. — You could have been. You haven't been. A king does not slaughter his people. That would not merely be murder, but suicide. You will be vanquished, I assure you. You parade your artillery. You're accustomed to the old wars; you don't understand this one. You don't know what a liberated people is. War is a game for you; you don't believe in it. Since Malplaquet, no one takes an interest in the fatherland anymore. You were the friends of the enemies you fought. You rejoiced in the King of Prussia's successes. Victory is not a necessity for you. For us, we have no choice. We must win. — *(To the Invalides.)* My comrades, I know you well; I respect you; you're fine old lads. But when you fought, it was to obey orders; you don't know what it means to fight for yourself. *(To Béquart.)* You yourself, Father Béquart — we all love you, we honor your valor — but when you were at Prague, besieged by the enemy, you were defending only your skin. We are defending our soul, the soul of our children, of all who will come from us. You hear this people at the foot of these walls. It is but a part of our forces. Millions of beings, all the peoples to come, fight in our ranks — that formidable invisible, which wins battles.
+[p. 164] HOCHE  
+You will not be relieved. — You could have been. You were not. A king does not have his people slaughtered. It would be not only a murder, but a suicide. You will be vanquished, I assure you. You make a display of your artillery. You are accustomed to the old wars, you do not understand this one. You do not know what a people set free is. War is a game for you, you do not believe in it. Since Malplaquet, no one takes any interest in the fatherland any more. You were the friends of the enemies you were fighting. You rejoiced at the successes of the king of Prussia. Victory is not a necessity for you. We, we have no choice. We must vanquish. — *To the Invalides.* My comrades, I know you well, I respect you; you are proud old lads. But when you fought, it was to obey orders; you do not know what it is to fight for oneself. — *To Béquart.* You yourself, père Béquart, — we all love you, we honor your valor; — but when you were at Prague, shut in by the enemy, you were defending only your skin. We, it is our soul, the soul of our sons, of all those who shall come forth from us. — You hear this people at the foot of these walls. That is only a part of our forces. Millions [p. 165] of beings, all the peoples to come are fighting in our ranks, all that formidable invisible, which wins battles.
 
-DE FLUE. You bore us. We'll sweep away in a few volleys of cannon these invisible forces.
+DE FLUE  
+You bore us. We are going to sweep away these invisible forces with a few volleys of cannon.
 
-HOCHE. Don't fire! If you fire, you're lost. A people is not a regular army. You don't unleash it with impunity.
+HOCHE  
+Do not fire! If you fire, you are lost. A people is not a regular army. One does not unleash it with impunity.
 
-VINTIMILLE *(to himself, considering Hoche)*. What a strange sort of men! How did that come out of us, out of our France? They're Germans. — Germans? No. I've known Prussians more French than this one. Who changed all this for us?
+VINTIMILLE, *to himself, considering Hoche*  
+What a strange species of men! How did that come out of us, out of our France? — They are Germans. — Germans? — No indeed. I have known Prussians more French than this one. Who has changed all that for us?
 
-HOCHE. Consider that you can still come to terms, that soon you'll no longer be able to. Once you've shed blood, nothing will stop it.
+HOCHE  
+Consider that we can still come to an understanding, that soon you will no longer be able to. Once you have made blood flow, nothing will stop it any more.
 
-DE FLUE. Save your advice for your friends.
+DE FLUE  
+Take your advice back to your friends.
 
-HOCHE *(shrugging. To Julie)*. Come, pigeon of the ark; they refuse your olive branch. *(He puts Julie back on his shoulder.)*
+[p. 166] HOCHE, *shrugging his shoulders. — To Julie*  
+Come away, dove of the ark, they refuse your olive branch. — *He puts Julie back on his shoulder.*
 
-DE LAUNEY *(to Hoche)*. Nothing can take the Bastille. It can be surrendered, not taken.
+DE LAUNEY, *to Hoche*  
+Nothing can take the Bastille. It can be delivered up, not taken.
 
-HOCHE. It will be surrendered.
+HOCHE  
+It will be delivered up.
 
-VINTIMILLE. And who will surrender it?
+VINTIMILLE  
+And who will deliver it up?
 
-HOCHE. Your bad conscience.
+HOCHE  
+Your bad conscience.
 
-*Hoche goes out with Julie, in the general silence, without anyone thinking to stop him.*
+*Hoche goes out with Julie, amid the general silence, without anyone's thinking of stopping him.*
 
-VINTIMILLE *(reflecting)*. Our bad conscience.
+VINTIMILLE, *reflecting*  
+Our bad conscience...
 
-DE LAUNEY *(abruptly)*. Well! Why has he been allowed to leave?
+DE LAUNEY, *abruptly*  
+Well! why was he allowed to leave?
 
-DE FLUE. He's still in the courtyard.
+DE FLUE  
+He is still in the courtyard.
 
-DE LAUNEY. Run after him, catch him.
+DE LAUNEY  
+Run after him, catch him.
 
-BÉQUART. My lord, that's impossible.
+[p. 167] BÉQUART  
+Monseigneur, it's impossible.
 
-THE INVALIDES *(grunting their assent)*. He's an emissary.
+THE INVALIDES, *growling their assent*  
+He's an envoy under flag of truce.
 
-DE LAUNEY. Impossible, you rogue? An emissary from whom? From what recognized authority?
+DE LAUNEY  
+What, impossible, rascal? An envoy from whom? from what recognized power?
 
-BÉQUART *(solemnly)*. From the people.
+BÉQUART, *gravely*  
+From the people.
 
-DE FLUE *(to the Swiss)*. Arrest him.
+DE FLUE, *to the Swiss*  
+Arrest him.
 
-BÉQUART AND THE INVALIDES *(to the Swiss)*. No, comrades, not that! You will not arrest him.
+BÉQUART AND THE INVALIDES, *to the Swiss*  
+No, comrades, not that! You shall not arrest him!
 
-A SWISS *(trying to pass)*. Those are the orders.
+A SWISS, *trying to pass*  
+It's the order.
 
-BÉQUART AND THE INVALIDES. You will not pass, or you'll have us to deal with.
+BÉQUART AND THE INVALIDES  
+You shall not pass, or you will have us to deal with.
 
-VINTIMILLE *(watching them. Aside)*. Ah, well. *(Aloud.)* Very well. *(To de Launey.)* Let's not insist.
+VINTIMILLE, *observing them, aside*  
+Ah! ah! — *Aloud.* Very well. — *to de Launey.* Let us not insist.
 
-*[The battle continues. A truce is attempted; the Swiss fire during the truce, enraging the people. La Contat, captured, confronts Vintimille. When she sees the people fired upon, she tries to kill Vintimille with his own sword, is restrained, and falls into a convulsive seizure. The Invalides refuse to fire on the French people. De Launey tries to blow up the powder magazine but is restrained. Vintimille takes command and writes a capitulation. Béquart carries it to the people and is shot dead. The capitulation is accepted.]*
+[p. 168] A SWISS, *coming from the outer courtyard, to de Launey*  
+Monseigneur, an immense crowd is arriving by the rue Saint-Antoine. They have taken the Invalides. They are dragging some twenty cannons.
 
-VINTIMILLE *(looking at Béquart dead, with a mixture of irony and sympathy)*. The *savoir-vivre* remains? — The *savoir-ne-plus-vivre*.
+DE FLUE  
+Sacrebleu! we must make up our minds all the same; or our situation, good as it may be, would end by going bad. Let us shake off this vermin, or we shall be gnawed to the bone.
 
-THE INVALIDES *(listening)*. Listen!
+*Whirls of smoke rise above the surrounding walls.*
 
-*One hears crying from outside, and the Invalides repeat:* The capitulation is accepted!
+DE LAUNEY  
+What is that smoke?
 
-VINTIMILLE *(indifferent)*. Inform the Governor.
+A SWISS  
+They have set fire to the outlying buildings.
 
-INVALIDES. My lord, he's lost his mind; he's smashing everything in his room; he's crying and screaming like a child.
+DE LAUNEY  
+The wretches! They want a war without pity. They shall have it.
 
-VINTIMILLE *(shrugging)*. Well. I will take his place to the end. *(To himself, ironic, slightly bitter.)* I didn't suspect I would one day have the honor of bringing down, along with the four centuries of these walls, the royalty of France into the hands of lawyers. What a fine task. Scoundrel of a fate! Pah! Nothing is anything, all is indifferent, all passes, all ends. One need only not be duped, and despise things and oneself. Death settles all. So be it! — We'll give them a little comedy, a grand aria for the finale. *(Aloud.)* Fall in! Form up!
+DE FLUE  
+Must we fire?
 
-*The garrison lines up in the courtyard, the Invalides on the right, the Swiss on the left. Perfect order. De Flue, standing. Vintimille rises, leaning on his cane.*
+DE LAUNEY  
+Wait.
 
-Butts in the air! — Gentlemen, I must warn you that, despite my precautions, there may be surprises when the enemy enters. You know this is not a disciplined army. But if they fail in propriety, that is only one more reason for us to remain faithful to it. — Gentlemen of the Swiss, in the King's name, I thank you for your obedience. You have more merit in it than the others. *(Turning his head toward the Invalides, with a slight smile.)* As for you, we understand each other.
+DE FLUE  
+What do you want to wait for now?
+
+[p. 169] DE LAUNEY, *questioning Vintimille with his eyes*  
+Monsieur de Vintimille?
+
+VINTIMILLE, *a little contemptuous*  
+I have told you my feeling. Do as you wish. — But one piece of advice: whatever your decision may be, do not change it again.
+
+DE LAUNEY  
+Do as you please then, monsieur de Flue, and charge them.
+
+*De Launey, de Flue, and the Swiss go out into the other courtyard.*
+
+VINTIMILLE, *meditating ironically. — A few steps from him, the Invalides guard the cannons*  
+Bad conscience... This corporal who permits himself to have a conscience... He is richer than I. It is a long time since I have known what conscience is. It is neither good nor bad. It is not. — Honor, granted. — Honor? It consisted, under the late King, when one had a presentable wife or sister, in intriguing so that she might sleep with him, or in marrying the titular courtesan, in order that this base commodity, come out of the filth of the gambling dens, might be heightened by the savor of an aristocratic name. — Let us leave honor in peace. I really do not know why I am fighting here. — Loyalism? Fidelity to the King? We are too accustomed to seeing clearly [p. 170] into our thoughts, to remain the dupes of words. It is a long time since we have believed in the King. — Well then? — *Shrugging his shoulders.* Habit, propriety, good breeding? — Yes, to know that one is in error, not to believe in what one is doing, but to bring to it, to the very end, a correctness and an elegance whose meticulous precision serves to hide from us the absolute uselessness of all our acts. (1)
+
+[footnote: (1) This monologue is omitted in performance.]
+
+*Great hubbub. The Swiss fall back precipitately from the outer courtyard, with de Flue and de Launey.*
+
+THE SWISS  
+They're coming!
+
+VINTIMILLE  
+What? They're coming? — Who? The people? — Impossible!
+
+DE FLUE, *without answering*  
+Quick! raise the bridge! — Thunder!
+
+DE LAUNEY  
+To the cannons!
+
+*The Swiss raise the drawbridge in haste. The Invalides roll the cannons opposite the gate. Immediately afterward, one hears the clamor of the crowd dash itself and roar like a flood against the enclosure of the courtyard, stopped at the moats.*
+
+VINTIMILLE, *stupefied*  
+They have got in! They have really got in?
+
+[p. 171] DE FLUE, *getting his breath*  
+Whew! — It was high time! — Scoundrels! — *To Vintimille.* Would you believe that they have managed to bring down the first drawbridge! — You know the perfumer's house which is beside the entrance? — Ah! sacrebleu! I said well enough that all those dens ought to be burned! — There were three or four of them on the roof, masons, roofers, they let themselves slide like monkeys along the wall that adjoins the guardhouse. No one was paying attention to it. They reached the gate; they broke the chains of the bridge; the bridge fell all in one mass, in the midst of that crowd, crushing some ten of them. It was a torrent. They all rushed upon it. Listen to them howl! — Ah! the rabble!
+
+*In the tumult of the soldiers and officers bustling about in the foreground, no one has at first noticed a group of Swiss, at the back, near the gate, with a woman prisoner.*
+
+THE SWISS, *bringing in la Contat*  
+We have made a fine capture all the same.
+
+VINTIMILLE, *bowing*  
+Why! but it's you, Contat? — Faithful to the rendezvous. — A silver helmet on your blond hair, a musket in your hand, you seem the goddess Liberty herself! — So you have come to see, curious one? You will be better off here to watch everything without risk. — *He holds out his hand to her; she hesitates to take it.* [p. 172] You do not give me your hand? We were good friends, not so long ago. Are we not so still? — *She makes up her mind to give him her hand.* Well, what is the matter with you? You stare at me with your big eyes, you look taken aback, you do not say a word. Were you afraid?
+
+LA CONTAT  
+Pardon, I beg your pardon. But I no longer know where I am at this moment, whether I ought to look upon you as a friend, or as an enemy.
+
+VINTIMILLE  
+As an enemy? why so? — What? in earnest, you were fighting us?
+
+LA CONTAT  
+You know, I am not made to be a spectator, I always play the leading roles.
+
+*She shows her musket, which an Invalide takes from her at a sign from Vintimille.*
+
+VINTIMILLE  
+You were weary of playing comedy, you wanted to pass on to drama. — But do you know, my beauty, that your little escapade risks costing you a few months of Fort-l'Évêque?
+
+LA CONTAT  
+I was risking more.
+
+[p. 173] VINTIMILLE  
+Come, this is not serious, Contat? You, with those howlers? — *He examines her from head to foot.* No rouge, no beauty spots. Hands black. Face shining with sweat. Hair wet, stuck to the cheeks. Breasts panting. Muddied to the knees. Black with mud and powder. — Fie! — What came over you? Yet I know you well. You liked that riffraff no more than I did.
+
+LA CONTAT  
+Yes.
+
+VINTIMILLE  
+A love affair then? — He is there, in that crowd?
+
+LA CONTAT  
+Yes, I believed that too. — But no, it is something else besides a love.
+
+VINTIMILLE  
+What then?
+
+LA CONTAT  
+I do not know. I cannot tell you exactly why I was fighting; but I felt it just now: I would have been ready to cut your throat.
+
+VINTIMILLE, *laughs*  
+You always exaggerate.
+
+[p. 174] LA CONTAT  
+I am not laughing, I assure you.
+
+VINTIMILLE  
+But, Contat, you have good sense all the same, you do not act without knowing what you are doing?
+
+LA CONTAT  
+No, it is not without reason, but I can no longer say what reason, at this moment. Just now, it was so clear and so strong!... You see, the feelings of this people reverberate in me, with a singular intensity. Now that I am separated from it, I am all bewildered.
+
+VINTIMILLE  
+You were mad, simply. Admit it.
+
+LA CONTAT  
+No, no, I am sure that they are right.
+
+VINTIMILLE  
+Right to revolt against the King, to kill good men, and to get themselves killed for nothing?
+
+LA CONTAT  
+It is not for nothing.
+
+[p. 175] VINTIMILLE  
+Oh! so I should think! it is for the écus of M. d'Orléans.
+
+LA CONTAT  
+My dear, you have not changed since the time when I knew you: you always look for petty motives in things.
+
+VINTIMILLE  
+I do not call money so petty a motive for beggars who have nothing. Do you know of a stronger?
+
+LA CONTAT  
+Liberty.
+
+VINTIMILLE  
+What is that?
+
+LA CONTAT  
+You embarrass me with your ironic look. When you look at me, I no longer know what I ought to say. — And if I did know, I would not say it. I feel that it would serve no purpose. You cannot understand. — Listen at least, and look.
+
+THE PEOPLE, *outside*  
+We want the Bastille!
+
+[p. 176] VINTIMILLE, *coldly*  
+Yes, it is curious, it is curious.
+
+DE LAUNEY, *in dismay*  
+What is it then that drives them, these imbeciles?
+
+THE INVALIDES, *watching with interest and sympathy, through the loopholes cut in the floor of the drawbridge*  
+Women. Curés. Bourgeois. Soldiers. Look, our little girl over there, astride Hulin's neck; she's waving her little legs; she's thrashing about like a devil!
+
+VINTIMILLE, *disdainful*  
+The brutes! Life comes out of them by every pore. They are bursting with life. — It is enough to disgust you with living.
+
+DE FLUE, *talking with the Swiss*  
+This is going well. Now they are in a mousetrap, shut in between the walls of the castle. From the towers, we command them.
+
+DE LAUNEY  
+Clear the courtyard! Crush them!
+
+*De Flue with the Swiss goes back, at the double, into the Bastille, by the door of the towers.*
+
+[p. 177] BÉQUART AND THE INVALIDES, *murmuring*  
+It's going to be a butchery. They're scarcely armed. And those children!...
+
+THE PEOPLE  
+We want the Bastille!
+
+*La Contat and Vintimille have not followed the conversation between de Flue and de Launey. La Contat is entirely taken up with the crowd, whose cries make her face radiant.*
+
+LA CONTAT, *shouting to those outside*  
+Courage! I took it before you! I was the first to get in!
+
+VINTIMILLE  
+Be quiet, birdbrain!
+
+LA CONTAT  
+Put me in prison! I have a right to it.
+
+*A roll of the drum is heard.*
+
+BÉQUART AND THE INVALIDES, *looking outside*  
+They're asking to parley again. They're waving handkerchiefs. They're making signals to us.
+
+VINTIMILLE, *looking*  
+The city procurator is marching at their head.
+
+DE LAUNEY  
+Let us see what they want.
+
+[p. 178] VINTIMILLE  
+Cease fire!
+
+*The Invalides reverse their muskets. The drum is heard drawing nearer to the moat. Vintimille and a few Invalides climb up to the right of the gate, toward a gap in the wall, from which they overlook the assailants.*
+
+VINTIMILLE, *to the people*  
+What do you want?
+
+*At the same moment, a discharge of musket and cannon shots goes off from the top of the towers.*
+
+VINTIMILLE, *turning round*  
+Sacrebleu! what are they doing?
+
+THE INVALIDES AND DE LAUNEY, *aghast*  
+It's the Swiss who are firing from up there! — Stop! Stop!
+
+*Some of them run to the door of the towers, and go in to warn the Swiss.*
+
+VINTIMILLE, *having come down again into the courtyard*  
+Too late! — Ah! they have done a fine piece of work! Hear those cries! — They did not miss their shots. — The people believes that we lured it into an ambush.
+
+*The people howls outside, with pain and with fury. Vintimille turns round, and sees la Contat, who has come up behind him, and whose face, abruptly transformed, has become full of hatred and terrible.*
+
+[p. 179] VINTIMILLE, *startled*  
+What is the matter with you, Contat?
+
+*La Contat does not answer, but throws herself all at once upon Vintimille's sword, tears it from the scabbard, and tries to strike him with it. The Invalides seize her hands, hold her in spite of her violent efforts.*
+
+VINTIMILLE, *without understanding*  
+You wanted to kill me?
+
+*La Contat, without speaking, makes a furious sign that she did. She devours him with her eyes with a ferocious fixity, and cannot articulate a single word until the end of the scene; but she trembles convulsively, and pants like a beast.*
+
+VINTIMILLE, *troubled*  
+You are losing your reason... What has happened? I have done nothing to you... They acted against our orders. You saw it yourself... Do you really recognize me, Contat?... *She makes a sign that she does...* What! you really hate me?... — *Same business.* Speak to me, speak to me, can you not speak?...
+
+*He tries to touch her; she makes a furious movement to draw back, struggles against the soldiers who are holding her wrists, and ends by falling backward, convulsed, in a sort of epileptic fit, foaming at the mouth, and howling. — She is carried away, she is heard screaming savagely in the distance. — Outside, the people utters cries of death.*
+
+DE LAUNEY, *aghast*  
+She is a beast... One no longer recognizes her.
+
+VINTIMILLE  
+It is not she. It is something foreign that has slipped into her, an enemy soul, the poison [p. 180] of that crowd, that unknown madness! — Pah! all this disgusts me, these furies that I do not understand, this wind of bestiality that seems to come out of the savage distances of humanity! — *The Swiss come down again from the towers with de Flue.*
+
+DE LAUNEY, *distraught, goes to meet de Flue*  
+What have you done? What have you done?
+
+DE FLUE, *furious*  
+Sacredié! I did what you told me! You give me the order to crush them. I carry it out conscientiously. Now, it appears that you have changed, and that the wind is blowing toward peace. Who the devil do you expect to make head or tail of it?
+
+DE LAUNEY  
+We are lost now!
+
+DE FLUE  
+Lost?
+
+*He shrugs his shoulders, and signals to the Swiss to move the cannon forward to the entrance of the other courtyard.*
+
+BÉQUART AND THE INVALIDES  
+What are you doing?
+
+THE SWISS  
+In three volleys of cannon, the courtyard will be emptied.
+
+[p. 181] BÉQUART AND THE INVALIDES  
+You are not going to fire?
+
+THE SWISS  
+And why not?
+
+BÉQUART  
+Into that crowd? It would be an abominable massacre!
+
+THE SWISS  
+What is that to us?
+
+BÉQUART  
+It is this, that they are our kinsmen, Frenchmen like us. It is this, that you are going to put that cannon back where you took it from, and that there will be no firing.
+
+THE SWISS  
+Come, out of the way, you wreck! Will you let us pass? — *They jostle Béquart.*
+
+THE INVALIDES  
+Ah! German scum!
+
+*They cross bayonets.*
+
+THE SWISS  
+Throw him to the ground! — These halves of men, these old leavings! — They think they can frighten us
+
+[p. 182] BÉQUART  
+If you come forward, I fire.
+
+*He takes aim at them. — Vintimille and de Flue throw themselves into the midst of them.*
+
+DE FLUE  
+Down with your arms! — Down with your arms! — Thunder!
+
+*He falls upon them with blows of his cane.*
+
+VINTIMILLE  
+What mad dogs!
+
+DE LAUNEY, *in despair*  
+They too are rebelling! They will not fight any more! — Ah! all is lost!
+
+*He runs toward the citadel, and tries to go back in.*
+
+VINTIMILLE, *stopping him*  
+Where are you going?
+
+DE LAUNEY, *beside himself*  
+To die! But they shall die with us!
+
+VINTIMILLE  
+What do you mean to do?
+
+DE LAUNEY  
+In the cellars... The powder magazine... Thousands of barrels of powder... I am going to set fire to it!...
+
+[p. 183] THE INVALIDES, *protesting*  
+You shall not do that!
+
+DE LAUNEY  
+I shall do it!
+
+VINTIMILLE  
+Blow up a whole quarter of Paris? — But that is heroism! — No, upon my word, it is too ridiculous! — One can do that only when one believes in something. But for nothing, it is absurd. One must be a good player, and not overturn the chessboard when one loses.
+
+DE LAUNEY  
+But what is to be done?
+
+THE INVALIDES  
+Capitulate!
+
+DE LAUNEY  
+Never!... Never!... The King entrusted the Bastille to me. I will not surrender it!
+
+*He tries to go back in. — The Invalides seize him round the body.*
+
+THE INVALIDES, *to Vintimille*  
+Monseigneur, take command of us!
+
+VINTIMILLE, *coldly*  
+Monsieur the Governor is ill. Conduct him to his apartments, and take care of him.
+
+[p. 184] DE LAUNEY, *struggling*  
+Traitors! Cowards!
+
+*He is led away.*
+
+VINTIMILLE, *aside*  
+I was a fool to let myself be caught so clumsily in this hornets' nest. Nothing to be done. It is a matter of withdrawing one's card from the game as gallantly as possible. — *Aloud.* Monsieur de Flue.
+
+DE FLUE  
+What do you want?
+
+VINTIMILLE  
+Let us draw up, if you please, the text of the capitulation.
+
+DE FLUE  
+Paperwork? no thank you, I'll have no hand in it.
+
+*He turns his back on him.*
+
+*Vintimille writes, leaning on a cannon.*
+
+A SWISS, *to de Flue*  
+They are going to massacre us.
+
+DE FLUE, *phlegmatically*  
+Very likely.
+
+*He sits down on a drum and lights his pipe.*
+
+[p. 185] THE SWISS, *mopping their brows*  
+Damned heat! Couldn't we have a drink?
+
+*A Swiss goes to the canteen to fetch a jug, which they pass round. — The Swiss are grouped on the left, near their officer, indifferent, bored. — The Invalides on the right, around the cannon on which Vintimille is leaning, following all his movements with their eyes, respectfully. Béquart holds the inkwell. Vintimille reads to him in a low voice what he has just written. Béquart approves with a nod. His comrades, beside him, repeat the words to one another, and nod their heads too.*
+
+THE INVALIDES, *among themselves, with a mixture of irony and contentment*  
+The goat has caught the wolf.
+
+VINTIMILLE  
+I ask for their word that no harm shall be done to anyone.
+
+BÉQUART  
+It costs us nothing to ask.
+
+VINTIMILLE, *smiling*  
+Nor them to promise. — *He goes to de Flue.* Will you sign?
+
+DE FLUE, *signing*  
+Fine ways of fighting! — After all, it is their business.
+
+VINTIMILLE  
+The difficulty is not to write, it is to get oneself read by them.
+
+*The Invalides who approach the gate are greeted with musket shots.*
+
+[p. 186] THE INVALIDES  
+They are rabid; they let no one come near.
+
+BÉQUART  
+Give me the *billet-doux*.
+
+THE INVALIDES  
+You'll get yourself killed, Béquart.
+
+BÉQUART  
+What is that to me? It is not to save myself that I am capitulating.
+
+SWISS  
+And why then?
+
+INVALIDES, *pointing to the people*  
+To save them, by God! — *Among themselves, with contempt.* They understand nothing.
+
+*Béquart goes toward the gate.*
+
+INVALIDES, *to Béquart*  
+How will you manage to pass them the paper?
+
+BÉQUART, *showing his pike*  
+On the point of my spit.
+
+VINTIMILLE, *turning toward the towers*  
+Hoist the white flag!
+
+[p. 187] INVALIDES, *shouting*  
+Hey! up there! the flag!
+
+*The gate opens. Béquart climbs toward the gap in the wall, to the right of the drawbridge.*
+
+BÉQUART, *waves his arms, and shouts*  
+Capitulation! Capitulation!
+
+*He is received by a storm of vociferations, and by musket shots. He staggers, and shouts, furious, shaking his fist.*
+
+Swine! it's for you! for you!
+
+THE INVALIDES, *massed near the drawbridge, looking through the loopholes, and shouting*  
+Don't fire! don't fire!
+
+*Outside, voices also shout: "Don't fire!" A murmur: "The capitulation! The capitulation!" spreads from one to the next. — Indistinct voices argue. — Then, after a moment, silence falls.*
+
+THE INVALIDES, *looking*  
+Hoche and Hulin are running in front of the people and pushing down the muskets. — They understand. They are stopping. — They are coming up to the ditch.
+
+BÉQUART, *his whole body leaning over the wall, holds out the capitulation on the end of his pike, over the ditch*  
+Damn you! hurry up! I haven't time to wait.
+
+THE INVALIDES, *looking*  
+Hulin is bringing a plank. He throws it across the ditch. — Here is one crossing. He stumbles. He is falling... No. He has caught himself.
+
+[p. 188] BÉQUART, *panting*  
+Come on! come on!
+
+THE INVALIDES  
+He touches the pike. He has taken the paper...
+
+BÉQUART, *drawing himself up*  
+It is done... — *Looking at the people.* Bastards! — *He raises his arms and shouts:* Long live the nation!
+
+*He falls backward.*
+
+THE INVALIDES  
+Ah! the devils! they have killed him!
+
+*Two of them go to fetch the body and bring it back to the middle of the stage; they lay it at the feet of Vintimille, seated and impassive.*
+
+VINTIMILLE, *looking at the dead Béquart, with a mixture of irony and sympathy*  
+There remains the art of living? — The art of living no longer...
+
+THE INVALIDES, *listening*  
+Hark!
+
+*Shouting is heard from outside, and the Invalides repeat*
+
+The capitulation is accepted!
+
+VINTIMILLE, *indifferent*  
+Inform Monsieur the Governor.
+
+[p. 189] INVALIDES  
+Monseigneur, he has lost his head, he is smashing everything in his room, he shouts and weeps like a child.
+
+VINTIMILLE, *shrugging his shoulders*  
+Come. I shall take his place to the end, then. — *To himself, ironic, a little bitter.* I little suspected that I should one day have the honor of causing to fall, along with the four centuries of these walls, the royalty of France into the hands of the lawyers. There is a fine task. Knave of a fate! Pooh! — Nothing is anything, all is indifferent, all passes, all ends. The only thing that matters is not to be a dupe, and to despise things and oneself. Death settles everything. Come what may! — We are going to serve them a little comedy, a grand air to finish with. — *Aloud.* To your ranks! Form a line on either side!
+
+*The garrison draws up in the courtyard, the Invalides on the right, the Swiss on the left. The greatest order. De Flue, standing. Vintimille rises, leaning on his cane.*
+
+Butts in the air! — Gentlemen, I must warn you that, in spite of my precautions, there will perhaps be surprises, when the enemy has entered. You know that this is not a disciplined army. But if they fail in the proprieties, it is only one reason the more for us to remain faithful to them. — Gentlemen of the Swiss, in the name of the King, I thank you for your obedience. You have more [p. 190] merit in it than the others. *Turning his head toward the Invalides, smiling slightly.* As for you, we understand one another.
 
 *Murmur of approval from the Invalides.*
 
-DE FLUE *(phlegmatic)*. Bah! That's war.
+DE FLUE, *phlegmatic*  
+Bah! It's war.
 
-*An Invalid whistles: "Where can one be better than in the bosom of one's family?"*
+*An Invalide whistles: "Où peut-on être mieux qu'au sein de sa famille?"*
 
-VINTIMILLE *(turning toward him, with a somewhat disdainful gesture)*. Hush! Show less your joy. It's indecent, my friend.
+VINTIMILLE, *turning toward him, with a somewhat disdainful gesture*  
+Hush! Show your joy less. It is indecent, my friend.
 
-THE INVALID. My lord, I can't help it.
+THE INVALIDE  
+Monseigneur, it is in spite of myself.
 
-VINTIMILLE *(with a contemptuous smile)*. You're quite proud of being beaten!
+VINTIMILLE, *with a contemptuous smile*  
+You are very proud, then, of being beaten!
 
-THE INVALID *(with warmth)*. We're not beaten! They would never have taken the Bastille if we hadn't wanted them to take it.
+THE INVALIDE, *with warmth*  
+We are not beaten! — Never would they have taken the Bastille, if we had not wanted them to take it.
 
-*His companions approve.*
+*His companions approve him.*
 
-VINTIMILLE *(same manner)*. You're going to say it's we who took the Bastille?
+VINTIMILLE, *as before*  
+You are going to say that it is we who took the Bastille?
 
-THE INVALID. There's some truth in that.
+[p. 191] THE INVALIDE  
+There is some truth in that.
 
-VINTIMILLE. Indeed. — To your post. *(After a silence, aloud.)* Open the gate. — Lower the drawbridge.
+VINTIMILLE  
+Indeed. — To your post. — *After a silence, aloud.* Open the gate. — Lower the drawbridge.
 
-*Some men open the gate and slowly lower the drawbridge, before the growing vociferations of the crowd.*
+*A few men open the gate, and slowly lower the drawbridge, before the growing vociferations of the crowd.*
 
-VINTIMILLE *(contemptuous)*. Here then is the new King!
+VINTIMILLE, *contemptuous*  
+Here then is the new King!
 
-*The drawbridge is lowered. A tremendous clamor bursts forth. A human tide rushes through the gate opening, swarming and howling heads, men and women with muskets, pikes, and axes. In the front rank, Gonchon, pushed, waves a saber and shouts. Hoche and Hulin struggle in vain to calm them. Cries of death and victory.*
+*The drawbridge is down. — A tremendous clamor bursts out. A human tide rushes at the opening of the gate, swarming and howling heads, men and women with muskets, pikes and axes. In the front rank, Gonchon, pushed forward, waves a saber and shouts. — Hoche and Hulin struggle in vain to calm them. — Cries of death and of victory.*
 
-VINTIMILLE *(baring his head)*. Gentlemen — the Rabble.
+VINTIMILLE, *takes off his hat*  
+Gentlemen, the Rabble.
 
-SOME INVALIDES *(waving their hats, seized by a sudden transport)*. Long live Liberty!
+A FEW INVALIDES, *waving their hats, seized with a sudden transport*  
+Long live Liberty!
 
-VINTIMILLE. Gentlemen, for shame!
+VINTIMILLE  
+Eh! gentlemen, for decency's sake!
 
-THE INVALIDES *(louder, with overflowing enthusiasm)*. Long live Liberty! *(They throw down their muskets and hurl themselves into the arms of the people.)*
+THE INVALIDES, *louder, with overflowing enthusiasm*  
+Long live Liberty! — *They rid themselves of their muskets, and throw themselves into the arms of the people.*
 
-VINTIMILLE *(ironic and disdainful, shrugging)*. Poor human reason, how unsteady you are! — Farewell, Monsieur de Vintimille. *(He breaks his sword.)*
+[p. 192] VINTIMILLE, *ironic and disdainful, shrugging his shoulders*  
+Eh! poor human reason, how unsteady you are! — Farewell, Monsieur de Vintimille. — *He breaks his sword.*
 
-*Gonchon, beside himself, pushed by the people — the old market woman — and a mob of furious ones throw themselves upon Vintimille, de Flue, and their soldiers, envelop them, drag them, push them off the stage, with savage cries.*
+*Gonchon, distraught, beside himself, pushed on by the people, — the old fruit seller, — and a mob of madmen throw themselves on Vintimille, de Flue, and their soldiers, surround them, drag them along, drive them off the stage, with savage cries.*
 
-GONCHON. Cut them open!
+GONCHON  
+Let's gut them!
 
-THE OLD WOMAN. You aristocrat dogs!
+THE OLD WOMAN  
+Ah! dogs of aristocrats!
 
-THE PEOPLE. Those damned Swiss! — And these, I recognize them! The cripple regiment! — The enemy! Kill them! — They fired on us!
+THE PEOPLE  
+Those scum of Swiss! — And these, I recognize them! The regiment of cripples! — Ha! the enemy! Kill them! — They fired on us!
 
-*Hoche and Hulin, who try to stop the crowd, are swept away and violently thrown against a wall.*
+*Hoche and Hulin, who try to stop the crowd, are swept away by it, and violently thrown against a wall.* (1)
 
-HOCHE. Stop! Stop!
+[footnote: (1) The massacre scene which follows is cut in performance, up to the arrival of Julie.]
 
-HULIN. Impossible! You might as well stop the Seine in flood.
+HOCHE  
+Stop! Stop!
 
-HOCHE. You're wounded?
+HULIN  
+Impossible! One would sooner stop the Seine in flood.
 
-HULIN *(with a laugh)*. Know by whom? By Gonchon!
+HOCHE  
+You are wounded?
 
-HOCHE. The coward!
+[p. 193] HULIN, *with a laugh*  
+Do you know by whom? By Gonchon!
 
-HULIN. He's fierce now. The most cowardly dog bites when you try to snatch the bone he's eating. Look at him over there.
+HOCHE  
+That coward!
 
-HOCHE. The monster!
+HULIN  
+He is ferocious, now. The most cowardly dog bites, when one tries to snatch from him the bone he is eating. Look at him over there.
 
-HULIN. And la Contat, thrusting with her pike, and the old woman slitting Vintimille's throat where he's fallen!
+HOCHE  
+The monster!
 
-HOCHE *(beside himself, striking right and left to get through)*. I'll kill them!
+HULIN  
+And la Contat laying about her with her pike, and the old woman, cutting the throat of Vintimille struck down!
 
-HULIN. You won't get through, I tell you!
+HOCHE, *beside himself, striking right and left to get through*  
+I will kill them!
 
-HOCHE *(pushed back by the crowd)*. The wretches!
+HULIN  
+You will not get through, you will not get through, I tell you!
 
-HULIN. Didn't you know this? — Bah! It's not we who made men.
+HOCHE, *driven back by the crowd*  
+The wretches!
 
-THE CROWD. The Invalid running away! Beat him!
+HULIN  
+Did you not know that? — Bah! It is not we who made men.
 
-DESMOULINS. The old legless monster! Away with the scarecrow! Into the water with the Court of Miracles!
+[p. 194] THE CROWD  
+The Invalide who's running away! Hit him!
 
-HOCHE *(seizing Desmoulins by the throat)*. Shut up!
+DESMOULINS  
+The old monster with no legs! Away with the scarecrow! Into the water, the Court of Miracles!
 
-DESMOULINS *(stupefied)*. What?
+HOCHE, *seizing Desmoulins by the throat*  
+Be silent!
 
-HOCHE. You're drunk!
+DESMOULINS, *stupefied*  
+What?
 
-DESMOULINS *(not understanding)*. Drunk?... But I... I—
+HOCHE  
+You are drunk!
 
-HOCHE. You're drunk with blood. Shut up!
+DESMOULINS, *not understanding*  
+Drunk?... But I... I...
 
-DESMOULINS *(passing his hand over his forehead)*. Yes... yes... you're right. *(He sits on a stone post.)*
+HOCHE  
+You are drunk with blood. Be silent!
 
-HULIN. Help us!
+DESMOULINS, *passing his hand over his brow*  
+Yes... yes... you are right. — *He sits down on a corner post.*
 
-THE PEOPLE *(making way for Marat)*. Long live Marat!
+HULIN  
+Help us!
 
-MARAT. Well, children, what are you doing?
+THE PEOPLE, *making way for Marat*  
+Long live Marat!
 
-THE WOMEN. Kill! Kill!
+MARAT  
+Eh! my children, what are you doing?
 
-MARAT. Kill them! What do you want with them? Do you want to eat them? *(Part of the people laugh.)*
+[p. 195] THE WOMEN  
+Kill! Kill!...
 
-HULIN. He knows the way. You have to amuse them.
+MARAT  
+Kill them! What do you want to do with them? Do you want to eat them? — *A part of the people laughs.*
 
-HOCHE. Where's the little one?
+HULIN  
+He knows the right way. They must be amused.
 
-HULIN. The little one? *(Hoche runs to find Julie.)*
+HOCHE  
+Where is the little one?
 
-DESMOULINS *(springing forward)*. Stop, comrades, you're killing the prisoners!
+HULIN  
+The little one? — *Hoche runs to fetch Julie.*
 
-THE PEOPLE *(taken aback)*. The prisoners?
+DESMOULINS, *rushing forward*  
+Stop, comrades, you are killing the prisoners!
 
-DESMOULINS. The prisoners of the Bastille. Look at their gray smocks! They're the ones we've come to free.
+THE PEOPLE, *taken aback*  
+The prisoners?
 
-THE PEOPLE *(uncertain)*. But no, they're the enemy.
+DESMOULINS  
+The prisoners of the Bastille. — Look at their gray smocks! They are the ones we have come to deliver.
 
-HULIN. There are no more enemies.
+THE PEOPLE, *uncertain*  
+But no, they are the enemies.
 
-JULIE *(appearing, standing on the great gate of the Bastille, held on the shoulders of men of the people, stretching out her arms, a green branch in her hand, crying)*. Mercy for our friends, our friends the enemies!
+HULIN  
+There are no more enemies.
 
-THE PEOPLE *(laughing)*. Do you hear that little one?
+[p. 196] JULIE, *appearing, standing on the great gate of the Bastille, which some men of the people hold on their shoulders, — stretches out her arms, a green bough in her hand, and cries*  
+Mercy for our friends, our friends the enemies!
 
-DESMOULINS. The little maiden treading with her bare feet the gate of the Bastille — vanquished despotism!
+THE PEOPLE, *laughing*  
+Do you hear that little one?
 
-HOCHE. Cry, little one: All brothers, all friends!
+DESMOULINS  
+The little maid who treads with her bare feet the gate of the Bastille, despotism vanquished!
 
-JULIE. Brothers! Brothers!
+HOCHE  
+Cry out, little one: All brothers, all friends!
 
-THE PEOPLE. All brothers, she's right!
+JULIE  
+Brothers! Brothers!
 
-THE INVALIDES. Long live the people!
+THE PEOPLE  
+All brothers, she is right!
 
-THE PEOPLE. Long live the old glory!
+THE INVALIDES  
+Long live the people!
 
-THE INVALIDES *(to Julie)*. Little one, you saved us!
+THE PEOPLE  
+Long live the old glory!
 
-THE PEOPLE. But she is also the one who conquered you, comrades. It's this little atom that took the Bastille!
+THE INVALIDES, *to Julie*  
+Little one, you are saving us!
 
-MARAT. You are our good conscience!
+[p. 197] THE PEOPLE  
+But it is she too who vanquished you, comrades. It is this little atom who took the Bastille!
 
-THE PEOPLE. You are our little Liberty!
+MARAT  
+You are our good conscience!
+
+THE PEOPLE  
+You are our little Liberty!
 
 *They stretch out their arms toward her. The women blow her kisses. She closes her eyes, smiles, and trembles.*
 
-HOCHE *(clapping Hulin on the shoulder; Hulin shares the crowd's emotion)*. Well, Hulin? Eternal doubter, are you at last convinced?
+HOCHE, *clapping on the shoulder Hulin, who shares the emotion of the crowd*  
+Well, Hulin?... Eternal doubter, are you convinced at last?
 
-HULIN *(wipes his eyes. Stubbornly)*. Yes — although...
+HULIN, *wipes his eyes. — Stubborn*  
+Yes... although...
 
-*The laughter of Hoche and the people cuts off his sentence. He stops and laughs louder than the rest. He looks around, sees in a niche at the entrance to the courtyard, in the wall of the Bastille, the statue of the King. He goes briskly to it and seizes it.*
+*The laughter of Hoche and of the people cuts off his sentence. He breaks off and laughs louder than the others. He looks around him, sees in a niche, at the entrance of the courtyard, in the wall of the Bastille, the statue of the King. He goes abruptly to it and seizes it.*
 
-By God! Down with you! Make way for Liberty!
+Name of God! — Down with you! Make way for Liberty! — *He throws it to the ground, lifts little Julie in his arms, and sets her in the niche, in place of the statue.* My strength awakens and becomes conscious of itself. The Bastille laid low!... I did that, I did! We did that! — We shall do plenty more! We [p. 198] are going to clean the Augean stables, purge the earth of monsters, stifle in our arms the lion of royalty. Our fist is going to beat despotism, as the hammer beats the anvil. Boldly, companions, let us forge the Republic! — Strength too long held down, you who make my breast crack, burst forth, overflow! Roll on, torrent of the Revolution!
 
-*He hurls it to the ground, takes little Julie in his arms, and sets her in the niche in place of the statue.*
+THE OLD FRUIT SELLER, *astride a cannon, a red kerchief around her head*  
+To the King! — Here's my horse! I took it. I'm going to hitch the animal to my little cart, and we are going to Versailles to pay a visit to fat Louis. I've a long tale to tell him. Good God! for all the centuries I've been heaping up in there misery upon misery, and patience on top of it all, — I'm choking: I must disgorge. Good beast that I was, who resigned myself, who thought it necessary to suffer, for the pleasure of the rich! And now I understand! I want to live, I want to live! What a misfortune that I am so old! By God! I want to win back the time I have lost! — Gee up! my beauty, to the Court!
 
-My strength awakens and becomes conscious of itself. The Bastille overthrown! I did that! We did that! — We'll do much more yet! We'll clean the Augean stables, purge the earth of monsters, smother in our arms the lion of royalty. Our fist shall beat despotism, as the hammer beats the anvil. Come, companions, let us forge the Republic! — Force too long compressed, that cracks my breast, burst forth, overflow! Roll on, torrent of Revolution!
+*She passes, pushed along on her cannon by men of the people, bare-legged, with helmets and suits of armor.*
 
-THE OLD MARKET WOMAN *(astride a cannon, a red scarf around her head)*. To the King! Here's my horse! I've taken it. I'm going to hitch the beast to my little cart, and we'll go to Versailles to pay a call on fat Louis. I've plenty to say to him. Good Lord! For centuries I've been storing up in here misery upon misery, and patience on top of it all — I'm choking: I've got to let it out. Good beast that I was, resigning myself, thinking it was necessary to suffer, for the pleasure of the rich! Now I understand! I want to live, I want to live! Too bad I'm so old! By my blood! I want to make up for lost time! — Giddyup, my beauty, to the Court!
+THE PEOPLE  
+To the Court! To Versailles! — Yes, we have suffered too much! We want happiness! We shall take happiness!
 
-*She passes, pushed on her cannon by men of the people, bare-legged, in helmets and armor.*
+[p. 199] DESMOULINS, *a green branch in his hand*  
+The forest of Liberty has sprung up from the paving stones. The green boughs sway in the wind. The old heart of Paris blooms again. Here is the spring!
 
-THE PEOPLE. To the Court! To Versailles! — Yes, we have suffered too much! We want happiness! We shall take happiness!
+THE PEOPLE, *bursting with joy and pride, waving green boughs, decked with green cockades, green ribbons, green leaves*  
+Free! The sky is free!
 
-DESMOULINS *(a green branch in his hand)*. The forest of Liberty has sprung from the paving stones. The green branches wave in the wind. The old heart of Paris blooms again. Here is the spring!
+*The setting sun comes in through the opening of the drawbridge, and bathes with its crimson rays the courtyard of the Bastille, the crowd with the green boughs, and the little Liberty.*
 
-THE PEOPLE *(bursting with joy and pride, waving green branches, decked with green cockades, green ribbons, green leaves)*. Free! The sky is free!
+HOCHE  
+Sun, you may sleep, we have not lost our day.
 
-*The setting sun enters through the opening of the drawbridge and bathes in its purple rays the courtyard of the Bastille, the crowd with the green branches, and little Liberty.*
+LA CONTAT  
+Its dying fires redden the windows of the castle, the swaying boughs, and the surge of heads, and the little Liberty.
 
-HOCHE. Sun, you may sleep; we have not wasted our day.
+HULIN  
+The sky is sounding war.
 
-LA CONTAT. Its dying fires redden the castle windows, the swaying branches, the swell of heads, and little Liberty.
+MARAT  
+Like Him who entered, seventeen hundred years ago, amid the boughs, this little girl has not come among us to bring peace.
 
-HULIN. The sky sounds the call to war.
+[p. 200] DESMOULINS  
+There is blood on us.
 
-MARAT. Like Him who entered, seventeen hundred years ago, amid the branches, this little girl has not come among us to bring peace.
+ROBESPIERRE, *with a concentrated and burning fanaticism*  
+It is our own.
 
-DESMOULINS. There is blood upon us.
+THE PEOPLE, *overexcited*  
+It is mine!... It is mine!... We offer it to you, Liberty!
 
-ROBESPIERRE *(with a concentrated and burning fanaticism)*. It is our own.
+DESMOULINS  
+To the devil with our lives! Great happiness must be bought.
 
-THE PEOPLE *(in a frenzy)*. It is mine! It is mine!... We offer it to you, Liberty!
+HOCHE  
+We are ready to pay.
 
-DESMOULINS. To the devil with our lives! Great joys must be paid for.
+ROBESPIERRE, *concentrated*  
+We shall pay.
 
-HOCHE. We are ready to pay.
+THE PEOPLE, *enthusiastic*  
+We shall pay!
 
-ROBESPIERRE *(concentrated)*. We shall pay.
+*Round dances form around Liberty. Music.*
 
-THE PEOPLE *(with enthusiasm)*. We shall pay!
+LA CONTAT, *to the audience*  
+Laughter, laughter, love! Joy is with us. Joy of being one with all, joy of loving with all, joy of suffering with all! Let us join hands! Let us form fraternal dances! Sing! for it is your feast, O people of Paris!
 
-*Rounds form around Liberty. Music.*
+[p. 201] MARAT  
+Dear people, you have toiled so long, struggled so long in silence! So many centuries of sufferings to come at last to this hour of gladness! Liberty belongs to you. Guard your conquest well!
 
-LA CONTAT *(to the audience)*. Laughter, laughter, love! Joy is with us. Joy of being one with all, joy of loving with all, joy of suffering with all! Let us join hands! Let us form fraternal dances! Sing! For this is your festival, O people of Paris!
+DESMOULINS, *to the audience*  
+And now, it is your turn! Finish our work! The Bastille is down: there remain other Bastilles. To the assault! To the assault on lies! To the assault on Night! Spirit shall vanquish Force. The past is broken. Death is dead!
 
-MARAT. Dear people, for so long you have toiled, struggled in silence! So many centuries of suffering to arrive at last at this hour of joy! Liberty is yours. Guard well your conquest!
+HULIN, *to Julie*  
+O our Liberty, our light, our love! How little you are still, delicate and fragile! Will you be able to withstand the coming storms? Grow, grow, dear little plant, rise straight and vigorous, and gladden the world with your meadow breath!
 
-DESMOULINS *(to the audience)*. And now, to you! Complete our work! The Bastille is down: other Bastilles remain. To the assault! To the assault of lies! To the assault of the Night! The Spirit shall conquer Force. The past is broken. Death is dead!
+HOCHE, *saber in hand, climbs onto a step, at the foot of the niche where the little Liberty stands*  
+Be easy, Liberty, in the shelter of our arms! We hold you. Woe to whoever touches you! You are ours, we are yours. All that is ours is yours. Yours, these spoils, these trophies!
 
-HULIN *(to Julie)*. O our Liberty, our light, our love! How small you still are, delicate and fragile! Will you withstand the coming storms? Grow, grow, dear little plant, rise straight and vigorous, and gladden the world with your breath of the meadow!
+*The women throw flowers to Liberty. The men lower before her their pikes, their banners, their green boughs, the trophies of the Bastille.*
 
-HOCHE *(saber in hand, mounts a step, at the foot of the niche where little Liberty stands)*. Be at peace, Liberty, safe in the shelter of our arms! We hold you. Woe to whoever touches you! You are ours; we are yours. All that is ours is yours. Yours, these spoils, these trophies!
+But this is not enough: we shall make for you an immortal [p. 202] triumph. Daughter of the people of Paris, your clear eyes shall shine for the enslaved peoples. We are going to carry across the universe the dread level of Equality. We shall drive your chariot, in the midst of battles, by the saber, by the cannon, toward Love, toward the Fraternity of the human race. — Brothers! all brothers! all free! — Let us go and deliver the world!
 
-*The women throw flowers to Liberty. The men bow before her their pikes, their banners, their green branches, the trophies of the Bastille.*
-
-But this is not enough: we shall make for you an immortal triumph. Daughter of the people of Paris, your clear eyes shall shine for the enslaved peoples. We shall carry through the universe the dread level of Equality. We shall drive your chariot, amid battles, by saber, by cannon, toward Love, toward the Fraternity of the human race. — Brothers! All brothers! All free! — Let us go deliver the world!
-
-*Swords, lances, tree branches, handkerchiefs, hats, and arms wave amid cheers and trumpet calls. The people form rounds around Liberty.*
-
----
+*Swords, lances, tree branches, handkerchiefs, hats and arms are waved, amid acclamations and the sounding of trumpets. The people form rounds about Liberty.*
 
 ## VARIANTS
 
-### FOR PERFORMANCE AT THE THÉÂTRE GÉMIER
+[p. 203] FOR THE PERFORMANCE AT THE THÉATRE GÉMIER
 
-#### ACT ONE
+### ACT ONE
 
-*(See page 83)*
+[p. 205] *See page 83*
 
 *A procession forms with a strange and solemn order.*
 
-HOCHE *(showing the people to Hulin)*. Well, Hulin, are you convinced now?
+HOCHE, *pointing out the people to Hulin*  
+Well, Hulin, are you convinced now?
 
-HULIN. It's absurd... This disorderly crowd, going to attack an army... They'll get themselves massacred. It makes no sense. *(He follows the crowd.)*
+HULIN  
+It is absurd... This disorderly crowd, going to attack an army... They are going to get themselves massacred. There is no sense in it. — *He follows the crowd.*
 
-HOCHE. Where are you going?
+HOCHE  
+Where are you going?
 
-HULIN. With them, naturally.
+HULIN  
+With them, naturally.
 
-*They laugh and go to take the lead. Suddenly the old market woman arrives beating a drum.*
+*They laugh and go to put themselves at the head of the people. — All at once, the old market woman arrives beating the drum.*
 
-THE PEOPLE. Forward!
+THE PEOPLE  
+Forward!
 
-*A tremendous clamor rises.*
+*A tremendous clamor goes up.*
 
-THE PEOPLE *(in a low voice)*. Solemnity, comrades! No disorder!
+[p. 206] A BEGGAR  
+Reverence, comrades! no disorder!
 
-Yes. Solemnity! Silence!
+THE PEOPLE, *in an undertone*  
+Yes. Reverence! Keep silence!
 
+A MAN OF THE PEOPLE  
 Hats off!
 
-*He bares his head. All imitate him. The crowd whispers — and falls silent.*
+*He uncovers. All imitate him. The crowd whispers, — and falls silent.*
 
-THE MAN OF THE PEOPLE *(in a low voice)*. Forward.
+THE MAN OF THE PEOPLE, *in an undertone*  
+Forward.
 
-*Funeral roll of the drum. The people march. Silence.*
+*Mournful roll of the drum. The people begin to march. — Silence.*
 
----
+### ACT II
 
-#### ACT TWO
+[p. 207] *See page 101*
 
-*(See page 101)*
+ROBESPIERRE, *entering*  
+Sacrilege, who dares lay a hand on a founder of Liberty!
 
-*[The variant replaces the scene with Fauchet, Cloots, and others with an extended scene featuring the Man on Guard — a homeless, bare-footed man who philosophizes about liberty, dreams of carrying the revolution across Europe, and encounters Vintimille passing through the streets. Vintimille tries to buy the man's complicity with money; the man is outraged, but ultimately takes the money to drink and forget that he is not free. Hulin watches the exchange, protecting Vintimille's identity from the man but refusing to take sides. This variant then rejoins the main text at Hoche's arrival.]*
+DESMOULINS  
+Ah! Robespierre! — Thank you.
 
----
+GONCHON, *letting go of Desmoulins*  
+*Aside.* A deputy! the devil take him! — *Aloud.* Very well. I am charged with defending order. I shall maintain order in spite of everything.
 
-#### POPULAR FESTIVAL VARIANT
+ROBESPIERRE  
+Come with me, Camille. Our friends are meeting tonight, in this house.
 
-*(Scene for a performance as a popular festival, with music and choruses)*
+*He points to the house on the left, in the foreground.*
 
-*(See page 191)*
+DESMOULINS, *aside*  
+From here, I shall see Lucile's window.
 
-*The drawbridge of the Bastille is lowered. A tremendous clamor bursts forth. [The scene reprises the storming, ending with Vintimille — in a sudden burst of delirium amid the crowd's frenzy — crying "Long live Liberty!" before catching himself and breaking his sword.]*
+*They approach the house, at the door of which, in a dark recess, a man in his shirt, bare-legged, a musket on his shoulder, smoking his pipe, is standing guard.*
 
----
+THE MAN ON SENTRY DUTY  
+Who are you?
+
+[p. 208] ROBESPIERRE  
+Robespierre.
+
+THE MAN  
+Don't know him.
+
+ROBESPIERRE  
+Deputy for Arras.
+
+THE MAN  
+Show your card.
+
+DESMOULINS  
+Desmoulins.
+
+THE MAN  
+The little fellow with the cockade? Pass, comrade.
+
+DESMOULINS, *indicating Robespierre*  
+He is with me.
+
+THE MAN  
+Come, pass too, citizen Robert Pierre.
+
+DESMOULINS, *fatuous*  
+Admire, my friend, the power of eloquence.
+
+*Robespierre looks at him, smiles bitterly, sighs, and follows him without speaking.*
+
+GONCHON, *approaching the man on sentry duty*  
+And who is this one now?
+
+THE MAN  
+Keep off!
+
+GONCHON  
+What, rascal? What are you doing there?
+
+[p. 209] THE MAN, *grandiloquent*  
+I am watching over the nation, over the thought of the nation.
+
+GONCHON  
+What is he talking about? Have you papers? Who charged you with this task?
+
+THE MAN  
+I did.
+
+GONCHON  
+Will you go home!
+
+THE MAN  
+I am at home here. My home is the street. I have no house. Go home yourself, bourgeois. Get off my pavement!
+
+*He advances toward him, with a threatening air.*
+
+GONCHON  
+Very well. No quarrels. — I shall not waste my time coming to blows with a drunkard. Sleep off your wine, you sot. — And as for us, let us continue our round. — Ah! the beggars! one will never get the better of them! It is no use keeping one's eyes open; the barricades spring out of the ground, like mushrooms; and all the streets are full of these idlers, who think of nothing but fighting. If one let them have their way, zounds! there would be no king left tomorrow.
+
+*He goes out with his men.*
+
+THE MAN ON SENTRY DUTY  
+Just look at those clumsy oafs, those blue toads, those Jocrisses who take the hens out to piss! Because they've given themselves titles, they claim to lay down the law to a free man! Bourgeois! As soon as there are four of them [p. 210] together, they form committees, they blacken paper, they want to regulate everything. — Show your papers, says he! — As if one needed their permission, their signatures, and other monkey tricks, to defend oneself, when one is attacked! Let each man guard himself. Isn't it shameful, when one is a man, to leave to others the care of defending you! At bottom, they would dearly like to make us give back our muskets, to put us back in the halter. — It's my mother's womb: one doesn't go back there again. — And those other simpletons, who cry that they are being betrayed, and who, at the first injunction, abandon their barricade on the spot, out of respect for the constituted authorities, and for those who have the chink! The habit of the collar: that isn't lost in a day. It's lucky that there are stray dogs like me who have no lair, and who respect nothing. Very well: we stay here, and we watch in their place. Thunder! We won't let our Paris be taken. It's no matter that one has nothing: it's mine, as it is theirs; one is attached to it now. Yesterday, I hardly cared about it. What was it to me, this city, where I haven't even a kennel to shelter me when it rains, and to find my mash in when I'm hungry? What was it to me, the happiness or the unhappiness of them all? — Everything is changed now. I have my share in everything that is done here; everything is a little mine: their houses, their money, their brains. I must watch over it. They are working for me. We are equal, they say, equal and free. Good God! I felt that, but I couldn't say it. — Free! — One is a beggar, one is hungry, one's belly is empty, that doesn't matter; one is free. Free! That swells the chest. One breathes. One is a king. One would march over the world. — *He grows exalted as he speaks, and walks with great strides.* Whoa there! I am as if [p. 211] drunk, my head is spinning; and yet I haven't been drinking. What is it, then? — It is glory!
+
+HULIN, *coming out of the house*  
+Oof! I am stifling in there. I must get out.
+
+THE MAN ON SENTRY DUTY  
+Eh! Hulin! what are they doing?
+
+HULIN  
+What are they doing? — They talk, they talk. Ah! the damned chatterers! they are never at a loss for stringing phrases together. — Desmoulins jumps from cock to bull, and splutters Latin words. Robespierre, lugubrious, offers to immolate himself. They call everything into question: the laws, the social contract, reason, the origins of the world. One makes war on God, and the other on Nature. But when it is a matter of seeing to the real war, of warding off the danger, nobody left! by way of counsel, do as they do in Paris, when it rains: let it rain. — To the devil with the phrasemakers!
+
+THE MAN  
+You mustn't speak ill of them. It's a fine thing to speak well. By Jove! there are some of those words they say that stir you to the bottom of your bowels. It sends a chill down your back. One would weep, one would kill one's father, one is strong as the world, one thinks oneself the good Lord. — Only, to each his own work! They think for us. It is for us to act for them.
+
+HULIN  
+And what the devil do you want to do? Look.
+
+*He points to the Bastille.*
+
+[p. 212] THE MAN  
+There are lights moving about on the left-hand tower. They are not sleeping any more than we are, up there. They are grooming their cannon.
+
+HULIN  
+What do you expect us to do with them? — One cannot resist.
+
+THE MAN  
+That's as may be.
+
+HULIN  
+What do you say?
+
+THE MAN  
+I say: That's as may be. Two littles make a big.
+
+HULIN  
+You are an optimist.
+
+THE MAN  
+It's my nature.
+
+HULIN  
+And yet it doesn't seem to have served you so very well.
+
+THE MAN, *good-humoredly*  
+That's true, upon my word. Luck and I are no cousins. As long as I have known myself, I don't remember having wished for a single thing that ever came about. — *Laughing.* 'Sblood! Haven't I just had bad luck in my life! Ah! one doesn't always have pleasure in this world; life is mixed; not all hours are good. — That doesn't matter. I always hope. One is [p. 213] mistaken sometimes. But this time, Hulin, I feel that it's the right one. The wind is turning. Fortune is with us.
+
+HULIN, *bantering*  
+Fortune? — You will do well to ask her first to shoe you a little better.
+
+THE MAN, *looking at his bare feet*  
+I'd rather be in these shoes than in Capet's. I'll go on these feet all right as far as Vienna or Berlin, if need be, to teach the kings their lesson.
+
+HULIN  
+Haven't you enough work here?
+
+THE MAN  
+That won't last forever. When we have finished with it, when we have cleaned up Paris and France, why shouldn't we go together, — hey! Hulin! arm in arm, all of us, soldiers, bourgeois, and rabble, to rid Europe of its caterpillars? We're not selfish. There's no pleasure in keeping one's pleasure to oneself. As for me, every time I know something new, I must share it with the others. Since these things have been buzzing in me: Liberty, and all that God's own thunder, I am bursting with the desire to repeat them to everyone, to bawl them through the world. Good God! If the others are like me, that will make fine music! I can already see the ground trembling as we pass, and Europe boiling, like the wine in the vat at vintage time. The peoples throw themselves on our necks. It's like streams that form a river. We are a great river, we sweep everything away.
+
+[p. 214] HULIN  
+Are you ill?
+
+THE MAN  
+Me? I am as sound as a headed cabbage.
+
+HULIN  
+And do you often dream wide awake, like that?
+
+THE MAN  
+All the time. It does one good. By dint of dreaming, something of what I dream will surely end by coming about. — Eh! Hulin, what do you say to it? wouldn't that be a fine stroll? Aren't you with us?
+
+HULIN  
+Good. When you have taken Vienna and Berlin, I undertake to guard them.
+
+THE MAN  
+Don't laugh. Who knows?
+
+HULIN  
+After all! Everything comes about.
+
+THE MAN  
+Everything one wants, comes about.
+
+HULIN  
+In the meantime, I should very much like to know what will come about presently.
+
+[p. 215] THE MAN  
+That, that's the difficult thing. How shall we do it? — Bah! we shall see. Sufficient unto each hour is its task.
+
+HULIN  
+Devils of Frenchmen, they are all the same. They think of what will happen in a century, and they don't think of the morrow.
+
+THE MAN  
+Possibly. And so they will think of us in the centuries to come.
+
+HULIN  
+Much good that will do you!
+
+THE MAN  
+My bones rejoice at it in advance. The only thing that vexes me is that they won't know my name in history.
+
+HULIN  
+Vain fellow!
+
+THE MAN  
+What would you have! I love glory.
+
+HULIN  
+It's a fine thing, to be sure. — The misfortune is that one enjoys it only when one is rotten. A good pipe is better.
+
+*Vintimille arrives from the right.*
+
+VINTIMILLE  
+The streets empty. Two beggars talking of glory, while picking off their fleas. A heap of furniture broken by a [p. 216] population of epileptics. There is this great revolt! One patrol would be enough to bring Paris to reason. What are they waiting for at Versailles?
+
+THE MAN, *getting up abruptly, and going to Vintimille*  
+And this other one, what does he want?
+
+VINTIMILLE, *looking at him ironically*  
+Is this the new uniform of the gentlemen archers of the watch? — Out of the way, my friend!
+
+THE MAN  
+Who are you? where are you going, at this hour?
+
+VINTIMILLE, *holding out a paper to him*  
+Can you read?
+
+THE MAN  
+Papers? — Obviously I can read. — *To Hulin.* You read it. What is there on it?
+
+HULIN, *after reading*  
+A pass. It is in order. Signed by the Committee of the Hôtel de Ville. Countersigned: the captain of the bourgeois militia, Gonchon.
+
+THE MAN  
+A good joke! All that, that can be bought.
+
+*Grumbling all the while, he lets Vintimille pass.*
+
+VINTIMILLE  
+Obviously. Everything can be bought.
+
+*In passing, he disdainfully holds out money to the man.*
+
+Good night.
+
+[p. 217] THE MAN, *starting*  
+What? What is that?
+
+VINTIMILLE, *without turning round*  
+You can see very well. Take it, and hold your tongue.
+
+THE MAN, *running to Vintimille and barring his way*  
+So you are an aristocrat! you want to buy me!
+
+HULIN, *interposing*  
+Let be, comrade, let be. I know him very well.
+
+*He advances toward Vintimille.*
+
+VINTIMILLE, *unperturbed*  
+Why, indeed, it is...
+
+HULIN  
+It is Hulin.
+
+VINTIMILLE  
+Yes, to be sure.
+
+*A moment's silence. The two of them look at each other.*
+
+HULIN, *to the man*  
+Let him pass.
+
+THE MAN, *shouting, furious*  
+He tried to buy me, to buy my conscience!
+
+VINTIMILLE  
+Your conscience? What do you expect me to do with it? There's a fine commodity! I pay for the services that are rendered me. Take it, quickly.
+
+[p. 218] THE MAN  
+I do not render services. I do my duty.
+
+VINTIMILLE  
+Then it is to pay for your duty: what does it matter to me?
+
+THE MAN  
+One does not pay for a duty. I am free!
+
+VINTIMILLE  
+It is neither your duty, nor your liberty, that will feed you. I do not like phrases. Come, make haste. Money is always good to take, for whatever reason it may be. So don't stand on ceremony. You are dying to have it. I know very well that you will always give in, it is a question of price. You haven't enough? How much do you want, free man?
+
+THE MAN, *who has several times been on the point of taking the money, — throws himself on Vintimille. Hulin stops him*  
+Let me go, Hulin, let me go!
+
+HULIN  
+Peace!
+
+THE MAN  
+No, I must kill him!
+
+VINTIMILLE  
+What is the matter with him?
+
+THE MAN, *held back by Hulin, — to Vintimille*  
+Go away! — Why did you come? I was happy, I did not feel my poverty, I was free, I was [p. 219] master of everything. You remind me that I am hungry, that I have nothing, that I do not belong to myself, that a scoundrel can be master of me, with a little filthy money, which debases, and which one needs. You have spoiled all my joy. Go away!
+
+VINTIMILLE  
+That is a great deal of noise for very little. Who cares about your scruples? I ask nothing of you. Take it.
+
+THE MAN  
+I would rather croak. — You, Hulin, give it to me.
+
+*Vintimille holds out the money to Hulin, who draws back his hand. The money falls. The man picks it up.*
+
+HULIN  
+Where are you going?
+
+THE MAN  
+To get drunk, so as to forget.
+
+VINTIMILLE  
+To forget what?
+
+THE MAN  
+That I am not free. — Scum!
+
+*He goes out.*
+
+VINTIMILLE  
+What a fuss he makes! — There is nothing so foolish as a beggar who permits himself to play the proud man, and who has not the means to be one. — Good night, my lad. Thank you.
+
+[p. 220] HULIN  
+Keep your thanks. I did not wish to name you; for you would not have got out of here alive. It would have been a betrayal on my part, and I am an honest man. Besides, I do not like all this violence, and I hardly believe in their revolutions. But I am not one of yours, and neither do I want you to be able to harm my comrades. What did you come here to do?
+
+VINTIMILLE  
+I find you very curious.
+
+HULIN  
+Pardon me; but you are playing with death. Do you not know how you are hated?
+
+VINTIMILLE  
+I have come from my mistress's. — For two or three madmen, am I to change my habits?
+
+HULIN  
+They are more numerous than you think.
+
+VINTIMILLE  
+So much the better. The more numerous and insolent they are, the better it will be.
+
+HULIN  
+For whom?
+
+VINTIMILLE  
+For us. Our time is infected with mawkishness. One does not dare to act. One is afraid to give an [p. 221] order to put down the infamous license of the populace, for fear of shedding a few drops of blood. This weakness is the cause of the disorders that are ruining the kingdom. We shall be saved from the evil only by the excess of the evil. A good riot: that is what we need. A pretext for repression. We are ready. It will be the affair of a day; and one will have done for fifty years with the mischievous and stupid reveries of the philosophers and the lawyers.
+
+HULIN  
+So a revolution would play into your hands? It would not displease you for the people to give themselves up to bloody violence? If need be, a few crimes?
+
+VINTIMILLE  
+Why not? Something that would make a noise.
+
+HULIN  
+And if they began with you?
+
+VINTIMILLE  
+What an idea!
+
+HULIN  
+Do you know that I have a mind to do it at this moment?
+
+VINTIMILLE  
+No.
+
+HULIN  
+Do not defy me!
+
+[p. 222] VINTIMILLE  
+Oh no! you will not do it, my good fellow. You are honest.
+
+HULIN  
+What do you know about it? I said so, I was boasting.
+
+VINTIMILLE  
+Not at all; it is now that you are boasting. Even if you had not said so, you could not be otherwise; it can be read on your face.
+
+HULIN  
+And does that prevent me from arresting you, if I wish?
+
+VINTIMILLE  
+Assuredly. One must pay for one's honesty with a few sacrifices. — What would you think of yourself, Hulin, if you betrayed me? Would you not lose forever that inestimable possession: your own esteem? — It is not so easy as you think to do without scruples. — You are boasting, I tell you: you are an honest man. — Farewell.
+
+*He moves off.*
+
+HULIN  
+He is making fun of me. He knows me. — It is true. Scoundrels will always have the advantage over honest people, since the latter impose rules on themselves, and the others do not. One wonders why one remains honest, since it is a fool's bargain. — Because one cannot do otherwise, no doubt. Bah! it is better so. I could not breathe, if I were so ill-made [p. 223] morally, so unclean of soul. — It is only too certain that they will get the better of us... Day is coming... It would have been good, though, to win. — The poor beggars! they are going to crush us! — *He shrugs his shoulders.* And what of it!
+
+*The joyous voice of Hoche is heard outside, amid the acclamations and laughter of the crowd. — The windows of the houses open. People appear, and lean out to see.*
+
+HULIN  
+It is Hoche! I hear his laugh! that does one good!
+
+*The* gardes françaises *and the people arrive singing.*
+
+*The rest, as before. See page 114.*
+
+## POPULAR FESTIVAL
+
+### ACT III
+
+[p. 227] *Variant for a performance as a popular festival with music and choruses*
+
+*See page 191*
+
+*The drawbridge of the Bastille is lowered. A formidable clamor breaks out. A human tide rushes at the opening of the gate, swarming and howling heads, men and women with muskets, pikes and axes. In the front rank, Gonchon, pushed forward, waving his saber, and shouting. Hoche and Hulin struggle in vain to calm them. Cries of death and of victory.*
+
+VINTIMILLE, *ironic*  
+Farewell, Monsieur de Vintimille. — *He takes off his hat.* Gentlemen, the Rabble.
+
+SOME INVALIDES, *seized with a sudden transport, shouting and waving their hats*  
+Long live Liberty!
+
+VINTIMILLE  
+Come! gentlemen, for decency's sake!
+
+THE INVALIDES, *with overflowing enthusiasm*  
+Long live Liberty!
+
+*They rid themselves of their muskets and throw themselves into the arms of the people.*
+
+VINTIMILLE, *carried away by a sudden impulse of madness, in the delirium of the others*  
+Long live Liberty! *morbleu!* — *Recovering himself.* But what am I doing!
+
+*He breaks his sword.*
 
 ### FINAL SCENE
 
-Festival of the People — Triumph of Liberty
+[p. 228] *Festival of the People* (1) — *Triumph of Liberty*
 
-*Tuesday July 14, 7 o'clock in the evening. Place de l'Hôtel-de-Ville. People crying, laughing, rushing in all directions, decked with green cockades, green ribbons, green leaves, waving green branches, delirious with joy, strength, and pride. Above this human ocean emerge, like the foam of waves crashing against rocks, men, women, children, mounted on stopped wagons and carts, on ladders, on stools, on lampposts, on each other's shoulders, all carrying and shaking green branches. A forest undulating in the rays of the setting sun.*
+[footnote: (1) *See the note at the end.*]
 
-*At the rise of the curtain, triumphal music, which ends amid the tumult of joy, the unceasing enthusiastic cries of the crowd.*
+*Tuesday, July 14, 7 o'clock in the evening. — Place de l'Hôtel-de-Ville.*
 
-THE PEOPLE *(bursting with happiness and pride, running about the stage, waving tree branches, crying all together)*. Free! We are free!
+*People shouting, laughing, rushing in all directions, decked with green cockades, green ribbons, green leaves, waving green branches, delirious with joy, with strength and with pride. Above this human ocean emerge, like the foam of waves breaking on the rocks, men, women, children, standing on carriages and halted carts, on ladders, on stools, on street lamps, on one another's shoulders, all carrying and shaking green boughs. A forest that undulates in the rays of the setting sun.*
 
-DESMOULINS *(a green branch in his hand)*. The forest of Liberty has sprung from the paving stones. The green branches wave in the wind. The old heart of Paris blooms again. Here is the spring!
+*At the rise of the curtain, triumphal music,* (2) *which ends amid the tumult of gladness, the uninterrupted cries of enthusiasm of the crowd.*
 
-THE PEOPLE *(all together)*. Free! The sky is free!
+[footnote: (2) In default of original music, the *Hymne du 14 juillet,* by Gossec, orchestra and choruses.]
 
-*The voices divide and clash like lightning.*
+THE PEOPLE, *bursting with happiness and pride, running about the stage, waving the branches of trees, shouting all with one voice*  
+Free! We are free!
 
-— Shattered, the fist raised above our heads!
+DESMOULINS, *a green branch in his hand*  
+The forest of Liberty has sprung from the paving stones. The green boughs wave in the wind. The old heart of Paris blossoms again. Here is the spring!
 
-— Under our heel, the beast!
+THE PEOPLE, *all with one voice*  
+Free! The sky is free!
 
-— She's taken! She's taken!
+*The voices divide and clash, like flashes of lightning.*
 
-*(All together.)* We have vanquished them!
+— Broken, the fist raised above our heads!
 
-DESMOULINS. The scarecrow of that Bastille, that lion skin with which they hid their ferocious cowardice — torn from their shoulders! And here appears, quite naked, shivering and ridiculous, the King, the enemy King!
+[p. 229] — Under our heel, the beast!
 
-THE PEOPLE. Check to the King! The King is vanquished!
+— She is taken! She is taken!
 
-— Paris no longer belongs to the King. Paris belongs to Paris!
+*All with one voice*
 
-THE OLD MARKET WOMAN *(astride a cannon, a red scarf around her head)*. To the King! To the King! Here's my horse! I've taken it. I'm going to hitch the beast to my little cart, and we'll go to Versailles to pay a call on fat Louis, M. Capet the Elder. I've plenty to say to him. Good Lord! For centuries I've been storing up in here misery upon misery, and patience on top of it all — I'm choking: I've got to let it out. Good beast that I was, resigning myself, thinking it was necessary to suffer, for the pleasure of the rich! Now I understand! I want to live, I want to live! Too bad I'm so old! By my blood! I want to make up for lost time! — Giddyup, my beauty, to the Court!
+We have vanquished them!
 
-*She passes, pushed on her cannon, escorted and followed by men of the people, bourgeois, women, with helmets, shields, muskets, lances, armor — four drummers at the head: a beggar in rags, bare-legged; a woman; a child; and an old bourgeois, the type of a prim and proper process server.*
+DESMOULINS  
+The scarecrow of this Bastille, this lion's skin, with which they hid their ferocious cowardice, — torn from their shoulders! — And here appears, stark naked, shivering and ridiculous, the King, the enemy King!
 
-THE PEOPLE. To the Court! To Versailles! To the King! — Yes, we have suffered too much! We want happiness! We have a right to happiness! We shall take happiness!
+THE PEOPLE  
+Check to the King! The King is vanquished!
 
-LA CONTAT *(her blonde hair undone, arms bare, her tunic open, throat and breasts bare, holding a tree branch and garlanded with foliage, surrounded by women, young men, and children carrying long branches like her — drunk with joy and victory)*. Victory! We have conquered you! My heart leaps with joy in my breast. I have grazed like a goat on the vine of liberty, and its intoxication bathes my senses and carries me away. What have I done? I don't know. But I know that I am victorious, that I have crushed them. I feel myself drowned in this blessed flood of strength that flows brimming through the city. Joy of letting go, of disappearing entirely in this human ocean, only to find oneself tumultuous and all-powerful like it, to feel thundering in its flanks these thunderous energies! — O people who breathe in me, I love you, I am your voice, your instrument, the trumpet that sounds your victory and your joy of being free!
+— Paris is no longer the King's. Paris belongs to Paris!
 
-DESMOULINS. Bacchante of the Revolution, intoxicated by Liberty — is it love or hate that radiates from the joy of your body? A haze of voluptuousness and murder envelops your eyes and wet lips. Are your fingers reddened by wine or blood? No matter! I love you, Victory! — Evoé! Let us sing Liberty!
+THE OLD FRUIT SELLER, *astride a cannon, a red kerchief around her head*  
+To the King! To the King! — Here is my horse! I took him. I'm going to hitch the animal to my little cart; and we are going to Versailles to pay a visit to fat Louis, M. Capet the elder. I have plenty to tell him. Good God! for all the centuries I've been piling up in there misery upon misery, and patience on top of it all, I am choking: I must disgorge. Good beast that I was, who resigned myself, who believed it necessary to suffer for the pleasure of the rich! Now at last I understand! I want to live, I want to live! What a misfortune that I am so old! *Bon sang!* I want to win back the time I have lost! — Gee up! my beauty, to the Court!
+
+*She passes, pushed along on her cannon, escorted and followed by men of the people, bourgeois, women, with helmets, shields, muskets, lances, suits of armor, — four drummers at the head: a beggar in rags, bare-legged; a woman; a child; and an old bourgeois, the type of the correct and starched bailiff.*
+
+[p. 230] THE PEOPLE  
+To the Court! To Versailles! To the King! — Yes, we have suffered too much! We want happiness! We have a right to happiness! We shall take happiness!
+
+LA CONTAT, *her blond hair undone, her arms bare, her tunic open, her throat and breasts bare, holding the branch of a tree, and garlanded with foliage, surrounded by women, young people, and children, carrying long boughs as she does, — drunk with joy and with victory*  
+Victory! we have conquered thee! My heart leaps with joy in my breast, I have browsed like a goat on the vine of liberty, and its drunkenness bathes my senses, and carries me away. What have I done? I do not know. But I know that I am victor, that I have crushed them. I feel myself drowned in this blessed flood of strength that flows brimming through the city. Joy of abandoning oneself, of disappearing entirely in this human ocean, to find oneself again tumultuous and all-powerful like it, to feel seething in one's loins these energies of thunder! — O people who breathe in me, I love thee, I am thy voice, thy instrument, the trumpet that sounds thy victory and thy joy at being free!
+
+DESMOULINS  
+Bacchante of the Revolution, whom Liberty intoxicates, is it love or hatred that radiates from the joy of thy body? A vapor of voluptuousness and of murder envelops thy glances and thy moist lips. Are thy fingers reddened by wine or by blood? — No matter! I love thee, Victory! — Evoe! Let us sing Liberty!
 
 *Music.*
 
-CLOOTS. O Paris, holy city! Rome of free souls! New Jerusalem! Cradle of the future! You have just sounded the hour of the world's coming of age! The world is yours. But nothing belongs to you more than my heart, dear city, my heart that adores you and gives itself wholly to you!
+CLOOTS  
+O Paris, holy city! Rome of free souls! new Jerusalem! cradle of the future! thou hast just sounded [p. 231] the hour of the world's coming of age! The world belongs to thee. But nothing belongs to thee more than my heart, dear city, my heart which adores thee, and gives itself wholly to thee!
 
-THE PEOPLE. Bravo, Prussian!
+THE PEOPLE  
+Bravo, Prussian!
 
-CLOOTS. Don't call me that! I'm no longer Prussian! There are no more nations! There is no more Prussia! I give it to you. Make it free!
+CLOOTS  
+Do not call me that! I am no longer Prussian! There are no more nations! There is no more Prussia! I give it to you. Make it free!
 
-FAUCHET. Source of Liberty, we have fought for you! Complete our work! We pray to you for our brothers, for all the men of the universe who cannot reach happiness, as we can, by their own strength. Come to their aid! Deliver the world!
+FAUCHET  
+Source of Liberty, we have fought for thee! Complete our work! We pray thee for our brothers, for all the men of the universe, who have not the power to attain happiness, as we have, by their own strength. Come to their aid! Deliver the world!
 
-MONKS AND PRIESTS *(Mathurins, Capuchins, armed curates, with muskets, crosses, and banners, singing)*. *Domine, salvam fac gentem, et exaudi nos in die quâ invocaverimus te!*
+MONKS AND PRIESTS, *Mathurins, Capuchins, armed curés, with muskets, crosses, and banners, singing*  
+*Domine, salvam fac gentem, et exaudi nos in die quâ invocaverimus te!*
 
-THE PEOPLE. Long live the tonsured ones! Long live Sainte-Geneviève!
+THE PEOPLE  
+Long live the tonsured! Long live Sainte-Geneviève!
 
-DESMOULINS. Long live the papegaux, cardingaux, bishopaux, priestaux, monkaux! Long live the archinitwits!
+DESMOULINS  
+Long live the *papegaux, cardingaux, evesgaux, prestregaux, monagaux!* Long live the *archinigauds!*
 
-CLOOTS. By God! Long live citizen God! Once won't hurt!
+CLOOTS  
+*Mordieu!* long live citizen God! Once does not make a habit.
 
-STUDENTS *(arm in arm with girls, singing a song by Vadé)*. The supreme good, / The one I love, / Is Liberty, / My heart is enchanted by it.
+[p. 232] STUDENTS, *arm in arm with girls, singing a song by Vadé*  
+The supreme happiness,  
+The good that I love,  
+Is Liberty,  
+My heart is enchanted with it...
 
-THE PEOPLE. Vivat, Basoche!
+THE PEOPLE  
+*Vivat*, Basoche!
 
-DESMOULINS. Hats off to the pen! That is what killed the Bastille!
+DESMOULINS  
+Hats off to the pen! There is what killed the Bastille!
 
-A STUDENT *(pushing a wheelbarrow)*. Ten sous, ten sous for the stones of the Bastille!
+A STUDENT, *pushing a wheelbarrow*  
+Ten sols, ten sols, the stones of the Bastille!
 
-THE PEOPLE *(laughing)*. The joker! The bear isn't dead, and he's already selling the skin.
+THE PEOPLE, *laughing*  
+Ah! the joker! the bear is not killed, and already he is selling the skin.
 
-THE STUDENT. Cobblestones!
+THE STUDENT  
+The paving stone!
 
-ANOTHER STUDENT *(carrying a large placard inscribed "BASTILLE")*. Charity, citizens! Where will honest folk sleep tonight? There's no more Bastille.
+ANOTHER STUDENT, *carrying a large placard, with the inscription: "MAN OF LETTERS WITHOUT LODGING, OWING TO THE CLOSING OF THE BASTILLE"*  
+Charity, citizens! Where will honest folk sleep tonight? There is no more Bastille.
 
 *The crowd laughs.*
 
-*Gonchon is carried on students' shoulders; they laugh and shout. He has a saber in his hand and a laurel wreath on his head.*
+*Gonchon is carried on the shoulders of students who laugh and shout. He has a saber in his hand, and a laurel wreath on his head.*
 
-THE STUDENTS. The heroic Gonchon! — The reluctant hero! — Gonchon Poliorcetes!
+THE STUDENTS  
+The heroic Gonchon! — The hero in spite of himself! — Gonchon Poliorcetes!
 
-THE PEOPLE. Gonchon, enemy of kings! Terror of the aristos!
+THE PEOPLE  
+Gonchon, the enemy of kings! The terror of the *aristos*!
 
-THE STUDENTS. He was so frightened that he charged in first. He fled through the enemy, putting them all to flight, terrible in his terror.
+[p. 233] THE STUDENTS  
+He was so greatly afraid that he went in first. He fled through the enemy, putting them all to flight, terrible through his terror.
 
-DESMOULINS. Scoundrel! Who gave you permission to take the Bastille? You ought to be whipped for usurping an honor of which you are unworthy.
+DESMOULINS  
+Scoundrel! Who gave thee leave to take the Bastille? Thou oughtest to be whipped for having usurped an honor of which thou art unworthy.
 
-THE PEOPLE. Your masters will take care of that for us. You'll be hanged by them.
+THE PEOPLE  
+His masters will see to it for us. Thou shalt be hanged by them.
 
-THE STUDENTS. You'll be hanged, Gonchon! You took the Bastille!
+THE STUDENTS  
+Thou shalt be hanged, Gonchon! thou hast taken the Bastille!
 
-*Gonchon's bearers bounce him on their shoulders. Gonchon, trembling, excited, and bewildered, clumsily waves his saber and salutes with his wreath. The crowd dances around him.*
+*Gonchon's bearers bounce him on their shoulders. Gonchon, trembling, excited, and bewildered, waves his saber awkwardly, and salutes with his wreath. The crowd dances around him.*
 
-DESMOULINS. The rogue takes himself seriously. Give him a drubbing!
+DESMOULINS  
+The rogue takes himself seriously. Thrash him!
 
-MARAT *(calmed, smiling at the crowd's joy)*. Let them laugh. One hates no more when one is victorious. The spectacle of vice is nothing now but ridiculous! Let this grotesque monster dilate their spleens!
+MARAT, *appeased, and smiling at the joy of the crowd*  
+Let them laugh. One no longer hates, when one is victor. The spectacle of vice is no longer anything but ridiculous! Let this grotesque monster give them a good belly laugh!
 
-*Behind Gonchon and the group of Students come men of the people and soldiers, muskets, sickles, green banners, red and blue banners. The combatants of the Bastille, covered with dust and blood, carry wounded. Then, preceded and enveloped by an immense cheer, little Julie, standing straight and still, a branch in her hand, on the great gate of the Bastille, held on the shoulders of a dozen defenders of the Bastille: Swiss and Invalides. Iron chains lie at her feet. Before her march Hulin and Hoche — Hulin, bareheaded, bare-necked, in his shirtsleeves, an axe on his shoulder — Hoche, carrying on the point of his saber the act of capitulation of the Bastille.*
+*Behind Gonchon and the group of Students come men of the people and soldiers, muskets, sickles, green banners, red and blue banners. The fighters of the Bastille, covered with dust and blood, carry the wounded. — Then, preceded and enveloped by an immense acclamation, little Julie, standing, upright and motionless, a bough in her hand, on the great gate of the Bastille, which is held on their shoulders by a dozen defenders of the Bastille: Swiss and Invalides. Iron chains are at her feet. Before her walk Hulin and Hoche, — Hulin, bareheaded, bare-necked, in his shirtsleeves, an axe on his shoulder, — Hoche, carrying on the point of his saber the act of capitulation of the Bastille.*
 
-DESMOULINS *(amid the people's cheers)*. The Dioscuri! Hoche and Hulin! — And the little maiden treading with her bare feet vanquished despotism, the gate of the Bastille!
+[p. 234] DESMOULINS, *amid the acclamations of the people*  
+The Dioscuri! Hoche and Hulin! — And the little maid, who treads with her bare feet on vanquished despotism, the gate of the Bastille!
 
-THE PEOPLE. The capitulation! — The key! — The chains!
+THE PEOPLE  
+The capitulation! — The key! — The chains!
 
-MARAT. The act of deposition of Kings!
+MARAT  
+The act of deposition of the Kings!
 
-CLOOTS. The fetters of Man, broken!
+CLOOTS  
+The irons of Man broken!
 
-DESMOULINS. The cage is open. Fly, Liberty-bird!
+DESMOULINS  
+The cage is open. Fly, Liberty-bird!
 
-*[The scene continues with the people recognizing the Swiss and Invalides, Julie crying mercy, the reconciliation, Hulin placing Julie in the niche, and the final hymns — as in the main text.]*
+THE PEOPLE, *recognizing the Swiss and the Invalides who carry and who follow Julie*  
+And those there, who are they? — It is those scoundrels of Swiss! — And these here, I recognize them. The regiment of cripples. — Ha! the enemy! Kill them! They fired on us!
 
----
+*They hiss, and want to strike. — Hoche, Hulin and Marat interpose.*
 
-*NOTE*
+MARAT  
+And what do you want to do with them? Do you want to eat them?
 
-This is, as the title indicates, a festival of the people — the festival of the People of yesterday and today, of the eternal People. For it to take its full meaning, the audience itself should participate, giving itself the spectacle of its own triumph, joining in the songs and dances at the end.
+*The people laugh.*
 
-The object of this tableau is precisely to realize the union of the audience and the work, to throw a bridge between the auditorium and the stage, to make of a dramatic action truly an *action*. The drama addresses itself suddenly and directly to the people. Desmoulins, la Contat, Marat, Hoche call to them. But that is not enough, and words no longer suffice. To give the work its logical crowning, and to the historical fact its universal significance, a new power must enter the scene: Music, the tyrannical force of sound, which stirs the heavy passive crowds; that magical illusion which abolishes Time and gives to what it touches an absolute character.
+HULIN  
+The battle is over.
 
-The music must be here the background of the fresco, the warp of the words. Not a moment should it fall silent — now loud and distinct, now soft and veiled. Its office is to define the heroic meaning of the festival, and to fill the silences that a theater crowd can never completely fill, which open despite everything amid their cries, and which destroy the illusion of continuous life. It is not necessary that the audience grasp every word of the crowd, any more than every note of the orchestra and the choruses; it need only have the impression of an exuberant and triumphant kermesse.
+HOCHE  
+There are no more enemies.
 
-I would also want the imperious obsession of a theme — a theme of joy and action — the theme of Liberty conquering the world — which germinates from the beginning, grows little by little, imposes itself with the tenacity of a fixed idea, and finishes, at the denouement, by embracing and seizing everything: all the other themes and all the popular masses.
+[p. 235] LITTLE JULIE, *shouting*  
+Mercy for our friends, our friends the enemies!
 
-For one must arrive at this — perhaps impossible to achieve today, but which must one day be realized, and which is the principle of a new popular art: the audience compelled to join not only its thought but its voice to the action; the People becoming itself an actor in the festival of the People.
+THE PEOPLE, *laughing*  
+Dost thou hear that little one?
 
----
+HOCHE  
+All brothers, all friends!
 
-*Finished writing in Paris, June 1901*
+JULIE  
+Brothers! Brothers!
+
+THE PEOPLE  
+All brothers, she is right!
+
+THE INVALIDES  
+Long live the people!
+
+THE PEOPLE  
+Long live the old glory!
+
+THE INVALIDES, *to Julie*  
+Little one, little one, it is thou who hast saved us.
+
+THE PEOPLE  
+But it is she too who vanquished you, comrades. It is this little atom who took the Bastille.
+
+MARAT  
+Thou art our good conscience.
+
+HOCHE  
+Thou art our little Liberty.
+
+[p. 236] THE PEOPLE  
+Little flower, apple of our eyes, our dear little soul, our frail, our pure, our friend Liberty!
+
+*They stretch out their arms toward her; they press around her. The women blow her kisses. Her eyes are closed, but she smiles, and stretches out her arms too, and trembles.*
+
+HOCHE, *clapping on the shoulder Hulin, who has shared the emotion and enthusiasm of the crowd*  
+Well, Hulin?... Eternal doubter, art thou convinced at last?
+
+HULIN *wipes his eyes. — Stubborn*  
+Yes, — although...
+
+*The laughter of Hoche and of the people cuts him short. He breaks off, and laughs louder than the others. — He stops, looks around him, sees at the corner of the first house on the square a statue in a niche, the statue of a saint or of a King. He goes abruptly to it, and seizes it.*
+
+Down with thee! Make way for Liberty!
+
+*He throws it to the ground, lifts little Julie in his arms, and sets her in the niche, in the place of the statue.*
+
+My strength awakens and becomes conscious of itself. The Bastille struck down!... I did that, I! We did that! — We shall do many another such thing! We are going to clean the stables of Augeas, purge the earth of monsters, smother in our arms the lion of royalty. Our fist is going to beat despotism, as the hammer beats the anvil. Boldly, companions, let us forge the Republic! — Strength too long compressed, that makest my breast crack, burst forth, overflow! Roll, torrent of the Revolution!
+
+*Music. Orchestra alone. — The setting sun bathes with its crimson the square, the crowd, the green boughs, and little Liberty.*
+
+[p. 237] HOCHE  
+Sun, thou canst sleep, we have not wasted our day.
+
+LA CONTAT  
+Its dying fires redden the windows of the palace, the swaying boughs, and the swell of heads, and little Liberty.
+
+HULIN  
+The sky sounds war.
+
+FAUCHET  
+Like Him who entered, seventeen hundred years ago, amid the boughs, this little girl has not come among us to bring peace.
+
+DESMOULINS  
+There is blood on us.
+
+ROBESPIERRE, *with an intense and concentrated fanaticism*  
+It is our own.
+
+THE PEOPLE, *overexcited*  
+It is mine! — it is mine! — We offer it to thee, Liberty!
+
+DESMOULINS  
+To the devil with our life! Our work is immortal.
+
+FAUCHET  
+Great happiness must be bought.
+
+CLOOTS  
+We are ready to pay.
+
+[p. 238] ROBESPIERRE, *in the same manner*  
+We shall pay.
+
+THE PEOPLE, *enthusiastic*  
+We shall pay!
+
+*The round dances form. The music accompanies the speeches that follow.* (1)
+
+[footnote: (1) *See the note at the end.*]
+
+DESMOULINS  
+The flower of liberty has opened in the prison of the world. Thy green bough, O little girl, is the magic wand, which from the dead and sad earth brings forth the harvests of happiness. Liberty, thou givest the day all its worth; for thou makest the light of our will shine upon all that exists. Life begins from today. From today only, it belongs to us entirely. We are masters of ourselves; we have broken the meshes of the blind laws, in which beings struggled, like fish in a net. Obscure forces of the world, we have tamed you. — *He turns abruptly toward the audience.* And now, it is your turn! Complete our work! The Bastille is down: there remain other Bastilles. To the assault! To the assault of lies! To the assault of the Night! Spirit shall vanquish Force. The past is broken. Death is dead!
+
+*Air sung on the stage.*
+
+LA CONTAT, *to the audience*  
+Brothers, sing with us! Our festival is your festival. It is not the memory of a fleeting hour, it is not the vain image of a past action: it is our common victory, it is your deliverance! We have broken [p. 239] the walls between beings. Souls are no longer but one soul. The centuries are but one century, the vast plain of Time, over which spreads broadly the free and joyous flood of the universal Soul. Laughter, laughter, love! Friends, let us love one another and laugh! Joy is with us. Joy of being one with all, joy of loving with all, joy of suffering with all! Let us join hands! Let us form fraternal dances! Sing, for it is thy festival, O people of Paris!
+
+*Air sung in the house.*
+
+MARAT, *to the audience*  
+Dear people, for so long thou hast struggled in vain, for so long thou hast toiled in silence! So many centuries of sufferings, to arrive at last at this hour of gladness! Liberty belongs to thee, guard well thy conquest!
+
+HULIN, *to little Julie*  
+O our liberty, our light, our love! How small thou art still, delicate and fragile! Wilt thou be able to withstand the coming storms? — Grow, grow, dear little plant, rise straight and vigorous, and gladden the world with thy meadow breath!
+
+*Trumpets.*
+
+HOCHE, *mounts, saber in hand, onto the step of the stairway, at the feet of little Julie*  
+Be at peace, Liberty, in the shelter of our arms! We hold thee. Woe to whoever touches thee! Thou art ours, we are thine. All that is ours is thine. Thine, these spoils, these trophies.
+
+*The women throw flowers to Liberty, the men lower before her their pikes, their banners, their green boughs, the trophies of the Bastille.*
+
+But it is not enough: we shall make for thee an immortal [p. 240] triumph. Daughter of the people of Paris, thy clear eyes shall shine for the enslaved peoples. We are going to carry across the universe the formidable level of Equality. We shall drive thy chariot, amid battles, by the saber, by the cannon, toward Love, toward the fraternity of the human race. — Brothers! all brothers! all free! — Let us go and deliver the world!
+
+*Choruses on the stage and in the house.*
+
+*Swords, lances, branches of trees, handkerchiefs, hats, and hands wave amid frenzied acclamations. The people form round dances around Liberty.*
+
+## NOTE ON THE LAST SCENE
+
+[p. 241] This is, as the title indicates, a popular festival, the festival of the People of yesterday and of today, of the eternal People. For it to take on its whole meaning, the audience itself would have to participate in it, would have to give itself the spectacle of its own triumph, would have to mingle in the songs and dances of the end.
+
+The object of this tableau is precisely to achieve the union of the audience and the work, to throw a bridge between the house and the stage, to make of a dramatic action really an action. The drama suddenly addresses itself directly to the people. Desmoulins, La Contat, Marat, Hoche call to them. But it is not enough, and speech no longer suffices. There must be, to give the work its logical crowning, and the historical fact its universal import, the entrance on the stage of a new power: Music, the tyrannical force of sounds, which stirs the heavy passive crowds; that magical illusion, which abolishes Time, and gives to what it touches an absolute character.
+
+The music must be here the ground of the fresco, the weft of the words. Not for an instant must it fall silent, — now loud and distinct, now soft and veiled. Its office is to make precise the heroic meaning of the festival, and to fill the silences that a theater crowd can never succeed in filling completely, which open in spite of everything in the midst of its cries, and which destroy the illusion of continuous life. It is not necessary that the audience should catch all the words of the crowd, any more than all the notes of the orchestra and the choruses; it need only have the impression of an exuberant and triumphant *kermesse*.
+
+[p. 242] I should like moreover the imperious obsession of a theme, — a theme of joy and of action — the theme of Liberty conquering the world, — which should germinate from the very beginning, grow little by little, impose itself with the tenacity of a fixed idea, and end, at the denouement, by embracing everything and taking possession of everything: of all the other themes (1) and of all the popular masses.
+
+[footnote: (1) These musical themes may be reduced to three principal types:<br>1° At the rise of the curtain, — a chorus in several parts with orchestra, in the style of the *Hymne du 14 Juillet* by Gossec. The character of the historical period is still kept there. It is the classical, measured style, Cornelian heroism;<br>2° At the arrival of little Julie, — rounds and dances in the style of the end of the eighteenth century (Haydn and Mozart), — but which grow animated, become exalted and end (as the first theme already does) in a style of a freer and more modern life;<br>3° With the hymns to Liberty, — sustaining and giving rhythm to the words, — a sort of march, quivering, heroic, breathless, hurling worlds to the charge, in the style of the march in *B flat* of the last part of the Symphony with Choruses.]
+
+For one must arrive at this, — perhaps impossible to achieve today, but which must be achieved one day, and which is the principle of a new popular art: — *the audience compelled to mingle not only its thought, but its voice with the action; the People becoming an actor itself in the festival of the People.*
+
+Here is the new arrangement of the orchestra and the choruses, such as I imagine it. Joining with the obsession of the continuous theme, it can contribute powerfully to the effect we seek:
+
+1° After the words of Hulin, placing little Julie in the niche of the statue — orchestra and choruses on the stage;
+
+2° After Desmoulins's hymn to Liberty and his call to the people, a rousing and youthful air sung on the stage;
+
+3° The reprise, or the second part, of this air would be sung, after La Contat's hymn, by one or several voices *in the house* (on the upper tiers of the theater);
+
+4° The third part of the air, after Hoche's speech, would be taken up by the choruses on the stage and by voices [p. 243] scattered *on all the tiers of the house, by groups of voices, by small choruses, framing the audience, and forcing it morally, physically, to sing the hymn with them.* — If this audience is composed, only in part, of men of the people and of young people who feel on their own account the passions of the Revolution, I answer for it that it will sing;
+
+5° Finally, joining with the choruses, — announced from the first words of Hoche to little Liberty, — bursting from all points of the stage and of the theater, at the fall of the curtain, — flourishes of trumpets; — and also dances, rounds, the tumult of a people and of an army.
+
+[p. 245] *Finished writing in Paris in June 1901*
 
 Romain Rolland
 
----
+[p. 247] *Finished printing three thousand copies for the first edition on Thursday, March 20, 1902*
 
-*Finished printing three thousand copies for the first edition on Thursday, March 20, 1902.*
+at the Imprimerie de Suresnes  
+(E. PAYEN, manager)  
+9, rue du Pont
 
-*At the Suresnes Printing Works*
-*(C. Payen, administrator)*
-*9, rue du Pont*
+[p. 249] *During the performances of 14 JUILLET at the*
+
+THÉATRE GÉMIER  
+THÉATRE DE LA RENAISSANCE  
+boulevard Saint-Martin
+
+*Every bearer of this detached coupon will be entitled to*
+
+**Orchestra or balcony seats**  
+**3** *francs instead of* **5** *francs*
+
+**First gallery seats**  
+**2** *francs instead of* **4**
+
+*Valid once for two persons.*
+
+*Exchange at the box office of the Theater.*
+
+[p. 250] *The dramas of Romain Rolland appear regularly in the*
+
+*CAHIERS DE LA QUINZAINE,*
+
+*8, rue de la Sorbonne, Paris*
+
+* * *
+
+*We gave the final approval for printing after corrections for three thousand copies of this eleventh cahier on Tuesday, March 18, 1902.*
+
+*The Manager:* CHARLES PÉGUY
+
+This cahier was composed and printed at the rate of unionized workers
+
+IMPRIMERIE DE SURESNES (E. PAYEN, manager), 9, rue du Pont. — 5691
+
+* * *
+
+*[Fourth page of the cover.]*
+
+*The Cahiers have published by the same author*
+
+DANTON
+
+*drama in three acts*

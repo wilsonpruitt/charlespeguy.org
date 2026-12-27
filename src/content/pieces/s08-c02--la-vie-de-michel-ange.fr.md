@@ -595,7 +595,7 @@ En dehors de ses relations de famille, Michel-Ange ne manqua point d'amitiés il
 
 [footnote: (1) Condivi commence ainsi sa *Vie de Michel-Ange*:<br>« Depuis l'heure où le Seigneur Dieu, par sa grâce toute puissante, m'a jugé digne non seulement de voir Michelangelo Buonarroti, le peintre et sculpteur unique, — ce que j'aurais à peine eu l'audace d'espérer, — mais de jouir de ses entretiens, de son affection et de sa confiance, — en reconnaissance d'un tel bienfait, j'ai entrepris de réunir tout ce qui me paraît dans sa vie digne de louange et d'admiration, pour être utile aux autres par l'exemple d'un tel homme. »]
 
-[footnote: (2) François premier, en 1546; Catherine de Médicis, en 1559. Elle lui écrivit de Blois, « sachant, avec le monde entier, combien il était supérieur à n'importe qui dans ce siècle », pour le prier de sculpter la statue équestre de Henri II, ou du moins, d'en faire le dessin. (I4 novembre 1559)]
+[footnote: (2) François premier, en 1546; Catherine de Médicis, en 1559. Elle lui écrivit de Blois, « sachant, avec le monde entier, combien il était supérieur à n'importe qui dans ce siècle », pour le prier de sculpter la statue équestre de Henri II, ou du moins, d'en faire le dessin. (14 novembre 1559)]
 
 [footnote: (3) En 1552. Michel-Ange ne répondit pas: — ce qui blessa le duc. — Quand Benvenuto Cellini en reparla à Michel-Ange, celui-ci répondit d'une façon sarcastique.]
 
@@ -738,8 +738,6 @@ Sa chambre était sombre comme un tombeau. (2) « Les araignées y créaient mil
 [footnote: (4) Sur le cercueil était cette épitaphe:<br>*Io dico a voi, ch' al mondo avete dato*<br>*L'anima e 'l corpo e lo spirto 'nsieme:*<br>*In questa cassa oscura è 'l vostro lato.*<br>(*Ibid.,* CXXXVII)<br>« Je vous le dis, à vous qui avez donné au monde l'âme, le corps et l'esprit à la fois: dans cette caisse obscure vous tenez tout entiers. »]
 
 Il vivait comme un pauvre, mangeait à peine, (5) et, [p. 165] « ne pouvant dormir, il se relevait, la nuit, pour travailler avec le ciseau. Il s'était fabriqué un casque de carton, et il portait au milieu, sur sa tête, une chandelle allumée, qui, de cette façon, sans lui gêner les mains, éclairait son travail ». (1)
-
-
 
 [footnote: (5) « Il était très sobre. Quand il était jeune, il se contentait d'un peu de pain et de vin, pour pouvoir se consacrer tout entier au travail. Dans sa vieillesse, depuis le temps où il fit *le Jugement Dernier,* il s'habitua à boire un peu, mais seulement le soir, quand le travail du jour était terminé, et de la façon la plus modérée. Bien qu'il fût riche, il vivait comme un pauvre. Jamais, ou rarement, un ami mangeait avec lui: il ne voulait non plus accepter des présents de personne; car il se regardait ainsi pour toujours comme l'obligé du donateur. Sa sobriété fut cause qu'il fut toujours très éveillé, et qu'il avait besoin de très peu de sommeil. » (Vasari)]
 
