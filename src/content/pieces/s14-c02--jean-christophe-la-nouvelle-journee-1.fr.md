@@ -1314,7 +1314,7 @@ Il aspira largement le brouillard. Il reprit son chemin. Rien ne passe, pour qui
 
 Ce cahier a été composé et tiré par des ouvriers syndiqués
 
-JULIEN GRÉMIEU, imprimeur, 13 et 15, rue Pierre-Dupont, Suresnes. — 7250
+JULIEN CRÉMIEU, imprimeur, 13 et 15, rue Pierre-Dupont, Suresnes. — 7250
 
 *[Dernière page de la couverture.]*
 

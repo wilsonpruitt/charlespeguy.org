@@ -3519,7 +3519,7 @@ le mardi 18 novembre igi3. Le gérant: Charles Péguy Ce cahier a été composé
 Le gérant : CHARLES PÉGUY
 
 Ce cahier a été composé et tiré par des ouvriers syndiqués
-J. GRÉMIEU, imprimeur, 13 et 15, rue Pierre-Dupont, Suresnes. — 8511
+J. CRÉMIEU, imprimeur, 13 et 15, rue Pierre-Dupont, Suresnes. — 8511
 
 Dans leur treizième série, année 1911-1912, nos
 cahiers ont publié:

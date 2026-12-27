@@ -1319,7 +1319,7 @@ He breathed in the fog deeply. He took up his road again. Nothing passes, for hi
 
 This cahier was composed and printed by unionized workers
 
-JULIEN GRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 7250
+JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 7250
 
 *[Last page of the cover.]*
 
