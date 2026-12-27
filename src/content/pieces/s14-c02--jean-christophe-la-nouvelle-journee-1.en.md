@@ -5,7 +5,7 @@ pieceSlug: jean-christophe-la-nouvelle-journee-1
 lang: en
 author: romain-rolland
 isAvertissement: false
-wordCount: 35043
+wordCount: 35202
 translationDate: "2026-06-19"
 sourceProvenance: "Fresh translation from validated Wikisource FR (Jean-Christophe); 2026-06-19"
 ---
@@ -1188,3 +1188,7 @@ This tranquility lasted several months. They thought it would last forever. The 
 The day came. A morning in September. They had left Paris together in mid-July, and spent the last remaining weeks in Switzerland, in a mountain hotel, near the place where they had found each other again, six years earlier now.
 
 For five days they had been unable to go out; the rain fell without cease; they had been left almost alone at the hotel; most of the other travelers had fled. On that last morning, the rain finally stopped; but the mountain remained wrapped in clouds. The children left first, with the servants, in a first carriage. Then came her turn; she departed. He accompanied her to the place where the road wound down in sharp bends to the Italian plain. Under the hood of the carriage, the damp penetrated them. They were pressed close together and said nothing; they scarcely looked at each other. What a strange half-light, half-darkness enveloped them!... Grazia's breath misted her veil. He pressed her small hand, warm beneath the cold glove. Their faces touched. Through the damp veil, he kissed the dear mouth.
+
+They had reached the bend in the road. He got down. The carriage disappeared into the fog. It vanished. He could still hear the rumble of the wheels and the horse's hooves. Sheets of white mist flowed across the meadows. Through the dense web of it, the shivering trees dripped. Not a breath of wind. The fog gagged the life out of everything. Christophe stopped, suffocating... Nothing remains. Everything has passed...
+
+He breathed in the fog deeply. He set off again on his way. Nothing passes, for one who does not pass away.

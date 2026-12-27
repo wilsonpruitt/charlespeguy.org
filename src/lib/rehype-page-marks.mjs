@@ -6,9 +6,10 @@ const scans = JSON.parse(fs.readFileSync(new URL('../data/page-scans.json', impo
 const MARK = /\[p\. (\d+|[IVXLC]+)\] ?/g;
 
 // Volumes named `gal-…` are Gallica's: their numbers are pages of the downloaded PDF, which puts two pages in front.
-const GALLICA = 'https://gallica.bnf.fr/ark:/12148/bpt6k';
+// Scans numbered bpt6k… carry the digits alone; any other ark (bd6t…) is written in full.
+const GALLICA = 'https://gallica.bnf.fr/ark:/12148/';
 const scanUrl = (vol, n) => vol.startsWith('gal-')
-  ? `${GALLICA}${vol.slice(4)}/f${n - 2}.item`
+  ? `${GALLICA}${/^\d/.test(vol.slice(4)) ? 'bpt6k' : ''}${vol.slice(4)}/f${n - 2}.item`
   : `https://archive.org/details/${vol}/page/n${n}`;
 
 export default function rehypePageMarks() {

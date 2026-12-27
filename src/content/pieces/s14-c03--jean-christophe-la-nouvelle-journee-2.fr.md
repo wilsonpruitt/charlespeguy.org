@@ -5,13 +5,9 @@ lang: fr
 title: Jean-Christophe. La nouvelle journée. 2
 author: romain-rolland
 isAvertissement: false
-wordCount: 25155
+wordCount: 24136
 sourceProvenance: "Wikisource (La Nouvelle Journée/Texte entier, status=validated; split verified anchor (c02 OCR end)); pulled 2026-06-19"
 ---
-
-Ils étaient arrivés au tournant du chemin. Il descendit. La voiture s'enfonça dans le brouillard. Elle disparut. Il continuait d'entendre le roulement des roues et les sabots du cheval. Les nappes de brumes blanches coulaient sur les prairies. Au travers du réseau serré, les arbres transis dégouttaient. Pas un souffle. Le brouillard bâillonnait la vie. Christophe s'arrêta, suffoquant... Rien n'est plus. Tout est passé...
-
-Il aspira largement le brouillard. Il reprit son chemin. Rien ne passe, pour qui ne passe point.
 
 ##  TROISIÈME PARTIE
 

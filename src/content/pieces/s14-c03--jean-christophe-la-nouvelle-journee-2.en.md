@@ -5,14 +5,10 @@ pieceSlug: jean-christophe-la-nouvelle-journee-2
 lang: en
 author: romain-rolland
 isAvertissement: false
-wordCount: 24544
+wordCount: 24461
 translationDate: "2026-06-19"
 sourceProvenance: "Fresh translation from validated Wikisource FR (Jean-Christophe); 2026-06-19"
 ---
-
-They had reached the bend in the road. He got down. The carriage disappeared into the fog. It vanished. He could still hear the rumble of the wheels and the horse's hooves. Sheets of white mist flowed across the meadows. Through the dense web of it, the shivering trees dripped. Not a breath of wind. The fog gagged the life out of everything. Christophe stopped, suffocating... Nothing remains. Everything has passed...
-
-He breathed in the fog deeply. He set off again on his way. Nothing passes, for one who does not pass away.
 
 ## PART THREE
 
