@@ -326,7 +326,7 @@ La vue de la monnaie que je lui rendais sembla déterrer de sa mémoire une réf
 
 — Je le reconnais bien là: il déteste le langage figuré, mais il est passionné d'instituer des paraboles. Parfois il est extraordinairement sage, et souvent je me demande s'il n'est pas un peu fou. Croit-il toujours que l'on ne peut parler aux hommes sinon en instituant des dialogues.
 
-- Il veut toujours instituer. Et c'est un spectacle touchant, lamentable et ridicule que celui de ce pauvre garçon qui ne sait pas bien comme il fera pour donner du pain l'année prochaine à sa femme et à ses enfants, mais qui attend comme une bête de somme que la vie ingrate lui laisse l'espace d'instituer des dialogues, des histoires, des poèmes et des drames ainsi que pouvaient le faire les auteurs des âges moins pressés.
+— Il veut toujours instituer. Et c'est un spectacle touchant, lamentable et ridicule que celui de ce pauvre garçon qui ne sait pas bien comme il fera pour donner du pain l'année prochaine à sa femme et à ses enfants, mais qui attend comme une bête de somme que la vie ingrate lui laisse l'espace d'instituer des dialogues, des histoires, des poèmes et des drames ainsi que pouvaient le faire les auteurs des âges moins pressés.
 
 — Il a toujours cette incapacité parfaite à sentir le ridicule?
 

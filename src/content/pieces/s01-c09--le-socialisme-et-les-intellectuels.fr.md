@@ -55,11 +55,11 @@ Je commencerai par vous demander votre indulgence; j'ai eu le tort de me mettre 
 
 Je commence par dire que je me félicite de faire cette conférence sous la présidence du citoyen Vaillant, non seulement parce que cela indique l'union étroite qui existe entre nos deux organisations, mais aussi à cause du caractère de Vaillant. Vaillant est un intellectuel du Parti socialiste, et sans contredit, personne ne peut le nier, c'est le plus savant des socialistes français! (1) *(Cris de: Vive la Commune! — Applaudissements à gauche)*... et peut-être même des socialistes européens, maintenant que nous n'avons plus parmi nous ni Marx, ni Engels, ni Lavrov.
 
+[footnote: (1) M. Lafargue oublie M. Lafargue.]
+
 Nous avons choisi, avec le groupe socialiste, cette conférence, parce que le Parti socialiste vient de traverser une crise; non pas une crise précisément de croissance, comme on l'a dit, mais une crise amenée par les intellectuels, qui sont dernièrement venus en plus ou moins grande masse dans le parti socialiste. Il est donc absolument intéressant de nous demander quelle est la situation des intellectuels dans la société actuelle, quel est le rôle strict qu'ils ont eu dans le siècle, et comment la bourgeoisie a tenu les promesses qu'elle leur avait faites au siècle dernier.
 
 Vous savez qu'au siècle dernier la Révolution fut préparée par les intellectuels, par les Encyclopédistes, philosophes [p. 53] du dix-huitième siècle. Jamais dans l'histoire il n'y a eu un tel déploiement d'intelligence, d'énergie qu'il en a été déployé dans la seconde moitié du dix-huitième siècle.
-
-[footnote: (1) M. Lafargue oublie M. Lafargue.]
 
 Ainsi donc la bourgeoisie avait le devoir de récompenser les intellectuels. Elle leur promit que dans le monde qu'elle allait fonder, ils auraient honneur et avantages, et, annonçant que ce monde-là allait être entièrement nouveau, elle disait qu'elle apportait des principes éternels, nouveaux, quoique éternels ils étaient nouveaux, c'était drôle tout de même. Elle annonçait cela. Aussi des intellectuels, entre autres Camille Desmoulins, bien avant la proclamation de la République, avaient demandé qu'on commençât une nouvelle ère et que cette ère prit naissance le 14 juillet.
 

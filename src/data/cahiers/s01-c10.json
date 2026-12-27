@@ -9,12 +9,14 @@
     {
       "slug": "communications-les-petits-teigneux",
       "titleFr": "Communications. Les Petits Teigneux",
+      "titleEn": "Communications. The Little Ringworm Sufferers",
       "author": "charles-peguy",
       "isAvertissement": false
     },
     {
       "slug": "socialisme-et-collectivisme",
       "titleFr": "Socialisme et collectivisme",
+      "titleEn": "Socialism and Collectivism",
       "author": "emile-vandervelde",
       "isAvertissement": false
     }

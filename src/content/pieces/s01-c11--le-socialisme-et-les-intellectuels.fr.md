@@ -163,9 +163,7 @@ Voulant aider de toutes ses forces à la définitive défaite des ennemis de la 
 
 Il s'adressera de préférence aux Syndicats, Cercles d'études sociales, groupements agricoles, aux Fédérations locales et nationales, aux Bourses du travail, aux Universités populaires, à tout ce qui se meut et combat pour l'émancipation des salariés.
 
-Il affirmera ses idées nettement antijacobines, anticentralisatrices; il revendiquera pour les municipalités
-
- [p. 67] l'entière indépendance administrative, la généralisation des services publics dans la commune, le département et l'État, la libre coalition des communes, la fin d'une bureaucratie aussi coûteuse qu'étouffante et qui, en moins d'un siècle, a plus appauvri la France en caractères de valeur et de ressources que vingt invasions.
+Il affirmera ses idées nettement antijacobines, anticentralisatrices; il revendiquera pour les municipalités [p. 67] l'entière indépendance administrative, la généralisation des services publics dans la commune, le département et l'État, la libre coalition des communes, la fin d'une bureaucratie aussi coûteuse qu'étouffante et qui, en moins d'un siècle, a plus appauvri la France en caractères de valeur et de ressources que vingt invasions.
 
 Avec la même vigueur, il continuera le combat contre toutes les réactions: militariste, cléricale, nationaliste et capitaliste; partisan de l'armement général du peuple, il combattra l'armée permanente, ce fléau des temps modernes, cet encasernement à jet continu de plus d'un demi-million d'hommes improductifs et sollicités par tous les vices qu'engendre la paresse.
 
@@ -227,9 +225,7 @@ Les journaux ministériels battent la campagne.
 
 Moi, j'ai été dreyfusarde, mugit la tapageuse *Petite République,* je le proclame bien haut, j'ai crié par toutes mes colonnes l'innocence de Dreyfus, les infamies, les crimes, les illégalités, les immondices, et je ne sais quoi encore des conseils de guerre; mais j'ai soudainement tourné le robinet de mes fureurs dès que Galliffet nous en a donné l'ordre, dès qu'il a prononcé son célèbre « L'incident est clos ».
 
-Dès cet instant historique, sans souffler un traître mot, nous avons laissé les simples soldats, victimes des conseils de guerre, pourrir dans les silos des compagnies de discipline et tomber sous les balles des pelotons d'exécution. Dreyfus est gracié, nous sommes satisfaits, nous n'avons plus rien à réclamer puisque jamais nous n'avons fait campagne pour l'abolition des conseils de guerre et de la justice militaire. Nous avons un fier mérite d'avoir enterré l'Affaire; jamais nous n'avions autant tiré que lorsqu'elle battait son plein: le salut de la République avant tout. Nous avons combattu l'État-major pour sauver la République, nous le
-
- [p. 73] laissons vivre tranquille, toujours pour sauver la République. Périssent les principes immortels, plutôt que le ministère ne chute. Est-ce sublime, hein?
+Dès cet instant historique, sans souffler un traître mot, nous avons laissé les simples soldats, victimes des conseils de guerre, pourrir dans les silos des compagnies de discipline et tomber sous les balles des pelotons d'exécution. Dreyfus est gracié, nous sommes satisfaits, nous n'avons plus rien à réclamer puisque jamais nous n'avons fait campagne pour l'abolition des conseils de guerre et de la justice militaire. Nous avons un fier mérite d'avoir enterré l'Affaire; jamais nous n'avions autant tiré que lorsqu'elle battait son plein: le salut de la République avant tout. Nous avons combattu l'État-major pour sauver la République, nous le [p. 73] laissons vivre tranquille, toujours pour sauver la République. Périssent les principes immortels, plutôt que le ministère ne chute. Est-ce sublime, hein?
 
 Tous les justiciards et tous les véritards, soulevés par un souffle d'en haut, jurent sur la tête des électeurs de ne jamais plus prononcer le nom de Dreyfus; et à pleins poumons ils entonnent les éloges de l'armée, l'espoir de la Patrie, l'honneur de la Nation, et patati, et patata. Ils dament le pion aux nationalistes dans le concert qui chatouille délicieusement les oreilles des capitalistes, qui s'enrichissent en armant les soldats, en les habillant et en les empoisonnant avec des conserves avariées.
 

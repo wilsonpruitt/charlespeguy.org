@@ -9,12 +9,14 @@
     {
       "slug": "entre-deux-trains",
       "titleFr": "Entre deux trains",
+      "titleEn": "Between Two Trains",
       "author": "charles-peguy",
       "isAvertissement": false
     },
     {
       "slug": "le-socialisme-et-les-intellectuels",
       "titleFr": "Le Socialisme et les intellectuels",
+      "titleEn": "Socialism and the Intellectuals",
       "author": "paul-lafargue",
       "isAvertissement": false
     },

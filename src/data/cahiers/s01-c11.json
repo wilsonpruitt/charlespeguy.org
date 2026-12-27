@@ -9,12 +9,14 @@
     {
       "slug": "reponse-breve-a-jaures",
       "titleFr": "Réponse brève à Jaurès",
+      "titleEn": "Brief Reply to Jaurès",
       "author": "charles-peguy",
       "isAvertissement": false
     },
     {
       "slug": "le-socialisme-et-les-intellectuels",
       "titleFr": "Le Socialisme et les intellectuels",
+      "titleEn": "Socialism and the Intellectuals",
       "author": "charles-peguy",
       "isAvertissement": false
     }

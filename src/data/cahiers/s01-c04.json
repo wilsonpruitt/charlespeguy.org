@@ -9,9 +9,9 @@
     {
       "slug": "de-la-grippe",
       "titleFr": "De la grippe",
+      "titleEn": "On the Grippe",
       "author": "charles-peguy",
-      "isAvertissement": false,
-      "titleEn": "On the Flu"
+      "isAvertissement": false
     },
     {
       "slug": "la-preparation-du-congres-socialiste-national",

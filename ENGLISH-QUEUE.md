@@ -6,21 +6,13 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 12 texts, 2.4 million characters of French
+## 1. Missing or less than half there: 4 texts, 1.9 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | I-4 | La préparation du Congrès socialiste national | Charles Peguy | 48,037 | none | set in paragraphs |
-| ☐ | I-4 | Travail des enfants | Charles Peguy | 41,489 | none | set in paragraphs |
-| ☐ | I-9 | Entre deux trains | Charles Peguy | 74,259 | 25% | set in paragraphs |
-| ☐ | I-10 | Communications. Les Petits Teigneux | Charles Peguy | 78,050 | 18% | set in paragraphs |
-| ☐ | I-11 | Le Socialisme et les intellectuels | Charles Peguy | 59,588 | none | set in paragraphs |
 | ☐ | VI-1 | Texte sans commentaires. Catalogue analytique sommaire | Charles Peguy | 769,297 | 2% | set in paragraphs |
 | ☐ | VII-1 | Petit index alphabétique | Charles Peguy | 78,336 | 17% | raw scan text: proof first |
 | ☐ | VIII-1 | Petit index alphabétique | Charles Peguy | 87,612 | 10% | raw scan text: proof first |
-| ☐ | I-9 | Le Socialisme et les intellectuels | Paul Lafargue | 89,907 | 29% | set in paragraphs |
-| ☐ | I-9 | La lumière | Jerome Et Jean Tharaud | 29,449 | none | set in paragraphs |
-| ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 50,490 | 22% | set in paragraphs |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
 
 ## 2. Between half and 85 %: 5 texts, 0.3 million characters of French
@@ -35,14 +27,12 @@ Some may be complete but terse; look before replacing.
 | ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 89,207 | 76% | raw scan text: proof first |
 | ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,261 | 81% | set in paragraphs |
 
-## 3. Full length, but never checked page by page: 74 texts, 11.9 million characters of French
+## 3. Full length, but never checked page by page: 71 texts, 11.6 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | I-4 | De la grippe | Charles Peguy | 32,142 | 91% | set in paragraphs |
-| ☐ | I-11 | Réponse brève à Jaurès | Charles Peguy | 96,401 | 89% | set in paragraphs |
 | ☐ | II-9 | Procès-verbaux | Charles Peguy | 19,605 | 98% | raw scan text: proof first |
 | ☐ | II-14 | Expulsion de Nicolas Paouli | Charles Peguy | 15,555 | 106% | raw scan text: proof first |
 | ☐ | II-15 | Mémoires et dossiers pour les libertés du personnel enseignant en France | Charles Peguy | 100,574 | 123% | raw scan text: proof first |
@@ -87,7 +77,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | VIII-6 | Jean-Christophe. IV. La révolte. 2. L'enlisement | Romain Rolland | 177,936 | 98% | set in paragraphs |
 | ☐ | VIII-9 | Jean-Christophe. IV. La révolte. 3. La délivrance | Romain Rolland | 210,440 | 97% | set in paragraphs |
 | ☐ | IX-13 | Jean-Christophe à Paris. I. La foire sur la Place. 1 | Romain Rolland | 189,085 | 92% | set in paragraphs |
-| ☐ | IX-14 | Jean-Christophe à Paris. I. La foire sur la Place. 2 | Romain Rolland | 232,297 | 94% | set in paragraphs |
 | ☐ | IX-15 | Jean-Christophe à Paris. Antoinette | Romain Rolland | 217,801 | 97% | set in paragraphs |
 | ☐ | X-8 | Mes cahiers rouges. V | Maxime Vuillaume | 136,469 | 87% | raw scan text: proof first |
 | ☐ | X-9 | Dans la maison. 1 | Romain Rolland | 138,998 | 93% | set in paragraphs |
@@ -116,6 +105,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 195 texts
+## Done: 206 texts
 
 Full length, with page numbers.
