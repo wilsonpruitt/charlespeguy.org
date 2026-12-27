@@ -931,7 +931,7 @@ Ce regard fut une illumination pour lui. Ce regard voulait dire :
 
 --- Ce n'était pas elle que j'aimais...
 
-Christophe vit enfin ce qu'il n'avait pas su --- ce qu'il n'avait pas voulu voir depuis des mois. Il vit qu'elle *l'*aimait.
+Christophe vit enfin ce qu'il n'avait pas su --- ce qu'il n'avait pas voulu voir depuis des mois. Il vit qu'elle <em>l'</em>aimait.
 
 --- Chut ! dit-elle, on m'appelle.
 

@@ -12,7 +12,7 @@ sourceProvenance: "Translated from Wikisource FR (Vie_de_Michel-Ange, validated,
 
 ## La Vie de Michel-Ange — Partie I : La Lutte
 
-*There is, in the* Museo Nazionale *of Florence, a marble statue that Michelangelo called* the Victor*. He is a naked young man, with a beautiful body, his curling hair falling on his low forehead. Standing erect, he sets his knee upon the back of a bearded prisoner who bends and thrusts his head forward like an ox. But the victor does not look at him. At the moment of striking, he stops; he turns aside his sorrowful mouth and his irresolute eyes. His arm bends back toward his shoulder. He recoils; he no longer wants the victory, it disgusts him. He has conquered. He is conquered.*
+*There is, in the* Museo Nazionale *of Florence, a marble statue that Michelangelo called* the Victor. *He is a naked young man, with a beautiful body, his curling hair falling on his low forehead. Standing erect, he sets his knee upon the back of a bearded prisoner who bends and thrusts his head forward like an ox. But the victor does not look at him. At the moment of striking, he stops; he turns aside his sorrowful mouth and his irresolute eyes. His arm bends back toward his shoulder. He recoils; he no longer wants the victory, it disgusts him. He has conquered. He is conquered.*
 
 *This image of heroic Doubt, this Victory with broken wings, which alone of all the works of Michelangelo remained until his death in his studio in Florence, and which Daniele da Volterra, the confidant of his thoughts, wished to set upon his catafalque — it is Michelangelo himself, and the symbol of his whole life.*
 

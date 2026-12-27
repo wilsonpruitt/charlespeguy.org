@@ -30,7 +30,7 @@ sourceProvenance: "Translated from Wikisource FR (La_Tapisserie_de_sainte_Genevi
 
 to madame Geneviève Favre
 
-*communis urbis atque antiquae  *
+*communis urbis atque antiquae*  
 *patronae in fidem aeternam*
 
 ‌

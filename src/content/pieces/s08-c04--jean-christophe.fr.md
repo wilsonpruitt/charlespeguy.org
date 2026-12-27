@@ -323,8 +323,8 @@ L'autre jura ses grands dieux. La figure de Christophe s'illuminait :
 
 Il récita quelques vers du passage fameux de Schiller :
 
-« .................... Das ewig Gestrige
-Das immer war und immer wiederkehrt...* »*
+« *.................... Das ewig Gestrige*  
+*Das immer war und immer wiederkehrt...* »
 
 [p. 81] --- Et lui, tout le premier ! --- s'interrompit-il au milieu de sa récitation.
 

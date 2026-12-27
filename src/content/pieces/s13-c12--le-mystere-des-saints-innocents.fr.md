@@ -5710,14 +5710,14 @@ L’Église ne dit plus seulement qu’ils sont des prémices
 
 230
 
-[p. 238] *fleurs des Martyrs.  *
+[p. 238] *fleurs des Martyrs.*  
   
 Entendant littéralement par là que les autres martyrs sont les fruits mais que ceux-ci, parmi les martyrs,  
 sont les fleurs mêmes.  
   
-Salvete *flores Martyrum,  *
+Salvete *flores Martyrum,*  
   
-Salut FLEURS des *Martyrs.  *
+Salut FLEURS des *Martyrs.*  
   
 Couchés sur le chevalet, liés au chevalet comme des fruits liés à l’espalier  
 Les autres martyrs, vingt siècles de martyrs  

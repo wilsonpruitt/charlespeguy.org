@@ -169,7 +169,7 @@ Comme cet âge est mort, et comme les amis de Lagardelle, que je ne confonds pas
 
 *Le Mouvement Socialiste* a une tâche rare, unique; lui seul peut la faire: c'est tout bêtement de nous tenir au courant du *mouvement socialiste international.* Seulement je me méfie. Quand j'étais petit je ne me méfiais pas. Depuis j'ai vu au cinquième congrès socialiste international des Allemands, des Polonais, des Américains, des Espagnols, des Italiens, des Russes, qui mentaient, sans compter ceux que je ne reconnaissais pas, qui mentaient comme des Français. Je devais m'en douter, étant internationaliste. Mais on n'est jamais internationaliste exact. Si aujourd'hui *le Mouvement Socialiste* nous renseigne aussi bien, par M. Vliegen, sur les affaires de Hollande, que M. Vliegen est renseigné sur les affaires de France, à qui croire?
 
-*Nous reproduisons ci-après l'*introduction *écrite par M. Sorel au livre de M. G. Gatti,* le Socialisme et l'Agriculture, *publié récemment chez Giard et Brière dans la* Bibliothèque Socialiste Internationale.
+<em>Nous reproduisons ci-après l'</em>introduction *écrite par M. Sorel au livre de M. G. Gatti,* le Socialisme et l'Agriculture, *publié récemment chez Giard et Brière dans la* Bibliothèque Socialiste Internationale.
 
 ## SOCIALISMES NATIONAUX
 

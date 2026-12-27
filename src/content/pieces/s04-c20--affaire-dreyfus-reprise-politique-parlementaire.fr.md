@@ -402,7 +402,7 @@ Autour des décrets Combes;
 Du clergé séculier et des congrégations;  
 De la genèse de notre lettre et de ce livre.
 
-[p. 102] Dossier de l'affaire Dreyfus depuis son recommencement. *Sans attendre ce recommencement nous avons annoncé en leur temps les volumes successifs de l'*histoire de l'affaire Dreyfus, *publiée aux éditions de* la revue blanche *puis chez Fasquelle par M. Joseph Reinach: dans le dixième cahier de la deuxième série,* cahier d'annonces, *nous avons annoncé l'apparition du premier volume,* le Procès de 1894; *dans le cinquième cahier de la quatrième série,* Émile Zola, *nous avons annoncé l'apparition du deuxième volume,* Esterhazy.
+[p. 102] Dossier de l'affaire Dreyfus depuis son recommencement. <em>Sans attendre ce recommencement nous avons annoncé en leur temps les volumes successifs de l'</em>histoire de l'affaire Dreyfus, *publiée aux éditions de* la revue blanche *puis chez Fasquelle par M. Joseph Reinach: dans le dixième cahier de la deuxième série,* cahier d'annonces, *nous avons annoncé l'apparition du premier volume,* le Procès de 1894; *dans le cinquième cahier de la quatrième série,* Émile Zola, *nous avons annoncé l'apparition du deuxième volume,* Esterhazy.
 
 [p. 103] Vient de paraître chez Fasquelle, en vente à la librairie des cahiers:
 

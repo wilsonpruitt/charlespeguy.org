@@ -510,8 +510,8 @@ Au lieu de rien détruire, il faut tout accomplir en nous, et y tout achever.
 
 La passion chrétienne, s’il fallait la justifier, je dirais qu’elle a créé l’amour, par le prix infini que la douleur y attache. L’art est un excès du même ordre, si on le compare au jeu. L’amour n’est qu’une flamme jeune, qui brille et qui se consume, chez les Anciens. Notre amour est un feu qui dure, et qui exige de durer, un brasier qui ranime ses flammes à mesure qu’il les dévore, une ardeur qui nourrit toute la vie. L’Amour des Anciens n’est que l’enveloppe du nôtre : aux sens est ajouté le cœur.
 
-1.  *Di quella sozza e scapigliata fante,  *
-    *Che [p. 63] là si graffia con l’unghie merdose,  *
+1.  *Di quella sozza e scapigliata fante,*  
+    *Che [p. 63] là si graffia con l’unghie merdose,*  
     *Ed or s’accoscia, ora è in piedi stante.*
 
     *Inf.*, XVIII, 44.

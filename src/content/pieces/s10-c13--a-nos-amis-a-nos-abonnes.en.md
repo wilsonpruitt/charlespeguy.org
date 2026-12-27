@@ -137,7 +137,7 @@ Now reality is no more made for a perspective or exhausted by a perspective than
 *« Who shall give us back, said this heroic man,  *  
 *On the banks of the Rhine, at Jemmape, at Fleurus,  *  
 *Those peasants, sons of the Republic,  *  
-*To the frontier at her voice come running?  *
+*To the frontier at her voice come running?*  
   
 *Barefoot, breadless, deaf to cowardly alarms,  *  
 *All to glory went at the same pace.  *  
@@ -148,7 +148,7 @@ Now reality is no more made for a perspective or exhausted by a perspective than
 *« With what brilliance shone in the battle  *  
 Those blue uniforms by Victory worn out.  
 *Liberty mingled with the grapeshot  *  
-*Broken irons and shattered scepters.  *
+*Broken irons and shattered scepters.*  
   
 *The nations, queens by our conquests,  *  
 *Crowned with flowers the brow of our soldiers.  *  
@@ -168,7 +168,7 @@ And the accentuations of *the Soldiers of Year II: (on passive obedience)*
 *They sang, they went, the soul without dread*  
 *And the feet without shoes!*  
   
-*To the east, to the west, everywhere, to the south, to the poles,  *
+*To the east, to the west, everywhere, to the south, to the poles,*  
 *With old muskets ringing on their shoulders,*
 
 *Crossing torrents and mountains,  *  
@@ -176,16 +176,16 @@ And the accentuations of *the Soldiers of Year II: (on passive obedience)*
 (I no longer recall)  
 *Without rest, without sleep, elbows pierced, without rations,  *  
 *They went, proud, joyous, and blowing in brass horns  *  
-*Like demons!  *
+*Like demons!*  
   
 *Shocks, encounters, combats; and Joubert on the Adige,  *  
-*And Marceau on the Rhine!  *
+*And Marceau on the Rhine!*  
   
-*The drums, the shells, the bombs, the cymbals,  *
-*And thy laughter, O Kléber!  *
+*The drums, the shells, the bombs, the cymbals,*  
+*And thy laughter, O Kléber!*  
   
-*And one saw marching those superb barefoot ones  *
-*Upon the dazzled world!  *
+*And one saw marching those superb barefoot ones*  
+*Upon the dazzled world!*  
   
 *Sadness and fear were unknown to them.*
 

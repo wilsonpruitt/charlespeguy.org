@@ -1599,9 +1599,8 @@ Des majestés, des voluptés, des charités...
 
 Vous passez toutes trois dans vos robes d'été  
 Au jardin que traverse l'eau chantante et vive.  
-Gardez le souvenir précieux de ces rives,*
-
-[p. 160] *Car l'inconnu s'approche et l'heure des départs...  
+Gardez le souvenir précieux de ces rives,  
+[p. 160] Car l'inconnu s'approche et l'heure des départs...  
 Vous partirez bientôt vers d'étranges hasards;  
 Vous partirez vers des soirs fumeux et maussades,  
 Vers le souci qui rôde au chevet des malades,  

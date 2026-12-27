@@ -824,7 +824,7 @@ C’est comme ces bonnes d’enfant, et ces nourrices, que l’on habille en Als
 
 *33. — La résistance à l’oppression est la conséquence* *des autres droits de l’homme*.
 
-*34. — Il y a oppression contre le corps social lorsqu’***un** **seul de ses membres** *est opprimé : il y a* *oppression* **contre chaque membre** *lorsque le corps* *social est opprimé*.
+<em>34. — Il y a oppression contre le corps social lorsqu’</em>**un** **seul de ses membres** *est opprimé : il y a* *oppression* **contre chaque membre** *lorsque le corps* *social est opprimé*.
 
 35\. — [p. 185] *Quand le gouvernement viole les droits du* *peuple, l’insurrection est pour le peuple*, **et pour chaque** **portion du peuple**, *le plus sacré et le plus indispensable* *des devoirs*.
 

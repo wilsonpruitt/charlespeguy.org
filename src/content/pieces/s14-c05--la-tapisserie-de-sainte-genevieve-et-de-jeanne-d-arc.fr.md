@@ -17,15 +17,7 @@ sourceProvenance: "Wikisource (La_Tapisserie_de_sainte_Geneviève_et_de_Jeanne_d
 
 ‌
 
-***et de Jeanne d’Arc
-
-CAHIERS DE LA QUINZAINE périodique paraissant tous les deux dimanches
-
-PARIS
-
-8, rue de la Sorbonne, au rez-de-ohaussée
-
- d’Arc***
+***et de Jeanne d’Arc***
 
 ‌
 
@@ -35,7 +27,7 @@ PARIS
 
 à madame Geneviève Favre
 
-*communis urbis atque antiquae  *
+*communis urbis atque antiquae*  
 *patronae in fidem aeternam*
 
 ‌

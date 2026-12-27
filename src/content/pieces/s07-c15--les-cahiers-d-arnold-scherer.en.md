@@ -3,7 +3,7 @@ cahier: s07-c15
 pieceSlug: les-cahiers-d-arnold-scherer
 lang: en
 title: Les cahiers d'Arnold Scherer
-author: charles-peguy
+author: arnold-scherer
 isAvertissement: false
 wordCount: 1091
 ---

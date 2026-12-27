@@ -3,7 +3,7 @@ cahier: s07-c15
 pieceSlug: les-cahiers-d-arnold-scherer
 lang: fr
 title: Les cahiers d'Arnold Scherer
-author: charles-peguy
+author: arnold-scherer
 isAvertissement: false
 wordCount: 29687
 translationNotes: "French text read again from the page images of the original cahier, December 2026: pages 5 to 18 and 113 to 116 restored"
