@@ -1,0 +1,10 @@
+{
+ "run": "q32",
+ "accept": [],
+ "jobs": [
+  {
+   "piece": "s14-c02--jean-christophe-la-nouvelle-journee-1",
+   "mode": "fresh"
+  }
+ ]
+}

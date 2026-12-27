@@ -22,7 +22,7 @@ Some may be complete but terse; look before replacing.
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
 
-## 3. Full length, but never checked page by page: 60 texts, 10.6 million characters of French
+## 3. Full length, but never checked page by page: 59 texts, 10.4 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
@@ -81,7 +81,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XIII-6 | Jean-Christophe. Le buisson ardent. 2 | Romain Rolland | 217,419 | 98% | set in paragraphs |
 | ☐ | XIII-8 | Dostoïevski | Andre Suares | 122,339 | 101% | set in paragraphs |
 | ☐ | XIV-1 | De Napoléon | Andre Suares | 35,328 | 99% | set in paragraphs |
-| ☐ | XIV-2 | Jean-Christophe. La nouvelle journée. 1 | Romain Rolland | 203,612 | 97% | set in paragraphs |
 | ☐ | XIV-3 | Jean-Christophe. La nouvelle journée. 2 | Romain Rolland | 141,463 | 98% | set in paragraphs |
 | ☐ | XIV-4 | L'ordination. II — La chute | Julien Benda | 66,648 | 92% | set in paragraphs |
 | ☐ | XV-1 | Ecoute Israël | Edmond Fleg | 55,295 | 100% | set in paragraphs |
@@ -89,6 +88,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 223 texts
+## Done: 224 texts
 
 Full length, with page numbers.

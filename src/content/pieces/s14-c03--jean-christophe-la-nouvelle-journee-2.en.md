@@ -1,5 +1,5 @@
 ---
-title: Jean-Christophe. The New Dawn. 2
+title: Jean-Christophe. The New Day. 2
 cahier: s14-c03
 pieceSlug: jean-christophe-la-nouvelle-journee-2
 lang: en
