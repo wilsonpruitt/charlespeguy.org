@@ -1,0 +1,18 @@
+{
+ "run": "q29",
+ "accept": [],
+ "jobs": [
+  {
+   "piece": "s08-c03--de-la-situation-faite-a-l-histoire-et-a-la-sociologie",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s10-c13--a-nos-amis-a-nos-abonnes",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s03-c07--m-gustave-tery",
+   "mode": "fresh"
+  }
+ ]
+}

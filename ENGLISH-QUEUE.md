@@ -30,10 +30,10 @@ These need page numbers put into the English and a read against the French, not 
 |---|---|---|---|---:|---|---|
 | ☐ | II-15 | Mémoires et dossiers pour les libertés du personnel enseignant en France | Charles Peguy | 100,574 | 123% | raw scan text: proof first |
 | ☐ | II-16 | Congrès socialiste international Paris 1900 | Charles Peguy | 383,468 | 91% | raw scan text: proof first |
-| ☐ | III-7 | M. Gustave Téry | Charles Peguy | 112,497 | 97% | raw scan text: proof first |
+| ☐ | III-7 | M. Gustave Téry | Charles Peguy | 114,857 | 95% | set in paragraphs |
 | ☐ | VII-7 | Les suppliants parallèles | Charles Peguy | 148,763 | 97% | set in paragraphs |
-| ☐ | VIII-3 | De la situation faite à l'histoire et à la sociologie | Charles Peguy | 93,925 | 88% | raw scan text: proof first |
-| ☐ | X-13 | A nos amis, à nos abonnés | Charles Peguy | 110,182 | 97% | raw scan text: proof first |
+| ☐ | VIII-3 | De la situation faite à l'histoire et à la sociologie | Charles Peguy | 89,242 | 93% | set in paragraphs |
+| ☐ | X-13 | A nos amis, à nos abonnés | Charles Peguy | 110,529 | 96% | set in paragraphs |
 | ☐ | XI-6 | Le mystère de la charité de Jeanne d'Arc | Charles Peguy | 265,406 | 97% | set in paragraphs |
 | ☐ | XII-1 | Victor-Marie, comte Hugo | Charles Peguy | 397,703 | 99% | set in paragraphs |
 | ☐ | XIII-2 | Un nouveau théologien, M. Fernand Laudet | Charles Peguy | 443,580 | 97% | set in paragraphs |
