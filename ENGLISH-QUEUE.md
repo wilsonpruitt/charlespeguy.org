@@ -22,13 +22,12 @@ Some may be complete but terse; look before replacing.
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
 
-## 3. Full length, but never checked page by page: 62 texts, 11.1 million characters of French
+## 3. Full length, but never checked page by page: 61 texts, 10.9 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | II-15 | Mémoires et dossiers pour les libertés du personnel enseignant en France | Charles Peguy | 122,926 | 101% | set in paragraphs |
 | ☐ | II-16 | Congrès socialiste international Paris 1900 | Charles Peguy | 362,655 | 96% | raw scan text: proof first |
 | ☐ | VII-7 | Les suppliants parallèles | Charles Peguy | 148,763 | 97% | set in paragraphs |
 | ☐ | XI-6 | Le mystère de la charité de Jeanne d'Arc | Charles Peguy | 265,406 | 97% | set in paragraphs |
@@ -91,6 +90,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 221 texts
+## Done: 222 texts
 
 Full length, with page numbers.
