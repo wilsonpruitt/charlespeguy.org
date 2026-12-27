@@ -154,6 +154,8 @@ L'entrée de Millerand au ministère peut être diversement jugée par les milit
 
 [p. 17] *La Petite République* du samedi 15 reproduisait le manifeste suivant, communiqué à la presse dès la veille, jeudi (1):
 
+[footnote: (1) *La Petite République* datant du lendemain et non du jour où elle paraît.]
+
 *A la France ouvrière et socialiste*
 
 Citoyens,
@@ -163,8 +165,6 @@ En sortant du groupe dit d'Union socialiste de la Chambre, qui venait de fournir
 Il s'agissait d'en finir avec une politique prétendue socialiste, faite de compromissions et de déviations, que depuis trop longtemps on s'efforçait de substituer à la politique de classe, et par suite révolutionnaire, du prolétariat militant et du parti socialiste.
 
 La contradiction entre ces deux politiques devait infailliblement se manifester un jour ou l'autre. Et par l'entrée d'un socialiste dans un ministère Waldeck-Rousseau, la main dans la main du fusilleur de mai, elle s'est manifestée dans des conditions de gravité et de scandale telles qu'elle ne permettait plus aucun accord entre ceux qui avaient compromis l'honneur et les intérêts du socialisme et ceux qui ont charge de les défendre.
-
-[footnote: (1) *La Petite République* datant du lendemain et non du jour où elle paraît.]
 
 [p. 18] Le parti socialiste, parti de classe, ne saurait être ou devenir, sous peine de suicide, un parti ministériel. Il n'a pas à partager le pouvoir avec la bourgeoisie, dans les mains de laquelle l'État ne peut être qu'un instrument de conservation et d'oppression sociale. Sa mission est de le lui arracher pour en faire l'instrument de la libération et de la Révolution sociale.
 
@@ -594,13 +594,13 @@ Et me donnant la poignée de mains révolutionnaire il conclut en manière de fo
 
 [p. 74] *Discussion à la Chambre de la proposition de loi, adoptée par le Sénat, portant modification de la loi du 2 novembre 1892* (1) *sur le travail des enfants, des filles mineures et des femmes dans les établissements industriels.* (2)
 
-*Séance du mercredi 20 décembre*
-
-M. CHARLES FERRY, *président de la commission du travail.* — Nous avons, d'accord avec le Gouvernement, allégé considérablement notre projet; nous n'en conservons plus que le premier article, et le dernier, qui est relatif au travail des hommes, c'est-à-dire relatif à la modification du décret de 1848. (3) Nous demandons seulement — c'est mon devoir, messieurs, de vous en prévenir, parce que c'est le résultat des délibérations de la commission et du Gouvernement — nous ne vous demandons que deux choses: d'abord de réaliser l'unification à onze heures, et ensuite de [p. 75] décider que les repas auront lieu à la même heure, de façon à rendre impossible l'abus intolérable, qui règne depuis sept années, des relais et des équipes tournantes. *(Exclamations à droite)*
-
 [footnote: (1) *Loi du 2 novembre 1892. — Section première. — Article 3:* Les enfants de l'un et de l'autre sexe âgés de moins de seize ans ne peuvent être employés à un travail effectif de plus de dix heures par jour. Les jeunes ouvriers ou ouvrières de seize à dix-huit ans ne peuvent être employés à un travail effectif de plus de 60 heures par semaine, sans que le travail journalier puisse excéder onze heures. — Les filles au-dessus de dix-huit ans et les femmes ne peuvent être employées à un travail effectif de plus de onze heures par jour. — Les heures de travail ci-dessus indiquées seront coupées par un ou plusieurs repos dont la durée totale ne pourra être inférieure à une heure et pendant lesquels le travail sera interdit.]
 
 [footnote: (2) Ce compte rendu est fragmentaire.]
+
+*Séance du mercredi 20 décembre*
+
+M. CHARLES FERRY, *président de la commission du travail.* — Nous avons, d'accord avec le Gouvernement, allégé considérablement notre projet; nous n'en conservons plus que le premier article, et le dernier, qui est relatif au travail des hommes, c'est-à-dire relatif à la modification du décret de 1848. (3) Nous demandons seulement — c'est mon devoir, messieurs, de vous en prévenir, parce que c'est le résultat des délibérations de la commission et du Gouvernement — nous ne vous demandons que deux choses: d'abord de réaliser l'unification à onze heures, et ensuite de [p. 75] décider que les repas auront lieu à la même heure, de façon à rendre impossible l'abus intolérable, qui règne depuis sept années, des relais et des équipes tournantes. *(Exclamations à droite)*
 
 [footnote: (3) *Décret du 9 septembre 1848. — Article premier:* La journée de l'ouvrier dans les manufactures et usines ne pourra pas excéder douze heures de travail effectif.]
 
@@ -972,6 +972,8 @@ Cette proposition est éminemment dangereuse et aggrave le mal que l'on veut fai
 
 Remarquez que, si l'on ne proposait pas la disjonction, nous ne nous opposerions nullement à la discussion de la loi tout entière, car nous aurions tous un intérêt égal à la discuter avec ampleur, pour y introduire les améliorations désirables. Chacun de nous, à quelque doctrine qu'il appartienne, se trouverait dans les meilleures conditions pour en éliminer tous les éléments malfaisants. C'est dans ces conditions seules que nous pouvons accepter la discussion. Remarquez aussi que si vous acceptiez l'inscription à l'ordre du jour de la prochaine session de l'étude générale de la loi du 2 novembre, la promesse ministérielle serait tenue: à partir du 1<sup>er</sup> janvier, on appliquerait la loi de [p. 101] 1892; on retirerait pour le moment de l'ordre du jour les modifications qu'on veut y apporter. Si, au contraire, vous acceptez cette disjonction, qui est une proposition incompréhensible de la part d'un homme de progrès comme M. Dubief, (1) vous empêcherez l'application de la loi du 2 novembre 1892, et, en outre, vous voterez une mesure homicide pour l'enfant.
 
+[footnote: (1) Rapporteur de la commission. Le président venait de rappeler que cette commission ne présentait plus que deux textes: 1° celui qui modifie l'article 3 de la loi de 1892; 2° celui qui modifie l'article 1<sup>er</sup> du décret-loi des 9-14 septembre 1848.]
+
 Vous le voyez donc bien, la question se réduit à ceci: si vous acceptez la disjonction, vous commettez, de complicité avec la commission du travail, l'acte contre lequel je vous mets en garde; si vous acceptez, au contraire, de repousser la disjonction et d'inscrire à votre ordre du jour de la session prochaine la discussion générale de la loi du 2 novembre, vous permettrez l'application de cette loi, suivant la promesse ministérielle, à partir du 1<sup>er</sup> janvier. C'est la certitude de son application.
 
 Mais si vous n'admettez pas de mettre à votre ordre du jour la discussion de la totalité de la loi du 2 novembre, si vous votez la disjonction, immédiatement le ministère est dégagé de sa promesse; il n'exécute plus la loi, comme il l'avait promis par sa circulaire, à partir du 1<sup>er</sup> janvier 1900, et, d'un autre côté, non seulement la loi de 1892 est supprimée; mais vous décidez en même temps de donner pour étrennes aux enfants de la classe ouvrière la journée de onze heures au lieu de dix. Je ne crois pas que vous puissiez vous y résoudre. Vous repousserez, grâce au scrutin que je dépose sur le bureau, la proposition de disjonction qui vous est faite par la commission. *(Applaudissements à l'extrême gauche. — Bruit au centre)*
@@ -980,13 +982,11 @@ Mais si vous n'admettez pas de mettre à votre ordre du jour la discussion de la
 
 M. MILLERAND, *ministre du commerce, de l'industrie, des postes et des télégraphes.* — Messieurs, personne n'est plus [p. 102] convaincu que moi de la sincérité des bonnes intentions que M. Dron a manifestées à la tribune. (1) Je suis obligé pourtant de les décliner, et je demande à la Chambre la permission, en quelques mots que je m'efforcerai de rendre aussi rapides et aussi clairs que possible, d'expliquer pourquoi je dois l'inviter à maintenir le vote qu'à la majorité de 400 voix contre 107 elle a émis hier, à refuser, aujourd'hui comme hier, d'ajourner après le vote du budget la discussion du projet de loi qui lui est soumis, et pourquoi, en même temps, je la prie de voter la motion de disjonction qui lui est présentée par la commission. Pour la convaincre, il me semble que le seul moyen est de lui montrer qu'elle ne peut faire une œuvre utile et efficace qu'à la condition d'accepter cette procédure.
 
-[footnote: (1) Rapporteur de la commission. Le président venait de rappeler que cette commission ne présentait plus que deux textes: 1° celui qui modifie l'article 3 de la loi de 1892; 2° celui qui modifie l'article 1<sup>er</sup> du décret-loi des 9-14 septembre 1848.]
+[footnote: (1) Il y avait défendu sa proposition de résolution, ainsi conçue: *La Chambre, approuvant le Gouvernement d'avoir formellement exprimé son intention de faire appliquer intégralement la loi du 2 novembre 1892 mais, consciente de la nécessité qui s'impose de modifier un certain nombre de prescriptions de cette loi, invite M. le ministre du commerce à différer l'application stricte de l'article 3 jusqu'au 31 mars prochain et décide de mettre à son ordre du jour l'examen des propositions qui lui seront soumises par sa commission du travail immédiatement après le vote du budget de 1900.*]
 
 Je comprends très bien le regret qu'éprouve un homme comme M. Dron, qui a étudié de près la loi de 1892, qui en connaît toutes les imperfections, qui les a signalées dans un rapport remarquable, je comprends le regret qu'il éprouve à être obligé de laisser subsister dans cette loi tant d'imperfections et à devoir limiter l'effort réformateur de la Chambre à un point unique. Ce regret, je le partage. Mais, en vérité, comment pourrais-je, comment la Chambre pourrait-elle se rallier à la motion de M. Dron, qui, sous prétexte que la loi telle que la lui présente la commission ne réaliserait pas tous nos desiderata, vous demande quoi? de n'en réaliser aucun, de ne rien faire et de laisser la loi tout entière telle qu'elle est? *(Très bien! Très bien!)*
 
 Messieurs, je comprends autrement notre devoir. Je vous demande de réaliser tout de suite quelque chose, et ma seule démonstration, celle qui, je l'espère, emportera l'adhésion [p. 103] et le vote de tous ceux qui veulent opérer une réforme sérieuse, consistera à vous faire toucher du doigt la réforme que vous allez opérer. Car il est temps, en effet, de dissiper l'équivoque grossière derrière laquelle, depuis le début de cette discussion, on se dissimule pour attaquer le projet qui vous est soumis.
-
-[footnote: (1) Il y avait défendu sa proposition de résolution, ainsi conçue: *La Chambre, approuvant le Gouvernement d'avoir formellement exprimé son intention de faire appliquer intégralement la loi du 2 novembre 1892 mais, consciente de la nécessité qui s'impose de modifier un certain nombre de prescriptions de cette loi, invite M. le ministre du commerce à différer l'application stricte de l'article 3 jusqu'au 31 mars prochain et décide de mettre à son ordre du jour l'examen des propositions qui lui seront soumises par sa commission du travail immédiatement après le vote du budget de 1900.*]
 
 On nous dit, messieurs: « Mais lisez la loi de 1892, les enfants font des journées de dix heures. Et qu'est-ce que vous apportent le Gouvernement et la commission? Un projet qui décide que dorénavant ils feront onze heures; c'est un crime social qu'on vous demande de voter. » Voilà la thèse.
 
@@ -1300,6 +1300,8 @@ J'estime que cette loi n'est faite que contre les enfants et les mineurs, auxque
 
 ### LE DISCOURS DE M. LÉON BOURGEOIS (1)
 
+[footnote: (1) Prononcé au *Comité d'action pour les réformes républicaines,* le mercredi 10 janvier, sous la présidence de M. Mesureur. — Texte emprunté au *Temps* du lendemain.]
+
 [p. 120] Messieurs,
 
 Notre président et ami M. Mesureur vient de vous dire avec beaucoup de netteté et de précision, suivant sa coutume, la raison pour laquelle le comité directeur a cru nécessaire de réunir le comité d'action pour les réformes républicaines à la veille des élections sénatoriales. Il a bien voulu me comprendre au nombre de ceux qui seraient appelés à donner leur sentiment sur la situation actuelle, sur nos devoirs de demain, et je réponds très volontiers et très cordialement à son appel, en m'excusant seulement auprès de vous de mon état de santé, qui me fera vous demander votre indulgence et m'empêchera probablement de parler aussi complètement que je désirerais.
@@ -1307,8 +1309,6 @@ Notre président et ami M. Mesureur vient de vous dire avec beaucoup de netteté
 #### Le Péril
 
 Si nous remontons aux origines de ce comité d'action pour les réformes républicaines, nous pouvons résumer notre raison de vivre en deux mots: nous sommes nés, il y a quatre ans bientôt, du péril que M. Méline faisait courir à la République. *(Applaudissements)* Si l'on avait le droit, lorsqu'on ne s'occupe pas de ses intérêts [p. 121] personnels, mais des intérêts généraux du pays, de se donner la satisfaction d'avoir été bon prophète, et trop bon prophète, nous pourrions être terriblement satisfaits; car tout ce que nous avions annoncé, tout ce que nous avons dit, les uns et les autres, sur tous les points du territoire, s'est réalisé au delà de notre crainte. On a peu à peu ouvert l'administration à toutes les influences de droite, fortifié chez les électeurs cette pensée que la meilleure manière de servir le gouvernement de la République c'était d'y être rallié de la veille, c'est-à-dire prêt à s'en séparer le lendemain. *(Rires et applaudissements)* On a fait naître ce sentiment que les journaux et les hommes qui étaient hier le plus nettement hostiles au nom même de la République, étaient, par je ne sais quelle opération mystérieuse, par je ne sais quel baptême secret, devenus, du jour au lendemain, les vrais défenseurs et les vrais chefs de la République; on a accrédité cette pensée que les *Croix,* par exemple, étaient des journaux officieux du gouvernement. *(C'est vrai!)*
-
-[footnote: (1) Prononcé au *Comité d'action pour les réformes républicaines,* le mercredi 10 janvier, sous la présidence de M. Mesureur. — Texte emprunté au *Temps* du lendemain.]
 
 Quand on fausse aussi complètement les ressorts véritables de la politique d'un pays, il faut s'attendre à un trouble, à une hésitation, à une incertitude dans ces masses populaires qui aiment qu'on leur parle clair et qui, loyales elles-mêmes, ne soupçonnent pas toujours, du premier coup, la duplicité ou la perfidie de certaines déclarations solennelles. *(Applaudissements)*
 

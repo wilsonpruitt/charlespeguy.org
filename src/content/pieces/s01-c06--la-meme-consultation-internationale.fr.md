@@ -193,6 +193,8 @@ Solensass am Walchensee, août 1899
 
 Député au Reichstag. Écrivain remarquable. Dirige *le Journal du Peuple,* de Leipzig, (1) un grand quotidien. Dans ces derniers temps, il s'est fait remarquer en combattant les tendances d'une fraction du parti, dont Bernstein est le plus remarquable porte-parole.
 
+[footnote: (1) *Die Leipziger Volkszeitung.*]
+
 Chers citoyens,
 
 Voici ma réponse à votre première question:
@@ -202,8 +204,6 @@ Le parti qui représente le prolétariat conscient doit nécessairement se mêle
 Cette participation ne peut donner matière à aucun doute, quand il s'agit de la défense des libertés et des droits populaires.
 
 Aussi, crois-je l'attitude de Jaurès et de ses amis dans l'affaire Dreyfus absolument justifiée. Il s'agit dans cette affaire, en dernier ressort, d'un conflit entre la dictature du sabre s'appuyant sur des éléments monarchiques, cléricaux et féodaux d'un côté, et la démocratie de l'autre. De ceci il résulte que le peuple ouvrier a pour devoir suprême de grouper tous les éléments prolétariens sans distinction de parti pour former un bloc de résistance contre le danger [p. 57] réactionnaire. La seule considération qu'il y va d'une question vitale pour le développement politique et social du pays suffit pour désapprouver toutes les tentatives de scission et d'isolement qui forcément doivent servir la cause du sabre et du goupillon.
-
-[footnote: (1) *Die Leipziger Volkszeitung.*]
 
 Voilà pourquoi je désire sincèrement que le prolétariat français réalise son unité au Congrès prochain comme les social-démocrates allemands l'ont fait au Congrès de Gotha en 1875.
 

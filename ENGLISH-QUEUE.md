@@ -6,18 +6,10 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 75 texts, 12.8 million characters of French
+## 1. Missing or less than half there: 61 texts, 10.6 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | IV-6 | Inventaire des Cahiers | Charles Peguy | 80,792 | 13% | raw scan text: proof first |
-| ☐ | IV-9 | Almanach des cahiers pour l'an 1903 | Charles Peguy | 76,098 | 26% | raw scan text: proof first |
-| ☐ | IV-20 | Affaire Dreyfus. Reprise politique parlementaire | Charles Peguy | 196,483 | 10% | raw scan text: proof first |
-| ☐ | IV-21 | Edgar Quinet | Henry Michel | 123,378 | 17% | raw scan text: proof first |
-| ☐ | I-2 | Du second Provincial. Réponse provisoire. La préparation du congrès socialiste national | Charles Peguy | 243,820 | 18% | raw scan text: proof first |
-| ☐ | I-3 | Pour ou contre le socialisme. La préparation du congrès socialiste national | Charles Peguy | 240,014 | 33% | raw scan text: proof first |
-| ☐ | I-6 | La même consultation internationale | Charles Peguy | 57,033 | none | raw scan text: proof first |
-| ☐ | I-8 | Première annonce, deuxième annonce. La même Consultation internationale | Charles Peguy | 72,498 | 35% | raw scan text: proof first |
 | ☐ | I-9 | Entre deux trains | Charles Peguy | 64,534 | 29% | raw scan text: proof first |
 | ☐ | I-10 | Communications. Les Petits Teigneux | Charles Peguy | 68,444 | 21% | raw scan text: proof first |
 | ☐ | I-11 | Le Socialisme et les intellectuels | Charles Peguy | 51,855 | none | raw scan text: proof first |
@@ -38,7 +30,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | VII-4 | Cahiers de la Quinzaine | Charles Peguy | 24,644 | none | set in paragraphs |
 | ☐ | VII-15 | Les cahiers d'Arnold Scherer | Charles Peguy | 174,781 | 4%, ends in a summary | raw scan text: proof first |
 | ☐ | VIII-1 | Petit index alphabétique | Charles Peguy | 87,612 | 10% | raw scan text: proof first |
-| ☐ | I-7 | La lumière | Jerome Et Jean Tharaud | 21,514 | none | raw scan text: proof first |
 | ☐ | I-9 | Le Socialisme et les intellectuels | Paul Lafargue | 106,687 | 24% | raw scan text: proof first |
 | ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 45,358 | 24% | raw scan text: proof first |
 | ☐ | II-13 | Quelques mots sur Proudhon | Georges Sorel | 83,658 | 22% | raw scan text: proof first |
@@ -56,12 +47,9 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | V-7 | Notes sur la Hollande | Henri Michel | 120,102 | 35% | raw scan text: proof first |
 | ☐ | V-8 | Maximilien Robespierre | Karl Brunnemann | 303,465 | 7%, ends in a summary | raw scan text: proof first |
 | ☐ | V-11 | Le monde sans Dieu | Mangasarian | 236,766 | 6% | raw scan text: proof first |
-| ☐ | V-14 | Gaston Paris | Joseph Bedier | 150,582 | 4% | set in paragraphs |
-| ☐ | V-15 | Jean des Brebis | Emile Moselly | 277,216 | 7%, ends in a summary | raw scan text: proof first |
 | ☐ | V-18 | Prologue d'une Révolution | Louis Menard | 422,611 | 7% | raw scan text: proof first |
 | ☐ | VI-2 | L'égalité devant l'instruction | Alexis Bertrand | 245,384 | 5% | raw scan text: proof first |
 | ☐ | VI-10 | Yves Madec professeur de collège | Brenn | 402,363 | 1% | raw scan text: proof first |
-| ☐ | VI-11 | La tragédie d'Elektre et Oreste | Andre Suares | 179,737 | 3% | set in paragraphs |
 | ☐ | VI-12 | Spartacus | Urbain Gohier | 115,949 | 5% | raw scan text: proof first |
 | ☐ | VI-12 | Réponse de M. Chamain à Yves Madec | Anonymous | 10,339 | none | set in paragraphs |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
@@ -81,8 +69,6 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | IX-2 | Quarante-Huit | Robert Dreyfus | 264,702 | 1% | raw scan text: proof first |
 | ☐ | IX-5 | La représentation proportionnelle | Von Wendt | 112,658 | 2% | raw scan text: proof first |
 | ☐ | IX-8 | Der Professor ist die deutsche Nationalkrankheit | Gaston Raphael | 138,386 | 3% | raw scan text: proof first |
-| ☐ | IX-16 | Quand Panurge ressuscita | Pierre Mille | 246,072 | 14% | raw scan text: proof first |
-| ☐ | X-1 | L'enfant et la reine morte | Pierre Mille | 224,356 | 26% | raw scan text: proof first |
 | ☐ | XII-6 | Les Milliet. V. Jours heureux | Paul Milliet | 186,406 | none | raw scan text: proof first |
 | ☐ | XIV-7 | Depuis 1880, l'enseignement primaire | Naudy | 182,577 | 9% | raw scan text: proof first |
 
@@ -107,7 +93,7 @@ Some may be complete but terse; look before replacing.
 | ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 89,207 | 76% | raw scan text: proof first |
 | ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,261 | 81% | set in paragraphs |
 
-## 3. Full length, but never checked page by page: 100 texts, 14.2 million characters of French
+## 3. Full length, but never checked page by page: 99 texts, 14.2 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
@@ -156,7 +142,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XIV-10 | La tapisserie de Notre Dame | Charles Peguy | 41,641 | 98% | set in paragraphs |
 | ☐ | XV-4 | Eve | Charles Peguy | 368,213 | 103% | set in paragraphs |
 | ☐ | XV-8 | Note sur M. Bergson et la philosophie bergsonienne | Charles Peguy | 71,563 | 96% | set in paragraphs |
-| ☐ | I-8 | La lumière | Jerome Et Jean Tharaud | 27,153 | 148% | raw scan text: proof first |
 | ☐ | II-2 | Vers l'action | Rene Salome | 124,396 | 100% | raw scan text: proof first |
 | ☐ | II-3 | Le théâtre social | Jean Jaures | 31,290 | 105% | raw scan text: proof first |
 | ☐ | II-4 | Les Intellectuels devant le socialisme | Hubert Lagardelle | 75,190 | 86% | raw scan text: proof first |
@@ -214,6 +199,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 92 texts
+## Done: 107 texts
 
 Full length, with page numbers.

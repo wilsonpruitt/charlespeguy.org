@@ -9,12 +9,14 @@
     {
       "slug": "premiere-annonce-deuxieme-annonce-la-meme-consultation-internationale",
       "titleFr": "Première annonce, deuxième annonce. La même Consultation internationale",
+      "titleEn": "First Announcement, Second Announcement. The Same International Consultation",
       "author": "charles-peguy",
       "isAvertissement": false
     },
     {
       "slug": "la-lumiere",
       "titleFr": "La lumière",
+      "titleEn": "Light",
       "author": "jerome-et-jean-tharaud",
       "isAvertissement": false
     }
