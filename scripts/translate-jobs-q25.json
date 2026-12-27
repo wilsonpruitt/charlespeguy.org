@@ -1,0 +1,12 @@
+{
+  "run": "q25",
+  "jobs": [
+    { "piece": "s01-c09--entre-deux-trains", "mode": "fresh" },
+    { "piece": "s01-c09--le-socialisme-et-les-intellectuels", "mode": "fresh" },
+    { "piece": "s01-c09--la-lumiere", "mode": "fresh" },
+    { "piece": "s01-c10--communications-les-petits-teigneux", "mode": "fresh" },
+    { "piece": "s01-c10--socialisme-et-collectivisme", "mode": "fresh" },
+    { "piece": "s01-c11--reponse-breve-a-jaures", "mode": "fresh" },
+    { "piece": "s01-c11--le-socialisme-et-les-intellectuels", "mode": "fresh" }
+  ]
+}

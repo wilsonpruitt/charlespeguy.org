@@ -6,18 +6,19 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 9 texts, 2.3 million characters of French
+## 1. Missing or less than half there: 10 texts, 2.3 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | I-9 | Entre deux trains | Charles Peguy | 64,534 | 29% | raw scan text: proof first |
-| ☐ | I-10 | Communications. Les Petits Teigneux | Charles Peguy | 68,444 | 21% | raw scan text: proof first |
-| ☐ | I-11 | Le Socialisme et les intellectuels | Charles Peguy | 51,855 | none | raw scan text: proof first |
+| ☐ | I-9 | Entre deux trains | Charles Peguy | 74,259 | 25% | set in paragraphs |
+| ☐ | I-10 | Communications. Les Petits Teigneux | Charles Peguy | 78,050 | 18% | set in paragraphs |
+| ☐ | I-11 | Le Socialisme et les intellectuels | Charles Peguy | 59,588 | none | set in paragraphs |
 | ☐ | VI-1 | Texte sans commentaires. Catalogue analytique sommaire | Charles Peguy | 769,297 | 2% | set in paragraphs |
 | ☐ | VII-1 | Petit index alphabétique | Charles Peguy | 78,336 | 17% | raw scan text: proof first |
 | ☐ | VIII-1 | Petit index alphabétique | Charles Peguy | 87,612 | 10% | raw scan text: proof first |
-| ☐ | I-9 | Le Socialisme et les intellectuels | Paul Lafargue | 106,687 | 24% | raw scan text: proof first |
-| ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 45,358 | 24% | raw scan text: proof first |
+| ☐ | I-9 | Le Socialisme et les intellectuels | Paul Lafargue | 89,907 | 29% | set in paragraphs |
+| ☐ | I-9 | La lumière | Jerome Et Jean Tharaud | 29,449 | none | set in paragraphs |
+| ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 50,490 | 22% | set in paragraphs |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
 
 ## 2. Between half and 85 %: 5 texts, 0.3 million characters of French
@@ -39,7 +40,7 @@ These need page numbers put into the English and a read against the French, not 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
 | ☐ | I-4 | De la grippe | Charles Peguy | 30,006 | 97% | set in paragraphs |
-| ☐ | I-11 | Réponse brève à Jaurès | Charles Peguy | 88,409 | 98% | raw scan text: proof first |
+| ☐ | I-11 | Réponse brève à Jaurès | Charles Peguy | 96,401 | 89% | set in paragraphs |
 | ☐ | II-9 | Procès-verbaux | Charles Peguy | 19,605 | 98% | raw scan text: proof first |
 | ☐ | II-14 | Expulsion de Nicolas Paouli | Charles Peguy | 15,555 | 106% | raw scan text: proof first |
 | ☐ | II-15 | Mémoires et dossiers pour les libertés du personnel enseignant en France | Charles Peguy | 100,574 | 123% | raw scan text: proof first |

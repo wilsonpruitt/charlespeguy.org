@@ -341,8 +341,8 @@ Suresnes. — Imprimerie G.-A. RICHARD & Compagnie, 9, rue du Pont. — 2411
 
 *Nous publions vraiment notre état de situation: nous avons tiré le huitième cahier à 800 exemplaires; outre 191 exemplaires d'abonnements annuels gratuits et 29 exemplaires d'abonnements annuels gratuits payés d'ailleurs,*
 
-*nous l'avons envoyé à 165 abonnés ferme,* 
-*à 201 abonnés éventuels;* 
+*nous l'avons envoyé à 165 abonnés ferme,*  
+*à 201 abonnés éventuels;*  
 *et nous avons fait 51 services, dont 6 aux imprimeurs.*
 
 *Demander à la Société nouvelle de librairie et d'édition, 17, rue Cujas, Paris, le premier roman de Jérôme et Jean Tharaud: le Coltineur débile, un beau volume in-18 jésus de 116 pages, pour un franc.*
