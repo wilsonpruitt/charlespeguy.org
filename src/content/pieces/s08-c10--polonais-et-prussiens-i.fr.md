@@ -691,6 +691,8 @@ Si nous admettons ce principe, il est évident que le programme politique des Po
 
 [p. 85] La *Gazeta Grudzionska* (1), se plaignant de ce que la *Germania* appelle les Polonais des « Prussiens de langue polonaise », ajoute: « Nous sommes tout au plus des sujets du roi de Prusse, mais nous ne sommes pas des Prussiens. »
 
+[footnote: (1) 1897, numéro 119.]
+
 Les Prussiens, il faut les éviter comme une infection, comme une peste.
 
 Un autre journal dit: « Personne ne peut nous défendre de croire à une future Pologne indépendante. » (2)
@@ -716,8 +718,6 @@ La politique du mensonge nous cause un dommage incalculable. Le Wallenrodisme, (
 Le manque de franchise, avec lequel nous essayons de nous persuader à nous-mêmes et aux autres que nous ne cherchons pas à réaliser notre idéal polonais, mais que nous ne voulons que défendre notre langue maternelle, se retourne contre nous. (7)
 
 [footnote: (7) Id., 10 juillet 1900.]
-
-(1) 1897, numéro 119.
 
 [p. 86] Sur nos drapeaux, nous avons tous écrit le même mot d'ordre: Une Pologne libre et indépendante. (1)
 
