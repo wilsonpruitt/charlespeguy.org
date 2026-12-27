@@ -9,6 +9,7 @@
     {
       "slug": "notes-sur-la-hollande",
       "titleFr": "Notes sur la Hollande et sur l'intimité",
+      "titleEn": "Notes on Holland and on Intimacy",
       "author": "henri-michel",
       "isAvertissement": false
     },
@@ -22,12 +23,14 @@
     {
       "slug": "la-greve-d-armentieres",
       "titleFr": "La grève d'Armentières",
+      "titleEn": "The Armentières Strike",
       "author": "anonymous",
       "isAvertissement": false
     },
     {
       "slug": "cahiers-de-la-quinzaine",
       "titleFr": "Cahiers de la Quinzaine",
+      "titleEn": "Cahiers de la Quinzaine",
       "author": "charles-peguy",
       "isAvertissement": false
     }
