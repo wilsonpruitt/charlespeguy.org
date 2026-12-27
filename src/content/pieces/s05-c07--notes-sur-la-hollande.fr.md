@@ -15,7 +15,7 @@ translationNotes: "French corrected in full against the page images; the opening
 
 *Nous publierons dans un cahier de la cinquième série le relevé sommaire des courriers publiés dans la quatrième série de nos cahiers.*
 
-[p. 4] *Nos abonnés ne confondront pas avec notre collaborateur M. Henry Michel, qui fait en Sorbonne le cours d'*histoire des doctrines politiques, *et dont nous avons reproduit une leçon d'ouverture,* Edgar Quinet, *en tête de notre cahier* Edgar Quinet, *vingt-et-unième cahier, premier cahier supplémentaire de la quatrième série, — notre nouveau collaborateur M. Henri Michel, conservateur de la bibliothèque d'Amiens*
+[p. 4] *Nos abonnés ne confondront pas avec notre collaborateur M. Henry Michel, qui fait en Sorbonne le cours* d'histoire des doctrines politiques, *et dont nous avons reproduit une leçon d'ouverture,* Edgar Quinet, *en tête de notre cahier* Edgar Quinet, *vingt-et-unième cahier, premier cahier supplémentaire de la quatrième série, — notre nouveau collaborateur M. Henri Michel, conservateur de la bibliothèque d'Amiens*
 
 HENRI MICHEL
 
