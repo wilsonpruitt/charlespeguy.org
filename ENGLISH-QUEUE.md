@@ -38,17 +38,17 @@ These need page numbers put into the English and a read against the French, not 
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | IV-3 | De Jean Coste | Charles Peguy | 113,008 | 96% | set in paragraphs |
-| ☐ | IV-7 | Villon, Tolstoi, Tharaud, Gillet. Cahier de Noël | Charles Peguy | 69,487 | 98% | raw scan text: proof first |
-| ☐ | IV-8 | Monsieur Matou | Rene Salome | 92,848 | 97% | raw scan text: proof first |
-| ☐ | IV-14 | Le temps viendra, trois actes | Romain Rolland | 128,297 | 92% | raw scan text: proof first |
-| ☐ | IV-16 | Les Vaincus. Joseph d'Arimathée | Gabriel Trarieux | 91,836 | 92% | raw scan text: proof first |
-| ☐ | IV-17 | Affaire Dreyfus. Débats parlementaires | Charles Peguy | 356,349 | 109% | raw scan text: proof first |
+| ☐ | IV-3 | De Jean Coste | Charles Peguy | 117,052 | 93% | set in paragraphs |
+| ☐ | IV-7 | Villon, Tolstoi, Tharaud, Gillet. Cahier de Noël | Charles Peguy | 70,744 | 96% | set in paragraphs |
+| ☐ | IV-8 | Monsieur Matou | Rene Salome | 94,251 | 96% | set in paragraphs |
+| ☐ | IV-14 | Le temps viendra, trois actes | Romain Rolland | 127,048 | 93% | set in paragraphs |
+| ☐ | IV-16 | Les Vaincus. Joseph d'Arimathée | Gabriel Trarieux | 94,584 | 89% | set in paragraphs |
+| ☐ | IV-17 | Affaire Dreyfus. Débats parlementaires | Charles Peguy | 395,723 | 98% | set in paragraphs |
 | ☐ | I-4 | De la grippe | Charles Peguy | 30,006 | 97% | set in paragraphs |
-| ☐ | I-5 | La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand | Charles Peguy | 142,789 | 97% | set in paragraphs |
-| ☐ | I-6 | De la grippe | Charles Peguy | 70,511 | 110% | raw scan text: proof first |
+| ☐ | I-5 | La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand | Charles Peguy | 142,724 | 97% | set in paragraphs |
+| ☐ | I-6 | De la grippe | Charles Peguy | 70,822 | 109% | set in paragraphs |
 | ☐ | I-11 | Réponse brève à Jaurès | Charles Peguy | 88,409 | 98% | raw scan text: proof first |
-| ☐ | I-12 | Nouvelles communications | Charles Peguy | 90,302 | 94% | raw scan text: proof first |
+| ☐ | I-12 | Nouvelles communications | Charles Peguy | 87,407 | 97% | set in paragraphs |
 | ☐ | II-9 | Procès-verbaux | Charles Peguy | 19,605 | 98% | raw scan text: proof first |
 | ☐ | II-14 | Expulsion de Nicolas Paouli | Charles Peguy | 15,555 | 106% | raw scan text: proof first |
 | ☐ | II-15 | Mémoires et dossiers pour les libertés du personnel enseignant en France | Charles Peguy | 100,574 | 123% | raw scan text: proof first |
@@ -61,7 +61,7 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | X-13 | A nos amis, à nos abonnés | Charles Peguy | 110,182 | 97% | raw scan text: proof first |
 | ☐ | XI-6 | Le mystère de la charité de Jeanne d'Arc | Charles Peguy | 265,406 | 97% | set in paragraphs |
 | ☐ | XI-12 | Notre jeunesse. Les Milliet | Charles Peguy | 345,449 | 97%, ends in a summary | raw scan text: proof first |
-| ☐ | XII-1 | Victor-Marie, comte Hugo | Charles Peguy | 397,700 | 99% | set in paragraphs |
+| ☐ | XII-1 | Victor-Marie, comte Hugo | Charles Peguy | 397,703 | 99% | set in paragraphs |
 | ☐ | XIII-2 | Un nouveau théologien, M. Fernand Laudet | Charles Peguy | 443,580 | 97% | set in paragraphs |
 | ☐ | XIII-4 | Le porche du mystère de la deuxième vertu | Charles Peguy | 218,032 | 96% | set in paragraphs |
 | ☐ | XIII-12 | Le mystère des saints Innocents | Charles Peguy | 231,179 | 97% | set in paragraphs |
@@ -100,7 +100,7 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | IX-14 | Jean-Christophe in Paris. I. The Fair on the Square. 2 | Romain Rolland | 211,588 | 97% | set in paragraphs |
 | ☐ | IX-15 | Jean-Christophe à Paris. Antoinette | Romain Rolland | 217,801 | 97% | set in paragraphs |
 | ☐ | X-8 | Mes cahiers rouges. V | Maxime Vuillaume | 136,469 | 87% | raw scan text: proof first |
-| ☐ | X-9 | Dans la maison. 1 | Romain Rolland | 138,999 | 93% | set in paragraphs |
+| ☐ | X-9 | Dans la maison. 1 | Romain Rolland | 138,998 | 93% | set in paragraphs |
 | ☐ | X-10 | Jean-Christophe à Paris. II. Dans la maison. 2 | Romain Rolland | 212,495 | 97% | set in paragraphs |
 | ☐ | XI-1 | Visite à Pascal | Andre Suares | 78,617 | 98% | set in paragraphs |
 | ☐ | XI-4 | La carte au liseré vert | Georges Delahache | 343,920 | 102% | raw scan text: proof first |
@@ -119,7 +119,7 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XIII-8 | Dostoïevski | Andre Suares | 122,339 | 101% | set in paragraphs |
 | ☐ | XIV-1 | De Napoléon | Andre Suares | 35,328 | 99% | set in paragraphs |
 | ☐ | XIV-2 | Jean-Christophe. La nouvelle journée. 1 | Romain Rolland | 201,756 | 98% | set in paragraphs |
-| ☐ | XIV-3 | Jean-Christophe. La nouvelle journée. 2 | Romain Rolland | 141,988 | 98% | set in paragraphs |
+| ☐ | XIV-3 | Jean-Christophe. La nouvelle journée. 2 | Romain Rolland | 141,987 | 98% | set in paragraphs |
 | ☐ | XIV-4 | L'ordination. II — La chute | Julien Benda | 66,648 | 92% | set in paragraphs |
 | ☐ | XV-1 | Ecoute Israël | Edmond Fleg | 55,295 | 100% | set in paragraphs |
 | ☐ | XV-2 | Une philosophie pathétique | Julien Benda | 167,535 | 100% | raw scan text: proof first |

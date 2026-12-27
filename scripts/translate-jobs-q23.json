@@ -1,0 +1,41 @@
+{
+ "run": "q23",
+ "jobs": [
+  {
+   "piece": "s01-c05--la-consultation-internationale-ouverte-a-la-petite-republique-sur-l-affaire-dreyfus-et-le-cas-millerand",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s01-c06--de-la-grippe",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s01-c12--nouvelles-communications",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s04-c03--de-jean-coste",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s04-c07--villon-tolstoi-tharaud-gillet-cahier-de-noel",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s04-c08--monsieur-matou",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s04-c14--le-temps-viendra-trois-actes",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s04-c16--les-vaincus-joseph-d-arimathee",
+   "mode": "fresh"
+  },
+  {
+   "piece": "s04-c17--affaire-dreyfus-debats-parlementaires",
+   "mode": "fresh"
+  }
+ ]
+}
