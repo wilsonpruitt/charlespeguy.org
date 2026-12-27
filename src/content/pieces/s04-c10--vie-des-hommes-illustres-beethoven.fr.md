@@ -139,7 +139,7 @@ Quelle raison mystérieuse empêcha le bonheur de ces deux êtres qui s’aimaie
 
 Il écrit dans ses notes : « Soumission, soumission profonde à ton destin : tu ne peux plus exister pour toi, mais seulement pour les autres ; pour toi, il n’y a plus de bonheur qu’en ton art. O Dieu, donne-moi la force de me vaincre ! »
 
-\* \*
+* * *
 
 Il est donc abandonné par l’amour. En 1810, il se retrouve seul ; mais la gloire est venue, et le sentiment de sa puissance. Il est dans la force de l’âge. Il se livre à son humeur violente et sauvage, sans plus se soucier de rien, sans égards au monde, aux conventions, aux jugements des autres. Qu’a-t-il à craindre ou à ménager ?
 
@@ -179,7 +179,7 @@ Il s’était enflammé pour la guerre d’indépendance. En 1813, il écrivit u
 
 [p. 35] chœur guerrier : *Renaissance de l’Allemagne (Germania Wiedergeburt).* Le 29 novembre 1814, il dirigea, devant un public de rois, une cantate patriotique : *Le glorieux moment (Der glorreiche Augenblick),* et il composa pour la prise de Paris, en 1815, un chœur : *Tout est consommé ! (Es ist vollbracht !)* Ces œuvres de circonstance firent plus pour sa réputation que tout le reste de sa musique. La gravure de Blasius Hoefel, d’après un dessin du Français Letronne, et le masque farouche, moulé sur son visage par Franz Klein en 1812, donnent l’image vivante de Beethoven au temps du Congrès de Vienne. (1) Le trait dominant de cette face de lion, aux mâchoires serrées, aux plis colères et douloureux, est la volonté, — une volonté napoléonienne. On reconnaît l’homme qui disait de Napoléon, après Iéna : « Quel malheur que je ne me connaisse pas à la guerre comme à la musique ! je le battrais ! » — Mais son royaume n’était pas de ce monde. « Mon empire est dans l’air, » comme il l’écrit à François de Brunswick. *(Mein Reich ist in der Luft.)* (2)
 
-\* \*
+* * *
 
 A cette heure de gloire succède la période la plus triste et la plus misérable.
 
@@ -255,7 +255,7 @@ Mais le pardon vient aussitôt :
 
 Par un triste phénomène, plus fréquent qu’on ne croit, la grandeur morale de son oncle, au lieu de lui faire du bien, lui faisait du mal, l’exaspérait, le poussait à la révolte, comme il le dit, dans ce terrible mot, où se montre à vif cette âme misérable : « Je suis devenu plus mauvais, parce que mon oncle voulait que je fusse meilleur. » Il en arriva, dans l’été de 1826, à se tirer un coup de pistolet dans la tête. Il n’en mourut pas ; mais c’est Beethoven qui faillit en mourir, et qui ne se remit jamais de cette émotion affreuse. (1) Charles guérit : il vécut jusqu’à la fin pour faire souffrir son oncle, à la mort duquel il ne fut pas tout à fait étranger, et auprès duquel il ne fut pas à l’heure de la mort. — « Dieu ne m’a jamais abandonné », écrivait Beethoven à son neveu, quelques années avant. « Il se trouvera quelqu’un pour me fermer les yeux. » — Ce ne devait pas être celui qu’il appelait « son fils ».
 
-\* \* \*
+* * *
 
 C’est du fond de cet abîme de tristesse que Beethoven entreprit de célébrer la Joie.
 
@@ -299,7 +299,7 @@ Beethoven fut profondément ému par ces paroles Il resta. Le 7 mai 1824, eut li
 
 [p. 48] dut mettre fin aux manifestations. La symphonie souleva un enthousiasme frénétique. Beaucoup pleuraient. Beethoven s’évanouit d’émotion après le concert ; on le porta chez Schindler ; il y resta assoupi, tout habillé, sans manger ni boire, toute la nuit et le matin suivant. Le triomphe fut passager, et le résultat pratique en fut nul pour Beethoven. Le concert ne lui rapporta rien. La gêne matérielle de sa vie n’en fut point changée. Il se retrouva pauvre, malade, solitaire, — mais vainqueur : (1) — vainqueur de la médiocrité des hommes — vainqueur de son propre destin, vainqueur de sa souffrance. — « Sacrifice, sacrifie toujours les niaiseries de la vie à ton art ! Dieu par dessus tout ! » *(O Gott ueber alles !)*
 
-\* \* \*
+* * *
 
 Il s’est donc emparé de l’objet de toute sa vie. Il a saisi la Joie. — Saura-t-il rester à ce sommet de l’âme, qui domine les tempêtes ? — Certes, il dut retomber bien des jours dans les anciennes angoisses. Certes, ses derniers quatuors sont pleins d’ombres étranges. Pourtant il semble que la victoire de la *Neuvième Symphonie* ait laissé en lui sa glorieuse marque. Les projets qu’il
 
@@ -341,7 +341,7 @@ Il mourut pendant un orage, — une tempête de neige, — dans un éclat de ton
 (1) Le jeune musicien Anselm Huettenbrenner.
 « Dieu soit loué ! », écrit Breuning. « Remercions-le de l’avoir mis à ce long et douloureux martyre. »
 
-\* \*
+* * *
 
 Cher Beethoven ! Assez d’autres ont loué sa grandeur artistique. Mais il est bien davantage que le premier des musiciens. Il est la force la plus héroïque de l’art moderne. Il est le plus grand et le meilleur ami de ceux qui souffrent et qui luttent. Quand nous sommes attristés par les misères du monde, il est celui qui vient auprès de nous, comme il venait s’asseoir au piano d’une mère en deuil, et, sans une parole, consolait sa peine au chant de sa plainte résignée. Et quand la fatigue nous prend de l’éternel combat inutilement livré contre la médiocrité des vices et des vertus, c’est un bien indicible de se retremper dans cet océan de volonté et de foi. Il se dégage de lui une contagion de vaillance, un bonheur de la lutte, (2) l’ivresse d’une conscience [p. 53] qui sent en elle un Dieu. Il semble que dans sa communion de tous les instants avec la nature, (1) il ait fini par s’en assimiler les énergies profondes. Grillparzer, qui admirait Beethoven avec une sorte de crainte, dit de lui : « Il alla jusqu’au point redoutable, où l’art se fond avec les éléments sauvages et capricieux. » Schumann écrit de même de la *Symphonie en ut mineur :* « Si souvent qu’on l’entende, elle exerce sur nous une puissance invariable, comme ces phénomènes de la nature, qui, si fréquemment qu’ils se reproduisent, nous remplissent toujours de crainte et d’étonnement. » Et Schindler, son confident : « Il s’empara de l’esprit de la nature. » — Cela est vrai : Beethoven est une force de la nature ; et c’est un spectacle d’une grandeur homérique, que ce combat d’une puissance élémentaire contre le reste de la nature.
 

@@ -140,7 +140,7 @@ What mysterious reason prevented the happiness of these two beings who loved eac
 
 He writes in his notes: "Submission, profound submission to your destiny: you can no longer exist for yourself, but only for others; for you, there is no longer any happiness but in your art. O God, give me the strength to conquer myself!"
 
-\* \*
+* * *
 
 He is thus abandoned by love. In 1810, he finds himself alone again; but glory has come, and the sense of his power. He is in the prime of life. He gives himself up to his violent and savage humor, no longer caring about anything, without regard for the world, for conventions, for the judgments of others. What has he to fear or to spare? [p. 31] No more love and no more ambition. His strength, that is what remains to him, the joy of his strength, and the need to use it, almost to abuse it. "Strength, that is the morality of men who distinguish themselves from the common run of men." He has fallen back into neglect of his dress; and his freedom of manners has become much bolder than in former days. He knows that he has the right to say everything, even to the greatest. "I recognize no other sign of superiority than goodness," he writes on July 17, 1812. Bettina Brentano, who saw him then, says that "no emperor, no king had such a consciousness of his strength." She was fascinated by his power: "When I saw him for the first time," she writes to Goethe, "the entire universe disappeared for me. Beethoven made me forget the world, and yourself, O Goethe… I do not think I am mistaken in asserting that this man is very far in advance of modern civilization." Goethe sought to know Beethoven. They met at the baths of Bohemia, at Toeplitz, in 1812, and got on rather badly. Beethoven passionately admired the genius of Goethe; (1) but his character was too free and too violent to accommodate itself to that [p. 32] of Goethe, and not to wound him. He has himself recounted a walk that they took together, in which the proud republican that he was gave a lesson in dignity to the aulic councilor of the Grand Duke of Weimar, who did not forgive him for it.
 
@@ -172,7 +172,7 @@ He had been fired with enthusiasm for the war of independence. In 1813, he wrote
 
 [footnote: (2) "I tell you nothing of our monarchs and of their monarchies," he writes to Kauka during the Congress of Vienna. "For me, the empire of the spirit is the dearest of all: it is the first of all temporal and spiritual kingdoms." *(Mir ist das geistige Reich das Liebste, und der Oberste aller geistlichen und weltlichen Monarchien.)*]
 
-\* \*
+* * *
 
 To this hour of glory succeeds the saddest and most wretched period.
 
@@ -292,7 +292,7 @@ He died during a storm, — a snowstorm, — in a clap of thunder. A stranger's 
 
 [footnote: (1) The young musician Anselm Huettenbrenner. "God be praised!" writes Breuning. "Let us thank him for having put an end to this long and painful martyrdom."]
 
-\* \*
+* * *
 
 Dear Beethoven! Enough others have praised his artistic greatness. But he is far more than the first of musicians. He is the most heroic force in modern art. He is the greatest and the best friend of those who suffer and who struggle. When we are saddened by the miseries of the world, he is the one who comes to us, as he used to come and sit at the piano of a mother in mourning, and, without a word, consoled her grief with the song of his resigned lament. And when weariness takes us from the eternal combat uselessly waged against the mediocrity of vices and of virtues, it is an unspeakable good to steep oneself again in this ocean of will and of faith. There comes forth from him a contagion of valor, a happiness in the struggle, (2) the intoxication of a conscience [p. 53] that feels within itself a God. It seems that in his communion of every instant with nature, (1) he had ended by assimilating its deep energies. Grillparzer, who admired Beethoven with a kind of fear, says of him: "He went as far as the fearsome point where art merges with the wild and capricious elements." Schumann writes likewise of the *Symphonie en ut mineur:* "However often one hears it, it exercises upon us an invariable power, like those phenomena of nature which, however frequently they recur, fill us always with fear and astonishment." And Schindler, his confidant: "He took possession of the spirit of nature." — That is true: Beethoven is a force of nature; and it is a spectacle of Homeric grandeur, this combat of an elemental power against the rest of nature.
 
