@@ -1703,7 +1703,7 @@ Il y aurait tant à dire sur cette maxime. Mais il faut arrêter ces notes. Ce n
 
 Il a raison et on est avec lui. Mais plus au fond, au deuxième degré, de profondeur, courent déjà, sous ces mots de *différentes*, d'*autres*, cette inquiétude, ce souci, cette préoccupation de différenciation.
 
-*C’étoit à peu près de cette manière que les Persans étoient anciennement considérés des Athéniens. Aussi le poëte Eschyle ne fit point de difficulté d’introduire dans une tragédie la mère de Xerxès, qui étoit peut[p. 209] *être encore vivante, et de faire représenter sur le théâtre d’Athènes la désolation de la cour de Perse après la déroute de ce prince.
+*C’étoit à peu près de cette manière que les Persans étoient anciennement considérés des Athéniens. Aussi le poëte Eschyle ne fit point de difficulté d’introduire dans une tragédie la mère de Xerxès, qui étoit peut-être* [p. 209] *encore vivante, et de faire représenter sur le théâtre d’Athènes la désolation de la cour de Perse après la déroute de ce prince.*
 
 On voit de reste combien il y auroit à dire sur ce rapprochement généralement mal fondé de la tragédie française avec la tragédie grecque.
 

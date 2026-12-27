@@ -278,7 +278,7 @@ C'était la première fois que paraissait publiquement la pensée d'un attentat 
 
 [footnote: (3) *Revue encyclopédique.*]
 
-L'audition des témoins n'aurait pas offert grand intérêt si Drouineau, celui-là même qui avait hautement protesté contre le toast, n'avait refusé de prêter serment et ne s'était fait infliger une amende. Il fut bien établi que Galois n'était pas, comme il l'avait écrit à Chevalier, privé de raison par les fumées du[p. 62] vin; il n'y avait eu qu'une seule bouteille de vin devant chaque convive, et la plupart n'avaient pas été vidées; de liqueur Galois n'en avait pas bu, par la bonne raison qu'on n'en avait pas servi. Quant au « *s'il trahit* », tous ses voisins de table déclarèrent qu'ils l'avaient entendu.
+L'audition des témoins n'aurait pas offert grand intérêt si Drouineau, celui-là même qui avait hautement protesté contre le toast, n'avait refusé de prêter serment et ne s'était fait infliger une amende. Il fut bien établi que Galois n'était pas, comme il l'avait écrit à Chevalier, privé de raison par les fumées du [p. 62] vin; il n'y avait eu qu'une seule bouteille de vin devant chaque convive, et la plupart n'avaient pas été vidées; de liqueur Galois n'en avait pas bu, par la bonne raison qu'on n'en avait pas servi. Quant au « *s'il trahit* », tous ses voisins de table déclarèrent qu'ils l'avaient entendu.
 
 Le réquisitoire de l'avocat général porta surtout sur deux points: il voulut prouver que les *Vendanges de Bourgogne* étaient bien un lieu public; il contesta que Galois eût mis aucune restriction à sa menace, en faisant remarquer que, pendant la première partie de l'instruction, l'accusé n'en avait pas parlé.
 
