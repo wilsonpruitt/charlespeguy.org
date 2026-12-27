@@ -28,7 +28,7 @@ These need page numbers put into the English and a read against the French, not 
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | II-16 | Congrès socialiste international Paris 1900 | Charles Peguy | 362,655 | 96% | raw scan text: proof first |
+| ☐ | II-16 | Congrès socialiste international Paris 1900 | Charles Peguy | 367,095 | 95% | set in paragraphs |
 | ☐ | VII-7 | Les suppliants parallèles | Charles Peguy | 148,763 | 97% | set in paragraphs |
 | ☐ | XI-6 | Le mystère de la charité de Jeanne d'Arc | Charles Peguy | 265,406 | 97% | set in paragraphs |
 | ☐ | XII-1 | Victor-Marie, comte Hugo | Charles Peguy | 397,703 | 99% | set in paragraphs |
