@@ -10,7 +10,7 @@ wordCount: 6476
 
 ## The House Toward the Lake
 
-*Joseph Melon*
+*Joseph Mélon*
 
 The long years, the long months, oh the long weeks!  
 How the happy days are distant barks  

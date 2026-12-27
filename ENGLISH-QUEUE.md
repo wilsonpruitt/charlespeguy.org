@@ -21,9 +21,9 @@ Some may be complete but terse; look before replacing.
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
-| ☐ | IX-6 | Un épisode | Daniel Halevy | 77,228 | 68% | raw scan text: proof first |
-| ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 89,207 | 76% | raw scan text: proof first |
-| ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,261 | 81% | set in paragraphs |
+| ☐ | IX-6 | Un épisode | Daniel Halevy | 76,406 | 69% | set in paragraphs |
+| ☐ | IX-9 | Alexandre Weill, ou le prophète du Faubourg Saint-Honoré | Robert Dreyfus | 86,923 | 78% | set in paragraphs |
+| ☐ | XI-11 | La maison vers le lac | Joseph Melon | 46,250 | 81% | set in paragraphs |
 
 ## 3. Full length, but never checked page by page: 65 texts, 11.4 million characters of French
 

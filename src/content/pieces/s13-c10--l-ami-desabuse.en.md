@@ -12,7 +12,7 @@ translationNotes: "Translated from the French read against the scan; complete (p
 
 ## The Disillusioned Friend
 
-*Joseph Melon*
+*Joseph Mélon*
 
 ### The Provincial Hospital
 
