@@ -30,6 +30,11 @@ const nextP = idx >= 0 && idx < cahierPieces.length - 1 ? cahierPieces[idx + 1] 
 
 // Check if the other-language version exists.
 const allPieces = await getCollection('pieces');
+// A neighboring piece may exist in one language only: link to the language that exists.
+const langFor = (slug: string) => {
+  const langs = allPieces.filter(p => p.data.cahier.id === d.cahier.id && p.data.pieceSlug === slug).map(p => p.data.lang);
+  return langs.includes(d.lang) ? d.lang : langs[0] ?? d.lang;
+};
 const otherLangExists = allPieces.some(p =>
   p.data.cahier.id === d.cahier.id &&
   p.data.pieceSlug === d.pieceSlug &&
@@ -82,13 +87,13 @@ const otherLangLabel = isFr ? 'Read in English' : 'Lire en français';
     <footer class="piece-foot">
       <nav class="piece-nav">
         {prevP ? (
-          <a href={`/cahiers/${d.cahier.id}/${prevP.slug}/${d.lang}`} class="nav-prev">
+          <a href={`/cahiers/${d.cahier.id}/${prevP.slug}/${langFor(prevP.slug)}`} class="nav-prev">
             ← <span class="nav-title">{prevP.titleFr}</span>
           </a>
         ) : <span />}
         <a href={`/cahiers/${d.cahier.id}`} class="nav-up">Back to cahier</a>
         {nextP ? (
-          <a href={`/cahiers/${d.cahier.id}/${nextP.slug}/${d.lang}`} class="nav-next">
+          <a href={`/cahiers/${d.cahier.id}/${nextP.slug}/${langFor(nextP.slug)}`} class="nav-next">
             <span class="nav-title">{nextP.titleFr}</span> →
           </a>
         ) : <span />}
