@@ -649,13 +649,13 @@ Mon Dieu, tu sais, je n'en fais pas métier. Et, bien que je connaisse, ô Pégu
 
 J'y ai trouvé — c'est à n'y rien comprendre — que j'avais une seule fois parlé de Zévaès, (1) à propos du discours qu'il prononça lors de l'interpellation Pastre. Tu le regrettes. Pourquoi? Je l'ignore. Mais sans doute tu as tes raisons. Considère seulement, ce qui m'est une excuse, qu'il avait fait de notre internationalisme une vibrante apologie, et que, si elle est de lui, ce n'est vraiment pas de ma faute. Je rendrai compte avec joie, je t'assure, des discours de Jourde ou de Krauss, sitôt qu'ils en feront autant.
 
-J'y ai trouvé aussi le passage que tu incrimines sur les deux groupes de nos élus. (2) J'écrivais que « l'un, le groupe socialiste révolutionnaire, maintient intacte son unité et efficace son activité », et que l'autre, le groupe socialiste parlementaire, « manifestement inspiré par le plus détestable esprit de compromissions politiciennes... a une attitude flottante et une activité peu socialiste ».
-
-Ce sont là constatations de faits, appuyées sur des exemples nombreux. Les mots que tu me prêtes, au contraire, « monceau de courages — ramassis de lâches », sont des [p. 37] épithètes vides de sens, d'une polémique assez analogue à celle de *l'Intransigeant.*
-
 [footnote: (1) N° 78, 8/2, page 261.]
 
+J'y ai trouvé aussi le passage que tu incrimines sur les deux groupes de nos élus. (2) J'écrivais que « l'un, le groupe socialiste révolutionnaire, maintient intacte son unité et efficace son activité », et que l'autre, le groupe socialiste parlementaire, « manifestement inspiré par le plus détestable esprit de compromissions politiciennes... a une attitude flottante et une activité peu socialiste ».
+
 [footnote: (2) N° 73, 4 janvier, pages 18 et 20.]
+
+Ce sont là constatations de faits, appuyées sur des exemples nombreux. Les mots que tu me prêtes, au contraire, « monceau de courages — ramassis de lâches », sont des [p. 37] épithètes vides de sens, d'une polémique assez analogue à celle de *l'Intransigeant.*
 
 Est-ce toi, Incorruptible, qui pour assouvir ta rage d'ostracisme, transposes ainsi les textes comme le plus quelconque de nos faussaires nationaux?
 
@@ -801,11 +801,11 @@ Et il ne s'agit pas d'un cas isolé. Lisez les comptes rendus de réunions, les 
 
 [p. 47] J'ai dit ici comment M. Rouanet, à Montmartre, conférenciait sous la présidence de M. Waldeck-Rousseau. Dans la circonscription voisine, M. Heppenheimer parle à la fin d'un banquet, sous le patronage de M. Mascuraud, président du Comité républicain du commerce et de l'industrie (comité radical), qui appuie sa candidature en conviant « tout le commerce républicain de la Chapelle à se rallier à la Défense Républicaine ». (1)
 
+[footnote: (1) *La Petite République* du 25 mars.]
+
 L'exemple vient de haut; c'est dans la deuxième circonscription d'Albi, à Carmaux, que le théoricien du « Parti socialiste », M. Jaurès, s'est chargé de le donner.
 
 Quelques jours après l'élection de Bouveri à Chalon-sur-Saône, on pouvait lire dans *la Dépêche de Toulouse* (2) un article dans lequel, examinant les conditions de la lutte que venaient de soutenir nos camarades de Saône-et-Loire, il posait d'une façon très nette les règles qui devaient guider les socialistes aux élections de 1902. « Les élections prochaines et la prochaine Chambre, écrivait-il, dépendent, cela est certain, des rapports qui s'établiront entre socialistes et radicaux. Si les deux partis, *tout en affirmant chacun sa doctrine propre et son programme, partout où ils le jugent utile,* savent éviter les polémiques irréparables et s'entendre *au second tour de scrutin,* la démocratie républicaine et populaire remportera certainement une belle victoire contre toutes les réactions coalisées. Au contraire, s'ils se font une guerre implacable et se traitent *jusqu'au bout* en ennemis, la réaction passera entre les forces divisées de la démocratie. » Et, opposant à la tactique d'union au deuxième tour de scrutin qui fit jadis triompher dans le Nord le Parti Ouvrier Français, la tactique intransigeante qui venait précisément de le faire battre aux Élections du Conseil Général, il montrait que Bouveri et ses amis avaient très justement adopté la première. « *Ainsi, concluait-il, a été gagnée la bataille. Ainsi triomphera aux élections prochaines,* sous des formes diverses, mais d'un même élan, toute la démocratie. L'élection socialiste et républicaine de [p. 48] Chalon, est un grand signal d'action, d'union et de victoire. »
-
-[footnote: (1) *La Petite République* du 25 mars.]
 
 [footnote: (2) *La Dépêche de Toulouse* du 23 août 1901.]
 
@@ -815,17 +815,19 @@ Tout dernièrement, *la Dépêche de Toulouse* voulait bien nous l'apprendre.
 
 L'éditorial signé Pierre et Paul (1) annonçait:
 
+[footnote: (1) Pseudonyme de M. Huc, directeur de *la Dépêche,* numéro du 12 mars 1902.]
+
 « Le comité radical de Carmaux vient de donner un bel exemple de discipline et d'abnégation républicaines. Il a décidé de soutenir exclusivement la candidature de notre éminent ami Jaurès et même de combattre toute candidature républicaine, fût-elle radicale, qui pourrait mettre en suspens l'élection du leader socialiste... On se souvient, ajoutait non sans ironie l'auteur, que le Parti Socialiste, par l'organe de M. Jaurès, nous notifia ici même son intention de susciter ici et là des candidatures socialistes, même et surtout dans les circonscriptions à tendances radicales... Il n'y avait rien à redire... nous ne pûmes que souscrire à cette décision... Mais l'exemple de Carmaux vient à son heure. *Les radicaux ont commencé. Aux socialistes de suivre.* »
 
 Les socialistes ont suivi; pas de radicaux contre les socialistes, pas de socialistes contre les radicaux. (2) « Cette union de tous les républicains s'est faite étroite et loyale, et depuis trois années, le gouvernement, composé de citoyens pris dans toutes les fractions du parti républicain, peut travailler au rétablissement de la paix dans le pays, et étudier les améliorations qu'il convient d'apporter au sort de ceux qui produisent. » (3)
 
-Action commune, programme commun: « Je demanderai pour vous, si je suis élu, dit Jaurès, la réforme dans un sens plus équitable et plus démocratique du système actuel d'impôts, l'établissement de l'impôt général et progressif [p. 49] sur le revenu, la réduction progressive du service militaire en attendant que les armées permanentes puissent être remplacées, etc., etc., je m'associerai à toutes les réformes démocratiques et je défendrai la République et le travail. « *Je fais appel à tous les républicains* pour assurer le triomphe de la République et de la liberté. Nous pouvons différer sur quelques points pour la résolution des grands problèmes sociaux, mais nous sommes tous d'accord pour dire que la solution de ces problèmes, seule, la République peut la donner. *Défendons donc ensemble la République; que chacun fasse son devoir de républicain.* » (1)
-
-[footnote: (1) Pseudonyme de M. Huc, directeur de *la Dépêche,* numéro du 12 mars 1902.]
-
 [footnote: (2) Sauf dans une circonscription où cela ne peut avoir grande importance.]
 
 [footnote: (3) Discours prononcé à Monestiès (Tarn), par M. Jaurès. *La Dépêche de Toulouse* du 23 mars 1902.]
+
+Action commune, programme commun: « Je demanderai pour vous, si je suis élu, dit Jaurès, la réforme dans un sens plus équitable et plus démocratique du système actuel d'impôts, l'établissement de l'impôt général et progressif [p. 49] sur le revenu, la réduction progressive du service militaire en attendant que les armées permanentes puissent être remplacées, etc., etc., je m'associerai à toutes les réformes démocratiques et je défendrai la République et le travail. « *Je fais appel à tous les républicains* pour assurer le triomphe de la République et de la liberté. Nous pouvons différer sur quelques points pour la résolution des grands problèmes sociaux, mais nous sommes tous d'accord pour dire que la solution de ces problèmes, seule, la République peut la donner. *Défendons donc ensemble la République; que chacun fasse son devoir de républicain.* » (1)
+
+[footnote: (1) Même discours.]
 
 Certes, nous ne faisons pas à M. Jaurès l'injure de croire que de basses préoccupations électorales ont pu le guider dans cette évolution; mais nous avons droit d'y voir une marche progressive et ininterrompue vers un but et par des sentiers qui sont peut-être ceux des républicains bourgeois, mais qui ne sont pas ceux des socialistes. Et quand il « rentre le soir un peu fatigué, mais heureux d'une saine et loyale propagande », comme il nous le disait il y a quelques jours, nous avons le droit de dire qu'il a fait d'excellente besogne républicaine, au même titre que les radicaux ses voisins, mais que sa pensée éloquente est une soie changeante, et que le soleil de la démocratie réformiste et petite bourgeoise en tire seul aujourd'hui de chatoyants reflets.
 
@@ -835,19 +837,17 @@ Seront-ils nombreux au Parlement? Faut-il croire à une énorme majorité réfor
 
 Il y a tout intérêt pour tous à ce que l'équivoque se dissipe, et cela ne peut se faire que par la constitution [p. 50] définitive du parti de démocratie réformiste en formation. Le socialisme aura à traverser des jours difficiles. Ce qu'il doit malgré tout souhaiter le plus ardemment, c'est que la différenciation se fasse très nette de part et d'autre, pour qu'il maintienne son idéal intact, et pour qu'à la Chambre prochaine, chacun fasse en toute bonne foi la tâche qu'il se sera imposée.
 
-[footnote: (1) Même discours.]
-
 Quant au résultat immédiat, actuel, le nombre des élus vraiment socialistes ne marquera peut-être pas un très grand progrès; il n'y aura sans doute pas non plus d'éclatante défaite. En tous cas, les candidats du Parti Socialiste de France et de quelques fédérations sauveront l'honneur.
 
 Ensuite, toute obscurité dissipée, on pourra recoudre et fondre les morceaux du socialisme en une véritable unité. (1)
+
+[footnote: (1) Si désireux que je sois de n'engager pas un grand débat sur une incidence, et de ne pas mêler le commentaire au texte, on m'accordera la joie de relire cette phrase: Ensuite, / toute obscurité dissipée, / on pourra recoudre / et fondre / les morceaux / du socialisme / en une véritable / unité. Il y avait à Orléans un poète lauréat à qui nous devons ces vers: Je voudrais forger des idées / Dans le fer, le marbre ou l'airain. Comme on voit tout de suite que ce sacré Morizet est un ouvrier manuel, familier avec les métaphores venues des arts et métiers. Comme il a raison de mépriser Landry et Salomé.]
 
 **Numéro 90, du samedi 3 mai 1902**
 
 *page 843 et suivantes*
 
 Nous y gagnerons, espérons-le, d'être enfin débarrassés du spectre nationaliste, qui fut si souvent agité, et de cette rage de défense républicaine à laquelle nos camarades se laissaient si souvent entraîner. Enfin la République est hors de danger, si tant est qu'elle en eût couru. « Nous nous en réjouissons franchement, car il y a là tout profit pour [p. 51] notre cause. D'abord parce que l'affermissement du régime républicain est nécessaire en ce pays à toute marche accélérée dans la voie des réformes démocratiques et sociales. Ensuite parce que la situation respective des partis ne peut que gagner en clarté à l'évanouissement dûment constaté et enregistré du péril nationaliste. En ce qui nous concerne particulièrement, rien ne nous est plus nuisible que ces périodes de confusion et de trouble où le prolétariat se trouve obligé de courir au plus pressé et n'est que trop exposé à prendre la proie pour l'ombre. »
-
-[footnote: (1) Si désireux que je sois de n'engager pas un grand débat sur une incidence, et de ne pas mêler le commentaire au texte, on m'accordera la joie de relire cette phrase: Ensuite, / toute obscurité dissipée, / on pourra recoudre / et fondre / les morceaux / du socialisme / en une véritable / unité. Il y avait à Orléans un poète lauréat à qui nous devons ces vers: Je voudrais forger des idées / Dans le fer, le marbre ou l'airain. Comme on voit tout de suite que ce sacré Morizet est un ouvrier manuel, familier avec les métaphores venues des arts et métiers. Comme il a raison de mépriser Landry et Salomé.]
 
 C'est en ces termes que le citoyen Dubreuilh, dans *le Petit Sou* du 30 avril, donne très justement la conclusion des élections du 27 et résume leur portée au point de vue républicain.
 
@@ -905,11 +905,11 @@ L'avenir nous départagera. Je n'ai pas de raisons pour taire ce que j'ai toujou
 
 Une soixantaine de manifestants sont groupés devant la Grande Poste, sifflant et braillant. Je distingue dans le nombre beaucoup de gamins. Cinq ou six agents, les cochers des vigilantes (1) qui stationnent devant le théâtre, un petit nombre de curieux massés devant les tavernes, regardent les manifestants.
 
+[footnote: (1) Fiacres bruxellois.]
+
 Les braillards s'engagent dans la rue des Fripiers. J'entends tirer des coups de feu; j'en compte neuf. Puis les cris s'éloignent. M'étant approché de la Grande Poste, j'aperçois un rassemblement de curieux devant la vitrine du magasin de cigares dont l'éclairage flamboie tout à côté des Mille Colonnes. Un passant me dit:
 
 — Ils ont démoli la vitrine à coups de revolver pour forcer le patron à fermer boutique.
-
-[footnote: (1) Fiacres bruxellois.]
 
 [p. 58] Je vais constater les dégâts: la vitrine est trouée de cinq trous; les glaces des Mille Colonnes ont également reçu deux balles.
 
@@ -973,15 +973,15 @@ Redescendant en ville, je croise les gendarmes, géants massifs, qui s'en revien
 
 Il semble donc que M. De Mot, bourgmestre de Bruxelles, chef de la police urbaine, (1) sénateur libéral, ayant à sa disposition une milice citoyenne, composée d'êtres généralement sensés et calmes (ne pas confondre Bruxelles avec Louvain) ait préféré, le vendredi 11, le samedi 12 (et aussi le dimanche 13) opposer aux manifestants et aux curieux ces animaux féroces qui (j'en ai pu juger *de visu),* avaient à peine l'apparence d'êtres humains.
 
+[footnote: (1) L'état de siège n'ayant pas été déclaré, M. De Mot est seul resté chargé d'organiser les services d'ordre pendant toute la durée des troubles.]
+
 *Dimanche 13.* — Mon ami le professeur d'histoire me donne une brochure intitulée *Constitution revisée de la Belgique,* publiée à Bruxelles par la *Société belge de Librairie,* 16, rue du Treurenberg, 1893. J'y lis le fameux article 47 et je le transcris ci-dessous:
 
 Article 47. (2) — Les députés à la Chambre des représentants sont élus directement dans les conditions ci-après:
 
-Un vote est attribué aux citoyens âgés de vingt-cinq ans [p. 64] accomplis, domiciliés depuis un an au moins dans la même commune et qui ne se trouvent pas dans l'un des cas d'exclusion prévus par la loi.
-
-[footnote: (1) L'état de siège n'ayant pas été déclaré, M. De Mot est seul resté chargé d'organiser les services d'ordre pendant toute la durée des troubles.]
-
 [footnote: (2) L'article 47 ancien était conçu en ces termes: « Article 47. — La Chambre des représentants se compose de députés élus directement par les citoyens payant le cens déterminé par la loi électorale, lequel ne peut excéder 100 florins d'impôts directs, ni être au-dessous de 20 florins. »]
+
+Un vote est attribué aux citoyens âgés de vingt-cinq ans [p. 64] accomplis, domiciliés depuis un an au moins dans la même commune et qui ne se trouvent pas dans l'un des cas d'exclusion prévus par la loi.
 
 Un vote supplémentaire est attribué à raison de chacune des conditions suivantes:
 
@@ -1015,13 +1015,13 @@ Un professeur de langues germaniques m'a dit ce jour-là:
 
 — Ce qui irrite beaucoup de gens dans le vote plural, c'est qu'il facilite la fraude. Il est long et ardu de vérifier si quelqu'un paye cinq francs de contributions ou quatre francs quatre-vingt-quinze. Dévoués au gouvernement catholique, les fonctionnaires chargés de dresser les listes électorales en profitent pour classer parmi les pluraux des électeurs qui payent moins de cinq francs, mais qui sont bons catholiques. Sans ces fraudes électorales, M. Béthune (1) ne serait pas député d'Alost.
 
+[footnote: (1) Il fut prouvé aux avant-dernières élections, en 1900, que M. le baron Béthune, échevin d'Alost, avait falsifié les listes électorales. Aucune loi belge n'atteint ce délit.]
+
 *Mardi 15.* — Je retrouve dans mes notes certains chiffres que M. Vandervelde cite parfois dans les meetings. Les voici:
 
 Il y aurait en Belgique 930.000 électeurs simples et 473.487 électeurs pluraux disposant de 1.300.000 suffrages.
 
 Aux Marolles (faubourg de Bruxelles) 100 ouvriers auraient 107 votes législatifs; 100 non ouvriers en auraient 167.
-
-[footnote: (1) Il fut prouvé aux avant-dernières élections, en 1900, que M. le baron Béthune, échevin d'Alost, avait falsifié les listes électorales. Aucune loi belge n'atteint ce délit.]
 
 [p. 67] A la Hulpe (Brabant) et à Haut-Fay, 100 ouvriers auraient 113 voix, 100 non ouvriers en auraient 265.
 
@@ -1029,9 +1029,9 @@ Aux Marolles (faubourg de Bruxelles) 100 ouvriers auraient 107 votes législatif
 
 M. Max Hallet, avocat, conseiller communal, homme riche par son mariage, est l'un des trois gardes civiques qui ont refusé de marcher. (1) Refus épistolaire, littéraire, retentissant. M. Max Hallet, bel homme et de bonne mine, porte un beau frac dans les réunions mondaines, un veston chiffonné à la Maison du Peuple. D'aucuns lui reprochent ces changements d'uniforme.
 
-— Mais puisqu'il aime à changer de vêtements, me disait une dame, pourquoi refuser de s'habiller en garde civique? Ça ne lui aurait pas coûté beaucoup, puisqu'il a l'habitude, et ça aurait augmenté le nombre des bons gardes civiques. Il n'y a jamais trop de bons [p. 68] gardes civiques pour assagir les mauvais gardes civiques et surtout ceux qui ne sont ni bons ni mauvais.
-
 [footnote: (1) Les deux autres furent M. Deswarte, avocat, et M. Spaak, avocat.]
+
+— Mais puisqu'il aime à changer de vêtements, me disait une dame, pourquoi refuser de s'habiller en garde civique? Ça ne lui aurait pas coûté beaucoup, puisqu'il a l'habitude, et ça aurait augmenté le nombre des bons gardes civiques. Il n'y a jamais trop de bons [p. 68] gardes civiques pour assagir les mauvais gardes civiques et surtout ceux qui ne sont ni bons ni mauvais.
 
 Finie, la séance du 18, si fiévreusement attendue, malgré la certitude où l'on était du résultat. Le bloc catholique repousse la revision. Avant le vote, trois représentants, tous trois socialistes, ont parlé pour le S. U. et pour la revision. Ce sont MM. Smeets et Demblon, députés de Liège, et M. Anseele, député de Gand.
 

@@ -9,6 +9,7 @@
     {
       "slug": "administration",
       "titleFr": "Administration",
+      "titleEn": "Administration",
       "author": "charles-peguy",
       "isAvertissement": false
     },
@@ -21,6 +22,7 @@
     {
       "slug": "librairie-des-cahiers",
       "titleFr": "librairie des cahiers",
+      "titleEn": "The Bookshop of the Cahiers",
       "author": "charles-peguy",
       "isAvertissement": false
     },

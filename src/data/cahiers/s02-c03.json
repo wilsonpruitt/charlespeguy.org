@@ -9,12 +9,14 @@
     {
       "slug": "pour-ma-maison",
       "titleFr": "Pour ma maison",
+      "titleEn": "For My House",
       "author": "charles-peguy",
       "isAvertissement": false
     },
     {
       "slug": "administration",
       "titleFr": "Administration",
+      "titleEn": "Administration",
       "author": "charles-peguy",
       "isAvertissement": false
     },

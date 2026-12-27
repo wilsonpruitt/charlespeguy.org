@@ -588,6 +588,8 @@ Le principe de l'anonymat pour les dons dépassant une certaine somme étant d'a
 
 Il est recommandé aux Universités populaires de faire la déclaration prescrite par la loi de 1901 sur les associations; cette déclaration a pour but de donner à l'Université populaire la capacité juridique et de lui éviter de se voir dénier la propriété de son matériel et de son mobilier. (1)
 
+[footnote: (1) La publication de ce vœu a été décidée.]
+
 **QUESTIONS FINANCIÈRES**
 
 La commission prend connaissance du rapport du camarade Casevitz, trésorier de la Fédération de Paris et de la banlieue, président de la commission:
@@ -599,8 +601,6 @@ Le nombre d'Universités populaires adhérentes était au début de 26; il est a
 Nous n'avons compris dans ces chiffres que les Universités populaires payant régulièrement leur cotisation et ayant participé réellement aux travaux de la Fédération.
 
 Le nombre d'Universités populaires ayant actuellement fait acte d'adhésion, et n'ayant pas signalé leur disparition, est, non pas de 34, mais de 40.
-
-[footnote: (1) La publication de ce vœu a été décidée.]
 
 [p. 53] Le budget mensuel ordinaire de la Fédération s'établit actuellement comme suit:
 
@@ -838,13 +838,13 @@ C'est le seul que quelques Universités de la banlieue ou des départements aien
 
 Aux yeux de quelques-uns, c'est le meilleur système. « Plus on remue de sujets, disent-ils, (1) plus on a de chances de révéler des aptitudes et de stimuler la curiosité... Le parti-pris de se refuser à tout plan et de dire de toutes façons est donc réfléchi. »
 
+[footnote: (1) Deherme: *Une tentative d'éducation et d'organisation populaires.*]
+
 C'est l'incohérence érigée en théorie. Si l'on a chance ainsi d'éveiller des idées nouvelles, cet avantage ne compense pas l'inévitable danger de la confusion qui se produira dans les cerveaux.
 
 Or c'est de clarté qu'ils ont besoin. La plupart des Universités où ce défaut de logique et de suite dans l'enseignement a été imposé par les circonstances ne demandent qu'à s'en affranchir.
 
 Il a été très nettement marqué et condamné par certaines [p. 76] Universités populaires. Celle de *Montrouge* s'exprime ainsi:
-
-[footnote: (1) Deherme: *Une tentative d'éducation et d'organisation populaires.*]
 
 On pourrait reprocher à l'enseignement reçu dans les Universités populaires d'être quelque peu chaotique. Les conférences s'y suivent sans méthode, sans gradation aucune. Telle conférence, par exemple, traitant des principes élémentaires d'un sujet, viendra après telle autre, commentant au contraire les conclusions, les conséquences ou les applications de ce même sujet. Telle conférence qui eût eu besoin de telle autre pour être intelligible vient cependant avant celle-ci, et ainsi de suite; de même des opinions absolument contradictoires et incompatibles sont successivement formulées à quelques jours de distance par des conférenciers également documentés, appuyant leurs assertions contraires sur des faits de part et d'autre scientifiquement contrôlés. Qui croire?
 
@@ -910,15 +910,15 @@ Il ne s'agit pas ici de maîtres et d'élèves, de pédagogues pontifiant *ex ca
 
 L'Université populaire *d'Angers,* comme celle de *Montpellier,* invite à tenir compte des bonnes volontés de tous les camarades: « On n'encourage pas assez les hésitants, ceux dont l'instruction et la facilité d'élocution laissent quelque peu à désirer, mais qui peuvent avoir d'excellentes idées à développer. » (1)
 
+[footnote: (1) *Angers.* Rapport.]
+
 Celui qui juge une conférence uniquement par le talent d'exposition de l'orateur porte un jugement superficiel. (2) J'en appelle à ceux de nos amis qui ont pu constater le succès des causeries faites par les ouvriers sur leur métier; nous y avons tous appris de bonnes et utiles choses... Quant à ceux qui songeraient un instant à ridiculiser ou même à souligner d'un sourire une incorrection de langage ou un défaut dans la composition de la conférence, ils montreraient par là qu'ils sont à mille lieues de comprendre ce qu'est l'enseignement populaire et prouveraient à tous qu'ils auraient mieux fait de rester chez eux.
+
+[footnote: (2) *Montpellier,* brochure citée, pages 28 et 29.]
 
 L'Université Populaire de *Montrouge* ajoute:
 
 Il serait bon qu'il s'organisât des sortes de causeries au cours desquelles chacun des adhérents viendrait à tour de rôle... exposer ses idées personnelles sur tel ou tel sujet qui lui serait familier, avec le pourquoi de ces idées. Peut-être [p. 82] y aurait-il beaucoup de bêtises débitées, peut-être y aurait-il beaucoup d'orateurs fastidieux. Mais, ne l'oublions pas, l'Université populaire est un organe d'éducation et l'on n'apprend à raisonner juste, à exposer ses idées avec ordre et méthode, qu'après un assez long entraînement.
-
-[footnote: (1) *Angers.* Rapport.]
-
-[footnote: (2) *Montpellier,* brochure citée, pages 28 et 29.]
 
 Tout adhérent peut dire, d'après ses réflexions, ses occupations, son expérience, bien des choses susceptibles d'intéresser les camarades. Il serait très intéressant, par exemple, que chaque ouvrier de profession différente vînt parler de son métier, suivant l'heureuse initiative de l'Université populaire de *Montpellier.* Tous les auditeurs profiteraient de renseignements techniques; la discussion aurait des dessous plus solides et les jeunes gens présents tireraient de là des indications fructueuses pour le choix d'une carrière.
 
@@ -930,9 +930,9 @@ Les causeries ne seraient pas seulement animées, comme le réclame *l'Universit
 
 *Lectures.* — Pour suppléer au manque de conférenciers ou pour varier l'enseignement nous signalons aussi les lectures à haute voix. Elles ont été employées dès 1848 à l'éducation populaire. (1) Elles permettent de passer en revue, sans fatigue de préparation, des chefs-d'œuvre de prose ou de poésie des genres les plus divers, les textes et documents historiques les plus significatifs. Si on ne fait pas connaître un ouvrage entier, soit parce qu'il est trop long, soit parce que tout n'y est pas attrayant ou utile, on choisit des fragments; une analyse du reste du livre les précède, les accompagne ou les suit; on y joint parfois une explication, comme entre parenthèses, ou un commentaire plus développé de manière à tirer de cet exercice tout l'effet désirable.
 
-Dans les petites localités où des conférences ne peuvent être organisées, les personnes qui se chargent des lectures publiques imiteront avec profit l'Université populaire de *Caveirac* où les lectures sont « spécialisées » c'est-à-dire roulent pendant plusieurs soirées sur un même sujet pour le faire connaître sous tous ses aspects, par exemple sur l'hygiène et l'économie domestique. On évite ainsi l'incohérence et l'on obtient quelques-uns des avantages des conférences en séries.
-
 [footnote: (1) V. Article de Sainte-Beuve, *Causeries du Lundi* (21 janvier 1850).]
+
+Dans les petites localités où des conférences ne peuvent être organisées, les personnes qui se chargent des lectures publiques imiteront avec profit l'Université populaire de *Caveirac* où les lectures sont « spécialisées » c'est-à-dire roulent pendant plusieurs soirées sur un même sujet pour le faire connaître sous tous ses aspects, par exemple sur l'hygiène et l'économie domestique. On évite ainsi l'incohérence et l'on obtient quelques-uns des avantages des conférences en séries.
 
 [p. 84] Des programmes de lectures méthodiques devraient être préparés par la Fédération des Universités populaires et mis à la disposition des camarades qui en feraient la demande. Il serait souhaitable de leur fournir aussi des livres qu'ils n'ont pas toujours sous la main.
 
@@ -940,19 +940,19 @@ Cela n'empêchera pas tout camarade qui aura lu un livre ancien ou récent de l'
 
 *Discussions.* — Après conférences, causeries ou lectures, des discussions doivent s'engager: elles ne sont pas le moindre moyen d'enseignement et d'éducation. D'heureux essais en ce sens ont eu lieu déjà dans plusieurs Universités populaires. Deux conférenciers, par exemple, exposent successivement leurs idées contradictoires; puis la discussion, tout en restant courtoise, n'est que plus ardente. (1) Parfois les auditeurs, après la séance, notent par écrit leurs observations: le terrain est ainsi déblayé pour la prochaine réunion. Ailleurs, (2) un adhérent donne un bref aperçu du sujet, pose la question, ensuite les débats sont ouverts.
 
-La tentative de *Persan-Beaumont* est particulièrement [p. 85] originale: les membres de l'Université populaire inscrivent sur un registre les questions qu'ils désirent entendre discuter. Chacun se prépare et, au soir marqué, 200 personnes dans ce village de 2.000 habitants viennent écouter la conférence et y participer. On s'est même avisé d'écrire sur deux tableaux juxtaposés les arguments pour et contre: à chacun de tirer la conclusion.
-
 [footnote: (1) *Montpellier.*]
 
 [footnote: (2) *Versailles.*]
 
+La tentative de *Persan-Beaumont* est particulièrement [p. 85] originale: les membres de l'Université populaire inscrivent sur un registre les questions qu'ils désirent entendre discuter. Chacun se prépare et, au soir marqué, 200 personnes dans ce village de 2.000 habitants viennent écouter la conférence et y participer. On s'est même avisé d'écrire sur deux tableaux juxtaposés les arguments pour et contre: à chacun de tirer la conclusion.
+
 D'autres (1) reviennent, à huit jours d'intervalle, sur un sujet assez longuement retourné de tout sens; les idées naissent alors plus abondantes: ils en ont fait l'expérience et les entretiens, sur une même matière, étant plus nourris, soutenus chaque fois par des arguments nouveaux, se multiplient tant que la curiosité des disputeurs ne se lasse pas.
+
+[footnote: (1) Chartier *(Rouen).*]
 
 On peut varier les procédés: l'essentiel est qu'on discute.
 
 Il ne faut pas qu'une fausse pudeur ou une discrétion hors de place empêche de poser des questions, de définir des objections, de signaler des lacunes ou des erreurs. Les conférenciers ne viendront que mieux armés en vue de ces débats amicaux et les auditeurs, au lieu de rester passifs, parleront à leur tour: la conférence reprendra son sens étymologique et accroîtra sa valeur éducatrice. Les discussions porteront sur les causeries et les lectures, commentées ou non, aussi bien que sur les conférences. Elles développeront les points de vue, feront jaillir plus de lumière et conduiront à plus de vérité. Elles seront du moins une merveilleuse gymnastique pour l'esprit.
-
-[footnote: (1) Chartier *(Rouen).*]
 
 [p. 86] On y gagnera encore de devenir plus justes les uns pour les autres et plus sociables.
 
@@ -1050,11 +1050,11 @@ Ces récréations esthétiques ou ces promenades instructives complètent fort h
 
 A chaque Université populaire, si elle le veut et le peut, d'organiser telle visite particulière qui s'ajuste mieux à son enseignement; exemple: à la suite d'une conférence sur l'origine des espèces, une visite au Museum. (1) C'est alors la leçon de choses, l'enseignement par l'aspect.
 
+[footnote: (1) Ainsi a fait l'Université populaire de Choisy-le-Roi.]
+
 Dans les départements, ces moyens d'action ont été employés avec succès à *Montpellier,* à *Nîmes,* à *Caveirac* (promenades à Arles, au Pont-du-Gard, à Aigues-Mortes). Ils sont à recommander et à généraliser.
 
 Partout on peut rendre ces courses fructueuses: chacun doit y parler, s'informer, interroger, expliquer ce qu'il sait, et bien souvent les intellectuels sont les premiers à retirer profit de ces leçons de choses. Au cours de ces promenades, des entretiens plus suivis qu'à la fin des conférences se nouent entre les camarades pour le plus grand bien de tous. Il est rare qu'on en revienne les uns et les autres sans se rendre compte qu'on avait mal apprécié ou superficiellement [p. 95] jugé tel ou tel, et sans se féliciter de le mieux connaître. Dans certaines villes il est possible de visiter en pleine activité des usines, des chantiers, des laboratoires, et ce n'est pas un des moindres résultats que de montrer aux uns les ouvriers, et aux autres les professeurs au milieu de leur vie laborieuse, que chacun croyait connaître et sur laquelle on portait des jugements si prématurés et si injustes. On apprend ainsi à réfléchir, à rendre meilleure justice, à faire une sorte d'examen de conscience et à comparer intérieurement ce que font les autres à ce que l'on fait soi-même; et s'il arrive qu'on en retire çà et là quelque vanité légère, il est bien plus fréquent qu'on reçoive une leçon de modestie. Rien n'est plus salutaire à la rectitude ultérieure des jugements.
-
-[footnote: (1) Ainsi a fait l'Université populaire de Choisy-le-Roi.]
 
 Si l'on peut, comme on l'a fait à *Montpellier,* trouver un lieu de réunion permanente à la campagne et rendre ainsi hebdomadaires tout au moins ces réunions si heureuses, on n'aura garde d'y manquer.
 
@@ -1072,6 +1072,8 @@ Le local est presque toujours offert gratuitement par la municipalité du chef-l
 
 On y trouve, grâce aux notices explicatives accompagnant chacun des objets exposés, des renseignements sur l'anthropologie, l'hygiène, l'agriculture, l'industrie, l'histoire naturelle de la région et sur les Colonies françaises. On y voit la photographie des monuments du canton avec leurs dates; des notices biographiques sur tous les hommes illustres de l'arrondissement; le tableau d'honneur des soldats du canton morts pour la patrie; la liste des bienfaiteurs du canton. (1)
 
+[footnote: (1) M. Groult a fait tenir au Congrès des Universités populaires une très intéressante communication sur ce sujet.]
+
 Cette œuvre d'initiative éclairée pourrait servir beaucoup, si elle était imitée, à l'instruction populaire, à l'éducation artistique et à l'émancipation intellectuelle du peuple des campagnes.
 
 Aucune forme d'art ne doit être négligée.
@@ -1085,8 +1087,6 @@ Dans les mêmes ou dans d'autres, il y a des cours de diction.
 Il appartient aussi à chaque Université populaire d'instituer, suivant le vœu d'une d'elles, « des fêtes éducatives mensuelles »; on y ferait entendre les chefs-d'œuvre des génies dramatiques ou des grands maîtres de la musique.
 
 Cette tentative a très bien réussi déjà dans quelques arrondissements: au troisième, au treizième, au quatorzième en particulier, à Villeneuve-Saint-Georges, etc.
-
-[footnote: (1) M. Groult a fait tenir au Congrès des Universités populaires une très intéressante communication sur ce sujet.]
 
 [p. 97] Des troupes d'amateurs se sont formées, sous la direction de Maurice Bouchor, Paul Dupuy, madame Gil Baer, et ont passé d'une scène à l'autre.
 
@@ -1116,9 +1116,9 @@ La variété étant souvent le secret de plaire, on fait appel à toutes les bon
 
 Les organisateurs doivent mettre de côté leur désir si naturel de politesse et ne pas faire parler (quitte à lui déplaire) un orateur qui risque de faire le vide dans la salle. N'épargnez pas à votre public les sujets sévères et difficiles; soyez certains qu'ils ne l'éloigneront pas: mais épargnez-lui la conférence ennuyeuse, car il ne l'a pas méritée. (1)
 
-La collaboration des ouvriers eux-mêmes, pour les questions techniques, pour les sujets concernant leur métier, leur corporation, leur syndicat, leurs groupements particuliers, les conseils des prud'hommes serait des plus précieuses. Certains ne l'ont pas marchandée et les séances où on les a entendus ont été souvent les plus intéressantes par le mouvement d'idées [p. 100] qui s'y est produit. Les camarades entrent plus volontiers en propos, la discussion est plus animée, plus féconde, d'un tour plus pratique.
-
 [footnote: (1) Page 25.]
+
+La collaboration des ouvriers eux-mêmes, pour les questions techniques, pour les sujets concernant leur métier, leur corporation, leur syndicat, leurs groupements particuliers, les conseils des prud'hommes serait des plus précieuses. Certains ne l'ont pas marchandée et les séances où on les a entendus ont été souvent les plus intéressantes par le mouvement d'idées [p. 100] qui s'y est produit. Les camarades entrent plus volontiers en propos, la discussion est plus animée, plus féconde, d'un tour plus pratique.
 
 Il ne faut pas sacrifier trop exclusivement au désir de la variété dans le choix des conférenciers.
 
@@ -1608,9 +1608,9 @@ C'est là principalement, me semble-t-il, ce qui fait du Théâtre du Peuple une
 
 D'ailleurs, la définition que Maurice Pottecher donne du Théâtre du Peuple est significative: « J'entends par Théâtre populaire, celui où les divers éléments dont l'ensemble constitue un *peuple,* peuvent prendre place et s'intéresser également à l'œuvre représentée. L'assemblée sera d'autant plus complète qu'elle réunira, sur les mêmes gradins, le premier des philosophes de la nation et le dernier des portefaix de la halle, le financier le plus opulent et le plus dénué des traîne-misère, séparés l'un de l'autre, — ou plutôt *réunis* l'un à l'autre, — par la série intermédiaire des êtres qui rattachent l'extrême richesse matérielle ou intellectuelle à l'extrême pauvreté. » (1)
 
-Une telle assistance est réunie à Bussang. Des hommes divers s'intéressent également à l'œuvre représentée, sympathisent [p. 144] aux sentiments exprimés, — « fraternisent au théâtre », comme dit Michelet. — Et lorsqu'ils ne poussent pas jusque-là leur sympathie, lorsqu'ils ne vont pas jusqu'à fraterniser, — ce qui à mon sens n'est pas nécessaire et dans certains cas même serait regrettable, — à tout le moins écoutent-ils avec intérêt l'expression de sentiments qui ne sont pas les leurs, mais dont il leur est impossible de ne pas reconnaître la vérité. Ce n'est plus alors la fraternité qui est suscitée par le spectacle, c'est, chose bien plus belle, et bien plus difficile, les préjugés qui s'évanouissent et la liberté de l'esprit qui est conquise. — Et c'est un art sain, sans outrances, sans flatteries, sans mensonges, qui a remporté cette victoire.
-
 [footnote: (1) *Le Théâtre du Peuple, renaissance et destinée du théâtre populaire.* Paris, 1899, in-18; Ollendorff, éditeur.]
+
+Une telle assistance est réunie à Bussang. Des hommes divers s'intéressent également à l'œuvre représentée, sympathisent [p. 144] aux sentiments exprimés, — « fraternisent au théâtre », comme dit Michelet. — Et lorsqu'ils ne poussent pas jusque-là leur sympathie, lorsqu'ils ne vont pas jusqu'à fraterniser, — ce qui à mon sens n'est pas nécessaire et dans certains cas même serait regrettable, — à tout le moins écoutent-ils avec intérêt l'expression de sentiments qui ne sont pas les leurs, mais dont il leur est impossible de ne pas reconnaître la vérité. Ce n'est plus alors la fraternité qui est suscitée par le spectacle, c'est, chose bien plus belle, et bien plus difficile, les préjugés qui s'évanouissent et la liberté de l'esprit qui est conquise. — Et c'est un art sain, sans outrances, sans flatteries, sans mensonges, qui a remporté cette victoire.
 
 #### II
 
@@ -1624,13 +1624,13 @@ Nous sommes en 1792 dans un village perdu de la montagne vosgienne. 1792! Depuis
 
 Isolés dans leur montagne, nos paysans ignorent tous ces faits. Comment les auraient-ils appris? Jadis, un colporteur traversait de temps à autre le pays et leur apportait, avec ses livres, l'écho des bruits lointains. Or depuis trois ans le colporteur n'a point paru. Nos paysans ignorent donc tout de la Révolution. Et le sujet du drame, — indépendamment d'une intrigue, que je ne vous raconte pas, et dont vous trouverez le résumé au dos du programme, (1) — ce sera, au contre-coup des événements révolutionnaires, l'éveil à la liberté de paysans ignorants de leurs droits et qui sont prêts à les revendiquer dès qu'on leur a appris à les connaître.
 
+[footnote: (1) « L'action se passe en 1792, dans un village de la montagne vosgienne. Les grands événements de la Révolution, subitement révélés à ces habitants d'un pays reculé et resté à demi sauvage, se mêlent à une tragédie intime entre un vieillard aveugle, attaché aux traditions séculaires du passé, et son fils, jeune homme ardent qui a quitté le village aux premiers appels de la Liberté. Il y revient, coupable d'un meurtre civique accompli dans des circonstances qui l'excusent, pour être jugé et maudit par son père, malgré les efforts de sa femme qui essaye de le défendre. « Mais l'arrivée du Représentant de la Convention, annonçant la proclamation de la République et réclamant des défenseurs pour le pays envahi, met fin à ces luttes et réconcilie tout le monde dans un transport d'enthousiasme patriotique. »]
+
 Dans la notice résumée à laquelle j'ai fait allusion tout à l'heure, on lit la phrase suivante qui se rapporte à toute la seconde partie du troisième acte: « ... L'arrivée du Représentant de la Convention, annonçant la proclamation de la République et réclamant des défenseurs pour le pays envahi, met fin à ces luttes et réconcilie tout le monde dans un transport d'enthousiasme patriotique. »
 
 Cet enthousiasme patriotique va fort loin; les paysans s'enrôlent à qui mieux mieux, quand on leur annonce que, selon le mot fameux, « la patrie est en danger ». Ils prêtent serment sur une borne baptisée « autel de la patrie » et ils partent en chantant la *Marseillaise.*
 
 C'est ainsi qu'on faisait en 1792, — et, c'est le cas de le dire, on faisait comme on pouvait.
-
-[footnote: (1) « L'action se passe en 1792, dans un village de la montagne vosgienne. Les grands événements de la Révolution, subitement révélés à ces habitants d'un pays reculé et resté à demi sauvage, se mêlent à une tragédie intime entre un vieillard aveugle, attaché aux traditions séculaires du passé, et son fils, jeune homme ardent qui a quitté le village aux premiers appels de la Liberté. Il y revient, coupable d'un meurtre civique accompli dans des circonstances qui l'excusent, pour être jugé et maudit par son père, malgré les efforts de sa femme qui essaye de le défendre. « Mais l'arrivée du Représentant de la Convention, annonçant la proclamation de la République et réclamant des défenseurs pour le pays envahi, met fin à ces luttes et réconcilie tout le monde dans un transport d'enthousiasme patriotique. »]
 
 [p. 146] Ce patriotisme, d'ailleurs, avait un caractère bien particulier. En nous le faisant saisir, le drame de Maurice Pottecher nous donne une excellente leçon, tout à fait analogue à celles que nous demandons aux Universités populaires lorsque nous y étudions un mouvement auquel nous ne participons pas sans réserves, ou des faits contre lesquels nous nous efforçons de réagir. C'est une leçon de liberté, puisque, pour comprendre, nous sommes obligés de nous affranchir de ce qui tient le plus à notre personne: de nos préjugés, de nos préférences.
 

@@ -6,22 +6,15 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 
 **Order:** Bergson (IV-12), the rest of the fourth series, Péguy's own texts, then by series.
 
-## 1. Missing or less than half there: 56 texts, 10.0 million characters of French
+## 1. Missing or less than half there: 49 texts, 9.4 million characters of French
 
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
 | ☐ | I-9 | Entre deux trains | Charles Peguy | 64,534 | 29% | raw scan text: proof first |
 | ☐ | I-10 | Communications. Les Petits Teigneux | Charles Peguy | 68,444 | 21% | raw scan text: proof first |
 | ☐ | I-11 | Le Socialisme et les intellectuels | Charles Peguy | 51,855 | none | raw scan text: proof first |
-| ☐ | II-1 | nos annonces | Charles Peguy | 86,734 | none | raw scan text: proof first |
-| ☐ | II-3 | Administration | Charles Peguy | 65,470 | 32% | raw scan text: proof first |
-| ☐ | II-7 | Administration | Charles Peguy | 774 | 6% | set in paragraphs |
-| ☐ | II-7 | librairie des cahiers | Charles Peguy | 21,091 | 4% | raw scan text: proof first |
-| ☐ | II-10 | Cahier d'annonces | Charles Peguy | 96,783 | 40% | raw scan text: proof first |
 | ☐ | III-16 | Les élections | Charles Peguy | 114,303 | 12% | raw scan text: proof first |
 | ☐ | III-16 | Lundi 26 mai 1902 | Charles Peguy | 2,831 | none | set in paragraphs |
-| ☐ | III-18 | Personnalités. Monographies | Charles Peguy | 110,247 | 14% | raw scan text: proof first |
-| ☐ | V-20 | Congrès des U.P. mai 1904 | Charles Peguy | 199,472 | 11% | raw scan text: proof first |
 | ☐ | VI-1 | Texte sans commentaires. Catalogue analytique sommaire | Charles Peguy | 769,297 | 2% | set in paragraphs |
 | ☐ | VI-5 | Le testament politique de Waldeck-Rousseau | Charles Peguy | 210,522 | 1% | raw scan text: proof first |
 | ☐ | VI-8 | Librairie des cahiers | Charles Peguy | 39,656 | none | set in paragraphs |
@@ -110,8 +103,8 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | I-12 | Nouvelles communications | Charles Peguy | 90,302 | 94% | raw scan text: proof first |
 | ☐ | II-1 | Ajournement | Charles Peguy | 7,083 | 101% | raw scan text: proof first |
 | ☐ | II-1 | Nouvelles communications | Charles Peguy | 37,926 | 101% | raw scan text: proof first |
-| ☐ | II-3 | Pour ma maison | Charles Peguy | 12,034 | 353% | raw scan text: proof first |
 | ☐ | II-5 | Contribution aux Preuves | Charles Peguy | 20,717 | 101% | set in paragraphs |
+| ☐ | II-7 | Administration | Charles Peguy | 2,512 | 101% | set in paragraphs |
 | ☐ | II-7 | Casse-cou | Charles Peguy | 86,733 | 96% | raw scan text: proof first |
 | ☐ | II-9 | Procès-verbaux | Charles Peguy | 19,605 | 98% | raw scan text: proof first |
 | ☐ | II-14 | Expulsion de Nicolas Paouli | Charles Peguy | 15,555 | 106% | raw scan text: proof first |
@@ -193,6 +186,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 113 texts
+## Done: 120 texts
 
 Full length, with page numbers.

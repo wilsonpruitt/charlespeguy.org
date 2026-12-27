@@ -182,6 +182,8 @@ A huit heures du soir, il pénètre dans la salle avec une dizaine de gendarmes,
 
 Le lendemain, les trois cent quatre-vingt-douze étudiants dont on avait ainsi constaté la présence étaient déférés à une commission mixte, convoquée spécialement, par le ministre de l'instruction publique (1).
 
+[footnote: (1) On m'a assuré que les professeurs de Kiev avaient demandé à se réunir pour examiner l'affaire et que la permission leur avait été refusée.]
+
 Ç'allait être la première application de l'oukase du 29 juillet 1899.
 
 #### II. — L'OUKASE DU 29 JUILLET 1899
@@ -191,8 +193,6 @@ Voici, textuellement traduits, les articles 1 et 2 de cet oukase, intitulé: *R�
 Article 1. — Les élèves des écoles supérieures, pour l'organisation collective des désordres à l'intérieur des écoles ou au dehors, ou pour l'excitation à ces désordres; pour l'abstention organisée des exercices scolaires, ou pour l'excitation à cette abstention, seront exclus des écoles et incorporés dans les régiments, même lorsqu'ils ont une dispense acquise soit par leur situation de famille, soit par leur degré d'instruction, ou même lorsqu'ils n'ont pas encore l'âge de la conscription, ou encore lorsqu'ils ont tiré un numéro qui les dispense du service.
 
 Article 2. — Pour connaître des délits énumérés dans l'article 1, il est institué auprès de chaque école supérieure un conseil composé du curateur du district scolaire, président; des membres du conseil universitaire qui disposent du pouvoir disciplinaire; des représentants des ministères de la guerre, de l'intérieur et de la justice.
-
-[footnote: (1) On m'a assuré que les professeurs de Kiev avaient demandé à se réunir pour examiner l'affaire et que la permission leur avait été refusée.]
 
 [p. 15] Dès sa promulgation, les ministres de la guerre et de la justice firent, chacun en ce qui le concernait, les réserves les plus expresses sur la légalité de ce règlement.
 
@@ -220,13 +220,13 @@ On dit que huit d'entre eux, à l'arrivée au régiment, suivant le système de 
 
 #### LES RÉPERCUSSIONS (1)
 
+[footnote: (1) A partir d'ici, ma documentation n'est pas aussi rigoureuse; nous n'avons plus de rapport officiel comme guide; nous trouvons une série de nouvelles fragmentaires, dans les journaux, déjà suffisantes pour nous révéler la gravité de la situation; et puis j'ai eu communication de lettres privées, tout à fait dignes de confiance, qui éclairent ces nouvelles.]
+
 Ces condamnations eurent tout de suite un retentissement énorme. Non pas tant pour leur sévérité (en Russie, on a là-dessus un autre *standard* que nous) qu'à cause de la juridiction monstrueuse dont elles émanaient.
 
 Les étudiants des autres Universités se solidarisèrent avec leurs camarades de Kiev. Ils tinrent des réunions, ou bien ils cessèrent simplement d'aller au cours. Nouvelle série de répressions; *l'abstention* tombe elle-même sous le coup de l'oukase. A Pétersbourg, l'oukase est appliqué une deuxième fois; avec plus de modération, avec quelque honte, semble-t-il, vingt-huit condamnations seulement.
 
 Ensuite, plus rien de légal; dans toutes les Universités, l'enseignement cesse. Ou bien les Universités sont [p. 18] fermées officiellement, ou bien les amphithéâtres sont vides à l'heure des cours.
-
-[footnote: (1) A partir d'ici, ma documentation n'est pas aussi rigoureuse; nous n'avons plus de rapport officiel comme guide; nous trouvons une série de nouvelles fragmentaires, dans les journaux, déjà suffisantes pour nous révéler la gravité de la situation; et puis j'ai eu communication de lettres privées, tout à fait dignes de confiance, qui éclairent ces nouvelles.]
 
 Les manifestations paraissent dans les rues.
 
@@ -467,11 +467,11 @@ VOUS DÉSIREZ TOUS que la presse républicaine pénètre enfin partout pour diss
 
 NOUS VOUS OFFRONS un moyen pratique de collaborer à cette œuvre d'éducation en dépensant *deux centimes* par jour (1).
 
+[footnote: (1) Si des camarades de bonne volonté se voyaient forcés de renoncer à cette légère dépense, qu'ils nous demandent des bandes toutes timbrées: nous les leur fournirons.]
+
 Quand vous avez lu votre journal, NE LE DÉTRUISEZ JAMAIS, mais envoyez-le à un camarade de province qui le lira avec joie et le fera lire avec fruit.
 
 Pour cela, il suffit d'envoyer une carte postale avec votre nom, votre adresse, et le titre de votre journal ou de vos journaux au Secrétaire des " JOURNAUX POUR TOUS ", 17, rue CUJAS (cinquième arrondissement). Il vous fournira l'adresse d'un correspondant.
-
-[footnote: (1) Si des camarades de bonne volonté se voyaient forcés de renoncer à cette légère dépense, qu'ils nous demandent des bandes toutes timbrées: nous les leur fournirons.]
 
 [p. 38] M. Émile Boivin, l'infatigable secrétaire des *Journaux pour tous,* a bien voulu rédiger pour nous la notice que l'on va lire:
 
@@ -483,9 +483,9 @@ L'œuvre ne sert que de trait d'union entre des personnes; elle donne la communi
 
 A Paris et dans quelques villes de province, elle a recruté jusqu'ici 2.300 adhérents. Ces adhérents n'ont pas donné leur collaboration par complaisance ou par [p. 39] enthousiasme momentané: ce sont des adhérents convaincus et, sauf quelques rares exceptions, opiniâtres; chaque jour ils font œuvre efficace de collaboration en écrivant une ou plusieurs bandes pour leur journal, en allant, au besoin, au bureau de poste; *quelques-uns, même, en lisant le journal pour y souligner ce qui leur semble intéressant;* ils entretiennent ainsi une discussion libre, une correspondance, rudimentaire mais régulière. Souvent cette correspondance imprimée s'achève en correspondances personnelles, privées; l'envoyeur et le destinataire lient connaissance, parfois se font visite et causent pendant les vacances. L'œuvre a ainsi réussi à créer « une habitude moralisatrice ». (1)
 
-Les destinataires des *Journaux* sont d'abord des instituteurs, cultivateurs, ouvriers qui ont connu l'œuvre par les revues pédagogiques, les journaux locaux, ou les relations personnelles, et qui, dans leur désir de s'instruire, se sont adressés directement à elle. (2) Le plus grand nombre de ces correspondants spontanés sont des instituteurs qui ont créé des associations amicales d'anciens élèves, des cours d'adultes, et qui n'ont rien à faire lire aux adhérents ainsi groupés. Il advient souvent que les journaux et les brochures envoyés à ces adresses passent dans tout le village. Que s'il y a [p. 40] parmi ces demandeurs des avares qui ne sollicitent l'envoi que parce qu'il sera gratuit, l'œuvre ne peut ni ne veut le savoir: mieux vaut donner en vain que de refuser à tort. Nous sommes assurés d'ailleurs que les abus sont peu nombreux.
-
 [footnote: (1) Avant-projet rédigé en avril 1899.]
+
+Les destinataires des *Journaux* sont d'abord des instituteurs, cultivateurs, ouvriers qui ont connu l'œuvre par les revues pédagogiques, les journaux locaux, ou les relations personnelles, et qui, dans leur désir de s'instruire, se sont adressés directement à elle. (2) Le plus grand nombre de ces correspondants spontanés sont des instituteurs qui ont créé des associations amicales d'anciens élèves, des cours d'adultes, et qui n'ont rien à faire lire aux adhérents ainsi groupés. Il advient souvent que les journaux et les brochures envoyés à ces adresses passent dans tout le village. Que s'il y a [p. 40] parmi ces demandeurs des avares qui ne sollicitent l'envoi que parce qu'il sera gratuit, l'œuvre ne peut ni ne veut le savoir: mieux vaut donner en vain que de refuser à tort. Nous sommes assurés d'ailleurs que les abus sont peu nombreux.
 
 [footnote: (2) Une lettre entre mille: « Monsieur, J'ai vu que vous envoyez des journaux gratuits pour tous. Si je vous écris, c'est que je ne suis pas riche et cependant je voudrais en lire pour savoir ce qui se passe dans notre pays et ailleurs, surtout pour notre République. Voilà donc: je vous prie que vous ayez la bonté de m'envoyer un de vos journaux. Je vous dirai que je suis un ouvrier journalier, et cependant j'aimerais à lire. — Pas autre chose à vous dire pour le moment. Agréez donc mes salutations. »]
 

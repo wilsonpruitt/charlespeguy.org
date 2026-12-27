@@ -100,23 +100,23 @@ Le mal vient, pour une grande part aussi, et *l'Union pour l'action morale* l'a 
 
 [footnote: (1) Relire dans *la Revue Socialiste* du 15 juillet 1897 l'excellent article de Charles Henry sur *l'Union pour l'Action morale et le Socialisme.* — *Note de Pierre Deloire.*]
 
+[footnote: (1) Il y a un intérêt à relire ce que tout le monde écrivait de l'Angleterre il y a trois ans.]
+
 Nous croyons que c'est à nous, socialistes, qu'il revient de fonder un tel journal. M. Anatole Leroy-Beaulieu représente que « le socialisme, à l'affût des causes de destruction, se réjouit, avec une cynique logique, de cette corruption qui nous attriste et nous indigne, se félicitant de tout ce qui détruit la cohésion de la société française, s'applaudissant de tout ce qui énerve les âmes, brise les énergies et prépare la dissolution prochaine de la patrie. » A ces paroles ignorantes ou menteuses, opposons la réalité des vouloirs socialistes:
 
 M. Georges Renard propose, entre autres, le remède suivant:
 
 « 1° Fonder des journaux qui ne seraient plus aux mains d'un financier ou d'actionnaires anonymes, mais qui, soutenus par les cotisations régulières [p. 5] d'un parti ou d'un groupe d'hommes se connaissant et professant les mêmes opinions, seraient la propriété et l'expression de ce parti ou de ce groupe. En bannir soigneusement toute affaire, toute réclame, tout article payé (1). Il ne serait pas impossible que ces journaux honnêtes, s'ils étaient bien rédigés, réussissent, conquissent de l'autorité et réagissent par leur autorité sur les autres. »
 
-[footnote: (1) Il y a un intérêt à relire ce que tout le monde écrivait de l'Angleterre il y a trois ans.]
+[footnote: (1) C'est-à-dire: tout article *mercantile,* et non, bien entendu, tout article *rémunéré.*]
 
 Nous savons en effet que la cité socialiste ne se fera pas sans éléments et que c'est nous qui devons, dès à présent, lui préparer des citoyens. Pour cela voici quel nous imaginons que serait, dans la société bourgeoise, un journal socialiste.
 
 Ce journal agirait envers les bourgeois inconvertissables exactement selon les règles de la morale bourgeoise. Il agirait envers les socialistes et les bourgeois convertissables selon les enseignements de la morale socialiste (2). Par exemple on le vendrait aux bourgeois inconvertissables exactement comme un journal bourgeois; et on le donnerait aux socialistes et aux bourgeois convertissables, car un journal est un moyen d'enseignement, et on doit donner l'enseignement.
 
-Ce journal serait nourri par les socialistes; ceux-ci [p. 6] prendraient sur leur salaire, socialiste ou bourgeois, pour assurer le salaire socialiste des socialistes qui travailleraient au journal.
-
-[footnote: (1) C'est-à-dire: tout article *mercantile,* et non, bien entendu, tout article *rémunéré.*]
-
 [footnote: (2) On pardonnera cette expression à l'inadvertance de notre ami.]
+
+Ce journal serait nourri par les socialistes; ceux-ci [p. 6] prendraient sur leur salaire, socialiste ou bourgeois, pour assurer le salaire socialiste des socialistes qui travailleraient au journal.
 
 Tous les ouvriers qui travailleraient au journal, ouvriers intellectuels et ouvriers manuels, ouvriers écrivains et ouvriers compositeurs d'imprimerie, ouvriers directeurs et ouvriers protes recevraient un salaire socialiste, c'est-à-dire entre eux un salaire égal, puisqu'ils travailleraient tous de leur mieux pour le bien du journal.
 
