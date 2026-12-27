@@ -9,12 +9,14 @@
     {
       "slug": "spartacus",
       "titleFr": "Spartacus",
+      "titleEn": "Spartacus",
       "author": "urbain-gohier",
       "isAvertissement": false
     },
     {
       "slug": "reponse-a-yves-madec",
       "titleFr": "Réponse de M. Chamain à Yves Madec",
+      "titleEn": "M. Chamain's Reply to Yves Madec",
       "author": "anonymous",
       "isAvertissement": false
     }

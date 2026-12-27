@@ -1864,15 +1864,15 @@ Nous réclamons la liberté de la conscience, de la presse, et des assemblées p
 
 Nous réclamons que toute arrestation ait sa justification immédiate devant les tribunaux; (1) que le port d'armes nous soit autorisé. (2)
 
+[footnote: (1) Justification devant faire éviter la durée de la prison préventive et les arrestations arbitraires.]
+
+[footnote: (2) Étant donné l'impossible de désarmer les Kurdes.]
+
 Nous réclamons la diminution du nombre des divisions administratives dans les six provinces (vilayets) arméniennes de Erzeroum, Bitlis, Van, Sivas, Mamouret-ul-Aziz, et Diarbékir.
 
 Cette réduction devra être effectuée de manière à répartir en divisions ethnographiques homogènes les populations des dits vilayets.
 
 Nous réclamons la création d'un poste de gouverneur général de ces six vilayets, poste qui devra être confié dans tous les cas à un Européen, délégué par les Puissances d'accord avec la Porte. Ce fonctionnaire devra gouverner le pays confié à sa gérance au nom de S. M. I. le Sultan, [p. 128] avec le concours d'une assemblée locale, dont les membres seront élus par le suffrage universel, sans distinction ni de race, ni de religion, ni de position sociale.
-
-[footnote: (1) Justification devant faire éviter la durée de la prison préventive et les arrestations arbitraires.]
-
-[footnote: (2) Étant donné l'impossible de désarmer les Kurdes.]
 
 Nous réclamons l'introduction de réformes spéciales correspondant au sens et à l'esprit général de la présente déclaration dans les parties des vilayets d'Adana et d'Aleppo, où les Arméniens forment une partie importante de la population.
 

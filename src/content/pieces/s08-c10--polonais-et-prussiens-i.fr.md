@@ -76,7 +76,6 @@ Une fois les communications coupées avec les frères de race, la langue devient
 
 Il y a une grande mélancolie dans la mort d'une nationalité, quelque petite qu'elle soit.
 
-
 [p. 16] Les Polabes, (1) qui furent les derniers Slaves de l'Elbe, sont morts. Encore dans les premières années du dix-neuvième siècle, Hennings (2) a entendu quelques paysans polabes parler slave. Aujourd'hui, c'est à peine si un folkloriste exercé pourrait relever, dans ce coin du Hanovre, quelques coutumes ou quelques vagues traditions rappelant l'origine étrangère de la population.
 
 [footnote: (1) Sur les Polabes, voyez Tetzner: *Die Slaven in Deutschland.* Braunschweig, 1902, pages 346-387.]

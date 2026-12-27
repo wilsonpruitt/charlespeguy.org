@@ -343,7 +343,7 @@ Ce monopole a une histoire qui n'est pas sans intérêt.
 
 En 1848, emporté par le grand mouvement de réaction générale, l'empereur d'Autriche conclut avec le pape un concordat qui lui livra le monopole de l'enseignement primaire. Ce que fut ce monopole, je n'ai pas besoin de le décrire; vous pouvez le deviner.
 
-En 187o, la période libérale s'accentuant, l'empereur François-Joseph dénonce le concordat et fait le monopole de l'État. Il le fait sur la base où vous pourriez le faire vous-mêmes. Il s'agit de « donner à la jeunesse une éducation religieuse et morale ». C'est à peu près la formule de notre spiritualisme universitaire; et si vous faites le monopole aujourd'hui, c'est la formule que vous serez vous-mêmes obligés de subir.
+En 1870, la période libérale s'accentuant, l'empereur François-Joseph dénonce le concordat et fait le monopole de l'État. Il le fait sur la base où vous pourriez le faire vous-mêmes. Il s'agit de « donner à la jeunesse une éducation religieuse et morale ». C'est à peu près la formule de notre spiritualisme universitaire; et si vous faites le monopole aujourd'hui, c'est la formule que vous serez vous-mêmes obligés de subir.
 
 Ce monopole, les cléricaux le combattirent, comme ils le combattent ici aujourd'hui. Ils ne voulaient pas du monopole de l'État, ils voulaient du monopole du pape. Ils le combattirent avec une très grande énergie. Mais, à ce moment, c'était le libéralisme d'État qui sévissait et le monopole fut voté. Le chef des libéraux, Herbst, disait: « Nous n'avons fait que peu de choses avec les lois interconfessionnelles. Le progrès consiste en ce que nous avons fait ce peu sans le concours de Rome. »
 
