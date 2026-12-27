@@ -19,7 +19,7 @@ Made by `python3 scripts/english-queue.py`, which measures every text; run it ag
 | ☐ | I-9 | Le Socialisme et les intellectuels | Paul Lafargue | 106,687 | 24% | raw scan text: proof first |
 | ☐ | I-10 | Socialisme et collectivisme | Emile Vandervelde | 45,358 | 24% | raw scan text: proof first |
 | ☐ | VI-14 | La séparation des Eglises et de l'Etat | Raoul Allier | 1,002,386 | 0% | raw scan text: proof first |
-| ☐ | VII-4 | La séparation au Sénat | Raoul Allier | 488,460 | 2% | raw scan text: proof first |
+| ☐ | VII-4 | La séparation au Sénat | Raoul Allier | 489,545 | 2% | set in paragraphs |
 
 ## 2. Between half and 85 %: 5 texts, 0.3 million characters of French
 

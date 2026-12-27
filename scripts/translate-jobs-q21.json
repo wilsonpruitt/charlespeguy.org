@@ -1,0 +1,9 @@
+{
+ "run": "q21",
+ "jobs": [
+  {
+   "piece": "s07-c04--la-separation-au-senat",
+   "mode": "fresh"
+  }
+ ]
+}
