@@ -1981,7 +1981,7 @@ De la laisser perdue dans la nuit d'une mort
 Éternelle.
 
 Les péchés de la chair, mais les rémissions de la chair,  
-Ils ne connaissent pas non plus les rémissions charnelles. nelles.  
+Ils ne connaissent pas non plus les rémissions charnelles.  
 Cette rémission infinie, éternelle et d'un seul coup.  
 Et ensemble inséparablement temporelle et charnelle.  
 Quand tout le péché du monde ensemble et d'un seul coup  
