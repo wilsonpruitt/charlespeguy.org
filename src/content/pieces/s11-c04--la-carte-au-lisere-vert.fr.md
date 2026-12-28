@@ -921,7 +921,7 @@ Les soussignés, représentants à l'Assemblée Nationale, déposent sur le bure
 
 ##### PRÉLIMINAIRES DE LA PAIX (1)
 
-[footnote: (1) Les textes des Préliminaires de Paix, Traité de Paix, Articles Additionnels et Convention Additionnelle (douanière et territoriale), sont empruntés à Villefort, Recueil des Traites, t. I, p. 21, 65, 03 et 83.]
+[footnote: (1) Les textes des Préliminaires de Paix, Traité de Paix, Articles Additionnels et Convention Additionnelle (douanière et territoriale), sont empruntés à Villefort, *Recueil des Traités,* t. I, p. 21, 65, 73 et 83.]
 
 [p. 195] (26 février 1871)
 
@@ -999,7 +999,9 @@ Dans les départements occupés, la perception des impôts, après la ratificati
 
 Il est bien entendu que les présentes ne peuvent donner à l'autorité militaire allemande aucun droit sur les parties du territoire qu'elle n'occupe point actuellement.
 
-ARTICLE IO Les présentes seront immédiatement soumises à la ratification de l'Assemblée Nationale française siégeant à Bordeaux et de S. M. l'Empereur d'Allemagne.
+###### ARTICLE 10
+
+Les présentes seront immédiatement soumises à la ratification de l'Assemblée Nationale française siégeant à Bordeaux et de S. M. l'Empereur d'Allemagne.
 
 [p. 201] En foi de quoi les soussignés ont revêtu le présent Traité préliminaire de leurs signatures et de leurs sceaux.
 
@@ -1015,11 +1017,11 @@ Versailles, le 26 février 1871.
 
 Comte de BRAY-STEINBURG. MITTNACHT.
 
-Baron de WAEGHTER. JOLLY.
+Baron de WAECHTER. JOLLY.
 
 ##### TRAITÉ DE PAIX
 
-(Io mai 18g1)
+(10 mai 1871)
 
 M. Jules Favre, Ministre des affaires étrangères de la République française,
 
@@ -1027,7 +1029,9 @@ M. Augustin-Thomas-Joseph Pouyer-Quertier, Ministre des finances de la Républiq
 
 Et M. Marc-Thomas-Eugène de Goulard, membre de l'Assemblée nationale,
 
-Stipulant au nom de la République française, d'un côté; De Tautre,
+Stipulant au nom de la République française, d'un côté;
+
+De l'autre,
 
 Le prince Othon de Bismarck-Schœnhausen, Chancelier de l'Empire Germanique,
 
