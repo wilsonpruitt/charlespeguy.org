@@ -5,11 +5,83 @@ lang: fr
 title: Jean-Christophe à Paris. Antoinette
 author: romain-rolland
 isAvertissement: false
-wordCount: 36363
-translationNotes: "French text corrected against the page images of the 1908 cahier (archive.org, s9cahiersdelaqui15pg), whose wording is earlier than that of the later collected edition; opening pages, printing notice, section breaks, italics and page numbers restored."
+wordCount: 36974
+translationNotes: "French text corrected against the page images of the 1908 cahier (archive.org, s9cahiersdelaqui15pg), whose wording is earlier than that of the later collected edition; Péguy's opening note, opening pages, printing notice, section breaks, italics and page numbers restored."
 ---
 
 *[Premières pages.]*
+
+[p. IX] Note du gérant. — *De ce* petit index *il résulte que* Jean-Christophe *se compose de quatre livres:*
+
+*Le premier livre,* l'aube, *formait le neuvième cahier de la cinquième série; marqué deux francs, ce cahier se vend aujourd'hui trois francs cinquante;*
+
+*Le deuxième livre,* le matin, *formait le dixième cahier de la cinquième série; marqué deux francs, ce cahier se vend aujourd'hui trois francs cinquante;*
+
+*Le troisième livre,* l'adolescent, *formait le huitième cahier de la sixième série; marqué trois francs cinquante, ce cahier se vend aujourd'hui trois francs cinquante;*
+
+*Le quatrième livre,* la révolte, *se composait lui-même de trois parties qui formaient respectivement trois cahiers:*
+
+*La première partie de ce quatrième livre,* Sables mouvants, *formait le quatrième cahier de la huitième série; marqué trois francs, ce cahier se vend aujourd'hui trois francs;*
+
+*La deuxième partie de ce quatrième livre,* l'enlisement, *formait le sixième cahier de la huitième série; marqué trois francs, ce cahier se vend aujourd'hui trois francs;*
+
+[p. X] *La troisième partie de ce quatrième livre,* la délivrance, *formait le neuvième cahier de la huitième série; marqué trois francs, ce cahier se vend aujourd'hui trois francs.*
+
+*Ainsi publié en six cahiers pour les quatre livres, le* Jean-Christophe *est un ouvrage complet. Nous rappelons que cette édition du* Jean-Christophe *dans les cahiers en est la première édition; qu'elle en est l'édition complète; qu'elle en est la seule édition complète; qu'elle a été tirée à un petit nombre d'exemplaires; qu'elle ne sera pas réimprimée. Je crois devoir ajouter qu'il ne nous en reste aujourd'hui qu'un très petit nombre d'exemplaires.*
+
+*Dans l'édition Ollendorff, qui est une édition de grand public, le* Jean-Christophe *ne forme que quatre volumes, soit un volume par livre:*
+
+*Premier volume, le premier livre,* l'aube, *un volume à trois francs cinquante;*
+
+*Deuxième volume, le deuxième livre,* le matin, *un volume à trois francs cinquante;*
+
+*Troisième volume, le troisième livre,* l'adolescent, *un volume à trois francs cinquante;*
+
+*Quatrième volume, et dernier, le quatrième livre, et dernier,* la révolte, *un volume à trois francs cinquante.*
+
+*Non seulement ces quatre volumes de l'édition Ollendorff sont en vente à la* librairie des cahiers; *mais nous* [p. XI] *demandons naturellement à nos amis et à nos abonnés de continuer à se pourvoir de ces volumes, autant qu'ils en auront besoin, en adressant leurs commandes à M. André Bourgeois à la* librairie des cahiers.
+
+*Le* Jean-Christophe, *qui forme un premier ouvrage, est ainsi achevé dans ces deux éditions.*
+
+*Avec le treizième cahier de la présente neuvième série commençait un deuxième ouvrage, intitulé* Jean-Christophe à Paris.
+
+*Ce nouvel ouvrage se composera lui-même de deux livres, séparés par un* épisode:
+
+PREMIER LIVRE: La Foire sur la Place, *treizième et quatorzième cahiers de la neuvième série;*
+
+Antoinette, ÉPISODE: *c'est le présent quinzième cahier de la neuvième série;*
+
+DEUXIÈME LIVRE: Dans la Maison, *cahiers à paraître dans la dixième série.*
+
+*Pour ce* Jean-Christophe à Paris *comme pour le* Jean-Christophe *il a été bien entendu que cette édition des cahiers en est la première édition; qu'elle en est une édition complète; qu'elle en est la seule édition complète; qu'elle est tirée à un petit nombre d'exemplaires; qu'elle ne sera pas réimprimée.*
+
+[p. XII] *Enfin en même temps que ces trois cahiers paraît chez Hachette un volume de critique musicale intitulé* **Musiciens d'aujourd'hui.** *Sommaire de ce volume:*
+
+1. — Berlioz;
+
+2. — Wagner: *Siegfried;*
+
+3. — — *Tristan;*
+
+4. — Camille Saint-Saëns;
+
+5. — Vincent d'Indy;
+
+6. — Richard Strauss;
+
+7. — Hugo Wolf;
+
+8. — Dom Lorenzo Perosi;
+
+9. — Musique française et musique allemande;
+
+10. — *Pelléas et Mélisande* de Claude Debussy;
+
+11. — Le Renouveau: Esquisse du mouvement musical à Paris depuis 1870.
+
+*un volume à trois francs cinquante, en vente à la* librairie des cahiers.
+
+* * *
 
 [p. 1] *Jean-Christophe à Paris*
 
