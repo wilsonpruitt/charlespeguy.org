@@ -22,7 +22,7 @@ Some may be complete but terse; look before replacing.
 | | Cahier | Text | Author | French, characters | English | French text |
 |---|---|---|---|---:|---|---|
 
-## 3. Full length, but never checked page by page: 58 texts, 10.2 million characters of French
+## 3. Full length, but never checked page by page: 57 texts, 10.1 million characters of French
 
 These need page numbers put into the English and a read against the French, not a new translation.
 
@@ -77,7 +77,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XII-8 | Mes maîtres et mes amis | Paul Milliet | 198,138 | 98% | raw scan text: proof first |
 | ☐ | XIII-1 | Voyage d'études en Italie | Paul Milliet | 178,768 | 100% | raw scan text: proof first |
 | ☐ | XIII-3 | La guerre de France | Paul Milliet | 222,495 | 95% | set in paragraphs |
-| ☐ | XIII-5 | Jean-Christophe. Le buisson ardent. 1 | Romain Rolland | 177,651 | 98% | set in paragraphs |
 | ☐ | XIII-6 | Jean-Christophe. Le buisson ardent. 2 | Romain Rolland | 206,035 | 97% | set in paragraphs |
 | ☐ | XIII-8 | Dostoïevski | Andre Suares | 122,339 | 101% | set in paragraphs |
 | ☐ | XIV-1 | De Napoléon | Andre Suares | 35,328 | 99% | set in paragraphs |
@@ -87,6 +86,6 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XV-5 | François Villon | Andre Suares | 66,753 | 102% | raw scan text: proof first |
 | ☐ | XV-6 | L'Exode | Georges Delahache | 339,016 | 99% | raw scan text: proof first |
 
-## Done: 225 texts
+## Done: 226 texts
 
 Full length, with page numbers.
