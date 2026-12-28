@@ -394,4 +394,5 @@ The Boutique des Cahiers, 8 rue de la Sorbonne, as the front door: the green sho
 - [x] **VI-8** *L'adolescent* French checked against the page images: opening pages, part titles, section breaks, italics and closing notices restored.
 - [x] **V-10** *Le matin* French restored from the page images of the 1904 cahier (English to redo)
 - [x] **V-9** *L'aube* French restored from the page images of the 1904 cahier (English to redo)
+- [x] **VIII-4, VI-8, V-10 and V-9** English redone from the restored French (Opus 5.6 batch q40, $4.10 measured). All 13 *Jean-Christophe* cahiers now follow the cahier text in both languages.
 - [ ] The other *Jean-Christophe* cahiers (IX-13, IX-15 and others) also carry the later edition's text and probably differ from the cahiers in the same way: not checked; paused by Wilson 2026-12-27, with the other texts that need Gallica scans.
