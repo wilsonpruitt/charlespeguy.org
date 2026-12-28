@@ -770,9 +770,7 @@ Enfin elles arrivèrent: va-t-il se mettre au travail, cette fois? — Non. Il r
 
 Tant de peines ne réussissaient même point à assurer le transport des marbres. Sur six colonnes monolithiques envoyées à Florence, quatre se brisèrent en route, une à Florence même. Il était la dupe de ses ouvriers.
 
-A la fin, le pape et le cardinal de Médicis s'impatientèrent de tant de temps précieux, inutilement perdu au
-
-[p. 75] milieu des carrières et des chemins boueux. Le 10 mars 1520, un bref du pape délia Michel-Ange du contrat de 1518 pour la façade de Saint-Laurent. Michel-Ange n'en reçut avis que par l'arrivée à Pietrasanta des équipes d'ouvriers envoyés pour le remplacer. Il en fut cruellement blessé.
+A la fin, le pape et le cardinal de Médicis s'impatientèrent de tant de temps précieux, inutilement perdu au [p. 75] milieu des carrières et des chemins boueux. Le 10 mars 1520, un bref du pape délia Michel-Ange du contrat de 1518 pour la façade de Saint-Laurent. Michel-Ange n'en reçut avis que par l'arrivée à Pietrasanta des équipes d'ouvriers envoyés pour le remplacer. Il en fut cruellement blessé.
 
 « Je ne compte pas au cardinal, dit-il, les trois ans que j'ai perdus ici. Je ne lui compte pas que je suis ruiné par cette œuvre de Saint-Laurent. Je ne lui compte pas le très grand affront que l'on m'a fait, en me donnant cette commande, et puis en me la retirant: et je ne sais pas seulement pourquoi! Je ne lui compte pas tout ce que j'ai perdu et tout ce que j'ai dépensé... Et maintenant, cela peut se résumer ainsi: le pape Léon reprend la carrière avec les blocs taillés; il me reste l'argent que j'ai en main: — 500 ducats; — et l'on me rend ma liberté! » (1)
 
