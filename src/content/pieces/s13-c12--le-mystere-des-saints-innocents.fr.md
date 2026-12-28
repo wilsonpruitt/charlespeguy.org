@@ -176,7 +176,7 @@ Or mon fils le leur a dit: *Il faut laisser les morts ensevelir leurs morts.*
 
 * * *
 
-Hélas mon fils, hélas mou fils, hélas mon fils;  
+Hélas mon fils, hélas mon fils, hélas mon fils;  
 Mon fils qui sur la croix avait une peau sèche comme une sèche écorce;  
 une peau flétrie, une peau ridée, une peau tannée;  
 une peau qui se fendait sous les clous;  
@@ -185,7 +185,7 @@ mon fils avait été un tendre enfant laiteux;
 * * *
 
 une enfance, un bourgeonnement, une promesse, un engagement;  
-un essai; une origine; un commencement de rédempteur ;  
+un essai; une origine; un commencement de rédempteur;  
 une espérance de salut, une espérance de rédemption.
 
 * * *
@@ -307,7 +307,7 @@ Et qui ne s'occupe de rien,
 Et qui voit le monde dans les yeux de sa mère, et de sa nourrice,  
 Et qui ne le voit et ne le regarde que là,  
 [p. 31] Celui-là m'est agréable, dit Dieu.  
-Mais celui qui fait des combinaisons, celui qui en luimême pour demain dans sa tête  
+Mais celui qui fait des combinaisons, celui qui en lui-même pour demain dans sa tête  
 Travaille comme un mercenaire.  
 Travaille affreusement comme un esclave qui tourne une roue éternelle.  
 (Et entre nous comme un imbécile).  
@@ -748,7 +748,7 @@ En tête marche la lourde flotte des *Pater* et c'est une flotte innombrable.
 C'est dans cette formation qu'ils m'attaquent. Je pense que vous m'avez compris.  
 *Le royaume du ciel souffre la force, et les hommes de force le prendront de force.* Ils le savent bien. Mon fils leur a tout dit. *Regnum cœli,* le royaume du ciel. Ou *regnum cœlorum,* le royaume des cieux.  
 *Regnum cœli vim patitur. Et violenti rapient illud. Ou rapiunt.* Le royaume du ciel souffre la violence. Et les violents le violent. Ou le violeront.  
-Comment voulez-vous que je me défende. Mon fils leur a tout dit. Et non seulement cela. Mais dans le temps il s'est mis à leur tête. Et ils sont comme une grande flotte antique, comme une flotte innombrable qui s'attaquerait au grand roi. Derrière le point, derrière l'extrême point de cette extrême pointe cette extrême pointe s'avance et derrière et se tenant serrée comme un faisceau que je ne puis rompre cette pointe ellemême et aussitôt derrière s'avancent effrontément ces lourdes trirèmes antiques et elles fendent, plus [p. 53] serrées que la phalange macédonienne, impudemment elles fendent le flot de ma colère, et de la colère de ma justice.  
+Comment voulez-vous que je me défende. Mon fils leur a tout dit. Et non seulement cela. Mais dans le temps il s'est mis à leur tête. Et ils sont comme une grande flotte antique, comme une flotte innombrable qui s'attaquerait au grand roi. Derrière le point, derrière l'extrême point de cette extrême pointe cette extrême pointe s'avance et derrière et se tenant serrée comme un faisceau que je ne puis rompre cette pointe elle-même et aussitôt derrière s'avancent effrontément ces lourdes trirèmes antiques et elles fendent, plus [p. 53] serrées que la phalange macédonienne, impudemment elles fendent le flot de ma colère, et de la colère de ma justice.  
 (Et de la justice de ma colère).  
 Liées comme un faisceau d'hommes à la guerre elles s'avancent lourdement portées sur leurs trois rangs de rames.  
 Et cette flotte est plus innombrable que la flotte des Achéens.  
@@ -798,7 +798,7 @@ Car ils me présentent cet angle et je ne puis les prendre que sous cet angle.
 Et les flottes puniques et les flottes romaines;  
 Et les flottes anglaises et les flottes françaises  
 Qu'une lame de fond roule éternellement.  
-Ici s'avance une flotte que nulle lame de fond'de ma colère ne roulera jamais.  
+Ici s'avance une flotte que nulle lame de fond de ma colère ne roulera jamais.  
 Et dérobés les uns derrière les autres je découvre une flotte innombrable.  
 Et les derniers se perdent comme dans une brume à l'horizon de mon regard.  
 Et dans cette flotte innombrable je découvre trois flottes également innombrables.  
@@ -1535,7 +1535,7 @@ Ce corps que j'ai (et qu'ils aiment tant) tomberait en poussière et en lambeaux
 Et en cette sale farine granuleuse et ne me reviendrait jamais plus.  
 C'est une gangrène irrévocable et qui ne retourne jamais en arrière.  
 Or ils y tiennent à leur corps. On dirait qu'ils croient qu'ils n'ont que ça.  
-'Ils savent pourtant bien qu'ils ont une âme. La vie est l'union de l'âme et du corps,  
+Ils savent pourtant bien qu'ils ont une âme. La vie est l'union de l'âme et du corps,  
 La mort est leur séparation. Mais leur corps leur paraît  
 Solide et bon vivant.  
 Ils ont l'impression que la lèpre anéantira tout leur corps et qu'elle les tiendra jusqu'au bout (ils ne considèrent point qu'au bout de ce bout  
@@ -1570,7 +1570,7 @@ Les Pharisiens poussent des cris sur celui qui ne veut pas attraper la lèpre.
 Et ils sont scandalisés, ces vertueux.  
 Mais moi qui ne suis pas vertueux,  
 Dit Dieu,  
-Je ne pousse pas des cris et-je ne suis pas scandalisé.
+Je ne pousse pas des cris et je ne suis pas scandalisé.
 
 * * *
 
@@ -1624,9 +1624,9 @@ Ils ne sont pas assez purs. Le seul royaume du ciel se prend par effraction.
 * * *
 
 Les Pharisiens courent sus à l'homme qui ne veut pas attraper la lèpre.  
-Voyez comme au contraire le Saint-le reprend doucement.  
+Voyez comme au contraire le Saint le reprend doucement.  
 Le Saint est envahi d'une peine affreuse à cette parole du pécheur.  
-Mais il absorbe, il dévore sa peine et la souffre luimême pour lui-même en lui-même.  
+Mais il absorbe, il dévore sa peine et la souffre lui-même pour lui-même en lui-même.  
 Et voyez comme il reprend doucement le pécheur.
 
 * * *
@@ -1643,7 +1643,7 @@ Et comme je reprends doucement le pécheur.
 Qu'il avait fait venir s'en soient partis. Il attend qu'ils soient seuls. Il ne veut pas  
 Faire un semblant d'affront à un baron français),  
 *il m'appela tout seul, et me fit seoir à ses pieds et me dit:*  
-« *Comment me dites-vous hier ce?* »  
+« *Comment me dîtes-vous hier ce?* »  
 *Et je lui dis que encore lui disais-je.*
 
 * * *
@@ -1682,7 +1682,7 @@ Libre, gratuite.
 [p. 96] *Et il me dit: « Vous dîtes comme vif étourdi;*  
 (Rien de plus, comme vif étourdi, comme vif étourneau);  
 *car vous devez savoir que nulle si laide lèpre n'est comme d'être en péché mortel, pour ce que l'âme qui est en péché mortel est semblable au diable: par quoi nulle si laide lèpre ne peut être.*  
-« *ce Et bien est vrai que quand l'homme meurt, il est guéri de la lèpre du corps; mais quand l'homme qui a fait le péché mortel meurt, il ne sait pas ni n'est certain que il ait eu en sa vie telle repentance que Dieu lui ait pardonné: par quoi grand peur doit avoir que cette lèpre lui dure tant comme Dieu sera en paradis. Si vous prie, fit-il, tant comme je puis, que vous mettiez votre cœur à ce, pour l'amour de Dieu et de moi, que vous aimassiez mieux que tout méchef avînt au corps, de lèpre et de toute maladie, que ce que le péché mortel vint à l'âme de vous.*
+« *Et bien est vrai que quand l'homme meurt, il est guéri de la lèpre du corps; mais quand l'homme qui a fait le péché mortel meurt, il ne sait pas ni n'est certain que il ait eu en sa vie telle repentance que Dieu lui ait pardonné: par quoi grand peur doit avoir que cette lèpre lui dure tant comme Dieu sera en paradis. Si vous prie, fit-il, tant comme je puis, que vous mettiez votre cœur à ce, pour l'amour de Dieu et de moi, que vous aimassiez mieux que tout méchef avînt au corps, de lèpre et de toute maladie, que ce que le péché mortel vint à l'âme de vous.*
 
 * * *
 
@@ -1719,7 +1719,7 @@ Il tremble que son fidèle Joinville ne fasse pas son salut.
 [p. 98] Et il demande à Joinville, il sollicite que le fidèle Joinville  
 Fasse son salut. Veuille bien faire son salut. Quelle sollicitation. Il a soin de le prendre à part. Il attend que les deux frères soient partis.  
 Quelle douceur, quel père parlerait plus doucement à son fils.  
-*Comment me dites-vous hier ce?*  
+*Comment me dîtes-vous hier ce?*  
 *Et je lui dis que encore lui disais-je.*  
 *Et il me dit: Vous dîtes comme hastis musars;*  
 (comme hâtif musard, comme hâtif étourdi,  
@@ -2134,7 +2134,7 @@ Ils ne supporteront plus que la fraîcheur du baume.
 Comme un blessé fiévreux.  
 Et qu'ils n'auront (plus) aucun goût pour mon paradis  
 Et pour ma vie éternelle.  
-Et que tout ce que je pourrai mettre sur tant de blessures ;  
+Et que tout ce que je pourrai mettre sur tant de blessures;  
 Sur tant de cicatrices et sur tant de sacrifices;  
 Et sur l'amertume de tant de calices;  
 Et sur les ingratitudes de tant de malices;  
@@ -2271,7 +2271,8 @@ Ainsi devant toute histoire et devant toute similitude du Nouveau Testament
 Marche une histoire de l'Ancien Testament qui est sa parallèle et qui est sa pareille.  
 *Un homme avait deux fils. Un homme avait douze fils.* Et ainsi devant toute sœur chrétienne  
 S'avance une sœur juive qui est sa sœur aînée et qui l'annonce et qui va devant.  
-Et qui a posé sa tente dans le désert. Et le puits de Rébecca  \n[p. 122] Avait été creusé avant le puits de la Samaritaine.  
+Et qui a posé sa tente dans le désert. Et le puits de Rébecca  
+[p. 122] Avait été creusé avant le puits de la Samaritaine.  
 Or entre toutes une histoire a planté sa tente.  
 Et avant l'histoire de l'homme qui avait deux fils  
 Mon enfant c'est l'histoire de l'homme qui avait douze fils.  
@@ -2499,7 +2500,7 @@ MADAME GERVAISE
 
 *Cependant les Madianites vendirent Joseph en Égypte.*
 
-Un homme avait douze fils. Or celui qu'il aimait plus que tous les autres *(Israël aimait Joseph plus que [p. 131] tous ses autres enfants, parce qu'il l'avait eu étant déjà vieux, et il lui avait fait faire une robe de plusieurs couleurs)* celui-là même était esclave en Egypte et il croyait qu'il était mort.  
+Un homme avait douze fils. Or celui qu'il aimait plus que tous les autres *(Israël aimait Joseph plus que [p. 131] tous ses autres enfants, parce qu'il l'avait eu étant déjà vieux, et il lui avait fait faire une robe de plusieurs couleurs)* celui-là même était esclave en Égypte et il croyait qu'il était mort.  
 Or c'est pour cela même qu'il en eut plus tard cette grande joie.  
 Qu'il ne pouvait pas en avoir autrement.
 
@@ -2509,7 +2510,7 @@ JEANNETTE
 
 MADAME GERVAISE
 
-*Pharaon dit encore à Joseph: Je vous établis aujourd' hui pour commander à toute l'Égypte.*
+*Pharaon dit encore à Joseph: Je vous établis aujourd'hui pour commander à toute l'Égypte.*
 
 JEANNETTE
 
@@ -2675,7 +2676,7 @@ JEANNETTE
 
 *dans la rigueur de cette famine.*
 
-*Cependant Jacob ayant oui dire qu'on vendait du blé en Égypte, dit à ses enfants: Pourquoi négligez-vous?*
+*Cependant Jacob ayant ouï dire qu'on vendait du blé en Égypte, dit à ses enfants: Pourquoi négligez-vous?*
 
 *J'ai appris qu'on vend du blé en Égypte; allez-y acheter [p. 137] ce qui nous est nécessaire, afin que nous puissions vivre et que nous ne mourions pas de faim.*
 
@@ -2890,7 +2891,7 @@ MADAME GERVAISE
 
 [p. 147] JEANNETTE
 
-*Je prie mon Dieu le tout-puissant de vous le rendre favorable, qu'il renvoyé avec vous votre frère qu'il tient prisonnier, et Benjamin: cependant je demeurerai seul, comme si j'étais sans enfants.*
+*Je prie mon Dieu le tout-puissant de vous le rendre favorable, qu'il renvoye avec vous votre frère qu'il tient prisonnier, et Benjamin: cependant je demeurerai seul, comme si j'étais sans enfants.*
 
 MADAME GERVAISE
 
@@ -3028,11 +3029,11 @@ JEANNETTE
 
 [p. 154] MADAME GERVAISE
 
-*mon Seigneur. Vous avez demandé d'abord à vos serviteurs : Avez-vous encore votre père ou quelque autre frère?*
+*mon Seigneur. Vous avez demandé d'abord à vos serviteurs: Avez-vous encore votre père ou quelque autre frère?*
 
 *Et nous vous avons répondu, mon Seigneur: Nous avons un père qui est vieux, et un jeune frère qu'il a eu dans sa vieillesse, dont le frère qui était né de la même mère est mort: il ne reste plus que celui-là, et son père l'aime tendrement.*
 
-*Vous dites alors à vos serviteurs: Amenez-le moi, je serai bien aise de le voir.*
+*Vous dîtes alors à vos serviteurs: Amenez-le moi, je serai bien aise de le voir.*
 
 *Mais nous vous répondîmes, mon Seigneur: Cet enfant ne peut quitter son père, car s'il le quitte, il le fera mourir.*
 
@@ -3196,7 +3197,7 @@ MADAME GERVAISE
 
 *Et lorsque Pharaon vous fera venir, et vous demandera: Quelle est votre occupation?*
 
-*vous lui répondrez: Vos serviteurs sont pasteurs depuis leur enfance jusqu'à présent, et nos pères l'ont toujours été comme nous. Vous dire% ceci pour pouvoir demeurer dans la terre de Gessen; parce que les Égyptiens ont en abomination tous-les pasteurs de brebis.*
+*vous lui répondrez: Vos serviteurs sont pasteurs depuis leur enfance jusqu'à présent, et nos pères l'ont toujours été comme nous. Vous direz ceci pour pouvoir demeurer dans la terre de Gessen; parce que les Égyptiens ont en abomination tous les pasteurs de brebis.*
 
 * * *
 
@@ -3204,7 +3205,7 @@ MADAME GERVAISE
 
 *Il présenta aussi au Roi cinq de ses frères;*
 
-*Et le Roi leur ayant demandé: A quoi vous occupez-vous ? ils lui répondirent: Vos serviteurs sont pasteurs de brebis, comme l'ont été nos pères.*
+*Et le Roi leur ayant demandé: A quoi vous occupez-vous? ils lui répondirent: Vos serviteurs sont pasteurs de brebis, comme l'ont été nos pères.*
 
 *Nous sommes venus passer quelque temps dans vos terres, parce que la famine est si grande dans le pays de Chanaan, qu'il n'y a plus d'herbe pour les troupeaux de vos serviteurs. Et nous vous supplions d'agréer que vos serviteurs demeurent dans la terre de Gessen.*
 
@@ -3742,8 +3743,8 @@ Je ne connais rien d'aussi beau dans tout le monde, dit Dieu.
 Qu'un petit joufflu d'enfant, hardi comme un page,  
 Timide comme un ange,  
 [p. 188] Qui dit vingt fois bonjour, vingt fois bonsoir en sautant.  
-Et eu riant et en (se) jouant.  
-Une fois ne lui suffît pas. Il s'en faut. Il n'y a pas de danger.  
+Et en riant et en (se) jouant.  
+Une fois ne lui suffit pas. Il s'en faut. Il n'y a pas de danger.  
 Il leur en faut, de dire bonjour et bonsoir. Ils n'en ont jamais assez.  
 C'est que pour eux la vingtième fois est comme la première. Ils comptent comme moi.  
 C'est ainsi que je compte les heures.
@@ -3762,7 +3763,7 @@ Et pourtant j'en ai vu des beautés dans le monde
 Et je m'y connais. Ma création regorge de beautés.  
 Ma création regorge de merveilles.  
 Il y en a tant qu'on ne sait pas où les mettre.  
-J'ai vu des millions et-des millions d'astres rouler sous mes pieds comme les sables de la mer.  
+J'ai vu des millions et des millions d'astres rouler sous mes pieds comme les sables de la mer.  
 [p. 189] J'ai vu des journées ardentes comme des flammes.  
 Des jours d'été de juin, de juillet et d'août.  
 J'ai vu des soirs d'hiver posés comme un manteau.  
@@ -3785,7 +3786,7 @@ Tenir comme un roc sur le chevalet
 Sous les dents de fer.  
 (Comme un soldat qui tiendrait bon tout seul toute une vie  
 Par foi  
-Pour son général (apparemment'absent).  
+Pour son général (apparemment absent).  
 J'ai vu des martyrs flamber comme des torches  
 [p. 190] Se préparant ainsi les palmes toujours vertes.  
 Et j'ai vu perler sous les griffes de fer  
@@ -3964,7 +3965,7 @@ Et le Pain et le Vin sont des Nourritures adultes, de dures Nourritures d'homme.
 Et ce Vin venait de cette Grappe. Mais ce lait et ce miel venaient des ruisseaux mêmes.  
 *Et étant allés jusqu'au Torrent-de-la-grappe de raisin, [p. 198] ils coupèrent une branche de vigne avec sa grappe, que deux hommes portèrent sur un levier. Ils prirent aussi des grenades et des figues de ce lieu-là,*
 
-*qui fut appelé depuis Nehel-escol, le Torrent-de-la Grappe, parce que les enfants d'Israël emportèrent de là cette grappe de raisin.*
+*qui fut appelé depuis Nehel-escol, le Torrent-de-la-Grappe, parce que les enfants d'Israël emportèrent de là cette grappe de raisin.*
 
 * * *
 
@@ -4430,7 +4431,7 @@ De sang, de larmes;
 Matthieu, et Marc, et Luc, et Jean;  
 et le jeune homme, et le lion, et le taureau, et l'aigle;
 
-*Nemo, personne,* c'est-à-dire pas même Pierre le Fondateur ;
+*Nemo, personne,* c'est-à-dire pas même Pierre le Fondateur;
 
 Et pas même ceux qui trouvèrent la mort combattant pour la délivrance du Saint-Sépulcre;
 
@@ -4595,7 +4596,7 @@ Comme des détrousseurs de cadavres et ils se sont détroussés eux-mêmes et ce
 Que le royaume des cieux et la vie éternelle. *Hi empti sunt ex hominibus.* Eux seuls,  
 Qui seuls peut-être sur terre non seulement n'avaient jamais chanté les louanges de Dieu,  
 Mais n'avaient jamais prononcé même mon nom ni le nom de mon fils,  
-Eux seuls aussi ne'portent point aux commissures des lèvres l'ineffaçable pli,  
+Eux seuls aussi ne portent point aux commissures des lèvres l'ineffaçable pli,  
 Ce pli de l'infortune et de l'ingratitude  
 Et d'une amertume qui ne sera jamais rassasiée. Or si nous avons fait d'eux ce que vous voyez, dit Dieu,  
 [p. 227] Il y en a sept raisons que je veux bien vous dire.
@@ -4859,7 +4860,7 @@ Entendant littéralement par là que les *autres* martyrs sont les fruits mais q
 
 SALVETE *flores Martyrum,*
 
-*Salut FLEURs des Martyrs.*
+*Salut FLEURS des Martyrs.*
 
 Couchés sur le chevalet, liés au chevalet comme des fruits liés à l'espalier  
 Les autres martyrs, vingt siècles de martyrs  
