@@ -787,9 +787,9 @@ Elle dit adieu à Christophe, sans tendresse, avec la hâte d'un voyageur press�
 
 Il prit l'arme; le long oubli où elle était restée l'avait rouillée; mais le fonctionnement était bon. Peut-être la cartouche avait-elle été détériorée par l'air. — Anna tendit la main vers l'arme.
 
-— Assez! supplia-t-il. Elle reprit le revolver.
+— Assez! supplia-t-il.
 
-Elle ordonna:
+Elle reprit le revolver. Elle ordonna:
 
 — Les cartouches!
 
@@ -819,7 +819,9 @@ Elle le regarda encore, avec la même expression, brusquement éclata de rire; p
 
 — Ah! mon Dieu! oublier!...
 
-[p. 224] Le sommeil la reprit. Elle fut calme jusqu'au jour. Vers l'aube, elle fit quelque mouvement; Braun lui souleva la tête, pour lui donner à boire; elle avala docilement quelques gorgées, et, se penchant vers les mains de Braun, elle les embrassa. Elle s'assoupit de nouveau.
+[p. 224] Le sommeil la reprit. Elle fut calme jusqu'au jour.
+
+Vers l'aube, elle fit quelque mouvement; Braun lui souleva la tête, pour lui donner à boire; elle avala docilement quelques gorgées, et, se penchant vers les mains de Braun, elle les embrassa. Elle s'assoupit de nouveau.
 
 Le samedi matin, elle s'éveilla vers neuf heures. Sans dire un mot, elle sortit les jambes du lit, et voulut descendre. Braun se précipita vers elle et essaya de la recoucher. Elle s'obstina. Il lui demanda ce qu'elle voulait faire. Elle répondit:
 
