@@ -391,4 +391,5 @@ The Boutique des Cahiers, 8 rue de la Sorbonne, as the front door: the green sho
 - [x] **VIII-6** *La Révolte 2, L'Enlisement*: French restored from the 1906 page images, with Péguy's opening note. English to follow.
 - [x] **VIII-4** *La Révolte 1, Sables mouvants*: French restored from the 1906 page images, with Péguy's opening note. English to follow.
 - [x] **VIII-9 and VIII-6** English redone from the restored French (Opus 5.6 batch q39, $1.69 measured).
+- [x] **VI-8** *L'adolescent* French checked against the page images: opening pages, part titles, section breaks, italics and closing notices restored.
 - [ ] The other *Jean-Christophe* cahiers (IX-13, IX-15 and others) also carry the later edition's text and probably differ from the cahiers in the same way: not checked; paused by Wilson 2026-12-27, with the other texts that need Gallica scans.
