@@ -660,7 +660,7 @@ Bel entourage, et bien digne de lui.
 
 GLAUCOS
 
-L'autre jour, au temple de Délion, il chassa les vendeurs d'encens et de myrrhe qui se trouvaient à l'entrée. Cela m'a paru singulier de quelqu'un qui se dit dieu!"
+L'autre jour, au temple de Délion, il chassa les vendeurs d'encens et de myrrhe qui se trouvaient à l'entrée. Cela m'a paru singulier de quelqu'un qui se dit dieu!
 
 PENTHÉE
 
@@ -736,7 +736,7 @@ On me l'a raconté; pour moi je n'ai vu que la fontaine.
 
 PENTHÉE
 
-— Continue ton récit.
+Continue ton récit.
 
 GLAUCOS
 
@@ -748,7 +748,7 @@ Et ce miracle-là, l'as-tu vu?
 
 GLAUCOS
 
-— Je n'ai pas vu le vin, mais j'ai vu le bâton.
+Je n'ai pas vu le vin, mais j'ai vu le bâton.
 
 PENTHÉE
 
