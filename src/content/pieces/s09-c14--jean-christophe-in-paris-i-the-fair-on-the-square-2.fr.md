@@ -363,9 +363,9 @@ Les politiciens français ne s'en faisaient pas faute. Leur despotisme se tempé
 
 Christophe retrouva là Lucien Lévy-Cœur. Il ne fut pas trop étonné d'apprendre que Lucien Lévy-Cœur était socialiste. Il pensa simplement qu'il fallait que le socialisme fût bien sûr de réussir pour que Lucien Lévy-Cœur vînt à lui. Mais il ne savait pas que Lucien Lévy-Cœur avait trouvé moyen d'être tout aussi bien vu dans [p. 185] le camp opposé, où il avait réussi à se faire l'ami des personnalités les plus antilibérales, voire même antisémites, de l'art et de la politique. Il demanda à Achille Roussin:
 
-— Comment pouvez-vous garder de tels hommes avec vous? Achille
+— Comment pouvez-vous garder de tels hommes avec vous?
 
-Roussin répondit:
+Achille Roussin répondit:
 
 — Il a tant de talent! Et puis, il travaille pour nous, il détruit le vieux monde.
 
