@@ -2,7 +2,7 @@
 cahier: s07-c07
 pieceSlug: les-suppliants-paralleles
 lang: en
-title: Les suppliants parallèles
+title: The Parallel Suppliants
 author: charles-peguy
 isAvertissement: false
 translationDate: "2026-12-27"
