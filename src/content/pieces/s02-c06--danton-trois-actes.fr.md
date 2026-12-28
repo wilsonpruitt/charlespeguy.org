@@ -463,7 +463,7 @@ Tout le monde s'en mêle aujourd'hui, le résultat est médiocre.
 
 CAMILLE
 
-Pauvre République! Qu'ont-ils fait de toi?- O campagnes fleuries, terre rajeunie, dont l'air est plus léger et la lumière plus limpide, depuis que la claire raison a de son souffle frais chassé du ciel français les tristes superstitions et les vieux saints gothiques, — rondes de jeunes gens dansant dans les prairies, — héroïques armées, poitrines fraternelles, mur d'airain où les lances de l'Europe se brisent, — joie de la beauté, des formes harmonieuses, entretiens du Portique, nobles Panathénées, où les filles aux bras blancs passent, enveloppées de souples draperies, — liberté de vivre, plaisir vainqueur de tout ce qui est laid, hypocrite ou morose, — République d'Aspasie et du bel Alcibiade, qu'es-tu devenue? — Un bonnet rouge, une chemise sale, une voix enrouée, les idées fixes d'un maniaque, la férule pédante d'un magister d'Arras!
+Pauvre République! Qu'ont-ils fait de toi? — O campagnes fleuries, terre rajeunie, dont l'air est plus léger et la lumière plus limpide, depuis que la claire raison a de son souffle frais chassé du ciel français les tristes superstitions et les vieux saints gothiques, — rondes de jeunes gens dansant dans les prairies, — héroïques armées, poitrines fraternelles, mur d'airain où les lances de l'Europe se brisent, — joie de la beauté, des formes harmonieuses, entretiens du Portique, nobles Panathénées, où les filles aux bras blancs passent, enveloppées de souples draperies, — liberté de vivre, plaisir vainqueur de tout ce qui est laid, hypocrite ou morose, — République d'Aspasie et du bel Alcibiade, qu'es-tu devenue? — Un bonnet rouge, une chemise sale, une voix enrouée, les idées fixes d'un maniaque, la férule pédante d'un magister d'Arras!
 
 HÉRAULT
 
@@ -1063,7 +1063,7 @@ J'ai tort sans doute de prêter à mes adversaires ma générosité. Mais le sou
 
 ROBESPIERRE
 
-Je ne 'crois point un homme indispensable à la patrie.
+Je ne crois point un homme indispensable à la patrie.
 
 DANTON
 
@@ -1173,7 +1173,7 @@ ROBESPIERRE
 
 Hérault est arrêté.
 
-DANTON, *CAMILLE*
+DANTON, CAMILLE
 
 Arrêté? Il sort d'ici.
 
@@ -1635,7 +1635,7 @@ Qu'est ceci?
 
 ÉLÉONORE, *rougissant*
 
-"Un pistolet que Philippe a laissé sur la table, cette nuit, en rentrant.
+Un pistolet que Philippe a laissé sur la table, cette nuit, en rentrant.
 
 ROBESPIERRE, *le lui enlevant et gardant sa main dans la sienne*
 
@@ -2001,7 +2001,7 @@ Et Danton?
 
 BILLAUD
 
-Danton s'agite; il pérore au Palais-Royal. Il| insulte Vadier, moi, tous les patriotes. Desmoulins est avec lui. Ils sont attablés avec Westermann et des catins; ils profèrent des injures obscènes contre le Comité. Le peuple s'attroupe et rit.
+Danton s'agite; il pérore au Palais-Royal. Il insulte Vadier, moi, tous les patriotes. Desmoulins est avec lui. Ils sont attablés avec Westermann et des catins; ils profèrent des injures obscènes contre le Comité. Le peuple s'attroupe et rit.
 
 SAINT-JUST
 
@@ -3027,7 +3027,7 @@ Ne vous adressez pas au peuple.
 
 [p. 130] CAMILLE
 
-A qui veux-tu que je m'adresse? Aux aristocrates? *a)* — J'ai demandé un Comité de clémence; j'ai voulu que ce peuple jouit enfin de la liberté qu'il semble n'avoir conquise que pour satisfaire les rancunes d'une poignée de scélérats. J'ai voulu que les hommes missent fin à leurs querelles, et que l'amour fit d'eux une grande famille fraternellement unie. Il paraît que de tels souhaits sont un crime. — Et moi, j'appelle un crime la furieuse politique qui avilit la nation, qui diffame le peuple, en lui faisant mettre la main dans le sang innocent à la face de l'univers. *b)*
+A qui veux-tu que je m'adresse? Aux aristocrates? *a)* — J'ai demandé un Comité de clémence; j'ai voulu que ce peuple jouît enfin de la liberté qu'il semble n'avoir conquise que pour satisfaire les rancunes d'une poignée de scélérats. J'ai voulu que les hommes missent fin à leurs querelles, et que l'amour fit d'eux une grande famille fraternellement unie. Il paraît que de tels souhaits sont un crime. — Et moi, j'appelle un crime la furieuse politique qui avilit la nation, qui diffame le peuple, en lui faisant mettre la main dans le sang innocent à la face de l'univers. *b)*
 
 LE PRÉSIDENT
 
@@ -3163,7 +3163,7 @@ Danton, ce langage impudent outrage la justice. L'ignominie de vos expressions m
 
 DANTON
 
-Si l'audace est un crime, j'embrasse le crime, Président, je le baise à pleine bouche, et te laisse la vertu: les vaches maigres de Pharaon ne me font point envie. J'aime l'audace et je m'en vante: l'audace aux rudes êtreintes, aux lourdes mamelles, où boivent les héros. La Révolution est fille de l'audace. C'est elle qui fit crouler les Bastilles; c'est elle qui par ma voix lança le peuple de Paris contre la royauté; c'est elle qui par mon poing saisit la tête coupée de Louis le Raccourci par ses grasses oreilles, et la jeta à la face des tyrans et de leur Dieu. *a)*
+Si l'audace est un crime, j'embrasse le crime, Président, je le baise à pleine bouche, et te laisse la vertu: les vaches maigres de Pharaon ne me font point envie. J'aime l'audace et je m'en vante: l'audace aux rudes étreintes, aux lourdes mamelles, où boivent les héros. La Révolution est fille de l'audace. C'est elle qui fit crouler les Bastilles; c'est elle qui par ma voix lança le peuple de Paris contre la royauté; c'est elle qui par mon poing saisit la tête coupée de Louis le Raccourci par ses grasses oreilles, et la jeta à la face des tyrans et de leur Dieu. *a)*
 
 *Le peuple approuve et s'agite.*
 
@@ -3905,7 +3905,7 @@ Pourquoi ne profites-tu pas de l'émotion du peuple? Il est près de se battre.
 
 DANTON
 
-Cette canaille! allons donc! — Public de cabotins! — Ils s'amusent du spectacle que nous leur donnons; ils sont là pour applaudir à la'victoire. Ils sont trop habitués à ce que j'agisse pour eux.
+Cette canaille! allons donc! — Public de cabotins! — Ils s'amusent du spectacle que nous leur donnons; ils sont là pour applaudir à la victoire. Ils sont trop habitués à ce que j'agisse pour eux.
 
 WESTERMANN
 
@@ -4045,7 +4045,7 @@ Le cœur est bon, mais l'estomac meilleur.
 
 LE PRÉSIDENT, *aux jurés*
 
-Citoyens jurés, — il a existé une conspiration tendant à diffamer et avilir la représentation nationale, à rétablir la monarchie et à détruire par la. [p. 173] corruption le gouvernement républicain.— Georges-Jacques Danton, avocat, député à la Convention nationale, a-t-il trempé dans cette conspiration?
+Citoyens jurés, — il a existé une conspiration tendant à diffamer et avilir la représentation nationale, à rétablir la monarchie et à détruire par la [p. 173] corruption le gouvernement républicain. — Georges-Jacques Danton, avocat, député à la Convention nationale, a-t-il trempé dans cette conspiration?
 
 > LE PEUPLE (p. 172)
 >
@@ -4078,6 +4078,8 @@ LE PRÉSIDENT
 Philippe-François-Nazaire Fabre, dit d'Églantine, député à la Convention, a-t-il trempé dans cette conspiration?
 
 LE CHEF DU JURY
+
+Oui.
 
 [p. 174] LE PRÉSIDENT
 
