@@ -296,8 +296,6 @@ Il la serre plus fort. Comme il l'aime! Comme il aime tout! Toutes les personnes
 
 La vie se chargera vite de le mettre à la raison.
 
-###
-
 * * *
 
 ### [p. 51] II
