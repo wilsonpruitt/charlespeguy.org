@@ -149,7 +149,7 @@ Les frères Darier sont restés au nombre de mes amis les plus chers. L'aîné, 
 
 Albert est né peintre; il manifesta dès son enfance de remarquables dispositions. Gleyre l'aimait beaucoup, parce qu'il devinait en lui un véritable artiste. Ces dons naturels, aucune étude ne saurait les remplacer. Albert a toujours eu l'œil et la main d'un maître. — C'est aussi de leurs parents que les frères Darier avaient hérité, avec le goût et le talent artistiques, un autre don précieux et rare, une extrême bonté.
 
-Albert Darier à Paul M.
+*Albert Darier à Paul M.*
 
 Paris, 22 mars 1863.
 
@@ -157,7 +157,7 @@ Paris, 22 mars 1863.
 
 Dis-moi ce que tu fais et parle-moi des élèves de l'Académie du soir, de Galetty, de Badel, de Piguet, Furet, etc... Je vois quelquefois Plissonnier qui t'envoie ses bonnes amitiés ainsi qu'aux sus-dits de l'Académie. Parle-moi de Belles-Lettres, de Nicole, Doret, Mathey, etc... — J'ai reçu des nouvelles de Richard; il est rédacteur d'un nouveau journal, le *Charivari provincial,* et me demande à grands cris une chronique charge des Beaux-Arts. C'est toujours l'aimable railleur que nous connaissons.
 
-Albert Darier à Paul M.
+*Albert Darier à Paul M.*
 
 Paris, 19 juin 1863.
 
