@@ -921,4 +921,4 @@ Ils étaient assis tous les quatre, près de l'enfant qui dormait. Ils ne parlai
 
 Ce cahier a été composé et tiré par des ouvriers syndiqués
 
-JULIEN CRÉMIEU, imprimeur, 13 et 15, rue Pierre-Dupont, Suresnes. — 4423
+JULIEN CRÉMIEU, imprimeur, 13 et 15, rue Pierre-Dupont, Suresnes. — 4483
