@@ -815,9 +815,9 @@ Ha! Ha! Ha! Ha! Ha!
 
 ### Œuvres d'Israël Zangwill
 
-[p. 85] #### Romans — Nouvelles — Essais — Poèmes
+#### Romans — Nouvelles — Essais — Poèmes
 
-The Premier and the Painter *(en collaboration avec Louis Cowen),* 1888.
+[p. 85] The Premier and the Painter *(en collaboration avec Louis Cowen),* 1888.
 
 The Bachelors'Club, 1891.
 
