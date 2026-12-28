@@ -244,9 +244,7 @@ sans s'apercevoir qu'il avait l'air d'établir entre elle et sa voisine une comp
 
 Il croyait plaisanter: il avait touché juste.
 
-[p. 166] —
-
- Ah! fit-elle avec un accent de sincérité qui le frappa, cela me fait tant de bien! J'étouffe ici.
+[p. 166] — Ah! fit-elle avec un accent de sincérité qui le frappa, cela me fait tant de bien! J'étouffe ici.
 
 Il la regarda mieux, cette fois: elle crispait légèrement les mains, et semblait oppressée. Mais aussitôt, elle songea à ce qu'il pouvait y avoir de blessant pour lui dans cette parole:
 
