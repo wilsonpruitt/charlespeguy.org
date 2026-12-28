@@ -14,7 +14,7 @@ translationNotes: >-
   They were filled with machine-drafted lines on 2026-12-24, as were some
   lines in 16 neighboring quatrains, pending his own version. The opening
   line renders the French epigraph 'FIDELI FIDELIS Jésus parle.'
-  Some fifty lines were corrected on 2026-12-28, with his approval, against
+  Some sixty lines were corrected on 2026-12-28, with his approval, against
   the French of the 1913 cahier.
 wordCount: 68092
 ---
@@ -7392,7 +7392,7 @@ Which will come to find us in our tacit terrains.
 
 These are not the porters and the grand chamberlains  
 Who will make us pass under the final doorway.  
-These are not the courtiers with their swinging arms  
+These are not the brokers with their swinging arms  
 Which will pick up the remains of our dead body.  
 
 These are not the short and stocky and the lockers  
@@ -7417,17 +7417,17 @@ By the door of horns and by the door of amber.
 
 These are not the porters and the grand chamberlains  
 By the door of ivory and by the door of the horns.  
-These are not the courtiers with their swinging arms  
+These are not the brokers with their swinging arms  
 By the door of oak and the ornamented doors.  
 
 These are not the porters and their grand chamberlains  
 Who will make us turn the corner of this landmark.  
-These are not the courtiers with their swinging arms,  
+These are not the brokers with their swinging arms,  
 By the door of beech and the ornamented doors.  
 
 These are not the porters and their keys in the back  
 Which will make us to jump over the final lock.  
-These are not the courriers and the hardware holders  
+These are not the brokers and the hardware holders  
 Which will pick up for us the ashes of our bones.  
 
 One other, a key will open the door for us.  
@@ -7980,7 +7980,7 @@ Who will tear us away from another embrace.
 And this is not their cords and not their entwining  
 Which will teach us all the single knot that I know.  
 
-And this will not be all of these little children  
+And this will not be all of these little Tom Thumbs  
 Who will carry us from another entwining.  
 And this is not their boot nor their overcrowding  
 Which will teach us all the single step that I know.  
@@ -7990,29 +7990,29 @@ Who will bring to us the seven-league boots.
 And this will not then be all of these Blue Beards  
 Who will teach us all about the murder I know.  
 
-And this will not be all of these Little Children  
+And this will not be all of these little Tom Thumbs  
 Who will tear us away from the house of ogres.  
 This is not their compass and this is not their barge  
 Which will teach us all the single step that I know.  
 
-And this will not be all of these little children  
+And this will not be all of these little Tom Thumbs  
 Who will settle us inside another cottage.  
 This is not their pebbles and their impoverished light  
 Who will teach us all about the chateau I know.  
 
-And this will not be all of these little children  
+And this will not be all of these little Tom Thumbs  
 Who will settle us inside of the first candor.  
 This is not their pebbles and their impoverished light  
 Who will teach us all about the garden I know.  
 
-And this will not be all of these little children  
+And this will not be all of these little Tom Thumbs  
 Who will transport us in a more noble heaven.  
 This is not their light and not their hand on the eyes  
 Who will teach us all about the final palace.  
 
 And this will not be the bearers of the hitches  
-Who will transport us in a more noble heaven.  
-This is not their light and not their hand on the eyes  
+Who will transport us all into a single place.  
+And this will not be all of these bandy-legged brokers  
 Which will teach us all to walk in front of God.  
 
 And these will not be all of the removal men  
@@ -9323,7 +9323,7 @@ Or the sway from the wind of the vast harvesters,
 And as we do not know between all the honors  
 What we love best, if it is a nice ice sheet,  
 Or the expansive snow far from the flat country,  
-Or the gathering of the moronic gleaners.  
+Or the gathering of the feeble gleaners.  
 
 So God does not know between such beautiful days  
 What he loves best, if it is the sweetness of spring,  
@@ -9388,7 +9388,7 @@ From beautiful blond hairs to more beautiful whites.
 And the one in heaven has the age that God wants.  
 He has only to choose in these beautiful years.  
 As a king who chooses the harvested wheat sheaves  
-Yellow like a treasure, blond hair like a great horse.  
+Yellow like a treasure, blond as a single hair.  
 
 And the one in heaven has the age that God wants.  
 He has only to choose in these beautiful years.  
@@ -9398,7 +9398,7 @@ Very full like a treasure, fine as a single hair.
 And the one in heaven has the age that God wants.  
 He has only to choose in these beautiful years.  
 As a king who chooses the harvested wheat sheaves  
-Heavy like a carpet, supple like a great horse.  
+Heavy like a carpet, supple as a single hair.  
 
 And the one in heaven has the age that God wants.  
 Happy are those between who will see it appear.  
