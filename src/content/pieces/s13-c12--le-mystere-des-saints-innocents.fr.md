@@ -685,7 +685,7 @@ Le manteau des péchés du monde.
 Tout part d'un point, qui est tourné vers moi, de l'extrême pointe d'une pointe.  
 Et ce point de pointe ce sont ces trois ou quatre mots comme ils furent inventés, comme ils furent introduits dans la création du monde.  
 Comme ils furent prononcés pour la première fois par mon propre fils. *Notre père qui êtes aux cieux.*  
-Et derrière ce point s'avance la pointe elle-même, c'est-à- dire la prière tout entière.  
+Et derrière ce point s'avance la pointe elle-même, c'est-à-dire la prière tout entière.  
 Comme elle fut prononcée cette première fois-là.  
 Et derrière s'élargit jusqu'à disparaître et se perdre  
 Le sillage des prières innombrables  
