@@ -5,8 +5,8 @@ lang: fr
 title: La Grève, trois actes
 author: jean-hugues
 isAvertissement: false
-wordCount: 14256
-translationNotes: "Text made from the page images of the original cahier (Internet Archive, s3cahiersdelaquinz05pg) and checked against two other machine readings; breaks, italics and page numbers as printed. The stage directions, set in small roman type, are given in italics. Page 6 and page 27 are blank. The letters 'Boutade' (p. 70, printed 'Bontade') and the full stop after 'publication' (p. 67) are corrected; two speeches (p. 17, p. 23) lack their closing quotation mark in the print. The notices at the end stand on the inside and back of the cover."
+wordCount: 14260
+translationNotes: "Text made from the page images of the original cahier (Internet Archive, s3cahiersdelaquinz05pg) and checked against two other machine readings; breaks, italics and page numbers as printed. The stage directions, set in small roman type, are given in italics. Page 6 and page 27 are blank. The letters 'Boutade' (p. 70, printed 'Bontade') and the full stop after 'publication' (p. 67) are corrected; 'nous sachant' (p. 53) carries a stray speck after it in the print. The clipped 'simplem' (p. 17) is as printed; two speeches (p. 17, p. 23) lack their closing quotation mark in the print. The notices at the end stand on the inside and back of the cover."
 ---
 
 **SIXIÈME CAHIER DE LA TROISIÈME SÉRIE**
@@ -142,7 +142,7 @@ CHEZ LATOUR
 
 MADAME BAJOIE. — Jamais je ne l'ai vu aussi saoul; il était plein; plein comme une courge, avec des yeux!... Quand il est arrivé, je me suis dit: « Ma petite mère Bajoie, attention, gare au grain; plus souvent qu'il coucherait dans mon lit quand il se met dans cet état. » Il a voulu faire le cascadeur... je l'ai poussé un peu rudement et il est tombé sur le carreau... Et ma foi, il s'y est endormi, quasi un grand veau.
 
-MADAME LATOUR. —On a bien de l'ennui quand un homme se poivrotte.
+MADAME LATOUR. — On a bien de l'ennui quand un homme se poivrotte.
 
 MADAME BAJOIE, *l'interrompant.* — Pour ça, oui, le vôtre est si convenable, il ne boit que de l'eau, et poli, que vous en êtes bienheureuse.
 
@@ -186,7 +186,7 @@ MADAME LATOUR. — Allons! mon gars, ne te laisse pas monter la tête, toi si ra
 
 [p. 12] LATOUR. — Les patrons veulent toujours gagner plus, et encore, et toujours. Défunt le père m'a pourtant raconté que les compagnons du vieux temps avaient de quoi manger jusqu'à leur mort... mais à l'heure qu'il est... faut bien croire qu'on fait du progrès. *Avec un rire douloureux.* Ça va de plus mal en plus mal.
 
-MADAME LATOUR, *affectant de la gaieté.* —En voilà de la bile! Et pourquoi? On ne mourra pas encore cette fois. Sois sérieux, pour une fois, mon bonhomme, viens manger ma bonne soupe pendant qu'elle est chaude...
+MADAME LATOUR, *affectant de la gaieté.* — En voilà de la bile! Et pourquoi? On ne mourra pas encore cette fois. Sois sérieux, pour une fois, mon bonhomme, viens manger ma bonne soupe pendant qu'elle est chaude...
 
 LATOUR. — Enfin, heureux que je sois tombé sur une femme solide et...
 
@@ -538,7 +538,7 @@ LE PÈRE MAUTARD. — Bien, je vois que vous me comprenez. *Rires.* Le patron ne
 
 UNE VOIX. (4) — On verra à voir.
 
-DES VOIX. —Taisez-vous... — Demandez la parole. — Écoutez! — A la porte!...
+DES VOIX. — Taisez-vous... — Demandez la parole. — Écoutez! — A la porte!...
 
 LE PÈRE MAUTARD. — Donc, il n'a pas voulu nous recevoir; j'estime, moi, que c'est nous traiter en chiens... *Pause. Avec force.* Eh bien! j'aime pas ça, moi, d'être traité en chien! *Mouvements.* Nous sommes, chacun d'ici, autant que lui... nous sommes ses égaux. Il est né et il mourra comme nous. Aussi, quand je vois un... camarade, comme ils disent à Paris, insulté, je me dis: « Mon bonhomme, te voilà insulté avec lui ». Nous le sommes itou.
 
@@ -959,7 +959,7 @@ LATOUR. — Sûr... on devait, on doit lutter.
 
 LE PÈRE MAUTARD, *à mi-voix à Latour lui serrant la main.* Gare aux cafards. *Haut.* Tu parles bien, mais vois-tu, mon vieux, les gars de par ici n'ont pas plus de moelle que ce verre.
 
-BONTEMPS. —C'est vrai, ils ont eu peur d'attendre.
+BONTEMPS. — C'est vrai, ils ont eu peur d'attendre.
 
 GROS-JEAN. — Attendre! Attendre! pas vrai. Ils sont tordants, ces clients-là. Attendre pour que les Anglais, les Allemands, les Italiens viennent chopper notre place... Pardi oui... t'es malin encore toi. Et avec ça, que le patron n'aurait pas su les [p. 53] employer, et avec du rabais encore! D'abord, ce sont des Juifs, tous ces Pruscots-là! *Signes d'assentiment.*
 
@@ -985,7 +985,7 @@ BONTEMPS, *à Gros-Jean.* — Bien répondu, mon gars. Tu as la langue bien dél
 
 GROS-JEAN. — C'est comme ça... A ton service... On ne me la fait pas, à moi, tu sais, mon vieux lapin.
 
-BONTEMPS. — On s'en aperçoit. Eh bien, causons là, en frère. *On fait cercle.* Crois-tu que nous sachant. [p. 54] en lutte contre Parisol, les compagnons des autres pays se seraient disputés pour prendre notre boulot... Là, en conscience, crois-tu cela. *Aux ouvriers.* Croyez-vous cela? *Signes d'ignorance.* Non, vous ne le croyez pas! Et puis quoi, c'est pas neuf ce que je vous sers, on souffre autant là-bas qu'ici. Nos sorts ne sont pas si différents, ni si bons, pour que nous en ayons de l'orgueil vis-à-vis les uns des autres...
+BONTEMPS. — On s'en aperçoit. Eh bien, causons là, en frère. *On fait cercle.* Crois-tu que nous sachant [p. 54] en lutte contre Parisol, les compagnons des autres pays se seraient disputés pour prendre notre boulot... Là, en conscience, crois-tu cela. *Aux ouvriers.* Croyez-vous cela? *Signes d'ignorance.* Non, vous ne le croyez pas! Et puis quoi, c'est pas neuf ce que je vous sers, on souffre autant là-bas qu'ici. Nos sorts ne sont pas si différents, ni si bons, pour que nous en ayons de l'orgueil vis-à-vis les uns des autres...
 
 UNE FEMME. (1) — Mon Dieu non. Au lieu de se battre...
 
