@@ -227,7 +227,8 @@ Qui, débouchant brusquement de l'immortelle rue [p. 68] Victor-Cousin, prolonge
 * * *
 
 *C'est pour ces morts, dont l'ombre est ici bienvenue,*  
-*Que le haut Panthéon élève dans la nue,* [p. 69] *Au-dessus de Paris, la ville aux mille tours,*  
+*Que le haut Panthéon élève dans la nue,*  
+[p. 69] *Au-dessus de Paris, la ville aux mille tours,*  
 *La reine de nos Tyrs et de nos Babylones,*  
 *Cette couronne de colonnes*  
 *Que le soleil levant redore tous les jours!*
@@ -270,7 +271,8 @@ Hein, *vieil honneur militaire.* C'est Wagram. Il est vrai que ça rime avec Vol
 
 *Puissance, liberté, vieil honneur militaire,*  
 *Principes, droits, pensée, ils font en ce moment*  
-*De toute cette gloire un vaste abaissement.* [p. 72] *Toute leur confiance est dans leur petitesse.*  
+*De toute cette gloire un vaste abaissement.*  
+[p. 72] *Toute leur confiance est dans leur petitesse.*  
 *Ils disent, se sentant d'une chétive espèce:*  
 *« Bah! nous ne pesons rien! régnons. » Les nobles cœurs!*  
 *Ils ne savent donc pas, ces pauvres nains vainqueurs,*  
@@ -316,7 +318,9 @@ Qui accroché au seul mot de *demain,* à tout propos, hors de propos, partira d
 *C'est l'astre qui change de zone,*  
 *C'est Paris qui suit Babylone;*  
 *Demain, c'est le sapin du trône,*  
-*Aujourd'hui, c'en est le velours!* [p. 74] *Demain, c'est le cheval qui s'abat blanc d'écume.*  
+*Aujourd'hui, c'en est le velours!*
+
+[p. 74] *Demain, c'est le cheval qui s'abat blanc d'écume.*  
 *Demain, ô conquérant, c'est Moscou qui s'allume,*  
 *La nuit, comme un flambeau.*  
 *C'est votre vieille garde au loin jonchant la plaine,*  
@@ -419,7 +423,9 @@ Tout l'humanisme était dans ce *troupe légère,* tout l'humanisme et tout le g
 Et tout de suite ça n'est plus ça du tout. Ça n'est plus, non seulement ça n'est plus du temps, mais ça n'est plus de la race, ça n'est plus de rien. Tout tombe. La vulgarité a passé, la pire de toutes, la vulgarité légère. Tout le romantisme est là. Un léger pouce de vulgarité a écrasé la fine moulure antique. Le commun, le mastique [p. 83] romantique a bouché l'œil et la nervure. Et il faut dire que tout le poème, toute la pièce est comme une gageure. C'est déjà un défi, et c'est risquer gros, c'est jouer gros jeu, pour un moderne, que de se mettre, d'aller se mettre du Du Bellay en épigraphe, et un tel Du Bellay. Un texte comme celui-là, du haut de son petit coin d'épigraphe, met tout par terre. Il met notamment naturellement fort proprement par terre sa *ballade quatrième,* qui est une des mauvaises. Qui est même si mauvaise que cette espèce de protection qu'il fait à cette *vieille chanson* en se l'épinglant comme épigraphe, en l'adoptant, pour la rendre immortelle sans doute, pour la faire passer à la postérité, cette agrégation, ce rattachement qu'il s'en fait, cette adoption, (vous suivez le mouvement: la *ballade quatrième* ira sûrement à la postérité, plutôt deux fois qu'une, puisque c'est du Hugo. Alors lui, bon prince, généreux, (il est jeune), en plus il sauvera cette vieille chanson, qu'il aime, il nous la gardera pour la mémoire des hommes, il va l'honorer, il attachera cette petite chaloupe sur son énorme bateau), que ça finit par faire, que ça finit par donner une des comédies les plus réjouissantes que l'on nous ait jamais montées. Les plus récents travaux de nos historiens ont mis à jour ce singulier contrat, cette sorte de bail plus que viager, cette sorte de bail éternel par lequel Victor Hugo s'était assuré la propriété exclusive, l'usage et l'emploi du mot *ombre* au singulier et au pluriel, surtout à la rime. Ces rimes en *ombre(s)* lui ont quelquefois donné de beaux effets:
 
 *Près des meules, qu'on eût prises pour des décombres,*  
-*Les moissonneurs couchés faisaient des groupes sombres:* [p. 84] Mais généralement ce bail ne lui a pas profité. Ce monopole (d'État) lui a fait faire plus de facilités que de grands vers. Ses *ombres* viennent généralement trop, surtout à la rime, trop quand on les attend. Encore une mesure du classique et du romantique, dans le métier. Les rimes en *ombre(s)* de Hugo lui servaient sensiblement comme les rimes en *èbre(s)* servaient aux classiques quand les classiques eux aussi s'abandonnaient, se laissaient aller au métier. Quand il y avait des trous dans le génie, ce qui s'est vu, des carences, des déficiences. Des manques. *Èbre(s)* était le *ombre(s)* des classiques comme *ombre(s)* était le *èbre(s)* non pas tant des romantiques que de Hugo (qui lui seul, *pour le métier,* fait tout le romantique). *Funèbres,* *ténèbres,* c'est ce qui sonne dans le classique, dans le registre classique, ce que sonnent dans le registre romantique *ombres,* *sombres,* *décombres.* Et comme on s'y attendait ça sonne tout de même un peu mieux. Ça sonne plus noble. Ça parle moins du nez.
+*Les moissonneurs couchés faisaient des groupes sombres:*
+
+[p. 84] Mais généralement ce bail ne lui a pas profité. Ce monopole (d'État) lui a fait faire plus de facilités que de grands vers. Ses *ombres* viennent généralement trop, surtout à la rime, trop quand on les attend. Encore une mesure du classique et du romantique, dans le métier. Les rimes en *ombre(s)* de Hugo lui servaient sensiblement comme les rimes en *èbre(s)* servaient aux classiques quand les classiques eux aussi s'abandonnaient, se laissaient aller au métier. Quand il y avait des trous dans le génie, ce qui s'est vu, des carences, des déficiences. Des manques. *Èbre(s)* était le *ombre(s)* des classiques comme *ombre(s)* était le *èbre(s)* non pas tant des romantiques que de Hugo (qui lui seul, *pour le métier,* fait tout le romantique). *Funèbres,* *ténèbres,* c'est ce qui sonne dans le classique, dans le registre classique, ce que sonnent dans le registre romantique *ombres,* *sombres,* *décombres.* Et comme on s'y attendait ça sonne tout de même un peu mieux. Ça sonne plus noble. Ça parle moins du nez.
 
 * * *
 
@@ -521,7 +527,9 @@ Et tantôt c'est beau, et tantôt c'est attendu:
 C'est même peut-être ce qu'il a fait de plus fort, que ce soit attendu, et si beau.
 
 *Et vous laissant toucher d'une pitié funeste,*  
-*D'une guerre si longue entretenir le reste.* [p. 90] Il y a aussi *encor* et *Hector* à la rime. Il est extrêmement remarquable, dans tout *Andromaque* déjà, combien Racine met les noms propres à la rime, ce qui est une droite et grande et brave et directe façon de quarrer le vers. *Grèce,* *Sparte,* *Hélène,* *Troie,* *Ulysse,* *Achille,* *Épire,* *Pyrrhus,* *Hermione,* et même *États.* Cela donne au vers une facture délibérée, complète, un achèvement plein carré, une absence d'hésitation, une volonté d'emplir. *Pylade.* *Troie* revient deux fois, trois fois à la page, deux fois avec *proie,* une fois avec *joie.* — *la Phrygie. les Troyens.*
+*D'une guerre si longue entretenir le reste.*
+
+[p. 90] Il y a aussi *encor* et *Hector* à la rime. Il est extrêmement remarquable, dans tout *Andromaque* déjà, combien Racine met les noms propres à la rime, ce qui est une droite et grande et brave et directe façon de quarrer le vers. *Grèce,* *Sparte,* *Hélène,* *Troie,* *Ulysse,* *Achille,* *Épire,* *Pyrrhus,* *Hermione,* et même *États.* Cela donne au vers une facture délibérée, complète, un achèvement plein carré, une absence d'hésitation, une volonté d'emplir. *Pylade.* *Troie* revient deux fois, trois fois à la page, deux fois avec *proie,* une fois avec *joie.* — *la Phrygie. les Troyens.*
 
 *CLÉONE*  
 *Et qu'est-ce que sa vue a pour vous de funeste?*  
@@ -541,7 +549,9 @@ Et *reste.* Même page:
 *Ilion.* *Andromaque.* *Troyenne.*
 
 *Ses yeux s'ouvroient, Pylade; elle écoutoit Oreste,*  
-*Lui parloit, le plaignoit. Un mot eût fait le reste.* [p. 91] *Cléone* même avec *Hermione.* *Céphise.*
+*Lui parloit, le plaignoit. Un mot eût fait le reste.*
+
+[p. 91] *Cléone* même avec *Hermione.* *Céphise.*
 
 *Ah! que je crains, Madame, un calme si funeste!*  
 *Et qu'il vaudroit bien mieux...*
@@ -568,7 +578,9 @@ Et *reste.* Même page:
 Comment sonnent, après ces perfidies de cruautés, après cette tragédie d'enfer, les vers de Corneille:
 
 *Je l'ai vu tout sanglant, au milieu des batailles,*  
-*Se faire un beau rempart de mille funérailles.* [p. 92] *Qu'elle-même sur soi renverse ses murailles,*  
+*Se faire un beau rempart de mille funérailles.*
+
+[p. 92] *Qu'elle-même sur soi renverse ses murailles,*  
 *Et de ses propres mains déchire ses entrailles!*
 
 * * *
@@ -637,7 +649,9 @@ Un des plus beaux exemples, je ne dis pas seulement un des plus curieux, mais un
 *Tel craint de le fâcher qui ne craint pas la mort:*
 
 *Et toute la rigueur de votre premier sort*  
-*Contre votre mérite eût fait un vain effort.* [p. 95] Puis dans *Polyeucte* elles montent; elles montent peu à peu:
+*Contre votre mérite eût fait un vain effort.*
+
+[p. 95] Puis dans *Polyeucte* elles montent; elles montent peu à peu:
 
 *Si toutefois, après ce coup mortel du sort,*  
 *J'ai de la vie assez pour chercher une mort.*
@@ -1040,7 +1054,9 @@ Immobile, ouvrant l'œil à moitié sous ses voiles,
 
 Un temps.
 
-**Cette faucille d'or dans le champ des étoiles.** [p. 151] Nous aussi, à défaut de couleurs, nous avons nos hachures. Mais il nous en manque. Il nous faudrait notamment un degré plus fort pour le dernier vers. Pour la plénitude souveraine, pour le calme horizontal de ce dernier vers.
+**Cette faucille d'or dans le champ des étoiles.**
+
+[p. 151] Nous aussi, à défaut de couleurs, nous avons nos hachures. Mais il nous en manque. Il nous faudrait notamment un degré plus fort pour le dernier vers. Pour la plénitude souveraine, pour le calme horizontal de ce dernier vers.
 
 * * *
 
@@ -1345,7 +1361,8 @@ Mais où cette Iphigénie est surtout redoutable, c'est dans la tendresse. Où e
 (Comparez la dure, la rude et presque insolente réponse, on oserait presque dire la mise à sa place, la rétorquation, le retorquement, la *réfense,* la remise en place de Rodrigue à son père, *après,* quand il s'est revêtu du droit de la faire, quand il a commencé par faire son devoir, presque insolente, si ensemble, si fondu, si loyalement respectueuse et presque insolente. C'est comme une prise de commandement, et qui sonne quelle virilité. Il n'y a pas de plus grande innocence. Quelle innocence dans cette révolte du Cid. Quelle impuissance de cruauté, d'offense dans ces cornéliens. Il n'y a pas de danger que Iphigénie soit insolente. Elle est infiniment pire. Sous chacune de ses paroles, sous ses silences même, encore plus, sous chacun de ses silences couve une insolence qu'elle veut bien ne pas dispenser, une impertinence volontairement restreinte, réduite, reconduite, tenue en main, tenue en guide, une insolence, une impertinence royale, fille de roi, quel roi, (secrètement fille d'Atride); ou le dernier, le pire de tout, une insolence de tendresse, une impertinence tendre.
 
 *Et déjà, d'Ilion présageant la conquête,*  
-*D'un triomphe si beau je préparois la fête.* [p. 176] *Je ne m'attendois pas que pour le commencer,*  
+*D'un triomphe si beau je préparois la fête.*  
+[p. 176] *Je ne m'attendois pas que pour le commencer,*  
 *Mon sang fût le premier que vous dussiez verser.*  
 *Non que la peur du coup dont je suis menacée*  
 *Me fasse rappeler votre bonté passée.*  
@@ -1561,7 +1578,8 @@ Là est la réussite unique.
 *Et, si l'on peut au ciel sentir quelques douleurs,*  
 *J'y pleurerai pour vous l'excès de vos malheurs;*  
 *Mais si, dans ce séjour de gloire et de lumière,*  
-*Ce Dieu tout juste et bon peut souffrir ma prière,* [p. 204] *S'il y daigne écouter un conjugal amour,*  
+*Ce Dieu tout juste et bon peut souffrir ma prière,*  
+[p. 204] *S'il y daigne écouter un conjugal amour,*  
 *Sur votre aveuglement il répandra le jour.*  
 *Seigneur, de vos bontés il faut que je l'obtienne;*  
 *Elle a trop de vertus pour n'être pas chrétienne:*  
