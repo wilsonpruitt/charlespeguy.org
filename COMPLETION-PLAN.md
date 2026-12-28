@@ -386,4 +386,5 @@ The Boutique des Cahiers, 8 rue de la Sorbonne, as the front door: the green sho
 - [x] **IX-15 French** restored from the page images (*Antoinette*, the 1908 wording: the Poyet-Delorme pages, the Leclair family and many sentences differ from the collected edition).
 - [x] **X-9 and X-10 English** redone from the restored French (*Dans la maison* 1 and 2; q37, $1.479).
 - [x] **IX-13** *La Foire sur la Place 1*: French restored from the 1908 page images, with Péguy's opening note; pp. 118–119 were never photographed (collected-edition text there, marked). English to follow.
+- [x] **VIII-9** *La Révolte 3, La Délivrance*: French restored from the 1907 page images, with Péguy's opening note. English to follow.
 - [ ] The other *Jean-Christophe* cahiers (IX-13, IX-15 and others) also carry the later edition's text and probably differ from the cahiers in the same way: not checked; paused by Wilson 2026-12-27, with the other texts that need Gallica scans.
