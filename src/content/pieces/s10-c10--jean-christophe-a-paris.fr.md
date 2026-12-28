@@ -6,7 +6,7 @@ title: Jean-Christophe à Paris. II. Dans la maison. 2
 author: romain-rolland
 isAvertissement: false
 wordCount: 35432
-translationNotes: "French text corrected against the page images of the 1909 cahier (archive.org, s10cahiersdelaqui09pg), whose wording is earlier than that of the later collected edition; opening pages, printing notice, section breaks, italics and page numbers restored."
+translationNotes: "French text corrected against the page images of the 1909 cahier (archive.org, s10cahiersdelaqui09pg), whose wording is earlier than that of the later collected edition; opening pages, notice on the whatman copies, section breaks, italics and page numbers restored."
 ---
 
 *[Premières pages.]*

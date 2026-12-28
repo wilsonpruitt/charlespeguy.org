@@ -2,11 +2,11 @@
 cahier: s10-c09
 pieceSlug: dans-la-maison-1
 lang: fr
-title: "Jean-Christophe à Paris. III — Dans la maison (texte intégral)"
+title: Jean-Christophe à Paris. II. Dans la maison. 1
 author: romain-rolland
 isAvertissement: false
 wordCount: 23068
-translationNotes: "French text corrected against the page images of the 1909 cahier (archive.org, s10cahiersdelaqui09pg), whose wording is earlier than that of the later collected edition; opening pages, printing notice, section breaks, italics and page numbers restored."
+translationNotes: "French text corrected against the page images of the 1909 cahier (archive.org, s10cahiersdelaqui09pg), whose wording is earlier than that of the later collected edition; opening pages, preface, section breaks, italics and page numbers restored."
 ---
 
 *[Premières pages.]*
