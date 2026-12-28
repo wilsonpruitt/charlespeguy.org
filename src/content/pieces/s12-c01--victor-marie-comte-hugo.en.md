@@ -5,7 +5,7 @@ lang: en
 title: Victor-Marie, comte Hugo
 author: charles-peguy
 isAvertissement: false
-translationNotes: "Translation and notes by Wilson Pruitt; read in full against the French of the 1910 cahier and corrected 2026-12-27 by claude-opus-5-6; opening pages, printing notice, section breaks, verse layout, italics and page numbers restored; all notes kept unchanged."
+translationNotes: "Translation and notes by Wilson Pruitt; read in full against the French of the 1910 cahier and corrected 2026-12-27 by claude-opus-5-6; opening pages, printing notice, section breaks, verse layout, italics and page numbers restored; all notes kept, note 223 corrected."
 wordCount: 68256
 ---
 
@@ -2320,7 +2320,7 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^222]:	Maurice Barrès, _Adieu à Moréas_, Paris (1910), 8.
 
-[^223]:	What follows is a transcription of part of the letter that Péguy received from Daniel Halévy on August 18, 1910.
+[^223]:	What follows is a transcription of part of the letter that Péguy received from Ernest Psichari on August 18, 1910.
 
 [^224]:	This is the title of the third part of _The Imitation of Christ_ by Thomas à Kempis, an influential work on Péguy and Corneille.
 
