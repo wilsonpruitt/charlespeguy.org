@@ -2,989 +2,954 @@
 cahier: s10-c08
 pieceSlug: mes-cahiers-rouges-v
 lang: en
-title: Mes cahiers rouges. V
+title: "Mes cahiers rouges. V. Par la ville révoltée"
 author: maxime-vuillaume
 isAvertissement: false
-wordCount: 21268
+translationDate: "2026-12-28"
+translationNotes: "Translated by claude-opus-5-6 from the French read against the page images; complete (printed pp. 157-263). The half-titles, blank pages, and the catalog and subscription notices are left out."
+wordCount: 23330
 ---
 
-## My Red Notebooks
+## My Red Notebooks. V. Through the City in Revolt
 
 *Maxime Vuillaume*
 
-V. — Through the Revolted City
+### V. — *Through the City in Revolt*
 
----
+#### Great Days
 
-THE ENTRY OF THE PRUSSIANS
+##### The Entry of the Prussians
 
-First of March, 1871
+###### March 1, 1871
 
-Boulevard Saint-Michel. Past midnight. The tocsin rings at Saint-Severin. Groups file past in silence, with hurried steps, heading toward the quays. At morning, at the first glimmers of day, tonight perhaps, they say, the Prussians are going to enter.
+[p. 157] Boulevard Saint-Michel. Past midnight. The tocsin is ringing at Saint-Séverin. Groups file by in silence, with hurried steps, making for the quays. In the morning, at the first glimmers of day, perhaps tonight, people say, the Prussians are going to enter.
 
-I meet some guards from my battalion, the 248th. Let us go where the others go. To the ramparts. All along the road, we cross companies under arms. Place de la Concorde, the statues of the Cities of France are veiled in black. A long crepe covers them entirely, like a lugubrious hood. At the Arc de Triomphe, the avenues are full of people, soldiers, National Guards, anxious onlookers. The silence of this crowd is terrifying. Only the rustling of rifles that are stacked, here and there, in sheaves, breaks this deathly monotony.
+I meet a few guards from my battalion, the 248th. Let us go where the others are going. To the ramparts. All along the way, we pass companies under arms. Place de la Concorde, the statues of the Cities of France are veiled in black. A long crape covers them entirely, like a mournful cowl. At the Arc de Triomphe, the avenues are full of people, soldiers, national guards, anguished onlookers. The muteness of this crowd is terrifying. Only the rattle of the rifles being stacked, here and there, breaks this deathly monotony.
 
-At the bastions. Two o'clock strikes somewhere. There are a few battalions there, mingled with one another. Some guards have taken shelter in the casemates to sleep. The question is everywhere the same. At what hour are they going to enter? And we listen. We strain our ears.
+At the bastions. Two o'clock strikes somewhere. There are a few battalions there, mingled with one another. Some guards have taken shelter in the casemates, to sleep. The question is the same everywhere. At [p. 158] what hour are they going to enter? And we listen. We strain our ears.
 
-A distant bugle call.... Could this already be the signal? Another call, nearer. No more doubt. It is them!
+A distant bugle call... Could that be the signal already? Another call, closer... No more doubt. It is they!
 
-And we seem to hear the gallop of horses drawing closer. The gate is going to open. They are going to burst through. Let us flee. Let us flee quickly...
+And we seem to hear the gallop of horses drawing nearer... The gate is about to open. They are going to burst in... Let us flee. Let us flee, quickly...
 
 We go back down the long avenue.
 
-The crowd at the Arc de l'Etoile has dispersed. Only about a hundred guards remain, surrounded by street urchins. We stop.
+The crowd at the Arc de l'Étoile has scattered. Only a hundred or so guards, with street boys around them. We stop.
 
-— They're coming... They're very close.
+— They're coming... They're very near...
 
-We were wrong. The victors were not to enter until eight o'clock. The hussars first, as scouts. At three o'clock, the main body of enemy troops passed through the walls, after the review at Longchamp.
+We were mistaken. The victors were not to enter until eight o'clock. The hussars first, as scouts. At three o'clock, the main body of the enemy troops passed through the walls, after the review held at Longchamp.
 
-Good morning, little soldier!
+###### Good morning, little soldier!
 
-We return to the Latin Quarter. Lunch at noon, at our brasserie on the rue Saint-Severin. Everyone is there. Valles, Longuet, Rogeard, Gill. Pilotell, Fremine, in artilleryman's costume. Our friend Maitre in the uniform of the Vincennes chasseurs. Humbert, Lullier, Rigault. Others and still others. I recount our nighttime dash. Old father Beslay, who is seventy-six, comes in. At the gate of his house on the rue du Cherche-Midi, he has had a black flag planted. He tells us that everywhere, in the streets he has just crossed, the shops are shut. Everywhere the sign of mourning for the profaned city. No newspapers.
+We go back to the Latin Quarter. Lunch at noon, at our brasserie in the rue Saint-Séverin. They are all there. Vallès, Longuet, Rogeard, Gill. Pilotell, Frémine, dressed as artillerymen. Friend Maître as a chasseur de Vincennes. Humbert, Lullier, Rigault. Others and still others. I tell of our outing of the night. Old father Beslay, who is seventy-six years old, comes in. Over the main door of his house in the rue du Cherche-Midi, he has had a black flag set up. He tells us that everywhere, in the streets he has just come through, the shops are closed. Everywhere the sign of mourning of the profaned city. No newspapers.
 
----
+[p. 159] I go out with a friend from Pyat's *Vengeur*, Henri Bellenger. Mechanically, we follow the quays. We go again over the road I took in the night. From the pont Solférino on, a confused swarming, sprinkled with bright spots, appears to us along the river bank, at the corner of the pont de la Concorde.
 
-GREAT DAYS
+As we come nearer, the bright spots take on outline and shape. They are the Prussian helmets. The dark spots are the uniforms and the black crests of the Bavarians. We are soon close enough to hear the horses neigh.
 
-I go out with a friend from Pyat's *Vengeur*, Henri Bellenger. Mechanically, we walk along the quays. We retrace the route I took during the night. From the Pont Solferino onward, a confused swarming, dotted with brilliant patches, appears to us along the riverbank, at the corner of the Pont de la Concorde.
+Shall we go farther? The blood rises to our faces. Is not our visit to the victors a kind of treason? Does not our heart tighten at the memory of those of our comrades who have stayed out there, beyond the ramparts, in the fields covered with bloodstained snow...
 
-As we draw nearer, the brilliant patches take shape and form. They are the Prussian helmets. The dark patches are the uniforms and the black caterpillars of the Bavarians. We are soon close enough to hear the horses neighing.
+It is decided. We will go.
 
-Shall we go farther? The blood rises to our foreheads.
-
-Is not our visit to the victors something like a betrayal? Does our heart not clench at the memory of those comrades of ours who remained out there, beyond the ramparts, in the fields covered with bloody snow?
-
-It is decided. We shall go.
-
-Here we are on the right bank, facing the barricade erected at the corner of the Tuileries terrace and the quay.
-
-A narrow lane forms a passage. On our side, the French side — on this accursed day, there is German territory in Paris — a little infantryman, sad, weary-looking.
+Here we are on the right bank, facing the barricade put up at the corner of the terrace of the Tuileries and the quay. A narrow lane makes a passage. On our side, on the French side — on this accursed day, there is German soil in Paris — a little foot soldier, sad, with a weary look.
 
 — Good morning, little soldier!
 
-The infantryman does not answer. With the tip of his rifle, he points out, jutting above the paving stones, the spike of the helmet of the foreigner who is also standing guard two paces away, on the other side — the Prussian side.
+The foot soldier does not answer. With the end of his rifle, he points, rising above the paving stones, to the spike of the helmet of the foreigner who is also standing guard two steps away, on the other side — the Prussian side.
 
-The soldier inspects us rapidly with his gaze. It is strictly forbidden to keep any vestige of a uniform.
+The soldier looks us over rapidly. It is strictly forbidden to keep any vestige whatever of a uniform.
 
-— You must remove that!
+— You have to take that off!
 
-I have kept, out of habit, my belt, a fine officer's belt, whose plate with the Gallic rooster gleams at the bottom of my waistcoat.
+[p. 160] I have kept on, from habit, my sword belt, a fine officer's belt, whose plate with the Gallic cock shines at the bottom of my waistcoat.
 
-I remove the belt and throw it on the paving stones.
+I take off the belt and throw it on the paving stones.
 
-We pass through.
+We go through.
 
-The Prussian soldier, a stout fellow with a red beard, big, plump, chubby, does not flinch.
+The Prussian soldier, a strong fellow with a red beard, fat, plump, chubby-cheeked, does not budge.
 
-How healthy the rascal looks! What a contrast between this colossus who has certainly never lacked for anything during the campaign, as hard and perilous though it was for him as for our men, stuffed with sausages and beer, swollen with health and pride — and our poor little infantryman, gaunt, puny, disheveled, whose sunken belly attests to the nights without sleep and the days without food. These two soldiers alone tell the whole reason for our defeat.
+How healthy he looks, the devil! What a contrast between this colossus who has certainly never gone short of anything during the campaign, though it was as hard and as perilous for him as for our own men, stuffed with sausages and beer, swollen with health and pride — and our poor little foot soldier, haggard, puny, slovenly, whose hollow belly bears witness to the nights without sleep and the days without food... These two soldiers by themselves tell the whole reason of our defeat.
 
----
+###### Parisse! Parisse!
 
-Parisse! Parisse!
+Place de la Concorde. The fine, gleaming Prussian soldiers! They are all like the sentry. Polished, brushed, waxed, fattened — on purpose, perhaps, for the entry. Red hussars, white cuirassiers, blue Bavarians, spiked helmets, ball-topped helmets, helmets surmounted by the eagle. Sabers that drag clanking over the paving. Here is a group of some fifty men marching in step, under the command of an officer. Their headgear is crowned with leaves torn from the trees in the groves of the Champs-Élysées. We follow them with our eyes. The gate of the garden opens. They are going to visit, as we learned later, the galleries of the Louvre, the Tuileries, [p. 161] which will not long keep — deserved punishment — the footprints of the victors.
 
-Place de la Concorde. The fine, gleaming Prussian soldiers! They are all like the sentry. Polished, brushed, waxed, fattened — on purpose, perhaps, for the entry. Red hussars, white cuirassiers, blue Bavarians, spiked helmets, ball-topped helmets, helmets surmounted by the eagle. Sabers dragging in a clatter of metal on the pavement. Here is a group of about fifty men marching in step, commanded by an officer. Their headgear is crowned with foliage torn from the trees of the Champs-Elysees groves. We follow them with our eyes. The garden gate opens. They are going to visit, we learned later, the galleries of the Louvre, the Tuileries, which would not keep for long — a well-deserved punishment — the traces of the victors' footsteps.
+Near the fountain, an officer in a flat cap is prancing on his horse, pointing out the crape-wrapped heads of the statues, the Marly horses that were shut up in crates as soon as the bombardment was announced. The officer leans over his saddle to talk with five or six young men in berets and long uniform tunics. With the end of his riding whip, he points to the Madeleine and, wheeling about, to the Palais-Bourbon.
 
-Near the fountain, a flat-capped officer caracoles, pointing at the crepe-wrapped heads of the statues, the Marly Horses that have been enclosed, since the announcement of the bombardment, in crates. The officer leans over his saddle to chat with five or six young men in berets and long uniform tunics. With the tip of his riding crop, he points to the Madeleine and, turning about, to the Palais-Bourbon.
+The group draws near the quay. There, it is the magnificent spectacle of Paris in the distance, with the majestic line of the river, the bridges, the domes, the spires, the steeples, the towers. Notre-Dame, the Sainte-Chapelle, the Palais de Justice, the tour Saint-Jacques. All that is mystery. The barricade forbids going farther.
 
-The group draws nearer to the quay. There, it is the magnificent spectacle of Paris in the distance, with the majestic line of the river, the bridges, the domes, the spires, the bell towers, the towers. Notre-Dame, the Sainte-Chapelle, the Palais de Justice, the Tour Saint-Jacques. All that is mystery. The barricade forbids going further.
+— Ah! Parisse! Parisse! the soldiers exclaim in their Germanic accent. Parisse!
 
-— Ah! Parisse! Parisse! the soldiers exclaim with their Germanic accent. Parisse!
+And they stretch out their arms toward the horizon as if they wanted to seize and carry off with them all these marvels and all these riches which they only glimpse, as in a dream...
 
-And they stretch their arms toward the horizon as if they wished to seize and carry away with them all these marvels and all these riches that they only glimpse, as in a dream...
+It was well worth the trouble to take Paris, to suffer, to risk death a hundred times, to crown oneself with laurels, only to be penned up here, like a herd of prisoners!
 
-It was well worth the trouble of taking Paris, of suffering, of risking death a hundred times, of crowning themselves with laurels, to be penned in here, like a herd of prisoners!
+###### Pig of a Prussian!
 
----
+Cours-la-Reine. Cavalry. Artillery. The cannons stretch out their steel necks. It was these cannons that defeated us. The legend has run, ever since the first battles, that, while our artillerymen were working furiously, [p. 162] the Prussian soldiers were quietly eating their soup behind their batteries. Our shells did not reach them. So how people stare at them, these cannons! The horses are tied to the trees. A memory of the Cossacks and of the Invasion. Near the guns, the soldiers chat, laugh, smoke their long pipes. Here is one, with a placid face, with big blue eyes, who wears, hung from a button of his jacket, his tobacco pouch.
 
-Pig of a Prussian!
+A street boy comes up to him. He touches the pouch, makes it jump with a flick of the finger. The Prussian does not budge. The scamp grows bolder, snickers in the colossus's face.
 
-Cours-la-Reine. Cavalry. Artillery. The cannons stretch their necks of steel. These are the cannons that vanquished us. The legend has circulated, since the first battles, that while our artillerymen were firing furiously, the Prussian soldiers were calmly eating their soup behind their batteries. Our projectiles did not reach them. And so, how one stares at those cannons! The horses are tied to the trees. A memory of the Cossacks and the Invasion. Near the guns, the soldiers chat, laugh, smoke their long pipes. Here is one, with a placid face and big blue eyes, who wears, hooked to a button of his jacket, his tobacco pouch. A street urchin approaches him. He touches the pouch, flicks it with a snap. The Prussian does not flinch. The little rascal grows bolder, sneering in the colossus's face.
-
-— You Prussian. Sausage eater.
+— You Prussian. Sausage eater...
 
 The soldier says nothing.
 
 — Pig of a Prussian!...
 
-The soldier has understood. He smiles, unhooks his pouch, and threatens the boy, who backs away and runs off.
+The soldier has understood. He smiles, unhooks his pouch, threatens the boy with it, who draws back and runs away.
 
----
+###### White cuirassiers
 
-White Cuirassiers
+On the avenue. A great stir. The berets rise, the soldiers come to attention. What is happening? Hurrahs break out.
 
-On the avenue. Great commotion. The berets rise, the soldiers take a military posture. What is happening? Hurrahs burst forth.
+Still far off, halfway to the Arc de Triomphe, a broad white band, fringed with gold at the top, stands out against the dark mass of the troops. Little by little the group approaches. They are white cuirassiers.
 
-Still far off, halfway to the Arc de Triomphe, a wide white band, fringed with gold at the top, stands out against the dark background of the troops. Little by little the group draws near. They are white cuirassiers. Beneath the half-open cloak, which entirely covers the haunches of the powerful horses, gleam the golden straps of the cuirass. The glittering helmet, surmounted by the proud eagle, curves backward, hiding the nape of the rider's neck. The mustachioed face is as if sculpted in marble. One would say it was some vision from ancient times, a spiral detached from Trajan's Column.
+Under the half-open cloak, which entirely covers the cruppers of the powerful horses, shine the gilded straps of the cuirass. The glittering helmet, surmounted by the proud eagle, curves back, hiding the nape of the rider's neck. The mustached face is as if carved in marble. One would say some [p. 163] vision of ancient times, a spiral come loose from Trajan's column.
 
-The white cuirassiers pass in silence, impassive, with a rustling of iron. In their midst, a carriage that they escort. Seated on the cushions, wrapped in their great gray cloaks, two officers. Who?
+The white cuirassiers go by silent, impassive, with a rustling of iron. In their midst a carriage which they are escorting. Seated on the cushions, wrapped in their great gray cloaks, two officers. Who?
 
----
+###### Vergiss mein nicht
 
-Vergiss mein nicht
+We go up as far as the Palais de l'Industrie. A military band is assembled, tuning its brasses, its oboes, its drums. The fifes whistle. All around, the soldiers form a circle.
 
-We climb as far as the Palais de l'Industrie. A military band has assembled, tuning its brasses, its oboes, its drums. The fifes whistle. All around, the soldiers form a circle.
+A gentle waltz rises. And these men, the long porcelain pipe between their teeth, their tobacco pouches shaken by the dance, begin to turn as if they were at the village fair.
 
-A soft waltz rises. And these men, their long porcelain pipes between their teeth, their tobacco pouches swaying with the dance, begin to turn as if they were at a kermesse.
+— Let's be off, says the friend who was with me. We have seen enough of it...
 
-— Let us go, said the friend who accompanied me. We have seen enough...
+We go back through the barricade on the quay. The Prussian soldier, polished, spruce, is still standing guard. The little foot soldier, weary and sad, has sat down on the paving stones.
 
-We cross back over the barricade on the quay. The Prussian soldier, polished, spruce, still stands guard. The little infantryman, weary and sad, has sat down on the paving stones.
+My sword belt was still there. I did not dare take it back...
 
-My belt was still there. I did not dare take it back...
+##### March 18
 
----
+###### To arms! to arms!
 
-MARCH 18
+[p. 164] Evening of March 17. Half past eleven. We are coming out, Sornet and I, of the little brasserie in the rue Saint-Séverin. A damp night, blurred with fog. The boulevard Saint-Michel deserted. Barely, here and there, a few groups of national guards in long gray greatcoats, open. Some of them, feeling the cold, still have, wound around their necks, the knitted woolen muffler they wore all through the winter of the siege.
 
-To arms! To arms!
+We go back up as far as the Luxembourg, where two regiments of the line are encamped, very lately arrived in Paris.
 
-Evening of March 17. Half past eleven. Sornet and I leave the little brasserie on the rue Saint-Severin. A damp night, blurred with fog. The Boulevard Saint-Michel deserted. Barely, here and there, a few groups of National Guards in long gray overcoats left open. A few of them, chilly, still have wrapped around their necks the knitted woolen muffler that they wore all through the winter of the siege.
+Behind the railings, the soldiers crowd together, showing their anxious and wasted faces. The officers walk up and down, silent. In the distance, reflected on the great trees, the bivouac fires. Here and there, the stacked rifles gleam.
 
-We go back up to the Luxembourg, where two regiments of the line are encamped, having arrived very recently in Paris.
+— We've been here three days, a soldier tells us whom we question through the railings. We come from the army of the North. The night of Wednesday to Thursday, (night of the 15th to the 16th) we spent it under canvas, in the mud, already worn out with fatigue and hunger. Only yesterday were we given some straw...
 
-Behind the railings, the soldiers press close, showing their anxious and emaciated faces. The officers walk about in silence. In the distance, reflected on the great trees, the bivouac fires. Here and there, the stacked rifles gleam.
+[p. 165] But the officer has come up.
 
-— We have been here three days, a soldier tells us, whom we question through the railings. We come from the Army of the North. The night from Wednesday to Thursday (the night of the 15th to the 16th) we spent under canvas, in the mud, already exhausted by fatigue and hunger. It was only yesterday that they gave us straw.
+The soldier falls silent and goes on with his solitary walk.
 
-But the officer has approached.
+He soon passes in front of us again. And, between his teeth, without stopping:
 
-The soldier falls silent and continues his solitary walk.
+— It's for this morning... at Montmartre...
 
-He passes before us again soon. And, through his teeth, without stopping:
+I do not let the soldier finish. So Montmartre is going to be attacked... In a few hours! The troops are perhaps already scaling the hill...
 
-— It is for this morning... at Montmartre.
+— Let's go home, I say to Sornet. And if you hear anything, come and fetch me so we can set off together.
 
-I do not let the soldier finish. So they are going to attack Montmartre... In a few hours! The troops are perhaps already scaling the Butte.
+Rue du Sommerard, where I live, the post of national guards that occupies the ground-floor shop, is at full strength. I go in. The rifles are in the rack, ready to be seized at the first signal.
 
-— Let us go home, I say to Sornet. And if you hear anything, come fetch me and we shall go together.
+— Have you any news? the head of the post asks me.
 
-Rue du Sommerard, where I live, the National Guard post that occupies the ground-floor shop is at full strength. I enter. The rifles are in the rack, ready to be seized at the first signal.
+— Yes, it's for this morning...
 
-— Do you have news? the post commander asks me.
+I spend in reading and dreaming the few hours that separate me from daybreak.
 
-— Yes, it is for this morning.
+Five o'clock strikes, then six. The fog has disappeared. Day has risen, clear in a whitish sky. Nothing, not a sound, not a signal. On the sidewalk, below, two guards are sitting, their legs stretched out, dozing.
 
-I spend reading and dreaming the few hours that separate me from daybreak.
-
-Five o'clock strikes, then six. The fog has vanished. Day has risen, clear in a whitish sky. Nothing, not a sound, not a signal. On the sidewalk below, two guards are sitting, legs outstretched, dozing.
-
-Suddenly, a muffled detonation.
+All at once, a dull detonation.
 
 — A cannon shot!
 
-The two guards rise.
+The two guards get up.
 
-— That comes from the sector, says one of them. It is Duval firing.
+— That comes from the sector, says one of them. It's Duval who is having it fired.
 
-Why from the sector? So it is not the Buttes that are being attacked?
+Why from the sector? Then it is not the Buttes that are being attacked?
 
-But before I have had time for the least reflection, the drums beat the recall. And also the generale. The deserted streets fill with an agitated crowd, barely awake. Here a guard hurriedly pulls on his overcoat. There an officer buckles his belt.
+But, before I have had time to make the least [p. 166] reflection, there is the drum beating the assembly. And the general alarm too. The deserted streets fill with an agitated crowd, barely out of its sleep. Here a guard rapidly pulls on his greatcoat. There an officer buckles his belt.
 
-— To arms! To arms! Montmartre is taken! To Montmartre! To Montmartre!
+— To arms! to arms! Montmartre is taken! To Montmartre! To Montmartre!
 
----
+###### to the Buttes Montmartre!
 
-At the Buttes of Montmartre!
+I tumble rapidly down my stairs. Quick, to the rue Cujas, where Sornet lives, who must certainly have stayed awake as I did and be up. Sornet is snoring like a drum. I have to pull him by the arm that hangs out of the bed.
 
-I race down my stairs. Quickly to the rue Cujas, where Sornet lives, who surely must have stayed up like me and be on his feet. Sornet is snoring like a drum. I have to pull him by the arm that hangs out of the bed.
+— Don't you hear the general alarm!
 
-— Can you not hear the generale!
+The brute does not stir.
 
-The animal does not budge.
+I cast a glance around me. On the chair, a red-and-black checked shirt, in flannel. Well! but, I recognize that shirt... Isn't it the one that belongs to the fair Henriette, the pretty canteen-woman of the 248th? Hm! My fine fellow may well be a sound sleeper.
 
-I glance around. On the chair, a checked red and black flannel shirt. Wait! I recognize that shirt. Is it not the one belonging to the beautiful Henriette, the pretty cantiniere of the 248th? Hmm! My fellow may well be a heavy sleeper.
+I question the alcove. I have judged rashly. The canteen-woman's shirt is indeed on the chair, but the pretty girl is not there. Sornet's skull gleams alone, like an ivory ball, on the pillow.
 
-I investigate the alcove. I have made a rash judgment.
+— Come! come, my old Sornet, quick, out of bed. Here is a fine day in the making for the *Père Duchêne!* We are going to appear again this evening. (1) This [p. 167] time, old man, this is it! Buckle on your belt and let us run to victory!
 
-The cantiniere's shirt is indeed on the chair, but the pretty girl is not there. Sornet's skull gleams alone, like an ivory ball, on the pillow.
+[footnote: (1) The *Père Duchêne* had been suppressed on March 10, at the same time as the *Cri du Peuple* (Vallès), the *Vengeur* (Félix Pyat), the *Bouche de Fer* (Paschal Grousset), and the *Caricature* (Pilotell).]
 
-— Come now! Come now, old Sornet, quick out of bed. A fine day is shaping up for the *Pere Duchene*! We are going to reappear this evening. This time, old fellow, this is it! Buckle your belt and let us run to victory!
+In the twinkling of an eye, our friend has pulled on his trousers, buttoned his tunic, put on his képi. We are in the street, both so taken up, that I forget entirely to make him tell me the story, which must be a fairly merry one, of the fair canteen-woman's shirt.
 
-In the blink of an eye, my friend has pulled on his trousers, buttoned his jacket, put on his kepi. We are in the street, both of us so busy that I completely forget to make him tell me the story, which must be tolerably amusing, of the beautiful cantiniere's shirt.
+We go rapidly back up the boulevard, whose shops are still shut. At the corner of the pont Saint-Michel, a detachment of national guards is camped with arms grounded. At the entrance to the rue Montmartre, pasted on the wall of Saint-Eustache, a large white poster in front of which people are stopping, the proclamation of the government, announcing the retaking of the cannons.
 
-We go rapidly back up the boulevard, whose shops are still shuttered. At the corner of the Pont Saint-Michel, a detachment of National Guards are encamped, standing at arms. At the entrance to the rue Montmartre, plastered on the wall of Saint-Eustache, a great white poster before which people stop, the government's proclamation, announcing the recapture of the cannons.
+As we go forward, the crowd swells and grows noisy. The news begins to circulate.
 
-As we advance, the crowd grows and becomes noisy. News begins to circulate. The Buttes are occupied. The Boulevard Clichy, the Boulevard Rochechouart, everything is full of troops. They are already bringing the cannons down the rue Lepic. There are about ten in the Place Moncey.
+The Buttes are occupied. The boulevard Clichy, the boulevard Rochechouart, everything is full of troops. The cannons are already being brought down by the rue Lepic. There are ten or so of them on the place Moncey.
 
-— At last, we can breathe easy, ventures a gentleman in a frock coat. And not a moment too soon...
+— At last, now we are easy, ventures a gentleman in a frock coat. And none too soon...
 
-The looks, menacing, fix upon the fellow, who slips away quickly.
+Threatening looks fasten on this personage, who rapidly slips away.
 
----
+###### the cannons to Berlin
 
-To Berlin the Cannons
+Halfway up the rue de Clichy, an enormous flood shows its first columns, shouting, yelling, rushing down in unbelievable disorder. We draw up against the houses so as not to be swept away by the torrent.
 
-Halfway up the rue de Clichy, an enormous flood shows its first columns, shouting, howling, pouring down in incredible disorder. We press ourselves against the houses so as not to be swept away by the torrent.
+[p. 168] — The gendarmes! The gendarmes! Down with the cops!
 
-— The gendarmes! The gendarmes! Down with the cops!
+Behind this fleeing herd, we see rising up the blue képis with white bands of the gendarmes and the steel of the bare sabers flashing.
 
-Behind this fleeing herd, we see the blue kepis with their white bands of the gendarmes surge up and the steel of naked sabers flash.
-
-There are not only gendarmes; there are also mounted chasseurs, who push back the crowd at a walk.
+There are not only gendarmes, there are also mounted chasseurs, who are pushing back this crowd at a walk.
 
 We are at the outer boulevard.
 
-In three ranks the gendarmerie occupies the roadway and the sidewalk. The Avenue de Clichy is blocked, as are the neighboring streets. We must maneuver with miracles of prudence so as not to be crushed by the horses that paw the ground, maddened by the clamor, motionless since the first hours of the day.
+In three ranks the gendarmerie occupies the roadway and the sidewalk. The avenue de Clichy is barred, as are the neighboring streets. We have to maneuver with miracles of prudence so as not to be crushed by the horses, which are pawing the ground, maddened by the clamor, standing still since the first hours of the day.
 
-The Place Moncey is guarded by the military. The roadway is cleared. Not a sound, except the clinking of scabbards against the riders' saddles.
+The place Moncey is under military guard. The roadway has been cleared. Not a sound, except the clinking of scabbards on the riders' saddles.
 
-But now a heavy rumbling begins to emerge; then a resonant thunder. The first heads of the train horses appear. Here are the cannons.
+But now a heavy rumbling begins to be heard; then a loud growling. The first heads of the artillery horses appear. Here are the cannons...
 
-— To Berlin the cannons! cries a jeering voice.
+— To Berlin with the cannons! cries a jeering voice.
 
-— Montmartre is done for! someone whispers in my ear in a familiar voice.
+— Montmartre is done for! a voice I know whispers in my ear.
 
-I turn around. A silent handshake.
+I turn around. A silent handshake. It is that excellent Gill, who, he too, has come up to the Buttes, and whose heart is bleeding like mine.
 
-It is that excellent Gill, who has also gone up to the Buttes, and whose heart bleeds like mine.
+And the cannons — our cannons — go by and disappear. They are eight-pounders and mitrailleuses, the ones we paid for with our own money during the siege. Everyone paid for cannons in those [p. 169] days of ardent patriotism. The notaries gave their cannon to the fatherland, and, I do believe, the bailiffs themselves subscribed. There they are today, those glorious guns, going sadly off, each one under the escort of a picket of gendarmes, to the pound or to the depot. In truth, they are being taken to the parc Monceau. All along the procession, foot soldiers are running, their loaded rifles in their hands.
 
-And the cannons — our cannons — pass and vanish. They are eight-pounders and mitrailleuses, the ones we paid for out of our own pockets during the siege. Everyone paid for cannons in those days of ardent patriotism. The notaries gave their cannon to the fatherland, and I believe even the bailiffs subscribed. There they are today, those glorious pieces, going off sadly, each under the escort of a squad of gendarmes, to the impound or the depot. In truth, they are being led to the Parc Monceau. All along the procession, foot soldiers run, rifles cocked in hand.
+At last, the last gun has gone by. I counted twelve of them.
 
-At last, the final piece has passed. I counted twelve.
+Twelve guns only. But the park at Montmartre holds a hundred and seventy-one! I saw them, I touched them yesterday. That is the figure the captain of the post gave me. Twelve out of a hundred and seventy-one! Come, there is still some hope.
 
-Only twelve pieces. But the Montmartre park holds a hundred and seventy-one! I saw them, I touched them yesterday. That is the figure the post captain gave me. Twelve out of a hundred and seventy-one! Come, there is still hope.
+###### Rifle butts in the air
 
----
+— They're fighting on the place Pigalle! Vinoy is a prisoner!
 
-Butts in the Air
+A national guard has just slipped us that in the ear. Gill and Sornet heard it.
 
-— There is fighting in the Place Pigalle! Vinoy is a prisoner!
+No more is needed for all three of us, lifted as by a spring, without even having consulted one another, to go down the rue de Clichy. By the cross streets we can reach the place Blanche. The going is not easy. The gendarmes occupy all the streets. Fortunately, Gill and I are in civilian clothes. As for friend Sornet, we are forced to leave him on the way, his uniform being suspect.
 
-A National Guard has just slipped this into our ear. Gill and Sornet have heard.
+It is about nine o'clock or half past nine, when we arrive in the rue Duperré. Over people's heads, we see standing out, across the whole width of the [p. 170] square, the blue uniforms of the chasseurs. But are we not going to find some observation post?
 
-It takes no more for all three of us, lifted as by a spring, without even having consulted one another, to go down the rue de Clichy. We can reach the Place Blanche through the side streets. The march is not easy. The gendarmes occupy every street. Fortunately, Gill and I are in civilian clothes. As for our friend Sornet, we are forced to leave him behind on the way, his uniform being suspect.
+— Hey! by Jove! says Gill, a friend has his studio on the fifth floor. We'll be there in the front boxes.
 
-It is approximately nine o'clock or half past nine when we arrive in the rue Duperre. Over the heads, we see, spread across the whole width of the square, the blue uniforms of the chasseurs. But are we not going to find an observation post?
+We go up. The friend is not there. There is no one in his place but a little model, who does us the honors of the house, and who is trembling, trembling with all her little model's heart.
 
-— Why, of course! says Gill, a friend has his studio on the fourth floor. We shall have front-row seats.
+The spectacle is well made to frighten the poor little thing. The square is packed with troops. Still gendarmes. Still chasseurs. The rue Frochot is barred by a detachment, and the rue Pigalle too.
 
-We go up. The friend is not there. There is only a little artist's model at his place, who does us the honors of the house, and who trembles, who trembles with all her little model's heart.
+— Half an hour ago, the little model tells us, a general on horseback came onto the square. He drew his saber. People shouted, whistled, threw stones.
 
-The spectacle is well calculated to frighten the poor girl. The square is packed with troops. Still gendarmes. Still chasseurs. The rue Frochot is blocked by a detachment, and the rue Pigalle too.
+The streets that go up to the Butte are all occupied.
 
-— Half an hour ago, the little model tells us, a general on horseback arrived in the square. He drew his saber. People shouted, whistled, threw stones.
+— But there are red trousers too, observes Gill, who has trained an opera glass in the direction of the rue Houdon... And red trousers who have their rifle butts in the air... Well now, but we are not so done for as all that... There is the line clinking glasses with us... What the devil can be going on up there!
 
-The streets climbing the Butte are all occupied.
+###### the finest day of my life!
 
-— But there are also red trousers, observes Gill, who has trained a field glass in the direction of the rue Houdon... And red trousers with their butts in the air... Well, things are not so bad for us after all. There is the line fraternizing with us... What the devil can be happening up there!
+Up there, as we shall learn before long, the cannons taken at five o'clock, had quickly been retaken. The Butte, at the very moment when, place Clichy, we were watching the eight-pounders and the mitrailleuses go by, had long since been reconquered. Those soldiers who are fraternizing with our national guards at the entrance to the rue Houdon, are the [p. 171] soldiers of the 88th and of the 137th, soldiers of the army of the North, the comrades of the soldiers encamped at the Luxembourg.
 
----
+The cannons we saw go by are the only ones that were carried off. Those they tried to bring down afterward, were stopped in the rue Lepic. The men cut the traces of the teams, the women hung on the arms of the artillerymen...
 
-The Finest Day of My Life!
+— Leave us our cannons, messieurs artillerymen. They're ours...
 
-Up there, as we shall learn shortly, the cannons seized at five o'clock had been quickly retaken. The Butte, at the very moment when, in the Place Clichy, we were watching the eight-pounders and mitrailleuses file past, had been reconquered long before. Those soldiers fraternizing at the entrance to the rue Houdon with our National Guards are the soldiers of the 88th and the 137th, soldiers of the Army of the North, comrades of the soldiers encamped at the Luxembourg. The cannons we saw pass are the only ones that were taken away. Those they tried to bring down afterward, they were stopped in the rue Lepic. The men cut the traces of the harnesses, the women hung on the arms of the artillerists.
+And the artillerymen let themselves be persuaded, as the soldiers up there had let themselves be persuaded.
 
-— Leave us our cannons, sirs artillerists. They belong to us.
+We went, Gill, Sornet, whom we had found again, and I, into a wine merchant's in the rue Lepic, who can boast of having had his apotheosis that day. In front of his door, one of the cannons of the Buttes had been stopped that morning. And this cannon, they decked it with flowers like a god. They covered it with ribbons. They clinked glasses on its bronze back. It was in itself alone the altar of the Fatherland.
 
-And the artillerists let it happen, just as the soldiers up there had let it happen.
+In front of the counter, ten or so national guards were emptying their glasses, with victorious eyes, with heads high and radiant:
 
-Gill, Sornet, whom we had found again, and I entered a wine merchant's on the rue Lepic who can boast of having had his apotheosis that day. Before his door, one of the cannons from the Buttes had been stopped that morning. And this cannon, they were garlanding it like a god. They were bedecking it with ribbons. They were clinking glasses on its bronze back. By itself, it was the altar of the Fatherland.
+— Ah! old man, old man, one of them was saying to his neighbor, his face lit up, his eyes full of tears, ah! old man, you see. Today is the finest day of my life!
 
-Before the counter, a dozen or so National Guards were emptying their glasses, with conquering eyes, their brows high and radiant.
+##### The Column
 
-— Ah! old fellow, old fellow, said one of them to his neighbor, his face illuminated, his eyes full of tears, ah! old fellow, you see. Today is the finest day of my life!
+###### Survivors of Austerlitz
 
----
+[p. 172] Tuesday, May 16, 1871. We have had lunch, Vermersch and I, next door to the newspaper, at a little wine merchant's where we sometimes go with Pyat, at the entrance to the narrow part of the rue du Croissant.
 
-THE COLUMN
+— Let's go to the place Vendôme, I say to Vermersch. Protot will surely give us a corner of a balcony at the ministry.
 
-Survivors of Austerlitz
+Hardly have we taken a few steps in the rue Montmartre, when we meet Courbet. We both know him. Oh! the merry evenings at Laveur's, at the Swiss brasserie, at Andler's! The Swiss brasserie of the rue de l'École de médecine has long since disappeared. The Andler brasserie, rue Hautefeuille, disappeared too. The last to disappear, the pension Laveur in the rue Serpente. Who will bring us back the noisy tables, Pierre Dupont and Courbet, *les Sapins* and *les Bœufs,* sung in a ringing voice, while we, the young ones, applauded?
 
-Tuesday, May 16, 1871. Vermersch and I have had lunch next to the newspaper office, at a little wine merchant's where we sometimes go with Pyat, at the entrance to the narrow part of the rue du Croissant.
+Strapped into his gigantic indigo-blue frock coat, Courbet comes up to us.
 
-— Let us go to the Place Vendome, I say to Vermersch. Protot will surely give us a corner of the balcony at the ministry.
+— You're coming to the place Vendôme, Vermersch says to him?
 
-We have barely taken a few steps along the rue Montmartre when we meet Courbet. We both know him. Oh, the merry evenings at Laveur's, at the Brasserie Suisse, at Andler's! The Brasserie Suisse on the rue de l'Ecole de Medecine has long since vanished. The Brasserie Andler, rue Hautefeuille, vanished too. Vanished the last of them, the pension Laveur on the rue Serpente. Who will bring us back the noisy table parties, Pierre Dupont and Courbet, *The Fir Trees* and *The Oxen*, sung in a resounding voice, while we, the young ones, applauded?
+[p. 173] Courbet does not answer. It seems to us that a certain anxiety darkens his face. Abruptly, he takes from his pocket a bundle of papers of all sizes and all colors. He draws us toward a secluded corner of the street, and, putting under our noses one of the letters he is holding in his hand:
 
-Buckled into his gigantic indigo-blue frock coat, Courbet accosts us.
+— Read that... Just read that...
 
-— Are you coming to the Place Vendome? Vermersch asks him.
+Hardly have I cast my eyes over the letter Courbet was holding out to us, when a mad desire to laugh seizes me...
 
-Courbet does not answer. It seems to us that a certain unease darkens his face. Abruptly, he pulls from his pocket a bundle of papers of all sizes and all colors. He draws us toward an isolated corner of the street, and, thrusting under our noses one of the letters he holds in his hand:
+— You're laughing, youngster... Courbet flings at me in all seriousness.
 
-— Read that. But read that...
+Ah! if I am not laughing my head off, it is because I am biting my lips till they bleed. Beside me, I see Vermersch's turned-up nose reddening with mirth. In the end, I can hold out no longer, and we both give way to it to our hearts' content.
 
-I have barely glanced at the letter Courbet showed us when a mad desire to laugh seizes me.
+The letter Courbet is showing us is one of those idiotic missives one is exposed to receiving in days of struggle like the one in the midst of which we are all living. The imbecile correspondent, or simply practical joker, threatens Courbet with all the thunderbolts of the universe, if the column falls.
 
-— You are laughing, you little one, Courbet says to me, quite seriously.
+— On the day when "my old emperor" falls, he writes or very nearly, the thread of your days will be cut, wretched murderer... etc.
 
-Ah, if I am not laughing with all my might, it is because I am biting my lips until they bleed. Beside me, I see the turned-up nose of Vermersch, reddening with hilarity. At last, I can stand it no longer, and we both let ourselves go with all our heart.
-
-The letter Courbet shows us is one of those idiotic missives that one is liable to receive in days of struggle like the one in the midst of which we are all living. The imbecile correspondent, or simply the prankster, threatens Courbet with all the thunderbolts of the universe if the column falls.
-
-— The day when "my old emperor" falls, he writes, or words to that effect, the thread of your days shall be cut, wretched assassin... etc.
-
-Courbet shows us a whole packet of them. In one, they threaten to stab him at night when he comes home alone. In another, he will be thrown into the Seine when he crosses the bridges — he lives on the left bank. A third predicts death at table by poison, etc. And there are comical signatures, crossed daggers, "old soldiers of Napoleon the First," "survivors of Saint Helena," who swear to avenge the victor of Austerlitz upon the hide of the poor great artist.
+Courbet shows us a whole packet of them like that. In one, they threaten to stab him, at night, when he goes home alone. In another, they will throw him into the Seine when he crosses the bridges — he lives on the left bank. A third predicts his death at table by poison, etc. And there are comical signatures, crossed daggers, "old soldiers of Napoleon I," "survivors of Saint Helena," who swear to [p. 174] avenge the victor of Austerlitz on the hide of the poor great artist.
 
 We reassure Courbet as best we can.
 
-— Would you like us to have you escorted by a squad from the Children of Pere Duchene? we tell him. They are fellows who are not faint-hearted, and who don't give a damn about your old grenadiers...
+— Do you want us to have you escorted by a picket of the *Enfants du Père Duchêne?* we say to him. They are lads who are not afraid of anything, and who don't give much of a damn about your old grenadiers...
 
-Courbet ends up laughing about it with us. He seems completely reassured when we arrive at the Place de l'Opera.
+Courbet ends by laughing about it with us. He seems completely reassured when we arrive at the place de l'Opéra.
 
----
+###### Place Vendôme
 
-Place Vendome
+An enormous crowd fills the rue de la Paix. Above it, straight in the sky of a superb purity — a sky of Floréal — the column stands. The red flag, fixed to the balustrade, softly caresses the face of Caesar. A triple rope hangs from the top, joined to the capstan which, before long, is going to turn and draw the monument down to itself.
 
-An enormous crowd fills the rue de la Paix. Above it, straight in a sky of superb purity — a Floreal sky — the column rises. The red flag, fixed to the balustrade, softly caresses the face of Caesar. A triple cable hangs from the top, attaching to the capstan that, shortly, is going to turn and pull the monument toward it.
+A growling rises from the crowd. Is it already the column's last hour?
 
-A rumble rises from the crowd. Is this already the column's last hour?
+— Let's move quickly, Vermersch says to me. It looks as if it's stirring!
 
-— Let us hurry, Vermersch says to me. It looks like it is moving!
+Step by step, we make our way through the mass of people. We listen to what our neighbors are saying. Few people recriminate. The dominant note is the fear of seeing something cave in.
 
-Step by step, we advance through the human mass.
+— It's going to smash the sewer in the rue de la Paix, says one.
 
-We listen to what our neighbors are saying. Few people are protesting. The dominant note is the fear of seeing something collapse.
+— What if it brought down the houses on the square! rejoins the other.
 
-— It is going to burst the sewer of the rue de la Paix, says one.
+Of the column itself, of Napoleon, of the Grande Armée, of Austerlitz, nothing.
 
-— What if it demolished the houses on the square! says another.
+[p. 175] The shops are closed. Pasted on the windowpanes, long strips of paper in crosses, to deaden the vibrations.
 
-Of the column itself, of Napoleon, of the Grande Armee, of Austerlitz, nothing.
+At last, we arrive at the barricade that closes the square. We show our cards to the sentry. (1) I examine at my ease the capstan, held to the ground by an anchor, and the two pulleys on which wind the ropes fixed to the top.
 
-The shops are shuttered. Pasted on the windowpanes, long strips of paper in a cross, to absorb the vibrations.
+[footnote: (1) See the reproduction of this card in the album *Guerre, Invasion et Commune,* by Armand Dayot, page 283.]
 
-At last, we arrive at the barricade that closes off the square. We present our credentials to the sentry.
+As for the column itself, only the day before I climbed onto its pedestal. The plan of the demolition contractors is very simple. The column, cut "on the slant" level with the base of the shaft, on the side of the rue de la Paix, has been sawn on the opposite side. The notch and the sawn part each represent a third of the thickness of the tube of stone — and not of bronze, the bronze forming only a thin facing. By the working of the capstan, the column is to give way at its base, and its top to fall first on the bed of fascines and manure that has been prepared below it. The column, being only thirty-four meters high, cannot, when overturned, reach the entrance to the rue de la Paix.
 
-I examine at my leisure the capstan, held to the ground by an anchor, and the two pulleys around which the cables fixed to the top are wound.
+Once through the barricade, we make for the ministry of justice. We have our best friends there. Every morning, more or less, I go there for lunch. The table is laid in the room on the second floor that looks out on the square, and of which I recall one detail, a canvas by Daubigny, (2) a field of ripe wheat being [p. 176] weeded by a handsome girl, with a very low sky and a clump of trees.
 
-As for the column itself, I climbed up on its pedestal only the day before. The demolition contractors' plan is quite simple. The column, cut "on a bevel" at the base of the shaft, on the side facing the rue de la Paix, has been sawed on the opposite side. The notch and the sawed portion each represent a third of the thickness of the stone tube — and not bronze, the bronze forming only a thin covering. By the operation of the capstan, the column is to give way at its base, and its top to fall first onto the bed of fascines and manure that has been prepared below. The column, being only thirty-four meters in height, cannot, when toppled, reach the entrance to the rue de la Paix.
+[footnote: (2) This picture by Daubigny, the *Blés mûrs,* is today in the Louvre, to which it was transferred in 1907.]
 
-The barricade crossed, we head toward the Ministry of Justice. We have our best friends there. Almost every morning, I go to have lunch there. The table is set in the first-floor room that looks out onto the square, and of which I recall one detail, a canvas by Daubigny, a field of ripe grain weeded by a beautiful girl, with a very low sky and a cluster of trees.
+— One fine day, I'll roll up that Daubigny, and I'll carry it off, I used to say laughing to Protot, who presided at the table.
 
-— One fine day, I shall roll up this Daubigny and carry it off, I would say laughingly to Protot, who presided over the table.
+###### Caesar brought down
 
----
+There is a crowd in the great hall of the ministry. The balcony is already quite filled. Through the wide-open windows, the square appears, swarming with uniforms. The sun burns the paving stones. Standing, leaning against the balustrade of the column, a young commandant of one of those manifold battalions of *Vengeurs,* of *Défenseurs,* or of *Turcos,* in a red tunic, on which, resplendent, sparkles a triple row of aiguillettes.
 
-Caesar Toppled
+At the corners of the square, bands, whose brasses glitter.
 
-There is a crowd in the great hall of the ministry. The balcony is already fully occupied. Through the wide-open windows, the square appears, swarming with uniforms. The sun burns the paving stones. Standing, leaning against the balustrade of the column, a young commandant of one of those many battalions of Avengers, or Defenders, or Turcos, in a red jacket, upon which, resplendent, a triple row of aiguillettes glitters.
+Below us, five or six members of the Commune. Miot, with his tall figure and his long white beard. Ferré, quite small, his face overrun by his black beard, his nose hooked, two black, black eyes, very gentle, which shine nevertheless, behind the eyeglasses, with a strange flame.
 
-At the corners of the square, bands whose brasses sparkle.
+On the pedestal of the column, half a dozen men, talking with animation, examining the gash in the shaft.
 
-Below us, five or six members of the Commune. Miot, with his tall stature and his long white beard. Ferre, very small, his face overgrown with a black beard, his hooked nose, two black eyes, very black, very gentle, which gleam nevertheless, behind the pince-nez, with a strange flame.
+— A few more strokes of the saw, orders one of them.
 
-On the pedestal of the column, half a dozen men, conversing animatedly, studying with their gaze the gash in the shaft.
+And the saw begins again to bite into the stone. A light white cloud escapes.
 
-— A few more saw cuts, commands one of them.
+— That's good... You can pull...
 
-And the saw resumes biting into the stone. A slight white cloud escapes.
-
-— That will do. We can pull.
-
-It is half past three.
+[p. 177] It is half past three.
 
 They pull.
 
-Crack... The capstan breaks. The cables go slack...
+Crack... The capstan snaps. The ropes go slack...
 
-Murmurs of disappointment. They say there are wounded.
+Murmurs of disappointment. People say that there are some hurt...
 
-They go for other pulleys. A long hour of waiting.
+They go to look for other pulleys... A full hour of waiting.
 
-And they roll into a corner of the square, out of harm's way, the telescope of the open-air astronomer, left there and about to be crushed too, though it was quite innocent.
+And they roll, into a corner of the square, under shelter, the telescope of the open-air astronomer, forgotten there, and which was going to be crushed, it too, though quite innocent. (1)
 
-A quarter past five. On the pedestal, men are driving wedges into the wound at the foot of the shaft. The monster resists. The bands, to keep the crowd patient, play the Marseillaise. The rue de Castiglione, the rue de la Paix, are full of heads that one glimpses, swarming, behind the barricades.
+[footnote: (1) From time immemorial, "the astronomer" of the place Vendôme had set up his telescope on the sidewalk that rings the railing of the monument. For a meager payment, he described the sights of the sky to those who were interested. The telescope had stayed there during the siege and during the Commune.]
 
-The bands fall abruptly silent. An officer is at the top. He removes the red flag, which he replaces with a tricolor.
+A quarter past five. On the pedestal, men are driving wedges into the wound, at the foot of the shaft. The monster resists. The bands, to make the crowd be patient, play the *Marseillaise.* The rue de Castiglione, the rue de la Paix, are full of heads that can be seen, swarming, behind the barricades.
+
+The bands abruptly fall silent. An officer is at the top. He takes away the red flag, which he replaces with a tricolor.
 
 A shiver runs through my veins. It seems to me that the column is moving.
 
-The officer has vanished. He is coming down the staircase.
+The officer has disappeared. He is coming down the stairs.
 
-If, at this moment, it fell with him!
+If, at this minute, it fell with him!
 
 But here he is.
 
-I heave something like a sigh of relief. What madness crossed my brain! Ah, it is still solid. Surely the cable is going to pull in vain.
+I heave a kind of sigh of relief. What madness crossed my brain! Ah! it is still solid. For certain, the cable is going to tighten in vain...
 
-Before my eyes there passes suddenly, like the beating wing of a gigantic bird. A monstrous zigzag... Ah, I shall never forget it, that colossal shadow that crossed my gaze!...
+[p. 178] Before my eyes there passes suddenly something like the wingbeat of a gigantic bird... A monstrous zigzag... Ah! I shall never forget it, that colossal shadow that crossed my pupil!...
 
-Thud!...
+Bloof!...
 
-A cloud of dust.
+A cloud of dust...
 
-It is all over.
+It is all over...
 
-The column is on the ground, split open, its stone entrails to the wind... Caesar is lying on his back, decapitated.
+The column is on the ground, open, its entrails of stone to the wind... Caesar is lying on his back, decapitated. The head, crowned with laurels, has rolled, like a pumpkin, to the edge of the sidewalk. The bronze Victory has not moved... That evening, it had disappeared.
 
-The head, crowned with laurels, has rolled, like a pumpkin, to the edge of the sidewalk. The bronze Victory has not budged... By evening, she had disappeared.
+###### Victory and Reverses
 
----
+No luck, that little Victory! The story of its reverses is a curious one.
 
-Victory and Reverses
+On the return of the Bourbons, in 1814, the statue of Napoleon was taken down from its base for the first time.
 
-No luck, that little Victory! The history of her reverses is curious.
+Napoleon was, as he still is today, represented as a Roman emperor, standing, his brow wreathed in laurels, the imperial mantle held by a fibula on the right shoulder. Standing, on the right hand, a winged Victory.
 
-When the Bourbons returned in 1814, the statue of Napoleon was taken down from its pedestal for the first time.
+While the statue was being taken down, the Victory disappeared.
 
-Napoleon was, as he still is today, represented as a Roman emperor, standing, his brow wreathed in laurels, the imperial mantle held by a fibula on the right shoulder. Standing in his right hand, a winged Victory.
+It is said that it was stolen by a workman, who left it one day at a wine merchant's, as security for an unpaid spree. Austerlitz at the bar-keeper's, that is something out of the common!
 
-While the statue was being lowered, the Victory disappeared.
+The wine merchant, frightened at the responsibility [p. 179] he was incurring, got rid of the Victory by carrying it to the prefecture of police. Sold at auction among the objects found on the public way and not claimed, it was bought by a clerk at the prefecture, M. Boyenval, for the trifling sum of 32 francs.
 
-It is said that she was stolen by a workman, who abandoned her one day at a wine merchant's, as security for an unpaid feast. Austerlitz at the tavern — that is no trifle!
+Rightly proud of his find, the happy owner of the Victory had it mounted on a base, and he enjoyed for thirty years the sight of the work of art, set in the place of honor on the mantelpiece of his parlor.
 
-The wine merchant, frightened by the responsibility he was incurring, rid himself of the Victory by taking her to the Prefecture of Police. Sold at auction among objects found on the public way and unclaimed, she was bought by an employee of the Prefecture, M. Boyenval, for the trifling sum of 32 francs.
+M. Boyenval died. Louis-Napoleon, president of the Republic, bought the Victory and paid the clerk's heirs several thousand francs for it.
 
-Justly proud of his find, the happy possessor of the Victory had her mounted on a base, and he enjoyed for thirty years the sight of the work of art, placed in the position of honor on the mantelpiece of his drawing room.
+When Louis-Napoleon was emperor, the statue of Napoleon that sat enthroned, by the grace of Louis-Philippe, at the summit of the column, was the one in the gray frock coat. It was not until 1863 that the sculptor Dumont received the order to execute a new statue as a Roman Caesar.
 
-M. Boyenval died. Louis-Napoleon, President of the Republic, bought the Victory and paid several thousand francs for her to the employee's heirs.
+Napoleon III had M. Dumont come to his study, showed him the Victory he had bought and expressed the wish to see this relic put back in the hand of the new statue. It is this same Victory, fallen with the column on May 16, 1871, that has disappeared for the second time.
 
-When Louis-Napoleon became Emperor, the statue of Napoleon that reigned, by the grace of Louis-Philippe, at the summit of the column, was the one with the gray overcoat. It was only in 1863 that the sculptor Dumont received the order to execute a new statue in the Roman Caesar style.
+No trace of it has yet been found.
 
-Napoleon III sent for M. Dumont in his study, showed him the Victory he had bought, and expressed the wish to see this relic replaced in the hand of the new statue. It is this same Victory, which fell with the column on May 16, 1871, that disappeared for the second time.
+The pieces of the column are, moreover, very rare. Those who had been able to pick some up made haste to get rid of them as soon as the troops of Versailles entered. Just imagine if, in a house search, the search party, which rapidly changed into a firing squad, had laid its hand on such a document! The owner of the telltale bronze would have paid dearly for his love of souvenirs.
 
-Her traces have not yet been recovered.
+[p. 180] The Carnavalet museum has in its showcases a tiny piece of the monument broken on May 16. I know of two other specimens, one of which is a soldier's head torn from the friezes. The other, more considerable, is one of the four enormous bolts that screwed down, on the upper cap, the Caesar thrown down by the Commune. (1)
 
-Fragments of the column are, moreover, extremely rare. Those who had managed to pick some up hastened to get rid of them as soon as the Versailles troops entered. Just imagine if, during a search, the investigation squad, which quickly turned into a firing squad, laid hands on such evidence! The owner of the telltale bronze would have paid dearly for his love of mementos.
+[footnote: (1) This bolt, which was, in 1895, in the hands of my friend J.-B. D..., was sawn by him into three pieces. One of these three pieces serves me as a paperweight.]
 
-The Musee Carnavalet possesses in its display cases a very small piece of the monument broken on May 16. I know of two other specimens, one of which is a soldier's head torn from the friezes. The other, more considerable, is one of the four enormous bolts that fastened the upper cap to the Caesar toppled by the Commune.
+###### four years later
 
----
+One day in May 1875, I had gone to see Élisée Reclus (2) at Vevey. The scholar had kept me at his table. Lunches were not much drawn out at his house. Half an hour of rapid talk. A good handshake, and off you go. In the room downstairs they were hard at work. The *Géographie universelle,* of which only the first two volumes had been published, claimed every moment of the scholar's time.
 
-Four Years Later
+[footnote: (2) Reclus (Elisée), geographer. Author of the *Géographie Universelle.* A private in the national guard, he was taken prisoner on the plateau of Châtillon (April 4). Condemned to deportation. Commuted to banishment. Born in 1830. Died in 1905. — His brother Reclus (Elie), author of the *Primitifs,* appointed by the Commune director of the Bibliothèque nationale (April 30). Born in 1827. Died in 1904.]
 
-One day in May 1875, I had gone to see Elisee Reclus at Vevey. The scholar had kept me at his table. Lunches were never drawn out at his place. A half hour of rapid conversation. A good handshake, and off you go. In the downstairs room, they were hard at work. The *Universal Geography*, of which only the first two volumes had been published, claimed every moment of the scholar's time.
+In the street, I run into my friend Slom, formerly Rigault's secretary.
 
-In the street, I run into my friend Slom, former secretary to Rigault.
+— Are you coming with me to La Tour de Peilz? Slom says to me as he comes up. We'll go and fetch Courbet and we'll spend the day together.
 
-— Will you come with me to La Tour-de-Peilz? Slom says to me. We shall go pick up Courbet and spend the day together.
+We set off for La Tour de Peilz, where the [p. 181] great artist has taken refuge, whom ferocious hatreds are pursuing in Paris.
 
-We set off for La Tour-de-Peilz, where the great artist has taken refuge, pursued in Paris by fierce hatreds.
+— Hey! unbolter! Slom cries to him as soon as we have passed the gate of the garden of the little house at La Tour de Peilz.
 
-— Hey! Unbolter! Slom calls out to him as soon as we have passed through the gate of the little garden of the house at La Tour-de-Peilz.
+Courbet does not turn around. He is content to fling his broad laugh into the silence of the beautiful afternoon.
 
-Courbet does not turn around. He merely throws into the silence of the beautiful afternoon his broad laugh. We see, emerging through the leaves, a vast back, around which puffs a shirt open on a bull's neck. Courbet is painting, pipe in mouth, seated on a stool, facing the lake. Two or three friends are there.
+We see emerging, through the leaves, a vast back, around which puffs out a shirt open on a bull's neck. Courbet is painting, his pipe in his mouth, seated on a stool, facing the lake. Two or three friends are there.
 
-— Unbolter! Unbolter! What a joke! Well, yes, I asked that it be unbolted. You hear: un-bolt-ed. And not knocked down. Unbolted!
+— Unbolter! unbolter! What a good joke! Well! yes, I asked that it be unbolted. You hear: un-bolt-ed. And not that it be damn well thrown down. Unbolted!
 
-Courbet was here alluding to the petition he had addressed on September 14, 1870, to the Government of National Defense, expressing the wish — we insist on reproducing this text in full — that the Government of National Defense would be so good as to authorize him "to unbolt the column, or that it should itself take the initiative, entrusting the task to the administration of the Artillery Museum, and having the materials transported to the Hotel de la Monnaie."
+Courbet was alluding here to the petition he addressed, on September 14, 1870, to the government of National Defense, expressing the wish — we make a point of reproducing this text in full — that the government of National Defense be so good as to authorize him "to unbolt the column, or that it be so good as to take the initiative in this itself, by charging the administration of the Museum of artillery with this task, and by having the materials transported to the Mint." (1)
 
-— Unbolt it! Courbet continues. Did you not believe then, as I did, and as everyone did, that the column was nothing but a gigantic bronze tube? They had boasted to us so much about the twelve hundred cannons of Austerlitz! Oh yes, all in bronze! You saw it well enough, when it was on the ground. There was not a nail's thickness of it. To the point that the grenadiers' noses let the stone show through. Twelve hundred cannons for a wretched sheet of metal!
+[footnote: (1) See the pamphlet *Gustave Courbet et la colonne Vendôme,* a plea for a dead friend, by Castagnary. Dentu, publisher, 1883.]
 
-And Courbet, after a moment of silence, tells us a strange story, which I regret not having noted down in time so as to find today the exact details with figures and dates.
+— Unbolted! Courbet goes on. Didn't you believe then as I did, and as everybody did, that the column was nothing but a gigantic pipe of bronze? They had so sung to us the praises of the twelve hundred [p. 182] cannons of Austerlitz! Ah well, yes! all in bronze! You saw it well enough, when it was on the ground. There wasn't the thickness of a fingernail. So much so that the grenadiers' noses let the stone show through. Twelve hundred cannons for a wretched sheet of metal!
 
-— Their column! he told us, warming to his theme. Well, I wanted to rebuild it... And better than they did, and cheaper. I certainly had the right, since I am paying for it all by myself. For I am paying for it with my paintings, which they are seizing and selling. Before coming here, after they served me my first seizure notice, I went to the ministry, and I offered to rebuild the column according to plans that would be furnished to me. They sent me to the contractors.
+And Courbet, after a moment of silence, tells us a strange story, which I regret not having noted down in time, so as to find again today its exact details with figures and dates.
+
+— Their column! he said to us, warming up. Well! I for my part wanted to rebuild it... And better than they've done it, and cheaper. I certainly had the right to, since I'm paying for it all by myself. For I am paying for it with my pictures, which they sequester and sell. Before coming here, after I had been served with my first seizure, I went to the ministry, and I offered to rebuild the column on the plans that would be supplied to me. They sent me on to the contractors.
 
 The story was becoming interesting.
 
-— I had drawn up an estimate, the artist continued. But when they showed me what they had spent on the scaffolding alone, my figure was already exceeded. I left them, and I went back to tell the minister about it. Today it is finished.
+— I had made an estimate, the artist went on. But when they showed me what they had spent on the scaffolding alone, my figure was already passed. I left them, and I went back to tell that to the minister. Today it's finished...
 
----
+#### Those Who Fight
 
-TO ARMS, CITIZENS!
+##### To Arms, Citizens!
 
-The Night of April 3
+###### the night of April 3
 
-Paris will never see again the extraordinary spectacle of the night of April 2 to 3, 1871, the eve-of-battle vigil of the first engagement. Those who had not yet reached manhood will find it hard to imagine. Those who were able to witness it will preserve until their last breath the indestructible memory.
+[p. 185] Paris will never see again the extraordinary spectacle of the night of April 2 to 3, 1871, the vigil of arms before the first battle. Those who were not then of a man's age will find it hard to picture. Those who were able to behold it will keep to their last breath the indestructible memory of it.
 
-All afternoon, the battalions had been filing past, descending from the faubourgs. The battalions of Belleville, through the Place de la Bastille or through the Place du Chateau-d'Eau — today the Place de la Republique — those of Montmartre through the streets that lead to the boulevards or through the outer roads. The meeting point was the Place de la Concorde.
+All afternoon, the battalions had filed by, coming down from the faubourgs. The battalions of Belleville, by the place de la Bastille or by the place du Château-d'Eau — today place de la République — those of Montmartre by the streets that lead to the boulevards or by the outer roads. The meeting place was the place de la Concorde.
 
-With bands leading, flags and guidons floating in the wind, they arrived by the rue de Rivoli, by the rue Royale, by the quay, and, arms grounded, they waited.
+Bands at their head, flags and guidons floating in the wind, they came by the rue de Rivoli, by the rue Royale, by the quay, and, with arms grounded, waited.
 
-When evening came, a great murmur ran through the crowd. A few bugles sounded in the distance. A clatter of arms broke the silence, and the ranks were seen to stir.
+When evening came, a great murmur ran through this crowd. A few bugles sounded in the distance. A clash of arms cut the silence, and the ranks were seen to stir.
 
 — Forward! Forward!
 
-Since the end of the foreign war, the great square had not changed its aspect. The statues of the French cities had kept their long veils of mourning. Strasbourg had been decked with red flags and immortelles. She stood out like a bloody milestone, recalling the fallen city, the Rhine troubled by Teutonic horsemen, Alsace and Lorraine captive, Metz violated — the whole infamous work, summed up in a single word: Versailles.
+[p. 186] Since the end of the foreign war, the great square had not changed in aspect. The statues of the French cities had kept their long mourning veils. Strasbourg had been decked with red flags and with immortelles. It stood out in profile, like a blood-red milestone, recalling the fallen city, the Rhine troubled by the Teuton horsemen, Alsace and Lorraine captive, Metz violated — all the infamous work, summed up in this single word: Versailles.
 
 — To Versailles! To Versailles!
 
-The defeated generals were at Versailles. At Versailles those who had applauded the capitulation, the peace, and the dismemberment. At Versailles those who had sworn not to surrender a stone of our fortresses, not to yield an inch of our territory, not to divert a sou from the common fortune. At Versailles, there floated, in every memory, the flag of the new German Empire, hoisted by the victor. Versailles was the accursed city.
+The defeated generals were at Versailles. At Versailles those who had applauded the capitulation, the peace and the dismemberment. At Versailles those who had sworn not to give up a stone of our fortresses, not to surrender an inch of our territory, not to divert a sou from the common fortune. At Versailles, there floated, in all memories, the flag of the new German empire, hoisted by the victor. Versailles, it was the accursed city.
 
-And from hearts swollen with enthusiasm and rage, there rose like an immense wave of reprobation against that capital of defeat, which, after having sheltered royalty, had lodged Wilhelm and now gave asylum to those who had allowed Paris to be vanquished.
+And, from hearts swollen with enthusiasm and with rage, there went up as it were an immense wave of reprobation against this capital of the defeat, which, after having sheltered royalty, had lodged Wilhelm and was giving asylum today to those who had let Paris be defeated.
 
 — To Versailles!
 
-The battalions moved out into the night.
+The battalions moved off into the night.
 
-That evening, I had followed a battalion from Montmartre, the 61st, the battalion of Razoua.
+That evening, I had followed a battalion from Montmartre, the 61st, Razoua's battalion.
 
-From the Place Pigalle to the grands boulevards, our march was one long ovation.
+From the place Pigalle to the grands boulevards, our march was one long ovation.
 
-The thunderous acclamations, the resounding cries of triumph!
+The thundering acclamations, the ringing cries of triumph!
 
-They ring still in my ears.
+[p. 187] They still sound in my ears.
 
-When we arrived at the Madeleine, night was falling, vaguely lit here and there by the pale glow of the streetlamps, barely fed by gas sparingly distributed.
+When we arrived at the Madeleine, night was falling, dimly lit here and there by the pale gleams of the street lamps, barely fed by a gas parsimoniously distributed.
 
-The battalions were climbing the Avenue des Champs-Elysees. The bands were playing the Marseillaise.
+The battalions were going up the avenue des Champs-Élysées. The bands were sounding the *Marseillaise.*
 
-At the Rond-Point, the spectacle that unfolded before my eyes rooted me to the spot. There they were, thousands and thousands, going off, their souls overflowing with joy and hope, their hearts burning with rapture. And from their wide-open mouths, the immortal strophes rang out...
+At the Rond-Point, the spectacle that unfolded before my eyes nailed me to the spot. They were there, thousands and thousands, going off, their souls overflowing with joy and hope, their hearts burning with elation. And from their wide-open mouths, there rang the immortal strophes...
 
-— To arms! Citizens.
+— To arms! citizens.
 
----
+###### Battalions filing by
 
-Battalions Filing Past
+Every day, the same and poignant spectacle. The battalions that file by, some returning from the fighting, others going off to the outposts. In the distance the cannon growls and the firing crackles.
 
-Every day, the same poignant spectacle. The battalions filing past, some returning from combat, others going off to the outposts. In the distance the cannon rumbles and the musketry crackles.
+The sky is of a flawless purity. These two months of revolt were superb.
 
-The sky is of impeccable purity. These two months of revolt have been superb.
-
-— Magnificent, the park of Neuilly — a commandant back from the outposts tells me — marvelous. Everything is in bloom. We spend the night in gardens of extraordinary richness, under bowers where honeysuckle and periwinkle climb with fragrant scents...
+— Admirable, the park of Neuilly — a commandant, back from the outposts, tells me — marvelous. Everything is in flower. We spend the night in gardens of an extraordinary richness, under arbors where there climb, with balmy scents, the honeysuckle and the periwinkle...
 
 — And where were you fighting?
 
-— There, quite near the rue Perronet.
+— Why, over there, right near the rue Perronet.
 
-And breaking off abruptly to hail, with a joyful burst of laughter, the Federals passing by, flag unfurled:
+And breaking off abruptly to hail, with [p. 188] a joyous burst of laughter, the federates who are passing, flag unfurled:
 
-— Hey! Good luck, comrades! You will find the place warm.
+— Hey! good luck, comrades! You'll find it warm there.
 
-Rue de Rivoli, we cross the 147th, which has just made the traditional visit to the Hotel de Ville before going into action.
+Rue de Rivoli, we meet the 147th, which has just paid the traditional visit to the Hôtel de Ville, before leaving for the firing line.
 
-Preceding the battalion, a dozen nurses, the Geneva cross on their arms. After the nurses, the wagons. Big green wagons marked with a white shield bearing a red cross.
+Ahead of the battalion, a dozen ambulance nurses, the Geneva cross on their arms. After the nurses, the wagons. Big green wagons stained by a white shield with a red cross.
 
-The men who follow are not particularly moved. They may be lying in those wagons tomorrow, torn and bleeding. Today they are entirely given over to the approaching action. What they see is not the hospital flag but the red standard with golden fringe floating against the blue sky.
+The men who follow are not otherwise moved. They will perhaps be lying in there tomorrow, slashed and bleeding. Today, they are wholly given over to the coming action. What they see, is not the hospital flag, but the red standard with gold fringes that floats against the blue of the sky.
 
-Two other battalions follow, the 84th and the 115th. The bands play the *Chant du Depart*. Shortly, they will fall silent to let the bugles sound. But this time on a quite different, gayer note, which the fighters will accompany at full voice, as in the days of the siege, when they went to the ramparts.
+Two other battalions follow, the 84th and the 115th. The bands are playing the *Chant du départ.* In a little while, they will fall silent, to let the bugles sound. But this time, on a far merrier note, which the fighting men will accompany at the top of their voices, as in the days of the siege, when they went to the ramparts.
 
-*It is the Sire de Fich-ton-Khan*
-*Who goes off to war.*
+It is the lord of Fich-ton-Khan  
+Who's going off to war...
 
-In the ranks, a few of them, the old ones, have put on their Masonic insignia, a wide blue sash, with gilded temples, triangles, compasses.
+In the ranks, a few of them, the old ones, have put on their Masonic insignia, a broad blue ribbon worn as a sash, with temples embroidered in gold, triangles, compasses.
 
-Beside them, very young men, almost boys. Often their sons. Everyone is in it, in the Commune! If one could, today when the blood has faded through the grass, uncover the squares, the gardens, dig into the isolated corners where executions multiplied, it is by the thousands and thousands that one would find the remains of this multitude that vanished in the massacre.
+Beside them, quite young men, almost boys. Often their sons. Everyone is in it, in the [p. 189] Commune! If one could, today when the blood has flown away through the grass, uncover the squares, the gardens, dig up the secluded corners where the executions multiplied, it is by thousands and by thousands that one would find the remains of that multitude that vanished in the massacre.
 
-Five or six years ago, they were digging a trench in the horrible charnel house of the Square de la Tour-Saint-Jacques. The workers struck with their picks, almost at ground level, the whitened bones of the victims of the great slaughter.
+Five or six years ago, a trench was being dug in the horrible charnel ground of the square de la Tour-Saint-Jacques. The workmen struck with their picks, almost at the surface of the ground, the whitened bones of the victims of the great slaughter.
 
----
+###### among the lilacs
 
-In the Lilacs
+— What are we doing at Neuilly? my commandant went on. We're fighting right in the middle of the lilacs. Never in my life have I seen so much foliage, so many lawns, so many ornamental waters. I slept three nights in an admirable greenhouse, where rows of geraniums wrapped me as in a glittering and many-colored tapestry. A real pasha's bed out of the thousand and one nights. It was only on the fourth day that a shell came to upset my dream, to send geraniums and wallflowers to the devil. I just missed having an eye put out by a cactus, which came and flattened itself on my left cheek or rather against which I flattened myself. At the moment, I thought I had rubbed up against some canister shot and I was expecting to see it burst at my feet. When I had recognized my cactus, I could not help laughing. My orderly who had come running, picked up the vegetable, and, over the barricade, sent it with an oath to the Versaillais...
 
-— What are we doing at Neuilly? my commandant continued. We are fighting right in the middle of the lilacs. Never in my life have I seen so much foliage, so many lawns, so many ornamental pools. I slept three nights in an admirable greenhouse, where rows of geraniums wrapped around me like a dazzling, multicolored tapestry. A real pasha's bed from the Thousand and One Nights. It was only on the fourth day that a shell came and overturned my dream, sending geraniums and wallflowers to the devil. I nearly lost an eye to a cactus that came crashing against my left cheek, or rather against which I was flattened. At first, I thought I had rubbed against some kind of grapeshot and I expected to see it explode at my feet. When I recognized my cactus, I could not help laughing. My orderly, who had come running, picked up the vegetable and, over the barricade, sent it with a curse to the Versaillais.
+— Are you such near neighbors as that, then?
 
-— So you are that close to each other?
+[p. 190] — Such near neighbors. But at some fifty paces. With a little good will, we could, in the quiet moments, have a good gossip together now and then...
 
-— That close. Why, about fifty paces. With a bit of goodwill, in the quiet moments, we could have a chat together...
+— Did you stay long in the rue Perronet?
 
-— How long did you stay in the rue Perronet?
+— We stayed there eight days. In fact, we were with the 85th, which you met at Les Ternes. The commandant told me so. Even that you weren't yet quite used to the shells.
 
-— We stayed eight days. As a matter of fact, we were with the 85th, which you met at the Ternes. The commandant told me. Even said you were not yet quite accustomed to shells.
+— Come, come. You can pay me compliments later...
 
-— Come now. You can pay me compliments later.
+— Hey! by Jove! my men too had a hard time getting used to it. For my own part I can take no glory in bearing myself well. Shells and bullets, it's a long time since we made each other's acquaintance. In Mexico, for the first time. Bullets, it's the same as with everything, you have to know how to get along with them, not do like that good corporal I lost at the barricade, two days after our arrival, and who had taken it into his head to put his head up above the battlements. No sooner seen, than killed. I hadn't had time to shout to him to look out, when he was falling, his forehead pierced...
 
-— Why, of course! My men too had trouble getting used to them. I have, for my own part, no glory to claim in keeping my composure. Shells and bullets — I have been acquainted with them for a long time. In Mexico, for the first time. Bullets are like everything; you have to know how to get along with them, not do as that brave corporal I lost at the barricade, two days after our arrival, who had taken it into his head to stick his head above the loopholes. No sooner seen, no sooner killed. I had not had time to shout a warning before he fell, his forehead pierced...
+##### Types of Insurgents
 
----
+###### the Hercules
 
-TYPES OF INSURGENTS
+[p. 191] April. We have, at the Imprimerie Vallée in the rue du Croissant (today the Imprimerie de la Presse), to set our two newspapers, — the *Père Duchêne* and the *Sociale* — two fine crews of typesetters.
 
-The Hercules
+Real citizens. All of them in a battalion, that goes without saying.
 
-April. At the Vallee Printing Works on the rue du Croissant (today the Presse Printing Works), we have, for composing our two newspapers — the *Pere Duchene* and the *Sociale* — two fine teams of typesetters.
+But there are battalions and battalions. There are the battalions that do some service or other in the innumerable administrations, ministries, town halls, barracks, the direction of this or of that. Those battalions are the lucky battalions. The uniform always spruce, the rations assured, the thirty sous. There is nothing to fret about. To say it all, in those battalions, one runs no risk of getting a hole in one's hide.
 
-True citizens. All from one battalion, that goes without saying.
+There are, alongside these privileged battalions, the battalions that fight. One fine morning, the drum beats the assembly in the neighborhood. They dress in haste. They take their gun in one hand, their cartridge pouch in the other. They kiss the wife. And, quick, to the rallying point.
 
-But there are battalions and battalions. There are the battalions that perform some kind of service in the innumerable administrations, ministries, town halls, barracks, department of this or that. These battalions are the lucky battalions. The uniform always polished, rations assured, the thirty sous. There is nothing to worry about. To say it all, in those battalions, one does not risk getting one's skin punctured.
+Flag unfurled, a little turn first by the Hôtel de [p. 192] Ville, just to salute the Commune, before going to fight.
 
-There are, beside these privileged battalions, the battalions that do the fighting. One fine morning, the drums beat in the neighborhood. One dresses in haste. One grabs one's gun in one hand, one's cartridge belt in the other. One kisses the wife. And, quickly, to the rally point.
+Then, briskly to the outposts.
 
-Flag unfurled, a little tour first to the Hotel de Ville, just to salute the Commune before going off to fight.
-
-Then, off to the outposts.
-
-The typesetters of the *Pere Duchene* and the *Sociale* belong to those battalions.
+The typesetters of the *Père Duchêne* and of the *Sociale* are from those battalions.
 
 When we go to the composing room, it happens, from one day to the next, that we no longer find the same faces there.
 
-The absent, those who have been replaced, are somewhere. Out there. Perhaps it is they who are firing the shots we hear, between two sentences of conversation, from the direction of Neuilly or Issy.
+The absent, those who have got themselves replaced, are somewhere. Over there. It is they, perhaps, who are firing the rifle shots that we hear, between two phrases of the conversation, from the direction of Neuilly or of Issy.
 
-— When are they coming back?
+— When do they come back?
 
 — In eight days — or later.
 
-Among our typesetters there is a fine fellow, a colossus with a muscular neck, his biceps bulging like two cannonballs. He has shoulders made for lifting a cart all by himself. Every evening, when the *Pere Duchene* is locked up, his little vanity is to take a form on each arm and walk around the workshop before going to set them on the press — those old flatbed presses that no one knows anymore today — with the same nonchalance as if he were carrying a couple of liter bottles.
+Among our typesetters, there figures a fine fellow, a colossus with a muscular neck, with biceps bulging like two cannonballs. He has shoulders made to lift a cart all by himself. Every evening, when the *Père Duchêne* is locked up, his vanity consists in taking a forme on each arm and walking around the shop before going to set them down on the press — the old flat-bed presses that are no longer known today — with the same ease as if he were carrying a couple of sixteen-sou liters of wine.
 
-His feats have earned our good colossus the nickname of "the Hercules."
+His lofty deeds have earned our good colossus the nickname of "the Hercules."
 
-Since he has been with us, the Hercules has not been to the front.
+Since he has been with us, the Hercules has not gone under fire.
 
-Not that he hangs back. Oh no.
+Not that he balks at it. Oh! no.
 
-— God damn! When I get out there, the ones I am going to demolish.
+— Name of God! when I'm out there, what a lot of them I'm going to demolish.
 
-One evening, we do not see the Hercules at his typesetting case. It is his turn. He left that morning with his battalion for the barricade on the rue Perronet, at Neuilly.
+One evening, we do not see the Hercules in front of his [p. 193] type case. It is his turn. He left in the morning with his battalion for the barricade in the rue Perronet, at Neuilly.
 
-Eight or ten days pass. Those who had left are back with the team.
+Eight or ten days go by. Those who left are back with the crew.
 
 — And the Hercules?
 
-— The Hercules, citizen. You don't know... Well, he is at Beaujon.
+— The Hercules, citizen... You don't know... Well, he's at Beaujon...
 
 — Wounded?
 
-— Dead... He is being buried tomorrow... Yesterday, two hours before we buckled our belts to come back, he took a shell fragment in the kidneys... They brought him back in the canteen wagon... Poor Hercules! He will carry his forms no more... Luckily he leaves no one behind him. He told us one day that he had neither father nor mother. A foundling, you see... And we were fond of him, too... Strong as he was, he would not have hurt a fly...
+— Dead... They're burying him tomorrow... Yesterday, two hours before we buckled our belts to come home, he got a shell fragment in the back... They brought him back in the canteen-man's wagon... Poor Hercules! He won't carry his formes any more... It's lucky he leaves nobody behind him. He had told us one day that he had neither father nor mother... A foundling, that's what... We were very fond of him, all the same... Strong as he was, he wouldn't have hurt a fly...
 
----
+###### Voltaire and Rousseau
 
-Voltaire and Rousseau
-
-At my lodgings.
+At my place.
 
 Two of them have come to see me.
 
-Two guards from my 248th, whom I have known since the first days of the siege, when we did drill at the Luxembourg.
+Two guards from my 248th, whom I have known since the first days of the siege, when we used to drill at the Luxembourg.
 
-One is holding a parcel. Something fairly bulky, in a checked red kerchief whose corners are knotted.
+One of them is holding a package. Something fairly bulky, in a red-checked neckerchief whose corners are knotted.
 
-He begins speaking, while I sit at my table, going through the morning papers that my orderly has just brought me.
+He begins to speak, while, seated at my table, I am looking over the morning papers that my orderly has just brought me.
 
-In the ground floor of my house is installed, in a shop — I look at it and greet it as an old friend from the past, that shop, when I pass in front of number 9 on the rue du Sommerard — a Federal post. My orderly is part of the post. As soon as he learned that the *Pere Duchene* — a third of the *Pere Duchene* — lived up there, on the fifth floor, he came to see me.
+[p. 194] My orderly!
 
-— Citizen lieutenant, he said to me, you have no orderly. Here I am. I shall run all your errands. And from the morning on, I shall be there, at your door.
+On the ground floor of my house there is installed, in a shop — I look at it and greet it like an old friend of former days, that shop, when I pass in front of number 9 in the rue du Sommerard — a federate post. My orderly is part of the post. As soon as he learned that Père Duchêne — a third of the *Père Duchêne* — lived up there, on the sixth floor, he came to find me.
+
+— Citizen lieutenant, he said to me, you have no orderly. Here I am. I'll run all your errands. And, first thing in the morning, I'll be there, at your door.
 
 I accepted.
 
 My orderly has shown in the two guards. He has stayed with them.
 
-My two visitors tell me they have come from the Moulin-Saquet, where they fought bravely. They had the luck not to be hit. They are going to rest for a week. And go back.
+My two visitors tell me that they come from Moulin-Saquet, where they fought gallantly. They for their part had the luck not to catch it. They are going to rest for a week. And set off again.
 
-— Well then! What brings you here?
+— Well! what brings you here?
 
-Hesitation. The one holding the knotted kerchief passes it from one hand to the other.
+Hesitations. The one who is holding the neckerchief knotted at the corners passes it from one hand to the other.
 
 — Lieutenant...
 
-— Speak up. Come on.
+— Speak. Come now...
 
 Silence.
 
-But both at once, they have cast a glance at the orderly, as if his presence embarrassed them.
+But, both at once, they have cast a glance at the orderly, as if his presence made them uneasy.
 
-I send the orderly out to buy me some tobacco.
+I send the orderly to buy me some tobacco.
 
-— Here it is, lieutenant, it is about what we are bringing you...
+— Here it is, lieutenant, it's about what we're bringing you...
 
-The one carrying the parcel has set it before me. He slowly unknots the corners of the kerchief, which spreads out, and reveals, to my astonished eyes, two charming bronzes, mounted on porphyry columns of red and black. Voltaire and Jean-Jacques. Two little well-known marvels of the eighteenth century.
+The one who is carrying the package has set it down in front of me. He slowly undoes the corners of the neckerchief, which spreads out, and [p. 195] lets me see, to my astonished eyes, two pretty bronzes, mounted on little columns of red and black porphyry. Voltaire and Jean-Jacques. Two little marvels well known from the eighteenth century.
 
-There are the two little statuettes standing.
+There stand the two little statuettes.
 
 My two guards say nothing more.
 
-Knowing that the *Pere Duchene* earns a fair amount of money, do they want to sell me the two statuettes?
+Knowing that the *Père Duchêne* is making a good pile of big sous, do they want to sell me the two statuettes?
 
-— Citizen, says one of them to me, the two of us thought it would please you. We don't know anything about such things. When we saw the two little fellows on the mantelpiece of the salon out there, we said to each other: "That — that will be for the lieutenant." We also took some napkins, some handkerchiefs, which suited our women just fine. But statues — what do you expect us to do with that?
+— Citizen, one of them says to me, we thought, my friend and I, that it would please you... As for us, we know nothing about it. When we saw the two little fellows on the mantelpiece in the parlor, over there, we said to ourselves: "That, that'll be for the lieutenant." We took some napkins too, some handkerchiefs, which did very nicely for our citizenesses... But, statues, what the hell do you expect us to do with those?
 
-— So you have, I see, swiped all this from a villa at the outposts?
+— So, I see, you swiped that in a villa at the outposts?
 
-— Well, yes! When you're getting your skull smashed in, too bad for the swine who have such fine houses... Surely they must be rejoicing, wherever they have taken refuge, to know that we are getting our skins riddled... Perhaps they are even shooting at us.
+— Well, yes! When you're getting your face smashed in... too bad for the swine who have such fine houses... To be sure, they must be gloating, wherever it is they've taken refuge, to know that we're getting our hides shot full of holes... Maybe it's even they who are shooting at us...
 
-The argument was unanswerable. Useless to argue. I tried a few timid objections... The property of others...
+The argument was unanswerable. Useless to discuss. I attempted a few timid observations... Other people's property...
 
-Ah, they did not give a damn about the property of others... They always came back to the same thing:
+Ah! they didn't give a damn, about other people's property... They always came back to this:
 
-— Do we not risk our skins every day?
+— Don't we risk our skins every day?
 
-I did not myself have the heart to press the point.... Between those who were shooting at us, those who in Versailles were applauding the infamies of the fine ladies with their parasols, and the brave fellows of whom I had two specimens before me — my choice was made.
+I had not, myself, the heart to insist... Between those who were shooting at us, those who were applauding, [p. 196] at Versailles, the infamies of the fine ladies with parasols, and the good lads of whom I had two samples before me, — my choice was made.
 
-I could not, however, take the two statuettes.
+Still I could not take the two statuettes.
 
-— So, lieutenant, you don't want them? That's not kind. For two days, we have been having a real treat at the thought of pleasing you.
+— So, lieutenant, you don't want them? That's not nice. For two days now, we've been looking forward to giving you this pleasure.
 
-And slowly, they retied the checked red kerchief with, inside, Voltaire and Jean-Jacques.
+And, slowly, they knotted up again the red-checked neckerchief with, inside it, Voltaire and Jean-Jacques.
 
-They headed toward the door, a little sad.
+They made for the door, a little sad.
 
-Before disappearing, one of them thought again:
+Before disappearing, one of them had a second thought:
 
-— What if we sold them! We can't take them back to the outposts when we go back. Damn it all, we earned them fair and square...
+— And what if we sold them! We can't carry them back to the outposts, when we go back there... Name of God, look here, we've certainly earned them...
 
-The next day, I met on the boulevard one of my two fellows.
+The next day, I met on the boulevard one of my two lads.
 
-— Well? The two little chaps?
+— Well? The two little fellows?
 
-— Washed! What a spree that evening. The four of us. My friend's wife, mine, and the two of us. We had a high time all evening... No matter, lieutenant, why didn't you want them?
+— Cleaned out!... What a spree, that evening. The four of us. My friend's wife, my own and the two of us. We had fun the whole evening... It doesn't matter a damn, lieutenant, why is it you didn't want them?
 
-I almost reproached myself, at that moment, for not having accepted the two little busts.
+I reproached myself, almost, at that moment, for not having accepted the two little busts.
 
-And remorse seized me for having been able, even for an instant, to cause pain to those two good fellows.
+And remorse came over me at having been able, if only for an instant, to give pain to those two brave fellows.
 
----
+##### The Couvent des Oiseaux
 
-THE CONVENT OF THE BIRDS
+[p. 197] For a long time still after the defeat, when we met again in London, in Brussels or in Geneva, we talked over the days gone by — days of glory or days of defeat, massacres or apotheoses, the courage of some or the cowardice of others — the dead whose memory we kept, the living whose acts we criticized, sometimes bitterly. Those days are forever unforgettable. Those who remain still talk of them.
 
-Long after the defeat, when we met again in London, in Brussels, or in Geneva, we spoke again of the days gone by — days of glory or days of defeat, massacres or apotheoses, the courage of some or the cowardice of others — of the dead whose memory we kept, of the living whose actions we sometimes bitterly criticized. Those days are forever unforgettable. Those who remain still speak of them.
+That day — it was in Geneva — we were talking of the taking of the convent and the park of Issy, of the extraordinary defense of that out-of-the-way corner where men fought with a heroic madness, and which was given up only house by house, stone by stone, garden by garden, tree by tree.
 
-That day — it was in Geneva — we were speaking of the capture of the convent and the park of Issy, of the extraordinary defense of that forgotten corner where they fought with heroic madness, and which was yielded only house by house, stone by stone, garden by garden, tree by tree.
+— I was there, one of us abruptly said, Edmond Levraud. (1) I'm going to tell you about it.
 
-— I was there, said one of us abruptly, Edmond Levraud. I am going to tell you about it.
+[footnote: (1) Levraud (Edmond). Blanquist. Under the Siege, commander of the 204th battalion (dismissed after October 31). At the Prefecture of police under the Commune. Brother of the deputy for Paris, Léonce Levraud.]
 
-— I was in the 199th, someone interrupted. I was there too, at Issy. Almost all of us stayed there.
+— Me, I was with the 199th, somebody broke in. I was there too, at Issy. Nearly all of us stayed there. [p. 198] When I got, after many dangers, to the other side of the wall that encloses the park, I could still hear the cries of the men being shot... But there was no longer any way to go back. The Versaillais were picking us off through the loopholes...
 
-When I arrived, after many dangers, on the other side of the wall that encloses the park, I could still hear the cries of those being shot... But there was no way to turn back. The Versaillais were firing at us through the loopholes...
+— You all know the Couvent des Oiseaux — Levraud resumed. We were there, in the first half of May, half a dozen battalions. I remember the 53rd, the 157th, the 167th, the 199th, others besides, commanded by Lisbonne, a proud devil that one, I assure you. There were some who had been there for twenty and thirty days. They did grumble a bit...
 
-— You all know the Convent of the Birds — Levraud resumed. We were there, in the first fortnight of May, half a dozen battalions. I recall the 5th, the 157th, the 167th, the 199th, others still, commanded by Lisbonne, a brave man that one, I assure you. Some of them had been there for twenty and thirty days. They did grumble a bit...
+— I stayed there more than three weeks, and gladly, the comrade of the 199th broke in again with a smile of pride. Ah! yes, name of God! And yet it was no joke!
 
-— I stayed more than three weeks, and gladly, the former fighter of the 199th interrupted again with a smile of pride. Ah yes, damn it! It was not fun, though!
+— When we learned that the fort was taken, (1) Levraud went on, we felt that defeat was drawing near. The news from Paris was not such as to reassure us. We had just learned of Rossel's resignation and his replacement by Delescluze. Vanves was within an inch of being taken too. In short, we were done for or nearly so. The firing was coming closer. Men were killing each other from one side of the street to the other. Rifle barrels poked through holes pierced in the walls. We saw them gleaming right up under the slates of the roofs, behind what was left of the chimneys, on the sides of the trees, in the midst [p. 199] of the foliage and the flowers. A real hunt, without a cry, without a word. A time of silence, then a detonation coming from a bush, from a ray of sunlight that cut across the wall, from a garret window whose position we had forgotten to mark. A man fell. A guerrilla war, without truce or mercy...
 
-— When we learned that the fort had been taken, Levraud continued, we felt that defeat was approaching. The news from Paris was not reassuring. We had just learned of Rossel's resignation and his replacement by Delescluze. Vanves was within an inch of being taken too. In short, we were done for, or nearly so. The gunfire was drawing closer. They were killing each other from one side of the street to the other. Rifle barrels were passing through holes pierced in the walls. We could see them glinting even under the slate of the roofs, behind what remained of the chimneys, on the flanks of trees, amid the foliage and the flowers. A real hunt, without a cry, without a word. A silence, then a detonation coming from a bush, from a ray of sunlight cutting across the wall, from a dormer window whose position one had forgotten to note. A man fell. A guerrilla war, without truce or mercy...
+[footnote: (1) The fort of Issy had surrendered on May 8. In the afternoon of May 9, the following notice was posted in Paris:<br>"The tricolor flag is flying over the fort of Issy, abandoned yesterday evening by its garrison. The delegate for war: Rossel."<br>The same day, Rossel, having resigned, was replaced by Delescluze.]
 
-— All that was nothing, replied once again the former fighter of the 199th; come now, colonel — Levraud had been a colonel — get to the evening of Friday, the great blow, the taking of the convent.
+— All that was nothing, the old fighter of the 199th put in once again; come, colonel — Levraud had been a colonel — get along to the evening of the Friday, (1) the big affair, the taking of the convent.
 
-— Here we are, Levraud resumed.
+[footnote: (1) Friday, May 12.]
 
-We drew closer, silent. This episode of the capture of the convent of Issy had until that day remained quite obscure. I had personally questioned some friends from my 248th about that terrible day. But the battalion had returned two days before, decimated.
+— Here we are at it, Levraud resumed.
 
-— It was Friday, toward five o'clock in the evening, Levraud resumed. The musketry begins to crackle furiously. I grab my field glass. It is the 46th of the line which, for some days, has been prowling around us. I have my men deployed as skirmishers. The red trousers appear in the depths of the wood. They are very close to us. Our men fall back from tree to tree. The soldiers advance. In a moment, they will be enveloped. A flanking movement, and that will be that... But now an entire battalion of line soldiers falls upon us. And another still. Our Federals fall back. We still hold the outermost houses. We barricade ourselves solidly in the convent buildings. There we believe ourselves invincible...
+We drew closer together, silent. This episode of the taking of the convent of Issy had until that day remained very obscure. I had personally questioned a few friends from my 248th about that terrible day. But the battalion had gone back two days before, decimated.
 
-— Yes, but the bombs! What did you expect us to do against dynamite! cries our Federal.
+— It was on the Friday, about five o'clock in the evening, Levraud resumed. The firing begins to bang away furiously. I jump for my field glass. It's the 46th of the line which, for some days, has been prowling around us. I have my men deploy as skirmishers. The red trousers appear in the depths of the wood. They are quite close to us. Our men fall back from tree to tree. The soldiers advance. In a little while, they will be surrounded. A turning movement, and there we are... But now a whole battalion of linesmen falls on top of us. And yet another. Our federates fall back. We still occupy the outermost houses. We barricade ourselves strongly in the buildings of the convent. There we believed ourselves invincible...
 
-— I was giving orders — Levraud resumed, a little impatient at being interrupted — when I hear a violent detonation, a sharp, rapid noise. I take cover as best I can and I see, crossing the street in the midst of a hail of bullets, a squad of sappers from the Versaillais engineers, who place a charge at the foot of the wall of the house that our Federals are still defending. The door collapses. The line soldiers advance with fixed bayonets. A few moments later, our men fall back toward us, shouting. One of them, wounded, falls. The soldiers pass over him as they run. When they are far away, I see the corpse again, torn and bleeding, pierced with blows, abandoned. The street is deserted. On the sidewalk, a dog howls, wounded too... My guards are massed in two or three large rooms. Suddenly, a tumult erupts. And, before we have had time to get our bearings, we see the red trousers burst through. I shout to jump through the windows, to fall back into the park. The struggle was appalling. At the turns of all the long corridors of the convent, detachments halted, fired their shots, then moved on. Many were caught between two fires, pitilessly massacred. The Versaillais, masters of the place, searched the cellars where some of the defenders had taken refuge... The wretches were dragged up to the upper rooms, and there by lamplight — night had fallen — they were shot...
+[p. 200] — Yes, but the bombs! what the hell did you expect us to do against dynamite! cries our federate.
+
+— I was giving the orders — Levraud resumed, a little impatient at being interrupted — when I hear a violent detonation, a sharp, quick noise. I take cover as best I can and I see, crossing the street in the middle of a hail of bullets, a squad of sappers of the Versailles engineers, who set a petard at the foot of the wall of the house our federates are still defending. The door caves in. The linesmen advance with the bayonet. A few moments later, our men fall back toward us, with great cries. One of them, wounded, falls. The soldiers run over him. When they are far off, I see the corpse again, torn and bleeding, riddled with thrusts, abandoned. The street is deserted... On the sidewalk, a dog is howling, wounded too... My guards are massed in two or three large rooms. All at once, an uproar breaks out. And, without our having had time to collect ourselves, we see the red trousers pouring out. I shout to jump through the windows, to fall back into the park... The struggle was frightful. At the turnings of all the long corridors of the convent, detachments would stop, let off their rifles, then start again. Many were caught between two fires, pitilessly massacred. The Versaillais, masters of the place, searched the cellars where some of the defenders had taken refuge... The poor wretches were dragged up to the rooms above, and there by lamplight — night had come — they shot them...
 
 We remained motionless, terrified.
 
-This hunt for men in the convent of Issy, from corridor to corridor, from room to room, from chamber to chamber, this slaughter by gunfire, by rifle butt, or by bayonet, was surely one of the most appalling scenes of this two-month war.
+That manhunt in the convent of Issy, from corridor [p. 201] to corridor, from room to room, from chamber to chamber, that butchery with rifle shots, with rifle butts or with bayonets, was certainly one of the most frightful scenes of that two months' war.
 
-Another witness, a Versaillais this one, told me later that in less than half an hour, they "skewered" more than two hundred Federals.
+Another witness, a Versaillais, that one, told me later, that in less than half an hour, they "spitted" more than two hundred federates.
 
-Long afterward, a foul stench came from the cellars, where the dead had remained lying.
+For a long time afterward, a foul smell came from the cellars, where the dead had been left lying.
 
----
+##### Flight into the Catacombs
 
-FLIGHT THROUGH THE CATACOMBS
+[p. 202] When the appalling news of the massacre of Issy arrived in Paris, brought by the survivors, the most valiant began to despair. For four days already, anxiety had been invading the best-tempered hearts.
 
-When the appalling news of the massacre at Issy reached Paris, brought by the survivors, even the bravest began to despair. For four days already, anxiety had been invading the stoutest hearts.
+Vanves was no longer, on Sunday, May 14 — seven days before the final defeat — anything but an appalling charnel house. The casemates long since ripped open. The barracks burned and fallen in. The wounded filled the courtyards and the half-choked ditches.
 
-Vanves was, by Sunday, May 14 — seven days before the final defeat — nothing more than an appalling charnel house. The casemates had long since been blown open. The barracks burned and collapsed. The wounded filled the courtyards and the half-filled trenches.
+We had to leave.
 
-They had to leave.
+— It was during the night of the Saturday to the Sunday — one of the last defenders told me — that we left the fort. There was no thinking of getting away across the country. The Versaillais were all around us. A single resource remained, the catacombs. It was by the catacombs that it was decided to carry out the retreat.
 
-— It was during the night from Saturday to Sunday — one of the last defenders told me — that we left the fort. It was out of the question to escape through the countryside. The Versaillais surrounded us. One resource remained: the catacombs. It was through the catacombs that they decided to carry out the retreat.
+— So the fort communicated with the catacombs?
 
-— So the fort connected with the catacombs?
+— Yes, by the postern of one of the curtain walls, we went down into an underground gallery communicating with the quarries, whose entrance was on [p. 203] the road from Paris to Châtillon. But we did not all get that far. I was one of those who lost their way in the maze of the galleries.
 
-— Yes, through the postern gate of one of the curtain walls, we descended into an underground passage connecting with the quarries, whose entrance was on the road from Paris to Chatillon. But we did not all make it that far. I was among those who got lost in the labyrinth of passages.
+— Were there not many of you? I say to the comrade... I have visited the catacombs. I know how dangerous it is to stay even a few steps behind the group one belongs to. The darkness suddenly wraps itself around you. And then, it's isolation, calling out in vain...
 
-— Were there not many of you? I said to the comrade... I have visited the catacombs. I know how dangerous it is to stay even a few steps behind the group one belongs to. Darkness envelops you suddenly. And then, it is isolation, the helpless call...
+— Let me tell it. We were saved. But after what vicissitudes! Many among us would not follow us. They said that we would lose our way for certain, and that they still preferred to be shot than to die slowly of hunger in that frightful night... They were taken prisoner, the poor fellows. In the afternoon of the Sunday, the Versaillais, masters of the abandoned fort, fearing a counterattack, had the underground communication cut by the postern, which they knew of... Our friends were there, massed together...
 
-— Let me tell the story. We were saved. But after what trials! Many of us refused to follow us. They said we would surely get lost, and that they would rather be shot than die slowly of hunger in that terrifying darkness.... They were taken prisoner, the wretches. On Sunday afternoon, the Versaillais, masters of the abandoned fort, fearing a counter-offensive, had the underground communication cut off through the postern, which they knew about. Our friends were there, massed....
+— You don't know what became of them?
 
-— You do not know what became of them?
+— I never heard any more of a single one of them. Taken with arms in their hands, their corpses must be sleeping today in the trenches of the fort.
 
-— I never heard of any of them again.
+— We all went down about nine o'clock, went on the witness of the mournful retreat. There were a good five or six hundred of us. There were four battalions in the fort, the 103rd, the 105th, the 187th, and the 262nd. A good third had been killed. We divided into three groups. I was in the third. Six of us went back up to get torches, which were handed around... We were carrying some provisions. Hardly at the bottom of the shaft, we heard cries. [p. 204] It was the Versaillais overrunning the fort... There were a good two hundred of us in the group I was in. Which way should we head? One of us, who had worked in the quarries, told us that there were on the roof, marked in black, signs that made it possible to find one's way in this maze... Besides, there was no hesitating. We might be pursued, discovered, massacred without pity... To be sure, if they found us, they would not amuse themselves by bringing us up again. The cemetery was too well prepared for them not to use it... At last, we part. One company sets off to the right, another to the left. Soon, we lost sight of the gleam of the torches, which kept going out, at each turning... I counted my companions. A hundred and thirty-seven! Nine women, canteen-women and ambulance nurses... But now voices reach us... Certainly they are searching for us... Let us flee! Let us flee! And we all flee in disorder, rallying as best we can around the few torches stuck on the ends of the rifles. Oh! that race between those oozing walls, in the puddles of water where one goes in up to mid-leg, over the blocks of stone that crush our ankles... How long did we run like that? I kept my eyes always fixed on the torches. I felt myself suffocating. I am not quite sure of not having stumbled against some body, one of those among us whom asphyxia was striking down... When we stopped, a single torch was still flaming... I still see the faces it lit up, grim, dejected. We were in a crossroads into which some ten galleries opened. As many black doors. Which should we take? We stayed there, our backs to the walls, [p. 205] silent. Little by little an invincible weariness seized us, and we let ourselves slide one after another to the ground...
 
-Taken with arms in hand, their bodies must now sleep in the trenches of the fort.
+The storyteller stopped; his lips were trembling... At last he resumed:
 
-— We descended around nine o'clock, the witness of the grim retreat continued. We were a good five or six hundred. There were at the fort four battalions, the 103rd, the 105th, the 187th, and the 262nd. A good third had been killed. We divided into three groups. I was in the third.
+— When I woke, the last torch was out. I took a few steps to make sure that I was not alone. I felt around me... All at once, one of the ten black doors lit up faintly, like a window where the dawn appears... We all get up. Some of them hide, aghast. Are not these newcomers spies sent on our heels?... But no. I recognized, for my part, the face of an honest man, an overseer of the quarries who had set out to look for us... Only, there must be no lagging... Let us walk fast... On the way, he tells us that he has already discovered our companions. They are free, under the stars they thought they would never see again... The next day, we were on the chaussée du Maine, at the review of the 14th legion. And, how they fêted us, when we told the comrades how we had escaped the most dreadful of deaths!
 
-Six of us went back up to get torches, which were distributed among us... We took some provisions.
+##### Heroic Rabble
 
-Barely at the bottom of the shaft, we heard cries.
+###### two testimonies
 
-It was the Versaillais invading the fort... There were a good two hundred of us in the group I was in. Which way to go? One of us, who had worked in the quarries, told us that there were markings in black on the ceiling that would allow us to find our way in this labyrinth... Besides, there was no time to hesitate. We could be pursued, discovered, massacred without pity... For certain, if they found us, they would not bother to bring us back up. The cemetery was too well prepared for them not to make use of it. At last, we split up. One company takes the right, another the left. Soon, we lost sight of the light of the torches, which were going out at every turn... I counted my companions. A hundred and thirty-seven! Nine women, cantinieres and ambulance nurses... But now voices reach us. Surely they are searching for us. Flee! Flee! And we all flee in disorder, rallying as best we can around the few torches stuck on the ends of rifles. Oh, that race between those oozing walls, in the pools of water where you sink to mid-leg, over the blocks of stone that crush your ankles. How long did we run like that? I kept my eyes fixed on the torches. I felt suffocated. I am not quite sure I did not stumble over some bodies, those of us whom asphyxiation had felled. When we stopped, only one torch was still burning... I still see the faces it lit up, sinister, defeated.
-
-We found ourselves at a crossroads where a dozen galleries converged. So many black doorways. Which one to take? We remained there, backs against the walls, silent. Little by little, an invincible fatigue overcame us, and we let ourselves, one after another, slide to the ground...
-
-The narrator paused; his lips were trembling... At last he continued:
-
-— When I awoke, the last torch had gone out. I took a few steps to make sure I was not alone. I groped around me... Suddenly, one of the ten black doorways was faintly illuminated, like a window where dawn appears... We all rise. Some hide, terrified. Are these newcomers not spies sent after us?... But no. I have recognized a good man's face, a quarry supervisor who had set out to find us... But we must not linger... Let us march quickly... On the way, he tells us that he has already found our companions. They are free, under the stars they never thought they would see again.
-
-The next day, we were on the Chaussee du Maine, at the review of the 14th legion. And how they feted us, when we told our comrades how we had escaped the most terrible of deaths!
-
----
-
-HEROIC RABBLE
-
-Two Testimonies
-
-Someone was talking at Versailles with soldiers.
+[p. 206] Someone was chatting at Versailles with some soldiers.
 
 — Where do you come from?
 
-— From Issy, where we had a very hard time.
+— From Issy, where we had a good deal of trouble.
 
 — Do these insurgents fight well?
 
-— It depends. There are some who surrender right away. Others, you have to kill them to get their rifles. The other day we had one who, riddled with bayonet thrusts to the last drop of blood, refused to surrender.
+— It depends. There are some who surrender right away. Others you have to kill to get their rifle. The other day we had hold of one who, stuck full of bayonet thrusts to the last drop of blood, refused to surrender. Others, at the end of our rifles and facing certain death, shouted in our ears: "Long live the Commune!... Go on, shoot, since you're at it! Others will come who will avenge us!" (1)
 
-Others, at the muzzles of our rifles and facing certain death, shouted in our ears: "Long live the Commune!... Go on, shoot, since you're at it! Others will come who will avenge us!"
+[footnote: (1) *Indépendance Belge.* Correspondence from Versailles of May 20, 1871.]
 
-A Versaillais general, returning from Paris after the battle of the Bloody Week, questioned by a member of the Government about the resistance of the insurgents:
+A Versailles general, coming back from Paris, after the battle of the bloody week, questioned by a member of the Government about the resistance of the insurgents.
 
-— They are heroic rabble, he replied.
+— It's heroic rabble, he answered. (2)
 
----
+[footnote: (2) *Indépendance Belge.* Correspondence of May 31, 1871. The remark has been attributed to general Le Flô, then minister of War.]
 
-The Fine Brigands!
+###### the fine brigands!
 
-It was singing that they set off for combat. They came back equally joyous, ready to return to death, their souls full of gladness and faith.
+[p. 207] It was singing that they left for the fighting. They came back from it equally joyous, ready to return to death, their souls full of gladness and of faith.
 
-On the Place de l'Hotel-de-Ville, every day there were new acclamations, new oaths to conquer and to die.
+On the place de l'Hôtel-de-Ville, there were, every day, new acclamations, new oaths to conquer and to die.
 
-I shall never forget the battalion I met there in the first days of May, if one can call a battalion a mass of men barely equipped, armed haphazardly.
+I shall never forget the battalion I met there in the first days of May, if one can call a battalion a mass of men barely equipped, armed any old way.
 
-These are the ones the Versaillais call brigands.
+They are the ones the Versaillais call brigands.
 
-Ah, the fine brigands!
+Ah! the fine brigands!
 
-No uniforms. Sometimes no kepis. Siege jackets, worn, ragged, trousers tucked into boots, frayed over old hobnailed shoes, berets, fur caps, flat caps.
+No uniforms. Sometimes no képis. Tunics from the siege, worn, ragged, trousers tucked tight into the boot, frayed over old army shoes, berets, fur caps, peaked caps...
 
 Where did they come from? Who were their leaders?
 
-And how they howled, under the windows of the Commune, resounding cries of "Long live the Social Republic!" fit to burst their solid chests!
+And how they roared, under the windows of the Commune, resounding "Long live la Sociale" cries, enough to burst their solid chests!
 
-At their acclamations, two or three members of the communal assembly come down, come to embrace the fighters.
+At their acclamations, two or three from the communal assembly come down, come to give the accolade to the fighting men.
 
-— Go, friends, fight for justice, for right, for those who will come after us!
+— Go, friends, fight for the right, for justice, for those who will come after us!
 
-And they go off joyfully, their hearts lit with that flame which makes heroes.
+And off they go joyous, their hearts kindled with that flame that makes heroes.
 
----
+###### children of the Commune
 
-Children of the Commune
+[p. 208] I no longer know what visit brought me to the Hôtel de Ville in the last hours of the afternoon.
 
-I no longer know what errand led me to the Hotel de Ville in the last hours of the afternoon.
+Five or six big open vans are lined up on the square, all decorated with red flags, on which flowers have been pinned. Big bouquets have been left on the seats. The vans are empty. On one of them, I read: *Children of the Commune, eleventh arrondissement.*
 
-Five or six large covered wagons are lined up on the square, all decorated with red flags, on which flowers have been pinned. Large bouquets have been left on the benches. The wagons are empty. On one of them, I read: *Children of the Commune, Eleventh Arrondissement.*
+Having passed through the door of the Hôtel de Ville, I start up the great staircase that leads to the second floor. Hardly have I pushed open the door of the great hall, when a joyous troop rushes to get out, singing and chirping. There are a good hundred of them, girls and boys from eight to twelve years old, who, under the guidance of their teachers, have just come from saluting the Commune.
 
-After passing through the door of the Hotel de Ville, I take the grand staircase that leads to the first floor. I have barely pushed open the door of the great hall when a joyful troop rushes out, singing and chattering. There are a good hundred of them, girls and boys of eight to twelve years, who, under their teachers' guidance, have just saluted the Commune.
+Poor children! Their fathers have been killed or wounded at the outposts. The Commune has adopted them. That day, they were taken to the bois de Vincennes. The bouquets I saw below were picked by them.
 
-Poor children! Their fathers have been killed or wounded at the outposts. The Commune has adopted them. That day, they had been taken to the Bois de Vincennes. The bouquets I saw below were picked by them.
+Eight days later, when the bloody week has begun, these same children, whom I saw so joyous, will be arrested, imprisoned, like insurgents... Perhaps, alas! shot... Who knows?
 
-Eight days later, when the bloody week will have begun, these same children, whom I saw so joyful, will be arrested, imprisoned, like insurgents... Perhaps, alas, shot... Who knows?
+On the morning of Thursday, May 25, in that low hall of the Luxembourg where I passed under the hard gaze of the gendarmerie officer who presided over the court-martial, I saw, crouching in corners, their cheeks [p. 209] furrowed with tears, three children whom no one was with. Orphans? The same ones, perhaps, whom I had seen, their arms full of flowers and their mouths full of laughter and songs, in the great hall of the Hôtel de Ville!
 
-On the morning of Thursday, May 25, in that basement room of the Luxembourg where I passed before the hard gaze of the gendarmerie officer who presided over the court-martial, I saw, crouching in corners, their cheeks hollowed by tears, three children whom no one accompanied. Orphans? The same ones, perhaps, whom I had seen, their arms full of flowers and their mouths full of laughter and songs, in the great hall of the Hotel de Ville!
+I always wonder, when I pass along the rue de Vaugirard, and see again, a little before reaching the door of the presidency of the Senate, the windows with rusty bars of the hall where the infamous tribunal sat, what became of those three poor little prisoners...
 
-I always wonder, when I pass through the rue de Vaugirard and see again, just before reaching the entrance to the Senate presidency, the rusted-bar windows of the room where the infamous tribunal sat, what became of those three poor little prisoners...
+#### Here and There
 
----
+##### The Coin of the Commune
 
-THE COIN OF THE COMMUNE
+###### from the Mint to the Eleventh
 
-From the Mint to the Eleventh
+[p. 213] May. — I do not know what brought me onto the quay.
 
-May. — I do not know what brought me to the quay.
+I go up to see friend Camélinat, (1) who is installed at the Mint, and who is getting ready to strike the new coin of the Commune.
 
-I go up to see my friend Camelinat, who is installed at the Mint and is preparing to strike the new coin of the Commune.
+[footnote: (1) Camélinat, one of the founders of the International. Appointed by the Commune director of the Mint. Later, deputy for Paris.]
 
-— Well then! How is our five-franc piece coming along?
+— Well! how is it coming, our hundred-sou piece?
 
-Camelinat tells me the difficulties he encounters in getting silver ingots delivered by the Bank. It was only after pledge upon pledge that M. de Ploeuc consented to give him, in lots of a hundred thousand francs, two million francs' worth of silver destined for minting.
+Camélinat tells me of the difficulties he is meeting in getting silver ingots delivered by the Bank. It is only after pledges upon pledges that M. de Plœuc has consented to give him, in lots of a hundred thousand francs, two million in silver intended for the striking.
 
-— But could the Commune not simply send a battalion?
+— But couldn't the Commune, quite simply, send a battalion!
 
-Camelinat throws his hands up to heaven.
+Camélinat raises his arms to heaven.
 
 And after a silence:
 
-— Well, I do have my ingots after all. I shall bring you my new coin one of these days.
+— Well, I have my ingots all the same. I'll bring you my new coin one of these days.
 
-That day never came. The five-franc pieces of the Commune were struck only on Saturday, May 20. The next day, the Versaillais were in Paris.
+That day did not come. The hundred-sou pieces of the Commune were struck only on Saturday, May 20. The next day, the Versaillais were in Paris.
 
-On Wednesday morning, in the thick of battle, when gunshots were already crackling in the neighborhood, through the door on the rue Guenegaud, two wagons rolled out, loaded with coins, exactly 153,000 francs' worth.
+[p. 214] On the Wednesday morning, in the thick of the battle, when the shots were already ringing out in the neighborhood, by the gate of the rue Guénégaud, two wagons came out, loaded with coins, for exactly 153,000 francs.
 
-After a thousand detours, stopped at every moment by barricades that had to be crossed, the two wagons arrived Place Voltaire, at the town hall of the eleventh arrondissement, where the Commune had relocated.
+After a thousand detours, stopped at every moment by the barricades that had to be crossed, the two wagons arrived at the place Voltaire, at the town hall of the eleventh, to which the Commune had moved.
 
 Long after the defeat, a witness told me of the fantastic scene. The fighters of the last hour receiving their pay in new coins of the Commune already marked by death.
 
-The wagons had been sheltered in the inner courtyard of the town hall. They dipped with full hands into baskets brimming with coins barely out of the press.
+The wagons had been put under shelter in the inner courtyard of the town hall. People drew by the handful from baskets, full to the brim with coins barely out of the coining press.
 
----
+###### the coin "with the Trident"
 
-The Coin "With the Trident"
+The coins struck by the Commune are of an exceptional rarity. I own a specimen of the known type, the one that can be seen in the showcases of the Carnavalet museum, where there has been arranged a series of small objects and medals relating to the insurrectional period of 1871. (1)
 
-The coins struck by the Commune are exceptionally rare. I possess a specimen of the known type, the one that can be seen in the display cases of the Musee Carnavalet, where a series of small objects and medals relating to the insurrectionary period of 1871 have been arranged.
+[footnote: (1) This model of the five-franc piece struck by the Commune has been reproduced in the album *la Guerre, l'Invasion, la Commune,* by Armand Dayot, page 299.]
 
-Why have these coins, of which four hundred thousand were struck by Camelinat, become so rare? Simply because, by superior order, they were immediately withdrawn from circulation. Those that had remained in stock at the Mint were thrown back into the crucible. The large banking houses carefully set aside those they received. The finance directorate exchanged them for less subversive coins. It is only by the greatest and happiest of chances that one of these coins can still be discovered in daily circulation.
+Why have these coins, struck to the number of four hundred thousand by Camélinat, become so rare? Simply because, by higher order, they were immediately withdrawn from circulation. Those [p. 215] that had remained in stock at the Mint were thrown back into the crucible. The big banking houses carefully set aside those they received. The finance department exchanged them for less subversive coins. It is only by the greatest and the happiest of chances that one of these coins can still be discovered in everyday circulation.
 
-The five-franc piece struck by the Commune does not differ, at first glance, from the coins of the Republic of 1848, known as the Hercules type, engraved by Dupre. A single distinguishing mark, the mint mark, identifies them. The mint mark is the special mark of each director of the Mint. It is placed on the reverse, on the left, at the lower part of the coin. On the coins struck by the Commune, this mint mark is a small trident.
+The five-franc piece struck by the Commune does not differ, at first sight, from the pieces of the Republic of 1848, called the Hercules pieces, engraved by Dupré. A single distinctive mark, the *déférent,* makes them recognizable. The déférent is the special mark of each director of the Mint. It is placed on the reverse, to the left, in the lower part of the coin. On the pieces struck by the Commune, this *déférent* is a little trident.
 
-A strange feature of these coins. The famous legend *God protect France* runs in exergue all around.
+A strange thing about these coins. The famous legend *God protects France* runs in exergue all around.
 
-One day when I was teasing Camelinat about this:
+One day when I was teasing Camélinat on this subject:
 
-— You should at least, I told him, have put: *God protect the Commune!* That would have been funnier.
+— You ought at least, I said to him, to have put: God protects the Commune! It would have been funnier.
 
-There is, of course, nothing here that is the fault of the Commune's director. They had to strike quickly. The new dies were not ready. There was no time to change anything in the 1848 type. And so God continued to protect France and also the Commune of Paris, in May 1871.
+There was nothing in this, of course, that was the fault of the Commune's director. They had to strike quickly. The new dies were not ready. There was no time to change anything in the type of 1848. That is how God went on protecting France and also the Commune of Paris, in the month of May 1871.
 
----
+###### Relics
 
-Relics
+The Mint had become, in a few days, the receptacle for all that the ministries, administrations, [p. 216] monuments, possessed in the way of precious metals, in the form of utensils or of works of art of doubtful value.
 
-The Mint had become, in a few days, the receptacle of everything that the ministries, administrations, and monuments possessed in precious metals, in the form of utensils or works of art of dubious value.
+Certain ministries (1) sent plate with the royal or imperial arms. The treasures of the churches were hardly disturbed. Zealous patriots, probably very little informed about the trumpery of worship, came at every moment to denounce to the Mint the unbelievable riches they had discovered, on a club evening, in this or that sanctuary.
 
-Certain ministries sent silverware bearing royal or imperial arms. The treasures of the churches were hardly troubled. Zealous patriots, probably quite unfamiliar with the cheap religious goods trade, kept coming to denounce to the Mint the incredible riches they had discovered, one evening at a club meeting, in this or that sanctuary.
+[footnote: (1) Not all. At the ministry of justice, where I often went to lunch with Protot, it happened to me, on many occasions, to use silver cutlery with the arms of the fleur-de-lis.]
 
-Sometimes, to satisfy them, an employee was sent on reconnaissance. The gold and silver art objects quickly reduced, on first examination, to a few common modern lamp stands, in imitation gilded bronze, such as the religious goods trade manufactures wholesale.
+Sometimes, to satisfy them, a clerk was sent to reconnoiter. The works of art in gold and in silver were very soon reduced, at the first examination, to a few common modern candelabra, in imitation gilt bronze, such as the trade in pious objects turns out by the gross.
 
-The Tuileries furnished the Mint with an ample harvest of knick-knacks. The apartments of the Empress were a veritable shop of devotional objects. Reliquaries were found there in piles. Each of them copiously filled with remains of every provenance.
+The Tuileries supplied the Mint with an ample harvest of knickknacks. The Empress's apartments were a veritable storehouse of objects of piety. Reliquaries were found there in heaps. Each of them copiously furnished with scraps of every origin.
 
-All the male and female saints were represented by some fragment of their bodily covering, in the oratory of the superstitious sovereign.
+All the saints, men and women, were represented by some piece of their fleshly envelope, in the oratory of the superstitious sovereign.
 
-When the time came to throw all this bric-a-brac into the crucible, the smelter, a sturdy fellow, taking the reliquaries one by one from a basket, threw them into the furnace, accompanying his gesture with some merry apostrophe.
+When the moment had come to throw all these trinkets into the crucible, the founder, a solid fellow, taking one by one the reliquaries, tipped out into a basket, flung them into the furnace, accompanying his gesture with some merry apostrophe.
 
-— Your turn, old Bridget!
+[p. 217] — Your turn, my old Brigitte!
 
-— Old Nis (Saint Denis), you're in for a rough quarter of an hour.
+— My old Nis (Saint Denis), you're in for a nasty quarter of an hour.
 
-And so for all the saints whose toes or finger bones presented themselves to the incredulous smelter.
+And so on for all the saints, men and women, whose toes or finger bones presented themselves to the unbelieving founder.
 
-One day, he had reached the last one.
+He had, one day, come to the last.
 
-He turns it over, turns it back, opens it.
+He turns it, turns it over, opens it.
 
-Behind a double door, a scrap of cloth. Beside it, a paper, bearing the following inscription: "Piece of the tibia of Saint Joseph."
+Behind a double door, a scrap of cloth. Beside it, a paper, on which is the following inscription: "Piece of the shinbone of Saint Joseph."
 
-— Ah, God damn, this is too funny... the smelter exclaims. That must be better than a hangman's rope...
+— Ah! name of God, that's too funny... exclaims the founder... That must be better than hangman's rope...
 
-And with his big fingers, he stuffs the relic into the pocket of his waistcoat.
+And, with his big fingers, he thrusts the relic into his waistcoat pocket.
 
-What became of the piece of the tibia of Saint Joseph?
+What became of the piece of the shinbone of Saint Joseph?
 
-Camelinat, who told me the story, could not tell me.
+Camélinat, who told me the story, could not tell me...
 
----
+##### At Saint-Laurent
 
-AT SAINT-LAURENT
+[p. 218] End of April. — The newspapers are full of extraordinary stories. Horrible discoveries have been made in the church of Saint-Laurent. In digging in the crypt, they have brought skeletons to light. First one. Then, a whole heap. These skeletons are said to belong to individuals whose death would seem to be rather recent. To the skull of one of them blond hair adheres. There has been found, in the turned-up earth, a tortoiseshell comb... Woman's hair... A comb fallen from that head of hair... They say that the skeletons are all contorted... Could the unfortunates have been buried, then, while they were still alive!
 
-Late April. — The newspapers are full of extraordinary stories. Horrible discoveries have been made in the Church of Saint-Laurent. While digging in the crypt, skeletons were unearthed. First one. Then a whole pile. These skeletons are said to belong to individuals whose death would be rather recent. Blond hair still adheres to the skull of one. In the disturbed earth, a tortoiseshell comb was found... A woman's hair... A comb fallen from that head of hair... They say the skeletons are all contorted.... Were the unfortunate victims then buried while they were still alive?
-
-Throughout the city, the hawkers cry a sheet, a poster, which shows the crypt and the skeletons.
+All over the city, the hawkers are crying a sheet, a broadside, which shows the crypt and the skeletons.
 
 — Buy the Corpses of Saint-Laurent!
 
-And the crowd tears from the vendors' hands the printed sheet.
+And the crowd snatches the printed sheet from the sellers' hands.
 
-I have kept this poster. The same one I bought on the rue du Croissant, in 1891.
+I have kept this broadside. The very one I bought in the rue du Croissant, in 1871.
 
-At the top, a wood engraving, signed with the initials A. L., Auguste Lancon, the well-known painter, who died about twenty years ago. Collectors have fought over his etchings. Lancon was a member of the committee of the Federation of Artists, of which the sculptor Dalou, the author of the *Triumph of the Republic* on the Place du Trone, was also a member.
+At the head, a drawing on wood, signed with the initials A. L., Auguste Lançon, the well-known painter, who died some twenty years ago. Collectors have fought over his etchings. Lançon was on the committee of the Federation [p. 219] of Artists, to which also belonged the sculptor Dalou, the author of the *Triomphe de la République* on the place du Trône.
 
-Ah, that poster! Must I give a tiny extract?
+Ah! that broadside! Should a tiny little extract be given from it?
 
-*There are fourteen corpses, fourteen skeletons!*
-*Fourteen skeletons of women!*
-*Of young women buried here for ten years, twelve years, fifteen at most.*
-*A comb was also found, a blond head of hair, which visitors can see and touch.*
-*All these skeletons are in the same posture: legs spread as if by a convulsive movement, hands drawn together over the belly as if they had been bound...*
-*Can you see it, this horrible scene, these young women, these young girls, lured by promises or the hope of pleasure...*
+There are fourteen corpses, fourteen skeletons!
+
+Fourteen skeletons of women!
+
+Of young women buried here for ten years, twelve years, fifteen at most.
+
+There has also been found a *comb, a head of blond hair,* which visitors can see and touch.
+
+All these skeletons have the same posture: the legs spread as by a convulsive movement, the hands brought together over the belly as if they had been bound...
+
+Do you see it, this horrible scene, these young women, these young girls, lured by promises or by the hope of pleasure...
 
 Let us go to Saint-Laurent.
 
-On the way, I meet a friend. He is from the neighborhood. He believes in the skeletons. Or rather in the victims. He believes there is a terrifying mystery here. Saturnalia in the chapels. Young girls defiled. Scenes of sadism. Murder after defilement...
+On the way, I meet a friend. He is from the neighborhood. He believes in the skeletons. Or rather in the victims. He believes that there is a terrifying mystery there. Saturnalia in the chapels. Young girls defiled. Scenes of sadism. Murder after defilement...
 
-We are before the portal.
+We are in front of the main door.
 
-Groups talk and gesticulate. I approach. Everything I can catch from the conversations that cross one another, noisy, from the arguments that spring up around this or that detail, is that for a long time now, rumors have been circulating about the priests of Saint-Laurent. People spoke of deaths, especially of dead women, buried secretly, of bones that had been seen in the underground passages of the church.
+Groups are talking and gesticulating. I go closer. All I can catch from the conversations that cross one another, noisily, from the disputes that arise around this or that incident, is that, for a long time already, rumors had been going around about the priests of Saint-Laurent. There was talk of dead men, of dead women above all, buried clandestinely, of bones said to have been seen in the vaults of the church...
 
 Let us go in.
 
-No skeletons outside or in the naves. One must descend into the crypt.
+[p. 220] No skeletons outside, nor in the naves. One has to go down into the crypt.
 
-On the freshly turned, reddish earth, skeletons in pieces. One or two complete. The others decapitated. They are covered with that horrible rust of bones buried for a long time. On the wall, two kerosene lamps. Hideous.
+I follow the crowd.
 
-— Where is the blond hair? Where is the comb?
+On the freshly turned, reddish earth, skeletons in pieces. One or two complete. The others decapitated. They are covered with that horrible rust of bones long buried. On the wall, two oil lamps... Hideous.
+
+— Where, the blond hair? Where, the comb?
 
 I ask my neighbors.
 
 No one can answer me.
 
-At the bottom of the staircase, a National Guard, seated, smokes his pipe. He seems the guardian of this nightmare.
+At the foot of the stairs, a national guard, sitting, is smoking his pipe. He seems the keeper of this nightmare.
 
 — Where is the woman with the blond hair?
 
-— I have no idea...
+— I don't know at all...
 
 — Have you seen her?
 
@@ -992,709 +957,720 @@ At the bottom of the staircase, a National Guard, seated, smokes his pipe. He se
 
 And the guard, philosophically, draws a puff of smoke from his pipe.
 
-All that was left for me was to go back up.
+There was nothing left for me but to go back up.
 
-The faint smell of a freshly disturbed necropolis followed me to the porch of the church, where the hawkers were crying the famous poster.
+The stale smell of a freshly disturbed necropolis pursued me as far as the porch of the church, where the hawkers were crying the famous broadside.
 
 — Buy the Corpses of Saint-Laurent!
 
-I learned, a few days later, how the corpses — the skeletons — had been disturbed from their slumber. On Easter Day, April 7, a Federal captain named Godefroy, accompanied by some men from the 104th battalion, had searched the church. They said in the neighborhood that the priests were hiding weapons there. The captain found nothing.
+I learned, a few days later, how the corpses — the skeletons — had been drawn from their sleep.
 
-Eight days later, a new search. This time more serious. The church is surrounded. Two police commissioners. The one from the Temple quarter, named Blond. The one from the Saint-Laurent quarter, Vinchon. The examining magistrate Moire. Three delegates from the town hall of the tenth arrondissement. The armed force is commanded by Captain Adjutant-Major Tribalet.
+On Easter day, April 7, a federate captain, named Godefroy, accompanied by a few men of the 104th battalion, had searched the church. It was said in the neighborhood that the priests were hiding arms there. The captain found nothing.
+
+Eight days later, a new search. This time a more [p. 221] serious one. The church is surrounded. Two police commissioners. The one for the Temple quarter, named Blond. The one for the Saint-Laurent quarter, Vinchon. The examining magistrate Moiré. (1) Three delegates from the town hall of the tenth. The armed force is commanded by captain adjutant-major Tribalet.
+
+[footnote: (1) Moiré (Frédéric-Joseph), appointed by the delegate for justice Protot examining magistrate at the criminal courts of the Seine (May 8).]
 
 What are all these people looking for?
 
-Weapons. Corpses.
+Arms. Corpses.
 
-The corpses that everyone is talking about in the neighborhood.
+The corpses that are talked of openly in the neighborhood.
 
-Police commissioner, examining magistrate, town hall delegates, captain, all descend into the crypt.
+Police commissioner, examining magistrate, delegates from the town hall, captain, go down into the crypt. A few strokes of the pick, and the corpses appear.
 
-A few picks of the pickaxe, and the corpses appear.
+In normal times, the least reflection would have been enough to convince the most ardent enemy of the priests. (2) But, under the Commune! When fever was heating people's brains! When the cannon was thundering! When it was printed every day that the priests were traitors! When they were already at Mazas, soon at La Roquette!
 
-In normal times, the slightest reflection would have sufficed to convince the most ardent enemy of priests. But under the Commune! When fever was heating brains! When the cannon was thundering! When every day they printed that the priests were betraying! When they were already in Mazas, soon at the Roquette!
+[footnote: (2) After the taking of Paris, a commission was appointed to examine the bones. The reporter of the commission, Tardieu, declared, in his own name and in the name of his colleagues, that they went back at least a hundred and fifty years.]
 
-Here is the letter that, upon leaving the church, after having visited the crypt, Captain Adjutant-Major Tribalet addressed to the newspapers. (Those who wish to verify the text need only open the collection of Valles's *Cri du Peuple*, April 26, 1871.)
+Here is the letter which on leaving the church, after having visited the crypt, captain adjutant-major Tribalet addressed to the newspapers. (Those who wish to check the text of it will only have to open the file of the *Cri du Peuple,* Vallès's paper, April 26, 1871.)
 
-*Citizen editor,*
+Citizen editor,
 
-*Yesterday, it was learned that strange things were occurring in the Church of Saint-Laurent. A staff officer received the mission to go there and inspect it thoroughly.*
+Yesterday, it was learned that strange things were happening in the church of Saint-Laurent. A staff officer received the mission of going there and inspecting it exactly.
 
-*Upon entering the church, he saw various underground passages open, and great was his astonishment when he perceived a space of more than twenty cubic meters filled with human remains.*
+[p. 222] On entering the church, he saw various open vaults, and great was his astonishment when he perceived a space of more than twenty cubic meters filled with human bones.
 
-*Farther on, some skeletons, of more recent date, were found. After a meticulous search, it was observed that these skeletons belonged to the female sex. One of them especially still had an abundant head of hair of an ashen blond.*
+Farther on, some skeletons, going back to a more recent date, were found. After a minute search, it was noticed that these skeletons belonged to the female sex. One of them especially still had an *abundant head of hair* of an ashen blond.
 
-*There is here a mystery that must be cleared up, a series of crimes that must be exposed, for the edification of the timorous and the confusion of the hypocrites and people of bad faith who blame the measure concerning the closure of churches.*
+There is a mystery here that will have to be cleared up, a series of crimes that will have to be unveiled, for the edification of the timorous and the confusion of the hypocrites and of the people of bad faith who blame the measure concerning the closing of the churches.
 
-*It is time, at last, for the blind to open their eyes, and for the light to burst forth upon the darkness that the men in black create around them.*
+It is indeed necessary, at last, that the blind open their eyes, and that light burst upon the darkness which the black men make around them.
 
-*Greetings and fraternity,*
-*Gustave TRIBALET.*
+Greetings and fraternity,
 
-The captain's letter, reproduced everywhere, attracted the credulous crowd to Saint-Laurent, and also the curious.
+Gustave Tribalet.
 
-The church and the crypt were conscientiously guarded by a detachment of the National Guard until the street fighting. After the entry of the troops, the presbytery, whose wall runs along the boulevard, was defended by the last men of the post that had been set up there. When the 3rd battalion of the 1st regiment of the line of the Versailles army, commanded by Captain Seran, burst in, the defenders escaped through a door opening onto the Faubourg Saint-Martin. But there, they found themselves again facing the soldiers. They had barely taken a few steps before they fell, shot point-blank.
+The captain's letter, reproduced everywhere, drew to Saint-Laurent the credulous crowd, and also the curious crowd.
 
----
+The church and the crypt were conscientiously guarded by a detachment of the national guard, until the battle of the streets. After the entry of the troops, the presbytery, whose wall runs along the boulevard, was defended by the last men of the post that had been installed there. When the 3rd battalion of the 4th of the line of the army of Versailles, commanded by captain Séran, burst in, the defenders escaped by a door giving onto the faubourg Saint-Martin. But, there, they found themselves again facing the soldiers. They had barely taken a few steps, when they fell, shot at point-blank range.
 
-AT THE CLUB SEVERIN
+##### At the Club Séverin
 
-May. — One evening. Ten o'clock. I wander through the Quarter, in search of someone or something to help me pass the evening. I enter the brasserie on the rue Saint-Severin, toward which I have automatically directed myself. No one. The desert.
+[p. 223] May. — An evening. Ten o'clock. I am wandering in the Quarter, in search of someone or of something to help me pass the evening. I go into the brasserie of the rue Saint-Séverin, toward which, automatically, I have made my way. No one. The desert.
 
-Actually, someone. Lying on a bench at the back, the General.
+Yes. Someone. Lying on a bench, at the back, the General.
 
-The General is one of our band. Jules Ducrocq. He inherited this nickname after Champigny. Ducrocq. Ducrot — the real one. They sound alike.
+The General, he is one of our band. Jules Ducrocq. He inherited that nickname after Champigny. Ducrocq. Ducrot, (1) the real one. They sound alike.
 
-A medical student, Ducrocq is an assistant surgeon at the fort of Vanves.
+[footnote: (1) Ducrot (Auguste), commanding the second army, intended to operate on the Marne. His proclamation of November 28, 1870 ended with this sentence: "As for me, I take my oath on it before the whole nation, I shall return to Paris only dead or victorious."]
 
-He is there with his orderly. A tall devil who has the height of a drum major. Ducrocq himself is tiny. When they walk side by side, the assistant surgeon, small, so small, in his uniform, saber at his side and cavalry boots, the orderly, with trousers that come to mid-calf, talking loudly, sometimes a little tipsy, this giant and this pygmy are the joy of the Boulevard Michel.
+A medical student, Ducrocq is assistant surgeon-major at the fort of Vanves.
 
-Very brave, moreover, the General. A good comrade. A heart of gold. But small. And, my word, his elbow always ready to be raised.
+He is there with his orderly. A great devil of a fellow with the build of a drum major. Ducrocq, for his part, is minuscule. When they walk one beside the other, the assistant surgeon, small, small, in his uniform, saber at his side and in riding boots, the orderly, with trousers that come halfway down his legs, talking loudly, sometimes [p. 224] a little tipsy, this giant and this pygmy are the joy of the boulevard Michel.
 
-— Well then, General, are you not at the fort?
+Very brave besides, the General. A good comrade. A heart of gold. But small. And, upon my word, an elbow always ready to be raised.
 
-— I am going back right now...
+— Well now, General, so you're not at the fort?
 
-Ducrocq had risen. He sat down again when the beer was brought.
+— I'm going back there this minute...
 
-— And G...? I ask him. Still out there?
+Ducrocq had got up. He sat down again when the beers had been brought.
 
-— G...? He is going to get himself killed one day like a target soldier. Just imagine, his pleasure is to sit on the bastion, his legs dangling over the outside... And while the grapeshot rains, he smokes his pipe... He does not give a damn...
+— And G...? I asked him. Still out there?
+
+— G...? He'll get himself killed one day like a target dummy. Just imagine, his pleasure is to sit down on the bastion, his legs hanging over the outside... And while the grapeshot is raining down, he, he smokes his pipe... He doesn't give a damn...
 
 The orderly interrupts his chief without ceremony.
 
-— Come on, General. We must go. You know the carriage that takes us there has been waiting for an hour already.
+— Come on, General. We've got to be off. You know very well that the carriage that takes us out there has been waiting for us for an hour already.
 
-Reluctantly, the General decides. He buckles his belt, puts on his kepi. I watch them leave, one behind the other, the giant and the dwarf.
+Regretfully, the General makes up his mind. He buckles his belt, puts on his képi. I watch them leave, one behind the other, the giant and the dwarf.
 
-Here I am alone. But the cafe door opens. The visitor throws, as I did a moment ago, a disappointed glance at the empty room. He has spotted me. It is Gill.
+Here I am alone. But the door of the café opens. The visitor casts, as I did a little while ago, a disappointed look over the empty room. He has seen me. It is Gill.
 
 Gill sits down. Mute.
 
-— But what is the matter with you this evening? You look all upset.
+— But, what's the matter with you this evening? You look all upset.
 
-— What is the matter, old fellow, is that I am bored out of my mind...
+— The matter, old man, is that I'm bored to sh...
 
-— Yes. It is the end. We are done for. And what is going to happen to us? Deportation? Exile, at the very least?... Ah, what fun! Damn Commune... Someone who comes from Versailles came to see me just now, at Laveur's. He told me that in eight days — you hear, eight days — the army will have entered. Ah yes, a fine mess...
+— ?
 
-— No, no. On the contrary... I too have news. I went this morning to see Protot at the Ministry of Justice. Things are going well... I assure you...
+— Yes. It's the end. We're done for. And what's going to happen to us? Deportation? Exile, at the very least?... Ah! that's cheerful! Filthy Commune, go on... Somebody who is back from Versailles came to see me a little while ago, [p. 225] at Laveur's. He told me that, in eight days — you hear, eight days — the army will have entered... Ah! yes, a fine mess...
 
-In truth, I was as worried as Gill. But why not reassure him?
+— No, no. No, no... On the contrary... I've got news too. I went this morning to the Justice to see Protot. It's going well... I assure you...
+
+In truth, I was as anxious as Gill. But why not reassure him?
 
 — Really?
 
 — Sure.
 
-Gill has recovered his fair-weather face. Quick to pass from despair to confidence.
+Gill has put on again his face of good days. Prompt to pass from despair to confidence.
 
 — What if we went to the Club? he says to me abruptly.
 
-— The Club?
+— To the Club?
 
-— Yes. The Club Severin. It has just opened. It must be amusing.
+— Yes. To the Club Séverin. It has just opened. It must be funny.
 
-— Let us go.
+— Let's go.
 
-We go out. We walk slowly along the sidewalk of the rue Saint-Severin, which narrows beyond the rue de la Harpe. Behind the half-lit windows of the wine merchants, here and there, groups of Federal guards, seated around tables. Here we are before the porch of the old, entirely black church. Two or three women climb the steps, push through the door curtain, and disappear.
+We go out. We follow at a slow pace the sidewalk of the rue Saint-Séverin, which narrows after the rue de la Harpe. Behind the half-lit windows of the wine shops, here and there, groups of federate guards, sitting around the tables. Here we are in front of the porch of the old church, all black. Two or three women climb the steps, push open the inner door, and disappear.
 
-— By God! exclaims Gill. One would think they were going to vespers.
+— By God! exclaims Gill. You'd think they were going to benediction.
 
-And indeed, not a shout. Nothing that hints at a club, violent, rowdy. Nothing.
+And, indeed, not a cry. Nothing to give a hint of the club, violent, rowdy. Nothing.
 
-We enter.
+We go in.
 
-The church is dark. In the middle of the central nave, a pool of light. The pulpit and the churchwardens' pew. Kerosene lamps hung on the pillars. The side aisles, the choir, the apse, all in darkness. Let us bury ourselves in the dark. That way, we shall see more easily. And no one will see us. We shall not run the risk of being accosted, of being — who knows? — recruited as assessors.
+The church is black. In the middle of the central nave, a patch of light. The pulpit and the churchwardens' pew. Some [p. 226] oil lamps hung on the pillars. The side aisles, the choir, the apse, all that in darkness. Let us plunge into the blackness. That way, we shall see more at our ease. And no one will see us. We shall not run the risk of being accosted, of being — who knows? — called up as assessors.
 
-Two chairs. Here we are installed behind a pillar.
+Two chairs. Here we are settled behind a pillar.
 
-A speaker is in the tribune — the preaching pulpit.
+An orator is at the tribune — the preaching pulpit.
 
-— Yes, citizens, it is Greek fire that we need... I demand that a battalion of Greek fire be organized... In a few sprays, the Versaillais are roasted...
+— Yes, citizens, it's Greek fire that we need... I ask that a battalion of Greek fire be organized... In a few sprinklings, the Versaillais are roasted...
 
-The man disappears. We have, between two speeches, time to look around.
+The man disappears. We have, between two speeches, time to look.
 
-Stuck to the left side of the pulpit, a red flag. Opposite, in the churchwardens' pew, as solemn as the churchwardens whose place they take, the citizens of the bureau. A president and four assessors. On the pew, a bugle. What on earth can that bugle be doing there?
+Stuck up on the left side of the pulpit, a red flag. Opposite, in the churchwardens' pew, severe as the churchwardens whose place they hold, the citizens of the committee. President and four assessors. On the pew, a bugle... What can that bugle be doing there?
 
 The president has risen.
 
-— Citizens, the floor belongs to the citizeness... (the name has not stayed with me).
+— Citizens, the floor is given to the citizeness... (the name has not stayed with me).
 
-The citizeness is already there, her elbows resting on the edge of the pulpit.
+The citizeness is already there, her elbows resting on the ledge of the pulpit.
 
-— Citizens.
+— Citizens...
 
 But our attention is elsewhere.
 
-— A pity, Gill tells me, that I don't have a pencil. I would sketch this.
+— A pity, Gill says to me, I have no pencil. I would sketch that...
 
-In the nave, a hundred or so listeners. No more. A dozen women. The men in Federal uniform. A few are smoking. The women in housedresses. Leaning against a pillar, two guards seated before an empty chair, on which they have just placed a bottle, a glass, and a loaf of bread. They eat and, taking turns, drink. In silence. No gestures. As if from a respect for what is still for them the holy place, where, perhaps, they were baptized and married.
+In the nave, a hundred or so listeners. No more. A dozen women. The men dressed as federates. A few are smoking. The women in loose jackets. With their backs to a pillar, two guards seated in front of an empty chair, on which [p. 227] they have just set a liter of wine, a glass and a loaf of bread. They eat and, in turn, drink. In silence. No gestures. As it were a respect for what is still for them the holy place, where, perhaps, they were baptized and married.
 
 The citizeness is still declaiming. The audience seems rather cold.
 
-— So that is a club! Gill says to me. It is not very cheerful... And to think that later, historians will make of it blazing tableaux... Ah, History...
+— So that's a club! Gill says to me. It's not cheerful... And to think that, later on, the historians will make flamboyant pictures of it.. Ah! History...
 
-And Gill, seized again by his earlier spleen:
+And Gill, seized again by his gloom of a while ago:
 
-— Let us go. It is less fun than midnight Mass.
+— Let's be off. It's less fun than midnight mass.
 
-It was true. The interest was farther away. The cannon of the forts was thundering. And my thoughts, detached from the citizeness's speech, from the preaching pulpit and the churchwardens' pew, drifted to the outposts. Was it not at this very moment that the Versaillais, as Gill was saying a moment ago, were making the final push?
+It was true. The interest was farther off. The cannon of the forts was thundering. And my thoughts, detached from the citizeness's speech, from the preaching pulpit and from the churchwardens' pew, were going off to the outposts. Could it be that, at this very moment, the Versaillais, as Gill was announcing a while ago, were attempting the last effort?...
 
-We were heading for the exit of the church when, abruptly, a shrill call bursts into the silence.
+We were making our way toward the door out of the church, when, abruptly, a strident blare bursts out in the silence.
 
 The bugle from the churchwardens' pew!
 
-Yes indeed! The president, standing in the midst of his assessors, holds in his hand the brass instrument he has just taken from his lips. The bugle replaces the bell to announce the closing.
+Well, yes! The president, standing, in the midst of his assessors, is holding in his hand the brass he has just taken from his lips. The bugle replaces the bell to announce the closing.
 
-On the tribune — from which the citizeness has descended — a Federal officer waves the red flag.
+At the tribune — from which the citizeness has come down — a federate officer is waving the red flag.
 
-— Citizens, the Marseillaise!
+— Citizens, the *Marseillaise!*
 
-And a hundred mouths open. Under the vaults of the old church, the song thunders...
+And the hundred mouths open. Under the vaults of the old church, the song rumbles...
 
-— Well! I say to Gill, we have not wasted our evening.
+[p. 228] — Well! I say to Gill, we haven't wasted our evening.
 
-The Marseillaise dies away. The audience disperses. Soon there remains in the nave only two or three women, who extinguish, one by one, the kerosene lamps. The red flag has been forgotten. One of them takes it, rolls it up, and puts it under her arm to carry it off.
+The *Marseillaise* dies away. The people leave. There soon remain, in the nave, only two or three women, who put out, one by one, the oil lamps. The red flag has been forgotten. One of them takes it, rolls it up, and puts it under her arm to carry it away.
 
-We watched them slip away, gliding over the flagstones.
+We saw them go off, gliding over the flagstones.
 
-Some groups had paused at the foot of the porch steps, chatting quietly, like good bourgeois of the neighborhood.
+A few groups had stopped at the foot of the steps of the porch, chatting quietly, like good bourgeois of the neighborhood.
 
-Midnight was tolling at the old bell of Saint-Severin.... When day breaks, the sacristan will sweep the nave, push into a pile the bread crusts, the sausage skins, and the pipe dottle. And the priest will say, as in less somber times, his customary mass.
+Midnight was tolling from the old bell of Saint-Séverin...
 
----
+When day has come, the sacristan will sweep the nave, will push onto the heap the crusts of bread, the sausage skins and the dottles of pipes. And the priest will say, as in less somber times, his customary mass...
 
-CAFE D'ORSAY
+##### Café d'Orsay
 
-May. — We have been browsing the bookstalls all morning along the quays, Vermersch and I.
+[p. 229] May. — We have been browsing for books all morning on the quays, Vermersch and I.
 
-We enter the Cafe d'Orsay to have lunch.
+We go into the café d'Orsay to have lunch there.
 
-A group of friends arrives. Eudes. Regere. Two or three others, in full military dress. They must be coming from the Legion d'Honneur, very nearby, where Eudes has his headquarters.
+A group of friends comes in. Eudes. Régère. Two or three others, in full military dress. They must be coming from the Legion of Honor, quite near, where Eudes has his headquarters.
 
-Regere, in the uniform of a Federal colonel. Kepi with a five-strand silver braid, polished riding boots. Red sash around the waist. Pinned to the left side, the small rosette with gold fringe of the members of the Commune.
+Régère, in the uniform of a federate colonel. Képi with a fivefold silver stripe, patent-leather riding boots. A red sash around his belly. Pinned on the left side, the little rosette with gold fringes of the members of the Commune.
 
-His friends have long since been seated, and he is still talking, gesticulating. His ruddy face lights up. His red mustache, his red hair, his red side-whiskers, graying, sparkle.
+His friends have long been seated while he is still talking, gesticulating. His ruddy face lights up. His red mustache, his red hair, his red side-whiskers, turning gray, sparkle.
 
-Abruptly, he lets himself drop onto a chair, his legs entangled in his saber.
+Abruptly, he lets himself drop onto a chair, his legs tangled in his saber.
 
-He gets up, detaches the saber, seizes it, and, in a commanding voice, to the waiter at the other end of the room:
+He gets up again, unhooks the saber, seizes it, and, in an imperious voice, to the waiter who is at the other end of the room:
 
 — Waiter, hang my sword on the peg.
 
-Regere extends the sword, then the braided kepi.
+Régère holds out the sword, then, the braided képi.
 
-Vermersch nudges me. And, through his teeth:
+[p. 230] Vermersch nudges me with his elbow. And, between his teeth:
 
 — He is magnificent.
 
-Vermersch, detained at the outposts during the months of the siege — he was an assistant surgeon in the ambulances of Monseigneur Bauer — made only rare appearances at our brasserie on the rue Saint-Severin. He does not know his Regere.
+Vermersch, kept at the outposts during the months of the siege — he was an assistant surgeon in the ambulances of monseigneur Bauer — made only rare appearances at our brasserie in the rue Saint-Séverin. He does not know his Régère.
 
-And I tell him, still in an undertone — we are at the next table — that after October 31, Regere, who was being pursued, and who took his role very seriously, had gotten to the point of changing his costume almost every day.
+And I tell him, still *mezzo voce* — we are at the next table — that after October 31, Régère, who was wanted by the police, and who took his role very seriously, had come to the point of changing his costume almost every day.
 
-One evening, we saw advancing toward the table where several of us were seated — Valles, Roullier, Paget-Lupicin, Fremine, and others — a citizen whom we did not recognize at first, buckled as he was in an impeccable uniform of a National Guard drummer, white and red piping on the cuffs and kepi, belt whitened with chalk. A real drummer! He only lacked the sticks — and the drum.
+One evening, we saw coming toward the table where a few of us were, Vallès, Roullier, Paget-Lupicin, Frémine, others, a citizen whom we did not recognize at first, strapped as he was into an impeccable uniform of a drummer of the national guard, white and red piping on the sleeves and on the képi, belt whitened with chalk. A real drummer, in short! He lacked only the drumsticks — and the drum.
 
-The drummer extends his hand to Edouard Roullier, stupefied.
+The drummer holds out his hand to Édouard Roullier, dumbfounded.
 
 — Citizen drummer, articulates Roullier...
 
-The drummer has placed, with a mysterious air, his finger on his lips.
+The drummer has put, with a mysterious air, his finger to his lips.
 
-But Roullier is already seized with helpless laughter.
+But Roullier is already seized with wild laughter.
 
-— You joker!
+— You joker, go on!
 
-The drummer was Regere.
+The drummer, it was Régère.
 
-— Let us wait until they leave, Vermersch whispers in my ear. I want to see the warlike manner in which he will receive "his sword" from the hands of the waiter.
+— Let's wait till they leave, Vermersch slips in my ear. I want to see in what warlike fashion he is going to receive "his sword" from the hands of the waiter.
 
-They have finished. The waiter distributes the kepis and sabers.
+[p. 231] They have finished. The waiter hands out the képis and the sabers.
 
-Regere, buckled up, waits.
+Régère, buckled up, is waiting.
 
 We do not miss a single one of his gestures.
 
-I must in truth say that the drummer of October 31, elevated by the voters of the fifth arrondissement to the dignity of member of the Commune, rehooked his saber to the clasp of his belt in the most martial fashion, just as if he had never done anything else in his life.
+I owe it to the truth to say that the drummer of October 31, raised by the electors of the fifth arrondissement to the dignity of member of the Commune, hung his saber back on the hook of his belt in the most martial fashion, just as if he had never done anything else in his life.
 
----
+##### Concert at the Tuileries
 
-CONCERT AT THE TUILERIES
-
-May. — Ten o'clock in the evening. The reserved garden of the Tuileries, which was still called the Garden of the Petit Prince. Vermersch and I are walking about. An enormous crowd. The shrubberies illuminated by red lanterns hung from the bushes. Red Chinese lanterns bordering the flower beds and the lawns. Red draperies on the platform of the musicians who play local tunes mixed with overtures of popular operas.
+[p. 232] May. — Ten o'clock in the evening. The reserved garden of the Tuileries, which was still called the Garden of the Little Prince. We are strolling, Vermersch and I. An enormous crowd. The flower beds lit up by red lanterns hung in the shrubs. Little red lamps along the borders of the beds and the lawns. Red draperies on the platform of the musicians who are playing patriotic airs, mixed with overtures from popular operas.
 
 The music falls silent.
 
-Through the windows of the Palace, streaming with light, gusts of noise and song reach us.
+Through the windows, streaming with light, of the Palace, there come to us gusts of noise and of song.
 
-There is a concert in the Hall of the Marshals.
+There is a concert in the hall of the Marshals.
 
-— Let us go see that, says Vermersch.
+— Let's go and see that, Vermersch says to me.
 
-We pass through the portico of the pavilion — the Clock Pavilion. To the left, two Federals, elbows resting on their rifles, guard the entrance to a vast room where everyone enters without the slightest difficulty. We enter. Along its entire length, a long, long table. Glasses by the hundred, bottles, tankards full of blond beer, mountains of brioches, biscuits in packets. No one has, for the moment, the right to approach the table. The buffet for the intermission.
+We pass through the portico of the central pavilion, the pavilion de l'Horloge. On the left, two federates, their elbows resting on their rifles, guard the entrance to a vast hall into which everyone goes without the slightest difficulty. We go in. Along the whole length, a long, long table. Glasses by the hundred, bottles, tankards full of pale beer, mountains of brioches, biscuits in packets. No one has, for [p. 233] the moment, the right to go near the table. The buffet for the intermission.
 
-A staircase at the back. At the bottom, two marble lions, paw resting on a ball. And, leaning against the lions, two charming cantinieres, feathered hats and jackets with shining buttons, who offer, to those who pass near them, a pin, whose head bears a little Phrygian cap enameled in red.
+A staircase at the back. At the foot, two marble lions, a paw resting on a ball. And, leaning against the lions, two pretty canteen-women, with plumed hats and bodices with glittering buttons, who offer, to those who pass near them, a pin, whose head bears a Phrygian cap enameled in red.
 
-We pin the badge to our buttonholes. The two cantinieres hold out a purse.
+We fasten the emblem in our buttonholes. The two canteen-women hold out a purse.
 
 — For our wounded, citizens!
 
-We go up. The door to the Hall of the Marshals. A wave of burning heat. The enormous chandeliers, suspended from the cupola, are resplendent. At the entrance, an impenetrable human mass. Twenty times we risk being flattened against the walls. Near us, women, imprisoned in a wave of citizens, are panting and mopping their brows.
+We go up. The door of the hall of the Marshals. A steam of burning heat. The enormous chandeliers, hung from the dome, are resplendent. At the entrance, an impenetrable mass of people. Twenty times, we risk being flattened against the walls. Near us, women, imprisoned in a flood of citizens, are panting and mopping their faces.
 
-What a crowd! The formidable breath that escapes from all these mouths, the dust raised by these thousands of soles in perpetual motion on the parquet, obscure the atmosphere of the hall. The gilding on the cornices, the velvet of the doors and the upper boxes, everything, down to the plumed silhouettes of the Marshals, appears only through an opaque haze. The sea of heads stirs, rises, shifts in every direction. Near me, an officer with quadruple silver braid, booted, saber at his flank, chats gallantly, standing, kepi in hand, with a stout lady of bourgeois bearing, who fans herself with her handkerchief.
+What a crowd! The formidable breath that comes from all these mouths, the dust raised by these thousands of soles in perpetual motion on the parquet, darken the atmosphere of the hall. The gilding of the cornices, the velvets of the doors and of the upper boxes, everything, down to the plumed silhouettes of the Marshals, appear only through an opaque grayness. The sea of heads tosses, rises, moves about on all sides. Near me, an officer, with a fourfold silver stripe, booted, saber at his side, is chatting gallantly, standing, his képi in his hand, with a stout lady of bourgeois appearance, who is fanning herself with her handkerchief.
 
-A buzzing of impatience. Up there, in the gallery that runs around the cupola, a man, his red sash worn diagonally, leans toward the audience. He waves his arms. He speaks. Nothing can be heard.
+A buzz of impatience. Up there, in the gallery that runs around the dome, a man, with the red [p. 234] sash across his chest, leans out toward the audience. He moves his arms. He speaks. Nothing can be heard.
 
 The curtain rises. Silence.
 
-On the stage a large woman has appeared. White peplum trailing behind her. Red sash at the waist.
+On the stage there has appeared a strong woman. A white peplum trailing behind her. A red sash at her waist.
 
-Shouts. Howls. They stamp their feet. They clap their hands.
+Shouts. Howls. People stamp their feet. People clap their hands.
 
-The woman sings. Her name flies across the benches. It is Bordas. She sings, she bellows the song that has already made her famous. At the refrain, it is delirium. The whole hall has taken up the chorus:
+The woman sings. Her name flies over the benches. It is la Bordas. (1) She recites, she bellows the song that has already made her famous. At the refrain, it is delirium. The whole hall has taken it up in chorus:
 
-*It is the rabble,*
-*Well! I am one of them!*
+[footnote: (1) Rosalie Bordas, had made herself popular by performing the song *la Canaille,* written by Alexis Bouvier just after the murder of Victor Noir by prince Pierre Bonaparte. After the declaration of war, she sang with great success *la Marseillaise* at the Scala. Born in 1841 at Monteux (Vaucluse). Died about 1896.]
 
-I nudge Vermersch.
+They're the rabble,  
+Well then! I'm one of them!
 
-— You are not saying anything...
+I nudge Vermersch with my elbow.
 
-— Me? I am watching the Marshals...
+— You're not saying anything...
 
-Ah yes! What must they be saying to each other, the Marshals!
+— Me? I'm looking at the Marshals...
+
+Ah yes! What must they be saying to one another, the Marshals!
 
 La Bordas makes a sign.
 
-From the wings emerges a Federal guard, who holds in his hand a flag rolled around its staff. He hands it to the singer, who seizes it, slowly unfurls it, spreads it wide, and wraps herself in it...
+From the wings comes a federate guard, who holds in his hand a flag rolled around its staff. He holds it out to the singer, who seizes it, unrolls it slowly, spreads it out to its full size, and wraps herself in it...
 
-She continues to sing.
+She goes on singing.
 
-And it is a gripping spectacle. All faces turn toward La Bordas. All hearts beat, surely.
+And it is a gripping spectacle. All faces go toward la Bordas. All hearts are beating, surely. [p. 235] I shall never forget that apparition. On the white peplum, like a broad stain of blood, the red of the gold-fringed flag. The hair spread over the bare shoulders, the broad chest, the solid and muscular arm, the mouth wide open and twisted, the gaze fixed up there, as in a brutal ecstasy. Do I not have before me the strong woman of Barbier's *Iambes* — she who wants to be embraced with arms red with blood...
 
-I shall never forget that apparition. On the white peplum, like a large stain of blood, the red of the gold-fringed flag. The hair spread on the bare shoulders, the broad chest, the solid, muscular arm, the wide-open and twisted mouth, the gaze fixed up there, as in a brutal ecstasy. Do I not have before me the strong woman of Barbier's *Iambes* — the one who wants to be kissed with arms red with blood...
+La Bordas, while she recites *la Canaille,* does she not symbolize, for this feverish crowd, attentive to the least of her gestures, the army of those in revolt, the army of that heroic rabble which is fighting out there, beyond the ramparts...
 
-La Bordas, while she sings *The Rabble*, does she not symbolize, for this fevered, attentive crowd, the army of the rebels, the army of that heroic rabble fighting out there, beyond the ramparts?
+Stampings and acclamations cut short my reverie... The stage is deserted again. The first part of the concert is over. It is the intermission.
 
-Stamping and acclamations cut short my reverie. The stage is empty again. The first part of the concert is over. Intermission.
+— Let's go out, Vermersch says to me. Agar is to come before long. I'm going to try to see her. I'll find you here again.
 
-— Let us go out, Vermersch says to me. Agar is supposed to come later. I am going to try to see her. I will meet you here.
+Left alone, I let my eyes go around the magnificent hall, emptied in the twinkling of an eye, abandoned for the long table laden with bottles and glasses that I saw a while ago. And I muse. I try to put, on the motionless features of the warriors of the great epic, some names. Here are Ney, Lannes, Davout. The others, Masséna, Soult, Oudinot?... Only a few months ago, the brilliant imperial court was displaying, on this same spot where I am, its dazzling furbelows... How many things since... And, if I had been able to guess, how many things still, quite near at hand... If I had known that, in a few days, all this gilding, all these chandeliers, everything, the Marshals with it, were going to collapse in the most frightful of fires!
 
-Left alone, I survey the magnificent hall with my eyes, emptied in the blink of an eye, abandoned for the long table laden with bottles and glasses that I saw earlier. And I dream. I try to put names to the motionless features of the warriors of the great epic. There is Ney, Lannes, Davout. The others — Massena, Soult, Oudinot?... Only a few months ago, the brilliant imperial court was displaying, in this very place where I stand, its dazzling finery.... How many things since then... And, if I could have guessed, how many things still, so close at hand... If I had known that, in a few days, all this gilding, all these chandeliers, everything, the Marshals along with them, would collapse in the most appalling conflagration!
+[p. 236] — Well, it's you?
 
----
+Lissagaray.
 
-Here, is that you? If we went to get some air, all the same...
+What if we went to get a breath of air, all the same...
 
-A little door. A narrow staircase that climbs in the dark. Lissagaray leads me. The staircase leads, it seems, to the attic, from which we shall have the view over the gardens, and the cool air. We have arrived. Through an open dormer window, the sky full of stars. But it is not bright in here! So little bright that we can no longer find our starting point. It is only after half an hour of searching that we set foot again on the staircase steps. We are quickly down. Agar had just left the stage. Vermersch was gone.
+A little door. A narrow staircase that climbs in the dark. Lissagaray leads me. The staircase goes, it seems, to the attics, from which we shall have a view over the gardens, and some coolness. We have arrived. Through an open skylight, the sky full of stars. But it is not light in there! So little light, that we can no longer find our starting point. It is only after half an hour of searching that we set foot again on the steps of the staircase. We are soon at the bottom. Agar had just left the stage. Vermersch was no longer there.
 
-Nothing remains but to leave. We pass again before the two charming cantinieres, who once more hold out their alms purse:
+There is nothing left for us but to leave. We pass again in front of the two pretty canteen-women, who once more hold out their alms purse to us:
 
 — Citizens, for the orphans of the Commune!
 
-The long buffet table is still there. But thirst, quite excusable, has done its work. Bottles, tankards, and glasses are empty. The mountain of brioches has been leveled to the tablecloth.
+The long buffet table is still there. But thirst, very excusable, has done its work. Bottles, tankards and glasses are empty. The mountain of brioches has been leveled flat with the oilcloth.
 
-The red lanterns in the garden are smoking and going out. The celebration is drawing to a close.
+The little red lamps in the garden are smoking and going out. The festival is drawing to its end.
 
-A few days more, and the Tuileries themselves will have ceased to exist.
+A few days more, and the Tuileries themselves will have ceased to be.
 
-Someone told me that on that sinister night when, in Paris in flames, the sky seemed a gigantic veil of purple and gold, on the night from Tuesday to Wednesday, May 24, 1871, Raoul Rigault went to ask a friend for shelter.
+Someone told me that, on that sinister night when, in Paris in flames, the sky seemed a gigantic veil of purple and gold, on the night of Tuesday to Wednesday, May 24, 1871, Raoul Rigault went to ask shelter of a friend.
 
-Rigault was coming from Sainte-Pelagie, where he had had Gustave Chaudey shot.
+Rigault was coming from Sainte-Pélagie, where he had had Gustave Chaudey shot.
 
-The apartment, on the fifth floor, had a balcony. Rigault went out on the balcony. Leaning on the railing, he contemplated the terrifying spectacle, the gigantic plumes of flame, the swirling smoke, shot through with holes of gold...
+[p. 237] The apartment, on the sixth floor, had a balcony. Rigault went out on the balcony. Leaning on the balustrade, he contemplated the terrifying spectacle, the gigantic plumes of flame, the whirlwinds of smoke, dotted with holes of gold...
 
-— Well, well, he cried suddenly, the Tuileries are going up in smoke...
+— Look, he cried abruptly, there go the Tuileries, clearing the hell out...
 
-What Rigault had just seen was the cupola of the Hall of the Marshals collapsing into the flames.
+What Rigault had just seen, was the dome of the hall of the Marshals sinking into the flames.
 
-It was exactly a quarter past one in the morning.
+It was exactly a quarter past one, after midnight.
 
----
+#### Morning of Battle
 
-BATTLE MORNING
+##### Morning of Battle
 
-Under the Odeon
+###### under the Odéon
 
-Wednesday, May 24. — Ten o'clock. Fighting at the Croix-Rouge and the rue Vavin. The Luxembourg is about to be taken. I go down the rue de Medicis toward the Odeon. I pause a few moments under the gallery where the artists' entrance opens. There, from time immemorial, whether it is fine or the wind is blowing, regulars — professors, students, simple neighbors, always the same — come at a set hour to read their newspapers.
+[p. 241] Wednesday, May 24. — Ten o'clock. They are fighting at La Croix-Rouge and in the rue Vavin. The Luxembourg is about to be taken. I go down, by the rue de Médicis, toward the Odéon. I stop for a few moments under the arcade where the artists' entrance opens. There, from time immemorial, whether the weather is fine or the north wind blows, regulars, teachers, students, plain neighbors, always the same ones, come at a fixed hour, to read their newspapers.
 
-Straw chairs are reserved for them. They appear, one after another, choose a chair, lean it against a pillar. They go and take a newspaper from the bookseller's display, sit down, read. When they have finished, they carefully fold the paper and open another. And so on.
+Straw-bottomed chairs are reserved for them. They appear, one after another, choose a chair, lean it against a pillar. They go and take, from the bookseller's stall, a newspaper, sit down, read. Their reading ended, they carefully fold up the newspaper, open another. And so on.
 
-Several stay this way for half an hour, longer even, and do not leave until all the morning papers, or the evening ones — for they come back around five — have passed under their eyes.
+Several stay, like this, half an hour, longer still, and go away only when all the sheets of the morning, or of the evening — for they come back about five o'clock — have passed under their eyes.
 
-The cost of the session is minimal. It is two sous, which they deposit, without a word, before leaving the gallery, on the saleswoman's table.
+The cost of the sitting is trifling. It is two sous, which they go and lay down, without saying a word, before leaving [p. 242] the arcade, on the table of the shopwoman, the bookseller's wife.
 
-I cast a quick glance over the row of chairs.
+I cast a rapid look over the line of chairs.
 
 They are empty.
 
-All but one. The reader is well known to me. I have drawn near. He interrupts his reading.
+A single one occupied. The reader is well known to me. I have gone up to him. He breaks off his reading.
 
-— Well! I told you so... It is the end.
+— Well!... I told you so... It's the end...
 
-And his gaze is full of commiseration. That gaze tells me that I am finished, that the hour is no longer for enthusiasm and madness. And that the only thing left for me to do is to find a corner where the reprisals, so near at hand, will not reach me.
+And his look is full of commiseration. It tells me, this look, that I am done for, that this is no longer the hour for enthusiasm and for madness. And that the only thing left for me to do, is to look for a corner where the reprisals, quite near at hand, may not reach me.
 
-The musketry crackles a few hundred paces away.
+The firing is crackling a few hundred paces away. My word, my heart is heavy. I am certainly not thinking of fleeing. But, all the same, I have a rude weight on my chest...
 
-My word, my heart is heavy. I certainly do not think of fleeing. But all the same, I have a terrible weight on my chest...
+I answer nothing. The reader holds out his hand to me, sits down again, takes up his newspaper once more. As for me, I make off toward the rue Racine, which will take me to the boulevard Michel, where, since yesterday, the barricades have been rising.
 
-I say nothing. The reader shakes my hand, sits down again, resumes his paper. I head for the rue Racine, which will lead me to the Boulevard Michel, where, since the day before, barricades have been rising.
+A glance, behind me, at the reader, whose red beard I see for a last time, bent over his newspaper.
 
-A backward glance at the reader, whose red beard I see one last time, bent over his newspaper.
+The regular of the Odéon, he is my old teacher at the lycée of Nantes, who holds the chair of history — I believe I am not mistaken — at Louis-le-Grand, M. Lehugeur.
 
-The regular of the Odeon is my former teacher at the Lycee of Nantes, who holds the chair of history — I believe I am not mistaken — at Louis-le-Grand, M. Lehugeur.
+###### a paving stone, citizen
 
----
+Eleven o'clock. I have been to see my old friend Paget-Lupicin at the Hôtel-Dieu. Here I am, on the way back, place Michel.
 
-A Paving Stone, Citizen
+[p. 243] — Come, citizen, your paving stone...
 
-Eleven o'clock. I have gone to see my old friend Paget-Lupicin at the Hotel-Dieu. Here I am, on the way back, Place Saint-Michel.
+It is a handsome dark-haired girl, in a loose black jacket and a pink calico skirt, who calls out to me.
 
-— Come on, citizen, your paving stone...
+In great haste, they are finishing the barricade that defends at once the entrance to the quay and the Pont au Change.
 
-It is a beautiful dark-haired girl, in a black housedress and a pink calico skirt, who calls out to me.
-
-In great haste, the barricade that defends at once the entrance to the quay and the Pont au Change is being finished.
-
-I take my paving stone. I deposit it on the heap.
+I take my paving stone. I set it down on the heap.
 
 — Thank you, citizen.
 
-And again:
+And, once again:
 
-— Come on, citizen, a paving stone.
+— Come, citizen, a paving stone.
 
-— Alas, my dear young lady, I can no longer see clearly.
+— Alas, my sweet young lady, I can't see clearly any more...
 
-The one speaking — I recognize him. Bouton d'Or, an old bohemian, whose bloated, red-pitted face I see again in memory... Bouton d'Or! The friend of Paragot, the author of the famous ballad on the death of the Archbishop of Paris. The one who was killed in June.
+The man who is speaking, I recognize him. Bouton d'Or, an old bohemian, whose puffy face, seamed with red, I see again in memory... Bouton d'Or! The friend of Paragot, the author of the famous lament on the death of the Archbishop of Paris. The one who was killed in June.
 
-*Ah, he was nonetheless a very fine man,*
-*The Monseigneur Archbishop of Paris.*
+Ah! and yet he was a right good man,  
+My Lord the archbishop of Paris...
 
-Poor Bouton d'Or! They say he held a post in a college. An usher at least, in a lycee. Absinthe laid him low. His ham-rimmed eyes have long been shedding incessant tears — tears of alcohol — that cloud his sight and burn his eyelids.
+Poor Bouton d'Or! They say that he once held a chair in a collège. An usher, at the very least, in a lycée. Absinthe laid him low. His red-rimmed eyes have long been weeping incessant tears — tears of alcohol — which darken his sight and burn his eyelids.
 
-We would sometimes go — just to see assembled, pressed close together, their glass of absinthe within reach, their pipe between their teeth, these lamentable bohemians — to sit on one of the benches of the establishment that gave them shelter: the Academy on the rue Saint-Jacques, a few steps from the rue Soufflot.
+We used to go sometimes — just to see them gathered, pressed close against one another, the glass of absinthe within reach, the pipe between their teeth, these lamentable bohemians — and sit down on one of the benches of the establishment that gave them shelter: the Académie of the rue Saint-Jacques, a few steps from the rue Soufflot. With our backs to the [p. 244] casks of alcoholic decoctions that lined the room all around, we would listen to the strange and lively discussions of the poor devils. Politics, art, literature! Among them, a little man with a mad eye, with graying hair, who proudly proclaimed himself secretary to Vallès. We took Vallès along with us one day. He did not know the man. But he had him sit down beside him. He must have sketched him in some article. The little man was drunk with joy and pride. That evening, his fellow bohemians lifted him on their shoulders, and set on his skull a crown of green paper, proclaiming him a member of the Académie...
 
 Bouton d'Or had recognized me.
 
-— Yes, I can no longer see clearly... What is to become of me in the midst of all this...
+— Yes, I can't see clearly any more... What's going to become of me, in the middle of all this...
 
-And the poor bohemian, wiping his eyes with the back of his hand, as if to clear them, went back up the Boulevard Michel...
+And the poor bohemian, wiping his eyes with the back of his hand, as if to clear them, went back up the boulevard Michel...
 
----
+###### at Lapeyrouse's
 
-At Lapeyrouse
-
-Half past eleven. — Here come some mitrailleuses. Two of them, being brought up. The tall barricade is finished. Armed men, belted in red, bustle about the square. Stacks of rifles. In a corner, a wide white banner with a red cross...
+Half past eleven. — Here are the mitrailleuses. Two, which are being brought up. The high barricade is finished. Armed men, with red sashes, are bustling about on the square. Stacks of rifles... In a corner, a broad white band with a red cross...
 
 The ambulance.
 
-Soon, they will be killing each other.
+In a little while, men will be killing each other.
 
-Where are the troops? What if I went for news, nearby, there on the quay, on the corner of the rue de Savoie, to Lapeyrouse?
+Where are the troops? What if I went for news, quite near, there on the quay, at the corner of the rue de Savoie, at Lapeyrouse's.
 
-Lapeyrouse is the restaurant where I sometimes have lunch. Rigault comes there, with friends from the Prefecture. Levraud, Sornet, Giffault, Da Costa, others.
+Lapeyrouse's, that is the restaurant where from time to time I happen to have lunch. Rigault comes there, with some [p. 245] friends from the prefecture. Levraud, Sornet, Giffault, Da Costa, others.
 
-I enter. Five or six tables are occupied.
+I go in. Five or six tables are taken.
 
-At one of them, Cavalier — whom we familiarly call Pipe-en-Bois. Cavalier holds the post of director of parks and plantations, or of public roads; no one quite knows. In short, he is, as he was later called, the Alphand of the Commune. When he appeared before the court-martial, Alphand came to testify in his favor. While others tried to incriminate this brave and honest Cavalier, Alphand declared that he had directed his services with irreproachable correctness.
+At one of them, Cavalier — whom we familiarly call Pipe-en-Bois. Cavalier holds the post of director of the promenades and plantations, or of the public roads, no one is too sure. In short, he is, as he was later called, the Alphand of the Commune. When he went before the council of war, Alphand came to testify in his favor. While others were trying to incriminate this good and honest Cavalier, Alphand declared that he had run his departments with irreproachable correctness.
 
-Two Federal officers have accosted Cavalier, who has risen abruptly. On his long, hatchet-shaped face, big drops of sweat run.
+Two federate officers have come up to Cavalier, who has abruptly got up. On his long face, as if rough-hewn with a billhook, run great drops of sweat.
 
-— I have nothing, nothing, he says. Go to the Hotel de Ville.
+— I have nothing, nothing, he says. Go to the Hôtel de Ville.
 
-They are demanding from good Cavalier men for the barricades, wheelbarrows, shovels.
+They are asking him, this good Cavalier, for men for the barricades, for wheelbarrows, for shovels.
 
-— The Hotel de Ville! It has been burning for an hour!
+— The Hôtel de Ville! It's been in flames for an hour!
 
-At a table near mine, three or four diners whom I do not know. One of them has, over his gray overcoat, a red sash without gold tassels. So he is not a member of the Commune. A police commissioner, perhaps. He has been telling aloud about the execution of a spy.
+At a table next to mine, three or four people at lunch, whom I do not know. One of them has, over his gray overcoat, a red sash, without gold tassels. So he is not a member of the Commune. A police commissioner perhaps. He has been telling out loud of the execution of a spy.
 
-I learned later that they were speaking of Veysset, shot around nine o'clock on the Pont-Neuf.
+I learned later that they were talking of Veysset, (1) shot, about nine o'clock, on the Pont-Neuf.
 
-A waiter rushes in.
+[footnote: (1) Veysset (Georges), arrested on May 20 at Saint-Ouen, at the moment when he was trying to incite certain officers of the Commune to treason. Taken to the Dépôt, he was brought out of it on Wednesday, May 24 by Ferré, and shot on the Pont-Neuf, at the foot of the statue of Henri IV.]
 
-— The Versaillais are very near... They can be seen arriving from the other quay... The barricade on the bridge is going to be taken from the rear...
+[p. 246] A waiter comes rushing...
 
-Everyone stands up. Hubbub. The waiter has not forgotten the bills. He hands me mine. I have no change. I toss down a hundred-franc note...
+— The Versaillais are right near... You can see them coming by the other quay... The barricade on the bridge is going to be taken from the rear...
 
-But the hour presses. One must go.
+Everyone gets up. Hubbub. The waiter has not forgotten the bills. He holds mine out to me. I have no change. I throw down a hundred-franc note...
 
-— I shall come back, I say mechanically.
+But time presses. I must be off.
 
-Alas, I was not to come back.
+— I'll come back, I say mechanically.
 
-Yes, I did come back. But nine years later. One evening, a friend invited me to dinner at Lapeyrouse. I told him the story.
+Alas! I was not to come back...
 
-— But make your claim, he said to me laughing. We shall see the cashier's face.
+Yes. I did come back. But nine years later. One evening, a friend invited me to dinner at Lapeyrouse's. I told him the story.
 
-We had the manager called. I set forth my request.
+— Why, put in your claim, he says to me laughing. We'll see the cashier's face.
 
-The manager listened to me without for an instant departing from his professional gravity.
+We had the manager called. I set out my request. The manager listened to me, without departing for an instant from his professional gravity.
 
-— It is a pity, monsieur, he said to me solemnly. Nine years. The establishment has changed owners.
+— It's a pity, monsieur, he said to me gravely. That's nine years ago. The house has changed hands...
 
----
+###### rue Gay-Lussac
 
-Rue Gay-Lussac
+Noon. — I have gone back up the boulevard as far as the rue Soufflot.
 
-Noon. — I have come back up the boulevard to the rue Soufflot.
+I am alone. And I notice that all around me, the silence is frightening.
 
-I am alone. And I notice that around me, the silence is terrifying.
+People everywhere, however. Fighting men, with arms grounded, beside the paving stones. All the doors of the houses wide open. In the passageways, women, pressed close against one another, on the watch. Here, against the railing of the Luxembourg, a little [p. 247] before the École des Mines, a white tent, the ambulance. The assistant surgeons are sitting at the entrance. At their feet, the surgical kits, the packets of lint. I recognize my friend A... We shake hands without saying a word. Rue Gay-Lussac, on the threshold of the door of a café, a woman, whom we all know in the Quarter. The landlady of the old *Cochon Fidèle,* in the rue des Cordiers. The old tavern, with its walls daubed over by the regulars — a sketch by Couture was pointed out — emigrated to the rue Gay-Lussac a year ago, without finding there again its vogue of other days. Vermersch sometimes comes there for lunch. Rigolette — so she is called — makes me a sign with her head. She has seen us all, more or less often, rue des Cordiers, on the evenings of the "pomponettes." Rigault used to put in, like everyone, his appearances there. When he will be, in a few hours, lying, with his head shattered, twenty paces from there, it is Rigolette, the good girl, who, braving the jeers of the cowards, will go and throw a blanket over the dead man...
 
-People everywhere, however. Fighters, arms grounded, beside the paving stones. All the house doors wide open. In the corridors, women, pressed against each other, on the lookout. Here, against the railing of the Luxembourg, shortly before the Ecole des Mines, a white tent — the ambulance. The assistant surgeons are seated at the entrance. At their feet, the surgical cases, the bundles of lint.
+Corner of the rue Royer-Collard. A barricade closes the street where it opens on the rue Gay-Lussac. I stop there a moment. Two men, ready to fight. My eyes, instinctively, go to the windows of the fourth floor of the corner house. There, lives one of my old teachers. Joseph Moutier, who will later be a tutor at the École Polytechnique. He was my physics teacher at the Institution Barbet in the rue des Feuillantines, and, afterward, my "crammer" at Sainte-Barbe, with Da Costa's father, crammer in mathematics.
 
-I recognize my friend A... We shake hands without a word. Rue Gay-Lussac, on the doorstep of a cafe, a woman whom everyone in the Quarter knows. The patroness of the old Cochon Fidele, on the rue des Cordiers. The old tavern, with its walls daubed by the regulars — they pointed out a sketch by Couture — had moved to the rue Gay-Lussac a year ago, without finding its former popularity.
+Good "papa" Moutier! as we called him. He says *tu* to me familiarly as he does with his favorite pupils, who have become his friends. I met him quite [p. 248] often during the siege, and also during these two months of storm...
 
-Vermersch sometimes comes to have lunch here. Rigolette — as she is called — gives me a nod. She has seen us all, more or less often, at the rue des Cordiers, on evenings of "pomponettes." Rigault used to make, like everyone, his appearances. When he will be, in a few hours, lying with his head shattered twenty paces from there, it is Rigolette, the good girl, who, braving the jeers of cowards, will go and throw a blanket over the dead man...
+— Youngster, you see, this will end badly... I'm the one who's telling you...
 
-Corner of the rue Royer-Collard. A barricade blocks the street at its entrance on the rue Gay-Lussac. I pause there a moment. Two men, ready to fight. My gaze, instinctively, goes to the windows of the third floor of the corner house. There lives one of my former teachers. Joseph Moutier, who would later be a tutor at the Ecole Polytechnique. He was my physics teacher at the Institution Barbet on the rue des Feuillantines, and afterward my "quizzer" at Sainte-Barbe, along with the father of Da Costa, the mathematics quizzer.
+It is ending badly, in fact... very badly... And I think, with tenderness, of that good papa Moutier. If I went up to his place... But no... I must stay... It would be cowardly to hide, to clear the hell out... Never...
 
-Good "papa" Moutier! as we called him. He addresses me with the familiar *tu*, as he does with his favorite pupils, who have become his friends. I met him often during the siege, and also during these two months of turmoil...
+Rigault had been, like me, a pupil of Moutier's. Or else, he had known him at the Sorbonne. For, a detail certainly unknown to many people, Rigault, who styled himself professor of mathematics, had some right to that title. It was he who drew up what were called in those days the bachot sheets, in which were given, on each day of the examination session, the solutions of the problems set for the candidates. A detail still less known, he had, for the drafting of his lithographed sheets, sold by the booksellers of the rue de la Sorbonne, a collaborator, who was Alphonse Humbert.
 
-— My boy, you see, it is going to end badly... I am the one telling you...
+Rigault's corpse, killed about three o'clock on that same Wednesday, remained stretched out, until the evening of the next day, right below Moutier's windows.
 
-It is ending badly, indeed... very badly... And I think, with tenderness, of that good papa Moutier. What if I went up to his place... But no... I must stay. It would be cowardly to hide, to clear out... Never.
+Someone who was close to the excellent man told me, on my return from exile, of the painful emotion of Moutier, who, however, was very far from approving our acts. But Moutier was a good heart. He suffered cruelly at being forced to endure, for two days, the mournful spectacle.
 
-Rigault had been, like me, a pupil of Moutier. Or else he had known him at the Sorbonne. For, a detail certainly unknown to many people, Rigault, who styled himself a professor of mathematics, had some right to this title. It was he who edited what were then called the *baccalaureate sheets*, where, each day of the examination session, the solutions of the problems set for the candidates were given. A detail even less well known: for the editing of his lithographed sheets, sold by the booksellers of the rue de la Sorbonne, he had a collaborator, who was Alphonse Humbert.
+###### the Panthéon is going to blow up!
 
-Rigault's corpse, killed around three o'clock on that same Wednesday, lay stretched out until the next evening, just below Moutier's windows. Someone who was close to the excellent man told me, on my return from exile, of Moutier's painful emotion, for, however far removed he was from approving our actions, Moutier was a good heart. He suffered cruelly at being forced to endure, for two days, the grim spectacle.
+Half past twelve. — Let us go to the Town Hall... I go back down by the Médicis fountain. In the basin, which has been [p. 249] drained, two fighting men have settled themselves. The packets of cartridges ranged in the middle. I point out to them that they are exposed on every side.
 
----
+— What the hell is that to us? We'll fire lying down.
 
-The Pantheon Is Going to Blow Up!
+On the balcony of the house that forms the corner of the boulevard and the rue Soufflot, half a dozen young men, rifles slung. I recognize some of them. Maroteau, with his face of a Christ. Larochette, of Pyat's *Vengeur.* Others.
 
-Half past twelve. — Let us go to the Town Hall. I go back down toward the Medici fountain. In the basin, which has been drained, two fighters have installed themselves. The packets of cartridges arranged in the middle. I point out to them that they are exposed on all sides.
-
-— What do we care? We shall fire lying down.
-
-On the balcony of the house at the corner of the boulevard and the rue Soufflot, half a dozen young men, rifles slung over their shoulders. I recognize a few of them. Maroteau, with his Christ-like face. Larochette, from Pyat's *Vengeur*. Others.
-
-Here is Valles. Sick, he tells me, exhausted. Three nights without sleep. He is in felt slippers, on the arm of a female friend.
+Here is Vallès. Ill, he tells me, worn out. Three nights without sleep. He is in felt slippers, on the arm of a woman friend.
 
 — To the Town Hall?
 
-I do not have time to answer. An appalling detonation freezes my lips.
+I have no time to answer. A frightful detonation freezes my lips.
 
-A cloud of black smoke, with great patches of fire, rises from the Luxembourg, from the direction of the Observatory. Lisbonne has just blown up the powder magazine, set up on the grounds of the former Nursery.
+A cloud of black smoke, with great patches of fire, rises from the Luxembourg, in the direction of the Observatory. Lisbonne has just blown up the powder magazine, set up on the grounds of the old Pépinière. (1)
 
-The broken windowpanes clink on the sidewalks. The silence of a moment ago has been replaced by cries — terror and despair.
+[footnote: (1) The powder magazine of the Luxembourg blew up, very exactly, at twenty-eight minutes past noon. (Testimony of a friend, living in the rue d'Assas, who noted the time.)]
 
-— The Pantheon is going to blow up! The Pantheon is going to blow up!...
+The broken windowpanes ring on the sidewalks. The silence of a while ago has given way to cries, — terror and despair.
 
-And through the barricades, the ammunition, the ambulance wagons, a crowd presses forward. Where is it running? It does not know. With the Pantheon, is not the whole neighborhood going to collapse into the catacombs?
+— The Panthéon is going to blow up! The Panthéon is going to blow up!...
 
-Women flee, distracted, dragging children behind them. Others with parcels. One has her clock under her arm... And always that cry:
+And through the barricades, the munitions, the ambulance wagons, a crowd presses. Where is it running? It does not know. Along with the Panthéon, is not the neighborhood going to cave in to the catacombs?
 
-— The Pantheon is going to blow up!
+Women are fleeing, distraught, dragging behind them [p. 250] children. Others with bundles. One of them has her clock under her arm... And always that cry:
 
-At the Town Hall, down below, at the door, I cross the chief of the 248th, Henri Regere, the son of the member of the Commune, who is tying his horse to the window railings. We go up together.
+— The Panthéon is going to blow up!
 
-Up there, it is the chaos of the last hour. Seated at tables, clerks besieged with requests for requisitions. Signatures on provisions vouchers, on money for pay. I look around for members of the Commune. A few anxious faces. Others, resolved to fight.
+At the Town Hall, below, at the door, I run into the commander of the 248th, Henri Régère, the son of the member of the Commune, who is tying his horse to the bars of a window. We go up together.
 
-Below, the square full of fighters. There are some on the steps of the Pantheon, behind the columns of the portico. Everywhere. There are even some beneath the dome, on the circular platform surrounded by the colonnade. It is those men who, fighting to the last minute, no longer having time to descend and flee, were shot on the very spot where they were taken prisoner.
+Up there, it is the hubbub of the last hour. Seated at tables, clerks beset with demands for requisitions. Signing of vouchers for food, for money for the pay. I look about for the members of the Commune. Some anxious faces. Others, resolved on the struggle.
 
-For a long time, behind that colonnade, one could see, a reliable witness has assured me, large pools of blood.
+Below, the square full of fighting men. There are some on the steps of the Panthéon, behind the columns of the portico. Everywhere. There are even some below the dome, on the circular platform, which the colonnade surrounds. It is those men, who fighting to the last minute, having no more time to come down and to flee, were shot on the very spot where they were taken prisoner. For a long time, behind that colonnade, there could be seen, a reliable witness has assured me, broad pools of blood...
 
----
+#### The Red Street
 
-THE RED STREET
+##### The Red Street
 
-Little Chasseurs
+###### Little chasseurs
 
-Thursday, May 25. — The day after the capture of the Pantheon. At the bottom of the rue Soufflot. Early morning hours. The barricade on the rue Gay-Lussac is still standing. Behind the railings of the Luxembourg, whose entrances are closed, soldiers come and go. Cavalrymen, their blue jackets with white braiding unbuttoned, forage caps cocked on their ears, chat and smoke near their horses, tied to the trees.
+[p. 253] Thursday, May 25. — The day after the taking of the Panthéon. At the bottom of the rue Soufflot. First hours of the morning.
 
-Boulevard Saint-Michel, soldiers. Cannons with their limbers hitched, ready to head toward the battle that rumbles in the distance. At every window, tricolor flags. Everywhere, on the ground, kepis, belts, cartridge pouches, hobnailed shoes. At the corner of the rue Monsieur-le-Prince, a heap of dead, five or six. Another dead man lying on his back, one arm folded on his chest, the other arm outstretched, his face covered with a Federal's kepi. The blood stains the beard that shows beneath. He must have been struck full in the face. A last shred of modesty — very rare in those dreadful days — has moved someone to hide the horrible wound. I bend to look at the battalion number. What if I lifted that kepi... I dare not.
+The barricade of the rue Gay-Lussac is still standing. Behind the railings of the Luxembourg, whose entrances are closed, the soldiers come and go. Cavalrymen, their blue jackets with white frogging unbuttoned, their forage caps over one ear, are chatting and smoking near their horses, tied to the trees.
 
-The basin of the Medici fountain is full of corpses. Pell-mell, victors and vanquished. Executioners and executed. Fighters cornered, killed against the paving stones. Little chasseurs in their slate-colored tunics, whom I saw, the day before, from the top of the Pantheon steps, cross the square at a run. The grapeshot from the Soufflot barricade mowed them down like blades of grass.
+Boulevard Saint-Michel, soldiers. Cannons with their wagons harnessed, ready to leave for the battle that is growling in the distance... At all the windows, tricolor flags. Everywhere, on the ground, képis, belts, cartridge pouches, army shoes. At the corner of the rue Monsieur-le-Prince, a heap of dead, five or six. Another dead man stretched out on his back, one arm folded on his chest, the other arm extended, his face covered with a federate képi. Blood stains the beard that shows below it. He must have been struck full in the face. A last scruple of decency — very rare in these frightful days — moved someone to hide the horrible wound. I bend down to look at the number of the battalion... If I lifted this képi... I do not dare.
 
-There they are, about twenty, crushed on top of each other, dusty, bloody. The eyes, which no one has come to close, have remained wide open. They were thrown into this basin the day before, after the battle, so that they would not clog the street. Shortly, the horrible death wagon — a yellow moving van — will come to collect them and tip them into the graves being hastily dug in the cemeteries...
+The basin of the Médicis fountain is full of corpses. Pell-mell, victors and vanquished. Shooters and [p. 254] shot. Fighting men surrounded, killed against the paving stones. Little chasseurs, in slate-gray tunics, whom I saw, yesterday, from the top of the steps of the Panthéon, crossing the square at the double. The grapeshot of the Soufflot barricade mowed them down like blades of grass.
 
----
+There they are, a score of them, crushed one upon another, dusty, bloody. Their eyes, which no one has come to close, have stayed wide open. They were thrown into this basin yesterday, after the battle, so that they might not encumber the street. Before long, the horrible wagon of the dead — a yellow moving van — will come to take them and tip them into the pits that are being hastily dug in the cemeteries...
 
-Cluny
+###### Cluny
 
-Not a passerby. Nothing but soldiers. It seems to me that all eyes are directed at the poor civilian fugitive that I am. The round hat that someone gave me just now to replace my Federal lieutenant's kepi falls over my ears. It must make me look ridiculous. Perhaps someone will notice me, stare at me, recognize me... What if I quickened my pace... Where... Toward the Odeon?
+Not a passerby. Nothing but soldiers. It seems to me that all eyes are turned on the poor fugitive civilian that I am... The round hat that was given me a while ago to replace my képi of a federate lieutenant comes down over my ears... (1) It must make me look ridiculous... Perhaps someone is going to notice me, stare at me, recognize me... If I hurried my steps... Where... Toward the Odéon?
 
-A crowd, very near, rue de Medicis. Two men come out of a house, and after them, two others.
+[footnote: (1) See the first *red cahier, — a day at the Court-martial of the Luxembourg,* page 35.]
 
-These last two with a tricolor armband on their sleeves. The crowd of soldiers surrounds them. The procession takes the road I meant to take.
+A gathering, quite near, rue de Médicis. Two men come out of a house, and after them, two others. These last two with a tricolor band on their sleeves. The crowd of soldiers surrounds them. The procession takes the road I wanted to take.
 
 No. Let us not go that way.
 
-I have a kind of presentiment that the two men are being led somewhere where they will be interrogated, detained, perhaps killed.
+[p. 255] I have a kind of presentiment that the two men are being taken somewhere where they are going to be questioned, held, killed perhaps...
 
 Let us go down the boulevard.
 
-Place de la Sorbonne, I pass quickly before the Cafe d'Harcourt, whose terrace is already occupied by patrons.
+Place de la Sorbonne, I pass quickly in front of the café d'Harcourt, whose terrace is already filled with customers.
 
-I hug the houses. I think that from every door, abruptly, a face may emerge... A friend? An informer?
+I keep close to the houses. I think how from every door there may, abruptly, loom up a face... A friend?... An informer?
 
-The railings of the Cluny garden.
+The railings of the garden of Cluny.
 
-Seated in a circle on the wide flagstones that, before the door of the Thermes hall, mark the tomb of a Gallic chieftain, infantrymen are doing their cooking.
+Sitting, in a ring, on the broad slabs which, in front of the door of the hall of the Thermae, represent the tomb of a Gallic chieftain, some foot soldiers are cooking their meal.
 
-Others, sprawled on the lawns, on their bellies, rifles beside them.
+Others, stretched out on the lawns, flat on their bellies, their rifles beside them.
 
-Still others, seated on column drums, crouching between the paws of stone monsters torn from Notre-Dame or some ancient demolished church.
+Others again, seated on the shafts of columns, squatting between the paws of the stone monsters torn from Notre-Dame or from some ancient demolished church.
 
-A gunshot... Another.
+A shot... Another...
 
 Where does that come from?
 
-From the back of the garden.
+From the far end of the garden...
 
-I feel a jolt at my shoulder... I turn around.
+I feel a bump on my shoulder... I wheel around...
 
-— Yes, it is I.
+— Yes, it's me.
 
-That was said to me very softly, very softly.
+That was said to me very low, very low.
 
-The man who approaches me, I have known since the first days of the siege. An old guard from my 248th. I remember that we did not want to register him when he presented himself. Too old.
+The man who accosts me, I have known him since the first days of the siege. An old guard from my 248th. I remember that we did not want to enter him on the rolls, when he presented himself. Too old.
 
-— Too old, me! he had cried. Is one too old when one has fought everywhere, at the Cloitre Saint-Merri, in February, in June?
+— Too old, me! he had exclaimed. Is a man too old, when he has fought everywhere, at the Cloître Saint-Merri, in February, in June.
 
-How he was there, how he had once again escaped the firing, I did not have time to ask him. He hardly cared about life, however. He had told me twenty times: "I shall stay there. This is my last battle." He had not bothered to shave his old white beard. He lived, a hundred paces away, in a garret on the rue de la Parcheminerie. He did not hide.
+[p. 256] How he came to be there, how he had once more escaped the shooting, I had no time to ask him. He did not much care about living, however. He had told me twenty times: "I'll stay there. It's my last battle." He had not taken the trouble to shave off his old white beard. He lived, a hundred paces away, in a garret in the rue de la Parcheminerie. He was not hiding.
 
-We walked side by side.
+We were walking side by side.
 
-More gunshots.
+More shots.
 
-— It is in the courtyard of Cluny, the old man tells me. They have been shooting there all night. I have just seen one shot down against the facade wall. They pushed him to the foot of the streetlamp.
+— That's in the courtyard of Cluny, the old man says to me. They've been shooting people there all night. I've just seen one of them cut down against the wall of the façade. They pushed him to the foot of the street lamp.
 
-I have often returned, since those sinister days, to the courtyard of Cluny. In the corner, at the back, on the right — that is where they killed. One can still see, effaced by time, the traces of the holes made in the stone by the bullets.
+I have often gone back, since those sinister days, to the courtyard of Cluny. In the corner, at the back, on the right, that is where they did the killing. One can still see, worn away by time, the traces of the holes made in the stone by the bullets.
 
----
+###### Roullier's shop
 
-Roullier's Shop
+Rue des Écoles. We come up against the great barricade of the Collège de France.
 
-Rue des Ecoles. We come up against the great barricade of the College de France.
+Yesterday, I saw it a few hours before the battle. Barring the whole roadway. High, thick. Two bulges for the mitrailleuses. In front, in the building yard close by, like outworks, the enormous stones piled up for the building of the new Sorbonne. Behind each of these stones, formidable blocks, set up like dolmens, one or two fighting men. Later, when these stones are raised again, some of them thrown down by the shells, there will be found [p. 257] under one of them, crushed, the corpse — the skeleton — still clothed, of a federate.
 
-The day before, I had seen it a few hours before the battle. Blocking the entire road. High, thick. Two bulges for the mitrailleuses. In front, in the nearby construction site, like outworks, the enormous stones accumulated for the building of the new Sorbonne. Behind each of these stones, formidable blocks, raised like dolmens, one or two fighters. Later, when these stones are lifted — some knocked down by shells — one will be found, beneath one of them, crushed, the corpse — the skeleton — still clothed, of a Federal.
+Quite near, Roullier's shop.
 
-Very near, Roullier's shop.
+This shop, which still exists now, an annex of the Collège de France, (1) is a piece, a grain of dust of the tragic story.
 
-This shop, which still exists now, an annex of the College de France, is a morsel, a grain of dust, of the tragic history.
+[footnote: (1) "Roullier's shop" occupied the ground-floor premises, today an annex of the Collège de France, number 9 of the place Marcellin-Berthelot.]
 
-Edouard Roullier, cobbler — he signs with pride "Roullier, mender" — a fighter of June, a proscript of December.
+Édouard Roullier, shoemaker — he proudly signs himself "Roullier, cobbler" — a fighter of June, an outlaw of December.
 
-Under the Commune, Roullier was a member of the commission on labor and exchange at the delegation for Commerce.
+Under the Commune, Roullier was on the commission of labor and exchange at the delegation for Commerce.
 
-Valles, as a joke, took him along in the first days to Public Education.
+Vallès, for a joke, took him along with him, in the first days, to Public Instruction.
 
 — Roullier, sit down there. In Jules Simon's armchair.
 
-Roullier — need it be said? — is ignorant of spelling. And he glories in it.
+Roullier — need it be said? — knows nothing of spelling. And he glories in it.
 
-— I am not like you, dirty little bourgeois, who had parents to get you an education! he proclaims into his long insurgent's beard.
+— I'm not like you, dirty little bourgeois, who had parents to have you given an education! he proclaims in his long insurgent's beard.
 
-One day in February 1870, when I was producing, with Passedouet, who died in New Caledonia, a little firebrand sheet, *La Misere*, Roullier sent me, I no longer remember for what reason, an article to be published. I thought it my duty to correct the French mistakes. Ah, what it cost me!
+One day in February 1870, when I was putting out, with Passedouet, who died in New Caledonia, a little firebrand of a paper, the *Misère,* (2) [p. 258] Roullier sent me, I no longer remember about what, an article to insert. I thought it my duty to correct the mistakes in French. Ah! what it cost me!
 
-— You have committed a forgery! he shouted. I do not permit you this. It is no longer Roullier. I am no writer!
+[footnote: (2) *La Misère,* a little sheet *in-quarto.* Seven numbers, from February 6 to 12, 1870. Editors: A. Passedouet, Maxime Vuillaume, Henri Bellenger, etc. Manager: Léon Sornet. Imprimerie Rochette, 72-80, boulevard Montparnasse. *La Misère* put on sale the pamphlet *les Droits du Travailleur,* by citizen Paget-Lupicin. — Passedouet, condemned to deportation, died in New Caledonia. Léon Sornet was the manager of our *Père Duchêne.*]
 
-Roullier lives, with his wife, a laundress, on the rue Montagne Sainte-Genevieve. He has innumerable children, whom he drags along to the Brasserie Saint-Severin, where he comes in a long blue smock, freshly pressed. One evening, at closing time, he forgot one, who was snoozing on the bench. The child spent the night there. Roullier had not, however, forgotten, on his belated departure for home, the eternal volume of Proudhon that he always carried under his arm, like a breviary.
+— You've committed a forgery! he cried. I don't allow you that. It's no longer Roullier. I'm not a writer, not me!
+
+Roullier lives, with his wife, a laundress, in the rue Montagne Sainte-Geneviève. He has innumerable children, whom he drags after him to the brasserie Saint-Séverin, where he comes in a long blue smock, well ironed. One evening, at closing time, he forgot one of them, who was snoozing on the bench. The kid spent the night there. Roullier had not forgotten, however, on his late departure for home, the eternal volume of Proudhon which he always carried under his arm, like a breviary.
 
 — And you, Roullier, what are you?
 
-Roullier would seize his book. Most often, the *Confessions of a Revolutionary*.
+Roullier would grab his book. Most often, the *Confessions d'un Révolutionnaire.*
 
-— A Proudhonian, damn it!
+— Proudhonian, damn it!
 
 And he would carefully put the precious talisman back in his pocket.
 
-One evening, one of us snatched the book in passing.
+One evening, one of us snatches the book as it goes by.
 
-— But, you fool, the pages are not cut!
+— But, you brute, the pages aren't cut!
 
-Roullier turned pale. His river-god beard trembled. We all thought he was about to knock the audacious fellow senseless. Valles was in stitches. He too had carried around for a long time a *Theory of Taxation*, of which he had certainly never read twenty lines. Roullier, caught red-handed, remained speechless.
+Roullier turned pale. His flowing beard shook. We all thought he was going to knock the bold fellow down. Vallès was doubled up. He too, had for a long time carried around a *Théorie de l'impôt,* of which he had certainly never read twenty lines. Roullier, choking, caught in the act, remained mute.
 
-Roullier is not only a Proudhonian. He tinges his admiration for Proudhon with a violent shade of anarchy. With some friends from the Montagne Sainte-Genevieve, he has founded the League of Anti-Landlords. Every member of the League pledges never to pay his rent. Moving out by moonlight is obligatory. Every member owes his help to the comrade threatened by Monsieur Vulture. From time to time, Roullier joins us at the cafe — at one of the five or six cafes that successively enjoyed the honor of our patronage, from the Cafe Huber on the rue Monsieur-le-Prince to the Brasserie Saint-Severin — looking weary, worn out. He drops into a seat.
+Roullier is not only a Proudhonian. He tints his [p. 259] admiration for Proudhon with a violent color of anarchy. (1) With a few friends from the Montagne Sainte-Geneviève, he has founded the *Ligue des Antiproprios.* Every member of the League pledges himself never to pay his rent. Moving out by moonlight is compulsory. Each member owes his help to the comrade threatened by Monsieur Vautour. From time to time, Roullier comes to join us at the café — at one of the five or six cafés that had, one after another, the honor of our custom, from the café Huber in the rue Monsieur-le-Prince to the brasserie Saint-Séverin — looking weary, exhausted. He lets himself drop onto a seat.
 
-— Well! What is it? Are you ill?
+[footnote: (1) People did not yet say, in those days, to tell the truth, *anarchist.* They were content to be revolutionary.]
 
-— Me? Why?
+— Well now! come. Are you ill?
 
-And, rising, solid and with a conquering eye:
+— Me? Why should I be?
 
-— Bunch of oafs... of bourgeois... If you had, like me — and he would give a slap to his broad chest — been hauling the hand-cart all afternoon...
+And, getting up, solid and with a victorious eye.
 
-— What now? Another move?
+— Pack of slackers... of bourgeois... If you had, like me — and he gave himself a slap on his broad chest — dragged the handcart all afternoon...
 
-— Yes... citizen so-and-so... Ah, our League of Anti-Landlords is doing well... Another one who won't collect his rent.
+— What then? Another moving out?
 
-And this good Roullier, cheered up, happy to have played the trick on one of those landlords to whom he wished mortal harm, would put down, to restore his strength, a foaming beer...
+— Yes... citizen so-and-so... Ah! it's going well, our Ligue des Antiproprios... One more who won't be getting his rent.
 
-Would you believe it, Roullier, at bottom, was a wise man. When the Fourth of September came, he remembered that he was a cobbler. And that, by the same token, he could shoe his fellow citizens. He won the contract for furnishing shoes to several battalions of the National Guard in the neighborhood.
+And that good Roullier, serene again, happy to have played the trick on one of those landlords whom he mortally hated, would toss off, to get back his strength, a foaming glass of beer...
 
-To set up his workshop, he was granted an unoccupied shop on the edge of the College de France.
+Would you believe it, Roullier, at bottom, was a wise man.
 
-We then saw this good Roullier wearing nothing but a ample, bourgeois frock coat. The blue smock, which he had formerly displayed as a symbol, was relegated to citizeness Roullier's laundry.
+When the Fourth of September came, he remembered that he was a shoemaker. And that, by that very fact, he could [p. 260] put shoes on his fellow citizens. He obtained the contract for supplying the shoes for several battalions of the National Guard of the neighborhood.
 
-Now and then, I would go to the shop to shake the old insurgent's hand, momentarily master cobbler.
+To set up his workshop, he was granted an unoccupied shop, alongside the Collège de France.
 
-Ah, how he drove his "collaborators"!
+From then on we saw this good Roullier only clad in an ample and bourgeois frock coat. The blue smock, which he used to flaunt as a symbol, was relegated to the laundry of citizeness Roullier.
 
-Standing in his tall frame, on the threshold of the door, his eye on the alert, his beard bristling, Roullier would wait for them, the hour of return to work having struck.
+Now and then, I would go to the shop to shake the hand of the old insurgent, for the moment a master shoemaker.
 
-— Come on! Faster than that! The hobnailed shoes are waiting for you.
+Ah! how he drove them, his "collaborators"!
 
-When the Commune came, Roullier kept his "workshop." I believe he also kept his shoe contracts for the Federals.
+Standing at his full height, on the threshold of the door, his eye fixed, his beard bristling, Roullier would be waiting for them, once the hour for going back to work had struck.
 
-On Wednesday morning, before the attack on the Pantheon, passing along the rue des Ecoles, I entered the shop. A dozen women were sewing sandbags for the great barricade nearby.
+— Come on! faster than that! The army shoes are waiting for you...
 
-Roullier was there. Also some mutual friends. Rifles leaning against the wall.
+Roullier, when the Commune came, kept his "workshop." I rather think that he also kept his contract for supplying shoes to the federates.
 
-In his drawling voice, with its working-class intonation, Roullier was urging on the zeal of the citizennesses who were rapidly sewing the bags, as he did during the siege for the shoes.
+In the course of the Wednesday morning, before the attack on the Panthéon, passing along the rue des Écoles, I went into the shop. A dozen women there were sewing sandbags for the great barricade nearby.
+
+Roullier was there. A few common friends too. The rifles propped against the wall.
+
+In his drawling voice, with its accent of the faubourgs, Roullier was spurring the zeal of the citizenesses who were rapidly sewing the sacks, as he used to do under the siege for the shoes...
 
 I was not to see Roullier again until long, long after the fall of the Commune.
 
-The blond beard threaded with silver of the old insurgent had turned all white. He was over seventy. Poor as he had always been, he was patching the ankle-boots of little servant girls in a narrow stall on the rue Beaubourg, where I would sometimes go to surprise him and talk about the old days. He confided to me his latest sorrows, the hard life, the days without food, his bitterness, often his desolation.
+[p. 261] The blond beard with silver threads of the old insurgent had become quite white. He was more than seventy years old. Poor as he had always been, he was patching the boots of little housemaids, in a narrow stall in the rue Beaubourg, (1) where I sometimes went to surprise him and talk of the old days. He would confide to me his last sorrows, the hard life, the days without food, his grudges, often his desolation.
 
-— What was the use, he would say to me in a bitter voice, of having fought June, December, and the Commune, only to starve like an old dog... One day, you'll find me hanged...
+[footnote: (1) Roullier had always worked in a stall. Before setting himself up in his "workshop" at the Collège de France, he used to hammer soles at 9, rue du Sommerard, on the ground floor of the house where I lived. Longuet, who lodged next door, at the corner of the rue des Carmes and the rue du Sommerard, used to come there for long gossips with the citizen cobbler.]
+
+— Well worth the trouble, he would say to me in a bitter voice, to have been through June, December, and the Commune, to croak of hunger like an old dog... One day, you'll see, they'll find me hanged...
 
 I consoled the old comrade as best I could.
 
-I met him for the last time at the Pere-Lachaise, at Longuet's funeral.
+I met him for the last time at Père-Lachaise, at Longuet's burial.
 
-With two or three friends, we had left the procession to go take a turn at the Wall.
+With two or three friends, we had left the procession to go and take a turn by the Wall.
 
-— Well? I said to him, taking him aside.
+— Well? I said to him, drawing him aside.
 
-— I am a little more content. Mesureur has put me down for a small sum each month, from Public Assistance...
+— I'm a little happier. Mesureur has put me down for a small sum every month, at the Assistance...
 
-That evening — we had stayed chatting at the tavern facing the entrance to the Pere-Lachaise — the conversation fell on the barricade of the rue des Ecoles, on the sandbags, and on the shop at the College de France.
+That evening — we had stayed chatting at the tavern that faces the entrance to Père-Lachaise — the conversation fell on the barricade in the rue des Écoles, on the sandbags and on the shop at the Collège de France.
 
-— Yes, said Roullier, whom these memories cheered up. Yes, those were the good days.
+— Yes, said Roullier, whom these memories were cheering up... Yes, those were the good days.
 
-A few days later, I was told of Roullier's end.
+[p. 262] A few days later, I was told of Roullier's end.
 
-The old insurgent had been found, one morning, dead in his narrow little room on the rue Beaubourg, where apoplexy, merciful, had struck him down.
+The old insurgent had been, one morning, found dead in his narrow little room in the rue Beaubourg, where apoplexy, merciful, had struck him down.
 
 He was eighty years old.
 
----
+###### Saint-Séverin
 
-Saint-Severin
+— I've already been all over the neighborhood, the old guard resumed. There's a whole heap of dead at Saint-Séverin. They say that they were killed in the church where they had shut themselves in when they saw they were surrounded. They're lined up on the little square, behind the apse, across from the rue Galande.
 
-— I have already been all through the Quarter, the old guard continued. There is a whole heap of dead at Saint-Severin. They say they were killed inside the church, where they had locked themselves in when they found themselves surrounded. They are lined up on the little square, behind the apse, facing the rue Galande.
+We were in the rue de la Harpe. The old man had fallen silent. Abruptly, he seizes my arm.
 
-We were on the rue de la Harpe. The old man had fallen silent. Suddenly, he seized my arm.
+— They really ought to have killed me too... I have nobody in the world... It would have been better for me to croak at the foot of a wall than to croak of hunger...
 
-— They should have killed me too... I have no one in the world... It would have been better for me to die at the foot of a wall than to die of hunger...
+And the poor old insurgent confided to me, in a few brief words, his distress. To go back to his garret in the rue de la Parcheminerie, that he could not do. He had not paid for his lodging since the war. No bread either. What was he to do? Go and throw himself into the Seine. Get himself arrested. That was all he had left...
 
-And the poor old insurgent confided to me, in a few brief words, his distress. Return to his garret on the rue de la Parcheminerie, he could not. He had not paid his rent since the war. No bread either. What to do? Go throw himself in the Seine. Get himself arrested. That was all he had left...
+I slipped him, on leaving him, a little money. I never saw him again.
 
-I slipped him, as I left him, a few coins. I never saw him again.
+And, going down, all alone, toward the rue Saint-Séverin, I thought of the sadness of this obscure fighter of all the revolutions, reduced to the blackest of miseries, after having risked his skin so many times, known all the enthusiasms and seen all his dreams collapse...
 
-And, going down alone toward the rue Saint-Severin, I thought of the sadness of that obscure fighter of all the revolutions, reduced to the blackest misery, after having so many times risked his skin, known every enthusiasm, and seen all his dreams collapse...
+Where am I to go?
 
-Where am I going?
+[p. 263] I think of Flotte, who lives in the rue de la Huchette.
 
-I think of Flotte, who lives on the rue de la Huchette. Flotte is safe. He served as intermediary for the plan to exchange the hostages. They know at Versailles — where he saw Thiers — that he accepted no post from the Commune. I gave him, the day before yesterday, the archbishop's letters. He must certainly be at home.
+Flotte is safe. He served as go-between for the plan to exchange the hostages. They know at Versailles — where he saw Thiers — that he accepted no office from the Commune. I handed over to him, two days ago, the archbishop's letters. He must certainly be at home.
 
-It seems to me that, this time, I shall truly be safe. I walk fast. The Hotel du Mont-Blanc, where Flotte lives, at number 16, is only a few steps from me. A heavy cart is stopped before the door. I am about to set foot on the threshold when a shiver shakes me from head to foot. A terrible sight, which the vehicle had hidden from me...
+It seems to me that, this time, I am going to be under shelter for good. I walk fast. The hôtel du Mont-Blanc, where Flotte lives, at number 16 in the street, is now only a few steps from me. A heavy wagon is stopped in front of the door. I am about to set my foot on the threshold, when a shudder shakes me from head to foot. A frightful picture, which the vehicle had hidden from me...
 
-In a recess of the street, formed by the setback of the new building line, three women lying, half covered with straw. I turn my gaze away. I flee, having had only time to see a pool of blackish blood, and the red skirt of one of the unfortunate women.
+In a recess of the street, formed by the setback of the new building line, three women stretched out, half covered with straw. I turn my eyes away. I flee, having had only the time to see a pool of blackish blood, and the red skirt of one of the unfortunate women.
 
-I flee, no longer thinking of Flotte, no longer thinking of anything, to the Place Saint-Michel.
+I flee, thinking no more of Flotte, thinking no more of anything, as far as the place Saint-Michel.
 
-Nine o'clock was tolling at the bell tower of Saint-Severin.
+Nine o'clock was tolling from the steeple of Saint-Séverin.
 
-At eleven o'clock, I was at the court-martial.
+At eleven o'clock, I was before the Court-martial.
+
+*We passed for press after corrections sixteen hundred copies of this eighth cahier and twenty copies on whatman on Tuesday, January 26, 1909.*
+
+*The manager:* CHARLES PÉGUY
+
+This cahier was composed and printed by unionized workers
+
+Suresnes. — Imprimerie ERNEST PAYEN, 13, rue Pierre-Dupont. — 3375
