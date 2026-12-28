@@ -280,7 +280,7 @@ La théologie de M. Laudet fait tomber des pans entiers des Évangiles. Mais nou
 
 42. — *Iterum secundo abiit, et oravit, dicens: Pater mi, si non potest hic calix transire nisi bibam illum, fiat voluntas tua.*
 
-43. — *Et venit iterum, et inveniteos dormientes: erant enim oculi eorum gravati.*
+43. — *Et venit iterum, et invenit eos dormientes: erant enim oculi eorum gravati.*
 
 44. — *Et relictis illis iterum abiit, et oravit tertio, eumdem sermonem dicens.*
 
