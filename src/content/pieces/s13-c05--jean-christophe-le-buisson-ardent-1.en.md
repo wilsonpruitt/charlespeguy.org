@@ -5,7 +5,7 @@ pieceSlug: jean-christophe-le-buisson-ardent-1
 lang: en
 author: romain-rolland
 isAvertissement: false
-wordCount: 28423
+wordCount: 30540
 translationDate: "2026-06-19"
 sourceProvenance: "Fresh translation from validated Wikisource FR (Jean-Christophe); 2026-06-19"
 ---
@@ -662,3 +662,71 @@ He seized Christophe. Christophe, dazed by the noise and by the gust of madness 
 Olivier had not regained consciousness. There was no one left in the room but Aurélie and the little hunchback. The dismal room, without air, without light! It was nearly dark... For a moment Olivier surfaced from the abyss. On his hand he felt the lips and tears of Emmanuel. He smiled faintly and with an effort put his hand on the child's head. How heavy his hand was!... He disappeared again...
 
 Near the head of the dying man, on the pillow, Aurélie had placed a small bunch of flowers from the first of May, a few sprigs of lily of the valley. A tap left partly open dripped in the courtyard into a bucket. Images trembled for a second at the depths of his mind, like a light about to go out... A house in the provinces, wisteria on the walls; a garden where a child played: he lay stretched out on a lawn; a fountain scattered its drops into a stone basin. A little girl was laughing...
+
+##  PART TWO
+
+They left Paris. They crossed the vast plains buried in fog. It was on just such an evening that Christophe, ten years before, had arrived in Paris. He was a fugitive then, as he was today. But then, the one who had loved him was still alive; and Christophe had been fleeing toward him...
+
+During the first hour, Christophe was still caught up in the excitement of the struggle: he talked a great deal and loudly; he recounted, in a halting way, what he had seen and done; he was proud of his exploits, and felt no remorse. Manousse and Canet talked as well, to keep him distracted. Little by little the fever subsided, and Christophe fell silent; his two companions went on talking by themselves. He was a little stunned by the afternoon's events, but not at all downcast. He recalled the time when he had come to France, already fleeing, always fleeing. It made him laugh. That was no doubt his destiny. Leaving Paris caused him no sorrow: the world was vast; people are the same everywhere. Wherever he might be hardly mattered to him, so long as he was with his friend. He expected to join Olivier the following morning. He had been promised as much.
+
+They reached Laroche. Manousse and Canet did not leave him until they had seen him onto the departing train. Christophe made them repeat the place where he was to get off, and the name of the hotel, and the post office where he would find news. Despite themselves, as they said goodbye, their faces were grim. Christophe shook their hands cheerfully.
+
+--- Come now, he called to them, don't make those funeral faces. We'll see each other again, for heaven's sake! It's nothing! We'll write to you tomorrow.
+
+The train departed. They watched it pull away.
+
+--- Poor devil! said Manousse.
+
+They got back into the car. They were quiet. After a while, Canet said to Manousse:
+
+--- I think we've just committed a crime.
+
+Manousse said nothing at first, then said:
+
+--- Bah! The dead are dead. We have to save the living.
+
+With the night that had now fallen, Christophe's excitement died away entirely. Huddled in a corner of his compartment, he sat in somber thought, sobered and cold. Looking at his hands, he saw blood on them that was not his own. A shudder of revulsion passed through him. The scene of the killing came back to him. He remembered that he had killed; and he no longer knew why. He began to retrace the scene of the battle in his mind; but now he saw it through entirely different eyes. He could no longer understand how he had come to be part of it. He went back over the story of the day, from the moment he had left the house with Olivier; he retraced with him the path through Paris, up to the moment when he had been swept up in the whirlwind. At that moment he stopped understanding; the chain of his thoughts broke: how had he been able to shout, to strike, to will the same things as these men whose beliefs he rejected? It was not him, it was not him!... A total eclipse of his will!... He was stupefied and ashamed. So he was not his own master? And who, then, was his master?... He was carried forward by the express train into the night; and the inner night into which he was being swept was no less dark, nor the unknown force any less vertiginous... He tried to shake off his distress; but that only brought a change of worry. The closer he drew to his destination, the more he thought of Olivier; and he began to feel an anxiety, without any reason for it.
+
+As he was about to arrive, he looked out through the window to see if, on the station platform, there was the dear familiar face... No one. He got off, still looking around him. Once or twice he had the illusion... No, that was not "him." He went to the agreed-upon hotel. Olivier was not there. Christophe had no reason to be surprised: how could Olivier have arrived before him?... But from that moment on, the anguish of waiting began.
+
+It was morning. Christophe went up to his room. He came back down. He had breakfast. He wandered the streets. He affected an air of ease; he looked at the lake, at the shop windows; he joked with the girl at the restaurant, he leafed through illustrated newspapers... He was interested in nothing. The day dragged on, slow and heavy. Around seven in the evening, Christophe, not knowing what else to do, had dined earlier than usual and without appetite, then went back up to his room, asking that the moment his expected friend arrived, he be brought up to him. He sat down at his table, his back to the door. He had nothing to occupy himself with, no luggage, no book; only a newspaper he had just bought; he forced himself to read it; his attention was elsewhere: he was listening for the sound of footsteps in the corridor. All his senses were overwrought from the exhaustion of a day's waiting and a sleepless night.
+
+Abruptly, he heard the door open. Some indefinable feeling kept him from turning around at first. He felt a hand rest on his shoulder. Then he turned and saw Olivier, who was smiling. He felt no surprise, and said:
+
+--- Ah! There you are at last!
+
+The mirage dissolved.
+
+Christophe leapt to his feet, throwing back the table and his chair, which fell over. His hair stood on end. He stood for a moment, ashen, his teeth chattering.
+
+From that minute on, --- (though he knew nothing, and kept telling himself: "I know nothing") --- he knew everything; he was certain of what was coming.
+
+He could not stay in his room. He went out into the street, he walked for an hour. When he returned, in the hotel vestibule, the porter handed him a letter. *The* letter. He had been sure it would be there. His hand was trembling as he took it. He went back up to his room to read it. He opened it, and saw that Olivier was dead. And he fainted.
+
+The letter was from Manousse. It said that in concealing this misfortune from him the evening before, in order to hasten his departure, they had only been following Olivier's own wish, which was that his friend be saved, --- that it would have served no purpose for Christophe to stay, except to destroy himself as well, --- that he must preserve himself for the memory of his friend, and for his other friends, and for his own glory... etc... etc... Aurélie had added three lines in her large, shaky handwriting, saying that she would take good care of the poor little monsieur...
+
+When Christophe came back to himself, he was seized by a fit of fury. He wanted to kill Manousse. He ran to the station. The hotel vestibule was empty, the streets deserted; in the night, the few late passersby did not notice this wild-eyed, gasping man. He was clamped onto his fixed idea, like a bulldog sinking in its teeth: "Kill Manousse! Kill!..." He wanted to return to Paris. The night express had left an hour before. He would have to wait until the next morning. Impossible to wait. He took the first train heading in the direction of Paris. A train that stopped at every station. Alone in the car, Christophe cried out:
+
+--- It isn't true! It isn't true!
+
+At the second station past the French border, the train stopped altogether; it was going no farther. Christophe, trembling with rage, got off, asking about another train, questioning people, colliding with the indifference of half-asleep railway employees. Whatever he did, he would arrive too late. Too late for Olivier. He would not even manage to find Manousse. He would be arrested first. What to do? What to want? Keep going? Turn back? What was the point? What was the point?... He thought about giving himself up to a gendarme who was passing by. Some obscure instinct of self-preservation held him back and counseled him to return to Switzerland. No train was leaving, in either direction, for two or three hours. Christophe sat down in the waiting room, could not stay there, left the station, took a road at random into the night. He found himself in the middle of deserted countryside --- meadows, broken here and there by clusters of fir trees, an advance guard of a forest. He plunged into it. He had taken barely a few steps when he threw himself to the ground and cried out:
+
+--- Olivier!
+
+He lay down across the road, and sobbed.
+
+A long time later, the distant whistle of a train made him get up. He tried to make his way back to the station. He took the wrong road. He walked all through the night. What did it matter, here or there? Walk so as not to think, walk until you can think no more, until you drop dead. Ah! if only one could be dead!...
+
+At dawn, he found himself in a French village, very far from the border. All night he had been moving away from it. He went into an inn, ate ravenously, set out again, walked on. During the day he collapsed in the middle of a meadow, and stayed there until evening, asleep. When he woke, another night was beginning. His fury had gone. Nothing was left but an atrocious, suffocating grief. He dragged himself to a farmhouse, asked for a piece of bread, a bundle of straw to sleep on. The farmer looked him over, cut him a slice of bread, led him into the stable, and locked him in. Lying in the straw, near the cows with their stale smell, Christophe devoured his bread. Tears streamed down his face; his hunger and his sorrow could not be stilled. That night too, sleep delivered him, for a few hours, from his misery. He awoke the next day at the sound of the door opening. He lay there, motionless, not moving. He no longer wanted to live again. The farmer stopped in front of him and looked at him for a long time; he had in his hand a piece of paper at which he kept glancing. At last the man took a step, and held a newspaper up in front of Christophe's face. His portrait, on the front page.
+
+--- That's me, said Christophe. Turn me in.
+
+--- Get up, said the farmer.
+
+Christophe got up. The man gestured for him to follow. They passed behind the barn, took a path that wound through the fruit trees. When they reached a crossroads, the farmer pointed out a road to Christophe and said:
+
+--- The border is that way.
+
+Christophe set off again, mechanically. He did not know why he was walking. He was so tired, so broken in body and spirit, that he felt like stopping at every step. But he sensed that if he stopped, he would not be able to start again, would not be able to move from wherever he had fallen. He walked all through that day as well. He had not a sou left to buy bread. Besides, he avoided passing through villages. By some strange feeling that defied reason, this man who wanted to die was afraid of being caught; his body was like a hunted animal in flight. His physical wretchedness, the exhaustion, the hunger, an obscure terror rising from his spent being, were for the moment smothering his moral distress. He longed only to find a refuge where he would be permitted to shut himself away with it and consume himself on it.
+
+He crossed the border. In the distance, he saw a city dominated by towers with slender spires and factory chimneys, whose long plumes of smoke, like black rivers, flowed monotonously, all in the same direction, beneath the rain, through the gray air. He was close to collapse. At that moment, he remembered that he knew in this city a doctor from his homeland, a certain Erich Braun, who had written to him the previous year, after one of his successes, to remind him of his existence. However mediocre Braun might be, and however little he had figured in his life, Christophe, by the instinct of a wounded animal, made one last effort to go and collapse on someone who was not entirely a stranger to him.

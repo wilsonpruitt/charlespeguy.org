@@ -77,8 +77,8 @@ These need page numbers put into the English and a read against the French, not 
 | ☐ | XII-8 | Mes maîtres et mes amis | Paul Milliet | 198,138 | 98% | raw scan text: proof first |
 | ☐ | XIII-1 | Voyage d'études en Italie | Paul Milliet | 178,768 | 100% | raw scan text: proof first |
 | ☐ | XIII-3 | La guerre de France | Paul Milliet | 222,495 | 95% | set in paragraphs |
-| ☐ | XIII-5 | Jean-Christophe. Le buisson ardent. 1 | Romain Rolland | 165,522 | 98% | set in paragraphs |
-| ☐ | XIII-6 | Jean-Christophe. Le buisson ardent. 2 | Romain Rolland | 217,419 | 98% | set in paragraphs |
+| ☐ | XIII-5 | Jean-Christophe. Le buisson ardent. 1 | Romain Rolland | 177,651 | 98% | set in paragraphs |
+| ☐ | XIII-6 | Jean-Christophe. Le buisson ardent. 2 | Romain Rolland | 206,035 | 97% | set in paragraphs |
 | ☐ | XIII-8 | Dostoïevski | Andre Suares | 122,339 | 101% | set in paragraphs |
 | ☐ | XIV-1 | De Napoléon | Andre Suares | 35,328 | 99% | set in paragraphs |
 | ☐ | XIV-4 | L'ordination. II — La chute | Julien Benda | 66,648 | 92% | set in paragraphs |
