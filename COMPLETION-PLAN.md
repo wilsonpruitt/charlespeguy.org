@@ -395,4 +395,5 @@ The Boutique des Cahiers, 8 rue de la Sorbonne, as the front door: the green sho
 - [x] **V-10** *Le matin* French restored from the page images of the 1904 cahier (English to redo)
 - [x] **V-9** *L'aube* French restored from the page images of the 1904 cahier (English to redo)
 - [x] **VIII-4, VI-8, V-10 and V-9** English redone from the restored French (Opus 5.6 batch q40, $4.10 measured). 
+- [x] French of VII-7 Péguy *Les suppliants parallèles* corrected against the page images (archive.org `s7cahiersdelaquinz05pg`, scan = page + 509), 2026-12-27 (free): every Greek quotation reset as printed, junk words and stray stops removed, cover, publishing notice (pp. 2–3), section breaks, italics, signature and page numbers 2–103 restored. Printed oddities kept ("tu nous a fourni", "il n'auraient"). The English still needs its page numbers.
 - [x] All 17 *Jean-Christophe* cahiers now carry the cahier's own text, checked against page images, in French and English (2026-12-27). Known gaps: IX-13 pp. 118–119 were never photographed (collected-edition text there, marked); VIII-4's last printing page is missing from the scan.
