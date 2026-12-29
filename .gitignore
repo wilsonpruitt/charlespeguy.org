@@ -30,3 +30,7 @@ audit-screens/
 scripts/__pycache__/
 .playwright-mcp/
 raw/
+
+# The Boutique, brought in from its own repository by `npm run shop`
+public/boutique/app/
+src/generated/

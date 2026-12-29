@@ -8,6 +8,7 @@
     "build": "astro build && npm run index",
     "preview": "astro preview",
     "astro": "astro",
+    "shop": "node scripts/shop.mjs",
     "index": "node scripts/search-index.mjs"
   },
   "dependencies": {

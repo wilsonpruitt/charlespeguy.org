@@ -32,7 +32,10 @@ Started 2026-12-26 from Wilson's note that day. **A proposal: nothing here is ap
 3. The writer's page and the timeline.
 4. The early pieces, *Clio* and *Véronique*, once the questions below are settled.
 5. Péguy's own indexes linked, then the wider index of people.
-6. The shelf as front door, when all 229 are ready for it; social-preview image with it.
+6. The shelf as front door, when all 229 are ready for it; social-preview image with it. **Built 2026-12-29 (on this computer; not deployed).** `/` and `/fr/` are the Boutique; each cahier is at `/boutique/xi-12` (`#p45` for a page, `/fr/boutique/…` in French); the old front page is `/introduction` and `/fr/presentation`; the plain text pages keep their addresses and link to the shop and back.
+   - The shop is its own repository, `~/charlespeguy-boutique` (GPL-3.0). **`npm run shop` brings it in** (to `public/boutique/app` and `src/generated`, neither in git): run it before `npm run build` or a deploy, and again after any change to a text (after rebuilding the Boutique, see its `NOTES.md`).
+   - `node scripts/og-image.cjs <node_modules with playwright-core>` redraws `public/og.png`.
+   - Before launch: the Boutique's repository made public (Wilson's OK), and the link to it put in its About note.
 
 ## Open questions
 - **Full text or extract?** The early pieces and *Véronique* are Wroot Press books, and the early-pieces book says "all rights reserved". House rule: one translation, one home.

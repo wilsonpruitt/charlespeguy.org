@@ -6,6 +6,7 @@ const enToFrSegment: Record<string, string> = {
   authors: 'auteurs',
   works: 'oeuvres',
   search: 'recherche',
+  introduction: 'presentation',
   cahiers: 'cahiers', // same word both languages
 };
 
@@ -46,6 +47,13 @@ export function toEn(path: string): string {
 export function navUrl(section: 'cahiers' | 'authors' | 'works' | 'about' | 'search', isFr: boolean): string {
   if (!isFr) return `/${section}`;
   return `/fr/${enToFrSegment[section]}`;
+}
+
+/** One cahier in the Boutique: s11-c12 → /boutique/xi-12, at a page if one is given. */
+export function shopUrl(cahierSlug: string, chromeIsFr: boolean, page?: string): string {
+  const [, s, c] = /^s(\d+)-c(\d+)$/.exec(cahierSlug)!;
+  const roman = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii', 'xiii', 'xiv', 'xv'][Number(s) - 1];
+  return `${chromeIsFr ? '/fr' : ''}/boutique/${roman}-${Number(c)}${page ? `#p${page}` : ''}`;
 }
 
 /** Build a piece URL with the right chrome prefix. */

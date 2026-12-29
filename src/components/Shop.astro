@@ -1,0 +1,79 @@
+---
+// The Boutique: the shopfront and the shelves (/, /fr/) or one cahier in it (/boutique/xi-12). Its page comes from the
+// Boutique's own repository (npm run shop); here it gets the site's addresses, languages and links.
+import fs from 'node:fs';
+import shelf from '../generated/shop.json';
+import LangRedirect from './LangRedirect.astro';
+import Social from './Social.astro';
+
+const { lang, cahier = null } = Astro.props as { lang: 'en' | 'fr'; cahier?: string | null };
+const fr = lang === 'fr';
+const home = fr ? '/fr' : '';
+const page = fs.readFileSync('src/generated/shop.html', 'utf8');
+const body = page.slice(page.indexOf('<!--/front-->'));
+const rest = body.slice(body.indexOf('<canvas'), body.indexOf('<script type="module"'));
+const front = page.slice(page.indexOf('<!--front-->') + 12, page.indexOf('<!--/front-->')).replaceAll('href="assets/', 'href="/boutique/app/assets/');
+if (!rest.includes('id="series"') || !front.includes('<svg')) throw new Error('src/generated/shop.html is not as expected: npm run shop');
+
+const c = cahier ? shelf.find((x) => x.id === cahier)! : null;
+const date = c?.date && fr ? c.date.replace(/^1 /, '1er ').replace(/[A-Z]\w+/, (m) => ({ January: 'janvier', February: 'février', March: 'mars', April: 'avril', May: 'mai', June: 'juin', July: 'juillet', August: 'août', September: 'septembre', October: 'octobre', November: 'novembre', December: 'décembre' })[m] ?? m) : c?.date;
+const title = c ? `${c.title} (${c.no}) — Boutique des Cahiers` : 'Boutique des Cahiers — Charles Péguy';
+const description = c
+  ? fr ? `${c.author}, ${c.title}. Cahiers de la Quinzaine, ${c.no}${date ? `, ${date}` : ''}. Le cahier entier à feuilleter, en français et en anglais.`
+       : `${c.author}, ${c.title}${c.en && c.en !== c.title ? ` (${c.en})` : ''}. Cahiers de la Quinzaine, ${c.no}${date ? `, ${date}` : ''}. The whole cahier to page through, in French and English.`
+  : fr ? 'Poussez la porte du 8, rue de la Sorbonne : les 229 Cahiers de la Quinzaine de Charles Péguy, 1900–1914, à feuilleter en français et en anglais.'
+       : 'Step into 8, rue de la Sorbonne: all 229 of Charles Péguy\'s Cahiers de la Quinzaine, 1900–1914, to page through in French and English.';
+---
+<!doctype html>
+<html lang={lang} data-shop data-cahier={cahier || undefined}>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={new URL(cahier ? `${home}/boutique/${cahier}` : `${home}/`, Astro.site).href} />
+<link rel="alternate" hreflang="en" href={new URL(cahier ? `/boutique/${cahier}` : '/', Astro.site).href} />
+<link rel="alternate" hreflang="fr" href={new URL(cahier ? `/fr/boutique/${cahier}` : '/fr/', Astro.site).href} />
+<Social title={title} description={description} lang={lang} />
+<LangRedirect />
+<link rel="preload" href="/boutique/app/fonts/folio-serif.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/boutique/app/css/app.css" />
+<link rel="stylesheet" href="/boutique/app/css/cahiers.css" />
+<script is:inline type="importmap" set:html={'{ "imports": { "three": "/boutique/app/vendor/three/three.module.min.js" } }'} />
+<script is:inline defer src="/_vercel/insights/script.js"></script>
+</head>
+<body data-theme="color" data-mode="shelf">
+{c ? (
+<div id="front" class="straight">
+  <h1>{c.title}</h1>
+  <p>{c.author} · <em>Cahiers de la Quinzaine</em>, {c.no}{date && ` · ${date}`}</p>
+  <p>{fr ? 'On sort le cahier du rayon…' : 'Taking the cahier from its shelf…'}</p>
+  <p><a href={`${home}/cahiers/${c.pieces[0].split('--')[0]}`}>{fr ? 'Le lire en texte seul' : 'Read it as plain text'}</a></p>
+</div>
+) : (
+<Fragment>
+<div id="front" class="site">
+  <h1 class="unseen">Boutique des Cahiers</h1>
+  <p class="unseen">{description}</p>
+  <Fragment set:html={front} />
+  <button type="button" id="enter">{fr ? 'Entrez' : <Fragment><b>Entrez</b> <i>Come in</i></Fragment>}</button>
+  <nav id="ways" aria-label={fr ? 'Sans la boutique' : 'Without the shop'}>
+    <a href={`${home}/cahiers`}>{fr ? 'Liste' : 'List'}</a>
+    <a href={fr ? '/fr/recherche' : '/search'}>{fr ? 'Recherche' : 'Search'}</a>
+    <a href={fr ? '/fr/presentation' : '/introduction'}>{fr ? 'Présentation' : 'Introduction'}</a>
+    <a href={fr ? '/' : '/fr/'} hreflang={fr ? 'en' : 'fr'} lang={fr ? 'en' : 'fr'} data-set-lang={fr ? 'en' : 'fr'}>{fr ? 'English' : 'Français'}</a>
+  </nav>
+</div>
+<script is:inline>
+  document.addEventListener('click', (e) => {
+    const t = e.target.closest('[data-set-lang]');
+    if (t) try { localStorage.setItem('peguy-lang', t.dataset.setLang); } catch (e) {}
+  });
+</script>
+</Fragment>
+)}
+<Fragment set:html={rest} />
+<script is:inline type="module" src="/boutique/app/js/front.js"></script>
+<script is:inline type="module" src="/boutique/app/js/main.js"></script>
+</body>
+</html>

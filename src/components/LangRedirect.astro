@@ -1,0 +1,27 @@
+---
+// The page in the visitor's language: their choice if they made one, else the browser's. Runs before anything shows.
+---
+<script is:inline>
+  (function () {
+    try {
+      var path = window.location.pathname;
+      var isFr = path === '/fr' || path === '/fr/' || path.indexOf('/fr/') === 0;
+      // Same page in the other language, keeping the page number and any search words in the address.
+      var names = { about: 'a-propos', authors: 'auteurs', works: 'oeuvres', search: 'recherche', introduction: 'presentation' };
+      var other = function (p, toFr) {
+        var parts = (toFr ? p : p.replace(/^\/fr/, '')).split('/');
+        for (var en in names) {
+          if (toFr && parts[1] === en) { parts[1] = names[en]; break; }
+          if (!toFr && parts[1] === names[en]) { parts[1] = en; break; }
+        }
+        return (toFr ? '/fr' : '') + (parts.join('/') || '/') + window.location.search + window.location.hash;
+      };
+      var saved = localStorage.getItem('peguy-lang');
+      var want = saved || ((navigator.language || navigator.userLanguage || '').toLowerCase().indexOf('fr') === 0 ? 'fr' : '');
+      if (want === 'fr' && !isFr) window.location.replace(other(path, true));
+      else if (want === 'en' && isFr) window.location.replace(other(path, false));
+    } catch (e) {
+      // no localStorage (private browsing): stay on this page
+    }
+  })();
+</script>

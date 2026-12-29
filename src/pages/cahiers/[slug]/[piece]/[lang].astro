@@ -1,6 +1,7 @@
 ---
 import { getCollection, getEntry, render } from 'astro:content';
 import Base from '../../../../layouts/Base.astro';
+import { shopUrl } from '../../../../lib/paths';
 
 export async function getStaticPaths() {
   const pieces = await getCollection('pieces');
@@ -21,6 +22,7 @@ const isFr = d.lang === 'fr';
 const cahier = await getEntry(d.cahier);
 const author = await getEntry(d.author);
 const { Content } = await render(piece);
+const firstPage = /\[p\. (\d+|[IVXLC]+)\]/.exec(piece.body ?? '')?.[1];
 
 // Find sibling pieces in same cahier for prev/next-within-cahier nav.
 const cahierPieces = cahier?.data.pieces ?? [];
@@ -77,6 +79,7 @@ const otherLangLabel = isFr ? 'Read in English' : 'Lire en français';
           <a href={`/cahiers/${d.cahier.id}/${d.pieceSlug}/${otherLang}`}>{otherLangLabel} →</a>
         </p>
       )}
+      <p class="piece-lang-switch"><a href={shopUrl(d.cahier.id, false, firstPage)}>Open the cahier in the shop →</a></p>
       {d.readerNote && <p class="piece-reader-note">{d.readerNote}</p>}
     </header>
 

@@ -12,12 +12,14 @@ const altLabel = isFr ? 'EN' : 'FR';
 const homeUrl = isFr ? '/fr/' : '/';
 const nav = isFr
   ? [
+      { href: '/fr/', label: 'Boutique' },
       { href: navUrl('cahiers', true), label: 'Cahiers' },
       { href: navUrl('authors', true), label: 'Auteurs' },
       { href: navUrl('search', true), label: 'Recherche' },
       { href: navUrl('about', true), label: 'À propos' },
     ]
   : [
+      { href: '/', label: 'The shop' },
       { href: navUrl('cahiers', false), label: 'Cahiers' },
       { href: navUrl('authors', false), label: 'Authors' },
       { href: navUrl('search', false), label: 'Search' },

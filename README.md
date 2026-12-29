@@ -26,3 +26,7 @@ Astro 5 (static site generation), TypeScript, content collections for cahiers / 
 **Live plan: `COMPLETION-PLAN.md` (v2, 2026-08-24); session entry point: `CLAUDE.md`.**
 
 Initial scaffold 2026-05-24. Content migrated from the old `charlespeguy.com` repo (now archived off-disk; see `CLAUDE.md`).
+
+## The Boutique
+
+The 3D shop at `/` comes from its own repository. Before a build: `npm run shop` (see `SITE-PLAN.md`, order 6).

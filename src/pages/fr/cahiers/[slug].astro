@@ -1,7 +1,7 @@
 ---
 import { getCollection, getEntry } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
-import { cahierUrl, pieceUrl, authorUrl, workUrl } from '../../../lib/paths';
+import { cahierUrl, pieceUrl, authorUrl, workUrl, shopUrl } from '../../../lib/paths';
 
 export async function getStaticPaths() {
   const cahiers = await getCollection('cahiers');
@@ -57,6 +57,7 @@ const validWorks = works.filter(Boolean);
         {d.bonATirer && <span class="cahier-date"> · {d.bonATirer}</span>}
       </p>
       <h1 class="cahier-title-fr">{d.titleFr}</h1>
+      <p class="cahier-shop"><a href={shopUrl(d.slug, true)}>Le feuilleter dans la Boutique →</a></p>
     </header>
 
     {validWorks.length > 0 && (

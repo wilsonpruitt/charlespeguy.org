@@ -2,6 +2,8 @@
 import '../styles/global.css';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import LangRedirect from '../components/LangRedirect.astro';
+import Social from '../components/Social.astro';
 
 interface Props {
   title: string;
@@ -20,54 +22,14 @@ const { title, description, lang = 'en' } = Astro.props;
     <meta name="generator" content={Astro.generator} />
     <title>{title} — charlespeguy.org</title>
     {description && <meta name="description" content={description} />}
+    <Social title={title} description={description} lang={lang} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
       rel="stylesheet"
     />
-    <script is:inline>
-      // Auto-detect language on first visit; respect saved preference thereafter.
-      // Runs early (before render) so French visitors don't briefly see English chrome.
-      (function () {
-        try {
-          var path = window.location.pathname;
-          var isFr = path === '/fr' || path === '/fr/' || path.indexOf('/fr/') === 0;
-          // Same page in the other language, keeping the page number and any search words in the address.
-          var names = { about: 'a-propos', authors: 'auteurs', works: 'oeuvres', search: 'recherche' };
-          var other = function (p, toFr) {
-            var parts = (toFr ? p : p.replace(/^\/fr/, '')).split('/');
-            for (var en in names) {
-              if (toFr && parts[1] === en) { parts[1] = names[en]; break; }
-              if (!toFr && parts[1] === names[en]) { parts[1] = en; break; }
-            }
-            return (toFr ? '/fr' : '') + (parts.join('/') || '/') + window.location.search + window.location.hash;
-          };
-          var saved = localStorage.getItem('peguy-lang');
-          if (saved) {
-            // Honor user's saved choice
-            if (saved === 'fr' && !isFr) {
-              window.location.replace(other(path, true));
-              return;
-            }
-            if (saved === 'en' && isFr) {
-              window.location.replace(other(path, false));
-              return;
-            }
-          } else {
-            // First visit — sniff browser language
-            var browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
-            var wantsFr = browserLang.indexOf('fr') === 0;
-            if (wantsFr && !isFr) {
-              window.location.replace(other(path, true));
-              return;
-            }
-          }
-        } catch (e) {
-          // localStorage unavailable / private browsing — fall through, no redirect
-        }
-      })();
-    </script>
+    <LangRedirect />
     <!-- Vercel Web Analytics -->
     <script defer src="/_vercel/insights/script.js"></script>
   </head>

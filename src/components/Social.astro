@@ -1,0 +1,22 @@
+---
+// The card a link to this page shows elsewhere. The picture is our drawing of the shopfront (public/og.png).
+const { title, description, lang = 'en' } = Astro.props as { title: string; description?: string; lang?: 'en' | 'fr' };
+const url = new URL(Astro.url.pathname.replace(/(.)\/$/, '$1'), Astro.site).href;
+const text = description || (lang === 'fr'
+  ? 'Les 229 Cahiers de la Quinzaine de Charles Péguy, 1900–1914, en français et en anglais.'
+  : 'All 229 of Charles Péguy\'s Cahiers de la Quinzaine, 1900–1914, in French and English.');
+const alt = lang === 'fr'
+  ? 'La devanture verte de la Boutique des Cahiers, 8, rue de la Sorbonne, avec des cahiers en vitrine (dessin)'
+  : 'A drawing of the green shopfront of the Boutique des Cahiers, 8, rue de la Sorbonne, with cahiers in the window';
+---
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="charlespeguy.org" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={text} />
+<meta property="og:url" content={url} />
+<meta property="og:locale" content={lang === 'fr' ? 'fr_FR' : 'en_US'} />
+<meta property="og:image" content={new URL('/og.png', Astro.site).href} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={alt} />
+<meta name="twitter:card" content="summary_large_image" />

@@ -1,0 +1,6 @@
+---
+import Shop from '../../components/Shop.astro';
+import shelf from '../../generated/shop.json';
+export const getStaticPaths = () => shelf.map((c) => ({ params: { cahier: c.id } }));
+---
+<Shop lang="en" cahier={Astro.params.cahier} />
