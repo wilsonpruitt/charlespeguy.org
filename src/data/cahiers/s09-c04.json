@@ -7,6 +7,13 @@
   "sourceUrl": "https://archive.org/stream/s9cahiersdelaquinz04pg#page/n4/mode/1up",
   "pieces": [
     {
+      "slug": "note-du-gerant",
+      "titleFr": "Note du gérant",
+      "titleEn": "Note from the Manager",
+      "author": "charles-peguy",
+      "isAvertissement": false
+    },
+    {
       "slug": "le-rouet-d-ivoire",
       "titleFr": "Le rouet d'ivoire",
       "titleEn": "The Ivory Spinning Wheel",
