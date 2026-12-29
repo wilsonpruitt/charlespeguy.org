@@ -1848,7 +1848,7 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^1]:	“Objections disappear.”
 
-[^2]:	Charles Péguy, _Notre Jeunesse_, in the 12th Cahier of the 11th Series. (40-41): “Today, as never before, every statement that is made, every article in a magazine or newspaper, every book, every notebook that is written about the Dreyfus affair has in it, carries in it some unknown virus, some kind of virus that is working on us tirelessly. We cannot touch a word of it that is not harmful and sacred. We suffer only too much from it, sometimes, in the calipers, on Thursdays. But it is the very mark and sign of value, of proper price, the sign of election.”
+[^2]:	Charles Péguy, _Notre Jeunesse_, _Cahiers de la quinzaine_ 11.12, 55-56: “Today as never before every remark that is made, every article in a review or newspaper; every book, every cahier that is written on the Dreyfus affair has in it, carries in it one knows not what virus, what point of virus that works in us indefatigably. One cannot touch a word of it that is not noxious and sacred. We suffer from it only too much, sometimes, at the cahiers, on Thursdays. But it is the very mark and the sign of the value, of the price of its own, the sign of election.”
 
 [^3]:	Daniel Halévy, in a letter to Péguy on July 21, 1910.
 
@@ -1862,17 +1862,17 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^8]:	A village near Orléans where Péguy spent some summers growing up. 
 
-[^9]:	A village near Orléans where Péguy’’s father was born.
+[^9]:	A village near Orléans where Péguy’s father was born.
 
 [^10]:	A village near Orléans where Péguy’s grandfather was born. 
 
 [^11]:	Boy and Mardié are two other villages near Orléans and Péguy’s childhood.
 
-[^12]:	A famous faculty member of the College de France.
+[^12]:	A famous faculty member of the Collège de France.
 
 [^13]:	This comes from the first verse of a Victor Hugo poem that the author will get to shortly. 
 
-[^14]:	A neologism of Péguy’s from the latin _ardescere_.
+[^14]:	A neologism of Péguy’s from the Latin _ardescere_.
 
 [^15]:	This alludes to a fable of La Fontaine, _Fables_, XI, VII
 
@@ -1886,9 +1886,9 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^20]:	In French: rompu, tondu, moulu, tortu.
 
-[^21]:	Robert Burac notes a connection here between this and Victor Boudon’s memory in _Mon lieutenant Charles Péguy_ (Albin Michel, 1964), about how Péguy takes great pleasure in practicing bayonette charges in the purest style of 1870. Cf. III:1539-1540.
+[^21]:	Robert Burac notes a connection here between this and Victor Boudon’s memory in _Mon lieutenant Charles Péguy_ (Albin Michel, 1964), about how Péguy takes great pleasure in practicing bayonet charges in the purest style of 1870. Cf. III:1539-1540.
 
-[^22]:	Eviradnus is an early medieval figure in Victor Hugo’s poem collection LA LÉGENDE DES SIÈCLES. “Eviradnus was growing old apace,
+[^22]:	Eviradnus is an early medieval figure in Victor Hugo’s poem collection _La Légende des siècles_. “Eviradnus was growing old apace,
 	     The weight of years had left its hoary trace,
 	     But still of knights the most renowned was he,
 	     Model of bravery and purity.
@@ -1906,11 +1906,11 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^28]:	Daniel Halévy had written an article in _Le Temps_ (17 February 1903) on Edgar Quinet (1803-1875), who was a writer and historian, and Péguy had asked him to write another piece on Quinet for the _Cahiers._ Quinet’s first publication was in 1823 titled _Les tablettes du juif errant_ or _The Tablets of the Wandering Jew_.
 
-[^29]:	Daniel Halévy, “Les Enfants à la montaigne” in _Payes libres_ n. 239, 29 July, 1905, p. 94.
+[^29]:	Daniel Halévy, “Les Enfants à la montagne” in _Pages libres_ n. 239, 29 July, 1905, p. 94.
 
 [^30]:	A historic region on the Allier river, between Orleans and Clermont-Ferrand.
 
-[^31]:	A small village in central France north of Vichy. It is the birthplace of Péguy grandmother.
+[^31]:	A small village in central France north of Vichy. It is the birthplace of Péguy’s grandmother.
 
 [^32]:	A village in Central France slightly larger and a little to the north of Gennetine. 
 
@@ -1942,7 +1942,7 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^46]:	A diplomatic alliance with Russia had been ratified in 1893.
 
-[^47]:	Jagad Jit Singh (1872-1949) of Kapurthala. The two h’s refers to the different ways of spelling Maharajah. Singh came in Paris in 1900. 
+[^47]:	Jagad Jit Singh (1872-1949) of Kapurthala. The two h’s refer to the different ways of spelling Maharajah. Singh came to Paris in 1900. 
 
 [^48]:	A beach community in Brittany.
 
@@ -1953,27 +1953,27 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^50]:	Daniel Halévy’s future history on the years 1997-2001.
 
-[^51]:	Bons à tire, a print making term for when an artist or write gives final clearance for their work to be printed. 
+[^51]:	Bons à tirer, a printmaking term for when an artist or writer gives final clearance for their work to be printed. 
 
 [^52]:	A genre of narrative French poetry from the Middle Ages. 
 
 [^53]:	A width of fabric.
 
-[^54]:	Charles Péguy, _Dialogue de l’histoire et de l’âme charnelle._ in _Oeuvres_ 3:594-783.
+[^54]:	Charles Péguy, _Dialogue de l’histoire et de l’âme charnelle_, in _Oeuvres_ 3:594-783.
 
 [^55]:	Henri Poincaré, the mathematician, lived close to Péguy.
 
-[^56]:	A poetry collection of Victor Hugo, first published in 1853 after his exile from France following Napoleon III rise to power. It largely consists of critiques of Napoleon III and the 2nd Empire.
+[^56]:	A poetry collection of Victor Hugo, first published in 1853 after his exile from France following Napoleon III’s rise to power. It largely consists of critiques of Napoleon III and the 2nd Empire.
 
 [^57]:	A reference to the commune of 1870.
 
-[^58]:	A street between the Sorbonne and the Luxembourg Gardens in the 5th Arrondisement.
+[^58]:	A street between the Sorbonne and the Luxembourg Gardens in the 5th Arrondissement.
 
 [^59]:	A hero of the French Revolution who was born in Palaiseau. 
 
-[^60]:	Victor Hugo, _Les Chants duu crépiscule_, III, “Hymne.” A brief note on the poetry translation throughout this volume. Most of the verse cited will be translated fairly literally. When Péguy later begins analyzing rhyme schemes, I will try to include the endings to give context for the rhymes. The same is true when we get to Racine and Corneille. The English language has been impoverished because of the limited translations of all the major works cited in _Victor-Marie, Comte Hugo_.
+[^60]:	Victor Hugo, _Les Chants du crépuscule_, III, “Hymne.” A brief note on the poetry translation throughout this volume. Most of the verse cited will be translated fairly literally. When Péguy later begins analyzing rhyme schemes, I will try to include the endings to give context for the rhymes. The same is true when we get to Racine and Corneille. The English language has been impoverished because of the limited translations of all the major works cited in _Victor-Marie, Comte Hugo_.
 
-[^61]:	“Que ce fût un ou une hymne.” Péguy is here questioning the hymn was masculine or feminine. A masculine hymn is an ancient poem. A feminine hymn is a liturgical song for changing.
+[^61]:	“Que ce fût un ou une hymne.” Péguy is here questioning whether hymn was masculine or feminine. A masculine hymn is an ancient poem. A feminine hymn is a liturgical song for chanting.
 
 [^62]:	Hugo, _Les Châtiments_, V, XIII, “L’Expiation”, II et I.
 
@@ -1983,7 +1983,7 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^65]:	A costly victory of Napoleon I northeast of Vienna in 1809 against the fifth coalition.
 
-[^66]:	Victor Hugo, “Août 1970—Sedan”, _L’Année terrible_.
+[^66]:	Victor Hugo, “Août 1870—Sedan”, _L’Année terrible_.
 
 [^67]:	_Les Châtiments_, V, V, v. 1 - 11.
 
@@ -1993,7 +1993,7 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^70]:	A couplet from the “Song of the Fool” that is an epigraph in Hugo’s _Odes et ballades_ (Ballades 10).
 
-[^71]:	_Les Chants du crépiscule_, “Prélude”, v. 53-56.
+[^71]:	_Les Chants du crépuscule_, “Prélude”, v. 53-56.
 
 [^72]:	Hugo, _Les Chants du crépuscule_, “Napoléon II” v. 55 - 91.
 
@@ -2009,7 +2009,7 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^78]:	Joachim du Bellay, “A Winnower of Wheat, to the Winds”, in _Lyrics of the French Renaissance_, trans. by Norman R. Shapiro (New Haven: Yale UP, 2002), 235-7.
 
-[^79]:	The editor of the 1867 edition of du Bellay which Péguy used was Charles Marty-Leveaux.
+[^79]:	The editor of the 1867 edition of du Bellay which Péguy used was Charles Marty-Laveaux.
 
 [^80]:	Didot was the first font used for _Cahiers de la quinzaine_. The typeset was from the foundry of Allainguillaume. Péguy also quotes the du Bellay poem in the original orthography here, which I will put in this note.
 
@@ -2038,7 +2038,7 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 [^81]:	Victor Hugo, “Tristesse d’Olympio”, v. 69 à 72.
 
 [^82]:	_O combien d'actions, combien d'exploits célèbres   
-	Sont demeurés sans gloire au milieu des ténèbres._ Corneille, Le Cid, acte IV, cs. II, v. 1301 et 1302
+	Sont demeurés sans gloire au milieu des ténèbres._ Corneille, Le Cid, acte IV, sc. II, v. 1301 et 1302
 
 [^83]:	Racine, _Andromaque_, acte I, sc. I, v. 4 et 5. 
 
@@ -2068,7 +2068,7 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^96]:	Corneille, _Horace_, acte IV, sc. v, v. 1311 et 1312.
 
-[^97]:	Le foudre describes the lightening Zeus would throw in Greek mythology, as opposed to natural lightning. 
+[^97]:	Le foudre describes the lightning Zeus would throw in Greek mythology, as opposed to natural lightning. 
 
 [^98]:	Corneille, _Le Cid_, acte I, sc. iv, v. 247 et 248.
 
@@ -2076,67 +2076,67 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^100]:	Corneille, _Le Cid_, acte II, sc. I v. 395 et 396.
 
-[^101]:	COrneille, _Horace_, Act IV, sc. v, v. 1315 & 1316.
+[^101]:	Corneille, _Horace_, Act IV, sc. v, v. 1315 & 1316.
 
-[^102]:	Corneille, _Polyeuchte_, Act II, sc. I, v. 391 & 392.
+[^102]:	Corneille, _Polyeucte_, Act II, sc. I, v. 391 & 392.
 
-[^103]:	Corneille, _Polyeuchte_, Act II, sc. II, v. 469 & 470.
+[^103]:	Corneille, _Polyeucte_, Act II, sc. II, v. 469 & 470.
 
-[^104]:	Corneille, _Polyeuchte_, Act III, sc. III, v. 945 & 946.
+[^104]:	Corneille, _Polyeucte_, Act III, sc. III, v. 945 & 946.
 
-[^105]:	Corneille, _Polyeuchte_, ACt I, sc. III, v. 181 et 182.
+[^105]:	Corneille, _Polyeucte_, Act I, sc. III, v. 181 et 182.
 
-[^106]:	Corneille, _Polyeuchte_, Act II, sc. ii, v. 545 et 546.
+[^106]:	Corneille, _Polyeucte_, Act II, sc. ii, v. 545 et 546.
 
-[^107]:	Corneille, _Polyeuchte_, Act II, sc. vi, v. 641 et 642.
+[^107]:	Corneille, _Polyeucte_, Act II, sc. vi, v. 641 et 642.
 
-[^108]:	Corneille, _Polyeuchte_, Act II, sc. ii, v. 513 et 514.
+[^108]:	Corneille, _Polyeucte_, Act II, sc. ii, v. 513 et 514.
 
 [^109]:	Corneille, _Horace_, Act IV, sc. viii, v. 1401 & 1402.
 
-[^110]:	Corneille, _Polyeuchte_, Act I, sc. I, v. 87 & 88.
+[^110]:	Corneille, _Polyeucte_, Act I, sc. I, v. 87 & 88.
 
-[^111]:	Corneille, _Polyeuchte_, Act II, sc. II, v. 467 & 468.
+[^111]:	Corneille, _Polyeucte_, Act II, sc. II, v. 467 & 468.
 
-[^112]:	Corneille, _Polyeuchte_, Act II, sc. II, v. 559 & 560.
+[^112]:	Corneille, _Polyeucte_, Act II, sc. II, v. 559 & 560.
 
-[^113]:	Corneille, _Polyeuchte_, Act IV, sc. v, v. 1345 & 1346.
+[^113]:	Corneille, _Polyeucte_, Act IV, sc. v, v. 1345 & 1346.
 
-[^114]:	Corneille, _Polyeuchte_, Act IV, sc. III, v. 1229 & 1230.
+[^114]:	Corneille, _Polyeucte_, Act IV, sc. III, v. 1229 & 1230.
 
 [^115]:	Corneille, _Horace_, Act II, sc. III, v. 441 & 442.
 
 [^116]:	Corneille, _Horace_, Act II, sc. III, v. 425 & 426.
 
-[^117]:	Corneille, _Polyeuchte_, Act IV, sc. I, v. 1089 à 1092.
+[^117]:	Corneille, _Polyeucte_, Act IV, sc. I, v. 1089 à 1092.
 
-[^118]:	Corneille, _Polyeuchte_, Act V, sc. II, v. 1555 et 1556.
+[^118]:	Corneille, _Polyeucte_, Act V, sc. II, v. 1555 et 1556.
 
-[^119]:	Corneille, _Polyeuchte_, Act V, sc. v., v. 1733 et 1734.
+[^119]:	Corneille, _Polyeucte_, Act V, sc. v., v. 1733 et 1734.
 
-[^120]:	Corneille, _Polyeuchte_, Act IV, sc. II, v. 1107 et 1108.
+[^120]:	Corneille, _Polyeucte_, Act IV, sc. II, v. 1107 et 1108.
 
-[^121]:	Corneille, _Polyeuchte_, Act V, sc. III, v. 1649 et 1650.
+[^121]:	Corneille, _Polyeucte_, Act V, sc. III, v. 1649 et 1650.
 
-[^122]:	Corneille, _Polyeuchte_, Act II, sc. vi, v. 683 et 684.
+[^122]:	Corneille, _Polyeucte_, Act II, sc. vi, v. 683 et 684.
 
-[^123]:	Corneille, _Polyeuchte_, Act IV, sc. III, v. 1213 et 1214.
+[^123]:	Corneille, _Polyeucte_, Act IV, sc. III, v. 1213 et 1214.
 
-[^124]:	See Hugo, _Feuilles d’auomne_, “Mon père vieux soldat, ma mère vendénne.”
+[^124]:	See Hugo, _Feuilles d’automne_, “Mon père vieux soldat, ma mère vendéenne.”
 
-[^125]:	The French playwright and novelest, Henri Ghéon.
+[^125]:	The French playwright and novelist, Henri Ghéon.
 
 [^126]:	French theater director and actor, Jacques Copeau, who founded Théâtre du Vieux-Colombier.
 
 [^127]:	Jean Croué was a childhood friend of Péguy’s who was also an actor at the Comédie-Française and a subscriber of the _Cahiers._
 
-[^128]:	This is how Péguy referred to different editions of the _Cahiers_..
+[^128]:	This is how Péguy referred to different editions of the _Cahiers_.
 
 [^129]:	The July Column built in the center of the place de la Bastille to remember the July Revolution of 1830.
 
 [^130]:	Victor Hugo, “The Temple”, _La Légende des siècles_.
 
-[^131]:	Maxime Vuillaume was a French engineer an participant in the 1871 Commune who survived and wrote famously about the commune and his life before and after.
+[^131]:	Maxime Vuillaume was a French engineer and participant in the 1871 Commune who survived and wrote famously about the commune and his life before and after.
 
 [^132]:	Hugo, _Odes et ballades_, “À la colonne de la place Vendôme.”
 
@@ -2154,11 +2154,11 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^139]:	Robert Burac points out how in the first edition of _La Légende des siècles_, there is a capital D at this point. Burac posits that Péguy confused this verse (40) with verse 84.
 
-[^140]:	Matthew 1:1-18. I used the 1899 Douay-Reims, while the original prints the Vulgate.
+[^140]:	Matthew 1:1-18. I used the 1899 Douay-Rheims in this edition, while the original prints the Vulgate in Latin.
 
 [^141]:	Luke 3:23-38.
 
-[^142]:	Corneille, _Polyeuchte_, 5.2.1529.
+[^142]:	Corneille, _Polyeucte_, 5.2.1529.
 
 [^143]:	John 7:42.
 
@@ -2166,7 +2166,7 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^145]:	Hugo, _Odes et ballades_, IV, III, “Moïse sur le Nil”, v. I.
 
-[^146]:	Hugo, _Les Chants du crépiscule_, V, “Napoléon II”, I, v. 23.
+[^146]:	Hugo, _Les Chants du crépuscule_, V, “Napoléon II”, I, v. 23.
 
 [^147]:	Hugo, _Les Feuilles d’automne_, XXXV, “Soleils couchants”, v.1.
 
@@ -2180,9 +2180,9 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^152]:	Victor Hugo wrote a play titled, _Le roi s’amuse_ (The King is Having Fun), in 1832 when he was 28. Verdi later turned this play into the famous opera, _Rigoletto_, in 1851.
 
-[^153]:	Aeschylus, _Agamemnon_, 908-949,
+[^153]:	Aeschylus, _Agamemnon_, v. 908-949.
 
-[^154]:	Sophocles, _Antigone_, 158-161.
+[^154]:	Sophocles, _Antigone_, v. 158-161.
 
 [^155]:	Corneille, _Le Cid_, Act I, sc. IV, v. 245.
 
@@ -2198,9 +2198,9 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^161]:	A figure in Hugo’s collection of poems, _Les Rayons et les Ombres._
 
-[^162]:	François Fénelon (1651-1715) was a Catholic Archbishop and writer famous for _The Adventures of Telecemachus_ and the religious work, _Christian Perfection_.
+[^162]:	François Fénelon (1651-1715) was a Catholic Archbishop and writer famous for _The Adventures of Telemachus_ and the religious work, _Christian Perfection_.
 
-[^163]:	The epigraph to Hugo’s poem, _Bièvre_, is attributed to Fenelon
+[^163]:	The epigraph to Hugo’s poem, _Bièvre_, is attributed to Fénelon.
 
 [^164]:	Sully Prudhomme, _Les Épreuves_, “Un songe”, v. 10.
 
@@ -2226,19 +2226,19 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^175]:	Racine, _Bérénice_, Act IV, sc. v, v. 1043, 1044, 1062, 1103, 1147, 1154.
 
-[^176]:	Corneille, _Polyeuchte_, Act IV, sc. III, v. 1252 -1279.
+[^176]:	Corneille, _Polyeucte_, Act IV, sc. III, v. 1252 -1279.
 
-[^177]:	Corneille, _Polyeuchte_, Act IV, sc. III, v. 1201 & 1202.
+[^177]:	Corneille, _Polyeucte_, Act IV, sc. III, v. 1201 & 1202.
 
 [^178]:	The Second Preface of Bajazet, _Oeuvres de Jean Racine_, 2:491-493. The Latin is from Tacitus, _Annals_, 1.47: “Greater reverence from afar.”
 
 [^179]:	Hugo, _L’Année terrible_, “Juin”, xi, v. 34.
 
-[^180]:	Charles Lucas de Pesloüan was an engineer, friend, and publisher of Péguy who chose not to publish an edition of _Polyeuchte_ in 1908.
+[^180]:	Charles Lucas de Pesloüan was an engineer, friend, and publisher of Péguy who chose not to publish an edition of _Polyeucte_ in 1908.
 
 [^181]:	Corneille, _Le Cid_, Act IV, sc. III, v. 1279 & 1280.
 
-[^182]:	Corneille, _Polyeuchte_, Act IV, sc. iii, v. 1176.
+[^182]:	Corneille, _Polyeucte_, Act IV, sc. iii, v. 1176.
 
 [^183]:	_The Procurator of Judea_ was a book by Anatole France.
 
@@ -2270,9 +2270,9 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^197]:	just like
 
-[^198]:	Julien Benda commented of Péguy, “You bore me, Péguy, I want to write against you a notebook, and I will call it: _Critique de maison pure_[Critique of a Pure Home]… in Jerôme and Jean Thauraud, _Notre cher Péguy_, Plon-Nourrit, 1926, 2:28-29.
+[^198]:	Julien Benda commented of Péguy, “You bore me, Péguy, I want to write against you a notebook, and I will call it: _Critique de maison pure_ [Critique of a Pure Home]…” in Jérôme and Jean Tharaud, _Notre cher Péguy_, Plon-Nourrit, 1926, 2:28-29.
 
-[^199]:	Alexandre Millerand was a French politician who was a member of the cabinet of the cabinet of Pierre Waldeck-Rousseau at the turn of the century, and who was later President of France from 1920-1924. He had been an independent socialist in his youth but moved rightward later.
+[^199]:	Alexandre Millerand was a French politician who was a member of the cabinet of Pierre Waldeck-Rousseau at the turn of the century, and who was later President of France from 1920-1924. He had been an independent socialist in his youth but moved rightward later.
 
 [^200]:	Alfred Fouillée, _Histoire de la philosophie_, (1891), 411.
 
@@ -2282,35 +2282,35 @@ JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 5073
 
 [^203]:	General Law.
 
-[^204]:	“Therefore, either a rational being cannot conceive his subjective practical principles, that is, his maxims, as being at the same time universal laws, or he must suppose that their mere form, by which they are fitted for universal legislation, is alone what makes them practical laws.” Immanuel Kant, _Critique of Practical Reason_ 1.1.1.3, trans. by T.K. Abbott(New York: Prometheus Books, 1996), 41.
+[^204]:	“Therefore, either a rational being cannot conceive his subjective practical principles, that is, his maxims, as being at the same time universal laws, or he must suppose that their mere form, by which they are fitted for universal legislation, is alone what makes them practical laws.” Immanuel Kant, _Critique of Practical Reason_ 1.1.1.3, trans. by T.K. Abbott (New York: Prometheus Books, 1996), 41.
 
-[^205]:	Section française de l’Internationale ouvrière, or the French Section of the Workers’ International 
+[^205]:	Section française de l’Internationale ouvrière, or the French Section of the Workers’ International. 
 
 [^206]:	Émile Daviot was a printer from Suresnes who contributed to the printing of _Jeanne d’Arc_ in 1897, and so had known Péguy politically for a long time.
 
 [^207]:	A conflict between the Roman Republic and Jugurtha of Numidia from 112 to 106 BC in North Africa. 
 
-[^208]:	Paul-Louis Courier was a French hellenist and artillery officer who fought in the Revolutionary wars but left Napoleon’s armies after Wagram and turned against Napolion. 
+[^208]:	Paul-Louis Courier was a French hellenist and artillery officer who fought in the Revolutionary wars but left Napoleon’s armies after Wagram and turned against Napoleon. 
 
 [^209]:	Many of these books come from a letter Péguy received from Ernest Psichari in August of 1910. 
 
-[^210]:	Hugo, _Les Chants du crépiscule_, Napoléon II”
+[^210]:	Hugo, _Les Chants du crépuscule_, “Napoléon II.”
 
 [^211]:	A French military victory over the British, Dutch, and Austrians in 1745.
 
-[^212]:	A French victory by Marshall Villars against the Dutch and Austrians under Prince Eugene of Savoy in 1712.
+[^212]:	A French victory by Marshal Villars against the Dutch and Austrians under Prince Eugene of Savoy in 1712.
 
 [^213]:	An English and Dutch victory, with forces led by the Duke of Marlborough and Prince Eugene of Savoy over the French in 1709.
 
 [^214]:	A fort on the Meuse taken by the French in 1673 and 1794.
 
-[^215]:	“War is the ultimate solution of kings.” Part of this phrase was etched on the canons of Louis XIV during his reign.
+[^215]:	“War is the ultimate solution of kings.” Part of this phrase was etched on the cannons of Louis XIV during his reign.
 
-[^216]:	The Battle of Thermopolae
+[^216]:	The Battle of Thermopylae.
 
 [^217]:	The French conquest of Algeria began around 1830.
 
-[^218]:	in _Cahiers de la quinzaine_ 11.12, 43-44.
+[^218]:	In _Cahiers de la quinzaine_ 11.12, 43-44.
 
 [^219]:	Maurice Barrès, _Adieu à Moréas_, Paris (1910), 10-11.
 
