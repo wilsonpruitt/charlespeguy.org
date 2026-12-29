@@ -4,6 +4,7 @@ Source: eve-parallel.csv (Wilson's English) with eve-drafts.csv laid over it.
 To replace a draft, edit the `english` column of eve-drafts.csv and re-run.
 Frontmatter other than wordCount, and everything before the first stanza, is kept.
 """
+raise SystemExit("Retired 2026-12-29: the .md is now the source (approved lines, page numbers). Running this would undo them.")
 import csv, re, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 def read(name):
