@@ -2,189 +2,190 @@
 cahier: s15-c01
 pieceSlug: ecoute-israel
 lang: en
-title: Ecoute Israël
+title: "Écoute, Israël"
 author: edmond-fleg
 isAvertissement: false
-wordCount: 9696
+translationDate: "2026-12-28"
+translationNotes: "Revised throughout by claude-opus-5-6 from the French read against the page images; complete (printed pp. 5-149, with the closing notice). Fleg's own spellings of the biblical names (Iacob, Iosseph, Iiob, Mitsraïm for Egypt) are kept, without their acute and grave accents. The half-titles, blank pages, table of contents and publisher's lists are left out."
+wordCount: 9997
 ---
 
-## Listen, Israel
+## Hear, O Israel
 
 *Edmond Fleg*
 
-TO THE MEMORY OF MY FATHER
+[p. 5] TO THE MEMORY OF MY FATHER
 
----
+## BOOK ONE
 
-### The Fathers of the World
+## 1. — THE FATHERS OF THE WORLD
 
-#### The Vision of Elohim
+### The Vision of Elohim
 
-When the earth was not yet.  
-And the heavens were not yet.  
-Nor the heavens of heavens, nor the waters above, nor the waters below,
+[p. 19] Then the earth was not.  
+And the heavens were not.  
+Nor the heavens of heavens, nor the waters above, nor the waters below,  
+[p. 20] And the breath of Elohim  
+Had not breathed upon the face of the abyss,  
+And God had not said to the light: "Be!"
 
-And the breath of Elohim  
-Had not yet breathed upon the face of the abyss,  
-And God had not yet said to the light: "Be!"  
-And time was not yet.  
-And place was not yet.  
+And time was not.  
+And place was not.  
 But the Eternal already saw  
 The five scrolls of the Torah,  
 And the Throne of his Greatness,  
 And the Temple of his Splendor  
-Upon the summit of Moriah.  
+Upon the summit of Moriah.
+
 And behold, the Throne and the Temple and the Law  
 Cried out to him: "Lord,  
-That we may be, let the World be!"  
+That we may be, let the World be!"
+
 Then, in the depths of his thought,  
 God saw the earth with the heavens and all their hosts.  
 And in the time of his thought,  
-The waters below divided from the waters above.  
+The waters below were divided from the waters above.  
 And in the place of his thought,  
 The Dry floated upon the face of the floods.  
-And every herb of the field, every tree of branch  
-Bore its fruit, its flower and its verdure.  
+And every herb of the field, every branching tree  
+Bore its fruit, its flower and its green.  
 And the great luminaries  
-Raced across the firmament. And the bright stars  
+Ran through the firmament. And the bright stars  
 Lit their lights.  
-And every fish swam through the pathways of the seas,  
-And every winged creature flew through the trails of the air,  
-And every creeping thing crept through the ways of the earth,  
-And man awoke like another universe,  
-With woman at his side, flesh of his flesh.  
+And every fish swam by the ways of the seas,  
+And every winged thing flew by the paths of the air,  
+And every creeping thing crept by the roads of the earth,  
+[p. 21] And man awoke like another universe,  
+With woman at his side, flesh of his flesh.
+
 Then God dreamed  
 The day of Sabbath,  
-Saying: "It shall be beautiful, the world that shall be."  
+Saying: "It will be beautiful, the world that will be."
+
 But behold, in the depths of his thought,  
 Elohim saw Evil and all its hosts.  
 And in the time of his thought,  
 Havva bit the golden apple.  
 And in the place of his thought,  
 The bitten fruit sowed death.  
-And the Kerub closed the blazing Garden,  
-And the sun dragged itself dark across the firmament.  
-And the blood of Hevel, toward the East,  
+And the Keroub closed the blazing Garden,  
+And the sun dragged darkly through the firmament.  
+And the blood of Hebel, toward the East,  
 Toward the West,  
 Toward the South and toward the North,  
 Cried with a very loud cry.  
-And Tubal-Cain forged swords,  
-And Hanoch carved accursed cities,  
-And the angel hurled itself upon the daughters of the flocks,  
+And Toubal-Caïnn forged swords,  
+And Rhanoc hewed out accursed cities,  
+And the angel rushed upon the daughters of the herds,  
 And man coupled with the animals,  
-And Nimrod hunted God without rest,  
-And Babel rose, defying the Most High,  
+And Nimroud hunted God without rest,  
+And Babel rose, defying the Most High.
+
 And when God dreamed  
 Sodom and Gomorrah,  
 He said to the World, to the Throne, to the Temple, to the Torah:  
-"I am he who is: nothing of you shall be."
+"I am that I am: nothing of you shall be."
 
-But behold, in the depths of his thought,  
-Elohim saw Abram, Itsrac, and Jacob.  
-Without weapon and without armies,  
+[p. 22] But behold, in the depths of his thought,  
+Elohim saw Abram, Itsrac and Iacob.  
+Without weapon and without hosts,  
 From the places of his thought,  
 From the times of his thought,  
-They rose, all three.  
-Then God said: "Let the light be!"
+They were climbing, all three.
 
----
+Then God said: "Let there be light!"
 
-#### The Vision of Abram
+### The Vision of Abram
 
-In the land of Ur Casdim, in the plain of rivers,  
-Abram lay down beside his flock.  
-Now there came in the sky a new star.  
+[p. 25] In the land of Our Casdim, in the plain of the rivers,  
+Abram lay down beside his flock.
+
+Now there came into the sky a new star.  
 And the shepherd said to the star:  
-"Lamb  
+&emsp;&emsp;&emsp;&emsp;"Lamb  
 Of light,  
-Istar -- for whom my father  
+Istar, — for whom my father  
 And my mother,  
-Kissing the earth,  
-Sing prayers --  
-Are you God?"
+[p. 26] Kissing the earth,  
+Sing prayers,  
+Are you God?"  
+&emsp;&emsp;&emsp;&emsp;But the soul of Istar  
+Flew away through the evening.
 
-But the soul of Istar  
-Flew off through the evening.
-
-Now there came in the sky a new crescent.
-
-And the shepherd said to the crescent:
-
-"Kid  
+Now there came into the sky a new crescent.  
+And the shepherd said to the crescent:  
+&emsp;&emsp;&emsp;&emsp;"Kid  
 Dappled  
 With brightness,  
-Sin -- whose virgins sing,  
+Sinn, — whose strength and fruitfulness  
+The virgins go to sing  
 Upon the seven towers of the city,  
-Strength and fecundity --  
-Are you God?"
-
-But the spirit of Sin
-
-Fled over the hill.  
-Now there came in the sky a new sun.
-
-And the shepherd said to the sun:
-
-"Bull without blemish with russet fleece,
-
-Shemesh -- whose name the elders proclaim,  
-When with your horn of rays,  
-You chase the demons  
-From the horizon --  
 Are you God?"  
-But in the golden mangers
+&emsp;&emsp;&emsp;&emsp;But the spirit of Sinn  
+Fled over the hill.
 
+Now there came into the sky a new sun.  
+And the shepherd said to the sun:  
+"Bull without blemish, with the russet fleece,  
+Shemesh, — whose name the old men cry aloud,  
+When with your horn of rays  
+You drive the demons  
+From the horizon,  
+Are you God?"  
+&emsp;&emsp;&emsp;&emsp;But in the golden mangers  
 Shemesh fell dead.
 
-And the shepherd said to the expanse:
-
-"How could he be God, he who passes?
-
-Lamb, kid, bull -- if you come  
+And the shepherd said to space:  
+"How could he be God, he who passes?  
+[p. 27] Lamb, kid, bull, — if you come  
 And come again,  
-It is because a shepherd obscurely  
+It must be that some herdsman, darkly,  
 Leads you to graze in the firmament  
-On the crepuscular flowers,  
-And the lawn of the bright night,  
-And on the meadow of the day the age-old grasses.  
+On the flowers of twilight,  
+And the turf of the clear night,  
+And in the meadow of the day on age-old grasses?
+
 "And this shepherd of the firmament,  
-Is it not he confusedly  
-Who beckons me at moments,  
+Is it not he, dimly,  
+Who beckons to me at moments,  
 That I may lead without malice  
-My soul, as one leads a heifer,  
-Under the crook of justice,  
-To graze gently?"  
+My soul, like a heifer,  
+Under the crook of justice  
+To graze gently?"
+
 And seeing the invisible with his mortal eye,  
 For the first time, beneath the beasts of heaven,  
-A shepherd worshipped the Eternal.  
+A shepherd worshipped the Eternal.
+
 And the Eternal said to the shepherd:  
-"Abram, leave your father  
+&emsp;&emsp;&emsp;&emsp;"Abram, leave your father  
 And your mother,  
-And walking before you without looking at the sky,  
-Carry my light to the world:  
-In you, the God of heaven has come upon the earth."  
+And walking straight ahead without looking at the sky,  
+Bear my light to the world:  
+In you, the God of heaven has come upon the earth."
+
 And the shepherd departed without looking at the sky,  
-And walked along the road where the Eternal walked.
+And walked in the road where the Eternal walked.
 
----
+### The Vision of Itsrac
 
-#### The Vision of Itsrac
-
-He blessed Jacob, his sons and their seed,
-
+[p. 31] Itsrac blessed Iacob, his sons and their seed,  
 Then turned toward the wall, in silence;  
 And weak upon his bed, blind and deaf,  
-Having known for God's sake very heavy sorrows,  
-He waited for death, sated with days.  
+Having known for God very heavy sorrows,  
+He waited for death, sated with days.
+
 Now the Angel of Elohim came at the last hour  
 To touch his temple and his eyelid,  
-And restored for an instant to his primal strength,  
-His soul recovered sound and light.  
-And the wall opened,  
-Full of spirits and cries.  
+[p. 32] And restored for an instant to its first strength,  
+His soul found sound and light again.
+
+And the wall half opened,  
+Full of spirits and of cries.  
 And the dying Father saw all those of his race,  
 Scattered and bruised  
-In time and space.  
+In time and space.
+
 And on the shores of the seas  
 And on the bright rivers,  
 On the mountains and the plains  
@@ -192,1222 +193,1340 @@ And the distant cities,
 And all along the years  
 On the rippling days,  
 And all along the ages  
-On the savage centuries,  
-The Father leaned -- to listen  
-To the lament that rose from his posterity:  
-"Itsrac! Itsrac! Why did you bring us into the world?  
+On the savage centuries  
+The Father leaned, — to listen  
+To the lament that rose from his posterity:
+
+"Itsrac! Itsrac! why did you bring us into the world?  
 We go, without shelter.  
-We have no share in the fertile earth,  
-And on our native soil we are outcasts.  
+We have no share in the fruitful earth,  
+And on our native soil we are outlaws.
+
 "The weak insult us, the coward defies us,  
-The child hisses against us;  
+The child hisses at us;  
 And we have taken on the souls of slaves,  
-By dint of wearing out our knees.  
-"Along the roads we search for brothers;  
+From wearing out our knees.
+
+"Along the roads we seek for brothers;  
 But our hearts in tatters  
-In the endless night have no other lights  
-Than the blazing pyres and the flash of knives.  
+[p. 33] Have no other lights in the endless night  
+Than the flaming pyres and the flash of the knives.
+
 "And we raise to heaven our terrified hands,  
-Without a hand from on high coming to our aid,  
+And no hand from on high comes to our aid,  
 And without living the joys that others have sung,  
-We fall into the grave before we die!"  
-Thus rose the lament, without respite.  
-And the Father groaned in the voice of his dream:  
+We fall into the grave before we die!"
+
+So rose the lament, without respite.  
+And the Father groaned in the voice of his dream:
+
 "You had promised them, Lord, after my death,  
-A land of palms where golden oil flows:  
-Have they already lost it? Do they still seek it?  
-How they must have sinned, to deserve their fate!  
+A land of palms where the golden oil flows.  
+Have they lost it already? Do they seek it still?  
+How they must have sinned, to deserve their lot!
+
 "When on Mount Moriah, a willing victim,  
-Bent under anguish,  
+Bowed under anguish,  
 I offered my throat to my father's knife,  
-By your angel, Elohim, my body was unbound.  
+By your angel, Elohim, my body was unbound.
+
 "But look at my sons! What good is your mercy,  
-If my torment must -- begin again -- after me?"  
+If my torment, after me — must begin again?"
+
 Then God said to the dying man:
 
-"Itsrac, if for your sons your grief demands it,  
-I can, sparing you the trial too great,  
-Choose another flesh to mark my name upon,
+"Itsrac, if your grief asks it for your sons,  
+I can, sparing you too great a trial,  
+Choose another flesh on which to mark my name,  
+And your children shall be what the happy are.
 
-And your children shall be what the fortunate are.  
-"They shall possess a corner of the earth,  
+[p. 34] "They shall possess a corner of the earth,  
 And others shall walk exiled from the sun;  
-They shall feast on wholesome wheat,  
-And others shall suffer fasting without sleep.  
+They shall eat their fill of wholesome wheat,  
+And others shall suffer fasting without sleep.
+
 "They shall not be devoured by the sword,  
 Others shall feed the flame and the iron;  
-They shall have a bright soul, tempered in the fire of pride,  
-Others shall seem vile to the universe.  
-"They shall know nothing of the profound sorrows  
-That could have made them immortal --  
-But others shall make sound throughout the world  
-The Voice of the Eternal!"  
-Thus thundered across the expanse  
+They shall have a clear soul, tempered in the fire of pride,  
+Others shall seem vile to the universe.
+
+"They shall know nothing of the deep sorrows  
+That could have made them immortal, —  
+But others shall make resound through the world  
+The Voice of the Eternal!"
+
+So thundered in the expanse  
 The Word of the mighty God.  
 But showing his sons with his outstretched hand,  
-Itsrac implored in death:  
-"Elohim! Elohim! Do not change their fate!  
-Let them live, if need be, condemned to bondage,  
-Let them wander in sobs through places and ages --  
-But let them praise you, just God, and let them see your face!"  
-And God closed the eyes of the Father of the Suffering,  
-And Jacob laid his bones in the tomb, weeping.
+Itsrac pleaded in death:
 
----
+"Elohim! Elohim! do not change their lot!  
+Let them live, if they must, condemned to bondage,  
+Let them wander in sobs through the places and the ages, —  
+But let them praise you, just God, and let them see your face!"
 
-#### The Vision of Jacob
+And God closed the eyes of the Father of Those Who Suffer,  
+And Iacob laid his bones in the tomb, weeping.
 
-With his asses, his she-asses,  
-His sheep of thick fleece,  
-His goats, his oxen, and his camels  
+### The Vision of Iacob
+
+[p. 37] With his asses, his she-asses,  
+His thick-fleeced sheep,  
+His goats, his oxen and his camels  
 Carrying waterskins on their backs,  
 With his wives, his maidservants,  
-His servants and his children,  
+[p. 38] His servants and his children,  
 Folding and unfolding his tents,  
-Jacob fled before Laban.  
-As he drew near the longed-for plains,  
+Iacob was fleeing before Laban.
+
+As he was about to reach the longed-for plains,  
 A terror rose in his troubled soul;  
 For driving armies against him,  
-The hatred of Esau awaited his arrival.  
-When he had crossed the gorge of the Jabbok,  
-Far from the camp's murmurs dying one by one,  
-He worshipped God, by the dry torrent, in the moonless dark,  
-Bent upon the rock.  
+The hatred of Esau lay in wait for his coming.
+
+When he had crossed the hollow of the Iabboc,  
+Far from the murmurs of the camp that died one by one,  
+He worshipped God, near the dry torrent, in the moonless dark,  
+Bowed upon the rock.
+
 Now as he prayed, a strange form  
-Emerged from the night.  
-And this form was an angel  
+Came out of the night.  
+And that form was an angel,  
 Black, coming upon him.  
-And the angel with the nebulous face,  
+And the angel with the clouded face,  
 In long circuits,  
-Encircled him, in the deceptive shadow,  
-With noiseless steps.  
-Suddenly, the angel seized the man -- breast to breast,  
-Shoulder against shoulder -- crushing his vertebrae,  
+Went round him, in the treacherous dark,  
+With noiseless steps.
+
+Suddenly the angel gripped the man, — breast to breast,  
+Shoulder against shoulder, — crushing his vertebrae  
 With his arms of darkness.  
-But Jacob had taken root in the ground  
-Like an oak of Assur.  
+But Iacob had taken root in the ground  
+Like an oak of Assour.  
 And the man in his turn  
-Seized the angel, in a divine embrace,  
-Shoulder against shoulder, breast to breast --  
-But the angel -- remained standing, like a tower.  
-Thus their mute bodies struggled  
-Until the dawn. Then with a sure arm,  
+Gripped the angel, with a divine grip,  
+[p. 39] Shoulder against shoulder, breast to breast, —  
+But the angel — remained standing, like a tower.
+
+So their mute bodies wrestled  
+Until dawn. Then with a sure arm,  
 The man of light  
-Cast into the dust  
-The dark angel.  
+Threw down into the dust  
+The dark angel.
+
 And the Enemy  
-Departed. And Jacob fell asleep.  
+Went away. And Iacob fell asleep.
+
 And as he slept, he saw a ladder  
 That touched the ground and touched the sky.  
-And on the steps  
+And on the rungs  
 Of gold and brightness,  
 Helmeted angels  
-Ascended by the thousands.  
+Were climbing by the thousands.  
 And on the bar at the summit,  
-The Seraphim, the Kerubim  
+The Seraphim, the Keroubim  
 Sang the glory of Elohim.  
-And when those who ascended  
-Reached  
-The halfway point,  
-He who was clad in black,  
-Whom Jacob had defeated,  
+And when those who were climbing  
+Came  
+Halfway to the top,  
+The one clad in black  
+Whom Iacob had beaten  
 Struck them with his fist.  
-And beneath the steps  
+And beneath the rungs  
 Of gold and brightness,  
 The helmeted angels  
-Fell by the thousands.  
+[p. 40] Were falling by the thousands.  
 And others like them  
-Climbed the ladder  
-That touched the ground and touched the sky.  
-And Jacob dreamed,  
-Desiring  
-To rise like them;  
-And Jacob trembled,  
-Anxious  
-To fall like them.  
-Then, amid the songs of the Kerubim,  
-The Ophanim, the Seraphim,  
-Descended upon him the voice of Elohim.  
+Were scaling the ladder  
+That touched the ground and touched the sky.
+
+And Iacob dreamed,  
+Longing  
+To climb like them;  
+And Iacob trembled,  
+Fearing  
+To fall like them.
+
+Then, amid the songs of the Keroubim,  
+Of the Ophanim, of the Seraphim,  
+There came down upon him the voice of Elohim.  
 And the Voice said:  
-"You who sleep  
+&emsp;&emsp;&emsp;&emsp;"You who sleep  
 When God visits you,  
 How can it be that your heart hesitates?  
 I know: those who climb are peoples of the strong;  
-And he who from above hurls them down  
-Is named Samael, Archangel of Death.  
-"But did you not vanquish this night Samael,  
-O my son, O Jacob whom I name Israel?  
-And did you not know in your carnal mind  
+And he who hurls them down from on high  
+Is named Samaël, Archangel of Death.  
+But have you not this night vanquished Samaël,  
+O my son, O Iacob whom I name Israel?  
+And have you not known in your spirit of flesh  
 That I am bound to you by an eternal oath?  
-Of his covenant, God keeps remembrance.  
-He does not abandon those of his alliance:  
-Abram had the thought, Itsrac had the suffering --  
-Upon your brow, Jacob, I place the power.  
-"From generation to generation,  
+God keeps the remembrance of his covenant.  
+He does not desert those of his alliance:  
+Abram had the thought, Itsrac had the suffering, —  
+Upon your brow, Iacob, I set the power.
+
+[p. 41] "From generation to generation,  
 You shall nourish the nations;  
 And your children, numerous as the dust,  
 Shall cover the earth;  
 And upon whoever blesses you,  
 Blessing!  
 And upon whoever curses you,  
-A curse!  
-"Therefore, fear not, when my cry calls you,  
-And climb toward your God, conqueror of Samael!"  
-Then Jacob climbed, under the hand of Elohim,  
-Among the peoples -- who fall into the abyss.  
-And upon the golden ladder,  
+Curse!
+
+"So do not fear, when my cry calls you,  
+And climb toward your God, vanquisher of Samaël!"
+
+Then Iacob climbed, under the hand of Elohim,  
+Among the peoples — who fall into the abyss.  
+And upon the ladder of gold,  
 Stronger  
 Than death,  
-Where all made the fall, Israel climbs still.
+Where all took their fall, Israel climbs still.
 
----
+## 2. — THE HOUSE OF BONDAGE
 
-### The House of Slavery
+### The Choice of Amitsi
 
-#### The Choice of Amitsi
-
-"I have unguents, aromatics,  
-I have balm and spikenard;  
+[p. 49] I have ointments and spices,  
+I have balm and nard;  
 I have enamels, I have corals, I have agates,  
-Fabrics of hyacinth and scarlet,  
-Bracelets of amber, necklaces of lapis,  
+Cloths of hyacinth and scarlet,  
+Bracelets of amber, necklaces of lapis  
 And fringed robes and calasiris  
-And cloaks of Sinear.  
-"Joseph, open the coffers! -- let the mistress  
-See the wigs of long tresses,  
-The sandals of bronze with curved tips  
-And the veils of Assur where flowers are embroidered.  
-"Or would she prefer to taste my olives,  
+And cloaks of Sinear.
+
+"Iosseph, open the chests! — let the mistress  
+See the wigs with the long tresses,  
+[p. 50] The bronze sandals with curved points  
+And the veils of Assour embroidered with flowers.
+
+"Or will it please her to taste my olives,  
 My late figs?  
 Or this honey from distant islands?  
-Or this wine of Kati, dark as ebony,  
-Which I sell at six tabnous the full wineskin?"  
-Thus speaks Zimrann,  
+Or this wine of Kâti, dark as ebony,  
+That I sell at six tabnous the full skin?"
+
+So speaks Zimrann,  
 Merchant of Midiann,  
-Come into Mitsraim with his caravan,  
-While, bare-torsoed, Joseph, the Hebrew slave  
-With the face of a child, with brows of blue,  
+Come into Mitsraïm with his caravan,  
+While, bare to the waist, Iosseph, the Hebrew slave  
+With the brow of a child, with blue eyebrows,  
 Brings the fruits and the wines,  
-The cloths of wool and linen,  
-The onyx rings and the gorgets,  
-Upon the rush mat where jackals are painted.  
+The cloths of wool and of linen,  
+The rings of onyx and the gorgets,  
+Onto the rush mat where jackals are painted.
+
 Meanwhile Amitsi, wife of Potiphar,  
-Between two bouquets of pink lotus,  
-Leaning on her bed made of a reclining sphinx,  
-With her eye enlarged by kohl,  
-Cast upon Joseph a strange gaze.  
-And her eyelid half-closed,  
+Between two bouquets of pink lotus  
+Leaning on her bed made of a sphinx at rest,  
+With her eye enlarged by paint,  
+Has cast on Iosseph a strange look.  
+And with her eyelid half closed,  
 Pushing away the sweet myrrhs  
 And the pearls of Ophir that Zimrann offers her,  
-She said to the merchant: "How much, your slave?"
+She says to the merchant: "How much, your slave?"
 
----
+### The Master of Dreams
 
-#### The Master of Dreams
+[p. 53] Pharaoh, the other night, had a bad dream.  
+He sees again on waking  
+The ears of corn, the cows — that haunted his sleep;  
+And his terror of the night lasts on into the day.
 
-Pharaoh, the other night, had a bad dream.  
-He sees again on waking
-
-The sheaves, the cows -- that haunted his sleep;
-
-And his nocturnal terror lingers into the day.
-
-Covered in linen, the murmurers of spells
-
+Clad in linen, the murmurers of spells  
 Surround the throne where his Greatness sits,  
-And their shaven skulls, from which hangs the blue lock,  
-Bow beneath his fist, which holds the double-tailed whip.  
+[p. 54] And their shaven skulls, from which the blue lock hangs,  
+Bow beneath his fist, which holds the double-tailed whip.
+
 One has said:  
-"The dream fell from Nuit the Starry."  
+"The dream has fallen from Nouït the Starry."  
 Another has said:  
-"The dream rose from the breast of Hait the Veiled."  
+"The dream has risen from the breast of veiled Haït."
+
 One has said:  
-"The dream was woven by Nit the Weaver."  
+"The dream was woven by Nît the Weaver."  
 Another has said:  
-"The dream was turned by the Potter Khnumu."  
+"The dream was turned by the Potter Knoumou."
+
 And the fifth has said:  
-"The dream is a poison of Sekhmet the Murderess."  
+"The dream is a poison of Sokhit the Murderess."  
 And the sixth has said:  
-"The dream is a tooth of the Devourer Sobkou."  
-But the Hebrew Joseph looks at the sky  
+"The dream is a tooth of the Devourer Sobkou."
+
+But the Hebrew Iosseph looks at the sky  
 And says:  
 "The dream is a gift of the Eternal."
 
----
+### The Word of Elohim
 
-#### The Word of Elohim
-
-The famine was heavy and weighed upon the earth,  
-And Jacob was alone and his sons were far.  
-Descended to the land of the Great River  
+[p. 57] The famine was heavy and weighed upon the earth,  
+And Iacob was alone and his sons were far away.  
+Gone down to the land of the Great River  
 To beg for bread from the foreign race,  
-They were to return and did not return.  
-The famine was heavy and weighed upon the earth,  
-And Jacob was alone and Jacob was hungry.  
+They were to come back and did not come back.
+
+[p. 58] The famine was heavy and weighed upon the earth,  
+And Iacob was alone and Iacob was hungry.
+
 He said: "King of the World, Elohim!  
-Had you not sworn to your lowly servant  
-An eternal succor,  
-When I poured oil upon the rock of Bethel?  
-"And behold: Joseph is no more!  
-I have wept twenty years,  
+Had you not sworn to your lowly slave  
+An eternal help,  
+When I poured the oil on the rock of Bethel?
+
+"And behold: Iosseph is no more!  
+I have wept twenty years  
 Over his robe stained with blood,  
-His trail sought in vain  
-And his bones vanished!  
+His track sought in vain  
+And his vanished bones!
+
 "Then came the famine:  
 All his brothers  
 Left me,  
-Taking Benjamin.  
+Taking Beniaminn away.  
 They have not seen the eyes of your divine favor,  
-And toward their brows buried beneath the grasses of the earth,  
-My hair shall descend in mourning to Sheol.  
-"King of the World, Adonai! Is this your promise?  
-You have abandoned me in the day of my distress!"  
-Now, as he raised his eyes,  
+And toward their brows buried under the grasses of the ground,  
+My hair shall go down in mourning to Sheol.
+
+"King of the World, Adonaï! is this your promise?  
+You have forsaken me in the day of my distress!"
+
+Now, as he lifted his eyes,  
 He saw in the distance many chariots  
 Raising the dust.  
 And the chariots drew near,  
-Blue, red, and green,  
+Blue, red and green,  
 With the thunder  
-Of their wheels of bronze and bright silver,  
-And their horses capped with upright plumes,  
-All clad in gold and scarlet.  
+[p. 59] Of their wheels of bronze and bright silver,  
+And their horses crested with upright plumes,  
+All clad in gold and scarlet.
+
 And the wheels stopped.  
-And Judah, Simeon, Naphtali, Gad, Reuben, Asher,  
-Dan, Levi, Zebulun, Issachar, Benjamin,  
-Adorned with gorgets and brilliant robes,  
-From atop the royal chariots of Mitsraim,  
+And Ioudah, Simeon, Nephtali, Gad, Rouben, Asher,  
+Dann, Levi, Zabouloun, Issaccar, Beniaminn,  
+Decked with gorgets and dazzling robes,  
+From the height of the royal chariots of Mitsraïm,  
 Leaped  
-Upon the earth,  
-Into the arms of Jacob.  
-And he looked at them, but did not see them.  
-And his sons surrounded him, giving him  
+To the ground,  
+Into the arms of Iacob.
+
+And he looked at them, but did not see them.
+
+And his sons stood round him, giving him  
 Bread of nabeca and bread of wheat,  
-And lily cakes  
-And honey with spices.  
-And he looked at them, but he did not eat.  
+And cakes of lily  
+And honey with spices.
+
+And he looked at them, but he did not eat.
+
 And his sons showed him  
-Violet fabrics,  
+Violet cloths,  
 Rings, seals,  
-Necklaces of sardoine  
-And chalcedony.  
-And he looked at them, but he did not touch them.  
-And his sons said to him: "It is Pharaoh  
+Necklaces of sard  
+And chalcedony.
+
+And he looked at them, but he did not touch them.
+
+[p. 60] And his sons said to him: "It is Pharaoh  
 Who sends you these harvests  
 Of wheat and barley,  
 These dates, these figs, these loaves  
-And these ankle rings and these gorgets  
-And these robes of byssus and of linen!  
-"He calls you! He gives as a portion  
-To your family,  
-With the waters of the River and the grass of the pastures,  
-His land of Goshen and all its grazing lands!"  
-And he looked at them, but did not answer.  
-And his sons cried out to him:  
-"Adonai has saved him, the one you mourned,  
+And these rings for the ankle and these rings for the throat  
+And these robes of byssus and of linen!
+
+"He calls you! He gives for a portion  
+To your kindred,  
+With the waters of the River and the grass of the meadows,  
+His land of Goshen and all its pastures!"
+
+And he looked at them, but did not answer.
+
+And his sons cried to him:  
+"Adonaï has saved him, the one you mourned,  
 Your son born of Rachel, the brother among our brothers.  
-He wears upon his brow the crown of vipers,  
+He wears on his brow the crown of vipers,  
 The flail in his hand:  
-Greater than Pharaoh upon the foreign earth,  
-Joseph governs a people and feeds it with bread!"  
-Then Jacob, prostrating himself, kissed the ground  
+Greater than Pharaoh over the foreign land,  
+Iosseph governs a people and feeds it with bread!"
+
+Then Iacob, bowing down, kissed the ground  
 And said: "You are an Elohim  
 Faithful to his word,  
-Adonai! Since you have restored to me Joseph and Benjamin,  
-My hair shall descend in joy to Sheol!"
+Adonaï! Since you have given me back Iosseph and Beniaminn,  
+My hair shall go down in joy to Sheol!"
 
----
+### The Glory of Iacob
 
-#### The Glory of Jacob
+[p. 63] In the land of the sphinxes and the obelisks,  
+Beside the River with its red silt,  
+Under the mimosas and the tamarisks,  
+They journeyed on, the Servants of Pharaoh.
 
-In the land of sphinxes and obelisks,
-
-Following the River with its red silt,
-
-Beneath the mimosas and the tamarisks,
-
-They marched, the Servants of Pharaoh.
-
-To the voice of the Mourning Women
-
-Along the dusty roads,
-
-Clasped in the loincloth or in leopard skin,
-
-Helmeted with plumes, yellow with paint,
-
-Preceded by shepherds in shrouds,
-
+To the voice of the Mourning Women  
+Along the dusty roads,  
+[p. 64] Wrapped in the loincloth or in the leopard's skin,  
+Helmeted with plumes, yellow with paint,  
+Preceded by shepherds in shrouds,  
 They followed twelve Hebrews who carried a coffin.
 
-And the fisherman, casting his net,
+And the fisherman, casting his net,  
+And the reaper, holding his sickle,  
+And the herdsman, watching his flock,  
+Said:  
+&emsp;&emsp;&emsp;&emsp;"Who is he, this Mighty One being led to his rest?  
+The Elders of the Provinces,  
+The Keepers of the Treasures,  
+The scribes, the warriors, the sorcerers and the princes  
+Weary their bare feet to escort his death.
 
-And the reaper, holding his sickle,
+"And yet his friends have come without offerings:  
+No pure wheat,  
+No pure meat,  
+Not one nekeb in flower, not one azure necklace!
 
-And the herdsman, watching his flock,
-
-Said:
-
-"Who is this Mighty One being led to rest?
-
-The Elders of the Provinces,
-
-The Keepers of the Treasures,
-
-The scribes, the warriors, the sorcerers and the princes
-
-Wear out their bare feet to escort his death.
-
-"And yet his friends have come without offerings:
-
-No pure wheat,
-
-No pure meat,
-
-Not one nekeb in bloom, not one blue necklace!
-
-"And the gods too are absent from the procession!
-
-In the dwellings of Anubis,
-
-How shall he cross the waters of enchantment,
-
-Without Nephthys and without Thoth with the ibis head
-
+"And the gods too are missing from the procession!  
+In the dwellings of Anoubis,  
+How shall he cross the waters of the spells,  
+Without Nephtis and without Thôt with the head of an ibis  
 And without the bark of Osiris?
 
-"Let us pity, pity this dead man in both worlds:
+"Let us pity, pity this dead man in the one world and the other:  
+He will have no guide in the deep darkness,  
+He will have no bread to eat in the tomb!"
 
-He shall have no guide in the deep darkness,
+[p. 65] But the Mourning Women cried, their palms to the sky:  
+"Praise, praise Iacob: he has seen the Eternal!"
 
-He shall have no bread to eat in the tomb!"
-
-But the Mourning Women cried, palms to the sky:  
-"Praise, praise Jacob: he has seen the Eternal!"  
 The twelve Sons, carrying the Father,  
-And the shepherds in their shrouds  
-And the Mighty Ones of the Sun King,  
-Following the River's long circuits,  
+And the shepherds in their winding-sheets  
+And the Mighty Ones of the Solar King,  
+Following the River in its long circuits,  
 Crossing the Sands without cisterns,  
-Marching days, marching nights,  
-Came through Hebron to Machpelah,  
-By the terebinth where already rested  
-In the Double Cavern --  
-The bones of Abram and of Sarah,  
-The bones of Itsrac and of Rebecca  
-And of Leah.  
-And the twelve Sons, bent upon the earth,  
-With trembling hand opened the bier,  
-In order to worship the face of the Father,  
-Before it entered the final shades.  
-And the Mourning Women cried, palms to the sky:  
-"Weep, weep for Jacob who is called Israel,  
+Walking for days, walking for nights,  
+Came by way of Hebron as far as Macphela,  
+Near the terebinth where there already rested  
+In the Double Cave —  
+The bones of Abram and of Sara,  
+The bones of Itsrac and of Ribca  
+And of Lia.  
+And the twelve Sons, bent down to the earth,  
+With their trembling hands opened the bier,  
+To worship the face of the Father  
+Before it entered the last shadows.
+
+And the Mourning Women cried, their palms to the sky:
+
+"Weep, weep for Iacob whom men name Israel,  
 But tell his glory!  
-The bank of the Jabbok, the rock of Bethel,  
-Preserve his memory;  
-"He was just in his days and steadfast in his labors,  
-From Canaan to Mitsraim --  
-Gentler than the sheep of his flocks,  
-Stronger than the Angel of Elohim.  
-"And his children shall be more numerous than the sand  
+The bank of the Iabboc, the rock of Bethel  
+Preserve his memory;
+
+"He was just in his days and firm in his labors,  
+From Kenaann to Mitsraïm, —  
+Gentler than the ewe of his flocks,  
+Stronger than the Angel of Elohim.
+
+[p. 66] "And his children shall be more numerous than the sand  
 And more imperishable,  
 For all that he obtained came to him from the Eternal,  
-And all that he willed was willed by Heaven!"  
-Now, as they were about to cover the face,  
-In order to lower it into the dark spaces,  
-Esau, the brother of Jacob, the hunter of Seir,  
+And all that he willed was willed by Heaven!"
+
+Now, as they were about to cover the face again,  
+To lower it into the mournful spaces,  
+Esau, the brother of Iacob, the hunter of Seïr,  
 Bristling with hair, belted with leather,  
-Leaped upon the terrace  
+Bounded onto the terrace  
 And cried:  
-"Naphtali, Dan, Gad, Asher,  
+&emsp;&emsp;&emsp;&emsp;"Nephtali, Dann, Gad, Asher,  
 If he was dear to you,  
 Weep for his flesh!  
-Benjamin, Zebulun, Issachar,  
-If he was blameless,  
+Beniaminn, Zabouloun, Issaccar,  
+If he was without blame,  
 Praise his soul!  
 And you, Levi, you, Simeon,  
-By whom those of Shechem were slaughtered in treachery,  
-You, Reuben, who defiled your father's bed,  
-You, Judah, who defiled your son's bed,  
-And you, Joseph, pure as a lily,  
-Who for seven years pressed out misery  
-To sell to Pharaoh an entire starving people,  
-You are indeed his sons, traffickers of your brothers,  
-Praise him, weep for him, Jacob the Well Beloved!  
-But do not tread upon the funerary cave:  
-Abram, Itsrac, Sarah, Leah, Rebecca  
-Already sleep in the vault of Machpelah --  
-Only one grave lies empty on the right side of my father,  
-Take back your dead: that grave is mine!"  
+By whom those of Sichem were bled in treachery,  
+You, Rouben, who defiled your father's bed,  
+You, Ioudah, who defiled your son's bed,  
+And you, Iosseph, pure as a lily,  
+Who for seven years wrung profit out of misery  
+To sell to Pharaoh a whole starving people,  
+You are truly his sons, traffickers in your brothers,  
+Praise him, weep for him, Iacob the Well Beloved!  
+But do not set foot in the burial cave:  
+Abram, Itsrac, Sarah, Lia, Ribca  
+Already sleep in the vault of Macphela, —  
+[p. 67] Only one grave is empty at my father's right side,  
+Take back your dead: that grave is mine!"
+
 And rolling his red eyes in his terrible face,  
-The vanquished of old, bent over the invincible,  
-Cried out to him -- believing him vanquished by death:  
+The vanquished of long ago, bent over the invincible,  
+Cried to him, — believing him vanquished by death:
+
 "Strong among the strong,  
 Know weakness!  
-You stole my birthright,  
-You stole the blessing  
+You stole from me my birthright,  
+You stole from me the blessing  
 That was to make of my blood a nation  
 Peopling the whole earth,  
-But you shall not steal my place -- in the dust!"  
-Now behold, the hunter of Seir suddenly,  
-Struck by Elohim, ceased to roar:  
-Torn from their sockets, his eyes sprang forth  
-Upon the dead man's two hands, which their blood reddened.  
-And the sword of the Kerubim severed his neck  
-And his sightless skull rolled upon the ground.  
-Then Jacob was lifted by twelve doves.  
-He reopened his eyelid,  
+But you shall not steal my place — in the dust!"
+
+Now behold, suddenly the hunter of Seïr,  
+Touched by Elohim, ceased to roar:  
+Torn from their holes, his eyeballs sprang out  
+Upon the two hands of the dead man, which their blood reddened.  
+And the sword of the Keroubim cut through his neck  
+And his sightless skull rolled on the ground.
+
+Then Iacob was lifted up by twelve doves.  
+He opened his eyelid again,  
 He looked at his brother,  
-And his face -- smiled in the tomb.  
-And the Mourning Women cried, palms to the sky:  
-"Praise, praise Jacob: he has seen the Eternal!"
+And his face — had a smile in the tomb.
 
----
+And the Mourning Women cried, their palms to the sky:  
+"Praise, praise Iacob: he has seen the Eternal!"
 
-#### The Wrath of Mitsraim
+### The Wrath of Mitsraïm
 
-When the palms of Jacob slept in Hebron,  
-When the hair of Joseph, friend of Pharaoh,  
-Floated in the river of fecund silt,  
+[p. 71] When the palms of Iacob slept in Hebron,  
+When the hair of Iosseph friend of Pharaoh  
+Floated in the river of fertilizing silt,  
 When the blessings  
 Of Abraham and of Elohim  
-Had blessed the fields of Mitsraim,  
-Upon the Throne of the Sun sat a new chief  
-Who had known neither Jacob nor Joseph.  
+Had blessed the fields of Mitsraïm,  
+[p. 72] On the Throne of the Sun there sat a new chief  
+Who had known neither Iacob nor Iosseph.
+
 And the Poor said to the new Pharaoh:  
-"Eye of Ptah, benevolent sovereign of the Two Lands,  
+"Eye of Phtah, beneficent sovereign of the Two Lands,  
 Whom the weak implore, in whom the humble hope,  
 Hear our anger!  
-The most beautiful day  
+The fairest day  
 Is a burden to us,  
 And our misery  
 Curses the light:  
 Why do these Hebrews of foreign race  
-Have the fat of the meadows and the fat of the flocks?"  
-And the Warriors said to the adolescent chief:  
-"Smotherer of the Feeble, Crusher of the Mighty,  
-Dazzling Haroeris,  
+Have the fat of the meadows and the fat of the flocks?"
+
+And the Warriors said to the youthful chief:  
+"Smotherer of the Puny, Crusher of the Mighty,  
+Dazzling Haroëris  
 For whom we wield the axe and the mace  
-And the arrow and the lance and the outstretched sling,  
-We bring you fearlessly the heart of our blood.  
+And the arrow and the lance and the drawn sling,  
+We bring you without fear the heart of our blood.  
 But these Hebrews  
 Of despicable race  
 Are friends of the Fevered  
-And of the Sand Runners:  
-Watch their wicked paths,  
-Or your soldiers, delivered by their loathsome fists,  
-Shall rot with their bones the whiteness of the desert!"  
-And the Priests said to the Man Without Equal:  
-"Lord of the Hawk and the vermilion Vulture,  
-Great God, whose soul flows through the veins of the sun,  
-We worship you, painted green like Amenti,  
+And of the Runners of the Sands:  
+Watch their crooked ways,  
+Or your soldiers, betrayed by their hateful fists,  
+Will rot with their bones the whiteness of the desert!"
+
+And the Priests said to the Man without Equal:  
+"Lord of the Hawk and of the scarlet Vulture,  
+Great god, whose soul flows in the veins of the sun,  
+[p. 73] We worship you, painted green like Amennti,  
 We worship you, painted blue like Anhouri,  
-We worship you, painted red like Onnoufri --  
+We worship you, painted red like Onnoufrî, —  
 But these Hebrews blaspheme your Ancestors;  
-At the Rites of the tombs, none sees them appear;  
-They exalt the Name of Elohim as sole Master  
-And say in prayer: 'Pharaoh is not God!'"  
-And Pharaoh pondered: "What shall be done with the Hebrews?"
+At the Rites of the tombs, no one sees them appear;  
+They exalt the Name of Elohim as their only Master  
+And say in their prayers: 'Pharaoh is not God!'"
 
----
+And Pharaoh pondered: "What is to be done with the Hebrews?"
 
-#### The River of Sobs
+### The River of Sobs
 
-At the bed of the River beneath the moon, between the flat banks,  
-The Serpent Apopi crawls, spotted with islets.  
+[p. 77] In the bed of the River under the moon, between the flat banks,  
+The Serpent Apôpi crawls, spotted with islets.  
 The women of Goshen, along the flat banks,  
-Prostrate themselves upon the water  
-And raise sobs.  
+Bow down upon the water  
+[p. 78] And utter sobs.
+
 "Our sons! Our little ones! Our little ones, Elohim!  
-What had they done? What had they done to those of Mitsraim?  
+What had they done? What had they done to those of Mitsraïm?  
 Our sons! Our little ones, Elohim! Elohim!"
 
-At the bed of the River, beneath the night, between the flat shores,  
-He devours, Apopi, the Serpent of the islets.  
+In the bed of the River, under the night, between the flat shores,  
+He devours, Apôpi, the Serpent of the islets.  
 The mothers of Goshen, along the flat shores,  
-Search, search in the water --  
-And raise sobs.
+Search, search in the water —  
+And utter sobs.
 
----
+## 3. — THE LAND OF PROMISE
 
-### The Land of Promise
+### The Pshennt
 
-#### The Pshennt
+[p. 85] Pharaoh, Sovereign of the Soil of the Gods,  
+Had sworn by the mummy of his forefathers:
 
-The Sovereign of the Soil of the Gods  
-Had sworn by the mummy of his ancestors:  
-"Whoever shall chain the Leprosy of chalk-white complexion  
+"Whoever shall chain the Leprosy with the chalk complexion  
 That possesses my daughter and devours her skin,  
-My soul shall give him  
-My very good Land  
-From Nekhabet to Buto,  
+My soul gives him  
+[p. 86] My very good Land  
+From Nekhâbit as far as Boutô,  
 And the jade scepter and the double crown  
-Of the Pshennt, where the Lotus intertwines with the Reed!"  
-To chain the Leprosy of snow-white complexion,  
+Of the Pshennt, where the Lotus entwines with the Reed!"
+
+To chain the Leprosy with the snow complexion,  
 The murmurers of spells,  
 Mixing oil with blood and gall with wine,  
 Grinding eagles' eyes and dogs' teeth,  
 Throwing kisses and striking with the fist,  
 Had conjured,  
 Had tortured  
-The god Thoth with his ibis beak  
-And the jackal Anubis,  
-Satis the great archer, Ankhukit the clasper,  
-And all the slashers,  
-All the tearers,  
-And the star Bonu  
-And the sun Horu  
-And the moon Haouyou.  
+The god Thôt with the ibis beak  
+And the jackal Anoubis,  
+Sâtit the great archer, Anhoukit the clasper,  
+And all the slicing goddesses,  
+All the rending goddesses,  
+And the star Bonou  
+And the sun Horou  
+And the moon Haouiou.
+
 But those of the bright gulf and those of the dark gulf  
 Had not granted their murmurs;  
-And from the heel to the skull,  
-The Leprosy of chalk-white complexion  
-Possessed Bithia and devoured her skin.  
-Now the princess, one day, in the River, swimming,  
-Sought to flee the Leprosy of silver hue;  
-But when to the water's edge  
-She had returned,  
-The Leprosy of chalk-white complexion  
-Had not disappeared.  
-And Bithia returned with her two attendants,  
+And from the heel to the brain,  
+The Leprosy with the chalk complexion  
+Possessed Bithia and devoured her skin.
+
+Now the princess, one day, swimming in the River,  
+Tried to flee the Leprosy with the silver complexion;  
+But when to the edge of the water  
+She had come back,  
+[p. 87] The Leprosy with the chalk complexion  
+Had not vanished.  
+And Bithia was going home with her two attendants,  
 Along the slow banks,  
-Bearing, beneath her brilliant robe,  
-The weight of her heavy heart and her bleeding flesh.  
+Bearing, beneath her dazzling robe,  
+The weight of her heavy heart and of her bleeding flesh.
+
 And behold, all at once, among the reeds,  
 Floating on the water,  
 A cradle.  
-She said: "Rofri! Tohir!  
+She said: "Rofri! Tohïr!  
 Go down to the water,  
 Take the cradle!"  
 But the attendants answered:  
-"Let us not go! It is surely a child of the Hebrews,  
-Wretched.  
-Pharaoh, son of Ammon, condemns them to die."  
+"Let us not go! It must be a child of the unhappy  
+Hebrews.  
+Pharaoh, son of Ammon, condemns them to die."
+
 They were speaking: Bithia saw the ground open  
-And swallow them.  
+And swallow them up.
+
 Then she came among the reeds;  
-And her hands reached toward the light thing;  
-But in the distance the current  
-Pushed the cradle. And Bithia despaired of saving it from the waters,  
-When by the will of an alien force,  
-Her arms stretched out.  
+And her hands reached out toward the light thing;  
+But far off the current  
+Was driving the cradle,  
+And Bithia despaired of saving it from the waters,  
+When by the will of a strange force,  
+Her arms grew longer.
+
 And from the blue River, which she saw turn red,  
-Millions of infant hands emerged;  
-And children, by the millions, surged from the red waters,  
+Millions of childish hands came forth;  
+[p. 88] And children, by the millions, sprang up from the red waters,  
 Then on the bank, grew tall,  
-Then on the bank, fled.  
+Then on the bank, fled away.
+
 And when, among the reeds,  
 She had saved from the waters  
 The cradle,  
 She felt,  
 Leaving the folds  
-Of her brilliant robe  
+Of her dazzling robe  
 And of her bleeding flesh,  
 Dying along the slow banks,  
-The Leprosy of chalk-white complexion.  
-Now that day, in the granite court,  
-Upon his throne of bronze fitted,  
-Pharaoh received the tribute of wool,  
+The Leprosy with the chalk complexion.
+
+Now on that day, in the granite court,  
+On his throne adorned with bronze,  
+Pharaoh was receiving the tribute of wool,  
 Of palm, of ebony,  
 Of distant turquoises,  
-Of incense and spikenard, of ivory and gold.  
+Of incense and of nard, of ivory and of gold.  
 Bearing their treasures on their backs,  
 The vanquished of the South and the vanquished of the North,  
-Those of Punt and those of Kush the humbled,  
-Those of Kati, those of Avaris the fortified,  
-And those of Mitani and those of Lotanu,  
-Before the Haroeris with sturdy knees  
-Set down the best of their lands,  
+Those of Poînit and those of humbled Koush,  
+Those of Kâti, those of fortified Avaris  
+And those of Mitâni and those of Lotânou,  
+Before the Haroëris with the sturdy knees  
+Were laying down the best of their lands,  
 Sniffing the dust.  
 And all around him, clad in leopard skins,  
 The princes of the White Wall and of the Black Cow  
-And the sorcerers of the nine-times-holy cities  
-Of the Oleander and the Terebinth,  
-Worshipped, upon the brow of the Master with eagle eyes,  
-The Pshennt, where the Lotus intertwines with the Reed.  
+[p. 89] And the sorcerers of the nine times holy cities  
+Of the Oleander and of the Terebinth,  
+Were worshipping, on the brow of the Master with the eyes of a bird,  
+The Pshennt, where the Lotus entwines with the Reed.
+
 And behold, suddenly, between the sphinxes of yellow alabaster  
 Ranged face to face at the threshold of the pylon,  
-A maiden appeared. Two wings of a hawk  
-Bound with bandages  
-Held her hair braided in cords;  
+A maiden appeared. Two sparrow-hawk's wings  
+Bound with fillets  
+Held back her hair, braided into cords;  
 Her necklace  
-Composed of amulets  
-Irised her bare breast with violet stones,  
-And the veils cast over her slender form  
-Brightened the sun-lit glow  
-Of her whole body, sculpted like a statuette;  
+Made of amulets  
+Lit her bare breast with the iris of violet stones,  
+And the veils thrown over her slender form  
+Quickened the sunlit brightness  
+Of her whole body, carved like a statuette;  
 And her feet  
-Advanced in silent step;  
-And her arms perfumed by the fire of censers  
-Bore a child with a proud profile.  
-Before Pharaoh,  
-Having lowered her brow,  
+Came forward with a silent step;  
+And her arms, perfumed at the fire of the censers,  
+Bore a child with a proud profile.
+
+Before Pharaoh  
+Having bowed her brow,  
 She said: "O Sovereign of the Double Land,  
 Beloved of Phre, favorite  
-Of Khepri, you whose eye smiles upon me alone,  
+Of Khopri, you whose eye smiles on me alone,  
 I know why your heart is troubled  
 And has not recognized  
-Your daughter Bithia, beneath my guileless veil.  
-I myself am astonished, King of the Embalmed,  
-And my soul seeks itself in my transformed body.  
-"Now, son of Ammon, remember your promise:  
-Here is found, floating on the water,  
+Your daughter Bithia, beneath my artless veil.  
+I wonder at it myself, King of the Embalmed,  
+And my soul seeks itself in my body transformed.  
+[p. 90] Now, son of Ammon, recall your promise:  
+Here he is found, floating on the water  
 In a cradle,  
 He who ends my distress.  
 Grant that he possess, in the days of your old age,  
 With your Double Land and all its riches,  
-Your Pshennt, where the Lotus intertwines with the Reed."  
+Your Pshennt, where the Lotus entwines with the Reed."
+
 And when she had spoken, Pharaoh, smiling,  
-Sought to place the Pshennt upon the child's brow;  
-But the child, taking it in his hands of light,  
-Made it roll in the dust.  
-Then those of Punt and those of Kush the humbled,  
-Those of Kati, those of Avaris the fortified,  
-And those of Mitani and those of Lotanu  
-Fell to their knees.  
-And beneath their leopard skins,  
+Wished to set the Pshennt upon the child's brow;  
+But the child, taking it with his hands of light,  
+Sent it rolling in the dust.
+
+Then those of Poînit and those of humbled Koush,  
+Those of Kâti, those of fortified Avaris  
+And those of Mitâni and those of Lotânou  
+Fell to their knees.
+
+And under their leopard skins,  
 The princes of the White Wall and of the Black Cow,  
-And the sorcerers of the nine-times-holy cities  
-Of the Oleander and the Terebinth --  
-Trembled.  
-And Bithia wondered:  
+And the sorcerers of the nine times holy cities  
+Of the Oleander and of the Terebinth —  
+Trembled.
+
+And Bithia asked herself:  
 "To what empire  
-Aspires  
+Does he aspire,  
 The child saved from the waters,  
 Whose gentle hand  
 Pushes away  
-The Pshennt, where the Lotus intertwines with the Reed?"
+The Pshennt, where the Lotus entwines with the Reed?"
 
----
+### Moses and Bithia
 
-#### Moses and Bithia
-
-The bark Mazit, on the river of heaven,  
-Leads toward the west the red Eye of the sun.  
+[p. 93] The bark Mâzit, on the river of heaven,  
+Bears toward the west the red Eye of the sun.  
 Queen Bithia, from the high terrace,  
-Watches the rays rowing through space,  
-And Moses, once saved from the waters by her,  
-Dreams at her side, without a glance at the sky.  
-She says: "How it shines, the sun Horu,  
-Descending to the black meadows of Yalu!  
-What a salute it throws to the pyramids  
-Where its sons, my ancestors, sleep in the damp shade!  
-"And how the River, receiving its body,  
-Weaves for it in the floods golden bandages!  
-"And how the City, with all its obelisks,  
-Stretches arms toward its Disk,  
-And when it is gone, still feels it shining!  
-"O Moses, O my son of singular soul,  
-Why turn away your eyelid?  
-Do you not see the sphinxes, the river and the light?"  
--- "I see Hebrews being struck, with lashes."
+Watches the rays that row through space,  
+[p. 94] And Moses, whom once she saved from the waters,  
+Dreams at her side, without a glance for the sky.
 
-The bark Uzait, on the river of evening,  
-Conducts toward the Zenith  
+She says: "How it shines, the sun Horou  
+Going down to the black meadows of Iâlou!  
+What a greeting it flings to the pyramids  
+Where its sons, my forefathers, sleep in the damp shade!
+
+"And how the River, receiving its body,  
+Weaves for it in the floods fillets of gold!
+
+"And how the City, with all its obelisks,  
+Stretches out arms toward its Disk,  
+And when it is there no more, feels it shining still!
+
+"O Moses, O my son with the singular soul,  
+Why turn away your eyelid?  
+Do you not see the sphinxes, the river and the light?"
+
+— "I see Hebrews being beaten with thongs."
+
+The bark Ouzaït, on the river of evening,  
+Guides toward the Zenith  
 The open Eye of the moon.  
-To watch over its path in the hollow of the dark sky,  
-The lamps of Nuit  
-Light up one by one.  
+To watch over its road in the hollow of the black sky,  
+The lamps of Nouït  
+Light up one by one.
+
 Bithia says: "Listen,  
 It is the night of the gods.  
-Fertilizing the holy water with joyful silt,  
-The divine Drop  
-Is about to fall from the heavens.  
-"Already the virgin with the dark eye,  
+Making the holy water fruitful with joyous silt,  
+[p. 95] The divine Drop  
+Is about to fall from the heavens.
+
+"Already the virgin with darkened eyes,  
 With painted face,  
 Shakes the bell and the sistrum  
-And the tambourine.  
-"O Moses, O my son of austere soul,  
+And the tambourine.
+
+"O Moses, O my son with the austere soul,  
 Why be silent?  
-Do you not hear the ancestral songs?"  
--- "I hear the cries of Hebrews, rising from the earth."
+Do you not hear the songs of your fathers?"
 
-The bark Sakhit, escaped from the dead,  
-Has taken the Eye of the sun upon the horns of Hathor.  
-The cranes of the East and the cynocephali  
-Acclaim its departure on the morning waters.  
-And the queen says:  
+— "I hear cries of Hebrews, rising from the earth."
+
+The bark Sâkhit, escaped from the dead,  
+Has taken the Eye of the sun on the horns of Hâthor.  
+The cranes of the East and the baboons  
+Hail its setting out on the morning waters.
+
+And the queen says:
+
 "What shall be your pleasure today,  
-My child? Will you go see, to the sound of the mandore,  
-Veiled slave-women dance?  
-Or will you taste, beneath the sycamore,  
-The shade of the valley?  
-"Will you send the two ivory balls bounding  
+My child? Will you go to see veiled slave women  
+Dance to the sound of the mandora?  
+Or will you taste, under the sycamore,  
+The shade of the valley?
+
+"Will you set the two ivory balls bounding  
 Or roll the hoop?  
-Or leading the dogs with their rough jaws,  
-Hunt the lion cub?  
-"Do you wish to place upon your brow the crown of vipers?  
-Do you wish to judge the people at the Solar Gate  
-Or have yourself worshipped as a funerary god?"  
--- "I wish to go and suffer, with my brothers."
+Or leading your rough-jawed dogs,  
+Hunt the lion cub?
 
----
+[p. 96] "Will you set on your brow the crown of vipers?  
+Will you judge the people at the Gate of the Sun  
+Or have yourself worshipped as a god of the dead?"
 
-#### The Burning Bush
+— "I will go and suffer, with my brothers."
 
-Having fled Mitsraim, Moses, at Midian,  
-Led to pasture in the desert the sheep of Jethro.  
+### The Sorrowful Bush
+
+[p. 99] Having fled Mitsraïm, Moses, in Midiann,  
+Was grazing the ewes of Iethrô in the desert.  
 Now a lamb  
 Escaped from the flock.  
 Moses followed it across the mountain  
-And found it, bent over the brook.  
-"I did not know," he said, "that thirst was pressing you."  
+[p. 100] And found it, bent over the brook.  
+“I did not know," he said, "that thirst was pressing you."  
 And carrying the lamb in his arms,  
-He returned toward the plain where the sheep grazed.  
-Then a Voice resounded and said:  
+He came back toward the plain where the ewes were grazing.
+
+Then a Voice rang out and said:  
 "Moses." And Moses answered: "Here I am."  
 And the divine flame  
-Lit up in the bush of thorns.  
-And the Voice resumed:  
-"My splendor appears in the burning bush,  
+Was kindled in the bush of thorns.  
+And the Voice went on:
+
+"My splendor appears to you in the sorrowful bush,  
 For God suffers, when the Hebrews suffer.  
 But I do not burn in the flame where I am,  
-And burned by the flame, they are not destroyed.  
-"Go draw my children from the land of slavery.  
+And burned by the flame, they are not destroyed.
+
+"Go, draw my children out of the land of bondage.  
 Lead them toward the land  
 That to their fathers  
-I promised as a portion.  
+I promised for a portion.
+
 "Since you did not neglect the lamb  
-That might have been lost seeking water,  
-I choose you as the shepherd of my flock."  
+That might have been lost in looking for water,  
+I choose you for the shepherd of my flock."
+
 But he: "What am I, Elohim, to save your Hebrews?  
 Pharaoh is mighty and his chariots are many:  
-I have only my crook and my frightened lambs.  
+I have only my crook and my timid lambs.
+
 "How shall I lead a people to the Promised Land?  
-What roads to take! What deserts to cross!  
-Shall I make water spring from heaped-up sands?  
-Shall I pluck bread where wheat has never grown?  
-I am only Moses!  
+What roads to travel! What deserts to cross!  
+[p. 101] Shall I make water spring from the heaped-up sands?  
+Shall I gather bread where wheat has never grown?  
+I am only Moses!
+
 "And then, will they believe me, if I say who sends me?  
 My tongue is heavy in my joyless throat,  
-And my lip was never skilled at speaking!  
-And were I to have your mouth that blazes,  
-How shall I awaken their servile ears?  
+And my lip was never skilled in speaking!  
+And even if I had your mouth that flames,  
+How could I waken their slavish ears?
+
 "For them, I had left the court of Pharaoh  
-And the roof of granite for the roof of clay;  
-And bare, under the rod,  
+And the roof of granite for the roof of mud;  
+And naked, under the stick,  
 For them, I had turned the wheel,  
-And ground the straw, and kneaded the mud,  
-And carved the rock under the scorching sun,  
-And rolled the block upon the pyramid;  
-And when for their salvation I killed the Egyptian,  
-Pharaoh pursued the name of the killer,  
-And it was your Hebrews who cried it out to him!  
+And ground the straw, and kneaded the mire,  
+And hewn the rock in the parching sun,  
+And rolled the block up the pyramid;  
+And when to save them I had killed the Mitsrite,  
+Pharaoh was hunting for the murderer's name,  
+And it was your Hebrews who cried it out to him!
+
 "When I speak to them of your distant land,  
-They will not wish to know the way;  
+They will not want to know the way there;  
 They will not follow me, when I have found it,  
-And will stone me, if I try to save them!"  
+And will stone me, if I try to save them!"
+
 Then, in their divine fury,  
-The millions of tongues of fire of the thorn-bush  
-Cried:  
+The millions of tongues of fire of the bush of thorns  
+[p. 102] Cried:
+
 "What are you, son of dust,  
 Who close your eyes before my light  
-And believe the day extinguished, when you shut your eyelid?  
-"Have I sown the floods and the continents,  
-Weighed the firmaments,  
-To quarrel with your nothingness?  
-"Can I not change Pharaoh of the unfeeling heart?  
-Or give the mute invincible speech?  
+And think the day put out, when you shut your eyelid?
+
+"Did I sow the floods and the continents,  
+And weigh the firmaments,  
+To quarrel with your nothingness?
+
+"Can I not change the Pharaoh of the unfeeling heart?  
+Or give the mute unconquerable speech?  
 Or at a sign of my hand,  
-From a people of sinners, make a people of saints?  
-"Do you know if I have not, in the first days of the world,  
-Made a pact with the deep waters  
-And the barren sands,  
-So that the feet of my children  
-Might dry up the seas  
-And that their fists, upon the burning rocks,  
-Might find green wheat?  
-"Do you think I am refused? And that Elohim begs?  
-"You shall do despite yourself what my voice commands.  
-Where I will lead them, your foot shall guide them,  
-And what I have conceived, your brow shall accomplish.  
+Out of a people of sinners, make a people of saints?
+
+"Do you know whether I did not, in the first days of the world,  
+Make a pact with the deep waters  
+And the desert sands,  
+That the feet of my children  
+Should dry up the seas  
+And that their fists, from the burning rocks,  
+Should find green wheat?
+
+"Do you think I am refused? and that Elohim asks?
+
+"You shall do in spite of yourself what my voice commands.  
+Where I will to lead them, your foot shall guide them,  
+And what I have conceived, your brow shall fulfill.
+
 "But since your impure flesh  
 Has doubted my strength and my creature,  
-Behold: I shall place in your hand the rod of miracles,  
-To carve the paths and cut through obstacles;  
+[p. 103] Behold: I shall put in your hand the rod of miracles,  
+To carve out the roads and cut through the obstacles;  
 And drawing my Hebrews from the land of distress,  
 You shall seek for them the Land of Promise.  
 But when, laying aside the sackcloth and the mourning,  
-All shall have come there -- you shall remain at the threshold!"  
+All have come there, — you shall stay at the threshold!"
+
 And the man said, bowing his head:  
 "I shall be your prophet,  
 I shall be your victim,  
 Elohim!  
-And without seeking for myself the land of just summits,  
-I shall lead your sons toward you, from Mitsraim."
+And without seeking for myself the land with the just summits,  
+I shall lead your sons toward you, out of Mitsraïm."
 
----
+### The Tenth Plague
 
-#### The Tenth Plague
+[p. 107] Over the eyes of the many stars,  
+Elohim was stretching out a hand of darkness;  
+And twisted by his angry fingers,  
+The moon and the sun had no more light.
 
-Beneath the eyes of the many stars,  
-Elohim stretched out a dark hand;  
-And twisted by his angered fingers,  
-The moon and the sun had no more light.  
-And those of Mitsraim fell silent with terror,  
-And their extended bodies could not rise,  
-For the darkness was so heavy and the night so pressing,  
-That from the sky upon the River and the dying Land,  
-A black block of granite seemed to have descended.  
+And those of Mitsraïm were silent with terror,  
+And their outstretched bodies could not rise,  
+[p. 108] For the shadow was so heavy and the night so weighty,  
+That from the sky, on the River and the dying Land,  
+A black block of granite seemed to have come down.
+
 And alone,  
 The grandmother  
 Of Pharaoh,  
 Bithia  
 Who saved  
-The infant Moses among the rushes,  
-Saw a gleam, from her deep tomb.  
-And the dead queen  
+Moses as a child among the rushes,  
+Saw a gleam, from her deep tomb.
+
+And the royal dead woman  
 Trod with her sandal  
 The dark flagstones  
-Of the silent cities,  
+Of the mute cities,  
 Along the pyramids  
 And the great rigid sphinxes,  
-Searching in the damp darkness,  
-Whence came the light.  
+Searching in the damp shadow  
+For where the brightness came from.
+
 And her feet led her  
 Among bright houses  
-Where men, covered  
+Where men, clothed  
 In white linen,  
-Painted the doors red,  
-With hyssop branches  
-Dipped in vessels of blood.  
+Were dyeing the doors red,  
+With branches of hyssop  
+Dipped in vessels of blood.
+
 And her feet led her  
 Toward places of prayer  
-Where men stood, ready for long roads,  
-With their sandals laced,  
-Their robes, leather-belted,  
-Their staffs in hand,  
-Eating the lamb on the bright fire  
+[p. 109] Where men on their feet, ready for long roads,  
+With their sandals tied,  
+Their robes belted with leather,  
+Their staffs in their hands,  
+Were eating the lamb at the bright fire  
 And the bitter herbs  
-And the unleavened bread.  
+And the bread without leaven.
+
 And her feet led her  
 Toward places of misery  
-Where, carried on the winds of the abyss,  
-An old man with a giant face  
-Announced to the moaning throngs  
+Where borne on the winds of the abyss,  
+An old man with a giant's face  
+Was announcing to the moaning throngs  
 The land of living promises  
-And the justice of Elohim.  
+And the justice of Elohim.
+
 And Bithia knew that these were the Hebrews,  
 And that the light,  
 Dead for the earth,  
-Still lived upon them.  
-She said: "O Moses of the pale brow,  
+Lived always upon them.
+
+She said: "O Moses with the pale brow,  
 See the sepulchral cheeks  
 Of the royal maiden  
-Who saved you once;  
-Beneath the fatal bandage,  
-My ear has heard death-rattles  
-In the glacial night  
-Where you plunge my sons.  
+Who saved you long ago;  
+Beneath the fatal fillet,  
+My ear has caught the death rattles  
+In the icy night  
+Into which you plunge my sons.
+
 "Did my hand  
-Take your skiff  
-In the reeds;  
+Take your little boat  
+[p. 110] Among the reeds;  
 Did my heart come,  
-Fragile drowning thing,  
+Frail drowning child,  
 To your cradle;  
 Did I deck you with the two vipers  
-And the royal necklaces,  
-That you might raise against your mother  
-The rod of plagues?  
+And with royal necklaces,  
+That you should raise against your mother  
+The rod of plagues?
+
 "I have seen, from my heavy tomb,  
-The River in waters of blood  
+The River turned to waters of blood  
 And the croaking frogs  
-Upon the shoulder of the gods;  
+On the shoulders of the gods;  
 I have seen the swarming ants  
-And the stinking beetles,  
-And the pestilence of the cattle  
+And the stinking roaches,  
+And the plague of the oxen  
 And the hail of fire,  
 And the giant locusts,  
-And the ulcer with its gaping lips  
-Devouring every eye.  
-"What new wonder  
-Does your brain conceive  
-In this shadow, like the shadow of the tomb?  
-"What does it matter to you, if the slave is your brother?  
-Why drag him to foreign shores?  
+And the ulcer with gaping lips  
+Gnawing at every eye.
+
+"What new prodigy  
+Is your brain begetting  
+In this shadow, so like the shadow of the tomb?
+
+"What is it to you, if the slave is your brother?  
+What good is it to drag him to foreign shores?  
 Has your country not  
 Colossi of wood,  
 Of metal and of stone,  
-Powerful enough for your prayer?  
-"Who then is he, this God worshipped in the desert?  
+Mighty enough for your prayer?
+
+[p. 111] "Who is he, then, this God they worship in the desert?
+
 "Listen no more to his voice! Make no more victims!  
 Remember that I was your virgin mother!  
-Lower your arm no more upon the native land,  
-And speak the word that saves Mitsraim!"  
-And Moses cried in the wind of the abyss:  
-"Go tell Pharaoh that he may know Elohim!"  
+Bring down your arm no more upon your native land,  
+And speak the word that saves Mitsraïm!"
+
+And Moses cried in the wind of the abyss:
+
+"Go tell Pharaoh that he must know Elohim!"
+
 And Bithia  
-Returned  
+Went back  
 Toward the darkness,  
-Making ring  
-The light sound  
-Of her vertebrae.  
+Setting jingling  
+The light noise  
+Of her vertebrae.
+
 She came,  
-By the steps  
+By the stairs  
 And the pylons,  
 To the deep walls  
 Where Pharaoh  
-Hid his throne.  
+Was hiding his throne.
+
 And in the court  
 Where the deaf gods  
 Slept without number,  
 The feverish king  
-Seemed like them, sculpted by the shadow.  
-She said: "O my son, fear the Hebrew, fear Moses,  
+Seemed like them  
+Sculpted by the shadow.
+
+[p. 112] She said: "O my son, fear the Hebrew, fear Moses,  
 For his eyes are eyes that destroy.  
-Give to those whom, blinded, you despise,  
-Leave to go to their Promised Land,  
-Or tomorrow, upon the Soil of the Ancestors,  
-The fury of their God shall descend."  
-But as in the days of the water of blood  
+Grant to those whom in your blindness you despise  
+To set out for their Promised Land,  
+Or tomorrow, on the Soil of our Forefathers,  
+The fury of their God will come down."
+
+But as in the days of the bloody water  
 And of the croaking frogs,  
 And as in the days of the swarming ants  
-And of the stinking beetles,  
-And as in the days of the pestilence of the cattle,  
+And of the stinking roaches,  
+And as in the days of the plague of the oxen,  
 Of the hail of fire,  
 And of the giant locusts  
-And of the ulcer with its gaping mouth  
+And of the ulcer with the gaping mouth  
 Devouring every eye,  
-As on the day of night falling upon Mitsraim,  
-Pharaoh said: "I have not seen this Elohim!"  
+As on the day of the night falling upon Mitsraïm,  
+Pharaoh said: "I have not seen this Elohim!"
+
 Then behold, a gray dawn  
 Rose slowly under the hand of Moses;  
-And from all Mitsraim a murmur rose,  
-When at the edges of the black sky the gold of the sun appeared;  
-For in every village where a ray came,  
-It showed a dead child, in every house.  
-And the River gleamed. And the lament of mothers  
-Followed along the waters the steps of the light.  
+And from all Mitsraïm a murmur went up,  
+When at the edges of the black sky the gold of the sun broke;  
+For in each village where a ray came,  
+It showed a dead child, in each house.  
+And the River shone. And the lament of the mothers  
+Followed along the waters the steps of the light.
+
 And in the granite court  
-Where Pharaoh also wept,  
-The embalmers with yellow faces,  
+Where Pharaoh too was weeping,  
+[p. 113] The embalmers with yellow faces,  
 Their brows covered with the somber cone,  
-Carried, amid the trembling rushes  
-And the branches of white lotus,  
+Were carrying, among the trembling rushes  
+And the boughs of white lotus,  
 To the sound of the funeral tambourine,  
-Upon the couch with jackal feet,  
-Toward the Mountain of Darkness,  
-The firstborn of the royal blood.  
+On the couch with jackal's feet,  
+Toward the Mountain of Darkness  
+The firstborn of the royal blood.
+
 And in the granite court  
-Where the morning had reddened,  
-Upon their pillars encrusted with gold,  
-The Ox Hapi, the Cow Hathor,  
-Apopi the Serpent, Bonu the Leopard,  
-And Khnumu the Goat and Seb the Gander  
-And Set the Dog and Thoth the Ibis and the Hawk Horu  
+Where the morning had reddened  
+On their pillars encrusted with gold  
+The Ox Hâpi, the Cow Hâthor,  
+Apôpi the Serpent, Bonou the Leopard  
+And Knoumou the He-Goat and Sibou the Gander  
+And Sit the Dog and Thôt the Ibis and the Hawk Horou  
 And the Crocodile Sobkou,  
-In the sun, reopening its enormous eyelid,  
+In the sun, that opened its enormous eyelid again,  
 The idols of wood, of metal and of stone  
-Blazed -- and melted -- and fell to dust.  
+Blazed — and melted — and fell into dust.
+
 And in the granite court  
 Where the Eternal had arisen,  
-Bithia wept, with all the Ancestors,  
-Over the death of children and the death of Gods.  
+Bithia wept, with all the Forefathers,  
+Over the death of the children and over the death of the Gods.
+
 And Pharaoh cried: "I see their Elohim!  
-Let him take back his people, and let him give me back Mitsraim!"
+Let him take back his people, and let him give me back Mitsraïm!"
 
----
+### The Suffering of Iiob
 
-#### The Suffering of Job
+[p. 117] When God wished to draw the Hebrews out of Mitsraïm,  
+Samaël spoke before Elohim,  
+Saying: "These sinners belong to me."
 
-When God sought to draw the Hebrews from Mitsraim,  
-Samael spoke before Elohim,  
-Saying: "These sinners belong to me."  
-Adonai answered:  
-"What do you care about a race of slaves, Accursed?  
-You shall receive my share, I shall receive yours.  
-"Do you know my servant Job?  
-His paths are whiter than his robe.  
-Descended from Abraham, he is the first of those of Kedem,  
-And the poor love him,  
-Sensing in the hands of his charity,  
-That a little of the heart of Itsrac has remained in his heart.  
+Adonaï answered:  
+"What is a race of slaves to you, Accursed One?  
+You shall receive my share, I shall receive yours.
+
+"Do you know my servant Iiob?  
+His ways are whiter than his robe.  
+[p. 118] Sprung from Abraham, he is the first of those of Kedem,  
+And the poor man loves him,  
+Divining in the hands of his charity  
+That a little of the heart of Itsrac has stayed in his heart.
+
 "Give me the Hebrews,  
-I cede you Job: if you can,  
-Take his soul."  
-The Envious One,  
-To test Job, slaughtered all his oxen  
-And his countless sheep and his many camels.  
-Job murmured:  
+I yield you Iiob: if you can,  
+Take his soul."
+
+&emsp;&emsp;&emsp;&emsp;The Envious One,  
+To try Iiob, slaughtered all his oxen  
+And his ewes without number and his many camels.
+
+Iiob murmured:  
 "Elohim gave them,  
-Elohim has taken them back:  
+Elohim took them back:  
 Blessed be his Name."
 
 The Wicked One,  
-To test Job, raised a wind,  
+To try Iiob, made a wind rise,  
 The most violent of the winds of the earth,  
-Uprooting, with this blowing wind,  
+Uprooting, with the blast of that wind,  
 The house of stone  
-Where the children of Job, to the sound of the kinnor, made good cheer.  
+Where the children of Iiob, to the sound of the kinnor, were feasting.  
 And his daughters died, and his sons,  
 All ten.
 
-Job murmured:  
+Iiob murmured:  
 "Elohim gave them,  
 Elohim takes them back:  
 Great is his Name."
 
-Then the Dark One,  
-To test Job, laid his hand upon his flesh;  
-And his entire body was eaten by the ulcer,  
-From the soles of his feet to the shadow of his hair.  
-He lay there, clad in vermin,  
-Spreading the odor of his pestilence,  
-And his friends, come to pity him,  
-Around him remained in silence.  
+[p. 119] Then the Dark One,  
+To try Iiob, laid his hand on his flesh;  
+And his whole body was eaten by the ulcer,  
+From the soles of his feet to the shadow of his hair.
+
+He lay there, clothed in vermin,  
+Spreading the smell of his pestilence,  
+And his friends, who had come to pity him,  
+Remained around him in silence.
+
 After seven days, after seven nights,  
 Eliphaz said:  
-"To the man without sin, God gives abundance."  
+"To the man without sin, God gives abundance."
+
 After seven days, after seven nights,  
-Bildad resumed:  
-"A fault hides at the heart of suffering."  
+Bildad went on:  
+"A fault lies hidden in the depths of suffering."
+
 After seven days, after seven nights,  
 Sophar groaned:  
-"Think in your heart of repentance."  
-Then Job cursed his birth  
-And cried: "Rise, Elohim!  
-Speak! Where -- are my crimes?  
-"Have I taken the orphan's donkey?  
-Seized the widow's oxen as a pledge?  
-Or refused wool to the shivering man,  
-Or gleanings to the gleaner who hungers?  
-"Have I opened my mouth for imposture?  
-Has blood placed its stain upon my palm?  
+"Think, in your heart, of repentance."
+
+Then Iiob cursed his birth  
+And cried: "Rise up, Elohim!  
+Speak! Where — are my crimes?
+
+"Did I lead away the orphan's donkey?  
+Take the widow's oxen in pledge?  
+Or refuse wool to the man who was cold,  
+Or the gleanings to the gleaner who was hungry?
+
+[p. 120] "Did I open my mouth for imposture?  
+Has blood put its stain on my palm?
+
 "No; I have not strayed from your road:  
-My breath has not known iniquity.  
-"Then, why send me your terrors,  
-And set your furies in battle against me,  
+My breath has not known iniquity.
+
+"Then why send me your terrors,  
+And draw up your furies in battle against me,  
 And play with my groaning,  
-As the tempest plays with the blade of straw?"  
+As the storm plays with the wisp of straw?"
+
 And God said: "Look!" And behold,  
-Job, lying in filth,  
-Saw with his eyes touched by Elohim,  
+Iiob, lying in filth,  
+Saw with his eyes touched by Elohim  
 A sea. And the sea opened.  
 And the floods, plowed by the unknown force  
 Of an invisible plow,  
-Rose face to face in two walls of blue day;  
-And the ploughshare furrowed the vanished waves  
-With a peaceful furrow where the Hebrews walked.
+Stood up face to face in two walls of blue daylight;  
+And the plowshare furrowed the vanished waves  
+With a peaceful furrow where the Hebrews were walking.
 
-Then, before Job's gaze, in the hollow of the abyss,  
-Pharaoh appeared, leading Mitsraim.  
+Then, before the gaze of Iiob, in the hollow of the abyss,  
+Pharaoh appeared, leading Mitsraïm.  
 And the hand of Moses and the hand of Elohim  
-Made a sign to the sea:  
+Made a sign to the sea:
+
 And the foot soldiers  
 Armored in linen,  
-Bearing the war club or the stone axe,  
+Bearing the club or the axe of stone,  
 And the horsemen  
-With the archers  
-Dressed in crocodile or panther skin,  
+[p. 121] With the archers  
+Clad in crocodile or in panther skin,  
 And the chariots  
-With their wheels of metal  
+With wheels of metal  
 Making the ground ring like thunder,  
 And the standards  
 Painted with leopards,  
-With jackals or cats, with ibises or vipers,  
+With jackals or with cats, with ibises or with vipers,  
 And Pharaoh  
 Followed by a lion,  
-His brow adorned with the solar disk,  
-Confused,  
-Frantic,  
-Trampled by the floods as by mares,  
-Were but a mud in the sepulchral waters.  
+And his brow decked with the disk of the sun,  
+Confounded,  
+Distraught,  
+Trampled by the floods as if by mares,  
+Were no more than a mud in the sepulchral waters.
+
 And Moses, Aaron,  
 And Miriam, the prophetess,  
-And, surging from the deep sands,  
-All Israel, carried by the spirit of joy,  
+And, risen from the deep sands,  
+All Israel, borne by the spirit of gladness,  
 On the nebel and the kinnor  
-And the sonorous drum,  
-Sang a song for the mighty God.  
-Then God said: "Listen, Job, and know your suffering.  
+And the sounding drum,  
+Were singing a song for the mighty God.
+
+Then God said: "Listen, Iiob, and know your suffering.  
 What Adam did not do on the day of his birth,  
-Nor Abram, on the day of my alliance;  
+Nor Abram, on the day of my covenant;  
 What Itsrac did not do, unbound by my hand,  
-Nor Jacob, snatched from the hand of death,  
-An entire people has done: Israel has sung  
-My praise;  
+Nor Iacob, snatched from the hand of death,  
+A whole people has done: Israel has sung  
+[p. 122] My praise;  
 And the sea and the sky have listened together  
 To the canticle of the angel  
-Rediscovered by man.  
+Found again by man.
+
 "Now judge God from the depths of your misery:  
 Without your sufferings, Israel would not have been saved  
 And the name of Elohim would not have filled the earth.  
-Do you accept having suffered?"  
-And the man answered: "I am but dust,  
-And you alone, Adonai, possess the light!"  
-And when from Samael,  
+Do you accept that you have suffered?"
+
+And the man answered: "I am only dust,  
+And you alone, Adonaï, possess the light!"
+
+And when from Samaël  
 The Eternal  
 Had wrested the Hebrews,  
-Job recovered his children and his oxen;  
-The beauty of his heart returned to his face,  
-And his death was peaceful and sated with age.
+Iiob found his children and his oxen again;  
+The beauty of his heart came back to his face,  
+And his death was peaceful and sated with years.
 
----
+### The Tables of Sapphire
 
-#### The Tables of Sapphire
-
-Then all the winds of all the deserts  
+[p. 125] Then all the winds of all the deserts  
 Fell silent.  
 And all the waters of all the seas  
 Fell silent.  
-And all the living of all the lands  
+[p. 126] And all the living of all the lands  
 And all the dead of all the times,  
-From all the places resurrecting,  
-Fell silent.  
+Rising again from all the places,  
+Fell silent.
+
 And God, on the mountain, spoke. And his Voice,  
-In the voice of the shofar and the voice of thunder,  
+In the voice of the shofar and the voice of the thunder,  
 For the seventy nations of the earth,  
-Spoke seventy tongues at once.  
+Spoke seventy languages at once.
+
 But the Hebrews alone, understanding the Voice,  
 Cried:  
-"Adonai, we await your Law!"  
+"Adonaï, we await your Law!"
+
 Then the Seer climbed toward the summit  
-Whence resounded the voice of Elohim;  
+From which the voice of Elohim rang out;  
 And the Voice, before the eyes of all those of Israel,  
-Guiding the Seer who sought the Eternal,  
-Made the mountain ascend and the sky descend.  
-And Moses crossed a black wall slowly;  
+Leading the Seer who sought the Eternal,  
+Made the mountain rise and the sky come down.
+
+And Moses passed slowly through a black wall;  
 And the voice of Elohim seemed a howling.  
-And Moses crossed a rampart of vapors;  
-And the voice of Elohim became a murmur.  
-And Moses crossed a gate of pure air;  
-And the voice of Elohim was no more than a whisper.  
+And Moses passed through a rampart of vapors;  
+And the voice of Elohim became a rumor.  
+And Moses passed through a gate of pure air;  
+And the voice of Elohim was no more than a murmur.  
 And the Seer saw God in his magnificence:  
-And the voice of Elohim was no more than a silence.  
-Then the Ophanim, the Arelim,  
-And the Kerubim and the Seraphim  
-Groaned: "Adonai, Adonai, King of the World!  
-What comes seeking, on your resounding paths,  
+And the voice of Elohim was no more than a silence.
+
+Then the Ophanim, the Arelim  
+And the Keroubim and the Seraphim  
+[p. 127] Groaned: "Adonaï, Adonaï, King of the World!  
+What does it come to seek, on your resounding paths,  
 This nothingness  
 Made of flesh and blood?  
-Will you entrust it to the barren clay,  
+Will you entrust to the barren mud  
 The Law that your divine Word chiseled,  
 The Torah born before the seas and the hills,  
-Before the heavens of heavens where your Wisdom abounds?"  
-But reading beyond the abysses  
+Before the heavens of heavens where your Wisdom abounds?"
+
+But reading from beyond the abysses  
 The Tables of Sapphire in the palms of Elohim,  
 Moses answered: "Ophanim, Arelim,  
-Kerubim, Seraphim,  
-What would you do with the Torah, upon your distant summits?  
-It says: I alone am God. Worship no other.  
-What God would you seek, when you see yours?  
-It says: Remember the Sabbath, to sanctify it.  
+Keroubim, Seraphim,  
+What were you doing with the Torah, on your distant summits?  
+It says: *I alone am God. Worship no other.*  
+What God would you look for, when you see your own?  
+It says: *Remember the Sabbath, to keep it holy.*  
 All your days are Sabbaths that you chant.  
 And what father,  
 What mother  
 Could you insult?  
-What flesh covet,  
+What flesh could you covet,  
 Pollute,  
 Despoil or kill?  
 You live without desire, without sin, without remorse:  
 What would you do with the Torah, you who are stronger  
 Than death?  
-Let it, soiling itself with pleasure and with pain,  
-Illuminate our loves and our hatreds:  
-God made it for the night of human weakness."  
-And when he had spoken, all the angels saw him  
-Grow -- to the throne of God;  
-And in the heavens of heavens, the two hands of God placed,  
-In the two hands of the Seer, the Tables of Sapphire.  
+Leave it, soiling itself with pleasure and with pain,  
+To light our loves and our hatreds:  
+God made it for the night of human weaknesses."
+
+[p. 128] And when he had spoken, all the angels saw him  
+As high as the throne of God — grow;  
+And in the heavens of heavens, the two hands of God put  
+Into the two hands of the Seer the Tables of Sapphire.
+
 Then all the winds of all the deserts  
 Whistled.  
 And all the waters of all the seas  
@@ -1417,257 +1536,302 @@ And all the dead of all the places,
 From all the times turned toward God,  
 Prayed.
 
----
+### The Tables of Granite
 
-#### The Tables of Granite
+[p. 131] When Moses had received the Law of Truth,  
+From the summits of Horeb visited by fire  
+He came down, a giant,  
+Toward the plain, — bearing  
+The Tables of Sapphire, in his outspread arms,  
+And on his face a brightness.
 
-When Moses had received the Law of Truth,  
-From the Horeb visited by fire,  
-He descended, a giant,  
-To the plain -- carrying  
-The Tables of Sapphire, in his outstretched arms,  
-And on his face a radiance.  
-But as he thought, amid the gales,  
-He still heard the voice of the divinity,  
-A clamor of blood, of debauchery and cymbals  
-Rose toward him from the abyss and from humanity.  
-And suddenly, behold the Hebrews:  
-Glittering, with the jewels  
-Royal  
-Taken from the Egyptians,  
-Polluting, on the famous altar,  
-The fire offering  
+But as he thought, amid the squalls,  
+That he still heard the voice of the divinity,  
+[p. 132] A clamor of blood, of lust and of cymbals  
+Rose toward him from the gulf and from humanity.
+
+And all at once, behold the Hebrews:  
+Glittering with the royal  
+Jewels  
+Taken from the Mitsrites,  
+Polluting, on the smoking altar,  
+The offering of fire  
 Of the Levite,  
-Beating the onager skin, shaking the sistrum, blowing the horn,  
-And leaping, and whirling, and howling for the Golden Calf.  
-And God cried: "They cursed you, in the desert of Sin,  
+Beating the hide of the wild ass, shaking the sistrum, blowing the horn,  
+And leaping, and whirling, and howling for the Golden Calf.
+
+And God cried: "They cursed you, in the desert of Sinn,  
 When your hand opened the sky,  
-And made, upon their famine,  
-The manna rain with the taste of honey!  
-"They cursed you, at Rephidim,  
-When your arm struck the untouched rock,  
+And made the manna, with its taste of honey,  
+Rain down upon their famine!
+
+"They cursed you, at Raphidim,  
+When your arm struck the unbroken rock,  
 And made spring, from a single summit,  
-For the twelve tribes, twelve cataracts!  
+For the twelve tribes, twelve cataracts!
+
 "And now,  
 Less innocent  
 Than Adam  
 Biting  
 The forbidden Apple,  
-They break my Torah without having waited for it!  
-"Strike them! Stretch over them the rod of plagues!  
+They break my Torah without having waited for it!
+
+[p. 133] "Strike them! Stretch out over them the rod of plagues!  
 Let their joy be their tomb!  
-From my favor, your people has disinherited itself  
-And I erase its name from my eternity!"  
-And Moses cried: "My people!  
-Why do you call them my people?  
-Did I beget them?  
-Were they not your people,  
-When toward them you sent me?  
-And are they my people  
-Only for Sin?  
+Of my favor, your people has disinherited itself  
+And I blot out its name from my eternity!"
+
+And Moses cried: "*My* people!  
+Why do you call them *my* people?  
+Did I give birth to them?  
+Were they not *your* people,  
+When you sent me to them?  
+And are they *my* people  
+Only for Sin?
+
 "Did I breathe into their nostrils their savage souls?  
-Did I intoxicate them with the wine of slavery,  
-And prostitute them to the carver of images?  
-"Did I tell them: 'Leave your servitude;  
+Did I make them drunk on the wine of bondage,  
+And prostitute them to the carver of images?
+
+"Did I say to them: 'Leave your servitude;  
 Come by the roads  
 Of my solitude;  
-I shall make of you a people of saints,  
-In the house of my beatitude'?  
+I will make of you a people of saints,  
+In the house of my beatitude'?
+
 "Did I promise to the fathers of their fathers  
 Children more numerous than the sand of the seas,  
 And all my gifts,  
 All my pardons,  
 All my blessings  
-From generation to generation?  
+From generation to generation?
+
 "No. But loving them  
 With a love greater  
-Than the love of women,  
-I was for your Hebrews,  
-Like Jacob, wandering,  
+[p. 134] Than the love of women,  
+I was, for your Hebrews,  
+Like Iacob, wandering,  
 Like Itsrac, sorrowful,  
-Tempted, like Abraham.  
-"And I would have followed them,  
+Tempted, like Abraham.
+
+"And would I have followed them,  
 Served them,  
-Satisfied them,  
-From Rameses to Rephidim,  
-That your arm might make them like  
-Those of Hanoch, of Babel,  
-Of Gomorrah, of Sodom and of Mitsraim?  
+Sated them,  
+From Ramses to Raphidim,  
+For your arm to make them like  
+Those of Rhanoc, of Babel,  
+Of Gomorrah, of Sodom and of Mitsraïm?
+
 "Did they know your Law? Could they understand it?  
-To resemble God, is it enough to hear him?  
-"Since I alone carried the Torah  
-That cried out their crime,  
-Look -- upon whom your arm must fall!  
-Strike: Moses alone has broken the Torah of Elohim!"  
+To resemble God, is it enough to hear him?
+
+"Since I alone was carrying the Torah  
+That cried out their crime to you,  
+See — on whom your arm must fall!  
+Strike: Moses alone has broken the Torah of Elohim!"
+
 And brandishing in the light  
-The Tables of God, the Seer shattered them upon the earth.  
+The Tables of God, the Seer shattered them on the ground.
+
 Then the characters  
-By the all-powerful finger sculpted in the sapphire,  
-Like captive birds of the stone  
-Whom a hand would come to free,  
-Suddenly free, toward the spaces took flight.  
-And it was in every place  
-The silence of God.  
+Carved in the sapphire by the almighty finger,  
+Like birds held captive in the stone  
+Whom a hand should come to help,  
+All at once free, flew away toward the open spaces.
+
+[p. 135] And there was in every place  
+The silence of God.
+
 And forty days, and forty nights,  
 For those of Israel doing penance,  
-Without eating or drinking and with broken heart,  
-The prophet too kept silence.  
+Without eating or drinking and with his heart destroyed,  
+The prophet too kept silence.
+
 After forty days, after forty nights,  
-When, his brow in the ashes, he had done penance,  
-A Voice rose over the destroyed world,  
-Filling with goodness the silence:  
+When with his brow in the ashes he had done penance,  
+A Voice rose over the ruined world,  
+Filling the silence with goodness:
+
 "Since your fist broke the Tables of Sapphire  
-That in the firmament my fist made resplendent,  
-Descend far from God and from Sinai;  
-Carve -- two Tables -- of granite;  
-Upon the rock, by your right hand torn from the earth,  
-My right hand shall inscribe new characters;  
-And so that through the length of days all Israel may repeat  
-That its Law, lost through my rigor,  
-By your pity was restored,  
-I name my Torah: the Torah of Moses."
+That my fist made shine in the firmament,  
+Go down far from God and from Sinai;  
+Carve — two Tables — of granite;  
+On the rock, torn from the earth by your right hand,  
+My right hand will mark new characters;  
+And that all Israel, down the length of the days, may say again  
+That its Law, lost by my rigor,  
+Was given back to it by your pity,  
+I call my Torah: *the Torah of Moses.*"
 
----
+### The Canticle of the Grapes
 
-#### The Canticle of the Grape
+[p. 139] From the vine planted far away,  
+Caleb and his caravan  
+Have brought them to the desert,  
+The grapes of Kenaann;  
+The virgins have exalted them  
+[p. 140] On the clear flute,  
+And Miriam has sung them  
+Before the Ark and the Mishcann.
 
-From the distant planted vine,  
-Caleb and his caravan
+"Grapes, grapes that grew  
+In the land of Mammre,  
+Where Abram with Sara  
+Saw three angels walking;
 
-In the desert have brought it,
-
-The grape of Canaan;
-
-The virgins have exalted it
-
-On the diaphanous flute,  
-And Miriam has sung it  
-Before the Ark and the Mishkan.  
-"Grape, grape that grew  
-In the land of Mamre,  
-Where Abram with Sarah  
-Saw three angels walk;  
-"Grape, grape that grew  
+"Grapes, grapes that grew  
 In the land of Moreh,  
 Where on the rock of Moriah  
-Itsrac was unbound;  
-"Grape, grape that grew  
+Itsrac was unbound;
+
+"Grapes, grapes that grew  
 In the land of Bethel,  
-Where in the night, Jacob found  
-The footstool of heaven;  
-"Grape, grape they have taken  
-From the Promised Land,  
-Your light dries  
-The Apple of Sin!  
-"Grape, grape that Moses  
-Has placed within our hearts,  
-Grape, grape, your blood intoxicates  
-Those who have sought it!  
-"Grape, grape, you grew  
-Where the Messiah shall come!  
-Grape, grape, you grew  
-Where Death does not come!"  
-Thus sings Miriam  
-In the sands of Paran,  
+Where in the night, Iacob found  
+The footstool of heaven;
+
+"Grapes, grapes that they took  
+In the Promised Land,  
+Your light withers  
+The Apple of Sin!
+
+"Grapes, grapes that Moses  
+Has put into our hearts,  
+Grapes, grapes, your blood makes drunk  
+Those who have sought it!
+
+"Grapes, grapes, you grew  
+Where the Messiah will come!  
+[p. 141] Grapes, grapes, you grew  
+Where Death does not come!"
+
+So sings Miriam  
+In the sands of Pharann,  
 And the virgins accompany her  
-On the diaphanous flute;  
-And the Ark of the two Kerubim  
-Guides, beneath the eye of Elohim,  
-Israel, from Mitsraim,  
-To the winepress of Canaan!
+On the clear flute;  
+And the Ark with the two Keroubim  
+Guides, under the eye of Elohim,  
+Israel, from Mitsraïm,  
+To the winepresses of Kenaann!
 
----
+### Moses
 
-#### Moses
-
-God said to his prophet:  
+[p. 145] Elohim said to his prophet:  
 "Climb the mountain, it is time to die."  
-But when the man of God had climbed to the summit,  
-He saw in death only the horror of ending.  
+But when the man of God had climbed to the peak,  
+He saw in death only the horror of ending.
+
 For at the feet of Moses  
 Slept the gray line  
 Of the Promised Land;  
-And in the clear of evening,  
+[p. 146] And in the clear light of evening,  
 He knew the misery  
-Of being unable to tread that holy dust,  
-And yet of seeing it.  
+Of not being able to tread that holy dust,  
+And yet of seeing it.
+
 Now feeling himself grow pale,  
-He implored the sky, the river and the rock,  
+He begged the sky, the river and the rock  
 To tell him  
 By what hidden powers  
-They prevent death from approaching.  
+They keep death from coming near.  
 But the rock and the river and the sky answered:  
-"We too were born to die."  
-Then like a child whom fear accompanies,  
+"We too were born to die."
+
+Then like a child whom fear goes with,  
 Filling the mountain with the voice of his lament,  
-The man of God prayed:  
-"King of the world, Elohim, if you cause me to die,  
-When I am no more, who then shall lead them?  
-Shall they ever reach the places of your dwelling?  
-Under the hand of your son, they profaned every hour:  
-Who shall keep them pure, if your son is no longer there?  
-"The number of my days is a night too brief.  
-Do not kill the sleeper in the midst of his dream,  
-And desire, Adonai, that my work be accomplished,  
-That your name may live and that your Law may live!"  
-And the Eternal said to Moses:  
-"Must a miracle instruct him every time?  
+The man of God prayed:
+
+"King of the world, Elohim, if you make me die,  
+When I am no more, who then will lead them?  
+Will they ever come to the places of your dwelling?  
+Under the hand of your son, they profaned every hour,  
+Who will keep them pure, if your son is there no more?
+
+"The number of my days is too brief a night.  
+Do not kill the sleeper in the middle of his dream,  
+And desire, Adonaï, that my work be finished,  
+That your name may live and that your Law may live!"
+
+And the Eternal said to Moses:
+
+"Must a miracle teach you every time?  
 I made you old, I made you great,  
-I made you a seer:  
-Where does your soul hide, in this fearful hour?  
+[p. 147] I made you a seer:  
+Where is your soul hiding, in this fearful hour?  
 As in the days of the bush, as in the days of the living water,  
-Hope is lazy, belief is tardy,  
-And the hand doubts the Spirit!"  
-And Moses resumed:  
+Hope is slothful, belief is slow,  
+And the hand doubts the Spirit!"
+
+And Moses went on:
+
 "Lord, I believe in you, but I doubt men.  
-Think where I would reach and look where we are.  
-The sower watches still while the grain ripens."  
+Think where I would reach and see where we are.  
+The sower still keeps watch while the grain is ripening."
+
 But God:  
-"Were you to live a hundred thousand years,  
-Do you think you would see my sheaves harvested?  
-Are there no other wheat fields for my immortal people  
-Than those that will yellow the earth of Israel?  
-And were its destiny  
-To be bounded by your measure,  
+&emsp;&emsp;&emsp;&emsp;"Were you to live a hundred thousand years,  
+Do you think you would see my sheaves gathered in?  
+Is there no other wheat for my immortal people  
+Than that which will turn the land of Israel yellow?  
+And even if its destiny  
+Were bounded by your measure,  
 When the servant dies, does God die with him?  
-I can choose yet another, since I chose you."  
-And the man answered:  
-"Your path is wisdom and your ways justice:  
-Let Israel live and let me perish."  
-Then God said to Michael:  
+I can choose others still, since I chose you."
+
+And the man answered:
+
+"Your path is wisdom and your ways are justice:  
+Let Israel live and let me perish."
+
+Then God said to Micaël:  
 "Gather his soul." And the angel said to the Eternal:  
 "He touched the heart of your fierce people,  
 Your miracle in his fist, your word in his mouth;  
-His eye struck down the golden bull;  
-He dried the seas with a sturdy foot  
-And beheld your Face at the sound of the horn:  
-I shall not see the end of this Just Man!"  
+[p. 148] His eye struck down the bull of gold;  
+He dried up the seas with a sturdy foot  
+And gazed upon your Face at the sound of the horn:  
+I will not see the end of this Just Man!"
+
 Then God said to Gabriel:  
 "Gather his soul." And the angel said to the Eternal:  
-"He was born circumcised in his mother's womb;  
+"He was born circumcised from his mother's womb;  
 You created for his brow the spirit of your light;  
 He received from your hand the Law of Fire;  
-Your ineffable Name, he alone speaks it;  
-You made him more than an angel and nearly a God:  
-I shall not see the death of this man!"  
+Your ineffable Name, he alone names it;  
+You made him more than an angel and almost a God:  
+I will not see the death of this man!"
+
 Then the Eternal  
-Said to Samael:  
+Said to Samaël:  
 "Gather his soul." And in the damned darkness,  
-The demon had waited for a hundred and twenty years  
-For the thrice-holy man to have finished his day.  
-But as he approached, the mortal with the strong heart,  
+The demon had been waiting for a hundred and twenty years  
+For the thrice holy man to finish his day.  
+But as he drew near, the mortal with the strong heart,  
 Accepting death, was writing on the sand  
-The ineffaceable Name.  
-Then -- the Angel of Death -- feared Death.  
-And God said:  
-"The Eternal shall go gather his soul."  
-At the summit of Nebo, the column of flame  
-Placed on the human mouth a mouth of fire,  
+The Name that cannot be effaced.
+
+Then — the Angel of Death — was afraid of Death.
+
+And God said:
+
+&emsp;&emsp;&emsp;&emsp;"The Eternal will go to gather his soul."
+
+On the summit of Nebo, the column of flame  
+Put upon the human mouth a mouth of fire,  
 And the soul came to heaven in the kiss of God.
 
-Israel groaned, brow in the ashes:  
-"The Just Man is no more! Who shall lead us?"  
-The earth sobbed: "Men are going to descend!"  
-The sky said: "Hosanna!  
-"His dwelling is in me, none can take him back!"  
+[p. 149] Israel groaned, its brow in the ashes:  
+"The Just Man is no more! Who will lead us?"  
+The earth sobbed: "Men are going to come down!"  
+Heaven said: "Hosanna!  
+“His dwelling is in me, no one can take him back!"
+
 And God wept.
+
+[p. 156] *We gave the order to print, after corrections, for two thousand three hundred copies of this first cahier and for twenty-five copies on Whatman paper on Tuesday, October 21, 1913.*
+
+*The manager:* CHARLES PÉGUY
+
+This cahier was composed and printed by union workers
+
+JULIEN CRÉMIEU, printer, 13 and 15, rue Pierre-Dupont, Suresnes. — 8458

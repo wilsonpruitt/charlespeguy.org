@@ -69,7 +69,7 @@ Et le sang d'Hébel, vers l'Orient,
 Vers l'Occident,  
 Vers le Midi et vers le Nord,  
 Criait d'un cri très fort.  
-Et Toubal-Caïn forgeait des épées,  
+Et Toubal-Caïnn forgeait des épées,  
 Et Rhanoc taillait des villes damnées,  
 Et l'ange se ruait aux filles de troupeaux,  
 Et l'homme s'accouplait avec les animaux,  
@@ -433,7 +433,8 @@ Et sa terreur nocturne au jour se prolonge.
 Couverts de lin, les murmureurs de sortilèges  
 Entourent le trône où sa Grandeur siège,  
 [p. 54] Et leurs crânes rasés, d'où pend la mèche bleue,  
-S'inclinent sous son poing, qui tient le fouet à double queue.  
+S'inclinent sous son poing, qui tient le fouet à double queue.
+
 L'un a dit:  
 "Le songe est tombé de Nouït l'Étoilée."  
 L'autre a dit:  
@@ -964,7 +965,7 @@ N'entends-tu pas les chants héréditaires?"
 — "J'entends des cris d'Hébreux, qui montent de la terre."
 
 La barque Sâkhit, échappée aux morts,  
-A pris l'Œil du soleil sur les cornes d'Hâthôr.  
+A pris l'Œil du soleil sur les cornes d'Hâthor.  
 Les grues de l'Orient et les cynocéphales  
 Acclament son départ sur les eaux matinales.
 
@@ -1489,7 +1490,7 @@ Et les Kéroubim et les Séraphim
 Que vient chercher, sur tes chemins retentissants,  
 Ce néant  
 Fait de chair et de sang?  
-Vas-tu le confier à la boue inféconde,  
+Vas-tu la confier à la boue inféconde,  
 La Loi que cisela ta Parole divine,  
 La Torah née avant les mers et les collines,  
 Avant les cieux des cieux où ta Sagesse abonde?"
