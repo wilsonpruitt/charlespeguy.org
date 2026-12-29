@@ -1445,7 +1445,7 @@ Les résultats des premiers jours ne se modifièrent pas sensiblement par la sui
 | Valkeala | 108 | 28 |
 | Ruskeala | 38 | 17 |
 
-*Gouvernement de Saint-Michel*
+[p. 136] *Gouvernement de Saint-Michel*
 
 | Communes | Inscrits | Présents |
 | --- | ---: | ---: |

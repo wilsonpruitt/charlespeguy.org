@@ -1450,7 +1450,7 @@ The results of the first days were not appreciably modified thereafter.
 | Valkeala | 108 | 28 |
 | Ruskeala | 38 | 17 |
 
-*Government of Saint-Michel*
+[p. 136] *Government of Saint-Michel*
 
 | Communes | Registered | Present |
 | --- | ---: | ---: |
