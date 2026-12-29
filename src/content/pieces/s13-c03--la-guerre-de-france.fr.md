@@ -155,7 +155,7 @@ Notre maison,<br>écrit-elle,<br>impropre à servir d'ambulance, sert de refuge 
 
 Petite-Pierre, dimanche.
 
-(Billet timbré de Nancy, g août 1870).
+(Billet timbré de Nancy, 9 août 1870).
 
 Tu connais sans doute la malheureuse issue de la bataille qui a eu lieu hier (1) et tu es inquiète de la part que j'y ai prise. Je n'y ai pas assisté; je suis seulement arrivé au commencement de la débâcle. C'est un bien triste spectacle.
 
