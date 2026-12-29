@@ -35,6 +35,7 @@ Started 2026-12-26 from Wilson's note that day. **A proposal: nothing here is ap
 6. The shelf as front door, when all 229 are ready for it; social-preview image with it. **Built 2026-12-29 (on this computer; not deployed).** `/` and `/fr/` are the Boutique; each cahier is at `/boutique/xi-12` (`#p45` for a page, `/fr/boutique/…` in French); the old front page is `/introduction` and `/fr/presentation`; the plain text pages keep their addresses and link to the shop and back.
    - The shop is its own repository, `~/charlespeguy-boutique` (GPL-3.0). **`npm run shop` brings it in** (to `public/boutique/app` and `src/generated`, neither in git): run it before `npm run build` or a deploy, and again after any change to a text (after rebuilding the Boutique, see its `NOTES.md`).
    - `node scripts/og-image.cjs <node_modules with playwright-core>` redraws `public/og.png`.
+   - **Downloads (Wilson, 2026-12-29):** `/downloads` and `/fr/telechargements`: PDFs, one a cahier, zipped by series and whole, French and English. Made in the Boutique's repository (`build/pdf-lines.cjs`, `pdf.py`, `check-pdf.py`, `zips.py`; 803 MB in its `pdf/out`), served as files of a GitHub release of this repository, whose tag is in `src/data/downloads.json`. After texts change: make them again under a new tag. **The release must exist before a deploy.**
    - Before launch: the Boutique's repository made public (Wilson's OK), and the link to it put in its About note.
 
 ## Open questions

@@ -7,6 +7,7 @@ const enToFrSegment: Record<string, string> = {
   works: 'oeuvres',
   search: 'recherche',
   introduction: 'presentation',
+  downloads: 'telechargements',
   cahiers: 'cahiers', // same word both languages
 };
 
@@ -44,7 +45,7 @@ export function toEn(path: string): string {
 }
 
 /** Build a chrome-language-appropriate URL for a section. */
-export function navUrl(section: 'cahiers' | 'authors' | 'works' | 'about' | 'search', isFr: boolean): string {
+export function navUrl(section: 'cahiers' | 'authors' | 'works' | 'about' | 'search' | 'downloads', isFr: boolean): string {
   if (!isFr) return `/${section}`;
   return `/fr/${enToFrSegment[section]}`;
 }

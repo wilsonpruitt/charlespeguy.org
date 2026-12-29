@@ -1,0 +1,230 @@
+{
+ "tag": "pdf-2026-12-29",
+ "base": "https://github.com/wilsonpruitt/charlespeguy.org/releases/download/pdf-2026-12-29/",
+ "files": [
+  {
+   "lang": "fr",
+   "series": 0,
+   "name": "cahiers-de-la-quinzaine-complet-fr.zip",
+   "bytes": 201006592,
+   "cahiers": 229
+  },
+  {
+   "lang": "en",
+   "series": 0,
+   "name": "cahiers-de-la-quinzaine-complete-en.zip",
+   "bytes": 200577825,
+   "cahiers": 229
+  },
+  {
+   "lang": "fr",
+   "series": 1,
+   "name": "cahiers-de-la-quinzaine-serie-01-fr.zip",
+   "bytes": 10404001,
+   "cahiers": 12
+  },
+  {
+   "lang": "en",
+   "series": 1,
+   "name": "cahiers-de-la-quinzaine-series-01-en.zip",
+   "bytes": 10388820,
+   "cahiers": 12
+  },
+  {
+   "lang": "fr",
+   "series": 2,
+   "name": "cahiers-de-la-quinzaine-serie-02-fr.zip",
+   "bytes": 11952630,
+   "cahiers": 16
+  },
+  {
+   "lang": "en",
+   "series": 2,
+   "name": "cahiers-de-la-quinzaine-series-02-en.zip",
+   "bytes": 11878200,
+   "cahiers": 16
+  },
+  {
+   "lang": "fr",
+   "series": 3,
+   "name": "cahiers-de-la-quinzaine-serie-03-fr.zip",
+   "bytes": 14885779,
+   "cahiers": 21
+  },
+  {
+   "lang": "en",
+   "series": 3,
+   "name": "cahiers-de-la-quinzaine-series-03-en.zip",
+   "bytes": 14786005,
+   "cahiers": 21
+  },
+  {
+   "lang": "fr",
+   "series": 4,
+   "name": "cahiers-de-la-quinzaine-serie-04-fr.zip",
+   "bytes": 14456764,
+   "cahiers": 22
+  },
+  {
+   "lang": "en",
+   "series": 4,
+   "name": "cahiers-de-la-quinzaine-series-04-en.zip",
+   "bytes": 14397656,
+   "cahiers": 22
+  },
+  {
+   "lang": "fr",
+   "series": 5,
+   "name": "cahiers-de-la-quinzaine-serie-05-fr.zip",
+   "bytes": 19903512,
+   "cahiers": 20
+  },
+  {
+   "lang": "en",
+   "series": 5,
+   "name": "cahiers-de-la-quinzaine-series-05-en.zip",
+   "bytes": 19797236,
+   "cahiers": 20
+  },
+  {
+   "lang": "fr",
+   "series": 6,
+   "name": "cahiers-de-la-quinzaine-serie-06-fr.zip",
+   "bytes": 27524306,
+   "cahiers": 17
+  },
+  {
+   "lang": "en",
+   "series": 6,
+   "name": "cahiers-de-la-quinzaine-series-06-en.zip",
+   "bytes": 27377460,
+   "cahiers": 17
+  },
+  {
+   "lang": "fr",
+   "series": 7,
+   "name": "cahiers-de-la-quinzaine-serie-07-fr.zip",
+   "bytes": 18252011,
+   "cahiers": 19
+  },
+  {
+   "lang": "en",
+   "series": 7,
+   "name": "cahiers-de-la-quinzaine-series-07-en.zip",
+   "bytes": 18210267,
+   "cahiers": 19
+  },
+  {
+   "lang": "fr",
+   "series": 8,
+   "name": "cahiers-de-la-quinzaine-serie-08-fr.zip",
+   "bytes": 12590389,
+   "cahiers": 16
+  },
+  {
+   "lang": "en",
+   "series": 8,
+   "name": "cahiers-de-la-quinzaine-series-08-en.zip",
+   "bytes": 12530580,
+   "cahiers": 16
+  },
+  {
+   "lang": "fr",
+   "series": 9,
+   "name": "cahiers-de-la-quinzaine-serie-09-fr.zip",
+   "bytes": 14012560,
+   "cahiers": 16
+  },
+  {
+   "lang": "en",
+   "series": 9,
+   "name": "cahiers-de-la-quinzaine-series-09-en.zip",
+   "bytes": 14011216,
+   "cahiers": 16
+  },
+  {
+   "lang": "fr",
+   "series": 10,
+   "name": "cahiers-de-la-quinzaine-serie-10-fr.zip",
+   "bytes": 7506436,
+   "cahiers": 13
+  },
+  {
+   "lang": "en",
+   "series": 10,
+   "name": "cahiers-de-la-quinzaine-series-10-en.zip",
+   "bytes": 7511982,
+   "cahiers": 13
+  },
+  {
+   "lang": "fr",
+   "series": 11,
+   "name": "cahiers-de-la-quinzaine-serie-11-fr.zip",
+   "bytes": 11620236,
+   "cahiers": 14
+  },
+  {
+   "lang": "en",
+   "series": 11,
+   "name": "cahiers-de-la-quinzaine-series-11-en.zip",
+   "bytes": 11620013,
+   "cahiers": 14
+  },
+  {
+   "lang": "fr",
+   "series": 12,
+   "name": "cahiers-de-la-quinzaine-serie-12-fr.zip",
+   "bytes": 9826896,
+   "cahiers": 10
+  },
+  {
+   "lang": "en",
+   "series": 12,
+   "name": "cahiers-de-la-quinzaine-series-12-en.zip",
+   "bytes": 9878316,
+   "cahiers": 10
+  },
+  {
+   "lang": "fr",
+   "series": 13,
+   "name": "cahiers-de-la-quinzaine-serie-13-fr.zip",
+   "bytes": 8519373,
+   "cahiers": 12
+  },
+  {
+   "lang": "en",
+   "series": 13,
+   "name": "cahiers-de-la-quinzaine-series-13-en.zip",
+   "bytes": 8525422,
+   "cahiers": 12
+  },
+  {
+   "lang": "fr",
+   "series": 14,
+   "name": "cahiers-de-la-quinzaine-serie-14-fr.zip",
+   "bytes": 9462147,
+   "cahiers": 11
+  },
+  {
+   "lang": "en",
+   "series": 14,
+   "name": "cahiers-de-la-quinzaine-series-14-en.zip",
+   "bytes": 9478046,
+   "cahiers": 11
+  },
+  {
+   "lang": "fr",
+   "series": 15,
+   "name": "cahiers-de-la-quinzaine-serie-15-fr.zip",
+   "bytes": 10089860,
+   "cahiers": 10
+  },
+  {
+   "lang": "en",
+   "series": 15,
+   "name": "cahiers-de-la-quinzaine-series-15-en.zip",
+   "bytes": 10186914,
+   "cahiers": 10
+  }
+ ]
+}

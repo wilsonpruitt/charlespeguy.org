@@ -7,7 +7,7 @@
       var path = window.location.pathname;
       var isFr = path === '/fr' || path === '/fr/' || path.indexOf('/fr/') === 0;
       // Same page in the other language, keeping the page number and any search words in the address.
-      var names = { about: 'a-propos', authors: 'auteurs', works: 'oeuvres', search: 'recherche', introduction: 'presentation' };
+      var names = { about: 'a-propos', authors: 'auteurs', works: 'oeuvres', search: 'recherche', introduction: 'presentation', downloads: 'telechargements' };
       var other = function (p, toFr) {
         var parts = (toFr ? p : p.replace(/^\/fr/, '')).split('/');
         for (var en in names) {

@@ -1,0 +1,63 @@
+---
+// The cahiers to download, whole or by series (/downloads, /fr/telechargements). The files are a GitHub release's; made in
+// the Boutique's repository (build/pdf-lines.cjs, pdf.py, zips.py), which writes src/data/downloads.json.
+import { getCollection } from 'astro:content';
+import data from '../data/downloads.json';
+const { lang } = Astro.props as { lang: 'en' | 'fr' };
+const fr = lang === 'fr';
+const roman = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
+const years = new Map<number, string[]>();
+for (const c of await getCollection('cahiers')) if (c.data.bonATirer) years.set(c.data.series, [...(years.get(c.data.series) ?? []), c.data.bonATirer.slice(0, 4)].sort());
+const span = (n: number) => { const y = years.get(n) ?? []; return y[0] === y.at(-1) ? y[0] : `${y[0]}–${y.at(-1)}`; };
+const file = (l: string, n: number) => data.files.find((f) => f.lang === l && f.series === n)!;
+const size = (l: string, n: number) => `${Math.max(1, Math.round(file(l, n).bytes / 1e6))} ${fr ? 'Mo' : 'MB'}`;
+const url = (l: string, n: number) => data.base + file(l, n).name;
+const label = (l: string, n: number) => fr
+  ? `${n ? `Série ${roman[n]}` : 'Les 229 cahiers'}, ${l === 'fr' ? 'en français' : 'en anglais'}, ${size(l, n)}`
+  : `${n ? `Series ${roman[n]}` : 'All 229 cahiers'}, in ${l === 'fr' ? 'French' : 'English'}, ${size(l, n)}`;
+---
+<section class="downloads">
+  <h1>{fr ? 'Téléchargements' : 'Downloads'}</h1>
+  <p class="lede">{fr
+    ? 'Les Cahiers de la Quinzaine en PDF, en français ou en traduction anglaise : la collection entière, ou une série à la fois. Chaque fichier ZIP contient un PDF par cahier.'
+    : 'The Cahiers de la Quinzaine as PDFs, in French or in English translation: the whole run, or one series at a time. Each ZIP file holds one PDF for every cahier.'}</p>
+  <p class="whole">
+    {(fr ? ['fr', 'en'] : ['en', 'fr']).map((l) => (
+      <a href={url(l, 0)} aria-label={label(l, 0)}><strong>{fr ? 'Les 229 cahiers' : 'All 229 cahiers'}</strong><span>{fr ? (l === 'fr' ? 'en français' : 'en anglais') : (l === 'fr' ? 'in French' : 'in English')} · {size(l, 0)}</span></a>
+    ))}
+  </p>
+  <table>
+    <thead><tr><th scope="col">{fr ? 'Série' : 'Series'}</th><th scope="col">{fr ? 'Années' : 'Years'}</th><th scope="col">Cahiers</th><th scope="col">{fr ? 'Français' : 'French'}</th><th scope="col">{fr ? 'Anglais' : 'English'}</th></tr></thead>
+    <tbody>
+      {roman.slice(1).map((r, i) => (
+        <tr><th scope="row">{r}</th><td>{span(i + 1)}</td><td>{file('fr', i + 1).cahiers}</td>
+          {['fr', 'en'].map((l) => <td><a href={url(l, i + 1)} aria-label={label(l, i + 1)}>ZIP · {size(l, i + 1)}</a></td>)}</tr>
+      ))}
+    </tbody>
+  </table>
+  <div class="note">
+    {fr ? (<>
+      <p>Les pages sont recomposées, mais chacune porte les mots de la page imprimée : un numéro de page vaut dans les deux langues et dans l'édition originale. Le texte peut être cherché et copié. Les couvertures sont celles d'origine, quand l'exemplaire numérisé les a gardées. Les annonces, les avis d'abonnement, les index et presque toutes les tables des matières sont omis.</p>
+      <p>Le texte français est dans le domaine public. Les traductions et la composition sont sous licence <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.fr">CC BY-NC 4.0</a>. Les traductions sont faites avec soin mais ne font pas encore autorité ; les corrections sont bienvenues.</p>
+    </>) : (<>
+      <p>The pages are newly set, but each holds the words of the printed page, so a page number is good in both languages and in the original edition. The text can be searched and copied. The covers are the originals, where the scanned copy kept them. Advertisements, subscription notices, indexes and nearly all tables of contents are left out.</p>
+      <p>The French text is in the public domain. The translations and the setting are licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. The translations are made with care but are not yet authoritative; corrections are welcome.</p>
+    </>)}
+  </div>
+</section>
+<style>
+  .downloads { max-width: 44rem; margin: 0 auto; }
+  h1 { text-align: center; }
+  .lede { font-size: 1.12rem; line-height: 1.6; }
+  .whole { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin: 2rem 0; }
+  .whole a { display: grid; gap: 0.2rem; padding: 1.1rem 1.25rem; text-align: center; background: var(--paper-deep); border: 1px solid var(--rule); }
+  .whole a:hover { border-color: var(--rouge); }
+  .whole strong { font-weight: 500; font-size: 1.15rem; }
+  .whole span { color: var(--ink-soft); }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: lining-nums tabular-nums; }
+  th, td { padding: 0.55rem 0.5rem; text-align: left; border-bottom: 1px solid var(--rule); font-weight: 400; }
+  thead th { color: var(--ink-soft); font-style: italic; }
+  td a { white-space: nowrap; }
+  .note { margin-top: 2rem; color: var(--ink-soft); }
+  @media (max-width: 480px) { th:nth-child(3), td:nth-child(3) { display: none; } th, td { padding: 0.7rem 0.3rem; } }
+</style>
