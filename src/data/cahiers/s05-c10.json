@@ -12,6 +12,13 @@
       "titleEn": "Jean-Christophe. II. Morning",
       "author": "romain-rolland",
       "isAvertissement": false
+    },
+    {
+      "slug": "correction-taunus",
+      "titleFr": "Correction au cahier précédent",
+      "titleEn": "Correction to the Preceding Cahier",
+      "author": "charles-peguy",
+      "isAvertissement": false
     }
   ],
   "partOfWorks": [],
