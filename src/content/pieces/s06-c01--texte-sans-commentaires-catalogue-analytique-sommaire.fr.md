@@ -1514,7 +1514,7 @@ Documents annexes:
 
 *Vingtième cahier de la troisième série,* un cahier jaune de 156 pages, bon à tirer du mardi 22 juillet 1902; deux francs
 
-**Les Universités populaires** *1900-1901. — II. Départements:*
+**Les Universités populaires 1900-1901.** — II. *Départements:*
 
 Charles Guieysse, *annonce, préface;*
 
